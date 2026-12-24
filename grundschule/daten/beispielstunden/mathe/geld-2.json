@@ -128,15 +128,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt nacheinander einen Bleistift, ein Buch, einen Ball und das Bild eines Fahrrads in die Mitte. Wartet.\nFragt: „Ordnet in Gedanken: Was kostet am wenigsten, was am meisten? Warum glaubt ihr das?“\nLässt ein Kind die vier Dinge legen, andere dürfen begründet umlegen.\nLegt die Schilder 1 €, 10 € und 100 € dazu und nennt das Ziel: „Wir bauen eine Preisleiter für unsere Klasse.“",
+    "lehrer": "Legt nacheinander einen Bleistift, ein Buch, einen Ball und das Bild eines Fahrrads in die Mitte. Wartet.\nFragt: „Was kostet wohl am wenigsten, was am meisten? Warum?“\nLässt ein Kind die vier Dinge der Reihe nach legen, andere dürfen begründet umlegen.\nLegt die Schilder 1 €, 10 € und 100 € dazu und nennt das Ziel: „Wir bauen eine Preisleiter. Sie hilft uns zu merken, was ungefähr wie viel kostet.“",
     "kinder": "Betrachten die Dinge und vermuten.\nOrdnen etwa: Bleistift, Buch, Ball, Fahrrad. Buch und Ball dürfen getauscht liegen.\nBegründen, zum Beispiel: „Ein Fahrrad hat viele Teile und ist groß.“\nLesen die drei Schilder.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Bleistift, Bilderbuch oder Taschenbuch, Ball, Bild eines Fahrrads, drei große Schilder 1 €, 10 €, 100 €"
+      "name": "1 Bleistift, 1 Taschenbuch, 1 Ball, 1 Bild eines Fahrrads"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Preisschilder"
      }
     ],
-    "kommentar": "Vier echte Dinge machen Preise greifbar, bevor Zahlen auftauchen. Buch und Ball liegen nah beieinander: So wird gleich klar, dass man Preise nur ungefähr angeben kann."
+    "kommentar": "An vier echten Dingen ordnen die Kinder, bevor Zahlen auftauchen. Buch und Ball liegen nah beieinander, so wird früh klar, dass man Preise nur ungefähr angeben kann."
    },
    {
     "phase": "Schätzen an der Tischleiter",
@@ -152,15 +157,26 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt je Gruppe drei kleine Schilder und neun Warenkarten.\nErklärt: „Jedes Kind nimmt reihum eine Karte, sagt: ‚Das kostet ungefähr … Euro, weil …‘ und legt sie an die Leiter. Zwischen zwei Schildern darf sie auch liegen.“\nFragt an den Tischen: „Liegt das näher bei 1 Euro oder näher bei 10 Euro?“\nLässt strittige Karten schräg legen.",
+    "lehrer": "Verteilt je Gruppe drei kleine Schilder und neun Warenkarten.\nErklärt und macht vor: „Ein Kind nimmt eine Karte und sagt: Das kostet ungefähr … Euro, weil …. Dann legt es sie an die Leiter. Zwischen zwei Schildern darf sie auch liegen. Danach ist das nächste Kind dran.“\nFragt an den Tischen: „Liegt das näher bei 1 Euro oder näher bei 10 Euro?“\nLässt strittige Karten schräg legen.",
     "kinder": "Legen die Schilder als Leiter untereinander.\nLegen reihum je eine Karte und sagen den Satz. Die anderen nicken oder widersprechen mit Grund.\nAntworten: „Näher bei 1 Euro, ein Brötchen ist billig.“\nMerken sich die schrägen Karten zum Nachprüfen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe 3 Schilder und 9 Warenkarten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Preisschilder für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Warenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Vor dem Nachschlagen legt sich jedes Kind fest. Erst dadurch wird der Prospekt später zur Prüfung und nicht nur zur Abschreibvorlage. Die Reihenfolge reihum sorgt dafür, dass alle sprechen.",
+    "kommentar": "Vor dem Nachschlagen legt sich jedes Kind fest. Erst dadurch wird der Prospekt später zur Prüfung und nicht zur Abschreibvorlage.",
     "auftrag": [
      "12 Minuten",
      "Legt jede Karte dorthin, wo ihr den Preis vermutet.",
@@ -186,12 +202,22 @@
      1,
      2
     ],
-    "lehrer": "Teilt Prospekte, den Preiszettel vom Ort und Spielgeld aus.\nZeigt an einem Beispiel: „1,99 € heißt: fast 2 Euro.“ Legt zwei Euro.\nSagt: „Was mehr als 100 Euro kostet, legt ihr nicht mit Geld. Die Karte kommt an das Schild 100 €.“\nVerteilt die Rollen Sucher, Vorleser, Geldleger, Umhänger. Nach jeder Karte wandern sie weiter.\nFragt: „Was habt ihr vermutet? Was sagt der Prospekt?“ und „Kannst du den Preis auch anders legen?“\nSagt nach 15 Minuten: „Sucht noch drei Funde für unsere große Leine: einen nahe 1 Euro, einen nahe 10 Euro, einen nahe 100 Euro oder darüber.“",
-    "kinder": "Suchen die Ware im Prospekt und lesen den Preis vor.\nSagen: „Fast 2 Euro.“\nLegen den Preis mit Spielgeld, rücken die Karte an die richtige Stelle und wechseln die Rollen.\nAntworten etwa: „Wir dachten 10 Euro, der Ball kostet fast 13 Euro. Das passt.“\nSchneiden drei Funde aus und kleben sie auf je einen Zettel mit dem Preis.",
+    "lehrer": "Teilt Prospekte, Preiszettel, Spielgeld und die Rollenkarten aus. Nach jeder Ware wandern die Rollenkarten weiter.\nMacht an einem Beispiel vor: „1,99 € ist fast 2 Euro.“ Legt zwei Euro.\nSagt: „Was mehr als 100 Euro kostet, legt ihr nicht mit Geld. Die Karte kommt zum Schild 100 €.“\nFragt: „Was habt ihr vermutet? Was sagt der Prospekt?“ und „Kannst du den Preis auch anders legen?“\nSagt nach 15 Minuten: „Schneidet drei Funde für die große Leine aus. Sucht einen nahe 1 Euro, einen nahe 10 Euro, einen nahe 100 Euro oder darüber.“",
+    "kinder": "Suchen die Ware im Prospekt oder auf dem Preiszettel und lesen den Preis vor.\nSagen: „Fast 2 Euro.“\nLegen den Preis mit Spielgeld, rücken die Karte an die richtige Stelle und geben die Rollenkarten weiter.\nAntworten etwa: „Wir dachten 10 Euro, der Ball kostet fast 13 Euro. Das passt ungefähr.“\nKleben je Fund einen Ausschnitt auf einen Zettel und schreiben den ungefähren Preis dazu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 2 bis 3 Prospekte, Preiszettel vom Ort, Spielgeld, 3 leere Zettel, Schere, Klebestift"
+      "name": "je Gruppe 2 bis 3 Prospekte, 1 Preiszettel vom Ort, Spielgeld, 3 leere Zettel, Schere, Klebestift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Übungspreise"
      },
      {
       "typ": "werkz",
@@ -199,15 +225,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder vergleichen ihre Vorstellung mit echten Preisen und berichtigen sie handelnd. Cent-Beträge werden bewusst nur als „fast … Euro“ gelesen: Es geht um die Größenordnung, nicht um Kommazahlen.",
+    "kommentar": "Die Kinder vergleichen ihre Vermutung mit einem echten Preis und berichtigen die Leiter mit der Hand. Cent-Beträge werden nur als „fast … Euro“ gelesen, weil es um die Größenordnung geht und nicht um Kommazahlen.",
     "auftrag": [
      "20 Minuten",
      "Prüft eure Karten im Prospekt, legt die Preise und hängt um.",
-     "In der Vierergruppe mit wechselnden Rollen",
+     "In der Vierergruppe mit Rollenkarten",
      "Prospekte, Preiszettel, Spielgeld; „1,99 € ist fast 2 €“",
      "Fertig, wenn mindestens sechs Karten geprüft und drei Funde aufgeklebt sind.",
      "Ein Kind legt, ein anderes zählt das Geld nach.",
      "drei Funde mit Preis"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen Preise in ganzen Euro und sagen „fast … Euro“. Mindestens sechs Karten prüfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen denselben Preis auf zwei Arten und prüfen alle neun Karten."
+     }
     ]
    },
    {
@@ -221,10 +257,10 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Ruft Waren: „Brötchen!“ „Fahrrad!“ „Taschenbuch!“\nErklärt: bei etwa 1 Euro in die Hocke, bei etwa 10 Euro stehen, bei 100 Euro und mehr ganz hoch strecken.",
+    "lehrer": "Ruft Waren: „Brötchen!“ „Fahrrad!“ „Taschenbuch!“\nZeigt die Regel: bei etwa 1 Euro in die Hocke, bei etwa 10 Euro stehen, bei 100 Euro und mehr ganz hoch strecken.",
     "kinder": "Zeigen die Preisstufe mit dem ganzen Körper und sehen sich an, ob andere anders zeigen.",
     "medien": [],
-    "kommentar": "Die drei Stützpunkte werden in Bewegung wiederholt, und alle Kinder antworten gleichzeitig."
+    "kommentar": "Alle antworten gleichzeitig mit dem Körper. Die Lehrkraft sieht auf einen Blick, bei welcher Ware die Stufen noch durcheinandergehen."
    },
    {
     "phase": "Die große Preisleine",
@@ -245,10 +281,20 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Wäscheleine, Wäscheklammern, Schilder 1 €, 10 €, 100 €, die 18 Funde"
+      "name": "etwa 4 m Wäscheleine, 25 Klammern, die 18 Funde"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Preisschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "erwartete Ordnung"
      }
     ],
-    "kommentar": "Die Leine ordnet alle Funde der Klasse der Größe nach. Jede Karte wird mit den Nachbarn verglichen. Die Frage nach Gemeinsamkeiten darf offen bleiben, denn klein heißt nicht immer billig."
+    "kommentar": "Auf der Leine muss jeder Fund neben seinen Nachbarn bestehen. So werden die drei Schilder zu Bezugspunkten, an denen sich die Kinder später orientieren können."
    },
    {
     "phase": "Gleiches, anderer Preis",
@@ -269,11 +315,16 @@
     "kinder": "Rechnen zu zweit: 5 mal 1 Euro sind 5 Euro, bei Stern kostet es 4 Euro.\nVermuten: „Wenn man viele nimmt, wird es billiger.“\nVermuten: „Im Februar braucht man die Jacke nicht mehr so lange, sie muss weg.“\nSprechen den Satz mit.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Angebotskarten A und B"
+     },
+     {
       "typ": "frei",
-      "name": "Karte A und Karte B groß, Spielgeld, Tafel"
+      "name": "Spielgeld, Tafel"
      }
     ],
-    "kommentar": "Ohne diese Phase könnte die Leiter wie eine feste Liste wirken. Zwei selbst gesetzte Beispiele sichern das Gespräch ab, auch wenn die Prospekte keinen passenden Fund liefern."
+    "kommentar": "Ohne diese Phase wirkte die Leiter wie eine feste Preisliste. Zwei vorbereitete Angebote sichern das Gespräch ab, auch wenn die Prospekte keinen passenden Fall hergeben."
    },
    {
     "phase": "Einkaufsauftrag",
@@ -290,12 +341,22 @@
      2,
      4
     ],
-    "lehrer": "Gibt jedem Paar einen Auftragszettel: Basis mit Preisliste und 20 €, Erweitert mit Prospekt und 100 €.\nSagt: „Schreibt auf, was ihr kauft und was es kostet. Es darf nicht mehr sein, als ihr habt.“\nFragt: „Wie prüfst du, ob das Geld reicht?“\nGibt Schnellen die Zusatzfrage: „Was bekommst du für denselben Betrag noch?“",
+    "lehrer": "Gibt jedem Paar einen Auftrag: Basis die Karte mit Preisliste und 20 € Spielgeld, Erweitert die Karte mit 100 € und einen Prospekt.\nSagt: „Schreibt auf, was ihr kauft und was es kostet. Es darf nicht mehr sein, als ihr habt.“\nFragt: „Wie prüfst du, ob das Geld reicht?“\nGibt Schnellen die Zusatzfrage: „Was bekommst du für dasselbe Geld noch?“\nLässt am Ende die Nachbarpaare tauschen und nachrechnen.",
     "kinder": "Lesen den Auftrag, wählen Waren aus.\nSchreiben Waren und Preise ins Heft.\nLegen Preise auf das Spielgeld oder rechnen ungefähr: „Fast 30 und fast 50, das sind ungefähr 80.“\nFinden einen zweiten Einkauf und tauschen mit dem Nachbarpaar zum Nachprüfen.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Einkaufsauftrag Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Einkaufsauftrag Erweitert"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar 1 Auftragszettel, Spielgeld oder Prospekt, Heft"
+      "name": "je Paar 20 € Spielgeld oder 1 Prospekt, Heft"
      },
      {
       "typ": "werkz",
@@ -303,7 +364,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jetzt werden die Stützpunkte angewendet: Die Kinder müssen aus der Größenordnung heraus wählen. Ein Betrag, der nicht ganz aufgehen muss, lässt viele richtige Lösungen zu.",
+    "kommentar": "Jetzt müssen die Kinder aus der Größenordnung heraus auswählen. Weil das Geld nicht ganz aufgehen muss, gibt es viele richtige Lösungen, und das Nachbarpaar hat wirklich etwas zu prüfen.",
     "auftrag": [
      "12 Minuten",
      "Stellt einen Einkauf zusammen, für den euer Geld reicht.",
@@ -312,6 +373,16 @@
      "Fertig, wenn Waren, Preise und „Das Geld reicht, weil …“ im Heft stehen.",
      "Tauscht mit dem Nachbarpaar und prüft die Summe.",
      "Einkaufszettel im Heft"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Preisliste in ganzen Euro, 20 € Spielgeld: die Preise auf das Geld legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prospekt, 100 €: zwei Einkäufe mit je drei Sachen, mit „fast … Euro“ überschlagen."
+     }
     ]
    },
    {
@@ -337,11 +408,11 @@
       "name": "die fertige Preisleine"
      }
     ],
-    "kommentar": "Die unmöglichen Preise zeigen, ob die Stützpunkte zum Prüfen genutzt werden. Die Leine bleibt hängen und kann in den nächsten Wochen wachsen."
+    "kommentar": "Unmögliche Preise zeigen, ob die Kinder die drei Schilder zum Prüfen benutzen. Die Leine bleibt hängen und kann in den nächsten Wochen wachsen."
    }
   ],
-  "material": "Einstieg: 1 Bleistift, 1 Taschenbuch, 1 Ball, 1 Bild eines Fahrrads\nLeine: etwa 4 m Wäscheleine, 25 Klammern, große Schilder 1 €, 10 €, 100 €\nJe Gruppe (6 Gruppen): 3 kleine Schilder 1 €, 10 €, 100 €; 9 Warenkarten mit Wort und kleinem Bild: Brötchen, Bleistift, Kugel Eis, Taschenbuch, Eintritt ins Schwimmbad (Kind), Ball, Fahrrad, Waschmaschine, Sofa\nJe Gruppe: 2 bis 3 aktuelle Prospekte (zusammen mit Lebensmitteln, Schreibwaren, Spielzeug, Möbeln oder Elektrogeräten und Fahrrädern), 1 Preiszettel vom Ort (Kugel Eis, Kindereintritt Schwimmbad, 1 Brötchen, 1 Taschenbuch: vorher selbst nachschauen; geht das nicht, die Übungspreise Brötchen 50 Cent, Kugel Eis 2 €, Eintritt 4 €, Taschenbuch 10 € aufschreiben und als Beispiel ansagen), Spielgeld (10 mal 1 €, 5 mal 2 €, 2 mal 5 €, 10 mal 10 €, 2 mal 100 €), 3 Zettel, Schere, Klebestift\nTafelkarten: A „Laden Sonne: 1 Heft 1 €. Laden Stern: 5 Hefte 4 €.“, B „Dieselbe Jacke: im Oktober 40 €, im Februar 25 €.“\nAuftragszettel Basis (je Paar, mit 20 € Spielgeld: 1 Zehner, 1 Fünfer, 5 Einer): „Kauft zwei oder drei Sachen. Springseil 5 €, Malkasten 6 €, Ball 8 €, Buch 9 €, Kartenspiel 4 €, Becher 3 €. Das Geld reicht, weil …“\nAuftragszettel Erweitert (je Paar, mit Prospekt): „Ihr habt 100 €. Schreibt zwei verschiedene Einkäufe mit je mindestens drei Sachen auf. Rechnet ungefähr. Das Geld reicht, weil …“\nTimer, Hefte",
-  "notizen": "Didaktischer Schwerpunkt\n– Stützpunkte für Preise: Was bekommt man ungefähr für 1 €, 10 € und 100 €? Münzen zählen und Wechselgeld sind nicht Thema.\n– Jede Karte erst schätzen, dann prüfen. Kein Schätzwert wird ausradiert oder als falsch abgetan: „Unsere Vermutung war zu hoch.“\n– Preise immer mit „ungefähr“ oder „fast“ sprechen. Auf der Leine zählt die Nähe zum Schild.\n– Nicht nach Taschengeld oder dem Besitz zu Hause fragen. Kein Kind muss sagen, was es sich leisten kann.\nKarten\n– Warenkarten auf ein Blatt zeichnen oder Prospektbilder aufkleben, sechsmal kopieren. Keine Preise darauf schreiben.\n– Kugel Eis und Taschenbuch: Mit den Preisen vom Ort nachlegen, wie viele Kugeln ungefähr ein Buch ergeben. Bei 2 € je Kugel und 10 € je Buch sind es 5 Kugeln. Wie viele Kugeln es sind, hängt von den Preisen am Ort ab.\nErwartete Ordnung (nach den Preisen vom Ort prüfen)\n– nahe 1 €: Brötchen, Bleistift, Kugel Eis\n– nahe 10 €: Taschenbuch, Schwimmbad, Ball\n– nahe 100 € oder darüber: Fahrrad, Sofa, Waschmaschine\nLösungen\n– Karte A: 5 Hefte bei Sonne 5 €, bei Stern 4 €. Stern ist günstiger, wenn man fünf braucht.\n– Basis: zum Beispiel Ball und Buch (17 €) oder Ball, Malkasten und Springseil (19 €). Ball, Buch und Becher (20 €) geht genau auf. Ball, Buch und Kartenspiel (21 €) ist zu teuer.\nTafelbild\n– Leiter mit 1 €, 10 €, 100 € und je einem gezeichneten Beispiel\n– Satz: Preise sind nicht überall und nicht immer gleich.\nDifferenzierung\n– Basis: an der Tischleiter „billiger“ und „teurer“ sagen, Preise als ganze Euro legen, Einkauf mit der festen Preisliste und 20 € Spielgeld.\n– Erweitert: in den Gruppen denselben Preis auf zwei Arten legen, Karte A nachrechnen, zwei Einkäufe für 100 € mit Überschlag.\n– Alle schätzen, prüfen und hängen an der Leine auf.\nWenn die Zeit knapp wird\n– Je Gruppe nur sechs Karten prüfen und zwei Funde aufhängen. Karte B entfällt.",
+  "material": "Einstieg: 1 Bleistift, 1 Taschenbuch, 1 Ball, 1 Bild eines Fahrrads\nLeine: etwa 4 m Wäscheleine, 25 Klammern\nJe Gruppe (6 Gruppen): 2 bis 3 aktuelle Prospekte (Lebensmittel, Schreibwaren, Spielzeug, Möbel oder Elektrogeräte, Fahrräder), 1 Preiszettel vom Ort, Spielgeld (10 mal 1 €, 5 mal 2 €, 2 mal 5 €, 10 mal 10 €, 2 mal 100 €), 3 Zettel, Schere, Klebestift\nEinkaufsauftrag: je Paar Heft und Stift",
+  "notizen": "Organisation\n– Jede Karte erst schätzen, dann prüfen. Keine Vermutung als falsch abtun: „Unsere Vermutung war zu hoch.“\n– Preise immer mit „ungefähr“ oder „fast“ sprechen. Auf der Leine zählt die Nähe zum Schild.\n– Nicht nach Taschengeld oder Besitz zu Hause fragen.\n– Auftragskarten: etwa 6 Paare Basis, 6 Paare Erweitert.\nErwartete Ergebnisse\n– 18 Funde an der Leine, Ordnung siehe Tafelbild und Lösungen.\nPlan B\n– Zeit knapp: je Gruppe nur sechs Karten prüfen und zwei Funde aufhängen, Karte B entfällt.\n– Keine Prospekte: Preise vom Preiszettel und aus den Übungspreisen nutzen.",
   "sachanalyse": "Waren als Repräsentanten\n– Neben Münzen und Scheinen stehen auch Waren und ihre Preise für die Größe Geld [[pkemige1]]\n– Kinder sollten wissen, was man ungefähr für 1 €, 10 € oder 100 € kaufen kann [[pkemige2]]\n– Als Stützpunkte eignen sich Stufen mit Beispielen, etwa Kugel Eis und Bleistift, Taschenbuch und Schwimmbad, Fahrrad [[pkemige2]]\n– Die Kinder sollen an der Auswahl der Beispielwaren beteiligt werden, ihr sozialer und kultureller Hintergrund ist zu beachten [[pkemige2]]\nWarum nur ungefähr?\n– Anders als bei Längen oder Gewichten ist keine genaue Zuordnung möglich, Preise schwanken und hängen von vielem ab [[pkemige2]]\n– Dieselbe Ware kann in verschiedenen Geschäften und zu verschiedenen Zeiten unterschiedlich viel kosten [[pkemige1]]\n– Wegen Mengenrabatt wächst der Preis meist nicht im gleichen Maß wie die Warenmenge [[pkemige1]]\n– Preise verschiedener Waren lassen sich direkt in Beziehung setzen, etwa Eiskugeln und ein Taschenbuch [[pkemige2]]\nUmgang im Unterricht\n– Eine mögliche Aktivität ist das Nachspielen von Einkäufen: Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen [[pkdwrechnen]]\n– Größen sollen verglichen und geordnet werden, dabei nutzen Kinder alltagstaugliche Stützpunkte [[pkdwgroessen]]",
   "lernvoraussetzungen": "Die Kinder kennen die Euro-Münzen und die Scheine bis 100 Euro und legen ganze Eurobeträge. Sie zählen und rechnen im Zahlenraum bis 100. Eigene Erfahrungen mit Preisen sind sehr unterschiedlich. Arbeit in Vierergruppen mit Rollen ist bekannt.",
   "lv": {
@@ -407,6 +478,258 @@
    "Der Schüler kann mit Hilfe von Prospekten und Spielgeld richtig gefundene Preise nachlegen.",
    "Der Schüler kann an zwei Angeboten für fast dasselbe mit eigenen Worten mögliche Gründe für verschiedene Preise nennen.",
    "Der Schüler kann mit einem festen Geldbetrag im Partnergespräch passend einen Einkauf zusammenstellen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Preisschilder für Kreis und Leine",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "100 €",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Preisschilder für die Gruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "100 €",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Warenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Brötchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40c0-14 12-22 26-22s26 8 26 22c0 8-10 10-26 10S6 48 6 40z'/><path d='M18 30l6 10M30 25l6 11M43 29l5 9'/></svg>"
+     },
+     {
+      "v": "Bleistift",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 58l4-14L44 10l10 10-34 34zM10 44l10 10M38 16l10 10'/></svg>"
+     },
+     {
+      "v": "Kugel Eis",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='20' r='15'/><path d='M19 30h26L32 60z'/></svg>"
+     },
+     {
+      "v": "Taschenbuch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 6h36v52H14zM22 6v52M29 18h15M29 26h15'/></svg>"
+     },
+     {
+      "v": "Schwimmbad",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='40' cy='18' r='7'/><path d='M8 30l14-10 14 16M4 42q7-6 14 0t14 0t14 0t14 0M4 54q7-6 14 0t14 0t14 0t14 0'/></svg>"
+     },
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M32 4q-20 28 0 56M32 4q20 28 0 56M4 32h56'/></svg>"
+     },
+     {
+      "v": "Fahrrad",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='15' cy='44' r='12'/><circle cx='49' cy='44' r='12'/><path d='M15 44l12-20h18l-13 20H15M27 24l5 20M45 24l4 20M42 16h6M22 20h10'/></svg>"
+     },
+     {
+      "v": "Waschmaschine",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 4h44v56H10zM10 18h44'/><circle cx='32' cy='39' r='15'/><circle cx='18' cy='11' r='2'/><path d='M36 11h12'/></svg>"
+     },
+     {
+      "v": "Sofa",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 30V16h36v14M4 30h10v12h36V30h10v22H4zM10 52v6M54 52v6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sucher",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Vorleser",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Geldleger",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Umhänger",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Angebotskarten A und B",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Karte A\nLaden Sonne\n1 Heft: 1 €\nLaden Stern\n5 Hefte: 4 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte B\nDieselbe Jacke:\nim Oktober 40 €\nim Februar 25 €",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Einkaufsauftrag Basis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ihr habt 20 €.\nKauft 2 oder 3 Sachen.\nSpringseil 5 €\nMalkasten 6 €\nBall 8 €\nBuch 9 €\nKartenspiel 4 €\nBecher 3 €\nDas Geld reicht, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Einkaufsauftrag Erweitert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ihr habt 100 €.\nSchreibt zwei Einkäufe auf.\nJeder hat mindestens\n3 Sachen.\nRechnet ungefähr.\nDas Geld reicht, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Übungspreise für den Preiszettel",
+    "art": "text",
+    "text": "Nur wenn keine Preise vom Ort nachgeschaut werden konnten. Als Beispiel ansagen.\n\nBrötchen        50 Cent\nKugel Eis         2 €\nEintritt Schwimmbad (Kind)        4 €\nTaschenbuch        10 €"
+   },
+   {
+    "id": "k9",
+    "name": "Tafelbild und erwartete Lösungen",
+    "art": "text",
+    "text": "Preisleiter\n1 €          10 €          100 €\n\nDas kostet ungefähr …, weil …\nPreise sind nicht überall und nicht immer gleich.\n\nErwartete Ordnung (mit den Preisen vom Ort prüfen)\nnahe 1 €: Brötchen, Bleistift, Kugel Eis\nnahe 10 €: Taschenbuch, Schwimmbad, Ball\nnahe 100 € oder darüber: Fahrrad, Sofa, Waschmaschine\n\nKarte A: 5 Hefte kosten bei Sonne 5 €, bei Stern 4 €.\nBasis, zum Beispiel: Ball und Buch 17 €. Ball, Buch und Becher genau 20 €. Ball, Buch und Kartenspiel 21 €, das ist zu teuer."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eiskugeln gegen Buch",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Schreibt die beiden Preise vom Preiszettel an und fragt: „Ein Taschenbuch oder Kugeln Eis: Wie viele Kugeln kosten ungefähr so viel wie ein Buch? Vermutet erst, dann legt.“\nFragt nach: „Stimmt das auch in einer anderen Stadt?“",
+   "kinder": "Vermuten eine Zahl.\nLegen mit Spielgeld für jede Kugel den Preis hin, bis der Buchpreis erreicht ist, und zählen die Kugeln. Bei 2 € je Kugel und 10 € je Buch sind es 5.\nSagen: „Wenn die Kugel anderswo weniger kostet, sind es mehr Kugeln.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe Spielgeld und die beiden Preise vom Preiszettel"
+    }
+   ],
+   "kommentar": "Zwei Stützpunkte werden in Beziehung gesetzt: Ein Preis wird zum Maß für den anderen. Lohnt sich, wenn die Einkaufszettel früh fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler stehen beim Einkaufen daneben, wünschen sich Dinge und hören Sätze wie „Das ist zu teuer“. Ob 10 Euro für ein Spielzeug viel oder wenig sind, können viele nicht einschätzen. Die Leine gibt ihnen dafür drei feste Punkte.",
+   "zukunft": "Mit den Stützpunkten prüfen die Kinder später Ergebnisse von Sachaufgaben, überschlagen Einkäufe und planen ein Budget. Dasselbe Vorgehen aus Vermuten, Nachschlagen und Berichtigen brauchen sie bei Längen und Gewichten.",
+   "struktur": "Ein Preis hängt an einer Ware, aber nicht fest: Laden, Zeit und Menge verändern ihn. Stabil bleibt meist die Größenordnung, also ob etwas näher bei 1, 10 oder 100 Euro liegt. Darum ordnet die Leiter ungefähre Werte und keine genauen Beträge.",
+   "exemplar": "Neun Alltagswaren stehen für das Schätzen von Preisen überhaupt. Wer weiß, wo Brötchen, Ball und Sofa hängen, kann eine neue Ware daneben einordnen. Die Funde aus den Prospekten üben genau diese Übertragung.",
+   "zugang": "Die Kinder beginnen mit Dingen, die sie anfassen können, und mit einer Vermutung. Prospekte machen aus dem Rätsel eine Prüfung: Die Ware hat ein Bild, der Preis steht daneben. Wer keine Preise von zu Hause kennt, findet sie dort.",
+   "reduktion": "Ausgewählt sind drei Stufen und Preise als ganze oder „fast“ ganze Euro. Kommaschreibweise, Cent-Rechnen und Wechselgeld bleiben weg. Dass „1,99 € ist fast 2 €“ gerundet ist, sagt die Lehrkraft offen; für die Frage nach der Größenordnung reicht das.",
+   "methodik": "Geschätzt wird vor dem Nachschlagen, sonst schreiben die Kinder nur ab. Die Gruppe legt ihre eigene kleine Leiter, die große Leine entsteht erst aus den Funden aller. Spielgeld zwischen Prospekt und Karte sorgt dafür, dass ein Preis als Menge Geld erlebt wird und nicht nur als Ziffer. Gleiches zu anderem Preis kommt erst danach, wenn die Leiter steht und ins Wanken geraten darf.",
+   "diff": "Alle schätzen, prüfen und hängen an der Leine auf. Basis spricht „billiger“ und „teurer“, legt ganze Euro und kauft mit fester Liste und 20 €. Erweitert legt Preise auf zwei Arten, rechnet die Hefte bei Karte A nach und plant mit 100 € zwei Einkäufe. Die Lehrkraft entscheidet während der Prospektforschung: Wer Preise sicher legt, bekommt die Karte mit 100 €.",
+   "schwierig": "Ein Kind liest bei 1,99 € nur die 1: Den Zettel neben 2 Euro Spielgeld legen und „fast“ betonen. Ein Kind hält große Dinge immer für teurer: Zwei Funde an die Leine hängen lassen, die das widerlegen. Eine Gruppe findet eine Ware nicht: Preiszettel oder Übungspreise nutzen."
+  },
+  "vorher": [
+   {
+    "t": "Prospekte sammeln und prüfen, ob Waren für jede der drei Preisstufen vorkommen",
+    "tage": 7
+   },
+   {
+    "t": "Preise am Ort nachschauen: Brötchen, Kugel Eis, Kindereintritt Schwimmbad, Taschenbuch. Auf den Preiszettel schreiben.",
+    "tage": 3
+   },
+   {
+    "t": "Schilder, Waren-, Rollen-, Angebots- und Auftragskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Spielgeld je Gruppe abzählen, Leine spannen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": []

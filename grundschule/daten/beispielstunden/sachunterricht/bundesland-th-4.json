@@ -145,7 +145,7 @@
      2,
      3
     ],
-    "lehrer": "Legt das grüne Herz in die Mitte des Bodenumrisses. „Die Tafel ist heute Norden. Alle schauen zur Tafel.“\nVerteilt sechs Gruppen zu je vier Kindern: fünf Nachbarn mit Schild, eine Thüringen-Gruppe ins Herz.\nFührt die Nachbarn an ihren Platz: Niedersachsen und Sachsen-Anhalt oben, Sachsen rechts, Bayern unten, Hessen links.\nMacht mit einer Gruppe vor: klopfen in die Luft, Spruch sagen, Antwort hören.\nLässt die Thüringen-Gruppe reihum klopfen, jedes Kind einmal.\nRuft „Tauschen!“: Jede Gruppe wechselt Schild und Rolle. Die neue Thüringen-Gruppe ist eine Nachbargruppe.\nNimmt in der letzten Runde die Schilder weg: „Stellt euch aus dem Kopf auf.“",
+    "lehrer": "Legt das grüne Herz in die Mitte des Bodenumrisses. „Die Tafel ist heute Norden. Alle schauen zur Tafel.“\nVerteilt sechs Gruppen zu je vier Kindern: fünf Nachbarn mit Schild, eine Thüringen-Gruppe ins Herz.\nFührt die Nachbarn an ihren Platz: Niedersachsen und Sachsen-Anhalt oben, Sachsen rechts, Bayern unten, Hessen links.\nMacht mit einer Gruppe vor: klopfen in die Luft, Spruch sagen, Antwort hören.\nLässt die Thüringen-Gruppe bei allen fünf Nachbarn klopfen: vier Mal ein Kind allein, beim fünften Mal alle zusammen.\nRuft zweimal „Tauschen!“: Jede Gruppe rückt einen Platz weiter und übernimmt Schild und Rolle dort. So kommen neue Kinder in die Mitte.\nNimmt in der letzten Runde die Schilder weg: „Stellt euch aus dem Kopf auf.“",
     "kinder": "Stellen sich mit Blick zur Tafel um den Umriss.\nHalten ihr Schild hoch.\nGehen auf ihren Platz.\nKlopfen: „Klopf, klopf, hier Thüringen. Wir wohnen unter euch.“\nAntworten: „Hallo, wir sind Niedersachsen. Wir wohnen im Norden.“\nTauschen Plätze und Schilder.\nFinden den Platz ohne Schild und prüfen gegenseitig.",
     "medien": [
      {
@@ -156,7 +156,7 @@
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Sprechkarten zum Klopfen"
+      "name": "Sprechkarten"
      },
      {
       "typ": "karten",
@@ -165,11 +165,7 @@
      },
      {
       "typ": "frei",
-      "name": "Kreppband für den Umriss"
-     },
-     {
-      "typ": "frei",
-      "name": "grünes Papierherz"
+      "name": "Kreppband für den Umriss, grünes Papierherz"
      }
     ],
     "kommentar": "Wer selbst an einer Seite steht, merkt sich die Lage mit dem Körper. Das Tauschen zwingt dazu, die Beziehung aus einer anderen Perspektive zu sagen. Die Tafel als feste Blickrichtung verhindert, dass rechts und links durcheinandergehen.",
@@ -264,23 +260,19 @@
      4,
      2
     ],
-    "lehrer": "Legt das Herz wieder in die Mitte und zeigt auf die zwei Wörter an der Tafel: „Was stimmt?“\nErgänzt: „Thüringen liegt in der Mitte und hat viele Wälder. Darum heißt es das grüne Herz.“\nFragt: „Ein Kind aus Sachsen fragt dich, wo du wohnst. Was sagst du?“\nLässt auf drei Gesichter zeigen: „Ich weiß, wer neben uns wohnt.“",
-    "kinder": "Sagen: „Beides, es liegt in der Mitte und hat viel Wald.“\nSprechen den Grund mit eigenen Worten nach.\nAntworten etwa: „Ich wohne links von euch, in Thüringen.“\nZeigen auf ein Gesicht.",
+    "lehrer": "Legt die Deutschlandkarte mit dem Rahmen in die Mitte und zeigt auf die zwei Wörter an der Tafel: „Was stimmt: Mitte oder Wald?“\nLässt zwei Kinder zwei Fäden über Kreuz von Ecke zu Ecke des Rahmens spannen: „Wo treffen sie sich?“\nZeigt ein Foto vom Thüringer Wald.\nErgänzt: „Thüringen liegt in der Mitte und hat viele Wälder. Darum heißt es das grüne Herz.“\nFragt: „Ein Kind aus Sachsen fragt dich, wo du wohnst. Was sagst du?“\nLässt auf drei Gesichter zeigen: „Ich weiß, wer neben uns wohnt.“",
+    "kinder": "Vermuten noch einmal.\nSpannen die Fäden und sehen: „Sie kreuzen sich bei Thüringen.“\nSagen: „Beides, es liegt in der Mitte und hat viel Wald.“\nAntworten etwa: „Von dir aus links, in Thüringen.“\nZeigen auf ein Gesicht.",
     "medien": [
      {
       "typ": "frei",
-      "name": "grünes Herz"
-     },
-     {
-      "typ": "frei",
-      "name": "drei Smileys an der Tafel"
+      "name": "Deutschlandkarte mit aufgezeichnetem Rahmen, 2 Wollfäden, Foto vom Thüringer Wald, drei Smileys"
      }
     ],
-    "kommentar": "Die Vermutungen vom Anfang werden geklärt. Die Frage des Nachbarkindes verlangt noch einmal den Wechsel der Blickrichtung."
+    "kommentar": "Die Kinder prüfen die Vermutung „Mitte“ selbst an der Karte, statt sie nur zu hören. Die Frage des Nachbarkindes verlangt noch einmal den Wechsel der Blickrichtung."
    }
   ],
-  "material": "1 kleines und 1 großes grünes Papierherz (etwa 50 cm), Kreppband für den Umriss am Boden\n1 Deutschlandkarte, 1 Atlas als Vorlage\nje Kind Schere und Kleber, grüne Stifte\nPlatz in Aula, Turnhalle oder freigeräumtem Raum, etwa 6 × 6 m",
-  "notizen": "Didaktischer Schwerpunkt\n– Lage nach außen: Wer liegt wo neben uns? Die Orte im Land kommen heute nicht vor.\n– Die Tafel ist Norden. Das gilt auch für das Blatt.\nDifferenzierung\n– Basis: oben, unten, links, rechts und Vorbild am Boden.\n– Erweitert: Himmelsrichtungen, Legen aus dem Kopf.\nFrühe Kinder\n– Zeigen dem Partnerkind mit geschlossenen Augen, wo ein Land liegt, und lassen prüfen.\nWenn die Zeit knapp wird\n– Im Klopfspiel nur einmal tauschen. Die ⭐⭐⭐-Aufgabe entfällt.",
+  "material": "1 kleines und 1 großes grünes Papierherz, Kreppband\n1 Deutschlandkarte, 2 Wollfäden, 1 Atlas als Vorlage, 1 Foto vom Thüringer Wald\n24 Scheren, 24 Klebestifte, grüne Stifte\nPlatz etwa 6 × 6 m",
+  "notizen": "Plan B\n– Zeit knapp: im Klopfspiel nur einmal tauschen, die Aufgabe mit drei Sternen entfällt.\n– Kein großer Raum: Umriss klein zwischen die Tische kleben, die Gruppen bleiben stehen und klopfen auf den Tisch.\nErwartete Ergebnisse\n– Norden: Niedersachsen und Sachsen-Anhalt, Osten: Sachsen, Süden: Bayern, Westen: Hessen.\n– Blatt: links Hessen, rechts Sachsen, Süden Bayern.\nOrganisation\n– Die Tafel ist Norden. Das gilt auch für das Blatt.\n– Wer fertig ist, beschreibt dem Partnerkind mit geschlossenen Augen, wo ein Land liegt.",
   "sachanalyse": "Unsere Nachbarn\n– Niedersachsen und Sachsen-Anhalt grenzen im Norden an Thüringen [[lhth]]\n– Sachsen liegt im Osten [[lhth]]\n– Bayern liegt im Süden [[lhth]]\n– Hessen liegt im Westen [[lhth]]\nGrünes Herz\n– Thüringen liegt in der Mitte Deutschlands [[bpbth22]]\n– Wegen Lage und vieler Wälder heißt es grünes Herz Deutschlands [[bpbth22]]\n– Der Thüringer Wald ist eine Landschaft des Landes, durch ihn führt der Rennsteig [[thkre19]]\n– Höchster Berg ist der Große Beerberg mit 983 m bei Suhl [[thjb23]]\nKinder und Lage\n– Kinder kennen oft einzelne Orte, aber nicht ihre Lage zueinander [[adaerde18 224]]\n– Lage wird sicherer, wenn Aufgaben mehrmals gelöst werden [[adaerde18 224–225]]",
   "lernvoraussetzungen": "Die Kinder kennen oben, unten, links und rechts und haben schon einmal eine Karte gesehen. Kurze Sätze lesen sie selbst.",
   "lv": {
@@ -349,24 +341,24 @@
   ],
   "vorher": [
    {
-    "t": "Raum mit Platz buchen oder Klassenraum freiräumen",
+    "t": "Raum mit etwa 6 × 6 m Platz klären (Aula, Turnhalle oder freigeräumtes Klassenzimmer)",
     "tage": 2
+   },
+   {
+    "t": "Länderschilder und Sprechkarten drucken und schneiden, Puzzleblatt für 24 Kinder kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Auf der Deutschlandkarte ein Rechteck einzeichnen, das das Land genau umschließt, und prüfen, dass sich zwei Fäden über Kreuz in Thüringen treffen",
+    "tage": 1
+   },
+   {
+    "t": "Zwei grüne Herzen zuschneiden, Brief in einen Umschlag stecken, Foto vom Thüringer Wald drucken",
+    "tage": 1
    },
    {
     "t": "Umriss Thüringens grob nach dem Atlas mit Kreppband kleben, etwa 3 × 3 m",
     "tage": 0
-   },
-   {
-    "t": "Länderschilder und Sprechkarten drucken und schneiden",
-    "tage": 1
-   },
-   {
-    "t": "Puzzleblatt für 24 Kinder kopieren",
-    "tage": 1
-   },
-   {
-    "t": "Zwei grüne Herzen zuschneiden, Brief in einen Umschlag stecken",
-    "tage": 1
    }
   ],
   "karten": [
@@ -379,32 +371,32 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Niedersachsen ↑ Norden",
+      "v": "Niedersachsen\nNorden ↑",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Sachsen-Anhalt ↑ Norden",
+      "v": "Sachsen-Anhalt\nNorden ↑",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Sachsen → Osten",
+      "v": "Sachsen\nOsten →",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Bayern ↓ Süden",
+      "v": "Bayern\nSüden ↓",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Hessen ← Westen",
+      "v": "Hessen\nWesten ←",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Thüringen in der Mitte",
+      "v": "Thüringen\nMitte",
       "r": "",
       "bild": ""
      }
@@ -442,7 +434,45 @@
     "art": "text",
     "text": "Blick zur Tafel = Norden.\n\nNiedersachsen (oben links)     Sachsen-Anhalt (oben rechts)\nHessen (links)        THÜRINGEN        Sachsen (rechts)\nBayern (unten)\n\nDie Thüringen-Gruppe sagt:\nzu Niedersachsen und Sachsen-Anhalt: „Wir wohnen unter euch.“\nzu Sachsen: „Wir wohnen links von euch.“\nzu Bayern: „Wir wohnen über euch.“\nzu Hessen: „Wir wohnen rechts von euch.“"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nachbarn-Rätsel",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Macht ein Rätsel vor: „Ich wohne links von Thüringen und unter Niedersachsen. Wer bin ich?“\nLässt die Paare abwechselnd Rätsel stellen und am geklebten Puzzlebild prüfen.",
+   "kinder": "Antworten: „Hessen.“\nErfinden eigene Rätsel mit zwei Angaben, zum Beispiel: „Ich wohne oben rechts.“\nPrüfen mit dem Finger auf dem Blatt.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Die Kinder verbinden zwei Lagebeziehungen und wechseln den Bezugspunkt. Lohnt sich, wenn alle Blätter geklebt sind."
+  },
+  "dida": {
+   "exemplar": "Die fünf Nachbarn Thüringens stehen für die Grundfrage jeder Karte: Wo liegt etwas, von wo aus gesehen? Die Kinder lernen, dass eine Lageangabe einen Bezugspunkt braucht. Das gilt ebenso für den Sitzplan, den Schulweg und jede spätere Karte.",
+   "gegenwart": "Manche Kinder waren schon in Bayern oder Sachsen, haben dort Verwandte oder hören die Namen im Wetterbericht. „Nebenan“ kennen sie vom Haus und von der Sitzbank. Die Stunde überträgt diese Erfahrung auf Länder.",
+   "zukunft": "In Klasse 3 und 4 folgen Deutschlandkarte, Himmelsrichtungen und Europa. Wer weiß, dass „links“ vom Standpunkt abhängt und „Westen“ nicht, hat den Grund verstanden, warum Karten Himmelsrichtungen benutzen.",
+   "struktur": "Thüringen ist der Bezugspunkt in der Mitte, fünf Länder liegen ringsum. Jede Beziehung lässt sich von zwei Seiten sagen: Bayern liegt unter Thüringen, Thüringen liegt über Bayern. Die Himmelsrichtung bleibt fest, die Wörter links und rechts gelten nur bei gleicher Blickrichtung.",
+   "zugang": "Das Klopfen an die Tür macht aus Ländernamen Nachbarn, die man besucht. Die Kinder stehen selbst an einer Seite und müssen von dort sprechen. Die Frage, warum Thüringen ein Herz heißt, bleibt bis zum Schluss offen.",
+   "bildung": "Bildungsinhalt ist, dass das eigene Land Grenzen hat, hinter denen andere Menschen wohnen, die man ansprechen kann. Die Kinder erfahren, dass derselbe Ort von verschiedenen Standpunkten verschieden beschrieben wird. Das verlangt, sich in die Sicht des anderen zu stellen.",
+   "reduktion": "Die Länder erscheinen als Plätze ringsum, ihre Größe und Form bleiben weg. Niedersachsen und Sachsen-Anhalt stehen schräg oben links und rechts, das genügt für die Lage. „Mitte Deutschlands“ wird mit zwei Fäden geprüft, was nur ungefähr, aber anschaulich stimmt.",
+   "lernaufgabe": "„Besucht eure Nachbarn und sagt, wo ihr wohnt, so dass sie euch finden.“ Der Satz muss vom eigenen Platz aus stimmen, und nach jedem Tausch stimmt ein anderer. So müssen die Kinder neu überlegen, statt einen Spruch zu wiederholen.",
+   "methodik": "Zuerst steht der Körper im Raum, dann kommt das Blatt, weil die Lage auf Papier erst mit der erlebten Ordnung verständlich ist. Sechs gleich große Gruppen lassen niemanden zuschauen. Die Tafel als festes Norden verhindert, dass sich beim Drehen alles verschiebt. Gelegt und geprüft wird vor dem Kleben.",
+   "diff": "Alle stellen sich auf, sprechen den Klopfsatz und kleben das Puzzle. Unsichere Kinder nutzen oben, unten, links, rechts, Schilder mit Pfeil und dürfen beim Kleben auf den Boden schauen. Sichere Kinder sprechen in Himmelsrichtungen und legen aus dem Kopf. Die Lehrkraft hört beim ersten Klopfen, wer links und rechts sicher unterscheidet.",
+   "schwierig": "Kinder drehen sich beim Sprechen um und vertauschen links und rechts: alle wieder zur Tafel schauen lassen. Die Nachbarn sagen „unter euch“, obwohl sie oben stehen: ins Herz treten lassen und von dort zeigen. Niedersachsen und Sachsen werden verwechselt: die Schilder laut in Silben lesen und die Plätze abgehen.",
+   "momente": "Beim Klopfen: Wählt ein Kind das Richtungswort nach seinem neuen Platz oder wiederholt es das alte? Ohne Schilder: Geht es selbst an die richtige Seite oder folgt es anderen? Beim Kleben: Legt es erst und prüft, und was ändert es nach dem Vergleich?"
+  }
  },
  "blaetter": [
   {
@@ -483,7 +513,7 @@
      "zl": 3,
      "sp": 3,
      "kopf": false,
-     "zh": 18,
+     "zh": 16,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle"
@@ -521,16 +551,13 @@
       [
        "Bayern",
        "Niedersachsen",
-       "Sachsen"
-      ],
-      [
+       "Sachsen",
        "Sachsen-Anhalt",
-       "Hessen",
-       ""
+       "Hessen"
       ]
      ],
-     "zl": 2,
-     "sp": 3,
+     "zl": 1,
+     "sp": 5,
      "kopf": false,
      "zh": 11,
      "align": "mitte",

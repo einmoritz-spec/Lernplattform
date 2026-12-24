@@ -214,7 +214,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Ruft Merkmale: „Das Wasser geht weit weg“, „Kaum Salz im Vergleich“, „Kreidefelsen“, „Watt“.\nLinke Seite ist Nordsee, rechte Ostsee.",
+    "lehrer": "Ruft Merkmale: „Das Wasser geht weit weg“, „Wenig Salz“, „Kreidefelsen“, „Watt“.\nLinke Seite ist Nordsee, rechte Ostsee.",
     "kinder": "Laufen zur passenden Seite und rufen den Namen des Meeres.",
     "medien": [],
     "kommentar": "Die Kinder wiederholen die Merkmale mit dem ganzen Körper und kommen aus dem Sitzen."
@@ -233,8 +233,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt drei Tische als Reisebüros auf. Macht eine Beratung mit einem Kind vor: „Was wünschen Sie?“ … „Dann rate ich Ihnen …, weil …“.\nTeilt die Teams: Drei sind zuerst Büro, drei Familien mit Wunschkarte. Jedes Büro hat je einen Satz Nordsee- und Ostsee-Karten.\nTauscht nach 8 Minuten die Rollen.\nReicht schnellen Büros den Gezeitenplan: „Wann darf die Familie mit der Wattführung los?“",
-    "kinder": "Als Familie lesen sie ihren Wunsch vor und fragen nach.\nAls Büro suchen sie die passende Meerkarte, raten und begründen: „Fahren Sie an die Ostsee, weil das Wasser dort fast immer da ist.“\nErweitert lesen den Gezeitenplan: „Um 14 Uhr ist das Wasser weg. Die Führung startet um 12 Uhr.“",
+    "lehrer": "Stellt sechs Tische als Reisebüros auf. Macht eine Beratung mit einem Kind vor: „Was wünschen Sie?“ … „Dann rate ich Ihnen …, weil …“.\nTeilt jedes Team in zwei Paare. Drei Teams sind zuerst Büro, drei Teams Familie: So beraten sechs Büropaare sechs Familienpaare.\nGibt jedem Büropaar je einen Satz Nordsee- und Ostsee-Karten und die Satzkarte, jedem Familienpaar eine Wunschkarte.\nTauscht nach 8 Minuten die Rollen.\nReicht schnellen Büros den Gezeitenplan: „Wann darf die Familie mit der Wattführung los?“",
+    "kinder": "Als Familie lesen sie ihren Wunsch vor und fragen nach: „Warum?“\nAls Büro suchen sie die passende Meerkarte, raten und begründen: „Fahren Sie an die Ostsee, weil das Wasser dort fast immer da ist.“\nManche Büros lesen den Gezeitenplan: „Um 14 Uhr ist das Wasser weit weg. Die Führung startet um 12 Uhr.“",
     "medien": [
      {
       "typ": "karten",
@@ -255,15 +255,20 @@
       "typ": "karten",
       "ref": "k3",
       "name": "Ostsee-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Satzkarte und Wattregel"
      }
     ],
-    "kommentar": "Beim Beraten müssen die Kinder ein Merkmal zu einem Wunsch in Beziehung setzen. Das ist mehr als Wiedergeben.",
+    "kommentar": "Beim Beraten müssen die Kinder ein Merkmal zu einem Wunsch in Beziehung setzen. In Paaren spricht jedes Kind in beiden Rollen, statt dass vier Kinder auf eines warten.",
     "auftrag": [
      "18 Minuten",
      "Hört den Wunsch, ratet ein Meer und sagt weil.",
-     "Im Team, Büro und Familie wechseln",
-     "Meerkarten, Satzanfang auf der Wunschkarte",
-     "Fertig, wenn jedes Büro zwei Familien beraten hat.",
+     "Zu zweit, Büro und Familie wechseln",
+     "Meerkarten, Satzkarte „Fahren Sie an die …, weil …“",
+     "Fertig, wenn ihr als Büro zwei Familien beraten habt.",
      "Die Familie sagt, ob der Rat zum Wunsch passt.",
      "Beratungen"
     ],
@@ -389,7 +394,7 @@
     "tage": 7
    },
    {
-    "t": "Karten drucken und schneiden, A3-Blätter falten",
+    "t": "Karten drucken und schneiden (Meerkarten sechsmal, Wunschkarten zweimal), A3-Blätter falten",
     "tage": 1
    },
    {
@@ -410,7 +415,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 3,
+    "saetze": 6,
     "liste": [
      {
       "v": "Ebbe und Flut: Das Wasser geht zurück und kommt wieder.",
@@ -440,7 +445,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 3,
+    "saetze": 6,
     "liste": [
      {
       "v": "Das Wasser bleibt fast immer gleich hoch.",
@@ -470,10 +475,10 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 2,
     "liste": [
      {
-      "v": "Wir wollen im Watt laufen. Wohin? Büro: „Ich rate Ihnen …, weil …“",
+      "v": "Wir wollen im Watt laufen.",
       "r": "",
       "bild": ""
      },
@@ -508,7 +513,7 @@
     "id": "k5",
     "name": "Gezeitenplan",
     "art": "text",
-    "text": "Ein Tag an der Nordsee (vereinfacht)\n\n 8 Uhr   Hochwasser: Das Wasser ist da.\n14 Uhr   Niedrigwasser: Das Wasser ist weit weg.\n20 Uhr   Hochwasser: Das Wasser ist wieder da.\n\nDie Wattführung startet 2 Stunden vor Niedrigwasser.\nWann geht es los?\n\nLösung für die Lehrkraft: 12 Uhr."
+    "text": "Ein Tag an der Nordsee (vereinfacht)\n\n 8 Uhr   Hochwasser: Das Wasser ist da.\n14 Uhr   Niedrigwasser: Das Wasser ist weit weg.\n20 Uhr   Hochwasser: Das Wasser ist wieder da.\n\nDie Wattführung startet 2 Stunden vor Niedrigwasser.\nWann geht es los?"
    },
    {
     "id": "k6",
@@ -591,12 +596,12 @@
    "erT": ""
   },
   "material": "Deutschlandkarte, 2 Klebepunkte, 1 blaues Tuch, 1 Bank, 1 Kinderfigur\nJe Team (6): 1 Blatt A3, Kleber, Buntstifte\nFür die Reserve: 12 Karteikarten A6",
-  "notizen": "Plan B\n– Zeit knapp: Prospekt nur mit Titel und Rat, ohne Malen.\n– Kein Flur: Tuch auf dem Boden zwischen den Tischen.\nErwartete Ratschläge\n– Watt laufen und rote Felsen: Nordsee. Immer baden, wenig Salz, weiße Kreidefelsen: Ostsee.\n– Zwei Wünsche: Beides geht an einem Ort nicht. Gut sind ein Kompromiss oder zwei Reisen.\nSicherheit und Organisation\n– Beim Tuchspiel Schuhe anlassen und nicht auf das Tuch treten.\n– Seehunde und Muscheln gibt es an beiden Meeren. Wenn Kinder das fragen, so bestätigen.",
+  "notizen": "Plan B\n– Zeit knapp: Prospekt nur mit Titel und Rat, ohne Malen.\n– Kein Flur: Tuch auf dem Boden zwischen den Tischen.\nErwartete Ratschläge\n– Watt laufen und rote Felsen: Nordsee. Immer baden, wenig Salz, weiße Kreidefelsen: Ostsee.\n– Zwei Wünsche: Beides geht an einem Ort nicht. Gut sind ein Kompromiss oder zwei Reisen.\n– Gezeitenplan: Die Führung startet um 12 Uhr.\nSicherheit und Organisation\n– Beim Tuchspiel Schuhe anlassen und nicht auf das Tuch treten.\n– Sandstrand, Seehunde und Muscheln gibt es auch an der Nordsee. Wenn Kinder das sagen, bestätigen.",
   "dida": {
    "exemplar": "Nordsee und Ostsee zeigen, dass zwei Gewässer mit demselben Namen „Meer“ sehr verschieden sein können. Vergleichen nach wenigen Merkmalen lässt sich auf Teich und Bach oder auf zwei Landschaften übertragen.",
    "gegenwart": "Viele Kinder waren an einem Meer oder kennen es aus Geschichten und Bildern. Dass das Wasser an einem Strand verschwinden kann, überrascht alle, die nur Badesee oder Freibad kennen.",
    "zukunft": "Ebbe und Flut, Salz und Küstenformen werden in Klasse 3 und 4 beim Watt, beim Küstenschutz und auf der Karte wieder gebraucht.",
-   "struktur": "Die Lage zum offenen Ozean hängt mit Salz und Gezeiten zusammen: Die Nordsee ist offen, salzig und bewegt, die Ostsee fast eingeschlossen und süßer. Aus den Gezeiten folgen Watt und Zeitplanung.",
+   "struktur": "Die Lage zum offenen Ozean hängt mit Salz und Gezeiten zusammen: Die Nordsee ist offen, salzig und bewegt, die Ostsee fast eingeschlossen und viel weniger salzig. Aus den Gezeiten folgen Watt und Zeitplanung.",
    "zugang": "Der Brief mit dem verschwundenen Meer ist ein Rätsel, das Kinder beantworten wollen. Rolle, Karte und Tuch geben drei Zugänge: hören, sehen, sich bewegen.",
    "reduktion": "Ausgewählt sind Ebbe und Flut, Salzgehalt und je zwei Küstenbilder. Tidenhub, Springflut, Bodden und Zahlen zum Salz bleiben weg. „Wenig salzig“ ersetzt die Prozentwerte, „Der Mond zieht am Wasser“ die ganze Erklärung der Flutberge. Beides ist vereinfacht, aber nicht falsch.",
    "methodik": "Zuerst wird das Phänomen gespielt, dann verglichen und erst beim Beraten angewandt. Ein Arbeitsblatt zum Ankreuzen würde nur Wissen abfragen. Vier Karten je Team geben jedem Kind eine eigene Aufgabe, der Besuch verlangt Zuhören. Das Reisebüro braucht einen Grund, sonst hat die Familie nichts davon.",

@@ -55,8 +55,8 @@
     "daw": "praesentieren",
     "diff": {
      "an": true,
-     "basis": "mit zwei Fragen und Daumenbildern zum Einkreisen",
-     "erw": "mit drei Fragen, der vierten Frage und einem geschriebenen Tipp"
+     "basis": "mit den drei Fragen und Daumenbildern zum Einkreisen",
+     "erw": "mit den drei Fragen, einer eigenen vierten Frage und einem geschriebenen Tipp"
     }
    },
    {
@@ -208,11 +208,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Prüft zwei Fragen (zu, in der Hand) und kreist auf der Karte mit Bildern den Daumen ein. Die Hörprobe machen sie mit und sagen das Ergebnis mündlich."
+      "t": "Prüft mit der Prüfkarte mit Bildern die drei Fragen und kreist je einen Daumen ein. Den Tipp sagt das Kind mündlich und malt die Stelle."
      },
      {
       "n": "Erweitert",
-      "t": "Prüft drei Fragen, erfindet eine vierte Frage mit Probe und schreibt einen Tipp."
+      "t": "Prüft die drei Fragen, erfindet eine vierte Frage mit Probe und schreibt einen Tipp."
      }
     ]
    },
@@ -230,8 +230,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt jede Prüfkarte mit der Rassel an das Besitzerkind zurück.\nLegt Klebeband, Papierstreifen und Kleber bereit und zeigt, wie man die Naht rundherum schließt.\nVergibt die Plakette nach einer erneuten Probe durch den Prüfer.\nHilft zuerst den Kindern, deren Rassel noch nicht zu ist.",
-    "kinder": "Lesen den Tipp oder lassen ihn sich vorlesen.\nKleben, befüllen nach oder umwickeln den Griff.\nBitten den Prüfer um die zweite Probe und kleben die Plakette auf.\nWer schon eine Plakette hat, verziert seine Rassel oder hilft beim Halten.",
+    "lehrer": "Gibt jede Prüfkarte mit der Rassel an das Besitzerkind zurück.\nLegt Klebeband, Papierstreifen und Kleber bereit und zeigt, wie man die Naht rundherum schließt.\nLässt den Prüfer die Probe wiederholen. Bei drei Daumen hoch gibt es die Plakette.\nSagt: „Wer es heute nicht schafft, bessert in der nächsten Werkstunde weiter. Die Plakette wartet.“\nHilft zuerst den Kindern, deren Rassel noch nicht zu ist.",
+    "kinder": "Lesen den Tipp oder lassen ihn sich vorlesen.\nKleben, befüllen nach oder umwickeln den Griff.\nBitten den Prüfer um die zweite Probe und kleben bei drei Daumen hoch die Plakette auf.\nWer schon eine Plakette hat, hilft beim Halten.",
     "medien": [
      {
       "typ": "frei",
@@ -303,9 +303,9 @@
     "kommentar": "Die Frage nach Bau und Lösung verbindet das Ergebnis mit dem Arbeitsweg."
    }
   ],
-  "material": "Je Kind: die selbst gebaute Rassel\nJe Paar: 1 Schale, Bleistifte\nLehrkraft und Materialtisch: 2 Rasseln für das Spiel, Klebeband, Papierstreifen, Klebestifte, Linsen oder Bohnen in einer Schale, 3 Smiley-Karten",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Prüffrage, die man ausprobieren kann, sagt mehr als „Gefällt mir“.\n– Geprüft wird die Rassel, nicht das Kind.\nDifferenzierung\n– Basis: Karte mit Daumenbildern, zwei Fragen.\n– Erweitert: drei Fragen, eigene vierte Frage, geschriebener Tipp.\n– Alle prüfen eine Rassel und verbessern die eigene.\nWorauf achten\n– Ton der Tipps: „Bitte …“ statt „Das ist schlecht“.\n– Fällt etwas heraus, ist das ein Befund, kein Ärger.\nSicherheit\n– Linsen und Bohnen nicht in Mund, Nase oder Ohr. Nicht direkt am Ohr schütteln. Heruntergefallenes sofort aufheben.\nWenn die Zeit knapp wird\n– Die Hörprobe nur mit sechs Rasseln vormachen, die anderen Paare prüfen die Fragen 1 und 3.\nFrühe Paare\n– Vierte Frage an der eigenen Rassel ausprobieren.",
-  "sachanalyse": "Kriterien\n– Prozessbezogene Kriterien schauen auf den Arbeitsweg, produktbezogene auf das Ergebnis [[lpwe26 21–22]]\n– Zum Arbeitsweg zählen zum Beispiel sicheres Arbeiten und Ordnung am Platz [[lpwe26 21–22]]\n– Zum Ergebnis zählen zum Beispiel Genauigkeit und Vollständigkeit [[lpwe26 21–22]]\n– Was gelten soll, wird schon vor dem Fertigen festgelegt [[swk 7, 11, 15, 20, 27]]\nVom Prüfen zum Verbessern\n– Nach dem Fertigen wird erprobt, vorgeführt und gefragt, wo es schwierig war und was geholfen hat [[swk 7, 11, 15, 20, 27]]\n– Schon beim Einstieg vereinbarte Kriterien helfen den Kindern zu ersten Wertungen ihrer Arbeit [[swk 15]]\nStufen und Ton\n– Ein Bogen kann jedes Kriterium in drei Stufen mit Smileys zeigen [[swk 19]]\n– Die Rückmeldung soll ermutigen und den eigenen Fortschritt würdigen [[lpwe26 21]]\n– Spott und Leistungsdruck hemmen Lernen und Einfälle [[oot 35]]",
+  "material": "Je Kind: die selbst gebaute Rassel, 1 Prüfkarte, Bleistift\nJe Paar: 1 Schale\nMaterialtisch: Klebeband, Papierstreifen, Klebestifte, Linsen oder Bohnen in einer Schale\nZum Zeigen: 2 Rasseln, 3 Smiley-Karten\nReserve: 1 Papierschiff, 1 Schale mit Wasser",
+  "notizen": "Plan B\n– Ist der Raum zu laut für die Hörprobe, prüft eine Gruppe nach der anderen im Flur.\n– Wird die Zeit knapp, machen nur sechs Kinder die Hörprobe vor, die anderen prüfen die Fragen 1 und 3.\nErwartete Ergebnisse\n– Am häufigsten geht die Naht zwischen den Bechern auf.\n– Klebeband rundherum hält besser als einzelne Klebepunkte.\nSicherheit\n– Linsen und Bohnen nicht in Mund, Nase oder Ohr.\n– Nicht direkt am Ohr schütteln, Heruntergefallenes sofort aufheben.\nOrganisation\n– Geprüft wird die Rassel, nicht das Kind. Tipps beginnen mit „Bitte“.\n– Fällt etwas heraus, ist das ein Befund, kein Ärger.\n– Frühe Paare probieren ihre vierte Frage aus.",
+  "sachanalyse": "Kriterien\n– Prozessbezogene Kriterien schauen auf den Arbeitsweg, produktbezogene auf das Ergebnis [[lpwe26 21–22]]\n– Zum Arbeitsweg zählen zum Beispiel sicheres Arbeiten und Ordnung am Platz [[lpwe26 21–22]]\n– Zum Ergebnis zählen zum Beispiel Genauigkeit und Vollständigkeit [[lpwe26 21–22]]\n– Was gelten soll, wird schon vor dem Fertigen festgelegt [[swk 7, 11, 15, 20, 27]]\nVom Prüfen zum Verbessern\n– Nach dem Fertigen wird erprobt, vorgeführt und gefragt, wo es schwierig war und was geholfen hat [[swk 7, 11, 15, 20, 27]]\n– Kriterien werden schon im Einstieg vereinbart, und die Kinder sollen erste Wertungen ihrer Arbeit vornehmen [[swk 15]]\nStufen und Ton\n– Ein Bogen kann jedes Kriterium in drei Stufen mit Smileys zeigen [[swk 19]]\n– Die Rückmeldung soll ermutigen und den eigenen Fortschritt würdigen [[lpwe26 21]]\n– Spott und Leistungsdruck hemmen Lernen und Einfälle [[oot 35]]",
   "lernvoraussetzungen": "Die Kinder haben eine Rassel selbst gebaut. Sie lesen kurze Sätze und schreiben einfache Sätze. Sie haben schon zu zweit gearbeitet und kennen Daumenzeichen.",
   "lv": {
    "vw": [
@@ -366,16 +366,16 @@
     "tage": 7
    },
    {
-    "t": "Prüfkarten in zwei Fassungen kopieren und Plaketten drucken",
-    "tage": 1
-   },
-   {
     "t": "Den Streit mit einem Kind kurz absprechen",
     "tage": 0
    },
    {
     "t": "Schalen und Reparaturmaterial auf einen Tisch stellen",
     "tage": 0
+   },
+   {
+    "t": "Prüfkarten in beiden Fassungen kopieren, Plaketten drucken und schneiden",
+    "tage": 1
    }
   ],
   "karten": [
@@ -412,7 +412,41 @@
    "Die Schülerinnen und Schüler können mit der Prüfkarte genau und freundlich die Rassel eines anderen Kindes prüfen.",
    "Die Schülerinnen und Schüler können nach dem Ergebnis der Prüfstelle gezielt die eigene Rassel verbessern.",
    "Die Schülerinnen und Schüler können in der Schlussrunde mit einem Grund die schwerste Prüffrage nennen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Prüffragen für ein anderes Ding",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Zeigt ein gefaltetes Papierschiff: „Welche Frage mit Probe würdet ihr für das Schiff stellen?“\nProbiert eine Frage gleich in einer Schale mit Wasser aus.",
+   "kinder": "Denken sich zu zweit eine Frage und eine Probe aus, zum Beispiel „Schwimmt es? Probe: ins Wasser setzen und bis 10 zählen.“\nSagen, wann der Daumen hoch zeigt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Papierschiff, 1 Schale mit Wasser"
+    }
+   ],
+   "kommentar": "Das Schiff braucht andere Fragen als die Rassel. So zeigt sich, ob die Kinder das Prinzip Frage mit Probe verstanden haben und nicht nur die drei Fragen kennen. Lohnt sich, wenn die Plaketten früh verteilt sind."
+  },
+  "dida": {
+   "exemplar": "Die Prüfstelle zeigt an der Rassel, was eine faire Prüfung ausmacht: eine Frage, eine Probe, die jeder nachmachen kann, und ein Ergebnis, das man verbessern kann. So wird auch ein Fahrzeug oder ein Turm geprüft. Die Rassel eignet sich, weil ihre drei Aufgaben in Sekunden ausprobiert sind.",
+   "gegenwart": "„Meins ist besser“ ist in dieser Klasse ein alltäglicher Streit, oft ohne Ende. Plaketten und Prüfzeichen kennen die Kinder von Fahrrädern, Spielgeräten oder Verpackungen. An der eigenen Rassel haben sie ein Interesse daran, dass sie zubleibt.",
+   "zukunft": "Vorher festgelegte Prüfpunkte begleiten alle späteren Bauaufgaben, bis hin zur Fahrzeugprüfung. Die Kinder lernen die Reihenfolge prüfen, verbessern, noch einmal prüfen. Sie wird im Werken und bei Versuchen immer wieder gebraucht.",
+   "struktur": "Zu jeder Eigenschaft gehört eine Probe: Zubleiben zeigt sich beim Schütteln über der Schale, Hörbarkeit an der Tür, Handlichkeit beim Schütteln mit einer Hand. Das Ergebnis weist auf eine Stelle der Rassel, an der man etwas ändern kann. Ohne zweite Probe weiß niemand, ob die Änderung geholfen hat.",
+   "zugang": "Der gespielte Streit ist komisch und lässt sich durch lauteres Rufen nicht lösen. Daraus entsteht die Frage, wie man es herausfinden könnte. Schütteln, Hören und Halten kann jedes Kind, auch mit wenig Sprache, und die Daumen ersetzen lange Sätze.",
+   "reduktion": "Geprüft werden drei Gebrauchseigenschaften. Klang, Schönheit und Schmuck bleiben bewusst weg, weil Kinder dieser Klasse dafür keine nachprüfbare Probe finden. Die Hörprobe an der Tür ist grob und vom Raum abhängig, als Ja oder Nein für eine Kinderrassel reicht sie.",
+   "methodik": "Die Fragen werden mit den Kindern vereinbart, bevor irgendeine fremde Rassel in die Hand kommt, sonst würde nach Freundschaft geurteilt. Jedes Kind prüft genau eine Rassel, damit jede eine Rückmeldung bekommt. Die Plakette folgt erst nach dem Nachbessern und ist deshalb kein Urteil über den ersten Versuch.",
+   "diff": "Alle prüfen dieselben drei Fragen und bessern die eigene Rassel nach, so gilt die Plakette für alle gleich. Basis nutzt die Karte mit Daumenbildern und sagt den Tipp. Erweitert erfindet eine vierte Frage und schreibt. Die Lehrkraft gibt die Prüfkarte mit Bildern an Kinder, die beim Lesen der Fragen stocken.",
+   "schwierig": "Prüfer geben der Freundin immer Daumen hoch: die Probe vor den Augen wiederholen lassen. Ein Kind ist enttäuscht über Daumen runter: auf die Stelle zeigen, die man mit Klebeband schließen kann. Die Rassel geht beim Prüfen auf: Linsen aufsammeln und den Befund als Grund zum Nachbessern nehmen."
+  }
  },
  "blaetter": [
   {
@@ -474,27 +508,7 @@
      "anw": "Für Schnelle: Meine vierte Frage. So probiere ich sie aus:",
      "loesung": "Zum Beispiel: Geht sie beim Rollen kaputt? Ich rolle sie einmal über den Tisch.",
      "niveau": 3,
-     "z": 3
-    },
-    {
-     "typ": "tabelle",
-     "zellen": [
-      [
-       "Plakette",
-       "ja",
-       "noch nicht"
-      ],
-      [
-       "Meine Rassel",
-       "",
-       ""
-      ]
-     ],
-     "zl": 2,
-     "sp": 3,
-     "kopf": true,
-     "zh": 16,
-     "breiten": "inhalt"
+     "z": 2
     }
    ]
   },
@@ -510,7 +524,7 @@
    "bs": [
     {
      "typ": "text",
-     "text": "Rassel von: …………………"
+     "text": "Rassel von: …………………   Geprüft von: …………………"
     },
     {
      "typ": "text",
@@ -521,18 +535,29 @@
      "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20100%22%20width%3D%22560%22%20height%3D%22100%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cg%20transform%3D%22translate%2890%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%280%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%2890%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28470%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.18,
-     "breite": 90
+     "breite": 70
     },
     {
      "typ": "text",
-     "text": "**2. Liegt sie gut in der Hand?**",
+     "text": "**2. Hört man sie an der Tür?**",
      "gr": "gross"
     },
     {
      "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20100%22%20width%3D%22560%22%20height%3D%22100%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cg%20transform%3D%22translate%2890%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%280%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%2890%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28470%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.18,
-     "breite": 90
+     "breite": 70
+    },
+    {
+     "typ": "text",
+     "text": "**3. Liegt sie gut in der Hand?**",
+     "gr": "gross"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20100%22%20width%3D%22560%22%20height%3D%22100%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cg%20transform%3D%22translate%2890%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%280%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%2890%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28470%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.18,
+     "breite": 70
     },
     {
      "typ": "text",
@@ -554,7 +579,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 60
+     "zh": 40
     }
    ]
   }

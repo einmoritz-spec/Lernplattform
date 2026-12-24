@@ -18,7 +18,7 @@
     "t": "Verben in ausgewählte Tempusformen setzen"
    }
   },
-  "grobziel2": "Einen Brief an sich selbst mit passenden Verbformen verständlich schreiben",
+  "grobziel2": "Einen Brief an sich selbst verständlich und geordnet mit passenden Verbformen schreiben",
   "grobMeta2": {
    "th": [
     "sach",
@@ -26,8 +26,8 @@
    ],
    "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "sein Wissen über die Wortarten reflektieren und anwenden"
+    "id": "th26-d-10",
+    "t": "Texte verständlich und strukturiert formulieren"
    }
   },
   "kinderziel": "Heute finde ich heraus, wie man über die Zukunft spricht, und schreibe an mein späteres Ich.",
@@ -182,7 +182,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Ordnet die Sätze 1 bis 8 ein. Bei jedem Satz mit „werde“ oder „werden“ suchen sie den zweiten Teil am Satzende."
+      "t": "Ordnet die Sätze 1 bis 8 ein. Bei jedem Satz mit „werde“, „werden“ oder „wird“ suchen sie den zweiten Teil am Satzende."
      },
      {
       "n": "Erweitert",
@@ -203,7 +203,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt das Briefblatt: „Der Brief bleibt zu bis kurz vor den Sommerferien. Niemand liest ihn, wenn du es nicht willst.“\nNennt die drei Pflichtsätze: ein Termin, ein Vorsatz, eine Vermutung.\nLegt Verbkarten und Satzbausteine bereit und berät einzeln.",
+    "lehrer": "Verteilt das Briefblatt: „Der Brief bleibt zu bis kurz vor den Sommerferien. Niemand liest ihn, wenn du es nicht willst. Du darfst auch an eine erfundene Figur schreiben.“\nNennt die drei Pflichtsätze: ein Termin, ein Vorsatz, eine Vermutung.\nLegt Verbkarten und Satzbausteine bereit und berät einzeln.",
     "kinder": "Schreiben: „Liebes Ich, im Juni fahre ich …“, „Ich werde …“, „Vielleicht wirst du …“\nPrüfen am Ende, ob alle drei Arten vorkommen, und unterstreichen die Verben.\nWer früh fertig ist, malt eine kleine Zeichnung dazu.",
     "medien": [
      {
@@ -308,8 +308,8 @@
     "kommentarAp": "Jedes Kind füllt still für sich aus. So muss niemand vor allen antworten."
    }
   ],
-  "material": "je Kind 1 Umschlag, 1 Klebepunkt, 1 Zettel\nTafel, Magnete\nSammelkiste für die versiegelten Briefe",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zukünftiges kann im Präsens mit Zeitangabe oder im Futur stehen. Das Futur kann auch Vermutung oder Absicht ausdrücken.\n– Die Gruppen sind nicht an eine Zeitform gebunden. Entscheidend ist, was der Satz will.\n– „Er wird wohl krank sein“ handelt von jetzt.\nDifferenzierung\n– Basis: acht Sätze, Satzbausteine, Verbkarten.\n– Erweitert: alle zwölf Sätze mit Ausschlagwort, Doppelfassung im Brief.\nSensibles\n– Der Brief ist privat. Die Lehrkraft liest ihn nicht und bewertet ihn nicht.\nWenn die Zeit knapp wird\n– Vergleich mit dem Nachbarpaar streichen, Brief als Hausaufgabe fertigstellen und vor dem Versiegeln mitbringen.\nLösungen\n– Manche Sätze lassen zwei Deutungen zu. Gilt, wenn das Paar mit einem Wort aus dem Satz begründet.",
+  "material": "je Kind 1 Umschlag, 1 Klebepunkt, 1 Zettel\nTafel, Magnete\n1 Sammelkiste für die versiegelten Briefe",
+  "notizen": "Plan B\n– Wird die Zeit knapp, entfällt der Vergleich mit dem Nachbarpaar. Der Brief wird zu Hause beendet und vor dem Versiegeln mitgebracht.\n\nErwartete Ergebnisse\n– Die Lösungen stehen auf dem Lösungsblatt. Wo zwei Deutungen möglich sind, gilt eine Begründung mit einem Wort aus dem Satz.\n– Die Gruppen sind nicht an eine Zeitform gebunden. „Er wird wohl krank sein“ handelt von jetzt.\n\nOrganisation\n– Der Brief ist privat. Die Lehrkraft liest und bewertet ihn nicht. Die Kiste bleibt verschlossen bis zum Öffnungstag.",
   "sachanalyse": "Über Zukünftiges sprechen\n– Es gibt die Zeitstufen früher, jetzt und später mit passenden Zeitformen, später etwa ich werde malen [[gsg 40]]\n– Mit Zeitangaben wie morgen oder nächstes Jahr kann auch das Präsens Zukünftiges ausdrücken [[gsg 41]]\n– Das Futur drückt aus, was noch nicht stattgefunden hat [[gsg 47]]\nAbsicht und Vermutung\n– Mit dem Futur lässt sich auch eine Vermutung oder Absicht äußern, etwa: Sicher werden viele Eltern kommen [[gsg 47]]\nWie das Futur gebaut ist\n– Das Futur ist zusammengesetzt und wird mit dem Hilfsverb werden gebildet [[gsg 47]]\n– Die Formen von werden richten sich nach der Person, wie ich werde malen und du wirst malen [[gsg 47]]",
   "lernvoraussetzungen": "Die Kinder bestimmen Verben und Personalformen, kennen Präsens, Präteritum und Perfekt und schreiben kurze persönliche Texte.",
   "lv": {
@@ -515,7 +515,43 @@
    "Die Schülerinnen und Schüler können in den Sätzen des Sortierblatts vollständig alle Verbteile bestimmen.",
    "Die Schülerinnen und Schüler können im Brief an sich selbst passend je einen Termin, einen Vorsatz und eine Vermutung schreiben.",
    "Die Schülerinnen und Schüler können an einem eigenen Satz im Partnergespräch mit eigenen Worten erklären, ob der Satz sicher oder nur vermutet klingt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Wort ändert alles",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Schreibt „Morgen fahren wir in den Zoo.“ an die Tafel: „Macht daraus eine Vermutung. Dann einen Vorsatz. Ändert so wenig wie möglich.“\nLässt zwei Paare ihre Sätze vorlesen, die anderen raten die Art und nennen das Wort, das sie verraten hat.",
+   "kinder": "Verändern den Satz, zum Beispiel: „Morgen werden wir wohl in den Zoo fahren.“ und „Ich werde morgen im Zoo nicht drängeln.“\nErfinden danach einen eigenen Ausgangssatz für das Nachbarpaar.\nBegründen: „Wegen ‚wohl‘ ist es nicht mehr sicher.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Satzstreifen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Briefe früh zugeklebt sind. Wer einen Satz gezielt umfärbt, sieht, dass oft ein kleines Wort und nicht allein die Zeitform über die Wirkung entscheidet."
+  },
+  "dida": {
+   "exemplar": "Die Sätze über Training, Üben und Kranksein stehen dafür, dass eine Verbform mehr leisten kann, als eine Zeit anzugeben. Am Futur lässt sich das gut zeigen, weil dieselbe Form mit „werden“ einen Plan, eine Absicht oder ein Raten ausdrücken kann.",
+   "gegenwart": "Viertklässler verabreden sich im Präsens: „Ich komme um drei.“ Gleichzeitig beschäftigt sie, was nach den Sommerferien auf der neuen Schule sein wird. Vorsätze und Vermutungen darüber haben sie im Kopf und oft auf der Zunge.",
+   "zukunft": "Später werden Vermutung und Tatsache in Versuchsprotokollen und Argumentationen auseinandergehalten. Das Futur mit „werden“ ist außerdem die Grundlage, um in weiterführenden Klassen Futur II und das Passiv mit „werden“ zu unterscheiden.",
+   "struktur": "Zeitstufe und Zeitform sind nicht dasselbe. Später kann im Präsens mit Zeitangabe oder im Futur stehen. Das Futur kann auch über jetzt vermuten, wie bei „Er wird wohl krank sein“. Signalwörter wie „wohl“, „morgen“ oder „jeden Tag“ und die Sprechabsicht entscheiden gemeinsam über die Wirkung.",
+   "zugang": "Der Satz mit „wohl“ passt nicht in die Erwartung, dass „wird“ immer Zukunft bedeutet. An diesem Widerspruch beginnt das Untersuchen. Der Brief, der erst vor den Sommerferien geöffnet wird, gibt dem Schreiben über Zukünftiges einen wirklichen Anlass.",
+   "reduktion": "Die drei Gruppen Termin, Vorsatz und Vermutung ordnen nur häufige Verwendungen. Befehle, Versprechen und Futur II bleiben weg. Manche Sätze lassen zwei Deutungen zu. Das wird nicht geglättet, sondern als Beleg genutzt, dass der Zusammenhang mitentscheidet.",
+   "methodik": "Sortiert wird vor dem Schreiben, damit die drei Absichten beim Brief als Auswahl bereitstehen. Zu zweit müssen die Kinder sich auf eine Deutung einigen und sie begründen. Der Brief wird allein geschrieben, weil er privat ist. Darum zeigt jedes Kind nur einen selbst gewählten Satz und nicht den ganzen Text.",
+   "diff": "Alle sortieren, schreiben einen Brief mit drei Satzarten und prüfen einen Satz. Basis ordnet acht Sätze und hat Satzbausteine und Verbkarten. Erweitert ordnet zwölf Sätze, nennt das entscheidende Wort und schreibt einen Gedanken in beiden Formen. Stockt ein Kind nach drei Minuten am Briefanfang, legt die Lehrkraft ihm den Baustein „Im Juni werde ich …“ hin.",
+   "schwierig": "Kinder halten jeden Satz mit „werden“ für eine Vermutung: Die Lehrkraft fragt, ob der Sprecher raten muss oder es selbst bestimmt. Der zweite Verbteil am Satzende wird übersehen: Sie lässt den Satz mit dem Finger bis zum Punkt lesen. Ein Kind mag nichts über sich schreiben: Es darf an eine erfundene Figur schreiben."
+  }
  },
  "blaetter": [
   {

@@ -6,31 +6,31 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Wissen über die Wortarten beim Überarbeiten anwenden",
+  "grobziel": "Eigene Texte mit Pronomen überarbeiten und auf Stimmigkeit prüfen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
-   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "sein Wissen über die Wortarten reflektieren und anwenden"
+    "id": "th26-d-10",
+    "t": "auf Stimmigkeit prüfen"
    }
   },
-  "grobziel2": "Wörter und Wendungen beim Schreiben funktional nutzen",
+  "grobziel2": "Personalpronomen als Stellvertreter für Nomen verwenden und ihren Bezug klären",
   "grobMeta2": {
    "th": [
     "sach",
     "selbst"
    ],
-   "kb": "Schreiben",
+   "kb": "Sprache und Sprachgebrauch untersuchen",
    "quelle": {
-    "id": "kmk-d-su2",
-    "t": "nutzen Wörter, Wendungen und Formulierungsmuster funktional und erweitern ihren Wortschatz"
+    "id": "th26-d-fachwortschatz",
+    "t": "Personalformen/Personalpronomen"
    }
   },
-  "kinderziel": "Heute machen wir Texte mit Pronomen schöner, ohne dass man den Faden verliert.",
+  "kinderziel": "Heute machen wir Texte mit Pronomen schöner, und man weiß trotzdem, wer gemeint ist.",
   "zieleMeta": [
    {
     "teile": {
@@ -47,8 +47,8 @@
     "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
-     "basis": "mit den Pronomen auf dem Plakat und farbigen Pfeilen zum Bezugswort",
-     "erw": "mit den Formen ihn und ihr und dem Vergleich mit ihm"
+     "basis": "er, sie, es und ihn mit dem Plakat und Pfeilen zum Bezugswort",
+     "erw": "auch ihm, ihr und ihre, mit dem Fall im Blick"
     }
    },
    {
@@ -87,8 +87,8 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "mit markierten Wiederholungen und zwei Sätzen",
-     "erw": "mit dem ganzen Text und Possessivpronomen"
+     "basis": "in den ersten drei Sätzen der Geschichte, mit unterstrichenen Wiederholungen",
+     "erw": "im ganzen Text und mit Begründung, welches Nomen stehen bleibt"
     },
     "quelle": {
      "id": "th10-d-10",
@@ -130,8 +130,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest ausdrucksvoll vor: „Frau Berg sucht Frau Bergs Brille. Frau Berg findet die Brille nicht. Die Brille liegt auf Frau Bergs Kopf.“\nFragt: „Was ist euch aufgefallen?“\nFragt: „Womit könnte man das verbessern?“",
-    "kinder": "Lachen über die Wiederholungen und nennen sie.\nSchlagen „sie“ und „ihre“ vor und probieren die Sätze mündlich.",
+    "lehrer": "Liest ausdrucksvoll vor: „Frau Berg sucht Frau Bergs Brille. Frau Berg findet die Brille nicht. Die Brille liegt auf Frau Bergs Kopf.“ und setzt sich beim letzten Satz eine Brille auf den Kopf.\nFragt: „Was stört euch beim Zuhören?“\nBittet: „Sagt es mit kleineren Wörtern.“\nSchreibt mit: „Sie findet sie nicht. Sie liegt auf ihrem Kopf.“ und fragt: „Wer liegt auf wessen Kopf?“\nNennt das Ziel: „Heute machen wir Texte besser, ohne dass man den Faden verliert.“",
+    "kinder": "Lachen und nennen die Wiederholungen: „Immer Frau Berg und Brille.“\nProbieren die Sätze mündlich mit „sie“ und „ihre“.\nStutzen: „Die Brille ist sie und Frau Berg auch.“\nVermuten, wann ein Name stehen bleiben muss.",
     "medien": [
      {
       "typ": "frei",
@@ -140,16 +140,22 @@
      {
       "typ": "frei",
       "name": "Text an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vorlesetext und Tafelbild"
      }
     ],
-    "kommentar": "Der überzogene Text macht den Nutzen der Pronomen sofort hörbar.",
+    "kommentar": "Der überzogene Text macht den Nutzen der Pronomen hörbar. Die verbesserte Fassung erzeugt sofort die Gegenfrage, weil „sie“ auf beide passt: Damit ist das Problem der Stunde gestellt.",
     "kommentarAp": "Gemeinsames Lachen öffnet für die Sprache."
    },
    {
     "phase": "Erarbeitung",
     "min": 10,
     "soz": [
-     "kl"
+     "kl",
+     "pa"
     ],
     "ort": "Halbkreis",
     "methoden": [
@@ -160,8 +166,8 @@
      1,
      2
     ],
-    "lehrer": "Ersetzt an der Tafel und zeichnet Pfeile vom Pronomen zum Bezugswort: die Brille, sie; Frau Berg, sie.\nLässt zwei Kinder Tim und Paul spielen und sagt: „Tim nimmt Pauls Ball. Er freut sich.“\nFragt: „Wer freut sich?“\nFragt: „Wie sagt man es so, dass es klar ist?“",
-    "kinder": "Zeigen Bezugswörter mit Pfeilen.\nStellen die Szene nach und stimmen ab, wer gemeint ist.\nVerbessern: „Tim freut sich.“",
+    "lehrer": "Unterstreicht an der Tafel jedes „sie“ und lässt Pfeile zum Bezugswort ziehen.\nHängt zwei Kindern die Schilder Tim und Paul um, gibt Paul einen Ball und sagt: „Tim nimmt Pauls Ball. Er freut sich.“\nSagt: „Alle zeigen auf das Kind, das sich freut. Erst allein, noch nicht zum Nachbarn schauen.“\nFragt: „Warum zeigt ihr verschieden? Sagt es zu zweit so, dass alle auf dasselbe Kind zeigen.“\nHält den Merksatz mit den Kindern an der Tafel fest.",
+    "kinder": "Ziehen Pfeile und merken, dass ein „sie“ zwei Ziele haben kann.\nDie beiden Kinder spielen die Szene.\nAlle zeigen gleichzeitig, auf Tim oder auf Paul.\nVerbessern zu zweit: „Tim freut sich.“ oder „Tim nimmt den Ball von Paul, und Tim freut sich.“\nFormulieren den Merksatz.",
     "medien": [
      {
       "typ": "frei",
@@ -174,9 +180,19 @@
      {
       "typ": "frei",
       "name": "Tafel mit Pfeilen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Figurenschilder Tim und Paul"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vorlesetext und Tafelbild"
      }
     ],
-    "kommentar": "Die Szene zeigt, dass ein Pronomen nur klar ist, wenn das Bezugswort eindeutig ist. Darum ersetzt man nicht jedes Nomen.",
+    "kommentar": "Weil alle gleichzeitig zeigen, wird die Uneindeutigkeit sichtbar und muss von jedem Kind selbst entschieden werden. Die Grenze des Ersetzens steht damit vor dem Schreiben an der Tafel.",
     "kommentarAp": "Wer spielt, erlebt die Verwirrung; wer zusieht, entscheidet mit."
    },
    {
@@ -196,8 +212,8 @@
      3,
      4
     ],
-    "lehrer": "Teilt das Blatt aus: erst allein, dann zu zweit prüfen.\nMarkiert für die Basisgruppe in zwei Sätzen der Geschichte die Wiederholungen. Hilft mit der Frage „Welches Nomen ersetzt du gerade?“\nSchlägt bei Bedarf vor, ein Nomen wieder hinzuschreiben.",
-    "kinder": "Setzen Pronomen ein, klären unklare Sätze und überarbeiten die Geschichte vom Hund.\nLesen den Text dem Partnerkind vor. Das Partnerkind fragt: „Wer ist gemeint?“",
+    "lehrer": "Teilt das Blatt aus: „Aufgabe 1 bis 3 allein, nach 12 Minuten lest ihr euch vor.“\nUnterstreicht für die Basisgruppe die Wiederholungen in den ersten drei Sätzen der Geschichte. Hilft mit der Frage „Welches Nomen ersetzt du gerade?“\nSetzt sich zu Kindern, die jedes Nomen ersetzen, und liest ihren Satz laut vor: „Wen meinst du hier?“\nBittet nach 12 Minuten um die Partnerkontrolle.",
+    "kinder": "Setzen Pronomen ein, klären den unklaren Satz und überarbeiten die Geschichte vom Hund.\nWer fertig ist, schreibt bei Aufgabe 4 einen eigenen unklaren Satz und verbessert ihn.\nZu zweit: Ein Kind liest seinen Text vor, das andere stoppt bei jedem Pronomen, wenn es nicht weiß, wer gemeint ist, und sagt, was klar war.",
     "medien": [
      {
       "typ": "blatt",
@@ -209,8 +225,14 @@
       "name": "Timer"
      },
      {
-      "typ": "frei",
-      "name": "Plakat mit er, sie, es, ihn, ihm"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Pronomenplakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Beim Vorlesen zeigt sich, ob die Bezüge verstanden werden. Die Sterne führen vom Einsetzen zum Überarbeiten.",
@@ -218,11 +240,21 @@
     "auftrag": [
      "19 Minuten",
      "Setze Pronomen ein und überarbeite die Geschichte.",
-     "Zuerst allein, dann zu zweit",
-     "Pronomen auf dem Plakat",
-     "Fertig, wenn Aufgabe 1 und 2 gelöst und bei Aufgabe 3 mindestens zwei Sätze überarbeitet sind.",
-     "Dein Partnerkind sagt, wer mit jedem Pronomen gemeint ist.",
+     "12 Minuten allein, dann zu zweit",
+     "Pronomenplakat und Merksatz an der Tafel",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst und mindestens drei Sätze der Geschichte neu geschrieben sind.",
+     "Dein Partnerkind sagt bei jedem Pronomen, wer gemeint ist.",
      "Blatt „Wer ist er?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2, dann die ersten drei Sätze der Geschichte mit den unterstrichenen Wiederholungen. Das Pronomenplakat liegt am Platz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ganze Geschichte mit ihn, ihr und ihre, dann Aufgabe 4 mit eigenem unklaren Satz und Verbesserung."
+     }
     ]
    },
    {
@@ -240,8 +272,8 @@
      2,
      4
     ],
-    "lehrer": "Liest zwei überarbeitete Fassungen vor: „Welche ist besser und warum?“\nFragt: „Wann lasst ihr das Nomen lieber stehen?“\nLässt auf den Zettel einen Satz schreiben.",
-    "kinder": "Vergleichen und begründen: „Wenn zwei Personen da sind, muss man den Namen sagen.“\nNotieren einen Merksatz in eigenen Worten.",
+    "lehrer": "Zeigt zwei Fassungen desselben Satzes an der Tafel: „Pia wirft ihn, und Bruno holt ihn.“ und „Pia wirft den Ball, und Bruno holt ihn.“\nFragt: „Welche ist besser? Zeigt mit einem oder zwei Fingern und begründet.“\nLässt zwei Kinder ihre Geschichte vorlesen, die anderen klopfen, wenn ein Pronomen unklar ist.\nGibt Zettel aus: „Schreibe auf: Wann bleibt das Nomen stehen?“",
+    "kinder": "Zeigen Finger und begründen: „Im ersten Satz kann ihn auch Bruno sein.“\nHören zu und klopfen bei Unklarheit, dann schlagen sie eine Verbesserung vor.\nSchreiben ihren Satz in eigenen Worten, zum Beispiel: „Wenn zwei Wörter passen.“",
     "medien": [
      {
       "typ": "blatt",
@@ -252,13 +284,13 @@
       "name": "kleine Zettel"
      }
     ],
-    "kommentar": "Die Kinder formulieren selbst die Grenze des Ersetzens. Der Zettel zeigt, wer den Bezug noch üben muss.",
+    "kommentar": "Der Vergleich prüft die Regel an einer Stelle, die im Blatt wirklich schwierig war: Bruno und Ball sind beide „der“. Der Zettel zeigt, wer den Bezug noch üben muss.",
     "kommentarAp": "Alle Fassungen werden wertgeschätzt; Verbesserungen sind normal."
    }
   ],
-  "material": "Je Kind: Blatt „Wer ist er?“, Stift, kleiner Zettel\nFür die Lehrkraft: Brille, Ball, Figurenkärtchen Tim und Paul, Plakat mit er, sie, es, ihn, ihm, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Pronomen vermeiden Wiederholungen, aber nur, wenn das Bezugswort klar ist.\n– Demonstrativ- und Relativpronomen sind nicht Thema dieser Stunde.\n\nDifferenzierung\n– Basis: Pronomen auf dem Plakat, Pfeile, zwei Sätze zum Überarbeiten.\n– Erweitert: Possessivpronomen, ganzer Text und eigener unklarer Satz.\n– Sprache: Kinder mit Deutsch als Zweitsprache markieren das Nomen farbig nach Geschlecht (der, die, das).\n\nWenn die Zeit knapp wird\n– Die Geschichte wird zu zweit nur zur Hälfte überarbeitet.",
-  "sachanalyse": "Personalpronomen\n– ich, du, er, sie, es, wir, ihr, sie stehen für Personen, die sprechen, angesprochen werden oder über die gesprochen wird [[gsg 50–53]]\n– Das Personalpronomen richtet sich in Zahl, Geschlecht und Fall nach dem Wort, das es ersetzt [[gsg 50–53]]\n– er, sie, es, wir, sie ersetzen schon genannte Nomen [[gsg 50–53]]\n– Im 3. und 4. Fall heißen die Formen zum Beispiel ihm, ihr, ihn, sie, es [[gsg 50–53]]\n\nPossessivpronomen\n– Possessivpronomen wie mein, dein, sein, ihr zeigen, wem etwas oder zu wem jemand gehört [[gsg 54]]\n– Jedem Personalpronomen kann ein Possessivpronomen zugeordnet werden, zum Beispiel sie zu ihr [[gsg 55]]\n– Als Begleiter richtet sich das Possessivpronomen nach dem Nomen und wird gebeugt [[gsg 56]]\n\nSchreibung\n– Das höfliche Sie und Ihr werden großgeschrieben, du und ihr klein, in Briefen darf man sie großschreiben [[rdrreg]]",
+  "material": "Je Kind: Blatt „Wer ist er?“, Stift, 1 kleiner Zettel\nLehrkraft: 1 Brille als Requisit, 1 Softball, Kreide, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Aufgabe 4 entfällt, von der Geschichte reichen die ersten drei Sätze.\n– Die Szene klappt nicht: Zwei Figuren an die Tafel zeichnen und mit Pfeilen arbeiten.\nErwartete Ergebnisse\n– Lösungen siehe „Lösungen“. Bei Aufgabe 3 sind mehrere Fassungen richtig, wenn jeder Bezug klar ist.\nOrganisation\n– Partnerpaare vor der Stunde festlegen, ähnlich sicher im Lesen.\n– Kinder mit Deutsch als Zweitsprache markieren das Bezugswort farbig nach der, die, das.",
+  "sachanalyse": "Personalpronomen und ihr Bezug\n– er, sie, es, wir, sie ersetzen schon genannte Nomen [[gsg 50–53]]\n– Das Personalpronomen richtet sich in Zahl, Geschlecht und Fall nach dem Wort, das es ersetzt [[gsg 50–53]]\n– Im 3. und 4. Fall heißen die Formen zum Beispiel ihm, ihr, ihn, sie, es [[gsg 50–53]]\n– ich, du, er, sie, es, wir, ihr, sie stehen für Personen, die sprechen, angesprochen werden oder über die gesprochen wird [[gsg 50–53]]\nPossessivpronomen\n– Possessivpronomen wie mein, dein, sein, ihr zeigen, wem etwas oder zu wem jemand gehört [[gsg 54]]\n– Jedem Personalpronomen kann ein Possessivpronomen zugeordnet werden, zum Beispiel sie zu ihr [[gsg 55]]\n– Als Begleiter richtet sich das Possessivpronomen nach dem Nomen und wird gebeugt [[gsg 56]]\nSchreibung\n– Das höfliche Sie und Ihr werden großgeschrieben, du und ihr klein, in Briefen darf man sie großschreiben [[rdrreg]]",
   "lernvoraussetzungen": "Die Kinder unterscheiden Nomen mit Artikel und kennen Personalpronomen wie er, sie, es aus Sätzen. Das gezielte Überarbeiten eigener Texte wird angeleitet.",
   "lv": {
    "vw": [
@@ -321,6 +353,119 @@
    "Die Schülerinnen und Schüler können an Sätzen mit zwei möglichen Personen mit eigenen Worten erklären, warum ein Pronomen unklar sein kann.",
    "Die Schülerinnen und Schüler können durch Abwechseln zwischen Nomen und Pronomen verständlich eine Geschichte mit vielen Wiederholungen überarbeiten.",
    "Die Schülerinnen und Schüler können in der Partnerkontrolle freundlich und genau dem Partnerkind eine Rückmeldung zum überarbeiteten Text geben."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Figurenschilder Tim und Paul",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:allein",
+      "v": "Tim"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:allein",
+      "v": "Paul"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Vorlesetext und Tafelbild",
+    "art": "text",
+    "text": "Vorlesetext:\nFrau Berg sucht Frau Bergs Brille.\nFrau Berg findet die Brille nicht.\nDie Brille liegt auf Frau Bergs Kopf.\n\nMit Pronomen:\nFrau Berg sucht ihre Brille.\nSie findet sie nicht.\nSie liegt auf ihrem Kopf.\n\nWer liegt wo? „sie“ passt zu Frau Berg und zur Brille.\n\nMerksatz:\nEin Pronomen steht für ein Nomen.\nPassen zwei Nomen, bleibt der Name stehen."
+   },
+   {
+    "id": "k3",
+    "name": "Pronomenplakat",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "",
+      "v": "der: er, ihn, ihm"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "die: sie, sie, ihr"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "das: es, es, ihm"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "viele: sie, sie, ihnen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Aufgabe 1: Es, Er, ihn, sie\n\nAufgabe 2: Gemeint sein kann Tim oder Paul.\nKlar ist zum Beispiel: Tim freut sich.\n\nAufgabe 3, ein Beispiel:\nPia hat einen Hund. Er heißt Bruno und mag den Ball.\nPia wirft den Ball, und Bruno holt ihn.\nDann gibt er ihr den Ball. Er hört gern ihre Stimme.\n„den Ball“ bleibt im dritten Satz stehen: „ihn“ könnte auch Bruno sein.\n\nAufgabe 4: eigene Lösungen. Prüffrage: Passen zwei Wörter zu dem Pronomen?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Verwirr-Pronomen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Schreibt an die Tafel: „Die Katze sieht die Maus. Sie läuft weg.“\nSagt: „Schreibt zwei Sätze auf, in denen man „sie“ verschieden verstehen kann. Zeichnet zu jedem ein schnelles Bild. Dann macht es eindeutig.“",
+   "kinder": "Schreiben die zwei Lesarten auf und zeichnen sie: Die Katze läuft weg, oder die Maus läuft weg.\nSchreiben eindeutige Fassungen mit dem Namen: „Die Maus läuft weg.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft oder Zettel, Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Überarbeitung früh fertig ist. Die zwei Bilder machen sichtbar, dass ein Satz zwei Dinge erzählen kann, und üben die Begründung noch einmal an neuen Nomen."
+  },
+  "dida": {
+   "exemplar": "Die Geschichte von Pia und Bruno steht für jeden eigenen Text, in dem ein Kind aus Unsicherheit immer wieder das Nomen schreibt. An ihr lässt sich beides zeigen: Ersetzen macht den Text flüssiger, und zu viel Ersetzen macht ihn unverständlich, hier weil Hund und Ball beide „der“ sind.",
+   "gegenwart": "In Erlebnisgeschichten einer vierten Klasse kann derselbe Name in jedem Satz stehen oder plötzlich nur noch „er“, obwohl zwei Jungen vorkommen. Beim mündlichen Erzählen fragen Zuhörer dann „Wer denn jetzt?“. Beim Schreiben fragt niemand, deshalb muss das Kind selbst so lesen.",
+   "zukunft": "In Klasse 5 kommen Possessiv-, Demonstrativ- und Relativpronomen hinzu, die alle auf ein Wort zurückverweisen. Auch beim Lesen längerer Sachtexte muss man diese Verweise verfolgen. Die Frage „Für welches Wort steht das?“ trägt für alle.",
+   "struktur": "Ein Pronomen hat keinen eigenen Inhalt, es holt ihn vom Bezugswort. Die Form richtet sich nach Geschlecht, Zahl und Fall dieses Wortes. Eindeutig ist der Bezug nur, wenn im Zusammenhang genau ein passendes Wort infrage kommt. Deshalb hängen Abwechslung und Verständlichkeit gegeneinander ab.",
+   "zugang": "Der Vorlesetext klingt so übertrieben, dass die Kinder ihn selbst reparieren wollen. Die Reparatur führt sofort in eine Sackgasse mit zweimal „sie“. In der Szene mit Ball zeigen alle gleichzeitig auf ein Kind und sehen, dass sie verschieden entschieden haben.",
+   "reduktion": "Ausgewählt sind die Personalpronomen der dritten Person und dazu ihr und ihre als Besitzwörter, weil Geschichten fast nur diese brauchen. Fälle werden als Formen gebraucht, aber nicht bestimmt. Demonstrativ- und Relativpronomen bleiben weg. Dass „Passen zwei Nomen, bleibt der Name“ eine Faustregel ist, stimmt: Manchmal klärt auch der Sinn den Bezug.",
+   "methodik": "Das Problem der Uneindeutigkeit kommt vor dem Schreiben, sonst ersetzen viele Kinder einfach jedes Nomen und halten das für richtig. Erst wird allein überarbeitet, weil jedes Kind selbst entscheiden soll, dann liest es vor, weil man beim Hören fehlende Bezüge eher merkt als beim stillen Lesen der eigenen Sätze. Der Lückentext am Anfang des Blattes sichert die Formen, ehe die freie Entscheidung folgt.",
+   "diff": "Alle klären den unklaren Satz und überarbeiten die Geschichte. Basis hat das Pronomenplakat, unterstrichene Wiederholungen und nur drei Sätze. Erweitert nutzt ihn, ihr und ihre, begründet stehen gebliebene Nomen und schreibt einen eigenen unklaren Satz. Wer nach drei Minuten bei Aufgabe 1 noch zwischen er und es schwankt, bekommt zuerst die Artikelfrage und die unterstrichenen Sätze.",
+   "schwierig": "Kinder ersetzen jedes Nomen: den Satz laut vorlesen und fragen, wen das Kind meint. „Es“ steht für den Ball, weil er ein Ding ist: nach dem Artikel fragen, der Ball ist „er“. „Sie“ für Pia und „sie“ für mehrere werden verwechselt: auf das Verb zeigen, sie lacht oder sie lachen."
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Wer ist er?“ für jedes Kind drucken",
+    "tage": 1
+   },
+   {
+    "t": "Schilder Tim und Paul sowie das Pronomenplakat drucken und aufhängen bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Brille ohne Wert und einen Softball bereitlegen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -329,7 +474,7 @@
    "name": "Wer ist er?",
    "s": {
     "titel": "Wer ist er?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -370,11 +515,19 @@
     },
     {
      "anw": "Überarbeite die Geschichte. Ersetze manche Wörter durch er, ihn, ihr oder ihre. Prüfe, ob man weiß, wer gemeint ist.",
-     "loesung": "Pia hat einen Hund. Er heißt Bruno und mag den Ball. Pia wirft ihn, und Bruno holt ihn. Dann gibt er ihr den Ball. Er hört gern ihre Stimme.",
+     "loesung": "Pia hat einen Hund. Er heißt Bruno und mag den Ball. Pia wirft den Ball, und Bruno holt ihn. Dann gibt er ihr den Ball. Er hört gern ihre Stimme.",
      "niveau": 3,
-     "z": 5,
+     "z": 6,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe selbst einen Satz, bei dem man nicht weiß, wer mit er gemeint ist. Verbessere ihn.",
+     "loesung": "Zum Beispiel: Ben ruft Ali, als er losläuft. Klar: Ben ruft Ali, als Ali losläuft.",
+     "niveau": 3,
+     "z": 3,
+     "lin": ""
     }
    ]
   }

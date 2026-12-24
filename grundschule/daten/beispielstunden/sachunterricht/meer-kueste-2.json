@@ -108,15 +108,15 @@
   }
  ],
  "plan": {
-  "grobziel": "an Modellen erschließen und einschätzen, wie und warum Anlagen und Dünen die Küste vor dem Meer schützen",
+  "grobziel": "Sich mit Sturmfluten und ihren Folgen auseinandersetzen und am Modell einschätzen, wie Deich, Düne und Wellenbrecher die Küste schützen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "pr-geo-tb2",
-    "t": "an Beispielen aus der eigenen Umgebung erschließen, darlegen und einschätzen, wie und warum verschiedene Einrichtungen und Anlagen im Raum angeordnet sind, und welche Bedeutung sie haben (z.B. Verkehrsverbindungen, Schulen, Einkaufsmöglichkeiten oder Freizeitanlagen)"
+    "id": "th26-s-7",
+    "t": "sich mit extremen Wettererscheinungen und ihren möglichen Folgen auseinandersetzen"
    }
   },
   "kinderziel": "Heute bauen wir Küstenschutz und prüfen, was eine Sturmflut aushält.",
@@ -220,8 +220,9 @@
       "name": "Vorführwanne mit Sand, 2 Bauklötzen, Wellenbrett, Gießkanne"
      },
      {
-      "typ": "frei",
-      "name": "4 Wortkarten"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten Küstenschutz"
      }
     ],
     "kommentar": "Die ungeschützte Küste ist der Vergleich für alle Bauten. Sie erzeugt die Frage, ohne die der Versuch nur Sandspielen wäre."
@@ -239,7 +240,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt die Gruppenkarten aus und liest die Testregeln vor: gleiche Sandmenge, gleiche Wasserstände, zehn Wellen, ein Schlag pro Sekunde.\nFragt: „Warum bekommen alle gleich viel Sand?“\nLässt jedes Kind kurz für sich überlegen, dann zeichnet die Gruppe den Plan in die linke Zeichenfläche.\nVerteilt die Rollen: Baumeisterin oder Baumeister, Wellenmacher, Messer, Schreiber.",
+    "lehrer": "Teilt die Gruppenkarten aus und liest die Testregeln vor: gleiche Sandmenge, gleiche Wasserstände, zehn Wellen, ein Schlag pro Sekunde.\nFragt: „Warum bekommen alle gleich viel Sand?“\nLässt jedes Kind kurz für sich überlegen, dann zeichnet die Gruppe den Plan in die linke Zeichenfläche.\nVerteilt die Rollenkarten: Baumeister, Wellenmacher, Messkind, Schreiber.",
     "kinder": "Lesen ihre Karte mit.\nBegründen: „Sonst gewinnt einfach der größte Haufen.“\nÜberlegen, vergleichen und zeichnen den Querschnitt.\nVerteilen die Rollen.",
     "medien": [
      {
@@ -247,8 +248,14 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Gruppenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
      }
     ],
     "kommentar": "Zeichnen vor dem Bauen zwingt dazu, sich auf Form und Ort festzulegen. Gleiche Sandmenge macht aus Höhe und Breite eine echte Entscheidung.",
@@ -260,6 +267,16 @@
      "Fertig, wenn die linke Zeichnung steht und jedes Kind eine Rolle hat.",
      "Sagt in einem Satz, was euer Schutz aufhalten soll.",
      "Deich-Forscherblatt, Zeichnung vorher"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppen 1 und 3 zeichnen nach der genauen Beschreibung auf ihrer Karte: flacher Deich oder Düne ohne Gras. Die Gruppen 2 und 4 verfahren ebenso mit steilem Deich und Grasdüne."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppen 5 und 6 verbinden zwei Schutzarten, schreiben auf, was jede leisten soll, und vermuten, welche Stelle zuerst nachgibt."
+     }
     ]
    },
    {
@@ -394,6 +411,16 @@
      {
       "typ": "frei",
       "name": "die sechs Wannen, Tafeltabelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten Küstenschutz"
      }
     ],
     "kommentar": "Erst der Vergleich zweier Bauten, die sich in einem Punkt unterscheiden, erlaubt eine Aussage. Die Frage nach dem Fehlenden hält Modell und Wirklichkeit auseinander."
@@ -414,19 +441,24 @@
      3,
      4
     ],
-    "lehrer": "Gibt jedem Kind einen Zettel: „Ein Ort an der Küste will sich schützen und hat wenig Platz. Was rätst du und warum?“\nLiest drei Zettel vor und lässt die anderen eine Schwäche des Rats nennen.\nSchließt: „Jeder Schutz hat Stärken und Schwächen.“",
+    "lehrer": "Gibt jedem Kind einen Zettel und hängt den Fall an: „Ein Ort an der Küste will sich schützen und hat wenig Platz. Was rätst du und warum?“\nLiest drei Zettel vor und lässt die anderen eine Schwäche des Rats nennen.\nSchließt: „Jeder Schutz hat Stärken und Schwächen.“",
     "kinder": "Schreiben zwei Sätze.\nNennen Vorschläge und Einwände, zum Beispiel: „Ein steiler Deich braucht weniger Platz, aber bei uns ist unten Sand weggerutscht.“\nGeben Zettel ab.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fall für das Exit-Ticket"
+     },
+     {
       "typ": "frei",
-      "name": "Zettel"
+      "name": "1 Zettel je Kind"
      }
     ],
     "kommentar": "Der neue Fall mit einer Einschränkung verlangt Abwägen statt eines Siegers. Die Zettel zeigen, wer mit einer Beobachtung begründet."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen) und zusätzlich für die Lehrkraft: 1 dichte Wanne etwa 60 mal 40 cm, mindestens 12 cm hoch, mit Folienstiftstrichen N (2 cm über dem Boden) und S (6 cm); 6 Liter feuchter Spielsand; 1 Wellenbrett (etwas schmaler als die Wanne); 2 Bauklötze als Häuser\nJe Gruppe: 1 Lineal, 1 Messbecher, 1 Gießkanne mit Wasser, 1 Schöpfbecher, Eimer, Lappen, Handtücher, 1 Deich-Forscherblatt, 1 Gruppenkarte, 1 Liter Sand zum Ausbessern\nFür Gruppe 4: etwa 8 Grasbüschel mit Wurzeln; für Gruppe 5: etwa 10 faustkleine Steine; für Gruppe 6 von beidem ein Vorrat\nGruppenkarten, Aufschrift:\n– 1 „Flacher Deich: unten etwa 20 cm breit, oben schmal, beide Seiten sanft.“\n– 2 „Steiler Deich: unten etwa 12 cm breit, so hoch wie möglich.“\n– 3 „Düne ohne Bewuchs: ein breiter, weicher Sandhügel, nicht glatt gestrichen.“\n– 4 „Düne mit Gras: wie Gruppe 3, dann die Grasbüschel mit den Wurzeln tief eindrücken.“\n– 5 „Steiler Deich wie Gruppe 2, davor im Wasser eine Steinreihe als Wellenbrecher.“\n– 6 „Eure Küste: Verbindet zwei Schutzarten. Schreibt auf, was jede leisten soll.“\nLehrkraft: 1 Gießkanne, 4 Wortkarten Deich, Düne, Insel, Buhne; Zettel je Kind; Timer; Tafel; Plane für den Boden",
-  "notizen": "Didaktischer Schwerpunkt\n– Natürlicher und gebauter Schutz bewahren Küsten, jede Bauweise hat Stärken und Schwächen. Wattleben bleibt außen vor.\n– Die Ergebnisse stehen nicht vorher fest. Es gilt, was in der Wanne geschieht.\nVorher ausprobieren\n– Mit Wanne, Sand und Brett üben. Klappen muss: Die ungeschützte Küste wird nach zehn Wellen bei S sichtbar abgetragen, und ein Deich hält deutlich länger.\n– Bricht alles sofort weg: sanftere Wellen. Passiert nichts: Schlag etwas weiter führen. Die Einstellung dann für alle gleich vorgeben.\nWellenschlag\n– Brett am Meerende senkrecht ins Wasser stellen, eine Handbreit vor und zurück, ein Schlag pro Sekunde, nicht bis zum Sand.\nErwartete Antworten\n– Warum gleich viel Sand: damit der Vergleich fair ist.\n– Voll- und Neumond: Sonne, Erde und Mond stehen in einer Linie, die Wasserstände sind besonders hoch.\n– Was fehlt: Gezeiten, die von allein kommen, Sturm, viel Zeit, echte Größe.\nTafelbild\n– Überschrift: Wie schützt man die Küste?\n– Tabelle: Bauweise | hielt | Platz | natürlich oder gebaut\n– Merksatz: Jeder Küstenschutz hat Stärken und Schwächen.\nDifferenzierung\n– Basis (Gruppen 1 und 3): klare Bauvorgabe, Messtabelle, Aufgaben 1 und 2 mit Satzanfängen.\n– Erweitert (Gruppen 5 und 6): zwei Schutzarten verbinden, Aufgabe 3 zum Mond.\n– In jeder Gruppe wechseln Wellenmachen und Messen beim zweiten Test.\nSicherheit\n– Plane auslegen, Wasser auf dem Boden sofort aufwischen. Keine Steckdosen an den Versuchstischen.\n– Volle Wannen nicht tragen, nach der Stunde erst das Wasser abschöpfen. Sand nicht in den Ausguss.\n– Nach dem Bauen Hände waschen; Kinder mit offenen Wunden an den Händen arbeiten mit Handschuhen.\nWenn die Zeit knapp wird\n– Beim 1. Test nur S messen. Zeichnung nachher weglassen, stattdessen ein Foto.\n– Die Konferenz auf die drei Paarvergleiche beschränken.",
+  "material": "Je Gruppe (6) und für die Lehrkraft: 1 dichte Wanne (etwa 60 mal 40 cm, mindestens 12 cm hoch), 6 Liter feuchter Spielsand, 1 Wellenbrett, 2 Bauklötze als Häuser, 1 Lineal, 1 Messbecher, 1 Gießkanne, 1 Schöpfbecher, Eimer, Lappen\nZum Ausbessern je 1 Liter Sand, 8 Grasbüschel mit Wurzeln, 10 faustkleine Steine\nLehrkraft: Plane, Tafel, Zettel je Kind, Timer; für die Reserve 3 Grasbüschel",
+  "notizen": "Plan B\n– Sand bricht sofort weg: sanftere Wellen für alle. Nichts passiert: Schlag etwas weiter führen.\n– Zeit knapp: Beim ersten Test nur S messen, die zweite Zeichnung durch ein Foto ersetzen, in der Konferenz drei Paarvergleiche: flach und steil, Düne mit und ohne Gras, steil mit und ohne Steine.\nWellenschlag\n– Brett am Meerende senkrecht ins Wasser, eine Handbreit vor und zurück, ein Schlag pro Sekunde, nicht bis zum Sand.\nSicherheit und Organisation\n– Volle Wannen nicht tragen, nach der Stunde erst Wasser abschöpfen. Kein Sand in den Ausguss.\n– Keine Steckdosen an den Versuchstischen, Wasser am Boden sofort aufwischen.\n– Nach dem Bauen Hände waschen, bei offenen Wunden Handschuhe.",
   "sachanalyse": "Schutz der Küste\n– Das Meer trägt Sand und Boden ab; Klimakrise und steigender Meeresspiegel verstärken das [[gwf 37–39]]\n– Natürlichen Schutz bieten Dünen mit Strandhafer und Inseln als Wellenbrecher [[gwf 37–39]]\n– Menschen bauen Deiche, Buhnen als Wellenbrecher, Lahnungen zur Landgewinnung sowie Siele und Schöpfwerke, die das Hinterland entwässern [[gwf 37–39]]\n– Menschen spülen auch Sand auf; ohne solche Maßnahmen gäbe es Sylt in seiner heutigen Form nicht mehr [[gwf 37–39]]\nDünen\n– Der weit verzweigte Wurzelbereich des Strandhafers festigt den Sand, seine Horste halten Flugsand zurück, so wächst die Düne [[tpw 40]]\n– Strandhafer verträgt es, überschüttet zu werden, und bildet neue Wurzeln [[tpw 40]]\n– Weil Trampelpfade die Pflanzendecke zerstören, dürfen Dünen in der Regel nicht betreten werden [[tpw 41]]\nHohe Wasserstände\n– Stehen Sonne, Erde und Mond in einer Linie, bei Voll- und Neumond, gibt es besonders hohe und niedrige Wasserstände [[nlpgez]] [[gwf 43]]\n– Der Höhenunterschied zwischen Niedrig- und Hochwasser heißt Tidenhub [[dsagez]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass an der Nordsee das Wasser im Wechsel von Ebbe und Flut fällt und steigt. Sie haben Erfahrung mit Sand und Wasser und können mit dem Lineal in Zentimetern messen. Wie Menschen und Natur eine Küste schützen, ist vielen noch nicht bekannt.",
   "lv": {
@@ -491,6 +523,205 @@
    "Der Schüler kann in der Wanne mit gleichen Wasserständen und zehn Wellen fair und genau die Wirkung des Küstenschutzes prüfen.",
    "Der Schüler kann nach dem Test am eigenen Modell und an den Nachbarmodellen mit einer Beobachtung belegt Stärken und Schwächen von Bauweisen begründen.",
    "Der Schüler kann an den Wannen und an der Tafeltabelle richtig Schutzarten der Küste in natürliche und von Menschen gebaute ordnen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Weg durch die Düne",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Baut in der Vorführwanne eine kleine Düne mit Gras. Zieht mit zwei Fingern einen Weg quer durch sie und entfernt dort die Büschel.\nFragt: „Was wird bei Sturmflut passieren?“\nSchiebt zehn Wellen bei S und fragt: „Warum darf man echte Dünen oft nicht betreten?“",
+   "kinder": "Vermuten: „Das Wasser läuft durch den Weg.“\nBeobachten, wo zuerst Sand fehlt.\nErklären: „Ohne Pflanzen hält der Sand schlechter. Darum sollen wir nicht durch die Dünen laufen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Vorführwanne, feuchter Sand, 3 Grasbüschel, Wellenbrett"
+    }
+   ],
+   "kommentar": "Die Reserve überträgt den Versuch auf das eigene Verhalten im Urlaub. Sie lohnt sich nur, wenn der Weg vorher ausprobiert wurde und die Konferenz zügig war."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gruppenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Flacher Deich: unten etwa 20 cm breit, oben schmal. Beide Seiten sanft.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Steiler Deich: unten etwa 12 cm breit. So hoch wie möglich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Düne ohne Bewuchs: breiter, weicher Sandhügel. Nicht glatt streichen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Düne mit Gras: erst wie Karte 3, dann Grasbüschel tief eindrücken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Steiler Deich, davor im Wasser eine Steinreihe als Wellenbrecher.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Eure Küste: Verbindet zwei Schutzarten. Schreibt auf, was jede leisten soll.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Baumeister: formt mit und prüft den Plan.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Wellenmacher: macht zehn gleiche Wellen.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Messkind: misst die Höhe mit dem Lineal.",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Schreiber: trägt in die Tabelle ein.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten Küstenschutz",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Deich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Düne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Insel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Buhne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lahnung",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Siel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sand aufspülen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Wie schützt man die Küste?\nBauweise | hielt | brauchte Platz | natürlich oder gebaut\nMerksatz: Jeder Küstenschutz hat Stärken und Schwächen.\n\nErwartet: gleich viel Sand, damit der Vergleich fair ist.\nVoll- und Neumond: Sonne, Erde und Mond stehen in einer Linie, die Wasserstände sind besonders hoch.\nWas der Wanne fehlt: Gezeiten von selbst, Sturm, viel Zeit, echte Größe."
+   },
+   {
+    "id": "k5",
+    "name": "Fall für das Exit-Ticket",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ein Ort an der Küste hat wenig Platz. Was rätst du und warum?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die sechs Sandbauten stehen für die Frage, wie Menschen und Natur eine Küste vor Wasser und Wellen schützen. Am Vergleich wird sichtbar, dass es keine beste Lösung für alles gibt, sondern Vor- und Nachteile. Dieses Abwägen passt auch auf Hochwasserschutz an Flüssen.",
+   "gegenwart": "Deiche und Dünen kennen manche Kinder vom Urlaub an der Nordsee, andere aus Nachrichten über Sturmfluten. Beim Spielen am Strand haben viele schon erlebt, dass die Welle eine Sandburg wegnimmt.",
+   "zukunft": "Der faire Vergleich mit gleicher Menge und gleicher Belastung wird in jedem späteren Versuch gebraucht. Das Abwägen von Schutz, Platz und Natur bereitet Diskussionen über Klima und Meeresspiegel vor.",
+   "struktur": "Wellen und hoher Wasserstand greifen die Küste an. Form, Breite, Bewuchs und Hindernisse davor verändern, wie viel Sand sie fortnehmen. Ein breiter flacher Deich lässt Wellen auslaufen, braucht aber Platz, ein steiler spart Platz. Ob er eher nachgibt, prüfen die Kinder selbst.",
+   "zugang": "Die ungeschützte Wanne zeigt das Problem ohne Worte. Danach bauen die Kinder selbst und sehen an ihrem eigenen Werk, was passiert. So entsteht die Frage nach dem Warum aus der Beobachtung.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass Menschen Landschaften gestalten, um sich zu schützen, und dabei Vor- und Nachteile abwägen müssen. Die Kinder erfahren sich als Forschende, deren Belege mehr zählen als die eigene Lieblingsidee.",
+   "reduktion": "Das Modell zeigt nur Sand, Wasser und Wellen. Gezeiten, Sturm, Salz, Wurzeln über Jahre und die Größe echter Deiche fehlen und werden ausdrücklich benannt. Siele, Schöpfwerke und Lahnungen werden nur genannt. Die Vereinfachung bleibt richtig, weil es um den Vergleich der Bauformen geht.",
+   "lernaufgabe": "„Baut einen Schutz, der eure Häuser bei Sturmflut bewahrt, und prüft ihn mit zehn Wellen.“ Die Aufgabe hat ein sichtbares Ziel und lässt verschiedene Lösungen zu. Erst das Nachmessen zwingt dazu, das Ergebnis zu erklären und zu verbessern.",
+   "methodik": "Planen vor dem Bauen legt jede Gruppe fest, so wird der Test ein Prüfen statt ein Basteln. Gleiche Sandmenge und gleiche Wellen machen die Wannen vergleichbar. Die Verbesserung mit nur einer Änderung zeigt, woran ein Unterschied liegt. Die Konferenz folgt erst danach, damit sie auf eigene Werte zurückgreift.",
+   "diff": "Alle planen, bauen, testen und berichten. Basis baut nach genauer Vorgabe und schreibt mit Satzanfängen Stärke und Schwäche. Erweitert verbindet Schutzarten und erklärt die Mondfrage. Die Lehrkraft gibt die offene Karte einer Gruppe, die beim Planen begründen und sich einigen kann.",
+   "schwierig": "Kinder denken, der höchste Haufen sei der beste: die gleiche Sandmenge und die Fußbreite vergleichen. Wellen werden heftig und ungleich: laut mitzählen und den Schlag vormachen. Ein Modell, das hält, gilt als Beweis für echte Deiche: fragen, was der Wanne fehlt.",
+   "momente": "Beim Planen: Nennt die Gruppe, was ihr Schutz aufhalten soll? Beim Test: Zählt das Kind und misst an derselben Stelle? In der Konferenz: Stützt es eine Stärke oder Schwäche auf eine Beobachtung oder nur auf die Bauweise?"
+  },
+  "vorher": [
+   {
+    "t": "Mit Wanne, Sand und Wellenbrett üben: Die ungeschützte Küste muss nach zehn Wellen bei S sichtbar abgetragen sein, ein Deich deutlich länger halten. Den Weg durch die Düne mitprüfen.",
+    "tage": 7
+   },
+   {
+    "t": "7 dichte Wannen, Spielsand, Grasbüschel mit Wurzeln und Steine besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Strich N (2 cm) und S (6 cm) mit Folienstift in jede Wanne zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Blatt je Gruppe drucken",
+    "tage": 1
+   },
+   {
+    "t": "Sand anfeuchten, Plane auslegen",
+    "tage": 0
+   }
   ]
  }
 }

@@ -63,8 +63,8 @@
     ],
     "diff": {
      "an": true,
-     "basis": "bei sechs vorgegebenen Meldungen mit Ankreuzen oder Eintragen",
-     "erw": "mit eigenen Beispielen für beide Fälle"
+     "basis": "bei den ersten vier Meldungen mit mündlichem Grund",
+     "erw": "bei allen Meldungen und mit je einem eigenen Beispiel"
     }
    },
    {
@@ -114,7 +114,7 @@
   "phasen": [
    {
     "phase": "Einstieg: Die Schlagzeile",
-    "min": 7,
+    "min": 6,
     "soz": [
      "kl"
     ],
@@ -126,7 +126,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hängt die Schlagzeile an: „Rund 300 Kinder beim Sportfest“.\nLässt drei Kinder Karten vorlesen: „Es waren 297.“ „Nein, 340.“ „Ich habe 251 gezählt.“\nFragt: „Wer kann recht haben?“ Gibt Zeit zum Flüstern.\nSchreibt die Meinungen an, ohne zu entscheiden.",
+    "lehrer": "Hängt die Schlagzeile an: „Rund 300 Kinder beim Sportfest“.\nLässt drei Kinder die Behauptungen vorlesen: „Es waren 297.“ „Nein, 340.“ „Ich zählte 251.“\nFragt: „Wer kann recht haben?“ Gibt Zeit zum Flüstern.\nSchreibt die Meinungen an, ohne zu entscheiden, und nennt das Ziel: „Wir finden heraus, was hinter rund steckt.“",
     "kinder": "Überlegen zu zweit: „Nur 297, das ist am nächsten.“ „Vielleicht alle.“\nStimmen ab und geben einen Grund an.",
     "medien": [
      {
@@ -135,7 +135,7 @@
       "name": "Schlagzeile und Behauptungen"
      }
     ],
-    "kommentar": "Drei Zahlen, die sich stark unterscheiden, erzeugen Widerspruch. Er lässt sich nur klären, wenn man weiß, worauf gerundet wurde."
+    "kommentar": "Drei weit auseinanderliegende Zahlen erzeugen Streit. Er lässt sich nur klären, wenn man weiß, worauf gerundet wurde."
    },
    {
     "phase": "Wer passt in „rund 300“?",
@@ -169,7 +169,7 @@
       "name": "Tafelbild und Lösungen"
      }
     ],
-    "kommentar": "Vom gerundeten Wert rückwärts zum Bereich zu denken, zeigt, was eine Näherung verschweigt. Die Randzahlen klären die Rundungsregel.",
+    "kommentar": "Vom gerundeten Wert rückwärts zum Bereich zu denken, zeigt, was eine Näherung verschweigt. An den Randzahlen wird die Rundungsregel geprüft.",
     "auftrag": [
      "12 Minuten",
      "Finde alle Zahlen, die zur Meldung passen.",
@@ -212,7 +212,7 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Die Kinder prüfen, wozu eine Zahl gebraucht wird. So wird Runden eine Entscheidung und nicht nur ein Verfahren.",
+    "kommentar": "Die Kinder prüfen, wozu eine Zahl gebraucht wird. So wird Runden zu einer Entscheidung und bleibt nicht nur ein Verfahren.",
     "auftrag": [
      "8 Minuten",
      "Entscheidet: genau oder ungefähr? Schreibt einen Grund.",
@@ -235,7 +235,7 @@
    },
    {
     "phase": "Unsere Zeitungsseite",
-    "min": 10,
+    "min": 11,
     "soz": [
      "pa"
     ],
@@ -248,8 +248,8 @@
      3,
      4
     ],
-    "lehrer": "Teilt die Seite „Unsere Meldung“ und die Meldungskarten aus.\nSagt: „Schreibt eine kurze Meldung mit ‚rund‘. In den Faktenkasten kommen genaue Zahl, Rundungsstelle, kleinste und größte mögliche Zahl.“\nNach 7 Minuten: „Tauscht mit dem Nachbarpaar und prüft die Ränder.“",
-    "kinder": "Schreiben zum Beispiel: „Rund 500 Laufrunden beim Sponsorenlauf!“\nFüllen den Faktenkasten aus: 468, Hunderter, 450, 549.\nPrüfen beim Nachbarpaar: „Ist 549 noch rund 500? Und 550?“",
+    "lehrer": "Teilt die Seite „Unsere Meldung“ und die Meldungskarten aus.\nSagt: „Schreibt eine kurze Meldung mit ‚rund‘. In den Faktenkasten kommen genaue Zahl, Rundungsstelle, gerundete Zahl, kleinste und größte mögliche Zahl.“\nNach 8 Minuten: „Tauscht mit dem Nachbarpaar und prüft die Ränder.“",
+    "kinder": "Schreiben zum Beispiel: „Rund 500 Runden beim Sponsorenlauf!“\nFüllen den Faktenkasten aus: 468, Hunderter, 500, 450, 549.\nPrüfen beim Nachbarpaar: „Ist 549 noch rund 500? Und 550?“",
     "medien": [
      {
       "typ": "blatt",
@@ -261,13 +261,13 @@
       "name": "Meldungskarten"
      }
     ],
-    "kommentar": "Im eigenen Text wird die Näherung gebildet und im Faktenkasten rückwärts gedeutet. Das Nachbarpaar übernimmt die Rolle der Faktenprüfung.",
+    "kommentar": "Im eigenen Text wird die Näherung gebildet und im Faktenkasten rückwärts gedeutet. Das Nachbarpaar prüft die Ränder wie eine Redaktion vor dem Druck.",
     "auftrag": [
-     "10 Minuten",
+     "11 Minuten",
      "Schreibt eine Meldung und füllt den Faktenkasten aus.",
      "Zu zweit, dann Tausch mit einem Paar",
      "Zahlenstrahl auf dem Redaktionsbogen",
-     "Fertig, wenn das Nachbarpaar unterschrieben hat.",
+     "Fertig, wenn das Nachbarpaar geprüft hat.",
      "Faktenprüfung durch das Nachbarpaar",
      "Seite „Unsere Meldung“"
     ],
@@ -297,8 +297,8 @@
      1,
      2
     ],
-    "lehrer": "Lässt zwei Paare ihre Schlagzeile lesen, die anderen nennen eine mögliche genaue Zahl.\nKehrt zum Einstieg zurück: „297, 340, 251: Wer hat recht?“ Ergänzt: „Und 351?“\nFragt: „Was würdest du die Zeitung fragen?“",
-    "kinder": "Raten mögliche Zahlen und prüfen mit dem Bereich.\nSagen: „Alle drei können recht haben, 351 nicht.“\nFragen zurück: „Habt ihr auf Zehner oder Hunderter gerundet?“",
+    "lehrer": "Lässt zwei Paare ihre Schlagzeile lesen, die anderen nennen eine mögliche genaue Zahl.\nKehrt zum Einstieg zurück: „297, 340, 251: Wer kann recht haben?“ Ergänzt: „Und 351?“\nFragt: „Was würdest du die Zeitung fragen?“",
+    "kinder": "Nennen mögliche Zahlen und prüfen sie am Bereich.\nSagen: „Auf Hunderter gerundet können alle drei stimmen, 351 nicht.“\nFragen zurück: „Habt ihr auf Zehner oder auf Hunderter gerundet?“",
     "medien": [
      {
       "typ": "karten",
@@ -313,9 +313,9 @@
     "kommentar": "Die Ausgangsfrage wird beantwortet. Die Rückfrage an die Zeitung zeigt, dass zu einer runden Zahl die Rundungsstelle gehört."
    }
   ],
-  "material": "Je Kind: Redaktionsbogen, farbiger Stift, Bleistift\nJe Paar: Seite „Unsere Meldung“\nLehrkraft: Tafel für den Rechenstrich, Magnete",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Hinter einer gerundeten Zahl steckt ein ganzer Bereich genauer Zahlen.\n– Die Kinder denken rückwärts, vom gerundeten Wert zu den möglichen Zahlen.\n– Erwartete Schwierigkeit: Der Bereich wird nur nach oben oder bis 350 gedacht. Randzahlen einzeln runden lassen.\nDifferenzierung\n– Basis: Runden auf Zehner am Strahl mit allen Zahlen, Meldungskarte.\n– Erweitert: Zehner und Hunderter vergleichen, eigene Zahl und begründete Rundungsstelle.\n– Frühe Paare schreiben eine zweite Meldung, die bewusst eine genaue Zahl braucht.\nPlan B\n– Ist der Faktenkasten zu schwer, die Zahl 468 gemeinsam durchspielen.\nWenn die Zeit knapp wird\n– Die Meldung besteht nur aus der Überschrift, der Faktenkasten bleibt.",
-  "sachanalyse": "Runden\n– Beim schematischen Runden wird ab 5 aufgerundet und bis 4 abgerundet [[pkemhuew]]\n– Im Alltag ist eine genaue Zahl nicht immer nötig, möglich oder sinnvoll [[pkemhuew]]\n– Fehler entstehen zum Beispiel durch falsch angewandte Rundungsregeln [[pkemhuew]]\n– Sachsituationen lassen sich begründet sortieren: Überschlag genügt oder genaue Rechnung nötig [[pkepkueu]]\nOrientierung im Zahlenraum\n– Zur Orientierung gehören die Nachbarzehner und Nachbarhunderter einer Zahl [[pkbormio 1]]\n– Am leeren Zahlenstrahl lassen sich Abstände nur ungenau ermitteln [[pkbkzs 2]]\n– Orientierungszahlen wie Mitte, Anfangs- und Endzahl helfen beim Einordnen [[pkbkzs 2]]\n– Nachbarzahlen über einen Stellenwertübergang werden öfter falsch notiert [[pkbor1000 7]]",
+  "material": "Je Kind: Redaktionsbogen, 1 farbiger Stift, Bleistift\nJe Paar: Seite „Unsere Meldung“\nLehrkraft: Tafel für den Rechenstrich, 4 Magnete",
+  "notizen": "Plan B\n– Ist der Faktenkasten zu schwer, die Zahl 468 gemeinsam durchspielen.\n– Wird der Bereich nur nach unten oder bis 350 gedacht, die Randzahlen 249, 250, 349 und 350 einzeln runden lassen.\n\nErwartete Ergebnisse\n– „Rund 300“: auf Hunderter 250 bis 349, auf Zehner 295 bis 304.\n– Im Faktenkasten passen die gerundete Zahl und beide Ränder zur Rundungsstelle.\n\nOrganisation\n– 12 Paare, jede der 4 Meldungskarten liegt dreimal vor. Nachbarpaare mit verschiedenen Karten setzen.\n– Frühe Paare schreiben eine zweite Meldung, in der eine genaue Zahl nötig ist.\n\nWenn die Zeit knapp wird\n– Die Meldung besteht nur aus der Überschrift, der Faktenkasten bleibt.",
+  "sachanalyse": "Runden\n– Beim schematischen Runden wird ab 5 aufgerundet und bis 4 abgerundet [[pkemhuew]]\n– Im Alltag ist eine genaue Zahl nicht immer nötig, möglich oder sinnvoll [[pkemhuew]]\n– Fehler entstehen zum Beispiel durch falsch angewandte Rundungsregeln [[pkemhuew]]\n– Sachsituationen lassen sich begründet sortieren: Überschlag genügt oder genaue Rechnung nötig [[pkepkueu]]\nOrientierung im Zahlenraum\n– Zur Orientierung gehören die Nachbarzehner und Nachbarhunderter einer Zahl [[pkbormio 1]]\n– Am leeren Zahlenstrahl lassen sich Abstände nur ungenau ermitteln [[pkbkzs 2]]\n– Orientierungszahlen wie Mitte, Anfangs- und Endzahl helfen beim Einordnen [[pkbkzs 2]]\n– Nachbarzahlen über einen Stellenwertübergang werden mitunter nicht oder falsch notiert [[pkbor1000 7]]",
   "lernvoraussetzungen": "Die Kinder orientieren sich im Zahlenraum bis 1000, lesen den Zahlenstrahl und haben das Runden auf Zehner und Hunderter kennengelernt.",
   "lv": {
    "vw": [
@@ -413,7 +413,7 @@
       "bild": ""
      },
      {
-      "v": "Ich habe 251 gezählt.",
+      "v": "Ich zählte 251.",
       "r": "",
       "bild": ""
      }
@@ -423,7 +423,7 @@
     "id": "k2",
     "name": "Tafelbild und Lösungen",
     "art": "text",
-    "text": "Auf Hunderter gerundet 300: 250 bis 349\nAuf Zehner gerundet 300: 295 bis 304\nAuf Zehner gerundet 40: 35 bis 44\nRegel: Bis 4 abrunden, ab 5 aufrunden.\n\nGenau: Telefonnummer, Wechselgeld, Hausnummer\nUngefähr: Zuschauer, Kilometer bis zum Meer, Bäume im Wald\n\nMeldungskarten:\n468: rund 500 (450 bis 549)\n735: rund 700 (650 bis 749)\n614: rund 600 (550 bis 649)\n889: rund 900 (850 bis 949)"
+    "text": "Auf Hunderter gerundet 300: 250 bis 349\nAuf Zehner gerundet 300: 295 bis 304\nAuf Zehner gerundet 40: 35 bis 44\nRegel: Bis 4 abrunden, ab 5 aufrunden.\n\nGenau: Telefonnummer, Wechselgeld, Hausnummer\nUngefähr: Zuschauer, Kilometer bis zum Meer, Bäume im Wald\n\nMeldungskarten:\n468: rund 500 (450 bis 549)\n735: rund 700 (650 bis 749)\n614: rund 600 (550 bis 649)\n889: rund 900 (850 bis 949)\n\nReserve: Auf Hunderter gerundet nicht sicher (bis 349). Auf Zehner gerundet sicher (bis 304)."
    },
    {
     "id": "k3",
@@ -455,7 +455,41 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Passen sicher alle hinein?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Schreibt an: „In die Turnhalle dürfen 320 Kinder. Die Zeitung schreibt: Rund 300 Kinder kommen.“ Fragt: „Passen sicher alle hinein?“\nErgänzt danach: „Jetzt wurde auf Zehner gerundet. Was ändert sich?“",
+   "kinder": "Prüfen die größte mögliche Zahl: „Auf Hunderter gerundet können es 349 sein. Das ist nicht sicher.“\nBeim zweiten Mal: „Auf Zehner gerundet sind es höchstens 304. Alle passen hinein.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel und Kreide"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Zeitungsseiten früh fertig sind. Der Bereich wird jetzt für eine Entscheidung gebraucht, und die Rundungsstelle entscheidet mit."
+  },
+  "dida": {
+   "exemplar": "„Rund 300“ steht für jede gerundete Angabe: Sie nennt einen Wert und verschweigt, welche Zahl genau dahintersteht. Wer den Bereich von 250 bis 349 bestimmen kann, weiß, was eine solche Meldung sagt und was nicht. Der Vergleich mit dem Runden auf Zehner zeigt, dass dieselben Ziffern verschieden genau sein können.",
+   "gegenwart": "Drittklässler hören „ungefähr eine halbe Stunde“, „rund 20 Euro“ oder „etwa 100 Gäste“ und streiten, ob das stimmt. In der Schule erleben sie Sportfest, Sponsorenlauf und Sammelaktionen, über deren Ergebnisse berichtet wird. Dass eine Zeitung rundet, halten viele zunächst für einen Fehler.",
+   "zukunft": "Das Rückwärtsdenken vom gerundeten Wert braucht man später bei Messwerten, die immer nur so genau sind wie die kleinste Einheit. Beim Lesen von Diagrammen und Einwohnerzahlen in Klasse 4 hilft es, gerundete Größen nicht wörtlich zu nehmen. Auch der Überschlag beim Rechnen baut auf diesem Verständnis auf.",
+   "struktur": "Zu jeder gerundeten Zahl gehören zwei Ränder, die von der Rundungsstelle abhängen: Beim Runden auf Hunderter reicht der Bereich 50 nach unten und 49 nach oben, beim Runden auf Zehner nur 5 nach unten und 4 nach oben. Die Regel ab 5 aufrunden legt fest, wem die Mitte gehört. Ob man genau oder ungefähr angibt, hängt davon ab, wozu die Zahl gebraucht wird.",
+   "zugang": "Drei Behauptungen zu einer einzigen Schlagzeile machen den Widerspruch hörbar. Am Strahl wird jede mögliche Zahl angemalt, der Bereich bekommt so eine sichtbare Länge. Die Rolle der Redaktion gibt einen Grund, die eigene Angabe prüfen zu lassen.",
+   "reduktion": "Gerundet werden nur ganze Zahlen bis 1000 auf Zehner und Hunderter, damit die Ränder überschaubar bleiben. Das geschickte Runden und das Rechnen mit Näherungswerten bleiben weg. Dass 349 die größte Zahl ist, gilt, weil hier gezählte Kinder, Runden und Kastanien gemeint sind, die nur ganzzahlig vorkommen.",
+   "methodik": "Die Ränder werden zuerst zu zweit am Strahl gefunden und erst dann an der Tafel geklärt, weil gerade der Streit um 250 und 350 die Regel nötig macht. Die eigene Meldung folgt nach dem Sortieren, damit die Kinder wissen, dass nicht jede Zahl gerundet werden darf. Geprüft wird durch ein anderes Paar, das die Ränder neu nachrechnen muss.",
+   "diff": "Alle bestimmen mindestens einen Bereich, entscheiden bei Meldungen und schreiben eine eigene. Die Basis beginnt mit „rund 40“, bearbeitet vier Zeilen der Tabelle und nimmt eine Meldungskarte. Erweitert vergleicht Zehner und Hunderter, wählt eine eigene Zahl und begründet die Rundungsstelle. Die Lehrkraft entscheidet an Aufgabe 1: Wer 35 und 44 sicher findet, geht sofort zu Aufgabe 3 weiter.",
+   "schwierig": "Viele Kinder denken den Bereich nur unterhalb von 300; dann wird 340 gerundet und das Ergebnis angeschaut. Andere nehmen 350 noch mit, hier hilft die Regel an genau dieser Zahl. Im Faktenkasten wird die Rundungsstelle mit der gerundeten Zahl verwechselt, deshalb sagt das Paar erst „auf Hunderter“ und schreibt dann die 500."
+  }
  },
  "blaetter": [
   {
@@ -474,7 +508,7 @@
      "loesung": "35 bis 44",
      "niveau": 1,
      "z": 0,
-     "lin": "4"
+     "lin": "3"
     },
     {
      "typ": "bild",
@@ -491,7 +525,7 @@
      "loesung": "Kleinste Zahl 250, größte Zahl 349",
      "niveau": 2,
      "z": 1,
-     "lin": "4"
+     "lin": "3"
     },
     {
      "typ": "bild",
@@ -508,15 +542,15 @@
      "loesung": "295 bis 304",
      "niveau": 3,
      "z": 1,
-     "lin": "4"
+     "lin": "3"
     },
     {
      "typ": "aufgabe",
      "anw": "Warum ist das ein Unterschied?",
-     "loesung": "Je größer die Rundungsstelle, desto mehr Zahlen passen dazu.",
+     "loesung": "Beim Hunderter passen mehr Zahlen dazu.",
      "niveau": 3,
-     "z": 2,
-     "lin": "4"
+     "z": 1,
+     "lin": "3"
     },
     {
      "typ": "text",
@@ -567,7 +601,7 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 7,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -590,16 +624,16 @@
      "anw": "Schreibe eine Überschrift mit dem Wort „rund“.",
      "loesung": "Zum Beispiel: Rund 500 Laufrunden beim Sponsorenlauf!",
      "niveau": 1,
-     "z": 2,
-     "lin": "4"
+     "z": 1,
+     "lin": "3"
     },
     {
      "typ": "aufgabe",
      "anw": "Schreibe zwei oder drei Sätze dazu.",
      "loesung": "Zum Beispiel: Beim Sponsorenlauf waren alle mit dabei. Zusammen schafften sie rund 500 Runden.",
      "niveau": 2,
-     "z": 5,
-     "lin": "4"
+     "z": 3,
+     "lin": "3"
     },
     {
      "typ": "text",
@@ -620,8 +654,12 @@
        "[468]"
       ],
       [
-       "Gerundet auf Zehner oder Hunderter",
+       "Wir runden auf (Zehner oder Hunderter)",
        "[Hunderter]"
+      ],
+      [
+       "Gerundete Zahl",
+       "[500]"
       ],
       [
        "Kleinste mögliche Zahl",
@@ -632,10 +670,10 @@
        "[549]"
       ]
      ],
-     "zl": 5,
+     "zl": 6,
      "sp": 2,
      "kopf": true,
-     "zh": 12,
+     "zh": 9,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -646,8 +684,8 @@
      "anw": "Geprüft vom Nachbarpaar. Stimmt alles? Was habt ihr geändert?",
      "loesung": "Eigene Antwort",
      "niveau": 2,
-     "z": 3,
-     "lin": "4"
+     "z": 1,
+     "lin": "3"
     }
    ]
   }

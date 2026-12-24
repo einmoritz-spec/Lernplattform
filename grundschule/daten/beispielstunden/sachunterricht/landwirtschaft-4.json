@@ -132,7 +132,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Stellt einen Gummistiefel mit Erde in die Mitte und legt ein Kalenderblatt „Januar“ daneben. Wartet.\nLiest dann: „Draußen ist es kalt. Nichts wächst. Hat die Bäuerin jetzt Ferien?“\nLässt mit „Ja“ oder „Nein“ aufstellen und schreibt Gründe als Stichwörter an die Tafel.\nSagt: „Wir bauen eine Uhr für das Bauernjahr. Am Ende antworten wir noch einmal.“",
+    "lehrer": "Stellt einen Gummistiefel mit Erde in die Mitte und legt ein Kalenderblatt „Januar“ daneben. Wartet.\nSagt dann: „Auf diesem Hof gibt es Felder, Kühe und Hühner. Draußen ist es kalt, auf dem Feld wächst jetzt fast nichts. Hat die Bäuerin jetzt Ferien?“\nLässt mit „Ja“ oder „Nein“ aufstellen und schreibt Gründe als Stichwörter an die Tafel.\nSagt: „Wir bauen eine Uhr für das Bauernjahr. Am Ende antworten wir noch einmal.“",
     "kinder": "Beschreiben, was sie sehen.\nStellen sich zu „Ja“ oder „Nein“ und begründen, zum Beispiel „Im Winter liegt Schnee“ oder „Die Tiere müssen fressen“.\nSehen ihre Stichwörter an der Tafel.",
     "medien": [
      {
@@ -341,8 +341,8 @@
      5,
      2
     ],
-    "lehrer": "Stellt den Stiefel wieder in die Mitte: „Dreht auf Januar. Was tun die Bäuerin und der Bauer?“\nLiest die Gründe vom Anfang vor und lässt sie prüfen.\nLässt jedes Kind einen Satz mit „weil“ sagen.\nFragt: „Was geschieht nach dem Dezember?“",
-    "kinder": "Drehen auf Januar und zeigen die Mitte.\nSagen: „Sie hat keine Ferien, weil die Kühe jeden Tag Futter brauchen.“\nÄndern vielleicht ihre Meinung.\nAntworten: „Wieder Januar, dann geht es von vorn.“",
+    "lehrer": "Stellt den Stiefel wieder in die Mitte: „Dreht auf Januar. Was tun die Bäuerin und der Bauer?“\nLiest die Gründe vom Anfang vor und lässt sie prüfen.\nLässt jedes Kind einen Satz mit „weil“ sagen.\nFragt: „Kann die Bäuerin trotzdem einmal verreisen?“ Antwort zulassen: Ja, wenn jemand anderes die Tiere versorgt.\nFragt: „Was geschieht nach dem Dezember?“",
+    "kinder": "Drehen auf Januar und zeigen die Mitte.\nSagen: „Sie hat keine Ferien, weil die Kühe jeden Tag Futter brauchen.“\nÄndern vielleicht ihre Meinung.\nÜberlegen: „Dann muss jemand anderes füttern.“\nAntworten: „Wieder Januar, dann geht es von vorn.“",
     "medien": [
      {
       "typ": "frei",
@@ -438,17 +438,17 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Die Bäuerin repariert die Maschinen.",
+      "v": "Die Bäuerin repariert Maschinen.",
       "r": "Winter",
       "bild": "zeichen:bauen"
      },
      {
-      "v": "Das Wintergetreide steht im Feld und bekommt Frost.",
+      "v": "Das Wintergetreide bekommt Frost.",
       "r": "Winter",
       "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 6v52M10 19l44 26M54 19L10 45M24 10l8 8 8-8M24 54l8-8 8 8'/%3E%3C/g%3E%3C/svg%3E"
      },
      {
-      "v": "Die Bäuerin sät Sommergetreide, zum Beispiel Hafer.",
+      "v": "Die Bäuerin sät Hafer.",
       "r": "Frühling",
       "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M8 50h48M16 50l4-6M30 50l2-8M44 50l-2-6'/%3E%3Ccircle cx='20' cy='16' r='3'/%3E%3Ccircle cx='34' cy='24' r='3'/%3E%3Ccircle cx='46' cy='14' r='3'/%3E%3Ccircle cx='24' cy='32' r='3'/%3E%3C/g%3E%3C/svg%3E"
      },
@@ -458,12 +458,12 @@
       "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='32' cy='22' r='6'/%3E%3Ccircle cx='32' cy='8' r='6'/%3E%3Ccircle cx='46' cy='22' r='6'/%3E%3Ccircle cx='32' cy='36' r='6'/%3E%3Ccircle cx='18' cy='22' r='6'/%3E%3Cpath d='M32 42v18M32 52l12-6'/%3E%3C/g%3E%3C/svg%3E"
      },
      {
-      "v": "Die Kühe fressen wieder frisches Gras.",
+      "v": "Die Kühe fressen wieder Gras.",
       "r": "Frühling",
       "bild": "zeichen:pflanze"
      },
      {
-      "v": "Die Wiese wird gemäht. Das Gras trocknet zu Heu.",
+      "v": "Das Gras wird zu Heu.",
       "r": "Sommer",
       "bild": "zeichen:sonne"
      },
@@ -473,7 +473,7 @@
       "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 60V14'/%3E%3Cpath d='M32 22c-10-2-12-8-12-12 8 0 12 4 12 12zM32 22c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3Cpath d='M32 34c-10-2-12-8-12-12 8 0 12 4 12 12zM32 34c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3Cpath d='M32 46c-10-2-12-8-12-12 8 0 12 4 12 12zM32 46c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3C/g%3E%3C/svg%3E"
      },
      {
-      "v": "Die Bäuerin sät das Wintergetreide.",
+      "v": "Die Bäuerin sät Wintergetreide.",
       "r": "Herbst",
       "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M8 50h48M16 50l4-6M30 50l2-8M44 50l-2-6'/%3E%3Ccircle cx='20' cy='16' r='3'/%3E%3Ccircle cx='34' cy='24' r='3'/%3E%3Ccircle cx='46' cy='14' r='3'/%3E%3Ccircle cx='24' cy='32' r='3'/%3E%3C/g%3E%3C/svg%3E"
      },
@@ -483,7 +483,7 @@
       "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 58c-14-8-18-18-14-28 4-8 24-8 28 0 4 10 0 20-14 28zM32 22c-4-10-12-14-18-14 2 10 8 14 18 14zM32 22c2-12 10-18 20-18 0 12-8 18-20 18z'/%3E%3C/g%3E%3C/svg%3E"
      },
      {
-      "v": "Die Kühe bekommen Futter und Wasser.",
+      "v": "Die Kühe bekommen Futter.",
       "r": "jeden Tag",
       "bild": "zeichen:wasser"
      },
@@ -566,7 +566,7 @@
    "exemplar": "Der Bauernhof steht für Lebenszusammenhänge, in denen Menschen sich nach Jahreszeit und Lebewesen richten müssen, so wie im Schulgarten oder bei der Forstarbeit. Er zeigt den Jahreskreis an sichtbaren Tätigkeiten und lässt sich in zwei Rhythmen zerlegen.",
    "zugang": "Der Stiefel mit Erde im Januar stellt eine Frage, die Kinder sofort beantworten zu können glauben. Die Ferienfrage macht neugierig auf das, was man nicht sieht. Karten mit kurzen Sätzen und Bildzeichen, Tücher zum Laufen und eine eigene Uhr geben drei Zugänge zum selben Kreis.",
    "bildung": "Die Kinder erfahren, dass die Arbeit für unser Essen an Natur und Zeit gebunden ist und keine Pause kennt, weil Lebewesen nicht warten. Über sich selbst erfahren sie, dass sie Zeit ordnen und darstellen können und mit einem eigenen Werkzeug eine Meinung begründen.",
-   "reduktion": "Vier Jahreszeiten ersetzen die genauen Termine, die je nach Wetter und Sorte schwanken. Ausgewählt sind wenige Arbeiten, die sicher in eine Zeit gehören. Weinbau, Gemüse, Obst und Düngen bleiben weg. Dass die Wiese mehrmals gemäht wird, wird nur auf Nachfrage gesagt.",
+   "reduktion": "Vier Jahreszeiten ersetzen die genauen Termine, die je nach Wetter und Sorte schwanken. Ausgewählt sind wenige Arbeiten eines Hofs mit Feldern und Tieren; Höfe ohne Tiere haben im Winter mehr Ruhe. „Keine Ferien“ meint: Die Tiere brauchen jeden Tag jemanden, Urlaub geht nur mit Vertretung. Weinbau, Gemüse, Obst und Düngen bleiben weg.",
    "lernaufgabe": "„Baue eine Uhr, mit der du zeigen kannst, was auf dem Hof geschieht, und beantworte damit: Hat die Bäuerin im Januar Ferien?“ Jedes Kind muss auswählen, was in welches Feld und in die Mitte gehört, und kann sich dabei auf die eigenen Entscheidungen stützen.",
    "methodik": "Die Karten werden erst in Gruppen gelegt und dann auf dem Boden zusammengeführt, weil der Kreis beim Gehen erlebbar wird, bevor er als Scheibe gebaut wird. Die Bewegungspause übt die Reihenfolge. Eine Zeitleiste wurde verworfen, weil sie ein Ende hätte und die Wiederkehr verdecken würde.",
    "diff": "Alle legen die Karten und bauen die Uhr. Basis hat Karten mit Bildzeichen, liest mit einem Partner und klebt vier Bildkarten ein. Erweitert begründet strittige Karten, malt und beschriftet selbst und schreibt die Sache mit dem Frost auf. Entschieden wird an der Gruppe: Wer die Karten fließend liest, bekommt das Erweiterte.",

@@ -148,6 +148,11 @@
      {
       "typ": "frei",
       "name": "zwei lange Seile in verschiedenen Farben"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Weben"
      }
     ],
     "kommentar": "Die falsche Reihe wird bewusst ausprobiert. Erst der Vergleich zeigt, weshalb der Wechsel nötig ist und nicht bloß eine Vorschrift. Die Bewegung macht die Regel für alle sichtbar.",
@@ -159,6 +164,20 @@
      "Fertig, wenn gleiche und umgekehrte Reihen geprüft sind.",
      "Die Kette probiert, aus den Seilen zu treten.",
      "Menschengewebe mit zwei Seilen"
+    ],
+    "teile": [
+     {
+      "n": "Kette und Schuss-Kind",
+      "t": "Fünf Kinder halten als Kette still, das Schuss-Kind führt das Seil. Nach der zweiten Reihe tauschen sie mit sechs anderen."
+     },
+     {
+      "n": "Sprechchor",
+      "t": "Die eine Hälfte der Zuschauenden spricht bei jedem Kettkind „vorne“ oder „hinten“ mit."
+     },
+     {
+      "n": "Prüfende",
+      "t": "Die andere Hälfte sagt voraus, ob die Kette heraustreten kann, und begründet nach der Probe."
+     }
     ]
    },
    {
@@ -181,12 +200,18 @@
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Mein Webplan"
      },
      {
       "typ": "werkz",
       "ref": "ablauf",
-      "name": "Ablauf: spannen, einweben, verknoten"
+      "name": "Ablauf"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Plan trennt das Denken vom Hantieren: Die Regel steht, bevor die Hände mit Nadel und Faden beschäftigt sind. Reihe 3 zeigt die Wiederholung und entlastet beim späteren Weben.",
@@ -198,6 +223,16 @@
      "Fertig, wenn alle Felder ausgefüllt sind.",
      "Vergleiche Spalte für Spalte mit dem Nachbarkind.",
      "Webplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Reihe 2 und 3 mit zwei Papierstreifen nach und trägt sie dann ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Trägt alle Reihen ein und löst die zweite Aufgabe zur Bindung zwei über, zwei unter."
+     }
     ]
    },
    {
@@ -221,7 +256,8 @@
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Mein Webplan"
      },
      {
       "typ": "frei",
@@ -242,6 +278,16 @@
      "Fertig, wenn mindestens acht Reihen dicht liegen. Dann webst du weiter.",
      "Prüfe nach jeder zweiten Reihe an einem Kettfaden den Wechsel.",
      "Gewebe auf dem Papprahmen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spannt sieben Kettfäden mit dicker Wolle in einer Farbe, zwei Kerben bleiben frei. Stoffstreifen als Hilfe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant Farbstreifen oder probiert zwei über, zwei unter, erst auf dem Webplan, dann am Rahmen."
+     }
     ]
    },
    {
@@ -298,14 +344,19 @@
      {
       "typ": "frei",
       "name": "Stoffstück vom Einstieg, ein fertig gewebter Rahmen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Frage vom Anfang wird mit der eigenen Erfahrung beantwortet. Der Ausblick erklärt, dass das Werkstück noch nicht fertig ist, und nimmt den Zeitdruck."
    }
   ],
-  "material": "Für jedes Kind: Papprahmen (etwa 12 × 16 cm) mit je neun Kerben oben und unten, festes Kettgarn, dicke Wolle in zwei Farben, stumpfe Webnadel, Gabel zum Anschlagen, Klebeband, Webplan und Prüfkarte\nFür die Klasse: zwei lange Seile in verschiedenen Farben, grobes Stoffstück mit ausgefranstem Rand, Lupen, Scheren, breitere Stoffstreifen und Papierstreifen als Hilfe\nFür die Lehrkraft: großer Vorführrahmen, ein fertig gewebter Rahmen für den Ausblick\nVorher: Kerben einschneiden und selbst ausprobieren, wie lange Spannen und acht Reihen dauern.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: In der Leinwandbindung läuft jede Reihe genau umgekehrt. Nur dann halten sich Kette und Schuss gegenseitig.\n– Das Verknoten folgt in der nächsten Stunde, damit heute genug Zeit zum Weben bleibt.\n\nDifferenzierung\n– Basis: dicke Wolle in einer Farbe, sieben Kettfäden (zwei Kerben bleiben frei), Stoffstreifen oder Papierweben.\n– Erweitert: Farbstreifen planen, die Bindung zwei über und zwei unter auf dem Webplan und auf dem Rahmen.\n\nSicherheit\n– Nur stumpfe Webnadeln verwenden und die Nadel beim Weiterreichen in den Stoff oder in die Schale legen.\n– Seile beim Menschengewebe nicht um den Hals legen und nicht ruckartig ziehen. Scheren bleiben am Platz liegen.\n\nWenn die Zeit knapp wird\n– Die Kette vorab spannen lassen oder vorbereitete Rahmen ausgeben. Die Bindung zwei über, zwei unter entfällt.",
-  "sachanalyse": "Das Gewebe\n– Beim Weben verkreuzen sich Fäden rechtwinklig nach einer festen Ordnung [[dmwebs]]\n– Die Längsfäden heißen Kette, die Querfäden Schuss [[braunsd]]\n– In der Leinwandbindung, der einfachsten Verkreuzung, werden die Kettfäden immer abwechselnd gehoben und gesenkt [[dmjacq]]\nWebgeräte\n– Auf Schulwebrahmen und selbst gebauten Rahmen wird ohne Fachbildung gewebt, die Webnadel führt den Schuss Faden für Faden über und unter die Kette [[lpwe10 13]]\n– Am Webstuhl wird ein Teil der Kettfäden angehoben, durch den entstehenden Zwischenraum, das Fach, geht der Schuss in einem Zug [[dmwebs]]\n– Beim Trittwebstuhl hebt und senkt man die Fäden mit den Füßen, ein Schiffchen trägt das Garn und die Lade schlägt es an [[dmtritt]]\nArbeitsschritte und Einstieg ins Weben\n– Zuerst wird die Kette gespannt, dann der Schuss eingewebt und zuletzt die Kette verknotet [[lpwe26 13]]\n– Auch mit Papier lässt sich weben: Papierstreifen werden in ein eingeschnittenes Quadrat eingewebt [[oot 31]]",
+  "material": "Je Kind (24): Papprahmen (etwa 12 × 16 cm) mit je neun Kerben oben und unten, festes Kettgarn, dicke Wolle in zwei Farben, stumpfe Webnadel, Gabel, Klebeband\nKlasse: 2 lange Seile in verschiedenen Farben, grobes Stoffstück mit ausgefranstem Rand, Lupen, Scheren, breite Stoffstreifen, Papierstreifen\nLehrkraft: großer Vorführrahmen, 1 fertig gewebter Rahmen, 12 Fehlerrahmen für die Reserve, Timer",
+  "notizen": "Erwartete Ergebnisse\n– Gleiche Reihen: Die Kette kann heraustreten. Umgekehrte Reihen: Sie bleibt gehalten.\n– Mias Fehler sitzt an Kettfaden 3.\n\nPlan B\n– Wird es knapp: Kette vorab spannen lassen oder vorbereitete Rahmen ausgeben, die Bindung zwei über, zwei unter entfällt.\n– Zieht sich das Gewebe an den Seiten ein: Faden im Bogen legen und die Reihe neu anschlagen.\n\nSicherheit\n– Nur stumpfe Webnadeln, beim Weiterreichen in den Stoff oder die Schale legen.\n– Seile nie um den Hals legen und nicht ruckartig ziehen. Scheren bleiben am Platz liegen.\n\nOrganisation\n– Zum Aufräumen nennt ein Kind je Tisch die Schale mit Nadel, Gabel und Wolle.",
+  "sachanalyse": "Das Gewebe\n– Beim Weben verkreuzen sich Fäden rechtwinklig nach einer festen Ordnung [[dmwebs]]\n– Die Längsfäden heißen Kette, die Querfäden Schuss [[braunsd]]\n– In der Leinwandbindung, der einfachsten Verkreuzung, werden die Kettfäden immer abwechselnd gehoben und gesenkt [[dmjacq]]\nWebgeräte\n– Schulwebrahmen und selbst gebaute Rahmen eignen sich zum Weben ohne Fachbildung, bei dem die Webnadel den Schuss Faden für Faden über und unter die Kette führt [[lpwe10 13]]\n– Am Webstuhl wird ein Teil der Kettfäden angehoben, durch den entstehenden Zwischenraum, das Fach, geht der Schuss in einem Zug [[dmwebs]]\n– Beim Trittwebstuhl hebt und senkt man die Fäden mit den Füßen, ein Schiffchen trägt das Garn und die Lade schlägt es an [[dmtritt]]\nArbeitsschritte und Einstieg ins Weben\n– Zuerst wird die Kette gespannt, dann der Schuss eingewebt und zuletzt die Kette verknotet [[lpwe26 13]]\n– Auch mit Papier lässt sich weben: Papierstreifen werden in ein eingeschnittenes Quadrat eingewebt [[oot 31]]",
   "lernvoraussetzungen": "Die Kinder kennen Stoffe aus dem Alltag und haben mit Fäden schon geknotet. Die Verkreuzung von Kette und Schuss und das Arbeiten am Webrahmen sind neu. Schere und stumpfe Nadel können sie mit Hinweisen handhaben.",
   "lv": {
    "vw": [
@@ -377,7 +428,98 @@
    "Die Schülerinnen und Schüler können mit Hilfe des Webplans folgerichtig für die nächsten Reihen „über“ oder „unter“ festlegen.",
    "Die Schülerinnen und Schüler können auf dem Papprahmen mit Webnadel und Wolle sachgerecht die Kette spannen und den Schuss in Leinwandbindung einweben.",
    "Die Schülerinnen und Schüler können am eigenen Gewebe nachvollziehbar begründen, warum jede Reihe das Gegenteil der Reihe davor sein muss."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Weben",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kette: längs",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 6v52M26 6v52M38 6v52M50 6v52' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Schuss: quer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 6v52M26 6v52M38 6v52M50 6v52' stroke='#bbb'/><path d='M6 32h52' stroke-width='7'/></svg>"
+     },
+     {
+      "v": "vorne",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52' stroke-width='10' stroke='#bbb'/><path d='M6 32h52' stroke-width='7'/></svg>"
+     },
+     {
+      "v": "hinten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32h18M40 32h18' stroke-width='7'/><path d='M32 6v52' stroke-width='10' stroke='#bbb'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was hält das Gewebe?\n\nKette  =  Längsfäden\nSchuss  =  Querfaden\n\nReihe 1:  vorne  hinten  vorne  hinten  vorne\nReihe 2:  hinten  vorne  hinten  vorne  hinten\n\nSo gehst du vor:\n1. Kette spannen\n2. Schuss einweben\n3. Kettfäden verknoten"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fehler-Detektive",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Partnerkontrolle",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Paar einen Rahmen mit sieben Kettfäden, in dem eine Reihe genau wie die davor gewebt ist: „Findet die Stelle. Was passiert, wenn man hier zieht? Repariert sie.“\nFragt zum Schluss: „Woran habt ihr den Fehler erkannt?“",
+   "kinder": "Fahren an jedem Kettfaden mit dem Finger hoch und finden die doppelte Lage.\nZupfen vorsichtig und zeigen, wie sich die beiden Reihen zusammenschieben.\nZiehen die Reihe zurück, weben neu und erklären: „Jeder Kettfaden muss abwechseln.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 vorbereiteter Fehlerrahmen mit einer doppelten Reihe und 1 Webnadel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn ein Teil der Klasse früh acht Reihen hat. Am fremden Fehler lässt sich die Regel anwenden, ohne dass das eigene Werkstück aufgetrennt werden muss."
+  },
+  "vorher": [
+   {
+    "t": "Kerben in die Papprahmen schneiden (je neun oben und unten) und selbst ausprobieren, wie lange Spannen und acht Reihen dauern",
+    "tage": 7
+   },
+   {
+    "t": "Fehlerrahmen für die Reserve weben, je Paar einen",
+    "tage": 2
+   },
+   {
+    "t": "Vorführrahmen und einen fertig gewebten Rahmen vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken, Blätter kopieren, Material je Tischgruppe in eine Schale legen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Leinwandbindung ist die einfachste Ordnung, in der sich zwei Fadenscharen gegenseitig halten. Wer versteht, warum jede Reihe das Gegenteil der vorigen sein muss, hat den Grund für jede textile Fläche aus Fäden begriffen. Andere Bindungen ändern nur den Rhythmus des Wechsels.",
+   "gegenwart": "Drittklässler tragen Hemden, Jeans und Schultaschen aus Gewebe, ohne zu sehen, woraus diese bestehen. Dass Stoff ohne Kleber und Knoten hält, ist ihnen neu. Das grobe Stoffstück macht die Fäden für sie greifbar.",
+   "zukunft": "Auf den Wechsel baut das Weben am Webgerät mit Fach auf, ebenso Muster, Karos und später die Erfindung des Webstabs. Auch das Verknoten und Abnehmen des Gewebes setzt eine straffe Kette voraus. Das Arbeiten nach einem Plan in Reihen und Spalten hilft bei Tabellen und Mustern.",
+   "struktur": "Kette und Schuss sind zwei Fadenrichtungen mit verschiedener Aufgabe: Die Kette ist gespannt, der Schuss läuft hindurch. Gehalten wird das Gewebe erst, wenn jeder Kettfaden abwechselnd vorne und hinten liegt und die nächste Reihe ihn umgekehrt kreuzt. Fehlt der Wechsel, liegen die Fäden nur übereinander.",
+   "zugang": "Die Frage, warum ein Stoff nicht auseinanderfällt, lässt sich nicht durch Anschauen beantworten. Im Menschengewebe spüren die Kettkinder, ob die Seile sie halten oder freigeben. Der absichtlich falsche zweite Gang macht den Unterschied erfahrbar.",
+   "reduktion": "Ausgewählt sind Kette, Schuss, der Wechsel und die Arbeitsschritte bis zum Einweben. Fachbildung, Webstuhl und das Verknoten bleiben für später. Die Beschreibung „vorne und hinten“ statt „über und unter“ am stehenden Rahmen meint dasselbe und bleibt richtig, wenn man den Rahmen hinlegt.",
+   "methodik": "Erst der große Körpervorgang, dann der Plan, dann die Hände: Wer die Regel im Kopf hat, braucht beim Weben nur auf den Faden zu achten. Gewebt wird auf dem eigenen Pappen-Rahmen, weil sich Fehler darin sehen und zurückziehen lassen. Die Partnerkontrolle am Kettfaden gibt eine Probe ohne die Lehrkraft.",
+   "diff": "Alle prüfen den Wechsel, spannen eine Kette, weben in Leinwandbindung und begründen am Gewebe. Basis bekommt sieben Kettfäden, dicke Wolle und Stoffstreifen. Erweitert plant Farbstreifen oder zwei über, zwei unter. Die Lehrkraft gibt die Hilfen, wenn ein Kind beim Spannen den Faden nach zwei Kerben verliert oder die Reihe nicht verfolgt.",
+   "schwierig": "Die erste und zweite Reihe laufen gleich: am Kettfaden den Finger hochführen und fragen, wo der Schuss vorher lag. Der Schuss wird straff gezogen, die Seiten werden schmal: Bogen legen lassen. Der Kettfaden rutscht aus den Kerben: Anfang mit Klebeband sichern und das Nachbarkind halten lassen."
+  }
  },
  "blaetter": [
   {

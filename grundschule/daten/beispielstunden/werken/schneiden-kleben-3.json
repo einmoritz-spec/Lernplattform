@@ -193,8 +193,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt: Das Blatt wird gedreht, die Schere bleibt vorn. „Vom Bruch bleibt immer ein Stück stehen, sonst zerfällt das Bild.“\nTeilt buntes Papier und für Basis die Schnittbogen aus.\nSetzt sich zu Kindern, die den Bruch fast ganz durchtrennen, und zeigt mit dem Finger die Stelle, die bleiben muss.",
-    "kinder": "Falten ein Blatt einmal.\nZeichnen halbe Formen an den Bruch und Zacken an den Rand.\nSchneiden und drehen dabei das Papier mit der Haltehand.\nKlappen noch nicht auf, sondern vermuten zuerst.",
+    "lehrer": "Zeigt: „Das Blatt wird gedreht, die Schere bleibt vorne.“\nSagt: „Vom Bruch bleibt immer ein Stück stehen, sonst zerfällt das Bild.“\nTeilt buntes Papier aus und legt die Merkkarten auf die Tische.\nSetzt sich zu Kindern, die den Bruch fast ganz durchtrennen, und zeigt mit dem Finger die Stelle, die bleiben muss.",
+    "kinder": "Sehen beim Drehen zu.\nWiederholen: „Ein Stück Bruch bleibt stehen.“\nFalten, zeichnen halbe Formen an den Bruch und Zacken an den offenen Rand.\nSchneiden und drehen dabei das Papier mit der Haltehand.\nKlappen noch nicht auf, sondern vermuten zuerst.",
     "medien": [
      {
       "typ": "karten",
@@ -245,12 +245,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Malt für Basis fünf Klebepunkte auf den Scherenschnitt.\nZeigt: Scherenschnitt auf Transparentpapier legen, fünf kleine Tupfen mit dem Klebestift, andrücken.\nFragt: „Warum nehmen wir nicht die ganze Fläche?“\nHängt die ersten Bilder ans Fenster.",
-    "kinder": "Klappen vorsichtig auf und vergleichen mit ihrer Vermutung.\nKleben an wenigen Punkten.\nSagen: „Sonst klebt und wellt alles.“\nBringen das Bild ans Fenster.",
+    "lehrer": "Sagt: „Jetzt aufklappen und mit eurer Vermutung vergleichen.“\nZeigt: Scherenschnitt auf das Transparentpapier legen, fünf kleine Tupfer mit dem Klebestift, andrücken.\nMalt für die Basis fünf Klebepunkte auf.\nFragt: „Warum nehmen wir nicht die ganze Fläche?“",
+    "kinder": "Klappen vorsichtig auf und vergleichen mit ihrer Vermutung.\nKleben an wenigen Punkten.\nZeigen auf die Punkte.\nAntworten: „Sonst klebt und wellt alles.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "24 Blätter Transparentpapier, Klebestifte, Klebestreifen fürs Fenster"
+      "name": "24 Blätter Transparentpapier, Klebestifte"
      }
     ],
     "kommentar": "Sparsames Kleben schont das dünne Papier. Am Licht werden Lücken und Spiegelbilder gut sichtbar.",
@@ -262,6 +262,16 @@
      "Fertig, wenn nichts mehr herunterhängt.",
      "Bild gegen das Licht halten",
      "Fensterbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt an den fünf vorgemalten Punkten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt die Klebepunkte selbst so, dass keine Spitze absteht."
+     }
     ]
    },
    {
@@ -279,12 +289,12 @@
      1,
      3
     ],
-    "lehrer": "Lässt jedes Paar die Plätze tauschen: „Zeige am Bild deines Partnerkinds, wo der Bruch war.“\nHält zwei Bilder hoch: „Welche Form wurde am Rand geschnitten?“\nSchreibt den Merksatz an die Tafel.\nSchlussrätsel: Zeigt ein gefaltetes Blatt mit halbem Kreis am Rand.",
-    "kinder": "Zeigen mit dem Finger die Faltlinie und eine Form, die daran liegt.\nErklären: „Die ist verbunden und auf beiden Seiten gleich.“\nLesen den Merksatz.\nVermuten: „Zwei halbe Kreise, links und rechts.“",
+    "lehrer": "Lässt die Bilder auf den Tischen liegen. Jedes Kind geht zum Bild des Partnerkinds: „Zeige, wo der Bruch war.“\nHält zwei Bilder hoch: „Welche Form wurde am offenen Rand geschnitten?“\nHeftet die Merkkarten an die Tafel.\nSchlussrätsel: Zeigt ein gefaltetes Blatt mit halbem Kreis am offenen Rand.\nHängt die Bilder zum Schluss mit den Kindern ans Fenster.",
+    "kinder": "Zeigen mit dem Finger die Faltlinie und eine Form, die daran liegt.\nErklären: „Die ist zusammen und auf beiden Seiten gleich.“\nLesen die Merkkarten.\nVermuten: „Zwei halbe Kreise, links und rechts.“\nBringen ihr Bild ans Fenster.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die Fensterbilder, 1 vorbereitetes Blatt"
+      "name": "die Fensterbilder, Klebestreifen, 1 vorbereitetes Blatt"
      },
      {
       "typ": "karten",
@@ -296,7 +306,7 @@
    }
   ],
   "material": "Je Kind: 4 gefaltete Zettel (A6), 1 bis 2 Blätter buntes Papier (A5, nicht zu dick), 1 Blatt Transparentpapier (A4), Schere, Klebestift\nAußerdem: 3 Linkshänderscheren, 2 Federscheren, 1 A4-Blatt zum Vorführen, 1 vorbereitetes Blatt für das Schlussrätsel, Klebestreifen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Was am Bruch geschnitten wird, erscheint doppelt, zusammenhängend und spiegelgleich. Was am offenen Rand liegt, erscheint zweimal getrennt.\n– Die Fachwörter Symmetrie und Spiegelachse dürfen fallen, werden aber nicht verlangt.\nDifferenzierung\n– Basis: Schnittbogen mit geraden Linien, Zeigen statt Begründen.\n– Erweitert: eigenes Rätsel, zweimal falten. Zacke am offenen Rand: viermal. Halbe Form am Bruch: zwei ganze Formen.\nSicherheit\n– Schere geschlossen und mit dem Griff voran weitergeben, beim Gehen nicht benutzen.\nFrühe Kinder\n– Sie schneiden ein zweites Muster und lassen das Partnerkind raten.\nWenn die Zeit knapp wird\n– Rätsel 2 gemeinsam an der Tafel lösen. Das Aufkleben kann später geschehen.",
+  "notizen": "Plan B\n– Zeit knapp: Rätsel 2 gemeinsam an der Tafel lösen, das Aufkleben später nachholen.\n– Buntes Papier zu dick: Kopierpapier nehmen.\nErwartete Ergebnisse\n– Rätsel 1: ein Kreis in der Mitte. Rätsel 2: zwei Kerben außen. Rätsel 3: ein Baum in der Mitte.\n– Zweimal gefaltet: Eine Zacke am offenen Rand erscheint viermal, eine halbe Form am Bruch ergibt zwei ganze Formen.\nOrganisation\n– Frühe Kinder schneiden ein zweites Muster und lassen das Partnerkind raten.\nSicherheit\n– Schere geschlossen und mit dem Griff voran weitergeben, beim Gehen nicht benutzen.",
   "sachanalyse": "Der Faltschnitt\n– Beim Faltschnitt wird ein Blatt gefaltet und eine Teilfigur ausgeschnitten, die an der Faltkante anliegt [[pkcfsb 1]]\n– Die aufgeklappte Figur ist achsensymmetrisch, die Faltkante ist die Symmetrieachse [[pkcfsu 1]]\n– Beide Teilfiguren liegen beim Schneiden aufeinander, darum passen sie zusammen [[pkcfsb 1]]\n– Allein im Kopf zuzuordnen, ohne nachzuschneiden, fällt manchen Kindern anfangs schwer [[pkcfsu 4, 6]]\nSchneiden\n– Zum Üben kommen Dreieck, Viereck und Oval vor schwierigeren Formen [[winschn]]\n– Bei Wellen arbeitet die Haltehand mit und dreht das Blatt [[winschn]]\n– Wer rechts schneidet, hält das Blatt rechts vor dem Körper, wer links schneidet, links [[winschn]]\n– Für linke Hände gibt es eine Schere mit anders angeordneten Klingen [[swk 40, 41, 42, 43]]\nKleben\n– Der Klebestift gibt wenig Feuchtigkeit ab, Papier wellt darum kaum [[guvpap]]",
   "lernvoraussetzungen": "Die Kinder können Papier einmal mittig falten, mit der Schere an einer Linie schneiden und mit dem Klebestift umgehen. Kurze Sätze lesen sie selbst.",
   "lv": {
@@ -451,7 +461,42 @@
    "Die Schülerinnen und Schüler können am einmal gefalteten Blatt sauber und ohne den Bruch ganz durchzutrennen ein eigenes Muster schneiden.",
    "Die Schülerinnen und Schüler können am eigenen Scherenschnitt richtig die Stellen am Bruch und am offenen Rand zeigen.",
    "Die Schülerinnen und Schüler können auf Transparentpapier sparsam an wenigen Punkten den Scherenschnitt mit dem Klebestift befestigen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rätsel rückwärts",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Zeigt ein aufgeklapptes Blatt mit einem Loch in der Mitte des Bruchs und je einer Kerbe links und rechts.\nSagt: „Wie muss ich schneiden, damit genau das entsteht? Zeichnet es auf einen gefalteten Zettel.“",
+   "kinder": "Zeichnen eine halbe Form an den Bruch und eine Zacke an den offenen Rand.\nSchneiden, klappen auf und vergleichen mit dem Vorbild.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 vorbereitetes Vorbild, je Paar 2 gefaltete Zettel, Scheren"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die früh fertig sind, oder wenn alle zügig waren. Jetzt wird vom Ergebnis auf den Schnitt geschlossen, das ist die Umkehrung der Rätsel. Für das Stundenziel ist es nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Der Faltschnitt steht für Formen mit zwei spiegelgleichen Hälften. An ihm ist sichtbar, wie die Gleichheit entsteht: Zwei Lagen werden mit einem Schnitt zugleich bearbeitet.",
+   "gegenwart": "Gefaltete und ausgeschnittene Herzen, Sterne und Fensterbilder kennen die Kinder vom Basteln. Oft haben sie dabei aus Versehen den Bruch durchgeschnitten oder waren vom Ergebnis überrascht, ohne zu wissen warum.",
+   "zukunft": "Das Vorausdenken, was ein Schnitt ergibt, hilft später beim Anreißen von Schnittteilen, bei Verpackungen und in Mathematik beim Spiegeln an einer Achse.",
+   "struktur": "Der Ort des Schnitts entscheidet. Was am Bruch liegt, hängt nach dem Aufklappen zusammen und erscheint als eine doppelte Form. Was am offenen Rand liegt, erscheint zweimal an zwei Stellen. Jede weitere Faltung verdoppelt die Lagen noch einmal.",
+   "zugang": "Das Schneiden sieht jedes Kind, das Ergebnis bleibt bis zum Aufklappen verborgen. Diese Lücke füllt eine Vermutung, und die Schere am eigenen Zettel entscheidet, ob sie stimmt.",
+   "reduktion": "Geschnitten wird meist an einfach gefaltetem Papier mit geraden Linien und Bögen. Die Wörter Symmetrie und Spiegelachse werden nicht verlangt. „Bruch“ und „offener Rand“ reichen, um zu sagen, was wo entsteht.",
+   "methodik": "Die Rätsel kommen vor dem freien Muster, sonst würde nur ausprobiert und nichts vorhergesagt. Jedes Kind legt sich zuerst allein durch Zeigen fest, erst dann redet das Paar. Das Aufkleben liegt nach dem Vergleich und ist nur der Abschluss.",
+   "diff": "Alle vermuten, schneiden am Bruch, vergleichen und kleben. Die Basis zeigt auf die Lösung, nutzt den Schnittbogen mit geraden Linien und vorgemalte Klebepunkte. Erweitert begründen vor dem Schneiden, erfinden ein Rätsel und falten zweimal. Wer beim Rätsel 1 das Aufgeklappte nicht vergleichen kann, bekommt den Schnittbogen.",
+   "schwierig": "Ein Kind schneidet den Bruch ganz durch: die zwei Teile nebeneinanderlegen, fragen, was fehlt, und einen neuen Zettel geben. Die Vermutung wird nachträglich geändert: Der Finger bleibt auf der Karte liegen, bis geschnitten ist. Buntes Papier ist zu dick zum zweimal Falten: nur Kopierpapier dafür nutzen."
+  }
  },
  "blaetter": []
 }

@@ -129,8 +129,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt zwei Kinder nebeneinander, von den Zuschauenden aus links das Zehnerschild, rechts das Einerschild.\nZieht eine 8: „Wem gebe ich sie? Gegeben ist gegeben.“\nLässt nach der Entscheidung eine zweite Karte ziehen und die Zahl lesen.\nLegt die 8 beim zweiten Mal zum anderen Kind: „Was ändert sich?“",
-    "kinder": "Entscheiden: „Zum Zehner!“\nLesen die Zahl, zum Beispiel 83, und sagen: „8 Zehner und 3 Einer.“\nVergleichen: „38 ist viel kleiner, die 8 sind jetzt nur Einer.“",
+    "lehrer": "Stellt zwei Kinder nach vorn, von den Zuschauenden aus links das Kind mit dem Zehnerschild, rechts das mit dem Einerschild.\nZieht eine 8: „Wem gebe ich sie? Gegeben ist gegeben.“\nLässt nach der Entscheidung eine zweite Karte ziehen und die Zahl lesen.\nGibt die 8 beim zweiten Mal dem anderen Kind: „Was ändert sich?“",
+    "kinder": "Entscheiden zum Beispiel: „Zum Zehner!“\nLesen die Zahl, zum Beispiel 83, und sagen: „8 Zehner und 3 Einer.“\nVergleichen: „38 ist viel kleiner, die 8 sind jetzt nur Einer.“",
     "medien": [
      {
       "typ": "karten",
@@ -143,7 +143,7 @@
       "name": "Schilder Zehner und Einer"
      }
     ],
-    "kommentar": "Dieselbe Ziffer an zwei Plätzen macht den Stellenwert am eigenen Körper sichtbar. Das Verbot zu tauschen verlangt eine Entscheidung."
+    "kommentar": "Dieselbe Ziffer bei zwei Kindern macht sichtbar, dass der Platz über den Wert entscheidet. Das Tauschverbot zwingt dazu, sich vor der zweiten Karte festzulegen."
    },
    {
     "phase": "Kartenzug: Wer baut die größte Zahl?",
@@ -160,8 +160,8 @@
      2,
      4
     ],
-    "lehrer": "Bildet 6 Teams zu 4 Kindern, je zwei Teams spielen gegeneinander.\nErklärt die Rollen: Ziehkind, Zehnerkind, Einerkind, Schreibkind. Nach jeder Runde wandern die Rollen weiter.\nSagt: „Erst eine Karte ziehen und vergeben, dann die zweite.“\nFragt an den Tischen: „Wer gewinnt? Woran seht ihr das zuerst?“",
-    "kinder": "Ziehen zwei Karten aus dem eigenen Satz und stellen die Zahl auf.\nLesen beide Zahlen laut, das Schreibkind notiert zum Beispiel 72 > 68.\nSagen: „7 Zehner sind mehr als 6 Zehner. Die Einer müssen wir nicht ansehen.“",
+    "lehrer": "Bildet 6 Teams zu 4 Kindern, je zwei Teams spielen gegeneinander.\nErklärt die Rollen: Ziehkind, Zehnerkind, Einerkind, Schreibkind. Nach jeder Runde wandern die Rollen weiter.\nSagt: „Karten verdeckt ziehen. Erst eine vergeben, dann die zweite ziehen. Nach der Runde kommen beide zurück.“\nFragt an den Tischen: „Wer gewinnt? Woran seht ihr das zuerst?“",
+    "kinder": "Ziehen nacheinander zwei Karten aus dem eigenen Satz und stellen die Zahl auf.\nLesen beide Zahlen laut, das Schreibkind notiert zum Beispiel 72 > 68.\nSagen: „7 Zehner sind mehr als 6 Zehner. Die Einer müssen wir nicht ansehen.“",
     "medien": [
      {
       "typ": "karten",
@@ -183,7 +183,7 @@
       "name": "Rätselkarten"
      }
     ],
-    "kommentar": "Jede Runde erzeugt einen echten Vergleich. Gleiche Zehner kommen vor und zwingen zum Blick auf die Einer.",
+    "kommentar": "Jede Runde verlangt zwei Entscheidungen und einen Vergleich. Sind die Zehner gleich, muss der Blick von selbst zu den Einern gehen.",
     "auftrag": [
      "14 Minuten",
      "Zieht, baut eure Zahl und vergleicht.",
@@ -200,7 +200,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Wer als Team vier Runden fertig hat, löst die Rätselkarten und erfindet ein eigenes Lückenrätsel für das andere Team."
+      "t": "Hat das Team jede Rolle einmal gehabt, löst es die Rätselkarten und erfindet ein eigenes Lückenrätsel für das andere Team."
      }
     ]
    },
@@ -233,7 +233,7 @@
       "name": "Tafelbild und Lösungen"
      }
     ],
-    "kommentar": "Am strittigen Fall 5 wird aus dem Bauchgefühl ein Grund, den Zweitklässler durch Zählen der Karten prüfen können.",
+    "kommentar": "Am strittigen Fall 5 wird aus dem Gefühl ein Grund: Die Kinder zählen die Karten, die noch kommen können. So lässt sich eine Entscheidung prüfen, ohne dass jemand die Zukunft kennt.",
     "auftrag": [
      "4 Minuten Team, dann Gespräch",
      "Entscheidet: vorn oder hinten? Sagt warum.",
@@ -272,7 +272,7 @@
       "name": "6 Plakatstreifen, dicke Stifte"
      }
     ],
-    "kommentar": "Die umgekehrte Regel prüft, ob die Kinder den Stellenwert nutzen und nicht nur eine Spielweise wiederholen.",
+    "kommentar": "Mit dem neuen Ziel passt der alte Tipp nicht mehr. Wer ihn umdrehen kann, hat verstanden, dass es auf den Wert der Zehnerstelle ankommt.",
     "auftrag": [
      "7 Minuten",
      "Spielt um die kleinste Zahl und schreibt euren Tipp.",
@@ -316,11 +316,11 @@
       "name": "1 Plakat, Klebestreifen"
      }
     ],
-    "kommentar": "49 und 51 trennen Ziffernwert und Stellenwert. Die Frage nach „immer“ unterscheidet Glück von sicherem Vergleichen."
+    "kommentar": "49 und 51 trennen Ziffernwert und Stellenwert an einem Gegenbeispiel. Die Frage nach „immer“ unterscheidet einen guten Tipp von einer sicheren Regel."
    }
   ],
   "material": "Je Team (6 Teams): 9 Zehnerstangen, 9 Einerwürfel\nLehrkraft: 1 Plakat, 6 Plakatstreifen, dicke Stifte, Klebestreifen, Wäscheklammern zum Anheften der Schilder\nJe Kind: Heft, Bleistift",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Beim Vergleichen zählt zuerst die linke Stelle, die Zehner.\n– Das Spiel liefert viele Vergleiche, die Entscheidung bei der ersten Karte verlangt, den Stellenwert vorauszudenken.\n– Der Tipp gilt für „meistens“. Gewonnen wird trotzdem manchmal mit Glück, das darf gesagt werden.\n– Zehnerkind immer links aus Sicht der Zuschauenden, sonst wird die Zahl verkehrt gelesen.\nDifferenzierung\n– Basis: Zahlen nachlegen, Rollen mit Schild.\n– Erweitert: Lückenrätsel, Begründung für die Karte 5.\n– Frühe Teams spielen eine Runde mit offen gelegten Restkarten und sagen voraus, ob das Ziehglück hilft.\nPlan B\n– Wird das Aufstellen zu unruhig, legen die Teams die Karten auf eine gezeichnete Stellenwerttafel am Tisch.\nWenn die Zeit knapp wird\n– Die kleinste Zahl nur gemeinsam vorn spielen und die Tipps mündlich sammeln.",
+  "notizen": "Plan B\n– Wird das Aufstellen zu unruhig, legen die Teams die Karten auf eine gezeichnete Stellenwerttafel am Tisch.\n\nErwartete Ergebnisse\n– 8 nach vorn, 2 nach hinten, bei 5 eher nach vorn.\n– Tipp für die größte Zahl: 5 bis 9 nach vorn, 0 bis 4 nach hinten. Bei der kleinsten Zahl umgekehrt.\n– Der Tipp hilft oft, aber nicht immer. Glück darf mitspielen.\n\nOrganisation\n– Das Zehnerkind steht aus Sicht des anderen Teams immer links, sonst wird die Zahl verkehrt gelesen.\n– Nach jeder Runde gehen beide Karten in den Umschlag zurück.\n– Frühe Teams legen die restlichen Karten offen aus und sagen voraus, welche zweite Karte wahrscheinlich kommt.\n\nWenn die Zeit knapp wird\n– Die kleinste Zahl nur gemeinsam vorn spielen und die Tipps mündlich sammeln.",
   "sachanalyse": "Stellenwert\n– Die Position einer Ziffer in der Zahl bestimmt ihren Wert [[pkbkzl 3]]\n– Die Stellenwerttafel trennt die Stellenwerte und zeigt ihre Beziehung [[pkbormio 1]]\n– Bündeln und Entbündeln werden handelnd durchgeführt, etwa mit Material [[pkbkzl 3]]\nVergleichen\n– Zuerst wird auf die Anzahl der Stellen geschaut, dann von links nach rechts Ziffer für Ziffer verglichen [[pkbkzs 2]]\n– Manche Kinder ordnen Zahlen nur nach dem Wert der Ziffern und beachten den Stellenwert nicht [[pkbor1000 6]]\n– Platzhalteraufgaben fragen, welche Ziffern einen Vergleich richtig machen [[pkbkzs 2]]\nWürfel- und Kartenspiele\n– Bei großen Hausnummern entscheidet man nach jedem Wurf, an welche Stelle die Ziffer kommt [[padbenz21 88]]\n– Hausnummern würfeln heißt, Ziffern zu erzeugen und in die Stellen einzutragen [[pkbkzl 4]]",
   "lernvoraussetzungen": "Die Kinder lesen zweistellige Zahlen, kennen Zehnerstangen und Einerwürfel und die Zeichen größer, kleiner, gleich.",
   "lv": {
@@ -406,16 +406,56 @@
     "stufe": "",
     "saetze": 6,
     "liste": [
-     {"v":"0","r":"","bild":""},
-     {"v":"1","r":"","bild":""},
-     {"v":"2","r":"","bild":""},
-     {"v":"3","r":"","bild":""},
-     {"v":"4","r":"","bild":""},
-     {"v":"5","r":"","bild":""},
-     {"v":"6","r":"","bild":""},
-     {"v":"7","r":"","bild":""},
-     {"v":"8","r":"","bild":""},
-     {"v":"9","r":"","bild":""}
+     {
+      "v": "0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": ""
+     }
     ]
    },
    {
@@ -426,8 +466,16 @@
     "stufe": "",
     "saetze": 6,
     "liste": [
-     {"v":"Zehner","r":"","bild":""},
-     {"v":"Einer","r":"","bild":""}
+     {
+      "v": "Zehner",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einer",
+      "r": "",
+      "bild": ""
+     }
     ]
    },
    {
@@ -444,13 +492,70 @@
     "stufe": "erw",
     "saetze": 3,
     "liste": [
-     {"v":"4_ > 46","r":"","bild":""},
-     {"v":"3_ < 34","r":"","bild":""},
-     {"v":"_5 > 60","r":"","bild":""},
-     {"v":"5_ < 52","r":"","bild":""}
+     {
+      "v": "4_ > 46",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3_ < 34",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "_5 > 60",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5_ < 52",
+      "r": "",
+      "bild": ""
+     }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Zahlenschlange",
+   "min": 5,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Jedes Team stellt seine letzte Zahl noch einmal mit zwei Kindern auf: „Stellt euch von der kleinsten bis zur größten Zahl in eine Reihe.“\nStellt danach eine eigene Zahl dazu, zum Beispiel 50: „Wo ist mein Platz?“",
+   "kinder": "Vergleichen sich Paar für Paar und stellen sich um.\nBegründen: „Erst die Zehner, dann die Einer.“\nWeisen der neuen Zahl ihren Platz zu.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Ziffernkarten 0 bis 9"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Schilder Zehner und Einer"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Teams früh fertig gespielt haben. Aus dem Vergleich von zwei Zahlen wird das Ordnen von sechs, bei dem dieselbe Regel mehrfach greift."
+  },
+  "dida": {
+   "exemplar": "Am Kartenzug mit zwei Stellen erfahren die Kinder, was ein Stellenwertsystem ausmacht: Dieselbe Ziffer zählt vorn zehnmal so viel wie hinten. Daraus folgt, dass beim Vergleichen zweier zweistelliger Zahlen zuerst die Zehner entscheiden. Genau diese Rangfolge gilt später für jede weitere Stelle.",
+   "gegenwart": "Zweitklässler vergleichen Hausnummern, Seitenzahlen, Punktestände und Preise. Beim Würfeln und Kartenspielen wollen sie gewinnen und ärgern sich, wenn eine hohe Ziffer an der falschen Stelle landet. Dieser Ärger ist hier der Anlass, über den Platz nachzudenken.",
+   "zukunft": "In Klasse 3 kommt die Hunderterstelle dazu, und die Kinder müssen dann drei Karten verteilen. Beim schriftlichen Rechnen entscheidet später die Stelle, was untereinander steht. Das Schätzen, wie wahrscheinlich eine höhere Karte noch kommt, ist ein erster Schritt zum Umgang mit dem Zufall.",
+   "struktur": "Der Wert einer Zahl hängt an zwei Dingen: welche Ziffern sie hat und wo sie stehen. Die Zehner entscheiden den Vergleich, nur bei gleichen Zehnern zählen die Einer. Ob eine Karte nach vorn soll, hängt davon ab, wie viele der übrigen Karten größer und wie viele kleiner sind.",
+   "zugang": "Zwei Kinder mit Schildern sind die Stellen selbst, und eine Karte wandert sichtbar vom Einer zum Zehner. Die Regel „gegeben ist gegeben“ macht aus dem Ablesen eine Entscheidung mit Folgen. Wer nachlegen will, sieht an Stangen und Würfeln, warum 8 Zehner mehr sind als 9 Einer.",
+   "reduktion": "Gespielt wird nur mit Zehnern und Einern, damit zwei Karten und eine einzige Entscheidung genügen. Von Wahrscheinlichkeit wird nur im Abzählen der größeren und kleineren Karten gesprochen. Der Tipp „5 bis 9 nach vorn“ ist eine Faustregel für die erste Karte und wird ausdrücklich nicht als sichere Regel ausgegeben.",
+   "methodik": "Vor dem Spiel wird nur die Folge des Platzes gezeigt, die Strategie finden die Teams danach aus eigenen Runden. Gespielt wird Team gegen Team, weil so jede Runde einen Vergleich erzwingt, den andere nachprüfen. Die umgekehrte Spielregel kommt erst nach dem Teamrat und prüft, ob der Grund verstanden ist.",
+   "diff": "Alle ziehen, vergeben, lesen und notieren reihum. Die Basis legt jede Zahl mit Zehnerstangen und Einerwürfeln, bevor sie vergleicht. Erweitert löst und erfindet Lückenrätsel wie 4_ > 46 und begründet den Fall der 5. Die Lehrkraft gibt das Material, sobald ein Kind die Zahl mit der höheren Einerziffer für größer hält.",
+   "schwierig": "Manche Kinder halten 39 für größer als 41, weil die 9 groß ist; dann werden beide Zahlen mit Stangen gelegt. Beim Vorlesen wird 72 leicht als 27 gesprochen oder geschrieben, deshalb sagt das Team erst „7 Zehner, 2 Einer“ und dann das Zahlwort. Kinder wollen eine vergebene Karte zurückholen, dann erinnert die Spielregel daran, dass gerade darin das Nachdenken liegt."
+  }
  },
  "blaetter": []
 }

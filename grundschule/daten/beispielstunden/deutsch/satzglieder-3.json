@@ -216,7 +216,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Macht vor: erst die Zeile mit den Zeichen abschneiden und weglegen, dann entlang der Striche neun Karten schneiden.\nZeigt: „Gleiche Spalte auf einen Stapel. Jeden Stapel mit der Klammer oben an den Pappstreifen.“\nHilft bei den Klammern.\nLegt Basis-Kindern die Spalten schon als Streifen hin, wenn das Schneiden schwerfällt.",
+    "lehrer": "Macht vor: erst die Zeile mit den Zeichen abschneiden und weglegen, dann entlang der Striche neun Karten schneiden. Die Zeichen stehen schon auf dem Pappstreifen.\nZeigt: „Gleiche Spalte auf einen Stapel. Jeden Stapel mit der Klammer oben an den Pappstreifen, über sein Zeichen.“\nHilft bei den Klammern.\nLegt Basis-Kindern die Spalten schon als Streifen hin, wenn das Schneiden schwerfällt.",
     "kinder": "Schneiden die neun Karten aus, legen drei Stapel nebeneinander und befestigen sie mit Büroklammern am Pappstreifen.\nÜben das Hochklappen.\nWer fertig ist, hilft dem Nachbarkind bei der Klammer.",
     "medien": [
      {
@@ -237,7 +237,7 @@
     "soz": [
      "pa"
     ],
-    "ort": "Halbkreis",
+    "ort": "am Platz",
     "methoden": [
      "Lernspiel",
      "Partnerkontrolle"
@@ -265,7 +265,7 @@
      "7 Minuten",
      "Blättert, sagt den Satz, entscheidet und tauscht",
      "Zu zweit, abwechselnd",
-     "Zeichen über den Klappen",
+     "Zeichen auf dem Pappstreifen",
      "Beide Kinder haben einen wahren Satz gefunden",
      "Daumen: Gibt’s das?",
      "Partnerspiel „Gibt’s das?“"
@@ -308,9 +308,9 @@
     "kommentarAp": "Jedes Kind darf sein Buch mit nach Hause nehmen und dort weiterspielen."
    }
   ],
-  "material": "Je Kind: Klappbuch-Bogen, Pappstreifen (20 x 7 cm), 3 große Büroklammern, Schere, Kleber, Stifte\nLehrkraft: großes Klappbuch (Karten in Größe A5 an einer Pappe, je 3 in der Spalte), Gong",
+  "material": "Je Kind: Klappbuch-Bogen, 1 Pappstreifen (20 x 10 cm), 3 große Büroklammern, Schere, Kleber, Stifte\nLehrkraft: großes Klappbuch (9 Bildkarten an einer Pappe, je 3 in einer Spalte), Gong",
   "notizen": "Plan B\n– Schneiden dauert: Nur die drei Spalten als Streifen schneiden, die Bilder zeigt man durch Abdecken.\n– Zeit knapp: Nur je Spalte ein eigenes Bild, mit dem Beispiel ergänzt.\nErwartetes Ergebnis\n– Ein Buch mit drei mal drei Bildern, aus dem sich viele Sätze sprechen lassen.\nOrganisation\n– Klammern und Pappstreifen vorab in Schalen an jeden Tisch.\n– Beim Büroklammern helfen, spitze Enden nicht aufbiegen.",
-  "sachanalyse": "Sätze bestehen aus Teilen\n– Satzglieder sind Wörter oder Wortgruppen, die man im Satz umstellen kann [[gsg 85]]\n– Im Mittelpunkt steht das Prädikat, von ihm aus fragt man nach den anderen Teilen [[gsg 86]]\n– Ob ein Satz noch eine Ergänzung braucht, bestimmt das Verb, schlafen oder weinen kommen ohne Objekt aus [[gsg 92]]\nDie drei Teile dieser Stunde\n– Was jemand tut oder was geschieht, sagt das Prädikat, es wird immer mit einem Verb gebildet [[gsg 87]]\n– Nach dem Subjekt fragt man mit wer oder was, mit dem Prädikat kann es einen ganzen Satz bilden [[gsg 90]]\n– Ortsangaben antworten auf wo, woher, wohin oder wie weit [[gsg 102]]\nWas später dazukommt\n– Wann, seit wann, wie oft und wie lange fragen nach der Zeit [[gsg 103]]\n– Im Aussagesatz steht das Prädikat an zweiter Stelle, auch wenn man umstellt [[gsg 88]]",
+  "sachanalyse": "Sätze bestehen aus Teilen\n– Satzglieder sind Wörter oder Wortgruppen, die man umstellen kann, ohne dass sich der Sinn ändert [[gsg 85]]\n– Im Mittelpunkt steht das Prädikat, von ihm aus fragt man nach den anderen Teilen [[gsg 86]]\n– Ob ein Satz noch eine Ergänzung braucht, bestimmt das Verb, schlafen oder weinen kommen ohne Objekt aus [[gsg 92]]\nDie drei Teile dieser Stunde\n– Was jemand tut oder was geschieht, sagt das Prädikat, es wird immer mit einem Verb gebildet [[gsg 87]]\n– Nach dem Subjekt fragt man mit wer oder was, mit dem Prädikat kann es einen ganzen Satz bilden [[gsg 90]]\n– Ortsangaben antworten auf wo, woher, wohin oder wie weit [[gsg 102]]\nWas später dazukommt\n– Wann, seit wann, wie oft und wie lange fragen nach der Zeit [[gsg 103]]\n– Im Aussagesatz steht das Prädikat an zweiter Stelle, auch wenn man umstellt [[gsg 88]]",
   "lernvoraussetzungen": "Die Kinder sprechen in ganzen Sätzen, wenn man sie anregt, und können mit der Schere gerade Linien schneiden. Lesen und Schreiben ist nicht nötig. Die Fragewörter Wer, Was und Wo kennen sie aus dem Alltag.",
   "lv": {
    "vw": [
@@ -367,15 +367,19 @@
   },
   "vorher": [
    {
-    "t": "Großes Klappbuch bauen: 9 Karten A5 bemalen (Bär, Katze, Maus, badet, schläft, tanzt, Bus, Boot, Haus) und an einer Pappe mit 3 Klammern befestigen",
+    "t": "Die neun Bilder für das große Klappbuch zweimal so groß wie A6 drucken, anmalen und mit drei Klammern an einer Pappe befestigen",
     "tage": 2
+   },
+   {
+    "t": "Das große Klappbuch ausprobieren und die Frage-Zeichen ausschneiden",
+    "tage": 1
    },
    {
     "t": "Bogen 24-mal auf festes Papier drucken, Bildchen für die Basis-Kinder ausschneiden",
     "tage": 1
    },
    {
-    "t": "Pappstreifen zuschneiden und mit Büroklammern in Schalen legen",
+    "t": "24 Pappstreifen (20 x 10 cm) schneiden, unten die Zeichen Gesicht, Läufer und Haus aufmalen und mit Büroklammern in Schalen legen",
     "tage": 1
    }
   ],
@@ -441,7 +445,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "basis",
-    "saetze": 2,
+    "saetze": 4,
     "liste": [
      {
       "v": "",

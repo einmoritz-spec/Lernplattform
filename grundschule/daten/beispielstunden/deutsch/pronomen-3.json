@@ -135,7 +135,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Keine Materialien, nur der Stuhlkreis"
+      "name": "Stuhlkreis"
      }
     ],
     "kommentar": "Der Satz bleibt gleich, die gemeinte Person wechselt. Genau dieser Widerspruch ist die Einsicht der Stunde.",
@@ -211,7 +211,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Keine Materialien"
+      "name": "Stuhlkreis"
      }
     ],
     "kommentar": "„Ihr“ wird ohne Fachwort im Gebrauch erlebt: Die Gruppe wird angesprochen.",
@@ -236,36 +236,36 @@
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Schreiben",
+     "Aufgaben bearbeiten",
      "Präsentation"
     ],
     "tz": [
      1,
      4
     ],
-    "lehrer": "Teilt Karten aus: „Mal dich selbst.“\nZeigt, wie ein Kind beim Aufkleben sagt: „Das bin ich“, zum Nachbarn: „Das bist du“, dann alle: „Das sind wir.“\nHilft beim Kleben und legt Wollreste um das Bild.",
-    "kinder": "Malen sich.\nKleben ihre Karte auf das Plakat und sagen die drei Sätze.\nKleben die Wollfäden als Netz dazu.",
+    "lehrer": "Teilt Karten aus: „Mal dich selbst.“\nLegt auf jeden Gruppentisch ein A3-Blatt.\nMacht nach sechs Minuten am ersten Tisch vor: beim Aufkleben „Das bin ich“, zum Nachbarkind „Das bist du“ und mit dem Bogen „Das sind wir“.\nGeht von Tisch zu Tisch und hört zu.\nHängt am Ende die sechs Blätter zum Klassenbild zusammen.",
+    "kinder": "Malen sich.\nKleben reihum ihre Karte auf das Gruppenblatt und sagen „Das bin ich“, dann zum Nachbarkind „Das bist du“.\nRufen, wenn alle kleben, als Gruppe „Das sind wir“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "24 Karten A6, Plakat, Kleber, Wollreste"
+      "name": "24 Karten A6, 6 Blätter A3, Klebestifte, Stifte"
      },
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Satzstreifen ich, du, wir"
+      "name": "Satzbilder ich, du, wir"
      }
     ],
-    "kommentar": "Jedes Kind sagt die drei Sätze im richtigen Bezug beim echten Handeln.",
-    "kommentarAp": "Das Plakat zeigt die Klasse als Gemeinschaft, an der jedes Kind beteiligt ist.",
+    "kommentar": "Jedes Kind sagt die Sätze, während es wirklich sich und ein anderes Kind meint. In der Vierergruppe kommt jedes schnell an die Reihe und niemand wartet in einer langen Schlange am Plakat.",
+    "kommentarAp": "Aus sechs Gruppenbildern wird ein Klassenbild, an dem jedes Kind sichtbar ist.",
     "auftrag": [
      "10 Minuten",
      "Male dich und klebe dein Bild auf.",
      "Allein malen, in der Gruppe kleben",
-     "Sätze an der Tafel und Zeigegesten",
+     "Drei Satzbilder an der Tafel und die Zeigegesten",
      "Fertig, wenn dein Bild klebt und du die Sätze gesagt hast.",
-     "Die Gruppe hört zu",
-     "Klassenbild"
+     "Die Gruppe hört zu und zeigt mit.",
+     "Karte, Stifte, Gruppenblatt"
     ],
     "teile": [
      {
@@ -274,7 +274,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Erzählt zusätzlich über ein drittes Kind: „Er malt gern“ oder „Sie mag Hunde“, und zeigt, mit wem es spricht."
+      "t": "Erzählt zusätzlich über ein drittes Kind: „Er malt gern“ oder „Sie mag Hunde“, und zeigt, zu wem es spricht."
      }
     ]
    },
@@ -304,9 +304,9 @@
     "kommentarAp": "Ein gemeinsamer Vers schließt die Stunde freundlich ab."
    }
   ],
-  "material": "1 großes Wollknäuel (etwa 100 m) und Wollreste\n24 weiße Karten A6, Wachsmal- oder Buntstifte, 1 Plakat, Klebestifte\nPlatz für einen Stuhlkreis",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: „Ich“, „du“ und „wir“ meinen immer jemand anderen, je nachdem, wer spricht und wen er ansieht.\n– Wörter wie „Pronomen“ fallen nicht. „Er“ und „sie“ über Dritte sind nur Erweiterung.\nDifferenzierung\n– Basis: Sätze mit „ich“ und „du“ mit Geste.\n– Erweitert: über ein drittes Kind sprechen und zeigen, mit wem man spricht.\nWenn die Zeit knapp wird\n– Das Malen mit fertigen Umrissen kürzen: nur Gesicht und Lieblingsfarbe.\nFrühe Kinder\n– Legen Wollfäden vom Bild zum Bild eines Kindes und sagen „du“.\nSicherheit und Sensibilität\n– Die Wolle nicht um Hals oder Finger wickeln. Niemand muss etwas Persönliches sagen, „Ich mag Äpfel“ reicht.",
-  "sachanalyse": "Sprecherrollen\n– „Ich“ steht für die Person, die von sich spricht, „du“ für die angesprochene, die dritte Person für jemanden, über den gesprochen wird [[gsg 50–53]]\n– Zu jeder dieser Rollen gibt es Einzahl und Mehrzahl, etwa ich und wir [[gsg 50–53]]\n– Mit „er“ und „sie“ spricht man über jemanden, der schon genannt wurde [[gsg 50–53]]\nZugehörigkeit und Höflichkeit\n– Mit mein und dein sagt man, zu wem etwas oder jemand gehört [[gsg 54]]\n– Zu ich gehört mein, zu du gehört dein [[gsg 55]]\n– In der höflichen Anrede wird Sie statt du benutzt und großgeschrieben [[rdrreg]]\nNamen\n– Auch Eigennamen wie Max zählen zu den Nomen [[gsg 8]]\n– Mein Freund, meine Freundin: Das Besitzwort richtet sich nach dem Nomen, das folgt [[gsg 56]]",
+  "material": "1 großes Wollknäuel (etwa 100 m)\n24 weiße Karten A6, 6 Blätter A3, Wachsmalstifte, Klebestifte, Klebeband\nPlatz für einen Stuhlkreis",
+  "notizen": "Plan B\n– Das Netz verheddert sich oder das Werfen klappt nicht: Das Knäuel über den Boden rollen lassen.\n– Zeit knapp: nur Gesicht und Lieblingsfarbe malen.\nErwartete Ergebnisse\n– Fast alle Kinder wechseln richtig zwischen „ich“ und „du“ und zeigen beim Vers passend. Die Begründung „wer spricht“ gelingt manchen erst durch Zeigen.\nSicherheit und Rücksicht\n– Wolle nicht um Hals oder Finger wickeln.\n– Niemand muss etwas Persönliches sagen, „Ich mag Äpfel“ reicht. Wer nicht sprechen mag, zeigt.",
+  "sachanalyse": "Sprecherrollen\n– „Ich“ steht für die Person, die von sich spricht, „du“ für die angesprochene, die dritte Person für jemanden, über den gesprochen wird [[gsg 50–53]]\n– Zu jeder dieser Rollen gibt es Einzahl und Mehrzahl, etwa ich und wir [[gsg 50–53]]\n– Mit „er“, „sie“ und „es“ ersetzt man schon genannte Nomen [[gsg 50–53]]\nZugehörigkeit und Höflichkeit\n– Mit mein und dein sagt man, zu wem etwas oder jemand gehört [[gsg 54]]\n– Zu ich gehört mein, zu du gehört dein [[gsg 55]]\n– Das höfliche Anredepronomen Sie wird großgeschrieben, du schreibt man klein [[rdrreg]]\nNamen\n– Eigennamen wie Max, mit denen man jemanden benennt, zählen zu den Nomen [[gsg 9]]\n– Mein Freund, meine Freundin: Das Besitzwort richtet sich nach dem Nomen, das folgt [[gsg 56]]",
   "lernvoraussetzungen": "Die Kinder sprechen in Ich-Sätzen und kennen die Namen der anderen. Gesten nachzumachen gelingt ihnen. Ob sie „ich“ und „du“ bewusst unterscheiden, zeigt sich erst im Spiel.",
   "lv": {
    "vw": [
@@ -370,11 +370,15 @@
   ],
   "vorher": [
    {
-    "t": "Wollknäuel abwickeln, Ende gut befestigen und Probewurf machen",
+    "t": "Wollknäuel abwickeln, neu locker wickeln und einen Probewurf machen",
     "tage": 1
    },
    {
-    "t": "24 Karten A6 und das Plakat bereitlegen, Überschrift „Das sind wir“ groß darauf schreiben",
+    "t": "24 Karten A6 und 6 Blätter A3 bereitlegen, auf jedes Blatt „Das sind wir“ schreiben",
+    "tage": 1
+   },
+   {
+    "t": "Drei Satzbilder drucken und an die Tafel legen",
     "tage": 1
    }
   ],
@@ -383,34 +387,68 @@
     "id": "k1",
     "name": "Zeigevers",
     "art": "text",
-    "text": "Ich, ich, ich,\ndie Hand, die zeigt auf mich.\nDu, du, du,\ndir schau ich freundlich zu.\nWir, wir, wir,\nzusammen sind wir hier."
+    "text": "Ich, ich, ich,\ndie Hand, die zeigt auf mich.\nDu, du, du,\ndir schau ich freundlich zu.\nWir, wir, wir,\nzusammen sind wir hier.\n\nich: Hand aufs Herz\ndu: offene Hand zum Nachbarkind\nwir: beide Arme im Bogen um alle"
    },
    {
     "id": "k2",
-    "name": "Satzstreifen ich, du, wir",
+    "name": "Satzbilder ich, du, wir",
     "art": "karten",
-    "gr": "streifen",
+    "gr": "gross",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "Das bin ich.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:allein",
+      "v": "Das bin ich."
      },
      {
-      "v": "Das bist du.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:zuzweit",
+      "v": "Das bist du."
      },
      {
-      "v": "Das sind wir.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:gruppe",
+      "v": "Das sind wir."
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer sagt ich?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Setzt ein Kind mit geschlossenen Augen in die Mitte.\nTippt leise ein Kind an: „Sag: Hier bin ich.“\nFragt das Kind in der Mitte: „Wer ist ich?“\nFragt am Ende: „Warum hieß ich jedes Mal jemand anderes?“",
+   "kinder": "Das angetippte Kind sagt „Hier bin ich.“\nDas Kind in der Mitte öffnet die Augen, zeigt und sagt: „Du bist es.“\nAntworten: „Weil immer ein anderes Kind geredet hat.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stuhlkreis"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Klassenbild früh hängt. Die Kinder müssen „ich“ allein an der Stimme der sprechenden Person festmachen, ohne eine Zeigegeste zu sehen."
+  },
+  "dida": {
+   "exemplar": "„Ich bin hier die Lehrerin“ aus dem Mund eines Kindes zeigt an einem einzigen Satz, dass es Wörter gibt, deren Bedeutung vom Sprecher abhängt. Was die Kinder an ich, du und wir erleben, gilt für alle Wörter, mit denen man im Gespräch auf Personen zeigt.",
+   "gegenwart": "Erstklässler benutzen ich und du ständig, denken aber nicht darüber nach. Beim Weitersagen merkt man die Mühe: „Er hat gesagt, ich bin doof“ lässt offen, wer gemeint ist. Wer Deutsch neu lernt, wiederholt vielleicht das Du, mit dem er angesprochen wurde.",
+   "zukunft": "In Klasse 2 ersetzen er, sie, es genannte Dinge, in Klasse 3 und 4 heißen diese Wörter Personalpronomen und helfen beim Überarbeiten. Auch wörtliche Rede versteht nur, wer weiß, dass das Ich darin zur sprechenden Figur gehört.",
+   "struktur": "Drei Rollen gehören zu jedem Gespräch: wer spricht, wer angesprochen wird und wer dazugehört. Ich, du und wir benennen diese Rollen und nicht bestimmte Menschen. Wechselt der Sprecher, wandern die Wörter mit.",
+   "zugang": "Ein Kind, das sagt, es sei die Lehrerin, ist komisch und ein Rätsel zugleich. Der Wollfaden macht danach sichtbar, von wem zu wem gesprochen wird, und die Gesten geben jedem der drei Wörter eine Richtung im Raum.",
+   "reduktion": "Ausgewählt sind ich, du und wir, weil die Kinder auf die gemeinten Personen zeigen können. Er und sie kommen nur als Angebot für Sichere vor, ihr nur im Gebrauch. Fachwörter und Schreibung bleiben weg. „Wir“ wird als die Gruppe mit mir erklärt; dass es den Angesprochenen nicht immer einschließt, ist für den Anfang entbehrlich.",
+   "methodik": "Das Rätsel steht am Anfang, damit das Wollspiel etwas zu klären hat. Im Kreis sehen alle, wohin der Faden geht, deshalb ist er besser als ein Spiel am Platz. Gemalt wird erst nach dem Sprechen, damit die Kinder beim Aufkleben die drei Sätze schon sicher sagen können. Ein Arbeitsblatt gibt es nicht: Die Wörter leben im Ansprechen, nicht auf Papier.",
+   "diff": "Alle sagen im Netz „Ich mag … Und du?“, sprechen den Vers und stellen sich beim Klassenbild vor. Basis stützt sich auf Vormachen, Satzanfang und Zeigen. Erweitert spricht über ein drittes Kind und zeigt, zu wem es redet. Wer im Netz nur den Gegenstand nennt, bekommt den Satzanfang vorgesprochen; wer sicher ist, wird nach dem dritten Kind gefragt.",
+   "schwierig": "Ein Kind wiederholt „Du magst Hunde“ statt „Ich mag Hunde“: auf seine Brust zeigen und den Satz neu beginnen. Jemand meint, ich sei immer die Lehrkraft: zwei Kinder denselben Satz sagen lassen und jeweils zeigen. Beim Vers gehen die Gesten durcheinander: langsamer sprechen und erst nur ich und du üben."
+  }
  },
  "blaetter": []
 }

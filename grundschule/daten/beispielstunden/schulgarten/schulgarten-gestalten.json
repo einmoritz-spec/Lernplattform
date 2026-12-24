@@ -112,7 +112,9 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Zeigt an der Tafel einen einfachen Plan vom Schulhof mit Schule, Wasserhahn, Schatten und sonnigen Flächen. Legt wortlos die Karte „Teich“ direkt neben die Karte „Spielplatz“.\nWartet.\nFragt: „Was meint ihr?“\nHält die Einwände an der Tafel fest, zum Beispiel Sicherheit, Sonne, Lärm.\nStellt die Forscherfrage: Wo bekommt jedes Ding seinen guten Platz?",
     "kinder": "Betrachten den Plan.\nÄußern sich spontan: „Da kann man reinfallen“, „Beim Spielen ist es zu laut für die Tiere“.\nNennen weitere Dinge, die ein Schulgarten braucht.",
     "medien": [
@@ -143,19 +145,20 @@
      1,
      3
     ],
-    "lehrer": "Sagt: „Bevor man plant, muss man wissen, was man hat und wer etwas braucht.“\nLässt am Plan den Bestand nennen: Schule, Wasserhahn, Schatten, sonnige Felder.\nVerteilt das Planungsblatt mit den Regeln und erklärt das Wort „neben“: zwei Felder teilen sich eine Seite.\nFragt bei Teich, Gemüsebeet und Sitzecke: „Warum gilt diese Regel?“\nIn jeder Gruppe wählt jedes Kind einen Wunsch: Gemüse ernten, spielen, ausruhen oder Tiere beobachten.",
-    "kinder": "Lesen den Plan und benennen, was schon da ist.\nLesen die Regeln und erklären sie, zum Beispiel „Gemüse braucht viel Sonne und Wasser in der Nähe“.\nNotieren ihren Wunsch auf einem Zettel.",
+    "lehrer": "Sagt: „Bevor man plant, muss man wissen, was man hat und wer etwas braucht.“\nLässt am Plan den Bestand nennen: Schule, Wasserhahn, Schatten, sonnige Felder.\nVerteilt das Planungsblatt mit den Regeln und erklärt das Wort „neben“: zwei Felder teilen sich eine Seite.\nFragt bei Teich, Gemüsebeet und Sitzecke: „Warum gilt diese Regel?“\nGibt jeder Gruppe vier Wunschkarten. Jedes Kind zieht eine und vertritt diesen Wunsch.",
+    "kinder": "Lesen den Plan und benennen, was schon da ist.\nLesen die Regeln und erklären sie, zum Beispiel „Gemüse braucht viel Sonne und Wasser in der Nähe“.\nZiehen eine Wunschkarte, lesen sie vor und sagen, ob ihr Wunsch zu den Regeln passt.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "je Kind ein Wunschzettel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wunschkarten für die Rollen"
      }
     ],
-    "kommentar": "Die fünf Planungsschritte beginnen mit Bestandsaufnahme und Wünschen [[lkb 19–21]]. Die Wünsche sind absichtlich verschieden, damit später wirklich ausgehandelt werden muss."
+    "kommentar": "Bestand und Wünsche liegen offen, bevor eine Karte bewegt wird. Die gezogenen Rollen widersprechen sich teilweise, sodass ausgehandelt werden muss, ohne dass jemand Eigenes preisgibt."
    },
    {
     "phase": "Planen",
@@ -172,20 +175,22 @@
      2,
      3
     ],
-    "lehrer": "Verteilt je Gruppe das Planungsblatt und die ausgeschnittenen Planungskarten.\nSagt: „Legt erst, schreibt erst am Schluss. Wer die Karte verschiebt, sagt warum.“\nGeht herum und fragt: „Wem gefällt dieser Platz nicht? Was wäre ein Kompromiss?“\nBei sehr schnellen Gruppen: eine eigene Karte erfinden lassen.",
-    "kinder": "Legen die Karten auf den Plan, verschieben und begründen.\nPrüfen jede Karte an den Regeln.\nEinigen sich und übertragen die Namen mit Bleistift in die Felder.",
+    "lehrer": "Verteilt je Gruppe die Planungskarten.\nSagt: „Legt erst, schreibt erst am Schluss. Wer eine Karte verschiebt, sagt warum.“\nGeht herum und fragt: „Wessen Wunsch ist hier schwer zu erfüllen? Was wäre ein Kompromiss?“\nBei sehr schnellen Gruppen: die eigene Karte ausfüllen lassen.",
+    "kinder": "Legen die Karten auf den Plan, verschieben und begründen aus ihrer Rolle.\nPrüfen jede Karte an den Regeln.\nEinigen sich und übertragen die Namen mit Bleistift in die Felder.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Planungskarten"
      },
      {
-      "typ": "frei",
-      "name": "je Gruppe: Schere, Planungskarten ausgeschnitten"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungsbeispiel für die Lehrkraft"
      },
      {
       "typ": "werkz",
@@ -193,15 +198,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Legen mit verschiebbaren Karten erlaubt Ausprobieren und Ändern, ohne zu radieren. Es gibt mehrere gute Lösungen, entscheidend ist die Begründung.",
+    "kommentar": "Verschiebbare Karten erlauben Ausprobieren und Ändern, ohne zu radieren. Es gibt mehrere gute Lösungen, deshalb zählt die Begründung und nicht das Nachlegen eines Musters.",
     "auftrag": [
      "22 Minuten",
      "Legt die Karten so auf den Plan, dass alle Regeln stimmen. Tragt die Namen ein.",
-     "In der Vierergruppe: jedes Kind vertritt einen Wunsch.",
+     "In der Vierergruppe: jedes Kind vertritt seine Wunschkarte.",
      "Regeln auf dem Planungsblatt, Satzanfänge „Mir ist wichtig …“, „Wir könnten …“",
-     "Fertig, wenn alle Regeln abgehakt sind und jedes Kind einverstanden ist.",
+     "Fertig, wenn alle Regeln abgehakt sind und jedes Kind mit dem Plan leben kann.",
      "Prüft mit dem Finger Regel für Regel.",
      "Blatt „Unser Gartenplan“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Plant mit fünf Karten ohne Hecke, dann entfällt Regel 5. Hakt jede Regel einzeln ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant alle sechs Karten, erfindet eine eigene Karte mit Begründung und zeichnet Wege für ein Kind im Rollstuhl ein."
+     }
     ]
    },
    {
@@ -219,15 +234,15 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt zwei Meterstäbe auf den Boden und sagt: „So breit soll ein Hauptweg sein: 1,50 m.“\nBittet zwei Kinder, nebeneinander durchzugehen, dann eines mit ausgestreckten Armen.\nZeigt 90 cm als schmalen Nebenweg.\nFragt: „Passt euer Plan für ein Kind im Rollstuhl?“",
-    "kinder": "Stehen auf, legen Meterstäbe aus und gehen nebeneinander durch.\nVergleichen den Hauptweg und den Nebenweg.\nÜberlegen, wo in ihrem Plan ein Weg fehlt.",
+    "lehrer": "Klebt mit Klebeband zwei Linien im Abstand von 1,50 m auf den Boden und sagt: „So breit soll ein Hauptweg sein.“\nBittet zwei Kinder, nebeneinander durchzugehen, dann eines mit ausgestreckten Armen.\nKlebt daneben einen Weg von 90 cm: „So schmal darf ein Nebenweg höchstens sein.“\nFragt: „Passt euer Plan für ein Kind im Rollstuhl?“",
+    "kinder": "Stehen auf und gehen in beiden Wegen, allein und zu zweit.\nVergleichen den Hauptweg und den Nebenweg.\nÜberlegen zu zweit, wo in ihrem Plan ein Weg fehlt.",
     "medien": [
      {
       "typ": "frei",
-      "name": "vier Meterstäbe oder Klebeband"
+      "name": "Klebeband, 2 Maßbänder"
      }
     ],
-    "kommentar": "Die Kinder erfahren die Maße mit dem eigenen Körper. Das bereitet die Prüfung vor, denn auf dem kleinen Plan sind Wegbreiten sonst nur Zahlen."
+    "kommentar": "Die Kinder erfahren die Maße mit dem eigenen Körper. Auf dem kleinen Plan wären Wegbreiten sonst nur Zahlen."
    },
    {
     "phase": "Pläne prüfen",
@@ -253,7 +268,12 @@
      {
       "typ": "thema",
       "ref": "schulgarten/schulgarten-gestalten?abschnitt=bilder",
-      "name": "Bild: fünf Nutzungsräume"
+      "name": "Bild „Fünf Nutzungsräume“ zum Zeigen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
      }
     ],
     "kommentar": "Fremde Pläne sind leichter zu prüfen als der eigene. Die Kriterien liegen vor, deshalb wird nicht nach Geschmack geurteilt.",
@@ -284,7 +304,7 @@
      3,
      4
     ],
-    "lehrer": "Lässt die Kinder eine Sternaufgabe auf dem Blatt „Plan prüfen“ wählen.\nBietet bei Bedarf den Wortspeicher an der Tafel an: Sonne, Wasser, Schatten, Sicherheit, Ruhe, Weg.\nErinnert: „Ein großes Gartenprojekt dauert mehrere Jahre. Womit würdet ihr anfangen?“",
+    "lehrer": "Lässt die Kinder auf dem Blatt „Plan prüfen“ eine Sternaufgabe wählen.\nHängt den Wortspeicher an die Tafel: Sonne, Wasser, Schatten, Sicherheit, Ruhe, Weg.\nErinnert: „Ein großes Gartenprojekt dauert mehrere Jahre. Womit würdet ihr anfangen?“",
     "kinder": "Schreiben eine Begründung oder einen Kompromiss auf.\nTauschen sich mit dem Nachbarkind aus.\nÜberlegen, was im ersten Jahr machbar ist.",
     "medien": [
      {
@@ -292,7 +312,7 @@
       "ref": "b3"
      }
     ],
-    "kommentar": "Schreiben zwingt zum klaren Begründen. Der Hinweis auf den langen Zeitraum führt zum kleinen Anfang, der im Buch empfohlen wird [[lkb 18]].",
+    "kommentar": "Schreiben zwingt jedes Kind zu einer eigenen Begründung, auch wenn in der Gruppe andere geredet haben. Die Frage nach dem Anfang führt von der großen Planung zum machbaren ersten Schritt.",
     "auftrag": [
      "8 Minuten",
      "Wähle eine Sternaufgabe und schreibe in ganzen Sätzen.",
@@ -301,6 +321,16 @@
      "Fertig, wenn eine Aufgabe in zwei Sätzen beantwortet ist.",
      "Dem Nachbarkind vorlesen.",
      "Blatt „Plan prüfen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beantwortet die Aufgabe mit einem Stern: zwei Dinge aus dem Plan und warum sie dort stehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beantwortet die Aufgaben mit zwei oder drei Sternen: Kompromiss und Wege für ein Kind im Rollstuhl."
+     }
     ]
    },
    {
@@ -329,8 +359,8 @@
     "kommentar": "Die Rückkehr zum Anfang macht den Zuwachs hörbar. Die Zielscheibe trennt Sachurteil und Zusammenarbeit, sodass beides getrennt besprochen werden kann."
    }
   ],
-  "material": "Je Gruppe: Planungsblatt, ausgeschnittene Planungskarten, Schere, Bleistift\nJe Kind: Blatt „Plan prüfen“, Wunschzettel\nFür die Lehrkraft: großer Plan an der Tafel, große Karten „Teich“ und „Spielplatz“, vier Meterstäbe oder Klebeband, Zielscheibe, Klebepunkte, Bild der fünf Nutzungsräume, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein guter Platz ergibt sich aus dem, was etwas braucht (Sonne, Wasser, Ruhe, Sicherheit), und aus den Wünschen aller.\n– Der Plan ist ein Modell. Ob er auf das eigene Gelände passt, prüft später eine Bestandsaufnahme draußen.\n– Mögliche Lösung: Gemüsebeet D1, Regentonne C1, Sitzecke A2, Hecke A3, Spielplatz A4, Teich C3. Andere Lösungen sind richtig, wenn die Regeln erfüllt sind.\n\nDifferenzierung\n– Basis: fünf Karten ohne Hecke (Regel 5 entfällt), Regeln einzeln abhaken, Sternaufgabe mit einem Stern, Satzanfänge.\n– Erweitert: eigene Karte erfinden, Wege für Rollstuhlfahrende einzeichnen, Sternaufgaben mit zwei und drei Sternen.\n– Sprache: Die Wörter sonnig, Schatten, neben, Ruhe, Kompromiss hängen mit Skizze an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Wege werden nur von der Lehrkraft vorgemessen, die Sternaufgabe wird Hausaufgabe.\n\nSicherheit\n– Scheren am Platz schneiden lassen. Meterstäbe flach legen, nicht damit herumlaufen.\n– Im echten Garten gilt: Teiche liegen abseits von Wegen und Spielbereichen und sind am Ufer gesichert [[lkb 22]]. Regentonnen brauchen eine Abdeckung [[lkb 20–21]].",
+  "material": "je Gruppe: 1 Planungsblatt, 1 Bleistift\nje Kind: Blatt „Plan prüfen“, 1 Stift\ngroßer Schulgeländeplan, große Karten „Teich“ und „Spielplatz“\nKlebeband, 2 Maßbänder, Zielscheibe, Klebepunkte, Timer\nReserve: 1 Plakat",
+  "notizen": "Plan B\n– Die Zeit wird knapp: Die Wege klebt nur die Lehrkraft, die Sternaufgabe wird Hausaufgabe.\n– Eine Gruppe findet keine Lösung: Sitzecke nach A2 und Hecke nach A3 setzen, den Rest selbst legen lassen.\n\nErwartete Ergebnisse\n– Mehrere Pläne sind richtig, ein Beispiel steht bei den Karten.\n– Die Wünsche von Spielkind und Ruhekind lassen sich nicht beide voll erfüllen. Das ist gewollt.\n\nSicherheit\n– Im echten Garten liegen Teiche abseits von Wegen und Spielbereichen und sind am Ufer gesichert, Regentonnen haben eine Abdeckung.\n– Beim Gehen auf den Klebewegen nicht rennen.\n\nOrganisation\n– Bei anderer Kinderzahl übernimmt in Dreiergruppen ein Kind zwei Wunschkarten.",
   "sachanalyse": "Wo Dinge hinpassen\n– Für das Pflanzenwachstum zählen Licht, Boden und Wasser [[lkb 20–21]]\n– Ein Gemüsegarten braucht von März bis September mindestens den halben Tag Sonne, ein Teich etwa sechs Stunden am Tag [[lkb 20–21]]\n– Ein Wasseranschluss gehört nahe an die Beete, Regentonnen brauchen aus Sicherheitsgründen eine Abdeckung [[lkb 20–21]]\n– Neben sonnigen Beeten braucht es einen schattigen Platz für Pausen und Besprechungen [[fuchs22 9]]\n– Teiche liegen entfernt von Wege- und Spielbereichen und werden am Ufer gesichert [[lkb 22]]\nFür alle planen\n– Ein Schulgelände hat fünf Nutzungsräume: Spiel und Bewegung, Ruhe und Gespräch, Natur, Handeln und Sinne [[lkb 19]]\n– Beim Aufteilen achtet man darauf, dass sich benachbarte Bereiche nicht stören [[lkb 18–19]]\n– Ruhe- und Kommunikationsräume werden von Spielräumen optisch und akustisch getrennt [[lkb 19]]\n– Barrierefrei sind Hauptwege mit 1,50 m Breite und Nebenwege mit mindestens 90 cm [[fuchs22 11]]\nSo läuft eine Planung\n– Fünf Schritte: Bestandsaufnahme, Wünsche, Gesamtplan, Umsetzung, Nutzung und Pflege [[lkb 19–21]]\n– Am Anfang steht ein kleines, überschaubares Vorhaben, das mehrere Jahre gepflegt wird [[lkb 18]]\n– Greift ein Projekt in die Struktur des Geländes ein, wird der Schulträger mit dem Gartenbauamt eingebunden [[lkb 18]]\n– Vor dem Start klärt man, wer mitmacht, wie viel Zeit und Geld da ist und wer in den Ferien gießt [[fuchs22 8]]",
   "lernvoraussetzungen": "Die Kinder kennen den Schulhof und einige Gartenelemente. Sie können eine Tabelle oder ein Raster lesen. Dass Pflanzen und Menschen verschiedene Ansprüche an einen Platz haben und eine Planung beide abwägt, ist neu.",
   "lv": {
@@ -390,7 +420,7 @@
      "art": "diff"
     },
     {
-     "t": "Erweiterte Gruppen erfinden eine eigene Karte und planen Wege für alle",
+     "t": "Erweiterte Gruppen erfinden eine Karte und planen Wege für alle",
      "art": "diff"
     },
     {
@@ -398,7 +428,7 @@
      "art": "sprache"
     },
     {
-     "t": "Planungskarten vorher ausschneiden lassen oder schon ausgeschnitten bereitlegen",
+     "t": "Planungskarten und Wunschkarten schon geschnitten bereitlegen",
      "art": "orga"
     }
    ],
@@ -410,7 +440,127 @@
    "Die Schülerinnen und Schüler können in der Planungsgruppe nach den Regeln des Planungsblatts einen Gartenplan erstellen.",
    "Die Schülerinnen und Schüler können bei unterschiedlichen Wünschen sachlich und mit Begründung einen Kompromiss aushandeln.",
    "Die Schülerinnen und Schüler können mit Hilfe der Prüftabelle kriterienbezogen den Plan einer anderen Gruppe beurteilen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Planungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gemüsebeet\nSonne, nah am Wasser"
+     },
+     {
+      "v": "Regentonne\nan der Schule, Deckel"
+     },
+     {
+      "v": "Teich\nSonne, mit Zaun"
+     },
+     {
+      "v": "Sitzecke\nSchatten, Ruhe"
+     },
+     {
+      "v": "Spielplatz\ndarf laut sein"
+     },
+     {
+      "v": "Hecke\ntrennt und schützt"
+     },
+     {
+      "v": "Eigene Karte:\n\nwas braucht sie?"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wunschkarten für die Rollen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gärtnerkind\nIch will Gemüse ernten. Mein Beet soll ganz nah am Wasser sein."
+     },
+     {
+      "v": "Spielkind\nIch will toben. Der Spielplatz soll ganz nah bei der Sitzecke sein, zum Verschnaufen."
+     },
+     {
+      "v": "Ruhekind\nIch will Ruhe. Die Sitzecke soll weit weg vom Lärm sein."
+     },
+     {
+      "v": "Tierkind\nIch will Tiere beobachten. Der Teich soll ganz nah bei der Sitzecke sein."
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungsbeispiel für die Lehrkraft",
+    "art": "text",
+    "text": "Eine mögliche Lösung:\nGemüsebeet D1     Regentonne C1\nSitzecke A2       Hecke A3\nSpielplatz A4     Teich C3\n\nAndere Lösungen sind richtig, wenn alle fünf Regeln erfüllt sind.\nDie Wünsche von Spielkind und Ruhekind lassen sich nicht beide voll erfüllen: Die Hecke zwischen Sitzecke und Spielplatz ist ein Kompromiss."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Großen Schulgeländeplan (Schule, Wasserhahn, Schatten, sonnige Flächen) an die Tafel oder auf ein Plakat zeichnen, dazu zwei große Karten „Teich“ und „Spielplatz“",
+    "tage": 2
+   },
+   {
+    "t": "Planungskarten und Wunschkarten drucken, schneiden und je Gruppe in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "Klebeband und zwei lange Maßbänder bereitlegen und eine freie Bodenfläche vorbereiten",
+    "tage": 0
+   },
+   {
+    "t": "Zielscheibe mit zwei Feldern zeichnen und Klebepunkte bereitlegen",
+    "tage": 0
+   },
+   {
+    "t": "Prüfen, ob sich das Bild der fünf Nutzungsräume an die Wand werfen lässt, sonst groß ausdrucken",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Passt unser Plan an unsere Schule?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Fragt: „Wo ist an unserer Schule morgens und mittags Sonne? Wo ist Wasser? Wo wird gerannt?“\nSagt: „Sucht in eurem Plan eine Sache, die bei uns anders stehen müsste, und begründet.“\nSchreibt Vermutungen auf, die draußen geprüft werden sollen.",
+   "kinder": "Sammeln Beobachtungen vom eigenen Schulhof.\nNennen eine Änderung, zum Beispiel „Bei uns ist der Wasserhahn hinter der Turnhalle, das Beet muss dorthin“.\nSagen, was sie noch nachschauen müssen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Plakat „Das prüfen wir draußen“ und 1 Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Prüfung früh fertig ist. Die Kinder merken, dass ein Plan am Tisch erst durch eine Bestandsaufnahme vor Ort brauchbar wird."
+  },
+  "dida": {
+   "exemplar": "Der Gartenplan auf sechzehn Feldern steht für jede Planung, bei der Ansprüche von Pflanzen, Tieren und Menschen an denselben Raum zusammenkommen. An fünf Regeln lernen die Kinder, dass ein Platz nicht frei gewählt, sondern begründet wird. So planen Erwachsene auch Spielplätze und Schulhöfe.",
+   "gegenwart": "Die Kinder kennen Streit um Plätze auf dem Schulhof: Fußball oder Ruhe, rennen oder reden. Manche haben Beete oder eine Regentonne zu Hause gesehen. In der Stunde erleben sie, dass man solche Konflikte mit Gründen statt mit Lautstärke lösen kann.",
+   "zukunft": "Bestand, Wünsche und Plan sind die ersten Schritte, die bei jedem Umbau wiederkehren. Das Lesen eines Rasters führt zu Plänen und Karten, die Kompromisssuche zur Mitbestimmung im Klassenrat. Die Wegbreiten sensibilisieren für Hindernisse, die man selbst nicht spürt.",
+   "struktur": "Jedes Element stellt Bedingungen an seinen Nachbarn: Das Beet will Sonne und Wasser, die Sitzecke Schatten und Ruhe, der Teich Sonne und Abstand vom Toben. Die Hecke vermittelt zwischen Unvereinbarem. Weil eine verschobene Karte andere Regeln verletzen kann, hängt alles zusammen.",
+   "zugang": "Die Karte „Teich“ liegt wortlos neben dem Spielplatz. Der Fehler ist so augenfällig, dass die Kinder selbst Gründe nennen, und aus den Gründen werden die Regeln. Die Wunschkarten geben jedem Kind eine Stimme, die es vertreten darf, ohne Privates zu sagen.",
+   "bildung": "Die Kinder erfahren, dass ein gemeinsamer Ort gestaltet werden kann und dass dabei niemand alles bekommt. An sich erleben sie, dass sie mitreden dürfen und nachgeben können, ohne zu verlieren. Ein guter Garten zeigt sich daran, dass auch leise und eingeschränkte Menschen darin Platz haben.",
+   "reduktion": "Das Gelände schrumpft auf ein Raster, Himmelsrichtungen und Jahreszeiten werden durch die Wörter sonnig und Schatten ersetzt. Boden, Kosten, Pflege und Genehmigungen bleiben weg. Der Teich wird nur mit Abstand und Zaun gesichert. Für echte Teiche gelten strengere Vorgaben, die Erwachsene prüfen müssen.",
+   "lernaufgabe": "„Plant einen Schulgarten, in dem jedes Ding bekommt, was es braucht, und mit dem jede Rolle in eurer Gruppe leben kann.“ Die Aufgabe hat viele richtige Lösungen und erzwingt Widersprüche. Wer eine Karte verschiebt, muss fragen, was dadurch anderswo kaputtgeht.",
+   "methodik": "Die Regeln werden vor dem Legen besprochen, sonst streiten die Gruppen nach Geschmack. Gelegt wird in Vierergruppen, weil jede Rolle gehört werden muss. Geprüft wird ein fremder Plan, denn den eigenen liest man so, wie man ihn gemeint hat. Die Wege werden am Boden geklebt und nicht nur genannt.",
+   "diff": "Alle erklären die Regeln, vertreten eine Rolle, planen, prüfen und schreiben. Basis plant fünf Karten, hakt Regel für Regel ab und schreibt zwei Begründungen. Erweitert erfindet eine Karte, zeichnet Wege ein und wägt ab, wem der Kompromiss etwas abverlangt. Gruppen, die nach zehn Minuten noch keine Karte fest haben, beginnen mit dem Beet neben dem Wasserhahn.",
+   "schwierig": "„Neben“ wird als schräg daneben verstanden: an zwei Feldern mit dem Finger die gemeinsame Seite zeigen. Ein Kind besteht auf seinem Wunsch: die Regel zeigen und fragen, was die Rolle stattdessen bekommen kann. Die Regeln scheinen unlösbar: meist liegt die Sitzecke in der falschen Schattenspalte, gemeinsam von dort neu beginnen.",
+   "momente": "Beim Erklären der Regeln: Nennt das Kind eine Ursache oder liest es nur vor? Beim Legen: Prüft es nach einem Verschieben die anderen Karten erneut? Beim Streit: Macht es einen Vorschlag mit „Wir könnten“? Beim Prüfen: Bezieht sich der Verbesserungsvorschlag auf eine Regel oder auf Geschmack?"
+  }
  },
  "blaetter": [
   {
@@ -425,7 +575,7 @@
    "bs": [
     {
      "titel": "Unsere Regeln",
-     "text": "1. Das Gemüsebeet liegt sonnig und neben dem Wasserhahn.\n2. Die Regentonne steht neben der Schule und hat einen Deckel.\n3. Der Teich liegt sonnig und nicht neben dem Spielplatz.\n4. Die Sitzecke liegt im Schatten und nicht neben dem Spielplatz.\n5. Die Hecke liegt neben der Sitzecke und neben dem Spielplatz.\n**Neben** heißt: Zwei Felder haben eine gemeinsame Seite.",
+     "text": "1. Das Gemüsebeet liegt sonnig und neben dem Wasserhahn.\n2. Die Regentonne steht neben der Schule und hat einen Deckel.\n3. Der Teich liegt sonnig, nicht neben dem Spielplatz und bekommt einen Zaun.\n4. Die Sitzecke liegt im Schatten und nicht neben dem Spielplatz.\n5. Die Hecke liegt neben der Sitzecke und neben dem Spielplatz.\n**Neben** heißt: Zwei Felder haben eine gemeinsame Seite.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -472,27 +622,6 @@
    ]
   },
   {
-   "id": "b2",
-   "name": "Planungskarten",
-   "s": {
-    "titel": "Planungskarten",
-    "groesse": 13,
-    "klasse": "4",
-    "lin": "4"
-   },
-   "bs": [
-    {
-     "karten": "Gemüsebeet | viel Sonne, nah am Wasser\nRegentonne | neben der Schule, mit Deckel\nTeich | Sonne, weg vom Spielen\nSitzecke | Schatten, Ruhe\nSpielplatz | viel Platz, darf laut sein\nHecke | trennt Spielen und Ruhe\nEigene Karte | Was braucht sie?",
-     "inhalt": "worterkl",
-     "proSeite": "16",
-     "artikel": false,
-     "schnitt": true,
-     "quelle": false,
-     "typ": "begriffskarten"
-    }
-   ]
-  },
-  {
    "id": "b3",
    "name": "Plan prüfen",
    "s": {
@@ -510,27 +639,27 @@
        "nein"
       ],
       [
-       "Das Gemüsebeet liegt sonnig am Wasser.",
+       "1. Gemüsebeet: sonnig und neben dem Wasserhahn",
        "☐",
        "☐"
       ],
       [
-       "Die Regentonne steht neben der Schule.",
+       "2. Regentonne: neben der Schule, mit Deckel",
        "☐",
        "☐"
       ],
       [
-       "Der Teich liegt nicht neben dem Spielplatz.",
+       "3. Teich: sonnig, nicht neben dem Spielplatz, Zaun",
        "☐",
        "☐"
       ],
       [
-       "Die Sitzecke liegt ruhig im Schatten.",
+       "4. Sitzecke: Schatten, nicht neben dem Spielplatz",
        "☐",
        "☐"
       ],
       [
-       "Die Hecke liegt zwischen Sitzecke und Spielplatz.",
+       "5. Hecke: neben Sitzecke und Spielplatz",
        "☐",
        "☐"
       ]
@@ -547,7 +676,7 @@
      "anw": "Prüft den Plan einer anderen Gruppe."
     },
     {
-     "anw": "Gut ist … Ändern könntet ihr …",
+     "anw": "Schreibe der Gruppe: Gut ist …, ändern könntet ihr …",
      "loesung": "Zum Beispiel: Gut ist, dass der Teich weit weg vom Spielplatz liegt. Ändern könntet ihr die Sitzecke, sie soll in den Schatten.",
      "niveau": 0,
      "z": 2,

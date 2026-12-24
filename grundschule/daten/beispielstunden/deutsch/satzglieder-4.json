@@ -130,8 +130,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt drei Fragekarten hin: Wann? Wo? Warum? Lässt ein Kind ziehen.\nSagt: „Antworte mit einer Wortgruppe.“ Schreibt die neue Stufe unter die alte.\nLiest jede Stufe laut und fragt: „Was wisst ihr jetzt, was ihr vorher nicht wusstet?“\nStellt einmal um: „Nachts bellt der Hund.“ Fragt: „Klingt das auch gut? Wo steht ‚bellt‘?“",
-    "kinder": "Ziehen eine Karte und antworten: „Nachts.“ „Im Garten.“ „Vor Angst.“\nSprechen die Stufen im Chor und halten die Faust über die Faust.\nStellen fest: „bellt“ steht immer als zweites.",
+    "lehrer": "Legt drei Fragekarten verdeckt in eine Reihe: Wann? Wo? Warum?\nDeckt die erste auf und sagt: „Antworte mit ein paar Wörtern.“ Schreibt die neue Stufe unter die alte, dann folgen die zweite und dritte Karte.\nLiest jede Stufe laut und fragt: „Was wisst ihr jetzt, was ihr vorher nicht wusstet?“\nStellt einmal um: „Nachts bellt der Hund.“ Fragt: „Klingt das auch gut? Wo steht ‚bellt‘?“",
+    "kinder": "Lesen oder hören die aufgedeckte Frage und antworten: „Nachts.“ „Im Garten.“ „Vor Angst.“\nSprechen die Stufen im Chor und halten die Faust über die Faust.\nStellen fest: „bellt“ steht immer als zweites.",
     "medien": [
      {
       "typ": "karten",
@@ -144,8 +144,8 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Gemeinsam entsteht die Vorlage für die eigene Treppe, und die Stellung des Verbs wird nebenbei hörbar.",
-    "kommentarAp": "Das Ziehen der Karte macht den Nächsten neugierig. Die Fäuste lassen auch stille Kinder mitbauen."
+    "kommentar": "Die Fragen kommen in derselben Reihenfolge wie später auf dem Treppenblatt. So entsteht die Vorlage für die eigene Treppe, und die Stellung des Verbs wird nebenbei hörbar.",
+    "kommentarAp": "Das Aufdecken der nächsten Karte macht neugierig. Die Fäuste lassen auch stille Kinder mitbauen."
    },
    {
     "phase": "Zu zweit: Unsere Treppe auf Zetteln",
@@ -275,7 +275,7 @@
   ],
   "material": "Je Paar: 6 Notizzettel, 2 Bleistifte\nJe Kind: Treppenblatt\nLehrkraft: Tafel, Klebestreifen für die Fensterwand",
   "notizen": "Plan B\n– Schreiben dauert: Nur drei Stufen abschreiben, die vierte mündlich beim Treppensteigen.\n– Ein Paar findet nichts zum „Warum“: Wortstreifen „vor Freude“ oder „wegen der Katze“ anbieten.\nErwartetes Ergebnis\n– Vier Sätze, jede Stufe eine Angabe länger, mit großem Satzanfang und Punkt. Die Stellung der Angaben darf verschieden sein.\nHinweise\n– Unschöne Reihungen laut lesen und gemeinsam umstellen, nicht als falsch abtun.\n– Blätter erst nach der Kontrolle aufhängen.",
-  "sachanalyse": "Sätze erweitern\n– Angaben zu Ort, Zeit, Grund sowie Art und Weise ergänzen einen Satz und beginnen oft mit einer Präposition [[gsg 100]]\n– Die Frage nach der Zeit lautet unter anderem wann oder wie lange [[gsg 103]]\n– Nach einem Ort fragt man unter anderem mit wo und wohin [[gsg 102]]\n– Nach der Art und Weise fragt man mit wie oder auf welche Weise [[gsg 105]]\nKern und Stellung\n– Subjekt und Prädikat bilden zusammen schon einen vollständigen Satz [[gsg 90]]\n– Auch beim Umstellen bleibt das Prädikat im Aussagesatz an zweiter Stelle [[gsg 88]]\n– Was man umstellen kann, ohne den Sinn zu ändern, ist ein Satzglied [[gsg 85]]\n– Ein Satzglied kann aus einem oder aus mehreren Wörtern bestehen [[gsg 85]]",
+  "sachanalyse": "Sätze erweitern\n– Angaben zu Ort, Zeit, Grund sowie Art und Weise ergänzen einen Satz und beginnen oft mit einer Präposition [[gsg 100]]\n– Die Frage nach der Zeit lautet unter anderem wann oder wie lange [[gsg 103]]\n– Nach einem Ort fragt man unter anderem mit wo und wohin [[gsg 102]]\n– Nach der Art und Weise fragt man mit wie oder auf welche Weise [[gsg 105]]\nKern und Stellung\n– Subjekt und Prädikat können zusammen einen vollständigen Satz bilden [[gsg 90]]\n– Auch beim Umstellen bleibt das Prädikat im Aussagesatz an zweiter Stelle [[gsg 88]]\n– Was man umstellen kann, ohne den Sinn zu ändern, ist ein Satzglied [[gsg 85]]\n– Ein Satzglied kann aus einem oder aus mehreren Wörtern bestehen [[gsg 85]]",
   "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze und kennen den großen Satzanfang und den Punkt. Fragewörter wie Wann, Wo und Warum sind ihnen aus der Alltagssprache vertraut. Fachbegriffe für Satzglieder sind nicht eingeführt.",
   "lv": {
    "vw": [
@@ -400,6 +400,11 @@
       "bild": ""
      },
      {
+      "v": "im Garten",
+      "r": "",
+      "bild": ""
+     },
+     {
       "v": "über den Hof",
       "r": "",
       "bild": ""
@@ -454,7 +459,7 @@
   },
   "dida": {
    "exemplar": "„Oma lacht.“ steht für jeden Kernsatz aus Wer und Tun. An ihm lernen die Kinder, dass Angaben wie Zeit, Ort und Grund hinzukommen können und den Satz genauer machen, ohne dass der Kern sich ändert.",
-   "gegenwart": "Beim Erzählen vom Wochenende sagen Zweitklässler oft nur „Wir waren da“. Nachfragen wie „Wo denn?“ kennen sie von zu Hause. Die Stunde macht aus diesen Nachfragen ein eigenes Werkzeug.",
+   "gegenwart": "Beim Erzählen vom Wochenende bleibt es in einer zweiten Klasse leicht bei „Wir waren da“. Nachfragen wie „Wo denn?“ kennen sie von zu Hause. Die Stunde macht aus diesen Nachfragen ein eigenes Werkzeug.",
    "zukunft": "In Klasse 3 werden die Angaben mit der Frageprobe als adverbiale Bestimmungen benannt und mit der Umstellprobe abgegrenzt. Die Treppe ist die Vorerfahrung dafür und hilft auch beim Überarbeiten eigener Texte.",
    "struktur": "Der Kern aus Verb und Subjekt bleibt, jede Angabe antwortet auf eine Frage und steht als Wortgruppe zusammen. Die Stellung ist beweglich, das Verb bleibt an zweiter Stelle.",
    "zugang": "Die vielen Hunde im Kopf werfen die Frage auf, was dem Satz fehlt. Die Treppenform und die Fäuste machen das Wachsen körperlich sichtbar.",

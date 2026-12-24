@@ -1,6 +1,6 @@
 {
  "thema": "deutsch/wortfamilien",
- "titel": "Frei, Freiheit, freilich: Was Nachsilben aus Wörtern machen",
+ "titel": "Sauber und Sauberkeit: Was verrät die Nachsilbe?",
  "kurz": "Teams sammeln Wörter mit Nachsilben, stellen eine Regel zur Wortart auf, suchen Stolperwörter und testen sie an Erfinderwörtern.",
  "klasse": "4",
  "dauer": 45,
@@ -106,7 +106,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "entscheidet mit dem Tafelbild",
+     "basis": "entscheidet mit der Abschrift der zwei Spalten",
      "erw": "entscheidet ohne Hilfe und erklärt es mit der Nachsilbe"
     }
    }
@@ -193,11 +193,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Teams 1 und 4: ordnen die fertigen Karten zu -ung und -lich und prüfen jede mit der Artikelprobe."
+      "t": "Teams 1 und 4: ordnen die fertigen Karten zu -ung (Team 1) und -lich (Team 4) und prüfen jede mit der Artikelprobe."
      },
      {
       "n": "Erweitert",
-      "t": "Teams 2, 3, 5 und 6: suchen zusätzlich in Zeitungen und bauen Ketten wie Freund, freundlich, Freundlichkeit."
+      "t": "Teams 2, 3, 5 und 6: nutzen die Wortspender, suchen zusätzlich in Zeitungen und bauen Ketten wie Freund, freundlich, Freundlichkeit."
      }
     ]
    },
@@ -285,7 +285,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Sagt: „Diese Wörter gibt es nicht. Eure Regel muss trotzdem helfen.“\nDiktiert die sechs Wörter langsam.\nSchreibt die Lösung an und fragt: „Woran habt ihr es gemerkt?“",
+    "lehrer": "Sagt: „Diese Wörter gibt es nicht. Eure Regel muss trotzdem helfen.“\nKlappt die Tafel zu.\nDiktiert die sechs Wörter langsam.\nSchreibt die Lösung an und fragt: „Woran habt ihr es gemerkt?“",
     "kinder": "Schreiben die Wörter und entscheiden sich für groß oder klein.\nVergleichen und erklären mit der Nachsilbe.",
     "medien": [
      {
@@ -299,7 +299,17 @@
      }
     ],
     "kommentar": "Fantasiewörter lassen sich nicht auswendig wissen. Nur die Nachsilbe hilft.",
-    "kommentarAp": "Fehler sind hier nur Hinweise auf die Regel."
+    "kommentarAp": "Fehler sind hier nur Hinweise auf die Regel.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die eigene Abschrift der zwei Spalten daneben, entscheiden und unterstreichen die Nachsilbe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Decken die Spalten im Heft ab, entscheiden aus dem Kopf und schreiben zu einem Wort den Grund dazu."
+     }
+    ]
    },
    {
     "phase": "Reflexion: Wann hilft die Regel?",
@@ -334,8 +344,8 @@
    }
   ],
   "material": "Alte Zeitungen und einige Sachbücher, rote Stifte\nJe Team: 1 Blatt für die Forscherliste\nJe Kind: Heft, 1 Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Nachsilben wie -ung, -heit, -keit, -nis zeigen ein Nomen, -lich, -ig, -bar, -los ein Adjektiv. Geprüft wird mit der Artikelprobe.\n– Vorsilben und Selbstlautwechsel kommen nicht vor.\nDifferenzierung\n– Basis: zwei Endstücke mit fertigen Karten.\n– Erweitert: mehr Endstücke, Ketten, Stolperwörter.\nStolperwörter\n– König, Honig, Nachbar, jung. Die Silbe sieht gleich aus, ist aber nicht angehängt.\nPlan B\n– Fehlen Zeitungen, sammeln die Teams Wörter aus dem Kopf und prüfen sie im Wörterbuch.\nFrühe Teams\n– Bauen Ketten: Freund, freundlich, Freundlichkeit. Zweimal wechselt die Schreibung, weil zwei Nachsilben nacheinander kommen.\nWenn die Zeit knapp wird\n– Härtetest mit drei Wörtern.",
-  "sachanalyse": "Nachsilben und Wortarten\n– Suffixe stehen hinten und können nicht allein stehen [[gsg 78]]\n– Aus Verben werden mit -ung Nomen, aus Adjektiven mit -heit und -keit [[gsg 80]]\n– -bar, -lich, -sam und -isch machen aus Verben Adjektive, -lich, -isch, -ig und -los aus Nomen [[gsg 81]]\n– Auch ohne Nachsilbe kann die Wortart wechseln, etwa bei rufen und Ruf [[gsg 82]]\n– Für Zusammengesetztes und Abgeleitetes gilt, dass sie zur selben Wortfamilie gehören können [[gsg 73]]\nVorsilben und Zusammenspiel\n– Die Vorsilbe steht vorn, etwa un- in unbequem [[gsg 78]]\n– Ableiten geht auch mit mehreren Bausteinen zugleich, wie in er-find-er-isch [[gsg 78]]\n– In einer Übersicht stehen sich Wortstamm, Vorsilbe, Endung und Nachsilbe gegenüber [[gsg 126–127]]",
+  "notizen": "Plan B\n– Fehlen Zeitungen, sammeln die Teams Wörter aus dem Kopf und prüfen sie im Wörterbuch.\n– Zeit knapp: Härtetest mit drei Wörtern.\nErwartete Ergebnisse\n– -ung, -heit, -keit, -nis: Nomen. -lich, -ig, -bar, -los: Adjektive.\n– König, Honig, Nachbar und jung: Die Buchstaben sehen aus wie eine Nachsilbe, sind aber nicht angehängt.\nOrganisation\n– Rollen: Sucher, Schreiber, Prüfer, Sprecher.\n– Kommt ein großgeschriebenes Adjektiv am Satzanfang vor, die Artikelprobe nutzen.",
+  "sachanalyse": "Nachsilben und Wortarten\n– Suffixe stehen hinten und können nicht allein stehen [[gsg 78]]\n– Aus Verben werden mit -ung Nomen, aus Adjektiven mit -heit und -keit [[gsg 80]]\n– -bar, -lich, -sam und -isch machen aus Verben Adjektive, -lich, -isch, -ig und -los aus Nomen [[gsg 81]]\n– Auch ohne Nachsilbe kann die Wortart wechseln, etwa bei rufen und Ruf [[gsg 82]]\n– Zu einer Wortfamilie gehören zusammengesetzte und abgeleitete Wörter mit gleichem Stamm [[gsg 73]]\nVorsilben und Zusammenspiel\n– Die Vorsilbe steht vorn, etwa un- in unbequem [[gsg 78]]\n– Ableiten geht auch mit mehreren Bausteinen zugleich, wie in er-find-er-isch [[gsg 78]]\n– Nachsilben sind zum Beispiel -heit, -keit, -ung, -bar, -lich, -los und -ig [[gsg 126–127]]",
   "lernvoraussetzungen": "Die Kinder unterscheiden Nomen, Verben und Adjektive und kennen die Artikelprobe. Sie arbeiten in Teams mit Rollen und schreiben Listen.",
   "lv": {
    "vw": [
@@ -400,12 +410,16 @@
   ],
   "vorher": [
    {
-    "t": "Alte Zeitungen sammeln und prüfen, ob sie genug Wörter enthalten",
+    "t": "Alte Zeitungen sammeln, ungeeignete Seiten aussortieren und prüfen, ob genug Wörter darin stehen",
     "tage": 3
    },
    {
-    "t": "Wortkarten drucken und schneiden",
+    "t": "Wortkarten drucken und schneiden, je Team einen Umschlag packen",
     "tage": 1
+   },
+   {
+    "t": "Härtetest und Tafelbild vorbereiten, Tafelbild zunächst verdeckt",
+    "tage": 0
    }
   ],
   "karten": [
@@ -623,7 +637,7 @@
     "id": "k3",
     "name": "Teamaufträge, Lösungen und Konferenzregeln",
     "art": "text",
-    "text": "Teams: 1 -ung, 2 -heit und -keit, 3 -nis, 4 -lich, 5 -ig, 6 -bar und -los.\nTeam 1 und 4 sind die Basis-Teams mit den Wortspendern aus Karte k1. Die Wörter stehen in Großbuchstaben ohne Artikel, die Kinder entscheiden selbst.\nAuftrag: 1. Wörter suchen und sammeln. 2. Vermutung aufschreiben: „Wörter mit … sind Nomen/Adjektive.“ 3. Gegenbeispiel suchen.\n\nLösung:\n-ung, -heit, -keit, -nis: Nomen (groß).\n-lich, -ig, -bar, -los: Adjektive (klein).\nStolperwörter: JUNG ist ein Adjektiv (kein -ung angehängt). KÖNIG, HONIG, NACHBAR sind Nomen (dort ist nichts angehängt).\n\nArtikelprobe: Passt der, die oder das davor, ist es ein Nomen. Passt das Wort zwischen Artikel und Nomen („die ___ Sache“), ist es ein Adjektiv."
+    "text": "Teams: 1 -ung, 2 -heit und -keit, 3 -nis, 4 -lich, 5 -ig, 6 -bar und -los.\nTeam 1 und 4 sind die Basis-Teams. Team 1 bekommt die Karten auf -ung (mit JUNG), Team 4 die Karten auf -lich. Die Wörter stehen in Großbuchstaben ohne Artikel, die Kinder entscheiden selbst.\nAuftrag: 1. Wörter suchen und sammeln. 2. Vermutung aufschreiben: „Wörter mit … sind Nomen/Adjektive.“ 3. Gegenbeispiel suchen.\n\nLösung:\n-ung, -heit, -keit, -nis: Nomen (groß).\n-lich, -ig, -bar, -los: Adjektive (klein).\nStolperwörter: JUNG ist ein Adjektiv (kein -ung angehängt). KÖNIG, HONIG, NACHBAR sind Nomen (dort ist nichts angehängt).\n\nArtikelprobe: Passt der, die oder das davor, ist es ein Nomen. Passt das Wort zwischen Artikel und Nomen („die ___ Sache“), ist es ein Adjektiv."
    },
    {
     "id": "k4",
@@ -636,8 +650,74 @@
     "name": "Tafelbild",
     "art": "text",
     "text": "Was verrät die Nachsilbe?\n\nNomen: groß          Adjektiv: klein\n-ung  -heit          -lich  -ig\n-keit  -nis          -bar  -los\ndie Zeitung          freundlich\n\nAchtung: König, Honig, Nachbar, jung. Dort ist nichts angehängt.\nPrüfe mit der Artikelprobe."
+   },
+   {
+    "id": "k6",
+    "name": "Ketten für die Reserve",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "FREUND, FREUNDLICH, FREUNDLICHKEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "LESEN, LESBAR, LESBARKEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MUT, MUTLOS, MUTLOSIGKEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ENDE, ENDLOS, ENDLOSIGKEIT",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Nachsilben, wer entscheidet?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt in Großbuchstaben an: FREUND, FREUNDLICH, FREUNDLICHKEIT.\nFragt: „Hier hängen zwei Nachsilben. Welche entscheidet über groß oder klein?“\nGibt jedem Paar eine Kettenkarte: „Schreibt jedes Glied richtig auf und prüft eure Vermutung.“",
+   "kinder": "Schreiben die Kette und unterstreichen die letzte Nachsilbe.\nSagen: „Die letzte zählt. -keit macht ein Nomen, auch wenn davor -lich steht.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Ketten"
+    }
+   ],
+   "kommentar": "Die Kette verschärft die Regel vom Endstück: Entscheidend ist die letzte Nachsilbe. Die Reserve lohnt sich, wenn der Härtetest ohne Fehler lief."
+  },
+  "dida": {
+   "exemplar": "An acht Nachsilben erfahren die Kinder, dass Rechtschreibung an Wortbausteinen hängt und sich erforschen lässt. Dieselbe Vorgehensweise, sammeln, vermuten, ein Gegenbeispiel suchen, trägt auch bei anderen Regeln.",
+   "gegenwart": "Viertklässler schreiben Wörter wie Gesundheit oder Erlebnis oft klein, weil man sie nicht anfassen kann. Die Probe „Kann man es sehen?“ versagt bei ihnen. Die Nachsilbe gibt ihnen ein Merkmal, das am Wort selbst steht.",
+   "zukunft": "In den weiterführenden Schulen wird die Großschreibung abstrakter Nomen und nominalisierter Wörter vorausgesetzt. Wer Nachsilben als Wortartzeichen kennt, hat dafür eine erste verlässliche Stütze und kann Wortfamilien gezielt erweitern.",
+   "struktur": "Die angehängte Nachsilbe legt die Wortart fest, und von der Wortart hängt bei diesen Wörtern die Groß- oder Kleinschreibung ab. Die Regel gilt nur für echte Bausteine. Gleiche Buchstaben am Ende, wie in Honig, reichen nicht.",
+   "zugang": "SAUBERKEIT und SAUBER stehen in Großbuchstaben an der Tafel, die Schreibung ist damit verdeckt und muss begründet werden. Die Erfinderwörter am Ende reizen, weil niemand sie nachschlagen oder auswendig wissen kann.",
+   "reduktion": "Ausgewählt sind vier Nomen- und vier Adjektivendungen. -chen, -schaft, -sam und -isch bleiben weg, damit jedes Team genug Zeit für sein Endstück hat. Nominalisierungen wie „das Gute“ und Satzanfänge werden nicht behandelt. Die Regel gilt deshalb für das Wort im Satzinneren.",
+   "methodik": "Jedes Team forscht an nur einem Endstück und trägt es bei, so entsteht die Gesamtregel aus Teilergebnissen. Ein Merkblatt zu Beginn wäre schneller, ließe aber nichts zu vermuten. Das Gegenbeispiel kommt vor der Konferenz, damit die Regel schon eingeschränkt vorgetragen wird.",
+   "diff": "Alle prüfen mit der Artikelprobe, tragen vor und machen den Härtetest. Basis arbeitet mit fertigen Karten zu -ung oder -lich und darf beim Härtetest die Abschrift der zwei Spalten nutzen. Erweitert sucht frei, baut Ketten und entscheidet ohne Hilfe. Die Lehrkraft setzt die Teams nach dem letzten Diktat oder Text: Wer Nomen am Artikel noch unsicher erkennt, arbeitet mit den Karten.",
+   "schwierig": "Teams zählen jedes Wort mit passenden Endbuchstaben: Die Silbe abdecken lassen und fragen, ob ein sinnvoller Teil übrig bleibt. Die Artikelprobe wird auf Adjektive angewendet, etwa „das Lustige“: Ein Nomen danebenstellen lassen. Zeitungen lenken ab: Nach drei Minuten auf die Wortspender verweisen."
+  }
  },
  "blaetter": []
 }

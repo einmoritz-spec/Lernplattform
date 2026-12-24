@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-15",
-    "t": "den Freistaat Thüringen und ihre Heimatregion präsentieren in Bezug auf ausgewählte"
+    "t": "den Freistaat Thüringen und ihre Heimatregion präsentieren in Bezug auf ausgewählte Sehenswürdigkeiten/Besonderheiten und deren Bedeutung für die Region"
    }
   },
   "kinderziel": "Heute bringen wir sechs Dinge aus dem Koffer dahin, wo sie in Thüringen zu Hause sind.",
@@ -34,7 +34,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit dem Bild auf der Lösungskarte und dem Ortsschild zum Vergleichen",
+     "basis": "mit dem groß gedruckten Lösungswort am Anfang der Lösungskarte und den Ortsschildern zum Vergleichen",
      "erw": "mit einer Begründung, welcher Hinweis die Vermutung entschieden hat"
     }
    },
@@ -90,9 +90,11 @@
      "Erzählen",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Erzählt: „Dieser Koffer kommt von einer Reise durch unser Bundesland.“ Packt langsam aus: Glaskugel, Holzfigur, Lupe, Wanderschuh, Kartoffel, Bild einer Bratwurst.\nFragt: „Diese sechs Dinge reisen zusammen. Was könnten sie gemeinsam haben?“\nSammelt Vermutungen und bewertet noch nicht.\nLöst halb auf: „Alle haben mit Thüringen zu tun. Aber wohin genau gehört jedes Ding?“\nZeigt die große Bodenkarte und nennt das Ziel: „Heute bringt jede Gruppe ein Ding nach Hause.“",
-    "kinder": "Schauen zu und benennen die Dinge.\nVermuten, zum Beispiel „Man kann alles anfassen“, „Das gibt es bei Oma“, „Das ist aus Thüringen“.\nÜberlegen still, welches Ding sie selbst kennen.\nFinden Erfurt auf der Bodenkarte.",
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Dieser Koffer kommt von einer Reise durch unser Bundesland.“ Packt langsam aus: Glaskugel, Holzfigur, Lupe, Wanderschuh, Kartoffel, Bild einer Bratwurst.\nFragt: „Diese sechs Dinge reisen zusammen. Was könnten sie gemeinsam haben?“\nSammelt Vermutungen und bewertet noch nicht.\nLöst halb auf: „Alle haben mit Thüringen zu tun. Aber wohin genau gehört jedes Ding?“\nZeigt die große Bodenkarte, lässt Erfurt finden und nennt das Ziel: „Heute bringt jede Gruppe ein Ding nach Hause und erklärt, warum es dorthin gehört.“",
+    "kinder": "Schauen zu und benennen die Dinge.\nVermuten, zum Beispiel: „Man kann alles anfassen“, „Das gibt es bei Oma“, „Das ist aus Thüringen“.\nÜberlegen still, welches Ding sie selbst kennen.\nFinden Erfurt auf der Bodenkarte.",
     "medien": [
      {
       "typ": "frei",
@@ -103,7 +105,7 @@
       "name": "Bodenkarte Thüringen"
      }
     ],
-    "kommentar": "Echte Dinge wecken Fragen und Erinnerungen. Jedes Kind kennt vermutlich eines davon und kann anknüpfen, ohne vorher Ortsnamen wissen zu müssen."
+    "kommentar": "Die Dinge werfen die Frage auf, was ein Gegenstand mit einem Ort zu tun haben kann. Jedes Kind kann mindestens eines davon benennen und so mitreden, ohne Ortsnamen zu kennen."
    },
    {
     "phase": "Kofferrätsel in Gruppen",
@@ -120,17 +122,47 @@
      1,
      2
     ],
-    "lehrer": "Gibt jeder Gruppe ihren Gegenstand mit drei Hinweiskarten und einem Umschlag mit der Lösungskarte.\nHängt die fünf Ortsschilder an die Tafel: Lauscha, Sonneberg, Jena, Rennsteig, ganz Thüringen.\nErklärt: „Erst fühlen und die Hinweise lesen, dann vermuten, erst dann den Umschlag öffnen.“\nFragt herumgehend: „Ist euer Ding in einem Ort zu Hause, auf einem Weg oder im ganzen Land?“\nLässt nach dem Öffnen das Rätsel für die Kreisrunde üben.",
-    "kinder": "Verteilen die Aufgaben: ein Kind beschreibt fühlend den Gegenstand, drei lesen je eine Hinweiskarte.\nVermuten ein Ortsschild und sagen, warum.\nÖffnen den Umschlag und vergleichen.\nAntworten zum Beispiel: „Unser Schuh gehört auf einen Weg.“\nBauen aus der Lösungskarte zwei Rätselsätze, ohne den Ort zu verraten, und üben sie mit verteilten Sprechern.",
+    "lehrer": "Gibt jeder Gruppe ihren Gegenstand, drei Hinweiskarten und einen Umschlag mit der Lösungskarte.\nHängt die fünf Ortsschilder an die Tafel: Lauscha, Sonneberg, Jena, Rennsteig, ganz Thüringen.\nErklärt: „Erst fühlen und die Hinweise lesen, dann vermuten, erst dann den Umschlag öffnen.“\nFragt herumgehend: „Ist euer Ding in einem Ort zu Hause, auf einem Weg oder im ganzen Land? Welcher Hinweis hat euch geholfen?“\nLässt nach dem Öffnen das Rätsel für die Kreisrunde üben.",
+    "kinder": "Verteilen die Aufgaben: Ein Kind beschreibt fühlend den Gegenstand, drei lesen je eine Hinweiskarte vor.\nVermuten ein Ortsschild und sagen, warum.\nÖffnen den Umschlag und vergleichen: „Unser Schuh gehört auf einen Weg.“\nBauen aus der Lösungskarte zwei Rätselsätze, ohne den Ort zu verraten, und üben sie mit verteilten Sprechern.",
     "medien": [
-     {
-      "typ": "frei",
-      "name": "je Gruppe Gegenstand, drei Hinweiskarten, Lösungsumschlag, Satzstreifen oder Profikarte"
-     },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hinweiskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungskarten im Umschlag"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ortsschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Profikarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild Wörter"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Gegenstand"
      }
     ],
     "kommentar": "Das Vermuten vor dem Öffnen macht die Lösungskarte zur erwarteten Antwort. Die Frage nach Ort, Weg oder Land bereitet die Ordnung auf der Karte vor.",
@@ -142,6 +174,16 @@
      "Fertig, wenn jedes Kind weiß, wer welchen Rätselsatz sagt.",
      "Vergleicht eure Vermutung mit der Lösungskarte.",
      "Gegenstand mit Rätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind fühlt und beschreibt den Gegenstand und baut die zwei Rätselsätze mit den Satzstreifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Profikarte: drei eigene Hinweise von schwer nach leicht ordnen und sagen, warum man das bewahren sollte."
+     }
     ]
    },
    {
@@ -165,6 +207,11 @@
      {
       "typ": "frei",
       "name": "Bodenkarte, sechs Wollfäden, Kreppband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ortsschilder"
      }
     ],
     "kommentar": "Punkt, Linie und Fläche geben den Kindern ein Bild dafür, dass Bekanntes ganz verschieden im Raum liegt. Das Zeigen vor dem Auflösen hält auch die wartenden Gruppen beim Denken."
@@ -189,14 +236,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "leerer Koffer, 24 Kärtchen"
+      "name": "leerer Koffer, 24 Kärtchen, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen „In unseren Koffer kommt …“"
      }
     ],
     "kommentar": "Die Übertragung auf den eigenen Ort prüft, ob die Kinder das Muster verstanden haben: Ein Ding steht für etwas, das Menschen dort tun, zeigen oder pflegen."
    }
   ],
-  "material": "Lehrkraft: 1 Koffer, Bodenkarte (Thüringen-Umriss auf Packpapier, etwa 2 mal 1,5 m), 6 Wollfäden (zwei davon für den Rand des Landes, je etwa 8 m), Kreppband, 5 Ortsschilder: Lauscha, Sonneberg, Jena, Rennsteig, ganz Thüringen, Timer, 24 Kärtchen\nGegenstände (je Gruppe einer): 1 Glaskugel (oder Kunststoffkugel), 1 Holzfigur, 1 Lupe, 1 sauberer Wanderschuh, 1 Kartoffel, 1 Bild einer Rostbratwurst\nJe Gruppe (6 Gruppen): 3 Hinweiskarten, 1 Lösungskarte im Umschlag, 1 Ortsschild-Überblick an der Tafel; Basis: 2 Satzstreifen „Ich bin …“ und „Auf der Karte findest du mich …“; Erweitert: 1 Profikarte\nBodenkarte vorbereiten: Umriss und Punkte von einer Thüringenkarte übertragen. Eintragen: Erfurt (zur Orientierung), Jena östlich davon, Lauscha und Sonneberg ganz im Süden nah beieinander (Punkte mit Namen), Rennsteig als lange Linie durch den Thüringer Wald.\nHinweiskarten (Nummer 1 bis 3) und Lösungskarten: Texte in den Notizen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Ding steht für etwas, das Menschen an einem Ort oder im Land herstellen, zeigen oder pflegen. Es geht nicht um eine Städteliste.\n– Sonneberg wird über das Spielzeugmuseum eingeführt. Nicht behaupten, die Holzfigur stamme von dort.\nKarten Lupe (Hinweise 1, 2, 3 und Lösung)\n– „Durch mich sieht Kleines groß aus.“ / „In meiner Stadt geht es viel um Optik, also um Gläser zum Sehen.“ / „Ich habe ein rundes Glas und einen Griff.“\n– Lösung: „Jena. Die Stadt ist für Optik bekannt, dazu gehört der Name Carl Zeiss. Auf der Karte: östlich von Erfurt.“\nKarten Wanderschuh\n– „Mein Weg ist 169 Kilometer lang.“ / „Er ist ein Kammweg, er führt oben über ein Waldgebirge.“ / „Mich zieht man zum Wandern an.“\n– Lösung: „Rennsteig. Ein 169 km langer Wanderweg im Thüringer Wald. Auf der Karte: eine lange Linie.“\nKarten Holzfigur\n– „In meiner Stadt kann man viele wie mich in einem besonderen Haus ansehen.“ / „Kinder spielen mit mir.“ / „Ich bin eine Figur aus Holz.“\n– Lösung: „Sonneberg. Dort ist das Deutsche Spielzeugmuseum. Auf der Karte: ganz im Süden, an der Grenze zu Bayern.“\nKarten Glaskugel\n– „Man hat mich mit dem Mund geblasen.“ / „Ich bin aus Glas.“ / „Im Dezember hänge ich am Baum.“\n– Lösung: „Lauscha. Dort wird Christbaumschmuck aus Glas mit dem Mund geblasen. Seit 2021 ist das Kulturerbe. Auf der Karte: im Süden, der obere der beiden Südpunkte.“\nKarten Kartoffel\n– „Aus mir macht man etwas Rundes.“ / „Es liegt oft mit Soße auf dem Teller.“ / „Es heißt Thüringer …“\n– Lösung: „Thüringer Klöße. Sie sind typisch für ganz Thüringen.“\nKarten Bratwurst\n– „Schon im Jahr 1404 hat man mich aufgeschrieben.“ / „Ich brate auf einem Rost.“ / „Oft stecke ich in einem Brötchen.“\n– Lösung: „Thüringer Rostbratwurst. Sie ist typisch für ganz Thüringen.“\nProfikarte (Erweitert)\n– „Ordnet drei Hinweise für die Klasse: erst schwer, dann leicht. Überlegt: Warum soll man das bewahren? Sagt: Man sollte … bewahren, weil …“\nDifferenzierung\n– Basis: Satzstreifen für zwei Rätselsätze, das Kind fühlt und beschreibt den Gegenstand.\n– Erweitert: Profikarte mit drei geordneten Hinweisen und Grund zum Bewahren.\n– Alle lesen oder hören die Hinweise, zeigen auf der Karte und legen ein Kärtchen in den Koffer. Wer früh fertig ist, zeichnet seinen Gegenstand auf die Rückseite des Satzstreifens oder der Profikarte.\nSicherheit\n– Glaskugeln zerbrechen: In die Gruppe nur Kunststoff geben oder die Glaskugel in einer gepolsterten Schachtel nur ansehen lassen.\n– Mit der Lupe nie in die Sonne schauen. Die Kartoffel bleibt roh und wird nicht probiert.\nWenn die Zeit knapp wird\n– Kartoffel und Bratwurst gemeinsam vorstellen, in der Reflexion nur zu zweit erzählen.",
+  "material": "1 Koffer mit Kunststoffkugel, Holzfigur, Lupe, Wanderschuh, Kartoffel, Bild einer Rostbratwurst\nBodenkarte Thüringen (etwa 2 × 1,5 m), 6 Wollfäden, Kreppband\n6 Umschläge, 24 leere Kärtchen, Stifte, Timer\nFür die Reserve: 1 Atlas",
+  "notizen": "Plan B\n– Zeit knapp: Kartoffel und Bratwurst gemeinsam vorstellen, in der Reflexion nur zu zweit erzählen.\n– Eine Gruppe ist früh fertig: Gegenstand auf die Rückseite eines Satzstreifens zeichnen.\nErwartete Ergebnisse\n– Lupe: Jena. Wanderschuh: Rennsteig. Holzfigur: Sonneberg. Glaskugel: Lauscha. Kartoffel und Bratwurst: ganz Thüringen.\nSicherheit\n– Keine echte Glaskugel in Kinderhand. Mit der Lupe nie in die Sonne schauen. Die Kartoffel bleibt roh und wird nicht probiert.\nOrganisation\n– Sonneberg wird über das Spielzeugmuseum eingeführt. Nicht behaupten, die Holzfigur stamme von dort.",
   "sachanalyse": "Orte und wofür sie bekannt sind\n– Jena ist mit Optik und dem Namen Carl Zeiss verbunden [[thmh26]]\n– In Lauscha wird Christbaumschmuck aus Glas mit dem Mund geblasen, seit 2021 ist das immaterielles Kulturerbe [[unlau]]\n– In Sonneberg gibt es das Deutsche Spielzeugmuseum [[mvtku]]\n– Der Rennsteig ist ein 169 km langer Kamm- und Wanderweg im Thüringer Wald [[thkre19]]\nWas im ganzen Land typisch ist\n– Thüringer Klöße gelten als typisch thüringisch [[mvpth]]\n– Die Rostbratwurst ist typisch für Thüringen und wurde schon 1404 erwähnt [[thbrat]]\nLage im Land\n– Das Thüringer Schiefergebirge liegt im Südosten des Landes [[lhth]]\n– Lage und Entfernung werden sicherer, wenn Aufgaben dazu mehrmals gelöst werden [[adaerde18 224–225]]",
   "lernvoraussetzungen": "Die Kinder kennen den Umriss Thüringens und die Landeshauptstadt aus dem Unterricht oder von Ausflügen, die meisten aber nicht die Lage kleinerer Orte. Kurze Karten lesen und in der Vierergruppe arbeiten ist bekannt.",
   "lv": {
@@ -261,7 +313,317 @@
    "Der Schüler kann mit Gegenstand, Hinweiskarten und Lösungskarte in der Gruppe richtig einem Gegenstand einen Ort, einen Weg oder ganz Thüringen zuordnen.",
    "Der Schüler kann an der Bodenkarte mit zwei eigenen Sätzen ein Rätsel aus Sicht des Gegenstands formulieren.",
    "Der Schüler kann am Beispiel der Dinge aus dem Koffer nachvollziehbar begründen, warum etwas für einen Ort oder das Land steht."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein siebtes Ding für den Koffer",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt drei Karten in die Mitte und liest sie vor: Eisenach mit der Wartburg, Weimar mit Goethe und Schiller, Hainich mit alten Buchenwäldern.\nFragt: „Wählt in eurer Gruppe einen dieser Orte. Welches Ding käme dafür in den Koffer, und warum?“\nHilft, den Ort im Atlas zu finden, und markiert ihn mit einem Kreppkreuz auf der Bodenkarte.",
+   "kinder": "Einigen sich in der Gruppe auf ein Ding, zum Beispiel ein Buch für Weimar oder ein Buchenblatt für den Hainich.\nBegründen: „Das Buch passt, weil Goethe und Schiller Dichter waren.“\nSpannen mit dem Finger einen Faden zu ihrem Ort.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Drei Ortskarten für die Reserve"
+    },
+    {
+     "typ": "frei",
+     "name": "Atlas, Kreppband"
+    }
+   ],
+   "kommentar": "Die Kinder drehen die Denkrichtung um: Zum Ort suchen sie das Zeichen. Lohnt sich, wenn die Rätselrunde zügig war."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hinweiskarten (je Gruppe ihre drei)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lupe 1: Durch mich sieht Kleines groß aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lupe 2: In meiner Stadt geht es viel um Optik, also um Gläser zum Sehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lupe 3: Ich habe ein rundes Glas und einen Griff.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wanderschuh 1: Mein Weg ist 169 Kilometer lang.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wanderschuh 2: Er ist ein Kammweg, er führt oben über ein Waldgebirge.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wanderschuh 3: Mich zieht man zum Wandern an.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Holzfigur 1: In meiner Stadt kann man viele Spielsachen in einem Museum ansehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Holzfigur 2: Kinder spielen mit mir.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Holzfigur 3: Ich bin eine Figur aus Holz.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Glaskugel 1: Mich kann man mit dem Mund blasen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Glaskugel 2: Ich bin aus Glas.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Glaskugel 3: Im Dezember hänge ich am Baum.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kartoffel 1: Aus mir macht man etwas Rundes.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kartoffel 2: Es liegt oft mit Soße auf dem Teller.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kartoffel 3: Es heißt Thüringer …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bratwurst 1: Schon im Jahr 1404 hat man mich aufgeschrieben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bratwurst 2: Ich brate auf einem Rost.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bratwurst 3: Oft stecke ich in einem Brötchen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Lösungskarten für die Umschläge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "JENA. Die Stadt ist für Optik bekannt, dazu gehört der Name Carl Zeiss. Auf der Karte: östlich von Erfurt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "RENNSTEIG. Ein 169 km langer Wanderweg im Thüringer Wald. Auf der Karte: eine lange Linie.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "SONNEBERG. Dort ist das Deutsche Spielzeugmuseum. Auf der Karte: ganz im Süden, an der Grenze zu Bayern.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "LAUSCHA. Dort wird Christbaumschmuck aus Glas mit dem Mund geblasen. Seit 2021 ist das Kulturerbe. Auf der Karte: im Süden, etwas nördlich von Sonneberg.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "GANZ THÜRINGEN. Thüringer Klöße sind typisch für das ganze Land.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "GANZ THÜRINGEN. Die Rostbratwurst ist typisch für das ganze Land. Schon 1404 wurde sie aufgeschrieben.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ortsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lauscha",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sonneberg",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jena",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rennsteig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ganz Thüringen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich bin …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Auf der Karte findest du mich …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "In unseren Koffer kommt …, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Profikarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ordnet drei Hinweise für die Klasse: erst schwer, dann leicht. Überlegt: Warum soll man das bewahren? Sagt: Man sollte … bewahren, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild Wörter",
+    "art": "text",
+    "text": "Optik: alles rund um das Sehen, zum Beispiel Lupe und Brille\nKamm: der oberste, lange Rücken eines Gebirges\nKulturerbe: ein Können, das Menschen weitergeben und bewahren\nbewahren: dafür sorgen, dass es nicht verloren geht"
+   },
+   {
+    "id": "k7",
+    "name": "Ortskarten für die Reserve",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Eisenach: Hier steht die Wartburg.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weimar: die Stadt der Dichter Goethe und Schiller.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hainich: Hier wachsen alte Buchenwälder.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Gegenstände besorgen: Kunststoff-Christbaumkugel, Holzfigur, Lupe, sauberer Wanderschuh, Kartoffel, Foto oder Zeichnung einer Bratwurst",
+    "tage": 5
+   },
+   {
+    "t": "Bodenkarte auf Packpapier (etwa 2 mal 1,5 m): Umriss aus dem Atlas übertragen; Erfurt, Jena östlich davon, Lauscha und Sonneberg ganz im Süden nah beieinander, Rennsteig als lange Linie durch den Thüringer Wald eintragen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, sechs Lösungskarten in Umschläge stecken",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Wollfäden zuschneiden, zwei davon etwa 4 m lang für den Rand des Landes",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die sechs Dinge stehen für die Frage, wie etwas zum Zeichen für einen Ort oder ein Land wird: weil man es dort herstellt, zeigt, begeht oder isst. Dieselbe Frage lässt sich an jede Region stellen. Am Ende wenden die Kinder sie auf den eigenen Ort an.",
+   "gegenwart": "Lupe, Wanderschuh, Kartoffel und Christbaumkugel liegen bei vielen Kindern zu Hause. Klöße und Bratwurst kennen sie vom Essen, oft ohne zu wissen, dass man damit ihr Land verbindet. Die Stunde gibt vertrauten Dingen einen Platz auf der Karte.",
+   "zukunft": "Später vergleichen die Kinder Regionen nach Wirtschaft, Kultur und Landschaft. Dafür brauchen sie die Unterscheidung, ob etwas an einem Punkt, entlang einer Linie oder in einer Fläche vorkommt. Der Gedanke des Bewahrens führt weiter zu Denkmalschutz und Kulturerbe.",
+   "struktur": "Jedes Ding verbindet eine Tätigkeit oder Besonderheit mit einem Raum. Die Räume haben verschiedene Formen: Jena, Lauscha und Sonneberg sind Punkte, der Rennsteig ist eine Linie, Klöße und Bratwurst gehören zur Fläche des ganzen Landes. Diese drei Formen ordnen die Fäden auf der Bodenkarte.",
+   "zugang": "Ein Koffer voller Dinge, die scheinbar nichts verbindet, fordert Vermutungen heraus. Die Kinder können anfassen, bevor sie lesen. Durch die Hinweiskarten wird aus dem Raten ein Schließen, und die Lösungskarte beantwortet eine Frage, die schon gestellt ist.",
+   "bildung": "Bildungsinhalt ist, dass Menschen Orten durch ihr Können und ihre Gewohnheiten eine Eigenart geben und dass manches davon nur bleibt, wenn es jemand weitergibt. Die Kinder sollen sagen können, was bei ihnen selbst so ein Ding wäre. Sie erfahren, dass auch ihr eigener Ort etwas zu erzählen hat.",
+   "reduktion": "Sechs Dinge, kein Überblick über alle Städte. „Kulturerbe“ wird als Können erklärt, das weitergegeben wird, ohne die Verfahren dahinter. „Typisch“ heißt hier nicht, dass es nur in Thüringen vorkommt oder alle es mögen. Die Holzfigur steht für das Spielzeugmuseum, ihre Herkunft bleibt offen.",
+   "lernaufgabe": "„Bringt euer Ding nach Hause: Findet heraus, wohin es gehört, und gebt der Klasse ein Rätsel dazu auf.“ Weil die Gruppe den Ort beim Vortragen nicht verraten darf, muss sie entscheiden, welche Merkmale ihn kennzeichnen. Das Fragen geht so auf die Zuhörenden über.",
+   "methodik": "Vermutet wird vor dem Öffnen des Umschlags, damit die Lösung eine Antwort und keine bloße Mitteilung ist. Sechs verschiedene Aufträge sorgen dafür, dass jede Gruppe Neues mitbringt. Die Bodenkarte statt einer Wandkarte lässt die Kinder rundherum sitzen und den Faden selbst legen. Ein Blatt gibt es nicht, weil Ordnen und Begründen am gemeinsamen Raumbild geschehen.",
+   "diff": "Alle lesen oder hören Hinweise, vermuten und zeigen auf der Karte. Unsichere Kinder fühlen und beschreiben den Gegenstand und nutzen Satzstreifen. Sichere Kinder ordnen mit der Profikarte Hinweise nach Schwierigkeit und begründen das Bewahren. Die Lehrkraft gibt die Profikarte aus, sobald eine Gruppe ihre zwei Sätze flüssig sprechen kann.",
+   "schwierig": "Kinder halten alles Typische für das Produkt einer Stadt: die Bratwurstgruppe fragen, wo man sie essen kann, und den Ringfaden legen. Lauscha und Sonneberg werden verwechselt: Namen an die Punkte schreiben und die Gegenstände danebenlegen. Eine Gruppe öffnet den Umschlag sofort: nach dem Lieblingshinweis fragen und die Vermutung nachholen lassen.",
+   "momente": "In der Gruppe: Stützt ein Kind seine Vermutung auf einen Hinweis oder rät es? Beim Fadenlegen: Wählt die Gruppe Punkt, Linie oder Fläche selbst richtig? Beim Kärtchen: Nennt das „weil“ etwas, das Menschen am Ort tun oder pflegen?"
+  }
  },
  "blaetter": []
 }

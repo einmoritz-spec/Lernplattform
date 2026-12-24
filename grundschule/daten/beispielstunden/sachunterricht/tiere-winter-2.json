@@ -113,7 +113,9 @@
      "Rollenspiel",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Lässt das Telefon klingeln, hält ein Spielzeugtelefon ans Ohr und spielt aufgeregt: „Hallo? In unserem Garten läuft ein Igel! Es ist schon kalt! Soll ich ihn ins Kinderzimmer holen?“\nLegt auf und fragt: „Was würdet ihr mir raten?“\nSammelt Ratschläge ohne zu bewerten und fragt: „Was wissen wir über diesen Igel noch gar nicht?“\nStellt das Ziel vor: „Heute seid ihr das Beratungstelefon für Tiere.“",
     "kinder": "Hören den Anruf.\nRaten spontan: „Ja, rein!“ „Lass ihn draußen.“\nÜberlegen: „Ob er krank ist.“ „Ob er dünn ist.“\nFreuen sich auf die eigene Rolle.",
     "medien": [
@@ -140,12 +142,18 @@
      2,
      3
     ],
-    "lehrer": "Hängt das Plakat auf mit den Feldern Selbst helfen (Hand), Fachleute rufen (Telefon), In Ruhe lassen (Pst-Finger).\nErzählt: „Tiere müssen im Winter Kraft sparen. Ein gesunder Igel braucht uns nicht. Nur ein sehr dünner oder kranker Igel kommt zur Igelstation. Vögel darf man im Winter füttern, zum Beispiel mit Körnern oder Haferflocken.“\nKlärt die drei Fragen: „Wie sieht das Tier aus? Was tut es? Wo und wann ist es?“\nSagt: „Wildtiere fassen wir nicht an. Wenn etwas nicht stimmt, holen wir Erwachsene.“\nSpielt den Igel vom Anfang noch einmal, jetzt fragen die Kinder und erfahren: Er ist rund, läuft normal und sucht Futter.",
+    "lehrer": "Hängt das Plakat auf mit den Feldern Selbst helfen (Hand), Fachleute rufen (Telefon), In Ruhe lassen (Pst-Finger).\nLiest den Text zum Vorlesen und zeigt beim passenden Satz auf das Zeichen.\nKlärt die drei Fragen: „Wie sieht das Tier aus? Was tut es? Wo und wann ist es?“\nLässt die Regel „Nicht anfassen, Erwachsene holen“ von der Klasse nachsprechen.\nSpielt den Igel vom Anfang noch einmal, jetzt fragen die Kinder und erfahren: Er ist rund, läuft normal und sucht Futter.",
     "kinder": "Sehen die drei Zeichen und machen dazu eine Geste.\nHören zu und fragen nach, zum Beispiel „Was ist eine Igelstation?“\nSprechen die drei Fragen im Chor.\nWiederholen die Regel.\nFragen die Lehrkraft und entscheiden: „In Ruhe lassen.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Plakat mit drei Feldern, Zeichen"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zeichen für das Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Text zum Vorlesen"
      }
     ],
     "kommentar": "Alle erarbeiten an einem Fall dasselbe Werkzeug: fragen, dann raten. Die Bildzeichen helfen Kindern, die noch langsam lesen."
@@ -167,8 +175,14 @@
     "kinder": "Finden sich zu zweit.\nAnrufer lesen ihre Karte und üben, wer was sagt. Berater üben die drei Fragen.\nMerken sich: nichts verraten, bevor gefragt wird.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Anrufkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hilfekarten"
      }
     ],
     "kommentar": "Zurückgehaltene Informationen machen das Nachfragen nötig. Zu zweit hilft ein Kind dem anderen beim Lesen.",
@@ -180,6 +194,16 @@
      "Fertig, wenn beide wissen, wer was sagt.",
      "Sagt euch den ersten Satz einmal leise vor.",
      "Anrufkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Anrufkarte mit dem Partnerkind und übt nur den ersten Satz, der zweite wird auf Nachfrage vorgelesen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht den Anruf frei und aufgeregt, ohne alles abzulesen."
+     }
     ]
    },
    {
@@ -201,10 +225,6 @@
     "kinder": "Setzen sich gegenüber.\nAnrufen: „Hallo, ich brauche Hilfe!“ Beraten: fragen, dann raten. Beide Kinder im Paar sprechen abwechselnd.\nRücken weiter und hören einen neuen Fall.\nNach dem Tausch übernehmen sie die andere Rolle.\nBei Widerspruch („Ich will ihn aber mitnehmen!“) erklären die Berater den Grund.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
-     },
-     {
       "typ": "frei",
       "name": "24 Stühle in zwei Reihen, Spielzeugtelefone"
      },
@@ -212,6 +232,21 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Anrufkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hilfekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Widerspruchskarten"
      }
     ],
     "kommentar": "Im Kugellager beraten alle mehrfach, statt nur zuzuschauen. Jeder neue Fall verlangt neues Nachfragen.",
@@ -223,6 +258,16 @@
      "Fertig nach sechs Anrufen.",
      "Der Anrufer sagt: „Danke, ich mache …“",
      "Rat am Telefon"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fragt mit den drei Fragen der Hilfekarte und nutzt die Satzanfänge für den Rat."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stellt eine eigene Folgefrage und begründet den Rat, auch wenn der Anrufer mit der Widerspruchskarte widerspricht."
+     }
     ]
    },
    {
@@ -242,8 +287,14 @@
     "kinder": "Heften die Kärtchen an und sagen einen Grund.\nAntworten: „Ein Igel ist gesund, der andere dünn und krank.“\nHören zu und fragen nach.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "sechs Fallkärtchen, Magnete"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fallkärtchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Der Vergleich der beiden Igel zeigt, dass nicht die Tierart, sondern der Zustand über die Hilfe entscheidet."
@@ -262,19 +313,20 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt ein Kärtchen „Reh“ in die Mitte: „Niemand füttert es, niemand holt es ab. Haben wir ihm geholfen?“\nFragt: „Was kostet es das Reh, wenn es erschrickt und flieht?“\nLässt jedes Paar leise einen Satz finden: „Ich helfe, indem ich …“\nLässt Smileys zeigen: „Ich traue mich nachzufragen.“",
+    "lehrer": "Legt das Fallkärtchen „C: Reh“ in die Mitte: „Niemand füttert es, niemand holt es ab. Haben wir ihm geholfen?“\nFragt: „Was kostet es das Reh, wenn es erschrickt und flieht?“\nLässt jedes Paar leise einen Satz finden: „Ich helfe, indem ich …“\nLässt Smileys zeigen: „Ich traue mich nachzufragen.“",
     "kinder": "Überlegen am Beispiel Reh.\nAntworten: „Es rennt und braucht viel Kraft. Dann muss es mehr Futter suchen, und im Winter gibt es wenig.“\nSagen Sätze, zum Beispiel „Ich bleibe auf dem Weg.“\nZeigen Smileys.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Kärtchen Reh, Smileys"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fallkärtchen C: Reh"
      }
     ],
     "kommentar": "Nichtstun erscheint Kindern oft nicht als Hilfe. Am Reh wird sichtbar, dass Rücksicht Kraft spart."
    }
   ],
-  "material": "Spielzeugtelefone oder Bauklötze als Telefon (6 bis 12)\nBlatt „Anrufkarten“ 6 mal kopieren und zerschneiden. Gebraucht werden: 1 Satz Anrufkarten A bis F (dazu 1 Satz als Ersatz), 6 Hilfekarten für die Beratungspaare und 3 Widerspruchskarten\nPlakat mit drei Feldern und Zeichen: „Selbst helfen“ (Hand), „Fachleute rufen“ (Telefon), „In Ruhe lassen“ (Finger vor dem Mund)\n6 Fallkärtchen: „A Igel rund“, „B Igel dünn“, „C Reh“, „D Laubhaufen“, „E Vögel“, „F Wespen“; Magnete\n24 Stühle in zwei Reihen, Timer, Smileys\nBasis berät mit der Hilfekarte (Fragen und Satzanfänge). Erweitert widerspricht als Anrufer mit der Widerspruchskarte und berät mit Grund.",
-  "notizen": "Didaktischer Schwerpunkt\n– Erst nachfragen, dann raten. Gut helfen heißt oft: nicht stören und Lebensraum lassen.\n– Wie Tiere überwintern, wird nur so weit gebraucht, wie es den Rat begründet.\n– Kinder holen bei Tieren immer Erwachsene. Sie fassen nichts an und gehen nicht an Nester.\nLösungen der Anrufe\n– A gesunder Igel: In Ruhe lassen, nicht mitnehmen.\n– B dünner, kranker Igel: Fachleute rufen (Igelstation), mit Erwachsenen.\n– C Reh: In Ruhe lassen, auf der Piste bleiben. Weglaufen kostet Kraft.\n– D Laubhaufen: In Ruhe lassen; er ist ein Winterquartier.\n– E Vögel: Selbst helfen: Körner für Spatzen, Haferflocken oder Rosinen für Amseln.\n– F Wespen über der Tür im Sommer: Fachleute rufen (Umsiedlung), Abstand halten. Im Winter wäre das Nest leer und Erwachsene könnten es entfernen.\nKugellager\n– Anruferpaare rücken immer in dieselbe Richtung. Nach drei Anrufen tauschen die Reihen die Rollen; die Karten wechseln die Seite.\n– Bei ungerader Zahl spielt ein Kind als Dreierpaar mit.\nText zum Vorlesen (Beraterschule)\n– „Im Winter finden viele Tiere wenig Futter. Sie müssen Kraft sparen. Wer sie aufscheucht, macht es ihnen schwer. Ein Igel wird nur dann versorgt, wenn er sehr dünn oder krank ist. Vögel darf man füttern, zum Beispiel mit Körnern oder Haferflocken.“\nTafelbild / Plakat\n– Selbst helfen: E. Fachleute rufen: B, F. In Ruhe lassen: A, C, D.\n– Merksatz: Erst fragen, dann helfen. Ruhe ist auch Hilfe.\nDifferenzierung\n– Basis: Hilfekarte, Bildzeichen, Lesen mit Partnerkind, ein Rat in einem Satz.\n– Erweitert: Als Berater auf Widerspruch den Grund nennen und eine eigene Folgefrage stellen. Als Anrufer mit der Widerspruchskarte widersprechen.\nSicherheit\n– Wildtiere nicht anfassen; kranke Tiere melden Erwachsene. Bei Wespen Abstand halten. Allergien gegen Wespenstiche vorher erfragen.\nWenn die Zeit knapp wird\n– Im Kugellager nur zwei Anrufe je Rolle; die Fallkärtchen selbst anheften und nur die Igel vergleichen.",
+  "material": "Für jedes der 12 Paare: ein Stuhlpaar (24 Stühle in zwei Reihen)\n2 Sätze Anrufkarten A bis F (6 im Spiel, 6 als Ersatz), 6 Hilfekarten, 3 Widerspruchskarten\n1 Plakat mit den 3 Zeichenkarten, 6 Fallkärtchen, 8 Magnete\n6 Spielzeugtelefone oder Bauklötze, 1 Timer",
+  "notizen": "Plan B\n– Ist das Kugellager zu laut, beraten die Paare an ihren Tischen und nur die Anrufer wandern.\n– Fehlt Zeit, gibt es je Rolle nur zwei Anrufe und die Lehrkraft heftet die Fallkärtchen an.\nAblauf Kugellager\n– Anrufer rücken immer in dieselbe Richtung. Nach drei Anrufen tauschen die Reihen die Rollen, die Karten wechseln die Seite. Trifft ein Paar auf seinen eigenen früheren Fall, tauscht es die Karte mit dem Nachbarpaar.\n– Bei ungerader Zahl entsteht ein Dreierpaar.\nErwartete Ergebnisse\n– A und C, D in Ruhe lassen. B und F Fachleute, E selbst helfen.\n– F: Umsiedlung durch Fachleute, Abstand halten. Im Winter ist ein altes Nest leer.\nSicherheit\n– Wildtiere nicht anfassen, kranke Tiere melden Erwachsene. Bei Wespen Abstand. Allergien gegen Stiche vorher erfragen.\n– Kinder, die Sorge um ein echtes Tier äußern, nach der Stunde ernst nehmen und die Eltern oder eine Igelstation nennen.",
   "sachanalyse": "Rücksicht\n– Tiere müssen im Winter mit ihrer Energie haushalten, darum soll man sie nicht stören [[hdw 13]]\n– Auf den Wegen bleiben, besonders mit Hund, auch Wintersportler bleiben auf Pisten und Wegen [[hdw 13]]\n– Störungen können Winterschläfer zu einem ungeplanten, kräftezehrenden Aufwachen bringen [[nabuwi]]\nIgel\n– Igel nimmt man nicht aus falsch verstandener Fürsorge auf, nur auffallend unterernährte oder kranke werden versorgt oder zur Igelstation gebracht [[nabuigel]]\n– Ein Laubhaufen ist das einfachste Winterquartier für Igel und andere Tiere [[gaf 70]]\nWinterhilfe\n– Finken und Spatzen fressen Körner, Amsel und Rotkehlchen mögen Haferflocken und Rosinen [[gaf 51]]\n– Stehen gelassene abgeblühte Stauden bieten im Winter zusätzliches Futter [[gaf 51]]\nWespen\n– Wespennester werden nur ein Jahr bewohnt, sterben die Wespen im Winter, kann man das Nest ohne Gefahr entfernen [[gaf 69]]\n– Lässt sich die Entfernung vorher nicht vermeiden, helfen Fachleute bei der Umsiedlung [[gaf 69]]\n– Wespen sind nützlich, ein Staat jagt bis zu einem halben Kilogramm Insekten am Tag [[gaf 69]]",
   "lernvoraussetzungen": "Die Kinder kennen Igel und Reh und haben gehört, dass Tiere den Winter verschieden überstehen. Sie können kurze Sätze mit Hilfe eines Partnerkindes lesen. Ein Telefongespräch zu spielen, ist ihnen vertraut.",
   "lv": {
@@ -337,79 +389,215 @@
    "Der Schüler kann am Ende eines Anrufs passend einen Rat für das Tier geben.",
    "Der Schüler kann am Plakat mit drei Feldern richtig die Anrufe den Feldern „Selbst helfen“, „Fachleute rufen“ und „In Ruhe lassen“ zuordnen.",
    "Der Schüler kann am Beispiel des Rehs in eigenen Worten begründen, warum Ruhe im Winter schon Hilfe ist."
-  ]
- },
- "blaetter": [
-  {
-   "id": "b1",
-   "name": "Anrufkarten",
-   "s": {
-    "titel": "Anrufe beim Tier-Notruf",
-    "groesse": 15,
-    "lin": "2",
-    "klasse": "2"
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Anrufkarten A bis F",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Anruf A\nSag sofort: In unserem Garten läuft ein Igel. Es ist Herbst. Soll ich ihn mitnehmen?\nSag nur, wenn gefragt: Er ist schön rund. Er läuft flink und sucht Futter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anruf B\nSag sofort: Vor unserer Tür liegt ein Igel. Es ist kalt. Was soll ich tun?\nSag nur, wenn gefragt: Er ist sehr dünn. Er wackelt und sieht krank aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anruf C\nSag sofort: Wir fahren Ski. Hinter den Bäumen steht ein Reh. Darf ich hinfahren?\nSag nur, wenn gefragt: Das Reh steht still. Es ist nicht verletzt. Es ist abseits der Piste.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anruf D\nSag sofort: Im Garten liegt ein großer Laubhaufen. Papa will ihn wegräumen.\nSag nur, wenn gefragt: Es ist Spätherbst. Der Haufen stört nicht. Vielleicht wohnt dort ein Tier.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anruf E\nSag sofort: An unserem Fenster sitzen Vögel. Es liegt Schnee. Kann ich etwas tun?\nSag nur, wenn gefragt: Es sind Spatzen und Amseln. Sie suchen Futter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anruf F\nSag sofort: An unserem Schuppen ist ein Wespennest. Was sollen wir machen?\nSag nur, wenn gefragt: Es ist Sommer. Wespen fliegen ein und aus. Das Nest ist direkt über der Tür.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    },
-   "bs": [
-    {
-     "titel": "Anruf A",
-     "text": "**Sag sofort:** In unserem Garten läuft ein Igel. Es ist Herbst. Soll ich ihn mitnehmen?\n**Sag nur, wenn gefragt:** Er ist schön rund. Er läuft flink und sucht Futter.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Anruf B",
-     "text": "**Sag sofort:** Vor unserer Tür liegt ein Igel. Es ist kalt. Was soll ich tun?\n**Sag nur, wenn gefragt:** Er ist sehr dünn. Er wackelt und sieht krank aus.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Anruf C",
-     "text": "**Sag sofort:** Wir fahren Ski. Hinter den Bäumen steht ein Reh. Darf ich hinfahren?\n**Sag nur, wenn gefragt:** Das Reh steht still. Es ist nicht verletzt. Es ist abseits der Piste.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Anruf D",
-     "text": "**Sag sofort:** Im Garten liegt ein großer Laubhaufen. Papa will ihn wegräumen.\n**Sag nur, wenn gefragt:** Es ist Spätherbst. Der Haufen stört nicht. Vielleicht wohnt dort ein Tier.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "typ": "umbruch"
-    },
-    {
-     "titel": "Anruf E",
-     "text": "**Sag sofort:** An unserem Fenster sitzen Vögel. Es liegt Schnee. Kann ich etwas tun?\n**Sag nur, wenn gefragt:** Es sind Spatzen und Amseln. Sie suchen Futter.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Anruf F",
-     "text": "**Sag sofort:** An unserem Schuppen ist ein Wespennest. Was sollen wir machen?\n**Sag nur, wenn gefragt:** Es ist Sommer. Die Wespen fliegen ein und aus. Das Nest ist direkt über der Tür und muss weg.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Hilfekarte für das Beratungstelefon",
-     "text": "**Frage:** Wie sieht das Tier aus? Was tut es? Wo und wann ist es?\n**Rate:** Lass es in Ruhe, weil …\nRuf mit einem Erwachsenen Fachleute an, weil …\nDu kannst selbst helfen: …",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Für Profis: Widersprich!",
-     "text": "„Ich will ihn aber mitnehmen!“\n„Das Reh freut sich bestimmt über Besuch!“\n„Der Haufen sieht unordentlich aus!“",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    }
-   ]
+   {
+    "id": "k2",
+    "name": "Hilfekarte für das Beratungstelefon",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Frage: Wie sieht das Tier aus? Was tut es? Wo und wann ist es?\nRate: Lass es in Ruhe, weil …\nHolt Erwachsene und Fachleute, weil …\nDu kannst selbst helfen: …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Widerspruchskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Für Profis (Anruf A): Sag nach dem Rat: „Ich will ihn aber mitnehmen!“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Für Profis (Anruf C): Sag nach dem Rat: „Das Reh freut sich bestimmt über Besuch!“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Für Profis (Anruf D): Sag nach dem Rat: „Der Haufen sieht unordentlich aus!“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fallkärtchen für das Plakat",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A: Igel, rund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B: Igel, dünn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C: Reh",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D: Laubhaufen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E: Vögel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F: Wespen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Zeichen für das Plakat",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Selbst helfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M28 92L14 58q0-9 9-5l11 16V20q6-9 12 0v32V12q7-9 13 0v40V18q7-9 13 0v36V30q7-8 11 1v38q-2 16-14 23Z'/></svg>"
+     },
+     {
+      "v": "Fachleute rufen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M20 12l16 2 6 22-10 9q10 20 27 27l9-11 21 8 1 17q-9 12-25 6Q28 74 12 38Q8 22 20 12Z'/></svg>"
+     },
+     {
+      "v": "In Ruhe lassen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><circle cx='50' cy='46' r='40'/><circle cx='36' cy='36' r='4' fill='black'/><circle cx='64' cy='36' r='4' fill='black'/><path d='M40 62h20' fill='none'/><rect x='44' y='50' width='12' height='44' rx='6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Text zum Vorlesen",
+    "art": "text",
+    "text": "Im Winter finden viele Tiere wenig Futter. Sie müssen Kraft sparen. Wer sie aufscheucht, macht es ihnen schwer. Ein Igel wird nur dann versorgt, wenn er sehr dünn oder krank ist. Vögel darf man füttern, zum Beispiel mit Körnern oder Haferflocken.\n\nWildtiere fassen wir nicht an. Wenn etwas nicht stimmt, holen wir Erwachsene."
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Erst fragen, dann raten.\n\nSelbst helfen: E\nFachleute rufen: B, F\nIn Ruhe lassen: A, C, D\n\nRuhe ist auch Hilfe."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unser eigener Anruf",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Legt die Frage vor: „Erfindet einen Anruf, bei dem man ohne Nachfragen falsch raten würde.“\nNennt als Tiere zur Wahl Igel, Vögel oder Reh.\nLässt zwei Paare ihren Anruf vorspielen, die Klasse stellt die Fragen und rät.",
+   "kinder": "Überlegen zu zweit, was der Anrufer sofort sagt und was er erst auf Nachfrage verrät.\nSpielen den Anruf vor.\nDie Zuhörenden fragen, raten und begründen.",
+   "medien": [],
+   "kommentar": "Wer selbst einen kniffligen Fall baut, muss wissen, welche Angabe den Rat verändert. Das prüft den Kern strenger als ein weiterer fertiger Fall."
+  },
+  "vorher": [
+   {
+    "t": "Elterninfo oder Abfrage zu Insektengiftallergien sichten",
+    "tage": 7
+   },
+   {
+    "t": "Karten k1 bis k5 drucken und schneiden, Plakat mit den Zeichen kleben",
+    "tage": 2
+   },
+   {
+    "t": "Stühle in zwei Reihen stellen, Telefone und Timer bereitlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die sechs Anrufe stehen für typische Begegnungen im Winter: ein gesunder und ein kranker Igel, ein Reh, ein Laubhaufen, Futter suchende Vögel und ein Wespennest. An ihnen wird sichtbar, dass nicht die Tierart, sondern der Zustand und die Lage über den richtigen Rat entscheiden.",
+   "gegenwart": "Kinder finden Tiere im Garten oder auf dem Schulweg und wollen sofort helfen, anfassen oder mitnehmen. Ihre Fürsorge ist echt, ihr Wissen, wann sie schadet, noch lückenhaft. Genau hier setzt der gespielte Anruf an.",
+   "zukunft": "Vor dem Handeln nachzufragen, gilt weit über Tiere hinaus: erst die Lage erkennen, dann entscheiden, ob man selbst hilft, Hilfe holt oder sich zurückhält. Diese Dreiteilung taucht später bei Unfällen oder Streit wieder auf.",
+   "struktur": "Ein Rat braucht Angaben zum Tier: Aussehen, Verhalten, Ort und Jahreszeit. Daraus folgen drei Handlungen: selbst helfen, Fachleute holen, in Ruhe lassen. Der Grund für die dritte ist der Energiehaushalt, denn Flucht und Aufwachen kosten im Winter viel.",
+   "zugang": "Das klingelnde Telefon schafft Spannung und einen Grund zum Nachfragen. Zurückgehaltene Angaben auf den Karten machen das Fragen nötig und nicht bloß erwünscht. Die drei Zeichen helfen Kindern, die noch langsam lesen.",
+   "bildung": "Rücksicht zeigt sich hier als etwas Tätiges: Wer nicht eingreift, hat überlegt entschieden. Die Kinder erfahren, dass Mitgefühl Wissen braucht und dass man bei Unsicherheit Erwachsene dazuholen darf.",
+   "reduktion": "Die Überwinterungsformen werden nicht systematisch wiederholt, nur so weit, wie ein Rat sie braucht. Gewichtsgrenzen, Igelpflege und Artenschutzrecht fehlen. Drei Handlungen statt einer langen Regelsammlung.",
+   "lernaufgabe": "Die Aufgabe lässt sich nur lösen, wenn das Kind fragt, bevor es rät, weil entscheidende Angaben sonst fehlen. Der Rat mit „weil“ und die Zuordnung ins Plakat zeigen, ob die Unterscheidung verstanden ist. Der Widerspruch des Anrufers verlangt zusätzlich eine Begründung.",
+   "methodik": "Das gemeinsame Üben am ersten Igel gibt allen dasselbe Werkzeug. Das Kugellager lässt jedes Paar mehrfach beraten, statt nur zuzuschauen. Das Plakat bündelt die Fälle, und die Reflexion am Reh vertieft den schwierigsten Gedanken.",
+   "diff": "Unterstützung liefert die Hilfekarte mit Fragen und Satzanfängen, außerdem liest das Partnerkind mit. Anspruchsvoller wird es durch Widerspruchskarten und eigene Folgefragen. Die Zahl der Anrufe je Rolle lässt sich kürzen.",
+   "schwierig": "„In Ruhe lassen“ wirkt auf Kinder wie Nichtstun oder Herzlosigkeit. Deshalb wird am Reh gefragt, was eine Flucht kostet. Ein gesunder und ein kranker Igel nebeneinander verhindern die falsche Regel, man dürfe Igel nie anfassen lassen oder immer helfen.",
+   "momente": "Die Stunde trägt, wenn ein Paar bei der Antwort „Ja, mitnehmen“ innehält und erst fragt, wie der Igel aussieht. Und wenn ein Kind beim Widerspruch nicht nachgibt, sondern den Grund nennt."
   }
- ]
+ },
+ "blaetter": []
 }

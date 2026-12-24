@@ -119,11 +119,6 @@
      {
       "typ": "frei",
       "name": "1 Kartoffelsack aus Jute"
-     },
-     {
-      "typ": "karten",
-      "ref": "k1",
-      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Sack ist groß und grob, man sieht die Fäden schon mit dem Auge. Die Vermutung wird gleich geprüft."
@@ -153,7 +148,8 @@
      },
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Was steckt im Stoff?"
      },
      {
       "typ": "karten",
@@ -170,6 +166,16 @@
      "Fertig, wenn zwei Fäden aufgeklebt sind.",
      "Partnerkind schaut mit der Lupe",
      "Fäden ziehen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht an den angezupften Fadenanfängen und zeigt die Wortkarte zum Faden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht auch an einer anderen Stelle und beschreibt in einem Satz, wie die beiden Fäden liegen."
+     }
     ]
    },
    {
@@ -230,7 +236,7 @@
      2,
      3
     ],
-    "lehrer": "Verteilt je Gruppe zwei Teller mit den Karten „gewebt“ und „gestrickt“ und sieben Proben.\nSagt: „Zieht an Jeans und Pulli einen Faden. Wie sieht er aus?“\nGeht herum und fragt: „Woran siehst du das?“\nSammelt an der Tafel: gewebt: Fäden kreuzen sich; gestrickt: Schlingen.",
+    "lehrer": "Verteilt je Gruppe zwei Teller mit den Karten „gewebt“ und „gestrickt“ und sieben Proben.\nSagt: „Zieht an Jeans und Pulli einen Faden. Wie sieht er aus?“\nGeht herum, hilft beim Fassen an der offenen Kante und fragt: „Woran siehst du das?“\nSammelt an der Tafel: gewebt: Fäden kreuzen sich; gestrickt: Schlingen.",
     "kinder": "Ziehen an Jeans und Pulli.\nVergleichen: „Aus Jeans kommt ein gerader Faden, aus dem Pulli ein welliger.“\nSortieren die Proben auf die Teller.\nKreuzen im Blatt an und malen, wie die Fäden in der Jute liegen.",
     "medien": [
      {
@@ -244,7 +250,8 @@
      },
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Was steckt im Stoff?"
      }
     ],
     "kommentar": "Der Vergleich mit Strick grenzt den Begriff Gewebe ab. Die Fadenform liefert den Beleg.",
@@ -282,7 +289,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt den Sack vom Anfang wieder in die Mitte: „Was wisst ihr jetzt?“\nLässt ein Kind mit den Fingern das Kreuzen zeigen.\nFragt: „Woran erkennst du zu Hause, ob etwas gewebt ist?“\nSchreibt den Merksatz an.",
+    "lehrer": "Legt den Sack vom Anfang wieder in die Mitte: „Was wisst ihr jetzt?“\nLässt ein Kind mit den Fingern das Kreuzen zeigen.\nFragt: „Woran erkennst du zu Hause, ob etwas gewebt ist?“\nLiest mit den Kindern den Merksatz auf dem Tafelbild.",
     "kinder": "Sagen: „Der Sack hat Längsfäden und Querfäden.“\nKreuzen zwei Finger.\nVermuten: „Ich ziehe an einem Faden.“\nLesen den Merksatz.",
     "medien": [
      {
@@ -298,9 +305,9 @@
     "kommentar": "Der Rückbezug auf den Sack prüft, ob aus dem Ziehen ein Wissen über den Aufbau geworden ist."
    }
   ],
-  "material": "Je Kind: 1 Quadrat Jute 12 × 12 cm, 1 Lupe, 1 Klebestift\nJe Gruppe (6): 2 Teller, 7 Stoffproben etwa 10 × 10 cm (Jute, Jeans, Geschirrtuch, Bettlaken, Strickpulli, T-Shirt, Strickstrumpf; Bettlaken ohne Jersey), 4 Stumpfnadeln mit großem Öhr, bunte Fäden\nLehrkraft: 1 Kartoffelsack, fertiger Untersetzer, Stoffschere",
-  "notizen": "Didaktischer Schwerpunkt\n– Gewebe: Längs- und Querfäden kreuzen sich. Strick: Schlingen aus einem Faden.\n– Die Kinder untersuchen rückwärts: auseinandernehmen statt herstellen.\nDifferenzierung\n– Basis: angezupfte Enden, vier Proben, Zeigen. Erweitert: Faden wieder einziehen, sieben Proben, Begründung.\nSicherheit\n– Stumpfnadeln zählen. Scheren nur bei der Lehrkraft. Wer auf Juteflusen empfindlich reagiert, bekommt Leinen.\nWenn die Zeit knapp wird\n– Untersetzer nur an zwei Seiten ausfransen, der Rest später.\nFrühe Kinder\n– Suchen an der eigenen Kleidung, was gewebt und was gestrickt aussieht.",
-  "sachanalyse": "Wie ein Gewebe entsteht\n– Im Gewebe verkreuzen sich Fäden im rechten Winkel und nach einer festen Ordnung [[dmwebs]]\n– Die Fäden in Längsrichtung sind die Kette, die quer laufenden der Schuss [[braunsd]]\n– In der Leinwandbindung wird jeder Längsfaden abwechselnd gehoben und gesenkt [[dmjacq]]\n– Beim Weben am Stuhl entsteht durch Anheben ein Fach, durch das der Querfaden gezogen wird [[dmwebs]]\nStoffe erkunden und herstellen\n– Kinder sollen in der zweiten Schulstufe gewebte und gestrickte Flächen erkennen [[oot 18, 40]]\n– Ohne Fach wird der Faden mit der Nadel Stück für Stück über und unter die Kette geführt [[lpwe10 13]]\n– Die Kette wird zuerst gespannt und am Ende verknotet [[lpwe26 13]]\n– In der vierten Schulstufe wird mit verschiedenen Materialien gewebt [[oot 22]]",
+  "material": "Je Kind (24): 1 Quadrat Jute 12 × 12 cm, 1 Lupe, 1 Klebestift\nJe Gruppe (6): 2 Teller, 7 Stoffproben etwa 10 × 10 cm (Jute, Jeans, Geschirrtuch, Bettlaken, Strickpulli, T-Shirt, Strumpf), 4 Stumpfnadeln mit großem Öhr, bunte Fäden\nReserve: je Paar 1 Stück Jute und 1 Stück T-Shirt\nLehrkraft: 1 Kartoffelsack, fertiger Untersetzer, Stoffschere",
+  "notizen": "Erwartete Ergebnisse\n– Jute, Jeans, Geschirrtuch und Bettlaken sind gewebt. Strickpulli, T-Shirt und Strumpf sind gestrickt.\n\nPlan B\n– Lässt sich beim Strick kein Faden ziehen: Schlingen mit der Lupe suchen und vergleichen.\n– Wird es knapp: den Untersetzer nur an zwei Seiten ausfransen, den Rest später.\n\nSicherheit\n– Stumpfnadeln zählen. Scheren nur bei der Lehrkraft.\n– Wer auf Juteflusen empfindlich reagiert, bekommt Leinen.\n\nOrganisation\n– Frühe Kinder suchen an der eigenen Kleidung, was gewebt und was gestrickt aussieht. Niemand muss etwas ausziehen.",
+  "sachanalyse": "Wie ein Gewebe entsteht\n– Im Gewebe verkreuzen sich Fäden im rechten Winkel und nach einer festen Ordnung [[dmwebs]]\n– Die Fäden in Längsrichtung sind die Kette, die quer laufenden der Schuss [[braunsd]]\n– In der Leinwandbindung wird jeder Längsfaden abwechselnd gehoben und gesenkt [[dmjacq]]\n– Am Webstuhl entsteht durch Anheben ein Fach, durch das der Schuss in einem Zug geht [[dmwebs]]\nStoffe erkunden und herstellen\n– In Österreich sollen Kinder in der zweiten Schulstufe gewebte und gestrickte Flächen erkennen [[oot 18, 40]]\n– Ohne Fach wird der Faden mit der Nadel Stück für Stück über und unter die Kette geführt [[lpwe10 13]]\n– Die Kette wird zuerst gespannt und am Ende verknotet [[lpwe26 13]]\n– Auch mit Papier kann man weben: Streifen werden in ein eingeschnittenes Quadrat eingewebt [[oot 31]]",
   "lernvoraussetzungen": "Die Kinder kennen Kleidung und Säcke aus dem Alltag und können mit der Lupe umgehen. Sie lesen kurze Sätze und zählen sicher bis 5.",
   "lv": {
    "vw": [
@@ -365,15 +372,15 @@
   ],
   "vorher": [
    {
-    "t": "Altkleider und Kartoffelsäcke sammeln (Jeans, Strickpulli, T-Shirt, Strümpfe, Geschirrtuch, Bettlaken)",
+    "t": "Altkleider und Kartoffelsäcke sammeln (Jeans, Strickpulli, T-Shirt, Strumpf, Geschirrtuch, Bettlaken aus Gewebe)",
     "tage": 14
    },
    {
-    "t": "Ausprobieren: An Jute und Jeans muss ein gerader Faden herauskommen, am Strickstoff ein welliger.",
+    "t": "Ausprobieren: Aus Jute und Jeans kommt ein fast gerader Faden, am Strickpulli mit offener Kante ein welliger. Jeans ohne Gummifaden nehmen",
     "tage": 7
    },
    {
-    "t": "24 Jutequadrate fadengerade schneiden, an jeder Seite einen Faden anzupfen, Proben zuschneiden",
+    "t": "24 Jutequadrate fadengerade schneiden, an jeder Seite einen Faden anzupfen, Proben zuschneiden, beim Strickstoff eine Kante zum Aufziehen öffnen",
     "tage": 2
    },
    {
@@ -386,7 +393,7 @@
     "id": "k1",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Was steckt im Stoff?\n\ngewebt: Fäden kreuzen sich (längs und quer)\ngestrickt: Schlingen\n\nSack, Hemd, Pulli?"
+    "text": "Was steckt im Stoff?\n\ngewebt:  Fäden kreuzen sich (längs und quer)\ngestrickt:  Schlingen aus einem Faden\n\nDer Sack ist gewebt.\n\nSack, Hemd, Pulli?"
    },
    {
     "id": "k2",
@@ -438,7 +445,43 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Dehnprobe",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die Jute und ein Stück T-Shirt: „Zieht vorsichtig an zwei Seiten. Welcher Stoff gibt mehr nach? Vermutet erst.“\nFragt: „Woran könnte das bei den Fäden liegen?“",
+   "kinder": "Vermuten, ziehen und vergleichen.\nSagen: „Das T-Shirt dehnt sich. Die Jute nur ganz wenig.“\nZeigen mit den Fingern Schlingen und gekreuzte Fäden.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Stück Jute und 1 Stück T-Shirt ohne Gummifaden"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Teller früh sortiert sind. Die Probe liefert ein zweites Merkmal, das sich auch ohne Zerlegen prüfen lässt."
+  },
+  "dida": {
+   "exemplar": "Am Sack wird sichtbar, dass ein Stoff aus Fäden gemacht ist und dass ihre Ordnung entscheidet. Die Unterscheidung von gekreuzten Fäden und Schlingen trägt für die ganze Kleidung. Wer den Aufbau prüfen kann, beurteilt auch, ob ein Stoff ausfranst oder dehnbar ist.",
+   "gegenwart": "Zweitklässler tragen Jeans, T-Shirts und Pullover und wissen, dass manche Sachen ausfransen und andere nicht. Die Ursache kennen sie meist nicht. Ihre eigene Kleidung wird zum Untersuchungsgegenstand.",
+   "zukunft": "In Klasse 3 spannen die Kinder selbst eine Kette und weben, dann wird aus dem Zerlegen das Herstellen. Auch Nähen und Flicken setzen voraus, dass man Fadenrichtungen erkennt. Die Gewohnheit, etwas auseinanderzunehmen, um es zu verstehen, hilft in Werken und Sachunterricht.",
+   "struktur": "Im Gewebe liegen zwei Fadenrichtungen über Kreuz, im Gestrick bildet ein Faden Schlingen, die ineinander hängen. Daraus folgt die Form der herausgezogenen Fäden und wie sich der Stoff verhält. Die Fransen entstehen, weil querliegende Fäden entfernt werden und die anderen stehen bleiben.",
+   "zugang": "Der grobe Kartoffelsack lässt sich anfassen und seine Fäden sind mit dem Auge zu sehen. Die Frage „ein Stück oder viele Teile?“ wird durch Ziehen beantwortet. Der Vergleich mit dem welligen Faden aus dem Pulli macht neugierig auf den Unterschied.",
+   "reduktion": "Ausgewählt sind gewebt und gestrickt, längs und quer und Schlingen. Filz, Vliesstoff, Maschenarten und die Wörter Kette und Schuss bleiben weg. Das T-Shirt ist fein gestrickt und wird hier wie der Pulli behandelt, weil beide aus Schlingen bestehen.",
+   "methodik": "Erst ziehen, dann benennen: Die Wörter gerade, wellig und gekreuzt bekommen so einen Gegenstand. Das Ausfransen schafft ein Ergebnis zum Mitnehmen aus derselben Handlung. Das Sortieren zuletzt verlangt, das Merkmal auf sieben neue Proben anzuwenden.",
+   "diff": "Alle ziehen Fäden, machen den Untersetzer und sortieren Proben. Basis hat angezupfte Enden, vier Proben und zeigt mit Karten. Erweitert zieht einen Faden wieder ein, sortiert alle sieben und begründet. Die Lehrkraft entscheidet nach dem ersten Faden: Wer ihn ohne Hilfe zieht, arbeitet ohne vorbereitete Enden weiter.",
+   "schwierig": "Der Faden reißt: nur wenige Zentimeter fassen und langsam in Fadenrichtung ziehen. Die Kinder halten alles Weiche für gestrickt: an Jeans und Pulli einen Faden ziehen und die Form vergleichen lassen. Beim Strick lässt sich kein einzelner Faden fassen: offene Kante vorbereiten oder mit der Lupe nach Schlingen suchen."
+  }
  },
  "blaetter": [
   {
@@ -473,7 +516,7 @@
      "sp": 2,
      "kopf": true,
      "breiten": "gleich",
-     "zh": 22
+     "zh": 17
     },
     {
      "typ": "auswahl",
@@ -483,9 +526,10 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "★★ Gewebter Stoff hat Fäden, die …",
+     "anw": "Gewebter Stoff hat Fäden, die …",
      "loesung": "sich kreuzen.",
-     "z": 2
+     "z": 1,
+     "niveau": 2
     },
     {
      "typ": "aufgabe",
@@ -503,7 +547,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 34
+     "zh": 28
     }
    ]
   }

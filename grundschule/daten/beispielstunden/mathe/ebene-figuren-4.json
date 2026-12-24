@@ -98,8 +98,8 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "bei Sätzen mit „jedes“",
-     "mass": "mit einem Beleg oder einem Gegenbeispiel",
+     "bed": "bei Sätzen mit „jedes“ mit den Eigenschaften aus den Ausweisen oder mit einem Gegenbeispiel",
+     "mass": "schlüssig",
      "inhalt": "",
      "op": "begründen",
      "nach": "ob sie stimmen oder nicht"
@@ -114,8 +114,8 @@
     ],
     "diff": {
      "an": true,
-     "basis": "indem er eine passende Karte hochhält und den Satzanfang „Karte … zeigt …“ nutzt",
-     "erw": "für beide Richtungen und mit einem eigenen „jedes“-Satz über Parallelogramme"
+     "basis": "indem er bei falschen Sätzen eine Karte als Gegenbeispiel zeigt und den Satzanfang „Karte … zeigt …“ nutzt",
+     "erw": "für beide Richtungen, mit einer Begründung aus den Eigenschaften und einem eigenen „jedes“-Satz über Parallelogramme"
     }
    }
   ],
@@ -184,7 +184,7 @@
       "name": "Ausweise (Lösung)"
      }
     ],
-    "kommentar": "Der Ausweis macht aus dem Gefühl „sieht aus wie“ eine prüfbare Bedingung. Sichtbare Eigenschaften statt Aussehen sind der Weg zum Begriff [[pkcwef]].",
+    "kommentar": "Der Ausweis macht aus dem Gefühl „sieht aus wie“ eine prüfbare Bedingung. Sichtbare Eigenschaften statt Aussehen sind der Weg zum Begriff.",
     "auftrag": [
      "10 Minuten",
      "Schreibt, was Rechteck, Quadrat und Raute haben müssen.",
@@ -254,11 +254,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Prüft zuerst A, B, C und E und trägt Häkchen oder Strich ein."
+      "t": "Beginnt mit den Karten A, B, C und E und trägt Ja oder Nein ein. Die anderen Karten folgen beim Tauschen mit Hilfe des Gruppenkinds."
      },
      {
       "n": "Erweitert",
-      "t": "Prüft D, F, G und H und schreibt den Namen mit Begründung dazu."
+      "t": "Beginnt mit D, F, G und H, schreibt den Namen dazu und erklärt beim Tauschen, wie man an schrägen Figuren den Faltwinkel anlegt."
      }
     ]
    },
@@ -344,8 +344,8 @@
      3,
      4
     ],
-    "lehrer": "Hängt ein Familienbild auf und wiederholt: „Ein Quadrat ist ein Rechteck.“\nRegel: „Wer etwas behauptet, zeigt eine Karte oder eine Eigenschaft.“\nFragt: „Und ist jedes Rechteck ein Quadrat?“\nStimmt neu ab und vergleicht mit den Zahlen vom Anfang.",
-    "kinder": "Belegen mit Karte A: vier rechte Winkel, also Rechteck, außerdem vier gleiche Seiten.\nWiderlegen mit Karte B: „B ist ein Rechteck, aber kein Quadrat.“\nÄndern ihre Meinung und sagen, was sie überzeugt hat.",
+    "lehrer": "Hängt ein Familienbild auf und wiederholt: „Ein Quadrat ist ein Rechteck.“\nFragt: „Reicht eine Karte, um zu zeigen, dass das für jedes Quadrat gilt?“ Wartet auf Zweifel.\nRegel an der Tafel: „Stimmt für jedes: Begründe mit dem Ausweis. Stimmt nicht: Eine Karte als Gegenbeispiel genügt.“\nFragt: „Und ist jedes Rechteck ein Quadrat?“\nStimmt neu ab und vergleicht mit den Zahlen vom Anfang.",
+    "kinder": "Überlegen: „Eine Karte zeigt nur ein Quadrat.“\nBegründen mit dem Ausweis: „Jedes Quadrat hat vier rechte Winkel. Mehr braucht ein Rechteck nicht.“ A dient als Beispiel.\nWiderlegen: „B ist ein Rechteck, aber kein Quadrat.“\nÄndern ihre Meinung und sagen, was sie überzeugt hat.",
     "medien": [
      {
       "typ": "frei",
@@ -357,7 +357,7 @@
       "name": "Satzanfänge für das Streitgespräch"
      }
     ],
-    "kommentar": "Ein einziges Gegenbeispiel widerlegt einen „jedes“-Satz. Das erleben die Kinder an B."
+    "kommentar": "Ein Gegenbeispiel widerlegt einen „jedes“-Satz sofort, ein Beispiel bestätigt ihn aber nicht. Diesen Unterschied erleben die Kinder am selben Satzpaar."
    },
    {
     "phase": "Urteile allein",
@@ -373,8 +373,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Verweist auf die Sätze auf dem Urteilsblatt: „Entscheide und belege mit einer Karte.“\nHängt nach 8 Minuten die Lösung auf.",
-    "kinder": "Kreuzen an, nennen die Karte und schreiben einen Weil-Satz.\nVergleichen mit der Lösung.",
+    "lehrer": "Verweist auf die Sätze auf dem Urteilsblatt: „Entscheide. Stimmt der Satz, begründe mit den Eigenschaften. Stimmt er nicht, nenne eine Karte.“\nHängt nach 8 Minuten die Lösung auf.",
+    "kinder": "Kreuzen an und schreiben die Begründung oder das Gegenbeispiel.\nVergleichen mit der Lösung.",
     "medien": [
      {
       "typ": "blatt",
@@ -384,12 +384,17 @@
       "typ": "karten",
       "ref": "k6",
       "name": "Lösung zum Urteilsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Ausweis Parallelogramm"
      }
     ],
-    "kommentar": "Die vier Sätze prüfen beide Richtungen und zeigen, ob die Schnittmenge verstanden ist.",
+    "kommentar": "Die vier Sätze prüfen beide Richtungen. Allein am Platz zeigt sich, wer begründen und widerlegen auseinanderhält.",
     "auftrag": [
      "10 Minuten",
-     "Entscheide bei jedem Satz und belege ihn mit einer Karte.",
+     "Entscheide bei jedem Satz und begründe oder widerlege ihn.",
      "Jedes Kind für sich",
      "Familienbild, Ausweise",
      "Fertig, wenn vier Sätze entschieden sind.",
@@ -399,11 +404,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Entscheidet die ersten drei Sätze und nennt nur die Karte."
+      "t": "Entscheidet die ersten drei Sätze, nennt bei falschen die Karte und spricht beim ersten Satz die Eigenschaften dem Nachbarkind vor."
      },
      {
       "n": "Erweitert",
-      "t": "Alle vier Sätze mit Begründung und ein eigener „jedes“-Satz über Parallelogramme."
+      "t": "Bearbeitet alle vier Sätze schriftlich und erfindet einen eigenen „jedes“-Satz über Parallelogramme."
      }
     ]
    },
@@ -421,7 +426,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Liest die ersten Argumente vor: „Welches hält noch?“\nVerteilt Zettel: „Vervollständige: Jedes Quadrat ist … aber nicht jedes …“",
+    "lehrer": "Liest die ersten Argumente vor: „Welches hält noch?“\nVerteilt Zettel: „Vervollständige: Jedes Quadrat ist ein …, aber nicht jedes … ist ein …“",
     "kinder": "Streichen oder bestätigen Argumente.\nSchreiben ihren Satz und geben ihn beim Hinausgehen ab.",
     "medien": [
      {
@@ -432,9 +437,9 @@
     "kommentar": "Der Satz zeigt jeder Lehrkraft in einer Minute, wer beide Richtungen auseinanderhält."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Placemat-Blatt A3, 1 weiteres A3-Blatt, 2 Wollschnüre, 1 Klebestift, 1 Schere\nJe Kind: 1 Schmierpapier, 1 Lineal, 1 Zettel\nLehrkraft: 4 Eckenschilder, 3 Plakatstreifen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Quadrat erfüllt alle Bedingungen eines Rechtecks und gehört dazu. Umgekehrt gilt das nicht.\n– Figurennamen folgen den Eigenschaften, nicht der Lage oder dem Aussehen.\nFachliches\n– D ist ein gedrehtes Quadrat, G ein gedrehtes Rechteck, C eine Raute ohne rechte Winkel, H ein Drachen, F hat nur zwei rechte Winkel.\nDifferenzierung\n– Basis: Satzstreifen, klare Karten zuerst, Satzanfang.\n– Erweitert: eigene Formulierungen, schräge Karten, Parallelogramm und eigene Figuren.\nSchnelle Gruppen\n– Zeichnen ein Trapez und überlegen, ob es in einen Kreis passt.\nWenn die Zeit knapp wird\n– Die Bewegungspause verkürzen, beim Urteilsblatt nur die ersten drei Sätze.",
-  "sachanalyse": "Figuren und ihre Eigenschaften\n– Kinder sollen die Eigenschaften von Grundformen untersuchen und beschreiben, etwa rechte Winkel, parallele Seiten und gleiche Seitenlängen [[pkcwfi]]\n– Beziehungen zwischen Formen zu verstehen, gehört ebenfalls zu den Zielen [[pkcwfi]]\n– Beim Beschreiben sollen Begriffe wie Rechteck, Quadrat, Seite, Ecke und parallel fachgerecht verwendet werden [[pkcwfo]]\n– Formen, die sich überschneiden, sollen voneinander unterschieden werden [[pkcwfo]]\nWie Begriffe entstehen\n– Am Anfang nehmen Kinder Grundformen oft als Ganzes wahr [[pkcwef]]\n– Durch Untersuchen, Beschreiben und Vergleichen kann ein geometrisches Begriffsverständnis wachsen [[pkcwef]]\nRechte Winkel und Papier\n– Rechte Winkel kann man mit dem Geodreieck messen und zeichnen [[mrdk 273, 275]]\n– Ob Linien waagerecht oder schräg liegen, ändert beim Zeichnen von Parallelen nichts [[mrdk 273, 275]]\n– Auf Karopapier lassen sich Rechtecke leicht zeichnen, Rauten dagegen schwer [[pkepkze]]",
+  "material": "Je Gruppe (6 Gruppen): 1 Placemat-Blatt A3, 1 weiteres A3-Blatt, 2 Wollschnüre, 1 Klebestift, 1 Schere\nJe Kind: 1 Schmierpapier, 1 Lineal, 1 Zettel\nLehrkraft: 4 Eckenschilder, 3 Plakatstreifen\nReserve je Gruppe: 4 gelochte Pappstreifen (15 cm), 4 Musterklammern",
+  "notizen": "Fachliches\n– D ist ein gedrehtes Quadrat, G ein gedrehtes Rechteck, C eine Raute ohne rechte Winkel, H ein Drachen, F hat nur zwei rechte Winkel.\nSchnelle Gruppen\n– Zeichnen ein Trapez und überlegen, ob es in einen Kreis passt.\nWenn die Zeit knapp wird\n– Die Bewegungspause verkürzen, beim Urteilsblatt nur die ersten drei Sätze.",
+  "sachanalyse": "Figuren und ihre Eigenschaften\n– Kinder sollen die Eigenschaften von Grundformen untersuchen und beschreiben, etwa rechte Winkel, parallele Seiten und gleiche Seitenlängen [[pkcwfi]]\n– Beziehungen zwischen Formen zu verstehen, gehört ebenfalls zu den Zielen [[pkcwfi]]\n– Beim Beschreiben sollen Begriffe wie Rechteck, Quadrat, Seite, Ecke und parallel fachgerecht verwendet werden [[pkcwfo]]\n– Kinder sollen geometrische Formen nach ihren Eigenschaften sortieren [[pkcwfo]]\nWie Begriffe entstehen\n– Am Anfang nehmen Kinder Grundformen oft als Ganzes wahr [[pkcwef]]\n– Durch Untersuchen, Beschreiben und Vergleichen kann ein geometrisches Begriffsverständnis wachsen [[pkcwef]]\nRechte Winkel und Papier\n– Rechte Winkel kann man mit dem Geodreieck messen und zeichnen [[mrdk 273, 275]]\n– Parallelen können senkrecht, waagerecht oder schräg liegen, die Ausrichtung ist egal [[mrdk 273, 275]]\n– Auf Karopapier lassen sich Rechtecke leicht zeichnen, Rauten dagegen schwer [[pkepkze]]",
   "lernvoraussetzungen": "Die Kinder benennen Dreieck, Viereck, Rechteck und Quadrat, kennen den rechten Winkel aus früherem Falten und messen mit dem Lineal in Zentimetern und Millimetern.",
   "lv": {
    "vw": [
@@ -505,6 +510,10 @@
    {
     "t": "Wollschnüre zuschneiden und Eckenschilder aufhängen",
     "tage": 0
+   },
+   {
+    "t": "Für die Reserve 24 Pappstreifen schneiden und an beiden Enden lochen",
+    "tage": 2
    }
   ],
   "karten": [
@@ -608,6 +617,11 @@
     "saetze": 1,
     "liste": [
      {
+      "v": "Das gilt für jedes, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
       "v": "Karte … zeigt, dass …",
       "r": "",
       "bild": ""
@@ -633,15 +647,65 @@
     "id": "k6",
     "name": "Lösung zum Urteilsblatt",
     "art": "text",
-    "text": "Prüftabelle: A ja, ja (Quadrat). B ja, nein (Rechteck). C nein, ja (Raute). D ja, ja (Quadrat). E nein, nein (Parallelogramm). F nein, nein (Trapez). G ja, nein (Rechteck). H nein, nein (Drachen).\nSätze:\n1. stimmt, zum Beispiel A oder D.\n2. stimmt nicht, B oder G.\n3. stimmt nicht, C.\n4. stimmt, A oder D haben vier gleich lange Seiten."
+    "text": "Prüftabelle: A ja, ja (Quadrat). B ja, nein (Rechteck). C nein, ja (Raute). D ja, ja (Quadrat). E nein, nein (Parallelogramm). F nein, nein (Trapez). G ja, nein (Rechteck). H nein, nein (Drachen).\nSätze:\n1. stimmt: Jedes Quadrat hat vier Ecken und vier rechte Winkel. Mehr braucht ein Rechteck nicht. Beispiel A.\n2. stimmt nicht: B (oder G) ist ein Rechteck mit ungleich langen Seiten.\n3. stimmt nicht: C ist eine Raute ohne rechte Winkel.\n4. stimmt: Jedes Quadrat hat vier gleich lange Seiten. Mehr braucht eine Raute nicht. Beispiel D."
+   },
+   {
+    "id": "k7",
+    "name": "Ausweis Parallelogramm",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Parallelogramm: Gegenüberliegende Seiten sind parallel.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
   ],
   "ziele": [
    "Der Schüler kann in der Gruppe vollständig die Bedingungen für Rechteck, Quadrat und Raute auf einem Ausweis festhalten.",
    "Der Schüler kann mit Faltwinkel und Lineal sorgfältig an Vierecken rechte Winkel und gleich lange Seiten prüfen.",
    "Der Schüler kann in zwei sich überschneidenden Schnurkreisen nach den geprüften Eigenschaften die Vierecke einordnen.",
-   "Der Schüler kann bei Sätzen mit „jedes“ mit einem Beleg oder einem Gegenbeispiel begründen, ob sie stimmen oder nicht."
-  ]
+   "Der Schüler kann bei Sätzen mit „jedes“ mit den Eigenschaften aus den Ausweisen oder mit einem Gegenbeispiel schlüssig begründen, ob sie stimmen oder nicht."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das wackelige Viereck",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe vier gleich lange Pappstreifen, an den Enden gelocht, und vier Musterklammern: „Baut ein Viereck und drückt an einer Ecke.“\nFragt: „Ist es immer eine Raute? Wann ist es ein Quadrat? Was muss dafür nur an einer Ecke stimmen?“",
+   "kinder": "Verschieben das Gelenkviereck und legen den Faltwinkel an.\nStellen fest: „Es bleibt immer eine Raute. Ist eine Ecke rechtwinklig, sind es alle, dann ist es ein Quadrat.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 4 gelochte Pappstreifen (15 cm) und 4 Musterklammern"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Urteilsblatt früh fertig ist. Am beweglichen Modell entsteht aus jeder Raute durch eine einzige Bedingung das Quadrat."
+  },
+  "dida": {
+   "exemplar": "Die Frage, ob ein Quadrat ein Rechteck ist, zeigt, wie Mathematik Begriffe ordnet: nach Bedingungen, die erfüllt sein müssen, und nicht nach dem Aussehen. Ein Fall erfüllt mehr Bedingungen als verlangt und gehört trotzdem dazu. Dieselbe Ordnung findet sich später bei Zahlen, Körpern und Lebewesen.",
+   "gegenwart": "Viertklässler sagen im Alltag zu Fenstern Rechteck und zu Fliesen Quadrat, als schlösse das eine das andere aus. Die Vorstellung ist aus dem Sprachgebrauch verständlich, denn man nennt meist den genaueren Namen. Genau diese Gewohnheit wird im Streit sichtbar und geprüft.",
+   "zukunft": "Ab Klasse 5 werden Vierecke systematisch geordnet und Sätze bewiesen. Die Erfahrung, dass ein Gegenbeispiel genügt und ein Beispiel nicht beweist, ist dafür grundlegend. Auch der rechte Winkel als prüfbare Größe bereitet das Messen von Winkeln vor.",
+   "struktur": "Ein Rechteck verlangt vier rechte Winkel, eine Raute vier gleich lange Seiten, ein Quadrat beides. Deshalb liegen die Quadrate in der Überschneidung der zwei Kreise. Die Umkehrung eines wahren „jedes“-Satzes muss nicht wahr sein, und die Lage einer Figur spielt in keiner Bedingung eine Rolle.",
+   "zugang": "Die Vier Ecken zwingen zu einer Meinung, bevor etwas geklärt ist. Acht Karten mit zwei schräg liegenden Fällen machen das Aussehen verdächtig, Faltwinkel und Lineal liefern Befunde. Die zwei Schnüre stellen dann die Frage, wohin eine Karte mit beiden Eigenschaften gehört.",
+   "reduktion": "Geordnet wird nur nach rechten Winkeln und gleich langen Seiten. Parallelität, Trapez und Drachen erscheinen nur als Figuren außerhalb beider Kreise. Die Messung mit Faltwinkel und Lineal ist ungenau, die Karten sind aber so gezeichnet, dass die Befunde eindeutig ausfallen.",
+   "methodik": "Die Ausweise entstehen vor dem Messen, damit die Kinder wissen, wonach sie suchen. Die Schnurkreise folgen erst auf die Tabelle: Wer beide Häkchen kennt, merkt selbst, dass zwei getrennte Kreise nicht reichen. Ein fertiges Schaubild an der Tafel hätte diese Stelle vorweggenommen.",
+   "diff": "Alle prüfen acht Karten, legen das Familienbild und urteilen. Die Basis beginnt mit den klar liegenden Karten und wählt Ausweissätze aus Streifen, Erweitert beginnt mit den schrägen Karten, formuliert selbst und nimmt das Parallelogramm dazu. Die Lehrkraft teilt nach dem Placemat zu: Wer keine eigene Bedingung nennt, bekommt die Streifen.",
+   "schwierig": "Die gedrehten Figuren D und G werden nach Augenmaß beurteilt: Die Lehrkraft dreht die Karte, bis eine Seite unten liegt, und lässt erneut messen. Zwei getrennte Kreise bleiben liegen: Frage, ob Karte A wirklich nur in einen gehört. Aus „jedes Quadrat ist ein Rechteck“ wird die Umkehrung geschlossen: Karte B hochhalten und beide Sätze nebeneinander lesen."
+  }
  },
  "blaetter": [
   {
@@ -756,7 +820,7 @@
     },
     {
      "typ": "text",
-     "text": "**Urteile:** Kreuze an und belege mit einer Karte."
+     "text": "**Urteile:** Kreuze an. Stimmt: Begründe mit den Eigenschaften. Stimmt nicht: Nenne eine Karte."
     },
     {
      "typ": "tabelle",
@@ -765,7 +829,7 @@
        "Satz",
        "stimmt",
        "stimmt nicht",
-       "Beleg: welche Karte und warum"
+       "Begründung oder Gegenbeispiel"
       ],
       [
        "Jedes Quadrat ist ein Rechteck.",

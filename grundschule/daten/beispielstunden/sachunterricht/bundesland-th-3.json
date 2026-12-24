@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Das Thüringer Wappen als Zeichen des eigenen Landes erkunden und an seinen Merkmalen wiedererkennen",
+  "grobziel": "Das Thüringer Wappen als Zeichen des eigenen Landes erkunden und vom Wappen des Wohnorts unterscheiden",
   "grobMeta": {
    "th": [
     "sach",
@@ -90,7 +90,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Satz „Das ist das Wappen von …“",
-     "erw": "woran man das Wappen von Thüringen erkennt und wofür ein Wappen da ist"
+     "erw": "woran man es vom Wappen des eigenen Ortes unterscheidet und wofür ein Wappen da ist"
     }
    }
   ],
@@ -109,7 +109,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt das Wappenbild verdeckt in die Mitte: „Unter dem Tuch ist ein Zeichen. Ihr seht es nur ganz kurz. Augen auf!“\nDeckt auf, zählt leise „21, 22, 23“ und deckt wieder zu.\nFragt: „Was habt ihr gesehen?“ Sammelt alles, auch Falsches, ohne zu urteilen.\nDeckt noch einmal drei Sekunden auf: „Wer hat noch etwas entdeckt?“\nSagt: „Das ist das Wappen von Thüringen. In Thüringen wohnen wir. Heute bauen wir es riesengroß.“",
+    "lehrer": "Legt das Wappenbild verdeckt in die Mitte: „Unter dem Tuch ist ein Zeichen. Ihr seht es nur ganz kurz. Augen auf!“\nDeckt auf, zählt leise „21, 22, 23“ und deckt wieder zu.\nFragt: „Was habt ihr gesehen?“ Sammelt alles, auch Falsches, ohne zu urteilen.\nDeckt noch einmal drei Sekunden auf: „Wer hat noch etwas entdeckt?“\nSagt: „Das ist das Wappen von Thüringen. In Thüringen wohnen wir. Heute bauen wir es riesengroß. Passt auf: Am Ende zeige ich euch noch ein zweites Wappen.“",
     "kinder": "Schauen still.\nRufen nacheinander mit dem Erzählstein zum Beispiel „ein Löwe“, „Sterne“, „blau“, „Streifen“.\nSchauen ein zweites Mal und ergänzen, etwa „eine Krone“.\nSprechen nach: „Das Wappen von Thüringen.“",
     "medien": [
      {
@@ -171,46 +171,22 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt an jeder Auftragskarte mit dem Finger, was die Gruppe tut, und macht das Kleben einmal vor.\nTeilt vier Gruppen zu je sechs Kindern ein und gibt jeder ihren Tisch.\nGeht herum und fragt: „Zeig auf dem Wappen, was ihr gerade baut.“\nGibt fertigen Gruppen das Zählfeld und acht kleine Sterne: „Legt in jedes Feld einen Stern.“\nRuft zum Schluss mit dem Klangzeichen in den Kreis. Dort liegt das blaue Tuch schon.",
-    "kinder": "Sehen auf ihre Karte und holen sich ihr Material.\nBekleben in der Gruppe die Löwenteile, die Krone oder die Sterne.\nZeigen am Wappenbild auf ihr Teil.\nLegen Sterne ins Zählfeld und zählen.\nTragen ihr Teil vorsichtig zum Tuch und legen es an seinen Platz.",
+    "lehrer": "Zeigt an jeder Auftragskarte mit dem Finger, was die Gruppe tut, und macht das Kleben einmal vor.\nTeilt vier Gruppen zu je sechs Kindern ein und gibt jeder ihren Tisch und ihre Bildkarte.\nGeht herum und fragt: „Zeig auf dem Wappen, was ihr gerade baut.“\nGibt Kindern, die fertig sind, das Zählfeld und acht Plättchen: „In jedes Feld ein Plättchen. So viele Sterne hat unser Wappen.“\nRuft zum Schluss mit dem Klangzeichen in den Kreis. Dort liegt das blaue Tuch schon.",
+    "kinder": "Sehen auf ihre Karte und holen sich ihr Material.\nBekleben in der Gruppe die Löwenteile, die Krone oder die Sterne.\nZeigen am Wappenbild auf ihr Teil.\nWer fertig ist, legt Plättchen ins Zählfeld und zählt bis acht.\nTragen ihr Teil vorsichtig zum Tuch und legen es an seinen Platz.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Auftragskarten der Gruppen"
+      "name": "Bildkarten der Gruppen"
      },
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Zählfeld und kleine Sterne"
+      "name": "Zählfeld"
      },
      {
       "typ": "frei",
-      "name": "Löwe aus Packpapier in zwei Teilen"
-     },
-     {
-      "typ": "frei",
-      "name": "rote Papierstreifen"
-     },
-     {
-      "typ": "frei",
-      "name": "gelbes Papier"
-     },
-     {
-      "typ": "frei",
-      "name": "8 Pappsterne"
-     },
-     {
-      "typ": "frei",
-      "name": "Alufolie"
-     },
-     {
-      "typ": "frei",
-      "name": "Kleber"
-     },
-     {
-      "typ": "frei",
-      "name": "blaues Tuch"
+      "name": "Löwe aus weißem Papier in zwei Teilen, rote Streifen, gelbes Papier, 8 Pappsterne, Alufolie, Kleber, blaues Tuch, Plättchen"
      }
     ],
     "kommentar": "Vier echte Teile ergeben erst zusammen das Zeichen. Jedes Kind klebt selbst und sieht, dass sein Teil gebraucht wird.",
@@ -226,11 +202,11 @@
     "teile": [
      {
       "n": "Löwe vorn (6 Kinder)",
-      "t": "Kleben rote Streifen auf Kopf und Vorderbeine, immer mit Lücke, sodass rot und weiß abwechseln."
+      "t": "Kleben rote Streifen auf die vorgezeichneten Felder von Kopf und Vorderbeinen, immer mit weißer Lücke."
      },
      {
       "n": "Löwe hinten (6 Kinder)",
-      "t": "Kleben rote Streifen auf Rumpf, Hinterbeine und Schwanz, ebenso mit Lücken."
+      "t": "Kleben rote Streifen auf die vorgezeichneten Felder von Rumpf, Hinterbeinen und Schwanz."
      },
      {
       "n": "Krone (6 Kinder)",
@@ -238,7 +214,7 @@
      },
      {
       "n": "Sterne (6 Kinder)",
-      "t": "Wickeln die 8 Pappsterne in Alufolie. Wer fertig ist, legt die kleinen Sterne ins Zählfeld."
+      "t": "Wickeln die 8 Pappsterne in Alufolie. Wer fertig ist, legt Plättchen ins Zählfeld."
      }
     ]
    },
@@ -257,8 +233,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Prüft mit den Kindern das Riesenwappen: „Fehlt etwas?“\n„Augen zu!“ Nimmt heimlich einen Stern weg. „Augen auf! Stimmt noch alles?“\nLegt in der zweiten Runde ein grünes Tuch unter den Löwen, in der dritten die Krone neben den Löwen.\nLässt Paare vor jeder Antwort flüstern und erst dann ein Kind reparieren.\nZum Schluss Partnerspiel: Ein Kind sitzt mit dem Rücken zum Wappen, das andere schaut.",
-    "kinder": "Vergleichen mit dem aufgehängten Wappen.\nSchließen die Augen, schauen dann genau.\nFlüstern ihrem Partner den Fehler zu, ein Kind legt ihn richtig: „Es fehlt ein Stern.“\nSpielen zu zweit die letzte Aufgabe.",
+    "lehrer": "Prüft mit den Kindern das Riesenwappen: „Fehlt etwas?“\n„Augen zu!“ Nimmt heimlich einen Stern weg. „Augen auf! Stimmt noch alles?“\nLegt in der zweiten Runde ein grünes Tuch unter den Löwen, in der dritten die Krone neben den Löwen.\nLässt Paare vor jeder Antwort flüstern und erst dann ein Kind reparieren.\nZum Schluss Partnerspiel zu zweit am Wappenbild oder mit dem Zählfeld.",
+    "kinder": "Vergleichen mit dem aufgehängten Wappen.\nSchließen die Augen, schauen dann genau.\nFlüstern ihrem Partner den Fehler zu, ein Kind legt ihn richtig: „Es fehlt ein Stern.“\nSpielen zu zweit ihre Aufgabe und tauschen.",
     "medien": [
      {
       "typ": "karten",
@@ -272,6 +248,11 @@
      {
       "typ": "frei",
       "name": "8 Zählfelder mit Sternen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zählfeld"
      }
     ],
     "kommentar": "Ein Fehler zwingt zum Vergleich mit dem Vorbild. Das Flüstern gibt jedem Kind eine Antwort, bevor eines sie laut sagt.",
@@ -287,11 +268,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt im Partnerspiel die kleinen Sterne ins Zählfeld und sagt: „Es sind acht.“"
+      "t": "Legt zu zweit Plättchen ins Zählfeld, zählt und sagt: „Unser Wappen hat acht Sterne.“ Das andere Kind zählt nach."
      },
      {
       "n": "Erweitert",
-      "t": "Sitzt zuerst mit dem Rücken zum Wappen und beschreibt es aus dem Gedächtnis. Das Partnerkind nickt oder fragt nach."
+      "t": "Ein Kind sitzt mit dem Rücken zum Wappen und beschreibt es aus dem Gedächtnis. Das Partnerkind nickt oder fragt nach."
      }
     ]
    },
@@ -309,19 +290,19 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt auf das Riesenwappen: „Für welches Land ist dieses Zeichen?“\nFragt: „Ein Kind zeigt euch ein Wappen mit einem Pferd. Ist es unseres? Woran seht ihr das?“\nFragt: „Wozu braucht ein Land ein eigenes Zeichen?“\nGibt den Suchauftrag: „Wo entdeckt ihr bis nächste Woche diesen Löwen? Malt oder erzählt es.“\nDaumenprobe: „Ich erkenne unser Wappen wieder.“",
-    "kinder": "Antworten „Thüringen“.\nAntworten etwa „Nein, unser Löwe hat rote Streifen und Sterne“.\nVermuten: „Damit man weiß, das gehört zu Thüringen.“\nNennen Orte, an denen sie suchen wollen.\nZeigen mit dem Daumen.",
+    "lehrer": "Zeigt auf das Riesenwappen: „Für welches Land ist dieses Zeichen?“\nHält das Wappen des eigenen Ortes daneben: „Und dieses? Es gehört zu unserem Ort. Was ist gleich, was ist anders?“\nFragt: „Wozu braucht ein Land oder ein Ort ein eigenes Zeichen?“\nGibt den Suchauftrag: „Wo entdeckt ihr bis nächste Woche eines der beiden Wappen? Malt oder erzählt es.“\nDaumenprobe: „Ich erkenne unser Wappen wieder.“",
+    "kinder": "Antworten: „Thüringen.“\nVergleichen: „Bei unserem Ort ist kein Löwe mit Streifen“ oder „Die Farben sind anders.“\nVermuten: „Damit man weiß, wem etwas gehört.“\nNennen Orte, an denen sie suchen wollen.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Riesenwappen"
+      "name": "Riesenwappen, Wappen des eigenen Ortes in A3"
      }
     ],
-    "kommentar": "Der Vergleich mit einem anderen Zeichen zeigt, welche Merkmale zählen. Der Suchauftrag trägt das Zeichen in den Alltag."
+    "kommentar": "Der Vergleich mit dem Wappen des eigenen Ortes zeigt, welche Merkmale zählen, und verbindet das Land mit dem Wohnort."
    }
   ],
-  "material": "1 Abbildung des Thüringer Landeswappens in A3 (farbig), 4 kleine in A4 für die Gruppen\n1 blaues Tuch etwa 1,5 × 1,5 m, 1 grünes Tuch\nPackpapier: Löwe etwa 1 m groß, in Vorder- und Hinterteil zerschnitten\netwa 30 rote Papierstreifen, 4 Bögen gelbes Papier\n8 Pappsterne (etwa 15 cm), Alufolie, 24 Klebestifte\nErzählstein, Tuch zum Verdecken, Klangzeichen",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Zeichen genau ansehen: Vier Merkmale reichen, um es wiederzuerkennen.\n– Die Deutung des achten Sterns bleibt weg. Nur wenn ein Kind fragt: Er steht für Gebiete, die früher zu Preußen gehörten.\nDifferenzierung\n– Basis: zeigen, Zählfeld, ein fester Satz.\n– Erweitert: aus dem Gedächtnis beschreiben, Merkmale begründen.\nFrühe Kinder\n– Legen die kleinen Sterne ins Zählfeld oder suchen am Wappenbild weitere Einzelheiten.\nWenn die Zeit knapp wird\n– In der Fehlersuche nur eine Runde und das Partnerspiel weglassen.",
+  "material": "Landeswappen: 1 × A3, 4 × A4; Wappen des eigenen Ortes in A3\n1 blaues Tuch etwa 1,5 × 1,5 m, 1 grünes Tuch\nLöwe aus weißem Papier in zwei Teilen, etwa 30 rote Streifen, 4 Bögen gelbes Papier, große Kronenform\n8 Pappsterne, Alufolie, 24 Klebestifte, 48 Plättchen\nErzählstein, Tuch zum Verdecken, Klangzeichen\nFür die Reserve: 12 Blätter, Buntstifte",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Fehlerrunde, das Partnerspiel entfällt.\n– Der Ort hat kein Wappen: das Wappen des Landkreises nehmen.\nErwartete Ergebnisse\n– Löwe, goldene Krone, rote und silberne Querstreifen, blauer Grund, acht silberne Sterne.\n– Die Deutung des achten Sterns bleibt weg. Nur wenn ein Kind fragt: Er steht für Gebiete, die früher zu Preußen gehörten.\nOrganisation\n– Vier Gruppentische vorher mit Material bestücken. Alufolie in Stücke schneiden.",
   "sachanalyse": "Das Wappen\n– Das Wappen zeigt einen Löwen mit goldener Krone auf blauem Grund [[thwap]]\n– Der Löwe ist rot und silbern gestreift [[thwap]]\n– Um den Löwen stehen acht silberne Sterne [[thwap]]\n– Der achte Stern steht für die früher preußischen Gebiete, zum Beispiel Erfurt und Schmalkalden [[thwap]]\nDas Land hinter dem Zeichen\n– Thüringen wurde 1920 zum ersten Mal als Land gegründet [[bpbth22]]\n– 1952 schaffte die DDR die Länder praktisch ab und bildete Bezirke [[bpbth22]]\n– 1990, mit der deutschen Einheit, entstand Thüringen neu [[bpbth22]]\n– Heute hat Thüringen 17 Landkreise [[thheu21]]\n– Heimat ist im Thüringer Fach Heimat- und Sachkunde ausdrücklich Thema [[lpsth26 1]]",
   "lernvoraussetzungen": "Die Kinder können bis 8 zählen, kennen die Farben und können mit Kleber umgehen. Lesen ist nicht nötig.",
   "lv": {
@@ -387,19 +368,19 @@
   ],
   "vorher": [
    {
-    "t": "Farbige Abbildung des Landeswappens besorgen und in A3 und viermal in A4 ausdrucken",
+    "t": "Farbiges Landeswappen in A3 und viermal in A4 ausdrucken, dazu das Wappen des eigenen Ortes oder Landkreises in A3",
     "tage": 3
    },
    {
-    "t": "Löwen in zwei Teilen aus weißem oder Packpapier vorzeichnen und ausschneiden, dazu eine große Kronenform",
+    "t": "Löwen auf weißem Papier etwa 1 m groß vorzeichnen, Querstreifen abwechselnd markieren, dann in Vorder- und Hinterteil schneiden; große Kronenform ausschneiden",
     "tage": 2
    },
    {
-    "t": "8 Pappsterne und etwa 30 rote Streifen zuschneiden",
+    "t": "8 Pappsterne (etwa 15 cm) und etwa 30 rote Streifen zuschneiden",
     "tage": 1
    },
    {
-    "t": "Karten drucken und schneiden, Zählfelder achtmal",
+    "t": "Karten drucken und schneiden, Zählfeld sechsmal",
     "tage": 1
    },
    {
@@ -412,7 +393,7 @@
     "id": "k1",
     "name": "Erzähltext",
     "art": "text",
-    "text": "Schaut, ich habe euch etwas mitgebracht.\nEs ist ein Zeichen. Es gehört zu dem Land, in dem wir wohnen.\nIhr dürft es nur ganz kurz sehen. Merkt euch so viel ihr könnt."
+    "text": "Schaut, ich habe euch etwas mitgebracht.\nEs ist ein Zeichen. Es gehört zu dem Land, in dem wir wohnen.\nIhr dürft es nur ganz kurz sehen. Merkt euch, so viel ihr könnt."
    },
    {
     "id": "k2",
@@ -425,73 +406,67 @@
      {
       "v": "Löwe",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><circle cx='50' cy='52' r='42'/><circle cx='50' cy='55' r='27'/><circle cx='40' cy='48' r='3' fill='black'/><circle cx='60' cy='48' r='3' fill='black'/><path d='M44 60 L56 60 L50 67 Z' fill='black'/><path d='M50 67 Q44 76 38 70 M50 67 Q56 76 62 70' fill='none'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M50 2 L60 14 L74 8 L76 24 L92 24 L86 39 L98 50 L86 61 L92 76 L76 76 L74 92 L60 86 L50 98 L40 86 L26 92 L24 76 L8 76 L14 61 L2 50 L14 39 L8 24 L24 24 L26 8 L40 14 Z'/><circle cx='50' cy='52' r='26'/><circle cx='40' cy='45' r='3' fill='black'/><circle cx='60' cy='45' r='3' fill='black'/><path d='M43 56 L57 56 L50 64 Z' fill='black'/><path d='M50 64 Q44 72 38 67 M50 64 Q56 72 62 67' fill='none'/></svg>"
      },
      {
       "v": "Krone",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M14 78 L10 28 L32 50 L50 18 L68 50 L90 28 L86 78 Z'/><path d='M14 68 L86 68'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M14 78 L10 22 L32 48 L50 12 L68 48 L90 22 L86 78 Z' fill='#f5c400'/><path d='M14 66 H86' /></svg>"
      },
      {
       "v": "rot und silbern",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><rect x='10' y='20' width='80' height='60'/><path d='M10 20h80v12H10z M10 44h80v12H10z M10 68h80v12H10z' fill='red' stroke='red'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><rect x='6' y='14' width='88' height='72'/><path d='M6 14h88v12H6z M6 38h88v12H6z M6 62h88v12H6z' fill='red' stroke='red'/></svg>"
      },
      {
       "v": "acht Sterne",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 6 L61 38 L95 38 L67 58 L78 92 L50 71 L22 92 L33 58 L5 38 L39 38 Z' fill='white' stroke='black' stroke-width='3'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M50 4 L61 38 L96 38 L68 59 L78 94 L50 73 L22 94 L32 59 L4 38 L39 38 Z'/></svg>"
      }
     ]
    },
    {
     "id": "k3",
-    "name": "Auftragskarten der Gruppen",
+    "name": "Bildkarten der Gruppen",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "Löwe vorn: rote Streifen kleben",
+      "v": "vorn",
       "r": "",
-      "bild": "zeichen:kleben"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M28 2 L36 10 L46 8 L47 18 L55 24 L49 32 L54 42 L44 44 L42 54 L32 50 L22 56 L16 46 L6 46 L8 36 L2 28 L10 21 L9 11 L19 11 Z'/><circle cx='28' cy='30' r='15'/><circle cx='22' cy='27' r='3' fill='black'/><circle cx='33' cy='27' r='3' fill='black'/><path d='M46 40 H80 V62 H46 Z'/><path d='M50 62 V94 H60 V62 M68 62 V94 H78 V62'/><path d='M46 44 h34 v6 h-34z M46 54 h34 v5 h-34z' fill='red' stroke='red'/></svg>"
      },
      {
-      "v": "Löwe hinten: rote Streifen kleben",
+      "v": "hinten",
       "r": "",
-      "bild": "zeichen:kleben"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M20 36 H72 V62 H20 Z'/><path d='M22 62 V92 H33 V62 M58 62 V92 H69 V62'/><path d='M72 40 Q96 36 88 8' fill='none' stroke-width='6'/><circle cx='88' cy='9' r='7'/><path d='M20 40 h52 v6 h-52z M20 52 h52 v6 h-52z' fill='red' stroke='red'/></svg>"
      },
      {
-      "v": "Krone: gelbes Papier kleben",
+      "v": "Krone",
       "r": "",
-      "bild": "zeichen:kleben"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M14 78 L10 22 L32 48 L50 12 L68 48 L90 22 L86 78 Z' fill='#f5c400'/><path d='M14 66 H86' /></svg>"
      },
      {
-      "v": "Sterne: in Silberfolie wickeln",
+      "v": "Sterne",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 6 L61 38 L95 38 L67 58 L78 92 L50 71 L22 92 L33 58 L5 38 L39 38 Z' fill='white' stroke='black' stroke-width='3'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M50 4 L61 38 L96 38 L68 59 L78 94 L50 73 L22 94 L32 59 L4 38 L39 38 Z'/></svg>"
      }
     ]
    },
    {
     "id": "k4",
-    "name": "Zählfeld und kleine Sterne",
+    "name": "Zählfeld",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
-    "saetze": 8,
+    "saetze": 6,
     "liste": [
      {
-      "v": "Zählfeld: ein Stern in jedes Feld",
+      "v": "8 Sterne",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100'><rect x='4' y='5' width='44' height='43' fill='white' stroke='black' stroke-width='2'/><rect x='53' y='5' width='44' height='43' fill='white' stroke='black' stroke-width='2'/><rect x='102' y='5' width='44' height='43' fill='white' stroke='black' stroke-width='2'/><rect x='151' y='5' width='44' height='43' fill='white' stroke='black' stroke-width='2'/><rect x='4' y='52' width='44' height='43' fill='white' stroke='black' stroke-width='2'/><rect x='53' y='52' width='44' height='43' fill='white' stroke='black' stroke-width='2'/><rect x='102' y='52' width='44' height='43' fill='white' stroke='black' stroke-width='2'/><rect x='151' y='52' width='44' height='43' fill='white' stroke='black' stroke-width='2'/></svg>"
-     },
-     {
-      "v": "Stern",
-      "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 6 L61 38 L95 38 L67 58 L78 92 L50 71 L22 92 L33 58 L5 38 L39 38 Z' fill='white' stroke='black' stroke-width='3'/></svg>",
-      "n": 8
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100' fill='white' stroke='black' stroke-width='3'><rect x='4' y='5' width='44' height='43' stroke-width='2'/><rect x='4' y='52' width='44' height='43' stroke-width='2'/><rect x='53' y='5' width='44' height='43' stroke-width='2'/><rect x='53' y='52' width='44' height='43' stroke-width='2'/><rect x='102' y='5' width='44' height='43' stroke-width='2'/><rect x='102' y='52' width='44' height='43' stroke-width='2'/><rect x='151' y='5' width='44' height='43' stroke-width='2'/><rect x='151' y='52' width='44' height='43' stroke-width='2'/></svg>"
      }
     ]
    },
@@ -499,9 +474,47 @@
     "id": "k5",
     "name": "Fehlerliste",
     "art": "text",
-    "text": "Runde 1: einen Stern wegnehmen (dann sind es 7).\nRunde 2: grünes Tuch unter den Löwen legen (richtig ist blau).\nRunde 3: die Krone neben den Löwen legen (sie gehört auf den Kopf).\nReserve: einen Streifen Löwe mit Grün überdecken (richtig sind rot und silbern)."
+    "text": "Runde 1: einen Stern wegnehmen (dann sind es 7).\nRunde 2: grünes Tuch unter den Löwen legen (richtig ist blau).\nRunde 3: die Krone neben den Löwen legen (sie gehört auf den Kopf).\nZusatz: einen Streifen am Löwen mit grünem Papier überdecken (richtig sind rot und silbern)."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unser Zeichen-Rätsel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein Blatt: „Erfindet ein Zeichen für euch zwei. Genau zwei Dinge sind darauf.“\nLässt dann zwei Paare tauschen: „Schaut drei Sekunden. Was war drauf?“",
+   "kinder": "Malen zum Beispiel eine rote Sonne und einen blauen Fisch.\nZeigen es kurz und decken es zu.\nDas andere Paar nennt die zwei Dinge und ihre Farben.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Blätter, Buntstifte"
+    }
+   ],
+   "kommentar": "Die Kinder wählen selbst Merkmale und erleben, dass wenige klare Dinge gut wiederzuerkennen sind. Lohnt sich, wenn das Partnerspiel früh endet."
+  },
+  "dida": {
+   "exemplar": "Das Landeswappen steht für Zeichen, mit denen sich eine Gemeinschaft erkennbar macht. An ihm lernen die Kinder, dass es auf bestimmte Merkmale ankommt und nicht auf den ungefähren Eindruck „ein Löwe“. Dasselbe Hinschauen brauchen sie bei Ortswappen, Flaggen oder Vereinszeichen.",
+   "gegenwart": "Sechsjährige achten auf Zeichen: auf Trikots, Autos, Schildern und ihrem Garderobenhaken. Ein Löwe mit Streifen ist ihnen als Figur sofort interessant, dass er zu dem Land gehört, in dem sie wohnen, meist neu. Am eigenen Ort können sie weiter suchen.",
+   "zukunft": "In Klasse 3 und 4 kommen Flagge, Geschichte und Bedeutung des Wappens dazu. Wer die Merkmale sicher kennt, kann dann fragen, warum sie dort sind. Auch das genaue Vergleichen mit einem Vorbild wird beim Kartenlesen wieder gebraucht.",
+   "struktur": "Ein Wappen besteht aus Figur, Zutaten, Farben und Grund, und jedes hat seinen festen Platz. Verändert man eines, ist es nicht mehr dasselbe Zeichen. Zeichen und Land sind verbunden, weil Menschen das so vereinbart haben, nicht weil dort Löwen leben.",
+   "zugang": "Drei Sekunden Schauen machen neugierig, weil niemand alles behalten kann. Das Bauen in Körpergröße macht aus dem kleinen Bild etwas, um das man herumgehen kann. Die Fehlersuche verwandelt das Prüfen in ein Spiel.",
+   "bildung": "Bildungsinhalt ist, dass ein Zeichen Zugehörigkeit sichtbar macht: Dieses Land wohnt man gemeinsam, auch wenn die Familien von verschiedenen Orten kommen. Die Kinder bauen das Zeichen nur zusammen und erleben, dass ohne ein Teil etwas fehlt. Keines muss sagen, woher es kommt.",
+   "reduktion": "Behandelt werden fünf sichtbare Merkmale. Die Geschichte des Löwen, die Deutung des achten Sterns und die Regeln der Wappenkunde bleiben weg. „Silbern“ wird als Name für die weiße Wappenfarbe eingeführt, das genügt und ist richtig.",
+   "lernaufgabe": "„Baut unser Wappen so groß, dass wir darum herumsitzen können, und prüft, ob alles stimmt.“ Um zu bauen, muss jede Gruppe immer wieder auf das Vorbild schauen und fragen, wo ihr Teil hingehört. Die Fragen entstehen am Material.",
+   "methodik": "Erst wird geschaut und benannt, dann gebaut, damit jede Gruppe weiß, was ihr Teil darstellt. Vier Teile statt 24 einzelner Ausmalbilder ergeben ein gemeinsames Werk, das danach für die Fehlersuche gebraucht wird. Die Aufträge sind Bildkarten, weil niemand lesen muss. Verglichen mit dem Ortswappen wird erst am Schluss, wenn das Landeswappen sicher ist.",
+   "diff": "Alle schauen, bauen und suchen Fehler. Unsichere Kinder zeigen Teile, legen Plättchen ins Zählfeld und sprechen einen festen Satz. Sichere Kinder beschreiben das Wappen aus dem Gedächtnis und nennen Unterschiede zum Ortswappen. Die Lehrkraft entscheidet in Phase 2: Wer alle Teile schon benennt, beschreibt später mit dem Rücken zum Bild.",
+   "schwierig": "Kinder sagen „Tiger“ wegen der Streifen: Mähne und Schwanz am Bild zeigen und beim Wort Löwe bleiben. Die Löwenhälften passen nicht zusammen: nebeneinander auf das Tuch legen und am Vorbild ausrichten. Eine Gruppe ist viel früher fertig: Zählfeld geben und eine andere Gruppe zeigen lassen, was noch fehlt.",
+   "momente": "Beim zweiten Schauen: Sucht ein Kind gezielt nach dem, was ihm fehlte? Beim Bauen: Blickt es auf das Vorbild, bevor es klebt? Beim Vergleich am Ende: Nennt es ein Merkmal wie Streifen oder Sterne oder nur „sieht anders aus“?"
+  }
  },
  "blaetter": []
 }

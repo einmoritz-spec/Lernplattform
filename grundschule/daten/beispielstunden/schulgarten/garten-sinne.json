@@ -34,8 +34,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit dem Ankreuzen von „wenig“ oder „stark“",
-     "erw": "mit einem Satz, welches Blatt nach dem Reiben am meisten anders riecht"
+     "basis": "mit dem Einkreisen des kleinen oder großen Punktes",
+     "erw": "mit einem Satz, bei welchem Topf sich der Duft am meisten verändert"
     },
     "quelle": {
      "id": "th26-sg-8",
@@ -77,7 +77,7 @@
     "diff": {
      "an": true,
      "basis": "mit nur zwei deutlich verschiedenen Töpfen",
-     "erw": "mit allen vier Töpfen"
+     "erw": "mit allen vier Töpfen und dem Namen der Pflanze"
     }
    },
    {
@@ -115,19 +115,24 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt ein verschlossenes kleines Säckchen mit getrockneten Lavendelblüten in die Mitte und wartet.\nLässt ein Kind mit geschlossenen Augen riechen und fragt: „Was nimmt deine Nase wahr?“\nZeigt die vier Kräutertöpfe mit Namensschildern und sagt: „Heute seid ihr Nasenforscher. Wir prüfen: Duften alle Blätter einfach so?“\nVereinbart die Regel: Wir riechen und reiben, wir essen nichts.",
-    "kinder": "Riechen nacheinander am Säckchen und sagen, was sie riechen, zum Beispiel „Das riecht gut“ oder „wie bei Oma“.\nNennen die Kräuter, die sie kennen.\nSprechen die Regel mit und zeigen mit der Hand vor dem Mund: nicht essen.",
+    "lehrer": "Legt ein geschlossenes Säckchen mit Lavendel in die Kreismitte und wartet.\nGibt vier gleiche Säckchen herum und fragt: „Was sagt dir deine Nase?“\nZeigt die vier Kräutertöpfe mit ihren Bildschildern, spricht die Namen vor und sagt: „Heute seid ihr Nasenforscher. Riechen alle Blätter einfach so?“\nVereinbart die Regel mit Handzeichen: Wir riechen und reiben. Wir essen nichts.",
+    "kinder": "Betrachten das Säckchen und vermuten, was darin ist.\nRiechen der Reihe nach und sagen ein Wort oder einen Vergleich, zum Beispiel „gut“, „wie Seife“ oder „wie bei Oma“.\nSprechen die Pflanzennamen nach.\nSprechen die Regel mit und halten dazu eine Hand vor den Mund.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Duftsäckchen mit getrockneten Lavendelblüten"
+      "name": "4 Säckchen mit getrockneten Lavendelblüten"
      },
      {
       "typ": "frei",
-      "name": "vier Töpfe mit Namensschildern: Pfefferminze, Basilikum, Salbei, Thymian"
+      "name": "4 Kräutertöpfe mit Bildschildern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Topfschilder mit Bild und Zahl"
      }
     ],
-    "kommentar": "Die Nase ist der Forschungssinn der Stunde. Die Regel kommt vor dem ersten Ausprobieren, weil Pflanzen nur gegessen werden, wenn man sie sicher kennt [[bfrgp]]."
+    "kommentar": "Ein Duft ohne sichtbare Pflanze lenkt die Aufmerksamkeit von den Augen auf die Nase. Die Regel steht fest, bevor das erste Blatt in der Hand ist."
    },
    {
     "phase": "Vermuten",
@@ -144,15 +149,15 @@
     "tz": [
      4
     ],
-    "lehrer": "Hält die Minze an die eigene Nase, ohne ein Blatt zu berühren, und zuckt mit den Schultern.\nFragt: „Was kann ich tun, damit ich mehr rieche?“\nSammelt Ideen und zeigt dann: ein Blatt vorsichtig zwischen zwei Fingern reiben, noch nicht riechen.\nFragt: „Riecht es jetzt anders? Vermutet.“",
-    "kinder": "Probieren Ideen aus, zum Beispiel „näher dran“, „reiben“ oder „abreißen“.\nVermuten zu zweit, ob sich der Duft ändert, und zeigen mit den Armen „gleich“ oder „stärker“.",
+    "lehrer": "Hält den Minzetopf an die Nase, ohne ein Blatt zu berühren, und zuckt mit den Schultern.\nFragt: „Ich rieche nur wenig. Was kann ich tun?“\nLässt ein Kind eine Idee am Topf ausprobieren und zeigt dann: ein Blatt zwischen zwei Fingern reiben, noch nicht riechen.\nFragt: „Riecht es jetzt gleich oder stärker? Sag es deinem Nachbarkind.“",
+    "kinder": "Nennen Ideen, zum Beispiel „näher hin“, „pusten“, „reiben“.\nEin Kind probiert eine Idee aus.\nSehen zu, wie ein Blatt gerieben wird.\nVermuten zu zweit und zeigen „gleich“ mit flacher Hand, „stärker“ mit hoher Hand. Zwei Kinder riechen dann und berichten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Topf Pfefferminze"
+      "name": "1 Topf Pfefferminze"
      }
     ],
-    "kommentar": "Viele Kinder erwarten, dass Duftpflanzen immer von selbst duften. Die Vermutung macht diese Erwartung sichtbar, bevor sie am eigenen Finger geprüft wird [[lkb 151]]."
+    "kommentar": "Die Vermutung wird vor allen sichtbar, noch bevor jemand selbst riecht. So hat jedes Kind eine Erwartung, die es gleich am eigenen Finger prüft."
    },
    {
     "phase": "Forschen",
@@ -162,30 +167,38 @@
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Erkunden"
+     "Erkunden",
+     "Beobachten"
     ],
     "tz": [
      1,
      2
     ],
-    "lehrer": "Stellt auf jeden Gruppentisch die vier Töpfe und verteilt die Forscherblätter.\nLiest die Aufgaben vor und zeigt an einem Beispiel: erst riechen, dann reiben, dann noch einmal riechen.\nGeht herum, hält Wortkarten hin und fragt: „Riecht es wie etwas, das du kennst?“",
-    "kinder": "Riechen an jeder Pflanze ohne und mit Reiben und kreuzen an, wie stark es riecht.\nSuchen ein Wort für den Duft und schreiben es in die Tabelle oder zeigen die Wortkarte.\nVerbinden Bild und Name.\nWer fertig ist, malt auf dem zweiten Blatt seinen Lieblingsduft.",
+    "lehrer": "Teilt je Vierergruppe vier Töpfe, Duftwortkarten, Forscherschritte und vier Forscherblätter aus.\nLiest die Auftragskarten vor und macht es an Topf 1 vor: erst nur riechen und einen Punkt einkreisen. Kleiner Punkt heißt wenig, großer Punkt heißt stark.\nLässt alle Gruppen zuerst alle vier Töpfe ohne Berühren riechen und gibt dann mit dem Klangzeichen das Reiben frei.\nGeht herum und fragt: „Woran erinnert dich der Duft? Welche Karte passt?“",
+    "kinder": "Suchen auf dem Blatt die Zahl vom Topfschild.\nRiechen an allen vier Töpfen, ohne die Blätter zu berühren, und kreisen ein.\nWarten auf das Klangzeichen, reiben je ein Blatt, riechen wieder und kreisen ein.\nLegen an jeden Topf eine Duftwortkarte und erklären den anderen ihre Wahl.\nWer fertig ist, malt unten seine liebste Duftpflanze.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Topfschilder mit Bild und Zahl"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Duftwortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscherschritte mit Zeichen"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: vier Kräutertöpfe mit Namensschildern"
-     },
-     {
-      "typ": "frei",
-      "name": "Wortkarten mit Bildern: frisch, süß, würzig, wie Kaugummi"
+      "name": "je Gruppe 4 Kräutertöpfe"
      },
      {
       "typ": "werkz",
@@ -193,44 +206,73 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Gerüche mit Wörtern zu beschreiben ist schwer [[lkb 151]]. Wortkarten entlasten, ohne die eigene Beschreibung zu verbieten. Der Doppelvergleich ohne und mit Reiben führt zum Aha-Erlebnis.",
+    "kommentar": "Die zwei Runden trennen sauber ohne und mit Reiben, weil ein schon geriebener Topf sonst die erste Probe verfälscht. Die Karten liefern Wörter, die den Kindern beim Riechen oft fehlen.",
     "auftrag": [
      "12 Minuten",
-     "Riech erst. Reib dann. Riech noch einmal. Kreuze an.",
+     "Erst alle nur riechen. Nach dem Klang reiben und wieder riechen.",
      "In der Vierergruppe",
-     "Wortkarten, Namensschilder an den Töpfen",
-     "Fertig, wenn alle vier Pflanzen angekreuzt sind.",
-     "Vergleicht mit den Kindern eurer Gruppe.",
-     "Forscherblatt „Nasenforscher“, danach „Mein Lieblingsduft“"
+     "Zeichenkarten, Topfschilder mit Bild, Duftwortkarten",
+     "Fertig, wenn an jedem Topf zwei Punkte eingekreist sind und eine Duftkarte liegt.",
+     "Jedes Kind zeigt seiner Gruppe den Topf, bei dem sich der Duft am meisten verändert hat.",
+     "Forscherblatt „Nasenforscher“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreist nur die Punkte ein und legt je Topf eine Duftwortkarte dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet für einen Topf einen eigenen Vergleich, sagt ihn der Gruppe und schreibt ein Duftwort auf die Linie unten."
+     }
     ]
    },
    {
     "phase": "Duftquiz",
     "min": 8,
     "soz": [
-     "pa"
+     "ga"
     ],
-    "ort": "am Platz",
+    "ort": "Tischgruppen",
     "methoden": [
      "Lernspiel"
     ],
     "tz": [
      3
     ],
-    "lehrer": "Erklärt das Spiel: Ein Kind schließt die Augen, das Partnerkind hält ihm ein geriebenes Blatt vor die Nase.\nAchtet darauf, dass die Töpfe vor dem Raten durcheinandergestellt werden.\nBeendet mit dem Klangzeichen.",
-    "kinder": "Riechen mit geschlossenen Augen, öffnen die Augen und zeigen auf den passenden Topf.\nTauschen die Rollen.",
+    "lehrer": "Macht mit einer Gruppe eine Runde vor: Ein Kind schließt die Augen. Ein Kind reibt ein Blatt und hält den Topf vor die Nase. Danach werden die Töpfe vertauscht, und das Ratekind findet seinen Duft wieder.\nGibt vor: „Reihum ist jedes Kind einmal das Ratekind.“\nHilft Gruppen, in denen ein Kind die Augen nicht schließen mag: Es darf wegschauen.\nBeendet mit dem Klangzeichen.",
+    "kinder": "Verteilen die Aufgaben: raten, Topf halten, Töpfe vertauschen, gut aufpassen.\nDas Ratekind riecht mit geschlossenen Augen, öffnet sie, riecht an den Töpfen und zeigt auf den gesuchten.\nDas Aufpasskind nickt oder schüttelt den Kopf.\nWechseln im Kreis, bis alle geraten haben.",
     "medien": [
      {
       "typ": "frei",
-      "name": "vier Kräutertöpfe je Gruppe"
+      "name": "je Gruppe 4 Kräutertöpfe"
      },
      {
-      "typ": "thema",
-      "ref": "schulgarten/garten-sinne?abschnitt=versuche",
-      "name": "Versuch „Duftquiz“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Duftwortkarten"
      }
     ],
-    "kommentar": "Mit geschlossenen Augen wird das Riechen intensiver [[lkb 151]]. Das Spiel festigt die Namen und übt den Umgang miteinander."
+    "kommentar": "Ohne den Blick auf die Pflanze zählt nur noch der Geruch. Mit vier Aufgaben in der Gruppe hat jedes Kind in jeder Runde etwas zu tun, auch wenn es nur vier Töpfe gibt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Ratekind sucht zwischen zwei sehr verschiedenen Töpfen, zum Beispiel Minze und Salbei."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Ratekind sucht zwischen allen vier Töpfen und sagt vor dem Zeigen den Namen."
+     }
+    ],
+    "auftrag": [
+     "7 Minuten",
+     "Augen zu, riechen, Augen auf, Topf wiederfinden.",
+     "In der Vierergruppe, jedes Kind hat eine Aufgabe",
+     "Duftwortkarte neben dem Topf",
+     "Fertig, wenn jedes Kind einmal geraten hat.",
+     "Das Aufpasskind sagt, ob der Topf stimmt.",
+     "Duftquiz an den vier Töpfen"
+    ]
    },
    {
     "phase": "Reflexion",
@@ -246,19 +288,19 @@
     "tz": [
      4
     ],
-    "lehrer": "Hält wieder die Minze hoch und fragt: „Warum reiben wir das Blatt?“\nBietet den Satzanfang „Ich reibe, damit …“ an.\nLässt mit dem Daumen einschätzen: „Ich weiß, wie ich einen Duft hervorlocke.“\nFragt: „Wo könnten wir noch riechen? Was machen wir im Garten nie?“",
-    "kinder": "Erklären mit dem Satzanfang, zum Beispiel „Ich reibe, damit der Duft herauskommt“.\nSchätzen sich mit dem Daumen ein.\nNennen Orte im Garten und wiederholen: nichts essen, was man nicht sicher kennt.\nWaschen die Hände.",
+    "lehrer": "Hält wieder den Minzetopf hoch und fragt: „Unsere Frage: Riechen alle Blätter einfach so? Was hast du gemerkt?“\nFragt weiter: „Warum reiben wir das Blatt?“ und bietet an: „Ich reibe, damit …“\nLässt mit dem Daumen zeigen: „Ich weiß, wie ich einen Duft hervorlocke.“\nFragt: „Was machen wir im Garten nie?“\nSchickt die Gruppen nacheinander zum Händewaschen.",
+    "kinder": "Berichten von ihrem Topf, zum Beispiel „Minze riecht nach dem Reiben viel mehr“.\nErklären mit dem Satzanfang, zum Beispiel „Ich reibe, damit der Duft herauskommt“.\nZeigen mit dem Daumen ihre Einschätzung.\nSagen: „Wir essen nichts, was wir nicht sicher kennen.“\nWaschen die Hände.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Topf Pfefferminze"
+      "name": "1 Topf Pfefferminze"
      }
     ],
-    "kommentar": "Die Anfangsfrage wird beantwortet, und die Sicherheitsregel wird noch einmal gesprochen. Das Händewaschen gehört nach dem Reiben dazu."
+    "kommentar": "Die Frage vom Anfang wird mit dem eigenen Erlebnis beantwortet. So wird aus dem Tun ein Satz, den die Kinder beim nächsten Beet anwenden können."
    }
   ],
-  "material": "Für jede Vierergruppe: je ein Topf Pfefferminze, Basilikum, Salbei und Thymian mit Namensschild (ungespritzt), Forscherblatt, Blatt „Mein Lieblingsduft“, Buntstifte\nFür die Lehrkraft: ein Säckchen mit getrockneten Lavendelblüten, Wortkarten mit Bildern (frisch, süß, würzig, wie Kaugummi), Klangzeichen, Timer\nVorher: Allergien und Unverträglichkeiten erfragen, Töpfe aus dem Schulgarten oder aus dem Handel holen, Waschplatz vorbereiten",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Erfahrung steht im Mittelpunkt: Bei vielen Pflanzen duften die Blätter erst, wenn man sie berührt oder reibt. Schmecken, Tasten und Hören bekommen eigene Stunden.\n– Die Töpfe vorher selbst prüfen: Jedes Blatt muss sich reiben lassen und duften.\n\nDifferenzierung\n– Basis: Ankreuzen statt Schreiben, Wortkarten, Duftquiz mit zwei Töpfen.\n– Erweitert: eigenen Vergleich finden, Duftquiz mit vier Töpfen, Blüte mit und ohne Reiben vergleichen.\n– Sprache: Die Namen der Kräuter und die Wörter riechen, reiben, duften, stark, wenig mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Nur drei Töpfe benutzen und das Duftquiz im Kreis gemeinsam spielen.\n\nSicherheit\n– Nur bekannte, essbare Küchenkräuter verwenden und trotzdem nichts probieren. Pflanzen nur essen, wenn man sie sicher kennt.\n– Allergien vorher klären. Nach dem Reiben Hände waschen und nicht in die Augen fassen.\n– Keine Giftpflanzen auf den Tischen.",
+  "material": "je Gruppe: 4 Kräutertöpfe (Pfefferminze, Basilikum, Salbei, Thymian), 6 Gruppen\n4 Säckchen mit getrockneten Lavendelblüten\nje Kind: 1 Stift\nKlangzeichen, Timer\nSeife und Handtuch am Waschplatz\nReserve: je Paar 3 Salbeiblätter und 1 Blatt Papier",
+  "notizen": "Plan B\n– Es gibt nur zwei Sätze Töpfe: Die Gruppen forschen nacheinander an zwei Tischen, die anderen malen ihre Lieblingspflanze.\n– Die Zeit wird knapp: Im Quiz rät nur jedes zweite Kind, die Reserve entfällt.\n\nErwartete Ergebnisse\n– Ohne Reiben meist „wenig“, nach dem Reiben meist „stark“. Basilikum kann auch ohne Reiben schon deutlich riechen. Das ist richtig und wird so angekreuzt.\n– Duftwörter sind Vorschläge: Minze oft frisch oder Kaugummi, Basilikum oft süß, Salbei und Thymian oft würzig. Jede begründete Wahl gilt.\n\nSicherheit\n– Nur Küchenkräuter aus sicherer Herkunft, trotzdem wird nichts probiert.\n– Allergien vorher klären. Nach dem Reiben nicht in die Augen fassen, Hände waschen.\n\nOrganisation\n– Ermatten die Blätter, den Topf drehen und eine frische Stelle nehmen.",
   "sachanalyse": "Riechen im Garten\n– Bei manchen Pflanzen duften die Blätter, wenn man sie berührt oder zwischen den Fingern reibt, durch ätherische Öle [[lkbm 4.12]] [[lkb 151]]\n– Blütendüfte locken Bestäuber an, die Duftnote richtet sich nach der Art des Bestäubers [[lkbm 4.12]] [[lkb 151]]\n– Mit geschlossenen Augen wird das Riechen intensiver [[lkb 151]]\n– Gerüche mit passenden Adjektiven zu beschreiben ist nicht leicht, denn schnell fehlen die Worte [[lkb 151]]\nDuftpflanzen und Spiele\n– Besonders geeignet sind Gewürzpflanzen mit unterschiedlichen Duftrichtungen, zum Beispiel Pfefferminze oder Schokominze [[lkb 151–153]]\n– Minze breitet sich mit unterirdischen Sprossen stark aus und wird deshalb in einen Kübel gepflanzt [[lkb 151–153]]\n– Duftquiz am Beet: mit geschlossenen Augen riechen und die Pflanze suchen [[lkbm 4.8]] [[lkb 153–154]]\nLernen mit den Sinnen\n– Je mehr Sinne gleichzeitig aktiv sind, desto besser wird eine Erfahrung verankert und behalten [[lkb 150]]\n– Tasten, Riechen und Schmecken kommen in einer Welt voller Bilder und Geräusche oft zu kurz [[lkb 150]]\nSicherheit\n– Pflanzen nur essen, wenn man sie sicher kennt, und kleine Kinder früh über Gefahren aufklären [[bfrgp]]",
   "lernvoraussetzungen": "Die Kinder kennen Düfte aus dem Alltag, etwa vom Kochen oder von Blumen. Dass man den Duft von Blättern durch Reiben verstärken kann, ist für viele neu. Arbeiten in der Gruppe mit einer festen Regel ist schon bekannt, Lesen ist erst im Aufbau.",
   "lv": {
@@ -301,19 +343,23 @@
    ],
    "kons": [
     {
-     "t": "Wortkarten mit Bildern und vorgelesene Aufgaben",
+     "t": "Duftwortkarten mit Bild statt Schreiben",
      "art": "diff"
     },
     {
-     "t": "Zwei Töpfe im Quiz für Kinder, die noch unsicher sind, vier Töpfe für schnelle",
+     "t": "Zwei Töpfe im Quiz für unsichere Kinder, vier für sichere",
      "art": "diff"
     },
     {
-     "t": "Regel „riechen, nicht essen“ mit Handzeichen",
+     "t": "Zeichenkarten und vorgesprochene Pflanzennamen",
      "art": "sprache"
     },
     {
-     "t": "Töpfe, Namensschilder und Waschplatz vorbereiten",
+     "t": "Regel „riechen, nicht essen“ mit Handzeichen",
+     "art": "methode"
+    },
+    {
+     "t": "Töpfe, Schilder und Waschplatz vorbereiten",
      "art": "orga"
     }
    ],
@@ -325,7 +371,152 @@
    "Die Schülerinnen und Schüler können mit Hilfe der Wortkarten in einem passenden Wort einen Gartenduft beschreiben.",
    "Die Schülerinnen und Schüler können beim Duftquiz mit geschlossenen Augen rücksichtsvoll die gerochene Pflanze im Topf wiederfinden.",
    "Die Schülerinnen und Schüler können am Beispiel der Minze mit eigenen Worten erklären, warum man bei vielen Pflanzen erst die Blätter reiben muss."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Topfschilder mit Bild und Zahl",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Minze",
+      "bild": "bilder/schulgarten/fibel/pfefferminze.webp"
+     },
+     {
+      "v": "2 Basilikum",
+      "bild": "bilder/schulgarten/fibel/basilikum.webp"
+     },
+     {
+      "v": "3 Salbei",
+      "bild": "bilder/schulgarten/fibel/salbei.webp"
+     },
+     {
+      "v": "4 Thymian",
+      "bild": "bilder/schulgarten/fibel/thymian.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Duftwortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "frisch",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "süß",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='24' r='18'/><path d='M32 42v18M22 24a10 10 0 0 1 20 0a6 6 0 0 1-12 0'/></svg>"
+     },
+     {
+      "v": "würzig",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30h44v18q0 8-8 8H18q-8 0-8-8z'/><path d='M4 34h6M54 34h6M22 22q-5-6 0-12M32 22q-5-6 0-12M42 22q-5-6 0-12'/></svg>"
+     },
+     {
+      "v": "Kaugummi",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='22' r='18'/><path d='M34 16q3-6 9-6'/><path d='M4 42q14 0 22-6q2 12-8 18q-8 4-14 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Forscherschritte mit Zeichen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 riechen",
+      "bild": "zeichen:riechen"
+     },
+     {
+      "v": "2 reiben",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "3 riechen",
+      "bild": "zeichen:riechen"
+     },
+     {
+      "v": "nicht essen",
+      "bild": "zeichen:nein"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Eltern nach Allergien und Unverträglichkeiten fragen, besonders bei Kräutern",
+    "tage": 7
+   },
+   {
+    "t": "6 mal 4 ungespritzte Kräutertöpfe besorgen: Pfefferminze, Basilikum, Salbei, Thymian. Aus dem Handel gehen sie, wenn der Schulgarten nichts hergibt.",
+    "tage": 2
+   },
+   {
+    "t": "Selbst an jedem Topf ein Blatt reiben: Jede Pflanze muss dabei deutlich duften",
+    "tage": 1
+   },
+   {
+    "t": "Topfschilder, Duftwortkarten und Forscherschritte drucken, schneiden und je Gruppe in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "4 Stoffsäckchen mit getrockneten Lavendelblüten füllen",
+    "tage": 1
+   },
+   {
+    "t": "Töpfe mit Schildern versehen und Waschplatz mit Seife und Handtuch vorbereiten",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: streicheln, knicken, reiben",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar drei Salbeiblätter auf einem Blatt Papier: „Streichelt eins, knickt eins, reibt eins fest. Welches riecht am stärksten? Legt die Blätter in eine Reihe.“\nFragt danach: „Was war bei dem stärksten Blatt anders?“",
+   "kinder": "Behandeln die drei Blätter verschieden und riechen nacheinander.\nLegen sie von schwach nach stark und sagen, was sie mit dem stärksten gemacht haben, zum Beispiel „Ich habe es kaputt gerieben“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 3 Salbeiblätter und 1 Blatt Papier"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Quiz früh fertig ist. Die Kinder sehen, dass nicht jede Berührung gleich viel Duft lockt, und vertiefen so den Grund für das Reiben."
+  },
+  "dida": {
+   "exemplar": "Die vier Küchenkräuter stehen für Pflanzen, deren Duft in den Blättern steckt und erst beim Berühren deutlich frei wird. An ihnen lernen die Kinder, dass man an einer Pflanze etwas herausfinden kann, das man nicht sieht. Dieses Vorgehen gilt später auch für Lavendel, Zitronenmelisse oder Tomatenblätter am Beet.",
+   "gegenwart": "Minze und Basilikum kennen viele Kinder vom Tee, vom Essen oder von der Fensterbank. Meist riechen sie den fertigen Tee oder die Soße, nicht die lebende Pflanze. In der Stunde verbinden sie den vertrauten Geruch mit einem Topf, den sie selbst anfassen.",
+   "zukunft": "Wer Pflanzen am Duft unterscheiden kann, braucht das später beim Ernten von Kräutern und beim Anlegen eines Duftbeets. Der Vergleich ohne und mit Reiben ist außerdem der erste faire Vergleich mit zwei Proben an derselben Pflanze. Die Regel „nicht essen ohne sicheres Kennen“ gilt in jedem weiteren Gartenjahr.",
+   "struktur": "Drei Dinge hängen zusammen: die Pflanze, die Berührung und die Stärke des Duftes. Die Pflanze bleibt gleich, nur das Reiben kommt dazu, und dadurch wird der Duft stärker. Daneben steht die Zuordnung von Geruch, Name und Wort, die erst das Wiederfinden mit geschlossenen Augen möglich macht.",
+   "zugang": "Das verschlossene Säckchen macht neugierig, weil man nichts sieht und trotzdem etwas wahrnimmt. Die Minze, an der die Lehrkraft scheinbar wenig riecht, wirft eine Frage auf, die jedes Kind mit den eigenen Fingern prüfen kann. Lesen muss dafür niemand: Bilder, Zahlen und Zeichen reichen.",
+   "bildung": "Die Kinder erfahren, dass eine Pflanze mehr preisgibt, wenn man genau und behutsam mit ihr umgeht. Sie erleben ihre Nase als Werkzeug, mit dem sie selbst etwas herausfinden. Zugleich lernen sie, dass Probieren und Riechen zweierlei sind und dass man beim Unbekannten nur riecht, wenn jemand es erlaubt hat.",
+   "reduktion": "Behandelt wird nur das Riechen an Blättern. Ätherische Öle, Bestäuber und Blütenduft bleiben weg, weil sie nicht sichtbar sind und die eine Beobachtung überlagern würden. Gesagt wird „der Duft steckt im Blatt und kommt beim Reiben heraus“. Das ist vereinfacht und bleibt richtig, denn auch unberührt riechen viele Blätter schwach.",
+   "lernaufgabe": "„Findet heraus: Riechen die Blätter einfach so, oder kann man den Duft hervorlocken?“ Die Frage entsteht aus der schwach riechenden Minze und hat eine Antwort, die nur am eigenen Finger zu finden ist. Das Vermuten, der doppelte Versuch an vier Pflanzen und das Quiz führen alle zu ihr zurück.",
+   "methodik": "Erst riechen alle vier Töpfe ohne Berühren, dann erst wird gerieben: Andersherum hinge der Duft schon an Blatt und Finger. Angekreuzt wird mit zwei Punktgrößen statt mit Wörtern, damit das Lesen nicht über das Ergebnis entscheidet. Das Quiz läuft in der Vierergruppe und nicht zu zweit, weil jede Gruppe nur einen Satz Töpfe hat.",
+   "diff": "Alle riechen zweimal an vier Töpfen und spielen das Quiz. Basis legt Duftwortkarten und sucht im Quiz zwischen zwei Töpfen. Erweitert findet einen eigenen Vergleich, schreibt ein Duftwort und sucht zwischen vier Töpfen. Die Lehrkraft stellt die Zahl der Töpfe nach der ersten Quizrunde ein: Wer sicher trifft, bekommt zwei dazu.",
+   "schwierig": "Kinder reiben schon in der ersten Runde: Zeichenkarte 1 zeigen und die Finger hinter den Rücken nehmen lassen. Alles riecht irgendwann gleich: an den eigenen Ärmel riechen und kurz warten. Ein Kind will ein Blatt in den Mund nehmen: sofort freundlich stoppen, Regelzeichen gemeinsam wiederholen.",
+   "momente": "Beim Vermuten: Zeigt das Kind überhaupt eine eigene Erwartung? Beim Einkreisen: Unterscheiden sich seine Punkte vor und nach dem Reiben? Beim Quiz: Riecht es an den Töpfen oder sucht es mit den Augen? In der Reflexion zeigt der Satz nach „damit“, ob das Kind Reiben und Duft verbindet."
+  }
  },
  "blaetter": [
   {
@@ -339,191 +530,65 @@
    },
    "bs": [
     {
-     "anw": "Verbinde Bild und Name.",
-     "sym": [
-      "verbinden"
-     ],
-     "satz": "sb-kraeuter-wildpflanzen-kuechenkraeuter",
-     "modus": "verbinden",
-     "n": 4,
-     "items": [
-      "schulgarten/fibel/pfefferminze",
-      "schulgarten/fibel/basilikum",
-      "schulgarten/fibel/salbei",
-      "schulgarten/fibel/thymian"
-     ],
-     "fest": false,
-     "artikel": false,
-     "speicher": true,
-     "luecken": "vokale",
-     "kart": "paare",
-     "gr": 24,
-     "gross": "normal",
-     "spalten": "0",
-     "anordnung": "oben",
-     "lage": "unter",
-     "zeilen": 1,
-     "wahlen": 3,
-     "wortPos": "unten",
-     "rahmen": true,
-     "name": true,
-     "typ": "bildwort",
-     "mix": [
-      0.05745403223541268,
-      0.001259270307873095,
-      0.5911872275949908,
-      0.11500198680060936,
-      0.3683362671225222,
-      0.434063664885456,
-      0.1424263669115099,
-      0.7416806522395021,
-      0.6540286184355072,
-      0.6570860409555734,
-      0.23611877124677783,
-      0.7966868902514753,
-      0.8720156806395436,
-      0.050365195669283325,
-      0.3307064087105359,
-      0.16364585971785617,
-      0.4696493793640746,
-      0.27547449730466544,
-      0.1358212331607025,
-      0.493780102105823,
-      0.2827093965102452,
-      0.5194371134480029,
-      0.9003650195871559,
-      0.7430925511788113,
-      0.14270346016212554,
-      0.5026940263766405,
-      0.9743964665381308,
-      0.4020092002389738,
-      0.42445049316498196,
-      0.11575927166654565,
-      0.4004929141272072,
-      0.20273303811151921,
-      0.6149258823835335,
-      0.3957000140573599,
-      0.3927523045763316,
-      0.6952116770461844,
-      0.17827566475618606,
-      0.781361052577671,
-      0.37275006847483627,
-      0.01972672312661372
-     ],
-     "abl": {
-      "schulgarten/fibel/pfefferminze": [
-       "schulgarten/fibel/basilikum",
-       "schulgarten/fibel/petersilie",
-       "schulgarten/fibel/salbei"
-      ],
-      "schulgarten/fibel/basilikum": [
-       "schulgarten/fibel/petersilie",
-       "schulgarten/fibel/pfefferminze",
-       "schulgarten/fibel/rosmarin"
-      ],
-      "schulgarten/fibel/salbei": [
-       "schulgarten/fibel/basilikum",
-       "schulgarten/fibel/pfefferminze",
-       "schulgarten/fibel/petersilie"
-      ],
-      "schulgarten/fibel/thymian": [
-       "schulgarten/fibel/salbei",
-       "schulgarten/fibel/basilikum",
-       "schulgarten/fibel/pfefferminze"
-      ]
-     },
-     "pos": {
-      "schulgarten/fibel/pfefferminze": 0.26035610759007966,
-      "schulgarten/fibel/basilikum": 0.5916976357295692,
-      "schulgarten/fibel/salbei": 0.3756430688588621,
-      "schulgarten/fibel/thymian": 0.6653710131437117
-     }
-    },
-    {
-     "text": "Wie stark riecht es? Kreuze an. Schreibe ein Duftwort dazu.",
+     "typ": "text",
+     "text": "Rieche. Kreise ein: kleiner Punkt oder großer Punkt.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "zeilenNr": false
     },
     {
+     "typ": "tabelle",
      "zellen": [
       [
-       "Pflanze",
-       "ohne Reiben",
-       "nach dem Reiben",
-       "Duftwort"
+       "Topf",
+       "nur riechen",
+       "reiben, riechen"
       ],
       [
-       "Pfefferminze",
-       "○ wenig  ○ stark",
-       "○ wenig  ○ stark",
-       ""
+       "1",
+       "●        ⬤",
+       "●        ⬤"
       ],
       [
-       "Basilikum",
-       "○ wenig  ○ stark",
-       "○ wenig  ○ stark",
-       ""
+       "2",
+       "●        ⬤",
+       "●        ⬤"
       ],
       [
-       "Salbei",
-       "○ wenig  ○ stark",
-       "○ wenig  ○ stark",
-       ""
+       "3",
+       "●        ⬤",
+       "●        ⬤"
       ],
       [
-       "Thymian",
-       "○ wenig  ○ stark",
-       "○ wenig  ○ stark",
-       ""
+       "4",
+       "●        ⬤",
+       "●        ⬤"
       ]
      ],
      "zl": 5,
-     "sp": 4,
+     "sp": 3,
      "kopf": true,
-     "zh": 14,
+     "zh": 18,
      "align": "mitte",
-     "breiten": "inhalt",
+     "breiten": "gleich",
      "linien": "alle",
-     "farbe": "gruen",
-     "typ": "tabelle"
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "name": "Mein Lieblingsduft",
-   "s": {
-    "titel": "Mein Lieblingsduft",
-    "groesse": 16,
-    "lin": "1",
-    "klasse": "1"
-   },
-   "bs": [
+     "farbe": "gruen"
+    },
     {
-     "anw": "Male die Pflanze, die du am liebsten riechst.",
+     "typ": "aufgabe",
+     "anw": "Male deine liebste Duftpflanze.",
      "loesung": "Eigene Wahl",
      "niveau": 1,
-     "z": 8,
-     "lin": "0",
-     "typ": "aufgabe"
+     "z": 7,
+     "lin": "0"
     },
     {
-     "anw": "So riecht sie:",
-     "loesung": "frisch, würzig",
+     "typ": "aufgabe",
+     "anw": "Schreibe ein Duftwort dazu.",
+     "loesung": "zum Beispiel: frisch",
      "niveau": 2,
-     "z": 2,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "Warum reibst du das Blatt?",
-     "loesung": "Damit es stärker riecht.",
-     "niveau": 3,
-     "z": 2,
-     "lin": "",
-     "typ": "aufgabe"
+     "z": 1,
+     "lin": ""
     }
    ]
   }

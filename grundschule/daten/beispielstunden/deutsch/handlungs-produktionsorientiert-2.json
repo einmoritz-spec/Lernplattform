@@ -14,8 +14,8 @@
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "lebendige Vorstellungen zum Gelesenen äußern,"
+    "id": "th26-d-15",
+    "t": "die Wirkung des Textes beschreiben"
    }
   },
   "grobziel2": "Atmosphäre einer Geschichte mit Klängen darstellen",
@@ -25,8 +25,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "kmk-d-tm3",
-    "t": "setzen Informationen zu Raum, Zeit, Handlung, Figuren und Atmosphäre in Vorstellungen um und stellen diese mithilfe handlungs- und produktionsorientierter Verfahren (z. B. in einer Zeichnung, im szenischen Spiel, als Standbild) und im Gespräch dar,"
+    "id": "th26-d-mediennutzen",
+    "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
    }
   },
   "kinderziel": "Heute lassen wir den dunklen Wald klingen.",
@@ -120,18 +120,19 @@
     ],
     "ort": "Sitzkreis",
     "methoden": [
-     "Erzählen",
+     "Vorlesen",
      "Unterrichtsgespräch"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Sagt: „Macht die Augen zu oder schaut auf den Boden. Hört, wie Hänsel und Gretel nachts im Wald sitzen.“\nLiest den ganzen Text langsam vor (siehe Notizen), mit Pausen zwischen den sechs Abschnitten.\nFragt: „Was hast du im Kopf gesehen? Was hast du gehört?“\nSagt: „Heute macht ihr hörbar, wie sich dieser Wald anfühlt.“",
-    "kinder": "Werden still.\nHören zu.\nErzählen: „Ich habe eine große dunkle Tanne gesehen.“ „Ich habe die Eule gehört.“\nStellen Fragen zum Märchen und sagen, was sie schon wissen.",
+    "lehrer": "Sagt: „Macht die Augen zu oder schaut auf den Boden. Hört, wie Hänsel und Gretel nachts im Wald sitzen.“\nLiest den ganzen Text langsam vor, mit Pausen zwischen den sechs Abschnitten.\nFragt: „Was hast du im Kopf gesehen? Was hast du gehört?“\nSagt: „Heute macht ihr hörbar, wie sich dieser Wald anfühlt.“",
+    "kinder": "Werden still und hören zu.\nErzählen: „Ich habe eine große dunkle Tanne gesehen.“ „Ich habe die Eule gehört.“\nSagen, was sie vom Märchen schon wissen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Text „Nachts im Wald“"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vorlesetext „Nachts im Wald“"
      }
     ],
     "kommentar": "Zuerst entstehen eigene Vorstellungen, erst danach kommt die Arbeit am Wortlaut. So haben die Klänge später einen Bezug.",
@@ -155,12 +156,14 @@
     "kinder": "Holen ihre Textkarte.\nSchauen beim Einkreisen zu.\nLesen reihum, kreisen ein, zum Beispiel „knackt“, „Schuhu“, „flüstert“.\nLegen eine Stimmungskarte verdeckt neben den Text und zeigen auf das Wort, das sie verrät.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Sechs Textkarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Textkarten"
      },
      {
-      "typ": "frei",
-      "name": "Stimmungskarten"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stimmungskarten je Gruppe"
      },
      {
       "typ": "werkz",
@@ -178,6 +181,16 @@
      "Fertig, wenn mindestens zwei Wörter eingekreist sind und eine Karte liegt.",
      "Jedes Kind zeigt auf ein Wort, das zur Stimmung passt.",
      "Textkarte und Stimmungskarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verfolgen beim Lesen den Text mit dem Finger. Ein Kind der Gruppe oder die Lehrkraft liest vor. Sie suchen ein Klangwort gemeinsam."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lesen selbst reihum vor, kreisen mehrere Wörter ein und suchen die Stelle, an der sich die Stimmung ändert."
+     }
     ]
    },
    {
@@ -195,8 +208,8 @@
      2,
      3
     ],
-    "lehrer": "Zeigt das Stoppzeichen: ein Schlag auf die Triangel, alle legen die Hände auf den Tisch.\nVerteilt die Klangkisten und sagt: „Probiert leise. Ein Klang für ein Wort. Dann legt ihr eure Reihenfolge mit Gegenständen.“\nFragt: „Wie klingt es, wenn jemand flüstert? Wo wird es still?“\nSpielt nach 9 Minuten mit: „Ich lese euren Abschnitt, ihr spielt.“ Geht von Gruppe zu Gruppe.",
-    "kinder": "Üben das Stoppzeichen einmal.\nProbieren Körpergeräusche, Dinge und Instrumente aus.\nLegen für jeden Klang einen Gegenstand in eine Reihe und üben.\nSpielen einmal mit, während die Lehrkraft liest. Schnelle Gruppen überlegen, wo eine Stille besser wirkt als ein Klang.",
+    "lehrer": "Zeigt das Stoppzeichen: ein Schlag auf die Triangel, alle legen die Hände auf den Tisch.\nVerteilt die Klangkisten und sagt: „Probiert leise. Ein Klang für ein Wort. Dann legt ihr eure Reihenfolge mit Gegenständen.“\nFragt: „Wie klingt es, wenn jemand flüstert? Wo wird es still?“\nSagt nach 9 Minuten: „Jetzt liest ein Kind euren Abschnitt leise, ihr spielt dazu.“\nGeht von Gruppe zu Gruppe.",
+    "kinder": "Üben das Stoppzeichen einmal.\nProbieren Körpergeräusche, Dinge und Instrumente aus.\nLegen für jeden Klang einen Gegenstand in eine Reihe.\nSpielen den Abschnitt zweimal, während ein Kind leise liest.",
     "medien": [
      {
       "typ": "frei",
@@ -210,6 +223,11 @@
       "typ": "werkz",
       "ref": "laut",
       "name": "Lautstärke-Anzeige"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Klangideen"
      }
     ],
     "kommentar": "Beim Ausprobieren vergleichen die Kinder Klang und Textstimmung. Die Gegenstandsreihe hält die Reihenfolge fest, ohne dass geschrieben werden muss.",
@@ -220,8 +238,18 @@
      "In der Vierergruppe, jedes Kind mit einem Klang",
      "Klangkiste, Textkarte",
      "Fertig, wenn ihr euren Abschnitt zweimal hintereinander gleich spielen könnt.",
-     "Die Lehrkraft liest, ihr spielt einmal mit.",
+     "Ein Kind liest, ihr spielt dazu.",
      "Klangfolge zu eurem Abschnitt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Jedes Kind hat einen Klang zu genau einem Wort. Es legt den Finger auf das Wort und spielt, wenn es vorgelesen wird."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Kind gibt das Einsatzzeichen. Die Gruppe entscheidet, wo es lauter, leiser oder still wird, und begründet das mit dem Text."
+     }
     ]
    },
    {
@@ -238,15 +266,17 @@
      3,
      4
     ],
-    "lehrer": "Hängt die Stimmungskarten in der Reihenfolge ihrer Nummern an die Tafel.\nRuft die Gruppen in der Reihenfolge 1 bis 6 auf und liest ihren Abschnitt langsam, während sie spielen.\nFragt danach: „Welche Stimmung? Zeigt mit den Fingern die Nummer. Welches Wort hat es verraten?“",
-    "kinder": "Die Zuhörenden sitzen im Halbkreis, die Instrumente liegen still.\nDie Gruppe spielt zu ihrem Abschnitt, die anderen hören.\nZeigen eine Nummer und nennen ein Wort oder eine Stelle. Die Gruppe deckt ihre Karte auf.",
+    "lehrer": "Hängt die Stimmungskarten in der Reihenfolge ihrer Nummern an die Tafel.\nRuft die Gruppen in der Reihenfolge 1 bis 6 auf und liest ihren Abschnitt langsam, während sie spielen.\nFragt danach: „Welche Stimmung? Zeigt die Nummer mit den Fingern. Was habt ihr gehört, das dazu passt?“\nLässt die Gruppe ihre Karte aufdecken und fragt sie: „Welches Wort hat euch auf die Stimmung gebracht?“",
+    "kinder": "Sitzen im Halbkreis, die Instrumente liegen still.\nDie Gruppe spielt zu ihrem Abschnitt, die anderen hören.\nZeigen eine Nummer und sagen zum Beispiel „Das Rascheln war so hastig.“\nDie Gruppe deckt ihre Karte auf und nennt ihr Wort.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Sechs Textkarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Textkarten"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k2",
       "name": "Stimmungskarten an der Tafel"
      }
     ],
@@ -281,7 +311,8 @@
     "kinder": "Hören beide Male und vergleichen.\nSagen: „Mit dem Klang war es trauriger.“\nNennen ihr Wort: „Knackt, darum das Holz.“\nZeigen den Daumen.",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Textkarte 3"
      }
     ],
@@ -289,8 +320,8 @@
     "kommentarAp": "Ein kurzer ruhiger Schluss rundet die lebhafte Stunde ab."
    }
   ],
-  "material": "Vorlesetext „Nachts im Wald“ (Notizen)\nSechs Textkarten A4, je ein Abschnitt in großer Druckschrift mit der Nummer 1 bis 6\nStimmungskarten: ein großer Satz für die Tafel und je Gruppe ein kleiner Satz mit den sechs Karten 1 traurig, 2 müde und ruhig, 3 unheimlich, 4 enttäuscht, 5 erschrocken, 6 voller Hoffnung (die Kartennummern sind absichtlich nicht die Abschnittsnummern)\nJe Gruppe eine Klangkiste: 1 Paar Klanghölzer, 1 Rassel (oder Becher mit Reis, fest verklebt), 1 Handtrommel oder Schachtel, 1 Blatt Zeitungspapier\nJe Gruppe 1 dicker Stift und 6 kleine Gegenstände für die Reihenfolge (Radiergummi, Büroklammer, Stein …)\n1 Triangel für die Lehrkraft; Werkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Klang ist eine Deutung: Er passt, wenn ein Wort im Text ihn begründet.\n– Nicht Lärm oder Virtuosität zählt, sondern die Passung.\n\nText zum Vorlesen „Nachts im Wald“ (auch für die Textkarten)\n– 1: Es wird dunkel im Wald. Hänsel und Gretel sitzen unter einer großen Tanne. Der Wind rauscht leise in den Zweigen.\n– 2: Plötzlich knackt ein Ast. Eine Eule ruft: „Schuhu!“ Gretel rückt ganz nah an Hänsel heran.\n– 3: „Ich will nach Hause“, flüstert Gretel. Eine Träne tropft auf ihre Hand.\n– 4: Da schiebt sich der Mond hinter einer Wolke hervor. „Jetzt wird es hell“, sagt Hänsel. „Gleich sehen wir unsere Brotkrumen.“\n– 5: Sie suchen und suchen. Trockenes Laub raschelt unter ihren Füßen. Kein Krümel ist mehr da. Die Vögel haben alles aufgepickt.\n– 6: Die Kinder sind müde. Sie legen sich ins weiche Moos. Alles wird still. Man hört nur noch ihren Atem.\n\nStimmungen (Vorschlag, anderes ist mit Begründung richtig)\n– Abschnitt 1 unheimlich, Abschnitt 2 erschrocken, Abschnitt 3 traurig, Abschnitt 4 voller Hoffnung, Abschnitt 5 enttäuscht, Abschnitt 6 müde und ruhig\n\nKlangideen, falls eine Gruppe stockt\n– Wind: Hände reiben. Ast: Klanghölzer. Träne: ein Fingerschnipsen oder Zungenschnalzen. Laub: Zeitungspapier. Mond: leises Rasseln. Atem: langsam ausatmen.\n\nDifferenzierung\n– Basis: ein Klang zu einem Wort. Das Kind legt den Finger auf das Wort und spielt, wenn es vorgelesen wird.\n– Erweitert: gibt das Einsatzzeichen, gestaltet lauter, leiser oder Stille und begründet.\n– Sprache: „Tanne“, „Krümel“ und „Moos“ vorher zeigen oder zeichnen.\n– Lärmempfindliche Kinder übernehmen leise Klänge oder sitzen am Rand.\n\nWenn die Zeit knapp wird\n– Die Gruppen 5 und 6 spielen ohne Ratefrage, die Reflexion beginnt direkt danach.",
+  "material": "6 Klangkisten: je 1 Paar Klanghölzer, 1 Rassel oder fest verklebter Reisbecher, 1 Handtrommel oder Schachtel, 1 Blatt Zeitungspapier\nJe Gruppe: 1 dicker Stift, 6 kleine Gegenstände für die Reihenfolge (Radiergummi, Büroklammer, Stein)\n1 Triangel; Timer und Lautstärke-Anzeige der App",
+  "notizen": "Plan B\n– Zu laut: Die Gruppen proben nacheinander eine Minute, die anderen spielen mit Fingern auf dem Tisch.\n– Zeit knapp: Die Gruppen 5 und 6 spielen ohne Ratefrage.\nErwartete Ergebnisse\n– Jede Gruppe hat zwei bis vier Klänge in fester Reihenfolge und eine Stimmung. Mehrere Stimmungen sind möglich, wenn ein Wort sie stützt.\nSicherheit\n– Nicht nah am Ohr spielen. Reisbecher bleiben zu.\n– Lärmempfindliche Kinder übernehmen leise Klänge oder sitzen am Rand.\nOrganisation\n– Tanne, Krümel und Moos vorher zeigen oder zeichnen.",
   "sachanalyse": "Klänge zur Literatur\n– Literatur weckt innere Bilder und Klänge, ein „Kino im Kopf“ [[spin10 228]]\n– Akustische Verfahren unterstützen das und verbinden Literaturunterricht mit ästhetischer Bildung [[spin10 228]]\n– In der Grundschule werden vor allem Orff-Instrumente zu literarischen Texten eingesetzt [[spin10 229]]\n– Zu zweit oder zu dritt kann je Gedichtzeile ein Wort gesucht werden, das sich mit Instrumenten oder Geräuschen vertonen lässt [[karst21 29]]\nVorstellung und Verstehen\n– Wer liest, schafft den Sinn mit, der Text ist wie eine Partitur, die erst in der Vorstellung erklingt [[spin06hpo 250]]\n– Sich in die Welt einer Geschichte hineinzubegeben, ist nicht für alle selbstverständlich [[spin06hpo 252–253]]\n– Sinnliche und gefühlsmäßige Zugänge werden mit dem Denken verbunden [[spin06hpo 247]]\nGrenzen\n– Die Freude am geschäftigen Tun darf nicht von der Frage ablenken, was die Kinder lernen sollen [[spin06ll 15–16]]",
   "lernvoraussetzungen": "Die Kinder hören Geschichten aufmerksam zu und können kurze Sätze erlesen. Viele kennen das Märchen von Hänsel und Gretel. Klänge gezielt zu einem Text zu wählen ist neu.",
   "lv": {
@@ -363,7 +394,194 @@
    "Die Schülerinnen und Schüler können in ihrem Abschnitt passend Klangwörter und eine Stimmung auswählen.",
    "Die Schülerinnen und Schüler können mit Körper, Dingen und Instrumenten im richtigen Moment eine Klangfolge zum Abschnitt spielen.",
    "Die Schülerinnen und Schüler können nach dem Zuhören mit einem Wort aus dem Text die erratene Stimmung begründen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Textkarten zu den sechs Abschnitten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Es wird dunkel im Wald. Hänsel und Gretel sitzen unter einer großen Tanne. Der Wind rauscht leise in den Zweigen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Plötzlich knackt ein Ast. Eine Eule ruft: „Schuhu!“ Gretel rückt ganz nah an Hänsel heran.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. „Ich will nach Hause“, flüstert Gretel. Eine Träne tropft auf ihre Hand.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4. Da schiebt sich der Mond hinter einer Wolke hervor. „Jetzt wird es hell“, sagt Hänsel. „Gleich sehen wir unsere Brotkrumen.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5. Sie suchen und suchen. Trockenes Laub raschelt unter ihren Füßen. Kein Krümel ist mehr da. Die Vögel haben alles aufgepickt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6. Die Kinder sind müde. Sie legen sich ins weiche Moos. Alles wird still. Man hört nur noch ihren Atem.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stimmungskarten für die Tafel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 traurig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='26' r='2.5' fill='black'/><circle cx='41' cy='26' r='2.5' fill='black'/><path d='M21 47q11-11 22 0'/><path d='M22 33q-4 7 0 8q4-1 0-8z'/></svg>"
+     },
+     {
+      "v": "2 müde",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M18 27q5 4 10 0M36 27q5 4 10 0'/><path d='M27 44h10'/><path d='M46 10h8l-8 8h8'/></svg>"
+     },
+     {
+      "v": "3 unheimlich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='22' cy='25' r='6'/><circle cx='42' cy='25' r='6'/><circle cx='24' cy='25' r='1.5' fill='black'/><circle cx='44' cy='25' r='1.5' fill='black'/><path d='M18 45l5-4 5 4 5-4 5 4 5-4 5 4'/></svg>"
+     },
+     {
+      "v": "4 enttäuscht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M17 25h11M36 25h11'/><circle cx='23' cy='29' r='2.5' fill='black'/><circle cx='41' cy='29' r='2.5' fill='black'/><path d='M24 46q8-4 16 0'/><path d='M50 6q-4 6 0 8q4-2 0-8z'/></svg>"
+     },
+     {
+      "v": "5 erschrocken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M17 17q6-5 12 0M35 17q6-5 12 0'/><circle cx='23' cy='26' r='2.5' fill='black'/><circle cx='41' cy='26' r='2.5' fill='black'/><ellipse cx='32' cy='45' rx='7' ry='9'/></svg>"
+     },
+     {
+      "v": "6 Hoffnung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='26' r='2.5' fill='black'/><circle cx='41' cy='26' r='2.5' fill='black'/><path d='M21 39q11 12 22 0'/><path d='M32 8v6M24 10l3 5M40 10l-3 5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stimmungskarten für die Gruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 traurig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='26' r='2.5' fill='black'/><circle cx='41' cy='26' r='2.5' fill='black'/><path d='M21 47q11-11 22 0'/><path d='M22 33q-4 7 0 8q4-1 0-8z'/></svg>"
+     },
+     {
+      "v": "2 müde",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M18 27q5 4 10 0M36 27q5 4 10 0'/><path d='M27 44h10'/><path d='M46 10h8l-8 8h8'/></svg>"
+     },
+     {
+      "v": "3 unheimlich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='22' cy='25' r='6'/><circle cx='42' cy='25' r='6'/><circle cx='24' cy='25' r='1.5' fill='black'/><circle cx='44' cy='25' r='1.5' fill='black'/><path d='M18 45l5-4 5 4 5-4 5 4 5-4 5 4'/></svg>"
+     },
+     {
+      "v": "4 enttäuscht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M17 25h11M36 25h11'/><circle cx='23' cy='29' r='2.5' fill='black'/><circle cx='41' cy='29' r='2.5' fill='black'/><path d='M24 46q8-4 16 0'/><path d='M50 6q-4 6 0 8q4-2 0-8z'/></svg>"
+     },
+     {
+      "v": "5 erschrocken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M17 17q6-5 12 0M35 17q6-5 12 0'/><circle cx='23' cy='26' r='2.5' fill='black'/><circle cx='41' cy='26' r='2.5' fill='black'/><ellipse cx='32' cy='45' rx='7' ry='9'/></svg>"
+     },
+     {
+      "v": "6 Hoffnung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='26' r='2.5' fill='black'/><circle cx='41' cy='26' r='2.5' fill='black'/><path d='M21 39q11 12 22 0'/><path d='M32 8v6M24 10l3 5M40 10l-3 5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorlesetext „Nachts im Wald“",
+    "art": "text",
+    "text": "Nachts im Wald\n\n1. Es wird dunkel im Wald. Hänsel und Gretel sitzen unter einer großen Tanne. Der Wind rauscht leise in den Zweigen.\n2. Plötzlich knackt ein Ast. Eine Eule ruft: „Schuhu!“ Gretel rückt ganz nah an Hänsel heran.\n3. „Ich will nach Hause“, flüstert Gretel. Eine Träne tropft auf ihre Hand.\n4. Da schiebt sich der Mond hinter einer Wolke hervor. „Jetzt wird es hell“, sagt Hänsel. „Gleich sehen wir unsere Brotkrumen.“\n5. Sie suchen und suchen. Trockenes Laub raschelt unter ihren Füßen. Kein Krümel ist mehr da. Die Vögel haben alles aufgepickt.\n6. Die Kinder sind müde. Sie legen sich ins weiche Moos. Alles wird still. Man hört nur noch ihren Atem.\n\nNach jedem Abschnitt eine kleine Pause."
+   },
+   {
+    "id": "k5",
+    "name": "Stimmungen und Klangideen",
+    "art": "text",
+    "text": "Vorschlag für die Stimmungen (anderes gilt mit Begründung)\nAbschnitt 1: unheimlich\nAbschnitt 2: erschrocken\nAbschnitt 3: traurig\nAbschnitt 4: Hoffnung\nAbschnitt 5: enttäuscht\nAbschnitt 6: müde\n\nKlangideen, falls eine Gruppe stockt\nWind: Hände reiben\nAst: Klanghölzer\nEule: hohl in die Hände rufen\nTräne: leise mit der Zunge schnalzen\nMond: leise rasseln\nLaub: Zeitungspapier\nAtem: langsam ausatmen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der falsche Klang",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Bittet Gruppe 3: „Spielt euren Abschnitt jetzt so, als wäre alles lustig. Schnell und laut.“\nLiest dazu Abschnitt 3 vor.\nFragt die anderen: „Passt das? Welches Wort sagt etwas anderes?“\nLässt ein Kind vorschlagen, wie es passen würde.",
+   "kinder": "Hören die lustige Fassung und lachen.\nAntworten: „Nein, Gretel weint. Da steht Träne.“ „Flüstert heißt leise.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Textkarte 3"
+    }
+   ],
+   "kommentar": "Ein Klang, der nicht passt, zeigt deutlicher als ein passender, dass der Text die Wahl lenkt. Die Reserve lohnt sich, wenn alle sechs Gruppen zügig gespielt haben."
+  },
+  "vorher": [
+   {
+    "t": "Textkarten und Stimmungskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Klangkisten packen. Reisbecher fest zukleben",
+    "tage": 1
+   },
+   {
+    "t": "Text „Nachts im Wald“ einmal laut lesen üben",
+    "tage": 1
+   },
+   {
+    "t": "Triangel und Klangkisten außer Reichweite bereitstellen und sechs Vierergruppen festlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Nacht im Wald steht für Erzählstellen, in denen sich die Stimmung mehrmals ändert, ohne dass jemand sie benennt. Die Kinder üben daran, eine Stimmung aus Wörtern wie „knackt“, „flüstert“ oder „still“ zu erschließen und hörbar zu machen.",
+   "gegenwart": "Zweitklässler kennen Hörspiele, in denen Geräusche verraten, ob es gleich gruselig wird. Das Märchen ist vielen vertraut. Neu ist für sie, selbst zu entscheiden, wie eine Stelle klingen soll, und dafür einen Grund zu haben.",
+   "zukunft": "Wer eine Stimmung mit einem Textwort begründet, bereitet das sinngestaltende Vorlesen vor, denn auch dort folgen Lautstärke und Tempo dem Sinn. Später kommt dasselbe beim Hörspiel und beim Deuten von Gedichten wieder.",
+   "struktur": "Jeder Abschnitt hat Wörter, die etwas hören lassen, und eine Stimmung, die aus ihnen und der Lage der Kinder folgt. Der Klang hängt von beidem ab. Dasselbe Geräusch kann deshalb je nach Stelle passen oder stören.",
+   "zugang": "Der Text enthält viele hörbare Ereignisse: Rauschen, Knacken, Eulenruf, Rascheln, Stille. Die Kinder hören ihn zuerst ganz und kommen über eigene Bilder hinein. Die verdeckte Stimmungskarte macht die Frage offen, ob die anderen die Stimmung heraushören.",
+   "reduktion": "Vom Märchen wird nur die Nacht im Wald gezeigt, in eigenen kurzen Sätzen. Vorgeschichte und Hexe bleiben weg. Es stehen sechs Stimmungen zur Wahl, obwohl mehr denkbar wären. Die Eingrenzung hält das Raten möglich und lässt trotzdem Streit über zwei passende Wörter zu.",
+   "methodik": "Erst hören, dann am eigenen Abschnitt Wörter suchen, erst danach Instrumente: So kommt der Klang aus dem Text. Lägen die Kisten von Anfang an auf dem Tisch, würde zuerst gespielt und dann eine Begründung gesucht. Gegenstände halten die Reihenfolge fest, weil Aufschreiben Klasse 2 zu lange aufhielte.",
+   "diff": "Alle wählen Klänge zu Wörtern und spielen in der Aufführung mit. Basis hat ein Wort, einen Klang und den Finger auf der Textkarte. Erweitert liest vor, gibt Einsätze und gestaltet Lautstärke und Stille. Die Lehrkraft entscheidet beim ersten Lesen: Wer die Zeile nicht findet, spielt das Wort, das ihm ein Gruppenkind zeigt.",
+   "schwierig": "Gruppen spielen alle Instrumente durcheinander: Die Gegenstandsreihe legen lassen und je Klang auf einen Gegenstand tippen. Kinder wählen die Stimmung nach dem Lieblingsgesicht: Nach dem Wort im Text fragen. Zuhörende raten wahllos: Zuerst sagen lassen, was zu hören war, dann die Nummer."
+  }
  },
  "blaetter": []
 }

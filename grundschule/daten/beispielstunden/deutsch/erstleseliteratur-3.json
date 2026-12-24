@@ -18,7 +18,7 @@
     "t": "altersgemäße Literatur und andere Medienangebote auswählen"
    }
   },
-  "grobziel2": "Aussagen über einen Text an Textstellen belegen",
+  "grobziel2": "Informationen in Texten finden und Aussagen mit Textstellen belegen",
   "grobMeta2": {
    "th": [
     "sach",
@@ -26,8 +26,8 @@
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Aussagen mit Textstellen belegen"
+    "id": "th26-d-15",
+    "t": "Informationen finden und diese mit Textstellen belegen"
    }
   },
   "kinderziel": "Heute prüfe ich, ob ein Buch wirklich leicht ist, und kann es an einer Stelle zeigen.",
@@ -169,6 +169,11 @@
       "typ": "karten",
       "ref": "k2",
       "name": "Tafeltabelle und Kistenregel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Zwei selbst geschriebene Texte mit gleichem Inhalt machen jedes Merkmal eindeutig sichtbar. An echten Büchern wäre das beim ersten Mal unklar.",
@@ -204,7 +209,7 @@
       "name": "6 Erstlesebücher mit markierter Doppelseite"
      }
     ],
-    "kommentar": "Geteilte Prüffragen halten die Aufgabe überschaubar. Das Urteil braucht beide Bögen, darum ist jedes Paar nötig.",
+    "kommentar": "Geteilte Prüffragen halten die Aufgabe überschaubar. Das Urteil braucht beide Bögen, darum ist jedes Paar nötig. Das Buch liegt aufgeschlagen in der Tischmitte.",
     "kommentarAp": "Vierergruppen mit klarem Paarauftrag vermeiden, dass nur ein Kind liest und schreibt.",
     "auftrag": [
      "22 Minuten",
@@ -227,7 +232,7 @@
     ]
    },
    {
-    "phase": "Bewegungspause: Sinnschritte gehen",
+    "phase": "Bewegungspause: Wie weit reicht ein Satz?",
     "min": 5,
     "soz": [
      "kl"
@@ -239,10 +244,15 @@
     "tz": [
      1
     ],
-    "lehrer": "Spricht Sätze in Sinnschritten: „Bo sucht / seinen Ball / im großen Korb.“ Die Kinder machen je Schritt einen Schritt am Platz.\nSpricht dann absichtlich falsch: „Bo sucht seinen / Ball im / großen Korb.“",
-    "kinder": "Gehen mit und klatschen, wenn die Pause falsch sitzt.",
-    "medien": [],
-    "kommentar": "Der Körper spürt, was eine sinnvolle Zeile ist. Das hilft bei der zweiten Prüfung.",
+    "lehrer": "Liest Text A vor: „Bei jedem Wort ein Schritt am Platz, beim Satzzeichen stehen bleiben.“\nLiest dann den Anfang von Text B genauso und bricht nach etwa 20 Wörtern ab: „Wie lange musstet ihr noch warten?“",
+    "kinder": "Gehen je Wort einen Schritt und bleiben am Satzende stehen.\nMerken: Bei Text A dürfen sie oft stehen, bei Text B laufen sie immer weiter.\nAntworten: „Der Satz hört gar nicht auf. Ich habe den Anfang schon vergessen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die Satzlänge wird zur Wegstrecke. Wer lange auf den Punkt warten muss, erlebt, was ein Anfänger alles gleichzeitig behalten muss.",
     "kommentarAp": "Kurzes Aufstehen nach langer Lesearbeit, alle machen gleichzeitig mit."
    },
    {
@@ -260,7 +270,7 @@
      2,
      3
     ],
-    "lehrer": "Lässt jede Gruppe Buch und Klebezettel an die nächste Gruppe weitergeben, die Bögen bleiben verdeckt liegen. Teilt neue Bögen A und B aus.\nSagt: „Prüft dieselbe Doppelseite. Tauscht die Paare: Wer A hatte, nimmt B.“\nLässt nach 9 Minuten die Bögen nebeneinanderlegen: „Wo seid ihr euch nicht einig? Sucht die Stelle und lest sie vor.“\nSchreibt offene Streitfälle an die Tafel.",
+    "lehrer": "Lässt jede Gruppe ihre beiden Bögen in einen Umschlag stecken und ihn mit dem Buch an die nächste Gruppe geben. Der Umschlag bleibt zu. Teilt neue Bögen A und B aus.\nSagt: „Prüft dieselbe Doppelseite. Tauscht die Paare: Wer A hatte, nimmt B.“\nLässt nach 9 Minuten den Umschlag öffnen und die Bögen nebeneinanderlegen: „Wo seid ihr euch nicht einig? Sucht die Stelle und lest sie vor.“\nSchreibt offene Streitfälle an die Tafel.",
     "kinder": "Prüfen dasselbe Buch neu.\nVergleichen ihre Bögen mit denen der ersten Gruppe.\nZählen bei Unterschieden gemeinsam nach und belegen: „Hier endet die Zeile nach ‚in dem‘.“\nEinigen sich auf eine Kiste oder notieren, worüber sie streiten.",
     "medien": [
      {
@@ -362,7 +372,7 @@
      4
     ],
     "lehrer": "Zeigt die Stimmen vom Anfang: „Wer würde heute anders tippen? Warum?“\nFragt: „Zwei Bücher haben denselben Aufdruck. Liegen sie in derselben Kiste?“\nFragt: „Was prüft ihr beim nächsten Buch zuerst?“\nLässt mit dem Daumen zeigen: „Ich kann an einer Stelle zeigen, warum ein Buch leicht oder schwer ist.“",
-    "kinder": "Vergleichen ihre Vermutung mit dem Ergebnis.\nLesen an den Kisten ab, ob gleiche Aufdrucke getrennt liegen, und erklären: „Jeder Verlag macht seine eigenen Stufen.“\nNennen ein Prüfmerkmal.\nSchätzen sich mit dem Daumen ein.",
+    "kinder": "Vergleichen ihre Vermutung mit dem Ergebnis.\nLesen an den Kisten ab, wo die Bücher mit gleichem Aufdruck liegen. Liegen sie getrennt: „Jeder Verlag macht seine eigenen Stufen.“ Liegen sie zusammen: „Bei diesen passt es, bei anderen wissen wir es nicht.“\nNennen ein Prüfmerkmal.\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "karten",
@@ -374,8 +384,8 @@
     "kommentarAp": "Wer sich geirrt hat, wird für das Umdenken gelobt. Das stärkt die Haltung des Prüfens."
    }
   ],
-  "material": "6 Erstlesebücher mit Aufdruck „1. Lesestufe“ oder ähnlich, aus mindestens zwei Verlagen, je eine Textdoppelseite mit Klebezettel markiert\nJe Gruppe 2 Bögen A und 2 Bögen B (je 12 Kopien)\n12 Kopien der Mustertexte (je Paar eine)\n3 Kisten, Stifte, Dokumentenkamera, Klebeband für die Schilder",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ob ein Erstlesebuch leicht ist, zeigt der Text, nicht der Aufdruck.\n– Die Grenzen bei 4 Silben, 9 Wörtern und 2 Zeilen sind eine Klassenregel zum Vergleichen, keine wissenschaftlichen Werte. Das den Kindern so sagen.\n– Geprüft wird nur eine Doppelseite. Die Empfehlung ist ein begründeter erster Eindruck.\nDifferenzierung\n– Basis: Zählfragen mit Strichliste auf Bogen A. Erweitert: Wiederholung, Bilder und Aufgabenseiten auf Bogen B, Leitung des Vergleichs.\n– Schnelle Gruppen lesen sich die Doppelseite vor und prüfen eine zweite Seite: Gilt das Urteil auch dort?\nWenn die Zeit knapp wird\n– Zweitprüfung nur mit Frage 2 und 3. Die Vorstellung der Bücher auf zwei Sätze begrenzen.\nWenn Bücher fehlen\n– 3 Bücher reichen: Je zwei Gruppen prüfen dasselbe Buch gleichzeitig und vergleichen danach.",
+  "material": "6 Erstlesebücher mit Aufdruck „1. Lesestufe“ oder ähnlich, aus mindestens zwei Verlagen, je eine Doppelseite mit Klebezettel\n3 Kisten, 6 Briefumschläge, Klebeband\n12 linierte Blätter (Reserve)\nStifte, Dokumentenkamera",
+  "notizen": "Plan B\n– Fehlen Bücher, genügen drei: Je zwei Gruppen prüfen dasselbe Buch gleichzeitig und vergleichen danach.\n– Wird die Zeit knapp, prüft die zweite Gruppe nur die Fragen 2 und 3.\n\nErwartete Ergebnisse\n– Die Zählfragen lassen sich durch Nachzählen klären. Bei den Bildern sind zwei Meinungen möglich.\n– Jedes Buch liegt mit einem Streifen und mindestens einem Grund in einer Kiste.\n\nOrganisation\n– 6 Vierergruppen, je zwei Paare. Die Kiste heißt „schon allein“, „für Lesefüchse“ oder „mit Vorleser“. Keine Kiste ist eine Note für das Buch.\n– Schnelle Gruppen prüfen eine zweite Doppelseite: Gilt das Urteil auch dort?",
   "sachanalyse": "Was ein Erstlesebuch leisten soll\n– Erstleseliteratur muss didaktischen und literarischen Ansprüchen zugleich genügen [[nefzer15 26]]\n– Empfehlenswert sind Bücher, die das Lesenlernen unterstützen und gern gelesen werden [[nefzer15 26]]\n– Jedes Erstlesebuch ist Teamarbeit von Autorin, Illustrator und Lektorat [[nefzer15 26]]\nAufdruck und Lesestufe\n– Was bei einem Verlag „1. Lesestufe“ heißt, ist beim anderen schon „Lesestufe 3“ [[nefzer15 26]]\n– Eine Angabe wie „ab 6“ grenzt Kinder aus, die später eingeschult werden oder in anderem Tempo lesen lernen [[nefzer15 26]]\nWorauf die Prüfung achtet\n– Conrady prüft Erstlesetexte in den drei Bereichen Inhalt, Sprache und Schriftbild [[conrady98 6–11]]\n– Nur angedeutete Nebenfiguren und unpassende Bilder bremsen das Lesen [[conrady98 6–8]]\n– Zu kleine Schrift bremst, weil sich die Buchstaben schlecht unterscheiden lassen [[conrady98 9–11]]\n– Bei Aufgaben im Buch zählen klare Trennung vom Lesetext, klare Sprache und gleiche Schriftgröße [[nefzer15 26]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Texte selbstständig, gliedern Wörter in Silben und kennen Satzgrenzen. Arbeiten in Vierergruppen mit zwei Paaren ist ihnen bekannt. Eine Strichliste führen sie sicher.",
   "lv": {
@@ -449,7 +459,7 @@
     "tage": 1
    },
    {
-    "t": "3 Kisten bereitstellen",
+    "t": "3 Kisten beschriften und 6 Briefumschläge bereitlegen",
     "tage": 1
    }
   ],
@@ -489,9 +499,9 @@
     "id": "k4",
     "name": "Empfehlungsstreifen",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
-    "saetze": 8,
+    "saetze": 6,
     "liste": [
      {
       "v": "Buch: ____________\nKiste: ____________\nDu kannst es so lesen, weil ____________\nUnd weil ____________",
@@ -499,6 +509,12 @@
       "bild": ""
      }
     ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Mustertext A: längstes Wort „einen“ (2 Silben), längster Satz 5 Wörter, keine Zeile mitten im Sinn, „Nein, kein Ball.“ kommt wieder. 0 Stolperstellen.\n\nMustertext B: „Lieblingsquietscheball“ (5 Silben), 35 Wörter in einem Satz, viele Zeilen mitten im Sinn (zum Beispiel „in dem / überall“, „er auf / dem Ball“), keine Wiederholung. 4 Stolperstellen.\n\nSinnzeilen zur Reserve, ein Beispiel:\nBo ist ein kleiner Hund.\nSein Ball ist weg.\nEr sucht im Wohnzimmer.\nDort stehen viele Kartons.\nBo findet nichts.\nDa merkt er:\nEr sitzt auf dem Ball!"
    }
   ],
   "ziele": [
@@ -506,7 +522,51 @@
    "Die Schülerinnen und Schüler können an einer markierten Doppelseite sorgfältig zählend die Stolperstellen eines Erstlesebuchs ermitteln.",
    "Die Schülerinnen und Schüler können bei abweichenden Ergebnissen an der Textstelle die eigene Bewertung belegen.",
    "Die Schülerinnen und Schüler können für Kinder der ersten Klasse mit einem geprüften Merkmal als Grund eine Bücherkiste empfehlen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Text B retten",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Text B landet in keiner Kiste für Anfänger. Rettet ihn: Kurze Sätze, keine Wortungetüme, jede Zeile ein Sinnschritt. Alles, was passiert, soll drinbleiben.“\nLässt zwei Paare vorlesen und die anderen mit den Fragen 1 bis 3 nachprüfen.",
+   "kinder": "Schreiben Text B zu zweit neu, zum Beispiel: „Bo ist ein kleiner Hund. / Sein Ball ist weg.“\nPrüfen ihre Fassung: längstes Wort, längster Satz, Zeilenenden.\nVergleichen: Was haben wir weggelassen? Fehlt es?",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b3"
+    },
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Lösungen für die Lehrkraft"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 liniertes Blatt"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Kisten früh stehen. Die Prüffragen werden zu Schreibregeln, und die Kinder merken, dass Kürzen auch etwas kostet."
+  },
+  "dida": {
+   "exemplar": "An sechs Büchern lernen die Kinder etwas, das für jede Auswahl gilt: Ein Aufdruck ist eine Behauptung, die man am Text prüfen kann. Die Erstlesebücher eignen sich dafür, weil Drittklässler sie selbst mühelos lesen und ihre Aufmerksamkeit ganz auf die Machart richten können.",
+   "gegenwart": "In Bücherei und Laden begegnen den Kindern Lesestufen, Altersangaben und Reihen. Viele haben jüngere Geschwister oder Patenkinder an der Schule. Die Frage, ob ein Buch für ein bestimmtes Kind passt, stellt sich ihnen beim Verschenken und Ausleihen wirklich.",
+   "zukunft": "Kriterien vorher festlegen, getrennt prüfen und erst dann vergleichen: So werden die Kinder später Sachquellen, Spiele oder Internetseiten beurteilen. Das Belegen an der Zeile ist zugleich die Grundlage für Buchvorstellungen, in denen eine Empfehlung begründet wird.",
+   "struktur": "Ob ein Text gelingt, hängt vom Verhältnis zwischen Text und Leser ab. Wortlänge, Satzlänge, Zeilenende, Wiederholung und Bild wirken darauf, jedes für sich prüfbar. Die Summe ergibt eine Empfehlung, aber keine Messung: Ein langes bekanntes Wort kann leichter sein als ein kurzes fremdes.",
+   "zugang": "Zwei Bücher mit demselben Aufdruck liegen nebeneinander, und jedes Kind tippt, welches leichter ist. Der bloße Tipp reicht den Kindern nicht als Antwort, darum braucht es ein Verfahren. Die beiden Bo-Texte übertreiben den Unterschied absichtlich, damit jedes Merkmal einmal unübersehbar ist.",
+   "reduktion": "Geprüft werden fünf Merkmale an einer Doppelseite. Inhalt, Figuren und Gefallen fehlen im Zählbogen, obwohl sie für ein gutes Buch wichtig sind. Die Grenzwerte sind eine Klassenregel und werden den Kindern auch so genannt. Richtig bleibt die Kernaussage, dass man Lesbarkeit am Text zeigen muss.",
+   "methodik": "Geübt wird zuerst an eigens geschriebenen Texten, weil echte Bücher mehrere Merkmale vermischen. Danach prüft eine zweite Gruppe dasselbe Buch, ohne das erste Ergebnis zu sehen, darum der geschlossene Umschlag. So hängt das Urteil erkennbar nicht an der Person. Eine Abstimmung über das schönste Buch hätte das nicht geleistet.",
+   "diff": "Alle prüfen an der Textstelle und geben ein Buch in eine Kiste. Basis arbeitet mit Bogen A, zählt Silben, Wörter und Zeilen und bleibt auch beim Tausch dabei. Erweitert urteilt mit Bogen B über Wiederholung, Bilder und Aufgabenseiten und leitet den Vergleich. Wer beim ersten Mustertext Zeilenenden nicht sicher beurteilt, liest sie mit der Sprechpause laut vor.",
+   "schwierig": "Kinder zählen Zeilen als Sätze: Die Lehrkraft lässt den Finger bis zum Satzzeichen führen. Eine Gruppe streitet über „zeigt das Bild den Text?“: Beide Meinungen werden mit Stelle notiert, es muss keine Einigung geben. Gruppen verteidigen ihr erstes Urteil: Die Frage lautet dann nicht „Wer hat recht?“, sondern „Was steht in der Zeile?“."
+  }
  },
  "blaetter": [
   {
@@ -562,7 +622,7 @@
     {
      "typ": "aufgabe",
      "anw": "Schreibt eine Zeile ab, die gut oder schlecht endet. Warum?",
-     "loesung": "Beispiel: „Bo sucht seinen“ endet schlecht, denn „seinen Ball“ gehört zusammen.",
+     "loesung": "Beispiel aus Text B: „schließlich bemerkte, dass er auf“ endet schlecht, denn „auf dem Ball“ gehört zusammen.",
      "niveau": 0,
      "z": 3,
      "lin": ""

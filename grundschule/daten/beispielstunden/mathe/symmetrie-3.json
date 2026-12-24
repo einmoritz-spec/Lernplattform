@@ -249,7 +249,7 @@
      4
     ],
     "lehrer": "Legt an einem Seil ein großes Bild: Links liegt das Quadrat weit weg, der Kreis nah am Seil. Rechts liegt das Quadrat nah am Seil, der Kreis weit weg.\nWartet. Fragt: „Ist das ein Spiegelbild?“\nLässt ein Kind sich links und rechts wie die Plättchen hinstellen.\nFragt: „Was muss ich tauschen?“",
-    "kinder": "Schauen und zeigen: „Der Kreis ist drüben falsch.“\nBegründen: „Er ist links nah am Seil, also muss er rechts auch nah sein.“\nEin Kind legt um, die anderen prüfen mit der Schnur.",
+    "kinder": "Schauen und zeigen: „Kreis und Quadrat sind drüben vertauscht.“\nBegründen: „Er ist links nah am Seil, also muss er rechts auch nah sein.“\nEin Kind legt um, die anderen prüfen mit der Schnur.",
     "medien": [
      {
       "typ": "frei",
@@ -299,8 +299,8 @@
     "kommentar": "Zum Schluss fassen die Kinder die zwei Merkmale in eigene Worte: gegenüber und gleich weit."
    }
   ],
-  "material": "2 lange Seile (je etwa 6 m), 12 Messschnüre (je etwa 1,5 m)\nJe Paar (12 Paare): 1 Wollfaden, 2 gleiche Sätze Formplättchen (je 2 Quadrate, 2 Dreiecke, 2 Kreise), 1 Spiegel aus Kunststoff\nLehrkraft: je 2 große Quadrate, Kreise und Dreiecke aus Pappe, Klangzeichen oder Klatschen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Im Spiegelbild liegt alles gegenüber und genauso weit von der Linie entfernt wie beim Vorbild.\n– Ohne Fachwörter. Gesprochen wird von Spiegel, Spiegelkind, gegenüber und gleich weit.\n– Erwartete Schwierigkeit: Kinder verschieben das Bild, statt es umzuklappen. Dann am eigenen Körper nachstellen.\n– Rechts und links müssen nicht benannt werden, Zeigen genügt.\nDifferenzierung\n– Basis: Arme spiegeln, Plättchen direkt am Faden.\n– Erweitert: ganzer Körper, Abstand zum Faden, schräge Formen.\nSicherheit\n– Nur Spiegel aus Kunststoff. Seile flach legen und ansagen, dass niemand darüber rennt.\n– Kleine Plättchen nicht in den Mund.\nWenn die Zeit knapp wird\n– Nur eine Runde Standbilder und nur das erste Fehlerbild.",
+  "material": "2 lange Seile (je etwa 6 m), 12 Messschnüre (je etwa 1,5 m)\nJe Paar (12 Paare): 1 Wollfaden, 2 gleiche Sätze Formplättchen (je 3 Quadrate, 3 Dreiecke, 3 Kreise), 1 Spiegel aus Kunststoff\nLehrkraft: je 2 große Quadrate, Kreise und Dreiecke aus Pappe",
+  "notizen": "Erwartete Ergebnisse\n– Die Kinder spiegeln gegenüber und gleich weit. Häufig wird zuerst verschoben statt gespiegelt.\n\nSicherheit\n– Nur Spiegel aus Kunststoff. Seile flach legen und ansagen, dass niemand darüber rennt.\n– Kleine Plättchen nicht in den Mund.\nWenn die Zeit knapp wird\n– Nur eine Runde Standbilder und nur das erste Fehlerbild.",
   "sachanalyse": "Spiegeln an einer Geraden\n– Die geometrische Spiegelung bildet den wirklichen Spiegel nach [[pkcsy2 1]]\n– Der Bildpunkt liegt so weit hinter dem Spiegel wie der Urpunkt davor [[pkcsy2 1]]\n– Spiegelung, Drehung und Verschiebung sind verschiedene Grundtypen von Abbildungen [[pkcsy2 1]]\nErfahrungen für den Anfang\n– Zu den Grunderfahrungen gehört es, sich zu bewegen und symmetrische Körperformen zu bilden [[pkcsy1 3]]\n– Ausgewogenheit zeigt sich zum Beispiel in der Balance des Menschen beim Gehen [[pkcsy1 2]]\n– Symmetrische Figuren kann das Gehirn schneller erfassen und speichern als unsymmetrische [[pkcfsb 1]]\nLegen und Prüfen\n– Kinder können zu einem Ausgangsbild das passende Spiegelbild suchen und Fehler in Spiegelbildern verbessern [[pkcwsp]]\n– Figuren lassen sich mit Legeplättchen spiegelgleich nachlegen [[rsg rsg:3]]",
   "lernvoraussetzungen": "Die Kinder können Bewegungen nachmachen, einfache Formen legen und kurze mündliche Aufträge mit Zeichen befolgen. Lesen ist nicht nötig.",
   "lv": {
@@ -390,19 +390,70 @@
     "stufe": "",
     "saetze": 1,
     "liste": [
-     {"v":"zu zweit","r":"","bild":"zeichen:zuzweit"},
-     {"v":"schauen","r":"","bild":"zeichen:schauen"},
-     {"v":"leise","r":"","bild":"zeichen:leise"},
-     {"v":"bauen","r":"","bild":"zeichen:bauen"}
+     {
+      "v": "zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
     ]
    },
    {
     "id": "k2",
     "name": "Fehlerbilder und Lösungen",
     "art": "text",
-    "text": "Bild 1 (nur verschoben, falsch):\nQuadrat weit, Kreis nah | Seil | Quadrat nah, Kreis weit\nRichtig:\nQuadrat weit, Kreis nah | Seil | Kreis nah, Quadrat weit\n\nBild 2 (für Schnelle):\nDreieck links, Spitze zeigt vom Seil weg.\nDreieck rechts, Spitze zeigt zum Seil. Falsch.\nRichtig: Auch rechts zeigt die Spitze vom Seil weg.\n\nMerksatz mündlich: Gegenüber und gleich weit."
+    "text": "Bild 1 (nur verschoben, falsch):\nQuadrat weit, Kreis nah | Seil | Quadrat nah, Kreis weit\nRichtig:\nQuadrat weit, Kreis nah | Seil | Kreis nah, Quadrat weit\n\nBild 2 (für Schnelle):\nDreieck links, Spitze zeigt vom Seil weg.\nDreieck rechts, Spitze zeigt zum Seil. Falsch.\nRichtig: Auch rechts zeigt die Spitze vom Seil weg.\n\nTipp: Die Kinder sehen die Bilder von gegenüber. Vor dem Legen alle auf dieselbe Seite setzen.\n\nMerksatz mündlich: Gegenüber und gleich weit."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Plättchen fehlt",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind macht die Augen zu. Das andere nimmt auf einer Seite ein Plättchen weg. Dann findest du heraus, welches fehlt und wo es hingehört.“",
+   "kinder": "Vergleichen beide Seiten und legen das fehlende Plättchen gegenüber und gleich weit zurück.\nZeigen mit zwei Fingern den gleichen Abstand und tauschen die Rollen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Plättchenbilder vom Tisch"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn ein Bild geprüft ist. Das fehlende Stück lässt sich nur aus der anderen Seite erschließen, also durch Denken im Spiegel."
+  },
+  "dida": {
+   "exemplar": "Das Spiegelkind am Seil zeigt die ganze Spiegelung an einem Fall, den der Körper versteht: Jede Bewegung hat ein Gegenstück auf der anderen Seite. Die zwei Merkmale, gegenüber und gleich weit, gelten später für jede gezeichnete oder gefaltete Figur.",
+   "gegenwart": "Erstklässler stehen morgens vor dem Spiegel und machen gern jemanden nach. Dass das Bild im Spiegel näher kommt, wenn sie näher kommen, haben sie gesehen, aber kaum ausgesprochen. Die Stunde lässt sie diese Erfahrung mit einem anderen Kind nachspielen.",
+   "zukunft": "In Klasse 2 wird gefaltet und geschnitten, ab Klasse 3 auf Karo gespiegelt. Wer früh „gleich weit von der Linie“ am eigenen Körper geprüft hat, hat dafür eine Vorstellung. Auch der Unterschied zwischen Spiegeln und Verschieben wird hier angebahnt.",
+   "struktur": "Zu jedem Teil auf der einen Seite gehört ein Teil genau gegenüber im gleichen Abstand zur Linie. Daraus folgt, dass nah nah bleibt und fern fern, und dass sich die Reihenfolge von der Mitte aus wiederholt. Ein verschobenes Bild hat dieselben Formen und verletzt diese Beziehung.",
+   "zugang": "Am Seil wird aus dem Spiegel ein Spiel mit zwei Kindern, in dem Fehler sofort auffallen. Die Messschnur macht den Abstand greifbar. Die Plättchen halten das Bild still, und das verschobene Beispiel wirft die Frage auf, warum es trotz gleicher Formen nicht stimmt.",
+   "reduktion": "Es gibt nur eine Spiegellinie, die quer vor dem Kind liegt oder auf dem Tisch von ihm weg zeigt. Wörter wie Achse oder symmetrisch fallen nicht. Links und rechts müssen nicht benannt werden, Zeigen genügt. Ein Mitspieler ist kein echtes Spiegelbild, erfüllt aber dieselbe Lagebeziehung zum Seil.",
+   "methodik": "Die Stunde geht vom ganzen Körper zum Tisch: erst bewegen, dann messen, dann legen. Der echte Spiegel kommt erst beim Legen dazu, damit die Kinder vorher selbst entscheiden. Ein Arbeitsblatt fehlt bewusst, weil Plättchen sich umlegen lassen und niemand lesen oder sauber zeichnen muss.",
+   "diff": "Alle spiegeln mit dem Körper und legen ein Bild. Die Basis bewegt nur die Arme und legt die Plättchen an den Faden, Erweitert spiegelt Schritte und Drehungen, legt mit Abstand und schrägen Formen bis acht Plättchen. Die Lehrkraft gibt Abstand frei, sobald ein Paar ein Bild am Faden ohne Hilfe richtig gespiegelt hat.",
+   "schwierig": "Kinder verschieben das Bild statt es zu spiegeln: Die Lehrkraft stellt das Paar am Seil auf und fragt, wer nah steht. Das Spiegelkind hebt den Arm auf der falschen Seite: Beide heben zuerst den Arm, der zum Fenster zeigt. Ein schräges Dreieck wird nicht gedreht: Spiegel aufstellen und die Spitze im Bild mit dem Finger verfolgen."
+  }
  },
  "blaetter": []
 }

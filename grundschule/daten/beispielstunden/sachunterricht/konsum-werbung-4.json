@@ -166,7 +166,7 @@
      2
     ],
     "lehrer": "Lässt je Gruppe die Rollen ziehen. Erklärt: „Eine Familie kauft Brot, Milch und Äpfel. Die anderen schauen zu.“\nSpricht die Kassenregel: „An der Kasse müsst ihr lange warten. Die Kasse zählt langsam bis 20.“\nGibt den Zuschauern die Zeichen: „Hebt die Karte, wenn jemand ‚Ich will!‘ sagt.“\nStellt für jede Familie 4 Minuten ein. Fragt danach: „Wann kam das Ich will?“",
-    "kinder": "Spielen der Reihe nach: Die Familie sucht die Dinge vom Zettel, stellt sich an, die Kinder quengeln am Regal mit den Süßigkeiten.\nDie Zuschauer heben ihr Zeichen und sagen, was sie gesehen haben.",
+    "kinder": "Spielen der Reihe nach: Die Familie sucht die Dinge vom Zettel, stellt sich an, die Kinder quengeln beim Warten an der Kasse.\nDie Zuschauer heben ihr Zeichen und sagen, was sie gesehen haben.",
     "medien": [
      {
       "typ": "frei",
@@ -490,12 +490,12 @@
     "saetze": 4,
     "liste": [
      {
-      "v": "Erwachsene oder Erwachsener 1",
+      "v": "Elternteil 1",
       "r": "",
       "bild": "zeichen:haus"
      },
      {
-      "v": "Erwachsene oder Erwachsener 2",
+      "v": "Elternteil 2",
       "r": "",
       "bild": "zeichen:haus"
      },

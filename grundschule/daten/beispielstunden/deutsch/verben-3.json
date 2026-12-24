@@ -133,12 +133,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Tuch zum Verstecken, Zeitung, Holzlöffel, Tasse"
+      "name": "Tuch zum Verstecken, Zeitung, Holzlöffel, Becher"
      },
      {
       "typ": "karten",
       "ref": "k1",
       "name": "Große Bildkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte und Spielsätze"
      }
     ],
     "kommentar": "Das Geräusch ohne Bild zwingt zum genauen Hören. Die Antwort „Du …st“ und „Ich …e“ gibt die Formen als Spiel vor.",
@@ -257,7 +262,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt mit den Kindern vier Bildkarten in eine Reihe.\nLiest vor: „Zuerst klopft jemand. Dann reißt jemand …“\nVerteilt an je sechs Kinder eine Tätigkeit und startet die Aufnahme.\nSpielt sie ab: „Was passiert zuerst, was danach?“",
+    "lehrer": "Legt mit den Kindern vier Bildkarten in eine Reihe.\nSpricht die gelegte Reihe vor: „Zuerst klopft jemand. Dann reißt jemand …“\nVerteilt an je sechs Kinder eine Tätigkeit und startet die Aufnahme.\nSpielt sie ab: „Was passiert zuerst, was danach?“",
     "kinder": "Wählen vier Karten und die Reihenfolge.\nMachen nacheinander ihr Geräusch in der Gruppe, die anderen sind ganz still.\nHören die Aufnahme und erzählen: „Zuerst klopft jemand, dann reißt jemand.“",
     "medien": [
      {
@@ -268,6 +273,11 @@
      {
       "typ": "frei",
       "name": "Tablet oder Handy der Lehrkraft zum Aufnehmen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte und Spielsätze"
      }
     ],
     "kommentar": "Die Geschichte verbindet die Wörter in einer Reihenfolge. Beim Abspielen wird aus dem Geräusch wieder ein Satz.",
@@ -320,8 +330,8 @@
     "kommentarAp": "Jedes Kind kann ohne viele Worte mitmachen, weil die Bewegung genügt."
    }
   ],
-  "material": "6 Geräuschekisten mit je 1 Zeitung, 2 Holzlöffeln, 1 Tasse, 1 leeren Plastikflasche, 1 Kinderschere, Altpapier, 4 Trinkhalmen\n6 Kartons als Sichtwand, 1 Tuch\nTablet oder Handy zum Aufnehmen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Für das, was jemand tut, gibt es ein genaues Wort, und es klingt bei „ich“ und „du“ verschieden.\n– Der Begriff Verb fällt nicht. Endungen werden gehört, nicht erklärt.\nDifferenzierung\n– Basis: auf Bildkarten zeigen, Sätze nachsprechen.\n– Erweitert: neue Wörter, „ihr“ und „wir“, ganze Geschichte erzählen.\n– Alle machen Geräusche und raten.\nSicherheit und Datenschutz\n– Scheren mit runder Spitze, Schneiden nur am Tisch. Jedes Kind nimmt einen eigenen Trinkhalm.\n– Aufgenommen werden nur Geräusche. Die Datei wird nach der Stunde gelöscht oder nur in der Klasse abgespielt.\nWenn die Zeit knapp wird\n– Die Geschichte nur mit drei Karten spielen und ohne Aufnahme nacherzählen.",
+  "material": "6 Geräuschekisten mit je 1 Zeitung, 2 Holzlöffeln, 1 Blech- oder Plastikbecher, 1 Kinderschere, Altpapier, 4 Trinkhalmen\n6 Kartons als Sichtwand, 1 Tuch\n1 Tablet oder Handy zum Aufnehmen",
+  "notizen": "Plan B\n– Wird die Zeit knapp, hat die Geschichte nur drei Karten und wird ohne Aufnahme nacherzählt.\n– Ist es zu laut zum Raten, spielt immer nur eine Gruppe und die anderen raten mit.\n\nErwartete Ergebnisse\n– Wörter wie reißen, knüllen, klopfen, rühren, pusten, schneiden, schütteln, kratzen.\n\nSicherheit und Datenschutz\n– Scheren mit runder Spitze, geschnitten wird nur am Tisch. Jedes Kind nimmt einen eigenen Trinkhalm.\n– Aufgenommen werden nur Geräusche, keine Stimmen mit Namen. Die Datei wird nach der Stunde gelöscht.",
   "sachanalyse": "Wörter für das Tun\n– Mit Verben sagt man, was jemand tut, was geschieht oder in welchem Zustand etwas ist [[gsg 35]]\n– Jedes Verb hat einen Wortstamm und eine Endung, wie bei sing-en [[gsg 35]]\nIch, du, wir, ihr\n– Wer von sich spricht, nutzt die 1. Person, wer jemanden anredet, die 2. Person [[gsg 36]]\n– Die Formen heißen etwa ich spiele, du spielst, wir spielen, ihr spielt [[gsg 36]]\n– Regelmäßige Verben bekommen im Präsens die Endungen -e, -st, -t, -en, -t, -en [[gsg 42]]\nJetzt geschieht es\n– Das Präsens drückt aus, was gerade geschieht [[gsg 41]]",
   "lernvoraussetzungen": "Die Kinder benennen Handlungen im Alltag, unterscheiden Geräusche und können kurze Sätze nachsprechen. Arbeiten in Vierergruppen mit festen Regeln ist angebahnt.",
   "lv": {
@@ -380,11 +390,11 @@
   },
   "vorher": [
    {
-    "t": "6 Geräuschekisten mit Zeitung, Löffeln, Tasse, Flasche, Schere und Trinkhalmen packen",
+    "t": "6 Geräuschekisten mit Zeitung, Löffeln, Becher, Schere und Trinkhalmen packen",
     "tage": 2
    },
    {
-    "t": "Bildkarten drucken und auf jede Karte eine kleine Strichzeichnung der Tätigkeit malen",
+    "t": "Bildkarten drucken: 1 großer Satz, 6 kleine Sätze",
     "tage": 1
    },
    {
@@ -404,32 +414,32 @@
      {
       "v": "reißen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 22 H44 L36 36 L46 50 L36 64 L44 80 H8 Z'/%3E%3Cpath d='M92 22 H58 L50 36 L60 50 L50 64 L58 80 H92 Z'/%3E%3Cpath d='M24 92 H6 L12 86 M6 92 L12 98 M76 92 H94 L88 86 M94 92 L88 98'/%3E%3C/svg%3E"
      },
      {
       "v": "knüllen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 14 L68 20 L86 32 L82 52 L90 68 L70 78 L56 90 L36 82 L16 74 L20 54 L10 38 L28 28 L34 16 Z M34 16 L44 36 L28 28 M44 36 L68 20 M44 36 L58 52 L86 32 M58 52 L40 62 L20 54 M58 52 L70 78 M40 62 L36 82'/%3E%3C/svg%3E"
      },
      {
       "v": "klopfen",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:klopfen"
      },
      {
       "v": "rühren",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 46 H76 L70 90 H26 Z M76 54 C94 52 94 76 73 76'/%3E%3Cpath d='M62 8 L44 62'/%3E%3Cpath d='M24 30 C30 16 46 16 52 24 M52 24 L42 24 M52 24 L52 14'/%3E%3C/svg%3E"
      },
      {
       "v": "pusten",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='28' cy='50' r='22'/%3E%3Ccircle cx='22' cy='44' r='2.5' fill='%23000'/%3E%3Ccircle cx='36' cy='44' r='2.5' fill='%23000'/%3E%3Ccircle cx='40' cy='62' r='5'/%3E%3Cpath d='M58 56 H84 C94 56 94 44 85 46 M58 66 H92 M58 76 H78 C90 76 90 90 80 86'/%3E%3C/svg%3E"
      },
      {
       "v": "schneiden",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:schneiden"
      }
     ]
    },
@@ -444,34 +454,40 @@
      {
       "v": "reißen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 22 H44 L36 36 L46 50 L36 64 L44 80 H8 Z'/%3E%3Cpath d='M92 22 H58 L50 36 L60 50 L50 64 L58 80 H92 Z'/%3E%3Cpath d='M24 92 H6 L12 86 M6 92 L12 98 M76 92 H94 L88 86 M94 92 L88 98'/%3E%3C/svg%3E"
      },
      {
       "v": "knüllen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 14 L68 20 L86 32 L82 52 L90 68 L70 78 L56 90 L36 82 L16 74 L20 54 L10 38 L28 28 L34 16 Z M34 16 L44 36 L28 28 M44 36 L68 20 M44 36 L58 52 L86 32 M58 52 L40 62 L20 54 M58 52 L70 78 M40 62 L36 82'/%3E%3C/svg%3E"
      },
      {
       "v": "klopfen",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:klopfen"
      },
      {
       "v": "rühren",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 46 H76 L70 90 H26 Z M76 54 C94 52 94 76 73 76'/%3E%3Cpath d='M62 8 L44 62'/%3E%3Cpath d='M24 30 C30 16 46 16 52 24 M52 24 L42 24 M52 24 L52 14'/%3E%3C/svg%3E"
      },
      {
       "v": "pusten",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='28' cy='50' r='22'/%3E%3Ccircle cx='22' cy='44' r='2.5' fill='%23000'/%3E%3Ccircle cx='36' cy='44' r='2.5' fill='%23000'/%3E%3Ccircle cx='40' cy='62' r='5'/%3E%3Cpath d='M58 56 H84 C94 56 94 44 85 46 M58 66 H92 M58 76 H78 C90 76 90 90 80 86'/%3E%3C/svg%3E"
      },
      {
       "v": "schneiden",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:schneiden"
      }
     ]
+   },
+   {
+    "id": "k3",
+    "name": "Geschichte und Spielsätze",
+    "art": "text",
+    "text": "Im Versteck: „Was tue ich?“\nKlasse: „Du reißt!“  Antwort: „Ja, ich reiße.“\n\nAlle sprechen: „Du klopfst. Ich klopfe.“\nZu zweit hinter der Wand: „Ihr klopft!“ „Wir klopfen.“\n\nGeräuschegeschichte (Beispiel):\nZuerst klopft jemand.\nDann reißt jemand.\nDanach knüllt jemand.\nZum Schluss rührt jemand."
    }
   ],
   "ziele": [
@@ -479,7 +495,37 @@
    "Die Schülerinnen und Schüler können beim Raten in der Gruppe mit der passenden Endung Sätze mit „du“ und „ich“ sprechen.",
    "Die Schülerinnen und Schüler können mit den Dingen aus der Geräuschekiste treffend verschiedene Tätigkeiten der Hände benennen.",
    "Die Schülerinnen und Schüler können für die Geräuschegeschichte in der gemeinsam gelegten Reihenfolge vier Tätigkeiten darstellen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stumm vormachen",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Jetzt ohne Geräusch. Schaut genau.“ Macht stumm „winken“ vor, wartet auf „Du winkst!“ und antwortet: „Ja, ich winke.“\nLässt Kinder nach vorn kommen. Wer nichts weiß, bekommt leise ein Wort gesagt: malen, kämmen, werfen, streicheln.",
+   "kinder": "Ein Kind macht stumm eine Tätigkeit vor.\nDie anderen rufen: „Du kämmst!“\nDas Kind antwortet: „Ja, ich kämme.“, alle machen die Bewegung nach.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Geschichte schnell aufgenommen ist. Die Formen werden auf neue Wörter übertragen, und diesmal kommt das Zeichen über die Augen statt über die Ohren."
+  },
+  "dida": {
+   "exemplar": "Die Handgriffe aus der Geräuschekiste stehen für die vielen Wörter, mit denen wir sagen, was jemand tut. Weil jeder Handgriff anders klingt, wird hörbar, dass zu jeder Tätigkeit ein eigenes Wort gehört. Die Wechselrede „Du …st, ich …e“ passt später auf fast jedes dieser Wörter.",
+   "gegenwart": "Erstklässler reißen, rühren und klopfen täglich, sagen aber oft „ich mache so“. In der Schule sollen sie nun genau sagen, was sie oder andere getan haben, etwa bei einem Streit oder beim Basteln.",
+   "zukunft": "In Klasse 2 werden diese Wörter Verben genannt und in Grundform und Personalform untersucht. Wer die Endungen früh richtig im Ohr hat, kann dann über sie nachdenken und später in „du klopfst“ das st schreiben.",
+   "struktur": "Zu jeder Handlung gehören ein Wort und eine Person, die handelt. Der vordere Teil des Wortes bleibt, das Ende richtet sich danach, ob ich von mir spreche oder jemanden anrede. Im Spiel wechselt mit dem Sprecher auch die Form.",
+   "zugang": "Das Tuch nimmt den Kindern das Sehen weg. So wird aus einem Alltagsgeräusch ein Rätsel, das nur mit einem Wort gelöst werden kann. Die Kiste gibt danach jedem die Möglichkeit, selbst Rätselsteller zu sein.",
+   "reduktion": "Gesprochen wird vor allem in der Ich- und Du-Form im Präsens. Grundform, Fachwort und Schreibung bleiben weg. Sechs Tätigkeiten mit Bild genügen als Kern. Dass „reißen“ in der Du-Form „du reißt“ heißt und kein st bekommt, wird richtig vorgesprochen und nicht erklärt.",
+   "methodik": "Erst hören, dann selbst ausprobieren, dann raten lassen: So kennt jedes Kind die Geräusche, bevor es eines erkennen muss. Geraten wird in Vierergruppen, weil im ganzen Kreis nur wenige drankämen. Fehlende Endungen werden durch richtiges Wiederholen beantwortet und nicht durch Verbessern, damit die Kinder weitersprechen.",
+   "diff": "Alle probieren Geräusche aus, raten und wirken an der Geschichte mit. Basis zeigt auf eine von drei Bildkarten und spricht den Satz nach. Erweitert findet neue Wörter, spielt zu zweit mit „ihr“ und „wir“ und erzählt die Geschichte nach. Antwortet ein Kind dreimal nur mit dem Gegenstand, fragt die Lehrkraft: „Was tut die Hand damit?“",
+   "schwierig": "Zwei Geräusche klingen gleich, etwa reißen und knüllen: Die Lehrkraft lässt beides offen nebeneinander machen und noch einmal mit geschlossenen Augen raten. Die Kisten werden laut: Vorher wird ein Stillezeichen geübt. Ein Kind sagt „du klopfen“: Die Gruppe wiederholt im Chor „du klopfst“."
+  }
  },
  "blaetter": []
 }

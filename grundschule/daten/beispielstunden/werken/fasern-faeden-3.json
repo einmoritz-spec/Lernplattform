@@ -118,7 +118,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt wortlos einen Stoffbeutel mit Rohwolle in die Mitte. Gongt leise.\nLässt den Beutel wandern: „Hand hinein, nicht hineinschauen. Sag ein Wort: Wie fühlt es sich an?“\nZeigt die Wolle und lässt riechen, wer mag: „Wie riecht das? Von welchem Tier kommt es?“\nZeigt das Bild vom Schaf: „Diese Wolle hat gestern noch kein Mensch gewaschen. Heute machen wir das.“",
+    "lehrer": "Legt wortlos einen Stoffbeutel mit Rohwolle in die Mitte. Gongt leise.\nLässt den Beutel wandern: „Hand hinein, nicht hineinschauen. Sag ein Wort: Wie fühlt es sich an?“\nZeigt die Wolle und lässt riechen, wer mag: „Wie riecht das? Von welchem Tier kommt es?“\nZeigt das Bild vom Schaf: „Diese Wolle hat noch niemand gewaschen. Heute machen wir das.“",
     "kinder": "Fühlen nacheinander und sagen ein Wort, zum Beispiel „weich“, „klebrig“, „fettig“, „kratzig“.\nRiechen oder winken ab. Vermuten: „Hund“, „Schaf“, „Pferd“.\nSchauen sich die Wolle an und finden Grashalme und Schmutz.",
     "medien": [
      {
@@ -136,7 +136,7 @@
       "name": "Fühlwörter"
      }
     ],
-    "kommentar": "Riechen und Fühlen wecken Neugier, bevor ein Name fällt. Wer nicht riechen mag, darf zuschauen."
+    "kommentar": "Fühlen und Riechen kommen vor dem Namen, so beschreibt jedes Kind zuerst selbst. Wer nicht riechen oder anfassen mag, schaut zu und hört die Wörter der anderen."
    },
    {
     "phase": "Bewegungsgeschichte: Das Schaf wird geschoren",
@@ -300,8 +300,8 @@
     "kommentar": "Die Kinder begründen am eigenen Ergebnis. Das Händewaschen schließt die Arbeit mit Rohwolle fest ab."
    }
   ],
-  "material": "Rohwolle: etwa 500 g von einem gesunden Schaf, ohne Kotklumpen (Schäferei, Hofladen)\nGewaschene, trockene Wolle: etwa 100 g (ungefärbt)\n6 Gruppen: je 2 Schüsseln mit etwa 2 l lauwarmem Wasser, 1 Handtuch, 1 klares Glas, 1 weißes Blatt\nWaschschüssel 1 mit einem Spritzer mildem Wollwaschmittel\n24 grobe Kämme, 6 Stück Wollgarn, 6 Wattebäusche aus Baumwolle\n6 Pappstreifen (etwa 60 × 15 cm) mit 4 Feldern, je Feld eine Bildkarte oben aufgeklebt\n1 Stoffbeutel, breites durchsichtiges Klebeband, Einmalhandschuhe, Lappen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wolle kommt vom Schaf. Sie muss gewaschen und gekämmt werden, bevor daraus ein Faden wird.\n– Gesponnen wird heute nicht richtig. Das Drehen zeigt nur, dass aus Fasern ein Faden werden kann.\n– Fachwörter höchstens: scheren, waschen, kämmen, spinnen.\nDifferenzierung\n– Basis: Bildkarten als Vorlage, Wortkarten zum Fühlen, Felder „roh“ und „gewaschen“.\n– Erweitert: Vergleich mit Baumwollwatte, Felder „gekämmt“ und „Faden“, Begründung für die Gruppe.\nSicherheit\n– Vorher nach Allergien fragen (Wolle, Wollfett). Betroffene arbeiten mit Handschuhen oder mit Watte und schauen beim Riechen nur zu.\n– Offene Wunden abkleben, Handschuhe anbieten. Hände nicht ins Gesicht. Am Ende alle mit Seife waschen.\n– Wasser nur lauwarm. Nasse Stellen am Boden sofort wischen.\n– Schmutzwasser durch ein Sieb ausgießen, damit keine Wolle in den Abfluss kommt.\nWenn die Zeit knapp wird\n– Das zweite Wasser entfällt. Den Wollweg legen die Gruppen nur, die Lehrkraft klebt später.\nWer früher fertig ist\n– Zupft Grashalme aus der Rohwolle oder geht den Wollweg am Boden mit einem anderen Kind durch.",
+  "material": "Rohwolle: etwa 500 g von einem gesunden Schaf, ohne Kotklumpen (Schäferei, Hofladen)\nGewaschene, trockene Wolle: etwa 100 g (ungefärbt)\n6 Gruppen: je 2 Schüsseln mit etwa 2 l lauwarmem Wasser, 1 Handtuch, 1 klares Glas, 1 weißes Blatt\nWaschschüssel 1 mit einem Spritzer mildem Wollwaschmittel\n24 grobe Kämme, 6 Stück Wollgarn, 6 Wattebäusche aus Baumwolle\nReserve: je Paar 1 rohes und 1 gewaschenes Büschel, 12 Tücher\n6 Pappstreifen (etwa 60 × 15 cm) mit 4 Feldern, je Feld eine Bildkarte oben aufgeklebt\n1 Stoffbeutel, breites durchsichtiges Klebeband, Einmalhandschuhe, Lappen",
+  "notizen": "Plan B\n– Ohne Wasserplatz wäscht die Lehrkraft in einer großen Schüssel, die Kinder tauchen nacheinander ihr Büschel.\n– Bleibt das Wasser hell, den Schmutz und die Grashalme auf dem weißen Blatt suchen.\nErwartete Ergebnisse\n– Das Wasser wird braun oder grau, die Wolle heller und weniger klebrig.\n– Reihenfolge am Wollweg: roh, gewaschen, gekämmt, Faden.\nSicherheit\n– Bei Wollallergie mit Handschuhen oder Watte arbeiten, beim Riechen nur zuschauen.\n– Offene Wunden abkleben. Hände nicht ins Gesicht, am Ende mit Seife waschen.\n– Wasser nur lauwarm, Nässe am Boden sofort wischen.\n– Schmutzwasser durch ein Sieb ausgießen.\nOrganisation\n– Wenn die Zeit knapp wird, entfällt das zweite Wasser.\n– Frühe Kinder zupfen Grashalme aus der Rohwolle.",
   "sachanalyse": "Vom Schaf\n– Mindestens einmal im Jahr muss ein Wollschaf geschoren werden [[lavschaf]]\n– Günstig ist die Schur von Mitte Mai bis Ende Juni, weil die Wolle dann bis zum Winter nachgewachsen ist [[bzlschaf]]\n– In der ungewaschenen Wolle stecken neben den Fasern Wollfett, Wollschweiß und Schmutz [[spwolle]]\n– Die Fasern der Wolle sind von Natur aus gekräuselt [[spkraus]]\nBeim Waschen behutsam\n– Feuchtigkeit, Wärme und Reibung verbinden tierische Fasern so fest, dass sie sich nicht mehr entwirren lassen [[lwlfilz]]\nWolle mit den Sinnen\n– Eine Handreichung aus Oberösterreich lässt schon im 1. Schuljahr fragen, wie Wolle riecht und wie aus ihr ein Faden entsteht [[oot 16]]\n– Eine Lernaufgabe zum Filzen lässt Kinder Wollfasern sehen, fühlen und riechen [[oot 34]]\n– Schafwolle ist ein tierischer, Baumwolle ein pflanzlicher Textilrohstoff [[oot 20]]",
   "lernvoraussetzungen": "Die Kinder kennen das Schaf und wissen, dass Kleidung aus Stoff ist. Lesen ist nicht nötig. Sie können nach dem Vormachen eine Handlung nachahmen und bis 10 zählen.",
   "lv": {
@@ -451,17 +451,17 @@
      {
       "v": "weich",
       "r": "",
-      "bild": "zeichen:fuehlen"
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%228%2020%2084%2054%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M28%2068C12%2068%2012%2046%2028%2046C26%2030%2048%2022%2056%2036C68%2026%2088%2036%2080%2050C94%2054%2090%2070%2076%2068Z%22/%3E%3C/svg%3E"
      },
      {
       "v": "fettig",
       "r": "",
-      "bild": "zeichen:fuehlen"
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%2222%2010%2056%2084%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%2014C66%2040%2074%2052%2074%2066a24%2024%200%200%201-48%200c0-14%208-26%2024-52Z%22/%3E%3Cpath%20d%3D%22M38%2066c0%208%205%2013%2011%2014%22/%3E%3C/svg%3E"
      },
      {
       "v": "kratzig",
       "r": "",
-      "bild": "zeichen:fuehlen"
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%226%2022%2088%2054%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%2070L22%2034L32%2062L44%2028L54%2066L66%2030L76%2062L90%2036%22/%3E%3C/svg%3E"
      }
     ]
    },
@@ -477,7 +477,43 @@
    "Die Schülerinnen und Schüler können in der Tischgruppe behutsam und ohne Reiben ein Büschel Rohwolle waschen.",
    "Die Schülerinnen und Schüler können mit den vier Wollproben in der richtigen Reihenfolge den Weg vom Schaf zum Faden legen.",
    "Die Schülerinnen und Schüler können am Wollweg der Gruppe mit einem eigenen Satz erklären, warum Wolle gewaschen und gekämmt wird."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Roh oder gewaschen?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein rohes und ein gewaschenes Büschel unter einem Tuch: „Ein Kind fühlt ohne zu schauen und sagt: roh oder gewaschen. Woran merkst du es?“\nFragt am Ende: „Was ist beim Waschen verschwunden?“",
+   "kinder": "Fühlen abwechselnd mit geschlossenen Augen.\nSagen: „Das ist roh, es klebt“ oder „Das ist gewaschen, es ist nicht so fettig.“\nNennen: Fett, Schmutz, Gras.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 rohes und 1 gewaschenes Büschel, 1 Tuch"
+    }
+   ],
+   "kommentar": "Die Hände müssen den Unterschied jetzt ohne die Augen finden. Damit wird aus „das Wasser war braun“ die Aussage über die Wolle selbst. Lohnt sich, wenn die Wollwege früh liegen."
+  },
+  "dida": {
+   "exemplar": "Der Weg der Wolle steht für die Herkunft vieler Dinge: Ein Rohstoff von einem Lebewesen ist noch nicht brauchbar und muss bearbeitet werden. An Rohwolle ist das besonders deutlich, weil man Fett, Schmutz und Gras sehen, riechen und fühlen kann.",
+   "gegenwart": "Mützen, Schals und Socken aus Wolle kennen die Kinder, das Schaf aus Bilderbuch oder Ausflug auch. Dass beides zusammenhängt und dazwischen Arbeit liegt, ist für viele neu. Die eigene Kleidung riecht nach Waschmittel, die Wolle in der Hand nach Tier.",
+   "zukunft": "Die vier Schritte sind die Grundlage für das Spinnen in Klasse 2 und das Filzen. Dass Reiben in warmem Wasser Wolle verfilzt, wird heute vermieden und später absichtlich genutzt. Auch Arbeitsschritte in fester Reihenfolge begegnen den Kindern bei jedem Werkstück wieder.",
+   "struktur": "Jeder Schritt räumt etwas aus dem Weg, das den nächsten stört: Waschen entfernt Fett und Schmutz, Kämmen ordnet die wirren Fasern, erst geordnete Fasern lassen sich zum Faden drehen. Deshalb ist die Reihenfolge nicht beliebig. Die Wolle selbst bleibt dabei derselbe Stoff.",
+   "zugang": "Der Beutel zum Hineingreifen und der Geruch machen neugierig, bevor ein Wort über Wolle fällt. Die Bewegungsgeschichte vom Schaf Wolli gibt die Reihenfolge, die Schüssel macht sie wahr. Alles geht ohne Lesen: Die Karten zeigen Zeichnungen.",
+   "reduktion": "Ausgewählt sind vier Schritte: scheren, waschen, kämmen, spinnen. Färben, Verzwirnen, Maschinen und das Wort kardieren bleiben weg. Gesponnen wird nur angedeutet, denn das Drehen ist Stoff der nächsten Klasse. Gewaschen wird von Hand mit wenig Waschmittel, die Wäscherei arbeitet anders, der Zweck ist derselbe.",
+   "methodik": "Jedes Kind wäscht ein eigenes Büschel, damit niemand nur zuschaut. Vor dem Waschen wird gespielt, damit am Tisch niemand auf eine Erklärung warten muss. Gekämmt wird mit vorbereiteter trockener Wolle, weil die eigene noch nass ist. Der Wollweg aus echten Proben ersetzt ein Arbeitsblatt, das hier niemand lesen könnte.",
+   "diff": "Alle fühlen, waschen, kämmen und legen ein Feld am Wollweg. Basis arbeitet mit Wortkarten, Auftragskarten und der Bildkarte als Vorlage. Erweitert vergleicht mit Watte, begründet das Nichtreiben und prüft die Reihenfolge ohne Karten. Die Lehrkraft gibt die Felder „gekämmt“ und „Faden“ an Kinder, die die Geschichte sicher nacherzählen.",
+   "schwierig": "Kinder reiben und kneten beim Waschen: die Hand kurz festhalten und „eintauchen, warten, heben, drücken“ gemeinsam sprechen. Manche ekeln sich vor Geruch oder Fett: Handschuhe anbieten und mit den Augen forschen lassen. Die Gruppe streitet um die Felder: Die Lehrkraft gibt jedem Kind vorher eine Zahl von 1 bis 4."
+  }
  },
  "blaetter": []
 }

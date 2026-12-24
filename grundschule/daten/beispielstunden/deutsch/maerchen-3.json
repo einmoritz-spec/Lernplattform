@@ -26,8 +26,8 @@
    ],
    "kb": "Zuhören",
    "quelle": {
-    "id": "kmk-d-tm3",
-    "t": "erfassen zentrale Aussagen eines Textes und geben sie wieder,"
+    "id": "th26-d-6",
+    "t": "zentrale Inhalte wiedergeben und einfache Schlussfolgerungen ziehen"
    }
   },
   "kinderziel": "Heute finde ich heraus, warum es von Dornröschen mehr als eine Geschichte gibt.",
@@ -153,8 +153,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Schickt fünf freiwillige Kinder in die Leseecke: Sie setzen sich mit Gehörschutz hin und malen ein Bild, ohne zu lauschen.\nVerteilt an alle anderen die Merkliste und erklärt: „Ihr sagt nichts. Ihr macht nur Häkchen.“\nHolt Kind 1 und liest die Geschichte einmal vor. Kind 1 erzählt Kind 2, Kind 2 erzählt Kind 3 und so weiter.\nUnterbricht nie. Lässt Kind 5 die Geschichte für alle erzählen.\nLiest danach das Original noch einmal.",
-    "kinder": "Fünf Kinder warten mit Gehörschutz und kommen einzeln.\nDie anderen hören zu und haken in der Spalte des Erzählkindes ab, was vorkommt. Neues schreiben sie unten dazu.\nLachen, wenn die Eule zum Uhu wird oder der Name verloren geht.\nVergleichen beim zweiten Vorlesen mit ihren Häkchen.",
+    "lehrer": "Schickt fünf freiwillige Kinder in die Leseecke: Sie setzen Kopfhörer mit leiser Musik auf und malen ein Bild.\nVerteilt an alle anderen die Merkliste und erklärt: „Ihr sagt nichts. Ihr macht nur Häkchen.“\nHolt Kind 1 und liest die Geschichte einmal vor. Kind 1 erzählt Kind 2, Kind 2 erzählt Kind 3 und so weiter.\nUnterbricht nie. Lässt Kind 5 die Geschichte für alle erzählen.\nLiest danach das Original noch einmal.",
+    "kinder": "Fünf Kinder warten mit Kopfhörern und kommen einzeln.\nDie anderen hören zu und haken in der Spalte des Erzählkindes ab, was vorkommt. Neues schreiben sie unten dazu.\nLachen, wenn die Eule zum Uhu wird oder der Name verloren geht.\nVergleichen beim zweiten Vorlesen mit ihren Häkchen.",
     "medien": [
      {
       "typ": "blatt",
@@ -168,7 +168,7 @@
      },
      {
       "typ": "frei",
-      "name": "5 Gehörschutzkopfhörer, Malblätter in der Leseecke"
+      "name": "5 Kopfhörer mit leiser Musik, Malblätter in der Leseecke"
      }
     ],
     "kommentar": "Die Kinder erzeugen die Veränderung selbst und zählen sie. So ist sie kein Vorwurf an ein Kind, sondern ein beobachteter Vorgang.",
@@ -306,7 +306,7 @@
      3,
      2
     ],
-    "lehrer": "Gibt jeder Vierergruppe die Streifen und ein Plakat mit drei Feldern: gleich, anders, unsere Erklärung.\nErklärt: „Jeder Streifen kommt in ein Feld. Sucht die Stelle im Text. In die Mitte schreibt ihr, warum es zwei Fassungen geben kann.“\nFragt an den Tischen: „Könnten Erzähler etwas vergessen, etwas Neues dazugetan haben oder beides?“",
+    "lehrer": "Gibt jeder Vierergruppe die Streifen und ein Plakat mit drei Feldern: gleich, anders, unsere Erklärung.\nErklärt: „Jeder Streifen kommt in ein Feld. Sucht die Stelle im Text. In die Mitte schreibt ihr, warum es zwei Fassungen geben kann.“\nFragt an den Tischen: „Haben die Erzähler etwas vergessen, etwas Neues dazugetan oder beides?“",
     "kinder": "Legen die Streifen und prüfen mit dem Text.\nSchreiben eine Erklärung, zum Beispiel: „Die Geschichte wurde oft erzählt. Jeder hat ein bisschen verändert, was er nicht mehr wusste.“\nÜben, die Erklärung in einem Satz zu sagen.",
     "medien": [
      {
@@ -431,8 +431,8 @@
     "kommentarAp": "Der Schluss kehrt zum Streit vom Anfang zurück. Er endet ohne Sieger."
    }
   ],
-  "material": "24 Merklisten, beidseitig mit den zwei Anfängen auf der Rückseite, 6 Plakate A3 mit drei Feldern, 6 Klebestifte, 24 Zettel\n5 Gehörschutzkopfhörer und Malblätter für die Wartenden, 1 Sprechstein\nFür die Reserve: 1 Ausgabe von „Kinder- und Hausmärchen“ der Brüder Grimm",
-  "notizen": "Plan B\n– Ohne Gehörschutz: Die Wartenden bleiben in Sichtweite vor der offenen Tür und flüstern nicht.\n– Zeit knapp: Plakat ohne Erklärungssatz, Erklärung mündlich.\nErwartete Ergebnisse\n– Kette: Ring, Eule, Drei meist fest, Namen und Zahlen oft verändert.\n– Gleich: Königspaar, Fest, eine nicht eingeladen, Spindel, hundert Jahre.\n– Anders: 13 weise Frauen gegen 7 Feen und eine alte, Teller gegen Besteck, Turm, Wandteppich.\nOrganisation\n– Die Wartenden nur freiwillig, nie ein Kind, das ungern vorne spricht.",
+  "material": "24 Merklisten, beidseitig mit den zwei Anfängen auf der Rückseite, 6 Plakate A3 mit drei Feldern, 6 Klebestifte, 24 Zettel\n5 Kopfhörer mit leiser Musik und Malblätter für die Wartenden, 1 Sprechstein\nFür die Reserve: 1 Ausgabe von „Kinder- und Hausmärchen“ der Brüder Grimm",
+  "notizen": "Plan B\n– Ohne Kopfhörer: Die Wartenden sitzen mit einer zweiten Aufsicht in einem Nebenraum.\n– Zeit knapp: Plakat ohne Erklärungssatz, Erklärung mündlich.\nErwartete Ergebnisse\n– Kette: Ring, Eule, Drei meist fest, Namen und Zahlen oft verändert.\n– Gleich: Königspaar, Fest, eine nicht eingeladen, Spindel, hundert Jahre.\n– Anders: 13 weise Frauen gegen 7 Feen und eine alte, Teller gegen Besteck, Turm, Wandteppich.\nOrganisation\n– Die Wartenden nur freiwillig, nie ein Kind, das ungern vorne spricht.",
   "sachanalyse": "Märchen wandern von Mund zu Mund\n– Volksmärchen entstanden im Volk und wurden mündlich weitergegeben, Kunstmärchen haben sich Schriftsteller ausgedacht [[khm 62]]\n– Die Brüder Grimm sammelten Volksmärchen in Deutschland und schrieben sie auf [[khm 23]]\n– Märchen, Sagen und Mythen wurden mündlich überliefert, bevor man sie aufschrieb [[richter05 116]]\nDornröschen in mehreren Fassungen\n– Dornröschen eignet sich, um älteren Grundschulkindern zu zeigen, woher Märchen kommen [[richter05 122–123]]\n– Charles Perrault schrieb das Märchen schon 1697 auf, Giambattista Basile 1634 als „Sonne, Mond und Talia“ [[richter05 122–123]]\n– Ähnlichkeiten und Unterschiede führen zum Wandern der Märchen zwischen Kulturen und zum Weitererzählen [[richter05 122–123]]\nWas das Weitersagen trägt\n– Formelhaftigkeit, Wiederholung und Dreischritt machen Märchen auch ohne Schrift gut behaltbar [[abraham08 22]]\n– Zahlen wie 3 und 7 kommen oft vor [[lhmae]]\n– Erzählen knüpft an die vertraute Mündlichkeit an [[wardetzky09 320–321]]",
   "lernvoraussetzungen": "Die Kinder kennen das Märchen Dornröschen in irgendeiner Form, können einer kurzen Geschichte folgen und in kurzen Texten Wörter wiederfinden.",
   "lv": {
@@ -503,7 +503,7 @@
     "tage": 1
    },
    {
-    "t": "Gehörschutz besorgen und Leseecke vorbereiten",
+    "t": "Kopfhörer mit leiser Musik besorgen, ausprobieren, ob man das Erzählen noch hört, und Leseecke vorbereiten",
     "tage": 1
    }
   ],
@@ -588,7 +588,7 @@
       "bild": ""
      },
      {
-      "v": "Mit fünfzehn Jahren soll es geschehen.",
+      "v": "Im fünfzehnten Jahr soll es geschehen.",
       "r": "",
       "bild": ""
      },
@@ -646,7 +646,7 @@
    "zukunft": "Der Vergleich mit Belegen bereitet das Arbeiten mit Fassungen, Quellen und Parodien in Klasse 4 und später vor. Auch das Nachfragen, woher eine Geschichte oder eine Nachricht stammt, beginnt hier.",
    "struktur": "Eine Geschichte hat feste und bewegliche Teile. Fest sitzt, was die Handlung trägt und sich wiederholt, beweglich sind Namen, Dinge und Zahlen am Rand. Wer erzählt, entscheidet unbewusst mit, was bleibt. Zwei niedergeschriebene Fassungen sind Momentaufnahmen davon.",
    "zugang": "Der Streit zwischen Ben und Aylin ist für Kinder sofort verständlich und verlangt eine Erklärung. Die Erzählkette liefert sie als eigene Erfahrung, und erst danach tragen die zwei Texte die Erklärung auf echte Märchen.",
-   "reduktion": "Ausgewählt sind die Anfänge von Grimm und Perrault. Basile wird nur erwähnt, das Schlussstück von Perrault bleibt weg. Die Vereinfachung, dass Unterschiede vom Weitersagen kommen, gilt nur teilweise: Die Schreibenden haben auch selbst gestaltet, das wird als zweite Ursache angedeutet, nicht entfaltet.",
+   "reduktion": "Ausgewählt sind die Anfänge von Grimm und Perrault. Die ältere Fassung von Basile und das Schlussstück von Perrault bleiben weg. Die Vereinfachung, dass Unterschiede vom Weitersagen kommen, gilt nur teilweise: Die Schreibenden haben auch selbst gestaltet, das wird als zweite Ursache angedeutet, nicht entfaltet.",
    "methodik": "Erst der Widerspruch, dann das selbst erzeugte Verändern, dann der Textvergleich. Umgekehrt wäre die Erklärung nur eine Behauptung der Lehrkraft. Die Merkliste hält die Klasse während der Kette tätig, das Plakat verlangt Belege, die Erzählrunde wendet die Einsicht an.",
    "diff": "Alle hören, vergleichen und erklären. Basis hakt sechs Wörter ab, legt Bildkarten auf die Texte und tauscht beim Erfinden ein Ding. Erweitert notiert Veränderungen, ordnet ähnliche Stellen ein und plant Folgen für spätere Teile. Entschieden wird beim Lesen: Wer nach zwei Minuten noch keine Stelle gefunden hat, bekommt die Bildkarten.",
    "schwierig": "Die Kette wird zum Gelächter über das Kind vorn: Vorher die Regel setzen, dass jede Veränderung zum Versuch gehört. Kinder nennen eine Fassung falsch: die Texte zeigen und fragen, was beide gemeinsam haben. Die Erklärung bleibt bei „vergessen“: nachfragen, was Erzähler absichtlich dazutun könnten."
@@ -788,7 +788,7 @@
     {
      "typ": "kasten",
      "titel": "So erzählen die Brüder Grimm den Anfang",
-     "text": "Ein König und eine Königin bekamen nach langem Warten eine Tochter. Der König lud zu einem großen Fest ein. Im Reich lebten dreizehn weise Frauen. Weil er nur zwölf goldene Teller hatte, lud er eine nicht ein. Die Frauen schenkten dem Kind gute Gaben. Da trat die dreizehnte herein und rief: „Mit fünfzehn Jahren soll sich die Königstochter an einer Spindel stechen und tot umfallen.“ Die zwölfte konnte den Spruch nur mildern: nicht tot, sondern hundert Jahre Schlaf.",
+     "text": "Ein König und eine Königin bekamen nach langem Warten eine Tochter. Der König lud zu einem großen Fest ein. Im Reich lebten dreizehn weise Frauen. Weil er nur zwölf goldene Teller hatte, lud er eine nicht ein. Die Frauen schenkten dem Kind gute Gaben. Da trat die dreizehnte herein und rief: „Im fünfzehnten Jahr soll sich die Königstochter an einer Spindel stechen und tot umfallen.“ Die zwölfte konnte den Spruch nur mildern: nicht tot, sondern hundert Jahre Schlaf.",
      "stil": "rahmen"
     },
     {

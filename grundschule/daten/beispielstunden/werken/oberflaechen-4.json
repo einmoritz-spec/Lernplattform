@@ -104,7 +104,7 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg: Zwei Hölzer",
+    "phase": "Einstieg: Eine Bitte um Hilfe",
     "min": 10,
     "soz": [
      "kl"
@@ -118,15 +118,25 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt ein graues, verwittertes Holzstück und ein lackiertes nebeneinander.\nGibt beide herum: „Fühlt mit der flachen Hand.“\nFragt: „Welches lag lange draußen? Woran merkst du das?“\nSammelt Wörter an der Tafel: glatt, rau, grau, glänzt, stumpf.\nStellt die Forscherfrage: „Wo an unserer Schule braucht Holz Hilfe?“",
-    "kinder": "Fühlen vorsichtig und vermuten: „Das graue, weil es rau ist und keine Farbe hat.“\nNennen Wörter und zeigen sie am Holz.\nÜberlegen, wo es an der Schule Holz gibt: Bank, Zaun, Tür.",
+    "lehrer": "Liest die mit dem Gast abgesprochene Bitte vor: „Ich schaffe nicht alles auf einmal. Findet ihr heraus, welches Holz mich zuerst braucht?“\nGibt dann ein graues und ein lackiertes Holzstück herum: „Fühlt mit der flachen Hand.“\nFragt: „Welches braucht Hilfe? Woran merkst du das?“\nSammelt Wörter an der Tafel: glatt, rau, grau, glänzt, stumpf.\nStellt die Forscherfrage: „Wo an unserer Schule braucht Holz Hilfe?“",
+    "kinder": "Hören zu und sagen, wer da um Hilfe bittet.\nFühlen vorsichtig und vermuten: „Das graue, weil es rau ist und keine Farbe hat.“\nNennen Wörter und zeigen sie am Holz.\nÜberlegen, wo es an der Schule Holz gibt: Bank, Zaun, Tür.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bitte um Hilfe"
+     },
+     {
       "typ": "frei",
-      "name": "1 verwittertes und 1 lackiertes Holzstück ohne Splitter, Wortkarten"
+      "name": "1 verwittertes und 1 lackiertes Holzstück"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
      }
     ],
-    "kommentar": "Die Kinder bekommen die Wörter, die sie draußen brauchen, an zwei Dingen, die sie in der Hand halten."
+    "kommentar": "Die Bitte gibt dem Untersuchen einen Empfänger, der das Ergebnis braucht. An den zwei Stücken in der Hand bekommen die Kinder die Wörter, die sie draußen benutzen."
    },
    {
     "phase": "Forscherauftrag und Rollen",
@@ -147,11 +157,16 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Lageplan groß, je Gruppe 1 Forscherbogen, weißes Tuch, Wachsstifte, 3 Blätter Papier"
+      "name": "Lageplan groß, je Gruppe 1 weißes Tuch, 2 Wachsstifte, 3 Blätter Papier"
      },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
      }
     ],
     "kommentar": "Vor dem Hinausgehen sind Aufgabe und Rollen klar, denn draußen lässt sich schlecht erklären. Jedes Kind hat etwas zu tun."
@@ -181,6 +196,16 @@
      {
       "typ": "frei",
       "name": "Tücher, Wachsstifte, Papier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Das Holz wird dort untersucht, wo es altert. Die Unterseite dient als Vergleich: gleiches Holz, anderer Schutz vor Wetter und Abnutzung.",
@@ -192,6 +217,16 @@
      "Fertig, wenn drei Zeilen und ein Abrieb gemacht sind.",
      "Vergleicht Stellen: Stimmt eure Farbe?",
      "Forscherbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gruppen mit Unterstützungsbedarf untersuchen zwei Stellen und legen die passende Wortkarte an das Holz, bevor sie ankreuzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gruppen untersuchen drei Stellen, vergleichen an einer Bank Sitzfläche und Unterseite und erklären den Unterschied."
+     }
     ]
    },
    {
@@ -207,7 +242,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Gleich kommt Herr oder Frau … Jede Gruppe stellt eine Frage.“\nSammelt Beispiele: Wann? Womit? Was machen Sie vorher?\nLässt jede Gruppe eine Frage aufschreiben und vorlesen.\nVerteilt für Basis die Fragekarte: „Wann streichen Sie die Bank?“",
+    "lehrer": "Sagt: „Gleich besucht uns unser Hausmeister oder unsere Hausmeisterin. Jede Gruppe stellt eine Frage.“\nSammelt Fragewörter: Wann? Womit? Was zuerst?\nLässt jede Gruppe eine Frage aufschreiben und vorlesen.\nGibt unsicheren Gruppen eine Fragekarte.",
     "kinder": "Überlegen, was sie wissen wollen.\nEinigen sich auf eine Frage und üben sie.\nPrüfen, ob zwei Gruppen dieselbe Frage haben, und ändern eine.",
     "medien": [
      {
@@ -215,8 +250,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Fragekarte"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten"
      }
     ],
     "kommentar": "Eigene Fragen machen das Gespräch zum Werkzeug, um etwas zu erfahren. Die Fragekarte gibt unsicheren Gruppen Halt."
@@ -265,7 +301,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Lageplan, Klebepunkte grün, gelb, rot, je Gruppe 1 Karte A6"
+      "name": "Lageplan, Klebepunkte grün, gelb, rot"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzkarten"
      },
      {
       "typ": "blatt",
@@ -303,14 +344,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die zwei Holzstücke, Pflegekarte"
+      "name": "die zwei Holzstücke, die Pflegekarte"
      }
     ],
     "kommentar": "Die neue Lage prüft, ob die Kinder die Beobachtung auf eine Entscheidung übertragen."
    }
   ],
-  "material": "Lehrkraft: 1 graues und 1 lackiertes Holzstück (ohne Splitter), Wortkarten glatt, rau, grau, glänzt, stumpf, Fragekarte „Wann streichen Sie die Bank?“, Lageplan der Schule groß, Klebepunkte grün, gelb und rot, 6 Karten A6 mit „Diese Stelle braucht Hilfe, weil …“\nJe Vierergruppe (6): Forscherbogen, 1 weißes Stofftuch oder Küchenpapier, 2 Wachsstifte, 3 Blätter Papier, Klemmbrett, 1 Wortkartensatz\nOrganisation: Hausmeisterin oder Hausmeister vorher einladen und Zeit absprechen, Orte mit Holz auf dem Gelände vorher anschauen und splittrige Stellen ausschließen. Ohne Gast holt die Lehrkraft die Antworten vorher ein und liest sie vor.",
-  "notizen": "Didaktischer Schwerpunkt\n– Holz draußen und an viel benutzten Stellen verändert sich ohne Schutz. Es wird grau, rau oder fleckig.\n– Kein eigenes Werkstück: Die Kinder untersuchen Holz, das es schon gibt.\nAmpelregel\n– Grün: glatt und Schutz heil. Gelb: kleine Stellen ohne Schutz. Rot: grau, rau oder viel Schutz ab.\nRollen\n– Fühlhand streicht sanft, Tuch wischt, Abrieb reibt mit dem Wachsstift über Papier auf dem Holz, Ankreuzen kreist ein. Bei jeder Stelle wandern die Rollen weiter.\nDifferenzierung\n– Basis: zwei Fundstellen, Wortkarten zum Anlegen, Fragekarte.\n– Erweitert: drei Fundstellen, Erklärung zu Sitzfläche und Unterseite, Nachfrage im Gespräch.\n– Sprache: Fachwörter vom Gast an die Tafel schreiben und mit Gegenstand zeigen.\nSicherheit\n– Nur im abgesprochenen Bereich, immer in Sichtweite, Abstand zu Toren und Straßen.\n– Keine Stellen mit Splittern oder Nägeln berühren. Bei Splitter Kind zur Lehrkraft.\n– Kein Holz mit frischer Farbe anfassen.\nWenn die Zeit knapp wird\n– Jede Gruppe untersucht zwei Stellen.\n– Die Pflegekarte entsteht ohne Vorträge, nur mit Punkten und Sätzen.",
+  "material": "Lehrkraft: 1 graues und 1 lackiertes Holzstück ohne Splitter, großer Lageplan der Schule, Klebepunkte grün, gelb und rot, 1 Stuhl für den Gast\nJe Vierergruppe (6): 1 weißes Stofftuch oder Küchenpapier, 2 Wachsstifte, 3 Blätter Papier, 1 Klemmbrett",
+  "notizen": "Plan B\n– Regen oder Frost: Holz im Schulhaus untersuchen, zum Beispiel Türen, Geländer und Möbel.\n– Kein Gast: Die Lehrkraft liest die vorher erfragten Antworten vor.\n– Zeit knapp: zwei Stellen je Gruppe, Pflegekarte ohne Vorstellrunde.\n\nErwartete Ergebnisse\n– Draußen oft grau, rau oder abgeblättert. Unterseiten meist besser erhalten.\n\nSicherheit\n– Nur im abgesprochenen Bereich, immer in Sichtweite, Abstand zu Toren und Straßen.\n– Keine Stellen mit Splittern oder Nägeln berühren. Splitter versorgt die Lehrkraft.\n– Kein Holz mit frischer Farbe anfassen.\n\nOrganisation\n– Ampel: grün heil, gelb kleine Stellen ohne Schutz, rot grau, rau oder viel Schutz ab.\n– Die Rollen wandern bei jeder Stelle weiter.",
   "sachanalyse": "Holz und Wetter\n– Holz kann quellen und schwinden, wenn sich die Feuchte ändert. Draußen führen Klimaschwankungen zu Rissen und Verformungen [[urwfho]]\nSchutzschicht\n– Vor dem Streichen wird Holz leicht angefeuchtet, getrocknet und nochmals geschliffen [[lihhwz]]\n– Für den Holzcharakter eignen sich Leinöl, Wachs oder farbloser Acryllack auf Wasserbasis [[lihhwz]]\n– Zur Bearbeitung der Oberfläche gehören Schleifen, Entgraten und Beschichten [[swk 28, 29]]\n– Beschichtet wird zum Beispiel mit Farbe am Pinsel oder mit Wachs im Lappen [[swk 28, 29]]\nAchtung bei Ölen\n– Lappen mit Leinöl können sich selbst entzünden [[lihhwz]]\n– Ölgetränkte Lappen gehören in nicht brennbare, verschlossene Behälter mit Deckel [[komnet]]",
   "lernvoraussetzungen": "Die Kinder kennen Bänke, Zäune und Türen aus ihrer Umgebung und haben schon einmal Farbe abblättern sehen. Sie arbeiten in Vierergruppen mit Rollen.",
   "lv": {
@@ -386,7 +427,178 @@
    "Die Schülerinnen und Schüler können in der Vierergruppe mit dem Forscherbogen sorgfältig mindestens drei Holzstellen untersuchen.",
    "Die Schülerinnen und Schüler können im Gespräch mit dem Hausmeister mit verständlichen, selbst überlegten Fragen Auskünfte zur Holzpflege erfragen.",
    "Die Schülerinnen und Schüler können an der Pflegekarte der Schule nachvollziehbar eine Ampelfarbe für die Fundstelle begründen."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Hausmeisterin oder Hausmeister einladen, Zeit und Wortlaut der Bitte absprechen. Ohne Gast die Antworten vorher erfragen und die Bitte im eigenen Namen stellen.",
+    "tage": 14
+   },
+   {
+    "t": "Holzstellen auf dem Gelände ansehen, splittrige Stellen und frische Anstriche ausschließen, sechs Orte festlegen",
+    "tage": 3
+   },
+   {
+    "t": "Ein graues und ein lackiertes Holzstück ohne Splitter besorgen",
+    "tage": 3
+   },
+   {
+    "t": "Forscherbögen kopieren, Karten drucken, Lageplan groß zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Wetter prüfen und Klemmbretter richten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fühlhand",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Tuch",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "Abrieb",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Ankreuzen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "glatt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rau",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "grau",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "glänzt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "stumpf",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Wann streichen Sie die Bank?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Womit streichen Sie?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was machen Sie vor dem Streichen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfang zur Pflegekarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Diese Stelle braucht Hilfe, weil …",
+      "r": "",
+      "bild": "",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Bitte um Hilfe (vorher absprechen)",
+    "art": "text",
+    "text": "Liebe Klasse,\nan unserer Schule gibt es viel Holz.\nIch schaffe nicht alles auf einmal.\nFindet ihr heraus, welches Holz mich zuerst braucht?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was zuerst?",
+   "min": 6,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Der Hausmeister schafft diese Woche nur eine Stelle. Welche soll es sein?“\nLässt jede Gruppe eine Stelle auf dem Plan vorschlagen und einen Grund nennen.\nFragt: „Wo sitzen oder fassen viele Kinder? Wo wird es nach jedem Regen schlimmer?“",
+   "kinder": "Beraten kurz, zeigen auf einen Punkt und sagen: „Zuerst die Bank am Tor, weil sie rot ist und viele darauf sitzen.“\nVergleichen die Gründe und einigen sich.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Pflegekarte mit den Punkten"
+    }
+   ],
+   "kommentar": "Aus sechs Urteilen wird eine Entscheidung, für die ein Grund nötig ist. Die Reserve lohnt sich, wenn mehrere Punkte rot oder gelb sind. Ohne sie ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "An den Holzstellen der Schule lässt sich sehen, was Wetter und Benutzung mit einem Werkstoff machen, wenn sein Schutz fehlt. Dasselbe Hinschauen passt auf Zäune, Haustüren oder Spielgeräte zu Hause. Der Forscherbogen steht für jedes geordnete Prüfen nach festen Merkmalen.",
+   "gegenwart": "Die Kinder sitzen auf Bänken, lehnen an Zäunen und öffnen Türen aus Holz, ohne auf die Oberfläche zu achten. Abgeblätterte Farbe und graue Bretter kennen sie. Wer sich darum kümmert, wissen viele nicht.",
+   "zukunft": "Wer gesehen hat, wie ungeschütztes Holz altert, hat später einen Grund, eigene Werkstücke zu schleifen und zu beschichten. Befragen, Beurteilen und Begründen braucht jede spätere Erkundung, auch in anderen Fächern.",
+   "struktur": "Drei Beobachtungen gehören zusammen: wie sich die Stelle anfühlt, wie sie aussieht und ob der Schutz noch da ist. Ursache sind Wetter und Benutzung. Folge ist die Ampelfarbe und damit die Frage, was getan werden muss und wer es tut.",
+   "zugang": "Eine Bitte um Hilfe macht aus Holz an der Schule eine Aufgabe, die jemanden etwas angeht. Zwei Hölzer zum Anfassen zeigen sofort den Unterschied, nach dem gesucht wird. Draußen untersuchen die Kinder echte Stellen mit Hand, Tuch und Stift, und der Gast gibt Antworten, die kein Bogen enthält.",
+   "reduktion": "Holzarten, Pilze und Holzschutzmittel bleiben weg. Beurteilt wird nur mit drei Farben nach dem Augenschein, was keine fachliche Prüfung ersetzt. „Grau und rau heißt: Der Schutz fehlt“ ist als Regel für die Schulbank ausreichend, obwohl manches Holz absichtlich unbehandelt vergraut.",
+   "methodik": "Die Rollen werden drinnen geübt, weil draußen schlecht erklärt werden kann. Die Fragen entstehen nach der Expedition, weil die Kinder dann etwas wissen wollen. Ein Film über Holzpflege läge näher, hätte aber mit der eigenen Schule nichts zu tun.",
+   "diff": "Alle untersuchen, fragen und kleben einen Punkt. Basis prüft zwei Stellen mit Wortkarten und fragt von der Fragekarte. Erweitert prüft drei Stellen, vergleicht Ober- und Unterseite und stellt eine Nachfrage. Die Lehrkraft entscheidet nach dem ersten Bogeneintrag, wer die Wortkarten braucht.",
+   "schwierig": "Alles sieht gleich gut aus: Unterseiten, Kanten und Beine prüfen lassen, Grün ist auch ein Ergebnis. Gruppen streiten um die Farbe: die Ampelregel vorlesen und auf die Fundstelle zurückgehen. Der Gast nutzt schwere Wörter: nachfragen und am Holzstück zeigen."
+  }
  },
  "blaetter": [
   {

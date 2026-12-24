@@ -210,8 +210,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt die fertige Figur und lässt die Libelle aus der Hülle steigen.\nErklärt in drei Schritten mit Bildzeichen: Flügel ausschneiden, unter den Körper kleben, Hülle wie eine Larve anmalen.\nSteckt am Ende mit jedem Kind die Libelle mit nach hinten gefalteten Flügeln in die Hülle.\nFragt leise: „Was ist mit der Haut, wenn die Libelle weg ist?“",
-    "kinder": "Schneiden die zwei Flügel aus.\nKleben sie auf den Körper am Trinkhalm.\nMalen auf die braune Hülle Augen und sechs Beine.\nSchieben die Libelle hoch und falten die Flügel auseinander.\nWer fertig ist, spielt die Verwandlung dem Nachbarkind vor.",
+    "lehrer": "Zeigt die fertige Figur und lässt die Libelle aus der Hülle steigen.\nErklärt in drei Schritten mit Bildzeichen: zwei lange Flügelstreifen ausschneiden, quer unter den Körper kleben, Hülle wie eine Larve anmalen.\nSteckt am Ende mit jedem Kind die Libelle mit nach hinten gefalteten Flügeln in die Hülle.\nFragt leise: „Was ist mit der Haut, wenn die Libelle weg ist?“\nZeigt an der Figur: „Links zwei, rechts zwei. Eine Libelle hat vier Flügel.“",
+    "kinder": "Schneiden die zwei langen Flügelstreifen aus.\nKleben sie quer unter den Körper am Trinkhalm und zählen: vier Flügel.\nMalen auf die braune Hülle Augen und sechs Beine.\nSchieben die Libelle hoch und falten die Flügel auseinander.\nWer fertig ist, spielt die Verwandlung dem Nachbarkind vor.",
     "medien": [
      {
       "typ": "frei",
@@ -265,7 +265,7 @@
      3,
      4
     ],
-    "lehrer": "Lässt Partner sich gegenseitig die Figur zeigen und erzählen.\nHält die leere Hülle hoch: „Jemand findet so etwas am Teich. Was ist passiert?“\nZeigt das Bild der Libelle am Halm: „Die frisch geschlüpfte Libelle kann noch nicht fliegen. Was braucht sie von uns?“\nSagt die Regel: „Libellen sind geschützt. Wir schauen mit Abstand. Libellen stechen nicht.“",
+    "lehrer": "Lässt Partner sich gegenseitig die Figur zeigen und erzählen.\nHält die leere Hülle hoch: „Jemand findet so etwas am Teich. Was ist passiert?“\nZeigt das Bild der Libelle am Halm: „Stellt euch vor, sie ist gerade erst geschlüpft. Sie kann noch nicht gleich losfliegen. Was braucht sie von uns?“\nSagt die Regel: „Libellen sind geschützt. Wir schauen mit Abstand. Libellen stechen nicht.“",
     "kinder": "Erzählen mit „vorher“ und „nachher“.\nAntworten: „Da ist eine Libelle geschlüpft, sie ist weggeflogen.“\nSagen: „Ruhe“, „nicht anfassen“.\nSprechen die Regel nach: „Ich schaue nur.“",
     "medien": [
      {
@@ -281,9 +281,9 @@
     "kommentar": "Die leere Haut wird zum Indiz, das die Kinder später draußen wiedererkennen können. Die Regel nimmt zugleich die Angst vor dem Tier."
    }
   ],
-  "sachanalyse": "Libellen leben zweimal verschieden\n– Libellen jagen in beiden Lebensabschnitten, als Larve wie als fliegendes Tier [[tpw 212–215]]\n– Die Larven der Kleinlibellen haben am Hinterleib drei Anhänge wie Blättchen, mit denen sie atmen [[tpw 212–215]]\n– Libellen setzen sich immer wieder auf Sitzwarten wie Schilfstängel, dort lassen sie sich gut beobachten [[tpw 47–48]] [[tpw 212–221]]\nBeobachten und schonen\n– Alle heimischen Libellenarten sind geschützt, man beobachtet sie nur aus sicherer Entfernung [[tpw 48]]\n– Wassertiere sind meist weich und verletzlich, darum wird nur kurz beobachtet und am Fangort freigelassen [[tpw 47–49]]\n– Von geschlüpften Insekten bleiben leere Larvenhäute zurück, am Bachufer findet man sie etwa von Steinfliegen [[tpw 222–223]]\nWas Kinder mitbringen\n– Manche Kinder halten harmlose Libellen für sehr gefährlich, was die Freude an Unterricht draußen dämpfen kann [[schrenk18 93]]",
+  "sachanalyse": "Libellen leben zweimal verschieden\n– Die Larven der Libellen leben im Wasser, die erwachsenen Tiere fliegen [[tpw 152–241]]\n– Libellen jagen in beiden Lebensabschnitten, als Larve wie als fliegendes Tier [[tpw 212–215]]\n– Die Larven der Kleinlibellen haben am Hinterleib drei Anhänge wie Blättchen, mit denen sie atmen [[tpw 212–215]]\n– Libellen setzen sich immer wieder auf Sitzwarten wie Schilfstängel, dort lassen sie sich gut beobachten [[tpw 47–48]] [[tpw 212–221]]\nBeobachten und schonen\n– Alle heimischen Libellenarten sind geschützt, man beobachtet sie nur aus sicherer Entfernung [[tpw 48]]\n– Wassertiere sind meist weich und verletzlich, darum wird nur kurz beobachtet und am Fangort freigelassen [[tpw 47–49]]\n– Von geschlüpften Insekten bleiben leere Larvenhäute zurück, am Bachufer findet man sie etwa von Steinfliegen [[tpw 222–223]]\nWas Kinder mitbringen\n– Manche Kinder halten harmlose Libellen für sehr gefährlich, was die Freude an Unterricht draußen dämpfen kann [[schrenk18 93]]",
   "material": "Je Kind: 1 Trinkhalm aus Papier, 1 Streifen buntes Tonpapier als Körper (etwa 10 mal 1,5 cm), 1 braune Papierhülle (etwa 6 cm breit und 9 cm hoch, oben und unten offen, an den Seiten geklebt), Schere, Kleber, Buntstifte\n2 fertige Figuren zum Zeigen, 6 Blätter A4 für die Bühne, freie Ecke mit 3 bis 4 Tischen als Verstecke",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Tier in seinem Lebenslauf: Larve im Wasser, Schlupf am Halm, Libelle in der Luft. Atmung und Strömung kommen nicht vor.\n– Wird nach der Dauer gefragt: Bei manchen Libellen lebt die Larve ein Jahr oder länger im Wasser, die fliegende Libelle nur wenige Wochen.\n– Das Wort „Larve“ wird gesprochen, nicht geschrieben.\nDifferenzierung\n– Basis: mitspielen, Wörter „vorher, nachher“, vorgeschnittene Flügel.\n– Erweitert: Bewegungen ansagen, die leere Haut deuten, Bühne malen.\n– Alle spielen, ordnen und bauen.\nWenn die Zeit knapp wird\n– Flügel vorgeschnitten austeilen.",
+  "notizen": "Erwartete Ergebnisse\n– Reihe: Wasser, Halm, Luft. Die leere Haut bleibt am Halm.\n– Fragen Kinder nach der Dauer: Bei manchen Libellen lebt die Larve ein Jahr oder länger im Wasser, die fliegende Libelle nur wenige Wochen.\nPlan B\n– Zeit knapp: Flügel vorgeschnitten austeilen.\n– Kein Platz zum Klettern: Die Mitmachgeschichte am Stuhl spielen.\nSicherheit\n– Scheren nur am Platz benutzen. Beim Spielen Tischkanten beachten.\nOrganisation\n– Das Wort „Larve“ wird gesprochen, nicht geschrieben.",
   "lernvoraussetzungen": "Die Kinder kennen Tiere am Teich aus Bilderbüchern oder Spaziergängen. Mit der Schere auf einer Linie schneiden können die meisten. Lesen ist nicht nötig.",
   "lv": {
    "vw": [
@@ -399,7 +399,7 @@
      {
       "v": "Halm",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M30 96V6\"/%3E%3Cpath d=\"M38 92q18-4 40 4\"/%3E%3Cpath d=\"M31 56c14-2 16 8 14 26l-8-2M31 62l-9 6M31 74l-9 6\"/%3E%3Ccircle cx=\"37\" cy=\"30\" r=\"6\"/%3E%3Cpath d=\"M38 36q4 14 16 32M42 40q24 0 28 26M41 45q14 12 12 28\"/%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 96V6'/><path d='M36 70q-16-4-20-22M36 84q14-4 18-18'/><ellipse cx='52' cy='50' rx='9' ry='20'/><circle cx='52' cy='23' r='8'/><path d='M45 38l-9-4M44 52l-8 2M45 64l-9 6M59 38l12-8M61 52h13M59 64l12 9'/><path d='M52 34v22' stroke-dasharray='4 5'/></svg>"
      },
      {
       "v": "Luft",
@@ -423,9 +423,9 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Flügel: ausschneiden",
+      "v": "Flügel",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cellipse cx=\"50\" cy=\"28\" rx=\"46\" ry=\"14\"/%3E%3Cellipse cx=\"50\" cy=\"72\" rx=\"46\" ry=\"14\"/%3E%3Cpath d=\"M8 28h84M8 72h84\" stroke-width=\"1\"/%3E%3C/svg%3E",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 36' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='50' cy='9' rx='48' ry='7.5'/><ellipse cx='50' cy='27' rx='48' ry='7.5'/><path d='M6 9h88M6 27h88' stroke-width='1'/></svg>",
       "n": 24
      }
     ]
@@ -461,7 +461,45 @@
    "Der Schüler kann mit drei Bildkarten zu zweit in der richtigen Reihenfolge die Bilder Wasser, Halm und Luft ordnen.",
    "Der Schüler kann mit der eigenen Strohhalmfigur in eigenen Worten erklären, wie aus der Larve eine Libelle wird.",
    "Der Schüler kann in der Reflexion mit einem Grund eine Regel, wie man Libellen schont, nennen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wasser, Luft oder beides?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt Sätze: „Ich lauere unter Wasser.“ „Ich habe Flügel.“ „Ich atme mit Blättchen hinten am Körper.“ „Ich sitze auf einem Halm und fliege los.“ „Ich jage andere Tiere.“\nVereinbart vorher: ducken für die Larve, Arme ausbreiten für die Libelle, klatschen, wenn beide gemeint sind.",
+   "kinder": "Hören, entscheiden und zeigen mit dem Körper.\nBegründen beim Jagen: „Die Larve jagt und die Libelle auch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "freie Fläche"
+    }
+   ],
+   "kommentar": "Die Kinder trennen die beiden Lebensabschnitte und finden eine Gemeinsamkeit: Beide jagen. Lohnt sich, wenn alle Figuren früh fertig sind. Für das Ziel wird die Reserve nicht gebraucht."
+  },
+  "dida": {
+   "exemplar": "An der Libelle lässt sich sehen, dass ein Tier im Laufe seines Lebens ganz anders aussehen und an einem anderen Ort leben kann. Diese Einsicht hilft später bei Frosch, Schmetterling und Mücke. Die Libelle eignet sich, weil Wasser, Halm und Luft drei gut sichtbare Stationen sind.",
+   "gegenwart": "Libellen sehen die Kinder im Sommer am Gartenteich oder im Park, manche erschrecken vor ihnen. Dass dieses fliegende Tier vorher unter Wasser gelebt hat, ahnen sie nicht.",
+   "zukunft": "In Klasse 2 bis 4 werden Lebenszyklen beobachtet und dokumentiert, etwa bei Frosch oder Schmetterling. Die Wörter Larve und schlüpfen und die Vorstellung „dasselbe Tier, andere Gestalt“ sind dafür die Grundlage.",
+   "struktur": "Ein Tier durchläuft nacheinander zwei Lebensweisen. Die Larve lebt und jagt im Wasser, klettert zum Schlüpfen an einem Halm heraus, häutet sich und wird zum fliegenden Tier. Die leere Haut verbindet beide Teile und beweist, dass es dasselbe Tier war.",
+   "zugang": "Zwei Bilder, die nicht zusammenzupassen scheinen, erzeugen die Frage. Im Spiel wird jedes Kind selbst zur Larve und erlebt die Reihenfolge als eigene Bewegungen. Die Figur mit der leeren Hülle zeigt das Unsichtbare: Etwas kommt aus der Haut heraus.",
+   "bildung": "Die Kinder erfahren, dass Lebewesen sich entwickeln und dabei Schutz und Ruhe brauchen. Über sich selbst erfahren sie, dass sie vor einem fremden Tier nicht weglaufen müssen, sondern es mit Abstand anschauen können.",
+   "reduktion": "Aus der Entwicklung sind drei Stationen gewählt. Eiablage, Paarung, die vielen Häutungen im Einzelnen und Artunterschiede bleiben weg. „Die Haut wird zu eng“ erklärt das Häuten kindgemäß und bleibt richtig, weil die feste Haut nicht mitwächst.",
+   "lernaufgabe": "„Baue deine Libelle und zeige, wie sie aus der Larve schlüpft. Erzähle dazu vorher und nachher.“ Beim Bauen muss das Kind entscheiden, was in der Hülle steckt und was zurückbleibt. Mit der fertigen Figur kann es die Verwandlung jederzeit selbst vorführen und erzählen.",
+   "methodik": "Zuerst spielen, dann Bilder legen, dann bauen: vom eigenen Körper zum Bild und zum Modell. Ein Film wäre genauer, liefe aber an den Kindern vorbei. Gelesen wird nichts, die Bildkarten werden gesprochen geordnet und geben jedem Paar einen Sprechanlass.",
+   "diff": "Alle spielen, ordnen und bauen. Basis macht die Bewegungen nach, bekommt vorgeschnittene Flügel und spricht „vorher“ und „nachher“. Erweitert sagt die Schritte an, schneidet selbst und deutet die leere Haut. Entschieden wird im Spiel: Wer den nächsten Schritt schon ansagt, bekommt die erweiterte Aufgabe.",
+   "schwierig": "Kinder halten Larve und Libelle für zwei Tiere: die Figur aus der Hülle schieben und fragen, wer jetzt draußen ist. Beim Schneiden reißen die Flügel: Ersatzflügel bereitlegen. Angst vor Libellen: ernst nehmen, sagen, dass sie nicht stechen, und das Bild nur so nah zeigen, wie das Kind mag.",
+   "momente": "Im Spiel zeigt sich, wer nach dem Klettern still wartet und weiß, was folgt. Beim Legen verrät der Satz zum Halmbild, ob das Kind das Schlüpfen dort verortet. Beim Vorführen der Figur wird hörbar, ob es „daraus wird“ sagt oder von zwei Tieren spricht."
+  }
  },
  "blaetter": []
 }

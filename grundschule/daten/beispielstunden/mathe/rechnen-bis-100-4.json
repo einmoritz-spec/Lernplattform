@@ -130,8 +130,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Schreibt 47 + 29, 52 + 36 und 71 − 68 an: „Rechnet noch nicht. Was fällt euch an den Zahlen auf?“\nGibt 30 Sekunden allein, dann eine Minute zu zweit.\nSammelt Merkmale und schreibt sie als Wortspeicher an: nah am Zehner, ohne neuen Zehner, liegen nah beieinander.\nFragt: „Was heißt es, wenn ein Rechenweg geschickt ist?“",
-    "kinder": "Schauen allein, dann sprechen sie zu zweit.\nNennen: „29 ist fast 30.“ „Bei 52 + 36 geht kein Zehner über.“ „71 und 68 liegen ganz nah.“\nAntworten: „Wenn man wenige Schritte braucht und sich nicht vertut.“",
+    "lehrer": "Schreibt 47 + 29, 52 + 36 und 71 − 68 an: „Rechnet noch nicht. Was fällt euch an den Zahlen auf?“\nGibt 30 Sekunden allein, dann eine Minute zu zweit.\nSammelt Merkmale und schreibt sie als Wortspeicher an: nah am Zehner, ohne neuen Zehner, liegen nah beieinander.\nFragt: „Was heißt es, wenn ein Rechenweg geschickt ist?“\nSagt das Ziel: „Heute beratet ihr, welcher Weg sich bei welchen Zahlen lohnt.“",
+    "kinder": "Schauen allein, dann sprechen sie zu zweit.\nNennen: „29 ist fast 30.“ „Bei 52 + 36 geht kein Zehner über.“ „71 und 68 liegen ganz nah.“\nAntworten: „Wenn man wenige Schritte braucht und sich nicht vertut.“\nHören den Auftrag für heute.",
     "medien": [
      {
       "typ": "karten",
@@ -188,7 +188,7 @@
     "auftrag": [
      "15 Minuten",
      "Sortiert die Karten und schreibt euren Beipackzettel.",
-     "In der Dreiergruppe: eine liest vor, eine rechnet zur Probe, eine schreibt",
+     "In der Dreiergruppe: ein Kind liest vor, eines rechnet zur Probe, eines schreibt",
      "Beispielkarte, Wortspeicher",
      "Fertig, wenn alle Karten liegen und zwei eigene Aufgaben stehen.",
      "Vergleich mit der zweiten Gruppe des gleichen Weges",
@@ -300,9 +300,9 @@
     "kommentar": "Drei Aufgaben ohne Rechnen zeigen, ob der Blick auf die Zahlen vor dem Weg steht."
    }
   ],
-  "material": "8 Dreiergruppen: je 1 Satz Aufgabenkarten, 1 Beispielkarte, 1 Beipackzettel, 2 Stapelschilder, Stifte\n4 A3-Bögen und 8 Filzstifte für die Streitfälle",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Erst die Zahlen ansehen, dann den Weg wählen. Die Ergebnisse sind zweitrangig.\n– Ergänzen ist nur bei Minus möglich. Diese Entdeckung darf die Ergänzen-Gruppe selbst machen.\n– Die Wege sind aus Klasse 2 bekannt. Neu ist das Bewerten.\nErwartete Zuordnung (Vorschlag, andere Begründungen gelten)\n– Hilfsaufgabe: 46 + 29, 57 + 19, 63 − 28, 65 + 28. Ergänzen: 71 − 68, 83 − 79, 54 − 49.\n– Stellenweise: 52 + 36, 34 + 25, 78 − 35, 38 + 45. Schrittweise: fast immer möglich, besonders bei 92 − 47.\nDifferenzierung\n– Basis: sechs Karten und Beispielkarte, ein Merkmal nennen.\n– Erweitert: alle zwölf Karten, eine Aufgabe mit drei gleich guten Wegen, Gegenbeispiel beim Streitfall.\nWenn die Zeit knapp wird\n– Nur den Streitfall 64 − 39 führen, die Sprechstunde auf einen Patienten kürzen.\nWenn Gruppen früher fertig sind\n– Sie erfinden eine Aufgabe, bei der stellenweise in die Falle führt.",
-  "sachanalyse": "Auswählen statt nur rechnen\n– Zahlen- und Aufgabenblick heißt, zu entscheiden, ob sich eine Strategie für die Zahlen einer Aufgabe eignet [[pkarsv 42]]\n– Aufgaben können nach ihrer Eignung für Strategien sortiert werden, ohne sie auszurechnen [[pkarsv 42]]\n– Aufgaben werden den Strategien begründet zugeordnet, zunächst ohne sie auszurechnen [[pkahap 4]]\nDie Hauptstrategien\n– Beim halbschriftlichen Rechnen wird eine Aufgabe in leichtere Teilaufgaben zerlegt, ohne dass ein Weg vorgeschrieben ist [[pkahah 1]] [[pkahsh 1]]\n– Liegen Minuend und Subtrahend nah beieinander, ist additives Ergänzen einfacher [[pkahah 1]] [[pkahsh 1]]\n– Beim stellenweisen Minusrechnen gibt es Probleme, wenn eine Stelle im Minuenden kleiner ist als im Subtrahenden [[pkahah 1]] [[pkahsh 1]]\nGespräch und Unterschiede\n– In der Mathekonferenz werden Vor- und Nachteile verschiedener Rechenwege besprochen [[pkarsv 43]] [[pkahap 2]]\n– Die Kinder sollen vorteilhafte Rechenwege auswählen und das begründen [[pkaw100hs]] [[pkaw100ha]]\n– Mit angepasstem Zahlraum lässt sich diese Arbeit auch im 3. Schuljahr führen [[pkahap 1]]",
+  "material": "8 Dreiergruppen: je 1 Satz Aufgabenkarten, 1 Satz Beispielkarten, 2 Stapelschilder, 1 Beipackzettel (A4), Stifte\n4 A3-Bögen und 8 Filzstifte für die Streitfälle",
+  "notizen": "Plan B\n– Wird die Zeit knapp, nur den Streitfall 64 − 39 führen und die Sprechstunde auf einen Patienten kürzen.\n– Kennt die Klasse das Ergänzen nicht sicher, die Ergänzen-Gruppe zuerst die Beispielkarte am Rechenstrich nachzeichnen lassen.\nErwartete Ergebnisse (andere Begründungen gelten)\n– Hilfsaufgabe: 46 + 29, 57 + 19, 63 − 28, 65 + 28. Ergänzen: 71 − 68, 83 − 79, 54 − 49.\n– Stellenweise: 52 + 36, 34 + 25, 78 − 35, 38 + 45. Schrittweise geht fast immer, besonders bei 92 − 47.\n– 64 − 39 = 25, 85 − 43 = 42.\nOrganisation\n– Früh fertige Gruppen suchen eine Aufgabe, bei der das stellenweise Rechnen in eine Falle führt.",
+  "sachanalyse": "Auswählen statt nur rechnen\n– Zahlen- und Aufgabenblick heißt, zu entscheiden, ob sich eine Strategie für die Zahlen einer Aufgabe eignet [[pkarsv 42]]\n– Aufgaben können nach ihrer Eignung für Strategien sortiert werden, ohne sie auszurechnen [[pkarsv 42]]\n– Aufgaben werden den Strategien begründet zugeordnet, zunächst ohne sie auszurechnen [[pkahap 4]]\nDie Hauptstrategien\n– Beim halbschriftlichen Rechnen wird eine Aufgabe in leichtere Teilaufgaben zerlegt, ohne dass ein Weg vorgeschrieben ist [[pkahah 1]] [[pkahsh 1]]\n– Liegen Minuend und Subtrahend nah beieinander, ist additives Ergänzen einfacher [[pkahah 1]] [[pkahsh 1]]\n– Beim stellenweisen Minusrechnen können Probleme auftreten, wenn eine Stelle im Minuenden kleiner ist als im Subtrahenden [[pkahah 1]] [[pkahsh 1]]\nGespräch und Unterschiede\n– In der Mathekonferenz werden Vor- und Nachteile verschiedener Rechenwege besprochen [[pkarsv 43]] [[pkahap 2]]\n– Die Kinder sollen vorteilhafte Rechenwege auswählen und das begründen [[pkaw100hs]] [[pkaw100ha]]\n– Mit angepasstem Zahlraum lässt sich diese Arbeit auch im 3. Schuljahr führen [[pkahap 1]]",
   "lernvoraussetzungen": "Die Kinder kennen Hilfsaufgabe, schrittweises und stellenweises Rechnen und das Ergänzen aus dem Unterricht. Sie addieren und subtrahieren bis 100 mündlich oder mit Notizen und zeichnen am Rechenstrich.",
   "lv": {
    "vw": [
@@ -507,7 +507,42 @@
     "art": "text",
     "text": "Nicht rechnen, erst schauen\n\nWortspeicher: nah am Zehner · ohne neuen Zehner · nah beieinander · Einer oben kleiner\n\nStreitfälle: 64 − 39 = 25 · 85 − 43 = 42"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Kniff für die Beratung",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt 63 − 28 an: „Macht aus der Aufgabe eine leichtere, ohne das Ergebnis zu ändern. Ihr dürft beide Zahlen verändern.“\nFragt: „Warum bleibt das Ergebnis gleich?“ und lässt am Rechenstrich den Abstand zwischen 28 und 63 zeigen.",
+   "kinder": "Probieren zum Beispiel 65 − 30 und rechnen 35.\nZeigen am Rechenstrich, dass beide Enden um 2 nach rechts rücken und der Abstand gleich bleibt.\nPrüfen an 54 − 49 als 55 − 50.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Blatt Papier"
+    }
+   ],
+   "kommentar": "Lohnt sich für Gruppen, die ihre Beratung sicher führen. Es kommt ein weiterer Weg dazu, der wieder nur bei bestimmten Zahlen Vorteile bringt, und lässt sich sofort mit den eigenen Merkmalen beurteilen."
+  },
+  "dida": {
+   "exemplar": "Die zwölf Karten stehen für die Entscheidung, die vor jeder Rechnung fällt: Was sagen mir diese Zahlen? Nähe zum Zehner, fehlender Übergang und kleiner Abstand sind Merkmale, die auch bei Zahlen bis 1000 wiederkehren.",
+   "gegenwart": "Drittklässler haben mehrere Wege kennengelernt und nehmen oft trotzdem immer denselben, auch bei 71 − 68. Als Beratung müssen sie laut sagen, wann ihr Weg nicht taugt. Das Abraten fällt leichter, weil es eine Rolle ist und kein eigener Fehler.",
+   "zukunft": "Im Zahlenraum bis 1000 und später beim schriftlichen Rechnen lohnt sich vor jeder Aufgabe der Blick, ob Kopfrechnen schneller ist. Auch beim Überschlagen wählt man Zahlen danach, welche Rechnung einfach wird.",
+   "struktur": "Ein Rechenweg ist nicht an sich gut, sondern im Verhältnis zu den Zahlen. Hilfsaufgaben brauchen eine Zahl nah am Zehner, Ergänzen zwei nahe beieinanderliegende Zahlen, stellenweises Minus genug Einer oben. Schrittweise geht fast immer, ist aber nicht immer am kürzesten.",
+   "zugang": "Drei Aufgaben stehen an der Tafel, und niemand darf rechnen. Dadurch richtet sich der Blick auf die Ziffern. Die Frage, welche Beratung man schicken würde, macht aus den Wegen Angebote, die man vergleichen kann.",
+   "reduktion": "Verglichen werden vier bekannte Wege, Vereinfachen bleibt in der Stunde außen vor und kommt nur in der Reserve vor. „Lohnt sich“ wird an wenigen Schritten und wenigen Fehlerstellen gemessen. Eine richtige Zuordnung je Karte gibt es nicht, deshalb zählt die Begründung.",
+   "methodik": "Jede Gruppe vertritt nur einen Weg und prüft ihn an allen Karten, statt dass jedes Kind jede Aufgabe vierfach rechnet. Erst die Streitfälle bringen zwei Wege direkt gegeneinander, wenn jede Seite ihren sicher kennt. Die Sprechstunde verlangt am Ende ein Urteil über eine Aufgabe, die die Beratung nie gesehen hat.",
+   "diff": "Alle sortieren, begründen und beraten. Die Basis beginnt mit sechs Karten und der Beispielkarte, Erweitert nimmt alle zwölf und sucht eine Aufgabe mit drei gleich guten Wegen. Wer beim ersten Kartenpaar kein Merkmal nennt, bekommt den Wortspeicher in die Hand und zeigt darauf.",
+   "schwierig": "Gruppen rechnen alle Karten aus und kommen nicht zum Urteil: nur die erste Zahl nennen lassen, die auffällt. Sie legen alles auf „gern“, weil ihr Weg ja geht: nach der Zahl der Schritte fragen. Beim Stellenweisen rechnen sie 7 − 2 statt 2 − 7: an 92 − 47 die Einer mit Würfeln legen."
+  }
  },
  "blaetter": []
 }

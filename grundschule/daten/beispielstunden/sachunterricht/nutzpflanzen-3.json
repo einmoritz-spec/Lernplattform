@@ -33,7 +33,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "durch Zeigen auf „Saft“ oder „noch etwas“",
+     "basis": "durch Zeigen auf den Tropfen (nur Saft) oder das Fragezeichen (noch etwas)",
      "erw": "mit dem Satz „Ich glaube, da ist …, weil …“"
     }
    },
@@ -70,7 +70,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit Anfang und Ende an der richtigen Stelle",
+     "basis": "mit der ersten und der letzten Karte an der richtigen Stelle",
      "erw": "mit allen vier Karten und einem Satz je Karte"
     }
    },
@@ -109,8 +109,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Schneidet vor den Kindern eine rohe Kartoffel durch und drückt die Schnittfläche fest auf schwarzes Papier.\nWartet und hält das Papier hoch: „Was seht ihr?“\nFragt: „Ist in der Kartoffel nur Saft? Oder noch etwas?“\nMalt an die Tafel einen Tropfen und ein Fragezeichen. Jedes Kind zeigt auf eines.",
-    "kinder": "Schauen auf den feuchten Abdruck.\nSagen: „Es ist nass.“ „Es glänzt.“\nVermuten: „Nur Wasser.“ „Da ist noch Mehl.“\nZeigen auf Tropfen oder Fragezeichen.",
+    "lehrer": "Schneidet vor den Kindern eine rohe Kartoffel durch und drückt die Schnittfläche fest auf schwarzes Papier.\nWartet und hält das Papier hoch: „Was seht ihr?“\nMalt an die Tafel einen Tropfen und ein Fragezeichen und erklärt: „Tropfen heißt: nur Saft. Fragezeichen heißt: noch etwas.“\nFragt: „Was glaubt ihr?“ Jedes Kind zeigt auf eines.",
+    "kinder": "Schauen auf den feuchten Abdruck.\nSagen: „Es ist nass.“ „Es glänzt.“\nHören, was die Zeichen bedeuten.\nVermuten und zeigen: „Nur Wasser.“ „Da ist noch Mehl.“",
     "medien": [
      {
       "typ": "frei",
@@ -133,12 +133,12 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt das Tablett: Schüssel mit Wasser, Tuch, geriebene Kartoffel. Reibt eine halbe Kartoffel mit dem Reibschutz vor allen.\nMacht vor: Raspel ins Tuch, Tuch zu einem Säckchen drehen, ins Wasser tauchen und kneten.\nGibt jeder Gruppe das Tablett und sagt: „Jedes Kind knetet einmal und zählt bis 20.“\nGießt am Ende das milchige Wasser in das hohe Glas jeder Gruppe, das Möhrenwasser in das kleine.",
-    "kinder": "Schauen beim Reiben zu.\nFüllen die Raspel ins Tuch, halten es oben zu und kneten reihum im Wasser.\nBeobachten: „Das Wasser wird trüb.“ „Wie Milch.“\nWringen das Säckchen aus und legen es auf den Teller.",
+    "lehrer": "Zeigt das Tablett: Schüssel mit Wasser, Tuch, geriebene Kartoffel. Reibt eine halbe Kartoffel mit dem Reibschutz vor allen.\nHängt die vier Bilderkarten auf und liest sie vor.\nMacht vor: Raspel ins Tuch, Tuch zu einem Säckchen drehen, ins Wasser tauchen und kneten.\nSagt: „Jedes Kind knetet einmal und zählt bis 20.“\nGießt am Ende selbst das milchige Wasser aus der Schüssel in das hohe Glas jeder Gruppe, das Möhrenwasser in das kleine.",
+    "kinder": "Schauen beim Reiben zu.\nLesen die Bilder mit: Ins Tuch, kneten, weitergeben, warten.\nFüllen die Raspel ins Tuch, halten es oben zu und kneten reihum im Wasser.\nBeobachten: „Das Wasser wird trüb.“ „Wie Milch.“\nWringen das Säckchen aus und legen es auf den Teller.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe: Tablett, Schüssel mit 300 ml kaltem Wasser, Küchentuch, 2 geriebene Kartoffeln, hohes Glas, Teller"
+      "name": "je Gruppe: Tablett, Schüssel mit 300 ml kaltem Wasser, Küchentuch, 2 geriebene Kartoffeln, hohes Glas (0,5 Liter), Teller"
      },
      {
       "typ": "karten",
@@ -159,11 +159,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Das Kind knetet, hält das Säckchen und sagt, was es fühlt und sieht."
+      "t": "Knetet, hält das Säckchen und sagt, was es fühlt und sieht."
      },
      {
       "n": "Erweitert",
-      "t": "Zwei Kinder je Gruppe kneten zusätzlich geriebene Möhre in einem zweiten Tuch und einer kleinen Schale. Ihr Wasser kommt in das kleine Glas."
+      "t": "Zwei Kinder je Gruppe kneten zusätzlich geriebene Möhre in einem zweiten Tuch in der kleinen Schale."
      }
     ]
    },
@@ -180,9 +180,14 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt die Gläser auf die Fensterbank: „Jetzt nicht mehr anfassen. Wir warten.“\nErzählt kurz: „Aus einer gepflanzten Kartoffel wachsen Blätter. Unten in der Erde macht die Pflanze neue Knollen mit Vorrat.“\nGibt jedem Paar die vier Bildkarten: „Legt sie in die richtige Reihenfolge.“\nFragt: „Wozu braucht die Pflanze den Vorrat?“",
+    "lehrer": "Stellt die Gläser auf die Fensterbank: „Jetzt nicht mehr anfassen. Wir warten.“\nErzählt mit den Bildern den Weg der Kartoffel.\nGibt jedem Paar die vier Bildkarten: „Legt sie in die richtige Reihenfolge.“\nFragt einzelne Paare: „Wozu braucht die Pflanze den Vorrat?“",
     "kinder": "Lassen die Gläser stehen.\nHören zu.\nLegen die Karten: Setzkartoffel, Blätter, Blüte, neue Knollen.\nSagen: „Für die neuen Blätter.“ „Damit sie weiterwachsen kann.“",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext"
+     },
      {
       "typ": "karten",
       "ref": "k1",
@@ -229,31 +234,28 @@
      2,
      4
     ],
-    "lehrer": "Gießt an jedem Tisch das Wasser langsam in die Schüssel ab. Das weiße Pulver bleibt am Boden.\nFragt: „Was ist das? Wo kommt es her?“ Nennt das Wort Stärke.\nLässt jedes Kind mit dem Finger fühlen. Gibt eine Prise trockene Kartoffelstärke zwischen die Finger: „Hörst du es?“\nZeigt das Möhrenglas daneben.\nZeigt den fertigen Kleister: „Den habe ich heute früh aus so einem Pulver gerührt.“ Jedes Kind klebt damit sein Kartoffelbild.",
-    "kinder": "Schauen beim Abgießen genau hin.\nSagen: „Ganz weiß!“ „Es ist fest und glatt.“\nReiben trockene Stärke: „Es knirscht.“\nVergleichen: Im Möhrenglas liegt kaum Weißes.\nKleben das Bild auf ein Blatt und malen ein Glas mit weißem Boden dazu.",
+    "lehrer": "Gießt an jedem Tisch das Wasser langsam in die Schüssel ab. Das weiße Pulver bleibt am Boden.\nFragt: „Was ist das? Wo kommt es her?“ Nennt das Wort Stärke.\nLässt jedes Kind mit dem Finger fühlen. Gibt eine Prise trockene Kartoffelstärke zwischen die Finger: „Hörst du es?“\nZeigt das Möhrenglas daneben.\nZeigt den fertigen Kleister: „Den habe ich heute früh aus so einem Pulver gerührt.“ Jedes Kind klebt damit sein Kartoffelbild auf ein Blatt und malt ein Glas mit weißem Boden dazu.",
+    "kinder": "Schauen beim Abgießen genau hin.\nSagen: „Ganz weiß!“ „Es ist fest und glatt.“\nReiben trockene Stärke: „Es knirscht.“\nVergleichen: Im Möhrenglas liegt kaum Weißes.\nKleben ihr Bild auf und malen das Glas dazu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Gläser mit Bodensatz"
+      "name": "Gläser mit Bodensatz, Schüsseln"
      },
      {
       "typ": "frei",
-      "name": "1 Tüte Kartoffelstärke"
+      "name": "1 Tüte Kartoffelstärke, 1 Becher kalter Stärkekleister, 6 Pinsel, 24 Blätter"
      },
      {
-      "typ": "frei",
-      "name": "1 Becher kalter Stärkekleister, 6 Pinsel"
-     },
-     {
-      "typ": "frei",
-      "name": "24 Kartoffelbilder, 24 Blätter"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kartoffelbilder"
      }
     ],
     "kommentar": "Die Kinder sehen den Vorrat als eigenen Stoff. Der Kleister zeigt, dass man ihn auch außerhalb der Küche nutzen kann.",
     "auftrag": [
      "8 Minuten",
-     "Fühle das Pulver und klebe dein Kartoffelbild.",
-     "In der Gruppe, kleben jedes für sich",
+     "Fühle das Pulver, klebe dein Kartoffelbild und male das Glas.",
+     "In der Gruppe, jedes Kind für sich",
      "Vormachen",
      "Fertig, wenn das Bild klebt und das Glas gemalt ist.",
      "Zeig es deinem Nachbarkind.",
@@ -296,8 +298,8 @@
     "kommentar": "Der Rückblick auf die Vermutung bringt Pflanze und Ernährung zusammen."
    }
   ],
-  "material": "15 Kartoffeln (12 gerieben, 3 zum Zeigen), 2 Möhren gerieben (je Gruppe 2 Löffel), Reibe mit Reibschutz, Messer\nJe Gruppe (6): Tablett, Schüssel, 300 ml kaltes Wasser, sauberes Küchentuch, 1 hohes Glas, Teller, für die Möhre 1 kleine Schale, 1 zweites Tuch und 1 kleines Glas\n1 Becher Kleister aus 2 Esslöffeln Kartoffelstärke, 250 ml Wasser, 6 Pinsel\n1 Tüte Kartoffelstärke, 1 Blatt schwarzes Tonpapier, 24 kleine Kartoffelbilder und 24 Blätter",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Knolle speichert Stärke als Vorrat der Pflanze. Man kann sie herauswaschen.\n– Die Lehrkraft reibt vor, damit kein Kind an die Reibe kommt und der Versuch sofort beginnt.\n– Braun werdende Raspel schaden dem Versuch nicht. Die Stärke setzt sich weiß ab.\nDifferenzierung\n– Basis: kneten, zeigen, fühlen, Anfang und Ende der Bildreihe.\n– Erweitert: Möhre zum Vergleich, Sätze zu den Karten.\n– Alle haben die Hände am Versuch.\nSicherheit\n– Versuchsmaterial wird nicht gegessen. Grüne oder keimende Kartoffeln nicht verwenden.\n– Den Kleister kocht die Lehrkraft vor der Stunde. Kein heißes Wasser im Klassenraum.\nWenn die Zeit knapp wird\n– Das Kleben entfällt, das Glas wird nur gefühlt und gemalt.\nWer früher fertig ist\n– malt die Kartoffelpflanze mit Knollen unter der Erde.",
+  "material": "15 Kartoffeln (12 gerieben, 3 zum Zeigen), 2 Möhren gerieben, Reibe mit Reibschutz, Messer\nJe Gruppe (6): Tablett, Schüssel, 300 ml kaltes Wasser, sauberes Küchentuch, 1 hohes Glas (0,5 Liter), Teller, für die Möhre 1 kleine Schale, 1 zweites Tuch, 1 kleines Glas\n1 Becher Stärkekleister, 6 Pinsel, 1 Tüte Kartoffelstärke\n1 Blatt schwarzes Tonpapier, 24 Blätter, Stifte",
+  "notizen": "Plan B\n– Wasser bleibt klar oder Bodensatz sehr dünn: ein vorab angesetztes Glas aus dem Probelauf zeigen.\n– Zeit knapp: Das Kleben entfällt, das Glas wird nur gefühlt und gemalt.\n– Wer früher fertig ist, malt die Kartoffelpflanze mit Knollen unter der Erde.\nErwartete Ergebnisse\n– Kartoffelglas: weiße feste Schicht. Möhrenglas: kaum Weißes. Braun gewordene Raspel schaden nicht.\nSicherheit und Organisation\n– Versuchsmaterial wird nicht gegessen. Keine grünen oder keimenden Kartoffeln.\n– Den Kleister rührt die Lehrkraft vor der Stunde an. Kein heißes Wasser im Klassenraum.\n– Kinder kommen nicht an Reibe und Messer.",
   "sachanalyse": "Die Kartoffel als Vorratspflanze\n– In der Knolle liegt der Kraftspeicher der Kartoffelpflanze, sie ist voll Stärke, Eiweiß und Vitaminen [[lef 15]]\n– Aus der gelegten Kartoffel treibt eine Pflanze, die in neuen Knollen Reserven speichert [[lkb 53]]\n– Manche dieser neuen Knollen werden im nächsten Jahr wieder gepflanzt [[lkb 53]]\n– Die Kartoffel stammt ursprünglich aus Amerika [[lef 15]]\nSicher umgehen\n– Grüne, keimende oder beschädigte Kartoffeln können Vergiftungen verursachen [[bfrsol 1–2]]\n– Kartoffeln gehören kühl, dunkel und trocken gelagert [[bfrsol 1–2]]\n– Kartoffeln kann man nur gekocht essen [[lef 25]]\n– Licht macht die Knollen grün, deshalb häufelt man die Pflanzen [[lkb 73]]",
   "lernvoraussetzungen": "Die Kinder kennen Kartoffeln vom Essen. Sie können nach dem Vormachen in der Gruppe nacheinander arbeiten. Lesen ist nicht nötig.",
   "lv": {
@@ -362,19 +364,19 @@
   ],
   "vorher": [
    {
-    "t": "Probelauf mit einer Kartoffel: Nach 5 bis 8 Minuten muss am Glasboden eine deutliche weiße Schicht liegen. Mit der Möhre fast nichts. Klebt der Kleister Papier?",
+    "t": "Probelauf: Nach 5 bis 8 Minuten muss am Glasboden eine deutliche weiße Schicht liegen, bei der Möhre kaum. Klebt der Kleister Papier?",
     "tage": 5
    },
    {
-    "t": "Bildkarten drucken und je Paar einen Satz schneiden",
+    "t": "Karten drucken: je Paar einen Satz Lebensweg, 24 Kartoffelbilder",
     "tage": 1
    },
    {
-    "t": "Kleister aus Kartoffelstärke mit kochendem Wasser rühren und kalt stellen",
+    "t": "Kleister: 2 Esslöffel Kartoffelstärke mit etwas kaltem Wasser anrühren, 250 ml kochendes Wasser zugießen, umrühren, kalt werden lassen",
     "tage": 0
    },
    {
-    "t": "Kartoffeln und Möhren höchstens eine Stunde vor der Stunde reiben und zugedeckt stehen lassen",
+    "t": "Kartoffeln und Möhren höchstens eine Stunde vorher reiben und zugedeckt stehen lassen",
     "tage": 0
    }
   ],
@@ -388,24 +390,24 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "Eine Setzkartoffel liegt in der Erde.",
+      "v": "Setzkartoffel",
       "r": "",
-      "bild": "bilder/sachunterricht/landwirtschaft/kartoffel.webp"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 28 64 36' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 34h60'/><ellipse cx='32' cy='49' rx='22' ry='13'/><path d='M20 46h2M38 54h2M42 43h2'/></svg>"
      },
      {
-      "v": "Grüne Blätter wachsen.",
+      "v": "Blätter",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 0 60 62' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 34h60'/><ellipse cx='32' cy='49' rx='11' ry='8'/><path d='M27 47h1M35 51h1M36 45h1'/><path d='M32 41V10'/><path d='M32 26q-16 2-18-10q15-2 18 10zM32 22q16 2 18-10q-15-2-18 10z'/><path d='M32 12q-7-1-7-9q9 0 7 9z'/></svg>"
      },
      {
-      "v": "Die Pflanze blüht.",
+      "v": "Blüte",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 0 60 62' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 34h60'/><ellipse cx='32' cy='49' rx='11' ry='8'/><path d='M27 47h1M35 51h1M36 45h1'/><path d='M32 41V10'/><path d='M32 26q-16 2-18-10q15-2 18 10zM32 22q16 2 18-10q-15-2-18 10z'/><circle cx='32' cy='8' r='3'/><circle cx='32' cy='2.5' r='2.5'/><circle cx='38' cy='7' r='2.5'/><circle cx='26' cy='7' r='2.5'/><circle cx='35.5' cy='13' r='2.5'/><circle cx='28.5' cy='13' r='2.5'/></svg>"
      },
      {
-      "v": "Unten wachsen neue Knollen.",
+      "v": "neue Knollen",
       "r": "",
-      "bild": "bilder/sachunterricht/landwirtschaft/kartoffel.webp"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 0 60 62' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 34h60'/><path d='M32 41V10'/><path d='M32 26q-16 2-18-10q15-2 18 10zM32 22q16 2 18-10q-15-2-18 10z'/><path d='M32 41q-10 3-16 9M32 41q10 3 16 9M32 41v12'/><ellipse cx='13' cy='54' rx='9' ry='7'/><ellipse cx='51' cy='54' rx='9' ry='7'/><ellipse cx='32' cy='55' rx='8' ry='6'/></svg>"
      }
     ]
    },
@@ -418,12 +420,12 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Raspel ins Tuch",
+      "v": "Ins Tuch",
       "r": "",
       "bild": "zeichen:holen"
      },
      {
-      "v": "Im Wasser kneten, bis 20 zählen",
+      "v": "Kneten bis 20",
       "r": "",
       "bild": "zeichen:gruppe"
      },
@@ -433,13 +435,73 @@
       "bild": "zeichen:tauschen"
      },
      {
-      "v": "Warten, nicht anfassen",
+      "v": "Warten",
       "r": "",
       "bild": "zeichen:warten"
      }
     ]
+   },
+   {
+    "id": "k3",
+    "name": "Kartoffelbilder zum Aufkleben",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/kartoffel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext zum Weg der Knolle",
+    "art": "text",
+    "text": "Eine Kartoffel kommt in die Erde.\nSie treibt aus. Oben wachsen grüne Blätter.\nDann blüht die Pflanze.\nUnten in der Erde macht sie neue Knollen. Darin hebt sie ihren Vorrat auf."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ich bin eine Kartoffelpflanze",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Spricht den Weg langsam: „Du bist eine Kartoffel in der Erde. Du treibst aus. Du streckst deine Blätter. Du blühst. Unten machst du neue Knollen.“\nFragt am Ende: „Was steckt in deinen neuen Knollen? Wozu?“",
+   "kinder": "Kauern sich klein, wachsen nach oben, breiten die Arme als Blätter aus, halten die Hände als Blüte hoch und ballen unten die Fäuste als Knollen.\nAntworten: „Vorrat.“ „Damit wieder eine neue Pflanze wachsen kann.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Lebensweg der Kartoffel"
+    }
+   ],
+   "kommentar": "Die Kinder ordnen den Weg noch einmal mit dem Körper und verbinden ihn mit dem Vorrat aus dem Glas. Lohnt sich, wenn das Kleben früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Die Kartoffel steht für Pflanzen, die Vorräte in einem dicken Teil ablegen und damit später weiterwachsen. Die Stärke, die man aus ihr waschen kann, macht diesen Vorrat als eigenen Stoff sichtbar. Die Möhre zeigt zum Vergleich, dass nicht jede Knolle oder Wurzel gleich viel davon abgibt.",
+   "gegenwart": "Die Kinder essen Kartoffeln als Püree oder Pommes und kennen ihr Aussehen, aber kaum ihr Inneres. Dass beim Schneiden etwas Nasses und später etwas Weißes herauskommt, haben die meisten noch nicht bemerkt.",
+   "zukunft": "Vorrat speichern und daraus neu wachsen kehrt bei Samen, Zwiebeln und Knollen wieder. Vermuten, mit den Händen versuchen und auf ein Ergebnis warten ist die Grundform späterer Versuche.",
+   "struktur": "Die Pflanze legt in ihren Knollen Vorräte an. Die gelegte Knolle treibt aus und lässt neue Knollen wachsen. Die Stärke schwebt beim Kneten im Wasser und sinkt danach zu Boden, deshalb braucht es Warten. Pflanze, Vorrat und Mensch hängen an derselben Knolle.",
+   "zugang": "Die Kinder haben die Kartoffel oft gesehen, nun sollen sie etwas Unsichtbares herausholen. Kneten, trüb werdendes Wasser und der weiße Boden sind ohne Lesen verständlich. Der Abdruck auf schwarzem Papier stellt die Frage.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass in vertrauten Dingen etwas steckt, das man erst durch eigenes Handeln sichtbar macht. Die Kinder erleben, dass Geduld und genaues Hinsehen zu einer Antwort führen.",
+   "reduktion": "Gezeigt wird nur Stärke als Vorrat, ohne Eiweiß, Vitamine oder Fotosynthese. „Stärke“ bleibt ein Name für das weiße Pulver, ohne Chemie. Dass die Möhre kaum Weißes gibt, wird nur beobachtet, nicht mit anderen Vorräten erklärt.",
+   "lernaufgabe": "„Wir holen etwas aus der Kartoffel, das man von außen nicht sieht.“ Die Kinder vermuten zuerst, kneten dann selbst und müssen beim Abgießen entscheiden, ob ihre Vermutung stimmt. Der Versuch liefert die Antwort, nicht die Lehrkraft.",
+   "methodik": "Die Lehrkraft reibt vorab, damit kein Kind an die Reibe kommt. Erst kneten alle, dann wird gewartet, und die Wartezeit bekommt mit dem Lebensweg eine eigene Aufgabe. Die Stärke fühlen die Kinder erst danach, damit der Boden im Glas sie überrascht.",
+   "diff": "Alle kneten, legen Bildkarten und fühlen. Basis zeigt und legt Anfang und Ende. Erweitert knetet zusätzlich Möhre, erzählt zu jeder Karte einen Satz und vergleicht die Gläser. Die Lehrkraft gibt die Möhre nur einer Gruppe, die zügig und sorgsam geknetet hat.",
+   "schwierig": "Das Säckchen reißt auf oder die Raspel fallen ins Wasser: mit zwei Händen oben zudrehen und noch einmal. Das Wasser bleibt klar: gemeinsam fester kneten. Ein Kind nennt das Pulver Mehl oder Salz: es fühlen und auf die Kartoffel zeigen lassen, aus der es kam.",
+   "momente": "Beim Vermuten: Zeigt ein Kind überlegt auf ein Zeichen? Beim Kneten: Sagt es, was mit dem Wasser geschieht? Am Glas: Verbindet es das Pulver mit der Kartoffel und dem Wort Vorrat?"
+  }
  },
  "blaetter": []
 }

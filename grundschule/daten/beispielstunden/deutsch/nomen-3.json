@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Bestimmte und unbestimmte Artikel beim Bestellen passend verwenden",
+  "grobziel": "Im Spiel mit Sprache erproben, wann „ein“ irgendein Ding und „der“, „die“, „das“ ein bestimmtes Ding meint",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,11 +14,11 @@
    ],
    "kb": "Sprache und Sprachgebrauch untersuchen",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "Wörter nach Wortarten unterscheiden"
+    "id": "th26-d-experimentieren",
+    "t": "mit Sprache spielerisch und experimentell umgehen"
    }
   },
-  "grobziel2": "Beim Spielen mit Sprache verständlich Wünsche äußern und bei Unklarheit nachfragen",
+  "grobziel2": "Eigene Wünsche verständlich äußern und bei Unklarheit nachfragen",
   "grobMeta2": {
    "th": [
     "sach",
@@ -26,8 +26,8 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "mit Sprache spielerisch umgehen"
+    "id": "th26-d-2",
+    "t": "eigene Anliegen verständlich vortragen"
    }
   },
   "kinderziel": "Heute merke ich, wann ich „ein“ sage und wann „der“, „die“ oder „das“.",
@@ -55,7 +55,7 @@
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
      "bed": "bei einem unklaren Wunsch",
-     "mass": "mit der Frage „Welchen?“ oder „Welche?“",
+     "mass": "mit der Frage „Welchen?“, „Welche?“ oder „Welches?“",
      "inhalt": "das gemeinte Ding",
      "op": "erfragen"
     },
@@ -129,15 +129,15 @@
      1,
      4
     ],
-    "lehrer": "Legt drei Bälle, drei Stifte und drei Becher in die Mitte und schweigt kurz.\nBittet ein Kind: „Bring mir einen Ball.“ Freut sich über jeden.\nLegt den Ball zurück zu den anderen, mischt nicht und sagt: „Jetzt will ich den Ball zurück.“\nFragt: „Welchen Ball meine ich? Woher weißt du das?“\nWiederholt es mit „einen Stift“ und „den Stift“.",
-    "kinder": "Holen irgendeinen Ball.\nZeigen auf den Ball, der gerade geholt wurde, oder streiten ein bisschen.\nVermuten: „Den von vorhin!“, „Den, den du schon hattest.“",
+    "lehrer": "Legt drei Bälle, drei Blätter und drei Becher in die Mitte, daneben einen Korb, und schweigt kurz.\nBittet ein Kind: „Leg mir einen Ball in den Korb.“ Freut sich über jeden.\nSagt danach: „Gib jetzt Tom den Ball.“ Der Name ist der eines Kindes im Kreis.\nFragt: „Welchen Ball meine ich? Woher weißt du das?“\nWiederholt es mit „ein Blatt“ und „das Blatt“, „einen Becher“ und „den Becher“.",
+    "kinder": "Legen irgendeinen Ball in den Korb.\nNehmen genau den Ball aus dem Korb und geben ihn Tom.\nVermuten: „Den im Korb!“, „Den, den wir schon hatten.“\nZeigen beim Blatt und beim Becher auf irgendeins oder genau das.",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 Bälle, 3 Stifte, 3 Becher"
+      "name": "3 Bälle, 3 Blätter, 3 Becher, 1 Korb"
      }
     ],
-    "kommentar": "Derselbe Auftrag mit „einen“ und „den“ hat verschiedene Folgen. Die Kinder spüren den Unterschied im Handeln, ehe jemand ihn erklärt.",
+    "kommentar": "Derselbe Gegenstand wird erst mit „einen“ und dann mit „den“ verlangt. Beim ersten Mal darf das Kind wählen, beim zweiten Mal nicht: Den Unterschied sieht man am Handeln, ehe jemand ihn erklärt.",
     "kommentarAp": "Das Holen ist ein kleiner Auftritt für mehrere Kinder. Jede richtige Vermutung wird genannt, keine wird abgetan."
    },
    {
@@ -155,8 +155,8 @@
      1,
      2
     ],
-    "lehrer": "Zeigt an einer Theke die drei Rollen: Kundin, Verkäufer, Kassenkind.\nMacht vor: „Ich möchte eine Muschel.“ Nach dem Bedienen: „Gib mir bitte die Muschel wieder.“\nSchlägt alle 2 Minuten die Klangschale: Rollen weitergeben.\nGeht herum und spricht Sätze vor, wenn einer stockt. Fragt: „Welches Wort hast du gerade gesagt?“",
-    "kinder": "Die Kundin bestellt: „Ich möchte einen Stein.“ Der Verkäufer legt irgendeinen in die Schale.\nDie Kundin sagt: „Gib mir bitte den Stein zurück“, der Verkäufer holt genau ihn aus der Schale.\nDas Kassenkind hält die Daumenkarte hoch, wenn das Wort passt.\nTauschen beim Klang die Rollen.",
+    "lehrer": "Zeigt an einer Theke die drei Rollen mit den Rollenbildern: Kundin, Verkäufer, Kasse.\nMacht vor: „Ich möchte eine Muschel.“ Der Verkäufer legt eine in die Schale. „Leg bitte die Muschel zurück.“\nSchlägt alle 3 Minuten die Klangschale: Rollen im Kreis weitergeben.\nGeht herum und spricht Sätze vor, wenn ein Kind stockt. Fragt: „Welches kleine Wort hast du gerade gesagt?“",
+    "kinder": "Die Kundin bestellt: „Ich möchte einen Stein.“ Der Verkäufer legt irgendeinen in die Schale.\nDie Kundin sagt: „Leg bitte den Stein zurück.“ Der Verkäufer nimmt genau ihn aus der Schale.\nDie Kasse hält das Bild „Passt!“ hoch, wenn das Wort gepasst hat.\nBestellen in einer Runde dreimal und tauschen beim Klang die Rollen.",
     "medien": [
      {
       "typ": "frei",
@@ -165,32 +165,37 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Rollenbilder"
+      "name": "Rollen- und Fragebilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielplan der Theke (für die Lehrkraft)"
      },
      {
       "typ": "frei",
       "name": "Klangschale"
      }
     ],
-    "kommentar": "Das Bedienen prüft den Satz sofort: Bei „einen“ darf der Verkäufer wählen, bei „den“ nicht. Zu dritt kommt jedes Kind mehrmals dran.",
+    "kommentar": "Das Bedienen prüft den Satz sofort: Bei „eine“ darf der Verkäufer wählen, bei „die“ nicht. In Dreiergruppen kommt jedes Kind in jeder Rolle dran.",
     "kommentarAp": "Die Rollen haben ein Bild zum Umhängen und wechseln im festen Takt. So gibt es keinen Streit und keine langen Wartezeiten.",
     "auftrag": [
      "10 Minuten",
-     "Bestelle etwas, dann wünsche es dir zurück.",
+     "Bestelle etwas und lass genau das wieder zurücklegen.",
      "Zu dritt, beim Klang die Rollen wechseln",
      "Theke mit Dingen, Vorsprechen",
-     "Fertig, wenn jedes Kind dreimal bestellt hat.",
-     "Das Kassenkind zeigt den Daumen",
+     "Fertig, wenn jedes Kind einmal Kundin war.",
+     "Die Kasse zeigt das Bild „Passt!“.",
      "Spieltheke"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Spricht den Satz nach: „Ich möchte eine Muschel.“ und „Gib mir die Muschel.“ und zeigt dabei auf das Ding."
+      "t": "Spricht den Satz nach: „Ich möchte eine Muschel.“ und „Leg die Muschel zurück.“ und zeigt dabei auf das Ding."
      },
      {
       "n": "Erweitert",
-      "t": "Gibt einen Auftrag mit zwei Schritten: „Leg eine Muschel auf den Tisch und dann gib die Muschel dem Kassenkind.“"
+      "t": "Gibt einen Auftrag mit zwei Schritten: „Leg eine Muschel auf den Tisch und dann gib die Muschel der Kasse.“"
      }
     ]
    },
@@ -209,17 +214,17 @@
      2,
      4
     ],
-    "lehrer": "Legt drei Stifte und nur einen Schlüssel auf den Tisch.\nSagt plötzlich: „Gib mir den Stift!“ und wartet.\nSagt dann: „Gib mir den Schlüssel!“\nFragt: „Warum konntest du beim Schlüssel gleich helfen, beim Stift nicht?“\nHält die Karte mit dem Fragezeichen hoch: „So fragt man nach.“",
-    "kinder": "Zögern beim Stift und fragen: „Welchen?“\nGeben den Schlüssel sofort.\nErklären: „Es gibt nur einen Schlüssel.“, „Bei den Stiften weiß ich nicht, welcher.“\nSprechen „Welchen?“ und „Welche?“ mit.",
+    "lehrer": "Legt drei Blätter und nur einen Schlüssel auf den Tisch.\nSagt plötzlich: „Gib mir das Blatt!“ und wartet.\nSagt dann: „Gib mir den Schlüssel!“\nFragt: „Warum konntest du beim Schlüssel gleich helfen, beim Blatt nicht?“\nHält das Fragebild hoch: „So fragt man nach: Welches?“",
+    "kinder": "Zögern beim Blatt und fragen: „Welches?“\nGeben den Schlüssel sofort.\nErklären: „Es gibt nur einen Schlüssel.“, „Bei den Blättern weiß ich nicht, welches.“\nSprechen „Welchen?“, „Welche?“ und „Welches?“ mit.",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 Stifte, 1 Schlüssel"
+      "name": "3 Blätter, 1 Schlüssel"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Fragezeichenbild"
+      "name": "Rollen- und Fragebilder"
      }
     ],
     "kommentar": "Der Sonderfall schärft die Regel: „Der“ braucht, dass klar ist, welches Ding gemeint ist. Dann hilft die Rückfrage.",
@@ -297,8 +302,8 @@
     "kommentarAp": "Jedes Kind kann über den Daumen antworten. Niemand muss vor allen erklären."
    }
   ],
-  "material": "8 Spieltheken (Tablett) mit je 3 Muscheln, 3 Steinen, 3 Stiften, 3 Knöpfen, 1 Schlüssel, 1 Löffel und 1 Schale\n3 Bälle, 3 Stifte, 3 Becher, 1 Schlüssel für vorn\nKlangschale",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: „Ein“ und „eine“ meint irgendeines, „der“, „die“ und „das“ ein bestimmtes, schon bekanntes Ding.\n– Sortieren nach der, die, das und die Mehrzahl gehören nicht in diese Stunde.\n– Grammatische Formen wie „einen“ und „den“ werden nur gesprochen, nicht besprochen.\nDifferenzierung\n– Basis: Dinge vor Augen, Satzmuster nachsprechen.\n– Erweitert: Aufträge mit zwei Schritten, zwei Sätze in der Erzählkette.\n– Alle bestellen und bedienen.\nSprache\n– Kinder mit Deutsch als Zweitsprache bekommen die Sätze oft vorgesprochen. Ein falscher Artikel wird richtig wiederholt, nicht verbessert.\nWenn die Zeit knapp wird\n– Die Erzählkette im Kreis mit nur fünf Karten spielen.\nSicherheit\n– Keine kleinen Teile für Kinder, die noch alles in den Mund nehmen. Knöpfe mindestens 3 cm groß.",
+  "material": "8 Spieltheken (Tablett) mit je 3 Muscheln, 3 Steinen, 3 Papierblättern, 3 großen Knöpfen, 1 Schlüssel, 1 Löffel und 1 Schale\nFür vorn: 3 Bälle, 3 Blätter, 3 Becher, 1 Korb, 1 Schlüssel\nFür die Reserve: 1 Tablett, 1 Tuch\nKlangschale",
+  "notizen": "Plan B\n– Zeit knapp: Die Erzählkette im Kreis mit nur fünf Karten.\n– Theken zu laut: Halbe Klasse spielt, halbe Klasse schaut an zwei Vorführtheken zu und zeigt „Passt!“.\nErwartete Ergebnisse\n– „Eine ist egal welche.“ „Die ist die, die schon da liegt.“\n– Nachfrage „Welchen?“, „Welche?“ oder „Welches?“ vor mehreren gleichen Dingen.\nOrganisation\n– Dreiergruppen vorher festlegen. Kinder mit Deutsch als Zweitsprache mit einem sprachsicheren Kind mischen.\nSicherheit\n– Knöpfe und Steine mindestens 3 cm groß, nichts in den Mund.",
   "sachanalyse": "Bestimmt oder unbestimmt\n– Der bestimmte Artikel passt, wenn eine ganz bestimmte Person oder Sache gemeint ist [[gsg 21]]\n– Der unbestimmte Artikel passt, solange man noch nichts Näheres sagen kann [[gsg 21]]\n– Ein Text führt ein Ding oft zuerst unbestimmt ein und nimmt es dann bestimmt auf: Zu unserem Haus gehört ein Garten. Der Garten ist klein [[gsg 21]]\n– Die Mehrzahl hat keinen unbestimmten Artikel, dafür stehen Wörter wie manche, einige oder viele [[gsg 21]]\nWoran man das Geschlecht erkennt\n– Jedes Nomen hat ein Geschlecht, das am Begleiter sichtbar wird: der Korb, die Kiste, das Bild [[gsg 10]]\n– Bei den meisten Nomen hilft keine Regel, das richtige Geschlecht zu finden [[gsg 11]]\nWas Nomen benennen\n– Konkrete Nomen bezeichnen, was man sehen, hören oder anfassen kann, zum Beispiel Gegenstände [[gsg 9]]",
   "lernvoraussetzungen": "Die Kinder verwenden Begleiter im Alltag, ohne darüber nachzudenken. Sie können Dinge benennen und einen kurzen Satz nachsprechen. Lesen ist nicht nötig.",
   "lv": {
@@ -358,7 +363,7 @@
   },
   "vorher": [
    {
-    "t": "Muscheln, Steine, Stifte, Knöpfe, Schlüssel und Löffel für 8 Theken zusammentragen",
+    "t": "Muscheln, Steine, Knöpfe, Schlüssel und Löffel für 8 Theken zusammentragen, Papierblätter schneiden",
     "tage": 3
    },
    {
@@ -390,19 +395,19 @@
       "bild": "zeichen:holen"
      },
      {
-      "v": "Kassenkind",
+      "v": "Kasse",
       "r": "",
       "bild": "zeichen:hoeren"
      },
      {
-      "v": "Daumen: Wort passt",
+      "v": "Passt!",
       "r": "",
       "bild": "zeichen:ja"
      },
      {
-      "v": "Welchen? Welche?",
+      "v": "Welche?",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:fragen"
      }
     ]
    },
@@ -450,19 +455,60 @@
       "bild": "bilder/deutsch/bwgs/schluessel.webp"
      },
      {
-      "v": "Keks",
+      "v": "Ball",
       "r": "",
-      "bild": "bilder/deutsch/bwgs/keks.webp"
+      "bild": "bilder/deutsch/bwgs/ball.webp"
      }
     ]
+   },
+   {
+    "id": "k3",
+    "name": "Spielplan der Theke (für die Lehrkraft)",
+    "art": "text",
+    "text": "Bestellen:     „Ich möchte eine Muschel.“ Der Verkäufer wählt irgendeine und legt sie in die Schale.\nZurückgeben:   „Leg bitte die Muschel zurück.“ Er nimmt genau die aus der Schale.\n\nWörter an der Theke:\neine Muschel – die Muschel\nein Stein – der Stein\nein Blatt – das Blatt\nein Knopf – der Knopf\nder Schlüssel (nur einer)\nder Löffel (nur einer)"
    }
   ],
   "ziele": [
    "Die Schülerinnen und Schüler können beim Bestellen an der Spieltheke passend „ein“ oder „eine“ und „der“, „die“ oder „das“ verwenden.",
-   "Die Schülerinnen und Schüler können bei einem unklaren Wunsch mit der Frage „Welchen?“ oder „Welche?“ das gemeinte Ding erfragen.",
+   "Die Schülerinnen und Schüler können bei einem unklaren Wunsch mit der Frage „Welchen?“, „Welche?“ oder „Welches?“ das gemeinte Ding erfragen.",
    "Die Schülerinnen und Schüler können in der Erzählkette mit Bildkarten in einem ganzen Satz eine Geschichte weitererzählen.",
    "Die Schülerinnen und Schüler können an den Dingen auf der Theke mit eigenen Worten erklären, wann man „ein“ und wann man „der“ sagt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was fehlt auf dem Tablett?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Zeigt ein Tablett mit drei Muscheln, einem Schlüssel und einem Löffel.\nDeckt es ab und nimmt heimlich eine Muschel weg: „Was fehlt?“\nNimmt beim nächsten Mal den Schlüssel: „Was fehlt jetzt? Sagst du ein oder der?“",
+   "kinder": "Sagen „Eine Muschel fehlt.“ und „Der Schlüssel fehlt.“\nBegründen: „Muscheln sind noch welche da, Schlüssel gab es nur einen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tablett mit 3 Muscheln, 1 Schlüssel, 1 Löffel, 1 Tuch"
+    }
+   ],
+   "kommentar": "Die Kinder wählen das Wort jetzt selbst, ohne Vorsprechen, und sehen den Grund auf dem Tablett. Lohnt sich, wenn die Erzählkette früh fertig ist. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Spieltheke zeigt an einem Fall, dass ein kleines Wort verändert, was jemand tun soll. Daran erfahren die Kinder, dass Wörter wie ein und der nicht bloß dazugehören, sondern dem Zuhörer etwas mitteilen. Diese Blickrichtung trägt auch bei anderen kleinen Wörtern wie dieser oder kein.",
+   "gegenwart": "Beim Bäcker, beim Tauschen am Platz und beim Bitten um den Kleber sagen Erstklässler ständig ein oder der, meist ohne Mühe. Missverständnisse wie „Nicht den, den anderen“ kennen alle.",
+   "zukunft": "Später führen die Kinder in eigenen Geschichten eine Figur mit ein oder eine ein und nennen sie dann mit der, die oder das. Auch das Unterscheiden der beiden Artikelarten in Klasse 2 und 3 knüpft an die erlebte Bedeutung an.",
+   "struktur": "Entscheidend ist, was der Hörer schon weiß. Ist egal welches Ding gemeint oder kommt es neu dazu, steht ein oder eine. Ist es durch die Situation oder den vorigen Satz festgelegt, steht der, die oder das. Gibt es nur eines, ist es schon festgelegt.",
+   "zugang": "Die Wirkung ist sichtbar: Der Verkäufer darf einmal wählen und einmal nicht. Niemand muss lesen. Das Zögern vor drei Blättern bei „Gib mir das Blatt“ macht aus der Gewohnheit eine Frage.",
+   "reduktion": "Ausgewählt ist der Gebrauch bei sichtbaren Dingen und in einer kurzen Geschichte. Die Mehrzahl, die Fälle als Begriffe und Sonderfälle wie Sprichwörter bleiben weg. Die Formen einen und den werden gesprochen, aber nicht erklärt. Die Regel „der heißt: ein ganz bestimmtes“ gilt für diese Situationen verlässlich.",
+   "methodik": "Zuerst handeln alle im Kreis, dann jeder selbst an der Theke, dann folgt der Sonderfall und erst danach die Geschichte. Ein Arbeitsblatt würde in Klasse 1 das Lesen prüfen. Dreiergruppen geben jedem Kind oft das Wort, und die Kasse hört mit, statt zu warten.",
+   "diff": "Alle bestellen, bedienen und erzählen mit. Basis hat die Dinge vor Augen, spricht Sätze nach und darf zeigen. Erweitert gibt Aufträge mit zwei Schritten und erzählt zwei Sätze mit beiden Artikeln. Die Lehrkraft hört an der Theke zu: Wer den ersten Satz ohne Hilfe schafft, bekommt den zweistufigen Auftrag.",
+   "schwierig": "Ein Kind sagt „Gib Ball“: den Satz richtig wiederholen und noch einmal sprechen lassen, ohne Tadel. Der Verkäufer nimmt bei „die Muschel“ eine andere aus dem Vorrat: beide nebeneinanderhalten und die Kundin zeigen lassen, welche sie meinte. In der Erzählkette sagt ein Kind immer „ein“: auf die Karte davor zeigen und fragen, ob wir die schon kennen."
+  }
  },
  "blaetter": []
 }

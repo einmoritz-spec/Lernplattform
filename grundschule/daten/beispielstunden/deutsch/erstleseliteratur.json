@@ -6,15 +6,15 @@
  "dauer": 45,
  "funktion": "Übung",
  "plan": {
-  "grobziel": "Wörter, Sätze und altersgemäße Texte sinnverstehend lesen",
+  "grobziel": "Häufige Wörter und wiederkehrende Sätze beim Lesen wiedererkennen und so einen ganzen kurzen Text lesen",
   "grobMeta": {
    "th": [
     "sach"
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Wörter, Sätze und altersgemäße Texte sinnverstehend lesen"
+    "id": "th26-d-14",
+    "t": "häufige Wörter wiedererkennen (automatisiertes Wortlesen, Aufbau des Sichtwortschatzes)"
    }
   },
   "grobziel2": "Mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten",
@@ -130,24 +130,25 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt ein Katzenbild verdeckt in die Mitte und sagt nur: „Miau.“ Deckt es auf: „Das ist Mimi. Mimi ist weg.“\nLegt die Bildkarten mit Haus, Tasche, Kiste, Ball und Baum aus und fragt: „Wo könnte Mimi sein?“\nLässt jede Vermutung mit „Ist Mimi …?“ stellen und spricht die Antwort „Nein, nein, nein.“ mit allen im Rhythmus.",
-    "kinder": "Vermuten, wo Mimi sein könnte, und stellen Fragen: „Ist Mimi im Haus?“\nSprechen die Antwort im Chor und klatschen dazu.\nOrdnen die Wörter den Bildern zu.",
+    "lehrer": "Zeigt ein Katzenbild oder Stofftier erst verdeckt und sagt nur: „Miau.“ Deckt auf: „Das ist Mimi. Mimi ist weg.“\nHängt die Karten Haus, Tasche, Kiste, Ball und Baum an die Tafel, spricht jedes Wort mit Artikel und fragt: „Wo könnte Mimi sein? Frag so: Ist Mimi …?“\nAntwortet bei Haus, Tasche, Kiste und Ball mit allen im Rhythmus: „Nein, nein, nein.“ Fragt ein Kind nach dem Baum: „Vielleicht. Das verrät nur das Buch.“\nSagt das Ziel und zeigt das Blatt: „Heute liest du ein ganzes Buch selbst. Am Ende weißt du, wo Mimi ist.“",
+    "kinder": "Schauen und vermuten.\nSprechen die Wörter nach und fragen: „Ist Mimi im Haus?“ „Ist Mimi in der Tasche?“\nSprechen die Antwort im Chor und klatschen dazu.\nHören, was sie gleich herausfinden sollen.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b3"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortskarten für die Tafel"
      },
      {
       "typ": "frei",
       "name": "Katzenbild oder Stofftier"
      }
     ],
-    "kommentar": "Die Wörter werden vor dem Lesen mit Bildern geklärt, und das Muster ist schon im Ohr. So können die Kinder später beim Lesen auf Bekanntes zurückgreifen.",
+    "kommentar": "Orte und Frageform sind vor dem Lesen im Ohr und im Bild. Beim Erlesen müssen die Kinder dann nicht Sinn und Buchstaben zugleich neu erraten. Die Baumfrage bleibt offen, damit es etwas herauszulesen gibt.",
     "kommentarAp": "Die Frage „Wo ist Mimi?“ schafft eine kleine Spannung. Im Chor kann jedes Kind ohne Sorge mitmachen."
    },
    {
     "phase": "Verstehensphase",
-    "min": 18,
+    "min": 12,
     "soz": [
      "ea",
      "pa"
@@ -161,8 +162,8 @@
      1,
      2
     ],
-    "lehrer": "Teilt die beiden Fassungen aus und zeigt an der Dokumentenkamera: „Finger unter die erste Zeile. Lies bis zum Punkt.“\nSagt: „Am Ende liest du, wo Mimi ist. Verrate es noch nicht.“\nSetzt sich zu den Kindern mit Hilfebedarf und liest mit ihnen die ersten zwei Zeilen. Fragt nach: „Wo hast du gesucht?“",
-    "kinder": "Lesen Zeile für Zeile mit dem Finger, die Kinder mit Bildfassung benennen die Bilder beim Lesen.\nEntdecken: „Hier steht schon wieder Nein, nein, nein.“\nMalen oder unterstreichen die wiederkehrenden Zeilen und zeigen auf, wo Mimi ist.",
+    "lehrer": "Teilt jedem Kind seine Fassung aus und macht an der Dokumentenkamera vor: „Finger unter das erste Wort. Lies bis zum Zeichen am Ende.“\nSagt: „Findest du, wo Mimi ist, dann verrate es noch nicht. Male oder unterstreiche, was immer wieder kommt.“\nSetzt sich zu den Kindern, die Hilfe brauchen, und liest die erste Frage mit ihnen. Fragt: „Wo sucht man hier? Zeig es mir auf der Tafelkarte.“\nSchluss für alle: „Wo ist Mimi? Zeigt gleichzeitig auf die Karte.“",
+    "kinder": "Lesen Zeile für Zeile mit dem Finger. In der Bildfassung benennen sie das Bild mit: „Ist Mimi im Haus?“\nMerken: „Nein, nein, nein steht schon wieder da.“\nMalen oder unterstreichen die wiederkehrenden Zeilen und lesen der Nachbarin oder dem Nachbarn eine Zeile vor.\nZeigen alle zugleich auf den Baum.",
     "medien": [
      {
       "typ": "blatt",
@@ -178,21 +179,50 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jede Zeile ist ein Sinnschritt. Das Muster entlastet das Erlesen: Nach der ersten Frage muss fast nur noch der Ort neu gelesen werden [[nefzer15 27]].",
+    "kommentar": "Jede Zeile ist ein Sinnschritt. Weil Frage und Antwort wiederkommen, ist nach der ersten Frage fast nur noch der Ort neu zu lesen. Das gleichzeitige Zeigen lässt jedes Kind antworten und zeigt, wer den Schluss verstanden hat.",
     "kommentarAp": "Beide Fassungen sehen wie ein eigenes kleines Buch aus. Niemand muss laut vor allen lesen, der Erfolg ist trotzdem sichtbar.",
     "auftrag": [
      "12 Minuten",
-     "Lies die Geschichte mit dem Finger und finde, was immer wieder kommt.",
-     "Zuerst allein, dann mit dem Nachbarkind",
+     "Lies mit dem Finger und finde Mimi.",
+     "Zuerst allein, dann eine Zeile für das Nachbarkind",
      "Bildkarten an der Tafel und die Lehrkraft am Tisch",
      "Fertig, wenn du weißt, wo Mimi ist.",
-     "Zeig es deinem Nachbarkind im Text.",
-     "Blatt „Mein Lesebuch“"
+     "Alle zeigen gleichzeitig auf die Tafelkarte.",
+     "Dein Lesebuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Fassung mit Bildern, die ersten zwei Zeilen zusammen mit der Lehrkraft, und malt „Nein, nein, nein.“ gelb an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest den ganzen Text ohne Bilder, unterstreicht Frage und Antwort und beginnt danach die neue Frage auf den Schreiblinien."
+     }
     ]
    },
    {
+    "phase": "Bewegungspause: Suchst du im Haus?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft: „Ist Mimi im Haus?“ und formt mit den Armen ein Dach. Weiter mit Tasche (Arm als Henkel), Kiste (in die Hocke) und Ball (große runde Arme).\nRuft zuletzt: „Ist Mimi im Baum?“ und streckt die Arme hoch. Dann darf ein Kind die Fragen rufen.",
+    "kinder": "Stehen auf, machen das Zeichen zum Ort und rufen: „Nein, nein, nein.“ Dabei schütteln sie den Kopf.\nBeim Baum rufen sie: „Miau! Ja!“",
+    "medien": [],
+    "kommentar": "Nach dem stillen Lesen bewegen sich alle. Frage und Antwort werden dabei noch einmal mit Betonung gesprochen, so klingt das Vorlesen zu zweit gleich sicherer.",
+    "kommentarAp": "Alle machen gleichzeitig mit. Ein Kind als Ausrufer bekommt eine kleine Rolle ohne Lesedruck."
+   },
+   {
     "phase": "Anschlussphase",
-    "min": 9,
+    "min": 11,
     "soz": [
      "pa"
     ],
@@ -206,8 +236,8 @@
      3,
      4
     ],
-    "lehrer": "Macht mit einem Kind vor: Ich frage, du antwortest. Dann tauschen.\nHört bei einigen Paaren zu. Wer sicher liest, erfindet mit den Wörtern aus der Aufgabe eine neue Frage.\nLobt genau: „Du hast bei der Frage die Stimme nach oben genommen.“",
-    "kinder": "Lesen in Rollen vor: Ein Kind fragt, das andere antwortet „Nein, nein, nein.“\nTauschen die Rollen.\nSagen oder schreiben eine neue Seite, zum Beispiel „Ist Mimi im Korb?“",
+    "lehrer": "Macht mit einem Kind vor: „Ich frage, du antwortest. Die Frage geht am Ende mit der Stimme nach oben.“ Dann tauschen.\nStellt die Lautstärke auf Flüstern und hört bei Paaren zu.\nSagt nach etwa 6 Minuten: „Erfindet eine neue Frage. Wo könnte man noch suchen?“\nSicherung: Drei oder vier Paare spielen ihre neue Frage vor, alle antworten: „Nein, nein, nein.“",
+    "kinder": "Lesen mit zwei Rollen: Ein Kind fragt, das andere antwortet.\nTauschen die Rollen.\nSagen eine neue Frage, zum Beispiel „Ist Mimi im Korb?“, wer kann, schreibt sie auf.\nSpielen vor und antworten im Chor.",
     "medien": [
      {
       "typ": "blatt",
@@ -220,19 +250,29 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Ampel"
+      "name": "Lautstärke-Anzeige"
      }
     ],
     "kommentar": "Das Vorlesen zu zweit übt den Text ein zweites Mal mit Sinn. Die neue Frage zeigt, ob das Muster verstanden ist.",
     "kommentarAp": "Feste Rollen geben Sicherheit, jedes Kind kommt dran. Die Wahl beim Erfinden stärkt die Freude am Selbermachen.",
     "auftrag": [
-     "9 Minuten",
-     "Lest mit zwei Rollen vor und tauscht.",
+     "11 Minuten",
+     "Lest mit zwei Rollen, tauscht und erfindet eine Frage.",
      "Zu zweit",
-     "Antwortsatz steht im Text, Wörter für neue Fragen auf den Bildkarten und in Aufgabe 2 der Fassung ohne Bilder",
-     "Fertig, wenn beide einmal gefragt und geantwortet haben.",
-     "Das Partnerkind nickt, wenn die Frage zu hören war.",
-     "Blatt „Mein Lesebuch“"
+     "Der Antwortsatz steht auf jedem Blatt.",
+     "Fertig, wenn beide gefragt und geantwortet haben und ihr eine neue Frage habt.",
+     "Einige Paare spielen die neue Frage vor.",
+     "Dein Lesebuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Antwort „Nein, nein, nein.“ und den Schluss und sagt die neue Frage mit Zeigen auf etwas im Raum."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die Fragen mit Fragestimme und schreibt die neue Frage unter Aufgabe 2."
+     }
     ]
    },
    {
@@ -250,24 +290,25 @@
      2,
      3
     ],
-    "lehrer": "Fragt: „Was hat dir beim Lesen geholfen?“\nHält die Antworten an der Tafel fest: „Sätze, die wiederkommen. Bilder. Der Finger.“\nLässt mit dem Daumen zeigen: „Ich habe ein ganzes Buch gelesen.“\nLässt jedes Kind sein Blatt in einen gefalteten bunten Einband legen: „Das ist dein Buch.“\nKündigt an, dass die Lesebücher in die Leseecke kommen oder mit nach Hause gehen.",
-    "kinder": "Nennen eine Hilfe, zum Beispiel „Nein, nein, nein kam immer wieder.“\nZeigen den Daumen und lesen auf Wunsch eine Lieblingszeile vor.",
+    "lehrer": "Fragt: „Was hat dir beim Lesen geholfen?“\nHält die Antworten mit kleinen Zeichen an der Tafel fest: Finger, Bild, runder Pfeil für „kommt wieder“.\nFragt: „Zeig mit dem Daumen: Ich habe heute ein ganzes Buch gelesen.“\nGibt jedem Kind ein gefaltetes buntes Blatt als Einband: „Leg dein Blatt hinein. Das ist dein Buch. Lies es heute jemandem vor.“",
+    "kinder": "Nennen eine Hilfe, zum Beispiel: „Nein, nein, nein kam immer wieder.“\nZeigen den Daumen.\nLegen das Blatt in den Einband und schreiben oder malen vorn eine Katze darauf.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild: Das hilft beim Lesen"
      },
      {
       "typ": "frei",
-      "name": "Leseecke der Klasse"
+      "name": "je Kind 1 gefaltetes buntes Blatt als Einband"
      }
     ],
     "kommentar": "Die Kinder benennen selbst, was ihnen geholfen hat, und können dieses Wissen im nächsten Buch nutzen.",
     "kommentarAp": "Der Stolz auf ein ganzes Buch wird sichtbar gemacht. Keiner wird nach Tempo verglichen."
    }
   ],
-  "material": "Blatt „Mein Lesebuch“ in zwei Fassungen: mit Bildern im Satz und als ganzer Text\nBildkarten zu Haus, Tasche, Kiste, Ball, Baum und Katze, ausgeschnitten und groß an die Tafel\nEin Katzenbild oder Stofftier für den Einstieg\nBuntstifte in Gelb, Bleistifte\nJe Kind ein buntes Blatt, in der Mitte gefaltet, als Bucheinband",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Erfahrung steht im Mittelpunkt: Ein wiederkehrendes Satzmuster hilft, einen ganzen Text selbst zu lesen.\n– Der Text ist eigens für die Stunde geschrieben: Präsens, kurze Sinnzeilen, vertraute Wörter, ein Muster mit Schlusswendung.\n\nDifferenzierung\n– Basis: Fassung mit Bildern statt Nomen, Lesefinger, gemeinsames Lesen der ersten Zeilen am Tisch, beim Vorlesen nur die Antwort.\n– Erweitert: Fassung ohne Bilder, Frage und Antwort unterstreichen, eine neue Seite schreiben.\n– Sprache: Die Präpositionen im, in der und am werden beim Legen der Bildkarten gesprochen und gezeigt.\n– Die Fassungen werden verteilt, ohne sie als leicht oder schwer zu benennen.\n\nWenn die Zeit knapp wird\n– Die neue Seite wird nur mündlich erfunden, das Schreiben folgt in der nächsten Stunde.",
+  "material": "1 Katzenbild oder Stofftier mit Tuch\n24 bunte Blätter, gefaltet, als Einband\nBuntstifte (Gelb) und Bleistifte\nMagnete für die Ortskarten",
+  "notizen": "Plan B\n– Reicht die Zeit nicht, wird die neue Frage nur mündlich erfunden.\n– Fehlen die Versteckkarten, versteckt ein Kind einen Radiergummi unter einem von vier Heften mit Zettel „Haus“, „Tasche“ und so weiter.\n\nErwartete Ergebnisse\n– Mimi ist im Baum. Immer wieder kommen „Ist Mimi …?“ und „Nein, nein, nein.“\n\nOrganisation\n– Die Fassungen werden ausgeteilt, ohne sie leicht oder schwer zu nennen.\n– Beim Chor und in der Bewegungspause genügt der Platz neben dem Stuhl.",
   "sachanalyse": "Lesenlernen und Textmodelle\n– Lesenlernen läuft in vier Phasen, in jeder brauchen Kinder ein anderes, passendes Buch [[nefzer15 24–25]]\n– In der Phase des Lautbezugs erlesen Kinder Wörter und Sätze über die Buchstaben-Laut-Zuordnung, meist ab Klasse 1 [[nefzer15 24–25]]\n– Vignettentexte zum Selberlesen ersetzen häufige Nomen durch kleine Bilder [[nefzer15 24–25]]\n– Ein Buch wird zuerst einer Phase zugeordnet und daran gemessen, was das Kind kann und lernen soll [[nefzer15 25]]\n\nWas das Lesen erleichtert\n– Muster und Wiederholung helfen: Wer schon Erlesenes wiedererkennt, liest mit Lust weiter [[nefzer15 27]]\n– Präsens ist leichter als Präteritum, weil Zeitsprünge entfallen [[nefzer15 27]]\n– Stolperstellen sind lange oder ungewohnte zusammengesetzte Wörter und Substantivierungen [[nefzer15 27–28]]\n– Kurze Sätze mit einfacher Ordnung sind überschaubar [[nefzer15 28]]\n– Sinnbezogener Flattersatz unterstützt die begrenzte Blickspanne beim Lesen [[nefzer15 28–29]]\n– Vignetten sollen eindeutig sein [[nefzer15 29–30]]\n\nSchriftbild und Zweck\n– Conrady empfiehlt 14 bis 16 Punkt, linksbündige Zeilen ohne Worttrennung und jede Zeile als Sinnschritt [[conrady98 9–11]]\n– Ein Erstlesebuch soll schon jetzt gern gelesen werden und nicht erst auf spätere Bücher vorbereiten [[conrady98 5]]\n– Leser kann nur werden, wer lesen lernt, und bleiben nur, wer sich für das Gelesene begeistert [[nefzer15 30]]",
   "lernvoraussetzungen": "Die Kinder kennen die meisten Buchstaben des Textes und können kurze Wörter lautierend erlesen. Einige lesen noch mit Bildhilfe, andere schon ganze Zeilen. Partnerarbeit im Flüsterton ist bekannt.",
   "lv": {
@@ -340,6 +381,143 @@
    "Die Schülerinnen und Schüler können beim Vergleichen der Zeilen richtig die wiederkehrenden Sätze markieren.",
    "Die Schülerinnen und Schüler können mit einem Partnerkind in verteilten Rollen deutlich die geübte Geschichte vorlesen.",
    "Die Schülerinnen und Schüler können nach dem Muster der Geschichte verständlich eine neue Frage mit Antwort formulieren."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ortskarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "das Haus",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/haus.webp"
+     },
+     {
+      "v": "die Tasche",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/tasche.webp"
+     },
+     {
+      "v": "die Kiste",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/kiste.webp"
+     },
+     {
+      "v": "der Ball",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/ball.webp"
+     },
+     {
+      "v": "der Baum",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/baum.webp"
+     },
+     {
+      "v": "die Katze",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hauskatze.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Versteckkarten für Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/haus.webp"
+     },
+     {
+      "v": "Tasche",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/tasche.webp"
+     },
+     {
+      "v": "Kiste",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/kiste.webp"
+     },
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/ball.webp"
+     },
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hauskatze.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild: Das hilft beim Lesen",
+    "art": "text",
+    "text": "Das hilft mir beim Lesen\n\nFinger   unter die Zeile\nBild     zeigt den Ort\nSatz     kommt wieder: Nein, nein, nein.\n\n(Zu jedem Wort ein kleines Zeichen malen: Finger, Haus, runder Pfeil.)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mimi verstecken",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die Karten Haus, Tasche, Kiste, Ball und Katze. Macht vor: „Augen zu. Ich verstecke Mimi unter einer Karte. Jetzt frag.“\nSagt: „Antworte mit Nein, nein, nein. Hat dein Partner die richtige Karte, rufst du: Miau!“",
+   "kinder": "Verstecken die Katzenkarte unter einer Ortskarte.\nFragen „Ist Mimi in der Kiste?“, antworten und tauschen.\nSagen am Ende einen ganzen Satz: „Mimi ist in der Kiste.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Versteckkarten für Paare"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Paare früh fertig sind. Jetzt entscheidet die Frage selbst, welche Antwort passt, und die Kinder müssen genau hinhören statt den Text aufzusagen. Das Stundenziel ist auch ohne dieses Spiel erreicht."
+  },
+  "dida": {
+   "exemplar": "„Wo ist Mimi?“ steht für Erstlesetexte, die ein Satzmuster wiederholen und nur an einer Stelle abwandeln. Wer hier merkt, dass Bekanntes wiederkommt, kann diese Lesehilfe auch in anderen Reihungsgeschichten nutzen. Die Suche nach einem Tier ist dafür nur der Anlass.",
+   "gegenwart": "Suchen und Verstecken kennen Kinder der ersten Klasse aus dem Spiel und von verlegten Sachen. Viele haben Bücher bisher vorgelesen bekommen. Dass sie jetzt selbst eines von vorn bis hinten lesen können, ist für sie neu und unmittelbar wichtig.",
+   "zukunft": "Sinnzeilen, Fragezeichen und wiederkehrende Sätze begegnen den Kindern in längeren Büchern wieder. Die oft gelesenen Wörter „Ist“, „im“, „in der“ und „Nein“ werden mit der Zeit auf einen Blick erkannt. Darauf baut das flüssige Lesen auf.",
+   "struktur": "Vier Dinge hängen zusammen: die immer gleiche Frage, der wechselnde Ort, die immer gleiche Antwort und der Bruch am Schluss. Weil vier Mal „Nein“ kommt, wirkt „Miau!“ als Lösung. Der Ort bestimmt, ob es „im“, „in der“ oder „am“ heißt.",
+   "zugang": "Die verschwundene Katze macht aus dem Lesen eine Suche mit offenem Ausgang. Die Ortskarten geben jedem unbekannten Wort vorher ein Bild. Die Baumfrage wird bewusst nicht beantwortet, so bleibt ein Grund, bis zur letzten Zeile zu lesen.",
+   "reduktion": "Ausgewählt sind fünf Orte, ein Frage- und ein Antwortsatz im Präsens. Nebenfiguren, Vergangenheit und lange Sätze fehlen. In der Bildfassung ersetzen Bilder die Ortswörter, dort wird also nicht jedes Wort erlesen. Das ist vertretbar, weil auch diese Kinder die Sätze ringsum selbst lesen und den Sinn mitvollziehen.",
+   "methodik": "Die Geschichte wird nicht vorgelesen, sonst könnten die Kinder sie auswendig mitsprechen. Vorentlastet werden nur Orte und Frageform. Zuerst liest jedes Kind allein mit dem Finger, erst danach zu zweit in Rollen, damit nicht das schnellere Kind für beide liest. Die Bewegungspause liegt zwischen Lesen und Vorlesen und übt die Betonung ohne Blatt.",
+   "diff": "Alle lesen dieselbe Geschichte und können gemeinsam über den Schluss sprechen. Basis hat das Blatt mit Bildern, liest mit der Lehrkraft an und übernimmt die Antwort. Erweitert hat den Text ohne Bilder, liest die Fragen und schreibt eine neue. Gibt ein Kind nach der ersten Zeile auf oder rät nur nach den Bildern, liest die Lehrkraft mit dem Finger an und lässt es die nächste Frage allein versuchen.",
+   "schwierig": "Ein Kind spricht das Muster auswendig und schaut nicht mehr hin: Die Lehrkraft lässt es mit dem Finger ein einzelnes Wort zeigen, zum Beispiel „Kiste“. Ein Kind liest „im Tasche“: Sie legt die Karte „die Tasche“ daneben und spricht „in der Tasche“ vor. Schnelle Kinder rufen den Schluss laut heraus: Vorher wird ein Zeichen für „Ich weiß es“ vereinbart, ein Finger an den Lippen."
+  },
+  "vorher": [
+   {
+    "t": "Die zwei Fassungen des Lesebuchs passend zur Lerngruppe kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Ortskarten einmal und 12 Sätze Versteckkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "24 bunte Blätter in der Mitte falten",
+    "tage": 1
+   },
+   {
+    "t": "Katzenbild oder Stofftier und ein Tuch zum Abdecken bereitlegen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -537,7 +715,7 @@
      "bf": 0.1
     },
     {
-     "anw": "Welcher Satz kommt immer wieder? Male die Zeilen gelb an.",
+     "anw": "Male an: Nein, nein, nein.",
      "loesung": "Nein, nein, nein.",
      "niveau": 1,
      "z": 0,
@@ -575,7 +753,7 @@
      "bf": 0.35
     },
     {
-     "anw": "Unterstreiche, was immer wieder kommt.",
+     "anw": "Unterstreiche, was wieder kommt.",
      "loesung": "„Ist Mimi …?“ und „Nein, nein, nein.“",
      "niveau": 2,
      "z": 0,
@@ -583,39 +761,12 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Schreibe eine neue Seite: Wo sucht man Mimi noch? Zum Beispiel: im Bett, im Korb, im Topf.",
-     "loesung": "Ist Mimi im Korb?\nNein, nein, nein.",
+     "anw": "Schreibe eine neue Frage. Im Bett? Im Korb?",
+     "loesung": "Ist Mimi im Korb?",
      "niveau": 3,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
-    }
-   ]
-  },
-  {
-   "id": "b3",
-   "name": "Bildkarten zu den Orten",
-   "s": {
-    "titel": "Wo ist Mimi?",
-    "groesse": 16,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "klasse": "1",
-    "lin": "1"
-   },
-   "bs": [
-    {
-     "karten": "das Haus |  | bilder/deutsch/bwgs/haus.webp\ndie Tasche |  | bilder/deutsch/bwgs/tasche.webp\ndie Kiste |  | bilder/deutsch/bwgs/kiste.webp\nder Ball |  | bilder/deutsch/bwgs/ball.webp\nder Baum |  | bilder/deutsch/bwgs/baum.webp\ndie Katze |  | bilder/sachunterricht/haustiere/hauskatze.webp",
-     "inhalt": "wortbild",
-     "proSeite": "6",
-     "artikel": true,
-     "schnitt": true,
-     "quelle": false,
-     "typ": "begriffskarten"
     }
    ]
   }

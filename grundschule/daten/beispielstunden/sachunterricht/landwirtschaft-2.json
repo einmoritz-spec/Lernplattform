@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Getreideernte früher und heute nachspielen, vergleichen und Auswirkungen der Technik auf die Arbeit beschreiben",
+  "grobziel": "An der Getreideernte nachspielen und vergleichen, wie Menschen früher gearbeitet haben und heute arbeiten",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
     "selbst"
    ],
    "quelle": {
-    "id": "pr-ne",
-    "t": "an Beispielen aus ihrem eigenen Alltag (z.B. Trinkwasser, Nahrungsmittel, Kleider, Spielzeuge) beschreiben und kommentieren, wie wir abhängig sind von unserer Umwelt, von Arbeiten und Dienstleistungen von Menschen in der Nähe und Ferne"
+    "id": "th26-s-13",
+    "t": "erkennen, dass die Menschen in vergangenen Zeiten anders lebten als heute"
    }
   },
   "kinderziel": "Heute ernten wir wie früher und wie heute und finden heraus, was sich geändert hat.",
@@ -115,17 +115,13 @@
      "Think-Pair-Share"
     ],
     "tz": [],
-    "lehrer": "Zeichnet links eine Sense an die Tafel und zeigt rechts das Foto eines Mähdreschers. Wartet.\nFragt: „Beides holt Getreide vom Feld. Wie lange braucht man damit für ein großes Feld?“\nLässt zu zweit schätzen und schreibt die Schätzungen in zwei Spalten.\nFragt: „Was muss alles passieren, bis die Körner trocken gelagert sind?“\nSchreibt die Forscherfrage an: Was ist bei der Ernte gleich geblieben, was ist anders?",
+    "lehrer": "Hängt links das Bild der Sense und rechts das Bild des Mähdreschers auf. Wartet.\nFragt: „Beides holt Getreide vom Feld. Wie lange braucht man damit für ein großes Feld?“\nLässt zu zweit schätzen und schreibt die Schätzungen in zwei Spalten.\nFragt: „Was muss alles passieren, bis die Körner trocken gelagert sind?“\nSchreibt die Forscherfrage an: Was ist bei der Ernte gleich geblieben, was ist anders?",
     "kinder": "Beschreiben die beiden Bilder.\nSchätzen zu zweit, zum Beispiel „Mit der Sense einen ganzen Tag“.\nNennen Schritte: „abschneiden“, „wegbringen“, „die Körner rausholen“.",
     "medien": [
      {
-      "typ": "thema",
-      "ref": "sachunterricht/landwirtschaft?abschnitt=bilder",
-      "name": "Foto Mähdrescher"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafelzeichnung Sense"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sense und Mähdrescher"
      }
     ],
     "kommentar": "Die Schätzung bleibt stehen und wird später nicht an echten Zahlen gemessen, sondern am eigenen Erleben verfeinert. Die Frage nach gleich und anders richtet den Blick auf die Arbeitsschritte."
@@ -144,12 +140,27 @@
      1,
      2
     ],
-    "lehrer": "Legt die 24 „Halme“ (Briefumschläge) als Feld aus, stellt am anderen Raumende die Scheune (Karton) auf.\nLegt die vier Schrittkarten ungeordnet hin: „Was zuerst?“\nMacht jeden Schritt einmal vor, auch das Schneiden mit leerer Hand: „Wir brauchen kein Werkzeug.“\nTeilt die Rollen der ersten Runde zu und erklärt die Regeln (Notizen).",
+    "lehrer": "Legt die 24 „Halme“ (Briefumschläge) als Feld aus und stellt am anderen Raumende die Scheune (Karton) auf.\nLegt die vier großen Schrittkarten ungeordnet hin: „Was zuerst?“\nMacht jeden Schritt einmal vor, auch das Schneiden mit leerer Hand: „Wir brauchen kein Werkzeug.“\nVerteilt die Umhängekarten für die erste Runde und liest die Spielregeln vor.",
     "kinder": "Ordnen die Karten: schneiden, binden, tragen, dreschen.\nSchauen zu und wiederholen die Regeln.\nGehen an ihren Platz und hängen sich ihre Schrittkarte um.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Umhängekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielregeln"
+     },
+     {
       "typ": "frei",
-      "name": "24 gefüllte Umschläge, Papierringe, Scheune, Dreschschüssel, Schrittkarten"
+      "name": "24 gefüllte Umschläge, 8 Papierringe, Karton, Schüssel"
      }
     ],
     "kommentar": "Die Reihenfolge wird vor dem Spielen geklärt, damit das Spiel keine Regelfragen beantwortet, sondern die Schritte erlebbar macht."
@@ -169,17 +180,22 @@
      1,
      2
     ],
-    "lehrer": "Gibt das Startzeichen und die Zeitnehmer drücken die Stoppuhr.\nAchtet auf: ein Halm pro Schneidegriff, gehen statt rennen.\nStoppt, wenn alle Körner in der Schüssel sind. Lässt die Zeit anschreiben.\nFragt: „Wer hat wie oft gewartet? Wer war am stärksten beschäftigt?“",
-    "kinder": "8 Kinder „schneiden“ (heben je einen Umschlag auf und legen ihn zur Bindestelle).\n4 Kinder schieben immer 4 Halme durch einen Papierring, zusammen entstehen 6 Garben.\n4 Kinder tragen die Garben einzeln zur Scheune.\n6 Kinder öffnen dort Umschläge und schütteln die Körner heraus.\n2 Kinder messen die Zeit.\nRäumen danach gemeinsam die Körner wieder in die Umschläge ein (3 je Umschlag), stecken die Laschen ein und legen das Feld neu aus.",
+    "lehrer": "Gibt das Startzeichen, die Zeitnehmer drücken die Stoppuhr.\nAchtet auf: ein Halm pro Griff, gehen statt rennen.\nStoppt, wenn alle Körner in der Schüssel sind. Lässt die Zeit anschreiben.\nFragt: „Wer hat gewartet? Wer war am stärksten beschäftigt?“",
+    "kinder": "8 Kinder „schneiden“ (jedes hebt nacheinander 3 Umschläge auf und bringt sie zur Bindestelle).\n4 Kinder schieben immer 4 Halme durch einen Papierring, zusammen entstehen 6 Garben.\n4 Kinder tragen die Garben einzeln zur Scheune.\n6 Kinder öffnen dort die Umschläge und schütteln die Körner heraus.\n2 Kinder messen die Zeit.\nFüllen danach gemeinsam die Körner wieder ein (3 je Umschlag), stecken die Laschen ein und legen das Feld neu aus.",
     "medien": [
      {
-      "typ": "werkz",
-      "ref": "timer",
-      "name": "Timer"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielregeln"
      },
      {
       "typ": "frei",
       "name": "2 Stoppuhren"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
      }
     ],
     "kommentar": "Die lange Kette aus vielen Händen ist das Modell für Handarbeit. Das Wiedereinfüllen nach dem Stoppen hält alle beschäftigt und richtet das Feld für die zweite Runde her."
@@ -200,12 +216,17 @@
      1,
      3
     ],
-    "lehrer": "Wählt drei Kinder als „Mähdrescher“: Sie bleiben Schulter an Schulter.\nRegel: Sie gehen über das Feld, öffnen jeden Halm sofort und schütten die Körner in den Korntank (Schuhkarton), den sie auf dem Boden mitschieben. Erst am Ende bringen sie ihn zur Scheune.\nGibt den 19 anderen den Auftrag: „Zählt: Was macht der Mähdrescher gleichzeitig? Was lässt er weg?“\nStoppt mit zwei neuen Zeitnehmern.",
+    "lehrer": "Wählt drei Kinder als „Mähdrescher“: Sie bleiben Schulter an Schulter und sind zusammen eine Maschine.\nSie gehen über das Feld, öffnen jeden Halm sofort und schütten die Körner in den Korntank, den sie mitschieben. Erst am Ende bringen sie ihn zur Scheune.\nGibt den anderen den Auftrag: „Zählt: Was macht der Mähdrescher gleichzeitig? Welchen Weg spart er?“\nStoppt mit zwei neuen Zeitnehmern.",
     "kinder": "Die drei Kinder gehen gemeinsam über das Feld, jedes nimmt seine Spur und leert die Umschläge.\nDie anderen beobachten und zählen auf, zum Beispiel „Er trägt nicht jedes Bündel einzeln“.\nZwei Kinder messen die Zeit und schreiben sie neben die erste.",
     "medien": [
      {
       "typ": "frei",
       "name": "Korntank (Schuhkarton), 2 Stoppuhren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielregeln"
      }
     ],
     "kommentar": "Der Mähdrescher fasst Schritte zusammen. Dass 19 Kinder nichts zu tun haben, ist kein Organisationsfehler, sondern die Beobachtung, um die es gleich geht."
@@ -226,12 +247,18 @@
      2,
      3
     ],
-    "lehrer": "Zeigt beide Zeiten und fragt: „Wie viele Kinder haben gearbeitet, wie lange?“\nFragt: „Was ist gleich geblieben?“ und „Was haben die 19 anderen jetzt Zeit zu tun?“\nSagt: „In Wirklichkeit ist der Unterschied viel größer: Was früher stundenlange Handarbeit war, schafft heute ein Mähdrescher in Minuten.“\nLässt die Erweitert-Kinder sagen, was das Spiel vereinfacht.",
+    "lehrer": "Zeigt beide Zeiten und fragt: „Wie viele Kinder haben gearbeitet, wie lange?“\nFragt: „Was ist gleich geblieben?“ und „Was haben die anderen jetzt Zeit zu tun?“\nSagt: „In Wirklichkeit ist der Unterschied viel größer: Was früher stundenlange Handarbeit war, schafft heute ein Mähdrescher in Minuten. Am Steuer sitzt meist nur ein Mensch.“\nLässt die Erweitert-Kinder sagen, was das Spiel vereinfacht.",
     "kinder": "Nennen nach kurzem Austausch zu zweit: früher 22 Kinder, heute 3 Kinder, je mit der gemessenen Zeit. Die Werte kommen an die Tafel.\nSagen: „Die Schritte sind geblieben, die Maschine macht sie zusammen.“\nVermuten, zum Beispiel „Die können jetzt etwas anderes machen“.\nZu Vereinfachungen zum Beispiel: „Echte Körner sitzen fest“, „Die Maschine kostet Geld und braucht Kraftstoff“.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild mit zwei Spalten"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Karten"
      }
     ],
     "kommentar": "Die Zahlen aus dem eigenen Spiel tragen die Aussage. Der Hinweis auf die Wirklichkeit verhindert, dass das Modell für die echte Geschwindigkeit gehalten wird."
@@ -251,12 +278,22 @@
     "tz": [
      4
     ],
-    "lehrer": "Gibt jeder der 6 Vierergruppen eine Berufskarte (Notizen) mit Vorlesetext.\nAuftrag: „Malt oder schreibt ein Bild zu eurer Karte und findet einen Satz: Heute muss man …, weil …“\nLegt eine lange Schnur auf den Boden, links „früher“, rechts „heute“.\nRuft die Gruppen nacheinander, ihre Karte zu legen. Fragt: „Gab es das früher? Wer hilft euch jetzt?“",
-    "kinder": "Lesen die Karte laut vor, bei zwei Sätzen jeden Satz ein anderes Kind.\nMalen, zum Beispiel eine Drohne über dem Feld, und formulieren ihren Satz.\nLegen die Sensenzeichnung, die vier Schrittkarten und eine Garbe links, das Mähdrescherbild und die Berufskarten rechts.\nStellen vor, zum Beispiel „Heute muss man mit dem Computer umgehen, weil Sensoren zeigen, wo Wasser fehlt“.\nWer früher fertig ist, malt eine zweite Sache zur Ernte.",
+    "lehrer": "Gibt jeder der 6 Vierergruppen eine Berufskarte.\nAuftrag: „Malt ein Bild zu eurer Karte und findet einen Satz: Heute muss man …, weil …“\nLegt eine lange Schnur auf den Boden, links die Karte „früher“, rechts „heute“.\nRuft die Gruppen nacheinander, ihre Karte zu legen. Fragt: „Gab es das früher schon? Was muss man dafür können?“",
+    "kinder": "Lesen die Karte laut vor, jeden Satz ein anderes Kind.\nMalen, zum Beispiel eine Drohne über dem Feld, und formulieren ihren Satz.\nLegen Sense und Schrittkarten links, Mähdrescher und Berufsbilder rechts.\nStellen vor, zum Beispiel „Heute muss man mit dem Computer umgehen, weil Computer beim Füttern helfen“.\nWer früher fertig ist, malt eine zweite Sache zur Ernte.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Berufskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Karten"
+     },
+     {
       "typ": "frei",
-      "name": "6 Berufskarten, 6 Blätter A4, Stifte, Schnur, Kärtchen „früher“ und „heute“, die 4 Schrittkarten, Sensenzeichnung, Mähdrescherbild"
+      "name": "6 Blätter A4, Stifte, Schnur etwa 3 m"
      }
     ],
     "kommentar": "Der Wandel wird über Aufgaben sichtbar, die neu dazugekommen sind, nicht nur über Maschinen. Das Bodenbild hält Gleiches und Neues nebeneinander.",
@@ -268,6 +305,16 @@
      "Fertig, wenn Bild und Satz da sind.",
      "Lest den Satz einander vor.",
      "Berufskarte für das Bodenbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lesen den ersten Teil der Karte, malen und sprechen den Satz mit dem Anfang „Heute muss man …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleichen ihre Aufgabe mit einer Arbeit von früher und sagen, was dafür dazugekommen ist."
+     }
     ]
    },
    {
@@ -296,8 +343,8 @@
     "kommentar": "Die Streitfrage prüft, ob die Kinder weniger körperliche Arbeit von weniger Können unterscheiden. Beides darf begründet werden."
    }
   ],
-  "material": "Feld: 24 Briefumschläge (Lasche nur eingesteckt, nicht geklebt) mit je 3 Papierschnipseln als Körner, zusammen 72\n6 Papierringe (Streifen 30 cm, zusammengeklebt) als Garbenband und 2 Ersatz\n1 Karton „Scheune“, 1 Schüssel für die Körner, 1 Schuhkarton „Korntank“\n2 Stoppuhren, Timer\nSchnur oder Klammern, um die Schrittkarten und die Schilder „Zeit“ umzuhängen\nSchrittkarten mit Bild und Wort: „schneiden“ (8-mal), „binden“ (4-mal), „tragen“ (4-mal), „dreschen“ (6-mal), 2 Schilder „Zeit“, dazu je 1 große Karte pro Schritt für die Tafel\n6 Berufskarten (Wortlaut in den Notizen), 6 Blätter A4, Stifte\nSchnur etwa 3 m, Kärtchen „früher“ und „heute“, Sensenzeichnung, Foto Mähdrescher\nPlatz: freie Fläche, Feld und Scheune etwa 6 m auseinander",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Schritte bleiben, Maschinen erledigen sie schneller und mit weniger Menschen. Dafür ist neues Können dazugekommen.\n– Tierhaltung und Einkaufen kommen nicht vor.\n– Das Spiel ist ein Modell. Die Zeiten aus dem Raum sind keine Zeiten vom Feld.\nSpielregeln\n– Alle gehen, niemand rennt. Schneiden heißt: mit der leeren Hand einen Umschlag aufheben.\n– Ein Halm pro Griff, eine Garbe (4 Umschläge im Ring) pro Weg.\n– Dreschen heißt: Umschlag öffnen, Körner in die Schüssel schütteln.\n– Gestoppt wird, wenn das letzte Korn in der Schüssel ist, beim Mähdrescher, wenn der Korntank in der Scheune steht.\n– Vorher einmal ausprobieren: Welche Runde schneller ist, hängt von den Kindern ab. Der Vergleich trägt trotzdem, weil 3 Kinder die Arbeit von 22 erledigen. Braucht der Mähdrescher mehr als doppelt so lange, dürfen die Umschläge für ihn mit offener Lasche liegen.\nBerufskarten (je Gruppe eine)\n– 1 Sensoren und Drohnen: „Sensoren im Boden und Drohnen in der Luft prüfen, wo Pflanzen Wasser oder Dünger brauchen.“\n– 2 Computer: „Auf dem Hof helfen Computer beim Anbau und beim Füttern. Damit muss man sich auskennen.“\n– 3 Geld und Regeln: „Ein Hof muss gut rechnen. Es gibt Vorschriften und Förderungen, die man verstehen muss.“\n– 4 Hofladen: „Manche verkaufen Marmelade, Käse oder Wurst im eigenen Laden. Dafür muss man gut werben.“\n– 5 Biogas: „Manche Höfe betreiben eine Biogasanlage. Dort entsteht aus Gülle und Pflanzen ein Gas, aus dem man Strom machen kann.“\n– 6 Urlaub: „Auf manchen Höfen kann man Urlaub machen. Dann sind Gäste zu betreuen.“\nTafelbild\n– Zwei Spalten „früher“ und „heute“ mit drei Zeilen: Wie viele Kinder arbeiten? Wie lange? Welche Schritte?\n– Darunter: Die Schritte sind geblieben. Die Maschine erledigt sie zusammen.\nDifferenzierung\n– Basis: eine Station mit Schrittkarte, beim Vergleich der Satz „Früher halfen … Kinder, heute …“, Satz am Bodenbild mit Satzanfang.\n– Erweitert: Zeitnehmer in beiden Runden, Schritte benennen, die der Mähdrescher zusammenfasst, erklären, was das Spiel vereinfacht.\n– Niemand wird nach dem Hof der Familie ausgefragt.\nSicherheit\n– Keine echten Werkzeuge. Echte Sensen und Maschinen sind für Kinder gefährlich, nur als Bild zeigen.\n– Spielfläche frei räumen, Umschläge nicht als Rutschfläche liegen lassen. Schnipsel am Ende aufkehren.\nWenn die Zeit knapp wird\n– Das Bild zur Berufskarte weglassen, nur den Satz sagen.",
+  "material": "24 Briefumschläge mit je 3 Papierschnipseln (72 Körner)\n8 Papierringe (6 und 2 Ersatz)\n1 Karton „Scheune“, 1 Schüssel, 1 Schuhkarton „Korntank“\n2 Stoppuhren, Timer, Schnüre oder Klammern zum Umhängen\n6 Blätter A4, Stifte, Schnur etwa 3 m",
+  "notizen": "Erwartete Ergebnisse\n– Früher arbeiten 22 Kinder, beim Mähdrescher 3. Welche Runde schneller ist, hängt von den Kindern ab. Der Vergleich trägt trotzdem, weil 3 die Arbeit von 22 erledigen.\n– Gleich: schneiden, dreschen, Körner bergen. Anders: Werkzeug, Zahl der Helfer, neue Aufgaben.\nPlan B\n– Braucht der Mähdrescher mehr als doppelt so lange, liegen die Umschläge für ihn mit offener Lasche.\n– Zeit knapp: zur Berufskarte nur den Satz sagen.\n– Kein Platz: auf den Flur oder den Schulhof gehen.\nSicherheit\n– Keine echten Werkzeuge. Sensen und Maschinen nur als Bild.\n– Spielfläche frei räumen, Umschläge nicht als Rutschfläche liegen lassen, Schnipsel aufkehren.\nOrganisation\n– Niemand wird nach dem Hof der Familie ausgefragt.",
   "sachanalyse": "Ernte früher und heute\n– Säen, Ernten, Dreschen, Häckseln und Transportieren bleiben dieselben Abläufe, moderne Landmaschinen machen sie viel leichter [[laf 84]]\n– Die Mechanisierung der Landwirtschaft setzte in Deutschland in den 1950er-Jahren ein [[laf 84]]\n– Früher wurde Getreide in stundenlanger Handarbeit mit Sicheln und Sensen geerntet, heute leistet der Mähdrescher die gleiche Arbeit in Minuten [[laf 84]]\n– Ab Juli rücken die Erntemaschinen auf die Getreidefelder aus [[laf 11]]\n– Getreide wird meist in Silos gelagert, Feuchtigkeit und Temperatur werden ständig kontrolliert [[laf 9]]\n– Menschen essen Getreide verarbeitet, zum Beispiel als Brot, oder Tiere fressen es als Futter [[laf 6]]\nNeue Aufgaben\n– Sensoren im Boden, Drohnen und Satelliten können prüfen, welche Pflanzen Dünger oder Wasser brauchen [[laf 84]]\n– Landwirtinnen und Landwirte brauchen heute Betriebswirtschaft, Kenntnis von Vorschriften, Computertechnik und Gespür für Marketing [[laf 85]]\n– Ein Drittel lebt nicht mehr von Viehzucht und Pflanzenanbau allein, sondern zum Beispiel auch von Hofladen, Biogasanlage oder Urlaub auf dem Bauernhof [[laf 85]]",
   "lernvoraussetzungen": "Die Kinder wissen aus dem Alltag oder dem Unterricht, dass Brot und Nudeln aus Getreide entstehen. Sie haben schon einmal ein Spiel mit Rollen und Regeln gespielt. Uhrzeiten oder Sekunden an der Stoppuhr abzulesen ist bekannt.",
   "lv": {
@@ -362,7 +409,227 @@
    "Der Schüler kann an den Schrittkarten in der richtigen Reihenfolge die Schritte vom Halm bis zur Scheune ordnen.",
    "Der Schüler kann anhand der beiden Messungen mit Zahlen die Ernte früher und heute vergleichen.",
    "Der Schüler kann mit einer Berufskarte am Bodenbild an einem Beispiel erklären, was Menschen auf dem Bauernhof heute können müssen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Umhängekarten für die Rollen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schneiden",
+      "r": "",
+      "bild": "zeichen:schneiden",
+      "n": 8
+     },
+     {
+      "v": "binden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 58L30 94M50 58L42 94M50 58v36M50 58l8 36M50 58l20 36'/><path d='M50 58L22 16M50 58L36 10M50 58V8M50 58l14-48M50 58l28-42'/><path d='M34 56q16 8 32 0v8q-16 8-32 0z' fill='white'/></svg>",
+      "n": 4
+     },
+     {
+      "v": "tragen",
+      "r": "",
+      "bild": "zeichen:holen",
+      "n": 4
+     },
+     {
+      "v": "dreschen",
+      "r": "",
+      "bild": "zeichen:klopfen",
+      "n": 6
+     },
+     {
+      "v": "Zeit messen",
+      "r": "",
+      "bild": "uhr:12:00",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Große Karten für Tafel und Bodenbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "früher: Sense",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 6L38 94'/><path d='M70 8C48 0 24 8 8 30c20-12 38-14 58-8'/><path d='M55 48l-14-5'/></svg>"
+     },
+     {
+      "v": "heute: Mähdrescher",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/maehdrescher.webp"
+     },
+     {
+      "v": "schneiden",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "binden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 58L30 94M50 58L42 94M50 58v36M50 58l8 36M50 58l20 36'/><path d='M50 58L22 16M50 58L36 10M50 58V8M50 58l14-48M50 58l28-42'/><path d='M34 56q16 8 32 0v8q-16 8-32 0z' fill='white'/></svg>"
+     },
+     {
+      "v": "tragen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "dreschen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Spielregeln",
+    "art": "text",
+    "text": "Alle gehen, niemand rennt.\nSchneiden: einen Umschlag mit leerer Hand aufheben und zur Bindestelle legen.\nBinden: 4 Umschläge durch einen Ring schieben.\nTragen: 1 Garbe pro Weg.\nDreschen: Ring ab, Umschlag öffnen, Körner in die Schüssel schütteln.\nFertig früher: Das letzte Korn ist in der Schüssel.\nMähdrescher: 3 Kinder sind zusammen eine Maschine. Sie öffnen jeden Umschlag und schütten die Körner in den Korntank. Fertig: Der Korntank steht in der Scheune."
+   },
+   {
+    "id": "k4",
+    "name": "Berufskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Sensoren und Drohnen: Sensoren im Boden und Drohnen in der Luft prüfen, wo Pflanzen Wasser oder Dünger brauchen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='40' r='9'/><path d='M42 34L22 20M58 34l20-14M42 46L22 60M58 46l20 14'/><path d='M8 20h28M64 20h28M8 60h28M64 60h28'/><path d='M10 92h80' /><path d='M30 92V80M50 92V76M70 92V80'/></svg>"
+     },
+     {
+      "v": "Computer: Auf dem Hof helfen Computer beim Anbau und beim Füttern. Damit muss man sich auskennen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 18h60v46H20zM10 78h80l-10-14H20z'/><path d='M32 34h36M32 48h22'/></svg>"
+     },
+     {
+      "v": "Geld und Regeln: Ein Hof muss gut rechnen. Es gibt Vorschriften und Förderungen, die man verstehen muss.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 8h44l14 14v70H22zM66 8v14h14'/><path d='M34 36h34M34 50h34M34 64h20'/><circle cx='66' cy='74' r='10'/></svg>"
+     },
+     {
+      "v": "Hofladen: Manche verkaufen Marmelade, Käse oder Wurst im eigenen Laden. Dafür muss man gut werben.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30h80l-6-18H16zM16 30v60h68V30'/><path d='M28 90V56h20v34M58 52h18v18H58z'/></svg>"
+     },
+     {
+      "v": "Biogas: Manche Höfe haben eine Biogasanlage. Aus Gülle und Pflanzen entsteht Gas, daraus Strom.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 90V56a36 30 0 0 1 72 0v34z'/><path d='M14 60h72'/><path d='M54 34l-12 22h10l-8 20 22-28H56l8-14z'/></svg>"
+     },
+     {
+      "v": "Urlaub: Auf manchen Höfen kann man Urlaub machen. Dann gibt es Gäste, die man betreut.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 46L50 14l36 32M22 40v50h56V40'/><path d='M32 72h36M36 72v-12h28v12M32 82V60'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "GETREIDEERNTE\n\nfrüher\nKinder, die arbeiten: 22\nZeit: ______\nschneiden, binden, tragen, dreschen\n\nheute\nKinder, die arbeiten: 3\nZeit: ______\ndieselben Schritte, die Maschine macht sie zusammen\n\nDie Schritte sind geblieben. Die Arbeit hat sich verändert.\nHeute muss man Neues können."
+   },
+   {
+    "id": "k6",
+    "name": "Gleich oder anders? (Reserve)",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Die Körner müssen aus den Ähren.",
+      "r": ""
+     },
+     {
+      "v": "Man schneidet mit der Sense.",
+      "r": ""
+     },
+     {
+      "v": "Drohnen schauen aufs Feld.",
+      "r": ""
+     },
+     {
+      "v": "Aus Getreide wird Brot.",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gleich oder anders?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Blitzlicht"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Liest die Satzstreifen einzeln vor: „Nur früher, nur heute oder beides?“ Lässt links, rechts oder beide Arme zeigen und ein Kind begründen.",
+   "kinder": "Entscheiden und begründen, zum Beispiel: „Dreschen muss man immer noch, nur macht es jetzt die Maschine.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Satzstreifen"
+    }
+   ],
+   "kommentar": "Die Kinder trennen, was sich geändert hat (Werkzeug und Helfer), von dem, was geblieben ist (Aufgabe). Lohnt sich, wenn das Bodenbild früh liegt. Für das Ziel ist sie nicht nötig."
+  },
+  "vorher": [
+   {
+    "t": "Das Spiel einmal mit wenigen Kindern oder Erwachsenen ausprobieren und prüfen, ob sich die Umschläge leicht öffnen",
+    "tage": 5
+   },
+   {
+    "t": "24 Umschläge sammeln, je 3 Papierschnipsel hineinlegen, Laschen nur einstecken",
+    "tage": 3
+   },
+   {
+    "t": "8 Papierringe aus Streifen von 30 cm kleben",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Schnüre zum Umhängen befestigen",
+    "tage": 2
+   },
+   {
+    "t": "Freie Fläche oder Flur klären: Feld und Scheune etwa 6 m auseinander",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Getreideernte zeigt, was Technik an vielen Arbeiten verändert: Der Zweck bleibt, die Abläufe werden zusammengefasst, weniger Menschen schaffen mehr und brauchen anderes Wissen. Dasselbe lässt sich beim Waschen, Backen oder Bauen untersuchen.",
+   "gegenwart": "Mähdrescher sehen die Kinder im Sommer auf den Feldern oder als Spielzeug. Dass Brot aus diesem Getreide entsteht, wissen die meisten; wie viele Hände eine Ernte früher brauchte, haben sie nie erlebt.",
+   "zukunft": "Der Vergleich von früher und heute nach festen Fragen kehrt in Klasse 4 bei der Geschichte des Wohnorts wieder. Die Frage, wie sich Berufe durch Computer und Maschinen wandeln, begegnet später bei der Berufsorientierung.",
+   "struktur": "Werkzeug und Maschine bestimmen, wie viele Menschen wie lange arbeiten. Die nötigen Schritte vom Halm bis zum Korn bleiben gleich. Wo weniger Handarbeit nötig ist, entstehen andere Aufgaben, die Wissen über Technik, Geld und Verkauf verlangen.",
+   "zugang": "Zwei Bilder, eine Sense und ein Mähdrescher, werfen die Zeitfrage auf. Das Spiel lässt den Unterschied am eigenen Körper spüren: Erst hat jedes Kind zu tun, dann sehen die meisten nur noch zu.",
+   "bildung": "Die Kinder erfahren, dass Menschen früher anders arbeiteten und dass Erfindungen Arbeit erleichtern, aber auch verändern. Über sich selbst erfahren sie, wie es ist, in einer Kette aufeinander angewiesen zu sein.",
+   "reduktion": "Ausgewählt sind vier Ernteschritte und der Sprung von der Handarbeit zum Mähdrescher. Zugtiere und frühe Dreschmaschinen als Zwischenstufen bleiben weg. Die drei Kinder stehen für eine Maschine mit einem Fahrer; gemessene Zeiten gelten nur für das Spiel, was in der Auswertung gesagt wird.",
+   "lernaufgabe": "„Erntet wie früher und wie ein Mähdrescher und findet heraus, was gleich geblieben ist und was anders ist.“ Die Kinder müssen aus dem eigenen Tun Zahlen und Unterschiede gewinnen. Die Frage nach dem Gleichen verhindert, dass nur „heute ist alles besser“ herauskommt.",
+   "methodik": "Erst beide Runden, dann der Vergleich, damit niemand aus der Vorstellung heraus urteilt. Das Spiel braucht die ganze Klasse, weil die große Zahl der Helfer die Aussage ist. Die Berufe folgen erst danach, denn die Frage nach neuem Können entsteht aus der Beobachtung, dass viele Hände frei werden.",
+   "diff": "Alle spielen mit und vergleichen. Basis hat eine Rolle mit Bildkarte, sagt den Vergleich mit Satzanfang und liest den halben Kartentext. Erweitert misst Zeiten, benennt, welche Schritte die Maschine zusammenfasst, und was das Spiel vereinfacht. Die Rollen verteilt die Lehrkraft nach Zutrauen beim Regelgespräch.",
+   "schwierig": "Kinder wollen gewinnen und rennen: Runde abbrechen und neu starten, Regel „gehen“ wiederholen. Der Mähdrescher ist langsamer als die Kette: auf die Zahl der Kinder lenken und offene Laschen nutzen. „Heute muss man nichts mehr können“: eine Berufskarte vorlesen und nachfragen.",
+   "momente": "Im Spiel zeigt sich, wer seine Stelle in der Abfolge kennt. Beim Beobachten wird hörbar, ob ein Kind Schritte benennt, die die Maschine zusammenfasst. Beim Legen am Bodenbild sieht man, ob es „neu dazugekommen“ von „ersetzt“ unterscheidet."
+  }
  },
  "blaetter": []
 }

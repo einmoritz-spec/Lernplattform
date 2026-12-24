@@ -169,6 +169,11 @@
      {
       "typ": "frei",
       "name": "Geodreieck, Zirkel, spitzer Bleistift, weißes A4-Papier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten Zeichnen"
      }
     ],
     "kommentar": "Kleine, sichtbare Schritte sichern die Genauigkeit. Die Konstruktion aus zwei Quadraten zeigt nebenbei, woher die acht Ecken kommen.",
@@ -205,12 +210,12 @@
     "tz": [
      2
     ],
-    "lehrer": "Bittet 8 Kinder, sich zu einem Achteck aufzustellen. Zwei weitere spannen eine Schnur quer hindurch.\nFragt: „Steht jedem Kind links eines rechts gegenüber?“\nWechselt die Kinder und die Lage der Schnur.",
-    "kinder": "Stellen sich auf und prüfen: „Diese Schnur ist eine Achse, weil beide Seiten gleich sind.“\nLegen die Schnur durch zwei Ecken oder durch zwei Seitenmitten.",
+    "lehrer": "Bildet drei Gruppen: Je 8 Kinder stellen sich zum Achteck auf.\nGibt jeder Gruppe eine Schnur: „Die zwei, die am nächsten stehen, spannen sie quer durch euer Achteck. Steht jedem links eines rechts gegenüber?“\nLässt die Lage der Schnur und die Haltenden wechseln.",
+    "kinder": "Stellen sich auf und prüfen: „Diese Schnur ist eine Achse, weil beide Seiten gleich sind.“\nLegen die Schnur durch zwei Ecken und durch zwei Seitenmitten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 lange Schnur"
+      "name": "3 lange Schnüre"
      }
     ],
     "kommentar": "Nach langem Feinzeichnen bewegen sich alle. Die Schnur zeigt die zwei Arten von Achsen schon im Großen."
@@ -367,7 +372,7 @@
    }
   ],
   "material": "Je Kind: 2 Blätter weißes A4-Papier, Geodreieck, Zirkel, spitzer Bleistift, Radiergummi, 1 Spiegel, Buntstifte, 1 kleiner Zettel\nLehrkraft: großes Luftbild von Castel del Monte (Buch oder Bildschirm), 1 lange Schnur, Tafelzirkel und Tafelgeodreieck",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Genaues Konstruieren führt zu einer Figur mit acht Spiegelachsen, jede lässt sich nachweisen.\n– Die Türme werden als Kreise gezeichnet. So bleiben alle acht Achsen erhalten und die Zeichnung ist in der Zeit zu schaffen.\n– Der Plan ist vereinfacht. Das Tor der echten Burg wird nicht gezeichnet.\n– Erwartete Schwierigkeit: Die Mittellinien sind zu kurz oder das zweite Quadrat sitzt schief. Nach Schritt 4 alle prüfen lassen.\nDifferenzierung\n– Basis: halber Bauplan spiegeln, vier Achsen, ein Tor.\n– Erweitert: freie Konstruktion, acht Achsen begründen, Umbau mit genau zwei Achsen.\n– Frühe Kinder gestalten den Innenhof achsensymmetrisch.\nSicherheit\n– Zirkel nur sitzend benutzen und nach dem Zeichnen schließen.\nPlan B\n– Gelingt die Konstruktion nicht, mit dem halben Bauplan weiterarbeiten.\nWenn die Zeit knapp wird\n– Innenhof weglassen und das Forschergespräch auf zwei Minuten kürzen.",
+  "notizen": "Erwartete Ergebnisse\n– Acht Achsen: vier durch Ecken, vier durch Seitenmitten.\n– Häufiger Fehler: Die Mittellinien sind zu kurz oder das zweite Quadrat sitzt schief. Deshalb nach Schritt 4 alle prüfen lassen.\n– Der Plan ist vereinfacht: runde statt achteckige Türme, kein Tor.\n\nSicherheit\n– Zirkel nur sitzend benutzen und nach dem Zeichnen schließen.\nPlan B\n– Gelingt die Konstruktion nicht, mit dem halben Bauplan weiterarbeiten.\nWenn die Zeit knapp wird\n– Innenhof weglassen und das Forschergespräch auf zwei Minuten kürzen.",
   "sachanalyse": "Die Burg\n– In Süditalien steht Castel del Monte, der Grundriss ist ein regelmäßiges Achteck um einen Innenhof mit einem achteckigen Turm an jeder Ecke [[unescocdm]]\n– Bauherr war im 13. Jahrhundert Kaiser Friedrich II., seit 1996 gehört die Burg zum Welterbe [[unescocdm]]\n– Wozu sie diente, ist umstritten, denn es fehlen zum Beispiel Ställe und Räume für Soldaten [[siemsym2 5]]\nKonstruktion\n– Der Plan lässt sich schrittweise zeichnen: Quadrat, zweites Quadrat um 45° gedreht, Spitzen weg, kleineres Achteck innen, acht Türme [[siemsym2 1–4]]\n– Aus zwei gleich großen Quadraten, eines um 45° gedreht, entsteht ein Achtstern [[siemsym2 2]] [[siemsym4 4–5]]\nSpiegeln\n– Bei der Achsenspiegelung halbiert die Achse die Strecke zwischen Punkt und Bildpunkt senkrecht [[pkcsy2 1]]\n– Zwei Achsenspiegelungen an sich schneidenden Achsen ergeben nacheinander eine Drehung [[pkcsy2 7]]\n– Symmetrie zeigt sich als Ausgewogenheit, etwa in Kunst und Architektur [[pkcsy1 2]]",
   "lernvoraussetzungen": "Die Kinder können mit dem Geodreieck messen, senkrechte und parallele Linien zeichnen und kennen die Spiegelachse. Der Zirkel ist bekannt.",
   "lv": {
@@ -451,8 +456,74 @@
     "name": "Erzähltext und Lösungen",
     "art": "text",
     "text": "Erzählen: Diese Burg heißt Castel del Monte. Sie steht in Süditalien. Kaiser Friedrich II. ließ sie im 13. Jahrhundert bauen. Seit 1996 gehört sie zum Welterbe. Ihr Grundriss ist ein regelmäßiges Achteck um einen Innenhof, an jeder Ecke steht ein achteckiger Turm.\nWozu sie diente, ist umstritten. Es fehlen zum Beispiel Ställe und Räume für Soldaten.\n\nPrüfmaße: M zu jeder Ecke etwa 54 mm, Seiten des Achtecks 41 bis 42 mm.\n\n8 Achsen: 4 durch Ecken, 4 durch Seitenmitten.\nEin Tor mitten an einer Seite: 1 Achse.\nZwei Tore gegenüber: 2 Achsen.\nZwei Tore an Seiten, die nicht gegenüberliegen: 1 Achse.\nTor neben der Seitenmitte: 0 Achsen."
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten Zeichnen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Diagonale",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='15,15 85,15 85,85 15,85' fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='round'/><path d='M15 85L85 15' stroke='%23c00' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Mittellinie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='15,15 85,15 85,85 15,85' fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='round'/><path d='M50 15V85' stroke='%23c00' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Seitenmitte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='15,15 85,15 85,85 15,85' fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='round'/><circle cx='50' cy='15' r='9' fill='%23c00'/></svg>"
+     },
+     {
+      "v": "Spiegelachse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='30,8 70,8 92,30 92,70 70,92 30,92 8,70 8,30' fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='round'/><path d='M50 0V100' stroke='%23c00' stroke-width='5' stroke-dasharray='8 5'/></svg>"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sechseck mit dem Zirkel",
+   "min": 10,
+   "soz": [
+    "ea",
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an: „Kreis mit 4 cm Radius. Trage den Radius sechsmal auf der Kreislinie ab und verbinde die Punkte.“\nFragt vorher: „Wie viele Spiegelachsen wird dieses Sechseck haben? Warum?“",
+   "kinder": "Vermuten, zeichnen und prüfen mit dem Spiegel.\nBegründen: „Sechs Achsen, drei durch Ecken und drei durch Seitenmitten. Beim Achteck waren es acht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zirkel, Lineal, Spiegel"
+    }
+   ],
+   "kommentar": "Lohnt sich für die ganze Klasse, wenn Plan und Umbau fertig sind. Die Kinder übertragen die Ordnung nach Ecken und Seitenmitten auf eine neue Figur."
+  },
+  "dida": {
+   "exemplar": "Der Grundriss der Burg steht für regelmäßige Figuren mit vielen Spiegelachsen. An ihm zeigt sich, dass die Zahl der Achsen aus dem Bau folgt und sich nach Ecken und Seitenmitten ordnen lässt. Ein einziges zusätzliches Teil zeigt, wie empfindlich diese Ordnung ist.",
+   "gegenwart": "Viertklässler kennen Burgen aus Büchern und Spielen und haben an Fliesen, Fenstern oder Logos regelmäßige Formen vor sich. Dass jemand eine solche Form geplant und gezeichnet haben muss, wird selten bedacht. Hier zeichnen sie selbst einen Bauplan und prüfen ihn wie Fachleute.",
+   "zukunft": "Im Geometrieunterricht ab Klasse 5 wird mit Zirkel und Geodreieck konstruiert und die Spiegelung über Abstand und rechten Winkel beschrieben. Beides wird hier gebraucht und begründet. Die Frage nach allen Achsen bereitet systematisches Argumentieren über Vielecke vor.",
+   "struktur": "Zwei gleiche Quadrate, um 45 Grad gegeneinander gedreht, liefern acht gleichmäßig verteilte Ecken. Daraus folgen acht Achsen, vier durch gegenüberliegende Ecken und vier durch gegenüberliegende Seitenmitten. Eine Achse bleibt nur, wenn jedes Teil an ihr ein Gegenstück hat.",
+   "zugang": "Das Luftbild lässt die Kinder Wiederholungen zählen, bevor ein Name fällt. Aus Quadraten entsteht Schritt für Schritt das Achteck, sodass die Regelmäßigkeit nicht vom Himmel fällt. Der gedachte Anbau macht die Frage spannend, welche Achsen überleben.",
+   "reduktion": "Die Türme werden als Kreise gezeichnet, dadurch bleiben alle acht Achsen erhalten und die Zeichnung ist zu schaffen. Tor und Räume der echten Burg fehlen. Der Winkel von 45 Grad wird nicht gemessen, das zweite Quadrat entsteht durch Abtragen von 71 Millimetern auf den Mittellinien.",
+   "methodik": "Zuerst wird konstruiert, danach untersucht: Am eigenen Plan sind die Achsen prüfbar und dürfen eingezeichnet werden. Die Schritte 1 bis 4 werden einzeln vorgemacht, weil dort ein schiefes Blatt alles Weitere verdirbt. Ein fertig kopierter Grundriss spart Zeit, aber die Herkunft der acht Ecken ginge verloren.",
+   "diff": "Alle zeichnen, suchen Achsen und bauen um. Die Basis spiegelt den halben Bauplan, findet zuerst vier Achsen und setzt ein Tor, Erweitert konstruiert frei, begründet acht Achsen und plant Umbauten mit genau zwei. Die Lehrkraft gibt den halben Plan, wenn ein Kind nach Schritt 3 noch keine rechtwinkligen Mittellinien hat.",
+   "schwierig": "Das zweite Quadrat sitzt schief: Die Abstände von M zu allen vier Punkten nachmessen lassen. Nur die waagerechte und senkrechte Achse werden gefunden: Das Blatt drehen, bis eine Ecke oben liegt, und den Spiegel neu ansetzen. Ein Anbau neben der Seitenmitte wird für harmlos gehalten: Nach dem Gegenstück jedes Eckpunkts fragen."
+  }
  },
  "blaetter": [
   {

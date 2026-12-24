@@ -131,19 +131,24 @@
      1,
      3
     ],
-    "lehrer": "Legt zwei Geldbörsen in die Mitte. In die erste legt sie vor den Augen aller fünf 1-Euro-Münzen, in die zweite einen 10-Euro-Schein. Wartet.\nFragt: „Wer hat mehr Geld? Zeigt mit dem Finger und sagt, warum.“\nLässt beide Börsen laut zählen und fragt: „Fünf Stücke und ein Stück: Was zählen wir beim Geld?“\nStellt das Kinderziel vor und zeigt die Aufgabe: „Immer 7 Euro.“",
+    "lehrer": "Legt zwei Geldbörsen in die Mitte. In die erste legt sie vor den Augen aller fünf 1-Euro-Münzen, in die zweite einen 10-Euro-Schein. Wartet.\nFragt: „Wer hat mehr Geld? Zeigt mit dem Finger und sagt, warum.“\nLässt beide Börsen laut zählen. Legt die Karte „Stücke“ neben die Münzen und die Karte „Wert“ zu den Zahlen auf dem Geld: „Fünf Stücke und ein Stück. Was zählen wir beim Geld, die Stücke oder den Wert?“\nNennt das Ziel und die Aufgabe: „Wir legen immer 7 Euro. Aber immer anders.“",
     "kinder": "Vermuten, zum Beispiel „Die erste, da sind mehr Münzen“ oder „Die zweite, da steht eine 10“.\nZählen: „1, 2, 3, 4, 5 Euro“ und „10 Euro“.\nErklären: „Nicht die Stücke zählen, sondern wie viel drauf steht.“\nHören die Aufgabe und wiederholen sie mit eigenen Worten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei Geldbörsen, Spielgeld: fünf 1-Euro-Münzen und ein 10-Euro-Schein"
+      "name": "2 Geldbörsen, Spielgeld: fünf 1-Euro-Münzen und ein 10-Euro-Schein"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Stücke und Wert"
      }
     ],
-    "kommentar": "Die Börsen stellen die Anzahl und den Wert gegeneinander. Wer nach der Menge der Münzen urteilt, sieht sofort einen Widerspruch beim Zählen. Damit ist die Frage der Stunde für alle verständlich."
+    "kommentar": "Die volle Börse hat weniger Geld als der einzelne Schein. Wer nach der Menge der Münzen urteilt, erlebt beim Zählen einen Widerspruch, und die Wörter Stücke und Wert trennen von Anfang an beide Fragen."
    },
    {
     "phase": "Bearbeitungsphase",
-    "min": 15,
+    "min": 12,
     "soz": [
      "pa"
     ],
@@ -156,8 +161,8 @@
      1,
      2
     ],
-    "lehrer": "Zeigt an der Tafel die erste Zeile der Tabelle: ein 5-Euro-Schein und eine 2-Euro-Münze, zusammen 7 Euro, 2 Stücke.\nVerteilt je Paar eine Tüte Spielgeld und das Blatt „Immer 7 Euro“.\nGeht herum und fragt: „Zählt nach: Sind es wirklich 7 Euro? Welches Stück könnt ihr eintauschen?“\nHilft Paaren mit dem Tipp: „Tauscht immer nur ein Stück gegen Münzen mit dem gleichen Wert.“\nFordert schnelle Paare auf, die Börsen nach der Zahl der Stücke hinzulegen und zu sagen, ob eine fehlt.",
-    "kinder": "Legen die erste Börse nach und zählen laut: „5 und 2 sind 7.“\nTauschen zum Beispiel die 2-Euro-Münze gegen zwei 1-Euro-Münzen und legen neu.\nTragen in die Tabelle ein, wie viele Stücke jeder Sorte sie brauchen.\nEin Kind legt, das andere zählt nach, dann wird gewechselt.\nSchnelle Paare ordnen ihre Börsen und prüfen, ob es eine Börse mit 2, 3, 4, 5, 6 und 7 Stücken gibt.",
+    "lehrer": "Hängt die drei Auftragskarten auf und zeigt jede Handlung einmal vor.\nZeichnet an die Tafel die erste Zeile der Tabelle und heftet über die Spalten einen 5-Euro-Schein, eine 2-Euro-Münze und eine 1-Euro-Münze. Liest die Zeile vor: „Ein Schein, eine Münze, keine 1-Euro-Münze. Das sind 2 Stücke.“\nVerteilt je Paar eine Tüte Spielgeld und das Blatt „Immer 7 Euro“.\nGeht herum und fragt: „Zählt nach: Sind es wirklich 7 Euro? Welches Stück könnt ihr eintauschen?“\nFragt schnelle Paare: „Legt die Börsen nach der Zahl der Stücke hin. Fehlt eine?“",
+    "kinder": "Schauen zu und sagen, was die Karten bedeuten: legen, tauschen, eintragen.\nLegen die erste Börse nach und zählen: „5 und 2 sind 7.“\nTauschen zum Beispiel die 2-Euro-Münze gegen zwei 1-Euro-Münzen und zählen neu.\nTragen für jede Börse Zahlen in die Tabelle ein. Ein Kind legt, das andere zählt nach, dann wird gewechselt.\nSchnelle Paare prüfen, ob es Börsen mit 2, 3, 4, 5, 6 und 7 Stücken gibt.",
     "medien": [
      {
       "typ": "blatt",
@@ -165,12 +170,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: Spielgeld mit einem 5-Euro-Schein, drei 2-Euro-Münzen und sieben 1-Euro-Münzen"
+      "name": "je Paar eine Tüte Spielgeld: 1 Fünf-Euro-Schein, drei 2-Euro-Münzen, sieben 1-Euro-Münzen"
      },
      {
-      "typ": "thema",
-      "ref": "mathe/geld?abschnitt=ideen",
-      "name": "Thema Geld, Ideen: Spielgeld der Bundesbank"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
      },
      {
       "typ": "werkz",
@@ -178,15 +183,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Alle arbeiten am selben Betrag, so lassen sich die Lösungen vergleichen. Das Tauschen eines einzelnen Stücks hält den Wert sichtbar gleich und verändert nur die Anzahl. Weil 7 Euro genau sechs Möglichkeiten mit 2 bis 7 Stücken hat, entsteht beim Ordnen eine lückenlose Reihe.",
+    "kommentar": "Alle arbeiten am selben Betrag, deshalb lassen sich die Börsen später vergleichen. Beim Tauschen bleibt der Wert gleich und nur die Zahl der Stücke ändert sich, genau das sollen die Kinder sehen.",
     "auftrag": [
-     "12 Minuten",
+     "10 Minuten",
      "Legt 7 Euro, tauscht ein Stück und tragt jede neue Börse in die Tabelle ein.",
      "Zu zweit: ein Kind legt, das andere zählt nach, dann wechseln",
      "Spielgeld, erste Zeile der Tabelle, Tipp: immer nur ein Stück tauschen",
      "Fertig, wenn ihr mindestens vier Börsen habt. Profis finden alle sechs.",
      "Zählt jede Börse laut nach.",
      "Blatt „Immer 7 Euro“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit der vorgelegten ersten Börse und tauscht immer nur ein Stück. Vier Börsen reichen. Beim Zählen tippt das Kind jedes Stück an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht alle sechs Börsen, ordnet sie nach der Zahl der Stücke und sagt, warum keine Lücke bleibt."
+     }
     ]
    },
    {
@@ -206,8 +221,8 @@
      3,
      4
     ],
-    "lehrer": "Setzt je zwei Paare zusammen: „Vergleicht eure Börsen. Welche fehlt euch? Welche habt ihr doppelt?“\nBittet danach Kinder, die sechs Börsen an der Tafel nach der Zahl der Stücke zu ordnen, und fragt: „Was fällt euch auf?“\nFragt weiter: „Die Börse mit sieben Münzen ist am dicksten. Hat sie mehr Geld?“\nHält mit den Kindern den Satz fest: Gleich viel Geld kann aus wenigen oder aus vielen Stücken bestehen.",
-    "kinder": "Vergleichen, ergänzen fehlende Börsen und streichen doppelte.\nLegen die Börsen mit Magnetgeld von 2 bis 7 Stücken an die Tafel.\nBeschreiben: „Es wird immer ein Stück mehr.“ „Alle haben 7 Euro.“\nBegründen: „Die dicke Börse hat nur kleine Münzen. Wir haben nur getauscht.“",
+    "lehrer": "Setzt je zwei Paare zusammen: „Vergleicht eure Börsen. Welche fehlt euch? Welche habt ihr doppelt?“\nBittet nach 4 Minuten Kinder, die Börsen mit Magnetgeld an die Tafel zu legen, und fragt: „Welche hat die wenigsten Stücke? Wie geht es weiter?“\nFragt: „Die Börse mit sieben Münzen sieht am vollsten aus. Hat sie mehr Geld?“\nSagt mit den Kindern den Merksatz und lässt ihn an den Börsen zeigen: „Viele Stücke oder wenige Stücke: Der Wert ist immer 7 Euro.“",
+    "kinder": "Vergleichen, ergänzen fehlende Börsen und streichen doppelte.\nLegen die sechs Börsen von 2 bis 7 Stücken an die Tafel.\nBeschreiben: „Es wird immer ein Stück mehr.“ „Alle haben 7 Euro.“\nBegründen: „In der vollen Börse sind nur kleine Münzen. Wir haben nur getauscht.“",
     "medien": [
      {
       "typ": "blatt",
@@ -215,17 +230,17 @@
      },
      {
       "typ": "frei",
-      "name": "Magnetgeld oder vergrößerte Spielgeldstücke für die Tafel"
+      "name": "Magnetgeld: 2 Fünf-Euro-Scheine, 7 Münzen zu 2 Euro, 18 Münzen zu 1 Euro"
      },
      {
-      "typ": "thema",
-      "ref": "mathe/geld?abschnitt=ideen",
-      "name": "Thema Geld, Ideen: Mathekonferenz zu Zerlegungen"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösung"
      }
     ],
-    "kommentar": "Im Gespräch mit einem zweiten Paar begründen die Kinder ihre Börsen, bevor die Klasse spricht. Das Ordnen nach der Zahl der Stücke macht die Strategie „ein Stück tauschen“ sichtbar und trennt Anzahl und Wert deutlich.",
+    "kommentar": "Zu viert muss jedes Paar zeigen, dass seine Börse 7 Euro hat, bevor die Klasse spricht. An der geordneten Reihe wird sichtbar, dass mit jedem Schritt ein Stück dazukommt und der Wert gleich bleibt.",
     "auftrag": [
-     "6 Minuten",
+     "4 Minuten",
      "Vergleicht eure Börsen und sucht gemeinsam, welche noch fehlt.",
      "Zwei Paare zusammen",
      "Eure Tabellen und das Spielgeld",
@@ -236,7 +251,7 @@
    },
    {
     "phase": "Übung",
-    "min": 5,
+    "min": 7,
     "soz": [
      "ea",
      "pa"
@@ -250,28 +265,42 @@
      1,
      3
     ],
-    "lehrer": "Verteilt das Blatt „Wie viel ist es?“ und erklärt die Sterne: Ein Stern für alle, zwei Sterne zum Weitermachen, drei Sterne zum Knobeln.\nBietet Spielgeld zum Nachlegen an und sieht beim Zählen zu.",
-    "kinder": "Zählen die Geldbeträge und schreiben sie auf.\nWählen danach Aufgaben mit zwei oder drei Sternen.\nVergleichen mit dem Nachbarkind.",
+    "lehrer": "Verteilt das Blatt „Wie viel ist es?“, liest alle drei Aufgaben vor und zeigt an den Sternen: Ein Stern ist für alle.\nStellt Spielgeld zum Nachlegen bereit, auch einen 10-Euro-Schein je Tisch.\nSieht beim Zählen zu und fragt: „Womit fängst du an zu zählen?“",
+    "kinder": "Legen die Beträge nach, zählen und schreiben die Zahl auf.\nWählen danach Aufgaben mit zwei oder drei Sternen und zeichnen Münzen als Kreise mit Zahl.\nVergleichen mit dem Nachbarkind.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielgeld zum Nachlegen, je Tisch 1 Zehn-Euro-Schein dazu"
      }
     ],
-    "kommentar": "Die kurze Übung wendet das Zählen nach Wert an neuen Mengen an. Die Sterne erlauben, dass jedes Kind auf seinem Niveau weiterarbeitet.",
+    "kommentar": "Die neuen Beträge prüfen, ob jedes Kind allein nach Wert zählt und nicht Stücke. Wer beim Schein weiterzählt, fängt beim großen Wert an und braucht diese Strategie.",
     "auftrag": [
-     "4 Minuten",
+     "6 Minuten",
      "Zähle das Geld und schreibe den Betrag auf.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Spielgeld zum Nachlegen",
-     "Fertig, wenn die Aufgaben mit einem Stern gelöst sind.",
+     "Fertig, wenn die Aufgabe mit einem Stern gelöst ist.",
      "Vergleiche mit dem Nachbarkind.",
      "Blatt „Wie viel ist es?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1: die Münzen und Scheine mit Spielgeld nachlegen, beim Zählen antippen, Betrag schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 2 und 3: 9 und 14 Euro mit wenigen Stücken zeichnen und ein eigenes Beispiel finden, in dem weniger Stücke mehr Geld sind."
+     }
     ]
    },
    {
     "phase": "Reflexion",
-    "min": 7,
+    "min": 8,
     "soz": [
      "kl"
     ],
@@ -289,14 +318,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei Geldbörsen mit 2 und 3 Münzen"
+      "name": "2 Geldbörsen: in einer zwei 2-Euro-Münzen, in der anderen drei 1-Euro-Münzen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösung"
      }
     ],
-    "kommentar": "Die neue Aufgabe zeigt, ob die Kinder das Gelernte auf eine andere Menge übertragen. Weniger Münzen mit größerem Wert ist der härteste Fall, die Antworten zeigen, wer in der nächsten Stunde noch mit Spielgeld arbeiten sollte."
+    "kommentar": "Hier hat die Börse mit weniger Münzen mehr Geld. Wer das an einer neuen Menge erklärt, hat Anzahl und Wert getrennt. Die anderen üben in der nächsten Stunde weiter mit Spielgeld."
    }
   ],
-  "material": "Für die Lehrkraft: zwei Geldbörsen, Spielgeld (fünf 1-Euro-Münzen, ein 10-Euro-Schein, zwei 2-Euro-Münzen, drei 1-Euro-Münzen), Magnetgeld oder vergrößerte Spielgeldstücke für die Tafel\nJe Paar: eine Tüte Spielgeld mit einem 5-Euro-Schein, drei 2-Euro-Münzen und sieben 1-Euro-Münzen, zum Beispiel aus dem Heft „Mein Euro“ der Bundesbank\nJe Kind: Blatt „Immer 7 Euro“ (eines je Paar reicht) und Blatt „Wie viel ist es?“",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht der Unterschied zwischen der Anzahl der Münzen und ihrem Wert. Bezahlen und Wechselgeld folgen in späteren Stunden.\n– Voraussetzung: Münzen und Scheine sowie das Eurozeichen sind bekannt.\n\nDifferenzierung\n– Basis: erste Börse liegt vor, nur ein Stück tauschen, vier Börsen reichen, Spielgeld zum Antippen.\n– Erweitert: alle sechs Börsen ordnen und begründen, warum es keine weitere gibt; in der Übung Aufgaben mit zwei und drei Sternen.\n– Sprache: Die Wörter Stück, Wert, Euro, mehr und gleich viel hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Übung entfällt, das Blatt „Wie viel ist es?“ wird zum Einstieg der nächsten Stunde.",
+  "material": "Lehrkraft: 2 Geldbörsen; Spielgeld: 1 Zehn-Euro-Schein, fünf 1-Euro-Münzen, zwei 2-Euro-Münzen, drei 1-Euro-Münzen für den Schluss; Magnetgeld: 2 Fünf-Euro-Scheine, 7 Münzen zu 2 Euro, 18 Münzen zu 1 Euro\nJe Paar (12 Paare): 1 Tüte Spielgeld (1 Fünf-Euro-Schein, drei 2-Euro-Münzen, sieben 1-Euro-Münzen), 1 Blatt „Immer 7 Euro“\nJe Kind: Blatt „Wie viel ist es?“, Bleistift, roter und blauer Stift\nJe Tisch: 1 Zehn-Euro-Schein aus Spielgeld",
+  "notizen": "Organisation\n– Alle Aufträge und Aufgaben vorlesen. Die Kinder müssen nichts selbst lesen.\n– Vorausgesetzt ist, dass Münzen, Scheine und das Eurozeichen eingeführt sind.\n– Die Wortkarten Stücke und Wert bleiben die ganze Stunde an der Tafel.\nErwartete Ergebnisse\n– Sechs Börsen mit 2 bis 7 Stücken. Die Reihenfolge in der Tabelle ist frei.\n– Blatt: 6 €, 8 €, 10 €; 9 € = 5 + 2 + 2; 14 € = 10 + 2 + 2.\n– Stern drei, zum Beispiel: Tom 2 + 2 (4 €), Mia 1 + 1 + 1 (3 €).\nPlan B\n– Tabelle zu schwer: Börsen nebeneinander auf dem Tisch liegen lassen und nur die Stücke zählen.\n– Zeit knapp: Übung nur mit Aufgabe 1.",
   "sachanalyse": "Anzahl und Wert\n– Kinder sollen bei einer gegebenen Münzsammlung zwischen Anzahl und Wert der Münzen unterscheiden [[pkemige2]]\n– Münzen und Scheine werden nach ihrem Wert geordnet, nicht nach ihrer Größe [[pkemige2]]\n– Wechseln und Beträge auf verschiedene Weise darstellen ist eine tragende Komponente der Größenvorstellung Geld [[pkemige2]]\n– Geldbeträge lassen sich nicht immer durch Auszählen bestimmen, man muss in größeren Einheiten rechnen [[pkdgeldinfo 1]]\n\nGeld als Größe\n– Geld ist keine physikalische oder geometrische Größe, sondern eine sogenannte Zählgröße [[pkemige1]]\n– Münzen und Scheine haben eine fest vorgegebene Stückelung, mit ihnen müssen alle anderen Beträge dargestellt werden [[pkemige1]]\n– Es gibt 8 Euro-Münzen: 1, 2, 5, 10, 20 und 50 Cent sowie 1 und 2 Euro [[ezbbm]]\n\nZerlegungen finden\n– Alle Zerlegungen eines Betrags lassen sich von klein nach groß, von groß nach klein oder ausgehend vom Vorgängerbetrag suchen [[pkdgeldinfo 2]]\n– Als Reflexionsfragen eignen sich: Gibt es einen Trick, alle Möglichkeiten zu finden, und warum bist du sicher? [[pkdgeldinfo 2]]\n\nWas Kinder mitbringen\n– Vorausgesetzt ist, dass die Kinder Münzen und Scheine mit Aussehen und Wert und das Eurozeichen kennen [[pkdgeldinfo 1]]\n– Viele Erst- und Zweitklässler nehmen beim Bezahlen zunächst vor allem das sichtbare Geschehen wahr, das Wechselgeld erschließen sie noch nicht [[gafner18 179, 184]]",
   "lernvoraussetzungen": "Die Kinder kennen Münzen und Scheine aus dem Alltag und haben sie im Unterricht benannt. Sie zählen sicher bis 10 und können im Zahlenraum bis 10 zerlegen. Dass viele Münzen nicht viel Geld sein müssen, ist für viele Kinder noch nicht selbstverständlich.",
   "lv": {
@@ -349,7 +383,7 @@
      "art": "diff"
     },
     {
-     "t": "Wörter Stück, Wert und Euro mit Bildern an die Tafel hängen",
+     "t": "Wortkarten Stücke und Wert mit Bildern an die Tafel hängen",
      "art": "sprache"
     },
     {
@@ -365,6 +399,108 @@
    "Der Schüler kann durch Legen und Tauschen von Spielgeld möglichst vollständig verschiedene Möglichkeiten für 7 Euro finden.",
    "Der Schüler kann am Vergleich zweier Geldbörsen mit den Wörtern Stücke und Wert den Unterschied zwischen der Anzahl und dem Wert der Münzen beschreiben.",
    "Der Schüler kann mit Hilfe gelegter Münzen nachvollziehbar begründen, warum eine Börse mit mehr Stücken nicht mehr Geld enthalten muss."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Immer 3 Stücke",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt drehen wir es um. Legt immer genau 3 Stücke. Wer findet die Börse mit dem meisten Geld? Wer die mit dem wenigsten?“\nFragt danach: „Beide haben 3 Stücke. Warum ist nicht gleich viel Geld darin?“",
+   "kinder": "Legen Börsen mit 3 Stücken und zählen den Wert.\nFinden zum Beispiel 5 und 2 und 2, das sind 9 Euro, und 1 und 1 und 1, das sind 3 Euro.\nErklären: „Es kommt darauf an, was auf den Münzen steht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Spielgeld aus der Tüte"
+    }
+   ],
+   "kommentar": "Vorher war der Betrag fest und die Zahl der Stücke wechselte, jetzt ist es umgekehrt. Lohnt sich, wenn die Übung früh fertig ist. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "gegenwart": "Kinder der ersten Klasse sehen beim Bäcker oder am Kiosk, wie Geld über die Theke geht. Viele haben eine Spardose mit lauter kleinen Münzen und halten sie für reich, weil sie schwer ist. An diesen beiden Börsen können sie das selbst nachprüfen.",
+   "zukunft": "Wer Anzahl und Wert trennt, kann später Beträge wechseln, mit möglichst wenigen Stücken bezahlen und Rückgeld zählen. Dieselbe Trennung braucht es beim Stellenwert, wo ein Zehner als ein Stück so viel gilt wie zehn Einer.",
+   "struktur": "Jedes Stück hat einen festen Wert, der Betrag ist die Summe dieser Werte. Tauscht man ein Stück gegen kleinere mit gleichem Wert, steigt die Anzahl und der Betrag bleibt. Deshalb sagt die Zahl der Stücke allein nichts über den Betrag.",
+   "exemplar": "Sieben Euro stehen für jeden Betrag, den man auf verschiedene Weise legen kann. Die Zahl ist gut gewählt: Ohne Cent gibt es genau sechs Börsen mit 2 bis 7 Stücken, also eine Reihe ohne Lücke. Das Tauschen eines Stücks lässt sich auf jeden anderen Betrag übertragen.",
+   "zugang": "Zwei echte Börsen liegen in der Mitte, eine dick und eine fast leer. Die Frage, wer mehr hat, kann jedes Kind durch Zeigen beantworten, ohne zu lesen. Weil die dicke Börse verliert, wollen die Kinder nachzählen.",
+   "reduktion": "Ausgewählt sind der 5-Euro-Schein und die Münzen zu 1 und 2 Euro. Cent, Komma, Preise und Wechselgeld bleiben weg. Der 10-Euro-Schein erscheint nur im Einstieg und auf dem Blatt. Die Vereinfachung ändert nichts am Gedanken, denn auch mit Cent bleibt der Betrag die Summe der Werte.",
+   "methodik": "Die Kinder legen zuerst und schreiben danach, weil die Tabelle nur festhält, was vor ihnen liegt. Ein Blatt je Paar zwingt zum Aufteilen von Legen und Prüfen. Erst die Reihe an der Tafel, dann die Übung allein: So hat jedes Kind das Tauschen gesehen, bevor es ohne Partner zählt. Echte Münzen wären schöner, Spielgeld liegt aber in ausreichender Menge je Paar vor.",
+   "diff": "Alle legen 7 Euro, tragen Börsen ein und zählen Geld. Basis hat die vorgegebene erste Börse, tauscht einzeln und löst die Aufgabe mit einem Stern. Erweitert sucht alle sechs Börsen und arbeitet an den Sternen zwei und drei. Die Lehrkraft entscheidet nach der zweiten Börse: Wer beim Zählen die Stücke statt der Euro zählt, bleibt beim Antippen und beim Tausch eines einzigen Stücks.",
+   "schwierig": "Ein Kind zählt jedes Stück als 1 Euro: Die Münze umdrehen lassen, die Zahl ansehen und in Schritten weiterzählen. Ein Kind hält die größere Münze für mehr wert: Auf die Zahl zeigen lassen und zwei Münzen nebeneinander vergleichen. Beim Tauschen ändert sich der Betrag: Die alte Börse liegen lassen und beide nachzählen."
+  },
+  "vorher": [
+   {
+    "t": "Spielgeld je Paar in Tüten abzählen: 1 Fünf-Euro-Schein, drei 2-Euro-Münzen, sieben 1-Euro-Münzen",
+    "tage": 2
+   },
+   {
+    "t": "Magnetgeld oder vergrößertes Spielgeld für die Tafel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Auftragskarten, Wortkarten und beide Blätter drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Stücke und Wert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stücke",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "Wert",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='29'/><path d='M43 19q-6-5-13-2q-9 4-9 15t9 15q7 3 13-2M15 28h20M15 36h18'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "legen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "eintragen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösung",
+    "art": "text",
+    "text": "Immer 7 Euro\n\nBörse        5 €     2 €     1 €     Stücke\n  1              1         1         0            2\n  2              1         0         2            3\n  3              0         3         1            4\n  4              0         2         3            5\n  5              0         1         5            6\n  6              0         0         7            7\n\nViele Stücke oder wenige Stücke: Der Wert ist immer 7 Euro.\n\nAm Schluss: zwei 2-Euro-Münzen sind 4 Euro, drei 1-Euro-Münzen sind 3 Euro."
+   }
   ]
  },
  "blaetter": [
@@ -440,7 +576,7 @@
      "zl": 7,
      "sp": 5,
      "kopf": true,
-     "zh": 19,
+     "zh": 23,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -449,7 +585,7 @@
     },
     {
      "anw": "Male die Börse mit den wenigsten Stücken rot an und die mit den meisten blau.",
-     "loesung": "Die Tabelle zeigt alle sechs Börsen, nach Stücken geordnet (andere Reihenfolge ist auch richtig). Die wenigsten Stücke hat Börse 1 (5 + 2), die meisten die Börse mit sieben 1-Euro-Münzen.",
+     "loesung": "Die wenigsten Stücke: Börse 1. Die meisten: sieben 1-Euro-Münzen.",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -524,7 +660,7 @@
      "zl": 2,
      "sp": 2,
      "kopf": true,
-     "zh": 20,
+     "zh": 26,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

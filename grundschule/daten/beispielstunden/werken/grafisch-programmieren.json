@@ -34,7 +34,7 @@
     "daw": "erkundenT",
     "diff": {
      "an": true,
-     "basis": "mit Bildkarten zu Messen, Entscheiden und Leuchten",
+     "basis": "mit den drei Bildkarten Messen, Entscheiden und Leuchten",
      "erw": "mit einem zweiten Gerät aus dem Alltag nach dem EVA-Prinzip"
     },
     "quelle": {
@@ -130,15 +130,15 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt den Minicomputer mit fertigem Nachtlicht: Sie hält die Hand darüber, das Licht geht an, sie nimmt sie weg, es geht aus. Sagt nichts.\nFragt: „Was passiert? Woran merkt das Gerät, dass es dunkel ist?“\nSchreibt die Forscherfrage an: Wie bringen wir dem Gerät bei, im Dunkeln Licht zu machen?\nSagt: „Wir brauchen kein Konto und geben keine Namen ein.“",
-    "kinder": "Beobachten und vermuten: „Das Licht geht an, wenn die Hand drüber ist.“\nÜberlegen, was das Gerät misst, und vermuten: „Es hat ein Auge“ oder „Es merkt, dass es dunkel ist.“",
+    "lehrer": "Zeigt den Minicomputer mit fertigem Nachtlicht: Hält die Hand darüber, die farbigen Lämpchen gehen an. Nimmt sie weg, sie gehen aus. Sagt nichts.\nFragt: „Was passiert? Woran merkt das Gerät, dass es dunkel ist?“\nSchreibt die Forscherfrage an: „Wie bringen wir dem Gerät bei, nur im Dunkeln Licht zu machen?“\nSagt: „Heute programmiert ihr das selbst. Ihr braucht dafür kein Konto und gebt keine Namen ein.“",
+    "kinder": "Beobachten und beschreiben: „Das Licht geht an, wenn die Hand darüber ist.“\nVermuten, was das Gerät misst: „Es hat ein Auge“ oder „Es merkt, dass es dunkel ist.“\nLesen die Forscherfrage.",
     "medien": [
      {
       "typ": "frei",
       "name": "Minicomputer (Calliope mini) mit vorbereitetem Nachtlicht-Programm, Karton zum Abdunkeln"
      }
     ],
-    "kommentar": "Das stumme Vorführen lässt die Kinder selbst beschreiben, was passiert. Daraus entstehen die Begriffe Sensor, Bedingung und Ausgabe an einem sichtbaren Gerät."
+    "kommentar": "Das stumme Vorführen zeigt nur das Verhalten, nicht das Programm. Die Kinder müssen selbst beschreiben, wovon das Licht abhängt, und benennen dabei schon die Bedingung."
    },
    {
     "phase": "Planung",
@@ -156,20 +156,35 @@
      1,
      2
     ],
-    "lehrer": "Benennt am Gerät das LED-Feld als Sensor für Helligkeit und die farbigen LEDs als Lampe.\nFührt EVA ein: „Eingabe, Verarbeitung, Ausgabe“, und lässt die Kinder die Teile zuordnen.\nZeigt am Beispiel Regenschirm: „Wenn es regnet, dann nehme ich den Schirm, sonst nicht.“\nLässt Paare das Flussdiagramm und die Tabelle ausfüllen, bevor sie an die Geräte gehen.",
-    "kinder": "Ordnen Messen, Entscheiden und Leuchten der Eingabe, Verarbeitung und Ausgabe zu.\nFormulieren eigene Wenn-dann-Sätze.\nFüllen das Flussdiagramm aus und erklären es dem Partner.",
+    "lehrer": "Zeigt am Gerät: Das LED-Feld misst hier die Helligkeit, die farbigen Lämpchen leuchten.\nSchreibt „Eingabe, Verarbeitung, Ausgabe“ an und lässt die Kinder die Teile zuordnen.\nÜbt am Regenschirm: „Wenn es regnet, dann nehme ich den Schirm, sonst nicht.“\nLässt die Paare Flussdiagramm und Tabelle ausfüllen, bevor ein Gerät eingeschaltet wird.\nFragt am Tisch: „Fahrt mit dem Finger den Weg nach, wenn es hell ist.“",
+    "kinder": "Sehen sich die beiden Teile am Gerät an.\nOrdnen Messen, Entscheiden und Leuchten der Eingabe, Verarbeitung und Ausgabe zu.\nBilden eigene Wenn-dann-sonst-Sätze.\nFüllen Flussdiagramm und Tabelle aus.\nFahren beide Wege mit dem Finger nach und erklären sie.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Messen, Entscheiden, Leuchten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkärtchen für den Plan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "thema",
       "ref": "werken/grafisch-programmieren?abschnitt=ideen",
-      "name": "Flussdiagramm vor dem Programmieren"
+      "name": "Bild zum EVA-Prinzip"
      }
     ],
-    "kommentar": "Wer zuerst plant, probiert später weniger blind. Die Raute macht sichtbar, dass es zwei Wege gibt, was die typische Vorstellung korrigiert, der Dann-Teil laufe immer.",
+    "kommentar": "Wer den Plan mit dem Finger abfahren kann, sucht später am Bildschirm gezielt Blöcke. Die Raute hat zwei Ausgänge und macht so sichtbar, dass der Dann-Teil nicht immer läuft.",
     "auftrag": [
      "10 Minuten",
      "Füllt Flussdiagramm und Tabelle aus.",
@@ -178,6 +193,16 @@
      "Fertig, wenn beide Kästen und die Raute beschriftet sind.",
      "Ein Paar erklärt seinen Plan, die anderen prüfen beide Wege.",
      "Planungsblatt „Mein Nachtlicht“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Bildkarten Messen, Entscheiden und Leuchten neben die drei Tabellenzeilen. Klebt die Wortkärtchen in Raute und Kästen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt selbst und nennt ein zweites Gerät aus dem Alltag mit Eingabe, Verarbeitung und Ausgabe."
+     }
     ]
    },
    {
@@ -194,16 +219,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt kurz, wo die Blöcke „dauerhaft“, „wenn, dann, sonst“, die Helligkeit und die LED liegen. Sie heißen je nach Editor etwas anders.\nRegel: Ein Kind steuert, das andere liest vom Plan vor, nach fünf Minuten wird getauscht.\nLässt zuerst den Lichtwert anzeigen, im Hellen und unter dem Karton. Daraus wählen die Paare ihre Zahl.\nFragt: „Was passiert im Dunkeln? Passt das zu deinem Plan?“\nSchnelle Paare ergänzen einen Ton.",
-    "kinder": "Stecken die Blöcke nach ihrem Plan zusammen.\nLesen den Lichtwert ab und wählen die Zahl für „dunkel“.\nTesten zuerst im Simulator, übertragen dann auf das Gerät und halten die Hand darüber.\nÄndern bei Fehlern nur einen Block und testen erneut.",
+    "lehrer": "Zeigt kurz, wo „dauerhaft“, „wenn, dann, sonst“, die Lichtstärke, der Vergleich und die farbigen Lämpchen liegen.\nRegel: Ein Kind steuert, das andere liest vom Plan vor. Nach fünf Minuten wird getauscht.\nLässt zuerst die Lichtstärke anzeigen, offen und unter dem Karton. Daraus wählt jedes Paar seine Zahl für „dunkel“.\nFragt: „Was passiert im Dunkeln, was im Hellen? Passt das zu eurem Plan?“",
+    "kinder": "Suchen die Blöcke.\nVerteilen die Rollen und tauschen nach fünf Minuten.\nLesen zwei Werte ab und wählen eine Zahl dazwischen.\nStecken das Programm nach ihrem Plan, testen im Simulator, übertragen und halten die Hand über das Gerät.\nÄndern bei Fehlern nur einen Block und testen erneut.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar: Laptop oder Tablet, Minicomputer, USB-Kabel, Karton zum Abdunkeln"
+      "name": "je Paar Laptop oder Tablet, Minicomputer, USB-Kabel, Karton zum Abdunkeln"
      },
      {
-      "typ": "frei",
-      "name": "Editor MakeCode oder Open Roberta (vorher mit den Schulgeräten geprüft)"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      },
      {
       "typ": "werkz",
@@ -211,7 +237,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Zu zweit mit festen Rollen denken beide mit. Das Testen auf dem echten Gerät ist wichtig, weil der Simulator manche Fehler nicht zeigt [[hsecal]].",
+    "kommentar": "Die Zahl für „dunkel“ kommt aus der eigenen Messung und nicht von der Tafel. So erfahren die Kinder, dass das Gerät nur eine Zahl vergleicht.",
     "auftrag": [
      "25 Minuten",
      "Baut das Programm nach eurem Plan, testet im Simulator und auf dem Gerät.",
@@ -220,6 +246,16 @@
      "Fertig, wenn das Licht im Dunkeln an und im Hellen aus ist.",
      "Haltet die Hand über das Gerät und vergleicht mit dem Plan.",
      "Programm „Nachtlicht“ am Minicomputer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Öffnet das vorbereitete Programm, in dem „dauerhaft“ und „wenn, dann, sonst“ schon stecken. Setzt die Bedingung und die beiden Lampen-Blöcke ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Steckt alles selbst und ergänzt im Dann-Teil einen Ton. Begründet die gewählte Zahl mit den beiden Messwerten."
+     }
     ]
    },
    {
@@ -233,10 +269,10 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Spielt „Wenn-dann“: „Wenn ich klatsche, dann steht ihr auf, sonst bleibt ihr sitzen.“",
-    "kinder": "Reagieren auf das Signal und beachten den Sonst-Fall.",
+    "lehrer": "Spielt: „Ich bin das Licht, ihr seid das Programm. Wenn ich klatsche, dann steht ihr, sonst sitzt ihr.“\nKlatscht eine Weile, hört auf, klatscht wieder.\nFragt: „Habt ihr nur einmal geprüft oder immer wieder?“",
+    "kinder": "Stehen auf, solange geklatscht wird, und setzen sich sonst.\nAntworten: „Immer wieder, sonst merken wir nicht, dass es aufhört.“",
     "medien": [],
-    "kommentar": "Die Pause übt nebenbei die Bedingung mit beiden Wegen und lockert nach dem Arbeiten am Bildschirm."
+    "kommentar": "Nach der Bildschirmarbeit bewegen sich alle. Dabei spüren sie, warum die Bedingung in einer Schleife stehen muss."
    },
    {
     "phase": "Programm-Detektive",
@@ -253,8 +289,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Verteilt das Blatt mit drei Programmen und erklärt die fünf Suchschritte.\nFragt vor jedem Programm: „Was wird wohl passieren?“\nLässt die Paare ihre Vorhersage am Simulator prüfen.\nSammelt zum Schluss: Welche Fehler waren es? Schreibt „sonst“, „dauerhaft“ und „<“ an die Tafel.",
-    "kinder": "Sagen voraus, was jedes Programm tut, und erklären es laut.\nLösen die Aufgaben nach Sternen und testen ihre Verbesserung.\nBerichten, welchen Fehler sie gefunden haben.",
+    "lehrer": "Lässt alle Paare ihr laufendes Programm sichern.\nVerteilt das Blatt und erklärt die fünf Suchschritte.\nRegel: Erst sagen, was passieren wird. Dann den Fehler absichtlich in das eigene Programm einbauen und prüfen. Dann reparieren.\nFragt: „Was sollte passieren? Was passiert wirklich?“\nSammelt zum Schluss die Fehler an der Tafel: „sonst“, „dauerhaft“, „<“.",
+    "kinder": "Sichern ihr Programm.\nLesen die fünf Suchschritte.\nSagen voraus, bauen den Fehler nach, testen im Simulator und reparieren.\nBeschreiben Soll und Ist in je einem Satz.\nNennen den Block, der schuld war.",
     "medien": [
      {
       "typ": "blatt",
@@ -266,15 +302,25 @@
       "name": "Programm-Detektive"
      }
     ],
-    "kommentar": "Fehler in fremden Programmen zu suchen fällt leichter als im eigenen. Die Vorhersage vor dem Testen zwingt die Kinder, das Programm Block für Block zu lesen.",
+    "kommentar": "Jedes Programm unterscheidet sich vom richtigen an genau einer Stelle. Wer den Fehler in das eigene Programm einbaut, muss nichts neu stecken und sieht die Wirkung dieses einen Blocks.",
     "auftrag": [
      "18 Minuten",
-     "Sagt voraus, sucht den Fehler und verbessert ihn.",
+     "Sagt voraus, baut den Fehler nach und repariert ihn.",
      "Zu zweit",
-     "Fünf Suchschritte auf dem Blatt, Planungsblatt",
-     "Fertig, wenn mindestens Programm 1 verbessert ist.",
-     "Testet die Verbesserung im Simulator.",
+     "Fünf Suchschritte auf dem Blatt, eigenes Programm",
+     "Fertig, wenn mindestens Programm 1 repariert ist.",
+     "Testet die Reparatur im Simulator.",
      "Blatt „Programm-Detektive“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst Programm 1. Hilfe: „Was passiert, wenn es wieder hell wird?“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst Programm 2 und 3 und baut danach eine eigene Falle für ein anderes Paar."
+     }
     ]
    },
    {
@@ -292,20 +338,20 @@
      1,
      4
     ],
-    "lehrer": "Zeigt das Bild zum EVA-Prinzip und fragt: „Passt euer Programm dazu? Wo ist die Entscheidung?“\nFragt: „Was habt ihr gemacht, als es nicht ging?“\nDaumenprobe: „Ich kann erklären, was wenn, dann und sonst bedeuten.“\nGibt den Ausblick: „Beim nächsten Mal programmieren wir einen Schrittzähler.“",
-    "kinder": "Zeigen am Bild Eingabe, Verarbeitung und Ausgabe.\nBerichten von ihrer Fehlersuche, zum Beispiel „Wir haben nur einen Block geändert“.\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Zeigt das Bild zum EVA-Prinzip: „Wo steckt bei eurem Nachtlicht die Entscheidung?“\nFragt: „Was habt ihr gemacht, als es nicht ging?“\nNeuer Fall: „Ein Lüfter soll laufen, wenn es warm ist. Sagt den Satz mit wenn, dann, sonst.“\nDaumenprobe: „Ich kann erklären, was wenn, dann und sonst bedeuten.“",
+    "kinder": "Zeigen am Bild Eingabe, Verarbeitung und Ausgabe.\nBerichten von der Fehlersuche: „Wir haben nur einen Block geändert.“\nSagen: „Wenn es warm ist, dann läuft der Lüfter, sonst steht er.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
       "name": "Bild zum EVA-Prinzip von der Themenseite der App"
      }
     ],
-    "kommentar": "Die Reflexion verbindet das eigene Programm mit dem Modell EVA. Sie macht außerdem deutlich, dass Fehlersuche ein normaler Teil der Arbeit ist."
+    "kommentar": "Der Lüfter prüft, ob die Kinder das Muster vom Licht lösen können. Die Frage nach der Fehlersuche wertet das Reparieren als Teil der Arbeit."
    }
   ],
-  "material": "Für jedes Paar: Laptop oder Tablet, Minicomputer (Calliope mini) mit USB-Kabel, kleiner Karton zum Abdunkeln, Planungsblatt, Blatt „Programm-Detektive“\nFür die Basis: Bildkarten Messen, Entscheiden und Leuchten, Wortkärtchen zum Ankleben, vorbereitetes Programm ohne die inneren Blöcke\nFür die Lehrkraft: Gerät mit fertigem Nachtlicht, Beamer, Ersatzkabel\nVorher ausprobieren: Editor, Übertragung per USB, Lichtwert im Klassenraum, Ausgabe auf den farbigen LEDs statt auf dem Feld, damit die Messung nicht gestört wird.\nGibt es keine Geräte, wird im Simulator von Open Roberta getestet.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Konzept steht im Mittelpunkt: die Bedingung mit beiden Wegen innerhalb einer Schleife. Variablen kommen erst später.\n– Erst planen, dann stecken, dann testen und nur einen Block ändern.\n\nDifferenzierung\n– Basis: vorbereitetes Programm, in dem nur die inneren Blöcke fehlen, Wörter zum Ankleben, Programm-Detektive nur mit Programm 1.\n– Erweitert: Ton ergänzen, eigene Zahl für „dunkel“ begründen, eigene Falle für ein anderes Paar.\n– Sprache: Sensor, Bedingung, sonst und Schleife mit Gerät oder Bild an die Tafel.\n– Gleicher Start für alle, weitere Aufgaben nach Können.\n\nSicherheit und Datenschutz\n– Kabel so legen, dass niemand stolpert. Kinder arbeiten ohne Konto und geben keine Namen oder Fotos ein.\n– Geräte nicht in Wasser und nicht in den Mund.\n\nWenn die Zeit knapp wird\n– Programm 3 weglassen und das Übertragen auf das Gerät bei nur zwei Paaren gemeinsam zeigen.",
-  "sachanalyse": "Bausteine eines Programms\n– Bei der Bedingung prüft das Programm etwas und entscheidet: wenn, dann, sonst [[calab]]\n– Eine Schleife wiederholt Befehle, endlos oder eine festgelegte Anzahl von Malen [[bbfb3]]\n– Beim Beispiel „Smart-Licht“ geht das Licht für fünf Sekunden an, wenn es lauter als ein bestimmter Wert ist [[calab]]\nEingabe, Verarbeitung, Ausgabe\n– Am Minicomputer lassen sich die Bauteile der Eingabe, Verarbeitung und Ausgabe zuordnen [[calab]]\n– Der Calliope mini 3 hat ein LED-Feld, das auch Helligkeit misst, sowie drei farbige Leuchtdioden und ein Mikrofon [[caldoc]]\nFehlersuche\n– Debugging beginnt damit, das Programm laufen zu lassen und zu beschreiben, was passieren sollte und was passiert [[mdiss]]\n– Anfängerinnen und Anfänger probieren oft viel aus und bauen dabei neue Fehler ein [[mdbg]]\n– Ein Programm schon beim Planen in Teile zu zerlegen und jeden Teil zu testen, hilft [[calab]]\n– Der Simulator deckt grobe Fehler auf, manche zeigen sich erst auf dem Gerät [[hsecal]]\nDatenschutz\n– Kinder verraten Fremden im Netz keine persönlichen Daten und geben keine Passwörter weiter [[iabcds]]",
+  "material": "Je Paar (12): Laptop oder Tablet mit Editor (MakeCode oder Open Roberta), 1 Minicomputer (Calliope mini) mit USB-Kabel, 1 kleiner Karton zum Abdunkeln, 2 Arbeitsblätter je Kind\nLehrkraft: 1 Gerät mit fertigem Nachtlicht, Beamer, 1 Ersatzkabel\nBasis: vorbereitetes Programm ohne die inneren Blöcke",
+  "notizen": "Plan B\n– Zeit knapp: Programm 3 weglassen.\n– Übertragung klappt nicht: Alle testen im Simulator, ein Paar-Programm wird am Lehrkraftgerät gezeigt.\n– Weniger als 12 Geräte: Vierergruppen, zwei stecken, zwei lesen den Plan, nach fünf Minuten Tausch.\nErwartete Ergebnisse\n– Eingabe: LED-Feld misst Helligkeit. Verarbeitung: Programm auf dem Gerät. Ausgabe: farbige Lämpchen.\n– Programm 1: Sonst-Teil fehlt. Programm 2: „beim Start“ statt „dauerhaft“. Programm 3: „>“ statt „<“.\n– Die Blöcke heißen je nach Editor etwas anders, etwa „ansonsten“ statt „sonst“.\nSicherheit und Datenschutz\n– Kabel so legen, dass niemand stolpert.\n– Kein Konto, keine Namen und keine Fotos.",
+  "sachanalyse": "Bedingung und Schleife\n– Bei der Bedingung prüft das Programm etwas und entscheidet: wenn, dann, sonst [[calab]]\n– Eine Schleife wiederholt Befehle, endlos oder eine festgelegte Anzahl von Malen [[bbfb3]]\n– Manche Kinder stellen sich vor, der Dann-Teil einer Bedingung werde immer ausgeführt [[evidokunz]]\n– Dem Nachtlicht ähnelt ein automatisches Rollerlicht [[calrl]]\nEingabe, Verarbeitung, Ausgabe\n– Am Minicomputer lassen sich die Bauteile der Eingabe, Verarbeitung und Ausgabe zuordnen [[calab]]\n– Der Calliope mini 3 hat ein LED-Feld, das auch Helligkeit messen kann, sowie drei farbige Leuchtdioden [[caldoc]]\nPlanen und Fehler suchen\n– Ein Programm schon beim Planen in Teile zu zerlegen und jeden Teil zu testen, hilft [[calab]]\n– Zur Fehlersuche gehört zu beschreiben, was passieren sollte und was wirklich passiert [[mdiss]]\n– Anfängerinnen und Anfänger probieren oft viel aus und bauen dabei neue Fehler ein [[mdbg]]\n– Der Simulator deckt grobe Fehler auf, manche zeigen sich erst auf dem Gerät [[hsecal]]\nDatenschutz\n– Kinder verraten Fremden im Netz keine persönlichen Daten und geben keine Passwörter weiter [[iabcds]]",
   "lernvoraussetzungen": "Die Kinder kennen Befehle und die Reihenfolge aus dem Programmieren ohne Computer und bedienen Maus oder Tablet. Sensoren, Bedingungen und der Editor sind neu.",
   "lv": {
    "vw": [
@@ -372,6 +418,121 @@
    "Die Schülerinnen und Schüler können mit dem Planungsblatt vor dem Programmieren den Ablauf des Nachtlichts als Flussdiagramm aufzeichnen.",
    "Die Schülerinnen und Schüler können zu zweit am Minicomputer mit passenden Blöcken ein Programm mit „dauerhaft“ und „wenn, dann, sonst“ zusammenstecken.",
    "Die Schülerinnen und Schüler können mit den fünf Suchschritten ohne alles zu löschen den Fehler in einem Programm beheben."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Schlummerlicht",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Versuch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Stellt eine neue Aufgabe: „Im Halbdunkeln soll nur ein Lämpchen leuchten, im Dunkeln alle drei.“\nFragt: „Wie viele Fragen braucht euer Programm jetzt? Welche kommt zuerst?“",
+   "kinder": "Zeichnen eine zweite Raute unter den Nein-Weg.\nSetzen in den Sonst-Teil eine zweite Abfrage, wählen eine zweite Zahl und testen im Simulator.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "Minicomputer und Rechner der Paare"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, deren Nachtlicht früh läuft und die alle Fallen gelöst haben. Aus zwei Wegen werden drei, die Reihenfolge der Fragen wird wichtig. Für das Stundenziel ist das nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Das Nachtlicht steht für alle Geräte, die selbst messen, entscheiden und handeln, etwa Treppenhauslicht oder Heizungsregler. Es ist dafür das kleinste vollständige Beispiel: ein Messwert, eine Frage, zwei Wege, eine sichtbare Folge.",
+   "gegenwart": "Lampen mit Dämmerungssensor, das Rücklicht oder die Gartenleuchte, die abends angeht, kennen viele Kinder. Sie erleben, dass etwas von selbst geschieht, sehen aber nicht, dass jemand vorher eine Regel dafür festgelegt hat.",
+   "zukunft": "Die Verzweigung in einer Schleife kehrt in fast jedem späteren Programm wieder, beim Melder, beim Spiel und beim Fahrzeug. Auch das Vorgehen, erst zu planen und bei Fehlern nur eine Stelle zu ändern, trägt über das Programmieren hinaus ins Bauen.",
+   "struktur": "Die gemessene Helligkeit wird mit einer Grenzzahl verglichen. Vom Ergebnis hängt ab, welcher der beiden Wege läuft, und die Schleife sorgt dafür, dass neu gemessen wird. Fehlt der Sonst-Weg, bleibt das Licht an. Fehlt die Schleife, gilt der erste Messwert für immer.",
+   "zugang": "Die Hand über dem Gerät macht im hellen Klassenraum sofort Nacht. Ursache und Wirkung lassen sich so beliebig oft auslösen. Fragwürdig wird die Sache, weil das Gerät scheinbar merkt, was die Kinder tun.",
+   "reduktion": "Ausgewählt sind eine Bedingung mit beiden Wegen und eine Dauerschleife. Variablen, Zeitsteuerung und Funktionen bleiben weg. „dunkel“ heißt vereinfacht: Die Lichtstärke ist kleiner als eine selbst gewählte Zahl. Eine Einheit braucht es dafür nicht, weil nur verglichen wird.",
+   "methodik": "Der Plan auf Papier kommt vor dem Gerät, damit die Paare nicht Blöcke ausprobieren, bis zufällig etwas leuchtet. Zwei Kinder teilen sich ein Gerät mit festen Rollen, so muss der Plan ausgesprochen werden. Gesucht werden Fehler erst nach dem Gelingen, denn nur wer das richtige Programm kennt, kann Abweichungen erklären.",
+   "diff": "Alle planen, stecken, testen und reparieren mindestens einen Fehler. Die Basis hat Bildkarten, Wortkärtchen und ein vorbereitetes Programm ohne die inneren Blöcke. Erweitert kommen Ton, begründete Grenzzahl, Programm 2 und 3 und eine eigene Falle dazu. Wer beim Planen die Raute nicht füllen kann, bekommt die Wortkärtchen.",
+   "schwierig": "Das Licht bleibt immer an oder aus: Lichtstärke anzeigen lassen und die Grenzzahl mit den beiden Werten vergleichen. Die farbigen Lämpchen stören die Messung: Karton anders halten oder die Zahl neu wählen. Ein Paar löscht bei Fehlern alles: Rückgängig zeigen und fragen, welcher eine Block nicht zum Plan passt."
+  },
+  "vorher": [
+   {
+    "t": "Editor, Übertragung per USB und Lichtstärke im Klassenraum mit den Schulgeräten ausprobieren. Ausgabe auf den farbigen Lämpchen, nicht auf dem LED-Feld, damit die Messung nicht gestört wird.",
+    "tage": 7
+   },
+   {
+    "t": "Ein Gerät mit fertigem Nachtlicht bespielen und das Basis-Programm ohne die inneren Blöcke speichern",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarten und Wortkärtchen für 6 Paare drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Geräte laden, je Paar Kabel und Karton bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Messen, Entscheiden, Leuchten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Messen",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Entscheiden",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Leuchten",
+      "r": "",
+      "bild": "zeichen:sonne"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkärtchen für den Plan",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ist es dunkel?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Licht an",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Licht aus",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie bringen wir dem Gerät bei, nur im Dunkeln Licht zu machen?\n\nEingabe          Verarbeitung          Ausgabe\nmessen          entscheiden          leuchten\n\ndauerhaft\n    wenn Lichtstärke < unsere Zahl\n    dann: Lämpchen an\n    sonst: Lämpchen aus"
+   }
   ]
  },
  "blaetter": [
@@ -413,11 +574,11 @@
      "zellen": [
       [
        "Was macht der Minicomputer?",
-       "Teil am Nachtlicht"
+       "Welcher Teil macht das?"
       ],
       [
        "Eingabe: Er misst.",
-       "[Helligkeit messen]"
+       "[LED-Feld]"
       ],
       [
        "Verarbeitung: Er entscheidet.",
@@ -425,7 +586,7 @@
       ],
       [
        "Ausgabe: Er zeigt etwas.",
-       "[Lämpchen leuchtet]"
+       "[farbige Lämpchen]"
       ]
      ],
      "zl": 4,
@@ -471,7 +632,7 @@
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": "„hell“ ist die gemessene Helligkeit. Dein Nachtlicht soll nur im Dunkeln leuchten.",
+     "unter": "„hell“ ist die gemessene Lichtstärke. 30 ist ein Beispiel, setzt eure Zahl ein. Das Licht soll nur im Dunkeln leuchten.",
      "typ": "bild"
     },
     {

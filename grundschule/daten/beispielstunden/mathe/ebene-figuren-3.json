@@ -132,7 +132,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hält fünf große Quadrate hoch, legt sie Seite an Seite zu einer Stange und dann zu einem Kreuz. Nennt die Regel: „Ganze Seite an ganze Seite.“\nSagt: „Legt zu zweit drei verschiedene Figuren aus euren 15 Quadraten.“\nSammelt nach 6 Minuten: Zu jeder neuen Figur hängt ein großes Teil an die Tafel.\nHält ein Teil gedreht daneben: „Neu oder dasselbe? Beweist es.“\nFragt bei Lücken: „Wer findet eine, die hier fehlt?“ Am Ende hängen 12.",
+    "lehrer": "Hält fünf große Quadrate hoch, legt sie Seite an Seite zu einer Stange und dann zu einem Kreuz. Nennt die Regel: „Ganze Seite an ganze Seite.“\nSagt: „Legt zu zweit drei verschiedene Figuren aus euren 15 Quadraten.“\nSammelt nach 6 Minuten: Zu jeder neuen Figur hängt ein großes Teil an die Tafel.\nHält ein Teil gedreht daneben: „Neu oder dasselbe? Beweist es.“\nFragt bei Lücken: „Wer findet eine, die hier fehlt?“ Fehlende ergänzt sie selbst als Rätsel („Noch drei fehlen“), bis 12 hängen.",
     "kinder": "Legen drei Figuren und kontrollieren die Regel.\nZeigen ihre Figuren und vergleichen mit der Tafel.\nDrehen oder wenden das große Teil, bis es deckungsgleich ist, und sagen „dasselbe“.\nGeben den Teilen Namen nach Buchstaben, zum Beispiel T, L, X.",
     "medien": [
      {
@@ -292,7 +292,7 @@
       "name": "Lücken für die Spielpause"
      }
     ],
-    "kommentar": "Die Ansage vor dem Anfassen zwingt zum Drehen im Kopf. Handeln bleibt als Kontrolle erhalten [[pkcpeb 1]]."
+    "kommentar": "Die Ansage vor dem Anfassen zwingt zum Drehen im Kopf. Das Teil bleibt die Kontrolle, deshalb darf eine falsche Vorhersage ohne Verlust ausgesprochen werden."
    },
    {
     "phase": "Duell, Runde 2: Lücken verbauen",
@@ -422,12 +422,12 @@
       "name": "Zielscheibe an der Tafel, 24 Klebepunkte"
      }
     ],
-    "kommentar": "Die Tricks werden für die nächsten Spiele sichtbar gemacht."
+    "kommentar": "Die benannten Tricks machen aus bloßem Probieren ein Vorgehen, das beim nächsten Spiel genutzt werden kann. Die Zielscheibe zeigt, wer das Drehen im Kopf noch mit dem Teil in der Hand braucht."
    }
   ],
-  "material": "Je Paar: 15 Quadrate zum Legen, 2 Scheren, 2 Buntstifte, 1 Briefumschlag\nLehrkraft: 12 Fünferlinge aus Karton mit Kantenlänge 5 cm und Magneten, Raster mit 5 cm großen Kästchen an der Magnettafel, 24 Klebepunkte\nKopien von Blatt b1 je Paar: Seite 1 zweimal auf Karton (Spielsteine) und einmal auf Papier (Spielfeld), Seite 2 zweimal auf Papier",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wer ein Teil im Kopf dreht und wendet, kann vorhersagen, ob es passt. Das Handeln prüft die Vorhersage.\n– Kein Sortieren nach Ecken. Flächeninhalt wird nur nebenbei sichtbar: jedes Teil hat 5 Kästchen.\nStrategie\n– Es gibt keine einfache Siegregel. Eine tragfähige Idee ist, Lücken unter 5 Kästchen zu erzeugen und Platz für eigene Formen zu lassen.\nDifferenzierung\n– Basis: kleines Feld, Teil in der Hand, Lücke durch Umfahren.\n– Erweitert: großes Feld, Ansage ohne Anfassen, Gewinnidee, zweite Lösung.\nSchnelle Paare\n– Versuchen, alle zwölf Teile so zu legen, dass höchstens vier Kästchen frei bleiben.\nWenn die Zeit knapp wird\n– Die zweite Spielrunde auf 6 Minuten kürzen. Die Rätselkarte bleibt.",
-  "sachanalyse": "Fünferlinge\n– Pentominos sind Figuren aus fünf Quadraten, die Seite an Seite liegen, und es gibt zwölf verschiedene [[pkcgag 20]] [[pkcpeb 2]]\n– Vorausgesetzt ist, dass die Legeregeln bekannt sind: nicht über den Rand legen und nichts überlappen [[pkcpeb 1]]\n– Kinder prüfen Pentominos auf Deckungsgleichheit, indem sie sie drehen und wenden, und kontrollieren sich selbst [[pkcpeb 1–2]]\nSpielen und Rätseln\n– Zur Lernumgebung in Klasse 3 gehören Flächen aus zwei Pentominos, weitere Lösungen und eigene Rätselkarten [[pkcpab pkcpab:1]]\n– Freies Legen, Auslegen, Zeichnen und Spielen bereiten das Drehen und Spiegeln im Kopf vor [[pkcpeb 1]]\nSprechen über das Vorgehen\n– Die Frage, ob man ein Teil ablegen kann, ohne zu probieren, regt das Nachdenken an [[pkcgag 47]]\n– Probieren ohne Gespräch bringt wenig, weil sich Lösungswege dann nicht besprechen lassen [[pkcgag 42–43]]",
+  "material": "Je Paar: 15 Quadrate zum Legen, 2 Scheren, 2 Buntstifte, 1 Briefumschlag\nLehrkraft: 12 Fünferlinge aus Karton mit Kantenlänge 5 cm und Magneten, Raster mit 5 cm großen Kästchen an der Magnettafel, 24 Klebepunkte\nKopien von Blatt b1 je Paar: Seite 1 zweimal auf Karton (Spielsteine) und einmal auf Papier (Spielfeld), Seite 2 zweimal auf Papier\nReserve: Spielsteine und Spielfeld, ein Stift je Paar",
+  "notizen": "Erwartete Ergebnisse\n– Zwölf Fünferlinge. Eine sichere Siegregel gibt es nicht, tragfähig ist die Idee, Lücken unter fünf Kästchen zu erzeugen.\n– Reserve: P, U, V sowie L, N, V füllen das Rechteck 3 mal 5.\n\nSchnelle Paare\n– Versuchen, alle zwölf Teile so zu legen, dass höchstens vier Kästchen frei bleiben.\nWenn die Zeit knapp wird\n– Die zweite Spielrunde auf 6 Minuten kürzen. Die Rätselkarte bleibt.",
+  "sachanalyse": "Fünferlinge\n– Pentominos sind Figuren aus fünf Quadraten, die Seite an Seite liegen, und es gibt zwölf verschiedene [[pkcgag 20]] [[pkcpeb 2]]\n– Vorausgesetzt ist, dass die Legeregeln bekannt sind: nicht über den Rand legen und nichts überlappen [[pkcpeb 1]]\n– Kinder prüfen Pentominos auf Deckungsgleichheit, indem sie sie drehen und wenden, und kontrollieren sich selbst [[pkcpeb 1–2]]\nSpielen und Rätseln\n– Zur Lernumgebung in Klasse 3 gehören Flächen aus zwei Pentominos, weitere Lösungen und eigene Rätselkarten [[pkcpab pkcpab:1]]\n– Freies Legen, Auslegen, Zeichnen und Spielen bereiten das Drehen und Spiegeln im Kopf vor [[pkcpeb 1]]\nSprechen über das Vorgehen\n– Die Frage, ob man ein Teil ablegen kann, ohne zu probieren, regt das Nachdenken an [[pkcgag 47]]\n– Wahlloses Puzzeln fördert wenig, weil danach nur Lösungen verglichen und keine Lösungswege besprochen werden [[pkcgag 42–43]]",
   "lernvoraussetzungen": "Die Kinder können bis 10 sicher zählen, auf Kästchenlinien schneiden und die Wörter drehen und umdrehen an einem Blatt Papier zeigen. Erfahrungen mit Legeformen sind hilfreich.",
   "lv": {
    "vw": [
@@ -576,7 +576,42 @@
    "Der Schüler kann an einer Lücke auf dem Spielfeld vor dem Anfassen die Lage eines passenden Teils voraussagen.",
    "Der Schüler kann im Gespräch mit dem Spielpartner mit „drehen“ und „umdrehen“ seinen Zug beschreiben.",
    "Der Schüler kann auf dem Raster der Rätselkarte lösbar und genau auf den Linien eine Lücke aus zehn Kästchen entwerfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rechteck aus drei Teilen",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Umrandet auf dem Spielfeld ein Rechteck aus 3 mal 5 Kästchen: „Nehmt P, U und V. Passen sie genau hinein? Sagt vor jedem Teil, wie es liegen muss.“\nSchnellen Paaren: „Findet drei andere Teile, mit denen es auch geht.“",
+   "kinder": "Sagen die Lage an, legen dann und prüfen, ob nichts frei bleibt und nichts übersteht.\nSuchen weitere Dreiergruppen, zum Beispiel L, N und V.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Spielsteine und Spielfeld"
+    }
+   ],
+   "kommentar": "Lohnt sich nach der Rätselwerkstatt. Drei Teile zugleich im Kopf zu ordnen ist eine Stufe über der Lücke aus zwei Teilen."
+  },
+  "dida": {
+   "exemplar": "Die Fünferlinge stehen für das Denken in Bewegungen: Eine Form bleibt dieselbe, auch wenn sie gedreht oder gewendet liegt. Zwölf Teile sind genug, um echte Vorhersagen zu fordern, und wenige genug, um sie alle zu kennen. Was hier an Quadraten geübt wird, gilt für jede Figur, die man im Kopf bewegt.",
+   "gegenwart": "Kinder dieser Klasse begegnen solchen Teilen in Legespielen und in Computerspielen, in denen Steine gedreht werden, bevor sie fallen. Auch beim Einräumen einer Schultasche oder Kiste stellen sie sich vor, ob etwas noch passt. Das Duell greift diese Frage als Spielregel auf.",
+   "zukunft": "Auf dem Vorstellen von Drehungen und Klappungen bauen Würfelnetze, Spiegelungen und das Berechnen von Flächen durch Umlegen auf. Die Teile haben alle fünf Kästchen und sehen doch verschieden aus, was Flächeninhalt und Form früh trennt. In Klasse 4 kommt diese Trennung beim Umfang wieder.",
+   "struktur": "Jedes Teil besteht aus fünf Quadraten, die an ganzen Seiten hängen. Zwei Teile sind gleich, wenn Drehen oder Wenden sie zur Deckung bringt. Ob ein Teil in eine Lücke passt, hängt an seiner Form und an seiner Lage, und manche Teile haben acht Lagen, das X nur eine.",
+   "zugang": "Der Einstieg lässt die Kinder selbst Figuren aus Quadraten bauen und über Doppelte streiten. Das Duell macht das Passen folgenreich: Wer nicht mehr legen kann, verliert. Die Magnettafel mit verbotenen Händen verwandelt das Probieren in eine Behauptung, die sich prüfen lässt.",
+   "reduktion": "Die Kinder finden die Zwölf gemeinsam, ohne zu beweisen, dass es keine dreizehnte gibt. Namen nach Buchstaben ersetzen jede Fachsystematik. Gespielt wird auf 8 mal 8 oder 6 mal 6 Kästchen, weil auf größeren Feldern lange keine Vorhersage nötig wäre.",
+   "methodik": "Vor dem Spiel zeichnet und schneidet jedes Kind seine Teile selbst, denn dabei wird jede Form Kästchen für Kästchen nachgebaut. Die erste Spielrunde erlaubt Probieren, erst nach der gemeinsamen Vorhersageübung gilt die Ansage. So haben alle das Spiel verstanden, bevor es schwerer wird.",
+   "diff": "Alle bauen die Teile, spielen und entwerfen eine Lücke. Die Basis spielt auf 6 mal 6 und hält das Teil beim Ansagen, Erweitert spielt auf 8 mal 8 und sagt ohne Anfassen an. Die Lehrkraft entscheidet in der ersten Spielrunde: Wer ein Teil nur durch wahlloses Drehen unterbringt, beginnt auf dem kleinen Feld.",
+   "schwierig": "Gedrehte oder gewendete Teile werden als neue gezählt: Die Lehrkraft legt das große Teil darüber und lässt es drehen, bis es deckt. Das Wenden wird vergessen: Eine Seite jedes Teils mit einem Punkt markieren und fragen, ob der Punkt oben bleiben muss. Die Ansage bleibt vage („so rum“): Die Kinder zeigen, wohin ein bestimmtes Ende des Teils schaut."
+  }
  },
  "blaetter": [
   {

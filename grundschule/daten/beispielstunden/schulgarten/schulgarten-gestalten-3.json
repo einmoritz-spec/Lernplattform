@@ -112,12 +112,12 @@
      1,
      2
     ],
-    "lehrer": "Stellt eine zugebundene Stofftasche in die Mitte. Lässt drei Kinder fühlen.\nHolt nacheinander heraus: ein Sitzkissen, einen Deckel, eine Handvoll Kompost im Schraubglas, ein Stück Schnur vom Beet.\nFragt: „Wo gehören diese Dinge hin?“\nSagt: „Heute gehen wir den Rätselweg durch unseren Schulgarten.“\nErklärt mit den Bildkarten die Wege-Regeln: gehen, zuhören, nichts abreißen.",
+    "lehrer": "Stellt eine zugebundene Stofftasche in die Mitte. Lässt drei Kinder fühlen.\nHolt nacheinander heraus: ein Sitzkissen, einen Deckel, eine Handvoll Kompost im Schraubglas, ein Stück Schnur vom Beet.\nFragt: „Wo gehören diese Dinge hin?“\nSagt: „Heute gehen wir den Rätselweg durch unseren Schulgarten.“\nZeigt die drei Regelkarten: gehen, zuhören, nicht abreißen.",
     "kinder": "Fühlen und raten.\nVermuten: „Das Kissen ist zum Sitzen.“, „Das ist Erde.“\nSprechen die drei Regeln nach und zeigen die Zeichen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Stofftasche mit Sitzkissen, Deckel, Kompost im Glas, Schnur"
+      "name": "1 Stofftasche mit Sitzkissen, Deckel, Kompost im Schraubglas, Stück Schnur"
      },
      {
       "typ": "karten",
@@ -143,8 +143,8 @@
      2,
      4
     ],
-    "lehrer": "Liest das erste Rätsel vor und wartet, bis Kinder zeigen. Geht gemeinsam hin.\nAm Beet: „Wir schauen, treten aber nicht hinein.“ Fragt: „Wozu ist das Beet da?“\nAm Weg: lässt die Kinder auf dem Wegrand balancieren, fragt: „Warum gibt es Wege?“\nAm Kompost: hebt den Deckel an und zeigt von außen, was drin ist.\nGibt nach jedem Platz einem Kind die Bildkarte.",
-    "kinder": "Hören das Rätsel und zeigen in eine Richtung.\nSchauen am Beet, balancieren am Weg, riechen am Kompost aus Abstand.\nSagen: „Hier wächst etwas.“, „Damit man nicht auf die Pflanzen tritt.“, „Aus Resten wird Erde.“\nEin Kind nimmt die Karte.",
+    "lehrer": "Liest das erste Rätsel vor und wartet, bis Kinder zeigen. Geht gemeinsam hin.\nAm Beet: „Wir schauen, treten aber nicht hinein.“ Fragt: „Wozu ist das Beet da?“\nAm Weg: lässt alle hintereinander darauf gehen und fragt: „Warum gibt es Wege?“\nAm Kompost: hebt den Deckel an und zeigt von außen, was drin ist.\nGibt nach jedem Platz einem Kind die Bildkarte.",
+    "kinder": "Hören das Rätsel und zeigen in eine Richtung.\nSchauen am Beet, gehen hintereinander auf dem Weg, riechen am Kompost aus Abstand.\nSagen: „Hier wächst etwas.“, „Damit man nicht auf die Pflanzen tritt.“, „Aus Resten wird Erde.“\nEin Kind nimmt die Karte.",
     "medien": [
      {
       "typ": "karten",
@@ -215,7 +215,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Schnüre"
+      "name": "6 Schnüre, je etwa 3 m"
      },
      {
       "typ": "karten",
@@ -225,10 +225,10 @@
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Lösung der Gartenkarte"
+      "name": "Skizze für die Lehrkraft"
      }
     ],
-    "kommentar": "Die Karte ist der erste Lageplan. In der kleinen Gruppe legt jedes Kind selbst, ohne zeichnen zu müssen.",
+    "kommentar": "Die Schnurkarte ist der erste Lageplan: Was die Kinder gerade abgegangen sind, liegt jetzt klein vor ihnen. In der Vierergruppe legt jedes Kind selbst, ohne zeichnen oder lesen zu müssen.",
     "auftrag": [
      "5 Minuten",
      "Legt die Karten und erzählt, was man dort tut.",
@@ -275,9 +275,9 @@
     "kommentar": "Der eigene Lieblingsplatz verbindet Wissen mit persönlicher Vorliebe und bereitet spätere Gestaltungsideen vor."
    }
   ],
-  "material": "1 Stofftasche, 1 Sitzkissen, 1 Deckel, 1 Schraubglas mit Kompost, 1 Stück Schnur\n6 Schnüre (je etwa 3 m), 1 Harke\nBildkarten auf festem Papier; für Weg, Regentonne und Sitzplatz selbst ein einfaches Zeichen aufmalen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Jeder Platz im Schulgarten hat eine Aufgabe.\n– Wünschen und Planen kommt später.\nAnpassen\n– Fehlt ein Platz, wird er ersetzt (zum Beispiel Wasserhahn statt Regentonne), mit eigenem Rätsel.\n– Den Rätselweg vorher einmal abgehen und die Zeiten prüfen.\nDifferenzierung\n– Basis: Platz zeigen, „Hier kann man …“, eine Karte legen.\n– Erweitert: früh raten und begründen, eigenes Rätsel erfinden.\nSicherheit\n– Regentonne nur mit Deckel, niemand klettert. Geräte liegen nur, wenn die Lehrkraft sie zeigt.\n– Kompost nicht anfassen, Hände nach der Stunde waschen. Allergien gegen Insektenstiche vorher erfragen.\nWenn die Zeit knapp wird\n– Die Klasse legt nur eine gemeinsame Gartenkarte mit den großen Karten.",
-  "sachanalyse": "Was es im Schulgelände gibt\n– Kinder nutzen das Gelände zum Spielen, Reden, Tun, Naturerleben und für die Sinne [[lkb 18–19]]\n– Ruhe- und Gesprächsplätze sind zum Beispiel Sitzgruppen, Mauern oder Holzstämme [[lkb 19]]\n– Im Handlungsraum wird selbst gearbeitet, dazu gehört der Schulgarten [[lkb 19]]\nWasser und Geräte\n– Ein Wasseranschluss gehört nah an die Beete, sonst hilft Regenwasser aus Tonnen [[lkb 20–21]]\n– Regentonnen müssen aus Sicherheitsgründen abgedeckt sein [[lkb 20–21]]\n– Für die Geräte braucht der Garten einen eigenen Platz [[lkb 20–21]]\nRücksicht\n– Eine Harke darf nicht mit den Zinken nach oben liegen bleiben [[lkb 22]]\n– Wer in ein Beet tritt, verdichtet den Boden [[lkb 25]]",
+  "material": "1 Stofftasche, 1 Sitzkissen, 1 Deckel, 1 Schraubglas mit Kompost, 1 Stück Schnur\n6 Schnüre (je etwa 3 m), 1 Harke\nBildkarten auf festem Papier",
+  "notizen": "Plan B\n– Regen: Rätsel im Klassenraum, die großen Bildkarten hängen als Plätze in den Ecken, danach Schnurkarte auf dem Boden.\n– Die Zeit wird knapp: Die Klasse legt nur eine gemeinsame Gartenkarte mit den großen Karten.\n– Ein Platz fehlt: ersetzen, zum Beispiel Wasserhahn statt Regentonne, mit eigenem Rätsel und eigener Karte.\n\nErwartete Ergebnisse\n– Beet: etwas anbauen. Weg: gehen, ohne zu treten. Kompost: Reste werden zu Erde. Regentonne: Gießwasser. Sitzplatz: ausruhen. Schuppen: Geräte aufbewahren.\n\nSicherheit\n– Regentonne nur mit Deckel, niemand klettert.\n– Geräte zeigt nur die Lehrkraft, abgelegt mit den Zinken nach unten.\n– Kompost nicht anfassen, Hände nach der Stunde waschen.\n\nOrganisation\n– Zweite Begleitperson, wenn der Garten nicht überschaubar ist.",
+  "sachanalyse": "Was es im Schulgelände gibt\n– Kinder nutzen das Gelände zum Spielen, Reden, Tun, Naturerleben und für die Sinne [[lkb 18–19]]\n– Ruhe- und Gesprächsplätze sind zum Beispiel Sitzgruppen, Mauern oder Holzstämme [[lkb 19]]\n– Im Handlungsraum wird selbst gearbeitet, dazu gehört der Schulgarten [[lkb 19]]\nWasser und Geräte\n– Ein Wasseranschluss gehört nah an die Beete, sonst hilft Regenwasser aus Tonnen [[lkb 20–21]]\n– Regentonnen müssen aus Sicherheitsgründen abgedeckt sein [[lkb 20–21]]\n– Für die Geräte braucht der Garten einen eigenen Platz [[lkb 20–21]]\nRücksicht\n– Eine Harke darf nicht mit den Zinken nach oben liegen bleiben [[lkb 22]]\n– Wer in ein Beet tritt, verdichtet den Boden [[lkb 25]]\nKompost\n– Im Kompost zerkleinern Bodentiere und Mikroorganismen das Material und bauen es zum Teil zu Humusstoffen um [[lkb 59]]",
   "lernvoraussetzungen": "Die Kinder kennen den Schulhof und manche Wörter aus dem Garten. Lesen ist nicht nötig. Sie können in einer Gruppe gehen und kurz zuhören.",
   "lv": {
    "vw": [
@@ -315,7 +315,7 @@
    ],
    "kons": [
     {
-     "t": "Bildkarten und Satzanfang für Kinder mit wenig Deutsch",
+     "t": "Zwei Bildkarten zur Auswahl und Satzanfang für unsichere Kinder",
      "art": "diff"
     },
     {
@@ -342,19 +342,23 @@
   ],
   "vorher": [
    {
-    "t": "Schulgarten ansehen: Welche sechs Plätze gibt es, welche Rätsel passen? Den Weg einmal abgehen.",
+    "t": "Den Schulgarten ansehen: Welche sechs Plätze gibt es? Fehlt einer, Ersatz und eigenes Rätsel wählen. Den Weg einmal abgehen und die Zeit nehmen.",
     "tage": 5
    },
    {
-    "t": "Bildkarten drucken, Weg, Tonne und Sitzplatz mit Zeichen ergänzen",
+    "t": "Allergien gegen Insektenstiche erfragen",
+    "tage": 5
+   },
+   {
+    "t": "Bildkarten (groß und klein) und Regelkarten drucken und schneiden",
     "tage": 2
    },
    {
-    "t": "Skizze der Gartenkarte zeichnen, Schnüre, Tasche und Gegenstände packen",
+    "t": "Skizze der Gartenkarte zeichnen, 6 Schnüre, Tasche und Gegenstände packen",
     "tage": 1
    },
    {
-    "t": "Prüfen, ob die Regentonne abgedeckt ist",
+    "t": "Prüfen, ob die Regentonne fest abgedeckt ist und am Beet, Weg und Kompost nichts Gefährliches liegt",
     "tage": 0
    }
   ],
@@ -363,7 +367,7 @@
     "id": "k1",
     "name": "Rätseltexte",
     "art": "text",
-    "text": "1 Beet: In mir wachsen Radieschen und Blumen. Mich tritt man nicht.\n2 Weg: Auf mir läufst du, damit die Pflanzen heil bleiben.\n3 Kompost: Ich bekomme Schalen und Blätter. Daraus wird mit der Zeit Erde.\n4 Regentonne: Ich sammle, was vom Himmel fällt.\n5 Sitzplatz: Bei mir kannst du ausruhen und zuhören.\n6 Geräteort: Bei mir schlafen Harke und Gießkanne."
+    "text": "1 Beet: In mir wachsen Radieschen und Blumen. Mich tritt man nicht.\n2 Weg: Auf mir läufst du, damit die Pflanzen heil bleiben.\n3 Kompost: Ich bekomme Schalen und Blätter. Daraus wird mit der Zeit Erde.\n4 Regentonne: Ich sammle, was vom Himmel fällt.\n5 Sitzplatz: Bei mir kannst du ausruhen und zuhören.\n6 Geräteschuppen: Bei mir schlafen Harke und Gießkanne."
    },
    {
     "id": "k2",
@@ -375,32 +379,26 @@
     "liste": [
      {
       "v": "Beet",
-      "r": "",
       "bild": "bilder/schulgarten/gemuesebeet.svg"
      },
      {
       "v": "Weg",
-      "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 60L28 4M44 60L36 4M32 52v-6M32 36v-6M32 20v-5'/></svg>"
      },
      {
       "v": "Kompost",
-      "r": "",
       "bild": "bilder/schulgarten/kompost.svg"
      },
      {
       "v": "Regentonne",
-      "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 20v38h32V20M14 20h36M16 32h32M16 46h32'/><path d='M32 2q-5 7 0 9q5-2 0-9z'/></svg>"
      },
      {
       "v": "Sitzplatz",
-      "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 22h48M8 32h48M6 42h52M12 14v46M52 14v46'/></svg>"
      },
      {
-      "v": "Geräteort",
-      "r": "",
+      "v": "Schuppen",
       "bild": "bilder/schulgarten/geraete.svg"
      }
     ]
@@ -414,18 +412,15 @@
     "saetze": 1,
     "liste": [
      {
+      "v": "Gehen",
+      "bild": "zeichen:bewegen"
+     },
+     {
       "v": "Zuhören",
-      "r": "",
       "bild": "zeichen:hoeren"
      },
      {
-      "v": "Schauen",
-      "r": "",
-      "bild": "zeichen:schauen"
-     },
-     {
-      "v": "Nichts abreißen",
-      "r": "",
+      "v": "Nicht abreißen",
       "bild": "zeichen:nein"
      }
     ]
@@ -434,49 +429,85 @@
     "id": "k5",
     "name": "Kleine Karten für die Gruppen",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "klein",
     "stufe": "",
     "saetze": 6,
     "liste": [
      {
       "v": "Beet",
-      "r": "",
       "bild": "bilder/schulgarten/gemuesebeet.svg"
      },
      {
       "v": "Weg",
-      "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 60L28 4M44 60L36 4M32 52v-6M32 36v-6M32 20v-5'/></svg>"
      },
      {
       "v": "Kompost",
-      "r": "",
       "bild": "bilder/schulgarten/kompost.svg"
      },
      {
       "v": "Regentonne",
-      "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 20v38h32V20M14 20h36M16 32h32M16 46h32'/><path d='M32 2q-5 7 0 9q5-2 0-9z'/></svg>"
      },
      {
       "v": "Sitzplatz",
-      "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 22h48M8 32h48M6 42h52M12 14v46M52 14v46'/></svg>"
      },
      {
-      "v": "Geräteort",
-      "r": "",
+      "v": "Schuppen",
       "bild": "bilder/schulgarten/geraete.svg"
      }
     ]
    },
    {
     "id": "k4",
-    "name": "Lösung der Gartenkarte",
+    "name": "Skizze für die Lehrkraft",
     "art": "text",
-    "text": "Die Plätze liegen auf der Seilkarte so wie im Schulgarten. Vor der Stunde eine kleine Skizze mit den sechs Plätzen machen und hier eintragen.\nWelche Plätze liegen nebeneinander? Wo ist der Eingang?"
+    "text": "Vor der Stunde eine kleine Skizze mit den sechs Plätzen zeichnen. So liegen die Karten am Ende auf der Schnurkarte.\n\nNachfragen: Welche Plätze liegen nebeneinander? Wo ist der Eingang?"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Platz verschwindet",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Alle schließen die Augen, nur eines nimmt eine Karte weg.“\nFragt danach: „Welcher Platz fehlt? Was geht im Garten jetzt nicht mehr?“",
+   "kinder": "Ein Kind nimmt eine Karte weg.\nDie anderen nennen den fehlenden Platz und die Folge, zum Beispiel „Ohne Weg treten wir ins Beet“.\nWechseln sich ab.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Kleine Karten für die Gruppen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gartenkarte früh liegt. Wer überlegt, was ohne einen Platz passiert, begründet seine Aufgabe noch einmal und tiefer."
+  },
+  "dida": {
+   "exemplar": "Die sechs Plätze stehen dafür, dass in einem Garten nichts zufällig da ist: Jeder Ort hat eine Aufgabe für Pflanzen oder Menschen. Wer das an Beet, Weg und Tonne erfahren hat, kann auch bei neuen Plätzen fragen, wozu sie dienen. Das gilt ebenso für Räume im Schulhaus.",
+   "gegenwart": "Am Anfang der Schulzeit ist der Garten für viele ein Stück Schulhof mit Regeln, die man noch nicht kennt. Kinder dieser Klasse wollen wissen, wo sie hingehen und was sie anfassen dürfen. Nach der Stunde finden sie sich selbst zurecht.",
+   "zukunft": "Die Namen der Plätze brauchen die Kinder bei jeder späteren Gartenarbeit, etwa beim Gießen oder beim Wegbringen von Resten. Die Schnurkarte ist eine Vorstufe zu Plänen. Aus dem Wissen, wozu ein Platz dient, können später eigene Wünsche für den Garten werden.",
+   "struktur": "Jeder Platz hängt mit einer Tätigkeit zusammen: Im Beet wächst etwas, der Weg schützt das Beet, der Kompost nimmt Reste auf, die Tonne sammelt Wasser zum Gießen. So greifen die Orte ineinander. Die Karte fügt hinzu, wo sie zueinander liegen.",
+   "zugang": "Aus der zugebundenen Tasche kommen Dinge, die erkennbar irgendwo hingehören, und die Frage nach dem Ort entsteht von selbst. Rätsel halten die Spannung auf dem Weg. Niemand muss lesen, denn Bilder, Zeigen und Sprechen tragen die Stunde.",
+   "bildung": "Die Kinder erfahren, dass Menschen den Garten eingerichtet haben und dass jeder Teil darin etwas leistet. Sie erleben sich als jemanden, der sich dort auskennen und Rücksicht nehmen kann. Wer weiß, warum man nicht ins Beet tritt, muss die Regel nicht nur befolgen.",
+   "reduktion": "Sechs Plätze mit je einer Hauptaufgabe genügen. Obstgehölze, Wasseranschluss und weitere Teile bleiben für später, wenn sie im eigenen Garten nicht ausgewählt sind. Am Kompost wird nur gesagt, dass aus Resten Erde wird. Die Bodenlebewesen dahinter bleiben offen und widersprechen dem Satz nicht.",
+   "lernaufgabe": "„Löst die Rätsel, findet die Plätze und legt sie dann so zusammen, wie sie in unserem Garten liegen: Wozu ist jeder da?“ Das Rätsel verlangt, von der Aufgabe auf den Ort zu schließen. Die Schnurkarte verlangt, aus dem Gang ein eigenes Bild zu machen.",
+   "methodik": "Erst gehen alle gemeinsam, weil Schulanfänger sich draußen noch nicht allein zurechtfinden sollen. Der Weg ist in zwei Teile mit je drei Plätzen geteilt, so bleibt jeder überschaubar. Danach wechselt die Form zur Vierergruppe, damit jedes Kind selbst legt und spricht. Ein Arbeitsblatt wäre hier nur Umweg.",
+   "diff": "Alle raten, gehen, sprechen und legen. Basis wählt beim Rätsel zwischen zwei Bildkarten und sagt „Hier kann man …“. Erweitert begründet mit „weil“, sagt, was nebeneinander liegt, und erfindet ein Rätsel. Die Lehrkraft hält die zwei Karten bereit, sobald ein Kind zweimal nicht zeigt.",
+   "schwierig": "Kinder laufen vor: vor jedem Rätsel stehen bleiben und erst nach dem Zeigen gemeinsam gehen. Alle rufen die Lösung: erst zeigen lassen, dann ein Kind sprechen lassen. Die Karten werden beliebig in die Schnur gelegt: vom Eingang aus den Weg noch einmal mit dem Finger nachgehen.",
+   "momente": "Beim Rätsel: Zeigt das Kind, bevor es sich nach anderen umsieht? Am Platz: Nennt es eine Tätigkeit oder nur den Namen? An der Schnurkarte: Legt es die Karte in Bezug zum Eingang oder zu einer anderen Karte? Beim Schlusssatz zeigt „da kann man“, ob Ort und Aufgabe verbunden sind."
+  }
  },
- "blaetter": []
+ "blaetter": [],
+ "quellenThemen": [
+  "schulgarten/boden-kompost"
+ ]
 }

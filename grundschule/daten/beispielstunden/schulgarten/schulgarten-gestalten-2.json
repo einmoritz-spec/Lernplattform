@@ -130,7 +130,9 @@
      "Erzählen",
      "Brainstorming"
     ],
-    "tz": [],
+    "tz": [
+     4
+    ],
     "lehrer": "Zeichnet an die Tafel ein Beet mit vertrockneten Pflanzen, hohem Unkraut und einem umgefallenen Schild (oder zeigt ein eigenes Foto).\nWartet. Fragt: „Am Anfang war hier alles schön. Was ist wohl passiert?“\nSammelt und fragt weiter: „Wen hätte man vorher fragen müssen?“ Schreibt an: Kinder, Lehrkräfte, Hausmeister, Schulleitung, Hort.\nSagt: „Heute fragen wir, bevor jemand gräbt. Versprechen können wir nichts.“",
     "kinder": "Betrachten das Bild.\nVermuten: „In den Ferien hat keiner gegossen“, „Es hatte niemand Zeit“.\nNennen Personen und was man sie fragen könnte.\nWiederholen: Wir fragen und versprechen nichts.",
     "medien": [
@@ -155,7 +157,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet 6 Gruppen zu 4: Gruppen 1 bis 4 befragen Hausmeister, Schulleitung, Hort und eine Lehrkraft, Gruppen 5 und 6 die Parallelklasse.\nVerteilt den Fragebogen und Rollenkarten: Begrüßen, Ja-Nein-Fragen, offene Fragen, Aufschreiben.\nMacht mit einem Kind ein kurzes Interview vor, mit Gruß, Frage, Warten und Dank.\nFragt an den Tischen: „Welche Frage passt genau zu eurer Person?“ und lässt proben.",
+    "lehrer": "Bildet 6 Gruppen zu 4: Gruppen 1 bis 4 befragen je eine eingeladene Person, Gruppen 5 und 6 gemeinsam die Parallelklasse.\nVerteilt den Fragebogen und die Rollenkarten.\nMacht mit einem Kind ein kurzes Interview vor, mit Gruß, Frage, Warten und Dank.\nFragt an den Tischen: „Welche Frage passt genau zu eurer Person?“ und lässt proben.\nVerabredet mit Gruppe 5 und 6: Gruppe 5 fragt, Gruppe 6 zählt mit, bei den offenen Fragen wird gewechselt.",
     "kinder": "Lesen die Fragen und wählen die Rollen.\nSehen das Vorbild und nennen, was höflich war.\nErgänzen eine eigene Frage, zum Beispiel an den Hausmeister: „Wo gibt es einen Wasserhahn?“\nÜben zweimal, dabei spielt ein Gruppenkind die befragte Person.",
     "medien": [
      {
@@ -163,8 +165,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "24 Rollenkarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten für das Interview"
      }
     ],
     "kommentar": "Fragen sind die eigentliche Leistung. Das Üben nimmt die Scheu, bevor eine erwachsene Person gegenübersitzt.",
@@ -176,6 +179,16 @@
      "Fertig, wenn jedes Kind seine Rolle einmal gespielt hat.",
      "Die Lehrkraft hört eine Probe.",
      "Interview vorbereiten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übernimmt „Begrüßen und danken“ oder „Ja-Nein-Fragen“ und probt die Sätze vom Bogen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Übernimmt „Offen fragen“, formuliert eine eigene Frage und eine Nachfrage, zum Beispiel „An welchem Tag genau?“."
+     }
     ]
    },
    {
@@ -193,16 +206,21 @@
      1,
      2
     ],
-    "lehrer": "Empfängt die vier eingeladenen Personen an vier Tischen im Klassenraum. Gruppen 5 und 6 gehen mit dem Bogen in die verabredete Parallelklasse, deren Lehrkraft dort ist.\nBleibt im Raum, stellt den Timer auf 12 Minuten und greift nur bei Stocken ein.\nSagt nach 12 Minuten: „Letzte Frage, dann Danke.“\nFehlt eine Person, übernimmt die Lehrkraft die Rolle mit der Antwortkarte aus den Notizen.",
-    "kinder": "Begrüßen und erklären, worum es geht.\nStellen die Fragen, warten ab und setzen Striche oder Stichworte.\nFragen nach, zum Beispiel „An welchem Tag genau?“.\nDanken und kommen zurück. Die Parallelklasse antwortet per Handzeichen, gezählt wird in Strichen.",
+    "lehrer": "Empfängt die vier eingeladenen Personen an vier Tischen im Klassenraum. Gruppen 5 und 6 gehen zusammen in die Parallelklasse, deren Lehrkraft dort ist.\nBleibt im Raum, stellt den Timer auf 12 Minuten und greift nur bei Stocken ein.\nSagt nach 12 Minuten: „Letzte Frage, dann Danke.“\nFehlt eine Person, liest die Lehrkraft deren Antwortkarte vor und sagt, dass sie erfunden ist.\nLässt danach jede Gruppe ihre Notizen 4 Minuten lang lesen und ergänzen.",
+    "kinder": "Begrüßen und erklären, worum es geht.\nStellen die Fragen, warten ab und setzen Striche oder Stichworte.\nFragen nach, zum Beispiel „An welchem Tag genau?“.\nDanken und kommen zurück. Die Parallelklasse antwortet per Handzeichen, gezählt wird in Strichen.\nErgänzen gemeinsam, was auf dem Bogen noch fehlt.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Antwortkarten, falls ein Gast fehlt"
+     },
+     {
       "typ": "frei",
-      "name": "4 Tische, Namensschilder der Gäste"
+      "name": "4 Tische mit Namensschildern"
      },
      {
       "typ": "werkz",
@@ -210,10 +228,10 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Echte Antworten lassen sich nicht vorausplanen. Feste Plätze und Zeit halten die Aufsicht einfach und die Gäste entlastet.",
+    "kommentar": "Echte Antworten lassen sich nicht vorausplanen. Feste Plätze und Rollen halten die Aufsicht einfach und entlasten die Gäste.",
     "auftrag": [
-     "12 Minuten",
-     "Fragt, hört zu und schreibt auf.",
+     "18 Minuten",
+     "Fragt, hört zu und schreibt auf. Ergänzt danach, was fehlt.",
      "Zu viert mit festen Rollen",
      "Bogen mit den Fragen",
      "Fertig, wenn zu Wunsch, Zeit und Ferien etwas dasteht.",
@@ -222,7 +240,7 @@
     ]
    },
    {
-    "phase": "Bewegungspause",
+    "phase": "Bewegungspause: Was ein Garten an Arbeit braucht",
     "min": 4,
     "soz": [
      "kl"
@@ -231,11 +249,13 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
-    "lehrer": "Spielt „Gartenarbeit“: Graben, gießen, Unkraut zupfen, ernten, jeweils als Bewegung.\nVerabschiedet in dieser Zeit die Gäste.",
-    "kinder": "Machen die Bewegungen mit.",
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt ein Kind „Gartenarbeit“ anleiten: graben, gießen, Unkraut zupfen, ernten, jeweils als Bewegung.\nFragt am Ende: „Welche dieser Arbeiten müssen auch in den Ferien sein?“\nVerabschiedet in dieser Zeit die Gäste.",
+    "kinder": "Machen die Bewegungen mit.\nAntworten: „Gießen, sonst vertrocknet alles.“",
     "medien": [],
-    "kommentar": "Nach dem konzentrierten Zuhören hilft Bewegung vor dem Auswerten."
+    "kommentar": "Nach dem konzentrierten Zuhören hilft Bewegung vor dem Auswerten. Die Schlussfrage erinnert daran, dass Wünsche auch Arbeit bedeuten."
    },
    {
     "phase": "Antwortkarten schreiben",
@@ -256,12 +276,17 @@
     "kinder": "Schauen in ihren Bogen.\nSchreiben je Kind eine Karte mit Stichworten.\nVergleichen und markieren Widersprüche mit einem Blitz-Zeichen.\nWer früher fertig ist, beantwortet Aufgabe 1 auf dem Bogen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "24 Antwortkarten, dicke Stifte"
-     },
-     {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Antwortkarten DIN A6, dicke Stifte"
      }
     ],
     "kommentar": "Jedes Kind überträgt eine Antwort in eine Karte. So werden aus Notizen bewegliche Bausteine für die Entscheidung.",
@@ -273,6 +298,16 @@
      "Fertig, wenn vier Karten mit Absender da sind.",
      "Ein Kind liest, die Gruppe prüft mit dem Bogen.",
      "Antwortkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt eine Antwort in Stichworten auf die Karte, der Absender steht oben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht zu einem Wunsch die Antwort, die dazu nicht passt, zeichnet auf beide Karten einen Blitz und beantwortet Aufgabe 1 auf dem Bogen."
+     }
     ]
    },
    {
@@ -295,8 +330,18 @@
     "kinder": "Lesen ihre Karten vor und hängen sie in eine Spalte.\nBegründen: „Braucht Hilfe, weil wir allein nicht gießen können.“\nSchlagen vor: „Zwei Töpfe Kräuter am Fenster, der Hausmeister zeigt uns das Wasser.“\nStimmen ab und halten den gewählten Schritt im Heft fest.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Überschriften für die Wand"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "3 Überschriftkarten, Klebestreifen oder Magnete, Hefte"
+      "name": "Klebestreifen oder Magnete, Hefte"
      }
     ],
     "kommentar": "Die Wand macht sichtbar, was möglich und was offen ist. Der kleine erste Schritt verhindert, dass es bei Wünschen bleibt.",
@@ -329,14 +374,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die Wand"
+      "name": "die fertige Wand"
      }
     ],
     "kommentar": "Der Rückblick führt vom Plan zu den Menschen. Die Rückmeldung an die Befragten nimmt ihre Antworten ernst."
    }
   ],
-  "material": "24 Fragebogen, 24 Rollenkarten (6 Sätze zu je 4, Aufschrift in den Notizen), Klemmbretter, Stifte\n24 Antwortkarten DIN A6, dicke Stifte, 3 Überschriftkarten „sofort machbar“, „braucht Hilfe“, „noch ungeklärt“\nKlebestreifen oder Magnete, Hefte, Timer\n4 Namensschilder, 4 Tische für die Gäste, Antwortkarten für den Vertretungsfall\nTafelzeichnung oder eigenes Foto eines verwilderten Beets",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Vor dem Planen erfragt man Wünsche, Möglichkeiten und Pflege bei den Beteiligten.\nVorher\n– Vier Erwachsene für 12 Minuten einladen, Parallelklasse mit ihrer Lehrkraft für 12 Minuten verabreden.\n– Schulleitung informieren: Die Kinder sammeln Ideen, es gibt noch keine Zusage.\nRollenkarten (je Gruppe)\n– „Begrüßen und danken“, „Ja-oder-Nein-Fragen“, „Offene Fragen und nachfragen“, „Aufschreiben“\nAntwortkarten für die Vertretung einer fehlenden Person (erfunden)\n– Hausmeister Herr Yilmaz: „Ein Wasserhahn ist hinten am Haus. Kleine Kästen kann ich aufstellen, umgraben nicht allein.“\n– Schulleiterin Frau Novak: „Ich finde die Idee gut. Geld ist wenig da. Erst etwas Kleines.“\n– Horterzieherin Frau Adeyemi: „Mittwochnachmittag habe ich Zeit. In den Ferien bin ich nur zwei Wochen da.“\n– Lehrer Herr Schmidt: „Ich mache mit, wenn es Kräuter gibt. Eine Stunde pro Woche.“\nTafelbild\n– Beispielkarte: „Hort: mittwochs Zeit“\n– Satzanfänge: „Braucht Hilfe, weil …“ und „Für … ist der Garten wichtig, weil …“\nDifferenzierung\n– Basis: Rolle Ja-oder-Nein-Fragen oder Begrüßen, Striche setzen, erste Spalte mit Bild (Haken sofort, Hand Hilfe, Fragezeichen ungeklärt).\n– Erweitert: offene Fragen stellen, nachfragen, Widersprüche zwischen Wunsch und Möglichkeit benennen.\n– Früher fertig: Dankeskarte an die befragte Person malen.\nSicherheit\n– Keine Namen von Kindern zu Antworten notieren, keine Ton- oder Bildaufnahmen.\n– Gruppen verlassen den Raum nur zur verabredeten Parallelklasse, wo deren Lehrkraft wartet.\nWenn die Zeit knapp wird\n– Karten nur zu zweit schreiben (zwei je Gruppe) und über den ersten Schritt per Handzeichen abstimmen.",
+  "material": "je Kind: Fragebogen auf Klemmbrett, Stift, Heft\n24 Antwortkarten DIN A6, dicke Stifte, Klebestreifen oder Magnete\n4 Tische mit Namensschildern für die Gäste, Timer\nTafelzeichnung oder eigenes Foto eines verwilderten Beets",
+  "notizen": "Plan B\n– Die Parallelklasse kann nicht: Gruppen 5 und 6 befragen eine weitere Person oder zählen die Wünsche der eigenen Klasse.\n– Die Zeit wird knapp: Antwortkarten zu zweit schreiben, über den ersten Schritt per Handzeichen abstimmen.\n\nErwartete Ergebnisse\n– Meist viele Wünsche und wenig Ferienhilfe. Genau dieser Widerspruch soll an der Wand sichtbar werden.\n– Ein guter erster Schritt ist klein, zum Beispiel Kräuter im Kasten mit einer zugesagten Gießhilfe.\n\nSicherheit\n– Keine Namen von Kindern zu Antworten notieren, keine Ton- oder Bildaufnahmen.\n– Gruppen verlassen den Raum nur zur verabredeten Parallelklasse.\n\nOrganisation\n– Früher fertige Kinder malen eine Dankeskarte an die befragte Person.",
   "sachanalyse": "Fragen vor dem Start\n– Wer früh klärt, wie viele Kinder mitgärtnern und was sie brauchen, erspart sich später einen verwaisten Garten [[fuchs22 8]]\n– Im Kollegium ist zu klären, wer den Garten mit nutzt und pflegt und wie viele Stunden möglich sind [[fuchs22 8]]\n– Man klärt, ob die Schulleitung dahintersteht und welche Mittel es gibt [[fuchs22 8]]\n– Man klärt, wer in den Ferien gießt und ob Hort und Eltern helfen können [[fuchs22 8]]\nVerbündete\n– Verbündete sind Kollegium, Schulleitung, Hausmeister, Eltern, Schüler und Gemeinderat, der Hausmeister ist wichtig [[lkb 18]]\n– Mit Unterstützung der Schulleitung nimmt eine Initiative deutlich an Fahrt auf [[lkb 18]]\n– Eltern, Senioren oder Nachbarn können die Ferienbetreuung übernehmen [[lkb 189]]\nBeteiligung\n– Schüler, Eltern, Kollegium und Schulleitung formulieren ihre Wünsche, der Träger nennt Rahmenbedingungen und Sicherheitsvorgaben [[lkb 19–21]]\n– Beteiligung ermutigt, das Gelände langfristig zu nutzen, zu pflegen und dafür einzustehen [[lkb 19–21]]\n– Ein gut gestaltetes Schulgelände ist nie ganz fertig [[lkb 19–21]]",
   "lernvoraussetzungen": "Die Kinder können Fragen stellen und kurze Antworten aufschreiben oder mit Strichen zählen. Mit Erwachsenen aus der Schule zu sprechen, fällt manchen schwer. Den Schulgarten oder ein Beet kennen sie vom Sehen.",
   "lv": {
@@ -381,7 +426,7 @@
    ],
    "kons": [
     {
-     "t": "Ja-oder-Nein-Fragen und Striche für die Basis, offene Fragen und Nachfragen für die Erweitert-Gruppe",
+     "t": "Ja-Nein-Fragen und Striche für Basis, offene Fragen und Nachfragen für Erweitert",
      "art": "diff"
     },
     {
@@ -393,7 +438,7 @@
      "art": "orga"
     },
     {
-     "t": "Wörter Hausmeister, Schulleitung, Hort, machbar klären",
+     "t": "Wörter Hausmeister, Schulleitung, Hort und machbar klären",
      "art": "sprache"
     }
    ],
@@ -406,7 +451,128 @@
    "Die Schülerinnen und Schüler können an der Wunsch-Machbar-Wand mit einem Grund die Antworten ordnen.",
    "Die Schülerinnen und Schüler können für den eigenen Schulgarten mit Begründung einen kleinen ersten Schritt samt einer helfenden Person vorschlagen.",
    "Die Schülerinnen und Schüler können beim Gespräch über die Ergebnisse an einem Beispiel beschreiben, was ein Garten für verschiedene Menschen an der Schule bedeutet."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten für das Interview",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Begrüßen und danken",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ja-Nein-Fragen stellen",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Offen fragen, nachfragen",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Antworten aufschreiben",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Überschriften für die Wand",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "sofort machbar",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "braucht Hilfe",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "noch ungeklärt",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Antwortkarten, falls ein Gast fehlt",
+    "art": "text",
+    "text": "Nur benutzen, wenn eine eingeladene Person fehlt. Die Antworten sind erfunden. Das sagt die Lehrkraft den Kindern.\n\nHausmeister: „Ein Wasserhahn ist hinten am Haus. Kleine Kästen kann ich aufstellen, umgraben nicht allein.“\nSchulleiterin: „Ich finde die Idee gut. Geld ist wenig da. Erst etwas Kleines.“\nHorterzieherin: „Mittwochnachmittag habe ich Zeit. In den Ferien bin ich nur zwei Wochen da.“\nLehrer: „Ich mache mit, wenn es Kräuter gibt. Eine Stunde pro Woche.“"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "WUNSCH-MACHBAR-WAND\n\nsofort machbar      braucht Hilfe      noch ungeklärt\n\nBeispielkarte:  Hort: mittwochs Zeit\n\n„Braucht Hilfe, weil …“\n„Für … ist der Garten wichtig, weil …“"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Vier Erwachsene der Schule (zum Beispiel Hausmeister, Schulleitung, Hort, eine Lehrkraft) für 18 Minuten einladen",
+    "tage": 14
+   },
+   {
+    "t": "Mit der Parallelklasse und ihrer Lehrkraft 12 Minuten verabreden",
+    "tage": 14
+   },
+   {
+    "t": "Schulleitung informieren: Die Kinder sammeln Ideen, es gibt noch keine Zusage",
+    "tage": 14
+   },
+   {
+    "t": "Fragebogen drucken, Rollenkarten und Überschriftkarten schneiden, 24 Antwortkarten DIN A6 zurechtlegen",
+    "tage": 1
+   },
+   {
+    "t": "4 Tische mit Namensschildern für die Gäste stellen, verwildertes Beet an die Tafel zeichnen oder eigenes Foto bereithalten",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Bitte an die Verbündeten",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ihr braucht jemanden für euren ersten Schritt. Übt die Bitte: Was wollen wir, warum, und was soll die Person tun?“\nSpielt selbst eine Person, die sagt: „Ich habe wenig Zeit.“ Fragt: „Was könnt ihr jetzt anbieten?“",
+   "kinder": "Üben zu zweit eine Bitte in drei Sätzen.\nAntworten auf den Einwand, zum Beispiel „Vielleicht nur einmal im Monat, wir sagen vorher Bescheid“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Wand mit dem gewählten ersten Schritt"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Wahl schnell fällt. Die Kinder erleben, dass Verbündete gewonnen werden müssen und dass ein Nein zum Nachdenken über ein kleineres Angebot führt."
+  },
+  "dida": {
+   "exemplar": "Die Befragung vor dem ersten Spatenstich steht dafür, wie man ein gemeinsames Vorhaben beginnt. An vier Personen und einer Parallelklasse erfahren die Kinder, dass Wünsche, Zeit und Ferien verschiedene Fragen sind. Dasselbe gilt für ein Schulfest, ein Klassentier oder eine Lesecke.",
+   "gegenwart": "Die Kinder begegnen Hausmeister, Schulleitung und Hort täglich, sprechen aber selten über deren Möglichkeiten mit ihnen. Sie haben schon erlebt, dass Begonnenes liegen bleibt, etwa ein Beet nach den Ferien. Jetzt dürfen sie selbst nachfragen, bevor etwas entschieden wird.",
+   "zukunft": "Fragen formulieren, zuhören und Antworten ordnen braucht man für Klassenrat, Projekte und später für jede Umfrage. Die Wand mit drei Spalten ist eine erste Form, Ideen nach ihrer Umsetzbarkeit zu prüfen. Aus dem gewählten ersten Schritt kann die eigentliche Gartenplanung wachsen.",
+   "struktur": "Ein Garten braucht drei Dinge zugleich: jemanden, der ihn will, jemanden, der Zeit und Mittel hat, und jemanden, der in den Ferien pflegt. Fehlt eines, verwildert er. Die Wand ordnet die Antworten danach, ob diese Bedingungen erfüllt, mit Hilfe erfüllbar oder noch offen sind.",
+   "zugang": "Das verwilderte Beet stellt die Frage, was schiefgegangen ist, und niemand kann es aus dem Bild allein wissen. So entsteht der Wunsch, Menschen zu fragen. Echte Gäste machen aus der Übung eine Sache mit Folgen.",
+   "bildung": "Die Kinder erfahren, dass hinter einem Garten Menschen mit eigenen Wünschen und Grenzen stehen. Sie erleben, dass Erwachsene ihnen zuhören und antworten, und dass eine Zusage nicht selbstverständlich ist. Verantwortung heißt für sie, erst zu fragen und dann Bescheid zu geben.",
+   "reduktion": "Gefragt wird nach Wunsch, Zeit und Ferienhilfe. Geld, Schulträger, Sicherheitsvorgaben und Standort kommen nur vor, wenn eine befragte Person sie nennt. Drei Spalten ersetzen eine Planung mit Kosten und Zeitplan. Das ist vertretbar, weil am Ende nur ein erster Schritt vorgeschlagen und nichts versprochen wird.",
+   "lernaufgabe": "„Findet heraus, was sich unsere Schule vom Garten wünscht und wer mithelfen kann, und schlagt dann einen ersten Schritt vor, der wirklich geht.“ Die Antworten kennt vorher niemand. Die Kinder müssen Widersprüche aushalten und zwischen schön und machbar unterscheiden.",
+   "methodik": "Geübt wird vor dem Gespräch, weil eine unsichere erste Frage das ganze Interview kippt. Vier Gäste an vier Tischen geben vielen Kindern gleichzeitig eine echte Aufgabe. Jede Antwort kommt auf eine eigene Karte, damit man sie an der Wand verschieben kann. Ein Bogen allein bliebe in der Gruppe liegen.",
+   "diff": "Alle üben, befragen, schreiben eine Karte und ordnen. Basis stellt die vorbereiteten Ja-Nein-Fragen oder begrüßt und setzt Striche. Erweitert fragt offen, hakt nach und benennt Widersprüche. Die Lehrkraft gibt die offene Rolle an Kinder, die bei der Probe schon frei nachgefragt haben.",
+   "schwierig": "Ein Kind traut sich nicht zu sprechen: Es schreibt auf und übernimmt nur den Dank. Eine befragte Person erzählt sehr lange: Die Gruppe darf höflich die nächste Frage stellen, dieser Satz wird mitgeübt. Kinder halten eine Antwort für eine Zusage: an die Spalte „braucht Hilfe“ oder „noch ungeklärt“ erinnern.",
+   "momente": "Bei der Probe: Wartet das Kind nach der Frage auf die Antwort? Im Interview: Hält es fest, was gesagt wurde, oder was es selbst wünscht? An der Wand: Begründet es die Spalte mit einer Antwort? In der Reflexion zeigt der Satz „Für … ist der Garten wichtig, weil …“, ob es eine fremde Sicht einnimmt."
+  }
  },
  "blaetter": [
   {

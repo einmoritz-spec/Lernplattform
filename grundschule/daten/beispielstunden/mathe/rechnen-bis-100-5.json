@@ -67,7 +67,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit der Neunerreihe zum Ankreuzen",
+     "basis": "mit dem Streifen der Neunerreihe zum Ankreuzen",
      "erw": "als allgemeine Regel mit dem Wort „immer“"
     }
    },
@@ -132,8 +132,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Kündigt an: „Ich lese Gedanken.“ Ein Kind denkt sich eine Zahl und rechnet nach den Zauberregeln auf einem Zettel, ohne ihn zu zeigen (Text „Zauberregeln“).\nFragt nur: „Nenne mir eine Ziffer deines Ergebnisses.“ Nennt die andere Ziffer.\nWiederholt den Trick mit zwei weiteren Kindern und lässt die Klasse mitrechnen.\nSchreibt die Ergebnisse an und fragt: „Wie mache ich das?“",
-    "kinder": "Ein Kind denkt zum Beispiel 73, rechnet 73 − 37 = 36 und sagt „3“. Als Antwort kommt „6“.\nStaunen und rechnen mit.\nVermuten: „Sie rechnet im Kopf mit.“ „Die Ziffern ergeben immer 9.“",
+    "lehrer": "Kündigt an: „Ich lese Gedanken.“ Ein Kind denkt sich eine Zahl und rechnet nach den Zauberregeln auf einem Zettel, ohne ihn zu zeigen (Text „Zauberregeln“).\nFragt nur: „Nenne mir eine Ziffer deines Ergebnisses.“ Nennt die andere Ziffer.\nWiederholt den Trick mit zwei weiteren Kindern und lässt alle eine eigene Zahl still mitrechnen.\nSchreibt die Ergebnisse an und fragt: „Wie mache ich das?“\nSagt das Ziel: „Heute findet ihr heraus, warum der Trick immer klappt.“",
+    "kinder": "Ein Kind denkt zum Beispiel 73, rechnet 73 − 37 = 36 und sagt „3“. Als Antwort kommt „6“.\nStaunen und prüfen den Trick an einer eigenen Zahl.\nVermuten: „Sie rechnet im Kopf mit.“ „Die Ziffern ergeben immer 9.“\nHören, was sie herausfinden sollen.",
     "medien": [
      {
       "typ": "karten",
@@ -171,7 +171,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar 9 Zehnerstangen, 9 Einerwürfel"
+      "name": "je Paar 10 Zehnerstangen, 10 Einerwürfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Neunerreihe (Basis)"
      }
     ],
     "kommentar": "Viele Beispiele mit verschiedenem Unterschied machen die Neunerreihe sichtbar. Das Sortieren ersetzt die bloße Rechenfolge durch eine Beziehung.",
@@ -179,7 +184,7 @@
      "12 Minuten",
      "Rechnet, ordnet nach dem Ziffernunterschied und findet eine Regel.",
      "Zu zweit, abwechselnd rechnen und prüfen",
-     "Zehnerstangen, Neunerreihe auf dem Blatt",
+     "Zehnerstangen, Neunerreihe für die Basis",
      "Fertig, wenn die Tabelle voll ist und eine Regel dasteht.",
      "Das Partnerkind rechnet die Probe mit Plus",
      "Forscherblatt Aufgaben 1 und 2"
@@ -187,11 +192,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Rechnet die vorgegebenen Zahlen mit Stangen nach und umkreist die Ergebnisse in der Neunerreihe."
+      "t": "Legt Zahl und Umkehrzahl mit Stangen und Würfeln, rechnet die vorgegebenen Zahlen und sucht die Ergebnisse auf dem Streifen mit der Neunerreihe."
      },
      {
       "n": "Erweitert",
-      "t": "Rechnet im Kopf und untersucht zusätzlich Zahl plus Umkehrzahl (Aufgabe 4)."
+      "t": "Rechnet im Kopf, schreibt eine Regel mit „immer“ und untersucht Zahl plus Umkehrzahl (Aufgabe 4)."
      }
     ]
    },
@@ -267,7 +272,7 @@
      "6 Minuten",
      "Zeichnet euer Beweisbild und übt den Trick.",
      "Zu zweit mit Rollentausch",
-     "Zauberkarte",
+     "Zauberkarte, Zehnerstangen",
      "Fertig, wenn Bild steht und jeder einmal gezaubert hat.",
      "Das Partnerkind rechnet nach",
      "Blatt Aufgabe 3, Zauberkarte"
@@ -300,9 +305,9 @@
     "kommentar": "Der Sprung von „Zauber“ zu „Das kann ich erklären“ zeigt, dass die Kinder ein Gesetz verstanden haben und nicht nur eine Regel anwenden."
    }
   ],
-  "material": "12 Paare: je 9 Zehnerstangen und 9 Einerwürfel\nLehrkraft: Magnetstangen und Magnetwürfel, 3 Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zahl minus Umkehrzahl ist 9 mal der Ziffernunterschied. Der Beweis läuft über den Stellenwert.\n– Die 0 bleibt bei den Zahlen ausgeschlossen. Bei Unterschied 1 schreibt man das Ergebnis als 09.\n– Die zweite Ziffernfrage (Summe 9) gehört zum Zauber und wird nur an 4 mal 9 erklärt.\nDifferenzierung\n– Basis: Stangen beim Rechnen, Neunerreihe ankreuzen, Beweis an 31 − 13 nachlegen.\n– Erweitert: eigene Zahlen im Kopf, allgemeine Begründung, Forscherfrage zur Summe (11 mal Ziffernsumme).\n– Alle zaubern und erklären einmal.\nWenn die Zeit knapp wird\n– Die Forscherfrage entfällt, das Vorführen geschieht in der Reflexion.\nWenn Paare früher fertig sind\n– Sie erfinden Zahlen, bei denen das Ergebnis 36 ist, und finden alle.",
-  "sachanalyse": "Muster untersuchen\n– Mathematik ist auch die Wissenschaft von Mustern, also von Ordnungen, Beziehungen und Regelmäßigkeiten [[selter04 12–13]]\n– Operative Serien zeigen Beziehungen zwischen Aufgaben [[pkarsv 41]]\n– Wird nicht zählend gerechnet, sind tragfähiges Stellenwertverständnis und Aufgabenblick nötig [[pkarsv 42]]\nDarstellen und begründen\n– Rechenwege lassen sich auf verschiedene Weisen darstellen und beschreiben, etwa mit Würfelmaterial [[pkaw100hs]] [[pkaw100ha]]\n– Zu einer guten Beschreibung eines Rechenweges gehört, dass andere ihn nachvollziehen können [[pkarsv 43]]\n– Beim stellenweisen Rechnen werden Zahlen stellengerecht in Zehner und Einer zerlegt [[pkahah 1]] [[pkahsh 1]]\nFehlerquelle beim Minus\n– Ein häufiger Fehler ist, die kleinere Ziffer von der größeren abzuziehen, egal in welcher Zahl sie steht [[pkahsh 5–7]]\n– Der Stellenwertübergang macht vielen Kindern Schwierigkeiten [[pkahsh 5–7]]",
+  "material": "12 Paare: je 10 Zehnerstangen und 10 Einerwürfel\nJe Kind: Forscherblatt\nLehrkraft: Magnetstangen und Magnetwürfel, 3 Zettel",
+  "notizen": "Plan B\n– Wird die Zeit knapp, entfällt Aufgabe 4 und vorgeführt wird nur in der Reflexion.\n– Geht der Trick beim Vorführen schief, gemeinsam die Rechnung an der Tafel prüfen. Meist wurde klein minus groß gerechnet oder eine Zahl mit 0 gewählt.\nErwartete Ergebnisse\n– 63, 27, 18, 45. Zahl minus Umkehrzahl ist 9 mal der Ziffernunterschied.\n– Zahl plus Umkehrzahl ist 11 mal die Summe der Ziffern.\n– Alle Paare mit dem Ergebnis 36: Ziffernunterschied 4, also 51, 62, 73, 84, 95.\nOrganisation\n– Die 0 ist als Ziffer ausgeschlossen. Bei Unterschied 1 wird das Ergebnis als 09 geschrieben.",
+  "sachanalyse": "Muster untersuchen\n– Mathematik ist auch die Wissenschaft von Mustern, also von Ordnungen, Beziehungen und Regelmäßigkeiten [[selter04 12–13]]\n– Operative Serien zeigen Beziehungen zwischen Aufgaben [[pkarsv 41]]\n– Wird nicht zählend gerechnet, sind tragfähiges Stellenwertverständnis und Aufgabenblick nötig [[pkarsv 42]]\nDarstellen und begründen\n– Rechenwege lassen sich auf verschiedene Weisen darstellen und beschreiben, etwa mit Würfelmaterial [[pkaw100hs]] [[pkaw100ha]]\n– Zu einer guten Beschreibung eines Rechenweges gehört, dass andere ihn nachvollziehen können [[pkarsv 43]]\n– Beim stellenweisen Rechnen werden Zahlen stellengerecht in Zehner und Einer zerlegt [[pkahah 1]] [[pkahsh 1]]\nFehlerquelle beim Minus\n– Ein typischer Fehler ist, die kleinere Ziffer von der größeren abzuziehen, egal in welcher Zahl sie steht [[pkahsh 5–7]]\n– Beim Stellenwertübergang können Probleme entstehen [[pkahsh 5–7]]",
   "lernvoraussetzungen": "Die Kinder rechnen sicher Minusaufgaben bis 100, kennen Zehnerstangen und Einer und können die Neunerreihe aufsagen. Sie schreiben kurze Begründungen.",
   "lv": {
    "vw": [
@@ -372,11 +377,11 @@
   ],
   "vorher": [
    {
-    "t": "Den Trick selbst dreimal durchspielen, auch mit Ergebnis 9.",
+    "t": "Den Trick selbst dreimal durchspielen, auch mit Ergebnis 9",
     "tage": 1
    },
    {
-    "t": "Forscherblätter kopieren, Zauberkarten drucken und schneiden",
+    "t": "Forscherblätter kopieren, Zauberkarten und Neunerstreifen drucken und schneiden",
     "tage": 1
    }
   ],
@@ -406,9 +411,59 @@
     "id": "k3",
     "name": "Tafelbild und Lösung",
     "art": "text",
-    "text": "73 − 37 = 36\n\n73: 7 Stangen, 3 Würfel\n37: 3 Stangen, 7 Würfel\nGleiches wegschieben: 3 Stangen, 3 Würfel\nÜbrig: 4 Stangen und 4 Würfel\nJede Stange ist um 9 mehr als ein Würfel: 4 · 9 = 36\n\n4 · 9 = 4 Zehner minus 4 = 3 Zehner und 6 Einer\nZiffern: 3 + 6 = 9"
+    "text": "73 − 37 = 36\n\n73: 7 Stangen, 3 Würfel\n37: 3 Stangen, 7 Würfel\nGleiches wegschieben: 3 Stangen, 3 Würfel\nÜbrig: 4 Stangen und 4 Würfel\nJede Stange ist um 9 mehr als ein Würfel: 4 · 9 = 36\n\n4 · 9 = 4 Zehner minus 4 = 3 Zehner und 6 Einer\nZiffern: 3 + 6 = 9\n\nFür jede Zahl: Unterschied mal 9 ist Unterschied Zehner minus Unterschied Einer. Die Zehnerziffer ist um 1 kleiner als der Unterschied, beide Ziffern ergeben zusammen 9.\n\nForscherblatt: 81 − 18 = 63, 52 − 25 = 27, 64 − 46 = 18, 72 − 27 = 45"
+   },
+   {
+    "id": "k4",
+    "name": "Neunerreihe (Basis)",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "9 · 18 · 27 · 36 · 45 · 54 · 63 · 72 · 81",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zaubern mit drei Ziffern",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an: „Nimm eine Zahl mit drei Ziffern, die erste größer als die letzte, zum Beispiel 521. Dreh sie um und zieh ab.“\nFragt: „Was fällt euch auf? Was passiert mit dem Zehner in der Mitte?“",
+   "kinder": "Rechnen 521 − 125 = 396, dann weitere Beispiele wie 842 − 248 = 594 und 733 − 337 = 396.\nStellen fest: „In der Mitte steht immer 9, außen ergeben die Ziffern 9.“\nVermuten: „Die Zehner heben sich weg, es zählen nur die Hunderter und Einer.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Forscherblattes"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die die Begründung früh erklären können. Sie prüfen, ob ihr Argument vom Wegschieben gleicher Teile auch mit einer dritten Stelle trägt."
+  },
+  "dida": {
+   "exemplar": "Der Trick steht für Muster, die beim Rechnen auftreten und sich aus dem Stellenwert erklären lassen. Die Kinder erfahren an einem überschaubaren Fall, dass viele Beispiele eine Vermutung stützen, aber erst das Argument am Material für jede Zahl gilt.",
+   "gegenwart": "Viertklässler kennen Zaubertricks mit Zahlen aus Büchern, Videos oder vom Pausenhof und wollen dahinterkommen. Die Neunerreihe können sie aufsagen, haben sie aber selten als Ergebnis einer Frage gesucht. Selbst vorzuführen ist ein echter Anlass, die Regel sicher zu beherrschen.",
+   "zukunft": "Ziffern nach ihrem Stellenwert zu zerlegen, führt später zu Teilbarkeitsregeln für 9 und 3 und zu Termen mit Variablen. Das Begründen an einem Beispiel, das für alle stehen kann, ist der Vorläufer des Beweisens.",
+   "struktur": "Beim Umdrehen tauschen Zehner und Einer die Plätze. Was beide Zahlen gemeinsam haben, hebt sich auf. Übrig bleiben so viele Zehner auf der einen wie Einer auf der anderen Seite, je Paar ist das 9. Deshalb hängt das Ergebnis nur vom Unterschied der Ziffern ab.",
+   "zugang": "Die Lehrkraft errät aus einer Ziffer die andere. Das widerspricht der Erwartung, dass niemand eine geheime Zahl kennen kann. Die Kinder prüfen es an eigenen Zahlen und wollen wissen, woran das liegt.",
+   "reduktion": "Gearbeitet wird nur mit zweistelligen Zahlen ohne 0 und mit verschiedenen Ziffern. Eine Variablenschreibweise wird nicht verlangt, der Beweis läuft an Stangen und Würfeln. Die Ziffernsumme 9 wird nur am Beispiel 4 · 9 gedeutet, weil das für die Erklärung des Tricks genügt.",
+   "methodik": "Die Vorführung steht am Anfang, damit das Rechnen eine Frage beantwortet. Erst sammeln Paare Ergebnisse, dann suchen sie den Grund, sonst hätten sie noch nichts zu erklären. Die Neunerreihe steht nicht auf dem Blatt, damit die meisten sie selbst entdecken. Das Wegschieben gleicher Teile zeigt, was eine Rechnung auf Papier verbirgt.",
+   "diff": "Alle rechnen, legen 31 − 13 und zaubern einmal. Die Basis hat Stangen schon beim Forschen und den Neunerstreifen, Erweitert rechnet im Kopf und untersucht die Summe. Wer nach drei Zeilen noch nicht sicher abzieht, bekommt das Material und den Streifen.",
+   "schwierig": "Kinder ziehen stellenweise die kleinere Ziffer von der größeren ab und erhalten bei 52 − 25 die 33: mit Stangen legen und einen Zehner tauschen. Sie nennen nur „immer Neunerreihe“ ohne den Unterschied: zwei Zeilen mit Unterschied 2 und 3 vergleichen lassen. Beim Beweis schieben sie ungleich viel weg: je Seite laut mitzählen."
+  }
  },
  "blaetter": [
   {
@@ -457,10 +512,10 @@
        "[2]"
       ],
       [
-       "93",
-       "[39]",
-       "[54]",
-       "[6]"
+       "72",
+       "[27]",
+       "[45]",
+       "[5]"
       ],
       [
        "",
@@ -491,17 +546,10 @@
      "farbe": "grau"
     },
     {
-     "typ": "kasten",
-     "titel": "Neunerreihe",
-     "text": "9   18   27   36   45   54   63   72   81",
-     "stil": "info",
-     "align": "mitte"
-    },
-    {
      "typ": "aufgabe",
-     "anw": "Welche Regel findest du? Ordne nach dem Unterschied.",
+     "anw": "Ordne deine Zeilen nach dem Unterschied. Welche Regel findest du?",
      "loesung": "Das Ergebnis ist immer 9 mal der Unterschied der Ziffern.",
-     "z": 3,
+     "z": 4,
      "lin": "",
      "niveau": 2
     },
@@ -509,7 +557,7 @@
      "typ": "aufgabe",
      "anw": "Beweisbild: Zeichne 31 − 13 mit Stangen und Würfeln. Streiche gleiche Teile. Wo ist die 9?",
      "loesung": "1 Stange und 1 Würfel sind gleich. Übrig: 2 Stangen links, 2 Würfel rechts. Jede Stange ist 9 mehr: 18.",
-     "z": 5,
+     "z": 7,
      "lin": "",
      "niveau": 2
     },
@@ -517,7 +565,7 @@
      "typ": "aufgabe",
      "anw": "Forscherfrage: Was kommt heraus, wenn du Zahl und Umkehrzahl addierst? Warum?",
      "loesung": "Immer 11 mal die Summe der Ziffern, weil jede Ziffer einmal Zehner und einmal Einer ist: 73 + 37 = 110 = 11 · 10.",
-     "z": 3,
+     "z": 4,
      "lin": "",
      "niveau": 3
     }

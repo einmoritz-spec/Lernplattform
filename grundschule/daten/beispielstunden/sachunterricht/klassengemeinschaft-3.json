@@ -136,7 +136,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt jedem Kind eine leere Karte aus: „Schreibe ein Beispiel aus der Schule oder aus dem Spielen, bei dem du froh warst. Ein Satz genügt.“\nTeilt nach 4 Minuten an jedes Paar die drei Feldkarten und vier Beispielkarten aus.\nSagt: „Legt alle sechs Karten in ein Feld. Sprecht euch ab. ‚Schwer zu sagen‘ ist erlaubt, wenn ihr sagen könnt, warum.“\nGeht herum und fragt: „Hättet ihr selbst etwas dafür tun können?“",
+    "lehrer": "Teilt jedem Kind eine leere Karte aus: „Schreibe ein Beispiel aus der Schule oder vom Spielen, bei dem jemand froh ist. Du darfst es auch erfinden. Ein Satz genügt.“\nTeilt nach 4 Minuten an jedes Paar die drei Feldkarten und vier Beispielkarten aus.\nSagt: „Legt alle sechs Karten in ein Feld. Sprecht euch ab. ‚Schwer zu sagen‘ ist erlaubt, wenn ihr sagen könnt, warum.“\nGeht herum und fragt: „Hättet ihr selbst etwas dafür tun können?“",
     "kinder": "Schreiben ein eigenes Beispiel.\nSortieren zu zweit die sechs Karten und begründen.\nMerken sich die schwierigste Karte.",
     "medien": [
      {
@@ -220,7 +220,7 @@
      3,
      4
     ],
-    "lehrer": "Deckt die Vergleichskarte auf: „142 Kinder aus Klasse 3 und 4 wurden gefragt, was sie glücklich macht.“\nFragt: „Was davon hatten wir? Was fehlt bei uns, was fehlt dort?“\nTeilt Ziegelkarten aus: „Was kannst du diese Woche beitragen, damit jemand in unserer Klasse glücklicher ist? Schreibe nur etwas, das du wirklich tun kannst.“\nKlebt mit den Kindern die Ziegel zur Mauer „Glücklich in unserer Klasse“.",
+    "lehrer": "Deckt die Vergleichskarte auf: „142 Kinder aus Klasse 3 und 4 wurden gefragt, was sie glücklich macht. Hier stehen einige Antworten.“\nFragt: „Was davon kam in unseren Karten vor? Was fehlt bei uns, was fehlt dort?“\nTeilt Ziegelkarten aus: „Was kannst du diese Woche beitragen, damit jemand in unserer Klasse glücklicher ist? Schreibe nur etwas, das du wirklich tun kannst. Dein Name muss nicht darauf.“\nKlebt mit den Kindern die Ziegel reihenweise zur Mauer „Glücklich in unserer Klasse“.",
     "kinder": "Vergleichen die Liste mit ihren Karten.\nNennen Fehlendes, zum Beispiel „Ruhe“ oder „jemand hört mir zu“.\nSchreiben ihren Ziegel und kleben ihn an.",
     "medien": [
      {
@@ -286,7 +286,7 @@
    }
   ],
   "material": "1 Redestein\n1 Plakat (A1) mit der Überschrift „Glücklich in unserer Klasse“\nStifte, Klebestifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Glück haben ist Zufall. Glücklich sein hängt auch davon ab, wie wir miteinander umgehen, und ist für jeden etwas anderes.\n– Es wird nicht abgestimmt, was stimmt. Gründe und Gegenbeispiele zählen.\nGesprächsführung\n– Nachfragen: „Was meinst du mit …?“ „Gibt es ein Gegenbeispiel?“ Nicht bewerten.\n– Erzählt ein Kind etwas Belastendes, freundlich danken, nicht vertiefen und später allein ansprechen.\nDifferenzierung\n– Basis: weniger Karten, Satzanfänge, kurzer Ziegel.\n– Erweitert: Wackelkarte, Gegenbeispiel, Prüfmerkmal beim Ziegel.\nWenn das Gespräch stockt\n– Frage: „Kann man Glück haben und trotzdem traurig sein?“\nFrühe Kinder\n– Beim Sortieren ein zweites eigenes Beispiel schreiben.\nWenn die Zeit knapp wird\n– Die Vergleichskarte nur vorlesen, Ziegel in der nächsten Stunde.\nTermin\n– Am Freitag 5 Minuten: Wer hat seinen Ziegel eingelöst? Freiwillig.",
+  "notizen": "Plan B\n– Das Gespräch stockt: „Kann man Glück haben und trotzdem traurig sein?“\n– Zeit knapp: Die Vergleichskarte nur vorlesen, Ziegel in der nächsten Stunde.\nErwartete Ergebnisse\n– „2 Euro gefunden“ und „Regen hört auf“: meist Glück gehabt. „Aufgabe geschafft“ und „Platz freigehalten“ liegen oft bei glücklich oder schwer zu sagen. Jede begründete Lage zählt.\nOrganisation und Rücksicht\n– Niemand muss Privates erzählen. Nicht abstimmen, was stimmt.\n– Erzählt ein Kind etwas Belastendes: danken, nicht vertiefen, später allein ansprechen.\n– Frühe Kinder schreiben ein zweites Beispiel.\n– Am Freitag 5 Minuten: Wer hat seinen Ziegel eingelöst? Freiwillig.",
   "sachanalyse": "Was Kinder glücklich macht\n– In einer Befragung von Dritt- und Viertklässlern machte es unter anderem glücklich, Erfolg zu haben, dazuzugehören, zu spielen und andere glücklich zu machen [[biethand18 273]]\n– Streit mit anderen Kindern, Alleinsein und Langeweile machen Kinder traurig [[biethand18 277]]\nDarüber nachdenken\n– Im philosophischen Gespräch können Kinder „Glück haben“ und „glücklich sein“ unterscheiden und merken, dass Glück für jeden etwas anderes ist [[biethand18 272–273]]\n– Kinder, die das ausprobiert hatten, fanden es anstrengend, hatten aber Freude daran und neue Einsichten [[biethand18 272–273]]\nDie Klasse als Gemeinschaft\n– Neben Familie, Freunden und Nachbarschaft ist auch die Klasse eine Gemeinschaft [[lpslsa26 20]]\n– An der eigenen Lerngruppe lässt sich zeigen, was Respekt, Toleranz, Solidarität und Verantwortung bedeuten [[lpslsa26 28]]\n– Vielfalt anzuerkennen und solidarisch zu handeln, gehört zum Lernen [[prsu13 33]]\n– Kinder nehmen in der Schule ihre Rechte wahr und erfüllen ihre Pflichten [[lpslsa26 19]]",
   "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze selbst und kennen den Gesprächskreis mit Redestein. Sie können eine Meinung mit „weil“ begründen.",
   "lv": {
@@ -504,8 +504,55 @@
       "n": 24
      }
     ]
+   },
+   {
+    "id": "k8",
+    "name": "Gedankenexperiment",
+    "art": "text",
+    "text": "Ein erfundenes Kind gewinnt jeden Tag jedes Spiel.\nIst es jeden Tag glücklich?\nWas fehlt ihm vielleicht?"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jeden Tag gewonnen",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Philosophisches Gespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Liest vor: „Stell dir ein erfundenes Kind vor. Es gewinnt jeden Tag jedes Spiel. Ist es jeden Tag glücklich?“\nLässt zwei Minuten zu zweit sprechen.\nFragt: „Was fehlt diesem Kind vielleicht? Und was müsste man ihm wünschen?“",
+   "kinder": "Überlegen zu zweit.\nBegründen: „Am Anfang freut es sich, dann ist es normal.“ „Vielleicht will keiner mehr mitspielen.“\nWidersprechen oder stimmen zu mit „weil“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Gedankenexperiment"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Gespräch früh an ein Ende kommt oder die Mauer schnell steht. Der ausgedachte Fall treibt das Glückhaben auf die Spitze und prüft, ob es allein glücklich macht."
+  },
+  "dida": {
+   "exemplar": "Die Frage nach Glückhaben und Glücklichsein steht für Fragen, auf die es keine nachschlagbare Antwort gibt, die man aber mit Gründen und Beispielen klären kann. Wer hier lernt, ein Wort an Fällen zu prüfen, kann ebenso über Freundschaft oder Gerechtigkeit nachdenken.",
+   "gegenwart": "Drittklässler sagen „Glück gehabt“ beim Würfeln und „Ich bin glücklich“ am Geburtstag und halten beides leicht für dasselbe. In der Klasse erleben sie jeden Tag, ob jemand sie mitspielen lässt oder ihnen einen Platz freihält.",
+   "zukunft": "Das Begründen mit Beispiel und Gegenbeispiel und das Anknüpfen an einen Beitrag davor tragen jedes spätere Gespräch im Klassenrat und über Werte des Zusammenlebens in Klasse 4.",
+   "struktur": "Zufall trifft einen, ohne dass man etwas dafür tut. Zufriedenheit hängt dagegen oft daran, was man selbst schafft und wie andere mit einem umgehen. Beide können zusammenfallen oder getrennt auftreten, und gerade die unklaren Fälle zeigen, wo die Grenze liegt.",
+   "zugang": "Zwei ähnliche Sätze vom Finden eines Geldstücks und vom freigehaltenen Platz werfen die Frage auf, ohne eine Definition vorzugeben. Die Karten lassen sich anfassen und verschieben, ein eigenes oder erfundenes Beispiel holt jedes Kind hinein.",
+   "bildung": "Die Kinder erfahren, dass das eigene Wohlergehen nicht nur Zufall ist und dass sie zu dem der anderen beitragen können. Sie erleben sich als Denkende, deren Gründe zählen und die ihre Meinung ändern dürfen.",
+   "reduktion": "Ausgewählt ist allein die Unterscheidung von Zufallsglück und Glücklichsein. Lehren über das gute Leben bleiben weg. Dass die Befragung nur 142 Kinder umfasst, wird genannt, damit die Liste als Beispiel und nicht als Regel verstanden wird.",
+   "lernaufgabe": "„Kann man glücklich sein, ohne Glück zu haben? Gib einen Grund und ein Beispiel.“ Die Frage hat mehrere vertretbare Antworten. Darum müssen die Kinder zuhören, vergleichen und ihre eigene Sortierung vom Anfang prüfen.",
+   "methodik": "Erst schreibt jedes Kind allein, dann wird zu zweit sortiert, erst danach folgt der Kreis. So kommt jeder mit einem durchdachten Fall ins Gespräch. Die Befragung wird bewusst spät aufgedeckt, damit sie die eigenen Gedanken ergänzt und nicht ersetzt.",
+   "diff": "Alle schreiben, sortieren, nehmen am Kreis teil und kleben einen Ziegel. Die Basis beginnt mit zwei klaren Karten und Satzanfängen, die Erweiterung sucht zur Wackelkarte einen Fall für zwei Felder und ergänzt beim Ziegel ein Prüfmerkmal. Die Lehrkraft gibt die Wackelkarte, wenn ein Paar ohne Streit fertig ist.",
+   "schwierig": "Alle Karten landen bei „Glück gehabt“: fragen, bei welcher jemand etwas getan hat. Im Kreis reden nur wenige: nach jeder neuen Frage eine Murmelminute. Ein Kind sagt, Glück sei nur Geld: die Karte vom freigehaltenen Platz danebenlegen und nach dem Grund fragen.",
+   "momente": "Beim Sortieren: Nennt das Kind, ob jemand etwas dafür tun konnte? Im Kreis: Bezieht es sich auf einen Beitrag davor oder wiederholt es nur seinen eigenen? Auf dem Ziegel: Steht dort etwas Tubares mit Ort oder Person oder nur „nett sein“?"
+  }
  },
  "blaetter": []
 }

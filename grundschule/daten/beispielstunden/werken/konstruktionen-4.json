@@ -17,7 +17,7 @@
    ],
    "quelle": {
     "id": "th26-we-11",
-    "t": "benötigte Bauteile entsprechend ihrer Funktion innerhalb der einzelnen Baugruppen sachgerecht auswählen"
+    "t": "spezifische Baugruppen im Hinblick auf die Stabilität, Funktionalität und Sicherheit montieren"
    }
   },
   "kinderziel": "Heute baue ich mit meiner Gruppe eine Brücke, die trägt und wenig kostet.",
@@ -169,7 +169,7 @@
       "name": "Unsere Ämter"
      }
     ],
-    "kommentar": "Das Rechnen macht Material zu etwas Begrenztem. Wer vorher plant, baut gezielter.",
+    "kommentar": "Die Preisliste macht Material knapp, und das Rechnen zwingt zum Planen, bevor die Hände greifen. Die vorgerechnete Grundform gibt jeder Gruppe einen sicheren Ausgangspunkt.",
     "auftrag": [
      "12 Minuten",
      "Plant eine Brücke, die trägt, und rechnet ihre Kosten aus.",
@@ -303,8 +303,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Trägt für jede Gruppe Kosten und Durchbiegung in die Tafeltabelle ein.\nFragt: „Welche ist die beste? Nach welchem Maßstab?“\nHält fest, dass verschiedene Maßstäbe verschiedene Sieger ergeben können.\nLässt zwei Gruppen ihre Streben zeigen.",
-    "kinder": "Nennen Kosten und Messwert.\nVergleichen: „Gruppe 3 ist billiger, Gruppe 6 biegt sich weniger.“\nBegründen ihre Wahl und zeigen an der Brücke, wo die Verstärkung sitzt.",
+    "lehrer": "Trägt für jede Gruppe Kosten und Durchbiegung in die Tafeltabelle ein.\nLässt zuerst alle Brücken streichen, die mehr als 5 mm nachgeben oder mehr als 90 Taler kosten.\nFragt: „Welche der übrigen ist die beste? Nach welchem Maßstab?“\nHält fest, dass verschiedene Maßstäbe verschiedene Sieger ergeben können.\nLässt zwei Gruppen ihre Streben zeigen.",
+    "kinder": "Nennen Kosten und Messwert.\nPrüfen, welche Brücken den Auftrag erfüllen.\nVergleichen: „Gruppe 3 ist billiger, Gruppe 6 biegt sich weniger.“\nBegründen ihre Wahl und zeigen an der Brücke, wo die Verstärkung sitzt.",
     "medien": [
      {
       "typ": "frei",
@@ -316,7 +316,17 @@
       "name": "Tafeltabelle"
      }
     ],
-    "kommentar": "Ohne vereinbarten Maßstab gibt es keine beste Brücke. Das ist die wichtigste Einsicht zum Bewerten."
+    "kommentar": "Erst die Grenzen des Auftrags, dann der Vergleich: Ohne vereinbarten Maßstab gibt es keine beste Brücke. Diese Erfahrung trägt jedes spätere Bewerten eines Modells.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nennt Kosten und Messwert der eigenen Brücke und sagt, ob sie den Auftrag erfüllt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt einen zweiten Maßstab und zeigt, dass dann eine andere Brücke vorn liegen kann."
+     }
+    ]
    },
    {
     "phase": "Reflexion: Was war sein Geld wert?",
@@ -348,8 +358,8 @@
    }
   ],
   "material": "Je Gruppe (8 Gruppen): Baukasten mit mindestens 8 langen Lochstreifen (etwa 20 cm), 12 kurzen (etwa 10 cm) und 30 Schrauben mit Muttern, 1 Schraubendreher, 2 Schraubenschlüssel, 2 gleich hohe Bücherstapel (etwa 15 cm), Lineal, 1 kg Mehl oder Zucker in einer zugeklebten Tüte\nLehrkraft: Musterbrücke in Grundform, Tafeltabelle, Ersatzschrauben, Schalen für die Teile",
-  "notizen": "Didaktischer Schwerpunkt\n– Zwei Forderungen stehen gegeneinander: tragen und sparen. Daran entsteht das Urteil.\n– Keine fertige Brücke wird vorgegeben. Die Grundform allein ist zu weich.\nDifferenzierung\n– Basis: Bild der Grundform, nur die Versteifung planen.\n– Erweitert: eigene Brücke, zwei Entwürfe vergleichen, ein Teil einsparen und neu testen.\n– In jeder Gruppe schrauben alle drei.\nTypische Stellen\n– Nur eine Schraube an der Überlappung: Die Brücke klappt durch.\n– Zu viele Teile: Geld zurück beim Rückgeben, dann neu rechnen.\nSicherheit\n– Teile nicht in den Mund, Schraubendreher bleibt auf dem Tisch. Scharfe Kanten beachten.\n– Last nur auflegen, nicht fallen lassen. Füße nicht unter die Stapel.\nWenn die Zeit knapp wird\n– Kein Nachbessern. Die Verbesserung wird in der Konferenz nur beschrieben.\nFrühe Gruppen\n– Teil einsparen oder eine zweite, billigere Brücke skizzieren.",
-  "sachanalyse": "Stabil konstruieren\n– Ein- und Zweilochverschraubung werden durch Belastung miteinander verglichen [[lpwe10 19]]\n– Die Viereckskonstruktion wird durch eine Strebe stabilisiert [[lpwe26 16]]\n– An Stationen lässt sich untersuchen, wie Profile, Bauweisen und Schraubverbindungen die Stabilität bestimmen [[swk 15]]\nVom Problem zum Modell\n– Beim Konstruieren wird ein technisches Problem gelöst und es entsteht ein funktionsfähiges Modell [[swk 5]]\n– Dazu gehört, mehrere Lösungen zu finden, zu vergleichen, zu testen und zu verbessern [[swk 37]]\n– Nach der Montage prüft man das Modell an den Anforderungen und korrigiert es bei Bedarf [[lpwe10 19]]\n– Bekannte Objekte wie die Brücke werden im Modell gestaltet, dabei nennen die Kinder die Anforderungen an die Stabilität [[lpwe10 18]]\nBewerten\n– Kriterien werden schon vor dem Bauen festgelegt [[swk 7, 11, 15, 20, 27]]\n– Zu den Kriterien für Modelle gehören Stabilität und Funktionalität [[lpwe26 21–22]]",
+  "notizen": "Erwartete Ergebnisse\n– Die Grundform allein biegt sich deutlich mehr als 5 mm.\n– Versteifte Brücken mit Streben und oberem Träger kosten mehr, biegen sich weniger.\n– Rechnung Grundform: 20 + 9 + 10 = 39 Taler.\n\nPlan B\n– Schafft keine Gruppe 5 mm: gemeinsam die Grenze auf 10 mm setzen und im Gespräch begründen.\n– Wird die Zeit knapp: kein Nachbessern, die Verbesserung nur beschreiben.\n\nSicherheit\n– Teile nicht in den Mund, Schraubendreher liegen auf dem Tisch, scharfe Kanten beachten.\n– Last nur auflegen, nicht fallen lassen. Füße nicht unter die Stapel.\n\nOrganisation\n– Frühe Gruppen sparen ein Teil ein oder skizzieren eine billigere Brücke.",
+  "sachanalyse": "Stabil konstruieren\n– Ein- und Zweilochverschraubung werden durch Belastung miteinander verglichen [[lpwe10 19]]\n– Die Viereckskonstruktion wird durch eine Strebe stabilisiert [[lpwe26 16]]\n– An Stationen lässt sich untersuchen, wie Profile, Bauweisen und Schraubverbindungen die Stabilität bestimmen [[swk 15]]\nVom Problem zum Modell\n– Beim Konstruieren wird ein technisches Problem gelöst und es entsteht ein funktionsfähiges Modell [[swk 5]]\n– Dazu gehört, mehrere Lösungen zu finden, zu vergleichen, zu testen und zu verbessern [[swk 37]]\n– Nach der Montage prüft man das Modell an den Anforderungen und korrigiert es bei Bedarf [[lpwe10 19]]\n– Bekannte Objekte wie die Brücke werden im Modell gestaltet, dabei nennen die Kinder die Anforderungen an die Stabilität [[lpwe10 18]]\nBewerten\n– In der Handreichung werden die Bewertungskriterien schon vor dem Fertigen festgelegt [[swk 7, 11, 15, 20, 27]]\n– Zu den Kriterien für Modelle gehören Stabilität und Funktionalität [[lpwe26 21–22]]",
   "lernvoraussetzungen": "Die Kinder können Schraube und Mutter mit Schraubendreher und Schlüssel verbinden und haben schon mit Streben gearbeitet. Sie multiplizieren und addieren sicher bis 100. In Dreiergruppen Aufgaben zu teilen gelingt mit klaren Ämtern.",
   "lv": {
    "vw": [
@@ -455,17 +465,17 @@
      {
       "v": "Kind A: Einkauf. Holt die Teile nach Bestellschein. Baut die Querstücke.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:holen"
      },
      {
-      "v": "Kind B: Montage links. Baut den linken Träger. Liest beim Test das Lineal ab.",
+      "v": "Kind B: Linker Träger. Baut ihn. Liest beim Test das Lineal ab.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:messen"
      },
      {
-      "v": "Kind C: Montage rechts. Baut den rechten Träger. Legt beim Test die Last auf.",
+      "v": "Kind C: Rechter Träger. Baut ihn. Legt beim Test die Last auf.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:bauen"
      }
     ]
    },
@@ -479,7 +489,7 @@
     "id": "k5",
     "name": "Tafeltabelle",
     "art": "text",
-    "text": "Gruppe   |   Kosten (Taler)   |   Durchbiegung (mm)   |   trägt?\n1 bis 8 untereinander\n\nMaßstäbe: am billigsten unter den tragenden, am wenigsten Durchbiegung, klügste Lösung"
+    "text": "Gruppe   |   Kosten (Taler)   |   Durchbiegung (mm)   |   höchstens 5 mm?\n1 bis 8 untereinander\n\nAuftrag erfüllt: höchstens 5 mm und höchstens 90 Taler\nMaßstäbe: am billigsten unter den erfüllten, am wenigsten Durchbiegung, klügste Lösung"
    }
   ],
   "ziele": [
@@ -487,7 +497,43 @@
    "Die Schülerinnen und Schüler können arbeitsteilig in der Dreiergruppe mit fest verschraubten Überlappungen und Streben eine Brücke mit 30 cm Spannweite montieren.",
    "Die Schülerinnen und Schüler können durch eine Belastungsprobe mit 1 kg auf den Millimeter die Durchbiegung der Brücke messen.",
    "Die Schülerinnen und Schüler können in der Brückenkonferenz mit Kosten und Messwert ihr Urteil über die beste Brücke begründen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo hilft die Strebe am meisten?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Stellt jeder Gruppe die Aufgabe: „Versetzt genau eine Strebe an eine andere Stelle. Vermutet zuerst: Biegt sich die Brücke dann mehr oder weniger? Messt nach.“\nLässt zwei Gruppen ihr Ergebnis nennen.",
+   "kinder": "Zeigen auf die Strebe, die sie versetzen, und nennen ihre Vermutung.\nBauen um, messen mit dem gleichen Kilogramm und vergleichen die Werte.\nSagen: „Mehr in der Mitte hat mehr geholfen“ oder „Es machte kaum einen Unterschied, weil …“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die gebauten Brücken, 1 kg Mehl, Lineal, Messkarte"
+    }
+   ],
+   "kommentar": "Lohnt sich für Gruppen, die früh fertig sind. Bei gleichen Kosten ändert sich nur die Lage eines Teils, so wird sichtbar, dass nicht nur die Menge zählt."
+  },
+  "dida": {
+   "exemplar": "Die Brücke mit Preisschild steht für eine Lage, die jedes technische Bauen kennt: Eine Forderung nach Tragen steht gegen eine nach Sparen. Die Kinder müssen beide messen, abwägen und entscheiden. An Messwert und Rechnung zeigt sich, dass „gut“ erst mit einem Maßstab einen Sinn bekommt.",
+   "gegenwart": "Viertklässler kennen Baustellen, Brücken über Bäche oder Straßen und Sparen beim eigenen Taschengeld. Dass ein Bauwerk etwas kosten darf und trotzdem halten muss, ist ihnen einsichtig, die Abwägung selbst haben sie selten durchgerechnet. Die Gemeinde Bachdorf gibt dem Auftrag einen Anlass.",
+   "zukunft": "Der Sachunterricht und später Technik und Mathematik greifen Messen, Kosten und Bewerten nach Kriterien wieder auf. Wer jetzt eine Verbesserung als Änderung mit Messung prüft, lernt eine Arbeitsweise, die bei Fördermodellen und Versuchen gebraucht wird.",
+   "struktur": "Tragfähigkeit hängt von Überlappung, Streben und oberem Träger ab, die Kosten von der Zahl der Teile. Beides steht in Spannung: Jedes zusätzliche Teil kann die Durchbiegung senken und hebt den Preis. Messwert, Kosten und Auftrag zusammen ergeben erst ein Urteil.",
+   "zugang": "Die Musterbrücke hängt vor aller Augen durch, das Problem ist damit sichtbar und messbar. Die Preisliste macht aus dem Bauen eine Aufgabe mit Zahlen. Jede Gruppe will wissen, ob ihre eigene Lösung besser hält, und prüft das selbst.",
+   "reduktion": "Ausgewählt sind Überlappung, Strebe, oberer Träger, Durchbiegung bei 1 kg und ein Preis. Kräfteverlauf, Zug und Druck, Material und Sicherheitsfaktor bleiben weg. Die Messung auf den Millimeter mit dem Lineal ist grob, genügt aber für den Vergleich, weil die Unterschiede zwischen Grundform und Versteifung deutlich sind.",
+   "methodik": "Die Kriterien stehen vor dem Bauen, damit die Brückenkonferenz nach ihnen urteilen kann. In der Dreiergruppe hat jedes Kind einen Träger oder die Querstücke, sonst schraubt nur eines. Der zweite Test nach dem Nachbessern verlangt, die Wirkung einer Änderung zu belegen, statt sie zu vermuten.",
+   "diff": "Alle rechnen die Grundform, bauen, messen und urteilen. Basis baut nach dem Bild der Grundform, plant nur die Versteifung und liest die Werte mit der Messkarte ab. Erweitert entwirft eine eigene Brücke, vergleicht zwei Versteifungen und spart ein Teil ein. Die Lehrkraft gibt die Grundform vor, wenn eine Gruppe nach fünf Minuten noch keine Skizze hat.",
+   "schwierig": "An der Überlappung sitzt nur eine Schraube und die Brücke klappt durch: auf das Gelenk zeigen und nach der zweiten fragen. Der Preis wird erst nach dem Bauen gerechnet: den Bestellschein vor der Ausgabe prüfen. Gemessen wird an verschiedenen Stellen: Lineal immer unter die Mitte, Werte sofort notieren."
+  }
  },
  "blaetter": [
   {
@@ -651,7 +697,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20245%22%20width%3D%22600%22%20height%3D%22245%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2280%22%20y%3D%2230%22%20width%3D%2222%22%20height%3D%22160%22%20fill%3D%22%23ffe2a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22289%22%20y%3D%2230%22%20width%3D%2222%22%20height%3D%22160%22%20fill%3D%22%23ffe2a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22498%22%20y%3D%2230%22%20width%3D%2222%22%20height%3D%22160%22%20fill%3D%22%23ffe2a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2240%22%20width%3D%22290%22%20height%3D%2222%22%20fill%3D%22%23cfe0ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22270%22%20y%3D%2240%22%20width%3D%22290%22%20height%3D%2222%22%20fill%3D%22%23e8efff%22%20fill-opacity%3D%220.7%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2240%22%20y%3D%22160%22%20width%3D%22290%22%20height%3D%2222%22%20fill%3D%22%23cfe0ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22270%22%20y%3D%22160%22%20width%3D%22290%22%20height%3D%2222%22%20fill%3D%22%23e8efff%22%20fill-opacity%3D%220.7%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22276%22%20cy%3D%2251%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22324%22%20cy%3D%2251%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22276%22%20cy%3D%22171%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22324%22%20cy%3D%22171%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%2291%22%20cy%3D%2251%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%2291%22%20cy%3D%22171%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%2251%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22171%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22509%22%20cy%3D%2251%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22509%22%20cy%3D%22171%22%20r%3D%227%22%20fill%3D%22%231e2633%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22230%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%231e2633%22%3EGrundform%20von%20oben%3A%204%20lange%2C%203%20kurze%20Streifen%2C%2010%20Schrauben%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 245' width='600' height='245' font-family='Arial,sans-serif'><rect x='80' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='289' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='498' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='40' y='40' width='290' height='22' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='270' y='40' width='290' height='22' fill='%23e8efff' fill-opacity='0.7' stroke='%231e2633' stroke-width='2'/><rect x='40' y='160' width='290' height='22' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='270' y='160' width='290' height='22' fill='%23e8efff' fill-opacity='0.7' stroke='%231e2633' stroke-width='2'/><circle cx='276' cy='51' r='7' fill='%231e2633'/><circle cx='324' cy='51' r='7' fill='%231e2633'/><circle cx='276' cy='171' r='7' fill='%231e2633'/><circle cx='324' cy='171' r='7' fill='%231e2633'/><circle cx='91' cy='51' r='7' fill='%231e2633'/><circle cx='91' cy='171' r='7' fill='%231e2633'/><circle cx='300' cy='51' r='7' fill='%231e2633'/><circle cx='300' cy='171' r='7' fill='%231e2633'/><circle cx='509' cy='51' r='7' fill='%231e2633'/><circle cx='509' cy='171' r='7' fill='%231e2633'/><text x='300' y='230' text-anchor='middle' font-size='22' fill='%231e2633'>Grundform von oben: 4 lange, 3 kurze Streifen, 10 Schrauben</text></svg>",
      "ratio": 0.41,
      "breite": 85
     },
@@ -661,7 +707,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20230%22%20width%3D%22600%22%20height%3D%22230%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2240%22%20y%3D%22160%22%20width%3D%22520%22%20height%3D%2214%22%20fill%3D%22%23cfe0ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%220%22%20y%3D%22174%22%20width%3D%2290%22%20height%3D%2240%22%20fill%3D%22%23d5d9e0%22/%3E%3Crect%20x%3D%22510%22%20y%3D%22174%22%20width%3D%2290%22%20height%3D%2240%22%20fill%3D%22%23d5d9e0%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2224%22%20text-anchor%3D%22middle%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%3ESeitenansicht%3A%20Wo%20kommen%20deine%20Streben%20hin%3F%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 230' width='600' height='230' font-family='Arial,sans-serif'><rect x='40' y='160' width='520' height='14' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='0' y='174' width='90' height='40' fill='%23d5d9e0'/><rect x='510' y='174' width='90' height='40' fill='%23d5d9e0'/><text x='300' y='24' text-anchor='middle' font-size='20' fill='%231e2633'>Seitenansicht: Wo kommen deine Streben hin?</text></svg>",
      "ratio": 0.38,
      "breite": 85
     },

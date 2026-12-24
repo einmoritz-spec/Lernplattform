@@ -112,7 +112,9 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     3
+    ],
     "lehrer": "Legt Mütze und Schal in die Mitte und wartet.\nFragt: „Was macht ihr, wenn euch kalt ist?“ Alle reiben die Hände und laufen kurz auf der Stelle.\nZeigt Bilder von Igel, Eichhörnchen und Fuchs und fragt: „Die Tiere haben keine Mütze. Wie kommen sie durch den Winter?“",
     "kinder": "Nennen eigene Wege gegen die Kälte, zum Beispiel „Ich ziehe eine Jacke an“.\nÄußern Vermutungen zu den Tieren, zum Beispiel „Der Igel schläft“.",
     "medien": [
@@ -121,15 +123,16 @@
       "name": "Mütze und Schal"
      },
      {
-      "typ": "frei",
-      "name": "Bilder von Igel, Eichhörnchen und Fuchs"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Große Tierbilder"
      }
     ],
     "kommentar": "Die eigene Erfahrung mit Kälte ist der Anknüpfungspunkt. Die Vermutungen bleiben stehen und werden später geprüft."
    },
    {
     "phase": "Erarbeitung",
-    "min": 14,
+    "min": 12,
     "soz": [
      "kl",
      "pa"
@@ -143,36 +146,44 @@
      1,
      3
     ],
-    "lehrer": "Erzählt kurz zu jedem Tier: Der Igel frisst im Herbst viel und schläft dann unter dem Laub. Das Eichhörnchen ruht im Kobel, wacht manchmal auf und frisst seine Vorräte. Der Fuchs bleibt wach und hat ein dichtes Winterfell.\nLegt drei Matten mit den Wörtern „schläft“, „ruht“, „ist wach“ aus und für schnelle Paare eine vierte mit „erstarrt“.\nSagt zu den weiteren Karten je einen Satz: Der Dachs ruht. Reh, Wildschwein und Amsel sind wach. Die Kröte erstarrt.\nVerteilt die Karten und fragt: „Zu welcher Matte gehört euer Tier? Warum?“",
-    "kinder": "Hören zu und legen dann in Partnerarbeit ihre Bildkarten vor sich in Reihen, so wie die Matten heißen. Zur Kontrolle legt jedes Paar eine Karte auf die passende Matte.\nBegründen, zum Beispiel „Der Fuchs ist wach, weil er auch im Winter jagt“.",
+    "lehrer": "Erzählt zu jedem Tier zwei Sätze und zeigt dabei das große Bild: Der Igel frisst im Herbst viel und schläft dann unter dem Laub. Das Eichhörnchen ruht in seinem Nest, wacht manchmal auf und frisst seine Vorräte. Der Fuchs bleibt wach und hat ein dichtes Winterfell.\nLegt die Mattenzeichen auf den Boden und spricht sie mit den Kindern: Mond für „schläft“, Nuss für „ruht“, Auge für „ist wach“, Schneestern für „erstarrt“.\nTeilt je Paar einen Umschlag mit acht Tierkarten aus und nennt zu den neuen Tieren je einen Satz: Der Dachs ruht. Reh, Wildschwein und Amsel sind wach. Die Kröte erstarrt.\nFragt: „Zu welchem Zeichen gehört euer Tier? Warum?“",
+    "kinder": "Hören zu und sprechen die Zeichen mit einer Bewegung nach.\nLegen zu zweit zuerst Igel, Eichhörnchen und Fuchs in eine Reihe unter ein selbst mit dem Finger gezeigtes Zeichen, dann die weiteren Karten.\nZum Vergleich legt ein Paar nach dem anderen eine Karte an das große Zeichen und sagt: „Der Fuchs ist wach, weil er auch im Winter jagt.“",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Mattenzeichen"
      },
      {
-      "typ": "frei",
-      "name": "drei Matten mit den Wörtern „schläft“, „ruht“, „ist wach“"
-     },
-     {
-      "typ": "frei",
-      "name": "eine vierte Matte „erstarrt“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierkarten"
      }
     ],
-    "kommentar": "Die Geschichte gibt jedem Tier ein Bild. Die Karten machen das Ordnen zum Handeln und zeigen sofort, wo ein Kind noch unsicher ist.",
+    "kommentar": "Jedes Tier bekommt erst ein Bild im Kopf, dann eine Entscheidung. Die Zeichen machen das Ordnen ohne Lesen möglich.",
     "auftrag": [
-     "8 Minuten",
-     "Legt eure Tierkarten in Reihen, so wie die Matten heißen.",
+     "6 Minuten",
+     "Legt eure Tiere nach den Zeichen.",
      "Zu zweit",
-     "Bildkarten, die Erzählung, Bewegungen",
+     "Tierkarten, Zeichen am Boden, die Erzählung",
      "Fertig, wenn Igel, Eichhörnchen und Fuchs richtig liegen. Schnelle legen alle acht Karten.",
-     "Die Klasse schaut gemeinsam auf die Matten.",
-     "Bildkarten „Tiere im Winter“"
+     "Wir legen gemeinsam an die großen Zeichen.",
+     "Tierkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt nur Igel, Eichhörnchen und Fuchs zu Mond, Nuss und Auge."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle acht Tiere, auch zum Schneestern, und erklärt ein Tier in einem Satz mit „weil“."
+     }
     ]
    },
    {
     "phase": "Bewegungsspiel",
-    "min": 7,
+    "min": 8,
     "soz": [
      "kl"
     ],
@@ -184,19 +195,24 @@
     "tz": [
      2
     ],
-    "lehrer": "Erklärt die Bewegungen: schläft heißt hinhocken und zusammenrollen, ruht heißt hinsetzen, Augen zu und ab und zu aufwachen und knabbern, wach heißt auf der Stelle laufen.\nGibt den Takt mit einer Rassel und ruft bei Stille ein Tier.\nRuft zuletzt die Erdkröte: Sie erstarrt und bleibt stehen.",
-    "kinder": "Laufen zum Rascheln, stoppen bei Stille und zeigen die Bewegung zum genannten Tier.\nRufen sich nach einigen Runden selbst Tiere zu.",
+    "lehrer": "Macht die Bewegungen vor und zeigt dabei jeweils das Zeichen: schläft heißt hinhocken und zusammenrollen, ruht heißt hinsetzen, Augen zu, ab und zu aufwachen und knabbern, ist wach heißt auf der Stelle laufen.\nSchlägt mit der Rassel den Takt, stoppt und ruft ein Tier.\nRuft zuletzt die Kröte: Sie erstarrt und bleibt stehen.\nHält in der letzten Runde nur noch ein Mattenzeichen hoch und die Kinder nennen ein passendes Tier.",
+    "kinder": "Laufen am Platz, solange die Rassel klingt.\nStoppen bei Stille und zeigen die Bewegung zum Tier.\nRufen zum Zeichen ein Tier: „Mond: Igel!“",
     "medien": [
      {
       "typ": "frei",
       "name": "Rassel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Mattenzeichen"
      }
     ],
     "kommentar": "Das Laufspiel verbindet die drei Wörter mit dem Körper. Die Lehrkraft sieht an den Bewegungen, wer die Zuordnung schon sicher hat."
    },
    {
     "phase": "Übung",
-    "min": 8,
+    "min": 9,
     "soz": [
      "ea",
      "pa"
@@ -210,8 +226,8 @@
      1,
      3
     ],
-    "lehrer": "Liest die Sätze vor und zeigt, wo das Kreuz hingehört.\nGeht herum und fragt: „Erzähl mir, was der Igel im Winter macht.“",
-    "kinder": "Kreuzen zu jedem Tier an, was es im Winter macht, und malen das Winterversteck des Igels.\nVergleichen mit dem Nachbarkind.",
+    "lehrer": "Liest die Aufgaben vor und zeigt am großen Blatt, wie man ein Zeichen einkreist, ohne eine Aufgabe zu lösen.\nGeht herum und fragt: „Erzähl mir, was dein Igel im Winter macht.“",
+    "kinder": "Kreisen unter jedem Tier das passende Zeichen ein.\nMalen, wo der Igel den Winter verbringt.\nErzählen dem Nachbarkind ihr Bild.",
     "medien": [
      {
       "typ": "blatt",
@@ -223,15 +239,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Bilder ersetzen das Lesen weitgehend. Die Malaufgabe lässt Raum für die Kinder, die schnell fertig sind.",
+    "kommentar": "Das Blatt braucht kein Lesen: Die drei Zeichen sind aus dem Laufspiel bekannt. Das Bild zeigt, ob der Zusammenhang von Laub und Schlaf angekommen ist.",
     "auftrag": [
-     "8 Minuten",
-     "Kreuze an, was jedes Tier macht.",
+     "9 Minuten",
+     "Kreise ein und male.",
      "Zuerst allein, dann mit dem Nachbarkind",
-     "Vorlesen der Sätze, Bildkarten",
-     "Fertig, wenn bei jedem Tier ein Kreuz steht.",
-     "Vergleiche mit dem Nachbarkind.",
-     "Blatt „Wer macht was im Winter?“"
+     "Zeichen an der Tafel, Tierbilder",
+     "Fertig, wenn unter jedem Tier ein Kreis ist.",
+     "Erzähle deinem Nachbarkind dein Bild.",
+     "Blatt „Wer macht was?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schaut beim Einkreisen auf die Zeichen an der Tafel und malt den Laubhaufen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt zusätzlich den Vorrat des Eichhörnchens dazu und erzählt, warum der Igel im Herbst viel frisst."
+     }
     ]
    },
    {
@@ -249,19 +275,20 @@
      3,
      4
     ],
-    "lehrer": "Zeigt das Bild vom Igel und fragt: „Stimmt unsere Vermutung? Was macht er wirklich?“\nErzählt: Ein Hund stöbert im Laub. „Was passiert mit dem Igel?“\nLässt mit dem Daumen zeigen: „Ich weiß, warum wir schlafende Tiere nicht stören.“",
-    "kinder": "Berichten vom Igel und nennen die Folge der Störung: Er wacht auf und braucht viel Kraft.\nSagen, was sie bei einem Spaziergang tun, zum Beispiel auf dem Weg bleiben.",
+    "lehrer": "Zeigt das große Bild vom Igel: „Stimmt unsere Vermutung? Was macht er wirklich?“\nErzählt: „Ein Hund stöbert im Laub.“ Fragt: „Was passiert jetzt mit dem Igel?“\nSagt: „Er wacht auf. Das kostet ihn Kraft, und Futter findet er jetzt kaum.“\nFragt: „Was können wir beim Spazierengehen tun?“ und lässt mit dem Daumen zeigen: „Ich weiß, warum wir schlafende Tiere nicht stören.“",
+    "kinder": "Berichten vom Igel: Er frisst im Herbst, wird dick und schläft unter dem Laub.\nNennen die Folge der Störung: Er wacht auf und braucht viel Kraft.\nSagen: „Ich bleibe auf dem Weg.“ oder „Der Laubhaufen bleibt liegen.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Bild vom Igel"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Große Tierbilder"
      }
     ],
     "kommentar": "Die Rückkehr zur Vermutung sichert den Lernweg. Der Rücksichtsgedanke macht aus dem Wissen eine Haltung."
    }
   ],
-  "material": "Für jedes Zweierteam: die acht Bildkarten, ausgeschnitten\nFür jedes Kind: Blatt „Wer macht was im Winter?“, Stift und Buntstifte\nFür die Lehrkraft: Mütze und Schal, Bilder von Igel, Eichhörnchen und Fuchs, drei Matten mit den Wörtern „schläft“, „ruht“, „ist wach“, eine vierte für „erstarrt“, Rassel",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder lernen an drei Tieren, dass der Winter verschieden überstanden wird: schlafen, ruhen, wach bleiben. Die Winterstarre kommt nur als Zusatz vor, Zugvögel folgen später.\n– Die Begriffe Winterschlaf und Winterruhe werden gesprochen, müssen aber nicht geschrieben werden.\n\nDifferenzierung\n– Basis: drei Tiere, Bewegungen als Erinnerung, Sätze werden vorgelesen.\n– Erweitert: alle Karten, vierte Matte für die Winterstarre, Malaufgabe mit Versteck.\n– Sprache: Bild und Wort auf den Matten, Satzanfang „Der … macht im Winter …“.\n\nWenn die Zeit knapp wird\n– Das Bewegungsspiel auf zwei Runden kürzen.\n– Die Malaufgabe entfällt.",
+  "material": "Für jedes Zweierteam: ein Umschlag mit 8 Tierkarten (12 Umschläge)\nFür jedes Kind: 1 Blatt „Wer macht was?“, Bleistift und Buntstifte\nFür die Lehrkraft: 3 große Tierbilder, 4 Mattenzeichen, 1 Rassel, Mütze und Schal\nReserve: 120 Steckwürfel",
+  "notizen": "Plan B\n– Fehlt Zeit, dauert das Laufspiel nur zwei Runden und das Malen entfällt.\n– Ist der Sitzkreis unruhig, werden die Karten an den Tischen gelegt; die Mattenzeichen kommen an die Tafel.\nErwartete Ergebnisse\n– Igel: Mond (schläft). Eichhörnchen: Nuss (ruht). Fuchs: Auge (ist wach).\n– Weitere Karten: Dachs ruht; Reh, Wildschwein und Amsel sind wach; die Kröte erstarrt.\nHinweise\n– „Winterschlaf“ und „Winterruhe“ werden gesprochen, nicht geschrieben.\n– Sagt ein Kind „Alle Tiere schlafen“, hilft das Zeigen auf den Fuchs oder auf Vögel vor dem Fenster.\n– Beim Laufen Platz schaffen, Stühle an den Tisch schieben.\n– Zum Kraftturm: Die Würfelzahlen sind erfunden und keine Messwerte.",
   "sachanalyse": "Überwinterungsstrategien\n– Winterschlaf hält der Igel: Er frisst im Herbst viel, bekommt eine Fettschicht und schläft unter einem Laubhaufen [[hdw 6]]\n– Eichhörnchen sammeln Vorräte, ruhen im Nest und wachen ab und zu auf, um zu fressen [[hdw 7]]\n– Wildschwein, Hirsch, Reh, Fuchs, Maus und Hase sind auch im Winter wach und sparen Energie [[hdw 8]]\n– Frösche, Kröten, Eidechsen und Insekten fallen in eine Winterstarre [[hdw 9]]\n– Zugvögel fliegen in wärmere Gebiete, wenn die Nahrung knapp wird [[hdw 10]]\n\nTiere genauer\n– Der Winterschlaf der Igel kann bis zu fünf Monate dauern [[wrb 277]]\n– Eichhörnchen holen sich beim Aufwachen Futter aus ihren Verstecken und finden nicht alle wieder [[wrb 276]]\n– Der Fuchs ist auch im kalten Winter aktiv, sein dichtes Winterfell hilft ihm [[wrb 286, 289]]\n\nSchutz vor Kälte\n– Zwischen Federn oder Fellhaaren ist Luft, die vom Körper gewärmt wird und die Wärme festhält [[hdw 3]]\n\nRücksicht\n– Werden Wildtiere aufgescheucht, fliehen sie wie im Sommer und verbrauchen viel Kraft [[hdw 13]]\n– Störungen können Winterschläfer zu einem ungeplanten Aufwachen bringen [[nabuwi]]",
   "lernvoraussetzungen": "Die Kinder erleben den Winter mit Kälte und warmer Kleidung. Igel, Eichhörnchen und Fuchs sind aus Büchern und der Umgebung bekannt. Lesen gelingt noch langsam, darum tragen Bilder, Vorlesen und Bewegungen die Stunde.",
   "lv": {
@@ -327,87 +354,244 @@
    "Der Schüler kann durch Bewegungen im Spiel deutlich den Unterschied zwischen Winterschlaf, Winterruhe und Wachsein darstellen.",
    "Der Schüler kann am Beispiel des Igels in eigenen Worten beschreiben, wie er sich auf den Winter vorbereitet und ihn verbringt.",
    "Der Schüler kann am Beispiel eines aufgescheuchten Tieres nachvollziehbar begründen, warum man Tiere im Winter nicht stören soll."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Mattenzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schläft",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M55 12A38 38 0 1 0 55 88A30 38 0 0 1 55 12Z' fill='%23888'/><path d='M62 30h18l-18 20h18' fill='none' stroke-width='6'/><path d='M82 58h14l-14 16h14' fill='none' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "ruht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><ellipse cx='50' cy='62' rx='26' ry='32' fill='%23c98b4a'/><path d='M20 46C22 22 78 22 80 46Q50 56 20 46Z' fill='%23855a2b'/><path d='M50 26V12' stroke-width='6'/><path d='M36 66q8 8 16 0M58 66q6 6 12 0' fill='none'/></svg>"
+     },
+     {
+      "v": "ist wach",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><path d='M6 50Q50 8 94 50Q50 92 6 50Z'/><circle cx='50' cy='50' r='19' fill='%23888'/><circle cx='50' cy='50' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "erstarrt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='white' stroke='black' stroke-width='3'><g stroke-width='7' fill='none' stroke-linecap='round'><path d='M50 8V92M14 29L86 71M14 71L86 29M38 14L50 25L62 14M38 86L50 75L62 86'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tierkarten für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "der Igel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     },
+     {
+      "v": "das Eichhörnchen",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/eichhoernchen.webp"
+     },
+     {
+      "v": "der Fuchs",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/rotfuchs.webp"
+     },
+     {
+      "v": "das Reh",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/reh.webp"
+     },
+     {
+      "v": "das Wildschwein",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/wildschwein.webp"
+     },
+     {
+      "v": "der Dachs",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/dachs.webp"
+     },
+     {
+      "v": "die Amsel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/amsel.webp"
+     },
+     {
+      "v": "die Kröte",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/erdkroete.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Große Tierbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der Igel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     },
+     {
+      "v": "das Eichhörnchen",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/eichhoernchen.webp"
+     },
+     {
+      "v": "der Fuchs",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/rotfuchs.webp"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Kraftturm des Igels",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar zehn Steckwürfel als Turm: „Das ist die Kraft, die der Igel im Herbst gesammelt hat.“\nErzählt: „Der Igel schläft.“ Die Kinder nehmen einen Würfel weg. „Ein Hund stöbert.“ Die Kinder nehmen drei weg.\nErzählt fünf bis sechs solche Schritte und fragt: „Wessen Turm reicht bis zum Frühling?“ Die Zahlen sind für das Spiel erfunden.",
+   "kinder": "Bauen den Turm und nehmen bei jedem Satz Würfel weg.\nVergleichen: „Mit Störungen ist der Turm früh weg.“\nErzählen, was sie anders machen würden.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "120 Steckwürfel"
+    }
+   ],
+   "kommentar": "Die unsichtbare Kraft wird zum Turm, den man sehen und zählen kann. So wird greifbar, warum eine Störung mehr ist als ein kurzes Aufwachen."
+  },
+  "vorher": [
+   {
+    "t": "Karten k1 bis k3 drucken, die 12 Sätze Tierkarten ausschneiden und in Umschläge legen",
+    "tage": 3
+   },
+   {
+    "t": "Blatt für 24 Kinder kopieren, Rassel und Steckwürfel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Mütze und Schal mitbringen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Igel, Eichhörnchen und Fuchs stehen für drei Wege durch den Winter: tief schlafen, ruhen mit Unterbrechungen und wach bleiben. Wer diese drei unterscheidet, kann später weitere Tiere einordnen, auch solche, die in der Stunde nur am Rand vorkommen.",
+   "gegenwart": "Die Kinder ziehen sich gerade selbst dicker an, sehen kahle Bäume und manche haben im Garten einen Laubhaufen. Viele kennen den Igel aus Büchern und glauben, dass im Winter alle Tiere schlafen.",
+   "zukunft": "Wer weiß, dass Störungen Tiere Kraft kosten, verhält sich beim Spaziergang und im Garten rücksichtsvoller. Die Frage, wie Lebewesen mit Kälte und wenig Futter umgehen, kommt in höheren Klassen wieder, dann mit genaueren Begriffen und mit Versuchen.",
+   "struktur": "Im Winter gibt es wenig Futter und es ist kalt. Tiere sparen oder sichern Energie auf verschiedene Weise. Der Winterschlaf braucht Fettreserven, die Winterruhe Vorräte, das Wachbleiben ein dichtes Fell. Die Winterstarre ist ein vierter Fall bei Tieren, deren Körpertemperatur mitschwankt.",
+   "zugang": "Der Einstieg über Mütze und Schal knüpft an die eigene Kälte an. Die große Zeichnung, das Mattenzeichen und die eigene Bewegung geben jedem Begriff ein Bild, ein Zeichen und eine Geste. So kommen auch Kinder mit, die noch nicht lesen.",
+   "bildung": "Die Kinder lernen, dass Tiere nicht so leben wie Menschen und dass ihr Verhalten sinnvoll ist. Aus diesem Verstehen wächst eine erste Haltung: Rücksicht, auch wenn man das Tier nicht sieht.",
+   "reduktion": "Drei Haupttiere reichen für die Unterscheidung; die übrigen Karten sind Zusatz. Körpertemperatur, Herzschlag und Zugvögel bleiben weg. „Schläft“ und „ruht“ werden bewusst vereinfacht, die Fachwörter nur gesprochen.",
+   "lernaufgabe": "Die Aufgabe verlangt, jedes Tier einem Zeichen zuzuordnen und das zu begründen. Zuordnen allein geht durch Raten, erst das Weil zeigt, ob das Kind den Zusammenhang von Futter, Fett, Vorrat und Schlaf erfasst hat. Das Bild vom Igel macht den Zusammenhang noch einmal sichtbar.",
+   "methodik": "Erzählen liefert die Information ohne Leseaufwand. Partnerarbeit mit Karten erlaubt Umlegen ohne Scheitern. Das Laufspiel folgt direkt auf das lange Sitzen und übt dieselbe Zuordnung mit dem Körper; das Einkreisen auf dem Blatt prüft sie einzeln.",
+   "diff": "Die Zahl der Tiere ist die Stellschraube: drei für den sicheren Kern, acht mit der Winterstarre für schnelle Paare. Im Sprechen reicht anfangs ein Wort und eine Geste, sichere Kinder sagen den Satz mit „weil“.",
+   "schwierig": "Ruhen und Schlafen verschwimmen leicht. Die Geste „aufwachen und knabbern“ und die Nuss als Zeichen machen den Unterschied deutlich. Die Vorstellung „alle schlafen“ wird am Fuchs und an den Vögeln widerlegt, die man selbst sehen kann.",
+   "momente": "Trägt die Stunde, wenn ein Paar den Fuchs legt und sagt, warum er nicht unter das Laub geht. Und wenn beim Hund im Laub ein Kind von selbst an den Laubhaufen im eigenen Garten denkt."
+  }
  },
  "blaetter": [
-  {
-   "id": "b1",
-   "name": "Bildkarten: Tiere im Winter",
-   "s": {
-    "titel": "Tiere im Winter",
-    "groesse": 16,
-    "klasse": "1",
-    "lin": "1"
-   },
-   "bs": [
-    {
-     "karten": "der Igel |  | bilder/schulgarten/fibel/igel.webp\ndas Eichhörnchen |  | bilder/sachunterricht/wald/eichhoernchen.webp\nder Fuchs |  | bilder/sachunterricht/wald/rotfuchs.webp\ndas Reh |  | bilder/sachunterricht/wald/reh.webp\ndas Wildschwein |  | bilder/sachunterricht/wald/wildschwein.webp\nder Dachs |  | bilder/sachunterricht/wald/dachs.webp\ndie Amsel |  | bilder/schulgarten/fibel/amsel.webp\ndie Kröte |  | bilder/sachunterricht/wald/erdkroete.webp",
-     "inhalt": "wortbild",
-     "proSeite": "8",
-     "artikel": true,
-     "schnitt": true,
-     "quelle": false,
-     "typ": "begriffskarten"
-    }
-   ]
-  },
   {
    "id": "b2",
    "name": "Wer macht was im Winter?",
    "s": {
-    "titel": "Wer macht was im Winter?",
+    "titel": "Wer macht was?",
     "groesse": 16,
     "lin": "1",
     "klasse": "1"
    },
    "bs": [
     {
+     "anw": "Kreise ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "src": "bilder/schulgarten/fibel/igel.webp",
      "ratio": 0.65,
-     "breite": 22,
+     "breite": 16,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
     },
     {
-     "anw": "Was macht der Igel im Winter? Kreuze an.",
-     "text": "Der Igel\n+ schläft.\n- ruht und frisst.\n- ist wach.",
-     "nebeneinander": true,
-     "typ": "auswahl"
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 110' fill='white' stroke='black' stroke-width='3'><circle cx='55' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(20 20) scale(.7)' stroke-width='4'><path d='M55 12A38 38 0 1 0 55 88A30 38 0 0 1 55 12Z' fill='%23888'/><path d='M62 30h18l-18 20h18' fill='none' stroke-width='6'/><path d='M82 58h14l-14 16h14' fill='none' stroke-width='5'/></g><circle cx='180' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(145 20) scale(.7)' stroke-width='4'><ellipse cx='50' cy='62' rx='26' ry='32' fill='%23c98b4a'/><path d='M20 46C22 22 78 22 80 46Q50 56 20 46Z' fill='%23855a2b'/><path d='M50 26V12' stroke-width='6'/><path d='M36 66q8 8 16 0M58 66q6 6 12 0' fill='none'/></g><circle cx='305' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(270 20) scale(.7)' stroke-width='4'><path d='M6 50Q50 8 94 50Q50 92 6 50Z'/><circle cx='50' cy='50' r='19' fill='%23888'/><circle cx='50' cy='50' r='8' fill='black'/></g></svg>",
+     "ratio": 0.3056,
+     "breite": 52,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "src": "bilder/sachunterricht/wald/eichhoernchen.webp",
      "ratio": 0.65,
-     "breite": 22,
+     "breite": 16,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
     },
     {
-     "anw": "Was macht das Eichhörnchen?",
-     "text": "Das Eichhörnchen\n- schläft.\n+ ruht und frisst.\n- ist wach.",
-     "nebeneinander": true,
-     "typ": "auswahl"
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 110' fill='white' stroke='black' stroke-width='3'><circle cx='55' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(20 20) scale(.7)' stroke-width='4'><path d='M55 12A38 38 0 1 0 55 88A30 38 0 0 1 55 12Z' fill='%23888'/><path d='M62 30h18l-18 20h18' fill='none' stroke-width='6'/><path d='M82 58h14l-14 16h14' fill='none' stroke-width='5'/></g><circle cx='180' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(145 20) scale(.7)' stroke-width='4'><ellipse cx='50' cy='62' rx='26' ry='32' fill='%23c98b4a'/><path d='M20 46C22 22 78 22 80 46Q50 56 20 46Z' fill='%23855a2b'/><path d='M50 26V12' stroke-width='6'/><path d='M36 66q8 8 16 0M58 66q6 6 12 0' fill='none'/></g><circle cx='305' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(270 20) scale(.7)' stroke-width='4'><path d='M6 50Q50 8 94 50Q50 92 6 50Z'/><circle cx='50' cy='50' r='19' fill='%23888'/><circle cx='50' cy='50' r='8' fill='black'/></g></svg>",
+     "ratio": 0.3056,
+     "breite": 52,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "src": "bilder/sachunterricht/wald/rotfuchs.webp",
      "ratio": 0.65,
-     "breite": 22,
+     "breite": 16,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
     },
     {
-     "anw": "Was macht der Fuchs?",
-     "text": "Der Fuchs\n- schläft.\n- ruht und frisst.\n+ ist wach.",
-     "nebeneinander": true,
-     "typ": "auswahl"
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 110' fill='white' stroke='black' stroke-width='3'><circle cx='55' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(20 20) scale(.7)' stroke-width='4'><path d='M55 12A38 38 0 1 0 55 88A30 38 0 0 1 55 12Z' fill='%23888'/><path d='M62 30h18l-18 20h18' fill='none' stroke-width='6'/><path d='M82 58h14l-14 16h14' fill='none' stroke-width='5'/></g><circle cx='180' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(145 20) scale(.7)' stroke-width='4'><ellipse cx='50' cy='62' rx='26' ry='32' fill='%23c98b4a'/><path d='M20 46C22 22 78 22 80 46Q50 56 20 46Z' fill='%23855a2b'/><path d='M50 26V12' stroke-width='6'/><path d='M36 66q8 8 16 0M58 66q6 6 12 0' fill='none'/></g><circle cx='305' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(270 20) scale(.7)' stroke-width='4'><path d='M6 50Q50 8 94 50Q50 92 6 50Z'/><circle cx='50' cy='50' r='19' fill='%23888'/><circle cx='50' cy='50' r='8' fill='black'/></g></svg>",
+     "ratio": 0.3056,
+     "breite": 52,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "anw": "Male: Wo schläft der Igel?",
+     "anw": "Male.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -423,7 +607,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 24,
+     "zh": 28,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

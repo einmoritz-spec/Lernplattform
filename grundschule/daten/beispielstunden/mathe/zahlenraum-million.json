@@ -1,7 +1,7 @@
 {
  "thema": "mathe/zahlenraum-million",
  "titel": "Wohin mit 795 000? Große Zahlen am Zahlenstrahl",
- "kurz": "Die Kinder prüfen, ob eine Zahl an der richtigen Stelle hängt, und finden sie, indem sie immer wieder die Mitte zwischen zwei Zahlen bilden.",
+ "kurz": "Die Kinder prüfen, ob eine Zahl richtig an der Zahlenleine hängt, und finden ihren Platz, indem sie immer wieder die Mitte zwischen zwei Zahlen bilden.",
  "klasse": "4",
  "dauer": 45,
  "funktion": "Erarbeitung",
@@ -42,8 +42,8 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit den runden Zahlen 600 000 und 800 000 und der Stellenwerttafel",
-     "erw": "mit der Mitte zwischen 700 000 und 750 000 und noch einmal halbieren"
+     "basis": "mit den Zahlen in der Stellenwerttafel bis zur Mitte 725 000",
+     "erw": "bis zur Mitte 737 500 und ohne Stellenwerttafel"
     }
    },
    {
@@ -63,8 +63,8 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit vorgegebenen Hunderttausendern und dem Zahlenstrahl bis 1 000 000",
-     "erw": "mit Zahlen wie 355 000 zwischen 300 000 und 400 000"
+     "basis": "mit beschrifteten Hunderttausendern auf dem Strahl bis 1 000 000",
+     "erw": "mit Zahlen wie 355 000 auf dem Ausschnitt von 300 000 bis 400 000"
     },
     "quelle": {
      "id": "th26-m-2",
@@ -112,7 +112,7 @@
     "diff": {
      "an": true,
      "basis": "mit der Frage „Kann das stimmen?“ und dem geknickten Streifen",
-     "erw": "mit einem eigenen Gegenbeispiel mit falscher Lage"
+     "erw": "mit einer selbst gedachten Zahl, die das Nachbarkind durch Fragen findet"
     }
    }
   ],
@@ -133,19 +133,20 @@
      3,
      4
     ],
-    "lehrer": "Spannt eine Schnur als Zahlenstrahl, hängt links die Karte 600 000 und rechts 800 000 auf.\nHängt ohne Kommentar die Karte 795 000 nah an die 600 000.\nFragt: „Ein anderes Kind hat die 795 000 hier eingetragen. Kann das stimmen?“\nHält Vermutungen fest und stellt die Forscherfrage: Wie finden wir den richtigen Platz, ohne zu raten?",
-    "kinder": "Betrachten die Leine und überlegen allein, dann zu zweit.\nWidersprechen: „Nein, 795 000 liegt fast bei 800 000.“\nSchlagen vor, was helfen könnte: die Mitte, Zwischenstriche, ganze Hunderttausender.",
+    "lehrer": "Spannt eine etwa 4 Meter lange Schnur, hängt links die Karte 600 000 und rechts die Karte 800 000 auf.\nHängt ohne Kommentar die Karte 795 000 nah an die 600 000.\nSagt: „Ein anderes Kind hat die 795 000 hier aufgehängt. Kann das stimmen?“\nHält Vermutungen an der Tafel fest und nennt das Ziel: „Heute finden wir den richtigen Platz, ohne zu raten.“",
+    "kinder": "Überlegen allein, dann zu zweit.\nWidersprechen: „Nein, 795 000 liegt fast bei 800 000.“\nSchlagen vor, was helfen könnte: die Mitte, Zwischenstriche, runde Zahlen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Schnur mit Wäscheklammern als Zahlenstrahl"
+      "name": "Schnur, Wäscheklammern"
      },
      {
-      "typ": "blatt",
-      "ref": "b3"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten für die Leine"
      }
     ],
-    "kommentar": "Der falsch gehängte Platz erzeugt einen Widerspruch [[pkbkzs 8]]. Die Kinder wollen ihn auflösen und brauchen dafür eine Methode. Genau die wird in der Stunde erarbeitet."
+    "kommentar": "Die falsch gehängte Karte erzeugt einen Widerspruch, den alle sehen. Wer ihn auflösen will, braucht ein Verfahren statt eines Gefühls, und genau das wird gesucht."
    },
    {
     "phase": "Erarbeitung",
@@ -163,8 +164,8 @@
      2,
      3
     ],
-    "lehrer": "Zeigt das Knicken: Streifen an den Enden zusammenlegen, die Falte ist die Mitte.\nTeilt Forscherblatt und Streifen aus: „Sucht die Mitte, dann wieder die Mitte, bis 730 500 ganz nah ist.“\nGeht herum und fragt: „Welche Zahl steht in der Falte? Woher weißt du das?“\nStellt schnellen Paaren die Frage, ob eine andere Hilfszahl schneller zum Ziel führt.",
-    "kinder": "Knicken den Streifen, beschriften die Falte mit der Mittelzahl.\nSchreiben die Mitten 700 000, 750 000 und 725 000 auf und tragen dann 730 500 ein.\nRechnen die Mitte: „Die Mitte von 700 000 und 750 000 ist 725 000.“\nPrüfen die Stellen mit der Stellenwerttafel.",
+    "lehrer": "Zeigt an einem Papierstreifen von 40 cm: Die Enden heißen 600 000 und 800 000. Ende auf Ende gelegt ergibt die Falte die Mitte.\nZeigt den nächsten Schritt: „Jetzt suche ich die Mitte zwischen 700 000 und 800 000. Ich lege den Strich bei 700 000 auf das rechte Ende.“\nTeilt Forscherblatt und Streifen aus: „Sucht die Mitte, dann wieder die Mitte, bis 730 500 ganz nah ist.“\nGeht herum und fragt: „Welche Zahl gehört an diese Falte? Woher weißt du das? Liegt 730 500 links oder rechts davon?“",
+    "kinder": "Knicken den Streifen und schreiben an jede Falte die Zahl.\nFinden nacheinander 700 000, 750 000, 725 000 und 737 500.\nSagen: „Die Mitte von 700 000 und 750 000 ist 725 000, weil beide Abstände 25 000 sind.“\nTragen 730 500 ein: „Knapp rechts von 725 000.“",
     "medien": [
      {
       "typ": "blatt",
@@ -172,7 +173,7 @@
      },
      {
       "typ": "frei",
-      "name": "Papierstreifen zum Knicken"
+      "name": "je Paar 2 Papierstreifen von 40 cm"
      },
      {
       "typ": "werkz",
@@ -180,15 +181,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Knicken zeigt, dass die Mitte dieselbe Entfernung zu beiden Enden hat [[pkbkzs 2]]. Wer immer wieder halbiert, kann jede Zahl finden [[pkbkzs 5]]. Die Schritte auf dem Blatt wirken wie ein Zoom.",
+    "kommentar": "Die Falte hat sichtbar zu beiden Enden denselben Abstand. Jeder Knick halbiert den Abschnitt, in dem die Zahl noch liegen kann.",
     "auftrag": [
      "12 Minuten",
      "Knickt und halbiert, bis 730 500 ihren Platz hat.",
-     "Mit dem Nachbarkind, abwechselnd knicken und eintragen",
+     "Mit dem Nachbarkind, abwechselnd knicken und beschriften",
      "Streifen, Stellenwerttafel im Heft, Wortspeicher",
      "Fertig, wenn alle Mitten dastehen und 730 500 eingetragen ist.",
-     "Vergleicht eure Streifen.",
+     "Vergleicht euren Streifen mit dem Paar hinter euch.",
      "Forscherblatt „Immer die Mitte“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt die Zahlen 600 000 und 800 000 zuerst in die Stellenwerttafel, knickt bis 725 000 und trägt 730 500 auf dem Forscherblatt ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Knickt bis 737 500, löst Aufgabe 5 mit der 795 000 und sucht für 730 500 eine Hilfszahl, die schneller ist als die Mitte."
+     }
     ]
    },
    {
@@ -207,19 +218,25 @@
      3,
      4
     ],
-    "lehrer": "Bittet ein Paar, die 795 000 an die Leine zu hängen und zu erklären.\nFragt die anderen: „Stimmt ihr zu? Mit welcher Hilfszahl prüft ihr es?“\nSammelt: Mitte 700 000, dann 750 000, dann 775 000, oder geschickter 800 000 weniger 5 000.",
-    "kinder": "Hängen die Karte neu und begründen: „795 000 ist nur 5 000 unter 800 000.“\nVergleichen den Weg über die Mitte mit dem Weg über 800 000 und nennen den schnelleren.",
+    "lehrer": "Lässt ein Paar seine Mitten nennen und hängt die Karten 700 000, 750 000 und 730 500 an die Leine.\nHolt die 795 000 zurück: „Wohin gehört sie jetzt? Begründet mit einer Hilfszahl.“\nHängt zur Prüfung die 775 000 auf und fragt: „Braucht ihr diese Mitte, oder geht es schneller?“\nHält fest: „Immer die Mitte klappt immer. Eine nahe runde Zahl ist manchmal schneller.“",
+    "kinder": "Erklären ihre Mitten.\nHängen die 795 000 knapp vor die 800 000: „Es fehlen nur 5 000 bis 800 000.“\nVergleichen den Weg über 700 000, 750 000, 775 000 mit dem Weg über 800 000.\nNennen den schnelleren Weg und sagen warum.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Schnur mit Zahlenkarten"
+      "name": "Zahlenleine"
      },
      {
-      "typ": "blatt",
-      "ref": "b3"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten für die Leine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Wortspeicher"
      }
     ],
-    "kommentar": "Das Vergleichen der Wege macht sichtbar, dass die Mitte zuverlässig, aber nicht immer der schnellste Weg ist [[pkbkzs 5]]."
+    "kommentar": "An der gemeinsamen Leine wird der Fehler vom Anfang mit dem neuen Verfahren berichtigt. Der Vergleich zeigt, dass die Mitte zuverlässig, aber nicht immer der kürzeste Weg ist."
    },
    {
     "phase": "Übung",
@@ -237,15 +254,15 @@
      2,
      3
     ],
-    "lehrer": "Stellt die drei Sternstufen vor und lässt wählen.\nGibt Kindern mit Unterstützungsbedarf zuerst die Hunderttausender an.\nFragt: „An welcher Zahl hast du dich orientiert?“",
-    "kinder": "Tragen die Zahlen ein und nennen ihre Orientierungszahl.\nVergleichen die Plätze mit dem Nachbarkind.",
+    "lehrer": "Stellt die drei Sternstufen auf dem Blatt vor: „Beginnt, wo ihr sicher seid.“\nFragt beim Herumgehen: „An welcher Zahl hast du dich orientiert?“\nLässt nach 5 Minuten die Plätze mit dem Nachbarkind vergleichen.",
+    "kinder": "Tragen die Zahlen ein und schreiben oder nennen ihre Hilfszahl.\nVergleichen die Plätze mit dem Nachbarkind und klären Unterschiede mit der Mitte.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      }
     ],
-    "kommentar": "Von runden Zahlen auf dem großen Strahl zu engeren Abschnitten steigt die Genauigkeit. Orientierungszahlen wie Mitte, Anfang und Ende helfen dabei [[pkbkzs 2]].",
+    "kommentar": "Erst ein Strahl mit vielen Strichen, dann ein Ausschnitt mit nur einem Strich: Die Hilfen nehmen ab, die eigenen Hilfszahlen müssen sie ersetzen.",
     "auftrag": [
      "7 Minuten",
      "Trage die Zahlen ein und nenne deine Hilfszahl.",
@@ -254,6 +271,16 @@
      "Fertig, wenn eine Sternstufe gelöst ist.",
      "Vergleiche mit dem Nachbarkind.",
      "Blatt „Zahlen finden ihren Platz“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beschriftet am ersten Strahl zuerst jeden Strich mit den Hunderttausendern und trägt dann die Zahlen ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beginnt bei Aufgabe 2, begründet bei Aufgabe 3 schriftlich und spielt Aufgabe 4 mit dem Nachbarkind."
+     }
     ]
    },
    {
@@ -270,24 +297,25 @@
     "tz": [
      3
     ],
-    "lehrer": "Hängt die Karte 400 000 auf eine neue Leine von 0 bis 1 000 000: „Zeigt mit der Hand, wo ihr sie hinhängt, und sagt, woran ihr euch orientiert.“\nFragt: „Was würdest du einem Kind sagen, das die 795 000 falsch gehängt hat?“\nDaumenprobe: „Ich kann die Lage begründen.“",
-    "kinder": "Zeigen die Lage und nennen die Orientierungszahl: „Vor der Mitte 500 000.“\nFormulieren einen Tipp: „Suche immer die Mitte, bis die Zahl ganz nah ist.“\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Spannt die Leine neu mit 0 und 1 Million, dazu 500 000 in der Mitte: „Zeigt mit dem Arm, wo 400 000 hängt, und sagt, woran ihr euch orientiert.“\nFragt: „Was rätst du dem Kind, das die 795 000 falsch gehängt hat?“\nDaumenprobe: „Ich kann begründen, wo eine Zahl liegt.“",
+    "kinder": "Zeigen die Lage: „Etwas links von der Mitte 500 000.“\nFormulieren einen Tipp: „Suche die Mitte, bis die Zahl ganz nah ist.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Schnur mit den Karten 0, 500 000, 1 000 000 und 400 000"
+      "name": "Zahlenleine"
      },
      {
-      "typ": "blatt",
-      "ref": "b3"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten für die Leine"
      }
     ],
-    "kommentar": "Die neue Zahl auf der ganzen Leine zeigt, ob die Kinder die Strategie übertragen. Der Tipp in eigenen Worten sichert die Methode."
+    "kommentar": "Die Leine hat jetzt andere Enden. Wer 400 000 begründet einordnet, hat das Verfahren übertragen und nicht nur Plätze auswendig behalten."
    }
   ],
-  "material": "Je Paar: Forscherblatt, 3 Papierstreifen zum Knicken\nJe Kind: Blatt „Zahlen finden ihren Platz“\nFür die Leine: Schnur, Wäscheklammern, Zahlenkarten (Blatt „Karten für die Zahlenleine“)\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Methode: Die Mitte zwischen zwei bekannten Zahlen bilden, so lange bis die gesuchte Zahl in der Nähe liegt.\n– Gelesen und geschrieben werden große Zahlen nur, um ihre Lage zu finden. Runden folgt in einer späteren Stunde.\n\nDifferenzierung\n– Basis: runde Zahlen, Stellenwerttafel, Streifen zum Knicken, Satzanfang.\n– Erweitert: geschicktere Hilfszahlen als die Mitte finden und begründen, Zahlen zwischen 300 000 und 400 000.\n– Bei Unsicherheit mit großen Zahlen zuerst den Zahlenraum verkleinern.\n– Sprache: Wortspeicher Mitte, Hilfszahl, näher an, zwischen, links von, rechts von.\n\nWenn die Zeit knapp wird\n– In der Übung reicht eine Sternstufe.\n– Die Reflexion bleibt.",
-  "sachanalyse": "Orientierung im Zahlenraum bis zur Million\n– Ein gefestigtes Stellenwertverständnis ist Voraussetzung, um Beziehungen im Zahlenraum zu verstehen [[pkbormio 1]]\n– Zur Orientierung gehören Vorgänger und Nachfolger sowie Nachbarzahlen bis zum Hunderttausender [[pkbormio 1]]\nDer Zahlenstrahl\n– Ab der Null werden die Zahlen nach rechts immer größer, und die Abstände zwischen den Strichen sind gleich [[pkbkzs 2]]\n– Am leeren Zahlenstrahl fehlt die Skalierung, Abstände lassen sich nur ungenau ermitteln [[pkbkzs 2]]\n– Orientierungszahlen wie Mitte, Anfangs- und Endzahl helfen beim Einordnen [[pkbkzs 2]]\n– Die Mitte findet man durch Knicken, Abmessen oder Rechnen [[pkbkzs 2]]\nStrategie und Differenzierung\n– Immer wieder die Mitte zu bilden ist zuverlässig, aber je nach Zahl aufwendig [[pkbkzs 5]]\n– Leistungsstarke Kinder suchen geschicktere Hilfszahlen als die Mitte [[pkbkzs 5]]\nTypische Schwierigkeiten\n– Manche ordnen nur nach den Ziffern und beachten den Stellenwert nicht [[pkbor1000 6]]\n– Skalierung, Anfangs- und Endwert des Strahls sind oft unklar [[pkbormio 2]]",
+  "material": "Je Paar: 2 Papierstreifen (40 cm, Enden beschriftet)\nJe Kind: Forscherblatt, Übungsblatt, Bleistift\nFür die Leine: 4 m Schnur, 12 Wäscheklammern\nTimer",
+  "notizen": "Plan B\n– Gelingt das Knicken nicht, messen die Paare mit dem Lineal: 20 cm, 30 cm, 25 cm vom linken Ende.\n– Ist der Zahlenraum zu groß, dieselben Schritte zuerst mit 600 und 800 gehen.\n\nErwartete Ergebnisse\n– Mitten: 700 000, 750 000, 725 000, 737 500. 730 500 liegt zwischen 725 000 und 737 500.\n– 795 000 liegt 5 000 vor 800 000.\n– Auf dem Streifen sind 10 cm so viel wie 50 000. 730 500 liegt etwa 26 cm vom linken Ende.\n\nOrganisation\n– Die Leine bleibt für Sicherung und Reflexion hängen.\n\nWenn die Zeit knapp wird\n– In der Übung reicht eine Sternstufe. Die Reflexion bleibt.",
+  "sachanalyse": "Der Zahlenstrahl\n– Ab der Null werden die Zahlen nach rechts immer größer, und die Abstände zwischen den Zahlen sind gleich [[pkbkzs 2]]\n– Am leeren Zahlenstrahl fehlt die Skalierung, Abstände lassen sich nur ungenau ermitteln [[pkbkzs 2]]\n– Orientierungszahlen wie Mitte, Anfangs- und Endzahl helfen beim Einordnen [[pkbkzs 2]]\n– Die Mitte findet man durch Knicken, Abmessen oder Rechnen [[pkbkzs 2]]\nStrategie\n– Immer wieder die Mitte zu bilden ist zuverlässig, aber je nach Zahl aufwendig [[pkbkzs 5]]\n– Leistungsstarke Kinder suchen geschicktere Hilfszahlen als die Mitte [[pkbkzs 5]]\nOrientierung im Zahlenraum\n– Ein gefestigtes Stellenwertverständnis ist Voraussetzung, um Beziehungen im Zahlenraum zu verstehen [[pkbormio 1]]\n– Zur Orientierung gehören Vorgänger und Nachfolger sowie Nachbarzahlen bis zum Hunderttausender [[pkbormio 1]]\nTypische Schwierigkeiten\n– Manche ordnen nur nach den Ziffern und beachten den Stellenwert nicht [[pkbor1000 6]]\n– Skalierung, Anfangs- und Endwert des Strahls sind oft unklar [[pkbormio 2]]",
   "lernvoraussetzungen": "Die Kinder lesen und schreiben Zahlen bis 1 000 000, kennen die Stellenwerttafel und haben im Zahlenraum bis 1000 schon mit dem Zahlenstrahl gearbeitet.",
   "lv": {
    "vw": [
@@ -348,7 +376,7 @@
      "art": "sprache"
     },
     {
-     "t": "Schnur und Karten vor der Stunde aufhängen",
+     "t": "Schnur spannen, Karten und Streifen vor der Stunde bereitlegen",
      "art": "orga"
     }
    ],
@@ -360,7 +388,134 @@
    "Der Schüler kann am leeren Zahlenstrahl möglichst genau Zahlen bis 1 000 000 einordnen.",
    "Der Schüler kann mit den Wörtern Mitte, Hilfszahl, näher an nachvollziehbar die Lage einer Zahl begründen.",
    "Der Schüler kann in Partnerarbeit rücksichtsvoll den Vorschlag eines anderen Kindes prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche Zahl hängt hier?",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Hängt an die Leine von 600 000 bis 800 000 eine Klammer ohne Karte, etwa bei drei Vierteln der Schnur: „Welche Zahl könnte hier hängen? Begründet mit der Mitte.“\nVerschiebt die Klammer ein Stück nach rechts und fragt: „Was ändert sich?“",
+   "kinder": "Schätzen zu zweit und begründen: „Das ist die Mitte zwischen 700 000 und 800 000, also etwa 750 000.“\nPassen die Zahl an: „Jetzt ist sie größer, vielleicht 760 000.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zahlenleine, 1 Wäscheklammer ohne Karte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Reflexion früh beginnen kann. Die Kinder denken jetzt umgekehrt vom Platz zur Zahl und merken, dass am leeren Strahl nur eine ungefähre Angabe möglich ist."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlenkarten für die Leine",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "400 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "500 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "600 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "700 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "730 500",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "750 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "775 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "795 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "800 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 Million",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Wortspeicher",
+    "art": "text",
+    "text": "Immer die Mitte\n600 000          700 000          800 000\n                 700 000   750 000   800 000\n                 700 000   725 000   750 000\n                 725 000   737 500   750 000\n730 500 liegt knapp rechts von 725 000.\n\nWortspeicher: die Mitte, die Hilfszahl, näher an, zwischen, links von, rechts von\nSatzanfang: „795 000 liegt näher an …, weil …“"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Zahlenkarten für die Leine drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Je Paar 2 Papierstreifen von 40 cm zuschneiden und die Enden mit 600 000 und 800 000 beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Forscherblatt und Übungsblatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Schnur so spannen, dass alle vom Halbkreis aus die Karten sehen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "An 730 500 zwischen 600 000 und 800 000 lernen die Kinder, wie man die Lage jeder Zahl eingrenzt: Abschnitt halbieren, die passende Hälfte wählen, wieder halbieren. Das Verfahren trägt auf jedem Strahl mit bekannten Enden, gleich wie groß die Zahlen sind. Die falsch gehängte 795 000 zeigt zugleich seine Grenze, denn hier führt eine nahe runde Zahl schneller ans Ziel.",
+   "gegenwart": "Viertklässler lesen Skalen, die nur wenige Zahlen zeigen: den Ladebalken am Bildschirm, das Maßband, die Zeitleiste im Sachunterricht. Sie müssen dort oft entscheiden, ob etwas eher am Anfang, in der Mitte oder kurz vor dem Ende liegt. Sechsstellige Zahlen begegnen ihnen als Einwohnerzahlen oder Preise, ohne dass sie deren Lage sofort spüren.",
+   "zukunft": "Das Eingrenzen durch Halbieren wird später beim Runden gebraucht, wo die Mitte zwischen zwei Nachbarzahlen über Auf oder Ab entscheidet. In weiterführenden Schulen kehrt derselbe Strahl mit Dezimalzahlen wieder, bei denen man zwischen zwei Strichen erneut hineinzoomt. Wer jetzt Abstände statt Ziffern vergleicht, liest auch Achsen in Diagrammen sicherer.",
+   "struktur": "Die Lage einer Zahl hängt von den beiden Enden des Abschnitts ab: Dieselbe Zahl 750 000 liegt zwischen 700 000 und 800 000 in der Mitte, zwischen 600 000 und 800 000 aber bei drei Vierteln. Gleiche Abstände auf der Leine bedeuten gleiche Unterschiede der Zahlen. Jede neue Mitte macht den Suchbereich halb so lang, deshalb rückt die Hilfszahl immer näher an die gesuchte Zahl.",
+   "zugang": "Die Karte 795 000 hängt sichtbar falsch nah bei 600 000, obwohl niemand etwas dazu sagt. Am 40 Zentimeter langen Streifen wird die Mitte zu etwas, das man falten und mit den Fingern nachprüfen kann. Die Zahl an der Falte muss dann gerechnet werden, so greifen Handlung und Rechnung ineinander.",
+   "reduktion": "Es geht nur um die Lage, nicht um das Schreiben von Zahlwörtern, das Runden oder das Rechnen mit den Zahlen. Alle Mitten sind volle Fünfhunderter oder gröber, damit das Halbieren im Kopf gelingt. 730 500 wird nicht punktgenau, sondern knapp rechts von 725 000 eingetragen. Das ist richtig, weil am leeren Strahl jede Lage nur ungefähr angegeben werden kann.",
+   "methodik": "Die Stunde beginnt mit einem fremden Fehler, damit die Kinder widersprechen können, ohne selbst bloßgestellt zu sein. Geknickt wird zu zweit, weil eines die Falte hält und das andere rechnet und schreibt. Die Leine statt eines Tafelbildes erlaubt, eine Karte zu verschieben und den Platz noch einmal zu verhandeln.",
+   "diff": "Alle knicken, beschriften Mitten und begründen eine Lage. Die Basis schreibt die Endzahlen in die Stellenwerttafel, endet bei 725 000 und bekommt beschriftete Hunderttausender. Erweitert halbiert bis 737 500, sucht kürzere Wege und spielt das Zahlenrätsel. Die Lehrkraft entscheidet an der ersten Falte: Wer die Mitte von 700 000 und 800 000 nicht nennen kann, bekommt die Stellenwerttafel.",
+   "schwierig": "Manche Kinder nennen als Mitte von 700 000 und 750 000 die Zahl 705 000 oder 752 000; dann wird der Unterschied 50 000 halbiert und zum Anfang addiert. Andere legen beim zweiten Knick wieder die äußeren Enden aufeinander und finden dieselbe Falte; die Lehrkraft lässt sie zuerst mit zwei Fingern den neuen Abschnitt zeigen. Wird nur nach der ersten Ziffer gehängt, hilft die Frage, wie viel bis zur nächsten runden Zahl fehlt."
+  }
  },
  "blaetter": [
   {
@@ -374,12 +529,12 @@
    },
    "bs": [
     {
-     "anw": "Knicke, halbiere und rechne: Welche Zahl liegt in der Mitte?",
+     "anw": "Knicke und rechne: Welche Zahl liegt in der Mitte?",
      "von": 600000,
      "bis": 800000,
      "schritt": 50000,
      "beschr": 4,
-     "anzahl": 3,
+     "anzahl": 4,
      "modus": "mitte",
      "typ": "zahlenstrahl",
      "marken": [],
@@ -395,11 +550,15 @@
       [
        700000,
        750000
+      ],
+      [
+       725000,
+       750000
       ]
      ]
     },
     {
-     "anw": "Zoome hinein: Trage 730 500 in diesen Abschnitt ein.",
+     "anw": "Trage 730 500 in diesen Abschnitt ein.",
      "von": 700000,
      "bis": 750000,
      "schritt": 25000,
@@ -412,18 +571,26 @@
      ]
     },
     {
-     "anw": "Erkläre: Wie findest du den Platz einer großen Zahl?",
-     "loesung": "Ich bilde immer wieder die Mitte zwischen zwei Zahlen, bis die gesuchte Zahl ganz nah ist.",
+     "anw": "Zwischen welchen zwei Mitten liegt 730 500? Woran siehst du das?",
+     "loesung": "Zwischen 725 000 und 737 500. 730 500 ist größer als 725 000 und kleiner als 737 500.",
      "niveau": 0,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Für Schnelle: 795 000 zwischen 600 000 und 800 000. Geht es schneller als mit der Mitte?",
+     "typ": "aufgabe",
+     "anw": "Erkläre: Wie findest du den Platz einer großen Zahl?",
+     "loesung": "Ich bilde immer wieder die Mitte zwischen zwei Zahlen, bis die gesuchte Zahl ganz nah ist.",
+     "niveau": 0,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "anw": "Für Schnelle: 795 000 liegt zwischen 600 000 und 800 000. Geht es schneller als mit der Mitte?",
      "loesung": "Ja. 800 000 minus 5 000 ist 795 000, also liegt die Zahl ganz knapp vor 800 000.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -440,7 +607,7 @@
    },
    "bs": [
     {
-     "anw": "Trage die Zahlen ein.",
+     "anw": "Trage die Zahlen ein. An welchem Strich hast du dich orientiert?",
      "von": 0,
      "bis": 1000000,
      "schritt": 100000,
@@ -472,47 +639,20 @@
      "niveau": 2
     },
     {
-     "anw": "240 000 wurde ganz nah bei 300 000 eingetragen (Strahl von 200 000 bis 300 000). Kann das stimmen? Begründe.",
+     "anw": "Ein Kind hat 240 000 ganz nah bei 300 000 eingetragen. Der Strahl geht von 200 000 bis 300 000. Kann das stimmen? Begründe.",
      "loesung": "Nein. Die Mitte ist 250 000. 240 000 liegt knapp links von der Mitte, nicht bei 300 000.",
      "niveau": 3,
-     "z": 3,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Denke dir eine Zahl zwischen 100 000 und 200 000. Dein Nachbarkind findet sie mit Fragen nach der Mitte.",
+     "anw": "Denke dir eine Zahl zwischen 100 000 und 200 000. Dein Nachbarkind findet sie mit Fragen nach der Mitte. Schreibt die Fragen auf.",
      "loesung": "Eigene Lösung. Gute Frage: Ist die Zahl größer als 150 000?",
      "niveau": 3,
-     "z": 2,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
-    }
-   ]
-  },
-  {
-   "id": "b3",
-   "name": "Karten für die Zahlenleine",
-   "s": {
-    "titel": "Karten für die Zahlenleine",
-    "groesse": 16,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "seitenzahl": false,
-    "klasse": "4",
-    "lin": "4"
-   },
-   "bs": [
-    {
-     "woerter": "0, 400 000, 500 000, 600 000, 700 000, 730 500, 750 000, 775 000, 795 000, 800 000, 1 000 000",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 3,
-     "typ": "wortkarten"
     }
    ]
   }

@@ -13,8 +13,8 @@
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "die Sinnesleistungen mit Hilfe von Versuchen wahrnehmen und beschreiben"
+    "id": "th26-s-1",
+    "t": "die Leistungsfähigkeit der menschlichen Sinne anhand von Versuchen erfahren und deren Bedeutung erfassen."
    }
   },
   "kinderziel": "Heute finde ich mit Augen, Nase, Fingern und Zunge heraus, wer alles zur Milchfamilie gehört.",
@@ -138,7 +138,7 @@
      "art": "diff"
     },
     {
-     "t": "Wer nichts davon essen darf oder will, untersucht mit Augen und Nase und legt das Familienbild mit",
+     "t": "Wer nichts davon essen darf oder will, untersucht mit den Augen und legt das Familienbild mit",
      "art": "diff"
     },
     {
@@ -222,7 +222,7 @@
      2,
      4
     ],
-    "lehrer": "Legt auf jeden Tisch die fünf Bildkarten.\nStellt je Tisch ein Tablett hin und deckt nur eine Probe auf: erst Milch, dann Joghurt, Quark, Käse, Butter auf Brot.\nFührt jede Probe mit den Sinneskarten: „Schau. Rieche. Tippe mit dem Löffel oder Finger. Jetzt koste.“\nFragt nach jeder Probe: „Welches Wort passt?“ und hebt die Wortkarte mit Geste: weich, fest, cremig, sauer, mild.\nSagt: „Von jeder Probe bleibt ein kleiner Rest.“",
+    "lehrer": "Legt auf jeden Tisch die fünf Bildkarten.\nStellt je Tisch ein Tablett hin und deckt nur eine Probe auf: erst Milch, dann Joghurt, Quark, Käse, Butter auf Brot.\nFührt jede Probe mit den Sinneskarten: „Schau. Rieche. Tippe mit dem Löffel oder Finger. Jetzt koste.“\nFragt nach jeder Probe: „Welches Wort passt?“ und hebt die Wortkarte mit Geste: weich (Finger drücken sanft), fest (Faust), cremig (über den Handrücken streichen), sauer (Mund spitzen), mild (Hand auf den Bauch).\nSagt: „Von jeder Probe bleibt ein kleiner Rest.“",
     "kinder": "Untersuchen die Probe in der Reihenfolge der Karten.\nSprechen zum Beispiel: „Der Quark ist weich“, „Der Joghurt ist sauer“, „Der Käse ist fest“, und machen die Geste.\nLassen einen Rest für das Rätsel.",
     "medien": [
      {
@@ -443,34 +443,34 @@
    },
    {
     "id": "k2",
-    "name": "Wortkarten mit Geste",
+    "name": "Wortkarten",
     "art": "karten",
     "gr": "gross",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "weich (Finger drücken sanft)",
+      "v": "weich",
       "r": "",
       "bild": "zeichen:fuehlen"
      },
      {
-      "v": "fest (Faust)",
+      "v": "fest",
       "r": "",
       "bild": "zeichen:klopfen"
      },
      {
-      "v": "cremig (über den Handrücken streichen)",
+      "v": "cremig",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30q14-16 28 0t28 0 28 0 16 0'/><path d='M10 52q14-16 28 0t28 0 28 0 16 0'/></svg>"
      },
      {
-      "v": "sauer (Mund spitzen)",
+      "v": "sauer",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 40q14-28 46-28t46 28q-14 28-46 28T14 40z'/><path d='M14 40H6M106 40h8M40 40h40M60 22v36'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32q8-20 26-20t26 20q-8 20-26 20T6 32z'/><path d='M2 32h4M58 32h4M20 26q4-6 10-7'/></svg>"
      },
      {
-      "v": "mild (Hand auf den Bauch)",
+      "v": "mild",
       "r": "",
       "bild": "zeichen:gut"
      }
@@ -533,7 +533,7 @@
    }
   ],
   "material": "12 bis 15 leere Verpackungen, 1 Milchflasche, 1 Flasche Apfelsaft, 24 Muggelsteine, Kamera\nFür 24 Kinder: 1 l Milch, 500 g Naturjoghurt, 500 g Speisequark, 250 g Schnittkäse, 250 g Butter, 6 Scheiben Brot, Alternativen für Kinder mit Unverträglichkeit\n6 Tabletts, 24 Teller, 72 kleine Löffel, 24 Becherchen, Seife, Papiertücher, Wischlappen",
-  "notizen": "Plan B\n– Kein Lebensmitteleinkauf möglich: nur Milch, Joghurt und Käse probieren, Butter und Quark an der Verpackung besprechen.\n– Unruhe beim Probieren: Tablett zudecken, erst weiter, wenn alle die Regel zeigen.\nErwartetes Ergebnis\n– Alle fünf Proben gehören zur Milchfamilie, der Apfelsaft ist Gast.\nSicherheit\n– Nur Proben, die laut Elternrückmeldung erlaubt sind; Alternative mit eigenem Teller und Namen. Hände waschen, jedes Kind nur vom eigenen Teller, niemand füttert. Reste nach der Stunde entsorgen, Gekühltes nicht zurückstellen.\nOrganisation\n– Die Bildkarten aus k4 liegen auf den Tischen neben den Proben.",
+  "notizen": "Plan B\n– Kein Lebensmitteleinkauf möglich: nur Milch, Joghurt und Käse probieren, Butter und Quark an der Verpackung besprechen.\n– Unruhe beim Probieren: Tablett zudecken, erst weiter, wenn alle die Regel zeigen.\nErwartetes Ergebnis\n– Alle fünf Proben gehören zur Milchfamilie, der Apfelsaft ist Gast.\nSicherheit\n– Nur Proben, die laut Elternrückmeldung erlaubt sind; Alternative mit eigenem Teller und Namen. Hände waschen, jedes Kind nur vom eigenen Teller, niemand füttert. Reste nach der Stunde entsorgen, Gekühltes nicht zurückstellen.\nOrganisation\n– Die Bildkarten der fünf Proben liegen auf den Tischen.\n– Kinder mit Milcheiweißallergie fassen die Milchproben nicht an. Sie schauen, riechen mit Abstand und legen die Verpackungen.",
   "dida": {
    "exemplar": "An der Milch erleben die Kinder, dass ein einziger Rohstoff durch Verarbeitung sehr verschiedene Lebensmittel ergibt. Dieses Muster kehrt bei Getreide, Äpfeln oder Kartoffeln wieder. Wer es kennt, fragt bei einem Lebensmittel, woraus es gemacht ist, und urteilt nicht nur nach dem Aussehen.",
    "gegenwart": "Joghurt, Käse und Butterbrot liegen in vielen Brotdosen, oft unter Namen aus der Werbung. Sechsjährige wissen selten, dass dahinter dieselbe Milch steht. Sie haben klare Vorlieben und reagieren auf Fremdes schnell mit Ablehnung, woran sich faires Probieren üben lässt.",

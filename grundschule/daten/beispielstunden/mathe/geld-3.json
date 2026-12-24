@@ -127,7 +127,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Baut einen Tisch als Kiosk auf und spielt die Szene mit einer Kundin.\nFragt: „Darf die Kundin so gehen? Wie könnt ihr das prüfen?“\nSammelt Prüfwege, ohne einen auszuwählen.\nLegt 3,60 € und das Rückgeld nebeneinander: „Was müsste das zusammen sein?“",
+    "lehrer": "Baut einen Tisch als Kiosk auf und spielt die Szene mit einem Kind als Kundin.\nFragt: „Darf die Kundin so gehen? Wie könnt ihr das prüfen?“\nSammelt Prüfwege, ohne einen auszuwählen.\nLegt 3,60 € als Karte und das Rückgeld nebeneinander: „Was müsste beides zusammen sein?“\nNennt das Ziel: „Heute lernt ihr, an der Kasse richtig herauszugeben.“",
     "kinder": "Beobachten die Szene, eine Kundin bekommt das Geld.\nPrüfen im Kopf oder an den Fingern: „5 Euro minus 3 Euro 60.“ „Es fehlt etwas.“\nAntworten: „Zusammen müssten es 5 Euro sein.“",
     "medien": [
      {
@@ -176,7 +176,7 @@
       "name": "großes Vorführgeld an der Tafel"
      }
     ],
-    "kommentar": "Das Hinlegen macht sichtbar, dass die Münzen selbst das Rückgeld sind und die Zahlen nur die Zwischenstände. Die Verwechslung der beiden ist die häufigste Fehlerquelle."
+    "kommentar": "Beim Hinlegen sieht man: Die Münzen sind das Rückgeld, die genannten Beträge sind nur Zwischenstände. Werden beide verwechselt, stimmt das Rückgeld nicht."
    },
    {
     "phase": "Unser Kiosk öffnet",
@@ -193,7 +193,7 @@
      1,
      2
     ],
-    "lehrer": "Bildet 8 Dreierteams und gibt Kassenkasten, Rollenkarten, Warenkarten und je Team eine Münzstraße aus.\nSpielt einen Verkauf mit einem Team vor. Regel: Nach jedem Verkauf wandern die Rollenkarten weiter, das Geld zurück an seinen Platz.\nGeht herum und hört auf die Zwischenstände. Fragt bei Fehlern: „Bei welchem Betrag bist du gerade?“",
+    "lehrer": "Bildet 8 Dreierteams: 4 Basisteams, 4 Erweitertteams. Gibt Kassenkasten, Rollenkarten und Warenkarten aus, den Basisteams auch die Münzstraße.\nSpielt mit einem Team einen Verkauf vor. Regel: Nach jedem Verkauf wandern die Rollenkarten weiter, das Geld kommt zurück an seinen Platz.\nGeht herum und hört auf die Zwischenstände. Fragt bei Fehlern: „Bei welchem Betrag bist du gerade?“",
     "kinder": "Spielen Verkäufe: Kunde liest und bezahlt, Kasse zählt laut hoch, Prüfung zählt nach und zeigt Daumen.\nStimmt es nicht, legt die Kasse noch einmal, die Prüfung hilft erst beim zweiten Versuch.\nWer alle sechs Karten geschafft hat, mischt und spielt noch einmal, Basisteams dann ohne Münzstraße.",
     "medien": [
      {
@@ -214,11 +214,11 @@
      {
       "typ": "karten",
       "ref": "k6",
-      "name": "Lösungen für die Lehrkraft"
+      "name": "Lösungen"
      },
      {
       "typ": "frei",
-      "name": "8 Kassenkästen mit Spielgeld, 8 Münzstraßen"
+      "name": "8 Kassenkästen mit Spielgeld, 4 Münzstraßen"
      },
      {
       "typ": "werkz",
@@ -260,7 +260,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Ruft Zwischenstände: „Ich bin bei 80 Cent, wie viel bis 1 Euro?“\nDie Kinder antworten mit Sprüngen: je 10 Cent ein Sprung auf der Stelle. Dann: „1,70 € bis 2 €“, „90 Cent bis 1 €“, „60 Cent bis 1 €“.",
+    "lehrer": "Ruft Zwischenstände: „Ich bin bei 80 Cent, wie viel bis 1 Euro?“\nLässt mit Sprüngen antworten: je 10 Cent ein Sprung auf der Stelle. Dann: „1,70 € bis 2 €“, „90 Cent bis 1 €“, „60 Cent bis 1 €“.",
     "kinder": "Springen und zählen mit: bei 80 Cent zweimal, bei 1,70 € dreimal, bei 90 Cent einmal, bei 60 Cent viermal.",
     "medien": [
      {
@@ -268,7 +268,7 @@
       "name": "freie Fläche neben den Tischen"
      }
     ],
-    "kommentar": "Nach langem Sitzen gibt es Bewegung, und das Ergänzen zum vollen Euro wird nebenbei geübt."
+    "kommentar": "Nach langem Sitzen kommt Bewegung in die Klasse. Das Ergänzen zum vollen Euro wird dabei ohne Münzen geübt."
    },
    {
     "phase": "Stoßzeit am Kiosk",
@@ -285,17 +285,27 @@
      1,
      2
     ],
-    "lehrer": "Sagt: „Große Pause, alle kaufen zwei Dinge auf einmal und haben nur einen 10-Euro-Schein.“\nLegt je Team die passenden Stoßzeitkarten aus.\nFragt Teams: „Was rechnet ihr zuerst?“",
-    "kinder": "Addieren erst die beiden Preise, legen die Summe als Zettel in die Münzstraße und zählen dann bis 10 € hoch.\nWechseln die Rollen nach jedem Verkauf.\nPrüfen die Summe und das Rückgeld.",
+    "lehrer": "Sagt: „Große Pause am Kiosk: Alle kaufen zwei Dinge auf einmal und haben nur einen 10-Euro-Schein.“\nLegt je Team die passenden drei Stoßzeitkarten aus.\nFragt Teams: „Was rechnet ihr zuerst?“\nGibt Erweitertteams nach drei Verkäufen die Karten mit den fehlenden Münzen.",
+    "kinder": "Addieren erst die beiden Preise, schreiben die Summe auf einen Zettel und zählen dann bis 10 € hoch.\nWechseln die Rollen nach jedem Verkauf, jedes Kind ist einmal an der Kasse.\nPrüfen Summe und Rückgeld.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Stoßzeit und Kasse leer"
+      "name": "Stoßzeitkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Stoßzeitkarten Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
      },
      {
       "typ": "frei",
-      "name": "Kassenkästen mit 5-Euro-Schein und 10-Euro-Schein, Notizzettel"
+      "name": "Kassenkästen, je Team 10-Euro-Schein und Notizzettel, für die Basis die Münzstraße"
      },
      {
       "typ": "werkz",
@@ -309,18 +319,18 @@
      "Rechnet zuerst die Summe, dann gebt ihr auf 10 € heraus.",
      "Im Dreierteam",
      "Zettel für die Summe, Münzstraße",
-     "Fertig, wenn beide Stoßzeitkarten verkauft sind.",
+     "Fertig, wenn alle drei Stoßzeitkarten verkauft sind.",
      "Prüfung zählt nach",
      "Stoßzeit mit zwei Waren"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Karten Stoßzeit A mit Münzstraße. Die Summe ist eine Zahl mit 0 oder 50 Cent."
+      "t": "Stoßzeitkarten A mit Münzstraße. Die Summen sind volle Euro oder halbe Euro."
      },
      {
       "n": "Erweitert",
-      "t": "Karten Stoßzeit B, danach ziehen die Kinder eine Karte „Münzen aus“ und geben mit möglichst wenigen Münzen heraus."
+      "t": "Stoßzeitkarten B, danach die Karten „Münzen aus“: dasselbe Rückgeld noch einmal mit anderen Münzen legen."
      }
     ]
    },
@@ -374,7 +384,7 @@
      {
       "typ": "karten",
       "ref": "k7",
-      "name": "Tafelbild"
+      "name": "Tafelbild mit Satzanfängen"
      },
      {
       "typ": "frei",
@@ -417,20 +427,25 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Was war an der Kasse leicht, was knifflig?“\nLiest eine Team-Anleitung vor: „Fehlt ein Schritt?“\nVerteilt Zettel: „Preis 2,40 €, bezahlt mit 5 €. Schreibe deine Schritte.“ (2,40 € + 60 ct = 3 €, + 2 € = 5 €, zurück 2,60 €)",
+    "lehrer": "Fragt: „Was war an der Kasse leicht, was knifflig?“\nLiest eine Team-Anleitung vor: „Fehlt ein Schritt?“\nVerteilt Zettel: „Der Preis ist 2,40 €. Die Kundin gibt 5 €. Schreibe deine Schritte.“ (2,40 € + 60 ct = 3 €, + 2 € = 5 €, zurück 2,60 €)",
     "kinder": "Nennen Stolperstellen, zum Beispiel „Ich habe die Münzen vergessen zusammenzuzählen“.\nPrüfen die vorgelesene Anleitung.\nSchreiben allein ihre Schritte und geben den Zettel ab.",
     "medien": [
      {
       "typ": "frei",
       "name": "je Kind 1 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Der Zettel zeigt, wer das Ergänzen allein kann und wer noch die Münzstraße braucht."
    }
   ],
-  "material": "8 Kassenkästen (je Team) mit Spielgeld für die Kasse: 4 mal 2 €, 4 mal 1 €, 4 mal 50 ct, 6 mal 20 ct, 6 mal 10 ct, 4 mal 5 ct, 1 Schein 5 €\nJe Team für den Kunden: 1-Euro-Münze, 2-Euro-Münze, 5-Euro-Schein, 10-Euro-Schein\nJe Team eine Münzstraße (A4 quer mit drei Kästen „Preis“, „voller Euro“, „bezahlt“)\nKiosktisch mit Malbuch, großes Vorführgeld, Notizzettel, 8 halbe A4-Blätter, je Kind 2 Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Rückgeld entsteht beim Ergänzen vom Preis zum gegebenen Geld. Die hingelegten Münzen zusammen sind das Ergebnis.\n– Die Zwischenstände werden laut gesprochen, die Münzwerte gelegt. So bleiben Stand und Betrag getrennt.\n– Komma nicht als „Euro Komma Cent“ erklären, sondern beim Schreiben immer zwei Stellen setzen.\nDifferenzierung\n– Basis: Preise in 10-Cent-Schritten und Münzstraße. Erweitert: Preise mit 5 Cent, möglichst wenige Münzen, fehlende Münzsorte.\n– Alle übernehmen alle drei Rollen.\nWenn die Zeit knapp wird\n– Stoßzeit nur mit einer Karte, die Anleitung mündlich im Team erzählen.\nFrüh fertig\n– Eigene Warenkarte erfinden und dem Nachbarteam verkaufen.",
-  "sachanalyse": "Herausgeben\n– Rückgeld als Differenz von gezahltem Betrag und Preis zu begreifen, setzt Geldwertverständnis und Rechnen voraus [[gafner18 179, 184]]\n– Manche jungen Kinder sehen beim Bezahlen vor allem das Geschehen, das Wechselgeld erschließen sie noch nicht [[gafner18 179, 184]]\n– Im Klassenladen können Kinder Geld ausgeben, wechseln und Rückgeld überprüfen und dabei Anzahl und Wert unterscheiden [[pkepkgvm]]\n– Einkaufssituationen nachzuspielen, umfasst Geld wechseln und Gesamtpreise überschlagen [[pkdwrechnen]]\nMünzen und Schreibweise\n– Es gibt acht Euro-Münzen vom 1-Cent-Stück bis zum 2-Euro-Stück [[ezbbm]]\n– Im Zahlungsverkehr ist 1 Cent die kleinste Geldeinheit [[pkemige1]]\n– Das Wechseln von Beträgen trägt die Größenvorstellung zu Geld mit [[pkemige2]]\n– Bei Euro stehen nach dem Komma immer zwei Stellen: erst die 10 Cent, dann die Cent [[pwb 175]]\n– Die Sprechweise „zwei Euro dreiundvierzig“ kann die falsche Vorstellung stützen, das Komma trenne nur Euro und Cent [[pwb 183]]",
+  "material": "8 Kassenkästen (je Team) mit Spielgeld: 4 mal 2 €, 4 mal 1 €, 4 mal 50 ct, 6 mal 20 ct, 6 mal 10 ct, 4 mal 5 ct, 1 Schein 5 €\nJe Team für die Kundschaft: 1-Euro-Münze, 2-Euro-Münze, 5-Euro-Schein, 10-Euro-Schein\n4 Münzstraßen (A4 quer mit drei Kästen „Preis“, „voller Euro“, „gegeben“)\nKiosktisch mit Malbuch, großes Vorführgeld, Notizzettel, 8 halbe A4-Blätter, je Kind 2 Zettel",
+  "notizen": "Organisation\n– Zwischenstände laut sprechen, die Münzen legen. So bleiben Stand und Betrag getrennt.\n– Beim Schreiben immer zwei Stellen nach dem Komma.\nErwartete Ergebnisse\n– Alle Rückgelder stehen auf dem Lösungsblatt.\nFrüh fertig\n– Eigene Warenkarte erfinden und dem Nachbarteam verkaufen.\nPlan B\n– Zeit knapp: in der Stoßzeit nur eine Karte je Team, die Anleitung mündlich erzählen.",
+  "sachanalyse": "Herausgeben\n– Rückgeld als Differenz von gezahltem Betrag und Preis zu begreifen, setzt Geldwertverständnis und Rechnen voraus [[gafner18 179, 184]]\n– Viele Erst- und Zweitklässler nehmen beim Bezahlen vor allem das sichtbare Geschehen wahr, das Wechselgeld erschließen sie noch nicht [[gafner18 179, 184]]\n– Im Klassenladen können Kinder Geld ausgeben, wechseln und Rückgeld überprüfen und dabei Anzahl und Wert unterscheiden [[pkepkgvm]]\n– Einkaufssituationen nachzuspielen, umfasst Geld wechseln und Gesamtpreise überschlagen [[pkdwrechnen]]\nMünzen und Schreibweise\n– Es gibt acht Euro-Münzen vom 1-Cent-Stück bis zum 2-Euro-Stück [[ezbbm]]\n– Im Zahlungsverkehr ist 1 Cent die kleinste Geldeinheit [[pkemige1]]\n– Das Wechseln von Beträgen trägt die Größenvorstellung zu Geld mit [[pkemige2]]\n– Bei Euro stehen nach dem Komma immer zwei Stellen: erst die 10 Cent, dann die Cent [[pwb 175]]\n– Die Sprechweise „zwei Euro dreiundvierzig“ kann die falsche Vorstellung stützen, das Komma trenne nur Euro und Cent [[pwb 183]]",
   "lernvoraussetzungen": "Die Kinder kennen Münzen und Scheine, rechnen im Zahlenraum bis 100 sicher und können Cent und Euro lesen. Vom Preis zum gegebenen Geld zu ergänzen, ist neu oder noch unsicher.",
   "lv": {
    "vw": [
@@ -497,11 +512,11 @@
     "tage": 2
    },
    {
-    "t": "Warenkarten, Rollenkarten und Stoßzeitkarten drucken und schneiden",
+    "t": "Waren-, Rollen- und Stoßzeitkarten drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "8 Münzstraßen auf A4 quer zeichnen",
+    "t": "4 Münzstraßen auf A4 quer zeichnen",
     "tage": 1
    },
    {
@@ -519,32 +534,32 @@
     "saetze": 4,
     "liste": [
      {
-      "v": "Apfel 60 ct. Du zahlst mit 1 €.",
+      "v": "Apfel\n60 ct\nDu gibst: 1 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Radiergummi 80 ct. Du zahlst mit 2 €.",
+      "v": "Radiergummi\n80 ct\nDu gibst: 2 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Sticker 90 ct. Du zahlst mit 2 €.",
+      "v": "Sticker\n90 ct\nDu gibst: 2 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Stift 1,30 €. Du zahlst mit 2 €.",
+      "v": "Stift\n1,30 €\nDu gibst: 2 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Käsebrötchen 1,50 €. Du zahlst mit 5 €.",
+      "v": "Brötchen\n1,50 €\nDu gibst: 5 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Saft 1,70 €. Du zahlst mit 5 €.",
+      "v": "Saft\n1,70 €\nDu gibst: 5 €",
       "r": "",
       "bild": ""
      }
@@ -559,32 +574,32 @@
     "saetze": 4,
     "liste": [
      {
-      "v": "Joghurt 65 ct. Du zahlst mit 2 €.",
+      "v": "Joghurt\n65 ct\nDu gibst: 2 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Brezel 85 ct. Du zahlst mit 5 €.",
+      "v": "Brezel\n85 ct\nDu gibst: 5 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Lineal 1,15 €. Du zahlst mit 2 €.",
+      "v": "Lineal\n1,15 €\nDu gibst: 2 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Heft 1,35 €. Du zahlst mit 5 €.",
+      "v": "Heft\n1,35 €\nDu gibst: 5 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Muffin 1,45 €. Du zahlst mit 5 €.",
+      "v": "Muffin\n1,45 €\nDu gibst: 5 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Comicheft 2,75 €. Du zahlst mit 5 €.",
+      "v": "Comicheft\n2,75 €\nDu gibst: 5 €",
       "r": "",
       "bild": ""
      }
@@ -599,17 +614,17 @@
     "saetze": 8,
     "liste": [
      {
-      "v": "Kunde: Lies die Karte vor und gib das Geld.",
+      "v": "Kunde\nliest vor und zahlt",
       "r": "",
       "bild": "zeichen:sprechen"
      },
      {
-      "v": "Kasse: Zähle vom Preis hoch und lege jede Münze laut hin.",
+      "v": "Kasse\nzählt vom Preis hoch",
       "r": "",
       "bild": "zeichen:holen"
      },
      {
-      "v": "Prüfung: Zähle vom Preis mit dem Rückgeld nach. Kommst du beim bezahlten Betrag an?",
+      "v": "Prüfung\nzählt nach",
       "r": "",
       "bild": "zeichen:lupe"
      }
@@ -617,39 +632,59 @@
    },
    {
     "id": "k4",
-    "name": "Stoßzeit und Kasse leer",
+    "name": "Stoßzeitkarten Basis",
     "art": "karten",
     "gr": "mittel",
-    "stufe": "",
+    "stufe": "basis",
     "saetze": 4,
     "liste": [
      {
-      "v": "A: Apfel 60 ct und Sticker 90 ct. Du zahlst mit 10 €.",
+      "v": "Apfel 60 ct\nSticker 90 ct\nDu gibst: 10 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "A: Saft 1,70 € und Stift 1,30 €. Du zahlst mit 10 €.",
+      "v": "Saft 1,70 €\nStift 1,30 €\nDu gibst: 10 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "B: Heft 1,35 € und Brezel 85 ct. Du zahlst mit 10 €.",
+      "v": "Radiergummi 80 ct\nSaft 1,70 €\nDu gibst: 10 €",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k9",
+    "name": "Stoßzeitkarten Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Heft 1,35 €\nBrezel 85 ct\nDu gibst: 10 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "B: Muffin 1,45 € und Comicheft 2,75 €. Du zahlst mit 10 €.",
+      "v": "Muffin 1,45 €\nComicheft 2,75 €\nDu gibst: 10 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "B: Die 50-ct-Münzen sind aus! Gib mit möglichst wenigen Münzen heraus.",
+      "v": "Joghurt 65 ct\nMuffin 1,45 €\nDu gibst: 10 €",
       "r": "",
       "bild": ""
      },
      {
-      "v": "B: Die 20-ct-Münzen sind aus! Gib mit möglichst wenigen Münzen heraus.",
+      "v": "Ohne 50 ct!\nLegt das letzte\nRückgeld neu.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ohne 20 ct!\nLegt das letzte\nRückgeld neu.",
       "r": "",
       "bild": ""
      }
@@ -665,13 +700,13 @@
     "id": "k6",
     "name": "Lösungen für die Lehrkraft",
     "art": "text",
-    "text": "Basis: Apfel 40 ct · Radiergummi 1,20 € · Sticker 1,10 € · Stift 70 ct · Käsebrötchen 3,50 € · Saft 3,30 €\nErweitert: Joghurt 1,35 € · Brezel 4,15 € · Lineal 85 ct · Heft 3,65 € · Muffin 3,55 € · Comicheft 2,25 €\nStoßzeit A: 1,50 €, zurück 8,50 € · 3,00 €, zurück 7,00 €\nStoßzeit B: 2,20 €, zurück 7,80 € · 4,20 €, zurück 5,80 €\nOhne 50 ct, zum Beispiel 7,80 €: 5 € + 2 € + 20 ct + 20 ct + 20 ct + 20 ct (6 Stücke)\nOhne 20 ct, zum Beispiel 5,80 €: 5 € + 50 ct + 10 ct + 10 ct + 10 ct (5 Stücke)"
+    "text": "Basis: Apfel 40 ct · Radiergummi 1,20 € · Sticker 1,10 € · Stift 70 ct · Brötchen 3,50 € · Saft 3,30 €\nErweitert: Joghurt 1,35 € · Brezel 4,15 € · Lineal 85 ct · Heft 3,65 € · Muffin 3,55 € · Comicheft 2,25 €\n\nStoßzeit A: 1,50 €, zurück 8,50 € · 3,00 €, zurück 7,00 € · 2,50 €, zurück 7,50 €\nStoßzeit B: 2,20 €, zurück 7,80 € · 4,20 €, zurück 5,80 € · 2,10 €, zurück 7,90 €\n\nOhne 50 ct: 7,80 € = 5 € + 2 € + vier mal 20 ct\n5,80 € = 5 € + vier mal 20 ct\n7,90 € = 5 € + 2 € + vier mal 20 ct + 10 ct\nOhne 20 ct: 7,80 € = 5 € + 2 € + 50 ct + drei mal 10 ct\n5,80 € = 5 € + 50 ct + drei mal 10 ct\n7,90 € = 5 € + 2 € + 50 ct + vier mal 10 ct\n\nReserve: 5,10 € bei 3,60 €: zurück 1,50 € (1 € und 50 ct)."
    },
    {
     "id": "k7",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Rückgeld: vom Preis hochzählen\n\n3,60 €  und 40 ct sind 4 €,  und 1 € sind 5 €\nZurück: 40 ct + 1 € = 1,40 €\n\n1. Erst bis zum nächsten vollen Euro.\n2. Dann in Euro bis zum bezahlten Geld.\n3. Alles Hingelegte zusammen ist das Rückgeld.\nProbe: Preis + Rückgeld = bezahlt"
+    "text": "Rückgeld: vom Preis hochzählen\n\n3,60 €  und 40 ct sind 4 €,  und 1 € sind 5 €\nZurück: 40 ct + 1 € = 1,40 €\n\n1. Erst bis zum nächsten vollen Euro.\n2. Dann in Euro bis zum gegebenen Geld.\n3. Alles Hingelegte zusammen ist das Rückgeld.\nProbe: Preis + Rückgeld = gegebenes Geld\n\nSatzanfänge: Ich bin bei … Ich lege … dazu.\nZuerst … Dann … Zurück gibt es …"
    },
    {
     "id": "k8",
@@ -685,7 +720,43 @@
    "Der Schüler kann in der Rolle der Prüfung durch Nachzählen ein herausgegebenes Rückgeld kontrollieren.",
    "Der Schüler kann an drei Kassenbeispielen mit einem Grund den geschickteren Rechenweg, Hochzählen oder Minusrechnen, auswählen.",
    "Der Schüler kann für eine neue Kassiererin in geordneten Schritten eine Anleitung zum Herausgeben mit einem eigenen Beispiel aufschreiben."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die schlaue Kundin",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Spielt die Kundin: Sie kauft für 3,60 € und gibt einen 5-Euro-Schein und 10 Cent dazu.\nFragt: „Warum legt sie 10 Cent dazu? Gebt ihr richtig heraus und vergleicht mit dem Rückgeld ohne die 10 Cent.“",
+   "kinder": "Zählen von 3,60 € bis 5,10 € hoch: 40 ct bis 4 €, 1 € bis 5 €, 10 ct bis 5,10 €.\nFassen 40 ct und 10 ct zusammen: zurück 1,50 €.\nVergleichen: Ohne die 10 Cent wären es 1,40 € in mindestens drei Stücken, mit ihnen sind es zwei Stücke, 1 € und 50 ct.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Kassenkasten, 5-Euro-Schein, 10-Cent-Münze"
+    }
+   ],
+   "kommentar": "Die Kinder sehen, dass kluges Bezahlen das Rückgeld vereinfacht. Lohnt sich, wenn die Stoßzeit früh geschafft ist. Für das Stundenziel wird sie nicht gebraucht."
+  },
+  "dida": {
+   "gegenwart": "Drittklässler kaufen beim Schulfest, am Bäckerstand oder im Freibad selbst ein. Ob das Rückgeld stimmt, nehmen viele einfach an. Am Klassenkiosk dürfen sie auf der anderen Seite stehen und dafür verantwortlich sein.",
+   "zukunft": "Das Ergänzen vom kleineren zum größeren Wert ist auch beim schriftlichen und halbschriftlichen Subtrahieren und bei Zeitspannen nützlich. Die Probe Preis plus Rückgeld führt das Prüfen durch die Umkehrrechnung ein. Am Verkaufsstand beim Schulfest brauchen die Kinder beides wieder.",
+   "struktur": "Preis, gegebenes Geld und Rückgeld hängen fest zusammen: Preis plus Rückgeld ergibt das Gegebene. Die hingelegten Münzen bilden zusammen das Rückgeld, die gesprochenen Zahlen sind Zwischenstände. Welche Münzen man nimmt, ändert den Betrag nicht, nur die Zahl der Stücke.",
+   "exemplar": "Der Kiosk steht für jede Kaufsituation, in der bar bezahlt wird. Das Hochzählen lässt sich auf jeden Preis und jeden Schein übertragen. Weil einmal Minusrechnen schneller ist, lernen die Kinder auch, ein Verfahren zu wählen.",
+   "zugang": "Ein offensichtlich falsches Rückgeld am Anfang ruft Widerspruch hervor. Die Rollen Kunde, Kasse und Prüfung geben jedem Kind sofort etwas zu tun, und die Münzstraße zeigt, wo man beim Zählen steht.",
+   "reduktion": "Gearbeitet wird mit Beträgen bis 10 € und Münzen ab 5 Cent. 1- und 2-Cent-Münzen, Kartenzahlung und Rabatte bleiben weg. Preise werden mit Komma geschrieben, aber nicht mit Komma gerechnet: Die Kinder denken in Euro und Cent, das ist sachlich richtig und vermeidet die Lesart „Komma trennt nur Euro und Cent“.",
+   "methodik": "Die Szene mit dem Fehler kommt vor der Erklärung, damit die Probe als Bedürfnis entsteht. Vorgemacht wird nur zweimal, dann verkaufen die Kinder selbst, denn das Hochzählen sitzt erst nach vielen Wiederholungen. Dreierteams statt Paare, weil die Prüfung eine eigene Person braucht. Die schriftliche Anleitung steht am Ende: Erst wer oft herausgegeben hat, kann die Schritte ordnen.",
+   "diff": "Alle übernehmen alle drei Rollen. Basisteams haben Preise in 10-Cent-Schritten und die Münzstraße, Erweitertteams Preise mit 5 Cent und später fehlende Münzsorten. Die Teams werden vorher nach der Sicherheit beim Ergänzen bis 100 gebildet. Legt ein Erweitertkind die Zwischenstände als Rückgeld hin, bekommt das Team die Münzstraße.",
+   "schwierig": "Ein Kind nennt den Zwischenstand als Rückgeld: Die hingelegten Münzen zusammenschieben und zählen lassen. Ein Kind legt gleich 1 Euro bei 3,60 €: Fragen, bei welchem Betrag es dann ist, und zurück zum vollen Euro führen. Das Geld vermischt sich: Nach jedem Verkauf räumt die Prüfung die Münzen zurück."
+  }
  },
  "blaetter": []
 }

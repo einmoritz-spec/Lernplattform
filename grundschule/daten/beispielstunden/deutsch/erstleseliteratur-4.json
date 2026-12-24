@@ -128,8 +128,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt wortlos die Karte mit dem Spiegelschrift-Satz an der Dokumentenkamera und wartet.\nLässt leise entziffern, dann laut versuchen: „Was habt ihr gerade mit euren Augen gemacht?“\nErzählt: „So mühsam kann Lesen für Erstklässler am Anfang sein. Ich habe eine Rittergeschichte, die ist für sie viel zu schwer.“\nSagt: „Heute seid ihr Übersetzer. Von schwerem Deutsch in leichtes Deutsch.“",
-    "kinder": "Entziffern Buchstabe für Buchstabe und lachen über das Stocken.\nLesen den Satz „Der Ritter sucht seinen Schuh.“\nBeschreiben: „Ich musste jeden Buchstaben einzeln anschauen.“",
+    "lehrer": "Zeigt wortlos die Karte mit dem Spiegelschrift-Satz an der Dokumentenkamera und wartet.\nLässt leise entziffern, dann laut versuchen: „Was habt ihr gerade mit euren Augen gemacht?“\nErzählt: „So ähnlich mühsam kann Lesen für Kinder am Anfang sein. Ich habe eine Rittergeschichte, die ist für sie viel zu schwer.“\nSagt: „Heute seid ihr Übersetzer. Von schwerem Deutsch in leichtes Deutsch.“",
+    "kinder": "Entziffern Buchstabe für Buchstabe und lachen über das Stocken.\nLesen den Satz „Der Ritter sucht den Handschuh.“\nBeschreiben: „Ich musste jeden Buchstaben einzeln anschauen.“",
     "medien": [
      {
       "typ": "karten",
@@ -306,7 +306,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Gibt jeder Gruppe zwei Leseseiten.\nSagt: „Ein Paar schreibt Teil 1, das andere Teil 2. Eine Zeile ist ein Sinnschritt. Sprecht die Zeile, bevor ihr sie schreibt.“\nSchreibt an: „Die Köchin / zieht an / seinen Beinen.“ und als falsches Beispiel „Die Köchin zieht an seinen / Beinen.“\nNach 13 Minuten tauschen je zwei Gruppen ihre Seiten: „Lest mit dem Finger wie ein Anfänger. Wo stolpert ihr?“",
+    "lehrer": "Gibt jeder Gruppe zwei Leseseiten.\nSagt: „Ein Paar schreibt Teil 1, das andere Teil 2. Schreibt groß und lasst nach jeder Zeile eine Linie frei. Eine Zeile ist ein Sinnschritt. Sprecht die Zeile, bevor ihr sie schreibt.“\nSchreibt an: „Die Köchin / zieht an / seinen Beinen.“ und als falsches Beispiel „Die Köchin zieht an seinen / Beinen.“\nNach 13 Minuten tauschen je zwei Gruppen ihre Seiten: „Lest mit dem Finger wie ein Anfänger. Wo stolpert ihr?“",
     "kinder": "Schreiben die ausgewählten Sätze groß und in Sinnzeilen, ein Kind spricht vor, eines prüft.\nLesen die Seiten der anderen Gruppe mit dem Finger und kleben bei Stolperstellen einen Punkt.\nVerbessern eine Zeile.",
     "medien": [
      {
@@ -367,8 +367,8 @@
     "kommentarAp": "Jede Stimme zählt, weil es keine einzige richtige Fassung gibt."
    }
   ],
-  "material": "Je Paar 1 Übersetzerblatt (Basis oder Erweitert)\n12 Leseseiten (Blatt „Leseseite“)\nKlebepunkte, Stifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Einen Text leicht zu machen heißt, Zeitform, Wörter und Satzbau bewusst zu ändern, ohne den Witz zu verlieren.\n– Lösungen auf den Blättern sind Beispiele. Jede Fassung zählt, die Anfänger lesen können und die die Handlung behält.\nDifferenzierung\n– Basis: Sätze 1 bis 3 mit Wortliste. Erweitert: Sätze 1 bis 6, wiederkehrende Zeile mit Begründung.\n– Schnelle Paare zeichnen zu ihrer lustigsten Stelle ein kleines Bild an den Rand.\nRückmeldung aus Klasse 1\n– Die Seiten an eine erste Klasse geben oder selbst wie ein Anfänger stockend vorlesen und Stolperstellen zurückmelden.\nWenn die Zeit knapp wird\n– Die Reinschrift nur für Teil 1, der Rest wird am Computer oder als Hausaufgabe abgeschrieben. Den Lesetest auf eine Seite beschränken.",
+  "material": "Je Paar 1 Übersetzerblatt (6 Basis, 6 Erweitert)\n12 Leseseiten, je Gruppe 2\nKlebepunkte, Stifte\n12 linierte Blätter (Reserve)\nDokumentenkamera",
+  "notizen": "Plan B\n– Wird die Zeit knapp, schreibt jede Gruppe nur Teil 1 ins Reine, der Lesetest läuft auf einer Seite.\n– Antwortet keine erste Klasse, liest eine Gruppe wie ein Anfänger stockend mit dem Finger.\n\nErwartete Ergebnisse\n– Präsens, kurze Sätze, bekannte Wörter, Handlung vollständig. Die Lösungen auf den Blättern sind Beispiele.\n– Schnelle Paare zeichnen ein kleines Bild zu ihrer lustigsten Stelle.\n\nOrganisation\n– Zweierteams und Vierergruppen vorher festlegen: je ein Basis- und ein Erweitertpaar.",
   "sachanalyse": "Leicht heißt angemessen\n– Ein Text für Anfänger ist angemessen, wenn er Rücksicht darauf nimmt, was das Kind wahrnehmen und lernen kann [[conrady98 6]]\n– Ein Erstlesebuch soll gleich Freude machen und nicht nur auf spätere Bücher vorbereiten [[conrady98 5]]\nWas beim Umschreiben hilft\n– Im Präsens entfallen Zeitsprünge, darum ist es leichter als das Präteritum [[nefzer15 27]]\n– Lange oder ungewohnte zusammengesetzte Wörter und Substantivierungen sind Stolperstellen [[nefzer15 27–28]]\n– Aneinandergereihte Sätze mit einfacher Ordnung sind überschaubarer als Schachtelsätze [[nefzer15 28]]\n– Lange Zusätze vor dem Nomen und Wechsel der Perspektive bremsen das Lesen [[conrady98 8–9]]\nWas Freude erhält\n– Ein Muster, das wiederholt und gesteigert wird, lässt Kinder Erlesenes wiedererkennen und weiterlesen [[nefzer15 27]]\n– Ausrufe, Lautmalerei und Wortneuschöpfungen zeigen, dass Sprache Spaß macht [[nefzer15 28]]\n– Zeilen, die dem Sinn folgen, verhindern, dass Kinder zunächst das Gegenteil verstehen [[conrady98 10–11]]",
   "lernvoraussetzungen": "Die Kinder lesen auch längere Sätze sicher, kennen Präsens und Vergangenheit und arbeiten zu zweit mit festen Rollen. Gemeinsames Überarbeiten eines Textes ist ihnen bekannt.",
   "lv": {
@@ -452,7 +452,7 @@
     "saetze": 1,
     "liste": [
      {
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EDer Ritter%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Esucht seinen Schuh.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 132'%3E%3Cg transform='translate(520 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='260' y='54' text-anchor='middle'%3EDer Ritter%3C/text%3E%3Ctext x='260' y='110' text-anchor='middle'%3Esucht den Handschuh.%3C/text%3E%3C/g%3E%3C/svg%3E",
       "v": "",
       "r": ""
      }
@@ -462,7 +462,7 @@
     "id": "k2",
     "name": "Tafelbild: Drei Durchgänge",
     "art": "text",
-    "text": "Übersetzen in leichtes Deutsch\n1. Alles passiert jetzt: betrat → betritt\n2. In jeden Satz nur eine Sache\n3. Keine Wortungetüme: prächtiger Thronsaal → schöner Saal\nZum Schluss: ein Ausruf oder Geräusch: Oh!\n\nVorbildsatz: Die Königin betrat den prächtigen Thronsaal.\nLeicht: Die Königin geht in den Saal. Oh, ist der schön!\n\nKonferenzfragen\nWelche Fassung ist leichter?\nIst sie noch lustig?"
+    "text": "Übersetzen in leichtes Deutsch\n1. Alles passiert jetzt: aus „betrat“ wird „betritt“\n2. In jeden Satz nur eine Sache\n3. Keine Wortungetüme: aus „prächtiger Thronsaal“ wird „schöner Saal“\nZum Schluss: ein Ausruf oder Geräusch: Oh!\n\nVorbildsatz: Die Königin betrat den prächtigen Thronsaal.\nLeicht: Die Königin geht in den Saal. Oh, ist der schön!\n\nKonferenzfragen\nWelche Fassung ist leichter?\nIst sie noch lustig?"
    }
   ],
   "ziele": [
@@ -470,7 +470,47 @@
    "Die Schülerinnen und Schüler können in drei Durchgängen passend für Leseanfänger schwere Sätze umformen.",
    "Die Schülerinnen und Schüler können in der Konferenz im Vergleich zweier Fassungen beurteilen, ob die Geschichte trotz der einfachen Sprache noch Spaß macht.",
    "Die Schülerinnen und Schüler können für ein Kind der ersten Klasse sinnvoll die Zeilenumbrüche der ausgewählten Fassung setzen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Absichtlich schwer",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Schreibt „Der Hund frisst die Wurst.“ an die Tafel: „Macht diesen Satz so schwer wie möglich, aber er muss richtig bleiben.“\nMacht ein Beispiel vor: „Nachdem er sie lange betrachtet hatte, …“\nLässt zwei Paare vorlesen und die Klasse die eingebauten Stolperstellen nennen.",
+   "kinder": "Bauen zu zweit ein: Vergangenheit, lange Wörter, Zusätze vor dem Nomen, einen Nebensatz.\nZum Beispiel: „Der außerordentlich hungrige Dackelwelpe verschlang, nachdem niemand hingesehen hatte, die knusprige Bratwurstschnecke.“\nRaten bei den anderen: „Ihr habt ein Wortungetüm und die Vergangenheit versteckt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Tafelbild: Drei Durchgänge"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 liniertes Blatt"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Reinschrift früh fertig ist oder am Ende Zeit bleibt. Wer Stolperstellen gezielt einbaut, muss wissen, wodurch sie bremsen, und erkennt sie in eigenen Texten leichter."
+  },
+  "dida": {
+   "exemplar": "Die Geschichte vom Ritterlehrling steht für jeden Text, der für bestimmte Leser umgeschrieben wird. Zeitform, Wortwahl und Satzbau sind die Stellschrauben, die sich auch an einer Spielanleitung oder Einladung drehen lassen. Am Witz der Vorlage zeigt sich, dass Vereinfachen mehr ist als Kürzen.",
+   "gegenwart": "Viertklässler treffen täglich auf Texte, die ihnen zu verschachtelt sind, etwa in Sachbüchern oder Spielregeln. Manche erklären Jüngeren an der Schule etwas und merken, dass ihre Sätze nicht ankommen. Die erste Klasse ist für sie ein Publikum, das sie kennen.",
+   "zukunft": "Adressatenbezogenes Überarbeiten wird in weiterführenden Klassen bei Briefen, Vorträgen und Inhaltsangaben verlangt. Die Durchgänge mit je einem Prüfblick sind ein Vorläufer des Überarbeitens nach Kriterien. Auch das Erkennen von Zeitformen wird hier an einem Zweck gebraucht.",
+   "struktur": "Verständlichkeit und Wirkung ziehen in verschiedene Richtungen: Wer „missmutig“ durch „sauer“ ersetzt, gewinnt Klarheit und verliert Klang. Ausrufe, Geräusche und die gesteigerte Zeile holen Wirkung zurück, ohne schwerer zu werden. Die Handlung muss in beiden Fassungen dieselbe bleiben.",
+   "zugang": "Die Spiegelschrift bremst auch geübte Leser und macht mühsames Lesen für einen Moment erfahrbar. Die Vorlage ist mit Absicht übertrieben gespreizt, sodass die Kinder lachen und zugleich sehen, was niemand so lesen kann. Der echte Empfänger gibt dem Umschreiben ein Ziel.",
+   "reduktion": "Die Kinder ändern Zeitform, Satzlänge und Wörter und setzen Zeilen. Zeichensetzung bei wörtlicher Rede und Schriftbild werden nicht bearbeitet. „In jeden Satz nur eine Sache“ ist eine Faustregel für Anfängertexte. Gute Texte für Geübte dürfen und sollen Nebensätze haben, das wird im Gespräch offen gesagt.",
+   "methodik": "Vorgemacht wird an einem fremden Satz, damit die Kinder das Vorgehen sehen, ohne ihre Lösung zu bekommen. Zu zweit muss eine Fassung ausgesprochen werden, bevor sie geschrieben wird. Die Konferenz stellt zwei Fassungen derselben Sätze nebeneinander. Ein Urteil der Lehrkraft allein würde nicht zeigen, dass es mehrere gute Lösungen gibt.",
+   "diff": "Alle übersetzen die Sätze 1 bis 3 und können sie deshalb vergleichen. Basis hat dazu die Wortliste. Erweitert übersetzt alle sechs Sätze ohne Liste und baut die wiederkehrende Zeile ein. Die Paare werden vorher eingeteilt. Kommt ein Erweitertpaar bei Satz 2 nicht voran, bekommt es die Wortliste.",
+   "schwierig": "Kinder tauschen nur Wörter und behalten den Schachtelsatz: Die Lehrkraft fragt, was zuerst passiert, und lässt genau das als ersten Satz sagen. Beim Kürzen verschwindet die Handlung: Die Fassung wird einem anderen Paar vorgelesen, das sie nacherzählt. Die Reinschrift wird zu lang: Jede Gruppe schreibt nur Teil 1."
+  }
  },
  "blaetter": [
   {
@@ -615,7 +655,7 @@
    "bs": [
     {
      "typ": "linien",
-     "z": 9,
+     "z": 24,
      "lin": "4",
      "modus": "leer",
      "text": ""

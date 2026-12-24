@@ -18,7 +18,7 @@
     "t": "Verben konjugieren"
    }
   },
-  "grobziel2": "Treffende Verben beim Sprechen nutzen und so den Wortschatz erweitern",
+  "grobziel2": "Bewegungen beim Sprechen treffend beschreiben",
   "grobMeta2": {
    "th": [
     "sach",
@@ -26,8 +26,8 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "kmk-d-su2",
-    "t": "nutzen Wörter, Wendungen und Formulierungsmuster funktional und erweitern ihren Wortschatz"
+    "id": "th26-d-2",
+    "t": "einfache Sachverhalte beschreiben"
    }
   },
   "kinderziel": "Heute finden wir genaue Wörter für das Gehen und sagen sie so, dass es zu ich, du und wir passt.",
@@ -156,12 +156,14 @@
     "kinder": "Ein Kind bewegt sich still, die anderen rufen: „Du humpelst!“\nDas Kind antwortet: „Ja, ich humple.“ Die Klasse: „Er humpelt“ oder „Sie humpelt“.\nEntdecken: „Vorne bleibt es gleich, hinten ändert sich das Wort.“\nHören: „du läufst“ und finden das ä.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Bildkarten mit sechs Gangarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ratekarten"
      },
      {
-      "typ": "frei",
-      "name": "Tafel"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Worterklärungen und Tafelbild"
      }
     ],
     "kommentar": "Frage und Antwort erzeugen die drei Formen aus echtem Sprechen. Die Farbe trennt Stamm und Endung sichtbar.",
@@ -195,8 +197,19 @@
     "kinder": "Paar 1 zieht eine Karte, ohne sie zu zeigen, und spielt.\nPaar 2 rät: „Ihr stampft!“\nPaar 1 bestätigt: „Ja, wir stampfen.“\nTauschen, bis alle sechs Karten gespielt sind. Schnelle sagen zu jeder Karte auch den Satz mit „sie“, zum Beispiel „Sie stampfen.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe 6 Gangart-Karten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gruppenkarten Satz A"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gruppenkarten Satz B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Worterklärungen"
      },
      {
       "typ": "werkz",
@@ -219,6 +232,16 @@
      "Fertig, wenn alle sechs Karten gespielt sind.",
      "Das spielende Paar prüft den Satz.",
      "6 Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Im Paar mit einem sicheren Kind: spielt die Bildkarten und antwortet „Wir …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt die Wortkarten ohne Bild, erklärt ein unbekanntes Wort und sagt zusätzlich den Satz mit „sie“."
+     }
     ]
    },
    {
@@ -237,20 +260,21 @@
      3,
      4
     ],
-    "lehrer": "Gibt jedem Kind eine Papier-Fußspur: „Schreibe ein Geh-Wort in der Grundform, so wie es im Wörterbuch steht.“\nLegt zwei Wege auf den Boden oder an die Tafel: „langsam“ und „schnell“.\nLiest die Geschichte mit den fünf „geht“-Sätzen vor (Notizen) und stoppt nach jedem Satz: „Welches Wort passt besser?“ Hält für unsichere Kinder zwei Bildkarten zur Wahl hoch, zum Beispiel bei Satz 4 „humpeln“ und „hüpfen“.",
+    "lehrer": "Gibt jedem Kind eine Papier-Fußspur: „Schreibe ein Geh-Wort in der Grundform, so wie es im Wörterbuch steht.“\nLegt zwei Wege auf den Boden oder an die Tafel: „langsam“ und „schnell“.\nLiest die Geh-Geschichte mit den fünf „geht“-Sätzen vor und stoppt nach jedem Satz: „Welches Wort passt besser?“ Hält für unsichere Kinder zwei Bildkarten zur Wahl hoch, zum Beispiel bei Satz 4 „humpeln“ und „hüpfen“.",
     "kinder": "Schreiben ein Verb, zum Beispiel „schleichen“, und legen die Spur auf den passenden Weg.\nBegründen kurz: „Schleichen ist langsam.“\nErsetzen „geht“: „Nuri schleicht, weil das Baby schläft.“\nSchnelle schreiben eine zweite Spur oder suchen im Wörterbuch weitere Wörter.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "24 Fußspuren und 12 Ersatzspuren"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Die Geh-Geschichte"
      },
      {
       "typ": "frei",
-      "name": "Klebestreifen"
+      "name": "24 Fußspuren, 12 Ersatzspuren, Klebestreifen"
      },
      {
       "typ": "frei",
-      "name": "Wörterbücher"
+      "name": "Wörterbücher der Klasse"
      }
     ],
     "kommentar": "Die Grundform auf der Spur ist die Nachschlagform. An der Geschichte zeigt sich, dass ein treffendes Verb mehr erzählt als „geht“.",
@@ -293,8 +317,8 @@
     "kommentarAp": "Jedes Kind spricht noch einmal zu einem Partner, niemand muss vor allen reden."
    }
   ],
-  "material": "Freie Fläche oder Turnhalle\n6 Bildkarten A5 für das Ratespiel; 6 Gruppensätze mit je 6 kleinen Karten (Wörter in den Notizen)\n24 Papier-Fußspuren und 12 Ersatzspuren, Klebestreifen\nPlakat oder Tafel mit den zwei Wegen „langsam“ und „schnell“\nWörterbücher der Klasse (für schnelle Kinder, wenn vorhanden mit „Sag es besser!“)\nJe Kind 1 dicker Stift; Tafel\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein treffendes Verb zeigt, wie etwas geschieht, und seine Endung zeigt, wer es tut.\n– Fachwörter in der Stunde: Verb, Grundform, Personalform.\n\nBildkarten (Wort groß, darunter kleine Strichzeichnung)\n– schleichen (Figur auf Zehenspitzen), hüpfen (Beine in der Luft), humpeln (ein Bein angewinkelt), stampfen (Fuß mit Staubwolke), trippeln (viele kleine Schritte), stapfen (hohe Knie im Schnee)\n\nWortkarten ohne Bild\n– schlendern (gemütlich spazieren), eilen (schnell, weil es dringend ist), huschen (leise und schnell), stolzieren (mit erhobenem Kopf), bummeln (langsam, stehen bleiben), laufen\n\nGruppenkarten\n– Gruppe 1: schleichen, hüpfen, humpeln, schlendern, eilen, huschen\n– Gruppe 2: stampfen, trippeln, stapfen, stolzieren, bummeln, laufen\n– Gruppen 3 und 5 wie Gruppe 1, Gruppen 4 und 6 wie Gruppe 2\n\nTafelbild\n– ich humple | du humpelst | er, sie, es humpelt\n– wir humpeln | ihr humpelt | sie humpeln\n– ich laufe, du läufst, er läuft\n\nText zum Vorlesen: Die Geh-Geschichte\n– 1. Am Morgen geht Nuri ganz leise aus dem Zimmer, weil das Baby schläft. (schleicht)\n– 2. Dann geht er ganz schnell zum Bus, denn er ist spät dran. (eilt)\n– 3. Nach der Schule geht er gemütlich nach Hause und guckt in jedes Fenster. (bummelt, schlendert)\n– 4. Mit einem Stein im Schuh geht er nur noch langsam und schief. (humpelt)\n– 5. Vor einer Pfütze nimmt er Anlauf und geht mit beiden Füßen hinein. (hüpft, springt)\n\nLösungen Fußspuren\n– langsam: schleichen, schlendern, bummeln, humpeln, stapfen\n– schnell: eilen, huschen, laufen\n– strittig sind hüpfen, stampfen, trippeln, stolzieren: in die Mitte legen und begründen lassen.\n– Endung: ich humple oder ich humpele, beides ist richtig.\n\nDifferenzierung\n– Basis: Bildkarten, spielen und sprechen die Ich-Form, Fußspur mit einem Wort der Bildkarte.\n– Erweitert: Wortkarten, du- und er-Form mit Umlaut (du läufst, er läuft), ordnen nach langsam und schnell, zweite Spur.\n– In der Vierergruppe bilden ein Basis-Kind und ein erweitertes Kind je ein Paar.\n– Kinder, die schlecht gehen oder sitzen, spielen mit Fingern auf dem Tisch oder mit dem Oberkörper und raten.\n– Sprache: jedes Wort zuerst vormachen, dann nennen.\n\nWenn die Zeit knapp wird\n– Nur vier Karten je Gruppe.\n– Von der Geschichte nur die Sätze 1, 2 und 4.\n\nSicherheit\n– Stühle unter die Tische, Taschen wegräumen, Hausschuhe mit fester Sohle oder Turnschuhe.\n– „eilen“ und „laufen“ nur auf der Stelle.",
+  "material": "Freie Fläche oder Turnhalle\n24 Fußspuren und 12 Ersatzspuren aus Papier, Klebestreifen\n1 Plakat mit den Wegen „langsam“ und „schnell“\n6 Umschläge für die Gruppenkarten\nJe Kind 1 dicker Stift\nWörterbücher der Klasse",
+  "notizen": "Plan B\n– Kein Platz im Raum: Gegangen wird neben dem Stuhl oder mit zwei Fingern auf dem Tisch.\n– Wird die Zeit knapp, spielt jede Gruppe nur vier Karten und hört nur die Sätze 1, 2 und 4.\n\nSicherheit\n– Stühle unter die Tische, Taschen wegräumen, feste Hausschuhe oder Turnschuhe. „eilen“ und „laufen“ nur auf der Stelle.\n\nOrganisation\n– Sechs Vierergruppen, in jeder zwei Paare aus je einem sichereren und einem unsichereren Kind.\n– Kinder, die nicht gut gehen können, spielen mit den Fingern oder dem Oberkörper und raten.",
   "sachanalyse": "Verben für das, was geschieht\n– Verben drücken aus, was jemand tut, was geschieht oder in welchem Zustand etwas ist [[gsg 35]]\n– Treffendere Wörter für gehen sind etwa bummeln, eilen, humpeln, huschen, schleichen und schlendern [[gwb 208, 210, 213]]\nFormen und Personen\n– Ein Verb hat mindestens Wortstamm und Endung, etwa sing-en oder bastel-n, und steht im Wörterbuch in der Grundform [[gsg 35]]\n– Die Form ändert sich danach, wer etwas tut, das heißt Konjugation [[gsg 35]]\n– Unterschieden werden 1., 2. und 3. Person in Einzahl und Mehrzahl: man spricht von sich, redet jemanden an oder spricht über andere [[gsg 36]]\n– Person meint in der Grammatik auch Tiere und Gegenstände [[gsg 36]]\nPräsens\n– Regelmäßige Verben haben die Endungen -e, -st, -t, -en, -t, -en [[gsg 42]]\n– Manche Verben verändern sich stark, zum Beispiel laufen: du läufst [[gsg 42]]",
   "lernvoraussetzungen": "Die Kinder benennen Tätigkeiten mit Verben und kennen den Begriff Tunwort oder Verb. Sie sprechen in ganzen Sätzen mit ich und du. Kurze Spielregeln in Vierergruppen können sie befolgen.",
   "lv": {
@@ -357,6 +381,193 @@
    "Die Schülerinnen und Schüler können in Frage und Antwort mit passender Endung Personalformen bilden.",
    "Die Schülerinnen und Schüler können auf einer Fußspur richtig ein Verb in der Grundform aufschreiben.",
    "Die Schülerinnen und Schüler können an der Geh-Geschichte mit einer Begründung „geht“ durch treffende Verben ersetzen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ratekarten mit sechs Gangarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schleichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='62' cy='20' r='9'/%3E%3Cpath d='M58 28 L42 55 M55 34 L72 42 L80 36 M55 34 L36 40 L30 50 M42 55 L60 70 L56 88 L63 92 M42 55 L30 74 L16 84 L18 92'/%3E%3Cpath d='M4 95 H96'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='14' r='9'/%3E%3Cpath d='M50 23 V50 M50 30 L30 18 M50 30 L70 18 M50 50 L34 62 L42 76 M50 50 L66 62 L58 76'/%3E%3Cpath d='M30 86 L26 92 M50 86 V94 M70 86 L74 92'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "humpeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='14' r='9'/%3E%3Cpath d='M50 23 L48 55 M49 31 L68 46 L76 44 M49 31 L32 46 M48 55 L44 90 L52 90 M48 55 L66 66 L56 78 M76 40 V92'/%3E%3Cpath d='M6 94 H94'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "stampfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='44' cy='14' r='9'/%3E%3Cpath d='M44 23 V54 M44 31 L24 44 M44 31 L64 40 M44 54 L32 76 L28 90 M44 54 L66 66 L68 88 L80 88'/%3E%3Cpath d='M58 94 L50 96 M86 94 L96 96 M84 80 L94 72 M60 80 L54 74'/%3E%3Cpath d='M6 94 H34'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "trippeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='14' r='9'/%3E%3Cpath d='M50 23 V55 M50 31 L34 46 M50 31 L66 46 M50 55 L42 80 M50 55 L58 80'/%3E%3Cg fill='%23000' stroke='none'%3E%3Cellipse cx='8' cy='92' rx='5' ry='2.6'/%3E%3Cellipse cx='22' cy='97' rx='5' ry='2.6'/%3E%3Cellipse cx='36' cy='92' rx='5' ry='2.6'/%3E%3Cellipse cx='50' cy='97' rx='5' ry='2.6'/%3E%3Cellipse cx='64' cy='92' rx='5' ry='2.6'/%3E%3Cellipse cx='78' cy='97' rx='5' ry='2.6'/%3E%3Cellipse cx='92' cy='92' rx='5' ry='2.6'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "stapfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='42' cy='14' r='9'/%3E%3Cpath d='M42 23 L46 54 M43 31 L24 40 M43 31 L62 44 M46 54 L70 46 L72 70 M46 54 L40 82'/%3E%3Cpath d='M4 82 Q16 74 28 82 T52 82 T76 82 T98 82'/%3E%3Cg fill='%23000' stroke='none'%3E%3Ccircle cx='80' cy='22' r='2.5'/%3E%3Ccircle cx='90' cy='40' r='2.5'/%3E%3Ccircle cx='70' cy='10' r='2.5'/%3E%3Ccircle cx='12' cy='20' r='2.5'/%3E%3Ccircle cx='14' cy='58' r='2.5'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gruppenkarten Satz A (Gruppen 1, 3, 5)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "schleichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='62' cy='20' r='9'/%3E%3Cpath d='M58 28 L42 55 M55 34 L72 42 L80 36 M55 34 L36 40 L30 50 M42 55 L60 70 L56 88 L63 92 M42 55 L30 74 L16 84 L18 92'/%3E%3Cpath d='M4 95 H96'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='14' r='9'/%3E%3Cpath d='M50 23 V50 M50 30 L30 18 M50 30 L70 18 M50 50 L34 62 L42 76 M50 50 L66 62 L58 76'/%3E%3Cpath d='M30 86 L26 92 M50 86 V94 M70 86 L74 92'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "humpeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='14' r='9'/%3E%3Cpath d='M50 23 L48 55 M49 31 L68 46 L76 44 M49 31 L32 46 M48 55 L44 90 L52 90 M48 55 L66 66 L56 78 M76 40 V92'/%3E%3Cpath d='M6 94 H94'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "schlendern",
+      "r": ""
+     },
+     {
+      "v": "eilen",
+      "r": ""
+     },
+     {
+      "v": "huschen",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gruppenkarten Satz B (Gruppen 2, 4, 6)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "stampfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='44' cy='14' r='9'/%3E%3Cpath d='M44 23 V54 M44 31 L24 44 M44 31 L64 40 M44 54 L32 76 L28 90 M44 54 L66 66 L68 88 L80 88'/%3E%3Cpath d='M58 94 L50 96 M86 94 L96 96 M84 80 L94 72 M60 80 L54 74'/%3E%3Cpath d='M6 94 H34'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "trippeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='14' r='9'/%3E%3Cpath d='M50 23 V55 M50 31 L34 46 M50 31 L66 46 M50 55 L42 80 M50 55 L58 80'/%3E%3Cg fill='%23000' stroke='none'%3E%3Cellipse cx='8' cy='92' rx='5' ry='2.6'/%3E%3Cellipse cx='22' cy='97' rx='5' ry='2.6'/%3E%3Cellipse cx='36' cy='92' rx='5' ry='2.6'/%3E%3Cellipse cx='50' cy='97' rx='5' ry='2.6'/%3E%3Cellipse cx='64' cy='92' rx='5' ry='2.6'/%3E%3Cellipse cx='78' cy='97' rx='5' ry='2.6'/%3E%3Cellipse cx='92' cy='92' rx='5' ry='2.6'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "stapfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='42' cy='14' r='9'/%3E%3Cpath d='M42 23 L46 54 M43 31 L24 40 M43 31 L62 44 M46 54 L70 46 L72 70 M46 54 L40 82'/%3E%3Cpath d='M4 82 Q16 74 28 82 T52 82 T76 82 T98 82'/%3E%3Cg fill='%23000' stroke='none'%3E%3Ccircle cx='80' cy='22' r='2.5'/%3E%3Ccircle cx='90' cy='40' r='2.5'/%3E%3Ccircle cx='70' cy='10' r='2.5'/%3E%3Ccircle cx='12' cy='20' r='2.5'/%3E%3Ccircle cx='14' cy='58' r='2.5'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "stolzieren",
+      "r": ""
+     },
+     {
+      "v": "bummeln",
+      "r": ""
+     },
+     {
+      "v": "laufen",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Worterklärungen und Tafelbild",
+    "art": "text",
+    "text": "schlendern: gemütlich spazieren\neilen: schnell, weil es dringend ist\nhuschen: leise und schnell\nstolzieren: mit erhobenem Kopf\nbummeln: langsam, oft stehen bleiben\n\nTAFEL\nich humple        wir humpeln\ndu humpelst       ihr humpelt\ner, sie, es humpelt   sie humpeln\n\nich laufe, du läufst, er läuft\n\n(„ich humpele“ ist auch richtig.)"
+   },
+   {
+    "id": "k5",
+    "name": "Die Geh-Geschichte mit Lösungen",
+    "art": "text",
+    "text": "1. Am Morgen geht Nuri ganz leise aus dem Zimmer, weil das Baby schläft. (schleicht)\n2. Dann geht er ganz schnell zum Bus, denn er ist spät dran. (eilt)\n3. Nach der Schule geht er gemütlich nach Hause und guckt in jedes Fenster. (bummelt, schlendert)\n4. Mit einem Stein im Schuh geht er nur noch langsam und schief. (humpelt)\n5. Vor einer Pfütze nimmt er Anlauf und geht mit beiden Füßen hinein. (hüpft, springt)\n\nFUSSSPUREN\nlangsam: schleichen, schlendern, bummeln, humpeln, stapfen\nschnell: eilen, huschen, laufen\nStrittig: hüpfen, stampfen, trippeln, stolzieren. In die Mitte legen und begründen lassen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nuris Nachmittag",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Nuris Tag geht weiter. Erfindet zu viert einen Satz mit ‚geht‘. Ein Kind spielt, wie er geht. Die anderen sagen den Satz neu.“\nFragt: „Und wenn zwei Kinder so gehen: Wie heißt es dann?“",
+   "kinder": "Erfinden zum Beispiel: „Am Nachmittag geht Nuri durch den tiefen Sand.“\nEin Kind spielt, die anderen rufen: „Er stapft!“\nSpielen zu zweit und antworten: „Wir stapfen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Gruppenkarten Satz A"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Gruppenkarten Satz B"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Fußspuren schnell liegen. Die Kinder wählen das Verb jetzt zu einer selbst erfundenen Lage und müssen die Lage so erzählen, dass das Wort passt."
+  },
+  "dida": {
+   "exemplar": "Die Gangarten stehen für Wortfelder von Verben überhaupt: Auch für sagen, essen oder schauen gibt es viele genaue Wörter. Am Gehen lässt sich das spielen, und jeder Unterschied ist sichtbar. Dass sich dabei jedes Wort nach der Person richtet, gilt für alle Verben.",
+   "gegenwart": "Kinder der zweiten Klasse erzählen oft „dann ist er gegangen und dann ist sie gegangen“. Sie rennen, schleichen und trödeln täglich selbst und werden dafür gelobt oder ermahnt. Die Wörter benennen also Dinge, die sie an sich kennen.",
+   "zukunft": "Der Wortschatz für genaue Verben wird beim Schreiben eigener Geschichten gebraucht. Die hier gehörten Endungen sind die Grundlage für die Rechtschreibung von Personalformen und für die Regel, den Stamm in der Grundform zu suchen.",
+   "struktur": "Zwei Fragen laufen nebeneinander: Welches Verb trifft die Bewegung? Welche Form passt zu dem, der sie tut? Die erste ändert den Wortstamm, die zweite meist nur die Endung. Bei laufen ändert sich in der du- und er-Form zusätzlich der Vokal.",
+   "zugang": "Alle gehen los und merken erst beim Zuruf „Schleicht!“, dass „gehen“ zu wenig sagt. Beim Raten braucht die Klasse das Wort, um zu gewinnen, und das spielende Kind antwortet in der passenden Form. So entstehen die Formen aus einem Anlass zum Sprechen.",
+   "reduktion": "Behandelt wird nur das Präsens. Die Formen mit sie in der Mehrzahl werden gesprochen, aber nicht vertieft. „Vorne bleibt es gleich, hinten ändert sich das Wort“ stimmt für die meisten gewählten Verben. Die Ausnahme laufen wird gezeigt und benannt, damit die Regel nicht als ausnahmslos gilt.",
+   "methodik": "Bewegt wird zuerst, geschrieben zuletzt, weil ein neues Wort erst eine Vorstellung braucht. In Vierergruppen spielen zwei gegen zwei, damit „wir“ und „ihr“ auf wirkliche Personen zeigen. Eine Konjugationstabelle zum Ausfüllen hätte die Formen ohne Gegenüber verlangt.",
+   "diff": "Alle spielen, raten und legen eine Fußspur. Basis hat die Bildkarten und übt vor allem Ich- und Du-Form. Erweitert nimmt die Wortkarten ohne Bild, bildet auch Formen mit Umlaut und schreibt eine zweite Spur. Kennt ein Kind beim Ziehen das Wort nicht, spielt das Partnerkind zuerst vor.",
+   "schwierig": "Kinder sagen „du humpeln“: Die Lehrkraft wiederholt fragend „Du …?“ und zeigt an der Tafel auf -st. Das Spielen wird zum Toben: Sie begrenzt den Raum auf den Stehplatz und lässt „laufen“ nur auf der Stelle zu. Stolzieren und schlendern sind unbekannt: Vor dem Gruppenspiel werden die Wörter einmal vorgemacht."
+  },
+  "vorher": [
+   {
+    "t": "Rate- und Gruppenkarten drucken und schneiden, je Gruppe einen Umschlag",
+    "tage": 2
+   },
+   {
+    "t": "24 Fußspuren und 12 Ersatzspuren aus Papier ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Wege „langsam“ und „schnell“ als Plakat vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Fläche frei räumen oder Turnhalle reservieren",
+    "tage": 1
+   }
   ]
  },
  "blaetter": []

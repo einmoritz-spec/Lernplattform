@@ -41,7 +41,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit Türmen aus zwei Würfeln und der Frage „Gibt es diesen Turm schon?“",
+     "basis": "mit Türmen aus zwei Würfeln als Start und der Frage „Gibt es diesen Turm schon?“",
      "erw": "mit Türmen aus vier Würfeln, die aus den Dreiertürmen abgeleitet werden"
     }
    },
@@ -105,12 +105,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt zwei Türme aus drei Würfeln hin: rot, rot, blau und blau, rot, rot. Wartet.\nFragt: „Sind das dieselben Türme?“ und dreht einen um: „Unten bleibt unten.“\nFragt: „Wie viele verschiedene Türme gibt es? Zeigt eure Vermutung mit den Fingern.“\nSchreibt die Zahlen an und die Frage: Wie merken wir, dass keiner fehlt?",
+    "lehrer": "Stellt zwei Türme aus drei Würfeln hin, von unten nach oben rot, rot, blau und blau, rot, rot. Wartet.\nFragt: „Sind das dieselben Türme?“ Zeigt auf die Unterseite: „Unten bleibt unten, die Türme werden nicht umgedreht.“\nFragt: „Wie viele verschiedene Türme gibt es? Zeigt eure Vermutung mit den Fingern.“\nSchreibt die Zahlen an und die Frage: Wie merken wir, dass keiner fehlt?",
     "kinder": "Vergleichen die Türme Würfel für Würfel: „Das Blaue ist einmal unten und einmal oben, also verschieden.“\nVermuten eine Anzahl, zum Beispiel 3, 6 oder 8.",
     "medien": [
      {
       "typ": "frei",
-      "name": "rote und blaue Steckwürfel, zwei fertige Türme"
+      "name": "rote und blaue Steckwürfel, 2 fertige Türme"
      }
     ],
     "kommentar": "Die beiden Türme klären die Bedingung: Die Reihenfolge von unten nach oben zählt [[pkdfm16 27]]. Die Schätzungen geben dem Suchen ein Ziel."
@@ -130,8 +130,8 @@
      1,
      2
     ],
-    "lehrer": "Gibt den Auftrag und legt fest: Jedes neue Türmchen wird zuerst mit allen anderen verglichen.\nFragt beim Herumgehen: „Gibt es diesen Turm schon? Wie hast du geprüft?“\nStößt nach einigen Minuten das Ordnen an: „Legt sie so, dass man eine Lücke sehen würde.“\nGibt schnellen Paaren schon das Forscherblatt für die Aufgaben 1 und 4.",
-    "kinder": "Bauen Türme und malen die Turmkarten an, sortieren doppelte aus.\nOrdnen zum Beispiel nach dem unteren Würfel oder nach der Anzahl der roten Würfel.\nWer früh fertig ist, malt die Türme aus zwei Würfeln oder überlegt die aus vier.",
+    "lehrer": "Gibt den Auftrag und legt fest: Jeder neue Turm wird zuerst mit allen anderen verglichen.\nFragt beim Herumgehen: „Gibt es diesen Turm schon? Wie habt ihr geprüft?“\nStößt nach einigen Minuten das Ordnen an: „Legt sie so, dass man eine Lücke sehen würde.“\nGibt schnellen Paaren schon das Forscherblatt für die Aufgaben 1 und 4.",
+    "kinder": "Bauen Türme, malen sie auf die Karten und sortieren doppelte aus.\nOrdnen zum Beispiel nach dem unteren Würfel oder nach der Anzahl der roten Würfel.",
     "medien": [
      {
       "typ": "blatt",
@@ -143,7 +143,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar 15 rote und 15 blaue Steckwürfel, Schere"
+      "name": "je Paar 15 rote und 15 blaue Steckwürfel, rote und blaue Stifte"
      },
      {
       "typ": "werkz",
@@ -160,6 +160,16 @@
      "Fertig, wenn keine neuen Türme mehr entstehen und eure Türme geordnet liegen.",
      "Vergleicht jeden Turm mit den anderen.",
      "Blatt „Turmkarten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut zuerst alle Türme aus zwei Würfeln, dann setzt ihr auf jeden oben einen roten oder blauen dritten Würfel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet eine zweite Ordnung und überlegt ohne Bauen, wie viele Vierertürme es gibt."
+     }
     ]
    },
    {
@@ -178,16 +188,26 @@
      2,
      3
     ],
-    "lehrer": "Lässt die Paare die Ordnungen der Nachbartische ansehen: „Wie haben sie geordnet?“\nHängt die Turmkarten einer Gruppe durcheinander auf und nimmt heimlich eine weg: „Fehlt einer? Wie findet ihr ihn?“\nOrdnet gemeinsam: erst unten rot, dann unten blau, und darin die zweite Farbe.\nSchreibt „4 und 4 sind 8“.",
-    "kinder": "Vergleichen die Ordnungen.\nMerken, dass man im Durcheinander die Lücke schwer findet.\nOrdnen an der Tafel und finden den fehlenden Turm: „Bei unten blau sind es nur 3, es fehlt blau, rot, blau.“",
+    "lehrer": "Lässt die Paare die Ordnungen am Nachbartisch ansehen: „Wie haben sie geordnet?“\nHängt die acht großen Karten durcheinander an die Tafel. Alle schließen die Augen, eine Karte verschwindet: „Fehlt einer? Wie findet ihr ihn?“\nOrdnet dann gemeinsam: erst unten rot, dann unten blau.\nSchreibt „4 und 4 sind 8“.",
+    "kinder": "Vergleichen die Ordnungen.\nMerken, dass man im Durcheinander die Lücke schwer findet.\nOrdnen an der Tafel und finden den fehlenden Turm, zum Beispiel: „Bei unten blau sind es nur 3, es fehlt blau, rot, blau.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "große Turmkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     },
+     {
       "typ": "frei",
-      "name": "große Turmkarten und Magnete für die Tafel"
+      "name": "Magnete"
      }
     ],
     "kommentar": "Der versteckte Turm macht den Nutzen der Ordnung erlebbar. Die Vollständigkeit zu begründen ist das eigentliche Ziel kombinatorischer Aufgaben [[pkdfm16 24]].",
@@ -222,14 +242,19 @@
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfang"
      }
     ],
     "kommentar": "Der eigene Satz zeigt, ob das Kind nur gezählt oder die Ordnung genutzt hat. Er dient als Diagnose für die nächste Stunde."
    }
   ],
-  "material": "Je Paar: 15 rote und 15 blaue Steckwürfel, Blatt „Turmkarten“, Schere, rote und blaue Stifte\nJe Kind: Blatt „Forscherblatt“\nFür die Lehrkraft: zwei fertige Türme, große Turmkarten für die Tafel, Magnete, Timer\nDie großen Karten entstehen durch Vergrößern des Blattes „Turmkarten“ auf A3.",
-  "notizen": "Didaktischer Schwerpunkt\n– Nicht die Zahl 8 ist das Ziel, sondern die Begründung, dass es nicht mehr sein können.\n– Die Kinder dürfen verschiedene Ordnungen finden. An der Tafel wird eine davon ausführlich nachvollzogen.\n\nDifferenzierung\n– Basis: Türme aus zwei Würfeln, Ordnen nach dem unteren Würfel, Satzanfang.\n– Erweitert: zweite Ordnung nach der Anzahl der roten Würfel, Türme aus vier Würfeln ohne alle zu bauen.\n– Sprache: oben, unten, Mitte, gleich, verschieden werden am Turm gezeigt.\n\nWenn die Zeit knapp wird\n– Der Galeriegang entfällt, gearbeitet wird direkt an der Tafel. Die Aufgaben 1 und 4 des Forscherblattes werden Zusatz in der Folgestunde.",
-  "sachanalyse": "Kombinatorische Aufgaben\n– Ziel ist es, die Anzahl aller Möglichkeiten zu ermitteln, die erst aus den einzelnen Elementen erstellt werden müssen [[pkdfm16 24]]\n– Vollständigkeit muss begründet und doppeltes Zählen ausgeschlossen werden [[pkdfm16 24]]\n– Zur Einordnung wird gefragt, ob alle Elemente benötigt werden oder nur eine Auswahl [[pkdfm16 27]]\n– Weitere Fragen sind, ob Elemente mehrfach verwendet werden dürfen und ob die Reihenfolge zählt [[pkdfm16 27]]\n– Zählt die Reihenfolge, spricht man von Anordnungsproblemen, etwa von der Variation mit Wiederholung [[pkdfm16 28]]\n\nZählen mit System\n– Kinder entwickeln eigene Ordnungen, zum Beispiel von klein nach groß oder aus dem vorherigen Fall abgeleitet [[pkdzzbasis 2]]\n– Das systematische Aufschreiben in einer geordneten Liste hilft, alle Fälle zu finden [[pkdzzbasis 2]]\n\nZiele und Schwierigkeiten\n– Kinder lösen solche Aufgaben zuerst durch Ausprobieren, später zunehmend systematisch [[pkdwkombi]]\n– Dabei helfen Legematerial, Zeichnungen, Tabellen und Baumdiagramme, die verglichen werden können [[pkdwkombi]]\n– Typische Schwierigkeiten sind doppelt gezählte Möglichkeiten und fehlende Begründungen für die Vollständigkeit [[pkdgsup2 2]]",
+  "material": "Je Paar (12 Paare): 15 rote und 15 blaue Steckwürfel, 15 Turmkarten, rote und blaue Stifte\nJe Kind: Forscherblatt\nLehrkraft: 2 fertige Türme, Magnete, Timer\nReserve: je Paar 6 gelbe Steckwürfel",
+  "notizen": "Plan B\n– Wird die Zeit knapp, entfällt der Blick auf die Nachbartische und es wird gleich an der Tafel gearbeitet. Die Aufgaben 1 und 4 werden Zusatz in der Folgestunde.\n– Fehlen Steckwürfel, Bauklötze in zwei Farben stapeln.\nErwartete Ergebnisse\n– 4 Zweiertürme, 8 Dreiertürme, 16 Vierertürme.\n– Verschiedene Ordnungen sind richtig, wenn man an ihnen eine Lücke erkennt.\nOrganisation\n– An der Tafel wird eine Ordnung ausführlich nachvollzogen. Andere Ordnungen dürfen daneben stehen.",
+  "sachanalyse": "Kombinatorische Aufgaben\n– Ziel ist es, die Anzahl aller Möglichkeiten zu ermitteln, die erst aus den einzelnen Elementen erstellt werden müssen [[pkdfm16 24]]\n– Vollständigkeit muss begründet und doppeltes Zählen ausgeschlossen werden [[pkdfm16 24]]\n– Zur Einordnung wird gefragt, ob alle Elemente benötigt werden oder nur eine Auswahl [[pkdfm16 27]]\n– Weitere Fragen sind, ob Elemente mehrfach verwendet werden dürfen und ob die Reihenfolge zählt [[pkdfm16 27]]\n– Zählt die Reihenfolge, spricht man von Anordnungsproblemen, etwa von der Variation mit Wiederholung [[pkdfm16 28]]\n\nZählen mit System\n– Kinder entwickeln eigene Ordnungen, zum Beispiel von klein nach groß oder aus dem vorherigen Fall abgeleitet [[pkdgeldinfo 2]]\n– Das systematische Aufschreiben in einer geordneten Liste hilft, alle Fälle zu finden [[pkdzzbasis 2]]\n\nZiele und Schwierigkeiten\n– Kinder lösen solche Aufgaben zuerst durch Ausprobieren, später zunehmend systematisch [[pkdwkombi]]\n– Dabei helfen Legematerial, Zeichnungen, Tabellen und Baumdiagramme, die verglichen werden können [[pkdwkombi]]\n– Typische Schwierigkeiten sind doppelt gezählte Möglichkeiten und fehlende Begründungen für die Vollständigkeit [[pkdgsup2 2]]",
   "lernvoraussetzungen": "Die Kinder kennen Steckwürfel und unterscheiden oben und unten sowie zwei Farben sicher. Einfaches Probieren ist bekannt. Das geordnete Suchen und das Begründen, dass nichts fehlt, sind neu.",
   "lv": {
    "vw": [
@@ -299,7 +324,129 @@
    "Der Schüler kann mit roten und blauen Steckwürfeln ohne Doppelungen verschiedene Türme aus drei Würfeln finden.",
    "Der Schüler kann durch Umlegen der Türme und Turmkarten nach einer selbst gewählten Regel die gefundenen Türme ordnen.",
    "Der Schüler kann anhand der geordneten Türme nachvollziehbar begründen, warum bei dieser Ordnung kein Turm fehlen kann."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Turmkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' width='60' height='130'%3E%3Crect x='8' y='84' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='44' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='4' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='3' y='124' width='50' height='6' fill='%238a96a3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' width='60' height='130'%3E%3Crect x='8' y='84' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='44' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='4' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='3' y='124' width='50' height='6' fill='%238a96a3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' width='60' height='130'%3E%3Crect x='8' y='84' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='44' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='4' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='3' y='124' width='50' height='6' fill='%238a96a3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' width='60' height='130'%3E%3Crect x='8' y='84' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='44' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='4' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='3' y='124' width='50' height='6' fill='%238a96a3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' width='60' height='130'%3E%3Crect x='8' y='84' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='44' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='4' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='3' y='124' width='50' height='6' fill='%238a96a3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' width='60' height='130'%3E%3Crect x='8' y='84' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='44' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='4' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='3' y='124' width='50' height='6' fill='%238a96a3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' width='60' height='130'%3E%3Crect x='8' y='84' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='44' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='4' width='40' height='40' fill='%23e53935' stroke='%23222' stroke-width='2'/%3E%3Crect x='3' y='124' width='50' height='6' fill='%238a96a3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' width='60' height='130'%3E%3Crect x='8' y='84' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='44' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='8' y='4' width='40' height='40' fill='%231e63d6' stroke='%23222' stroke-width='2'/%3E%3Crect x='3' y='124' width='50' height='6' fill='%238a96a3'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kein Turm fehlt, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Wie viele Türme? Wie merken wir, dass keiner fehlt?\n\nUnten rot: 4 Türme\nUnten blau: 4 Türme\n4 und 4 sind 8\n\nVon unten nach oben gelesen:\nrot rot rot · rot rot blau · rot blau rot · rot blau blau\nblau rot rot · blau rot blau · blau blau rot · blau blau blau\n\nZweiertürme: 4 (rot rot, rot blau, blau rot, blau blau)\nVierertürme: 16, weil auf jeden Dreierturm oben Rot oder Blau kommt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine dritte Farbe",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt jedem Paar sechs gelbe Würfel dazu: „Jetzt gibt es drei Farben, die Türme haben nur zwei Stockwerke. Wie viele findet ihr? Ordnet so, dass keiner fehlt.“\nFragt: „Was ist wie vorhin, was ist anders?“",
+   "kinder": "Bauen Türme aus zwei Würfeln in Rot, Blau und Gelb und ordnen nach dem unteren Würfel.\nFinden drei Gruppen mit je drei Türmen und sagen: „3 und 3 und 3 sind 9.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar zusätzlich gelbe Steckwürfel"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die früh begründen können. Dieselbe Ordnung nach dem unteren Würfel trägt auch bei drei Farben, nur gibt es nun drei Gruppen."
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Turmkarten“ 12-mal kopieren und an den gestrichelten Linien zerschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Große Turmkarten drucken, Forscherblatt 24-mal kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Je Paar 15 rote und 15 blaue Steckwürfel in eine Dose zählen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Türme aus Rot und Blau stehen für alle Aufgaben, bei denen an mehreren Stellen dieselbe Auswahl getroffen wird. An acht Fällen lässt sich vollständig prüfen, ob eine Ordnung Lücken sichtbar macht, und dieselbe Ordnung trägt auch bei mehr Stockwerken.",
+   "gegenwart": "Zweitklässler bauen mit Steckwürfeln und Bausteinen und vergleichen dabei ihre Werke. Ob zwei Türme gleich sind, wenn dieselben Farben anders herum liegen, ist unter ihnen oft strittig. Die Stunde gibt dafür eine klare Vereinbarung.",
+   "zukunft": "Das Festhalten einer Stelle und Durchprobieren der anderen ist der erste Schritt zum Baumdiagramm in Klasse 3 und 4. Auch beim Begründen, warum eine Sammlung von Fällen vollständig ist, wird später genauso geordnet.",
+   "struktur": "Jeder Würfel kann rot oder blau sein, unabhängig von den anderen. Jeder neue Würfel verdoppelt deshalb die Zahl der Türme: 2, 4, 8, 16. Wer nach dem unteren Würfel sortiert, sieht in jeder Gruppe alle Zweiertürme wieder.",
+   "zugang": "Zwei Türme mit denselben Farben in anderer Reihenfolge werfen die Frage auf, was „verschieden“ heißt. Die Vermutung mit den Fingern macht neugierig auf die wirkliche Zahl. Das Verstecken einer Karte zeigt, warum man Ordnung braucht.",
+   "reduktion": "Es gibt nur zwei Farben und drei Stockwerke, denn acht Türme sind noch zu bauen und nebeneinanderzulegen. Die Rechnung 2 · 2 · 2 und Fachwörter bleiben weg. „Unten bleibt unten“ ersetzt die Bedingung, dass die Reihenfolge zählt.",
+   "methodik": "Erst wird ungeordnet gesucht, damit das Doppelte als eigenes Problem auftritt. Die Karten ergänzen die Würfel, weil sich Bilder leichter umlegen lassen als wacklige Türme. Zu zweit prüft ein Kind jeden Turm des anderen. Eine vorgegebene Liste würde das Ordnen abnehmen, um das es geht.",
+   "diff": "Alle bauen, ordnen und begründen. Die Basis beginnt mit den vier Zweiertürmen und setzt darauf einen dritten Würfel, Erweitert sucht eine zweite Ordnung und erklärt die Vierertürme. Wer nach drei Minuten nur ungeprüfte oder doppelte Türme hat, startet mit den Zweiertürmen.",
+   "schwierig": "Türme werden umgedreht und als gleich aussortiert: den grauen Balken zeigen und an beiden Türmen von unten lesen. Die Kinder halten die Suche für beendet, weil ihnen nichts mehr einfällt: nach allen Türmen mit Rot unten fragen. Beim Begründen wird nur gezählt: eine Karte wegnehmen und fragen, wie man sie wiederfindet."
+  }
  },
  "blaetter": [
   {
@@ -313,15 +460,15 @@
    },
    "bs": [
     {
-     "text": "Male jeden Turm rot und blau an. Schneide an den gestrichelten Linien aus. Lege dann gleiche Türme übereinander und behalte nur einen.",
+     "text": "Male auf jede Karte einen eurer Türme. Zwei gleiche braucht ihr nicht. Manche Karten bleiben leer.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20520%20282%22%20width%3D%22520%22%20height%3D%22282%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2220%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%2288%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22106%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22174%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22192%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22260%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22278%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22346%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22364%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22432%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22450%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%222%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2220%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%2288%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22106%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22174%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22192%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22260%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22278%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22346%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22364%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22432%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22450%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3C/svg%3E",
-     "ratio": 0.5423,
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 434 422' width='434' height='422'%3E%3Crect x='2' y='2' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='25' y='88' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='25' y='52' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='25' y='16' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='20' y='124' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='88' y='2' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='111' y='88' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='111' y='52' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='111' y='16' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='106' y='124' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='174' y='2' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='197' y='88' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='197' y='52' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='197' y='16' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='192' y='124' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='260' y='2' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='283' y='88' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='283' y='52' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='283' y='16' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='278' y='124' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='346' y='2' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='369' y='88' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='369' y='52' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='369' y='16' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='364' y='124' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='2' y='142' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='25' y='228' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='25' y='192' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='25' y='156' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='20' y='264' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='88' y='142' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='111' y='228' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='111' y='192' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='111' y='156' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='106' y='264' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='174' y='142' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='197' y='228' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='197' y='192' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='197' y='156' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='192' y='264' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='260' y='142' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='283' y='228' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='283' y='192' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='283' y='156' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='278' y='264' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='346' y='142' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='369' y='228' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='369' y='192' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='369' y='156' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='364' y='264' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='2' y='282' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='25' y='368' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='25' y='332' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='25' y='296' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='20' y='404' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='88' y='282' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='111' y='368' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='111' y='332' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='111' y='296' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='106' y='404' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='174' y='282' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='197' y='368' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='197' y='332' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='197' y='296' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='192' y='404' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='260' y='282' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='283' y='368' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='283' y='332' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='283' y='296' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='278' y='404' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='346' y='282' width='82' height='136' fill='none' stroke='%238a96a3' stroke-dasharray='5 4'/%3E%3Crect x='369' y='368' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='369' y='332' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='369' y='296' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='364' y='404' width='46' height='6' fill='%238a96a3'/%3E%3C/svg%3E",
+     "ratio": 0.9724,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
@@ -348,48 +495,54 @@
    },
    "bs": [
     {
-     "anw": "Türme aus 2 Würfeln. Finde alle. Male sie in das Feld.",
-     "kontext": "tuerme",
-     "k": 2,
-     "m": 3,
-     "gleich": false,
-     "ziffern": [
-      2,
-      5,
-      7
-     ],
-     "typ": "kombinatorik",
-     "niveau": 1
+     "typ": "aufgabe",
+     "anw": "Türme aus 2 Würfeln: Male alle. Gleiche zählen nicht.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
     },
     {
-     "anw": "Türme aus 3 Würfeln. Male deine geordneten Türme in das Feld.",
-     "kontext": "tuerme",
-     "k": 3,
-     "m": 3,
-     "gleich": false,
-     "ziffern": [
-      2,
-      5,
-      7
-     ],
-     "typ": "kombinatorik",
-     "niveau": 2
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 86' width='660' height='86'%3E%3Crect x='36.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='36.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='31.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='146.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='146.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='141.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='256.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='256.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='251.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='366.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='366.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='361.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='476.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='476.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='471.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='586.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='586.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='581.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3C/svg%3E",
+     "ratio": 0.1303,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
     },
     {
+     "typ": "aufgabe",
+     "anw": "Türme aus 3 Würfeln: Male eure Türme geordnet hinein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 118' width='660' height='118'%3E%3Crect x='15.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='15.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='15.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='10.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='81.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='81.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='81.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='76.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='147.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='147.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='147.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='142.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='213.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='213.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='213.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='208.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='279.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='279.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='279.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='274.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='345.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='345.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='345.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='340.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='411.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='411.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='411.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='406.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='477.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='477.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='477.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='472.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='543.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='543.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='543.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='538.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='609.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='609.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='609.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='604.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3C/svg%3E",
+     "ratio": 0.1788,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
      "anw": "Woher weißt du, dass kein Turm fehlt? Schreibe auf.",
      "loesung": "Unten liegt entweder Rot oder Blau. Zu jedem unteren Würfel gibt es 4 Türme, denn darüber passen die 4 Türme aus 2 Würfeln. 4 und 4 sind 8.",
      "niveau": 2,
      "z": 3,
-     "lin": "",
-     "typ": "aufgabe"
+     "lin": ""
     },
     {
+     "typ": "aufgabe",
      "anw": "Wie viele Türme aus 4 Würfeln gibt es? Erkläre ohne alle zu bauen.",
      "loesung": "16. Auf jeden der 8 Türme kommt oben entweder Rot oder Blau: 8 und 8 sind 16.",
      "niveau": 3,
      "z": 2,
-     "lin": "",
-     "typ": "aufgabe"
+     "lin": ""
     }
    ]
   }

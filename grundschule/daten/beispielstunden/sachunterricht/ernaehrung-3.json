@@ -222,8 +222,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Lässt Teller wegräumen und Hände waschen.\nHängt die fünf Zeitenkarten an die Tafel und spricht sie mit den Kindern: Frühstück, Pause, Mittag, Nachmittag, Abend. Tippt je Karte an einen Finger.\nMacht vor: Hand mit gespreizten Fingern auf ein Blatt legen, umfahren, in den Daumen eine Banane malen: „Die esse ich zum Frühstück.“\nFragt einzelne Kinder: „Was kommt in deinen Pausenfinger?“",
-    "kinder": "Legen die Hand auf ein A5-Blatt und umfahren sie. Wer mag, lässt das Nachbarkind fahren.\nMalen in jeden Finger ein Obst oder Gemüse, das sie sich zu dieser Zeit vorstellen können.\nSagen: „In die Pause kommt meine Möhre.“",
+    "lehrer": "Lässt Teller wegräumen und Hände waschen.\nHängt die fünf Zeitenkarten an die Tafel und spricht sie mit den Kindern: Frühstück, Pause, Mittag, Nachmittag, Abend. Tippt je Karte an einen Finger.\nMacht vor: Hand mit gespreizten Fingern auf ein Blatt legen, umfahren, an die Daumenspitze eine Banane malen: „Die esse ich zum Frühstück.“\nFragt einzelne Kinder: „Was kommt an deinen Pausenfinger?“",
+    "kinder": "Legen die Hand auf ein A4-Blatt und umfahren sie. Wer mag, lässt das Nachbarkind fahren.\nMalen an jede Fingerspitze ein Obst oder Gemüse, das sie sich zu dieser Zeit vorstellen können.\nSagen: „In die Pause kommt meine Möhre.“",
     "medien": [
      {
       "typ": "karten",
@@ -237,27 +237,27 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind 1 A5-Blatt, Buntstifte"
+      "name": "je Kind 1 A4-Blatt, Buntstifte"
      }
     ],
     "kommentar": "Der eigene Handumriss bindet die Zahl fünf an den Körper. Die Zeiten verteilen die fünf Portionen auf den Tag, statt sie auf einmal zu denken.",
     "auftrag": [
      "10 Minuten",
-     "Umfahre deine Hand und male in jeden Finger ein Obst oder Gemüse.",
+     "Umfahre deine Hand und male an jede Fingerspitze ein Obst oder Gemüse.",
      "Jedes Kind für sich",
      "Zeitenkarten und Bildkarten",
-     "Fertig, wenn alle Finger ein Bild haben.",
+     "Fertig, wenn alle Fingerspitzen ein Bild haben.",
      "Zeige und erzähle es dem Nachbarkind.",
      "Handbild"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Hat die Zeitenkarten Frühstück, Pause und Mittag klein vor sich, malt in drei Finger je ein Bild nach den Bildkarten und zeigt, wann er es essen würde."
+      "t": "Hat die Zeitenkarten Frühstück, Pause und Mittag klein vor sich, malt an drei Finger je ein Bild nach den Bildkarten und zeigt, wann er es essen würde."
      },
      {
       "n": "Erweitert",
-      "t": "Malt alle fünf Finger in verschiedenen Farben mit Gemüse in mindestens zwei Fingern und schreibt, wenn möglich, den Anfangsbuchstaben unter jedes Bild."
+      "t": "Malt an alle fünf Finger Bilder in verschiedenen Farben mit Gemüse in mindestens zwei Fingern und schreibt, wenn möglich, den Anfangsbuchstaben unter jedes Bild."
      }
     ]
    },
@@ -287,7 +287,7 @@
     "kommentar": "Aus 24 Händen wird ein gemeinsames Bild, in dem jedes Kind vorkommt. Es hängt weiter im Raum und erinnert in der Frühstückspause an die fünf Hände."
    }
   ],
-  "material": "Für 24 Kinder: 4 Gurken, 12 Möhren, 8 Äpfel, 6 Paprika, 8 Bananen, 500 g kernlose Trauben\nLehrkraft: Brett, Messer, 6 Platten, 24 Teller, 24 Servietten, 6 Reststeller mit je 1 Löffel\nSeife, Handtücher\n24 A5-Blätter, Buntstifte, Packpapier, Klebeband",
+  "material": "Für 24 Kinder: 4 Gurken, 12 Möhren, 8 Äpfel, 6 Paprika, 8 Bananen, 500 g kernlose Trauben\nLehrkraft: Brett, Messer, 6 Platten, 24 Teller, 24 Servietten, 6 Reststeller mit je 1 Löffel\nSeife, Handtücher\n24 A4-Blätter, Buntstifte, Packpapier, Klebeband",
   "notizen": "Plan B\n– Zeit knapp: Handbild nur mit drei Fingern, die übrigen in der Frühstückspause.\n– Zu wenig Obst: Platten auf zwei Tische zusammenlegen, jedes Kind legt nacheinander.\nErwartetes Ergebnis\n– Eine halbe Banane oder ein kleiner Apfel füllt die Hand, von Trauben braucht es mehrere.\nSicherheit\n– Allergien und Unverträglichkeiten vorher abfragen, betroffene Sorten weglassen.\n– Trauben längs halbieren, Möhren in dünne Stifte, Apfel ohne Kerngehäuse.\n– Nur die Lehrkraft schneidet, vor der Stunde. Im Sitzen essen.\n– Wer krank ist, legt nur auf den eigenen Teller.",
   "sachanalyse": "Die Hand als Maß\n– Jedes Kästchen der Ernährungspyramide steht für eine Portion, ihre Größe richtet sich nach der eigenen Hand oder nach Maßen aus dem Alltag [[epp 1]] [[mes 6]]\n– Für Obst und Gemüse sind fünf Portionen am Tag vorgesehen, die Ebene ist grün für reichlich [[epp 1]] [[mes 6]]\n– Die Portionszahlen sind Richtwerte: Ein weniger guter Tag lässt sich im Lauf der Woche ausgleichen [[epp 1]] [[mes 6]]\n– Das Entdeckerheft rät, viel Gemüse und viel Pflanzliches zu essen [[mes 6]]\nÜber den Tag verteilt\n– Zum Pyramidenfrühstück gehört Gemüse oder Obst der Saison [[mfj 15]]\n– Ein gutes Pausenbrot enthält buntes Gemüse oder Obst [[mfj 15]]\nProbieren ohne Druck\n– Unterricht knüpft an Esserfahrungen an, denn nur was Kinder kennen, können sie mögen lernen [[mfj 5]] [[mwt 3]] [[sas 6–7]]\n– „Gesund“ ist für Kinder kein Grund zum Essen; besser spricht man über Vorlieben und zeigt, wie gut es schmeckt [[mfj 5]] [[mwt 3]] [[sas 6–7]]\n– Allergien und Unverträglichkeiten werden vorher mit einem Elternbrief abgefragt [[mfj 8]]",
   "lernvoraussetzungen": "Die Kinder kennen gängige Obst- und Gemüsesorten aus Familie und Pause und können bis 5 zählen. Lesen ist nicht nötig. Einige probieren ungern Unbekanntes.",

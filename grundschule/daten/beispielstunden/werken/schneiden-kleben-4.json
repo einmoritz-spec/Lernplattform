@@ -132,12 +132,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Schiebt wortlos die Griffe der Musterzange zusammen: Sie schnellt vor und greift ein Radiergummi.\nGibt die Zange herum: „Wie viele Streifen? Wo sitzen die Klammern?“\nZeigt zum Schluss eine zweite Zange mit einem versetzten Loch: Sie klemmt oder läuft schief.\nFragt: „Was ist hier wohl anders?“",
+    "lehrer": "Schiebt wortlos die Griffe der Musterzange zusammen: Sie schnellt vor und greift einen Radiergummi.\nGibt die Zange herum: „Wie viele Streifen? Wo sitzen die Klammern?“\nZeigt zum Schluss eine zweite Zange mit einem versetzten Loch: Sie klemmt oder läuft schief.\nFragt: „Was ist hier wohl anders?“",
     "kinder": "Beobachten und erproben die Griffe.\nZählen sechs Streifen und sieben Klammern.\nBeschreiben: „In jedem Streifen sind drei Löcher, eins in der Mitte.“\nVermuten: „Da stimmt ein Loch nicht.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Musterzangen (eine davon mit 5 mm versetztem Loch), 1 Radiergummi"
+      "name": "2 Musterzangen (eine mit 5 mm versetztem Loch), 1 Radiergummi"
      }
     ],
     "kommentar": "Die klemmende Zange stellt die Genauigkeit als echtes Problem vor. Untersuchen kommt vor Erklären."
@@ -166,7 +166,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar 2 Fotokartons 148 × 160 mm, Weißleim, Klebestift, Pinsel, Zeitung, Bücher"
+      "name": "je Paar 2 Fotokartons, Weißleim mit Pinsel, Klebestift, Zeitung, Bücher"
      }
     ],
     "kommentar": "Kleben steht am Anfang, damit das Brett pressen kann, während geplant wird. Die Wahl des Klebstoffs verlangt eine Begründung.",
@@ -250,6 +250,10 @@
      {
       "typ": "frei",
       "name": "je Paar 1 Stahlmaßstab, 1 Geodreieck, spitzer Bleistift"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Angerissen wird auf dem ganzen Brett. So sitzen die Löcher in allen Streifen an derselben Stelle.",
@@ -288,7 +292,7 @@
      3,
      5
     ],
-    "lehrer": "Bleibt an der Handhebelschere und ruft die Paare einzeln auf, je etwa anderthalb Minuten.\nLässt ein Kind jeden Schnitt ansagen und den Niederhalter drücken.\nZeigt an der Lochstation: Zange genau über das Kreuz, Unterlage darunter.\nÜbernimmt das Lochen, wo die Kraft nicht reicht.",
+    "lehrer": "Bleibt an der Handhebelschere und ruft die Paare einzeln auf, je etwa anderthalb Minuten.\nLässt ein Kind jeden Schnitt ansagen und den Niederhalter drücken. Die Finger bleiben hinter dem Niederhalter.\nZeigt an der Lochstation: Zange genau über das Kreuz, Unterlage darunter.\nÜbernimmt das Lochen, wo Kraft oder Geschick nicht reichen.",
     "kinder": "Kommen mit dem Brett zur Schere, ein Kind schneidet drei Streifen, das andere die übrigen.\nLegen die Streifen aufeinander und vergleichen die Breite.\nLochen an den Kreuzen.\nVerbinden zwei Streifen in der Mitte zum X und hängen drei X an den Enden aneinander. Die Klammern bleiben locker.\nWer wartet, locht auf einem Restkarton zur Probe.",
     "medien": [
      {
@@ -302,7 +306,7 @@
      },
      {
       "typ": "frei",
-      "name": "1 Handhebelschere, 4 Revolverlochzangen mit Unterlagen, je Paar 9 Musterklammern, Restkarton"
+      "name": "1 Handhebelschere, 4 Revolverlochzangen mit Unterlagen, je Paar 10 Musterklammern, Restkarton"
      },
      {
       "typ": "werkz",
@@ -374,8 +378,8 @@
      4,
      5
     ],
-    "lehrer": "Lässt zwei Paare mit sehr verschieden laufenden Zangen vorführen.\nFragt: „Was war entscheidend?“ und hält die Antworten an der Tafel fest.\nLegt die Zielscheibe mit den Feldern Genauigkeit und Zusammenarbeit aus.",
-    "kinder": "Führen vor und lesen ihren Protokollsatz.\nNennen: gleich breite Streifen, Löcher an derselben Stelle, fest geklebt, lockere Klammern.\nSetzen je einen Punkt in beide Felder und nennen eine Absprache, die geholfen hat.",
+    "lehrer": "Lässt zwei Paare mit sehr verschieden laufenden Zangen vorführen.\nFragt: „Was war entscheidend?“ und hält die Antworten an der Tafel fest.\nFragt nach dem Tipp aus Aufgabe 6.\nLegt die Zielscheibe mit den Feldern Genauigkeit und Zusammenarbeit aus.",
+    "kinder": "Führen vor und lesen ihren Protokollsatz.\nNennen: gleich breite Streifen, Löcher an derselben Stelle, fest geklebt, lockere Klammern.\nLesen ihren Tipp vor.\nSetzen je einen Punkt in beide Felder und nennen eine Absprache, die geholfen hat.",
     "medien": [
      {
       "typ": "blatt",
@@ -394,8 +398,8 @@
     "kommentar": "Die Kriterien entstehen aus dem eigenen Bau und gelten für jedes bewegliche Werkstück."
    }
   ],
-  "material": "12 Paare, je: 2 Fotokartons (etwa 300 g) 148 × 160 mm, für Erweitert 210 × 160 mm, Weißleim mit Pinsel, Zeitung, 9 bis 12 Musterklammern, Stahlmaßstab, Geodreieck, Bleistift\nRaum: 1 Handhebelschere mit Niederhalter, 4 Revolverlochzangen mit Unterlagen, Klebestifte zum Vergleich, Bücher zum Pressen, 6 Radiergummis, Restkarton, 3 Lochschablonen, 2 Musterzangen, Zielscheibe",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein bewegliches Werkstück läuft nur, wenn die Streifen gleich breit, die Löcher an derselben Stelle und die Lagen fest geklebt sind.\n– Jedes Paar baut eine Zange. Beide Kinder reißen an, schneiden und lochen.\nDifferenzierung\n– Basis: vier Streifen und Lochschablone. Die Zange ist kürzer, funktioniert aber genauso.\n– Erweitert: acht Streifen auf breiterem Brett. Sie reicht weiter und wackelt mehr.\nSicherheit\n– Handhebelschere nur unter Aufsicht der Lehrkraft, nur ein Kind, Niederhalter benutzen. Sonst gesichert.\n– Lochzange nur auf Unterlage, Finger weg vom Stempel. Mit den Enden der Klammern vorsichtig umgehen.\nFrühe Paare\n– Sie kleben kleine Stücke Moosgummi an die Spitzen und prüfen, ob die Zange besser greift.\nWenn die Zeit knapp wird\n– Die Lehrkraft locht mit. Das Fehlerprotokoll wird mündlich gegeben und später geschrieben.",
+  "material": "12 Paare, je: 2 Fotokartons (etwa 300 g) 148 × 160 mm, für Erweitert 210 × 160 mm, Weißleim mit Pinsel, Zeitung, bis zu 10 Musterklammern, Stahlmaßstab, Geodreieck, Bleistift\nRaum: 1 Handhebelschere mit Niederhalter, 4 Revolverlochzangen mit Unterlagen, Klebestifte zum Vergleich, Bücher zum Pressen, 6 Radiergummis, Restkarton, 3 Lochschablonen, 4 Ersatzbretter, 2 Musterzangen, Zielscheibe",
+  "notizen": "Plan B\n– Brett noch weich: mit einem Ersatzbrett weiterarbeiten.\n– Zeit knapp: Die Lehrkraft locht mit, das Fehlerprotokoll wird mündlich gegeben.\nErwartete Ergebnisse\n– Sechs Streifen 160 mm × 20 mm, Lochmitten bei 10, 80 und 150 mm, sieben Klammern.\nOrganisation\n– Jedes Paar baut eine Zange. Beide Kinder reißen an, schneiden und lochen.\n– Frühe Paare kleben Moosgummi an die Spitzen.\nSicherheit\n– Handhebelschere nur unter Aufsicht, nur ein Kind, Niederhalter benutzen, Finger hinter dem Niederhalter. Sonst gesichert.\n– Lochzange nur auf Unterlage, Finger weg vom Stempel.\n– Vorsicht mit den Spitzen der Klammern.",
   "sachanalyse": "Schneiden am geraden Riss\n– Die Handhebelschere schneidet am geraden Riss [[lpwe26 11]]\n– Sie schneidet bis zum Format A2 und muss gegen unbefugtes Benutzen gesichert sein [[swk 40, 41, 42, 43]]\n– Bei Schneidemaschinen arbeitet immer nur ein Kind, mit einem Blatt und mit Niederhalter [[guvpap]]\nLochen\n– Die Revolverlochzange locht Papierwerkstoffe und textile Materialien [[swk 40, 41, 42, 43]]\n– Allein lochen Kinder nur, wenn sie es schon sehr geschickt können, sonst hilft die Lehrkraft [[swk 12, 13]]\n– Unter das Werkstück gehört beim Lochen eine Unterlage aus Gummi oder Hartholz [[swk 12, 13]]\nKleben\n– Weißleim eignet sich für Karton und Pappe, er wird mit dem Pinsel aufgetragen und gepresst [[guvpap]]\n– Holzleim und Dispersionskleber gelten als unbedenklich [[guvpap]]\n– Der Klebestift passt zu Papier auf Papier [[guvpap]]",
   "lernvoraussetzungen": "Die Kinder können Längen in Millimetern messen, eine Linie im rechten Winkel mit dem Geodreieck zeichnen und zu zweit Aufgaben absprechen. Die Handhebelschere kennen sie noch nicht oder nur vom Zusehen.",
   "lv": {
@@ -480,6 +484,10 @@
     "tage": 2
    },
    {
+    "t": "4 Ersatzbretter doppelt kleben und pressen",
+    "tage": 1
+   },
+   {
     "t": "Bauplan kopieren, Karten drucken",
     "tage": 1
    }
@@ -521,7 +529,7 @@
      {
       "v": "Nur schneiden, wenn die Lehrkraft dabei ist.",
       "r": "",
-      "bild": "zeichen:warten"
+      "bild": "zeichen:nein"
      },
      {
       "v": "Lochen nur auf der Unterlage.",
@@ -539,9 +547,9 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "1. Schneiden. 2. Breite vergleichen. 3. Lochen. 4. Zwei Streifen in der Mitte zum X. 5. Die X an den Enden verbinden. Klammern locker lassen. Wechselt euch ab.",
+      "v": "1 Schneiden.\n2 Breite vergleichen.\n3 Lochen.\n4 Zwei Streifen zum X.\n5 X an den Enden verbinden.\nKlammern locker. Wechselt euch ab.",
       "r": "",
-      "bild": "zeichen:bauen"
+      "bild": ""
      }
     ]
    },
@@ -558,7 +566,42 @@
    "Die Schülerinnen und Schüler können an Handhebelschere und Lochzange sicher und unter Einhaltung der Regeln die Teile der Zange zuschneiden.",
    "Die Schülerinnen und Schüler können bei der Funktionsprobe mit „weil“ begründen, warum eine Zange klemmt oder leicht läuft.",
    "Die Schülerinnen und Schüler können in der Partnerarbeit verlässlich die Aufgaben aufteilen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo greift die Zange am stärksten?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Fragt: „Haltet die Griffe weit offen oder fast zusammen. Wann bewegt sich die Spitze schneller, wann könnt ihr fester zupacken? Vermutet erst.“",
+   "kinder": "Vermuten, drücken die Griffe langsam zusammen und beobachten die Spitze.\nBeschreiben: „Am Anfang fährt sie weit vor, am Ende kaum noch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die fertigen Zangen, Radiergummis"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, deren Zange läuft. Sie schauen auf die Bewegung selbst und nicht nur auf die Fertigung. Ohne diese Aufgabe fehlt für das Stundenziel nichts."
+  },
+  "dida": {
+   "exemplar": "Die Scherenzange steht für bewegliche Werkstücke aus gleichen Teilen. An ihr wird unübersehbar, was auch für Hampelmann oder Gelenkfigur gilt: Passen die Gelenkpunkte nicht zueinander, bewegt sich nichts richtig.",
+   "gegenwart": "Greifzangen kennen Kinder als Spielzeug und vom Müllsammeln, das Scherengitter von Hebebühnen oder vom ausziehbaren Spiegel. Selbst bauen sie meist nach Augenmaß, und Abweichungen bleiben dort folgenlos.",
+   "zukunft": "Anreißen in Millimetern, Maße von einer gemeinsamen Kante abnehmen und technische Skizzen lesen braucht jedes spätere Werkstück aus Holz oder Metall, ebenso das Zeichnen mit dem Geodreieck in Mathematik.",
+   "struktur": "Je zwei Streifen drehen sich um ihre Mitte, die X hängen an den Enden zusammen. Drückt man die Griffe zusammen, werden alle X gleichzeitig schmaler und länger. Deshalb wirkt ein falsch sitzendes Loch auf die ganze Kette, und mehr X bedeuten mehr Reichweite, aber auch mehr Spiel.",
+   "zugang": "Die vorschnellende Zange will man sofort selbst ausprobieren. Die zweite, die klemmt, obwohl sie fast gleich aussieht, macht die Genauigkeit zur Frage.",
+   "reduktion": "Gebaut wird eine Kette aus drei X mit vorgegebenen Maßen. Hebelgesetze und Winkel bleiben unbenannt, die Kinder beschreiben nur, was sich bewegt. Die Basisfassung mit zwei X zeigt dasselbe Prinzip.",
+   "methodik": "Geklebt wird zuerst, damit der Leim während des Planens pressen kann. Angerissen wird auf dem ganzen Brett, so tragen alle Streifen die gleichen Lochabstände. Die eine Handhebelschere setzt den Takt, darum wird sie von der Lehrkraft begleitet und Wartende lochen zur Probe.",
+   "diff": "Jedes Paar klebt, reißt an, schneidet, locht, baut und begründet. Die Basis baut vier Streifen mit Lochschablone und Rollenvorschlägen. Erweitert baut acht Streifen auf breiterem Brett, erklärt die Regeln weiter und sagt voraus, wie sich die Länge ändert. Wer beim Eintragen der Maße in Aufgabe 1 unsicher ist, bekommt die Schablone.",
+   "schwierig": "Die Zange klemmt: Streifen abnehmen, übereinanderlegen und die Lochmitten vergleichen. Maße wurden von verschiedenen Enden genommen: die linke Kante markieren und neu messen. Das Brett ist noch feucht und weich: weiter pressen lassen und mit einem vorbereiteten Brett arbeiten."
+  }
  },
  "blaetter": [
   {

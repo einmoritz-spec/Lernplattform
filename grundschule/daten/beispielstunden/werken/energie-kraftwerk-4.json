@@ -35,7 +35,7 @@
     "diff": {
      "an": true,
      "basis": "mit vier fertigen Schlitzen",
-     "erw": "mit acht fertigen Schlitzen"
+     "erw": "mit sechs fertigen Schlitzen und gleichem Abstand"
     },
     "daw": "konstruieren"
    },
@@ -115,12 +115,13 @@
     "tz": [
      3
     ],
-    "lehrer": "Hängt das Bild einer alten Wassermühle auf und wartet.\nFragt: „Das große Rad dreht sich. Niemand kurbelt. Wer macht das?“\nSammelt die Vermutungen an der Tafel.\nZeigt ein fertiges Modellrad und einen Faden mit Büroklammer: „Heute soll Wasser diese Klammer heben. Ihr baut das Rad.“",
+    "lehrer": "Hängt die Zeichnung der Wassermühle auf und wartet.\nFragt: „Das große Rad dreht sich. Niemand kurbelt. Wer macht das?“\nSammelt die Vermutungen an der Tafel.\nZeigt ein fertiges Modellrad und einen Faden mit Büroklammer: „Heute soll Wasser diese Klammer heben. Ihr baut das Rad.“",
     "kinder": "Beschreiben das Bild: Haus, großes Rad, Bach.\nVermuten: „Der Müller“, „Der Wind“, „Das Wasser drückt dagegen.“\nSchauen das Modellrad an und vermuten, wie die Klammer hochkommen könnte.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Bild einer alten Wassermühle mit Wasserrad"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Mühlenbild"
      },
      {
       "typ": "frei",
@@ -148,7 +149,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt die Teile und benennt sie: Korken, Löffel, Spieß als Achse, zwei Trinkhalmstücke als Lager.\nSteckt zwei Löffel verkehrt herum zueinander in den Korken: „Was passiert, wenn Wasser darauf fällt?“\nMacht vor, wie alle Löffelschalen in dieselbe Richtung zeigen.\nGibt die Reihenfolge an: Löffel stecken, Spieß durchschieben, Halme auffädeln, prüfen.",
+    "lehrer": "Zeigt die Teile und benennt sie: Korken, Löffel, Spieß als Achse, zwei Trinkhalmstücke als Lager.\nSteckt zwei Löffel so in den Korken, dass die Schalen gegeneinander zeigen: „Was passiert, wenn Wasser darauf fällt?“\nMacht vor, wie alle Löffelschalen in dieselbe Richtung zeigen.\nGibt die Reihenfolge an: Löffel stecken, Spieß durchschieben, Halme auffädeln, prüfen.",
     "kinder": "Sprechen die Namen der Teile nach.\nVermuten: „Dann weiß das Rad nicht, wohin.“\nDrehen den Finger in der Luft in eine Richtung.\nWiederholen die Reihenfolge an den Fingern.",
     "medien": [
      {
@@ -178,7 +179,7 @@
      1,
      4
     ],
-    "lehrer": "Verteilt je Paar eine Tüte mit Korken, Löffeln, Spieß und Halmen.\nHilft beim Durchschieben des Spießes durch das vorgestochene Loch.\nPrüft mit den Paaren: „Puste gegen einen Löffel. Dreht sich das Rad mit dem Spieß?“\nSchickt fertige Paare zum Nachbartisch helfen, ohne selbst zu bauen.",
+    "lehrer": "Verteilt je Paar eine Tüte mit Korken, Löffeln, Spieß und Halmen.\nHilft beim Durchschieben des Spießes durch das vorgestochene Loch.\nPrüft mit den Paaren: „Puste gegen einen Löffel. Dreht sich das Rad mit dem Spieß?“\nSchickt fertige Paare zum Nachbartisch: „Erklärt, aber baut nicht für die anderen.“",
     "kinder": "Ein Kind hält den Korken, das andere steckt. Nach jedem Löffel wird getauscht.\nSchieben gemeinsam den Spieß durch und fädeln die Halme auf.\nPusten und prüfen die Richtung der Löffel.\nHelfen mit Worten beim Nachbarpaar.",
     "medien": [
      {
@@ -204,11 +205,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Korken mit 4 fertigen Schlitzen und 4 Löffel. Das Rad ist schnell fertig und gut zu durchschauen."
+      "t": "Korken mit 4 fertigen Schlitzen und 4 Löffel. Das Rad ist schnell fertig und gut zu durchschauen. Danach hilft das Paar mit Worten beim Nachbarpaar."
      },
      {
       "n": "Erweitert",
-      "t": "Korken mit 8 fertigen Schlitzen und 8 Löffel. Die Löffel müssen mit gleichem Abstand und gleicher Richtung sitzen."
+      "t": "Korken mit 6 fertigen Schlitzen und 6 Löffel. Die Löffel sitzen mit gleichem Abstand und zeigen in dieselbe Richtung."
      }
     ]
    },
@@ -218,7 +219,7 @@
     "soz": [
      "ga"
     ],
-    "ort": "draußen",
+    "ort": "an Stationen",
     "methoden": [
      "Versuch",
      "Beobachten"
@@ -232,7 +233,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Wannen, 12 Becher mit je 200 ml Wasser, Eimer zum Nachfüllen"
+      "name": "6 Wannen, 12 Becher mit Strich bei 200 ml, Eimer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten"
      },
      {
       "typ": "frei",
@@ -256,7 +262,7 @@
     "soz": [
      "ga"
     ],
-    "ort": "draußen",
+    "ort": "an Stationen",
     "methoden": [
      "Versuch",
      "Erkunden"
@@ -271,6 +277,11 @@
      {
       "typ": "frei",
       "name": "je Paar 15 cm Faden, Klebeband, 6 Büroklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Aus der Drehung wird eine Arbeit. Die Wirkungskette Wasser, Rad, Spieß, Faden, Klammer ist Glied für Glied zu sehen.",
@@ -364,8 +375,9 @@
       "name": "1 gebautes Rad und eine Wanne"
      },
      {
-      "typ": "frei",
-      "name": "Bild der Wassermühle"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Mühlenbild"
      },
      {
       "typ": "karten",
@@ -376,9 +388,9 @@
     "kommentar": "Der Rückbezug auf die Mühle zeigt, dass das kleine Modell dasselbe Prinzip nutzt wie ein großes Rad."
    }
   ],
-  "material": "Je Paar (12 Paare und 2 Ersatz): 1 Korken mit 4 oder 8 Schlitzen und Loch, 4 oder 8 gleiche Mehrweglöffel aus Kunststoff mit gekürztem Stiel, 1 Schaschlikspieß ohne Spitze, 2 Trinkhalmstücke zu 3 cm, 15 cm dünner Faden, 6 Büroklammern, Klebeband\nJe Wanne (6): 2 Becher mit Strich bei 200 ml\nLehrkraft: Bild einer Wassermühle, Modellrad, 2 Eimer Wasser, Lappen, Handtücher, Zeitung",
-  "notizen": "Didaktischer Schwerpunkt\n– Ursache und Wirkung in einer Kette: Wasser dreht das Rad, der Spieß wickelt den Faden auf, die Klammer steigt.\n– Strom wird nicht erzeugt. Das bleibt den Klassen 3 und 4.\nDifferenzierung\n– Basis: vier Löffel, eine Klammer. Erweitert: acht Löffel, Klammern steigern. Alle bauen, halten und gießen.\nSicherheit\n– Schlitze schneiden und Loch vorstechen nur die Erwachsenen. Spießspitzen abschneiden.\n– Nasse Stellen im Haus sofort wischen. Bei Kälte drinnen über Wannen arbeiten und Ärmel hochschieben.\nWenn die Zeit knapp wird\n– Das Blatt nur ankreuzen, das Rad in der nächsten Stunde malen.\nWenn ein Rad nicht dreht\n– Sitzt der Korken locker auf dem Spieß? Zeigen alle Löffel gleich? Fällt das Wasser nur auf eine Seite?",
-  "sachanalyse": "Wasserkraft nutzen\n– Ein Wasserrad macht die Kraft des Wassers nutzbar [[swk 26]]\n– Wasserkraftwerke werden von Wasser angetrieben, das aus Flüssen oder Stauseen kommt [[uiuerz]]\n– Die Wasserkraft gehört zu den erneuerbaren Energiequellen [[swk 21]]\nWind, Wasser und Sonne\n– Windenergieanlagen nutzen den Wind als Antrieb [[uiuerz]]\n– Die Sonne lässt Wasser verdunsten, das als Regen zurückkommt, darum geht auch die Wasserkraft auf sie zurück [[uiuerz]]\n– Der Anteil erneuerbarer Energien am Stromverbrauch in Deutschland stieg von 6,3 Prozent im Jahr 2000 auf 55,1 Prozent im Jahr 2025 [[ubaee]]\nBauen im Unterricht\n– Ein selbst hergestelltes Produkt, das eine Naturkraft nutzt, lässt Kinder durch eigenes Forschen erleben, wie das geht [[swk 21]]\n– Bei Schwierigkeiten mit der Feinmotorik hilft eine vorgefertigte Konstruktion [[swk 24]]",
+  "material": "Je Paar (12 und 2 Ersatz): 1 Korken mit 4 oder 6 Schlitzen und Loch, 4 oder 6 gleiche Mehrweglöffel aus Kunststoff mit gekürztem Stiel, 1 Schaschlikspieß ohne Spitze, 2 Trinkhalmstücke zu 3 cm, 15 cm dünner Faden, 6 Büroklammern, Klebeband\nJe Wanne (6): 2 Becher mit Strich bei 200 ml\nLehrkraft: Modellrad, 2 Eimer Wasser, Lappen, Handtücher, Zeitung",
+  "notizen": "Plan B\n– Zeit knapp: Blatt nur ankreuzen, das Rad in der nächsten Stunde malen.\n– Rad dreht nicht: Sitzt der Korken fest auf dem Spieß? Zeigen alle Löffel gleich? Fällt das Wasser nur auf eine Seite?\n\nErwartete Ergebnisse\n– Von weit oben dreht sich das Rad schneller.\n– Die Klammer steigt, weil sich der Faden um den Spieß wickelt.\n\nSicherheit\n– Schlitze und Loch machen nur Erwachsene. Spießspitzen abschneiden.\n– Nasse Stellen sofort wischen. Ärmel hochschieben. Draußen nur bei warmem Wetter arbeiten.\n\nOrganisation\n– Wannen vor der Stunde auf Zeitung oder Handtücher stellen.",
+  "sachanalyse": "Wasserkraft nutzen\n– Ein Wasserrad macht die Kraft des Wassers nutzbar [[swk 26]]\n– Wasserkraftwerke werden von Wasser angetrieben, das aus Flüssen oder Stauseen kommt [[uiuerz]]\n– Die Wasserkraft gehört zu den erneuerbaren Energiequellen [[swk 21]]\nWind, Wasser und Sonne\n– Windenergieanlagen nutzen den Wind als Antrieb [[uiuerz]]\n– Die Sonne lässt Wasser verdunsten, das als Regen zurückkommt, darum geht auch die Wasserkraft auf sie zurück [[uiuerz]]\n– Mit einem Stromkreis ergänzt, lässt sich die Bewegung in elektrische Energie umwandeln und sichtbar machen [[swk 21]]\nBauen im Unterricht\n– Ein selbst hergestelltes Produkt, das eine Naturkraft nutzt, lässt Kinder durch eigenes Forschen erleben, wie das geht [[swk 21]]\n– Bei Schwierigkeiten mit der Feinmotorik hilft eine vorgefertigte Konstruktion [[swk 24]]",
   "lernvoraussetzungen": "Die Kinder kennen Wasser aus Hahn und Bach und wissen, dass es fließt. Stecken, Halten und Gießen gelingt. Kurze Sätze können sie lesen und schreiben.",
   "lv": {
    "vw": [
@@ -442,27 +454,23 @@
   ],
   "vorher": [
    {
-    "t": "Löffel und Korken sammeln, Löffelstiele auf etwa 3 cm kürzen",
-    "tage": 7
+    "t": "Korken und gleiche Mehrweglöffel sammeln, Löffelstiele auf etwa 3 cm kürzen",
+    "tage": 14
    },
    {
-    "t": "In die Korken 4 oder 8 Schlitze (etwa 1 cm tief) schneiden und längs ein Loch vorstechen, etwas dünner als der Spieß",
+    "t": "In die Korken 4 oder 6 Schlitze (etwa 6 mm tief) schneiden und längs ein Loch vorstechen, das etwas dünner als der Spieß ist",
     "tage": 3
    },
    {
-    "t": "Ein Modellrad bauen und ausprobieren: Der Löffel muss fest im Schlitz sitzen, ein Becher muss die Klammer 15 cm weit bringen oder zwei Becher dafür reichen, und von weit oben muss es sichtbar schneller drehen.",
+    "t": "Ein Modellrad ausprobieren: Sitzen die Löffel fest? Bringt ein Becher die Klammer 15 cm hoch? Dreht es von weit oben sichtbar schneller?",
     "tage": 3
    },
    {
-    "t": "Bild einer alten Wassermühle mit Wasserrad besorgen",
+    "t": "Materialtüten für 12 Paare und 2 Ersatz packen, Becher mit einem Strich bei 200 ml versehen",
     "tage": 1
    },
    {
-    "t": "Materialtüten für 12 Paare packen, Becher mit einem Strich bei 200 ml versehen",
-    "tage": 1
-   },
-   {
-    "t": "Wannen und Wasser auf dem Hof oder im Werkraum aufstellen",
+    "t": "Sechs Wannen mit Unterlage aufbauen und Wasser bereitstellen",
     "tage": 0
    }
   ],
@@ -502,8 +510,79 @@
       "bild": "zeichen:bauen"
      }
     ]
+   },
+   {
+    "id": "k3",
+    "name": "Bild der Wassermühle",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wer dreht das Rad?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 56L52 22l42 34' fill='#e0523a'/><path d='M18 52v62h68V52' fill='#fde68a'/><path d='M40 114V88h20v26' fill='#c98a4b'/><circle cx='128' cy='88' r='34' stroke='#8a5a2b' stroke-width='6'/><path d='M128 54v68M94 88h68M104 64l48 48M152 64l-48 48' stroke='#8a5a2b'/><circle cx='128' cy='88' r='7' fill='#1e2633'/><path d='M196 40h-46v12' stroke='#2563eb' stroke-width='9'/><path d='M150 56v4' stroke='#2563eb' stroke-width='7'/><path d='M4 128q14-8 28 0t28 0 28 0 28 0 28 0 28 0 24 0' stroke='#2563eb'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "langsam",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts gießen",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Die Klammer hängt wieder unten. Jetzt gießt ihr auf die andere Seite vom Rad.“\nFragt vor dem Gießen: „Wohin dreht sich das Rad? Zeigt es mit dem Finger.“\nFragt danach: „Was macht der Faden? Warum?“",
+   "kinder": "Zeigen ihre Vermutung mit dem Finger.\nGießen auf die andere Seite und sehen: Das Rad dreht sich andersherum.\nSagen: „Das Wasser drückt jetzt auf der anderen Seite. Der Faden wickelt sich ab und dann andersherum wieder auf.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Räder, Wannen und Becher aus der Gießprobe"
+    }
+   ],
+   "kommentar": "Die Kinder prüfen, ob der Ort des Wassers die Richtung bestimmt, und legen sich vorher fest. Die Reserve lohnt sich, wenn alle Klammern früh oben sind. Ohne sie ist das Ziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Wasserrad zeigt an einem durchschaubaren Ding, dass etwas, das sich bewegt, eine Arbeit verrichten kann. Die Kette aus Antrieb, drehender Achse und gehobener Last findet sich auch bei der Seilwinde oder beim Mühlrad. Hier ist jedes Glied mit den Augen zu verfolgen.",
+   "gegenwart": "Zweitklässler kennen Wasser, das drückt: aus dem Schlauch, unter der Dusche, im Bach. Wasserräder sehen sie an Mühlen, Spielplätzen oder als Sandspielzeug. Dass man damit etwas heben kann, ist den meisten neu.",
+   "zukunft": "In Klasse 3 und 4 wird aus der Drehung Strom, wenn statt des Fadens ein Generator an der Welle sitzt. Auch Winde, Achse und Lager begegnen beim Fahrzeug- und Getriebebau wieder. Wer die Kette hier gesehen hat, kann diese Teile dort deuten.",
+   "struktur": "Das fallende Wasser trifft die Löffel auf einer Seite der Achse und dreht das Rad. Der Spieß sitzt fest im Korken und dreht mit. Er wickelt den Faden auf, und der Faden zieht die Klammer hoch. Bleibt ein Glied aus, etwa ein locker sitzender Korken, steigt nichts.",
+   "zugang": "Die Mühle stellt die Frage, wer ein so großes Rad dreht, ohne zu kurbeln. Die Büroklammer am Faden gibt dem Bauen ein Ziel, das man sofort prüfen kann. Zugänglich wird alles über Stecken, Halten und Gießen, ohne dass viel gelesen werden muss.",
+   "reduktion": "Weg bleiben Strom, Übersetzung und die Frage, wie viel Kraft das Wasser hat. „Von oben gegossen dreht es schneller“ wird beobachtet und nicht erklärt. „Das Wasser drückt auf die Löffel“ ist für diese Klasse genau genug.",
+   "methodik": "Die Schlitze sind vorbereitet, damit die Zeit in die Richtung der Löffel und in die Wirkung geht und nicht ins Bohren. Zu zweit hat jedes Kind eine Aufgabe, die das andere braucht: Halten und Gießen. Ein fertiger Bausatz läge nahe, nähme aber den lehrreichen Fehler mit den verdrehten Löffeln.",
+   "diff": "Alle bauen, gießen, heben und erklären. Basis arbeitet mit 4 Löffeln, hebt eine Klammer und darf beim Erklären zeigen. Erweitert baut mit 6 Löffeln, steigert die Klammern und begründet, warum mehr Klammern schwerer gehen. Wer nach fünf Minuten keinen Löffel fest im Schlitz hat, bekommt den Korken mit vier Schlitzen.",
+   "schwierig": "Ein Rad dreht sich nicht: Löffelrichtung, Sitz des Korkens und Gießstelle nacheinander prüfen. Der Faden rutscht auf dem Spieß: mit Klebeband rundum festkleben. Nasses Gedränge an der Wanne: nur das Gießpaar steht vorn, das andere schaut auf Augenhöhe zu."
+  }
  },
  "blaetter": [
   {
@@ -538,19 +617,19 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 46
+     "zh": 50
     },
     {
      "typ": "aufgabe",
-     "anw": "★ Was kann der Wind drehen oder bewegen? Schreibe Wörter.",
-     "loesung": "Windrad, Drachen, Blätter",
-     "z": 2
+     "anw": "★ Was kann außer Wasser ein Rad drehen? Schreibe Wörter.",
+     "loesung": "Wind, die Hand, ein Motor",
+     "z": 1
     },
     {
      "typ": "aufgabe",
      "anw": "★★ Wie viele Klammern hebt euer Rad mit einem Becher? Schreibe einen Satz.",
      "loesung": "Unser Rad hebt 3 Klammern.",
-     "z": 2
+     "z": 1
     }
    ]
   }

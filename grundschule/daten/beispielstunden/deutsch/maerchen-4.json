@@ -158,8 +158,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest den ersten Teil des Froschkönigs vor und macht am Wurf an die Wand Halt.\nFragt nicht sofort, sondern gibt jedem einen Zettel: „Was hat die Königstochter jetzt verdient? Schreibe einen Satz.“\nSammelt die Zettel ungelesen in eine Schachtel.\nLiest den Schluss vor und wartet eine halbe Minute.",
-    "kinder": "Hören zu.\nSchreiben allein einen Satz, zum Beispiel: „Sie muss bestraft werden, weil sie ihr Wort gebrochen hat.“\nHören den Schluss und reagieren: „Sie wird belohnt!“",
+    "lehrer": "Liest den ersten Teil des Froschkönigs vor und macht am Wurf an die Wand Halt.\nFragt nicht sofort, sondern gibt jedem einen Zettel: „Was hat die Königstochter jetzt verdient? Schreibe einen Satz.“\nLässt jedes Kind den Zettel falten, außen den Namen schreiben und in die Schachtel legen. Niemand liest ihn.\nErklärt kurz: Ein Geselle ist ein Gefährte.\nLiest den Schluss vor und wartet eine halbe Minute.",
+    "kinder": "Hören zu.\nSchreiben allein einen Satz, zum Beispiel: „Sie muss bestraft werden, weil sie ihr Wort gebrochen hat.“\nFalten den Zettel, schreiben den Namen außen und legen ihn in die Schachtel.\nHören den Schluss und reagieren: „Sie wird belohnt!“",
     "medien": [
      {
       "typ": "karten",
@@ -233,7 +233,7 @@
     "soz": [
      "kl"
     ],
-    "ort": "im Schulhaus",
+    "ort": "an Stationen",
     "methoden": [
      "Vier Ecken"
     ],
@@ -438,7 +438,7 @@
     "id": "k1",
     "name": "Froschkönig, Teil 1 und 2",
     "art": "text",
-    "text": "Teil 1 (bis zum Wurf)\nEs war einmal ein König, dessen jüngste Tochter gern mit einer goldenen Kugel spielte. Eines Tages fiel die Kugel in einen tiefen Brunnen, und sie weinte. Da streckte ein Frosch den Kopf aus dem Wasser und fragte, was er bekomme, wenn er die Kugel heraufhole. Sie bot ihm Kleider, Perlen und Edelsteine an. Er wollte nichts davon. Er wollte ihr Spielkamerad sein, neben ihr am Tisch sitzen, von ihrem goldenen Teller essen, aus ihrem Becher trinken und in ihrem Bett schlafen. Sie versprach alles und dachte bei sich: Er sitzt ja im Wasser und quakt und kann keines Menschen Freund sein. Der Frosch holte die Kugel, und die Königstochter lief damit davon.\nAm nächsten Tag klopfte es. Vor der Tür saß der Frosch. Die Königstochter schlug die Tür zu. Als der König hörte, was geschehen war, sagte er: „Was du versprochen hast, das musst du auch halten.“ Der Frosch aß mit von ihrem Teller, und ihr blieb jeder Bissen im Hals stecken. Dann wollte er in ihr Bett. Sie weinte, denn sie ekelte sich. Der König wurde zornig: „Wer dir geholfen hat, als du in der Not warst, den sollst du hernach nicht verachten.“ Da packte sie den Frosch mit zwei Fingern, trug ihn hinauf und setzte ihn in eine Ecke. Er aber kroch heran und sagte, er sei müde und wolle so gut schlafen wie sie, sonst sage er es ihrem Vater. Da wurde sie bitterböse, hob ihn auf und warf ihn mit aller Kraft an die Wand.\n\nTeil 2 (nach dem Zettelschreiben)\nAls er herabfiel, war er kein Frosch mehr, sondern ein Königssohn mit schönen, freundlichen Augen. Eine böse Hexe hatte ihn verwünscht, erzählte er, und nur die Königstochter habe ihn aus dem Brunnen erlösen können. Er wurde nach dem Willen ihres Vaters ihr lieber Geselle und Gemahl. Am nächsten Morgen kam ein Wagen, um die beiden in sein Reich zu holen. Hinten stand sein treuer Diener, der eiserne Heinrich. Der hatte sich vor Kummer über die Verwünschung drei eiserne Bänder um sein Herz legen lassen. Unterwegs krachte es, und der Königssohn rief: „Heinrich, der Wagen bricht!“ Heinrich antwortete, es sei nicht der Wagen, sondern ein Band von seinem Herzen. So sprangen alle drei Bänder, weil sein Herr erlöst und glücklich war."
+    "text": "Teil 1 (bis zum Wurf)\nEs war einmal ein König, dessen jüngste Tochter gern mit einer goldenen Kugel spielte. Eines Tages fiel die Kugel in einen tiefen Brunnen, und sie weinte. Da streckte ein Frosch den Kopf aus dem Wasser und fragte, was er bekomme, wenn er die Kugel heraufhole. Sie bot ihm Kleider, Perlen und Edelsteine an. Er wollte nichts davon. Er wollte ihr Spielkamerad sein, neben ihr am Tisch sitzen, von ihrem goldenen Teller essen, aus ihrem Becher trinken und in ihrem Bett schlafen. Sie versprach alles und dachte bei sich: Er sitzt ja im Wasser und quakt und kann keines Menschen Geselle sein. Der Frosch holte die Kugel, und die Königstochter lief damit davon.\nAm nächsten Tag klopfte es. Vor der Tür saß der Frosch. Die Königstochter schlug die Tür zu. Als der König hörte, was geschehen war, sagte er: „Was du versprochen hast, das musst du auch halten.“ Der Frosch aß mit von ihrem Teller, und ihr blieb jeder Bissen im Hals stecken. Dann wollte er in ihr Bett. Sie weinte, denn sie ekelte sich. Der König wurde zornig: „Wer dir geholfen hat, als du in der Not warst, den sollst du hernach nicht verachten.“ Da packte sie den Frosch mit zwei Fingern, trug ihn hinauf und setzte ihn in eine Ecke. Er aber kroch heran und sagte, er sei müde und wolle so gut schlafen wie sie, sonst sage er es ihrem Vater. Da wurde sie bitterböse, hob ihn auf und warf ihn mit aller Kraft an die Wand.\n\nTeil 2 (nach dem Zettelschreiben)\nAls er herabfiel, war er kein Frosch mehr, sondern ein Königssohn mit schönen, freundlichen Augen. Eine böse Hexe hatte ihn verwünscht, erzählte er, und nur die Königstochter habe ihn aus dem Brunnen erlösen können. Er wurde nach dem Willen ihres Vaters ihr lieber Geselle und Gemahl. Am nächsten Morgen kam ein Wagen, um die beiden in sein Reich zu holen. Hinten stand sein treuer Diener, der eiserne Heinrich. Der hatte sich vor Kummer über die Verwünschung drei eiserne Bänder um sein Herz legen lassen. Unterwegs krachte es, und der Königssohn rief: „Heinrich, der Wagen bricht!“ Heinrich antwortete, es sei nicht der Wagen, sondern ein Band von seinem Herzen. So sprangen alle drei Bänder, weil sein Herr erlöst und glücklich war."
    },
    {
     "id": "k2",
@@ -479,7 +479,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "1: „Er kann keines Menschen Freund sein“, denkt sie und verspricht alles.",
+      "v": "1: „Er kann keines Menschen Geselle sein“, denkt sie und verspricht alles.",
       "r": "",
       "bild": ""
      },
@@ -598,7 +598,7 @@
     {
      "typ": "kasten",
      "titel": "Stellen aus dem Märchen (nacherzählt)",
-     "text": "1  „Sie versprach alles und dachte: Er kann keines Menschen Freund sein.“\n2  Der König: „Was du versprochen hast, das musst du auch halten.“\n3  Der König: „Wer dir geholfen hat, als du in der Not warst, den sollst du hernach nicht verachten.“\n4  Der Frosch: Er sage es ihrem Vater, wenn sie ihn nicht schlafen lässt.\n5  Sie warf ihn mit aller Kraft an die Wand, und er war ein Königssohn.",
+     "text": "1  „Sie versprach alles und dachte: Er kann keines Menschen Geselle sein.“\n2  Der König: „Was du versprochen hast, das musst du auch halten.“\n3  Der König: „Wer dir geholfen hat, als du in der Not warst, den sollst du hernach nicht verachten.“\n4  Der Frosch: Er sage es ihrem Vater, wenn sie ihn nicht schlafen lässt.\n5  Sie warf ihn mit aller Kraft an die Wand, und er war ein Königssohn.",
      "stil": "rahmen"
     },
     {

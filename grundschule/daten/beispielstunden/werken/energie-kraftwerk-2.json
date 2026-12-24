@@ -129,7 +129,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "ein Gerät mit sichtbarem Stand-by-Lämpchen, von der Lehrkraft eingesteckt"
+      "name": "1 Gerät mit Stand-by-Lämpchen, von der Lehrkraft eingesteckt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Das kleine Lämpchen widerspricht dem Eindruck „alles aus“. Daraus entsteht die Forscherfrage für den Kontrollgang."
@@ -149,12 +154,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet 6 Gruppen zu 4 mit den Ämtern Lampen-Späher, Lämpchen-Späher, Geräte-Späher, Listenführer. Ein Späher ist später auch die Sparberatung.\nRegel, vorgemacht mit Händen hinter dem Rücken: „Nur schauen und zeigen. Keine Stecker, keine Schalter, keine Kabel anfassen.“\nZeigt an einem Beispiel: Licht an und niemand da heißt „unnötig an“. Licht an, weil wir lesen, heißt „gebraucht“. Unsicher heißt „weiß nicht“.\nWeist jeder Gruppe eine Zone zu (siehe Notizen) und ruft nach 9 Minuten zurück.\nFragt unterwegs: „Wer braucht das gerade? Woran erkennst du das?“",
-    "kinder": "Gehen leise in ihre Zone.\nDie drei Späher suchen je ihre Sorte und zeigen mit dem Finger aus Abstand.\nDie Listenführerin oder der Listenführer setzt Striche und schreibt den Ort dazu.\nKommen mit der Liste zurück an den Platz.",
+    "lehrer": "Bildet 6 Gruppen zu 4 und verteilt die Ämterkarten.\nMacht mit Händen hinter dem Rücken vor: „Nur schauen und zeigen. Keine Stecker, keine Schalter, keine Kabel anfassen.“\nZeigt an einem Beispiel: „Licht an und niemand da heißt ‚unnötig an‘. Licht an, weil wir lesen, heißt ‚gebraucht‘. Seid ihr unsicher, heißt es ‚weiß nicht‘.“\nWeist jeder Gruppe eine Zone zu und ruft nach 9 Minuten zurück.\nFragt unterwegs: „Wer braucht das gerade? Woran erkennst du das?“",
+    "kinder": "Nehmen ihre Ämterkarte und wiederholen die Regel.\nGehen leise in ihre Zone.\nSuchen je ihre Sorte und zeigen mit dem Finger aus Abstand.\nSetzen Striche in die Liste und schreiben den Ort dazu.\nKommen mit der Liste zurück an den Platz.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ämterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zonen"
      },
      {
       "typ": "werkz",
@@ -171,6 +186,24 @@
      "Fertig, wenn jeder Platz eurer Zone einmal angesehen ist.",
      "Alle vier schauen auf die Liste: Stimmt jeder Strich?",
      "Kontrollliste; nichts anfassen"
+    ],
+    "teile": [
+     {
+      "n": "Lampen-Späher",
+      "t": "Sucht Deckenlicht und kleine Lampen in der Zone."
+     },
+     {
+      "n": "Lämpchen-Späher",
+      "t": "Sucht kleine leuchtende Punkte an Geräten und Steckern."
+     },
+     {
+      "n": "Geräte-Späher",
+      "t": "Sucht Bildschirme, Beamer, Computer, Radio und Ladegeräte."
+     },
+     {
+      "n": "Listenführung",
+      "t": "Liest die Bildliste, setzt je Fund einen Strich in die richtige Spalte und schreibt den Ort dazu."
+     }
     ]
    },
    {
@@ -199,6 +232,11 @@
      {
       "typ": "frei",
       "name": "6 Haftzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Frage nach der Zuständigkeit macht aus dem Fund eine Handlung. Sie verhindert Schilder, die niemand befolgen kann.",
@@ -227,12 +265,17 @@
      2,
      3
     ],
-    "lehrer": "Verteilt je Gruppe eine Schildkarte (DIN A5) und eine Vorschlagskarte (DIN A6).\nTeilt die Arbeit: Kind 1 schreibt, Kind 2 malt das Bild, Kind 3 prüft die Wörter und schreibt danach auf die Rückseite, wer in einer Woche nachsieht, Kind 4 (Sparberatung) schreibt auf die Vorschlagskarte den Vorschlag an die Schule.\nSchreibt Mustersätze an: „Licht aus, wenn alle gehen.“ „Ganz ausschalten, bitte.“\nPrüft mit der Frage: „Versteht das jemand im Vorbeigehen?“",
-    "kinder": "Verteilen die vier Aufgaben.\nSchreiben höchstens fünf große Wörter und malen ein Bild.\nTragen Namen und Wochentag für die Nachschau ein.\nDie Sparberatung schreibt: „Wir schlagen vor: … Das lohnt sich, weil …“\nZeigen das Schild der Nachbargruppe und fragen: „Was sollst du tun?“",
+    "lehrer": "Verteilt je Gruppe eine Schildkarte (DIN A5) und eine Vorschlagskarte (DIN A6).\nHängt die Mustersätze an die Tafel und liest sie vor.\nPrüft bei den Gruppen mit der Frage: „Versteht das jemand im Vorbeigehen?“",
+    "kinder": "Verteilen die vier Aufgaben.\nSchreiben, malen, prüfen und begründen gleichzeitig.\nZeigen das Schild der Nachbargruppe und fragen: „Was sollst du tun?“\nVerbessern unklare Schilder.",
     "medien": [
      {
       "typ": "frei",
       "name": "6 Schildkarten DIN A5, 6 Vorschlagskarten DIN A6, dicke Filzstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Mustersätze"
      }
     ],
     "kommentar": "Ein Schild für genau eine Stelle zwingt zu einer klaren Handlung. Die Nachschau nach einer Woche zeigt den Kindern, dass ihr Vorschlag ernst gemeint ist.",
@@ -244,6 +287,24 @@
      "Fertig, wenn Satz, Bild, Name und Wochentag dastehen.",
      "Die Nachbargruppe sagt, was sie tun soll.",
      "Schild und Vorschlagskarte"
+    ],
+    "teile": [
+     {
+      "n": "Schreiben",
+      "t": "Schreibt höchstens fünf große Wörter auf die Schildkarte, mit Mustersatz oder eigenem Satz."
+     },
+     {
+      "n": "Malen",
+      "t": "Malt neben den Satz ein Bild der Stelle und der Handlung."
+     },
+     {
+      "n": "Prüfen",
+      "t": "Liest jedes Wort nach und schreibt auf die Rückseite, welches Kind an welchem Tag nachsieht."
+     },
+     {
+      "n": "Sparberatung",
+      "t": "Schreibt auf die Vorschlagskarte: „Wir schlagen vor: … Das lohnt sich, weil …“"
+     }
     ]
    },
    {
@@ -268,13 +329,18 @@
      {
       "typ": "frei",
       "name": "die 6 Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfang „Ich schalte aus, weil …“"
      }
     ],
     "kommentar": "Die Gegenbehauptung prüft, ob die Kinder mehr als eine Regel behalten haben. Der feste Nachschautag führt aus der Stunde in den Schulalltag."
    }
   ],
-  "material": "1 Gerät mit Stand-by-Lämpchen (vorher prüfen, ob das Lämpchen gut sichtbar ist)\nJe Gruppe: 1 Kontrollliste (Arbeitsblatt) auf Klemmbrett, Bleistift\nJe Gruppe: 1 Schildkarte DIN A5 (weiß, fester Karton), 1 Vorschlagskarte DIN A6 mit den Zeilen: Wir schlagen vor: … / Das lohnt sich, weil …\n6 Haftzettel, dicke Filzstifte, Klebestreifen\nBasis: Bildliste auf dem Arbeitsblatt, Mustersätze an der Tafel. Erweitert: Vorschlagskarte und eigene Begründung\nVorher: Zonen festlegen, Kolleginnen und Hausmeister informieren",
-  "notizen": "Didaktischer Schwerpunkt\n– Strom wird mit Aufwand erzeugt. Sparen heißt hier: Licht und Geräte bei Nichtgebrauch wirklich ausschalten.\n– Gemessen wird nichts. Die Kinder beobachten und urteilen: gebraucht, unnötig an oder weiß nicht.\n– Der Gang soll keine Personen anklagen. Gesucht werden Stellen, nicht Schuldige.\n\nZonen für 6 Gruppen (alle auf einem Flur, in Sicht- oder Rufweite)\n– 1 Klassenraum, Fensterseite. 2 Klassenraum, Medienecke. 3 Flur vor der Klasse.\n– 4 Garderobe. 5 Gruppen- oder Nebenraum. 6 Lese- oder Spielecke.\n– Ist das nicht möglich: Die ganze Klasse geht gemeinsam eine Runde, jede Gruppe sucht nur ihre Sorte.\n– Damit es etwas zu finden gibt: vorher im leeren Nebenraum das Licht anlassen.\n\nTafelbild\n– Überschrift: Wer nascht heimlich Strom?\n– Drei Spalten für die Haftzettel: Wir Kinder, Lehrkraft, Hausmeister\n– Merksatz: Was niemand braucht, schalten wir ganz aus.\n\nDifferenzierung\n– Basis: Listenführung mit der Bildliste (nur Striche und Ort) oder eine Spähersorte. Beim Schild hilft ein Mustersatz.\n– Erweitert: Sparberatung mit der Vorschlagskarte, Begründung auch für Strom aus Wind und Sonne.\n– Gute Gründe: Anlagen und Leitungen müssen gebaut werden. Ein Teil des Stroms kommt noch nicht aus erneuerbaren Quellen. Strom kostet Geld.\n– Früher fertig: Ein zweites Zeichen für dieselbe Stelle entwerfen oder überlegen, welcher Fund zu Hause auch vorkommt.\n\nSicherheit\n– Kein Kind berührt Steckdosen, Stecker, Kabel oder geöffnete Geräte. Ausschalten übernimmt nach dem Gang die Lehrkraft.\n– Notbeleuchtung, Fluchtwegschilder, Kühlschrank, Alarm- und Netzwerkgeräte bleiben immer an.\n– Schilder hängen an Tür oder Wand, nie an Lampen, Heizgeräten, Lüftungsschlitzen oder Steckdosen.\n– Werkraum, Küche und Technikräume gehören nicht zu den Zonen.\n\nWenn die Zeit knapp wird\n– Die Vorschlagskarte mündlich besprechen.\n– Schilder nur skizzieren und in der nächsten Stunde fertig machen.",
+  "material": "1 Gerät mit Stand-by-Lämpchen\nJe Gruppe: 1 Kontrollliste auf Klemmbrett, 1 Bleistift, 1 Haftzettel\nJe Gruppe: 1 Schildkarte DIN A5 (fester Karton), 1 Karteikarte DIN A6 für den Vorschlag\nDicke Filzstifte, Klebeband",
+  "notizen": "Plan B\n– Kein Gang in Zonen möglich: Die Klasse geht gemeinsam eine Runde, jede Gruppe sucht nur eine Sorte.\n– Zeit knapp: Den Vorschlag nur mündlich sagen, Schilder skizzieren und später fertig machen.\n\nErwartete Ergebnisse\n– Kinder: Licht in leeren Räumen, Bildschirme. Lehrkraft: Beamer, Computer. Hausmeister: Licht im Flur, Schalter, die Kinder nicht bedienen dürfen.\n– Gute Gründe: Anlagen und Leitungen müssen gebaut werden. Ein Teil des Stroms kommt nicht aus erneuerbaren Quellen. Strom kostet Geld.\n\nSicherheit\n– Kein Kind berührt Steckdosen, Stecker, Kabel oder geöffnete Geräte. Die Lehrkraft schaltet nach dem Gang aus.\n– Notbeleuchtung, Fluchtwegschilder, Kühlschrank, Alarm- und Netzwerkgeräte bleiben an.\n– Schilder nur an Tür oder Wand, nie an Lampen, Heizgeräte oder Steckdosen.\n– Werkraum, Küche und Technikräume sind keine Zonen.\n\nOrganisation\n– Alle Zonen in Sicht- oder Rufweite.",
   "sachanalyse": "Strom sparen\n– Auch im Stand-by verbrauchen Geräte weiter Strom, darum sollte man sie ganz ausschalten [[vzstrom]]\n– Eine schaltbare Steckerleiste macht das Ausschalten bequem [[vzgeld]]\n– Licht wird ausgeschaltet, wenn man es nicht braucht [[vzstrom]]\n– LED-Lampen verbrauchen bis zu 90 Prozent weniger Strom als Glüh- und Halogenlampen [[vzstrom]]\n– Bei Geräten, die man nicht nutzt, kann man den Stecker ziehen [[vzgeld]]\nErzeugung und Sicherheit\n– Der Anteil erneuerbarer Energien am Bruttostromverbrauch in Deutschland stieg von 6,3 % im Jahr 2000 auf 55,1 % im Jahr 2025 [[ubaee]]\n– Im Kohle- oder Gaskraftwerk wird der Brennstoff verbrannt und mit der Wärme Dampf erzeugt [[spenerg]]\n– Schon 230 Volt Netzspannung können tödlich sein [[suvast]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Lampen und Geräte Strom brauchen, und kennen Schalter aus dem Alltag. Dass Strom erzeugt und über Leitungen gebracht wird, haben sie gehört. Kurze Wörter lesen und Striche in eine Liste setzen können sie selbstständig.",
   "lv": {
@@ -340,7 +406,144 @@
    "Die Schülerinnen und Schüler können zu einem eigenen Fund nachvollziehbar die zuständige Person bestimmen.",
    "Die Schülerinnen und Schüler können auf einer Karte gut lesbar und freundlich ein Erinnerungsschild für genau eine Stelle im Schulhaus gestalten.",
    "Die Schülerinnen und Schüler können im Abschlussgespräch mit einem Weil-Satz begründen, warum sich das Abschalten lohnt."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Mit dem Hausmeister und den Kolleginnen klären: Gang durch die Räume, Schilder aufhängen, welche Geräte an bleiben müssen",
+    "tage": 7
+   },
+   {
+    "t": "Sechs Zonen festlegen und eine zweite erwachsene Person für den Flur anfragen",
+    "tage": 3
+   },
+   {
+    "t": "Gerät mit Stand-by-Lämpchen ausprobieren: Ist das Lämpchen aus der letzten Reihe zu sehen?",
+    "tage": 1
+   },
+   {
+    "t": "Kontrolllisten kopieren, Schild- und Vorschlagskarten zuschneiden, Ämterkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Im leeren Nebenraum das Licht anlassen und das Stand-by-Gerät einstecken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ämterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Lampen-Späher",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Lämpchen-Späher",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Geräte-Späher",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Listenführung",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Mustersätze",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Licht aus, wenn alle gehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ganz ausschalten, bitte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir schlagen vor: …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das lohnt sich, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich schalte aus, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer nascht heimlich Strom?\n\nWir Kinder        Lehrkraft        Hausmeister\n\nMerksatz: Was niemand braucht, schalten wir ganz aus."
+   },
+   {
+    "id": "k4",
+    "name": "Zonen der sechs Gruppen",
+    "art": "text",
+    "text": "1 Klassenraum, Fensterseite\n2 Klassenraum, Medienecke\n3 Flur vor der Klasse\n4 Garderobe\n5 Gruppen- oder Nebenraum\n6 Lese- oder Spielecke"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Reicht eine sparsame Lampe?",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Zeichnet 10 gleiche Kästchen an die Tafel: „So viel Strom braucht eine alte Glühlampe. Eine LED-Lampe braucht bis zu 90 Prozent weniger.“\nFragt: „Wie viele Kästchen bleiben für die LED-Lampe?“\nFragt weiter: „Ein Kind sagt: Wir haben LED-Lampen, also darf das Licht anbleiben. Was meint ihr?“",
+   "kinder": "Überlegen zu zweit und streichen 9 Kästchen durch: Es kann nur 1 Kästchen übrig sein.\nAntworten: „Auch die LED braucht Strom, wenn sie an ist.“ „Am meisten spart, wer eine LED nimmt und sie ausschaltet.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit 10 gezeichneten Kästchen"
+    }
+   ],
+   "kommentar": "Die Kinder vergleichen zwei Sparwege und merken, dass einer den anderen nicht ersetzt. Die Reserve lohnt sich, wenn die Schilder früh fertig sind, und ist für das Stundenziel nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die eigene Schule zeigt im Kleinen, wie Verschwendung entsteht: nicht aus Absicht, sondern weil sich niemand zuständig fühlt. Wer hier eine Stelle findet, eine zuständige Person benennt und eine Handlung vorschlägt, hat ein Muster, das auch für Wasser, Heizung oder Papier gilt.",
+   "gegenwart": "Lichtschalter, Bildschirme und Ladegeräte begegnen den Kindern stündlich. Viele sollen zu Hause das Licht ausmachen, ohne den Grund zu kennen. Stand-by-Lämpchen übersehen sie meist, weil ein Gerät ohne Bild und Ton wie ausgeschaltet wirkt.",
+   "zukunft": "Energieträger und erneuerbare Energien werden in Klasse 4 und später erst verständlich bewertbar, wenn Kinder wissen, dass jeder Verbrauch eine Erzeugung braucht. Das Urteilen nach „gebraucht“, „unnötig“ und „weiß nicht“ ist außerdem eine Vorform des genauen Beobachtens in späteren Untersuchungen.",
+   "struktur": "Drei Fragen hängen zusammen: Braucht es gerade jemand? Wer kann es ändern? Was bringt die Änderung? Erst wenn die erste mit Nein beantwortet ist, ist es Verschwendung, und erst mit einer zuständigen Person wird daraus eine Handlung. Manche Geräte müssen an bleiben, obwohl niemand hinsieht.",
+   "zugang": "Das leuchtende Lämpchen im dunklen Raum widerspricht dem Eindruck, alles sei aus. Anschaulich wird die Sache an echten Stellen im Schulhaus, die die Kinder mit eigenen Augen prüfen. Die Behauptung zum Windstrom am Ende macht fragwürdig, ob Sparen noch nötig ist.",
+   "reduktion": "Gezählt werden Fundstellen, gemessen wird nichts: Ein Messgerät brächte Zahlen in Watt, die noch keine Bedeutung haben. Kraftwerk und Stromweg werden nur erwähnt. „Aus spart Strom“ gilt als Regel, die Ausnahmen wie Notleuchten und Kühlschrank werden ausdrücklich genannt, damit sie nicht zum Fehler wird.",
+   "methodik": "Erst suchen, dann ordnen, dann gestalten: Ein Schild, das vor dem Gang entsteht, wäre ein Spruch ohne Ort. Vier verschiedene Späher- und Listenämter sorgen dafür, dass in der Vierergruppe keiner nur mitläuft. Ein Arbeitsblatt mit Sparbildern zum Ankreuzen läge näher, prüfte aber keine wirkliche Stelle.",
+   "diff": "Alle gehen den Kontrollgang, hängen einen Zettel und arbeiten am Schild. Basis führt die Bildliste oder sucht eine Sorte und nutzt einen Mustersatz. Erweitert übernimmt die Sparberatung mit Begründung und prüft die Behauptung zum Windstrom. Wer beim Gang nach zwei Minuten noch nichts eingetragen hat, bekommt einen Platz zum Ansehen genannt.",
+   "schwierig": "Gruppen finden nichts Unnötiges: Dann zählt „gebraucht“ als Ergebnis, und sie nehmen einen Lichtschalter für die Pausenzeit. Kinder wollen sofort ausschalten: an die Schau-Regel erinnern, die Lehrkraft schaltet nach dem Gang. Fundlisten werden zu Anklagen gegen eine Klasse: nach der Stelle fragen, nicht nach der Person."
+  }
  },
  "blaetter": [
   {

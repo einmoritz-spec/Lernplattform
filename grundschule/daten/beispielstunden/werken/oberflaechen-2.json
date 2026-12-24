@@ -128,6 +128,11 @@
      {
       "typ": "frei",
       "name": "25 Probebrettchen, Schwämme, Wasserschälchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Die Kinder halten zuerst den Ausgangszustand in den Fingern fest. Die offene Vermutung trägt durch die Trockenzeit."
@@ -151,7 +156,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "24 Anhänger und Ersatz, Holzstäbchen, Föhn für die Lehrkraft"
+      "name": "24 Anhänger und Ersatz, Holzstäbchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarte 1"
      }
     ],
     "kommentar": "Das Wässern kommt vor dem Entwurf, so wird die Trockenzeit genutzt und niemand wartet untätig.",
@@ -217,7 +227,22 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Probebrettchen, Wortkarten glatt, rau, Fasern, Tafelbild"
+      "name": "die Probebrettchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten"
      }
     ],
     "kommentar": "Die Überraschung wird gefühlt, bevor das Fachwort fällt. Die Vorhersage für das Malen wird am Ende am selben Brettchen geprüft."
@@ -241,7 +266,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Schleifklötze, Schleifpapier Körnung 180 oder feiner, trockene Tücher"
+      "name": "je Kind Schleifklotz, Schleifpapier Körnung 180, trockenes Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarte 3"
      }
     ],
     "kommentar": "Nur Hälfte A wird nachgeschliffen. So entsteht am selben Brettchen ein fairer Vergleich zwischen vorbehandelt und unbehandelt.",
@@ -253,6 +283,16 @@
      "Fertig, wenn keine raue Stelle mehr zu fühlen ist.",
      "Mit geschlossenen Augen selbst prüfen",
      "Nachschleifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schleift die großen Flächen von Anhänger und Hälfte A mit dem Schleifklotz und hört auf, wenn die Finger nichts Raues mehr spüren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bricht zusätzlich alle Kanten mit einem schrägen Strich und prüft sie mit dem Daumen."
+     }
     ]
    },
    {
@@ -286,6 +326,16 @@
      "Fertig, wenn Streifen und Vorderseite bemalt und die Pinsel im Glas sind.",
      "Vergleich mit dem Entwurf",
      "Bemalen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt mit zwei Farben große Flächen nach dem eingekreisten Entwurf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet mit den zwei Probeplättchen zwischen Tusche und deckender Farbe, sagt den Grund und malt dann."
+     }
     ]
    },
    {
@@ -309,7 +359,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Ersatzbrettchen der Lehrkraft, am Vortag so vorbereitet und bemalt"
+      "name": "Ersatzbrettchen der Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ämterkarten"
      }
     ],
     "kommentar": "Der Vergleich beantwortet die Frage mit den eigenen Fingern. Das Ersatzbrettchen sichert das Ergebnis, falls die Farbe noch nicht trocken ist.",
@@ -317,7 +372,7 @@
      "12 Minuten",
      "Räume auf und vergleiche dann A und B auf dem Streifen.",
      "Allein, dann zu zweit",
-     "Aufgabenkarten für die Ämter",
+     "Ämterkarten",
      "Fertig, wenn dein Platz sauber ist und du einen Weil-Satz gesagt hast.",
      "Das Partnerkind fühlt nach.",
      "Aufräumen und Fühlvergleich"
@@ -344,14 +399,19 @@
      {
       "typ": "frei",
       "name": "Zielscheibe auf Plakat, Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Sätze zur Zielscheibe"
      }
     ],
     "kommentar": "Der Rat für ein neues Werkstück zeigt, ob die Reihenfolge verstanden ist und nicht nur befolgt wurde."
    }
   ],
-  "material": "Je Kind: 1 Holzanhänger (Buche oder Kiefer, 1 cm dick, mindestens 6 cm breit, gebohrtes Loch, vorgeschliffen), 2 Holzstäbchen als Unterlage, 1 Schnur\nJe Kind: 1 Probebrettchen (etwa 12 cm × 6 cm, gleiches Holz, fein geschliffen, Strich in der Mitte, Hälften A und B beschriftet)\nFür die Lehrkraft: 1 Ersatzbrettchen, am Vortag fertig vorbehandelt und mit Streifen bemalt\nJe Kind: Schleifklotz, Schleifpapier Körnung 180 oder feiner, trockenes Tuch, Pinsel, Entwurfspapier mit zwei Umrissen\nJe Paar: Schwamm und Wasserschälchen. Je Tisch: verdünnte Acrylfarbe auf Wasserbasis in drei Farben, Wasserglas, Unterlage\nBasis: großer Anhänger, zwei Farben, Schleifklotz. Erweitert: 2 Probeplättchen, Tusche und deckende Farbe\nWortkarten glatt, rau, Fasern; vier Bildkarten (anfeuchten, trocknen, schleifen, streichen); Zielscheibe, Klebepunkte; 3 Aufgabenkarten für die Ämter (Pinsel waschen, Unterlagen wischen, Farbe verschließen); Föhn nur für die Lehrkraft",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Wasser stellt Holzfasern auf. Darum wird vor dem Streichen angefeuchtet, getrocknet und noch einmal geschliffen.\n– Geschützt wird hier nicht mit Wachs oder Öl. Es geht um Vorbehandeln und farbiges Gestalten.\n\nVorher ausprobieren\n– Probebrettchen befeuchten und trocknen: Hälfte A muss sich spürbar rauer anfühlen als B. Sonst ein anderes Holz oder feiner vorschleifen.\n– Trockenzeit am vorgesehenen Platz messen: höchstens 25 Minuten.\n– Farbe so verdünnen, dass die Maserung durchscheint und nichts tropft. Streifen auf A und B fühlen.\n\nTafelbild\n– Überschrift: Glatt, rau und wieder glatt\n– 1 anfeuchten · 2 trocknen lassen · 3 fein schleifen · 4 streichen\n– Merksatz: Wasser stellt die Fasern auf. Darum feuchten wir vor dem Streichen an und schleifen noch einmal.\n\nDifferenzierung\n– Basis: große Fläche, zwei Farben, Schleifklotz, Bildkarten, Satzanfang „Wir befeuchten zuerst, weil …“.\n– Erweitert: Kanten brechen, an zwei Probeplättchen Tusche und deckende Farbe vergleichen und die Wahl begründen.\n– Motorik: Das Brettchen mit einem Antirutschtuch unterlegen. Wer schwer greift, bekommt einen größeren Klotz.\n– Früher fertig: Rückseite gestalten, wenn die Vorderseite trocken ist, oder eine Schnur einziehen.\n\nSicherheit\n– Nur Farben und Tusche auf Wasserbasis, nichts Lösungsmittelhaltiges. Gut lüften.\n– Schleifstaub feucht vom Tisch wischen oder absaugen, nicht pusten. Anhänger nur mit trockenem Tuch.\n– Föhn bedient ausschließlich die Lehrkraft, weit weg vom Wasser.\n– Malkittel tragen, Tusche macht Flecken. Nach der Arbeit Hände waschen.\n\nWenn die Zeit knapp wird\n– Nur eine Entwurfsidee zeichnen.\n– Die Rückseite der Anhänger und die Schnur entfallen.\n– Den Fühlvergleich am Farbstreifen in die nächste Stunde legen und heute das Ersatzbrettchen nutzen.",
-  "sachanalyse": "Vorbereiten und Streichen\n– Vor dem Streichen wird das Holz leicht angefeuchtet, getrocknet und nochmals geschliffen, damit sich die Fasern nicht erst beim Streichen aufstellen [[lihhwz]]\n– Laubsägearbeiten lassen sich mit Tusche oder verdünnter Acrylfarbe bemalen, einfarbige Flächen kann man danach wachsen oder ölen [[lihhwz]]\nSchleifen und Glätten\n– Beim Wasserrad der Handreichung werden Flächen und Kanten mit Schleifklotz und Schleifpapier geschliffen [[swk 22]]\n– Dort wird das Material mit Gefäß oder Schwamm gewässert und dann getrocknet [[swk 22]]\n– Dort folgt die Behandlung der Oberfläche mit wasserlöslichem Lack, Pinsel und Unterlage [[swk 22]]\n– Die Raspel trägt größere Mengen ab und hinterlässt eine raue Oberfläche, die sich durch Feilen glätten lässt [[swk 39]]\n– Die Flachfeile mit Hieb 2 dient zum Feilen von Rundungen oder Schrägen, zum Entgraten und Glätten [[swk 39]]\n– Werden Leisten gebeizt, ist die Gefahrstoffverordnung zu beachten [[swk 30, 31]]",
+  "material": "Je Kind: 1 Holzanhänger (Buche oder Kiefer, 1 cm dick, mindestens 6 cm breit, gebohrt, vorgeschliffen), 2 Holzstäbchen, 1 Schnur, 1 Probebrettchen (12 cm × 6 cm, Strich in der Mitte, Hälften A und B), 1 Schleifklotz, Schleifpapier Körnung 180, 1 trockenes Tuch, 1 Pinsel, 1 Entwurfspapier\nJe Paar: Schwamm, Wasserschälchen. Je Tisch: verdünnte Acrylfarbe auf Wasserbasis in 3 Farben, Wasserglas, Unterlage\nSchnelle Kinder: 2 Probeplättchen, Tusche\nLehrkraft: 1 Ersatzbrettchen, Föhn, Zielscheibe, Klebepunkte",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Entwurfsidee, keine Schnur, Fühlvergleich in die nächste Stunde legen.\n– Streifen noch feucht: am Ersatzbrettchen vergleichen.\n\nErwartete Ergebnisse\n– Nach dem Trocknen ist A rauer als B.\n– Auf dem Farbstreifen ist A glatter als B.\n\nSicherheit\n– Nur Farben und Tusche auf Wasserbasis, gut lüften.\n– Schleifstaub feucht wischen, nicht pusten.\n– Den Föhn bedient nur die Lehrkraft, weit weg vom Wasser.\n– Malkittel tragen, Hände waschen.\n\nOrganisation\n– Namen auf jedes Brettchen und jeden Anhänger.\n– Antirutschtuch hilft beim Schleifen.",
+  "sachanalyse": "Vorbereiten und Streichen\n– Vor dem Streichen wird das Holz leicht angefeuchtet, getrocknet und nochmals geschliffen, damit sich die Fasern nicht erst beim Streichen aufstellen [[lihhwz]]\n– Laubsägearbeiten lassen sich mit Tusche oder verdünnter Acrylfarbe bemalen, einfarbige Flächen kann man danach wachsen oder ölen [[lihhwz]]\nSchleifen und Glätten\n– Beim Wasserrad der Handreichung werden Flächen und Kanten mit Schleifklotz und Schleifpapier geschliffen [[swk 22]]\n– Dort wird das Material mit Gefäß oder Schwamm gewässert und dann getrocknet [[swk 22]]\n– Dort folgt die Behandlung der Oberfläche mit wasserlöslichem Lack, Pinsel und Unterlage [[swk 22]]\n– In der Übersicht der Handreichung stehen zum Schleifen grobes und feines Schleifpapier, zum Entgraten Feile und Ziehklinge [[swk 29]]",
   "lernvoraussetzungen": "Die Kinder kennen den Unterschied zwischen glatt und rau und haben schon mit Pinsel und Wasserfarbe gearbeitet. Schleifpapier haben manche bereits benutzt. Arbeitsschritte in fester Reihenfolge einzuhalten, fällt nicht allen leicht.",
   "lv": {
    "vw": [
@@ -423,7 +483,167 @@
    "Die Schülerinnen und Schüler können am eigenen Anhänger in der richtigen Reihenfolge und entlang der Maserung die Arbeitsschritte Anfeuchten, Trocknen und Nachschleifen ausführen.",
    "Die Schülerinnen und Schüler können mit verdünnter Farbe nach dem eigenen Entwurf einen Holzanhänger gestalten.",
    "Die Schülerinnen und Schüler können am bemalten Probebrettchen durch Fühlen beider Hälften begründen, warum man Holz vor dem Streichen anfeuchtet, trocknet und noch einmal schleift."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Anhänger mit Loch und Probebrettchen aus Weichholz zuschneiden und vorschleifen",
+    "tage": 7
+   },
+   {
+    "t": "Ausprobieren: Fühlt sich die befeuchtete und getrocknete Hälfte A spürbar rauer an als B? Sonst anderes Holz nehmen. Trockenzeit am Platz messen, höchstens 20 Minuten.",
+    "tage": 5
+   },
+   {
+    "t": "Farbe verdünnen: Die Maserung scheint durch, nichts tropft",
+    "tage": 1
+   },
+   {
+    "t": "Entwurfspapier mit zwei Umrissen des Anhängers zeichnen und kopieren, Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Ein Ersatzbrettchen vorbehandeln, schleifen und mit Streifen bemalen",
+    "tage": 1
+   },
+   {
+    "t": "Trockenplatz am warmen Fenster freiräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten zu den vier Schritten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 anfeuchten",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "2 trocknen",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "3 schleifen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "4 streichen",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "glatt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rau",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Fasern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir befeuchten zuerst, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ämterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Pinsel waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "Tisch wischen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "Farbe schließen",
+      "r": "",
+      "bild": "zeichen:holen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Glatt, rau und wieder glatt\n\n1 anfeuchten   2 trocknen lassen   3 fein schleifen   4 streichen\n\nMerksatz: Wasser stellt die Fasern auf. Darum feuchten wir vor dem Streichen an und schleifen noch einmal."
+   },
+   {
+    "id": "k5",
+    "name": "Zielscheibe",
+    "art": "text",
+    "text": "Zwei Felder auf dem Plakat:\nMeine Fläche ist glatt.\nMein Muster gefällt mir."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kann man Hälfte B noch retten?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Fragt: „Der Streifen auf B ist rau. Was passiert, wenn ihr ihn jetzt abschleift?“\nLässt nur das kurze Stück auf B leicht schleifen und dann fühlen und ansehen.\nFragt: „Was müsstet ihr jetzt noch tun? Welche Reihenfolge spart Arbeit?“",
+   "kinder": "Vermuten, schleifen den trockenen Streifen auf B vorsichtig und fühlen.\nSehen, dass B glatter wird und Farbe verloren geht.\nFolgern: „Ich müsste noch einmal malen. Vorher anfeuchten und schleifen ist besser.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "trockene Probebrettchen und Schleifklötze"
+    }
+   ],
+   "kommentar": "Die Kinder sehen am eigenen Brettchen, was die falsche Reihenfolge kostet. Die Reserve lohnt sich nur, wenn die Streifen ganz trocken sind. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Das Aufstellen der Fasern zeigt, dass ein Werkstoff auf die Bearbeitung reagiert und man Arbeitsschritte danach ordnen muss. Die Reihenfolge anfeuchten, trocknen, schleifen, streichen gilt für Holz, das mit Farbe auf Wasserbasis gestaltet wird. Der Halbseitenvergleich ist auf andere Vorbehandlungen übertragbar.",
+   "gegenwart": "Drittklässler haben Holz angemalt oder mit Wasser gespritzt und kennen raue Bretter, die lange draußen lagen. Dass gerade eben noch glattes Holz durch die Farbe rau werden kann, erwarten sie nicht. Ein selbst bemalter Anhänger ist etwas, das sie verschenken.",
+   "zukunft": "Beim Herstellen von Holzgegenständen planen die Kinder später Arbeitsabläufe selbst. Dafür brauchen sie die Erfahrung, dass die Reihenfolge einen Grund hat. Das Schleifen entlang der Maserung und das Brechen der Kanten kehren bei jedem Werkstück wieder.",
+   "struktur": "Holz besteht aus Fasern. Wasser, auch das in der Farbe, lässt feine Fasern aufstehen. Schleifen nimmt sie ab, bevor die Farbe darauf kommt. Kehrt man die Reihenfolge um, muss man durch die Farbschicht schleifen und noch einmal malen.",
+   "zugang": "Die Hände sind schneller als die Erklärung: Mit geschlossenen Augen fühlen die Kinder erst glatt und später rau, obwohl beides trocken aussieht. Diese Überraschung fragt nach einem Grund. Zugänglich ist das auch für Kinder, die wenig lesen.",
+   "reduktion": "Schutz durch Wachs, Öl oder Lack bleibt weg, obwohl er zum Thema gehört, damit nur eine Ursache betrachtet wird. „Fasern stellen sich auf“ genügt, das Quellen der Zellen wird nicht erklärt. Geschliffen wird mit einer Körnung, ein Vergleich verschiedener Körnungen ist nicht Ziel.",
+   "methodik": "Das Wässern liegt ganz am Anfang, damit die Trockenzeit unter dem Entwurf verschwindet. Erst wird gefühlt, dann kommt das Wort. Ein Merkblatt mit der Reihenfolge wäre schneller, gäbe aber keinen Anlass, sie zu glauben. Jedes Kind hat ein eigenes Brettchen, weil man den Unterschied nur selbst fühlen kann.",
+   "diff": "Alle wässern, schleifen, malen und begründen. Basis hat große Flächen, zwei Farben, die Bildkarten und den Satzanfang. Erweitert bricht Kanten, vergleicht zwei Farben an Probeplättchen und gibt einen Rat für ein anderes Werkstück. Die Lehrkraft entscheidet beim Schleifen, wer den größeren Klotz braucht.",
+   "schwierig": "Ein Kind spürt keinen Unterschied: mit dem Daumen längs und quer streichen lassen und das Brettchen des Partners dazunehmen. Die Brettchen sind noch feucht: das Gespräch auf das Ersatzbrettchen stützen. Ein Kind schleift auch Hälfte B: ein unbehandeltes Ersatzstück geben und den Vergleich retten."
+  }
  },
  "blaetter": []
 }

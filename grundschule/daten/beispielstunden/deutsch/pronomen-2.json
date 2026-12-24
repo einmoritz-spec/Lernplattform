@@ -6,28 +6,28 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Besitzanzeigende Pronomen passend zu Besitzer und Nomen verwenden",
+  "grobziel": "In einem szenischen Spiel die Rolle höflich und verständlich in Standardsprache gestalten",
   "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele, Interviews, Tonaufnahmen, Podcasts, Erklärvideos) planen und funktionsangemessen vortragen bzw. aufnehmen (erzählend, erklärend, informierend, argumentierend, präsentierend)"
+   }
+  },
+  "grobziel2": "Besitzanzeigende Pronomen passend zu Besitzer und Nomen anwenden und die Wahl begründen",
+  "grobMeta2": {
    "th": [
     "sach",
     "methode"
    ],
    "kb": "Sprache und Sprachgebrauch untersuchen",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "Formmerkmale der Wortarten anwenden und Bezüge zur Satzkonstruktion herstellen"
-   }
-  },
-  "grobziel2": "In Gesprächsrollen höflich und in Standardsprache sprechen",
-  "grobMeta2": {
-   "th": [
-    "sozial",
-    "methode"
-   ],
-   "kb": "Sprechen",
-   "quelle": {
-    "id": "kmk-d-su2",
-    "t": "nutzen die Konventionen der gesprochenen Standardsprache für die Gestaltung ihrer Äußerungen"
+    "id": "th26-d-einsichten",
+    "t": "grundlegende sprachliche Strukturen erkennen, anwenden und begründen"
    }
   },
   "kinderziel": "Heute sagen wir am Fundschalter, wem etwas gehört, und fragen höflich mit Ihr.",
@@ -48,7 +48,7 @@
     "diff": {
      "an": true,
      "basis": "mit der Satzkarte mein, dein, sein, ihr am Schalter",
-     "erw": "auch in der Mehrzahl, im 3. Fall und ohne Nomen"
+     "erw": "auch in der Mehrzahl und ohne Nomen, etwa „Das ist meiner“"
     }
    },
    {
@@ -128,8 +128,8 @@
      1,
      3
     ],
-    "lehrer": "Stellt einen Tisch als Fundschalter auf und legt einen Schal, eine Mütze und ein Buch darauf. Ein Kind bekommt das Buch als „seins“.\nSpielt Beamtin und hält dem Kind den Schal hin: „Guten Tag. Ist das Ihr Schal?“\nHält die Mütze hin: „Ist das Ihre Mütze?“, dann das Buch: „Ist das Ihr Buch?“\nFragt die Klasse: „Welche kleinen Wörter sagen, wem etwas gehört? Warum sagen wir im Spiel „Ihr“ und nicht „dein“?“",
-    "kinder": "Ein Kind spielt die suchende Person, die anderen hören auf die kleinen Wörter.\nDas Kind antwortet: „Nein, das ist nicht meiner.“\nAntwortet: „Nein, das ist nicht meine.“ und „Ja, das ist meins!“\nNennen mein, meine, meins, Ihr, Ihre. Vermuten: „Zu Fremden sagt man Sie.“",
+    "lehrer": "Stellt einen Tisch als Fundschalter auf, darauf Schal, Mütze und Buch.\nSpielt die Beamtin und hält einem Kind den Schal hin: „Guten Tag. Ist das Ihr Schal?“\nHält die Mütze hin: „Ist das Ihre Mütze?“, dann das Buch und flüstert: „Sag, es gehört dir.“\nFragt die Klasse: „Welche kleinen Wörter sagen, wem etwas gehört? Und warum habe ich nicht dein gesagt?“\nNennt das Ziel.",
+    "kinder": "Ein Kind spielt die suchende Person, die anderen hören auf die kleinen Wörter.\nAntwortet: „Nein, das ist nicht meiner.“ Dann: „Nein, das ist nicht meine.“ Beim Buch: „Ja, das ist meins!“\nNennen meiner, meine, meins, Ihr, Ihre.\nVermuten: „Zu Leuten, die man nicht gut kennt, sagt man Sie.“",
     "medien": [
      {
       "typ": "frei",
@@ -157,8 +157,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Nimmt den Schal eines Jungen aus dem Spiel: „Er hat ihn. Also ist das … Schal.“ Dann seine Mütze.\nNimmt Sachen eines Mädchens: „Sie hat ihn. Also ist das … Schal, … Mütze.“\nTrägt in die Tabelle an der Tafel ein: er und sie, der, die, das.\nFragt: „Was verrät der Anfang sein oder ihr? Was verrät das e am Ende?“\nSchreibt „Ist das Ihre Mütze?“ an und kreist das große I ein: „Höfliche Anrede, immer groß.“",
-    "kinder": "Ergänzen: „sein Schal“, „seine Mütze“.\nErgänzen: „ihr Schal“, „ihre Mütze“.\nLesen die Tabelle reihum vor.\nErklären: „sein oder ihr zeigt, wem es gehört. Das e kommt vom Ding, weil es die Mütze heißt.“\nSprechen die Frage nach und zeigen auf das große I.",
+    "lehrer": "Legt zwei Figuren an die Tafel, Emil und Frieda. Gibt Emil Schal, Mütze und Buch: „Er hat den Schal. Also ist das … Schal.“\nGibt dann alles Frieda: „Sie hat den Schal. Also ist das …“\nTrägt jede Antwort in die Tabelle ein.\nFragt: „Schaut die Zeile von Emil an: Warum einmal sein und einmal seine? Schaut die Spalte der Mütze an: Was bleibt gleich?“\nSchreibt die Sie-Zeile an und kreist das große I ein.",
+    "kinder": "Ergänzen: „sein Schal, seine Mütze, sein Buch“.\nErgänzen: „ihr Schal, ihre Mütze, ihr Buch“.\nVergleichen Zeile und Spalte: „sein oder ihr kommt von der Person. Das e kommt, weil es die Mütze heißt.“\nSprechen die höfliche Frage nach und zeigen auf das große I.",
     "medien": [
      {
       "typ": "frei",
@@ -167,10 +167,15 @@
      {
       "typ": "frei",
       "name": "die drei Fundstücke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Zwei Fragen nacheinander trennen, was oft vermischt wird: Der Wortanfang richtet sich nach dem Besitzer, das Ende nach dem Ding.",
-    "kommentarAp": "Die Sachen der Kinder im Spiel machen die Tabelle persönlich. Jede Vermutung wird am Gegenstand geprüft."
+    "kommentarAp": "Zwei Figuren tragen die Vergleichssätze, so wird an keinem Kind etwas vorgeführt. Jede Vermutung wird am Gegenstand geprüft."
    },
    {
     "phase": "Fundbüro in der Vierergruppe",
@@ -188,20 +193,16 @@
      2,
      4
     ],
-    "lehrer": "Jede Gruppe legt vier harmlose Dinge in einen Beutel (jedes Kind eins), alle sehen dabei zu. Verteilt Blatt „Fundschalter“ und Rollenkarten.\nSagt: „Vier Runden. Nach jeder Runde wandern die Karten nach links. Wer Beamtin ist, füllt seinen Fundzettel aus.“\nGeht herum und fragt: „Wem gehört das? Sag es mit sein oder ihr.“\nAchtet auf den Fundzettel: „Ihr“ in der Frage groß.\nGibt schnellen Gruppen die Zusatzregel: Zwei Dinge auf einmal zurückgeben und in der Mehrzahl antworten („Das sind meine Sachen“).",
-    "kinder": "Die Beamtin zieht ein Ding, ohne hineinzuschauen, und fragt die Suchende: „Ist das Ihr …?“\nDie Suchende antwortet: „Ja, das ist meiner.“ oder „Nein, das ist nicht meine.“\nBei Nein sagt die Zeugin: „Das ist sein/ihr …, ich habe das bei … gesehen.“\nDie Beamtin fragt die Besitzerin noch einmal höflich, gibt das Ding zurück und füllt ihren Fundzettel aus.\nNach jeder Runde kommt das Ding wieder in den Beutel.\nDie Prüferin hat die Hilfekarte und bestätigt oder verbessert.",
+    "lehrer": "Jedes Kind legt ein harmloses Ding in den Gruppenbeutel, alle sehen zu. Verteilt Rollenkarten, Hilfekarte und Blatt.\nErklärt: „Vier Runden. Die Beamtin zieht ein Ding. Ist es ihr eigenes, zieht sie neu. Nach jeder Runde kommt es zurück und die Karten wandern nach links.“\nSpielt die erste Runde mit einer Gruppe kurz vor.\nGeht herum und fragt: „Sein oder ihr? Woran hörst du das?“\nGibt schnellen Gruppen zwei Dinge auf einmal: Antwort in der Mehrzahl.",
+    "kinder": "Beamtin: „Guten Tag. Ist das Ihr …?“\nSuchende: „Ja, das ist meiner.“ oder „Nein, das ist nicht meine.“\nBei Nein sagt die Zeugin: „Das ist sein …, ich habe das bei Emil gesehen.“\nDie Prüferin schaut auf die Hilfekarte und bestätigt oder verbessert.\nDie Beamtin gibt das Ding zurück und füllt ihren Fundzettel aus, die anderen warten kurz und lesen mit.\nTauschen die Rollen.",
     "medien": [
-     {
-      "typ": "frei",
-      "name": "je Gruppe 1 Beutel und 4 Rollenkarten"
-     },
-     {
-      "typ": "frei",
-      "name": "Blatt „Fundschalter“ je Kind"
-     },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Stoffbeutel"
      },
      {
       "typ": "werkz",
@@ -211,7 +212,22 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Anzeige"
+      "name": "Lautstärke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hilfekarte für die Prüfung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzkarte für die Basis"
      }
     ],
     "kommentar": "In vier Runden wechselt das Geschlecht der Dinge und der Besitzer, die Form muss jedes Mal neu entschieden werden. Das Aufschreiben verbindet Sprechen und Schreibung von Ihr.",
@@ -220,10 +236,20 @@
      "14 Minuten",
      "Spielt vier Runden am Fundschalter und füllt euren Fundzettel aus.",
      "In der Vierergruppe, die Rollen wandern nach links.",
-     "Tafel, Rollenkarten, Hilfekarte",
+     "Rollenkarten, Hilfekarte, Tafel",
      "Fertig, wenn vier Runden gespielt und alle Zettel ausgefüllt sind.",
      "Die Prüferin kontrolliert sein, ihr und das große I.",
-     "Beutel, Rollenkarten, Fundzettel"
+     "Beutel, Karten, Blatt „Fundschalter“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Satzkarte mein, dein, sein, ihr vor sich und nennt vor der Antwort den Artikel des Dings."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Antwortet ohne Nomen, fragt in der Mehrzahl zurück („Sind das Ihre Stifte?“) und stellt eine eigene Rückfrage."
+     }
     ]
    },
    {
@@ -241,12 +267,17 @@
      1,
      2
     ],
-    "lehrer": "Lässt Aufgabe 1 auf dem Blatt allein lösen und liest die Sätze bei Bedarf vor.\nWeist Schnelle auf Aufgabe 2 mit den drei Sternen.\nZeigt die Lösungen an der Tafel oder auf dem Lösungsblatt.",
-    "kinder": "Setzen sein, seine, ihr, ihre und Ihr ein.\nBearbeiten die Sätze mit „mit meinen“ und ohne Nomen.\nVergleichen mit der Lösung und verbessern farbig.",
+    "lehrer": "Lässt Aufgabe 1 auf dem Blatt allein lösen und liest die Sätze bei Bedarf vor.\nWeist Schnelle auf Aufgabe 2.\nZeigt nach fünf Minuten die Lösungen an der Tafel und fragt bei Satz 4: „Warum ihre und nicht ihr?“",
+    "kinder": "Setzen sein, seine, ihr, ihre, Ihr und Ihre ein.\nSchreiben bei Aufgabe 2 Sätze mit meinen, meiner und meine.\nVergleichen, verbessern farbig und begründen: „Weil es die Tasche heißt.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Die Einzelarbeit zeigt jedem Kind und der Lehrkraft, ob die Entscheidung ohne Spiel gelingt.",
@@ -259,6 +290,16 @@
      "Fertig, wenn alle Lücken gefüllt sind.",
      "Lösung vergleichen.",
      "Blatt, Stift"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 mit Wortkasten, vor jeder Lücke den Artikel des Dings suchen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 1 ohne auf den Wortkasten zu schauen, dann Aufgabe 2."
+     }
     ]
    },
    {
@@ -277,8 +318,8 @@
      2,
      3
     ],
-    "lehrer": "Hält nacheinander zwei Fundstücke hoch: „Wann heißt es sein, wann ihr, wann Ihr?“\nFragt: „Lina sagt „ihr Mütze“. Was rätst du ihr?“\nLässt auf den Zettel zwei Sätze schreiben: eine höfliche Frage mit Ihr oder Ihre und einen Satz mit seine oder ihre.",
-    "kinder": "Erklären: „sein, wenn es einem Jungen oder Mann gehört, ihr bei einem Mädchen oder einer Frau, Ihr zu Leuten, die ich sieze.“\nRaten: „Die Mütze, also ihre.“\nSchreiben zum Beispiel: „Ist das Ihre Tasche?“ und „Das ist seine Jacke.“",
+    "lehrer": "Hält eine Mütze hoch: „Lina sagt zu einem Jungen: Das ist ihr Mütze. Was rätst du ihr? Zwei Fehler sind versteckt.“\nLässt zuerst zu zweit flüstern, dann erklären.\nGibt Zettel aus: „Eine höfliche Frage mit Ihr oder Ihre und ein Satz mit seine oder ihre.“\nSammelt die Zettel ein.",
+    "kinder": "Flüstern zu zweit.\nErklären: „Er ist ein Junge, also sein. Die Mütze, also seine Mütze.“\nSchreiben zum Beispiel: „Ist das Ihre Tasche?“ und „Das ist seine Jacke.“",
     "medien": [
      {
       "typ": "frei",
@@ -289,12 +330,12 @@
       "name": "je Kind 1 Zettel"
      }
     ],
-    "kommentar": "Der Ratschlag an ein Kind verlangt die Begründung über das Ding. Die zwei Sätze zeigen die große Anrede und die Endung.",
+    "kommentar": "Der Satz mit zwei Fehlern zwingt, beide Fragen nacheinander zu stellen. Die zwei eigenen Sätze zeigen, ob die große Anrede und die Endung auch ohne Tabelle gelingen.",
     "kommentarAp": "Ein kurzer Rückblick am Gegenstand schließt den Kreis zum Einstieg, alle schreiben für sich."
    }
   ],
-  "material": "Tisch als Fundschalter; Schal, Mütze, Buch für den Einstieg\nJe Gruppe 1 Stoffbeutel; jedes Kind legt ein harmloses eigenes Ding hinein; Ersatzdinge\nJe Gruppe 4 Rollenkarten und 1 Hilfekarte (Text in den Notizen)\nSatzkarte „mein, dein, sein, ihr / meine, deine, seine, ihre“ für die Basis-Kinder\nBlatt „Fundschalter“ für jedes Kind; Lösungsblatt\nJe Kind 1 Zettel für das Exit-Ticket; Tafel\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Zwei Fragen: Wem gehört es (sein oder ihr)? Was ist es (der, die, das: mit oder ohne e)?\n– Das höfliche Ihr wird großgeschrieben.\n\nRollenkarten (je Gruppe 4)\n– Beamtin oder Beamter: „Guten Tag. Ist das Ihr …? / Ihre …?“ Du schreibst den Fundzettel.\n– Suchende Person: „Ja, das ist meiner / meine / meins.“ oder „Nein, das ist nicht meiner / meine / meins.“\n– Zeugin oder Zeuge: „Das ist sein / seine / ihr / ihre …, ich habe das bei … gesehen.“ Gehört das Ding dir selbst, sagst du: „Das ist meiner / meine / meins.“\n– Prüferin oder Prüfer mit Hilfekarte: „Stimmt!“ oder „Schau noch einmal auf die Karte.“\n\nHilfekarte (Rückseite der Prüfkarte)\n– der Schal: mein, sein, ihr, Ihr; meiner\n– die Mütze: meine, seine, ihre, Ihre; meine\n– das Buch: mein, sein, ihr, Ihr; meins\n\nTafelbild\n– Überschrift: Wem gehört es?\n– er: sein Schal, seine Mütze, sein Buch\n– sie: ihr Schal, ihre Mütze, ihr Buch\n– Sie: Ist das Ihr Schal? Ihre Mütze? Ihr Buch?\n\nFundstücke\n– Jede Gruppe legt Dinge mit der, die und das zusammen, zum Beispiel der Stift, die Mütze, das Mäppchen, der Schlüsselanhänger. Ersatzdinge bereitlegen.\n– Keine wertvollen oder persönlichen Dinge (Brille, Medikamente, Geld).\n– Zieht die Beamtin ihr eigenes Ding, legt sie es zurück und zieht neu.\n\nLösungen\n– Die Sätze stehen auf dem Lösungsblatt.\n\nDifferenzierung\n– Basis: Aufgabe 1 und die Satzkarte „mein, dein, sein, ihr“ liegt am Schalter; zuerst der Satz mit dem Artikel („die Mütze, also ihre“).\n– Erweitert: Mehrzahl und 3. Fall im Spiel („mit meinen Handschuhen“), Fürwort ohne Nomen, Aufgabe 2.\n– Alle Kinder übernehmen reihum alle Rollen.\n– Sprache: Artikel der Dinge vorher gemeinsam nennen; bei Deutsch als Zweitsprache er und sie mit Zeigen verbinden.\n\nSatzkarte Basis\n– mein, dein, sein, ihr und darunter meine, deine, seine, ihre.\n\nWenn die Zeit knapp wird\n– Nur drei Spielrunden, die vierte Person schreibt den Fundzettel zu einem Ding der Lehrkraft.\n– Aufgabe 2 entfällt.",
+  "material": "1 Tisch als Schalter; 1 Schal, 1 Mütze, 1 Buch; 2 Figurenbilder Emil und Frieda mit Magneten\nJe Gruppe 1 Stoffbeutel und 2 Ersatzdinge\nJe Kind: Blatt „Fundschalter“, 1 kleiner Zettel, Stift\nTimer und Lautstärke-Anzeige",
+  "notizen": "Plan B\n– Zeit knapp: drei Runden, die vierte Person schreibt zu einem Ersatzding. Aufgabe 2 entfällt.\n– Ein Kind will kein eigenes Ding hergeben: Es nimmt ein Ersatzding und ist dessen Besitzer.\nErwartete Ergebnisse\n– Je Kind ein ausgefüllter Fundzettel; Lösungen auf der Karte „Lösungen“.\nOrganisation\n– Jede Gruppe mischt Dinge mit der, die und das.\n– Keine wertvollen oder persönlichen Dinge (Brille, Medikamente, Geld, Schlüssel).\n– Artikel der Dinge vorher gemeinsam nennen, besonders für Kinder mit Deutsch als Zweitsprache.",
   "sachanalyse": "Besitz und Zugehörigkeit\n– mein, dein, sein, ihr, unser, euer und ihr drücken aus, wem etwas oder zu wem jemand gehört [[gsg 54]]\n– Es muss nichts sein, was man besitzt: meine Mutter, mein Bus [[gsg 54]]\n– Zu jedem Personalpronomen gehört ein Possessivpronomen, etwa er zu sein und sie zu ihr [[gsg 55]]\nDie Form richtet sich nach dem Nomen\n– Als Begleiter richtet sich das Fürwort in Zahl, Geschlecht und Fall nach dem Nomen, etwa mit meiner Freundin [[gsg 56]]\n– In der Mehrzahl heißt es zum Beispiel meine Freunde und mit meinen Freunden [[gsg 57]]\n– Die übrigen Possessivpronomen werden wie mein gebeugt [[gsg 57]]\n– Als Stellvertreter steht das Fürwort ohne Nomen: Es ist meiner, es ist seiner [[gsg 57]]\nAnrede und Zeigen\n– Sie, Ihnen und Ihr schreibt man in der höflichen Anrede groß, du, ihr, dein und euer klein, in Briefen darf man diese auch großschreiben [[rdrreg]]\n– Mit dieser, diese, dieses oder der, die, das zeigt man auf etwas und hebt es hervor [[gsg 58]]",
   "lernvoraussetzungen": "Die Kinder kennen die Artikel der, die, das und ordnen sie Nomen zu. Die Personalpronomen er und sie sind ihnen vertraut. Sie haben in Gruppen schon kleine Rollenspiele durchgeführt.",
   "lv": {
@@ -357,6 +398,144 @@
    "Die Schülerinnen und Schüler können auf dem Fundzettel großgeschrieben die höfliche Anrede Ihr in einer Frage schreiben.",
    "Die Schülerinnen und Schüler können an eigenen Beispielen mit eigenen Worten erklären, wonach sich sein, seine, ihr und ihre richten.",
    "Die Schülerinnen und Schüler können in der Vierergruppe höflich und in ganzen Sätzen ihre Schalterrolle spielen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Beamtin oder Beamter\n„Guten Tag. Ist das Ihr …? Ihre …?“\nDu füllst den Fundzettel aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Suchende Person\n„Ja, das ist meiner, meine, meins.“\n„Nein, das ist nicht meiner, meine, meins.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zeugin oder Zeuge\n„Das ist sein, seine, ihr, ihre …“\nIst es deins: „Das ist meiner, meine, meins.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Prüferin oder Prüfer\nHör genau hin.\n„Stimmt!“ oder „Schau auf die Hilfekarte.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Hilfekarte für die Prüfung",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "der Schal:\nmein, sein, ihr, Ihr\nDas ist meiner.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Mütze:\nmeine, seine, ihre, Ihre\nDas ist meine.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Buch:\nmein, sein, ihr, Ihr\nDas ist meins.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzkarte für die Basis",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "mein, dein, sein, ihr: der und das",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "meine, deine, seine, ihre: die",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wem gehört es?\n\n            der Schal     die Mütze      das Buch\ner (Emil)   sein Schal    seine Mütze    sein Buch\nsie (Frieda) ihr Schal    ihre Mütze     ihr Buch\nSie         Ihr Schal     Ihre Mütze     Ihr Buch\n\nAnfang: Wem gehört es? (sein, ihr, Ihr)\nEnde: Was ist es? (die: mit e)\nHöfliche Anrede: immer groß"
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Aufgabe 1: sein, seine, ihr, ihre, Ihr, Ihre\n\nAufgabe 2:\na) Mir ist warm mit meinen Handschuhen.\nb) Ja, das ist meiner.\nc) Ja, das ist meine.\n\nFundzettel: eigene Einträge. Prüfen: sein oder ihr passt zum Namen, „Ihr“ oder „Ihre“ in der Frage ist großgeschrieben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Verlorene Stimme",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Legt zu zweit drei Dinge aus euren Mäppchen gemischt auf den Tisch. Ein Kind zeigt stumm auf ein Ding, das andere sagt zu ihm: Das ist dein … oder: Das ist mein …“\nRuft nach zwei Minuten: „Jetzt berichtet der Nachbargruppe dasselbe mit sein oder ihr.“",
+   "kinder": "Sagen „Das ist mein Stift“, „Das ist dein Lineal“.\nBerichten dann: „Das ist sein Lineal“ oder „ihr Lineal“, je nach Partnerkind.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Dinge aus dem Mäppchen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Aufgabe 1 früh fertig ist. Dieselbe Sache heißt je nach Sprecher mein, dein oder sein, der Besitzer bleibt: Das vertieft die erste der beiden Fragen."
+  },
+  "dida": {
+   "exemplar": "Der Fundschalter steht für alle Gespräche, in denen geklärt werden muss, wem etwas gehört, und in denen man eine fremde Person höflich anspricht. An den drei Dingen Schal, Mütze und Buch zeigt sich das ganze Muster: Der Wortanfang folgt dem Besitzer, das Ende dem Ding.",
+   "gegenwart": "In der Garderobe liegen täglich Mützen und Turnbeutel, und Kinder dieser Klasse müssen klären, wem was gehört, im Alltag auch mit Wendungen wie „dem Emil seine Jacke“. Im Sekretariat oder beim Hausmeister müssen sie Erwachsene siezen, was leicht erst in der Situation auffällt.",
+   "zukunft": "Die höfliche Anrede brauchen die Kinder ab Klasse 4 beim Schreiben von Briefen und Anfragen. Die Beugung mit dem Nomen kommt später als Fall wieder, und im Englischunterricht unterscheiden sie his und her genau nach der ersten der beiden Fragen.",
+   "struktur": "Ein besitzanzeigendes Fürwort hat zwei Bezüge zugleich: Der Stamm mein, sein oder ihr verweist auf die Person, die Endung richtet sich nach dem Nomen dahinter. Ohne Nomen trägt das Fürwort selbst die Endung, meiner, meine, meins. Die höfliche Anrede nutzt die Formen von ihr und wird großgeschrieben.",
+   "zugang": "Die Kinder hören dreimal dieselbe Person antworten und jedes Mal anders. Warum sich das Wort ändert, obwohl der Mensch gleich bleibt, wird zur Frage. Im Spiel mit den eigenen Sachen hat jede Antwort eine wirkliche Besitzerin oder einen wirklichen Besitzer.",
+   "reduktion": "Ausgewählt sind mein, dein, sein, ihr und Ihr vor Dingen im 1. Fall. Unser und euer fehlen, weil am Schalter einzelne Personen fragen. Die Endung wird nur am e nach die erklärt. Das stimmt für den 1. Fall; in anderen Fällen kommen weitere Endungen dazu, die Erweiterte beim Satz mit den Handschuhen erleben.",
+   "methodik": "Erst hören die Kinder die Formen im Spiel, dann ordnet die Tabelle sie nach den zwei Fragen, erst danach spielen alle selbst. So hat jede Gruppe ein Werkzeug, mit dem die Prüferin urteilen kann. Die Einzelarbeit nach dem Spiel ist nötig, weil in der Gruppe leicht ein sicheres Kind für alle entscheidet.",
+   "diff": "Alle übernehmen reihum alle vier Rollen und füllen einen Fundzettel aus. Basis hat die Satzkarte und nennt vor der Antwort den Artikel, im Blatt hilft der Wortkasten. Erweitert spricht in der Mehrzahl und ohne Nomen und löst Aufgabe 2. Wer in Runde eins die Antwort nur nachspricht, bekommt die Satzkarte in die Hand.",
+   "schwierig": "Kinder sagen „ihr Mütze“: nach dem Artikel fragen und „die Mütze, also ihre“ sprechen. Bei einem Mädchen wird „sein“ gesagt: auf die Person zeigen und „er oder sie?“ fragen. Die Anrede Ihr wird klein geschrieben: auf die Sie-Zeile an der Tafel zeigen und das I nachfahren."
+  },
+  "vorher": [
+   {
+    "t": "Rollenkarten, Hilfekarten und Satzkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Fundschalter“ für jedes Kind drucken",
+    "tage": 1
+   },
+   {
+    "t": "Stoffbeutel, Schal, Mütze, Buch und zwei Figurenbilder Emil und Frieda bereitlegen",
+    "tage": 1
+   }
   ]
  },
  "blaetter": [

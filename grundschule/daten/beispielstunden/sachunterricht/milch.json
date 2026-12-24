@@ -1,28 +1,28 @@
 {
  "thema": "sachunterricht/milch",
  "titel": "Von der Kuh bis in den Kühlschrank: Der Weg der Milch",
- "kurz": "Die Kinder legen den Weg der Milch aus Bildern und Texten und finden heraus, warum die Milch unterwegs immer wieder gekühlt wird.",
+ "kurz": "Die Kinder legen den Weg der Milch, finden die kalten Stationen und klären, was eine Milchkuh jeden Tag braucht.",
  "klasse": "2",
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Bedeutung eines nachhaltigen Lebensstils am Beispiel des Weges der Milch beschreiben",
+  "grobziel": "Am Beispiel der Milchkuh untersuchen, was sie jeden Tag braucht und welchen Weg ihre Milch bis in den Kühlschrank nimmt",
   "grobMeta": {
    "th": [
     "sach",
-    "selbst"
+    "methode"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "Bedeutung eines nachhaltigen Lebensstils beschreiben"
+    "id": "th26-s-2",
+    "t": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen."
    }
   },
-  "kinderziel": "Heute finden wir heraus, wie die Milch von der Kuh in unseren Kühlschrank kommt.",
+  "kinderziel": "Heute finden wir heraus, was die Kuh braucht und wie ihre Milch in unseren Kühlschrank kommt.",
   "zieleMeta": [
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit den ausgeschnittenen Bildern und Texten",
+     "bed": "mit den Karten zum Milchweg",
      "mass": "richtig",
      "inhalt": "die Stationen des Milchwegs in eine Reihenfolge",
      "op": "bringen"
@@ -34,8 +34,8 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit den acht Bildern, von denen die erste und die letzte Karte schon liegen",
-     "erw": "und zu jedem Bild den passenden Text ohne Hilfe zuordnen"
+     "basis": "mit den acht Bildkarten, von denen die erste und die letzte schon liegen",
+     "erw": "mit den acht Textkarten ohne Bilder"
     }
    },
    {
@@ -71,7 +71,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit dem Schneeflockenzeichen an den Stationen und dem Satzanfang „Gekühlt wird, weil …“",
+     "basis": "mit der Schneeflocke an den Stationen und dem Satzanfang „Gekühlt wird, weil …“",
      "erw": "und erklären, was passiert, wenn die Milch nach dem Einkauf in der warmen Tasche bleibt"
     }
    },
@@ -96,12 +96,31 @@
      "id": "th15-s-2",
      "t": "Bedeutung eines nachhaltigen Lebensstils beschreiben"
     }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der drei Kuhkarten",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "nennen",
+     "nach": "was eine Milchkuh jeden Tag braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf die Karte und einem Wort",
+     "erw": "mit der Menge an Wasser in Eimern"
+    }
    }
   ],
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 7,
+    "min": 5,
     "soz": [
      "kl"
     ],
@@ -118,18 +137,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Milchpackung und Foto einer Kuh"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafel mit der Forscherfrage „Wie kommt die Milch in den Kühlschrank?“"
+      "name": "1 Milchpackung und 1 Foto einer Kuh"
      }
     ],
-    "kommentar": "Die Frage holt Vorwissen hervor und zeigt Lücken, denn viele Kinder kennen nur den Anfang und das Ende. Die Lücken werden zum Forschungsauftrag."
+    "kommentar": "Zwischen Kuh und Packung klafft sichtbar eine Lücke. Weil die Ideen unkorrigiert stehen bleiben, können die Kinder sie später selbst prüfen."
    },
    {
-    "phase": "Erarbeitung",
-    "min": 15,
+    "phase": "Erarbeitung: Den Weg legen",
+    "min": 16,
     "soz": [
      "pa",
      "kl"
@@ -143,42 +158,53 @@
      1,
      2
     ],
-    "lehrer": "Verteilt je Paar einen Umschlag mit den ausgeschnittenen Bildern und Texten vom Blatt „Woher kommt die Milch?“.\nZeigt den ersten Schritt: Kuh mit Kalb. „Womit geht es weiter? Legt Bild und Text zusammen.“\nGeht herum und fragt: „Woher weißt du, dass der Tankwagen vor der Molkerei kommt?“",
-    "kinder": "Betrachten die Bilder, legen sie in eine Reihe und suchen zu jedem Bild den Text.\nLesen sich die Texte vor und erklären dem Partnerkind die Reihenfolge.\nKleben die Reihe auf, wenn sie passt.",
+    "lehrer": "Gibt jedem Paar einen Umschlag mit acht Karten: Bildkarten mit Satz oder reine Textkarten.\nZeigt die erste Karte mit Kuh und Kalb: „Was kommt danach?“\nGeht herum und fragt: „Woher weißt du, dass der Tankwagen vor der Molkerei kommt?“\nLässt fertige Paare mit einem zweiten Paar vergleichen und die Karten dann untereinander auf den Papierstreifen kleben.",
+    "kinder": "Lesen sich die Karten abwechselnd vor und legen sie in eine Reihe.\nErklären dem Partnerkind: „Zuerst …, dann …“.\nVergleichen mit einem anderen Paar und besprechen Unterschiede.\nKleben die Reihe auf.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten zum Milchweg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Textkarten zum Milchweg"
      },
      {
       "typ": "frei",
-      "name": "je Paar ein Umschlag mit den ausgeschnittenen Karten, Kleber, Papierstreifen"
+      "name": "je Paar 1 Papierstreifen und Kleber"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
-     },
-     {
-      "typ": "thema",
-      "ref": "sachunterricht/milch?abschnitt=ideen",
-      "name": "Modul 7 „Von der Weide in den Kühlschrank“"
      }
     ],
-    "kommentar": "Das Legen der Bilder macht den Weg als Kette erfahrbar, bei der jeder Schritt den nächsten ermöglicht. Die Partnerarbeit verbindet Lesen und Erklären, schwächere Leserinnen und Leser stützen sich auf die Bilder.",
+    "kommentar": "Beim Legen muss jede Station an die vorige anschließen, so fällt eine falsche Stelle auf. Geklebt wird erst nach dem Vergleich, damit sich die Reihe noch ändern lässt.",
     "auftrag": [
-     "12 Minuten",
-     "Legt die Bilder in die richtige Reihenfolge und ordnet jedem den Text zu.",
+     "13 Minuten",
+     "Legt die Karten in die richtige Reihenfolge.",
      "Mit dem Nachbarkind",
-     "Bild mit Kuh und Kalb liegt am Anfang",
-     "Fertig, wenn alle acht Bilder mit Text in einer Reihe liegen.",
+     "Die erste Karte zeigt Kuh und Kalb",
+     "Fertig, wenn alle acht Karten in einer Reihe kleben.",
      "Vergleicht eure Reihe mit einem anderen Paar.",
-     "Karten „Woher kommt die Milch?“"
+     "Karten zum Milchweg"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die Bildkarten mit Satz. Die erste und die letzte Karte liegen schon an ihrem Platz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen die Textkarten ohne Bilder und malen danach zu zwei Stationen ein kleines Zeichen."
+     }
     ]
    },
    {
-    "phase": "Sicherung",
-    "min": 10,
+    "phase": "Sicherung: Kalt halten und die Kuh versorgen",
+    "min": 11,
     "soz": [
      "kl"
     ],
@@ -189,25 +215,34 @@
     ],
     "tz": [
      2,
-     3
+     3,
+     5
     ],
-    "lehrer": "Hängt die großen Bildkarten ungeordnet an und lässt die Paare nacheinander eine Station legen und erklären.\nLegt eine Schneeflocke dazu: „An welchen Stationen wird die Milch kalt gehalten?“\nFragt: „Was passiert, wenn Milch lange warm steht?“ und erklärt: Milch verdirbt leicht.\nZeigt Eimer oder ein Bild davon und fragt: „Was schätzt ihr, wie viele Eimer Wasser eine Kuh an einem Tag braucht?“\nLöst auf: „80 bis 120 Liter, das sind 8 bis 12 große Eimer.“",
-    "kinder": "Legen und erklären je eine Station.\nSetzen Schneeflocken an Milchtank, Kühlwagen und Kühlschrank und begründen: „Sonst wird die Milch schlecht.“\nSchätzen die Wassermenge und staunen über die Eimer.",
+    "lehrer": "Hängt die großen Stationskarten mit den Kindern der Reihe nach an. Alle prüfen dabei ihren Streifen.\nGibt eine Schneeflocke: „An welchen Stationen wird die Milch kalt gehalten?“ Jedes Paar malt Flocken auf seinen Streifen.\nFragt: „Was passiert, wenn Milch lange warm steht?“ und erklärt: Milch verdirbt leicht.\nZeigt wieder auf die erste Karte: „Was braucht die Kuh jeden Tag, damit sie leben und Milch geben kann?“ Deckt die drei Kuhkarten auf.\nLässt schätzen: „Wie viele große Eimer Wasser trinkt sie?“ und löst auf: 8 bis 12.",
+    "kinder": "Hängen je eine Station an und sagen den Satz dazu.\nMalen Schneeflocken an Milchtank, Tankwagen, Kühlwagen und Kühlschrank.\nBegründen: „Sonst wird die Milch schlecht.“\nNennen Wasser, Futter und Platz zum Laufen.\nSchätzen die Eimer und vergleichen mit der Lösung.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "große Bildkarten der acht Stationen, Schneeflocken aus Papier"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stationskarten für die Tafel"
      },
      {
-      "typ": "frei",
-      "name": "Eimer oder Bild von Eimern"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schneeflocken"
      },
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Kuhkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild und Lösung"
      }
     ],
-    "kommentar": "Die Schneeflocken machen die Kühlkette sichtbar und geben eine Erklärung, nicht nur eine Aufzählung. Die Eimer machen begreiflich, wie viel Aufwand in jeder Packung steckt."
+    "kommentar": "Die Flocken zeigen die Kühlung als etwas, das sich durch den ganzen Weg zieht. Die Eimer machen eine Zahl vorstellbar, die sonst nichts sagt."
    },
    {
     "phase": "Übung",
@@ -221,25 +256,36 @@
     ],
     "tz": [
      3,
-     4
+     4,
+     5
     ],
-    "lehrer": "Teilt das Blatt „Milch ist kostbar“ aus und liest die Aufgaben vor.\nHilft beim Schreiben, lässt auch zeichnen.",
-    "kinder": "Setzen die Wörter ein.\nSchreiben oder zeichnen eine Idee, wie sie mit Milch sorgsam umgehen.",
+    "lehrer": "Teilt das Blatt „Milch ist kostbar“ aus und liest die Aufgaben vor.\nSagt: „So viel Wasser und Futter stecken in der Milch. Wie gehst du gut mit ihr um?“\nHilft beim Schreiben, lässt auch zeichnen.",
+    "kinder": "Setzen die Wörter ein.\nSchreiben, warum die Milch kalt bleiben muss und was die Kuh braucht.\nSchreiben oder malen eine Idee zum sorgsamen Umgang.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      }
     ],
-    "kommentar": "Kurze Einzelarbeit sichert bei jedem Kind die Kühlung als Grund und führt zur eigenen Haltung.",
+    "kommentar": "Jedes Kind hält nun allein fest, was bisher zu zweit und in der Klasse entstanden ist. Die eigene Idee verbindet den Aufwand mit dem, was das Kind zu Hause tun kann.",
     "auftrag": [
-     "6 Minuten",
-     "Setze die Wörter ein und schreibe deine Idee auf.",
+     "7 Minuten",
+     "Setze die Wörter ein und beantworte die Fragen.",
      "Allein",
-     "Wortspeicher und Bildkarten an der Tafel",
+     "Stationskarten und Kuhkarten an der Tafel",
      "Fertig, wenn die Lücken gefüllt sind und eine Idee dasteht.",
      "Lies deine Idee dem Nachbarkind vor.",
      "Blatt „Milch ist kostbar“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllen die Lücken mit dem Wortspeicher und antworten mit einem Wort oder einem Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Antworten in ganzen Sätzen und schreiben bei der letzten Aufgabe auch, warum ihre Idee hilft."
+     }
     ]
    },
    {
@@ -261,16 +307,17 @@
     "kinder": "Nennen eine überraschende Station und einen Vorschlag, zum Beispiel „Ich stelle die Milch gleich wieder in den Kühlschrank“.\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k3",
       "name": "Bildkette an der Tafel"
      }
     ],
-    "kommentar": "Der Schluss verbindet das neue Wissen mit einer Handlung, die Kinder selbst beeinflussen können."
+    "kommentar": "Die Frage nach der Milch nach dem Frühstück führt das Wissen über die Kühlung in eine Handlung, die Kinder selbst ausführen können."
    }
   ],
-  "material": "Je Paar: ein Ausdruck von Blatt 1, an den Linien zerschnitten und in einem Umschlag (acht Bilder, acht Texte), Kleber, langer Papierstreifen\nFür die Tafel: Blatt 1 vergrößert und zerschnitten, Magnete, acht Schneeflocken aus Papier\nMilchpackung, Foto einer Kuh, Eimer oder Bild von Eimern\nBlatt 2 „Milch ist kostbar“ für jedes Kind, Modul 7 „Von der Weide in den Kühlschrank“, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Milch legt einen Weg mit vielen Stationen zurück und wird unterwegs immer wieder gekühlt, weil sie leicht verdirbt.\n– Quark, Zucker und Werbung sind eigene Stunden und kommen hier nicht vor.\n\nLösung zu Blatt 1 (von oben nach unten)\n– Kalb, Melkstand, Milchtank, Tankwagen, Molkerei, Abfüllen, Kühlwagen, Kühlschrank. Der Text mit den Zahlen zur Milchmenge gehört zum Melkstand.\n\nDifferenzierung\n– Basis: erste und letzte Karte liegen schon, Texte werden vorgelesen, Satzanfang „Zuerst …, dann …“.\n– Erweitert: Alle acht Stationen zusammenhängend berichten, die Sternaufgabe auf Blatt 2 lösen.\n– Sprache: Die Wörter Melkstand, Tank, Molkerei und Kühlwagen mit Bild an die Tafel.\n\nSicherheit\n– Vorher Milcheiweißallergie oder Laktoseintoleranz klären, falls zum Abschluss Milch probiert wird. In dieser Stunde wird nichts gekostet.\n\nWenn die Zeit knapp wird\n– Die Schätzfrage zu den Eimern wird kurz erzählt statt geschätzt.",
-  "sachanalyse": "Der Weg der Milch\n– Die Kuh muss jedes Jahr ein Kalb bekommen, sonst gibt sie nicht viel Milch [[mfj 23]]\n– Gemolken wird im Melkstand, die Milch fließt in einen großen Milchtank und wird dort gekühlt [[mfj 23]]\n– Der Milchtankwagen holt die Milch ab, die Molkerei untersucht und verarbeitet sie, ein Kühlwagen bringt sie ins Geschäft [[mfj 23]]\n– In der Molkerei wird die Milch geschleudert und erhitzt, um Keime und Bakterien abzutöten [[lef 42]]\n– Aus der Milch entstehen in der Molkerei auch Butter, Sahne, Joghurt und Quark [[mfj 23]]\n\nWarum gekühlt wird\n– Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank; nur verschlossene H-Milch braucht das nicht [[mfj 7]]\n– Optimal ist das mittlere Fach bei etwa 5 °C, geöffnete Milchtüten stehen gut in der Tür [[mfj 7]]\n– Geöffnete Packungen verschließen und angebrochene Milch zügig verbrauchen [[mfj 7]]\n– Nach Ablauf des Mindesthaltbarkeitsdatums erst mit Nase und Zunge prüfen [[mfj 7]]\n\nAufwand für die Milch\n– Eine Kuh braucht pro Tag 80 bis 120 Liter Wasser, das sind 8 bis 12 große Eimer [[mfj 23]]\n– Nicht nur die Verarbeitung ist teuer, auch die Erzeugung, weil Kühe viel Futter und Wasser brauchen [[mfj 22]]",
+  "material": "Je Paar: 1 Umschlag mit Bild- oder Textkarten, 1 Papierstreifen, Kleber\nJe Kind: 1 Blatt „Milch ist kostbar“\n1 Milchpackung, 1 Foto einer Kuh, Magnete",
+  "notizen": "Plan B\n– Zeit knapp: nicht kleben, nur legen und vergleichen.\n– Eimerfrage kurz erzählen statt schätzen.\nErwartete Ergebnisse\n– Reihenfolge: Kalb, Melkstand, Milchtank, Tankwagen, Molkerei, Abfüllen, Kühlwagen, Kühlschrank.\n– Kalt gehalten: Milchtank, Tankwagen, Kühlwagen, Kühlschrank.\n– Die Kuh braucht Wasser, Futter und Platz.\nSicherheit\n– In dieser Stunde wird nichts gekostet.\nOrganisation\n– Etwa 8 Paare bekommen Bildkarten, 4 Paare Textkarten.\n– Kinder vom Bauernhof dürfen erzählen, was sie selbst kennen.",
+  "sachanalyse": "Der Weg der Milch\n– Die Kuh muss jedes Jahr ein Kalb bekommen, sonst gibt sie nicht viel Milch [[mfj 23]]\n– Gemolken wird im Melkstand, die Milch fließt in einen großen Milchtank und wird dort gekühlt [[mfj 23]]\n– Der Milchtankwagen holt die Milch ab, die Molkerei untersucht und verarbeitet sie, ein Kühlwagen bringt sie ins Geschäft [[mfj 23]]\n– In der Molkerei wird die Milch geschleudert und erhitzt, um Keime und Bakterien abzutöten [[lef 42]]\nWarum gekühlt wird\n– Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank; nur verschlossene H-Milch braucht das nicht [[mfj 7]]\n– Geöffnete Packungen verschließen und angebrochene Milch zügig verbrauchen [[mfj 7]]\n– Nach Ablauf des Mindesthaltbarkeitsdatums erst mit Nase und Zunge prüfen [[mfj 7]]\nWas die Kuh braucht\n– Eine Kuh braucht pro Tag 80 bis 120 Liter Wasser, das sind 8 bis 12 große Eimer [[mfj 23]]\n– Dazu kommen täglich 40 bis 60 kg Silage oder Heu [[mfj 23]]\n– Vom Frühling bis in den Herbst bekommt sie frisches Grünfutter [[mfj 23]]\n– Rinder sind Herdentiere, die sich gerne viel bewegen und auf der Weide selbst ihr Futter suchen [[laf 35]]\n– In Deutschland leben die Rinder überwiegend im Laufstall oder auf der Weide [[laf 35]]\n– Nicht nur die Verarbeitung ist teuer, auch die Erzeugung, weil Kühe viel Futter und Wasser brauchen [[mfj 22]]",
   "lernvoraussetzungen": "Die Kinder kennen Milch als Lebensmittel und wissen meist, dass sie von der Kuh kommt. Die Stationen dazwischen sind für viele unbekannt. Bilder in eine Reihenfolge zu legen und kurze Sätze zu lesen ist bekannt.",
   "lv": {
    "vw": [
@@ -321,6 +368,13 @@
       "mfj",
       "7"
      ]
+    },
+    {
+     "t": "Die Kuh gibt immer Milch, auch ohne Kalb.",
+     "b": [
+      "mfj",
+      "23"
+     ]
     }
    ],
    "kons": [
@@ -345,34 +399,266 @@
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann mit den ausgeschnittenen Bildern und Texten richtig die Stationen des Milchwegs in eine Reihenfolge bringen.",
+   "Der Schüler kann mit den Karten zum Milchweg richtig die Stationen des Milchwegs in eine Reihenfolge bringen.",
    "Der Schüler kann an der fertigen Bildreihe in eigenen Worten mindestens drei Stationen des Milchwegs beschreiben.",
    "Der Schüler kann am Weg der Milch mit eigenen Worten begründen, warum die Milch unterwegs immer wieder gekühlt wird.",
-   "Der Schüler kann mit Blick auf den Aufwand für die Milch in einem Satz einen eigenen Vorschlag zum sorgsamen Umgang mit Milch formulieren."
+   "Der Schüler kann mit Blick auf den Aufwand für die Milch in einem Satz einen eigenen Vorschlag zum sorgsamen Umgang mit Milch formulieren.",
+   "Der Schüler kann mit Hilfe der drei Kuhkarten richtig nennen, was eine Milchkuh jeden Tag braucht."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Station fällt aus",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Nimmt die Karte „Kühlwagen“ von der Tafel: „Heute ist der Kühlwagen kaputt. Was passiert mit der Milch? Was könnte man tun?“\nNimmt danach eine zweite Karte, etwa den Tankwagen.",
+   "kinder": "Überlegen zu zweit: „Die Milch kommt nicht ins Geschäft.“ „Sie wird warm und schlecht.“ „Ein anderer Kühlwagen muss kommen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Stationskarten an der Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Lücken schnell gefüllt sind. Die Kinder nutzen die Kette, um Folgen vorherzusagen, statt sie nur aufzusagen."
+  },
+  "dida": {
+   "exemplar": "Der Weg der Milch steht für den Weg, den viele Lebensmittel vom Hof bis in die Küche nehmen. An ihm lernen die Kinder, dass hinter einer Packung Tiere, Menschen, Fahrzeuge und Kühlung stehen.",
+   "gegenwart": "Milch steht bei den meisten Kindern im Kühlschrank und wird aus dem Kühlregal geholt. Die Kuh kennen sie als Bild, die Stationen dazwischen sehen sie fast nie, höchstens den Lastwagen auf der Straße.",
+   "zukunft": "Die Kette von Erzeugen, Verarbeiten, Liefern und Lagern hilft später beim Verstehen von Arbeit, Handel und Verbrauch. Was ein Nutztier braucht, wird in Klasse 3 und 4 bei Haltung und Landwirtschaft wieder aufgegriffen.",
+   "struktur": "Am Anfang steht ein Tier, das Wasser, Futter und Platz braucht und ein Kalb bekommt. Die Milch ist verderblich, darum hängt jede weitere Station davon ab, dass sie kalt bleibt oder haltbar gemacht wird. Jede Station setzt die vorige voraus.",
+   "zugang": "Die Packung neben dem Kuhfoto wirft die Frage auf, wie das eine ins andere kommt. Die Zeichnungen auf den Karten geben jeder Station ein Gesicht, sodass auch Kinder mit wenig Lesesicherheit mitlegen können.",
+   "bildung": "Die Kinder erfahren, dass ein alltägliches Lebensmittel von einem Lebewesen stammt und viel Arbeit kostet. Sie erleben, dass sie mit dem Verschließen und Kühlstellen selbst zum letzten Teil dieses Weges gehören.",
+   "reduktion": "Acht Stationen stehen für einen Weg mit viel mehr Schritten. Fettstufen, Homogenisieren und die Unterschiede der Erhitzung bleiben weg, „erhitzt“ genügt. Dass Kuh und Kalb meist bald getrennt werden, wird nicht behandelt; auf Nachfrage antwortet die Lehrkraft ehrlich und kurz.",
+   "lernaufgabe": "„Wie kommt die Milch in den Kühlschrank? Legt den Weg und findet heraus, wo die Milch kalt gehalten wird.“ Die Reihenfolge ist nicht vorgegeben, die Paare müssen sie aus Bildern und Sätzen erschließen und gegen ein anderes Paar verteidigen.",
+   "methodik": "Erst legen die Paare selbst, dann wird an der Tafel gesichert; ein Film oder Vortrag zu Beginn nähme ihnen die Überlegung ab. Bewegliche Karten statt eines Verbindeblatts, weil man eine Reihe umlegen kann. Die Frage nach der Kuh kommt nach dem Weg, wenn die Kinder wissen, was aus ihrer Milch wird.",
+   "diff": "Alle legen den Weg, malen die Schneeflocken und füllen das Blatt. Basis: Bildkarten mit Satz, zwei Karten liegen schon. Erweitert: Textkarten ohne Bilder, Antworten in Sätzen. Die Lehrkraft entscheidet beim Einstieg und am ersten Kartenpaar: Wer die Sätze flüssig liest, bekommt die Textkarten.",
+   "schwierig": "Kinder stellen die Molkerei vor den Tankwagen: fragen, wie die Milch dorthin gekommen ist. Kinder meinen, die Milch gehe direkt von der Kuh in die Packung: auf die Karten dazwischen zeigen. Ein Kind sagt, die Kuh gebe immer Milch: die erste Karte noch einmal lesen lassen.",
+   "momente": "Beim Legen ist zu hören, ob ein Paar mit „erst muss“ begründet oder nur nach Bildern rät. Bei den Schneeflocken zeigt sich, ob ein Kind die Kühlung an den Transport denkt. Auf dem Blatt verrät die Idee zum Umgang, ob der Aufwand mitgedacht wird."
+  },
+  "vorher": [
+   {
+    "t": "Bildkarten und Textkarten drucken, schneiden und gemischt in Umschläge stecken, je Paar einen Satz einer Sorte",
+    "tage": 2
+   },
+   {
+    "t": "Stationskarten, Kuhkarten und Schneeflocken drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Blatt kopieren, Papierstreifen zuschneiden, Milchpackung und Foto einer Kuh bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten zum Milchweg",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Die Kuh bekommt ein Kalb. So gibt sie viel Milch.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 16h28q4 0 4 4v14q0 4-4 4H12q-4 0-4-4V20q0-4 4-4z'/><path d='M44 22l2-10h10l4 14q-2 4-7 3l-9-7M46 12l-4-6M55 12l4-6M11 38v14M18 38v12M34 38v12M41 38v14M8 20l-5 16M22 38q4 7 9 0'/><path d='M16 20q10-2 9 6t-10 3z' fill='black'/><path d='M40 56q0-10 10-10h8l3 6h-6v8M45 56v6'/></svg>"
+     },
+     {
+      "v": "Im Melkstand wird die Kuh gemolken.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 10h40v18H6zM46 8h14v16H46M10 28v26M40 28v26'/><path d='M20 28v8M28 28v8M18 36h4v8h-4zM26 36h4v8h-4zM22 44q0 12 16 12h20'/></svg>"
+     },
+     {
+      "v": "In einem großen Tank wird die Milch gekühlt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 14h32v40H16zM16 14q16-10 32 0M22 54v6M42 54v6M2 30h14M26 30h12'/></svg>"
+     },
+     {
+      "v": "Der Tankwagen holt die kalte Milch ab.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 24q0-8 8-8h24q8 0 8 8t-8 8H12q-8 0-8-8zM4 40h56V26H48v14'/><circle cx='14' cy='48' r='7'/><circle cx='48' cy='48' r='7'/></svg>"
+     },
+     {
+      "v": "Die Molkerei prüft und erhitzt die Milch.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 56h56M10 56V30M18 56V30M10 30h8M24 56V36M32 56V36M24 36h8'/><circle cx='47' cy='20' r='9'/><path d='M40 28L32 40'/></svg>"
+     },
+     {
+      "v": "Die Milch wird in Packungen und Flaschen gefüllt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 50h56M12 58v-8M52 58v-8M8 50V30l5-6l5 6v20M28 50V22l4-8h4l4 8v28M50 50V30l5-6l5 6v20'/></svg>"
+     },
+     {
+      "v": "Der Kühlwagen bringt die Milch ins Geschäft.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M2 14h38v32H2zM40 24h12l10 12v10H40M14 38V28l5-6l5 6v10z'/><circle cx='14' cy='50' r='6'/><circle cx='50' cy='50' r='6'/></svg>"
+     },
+     {
+      "v": "Zu Hause kommt die Milch in den Kühlschrank.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 4h36v56H14zM14 24h36M20 12v6M20 32v10M28 56V42l4-6l4 6v14z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Textkarten zum Milchweg",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Die Kuh bekommt ein Kalb. So gibt sie viel Milch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Melkstand wird die Kuh gemolken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "In einem großen Tank wird die Milch gekühlt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Tankwagen holt die kalte Milch ab.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Molkerei prüft und erhitzt die Milch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Milch wird in Packungen und Flaschen gefüllt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Kühlwagen bringt die Milch ins Geschäft.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zu Hause kommt die Milch in den Kühlschrank.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stationskarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kalb",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 16h28q4 0 4 4v14q0 4-4 4H12q-4 0-4-4V20q0-4 4-4z'/><path d='M44 22l2-10h10l4 14q-2 4-7 3l-9-7M46 12l-4-6M55 12l4-6M11 38v14M18 38v12M34 38v12M41 38v14M8 20l-5 16M22 38q4 7 9 0'/><path d='M16 20q10-2 9 6t-10 3z' fill='black'/><path d='M40 56q0-10 10-10h8l3 6h-6v8M45 56v6'/></svg>"
+     },
+     {
+      "v": "Melkstand",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 10h40v18H6zM46 8h14v16H46M10 28v26M40 28v26'/><path d='M20 28v8M28 28v8M18 36h4v8h-4zM26 36h4v8h-4zM22 44q0 12 16 12h20'/></svg>"
+     },
+     {
+      "v": "Milchtank",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 14h32v40H16zM16 14q16-10 32 0M22 54v6M42 54v6M2 30h14M26 30h12'/></svg>"
+     },
+     {
+      "v": "Tankwagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 24q0-8 8-8h24q8 0 8 8t-8 8H12q-8 0-8-8zM4 40h56V26H48v14'/><circle cx='14' cy='48' r='7'/><circle cx='48' cy='48' r='7'/></svg>"
+     },
+     {
+      "v": "Molkerei",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 56h56M10 56V30M18 56V30M10 30h8M24 56V36M32 56V36M24 36h8'/><circle cx='47' cy='20' r='9'/><path d='M40 28L32 40'/></svg>"
+     },
+     {
+      "v": "Abfüllen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 50h56M12 58v-8M52 58v-8M8 50V30l5-6l5 6v20M28 50V22l4-8h4l4 8v28M50 50V30l5-6l5 6v20'/></svg>"
+     },
+     {
+      "v": "Kühlwagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M2 14h38v32H2zM40 24h12l10 12v10H40M14 38V28l5-6l5 6v10z'/><circle cx='14' cy='50' r='6'/><circle cx='50' cy='50' r='6'/></svg>"
+     },
+     {
+      "v": "Kühlschrank",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 4h36v56H14zM14 24h36M20 12v6M20 32v10M28 56V42l4-6l4 6v14z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schneeflocken für die Tafel",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "kalt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Kuhkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wasser: 8 bis 12 große Eimer",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Futter: Gras, Heu und mehr",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Platz zum Laufen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild und Lösung",
+    "art": "text",
+    "text": "Der Weg der Milch (Kalte Stationen mit Schneeflocke)\nKalb → Melkstand → Milchtank ❄ → Tankwagen ❄ → Molkerei → Abfüllen → Kühlwagen ❄ → Kühlschrank ❄\n\nDie Kuh braucht jeden Tag: Wasser, Futter, Platz zum Laufen.\nDie Molkerei kühlt die Milch auch. Wer das sagt, hat recht."
+   }
   ]
  },
  "blaetter": [
-  {
-   "id": "b1",
-   "name": "Woher kommt die Milch? (Karten)",
-   "s": {
-    "titel": "Schneide aus und ordne",
-    "groesse": 15,
-    "klasse": "2",
-    "lin": "2"
-   },
-   "bs": [
-    {
-     "src": "bilder/material/mfj-22.webp",
-     "ratio": 1.414,
-     "breite": 87,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    }
-   ]
-  },
   {
    "id": "b2",
    "name": "Milch ist kostbar",
@@ -406,7 +692,15 @@
      "anw": "Warum muss die Milch kalt bleiben?",
      "loesung": "Sonst verdirbt sie.",
      "niveau": 1,
-     "z": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was braucht die Kuh jeden Tag? Nenne zwei Dinge.",
+     "loesung": "Wasser und Futter.",
+     "niveau": 1,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -414,7 +708,7 @@
      "anw": "Wie gehst du gut mit Milch um? Schreibe oder male.",
      "loesung": "Zum Beispiel: Ich stelle sie gleich wieder in den Kühlschrank und mache die Packung zu.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

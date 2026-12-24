@@ -126,17 +126,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt einen Handschuh, eine Zahnbürste und einen Apfel neben ein Bild vom Baum in die Mitte, zunächst einzeln: eine Hand heben, dann den Schuh.\nFragt: „Hand und Schuh. Welches Wort wird daraus?“\nZeigt dann den Handschuh.\nMacht so weiter mit Zahn und Bürste und mit Apfel und Baum.\nKlatscht mit allen die Silben.",
+    "lehrer": "Hebt die eigene Hand und zeigt dann den Schuh: „Hand. Schuh. Welches neue Wort wird daraus?“\nZeigt erst nach dem Raten den Handschuh.\nMacht so weiter: Bild vom Zahn und eine Bürste, dann die Zahnbürste. Apfel und Bild vom Baum.\nKlatscht mit allen die Silben jedes neuen Wortes.",
     "kinder": "Raten: „Handschuh!“ „Zahnbürste!“ „Apfelbaum!“\nKlatschen und sprechen mit.\nNennen selbst ein Wort aus zwei Wörtern.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Handschuh, 1 Schuh, 1 Zahnbürste, 1 Bild eines Zahns, 1 Apfel"
+      "name": "1 Handschuh, 1 Schuh, 1 Bürste, 1 Zahnbürste, 1 Apfel"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Bildkarten zum Zusammenlegen"
+      "name": "Bildkarten Zahn und Baum"
      }
     ],
     "kommentar": "Die echten Dinge zeigen, dass aus zwei Wörtern ein drittes entsteht, das etwas Eigenes meint.",
@@ -193,21 +193,21 @@
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Wortpaare zum Malen"
+      "name": "Wortpaare"
      },
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Vorlesetext zu den Wortpaaren"
+      "name": "Vorlesetext"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Bildkarten zum Zusammenlegen"
+      "name": "Bildkarten"
      },
      {
       "typ": "frei",
-      "name": "12 gefaltete Blätter A4, Buntstifte"
+      "name": "12 gefaltete Blätter, Buntstifte"
      },
      {
       "typ": "werkz",
@@ -229,7 +229,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt zuerst zwei Bildkarten zusammen (zum Beispiel Vogel und Nest), klatscht das Wort und malt eine Hälfte."
+      "t": "Legen zur Probe erst zwei Bildkarten zusammen (zum Beispiel Vogel und Nest) und klatschen das Wort. Dann malen sie eine Hälfte ihres Wortpaars."
      },
      {
       "n": "Erweitert",
@@ -294,8 +294,8 @@
     "kommentarAp": "Das Erfinderwort lässt die Stunde fröhlich enden."
    }
   ],
-  "material": "1 Handschuh, 1 Schuh, 1 Zahnbürste, 1 Bild eines Zahns, 1 Apfel\nJe Paar: 1 gefaltetes A4-Blatt, Buntstifte\nGong",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zwei Wörter ergeben ein neues, und das letzte sagt, was es ist.\n– Fachwörter wie Grundwort sind nicht nötig. Wortstamm und Nachsilben kommen nicht vor.\nDifferenzierung\n– Basis: Bildkarten zusammenlegen, klatschen, eine Hälfte malen.\n– Erweitert: dreiteiliges Wort, Begründung.\nWorauf zu achten ist\n– Bei „Fingerring“ und „Ringfinger“ zeigt ein Kind am eigenen Finger.\n– Manche Wörter brauchen ein Zwischenstück, zum Beispiel Blumentopf. Das muss nicht erklärt werden.\n– „Schuhhaus“ kann ein Haus in Schuhform sein. Beide Deutungen gelten, solange es ein Haus ist.\nPlan B\n– Ohne Gegenstände werden die Bildkarten an der Tafel zusammengeschoben.\nFrühe Paare\n– Erfinden ein Unsinnwort und malen es auf die Rückseite.\nWenn die Zeit knapp wird\n– Museumsrunde auf drei Bilder, die vorgezeigt werden.",
+  "material": "1 Handschuh, 1 Schuh, 1 Bürste, 1 neue Zahnbürste, 1 Apfel\nJe Paar: 1 gefaltetes A4-Blatt, Buntstifte\n1 Musterblatt Hausboot und Boothaus, 1 Gong",
+  "notizen": "Plan B\n– Ohne Gegenstände werden die Bildkarten an der Tafel zusammengeschoben.\n– Zeit knapp: In der Museumsrunde nur drei Bilder gemeinsam zeigen.\nErwartete Ergebnisse\n– Auf jeder Blatthälfte ist zu sehen, was das letzte Wort nennt: beim Hausgarten ein Garten, beim Gartenhaus ein Haus.\nOrganisation\n– Bei Fingerring und Ringfinger zeigt ein Kind am eigenen Finger.\n– „Schuhhaus“ darf ein Haus in Schuhform sein.\n– Fugen wie in Blumentopf werden nicht erklärt.\n– Frühe Paare erfinden ein Unsinnwort und malen es auf die Rückseite.",
   "sachanalyse": "Wie Wörter entstehen\n– Neue Wörter entstehen aus vorhandenen, etwa durch Zusammensetzen [[gsg 72]]\n– In einer Zusammensetzung werden selbstständige Wörter verbunden, auch verschiedene Wortarten [[gsg 74]]\nDas letzte Wort bestimmt\n– Das Grundwort steht hinten und legt die Wortart fest [[gsg 75]]\n– Bei Nomen legt das Grundwort auch Artikel und Mehrzahl fest [[gsg 75]]\n– Das erste Wort beschreibt das Grundwort genauer [[gsg 75]]\nKleine Veränderungen\n– Manchmal kommt ein Fugenzeichen dazwischen wie in Sonnenschein [[gsg 76]]\n– Beim Zusammensetzen mit einem Verb fällt die Endung weg, wie bei Fahrbahn [[gsg 77]]\nSpielen mit Wörtern\n– Kinder können nach Vorgaben neue, auch unsinnige Wörter erfinden [[mmg 9]]",
   "lernvoraussetzungen": "Die Kinder kennen die Dinge auf den Karten und können Wörter in Silben klatschen. Sie arbeiten zu zweit und malen. Lesen wird nicht vorausgesetzt.",
   "lv": {
@@ -360,11 +360,15 @@
   ],
   "vorher": [
    {
-    "t": "Handschuh, Zahnbürste und die übrigen Dinge zusammensuchen",
+    "t": "Handschuh, Schuh, Bürste, Zahnbürste und Apfel zusammensuchen",
     "tage": 2
    },
    {
-    "t": "Karten drucken und schneiden, A4-Blätter falten",
+    "t": "Karten drucken und schneiden, 12 A4-Blätter zur Hälfte falten",
+    "tage": 1
+   },
+   {
+    "t": "Auf ein großes Blatt das Muster Hausboot und Boothaus malen",
     "tage": 1
    }
   ],
@@ -411,6 +415,11 @@
       "v": "Schlüssel",
       "r": "",
       "bild": "bilder/deutsch/bwgs/schluessel.webp"
+     },
+     {
+      "v": "Zahn",
+      "r": "",
+      "bild": "bilder/sachunterricht/zahn.svg"
      }
     ]
    },
@@ -443,34 +452,34 @@
     "saetze": 2,
     "liste": [
      {
-      "v": "Hausboot / Boothaus",
+      "v": "Gartenhaus / Hausgarten",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 152 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0) scale(1)'><path d='M6 58V36l5-6l5 6v22M27 58V36l5-6l5 6v22M48 58V36l5-6l5 6v22M2 42h60M2 52h60'/></g><path d='M70 32h12M76 26v12'/><g transform='translate(88 0) scale(1)'><path d='M6 30L32 8l26 22M12 26v32h40V26M27 58V42h10v16'/></g></svg>"
      },
      {
       "v": "Blumentopf / Topfblume",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 152 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0) scale(1)'><circle cx='32' cy='20' r='6'/><circle cx='32' cy='8' r='6'/><circle cx='44' cy='18' r='6'/><circle cx='39' cy='31' r='6'/><circle cx='25' cy='31' r='6'/><circle cx='20' cy='18' r='6'/><path d='M32 38v22M32 52q10-10 16-4q-6 10-16 4'/></g><path d='M70 32h12M76 26v12'/><g transform='translate(88 0) scale(1)'><path d='M12 22h40v8H12zM16 30l5 28h22l5-28'/></g></svg>"
      },
      {
       "v": "Hausschuh / Schuhhaus",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 152 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0) scale(1)'><path d='M6 30L32 8l26 22M12 26v32h40V26M27 58V42h10v16'/></g><path d='M70 32h12M76 26v12'/><g transform='translate(88 0) scale(1)'><path d='M8 22h18l8 14l20 6q6 3 4 12H8z'/><path d='M8 46h50M26 26l8-4M30 32l8-4'/></g></svg>"
      },
      {
       "v": "Fingerring / Ringfinger",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 152 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0) scale(1)'><path d='M18 60V34L12 24q0-6 6-2l6 8V10q4-5 8 0v18V8q4-5 8 0v20V12q4-5 8 0v32q-2 12-10 16z'/></g><path d='M70 32h12M76 26v12'/><g transform='translate(88 0) scale(1)'><circle cx='32' cy='40' r='18'/><path d='M24 24l8-14l8 14l-8 6z'/></g></svg>"
      },
      {
-      "v": "Glasfenster / Fensterglas",
+      "v": "Milchkuh / Kuhmilch",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 152 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0) scale(1)'><path d='M18 10h28l-4 50H22z'/><path d='M20 24q6 4 12 0t12 0'/></g><path d='M70 32h12M76 26v12'/><g transform='translate(88 0) scale(1)'><path d='M18 18q14-6 28 0l-4 34q-10 10-20 0z'/><path d='M18 20Q6 18 8 6q8 2 12 10M46 20q12-2 10-14q-8 2-12 10'/><ellipse cx='32' cy='48' rx='12' ry='8'/><circle cx='25' cy='30' r='2' fill='black'/><circle cx='39' cy='30' r='2' fill='black'/><circle cx='28' cy='48' r='1.5' fill='black'/><circle cx='36' cy='48' r='1.5' fill='black'/></g></svg>"
      },
      {
       "v": "Spielball / Ballspiel",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 152 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0) scale(1)'><rect x='10' y='10' width='44' height='44' rx='8'/><circle cx='22' cy='22' r='3' fill='black'/><circle cx='32' cy='32' r='3' fill='black'/><circle cx='42' cy='42' r='3' fill='black'/></g><path d='M70 32h12M76 26v12'/><g transform='translate(88 0) scale(1)'><circle cx='32' cy='32' r='24'/><path d='M8 32q24 14 48 0M32 8q-14 24 0 48'/></g></svg>"
      }
     ]
    },
@@ -478,15 +487,76 @@
     "id": "k4",
     "name": "Vorlesetext zu den Wortpaaren",
     "art": "text",
-    "text": "Lies jedem Paar seine zwei Wörter vor.\n\nHausboot: ein Boot, auf dem man wohnt. Boothaus: ein Haus für Boote.\nBlumentopf: ein Topf für Blumen. Topfblume: eine Blume, die im Topf wächst.\nHausschuh: ein Schuh für zu Hause. Schuhhaus: ein Haus, in dem man Schuhe kauft, oder ein Haus, das wie ein Schuh aussieht.\nFingerring: ein Ring für den Finger. Ringfinger: der Finger, an dem oft der Ring steckt.\nGlasfenster: ein Fenster aus Glas. Fensterglas: das Glas für Fenster.\nSpielball: ein Ball zum Spielen. Ballspiel: ein Spiel mit dem Ball.\n\nDie Erklärungen erst sagen, wenn das Paar selbst nachgedacht hat."
+    "text": "Lies jedem Paar seine zwei Wörter vor.\n\nGartenhaus: ein Haus im Garten. Hausgarten: ein Garten am Haus.\nBlumentopf: ein Topf für Blumen. Topfblume: eine Blume, die im Topf wächst.\nHausschuh: ein Schuh für zu Hause. Schuhhaus: ein Haus, in dem man Schuhe kauft, oder ein Haus, das wie ein Schuh aussieht.\nFingerring: ein Ring für den Finger. Ringfinger: der Finger, an dem oft ein Ring steckt.\nMilchkuh: eine Kuh, die Milch gibt. Kuhmilch: Milch von der Kuh.\nSpielball: ein Ball zum Spielen. Ballspiel: ein Spiel mit dem Ball.\n\nDie Erklärungen erst sagen, wenn das Paar selbst nachgedacht hat."
    },
    {
     "id": "k5",
     "name": "Tafelbild",
     "art": "text",
     "text": "Aus zwei wird eins\n\nBaum + Haus = Baumhaus (ein Haus)\nHaus + Baum = Hausbaum (ein Baum)\n\nDas letzte Wort sagt, was es ist."
+   },
+   {
+    "id": "k6",
+    "name": "Wortschlange für die Reserve",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/haus.webp"
+     },
+     {
+      "v": "Tür",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='16' y='6' width='32' height='54'/><circle cx='40' cy='34' r='3' fill='black'/></svg>"
+     },
+     {
+      "v": "Schlüssel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/schluessel.webp"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Wortschlange",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt die Bildkarten „Haus“ und „Tür“ hin: „Was ist das jetzt?“\nLegt „Schlüssel“ dahinter: „Und jetzt? Was ist es: ein Haus, eine Tür oder ein Schlüssel?“\nTauscht die letzte Karte an den Anfang und fragt noch einmal.",
+   "kinder": "Sprechen und klatschen: „Haustür“, „Haustürschlüssel“.\nAntworten: „Ein Schlüssel, weil der hinten ist.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Wortschlange"
+    }
+   ],
+   "kommentar": "Die Regel wird an drei Teilen geprüft: Auch jetzt sagt nur das letzte Wort, was es ist. Die Reserve lohnt sich, wenn die Museumsrunde früh endet."
+  },
+  "dida": {
+   "exemplar": "Baumhaus und Hausbaum sind ein seltenes Paar, bei dem beide Reihenfolgen etwas Vorstellbares ergeben. An ihnen wird sichtbar, was für fast alle zusammengesetzten Nomen gilt: Der hintere Teil nennt die Sache, der vordere macht sie genauer.",
+   "gegenwart": "Erstklässler sprechen ständig in Zusammensetzungen wie Turnbeutel, Pausenbrot oder Spielplatz und erfinden selbst welche. Dass darin zwei Wörter stecken, fällt ihnen beim Sprechen nicht auf. Das Klatschen macht die Teile hörbar.",
+   "zukunft": "Zusammengesetzte Wörter in Teile zu zerlegen, hilft bald beim Lesen langer Wörter. In Klasse 2 baut darauf auf, dass sich der Artikel nach dem letzten Wort richtet, und später die Begriffe Grundwort und Bestimmungswort.",
+   "struktur": "Zwei Wörter verbinden sich zu einem neuen. Die Teile sind nicht gleichberechtigt: Das letzte bestimmt, was die Sache ist. Darum ändert sich die Bedeutung, wenn man die Teile tauscht, obwohl dieselben Wörter darin stecken.",
+   "zugang": "Die echten Dinge machen aus der Wortbildung ein Ratespiel ohne Lesen. Die zwei Zeichnungen zu Baumhaus und Hausbaum sehen deutlich verschieden aus, sodass die Frage „Warum?“ auf der Hand liegt. Beim Malen muss jedes Kind sich entscheiden.",
+   "reduktion": "Es geht nur um Zusammensetzungen aus Nomen, bei Spielball um einen Verbteil, den niemand benennen muss. Fachwörter, Artikel und Fugenzeichen bleiben weg. „Das letzte Wort sagt, was es ist“ gilt für die gewählten Beispiele sicher und ist als Faustregel richtig.",
+   "methodik": "Erst Dinge zum Anfassen, dann die Bilderpaare zum Vergleichen, dann eigenes Malen: Jede Stufe verlangt etwas mehr Selbstständigkeit. Ein Arbeitsblatt zum Schreiben schiede aus, weil viele Kinder dafür noch zu langsam sind. Zwei Paare erhalten dasselbe Wortpaar, damit man Lösungen vergleichen kann.",
+   "diff": "Alle raten, zeigen, malen und sagen ihr Wort. Basis legt vor dem Malen zwei Bildkarten zusammen und übernimmt eine Hälfte. Erweitert baut ein Wort aus drei Teilen und begründet mit dem letzten Wort. Die Lehrkraft entscheidet am Rätselbild: Wer Baumhaus und Hausbaum sicher zeigt und erklärt, bekommt die dreiteilige Aufgabe.",
+   "schwierig": "Ein Paar malt Haus und Boot nebeneinander: Fragen, was davon schwimmt oder bewohnt wird, und das Muster zeigen. Ein Kind meint, das erste Wort zähle: Baumhaus betreten lassen, also fragen, ob man darin wohnen oder daran Äpfel pflücken kann. Streit ums Malen: Die Faltlinie teilt die Plätze."
+  }
  },
  "blaetter": []
 }

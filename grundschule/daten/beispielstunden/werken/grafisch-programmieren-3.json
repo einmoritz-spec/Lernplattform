@@ -15,7 +15,7 @@
    ],
    "quelle": {
     "id": "th26-we-17",
-    "t": "einfache, grafische Programmierbefehle zur Lösung konkreter Aufgaben anwenden,"
+    "t": "einfache, grafische Programmierbefehle zur Lösung konkreter Aufgaben anwenden"
    }
   },
   "kinderziel": "Ich stecke Bilder aneinander, und die Katze tanzt genau so.",
@@ -123,12 +123,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Hängt vier große Karten nebeneinander: rechts (blauer Pfeil), links, hüpfen, drehen. Zeigt jede und macht die Bewegung vor.\nTanzt mit allen die Reihe von links nach rechts und zeigt dabei auf die Karte.\nVertauscht zwei Karten. Fragt: „Was ändert sich beim Tanzen?“\nLässt ein Kind eine neue Reihe stecken und alle danach tanzen.\nSagt: „So eine Reihe kann auch eine Katze auf dem Tablet tanzen.“",
-    "kinder": "Sehen die Karten an und machen jede Bewegung nach.\nTanzen mit: rechts, links, hüpfen, drehen.\nSagen: „Jetzt kommt Hüpfen zuerst.“\nLegen eine eigene Reihe und tanzen sie.",
+    "lehrer": "Hängt vier große Tanzkarten nebeneinander: rechts, links, hüpfen, drehen. Macht zu jeder die Bewegung vor: ein Schritt zur Seite, ein Sprung, eine ganze Drehung.\nTanzt mit allen die Reihe von links nach rechts und zeigt dabei auf die Karte.\nVertauscht zwei Karten. Fragt: „Was ändert sich beim Tanzen?“\nLässt ein Kind eine neue Reihe stecken, alle tanzen danach.\nSagt: „So eine Reihe kann auch eine Katze auf dem Tablet tanzen.“",
+    "kinder": "Sehen die Karten an und machen jede Bewegung nach.\nTanzen: rechts, links, hüpfen, drehen.\nSagen: „Jetzt kommt Hüpfen zuerst.“\nStecken eine eigene Reihe und tanzen sie.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Tanzkarten"
+     },
+     {
       "typ": "frei",
-      "name": "4 große Tanzkarten mit Magneten, freie Fläche"
+      "name": "Magnete, freie Tanzfläche"
      }
     ],
     "kommentar": "Die Reihenfolge wird zuerst mit dem Körper erlebt. Das Vertauschen zeigt, dass dieselben Karten einen anderen Tanz ergeben, noch bevor ein Gerät stört."
@@ -148,15 +153,15 @@
      2,
      3
     ],
-    "lehrer": "Zeigt am großen Bildschirm die Katze, die gelbe Startleiste mit der grünen Fahne und zwei blaue Bewegungsblöcke.\nSteckt Fahne und „rechts“ zusammen. Fragt: „Was wird passieren?“ und tippt die Fahne an.\nHängt „hüpfen“ an. Fragt wieder vorher.\nZeigt, wie man einen Block nach unten aus der Leiste zieht, wenn er falsch ist.\nTeilt: Blau an die Tablets, Gelb zu den Tanzkarten.",
-    "kinder": "Sehen zu und sagen voraus: „Die Katze geht da rüber.“\nVergleichen: „Ja, und dann hüpft sie.“\nZeigen in der Luft, wie man einen Block wegzieht.\nGehen mit ihrem Partnerkind an den Platz.",
+    "lehrer": "Zeigt am großen Bildschirm die Katze, den gelben Startblock mit der grünen Fahne und die blauen Bewegungsblöcke.\nHängt „rechts“ an den Startblock. Fragt: „Was wird passieren?“ und tippt oben die grüne Fahne an.\nHängt „hüpfen“ an. Fragt wieder vorher.\nZeigt: Ein falscher Block wird zurück nach oben zu den Blöcken gezogen. Beim Drehen tippt man auf die Zahl und gibt 12 ein.\nSagt: „Wir machen keine Fotos.“\nTeilt ein: Blau an die Tablets, Gelb zu den Tanzkarten.",
+    "kinder": "Sehen zu und sagen voraus: „Die Katze geht da rüber.“\nVergleichen: „Ja, und dann hüpft sie.“\nZeigen in der Luft, wie man einen Block wegzieht.\nSehen sich die 12 an.\nGehen mit ihrem Partnerkind an den Platz.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Lehrkraft-Tablet am Beamer"
+      "name": "Lehrkraft-Tablet mit ScratchJr am Beamer"
      }
     ],
-    "kommentar": "Zwei Blöcke reichen für das Prinzip: anstecken, vorhersagen, starten. Das Wegziehen wird gezeigt, damit Fehler kein Grund zum Abbrechen sind."
+    "kommentar": "Zwei Blöcke reichen für das Prinzip: anhängen, vorhersagen, starten. Das Wegziehen wird gezeigt, damit ein falscher Block kein Grund zum Aufgeben ist."
    },
    {
     "phase": "Werkstatt: Runde 1",
@@ -176,16 +181,27 @@
      3,
      4
     ],
-    "lehrer": "Blau (6 Paare): Sitzt bei den Tablets. Gibt die Auftragskarte: „Deine Katze soll hüpfen, sich drehen und zurückkommen.“\nFragt vor jedem Start: „Was macht sie zuerst?“\nErinnert: Nach jedem Tanz tauschen, das Plättchen wandert.\nGelb (4 Dreiergruppen): Ein Kind legt vier Karten, zwei tanzen, dann rücken alle eine Rolle weiter.\nAm Schluss: Ein Paar lässt seine Katze laufen, die Kinder von Gelb tanzen mit.",
-    "kinder": "Blau: Ziehen Blöcke an die Fahne, sagen voraus, starten, verbessern.\nEin Kind tippt, das andere sagt voraus, dann wird getauscht.\nGelb: Legen, tanzen, wechseln die Rollen.\nWer fertig ist, baut einen zweiten Tanz mit anderer Reihenfolge.",
+    "lehrer": "Sitzt bei Blau (6 Paare). Gibt jedem Paar die Auftragskarte Tanz 1 mit den Bildern rechts, hüpfen, links.\nFragt vor jedem Start: „Was macht die Katze zuerst? Und dann?“\nErinnert: Nach jedem Tanz tauschen, das Plättchen wandert.\nGibt fertigen Paaren die Stern-Karte.\nLässt am Schluss ein Paar seine Katze zeigen, Gelb tanzt mit.",
+    "kinder": "Sehen die Karte an.\nZiehen die Blöcke an den Startblock, sagen voraus, tippen die Fahne an und verbessern.\nEin Kind tippt, das andere sagt voraus, dann wird getauscht.\nBauen den Stern-Tanz.\nTanzen zur Katze.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Tablets mit ScratchJr, Auftragskarten Katzentanz"
+      "name": "6 Tablets mit ScratchJr, 6 Zeigeplättchen"
      },
      {
-      "typ": "frei",
-      "name": "4 Sätze Tanzkarten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kleine Tanzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarte Tanz 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Auftragskarte Stern"
      },
      {
       "typ": "werkz",
@@ -198,10 +214,20 @@
      "12 Minuten",
      "Baue einen Katzentanz oder tanze nach Karten.",
      "Am Tablet zu zweit, mit Karten zu dritt",
-     "Auftragskarte, große Bildkarten an der Tafel",
-     "Fertig, wenn die Katze hüpft, sich dreht und zurück ist.",
+     "Auftragskarte mit Bildern, große Tanzkarten an der Tafel",
+     "Fertig, wenn die Katze wie auf der Karte tanzt.",
      "Sag vorher, was passiert, dann tippe die grüne Fahne an.",
      "Katzentanz"
+    ],
+    "teile": [
+     {
+      "n": "Am Tablet, zu zweit",
+      "t": "Basis: Tanz 1 mit drei Blöcken nach der Karte. Erweitert: Stern-Karte mit vier Blöcken, danach Vortanzen und Nachstecken mit sechs Blöcken."
+     },
+     {
+      "n": "An den Karten, zu dritt",
+      "t": "Ein Kind legt vier Tanzkarten, zwei Kinder tanzen danach. Dann rücken alle eine Rolle weiter."
+     }
     ]
    },
    {
@@ -222,16 +248,27 @@
      3,
      4
     ],
-    "lehrer": "Tauscht die Gruppen: Gelb an die Tablets, Blau zu den Karten. Löscht die alten Blöcke nicht, die neuen Paare ziehen sie selbst weg.\nZeigt Erweitert: Ein Kind tanzt vor, das andere programmiert es mit sechs Blöcken.\nFragt bei Fehlern: „Welche Bewegung war anders als gedacht? Welcher Block ist das?“\nAm Schluss tanzt Gelb den Tanz eines Paares mit.",
-    "kinder": "Gelb: Stecken zuerst die Blöcke weg, bauen den eigenen Tanz.\nSagen voraus, starten und suchen den falschen Block.\nBlau: Legen Karten und tanzen.\nAlle tanzen am Ende zur Katze mit.",
+    "lehrer": "Tauscht die Gruppen: Gelb an die Tablets, Blau zu den Karten.\nDie neuen Paare ziehen zuerst die alten Blöcke weg. Gibt wieder die Karte Tanz 1.\nFragt bei Fehlern: „Welche Bewegung war anders als gedacht? Welcher Block ist das?“\nZeigt sicheren Paaren: Ein Kind tanzt sechs Bewegungen vor, das andere steckt sie nach.\nLässt am Schluss ein Paar zeigen, Blau tanzt mit.",
+    "kinder": "Wechseln den Platz.\nZiehen die alten Blöcke weg und bauen Tanz 1.\nSagen voraus, starten, suchen den falschen Block.\nTanzen vor und stecken nach.\nTanzen zur Katze.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Tablets mit ScratchJr, Auftragskarten Katzentanz"
+      "name": "6 Tablets mit ScratchJr, 6 Zeigeplättchen"
      },
      {
-      "typ": "frei",
-      "name": "4 Sätze Tanzkarten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kleine Tanzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarte Tanz 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Auftragskarte Stern"
      },
      {
       "typ": "werkz",
@@ -244,10 +281,20 @@
      "12 Minuten",
      "Baue einen Katzentanz oder tanze nach Karten.",
      "Am Tablet zu zweit, mit Karten zu dritt",
-     "Auftragskarte, große Bildkarten an der Tafel",
-     "Fertig, wenn die Katze hüpft, sich dreht und zurück ist.",
+     "Auftragskarte mit Bildern, große Tanzkarten an der Tafel",
+     "Fertig, wenn die Katze wie auf der Karte tanzt.",
      "Sag vorher, was passiert, dann tippe die grüne Fahne an.",
      "Katzentanz"
+    ],
+    "teile": [
+     {
+      "n": "Am Tablet, zu zweit",
+      "t": "Basis: Tanz 1 mit drei Blöcken nach der Karte. Erweitert: Stern-Karte mit vier Blöcken, danach Vortanzen und Nachstecken mit sechs Blöcken."
+     },
+     {
+      "n": "An den Karten, zu dritt",
+      "t": "Ein Kind legt vier Tanzkarten, zwei Kinder tanzen danach. Dann rücken alle eine Rolle weiter."
+     }
     ]
    },
    {
@@ -265,20 +312,21 @@
      1,
      3
     ],
-    "lehrer": "Legt die Karten rechts, hüpfen, drehen, links in die Mitte. Lässt alle tanzen.\nVertauscht „hüpfen“ und „drehen“. Fragt: „Tanzt die Katze jetzt gleich?“\nFragt: „Woher weiß die Katze, was zuerst kommt?“\nSagt: „Ich kann vorher sagen, was die Katze tut.“ Daumen zeigen.\nErinnert: Beim Arbeiten am Tablet wird niemand fotografiert.",
+    "lehrer": "Legt die Karten rechts, hüpfen, drehen, links in die Mitte. Alle tanzen.\nVertauscht „hüpfen“ und „drehen“. Fragt: „Tanzt die Katze jetzt genauso?“\nFragt: „Woher weiß die Katze, was zuerst kommt?“\nSagt: „Daumen hoch, wenn du vorher sagen kannst, was die Katze tut.“",
     "kinder": "Tanzen die Reihe.\nSagen: „Nein, erst dreht sie, dann hüpft sie.“\nErklären: „Von den Bildern, eins nach dem anderen.“\nZeigen den Daumen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "4 große Tanzkarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Tanzkarten"
      }
     ],
     "kommentar": "Die Frage „Woher weiß die Katze das?“ führt zur Kernidee: Sie weiß nichts, sie führt die Bilder in der Reihenfolge aus."
    }
   ],
-  "material": "Geräte: 6 Tablets mit ScratchJr (geladen, neues Projekt mit Katze), 1 Tablet oder Rechner mit Beamer\nTanzkarten groß (A4, je 1): rechts, links, hüpfen, drehen, mit Magneten für die Tafel\nTanzkarten klein, 4 Sätze: je 2 Karten rechts, links, hüpfen, drehen (8 Karten je Satz)\nAuftragskarte je Paar, vorne Basis: drei Bilder in einer Reihe „rechts, hüpfen, links“; hinten Stern-Aufgabe: „Hüpfen, drehen, zurückkommen“ als Bild\n6 Zeigeplättchen (wer gerade tippt), Farbpunkte Blau und Gelb für die Gruppen\nBeispiellösung: Fahne, rechts 2, hüpfen, drehen (Zahl 12), links 2\nVorher ausprobieren: Blöcke der App-Version kennen, Zahl unter dem Drehblock prüfen (eine ganze Drehung ist üblich 12) und die Beispiellösung einmal laufen lassen. Ton leise stellen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Nur Reihenfolge: Die Figur macht, was in der Leiste steht, von links nach rechts. Keine Schleife, keine Bedingung.\n– Kein Lesen: Alle Aufträge werden gesagt, gezeigt und als Bild gegeben.\nOrganisation\n– Halbe Klasse am Tablet (6 Paare), halbe Klasse an den Tanzkarten (4 Dreiergruppen). Nach 12 Minuten tauschen.\n– Gleiche Karte, gleiche Bewegung: „drehen“ ist immer eine ganze Drehung, „rechts“ zwei Schritte zur Seite.\n– Vorher klären, was rechts ist: Alle schauen beim Tanzen in Richtung Tafel.\nDifferenzierung\n– Basis: drei Blöcke nach der Auftragskarte nachstecken, Zeigeplättchen für den Wechsel.\n– Erweitert: Partnerkind tanzt sechs Bewegungen vor, das andere programmiert sie, dann vergleichen beide.\n– Sprache: Die vier Wörter werden bei jeder Karte mitgesprochen.\nSicherheit\n– Beim Tanzen Abstand von einer Armlänge, Taschen und Stühle aus der Tanzfläche.\n– Keine Fotos und keine Tonaufnahmen von Kindern, keine Namen in der App.\nWenn die Zeit knapp wird\n– Am Ende der Runden nur ein Paar zeigen lassen.\n– Die Stern-Aufgabe in die Freiarbeit verlegen.",
-  "sachanalyse": "ScratchJr\n– ScratchJr ist eine kostenlose App für Kinder von etwa fünf bis sieben Jahren mit Blöcken aus Bildern [[scrtool]]\n– Die Bildblöcke lassen sich auch ohne Lesen verwenden [[scrtool]]\n– Kinder setzen damit Figuren in Bewegung und erfinden eigene Geschichten und Spiele [[scrjr]]\nReihenfolge und Fehler\n– Ein Programm arbeitet Befehl für Befehl ab, deshalb kommt es auf die Reihenfolge an [[calab]]\n– Vor dem Start sagt jedes Kind, was das Programm tun wird [[evidokunz]]\n– Bei Befehlen wie „drehe“ muss klar sein, wie weit gedreht wird [[hsecal]]\n– Wer nur ausprobiert, baut leicht neue Fehler ein und wird schnell mutlos [[mdbg]]\nVerantwortung\n– Zum verantwortungsvollen Umgang mit digitaler Technik gehört der Datenschutz [[lpwe26 20]]\n– Kinder schicken Fremden im Netz keine Fotos von sich [[iabcds]]",
+  "material": "6 Tablets mit ScratchJr, 1 Tablet mit Beamer, 6 Zeigeplättchen (wer gerade tippt), 24 Farbpunkte in Blau und Gelb, Magnete für 4 Tanzkarten, freie Tanzfläche",
+  "notizen": "Plan B\n– Zeit knapp: am Ende der Runden nur ein Paar zeigen lassen, Stern-Karte in die Freiarbeit.\n– Weniger Tablets: Dreiergruppen mit den Rollen tippen, vorhersagen, mittanzen.\nErwartete Ergebnisse\n– Tanz 1: Startblock, rechts, hüpfen, links.\n– Stern: Startblock, rechts, hüpfen, drehen 12, links.\n– „rechts“ und „links“ sind in der App je ein Schritt, die Zahl bleibt 1.\nOrganisation\n– Halbe Klasse am Tablet, halbe Klasse an den Karten, Wechsel nach 12 Minuten.\nSicherheit\n– Eine Armlänge Abstand beim Tanzen, Taschen und Stühle aus der Tanzfläche.\n– Keine Fotos, Tonaufnahmen oder Namen in der App.",
+  "sachanalyse": "Reihenfolge und Fehler\n– Ein Programm arbeitet Befehle nacheinander ab, deshalb ist ihre Reihenfolge entscheidend [[calab]]\n– Als Methode sagen Kinder vor dem Start, was ein fertiges Programm tun wird [[evidokunz]]\n– Bei Befehlen wie „drehe“ muss klar sein, wie weit gedreht wird [[hsecal]]\n– Wer nur ausprobiert, baut leicht neue Fehler ein und ist schnell frustriert [[mdbg]]\nScratchJr\n– ScratchJr ist eine kostenlose App für Kinder von etwa fünf bis sieben Jahren mit Blöcken aus Bildern [[scrtool]]\n– Die Bildblöcke lassen sich auch ohne Lesen verwenden [[scrtool]]\n– Kinder setzen damit Figuren in Bewegung und bauen eigene Geschichten und Spiele [[scrjr]]\nVerantwortung\n– Zum verantwortungsvollen Umgang mit digitaler Technik gehört der Datenschutz [[lpwe26 20]]\n– Kinder schicken Fremden im Netz keine Fotos von sich [[iabcds]]",
   "lernvoraussetzungen": "Die Kinder lesen noch nicht sicher. Viele haben Tablets schon benutzt, aber nicht programmiert. Rechts und links sind für manche noch unsicher.",
   "lv": {
    "vw": [
@@ -353,6 +401,157 @@
    "Die Schülerinnen und Schüler können zu zweit am Tablet mit Bildblöcken in der passenden Reihenfolge einen kurzen Katzentanz zusammenstecken.",
    "Die Schülerinnen und Schüler können vor dem Antippen der grünen Fahne mit Zeigen und Worten die Bewegungen der Katze vorhersagen.",
    "Die Schülerinnen und Schüler können beim Tauschen der Aufgaben am Tablet abwechselnd das Tippen und das Vorhersagen übernehmen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Block fehlt?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Vormachen"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Hängt rechts, hüpfen, links an die Tafel und dreht eine Karte um. Tanzt die ganze Reihe vor.\nFragt: „Welche Bewegung ist versteckt? Woran habt ihr es gemerkt?“\nLässt ein Kind die nächste Karte verstecken.",
+   "kinder": "Schauen beim Tanz zu und vergleichen mit den Karten.\nZeigen die Bewegung an der versteckten Stelle und sagen: „An zweiter Stelle ist Hüpfen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Große Tanzkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn nach dem Aufräumen noch Zeit ist. Die Kinder lesen die Folge jetzt rückwärts: vom Tanz zur passenden Stelle im Programm. Für das Stundenziel ist das nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Der Katzentanz steht für jede Folge von Befehlen, die eine Maschine genau in der gegebenen Reihenfolge ausführt. An vier Bewegungen ist das vollständig sichtbar, weil eine vertauschte Stelle sofort einen anderen Tanz ergibt.",
+   "gegenwart": "Kinder dieser Klasse kennen Reihenfolgen vom Anziehen, vom Klatschspiel und vom Tanzen. Tablets benutzen viele zum Ansehen und Tippen. Hier bestimmen sie zum ersten Mal selbst, was eine Figur darauf nacheinander tut.",
+   "zukunft": "Die geordnete Befehlsfolge ist die Grundlage für Schleifen und Bedingungen in den nächsten Schuljahren. Das Vorhersagen vor dem Start ist die erste Form, ein Programm zu lesen.",
+   "struktur": "Jeder Block steht für genau eine Bewegung. Die Stelle in der Leiste bestimmt, wann sie kommt. Der Startblock mit der Fahne legt fest, wodurch alles beginnt. Gleiche Blöcke in anderer Ordnung ergeben einen anderen Tanz.",
+   "zugang": "Die Kinder sind zuerst selbst die Figur und tanzen nach Bildern. Dann tanzt die Katze nach denselben Bildern. Ob die Katze tut, was die Karte zeigt, können alle ohne Lesen prüfen.",
+   "reduktion": "Ausgewählt sind vier Bewegungen und ein Startblock. Schleifen, Figurenwechsel, Hintergründe und Töne bleiben weg, weil sie zum Ausprobieren verlocken und die Reihenfolge verdecken. Nur beim Drehen wird eine Zahl eingegeben, sie steht auf der Karte und im Zahlenraum der Klasse.",
+   "methodik": "Der Körper kommt vor dem Gerät, damit die Katze nur noch etwas Bekanntes nachmacht. Die halbe Klasse an den Karten braucht keine Hilfe, so kann die Lehrkraft ganz bei den sechs Tablet-Paaren sein. Zwei Runden geben jedem Kind dieselbe Zeit am Gerät.",
+   "diff": "Alle tanzen, stecken Tanz 1 und sagen vorher an, was die Katze tut. Die Basis bleibt bei drei Blöcken und zeigt beim Vorhersagen auf jeden Block. Erweitert folgen die Stern-Karte und ein vorgetanzter Tanz mit sechs Bewegungen. Wer Tanz 1 ohne Fehler gesteckt und angesagt hat, bekommt den Stern.",
+   "schwierig": "Rechts und links werden verwechselt: Alle schauen zur Tafel, ein Punkt an der rechten Hand hilft. Die Katze dreht sich nur ein kleines Stück: auf der Karte die 12 zeigen. Ein Kind tippt für beide: das Plättchen wandern lassen und das andere Kind um die Vorhersage bitten."
+  },
+  "vorher": [
+   {
+    "t": "Die Blöcke der App-Version ansehen, Zahl 12 beim Drehen prüfen und beide Tänze einmal laufen lassen",
+    "tage": 7
+   },
+   {
+    "t": "Tanzkarten und Auftragskarten drucken, je Kartensatz in einen Umschlag",
+    "tage": 1
+   },
+   {
+    "t": "6 Tablets laden, je ein neues Projekt mit der Katze anlegen, Ton leise stellen",
+    "tage": 1
+   },
+   {
+    "t": "Gruppen Blau und Gelb mit Farbpunkten festlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Tanzkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "rechts",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 32h46M38 16l18 16-18 16'/></svg>"
+     },
+     {
+      "v": "links",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M56 32H10M26 16L8 32l18 16'/></svg>"
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 52C14 6 50 6 56 50'/><path d='M44 40l12 12 6-16'/></svg>"
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M52 32a20 20 0 1 1-8-16'/><path d='M34 6l12 10-12 10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kleine Tanzkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "rechts",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 32h46M38 16l18 16-18 16'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "links",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M56 32H10M26 16L8 32l18 16'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 52C14 6 50 6 56 50'/><path d='M44 40l12 12 6-16'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M52 32a20 20 0 1 1-8-16'/><path d='M34 6l12 10-12 10'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragskarte Tanz 1",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tanz 1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 224 72' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><rect x='2' y='2' width='68' height='68' rx='8' stroke-width='2'/><g transform='translate(4 4)'><path d='M8 32h46M38 16l18 16-18 16'/></g></g><g transform='translate(76 0)'><rect x='2' y='2' width='68' height='68' rx='8' stroke-width='2'/><g transform='translate(4 4)'><path d='M8 52C14 6 50 6 56 50'/><path d='M44 40l12 12 6-16'/></g></g><g transform='translate(152 0)'><rect x='2' y='2' width='68' height='68' rx='8' stroke-width='2'/><g transform='translate(4 4)'><path d='M56 32H10M26 16L8 32l18 16'/></g></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Auftragskarte Stern",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 104' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><rect x='2' y='2' width='68' height='68' rx='8' stroke-width='2'/><g transform='translate(4 4)'><path d='M8 32h46M38 16l18 16-18 16'/></g></g><g transform='translate(76 0)'><rect x='2' y='2' width='68' height='68' rx='8' stroke-width='2'/><g transform='translate(4 4)'><path d='M8 52C14 6 50 6 56 50'/><path d='M44 40l12 12 6-16'/></g></g><g transform='translate(152 0)'><rect x='2' y='2' width='68' height='68' rx='8' stroke-width='2'/><g transform='translate(4 4)'><path d='M52 32a20 20 0 1 1-8-16'/><path d='M34 6l12 10-12 10'/></g></g><text x='188' y='100' font-size='30' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>12</text><g transform='translate(228 0)'><rect x='2' y='2' width='68' height='68' rx='8' stroke-width='2'/><g transform='translate(4 4)'><path d='M56 32H10M26 16L8 32l18 16'/></g></g></svg>"
+     }
+    ]
+   }
   ]
  },
  "blaetter": []

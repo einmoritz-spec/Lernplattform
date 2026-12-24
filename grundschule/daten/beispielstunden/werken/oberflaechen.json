@@ -154,7 +154,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: Brettchen A bis D aus demselben Holz"
+      "name": "je Gruppe Brettchen A bis D"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Fühlen und Vermuten aktivieren Vorwissen über Oberflächen. Die Fairnessregel wird gleich beim Planen vereinbart."
@@ -173,7 +178,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt Pipetten und kalten roten Früchtetee aus (mit Tee sieht man Flecken gut) und vergibt Ämter: Tropfen, Zeit, Protokoll, Wischen.\nLässt nach 5 Minuten die Beobachtung eintragen, dann abwischen und wieder schauen.\nStellt während des Wartens die Sternaufgabe.",
+    "lehrer": "Teilt Pipetten und kalten roten Früchtetee aus (mit Tee sieht man Flecken gut) und verteilt die Ämterkarten.\nSagt: „Erst vermuten, dann tropfen. Nach 5 Minuten tragt ihr ein, dann wischt ihr ab und schaut noch einmal.“\nStellt während des Wartens die Sternaufgabe.",
     "kinder": "Geben auf jedes Brettchen drei Tropfen Tee, stellen den Timer auf 5 Minuten und beobachten.\nWischen ab und prüfen, ob ein Fleck bleibt.\nTragen in die Tabelle ein und bearbeiten Aufgabe 2.",
     "medien": [
      {
@@ -187,7 +192,17 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: Pipette, Wasser, kalter roter Früchtetee, Küchenpapier, Ämterkarten"
+      "name": "je Gruppe Pipette, kalter Früchtetee, Küchenpapier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ämterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Der Test ist sicher und geht schnell genug für eine Stunde. Die Ämter sorgen dafür, dass alle beteiligt sind, die Wartezeit wird für die Sternaufgabe genutzt.",
@@ -224,8 +239,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit Tabelle und Merksatz"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Verallgemeinerung wird aus den eigenen Beobachtungen gezogen. Weichen Gruppenergebnisse ab, wird der Grund gesucht statt das Ergebnis zu glätten."
@@ -246,7 +262,7 @@
      2,
      4
     ],
-    "lehrer": "Zeigt die Schritte an einem Brettchen: Staub abwischen, wenig Wachs auf den Lappen, kräftig reiben, mit dem sauberen Lappen nachpolieren.\nStellt die Lappendose aus Metall mit Deckel in die Mitte und erklärt: Lappen mit Öl können sich selbst entzünden, auch manches Wachs enthält Öl. Darum kommen alle Lappen sofort hinein.\nBegleitet, kontrolliert die Wachsmenge und erinnert an die Regeln.",
+    "lehrer": "Zeigt die Schritte an einem Brettchen: Staub abwischen, wenig Wachs auf den Lappen, kräftig reiben, mit dem sauberen Lappen nachpolieren.\nStellt die Metalldose mit Deckel in die Mitte und erklärt: „Lappen mit Öl können sich selbst entzünden. Auch manches Wachs enthält Öl. Darum kommen alle Lappen sofort hier hinein.“\nBegleitet, prüft die Wachsmenge und erinnert an die Regeln.",
     "kinder": "Ordnen die Arbeitsschritte auf dem Blatt „So wachse ich“.\nZiehen mit Bleistift einen Strich in die Mitte ihres Brettchens und wachsen nur die linke Hälfte.\nLegen gebrauchte Lappen in die Dose und räumen den Platz auf.",
     "medien": [
      {
@@ -275,6 +291,16 @@
      "Fertig, wenn die linke Hälfte gleichmäßig glänzt und alle Lappen in der Dose sind.",
      "Fühlt den Unterschied zwischen beiden Hälften.",
      "Brettchen wachsen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt ein vorgeschliffenes Brettchen und eine abgemessene Portion Wachs. Die Lehrkraft macht jeden Schritt einzeln vor, das Kind macht ihn nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schleift die linke Hälfte selbst nach und teilt sie in zwei Streifen: einen dünn, einen dick wachsen und beide beim Prüfen vergleichen."
+     }
     ]
    },
    {
@@ -340,8 +366,8 @@
     "kommentar": "Das begründete Zuordnen führt vom Versuch zurück zum Zweck: Die passende Oberfläche hängt vom Gebrauch ab. Ein Kind darf hier eine offene Frage behalten."
    }
   ],
-  "material": "Vorbereitet von der Lehrkraft: je Gruppe vier gleiche Brettchen, B geölt (Leinöl), C gewachst, D mit Acryllack auf Wasserbasis beschichtet, mindestens zwei Tage vorher, damit alles getrocknet ist\nFür jedes Kind: ein geschliffenes Brettchen aus Buche oder Kiefer (10 cm × 15 cm), zwei Stofflappen, etwa eine Erbse Holzwachs, Bleistift, Blätter „Tropfentest“ und „So wachse ich“\nFür jede Gruppe: Pipette, Wasser, kalter roter Früchtetee, Küchenpapier, Unterlagen, Ämterkarten (Tropfen, Zeit, Protokoll, Wischen)\nFür die Lehrkraft: zwei Brettchen für den Einstieg, Metalldose mit Deckel für Lappen, Kochlöffel, Holzspielzeug, Foto einer Gartenbank, Timer\nVorher ausprobieren: Den Tropfentest mit genau diesem Holz und diesen Mitteln durchführen und die Zeit anpassen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht ein Zweck: Eine Beschichtung schützt Holz. Gewachst wird als das eine Verfahren, weil es geruchsarm ist und ohne Pinsel auskommt. Beizen und Lackieren folgen in späteren Stunden.\n– Das Brettchen kann ein Rest aus dem eigenen Sägen sein, so wird Holz sparsam genutzt.\n\nDifferenzierung\n– Basis: Wörter zum Eintragen, einzeln vorgemachte Schritte, vorgeschliffenes Brettchen und abgemessene Portion.\n– Erweitert: nachschleifen, dünne und dicke Schicht vergleichen, Gegenstand und Oberfläche begründet zuordnen.\n– Sprache: unbehandelt, geölt, gewachst, lackiert, eingezogen und Schicht mit Brettchen als Beleg an die Tafel hängen.\n\nSicherheit\n– Nur Wachs und Mittel ohne Lösungsmittel verwenden, gut lüften, nicht an den Mund bringen.\n– Alle Lappen mit Öl oder ölhaltigem Wachs sofort in einer verschlossenen Dose aus nicht brennbarem Material sammeln und sachgerecht entsorgen, niemals zusammengeknüllt im Papierkorb lassen.\n– Vorher nach Allergien gegen Bienenwachs oder Inhaltsstoffe des Wachses fragen; die Angaben des Herstellers beachten.\n– Nach der Stunde Hände waschen.\n\nWenn die Zeit knapp wird\n– Die Gruppen testen nur Brettchen A und C, B und D zeigt die Lehrkraft im Sitzkreis.",
+  "material": "Je Gruppe: 4 gleiche Brettchen (A roh, B mit Leinöl, C mit Wachs, D mit Acryllack auf Wasserbasis), Pipette, Wasser, kalter roter Früchtetee, Küchenpapier, Unterlagen\nJe Kind: 1 Brettchen aus Buche oder Kiefer (10 cm × 15 cm), 2 Stofflappen, etwa eine Erbse Holzwachs, Bleistift\nJe Paar: 1 Stück Schleifpapier Körnung 180\nLehrkraft: 2 Brettchen für den Einstieg, Metalldose mit Deckel, Kochlöffel, Holzspielzeug, Foto einer Gartenbank, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Die Gruppen testen nur A und C, B und D zeigt die Lehrkraft.\n– Lack oder Öl fehlen: nur roh und gewachst vergleichen.\n\nErwartete Ergebnisse\n– A zieht ein und bekommt einen Fleck. Auf C und D bleibt der Tropfen stehen. B kann nach einer Weile etwas einziehen.\n\nSicherheit\n– Nur Mittel ohne Lösungsmittel, gut lüften, nichts an den Mund.\n– Alle Lappen mit Öl oder ölhaltigem Wachs sofort in die verschlossene Metalldose, nie zusammengeknüllt in den Papierkorb. Nach der Stunde sachgerecht entsorgen.\n– Angaben des Herstellers zu Allergenen beachten. Hände waschen.\n\nOrganisation\n– Reste vom eigenen Sägen können als Brettchen dienen.",
   "sachanalyse": "Oberflächenbearbeitung\n– Die Handreichung fasst schleifen, entgraten und beschichten als Oberflächenbearbeitung zusammen, zum Beschichten gehören Pinsel für Farbe und Lappen für Wachs [[swk 28, 29]]\n– Für den Holzcharakter eignen sich Leinöl, Wachs oder farbloser Acryllack auf Wasserbasis [[lihhwz]]\n– Lösungsmittelhaltige Farben sollen in Innenräumen vermieden werden [[lihhwz]]\nVorbereiten und Auftragen\n– Vor dem Streichen wird das Holz leicht angefeuchtet, getrocknet und nochmals geschliffen, damit sich die Fasern nicht erst beim Streichen aufstellen [[lihhwz]]\n– Leinöl wird mit wenigen Tropfen auf einem Lappen kräftig reibend eingearbeitet [[lihhwz]]\n– Laubsägearbeiten lassen sich mit Tusche oder verdünnter Acrylfarbe bemalen und bei einfarbigen Flächen danach wachsen oder ölen [[lihhwz]]\nAchtung Öllappen\n– Lappen mit Leinöl können sich selbst entzünden, die Tippliste empfiehlt die luftdichte Lagerung in einem Glas [[lihhwz]]\n– Öl- oder lösemittelgetränkte Putzlappen gehören in nicht brennbare, verschlossene Behälter mit Deckel [[komnet]]\nUnterrichtsbezug\n– Beim Labyrinth wählen die Lernenden die Art der Beschichtung nach ihren Fertigkeiten selbst [[swk 30]]",
   "lernvoraussetzungen": "Die Kinder haben Holz schon mit Schleifpapier geglättet und kennen aus dem Alltag lackierte oder geölte Gegenstände. Ein fairer Versuch mit Vergleich ist aus dem Sachunterricht bekannt. Das Auftragen von Wachs und die Lappenregel sind neu.",
   "lv": {
@@ -413,7 +439,147 @@
    "Die Schülerinnen und Schüler können mit dem Blatt „So wachse ich“ sachgerecht und sparsam eine Hälfte des eigenen Brettchens wachsen.",
    "Die Schülerinnen und Schüler können am eigenen halb gewachsten Brettchen mit eigenen Worten begründen, warum eine Beschichtung das Holz vor Wasser und Flecken schützt.",
    "Die Schülerinnen und Schüler können beim Arbeiten mit Wachs und Lappen zuverlässig die Regeln für Lappen und Arbeitsplatz einhalten."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Je Gruppe die Brettchen B geölt, C gewachst und D lackiert herstellen. Leinöl braucht lange zum Trocknen.",
+    "tage": 10
+   },
+   {
+    "t": "Tropfentest mit genau diesem Holz und diesen Mitteln ausprobieren und die Wartezeit anpassen. Prüfen, ob frisch gewachstes Holz sofort abperlt und ob zehn Striche Schleifpapier die Wachsschicht durchbrechen.",
+    "tage": 7
+   },
+   {
+    "t": "Nach Allergien gegen Bienenwachs und Inhaltsstoffe fragen",
+    "tage": 7
+   },
+   {
+    "t": "Brettchen für jedes Kind zuschneiden und vorschleifen, Metalldose mit Deckel besorgen",
+    "tage": 3
+   },
+   {
+    "t": "Früchtetee kochen und kalt stellen, Ämterkarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ämterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tropfen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Zeit",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Protokoll",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Wischen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten zum Tropfentest",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "unbehandelt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "geölt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gewachst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lackiert",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "eingezogen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "steht noch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Schicht",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was schützt unser Holz?\n\n              nach 5 Minuten     nach dem Wischen\nA unbehandelt\nB geölt\nC gewachst\nD lackiert\n\nMerksatz: Eine Schicht auf dem Holz lässt Wasser und Flecken schlechter eindringen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hält die Schicht ewig?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Ein Brett, das oft benutzt wird, reibt sich ab. Schleift auf eurer gewachsten Hälfte eine kleine Stelle mit zehn Strichen.“\nLässt vorher vermuten, dann einen Tropfen auf diese Stelle und einen daneben geben.\nFragt: „Was heißt das für ein Holzding, das man jeden Tag benutzt?“",
+   "kinder": "Vermuten, schleifen eine daumengroße Stelle und wischen den Staub ab.\nTropfen auf beide Stellen und vergleichen.\nFolgern zum Beispiel: „Die Schicht ist dort dünner oder weg. Man muss nachwachsen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Stück Schleifpapier Körnung 180, Pipette, Wasser, Tuch"
+    }
+   ],
+   "kommentar": "Die Reserve zeigt, dass der Schutz an der Schicht hängt und gepflegt werden muss. Sie beantwortet eine Frage, die der erste Test offen lässt. Ohne sie ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Am gewachsten Brettchen lässt sich für Beschichtungen insgesamt fragen: Was liegt zwischen dem Werkstoff und dem, was ihm schadet? Wachs steht dabei neben Öl, Lack und Lasur. Die Probe mit zwei Hälften ist ein Muster, mit dem man auch andere Werkstoffe und Mittel prüfen kann.",
+   "gegenwart": "Viertklässler benutzen Holzdinge mit ganz verschiedenen Oberflächen: Lineal, Kochlöffel, Bank, Spielzeug. Dass diese Oberflächen absichtlich gewählt sind, fällt selten auf. Wasserränder und Flecken auf Holz haben viele schon gesehen.",
+   "zukunft": "Wer die Schutzschicht verstanden hat, kann beim eigenen Werkstück begründet entscheiden, ob und wie es beschichtet wird. Auch das faire Vergleichen mit nur einem Unterschied brauchen die Kinder in jedem weiteren Werkstoffversuch.",
+   "struktur": "Unbehandeltes Holz nimmt Flüssigkeit auf, die Farbe bleibt als Fleck zurück. Eine Schicht trennt Holz und Flüssigkeit. Wie gut sie das tut, hängt vom Mittel, von der Menge, vom Einreiben und von der Abnutzung ab. Deshalb gehört zum Beschichten auch der sachgerechte Umgang mit den Lappen.",
+   "zugang": "Zwei Brettchen, die sich bei Wasser verschieden verhalten, werfen die Frage nach dem Grund auf. Anschaulich wird die Antwort am Tropfen, der stehen bleibt oder verschwindet. Am eigenen halb gewachsten Brettchen kann jedes Kind den Unterschied fühlen und sehen.",
+   "reduktion": "Gearbeitet wird nur mit Wachs, das Öl, der Lack und die Lasur werden nur angeschaut. Wie die Mittel chemisch aufgebaut sind und wie lange sie haltbar sind, bleibt weg. „Die Schicht hält Wasser ab“ ist für diesen Test richtig, auch wenn sehr langes Einwirken jede dünne Schicht überfordern kann.",
+   "methodik": "Erst werden fertige Brettchen getestet, dann wird selbst gewachst: So wissen die Kinder, wofür sie reiben. Wachs statt Lack, weil es ohne Pinsel und Trockenzeit auskommt und gleich geprüft werden kann. Eine Vorführung des Tropfentests wäre schneller, ließe aber kein eigenes Protokoll entstehen.",
+   "diff": "Alle testen, wachsen eine Hälfte und begründen am eigenen Stück. Basis bekommt Wortkarten, vorgeschliffenes Brettchen und vorgemachte Schritte. Erweitert schleift selbst, vergleicht dünn und dick und ordnet einen Gegenstand begründet zu. Ob ein Kind die Hilfe braucht, zeigt sich am Wachs auf dem ersten Lappen.",
+   "schwierig": "Das geölte Brettchen verhält sich nicht wie erwartet: das Ergebnis stehen lassen und nach möglichen Gründen fragen. Zu viel Wachs schmiert: mit dem sauberen Lappen abnehmen lassen und auf die erbsengroße Menge zeigen. Lappen bleiben liegen: erst nach einem Blick in die Dose beginnt das Prüfen."
+  }
  },
  "blaetter": [
   {
@@ -432,7 +598,7 @@
      "breite": 46,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Holz kann auch farbig beschichtet sein. Du testest heute vier Brettchen, ohne Lasur.",
+     "unter": "Lasur ist eine weitere Beschichtung. Heute testest du Öl, Wachs und Lack.",
      "typ": "bild"
     },
     {

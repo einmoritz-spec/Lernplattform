@@ -122,8 +122,8 @@
      1,
      2
     ],
-    "lehrer": "Legt den blauen und den gelben Reifen mit den Schildern hin: „Blau: braucht jeder. Gelb: hätte ich gern.“\nLegt die Trinkflasche vor und spricht: „Könntest du eine Woche ohne Wasser leben?“\nLässt ein Kind nach dem anderen ein Ding legen und mit „weil“ begründen. Die anderen zeigen Daumen.\nBeim Schal: „Und im Sommer?“ Beim Kissen: „Braucht man das Kissen oder das Schlafen?“\nErlaubt, ein Ding zwischen die Reifen zu legen.",
-    "kinder": "Legen ein Ding und sagen: „Das brauche ich, weil …“\nStreiten über Schal und Kissen und dürfen ihre Meinung ändern.",
+    "lehrer": "Legt den blauen und den gelben Reifen mit den Schildern hin: „Blau: braucht jeder. Gelb: hätte ich gern.“\nLegt die Trinkflasche vor und spricht: „Könntest du eine Woche ohne Wasser leben?“\nLässt vor jedem Ding kurz mit dem Nachbarkind flüstern. Dann legt ein Kind das Ding und begründet mit „weil“, die anderen zeigen Daumen.\nBeim Apfel: „Muss es ein Apfel sein?“ Beim Schal: „Und im Sommer?“ Beim Kissen: „Braucht man das Kissen oder das Schlafen?“\nErlaubt, ein Ding zwischen die Reifen zu legen.",
+    "kinder": "Flüstern mit dem Nachbarkind.\nLegen ein Ding und sagen: „Das brauche ich, weil …“\nSagen: „Essen braucht man. Es muss aber kein Apfel sein.“\nStreiten über Schal und Kissen und dürfen ihre Meinung ändern.",
     "medien": [
      {
       "typ": "frei",
@@ -360,6 +360,10 @@
    {
     "t": "Zwei Blätter je Paar mit Haus und Pinsel bemalen",
     "tage": 1
+   },
+   {
+    "t": "12 Blätter mit einer gemalten Insel für die Reserve vorbereiten",
+    "tage": 1
    }
   ],
   "karten": [
@@ -482,7 +486,7 @@
     "id": "k5",
     "name": "Fragen für das Gespräch",
     "art": "text",
-    "text": "Koffer auf: „Was ist das? Könntest du eine Woche ohne das sein?“\nReifen: Blau heißt „braucht jeder“, gelb heißt „hätte ich gern“.\nSatz zum Nachsprechen: „Das brauche ich, weil …“\nStreitfall Schal: „Und im Sommer?“\nStreitfall Kissen: „Braucht man das Kissen oder den Schlaf?“\nStreitfall Brille: „Braucht sie jeder? Braucht sie jemand?“\nWunschbaum: „Welcher Wunsch kostet nichts?“ Beispiele zum Anstoßen: zusammen bauen, eine Freundin oder einen Freund finden, zusammen Fangen spielen."
+    "text": "Koffer auf: „Was ist das? Könntest du eine Woche ohne das sein?“\nReifen: Blau heißt „braucht jeder“, gelb heißt „hätte ich gern“.\nSatz zum Nachsprechen: „Das brauche ich, weil …“\nApfel: „Muss es ein Apfel sein?“ Er steht für Essen.\nStreitfall Schal: „Und im Sommer?“\nStreitfall Kissen: „Braucht man das Kissen oder den Schlaf?“\nStreitfall Brille: „Braucht sie jeder? Braucht sie jemand?“\nWunschbaum: „Welcher Wunsch kostet nichts?“ Beispiele zum Anstoßen: zusammen bauen, eine Freundin oder einen Freund finden, zusammen Fangen spielen."
    },
    {
     "id": "k6",
@@ -505,7 +509,7 @@
     1,
     2
    ],
-   "lehrer": "Legt jedem Paar ein Blatt mit einer gemalten Insel hin: „Ihr bleibt eine Woche auf der Insel. Ihr dürft nur drei Karten mitnehmen.“\nFragt danach: „Was habt ihr zuerst genommen? Warum?“",
+   "lehrer": "Legt jedem Paar ein Blatt mit einer gemalten Insel hin: „Ihr bleibt eine Woche auf der Insel. Schlafen könnt ihr dort immer, die Karte Schlaf bleibt weg. Ihr dürft nur drei Karten mitnehmen.“\nFragt danach: „Was habt ihr zuerst genommen? Warum?“",
    "kinder": "Wählen drei Karten aus ihren Bildkarten, legen sie auf die Insel und erklären die Wahl.",
    "medien": [
     {

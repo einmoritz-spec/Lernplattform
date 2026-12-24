@@ -282,11 +282,13 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     3
+    ],
     "lehrer": "Spielt Winter: Bei „Ruhe“ rollen sich alle ein, bei „Hund“ springen alle auf und laufen auf der Stelle. Lässt danach die Hand aufs Herz legen.",
     "kinder": "Rollen sich ein, springen auf und spüren den Unterschied im Puls.",
     "medien": [],
-    "kommentar": "Der eigene Puls gibt dem Wort Kraftverbrauch eine Erfahrung, ohne den Igel nachzuahmen zu müssen."
+    "kommentar": "Der eigene Puls gibt dem Wort Kraftverbrauch eine Erfahrung: Aufspringen und Laufen kosten spürbar mehr als eingerollt liegen. Daran lässt sich später das Urteil über den Hund im Laub anknüpfen."
    },
    {
     "phase": "Ein Schild, das überzeugt",
