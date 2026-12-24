@@ -1,0 +1,673 @@
+{
+ "thema": "mathe/zahlenraum-100",
+ "titel": "Wo gehört die 47 hin? Unsere Wäscheleine von 0 bis 100",
+ "kurz": "Die Kinder hängen Zahlen an eine 5 Meter lange Leine, finden Mitte und Nachbarzehner und tragen Zahlen auf einem eigenen Streifen ein.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zahlen bis 100 am Zahlenstrahl nach ihrer Größe einordnen und Nachbarzehner bestimmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahlen vergleichen, der Größe nach ordnen und Nachbarzahlen bestimmen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, wo eine Zahl auf der langen Linie wohnt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Leine mit den Enden 0 und 100",
+     "mass": "begründet",
+     "inhalt": "den Platz von Zehnerzahlen sowie von 25 und 75",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem 50-cm-Streifen, den er vom Anfang an der Leine abträgt",
+     "erw": "ohne den Streifen und mit dem Vergleich „näher an“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für eine Zahl wie 47 an der Leine",
+     "mass": "richtig",
+     "inhalt": "die beiden Nachbarzehner",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die beiden Zehnerkarten links und rechts zeigt",
+     "erw": "indem er zusätzlich sagt, welchem Nachbarzehner die Zahl näher ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Zahlenstreifen",
+     "mass": "möglichst genau nach dem Abstand",
+     "inhalt": "fünf Zahlen",
+     "op": "einzeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "auf der Linie mit Zehnerstrichen",
+     "erw": "auf der leeren Linie mit 0 und 100, in die er zuerst die 50 faltet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Fehlerbild mit 10, 20 und 80",
+     "mass": "mit einem vollständigen Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "dass die gleichen Abstände nicht stimmen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er an der Leine zeigt, dass zwischen 20 und 80 viel mehr Platz sein muss als zwischen 10 und 20",
+     "erw": "mit dem Vergleich der Abstände 10 zu 20 und 20 zu 80"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo wohnt die 50?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spannt vor der Stunde eine 5 m lange Leine zwischen zwei beschwerten Stühlen, an den Enden hängen 0 und 100.\nHält die Karte 50 hoch und wartet. Fragt: „Wo hängt ihr die 50 hin? Zeigt erst allein mit dem Finger, dann sagt eurem Nachbarkind, warum dort.“\nLässt ein Kind klammern und fragt die anderen: „Einverstanden? Wie können wir das prüfen?“\nReicht die zweite, gleich lange Schnur: „Legt sie doppelt.“",
+    "kinder": "Zeigen alle gleichzeitig mit dem Finger auf eine Stelle und erklären es leise zu zweit.\nEin Kind klammert die 50.\nSchlagen vor: „Mit den Schritten messen“, „Die Schnur in der Mitte falten“.\nZwei Kinder falten die Schnur, halten sie an die Leine und verschieben die 50.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 m Leine, 2 Stühle, 1 gleich lange zweite Schnur, Wäscheklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten für die Leine"
+     }
+    ],
+    "kommentar": "Alle legen sich zuerst mit dem Finger fest. Das Falten liefert eine Prüfung, die ohne Zählen auskommt und den Abstand sichtbar macht."
+   },
+   {
+    "phase": "Gruppen verorten Zahlen",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder der 6 Gruppen eine Karte: 10, 25, 40, 60, 75, 90.\n„Überlegt zuerst leise: Zwischen welchen Zahlen hängt eure Karte? Ist sie näher an der 0, an der 50 oder an der 100? Dann kommt eine Person nach vorn.“\nRuft die Gruppen nacheinander auf und fragt die anderen: „Daumen hoch: passt es?“\nLegt den 50-cm-Streifen an: „Wie viele davon passen von der 0 bis zur 40?“\nKlammert mit den Kindern 20, 30, 70 und 80 dazu.",
+    "kinder": "Beraten in der Gruppe.\nHängen ihre Karte und begründen: „Die 75 ist zwischen 50 und 100, in der Mitte.“\nPrüfen mit dem Streifen: 4 Streifen bis 40.\nZeigen mit den Fingern, wo die 20 fehlt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Zahlenkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Prüfstreifen aus Pappe, genau 50 cm"
+     }
+    ],
+    "kommentar": "Das Schätzen kommt vor dem Messen. Der Prüfstreifen macht aus „ungefähr“ eine nachprüfbare Aussage und zeigt, dass 10 immer dieselbe Länge hat.",
+    "auftrag": [
+     "10 Minuten",
+     "Überlegt, wo eure Zahl hängt, und begründet.",
+     "In der Vierergruppe",
+     "Prüfstreifen, die Leine",
+     "Fertig, wenn eure Karte hängt und alle einverstanden sind.",
+     "Die Klasse prüft mit dem Prüfstreifen.",
+     "Eure Zahlenkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Basis-Kind jeder Gruppe legt den 50-cm-Streifen an und zählt laut „10, 20, 30“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein sicheres Kind begründet den Platz mit „näher an“ ohne Streifen."
+     }
+    ]
+   },
+   {
+    "phase": "Zahlen mit ihren Nachbarzehnern",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe eine neue Zahl (47, 52, 96, 4, 68, 33) und zwei bunte Klammern.\n„Hängt die Zahl auf. Steckt die bunten Klammern an die beiden Zehner, zwischen denen sie liegt.“\nLässt jede Gruppe in einem Satz sprechen und fragt: „Zu welchem Zehner ist es näher?“",
+    "kinder": "Hängen die Zahl, stecken die Klammern.\nSagen: „47 liegt zwischen 40 und 50, näher an 50.“ „4 liegt zwischen 0 und 10, näher an der 0.“\nDie anderen prüfen still.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 weitere Zahlenkarte und 2 bunte Klammern"
+     }
+    ],
+    "kommentar": "Die Nachbarzehner stehen schon sichtbar da. Die Kinder müssen sie deshalb nicht rechnen, sondern als Grenzen eines Abschnitts sehen.",
+    "auftrag": [
+     "9 Minuten",
+     "Hängt eure Zahl auf und zeigt ihre Nachbarzehner.",
+     "In der Vierergruppe, ein Kind spricht",
+     "Die Zehnerkarten an der Leine",
+     "Fertig, wenn zwei bunte Klammern an den richtigen Zehnern hängen.",
+     "Die Klasse prüft mit dem Daumen.",
+     "Zahlenkarte und bunte Klammern"
+    ]
+   },
+   {
+    "phase": "Mein eigener Zahlenstreifen",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt die Streifenblätter.\n„Zeichne zu jeder Zahl einen Strich. Schreibe die Zahl dazu. Dann wählst du eine geheime Stelle auf der zweiten Linie.“\nGeht herum und fragt: „Warum liegt die 48 so nah an der 50?“",
+    "kinder": "Tragen die fünf Zahlen ein, die eigene Rätselstelle mit einem Kreuz.\nWer fertig ist, steht leise auf und sucht ein zweites fertiges Kind. Sie tauschen die Blätter, schätzen die Zahl zum Kreuz und nennen die eigene Zahl.\nVergleichen und sprechen: „Du hast 62, ich meinte 65.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rätselkarten"
+     }
+    ],
+    "kommentar": "Auf Papier überträgt jedes Kind, was an der Leine gemeinsam war. Beim Rätsel schätzt das Partnerkind einen Abstand, ohne Zahlen abzulesen.",
+    "auftrag": [
+     "11 Minuten",
+     "Trage die fünf Zahlen ein. Setze dann dein Rätselkreuz.",
+     "Zuerst allein, dann mit dem nächsten fertigen Kind",
+     "Die Leine vorn, die Falte bei der 50",
+     "Fertig, wenn fünf Zahlen und ein Kreuz eingetragen sind.",
+     "Das Partnerkind rät, dann vergleicht ihr.",
+     "Zahlenstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt „Zehnerstriche“: Linie mit Zehnern, Mitte 50 schon beschriftet. Zahlen 30, 80, 45, 98, 12."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt mit leerer Linie, 50 selbst durch Falten finden. Zahlen 30, 48, 75, 9, 81. Danach Rätselkarten im Nachbarpaar lösen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was stimmt hier nicht?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Heftet das Fehlerbild an: 10, 20, 80 mit gleichem Abstand.\nWartet. Fragt: „Ein Kind hat so gehängt. Schaut auf die Leine: Was stimmt nicht?“\nLässt ein Kind die Karte 80 an der Leine zeigen.\nSammelt den Satz an der Tafel: „Der Abstand zeigt, wie weit Zahlen auseinander sind.“",
+    "kinder": "Betrachten still.\nAntworten: „20 und 80 sind viel weiter auseinander als 10 und 20.“\nZeigen die 80 auf der Leine, fast am Ende.\nSprechen den Satz mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fehlerbild für die Tafel"
+     }
+    ],
+    "kommentar": "Manche Kinder hängen Zahlen genau so in gleichen Abständen auf. Er wird erst jetzt gezeigt, weil die Kinder nun eine Leine vor Augen haben, mit der sie ihn widerlegen können."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zahl raten an der Leine",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Stellt sich an eine Stelle der Leine und sagt: „Welche Zahl wohnt hier? Fragt mich mit näher an.“ Wählt zuerst 65, dann 18.\nAntwortet nur mit ja oder nein.",
+   "kinder": "Fragen: „Bist du näher an 60 als an 80?“ „Liegst du zwischen 60 und 70?“\nNennen am Ende die Zahl und prüfen mit dem Streifen.",
+   "medien": [],
+   "kommentar": "Dreht die Aufgabe um: Aus einer Stelle wird die Zahl erschlossen. Lohnt sich, wenn die Streifen früh fertig sind, und nutzt dieselben Zehnerabschnitte."
+  },
+  "material": "5 m Leine, 2 Stühle oder Haken, eine gleich lange zweite Schnur\nEtwa 35 Wäscheklammern, davon 12 in einer zweiten Farbe\n1 Pappstreifen genau 50 cm\nZahlenkarten k1 (1 Satz), Fehlerbild k2, Rätselkarten k3 (4 Sätze)\nZahlenstreifen: je nach Gruppe 8-mal b1, 16-mal b2, Bleistifte",
+  "notizen": "Plan B\n– Zeit knapp: nur 47, 52 und 68 hängen, das Fehlerbild bleibt.\n– Die Leine hängt durch: an den Enden straff ziehen oder die Zahlen auf einer Bodenlinie aus Kreppband legen.\n– Kind nennt Nachbarzehner falsch: auf die beiden nächsten Zehnerkarten zeigen und „links“ und „rechts“ sagen.\nErwartetes Ergebnis\n– 25 und 75 in der Mitte der Hälften. 47: 40 und 50, näher an 50. 52: 50 und 60, näher an 50. 96: 90 und 100, näher an 100. 4: 0 und 10, näher an 0. 68: 60 und 70, näher an 70. 33: 30 und 40, näher an 30.\n– Rätsel: 64, 38, 25, 97, 79, 85.\nSicherheit und Organisation\n– Die Leine nicht in einen Laufweg spannen, niemand steigt darüber oder läuft hindurch. Die Stühle mit Büchern beschweren, damit sie nicht kippen.",
+  "sachanalyse": "Der Zahlenstrahl\n– Am Zahlenstrahl sind die Zahlen linear der Größe nach angeordnet [[padbenz21 81]]\n– Dass eine Zahl kleiner ist, zeigt sich daran, dass sie links von der anderen liegt [[padbenz21 81]]\n– Er ist schwierig, weil sich mehrere Zahlaspekte überlagern und Zahlen, Punkte und Streckenlängen leicht verwechselt werden [[padbenz21 81]]\n– Er eignet sich auch für Nachbarzehner und Zahlenrätsel [[padbenz21 82]]\nOhne Skala\n– Im Zahlenraum bis 100 können Rechenstrich oder Zahlenstrahl als Abstraktion der Hunderterkette dienen [[pkabk 5]]\n– Am Rechenstrich zeigt sich, ob Kinder Zahlen ohne Skala ungefähr einordnen [[pka100o 2]]\n– Manche Kinder tragen Zahlen am leeren Zahlenstrahl immer im gleichen Abstand ein [[pka100o 4]]\nOrientieren\n– Orientierungszahlen wie Mitte, Anfangs- und Endzahl helfen beim Einordnen [[pkbkzs 4]]\n– Die Mitte findet man durch Knicken, Abmessen oder Rechnen [[pkbkzs 3]]\n– Ein Ziel ist, sich im Zahlenraum bis 100 flexibel zu orientieren [[pkaw100zv]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Zahlen bis 100, die Zehnerzahlen der Reihe nach und wissen, was kleiner und größer bedeutet. Ein Lineal mit Zahlen haben sie gesehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Zehnerzahlen bis 100 der Reihe nach nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Zahlen nach der Größe vergleichen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe leise beraten und abwechselnd sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zahlen stehen auf der Linie in gleichen Abständen, egal wie groß der Unterschied ist.",
+     "b": [
+      "pka100o",
+      "4"
+     ]
+    },
+    {
+     "t": "Man findet den Platz nur durch Abzählen von der 0 an."
+    },
+    {
+     "t": "Die 47 ist näher an der 40, weil sie mit 4 beginnt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Linie mit Zehnerstrichen und Prüfstreifen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Leere Linie und Rätselkarten für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „… liegt zwischen … und …, näher an …“ an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Zahlenkarten an die Leine klammern statt legen",
+     "art": "material"
+    },
+    {
+     "t": "Leine vor der Stunde spannen und Höhe prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Leine auf genau 5 m schneiden, zweite Schnur gleich lang, Pappstreifen auf 50 cm",
+    "tage": 2
+   },
+   {
+    "t": "Zahlenkarten, Fehlerbild und Rätselkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zahlenstreifen kopieren: 8-mal b1, 16-mal b2",
+    "tage": 1
+   },
+   {
+    "t": "Leine zwischen zwei Stühle spannen, 0 und 100 anklammern",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlenkarten für die Leine",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "100",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "50",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "25",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "40",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "60",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "75",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "90",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "20",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "30",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "70",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "80",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "47",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "52",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "96",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "68",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "33",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fehlerbild für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Was stimmt hier nicht?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-4 0 220 80' ><g stroke='black' stroke-width='3' fill='none' stroke-linecap='round'><path d='M4 40H196'/><path d='M4 30v20M196 30v20M52 30v20M100 30v20M148 30v20'/></g><g font-family='Nunito,sans-serif' font-size='18' text-anchor='middle'><text x='6' y='68'>0</text><text x='196' y='68'>100</text><text x='52' y='24'>10</text><text x='100' y='24'>20</text><text x='148' y='24'>80</text></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rätselkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Zwischen 60 und 70, näher an der 60. Ich habe 4 Einer.",
+      "r": "64",
+      "bild": ""
+     },
+     {
+      "v": "Zwischen 30 und 40, näher an der 40. Ich habe 8 Einer.",
+      "r": "38",
+      "bild": ""
+     },
+     {
+      "v": "Ich liege genau in der Mitte zwischen 20 und 30.",
+      "r": "25",
+      "bild": ""
+     },
+     {
+      "v": "Ich bin um 3 kleiner als 100.",
+      "r": "97",
+      "bild": ""
+     },
+     {
+      "v": "Zwischen 70 und 80. Ich bin ungerade und größer als 77.",
+      "r": "79",
+      "bild": ""
+     },
+     {
+      "v": "Ich liege genau in der Mitte zwischen 80 und 90.",
+      "r": "85",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Leine steht für jede lineare Darstellung von Zahlen, etwa Lineal, Thermometer und Zahlenstrahl. Wer weiß, dass der Abstand den Unterschied zweier Zahlen zeigt, kann später beliebige Ausschnitte und größere Zahlen verorten.",
+   "gegenwart": "Kinder der zweiten Klasse messen mit dem Lineal und kennen Seitenzahlen oder Hausnummern als Folge. Dass zwischen 10 und 80 viel mehr Platz ist als zwischen 10 und 20, haben sie beim Messen erlebt, aber selten ausgesprochen.",
+   "zukunft": "Zahlenstrahl und Rechenstrich begleiten die ganze Grundschule, beim Runden, bei Nachbarzahlen und beim Rechnen in Sprüngen. Die Kenntnis der Mitte wird später zur Strategie im Zahlenraum bis 1 000 000.",
+   "struktur": "Jede Zahl hat genau eine Stelle. Ihr Abstand zur Null wächst mit ihrem Wert, und gleiche Zahlunterschiede bedeuten gleiche Längen. Zehner teilen die Linie in zehn gleiche Abschnitte, die Nachbarzehner sind ihre Ränder.",
+   "zugang": "Die leere Leine mit 0 und 100 stellt sofort die Frage, wo die 50 hingehört, und jede Antwort lässt sich prüfen. Die Kinder stehen nicht vor einem Blatt, sondern hängen Karten im Raum, der Abstand wird körperlich erfahrbar.",
+   "reduktion": "Die Linie zeigt nur 0 bis 100 und nur Zehner als Gliederung. Das Ablesen feiner Skalen und das Runden bleiben weg. „Näher an“ statt Runden ist fachlich richtig, denn Runden mit der Fünf-Regel wird erst später eingeführt.",
+   "methodik": "Erst gemeinsam an der großen Leine, dann allein auf dem Streifen: Die Leine erlaubt Aushandeln und Prüfen mit Gegenständen, der Streifen verlangt eigene Entscheidungen. Eine Hundertertafel wäre hier ungeeignet, weil sie den Abstand zweier Zahlen nicht als Länge zeigt.",
+   "diff": "Alle verorten Zahlen und finden Nachbarzehner. Basis arbeitet mit Zehnerstrichen und dem Prüfstreifen. Erweitert bekommt die leere Linie, findet die 50 durch Falten und löst Rätselkarten. Die Lehrkraft entscheidet vor dem Austeilen der Streifen aus den zwei Runden an der Leine: Wer die Plätze nur durch Abzählen der Zehner findet, bekommt die Zehnerlinie.",
+   "schwierig": "Gleiche Abstände trotz großer Unterschiede: an die Leine zurückgehen und die Streifen zwischen beiden Zahlen abtragen. Zahlen vom falschen Ende aus gezählt: auf die 0 zeigen und „Start hier“ sagen. 47 als 74 gelesen: Zehner und Einer mit den Fingern zeigen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann an der Leine mit den Enden 0 und 100 begründet den Platz von Zehnerzahlen sowie von 25 und 75 bestimmen.",
+   "Der Schüler kann für eine Zahl wie 47 an der Leine richtig die beiden Nachbarzehner nennen.",
+   "Der Schüler kann auf dem eigenen Zahlenstreifen möglichst genau nach dem Abstand fünf Zahlen einzeichnen.",
+   "Der Schüler kann am Fehlerbild mit 10, 20 und 80 mit einem vollständigen Satz begründen, dass die gleichen Abstände nicht stimmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Zahlenstreifen (Zehnerstriche)",
+   "s": {
+    "titel": "Mein Zahlenstreifen",
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Zeige jede Zahl mit einem Strich. Schreibe die Zahl darüber.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1040' width='1000' height='1040'><path d='M50 170H950' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50 145v50M950 145v50' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M140 154v32' stroke='black' stroke-width='3'/><path d='M230 154v32' stroke='black' stroke-width='3'/><path d='M320 154v32' stroke='black' stroke-width='3'/><path d='M410 154v32' stroke='black' stroke-width='3'/><path d='M500 154v32' stroke='black' stroke-width='3'/><path d='M590 154v32' stroke='black' stroke-width='3'/><path d='M680 154v32' stroke='black' stroke-width='3'/><path d='M770 154v32' stroke='black' stroke-width='3'/><path d='M860 154v32' stroke='black' stroke-width='3'/><g font-family='sans-serif' font-size='40' text-anchor='middle'><text x='50' y='245'>0</text><text x='950' y='245'>100</text><text x='500' y='245'>50</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='310'>Diese Zahlen:</text><rect x='320' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='370' y='312' text-anchor='middle'>30</text><rect x='450' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='500' y='312' text-anchor='middle'>80</text><rect x='580' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='630' y='312' text-anchor='middle'>45</text><rect x='710' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='760' y='312' text-anchor='middle'>98</text><rect x='840' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='890' y='312' text-anchor='middle'>12</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='480'>Meine Rätselstelle: Setze nur ein Kreuz.</text></g><path d='M50 600H950' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50 575v50M950 575v50' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M140 584v32' stroke='black' stroke-width='3'/><path d='M230 584v32' stroke='black' stroke-width='3'/><path d='M320 584v32' stroke='black' stroke-width='3'/><path d='M410 584v32' stroke='black' stroke-width='3'/><path d='M500 584v32' stroke='black' stroke-width='3'/><path d='M590 584v32' stroke='black' stroke-width='3'/><path d='M680 584v32' stroke='black' stroke-width='3'/><path d='M770 584v32' stroke='black' stroke-width='3'/><path d='M860 584v32' stroke='black' stroke-width='3'/><g font-family='sans-serif' font-size='40' text-anchor='middle'><text x='50' y='675'>0</text><text x='950' y='675'>100</text><text x='500' y='675'>50</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='800'>Mein Partnerkind rät:</text><text x='30' y='900'>Die Zahl ist ungefähr ______.</text><text x='30' y='1000'>Richtig war ______.</text></g></svg>",
+     "ratio": 1.04,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1040' width='1000' height='1040'><path d='M50 170H950' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50 145v50M950 145v50' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M140 154v32' stroke='black' stroke-width='3'/><path d='M230 154v32' stroke='black' stroke-width='3'/><path d='M320 154v32' stroke='black' stroke-width='3'/><path d='M410 154v32' stroke='black' stroke-width='3'/><path d='M500 154v32' stroke='black' stroke-width='3'/><path d='M590 154v32' stroke='black' stroke-width='3'/><path d='M680 154v32' stroke='black' stroke-width='3'/><path d='M770 154v32' stroke='black' stroke-width='3'/><path d='M860 154v32' stroke='black' stroke-width='3'/><g font-family='sans-serif' font-size='40' text-anchor='middle'><text x='50' y='245'>0</text><text x='950' y='245'>100</text><text x='500' y='245'>50</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='310'>Diese Zahlen:</text><rect x='320' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='370' y='312' text-anchor='middle'>30</text><rect x='450' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='500' y='312' text-anchor='middle'>80</text><rect x='580' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='630' y='312' text-anchor='middle'>45</text><rect x='710' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='760' y='312' text-anchor='middle'>98</text><rect x='840' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='890' y='312' text-anchor='middle'>12</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='480'>Meine Rätselstelle: Setze nur ein Kreuz.</text></g><path d='M50 600H950' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50 575v50M950 575v50' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M140 584v32' stroke='black' stroke-width='3'/><path d='M230 584v32' stroke='black' stroke-width='3'/><path d='M320 584v32' stroke='black' stroke-width='3'/><path d='M410 584v32' stroke='black' stroke-width='3'/><path d='M500 584v32' stroke='black' stroke-width='3'/><path d='M590 584v32' stroke='black' stroke-width='3'/><path d='M680 584v32' stroke='black' stroke-width='3'/><path d='M770 584v32' stroke='black' stroke-width='3'/><path d='M860 584v32' stroke='black' stroke-width='3'/><g font-family='sans-serif' font-size='40' text-anchor='middle'><text x='50' y='675'>0</text><text x='950' y='675'>100</text><text x='500' y='675'>50</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='800'>Mein Partnerkind rät:</text><text x='30' y='900'>Die Zahl ist ungefähr ______.</text><text x='30' y='1000'>Richtig war ______.</text></g><path d='M320 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='320' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>30</text><path d='M770 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='770' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>80</text><path d='M455 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='455' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>45</text><path d='M932 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='932' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>98</text><path d='M158 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='158' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>12</text></svg>",
+       "ratio": 1.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Zahlenstreifen",
+   "s": {
+    "titel": "Mein Zahlenstreifen",
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Falte: 0 liegt auf 100. Am Knick ist die 50. Trage dann die Zahlen ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1040' width='1000' height='1040'><path d='M50 170H950' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50 145v50M950 145v50' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><g font-family='sans-serif' font-size='40' text-anchor='middle'><text x='50' y='245'>0</text><text x='950' y='245'>100</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='310'>Diese Zahlen:</text><rect x='320' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='370' y='312' text-anchor='middle'>30</text><rect x='450' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='500' y='312' text-anchor='middle'>48</text><rect x='580' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='630' y='312' text-anchor='middle'>75</text><rect x='710' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='760' y='312' text-anchor='middle'>9</text><rect x='840' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='890' y='312' text-anchor='middle'>81</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='480'>Meine Rätselstelle: Setze nur ein Kreuz.</text></g><path d='M50 600H950' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50 575v50M950 575v50' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><g font-family='sans-serif' font-size='40' text-anchor='middle'><text x='50' y='675'>0</text><text x='950' y='675'>100</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='800'>Mein Partnerkind rät:</text><text x='30' y='900'>Die Zahl ist ungefähr ______.</text><text x='30' y='1000'>Richtig war ______.</text></g></svg>",
+     "ratio": 1.04,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1040' width='1000' height='1040'><path d='M50 170H950' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50 145v50M950 145v50' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><g font-family='sans-serif' font-size='40' text-anchor='middle'><text x='50' y='245'>0</text><text x='950' y='245'>100</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='310'>Diese Zahlen:</text><rect x='320' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='370' y='312' text-anchor='middle'>30</text><rect x='450' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='500' y='312' text-anchor='middle'>48</text><rect x='580' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='630' y='312' text-anchor='middle'>75</text><rect x='710' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='760' y='312' text-anchor='middle'>9</text><rect x='840' y='270' width='100' height='58' rx='10' fill='none' stroke='black' stroke-width='3'/><text x='890' y='312' text-anchor='middle'>81</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='480'>Meine Rätselstelle: Setze nur ein Kreuz.</text></g><path d='M50 600H950' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50 575v50M950 575v50' stroke='black' stroke-width='5' fill='none' stroke-linecap='round'/><g font-family='sans-serif' font-size='40' text-anchor='middle'><text x='50' y='675'>0</text><text x='950' y='675'>100</text></g><g font-family='sans-serif' font-size='40'><text x='30' y='800'>Mein Partnerkind rät:</text><text x='30' y='900'>Die Zahl ist ungefähr ______.</text><text x='30' y='1000'>Richtig war ______.</text></g><path d='M320 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='320' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>30</text><path d='M482 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='482' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>48</text><path d='M725 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='725' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>75</text><path d='M131 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='131' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>9</text><path d='M779 148v44' stroke='%23c0392b' stroke-width='5' fill='none'/><text x='779' y='135' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>81</text><path d='M500 150v40' stroke='%23c0392b' stroke-width='3' fill='none'/><text x='500' y='245' font-family='sans-serif' font-size='40' text-anchor='middle' fill='%23c0392b'>50</text></svg>",
+       "ratio": 1.04
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "mathe/zahlenraum-million"
+ ]
+}

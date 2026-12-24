@@ -24,6 +24,15 @@ function balken(tage) {
   return `<svg class="balken" viewBox="0 0 210 38" role="img" aria-label="Aufgaben je Tag, letzte 14 Tage: ${tage.join(', ')}">${l.join('')}</svg>`;
 }
 
+// Texte aus Mathe enthalten Formeln in \( … \): erst alles als Text einsetzen, dann zeichnet KaTeX nur diese Stellen
+const mf = (t) => `<span class="mf">${esc(t)}</span>`;
+function formeln(w) {
+  for (const n of w.querySelectorAll('.mf')) {
+    const teile = n.textContent.split(/\\\((.+?)\\\)/s); if (teile.length < 2) continue;
+    n.replaceChildren(...teile.map((t, i) => { if (i % 2 === 0) return t; const s = document.createElement('span'); try { window.katex.render(t, s, { trust: false, strict: 'ignore', maxSize: 10, maxExpand: 100 }); } catch { s.textContent = t; } return s; }));
+  }
+}
+
 /* ---------- Anmelden ---------- */
 const pwFelder = (neu) => `<label>${neu}<input type="password" name="pw" autocomplete="new-password" minlength="${B.MIN_PW}" required></label><label>Passwort wiederholen<input type="password" name="pw2" autocomplete="new-password" required></label>`;
 const KONTO = '<input type="text" name="username" autocomplete="username" value="Meine Schüler" hidden>';
@@ -53,7 +62,8 @@ const schueler = () => B.bund().s, dazu = (id) => daten.get(id) || { geraete: []
 function zeigen(fokus) {
   if (!B.offen() || !daten) return;
   const id = location.hash.match(/^#\/s\/([\w-]+)$/)?.[1], s = id && schueler().find((x) => x.id === id);
-  if (s) schuelerSeite(s); else liste();
+  if (s) { schuelerSeite(s); standLink(s.id, dazu(s.id).s?.mathe); } else liste();
+  formeln(haupt);
   document.title = s ? `${s.name} · Meine Schüler` : 'Meine Schüler';
   if (fokus) { haupt.focus({ preventScroll: true }); scrollTo(0, 0); }
 }
@@ -61,7 +71,7 @@ function liste() {
   const l = schueler().map((s) => ({ s, z: dazu(s.id) })).map((x) => ({ ...x, u: uebersicht(x.z) })).sort((a, b) => b.u.letzte - a.u.letzte || a.s.name.localeCompare(b.s.name, 'de'));
   const zeile = ({ s, z, u }) => {
     const verbunden = z.geraete.length > 0, status = verbunden ? wann(u.letzte) : z.einladung > Date.now() ? 'eingeladen bis ' + tag(z.einladung) : 'nicht verbunden';
-    return `<li><a class="zeile" href="#/s/${esc(s.id)}"><span><b>${esc(s.name)}</b><span class="leise">${esc(beschr(s))}</span></span><span><b>${u.woche ? zahl(u.woche, 'Aufgabe', 'Aufgaben') : 'nichts'}</b><span class="leise">${status}</span></span>${balken(u.tage)}<span class="chips">${u.hakt.slice(0, 3).map((t) => `<span class="chip"><span class="punkt ${ampel(t.q)}"></span>${esc(t.t)}</span>`).join('')}</span><i aria-hidden="true">›</i></a></li>`;
+    return `<li><a class="zeile" href="#/s/${esc(s.id)}"><span><b>${esc(s.name)}</b><span class="leise">${esc(beschr(s))}</span></span><span><b>${u.woche ? zahl(u.woche, 'Aufgabe', 'Aufgaben') : 'nichts'}</b><span class="leise">${status}</span></span>${balken(u.tage)}<span class="chips">${u.hakt.slice(0, 3).map((t) => `<span class="chip"><span class="punkt ${ampel(t.q)}"></span>${mf(t.t)}</span>`).join('')}</span><i aria-hidden="true">›</i></a></li>`;
   };
   haupt.innerHTML = `<div class="oben"><div><h1>Meine Schüler</h1><p class="leise">Letzte 7 Tage</p></div><button class="haupt" data-a="neu">Schüler einladen</button></div>${l.length
     ? `<ul class="liste">${l.map(zeile).join('')}</ul><p class="klein">Balken: Aufgaben je Tag, letzte 14 Tage. Rot und Gelb: Themen, die gerade nicht sitzen.</p>`
@@ -77,13 +87,13 @@ function abWann(s) { // die Stunde von heute zählt noch nicht: Man schaut meist
 function schuelerSeite(s) {
   const z = dazu(s.id), { ab, t } = abWann(s), a = seit(z, ab), heute = s.stunden.some((x) => x >= heuteStart());
   const wahl = [['stunde', 'Seit letzter Stunde'], ['7', '7 Tage'], ['28', '28 Tage']].map(([w, n]) => `<button data-a="zeitraum" data-w="${w}" aria-pressed="${w === zeitraum}">${n}</button>`).join('');
-  const mitSt = (x) => esc(x.t) + (x.st ? ' · ' + esc(x.st) : '');
-  const hakt = a.hakt.map((x) => `<li><b>${mitSt(x)}</b><div class="leise">${esc(x.gruende.join(', '))}</div>${x.beispiele.map((f) => `<p class="beispiel">${f.q ? `<span>${esc(f.q)}</span>` : ''}<span class="falsch">eingegeben: ${esc(f.e)}</span>${f.r ? `<span class="richtig">richtig: ${esc(f.r)}</span>` : ''}</p>`).join('')}</li>`).join('');
-  const alt = frueher(z).map((x) => `<li class="kopfz"><span></span><span><b>${esc(x.t)}</b><span class="leise">${FACH[x.x]} · ${zahl(x.a, 'Aufgabe', 'Aufgaben')}, zuletzt in der Woche ab ${tag(x.wo + 'T12:00')}</span></span><strong>${proz(x.n ? x.ok / x.n : null)} richtig</strong></li>`).join('');
-  const geuebt = a.themen.map((x) => `<li class="kopfz"><span class="punkt ${ampel(x.q)}"></span><span><b>${esc(x.t)}</b><span class="leise">${s.faecher.length > 1 ? FACH[x.x] + ' · ' : ''}${zahl(x.l.length, 'Aufgabe', 'Aufgaben')}</span></span><strong>${x.q == null ? 'nicht beendet' : proz(x.q) + (x.l.some((y) => y.n) ? ' richtig' : ' selbst gelöst')}</strong></li>`).join('');
+  const mitSt = (x) => mf(x.t) + (x.st ? ' · ' + esc(x.st) : '');
+  const hakt = a.hakt.map((x) => `<li><b>${mitSt(x)}</b><div class="leise">${esc(x.gruende.join(', '))}</div>${x.beispiele.map((f) => `<p class="beispiel">${f.q ? `<span>${mf(f.q)}</span>` : ''}<span class="falsch">eingegeben: ${mf(f.e)}</span>${f.r ? `<span class="richtig">richtig: ${mf(f.r)}</span>` : ''}</p>`).join('')}</li>`).join('');
+  const alt = frueher(z).map((x) => `<li class="kopfz"><span></span><span><b>${mf(x.t)}</b><span class="leise">${FACH[x.x]} · ${zahl(x.a, 'Aufgabe', 'Aufgaben')}, zuletzt in der Woche ab ${tag(x.wo + 'T12:00')}</span></span><strong>${proz(x.n ? x.ok / x.n : null)} richtig</strong></li>`).join('');
+  const geuebt = a.themen.map((x) => `<li class="kopfz"><span class="punkt ${ampel(x.q)}"></span><span><b>${mf(x.t)}</b><span class="leise">${s.faecher.length > 1 ? FACH[x.x] + ' · ' : ''}${zahl(x.l.length, 'Aufgabe', 'Aufgaben')}</span></span><strong>${x.q == null ? 'nicht beendet' : proz(x.q) + (x.l.some((y) => y.n) ? ' richtig' : ' selbst gelöst')}</strong></li>`).join('');
   haupt.innerHTML = `<a class="zurueck" href="#/">‹ Alle Schüler</a>
   <div class="oben"><div><h1>${esc(s.name)}</h1><p class="leise">${esc(beschr(s))}${z.zeit ? ` · zuletzt gemeldet ${wann(z.zeit)}` : ''}</p></div>
-    <div class="reihe"><button data-a="bearbeiten">Bearbeiten</button><button class="${heute ? '' : 'haupt'}" data-a="stunde">${heute ? '✓ Stunde heute abgehakt' : 'Stunde heute abhaken'}</button></div></div>
+    <div class="reihe">${z.s?.mathe ? '<a class="knopf" id="stand" target="_blank" rel="noopener" hidden>Ganzer Lernstand</a>' : ''}<button data-a="bearbeiten">Bearbeiten</button><button class="${heute ? '' : 'haupt'}" data-a="stunde">${heute ? '✓ Stunde heute abgehakt' : 'Stunde heute abhaken'}</button></div></div>
   ${z.kaputt ? '<p class="hinweis">Die Meldung eines Geräts lässt sich nicht lesen. Entferne das Gerät und lade es neu ein.</p>' : ''}
   ${z.geraete.length ? '' : `<p class="hinweis">${z.einladung > Date.now() ? `Die Einladung ist noch offen und gilt bis ${tag(z.einladung)}.` : 'Noch kein Gerät verbunden. Erstelle unten eine neue Einladung.'}</p>`}
   <div class="oben"><h2>${t}</h2><div class="wahl" role="group" aria-label="Zeitraum">${wahl}</div></div>
@@ -93,6 +103,11 @@ function schuelerSeite(s) {
   ${alt ? `<details class="karte abschnitt"><summary><h2>Früher geübt</h2></summary><ul class="eintraege">${alt}</ul></details>` : ''}
   <section class="karte abschnitt"><h2>Verbundene Geräte</h2><ul class="eintraege">${z.geraete.map((g, i) => `<li class="kopfz"><span></span><span><b>Gerät ${i + 1}</b><span class="leise">verbunden seit ${tag(g.angelegt)}, letzte Meldung ${g.rev ? wann(g.geaendert) : 'steht noch aus'}</span></span><button class="weg" data-a="geraetweg" data-g="${esc(g.id)}">Entfernen</button></li>`).join('')}</ul>
   <div class="reihe"><button data-a="einladen">Gerät einladen</button></div><p class="klein abschnitt">Meldet sich ein halbes Jahr kein Gerät, werden die Daten automatisch gelöscht.</p></section>`;
+}
+// Lernstand in Mathe öffnen: derselbe Link wie beim Teilen dort (Daten nur hinter dem #, Mathe säubert sie beim Öffnen)
+async function standLink(id, d) {
+  if (!d) return;
+  try { const { kodiere } = await import('../../mathe/js/lernstand.js'), a = $('#stand'), h = new URL(`../mathe/#/stand/${await kodiere(d)}`, document.baseURI).href; if (a && dieser()?.id === id) { a.href = h; a.hidden = false; } } catch { /* dann ohne Knopf */ }
 }
 const dieser = () => { const id = location.hash.slice(4); return schueler().find((s) => s.id === id); };
 

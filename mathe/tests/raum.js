@@ -25,6 +25,16 @@ pruef(r[15].fehler, 'Fehler ohne =');
 pruef(r[16].fehler, 'Fehler unbekannt');
 pruef(r[17].art === 'gerade', 'Gerade mit = ' + JSON.stringify(r[17]));
 pruef(r[18].art === 'ebene' && r[18].d === 0.5, 'Bruch rechts');
+// Rechnen mit Punkten und Vektoren
+const s = auswerte(['A = (1|2|3)', 'B = (3|0|1)', 'u = (1,0,2)', 'M = (A+B)/2', 'w = 2u - u', 'P = A + u', 'n = u×u', 's = u·u', '|AB|',
+  'E: x = 3', 'F: x1 + 2x3 = 1', 'g: X = (A+B)/2 + t*(B−A)'].map((text) => ({ text })));
+pruef(s[3].art === 'punkt' && s[3].w.join() === '2,1,2', 'Mittelpunkt');
+pruef(s[4].art === 'vektor' && s[4].w.join() === '1,0,2', 'Vektorsumme');
+pruef(s[5].art === 'punkt' && s[5].w.join() === '2,2,5', 'Punkt plus Vektor');
+pruef(s[6].w.join() === '0,0,0' && s[7].wert === 5 && Math.abs(s[8].wert - Math.sqrt(12)) < 1e-9, 'Produkte und Länge');
+pruef(s[9].art === 'ebene' && s[9].n.join() === '1,0,0' && s[9].d === 3, 'Ebene x = 3');
+pruef(s[10].art === 'ebene' && s[10].n.join() === '1,0,2', 'x1, x3');
+pruef(s[11].art === 'gerade' && s[11].p.join() === '2,1,2', 'Gerade mit Rechnung');
 // Lagebeziehungen gegen Zufall prüfen
 for (let i = 0; i < 2000; i++) {
   const z = () => [0, 1, 2].map(() => Math.round(Math.random() * 10 - 5));

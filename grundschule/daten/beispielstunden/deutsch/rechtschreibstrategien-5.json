@@ -1,0 +1,644 @@
+{
+ "thema": "deutsch/rechtschreibstrategien",
+ "titel": "Bäume oder Beume? Frag den Verwandten mit a",
+ "kurz": "Die Kinder suchen sich als Wortverwandte, hängen Paare an eine Leine und entdecken, wann ä und äu richtig sind.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit verwandten Wörtern ä und äu begründen und Merkwörter davon unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Mitsprechwörter (alphabetische Strategie), Nachdenkwörter (morphematische und orthografische Strategie) und Merkwörter unterscheiden"
+   }
+  },
+  "grobziel2": "Wörter nach Wortfamilien sammeln und ordnen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "Wörter nach vorgegebenen Kriterien sammeln und ordnen, d. h."
+   }
+  },
+  "kinderziel": "Ich frage den Verwandten mit a, bevor ich ä oder äu schreibe.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Verwandtenkarten",
+     "mass": "richtig",
+     "inhalt": "Wörter mit gemeinsamem Stamm",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Einzahl und Mehrzahl",
+     "erw": "mit Wechsel der Wortart wie Traum und träumen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei neuen Lückenwörtern",
+     "mass": "richtig",
+     "inhalt": "ä oder e und äu oder eu",
+     "op": "einsetzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei Wörtern mit vorgegebenem Verwandten",
+     "erw": "auch ohne vorgegebenen Verwandten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Wörtern wie Bär und Säule",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Grenze der Verwandtensuche",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "indem sie sagen, dass man sie merken muss",
+     "erw": "indem sie weitere Merkwörter nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Schreiben",
+     "mass": "zuverlässig",
+     "inhalt": "den Verwandten eines Wortes",
+     "op": "nennen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind",
+     "erw": "allein und erklärend"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Bäume oder Beume?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „B_ume“ an die Tafel und sagt: „Ich spreche jetzt Bäume.“ Fragt: „Kommt eu oder äu in die Lücke? Hört genau hin.“\nSpricht „Bäume“ und „Leute“ nacheinander und fragt: „Hört ihr einen Unterschied?“\nSammelt Stimmen für eu und äu. Sagt: „Die Ohren helfen hier nicht. Wir suchen einen anderen Weg.“",
+    "kinder": "Flüstern dem Partner ihre Vermutung zu.\nHorchen und sagen: „Das klingt gleich.“\nZeigen mit der Hand, wofür sie stimmen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wenn das Hören beide Schreibweisen erlaubt, entsteht die Frage nach einem anderen Werkzeug.",
+    "kommentarAp": "Alle Vermutungen sind erlaubt, sie werden nicht bewertet."
+   },
+   {
+    "phase": "Verwandtensuche: Wer gehört zu wem?",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Kind eine Karte: „Geht leise umher und sucht euren Verwandten.“\nMacht mit einem Kind vor: „Ich habe Haus. Wer hat ein Wort, das fast gleich klingt und dazu passt?“\nSagt: „Habt ihr euch gefunden, setzt euch nebeneinander.“\nHilft bei warm und wärmen durch Vorspielen.",
+    "kinder": "Stehen auf, lesen ihre Karte und suchen den Partner.\nPrüfen gemeinsam: „Gehört Häuser zu Haus?“\nSetzen sich zu zweit hin.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verwandtenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Verwandtenkarten mit Wechsel"
+     }
+    ],
+    "kommentar": "Die Bewegung trennt Sitzen und Denken. Beim Suchen vergleichen die Kinder Wortbau und Bedeutung.",
+    "kommentarAp": "Niemand wird zurückgelassen: Wer übrig ist, fragt die Lehrkraft.",
+    "auftrag": [
+     "9 Minuten",
+     "Geht leise und sucht euren Verwandten.",
+     "Allein suchen, dann zu zweit",
+     "Karte vergleichen, Lehrkraft fragen",
+     "Du sitzt neben deinem Verwandten.",
+     "Paar liest beide Wörter vor",
+     "Verwandtenpaar finden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Karten mit Einzahl und Mehrzahl, etwa Haus und Häuser."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Karten mit Wechsel der Wortart, etwa warm und wärmen, Traum und träumen."
+     }
+    ]
+   },
+   {
+    "phase": "Familienleine: Unser Tipp",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Spannt die Leine. Ruft die Paare: „Lest eure Wörter. Hängt sie nebeneinander.“\nMalt an der Tafel das a in Haus und das ä in Häuser gelb an und fragt: „Was fällt euch auf?“\nFormuliert mit den Kindern den Tipp und schreibt ihn an.\nFragt: „Passt der Tipp auch für B_ume?“",
+    "kinder": "Lesen vor und hängen die Karten mit Klammern auf.\nSehen: „Aus a wird ä.“, „Aus au wird äu.“\nSagen den Tipp mit eigenen Worten.\nAntworten: „Baum, also Bäume.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wäscheleine, 24 Wäscheklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Viele Paare nebeneinander zeigen die Regel selbst. Die Rückkehr zu B_ume löst die Anfangsfrage.",
+    "kommentarAp": "Jedes Paar darf eine Klammer setzen. Das ist schnell und für alle sichtbar."
+   },
+   {
+    "phase": "Üben: Erst fragen, dann schreiben",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus und macht an „die W_lder“ vor: „Erst der Verwandte: Wald. Dann schreibe ich ä.“\nSagt: „Sprecht zuerst den Verwandten, dann schreibt.“\nGeht herum und fragt: „Welchen Verwandten hast du gefragt?“\nZeigt am Ende die Lösung an der Tafel.",
+    "kinder": "Sprechen den Verwandten, setzen ä oder äu ein und schreiben die Wörter auf.\nVergleichen zu zweit mit dem Partner.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Frag den Verwandten"
+     }
+    ],
+    "kommentar": "Erst der Verwandte, dann der Buchstabe: So wird die Probe zur Gewohnheit, nicht das Raten.",
+    "kommentarAp": "Fertige Kinder dürfen der Nachbarin den Verwandten nennen, ohne die Lösung zu sagen.",
+    "auftrag": [
+     "8 Minuten",
+     "Sprecht den Verwandten und setzt ein.",
+     "Allein, dann Vergleich",
+     "Familienleine und Tafelbild",
+     "Alle vier Lücken in Aufgabe 1 sind gefüllt und geprüft.",
+     "Vergleich mit der Lösung an der Tafel",
+     "Blatt „Frag den Verwandten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet Aufgabe 1 und schreibt zwei Paare auf die Linien."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alles und entscheidet bei ä oder e und äu oder eu auch ohne Verwandtenvorgabe."
+     }
+    ]
+   },
+   {
+    "phase": "Merkkiste: Wer hat keinen Verwandten?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Stolperkarten nacheinander: „Bär. Sucht ein Wort mit a.“ Wartet.\nSagt nach Mädchen und Säule: „Manche Wörter haben keinen Verwandten, den wir finden können. Sie kommen in die Merkkiste.“\nLegt die Karten in eine Schachtel.",
+    "kinder": "Überlegen: „Bär … Bar? Nein, das passt nicht.“\nMerken: „Das muss ich mir merken.“\nSehen zu, wie die Karten in die Kiste wandern.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stolperkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Schachtel „Merkkiste“"
+     }
+    ],
+    "kommentar": "Die Kinder erfahren die Grenze der Strategie und bekommen dafür einen zweiten Weg.",
+    "kommentarAp": "Die Kiste darf ein Ort sein, an dem Wörter später wieder auftauchen. Das nimmt Druck."
+   },
+   {
+    "phase": "Reflexion: Welche Frage hilft?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt „Z_ne“: „Was fragst du zuerst?“\nZeigt „L_te“: „Gibt es einen Verwandten mit au?“\nSagt: „Sage einen Satz: Wenn ich nicht weiß, ob ä oder e, dann …“\nLässt mit dem Daumen zeigen, wie sicher sich die Kinder fühlen.",
+    "kinder": "Antworten: „Zahn, also Zähne.“\n„Leute hat keinen Verwandten mit au, also eu.“\nSetzen den Satz fort: „… suche ich den Verwandten.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Familienleine"
+     }
+    ],
+    "kommentar": "Der Satzanfang fasst den Weg in Kindersprache zusammen. Leute zeigt die Gegenrichtung der Regel.",
+    "kommentarAp": "Die Kinder dürfen auch „noch nicht sicher“ zeigen, das wird ernst genommen."
+   }
+  ],
+  "material": "18 Basiskarten und 6 Karten mit Wechsel der Wortart (je 1 Satz, 24 Karten)\n3 Stolperkarten, 1 Schachtel „Merkkiste“\n1 Wäscheleine, 24 Wäscheklammern\n24 Arbeitsblätter, 1 Lösungsblatt an der Tafel",
+  "notizen": "Plan B\n– Kein Platz für die Suche: Die Karten im Sitzkreis verteilen und Verwandte aufstehen lassen.\n– Zu unruhig: Jedes Paar bekommt vier Karten zum Sortieren.\nErwartete Ergebnisse\n– Aufgabe 1: Wälder, Gäste, Kämme, Läuse.\n– Aufgabe 2: Felder, Hälse, Sträuße, Leute, Freund, läuft.\nOrganisation\n– Karten in der richtigen Zahl abzählen: 9 Paare Basis und 3 Paare Erweitert sind 24 Karten. Bei weniger Kindern Paare herausnehmen, niemals nur eine Karte.\n– Leine auf Augenhöhe spannen, Stolperfallen vermeiden.",
+  "sachanalyse": "Die Verwandtenregel\n– Man schreibt ä oder äu, wenn es ein verwandtes Wort mit a oder au gibt, sonst e oder eu [[betzdroll20 76]]\n– Innerhalb derselben Wortart wie Haus und Häuser fällt das möglicherweise leichter als mit Wechsel der Wortart wie warm und wärmen [[betzdroll20 76]]\n– Äu wird statt eu geschrieben, wenn es eine Grundform mit au gibt, etwa Häuser wegen Haus [[rdrreg]]\nGrenzen\n– Für manche Wörter wie Bär oder Mädchen ist die Suche nach einem Verwandten kaum möglich [[betzdroll20 75–76]]\n– Wenige Wörter schreibt man ausnahmsweise mit äu, etwa Säule und täuschen [[rdrreg]]\nIm Schriftsystem\n– Gleiche Wortbausteine werden auch bei veränderter Lautung möglichst gleich geschrieben [[betzdroll20 73–74]]\n– Wer Beume schreibt, dem hilft in der Regel das Ableiten [[betzdroll20 161–162]]\n– Ableiten gehört neben Mitsprechen und Verlängern zu den Strategien [[lpdlsa26 17]]\n– Beim Nachdenken fragt man nach einem verwandten Wort mit a oder au, etwa länger wegen lang [[gwb 203]]",
+  "lernvoraussetzungen": "Die Kinder kennen Selbstlaute, Umlaute und Einzahl und Mehrzahl. Sie bewegen sich leise im Raum.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Einzahl und Mehrzahl bilden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Umlaute ä, äu erkennen und schreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "leise im Raum suchen und zu zweit prüfen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder schreiben Beume statt Bäume."
+    },
+    {
+     "t": "Manche Kinder entscheiden nach dem Klang."
+    },
+    {
+     "t": "Manche Kinder suchen für jedes Wort einen Verwandten, auch wenn keiner zu finden ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Einzahl-Mehrzahl-Karten für die Basis, Wortartwechsel für die Erweiterung",
+     "art": "diff"
+    },
+    {
+     "t": "Verwandten immer laut aussprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Nur Aufgabe 1 für Kinder, die noch Hilfe beim Lesen brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Karten farbig auf Karton drucken",
+     "art": "material"
+    },
+    {
+     "t": "Suchweg und Leine vorher planen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken, schneiden und nach Basis und Erweitert stapeln",
+    "tage": 2
+   },
+   {
+    "t": "Leine spannen und Klammern bereitlegen",
+    "tage": 0
+   },
+   {
+    "t": "Arbeitsblätter und Lösungsblatt kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Verwandtenkarten: Einzahl und Mehrzahl",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "das Haus"
+     },
+     {
+      "v": "die Häuser"
+     },
+     {
+      "v": "die Maus"
+     },
+     {
+      "v": "die Mäuse"
+     },
+     {
+      "v": "der Baum"
+     },
+     {
+      "v": "die Bäume"
+     },
+     {
+      "v": "der Ball"
+     },
+     {
+      "v": "die Bälle"
+     },
+     {
+      "v": "die Hand"
+     },
+     {
+      "v": "die Hände"
+     },
+     {
+      "v": "der Zahn"
+     },
+     {
+      "v": "die Zähne"
+     },
+     {
+      "v": "der Apfel"
+     },
+     {
+      "v": "die Äpfel"
+     },
+     {
+      "v": "das Glas"
+     },
+     {
+      "v": "die Gläser"
+     },
+     {
+      "v": "die Nacht"
+     },
+     {
+      "v": "die Nächte"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Verwandtenkarten: Wort wechselt",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "warm"
+     },
+     {
+      "v": "wärmen"
+     },
+     {
+      "v": "kalt"
+     },
+     {
+      "v": "die Kälte"
+     },
+     {
+      "v": "der Traum"
+     },
+     {
+      "v": "träumen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stolperkarten ohne Verwandten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der Bär"
+     },
+     {
+      "v": "das Mädchen"
+     },
+     {
+      "v": "die Säule"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild: Verwandte mit a",
+    "art": "text",
+    "text": "B_ume:  eu oder äu?\n\nUnser Tipp:\nGibt es ein verwandtes Wort mit a, dann ä.\nGibt es ein verwandtes Wort mit au, dann äu.\nSonst e oder eu.\n\nMERKKISTE (kein Verwandter zu finden):\nBär, Mädchen, Säule"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Verwandte zum Raten",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Ein Kind nennt ein Wort mit a oder au: Stadt, Kraut, Vater. Das andere sagt ein verwandtes Wort mit ä oder äu.“",
+   "kinder": "Sagen Paare: Stadt, Städte; Kraut, Kräuter; Vater, Väter.\nSchreiben ein Paar auf und unterstreichen a und ä.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Paare. Die Richtung dreht sich um: Vom Verwandten mit a zum Wort mit ä."
+  },
+  "dida": {
+   "exemplar": "Haus und Häuser stehen für die ganze Gruppe der Wörter, deren Schreibung aus der Verwandtschaft folgt. Wer hier gelernt hat, nach dem Verwandten zu fragen, hat eine Probe für viele Wörter, nicht nur für diese.",
+   "gegenwart": "Zweitklässler schreiben Häuser, Bäume, Äpfel und Hände in Geschichten und Listen. Wer sich nur auf das Ohr verlässt, schreibt hier leicht Beume oder Hende.",
+   "zukunft": "Das Fragen nach dem Stamm trägt später das Verlängern, die Wortfamilien und das Nachschlagen. Auch bei unbekannten Wörtern gehen die Kinder auf die Suche nach einem Verwandten.",
+   "struktur": "Das ä hängt am a, das äu am au. Die Verbindung läuft über den Wortstamm: Grundform und abgeleitetes Wort gehören zusammen. Wo keine Verbindung zu finden ist, gilt das Merken.",
+   "zugang": "Bäume und Leute klingen gleich und werden verschieden geschrieben. Das Kind erlebt sofort, dass das Ohr nicht reicht. Die Leine macht Familien sichtbar und anfassbar.",
+   "reduktion": "Ausgewählt sind Wörter mit deutlicher Verwandtschaft. Ausnahmen wie Eltern, Lärm oder Fremdwörter bleiben weg. Die Merkkiste nennt nur drei Fälle, damit die Regel nicht unter Ausnahmen verschwindet.",
+   "methodik": "Die Kinder finden zuerst Paare, dann erst den Tipp. So kommt die Regel aus den Wörtern. Ein Merksatz an der Tafel am Anfang würde das Suchen überflüssig machen.",
+   "diff": "Alle suchen, hängen auf, üben und befragen die Merkkiste. Basis hat Einzahl und Mehrzahl und Lücken mit vorgegebenen Verwandten. Erweitert sucht über die Wortart hinweg und entscheidet bei ä oder e und äu oder eu allein. Die Zuteilung richtet sich nach der Lesesicherheit.",
+   "schwierig": "Ein Kind paart nur nach dem Klang, etwa Maus mit Bäume: Beide Wörter laut sprechen und fragen, ob sie dasselbe meinen. Kinder nennen Bär und Bar: Die Bedeutung klären, beide haben nichts miteinander zu tun. Ein Kind schreibt Hende: Zuerst Hand sagen lassen, dann korrigieren."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Verwandtenkarten richtig Wörter mit gemeinsamem Stamm zuordnen.",
+   "Die Schülerinnen und Schüler können bei neuen Lückenwörtern richtig ä oder e und äu oder eu einsetzen.",
+   "Die Schülerinnen und Schüler können an Wörtern wie Bär und Säule mit eigenen Worten die Grenze der Verwandtensuche beschreiben.",
+   "Die Schülerinnen und Schüler können vor dem Schreiben zuverlässig den Verwandten eines Wortes nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Frag den Verwandten",
+   "s": {
+    "titel": "Frag den Verwandten",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Setze ä oder äu ein. Der Verwandte hilft dir.\nSchreibe dann zwei Paare auf die Linien.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "der Wald, die W[ä]lder · der Gast, die G[ä]ste\nder Kamm, die K[ä]mme · die Laus, die L[äu]se",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      3,
+      1,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "z": 4,
+     "lin": "2",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
+    },
+    {
+     "anw": "ä oder e? äu oder eu? Frag nach dem Verwandten.",
+     "text": "die F[e]lder · die H[ä]lse\ndie Str[äu]ße · die L[eu]te\nder Fr[eu]nd · er l[äu]ft",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      1,
+      0,
+      5,
+      4,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 2
+    }
+   ]
+  }
+ ]
+}

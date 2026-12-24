@@ -1,0 +1,607 @@
+{
+ "thema": "deutsch/maerchen",
+ "titel": "Drei Aufgaben, ein Zauberding: Wir schreiben unser eigenes Märchen",
+ "kurz": "Mit zehn Ideenzetteln planen die Kinder ein Märchen, schreiben es in ein Heft und prüfen mit drei Fingern, ob der Bau stimmt.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein eigenes Märchen mit Notlage, Aufgaben und gutem Ende planen und schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte logisch strukturieren"
+   }
+  },
+  "grobziel2": "Die Merkmale eines Märchens beim Schreiben anwenden",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
+   }
+  },
+  "kinderziel": "Ich schreibe mein eigenes Märchen mit drei Aufgaben, einem Zauberding und einem guten Ende.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel bekannter Märchen",
+     "mass": "richtig",
+     "inhalt": "die Bausteine eines Märchens",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "Notlage, drei Aufgaben und Ende",
+     "erw": "mit der Funktion jedes Bausteins"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den zehn Ideenzetteln",
+     "mass": "sinnvoll",
+     "inhalt": "Ideen zu einer Handlung",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zetteln zu Notlage, drei Aufgaben, Zauberding und Ende",
+     "erw": "mit allen Zetteln und einer Steigerung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im eigenen Märchenheft",
+     "mass": "in ganzen Sätzen",
+     "inhalt": "ein Märchen mit gutem Ende",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Satz zu Anfang, Notlage, jeder Aufgabe, Zauberding und Ende",
+     "erw": "mit einer wiederkehrenden Formel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Prüfkarte im Gespräch mit dem Partner",
+     "mass": "freundlich und begründet",
+     "inhalt": "eine Stelle des Märchens",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "indem sie eine fehlende Formel ergänzen",
+     "erw": "indem sie die Steigerung der Aufgaben verbessern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Anfänge",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest Anfang A vor, dann Anfang B.\nFragt: „Welcher Anfang gehört zu einem Märchen? Woran hört ihr das?“\nSammelt Antworten und fragt: „Was muss noch kommen, damit es ein ganzes Märchen wird?“\nNennt das Ziel: „Heute schreibt jeder ein eigenes Märchen. Am Ende steht ein Heft in unserer Leseecke.“",
+    "kinder": "Hören zu und entscheiden sich für B.\nBegründen: „Es war einmal.“, „Man weiß nicht, wann das war.“, „Ein dunkler Wald.“\nSagen: „Er muss ein Problem lösen.“, „Es muss gut ausgehen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Die zwei Anfänge"
+     }
+    ],
+    "kommentar": "Der Gegensatz macht die Märchenzeichen ohne Belehrung hörbar. Die Frage nach dem Fehlenden führt zum Bauplan.",
+    "kommentarAp": "Jede Vermutung wird aufgenommen. Die Kinder dürfen Lieblingsmärchen nennen."
+   },
+   {
+    "phase": "Bauplan: Was braucht ein Märchen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Denkt an ein bekanntes Märchen. Was war das Problem? Was musste die Figur schaffen?“\nOrdnet die Antworten an der Tafel zu Anfang, Notlage, drei Aufgaben, Hilfe und gutes Ende.\nFragt: „Warum sind die Aufgaben oft drei? Was würde passieren, wenn die letzte die leichteste wäre?“\nZeigt das Zauberding als Beispiel: Ein Ring kann nur helfen, wenn es eine Not gibt.",
+    "kinder": "Nennen Märchen und ihre Probleme.\nOrdnen ein: „Die Königstochter muss raten.“, „Es sind drei Nächte.“\nSagen: „Dann wäre es am Ende langweilig.“\nSchlagen Zauberdinge vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bauplan an der Tafel"
+     }
+    ],
+    "kommentar": "Der Bauplan ist das Werkzeug für alles Weitere. Die Steigerung geht beim eigenen Schreiben leicht verloren und wird deshalb schon hier besprochen.",
+    "kommentarAp": "Bekannte Geschichten geben Sicherheit. Unbekannte Märchen aus Familien sind willkommen."
+   },
+   {
+    "phase": "Ideen: Zehn Zettel",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an zwei Zetteln, wie knapp Stichworte sind: „Müllerjunge“, „Mühlrad kaputt“.\nTeilt den Zettelbogen aus und sagt: „Zehn Felder, eine Idee je Feld. Nur Stichworte.“\nLegt Bildkarten Ring, Feder und Schlüssel für Kinder ohne Idee bereit.\nGeht herum und fragt: „Was ist schwerer: die zweite oder die dritte Aufgabe?“",
+    "kinder": "Schreiben zu jedem Feld ein Stichwort.\nWählen bei Bedarf eine Bildkarte für das Zauberding.\nSchneiden die Felder aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zettelbogen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zauberdinge"
+     }
+    ],
+    "kommentar": "Wer erst sammelt, muss beim Schreiben nicht gleichzeitig erfinden. Die einzelnen Zettel lassen sich noch verschieben.",
+    "kommentarAp": "Keine Idee ist zu klein. Erfundene Figuren schützen, niemand muss von zu Hause erzählen.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibt je Feld eine Idee und schneidet aus.",
+     "Allein",
+     "Bauplan an der Tafel, Bildkarten",
+     "Zehn Zettel liegen ausgeschnitten auf dem Tisch.",
+     "Zettel zählen",
+     "Zettelbogen"
+    ]
+   },
+   {
+    "phase": "Ordnen und erzählen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht an den eigenen Beispielzetteln vor, wie man sie legt, und zieht den Zettel mit dem Gegner nach vorn.\nSagt: „Legt eure Zettel in die Reihenfolge. Nicht brauchbare legt ihr zur Seite.“\nLässt erzählen: „Erzähle deinem Partner das Märchen in drei Minuten. Der Partner fragt nach.“",
+    "kinder": "Legen und verschieben die Zettel, sortieren Überzähliges weg.\nErzählen dem Partner an der Zettelreihe entlang.\nDer Partner fragt: „Warum muss er das tun?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ausgeschnittene Zettel"
+     }
+    ],
+    "kommentar": "Das mündliche Erzählen vor dem Schreiben bringt Lücken und Widersprüche ans Licht, die sich auf Zetteln leicht ändern lassen.",
+    "kommentarAp": "Zuhören ist eine eigene Aufgabe. Die Fragen des Partners sind Hilfe, keine Kritik.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt die Zettel und erzählt an ihnen entlang.",
+     "Allein, dann zu zweit",
+     "Bauplan an der Tafel",
+     "Beide haben erzählt.",
+     "Partner fragt nach",
+     "Reihenfolge und Erzählen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Drei Aufgaben",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Erste Aufgabe: Schleicht durch den Wald.“ Danach: „Zweite Aufgabe: Klettert auf den Turm.“ Zuletzt: „Dritte Aufgabe: Tragt den schweren Stein.“",
+    "kinder": "Spielen die Aufgaben mit Bewegungen am Platz und merken, dass jede schwerer wird.",
+    "medien": [],
+    "kommentar": "Die Pause hält die Steigerung als Körpererfahrung fest, bevor geschrieben wird.",
+    "kommentarAp": "Kurzes Lachen und Lockern zwischen zwei Sitzphasen."
+   },
+   {
+    "phase": "Schreiben: Mein Märchenheft",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt die gefalteten Hefte und sagt: „Schreibt in ganzen Sätzen. Die Zettel liegen neben euch.“\nZeigt die Anfangs- und die Schlussformel an der Tafel.\nSetzt sich zu Kindern, die stocken, und fragt: „Was passiert auf dem nächsten Zettel?“\nSagt fünf Minuten vor Schluss: „Jetzt kommt das Ende.“",
+    "kinder": "Schreiben Satz für Satz an den Zetteln entlang und beginnen mit „Es war einmal“.\nSchließen mit einer Schlussformel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bauplan"
+     },
+     {
+      "typ": "frei",
+      "name": "gefaltete Märchenhefte"
+     }
+    ],
+    "kommentar": "Die Zettelreihe entlastet das Gedächtnis. So bleibt die Kraft für das Formulieren.",
+    "kommentarAp": "Stille Schreibzeit, die Lehrkraft lobt gelungene Sätze leise am Platz.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibt die Zettel als Märchen auf.",
+     "Allein",
+     "Satzanfänge, Bauplan, Wörterbuch",
+     "Anfang, Notlage, Aufgaben, Hilfe und Ende stehen im Heft.",
+     "Mit den Zetteln abgleichen",
+     "Märchenheft"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt mit den Satzanfängen je einen Satz zu Anfang, Notlage, jeder der drei Aufgaben, Zauberding und Ende. Wer fertig ist, ergänzt zu einer Aufgabe einen zweiten Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut eine Formel ein, die bei jeder Aufgabe wiederkehrt, etwa: „Und wieder rief er: Ring, hilf mir!“"
+     }
+    ]
+   },
+   {
+    "phase": "Prüfen und überarbeiten",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest ein eigenes kurzes Beispiel mit zwei Fehlern vor und prüft mit drei Fingern.\nSagt: „Lest eure Märchen vor. Der Zuhörer prüft mit drei Fingern und sagt zu einem Punkt, was gut ist und was noch fehlt.“\nSagt: „Verbessert eine Stelle. Ein Strich durch das Alte reicht.“",
+    "kinder": "Lesen dem Partner vor.\nHören zu und zählen mit den Fingern.\nSagen: „Die dritte Aufgabe ist leichter. Mach sie schwerer.“\nVerbessern eine Stelle. Wer fertig ist, gestaltet das Titelblatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüfkarte: Drei Finger"
+     }
+    ],
+    "kommentar": "Drei feste Fragen machen die Rückmeldung konkret. Überarbeitet wird genau eine Stelle, damit die Arbeit nicht erdrückt.",
+    "kommentarAp": "Eine gute Sache zuerst, dann der Wunsch. So bleibt die Rückmeldung freundlich.",
+    "auftrag": [
+     "14 Minuten",
+     "Lest vor, prüft mit drei Fingern und verbessert eine Stelle.",
+     "Zu zweit",
+     "Prüfkarte",
+     "Jedes Heft hat eine überarbeitete Stelle.",
+     "Drei Finger beim zweiten Lesen",
+     "Märchenheft prüfen"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was macht unsere Märchen aus?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest mit Zustimmung ein Märchen eines Kindes vor oder lässt es lesen.\nFragt: „Welche Teile des Bauplans habt ihr gehört? Welche Aufgabe war die schwerste?“\nLegt die Hefte in die Leseecke und fragt: „Was hat euch beim Überarbeiten geholfen?“",
+    "kinder": "Hören zu und nennen Notlage, Aufgaben, Hilfe, Ende.\nSagen: „Die Zettel haben geholfen.“, „Mein Partner hat die fehlende Aufgabe gemerkt.“\nLegen ihre Hefte in die Leseecke.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Leseecke, ein Märchenheft"
+     }
+    ],
+    "kommentar": "Am Vorbild wird der Bauplan noch einmal hörbar. Die Leseecke gibt dem Schreiben einen Zweck.",
+    "kommentarAp": "Wer nicht vorlesen möchte, darf die Lehrkraft lesen lassen oder verzichten."
+   }
+  ],
+  "material": "24 Zettelbögen, 24 Scheren\n24 Märchenhefte aus je 2 linierten A4-Blättern (Lineatur 3)\n3 Sätze Bildkarten Zauberdinge\n12 Prüfkarten\n6 Blätter mit den Satzanfängen, Buntstifte\nTafel mit Bauplan, Wörterbücher",
+  "notizen": "Plan B\n– Zeit knapp: Überarbeiten und Titelbild in der nächsten Stunde.\n– Keine Idee: Vorschläge an die Tafel, etwa Müllerjunge, Königin, Hirtin und Brunnen, Berg, Wald.\nErwartete Ergebnisse\n– Ein Märchen mit Anfangsformel, Notlage, drei steigenden Aufgaben, Zauberhilfe und gutem Ende. Längen sehr verschieden.\nOrganisation\n– Hefte vorher falten und zweimal heften. Zettelbögen auf dünnem Karton drucken. Stifte zum Titelbild erst am Ende.\n– Bei Gewalt in Geschichten freundlich umlenken: Der Gegner darf besiegt oder verwandelt werden.",
+  "sachanalyse": "Bau des Märchens\n– Ausgangspunkt ist eine Notlage, etwa ein gebrochenes Tabu, die am Ende gelöst wird [[kjmmae]]\n– Die Handlung läuft oft im Zweier- oder Dreierrhythmus [[kjmmae]]\n– Die schwierigen Aufgaben sind meistens drei [[khm 23]]\n– Ort und Zeit bleiben unbestimmt [[kjmmae]]\n– Manche Märchen beginnen und enden mit festen Formeln wie „Es war einmal“ [[khm 23]]\n– Zahlen wie drei und sieben spielen eine wichtige Rolle [[lhmae]]\nSelbst erzählen\n– Ein wiederkehrender Dreischritt und feste Formeln machen Märchen auch ohne Schrift gut verarbeitbar [[abraham08 22]]\n– Die Zettel-Methode: je eine Idee auf zehn Feldern, ausschneiden, ordnen, dann in ganzen Sätzen schreiben [[khm 32]]\n– In einer ostdeutschen Erhebung der 1980er Jahre mit über 1000 erzählten Kindermärchen waren zwei Urmuster deutlich erkennbar, spätere westdeutsche Texte ergaben ein anderes Bild [[richter05 114–115]]\n– Märchen erzählen von Wünschen, Ängsten und dem Vertrauen in die eigene Kraft [[richter05 115–116]]\n– Am Schulanfang knüpft das Erzählen an die vertraute Mündlichkeit an [[wardetzky09 320–321]]\nSprache\n– An altertümlichen Wörtern erleben Kinder, dass Literatur eine Geschichte hat [[spin06ll 8]]",
+  "lernvoraussetzungen": "Die Kinder kennen mehrere Märchen und einige Merkmale. Sie schreiben kurze Texte in ganzen Sätzen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Märchenmerkmale an Beispielen nennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Stichwörter notieren und ganze Sätze schreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zuhören und freundlich rückmelden",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Nacherzählen wird die Dreierstruktur vergessen."
+    },
+    {
+     "t": "Manche Kinder lassen das Zauberding sofort alles lösen."
+    },
+    {
+     "t": "Manche Kinder erzählen ihre Geschichte wie ein Erlebnis mit Uhrzeit und Namen aus der Stadt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Zettel und Satzanfänge für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Wiederholungsformel für schnelle Schreiber",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge und Wörterbuch bereitlegen",
+     "art": "sprache"
+    },
+    {
+     "t": "Hefte und Zettelbogen vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zettelbögen auf dünnen Karton drucken, Bildkarten und Prüfkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "24 Märchenhefte aus liniertem Papier falten und heften, Satzanfänge für die Basis 6-mal ausdrucken",
+    "tage": 1
+   },
+   {
+    "t": "Ein kurzes Beispielmärchen mit zwei Fehlern zum Vormachen aufschreiben",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Zauberdinge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Ring",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='38' r='18'/><circle cx='32' cy='38' r='12'/><path d='M26 20l-4-9 10-6 10 6-4 9z'/></svg>"
+     },
+     {
+      "v": "Feder",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 56C14 30 30 8 54 8c2 22-14 40-36 40'/><path d='M10 56L44 20'/><path d='M22 44l-2-12M30 36l-2-12M38 28v-10M24 42l14 0M32 34l14 0'/></svg>"
+     },
+     {
+      "v": "Schlüssel",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='18' cy='32' r='12'/><circle cx='18' cy='32' r='4'/><path d='M30 32h28M46 32v12M56 32v10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Die zwei Anfänge",
+    "art": "text",
+    "text": "ANFANG A\nAm Dienstag um 8 Uhr stieg Paul in Erfurt in die Straßenbahn. Er wollte zum Zahnarzt.\n\nANFANG B\nEs war einmal ein armer Müllerjunge, der lebte am Rand eines dunklen Waldes. Eines Tages fand er sein Haus leer."
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge für die Basis",
+    "art": "text",
+    "text": "Es war einmal …\nEines Tages …\nDa sagte …\nZuerst musste … \nDann sollte …\nZum Schluss musste …\nDa half …\nUnd wenn sie nicht gestorben sind, dann leben sie noch heute."
+   },
+   {
+    "id": "k4",
+    "name": "Prüfkarte: Drei Finger",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1. Finger: Ist jede Aufgabe schwerer als die davor?\n2. Finger: Hilft das Zauberding erst nach der Not?\n3. Finger: Sind Anfang und Schluss da, und geht es gut aus?"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Bauplan an der Tafel",
+    "art": "text",
+    "text": "1. ANFANG: Es war einmal … (Wo und wann bleibt ungenau)\n2. NOTLAGE: Etwas fehlt oder geht schief.\n3. DREI AUFGABEN: jede schwerer als die davor\n4. HILFE: ein Zauberding oder ein Helfer\n5. GUTES ENDE mit Schlussformel"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Märchenklang",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Macht aus einem Alltagssatz einen Märchensatz: ‚Gestern ging Max in den Supermarkt.‘“\nSammelt zwei Lösungen an der Tafel.",
+   "kinder": "Tauschen Ort, Zeit und Wörter: „Es war einmal ein Junge, der zog in den großen Wald.“\nLesen ihren Satz dem Partner mit Märchenstimme vor.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die früh fertig sind. Die Kinder erproben bewusst, welche Wörter den Märchenton erzeugen."
+  },
+  "dida": {
+   "exemplar": "Ein selbst geschriebenes Märchen zeigt, wie Geschichten gebaut sind: Eine Not verlangt Taten, und die Taten werden schwerer. Wer diesen Bau einmal nutzt, hat ein Muster für jede Erzählung.",
+   "gegenwart": "Drittklässler erfinden gern Figuren mit Zauberkräften und kennen Märchen aus Büchern und Filmen. Eigene Geschichten aufzuschreiben verlangt mehr als Einfälle: Die Handlung braucht eine Ordnung und ein Ende, das die Not löst.",
+   "zukunft": "Planen, Ordnen und Überarbeiten an Zetteln ist eine Vorstufe zum Schreibplan. Die Steigerung bis zum Höhepunkt kehrt in Erlebniserzählungen wieder.",
+   "struktur": "Die Notlage gibt den Anlass, die drei Aufgaben geben die Folge, die Hilfe macht den Sieg möglich und das gute Ende löst die Not. Fehlt ein Teil, stimmt die Geschichte nicht.",
+   "zugang": "Zwei Anfänge, ein Alltagssatz und ein Märchensatz, machen den Ton der Gattung hörbar. Die Zettel machen die Handlung anfassbar, man kann sie verschieben.",
+   "reduktion": "Gewählt ist das Zaubermärchen mit drei Aufgaben. Kunstmärchen, mehrere Handlungsstränge und die Frage, ob es gerecht zugeht, bleiben weg. Ein Märchen darf auch anders gebaut sein, die drei Aufgaben sind eine häufige, keine einzige Form.",
+   "methodik": "Erst Bauplan, dann Stichwortzettel, dann mündliches Erzählen, dann Schreiben. Jeder Schritt entlastet den nächsten. Sofort mit dem Schreiben zu beginnen würde die Ideensuche und die Sprache gleichzeitig verlangen.",
+   "diff": "Alle planen nach demselben Bauplan und schreiben. Basis schreibt mit Satzanfängen je einen Satz zu jeder Station des Bauplans. Erweitert baut eine wiederkehrende Formel ein. Wer beim Erzählen stockt, bekommt die Satzanfänge, wer flüssig erzählt, die Formel.",
+   "schwierig": "Die Aufgaben sind gleich schwer: Der Partner zählt mit drei Fingern und fragt, welche am schwersten ist. Das Zauberding löst alles sofort: Zuerst muss die Not größer werden. Ein Kind schreibt nichts: Zwei Zettel werden gemeinsam erzählt, die Lehrkraft schreibt den ersten Satz mit."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Beispiel bekannter Märchen richtig die Bausteine eines Märchens nennen.",
+   "Die Schülerinnen und Schüler können mit den zehn Ideenzetteln sinnvoll Ideen zu einer Handlung ordnen.",
+   "Die Schülerinnen und Schüler können im eigenen Märchenheft in ganzen Sätzen ein Märchen mit gutem Ende schreiben.",
+   "Die Schülerinnen und Schüler können mit der Prüfkarte im Gespräch mit dem Partner freundlich und begründet eine Stelle des Märchens überarbeiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zettelbogen: Ideen für mein Märchen",
+   "s": {
+    "titel": "Zettelbogen: Ideen für mein Märchen",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe in jedes Feld **eine** Idee in Stichworten.\nSchneide die Felder aus. Lege sie in eine Reihenfolge.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "1 Held oder Heldin",
+       "2 Notlage"
+      ],
+      [
+       "3 Ort",
+       "4 Zauberding"
+      ],
+      [
+       "5 erste Aufgabe (leicht)",
+       "6 zweite Aufgabe (schwerer)"
+      ],
+      [
+       "7 dritte Aufgabe (am schwersten)",
+       "8 Helfer oder Helferin"
+      ],
+      [
+       "9 Gegner oder Gegnerin",
+       "10 gutes Ende"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 38,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    }
+   ]
+  }
+ ]
+}

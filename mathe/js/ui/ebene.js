@@ -121,16 +121,40 @@ export class Plane {
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
     const steps = Math.max(400, Math.round(w * 1.5));
     ctx.beginPath();
-    let pen = false, prev = null;
+    let pen = false, prev = null, altX = null, altY = NaN;
+    const gut = (y) => Number.isFinite(y) && Math.abs(y) <= 1e9;
+    const zeichne = (x, y) => {
+      const Y = Math.max(-h, Math.min(2 * h, this.py(y)));
+      pen ? ctx.lineTo(this.px(x), Y) : ctx.moveTo(this.px(x), Y);
+      pen = true; prev = this.py(y);
+    };
+    // bis an den Rand des Definitionsbereichs zeichnen (ln, Wurzel)
+    const rand = (innen, aussen) => {
+      for (let k = 0; k < 30; k++) { const m = (innen + aussen) / 2; if (gut(fn(m))) innen = m; else aussen = m; }
+      return innen;
+    };
+    // Sprung oder Polstelle zwischen zwei Stellen? Dann nicht verbinden.
+    const sprung = (a, b, ya, yb) => {
+      const start = Math.abs(yb - ya);
+      for (let k = 0; k < 14; k++) {
+        const m = (a + b) / 2, ym = fn(m);
+        if (!gut(ym)) return true;
+        if (Math.abs(ym - ya) > Math.abs(yb - ym)) { b = m; yb = ym; } else { a = m; ya = ym; }
+      }
+      return Math.abs(yb - ya) > start * 0.4;
+    };
     for (let i = 0; i <= steps; i++) {
       const x = v.xMin + (i / steps) * (v.xMax - v.xMin);
       const y = fn(x);
-      if (!Number.isFinite(y) || Math.abs(y) > 1e5) { pen = false; prev = null; continue; }
-      const X = this.px(x), Y = this.py(y);
-      if (prev !== null && Math.abs(Y - prev) > h * 1.5) pen = false;
-      const Yc = Math.max(-h, Math.min(2 * h, Y));
-      pen ? ctx.lineTo(X, Yc) : ctx.moveTo(X, Yc);
-      pen = true; prev = Y;
+      if (!gut(y)) {
+        if (pen) { const r = rand(altX, x); zeichne(r, fn(r)); }
+        pen = false; prev = null; altX = x; altY = y;
+        continue;
+      }
+      if (!pen && altX !== null && !gut(altY)) { const r = rand(x, altX); zeichne(r, fn(r)); }
+      if (pen && Math.abs(this.py(y) - prev) > 8 && sprung(altX, x, altY, y)) pen = false;
+      zeichne(x, y);
+      altX = x; altY = y;
     }
     ctx.stroke();
     ctx.restore();

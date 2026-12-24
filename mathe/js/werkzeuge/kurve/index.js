@@ -3,8 +3,7 @@
 import { Bruch } from '../../core/bruch.js';
 import { Polynom } from '../../core/polynom.js';
 import { Zahl } from '../../core/zahl.js';
-import { loesePolynom } from '../../core/loesen.js';
-import { dezTex, schritteHtml, grafikSvg } from '../gemeinsam.js';
+import { dezTex, schritteHtml, grafikSvg, reelleNullstellen, ohneKopf, esc } from '../gemeinsam.js';
 import { poly } from '../terme/index.js';
 import { formel } from '../../ui/formel.js';
 import { icon } from '../../ui/icons.js';
@@ -24,21 +23,16 @@ const istExakt = (x) => x instanceof Zahl;
 const wertTex = (x) => (istExakt(x) ? x.tex() : `\\approx ${dezTex(x.wert, 3)}`);
 const nah = (x) => (istExakt(x) ? x.wert : x.wert);
 
-function loesungen(p) {
-  if (p.grad < 1) return [];
-  const r = loesePolynom(p);
-  return r.loesungen;
-}
-
 // Nullstellen mit Vielfachheit bestimmen (über Ableitungen)
 function vielfachheit(p, x) {
   let m = 0, q = p;
-  while (q.grad >= 0 && Math.abs(q.wert(x.wert)) < 1e-8 && m < 10) { m++; q = q.ableitung(); if (q.k.length === 1 && q.k[0].null) break; }
+  const null0 = (r) => Math.abs(r.wert(x.wert)) <= 1e-9 * Math.max(1, r.k.reduce((s, c, i) => s + Math.abs(c.wert * x.wert ** i), 0));
+  while (q.grad >= 0 && null0(q) && m < 10) { m++; q = q.ableitung(); if (q.k.length === 1 && q.k[0].null) break; }
   return m;
 }
 
 export function diskutiere(rohF) {
-  const { p: f } = poly(rohF);
+  const { p: f } = poly(ohneKopf(rohF));
   if (f.grad < 1) throw new Error('Die Funktion ist konstant – es gibt nichts zu diskutieren.');
   if (f.grad > 6) throw new Error('Der Grad ist zu groß (höchstens 6).');
   const f1 = f.ableitung(), f2 = f1.ableitung(), f3 = f2.ableitung();
@@ -60,7 +54,7 @@ export function diskutiere(rohF) {
   const y0 = f.koef(0);
   schritte.push({ titel: 'Schnittpunkt mit der y-Achse', tex: `f(0) = ${y0.tex()} \\Rightarrow S_y(0\\mid ${y0.tex()})` });
   // 5 Nullstellen
-  const nst = loesungen(f);
+  const nst = reelleNullstellen(f);
   const nstInfo = nst.map((x) => ({ x, m: vielfach(f, x) }));
   function vielfach(pp, x) { return vielfachheit(pp, x); }
   schritte.push({
@@ -70,7 +64,7 @@ export function diskutiere(rohF) {
   });
   kenn.nst = nstInfo;
   // 6 Extrema
-  const ext = loesungen(f1);
+  const ext = reelleNullstellen(f1);
   const extremen = [];
   const extTexte = [];
   ext.forEach((x, i) => {
@@ -97,13 +91,13 @@ export function diskutiere(rohF) {
     const a2tex = istExakt(x) ? werteAus(f2, x).tex() : dezTex(f2.wert(x.wert), 3);
     schritte.push({
       titel: `${e.art} bei x ${istExakt(x) ? '=' : '≈'} ${istExakt(x) ? x.text() : dezTex(x.wert, 3).replace('{,}', ',')}`,
-      text: e.art === 'Sattelpunkt' ? `$f''(x_E) = 0$ und $f'$ wechselt das Vorzeichen nicht → Sattelpunkt (waagerechte Tangente).` : `$f''(x_E) = ${a2tex}$ ${e.a2 < 0 ? '$< 0$' : '$> 0$'} → ${e.art}.`,
+      text: e.art === 'Sattelpunkt' ? `$f''(x_E) = 0$ und $f'$ wechselt das Vorzeichen nicht → Sattelpunkt (waagerechte Tangente).` : e.a2 === 0 ? `$f''(x_E) = 0$, darum hilft die zweite Ableitung nicht. $f'$ wechselt dort das Vorzeichen von ${e.art === 'Hochpunkt' ? 'Plus nach Minus' : 'Minus nach Plus'} → ${e.art}.` : `$f''(x_E) = ${a2tex}$ ${e.a2 < 0 ? '$< 0$' : '$> 0$'} → ${e.art}.`,
       tex: `${e.art === 'Hochpunkt' ? 'H' : e.art === 'Tiefpunkt' ? 'T' : 'S'}\\left(${wertTex(x)} \\mid ${wertTex(e.y)}\\right)`,
     });
   });
   kenn.extrema = extremen;
   // 7 Wendepunkte
-  const wp = f2.grad >= 1 ? loesungen(f2) : [];
+  const wp = reelleNullstellen(f2);
   const wendepunkte = [];
   wp.forEach((x) => {
     const xv = nah(x);
@@ -122,6 +116,9 @@ export function diskutiere(rohF) {
     const d3 = istExakt(w.x) ? werteAus(f3, w.x).tex() : dezTex(f3.wert(w.x.wert), 3);
     schritte.push({ titel: `Wendepunkt bei x ${istExakt(w.x) ? '=' : '≈'} ${istExakt(w.x) ? w.x.text() : dezTex(w.x.wert, 3).replace('{,}', ',')}`, text: w.vzw ? `$f'''(x_W) = 0$, aber $f''$ wechselt dort das Vorzeichen → Wendepunkt. Steigung dort: $f'(x_W) = ${w.steig.tex()}$.` : `$f'''(x_W) = ${d3} \\neq 0$ → Wendepunkt. Steigung dort: $f'(x_W) = ${w.steig.tex()}$.`, tex: `W\\left(${wertTex(w.x)} \\mid ${wertTex(w.y)}\\right)` });
   });
+  if (wp.length > wendepunkte.length) {
+    schritte.push({ titel: wendepunkte.length ? 'Kein weiterer Wendepunkt' : 'Kein Wendepunkt', text: `${wendepunkte.length ? 'An den übrigen Stellen' : 'An den Stellen'} mit $f''(x) = 0$ wechselt $f''$ das Vorzeichen nicht. Dort liegt kein Wendepunkt.` });
+  }
   kenn.wende = wendepunkte;
   // 8 Monotonie / Krümmung kurz
   const krit = [...extremen.map((e) => e.x.wert)].sort((a, b) => a - b);
@@ -178,6 +175,7 @@ export function kurveWerkzeug(huelle, { speicher, sichern }) {
   </section>`;
   const ein = huelle.querySelector('#kf'), weg = huelle.querySelector('#kWeg');
   const rechneNeu = () => {
+    sichern();
     ein.classList.remove('fehler');
     try {
       const r = diskutiere(z.f);
@@ -193,9 +191,8 @@ export function kurveWerkzeug(huelle, { speicher, sichern }) {
       weg.innerHTML = `<div class="rw-bild">${bildVon(r)}</div>${zusammen}${schritteHtml(r.schritte)}`;
     } catch (e) {
       ein.classList.add('fehler');
-      weg.innerHTML = `<p class="rw-leer">${e.message}</p>`;
+      weg.innerHTML = `<p class="rw-leer">${esc(e.message)}</p>`;
     }
-    sichern();
   };
   const fuelle = () => { ein.value = z.f; rechneNeu(); };
   ein.addEventListener('input', () => { z.f = ein.value; rechneNeu(); });

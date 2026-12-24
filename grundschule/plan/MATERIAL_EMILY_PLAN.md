@@ -357,6 +357,18 @@ Vorgabe von Moritz: nur wirklich Gutes. Übernommen sind Ideen, neu gebaut, kein
 
 **Eingebaut:** Kettenspiel „Ich habe, wer hat?“, Lese-Logical, Futoshiki, Rechen- und Lesespaziergang, Tagbogen der Sonne, Mülltagebuch (Beobachtungsbogen), Avenida und Sinne-Gedicht (Schreibplan), Klassenleben „Klassenämter an der Wand“ und „Gemeinsam in den Tag“, Sachinfo „Wenn Lesen und Schreiben schwerfallen“ (Reber 2023).
 
-**Bewusst nicht:** Cinquain (gleiche Übung wie Elfchen und Haiku), Helferkinder-Schilder (nur Deko), „Ein Kind leitet den Morgenkreis“ (keine Quelle), Bilder sortieren nach Beschreibung (ähnlich wie „Rücken an Rücken“), Experimentekartei (Bild-PDF, 112 MB, nicht gelesen).
+**Bewusst nicht:** Cinquain (gleiche Übung wie Elfchen und Haiku), Helferkinder-Schilder (nur Deko), „Ein Kind leitet den Morgenkreis“ (keine Quelle), Bilder sortieren nach Beschreibung (ähnlich wie „Rücken an Rücken“).
 
 **Fachtexte, bewusst nicht:** Mesch 2021 (Klasse 7–8, Treppentexte sind schon drin), Bangel 2022 (Klasse 5), Spiegel 2014 und Rasch 2007 (Scans ohne lesbaren Text, nicht gelesen), Künzli/Bertschy 2008 (allgemein, für die ganze Schulzeit), Schockemöhle/Stein 2015 (nachhaltige Ernährung ist schon belegt drin), Lipowsky/Hess 2019 (gute Unterrichtstheorie, gehört ins Referendariat).
+
+## 12. Experimentekartei Sachunterricht (24.12.2026)
+
+40 Karten (IdeenKompass), alle gelesen. Die Karten nennen nur Ablauf und Material, keine Erklärungen und keine Klassenstufe. Übernommen sind nur Ideen, neu geschrieben und mit freien Quellen belegt; keine Texte, Bilder oder Seiten.
+
+**Eingebaut:** Die durstige Blume (23) und Der Weg zum Licht (34) in „Pflanzen – Aufbau und Wachstum“, Das Geheimnis des schwarzen Filzstifts (8) in „Materialien“, Wandernde Farben (20) in „Wasser“, Luftballonrakete (16) in „Luft“ (vorher nur ein Stichwort).
+
+**Schon in der App (als Versuch, Idee, Station oder Beispielstunde):** 1, 3–7, 9–15, 18, 19, 22, 26–28, 30, 31, 33, 35–40.
+
+**Bewusst nicht:** Gesichtsfeld (2, keine freie Quelle mit Anleitung gefunden), Kartoffelbatterie (17, laut Karte unzuverlässig), Regenbogen im Glas (21, Dichte zeigt das schwimmende Ei einfacher), Ball im Luftstrom (29, Föhn, Erklärung zu schwer).
+
+**Eigenes Thema „Licht und Schatten“:** Für Licht und Schatten (24), Spiegel (25), Münze und Lichtbrechung (32) fehlte ein Thema, obwohl es im Thüringer Lehrplan 2026 steht (th26-s-8). Es ist jetzt da (`inhalte/sachunterricht/licht-schatten.md`), mit neu geschriebenen und frei belegten Versuchen, eigenen Zeichnungen und fünf Beispielstunden.

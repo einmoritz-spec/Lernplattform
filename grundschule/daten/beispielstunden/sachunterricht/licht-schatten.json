@@ -1,0 +1,630 @@
+{
+ "thema": "sachunterricht/licht-schatten",
+ "titel": "Schattenrätsel: Was braucht ein Schatten?",
+ "kurz": "Die Kinder raten Schatten am Tuch, lassen beim Forschen Licht, Ding oder Fläche weg und finden heraus, auf welcher Seite der Schatten liegt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, was ein Schatten braucht und auf welcher Seite er liegt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Licht und Schatten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was ein Schatten braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Schattenrätsel am Tuch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zum Gegenstand hinter dem Schatten",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf einen der Gegenstände vom Tisch",
+     "erw": "mit einer Begründung zum Umriss, etwa „Ich sehe den Henkel.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Taschenlampe, Gegenstand und weißem Blatt zu zweit",
+     "mass": "sorgsam",
+     "inhalt": "das Weglassen von Licht, Gegenstand und Blatt",
+     "op": "erproben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Schritt für Schritt mit den drei Forscherkarten",
+     "erw": "mit der zusätzlichen Frage, wohin der Schatten ohne Blatt fällt"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der drei Bildkarten",
+     "mass": "richtig",
+     "inhalt": "die drei Dinge, die ein Schatten braucht,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Karten und die echten Dinge",
+     "erw": "in einem Satz mit „Ein Schatten braucht …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Aufbau mit der Lampe und auf dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "die Seite, auf der der Schatten liegt,",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "bei einer Lampe und einem Gegenstand mit Nachstellen am Tisch",
+     "erw": "beim Rückschluss vom Schatten auf den Platz der Lampe"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Licht und Schatten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Schattenrätsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Dunkelt den Raum etwas ab. Steht verdeckt hinter dem gespannten Tuch: Die Lampe leuchtet von hinten, die Kinder sitzen vorn. Hält nacheinander Schere, Tasse und Schlüssel zwischen Lampe und Tuch.\nFragt: „Was ist das? Woran siehst du das?“\nZeigt nach jeder Vermutung den Gegenstand.\nHält zuletzt die Tasse so, dass der Henkel nach hinten zeigt: „Und jetzt?“\nFragt: „Was ist das Dunkle auf dem Tuch? Was braucht es, damit man es sieht?“",
+    "kinder": "Raten und zeigen, was sie erkannt haben, etwa „Eine Schere, ich sehe die zwei Ringe.“\nMerken, dass die gedrehte Tasse schwer zu erraten ist.\nSagen „Das ist ein Schatten“ und vermuten: „Eine Lampe“, „Das Ding“, „Es muss dunkel sein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 weißes Bettlaken, gespannt"
+     },
+     {
+      "typ": "frei",
+      "name": "1 helle Lampe oder starke Taschenlampe"
+     },
+     {
+      "typ": "frei",
+      "name": "Schere, Tasse, Schlüssel, Kuscheltier in einer Kiste"
+     }
+    ],
+    "kommentar": "Das Rätsel stellt die Frage nach dem Schatten, ohne sie vorwegzunehmen. Die gedrehte Tasse zeigt, dass ein Schatten nur den Umriss hat."
+   },
+   {
+    "phase": "Vermuten und Auftrag",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt das Ziel: „Heute finden wir heraus, was ein Schatten braucht.“\nSammelt Vermutungen und malt sie als kleine Bilder an die Tafel.\nZeigt am Tisch: Lampe an, Radiergummi aufs Blatt. „Gleich lasst ihr immer eine Sache weg.“\nZeigt die Forscherkarten und spricht die Regel: „Die Lampe leuchtet nie in Augen. Niemand schaut in die Sonne.“",
+    "kinder": "Nennen Vermutungen.\nSprechen die Regel nach.\nZeigen an den Forscherkarten, was sie zuerst weglassen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe, 1 Radiergummi, 1 weißes Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherkarten"
+     }
+    ],
+    "kommentar": "Die Vermutungen bleiben an der Tafel stehen, damit die Kinder sie gleich prüfen können. Vormachen ersetzt den gelesenen Auftrag."
+   },
+   {
+    "phase": "Forschen: Immer eine Sache weg",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Verteilt Lampe, Gegenstand, Blatt und Karten und lässt zuerst einen Schatten erzeugen.\nGeht herum und fragt: „Was ist weg? Siehst du noch einen Schatten?“\nFragt bei „Ohne Blatt“: „Schau genau: Wo ist der Schatten jetzt?“\nFragt nach dem dritten Versuch: „Halte die Lampe auf die andere Seite. Wohin geht der Schatten?“",
+    "kinder": "Machen mit Lampe und Gegenstand einen Schatten auf das Blatt.\nLegen eine Forscherkarte hin, lassen diese Sache weg und schauen.\nStellen fest: Ohne Licht und ohne Ding ist kein Schatten auf dem Blatt. Ohne Blatt liegt er auf dem Tisch oder an der Wand.\nHalten die Lampe von links, von rechts und von vorn und zeigen mit dem Finger auf den Schatten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Taschenlampe, 1 Gegenstand, 1 weißes Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Weglassen erfahren die Kinder selbst, wovon der Schatten abhängt. Das Wechseln der Lampenseite bereitet die Regel zur Seite vor.",
+    "auftrag": [
+     "11 Minuten",
+     "Macht einen Schatten. Lasst dann immer eine Sache weg und schaut.",
+     "Zu zweit: Ein Kind hält die Lampe, eines den Gegenstand, nach jeder Karte tauschen.",
+     "Forscherkarten, Lehrkraft",
+     "Fertig, wenn alle drei Karten ausprobiert sind und die Lampe auf zwei Seiten war.",
+     "Zeigt der Lehrkraft, wohin der Schatten geht.",
+     "Versuch mit Taschenlampe und weißem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Probiert die drei Forscherkarten mit dem Radiergummi und wechselt die Lampe von links nach rechts."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht ohne Blatt, wo der Schatten nun liegt, und stellt danach zwei Gegenstände so auf, dass beide Schatten sichtbar sind."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Drei Karten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was war weg, als kein Schatten da war?“ und hängt zu jeder Antwort eine Bildkarte auf: Licht, Ding, Fläche.\nKlärt das Blatt: „Und warum war ohne Blatt doch ein Schatten da?“\nStellt Lampe und Tasse vor alle und fragt: „Zeig, wohin der Schatten fällt, bevor ich anschalte.“\nSchaltet an, dann stellt sie die Lampe um.\nSpricht mit allen: „Der Schatten liegt auf der anderen Seite vom Licht.“",
+    "kinder": "Nennen die drei Dinge und zeigen die passende Karte.\nErklären: „Der Tisch hat den Schatten aufgefangen. Der ist auch eine Fläche.“\nZeigen mit dem Arm auf die Stelle, prüfen beim Anschalten und sprechen den Satz mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Licht, Ding, Fläche"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe, 1 Tasse, 1 großes weißes Papier"
+     }
+    ],
+    "kommentar": "Die drei Karten verdichten viele Beobachtungen auf drei Begriffe. Erst zeigen, dann anschalten: So muss jedes Kind sich bei der Seite festlegen."
+   },
+   {
+    "phase": "Üben auf dem Blatt",
+    "min": 7,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest die drei Aufträge vor und zeigt bei jedem auf das Bild.\nSagt: „Alle beginnen mit einem Stern. Wer fertig ist, macht zwei und dann drei Sterne.“\nLegt eine Lampe für Kinder bereit, die eine Seite nachprüfen wollen.\nFragt bei Aufgabe 3: „Wohin fällt der Schatten? Wo muss dann die Lampe stehen?“",
+    "kinder": "Finden das Bild, in dem ein Schatten fehlt.\nMalen den Schatten auf der richtigen Seite dunkel an.\nMalen die Lampe dorthin, wo sie stehen muss, und erklären es dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe zum Nachprüfen, Bleistifte"
+     }
+    ],
+    "kommentar": "Alle drei Aufgaben gehen ohne eigenes Lesen. Die Sterne führen von den Dingen, die ein Schatten braucht, über seine Seite zum Rückschluss auf die Lampe.",
+    "auftrag": [
+     "7 Minuten",
+     "Löse die Aufgaben der Reihe nach mit dem Bleistift.",
+     "Erst allein, dann mit dem Nachbarkind vergleichen",
+     "Bildkarten an der Tafel, Lampe zum Nachprüfen",
+     "Fertig, wenn die Aufgaben mit einem und zwei Sternen gelöst sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Licht und Schatten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst die Aufgaben mit einem und zwei Sternen und darf die Bilder mit Lampe und Klotz nachstellen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst auch die Aufgabe mit drei Sternen und erklärt, woran man den Platz der Lampe erkennt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spannt wieder das Tuch und zeigt einen Schatten: „Was braucht dieser Schatten? Wo steht die Lampe?“\nVergleicht mit den Bildern von den Vermutungen.\nLässt mit dem Daumen antworten: „Ich weiß, auf welcher Seite ein Schatten liegt.“\nFragt: „Wo hast du draußen schon einen Schatten gesehen?“",
+    "kinder": "Nennen Licht, Ding und Fläche und zeigen hinter das Tuch zur Lampe.\nSagen, welche Vermutung gestimmt hat.\nSchätzen sich mit dem Daumen ein und erzählen, etwa vom eigenen Schatten auf dem Schulhof.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, Lampe, 1 Gegenstand"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Rätsel zeigt, dass die Kinder den Anfang jetzt erklären können. Die Daumenprobe zeigt, wer die Seite noch nachstellen muss."
+   }
+  ],
+  "material": "Lehrkraft: 1 weißes Bettlaken mit Kartenständer oder zwei Haken, 1 helle Lampe oder starke Taschenlampe, Kiste mit Schere, Tasse, Schlüssel, Kuscheltier, 1 großes weißes Papier, Magnete\nJe Paar (12): 1 Taschenlampe, 1 Radiergummi oder Bauklotz, 1 weißes Blatt\nJe Kind: Arbeitsblatt, Bleistift\nFür die Reserve: 12 kleine Steine\nTimer",
+  "notizen": "Plan B\n– Raum nicht abzudunkeln: In einer Ecke forschen oder einen Karton als Schattenhöhle um das Blatt stellen.\n– Zu wenige Lampen: Vierergruppen, die Rollen wandern reihum.\n– Zeit knapp: Vom Blatt nur die Aufgaben mit einem und zwei Sternen.\nErwartete Ergebnisse\n– Ohne Licht oder ohne Ding ist kein Schatten auf dem Blatt. Ohne Blatt fällt er auf den Tisch oder die Wand.\n– Der Schatten liegt gegenüber der Lampe.\nSicherheit\n– Mit der Taschenlampe niemandem in die Augen leuchten, nie in die Sonne schauen.\n– Keinen Laserpointer verwenden. Kabel der Lampe festkleben.\nOrganisation\n– Schalen mit Material vor der Stunde auf die Fensterbank stellen.",
+  "sachanalyse": "Was ein Schatten braucht\n– Für ein Schattenbild braucht es drei Dinge: eine Lichtquelle, einen Gegenstand, der Licht aufhält, und eine Fläche, auf die der Schatten fällt [[wissonn]] [[koelnlis 2]]\n– Der Schatten liegt immer auf der Seite, die der Lichtquelle abgewandt ist [[wissonn]] [[koelnlis 2]]\n– Trifft Licht auf einen undurchsichtigen Körper, kommt es dahinter nicht an und läuft wegen der geraden Ausbreitung auch nicht um ihn herum; dahinter liegt der lichtfreie Schattenraum [[boeschl18 124]]\n– Steht im Schattenraum eine Fläche, zeigt sich darauf ein dunkles Schattenbild [[koelnlis 6]]\nWas der Schatten zeigt\n– Ein Schatten ist kein Ding, sondern eine Lichtlücke; er zeigt nur den Umriss, darum ist nicht immer zu erkennen, was ihn wirft [[skfschat 1–2]]\n– Auf hellen Flächen sieht man ihn gut, auf dunklen kaum [[skfschat 1–2]]\nLicht und Lichtquellen\n– Eine Lichtquelle im engeren Sinn erzeugt ihr Licht selbst, etwa Sonne, Flamme, Glühlampe oder Leuchtdiode [[leilquell]]\n– Von einer Lichtquelle geht Licht nach allen Richtungen geradlinig aus [[leilstr]] [[boeschl18 124]]\nWas Kinder mitbringen\n– Manche Kinder denken, der Schatten komme aus dem Körper und sei im Dunkeln nur unsichtbar; ohne Licht gibt es aber keinen Schatten [[boeschl18 130]]\n– Eine Vorstellung ist, der Schatten liege auf der Seite, wo das Licht ist [[boeschl18 131]]\nSicherheit\n– Nie direkt in die Sonne schauen, auch nicht mit Sonnenbrille; das Licht kann die Netzhaut für immer schädigen, ohne weh zu tun [[bfssonne]]",
+  "lernvoraussetzungen": "Die Kinder kennen Schatten aus dem Alltag und können eine Taschenlampe bedienen. Lesen ist kaum nötig, Aufträge werden mündlich gegeben und vorgemacht. Die Arbeit zu zweit mit Rollenwechsel wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Taschenlampe an- und ausschalten und ruhig halten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem anderen Kind abwechselnd handeln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter Licht, dunkel, vorne und hinten verstehen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Umrisse bekannter Dinge wiederfinden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Schatten gehört zu mir und ist auch ohne Licht da.",
+     "b": [
+      "boeschl18",
+      "130"
+     ]
+    },
+    {
+     "t": "Der Schatten liegt auf der Seite, wo das Licht ist.",
+     "b": [
+      "boeschl18",
+      "131"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis stellt die Aufgaben am Tisch mit Lampe und Klotz nach",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert sucht den Schatten ohne Blatt und schließt vom Schatten auf den Platz der Lampe",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Licht, Ding, Fläche und Schatten beim Zeigen auf die Karten sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Raum mäßig abdunkeln, Lampen vorher mit frischen Batterien prüfen",
+     "art": "material"
+    },
+    {
+     "t": "Aufträge mündlich geben und vormachen, Regeln mit Zeichen zeigen",
+     "art": "methode"
+    },
+    {
+     "t": "Material je Paar in einer Schale bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Bildkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Licht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h22l12-8v32l-12-8H6z'/><path d='M14 24v-5h8v5'/><path d='M46 20l10-6M48 32h12M46 44l10 6'/></svg>"
+     },
+     {
+      "v": "Ding",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18h28v30q0 6-6 6H20q-6 0-6-6z'/><path d='M42 24h6q7 0 7 9t-13 10'/></svg>"
+     },
+     {
+      "v": "Fläche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 8h36L46 56H10z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Forscherkarten: Was fehlt?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ohne Licht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h22l12-8v32l-12-8H6z'/><path d='M14 24v-5h8v5'/><path d='M46 20l10-6M48 32h12M46 44l10 6'/><path d='M6 6l52 52M58 6L6 58' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Ohne Ding",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18h28v30q0 6-6 6H20q-6 0-6-6z'/><path d='M42 24h6q7 0 7 9t-13 10'/><path d='M6 6l52 52M58 6L6 58' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Ohne Blatt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 8h36L46 56H10z'/><path d='M6 6l52 52M58 6L6 58' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Nicht in Augen leuchten!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32q26-30 52 0q-26 30-52 0z'/><circle cx='32' cy='32' r='9' fill='black'/><path d='M6 6l52 52M58 6L6 58' stroke-width='6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was braucht ein Schatten?\n\nLicht        Ding        Fläche\n\nDer Schatten liegt auf der anderen Seite vom Licht.\n\n(Skizze: links eine Lampe, in der Mitte eine Tasse, rechts davon der Schatten)"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Von zu Hause ein weißes Bettlaken mitbringen und eine Aufhängung im Raum suchen",
+    "tage": 3
+   },
+   {
+    "t": "12 Taschenlampen besorgen, notfalls die Eltern um je eine Lampe bitten",
+    "tage": 7
+   },
+   {
+    "t": "Batterien prüfen und das Schattenrätsel mit Lampe und Tuch im abgedunkelten Raum ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarten, Forscherkarten und Arbeitsblatt drucken und die Karten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tuch spannen, Lampe aufstellen und die Rätseldinge in eine geschlossene Kiste legen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schatten vorhersagen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind stellt das Ding aufs Blatt und hält die Lampe noch aus an eine Seite. Das andere legt einen Stein dorthin, wo der Schatten kommt. Dann Licht an.“\nFragt: „Liegt dein Stein im Schatten?“",
+   "kinder": "Wählen eine Seite, sagen den Ort voraus, schalten an und prüfen. Danach tauschen sie die Rollen und suchen eine neue Seite, auch vorn oder hinten.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Taschenlampe, 1 Gegenstand, 1 weißes Blatt, 1 kleiner Stein"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Regel zur Seite an, bevor sie das Ergebnis sehen. Lohnt sich für schnelle Klassen; fehlt die Zeit, ist das Stundenziel trotzdem erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Schatten einer Tasse auf dem Blatt steht für jeden Schatten: Licht wird aufgehalten, und dahinter fehlt es auf einer Fläche. Wer diese drei Teile an der Taschenlampe gefunden hat, kann sie auch beim eigenen Schatten auf dem Schulhof suchen.",
+   "gegenwart": "Die Kinder sehen ihren Schatten beim Gehen zur Schule, unter der Straßenlaterne und an der Zimmerwand beim Zubettgehen. Viele haben mit den Händen schon Figuren an die Wand geworfen, ohne zu fragen, warum das geht.",
+   "zukunft": "Auf den drei Dingen baut in Klasse 2 die Frage auf, welche Stoffe Licht durchlassen, und in Klasse 3 die Größe des Schattens. Auch Schattenstab, Sonnenuhr und Tag und Nacht brauchen später die Regel zur abgewandten Seite.",
+   "struktur": "Der Schatten hängt von drei Dingen zugleich ab: Licht, Gegenstand und Fläche. Die Lage der Lampe bestimmt, auf welcher Seite er liegt, die Form des Gegenstands bestimmt seinen Umriss. Ändert man die Seite der Lampe, wandert der Schatten auf die Gegenseite.",
+   "zugang": "Das Rätsel am Tuch macht den Schatten fragwürdig, weil man nur ihn sieht und den Gegenstand erschließen muss. Danach haben die Kinder alle drei Teile selbst in der Hand und können jeden wegnehmen.",
+   "bildung": "Die Kinder erfahren, dass ein Schatten kein Teil eines Menschen oder Dings ist, sondern entsteht, wenn Licht aufgehalten wird. Sie erleben, dass man eine Frage beantworten kann, indem man immer nur eine Sache ändert und genau hinschaut.",
+   "reduktion": "Ausgewählt sind die drei Bedingungen und die abgewandte Seite. Größe des Schattens, durchsichtige Stoffe und zwei Lampen bleiben weg. „Ding“ steht für einen Gegenstand, der Licht aufhält; das genügt, weil nur undurchsichtige Dinge benutzt werden.",
+   "lernaufgabe": "„Macht einen Schatten auf euer Blatt. Lasst dann immer eine Sache weg und findet heraus, was der Schatten braucht.“ Die Kinder handeln selbst und stoßen beim Weglassen des Blattes auf eine neue Frage, weil der Schatten auf dem Tisch wieder auftaucht.",
+   "methodik": "Erst das gemeinsame Rätsel, dann das Forschen zu zweit, weil zwei Hände für Lampe und Gegenstand nötig sind. Gesichert wird mit drei Bildkarten statt mit einem Satz an der Tafel, da die Kinder noch kaum lesen. Das Blatt kommt zuletzt und prüft, was vorher gehandelt wurde.",
+   "diff": "Alle erproben die drei Forscherkarten und die Seite der Lampe. Basis hat Karten, Klotz und Lampe auch beim Üben in der Hand. Erweitert sucht den Schatten ohne Blatt und schließt vom Schatten auf den Platz der Lampe. Wer beim Zeigen zur Lampenseite deutet, stellt den Aufbau noch einmal nach.",
+   "schwierig": "Ohne Blatt liegt der Schatten auf dem Tisch: als Entdeckung aufgreifen und fragen, was ihn jetzt auffängt. Ohne Taschenlampe bleibt durch Fensterlicht ein schwacher Schatten: nach dem anderen Licht suchen lassen. Kinder zeigen den Schatten zur Lampe hin: erst zeigen lassen, dann anschalten und vergleichen.",
+   "momente": "Beim Rätsel zeigt sich, ob ein Kind am Umriss argumentiert. Beim Weglassen des Blattes wird hörbar, ob es den Tisch als Fläche erkennt. In der Sicherung verrät der ausgestreckte Arm vor dem Anschalten, welche Seite es erwartet."
+  },
+  "ziele": [
+   "Der Schüler kann beim Schattenrätsel am Tuch mit eigenen Worten eine Vermutung zum Gegenstand hinter dem Schatten äußern.",
+   "Der Schüler kann mit Taschenlampe, Gegenstand und weißem Blatt zu zweit sorgsam das Weglassen von Licht, Gegenstand und Blatt erproben.",
+   "Der Schüler kann mit Hilfe der drei Bildkarten richtig die drei Dinge, die ein Schatten braucht, benennen.",
+   "Der Schüler kann am Aufbau mit der Lampe und auf dem Arbeitsblatt richtig die Seite, auf der der Schatten liegt, zeigen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Licht und Schatten",
+   "s": {
+    "titel": "Licht und Schatten",
+    "klasse": "1",
+    "lin": "1",
+    "groesse": 18
+   },
+   "bs": [
+    {
+     "anw": "Wo fehlt ein Schatten? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjEyIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMiI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PGNsaXBQYXRoIGlkPSJyMSI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjE4NiIgaGVpZ2h0PSIxNzIiIHJ4PSIxMCIvPjwvY2xpcFBhdGg+PGcgY2xpcC1wYXRoPSJ1cmwoI3IxKSI+PHJlY3Qgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzYiIGZpbGw9IiNhYWIxYzAiLz48cmVjdCB5PSI3OCIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI5OCIgZmlsbD0iIzhmOThhYSIvPjxlbGxpcHNlIGN4PSI0OCIgY3k9IjE1MCIgcng9IjE3IiByeT0iNS41IiBmaWxsPSIjOGE5NWE4IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTQ4IDE0OCBMNDggNjAiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNDgiIGN5PSI0NSIgcj0iMTMuNSIgZmlsbD0iI2MzYzlkNCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxyZWN0IHg9IjQyIiB5PSI1NiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjOGE5NWE4IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyMiAxNTIpIHNjYWxlKDEuMzUpIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDApIHNjYWxlKDAuODYpIj48cGF0aCBkPSJNLTE1IDAgQy0yMCAtMTQgLTE1IC0yOCAtOSAtMzQgQy0xNSAtNDAgLTE1IC00NyAtMTMgLTU4IEwtNiAtNTIgQy0zIC01MyAzIC01MyA2IC01MiBMMTMgLTU4IEMxNSAtNDcgMTUgLTQwIDkgLTM0IEMxNSAtMjggMjAgLTE0IDE1IDAgQzI0IC0yIDI2IC0xMiAyNCAtMjAgQzIzIC0yNSAzMCAtMjYgMzEgLTIwIEMzMyAtNiAyNiA1IDE1IDQgTC0xNSA0IFoiIGZpbGw9IiNmMDhjM2EiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii00MyIgcj0iMiIgZmlsbD0iIzFlMjYzMyIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNDMiIHI9IjIiIGZpbGw9IiMxZTI2MzMiLz48cGF0aCBkPSJNLTMgLTM4IFEwIC0zNSAzIC0zOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjEuNiIvPjwvZz48L2c+PC9nPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIxODYiIGhlaWdodD0iMTcyIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjA1IDApIj48Y2xpcFBhdGggaWQ9InIyIj48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMTg2IiBoZWlnaHQ9IjE3MiIgcng9IjEwIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjcjIpIj48cmVjdCB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3NiIgZmlsbD0iI2ZmZmFmMCIvPjxyZWN0IHk9Ijc4IiB3aWR0aD0iMTkwIiBoZWlnaHQ9Ijk4IiBmaWxsPSIjZjBlMGM0Ii8+PGVsbGlwc2UgY3g9IjQ4IiBjeT0iMTUwIiByeD0iMTciIHJ5PSI1LjUiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNDggMTQ4IEw0OCA2MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMjkuMCA0NS4wIEwyMi4wIDQ1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEuNSAzNS41IEwyNS41IDMyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzguNSAyOC41IEwzNS4wIDIyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDguMCAyNi4wIEw0OC4wIDE5LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTcuNSAyOC41IEw2MS4wIDIyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjQuNSAzNS41IEw3MC41IDMyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjcuMCA0NS4wIEw3NC4wIDQ1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjQ1IiByPSIxMy41IiBmaWxsPSIjZmZkZjVlIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iNDIiIHk9IjU2IiB3aWR0aD0iMTIiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIxODYiIGhlaWdodD0iMTcyIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDEwIDApIj48Y2xpcFBhdGggaWQ9InIzIj48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMTg2IiBoZWlnaHQ9IjE3MiIgcng9IjEwIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjcjMpIj48cmVjdCB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3NiIgZmlsbD0iI2ZmZmFmMCIvPjxyZWN0IHk9Ijc4IiB3aWR0aD0iMTkwIiBoZWlnaHQ9Ijk4IiBmaWxsPSIjZjBlMGM0Ii8+PGVsbGlwc2UgY3g9IjQ4IiBjeT0iMTUwIiByeD0iMTciIHJ5PSI1LjUiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNDggMTQ4IEw0OCA2MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMjkuMCA0NS4wIEwyMi4wIDQ1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEuNSAzNS41IEwyNS41IDMyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzguNSAyOC41IEwzNS4wIDIyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDguMCAyNi4wIEw0OC4wIDE5LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTcuNSAyOC41IEw2MS4wIDIyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjQuNSAzNS41IEw3MC41IDMyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjcuMCA0NS4wIEw3NC4wIDQ1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjQ1IiByPSIxMy41IiBmaWxsPSIjZmZkZjVlIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iNDIiIHk9IjU2IiB3aWR0aD0iMTIiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIyIDE1Mikgc2NhbGUoMS4zNSkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMCkgc2NhbGUoMC44NikiPjxwYXRoIGQ9Ik0tMTUgMCBDLTIwIC0xNCAtMTUgLTI4IC05IC0zNCBDLTE1IC00MCAtMTUgLTQ3IC0xMyAtNTggTC02IC01MiBDLTMgLTUzIDMgLTUzIDYgLTUyIEwxMyAtNTggQzE1IC00NyAxNSAtNDAgOSAtMzQgQzE1IC0yOCAyMCAtMTQgMTUgMCBDMjQgLTIgMjYgLTEyIDI0IC0yMCBDMjMgLTI1IDMwIC0yNiAzMSAtMjAgQzMzIC02IDI2IDUgMTUgNCBMLTE1IDQgWiIgZmlsbD0iI2YwOGMzYSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTQzIiByPSIyIiBmaWxsPSIjMWUyNjMzIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii00MyIgcj0iMiIgZmlsbD0iIzFlMjYzMyIvPjxwYXRoIGQ9Ik0tMyAtMzggUTAgLTM1IDMgLTM4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS42Ii8+PC9nPjwvZz48L2c+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjE4NiIgaGVpZ2h0PSIxNzIiIHJ4PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvZz48cmVjdCB4PSI4MiIgeT0iMTg0IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHJ4PSI0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iMjg3IiB5PSIxODQiIHdpZHRoPSIyNiIgaGVpZ2h0PSIyNiIgcng9IjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cmVjdCB4PSI0OTIiIHk9IjE4NCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjI2IiByeD0iNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIvPjwvc3ZnPg==",
+     "ratio": 0.3533,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 134,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjEyIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMiI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PGNsaXBQYXRoIGlkPSJyNCI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjE4NiIgaGVpZ2h0PSIxNzIiIHJ4PSIxMCIvPjwvY2xpcFBhdGg+PGcgY2xpcC1wYXRoPSJ1cmwoI3I0KSI+PHJlY3Qgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzYiIGZpbGw9IiNhYWIxYzAiLz48cmVjdCB5PSI3OCIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI5OCIgZmlsbD0iIzhmOThhYSIvPjxlbGxpcHNlIGN4PSI0OCIgY3k9IjE1MCIgcng9IjE3IiByeT0iNS41IiBmaWxsPSIjOGE5NWE4IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTQ4IDE0OCBMNDggNjAiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNDgiIGN5PSI0NSIgcj0iMTMuNSIgZmlsbD0iI2MzYzlkNCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxyZWN0IHg9IjQyIiB5PSI1NiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjOGE5NWE4IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyMiAxNTIpIHNjYWxlKDEuMzUpIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDApIHNjYWxlKDAuODYpIj48cGF0aCBkPSJNLTE1IDAgQy0yMCAtMTQgLTE1IC0yOCAtOSAtMzQgQy0xNSAtNDAgLTE1IC00NyAtMTMgLTU4IEwtNiAtNTIgQy0zIC01MyAzIC01MyA2IC01MiBMMTMgLTU4IEMxNSAtNDcgMTUgLTQwIDkgLTM0IEMxNSAtMjggMjAgLTE0IDE1IDAgQzI0IC0yIDI2IC0xMiAyNCAtMjAgQzIzIC0yNSAzMCAtMjYgMzEgLTIwIEMzMyAtNiAyNiA1IDE1IDQgTC0xNSA0IFoiIGZpbGw9IiNmMDhjM2EiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii00MyIgcj0iMiIgZmlsbD0iIzFlMjYzMyIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNDMiIHI9IjIiIGZpbGw9IiMxZTI2MzMiLz48cGF0aCBkPSJNLTMgLTM4IFEwIC0zNSAzIC0zOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjEuNiIvPjwvZz48L2c+PC9nPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIxODYiIGhlaWdodD0iMTcyIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjA1IDApIj48Y2xpcFBhdGggaWQ9InI1Ij48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMTg2IiBoZWlnaHQ9IjE3MiIgcng9IjEwIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjcjUpIj48cmVjdCB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3NiIgZmlsbD0iI2ZmZmFmMCIvPjxyZWN0IHk9Ijc4IiB3aWR0aD0iMTkwIiBoZWlnaHQ9Ijk4IiBmaWxsPSIjZjBlMGM0Ii8+PGVsbGlwc2UgY3g9IjQ4IiBjeT0iMTUwIiByeD0iMTciIHJ5PSI1LjUiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNDggMTQ4IEw0OCA2MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMjkuMCA0NS4wIEwyMi4wIDQ1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEuNSAzNS41IEwyNS41IDMyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzguNSAyOC41IEwzNS4wIDIyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDguMCAyNi4wIEw0OC4wIDE5LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTcuNSAyOC41IEw2MS4wIDIyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjQuNSAzNS41IEw3MC41IDMyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjcuMCA0NS4wIEw3NC4wIDQ1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjQ1IiByPSIxMy41IiBmaWxsPSIjZmZkZjVlIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iNDIiIHk9IjU2IiB3aWR0aD0iMTIiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIxODYiIGhlaWdodD0iMTcyIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDEwIDApIj48Y2xpcFBhdGggaWQ9InI2Ij48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMTg2IiBoZWlnaHQ9IjE3MiIgcng9IjEwIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjcjYpIj48cmVjdCB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3NiIgZmlsbD0iI2ZmZmFmMCIvPjxyZWN0IHk9Ijc4IiB3aWR0aD0iMTkwIiBoZWlnaHQ9Ijk4IiBmaWxsPSIjZjBlMGM0Ii8+PGVsbGlwc2UgY3g9IjQ4IiBjeT0iMTUwIiByeD0iMTciIHJ5PSI1LjUiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNDggMTQ4IEw0OCA2MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMjkuMCA0NS4wIEwyMi4wIDQ1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEuNSAzNS41IEwyNS41IDMyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzguNSAyOC41IEwzNS4wIDIyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDguMCAyNi4wIEw0OC4wIDE5LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTcuNSAyOC41IEw2MS4wIDIyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjQuNSAzNS41IEw3MC41IDMyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjcuMCA0NS4wIEw3NC4wIDQ1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjQ1IiByPSIxMy41IiBmaWxsPSIjZmZkZjVlIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iNDIiIHk9IjU2IiB3aWR0aD0iMTIiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIyIDE1Mikgc2NhbGUoMS4zNSkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMCkgc2NhbGUoMC44NikiPjxwYXRoIGQ9Ik0tMTUgMCBDLTIwIC0xNCAtMTUgLTI4IC05IC0zNCBDLTE1IC00MCAtMTUgLTQ3IC0xMyAtNTggTC02IC01MiBDLTMgLTUzIDMgLTUzIDYgLTUyIEwxMyAtNTggQzE1IC00NyAxNSAtNDAgOSAtMzQgQzE1IC0yOCAyMCAtMTQgMTUgMCBDMjQgLTIgMjYgLTEyIDI0IC0yMCBDMjMgLTI1IDMwIC0yNiAzMSAtMjAgQzMzIC02IDI2IDUgMTUgNCBMLTE1IDQgWiIgZmlsbD0iI2YwOGMzYSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTQzIiByPSIyIiBmaWxsPSIjMWUyNjMzIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii00MyIgcj0iMiIgZmlsbD0iIzFlMjYzMyIvPjxwYXRoIGQ9Ik0tMyAtMzggUTAgLTM1IDMgLTM4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS42Ii8+PC9nPjwvZz48L2c+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjE4NiIgaGVpZ2h0PSIxNzIiIHJ4PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvZz48cmVjdCB4PSI4MiIgeT0iMTg0IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHJ4PSI0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iMjg3IiB5PSIxODQiIHdpZHRoPSIyNiIgaGVpZ2h0PSIyNiIgcng9IjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cmVjdCB4PSI0OTIiIHk9IjE4NCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjI2IiByeD0iNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik00OTcgMTg5IGwxNiAxNiBtMCAtMTYgbC0xNiAxNiIgc3Ryb2tlPSIjZDAzNDJjIiBzdHJva2Utd2lkdGg9IjMuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+",
+       "ratio": 0.3533
+      }
+     ]
+    },
+    {
+     "anw": "Wo ist der Schatten richtig? Male ihn dunkel an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjUwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjI1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PGNsaXBQYXRoIGlkPSJyNyI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjI5MCIgaGVpZ2h0PSIyNDYiIHJ4PSIxMCIvPjwvY2xpcFBhdGg+PGcgY2xpcC1wYXRoPSJ1cmwoI3I3KSI+PHJlY3Qgd2lkdGg9IjI5NCIgaGVpZ2h0PSIyNTAiIGZpbGw9IiNmZmZhZjAiLz48cmVjdCB5PSI2NiIgd2lkdGg9IjI5NCIgaGVpZ2h0PSIxODQiIGZpbGw9IiNmMGUwYzQiLz48ZWxsaXBzZSBjeD0iNjYiIGN5PSIxMjUiIHJ4PSIxNyIgcnk9IjUuNSIgZmlsbD0iIzhhOTVhOCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik02NiAxMjMgTDY2IDQwIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik00Ny4wIDI1LjAgTDQwLjAgMjUuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00OS41IDE1LjUgTDQzLjUgMTIuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01Ni41IDguNSBMNTMuMCAyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjYuMCA2LjAgTDY2LjAgLTEuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NS41IDguNSBMNzkuMCAyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODIuNSAxNS41IEw4OC41IDEyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODUuMCAyNS4wIEw5Mi4wIDI1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI2NiIgY3k9IjI1IiByPSIxMy41IiBmaWxsPSIjZmZkZjVlIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iNjAiIHk9IjM2IiB3aWR0aD0iMTIiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE0MC41IDE4NC4wIEwxNDEuNSAxODQuOSBMMTQyLjUgMTg1LjggTDE0My41IDE4Ni44IEwxNDQuNyAxODcuOCBMMTQ2LjAgMTg4LjggTDE0Ny4zIDE4OS45IEwxNDguNyAxOTEuMCBMMTUwLjIgMTkyLjEgTDE1MS44IDE5My4yIEwxNTMuNiAxOTQuNSBMMTU1LjQgMTk1LjcgTDE1Ny4zIDE5Ny4wIEwxNTkuMyAxOTguMyBMMTU5LjIgMTk4LjkgTDE1Ny4zIDE5OC45IEwxNTUuNCAxOTguOSBMMTUzLjUgMTk4LjkgTDE1MS42IDE5OC45IEwxNDkuNyAxOTguOSBMMTQ3LjggMTk4LjkgTDE0NS45IDE5OC45IEwxNDQuMCAxOTguOSBMMTQyLjIgMTk4LjkgTDE0MC4zIDE5OC45IEwxMzguNiAxOTkuMSBMMTM5LjAgMjAwLjMgTDE0MC4zIDIwMS44IEwxNDIuMSAyMDMuMyBMMTQ0LjAgMjA0LjkgTDE0Ni4xIDIwNi41IEwxNDguMyAyMDguMiBMMTUwLjcgMjA5LjkgTDE1My4zIDIxMS43IEwxNTYuMCAyMTMuNCBMMTU4LjkgMjE1LjIgTDE2Mi4xIDIxNy4wIEwxNjUuMyAyMTguOCBMMTY4LjggMjIwLjUgTDE3Mi4zIDIyMi4xIEwxNzYuMCAyMjMuNyBMMTc5LjcgMjI1LjEgTDE4My40IDIyNi41IEwxODcuMiAyMjcuNiBMMTkwLjggMjI4LjYgTDE5NC40IDIyOS41IEwxOTcuOCAyMzAuMiBMMjAxLjIgMjMwLjcgTDIwNC40IDIzMS4xIEwyMDcuNCAyMzEuNCBMMjEwLjMgMjMxLjUgTDIxMy4xIDIzMS42IEwyMTUuNyAyMzEuNSBMMjE4LjEgMjMxLjMgTDIyMC4zIDIzMC45IEwyMjIuMyAyMzAuNCBMMjIzLjkgMjI5LjggTDIyNS4zIDIyOS4wIEwyMjYuMyAyMjguMSBMMjI3LjAgMjI3LjAgTDIyNy4zIDIyNS43IEwyMjcuMiAyMjQuMyBMMjI2LjcgMjIyLjggTDIyNS44IDIyMS4yIEwyMjQuNyAyMTkuNSBMMjIzLjIgMjE3LjcgTDIyMS41IDIxNi4wIEwyMTkuNiAyMTQuMiBMMjE3LjUgMjEyLjQgTDIxNS40IDIxMC42IEwyMTMuMSAyMDguOSBMMjEwLjggMjA3LjIgTDIwOC40IDIwNS42IEwyMDYuMCAyMDQuMCBMMjAzLjYgMjAyLjQgTDIwMS4xIDIwMC45IEwxOTguMSAxOTkuNSBMMTk1LjQgMTk4LjkgTDE5My41IDE5OC45IEwxOTEuNiAxOTguOSBMMTg5LjggMTk4LjkgTDE4Ny45IDE5OC45IEwxODYuMCAxOTguOSBMMTg0LjEgMTk4LjkgTDE4Mi4yIDE5OC45IEwxODAuMyAxOTguOSBMMTc4LjQgMTk4LjkgTDE3Ni41IDE5OC45IEwxNzQuNiAxOTguOSBMMTczLjAgMTk3LjUgTDE3MS40IDE5Ni4yIEwxNjkuOCAxOTUuMCBMMTY4LjIgMTkzLjcgTDE2Ni42IDE5Mi42IEwxNjUuMCAxOTEuNCBMMTYzLjQgMTkwLjMgTDE2MS45IDE4OS4yIEwxNjAuMyAxODguMiBMMTU4LjcgMTg3LjIgTDE1Ny4yIDE4Ni4yIEwxNTUuNiAxODUuMyBMMTU0LjEgMTg0LjQgTDE1Mi42IDE4NC4wIEwxNTEuMSAxODQuMCBMMTQ5LjYgMTg0LjAgTDE0OC4xIDE4NC4wIEwxNDYuNiAxODQuMCBMMTQ1LjAgMTg0LjAgTDE0My41IDE4NC4wIEwxNDIuMCAxODQuMCBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE0MC41IDE4NC4wIEwxMzkuMCAxODQuOSBMMTM3LjUgMTg1LjggTDEzNS45IDE4Ni44IEwxMzQuNCAxODcuOCBMMTMyLjggMTg4LjggTDEzMS4yIDE4OS45IEwxMjkuNiAxOTEuMCBMMTI4LjAgMTkyLjEgTDEyNi41IDE5My4yIEwxMjQuOSAxOTQuNSBMMTIzLjIgMTk1LjcgTDEyMS42IDE5Ny4wIEwxMjAuMCAxOTguMyBMMTE4LjMgMTk4LjkgTDExNi40IDE5OC45IEwxMTQuNSAxOTguOSBMMTEyLjYgMTk4LjkgTDExMC43IDE5OC45IEwxMDguOCAxOTguOSBMMTA2LjkgMTk4LjkgTDEwNS4wIDE5OC45IEwxMDMuMSAxOTguOSBMMTAxLjIgMTk4LjkgTDk5LjQgMTk4LjkgTDk3LjEgMTk5LjEgTDk0LjEgMjAwLjMgTDkxLjQgMjAxLjggTDg4LjkgMjAzLjMgTDg2LjYgMjA0LjkgTDg0LjIgMjA2LjUgTDgxLjkgMjA4LjIgTDc5LjYgMjA5LjkgTDc3LjMgMjExLjcgTDc1LjIgMjEzLjQgTDczLjMgMjE1LjIgTDcxLjUgMjE3LjAgTDY5LjkgMjE4LjggTDY4LjYgMjIwLjUgTDY3LjYgMjIyLjEgTDY3LjAgMjIzLjcgTDY2LjcgMjI1LjEgTDY2LjkgMjI2LjUgTDY3LjQgMjI3LjYgTDY4LjIgMjI4LjYgTDY5LjUgMjI5LjUgTDcxLjAgMjMwLjIgTDcyLjggMjMwLjcgTDc0LjkgMjMxLjEgTDc3LjMgMjMxLjQgTDc5LjggMjMxLjUgTDgyLjUgMjMxLjYgTDg1LjMgMjMxLjUgTDg4LjMgMjMxLjMgTDkxLjUgMjMwLjkgTDk0LjggMjMwLjQgTDk4LjIgMjI5LjggTDEwMS43IDIyOS4wIEwxMDUuMyAyMjguMSBMMTA5LjAgMjI3LjAgTDExMi43IDIyNS43IEwxMTYuNSAyMjQuMyBMMTIwLjIgMjIyLjggTDEyMy44IDIyMS4yIEwxMjcuMyAyMTkuNSBMMTMwLjYgMjE3LjcgTDEzMy44IDIxNi4wIEwxMzYuOCAyMTQuMiBMMTM5LjYgMjEyLjQgTDE0Mi4zIDIxMC42IEwxNDQuNyAyMDguOSBMMTQ3LjAgMjA3LjIgTDE0OS4yIDIwNS42IEwxNTEuMiAyMDQuMCBMMTUzLjAgMjAyLjQgTDE1NC41IDIwMC45IEwxNTUuNSAxOTkuNSBMMTU0LjUgMTk4LjkgTDE1Mi42IDE5OC45IEwxNTAuNyAxOTguOSBMMTQ4LjggMTk4LjkgTDE0Ny4wIDE5OC45IEwxNDUuMSAxOTguOSBMMTQzLjIgMTk4LjkgTDE0MS4zIDE5OC45IEwxMzkuNCAxOTguOSBMMTM3LjUgMTk4LjkgTDEzNS42IDE5OC45IEwxMzMuOCAxOTguOSBMMTM1LjkgMTk3LjUgTDEzNy44IDE5Ni4yIEwxMzkuNyAxOTUuMCBMMTQxLjUgMTkzLjcgTDE0My4xIDE5Mi42IEwxNDQuNyAxOTEuNCBMMTQ2LjEgMTkwLjMgTDE0Ny41IDE4OS4yIEwxNDguOCAxODguMiBMMTUwLjAgMTg3LjIgTDE1MS4xIDE4Ni4yIEwxNTIuMSAxODUuMyBMMTUzLjEgMTg0LjQgTDE1Mi42IDE4NC4wIEwxNTEuMSAxODQuMCBMMTQ5LjYgMTg0LjAgTDE0OC4xIDE4NC4wIEwxNDYuNiAxODQuMCBMMTQ1LjAgMTg0LjAgTDE0My41IDE4NC4wIEwxNDIuMCAxODQuMCBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ3IDE4NCkgc2NhbGUoMC43MikiPjxwYXRoIGQ9Ik0tOSAwIFEtMTEgLTE0IC04IC0yOCBMLTMxIC0yOCBRLTM0IC0yOCAtMzMgLTM0IFEtMjggLTYyIDAgLTYyIFEyOCAtNjIgMzMgLTM0IFEzNCAtMjggMzEgLTI4IEw4IC0yOCBRMTEgLTE0IDkgMCBaIiBmaWxsPSIjZmJmM2UyIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zMSAtMjggUS0zNCAtMjggLTMzIC0zNCBRLTI4IC02MiAwIC02MiBRMjggLTYyIDMzIC0zNCBRMzQgLTI4IDMxIC0yOCBaIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTQyIiByPSI1IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii01MCIgcj0iNC41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTciIGN5PSItMzciIHI9IjQuNSIgZmlsbD0iI2ZmZiIvPjwvZz48L2c+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjI5MCIgaGVpZ2h0PSIyNDYiIHJ4PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDYgMCkiPjxjbGlwUGF0aCBpZD0icjgiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyOTAiIGhlaWdodD0iMjQ2IiByeD0iMTAiLz48L2NsaXBQYXRoPjxnIGNsaXAtcGF0aD0idXJsKCNyOCkiPjxyZWN0IHdpZHRoPSIyOTQiIGhlaWdodD0iMjUwIiBmaWxsPSIjZmZmYWYwIi8+PHJlY3QgeT0iNjYiIHdpZHRoPSIyOTQiIGhlaWdodD0iMTg0IiBmaWxsPSIjZjBlMGM0Ii8+PGVsbGlwc2UgY3g9IjIyOCIgY3k9IjEyNSIgcng9IjE3IiByeT0iNS41IiBmaWxsPSIjOGE5NWE4IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTIyOCAxMjMgTDIyOCA0MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMjA5LjAgMjUuMCBMMjAyLjAgMjUuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMTEuNSAxNS41IEwyMDUuNSAxMi4wIiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIxOC41IDguNSBMMjE1LjAgMi41IiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIyOC4wIDYuMCBMMjI4LjAgLTEuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMzcuNSA4LjUgTDI0MS4wIDIuNSIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNDQuNSAxNS41IEwyNTAuNSAxMi4wIiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI0Ny4wIDI1LjAgTDI1NC4wIDI1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIyMjgiIGN5PSIyNSIgcj0iMTMuNSIgZmlsbD0iI2ZmZGY1ZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxyZWN0IHg9IjIyMiIgeT0iMzYiIHdpZHRoPSIxMiIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iIzhhOTVhOCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTQyLjYgMTg0LjAgTDE0MS4wIDE4NS4xIEwxMzkuMyAxODYuMyBMMTM3LjYgMTg3LjQgTDEzNS44IDE4OC43IEwxMzMuOCAxODkuMiBMMTMxLjggMTg5LjIgTDEyOS44IDE4OS4yIEwxMjcuOCAxODkuMiBMMTI1LjggMTg5LjIgTDEyMy44IDE4OS4yIEwxMjEuOCAxODkuMiBMMTE5LjggMTg5LjIgTDExNy44IDE4OS4yIEwxMTUuOCAxODkuMiBMMTE0LjAgMTg5LjQgTDExMy42IDE5MC4zIEwxMTMuMiAxOTEuMyBMMTEyLjggMTkyLjQgTDExMi40IDE5My40IEwxMTIuMCAxOTQuNiBMMTExLjYgMTk1LjcgTDExMS4xIDE5Ni45IEwxMTAuNyAxOTguMSBMMTEwLjIgMTk5LjQgTDEwOS43IDIwMC43IEwxMDcuNSAyMDAuOCBMMTA1LjIgMjAwLjggTDEwMi44IDIwMC44IEwxMDAuNCAyMDAuOCBMOTkuNSAyMDIuMCBMOTguOCAyMDMuNCBMOTguMCAyMDQuOSBMOTcuMiAyMDYuNCBMOTYuNCAyMDguMCBMOTUuNSAyMDkuNiBMOTQuNiAyMTEuMyBMOTMuNyAyMTMuMSBMOTIuNyAyMTUuMCBMOTAuNCAyMTUuNSBMODcuNSAyMTUuNSBMODQuNyAyMTUuNSBMODIuNyAyMTYuNSBMODEuNCAyMTguNSBMODAuMCAyMjAuNiBMNzguNiAyMjIuOSBMNzcuMCAyMjUuMiBMNzUuNSAyMjcuNiBMNzMuOCAyMzAuMiBMNzIuMCAyMzIuOSBMNzAuMiAyMzUuNyBMNjguMyAyMzguNyBMNjYuMiAyNDEuOCBMNjcuOCAyNDIuNCBMNzQuNSAyMzkuMiBMODAuOCAyMzYuMiBMODYuNyAyMzMuNCBMOTIuNCAyMzAuNiBMOTcuOCAyMjguMSBMMTAzLjAgMjI1LjYgTDEwNy45IDIyMy4zIEwxMTIuNiAyMjEuMCBMMTE3LjAgMjE4LjkgTDEyMS4zIDIxNi45IEwxMjMuNCAyMTUuNSBMMTIwLjYgMjE1LjUgTDExNy44IDIxNS41IEwxMTUuNSAyMTUuMyBMMTE5LjYgMjEzLjQgTDEyMy42IDIxMS43IEwxMjcuNSAyMDkuOSBMMTMxLjEgMjA4LjMgTDEzNC43IDIwNi43IEwxMzguMSAyMDUuMiBMMTQxLjQgMjAzLjcgTDE0NC41IDIwMi4zIEwxNDcuNiAyMDAuOSBMMTQ1LjQgMjAwLjggTDE0My4wIDIwMC44IEwxNDAuNyAyMDAuOCBMMTM4LjMgMjAwLjggTDE0MS4xIDE5OS42IEwxNDQuMSAxOTguMyBMMTQ3LjAgMTk3LjEgTDE0OS44IDE5NS45IEwxNTIuNSAxOTQuOCBMMTU1LjIgMTkzLjYgTDE1Ny43IDE5Mi42IEwxNjAuMiAxOTEuNSBMMTYyLjYgMTkwLjUgTDE2NC45IDE4OS41IEwxNjQuMiAxODkuMiBMMTYyLjIgMTg5LjIgTDE2MC4yIDE4OS4yIEwxNTguMiAxODkuMiBMMTU2LjIgMTg5LjIgTDE1NC4yIDE4OS4yIEwxNTIuMiAxODkuMiBMMTUwLjIgMTg5LjIgTDE0OC4yIDE4OS4yIEwxNDYuMiAxODkuMiBMMTQ1LjEgMTg4LjkgTDE0Ni43IDE4Ny43IEwxNDguMiAxODYuNSBMMTQ5LjcgMTg1LjMgTDE1MS4yIDE4NC4yIEwxNDkuOSAxODQuMCBMMTQ4LjEgMTg0LjAgTDE0Ni4yIDE4NC4wIEwxNDQuNCAxODQuMCBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE0Mi42IDE4NC4wIEwxNDQuMCAxODUuMSBMMTQ1LjUgMTg2LjMgTDE0Ny4wIDE4Ny40IEwxNDguNiAxODguNyBMMTQ4LjIgMTg5LjIgTDE0Ni4yIDE4OS4yIEwxNDQuMiAxODkuMiBMMTQyLjIgMTg5LjIgTDE0MC4yIDE4OS4yIEwxMzguMiAxODkuMiBMMTM2LjIgMTg5LjIgTDEzNC4yIDE4OS4yIEwxMzIuMiAxODkuMiBMMTMwLjEgMTg5LjIgTDEyOC43IDE4OS40IEwxMzEuMCAxOTAuMyBMMTMzLjQgMTkxLjMgTDEzNS44IDE5Mi40IEwxMzguNCAxOTMuNCBMMTQxLjAgMTk0LjYgTDE0My43IDE5NS43IEwxNDYuNSAxOTYuOSBMMTQ5LjQgMTk4LjEgTDE1Mi40IDE5OS40IEwxNTUuNSAyMDAuNyBMMTUzLjggMjAwLjggTDE1MS40IDIwMC44IEwxNDkuMCAyMDAuOCBMMTQ2LjcgMjAwLjggTDE0OC45IDIwMi4wIEwxNTIuMSAyMDMuNCBMMTU1LjMgMjA0LjkgTDE1OC43IDIwNi40IEwxNjIuMiAyMDguMCBMMTY1LjkgMjA5LjYgTDE2OS43IDIxMS4zIEwxNzMuNiAyMTMuMSBMMTc3LjggMjE1LjAgTDE3Ni43IDIxNS41IEwxNzMuOSAyMTUuNSBMMTcxLjEgMjE1LjUgTDE3MS45IDIxNi41IEwxNzYuMiAyMTguNSBMMTgwLjYgMjIwLjYgTDE4NS4zIDIyMi45IEwxOTAuMSAyMjUuMiBMMTk1LjIgMjI3LjYgTDIwMC42IDIzMC4yIEwyMDYuMiAyMzIuOSBMMjEyLjIgMjM1LjcgTDIxOC40IDIzOC43IEwyMjUuMCAyNDEuOCBMMjI4LjIgMjQyLjQgTDIyNi4xIDIzOS4yIEwyMjQuMSAyMzYuMiBMMjIyLjMgMjMzLjQgTDIyMC41IDIzMC42IEwyMTguOCAyMjguMSBMMjE3LjIgMjI1LjYgTDIxNS43IDIyMy4zIEwyMTQuMiAyMjEuMCBMMjEyLjkgMjE4LjkgTDIxMS41IDIxNi45IEwyMDkuOCAyMTUuNSBMMjA3LjAgMjE1LjUgTDIwNC4xIDIxNS41IEwyMDEuNSAyMTUuMyBMMjAwLjUgMjEzLjQgTDE5OS41IDIxMS43IEwxOTguNiAyMDkuOSBMMTk3LjggMjA4LjMgTDE5Ny4wIDIwNi43IEwxOTYuMSAyMDUuMiBMMTk1LjQgMjAzLjcgTDE5NC42IDIwMi4zIEwxOTMuOSAyMDAuOSBMMTkxLjYgMjAwLjggTDE4OS4yIDIwMC44IEwxODYuOSAyMDAuOCBMMTg0LjUgMjAwLjggTDE4My45IDE5OS42IEwxODMuNCAxOTguMyBMMTgzLjAgMTk3LjEgTDE4Mi41IDE5NS45IEwxODIuMSAxOTQuOCBMMTgxLjYgMTkzLjYgTDE4MS4yIDE5Mi42IEwxODAuOCAxOTEuNSBMMTgwLjQgMTkwLjUgTDE4MC4xIDE4OS41IEwxNzguNiAxODkuMiBMMTc2LjYgMTg5LjIgTDE3NC42IDE4OS4yIEwxNzIuNSAxODkuMiBMMTcwLjUgMTg5LjIgTDE2OC41IDE4OS4yIEwxNjYuNSAxODkuMiBMMTY0LjUgMTg5LjIgTDE2Mi41IDE4OS4yIEwxNjAuNSAxODkuMiBMMTU4LjYgMTg4LjkgTDE1Ni43IDE4Ny43IEwxNTUuMCAxODYuNSBMMTUzLjMgMTg1LjMgTDE1MS43IDE4NC4yIEwxNDkuOSAxODQuMCBMMTQ4LjEgMTg0LjAgTDE0Ni4yIDE4NC4wIEwxNDQuNCAxODQuMCBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ3IDE4NCkgc2NhbGUoMC43NCkiPjxwYXRoIGQ9Ik0tNiAwIEwtNiAtMTEgTC0zMiAtMTEgTC0xNSAtMzAgTC0yNSAtMzAgTC0xMCAtNDcgTC0xOCAtNDcgTDAgLTY4IEwxOCAtNDcgTDEwIC00NyBMMjUgLTMwIEwxNSAtMzAgTDMyIC0xMSBMNiAtMTEgTDYgMCBaIiBmaWxsPSIjNTdhYjY4IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS02IDAgTC02IC0xMSBMNiAtMTEgTDYgMCBaIiBmaWxsPSIjYTg3MDNhIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi4yIi8+PC9nPjwvZz48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjI0NiIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi4yIi8+PC9nPjwvc3ZnPg==",
+     "ratio": 0.4167,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 152,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjUwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjI1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PGNsaXBQYXRoIGlkPSJyOSI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjI5MCIgaGVpZ2h0PSIyNDYiIHJ4PSIxMCIvPjwvY2xpcFBhdGg+PGcgY2xpcC1wYXRoPSJ1cmwoI3I5KSI+PHJlY3Qgd2lkdGg9IjI5NCIgaGVpZ2h0PSIyNTAiIGZpbGw9IiNmZmZhZjAiLz48cmVjdCB5PSI2NiIgd2lkdGg9IjI5NCIgaGVpZ2h0PSIxODQiIGZpbGw9IiNmMGUwYzQiLz48ZWxsaXBzZSBjeD0iNjYiIGN5PSIxMjUiIHJ4PSIxNyIgcnk9IjUuNSIgZmlsbD0iIzhhOTVhOCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik02NiAxMjMgTDY2IDQwIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik00Ny4wIDI1LjAgTDQwLjAgMjUuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00OS41IDE1LjUgTDQzLjUgMTIuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01Ni41IDguNSBMNTMuMCAyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjYuMCA2LjAgTDY2LjAgLTEuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NS41IDguNSBMNzkuMCAyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODIuNSAxNS41IEw4OC41IDEyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODUuMCAyNS4wIEw5Mi4wIDI1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI2NiIgY3k9IjI1IiByPSIxMy41IiBmaWxsPSIjZmZkZjVlIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iNjAiIHk9IjM2IiB3aWR0aD0iMTIiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE0MC41IDE4NC4wIEwxMzkuMCAxODQuOSBMMTM3LjUgMTg1LjggTDEzNS45IDE4Ni44IEwxMzQuNCAxODcuOCBMMTMyLjggMTg4LjggTDEzMS4yIDE4OS45IEwxMjkuNiAxOTEuMCBMMTI4LjAgMTkyLjEgTDEyNi41IDE5My4yIEwxMjQuOSAxOTQuNSBMMTIzLjIgMTk1LjcgTDEyMS42IDE5Ny4wIEwxMjAuMCAxOTguMyBMMTE4LjMgMTk4LjkgTDExNi40IDE5OC45IEwxMTQuNSAxOTguOSBMMTEyLjYgMTk4LjkgTDExMC43IDE5OC45IEwxMDguOCAxOTguOSBMMTA2LjkgMTk4LjkgTDEwNS4wIDE5OC45IEwxMDMuMSAxOTguOSBMMTAxLjIgMTk4LjkgTDk5LjQgMTk4LjkgTDk3LjEgMTk5LjEgTDk0LjEgMjAwLjMgTDkxLjQgMjAxLjggTDg4LjkgMjAzLjMgTDg2LjYgMjA0LjkgTDg0LjIgMjA2LjUgTDgxLjkgMjA4LjIgTDc5LjYgMjA5LjkgTDc3LjMgMjExLjcgTDc1LjIgMjEzLjQgTDczLjMgMjE1LjIgTDcxLjUgMjE3LjAgTDY5LjkgMjE4LjggTDY4LjYgMjIwLjUgTDY3LjYgMjIyLjEgTDY3LjAgMjIzLjcgTDY2LjcgMjI1LjEgTDY2LjkgMjI2LjUgTDY3LjQgMjI3LjYgTDY4LjIgMjI4LjYgTDY5LjUgMjI5LjUgTDcxLjAgMjMwLjIgTDcyLjggMjMwLjcgTDc0LjkgMjMxLjEgTDc3LjMgMjMxLjQgTDc5LjggMjMxLjUgTDgyLjUgMjMxLjYgTDg1LjMgMjMxLjUgTDg4LjMgMjMxLjMgTDkxLjUgMjMwLjkgTDk0LjggMjMwLjQgTDk4LjIgMjI5LjggTDEwMS43IDIyOS4wIEwxMDUuMyAyMjguMSBMMTA5LjAgMjI3LjAgTDExMi43IDIyNS43IEwxMTYuNSAyMjQuMyBMMTIwLjIgMjIyLjggTDEyMy44IDIyMS4yIEwxMjcuMyAyMTkuNSBMMTMwLjYgMjE3LjcgTDEzMy44IDIxNi4wIEwxMzYuOCAyMTQuMiBMMTM5LjYgMjEyLjQgTDE0Mi4zIDIxMC42IEwxNDQuNyAyMDguOSBMMTQ3LjAgMjA3LjIgTDE0OS4yIDIwNS42IEwxNTEuMiAyMDQuMCBMMTUzLjAgMjAyLjQgTDE1NC41IDIwMC45IEwxNTUuNSAxOTkuNSBMMTU0LjUgMTk4LjkgTDE1Mi42IDE5OC45IEwxNTAuNyAxOTguOSBMMTQ4LjggMTk4LjkgTDE0Ny4wIDE5OC45IEwxNDUuMSAxOTguOSBMMTQzLjIgMTk4LjkgTDE0MS4zIDE5OC45IEwxMzkuNCAxOTguOSBMMTM3LjUgMTk4LjkgTDEzNS42IDE5OC45IEwxMzMuOCAxOTguOSBMMTM1LjkgMTk3LjUgTDEzNy44IDE5Ni4yIEwxMzkuNyAxOTUuMCBMMTQxLjUgMTkzLjcgTDE0My4xIDE5Mi42IEwxNDQuNyAxOTEuNCBMMTQ2LjEgMTkwLjMgTDE0Ny41IDE4OS4yIEwxNDguOCAxODguMiBMMTUwLjAgMTg3LjIgTDE1MS4xIDE4Ni4yIEwxNTIuMSAxODUuMyBMMTUzLjEgMTg0LjQgTDE1Mi42IDE4NC4wIEwxNTEuMSAxODQuMCBMMTQ5LjYgMTg0LjAgTDE0OC4xIDE4NC4wIEwxNDYuNiAxODQuMCBMMTQ1LjAgMTg0LjAgTDE0My41IDE4NC4wIEwxNDIuMCAxODQuMCBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE0MC41IDE4NC4wIEwxNDEuNSAxODQuOSBMMTQyLjUgMTg1LjggTDE0My41IDE4Ni44IEwxNDQuNyAxODcuOCBMMTQ2LjAgMTg4LjggTDE0Ny4zIDE4OS45IEwxNDguNyAxOTEuMCBMMTUwLjIgMTkyLjEgTDE1MS44IDE5My4yIEwxNTMuNiAxOTQuNSBMMTU1LjQgMTk1LjcgTDE1Ny4zIDE5Ny4wIEwxNTkuMyAxOTguMyBMMTU5LjIgMTk4LjkgTDE1Ny4zIDE5OC45IEwxNTUuNCAxOTguOSBMMTUzLjUgMTk4LjkgTDE1MS42IDE5OC45IEwxNDkuNyAxOTguOSBMMTQ3LjggMTk4LjkgTDE0NS45IDE5OC45IEwxNDQuMCAxOTguOSBMMTQyLjIgMTk4LjkgTDE0MC4zIDE5OC45IEwxMzguNiAxOTkuMSBMMTM5LjAgMjAwLjMgTDE0MC4zIDIwMS44IEwxNDIuMSAyMDMuMyBMMTQ0LjAgMjA0LjkgTDE0Ni4xIDIwNi41IEwxNDguMyAyMDguMiBMMTUwLjcgMjA5LjkgTDE1My4zIDIxMS43IEwxNTYuMCAyMTMuNCBMMTU4LjkgMjE1LjIgTDE2Mi4xIDIxNy4wIEwxNjUuMyAyMTguOCBMMTY4LjggMjIwLjUgTDE3Mi4zIDIyMi4xIEwxNzYuMCAyMjMuNyBMMTc5LjcgMjI1LjEgTDE4My40IDIyNi41IEwxODcuMiAyMjcuNiBMMTkwLjggMjI4LjYgTDE5NC40IDIyOS41IEwxOTcuOCAyMzAuMiBMMjAxLjIgMjMwLjcgTDIwNC40IDIzMS4xIEwyMDcuNCAyMzEuNCBMMjEwLjMgMjMxLjUgTDIxMy4xIDIzMS42IEwyMTUuNyAyMzEuNSBMMjE4LjEgMjMxLjMgTDIyMC4zIDIzMC45IEwyMjIuMyAyMzAuNCBMMjIzLjkgMjI5LjggTDIyNS4zIDIyOS4wIEwyMjYuMyAyMjguMSBMMjI3LjAgMjI3LjAgTDIyNy4zIDIyNS43IEwyMjcuMiAyMjQuMyBMMjI2LjcgMjIyLjggTDIyNS44IDIyMS4yIEwyMjQuNyAyMTkuNSBMMjIzLjIgMjE3LjcgTDIyMS41IDIxNi4wIEwyMTkuNiAyMTQuMiBMMjE3LjUgMjEyLjQgTDIxNS40IDIxMC42IEwyMTMuMSAyMDguOSBMMjEwLjggMjA3LjIgTDIwOC40IDIwNS42IEwyMDYuMCAyMDQuMCBMMjAzLjYgMjAyLjQgTDIwMS4xIDIwMC45IEwxOTguMSAxOTkuNSBMMTk1LjQgMTk4LjkgTDE5My41IDE5OC45IEwxOTEuNiAxOTguOSBMMTg5LjggMTk4LjkgTDE4Ny45IDE5OC45IEwxODYuMCAxOTguOSBMMTg0LjEgMTk4LjkgTDE4Mi4yIDE5OC45IEwxODAuMyAxOTguOSBMMTc4LjQgMTk4LjkgTDE3Ni41IDE5OC45IEwxNzQuNiAxOTguOSBMMTczLjAgMTk3LjUgTDE3MS40IDE5Ni4yIEwxNjkuOCAxOTUuMCBMMTY4LjIgMTkzLjcgTDE2Ni42IDE5Mi42IEwxNjUuMCAxOTEuNCBMMTYzLjQgMTkwLjMgTDE2MS45IDE4OS4yIEwxNjAuMyAxODguMiBMMTU4LjcgMTg3LjIgTDE1Ny4yIDE4Ni4yIEwxNTUuNiAxODUuMyBMMTU0LjEgMTg0LjQgTDE1Mi42IDE4NC4wIEwxNTEuMSAxODQuMCBMMTQ5LjYgMTg0LjAgTDE0OC4xIDE4NC4wIEwxNDYuNiAxODQuMCBMMTQ1LjAgMTg0LjAgTDE0My41IDE4NC4wIEwxNDIuMCAxODQuMCBaIiBmaWxsPSIjNGE1MTYzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ3IDE4NCkgc2NhbGUoMC43MikiPjxwYXRoIGQ9Ik0tOSAwIFEtMTEgLTE0IC04IC0yOCBMLTMxIC0yOCBRLTM0IC0yOCAtMzMgLTM0IFEtMjggLTYyIDAgLTYyIFEyOCAtNjIgMzMgLTM0IFEzNCAtMjggMzEgLTI4IEw4IC0yOCBRMTEgLTE0IDkgMCBaIiBmaWxsPSIjZmJmM2UyIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zMSAtMjggUS0zNCAtMjggLTMzIC0zNCBRLTI4IC02MiAwIC02MiBRMjggLTYyIDMzIC0zNCBRMzQgLTI4IDMxIC0yOCBaIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTQyIiByPSI1IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii01MCIgcj0iNC41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTciIGN5PSItMzciIHI9IjQuNSIgZmlsbD0iI2ZmZiIvPjwvZz48L2c+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjI5MCIgaGVpZ2h0PSIyNDYiIHJ4PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDYgMCkiPjxjbGlwUGF0aCBpZD0icjEwIj48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjI0NiIgcng9IjEwIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjcjEwKSI+PHJlY3Qgd2lkdGg9IjI5NCIgaGVpZ2h0PSIyNTAiIGZpbGw9IiNmZmZhZjAiLz48cmVjdCB5PSI2NiIgd2lkdGg9IjI5NCIgaGVpZ2h0PSIxODQiIGZpbGw9IiNmMGUwYzQiLz48ZWxsaXBzZSBjeD0iMjI4IiBjeT0iMTI1IiByeD0iMTciIHJ5PSI1LjUiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNMjI4IDEyMyBMMjI4IDQwIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0yMDkuMCAyNS4wIEwyMDIuMCAyNS4wIiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIxMS41IDE1LjUgTDIwNS41IDEyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjE4LjUgOC41IEwyMTUuMCAyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjI4LjAgNi4wIEwyMjguMCAtMS4wIiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIzNy41IDguNSBMMjQxLjAgMi41IiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI0NC41IDE1LjUgTDI1MC41IDEyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjQ3LjAgMjUuMCBMMjU0LjAgMjUuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIyOCIgY3k9IjI1IiByPSIxMy41IiBmaWxsPSIjZmZkZjVlIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iMjIyIiB5PSIzNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjOGE5NWE4IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNDIuNiAxODQuMCBMMTQ0LjAgMTg1LjEgTDE0NS41IDE4Ni4zIEwxNDcuMCAxODcuNCBMMTQ4LjYgMTg4LjcgTDE0OC4yIDE4OS4yIEwxNDYuMiAxODkuMiBMMTQ0LjIgMTg5LjIgTDE0Mi4yIDE4OS4yIEwxNDAuMiAxODkuMiBMMTM4LjIgMTg5LjIgTDEzNi4yIDE4OS4yIEwxMzQuMiAxODkuMiBMMTMyLjIgMTg5LjIgTDEzMC4xIDE4OS4yIEwxMjguNyAxODkuNCBMMTMxLjAgMTkwLjMgTDEzMy40IDE5MS4zIEwxMzUuOCAxOTIuNCBMMTM4LjQgMTkzLjQgTDE0MS4wIDE5NC42IEwxNDMuNyAxOTUuNyBMMTQ2LjUgMTk2LjkgTDE0OS40IDE5OC4xIEwxNTIuNCAxOTkuNCBMMTU1LjUgMjAwLjcgTDE1My44IDIwMC44IEwxNTEuNCAyMDAuOCBMMTQ5LjAgMjAwLjggTDE0Ni43IDIwMC44IEwxNDguOSAyMDIuMCBMMTUyLjEgMjAzLjQgTDE1NS4zIDIwNC45IEwxNTguNyAyMDYuNCBMMTYyLjIgMjA4LjAgTDE2NS45IDIwOS42IEwxNjkuNyAyMTEuMyBMMTczLjYgMjEzLjEgTDE3Ny44IDIxNS4wIEwxNzYuNyAyMTUuNSBMMTczLjkgMjE1LjUgTDE3MS4xIDIxNS41IEwxNzEuOSAyMTYuNSBMMTc2LjIgMjE4LjUgTDE4MC42IDIyMC42IEwxODUuMyAyMjIuOSBMMTkwLjEgMjI1LjIgTDE5NS4yIDIyNy42IEwyMDAuNiAyMzAuMiBMMjA2LjIgMjMyLjkgTDIxMi4yIDIzNS43IEwyMTguNCAyMzguNyBMMjI1LjAgMjQxLjggTDIyOC4yIDI0Mi40IEwyMjYuMSAyMzkuMiBMMjI0LjEgMjM2LjIgTDIyMi4zIDIzMy40IEwyMjAuNSAyMzAuNiBMMjE4LjggMjI4LjEgTDIxNy4yIDIyNS42IEwyMTUuNyAyMjMuMyBMMjE0LjIgMjIxLjAgTDIxMi45IDIxOC45IEwyMTEuNSAyMTYuOSBMMjA5LjggMjE1LjUgTDIwNy4wIDIxNS41IEwyMDQuMSAyMTUuNSBMMjAxLjUgMjE1LjMgTDIwMC41IDIxMy40IEwxOTkuNSAyMTEuNyBMMTk4LjYgMjA5LjkgTDE5Ny44IDIwOC4zIEwxOTcuMCAyMDYuNyBMMTk2LjEgMjA1LjIgTDE5NS40IDIwMy43IEwxOTQuNiAyMDIuMyBMMTkzLjkgMjAwLjkgTDE5MS42IDIwMC44IEwxODkuMiAyMDAuOCBMMTg2LjkgMjAwLjggTDE4NC41IDIwMC44IEwxODMuOSAxOTkuNiBMMTgzLjQgMTk4LjMgTDE4My4wIDE5Ny4xIEwxODIuNSAxOTUuOSBMMTgyLjEgMTk0LjggTDE4MS42IDE5My42IEwxODEuMiAxOTIuNiBMMTgwLjggMTkxLjUgTDE4MC40IDE5MC41IEwxODAuMSAxODkuNSBMMTc4LjYgMTg5LjIgTDE3Ni42IDE4OS4yIEwxNzQuNiAxODkuMiBMMTcyLjUgMTg5LjIgTDE3MC41IDE4OS4yIEwxNjguNSAxODkuMiBMMTY2LjUgMTg5LjIgTDE2NC41IDE4OS4yIEwxNjIuNSAxODkuMiBMMTYwLjUgMTg5LjIgTDE1OC42IDE4OC45IEwxNTYuNyAxODcuNyBMMTU1LjAgMTg2LjUgTDE1My4zIDE4NS4zIEwxNTEuNyAxODQuMiBMMTQ5LjkgMTg0LjAgTDE0OC4xIDE4NC4wIEwxNDYuMiAxODQuMCBMMTQ0LjQgMTg0LjAgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNDIuNiAxODQuMCBMMTQxLjAgMTg1LjEgTDEzOS4zIDE4Ni4zIEwxMzcuNiAxODcuNCBMMTM1LjggMTg4LjcgTDEzMy44IDE4OS4yIEwxMzEuOCAxODkuMiBMMTI5LjggMTg5LjIgTDEyNy44IDE4OS4yIEwxMjUuOCAxODkuMiBMMTIzLjggMTg5LjIgTDEyMS44IDE4OS4yIEwxMTkuOCAxODkuMiBMMTE3LjggMTg5LjIgTDExNS44IDE4OS4yIEwxMTQuMCAxODkuNCBMMTEzLjYgMTkwLjMgTDExMy4yIDE5MS4zIEwxMTIuOCAxOTIuNCBMMTEyLjQgMTkzLjQgTDExMi4wIDE5NC42IEwxMTEuNiAxOTUuNyBMMTExLjEgMTk2LjkgTDExMC43IDE5OC4xIEwxMTAuMiAxOTkuNCBMMTA5LjcgMjAwLjcgTDEwNy41IDIwMC44IEwxMDUuMiAyMDAuOCBMMTAyLjggMjAwLjggTDEwMC40IDIwMC44IEw5OS41IDIwMi4wIEw5OC44IDIwMy40IEw5OC4wIDIwNC45IEw5Ny4yIDIwNi40IEw5Ni40IDIwOC4wIEw5NS41IDIwOS42IEw5NC42IDIxMS4zIEw5My43IDIxMy4xIEw5Mi43IDIxNS4wIEw5MC40IDIxNS41IEw4Ny41IDIxNS41IEw4NC43IDIxNS41IEw4Mi43IDIxNi41IEw4MS40IDIxOC41IEw4MC4wIDIyMC42IEw3OC42IDIyMi45IEw3Ny4wIDIyNS4yIEw3NS41IDIyNy42IEw3My44IDIzMC4yIEw3Mi4wIDIzMi45IEw3MC4yIDIzNS43IEw2OC4zIDIzOC43IEw2Ni4yIDI0MS44IEw2Ny44IDI0Mi40IEw3NC41IDIzOS4yIEw4MC44IDIzNi4yIEw4Ni43IDIzMy40IEw5Mi40IDIzMC42IEw5Ny44IDIyOC4xIEwxMDMuMCAyMjUuNiBMMTA3LjkgMjIzLjMgTDExMi42IDIyMS4wIEwxMTcuMCAyMTguOSBMMTIxLjMgMjE2LjkgTDEyMy40IDIxNS41IEwxMjAuNiAyMTUuNSBMMTE3LjggMjE1LjUgTDExNS41IDIxNS4zIEwxMTkuNiAyMTMuNCBMMTIzLjYgMjExLjcgTDEyNy41IDIwOS45IEwxMzEuMSAyMDguMyBMMTM0LjcgMjA2LjcgTDEzOC4xIDIwNS4yIEwxNDEuNCAyMDMuNyBMMTQ0LjUgMjAyLjMgTDE0Ny42IDIwMC45IEwxNDUuNCAyMDAuOCBMMTQzLjAgMjAwLjggTDE0MC43IDIwMC44IEwxMzguMyAyMDAuOCBMMTQxLjEgMTk5LjYgTDE0NC4xIDE5OC4zIEwxNDcuMCAxOTcuMSBMMTQ5LjggMTk1LjkgTDE1Mi41IDE5NC44IEwxNTUuMiAxOTMuNiBMMTU3LjcgMTkyLjYgTDE2MC4yIDE5MS41IEwxNjIuNiAxOTAuNSBMMTY0LjkgMTg5LjUgTDE2NC4yIDE4OS4yIEwxNjIuMiAxODkuMiBMMTYwLjIgMTg5LjIgTDE1OC4yIDE4OS4yIEwxNTYuMiAxODkuMiBMMTU0LjIgMTg5LjIgTDE1Mi4yIDE4OS4yIEwxNTAuMiAxODkuMiBMMTQ4LjIgMTg5LjIgTDE0Ni4yIDE4OS4yIEwxNDUuMSAxODguOSBMMTQ2LjcgMTg3LjcgTDE0OC4yIDE4Ni41IEwxNDkuNyAxODUuMyBMMTUxLjIgMTg0LjIgTDE0OS45IDE4NC4wIEwxNDguMSAxODQuMCBMMTQ2LjIgMTg0LjAgTDE0NC40IDE4NC4wIFoiIGZpbGw9IiM0YTUxNjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDcgMTg0KSBzY2FsZSgwLjc0KSI+PHBhdGggZD0iTS02IDAgTC02IC0xMSBMLTMyIC0xMSBMLTE1IC0zMCBMLTI1IC0zMCBMLTEwIC00NyBMLTE4IC00NyBMMCAtNjggTDE4IC00NyBMMTAgLTQ3IEwyNSAtMzAgTDE1IC0zMCBMMzIgLTExIEw2IC0xMSBMNiAwIFoiIGZpbGw9IiM1N2FiNjgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTYgMCBMLTYgLTExIEw2IC0xMSBMNiAwIFoiIGZpbGw9IiNhODcwM2EiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PC9nPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyOTAiIGhlaWdodD0iMjQ2IiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PC9zdmc+",
+       "ratio": 0.4167
+      }
+     ]
+    },
+    {
+     "anw": "Wo steht die Lampe? Male sie.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjUwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjI1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PGNsaXBQYXRoIGlkPSJyMTEiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyOTAiIGhlaWdodD0iMjQ2IiByeD0iMTAiLz48L2NsaXBQYXRoPjxnIGNsaXAtcGF0aD0idXJsKCNyMTEpIj48cmVjdCB3aWR0aD0iMjk0IiBoZWlnaHQ9IjI1MCIgZmlsbD0iI2ZmZmFmMCIvPjxyZWN0IHk9IjY2IiB3aWR0aD0iMjk0IiBoZWlnaHQ9IjE4NCIgZmlsbD0iI2YwZTBjNCIvPjxwYXRoIGQ9Ik0xMDMuNSAxODAuMCBMMTAxLjMgMTgwLjggTDk5LjEgMTgxLjcgTDk2LjggMTgyLjYgTDk0LjUgMTgzLjUgTDkyLjEgMTg0LjUgTDg5LjcgMTg1LjUgTDg3LjMgMTg2LjUgTDg0LjkgMTg3LjUgTDgyLjQgMTg4LjYgTDc5LjkgMTg5LjcgTDc3LjMgMTkwLjkgTDc0LjcgMTkyLjEgTDcyLjEgMTkzLjMgTDY5LjkgMTkzLjkgTDY4LjAgMTkzLjkgTDY2LjEgMTkzLjkgTDY0LjIgMTkzLjkgTDYyLjMgMTkzLjkgTDYwLjQgMTkzLjkgTDU4LjYgMTkzLjkgTDU2LjcgMTkzLjkgTDU0LjggMTkzLjkgTDUyLjkgMTkzLjkgTDUxLjAgMTkzLjkgTDQ4LjYgMTk0LjEgTDQ0LjYgMTk1LjIgTDQwLjggMTk2LjYgTDM3LjIgMTk4LjAgTDMzLjYgMTk5LjUgTDMwLjAgMjAxLjAgTDI2LjQgMjAyLjYgTDIyLjggMjA0LjEgTDE5LjMgMjA1LjggTDE1LjggMjA3LjQgTDEyLjUgMjA5LjEgTDkuMyAyMTAuOCBMNi40IDIxMi40IEwzLjggMjE0LjAgTDEuNSAyMTUuNSBMLTAuMyAyMTcuMCBMLTEuNyAyMTguNCBMLTIuNSAyMTkuNiBMLTIuOSAyMjAuNyBMLTIuOCAyMjEuNiBMLTIuMiAyMjIuNCBMLTEuMiAyMjMuMSBMMC4yIDIyMy42IEwyLjAgMjIzLjkgTDQuMSAyMjQuMiBMNi41IDIyNC4zIEw5LjIgMjI0LjMgTDEyLjEgMjI0LjMgTDE1LjMgMjI0LjEgTDE4LjcgMjIzLjcgTDIyLjMgMjIzLjMgTDI2LjIgMjIyLjcgTDMwLjQgMjIyLjAgTDM0LjcgMjIxLjEgTDM5LjIgMjIwLjEgTDQzLjkgMjE4LjkgTDQ4LjcgMjE3LjYgTDUzLjYgMjE2LjIgTDU4LjQgMjE0LjcgTDYzLjIgMjEzLjEgTDY3LjkgMjExLjQgTDcyLjQgMjA5LjggTDc2LjggMjA4LjEgTDgxLjAgMjA2LjUgTDg1LjAgMjA0LjggTDg4LjcgMjAzLjIgTDkyLjMgMjAxLjYgTDk1LjcgMjAwLjEgTDk4LjkgMTk4LjYgTDEwMS45IDE5Ny4yIEwxMDQuNiAxOTUuOCBMMTA2LjYgMTk0LjUgTDEwNi4yIDE5My45IEwxMDQuMyAxOTMuOSBMMTAyLjQgMTkzLjkgTDEwMC41IDE5My45IEw5OC42IDE5My45IEw5Ni43IDE5My45IEw5NC44IDE5My45IEw5Mi45IDE5My45IEw5MS4wIDE5My45IEw4OS4xIDE5My45IEw4Ny4zIDE5My45IEw4NS41IDE5My45IEw4OC42IDE5Mi42IEw5MS41IDE5MS40IEw5NC4zIDE5MC4yIEw5Ny4wIDE4OS4xIEw5OS42IDE4OC4wIEwxMDIuMCAxODYuOSBMMTA0LjMgMTg1LjkgTDEwNi41IDE4NC45IEwxMDguNiAxODMuOSBMMTEwLjUgMTgzLjAgTDExMi40IDE4Mi4xIEwxMTQuMiAxODEuMiBMMTE1LjggMTgwLjMgTDExNS42IDE4MC4wIEwxMTQuMSAxODAuMCBMMTEyLjYgMTgwLjAgTDExMS4xIDE4MC4wIEwxMDkuNiAxODAuMCBMMTA4LjAgMTgwLjAgTDEwNi41IDE4MC4wIEwxMDUuMCAxODAuMCBaIiBmaWxsPSIjNGE1MTYzIi8+PHBhdGggZD0iTTE4NS42IDE5Mi4wIEwxODQuNiAxOTMuMyBMMTgzLjYgMTk0LjYgTDE4Mi42IDE5NS45IEwxODEuNiAxOTcuMyBMMTc5LjkgMTk3LjkgTDE3Ny45IDE5Ny45IEwxNzUuOSAxOTcuOSBMMTczLjkgMTk3LjkgTDE3MS45IDE5Ny45IEwxNjkuOSAxOTcuOSBMMTY3LjkgMTk3LjkgTDE2NS45IDE5Ny45IEwxNjMuOSAxOTcuOSBMMTYxLjkgMTk3LjkgTDE2MC4yIDE5OC4xIEwxNjAuNCAxOTkuMiBMMTYwLjYgMjAwLjMgTDE2MC44IDIwMS41IEwxNjEuMCAyMDIuNyBMMTYxLjMgMjA0LjAgTDE2MS41IDIwNS4zIEwxNjEuOCAyMDYuNiBMMTYyLjAgMjA4LjAgTDE2Mi4zIDIwOS40IEwxNjIuNiAyMTAuOSBMMTYwLjUgMjExLjEgTDE1OC4yIDIxMS4xIEwxNTUuOCAyMTEuMSBMMTUzLjQgMjExLjEgTDE1My4yIDIxMi41IEwxNTMuMyAyMTQuMSBMMTUzLjQgMjE1LjcgTDE1My41IDIxNy40IEwxNTMuNiAyMTkuMiBMMTUzLjcgMjIxLjEgTDE1My44IDIyMy4xIEwxNTQuMCAyMjUuMSBMMTU0LjEgMjI3LjIgTDE1Mi4wIDIyNy43IEwxNDkuMiAyMjcuNyBMMTQ2LjQgMjI3LjcgTDE0NS4wIDIyOC45IEwxNDQuOSAyMzEuMiBMMTQ0LjcgMjMzLjYgTDE0NC42IDIzNi4xIEwxNDQuNSAyMzguOCBMMTQ0LjMgMjQxLjUgTDE0NC4yIDI0NC40IEwxNDQuMCAyNDcuNSBMMTQzLjkgMjUwLjcgTDE0My43IDI1NC4xIEwxNDMuNSAyNTcuNyBMMTQ1LjQgMjU4LjMgTDE1MC4yIDI1NC43IEwxNTQuNyAyNTEuMyBMMTU5LjAgMjQ4LjEgTDE2My4xIDI0NS4wIEwxNjcuMCAyNDIuMCBMMTcwLjcgMjM5LjMgTDE3NC4yIDIzNi42IEwxNzcuNSAyMzQuMSBMMTgwLjcgMjMxLjYgTDE4My44IDIyOS4zIEwxODUuMSAyMjcuNyBMMTgyLjIgMjI3LjcgTDE3OS40IDIyNy43IEwxNzcuMSAyMjcuNiBMMTgwLjEgMjI1LjQgTDE4My4wIDIyMy40IEwxODUuOCAyMjEuNCBMMTg4LjUgMjE5LjYgTDE5MS4xIDIxNy44IEwxOTMuNiAyMTYuMCBMMTk2LjAgMjE0LjMgTDE5OC4zIDIxMi43IEwyMDAuNiAyMTEuMiBMMTk4LjQgMjExLjEgTDE5Ni4wIDIxMS4xIEwxOTMuNiAyMTEuMSBMMTkxLjMgMjExLjEgTDE5My4zIDIwOS43IEwxOTUuNiAyMDguMyBMMTk3LjggMjA2LjkgTDE5OS45IDIwNS41IEwyMDEuOSAyMDQuMiBMMjAzLjkgMjAyLjkgTDIwNS44IDIwMS43IEwyMDcuNiAyMDAuNSBMMjA5LjQgMTk5LjQgTDIxMS4yIDE5OC4zIEwyMTAuMyAxOTcuOSBMMjA4LjMgMTk3LjkgTDIwNi4zIDE5Ny45IEwyMDQuMyAxOTcuOSBMMjAyLjMgMTk3LjkgTDIwMC4zIDE5Ny45IEwxOTguMyAxOTcuOSBMMTk2LjMgMTk3LjkgTDE5NC4zIDE5Ny45IEwxOTIuMyAxOTcuOSBMMTkxLjAgMTk3LjYgTDE5MS45IDE5Ni4yIEwxOTIuNyAxOTQuOCBMMTkzLjUgMTkzLjUgTDE5NC4zIDE5Mi4yIEwxOTIuOSAxOTIuMCBMMTkxLjEgMTkyLjAgTDE4OS4yIDE5Mi4wIEwxODcuNCAxOTIuMCBaIiBmaWxsPSIjNGE1MTYzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEwIDE4MCkgc2NhbGUoMC43MikiPjxwYXRoIGQ9Ik0tOSAwIFEtMTEgLTE0IC04IC0yOCBMLTMxIC0yOCBRLTM0IC0yOCAtMzMgLTM0IFEtMjggLTYyIDAgLTYyIFEyOCAtNjIgMzMgLTM0IFEzNCAtMjggMzEgLTI4IEw4IC0yOCBRMTEgLTE0IDkgMCBaIiBmaWxsPSIjZmJmM2UyIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zMSAtMjggUS0zNCAtMjggLTMzIC0zNCBRLTI4IC02MiAwIC02MiBRMjggLTYyIDMzIC0zNCBRMzQgLTI4IDMxIC0yOCBaIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTQyIiByPSI1IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii01MCIgcj0iNC41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTciIGN5PSItMzciIHI9IjQuNSIgZmlsbD0iI2ZmZiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOTAgMTkyKSBzY2FsZSgwLjc0KSI+PHBhdGggZD0iTS02IDAgTC02IC0xMSBMLTMyIC0xMSBMLTE1IC0zMCBMLTI1IC0zMCBMLTEwIC00NyBMLTE4IC00NyBMMCAtNjggTDE4IC00NyBMMTAgLTQ3IEwyNSAtMzAgTDE1IC0zMCBMMzIgLTExIEw2IC0xMSBMNiAwIFoiIGZpbGw9IiM1N2FiNjgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTYgMCBMLTYgLTExIEw2IC0xMSBMNiAwIFoiIGZpbGw9IiNhODcwM2EiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PC9nPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyOTAiIGhlaWdodD0iMjQ2IiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzA2IDApIj48Y2xpcFBhdGggaWQ9InIxMiI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjI5MCIgaGVpZ2h0PSIyNDYiIHJ4PSIxMCIvPjwvY2xpcFBhdGg+PGcgY2xpcC1wYXRoPSJ1cmwoI3IxMikiPjxyZWN0IHdpZHRoPSIyOTQiIGhlaWdodD0iMjUwIiBmaWxsPSIjZmZmYWYwIi8+PHJlY3QgeT0iNjYiIHdpZHRoPSIyOTQiIGhlaWdodD0iMTg0IiBmaWxsPSIjZjBlMGM0Ii8+PHBhdGggZD0iTTcxLjEgMTg2LjAgTDY5LjAgMTg3LjIgTDY2LjkgMTg4LjUgTDY0LjggMTg5LjggTDYyLjggMTkxLjIgTDYwLjggMTkyLjcgTDU4LjkgMTk0LjIgTDU3LjAgMTk1LjkgTDU1LjMgMTk3LjUgTDUzLjYgMTk5LjMgTDUyLjAgMjAxLjEgTDUwLjYgMjAyLjkgTDQ5LjMgMjA0LjggTDQ4LjMgMjA2LjcgTDQ3LjUgMjA4LjYgTDQ3LjEgMjEwLjQgTDQ0LjcgMjEyLjIgTDQwLjUgMjE0LjMgTDM2LjIgMjE2LjYgTDMxLjkgMjE5LjMgTDI3LjUgMjIyLjMgTDIzLjIgMjI1LjUgTDE4LjkgMjI4LjkgTDE0LjUgMjMyLjYgTDEwLjAgMjM2LjYgTDUuNCAyNDAuOCBMMC41IDI0NS4zIEwzLjkgMjQ0LjUgTDEwLjQgMjQxLjUgTDE2LjYgMjM4LjYgTDIyLjUgMjM1LjkgTDI1LjcgMjM2LjEgTDI4LjggMjM2LjUgTDMyLjQgMjM2LjYgTDM2LjMgMjM2LjQgTDQwLjYgMjM1LjggTDQyLjUgMjM3LjAgTDQyLjggMjM5LjcgTDQzLjIgMjQyLjcgTDQzLjUgMjQ1LjcgTDQ2LjggMjQzLjUgTDUxLjEgMjM5LjEgTDU1LjAgMjM1LjAgTDU4LjYgMjMxLjEgTDYxLjYgMjI3LjUgTDY0LjMgMjI0LjIgTDY2LjQgMjIxLjAgTDY3LjkgMjE4LjIgTDY4LjggMjE1LjcgTDY5LjEgMjEzLjQgTDY5LjAgMjExLjUgTDcxLjggMjA5LjcgTDc1LjEgMjA3LjggTDc4LjEgMjA1LjkgTDgwLjkgMjA0LjEgTDgzLjQgMjAyLjIgTDg1LjcgMjAwLjQgTDg3LjggMTk4LjYgTDg5LjYgMTk2LjkgTDkxLjIgMTk1LjIgTDkyLjYgMTkzLjYgTDkzLjggMTkyLjEgTDk0LjggMTkwLjYgTDk1LjYgMTg5LjMgTDk2LjMgMTg3LjkgTDk2LjcgMTg2LjcgTDk3LjYgMTg2LjEgTDk5LjEgMTg2LjYgTDEwMC4yIDE4Ny4zIEwxMDEuMCAxODguMiBMMTAxLjMgMTg5LjQgTDEwMS4yIDE5MC43IEwxMDAuOCAxOTIuMSBMMTAwLjAgMTkzLjYgTDk5LjAgMTk1LjIgTDk3LjYgMTk2LjggTDk2LjAgMTk4LjYgTDk0LjggMjAwLjQgTDk1LjUgMjAxLjcgTDk3LjkgMjAxLjkgTDEwMC42IDIwMC44IEwxMDIuNyAxOTkuMSBMMTA0LjEgMTk3LjQgTDEwNS4yIDE5NS43IEwxMDYuMSAxOTQuMSBMMTA2LjggMTkyLjUgTDEwNy4zIDE5MS4xIEwxMDcuNSAxODkuNyBMMTA3LjUgMTg4LjUgTDEwNy4yIDE4Ny4zIEwxMDYuNiAxODYuMyBMMTA1LjggMTg1LjUgTDEwNC42IDE4NC44IEwxMDMuMiAxODQuMyBMMTAxLjUgMTg0LjAgTDk5LjYgMTgzLjkgTDk3LjYgMTg0LjAgTDk1LjcgMTg0LjAgTDkzLjcgMTg0LjAgTDkxLjggMTg0LjAgTDg5LjggMTg0LjAgTDg3LjkgMTg0LjAgTDg1LjkgMTg0LjAgTDg0LjAgMTg0LjAgTDgyLjAgMTg0LjAgTDgwLjEgMTg0LjAgTDc4LjEgMTg0LjAgTDc2LjIgMTg0LjAgTDc0LjIgMTg0LjAgTDcyLjYgMTg0LjggWiIgZmlsbD0iIzRhNTE2MyIvPjxwYXRoIGQ9Ik0yMDMuNSAxODYuMCBMMjA0LjIgMTg2LjkgTDIwNC45IDE4Ny45IEwyMDUuNyAxODguOSBMMjA2LjYgMTg5LjkgTDIwNy41IDE5MS4wIEwyMDguNSAxOTIuMSBMMjA5LjYgMTkzLjIgTDIxMC44IDE5NC40IEwyMTIuMCAxOTUuNiBMMjEzLjQgMTk2LjggTDIxNC44IDE5OC4xIEwyMTYuMyAxOTkuNCBMMjE4LjAgMjAwLjggTDIxNy42IDIwMS40IEwyMTUuNyAyMDEuNCBMMjEzLjggMjAxLjQgTDIxMi4wIDIwMS40IEwyMTAuMSAyMDEuNCBMMjA4LjIgMjAxLjQgTDIwNi4zIDIwMS40IEwyMDQuNCAyMDEuNCBMMjAyLjUgMjAxLjQgTDIwMC42IDIwMS40IEwxOTguNyAyMDEuNCBMMTk3LjAgMjAxLjYgTDE5Ny4wIDIwMi45IEwxOTcuOSAyMDQuNCBMMTk5LjIgMjA2LjAgTDIwMC42IDIwNy42IEwyMDIuMiAyMDkuMyBMMjAzLjkgMjExLjAgTDIwNS44IDIxMi44IEwyMDcuOCAyMTQuNiBMMjEwLjAgMjE2LjQgTDIxMi40IDIxOC4zIEwyMTUuMCAyMjAuMSBMMjE3LjcgMjIxLjkgTDIyMC42IDIyMy43IEwyMjMuNyAyMjUuNCBMMjI2LjkgMjI3LjAgTDIzMC4yIDIyOC41IEwyMzMuNSAyMjkuOSBMMjM2LjggMjMxLjEgTDI0MC4yIDIzMi4yIEwyNDMuNSAyMzMuMCBMMjQ2LjggMjMzLjggTDI0OS45IDIzNC4zIEwyNTMuMCAyMzQuNyBMMjU2LjAgMjM1LjAgTDI1OC44IDIzNS4yIEwyNjEuNiAyMzUuMiBMMjY0LjIgMjM1LjEgTDI2Ni43IDIzNC45IEwyNjkuMCAyMzQuNSBMMjcxLjEgMjM0LjAgTDI3My4wIDIzMy40IEwyNzQuNiAyMzIuNSBMMjc1LjkgMjMxLjYgTDI3Ni45IDIzMC40IEwyNzcuNSAyMjkuMSBMMjc3LjkgMjI3LjcgTDI3Ny44IDIyNi4xIEwyNzcuNSAyMjQuNCBMMjc2LjggMjIyLjcgTDI3NS45IDIyMC45IEwyNzQuOCAyMTkuMCBMMjczLjQgMjE3LjIgTDI3MS45IDIxNS4zIEwyNzAuMiAyMTMuNSBMMjY4LjUgMjExLjcgTDI2Ni43IDIxMC4wIEwyNjQuOCAyMDguMyBMMjYyLjkgMjA2LjcgTDI2MS4wIDIwNS4xIEwyNTguOSAyMDMuNSBMMjU2LjQgMjAyLjEgTDI1My45IDIwMS40IEwyNTIuMCAyMDEuNCBMMjUwLjEgMjAxLjQgTDI0OC4yIDIwMS40IEwyNDYuMyAyMDEuNCBMMjQ0LjQgMjAxLjQgTDI0Mi41IDIwMS40IEwyNDAuNiAyMDEuNCBMMjM4LjggMjAxLjQgTDIzNi45IDIwMS40IEwyMzUuMCAyMDEuNCBMMjMzLjEgMjAxLjQgTDIzMS45IDIwMC4wIEwyMzAuNyAxOTguNiBMMjI5LjUgMTk3LjMgTDIyOC4yIDE5Ni4xIEwyMjcuMCAxOTQuOCBMMjI1LjggMTkzLjcgTDIyNC41IDE5Mi41IEwyMjMuMyAxOTEuNCBMMjIyLjAgMTkwLjMgTDIyMC44IDE4OS4zIEwyMTkuNSAxODguMyBMMjE4LjMgMTg3LjMgTDIxNy4wIDE4Ni40IEwyMTUuNiAxODYuMCBMMjE0LjEgMTg2LjAgTDIxMi42IDE4Ni4wIEwyMTEuMSAxODYuMCBMMjA5LjYgMTg2LjAgTDIwOC4wIDE4Ni4wIEwyMDYuNSAxODYuMCBMMjA1LjAgMTg2LjAgWiIgZmlsbD0iIzRhNTE2MyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDg0IDE4Nikgc2NhbGUoMC44NikiPjxwYXRoIGQ9Ik0tMTUgMCBDLTIwIC0xNCAtMTUgLTI4IC05IC0zNCBDLTE1IC00MCAtMTUgLTQ3IC0xMyAtNTggTC02IC01MiBDLTMgLTUzIDMgLTUzIDYgLTUyIEwxMyAtNTggQzE1IC00NyAxNSAtNDAgOSAtMzQgQzE1IC0yOCAyMCAtMTQgMTUgMCBDMjQgLTIgMjYgLTEyIDI0IC0yMCBDMjMgLTI1IDMwIC0yNiAzMSAtMjAgQzMzIC02IDI2IDUgMTUgNCBMLTE1IDQgWiIgZmlsbD0iI2YwOGMzYSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTQzIiByPSIyIiBmaWxsPSIjMWUyNjMzIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii00MyIgcj0iMiIgZmlsbD0iIzFlMjYzMyIvPjxwYXRoIGQ9Ik0tMyAtMzggUTAgLTM1IDMgLTM4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS42Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIxMCAxODYpIHNjYWxlKDAuNzIpIj48cGF0aCBkPSJNLTkgMCBRLTExIC0xNCAtOCAtMjggTC0zMSAtMjggUS0zNCAtMjggLTMzIC0zNCBRLTI4IC02MiAwIC02MiBRMjggLTYyIDMzIC0zNCBRMzQgLTI4IDMxIC0yOCBMOCAtMjggUTExIC0xNCA5IDAgWiIgZmlsbD0iI2ZiZjNlMiIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMzEgLTI4IFEtMzQgLTI4IC0zMyAtMzQgUS0yOCAtNjIgMCAtNjIgUTI4IC02MiAzMyAtMzQgUTM0IC0yOCAzMSAtMjggWiIgZmlsbD0iI2UyNTEzYiIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0xNCIgY3k9Ii00MiIgcj0iNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNTAiIHI9IjQuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE3IiBjeT0iLTM3IiByPSI0LjUiIGZpbGw9IiNmZmYiLz48L2c+PC9nPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyOTAiIGhlaWdodD0iMjQ2IiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PC9zdmc+",
+     "ratio": 0.4167,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 152,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjUwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjI1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PGNsaXBQYXRoIGlkPSJyMTMiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyOTAiIGhlaWdodD0iMjQ2IiByeD0iMTAiLz48L2NsaXBQYXRoPjxnIGNsaXAtcGF0aD0idXJsKCNyMTMpIj48cmVjdCB3aWR0aD0iMjk0IiBoZWlnaHQ9IjI1MCIgZmlsbD0iI2ZmZmFmMCIvPjxyZWN0IHk9IjY2IiB3aWR0aD0iMjk0IiBoZWlnaHQ9IjE4NCIgZmlsbD0iI2YwZTBjNCIvPjxwYXRoIGQ9Ik0xMDMuNSAxODAuMCBMMTAxLjMgMTgwLjggTDk5LjEgMTgxLjcgTDk2LjggMTgyLjYgTDk0LjUgMTgzLjUgTDkyLjEgMTg0LjUgTDg5LjcgMTg1LjUgTDg3LjMgMTg2LjUgTDg0LjkgMTg3LjUgTDgyLjQgMTg4LjYgTDc5LjkgMTg5LjcgTDc3LjMgMTkwLjkgTDc0LjcgMTkyLjEgTDcyLjEgMTkzLjMgTDY5LjkgMTkzLjkgTDY4LjAgMTkzLjkgTDY2LjEgMTkzLjkgTDY0LjIgMTkzLjkgTDYyLjMgMTkzLjkgTDYwLjQgMTkzLjkgTDU4LjYgMTkzLjkgTDU2LjcgMTkzLjkgTDU0LjggMTkzLjkgTDUyLjkgMTkzLjkgTDUxLjAgMTkzLjkgTDQ4LjYgMTk0LjEgTDQ0LjYgMTk1LjIgTDQwLjggMTk2LjYgTDM3LjIgMTk4LjAgTDMzLjYgMTk5LjUgTDMwLjAgMjAxLjAgTDI2LjQgMjAyLjYgTDIyLjggMjA0LjEgTDE5LjMgMjA1LjggTDE1LjggMjA3LjQgTDEyLjUgMjA5LjEgTDkuMyAyMTAuOCBMNi40IDIxMi40IEwzLjggMjE0LjAgTDEuNSAyMTUuNSBMLTAuMyAyMTcuMCBMLTEuNyAyMTguNCBMLTIuNSAyMTkuNiBMLTIuOSAyMjAuNyBMLTIuOCAyMjEuNiBMLTIuMiAyMjIuNCBMLTEuMiAyMjMuMSBMMC4yIDIyMy42IEwyLjAgMjIzLjkgTDQuMSAyMjQuMiBMNi41IDIyNC4zIEw5LjIgMjI0LjMgTDEyLjEgMjI0LjMgTDE1LjMgMjI0LjEgTDE4LjcgMjIzLjcgTDIyLjMgMjIzLjMgTDI2LjIgMjIyLjcgTDMwLjQgMjIyLjAgTDM0LjcgMjIxLjEgTDM5LjIgMjIwLjEgTDQzLjkgMjE4LjkgTDQ4LjcgMjE3LjYgTDUzLjYgMjE2LjIgTDU4LjQgMjE0LjcgTDYzLjIgMjEzLjEgTDY3LjkgMjExLjQgTDcyLjQgMjA5LjggTDc2LjggMjA4LjEgTDgxLjAgMjA2LjUgTDg1LjAgMjA0LjggTDg4LjcgMjAzLjIgTDkyLjMgMjAxLjYgTDk1LjcgMjAwLjEgTDk4LjkgMTk4LjYgTDEwMS45IDE5Ny4yIEwxMDQuNiAxOTUuOCBMMTA2LjYgMTk0LjUgTDEwNi4yIDE5My45IEwxMDQuMyAxOTMuOSBMMTAyLjQgMTkzLjkgTDEwMC41IDE5My45IEw5OC42IDE5My45IEw5Ni43IDE5My45IEw5NC44IDE5My45IEw5Mi45IDE5My45IEw5MS4wIDE5My45IEw4OS4xIDE5My45IEw4Ny4zIDE5My45IEw4NS41IDE5My45IEw4OC42IDE5Mi42IEw5MS41IDE5MS40IEw5NC4zIDE5MC4yIEw5Ny4wIDE4OS4xIEw5OS42IDE4OC4wIEwxMDIuMCAxODYuOSBMMTA0LjMgMTg1LjkgTDEwNi41IDE4NC45IEwxMDguNiAxODMuOSBMMTEwLjUgMTgzLjAgTDExMi40IDE4Mi4xIEwxMTQuMiAxODEuMiBMMTE1LjggMTgwLjMgTDExNS42IDE4MC4wIEwxMTQuMSAxODAuMCBMMTEyLjYgMTgwLjAgTDExMS4xIDE4MC4wIEwxMDkuNiAxODAuMCBMMTA4LjAgMTgwLjAgTDEwNi41IDE4MC4wIEwxMDUuMCAxODAuMCBaIiBmaWxsPSIjNGE1MTYzIi8+PHBhdGggZD0iTTE4NS42IDE5Mi4wIEwxODQuNiAxOTMuMyBMMTgzLjYgMTk0LjYgTDE4Mi42IDE5NS45IEwxODEuNiAxOTcuMyBMMTc5LjkgMTk3LjkgTDE3Ny45IDE5Ny45IEwxNzUuOSAxOTcuOSBMMTczLjkgMTk3LjkgTDE3MS45IDE5Ny45IEwxNjkuOSAxOTcuOSBMMTY3LjkgMTk3LjkgTDE2NS45IDE5Ny45IEwxNjMuOSAxOTcuOSBMMTYxLjkgMTk3LjkgTDE2MC4yIDE5OC4xIEwxNjAuNCAxOTkuMiBMMTYwLjYgMjAwLjMgTDE2MC44IDIwMS41IEwxNjEuMCAyMDIuNyBMMTYxLjMgMjA0LjAgTDE2MS41IDIwNS4zIEwxNjEuOCAyMDYuNiBMMTYyLjAgMjA4LjAgTDE2Mi4zIDIwOS40IEwxNjIuNiAyMTAuOSBMMTYwLjUgMjExLjEgTDE1OC4yIDIxMS4xIEwxNTUuOCAyMTEuMSBMMTUzLjQgMjExLjEgTDE1My4yIDIxMi41IEwxNTMuMyAyMTQuMSBMMTUzLjQgMjE1LjcgTDE1My41IDIxNy40IEwxNTMuNiAyMTkuMiBMMTUzLjcgMjIxLjEgTDE1My44IDIyMy4xIEwxNTQuMCAyMjUuMSBMMTU0LjEgMjI3LjIgTDE1Mi4wIDIyNy43IEwxNDkuMiAyMjcuNyBMMTQ2LjQgMjI3LjcgTDE0NS4wIDIyOC45IEwxNDQuOSAyMzEuMiBMMTQ0LjcgMjMzLjYgTDE0NC42IDIzNi4xIEwxNDQuNSAyMzguOCBMMTQ0LjMgMjQxLjUgTDE0NC4yIDI0NC40IEwxNDQuMCAyNDcuNSBMMTQzLjkgMjUwLjcgTDE0My43IDI1NC4xIEwxNDMuNSAyNTcuNyBMMTQ1LjQgMjU4LjMgTDE1MC4yIDI1NC43IEwxNTQuNyAyNTEuMyBMMTU5LjAgMjQ4LjEgTDE2My4xIDI0NS4wIEwxNjcuMCAyNDIuMCBMMTcwLjcgMjM5LjMgTDE3NC4yIDIzNi42IEwxNzcuNSAyMzQuMSBMMTgwLjcgMjMxLjYgTDE4My44IDIyOS4zIEwxODUuMSAyMjcuNyBMMTgyLjIgMjI3LjcgTDE3OS40IDIyNy43IEwxNzcuMSAyMjcuNiBMMTgwLjEgMjI1LjQgTDE4My4wIDIyMy40IEwxODUuOCAyMjEuNCBMMTg4LjUgMjE5LjYgTDE5MS4xIDIxNy44IEwxOTMuNiAyMTYuMCBMMTk2LjAgMjE0LjMgTDE5OC4zIDIxMi43IEwyMDAuNiAyMTEuMiBMMTk4LjQgMjExLjEgTDE5Ni4wIDIxMS4xIEwxOTMuNiAyMTEuMSBMMTkxLjMgMjExLjEgTDE5My4zIDIwOS43IEwxOTUuNiAyMDguMyBMMTk3LjggMjA2LjkgTDE5OS45IDIwNS41IEwyMDEuOSAyMDQuMiBMMjAzLjkgMjAyLjkgTDIwNS44IDIwMS43IEwyMDcuNiAyMDAuNSBMMjA5LjQgMTk5LjQgTDIxMS4yIDE5OC4zIEwyMTAuMyAxOTcuOSBMMjA4LjMgMTk3LjkgTDIwNi4zIDE5Ny45IEwyMDQuMyAxOTcuOSBMMjAyLjMgMTk3LjkgTDIwMC4zIDE5Ny45IEwxOTguMyAxOTcuOSBMMTk2LjMgMTk3LjkgTDE5NC4zIDE5Ny45IEwxOTIuMyAxOTcuOSBMMTkxLjAgMTk3LjYgTDE5MS45IDE5Ni4yIEwxOTIuNyAxOTQuOCBMMTkzLjUgMTkzLjUgTDE5NC4zIDE5Mi4yIEwxOTIuOSAxOTIuMCBMMTkxLjEgMTkyLjAgTDE4OS4yIDE5Mi4wIEwxODcuNCAxOTIuMCBaIiBmaWxsPSIjNGE1MTYzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEwIDE4MCkgc2NhbGUoMC43MikiPjxwYXRoIGQ9Ik0tOSAwIFEtMTEgLTE0IC04IC0yOCBMLTMxIC0yOCBRLTM0IC0yOCAtMzMgLTM0IFEtMjggLTYyIDAgLTYyIFEyOCAtNjIgMzMgLTM0IFEzNCAtMjggMzEgLTI4IEw4IC0yOCBRMTEgLTE0IDkgMCBaIiBmaWxsPSIjZmJmM2UyIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zMSAtMjggUS0zNCAtMjggLTMzIC0zNCBRLTI4IC02MiAwIC02MiBRMjggLTYyIDMzIC0zNCBRMzQgLTI4IDMxIC0yOCBaIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTQyIiByPSI1IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii01MCIgcj0iNC41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTciIGN5PSItMzciIHI9IjQuNSIgZmlsbD0iI2ZmZiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOTAgMTkyKSBzY2FsZSgwLjc0KSI+PHBhdGggZD0iTS02IDAgTC02IC0xMSBMLTMyIC0xMSBMLTE1IC0zMCBMLTI1IC0zMCBMLTEwIC00NyBMLTE4IC00NyBMMCAtNjggTDE4IC00NyBMMTAgLTQ3IEwyNSAtMzAgTDE1IC0zMCBMMzIgLTExIEw2IC0xMSBMNiAwIFoiIGZpbGw9IiM1N2FiNjgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTYgMCBMLTYgLTExIEw2IC0xMSBMNiAwIFoiIGZpbGw9IiNhODcwM2EiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L2c+PGVsbGlwc2UgY3g9IjIzNiIgY3k9IjEyNSIgcng9IjE3IiByeT0iNS41IiBmaWxsPSIjOGE5NWE4IiBzdHJva2U9IiNkMDM0MmMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTIzNiAxMjMgTDIzNiA0MCIgc3Ryb2tlPSIjZDAzNDJjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMjE3LjAgMjUuMCBMMjEwLjAgMjUuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMTkuNSAxNS41IEwyMTMuNSAxMi4wIiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIyNi41IDguNSBMMjIzLjAgMi41IiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIzNi4wIDYuMCBMMjM2LjAgLTEuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNDUuNSA4LjUgTDI0OS4wIDIuNSIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNTIuNSAxNS41IEwyNTguNSAxMi4wIiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI1NS4wIDI1LjAgTDI2Mi4wIDI1LjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIyMzYiIGN5PSIyNSIgcj0iMTMuNSIgZmlsbD0iI2ZmZGY1ZSIgc3Ryb2tlPSIjZDAzNDJjIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxyZWN0IHg9IjIzMCIgeT0iMzYiIHdpZHRoPSIxMiIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iIzhhOTVhOCIgc3Ryb2tlPSIjZDAzNDJjIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjI5MCIgaGVpZ2h0PSIyNDYiIHJ4PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDYgMCkiPjxjbGlwUGF0aCBpZD0icjE0Ij48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjI0NiIgcng9IjEwIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjcjE0KSI+PHJlY3Qgd2lkdGg9IjI5NCIgaGVpZ2h0PSIyNTAiIGZpbGw9IiNmZmZhZjAiLz48cmVjdCB5PSI2NiIgd2lkdGg9IjI5NCIgaGVpZ2h0PSIxODQiIGZpbGw9IiNmMGUwYzQiLz48cGF0aCBkPSJNNzEuMSAxODYuMCBMNjkuMCAxODcuMiBMNjYuOSAxODguNSBMNjQuOCAxODkuOCBMNjIuOCAxOTEuMiBMNjAuOCAxOTIuNyBMNTguOSAxOTQuMiBMNTcuMCAxOTUuOSBMNTUuMyAxOTcuNSBMNTMuNiAxOTkuMyBMNTIuMCAyMDEuMSBMNTAuNiAyMDIuOSBMNDkuMyAyMDQuOCBMNDguMyAyMDYuNyBMNDcuNSAyMDguNiBMNDcuMSAyMTAuNCBMNDQuNyAyMTIuMiBMNDAuNSAyMTQuMyBMMzYuMiAyMTYuNiBMMzEuOSAyMTkuMyBMMjcuNSAyMjIuMyBMMjMuMiAyMjUuNSBMMTguOSAyMjguOSBMMTQuNSAyMzIuNiBMMTAuMCAyMzYuNiBMNS40IDI0MC44IEwwLjUgMjQ1LjMgTDMuOSAyNDQuNSBMMTAuNCAyNDEuNSBMMTYuNiAyMzguNiBMMjIuNSAyMzUuOSBMMjUuNyAyMzYuMSBMMjguOCAyMzYuNSBMMzIuNCAyMzYuNiBMMzYuMyAyMzYuNCBMNDAuNiAyMzUuOCBMNDIuNSAyMzcuMCBMNDIuOCAyMzkuNyBMNDMuMiAyNDIuNyBMNDMuNSAyNDUuNyBMNDYuOCAyNDMuNSBMNTEuMSAyMzkuMSBMNTUuMCAyMzUuMCBMNTguNiAyMzEuMSBMNjEuNiAyMjcuNSBMNjQuMyAyMjQuMiBMNjYuNCAyMjEuMCBMNjcuOSAyMTguMiBMNjguOCAyMTUuNyBMNjkuMSAyMTMuNCBMNjkuMCAyMTEuNSBMNzEuOCAyMDkuNyBMNzUuMSAyMDcuOCBMNzguMSAyMDUuOSBMODAuOSAyMDQuMSBMODMuNCAyMDIuMiBMODUuNyAyMDAuNCBMODcuOCAxOTguNiBMODkuNiAxOTYuOSBMOTEuMiAxOTUuMiBMOTIuNiAxOTMuNiBMOTMuOCAxOTIuMSBMOTQuOCAxOTAuNiBMOTUuNiAxODkuMyBMOTYuMyAxODcuOSBMOTYuNyAxODYuNyBMOTcuNiAxODYuMSBMOTkuMSAxODYuNiBMMTAwLjIgMTg3LjMgTDEwMS4wIDE4OC4yIEwxMDEuMyAxODkuNCBMMTAxLjIgMTkwLjcgTDEwMC44IDE5Mi4xIEwxMDAuMCAxOTMuNiBMOTkuMCAxOTUuMiBMOTcuNiAxOTYuOCBMOTYuMCAxOTguNiBMOTQuOCAyMDAuNCBMOTUuNSAyMDEuNyBMOTcuOSAyMDEuOSBMMTAwLjYgMjAwLjggTDEwMi43IDE5OS4xIEwxMDQuMSAxOTcuNCBMMTA1LjIgMTk1LjcgTDEwNi4xIDE5NC4xIEwxMDYuOCAxOTIuNSBMMTA3LjMgMTkxLjEgTDEwNy41IDE4OS43IEwxMDcuNSAxODguNSBMMTA3LjIgMTg3LjMgTDEwNi42IDE4Ni4zIEwxMDUuOCAxODUuNSBMMTA0LjYgMTg0LjggTDEwMy4yIDE4NC4zIEwxMDEuNSAxODQuMCBMOTkuNiAxODMuOSBMOTcuNiAxODQuMCBMOTUuNyAxODQuMCBMOTMuNyAxODQuMCBMOTEuOCAxODQuMCBMODkuOCAxODQuMCBMODcuOSAxODQuMCBMODUuOSAxODQuMCBMODQuMCAxODQuMCBMODIuMCAxODQuMCBMODAuMSAxODQuMCBMNzguMSAxODQuMCBMNzYuMiAxODQuMCBMNzQuMiAxODQuMCBMNzIuNiAxODQuOCBaIiBmaWxsPSIjNGE1MTYzIi8+PHBhdGggZD0iTTIwMy41IDE4Ni4wIEwyMDQuMiAxODYuOSBMMjA0LjkgMTg3LjkgTDIwNS43IDE4OC45IEwyMDYuNiAxODkuOSBMMjA3LjUgMTkxLjAgTDIwOC41IDE5Mi4xIEwyMDkuNiAxOTMuMiBMMjEwLjggMTk0LjQgTDIxMi4wIDE5NS42IEwyMTMuNCAxOTYuOCBMMjE0LjggMTk4LjEgTDIxNi4zIDE5OS40IEwyMTguMCAyMDAuOCBMMjE3LjYgMjAxLjQgTDIxNS43IDIwMS40IEwyMTMuOCAyMDEuNCBMMjEyLjAgMjAxLjQgTDIxMC4xIDIwMS40IEwyMDguMiAyMDEuNCBMMjA2LjMgMjAxLjQgTDIwNC40IDIwMS40IEwyMDIuNSAyMDEuNCBMMjAwLjYgMjAxLjQgTDE5OC43IDIwMS40IEwxOTcuMCAyMDEuNiBMMTk3LjAgMjAyLjkgTDE5Ny45IDIwNC40IEwxOTkuMiAyMDYuMCBMMjAwLjYgMjA3LjYgTDIwMi4yIDIwOS4zIEwyMDMuOSAyMTEuMCBMMjA1LjggMjEyLjggTDIwNy44IDIxNC42IEwyMTAuMCAyMTYuNCBMMjEyLjQgMjE4LjMgTDIxNS4wIDIyMC4xIEwyMTcuNyAyMjEuOSBMMjIwLjYgMjIzLjcgTDIyMy43IDIyNS40IEwyMjYuOSAyMjcuMCBMMjMwLjIgMjI4LjUgTDIzMy41IDIyOS45IEwyMzYuOCAyMzEuMSBMMjQwLjIgMjMyLjIgTDI0My41IDIzMy4wIEwyNDYuOCAyMzMuOCBMMjQ5LjkgMjM0LjMgTDI1My4wIDIzNC43IEwyNTYuMCAyMzUuMCBMMjU4LjggMjM1LjIgTDI2MS42IDIzNS4yIEwyNjQuMiAyMzUuMSBMMjY2LjcgMjM0LjkgTDI2OS4wIDIzNC41IEwyNzEuMSAyMzQuMCBMMjczLjAgMjMzLjQgTDI3NC42IDIzMi41IEwyNzUuOSAyMzEuNiBMMjc2LjkgMjMwLjQgTDI3Ny41IDIyOS4xIEwyNzcuOSAyMjcuNyBMMjc3LjggMjI2LjEgTDI3Ny41IDIyNC40IEwyNzYuOCAyMjIuNyBMMjc1LjkgMjIwLjkgTDI3NC44IDIxOS4wIEwyNzMuNCAyMTcuMiBMMjcxLjkgMjE1LjMgTDI3MC4yIDIxMy41IEwyNjguNSAyMTEuNyBMMjY2LjcgMjEwLjAgTDI2NC44IDIwOC4zIEwyNjIuOSAyMDYuNyBMMjYxLjAgMjA1LjEgTDI1OC45IDIwMy41IEwyNTYuNCAyMDIuMSBMMjUzLjkgMjAxLjQgTDI1Mi4wIDIwMS40IEwyNTAuMSAyMDEuNCBMMjQ4LjIgMjAxLjQgTDI0Ni4zIDIwMS40IEwyNDQuNCAyMDEuNCBMMjQyLjUgMjAxLjQgTDI0MC42IDIwMS40IEwyMzguOCAyMDEuNCBMMjM2LjkgMjAxLjQgTDIzNS4wIDIwMS40IEwyMzMuMSAyMDEuNCBMMjMxLjkgMjAwLjAgTDIzMC43IDE5OC42IEwyMjkuNSAxOTcuMyBMMjI4LjIgMTk2LjEgTDIyNy4wIDE5NC44IEwyMjUuOCAxOTMuNyBMMjI0LjUgMTkyLjUgTDIyMy4zIDE5MS40IEwyMjIuMCAxOTAuMyBMMjIwLjggMTg5LjMgTDIxOS41IDE4OC4zIEwyMTguMyAxODcuMyBMMjE3LjAgMTg2LjQgTDIxNS42IDE4Ni4wIEwyMTQuMSAxODYuMCBMMjEyLjYgMTg2LjAgTDIxMS4xIDE4Ni4wIEwyMDkuNiAxODYuMCBMMjA4LjAgMTg2LjAgTDIwNi41IDE4Ni4wIEwyMDUuMCAxODYuMCBaIiBmaWxsPSIjNGE1MTYzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODQgMTg2KSBzY2FsZSgwLjg2KSI+PHBhdGggZD0iTS0xNSAwIEMtMjAgLTE0IC0xNSAtMjggLTkgLTM0IEMtMTUgLTQwIC0xNSAtNDcgLTEzIC01OCBMLTYgLTUyIEMtMyAtNTMgMyAtNTMgNiAtNTIgTDEzIC01OCBDMTUgLTQ3IDE1IC00MCA5IC0zNCBDMTUgLTI4IDIwIC0xNCAxNSAwIEMyNCAtMiAyNiAtMTIgMjQgLTIwIEMyMyAtMjUgMzAgLTI2IDMxIC0yMCBDMzMgLTYgMjYgNSAxNSA0IEwtMTUgNCBaIiBmaWxsPSIjZjA4YzNhIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItNDMiIHI9IjIiIGZpbGw9IiMxZTI2MzMiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTQzIiByPSIyIiBmaWxsPSIjMWUyNjMzIi8+PHBhdGggZD0iTS0zIC0zOCBRMCAtMzUgMyAtMzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjEwIDE4Nikgc2NhbGUoMC43MikiPjxwYXRoIGQ9Ik0tOSAwIFEtMTEgLTE0IC04IC0yOCBMLTMxIC0yOCBRLTM0IC0yOCAtMzMgLTM0IFEtMjggLTYyIDAgLTYyIFEyOCAtNjIgMzMgLTM0IFEzNCAtMjggMzEgLTI4IEw4IC0yOCBRMTEgLTE0IDkgMCBaIiBmaWxsPSIjZmJmM2UyIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zMSAtMjggUS0zNCAtMjggLTMzIC0zNCBRLTI4IC02MiAwIC02MiBRMjggLTYyIDMzIC0zNCBRMzQgLTI4IDMxIC0yOCBaIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTQyIiByPSI1IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii01MCIgcj0iNC41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTciIGN5PSItMzciIHI9IjQuNSIgZmlsbD0iI2ZmZiIvPjwvZz48ZWxsaXBzZSBjeD0iMTQ3IiBjeT0iMTI1IiByeD0iMTciIHJ5PSI1LjUiIGZpbGw9IiM4YTk1YTgiIHN0cm9rZT0iI2QwMzQyYyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNMTQ3IDEyMyBMMTQ3IDQwIiBzdHJva2U9IiNkMDM0MmMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0xMjguMCAyNS4wIEwxMjEuMCAyNS4wIiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEzMC41IDE1LjUgTDEyNC41IDEyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTM3LjUgOC41IEwxMzQuMCAyLjUiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTQ3LjAgNi4wIEwxNDcuMCAtMS4wIiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE1Ni41IDguNSBMMTYwLjAgMi41IiBzdHJva2U9IiNlMGExMDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE2My41IDE1LjUgTDE2OS41IDEyLjAiIHN0cm9rZT0iI2UwYTEwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTY2LjAgMjUuMCBMMTczLjAgMjUuMCIgc3Ryb2tlPSIjZTBhMTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjE0NyIgY3k9IjI1IiByPSIxMy41IiBmaWxsPSIjZmZkZjVlIiBzdHJva2U9IiNkMDM0MmMiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHJlY3QgeD0iMTQxIiB5PSIzNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjOGE5NWE4IiBzdHJva2U9IiNkMDM0MmMiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjI0NiIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi4yIi8+PC9nPjwvc3ZnPg==",
+       "ratio": 0.4167
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "thema": "sachunterricht/bundesland-th",
+ "titel": "48 oder 120 Zentimeter Regen? Thüringen ist nicht überall gleich",
+ "kurz": "Die Kinder vergleichen Thüringer Becken und Thüringer Wald mit Regenstreifen, Höhen, Temperaturen und Karte und begründen die verschiedene Nutzung.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An Höhe, Temperatur, Regen und Boden erklären, warum das Thüringer Becken und der Thüringer Wald verschieden genutzt werden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-15",
+    "t": "sich über Lebensräume und -situationen von Menschen in anderen Orten, Regionen oder Ländern informieren und Gemeinsamkeiten und Unterschiede reflektieren (KB)."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum in Thüringen nicht überall dasselbe wächst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hinweistexten und der Umrisskarte",
+     "mass": "richtig",
+     "inhalt": "vier Landschaften Thüringens",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "Becken und Wald zuerst, mit den Wörtern „Mitte“ und „südlich von Erfurt“",
+     "erw": "alle vier und dazu die Landschaft des eigenen Wohnorts, begründet mit der Lage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit drei Ortskarten und drei Temperaturkarten",
+     "mass": "nach der Höhe geordnet",
+     "inhalt": "den Zusammenhang von Höhe und Temperatur",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Am höchsten liegt …“ und „Dort ist es …“",
+     "erw": "mit einem Je-desto-Satz und einer begründeten Vermutung für einen Ort in 600 m Höhe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Beispielen Getreideanbau und Wandern",
+     "mass": "mit zwei Unterschieden",
+     "inhalt": "die verschiedene Nutzung von Becken und Thüringer Wald",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den beiden Regenstreifen und dem Satzanfang „Im Becken … , im Wald …“",
+     "erw": "mit einem weil-Satz aus Boden, Höhe und Regen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Streifen, ein Jahr Regen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Rollt schweigend zwei Papierstreifen ab und klebt sie nebeneinander an die Tür, die Unterkante am Boden: 48 cm und 120 cm.\nSagt dann: „So hoch stünde der Regen eines ganzen Jahres, wenn nichts abfließt, versickert oder verdunstet. Beides gibt es in Thüringen.“\nFragt: „Wie kann das in einem Land sein? Wo fällt wohl mehr?“\nSammelt Vermutungen an der Tafel und wertet nicht.\nNennt das Ziel: „Heute finden wir heraus, warum Thüringen nicht überall gleich ist.“",
+    "kinder": "Zwei oder drei Kinder stellen sich neben die Streifen, alle vergleichen sie mit der Körpergröße.\nVermuten: „Auf dem Berg regnet es mehr“, „Im Süden ist es nass.“\nNennen Orte, die sie kennen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Papierstreifen, 48 cm und 120 cm lang, etwa 10 cm breit"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Streifenschilder"
+     }
+    ],
+    "kommentar": "Die Zahl wird zur Länge, die die Kinder am eigenen Körper messen. Die offene Frage trägt durch die Stunde."
+   },
+   {
+    "phase": "Hoch oben, tief unten",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar drei Ortskarten mit Höhe und drei Temperaturkarten.\nErklärt: „Die Temperatur ist der Durchschnitt aller Tage und Nächte aus 30 Jahren. Die Höhe zählt man vom Meer aus.“\nSagt: „Legt zuerst die Orte von tief nach hoch. Vermutet dann, welche Temperatur wohin gehört.“\nSchreibt danach die Lösung an die Tafel und fragt: „Was fällt euch auf?“",
+    "kinder": "Ordnen die Orte: Jena 155 m, Erfurt-Weimar 316 m, Schmücke 938 m.\nLegen die Temperaturen dazu und vergleichen mit der Lösung: 10,3, 9,0 und 5,4 Grad.\nSagen: „Je höher, desto kälter.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ortskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Temperaturkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösung für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Kniffelkarte"
+     }
+    ],
+    "kommentar": "Die Kinder vermuten zuerst und prüfen dann. So entsteht der Zusammenhang aus den Zahlen und wird nicht vorgesagt.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet Orte und Temperaturen.",
+     "Zu zweit",
+     "Karten",
+     "Fertig, wenn jeder Ort eine Temperatur hat.",
+     "Mit der Lösung vergleichen",
+     "Ortskarten und Temperaturkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Orte von tief nach hoch und sagt: „Am höchsten liegt …, dort ist es …“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt einen Je-desto-Satz und löst die Kniffelkarte zu einem Ort in 600 m Höhe."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Landschaften auf der Karte",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Projiziert das Blatt und zeigt Erfurt als Orientierungspunkt und die Himmelsrichtungen.\nSagt: „Lest die vier Hinweise und findet A bis D.“\nFragt danach: „Wo liegen die Orte von den Karten ungefähr?“ und zeigt: Die Schmücke liegt im Thüringer Wald, Erfurt am Rand des Beckens.",
+    "kinder": "Lesen die Hinweise, zeigen mit dem Finger auf der Karte und tragen die Namen ein.\nBegründen: „C ist in der Mitte, also das Becken.“\nTauschen die Blätter und vergleichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 1"
+     }
+    ],
+    "kommentar": "Die Karte gibt den Zahlen einen Ort. Erfurt als Punkt hilft, Richtungen zu benutzen.",
+    "auftrag": [
+     "9 Minuten",
+     "Findet die vier Landschaften.",
+     "Zu zweit, jedes trägt selbst ein",
+     "Karte und Hinweise",
+     "Fertig, wenn A bis D benannt sind.",
+     "Blätter mit dem Nachbarpaar vergleichen",
+     "Blatt, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit C und D: „Mitte“ und „südlich von Erfurt“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet alle vier und zeigt, in oder bei welcher Landschaft der Wohnort liegt."
+     }
+    ]
+   },
+   {
+    "phase": "Wer passt wohin?",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt je Kind zwei kleine Streifen, 4,8 cm und 12 cm: „1 cm Papier steht für 10 cm Regen.“\nSagt: „Klebt sie auf die Rückseite, unten auf gleicher Höhe, und schreibt C und D darunter.“\nDann: „Löst Aufgabe 2 und 3. Nutzt Karte, Temperaturen und Streifen.“\nHilft mit Rückfragen: „Was braucht Getreide? Was findet man beim Wandern?“",
+    "kinder": "Kleben die Streifen als zwei Säulen auf und beschriften sie.\nEntscheiden: Frau Kurz ins Becken, Familie Roth in den Thüringer Wald.\nBegründen: „Das Becken ist flach und hat gute Böden. Der Wald ist bergig, kühler und nasser.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 2 und 3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 2 Papierstreifen, 4,8 cm und 12 cm lang, Kleber"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder müssen Lage, Boden und Klima verbinden. Die Streifen machen aus den Vermutungen vom Anfang einen Beleg auf dem eigenen Blatt.",
+    "auftrag": [
+     "11 Minuten",
+     "Entscheidet, wer wohin passt, und begründet.",
+     "Erst allein denken, dann zu zweit",
+     "Karte, Streifen, Tafelbild",
+     "Fertig, wenn Streifen kleben und zwei Unterschiede dastehen.",
+     "Partnerkind sucht die zwei Unterschiede",
+     "Blatt, Aufgabe 2 und 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleicht die Streifen und schreibt: „Im Becken …, im Wald …“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet mit „weil“ und nutzt Boden, Höhe und Regen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Zurück zu den Streifen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Hält die großen Streifen wieder hoch und fragt: „Welcher gehört ins Becken, welcher in den Wald? Woher wisst ihr das?“\nHeftet die Schilder an die Streifen.\nFragt: „In welcher Landschaft oder in ihrer Nähe leben wir? Was passt dazu aus der Stunde?“\nDaumenprobe: „Ich kann erklären, warum im Becken viele Felder liegen.“",
+    "kinder": "Ordnen die Streifen zu und begründen mit Karte und Zahlen.\nZeigen den Wohnort auf der Karte und nennen, was sie dort kennen.\nGeben ein Daumenzeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Die beiden großen Papierstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Streifenschilder"
+     }
+    ],
+    "kommentar": "Die Eingangsfrage wird beantwortet. Der Wohnort verbindet die Karte mit der eigenen Erfahrung."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Land als Tisch",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt ein großes Tuch aus und stellt Kartons darunter: hoch im Süden für den Thüringer Wald, im Norden für den Harz, flach in der Mitte.\nFragt, ohne Wasser zu benutzen: „Wohin liefe das Wasser? Wo würdet ihr Felder anlegen?“",
+   "kinder": "Zeigen mit dem Finger den Weg des Wassers von den Höhen in die Mitte.\nLegen kleine Zettel „Feld“ und „Wald“ an passende Stellen und begründen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 grünes Tuch, 6 kleine Kartons, 10 Zettel"
+    }
+   ],
+   "kommentar": "Das Modell zeigt Höhen mit den Händen. Die Reserve passt, wenn die Begründungen früh stehen. Ohne sie ist das Ziel erreicht."
+  },
+  "material": "Für die Klasse: 2 Papierstreifen 48 cm und 120 cm lang, etwa 10 cm breit, 2 Streifenschilder, Projektor\nJe Paar (12 Paare): Ortskarten, Temperaturkarten; 6 Kniffelkarten\nJe Kind: Blatt „Thüringens Landschaften“, 2 kleine Streifen 4,8 cm und 12 cm, Kleber\nFür die Reserve: 1 grünes Tuch, 6 kleine Kartons, 10 Zettel",
+  "notizen": "Plan B\n– Zeit knapp: kleine Streifen weglassen, die großen an die Tafel hängen.\n– Blatt nicht projizierbar: Karte an der Tafel mit den vier Buchstaben skizzieren.\nErwartetes Ergebnis\n– A Eichsfeld, B Harz, C Thüringer Becken, D Thüringer Wald.\n– Becken: flach, gute Böden, trocken, viele Felder. Wald: bergig, kühl, nass, viel Wald.\nHinweise\n– Jena liegt im Saaletal und nicht im Becken. Die Karte zeigt nur vier Landschaften.\n– Die Regenwerte sind Grenzwerte: „weniger als 48 cm“ im Zentrum des Beckens, „bis zu 120 cm“ in Höhenlagen des Waldes.\n– Kinder, die nicht aus Thüringen kommen, dürfen von ihrer Gegend erzählen.",
+  "sachanalyse": "Landschaften\n– Das Thüringer Becken ist weitestgehend waldfrei, liegt meist 150 bis 300 m hoch und wird auf fruchtbarem Boden intensiv als Ackerland genutzt [[bfnthb]]\n– Im Becken haben sich auf Löss fruchtbare Böden entwickelt, Schwarzerden und Parabraunerden [[ubathb]]\n– Südlich des Beckens liegt der Thüringer Wald, der nach Osten in das Thüringer Schiefergebirge übergeht [[ubathb]]\n– Im Norden liegt der Harz, im Nordwesten das hügelige Eichsfeld [[ubathb]]\nKlima\n– Im Zentrum des Thüringer Beckens fallen im langjährigen Mittel weniger als 480 mm Niederschlag im Jahr, in den Höhenlagen des Thüringer Waldes bis zu 1 200 mm [[rpmit 19]]\n– Im Mittel 1991 bis 2020 waren es in Jena (155 m) 10,3 °C, in Erfurt-Weimar (316 m) 9,0 °C und auf der Schmücke (938 m) 5,4 °C [[dwdtm9120]]\nKinder\n– Räumliche Vorstellungen von Kindern sind oft inselartig und wenig miteinander verknüpft [[adaerde18 224]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Himmelsrichtungen auf der Karte, lesen kurze Hinweistexte und vergleichen Zahlen mit Komma. Einzelne Orte kennen sie von Ausflügen und Verwandten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Himmelsrichtungen auf der Karte nutzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Längen in cm und Temperaturen vergleichen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit ordnen und begründen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Wetter und die Landschaft sind überall in Thüringen gleich."
+    },
+    {
+     "t": "Orte liegen nebeneinander, ohne dass man ihre Lage zueinander kennt.",
+     "b": [
+      "adaerde18",
+      "224"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zahlen als Streifen in echter Länge zeigen",
+     "art": "diff"
+    },
+    {
+     "t": "Basis beginnt mit Becken und Wald",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Becken, Gebirge, Boden, Niederschlag klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Lage des Wohnorts vorher nachsehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Auf der physischen Karte nachsehen, in oder bei welcher Landschaft der Schulort liegt",
+    "tage": 3
+   },
+   {
+    "t": "Zwei große Papierstreifen (48 cm und 120 cm) und 24 Paare kleine Streifen (4,8 cm und 12 cm) zuschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren, Projektion testen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Streifenschilder",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Thüringer Becken, Mitte: weniger als 48 cm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Thüringer Wald, Höhen: bis zu 120 cm",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ortskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Jena: 155 m hoch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erfurt-Weimar: 316 m hoch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schmücke: 938 m hoch",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Temperaturkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "9,0 Grad",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5,4 Grad",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10,3 Grad",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Warum ist Thüringen nicht überall gleich?\n\nThüringer Becken:  flach, gute Böden: viele Felder\n                   wenig Regen\nThüringer Wald:    bergig, kühl: viel Wald\n                   viel Regen\n\n155 m   Jena              10,3 Grad\n316 m   Erfurt-Weimar      9,0 Grad\n938 m   Schmücke           5,4 Grad\n\nJe höher, desto kühler."
+   },
+   {
+    "id": "k5",
+    "name": "Lösung für die Lehrkraft",
+    "art": "text",
+    "text": "Von tief nach hoch:\nJena 155 m: 10,3 Grad\nErfurt-Weimar 316 m: 9,0 Grad\nSchmücke 938 m: 5,4 Grad\n\nKniffelkarte: zwischen 9,0 und 5,4 Grad, ungefähr 7 Grad. Das ist eine Vermutung, gemessen wurde hier nichts."
+   },
+   {
+    "id": "k6",
+    "name": "Kniffelkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ein Ort liegt 600 m hoch. Wie warm ist es dort im Durchschnitt ungefähr? Begründe.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "An Becken und Wald lernen die Kinder, dass Höhe, Boden und Klima zusammen bestimmen, wie Menschen eine Landschaft nutzen. Das lässt sich auf andere Regionen übertragen.",
+   "gegenwart": "Die Kinder erleben Unterschiede selbst: Schnee bei einem Ausflug in die Berge, große Felder auf der Fahrt durch die Mitte des Landes. Meist verbinden sie das noch nicht.",
+   "zukunft": "Wer Landschaft, Klima und Nutzung zusammen denkt, versteht später Karten, Fragen der Landwirtschaft und des Umgangs mit Trockenheit.",
+   "struktur": "Höhe wirkt auf Temperatur und Niederschlag, der Boden auf den Anbau. Daraus folgt die Nutzung. Die Zahlen gelten für bestimmte Orte und Zeiträume.",
+   "zugang": "Zwei Streifen in echter Länge machen Jahresmengen sichtbar. Ortskarten und Umrisskarte geben den Zahlen einen Platz. Erfurt und der Wohnort dienen als bekannte Ankerpunkte.",
+   "reduktion": "Verglichen werden vor allem zwei Landschaften. Warum es in Höhen kühler und nasser ist, bleibt offen. Niederschlag in Millimetern wird als Höhe in Zentimetern gezeigt.",
+   "bildung": "Die Kinder erfahren ihr Bundesland als vielfältig und sehen, dass Menschen an verschiedenen Orten verschieden leben und wirtschaften.",
+   "lernaufgabe": "„Frau Kurz will Getreide anbauen, Familie Roth will im Wald wandern. Wohin passen sie, und warum?“ Die Aufgabe verlangt Karte, Klima und Boden.",
+   "momente": "Bei den Karten: Vermutet das Kind erst und prüft dann? Auf der Karte: Nutzt es Richtungen? Beim Begründen: Nennt es zwei wirkliche Unterschiede und nicht zweimal dasselbe?",
+   "methodik": "Die Vermutung am Anfang erzeugt das Bedürfnis nach Daten. Erst Zahlen, dann Karte, dann Entscheidung: So wird jedes Wissen im nächsten Schritt gebraucht.",
+   "diff": "Alle ordnen, zeigen und begründen. Basis vergleicht Becken und Wald mit Streifen und Satzanfang. Erweitert formuliert den Je-desto-Satz, vermutet für 600 m und begründet mit drei Merkmalen.",
+   "schwierig": "Ein Kind hält Jena für einen Ort im Becken: Saaletal auf der Karte zeigen. Ein Kind sagt „Im Wald regnet es, weil dort Bäume stehen“: die Höhe ansprechen und die Frage offen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann mit Hinweistexten und der Umrisskarte richtig vier Landschaften Thüringens zuordnen.",
+   "Der Schüler kann mit drei Ortskarten und drei Temperaturkarten nach der Höhe geordnet den Zusammenhang von Höhe und Temperatur beschreiben.",
+   "Der Schüler kann an den Beispielen Getreideanbau und Wandern mit zwei Unterschieden die verschiedene Nutzung von Becken und Thüringer Wald erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Thüringens Landschaften finden und nutzen",
+   "s": {
+    "titel": "Thüringens Landschaften",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgOTAiIHdpZHRoPSI2ODAiIGhlaWdodD0iMzYwIiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOTkuMCA0LjQgTDEwMC44IDQuNyBMMTAwLjkgNS43IEwxMDEuNiA1LjEgTDEwMi4zIDUuMSBMMTAzLjQgNi40IEwxMDQuNyA2LjAgTDEwNC4yIDYuNCBMMTA1LjEgNi42IEwxMDQuOSA3LjUgTDEwMy40IDcuMyBMMTAzLjEgOC4xIEwxMDMuNiA4LjYgTDEwMy42IDkuNiBMMTA1LjUgMTAuNyBMMTA1LjEgMTAuNyBMMTA0LjkgMTEuOCBMMTA1LjMgMTIuMiBMMTA1LjEgMTIuOSBMMTA2LjQgMTMuOSBMMTA1LjkgMTQuNCBMMTA2LjIgMTUuMCBMMTA1LjkgMTUuMiBMMTA2LjQgMTUuNCBMMTA2LjIgMTYuNyBMMTA2LjYgMTYuNyBMMTA2LjYgMTcuMSBMMTA3LjcgMTYuOSBMMTA3LjAgMTcuNiBMMTEwLjEgMTYuOSBMMTEyLjYgMTguNCBMMTE0LjQgMTguNCBMMTE1LjUgMTcuNyBMMTE1LjcgMTguMiBMMTE2LjMgMTguMiBMMTE2LjMgMTguOCBMMTE3LjQgMTguNiBMMTE3LjQgMTguMSBMMTE5LjEgMTguMCBMMTE5LjQgMTkuMCBMMTIwLjAgMTkuNCBMMTIwLjQgMTkuMCBMMTIwLjcgMTkuNyBMMTIwLjkgMTkuMiBMMTIxLjggMTkuNCBMMTIxLjUgMjAuNyBMMTIyLjAgMjEuOCBMMTIzLjEgMjEuOCBMMTIzLjEgMjIuMiBMMTIyLjYgMjIuMiBMMTIyLjggMjIuOSBMMTI0LjggMjQuNCBMMTI0LjMgMjUuMCBMMTI0LjEgMjQuNiBMMTIzLjkgMjUuNiBMMTIzLjIgMjYuMSBMMTIzLjUgMjYuMyBMMTIyLjMgMjcuOCBMMTIxLjkgMjguMCBMMTIxLjkgMjcuNiBMMTIxLjUgMjcuMyBMMTIwLjYgMjguNCBMMTIwLjYgMjguOSBMMTIxLjcgMjkuMSBMMTIxLjUgMjkuNSBMMTIxLjcgMjkuOSBMMTIzLjIgMjkuMyBMMTIzLjYgMjkuNSBMMTIzLjYgMzAuNCBMMTI0LjUgMzAuNiBMMTI0LjUgMzEuNiBMMTI1LjEgMzIuMSBMMTI0LjcgMzIuMSBMMTI0LjkgMzIuNSBMMTIzLjggMzMuNCBMMTI0LjMgMzQuMCBMMTI0LjIgMzUuMSBMMTI1LjEgMzUuNyBMMTI2LjAgMzUuNyBMMTI2LjAgMzUuMyBMMTI3LjMgMzUuNyBMMTI3LjMgMzUuMSBMMTI3LjcgMzUuMyBMMTI4LjEgMzQuNiBMMTI5LjIgMzQuOCBMMTI5LjkgMzUuNSBMMTI5LjkgMzUuOSBMMTMwLjcgMzUuMSBMMTMxLjYgMzUuMSBMMTMyLjcgMzUuOSBMMTMyLjkgMzcuNCBMMTM0LjYgMzcuOSBMMTM0LjkgMzguMSBMMTM0LjYgMzguNSBMMTM1LjAgMzguNyBMMTM1LjAgMzkuMSBMMTM1LjcgMzguNSBMMTM3LjIgMzguNyBMMTM4LjMgMzguMyBMMTM5LjAgMzguNSBMMTM5LjQgMzguMSBMMTQwLjEgMzguNSBMMTQwLjEgMzguOSBMMTQwLjUgMzguNyBMMTQwLjkgMzkuMiBMMTQwLjcgMzkuOCBMMTQxLjggMzkuNiBMMTQzLjMgNDAuNyBMMTQyLjkgNDEuNyBMMTQzLjkgNDEuNyBMMTQ0LjQgNDIuMiBMMTQ0LjYgNDIuOCBMMTQ0LjQgNDMuMiBMMTQ2LjEgNDMuMiBMMTQ3LjQgNDIuNiBMMTQ4LjkgNDMuMyBMMTQ4LjkgNDMuNyBMMTQ5LjYgNDMuMyBMMTUwLjAgNDMuNyBMMTUwLjAgNDMuMyBMMTUwLjcgNDIuNyBMMTUxLjMgNDMuOSBMMTUyLjAgNDMuNyBMMTUxLjggNDQuMSBMMTUyLjAgNDQuOCBMMTUyLjggNDQuMiBMMTUyLjggNDMuNSBMMTUyLjYgNDMuNSBMMTUyLjggNDIuNyBMMTUzLjUgNDIuMyBMMTU0LjggNDAuMiBMMTU0LjYgMzkuMSBMMTUzLjEgMzkuMSBMMTUzLjYgMzguNSBMMTUzLjYgMzcuNCBMMTU0LjUgMzYuNiBMMTU0LjUgMzYuMSBMMTU2LjQgMzUuNiBMMTU3LjEgMzYuMCBMMTU3LjMgMzYuOCBMMTU3LjcgMzcuMCBMMTU4LjQgMzYuNiBMMTU5LjAgMzcuMyBMMTU5LjQgMzYuOSBMMTYwLjUgMzYuOSBMMTYwLjcgMzYuNSBMMTYxLjIgMzcuOCBMMTYyLjUgMzcuOCBMMTYyLjYgNDAuNCBMMTYyLjggNDAuNiBMMTYyLjggMzkuOSBMMTYzLjcgNDAuMCBMMTYzLjUgNDAuNiBMMTYzLjkgNDEuMCBMMTYzLjIgNDEuNSBMMTY0LjMgNDEuNSBMMTY1LjIgNDIuMyBMMTY2LjMgNDEuNSBMMTY3LjEgNDQuMyBMMTY2LjggNDQuOSBMMTY3LjUgNDUuMiBMMTY3LjkgNDYuMCBMMTY3LjQgNDYuNCBMMTY3LjQgNDcuMSBMMTY2LjggNDYuNiBMMTYzLjggNDcuMiBMMTYzLjEgNDYuOCBMMTYyLjcgNDYuOSBMMTYyLjkgNDcuNCBMMTYyLjcgNDcuNiBMMTYxLjYgNDcuNSBMMTYxLjAgNDguMSBMMTYxLjAgNDguOCBMMTYwLjMgNDkuMiBMMTYwLjUgNDkuOSBMMTYwLjEgNTAuNSBMMTU5LjQgNTAuNyBMMTU5LjIgNDkuOCBMMTU5LjQgNDkuNiBMMTU4LjggNTAuMCBMMTU3LjcgNDkuOCBMMTU2LjggNTAuNiBMMTU2LjggNTEuNCBMMTU1LjQgNTEuNiBMMTU1LjEgNTEuMCBMMTU0LjkgNTEuMiBMMTU1LjEgNTEuOCBMMTU0LjUgNTEuNiBMMTU0LjUgNTIuMiBMMTU0LjMgNTEuOCBMMTUzLjIgNTEuOCBMMTUzLjAgNTIuMiBMMTUzLjQgNTIuOCBMMTUzLjQgNTMuNSBMMTU0LjcgNTMuMyBMMTU0LjcgNTQuMSBMMTUzLjggNTUuMCBMMTUyLjkgNTQuNSBMMTUyLjUgNTUuMiBMMTUyLjUgNTYuMiBMMTUyLjcgNTYuNiBMMTUzLjggNTYuMiBMMTU0LjIgNTYuOSBMMTUzLjMgNTcuNSBMMTUzLjggNTguMSBMMTUzLjcgNTguNyBMMTU1LjAgNTkuNCBMMTU1LjcgNTkuMiBMMTU1LjkgNTkuNiBMMTU1LjcgNjAuNSBMMTU0LjggNjEuNSBMMTU0LjQgNjEuMyBMMTU0LjMgNjEuOCBMMTUzLjcgNjEuOCBMMTUzLjkgNjIuNCBMMTUzLjIgNjIuMiBMMTUyLjYgNjIuNiBMMTUxLjMgNjIuMCBMMTUxLjUgNjIuMiBMMTUwLjggNjMuMSBMMTUxLjAgNjMuNSBMMTUwLjQgNjMuNSBMMTUwLjIgNjIuNiBMMTQ5LjUgNjIuNiBMMTQ5LjMgNjMuMSBMMTQ5LjUgNjMuOSBMMTQ5LjAgNjUuNCBMMTQ5LjcgNjUuMiBMMTQ5LjkgNjUuNiBMMTQ4LjEgNjYuMyBMMTQ3LjcgNjUuNCBMMTQ2LjggNjUuNyBMMTQ2LjggNjYuNyBMMTQ1LjkgNjcuMSBMMTQ1LjEgNjcuMSBMMTQ0LjcgNjYuNSBMMTQ1LjMgNjQuNiBMMTQ0LjEgNjMuNyBMMTQ0LjcgNjIuOSBMMTQ0LjMgNjIuNCBMMTQzLjIgNjMuMSBMMTQzLjYgNjMuNyBMMTQyLjggNjQuNCBMMTQyLjMgNjQuMSBMMTQxLjkgNjUuMCBMMTQxLjIgNjUuMiBMMTQxLjQgNjUuNyBMMTQxLjIgNjcuMCBMMTM5LjcgNjcuMiBMMTM5LjIgNjcuOCBMMTM5LjYgNjkuMyBMMTQwLjkgNjkuMyBMMTQwLjcgNjguOSBMMTQxLjIgNjguNyBMMTQxLjMgNjkuOCBMMTQyLjQgNzAuNiBMMTQyLjYgNzEuMiBMMTQxLjcgNzEuNSBMMTQxLjcgNzIuNSBMMTQyLjEgNzIuOSBMMTQxLjMgNzIuMyBMMTM5LjggNzMuNiBMMTQwLjIgNzQuMCBMMTQxLjIgNzQuMCBMMTQxLjIgNzQuNSBMMTM5LjUgNzUuMSBMMTM4LjkgNzYuMCBMMTM3LjIgNzYuNiBMMTM3LjYgNzYuMCBMMTM3LjAgNzYuMCBMMTM2LjMgNzUuMSBMMTM1LjcgNzQuOSBMMTM1LjUgNzUuNCBMMTM0LjYgNzUuNCBMMTM1LjMgNzUuOCBMMTM0LjQgNzUuNiBMMTMzLjcgNzYuMiBMMTMyLjkgNzYuMCBMMTMyLjcgNzYuNCBMMTMwLjMgNzYuOSBMMTI4LjggNzYuMCBMMTI2LjMgNzcuOCBMMTI2LjEgNzYuNSBMMTI0LjggNzYuMyBMMTI1LjAgNzUuMiBMMTI0LjggNzQuMyBMMTI0LjIgNzQuMyBMMTIzLjUgNzUuMCBMMTIzLjcgNzQuNiBMMTIyLjUgNzMuMyBMMTIyLjcgNzIuMCBMMTIyLjUgNzAuNyBMMTIzLjEgNzAuOSBMMTIzLjQgNzAuNSBMMTIyLjkgNjkuNiBMMTIwLjAgNjkuMiBMMTE5LjcgNjkuNCBMMTIwLjAgNjkuOCBMMTE5LjEgNjkuOCBMMTE5LjEgNzEuMSBMMTE4LjIgNzEuMSBMMTE4LjAgNzEuOCBMMTE3LjggNzEuNCBMMTE2LjMgNzEuOCBMMTE2LjUgNzMuMSBMMTE2LjMgNzMuNSBMMTE3LjIgNzQuNCBMMTE2LjcgNzYuMyBMMTE3LjEgNzYuNyBMMTE2LjkgNzcuMiBMMTE3LjMgNzcuMyBMMTE3LjUgNzguMiBMMTE3LjUgNzguOSBMMTE2LjkgNzkuMSBMMTE3LjMgNzkuOSBMMTE2LjkgODAuMCBMMTE2LjcgODAuOCBMMTE3LjEgODEuNyBMMTE2LjQgODIuMSBMMTE2LjkgODMuNiBMMTE2LjQgODQuMCBMMTE0LjYgODIuNSBMMTE0LjIgODMuMiBMMTE0LjIgODMuOCBMMTEzLjUgODMuOCBMMTEzLjkgODMuMiBMMTEyLjUgODIuNyBMMTEyLjAgODIuMSBMMTEyLjAgODEuNSBMMTEzLjEgODAuOCBMMTEzLjEgODAuNCBMMTEyLjMgNzkuMyBMMTEyLjUgNzkuMSBMMTExLjYgNzkuMSBMMTExLjYgNzguNSBMMTExLjQgNzguMiBMMTEwLjYgNzguMiBMMTEwLjQgNzkuMSBMMTA4LjkgNzkuNSBMMTA4LjUgNzkuMSBMMTA4LjcgNzguNyBMMTA3LjIgNzguMyBMMTA3LjAgNzguOSBMMTA3LjQgNzkuMSBMMTA3LjIgNzkuNSBMMTA2LjAgNzguMyBMMTA1LjEgNzYuOCBMMTAzLjUgNzcuNCBMMTAyLjggNzYuNiBMMTAyLjYgNzcuMCBMMTAxLjIgNzYuOCBMMTAwLjMgNzcuNyBMOTkuNyA3Ny4zIEw5OC41IDc4LjcgTDk3LjIgNzguNSBMOTcuMCA3OS4wIEw5Ny4wIDc5LjYgTDk3LjYgNzkuNCBMOTcuMCA4MC43IEw5Ny40IDgxLjEgTDk4LjEgODEuMyBMOTkuMSA4Mi42IEwxMDAuNCA4Mi42IEwxMDAuMSA4My4wIEwxMDAuNCA4My41IEwxMDEuOCA4My42IEwxMDIuMCA4NC45IEwxMDEuOCA4NS40IEwxMDEuMCA4NS44IEwxMDAuNCA4NS42IEwxMDAuMSA4NC45IEw5OS41IDg1LjAgTDk5LjEgODUuNiBMOTguNSA4NS42IEw5OC4xIDg1LjAgTDk3LjYgODUuMCBMOTcuNCA4Ny44IEw5Ni40IDg3LjQgTDk2LjAgODYuNyBMOTUuMSA4Ni43IEw5NS4xIDg2LjEgTDk0LjMgODYuNyBMOTMuNCA4Ni41IEw5My4wIDg1LjcgTDkzLjQgODUuMCBMOTIuOCA4NC40IEw5My4wIDgzLjkgTDkyLjUgODMuOSBMOTMuMCA4My4zIEw5Mi43IDgyLjggTDkzLjIgODIuNiBMOTIuNSA4MS44IEw5My4wIDgwLjMgTDkxLjUgODAuMCBMOTEuMCA3OS42IEw5MS4yIDc4LjcgTDkwLjQgNzguMyBMODkuOSA3OS4yIEw4OS43IDc4LjcgTDg4LjkgNzkuMCBMODkuMSA3OC4zIEw4Ny44IDc3LjUgTDg3LjYgNzYuMiBMODYuOSA3Ni4yIEw4Ni45IDc2LjYgTDg2LjUgNzYuOCBMODUuMiA3Ni42IEw4NS4wIDc1LjggTDg1LjcgNzUuMyBMODUuNyA3NC45IEw4NC40IDc0LjIgTDg0LjggNzQuMCBMODQuNCA3NC4wIEw4My4zIDcyLjUgTDgzLjUgNzEuNSBMODMuMSA3MS4yIEw4My4xIDcwLjggTDgyLjIgNzEuMCBMODAuMyA2OS43IEw3OS40IDY5LjcgTDc5LjIgNjkuNSBMNzkuNCA2OC43IEw3OC40IDY4LjAgTDc4LjMgNjcuNCBMNzcuNSA2Ny40IEw3Ny4zIDY3LjYgTDc3LjUgNjguMCBMNzYuNSA2Ny42IEw3Ni41IDY4LjAgTDc2LjAgNjguMCBMNzUuNCA2Ny4xIEw3NS42IDY2LjcgTDc0LjkgNjYuNyBMNzQuNSA2Ny42IEw3My43IDY4LjAgTDczLjUgNjguNyBMNzIuNCA2OS41IEw3Mi42IDY5LjEgTDcyLjQgNjkuMSBMNzIuNCA2OC41IEw3My4yIDY3LjEgTDcyLjYgNjYuMyBMNzIuOCA2NC41IEw3Mi4zIDYzLjkgTDczLjIgNjMuMCBMNzMuNCA2My41IEw3NC4xIDYzLjUgTDczLjYgNjEuMyBMNzIuNyA2MC4yIEw2OS4yIDYwLjYgTDY5LjAgNjEuMiBMNjkuNiA2Mi4xIEw2OS4wIDYzLjAgTDY3LjQgNjIuMSBMNjYuMyA2Mi4zIEw2Ni41IDYwLjggTDY2LjQgNjAuNCBMNjcuOCA1OS4xIEw2Ny44IDU4LjcgTDY3LjQgNTguNSBMNjguNyA1Ni44IEw2OC41IDU2LjggTDY4LjcgNTUuNSBMNjguMSA1NS4zIEw2OC4zIDU0LjIgTDY5LjQgNTQuMiBMNjguOSA1My40IEw2OS40IDUyLjUgTDY5LjEgNTEuOSBMNzAuMCA1MS4wIEw3MC45IDUxLjQgTDcxLjMgNTAuOCBMNzEuNyA1MS4yIEw3Mi40IDQ5LjkgTDcxLjcgNTAuMiBMNzEuNyA0OS4zIEw3My4yIDQ4LjMgTDczLjIgNDcuOCBMNzIuNiA0Ny42IEw3Mi44IDQ3LjIgTDcxLjUgNDYuMSBMNzAuMiA0Ni45IEw2OS43IDQ2LjUgTDcwLjYgNDUuMiBMNjkuMSA0NS45IEw2OS4zIDQ1LjcgTDY5LjAgNDQuNiBMNzEuMCA0NC44IEw3MS41IDQ1LjIgTDcxLjkgNDQuNiBMNzIuMSA0NS4wIEw3My40IDQ0LjYgTDcyLjUgNDQuNiBMNzIuNSA0NC4wIEw3Mi4xIDQzLjcgTDcyLjUgNDMuMyBMNzEuNyA0Mi43IEw3Mi4xIDQxLjIgTDcyLjUgNDAuOCBMNzMuOCA0MC44IEw3NC45IDQxLjQgTDc1LjEgNDEuMCBMNzUuNyA0MS4wIEw3Ni4wIDQxLjQgTDc1LjcgNDEuNCBMNzYuNCA0MS45IEw3OC4zIDQxLjUgTDc4LjEgNDEuMiBMNzguNiA0MC44IEw3OC4xIDQwLjQgTDc4LjggNDAuNiBMNzkuMCA0MC4yIEw3OC4zIDM5LjEgTDc2LjQgMzguNCBMNzYuNCAzNy42IEw3Ni44IDM3LjYgTDc2LjQgMzYuNSBMNzcuMiAzNS45IEw3Ny4wIDM1LjUgTDc3LjQgMzUuNSBMNzcuNCAzNC44IEw3Ni44IDM0LjggTDc1LjUgMzMuNSBMNzUuNyAzMy4xIEw3Ni42IDMzLjMgTDc3LjIgMzIuOSBMNzcuNCAzMy41IEw3Ny45IDMzLjUgTDc3LjYgMzQuMiBMNzguMSAzNS4wIEw3OC43IDM0LjggTDc4LjUgMzMuOCBMNzguOSAzMy4zIEw3OC41IDMyLjkgTDc5LjYgMzEuMiBMNzkuNiAzMC44IEw3OC4zIDMwLjUgTDc4LjAgMjkuOSBMNzcuMiAyOS41IEw3Ni41IDI5LjcgTDc2LjEgMjguOCBMNzUuMiAyOS4wIEw3NC40IDI4LjggTDc0LjQgMjguNCBMNzMuNyAyOC42IEw3My41IDI4LjIgTDczLjcgMjcuNSBMNzMuNSAyNy4zIEw3My43IDI3LjMgTDcyLjggMjYuOCBMNzMuMiAyNi4wIEw3My4wIDI1LjYgTDcxLjkgMjUuNiBMNzEuMyAyNC45IEw3MC4wIDI1LjEgTDcwLjIgMjQuOSBMNzAuMCAyNC4yIEw2OC45IDIzLjggTDY5LjEgMjIuMyBMNjguNCAyMS45IEw2OC42IDIxLjcgTDY4LjIgMjAuMiBMNjkuNSAxOC45IEw3MS4yIDE4LjMgTDcxLjQgMTcuMiBMNzIuNyAxNy4yIEw3Mi45IDE2LjMgTDczLjQgMTYuNiBMNzMuNiAxNy40IEw3NC40IDE2LjQgTDc1LjEgMTYuOCBMNzUuOSAxNi40IEw3Ni4yIDE2LjggTDc2LjggMTYuOCBMNzYuMSAxNi4yIEw3Ni42IDE1LjggTDc3LjUgMTYuMCBMNzcuOSAxNC45IEw3Ny42IDE0LjUgTDc4LjEgMTMuOCBMNzguNSAxMy42IEw3OC45IDE0LjUgTDc5LjYgMTQuNSBMODAuMCAxMy45IEw4MS45IDEzLjIgTDgxLjkgMTIuNCBMODMuMiAxMS45IEw4NC4zIDEwLjcgTDg0LjUgMTAuMCBMODQuMyA5LjYgTDg0LjkgOS40IEw4NC43IDcuOSBMODcuMSA3LjcgTDg4LjggOC42IEw4OS45IDkuOSBMOTIuMSA5LjUgTDkyLjkgOC40IEw5My40IDguNCBMOTQuNSA5LjcgTDk0LjkgOS43IEw5NS4zIDguNSBMOTQuMiA4LjIgTDk0LjAgNi44IEw5NC43IDYuOCBMOTQuMiA1LjkgTDk1LjcgNS4zIEw5NS41IDQuOSBMOTYuMSA0LjYgTDk5LjAgNC40WiIgZmlsbD0iI2U4ZThlOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxwYXRoIGQ9Ik0xMzcuNCA3Ni4wIEwxMzYuOSA3NS40IEwxMzYuMiA3NC45IEwxMzUuNSA3NC43IEwxMzMuMyA3NS41IEwxMzIuNyA3NS4xIEwxMzIuNCA3NC40IEwxMzIuNCA3MS45IEwxMzMuMiA3MS4xIEwxMzMuNiA2OS43IEwxMzMuNiA2OC4xIEwxMzMuMyA2Ni44IEwxMzIuNiA2NS44IEwxMzAuNiA2NC42IEwxMjkuOSA2My44IEwxMjguNCA2NC4wIEwxMjYuNCA2My40IEwxMjUuMSA2My43IEwxMjQuMiA2My43IEwxMjIuMyA2Mi44IEwxMjEuNCA2My4wIEwxMjAuNyA2MS4xIEwxMTkuNSA1OS42IEwxMTkuMiA1OC43IEwxMTkuNSA1OC4wIEwxMjUuMSA1NS45IEwxMjYuNSA1NC40IEwxMjcuNSA1My45IEwxMjguMSA1My40IEwxMjguNyA1Mi41IEwxMjkuNSA0OS4yIEwxMjguNiA0Ni41IEwxMjguNiA0NS41IEwxMzEuMSA0Mi42IEwxMzEuOCA0MS41IEwxMzIuMSA0MC4zIEwxMzIuMiAzOC42IEwxMzIuOCAzOC4wIEwxMzIuOCAzNy4wIiBzdHJva2U9IiM0NDQiIHN0cm9rZS13aWR0aD0iMS41IiBmaWxsPSJub25lIi8+PGNpcmNsZSBjeD0iMTA4LjQiIGN5PSI0Mi45IiByPSIyLjQiIGZpbGw9IiMxMTEiLz48dGV4dCB4PSIxMTIuNCIgeT0iNDQuOSIgZm9udC1zaXplPSI1LjYiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgPkVyZnVydDwvdGV4dD48dGV4dCB4PSIxMTIuNCIgeT0iNDQuOSIgZm9udC1zaXplPSI1LjYiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+RXJmdXJ0PC90ZXh0Pjx0ZXh0IHg9IjEzMC4zIiB5PSI1Ni4wIiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiA+U2FhbGU8L3RleHQ+PHRleHQgeD0iMTMwLjMiIHk9IjU2LjAiIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPlNhYWxlPC90ZXh0Pjx0ZXh0IHg9IjEiIHk9IjciIGZvbnQtc2l6ZT0iNi4wIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkhhcno8L3RleHQ+PHRleHQgeD0iMSIgeT0iMTMuNiIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+Z2FueiBpbSBOb3JkZW48L3RleHQ+PHRleHQgeD0iMSIgeT0iMjMuMiIgZm9udC1zaXplPSI2LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+RWljaHNmZWxkPC90ZXh0Pjx0ZXh0IHg9IjEiIHk9IjI5Ljc5OTk5OTk5OTk5OTk5NyIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+aW0gTm9yZHdlc3Rlbiw8L3RleHQ+PHRleHQgeD0iMSIgeT0iMzYuNCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+aMO8Z2VsaWc8L3RleHQ+PHRleHQgeD0iMSIgeT0iNDYuMCIgZm9udC1zaXplPSI2LjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+VGjDvHJpbmdlciBCZWNrZW48L3RleHQ+PHRleHQgeD0iMSIgeT0iNTIuNiIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+aW4gZGVyIE1pdHRlLCBmbGFjaCw8L3RleHQ+PHRleHQgeD0iMSIgeT0iNTkuMiIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+ZmFzdCBvaG5lIFdhbGQsPC90ZXh0Pjx0ZXh0IHg9IjEiIHk9IjY1LjgiIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPmd1dGUgQsO2ZGVuPC90ZXh0Pjx0ZXh0IHg9IjEiIHk9Ijc1LjM5OTk5OTk5OTk5OTk5IiBmb250LXNpemU9IjYuMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtd2VpZ2h0PSJib2xkIj5UaMO8cmluZ2VyIFdhbGQ8L3RleHQ+PHRleHQgeD0iMSIgeT0iODEuOTk5OTk5OTk5OTk5OTkiIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPkJlcmdlIG1pdCB2aWVsIFdhbGQsPC90ZXh0Pjx0ZXh0IHg9IjEiIHk9Ijg4LjU5OTk5OTk5OTk5OTk4IiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5zw7xkbGljaCB2b24gRXJmdXJ0PC90ZXh0PjxjaXJjbGUgY3g9IjgzLjciIGN5PSIxOS43IiByPSI2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHRleHQgeD0iODMuNyIgeT0iMjIuMiIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5BPC90ZXh0PjxjaXJjbGUgY3g9Ijk4LjIiIGN5PSI4LjgiIHI9IjYiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48dGV4dCB4PSI5OC4yIiB5PSIxMS4zIiBmb250LXNpemU9IjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPkI8L3RleHQ+PGNpcmNsZSBjeD0iMTAxLjgiIGN5PSIzMS44IiByPSI2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHRleHQgeD0iMTAxLjgiIHk9IjM0LjMiIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+QzwvdGV4dD48Y2lyY2xlIGN4PSI5OC4yIiBjeT0iNjAuMSIgcj0iNiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjx0ZXh0IHg9Ijk4LjIiIHk9IjYyLjYiIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+RDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.5294,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Welche Landschaft ist wo? Schreibe die Namen auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "A: [Eichsfeld]",
+       "B: [Harz]"
+      ],
+      [
+       "C: [Thüringer Becken]",
+       "D: [Thüringer Wald]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Frau Kurz will viel Getreide anbauen. Familie Roth will tagelang durch Wald wandern. Wohin passt wer?",
+     "loesung": "Frau Kurz: Thüringer Becken. Familie Roth: Thüringer Wald.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum gibt es im Becken viele Felder, im Thüringer Wald aber wenige? Begründe mit zwei Unterschieden.",
+     "loesung": "Das Becken ist flach und hat gute Böden. Der Thüringer Wald ist bergig, in der Höhe kühler und nasser.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:sachunterricht/bundesland-th#k3"
+  }
+ ]
+}

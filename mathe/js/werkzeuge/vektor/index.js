@@ -2,7 +2,7 @@
 
 import { Bruch } from '../../core/bruch.js';
 import { icon } from '../../ui/icons.js';
-import { lies, dezTex, schritteHtml, ergebnisHtml } from '../gemeinsam.js';
+import { lies, esc, dezTex, schritteHtml, ergebnisHtml } from '../gemeinsam.js';
 import { wurzelBruch } from '../quadratisch/index.js';
 
 const B = (z, n = 1) => new Bruch(z, n);
@@ -50,7 +50,7 @@ export function rechne(op, d, a, b, k) {
   if (op === 'vielfach') {
     const r = A.map((x) => x.mul(k));
     sc.push({ titel: 'Jede Koordinate mit k multiplizieren', tex: `${k.tex()} \\cdot ${vTex(A)} = ${vTex(A.map((x) => ({ tex: () => `${kl(k)} \\cdot ${kl(x)}` })))} = ${vTex(r)}` });
-    sc.push({ titel: 'Wirkung', text: k.null ? 'Mit 0 entsteht der Nullvektor.' : Math.abs(k.wert) === 1 ? 'Länge bleibt gleich.' : `Die Länge wird mit \\(|k| = ${k.abs().tex()}\\) multipliziert${k.vz < 0 ? '; die Richtung kehrt sich um.' : '.'}` });
+    sc.push({ titel: 'Wirkung', text: k.null ? 'Mit 0 entsteht der Nullvektor.' : k.eq(1) ? 'Mit 1 bleibt der Vektor gleich.' : k.eq(-1) ? 'Die Länge bleibt gleich; die Richtung kehrt sich um.' : `Die Länge wird mit \\(|k| = ${k.abs().tex()}\\) multipliziert${k.vz < 0 ? '; die Richtung kehrt sich um.' : '.'}` });
     return { schritte: sc, tex: `${k.tex()} \\cdot \\vec{a} = ${vTex(r)}` };
   }
   if (op === 'skalar') {
@@ -119,21 +119,23 @@ export function vektorWerkzeug(huelle, { speicher, sichern }) {
     q('#vD').querySelectorAll('button').forEach((b) => b.classList.toggle('aktiv', +b.dataset.d === zu.d));
     q('#vOp').value = zu.op;
     const punkte = zu.op === 'punkte';
-    const spalte = (name, key, titel) => `<div class="rw-vspalte"><span>${titel}</span><div class="rw-vektor">${Array.from({ length: zu.d }, (_, i) => `<input data-v="${key}" data-i="${i}" inputmode="decimal" autocomplete="off" aria-label="${titel} ${NAMEN[i]}" value="${zu[key][i] ?? ''}">`).join('')}</div></div>`;
-    felder.innerHTML = spalte('a', 'a', punkte ? 'A' : 'a⃗') + (zeigeB() ? spalte('b', 'b', punkte ? 'B' : 'b⃗') : '') + (zu.op === 'vielfach' ? `<div class="rw-vspalte"><span>k</span><input class="rw-k" data-v="k" value="${zu.k}" inputmode="decimal" autocomplete="off" aria-label="k"></div>` : '');
+    const spalte = (name, key, titel) => `<div class="rw-vspalte"><span>${titel}</span><div class="rw-vektor">${Array.from({ length: zu.d }, (_, i) => `<input data-v="${key}" data-i="${i}" inputmode="decimal" autocomplete="off" aria-label="${titel} ${NAMEN[i]}" value="${esc(zu[key][i] ?? '')}">`).join('')}</div></div>`;
+    felder.innerHTML = spalte('a', 'a', punkte ? 'A' : 'a⃗') + (zeigeB() ? spalte('b', 'b', punkte ? 'B' : 'b⃗') : '') + (zu.op === 'vielfach' ? `<div class="rw-vspalte"><span>k</span><input class="rw-k" data-v="k" value="${esc(zu.k)}" inputmode="decimal" autocomplete="off" aria-label="k"></div>` : '');
     q('#vHinweis').textContent = zu.op === 'kreuz' && zu.d === 2 ? 'Im 2D wird die z-Koordinate als 0 gerechnet.' : 'Brüche als 1/2, Dezimalzahlen mit Komma.';
     aus();
   };
   const aus = () => {
+    sichern();
     const lesen = (key) => Array.from({ length: zu.d }, (_, i) => { const t = zu[key][i] ?? ''; const v = lies(t); const el = felder.querySelector(`[data-v="${key}"][data-i="${i}"]`); if (el) el.classList.toggle('fehler', !v); return v; });
     const a = lesen('a'), b = zeigeB() ? lesen('b') : Array(zu.d).fill(B(0));
     let k = B(1);
     if (zu.op === 'vielfach') { k = lies(zu.k); felder.querySelector('[data-v="k"]')?.classList.toggle('fehler', !k); }
     if (a.some((x) => !x) || b.some((x) => !x) || !k) { weg.innerHTML = '<p class="rw-leer">Bitte nur Zahlen eingeben.</p>'; return; }
+    const leer = (key) => Array.from({ length: zu.d }, (_, i) => String(zu[key][i] ?? '').trim()).every((t) => !t);
+    if (leer('a') && (!zeigeB() || leer('b'))) { weg.innerHTML = `<p class="rw-leer">Gib die ${zu.op === 'punkte' ? 'Koordinaten der Punkte' : 'Vektoren'} ein.</p>`; return; }
     const r = rechne(zu.op, zu.d, a, b, k);
     if (r.fehler) { weg.innerHTML = `<p class="rw-leer">${r.fehler}</p>`; return; }
     weg.innerHTML = `${ergebnisHtml(r.art || 'eindeutig', 'Ergebnis', r.tex)}${schritteHtml(r.schritte)}`;
-    sichern();
   };
   felder.addEventListener('input', (e) => { const t = e.target; if (t.dataset.v === 'k') zu.k = t.value; else if (t.dataset.v) zu[t.dataset.v][+t.dataset.i] = t.value; aus(); });
   q('#vOp').addEventListener('change', (e) => { zu.op = e.target.value; baue(); });

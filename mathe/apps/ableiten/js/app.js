@@ -35,7 +35,8 @@ const state = {
   view: { xMin: -5, xMax: 5, yMin: -4.2, yMax: 4.2 },
   features: { extrema: [], inflections: [] },
   tool: 'pen',
-  strokes: [], zeros: [], dots: [], history: [],
+  strokes: [], zeros: [], dots: [],
+  history: [],                         // Stände der Zeichnung für „Rückgängig“
   help: { extrema: false, monotony: false, inflection: false, tangent: true, slopeDot: false, ...(saved.help || {}) },
   tangentX: 0.5,
   solution: false,
@@ -52,6 +53,41 @@ function persist() {
     localStorage.setItem(STORE, JSON.stringify({ expr: state.expr, help: state.help, categories: state.categories, streak: state.streak }));
   } catch { /* privater Modus */ }
 }
+
+// Eigene Zeichnung merken, damit sie Neuladen und Seitenwechsel übersteht
+const ZEICHNUNG = 'ableiten:zeichnung';
+const gemerkt = (() => { try { return JSON.parse(localStorage.getItem(ZEICHNUNG)); } catch { return null; } })();
+let zeichnungTimer = 0;
+function zeichnungSichern(sofort = false) {
+  clearTimeout(zeichnungTimer);
+  if (!sofort) { zeichnungTimer = setTimeout(() => zeichnungSichern(true), 250); return; }
+  zeichnungTimer = 0;
+  const r = (v) => +v.toFixed(3);
+  try {
+    if (!state.strokes.length && !state.zeros.length && !state.dots.length) { localStorage.removeItem(ZEICHNUNG); return; }
+    localStorage.setItem(ZEICHNUNG, JSON.stringify({
+      expr: state.expr, cam: state.cam, peeked: state.peeked, scoredExpr: state.scoredExpr,
+      strokes: state.strokes.map((s) => s.map((p) => [r(p.x), r(p.y)])),
+      zeros: state.zeros.map((z) => r(z.x)), dots: state.dots.map((d) => [r(d.x), r(d.y)]),
+    }));
+  } catch { /* privater Modus oder Speicher voll */ }
+}
+// Nur zur selben Funktion zurückholen; Unbrauchbares wird übergangen
+function zeichnungHolen(z) {
+  if (!z || z.expr !== state.expr) return;
+  const punkt = (p) => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite);
+  const liste = (l) => (Array.isArray(l) ? l : []);
+  state.strokes = liste(z.strokes).filter((s) => Array.isArray(s) && s.length && s.every(punkt)).map((s) => s.map(([x, y]) => ({ x, y })));
+  state.zeros = liste(z.zeros).filter(Number.isFinite).map((x) => ({ x }));
+  state.dots = liste(z.dots).filter(punkt).map(([x, y]) => ({ x, y }));
+  const c = z.cam;
+  if (c && [c.cx, c.cy, c.zoom].every(Number.isFinite)) state.cam = { cx: c.cx, cy: c.cy, zoom: Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, c.zoom)) };
+  state.peeked = !!z.peeked;
+  state.scoredExpr = z.scoredExpr === state.expr ? state.expr : null;
+  zeichnungSichern();
+  requestRender();
+}
+window.addEventListener('pagehide', () => { if (zeichnungTimer) zeichnungSichern(true); });
 
 const top = new Plane($('#cvTop'), state.view);
 const bottom = new Plane($('#cvBottom'), state.view);
@@ -121,11 +157,14 @@ function resetView() {
 }
 
 // ---------- Funktion setzen ----------
+// Hat die Funktion überhaupt irgendwo Werte?
+const hatWerte = (f) => Array.from({ length: 2001 }, (_, i) => (i - 1000) / 20 + 0.0123).some((x) => Number.isFinite(f(x)));
+
 function setFunction(expr, { resetDrawing = true } = {}) {
   let f;
   try {
     f = compile(expr);
-    f(0.123);
+    if (!hatWerte(f)) throw new Error('Diese Funktion hat für kein x einen Wert.');
   } catch (err) {
     $('#fnError').textContent = err.message;
     $('#fnError').hidden = false;
@@ -142,15 +181,25 @@ function setFunction(expr, { resetDrawing = true } = {}) {
     state.strokes = []; state.zeros = []; state.dots = []; state.history = [];
     closeGuide(false);
     setSolution(false);
+    zeichnungSichern();
   }
   if (changed || resetDrawing) { state.peeked = false; state.scoredExpr = null; }
   hideToast();
   syncView();
   analyzeNow();
+  passeFnText();
   updateUrl();
   persist();
   requestRender();
   return true;
+}
+
+// Lange Terme im Kopf etwas kleiner setzen, damit sie ganz zu lesen sind
+function passeFnText() {
+  const el = $('#fnText');
+  el.style.fontSize = '';
+  let px = parseFloat(getComputedStyle(el).fontSize);
+  while (px > 11.5 && el.scrollWidth > el.clientWidth) el.style.fontSize = `${(px -= 0.5)}px`;
 }
 
 function updateUrl() {
@@ -165,15 +214,30 @@ function requestRender() {
   if (!frame) frame = requestAnimationFrame(() => { frame = 0; render(); });
 }
 
+// Abschnitte, in denen f steigt (rising: true), fällt (false) oder gleich bleibt (null)
 function monotonySegments() {
   const { xMin, xMax } = state.view;
-  const bounds = [xMin, ...state.features.extrema.filter((e) => e.type !== 'SP').map((e) => e.x), xMax];
+  const N = 600, dx = (xMax - xMin) / N;
   const segs = [];
-  for (let i = 0; i < bounds.length - 1; i++) {
-    const a = bounds[i], b = bounds[i + 1];
-    const m = state.fp((a + b) / 2);
-    if (Number.isFinite(m)) segs.push({ a, b, rising: m > 0 });
+  let seg = null, flach = 0;
+  for (let i = 0; i < N; i++) {
+    const x = xMin + (i + 0.5) * dx;
+    const m = state.fp(x);
+    if (!Number.isFinite(m) || !Number.isFinite(state.f(x))) { seg = null; continue; }
+    if (Math.abs(m) < 1e-7) { flach++; continue; }
+    const rising = m > 0;
+    if (seg && seg.rising === rising) { seg.b = x + dx / 2; continue; }
+    let a = x - dx / 2;
+    if (seg) {
+      // Grenze genau auf die Extremstelle legen
+      const e = state.features.extrema.find((p) => Math.abs(p.x - a) < 2 * dx);
+      if (e) a = e.x;
+      seg.b = a;
+    } else if (!segs.length && flach === i) a = xMin;
+    seg = { a, b: x + dx / 2, rising };
+    segs.push(seg);
   }
+  if (!segs.length && flach > N / 2) segs.push({ a: xMin, b: xMax, rising: null });
   return segs;
 }
 
@@ -196,6 +260,9 @@ function render() {
     state.tangentX = Math.max(state.view.xMin, Math.min(state.view.xMax, state.tangentX));
   }
   const { f, fp, features } = state;
+  const leer = !state.strokes.length && !state.zeros.length && !state.dots.length;
+  $('#btnUndo').disabled = !state.history.length;
+  $('#btnClear').disabled = leer;
   const g = guideShow();
   const help = {
     ...state.help,
@@ -227,7 +294,7 @@ function render() {
     }
     if (help.inflection) for (const p of features.inflections) {
       top.point(p.x, p.y, COLORS.dot, 5);
-      top.label('WP', p.x, p.y, '#6d28d9', { align: 'left', base: 'middle', dx: 9, dy: -9 });
+      top.label('WP', p.x, p.y, '#6d28d9', { align: 'right', base: 'middle', dx: -9, dy: -9 });
     }
     for (const s of slopes) miniTangent(s.x, s.m);
     if (help.tangent) drawTangent(fmt);
@@ -462,11 +529,20 @@ let stroke = null, activePointer = null;
 let mode = null;     // 'pen' | 'straight' | 'erase' | 'move' | 'rotate'
 let rulerSide = 0, rulerGrab = null, lineStart = null;
 
+// Verlauf: vor jeder Änderung den Stand merken. So lassen sich auch Radieren und Löschen zurücknehmen.
+const stand = () => ({ strokes: [...state.strokes], zeros: [...state.zeros], dots: [...state.dots] });
+function merken(s = stand()) {
+  state.history.push(s);
+  if (state.history.length > 200) state.history.shift();
+}
+let zugStart = 0;    // Länge des Verlaufs beim Aufsetzen des Stifts
+
+// Angefangenen Zug verwerfen (zweiter Finger zum Zoomen)
 function cancelDrawing() {
-  if (stroke && (mode === 'pen' || mode === 'straight')) {
-    const i = state.strokes.indexOf(stroke);
-    if (i >= 0) state.strokes.splice(i, 1);
-    state.history = state.history.filter((h) => h.ref !== stroke);
+  if (activePointer !== null && state.history.length > zugStart) {
+    Object.assign(state, state.history[zugStart]);
+    state.history.length = zugStart;
+    drawingChanged();
   }
   ruler.rotating = false;
   mode = null; stroke = null; activePointer = null; lineStart = null;
@@ -474,15 +550,28 @@ function cancelDrawing() {
 }
 installNavigation(bottom, cancelDrawing);
 
+// Abstand eines Bildschirmpunkts zu einer Strecke des Strichs
+function nahAmStrich(s, q, R) {
+  let ax = bottom.px(s[0].x), ay = bottom.py(s[0].y);
+  if (Math.hypot(q.x - ax, q.y - ay) < R) return true;
+  for (let i = 1; i < s.length; i++) {
+    const bx = bottom.px(s[i].x), by = bottom.py(s[i].y), dx = bx - ax, dy = by - ay;
+    const t = Math.max(0, Math.min(1, ((q.x - ax) * dx + (q.y - ay) * dy) / (dx * dx + dy * dy || 1)));
+    if (Math.hypot(q.x - ax - t * dx, q.y - ay - t * dy) < R) return true;
+    ax = bx; ay = by;
+  }
+  return false;
+}
+
 function eraseAt(q) {
   const R = 16;
-  const near = (x, y) => Math.abs(bottom.px(x) - q.x) < R && Math.abs(bottom.py(y) - q.y) < R;
-  const before = state.strokes.length + state.zeros.length + state.dots.length;
-  state.strokes = state.strokes.filter((s) => !s.some((p) => near(p.x, p.y)));
+  const near = (x, y) => Math.hypot(bottom.px(x) - q.x, bottom.py(y) - q.y) < R;
+  const vorher = stand();
+  state.strokes = state.strokes.filter((s) => !nahAmStrich(s, q, R));
   state.zeros = state.zeros.filter((z) => !near(z.x, 0));
   state.dots = state.dots.filter((d) => !near(d.x, d.y));
-  if (state.strokes.length + state.zeros.length + state.dots.length !== before) {
-    state.history = state.history.filter((h) => (h.type === 'stroke' ? state.strokes.includes(h.ref) : h.type === 'zero' ? state.zeros.includes(h.ref) : state.dots.includes(h.ref)));
+  if (state.strokes.length !== vorher.strokes.length || state.zeros.length !== vorher.zeros.length || state.dots.length !== vorher.dots.length) {
+    if (state.history.length === zugStart) merken(vorher);
     drawingChanged();
   }
 }
@@ -518,6 +607,7 @@ bottom.canvas.addEventListener('pointerdown', (e) => {
   if (state.penSeen && e.pointerType === 'touch' && !onRuler) return;
 
   activePointer = e.pointerId;
+  zugStart = state.history.length;
   bottom.canvas.setPointerCapture(e.pointerId);
   hideToast();
 
@@ -540,22 +630,21 @@ bottom.canvas.addEventListener('pointerdown', (e) => {
     lineStart = snapPoint(q);
     stroke = [lineStart, lineStart];
   } else if (state.tool === 'zero') {
-    const z = { x: p.x };
-    state.zeros.push(z);
-    state.history.push({ type: 'zero', ref: z });
+    merken();
+    state.zeros.push({ x: p.x });
     drawingChanged();
   } else if (state.tool === 'dot') {
     const d = snapPoint(q);
+    merken();
     state.dots.push(d);
-    state.history.push({ type: 'dot', ref: d });
     drawingChanged();
   } else if (state.tool === 'eraser') {
     mode = 'erase';
     eraseAt(q);
   }
   if (stroke) {
+    merken();
     state.strokes.push(stroke);
-    state.history.push({ type: 'stroke', ref: stroke });
   }
   requestRender();
 });
@@ -597,7 +686,7 @@ const endDraw = (e) => {
   if (mode === 'straight' && stroke) {
     const [a, b] = stroke;
     const len = Math.hypot(bottom.px(b.x) - bottom.px(a.x), bottom.py(b.y) - bottom.py(a.y));
-    if (len < 3) undo();
+    if (len < 3) Object.assign(state, state.history.pop());
     else stroke.splice(0, 2, ...densify(a, b));
   }
   if (mode === 'move') bottom.canvas.style.cursor = '';
@@ -708,7 +797,7 @@ function evaluateDrawing() {
       : `Zwischen x ≈ ${r2(best.a)} und ${r2(best.b)} zu ${best.above ? 'hoch' : 'tief'}.`;
   } else if (leer > needed * 0.2) hint = 'Zeichne weiter nach links und rechts.';
 
-  return { score, streifen, hint, keineFunktion, unvollstaendig: !keineFunktion && leer > needed * 0.25 && streifen.filter((x) => x === 'falsch').length <= needed * 0.1 };
+  return { score, needed, streifen, hint, keineFunktion, unvollstaendig: !keineFunktion && leer > needed * 0.25 && streifen.filter((x) => x === 'falsch').length <= needed * 0.1 };
 }
 
 const URTEIL = (s) => (s >= 90 ? 'Sehr gut' : s >= 80 ? 'Gut' : s >= 50 ? 'Fast' : 'Noch nicht');
@@ -723,6 +812,7 @@ function rueckmeldung(r, extra = '') {
 function check() {
   const r = evaluateDrawing();
   if (!r) { showToast('Zeichne zuerst f′(x) ins untere Feld.', 'warn'); return; }
+  if (!r.needed) { showToast('f′(x) liegt hier außerhalb des Feldes. Zoome mit dem Minus heraus.', 'warn'); return; }
   let extra = '';
   // Serie: zählt nur, wenn vorher keine Lösung angesehen wurde
   if (!state.peeked && state.scoredExpr !== state.expr) {
@@ -755,7 +845,7 @@ function syncStreak() {
 // ---------- Bedienelemente ----------
 function setSolution(on) {
   state.solution = on;
-  if (on) state.peeked = true;
+  if (on) { state.peeked = true; zeichnungSichern(); }
   syncSolutionBtn();
   requestRender();
 }
@@ -819,10 +909,11 @@ function evaluateStep() {
   else if (step.type === 'zeros') {
     const near = (z, t) => Math.abs(bottom.px(z.x) - bottom.px(t.x)) < R;
     const found = step.targets.filter((t) => state.zeros.some((z) => near(z, t))).length;
-    const extra = state.zeros.filter((z) => !step.targets.some((t) => near(z, t))).length;
+    const alle = state.features.extrema;    // auch Stellen, die nicht abgefragt werden, sind kein Fehler
+    const extra = state.zeros.filter((z) => !alle.some((t) => near(z, t))).length;
     const n = step.targets.length;
     res.done = found === n && extra === 0;
-    res.text = res.done ? `Richtig – ${n === 1 ? 'die Nullstelle stimmt' : `alle ${n} Nullstellen stimmen`}.`
+    res.text = res.done ? `Richtig, ${n === 1 ? 'die Nullstelle stimmt' : `alle ${n} Nullstellen stimmen`}.`
       : !state.zeros.length ? `Noch kein ✕ gesetzt (${n} gesucht).`
       : `${found} von ${n} gefunden${extra ? ` · ${extra === 1 ? 'ein ✕ liegt' : `${extra} ✕ liegen`} daneben` : ''}.`;
   } else if (step.type === 'points') {
@@ -832,7 +923,7 @@ function evaluateStep() {
     const found = step.targets.filter((t) => state.dots.some((d) => near(d, t))).length;
     const n = step.targets.length;
     res.done = found === n;
-    res.text = res.done ? `Richtig – ${n === 1 ? 'der Punkt passt' : `alle ${n} Punkte passen`}.`
+    res.text = res.done ? `Richtig, ${n === 1 ? 'der Punkt passt' : `alle ${n} Punkte passen`}.`
       : !state.dots.length ? `Noch kein Punkt gesetzt (${n} gesucht).`
       : `${found} von ${n} Punkten passen.`;
   } else if (step.type === 'signs') {
@@ -850,6 +941,7 @@ function evaluateStep() {
 }
 
 function drawingChanged() {
+  zeichnungSichern();
   if (state.guide >= 0) {
     const before = state.solved.has(state.guide);
     evaluateStep();
@@ -909,7 +1001,7 @@ function guideCheckCurve() {
   rueckmeldung(r);
   const step = state.steps[state.guide];
   if (r.score >= 75) { state.curveOk = true; evaluateStep(); }
-  else step.status = { text: r.hint || 'Noch nicht ganz – die roten Stellen passen nicht.' };
+  else step.status = { text: r.hint || 'Noch nicht ganz. Die roten Stellen passen nicht.' };
   renderGuide();
   requestRender();
 }
@@ -944,18 +1036,18 @@ function syncHelp() {
 }
 
 function undo() {
-  const last = state.history.pop();
-  if (!last) return;
-  const list = { stroke: state.strokes, zero: state.zeros, dot: state.dots }[last.type];
-  const i = list.indexOf(last.ref);
-  if (i >= 0) list.splice(i, 1);
+  const letzter = state.history.pop();
+  if (!letzter) return;
+  Object.assign(state, letzter);
   hideToast();
   drawingChanged();
   requestRender();
 }
 
 function clearDrawing() {
-  state.strokes = []; state.zeros = []; state.dots = []; state.history = [];
+  if (!state.strokes.length && !state.zeros.length && !state.dots.length) return;
+  merken();
+  state.strokes = []; state.zeros = []; state.dots = [];
   hideToast();
   drawingChanged();
   requestRender();
@@ -1110,7 +1202,7 @@ function bind() {
 
   document.addEventListener('keydown', (e) => {
     const typing = e.target.closest('input, textarea');
-    if (e.key === ' ' && !typing) { spaceDown = true; e.preventDefault(); return; }
+    if (e.key === ' ' && !typing && !e.target.closest('button')) { spaceDown = true; e.preventDefault(); return; }
     if (e.key === 'Escape') { openPopover(false); hideToast(); closeGuide(false); if (typing) e.target.blur(); return; }
     if (typing) return;
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); return; }
@@ -1135,6 +1227,7 @@ function bind() {
   window.addEventListener('blur', () => { spaceDown = false; });
 
   new ResizeObserver(requestRender).observe($('#workspace'));
+  new ResizeObserver(passeFnText).observe($('#fnPill'));
 }
 
 // ---------- Start ----------
@@ -1146,11 +1239,12 @@ setTool('pen');
 syncHelp();
 syncStreak();
 const fromUrl = new URLSearchParams(location.search).get('f');
-if (!(fromUrl && setFunction(fromUrl))) setFunction(saved.expr || DEFAULT_EXPR);
-document.fonts?.ready.then(requestRender);
-
-if (false) {
+if (!(fromUrl && setFunction(fromUrl))) {
+  if (!(saved.expr && setFunction(saved.expr))) setFunction(DEFAULT_EXPR);
+  if (fromUrl) flash('Die Funktion im Link konnte ich nicht lesen.');
 }
+zeichnungHolen(gemerkt);
+document.fonts?.ready.then(() => { passeFnText(); requestRender(); });
 
 // ---------- Werkzeugleiste links oder rechts (ziehen oder klicken) ----------
 (() => {

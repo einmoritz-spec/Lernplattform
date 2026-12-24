@@ -1,0 +1,818 @@
+{
+ "thema": "sachunterricht/wald",
+ "titel": "Darf das mit nach Hause? Regeln für unseren Waldtag",
+ "kurz": "An sechs Stationen urteilen die Kinder über Verhalten im Wald, sammeln eine Hand voll Laub und bauen ihren Regelfächer.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verhalten im Wald an Fundsituationen beurteilen und eigene Waldregeln mit Gründen festhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "Verantwortungsbewusstsein für das eigene Verhalten im Wald entwickeln (BNE)"
+   }
+  },
+  "kinderziel": "Heute lerne ich, was ich im Wald darf und warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an sechs Stationen",
+     "mass": "begründet",
+     "inhalt": "Verhalten im Wald als gut oder schlecht",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bild und vorgelesenem Satz, durch Ankreuzen",
+     "erw": "mit Begründung für jede Entscheidung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel einer Station",
+     "mass": "mit einem Satz",
+     "inhalt": "Folgen für Tiere, Pflanzen oder sich selbst",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „Tier, Baum, Busch, ich“",
+     "erw": "mit mehr als einer betroffenen Seite"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Laub im Kasten",
+     "mass": "behutsam",
+     "inhalt": "nur eine Hand voll",
+     "op": "sammeln"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Hand, die Handvoll zeigt",
+     "erw": "mit dem Vergleich: 24 Hände voll Laub oder 24 Eimer voll"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Fächerstreifen",
+     "mass": "verständlich",
+     "inhalt": "vier eigene Waldregeln mit Bild und Grund",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgedruckten Regeln, Bild und mündlichem Grund",
+     "erw": "mit selbst geschriebenen „weil“-Sätzen und dem Streitfall Brombeeren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was darf mit?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt einen Korb mit Funden in die Mitte: Zapfen, Bastelfeder, kleiner Ast, dazu Bildkarten Brombeeren, Pilz, Sack Moos. Wartet.\nErzählt: „Heute Nachmittag ist Waldtag. Die Klasse 2 findet all das. Darf es mit nach Hause?“\nLegt drei Felder hin: „Ja, eine Hand voll“, „Erst fragen“, „Bleibt im Wald“.\nJedes Paar bekommt eine Fundkarte (jeder Fund ist zweimal da) und legt sie nach Vermutung in ein Feld.\nSagt das Ziel.",
+    "kinder": "Schauen und vermuten zu zweit, legen die Karte und sagen kurz warum: „Den Zapfen darf man, er liegt am Boden.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fundkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Drei Felder"
+     },
+     {
+      "typ": "frei",
+      "name": "Korb, Zapfen, Bastelfeder, kleiner Ast"
+     }
+    ],
+    "kommentar": "Die echten Funde und die offenen Felder machen die Frage für jedes Kind greifbar. Alles bleibt liegen und wird später geprüft."
+   },
+   {
+    "phase": "Sechs Waldfälle an Stationen",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt 6 Gruppen zu 4 Kindern ein, jede startet an einer Station, die im Raum verteilt liegen.\nVerteilt Rollen: Vorlesen, Ankreuzen, Wem schadet es schreiben, Gruppenchef für die Zeit.\nGibt alle 4 Minuten ein Zeichen zum Weitergehen nach rechts.\nHört zu und fragt: „Wem macht das etwas aus? Woran siehst du das?“",
+    "kinder": "Lesen die Stationskarte, beraten und kreuzen „gut“ oder „schlecht“ an.\nSchreiben dahinter, wem es schadet oder hilft.\nGehen beim Zeichen weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Laufzettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Wandern bringt Bewegung. Wer an sechs Orten entscheidet, übt das Begründen an immer neuen Fällen.",
+    "auftrag": [
+     "24 Minuten, je Station 4",
+     "Lest, beratet, kreuzt an und schreibt, wem es schadet.",
+     "In der Vierergruppe mit Rollen",
+     "Stationskarten, Bilder, Lehrkraft",
+     "Fertig, wenn alle sechs Zeilen gefüllt sind.",
+     "Vergleich im Sitzkreis",
+     "Laufzettel „Gut oder schlecht für den Wald?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt an, hört die Karte vom Vorleser und sagt den Grund in Worten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest vor und nennt für eine Station zwei Betroffene, zum Beispiel Tier und Busch."
+     }
+    ]
+   },
+   {
+    "phase": "Was gilt und warum?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Fragt je Station eine andere Gruppe: „Gut oder schlecht? Wem?“\nKlärt: Station 4 und 5 sind gut.\nHängt die Regeln als Sätze an die Tafel.\nLöst die Fundkarten auf: Brombeeren nur eine Hand voll und waschen. Zapfen und Ast: erst fragen, denn der Wald gehört jemandem. Feder, Moos, Pilz bleiben.\nErklärt den Pilz: „Den fasst ihr nicht an. Sammeln dürfen nur Leute, die sich wirklich auskennen.“",
+    "kinder": "Berichten, vergleichen mit ihrem Laufzettel und bessern Kreuze aus.\nBegründen: „Der Hund hetzt die Tiere.“ „Die Ritze schadet dem Baum.“\nSchieben die Fundkarten in das richtige Feld.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fundkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Drei Felder"
+     }
+    ],
+    "kommentar": "Erst jetzt werden die Vermutungen vom Anfang entschieden. So hängen Regel und Grund zusammen."
+   },
+   {
+    "phase": "Eine Hand voll Laub",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt einen flachen Kasten mit Laub vom Schulgelände hin.\nMacht vor: eine Hand voll, die Finger halten alles fest.\nJedes Kind nimmt nur eine Hand voll und zeigt sie.\nSagt: „Jetzt ein Versuch: Alle 24 Hände legen ihr Laub auf ein Tuch.“\nFragt: „Und wenn jeder einen Eimer voll nimmt?“\nSchickt danach alle zum Händewaschen.",
+    "kinder": "Nehmen mit einer Hand Laub, zeigen es, legen alles auf ein Tuch und sehen den großen Berg.\nSagen: „Viele Hände voll sind schon viel. Ein Eimer für jeden wäre zu viel.“\nWaschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kasten mit Laub, großes Tuch, Seife"
+     }
+    ],
+    "kommentar": "Die Kinder spüren, wie groß eine erlaubte Menge ist und wie sie sich summiert. Das erklärt, warum die Menge begrenzt ist."
+   },
+   {
+    "phase": "Mein Regelfächer",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Gibt die Fächerblätter aus und zeigt ein fertiges Beispiel.\nSagt: „Erst malen oder schreiben, dann an den Linien schneiden, links ein Loch, Klammer durch.“\nHilft beim Lochen und bei den Satzanfängen.\nFragt: „Warum gilt das? Sag mir den Grund.“",
+    "kinder": "Malen und schreiben ihre Regeln, schneiden die Streifen, lochen und heften.\nLesen einander eine Regel mit Grund vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Regelfächer Basis"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Regelfächer Erweitert"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, Locher, Musterklammern"
+     }
+    ],
+    "kommentar": "Der Fächer ist ein Werkzeug für den Waldtag, nicht nur ein Blatt. Die Gründe auf den Streifen verhindern bloßes Auswendiglernen.",
+    "auftrag": [
+     "20 Minuten",
+     "Gestalte deinen Regelfächer: Bild und Grund.",
+     "Erst allein, dann mit dem Partner",
+     "Tafelbild mit Regeln, Lehrkraft beim Lochen",
+     "Fertig, wenn vier Streifen in der Klammer sind.",
+     "Partnerin oder Partner hört eine Regel mit Grund",
+     "Fächerstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Regeln sind gedruckt, das Kind malt die Bilder und sagt den Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt „Ich ..., weil ...“ selbst und entscheidet den Brombeer-Eimer."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Waldtag",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hält die Feder und den Zapfen hoch: „Darf das mit? Und warum?“\nJedes Kind sagt, welche Regel aus seinem Fächer es zuerst braucht.\nDaumenprobe: „Ich weiß, was ich im Wald darf und warum.“",
+    "kinder": "Antworten: „Die Feder bleibt, der Zapfen erst fragen.“\nNennen eine Regel: „Ich bleibe auf dem Weg, weil sonst die Pflanzen kaputtgehen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fundkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Zapfen, Bastelfeder"
+     }
+    ],
+    "kommentar": "Der Blick auf den ersten Korb zeigt, was sich im Denken geändert hat."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Am Waldrand trifft sich die Familie",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt drei Kindern die Rollen: Kind mit Eimer, Försterin, Reh. Sagt: „Das Kind will pflücken. Redet miteinander.“\nFragt danach die anderen: „Welcher Grund hat euch überzeugt?“",
+   "kinder": "Spielen ein kurzes Gespräch und nennen Gründe: Beeren für die Tiere, Regel für alle, Waldbesitzer fragen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Fächer früh fertig sind. Die Kinder wenden die Gründe in einem Gespräch an."
+  },
+  "dida": {
+   "exemplar": "Die sechs Fälle stehen für jeden Wald- und Naturbesuch: Darf ich das, wem macht es etwas aus, gehört es jemandem? Dieselben drei Fragen gelten auf der Wiese und am Teich.",
+   "gegenwart": "Kinder sammeln Stöcke, Zapfen und Blätter, gehen mit dem Hund spazieren und erleben Verbotsschilder. Der Waldtag der Klasse macht die Fragen aktuell.",
+   "zukunft": "Später geht es um Schutzgebiete, Forstwirtschaft und Verantwortung für den Wald. Hier entsteht die Grundlage, eine Regel mit einem Grund zu verbinden.",
+   "struktur": "Jedes Verhalten hat Folgen für Tiere, Pflanzen oder die Person selbst, und der Wald gehört jemandem. Daraus folgt die Regel. Die Menge entscheidet: Eine Hand voll ist etwas anderes als ein Eimer.",
+   "zugang": "Echte Funde und kurze Fälle mit erfundenen Kindern laden zum Streiten ein, ohne dass jemand für eigene Fehler vorgeführt wird.",
+   "reduktion": "Ausgewählt sind sechs Situationen und die Handstraußregel. Naturschutzgebiete, Feuer und Zecken bleiben für den Waldtag. „Erst fragen“ vereinfacht die Rechtslage bei Zapfen und Ast; das ist vorsichtig und damit richtig.",
+   "bildung": "Bildungsinhalt ist, dass der Wald kein Vorratslager ist, sondern Lebensraum mit Besitzern. Die Kinder erleben sich als Gäste, die Entscheidungen begründen können.",
+   "lernaufgabe": "„Gut oder schlecht für den Wald, und für wen?“ an sechs Stationen. Die Aufgabe zwingt zum Urteilen und zum Nennen eines Grundes, nicht zum Abschreiben von Verboten.",
+   "momente": "An den Stationen: Nennt das Kind ein betroffenes Lebewesen oder nur „verboten“? Bei der Handvoll: Schließt es die Finger ohne nachzugreifen? Im Fächer: Passt der Grund zur Regel?",
+   "methodik": "Zuerst vermuten, dann an Fällen urteilen, danach gemeinsam klären. Stationen statt Lehrervortrag, weil jedes Kind eine Aufgabe hat. Das Sammeln wird mit den Händen geübt, weil Mengen sich schwer in Worten begreifen.",
+   "diff": "Alle entscheiden sechs Fälle und bauen einen Fächer. Basis hat gedruckte Regeln und malt, Erweitert schreibt „weil“-Sätze und urteilt beim Eimer. Wer beim Laufzettel nicht mitliest, bekommt die Rolle Ankreuzen und hört die Karte.",
+   "schwierig": "Kinder halten alles Liegende für erlaubt: nach dem Besitzer fragen. „Im Wald darf man gar nichts“: die Hand voll Beeren zeigen. Beim Pilz wollen manche Bescheid wissen: klar sagen, dass Kinder keinen Pilz anfassen."
+  },
+  "material": "Lehrkraft: Korb, Zapfen, Bastelfeder, kleiner trockener Ast, flacher Kasten mit Laub, großes Tuch, Seife\nStationen (6 Plätze): je 1 Stationskarte\nJe Gruppe (6): 1 Laufzettel, Bleistift\nJe Kind: Fächerblatt Basis oder Erweitert, Schere, Stifte\nFür alle: 6 Locher, 24 Musterklammern",
+  "notizen": "Plan B\n– Kein Laub: Papierschnipsel als Laub.\n– Gruppe früh fertig an der Station: zweiten Grund suchen.\n– Zeit knapp: Fächer mit drei Streifen.\nErwartete Ergebnisse\n– Gut: 4 und 5. Schlecht: 1 (Tier), 2 (Baum), 3 (Busch, auch Tier), 6 (mir).\n– Funde: Brombeeren eine Hand voll; Zapfen und Ast erst fragen; Feder, Moos, Pilz bleiben.\nSicherheit\n– Keine echten Pilze und Beeren. Laub vorher auf Scherben und Hundekot prüfen. Musterklammern nicht in den Mund, Hände waschen. Auf allergische Reaktionen bei Laubstaub achten.",
+  "sachanalyse": "Waldregeln und ihr Grund\n– Schon der kleinste Abfall kann für Tiere eine Lebensgefahr sein [[wf 10]]\n– Auf den Wegen bleiben, sonst werden Sträucher, Bäume und Gräser zertrampelt [[wf 10]]\n– Hunde anleinen, sie können Waldtiere zu Tode hetzen [[wf 10]]\n– Schon ein kleiner Ritz in der Rinde oder ein abgeknickter Ast kann den Baum schädigen [[wf 11]]\n– Wer sich leise verhält, kann das Wild lange beobachten [[wf 10]]\nSammeln\n– Für den eigenen Bedarf darf man Blumen, Kräuter, Beeren und Pilze nur in geringen Mengen sammeln (Handstraußregelung) [[wf 45]]\n– Äste und junge Bäume darf man nicht mitnehmen, für Schmuckreisig und Brennholz braucht man die Zustimmung des Waldbesitzers [[wb 29]]\n– Knapp die Hälfte des Waldes in Deutschland gehört privaten Eigentümern [[tiw 29]]\nVorsicht\n– Bodennahe Waldbeeren können mit Eiern des Fuchsbandwurms verunreinigt sein, darum vor dem Essen waschen oder erhitzen [[wf 47]]\n– Pilze sammeln sollte nur, wer sich wirklich auskennt, manche sind giftig oder tödlich giftig [[wf 49]]",
+  "lernvoraussetzungen": "Die Kinder waren schon einmal im Wald oder Park, lesen kurze Sätze, schreiben einzelne Wörter und arbeiten in Vierergruppen mit Rollen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen oder vorlesen lassen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit Schere und Locher umgehen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was am Boden liegt, darf man mitnehmen."
+    },
+    {
+     "t": "Im Wald ist alles verboten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorlesen und gedruckte Regeln für leseschwache Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Streitfall und „weil“-Sätze für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Handvoll, Gebüsch, Rinde mit Zeigen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationskarten groß drucken",
+     "art": "material"
+    },
+    {
+     "t": "Wanderzeichen und Laufrichtung vormachen",
+     "art": "methode"
+    },
+    {
+     "t": "Stationen und Laub vor der Stunde aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Den Waldbesitzer oder die Försterin zum Waldtag befragen: Was dürfen wir mitnehmen?",
+    "tage": 14
+   },
+   {
+    "t": "Eltern über den Waldtag informieren: feste Schuhe, lange Kleidung, Zeckenkontrolle.",
+    "tage": 7
+   },
+   {
+    "t": "Stationskarten, Fundkarten, Laufzettel und Fächerblätter drucken und schneiden.",
+    "tage": 1
+   },
+   {
+    "t": "Laub vom Schulgelände sammeln und prüfen, Korb mit Funden richten.",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fundkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Zapfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10C14 18 14 46 32 60C50 46 50 18 32 10Z' fill='white'/><path d='M32 10V3M23 17q4 8 9 0q5 8 9 0M19 27q6 9 13 0q7 9 13 0M18 38q5 9 10 1q4 8 8 0q5 8 10-1M22 48q4 8 10 1q6 7 10-1'/></svg>"
+     },
+     {
+      "v": "ein Sack Moos",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M24 22C8 30 6 58 20 60H44C58 58 56 30 40 22Z' fill='white'/><path d='M23 22h18M24 22l-6-10q7 3 10-1q4 5 8 0q4 4 10 1l-6 10'/><path d='M18 46q3-9 8-3q3-8 8-2q5-7 8 1q6-4 6 4q-15 6-30 0z' fill='silver'/></svg>"
+     },
+     {
+      "v": "Feder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M22 46Q12 28 30 16Q40 6 56 6Q58 18 50 28L44 28L47 33Q38 44 22 46Z' fill='lightgray'/><path d='M8 60Q24 44 52 10'/></svg>"
+     },
+     {
+      "v": "Brombeeren",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/brombeere.webp"
+     },
+     {
+      "v": "Pilz",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/fliegenpilz.webp"
+     },
+     {
+      "v": "Ast mit Rinde",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M6 52l40-32l10-4M26 36l-2-18M38 26l16 6' stroke-width='7'/><path d='M50 8q8-4 10 4q-8 6-10-4z' fill='white'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: Paul lässt den Hund ohne Leine laufen.",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hund-spielbereit.webp"
+     },
+     {
+      "v": "2: Lina ritzt ein Herz in die Rinde.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M14 4v56M50 4v56M14 60h36'/><path d='M32 40l-11-12q-3-9 5-9q5 0 6 6q1-6 6-6q8 0 5 9z' fill='white'/><path d='M20 8v8M44 46v10'/></svg>"
+     },
+     {
+      "v": "3: Emil läuft quer durch das Gebüsch.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M2 56h60' /><path d='M2 46h60' stroke-dasharray='5 5'/><path d='M14 44q-10-2-6-12q-4-10 8-10q2-12 14-8q10-8 16 4q12-2 10 10q8 8-4 16z' fill='white'/><path d='M8 8q20 8 24 26t24 18'/><path d='M52 54l6-2l-2-7'/></svg>"
+     },
+     {
+      "v": "4: Ben steckt sein Bonbonpapier in die Tasche.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><ellipse cx='32' cy='20' rx='14' ry='9' fill='white'/><path d='M18 20l-10-9v18zM46 20l10-9v18z'/><path d='M14 38h36v20q-18 8-36 0z'/><path d='M14 38q18 10 36 0M32 31v7'/></svg>"
+     },
+     {
+      "v": "5: Mia bleibt auf dem Weg und schaut leise dem Reh zu.",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/reh.webp"
+     },
+     {
+      "v": "6: Tom will den roten Pilz anfassen.",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/fliegenpilz.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Drei Felder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja, eine Hand voll",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M10 30h44l-6 26H16z' fill='white'/><path d='M16 30q16-30 32 0M20 38l4 14M32 38v14M44 38l-4 14'/></svg>"
+     },
+     {
+      "v": "Erst fragen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Bleibt im Wald",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Im Wald bin ich Gast.\n\ngut: Müll mitnehmen, auf dem Weg bleiben, leise schauen\nschlecht: Hund frei, Rinde ritzen, ins Gebüsch, Pilz anfassen\n\nSammeln: nur eine Hand voll. Erst fragen: Der Wald gehört jemandem."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann an sechs Stationen begründet Verhalten im Wald als gut oder schlecht beurteilen.",
+   "Der Schüler kann am Beispiel einer Station mit einem Satz Folgen für Tiere, Pflanzen oder sich selbst nennen.",
+   "Der Schüler kann mit dem Laub im Kasten behutsam nur eine Hand voll sammeln.",
+   "Der Schüler kann mit den Fächerstreifen verständlich vier eigene Waldregeln mit Bild und Grund festhalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Laufzettel Waldstationen",
+   "s": {
+    "titel": "Gut oder schlecht für den Wald?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Kreuze bei jeder Station an: gut oder schlecht.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "gut",
+       "schlecht"
+      ],
+      [
+       "1",
+       "",
+       "[x]"
+      ],
+      [
+       "2",
+       "",
+       "[x]"
+      ],
+      [
+       "3",
+       "",
+       "[x]"
+      ],
+      [
+       "4",
+       "[x]",
+       ""
+      ],
+      [
+       "5",
+       "[x]",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "[x]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wem schadet es, wem hilft es? Schreibe: Tier, Baum, Busch oder mir.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "Wem?"
+      ],
+      [
+       "1",
+       "[Tier]"
+      ],
+      [
+       "2",
+       "[Baum]"
+      ],
+      [
+       "3",
+       "[Busch]"
+      ],
+      [
+       "4",
+       "[Tier]"
+      ],
+      [
+       "5",
+       "[Tier]"
+      ],
+      [
+       "6",
+       "[mir]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Regelfächer Basis",
+   "s": {
+    "titel": "Mein Regelfächer",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Male zu jeder Regel ein Bild. Sage deinem Partner den Grund.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Bild",
+       "Meine Regel"
+      ],
+      [
+       "",
+       "Der Hund bleibt an der Leine."
+      ],
+      [
+       "",
+       "Ich bleibe auf dem Weg."
+      ],
+      [
+       "",
+       "Ich nehme meinen Müll mit."
+      ],
+      [
+       "",
+       "Ich fasse keinen Pilz an."
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 25,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "55, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Regelfächer Erweitert",
+   "s": {
+    "titel": "Mein Regelfächer",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe vier Regeln mit weil. Male ein Bild dazu.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Bild",
+       "Meine Regel"
+      ],
+      [
+       "",
+       "Ich ..., weil"
+      ],
+      [
+       "",
+       "Ich ..., weil"
+      ],
+      [
+       "",
+       "Ich ..., weil"
+      ],
+      [
+       "",
+       "Ich ..., weil"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 25,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "55, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "anw": "Oma will einen ganzen Eimer Brombeeren für Marmelade. Geht das? Begründe.",
+     "loesung": "Nein. Im Wald darf man für sich nur kleine Mengen sammeln. Ein Eimer ist zu viel. Auch die Tiere brauchen die Beeren.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

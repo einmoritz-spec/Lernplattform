@@ -109,6 +109,7 @@ Z = {
 "magnetismus": "lsa-s34-energie he-s-natur he-s-technik th26-s-8 th15-s-12 he-s-erkunden",
 "stoffe": "lsa-s12-stoffe he-s-natur th26-s-8 th15-s-12 he-s-erkunden",
 "schall": "lsa-s34-energie he-s-natur th26-s-8 th15-s-11 he-s-erkunden",
+"licht-schatten": "lsa-s12-natur he-s-natur th26-s-8 he-s-erkunden",
 "muell": "lsa-s12-stoffe lsa-s34-konsum he-s-natur he-s-gesellschaft th26-s-9 th15-s-12 he-s-beurteilen",
 "sonnensystem": "lsa-s12-natur he-s-natur th26-s-12 th15-s-15",
 "feuer": "lsa-s34-energie he-s-natur th26-s-8 th26-s-6 th15-s-10 th15-s-12",
@@ -251,6 +252,9 @@ PR = {
 "pr-nawi-dah1"
 ],
 "schall": [
+"pr-nawi-tb3"
+],
+"licht-schatten": [
 "pr-nawi-tb3"
 ],
 "muell": [

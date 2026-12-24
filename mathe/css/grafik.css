@@ -46,7 +46,8 @@
 .g-chip:hover { border-color: var(--farbe, #2563eb); color: var(--text); }
 .g-chip.an { background: color-mix(in srgb, var(--farbe, #2563eb) 12%, #fff); border-color: var(--farbe, #2563eb); color: var(--text); }
 .g-f-erg { margin: 4px 0 0 22px; font-size: 13.5px; color: #334155; display: flex; flex-direction: column; gap: 2px; overflow-x: auto; }
-.g-f-erg:empty { display: none; }
+.g-f-erg:empty, .g-f-stueck:empty { display: none; }
+.g-f-stueck { margin: 6px 0 0 22px; font-size: 14px; color: var(--text); overflow-x: auto; overflow-y: hidden; }
 .g-f-fehler { margin: 4px 0 0 22px; font-size: 12.5px; color: #be123c; }
 .g-f-fehler:empty { display: none; }
 .g-plus { align-self: flex-start; height: 36px; font-size: 14px; }
@@ -82,14 +83,16 @@
   position: absolute;
   z-index: 5;
   top: 10px;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: max-content;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 2px;
   padding: 3px;
-  max-width: calc(100% - 80px);
+  max-width: calc(100% - 16px);
   background: rgba(255, 255, 255, .95);
   border: 1px solid var(--linie);
   border-radius: 13px;
@@ -123,13 +126,51 @@
 }
 .flash.an { opacity: 1; transform: translate(-50%, 0); }
 
+.liste-schalter { display: none; }
+/* Zoom unten rechts, damit oben die ganze Werkzeugleiste Platz hat */
+.werkzeug .grafik-zoom { top: auto; bottom: 10px; }
+.g-meldung { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 6px 6px 10px; border-radius: 10px; background: var(--hell); font-size: 13px; }
+.g-meldung[hidden] { display: none; }
+.g-meldung button { flex: none; min-height: 36px; padding: 4px 12px; border-radius: 9px; background: var(--text); color: #fff; font-size: 13px; font-weight: 600; }
+.t-einst input.falsch { border-color: #e11d48; }
+
+/* Fingerbedienung: größere Tippflächen */
+@media (pointer: coarse) {
+  .g-kopf .symbol { height: 40px; min-width: 40px; }
+  .g-f .f-punkt { position: relative; width: 18px; height: 18px; margin: 0 2px; }
+  .g-f .f-punkt::after { content: ''; position: absolute; inset: -11px; }
+  .f-weg, .regler-play { width: 40px; height: 40px; }
+  .g-chip { height: 34px; padding: 0 10px; }
+  .g-chip[data-a="abl"] { min-width: 40px; }
+  .g-f-chips { margin-left: 2px; }
+  .g-plus { height: 40px; }
+  .regler-wert { height: 40px; }
+  .regler input[type=range] { height: 40px; }
+  .gitter-wahl button { height: 40px; min-width: 40px; }
+  .werkzeug .grafik-zoom button { width: 40px; height: 40px; }
+}
+
 @media (max-width: 760px) {
   .werkzeug { flex-direction: column; }
-  .werkzeug-liste { width: auto; max-height: 42%; border-right: 0; border-bottom: 1px solid var(--linie); padding: 8px 10px 12px; }
-  .g-werkzeuge { top: auto; bottom: calc(8px + env(safe-area-inset-bottom)); left: 8px; right: 8px; transform: none; max-width: none; justify-content: space-around; }
-  .g-werkzeuge button { width: 34px; height: 36px; }
-  .g-werkzeuge button .ic { width: 19px; height: 19px; }
-  .g-hinweis { top: 10px; }
+  .werkzeug-liste { width: auto; flex: 0 1 auto; max-height: 40%; border-right: 0; padding: 6px 8px 8px; gap: 6px; }
+  .werkzeug-flaeche { display: flex; flex-direction: column; min-height: 0; flex: 1 1 0; }
+  .liste-zu .werkzeug-liste { display: none; }
+  .liste-schalter { display: block; flex: none; height: 30px; width: 100%; background: #fff; border-top: 1px solid var(--linie); border-bottom: 1px solid var(--linie); color: var(--grau); font-size: 12px; font-weight: 600; }
+  .g-f { padding: 4px 6px 6px; }
+  .g-f-chips { margin-left: 0; }
+  .g-f-erg, .g-f-fehler, .g-f-stueck { margin-left: 4px; }
+  .werkzeug-flaeche > .g-flaeche { position: relative; inset: auto; flex: 1; min-height: 0; }
+  .werkzeug-flaeche > .g-flaeche > canvas { position: absolute; inset: 0; }
+  /* Leiste unter der Zeichnung, damit nichts verdeckt wird */
+  .g-werkzeuge { order: 2; position: static; width: auto; max-width: none; margin: 0; flex: none; display: grid; grid-template-columns: repeat(10, 1fr); gap: 0; padding: 2px 4px calc(2px + env(safe-area-inset-bottom)); border-width: 1px 0 0; border-radius: 0; box-shadow: none; }
+  .g-werkzeuge button { width: auto; height: 42px; }
+  .g-werkzeuge button .ic { width: 20px; height: 20px; }
+  .g-werkzeuge [data-tip]::after { display: none; }
+  .g-hinweis { top: 8px; white-space: nowrap; }
+}
+@media (max-width: 439px) {
+  .g-werkzeuge { grid-template-columns: repeat(5, 1fr); }
+  .g-werkzeuge button { height: 40px; }
 }
 
 /* ---------- Werkzeug 3D ---------- */

@@ -1,0 +1,878 @@
+{
+ "thema": "mathe/zuordnungen",
+ "titel": "Doppelt so alt, doppelt so groß? Wann Verdoppeln in die Irre führt",
+ "kurz": "An vier Stationen und mit Sortierkarten prüfen die Kinder, wann zum Doppelten das Doppelte gehört, und untersuchen den Leihrad-Tarif.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Prüfen und begründen, wann zum Doppelten einer Größe wirklich das Doppelte der anderen gehört",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-8",
+    "t": "funktionale Beziehungen in Sachsituationen erkennen, beschreiben und darstellen (z. B. Menge – Preis)"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch modellieren"
+  ],
+  "kinderziel": "Heute prüfe ich, wann ich verdoppeln darf und wann nicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an vier Stationen mit Spielgeld, Kastanien und Messblatt",
+     "mass": "richtig",
+     "inhalt": "die Werte zweier Größen",
+     "op": "ordnen",
+     "indem": "sie in eine Tabelle einträgt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe des gelegten Materials für 1 und 2",
+     "erw": "auch für 4 und mit einer Rechnung dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Sortieren der Situationskarten",
+     "mass": "mit den Zahlen der Situation",
+     "inhalt": "das passende Fach",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an den vier Stationen und zwei einfachen Karten",
+     "erw": "an allen Karten einschließlich Tom und Lea"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Leihrad mit Spielgeld",
+     "mass": "nachvollziehbar",
+     "inhalt": "an zwei Mietdauern",
+     "op": "erklären",
+     "nach": "warum gleichmäßig mehr nicht dasselbe ist wie doppelt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Legen und Zeigen der doppelt gelegten Startgebühr",
+     "erw": "auch dafür, dass der Unterschied immer 3 € bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu den drei Fächern",
+     "mass": "passend",
+     "inhalt": "je ein eigenes Beispiel",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zu zwei Fächern mit Satzanfang",
+     "erw": "zu allen drei Fächern mit Zahlen und Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "zuverlässig",
+     "inhalt": "eine Rolle an der Station",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "als Legen oder Ablesen",
+     "erw": "auch als Prüfen, das Fehler benennt und erklärt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Mia mit 16",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt nur den Satz: „Mia ist 8 Jahre alt und 128 cm groß. Wie groß ist sie mit 16?“ Wartet.\nLässt still überlegen, dann flüstern zu zweit.\nSchreibt Vorschläge an, auch „256 cm“, und fragt: „Stell dir Mia so groß vor. Passt sie durch die Tür?“\nFragt: „Was war beim Rechnen die Idee? Wann darf man so denken?“\nNennt die Frage der Stunde: „Wann darf ich verdoppeln?“",
+    "kinder": "Rechnen 128 plus 128 oder lachen und widersprechen.\nSagen: „So groß wird niemand.“ „Verdoppeln geht bei Preisen.“\nVermuten, wann es geht und wann nicht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Frage"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Eine offensichtlich falsche Antwort zeigt, dass Verdoppeln eine Voraussetzung hat. Damit steht die Frage der Stunde."
+   },
+   {
+    "phase": "Vier Stationen",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Teilt 8 Dreiergruppen ein. Jede Station steht zweimal.\nErklärt die Rollen: Legen, Eintragen, Prüfen. Nach jeder Station wandern die Rollen.\nSagt: „Jeder füllt seine Tabelle. Den Satz darunter besprecht ihr, dann schreibt jeder selbst.“\nGibt nach 7 Minuten das Zeichen zum Wechseln.\nFragt beim Herumgehen: „Zeigt mir 1 und 2. Ist das zweite doppelt so groß?“",
+    "kinder": "Legen Spielgeld, verteilen Kastanien oder lesen das Messblatt.\nTragen Werte ein: A 40, 80, 160; B 5, 7, 11; C 24, 12, 6; D 88, 104, 128.\nSchreiben den Satz mit den Zahlen der Tabelle.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt"
+     },
+     {
+      "typ": "frei",
+      "name": "Station A und B je Spielgeld, Station C je 24 Kastanien und 4 Teller"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Handeln an vier sehr verschiedenen Sachen verhindert, dass die Kinder nur eine Rechenregel abarbeiten. Jedes Mal wird der Schritt zum Doppelten geprüft.",
+    "auftrag": [
+     "4 mal 7 Minuten",
+     "Legen, in die Tabelle eintragen, Satz schreiben",
+     "Zu dritt, Rollen wechseln",
+     "Stationskarte, Material",
+     "Fertig, wenn jede Tabelle und jeder Satz steht",
+     "Prüfkind legt noch einmal nach",
+     "Forscherblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt 1 und 2 mit Material, vergleicht sie und füllt danach die Spalte 4 mit Hilfe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt alle Spalten, schreibt eine Rechnung dazu und überlegt an Station C, was beim Verdoppeln gleich bleibt: Kinder mal Kastanien ist immer 24."
+     }
+    ]
+   },
+   {
+    "phase": "Sortieren und begründen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe die drei Fächerstreifen, die Sortierkarten und ein A3-Blatt mit drei Spalten.\nSagt: „Sortiert die neuen Karten in die Fächer und schreibt die vier Stationen mit ihrem Namen dazu. Zu jeder Karte ein Satz: Doppelt so viel …, also …“\nFragt bei Tom und Lea nach: „Wie alt ist jeder später? Ist Leas Alter doppelt so groß geworden?“\nBespricht kurz zwei strittige Karten und hält sie an der Tafel fest.",
+    "kinder": "Lesen, sortieren und begründen.\nLegen „1 Heft, 2 Hefte“ zu doppelt, die Pizza zur Hälfte, das Ei zu etwas anderem.\nSagen: „Bei den Eiern wird nichts doppelt. Sie kochen gleichzeitig.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fächerstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sortierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "8 A3-Blätter"
+     }
+    ],
+    "kommentar": "Beim Sortieren werden die vier Stationen zu Beispielen für Fächer. Gleich aussehende Sätze mit mehr werden unterschieden.",
+    "auftrag": [
+     "14 Minuten",
+     "Karten in drei Fächer sortieren und jedes Mal begründen",
+     "Zu dritt",
+     "Stationskarten und Tabellen zum Nachschauen",
+     "Fertig, wenn jede Karte liegt",
+     "Vergleich an der Tafel",
+     "Sortierkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert zuerst die vier Stationen und die Karten Heft und Pizza."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert alle Karten, auch Tom und Lea, und schreibt an einer Karte, was sich ändern müsste, damit sie in ein anderes Fach kommt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Doppelt, halb, gleich",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft Sätze: „2 Hefte statt 1“, „Pizza für 8 statt 4“, „2 Eier statt 1“.\nMacht vor: doppelt heißt groß strecken, halb heißt klein machen, etwas anderes heißt Arme verschränken.",
+    "kinder": "Bewegen sich passend und kontrollieren mit dem Nachbarn.",
+    "medien": [],
+    "kommentar": "Die drei Fächer werden mit dem Körper wiederholt, bevor die Leihrad-Frage schwieriger wird."
+   },
+   {
+    "phase": "Das Leihrad unter der Lupe",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt an: 1 Stunde 5 €, 2 Stunden 7 €. „Jede Stunde kommt 2 € dazu. Warum ist es nicht doppelt?“\nLässt legen: zweimal 5 € nebeneinander für zwei Mieten zu 1 Stunde und daneben 7 € für 2 Stunden.\nFragt: „Welche Münzen liegen nur beim ersten Haufen? Wofür sind sie?“\nFragt Schnelle: „Gibt es eine Stundenzahl, bei der doppelt so viele Stunden doppelt so viel kosten?“\nLässt zwei Paare ihre Erklärung vortragen.",
+    "kinder": "Legen mit Spielgeld und sehen: 10 € statt 7 €, der Unterschied sind 3 €.\nErklären: „Die 3 € Start zahlt man nur einmal, nicht für jede Stunde.“\nVergleichen 1 und 2 Stunden mit Münzen, rechnen auch 2 und 4 sowie 4 und 8 und finden immer 3 € Unterschied.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Leihrad-Tabelle (Aufgaben 1 und 2)"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 30 Münzen zu 1 €"
+     }
+    ],
+    "kommentar": "Das doppelt gelegte Startgeld macht sichtbar, warum gleichmäßiges Mehr keine Vervielfachung ist. Hier liegt der Kern der Stunde.",
+    "auftrag": [
+     "14 Minuten",
+     "Legen, Tabelle füllen, Warum-Satz schreiben",
+     "Zu zweit",
+     "Spielgeld, Tabelle",
+     "Fertig, wenn der Warum-Satz steht",
+     "Vortrag zweier Paare",
+     "Leihrad"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt nur 1 und 2 Stunden, füllt die Spalte für 1 Stunde und sagt den Satz mit „Start“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt alle Spalten, vergleicht auch 2 und 4 oder 4 und 8 Stunden und begründet den Unterschied von 3 €."
+     }
+    ]
+   },
+   {
+    "phase": "Eigene Beispiele erfinden und prüfen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Erfindet zu jedem Fach ein Beispiel. Schreibt Zahlen dazu und einen Satz zum Doppelten.“\nNach 8 Minuten tauschen zwei Paare: „Prüft die Beispiele. Rechnet nach und sagt, wenn eins ins falsche Fach gehört.“\nGibt Ideen nur, wenn ein Paar hängt: Eintrittskarten, Brötchen, Plätzchen auf dem Blech.",
+    "kinder": "Erfinden und notieren.\nPrüfen die Beispiele des anderen Paares und verbessern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Eigene Beispiele (Aufgabe 3)"
+     }
+    ],
+    "kommentar": "Ein eigenes Beispiel verlangt, die Bedingung selbst herzustellen. Das Prüfen durch ein zweites Paar macht Denkfehler sichtbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Beispiele erfinden, tauschen, prüfen",
+     "Zu zweit, dann zwei Paare",
+     "Fächerstreifen, Ideenwörter",
+     "Fertig, wenn alle Beispiele geprüft sind",
+     "Das andere Paar",
+     "Eigene Beispiele"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erfindet ein Beispiel mit doppelt und eines mit etwas anderem."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet zu allen drei Fächern ein Beispiel, eines davon mit zwei Anteilen wie Grundpreis und Stückpreis."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann darf ich verdoppeln?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Zeigt wieder Mia: „Was sagst du jetzt jemandem, der 256 cm rechnet?“\nStellt vor: „3 Äpfel kosten 1,50 €, 6 Äpfel 2,60 €. Darf man verdoppeln, um den Preis für 12 zu finden?“\nDaumenprobe: „Ich kann an einem Beispiel zeigen, warum je mehr, desto mehr nicht reicht.“\nLässt einzelne Kinder ihren Satz sagen.",
+    "kinder": "Sagen: „Körpergröße wächst nicht mit dem Alter im gleichen Takt.“\nAntworten: „6 Äpfel kosten weniger als zweimal 1,50 €. Also nicht einfach verdoppeln.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Das neue Apfelbeispiel prüft, ob die Prüffrage übertragen wird: erst an den Zahlen nachsehen, dann verdoppeln."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ohne Startgeld",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3,
+    2
+   ],
+   "lehrer": "Sagt: „Ein zweiter Verleih nimmt kein Startgeld, aber 3 € für jede Stunde. Darf man hier verdoppeln?“\nFragt: „Wann ist Verleih 1 günstiger, wann Verleih 2? Gibt es eine Dauer, bei der beide gleich teuer sind?“",
+   "kinder": "Rechnen beide Verleihe in eine Tabelle: Verleih 1 kostet 5, 7, 9, 11 €, Verleih 2 kostet 3, 6, 9, 12 €.\nFinden: Bei 3 Stunden kosten beide 9 €. Verleih 2 lässt sich verdoppeln.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar ein Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Gruppen am Ende. Der Vergleich zeigt, dass nur ohne festen Anteil verdoppelt werden darf."
+  },
+  "material": "8 Stationstische (je 2 Mal A bis D)\nSpielgeld: je Tisch A etwa 20 Münzen zu 20 ct, je Tisch B 25 Münzen zu 1 €, für die Leihrad-Phase je Paar 30 Münzen zu 1 €\n2 mal 24 Kastanien, 8 Teller\n8 A3-Blätter, 24 Forscherblätter, 24 Leihrad-Blätter\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: Station D und die Karten Tom und Lea weglassen, Eigene Beispiele als Hausaufgabe.\n– Kein Spielgeld: Rechenplättchen mit aufgeschriebenem Wert.\nErwartete Ergebnisse\n– A 40, 80, 160 ct. B 5, 7, 11 €. C 24, 12, 6. D 88, 104, 128 cm.\n– Fächer: doppelt: Brötchen, Heft, Runden. Hälfte: Kastanien, Pizza, Buch. Etwas anderes: Leihrad, Mia, Eier, Führung, Tom und Lea.\n– Leihrad-Tabelle: Preis 5, 7, 11; mal 2: 10, 14, 22; doppelte Zeit: 7, 11, 19; Unterschied immer 3 €.\nSicherheit\n– Kastanien nicht werfen.\nOrganisation\n– Niemand wird gemessen, die Größen stehen auf der Karte.",
+  "sachanalyse": "Wann eine Zuordnung proportional ist\n– Proportionalität liegt vor, wenn zum k-Fachen der einen Größe das k-Fache der anderen gehört, etwa doppelt zu doppelt [[krausach 46]]\n– Nimmt der eine Wert um 1 zu und der andere immer um denselben Betrag, ist das allein noch keine Proportionalität, etwa mit einem festen Grundbetrag [[krausach 48]]\n– Bei der Antiproportionalität gehört zum k-Fachen der k-te Teil [[krausach 49]]\n– Dort haben alle Wertepaare dasselbe Produkt [[krausach 50]]\nTypische Irrtümer\n– „Je mehr, desto mehr“ ist nur der Anfang: Zum Verdoppeln braucht es, dass auch die zweite Größe doppelt wird [[fillfd]]\n– Vor dem Erfassen der Proportionalität wird oft fälschlich eine gleich große Zugabe statt eines Vervielfachens angenommen [[fillfd]]\n– Aus gemeinsamem Wachsen darf man nicht auf Proportionalität schließen [[fillfd]]\nZuordnungen im Alltag\n– Zuordnungen zwischen Größenbereichen sind meist Funktionen [[krausach 44]]",
+  "lernvoraussetzungen": "Die Kinder kennen Preistabellen, verdoppeln und halbieren sicher im Zahlenraum bis 1000 und rechnen mit Euro und Cent.",
+  "lv": {
+   "vw": [
+    {
+     "t": "verdoppeln und halbieren",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Werte in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn mehr, dann doppelt so viel."
+    },
+    {
+     "t": "Bei gleich großen Schritten darf man verdoppeln."
+    },
+    {
+     "t": "Zum doppelten Alter gehört die doppelte Körpergröße."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Material für 1 und 2, Hilfe für 4",
+     "art": "diff"
+    },
+    {
+     "t": "Rechnung und Konstanten suchen",
+     "art": "diff"
+    },
+    {
+     "t": "Sprachmuster „Doppelt so viel …, also …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielgeld und Kastanien für das Handeln",
+     "art": "material"
+    },
+    {
+     "t": "Stationen doppelt aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Stationskarten und Sortierkarten drucken, Fächerstreifen schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Spielgeld und Kastanien besorgen und an 8 Stationen verteilen",
+    "tage": 1
+   },
+   {
+    "t": "A3-Blätter mit drei Spalten vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Stationen vor der Stunde aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Station A: Brötchen\nEin Brötchen kostet 40 ct. Jedes kostet gleich viel.\nLege mit Spielgeld, was 1, 2 und 4 Brötchen kosten."
+     },
+     {
+      "v": "Station B: Leihrad\nDas Leihrad kostet 3 € zum Start. Dazu kommen 2 € für jede Stunde.\nLege mit Spielgeld für 1, 2 und 4 Stunden."
+     },
+     {
+      "v": "Station C: Kastanien\n24 Kastanien werden gerecht geteilt.\nTeile für 1, 2 und 4 Kinder (Teller). Wie viele bekommt jedes?"
+     },
+     {
+      "v": "Station D: Mias Messblatt (erfunden)\n2 Jahre: 88 cm\n4 Jahre: 104 cm\n8 Jahre: 128 cm\nTrage die Werte in die Tabelle ein."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sortierkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "1 Heft kostet 60 ct.\n2 Hefte kosten 1,20 €."
+     },
+     {
+      "v": "1 Runde um den Platz ist 200 m lang.\n2 Runden sind 400 m."
+     },
+     {
+      "v": "1 Ei kocht 6 Minuten.\n2 Eier im selben Topf kochen auch 6 Minuten."
+     },
+     {
+      "v": "Führung: 12 € für die Gruppe und 3 € je Kind.\n2 Kinder: 18 €. 4 Kinder: 24 €."
+     },
+     {
+      "v": "Eine Pizza wird geteilt.\n4 Kinder: jedes ein Viertel.\n8 Kinder: jedes ein Achtel."
+     },
+     {
+      "v": "Ein Buch hat 80 Seiten.\n10 Seiten am Tag: 8 Tage.\n20 Seiten am Tag: 4 Tage."
+     },
+     {
+      "v": "Tom ist 4, seine Schwester Lea 8 Jahre alt.\nWenn Tom 8 ist, ist Lea 12."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fächer zum Sortieren",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Doppelt so viel gehört zu doppelt so viel."
+     },
+     {
+      "v": "Doppelt so viel gehört zu etwas anderem."
+     },
+     {
+      "v": "Doppelt so viel gehört zur Hälfte."
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Die Frage zum Einstieg",
+    "art": "text",
+    "text": "Mia ist 8 Jahre alt und 128 cm groß.\nWie groß ist sie, wenn sie 16 ist?\n\nIm Kopf rechnen viele: 256 cm.\nKann das sein?"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Darf ich verdoppeln?\n\nPrüfe: Wird die eine Zahl doppelt so groß, was passiert mit der anderen?\n\ndoppelt       Brötchen, Heft, Runden\nHälfte        Kastanien, Pizza, Buch\netwas anderes   Leihrad, Mia, Eier, Führung, Tom und Lea\n\n„Je mehr, desto mehr“ reicht nicht!\nBeim Leihrad kommt jede Stunde 2 € dazu. Die 3 € zum Start zahlt man nur einmal."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Frage „Wann darf ich verdoppeln?“ steht für die Prüfung jeder Rechenregel, bevor man sie anwendet. An ganz verschiedenen Sachen erfahren die Kinder, dass nicht die Zahlen, sondern die Beziehung entscheidet.",
+   "gegenwart": "Die Kinder sehen Sonderangebote, Leihgebühren, Teilen beim Geburtstag und Aussagen über das Wachsen. Gerade beim Alter und bei Preisen mit festem Anteil entstehen falsche Schlüsse, die sie selbst schon gemacht oder gehört haben.",
+   "zukunft": "Aus der Prüffrage wird in Klasse 5 bis 7 die Unterscheidung von proportionalen, antiproportionalen und anderen Zuordnungen. Die Idee des festen Anteils bereitet spätere Funktionen mit Grundgebühr vor.",
+   "struktur": "Ob man vervielfachen darf, hängt davon ab, wie die Größen zusammenhängen. Bei festem Preis je Stück wächst beides im gleichen Verhältnis, beim Teilen kehrt sich die Richtung um, und ein fester Anteil oder biologisches Wachstum durchbrechen das Muster.",
+   "zugang": "Die Einstiegsantwort 256 cm ist offensichtlich unsinnig und macht die Frage nötig. Spielgeld und Kastanien machen den Schritt zum Doppelten greifbar; beim Leihrad wird die doppelte Startgebühr als Münzen sichtbar.",
+   "reduktion": "Es geht nur um das Verdoppeln, nicht um allgemeine Vervielfachung oder Funktionsgleichungen. Mias Messwerte sind erfunden und als erfunden gekennzeichnet; sie stehen nur dafür, dass Wachstum keinem Takt folgt. Proportionalität wird nicht als Fachwort eingeführt.",
+   "methodik": "Zuerst handeln, dann sortieren: So stützen die Kinder ihre Begründung auf eigene Zahlen. Das Leihrad folgt danach allein, weil hier gleiche Schritte von 2 € die Verwechslung verstärken. Ein Merksatz am Anfang hätte den Irrtum nur überdeckt.",
+   "diff": "Alle prüfen an vier Stationen und sortieren. Basis legt 1 und 2 mit Material und sortiert die klaren Karten. Erweitert rechnet alle Spalten, sucht das gleichbleibende Produkt und den festen Unterschied. Entschieden wird an Station A, ob ein Kind die Tabelle ohne Legen ergänzt.",
+   "schwierig": "Viele Kinder sagen „je mehr, desto mehr, also doppelt“: Dann wird auf die Spalten 1 und 2 gezeigt. Beim Leihrad wird die Startgebühr doppelt gerechnet: Die Münzen für die 3 € werden farbig markiert. Bei den Kastanien wird oft geraten: Jedes Mal wird gelegt und gezählt."
+  },
+  "ziele": [
+   "Der Schüler kann an vier Stationen mit Spielgeld, Kastanien und Messblatt richtig die Werte zweier Größen ordnen, indem er sie in eine Tabelle einträgt.",
+   "Der Schüler kann beim Sortieren der Situationskarten mit den Zahlen der Situation das passende Fach begründen.",
+   "Der Schüler kann am Leihrad mit Spielgeld nachvollziehbar an zwei Mietdauern erklären, warum gleichmäßig mehr nicht dasselbe ist wie doppelt.",
+   "Der Schüler kann zu den drei Fächern passend je ein eigenes Beispiel formulieren.",
+   "Der Schüler kann in der Dreiergruppe zuverlässig eine Rolle an der Station übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Vier Stationen",
+   "s": {
+    "titel": "Forscherblatt: Vier Stationen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "A: Brötchen",
+       "1",
+       "2",
+       "4"
+      ],
+      [
+       "Preis in ct",
+       "40",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Station A: Was gehört zum Doppelten? Schreibe mit den Zahlen aus deiner Tabelle.",
+     "loesung": "Doppelt so viele Brötchen kosten doppelt so viel, zum Beispiel 2 Brötchen 80 ct, 4 Brötchen 160 ct.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "B: Stunden Leihrad",
+       "1",
+       "2",
+       "4"
+      ],
+      [
+       "Preis in €",
+       "5",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Station B: Was gehört zum Doppelten? Schreibe mit den Zahlen aus deiner Tabelle.",
+     "loesung": "Doppelt so viele Stunden kosten nicht doppelt so viel: 1 Stunde 5 €, 2 Stunden 7 €.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "C: Kinder",
+       "1",
+       "2",
+       "4"
+      ],
+      [
+       "Kastanien je Kind",
+       "24",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Station C: Was gehört zum Doppelten? Schreibe mit den Zahlen aus deiner Tabelle.",
+     "loesung": "Doppelt so viele Kinder bekommen halb so viel: 1 Kind 24, 2 Kinder 12.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "D: Mias Alter",
+       "2",
+       "4",
+       "8"
+      ],
+      [
+       "Größe in cm",
+       "88",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Station D: Was gehört zum Doppelten? Schreibe mit den Zahlen aus deiner Tabelle.",
+     "loesung": "Doppelt so alt heißt nicht doppelt so groß: mit 4 Jahren 104 cm, mit 8 Jahren 128 cm.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Leihrad unter der Lupe und eigene Beispiele",
+   "s": {
+    "titel": "Leihrad unter der Lupe und eigene Beispiele",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Stunden",
+       "1",
+       "2",
+       "4"
+      ],
+      [
+       "Preis in €",
+       "5",
+       "",
+       ""
+      ],
+      [
+       "Dieser Preis mal 2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Preis für doppelt so viele Stunden",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Unterschied",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Fülle die Tabelle aus. Was fällt dir beim Unterschied auf?",
+     "loesung": "Preis: 5, 7, 11. Mal 2: 10, 14, 22. Für doppelt so viele Stunden: 7, 11, 19. Unterschied: immer 3 €.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum kosten 2 Stunden nicht doppelt so viel wie 1 Stunde? Schreibe mit den 3 € vom Start.",
+     "loesung": "Der Start mit 3 € wird nur einmal bezahlt. Zweimal 1 Stunde wären 10 €, das sind 3 € mehr als 7 €.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde drei Beispiele. Zum ersten gehört beim Doppelten das Doppelte, zum zweiten die Hälfte, zum dritten etwas anderes.",
+     "loesung": "Zum Beispiel: 1 Eis 2 €, 2 Eis 4 €. 30 Bonbons für 3 oder 6 Kinder: 10 oder 5. Ein Kuchen braucht 40 Minuten im Ofen, zwei Kuchen nebeneinander auch.",
+     "niveau": 3,
+     "z": 6,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,751 @@
+{
+ "thema": "mathe/zeit-uhr",
+ "titel": "Viertel elf oder Viertel nach zehn? Die Uhr wird zum Kuchen",
+ "kurz": "Die Kinder bauen eine Uhr in vier farbigen Vierteln, klären beide Sprechweisen und diktieren sich Uhrzeiten mit Bildkontrolle.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Uhrzeiten mit Viertelstunden an der Zeigeruhr einstellen und auf zwei Arten benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "im Größenbereich Zeit zwischen Zeitpunkt und Zeitspanne unterscheiden; mit Uhr und Kalender arbeiten; Uhrzeiten auf verschiedene Weise (Sprech- und Schreibweise) angeben"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute lerne ich, was viertel elf heißt und wie die Uhr dabei aussieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der selbst gebauten Uhr",
+     "mass": "richtig",
+     "inhalt": "Uhrzeiten mit Viertelstunden",
+     "op": "einstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Viertel nach und halb mit Blick auf die gefärbten Kuchenstücke",
+     "erw": "auch bei Viertel vor mit dem Stundenzeiger kurz vor der nächsten Zahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Uhrendiktat",
+     "mass": "sprachlich richtig",
+     "inhalt": "eine Uhrzeit auf zwei Arten",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten zu Viertel nach und halb",
+     "erw": "mit den Karten zu dreiviertel und Viertel vor"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der angemalten Kuchenuhr",
+     "mass": "mit eigenen Worten",
+     "inhalt": "an zwei Nachrichten",
+     "op": "erklären",
+     "nach": "warum „viertel elf“ und „Viertel nach zehn“ dieselbe Zeit sind"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das gefärbte Viertel vor der Elf",
+     "erw": "auch für „dreiviertel elf“ und den kurzen Zeiger"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Falten, Anmalen und Schneiden",
+     "mass": "sorgfältig",
+     "inhalt": "die vier Viertel der Uhr",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vorgeknickten Faltlinien und Farbplan",
+     "erw": "mit eigenem Beschriften der Minutenzahlen 15, 30, 45 und 60"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Uhrendiktat zu zweit",
+     "mass": "geduldig",
+     "inhalt": "dem Partnerkind Zeit zum Einstellen",
+     "op": "geben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "und die Uhr erst danach mit der Karte vergleichen",
+     "erw": "und bei einem Fehler nur auf den falschen Zeiger zeigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Nachrichten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die zwei Nachrichtenkarten in die Mitte, ohne etwas zu sagen. Wartet.\nLiest vor: „Mia schreibt: Komm um viertel elf! Ben versteht: Komm um Viertel nach zehn!“\nFragt: „Treffen sich die beiden? Denk allein nach, dann flüstert zu zweit.“\nLässt mit Handzeichen abstimmen (ja, nein, weiß nicht) und notiert die Zahlen an der Tafel, ohne zu lösen.\nFragt: „Wer sagt zu Hause viertel elf? Wer sagt Viertel nach zehn?“ und lässt beides gelten.\nNennt das Ziel: „Wir bauen eine Uhr, die uns das zeigt.“",
+    "kinder": "Lesen oder hören die Nachrichten.\nVermuten: „Ja, das ist dasselbe.“ oder „Nein, das eine ist nach elf.“\nErzählen, wie sie selbst es hören.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Nachrichten"
+     }
+    ],
+    "kommentar": "Die Abstimmung legt Vorwissen offen. Beide Redeweisen stehen als gleichwertig da, bevor ihre Bedeutung geklärt wird."
+   },
+   {
+    "phase": "Die Uhr wird zum Kuchen",
+    "min": 20,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Macht an einer großen Kreisscheibe vor: 12 auf 6 falten, öffnen, 3 auf 9 falten. „Wie viele Teile hat der Kuchen?“\nZeigt den Farbplan an der Tafel: 12 bis 3 gelb, 3 bis 6 grün, 6 bis 9 blau, 9 bis 12 rot.\nLässt die Uhr ausschneiden, falten, anmalen und kleine Zahlen 15, 30, 45, 60 neben die 3, 6, 9 und 12 schreiben.\nHilft beim Durchstechen mit einer Musterklammer und prüft, ob sich die Zeiger drehen.",
+    "kinder": "Schneiden den Kreis aus und falten zweimal.\nMalen die vier Viertel im Uhrzeigersinn an.\nSchreiben die Minutenzahlen und befestigen beide Zeiger.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kuchenuhr"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Schere, 4 Buntstifte, 1 Musterklammer"
+     },
+     {
+      "typ": "frei",
+      "name": "große Kreisscheibe aus Tonpapier"
+     }
+    ],
+    "kommentar": "Beim Anmalen erfahren die Kinder die vier Viertel als gleich große Teile der Uhr. Ihre Uhr ist danach ihr Werkzeug.",
+    "auftrag": [
+     "20 Minuten",
+     "Ausschneiden, zweimal falten, vier Viertel anmalen, Zeiger befestigen",
+     "Jedes Kind für sich, am Tisch helfen",
+     "Farbplan an der Tafel",
+     "Fertig, wenn beide Zeiger sich drehen",
+     "Partnerkind prüft die Farben",
+     "Kuchenuhr"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt die Uhr mit vorgeknickten Linien, malt an und befestigt die Zeiger. Die Minutenzahlen schreibt die Lehrkraft mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Faltet ohne Vorlage, beschriftet die Minuten selbst und hilft danach beim Nachbarn, ohne die Arbeit zu übernehmen."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Namen für eine Zeit",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Stellt eine Lernuhr mit Räderwerk auf 10 Uhr: „Jetzt beginnt die Stunde, die bis elf geht.“\nDreht den langen Zeiger auf die 3: „Welches Kuchenstück ist voll? Wohin ist der kurze Zeiger gewandert?“\nSagt: „Ein Viertel der Stunde bis elf ist vorbei. Deshalb sagt man viertel elf.“\nDreht weiter auf 6 und auf 9 und lässt die Kinder die Namen bilden: halb elf, dreiviertel elf.\nFragt: „Wie viel nach zehn ist es bei der 3?“ und schreibt beide Namen nebeneinander an.\nFragt zurück: „Treffen sich Mia und Ben?“",
+    "kinder": "Stellen ihre eigene Uhr mit und schauen auf die gefärbten Viertel.\nBeobachten: Der kurze Zeiger steht bei Viertel nach ein kleines Stück nach der 10, bei dreiviertel kurz vor der 11.\nAntworten: „Ein Viertel ist voll, also viertel elf.“ und „Viertel nach zehn ist dasselbe.“\nSagen: „Ja, sie treffen sich um 10.15 Uhr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Lernuhr mit Räderwerk, bei der sich der Stundenzeiger mitbewegt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Nachrichten"
+     }
+    ],
+    "kommentar": "Halb elf kennen die Kinder schon. Von dort aus lässt sich viertel elf als dieselbe Zählweise erklären."
+   },
+   {
+    "phase": "Bewegungspause: Wir sind die Uhr",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt sich so, dass alle in dieselbe Richtung schauen: „Euer Arm ist der lange Zeiger. Oben ist die 12.“\nRuft: „Viertel nach! Halb! Viertel vor! Volle Stunde!“, erst langsam, dann schneller.",
+    "kinder": "Zeigen mit dem rechten Arm zur Seite, nach unten, zur anderen Seite und nach oben.",
+    "medien": [],
+    "kommentar": "Die Kinder merken sich die vier Stellungen mit dem Körper und stehen nach dem langen Sitzen auf."
+   },
+   {
+    "phase": "Uhrendiktat zu zweit",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     5
+    ],
+    "lehrer": "Gibt jedem Paar einen Stapel Diktatkarten, die Wortseite nach oben.\nMacht vor: „Ich lese die Worte, das Partnerkind stellt die Uhr. Dann drehe ich die Karte um und wir vergleichen.“\nLegt fest: Nach jeder Karte wird gewechselt. Nach dem Vergleichen kommt die Karte unter den Stapel.\nGeht herum und fragt: „Wie heißt diese Zeit noch? Zeig mir das gefärbte Stück.“",
+    "kinder": "Lesen die Sprechweise vor, warten und stellen ein.\nDrehen die Karte um und vergleichen beide Zeiger.\nSagen beim Vergleichen die zweite Form dazu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Diktatkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Diktatkarten Erweitert"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Kuchenuhren je Paar"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Sprechen, Einstellen und Vergleichen wechseln sich ab. Die Bildseite kontrolliert, sodass die Paare ohne Lehrkraft arbeiten.",
+    "auftrag": [
+     "18 Minuten",
+     "Karte lesen, Uhr stellen, mit dem Bild vergleichen",
+     "Zu zweit, abwechselnd",
+     "Gefärbte Viertel, Tafelbild",
+     "Fertig, wenn der Stapel zweimal durch ist",
+     "Bildseite der Karte",
+     "Uhrendiktat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karten Basis mit Viertel nach und halb. Bei Viertel nach stehen beide Namen auf der Karte; das Kind sagt beide."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karten Erweitert, vor allem Viertel vor und dreiviertel. Das Kind nennt die Uhrzeit auch ohne Karte auf die zweite Art und erklärt den kurzen Zeiger."
+     }
+    ]
+   },
+   {
+    "phase": "Zeiger zeichnen",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt und zeigt an der Tafel: „Der kurze Zeiger zuerst. Wo steht er bei Viertel nach zehn?“\nLässt die Kuchenuhr zum Nachstellen benutzen.\nLegt ein Lösungsblatt aus, das die Kinder zum Vergleichen holen.\nGeht zu Kindern, die den kurzen Zeiger genau auf die Zahl zeichnen, und dreht mit ihnen die Lernuhr.",
+    "kinder": "Stellen erst die Uhr, dann zeichnen sie.\nVergleichen mit dem Lösungsblatt und berichtigen mit Farbstift.\nSchreiben beide Namen für 8.15 Uhr.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Viertel nach und viertel elf"
+     },
+     {
+      "typ": "frei",
+      "name": "Lösungsblatt 2-mal zum Auslegen"
+     }
+    ],
+    "kommentar": "Auf dem Blatt wird aus dem Einstellen ein Zeichnen. Dabei zeigt sich, wer den kurzen Zeiger wirklich zwischen die Zahlen setzt.",
+    "auftrag": [
+     "15 Minuten",
+     "Uhr stellen, Zeiger zeichnen, Namen schreiben",
+     "Jedes Kind für sich",
+     "Kuchenuhr, Tafelbild",
+     "Fertig, wenn Aufgabe 3 steht; Aufgabe 4 ist für Schnelle",
+     "Lösungsblatt am Pult",
+     "Blatt „Viertel nach und viertel elf“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst Aufgabe 1 und 2 mit der Kuchenuhr daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst alle vier Aufgaben und schreibt die Begründung in Aufgabe 4."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagt man bei uns?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt die Lernuhr auf 5.45 Uhr: „Sag es auf zwei Arten.“\nFragt: „Ein Kind kommt neu aus einer Stadt, in der niemand viertel elf sagt. Wie erklärst du es ihm?“\nDaumenprobe: „Ich kann erklären, warum viertel elf vor halb elf kommt.“\nGibt eine freiwillige Frage mit: „Frag zu Hause einen Erwachsenen: Wie sagst du 10.45 Uhr?“",
+    "kinder": "Nennen „Viertel vor sechs“ und „dreiviertel sechs“.\nErklären mit der Uhr: „Von der Stunde bis elf ist erst ein Viertel voll.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lernuhr"
+     }
+    ],
+    "kommentar": "Die Erklärung für ein anderes Kind zwingt zum Zusammenfassen. Die Frage für zu Hause verbindet die Schule mit der Sprache der Familie, ohne dass jemand antworten muss."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stimmt das?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3,
+    2
+   ],
+   "lehrer": "Liest vor: „Tom sagt: Viertel elf ist 11.15 Uhr. Stimmt das? Stellt beide Zeiten ein und erklärt es ihm.“\nFragt danach: „Und halb elf, ist das 10.30 Uhr oder 11.30 Uhr?“",
+   "kinder": "Stellen 10.15 Uhr und 11.15 Uhr auf zwei Uhren.\nErklären: „Viertel elf ist vor elf. Halb elf ist 10.30 Uhr.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Kuchenuhren je Paar"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn noch Zeit bleibt. Der typische Fehler wird sichtbar gemacht und an zwei Uhren widerlegt."
+  },
+  "material": "24 Kuchenuhren auf festem Papier (dazu 2 Ersatz), 24 Musterklammern, 24 Scheren\nBuntstifte in Gelb, Grün, Blau, Rot für jeden Tisch\n1 große Kreisscheibe aus Tonpapier\n1 Lernuhr mit Räderwerk\n24 Blätter, 2 Lösungsblätter",
+  "notizen": "Plan B\n– Ohne Lernuhr mit Räderwerk: kurzen Zeiger an der Tafel von 10 Richtung 11 wandern lassen und mitzeichnen.\n– Zeit knapp: Blatt Aufgabe 1 und 3, Rest als Übung.\nErwartete Ergebnisse\n– Aufgabe 1: 10.15, 2.30, 7.45 Uhr. Aufgabe 2: 10.15 (viertel elf), 6.45 (dreiviertel sieben), 3.15 (viertel vier). Aufgabe 3: Viertel nach acht, viertel neun.\n– Der kurze Zeiger steht bei Viertel nach ein Stück nach der Stunde, bei Viertel vor kurz vor der nächsten.\nSicherheit\n– Scheren mit runden Spitzen. Musterklammern erst am Schluss, Spitzen umbiegen. Durchstechen auf einer Unterlage.\nOrganisation\n– Ein Kind, das nicht gern von zu Hause erzählt, muss nichts sagen.",
+  "sachanalyse": "Sprechweisen\n– In einem breiten Streifen quer durch Deutschland und im Osten Österreichs sagt man „viertel elf“ für 10.15 Uhr [[ada1015]]\n– Entsprechend meint „dreiviertel sechs“ 5.45 Uhr, gerechnet wird von der nächsten Stunde aus [[ada1015]]\n– Die Form „viertel elf“ ist insgesamt zurückgegangen [[ada1015]]\n– Zur Wortschatzarbeit passen Sätze wie „Es ist viertel nach 12.“ und „Es ist halb 1.“ [[pkddomzeit 2]]\nDie Teile der Stunde\n– Das Domino „Zeit“ stellt Wörter wie „eine halbe Stunde“, „30 min“ und „eine viertel Stunde“ nebeneinander [[pkddomzeit 2]]\nDie Uhr als Skala\n– Zahlen und Striche auf dem Zifferblatt stehen dafür, dass eine Einheit wiederholt abgetragen wird [[pkepkmku]]\n– Kinder, die auf die Uhr nur Zahlen schreiben, sehen die Abstände nicht als Einheiten [[pkepkmku]]\n– Sie brauchen Messerfahrungen und sollten selbst Skalen erstellen [[pkepkmku]]",
+  "lernvoraussetzungen": "Die Kinder lesen volle und halbe Stunden an der Zeigeruhr ab und kennen den langen und den kurzen Zeiger. Sie können kurze Sätze lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "volle und halbe Stunden ablesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen Kreis ausschneiden und falten",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "auf das Partnerkind warten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Viertel elf“ ist eine Viertelstunde nach elf."
+    },
+    {
+     "t": "Bei Viertel nach zehn zeigt der kurze Zeiger genau auf die 10."
+    },
+    {
+     "t": "Das Wort Viertel gehört nur zur Zahl 3 auf der Uhr."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten Basis mit Viertel nach und halb, vorgeknickte Uhr",
+     "art": "diff"
+    },
+    {
+     "t": "Karten Erweitert mit dreiviertel und Viertel vor",
+     "art": "diff"
+    },
+    {
+     "t": "Beide Sprechweisen gleichwertig an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gefärbte Viertel als Denkstütze",
+     "art": "material"
+    },
+    {
+     "t": "Musterklammern erst am Ende austeilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Kuchenuhren auf festem Papier drucken, für Basiskinder die Faltlinien vorknicken",
+    "tage": 1
+   },
+   {
+    "t": "Eine Uhr selbst bauen und prüfen, ob sich die Zeiger mit der Musterklammer drehen",
+    "tage": 3
+   },
+   {
+    "t": "Diktatkarten beidseitig drucken (kurze Seite wenden prüfen), schneiden, je Paar einen Stapel",
+    "tage": 1
+   },
+   {
+    "t": "Lernuhr mit mitlaufendem Stundenzeiger aus der Sammlung holen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Kuchenuhr zum Ausschneiden",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 26,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 400'><circle cx='200' cy='200' r='190' fill='white' stroke='black' stroke-width='4'/><path d='M200 10 V390 M10 200 H390' stroke='black' stroke-width='2' stroke-dasharray='8 8'/><text x='282' y='68' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>1</text><text x='342' y='128' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>2</text><text x='364' y='210' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>3</text><text x='342' y='292' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>4</text><text x='282' y='352' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>5</text><text x='200' y='374' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>6</text><text x='118' y='352' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>7</text><text x='58' y='292' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>8</text><text x='36' y='210' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>9</text><text x='58' y='128' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>10</text><text x='118' y='68' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>11</text><text x='200' y='46' font-size='30' font-family='sans-serif' font-weight='bold' text-anchor='middle'>12</text><circle cx='200' cy='200' r='6'/><path d='M430 370 V285 L450 252 L470 285 V370 Q450 398 430 370 Z' fill='white' stroke='black' stroke-width='4'/><circle cx='450' cy='362' r='6'/><path d='M510 370 V205 L525 180 L540 205 V370 Q525 398 510 370 Z' fill='white' stroke='black' stroke-width='4'/><circle cx='525' cy='362' r='6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zwei Nachrichten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mia schreibt:\n„Komm um viertel elf!“"
+     },
+     {
+      "v": "Ben versteht:\n„Komm um Viertel nach zehn!“"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Uhrendiktat Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "bild": "uhr:2:15",
+      "r": "Viertel nach zwei\nviertel drei"
+     },
+     {
+      "v": "",
+      "bild": "uhr:5:15",
+      "r": "Viertel nach fünf\nviertel sechs"
+     },
+     {
+      "v": "",
+      "bild": "uhr:8:15",
+      "r": "Viertel nach acht\nviertel neun"
+     },
+     {
+      "v": "",
+      "bild": "uhr:11:15",
+      "r": "Viertel nach elf\nviertel zwölf"
+     },
+     {
+      "v": "",
+      "bild": "uhr:1:30",
+      "r": "halb zwei"
+     },
+     {
+      "v": "",
+      "bild": "uhr:4:30",
+      "r": "halb fünf"
+     },
+     {
+      "v": "",
+      "bild": "uhr:7:30",
+      "r": "halb acht"
+     },
+     {
+      "v": "",
+      "bild": "uhr:9:30",
+      "r": "halb zehn"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Uhrendiktat Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "bild": "uhr:1:45",
+      "r": "Viertel vor zwei\ndreiviertel zwei"
+     },
+     {
+      "v": "",
+      "bild": "uhr:3:45",
+      "r": "Viertel vor vier\ndreiviertel vier"
+     },
+     {
+      "v": "",
+      "bild": "uhr:6:45",
+      "r": "Viertel vor sieben\ndreiviertel sieben"
+     },
+     {
+      "v": "",
+      "bild": "uhr:10:45",
+      "r": "Viertel vor elf\ndreiviertel elf"
+     },
+     {
+      "v": "",
+      "bild": "uhr:12:15",
+      "r": "Viertel nach zwölf\nviertel eins"
+     },
+     {
+      "v": "",
+      "bild": "uhr:4:15",
+      "r": "Viertel nach vier\nviertel fünf"
+     },
+     {
+      "v": "",
+      "bild": "uhr:8:45",
+      "r": "Viertel vor neun\ndreiviertel neun"
+     },
+     {
+      "v": "",
+      "bild": "uhr:12:30",
+      "r": "halb eins"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Stunde bis elf Uhr\n\n10 Uhr       Der Kuchen ist leer.\n10.15 Uhr   viertel elf        = Viertel nach zehn\n10.30 Uhr   halb elf\n10.45 Uhr   dreiviertel elf    = Viertel vor elf\n11 Uhr       Der Kuchen ist voll.\n\n15 Minuten = eine Viertelstunde\n30 Minuten = eine halbe Stunde\n45 Minuten = drei Viertelstunden\n60 Minuten = eine Stunde"
+   }
+  ],
+  "dida": {
+   "exemplar": "Viertel nach zehn und viertel elf zeigen, dass dieselbe Zeit mit verschiedenen Wörtern benannt werden kann, weil die Zählweise verschieden ansetzt. Die Kinder lernen, einen Ausdruck an der Uhr zu prüfen, statt ihn nur zu übernehmen.",
+   "gegenwart": "Kinder dieser Klasse hören Verabredungen, Sportzeiten und Sendungen oft als „viertel“ oder „dreiviertel“. Wer die Form nicht kennt, kommt eine Stunde zu spät oder traut sich nicht nachzufragen.",
+   "zukunft": "Aus den Vierteln der Stunde werden später die Brüche bei Größen und die Berechnung von Zeitspannen. Die Vorstellung vom wandernden kurzen Zeiger trägt beim minutengenauen Ablesen.",
+   "struktur": "Der lange Zeiger durchläuft in einer Stunde vier gleiche Viertel von je 15 Minuten. Der kurze Zeiger rückt dabei von einer Zahl zur nächsten. „Viertel elf“ zählt, wie viel der Stunde bis elf schon gelaufen ist, „Viertel nach zehn“ zählt von der zehnten Stunde an.",
+   "zugang": "Die zwei Nachrichten machen das Problem persönlich, ohne ein Kind aus der Klasse zu nennen. Die angemalte Uhr lässt die Viertel wie Kuchenstücke wachsen, und die Lernuhr zeigt den kurzen Zeiger in Bewegung.",
+   "reduktion": "Nur Viertelschritte, keine Minuten dazwischen und keine Zeiten nach 12 Uhr mit 13 bis 24. Die Kuchenstücke beschreiben nur den Weg des langen Zeigers; dass der kurze Zeiger mitwandert, wird an der Lernuhr gezeigt. Die Uhr aus Papier bewegt ihre Zeiger nicht gekoppelt, deshalb stellen die Kinder beide selbst.",
+   "methodik": "Erst bauen, dann benennen: Die Kinder sehen die Viertel, bevor sie Wörter dafür lernen. Das Diktat mit Bildrückseite ersetzt die Kontrolle durch die Lehrkraft. Ein Arbeitsblatt allein würde beide Redeweisen nur abfragen, ohne sie zu erklären.",
+   "diff": "Alle bauen dieselbe Uhr und klären die beiden Namen. Basis übt Viertel nach und halb mit beiden Wörtern auf der Karte, Erweitert Viertel vor und dreiviertel und erklärt den kurzen Zeiger. Entscheidend ist nach der dritten Phase, ob ein Kind bei Viertel nach den kurzen Zeiger richtig setzt.",
+   "schwierig": "Manche Kinder hören „viertel elf“ als Viertel nach elf: Dann drehen sie die Lernuhr und sehen, dass vor elf erst die Zahl 10 kommt. Der kurze Zeiger wird oft genau auf die Zahl gezeichnet: Dann wird er an der Lernuhr mit dem langen mitbewegt. Beim Anmalen wird die Uhr gedreht und die Farben geraten an falsche Stellen: Dann legen die Kinder zuerst die 12 nach oben und vergleichen mit dem Farbplan."
+  },
+  "ziele": [
+   "Der Schüler kann an der selbst gebauten Uhr richtig Uhrzeiten mit Viertelstunden einstellen.",
+   "Der Schüler kann beim Uhrendiktat sprachlich richtig eine Uhrzeit auf zwei Arten benennen.",
+   "Der Schüler kann an der angemalten Kuchenuhr mit eigenen Worten an zwei Nachrichten erklären, warum „viertel elf“ und „Viertel nach zehn“ dieselbe Zeit sind.",
+   "Der Schüler kann beim Falten, Anmalen und Schneiden sorgfältig die vier Viertel der Uhr herstellen.",
+   "Der Schüler kann beim Uhrendiktat zu zweit geduldig dem Partnerkind Zeit zum Einstellen geben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Viertel nach und viertel elf",
+   "s": {
+    "titel": "Viertel nach und viertel elf",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Zeichne beide Zeiger ein.",
+     "n": 3,
+     "genau": "viertel",
+     "modus": "zeichnen",
+     "text": "wort",
+     "sprech": "",
+     "satz": true,
+     "groesse": 42,
+     "typ": "uhr",
+     "items": [
+      [
+       10,
+       15
+      ],
+      [
+       2,
+       30
+      ],
+      [
+       7,
+       45
+      ]
+     ],
+     "niveau": 1
+    },
+    {
+     "anw": "Jetzt mit viertel und dreiviertel. Zeichne die Zeiger.",
+     "n": 3,
+     "genau": "viertel",
+     "modus": "zeichnen",
+     "text": "wort",
+     "sprech": "regional",
+     "satz": true,
+     "groesse": 42,
+     "typ": "uhr",
+     "items": [
+      [
+       10,
+       15
+      ],
+      [
+       6,
+       45
+      ],
+      [
+       3,
+       15
+      ]
+     ],
+     "niveau": 2
+    },
+    {
+     "anw": "Die Uhr zeigt 8.15 Uhr. Schreibe beide Namen auf.",
+     "loesung": "Viertel nach acht. Viertel neun.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum heißt es „viertel neun“, obwohl es noch nicht neun ist?",
+     "loesung": "Von der Stunde bis neun Uhr ist erst ein Viertel vorbei.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

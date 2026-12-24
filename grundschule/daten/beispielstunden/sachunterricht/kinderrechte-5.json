@@ -1,0 +1,766 @@
+{
+ "thema": "sachunterricht/kinderrechte",
+ "quellenThemen": [
+  "sachunterricht/berufe"
+ ],
+ "titel": "Wer sich anstrengt, verdient viel? Zwei Kinder, zwei Startplätze",
+ "kurz": "Zwei erfundene Kinder würfeln gleich gut und kommen verschieden weit. Die Kinder ordnen Ursachen und prüfen, was Regeln ändern können.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ursachen von Armut an erfundenen Beispielen untersuchen und beurteilen, was Regeln daran ändern können",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-28",
+    "t": "an ausgewählten Beispielen des Nahraums positive Folgen von Wirtschaft sowie ökonomische Probleme (z.B. Erwerbslosigkeit, Armut, Obdachlosigkeit, sozioökonomische Ungleichheiten, Mangel) analysieren und beurteilen (DB, BNE)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum manche Menschen wenig Geld haben, auch wenn sie sich anstrengen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Spielplan mit gleichen Würfen für beide Figuren",
+     "mass": "durch Ablesen und Vergleichen der Endfelder",
+     "inhalt": "den Vorsprung einer Figur",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Protokolltabelle Zeile für Zeile",
+     "erw": "mit einer Erklärung, warum der Vorsprung in jeder Gruppe gleich ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Ursachenkarten in der Vierergruppe",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "neun Ursachen den Spalten „eigenes Tun“, „Start, Pech oder Glück“ und „Regeln“",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei den Karten aus dem Spiel mit den Spaltenschildern",
+     "erw": "bei Karten, die in zwei Spalten passen, mit Begründung für beide"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Satz „Wer sich anstrengt, verdient viel.“",
+     "mass": "mit mindestens zwei Gründen",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "ob Anstrengung allein über den Verdienst entscheidet"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzgerüst „Anstrengung hilft, aber …“",
+     "erw": "mit einer eigenen neuen Regel und der Prüfung, wem sie hilft und wer sie bezahlt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stimmt der Satz?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt an die Tafel: „Wer sich anstrengt, verdient viel.“ und wartet.\nSagt: „Denkt kurz still. Daumen hoch: stimmt. Quer: manchmal. Runter: stimmt nicht.“\nSammelt drei Gründe an der Tafel, ohne zu bewerten.\nKündigt an: „Wir prüfen den Satz mit zwei erfundenen Kindern. Es geht um niemanden aus unserer Klasse.“",
+    "kinder": "Lesen, denken, zeigen den Daumen.\nBegründen etwa: „Wer fleißig ist, bekommt eine gute Arbeit.“ oder „Manchmal hat man einfach Pech.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Satz"
+     }
+    ],
+    "kommentar": "Die eigene Meinung liegt vor dem Spiel fest und kann am Ende überprüft werden. Die erfundenen Figuren schützen die Kinder vor Fragen nach dem eigenen Zuhause."
+   },
+   {
+    "phase": "Das Rennen: gleiche Würfe, verschiedene Karten",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die zwei Startkarten vor und legt je Gruppe den Spielplan hin.\nZeigt eine Proberunde: „Einer würfelt einmal. Beide Figuren ziehen genau so viele Felder. Dann deckt jede Figur ihre Rundenkarte auf.“\nGibt die Rollen: Würfeln, Lina ziehen, Bo ziehen, Protokoll.\nFragt beim Rundgang: „Wer hat mehr gewürfelt, Lina oder Bo?“\nNach fünf Runden: „Wie viele Felder liegt Lina vorn?“",
+    "kinder": "Setzen Lina auf 8 und Bo auf 5.\nWürfeln fünfmal, ziehen beide Figuren, decken die Karten auf und führen Protokoll.\nStellen fest: „Beide hatten die gleichen Würfe.“ und „Lina ist 9 Felder vorn.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Startkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rundenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Würfel, 2 Spielfiguren oder Plättchen"
+     }
+    ],
+    "kommentar": "Die gleichen Würfe stehen für gleiche Anstrengung. So kann der Unterschied nur aus Start und Ereignissen kommen.",
+    "auftrag": [
+     "14 Minuten",
+     "Spielt fünf Runden und schreibt jedes Feld ins Protokoll.",
+     "In der Vierergruppe mit vier Rollen",
+     "Proberunde an der Tafel, Rundenkarten",
+     "Fertig, wenn Runde 5 protokolliert ist.",
+     "Vorsprung ausrechnen und mit einer Nachbargruppe vergleichen",
+     "Spielplan und Protokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Würfelt und zieht die Figuren. Das Protokoll füllt ein anderes Kind Zeile für Zeile aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führt das Protokoll und erklärt, warum der Vorsprung in jeder Gruppe gleich groß ist, obwohl alle anders gewürfelt haben."
+     }
+    ]
+   },
+   {
+    "phase": "Woran liegt das? Ursachen ordnen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Lina und Bo haben gleich viel gewürfelt. Woran lag es?“\nVerteilt je Gruppe drei Spaltenschilder und neun Ursachenkarten.\nErklärt: „Legt jede Karte in eine Spalte. Passt eine in zwei, legt sie dazwischen.“\nGeht herum und fragt: „Kann ein Kind das selbst ändern? Wer könnte es ändern?“\nFragt zur Karte „Behinderung“: „Was macht es schwer, und wer kann Hindernisse wegräumen?“\nBespricht zwei strittige Karten und fragt nach den Regeln: „Wer macht Regeln und Gesetze?“",
+    "kinder": "Lesen die Karten reihum und legen sie mit Begründung: „Krank werden ist Pech.“\nStreiten etwa über „Ausbildung zu Ende machen“: eigenes Tun, aber auch Start.\nSagen: „Regeln machen Erwachsene, zum Beispiel im Bundestag.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ursachenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spaltenschilder"
+     }
+    ],
+    "kommentar": "Das Legen zwischen den Spalten lässt zu, dass Ursachen ineinandergreifen. Die Regelspalte zeigt, dass Menschen etwas ändern können.",
+    "auftrag": [
+     "12 Minuten",
+     "Ordnet die Ursachenkarten und begründet jede Karte.",
+     "In der Vierergruppe, reihum eine Karte",
+     "Spaltenschilder, Frage „Wer kann das ändern?“",
+     "Fertig, wenn alle neun Karten liegen.",
+     "Eine Nachbargruppe fragt nach einer Karte",
+     "Ursachenplakat"
+    ]
+   },
+   {
+    "phase": "Der Satz neu",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt noch einmal den Satz vom Anfang.\nSagt: „Schreib ihn so um, dass er zu eurem Spiel passt. Nenne zwei Gründe.“\nHilft mit dem Satzgerüst und liest Entwürfe leise mit.",
+    "kinder": "Schreiben zum Beispiel: „Anstrengung hilft, aber wer krank wird oder wenig Geld zu Hause hat, hat es schwerer. Regeln können helfen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Das Umschreiben zwingt, die eigene erste Meinung mit dem Gesehenen zu vergleichen.",
+    "auftrag": [
+     "6 Minuten",
+     "Schreibe den Satz neu und nenne zwei Gründe.",
+     "Jedes Kind für sich",
+     "Satzgerüst auf dem Blatt, Ursachenplakat",
+     "Fertig, wenn zwei Gründe im Satz stehen.",
+     "Im Sitzkreis vorlesen, wer mag",
+     "Aufgabe 1 auf dem Blatt „Mein Satz“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt das Satzgerüst mit zwei Karten aus dem Ursachenplakat."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt frei und erfindet bei Aufgabe 2 eine Regel: Wem hilft sie und wer bezahlt sie?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer kann was ändern?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Was davon kann ein Kind selbst? Was nur Erwachsene oder der Staat?“\nErklärt: „Für Menschen, die Arbeit suchen, gibt es eine Hilfe vom Staat. Seit Juli 2026 heißt sie Grundsicherung und nicht mehr Bürgergeld.“\nFragt: „Ist es gerecht, dass Lina weiter vorn ist? Warum?“\nWiederholt die Daumenprobe zum Satz vom Anfang und fragt: „Wer hält den Daumen jetzt anders? Warum?“\nBittet um ein Schlusswort: „Heute habe ich mich gefragt …“",
+    "kinder": "Nennen: „Ich kann üben.“ „Für eine Hilfe vom Staat sorgt der Staat.“\nUrteilen unterschiedlich, etwa: „Ungerecht, weil Bo nichts dafür kann.“\nZeigen noch einmal den Daumen und nennen, was sich geändert hat.\nSagen ihr Schlusswort.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ursachenkarten"
+     }
+    ],
+    "kommentar": "Die Frage nach der Zuständigkeit verhindert, dass Kinder allein für die Lösung verantwortlich gemacht werden."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Blatt Spielplan und Protokoll, 1 Würfel, 2 Spielfiguren oder Plättchen in zwei Farben, 2 Startkarten, 10 Rundenkarten, 9 Ursachenkarten, 3 Spaltenschilder\nJe Kind: Blatt „Mein Satz“\nTafel mit dem Satz „Wer sich anstrengt, verdient viel.“",
+  "notizen": "Plan B\n– Zeit knapp: nur vier Runden spielen (Runde 4 weglassen). Dann beträgt der Vorsprung 11 statt 9.\n– Gruppe streitet ums Würfeln: reihum würfeln.\nErwartetes Ergebnis\n– Nach fünf Runden liegt Lina in jeder Gruppe genau 9 Felder vorn: Start 3 Felder, Karten Lina +3, Bo −3.\n– Spalten: eigenes Tun: Üben, Ausbildung. Start, Pech oder Glück: Behinderung, wenig Geld, krank, Betrieb. Regeln: Mindestlohn, Grundsicherung. Die Nachbarin ist Glück für Bo. Wer sie mit Begründung zu „eigenes Tun“ oder zwischen die Spalten legt, erklärt warum.\nSensibel\n– Niemand berichtet über Geld zu Hause. Keine Figur wird einem Kind zugeteilt. Aussagen wie „faul“ sachlich prüfen: „Wird Anstrengung immer belohnt?“ Nach der Stunde Kinder in belasteter Lage im Blick behalten.",
+  "sachanalyse": "Ungleichheit\n– Soziale Ungleichheit entsteht, wenn wichtige Dinge wie Einkommen oder Bildung dauerhaft ungleich verteilt sind und daraus Vor- und Nachteile folgen [[kleepar20 161–162]]\n– Manche Merkmale kann man kaum beeinflussen, etwa Herkunft oder Behinderung, andere sind prinzipiell veränderbar, etwa Bildung oder Beruf [[kleepar20 162]]\n– Wichtige Bereiche der Ungleichheit sind auch Wohnen, Arbeit und Gesundheit [[kleepar20 162]]\nWas Kinder denken\n– In einer Erhebung erklärten Kinder Armut vor allem mit Arbeit und Anstrengung, manche nannten Faulheit [[kleepar20 168]]\n– Die politische Seite scheint für Kinder besonders abstrakt zu sein, obwohl dort viel Mitwirkung möglich ist [[kleepar20 169]]\n– Unterricht soll keine Erklärung als die richtige vorgeben, sondern mehrere Ursachen zeigen [[kleepar20 167]]\n– Nur ein Drittel befragter Kinder fand es gerecht, dass Familien wenig oder viel Geld haben, Kinder aus benachteiligten Schichten urteilten deutlich als ungerecht [[biethand18 285]]\nRechte und Hilfen\n– Kinder haben das Recht, gesund zu leben, Geborgenheit zu finden und keine Not zu leiden [[mkr 2]]\n– Die Grundsicherung für Arbeitsuchende gilt seit dem 1. Juli 2026 und löst das Bürgergeld ab [[bmasg]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Ereignissätze lesen, bis 50 vorwärts und rückwärts zählen und in der Gruppe Rollen übernehmen. Begründungen mit „weil“ sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 50 addieren und subtrahieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit Grund sagen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich in eine erfundene Figur hineindenken",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer arm ist, ist faul oder kann nicht mit Geld umgehen.",
+     "b": [
+      "kleepar20",
+      "168–169"
+     ]
+    },
+    {
+     "t": "Wer sich anstrengt, verdient gut.",
+     "b": [
+      "kleepar20",
+      "168"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzgerüst und Protokollhilfe für Kinder mit Schreibschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zum gleichen Vorsprung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Start, Pech, Regel, Gesetz an der Tafel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Nur erfundene Figuren, keine Fragen nach dem Zuhause",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Spielplan je Gruppe drucken, Start-, Runden- und Ursachenkarten schneiden und in sechs Umschläge packen",
+    "tage": 2
+   },
+   {
+    "t": "Überlegen, welche Kinder der Klasse belastet sein könnten, und mit Klassenleitung oder Schulsozialarbeit abstimmen",
+    "tage": 3
+   },
+   {
+    "t": "Satz an die Tafel schreiben und zuklappen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Startkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "LINA startet auf Feld 8. Lina hat ein eigenes Zimmer. Zu Hause gibt es viele Bücher. Jemand hat Zeit für sie.",
+      "r": ""
+     },
+     {
+      "v": "BO startet auf Feld 5. Bo teilt ein Zimmer mit zwei Geschwistern. Zu Hause ist es oft laut.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rundenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Lina, Runde 1: Am ruhigen Schreibtisch klappt das Üben gut. 2 vor.",
+      "r": ""
+     },
+     {
+      "v": "Lina, Runde 2: Lina ist eine Woche krank. 2 zurück.",
+      "r": ""
+     },
+     {
+      "v": "Lina, Runde 3: Die Familie bezahlt Nachhilfe. 2 vor.",
+      "r": ""
+     },
+     {
+      "v": "Lina, Runde 4: Nichts Besonderes passiert. Bleib stehen.",
+      "r": ""
+     },
+     {
+      "v": "Lina, Runde 5: Lina darf in einen Ferienkurs. 1 vor.",
+      "r": ""
+     },
+     {
+      "v": "Bo, Runde 1: Bo hat keinen ruhigen Platz zum Lernen. 2 zurück.",
+      "r": ""
+     },
+     {
+      "v": "Bo, Runde 2: Bo ist eine Woche krank. 2 zurück.",
+      "r": ""
+     },
+     {
+      "v": "Bo, Runde 3: Der Betrieb, in dem Bos Mutter arbeitet, schließt. Das Geld wird knapp. 3 zurück.",
+      "r": ""
+     },
+     {
+      "v": "Bo, Runde 4: Eine Nachbarin hilft Bo bei den Aufgaben. 2 vor.",
+      "r": ""
+     },
+     {
+      "v": "Bo, Runde 5: Neue Regel: Die Schule bezahlt das Mittagessen. Bo lernt satt. 2 vor.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ursachenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Für die Schule üben",
+      "r": ""
+     },
+     {
+      "v": "Eine Ausbildung zu Ende machen",
+      "r": ""
+     },
+     {
+      "v": "Mit einer Behinderung geboren werden",
+      "r": ""
+     },
+     {
+      "v": "In eine Familie mit wenig Geld geboren werden",
+      "r": ""
+     },
+     {
+      "v": "Lange krank sein",
+      "r": ""
+     },
+     {
+      "v": "Der Betrieb schließt",
+      "r": ""
+     },
+     {
+      "v": "Ein Gesetz bestimmt den kleinsten Lohn pro Stunde",
+      "r": ""
+     },
+     {
+      "v": "Wer Hilfe braucht, bekommt Grundsicherung vom Staat",
+      "r": ""
+     },
+     {
+      "v": "Eine Nachbarin hilft",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Spaltenschilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Eigenes Tun",
+      "r": ""
+     },
+     {
+      "v": "Start, Pech oder Glück",
+      "r": ""
+     },
+     {
+      "v": "Regeln",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was wäre, wenn …",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Fragt: „Der Betrieb schließt trotzdem. Aber eine neue Regel gleicht das fehlende Geld aus: Bo geht in Runde 3 gar nicht zurück. Wie groß ist dann der Vorsprung?“\nFragt: „Reicht das, damit beide gleich weit sind?“",
+   "kinder": "Rechnen: Der Vorsprung sinkt von 9 auf 6.\nSagen: „Die Hilfe macht es besser, aber der Start bleibt verschieden.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Rundenkarte Bo, Runde 3"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellen Gruppen. Die Kinder sehen, dass eine einzelne Hilfe den Abstand verkleinert, aber nicht aufhebt."
+  },
+  "dida": {
+   "exemplar": "Zwei Figuren mit gleichen Würfen stehen für viele Lebenswege, in denen Anstrengung nicht allein zählt. An ihnen lässt sich Ursache und Wirkung bei sozialer Ungleichheit begreifen, ohne über wirkliche Personen zu sprechen.",
+   "gegenwart": "Die Kinder hören Sätze wie „Von nichts kommt nichts“ und erleben Unterschiede bei Ausflügen, Ranzen und Freizeit. Einige leben in Familien mit wenig Geld, was oft niemand weiß.",
+   "zukunft": "In Klasse 5 und 6 werden soziale Sicherung und politische Entscheidungen vertieft. Die Frage, was Regeln ändern können, ist der Kern demokratischer Mitsprache.",
+   "struktur": "Ergebnisse hängen von Anstrengung, Startbedingungen, Zufällen und Regeln ab. Anstrengung wirkt, aber sie wirkt auf verschiedenem Boden. Regeln sind von Menschen gemacht und damit veränderbar.",
+   "zugang": "Das Rennen macht den Unterschied als Abstand sichtbar. Weil beide Figuren dieselben Würfe bekommen, staunen die Kinder, dass der Vorsprung in jeder Gruppe gleich ist, und fragen nach dem Grund.",
+   "reduktion": "Gewählt sind zwei Figuren, fünf Runden und drei Ursachenarten. Fragen nach Einkommenshöhen, Steuern und Sozialversicherung bleiben weg. Verkürzt ist, dass Ereignisse wie Würfel fest ablaufen; in Wirklichkeit ist vieles verschlungen, deshalb darf man Karten zwischen die Spalten legen.",
+   "methodik": "Erst wird gespielt, dann erklärt, weil die Kinder den Unterschied sehen sollen, bevor sie ihn deuten. Die festen Rundenkarten sorgen dafür, dass alle Gruppen den gleichen Vergleich haben. Das Schreiben am Ende hält das Urteil jedes einzelnen Kindes fest.",
+   "diff": "Alle spielen, ordnen und schreiben den Satz neu. Basis übernimmt Würfeln und Figuren, legt die Karten aus dem Spiel und nutzt das Satzgerüst. Erweitert führt Protokoll, begründet den gleichen Vorsprung und erfindet eine Regel mit Kosten. Wer in der zweiten Runde nur zuschaut, bekommt die Rolle „Lina ziehen“.",
+   "schwierig": "Kinder halten das Spiel für unfair und wollen die Karten ändern: genau das ist der Anlass für die Regelfrage, kurz notieren. Ein Kind sagt „Die Armen sind selbst schuld“: nach den Karten fragen, die Bo nicht beeinflussen konnte. Ein Kind spricht über das eigene Zuhause: freundlich annehmen, nicht nachfragen, später allein ansprechen.",
+   "bildung": "Die Kinder erfahren, dass Lebenslagen Gründe haben, die man untersuchen kann, und dass Menschen Regeln verändern. Sie lernen, über Armut zu sprechen, ohne jemanden abzuwerten.",
+   "lernaufgabe": "„Warum liegt Lina vorn, obwohl beide gleich gewürfelt haben?“ Die Frage entsteht aus dem eigenen Spiel und lässt sich nur durch Prüfen der Karten beantworten. Das Ordnen verlangt eine begründete Entscheidung, die man anfechten kann.",
+   "momente": "Beim Spielen: Staunt das Kind über die gleichen Würfe? Beim Ordnen: Fragt es, wer eine Ursache ändern kann? Im neuen Satz: Nennt es neben Anstrengung einen Grund, für den niemand etwas kann?"
+  },
+  "ziele": [
+   "Der Schüler kann am Spielplan mit gleichen Würfen für beide Figuren durch Ablesen und Vergleichen der Endfelder den Vorsprung einer Figur bestimmen.",
+   "Der Schüler kann mit den Ursachenkarten in der Vierergruppe mit einem „weil“-Satz neun Ursachen den Spalten „eigenes Tun“, „Start, Pech oder Glück“ und „Regeln“ zuordnen.",
+   "Der Schüler kann am Satz „Wer sich anstrengt, verdient viel.“ mit mindestens zwei Gründen beurteilen, ob Anstrengung allein über den Verdienst entscheidet."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "4",
+   "name": "Das Rennen: Spielplan und Protokoll",
+   "kurz": "Spielplan mit 45 Feldern und Protokoll für beide Figuren.",
+   "s": {
+    "titel": "Das Rennen: gleiche Würfe, verschiedene Karten",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Spielt fünf Runden. Einmal würfeln, beide Figuren ziehen, dann die Rundenkarten aufdecken.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16",
+       "17",
+       "18"
+      ],
+      [
+       "19",
+       "20",
+       "21",
+       "22",
+       "23",
+       "24",
+       "25",
+       "26",
+       "27"
+      ],
+      [
+       "28",
+       "29",
+       "30",
+       "31",
+       "32",
+       "33",
+       "34",
+       "35",
+       "36"
+      ],
+      [
+       "37",
+       "38",
+       "39",
+       "40",
+       "41",
+       "42",
+       "43",
+       "44",
+       "45"
+      ]
+     ],
+     "zl": 5,
+     "sp": 9,
+     "kopf": false,
+     "zh": 15,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe jede Runde auf.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Runde",
+       "Würfel",
+       "Karte Lina",
+       "Lina steht auf",
+       "Karte Bo",
+       "Bo steht auf"
+      ],
+      [
+       "Start",
+       "",
+       "",
+       "8",
+       "",
+       "5"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 6,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wie viele Felder liegt Lina am Ende vor Bo?",
+     "loesung": "9 Felder, in jeder Gruppe gleich: Start 3 Felder Vorsprung, dazu Lina +3 und Bo −3.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "klasse": "4",
+   "name": "Mein Satz",
+   "kurz": "Den Satz über Anstrengung neu schreiben und eine Regel erfinden.",
+   "s": {
+    "titel": "Mein Satz",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Der Satz vom Anfang",
+     "text": "Wer sich anstrengt, verdient viel.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe den Satz neu. Nenne zwei Gründe.",
+     "loesung": "Zum Beispiel: Anstrengung hilft, aber wer krank ist oder wenig Geld zu Hause hat, hat es schwerer.",
+     "niveau": 1,
+     "z": 6,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Hilfe: Anstrengung hilft, aber … Außerdem kommt es darauf an, ob … und welche Regeln …",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Erfinde eine neue Regel. Wem hilft sie und wer bezahlt sie?",
+     "loesung": "Zum Beispiel: Schulbücher werden bezahlt. Sie hilft Kindern mit wenig Geld, bezahlt wird sie aus Steuern.",
+     "niveau": 3,
+     "z": 7,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

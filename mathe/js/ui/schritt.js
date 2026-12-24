@@ -6,12 +6,13 @@ import { einlesen, tex } from '../core/ausdruck.js';
 import { formel, mitFormeln } from './formel.js';
 import { icon } from './icons.js';
 import { beginne as diagnoseStart, ende as diagnoseEnde } from '../core/diagnose.js';
+import { pruefeLesarten } from '../core/lesarten.js';
 import { passendePunkte } from './passend.js';
 
 // Letzte Tippstufe „Ansatz“: die Musterlösung bis vor das Endergebnis (z. B. „D = 3 · 2 − 1 · 4 = …“).
 // Nur bei genau einem Formelblock mit einer Rechnung davor, damit nichts verraten oder zerschnitten wird.
 export function ansatzTipp(loesung) {
-  if (typeof loesung !== 'string') return null;
+  if (typeof loesung !== 'string' || loesung.includes('\\begin{')) return null;   // mehrzeilige Formeln nicht zerschneiden
   const m = /^\\\((.*)\\\)$/s.exec(loesung.trim());
   if (!m || /\\\(|\\\)/.test(m[1])) return null;
   const t = m[1];
@@ -29,10 +30,28 @@ export function ansatzTipp(loesung) {
   return `Ansatz: \\(${vor} ${rel} \\ldots\\)`;
 }
 
+// Formel an den großen Lücken außerhalb von Klammern und Umgebungen teilen
+export function teileFormel(t) {
+  const teile = [];
+  let tiefe = 0, start = 0;
+  for (let i = 0; i < t.length; i++) {
+    if (t[i] === '{') tiefe++;
+    else if (t[i] === '}') tiefe--;
+    else if (t.startsWith('\\begin{', i) || t.startsWith('\\left', i) && !/[a-zA-Z]/.test(t[i + 5])) tiefe++;
+    else if (t.startsWith('\\end{', i) || t.startsWith('\\right', i) && !/[a-zA-Z]/.test(t[i + 6])) tiefe--;
+    else if (tiefe === 0) {
+      const m = /^(,?)\s*(\\qquad|\\quad|(?<=,)\s*(?:\\[;,: ]|~))\s*/.exec(t.slice(i)) || (t[i] === ',' ? /^(,)\s*(\\[;,: ]|~)\s*/.exec(t.slice(i)) : null);
+      if (m) { teile.push(t.slice(start, i) + m[1]); i += m[0].length - 1; start = i + 1; }
+    }
+  }
+  teile.push(t.slice(start));
+  return teile.map((x) => x.trim()).filter(Boolean);
+}
+
 const INDEX = '₁₂₃₄₅₆₇₈₉';
 
 export class SchrittAnsicht {
-  constructor(huelle, { onGrafik, onFertig, onProtokoll, loeserLink = null, erklaerung = null, titel = '', mitLeiste = true, wozu = null, frei = null, onModus = null } = {}) {
+  constructor(huelle, { onGrafik, onFertig, onProtokoll, onFehler, loeserLink = null, erklaerung = null, titel = '', mitLeiste = true, wozu = null, frei = null, onModus = null } = {}) {
     this.wozu = wozu;
     this.frei = frei;
     this.onModus = onModus;
@@ -40,6 +59,7 @@ export class SchrittAnsicht {
     this.mitLeiste = mitLeiste;
     this.huelle = huelle;
     this.onProtokoll = onProtokoll;
+    this.onFehler = onFehler;
     this.erklaerung = erklaerung;
     this.titel = titel;
     this.onGrafik = onGrafik;
@@ -47,9 +67,11 @@ export class SchrittAnsicht {
   }
 
   // rueckblick: gespeichertes Protokoll – alle Schritte werden mit Lösung und den damaligen Eingaben gezeigt
+  // fortsetzen: Protokoll einer angefangenen Aufgabe – erledigte Schritte werden noch einmal geprüft und übernommen
   // kopie: erzeugt dieselbe Aufgabe noch einmal (gleicher Samen) – für den Lösungsweg-Überblick und „Frei lösen“
-  starte(aufgabe, { rueckblick = null, modus = 'schritte', kopie = null } = {}) {
+  starte(aufgabe, { rueckblick = null, modus = 'schritte', kopie = null, fortsetzen = null } = {}) {
     this.aufgabe = aufgabe;
+    this.weiterAb = fortsetzen;
     this.ctx = { antworten: {}, tipps: 0, aufgedeckt: 0, nr: 0 };
     this.rueckblick = rueckblick;
     this.muster = !!rueckblick;
@@ -74,6 +96,7 @@ export class SchrittAnsicht {
       ${this.modus === 'schritte' && this.weg?.length >= 3 && !rueckblick ? `<div class="weg" aria-label="Lösungsweg"><span class="weg-label">Lösungsweg</span><ol>${this.weg.map((w, i) => `<li data-w="${w.s.id}"><span class="weg-nr">${i + 1}</span><span class="weg-t">${w.s.titel}</span></li>`).join('')}</ol></div>` : ''}
       <ol class="schritte"></ol>`;
     this.liste = this.huelle.querySelector('.schritte');
+    this.formelPlatz();
     this.huelle.querySelector('.modus-wahl')?.addEventListener('click', (e) => {
       const m = e.target.closest('[data-m]')?.dataset.m;
       if (m && m !== this.modus) this.onModus?.(m);
@@ -84,6 +107,16 @@ export class SchrittAnsicht {
       if (h === 'muster') this.musterloesung();
     });
     if (this.modus === 'frei') this.starteFrei(); else this.weiter();
+  }
+
+  // Zu breite Aufgabenformel: an den Lücken (\\quad, Kommas) in Teile zerlegen, die umbrechen können
+  formelPlatz() {
+    const box = this.huelle.querySelector('.aufgabe-formel'), t = this.aufgabe.tex;
+    if (!box || typeof t !== 'string' || box.scrollWidth <= box.clientWidth + 2) return;
+    const teile = teileFormel(t);
+    if (teile.length < 2) return;
+    box.classList.add('mehrere');
+    box.innerHTML = teile.map((x) => `<span>${formel(x, { block: true })}</span>`).join('');
   }
 
   // Lösungsweg oben: erledigte Schritte abhaken, aktuellen hervorheben
@@ -165,7 +198,7 @@ export class SchrittAnsicht {
   // Eine gespeicherte Eingabe wieder als Formel darstellen
   eingabeHtml(s, a) {
     if (a == null) return '';
-    const t = (v) => { const w = String(v ?? '').trim(); try { return formel(tex(einlesen(w))); } catch { return `<code>${w.replace(/[<>&]/g, '')}</code>`; } };
+    const t = (v) => { const w = String(v ?? '').trim(); try { return formel(tex(einlesen(w))); } catch { return `<code>${w.replace(/[<>&]/g, (c) => `&#${c.charCodeAt(0)};`)}</code>`; } };
     const e = s.eingabe;
     if (e.art === 'ziehen') return e.karten.map((k) => `<span class="ein-teil">${mitFormeln(k.text)} → ${mitFormeln(e.namen?.[a[k.id]] || '–')}</span>`).join('');
     if (e.art === 'auswahl') { const o = e.optionen.find((x) => String(x.id) === String(a)); return o ? mitFormeln(o.text) : t(a); }
@@ -201,6 +234,7 @@ export class SchrittAnsicht {
   }
 
   zeigeSchritt(s) {
+    const erster = this.ctx.nr === 1;
     const li = document.createElement('li');
     li.className = 'schritt aktiv';
     li.innerHTML = `
@@ -242,7 +276,7 @@ export class SchrittAnsicht {
     const pruefen = (antwort = holen()) => {
       if (antwort == null) return;
       diagnoseStart();
-      const r = s.pruefe(antwort, this.ctx);
+      const r = pruefeLesarten(s, antwort, this.ctx);
       const diag = diagnoseEnde();
       const rueck = li.querySelector('.schritt-rueck');
       rueck.hidden = false;
@@ -251,7 +285,7 @@ export class SchrittAnsicht {
         this.ctx.antworten[s.id] = r.wert ?? antwort;
         this.abschliessen(li, s, r.hinweis ? `<span class="nebenbei">${mitFormeln(r.hinweis)}</span>` : '', false);
       } else {
-        const p = this.ps(s); if (p.fehl.length < 6) p.fehl.push(antwort); this.melde();
+        const p = this.ps(s); if (p.fehl.length < 6) p.fehl.push(antwort); this.onFehler?.(s, antwort); this.melde();
         li._markiere?.(r.falsche || []);
         rueck.className = 'schritt-rueck falsch';
         // Erkannter Fehler (Vorzeichen, Faktor, Komma …) zuerst; die allgemeine Regel darunter, damit der Tipp nicht nur wiederholt wird
@@ -286,7 +320,7 @@ export class SchrittAnsicht {
       }
       if (a === 'erklaeren') {
         const box = li.querySelector('.schritt-erklaerung');
-        if (box.hidden) { box.innerHTML = this.erklaerBlock({ ...s, frage: '' }, false, true, [...s.tipps.slice(0, tippNr), ...gezeigt]); this.ctx.tipps += tippNr < (s.tipps?.length || 0) ? 1 : 0; this.ps(s).erklaert = true; this.melde(); }
+        if (box.hidden) { box.innerHTML = this.erklaerBlock({ ...s, frage: '' }, false, true, [...(s.tipps || []).slice(0, tippNr), ...gezeigt]); this.ctx.tipps += tippNr < (s.tipps?.length || 0) ? 1 : 0; this.ps(s).erklaert = true; this.melde(); }
         box.hidden = !box.hidden;
       }
       if (a === 'loesung') aufdecken();
@@ -308,10 +342,31 @@ export class SchrittAnsicht {
     };
     li._aufdecken = aufdecken;
     if (this.muster) { aufdecken(); return; }
+    if (this.weiterAb && this.uebernimm(s, li, aufdecken)) return;
     setTimeout(() => {
       li.querySelector('input')?.focus({ preventScroll: true });
+      if (erster) return;   // neue Aufgabe: oben anfangen, damit die Aufgabe selbst zu sehen ist
       li.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }, 60);
+  }
+
+  // Angefangene Aufgabe: diesen Schritt aus dem gespeicherten Protokoll übernehmen; false = ab hier selbst weiterrechnen
+  uebernimm(s, li, aufdecken) {
+    const alt = this.weiterAb.schritte?.[s.id];
+    if (!alt) { this.weiterAb = null; return false; }
+    const p = this.ps(s);
+    p.fehl = Array.isArray(alt.fehl) ? alt.fehl.slice(0, 6) : [];
+    for (const a of p.fehl) this.onFehler?.(s, a);
+    p.tipps = +alt.tipps || 0; p.erklaert = !!alt.erklaert;
+    this.ctx.tipps += p.tipps + (p.erklaert ? 1 : 0);
+    if (alt.aufgedeckt) { aufdecken(); return true; }
+    let r = null;
+    if (alt.eingabe != null) { try { r = pruefeLesarten(s, alt.eingabe, this.ctx); } catch { /* passt nicht mehr zur Aufgabe */ } }
+    if (!r?.ok) { this.weiterAb = null; return false; }
+    p.eingabe = alt.eingabe;
+    this.ctx.antworten[s.id] = r.wert ?? alt.eingabe;
+    this.abschliessen(li, s, '', false);
+    return true;
   }
 
   baueEingabe(s, ein, li) { return baueEingabe(s, ein, li); }
@@ -449,7 +504,7 @@ SchrittAnsicht.prototype.starteFrei = function () {
       if (antwort == null) { leer++; rueck.hidden = false; rueck.className = 'schritt-rueck leer'; rueck.innerHTML = `${icon('minus')}<span>Noch keine Eingabe.</span>`; return; }
       diagnoseStart();
       let r;
-      try { r = w.s.pruefe(antwort, { ...w.ctx, antworten: { ...w.ctx.antworten } }); } catch { r = { ok: false }; }
+      try { r = pruefeLesarten(w.s, antwort, { ...w.ctx, antworten: { ...w.ctx.antworten } }); } catch { r = { ok: false }; }
       const diag = diagnoseEnde();
       rueck.hidden = false;
       const p = this.ps(w.s);
@@ -461,6 +516,7 @@ SchrittAnsicht.prototype.starteFrei = function () {
         rueck.innerHTML = `${icon('check')}<span>Richtig.${r.hinweis ? ` <span class="nebenbei">${mitFormeln(r.hinweis)}</span>` : ''}</span>`;
       } else {
         if (p.fehl.length < 6) p.fehl.push(antwort);
+        this.onFehler?.(w.s, antwort);
         el._markiere?.(r.falsche || []);
         rueck.className = 'schritt-rueck falsch';
         rueck.innerHTML = `${icon('close')}<span>${mitFormeln(diag || r.hinweis || 'Das stimmt noch nicht.')}</span>`;

@@ -18,6 +18,8 @@
   <link rel="stylesheet" href="css/rechner.css" />
   <link rel="stylesheet" href="css/arbeit.css" />
   <link rel="stylesheet" href="css/nachhilfe.css" />
+  <link rel="stylesheet" href="css/lernstand.css" />
+  <link rel="stylesheet" href="css/loeser-neu.css" />
   <link rel="stylesheet" href="../gemeinsam/fachwahl.css" />
   <link rel="stylesheet" href="../gemeinsam/zettel.css" />
   <link rel="stylesheet" href="../gemeinsam/tastatur.css" />
@@ -30,6 +32,7 @@
   <script src="../gemeinsam/zettel.js" defer></script>
   <script src="../gemeinsam/tastatur-belegung.js" defer></script>
   <script src="../gemeinsam/tastatur.js" defer data-sprache="de" data-standard="term" data-ziffern="zahl" data-akzent="#2563eb" data-akzent-text="#fff" data-haupt="#0f172a" data-kopf="#kopf"></script>
+  <script type="module" src="../gemeinsam/fortschritt.js"></script>
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
@@ -70,6 +73,7 @@
     <div class="wz-zeile"><button data-zettel-liste><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>Notizen<b class="zt-zahl" data-zettel-zahl></b></button><button class="wz-neben" data-zettel-neu data-tip="Notiz anheften" aria-label="Notiz anheften"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg></button></div>
     <button id="knopfSichern"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>Sichern &amp; Laden</button>
     <button id="knopfTeilen"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>Teilen</button>
+    <button id="knopfMelden"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.4-3.4 2.7-5.2 6-5.200s5.6 1.8 6 5.2M18 8v6M15 11h6"/></svg>Mit Lehrer verbinden</button>
     <button id="knopfTastatur" hidden><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2.2"/><path d="M6 9.6h.01M9 9.6h.01M12 9.6h.01M15 9.6h.01M18 9.6h.01M6 12.5h.01M18 12.5h.01M8.5 15h7"/></svg>Eigene Tastatur<b class="wz-an"></b></button>
     <button id="knopfReset"><span data-icon="reset"></span>Zurücksetzen</button>
   </nav>
