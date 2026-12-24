@@ -35,19 +35,19 @@ Behinderung und Ausgrenzung, Krankheit und Tod, Armut, Familienkonflikte und Sch
 ### Warum Kinder realistische Geschichten mögen [[kruse12 5–6]]
 Kinder mögen, was „wahr“ ist oder sein könnte: Ihr Weltwissen und ihre Erfahrungen kommen vor, werden gebraucht und erweitert.
 - **Wiedererkennen:** Handlung, Figuren, Raum und Zeit passen zur Welt der Kinder – irgendwo gibt es immer Vertrautes, das der Vorstellung auf die Sprünge hilft. Ein Vorschulkind kommentiert beim Vorlesen eines Bilderbuchs sofort, wie es in seinem eigenen Kindergarten ist.
-- **Sich im Fremden erkennen:** Auch im Anderen kann man Eigenes entdecken – eine Viertklässlerin wünscht sich den Hund aus *Winn-Dixie*, setzt ihm aber selbstbewusst ihre eigenen Kaninchen entgegen.
-- **Das Ich in der Mitte:** „Ich hätte auch …“, „Ich würde nie …“, „Ich will auch …“ – viele Äußerungen von Grundschulkindern zu realistischer Literatur stellen das eigene Ich in den Mittelpunkt.
+- **Sich im Fremden erkennen:** Auch im Anderen kann man Eigenes entdecken – eine Viertklässlerin wünscht sich den Hund aus *Winn-Dixie*, setzt ihm aber selbstbewusst ihre eigenen Kaninchen entgegen. [[kruse12 6]]
+- **Das Ich in der Mitte:** „Ich hätte auch …“, „Ich würde nie …“, „Ich will auch …“ – viele Äußerungen von Grundschulkindern zu realistischer Literatur stellen das eigene Ich in den Mittelpunkt. [[kruse12 6]]
 
 ### Was Kinder dabei literarisch lernen [[kruse12 6–7]]
-- **Perspektiven übernehmen:** Ein Kind aus der realen Welt lässt sich leichter vorstellen als ein Gnom oder eine Hexe – ohne die Vorgaben starker Medienbilder. Die Motive der Figuren stammen aus der kindlichen Gefühls- und Erfahrungswelt, sodass sich Zusammenhänge zwischen Handeln und Empfinden gut entdecken lassen.
-- **Beteiligt sein und genau hinsehen:** Nicht nur Identifikation, auch Abgrenzung erzeugt persönliches Angesprochensein. Daraus entstehen die Fragen, die zum Weiterlesen treiben: Warum hat sie das getan? Wie kommt er da wieder heraus? Hätte ich das auch gemacht?
+- **Perspektiven übernehmen:** Ein Kind aus der realen Welt lässt sich leichter vorstellen als ein Gnom oder eine Hexe – ohne die Vorgaben starker Medienbilder. Die Motive der Figuren stammen aus der kindlichen Gefühls- und Erfahrungswelt, sodass sich Zusammenhänge zwischen Handeln und Empfinden gut entdecken lassen. [[kruse12 6]]
+- **Beteiligt sein und genau hinsehen:** Nicht nur Identifikation, auch Abgrenzung erzeugt persönliches Angesprochensein. Daraus entstehen die Fragen, die zum Weiterlesen treiben: Warum hat sie das getan? Wie kommt er da wieder heraus? Hätte ich das auch gemacht? [[kruse12 6]]
 - **Fremdes erfahren:** Auch bei viel Übereinstimmung bleibt jede Figur ein anderes Subjekt – Literatur führt so über sich selbst hinaus. Die Verankerung im Alltag hilft, diese Alterität zu verarbeiten.
 - **Darüber sprechen:** Grundschulkinder erzählen gern, wie es bei ihnen ist, und urteilen spontan. In einem Gespräch über *Mit Kindern redet ja keiner* hält ein Kind den Vater für gemein, weil er nichts erklärt – ein anderes entgegnet, der Vater habe selbst nichts verstanden. Solche Momente führen mitten in den Konflikt des Buches; die Lehrkraft hält mit passenden Impulsen den Ball im Spiel. → [Literarische Gespräche](#/thema/deutsch/literarisches-gespraech)
 
 ## Typische Fehler
 - Das Buch wird nur als Anlass für ein Sachgespräch über Krankheit, Behinderung oder Scheidung gelesen. [[kruse12 5]]
 - „Realistisch“ heiße „wirklich passiert“. Die Geschichte ist erfunden, sie könnte aber so geschehen. [[kruse12 4]]
-- Kinder ordnen dem Text einfach eigene Alltagserfahrungen zu, statt genau hinzusehen, wie es im Buch ist. [[spin06ll 8]]
+- Kinder neigen oft noch dazu, dem Text einfach eigene Alltagserfahrungen zuzuordnen und darin verhaftet zu bleiben, auch wenn der Text andere Perspektiven eröffnet. [[spin06ll 8]]
 
 ## Bilder
 ![Realistische Kinderliteratur](deutsch/realistische-kinderliteratur.svg)

@@ -6,7 +6,7 @@ kurz: Totholz, Teich, Hecke, Trockenmauer und Kalkschotterbeet: Lebensräume anl
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/lebensraeume.svg
 laender: th
-buch: lkb 78–90 | mat 3.5, 3.6 | gaf 70–71 | bfn731 26, 547 | ubabtp 1 | bfngru 4 | dguvau 35 | tpw 8 | nabuheck 1
+buch: lkb 78–90, 127 | mat 3.5, 3.6 | gaf 70–71 | bfn731 26, 547 | ubabtp 1 | bfngru 4 | dguvau 35 | tpw 8 | nabuheck 1
 schlagworte: Biotop, Lebensraum, Totholz, Holzbiene, Gartenteich, Schulteich, Folienteich, Flachwasserzone, Sumpfzone, Teichtiere, Teichpflanzen, Libelle, Exuvie, Hecke, Wildobst, Trockenmauer, Zimbelkraut, Eidechse, Kalkschotterbeet, Blumenwiese, Extremstandort
 ---
 ## Sachinfo
@@ -27,11 +27,12 @@ Es genügt nicht, das häufige Mähen einzustellen: Im Boden sind noch so viele 
 - Viele Handelsmischungen setzen auf ein buntes erstes Jahr mit **einjährigen Erstbesiedlern** wie Klatschmohn, die später wieder verschwinden. Besser ist ausgewähltes Saatgut von Wildpflanzengärtnereien; für die regionale Artenvielfalt eignet sich auch **Heudrusch** (zusammengekehrtes Saatgut leer gewordener Heulager) von ansässigen Bauernhöfen.
 
 ### Totholz
-Abgestorbene Gehölze werden in kurzer Zeit von **Pilzen und vielen Tieren** besiedelt. Zahlreiche Spinnen- und Insektenarten sind in Mitteleuropa von abgestorbenem Holz abhängig, zum Beispiel **über 1000 Käferarten** und viele holzbrütende Wildbienenarten. Viele sind geschützt und selten, weil Totholz in Forsten meist schnell entfernt wird, z. B. um Nadelbäume vor Borkenkäfern zu schützen. Auch Wirbeltiere wie Spechte, Eulen, Baumläufer, Meisen, Trauerschnäpper, Fledermäuse, Rotkehlchen, Zaunkönig, Igel und Spitzmäuse profitieren von stehendem oder liegendem Totholz. Ohne Totholz gibt es zum Beispiel keine Holzbiene. [[lkb 78–79]]
+Abgestorbene Gehölze werden in kurzer Zeit von **Pilzen und vielen Tieren** besiedelt. Zahlreiche Spinnen- und Insektenarten sind in Mitteleuropa von abgestorbenem Holz abhängig, zum Beispiel **über 1000 Käferarten** und viele holzbrütende Wildbienenarten. [[lkb 78]] Viele sind geschützt und selten, weil Totholz in Forsten meist schnell entfernt wird, z. B. um Nadelbäume vor Borkenkäfern zu schützen. Auch Wirbeltiere wie Spechte, Eulen, Baumläufer, Meisen, Trauerschnäpper, Fledermäuse, Rotkehlchen, Zaunkönig, Igel und Spitzmäuse profitieren von stehendem oder liegendem Totholz. Ohne Totholz gibt es zum Beispiel keine Holzbiene. [[lkb 78–79]]
 - In Gärten fällt Schnittgut (**Reisig**), Stamm- und Astholz an. Es wird im Randbereich von Hecken und Wiesen aufgestapelt, im Schatten oder in der Sonne. [[lkb 79]]
 - Aus Standsicherheitsgründen stapelt man nicht höher als einen Meter und legt die Stapel so an, dass kein Holz ins Rollen kommen kann. Abgestorbene Bäume müssen vom kommunalen Gartenbauamt standsicherungstechnisch beurteilt werden, damit keine Gefahr von herabfallenden oder umstürzenden Holzteilen ausgehen kann. [[lkb 79]]
 - Das Holz verrottet langsam, rutscht zusammen und wird immer wieder **ergänzt**. [[lkb 79]]
 - Bei der Untersuchung geht man **äußerst behutsam** vor, um keinen „Flurschaden“ im Lebensraum anzurichten. Zum Bestimmen nutzt man Lupen und einfache Bestimmungshilfen. [[lkb 79]] [[mat 3.2]]
+- Steinhaufen, Reisig, Totholz, Staudenbeete und Mulch bieten Spinnen, wichtigen Räubern im Garten, Verstecke. [[lkb 127]]
 
 ### Ein Gartenteich auf dem Schulgelände [[lkb 80]]
 Ein naturnah angelegter Teich ist ein beliebter Platz zum Verweilen. Wasser wirkt anziehend wie ein Magnet, weil es darin **Tiere zu beobachten** (und zu fangen) gibt, und auch die Pflanzenwelt ist attraktiv. Ein Teich bereichert die biologische Vielfalt und schafft Gelegenheit für erfahrungsbasiertes Lernen. Teiche gehörten in den 1980er Jahren zu den ersten Schulbiotopen; besonders kleine veralgten, verschlammten oder verlandeten aber schnell oder wurden aufgegeben, weil die Amphibien ausblieben, zuwandernde Teichfrösche die Nachbarn störten oder die Folie Löcher bekam – nicht immer ohne Absicht. Daraus folgt:
@@ -256,7 +257,7 @@ Blütenstiel und Fruchtstiel vergleichen: Wohin wachsen sie?
 - der Heudrusch: zusammengekehrtes Saatgut leer gewordener Heulager; eignet sich für die regionale Artenvielfalt [[lkb 78]]
 - der Erstbesiedler: einjährig, wie Klatschmohn, verschwindet später wieder [[lkb 78]]
 ### Totholz
-- das Totholz: Abgestorbene Gehölze werden in kurzer Zeit von Pilzen und vielen Tieren besiedelt; über 1000 Käferarten sind davon abhängig [[lkb 79]] {bild: schulgarten/lebensraeume/totholz-mauerassel.webp}
+- das Totholz: Abgestorbene Gehölze werden in kurzer Zeit von Pilzen und vielen Tieren besiedelt; in Mitteleuropa sind über 1000 Käferarten davon abhängig [[lkb 78]] {bild: schulgarten/lebensraeume/totholz-mauerassel.webp}
 - das Reisig: Schnittgut, das in Gärten anfällt; wird im Randbereich von Hecken und Wiesen aufgestapelt [[lkb 79]]
 - der Reisighaufen: Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel [[gaf 70]]
 - der Laubhaufen: Einfachstes und kostengünstigstes Winterquartier für Igel und Co. [[gaf 70]]

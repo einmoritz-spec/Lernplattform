@@ -71,7 +71,7 @@ Die Vögel, die im Winter hierbleiben, sind an Schnee und Kälte angepasst. Aufg
 Tiere müssen im Winter mit ihrer Energie haushalten. Deshalb ist es besonders wichtig, sie **nicht zu stören**. Werden Wildtiere aufgescheucht, fliehen sie wie im Sommer – das ist eine Höchstleistung, schwächt die Tiere, macht sie anfälliger für Krankheiten, und sie müssen mehr Nahrung suchen. Deshalb bei Spaziergängen auf den Wegen bleiben, besonders mit Hund; auch Wintersportler bleiben auf Pisten und Wegen. Rücksicht gilt auch für rastende Vögel.
 
 ### Menschen helfen – aber richtig
-Igel sollten nicht aus falsch verstandener Fürsorge aufgenommen werden. Nur ein auffallend unterernährter oder kranker Igel wird versorgt oder einer Igelstation übergeben. [[nabuigel 1]]
+Igel sollten nicht aus falsch verstandener Fürsorge aufgenommen werden. Nur in Ausnahmefällen, etwa verletzt, krank, auffallend unterernährt oder mutterlos, wird ein Igel versorgt oder einer Igelstation übergeben. [[nabuigel 1]]
 
 ### Winterhilfe im Garten
 - **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co. Ein **Reisighaufen** ist perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel. [[gaf 70]]

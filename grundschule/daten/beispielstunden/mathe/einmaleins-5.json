@@ -350,7 +350,7 @@
   ],
   "material": "Je Gruppe (6): 24 Blankokarten A7, 1 Blatt A3, 1 Würfel, 4 Spielfiguren, Stifte, 1 Tüte\n24 Zettel und Magnete, Timer",
   "notizen": "Plan B\n– Fehlt die Klasse 2 als Abnehmer, wird das Spiel in der Freiarbeit eingesetzt.\n– Zeit knapp: 12 statt 16 Karten, jedes Kind schreibt drei.\nErwartete Ergebnisse\n– Spielfeld, 16 Karten mit je zwei richtigen Wegen, höchstens vier Regelsätze.\nOrganisation\n– Frühe Gruppen schreiben Faktorkarten zu 18, 36 und 40 (Zahlen bis 10).\n– Den Würfel darf jede Gruppe in ihre Regel einbauen, sie muss es nicht.",
-  "sachanalyse": "Wege zu schweren Aufgaben\n– Unterschieden wird nicht nach Reihen, sondern nach leicht merkbaren und schwierigen Aufgaben [[pkarsv 44]]\n– 7 · 8 lässt sich aus 5 · 8 und 2 · 8 gewinnen, also 40 + 16 [[pka1x1 2]]\n– Eine Aufgabe in Kernaufgaben zu zerlegen geht auch durch Abziehen, etwa 8 · 4 als 10 · 4 weniger 2 · 4 [[pkarsv 45]]\n– Die Frage „Warum ist es schlau, so zu zerlegen?“ gehört zum Erklären dazu [[pkarsv 45]]\nSpielen und Üben\n– Spielkarten mit Darstellungen einer Aufgabe können zu Bingo, Memory oder Domino werden [[pkarsv 27]]\n– Ableitungswege werden sicher, bevor einzelne Aufgaben automatisiert werden [[pkarsv 46]]\n– Vom Ergebnis her alle Malaufgaben zu suchen ist wertvoller als nur auszurechnen [[gallin12 18]]\n– Fordernd ist die Frage, warum es zu einem Ergebnis wie 12 nicht noch mehr Malaufgaben geben kann [[pkarsv 55]]",
+  "sachanalyse": "Wege zu schweren Aufgaben\n– Unterschieden wird nicht nach Reihen, sondern nach leicht merkbaren und schwierigen Aufgaben [[pkarsv 44]]\n– 7 · 8 lässt sich aus 5 · 8 und 2 · 8 gewinnen, also 40 + 16 [[pka1x1 2]]\n– Eine Aufgabe in Kernaufgaben zu zerlegen geht auch durch Abziehen, etwa 8 · 4 als 10 · 4 weniger 2 · 4 [[pkarsv 45]]\n– Die Frage „Warum ist es schlau, so zu zerlegen?“ gehört zum Erklären dazu [[pkarsv 45]]\nSpielen und Üben\n– Spielkarten mit Darstellungen einer Aufgabe können zu Bingo, Memory oder Domino werden [[pkarsv 27]]\n– Ableitungswege werden sicher, bevor einzelne Aufgaben automatisiert werden [[pkarsv 46]]\n– Vom Ergebnis her alle Malaufgaben zu suchen ist wertvoller als nur auszurechnen [[gallin12 18]]\n– Entdeckendes Üben fragt zum Beispiel, warum es zum Ergebnis 12 nicht noch mehr Malaufgaben geben kann [[pkarsv 55]]",
   "lernvoraussetzungen": "Die Kinder können das kleine Einmaleins weitgehend wiedergeben, kennen Kernaufgaben und haben schon in Vierergruppen mit Rollen gearbeitet.",
   "lv": {
    "vw": [
@@ -384,7 +384,7 @@
      "t": "Beim Ableiten wird die falsche Zahl dazugerechnet, zum Beispiel 5 · 8 plus 7 · 2.",
      "b": [
       "pkagmh",
-      "2"
+      "3"
      ]
     }
    ],

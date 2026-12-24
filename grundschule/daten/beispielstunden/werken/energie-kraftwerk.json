@@ -303,7 +303,7 @@
   ],
   "material": "Je Vierergruppe: 1 kleiner Motor mit Low-Current-LED an 2 Krokodilklemmen (6 Sets und 1 Ersatz)\nJe Paar: 2 Scheren, 1 Briefumschlag\nJe Kind: 1 kleiner Zettel, Stifte\nLehrkraft: 1 Ladekabel mit Stecker (nicht eingesteckt), Klebeband oder Magnete",
   "notizen": "Plan B\n– Zu wenige Motoren: ein Motor wandert durch den Halbkreis, die anderen sagen voraus, ob die LED leuchtet.\n– Keine LED leuchtet: Handkurbelgenerator oder Fahrraddynamo mit Lampe vorführen.\n\nErwartete Ergebnisse\n– Kette: Kraftwerk, Höchstspannungsleitung, Umspannwerk, Leitungen im Ort, Haus.\n\nSicherheit\n– Nie an Steckdosen, Wandkabeln oder Geräten mit Netzstecker arbeiten.\n– Finger nicht in drehende Räder halten. Keine Batterie an die Sets anschließen.\n\nOrganisation\n– Die Motorsets vor der Erarbeitung einsammeln, damit die Scheren Platz haben.",
-  "sachanalyse": "Der Weg des Stroms\n– Höchstspannung (220 oder 380 Kilovolt) bringt den Strom im Übertragungsnetz weit, über Umspannwerke kommt er in die Verteilnetze [[bmwenetz]]\n– Private Haushalte hängen am Niederspannungsnetz mit 230 oder 400 Volt [[bmwenetz]]\nWie im Kraftwerk Strom entsteht\n– Im Kohle- oder Gaskraftwerk wird mit der Verbrennungswärme Dampf erzeugt [[spenerg]]\n– Der Dampf treibt eine Turbine an [[uiuerz]]\n– Wasserkraftwerke werden vom Wasser aus Flüssen oder Stauseen angetrieben, Windanlagen vom Wind [[uiuerz]]\n– Eine Solarzelle wandelt Sonnenstrahlung direkt in elektrische Energie um [[leiee]]\n– Wind und Wasserkraft gehen auf die Sonne zurück, die ungleich erwärmt und Wasser verdunsten lässt [[uiuerz]]\nVom Motor zum Generator\n– In der Wasserkraftanlage der Handreichung dient ein Motor als Generator, angeschlossen ist eine Low-Current-LED [[swk 26]]\nSicherheit\n– Schon 230 Volt Netzspannung können tödlich sein [[suvast]]",
+  "sachanalyse": "Der Weg des Stroms\n– Höchstspannung (220 oder 380 Kilovolt) bringt den Strom im Übertragungsnetz weit, über Umspannwerke kommt er in die Verteilnetze [[bmwenetz]]\n– Private Haushalte hängen am Niederspannungsnetz mit 230 oder 400 Volt [[bmwenetz]]\nWie im Kraftwerk Strom entsteht\n– Im Kohle- oder Gaskraftwerk wird mit der Verbrennungswärme Dampf erzeugt [[spenerg]]\n– Der Dampf treibt eine Turbine an [[uiuerz 12]]\n– Wasserkraftwerke werden vom Wasser aus Flüssen oder Stauseen angetrieben, Windanlagen vom Wind [[uiuerz 10]]\n– Eine Solarzelle wandelt Sonnenstrahlung direkt in elektrische Energie um [[leiee]]\n– Wind und Wasserkraft gehen auf die Sonne zurück, die ungleich erwärmt und Wasser verdunsten lässt [[uiuerz 10]]\nVom Motor zum Generator\n– In der Wasserkraftanlage der Handreichung dient ein Motor als Generator, angeschlossen ist eine Low-Current-LED [[swk 23]]\nSicherheit\n– Schon 230 Volt Netzspannung können tödlich sein [[suvast]]",
   "lernvoraussetzungen": "Die Kinder kennen Stecker, Steckdose und Batterie aus dem Alltag. Dass Strom erzeugt wird und durch ein Leitungsnetz kommt, ist vielen neu. Schneiden und Zuordnen nach Anleitung sind bekannt.",
   "lv": {
    "vw": [
@@ -341,7 +341,8 @@
     {
      "t": "Alle Kraftwerke brauchen Feuer.",
      "b": [
-      "uiuerz"
+      "uiuerz",
+      "10"
      ]
     }
    ],

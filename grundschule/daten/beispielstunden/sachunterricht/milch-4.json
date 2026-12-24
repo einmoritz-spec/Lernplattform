@@ -114,7 +114,7 @@
     }
    }
   ],
-  "sachanalyse": "Erhitzen und Haltbarkeit\n– Frischmilch ist pasteurisiert, also kurz auf 72 bis 75 °C erhitzt [[mfj 23]]\n– ESL-Milch wird stärker erhitzt, auf mindestens 85 bis 127 °C, und schmeckt wie Frischmilch [[mfj 23]]\n– H-Milch ist ultrahocherhitzt, kurz auf mindestens 135 bis 150 °C [[mfj 23]]\n– Das Erhitzen tötet Keime ab, die Milch schneller verderben lassen und krank machen können [[lef 42]]\n– Ungeöffnet und gekühlt hält Frischmilch 7 bis 10 Tage, geöffnet bis zu 5 Tage [[mfj 7]]\n– ESL-Milch hält gekühlt bis zu 3 Wochen [[mfj 7]]\n– H-Milch hält verschlossen und ungekühlt 3 bis 6 Monate, geöffnet und gekühlt etwa 7 Tage [[mfj 7]]\nRichtig lagern\n– Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank, außer verschlossene H-Produkte [[mfj 7]]\n– Das mittlere Kühlschrankfach mit etwa 5 °C ist am besten [[mfj 7]]\n– Geöffnete Packungen gut verschließen und angebrochene Milch zügig verbrauchen [[mfj 7]]\n– Das Mindesthaltbarkeitsdatum gilt nur für die verschlossene Packung; danach mit Nase und Zunge prüfen [[mfj 7]]\n– Beim Zubereiten sauber arbeiten, Milchprodukte kühlen und Reste verwerten [[mfj 35]]",
+  "sachanalyse": "Erhitzen und Haltbarkeit\n– Frischmilch ist pasteurisiert, also kurz auf 72 bis 75 °C erhitzt [[mfj 23]]\n– ESL-Milch wird stärker erhitzt, auf mindestens 85 bis 127 °C, und schmeckt wie Frischmilch [[mfj 23]]\n– H-Milch ist ultrahocherhitzt, kurz auf mindestens 135 bis 150 °C [[mfj 23]]\n– Das Erhitzen tötet Keime ab, die Milch schneller verderben lassen und krank machen können [[lef 42]]\n– Ungeöffnet und gekühlt hält Frischmilch 7 bis 10 Tage, geöffnet bis zu 5 Tage [[mfj 25]]\n– ESL-Milch hält gekühlt bis zu 3 Wochen [[mfj 25]]\n– H-Milch hält verschlossen und ungekühlt 3 bis 6 Monate, geöffnet und gekühlt etwa 7 Tage [[mfj 25]]\nRichtig lagern\n– Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank, außer verschlossene H-Produkte [[mfj 25]]\n– Das mittlere Kühlschrankfach mit etwa 5 °C ist am besten [[mfj 7]]\n– Geöffnete Packungen gut verschließen und angebrochene Milch zügig verbrauchen [[mfj 25]]\n– Das Mindesthaltbarkeitsdatum gilt nur für die verschlossene Packung; danach mit Nase und Zunge prüfen [[mfj 25]]\n– Beim Zubereiten sauber arbeiten, Milchprodukte kühlen und Reste verwerten [[mfj 35]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte, entnehmen Angaben und tragen sie in eine Tabelle ein. Sie multiplizieren und dividieren mit glatten Hunderten und kennen Milliliter und Liter. Sie arbeiten in Teams mit verteilten Rollen.",
   "lv": {
    "vw": [
@@ -145,7 +145,7 @@
      "t": "Nach dem Mindesthaltbarkeitsdatum muss Milch immer weg.",
      "b": [
       "mfj",
-      "7"
+      "25"
      ]
     },
     {

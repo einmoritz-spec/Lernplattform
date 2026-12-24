@@ -30,9 +30,9 @@ Am Rand nährstoffreicher Seen und Weiher folgen vom Land zum Wasser mehrere Pfl
 | **Bruchwald** | [[art Schwarz-Erle]] | Schwarzerlen bilden den Wald am Rand, der sich zum Ufer hin zum Buschwald aus Faulbäumen und Weiden auflöst |
 | **Buschwald** | Weiden, Faulbaum | Übergang zum Ufer |
 | **Großseggengürtel** | Seggen, z. B. [[art Steife Segge]], [[art Schnabel-Segge]] | Grundwasser hoch, der Boden kann aber monatelang trocken fallen |
-| **Röhrichtgürtel** | [[art Schilfrohr]], [[art Breitblättriger Rohrkolben]] | Wechselwasserzone; Schilf bildet seewärts reine Bestände, bis 1–2 m Wassertiefe; landseitig mit Wasserdost, Rohrkolben |
+| **Röhrichtgürtel** | [[art Schilfrohr]], [[art Breitblättriger Rohrkolben]] | Wechselwasserzone; Schilf bildet seewärts reine Bestände, bis 1–2 m Wassertiefe; landseitig mit Wasserdost, Rohrkolben [[tpw 248]] |
 | **Schwimmblattzone** | [[art Weiße Seerose]], [[art Gelbe Teichrose]], [[art Wasser-Knöterich]], [[art Gewöhnliche Seekanne]], [[art Schwimmendes Laichkraut]] | in ruhigen Buchten; in kleinen Weihern kann sie fast die ganze Wasserfläche bedecken |
-| **Unterwasserpflanzengürtel** | Laichkräuter, [[art Raues Hornblatt]], Tausendblatt | bis in 4–8 m Wassertiefe |
+| **Unterwasserpflanzengürtel** | Laichkräuter, [[art Raues Hornblatt]], Tausendblatt | bis in 4–8 m Wassertiefe [[tpw 16]] [[tpw 260]] |
 | **Tiefenalgenzone** | [[art Armleuchteralge]] | schließt sich in klaren, nährstoffarmen Seen mit großer Sichttiefe teilweise unter dem Unterwasserpflanzengürtel an |
 
 Die Zeichnung „Pflanzenzonen eines Sees“ (Buch S. 15) steht im Thema [Teich, Weiher, See](#/thema/sachunterricht/teich-see). In Teichen und Weihern ohne Tiefenzone fehlen die Pflanzengürtel der Tiefenzone. [[tpw 18]]
@@ -60,10 +60,10 @@ Gräser des Ufers (Süßgräser) und Sauergräser: [[tpw 248–255]]
 
 | Pflanze | Merkmale (Buch) |
 |---|---|
-| [[art Schilfrohr]] | 1–4 m, Haarkranz am Blattgrund, Rispe, kriechende Wurzelausläufer; dringt bis 2 m Tiefe vor; Lebensraum für viele Vögel, Fische, Amphibien, Insekten |
+| [[art Schilfrohr]] | 1–4 m, Haarkranz am Blattgrund, Rispe, kriechende Wurzelausläufer; dringt bis 2 m Tiefe vor; Lebensraum für viele Vögel, Fische, Amphibien, Insekten [[tpw 248]] |
 | [[art Rohr-Glanzgras]] | schilfähnlich, aber **Blatthäutchen statt Haarkranz**; kommt mit schwankenden Wasserständen und bewegtem Wasser besser zurecht als Schilf; wurzelt bis 3,5 m tief |
 | [[art Wasser-Schwaden]] | schilfähnliches Gras; zeigt Überdüngung und Verschmutzung an und verdrängt bei viel Nährstoffen andere Uferpflanzen |
-| [[art Breitblättriger Rohrkolben]] | braune Kolben; weiblicher Kolben unten, männlicher dünner darüber; Pionier an verlandenden Gewässern; Früchte mit Wollhaaren |
+| [[art Breitblättriger Rohrkolben]] | braune Kolben; weiblicher Kolben unten, männlicher dünner darüber; Pionier an verlandenden Gewässern; Früchte mit Wollhaaren [[tpw 248]] |
 | [[art Gewöhnliche Teichsimse]] | 1–3 m, runder Stängel; Verlandungspionier bis 6 m Wassertiefe |
 | [[art Steife Segge]], [[art Schnabel-Segge]] | Sauergräser mit dreikantigem Stängel; Schnabel-Segge bildet oft ausgedehnte Großseggenwiesen |
 | [[art Ästiger Igelkolben]] | stachelige, kugelige Früchte; weibliche Blütenstände unten, männliche oben |
@@ -78,7 +78,7 @@ Pflanzen, deren Blätter auf der Wasseroberfläche liegen:
 - [[art Gewöhnliche Seekanne]]: Schwimmblätter wie kleine Seerosenblätter, aber unten drüsig punktiert. [[tpw 280–281]]
 - [[art Schwimmendes Laichkraut]]: lange Stängel bis 5 m; bildet Bestände, die Fischen als Kinderstube dienen. [[tpw 256–257]]
 - [[art Wasser-Knöterich]]: wächst im Wasser und auf Land; Schwimmblätter sind netznervig (Laichkraut: parallelnervig). [[tpw 288–289]]
-- [[art Europäischer Froschbiss]], [[art Gewöhnliche Wassernuss]] (Frucht mit Hörnern verankert die Pflanze am Grund), [[art Wasserstern]] (Rosetten). [[tpw 262–263]] [[tpw 266–269]]
+- [[art Europäischer Froschbiss]], [[art Gewöhnliche Wassernuss]] (Frucht mit Hörnern verankert die Pflanze am Grund [[tpw 262]]), [[art Wasserstern]] (Rosetten). [[tpw 262–263]] [[tpw 266–269]]
 - **Wasserlinsen:** [[art Kleine Wasserlinse]] („Entengrütze“, Enten- und Gänsenahrung), [[art Vielwurzelige Teichlinse]] (überwintert als Winterknospen am Gewässergrund). Die noch kleinere Wurzellose Zwerglinse gilt als kleinste Blütenpflanze der Welt. [[tpw 258–259]]
 - [[art Gewöhnlicher Schwimmfarn]]: frei treibender Farn; selten, geschützt; wasserabstoßende Härchen, auf denen sich Tropfen bilden. [[tpw 294–295]]
 - [[art Krebsschere]]: im Sommer frei schwimmend, im Winter im Schlamm wurzelnd; steife, stachelige Blätter. [[tpw 268–269]]
@@ -105,7 +105,7 @@ Pflanzen des Bachs: [[tpw 270–277]] [[tpw 284–285]] [[tpw 290–291]] [[tpw 
 - [[art Bachbungen-Ehrenpreis]]: blaue Blüten, vitaminreiches Wildgemüse.
 - [[art Flutender Wasserhahnenfuß]]: bis 6 m lang, ohne Schwimmblätter, weiße Blüten über dem Wasser, bildet oft Blütenteppiche; der Gewöhnliche Wasserhahnenfuß hat dagegen auch Schwimmblätter.
 - [[art Schmalblättriger Merk]]: Doldenblütler, bildet ausgedehnte Unterwasserbestände.
-- [[art Bach-Nelkenwurz]]: nickende Glockenblüten, Früchte mit Häkchen bleiben im Fell von Säugetieren hängen.
+- [[art Bach-Nelkenwurz]]: nickende Glockenblüten, Früchte mit Häkchen bleiben im Fell von Säugetieren hängen. [[tpw 284]]
 - [[art Gewöhnliches Quellmoos]]: Unterwassermoos an Steinen in schnellen, kühlen Bächen; hält zeitweises Trockenfallen aus.
 
 An Kalkquellen entziehen spezialisierte Moose, Algen und Bakterien dem Wasser Kohlendioxid und tragen so zur Ablagerung von Quelltuff bei. [[tpw 27]]
@@ -114,11 +114,11 @@ An Kalkquellen entziehen spezialisierte Moose, Algen und Bakterien dem Wasser Ko
 In Hochmooren gibt es nur wenige Wasserorganismen, weil das Wasser sauer und nährstoffarm ist und die Temperatur stark schwankt. Auf den kleinen Erhebungen (Bulten) wachsen Torfmoose; die Vertiefungen (Schlenken) sind mit braunem Moorwasser gefüllt. [[tpw 22–23]]
 - [[art Torfmoos]]: dichte Polster, Blättchen grün, rot oder bräunlich; kann das 20-fache seines Trockengewichts an Wasser speichern und bildet im Hochmoor den Torf. [[tpw 296–297]]
 - [[art Scheidiges Wollgras]], [[art Schmalblättriges Wollgras]]: weiße Wollköpfchen aus langen Samenhaaren – Flughilfe für die Früchte. [[tpw 252–253]]
-- [[art Fieberklee]]: Flach- und Quellmoore; Bitterstoffe, in der Volksmedizin Heilpflanze. [[art Sumpfblutauge]]: Früchte mit Häkchen, von Wasservögeln verbreitet. [[tpw 274–275]] [[tpw 284–285]]
+- [[art Fieberklee]]: Flach- und Quellmoore; Bitterstoffe, in der Volksmedizin Heilpflanze. [[tpw 274]] [[art Sumpfblutauge]]: Früchte mit Häkchen, von Wasservögeln verbreitet. [[tpw 284]] [[tpw 274–275]] [[tpw 284–285]]
 - In Moor- und Feuchtwiesen: [[art Sibirische Schwertlilie]] (selten, geschützt; durch Düngung und Trockenlegung nasser Wiesen heute selten). [[tpw 290–291]]
 
 ### Blumen am Ufer
-Viele Blumen am Wasser sind wichtige Nahrung für Insekten: [[art Blut-Weiderich]] (Bienen, Schwebfliegen, Futterpflanze für Raupen), [[art Echtes Mädesüß]] (duftet süß nach Mandel und Honig, früher zum Süßen von Honigwein), [[art Gewöhnlicher Gilbweiderich]], [[art Wasser-Minze]] (duftet stark nach Pfefferminze, Tee aus den Blättern), [[art Echter Baldrian]] (seit der Antike Heilpflanze), [[art Sumpf-Dotterblume]] (verträgt Überflutung, Frühblüher, kann unter Wasser Blätter bilden), [[art Sumpf-Herzblatt]], [[art Sumpf-Vergissmeinnicht]], [[art Schwanenblume]], [[art Gewöhnlicher Froschlöffel]], [[art Gewöhnliches Pfeilkraut]] (drei Blattformen, walnussgroße Überwinterungsknollen). [[tpw 262–291]]
+Viele Blumen am Wasser sind wichtige Nahrung für Insekten: [[art Blut-Weiderich]] (Bienen, Schwebfliegen, Futterpflanze für Raupen), [[art Echtes Mädesüß]] (duftet süß nach Mandel und Honig, früher zum Süßen von Honigwein), [[art Gewöhnlicher Gilbweiderich]], [[art Wasser-Minze]] (duftet stark nach Pfefferminze, Tee aus den Blättern [[tpw 288]]), [[art Echter Baldrian]] (seit der Antike Heilpflanze), [[art Sumpf-Dotterblume]] (verträgt Überflutung, Frühblüher, kann unter Wasser Blätter bilden), [[art Sumpf-Herzblatt]], [[art Sumpf-Vergissmeinnicht]], [[art Schwanenblume]], [[art Gewöhnlicher Froschlöffel]], [[art Gewöhnliches Pfeilkraut]] (drei Blattformen, walnussgroße Überwinterungsknollen). [[tpw 262–291]]
 
 **Ordnung nach Blütenfarben:** Im Naturführer „Tiere und Pflanzen am Wasser“ sind die Blumen nach fünf Blütenfarben sortiert: grün-unscheinbar, weiß, gelb, rot, blau-violett. Im Arten-Browser kann man nach Blütenfarbe filtern. [[tpw 1]]
 
@@ -278,7 +278,7 @@ Blüten und Blätter einer Wasser- oder Uferpflanze mit der Handlupe (7–10-fac
 ### Anpassungen
 - die Winterknospe: Überdauern des Winters, z. B. bei Vielwurzeliger Teichlinse und Tausendblatt [[tpw 244–297]]
 - die Überwinterungsknolle: Das Pfeilkraut hat walnussgroße Knollen zum Überdauern [[tpw 262–291]]
-- die Klettfrucht: Früchte mit Häkchen bleiben im Fell von Säugetieren hängen (Bach-Nelkenwurz) [[tpw 290–291]]
+- die Klettfrucht: Früchte mit Häkchen bleiben im Fell von Säugetieren hängen (Bach-Nelkenwurz) [[tpw 284]]
 ### Algen, Gifte und Schutz
 - die Alge: Das Phytoplankton im See besteht aus ein- oder mehrzelligen Algen [[tpw 15]]
 - die Armleuchteralge: Grünalge mit quirlig abzweigenden Kurztrieben und wurzelähnlichen Fasern am Boden, von Flachwasser bis 20 m Tiefe [[tpw 296–297]]

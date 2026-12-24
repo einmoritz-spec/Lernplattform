@@ -23,7 +23,7 @@ Der Naturführer „Tiere und Pflanzen am Wasser“ stellt **44 Fischarten** vor
 **Körperform und Merkmale** (aus den Porträts):
 | Merkmal | Beispiele | Buchseiten |
 |---|---|---|
-| torpedo- oder spindelförmig, schnell | [[art Atlantischer Lachs]], [[art Bachforelle]], [[art Makrele]], [[art Zander]] | S. 130–133, 142–147 |
+| torpedo- oder spindelförmig | [[art Atlantischer Lachs]], [[art Bachforelle]], [[art Makrele]], [[art Zander]] | S. 130–133, 142–147 |
 | hochrückig, seitlich abgeflacht | [[art Karausche]], [[art Brachse]], [[art Bitterling]] | S. 134–139 |
 | schlangenförmig, ohne Bauchflossen, Flossensaum rundum | [[art Aal]] | S. 132–133 |
 | keulen- oder walzenförmig, am Boden | [[art Groppe]] (schuppenlos, großer Kopf), [[art Bachschmerle]] | S. 140–141 |
@@ -33,7 +33,7 @@ Der Naturführer „Tiere und Pflanzen am Wasser“ stellt **44 Fischarten** vor
 | **Stacheln** | [[art Dreistachliger Stichling]] (3 Rückenstacheln), [[art Flussbarsch]] (Stachelstrahlen, Dorn am Kiemendeckel) | S. 140–143 |
 | ohne Schuppen | [[art Dreistachliger Stichling]], [[art Zwergstichling]], [[art Wels]], [[art Groppe]] | S. 140–143 |
 | **Seitenlinie** | deutlich bei der Bachschmerle, sehr kurz beim [[art Moderlieschen]] und [[art Bitterling]], fehlt beim [[art Hering]] | S. 138–145 |
-| Maulstellung | oberständig: Moderlieschen, Rotfeder; endständig: Rotauge, Döbel; unterständig: Barbe, Dorsch; rüsselartig vorstülpbar: Karpfen, Schleie, Brachse | S. 134–145 |
+| Maulstellung | oberständig: Moderlieschen, Rotfeder; endständig: Rotauge, Döbel; unterständig: Barbe, Dorsch; rüsselartig vorstülpbar: Karpfen, Schleie, Brachse [[tpw 134, 136, 138, 144]] | S. 134–145 |
 
 **Schwimmblase:** Die hohe Dichte des Wassers trägt die Fische, sodass sie fast schwerelos sind. Indem ein Fisch seine gasgefüllte Schwimmblase etwas füllt oder entleert, schwebt er ohne Kraftaufwand höher oder tiefer. [[nabufisch 1]] Die Makrele hat keine Schwimmblase und muss deshalb unentwegt schwimmen. [[tpw 146–147]]
 
@@ -76,10 +76,10 @@ Als **Raubfische** gelten [[art Aal]], [[art Hecht]], [[art Wels]], [[art Flussb
 | **Lauerjäger** | [[art Hecht]]: steht versteckt in Ufernähe und stößt blitzschnell zu; große Hechte jagen auch Lurche, Wasservögel und Kleinsäuger | S. 132–133 |
 | **Dämmerungs- und Nachtjäger** | [[art Aal]] (tagsüber versteckt, nachts auf Nahrungssuche), [[art Wels]] (tagsüber versteckt, jagt in der Dämmerung im Flachwasser Fische, Amphibien, Wasservögel, Kleinsäuger), [[art Zander]] (jagt in der Dämmerung und nachts im Freiwasser kleine Fische) | S. 132, 142–143 |
 | **Erst klein, dann Räuber** | [[art Bachforelle]] (jung: kleine Wassertiere; alt: Fischräuber, bis 35 km/h), [[art Döbel]], [[art Flussbarsch]] (jung im Schwarm, alt räuberische Einzelgänger), [[art Atlantischer Lachs]] (Junglachse: Kleintiere; ältere: Fisch) | S. 130–131, 136, 142 |
-| **Grundfische** suchen den Gewässerboden nach Nahrung ab | [[art Karpfen]] und [[art Brachse]] durchwühlen den Boden, die [[art Schleie]] sucht Würmer, Schnecken und Insektenlarven, der [[art Gründling]] bodenlebende Kleintiere, Laich und Aas; auch [[art Barbe]] und [[art Bachschmerle]] | S. 134–141 |
+| **Grundfische** suchen den Gewässerboden nach Nahrung ab | [[art Karpfen]] und [[art Brachse]] durchwühlen den Boden, die [[art Schleie]] sucht Würmer, Schnecken und Insektenlarven, der [[art Gründling]] bodenlebende Kleintiere, Laich und Aas; auch [[art Barbe]] und [[art Bachschmerle]] [[tpw 134, 140]] | S. 134–141 |
 | **Schwarmfische** | [[art Rotauge]] (Würmer, Schnecken, Insektenlarven, Pflanzen), [[art Elritze]], [[art Moderlieschen]] | S. 136–139 |
 | **Planktonfresser** | [[art Hering]] filtert Plankton mit reusenartigen Kiemen; [[art Tobiasfisch]] filtert Plankton | S. 144, 148 |
-| **Überwiegend vegetarisch** | [[art Rotfeder]]: einzige einheimische Art, die sich überwiegend vegetarisch ernährt | S. 136–137 |
+| **Überwiegend vegetarisch** | [[art Rotfeder]]: einzige einheimische Art, die sich überwiegend vegetarisch ernährt [[tpw 136]] | S. 136–137 |
 
 **Friedfische** sind pflanzen- und kleintierfressende Fische, zum Beispiel der Karpfen – im Gegensatz zu den Raubfischen. [[spfried 1]]
 
@@ -91,7 +91,7 @@ Das Gleichgewicht im See beschreibt das Thema [Lebensraum Gewässer](#/thema/sac
 - **Laichzug flussaufwärts:** Barben ziehen von Mai bis Juli in Scharen flussaufwärts und laichen über flachen Kiesstrecken mit starker Strömung. Elritzen wandern im Frühling kurz bachaufwärts bzw. ans Seeufer. [[tpw 134–135]] [[tpw 138–139]]
 - **Eier an Pflanzen oder Steinen:** Rotauge (klebrige Eier an Wasserpflanzen), Gründling (Mai–Juni; Männchen mit Laichausschlag, Eier klumpenweise an Steinen und Pflanzen). [[tpw 136–139]]
 - **Eier in Muscheln:** Der [[art Bitterling]] legt seine Eier mit einer Legeröhre in den Kiemenraum von Fluss- oder Teichmuscheln; die Jungfische verlassen die Muschel nach 4–5 Wochen. [[tpw 138–139]] Das Männchen gibt nach der Eiablage seine Spermien ab, die mit dem Atemwasser in die Muschel gelangen und dort die Eier befruchten. [[nabubitt 1]]
-- **Nestbau und Brutpflege durch das Männchen:** [[art Dreistachliger Stichling]] (Bodennest, Zick-Zack-Tanz, bewacht Nest und Junge), [[art Moderlieschen]] und [[art Groppe]] (bewachen die Eier und fächeln Frischwasser zu), [[art Bachschmerle]] (bewacht die Eier), [[art Zander]] (bleibt am Nest, bis die Larven schlüpfen), [[art Butterfisch]] (bewacht Eier zwischen Steinen). [[tpw 138–147]]
+- **Nestbau und Brutpflege durch das Männchen:** [[art Dreistachliger Stichling]] (Bodennest, Zick-Zack-Tanz, bewacht Nest und Junge) [[tpw 140]], [[art Moderlieschen]] und [[art Groppe]] (bewachen die Eier und fächeln Frischwasser zu) [[tpw 138, 140]], [[art Bachschmerle]] (bewacht die Eier), [[art Zander]] (bleibt am Nest, bis die Larven schlüpfen), [[art Butterfisch]] (bewacht Eier zwischen Steinen). [[tpw 138–147]]
 - **Lebendgebärend:** Die [[art Aalmutter]] bringt 30–400 voll entwickelte Junge zur Welt. [[tpw 146–147]]
 - **Viele Eier:** Der [[art Steinbutt]] legt bis zu 15 Millionen Eier (April–August). Die [[art Makrele]] ist Portionslaicher und gibt Eier in Etappen ab. [[tpw 146–147]] [[tpw 150–151]]
 - **Strandfunde:** Die Eikapseln des [[art Kleingefleckter Katzenhai|Kleingefleckten Katzenhais]] („Nixentaschen“, 6 cm) und die gelblichen Eiklumpen des [[art Steinpicker]]s werden oft am Strand angespült. [[tpw 144–145]] [[tpw 148–149]]
@@ -212,7 +212,7 @@ Beide Arten mit Steckbriefen (Arten-Browser) nebeneinanderlegen: Wie lebt jede, 
 - die Barteln: Bartfäden am Maul, z. B. bei Barbe, Bachschmerle und Wels [[tpw 134, 140, 142]]
 - die Seitenlinie: Merkmal der Fische, z. B. deutlich bei der Bachschmerle, sehr kurz beim Moderlieschen [[tpw 138–145]]
 - der Plattfisch: Fisch, dessen beide Augen auf einer Körperseite liegen (Scholle, Seezunge, Steinbutt, Flunder) [[tpw 150–151]]
-- spindelförmig: schnell schwimmende Körperform, z. B. bei Lachs, Bachforelle, Makrele und Zander [[tpw 130–133, 142–147]]
+- spindelförmig: Körperform, z. B. bei Lachs, Bachforelle, Makrele und Zander [[tpw 130, 142, 146]]
 - hochrückig: seitlich abgeflachte Körperform, z. B. bei Karausche, Brachse und Bitterling [[tpw 134–139]]
 - die Maulstellung: oberständig, endständig, unterständig oder rüsselartig vorstülpbar [[tpw 134–145]]
 ### Nahrung und Winter

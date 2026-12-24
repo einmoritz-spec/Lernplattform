@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Warum so viele Lebensmittel im Müll landen, was in ihnen steckt, mit den Sinnen prüfen statt wegwerfen, Mindesthaltbarkeits- und Verbrauchsdatum, richtig lagern, Resteküche und Initiativen, die Lebensmittel retten.
 lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-natur, he-s-beurteilen, th26-s-9, th15-s-12, pr-ne, pr-sowi-tb4, pr-nawi-dah4
 bild: sachunterricht/lebensmittel-wertschaetzen.svg
-buch: zgt 1–13 | mlr 2–8 | laf 23, 75 | lef 15, 29, 45, 47, 51 | spebr 1 | ubaah 1 | ubaver 1 | dwdoerr 1 | dwpoekel 1 | dwkons 1
+buch: zgt 1–13 | mlr 2–8, 16 | laf 23, 75 | lef 15, 29, 45, 47, 51 | spebr 1 | ubaah 1 | ubaver 1 | dwdoerr 1 | dwpoekel 1 | dwkons 1
 schlagworte: Lebensmittelverschwendung, Lebensmittel retten, Lebensmittelabfall, wegwerfen, Reste, Resteküche, Resteverwertung, Mindesthaltbarkeitsdatum, MHD, Verbrauchsdatum, Haltbarkeit, Schimmel, Lagerung, Kühlschrank, Vorratsschrank, Gefrierfach, krummes Gemüse, Foodsharing, Tafel, Retterbox, Mensa, Zu gut für die Tonne, Gelbes Band, Mundraub, Nachernte, reif, Fruchtreife, braune Äpfel, Apfel, Wasser, Ressourcen, Einkaufen
 ---
 ## Sachinfo
@@ -39,7 +39,7 @@ Für ein Kilogramm Äpfel werden mehr als 800 Liter Wasser gebraucht – rund zw
 **Warum wird ein Apfelschnitz braun?** In der heilen Zelle sind Enzyme und bestimmte Pflanzenstoffe (Polyphenole) getrennt. Beim Aufschneiden werden Zellen zerstört, und die Enzyme verwandeln diese Stoffe mit dem Sauerstoff der Luft in braune Verbindungen (**enzymatische Bräunung**) – das passiert auch bei Bananen und Kartoffeln. [[spebr 1]]
 
 ### Schön ist nicht gleich lecker [[mat mlr:4]] [[mlr 2, 4, 6]]
-Optisch perfektes Obst und Gemüse schmeckt nicht zwingend besser als „lustig gewachsenes“ – eine krumme Möhre oder ein Apfel mit Verwachsungen ist genauso gut. Obst schmeckt am besten, wenn es **reif** ist: Beim Vergleich unterschiedlich reifer Früchte (eine Banane mit vielen braunen Stellen und eine mit gelb-grüner Schale, eine sehr reife und eine harte Pflaume, eine ganz rote und eine noch grün-weiße Erdbeere) merken die Kinder, wie sich Obst beim Reifen verändert. Auch **braun gewordene Apfelstücke** schmecken kaum anders als helle – das zeigt ein einfacher Versuch. [[mlr 5]]
+Optisch perfektes Obst und Gemüse schmeckt nicht zwingend besser als „lustig gewachsenes“ – eine krumme Möhre oder ein Apfel mit Verwachsungen muss nicht schlechter schmecken. [[mlr 2]] [[mlr 4]] Obst schmeckt am besten, wenn es **reif** ist: Beim Vergleich unterschiedlich reifer Früchte (eine Banane mit vielen braunen Stellen und eine mit gelb-grüner Schale, eine sehr reife und eine harte Pflaume, eine ganz rote und eine noch grün-weiße Erdbeere) merken die Kinder, wie sich Obst beim Reifen verändert. Auch **braun gewordene Apfelstücke** schmecken kaum anders als helle – das zeigt ein einfacher Versuch. [[mlr 5]]
 
 Das Aussehen sagt nichts über die Güte eines Apfels oder einer Tomate. Für 26 Obst- und Gemüsearten, darunter Gurken, wurden die gesetzlichen Handelsnormen 2009 abgeschafft; der Handel wendet jedoch eigene Normen an. [[ubaver 1]]
 
@@ -118,7 +118,7 @@ Die Ideen sind ein Fundus, aus dem man nach Zeit und Gruppe auswählt. Wichtig s
 ## Typische Fehler
 - „Nach dem Mindesthaltbarkeitsdatum muss alles weg.“ – Es ist ein Qualitäts-, kein Wegwerfdatum: erst mit Augen, Nase und Zunge prüfen. [[mat mlr:3]]
 - Mindesthaltbarkeits- und Verbrauchsdatum sind dasselbe – nach dem Verbrauchsdatum darf man nicht mehr essen.
-- „Krummes Gemüse schmeckt schlechter.“ – Das Aussehen sagt nichts über den Geschmack. [[mlr 4]]
+- „Krummes Gemüse schmeckt schlechter.“ – Optisch perfektes Gemüse schmeckt nicht zwingend besser. [[mlr 2]] [[mlr 4]]
 - „Braune Apfelstücke sind verdorben.“ – Sie schmecken kaum anders; das lässt sich blind verkosten. [[mlr 6]]
 - „Weggeworfen wird vor allem im Supermarkt.“ – Über die Hälfte entsteht in privaten Haushalten. [[mlr 2]]
 - Alles gehört in den Kühlschrank – Bananen, Ananas, Brot, Kartoffeln und Zwiebeln nicht.
@@ -224,7 +224,7 @@ Einladung zur Mission [[mat mlr:1]].
 - **Rettertagebuch:** Das Plakat [[mat mlr:2]] für jeden Tag der Projektwoche ausdrucken: Was haben wir weggeworfen, was gerettet – und warum? Am Ende gemeinsam auswerten: Was haben wir richtig gut gemacht? Wo können wir uns noch verbessern? [[mlr 4]]
 - **Kochen und probieren:** Ist das noch gut? [[mat mlr:3]], Reife erschmecken [[mat mlr:4]], kreative Resteküche mit Resten aus Kühlschrank, Mensa, Schulgarten oder EU-Schulprogramm [[mat mlr:5]], Besuch einer Foodsaverin oder eines Foodsavers. [[mlr 5]]
 - **Erkunden und mitgestalten:** Aktionskarten „Werde aktiv!“ ziehen und erfüllen, Ergebnisse an die Pinnwand [[mat mlr:6]]; MHD auf Verpackungen suchen (Zusatzfrage: Was bedeutet Verbrauchsdatum?); Kühlschrank-Bastelbogen [[mat zgtbb:1]], dazu ggf. Etiketten „Iss mich zuerst“; braune Äpfel erforschen (halbe Äpfel eine Viertelstunde liegen lassen, dann braune und helle Stücke blind verkosten – welchen Einfluss hat das Aussehen auf den Geschmack?). [[mlr 6]]
-- **Befragen:** Umfrage unter Mitschülerinnen und Mitschülern zu Resten aus der Brotdose (Einstieg: Musikvideo „Herr Jan: Ich bin der Rand von einem Butterbrot“), mit Tonaufnahmen (vorher um Erlaubnis fragen) [[mat mlr:7]]; in der Mensa recherchieren, was übrig bleibt und warum (vorher klären, ob Fotos erlaubt sind) [[mat mlr:8]]. [[mlr 7]]
+- **Befragen:** Umfrage unter Mitschülerinnen und Mitschülern zu Resten aus der Brotdose (Einstieg: Musikvideo „Herr Jan: Ich bin der Rand von einem Butterbrot“), mit Tonaufnahmen (vorher um Erlaubnis fragen) [[mat mlr:7]]; in der Mensa recherchieren, was übrig bleibt und warum (vorher klären, ob Fotos erlaubt sind) [[mat mlr:8]]. [[mlr 7]] Bei der Mensa-Recherche befragen die Kinder verschiedene Personen und überlegen gemeinsam, was sich gegen die Reste tun lässt. [[mlr 16]]
 - **Exkursionen:** Supermärkte nach Retterboxen fragen (Gibt es solche Angebote? Wenn nein, was passiert mit Lebensmitteln, die nicht mehr verkauft werden?), die Tafel besuchen (vorher nachfragen), Obst bei „Gelbes Band“ oder über Mundraub selbst ernten. [[mlr 7]]
 - **Abschluss:** Quiz, gerettetes Obst verschenken oder zu Marmelade kochen, Fotos der Exkursion, Rettertagebuch zeigen, kleine Aufführung aus Sicht einer krummen Möhre oder weggeworfenen Banane mit Tipps, Informationsmaterial auslegen. [[mlr 8]]
 

@@ -21,7 +21,7 @@ Bei der **Fertigung** steht das präzise Herstellen oder Zusammenfügen bestimmt
 - Sicherheitsvorschriften beachten [[swk 37]]
 
 Die Unterrichtssequenzen der Handreichung zeigen, wie das Planen wächst:
-- **Klasse 1/2:** Visualisieren der Handlungsschritte; Planen der Arbeitsschritte mit passenden Bildsymbolen; Anfertigen eigener Skizzen zur Lösungsidee oder Lesen und Besprechen vorgegebener Skizzen des Produktes; Organisieren der Fertigung: Arbeitsplatz einrichten, Werkzeuge bereitlegen; Arbeitsschutz beachten. [[swk 7, 11]]
+- **Klasse 1/2:** Visualisieren der Handlungsschritte; Planen der Arbeitsschritte mit passenden Bildsymbolen; Anfertigen eigener Skizzen zur Lösungsidee oder Lesen und Besprechen vorgegebener Skizzen des Produktes; Organisieren der Fertigung: Arbeitsplatz einrichten, Werkzeuge bereitlegen; Arbeitsschutz beachten. [[swk 7, 11]] [[swk 11]]
 - **Klasse 3:** Lesen unterschiedlicher Planungsunterlagen vom zu fertigenden Objekt wie Stücklisten und Skizzen; Anwenden des Wissens über den technischen Planungsprozess: Auswahl der Werkstoffe und geeigneter Werkzeuge auf Grundlage der bereitgestellten Planungsunterlagen; Erstellen eines Arbeitsablaufplanes; Einrichten des Arbeitsplatzes. [[swk 20]]
 - **Klasse 4:** Planen der Arbeitsschritte zur Realisierung der Lösungsidee (Arbeitsablaufplan); Anwenden des Wissens über den technischen Herstellungsprozess: Anfertigen einer technischen Skizze und einer Stückliste; Einrichten des Arbeitsplatzes; Fertigen des Produktes. [[swk 27]]
 
@@ -86,7 +86,7 @@ Ein **Piktogramm** ist eine stilisierte Darstellung, die eine bestimmte Informat
 - Die Kinder fangen sofort an zu bauen. Vor dem Fertigen stehen Material prüfen, messen und anreißen. [[swk 22]]
 - Schritte werden vertauscht, etwa Lackieren vor dem Leimen. Der Arbeitsablaufplan zeigt die Reihenfolge. [[swk 22]]
 - Der Plan liegt nur daneben. In Klasse 4 dient er auch zur Selbstkontrolle. [[lpwe26 14]]
-- Stückliste und Arbeitsablaufplan werden verwechselt. Die eine nennt die Teile, der andere die Schritte. [[swk 22]]
+- Stückliste und Arbeitsablaufplan auseinanderhalten: Die eine nennt die Teile, der andere die Schritte. [[swk 22]]
 
 ## Bilder
 ![Methodische Reihe: ein Papierschiff in vier Schritten](werken/methodische-reihe.svg)

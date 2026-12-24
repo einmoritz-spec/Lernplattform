@@ -42,24 +42,24 @@ Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz. [[wf 84]]
 
 ### Im Sägewerk
 - Computer erfassen und **vermessen** den Stamm; dann wird er so **eingeschnitten**, wie die Kundschaft es wünscht. [[wb 38]]
-- Beim **Trocknen** schrumpft das Holz, bei Nässe quillt es wieder. [[wb 20]]
+- Beim **Trocknen** schrumpft zum Beispiel Buchenholz, bei Nässe quillt es wieder. [[wb 20]]
 - Auch **Reste** werden genutzt: Rinde, Späne und Sägemehl stecken z. B. in Spanplatten. [[wb 39]]
 
 ### Holz heimischer Bäume [[wf 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]]
 | Baum | Holz und Verwendung (nach der Waldfibel) |
 |---|---|
 | **Ahorn** | Sein wertvolles Holz steckt in vielen Instrumenten – von der Gitarre bis zum Schlagzeugkessel. |
-| **Buche** | Da sich Buchenholz gut biegen lässt, wird es von Möbelbauern sehr geschätzt. |
-| **Esche** | Dank ihres zähen, elastischen Holzes zählt sie zu den wertvollsten Bäumen; das Holz dient der Herstellung von Werkzeugen, Fußböden, Treppen, Sportgeräten und Musikinstrumenten. |
+| **Buche** | Da sich Buchenholz gut biegen lässt, wird es von Möbelbauern sehr geschätzt. [[wf 17]] |
+| **Esche** | Dank ihres zähen, elastischen Holzes zählt sie zu den wertvollsten Bäumen; das Holz dient der Herstellung von Werkzeugen, Fußböden, Treppen, Sportgeräten und Musikinstrumenten. [[wf 23]] |
 | **Eiche** | Die Schiffe, mit denen Entdecker wie Kolumbus in neue Welten aufbrachen, waren aus robustem Eichenholz gezimmert. |
 | **Erle** | Unter Wasser verbaut, kann Erlenholz Jahrhunderte überdauern. |
-| **Fichte** | Fichtenholz gilt als das Bauholz schlechthin. Millionen Dachstühle in Deutschland zeugen davon. |
-| **Hainbuche** | Die knorrigen Bäume liefern das härteste einheimische Holz. Verwendet wird es als Parkett, im Werkzeug- oder im Klavierbau. |
+| **Fichte** | Fichtenholz gilt als das Bauholz schlechthin. Millionen Dachstühle in Deutschland zeugen davon. [[wf 29]] |
+| **Hainbuche** | Die knorrigen Bäume liefern das härteste einheimische Holz. Verwendet wird es als Parkett, im Werkzeug- oder im Klavierbau. [[wf 31]] |
 | **Haselnuss** | Aus dem elastischen Holz lassen sich vorzüglich Spazierstöcke oder Flitzebögen fertigen. |
 | **Kiefer** | Dielenböden sind ebenso aus ihrem Holz wie unzählige Möbel. |
 | **Kirsche** | Das rötliche Kirschholz ist sehr gefragt für Möbel und Furniere. |
 | **Lärche** | Ihr Holz wird überall dort eingesetzt, wo große witterungsbedingte Belastungen auszuhalten sind (früher z. B. die Balken der Mühlenflügel). |
-| **Linde** | Das auffallend helle Holz der Linde ist gefragt in der Bildhauerei und Schnitzerei. |
+| **Linde** | Das auffallend helle Holz der Linde ist gefragt in der Bildhauerei und Schnitzerei. [[wf 41]] |
 | **Tanne** | Aus ihrem Holz können beeindruckende Bauwerke entstehen. |
 
 ### Was die Jahresringe erzählen [[wf 31]]
@@ -77,7 +77,7 @@ Nach der Bundeswaldinventur 2022 sind die häufigsten Baumarten **Kiefer** (22 %
 
 ### Hart- und Weichholz
 Die **Darrdichte** ist die durchschnittliche Rohdichte von trockenem Holz bei null Prozent Holzfeuchte. [[bnwdarr 1]]
-Das Holz der Fichte und der Weißtanne ist leicht und weich. [[wb 65]] Buchenholz ist dagegen sehr hart, zäh und abriebfest [[wb 20]], und das härteste einheimische Holz liefert die Hainbuche. [[wf 31]] „Hartholz“ wird nicht überall gleich verwendet: Im Gefahrstoffrecht zählen zu den krebserzeugenden Hartholzarten (TRGS 906) zum Beispiel auch Linde, Pappel und Weide. [[dg209044 30]]
+Das Holz der Fichte und der Weißtanne ist leicht und weich. [[wb 65]] Buchenholz ist dagegen sehr hart, zäh und abriebfest [[wb 20]], und das härteste einheimische Holz liefert die Hainbuche. [[wf 31]] Im Gefahrstoffrecht zählen zu den krebserzeugenden Hartholzarten (TRGS 906) zum Beispiel auch Linde, Pappel und Weide. [[dg209044 30]]
 
 **Nagelprobe:** Nägel mit gleich vielen Hammerschlägen in verschiedene Hölzer schlagen und die Eindringtiefe vergleichen; **Sägeprobe:** Sägezüge zählen.
 
@@ -106,7 +106,7 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 
 ## Typische Fehler
 - „Einen Baum fällen ist immer schlecht für den Wald.“ Nachhaltig heißt: Es wird nur so viel Holz entnommen, wie nachwächst. [[wf 7]]
-- Ein Brett verändere sich nicht mehr. Holz schrumpft beim Trocknen und quillt bei Nässe. [[wb 20]]
+- Ein Brett verändere sich nicht mehr. Buchenholz zum Beispiel schrumpft beim Trocknen und quillt bei Nässe. [[wb 20]]
 - Holzstapel im Wald werden als Klettergerüst benutzt. Das ist sehr gefährlich und verboten. [[wf 84]]
 
 ## Bilder

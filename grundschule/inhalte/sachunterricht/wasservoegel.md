@@ -33,16 +33,16 @@ Nicht jeder Wasservogel schwimmt gleich, und nicht jeder hat Schwimmhäute:
 - **Blässhuhn:** lange Zehen mit **Schwimmlappen** (Hautsäume an den Zehen). Es liegt beim Schwimmen hoch im Wasser, nickt mit dem Kopf und startet mit einem kurzen Schwimmlauf von der Wasseroberfläche. [[tpw 88–89]]
 - **Teichhuhn:** lange Zehen **ohne** Schwimmhäute. Es läuft damit sogar über Seerosenblätter, ohne sofort einzusinken. [[tpw 88–89]]
 - **Prachttaucher, Kormoran:** liegen beim Schwimmen tief im Wasser. [[tpw 76–77]] [[tpw 80–81]]
-- **Säbelschnäbler und Dunkelwasserläufer:** Watvögel, die gut schwimmen können. [[tpw 90–91]] [[tpw 98–99]]
+- **Säbelschnäbler und Dunkelwasserläufer:** Watvögel, die gut schwimmen können. [[tpw 90]] [[tpw 98–99]]
 - **Graureiher:** kann durchaus schwimmen, tut es aber nur selten. [[tpw 82–83]]
 - **Wasseramsel:** der einzige europäische Singvogel, der schwimmen und tauchen kann. [[tpw 112–113]]
-- **Stelzenläufer, Löffler und andere Watvögel:** Lange Beine erlauben ihnen, im Flachwasser zu stehen und zu waten; der Stelzenläufer kann so auch in tieferem Wasser Nahrung suchen. [[tpw 84–85]] [[tpw 90–91]]
+- **Stelzenläufer und Löffler:** Löffler waten durchs Flachwasser; der Stelzenläufer kann dank seiner langen Beine auch in tieferem Wasser Nahrung suchen. [[tpw 84–85]] [[tpw 90–91]]
 
 ### Gründeln und Tauchen
 Auf dem Wasser Nahrung zu suchen, geht auf verschiedene Weisen:
-- **Gründeln:** Der Vogel steckt Kopf und Vorderkörper unter Wasser, der Bürzel (Schwanzansatz) ragt senkrecht nach oben. So fressen die **Gründelenten** [[art Stockente]], [[art Löffelente]], [[art Schnatterente]] und [[art Krickente]]; die [[art Knäkente]] gründelt selten und seiht lieber die Wasseroberfläche durch oder taucht nur den Kopf ein. Die [[art Pfeifente]] weidet dagegen auf Grünflächen am Ufer. Auch die [[art Ringelgans]] gründelt. [[tpw 66–71]]
-- **Tauchen:** Der Vogel verschwindet ganz unter Wasser. **Tauchenten** sind [[art Tafelente]], [[art Kolbenente]], [[art Reiherente]], [[art Eiderente]], [[art Schellente]] sowie [[art Trauerente]], [[art Samtente]], [[art Eisente]]. Die Eiderente taucht über 20 Meter tief nach Muscheln und Krebsen. [[tpw 72–77]]
-- **Taucher und Kormoran:** Der [[art Haubentaucher]] verfolgt Beute unter Wasser mit bis zu 7 km/h, der [[art Prachttaucher]] bleibt bis zu 1 Minute unten, der [[art Zwergtaucher]] meist nicht länger als 20 Sekunden. Der [[art Kormoran]] jagt Fische bis in etwa 30 m Tiefe. [[tpw 76–81]]
+- **Gründeln:** Der Vogel steckt Kopf und Vorderkörper unter Wasser, der Bürzel (Schwanzansatz) ragt senkrecht nach oben. [[tpw 68]] So frisst die [[art Stockente]]. Zu den **Gründelenten** zählen neben ihr [[art Löffelente]], [[art Schnatterente]] und [[art Krickente]]; die [[art Knäkente]] gründelt selten und seiht lieber die Wasseroberfläche durch oder taucht nur den Kopf ein. Die [[art Pfeifente]] weidet dagegen auf Grünflächen am Ufer. [[tpw 70]] Auch die [[art Ringelgans]] gründelt. [[tpw 66–71]]
+- **Tauchen:** Der Vogel verschwindet ganz unter Wasser. **Tauchenten** sind [[art Tafelente]], [[art Kolbenente]], [[art Reiherente]] und [[art Schellente]]. Auch [[art Eiderente]], [[art Trauerente]], [[art Samtente]] und [[art Eisente]] tauchen. Die Eiderente taucht über 20 Meter tief nach Muscheln und Krebsen. [[tpw 72, 74]] [[tpw 72–77]]
+- **Taucher und Kormoran:** Der [[art Haubentaucher]] verfolgt Beute unter Wasser mit bis zu 7 km/h, der [[art Prachttaucher]] bleibt bis zu 1 Minute unten, der [[art Zwergtaucher]] meist nicht länger als 20 Sekunden. [[tpw 78–79]] Der [[art Kormoran]] jagt Fische bis in etwa 30 m Tiefe. [[tpw 76–81]]
 - **Stoßtauchen:** Aus der Luft ins Wasser stürzen – [[art Basstölpel]] (aus bis zu 40 m Höhe, bis etwa 100 km/h), [[art Fischadler]] (greift Fische aus bis zu 1 m Tiefe), [[art Eisvogel]] (bis 1 m tief), Seeschwalben wie die [[art Raubseeschwalbe]] (bis 1,5 m tief). [[tpw 80–81]] [[tpw 86–87]] [[tpw 108–113]]
 - **Alles zugleich:** Das [[art Blässhuhn]] ist Allesfresser und sucht tauchend, gründelnd und grasend. [[tpw 88–89]]
 - **Zu Fuß unter Wasser:** Die [[art Wasseramsel]] läuft auch über den Gewässergrund. [[tpw 112–113]]
@@ -202,7 +202,7 @@ Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer 
 - das Gründeln: Der Vogel steckt Kopf und Vorderkörper unter Wasser, der Bürzel ragt senkrecht nach oben [[tpw 66–71]]
 - die Gründelente: gründelt mit dem Vorderkörper unter Wasser, z. B. Stockente, Löffelente, Schnatterente, Krickente [[tpw 66–71]] {bild: sachunterricht/tpw/voegel/stockente-a.webp}
 - das Tauchen: Der Vogel verschwindet ganz unter Wasser [[tpw 72–77]]
-- die Tauchente: taucht ganz unter Wasser, z. B. Tafelente, Kolbenente, Reiherente, Eiderente, Schellente [[tpw 72–77]] {bild: sachunterricht/tpw/voegel/reiherente.webp}
+- die Tauchente: taucht ganz unter Wasser, z. B. Tafelente, Kolbenente, Reiherente, Schellente [[tpw 72–77]] {bild: sachunterricht/tpw/voegel/reiherente.webp}
 - das Stoßtauchen: Aus der Luft ins Wasser stürzen, z. B. Basstölpel, Fischadler, Eisvogel [[tpw 80–81]]
 - der Bürzel: Schwanzansatz des Vogels [[tpw 66–71]]
 ### Schnabel und Gefieder

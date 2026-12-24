@@ -6,12 +6,12 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
-buch: thheu21 1 | thjb23 1, 30 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1, 19 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1 | bpbth22 1 | bpbbuch 1 | buchwvb 1 | thbrat 1 | mvpth 1 | adaerde18 224–225 | schubert18 150 | thbev25 1 | thgeol 2, 3 | thverf 1, 17, 18, 19, 24, 27, 28 | dsstadt 1 | ubathb 1 | bfnkyff 1 | bfnrhoen 1 | bfnthb 1 | bfnbuche 1 | dwdtm9120 1 | dwdjahr25 6
+buch: thheu21 1 | thjb23 1, 30 | thwap 1 | lpsth26 24 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1, 19 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1 | bpbth22 1 | bpbbuch 1 | buchwvb 1 | thbrat 1 | mvpth 1 | adaerde18 224–225 | schubert18 150 | thbev25 1 | thgeol 2, 3 | thverf 1, 17, 18, 19, 24, 27, 28 | dsstadt 1 | ubathb 1 | bfnkyff 1 | bfnrhoen 1 | bfnthb 1 | bfnbuche 1 | dwdtm9120 1 | dwdjahr25 6
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
 ### Thüringen im Überblick
-**Thüringen** liegt in der **Mitte Deutschlands** und wird wegen seiner Lage und seiner vielen Wälder das **„grüne Herz Deutschlands“** genannt. [[bpbth22 1]]
+**Thüringen** liegt in der **Mitte Deutschlands**. Es wird das **„grüne Herz Deutschlands“** genannt. [[bpbth22 1]]
 
 **Landeshauptstadt** ist **Erfurt**. [[thheu21 1]] Ende 2025 lebten 2 078 946 Menschen in Thüringen, also rund **2,1 Millionen**. [[thbev25 1]] Das waren 1,0 % weniger als im Jahr davor: Es starben 20 125 Menschen mehr, als geboren wurden, und auch die Zuwanderung ging zurück. 8,4 % der Einwohner hatten eine ausländische Staatsangehörigkeit. [[thbev25 1]] Seit 1989 hat das Land im Saldo etwa ein Fünftel seiner Bevölkerung verloren, besonders viele Menschen zogen zwischen 1989 und 1991 wegen der Lage auf dem Arbeitsmarkt nach Westdeutschland. Inzwischen geht der Rückgang vor allem darauf zurück, dass mehr Menschen sterben als geboren werden. [[bpbth22 1]]
 
@@ -70,7 +70,7 @@ Auf dem Ettersberg bei Weimar errichtete die SS 1937 das Konzentrationslager **B
 Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager ist für Lernende ab etwa 15 Jahren gedacht. [[buchwvb 1]]
 
 ## Typische Fehler
-- Kinder kennen einzelne Orte, etwa von Verwandten oder Ausflügen, aber nicht, wie sie zueinander liegen. [[adaerde18 224]] Lage und Entfernung werden sicherer, wenn solche Aufgaben mehrmals gelöst werden. [[adaerde18 224–225]]
+- Kinder kennen einzelne Orte, etwa von Verwandten oder Ausflügen, aber nicht, wie sie zueinander liegen. [[adaerde18 224]] Lage und Orientierungswissen werden sicherer, wenn solche Aufgaben mehrmals gelöst werden. [[adaerde18 225]]
 - Manche Kinder glauben, Flüsse fließen vom Meer ins Land. [[schubert18 150]] An der Saale lässt sich der Weg von der Quelle zur Mündung mit dem Finger verfolgen.
 - Ältere Karten zeigen Eisenach als kreisfreie Stadt. Seit Juli 2021 gehört es wieder zum Wartburgkreis. [[thstatg 1]]
 
@@ -125,4 +125,4 @@ Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager i
 
 ## Ziele und Vorgaben
 ### Heimat im Lehrplan
-In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema. [[lpsth26 1]]
+In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema. [[lpsth26 24]]

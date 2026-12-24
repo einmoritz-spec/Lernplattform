@@ -47,7 +47,7 @@ Einstieg in der Handreichung: Motivieren mit Hilfe eines aktuellen thematischen 
 ### Vom Wasserrad zur Wasserkraftanlage [[swk 23]]
 Das Kennenlernen erneuerbarer Energiequellen wird vorangestellt, um ein Produkt herzustellen, welches eine der natürlichen Kräfte nutzt. Durch das Ergänzen eines Stromkreises kann dann die erzeugte mechanische Energie in elektrische Energie umgewandelt und sichtbar gemacht werden. Die Lernenden erleben so durch eigenes Erforschen wie beispielsweise Sonnen-, Wind- oder Wasserkraft genutzt werden kann. [[swk 21]]
 
-Die Lernenden erkennen, dass ein Wasserrad die Nutzung der Wasserkraft ermöglicht. Bauteile der Wasserkraftanlage der Handreichung: **Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED**. Als Generator wird ein Motor verwendet; statt der LED (5 mm, Low-Current 2 mA) kann ein Messgerät angeschlossen werden. Die Holzkonstruktion der Handreichung ermöglicht, dass das durch die Lernenden gefertigte Wasserrad zu einer Wasserkraftanlage mit Anschluss an einen Stromkreis genutzt werden kann. [[swk 26]]
+Die Lernenden erkennen, dass ein Wasserrad die Nutzung der Wasserkraft ermöglicht. [[swk 21]] Bauteile der Wasserkraftanlage der Handreichung: **Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED**. Als Generator wird ein Motor verwendet; statt der LED (5 mm, Low-Current 2 mA) kann ein Messgerät angeschlossen werden. [[swk 23]] Die Holzkonstruktion der Handreichung ermöglicht, dass das durch die Lernenden gefertigte Wasserrad zu einer Wasserkraftanlage mit Anschluss an einen Stromkreis genutzt werden kann. [[swk 26]]
 
 ### Der Weg des Stroms
 Das **Übertragungsnetz** transportiert den Strom mit **Höchstspannung** (220 oder 380 Kilovolt); über **Umspannwerke** gelangt er in die Verteilnetze (Hoch-, Mittel- und Niederspannung). Das **Niederspannungsnetz** (230 V oder 400 V) dient der Feinverteilung – an ihm sind die privaten Haushalte angeschlossen. [[bmwenetz 1]]
@@ -107,12 +107,12 @@ Die Handreichung verknüpft die Lernbereiche „Nutzen von elektrischem Strom“
 - die Windkraft: erneuerbare Energiequelle [[swk 21]]
 - die Biomasse: erneuerbare Energiequelle, z. B. Brennholz und Biogas [[swk 21]] [[ubaee25 11]]
 ### Wasserkraftanlage
-- das Wasserrad: ermöglicht die Nutzung der Wasserkraft [[swk 26]]
+- das Wasserrad: ermöglicht die Nutzung der Wasserkraft [[swk 21]]
 - die Welle: Bauteil der Wasserkraftanlage (Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED) [[swk 26]]
 - die Reduzierhülse: Bauteil der Wasserkraftanlage (Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED) [[swk 26]]
-- der Generator: In der Wasserkraftanlage wird ein Motor als Generator verwendet [[swk 26]]
+- der Generator: In der Wasserkraftanlage wird ein Motor als Generator verwendet [[swk 23]]
 - die Litze: Bauteil der Wasserkraftanlage (Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED) [[swk 26]]
-- die LED: Statt der LED (5 mm, Low-Current 2 mA) kann ein Messgerät angeschlossen werden [[swk 26]]
+- die LED: Statt der LED (5 mm, Low-Current 2 mA) kann ein Messgerät angeschlossen werden [[swk 23]]
 - der Stromkreis: durch ihn wird die erzeugte mechanische Energie in elektrische Energie umgewandelt und sichtbar gemacht [[swk 21]]
 - der Schaltplan: wird beim Planen der Wasserkraftanlage angefertigt [[swk 24]]
 - die Schülerstromversorgung: Beim Umgang mit elektrischem Strom wird ausschließlich sie genutzt [[swk 20]]

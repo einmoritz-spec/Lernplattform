@@ -10,20 +10,20 @@ schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Reis, Hirse, Dinkel,
 ---
 ## Sachinfo
 ### Was ist Getreide? [[mgt 2]] [[sas 19]]
-Getreide ist seit Jahrtausenden eines unserer Hauptnahrungsmittel. Die häufigsten Arten sind **Weizen, Roggen, Gerste, Hafer, Mais, Reis und Hirse**. In den Ähren bzw. Rispen sitzen die Körner, umhüllt von Spelzen. Aus dem Mehl entstehen Backwaren und Nudeln. **Couscous** wird aus dem Grieß von Weizen, Gerste oder Hirse hergestellt, **Bulgur** meist aus Hartweizen, **Graupen** aus Gerste. Wie Getreide angebaut wird, steht im Thema [Nutzpflanzen](#/thema/sachunterricht/nutzpflanzen).
+Getreide ist seit Jahrtausenden eines unserer Hauptnahrungsmittel. Die häufigsten Arten sind **Weizen, Roggen, Gerste, Hafer, Mais, Reis und Hirse**. In den Ähren bzw. Rispen sitzen die Körner, umhüllt von Spelzen. Der Hafer hat keine Ähren, sondern verzweigte Rispen, die sich nach unten neigen. [[laf 14]] Aus dem Mehl entstehen Backwaren und Nudeln. **Couscous** wird aus dem Grieß von Weizen, Gerste oder Hirse hergestellt, **Bulgur** meist aus Hartweizen, **Graupen** aus Gerste. Wie Getreide angebaut wird, steht im Thema [Nutzpflanzen](#/thema/sachunterricht/nutzpflanzen).
 
 ### Das Getreidekorn [[mgt 2]] [[sas 19]]
-Alle Getreidekörner sind gleich aufgebaut: **Schale, Mehlkörper und Keimling**. In der Schale stecken vor allem Ballaststoffe, Mineralstoffe und Vitamine, im Mehlkörper überwiegt die Stärke, der Keimling enthält hauptsächlich Fett.
+Alle Getreidekörner sind gleich aufgebaut: **Schale, Mehlkörper und Keimling**. In der Schale stecken vor allem Ballaststoffe, Mineralstoffe und Vitamine, im Mehlkörper überwiegt die Stärke.
 
 ### Vollkorn [[mgt 2, 5–6]] [[sas 19]]
-Werden alle essbaren Teile des Korns verwendet, spricht man von **Vollkorn**. Vollkornprodukte sättigen länger und enthalten mehr Vitamine, Mineralstoffe, gesunde Fette und Ballaststoffe; sie senken das Risiko für viele Krankheiten.
-- **Vollkornbrot:** Das ganze Korn wird gemahlen und verbacken; das Mehl hat keine Typenzahl. Die Schalen können so fein vermahlen sein, dass man sie nicht spürt. Ist nicht mindestens 90 % Vollkorn enthalten, ist es kein Vollkornbrot.
+Werden alle essbaren Teile des Korns verwendet, spricht man von **Vollkorn**. Vollkornprodukte sättigen länger und enthalten mehr Vitamine, Mineralstoffe, gesunde Fette und Ballaststoffe; sie senken das Risiko für viele Krankheiten. [[mgt 2]]
+- **Vollkornbrot:** Das ganze Korn wird gemahlen und verbacken; das Mehl hat keine Typenzahl. Die Schalen können so fein vermahlen sein, dass man sie nicht spürt. Auch ein fein vermahlenes Brot kann ein Vollkornbrot sein. [[mgt 5]] Ist nicht mindestens 90 % Vollkorn enthalten, ist es kein Vollkornbrot.
 - **Körnerbrote** sind meist keine Vollkornbrote: Sie bestehen überwiegend aus hellem Weizenmehl (Auszugsmehl). Zutaten wie Malz können ein Brot dunkel färben – die Zutatenliste verrät es.
 - **Weißbrot:** nur aus dem Mehlkörper, daher viel weniger Vitamine, Mineralstoffe und Ballaststoffe.
 - **Mischbrot** besteht aus Weizen und Roggen; im Roggenmischbrot überwiegt Roggen, im Weizenmischbrot Weizen.
 - **Bio-Brot:** Alle Zutaten stammen aus ökologischem Anbau; es kann Vollkorn-, Weiß-, Misch- oder Körnerbrot sein.
 
-Kinder, die Vollkorn nicht kennen, reagieren oft skeptisch und müssen sich an den Geschmack gewöhnen. Es hilft, Bekanntes und Unbekanntes zunächst zu **mischen**.
+Kinder, die Vollkorn nicht kennen, reagieren eventuell skeptisch und müssen sich an den Geschmack gewöhnen. Es hilft, Bekanntes und Unbekanntes zunächst zu **mischen**. [[mgt 2]]
 
 ### Vom Korn zum Mehl
 Beim Mahlen des Getreides bleiben Schalen und Hülsen als **Kleie** zurück. [[dwkleie 1]] Die **Mehltype** auf der Packung gibt an, wie viel Mineralstoffe eine Mehlsorte enthält. [[dwmehlt 1]]
@@ -155,19 +155,19 @@ Hände waschen, Geschichte „Ein Getreidekorn erzählt“ [[mat sas:2]] mit Äh
 ## Wortschatz
 ### Getreide und Korn
 - das Getreide: eines unserer Hauptnahrungsmittel seit Jahrtausenden; die häufigsten Arten sind Weizen, Roggen, Gerste, Hafer, Mais, Reis und Hirse [[mgt 2]]
-- die Ähre: Teil der Pflanze, in dem die Körner sitzen, umhüllt von Spelzen [[mgt 2]]
-- die Rispe: Teil der Pflanze, in dem bei manchen Getreidearten die Körner sitzen [[mgt 2]]
-- die Spelze: Hülle, die die Körner in Ähren und Rispen umgibt [[mgt 2]]
-- die Schale: äußerer Teil des Getreidekorns; sie enthält vor allem Ballaststoffe, Mineralstoffe und Vitamine [[mgt 2]]
-- der Mehlkörper: Teil des Getreidekorns, in dem vor allem Stärke steckt [[mgt 2]]
-- der Keimling: Teil des Getreidekorns, der hauptsächlich Fett enthält [[mgt 2]]
+- die Ähre: Teil der Pflanze, in dem die Körner sitzen, umhüllt von Spelzen
+- die Rispe: Teil der Pflanze, in dem bei manchen Getreidearten die Körner sitzen [[laf 14]]
+- die Spelze: Hülle, die die Körner in Ähren und Rispen umgibt [[laf 14]]
+- die Schale: äußerer Teil des Getreidekorns; sie enthält vor allem Ballaststoffe, Mineralstoffe und Vitamine
+- der Mehlkörper: Teil des Getreidekorns, in dem vor allem Stärke steckt
+- der Keimling: Teil des Getreidekorns, neben Schale und Mehlkörper [[mgt 2]]
 - der Roggen: wächst auf den hiesigen Böden und im kühleren Klima besser als etwa in Südeuropa; zweites Brotgetreide neben dem Weizen [[laf 15]]
 - der Dinkel: „Urgetreide“, das in deutschen Küchen ein Comeback erlebt [[laf 14]]
 - das Einkorn: „Urgetreide“, das in deutschen Küchen ein Comeback erlebt [[laf 14]]
 - der Hartweizen: Getreide, aus dem meist Bulgur hergestellt wird [[mgt 2]]
 ### Mehl und Getreideprodukte
 - das Auszugsmehl: helles Mehl, zum Beispiel Weizenmehl Type 405 [[mgt 6]]
-- die Mehltype: Typenzahl eines Mehls; Vollkornmehl hat keine Typenzahl [[mgt 5]]
+- die Mehltype: Typenzahl eines Mehls; Vollkornmehl hat keine Typenzahl
 - das Vollkorn: Werden alle essbaren Teile des Korns verwendet, spricht man von Vollkorn [[mgt 5]]
 - die Haferflocken: plattgewalzte Haferkörner [[sas 16–17]]
 - der Nackthafer: Hafer, der über Nacht in Wasser eingeweicht und mit dem Nudelholz plattgewalzt werden kann [[mgt 5]]
@@ -185,7 +185,7 @@ Hände waschen, Geschichte „Ein Getreidekorn erzählt“ [[mat sas:2]] mit Äh
 - das Bio-Brot: Alle Zutaten stammen aus ökologischem Anbau [[sas 19]]
 - die Zutatenliste: verrät, ob ein Brot Vollkorn enthält oder nur durch Zutaten wie Malz dunkel gefärbt ist [[mgt 5]]
 - das Malz: Zutat, die ein Brot dunkel färben kann [[mgt 5]]
-- die Ballaststoffe: stecken vor allem in der Schale des Getreidekorns [[mgt 2]]
+- die Ballaststoffe: stecken vor allem in der Schale des Getreidekorns
 - die Kleie: Schalen und Hülsen, die beim Mahlen des Getreides zurückbleiben [[dwkleie 1]]
 - die Hefe: besteht aus Hefepilzen; lässt Teig aufgehen [[dwhefe 1]]
 - der Sauerteig: gärender Mehlteig, der das Brot locker macht und säuerlich schmecken lässt [[dwsauert 1]]

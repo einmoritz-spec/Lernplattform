@@ -192,7 +192,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jede Möglichkeit auf einem eigenen Zettel lässt sich verschieben und vergleichen. Dass alle erst selbst erzeugt und dann geordnet werden, macht die Aufgabe kombinatorisch [[pkdfm16 24]].",
+    "kommentar": "Jede Möglichkeit auf einem eigenen Zettel lässt sich verschieben und vergleichen. Dass alle erst selbst erzeugt und dann geordnet werden, macht die Aufgabe kombinatorisch.",
     "auftrag": [
      "12 Minuten",
      "Findet alle Möglichkeiten und ordnet sie.",
@@ -337,7 +337,7 @@
   ],
   "material": "Einstieg: 1 Waffeltüte oder Papiertüte, 1 Becher, je 1 Papierkugel braun und gelb\nJe Paar (12 Paare): 40 Zettel (A7), Klebepunkte oder Buntstifte in Braun, Gelb, Rot, Grün\nJe Kind: Blatt „Zählt die Reihenfolge?“\nPlakat A1, Klebestreifen, Timer\nReserve: ein fünfter Stift",
   "notizen": "Plan B\n– Ohne Klebepunkte mit Buntstiften malen.\n– Wird die Zeit knapp, nur die ersten zwei Zeilen der Tabelle bearbeiten, der Rest folgt in der nächsten Stunde.\nErwartete Ergebnisse\n– 6 Becher und 12 Waffeln bei vier Sorten, 3 und 6 bei drei Sorten.\n– Blatt: 6, 12, 12, 6. Summe 4 mit zwei Würfeln: 3 Würfe. Zahlenschloss mit doppelten Ziffern: 16.\nOrganisation\n– Echtes Eis ist nicht nötig, die Sorten sind nur Farben.\n– Die Malrechnung darf kommen, sie ersetzt die Begründung an den Zetteln nicht.\n– Am Ende deutlich sagen: Beide Streitkinder haben recht, aber in verschiedenen Situationen.",
-  "sachanalyse": "Die Bedingung entscheidet\n– Wo die Reihenfolge wichtig ist, spricht man von Anordnungsproblemen, sonst von Auswahlproblemen [[pkdfm16 28]]\n– Ob „Eins und Drei“ dasselbe ist wie „Drei und Eins“, hängt davon ab, ob die Reihenfolge wichtig ist [[pkdfm16 24]] [[pkdgsup2 2]]\n– Würfelkarten in zwei Farben machen beim Würfeln mit zwei Würfeln den Unterschied sichtbar [[pkdgsup2 1–2]]\nDarstellen und ordnen\n– Tabellen, Listen, Zeichnungen, Baumdiagramme und Rechnungen sind mögliche Lösungswege [[pkdfm16 25]]\n– Gefundene Möglichkeiten werden sortiert, die Ordnung wird festgehalten, zum Beispiel auf einem Plakat [[pkdwkombi]]\n– Kinder beschreiben ihr Vorgehen und übertragen es auf andere Aufgaben [[pkdwkombi]]\nLernen mit Kombinatorik\n– Durch solche Aufgaben lernen Kinder, Anzahlen systematisch zu ermitteln [[pkdwwahr]]",
+  "sachanalyse": "Die Bedingung entscheidet\n– Wo die Reihenfolge wichtig ist, spricht man von Anordnungsproblemen, sonst von Auswahlproblemen [[pkdfm16 28]]\n– Ob „Eins und Drei“ dasselbe ist wie „Drei und Eins“, hängt davon ab, ob die Reihenfolge wichtig ist [[pkdfm16 27]] [[pkdgsup2 2]]\n– Würfelkarten in zwei Farben machen beim Würfeln mit zwei Würfeln den Unterschied sichtbar [[pkdgsup2 1–2]]\nDarstellen und ordnen\n– Tabellen, Listen, Zeichnungen, Baumdiagramme und Rechnungen sind mögliche Lösungswege [[pkdfm16 25–26]]\n– Gefundene Möglichkeiten werden sortiert, die Ordnung wird festgehalten, zum Beispiel auf einem Plakat [[pkdwkombi]]\n– Kinder beschreiben ihr Vorgehen und übertragen es auf andere Aufgaben [[pkdwkombi]]\nLernen mit Kombinatorik\n– Durch solche Aufgaben können Kinder lernen, Anzahlen systematisch zu ermitteln [[pkdwdhw]]",
   "lernvoraussetzungen": "Die Kinder können zu zweit mit Material arbeiten, haben Möglichkeiten schon durch Probieren gesucht und beherrschen kleine Malaufgaben. Kurze Sachsituationen lesen sie selbstständig.",
   "lv": {
    "vw": [

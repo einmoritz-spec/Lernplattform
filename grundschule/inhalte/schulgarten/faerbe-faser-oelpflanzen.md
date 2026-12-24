@@ -68,7 +68,7 @@ Der Essener Künstler Peter Reichenbach gründete 2006 die Initiative **„seven
 Nach dem Teil der Pflanze unterscheidet man **Samenfasern** wie Baumwolle und **Bastfasern** wie Flachs, Hanf und Nessel. [[ubafaser 41, 65]] Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht angebaut** werden. [[lkb 106]]
 - **Hanf** scheidet im Schulgarten aus gesetzlichen Gründen aus, obwohl er als Faserhanf landwirtschaftlich angebaut wird. [[lkb 106]]
 - **Saat-Lein** (Linum usitatissimum) hat in letzter Zeit wieder an Bedeutung gewonnen. Er ist aber schwierig zu verarbeiten und eignet sich im Schulgarten in erster Linie als **Blickfang**. [[lkb 106–107]]
-- Im schulischen Bereich kann die **Große Brennnessel** (Urtica dioica) für die Fasergewinnung verwendet werden. Aus einer besonderen Zuchtform, der **Fasernessel**, wird noch heute Nesselgewebe hergestellt. [[mat 4.27]]
+- Im schulischen Bereich kann die **Große Brennnessel** (Urtica dioica) für die Fasergewinnung verwendet werden. Aus einer besonderen Zuchtform, der **Fasernessel**, wird noch heute Nesselgewebe hergestellt. [[lkb 107]] [[mat 4.27]]
 
 **Bastfasern** muss man nach der Ernte vom inneren Stängel und von der äußeren Schale trennen. Dieser **Aufschluss** geschieht mechanisch, chemisch, biologisch oder mit Dampf. Bei der **Wasserröste** und der **Tauröste** wirken Mikroorganismen und Feuchtigkeit auf die Stängel ein und entfernen die Pektine und Hemicellulosen, die die Faserbündel umgeben. [[ubafaser 65–66]]
 - **Leinen** aus Flachs wirkt kühlend, ist wenig anfällig gegen Schmutz und Bakterien, aber wenig scheuerfest. Der Anbau braucht weniger Wasser und Dünger als der von Baumwolle, die Verarbeitung dagegen viel Energie. [[ubaklh 23]]
@@ -138,7 +138,7 @@ Stängel trocknen, in Sodalösung kochen, Rinde vom Holzteil trennen, mit Natron
 ### Fasern
 - die Faserpflanze: Die meisten heute genutzten Faserpflanzen wie Baumwolle können bei uns nicht angebaut werden [[lkb 106]]
 - der Saat-Lein: hat in letzter Zeit wieder an Bedeutung gewonnen; schwierig zu verarbeiten, im Schulgarten in erster Linie Blickfang [[lkb 106–107]] {bild: schulgarten/faerbe/saat-lein-blueten.webp}
-- die Fasernessel: besondere Zuchtform der Großen Brennnessel, aus der noch heute Nesselgewebe hergestellt wird [[mat 4.27]]
+- die Fasernessel: besondere Zuchtform der Großen Brennnessel, aus der noch heute Nesselgewebe hergestellt wird [[lkb 107]]
 ### Öl
 - die Ölpflanze: Samen oder Früchte werden zur Ölproduktion verwendet, z. B. Saat-Lein, Sonnenblume, Raps, Saflor, Walnuss und Olive [[lkb 107]]
 - die Ölgewinnung: in der Regel sehr aufwändig, erfordert hochwertige Pressen; 5 kg Sonnenblumenkerne ergeben höchstens einen Liter Öl [[lkb 107]]

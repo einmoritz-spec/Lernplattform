@@ -91,7 +91,7 @@ Für den Unterricht helfen die drei Grundsätze des **Beutelsbacher Konsenses** 
 ## Typische Fehler
 - „Nachhaltigkeit ist nur Umweltschutz.“ Wirtschaft und Gerechtigkeit gehören ebenso dazu. [[wulfzi20 36]]
 - Die 17 Ziele werden einzeln abgearbeitet. Sie wirken nur zusammen und bedingen einander. [[wulfzi20 37]]
-- Das Vorwissen wird überschätzt oder unterschätzt. Was Kinder etwa über den Klimawandel wissen, ist sehr verschieden und stammt oft aus Medien und Gesprächen mit den Eltern. [[adaerde18 218–219]]
+- Das Vorwissen wird überschätzt oder unterschätzt. Was Kinder etwa über den Klimawandel wissen, ist sehr verschieden und stammt oft aus Medien und Gesprächen mit den Eltern. [[adaerde18 219]]
 
 ## Bilder
 ![Eine Erde, für die viele sorgen](sachunterricht/nachhaltigkeit.svg)
