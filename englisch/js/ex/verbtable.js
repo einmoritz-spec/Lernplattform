@@ -5,7 +5,7 @@ import { makeCard } from './card.js';
 
 // {title, verbs:[{base, past, pp, de}]}  – "was/were" bedeutet: beide Formen sind richtig
 export function verbtable(set, ctx){
-  const alts = s => s.replace(/[()]/g, '').split('/').concat(s.includes('(') ? [s.replace(/\(.*?\)/g, '')] : []);
+  const alts = s => [s].concat(s.replace(/[()]/g, '').split('/'), s.includes('(') ? [s.replace(/\(.*?\)/g, '')] : []);
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
       let c = 0;
@@ -28,8 +28,9 @@ export function verbtable(set, ctx){
     },
     reset(){ card.body.querySelectorAll('input').forEach(i => { i.value = ''; i.classList.remove('ok', 'bad'); }); }
   });
-  card.body.innerHTML = `<table class="table"><thead><tr><th>Grundform</th><th>Simple Past</th><th>Past Participle</th><th>Deutsch</th></tr></thead>
-    <tbody>${set.verbs.map(v => `<tr><td>${esc(v.base)}</td>
+  // am Handy steht die Bedeutung klein unter der Grundform, die Deutsch-Spalte entfällt
+  card.body.innerHTML = `<table class="table vtable"><thead><tr><th>Grundform</th><th>Simple Past</th><th>Past Participle</th><th>Deutsch</th></tr></thead>
+    <tbody>${set.verbs.map(v => `<tr><td>${esc(v.base)}<small class="vb-de" lang="de" data-keep-de>${esc(v.de)}</small></td>
       <td><input class="blank verb-input" autocomplete="off" autocapitalize="off" spellcheck="false"></td>
       <td><input class="blank verb-input" autocomplete="off" autocapitalize="off" spellcheck="false"></td>
       <td style="color:var(--muted)">${esc(v.de)}</td></tr>`).join('')}</tbody></table>`;

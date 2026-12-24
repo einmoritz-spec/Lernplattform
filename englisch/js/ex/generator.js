@@ -1,12 +1,13 @@
 // Satz-Generator: unendlich viele neue Aufgaben (Zeitformen, if-Sätze)
 // {title, mode: "tenses" | "if"}
 // Der Stand (Filter, aktueller Satz, Eingaben, Bilanz) bleibt gespeichert – man kann zwischendurch
-// eine Regel nachlesen und landet beim Zurückkommen wieder beim selben Satz.
+// eine Regel nachlesen (Fenster über der Übung) und landet wieder beim selben Satz.
 import { esc, words } from '../util.js';
 import { store } from '../store.js';
 import { same, splitBlanks } from '../check.js';
 import { note } from '../mistakes.js';
 import { makeCard } from './card.js';
+import { sperre, autoOpen, LEER, ruleLink, ruleClick } from './trainer.js';
 import { tenseTask, ifTask, TENSES, TENSE_IDS, PRESETS, IF_TYPES } from '../gen.js';
 
 const LEVELS = [
@@ -40,7 +41,7 @@ export function generator(set, ctx){
   const saved = store.settings()[KEY] || {};
   const st = {
     f: { ...defaults(mode), ...(saved.f || {}) },
-    open: saved.open ?? true,
+    open: saved.open ?? autoOpen(),
     task: saved.task || null, values: saved.values || [], answered: !!saved.answered,
     ok: saved.ok || 0, all: saved.all || 0, streak: saved.streak || 0, by: saved.by || {}, recent: saved.recent || []
   };
@@ -53,6 +54,7 @@ export function generator(set, ctx){
       <div class="gen-foot"><button class="btn" data-go>Prüfen</button><button class="btn ghost" data-skip>Überspringen</button><span class="gen-tally"></span></div>
     </div>`;
   const $ = s => card.body.querySelector(s);
+  const lock = sperre();
 
   // ---------------------------------------------------------------- Filter
   const chip = (on, attrs, label, title = '') => `<button type="button" class="gf-chip${on ? ' on' : ''}" ${attrs}${title ? ` title="${esc(title)}"` : ''}>${esc(label)}</button>`;
@@ -99,6 +101,7 @@ export function generator(set, ctx){
   }
   function next(){
     st.task = make(); st.values = []; st.answered = false;
+    lock.zu();
     st.recent = [...st.recent, strip(st.task.sentence)].slice(-25);
     save(); drawTask(); stats();
     $('.gen-task input')?.focus({ preventScroll: true });
@@ -115,16 +118,16 @@ export function generator(set, ctx){
     $('.gen-feedback').innerHTML = `<div class="gen-fb ${right ? 'good' : 'bad'}">
       <div class="gen-fb-head">${right ? 'Richtig!' : 'Nicht ganz – so ist es richtig:'}</div>
       ${right ? '' : `<p class="gen-solution">${filled()}</p>`}
-      <div class="gen-why"><b>${esc(t.tense)}</b> – ${esc(t.why)}<a href="#/grammatik/${area}/${t.topic}" class="gen-rule">Regel ansehen</a></div></div>`;
+      <div class="gen-why"><b>${esc(t.tense)}</b> – ${esc(t.why)}${ruleLink(`#/grammatik/${area}/${t.topic}`)}</div></div>`;
     $('[data-go]').textContent = 'Weiter';
     $('[data-skip]').hidden = true;
     return right;
   }
   function check(){
     const inputs = [...card.body.querySelectorAll('.gen-task input')];
-    if(inputs.every(i => !i.value.trim())){ inputs[0]?.focus(); return; }
+    if(inputs.every(i => !i.value.trim())){ $('.gen-feedback').innerHTML = LEER; inputs[0]?.focus(); return; }
     st.values = inputs.map(i => i.value);
-    st.answered = true;
+    st.answered = true; lock.zu();
     const right = showResult();
     st.all++; if(right){ st.ok++; st.streak++; } else st.streak = 0;
     const b = st.by[st.task.tense] || [0, 0]; b[1]++; if(right) b[0]++; st.by[st.task.tense] = b;
@@ -132,16 +135,19 @@ export function generator(set, ctx){
     if(st.ok >= 10) card.done();
     card.result(st.ok, st.all, false);
     save(); stats();
+    $('[data-go]').focus({ preventScroll: true });   // schließt am Handy die Tastatur, „Weiter“ ist sichtbar
   }
   function stats(){
     $('.gen-stats').innerHTML = st.all ? `<b>${st.ok}</b> von ${st.all} richtig${st.streak > 1 ? ` · Serie ${st.streak}` : ''}` : '';
     const weak = Object.entries(st.by).filter(([, [o, a]]) => a >= 2).sort((x, y) => x[1][0] / x[1][1] - y[1][0] / y[1][1]).slice(0, 4);
-    $('.gen-tally').innerHTML = weak.length ? `${weak.map(([n, [o, a]]) => `<span class="${o / a < .6 ? 'low' : ''}">${esc(n)} ${o}/${a}</span>`).join('')}<button type="button" data-reset title="Bilanz zurücksetzen">↺</button>` : '';
+    $('.gen-tally').innerHTML = st.all ? `${weak.map(([n, [o, a]]) => `<span class="${o / a < .6 ? 'low' : ''}">${esc(n)} ${o}/${a}</span>`).join('')}<button type="button" data-reset title="Bilanz zurücksetzen">↺</button>` : '';
   }
 
   // ---------------------------------------------------------------- Ereignisse
   card.body.addEventListener('click', e => {
     const f = st.f; let changed = false;
+    if(ruleClick(e)) return;
+    if(lock.ist() && e.target.closest('[data-go],[data-skip]')) return;
     if(e.target.closest('[data-open]')){ st.open = !st.open; save(); drawFilter(); return; }
     const t = e.target.closest('[data-t]'); if(t){ f.tenses = toggle(f.tenses, t.dataset.t); changed = true; }
     const p = e.target.closest('[data-preset]'); if(p){ f.tenses = [...PRESETS.find(x => x.id === p.dataset.preset).tenses]; changed = true; }
@@ -156,10 +162,11 @@ export function generator(set, ctx){
   });
   card.body.addEventListener('input', e => {
     if(!e.target.matches('.gen-task input')) return;
+    if(!st.answered) $('.gen-feedback').innerHTML = '';
     st.values = [...card.body.querySelectorAll('.gen-task input')].map(i => i.value); save();
   });
   card.body.addEventListener('keydown', e => {
-    if(e.key !== 'Enter' || !e.target.closest('.gen-main')) return;
+    if(e.key !== 'Enter' || !e.target.closest('.gen-main') || e.target.closest('button, a')) return;   // Knöpfe und Links reagieren selbst
     e.preventDefault(); e.stopPropagation();
     const inputs = [...card.body.querySelectorAll('.gen-task input')], i = inputs.indexOf(e.target);
     if(!st.answered && i >= 0 && i < inputs.length - 1) inputs[i + 1].focus();

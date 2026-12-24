@@ -23,7 +23,7 @@ function checker(card, getAlts, onItem){
         const g = inp.dataset.i;
         groups.set(g, (groups.get(g) ?? true) && ok);
       });
-      if(onItem) groups.forEach((ok, i) => {
+      if(onItem && !card.revealed) groups.forEach((ok, i) => {
         const filled = inputs().some(inp => inp.dataset.i === i && inp.value.trim());
         if(filled || ok) onItem(+i, ok);
       });
@@ -68,6 +68,27 @@ export function sentences(set, ctx){
   return card.el;
 }
 
+// Wortkasten: Wort antippen → in die angetippte, sonst in die erste leere Lücke. Benutzte Wörter werden blass.
+function wordbank(card){
+  const bank = card.body.querySelector('.wordbank'), inputs = [...card.body.querySelectorAll('input.blank')];
+  const haken = () => {
+    const rest = inputs.map(i => i.value.trim().toLowerCase());
+    bank.querySelectorAll('.chip').forEach(c => { const k = rest.indexOf(c.textContent.trim().toLowerCase());
+      c.classList.toggle('used', k >= 0); if(k >= 0) rest.splice(k, 1); });
+  };
+  bank.addEventListener('pointerdown', e => e.preventDefault());   // Lücke behält den Fokus
+  bank.addEventListener('click', e => {
+    const c = e.target.closest('.chip'); if(!c || c.classList.contains('used')) return;
+    const dran = inputs.includes(document.activeElement) ? document.activeElement : null;
+    const ziel = dran || inputs.find(i => !i.value.trim()); if(!ziel) return;
+    ziel.value = c.textContent.trim();
+    ziel.dispatchEvent(new Event('input', { bubbles: true }));
+    if(dran) (inputs.slice(inputs.indexOf(dran) + 1).find(i => !i.value.trim()) || dran).focus();
+  });
+  card.body.addEventListener('input', haken);
+  card.el.addEventListener('click', e => { if(e.target.closest('[data-a="reset"]')) haken(); });
+}
+
 // {title, text, blanks:[[…]], words?}
 export function gaptext(set, ctx){
   const handlers = {};
@@ -77,8 +98,9 @@ export function gaptext(set, ctx){
   const width = inputWidth(set.blanks.map(a => a[0]));
   const html = parts.map((p, b) => words(p) + (b < parts.length - 1
     ? `<input class="blank" data-i="${b}" data-b="0" style="width:${width}" autocomplete="off" autocapitalize="off" spellcheck="false">` : '')).join('');
-  card.body.innerHTML = `${set.words ? `<div class="wordbank">${shuffle(set.words).map(w => `<span class="chip">${esc(w)}</span>`).join('')}</div>` : ''}
+  card.body.innerHTML = `${set.words ? `<div class="wordbank">${shuffle(set.words).map(w => `<button type="button" class="chip">${esc(w)}</button>`).join('')}</div>` : ''}
     <div class="gaptext">${html}</div>`;
+  if(set.words) wordbank(card);
   Object.assign(handlers, checker(card, i => set.blanks[i] || []));
   return card.el;
 }

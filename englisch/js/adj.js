@@ -119,6 +119,7 @@ export function forms(a, k){
   if(k === 'lang') return [[`more ${a}`], [`most ${a}`]];
   if(k === 'e') return [[a + 'r'], [a + 'st']];
   if(k === 'dopp') return [[a + a.slice(-1) + 'er'], [a + a.slice(-1) + 'est']];
+  if(a === 'dry') return [['drier', 'dryer'], ['driest', 'dryest']];
   if(k === 'y') return [[a.slice(0, -1) + 'ier'], [a.slice(0, -1) + 'iest']];
   return [[a + 'er'], [a + 'est']];
 }
@@ -137,6 +138,8 @@ function wrong(a, k, which){
     out.add(`${mm} ${a}`);
   }
   out.delete(right);
+  // „more quiet“, „dryer“ … sind gebräuchlich – nicht als falsch anbieten
+  if(a === 'quiet' || a === 'dry'){ out.delete(`${mm} ${a}`); out.delete(a + er); out.add((a === 'dry' ? 'driy' : 'quiett') + er); }
   return [...out];
 }
 export const ADJ = RAW.map(([a, k, de, cmp, sup]) => ({ a, k, de, cmp, sup }));
@@ -144,8 +147,8 @@ export const ADJ = RAW.map(([a, k, de, cmp, sup]) => ({ a, k, de, cmp, sup }));
 const pick = l => l[Math.floor(Math.random() * l.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-const lowFirst = s => s.replace(/^(A|An|The|My|Our|Your|This|That)\b/, m => m.toLowerCase());
-const isAre = s => /^(The Netherlands|Maths|Physics|The Pacific|The Atlantic|Honey|Your face|This sand)$/i.test(s) ? 'is' : /^(I|you|we|they)$/i.test(s) || / and /.test(s) || /s$/.test(s.split(' ').pop()) && !/(ss|us|is)$/.test(s.split(' ').pop()) ? 'are' : 'is';
+const lowFirst = s => s.replace(/^(A|An|The|My|Our|Your|This|That|His|Her|Fruit|Autumn|Football|Health|Honey|Maths)\b/, m => m.toLowerCase());
+const isAre = s => /^(The Netherlands|Maths|Physics|The Pacific|The Atlantic|Honey|Your face|This sand|The Thames|Yours)$/i.test(s) ? 'is' : /^(I|you|we|they)$/i.test(s) || / and /.test(s) || /s$/.test(s.split(' ').pop()) && !/(ss|us|is)$/.test(s.split(' ').pop()) ? 'are' : 'is';
 
 export const TASKS = [
   { id: 'formen', title: 'Formen bilden' },

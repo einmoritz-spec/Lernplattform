@@ -4,12 +4,19 @@ import { load, entryByKey, href } from './data.js';
 import { openOverlay } from './shell.js';
 import { esc, icon } from './util.js';
 
+// Schlüssel eines Fehlers: Frage plus Antworten – „Which sentence is correct?“ gibt es sehr oft.
+// Alte Einträge (Schlüssel nur aus der Frage) werden über ihren Inhalt wiedergefunden.
+export function keyOf(kind, item){
+  return kind + ':' + (item.sentence || item.question) + '|' + JSON.stringify(
+    kind === 'm' ? [...(item.options || [])].sort() : item.blanks || [item.answers]);
+}
+
 // kind: 's' = Lückensatz {sentence, answers|blanks}, 'm' = Multiple Choice {question, options, correctIndex}
 export function note(ctx, kind, item, ok){
   if(!ctx || ctx.noMistakes) return;
-  const k = kind + ':' + (item.sentence || item.question);
-  if(ok) store.removeMistake(k);
-  else {
+  const k = keyOf(kind, item);
+  store.mistakes().filter(m => m.k === k || keyOf(m.f, m.it) === k).forEach(m => store.removeMistake(m.k));
+  if(!ok){
     const clean = kind === 's' ? { sentence: item.sentence, ...(item.blanks ? { blanks: item.blanks } : { answers: item.answers }) }
       : { question: item.question, options: item.options, correctIndex: item.correctIndex };
     store.addMistake({ k, f: kind, it: clean, src: item._src || ctx.src || '' });

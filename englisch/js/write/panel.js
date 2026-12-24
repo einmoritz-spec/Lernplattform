@@ -5,7 +5,7 @@ import { esc, icon, toast } from '../util.js';
 import { checkRules, styleNotes } from './rules.js';
 import { checkOnline } from './lt.js';
 import { notebook } from './notebook.js';
-import { sendLink, shareLink } from './share.js';
+import { sendDialog } from './share.js';
 
 export const CAT_NAMES = { grammatik: 'Grammatik', rechtschreibung: 'Rechtschreibung', wortwahl: 'Wortwahl', zeichen: 'Zeichensetzung', stil: 'Stil', inhalt: 'Inhalt', lob: 'Lob' };
 
@@ -14,7 +14,7 @@ export function markedHtml(text, marks, numbered){
   let html = '', pos = 0;
   [...marks].map((m, i) => ({ ...m, i })).sort((a, b) => a.s - b.s).forEach(m => {
     if(m.s < pos) return;
-    html += esc(text.slice(pos, m.s)) + `<mark class="wm cat-${m.cat}${m.done ? ' done' : ''}" data-i="${m.i}" tabindex="0">${esc(text.slice(m.s, m.e) || ' ')}${numbered ? `<sup>${m.n ?? m.i + 1}</sup>` : ''}</mark>`;
+    html += esc(text.slice(pos, m.s)) + `<mark class="wm cat-${esc(m.cat)}${m.done ? ' done' : ''}" data-i="${m.i}" tabindex="0">${esc(text.slice(m.s, m.e) || ' ')}${numbered ? `<sup>${m.n ?? m.i + 1}</sup>` : ''}</mark>`;
     pos = m.e;
   });
   return html + esc(text.slice(pos));
@@ -27,19 +27,23 @@ export function attachCheck(ta, ctx, opts = {}){
       <button type="button" class="btn small" data-check>${icon('check')} Prüfen</button>
       <button type="button" class="btn ghost small" data-send>${icon('send')} Senden</button>
       <span class="wc-status"></span>${opts.inNotebook ? '' : `<a class="wc-nb" href="#/schreibheft/${encodeURIComponent(ctx.id)}"${notebook.get(ctx.id) ? '' : ' hidden'}>${icon('notebook')} Im Schreibheft</a>`}</div>
+    <small class="wc-privacy">Beim Prüfen wird dein Text an LanguageTool (languagetool.org) geschickt.</small>
     <div class="wc-result" hidden><div class="wc-sum"></div><div class="wc-text"></div><div class="wc-detail" hidden></div><ul class="wc-notes"></ul></div>`;
   (opts.after || ta).after(box);
   const $ = s => box.querySelector(s);
   let found = [], checked = null, run = 0, open = -1;
 
   const status = t => { $('.wc-status').textContent = t || ''; };
+  // online: erst wenn die genaue Prüfung geantwortet hat, darf es grün „Keine Fehler“ heißen
+  let online = false;
+  const showNb = () => { const nb = box.querySelector('.wc-nb'); if(nb) nb.hidden = !notebook.get(ctx.id); };
   const render = notes => {
     const res = $('.wc-result'); res.hidden = false; res.classList.remove('stale');
     const errs = found.filter(f => !f.done);
     const by = {}; errs.forEach(f => by[f.cat] = (by[f.cat] || 0) + 1);
     $('.wc-sum').innerHTML = errs.length
       ? Object.entries(by).map(([c, n]) => `<span class="wc-chip cat-${c}">${n} ${CAT_NAMES[c]}</span>`).join('') + '<span class="wc-hint">Tippe auf eine Markierung</span>'
-      : `<span class="wc-ok">${icon('check')} Keine Fehler gefunden</span>`;
+      : online ? `<span class="wc-ok">${icon('check')} Keine Fehler gefunden</span>` : '<span class="wc-hint">Grundprüfung: nichts gefunden. Lies selbst noch einmal genau.</span>';
     $('.wc-text').innerHTML = markedHtml(checked, found);
     $('.wc-text').hidden = !errs.length;
     if(notes) $('.wc-notes').innerHTML = notes.map(n => `<li class="cat-${n.cat}">${esc(n.text)}</li>`).join('');
@@ -64,17 +68,23 @@ export function attachCheck(ta, ctx, opts = {}){
     const text = ta.value;
     if(!text.trim()){ toast('Schreib zuerst etwas.'); return; }
     const my = ++run;
-    checked = text;
+    checked = text; online = false;
     const st = styleNotes(text);
     found = [...checkRules(text), ...st.marks.filter(m => !checkRules(text).some(f => m.s < f.e && m.e > f.s))];
     render(st.notes);
     status('Genaue Prüfung läuft …');
     notebook.addCheck(ctx, text, found);
-    const nb = box.querySelector('.wc-nb'); if(nb) nb.hidden = false;
-    const online = await checkOnline(text);
-    if(my !== run || ta.value !== text) return;
-    if(online){
-      online.forEach(o => { if(!found.some(f => o.s < f.e && o.e > f.s)) found.push(o); });
+    showNb();
+    const result = await checkOnline(text);
+    if(my !== run) return;
+    if(ta.value !== text){
+      // inzwischen eine Lösung übernommen: die Aufgabe trotzdem werten
+      if(ta.value === checked){ status(''); opts.onCheck?.(found, ta.value); }
+      return;
+    }
+    if(result){
+      online = true;
+      result.forEach(o => { if(!found.some(f => o.s < f.e && o.e > f.s)) found.push(o); });
       found.sort((a, b) => a.s - b.s);
       render();
       notebook.addCheck(ctx, text, found);
@@ -88,8 +98,8 @@ export function attachCheck(ta, ctx, opts = {}){
     if(e.target.closest('[data-send]')){
       if(!ta.value.trim()){ toast('Schreib zuerst etwas.'); return; }
       const entry = notebook.upsert(ctx, ta.value);
-      const nb = box.querySelector('.wc-nb'); if(nb) nb.hidden = false;
-      shareLink(await sendLink(entry), 'Text senden');
+      showNb();
+      sendDialog(entry);
       return;
     }
     const m = e.target.closest('.wm'); if(m){ showDetail(+m.dataset.i === open ? -1 : +m.dataset.i); return; }
@@ -109,6 +119,8 @@ export function attachCheck(ta, ctx, opts = {}){
   });
   box.addEventListener('keydown', e => { const m = e.target.closest('.wm'); if(m && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); m.click(); } });
   ta.addEventListener('input', () => {
+    // schon im Schreibheft: dort immer den neuesten Stand halten
+    if(!opts.inNotebook && notebook.get(ctx.id)) notebook.upsert(ctx, ta.value);
     if(checked == null) return;
     const stale = ta.value !== checked;
     $('.wc-result').classList.toggle('stale', stale);

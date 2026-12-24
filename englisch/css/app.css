@@ -152,6 +152,7 @@ body.side-collapsed .sidebar-open svg{transform:rotate(180deg);width:14px;height
 .blank.ok{border-color:var(--ok);background:var(--ok-bg)}
 .blank.bad{border-color:var(--bad);background:var(--bad-bg)}
 .blank.wide{width:100%;text-align:left;height:40px}
+textarea.blank.wide{height:auto;min-height:40px;padding:7px 10px;line-height:1.4;resize:none;overflow:hidden}
 .solution{display:inline-block;margin-left:4px;font-size:13px;font-weight:700;color:var(--ok);white-space:nowrap}
 .solution::before{content:"→ "}
 textarea.field{width:100%;min-height:120px;padding:12px 14px;border:1px solid var(--line-strong);border-radius:var(--r-sm);background:var(--surface-2);resize:vertical;line-height:1.55}
@@ -310,6 +311,16 @@ textarea.field:focus{outline:none;border-color:var(--navy-700);background:#fff}
 .table tr:hover td{background:var(--surface-2)}
 .table td:first-child{font-weight:700}
 .verb-input{width:100%;min-width:0;text-align:left}
+/* Verbtabellen: am Handy drei gleichmäßige Spalten, die Bedeutung klein unter der Grundform */
+.vb-de{display:none}
+@media (max-width:560px){
+  .vtable{table-layout:fixed;font-size:15px}
+  .vtable tr>:nth-child(4){display:none}
+  .vtable th{padding:8px 4px;font-size:11px;letter-spacing:0;vertical-align:bottom}
+  .vtable td{padding:8px 4px;vertical-align:middle;overflow-wrap:break-word}
+  .vtable .verb-input{margin:0;padding:4px 6px}
+  .vb-de{display:block;font-size:12px;font-weight:400;color:var(--muted);line-height:1.3;hyphens:auto}
+}
 .toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
 .toolbar input[type=search],.toolbar input[type=text]{height:38px;padding:0 12px;border:1px solid var(--line-strong);border-radius:var(--r-sm);background:#fff;min-width:220px}
 
@@ -423,6 +434,11 @@ body.no-sub{--sub:0px}
   .item{font-size:18px;line-height:2.2}
   .side-item{padding-top:12px;padding-bottom:12px}
 }
+/* Abhaken-Knöpfe: unsichtbar größere Tippfläche (mind. 40 px) */
+@media (pointer:coarse){
+  .mark-done::before,.mark-entry::before{content:"";position:absolute;inset:-9px;border-radius:50%}
+  .mark-entry::before{inset:-11px}
+}
 /* Fehler-Erklärung */
 .rule-hint{display:flex;gap:10px;align-items:center;margin-top:12px;padding:10px 14px;border-radius:10px;background:#fff6dc;border:1px solid #f1dc9f;font-size:14px}
 .rule-hint a{font-weight:700;color:var(--navy-800)}
@@ -511,11 +527,14 @@ body.no-sub{--sub:0px}
 .phrases{columns:2;column-gap:28px;padding-left:18px}
 .phrases li{break-inside:avoid;margin:3px 0}
 .chart-src svg{width:100%;height:auto;stroke:none}
+/* Handy: Diagramm in lesbarer Größe, seitlich verschiebbar */
+@media(max-width:600px){.write-grid{grid-template-columns:minmax(0,1fr)}.chart-src{overflow-x:auto}.chart-src svg{min-width:560px}}
 
 .lined{font-size:15px;line-height:1.65}
 .ln{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px}
 .ln > span{font-size:11px;color:var(--faint);text-align:right;padding-top:5px}
 .ln p{margin:0;white-space:nowrap}
+@media (max-width:700px){.ln p{white-space:normal;padding-left:1em;text-indent:-1em}}
 .ln-gap{height:10px}
 .source:has(.lined){overflow-x:auto}
 .guide summary h3 small{font-size:13px;font-weight:400;color:var(--muted);margin-left:8px}
@@ -534,6 +553,14 @@ body.no-sub{--sub:0px}
 .wl-a{font-weight:700;font-size:16.5px}
 .wl-forms{font-size:12.5px;font-weight:500;color:var(--faint);margin-left:8px}
 .wl-b{color:var(--ink-2,#3a4254);font-size:16px}
+.wl-a,.wl-b{min-width:0;overflow-wrap:anywhere}
+/* Handy: Wort und Übersetzung untereinander, Fach-Punkte groß genug zum Antippen */
+@media (max-width:560px){
+  .wl-list li{grid-template-columns:28px minmax(0,1fr) 30px;grid-template-areas:"say a del" ". b b" ". box box";row-gap:2px}
+  .wl-say{grid-area:say}.wl-a{grid-area:a}.wl-del{grid-area:del}.wl-b{grid-area:b}.wl-box{grid-area:box;justify-self:start}
+  .wl-box button{padding:10px 6px}
+  .wl-box b{opacity:1}
+}
 .wl-b.hid{color:transparent;background:var(--surface-2);border-radius:5px;cursor:pointer;user-select:none;box-shadow:inset 0 0 0 1px var(--line)}
 .wl-list li:hover .wl-b.hid{background:#fff}
 .wl-say,.wl-del{position:relative;display:grid;place-items:center;width:26px;height:26px;border:0;background:none;border-radius:6px;color:var(--muted);cursor:pointer;padding:0}
@@ -607,6 +634,8 @@ body.no-sub{--sub:0px}
 .gen-tally .low{color:var(--bad)}
 .gen-tally button{all:unset;cursor:pointer;color:var(--faint);font-size:14px;padding:0 4px}
 .gen-tally button:hover{color:var(--ink)}
+.gen-stats button{all:unset;cursor:pointer;color:var(--faint);padding:0 6px;margin-left:6px}
+.gen-stats button:hover{color:var(--ink)}
 @media (max-width:760px){.gf-row{grid-template-columns:1fr}.gf-groups{grid-template-columns:1fr}.gf-presets,.gf-note{grid-column:1}}
 /* Vokabeltest */
 .vt-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
@@ -982,7 +1011,13 @@ body.side-rail .sidebar-open{display:none !important}
 .mbtn.sel{border-color:var(--navy-800);background:#fff;box-shadow:0 0 0 3px rgba(27,43,79,.14);font-weight:700}
 .mbtn.done{--c:var(--ok);border-color:var(--c);background:color-mix(in srgb,var(--c) 9%,#fff);color:color-mix(in srgb,var(--c) 85%,#000);font-weight:700;cursor:default;box-shadow:none}
 .mbtn.bad{border-color:var(--bad);background:var(--bad-bg);animation:shake .35s}
-@media (max-width:700px){.match{grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr)}}
+@media (max-width:700px){.match{grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr)}
+  .mbtn{overflow-wrap:break-word;hyphens:auto;min-width:0}
+  .match.long-l,.match.long-r{column-gap:4px;grid-template-columns:minmax(0,1.6fr) 16px minmax(0,1fr)}
+  .match.long-r{grid-template-columns:minmax(0,1fr) 16px minmax(0,1.6fr)}
+  .match.long-l .mbtn,.match.long-r .mbtn{font-size:14.5px;padding:8px}
+  .match.long-l .match-col.r,.match.long-r .match-col.l{position:sticky;top:calc(var(--head) + 6px);align-self:start}
+}
 
 /* ------------------------------------------------------------- Sortieren */
 .sort-pool{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 14px 14px;margin-bottom:16px;border:1.5px dashed var(--line-strong);border-radius:12px;background:var(--surface-2);min-height:60px;transition:border-color .15s,background .15s}
@@ -1082,9 +1117,13 @@ body.side-rail .sidebar-open{display:none !important}
 
 /* Lesetexte: Antworten in der Seitenspalte immer über die volle Breite */
 .text-side .mc-list.single .mc-q .opt{flex:1 1 100%}
-.text-side .mc-list.single .mc-q .opts:has(.opt[data-o="2"]:last-child) .opt:not(.long){flex:1 1 0;min-width:0}
+/* Genau drei Antworten: alle nebeneinander (gleich breit), wenn die längste (--l Zeichen) passt, sonst alle untereinander */
+.mc-q .opts.n3.n3,.ff-opts.n3.n3{display:flex;flex-wrap:wrap}
+.mc-q .opts.n3.n3 > .opt{flex:1 1 calc((var(--l) * 24px + 180px - 100%) * 999);min-width:0;overflow-wrap:anywhere}
+.ff-opts.n3.n3 > .ff-opt{flex:1 1 calc((var(--l) * 25px + 110px - 100%) * 999)}
+@media (hover:none){.mc-q .opts.n3.n3 > .opt{flex-basis:calc((var(--l) * 28px + 90px - 100%) * 999);justify-content:center}}
 /* Lückentext aus einem Lesetext: Absätze bleiben erhalten */
-#lueckentext .gaptext{white-space:pre-line;line-height:2.1}
+#lueckentext .gaptext,#hoerluecken .gaptext{white-space:pre-line;line-height:2.1}
 
 /* Reihenfolge herstellen (Absätze ordnen) */
 .seq{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:none}
@@ -1250,7 +1289,7 @@ body.home .tabs{visibility:hidden}
 /* Aufgabenformate auf allen Bildschirmen: eine Zeile mit dem aktiven Format, Pfeil klappt alle untereinander auf */
 .fmt-bar{display:flex;flex-wrap:nowrap;margin:0 0 14px;border-radius:12px}
 .fmt,.fmt.learn,.fmt-bar.many .fmt{display:none;flex:1 1 auto;min-width:0;padding:9px 12px;gap:10px;box-shadow:none;background:#fff}
-.fmt.active{display:flex}
+.fmt.active,.fmt-bar.many .fmt.active{display:flex}
 .fmt.active::after,.fmt-p{display:none}
 .fmt-t{flex-direction:row;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden;font-size:15px}
 .fmt-t small{margin:0;font-size:12px}
@@ -1306,6 +1345,10 @@ body.home .tabs{visibility:hidden}
 .wc{margin-top:10px}
 .wc-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .wc-status{font-size:13px;color:var(--muted)}
+.wc-privacy{display:block;margin-top:6px;font-size:12px;color:var(--faint)}
+.share-info{margin:0 0 12px;font-size:14px;color:var(--muted)}
+.share-name{display:block;margin-bottom:12px;font-size:13.5px;font-weight:700}
+.share-name input{display:block;width:100%;margin-top:4px;font-weight:400}
 .wc-result{margin-top:12px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);transition:opacity .2s}
 .wc-result.stale{opacity:.5}
 .wc-sum{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
@@ -1546,7 +1589,7 @@ a.nb-chip:hover{background:#f8d9d2}
 .sp-n.bad{color:var(--bad)}
 .sp-n.streak{color:#b7791f;background:#fff6dc;border-color:#f1dc9f}
 .sp-tag{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-bottom:2px}
-.sp-q{font-family:var(--display);font-size:30px;font-weight:700;line-height:1.2;margin:0 0 16px;white-space:nowrap}
+.sp-q{font-family:var(--display);font-size:30px;font-weight:700;line-height:1.2;margin:0 0 16px}
 .sp-q.small{font-size:20px}
 .sp-row{display:flex;gap:8px;max-width:520px}
 .sp-row .blank.wide{flex:1;height:48px;font-size:19px;margin:0}
@@ -1987,7 +2030,7 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 /* ------------------------------------------------------------- Bildschirmtastatur (gemeinsam/tastatur.js)
    Beim Tippen weicht am Handy die Reiterleiste; wenn die Höhe knapp ist (Querformat), auch Kopfzeile und Unterleiste.
    Dialoge (Suche, Wortliste …) enden über der Tastatur. */
-@media (max-width:700px){ html.lpt-offen .tabs{transform:translateY(100%)} body .lpt-chip{bottom:calc(var(--nav) + 12px + env(safe-area-inset-bottom))} }
+@media (max-width:700px){ html.lpt-offen .tabs{transform:translateY(100%);visibility:hidden} body .lpt-chip{bottom:calc(var(--nav) + 12px + env(safe-area-inset-bottom))} }
 html.lpt-eng .topbar{transform:translateY(-100%)}
 @media (min-width:701px){ html.lpt-eng .subbar{transform:translateY(calc(-1 * (var(--top) + var(--sub))))} }
 html.lpt-offen .overlay{bottom:var(--lpt-h,0px);padding-top:max(12px,3vh);padding-bottom:12px}
@@ -2006,3 +2049,44 @@ html.lpt-offen .overlay .dialog{max-height:100%}
 @media (pointer:coarse){.gloss-x{width:1em;height:1em}}
 .gloss.ohne-klammer::before{content:"· " attr(data-de)}
 .gloss.ohne-klammer::after{content:none}
+
+/* Rahmen: Rückfragen, Klassenfrage, Prüfungsleiste */
+.dialog.frage{width:min(420px,100%)}
+.dialog.frage p{margin:0 0 16px;font-weight:700}
+.frage-knoepfe{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.klassenfrage p{margin:0 0 8px;font-weight:700}
+.klassenfrage>div{display:flex;flex-wrap:wrap;gap:6px}
+.klassenfrage button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line-strong);background:#fff;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.klassenfrage button:hover{border-color:var(--navy-800)}
+.hero .klassenfrage{margin-top:24px}
+.hero .klassenfrage button{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff}
+.hero .klassenfrage button:hover{background:var(--accent);border-color:var(--accent);color:var(--navy-900)}
+@media (max-width:420px){ .klassenfrage>div{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px} .klassenfrage button{width:auto} }
+.exam-frage{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.exam-um{color:var(--bad)}
+.exam-bar .btn[hidden]{display:none}
+html.lpt-eng .exam-bar{top:0}
+@media (max-height:500px){ .exam-bar{padding:3px 0;gap:10px} .exam-bar .time{font-size:17px} }
+@media (max-width:700px){ body.side-rail .sidebar{display:none !important} }
+
+/* Handy: Abhak-Knopf bleibt beim letzten Wort der Überschrift (absolut an seiner Stelle, die Überschrift hält den Platz frei) */
+@media (max-width:600px){
+  .page-head h1:has(> .mark-entry){padding-right:32px}
+  .page-head h1 > .mark-entry{position:absolute;margin:.2em 0 0 8px}
+}
+/* Fehler finden am Handy: Korrekturfeld unter den Satz */
+@media (max-width:600px){.spot-row{grid-template-columns:22px minmax(0,1fr);gap:6px 10px}.spot-fix{grid-column:2}}
+/* Wortkasten zum Antippen */
+button.chip{font-family:inherit;color:inherit;cursor:pointer}
+button.chip.used{cursor:default}
+/* Sortieren am Handy: die Körbe als Leiste unten, solange ein Eintrag ausgewählt ist */
+.sort-bar{display:none}
+@media (max-width:700px){
+  .sort-bar{display:flex;flex-wrap:wrap;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line-strong);box-shadow:0 -8px 24px -12px rgba(15,27,51,.35)}
+  body:not(.nav-away) .sort-bar{bottom:calc(var(--nav,0px) + env(safe-area-inset-bottom,0px));padding-bottom:10px}
+  .sort-bar button{flex:1 1 40%;min-height:44px;border:1.5px solid var(--line-strong);border-radius:10px;background:#fff;font:700 15px var(--font);color:var(--ink);cursor:pointer}
+}
+/* Reihenfolge: Pfeile am Touchgerät groß genug */
+@media (pointer:coarse){.seq-mv{flex-direction:row;gap:6px}.seq-mv button{width:40px;height:40px}}
+/* Handy quer: während der Prüfung ohne Unterleiste, sonst bleibt kaum Platz für die Aufgaben */
+@media (max-height:500px) and (min-width:701px){ body:has(.exam-bar[data-run]){--sub:0px} body:has(.exam-bar[data-run]) .subbar{display:none} }

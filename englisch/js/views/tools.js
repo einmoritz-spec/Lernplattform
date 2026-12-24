@@ -1,5 +1,5 @@
 // Werkzeuge aus der Kopfzeile: Wortliste, Karteikarten, Fortschritt
-import { dateLocale } from '../i18n.js';
+import { dateLocale, trText } from '../i18n.js';
 import { el, esc, icon, shuffle, tts, toast } from '../util.js';
 import { manifest, entries, load, href, entryByKey } from '../data.js';
 import { store } from '../store.js';
@@ -10,6 +10,7 @@ import { renderSet } from '../ex/index.js';
 import { vocabTest } from '../ex/vocabtest.js';
 import { formsTest } from '../ex/formstest.js';
 import { dayDone, streak } from './daily.js';
+import { keyOf } from '../mistakes.js';
 
 // ------------------------------------------------------------------ Wortliste
 export function wordListView(main){
@@ -30,6 +31,7 @@ export function wordListView(main){
     </div><div data-list></div></section>`);
   main.append(card);
   let hide = true;   // Übersetzung standardmäßig verdeckt – antippen deckt einzeln auf
+  const offen = new Set();   // einzeln Aufgedecktes bleibt beim Neuzeichnen offen
   const deFirst = () => store.settings().wlDir === 'de';
   // Fach 1–5: Klick auf einen Punkt setzt das Fach direkt
   const dots = (n, en) => `<span class="wl-box" data-word="${esc(en)}" aria-label="Fach ${n} von 5">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-box="${i}" class="${i <= n ? 'on' : ''}" title="Fach ${i}"></button>`).join('')}<b>${n}</b></span>`;
@@ -52,7 +54,7 @@ export function wordListView(main){
         const a = rev ? w.de : w.en, b = rev ? w.en : w.de;
         return `<li><button class="wl-say" data-say="${esc(w.en)}" data-tip="Vorlesen">${icon('speaker')}</button>
           <span class="wl-a${rev ? '' : ' en'}">${rev ? esc(a) : enHtml(w)}</span>
-          <span class="wl-b${hide ? ' hid' : ''}${rev ? ' en' : ''}" ${hide ? 'data-reveal' : ''}>${rev ? enHtml(w) : esc(b)}</span>
+          <span class="wl-b${hide && !offen.has(w.en) ? ' hid' : ''}${rev ? ' en' : ''}" ${hide ? `data-reveal="${esc(w.en)}"` : ''}>${rev ? enHtml(w) : esc(b)}</span>
           ${dots(store.box(w.en), w.en)}
           <button class="wl-del" data-del="${esc(w.en)}" data-tip="Entfernen">${icon('x')}</button></li>`;
       }).join('')}</ul>`
@@ -73,16 +75,17 @@ export function wordListView(main){
     if(bx){ const wrap = bx.closest('.wl-box'), n = +bx.dataset.box; store.setBox(wrap.dataset.word, n);
       wrap.querySelectorAll('[data-box]').forEach(b => b.classList.toggle('on', +b.dataset.box <= n)); wrap.querySelector('b').textContent = n; wrap.setAttribute('aria-label', `Fach ${n} von 5`); }
     const s = e.target.closest('[data-say]'); if(s) tts.speak(s.dataset.say, 0.9);
-    const r = e.target.closest('[data-reveal]'); if(r){ r.classList.toggle('hid'); }
-    if(e.target.closest('[data-hide]')){ hide = !hide; draw(); }
-    if(e.target.closest('[data-dir]')){ store.set('wlDir', deFirst() ? 'en' : 'de'); draw(); }
-    if(e.target.closest('[data-clear]') && store.words().length && confirm('Wirklich alle Wörter löschen?')){ store.clearWords(); draw(); }
+    const r = e.target.closest('[data-reveal]'); if(r){ r.classList.toggle('hid') ? offen.delete(r.dataset.reveal) : offen.add(r.dataset.reveal); }
+    if(e.target.closest('[data-hide]')){ hide = !hide; offen.clear(); draw(); }
+    if(e.target.closest('[data-dir]')){ store.set('wlDir', deFirst() ? 'en' : 'de'); offen.clear(); draw(); }
+    if(e.target.closest('[data-clear]') && store.words().length && confirm(trText('Wirklich alle Wörter löschen?'))){ store.clearWords(); draw(); }
     if(e.target.closest('[data-csv]')){
       const rows = [['Englisch', 'Deutsch', 'Simple Past', 'Past Participle'], ...store.words().map(w => [w.en, w.de, w.forms?.past || '', w.forms?.pp || ''])];
       const csv = rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(';')).join('\n');
       const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + csv], { type: 'text/csv' })); a.download = 'wortliste.csv'; a.click();
     }
   });
+  en.addEventListener('keydown', e => { if(e.key === 'Enter') de.focus(); });
   de.addEventListener('keydown', e => { if(e.key === 'Enter') card.querySelector('[data-add]').click(); });
   // beim Überfahren zeigt die Zahl das Fach, das ein Klick setzen würde
   card.addEventListener('mouseover', e => { const bx = e.target.closest('[data-box]'); if(bx) bx.parentElement.querySelector('b').textContent = bx.dataset.box; });
@@ -177,7 +180,10 @@ export function vocabTestView(main){
   main.innerHTML = pageHead({ title: 'Vokabeltest', meta: 'Aus deiner Wortliste' });
   const words = store.words();
   if(!words.length){ main.append(el(`<section class="card"><p class="empty">Deine Wortliste ist noch leer.</p></section>`)); return; }
-  main.append(vocabTest(words, { title: `${words.length} Wörter`, leitner: true }));
+  const test = vocabTest(words, { title: `${words.length} ${words.length === 1 ? 'Wort' : 'Wörter'}`, leitner: true });
+  main.append(test);
+  // erst jetzt im Dokument; am Handy nicht, sonst klappt sofort die Tastatur auf
+  if(matchMedia('(pointer:fine)').matches) test.querySelector('.vt-in').focus({ preventScroll: true });
 }
 
 // ------------------------------------------------------------------ Unregelmäßige Formen der Verben aus der Wortliste üben
@@ -239,6 +245,7 @@ export async function flashcardsView(main, unitPath){
   const keys = e => {
     if(!card.isConnected){ document.removeEventListener('keydown', keys); return; }
     if(e.target.matches('input,textarea')) return;
+    if(e.key === ' ' && e.target.closest?.('button,a')) return;   // Leertaste drückt den Knopf
     if(e.key === ' '){ e.preventDefault(); flip(); }
     if(!card.querySelector('.flash-actions')?.hidden){ if(e.key === '1') answer(false); if(e.key === '2') answer(true); }
   };
@@ -306,7 +313,7 @@ export function mistakesView(entry, main){
     main.append(el(`<section class="card"><p style="margin:0">Keine offenen Fehler. Alles, was du in Übungen falsch beantwortest, landet hier zum Wiederholen.</p></section>`));
     return;
   }
-  const onItem = (it, ok) => { if(ok) store.removeMistake((it.sentence ? 's:' + it.sentence : 'm:' + it.question)); };
+  const onItem = (it, ok) => { if(ok){ const k = keyOf(it.sentence ? 's' : 'm', it); list.filter(m => keyOf(m.f, m.it) === k).forEach(m => store.removeMistake(m.k)); } };
   if(sents.length){
     const pick = shuffle(sents).slice(0, 10);
     main.append(renderSet('sentences', { items: pick.map(m => ({ ...m.it, _src: m.src })) }, { thema: true, title: `Lückensätze (${Math.min(10, sents.length)} von ${sents.length})`, noMistakes: true, onItem }));
@@ -316,7 +323,9 @@ export function mistakesView(entry, main){
     main.append(renderSet('mc', { items: pick.map(m => ({ ...m.it, _src: m.src })) }, { thema: true, title: `Multiple Choice (${Math.min(10, mcs.length)} von ${mcs.length})`, noMistakes: true, onItem }));
   }
   const bar = el(`<div style="display:flex;gap:10px"><button class="btn" data-next>${icon('reset')} Neue Runde</button><button class="btn ghost" data-clear>${icon('trash')} Liste leeren</button></div>`);
-  bar.querySelector('[data-next]').onclick = () => { mistakesView(entry, main); window.scrollTo(0, 0); };
-  bar.querySelector('[data-clear]').onclick = () => { if(confirm('Alle gemerkten Fehler löschen?')){ store.clearMistakes(); mistakesView(entry, main); } };
+  // über den Router neu zeichnen, damit Zurück-Knopf und Zähler stimmen
+  const neu = () => { window.dispatchEvent(new HashChangeEvent('hashchange')); window.scrollTo(0, 0); };
+  bar.querySelector('[data-next]').onclick = neu;
+  bar.querySelector('[data-clear]').onclick = () => { if(confirm(trText('Alle gemerkten Fehler löschen?'))){ store.clearMistakes(); neu(); } };
   main.append(bar);
 }

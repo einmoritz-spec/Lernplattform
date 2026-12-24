@@ -1,5 +1,5 @@
 // Rahmen der App: Kopfzeile, Unterleiste, Seitenleiste, Tastenkürzel, Suche, Einstellungen, Übersetzungs-Popup
-import { $, $$, esc, icon, gradeLabel, toast, tts } from './util.js';
+import { $, $$, el, esc, icon, gradeLabel, toast, tts } from './util.js';
 import { manifest, entries, load, href } from './data.js';
 import { store } from './store.js';
 import { translate, translateIn } from './dictionary.js';
@@ -132,6 +132,7 @@ function step(list, current, dir){
   return list[Math.max(0, Math.min(list.length - 1, (i < 0 ? (dir > 0 ? -1 : list.length) : i) + dir))];
 }
 function onKey(e){
+  if(e.key === 'Tab'){ haltFokus(e); return; }
   if((e.key === '<' || e.key === '>') && !typing(e) && !e.ctrlKey && !e.metaKey && !e.altKey && document.querySelector('.side-collapse')){
     e.preventDefault(); store.set('sideCollapsed', !store.settings().sideCollapsed); applyCollapse(); return;
   }
@@ -150,8 +151,10 @@ function onKey(e){
     return;
   }
   if(typing(e) || e.altKey || e.metaKey) return;
-  if(!$('#overlay').hidden) return;
+  if(!$('#overlay').hidden || $('.top-menu')) return;
   const k = e.key;
+  // während einer Prüfung nicht aus Versehen mit den Pfeilen wegspringen
+  if(k.startsWith('Arrow') && document.querySelector('.exam-bar[data-run]')) return;
   if(e.ctrlKey && (k === 'ArrowLeft' || k === 'ArrowRight')){
     const ids = manifest.tabs.map(t => t.id);
     const next = step(ids, nav.tab, k === 'ArrowRight' ? 1 : -1);
@@ -181,12 +184,73 @@ function onKey(e){
 }
 
 // ------------------------------------------------------------------ Overlay
+const FOKUS = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea';
+let davor = null, antwort = null, klasseOffen = null;
+function antworte(ja){ const a = antwort; antwort = null; a?.(ja); }
 export function openOverlay(html){
   const o = $('#overlay');
+  antworte(false);
+  if(o.hidden) davor = document.activeElement;
   o.innerHTML = html; o.hidden = false;
+  o.querySelector(FOKUS)?.focus({ preventScroll: true });
   return o.firstElementChild;
 }
-export function closeOverlay(){ const o = $('#overlay'); o.hidden = true; o.innerHTML = ''; }
+export function closeOverlay(){
+  const o = $('#overlay');
+  if(o.hidden) return;
+  o.hidden = true; o.innerHTML = '';
+  if(davor?.isConnected && davor !== document.body) davor.focus({ preventScroll: true });
+  davor = null;
+  antworte(false);
+  // Klasse in den Einstellungen geändert: wirkt erst jetzt
+  const h = klasseOffen; klasseOffen = null;
+  if(h !== null && h === location.hash) klasseNeu();
+}
+// Tab bleibt im offenen Fenster bzw. Menü
+function haltFokus(e){
+  const box = !$('#overlay').hidden ? $('#overlay') : $('.top-menu');
+  if(!box) return;
+  const f = $$(FOKUS, box).filter(x => x.getClientRects().length);
+  if(!f.length) return;
+  const i = f.indexOf(document.activeElement);
+  if(e.shiftKey ? i <= 0 : i < 0 || i === f.length - 1){ e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); }
+}
+// Rückfrage im Stil der App (statt confirm()): true nur bei Tipp auf „ja“
+export function fragen(text, ja = 'Ja', nein = 'Abbrechen'){
+  return new Promise(res => {
+    const box = openOverlay(`<div class="dialog frage" role="alertdialog" aria-label="Rückfrage"><div class="dialog-body pad">
+      <p>${esc(text)}</p><div class="frage-knoepfe"><button class="btn ghost" data-nein>${esc(nein)}</button><button class="btn red" data-ja>${esc(ja)}</button></div></div></div>`);
+    antwort = res;
+    const auf = Date.now();
+    box.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if(!b || Date.now() - auf < 350) return;
+      antworte(b.hasAttribute('data-ja')); closeOverlay();
+    });
+  });
+}
+
+// ------------------------------------------------------------------ Klasse wählen
+// Seite an die neue Klasse anpassen – aber nie, wenn dort schon etwas eingetragen oder angetippt ist
+function klasseNeu(){
+  const m = $('#main');
+  if(m.dataset.benutzt || m.querySelector('.opt.sel, .exam-bar[data-run]') || $$('input.blank, textarea', m).some(x => x.value.trim())) return;
+  window.dispatchEvent(new HashChangeEvent('hashchange'));
+}
+const benutzt = e => { const m = e.target.closest?.('#main'); if(m && (e.type === 'input' || e.target.closest('.card button, .opt, [draggable="true"]'))) m.dataset.benutzt = '1'; };
+document.addEventListener('input', benutzt, true);
+document.addEventListener('click', benutzt, true);
+// „In welcher Klasse bist du?“ (Startseite und Tagesmix, solange keine gewählt ist)
+export function klassenWahl(){
+  const box = el(`<div class="klassenfrage"><p>In welcher Klasse bist du?</p>
+    <div>${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<button type="button" data-k="${k}" aria-label="Klasse ${k}">${k}</button>`).join('')}</div></div>`);
+  box.addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if(!b) return;
+    store.set('klasse', +b.dataset.k); showKlasse();
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+  });
+  return box;
+}
 
 // ------------------------------------------------------------------ Suche
 let index = null;
@@ -287,12 +351,13 @@ function openSettings(){
     if(e.target.closest('[data-sichern]')){ closeOverlay(); window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec', nurFach: true }); }
     if(e.target.closest('[data-transfer]')) openTransfer();
     if(e.target.closest('[data-teilen]')){ closeOverlay(); window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }); }
-    if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
+    if(e.target.closest('[data-reset]')) fragen('Wirklich den gesamten Fortschritt löschen?', 'Löschen', 'Abbrechen')
+      .then(ja => { if(ja){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); } });
   });
   // Sprache wechseln: neu laden, damit Inhalte und Oberfläche einheitlich in der neuen Sprache kommen
   box.querySelector('[data-lang]').addEventListener('change', e => { store.set('lang', e.target.value); location.reload(); });
   box.querySelector('[data-voice]').addEventListener('change', e => { store.set('voice', e.target.value); tts.resetVoices(); });
-  box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); showKlasse(); window.dispatchEvent(new HashChangeEvent('hashchange')); });
+  box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); showKlasse(); klasseOffen = location.hash; });
   box.querySelector('[data-rate]').addEventListener('change', e => store.set('rate', +e.target.value));
   tastaturSchalter(box);
 }
@@ -488,7 +553,11 @@ const MENU = [
   { act: 'teilen', icon: 'share', title: 'Teilen' },
   { act: 'sichern', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>', title: 'Sichern & Laden' }
 ];
-function closeMenu(){ $('.top-menu')?.remove(); $('.tool-menu')?.setAttribute('aria-expanded', 'false'); }
+function closeMenu(){
+  const m = $('.top-menu'), drin = m?.contains(document.activeElement);
+  m?.remove(); $('.tool-menu')?.setAttribute('aria-expanded', 'false');
+  if(drin) $('.tool-menu')?.focus({ preventScroll: true });
+}
 function openMenu(){
   if($('.top-menu')){ closeMenu(); return; }
   const k = store.settings().klasse, btn = $('.tool-menu'), r = btn.getBoundingClientRect();
@@ -503,13 +572,14 @@ function openMenu(){
   m.style.top = (r.bottom + 8) + 'px'; m.style.right = Math.max(8, document.documentElement.clientWidth - r.right) + 'px';
   m.addEventListener('click', e => {
     const b = e.target.closest('[data-k]');
-    if(b){ store.set('klasse', store.settings().klasse === +b.dataset.k ? null : +b.dataset.k); showKlasse(); closeMenu(); window.dispatchEvent(new HashChangeEvent('hashchange')); return; }
+    if(b){ store.set('klasse', store.settings().klasse === +b.dataset.k ? null : +b.dataset.k); showKlasse(); closeMenu(); klasseNeu(); return; }
     const a = e.target.closest('[data-act]');
     if(a){ closeMenu(); const w = a.dataset.act; if(w === 'zettel'){ setTimeout(() => window.Zettel?.start()); return; } if(w === 'zettelListe'){ setTimeout(() => window.Zettel?.sammlung()); return; } w === 'search' ? openSearch() : w === 'teilen' ? window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : w === 'sichern' ? window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : openSettings(); return; }
     if(e.target.closest('a')) closeMenu();
   });
   document.body.append(m);
   btn.setAttribute('aria-expanded', 'true');
+  m.querySelector('.tm-item').focus({ preventScroll: true });
 }
 
 // ------------------------------------------------------------------ Start

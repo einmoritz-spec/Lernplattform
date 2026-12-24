@@ -59,7 +59,7 @@ export async function vocabView(entry, main){
       else tts.speak(c.dataset.en.replace(/\(.*?\)/g, ''));
     }
   });
-  const m = renderSet('match', { pairs: data.words.map(w => ({ left: w.en, right: w.de })) }, { id, anchor: 'zuordnen', title: 'Zuordnen', labels: ['Englisch', 'Deutsch'], vokabel: true });
+  const m = renderSet('match', { pairs: data.words.map(w => ({ left: w.en, right: w.de })) }, { id, anchor: 'zuordnen', title: 'Zuordnen', labels: ['Englisch', 'Deutsch'], vokabel: true, runden: 8 });
   main.append(m);
   if(hasEx){
     // Lückensätze: das Wort in [Klammern] wird zur Lücke, die deutsche Bedeutung ist der Hinweis
@@ -75,40 +75,61 @@ export async function vocabView(entry, main){
 // ------------------------------------------------------------------ Lese- und Hörtexte
 // Hör-Lückentext: aus dem Hörtext werden inhaltlich wichtige Wörter herausgenommen (immer dieselben)
 const STOP = new Set('about after again always because before being between could didn every first going great little maybe might never other people really should something still their there these thing things think those through today together tomorrow usually where which while would years yesterday'.split(' '));
+// Zeile für Zeile: Sprecher („Mr Hughes: “) und Absätze bleiben stehen und werden nie zur Lücke
+const SPRECHER = /^([A-Z][\w'’.]*(?: [A-Z][\w'’.]*){0,2}:\s+)?(.*)$/;
 export function makeCloze(text, n = 10){
-  const sents = text.replace(/\n+/g, ' ').replace(/\b[A-Z][a-z]+:\s/g, '').split(/(?<=[.!?])\s+/);
-  const step = Math.max(1, Math.floor(sents.length / n));
+  const lines = text.split(/\n+/).map(l => l.trim()).filter(Boolean).map(l => {
+    const [, who = '', body] = l.match(SPRECHER);
+    return { who, sents: body.split(/(?<=[.!?])\s+/) };
+  });
+  const step = Math.max(1, Math.floor(lines.reduce((a, l) => a + l.sents.length, 0) / n));
   const blanks = [];
-  const out = sents.map((s, i) => {
-    if(i % step || blanks.length >= n) return s;
+  let i = 0;
+  const gap = s => {
+    if(i++ % step || blanks.length >= n) return s;
     // längstes passendes Wort im Satz (kein Name, kein Füllwort)
     const cands = [...s.matchAll(/(?<![A-Za-z'’-])([a-z][a-z]{4,})(?![A-Za-z'’-])/g)].filter(m => !STOP.has(m[1]));
     if(!cands.length) return s;
     const m = cands.sort((a, b) => b[1].length - a[1].length)[0];
     blanks.push([m[1]]);
     return s.slice(0, m.index) + '___' + s.slice(m.index + m[1].length);
-  });
-  return { title: 'Hör-Lückentext', text: out.join(' '), blanks };
+  };
+  const out = lines.map(l => l.who + l.sents.map(gap).join(' '));
+  return { title: 'Hör-Lückentext', text: out.join('\n'), blanks };
+}
+
+// Ablenker für den Wortkasten: 2–3 Wörter, die in keine Lücke gehören (nicht im Text), je Text immer dieselben
+const EXTRA = 'kitchen borrow quiet journey weather healthy arrive neighbour expensive forget invite collect island pocket breakfast careful'.split(' ');
+function distractors(text, more = []){
+  const lower = text.toLowerCase(), h = text.length;
+  const free = w => !/\s/.test(w) && !lower.includes(w.toLowerCase());
+  const pool = [...more.filter(free), ...EXTRA.map((_, i) => EXTRA[(i + h) % EXTRA.length]).filter(free)];
+  return [...new Set(pool)].slice(0, 2 + h % 2);
 }
 
 // Lückentext aus dem Text selbst: die Schlüsselwörter (einzelne Wörter) werden beim ersten Vorkommen zur Lücke, mit Wortkasten
-function keywordCloze(data){
+function keywordCloze(data, source){
   const blanks = [], used = [];
-  const text = data.text.replace(/\n\s*\n/g, "\n");
+  const text = source.replace(/\n\s*\n/g, "\n");
   const found = data.keywords.filter(k => !/\s/.test(k.en))
-    .map(k => ({ k: k.en, m: text.match(new RegExp(`(?<![A-Za-z'’-])${k.en}(?![A-Za-z'’-])`)) }))
+    .map(k => {
+      // auch am Satzanfang großgeschrieben finden
+      const q = k.en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), first = k.en[0];
+      const pat = /[a-z]/i.test(first) ? `[${first.toLowerCase()}${first.toUpperCase()}]${q.slice(1)}` : q;
+      return { k: k.en, m: text.match(new RegExp(`(?<![A-Za-z'’-])${pat}(?![A-Za-z'’-])`)) };
+    })
     .filter(x => x.m).sort((a, b) => a.m.index - b.m.index);
   if(found.length < 6) return null;
   let out = '', pos = 0;
-  found.forEach(x => { out += text.slice(pos, x.m.index) + '___'; pos = x.m.index + x.k.length; blanks.push([x.k]); used.push(x.k); });
+  found.forEach(x => { out += text.slice(pos, x.m.index) + '___'; pos = x.m.index + x.m[0].length; blanks.push([x.m[0]]); used.push(x.k); });
   out += text.slice(pos);
-  return { title: 'Lückentext', text: out, blanks, words: used };
+  return { title: 'Lückentext', text: out, blanks, words: [...used, ...distractors(source, data.keywords.map(k => k.en))] };
 }
 
 function autoCloze(text){
   const c = makeCloze(text.replace(/\n\s*\n/g, '\n'), 10);
   if(c.blanks.length < 5) return null;
-  return { title: 'Lückentext', text: c.text, blanks: c.blanks, words: c.blanks.map(b => b[0]) };
+  return { title: 'Lückentext', text: c.text, blanks: c.blanks, words: [...c.blanks.map(b => b[0]), ...distractors(text)] };
 }
 
 // Lückentext zum Mithören nur bei etwa jedem dritten Hörtext (fest je Text, damit er nicht hin und her springt)
@@ -122,7 +143,9 @@ export async function textView(entry, main){
   const id = `${entry.key}/fragen`, idT = `${entry.key}/richtig-falsch`, idL = `${entry.key}/hoerluecken`, idK = `${entry.key}/lueckentext`;
   // Lückentext: aus den Schlüsselwörtern, sonst automatisch. Bei Hörtexten nur ab und zu ein Lückentext zum Mithören
   // (er verrät sonst den Text) – als letzter Reiter, erst sichtbar, wenn man ihn öffnet
-  const cloze = data.listening ? null : (data.keywords && keywordCloze(data)) || autoCloze(data.text);
+  // Tabellen stehen im Fließtext noch einmal am Ende („Timetable, …“) – das gehört nicht in den Lückentext
+  const source = data.clozeText || (/<table/.test(data.html || '') ? data.text.replace(/\s*\bTimetable,[\s\S]*$/, '') : data.text);
+  const cloze = data.listening ? null : (data.keywords && keywordCloze(data, source)) || autoCloze(source);
   const listenCloze = data.listening && withListenCloze(entry) ? makeCloze(data.text) : null;
   setTotals(entry.key, [id, ...(data.trueFalse ? [idT] : []), ...(listenCloze ? [idL] : []), ...(cloze ? [idK] : [])]);
   const subs = [{ title: data.listening ? 'Hören' : 'Text', href: href(entry), anchor: 'text' }, { title: 'Fragen', href: href(entry), anchor: 'fragen', done: store.isDone(id) }];
@@ -150,7 +173,7 @@ export async function textView(entry, main){
       // ein Knopf: Abspielen ↔ Stopp
       const label = on => { pb.innerHTML = on ? `${icon('stop')} Stopp` : `${icon('play')} Abspielen`; pb.classList.toggle('on', on); };
       if(pb.classList.contains('on')){ tts.stop(); label(false); }
-      else { tts.speak(data.text, +textCard.querySelector('[data-rate]').value, () => label(false)); label(true); }
+      else { label(true); tts.speak(data.text, +textCard.querySelector('[data-rate]').value, () => label(false)); if(!tts.ok) label(false); }
     }
     if(e.target.closest('[data-show]')){
       const r = textCard.querySelector('.reading'), zu = r.classList.toggle('hidden-text');
@@ -159,6 +182,7 @@ export async function textView(entry, main){
       b.dataset.tip = zu ? 'Text zeigen' : 'Text verbergen'; b.setAttribute('aria-label', b.dataset.tip); b.classList.toggle('on', !zu);
     }
   });
+  textCard.querySelector('[data-rate]')?.addEventListener('change', e => store.set('rate', +e.target.value));
   const qc = right.appendChild(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true, noMistakes: true }));
   const rc = [qc], rid = [id], rn = ['Fragen'];
   if(data.trueFalse){
@@ -187,7 +211,11 @@ export async function textView(entry, main){
     });
     right.append(kc);
   }
-  if(cloze) left.insertBefore(renderSet('gaptext', cloze, { id: idK, anchor: 'lueckentext', noMistakes: true }), textCard.nextSibling);
+  if(cloze){
+    const cl = renderSet('gaptext', cloze, { id: idK, anchor: 'lueckentext', noMistakes: true });
+    cl.querySelector('.ex-body').insertAdjacentHTML('beforebegin', `<p class="instruction" style="margin:-4px 0 12px">Im Kasten sind mehr Wörter als Lücken.</p>`);
+    left.insertBefore(cl, textCard.nextSibling);
+  }
   if(data.openQuestions?.length){
     const oq = el(`<section class="card" id="vertiefung"><div class="ex-head"><h3>Eigene Meinung</h3></div>
       ${data.openQuestions.map((q, i) => `<div class="open-q"><p>${i + 1}. ${words(q.question)}</p>
@@ -238,9 +266,13 @@ export async function openView(entry, main){
     attachCheck(ta, { id: key, draft: key, title: tasks.length > 1 ? `${data.title} – Aufgabe ${k + 1}` : data.title, task: tasks[k].prompt, href: href(entry) }, { after: ta.nextElementSibling }); });
   const boxes = [...g.querySelectorAll('.checklist input')];
   const score = g.querySelector('.score');
+  // auch halb abgehakte Listen bleiben erhalten
+  const ticks = store.draft(`${entry.key}/check`);
+  boxes.forEach((b, i) => { b.checked = ticks[i] === '1'; });
   if(store.isDone(id)){ boxes.forEach(b => b.checked = true); score.textContent = 'geschafft'; score.className = 'score full'; }
   g.addEventListener('change', e => {
     if(!e.target.matches('.checklist input')) return;
+    store.setDraft(`${entry.key}/check`, boxes.map(b => +b.checked).join(''));
     if(boxes.every(b => b.checked)){ store.markDone(id); score.textContent = 'geschafft'; score.className = 'score full'; toast('Alle Punkte erfüllt – stark!'); }
   });
   g.addEventListener('click', e => { const b = e.target.closest('[data-sample]'); if(b){ const s = b.nextElementSibling; s.hidden = !s.hidden; b.textContent = s.hidden ? 'Musterlösung zeigen' : 'Musterlösung verbergen'; } });
@@ -267,13 +299,16 @@ export async function verbListView(entry, main){
   sidebarFor(entry, null);
   main.innerHTML = pageHead({ title: data.title, meta: `${data.verbs.length} Verben · Grundform – Simple Past – Past Participle` });
   const card = el(`<section class="card"><div class="toolbar"><input type="search" placeholder="Verb oder deutsche Bedeutung suchen …"></div>
-    <table class="table"><thead><tr><th>Grundform</th><th>Simple Past</th><th>Past Participle</th><th>Deutsch</th></tr></thead><tbody></tbody></table></section>`);
+    <table class="table vtable"><thead><tr><th>Grundform</th><th>Simple Past</th><th>Past Participle</th><th>Deutsch</th></tr></thead><tbody></tbody></table></section>`);
   main.append(card);
   const body = card.querySelector('tbody'), q = card.querySelector('input');
   const draw = () => {
     const s = q.value.trim().toLowerCase();
+    // „burnt/burned“ darf am Schrägstrich umbrechen
+    const form = f => esc(f).replace(/\//g, '/<wbr>');
     body.innerHTML = data.verbs.filter(v => !s || Object.values(v).some(x => x.toLowerCase().includes(s))).map(v =>
-      `<tr><td>${esc(v.base)}</td><td>${esc(v.past)}</td><td>${esc(v.pp)}</td><td style="color:var(--muted)">${esc(v.de)}</td></tr>`).join('');
+      `<tr><td>${esc(v.base)}<small class="vb-de" lang="de" data-keep-de>${esc(v.de)}</small></td><td>${form(v.past)}</td><td>${form(v.pp)}</td><td style="color:var(--muted)">${esc(v.de)}</td></tr>`).join('')
+      || '<tr><td colspan="3">Nichts gefunden.</td></tr>';
   };
   q.addEventListener('input', draw); draw();
 }

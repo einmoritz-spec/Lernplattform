@@ -11,8 +11,14 @@ const groups = () => {
   themes().forEach(e => { const k = e.grade ? `Klasse ${e.grade}` : 'Weitere'; (g[k] = g[k] || []).push([e.id, e.title.split(' – ')[0]]); });
   return Object.entries(g).sort((a, b) => (parseInt(a[0].slice(7)) || 99) - (parseInt(b[0].slice(7)) || 99)).map(([label, options]) => ({ label, options }));
 };
-// englische Antworten: „to look after“ → auch „look after“; „/“ trennt Varianten
-const enAlts = en => String(en).split(/\s*\/\s*|\s*;\s*/).flatMap(x => [x, x.replace(/^to /, ''), x.replace(/\s*\(.*?\)\s*/g, ' ').trim()]).filter((x, i, a) => x && a.indexOf(x) === i);
+// englische Antworten: „to look after“ → auch „look after“; „to charge (a phone)“ → auch „charge“; „/“ trennt Varianten
+const noTo = x => x.replace(/^to /, '');
+const enAlts = en => String(en).replace(/^to pass an exam$/, 'to pass (an exam)').split(/\s*\/\s*|\s*;\s*/).flatMap(x => {
+  const kurz = x.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  return [x, noTo(x), kurz, noTo(kurz)];
+}).filter((x, i, a) => x && a.indexOf(x) === i);
+const gap = example => example?.match(/\[([^\]]+)\]/)?.[1];
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const firstDe = de => splitDe(de, ',;')[0];
 
 function make(f, recent, data){
@@ -22,7 +28,7 @@ function make(f, recent, data){
     const task = pick(f.aufgaben), w = pick(pool), key = task + ':' + w.en;
     if(recent.includes(key)) continue;
     const base = { word: { en: w.en, de: w.de }, info: `${w.en} = ${w.de} · Thema: ${w.themeTitle}`, key };
-    if(task === 'deen') return { ...base, type: 'type', question: `${w.de} – auf Englisch:`, answers: enAlts(w.en), badge: 'Deutsch → Englisch' };
+    if(task === 'deen') return { ...base, type: 'type', question: `${w.de} – auf Englisch:`, answers: [...new Set([w, ...data.filter(x => x.de === w.de)].flatMap(x => enAlts(x.en)))], badge: 'Deutsch → Englisch' };
     if(task === 'ende'){
       const others = shuffle(pool.filter(x => x.de !== w.de)).slice(0, 3).map(x => firstDe(x.de));
       const opts = shuffle([firstDe(w.de), ...others]);
@@ -35,12 +41,22 @@ function make(f, recent, data){
       return { ...base, type: 'blanks', sentence: w.example.replace(/\[[^\]]+\]/, `___ (${gapHint(w, word)})`), blanks: [[word]], badge: 'Lückensatz' };
     }
     if(task === 'wahl'){
-      if(!w.example || !/\[.+\]/.test(w.example)) continue;
-      const word = w.example.match(/\[([^\]]+)\]/)[1];
-      const others = shuffle(pool.filter(x => x.example && x.en !== w.en)).slice(0, 3).map(x => x.example.match(/\[([^\]]+)\]/)?.[1]).filter(Boolean);
-      const opts = shuffle([word, ...others]);
+      const word = gap(w.example);
+      if(!word) continue;
+      const question = w.example.replace(/\[[^\]]+\]/, '___');
+      // Groß-/Kleinschreibung darf die Lösung nicht verraten: am Satzanfang alle groß, sonst gewöhnliche Wörter klein
+      const start = /(^|[.!?…–—]\s+|["“„]\s*)___/.test(question);
+      const form = x => {
+        const m = gap(x.example);
+        if(!m) return m;
+        if(start) return cap(m);
+        return /^[a-z]/.test(noTo(x.en)) && !/^I\b/.test(m) ? m.charAt(0).toLowerCase() + m.slice(1) : m;
+      };
+      const right = form(w);
+      const others = shuffle(pool.filter(x => x.example && x.en !== w.en && x.de !== w.de)).slice(0, 3).map(form).filter(Boolean);
+      const opts = shuffle([right, ...others]);
       if(new Set(opts.map(o => o.toLowerCase())).size < 4) continue;
-      return { ...base, type: 'mc', question: w.example.replace(/\[[^\]]+\]/, '___'), options: opts, correct: opts.indexOf(word), badge: 'Welches Wort passt?' };
+      return { ...base, type: 'mc', question, options: opts, correct: opts.indexOf(right), badge: 'Welches Wort passt?' };
     }
   }
   return null;

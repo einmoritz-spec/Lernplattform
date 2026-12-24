@@ -1,12 +1,20 @@
 // Alles, was im Browser gespeichert wird (localStorage): Fortschritt, Wortliste, Karteikarten, Einstellungen
 const P = 'lae.';
 const read = (k, d) => { try { const v = localStorage.getItem(P + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
-const write = (k, v) => { try { localStorage.setItem(P + k, JSON.stringify(v)); } catch {} };
+// Speicher voll oder gesperrt: Fenster-Ereignis 'speicher-voll' (höchstens alle 30 s), damit die Oberfläche warnen kann
+let gemeldet = 0;
+const write = (k, v) => { try { localStorage.setItem(P + k, JSON.stringify(v)); } catch {
+  if(Date.now() - gemeldet < 30000) return;
+  gemeldet = Date.now(); window.dispatchEvent(new CustomEvent('speicher-voll'));
+} };
+// Nachschlage-Objekte ohne geerbte Schlüssel („constructor“ ist auch nur ein Wort)
+const obj = (k, v = read(k, {})) => Object.assign(Object.create(null), v && typeof v === 'object' ? v : {});
+const wordList = () => [].concat(read('words', []) || []).filter(w => w && typeof w.en === 'string').map(w => ({ ...w, de: String(w.de ?? '') }));
 const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict', 'mistakes', 'manual', 'texts', 'blitz'];
 
-let progress = read('progress', {});
-let totals = read('totals', {});
-let manual = read('manual', {});   // selbst abgehakte Einträge/Runden: key → true
+let progress = obj('progress');
+let totals = obj('totals');
+let manual = obj('manual');   // selbst abgehakte Einträge/Runden: key → true
 const covers = id => { if(manual[id]) return true; for(const k in manual) if(id.startsWith(k + '/')) return true; return false; };
 
 const emit = () => window.dispatchEvent(new CustomEvent('progress'));
@@ -46,10 +54,10 @@ export const store = {
   clearMistakes(){ write('mistakes', []); },
 
   // ---------- Wortliste
-  words: () => read('words', []),
+  words: wordList,
   // extra (z. B. forms: {past, pp} bei unregelmäßigen Verben) wird auch bei schon vorhandenen Wörtern ergänzt
   addWord(en, de, source, extra){
-    const list = read('words', []);
+    const list = wordList();
     const old = list.find(w => w.en.toLowerCase() === en.toLowerCase());
     if(old){
       let changed = false, merged = false;
@@ -64,29 +72,29 @@ export const store = {
     list.unshift({ en, de, source: source || '', date: new Date().toISOString().slice(0, 10), ...(extra || {}) });
     write('words', list); return true;
   },
-  removeWord(en){ write('words', read('words', []).filter(w => w.en !== en)); },
+  removeWord(en){ write('words', wordList().filter(w => w.en !== en)); },
   clearWords(){ write('words', []); },
 
   // ---------- eigenes Wörterbuch (Übersetzungen, die man selbst einträgt)
-  dict: () => read('dict', {}),
-  addDict(en, de){ const d = read('dict', {}); d[en] = de; write('dict', d); },
+  dict: () => obj('dict'),
+  addDict(en, de){ const d = obj('dict'); d[en] = de; write('dict', d); },
 
   // ---------- Karteikarten (Leitner-Fächer 1–5)
-  box: en => read('leitner', {})[en] || 1,
-  setBox(en, b){ const l = read('leitner', {}); l[en] = b; write('leitner', l); },
+  box: en => obj('leitner')[en] || 1,
+  setBox(en, b){ const l = obj('leitner'); l[en] = b; write('leitner', l); },
 
   // ---------- Blitzrunden-Statistik: je Runde Zeitpunkt, richtig, falsch, längste Serie
-  blitzRuns: k => read('blitz', {})[k] || [],
-  blitzAll: () => read('blitz', {}),
-  addBlitzRun(k, run){ const b = read('blitz', {}); (b[k] = b[k] || []).push({ t: Date.now(), ...run }); b[k] = b[k].slice(-200); write('blitz', b); },
+  blitzRuns: k => obj('blitz')[k] || [],
+  blitzAll: () => obj('blitz'),
+  addBlitzRun(k, run){ const b = obj('blitz'); (b[k] = b[k] || []).push({ t: Date.now(), ...run }); b[k] = b[k].slice(-200); write('blitz', b); },
 
   // ---------- Blitzrunden-Rekorde
-  best: k => read('speed', {})[k] || 0,
-  setBest(k, v){ const s = read('speed', {}); if(v > (s[k] || 0)){ s[k] = v; write('speed', s); return true; } return false; },
+  best: k => obj('speed')[k] || 0,
+  setBest(k, v){ const s = obj('speed'); if(v > (s[k] || 0)){ s[k] = v; write('speed', s); return true; } return false; },
 
   // ---------- Entwürfe (Schreibaufgaben)
-  draft: k => read('drafts', {})[k] || '',
-  setDraft(k, v){ const d = read('drafts', {}); d[k] = v; write('drafts', d); },
+  draft: k => obj('drafts')[k] || '',
+  setDraft(k, v){ const d = obj('drafts'); d[k] = v; write('drafts', d); },
 
   // ---------- Einstellungen
   settings: () => read('settings', { rate: 1, voice: '', sideCollapsed: false, levels: {} }),
@@ -104,11 +112,21 @@ export const store = {
     if(o.wordList) write('words', o.wordList.map(w => ({ en: w.en, de: w.de, source: w.source || '', date: '' })));
     if(o.dictExtra) write('dict', o.dictExtra);
     KEYS.forEach(k => { if(o[k] != null) write(k, o[k]); });
-    progress = read('progress', {}); totals = read('totals', {}); emit();
+    this.reload();
   },
-  reload(){ progress = read('progress', {}); totals = read('totals', {}); manual = read('manual', {}); emit(); },
-  resetProgress(){ progress = {}; write('progress', progress); write('speed', {}); emit(); }
+  reload(){ progress = obj('progress'); totals = obj('totals'); manual = obj('manual'); emit(); },
+  // alles, was Lernstand ist; Wortliste, Karteikarten, Texte und Einstellungen bleiben
+  resetProgress(){
+    progress = obj('progress', {}); manual = obj('manual', {});
+    ['progress', 'manual', 'speed', 'blitz'].forEach(k => write(k, {}));
+    write('mistakes', []);
+    try { localStorage.removeItem(P + 'tagesmix'); } catch {}
+    emit();
+  }
 };
+
+// zweiter Tab oder Fenster: dessen Stand übernehmen, sonst überschreibt der nächste Speichervorgang ihn
+window.addEventListener('storage', e => { if(e.key === null || ['progress', 'totals', 'manual'].some(k => e.key === P + k)) store.reload(); });
 
 // Alte Wortliste aus der Einzel-HTML-Version automatisch übernehmen
 try {
