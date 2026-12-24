@@ -172,8 +172,8 @@
   {
    "id": "k4",
    "klasse": "4",
-   "name": "Planet oder nicht? Ordnen und prüfen",
-   "kurz": "Die acht Planeten ordnen, Himmelskörper nach drei Regeln einteilen und Umlaufzeiten vergleichen.",
+   "name": "Die Planeten: ordnen, erkennen, vergleichen",
+   "kurz": "Die acht Planeten ordnen, Planeten an ihrer Lage erkennen und Umlaufzeiten vergleichen.",
    "s": {
     "titel": "Die Planeten",
     "groesse": 14,
@@ -214,67 +214,42 @@
      ]
     },
     {
-     "titel": "Wer ist ein Planet?",
-     "text": "Er umkreist die **Sonne**, ist **rund** und hat seine Bahn **frei geräumt**. Ist die Bahn nicht frei, ist es ein **Zwergplanet**. Ein **Mond** umkreist einen Planeten.",
-     "stil": "info",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "anw": "Planet, Zwergplanet oder Mond? Entscheide.",
-     "loesung": "",
-     "niveau": 2,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
      "zellen": [
       [
-       "",
-       "umkreist",
-       "rund",
-       "Bahn frei",
-       "Das ist ein …"
-      ],
-      [
-       "A",
-       "die Sonne",
-       "ja",
-       "ja",
+       "Hinweis",
        "Planet"
       ],
       [
-       "B",
-       "die Sonne",
-       "ja",
-       "nein",
-       "[Zwergplanet]"
+       "Er liegt zwischen Mars und Saturn.",
+       "[Jupiter]"
       ],
       [
-       "C",
-       "einen Planeten",
-       "ja",
-       "–",
-       "[Mond]"
+       "Er ist Nachbar der Erde und näher an der Sonne.",
+       "[Venus]"
+      ],
+      [
+       "Zwischen ihm und der Sonne sind sechs Planeten.",
+       "[Uranus]"
       ]
      ],
      "zl": 4,
-     "sp": 5,
+     "sp": 2,
      "kopf": true,
-     "zh": 8,
-     "kh": 0,
+     "zh": 9,
+     "kh": 8,
      "align": "links",
      "breiten": "eigen",
-     "spB": "10, 36, 16, 26, 0",
+     "spB": "120, 0",
      "ganz": false,
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
+     "anw": "Welcher Planet ist es? Nutze deine Liste.",
+     "niveau": 2,
      "lin": "0"
     },
     {
-     "anw": "Eine Runde um die Sonne: Merkur 88 Tage, Erde 365 Tage, Pluto ganz außen 248 Jahre. Braucht der Mars dafür länger als die Erde? Warum? Wie viele Runden schafft Merkur in einem Erdjahr?",
+     "anw": "Eine Runde um die Sonne: Merkur 88 Tage, Erde 365 Tage, der Zwergplanet Pluto ganz außen 248 Jahre. Braucht der Mars dafür länger als die Erde? Warum? Wie viele Runden schafft Merkur in einem Erdjahr?",
      "loesung": "Ja, denn er ist weiter außen: Je weiter außen, desto länger. Merkur schafft gut 4 Runden (4 · 88 = 352).",
      "niveau": 3,
      "z": 2,

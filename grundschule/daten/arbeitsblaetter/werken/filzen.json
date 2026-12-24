@@ -203,7 +203,7 @@
    "id": "k3",
    "klasse": "3",
    "name": "Nadelfilzen: Wie hält die Nadel die Wolle?",
-   "kurz": "Werkzeug beschriften, Nass- und Trockenfilzen vergleichen und aus gefährlichen Fehlern Regeln machen.",
+   "kurz": "Werkzeug beschriften, Nass- und Trockenfilzen vergleichen und erklären, wozu die Filznadel Widerhaken hat.",
    "s": {
     "titel": "Nadelfilzen",
     "groesse": 15,
@@ -293,10 +293,10 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Ben hält die Wolle in der Hand und sticht schnell hinein. Schreibe zwei Regeln für ihn.",
-     "loesung": "1. Lege die Wolle auf die Unterlage. 2. Stich langsam und halte die Finger weg.",
+     "anw": "Ben nimmt eine glatte Nähnadel ohne Widerhaken. Er sticht lange, aber die Wolle bleibt locker. Erkläre, warum.",
+     "loesung": "Zum Beispiel: Nur die Widerhaken nehmen Fasern mit und verhaken sie ineinander.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

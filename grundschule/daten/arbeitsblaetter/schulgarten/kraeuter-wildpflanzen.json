@@ -247,8 +247,8 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
-     "kh": 8,
+     "zh": 8,
+     "kh": 7,
      "align": "links",
      "breiten": "eigen",
      "spB": "40, 0, 0",
@@ -266,7 +266,7 @@
      "typ": "text"
     },
     {
-     "anw": "Wie hilft der Duft hier? Schreibe.",
+     "anw": "Welcher Teil ist es: Blüte, Blatt oder Wurzel? Wie hilft das Duftöl?",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -277,25 +277,33 @@
      "zellen": [
       [
        "Das passiert",
+       "Teil",
        "So hilft das Duftöl"
       ],
       [
-       "Eine Biene sucht Nahrung.",
-       "[Sie findet die Blüte.]"
+       "Eine Raupe knabbert am Salbei.",
+       "[Blatt]",
+       "[Es schützt vor dem Fressen.]"
       ],
       [
-       "Ein Tier will Blätter fressen.",
-       "[Es schützt die Blätter.]"
+       "Im Boden sitzen Keime am Thymian.",
+       "[Wurzel]",
+       "[Es wehrt sie ab.]"
+      ],
+      [
+       "Eine Hummel sucht Lavendel.",
+       "[Blüte]",
+       "[So findet sie ihn.]"
       ]
      ],
-     "zl": 3,
-     "sp": 2,
+     "zl": 4,
+     "sp": 3,
      "kopf": true,
-     "zh": 12,
+     "zh": 9,
      "kh": 8,
      "align": "links",
      "breiten": "eigen",
-     "spB": "66, 0",
+     "spB": "70, 24, 0",
      "ganz": true,
      "linien": "alle",
      "farbe": "gruen",

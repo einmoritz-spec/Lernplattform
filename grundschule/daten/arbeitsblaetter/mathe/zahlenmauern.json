@@ -352,7 +352,7 @@
      "niveau": 1
     },
     {
-     "anw": "Fange oben an. Was fehlt?",
+     "anw": "Was fehlt? Rechne zuerst dort, wo nur ein Stein fehlt.",
      "aufbau": "zufall",
      "stufen": 3,
      "max": 1000,

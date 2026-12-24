@@ -5,7 +5,7 @@
    "id": "k1",
    "klasse": "1",
    "name": "Wer braucht das? Werkzeuge und Berufe",
-   "kurz": "Werkzeuge den Berufen zuordnen, für die Tischlerin auswählen und überlegen, was man im Beruf alles schneidet.",
+   "kurz": "Werkzeuge den Berufen zuordnen, für die Tischlerin auswählen und entscheiden, wer bei der Arbeit eine Schere braucht.",
    "s": {
     "titel": "Wer braucht das?",
     "groesse": 18,
@@ -64,23 +64,29 @@
      ]
     },
     {
-     "anw": "Viele Berufe brauchen eine Schere. Male zwei Sachen, die man damit schneidet.",
-     "loesung": "Zum Beispiel: Haare und Stoff.",
+     "anw": "Wer braucht bei der Arbeit eine Schere? Kreise ein. Erzähle: Was wird damit geschnitten?",
+     "loesung": "Friseur: Haare. Gärtnerin: Zweige, Blumen. Schneiderin: Stoff.",
      "niveau": 3,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "n": 2,
-     "h": 40,
-     "fb": 0,
-     "rahmen": "voll",
-     "grund": "",
-     "titel": "",
-     "z": 0,
-     "lin": "",
-     "typ": "zeichnen"
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3ODAgMTgwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjE4MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjI1IiB5PSI1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE3MCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDUgMTEpIHNjYWxlKDEpIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjY4IiByPSIzNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yNiA2NiBDMTggMjAgMTAyIDIwIDk0IDY2IEM4NSA0NSA3MCA1MCA2MiAzOCBDNTIgNTIgMzYgNDggMjYgNjYgWiIgZmlsbD0iIzU1NSIgLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjcyIiByPSIzIiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNzIiIGN5PSI3MiIgcj0iMyIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik00OCA4NiBRNjAgOTQgNzIgODYiIGZpbGw9Im5vbmUiIC8+PC9nPjx0ZXh0IHg9IjEwNSIgeT0iMTYzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkZyaXNldXI8L3RleHQ+PHJlY3QgeD0iMjE1IiB5PSI1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE3MCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjM1IDExKSBzY2FsZSgxKSI+PHJlY3QgeD0iNiIgeT0iMjQiIHdpZHRoPSIxMDgiIGhlaWdodD0iNjYiIHJ4PSIxMiIgZmlsbD0iI2NjYyIvPjxyZWN0IHg9IjE2IiB5PSIzNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iNDUiIHk9IjM0IiB3aWR0aD0iMjIiIGhlaWdodD0iMjQiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI3NCIgeT0iMzQiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik02IDcwIEgxMTQiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjkyIiByPSIxMyIgZmlsbD0iIzU1NSIvPjxjaXJjbGUgY3g9Ijg4IiBjeT0iOTIiIHI9IjEzIiBmaWxsPSIjNTU1Ii8+PC9nPjx0ZXh0IHg9IjI5NSIgeT0iMTYzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkJ1c2ZhaHJlcjwvdGV4dD48cmVjdCB4PSI0MDUiIHk9IjUiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTcwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjUgMTEpIHNjYWxlKDEpIj48cGF0aCBkPSJNNjAgNjAgVjExMiIgZmlsbD0ibm9uZSIgLz48cGF0aCBkPSJNNjAgOTUgQzM1IDk1IDMwIDc4IDMwIDc4IEM1MCA3MiA2MCA5MCA2MCA5NSIgZmlsbD0iI2FhYSIgLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjE4IiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjgyIiBjeT0iMzIiIHI9IjE0IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iODIiIGN5PSI1NiIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjY4IiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM4IiBjeT0iNTYiIHI9IjE0IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzgiIGN5PSIzMiIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjQzIiByPSIxMyIgZmlsbD0iIzg4OCIvPjwvZz48dGV4dCB4PSI0ODUiIHk9IjE2MyIgZm9udC1zaXplPSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5Hw6RydG5lcmluPC90ZXh0PjxyZWN0IHg9IjU5NSIgeT0iNSIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYxNSAxMSkgc2NhbGUoMSkiPjxwYXRoIGQ9Ik00MiAxNCBMMTggMzAgTDI4IDQ4IEw0MCA0MiBMMzAgMTA4IEg5MCBMODAgNDIgTDkyIDQ4IEwxMDIgMzAgTDc4IDE0IFE2MCAzMiA0MiAxNCBaIiBmaWxsPSIjY2NjIi8+PHBhdGggZD0iTTQwIDYyIEg4MCIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjYwIiBjeT0iNDIiIHI9IjMiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjUyIiByPSIzIiBmaWxsPSIjMjIyIi8+PC9nPjx0ZXh0IHg9IjY3NSIgeT0iMTYzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPlNjaG5laWRlcmluPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2308,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3ODAgMTgwIiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjE4MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjI1IiB5PSI1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE3MCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDUgMTEpIHNjYWxlKDEpIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjY4IiByPSIzNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yNiA2NiBDMTggMjAgMTAyIDIwIDk0IDY2IEM4NSA0NSA3MCA1MCA2MiAzOCBDNTIgNTIgMzYgNDggMjYgNjYgWiIgZmlsbD0iIzU1NSIgLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjcyIiByPSIzIiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNzIiIGN5PSI3MiIgcj0iMyIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik00OCA4NiBRNjAgOTQgNzIgODYiIGZpbGw9Im5vbmUiIC8+PC9nPjx0ZXh0IHg9IjEwNSIgeT0iMTYzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkZyaXNldXI8L3RleHQ+PGVsbGlwc2UgY3g9IjEwNSIgY3k9IjcxIiByeD0iNzMiIHJ5PSI2MyIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHJlY3QgeD0iMjE1IiB5PSI1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE3MCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjM1IDExKSBzY2FsZSgxKSI+PHJlY3QgeD0iNiIgeT0iMjQiIHdpZHRoPSIxMDgiIGhlaWdodD0iNjYiIHJ4PSIxMiIgZmlsbD0iI2NjYyIvPjxyZWN0IHg9IjE2IiB5PSIzNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iNDUiIHk9IjM0IiB3aWR0aD0iMjIiIGhlaWdodD0iMjQiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI3NCIgeT0iMzQiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik02IDcwIEgxMTQiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjkyIiByPSIxMyIgZmlsbD0iIzU1NSIvPjxjaXJjbGUgY3g9Ijg4IiBjeT0iOTIiIHI9IjEzIiBmaWxsPSIjNTU1Ii8+PC9nPjx0ZXh0IHg9IjI5NSIgeT0iMTYzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkJ1c2ZhaHJlcjwvdGV4dD48cmVjdCB4PSI0MDUiIHk9IjUiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTcwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjUgMTEpIHNjYWxlKDEpIj48cGF0aCBkPSJNNjAgNjAgVjExMiIgZmlsbD0ibm9uZSIgLz48cGF0aCBkPSJNNjAgOTUgQzM1IDk1IDMwIDc4IDMwIDc4IEM1MCA3MiA2MCA5MCA2MCA5NSIgZmlsbD0iI2FhYSIgLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjE4IiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjgyIiBjeT0iMzIiIHI9IjE0IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iODIiIGN5PSI1NiIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjY4IiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM4IiBjeT0iNTYiIHI9IjE0IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzgiIGN5PSIzMiIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjQzIiByPSIxMyIgZmlsbD0iIzg4OCIvPjwvZz48dGV4dCB4PSI0ODUiIHk9IjE2MyIgZm9udC1zaXplPSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5Hw6RydG5lcmluPC90ZXh0PjxlbGxpcHNlIGN4PSI0ODUiIGN5PSI3MSIgcng9IjczIiByeT0iNjMiIHN0cm9rZS13aWR0aD0iNiIvPjxyZWN0IHg9IjU5NSIgeT0iNSIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYxNSAxMSkgc2NhbGUoMSkiPjxwYXRoIGQ9Ik00MiAxNCBMMTggMzAgTDI4IDQ4IEw0MCA0MiBMMzAgMTA4IEg5MCBMODAgNDIgTDkyIDQ4IEwxMDIgMzAgTDc4IDE0IFE2MCAzMiA0MiAxNCBaIiBmaWxsPSIjY2NjIi8+PHBhdGggZD0iTTQwIDYyIEg4MCIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjYwIiBjeT0iNDIiIHI9IjMiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjUyIiByPSIzIiBmaWxsPSIjMjIyIi8+PC9nPjx0ZXh0IHg9IjY3NSIgeT0iMTYzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPlNjaG5laWRlcmluPC90ZXh0PjxlbGxpcHNlIGN4PSI2NzUiIGN5PSI3MSIgcng9IjczIiByeT0iNjMiIHN0cm9rZS13aWR0aD0iNiIvPjwvc3ZnPg==",
+       "ratio": 0.2308
+      }
+     ]
     }
    ]
   },
@@ -97,7 +103,7 @@
    },
    "bs": [
     {
-     "anw": "In welcher Reihe passiert das? Nummeriere von 1 bis 4.",
+     "anw": "Was passiert zuerst, was danach? Nummeriere von 1 bis 4.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -347,7 +353,7 @@
       [
        "Hof führen",
        "[wirtschaften, Vorschriften, Computer]",
-       "[zum Beispiel: an vieles denken]"
+       "Das steht nicht im Text."
       ]
      ],
      "zl": 4,

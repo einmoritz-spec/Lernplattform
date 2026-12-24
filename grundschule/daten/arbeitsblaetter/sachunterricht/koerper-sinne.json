@@ -25,7 +25,7 @@
      "niveau": 1
     },
     {
-     "anw": "Mia feiert im Sommer draußen. Die Sonne brennt, die Musik ist laut. Wie schützt sie sich?",
+     "anw": "Mia feiert draußen. Die Sonne brennt, die Musik ist laut. Sie hat keine Sonnenbrille. Sie findet keinen Schatten und kann die Musik nicht leiser stellen. Wie schützt sie sich trotzdem?",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -40,7 +40,7 @@
       ],
       [
        "Augen",
-       "[Sonnenbrille]"
+       "[Kappe mit Schirm]"
       ],
       [
        "Ohren",
@@ -48,7 +48,7 @@
       ],
       [
        "Haut",
-       "[Hut, Sonnencreme]"
+       "[Sonnencreme, lange Kleidung]"
       ]
      ],
      "zl": 4,

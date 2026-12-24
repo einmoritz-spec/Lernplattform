@@ -120,7 +120,7 @@
    "id": "k4",
    "klasse": "4",
    "name": "Bus, bis, Zeugnis: kurz gesprochen und nur ein s",
-   "kurz": "Wörter mit einfachem s trotz kurzem Vokal üben, Mehrzahl mit ss bilden und eine zu einfache Regel verbessern.",
+   "kurz": "Wörter mit einfachem s trotz kurzem Vokal üben, Mehrzahl mit ss bilden und zwei Fehler erklären.",
    "s": {
     "titel": "Kurz und trotzdem nur ein s",
     "groesse": 14,
@@ -202,8 +202,8 @@
      "typ": "lueckentext"
     },
     {
-     "anw": "Tom sagt: **„Nach kurzem Selbstlaut schreibt man immer ss.“**\nFinde zwei Wörter, die dagegen sprechen. Schreibe eine bessere Regel.",
-     "loesung": "Zum Beispiel: bis, was.\nMeist steht ss. Manche kleine Wörter und Wörter auf -nis haben nur ein s.",
+     "anw": "Tom schreibt: **„zwei Zirkuse“** und **„der Kürbiss“**.\nPrüfe beides. Schreibe richtig und erkläre Tom die Regel.",
+     "loesung": "zwei Zirkusse, der Kürbis\nAm Ende steht hier nur ein s. Kommt eine Silbe dazu, schreibt man ss: die Kürbisse.",
      "niveau": 3,
      "z": 4,
      "lin": "",

@@ -14,6 +14,13 @@
    },
    "bs": [
     {
+     "text": "Ein Durstlöscher hat keinen Zucker\nund macht nicht satt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "anw": "Kreise die Durstlöscher ein.",
      "loesung": "",
      "niveau": 1,
@@ -79,7 +86,7 @@
      "zl": 2,
      "sp": 3,
      "kopf": true,
-     "zh": 30,
+     "zh": 25,
      "kh": 10,
      "align": "mitte",
      "breiten": "gleich",
@@ -119,7 +126,7 @@
     },
     {
      "n": 1,
-     "h": 38,
+     "h": 28,
      "fb": 0,
      "rahmen": "voll",
      "grund": "",

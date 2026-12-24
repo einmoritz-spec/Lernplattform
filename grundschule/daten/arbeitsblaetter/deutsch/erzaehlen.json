@@ -5,7 +5,7 @@
    "id": "k1",
    "klasse": "1",
    "name": "Der Papagei ist weg!",
-   "kurz": "Bilder ordnen, mit Zuerst, Dann, Plötzlich erzählen und ein eigenes Ende mit Gefühlen erfinden.",
+   "kurz": "Bilder ordnen, mit Zuerst, Plötzlich, Dann erzählen und ein eigenes Ende mit Gefühlen erfinden.",
    "s": {
     "titel": "Der Papagei ist weg!",
     "groesse": 18,
@@ -39,8 +39,8 @@
      ]
     },
     {
-     "anw": "Erzähle die Geschichte. Sage: Zuerst … Dann … Plötzlich … Dein Partnerkind kreuzt an.",
-     "loesung": "Zum Beispiel: Plötzlich fliegt der Vogel weg.",
+     "anw": "Erzähle die Geschichte. Sage: Zuerst … Plötzlich … Dann … Dein Partnerkind kreuzt an.",
+     "loesung": "Zum Beispiel: Zuerst ist der Vogel im Käfig. Plötzlich fliegt er weg. Dann klettert ein Junge auf den Baum.",
      "niveau": 2,
      "z": 0,
      "lin": "",

@@ -43,7 +43,7 @@
        "ratio": 0.8333
       }
      ],
-     "bh": 19,
+     "bh": 18,
      "typ": "auswahl"
     },
     {
@@ -76,12 +76,12 @@
        "ratio": 0.8333
       }
      ],
-     "bh": 18,
+     "bh": 17,
      "typ": "auswahl"
     },
     {
      "anw": "Kreuze an. Erzähle, warum.",
-     "loesung": "",
+     "loesung": "Zum Beispiel: Ich sehe noch das Bild.",
      "niveau": 3,
      "z": 0,
      "lin": "",
@@ -109,7 +109,7 @@
        "ratio": 0.8333
       }
      ],
-     "bh": 18,
+     "bh": 17,
      "typ": "auswahl"
     }
    ]

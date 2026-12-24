@@ -176,7 +176,7 @@
    "id": "k2",
    "klasse": "2",
    "name": "Aufräumen im Geräteschuppen",
-   "kurz": "Geräte an die Umrisswand hängen, Pflege nach der Arbeit aufschreiben und ein Bildschild entwerfen.",
+   "kurz": "Geräte an die Umrisswand hängen, Pflege nach der Arbeit aufschreiben und eine Gefahr erkennen.",
    "s": {
     "titel": "Aufräumen im Schuppen",
     "groesse": 16,
@@ -262,23 +262,12 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Jan kann noch nicht lesen. Erkläre, warum ihm ein Schild mit Bild hilft. Male unten das Schild für die Gießkanne.",
-     "loesung": "Am Bild findet er den richtigen Haken.",
+     "anw": "Der Rechen liegt auf dem Weg, die Zinken zeigen nach oben. Was kann passieren? Wie räumst du ihn richtig weg?",
+     "loesung": "Jemand tritt darauf und bekommt den Stiel an den Kopf. Ich hänge ihn an seinen Haken, die Zinken nach unten.",
      "niveau": 3,
-     "z": 1,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
-    },
-    {
-     "n": 1,
-     "h": 22,
-     "fb": 55,
-     "rahmen": "voll",
-     "grund": "",
-     "titel": "",
-     "z": 0,
-     "lin": "",
-     "typ": "zeichnen"
     }
    ]
   },
@@ -470,9 +459,9 @@
     },
     {
      "anw": "In jeder Schubkarre liegt derselbe schwere Sack. Das Rad ist der Drehpunkt. Bei welcher brauchst du beim Heben weniger Kraft? Begründe.",
-     "loesung": "Bei A: Der Sack liegt nah am Rad. Der Lastarm ist kurz, ich brauche weniger Kraft.",
+     "loesung": "",
      "niveau": 3,
-     "z": 2,
+     "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -486,6 +475,14 @@
      "bmm": 0,
      "loesung": "",
      "typ": "bild"
+    },
+    {
+     "anw": "",
+     "loesung": "Bei A: Der Sack liegt nah am Rad. Der Lastarm ist kurz, ich brauche weniger Kraft.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

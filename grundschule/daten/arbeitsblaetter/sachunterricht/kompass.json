@@ -54,7 +54,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Ben ging 4 nach Norden, 2 nach Osten, 1 nach Süden. Schreibe den Rückweg auf. Erkläre deine Regel.",
+     "anw": "Ben ging 4 nach Norden, 2 nach Osten, 1 nach Süden. Nun geht er genau den gleichen Weg zurück. Schreibe den Rückweg auf. Erkläre deine Regel.",
      "loesung": "1 nach Norden, 2 nach Westen, 4 nach Süden. Regel: hinten anfangen, jede Richtung umdrehen.",
      "niveau": 3,
      "z": 2,

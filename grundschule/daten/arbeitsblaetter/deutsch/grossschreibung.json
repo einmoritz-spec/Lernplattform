@@ -30,7 +30,27 @@
     },
     {
      "anw": "",
-     "text": "[mia] malt.\n[heute] lacht [tom].\n[wir] rufen [lia].",
+     "text": "[mia]    malt.",
+     "art": "kreis",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
+    },
+    {
+     "anw": "",
+     "text": "[heute]    lacht    [tom].",
+     "art": "kreis",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
+    },
+    {
+     "anw": "",
+     "text": "[wir]    rufen    [lia].",
      "art": "kreis",
      "liste": false,
      "gsgm": "",
@@ -42,7 +62,7 @@
      "anw": "Schreibe richtig ab.\n**heute kommt ali.**",
      "loesung": "Heute kommt Ali.",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": "1",
      "typ": "aufgabe"
     },

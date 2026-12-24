@@ -5,7 +5,7 @@
    "id": "k1",
    "klasse": "1",
    "name": "Wie viele Tiere? Wir bauen ein Säulendiagramm",
-   "kurz": "Tiere zählen, als Säulen anmalen, Säulen vergleichen und überlegen, wann die Schnecken vorn liegen.",
+   "kurz": "Tiere zählen, als Säulen anmalen, Säulen vergleichen und überlegen, wann die Schnecken die höchste Säule haben.",
    "s": {
     "titel": "Wie viele Tiere?",
     "groesse": 18,
@@ -75,7 +75,7 @@
      ]
     },
     {
-     "anw": "Die Schnecken sollen vorn liegen. Male so wenige Kästchen wie möglich dazu.",
+     "anw": "Die Schnecken sollen die höchste Säule haben. Male so wenige Kästchen wie möglich dazu.",
      "loesung": "",
      "niveau": 3,
      "z": 0,

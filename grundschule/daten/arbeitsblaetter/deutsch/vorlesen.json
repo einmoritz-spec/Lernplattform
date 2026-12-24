@@ -5,7 +5,7 @@
    "id": "k1",
    "klasse": "1",
    "name": "Froh, traurig oder wütend? Mit der Stimme lesen",
-   "kurz": "Sätze mit passender Stimme vorlesen und überlegen, warum zwei Kinder dieselbe Nachricht anders lesen.",
+   "kurz": "Sätze mit passender Stimme vorlesen und überlegen, warum derselbe Satz froh oder traurig klingen kann.",
    "s": {
     "titel": "Mit welcher Stimme?",
     "groesse": 18,
@@ -55,8 +55,8 @@
      "typ": "bild"
     },
     {
-     "anw": "**Der Schnee ist weg.**\nTim ist froh. Mia ist traurig.\nMale, warum. Erzähle.",
-     "loesung": "Zum Beispiel: Tim kann wieder Rad fahren. Mia wollte rodeln.",
+     "anw": "**Der Schnee ist weg.**\nTim ist froh. Mia ist traurig. Male, warum.\nSage den Satz wie Tim und wie Mia.",
+     "loesung": "Zum Beispiel: Tim will Rad fahren, Mia wollte rodeln.",
      "niveau": 3,
      "z": 0,
      "lin": "",
@@ -64,7 +64,7 @@
     },
     {
      "n": 2,
-     "h": 30,
+     "h": 27,
      "fb": 0,
      "rahmen": "voll",
      "grund": "",
@@ -79,7 +79,7 @@
    "id": "k2",
    "klasse": "2",
    "name": "Pause am Punkt, nicht am Zeilenende",
-   "kurz": "Satzenden markieren, über das Zeilenende hinweg lesen und Sätze so aufschreiben, dass man sie leichter liest.",
+   "kurz": "Satzenden markieren, über das Zeilenende hinweg lesen und Sätze so aufschreiben, dass jede Zeile mit einem Punkt endet.",
    "s": {
     "titel": "Stopp nur am Punkt!",
     "groesse": 16,
@@ -110,7 +110,7 @@
      "typ": "markieren"
     },
     {
-     "anw": "Tom stolpert hier oft. Schreibe die Sätze neu, sodass er leichter lesen kann.\n**Im Stall steht ein**\n**Pferd. Es frisst das**\n**frische Heu.**",
+     "anw": "Tom macht am Zeilenende eine Pause und stolpert. Schreibe die Sätze so auf, dass jede Zeile mit einem Punkt endet.\n**Im Stall steht ein**\n**Pferd. Es frisst das**\n**frische Heu.**",
      "loesung": "Im Stall steht ein Pferd.\nEs frisst das frische Heu.",
      "niveau": 3,
      "z": 2,

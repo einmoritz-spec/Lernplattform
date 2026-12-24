@@ -4,10 +4,10 @@
   {
    "id": "k1",
    "klasse": "1",
-   "name": "Erst, dann, zuletzt: Mia, der Hund und das Eis",
+   "name": "Erst, dann, zuletzt: Mia und der freche Hund",
    "kurz": "Comicbilder ordnen, Geräuschwörter passend eintragen und in Denkblase und Sprechblase schreiben.",
    "s": {
-    "titel": "Mia und das Eis",
+    "titel": "Der freche Hund",
     "groesse": 18,
     "lin": "1",
     "klasse": "1"
@@ -172,7 +172,7 @@
    "id": "k4",
    "klasse": "4",
    "name": "Nah dran oder weit weg? Der Bildausschnitt",
-   "kurz": "Bildausschnitte benennen, für eine Szene begründet wählen und die Wirkung des Blickwinkels erklären.",
+   "kurz": "Bildausschnitte benennen, für eine Szene begründet wählen und eine eigene Bildfolge planen.",
    "s": {
     "titel": "Nah dran oder weit weg?",
     "groesse": 14,
@@ -226,9 +226,9 @@
        "[Man sieht das Meer ringsum.]"
       ],
       [
-       "Jonas reißt die Augen weit auf.",
+       "Jonas' Gesicht zeigt große Angst.",
        "[Großaufnahme]",
-       "[Man sieht sein Gesicht genau.]"
+       "[Man sieht seine Angst genau.]"
       ],
       [
        "Ein Schlüssel dreht sich im Schloss.",
@@ -252,30 +252,10 @@
      "niveau": 2
     },
     {
-     "anw": "D und E zeigen Kai. In welchem Bild wirkt er mächtig, in welchem klein? Erkläre, von wo man jeweils auf ihn schaut.",
-     "loesung": "",
+     "anw": "Ela sucht in der riesigen Turnhalle ihren kleinen Ring. Endlich entdeckt sie ihn. Plane drei Bilder: Welche Ausschnitte nimmst du, in welcher Reihenfolge? Begründe.",
+     "loesung": "Zum Beispiel: 1. Totale: Ela ist winzig in der Halle, die Suche ist schwer.\n2. Detailaufnahme: Der Ring glitzert unter der Bank.\n3. Großaufnahme: Man sieht, wie Ela sich freut.",
      "niveau": 3,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjggMjMwIiB3aWR0aD0iMTA1NiIgaGVpZ2h0PSI0NjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTYgMjE0TDk4IDE5ME0yNTYgMjE0TDE2NCAxOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIvPjxlbGxpcHNlIGN4PSI4MCIgY3k9IjIwMCIgcng9IjQwIiByeT0iMjIiIGZpbGw9IiM4ODgiIC8+PGVsbGlwc2UgY3g9IjE4MiIgY3k9IjIwMCIgcng9IjQwIiByeT0iMjIiIGZpbGw9IiM4ODgiIC8+PHBhdGggZD0iTTY0IDE4NEwxMDIgMTEwSDEyNkwxMDYgMTg0WiIgZmlsbD0iI2JiYiIgLz48cGF0aCBkPSJNMTk4IDE4NEwxNjAgMTEwSDEzNkwxNTYgMTg0WiIgZmlsbD0iI2JiYiIgLz48cGF0aCBkPSJNOTggMTEyTDExMCA1NkgxNTJMMTY0IDExMloiIGZpbGw9IiNkZGQiIC8+PHBhdGggZD0iTTExMCA2NEw4NCA5NkwxMDIgMTA0TTE1MiA2NEwxNzggOTZMMTYwIDEwNCIgZmlsbD0ibm9uZSIgLz48Y2lyY2xlIGN4PSIxMzEiIGN5PSIzOCIgcj0iMTgiIGZpbGw9IiNmZmYiIC8+PHBhdGggZD0iTTExMyAzNHE0IC0xOCAxOCAtMTZxMTYgMCAxOCAxNnEtMTggLTEwIC0zNiAweiIgZmlsbD0iIzc3NyIgLz48Y2lyY2xlIGN4PSIxMjUiIGN5PSIzOCIgcj0iMiIgZmlsbD0iIzIyMiIgLz48Y2lyY2xlIGN4PSIxMzciIGN5PSIzOCIgcj0iMiIgZmlsbD0iIzIyMiIgLz48cGF0aCBkPSJNMTI1IDQ4aDEyIiBmaWxsPSJub25lIiAvPjxyZWN0IHg9IjYiIHk9IjQiIHdpZHRoPSIyNTAiIGhlaWdodD0iMjIwIiByeD0iNCIgZmlsbD0ibm9uZSIgLz48cmVjdCB4PSIxMiIgeT0iMTAiIHdpZHRoPSIzNCIgaGVpZ2h0PSIzNCIgcng9IjQiIGZpbGw9IiNmZmYiIC8+PHRleHQgeD0iMjkiIHk9IjM2IiBmb250LXNpemU9IjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCI+RDwvdGV4dD48cGF0aCBkPSJNMjcyIDUwaDI1ME0zMjIgNHYyMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNMjcyIDk2aDI1ME0zNzIgNHYyMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNMjcyIDE0MmgyNTBNNDIyIDR2MjIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjY2MiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHBhdGggZD0iTTI3MiAxODhoMjUwTTQ3MiA0djIyMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjY2NjIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxlbGxpcHNlIGN4PSIzODMiIGN5PSIyMDYiIHJ4PSIxMCIgcnk9IjciIGZpbGw9IiM4ODgiIC8+PGVsbGlwc2UgY3g9IjQxMSIgY3k9IjIwNiIgcng9IjEwIiByeT0iNyIgZmlsbD0iIzg4OCIgLz48cGF0aCBkPSJNMzgyIDIwMGwzIC0zME00MTIgMjAwbC0zIC0zMCIgZmlsbD0ibm9uZSIgLz48cGF0aCBkPSJNMzc5IDE3NEwzNDUgMTIwSDQ0OUw0MTUgMTc0WiIgZmlsbD0iI2RkZCIgLz48cGF0aCBkPSJNMzQ5IDEyNGwtMTggMzZNNDQ1IDEyNGwxOCAzNiIgZmlsbD0ibm9uZSIgLz48Y2lyY2xlIGN4PSIzOTciIGN5PSI4MCIgcj0iNTQiIGZpbGw9IiNmZmYiIC8+PHBhdGggZD0iTTM0MyA3NnEwIC01NCA1NCAtNTJxNTQgLTIgNTQgNTJxLTE0IC0yNiAtNDAgLTI0cS0xMCAxNCAtMTggMHEtMzAgMCAtNTAgMjR6IiBmaWxsPSIjNzc3IiAvPjxjaXJjbGUgY3g9IjM4MCIgY3k9Ijg0IiByPSI3IiBmaWxsPSIjMjIyIiAvPjxjaXJjbGUgY3g9IjQxNCIgY3k9Ijg0IiByPSI3IiBmaWxsPSIjMjIyIiAvPjxwYXRoIGQ9Ik0zODUgMTEyaDI0IiBmaWxsPSJub25lIiAvPjxyZWN0IHg9IjI3MiIgeT0iNCIgd2lkdGg9IjI1MCIgaGVpZ2h0PSIyMjAiIHJ4PSI0IiBmaWxsPSJub25lIiAvPjxyZWN0IHg9IjI3OCIgeT0iMTAiIHdpZHRoPSIzNCIgaGVpZ2h0PSIzNCIgcng9IjQiIGZpbGw9IiNmZmYiIC8+PHRleHQgeD0iMjk1IiB5PSIzNiIgZm9udC1zaXplPSIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPkU8L3RleHQ+PC9zdmc+",
-     "ratio": 0.4356,
-     "breite": 100,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "bmm": 90,
-     "loesung": "",
-     "typ": "bild",
-     "anw": ""
-    },
-    {
-     "anw": "",
-     "loesung": "In D wirkt er mächtig: Man schaut von unten.\nIn E wirkt er klein: Man schaut von oben.",
-     "niveau": 0,
-     "z": 2,
+     "z": 6,
      "lin": "4",
      "typ": "aufgabe"
     }

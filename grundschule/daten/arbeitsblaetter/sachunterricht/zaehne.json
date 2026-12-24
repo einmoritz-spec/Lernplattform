@@ -39,7 +39,7 @@
      ]
     },
     {
-     "anw": "Wann putzt du? Male 2 Zahnbürsten.",
+     "anw": "Wann sollst du putzen? Male 2 Zahnbürsten.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -75,8 +75,8 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Tom hat geputzt. Im Bett lutscht er ein Bonbon. Was sagst du ihm? Male.",
-     "loesung": "Zum Beispiel: Kein Bonbon mehr. Oder putze noch einmal.",
+     "anw": "Tom hat geputzt. Im Bett lutscht er ein Bonbon. Was muss er jetzt tun? Male es. Sage, warum.",
+     "loesung": "Zum Beispiel: noch einmal Zähne putzen. Sonst bleibt der Zucker über Nacht an den Zähnen.",
      "niveau": 3,
      "z": 0,
      "lin": "",

@@ -71,8 +71,8 @@
      ]
     },
     {
-     "anw": "Toms Bilder: Was kommt zu früh? Kreise es ein.",
-     "loesung": "",
+     "anw": "Toms Bilder: Was kommt zu früh? Kreise es ein. Erzähle, warum.",
+     "loesung": "Zum Beispiel: Erst muss die Möhre gewaschen werden. Sonst isst Tom Erde mit.",
      "niveau": 3,
      "z": 0,
      "lin": "",
@@ -94,13 +94,6 @@
        "ratio": 0.2083
       }
      ]
-    },
-    {
-     "text": "Erkläre einem anderen Kind, warum.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
     }
    ]
   },
@@ -149,8 +142,8 @@
      ]
     },
     {
-     "anw": "Am Freitag esst ihr Radieschen-Brote. Erntest du am Montag oder am Freitag? Warum?",
-     "loesung": "Am Freitag. Dann sind sie noch frisch.",
+     "anw": "Heute sind die Radieschen genau richtig. Lea will noch drei Wochen warten, damit sie größer werden. Was sagst du ihr? Warum?",
+     "loesung": "Ernte jetzt. In drei Wochen sind sie zu alt und platzen.",
      "niveau": 2,
      "z": 1,
      "lin": "",

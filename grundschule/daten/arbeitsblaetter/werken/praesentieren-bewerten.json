@@ -66,15 +66,21 @@
      "typ": "aufgabe"
     },
     {
-     "n": 1,
-     "h": 52,
-     "fb": 0,
-     "rahmen": "voll",
-     "grund": "",
-     "titel": "",
-     "z": 0,
-     "lin": "",
-     "typ": "zeichnen"
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjA4JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzIwOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzEuNScgeT0nMS41JyB3aWR0aD0nNzE3JyBoZWlnaHQ9JzIwNScgcng9JzknIGZpbGw9J25vbmUnIHN0cm9rZT0nIzNkNGE1Yycgc3Ryb2tlLXdpZHRoPScyJy8+PC9zdmc+",
+     "ratio": 0.2889,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjA4JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzIwOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzEuNScgeT0nMS41JyB3aWR0aD0nNzE3JyBoZWlnaHQ9JzIwNScgcng9JzknIGZpbGw9J25vbmUnIHN0cm9rZT0nIzNkNGE1Yycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMjAnIHk9JzQwJyBmb250LXNpemU9JzI4JyBmaWxsPScjYzAwJz5adW0gQmVpc3BpZWw6PC90ZXh0PjxyZWN0IHg9JzIyMicgeT0nNDgnIHdpZHRoPSczMTYnIGhlaWdodD0nMjQnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMy41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cmVjdCB4PScyNDAnIHk9JzcyJyB3aWR0aD0nMjgwJyBoZWlnaHQ9JzExOCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczLjUnIHN0cm9rZS1kYXNoYXJyYXk9JzggNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxyZWN0IHg9JzI2MicgeT0nMTEyJyB3aWR0aD0nNTInIGhlaWdodD0nNzgnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMy41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSczMDInIGN5PScxNTInIHI9JzQnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nMzUwJyB5PSc5NCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzQ2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMuNScgc3Ryb2tlLWRhc2hhcnJheT0nOCA2JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTM3NiA5NCBWMTQwIE0zNTAgMTE3IEg0MDInIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMy41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cmVjdCB4PSc0MzgnIHk9Jzk0JyB3aWR0aD0nNTInIGhlaWdodD0nNDYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMy41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNNDY0IDk0IFYxNDAgTTQzOCAxMTcgSDQ5MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczLjUnIHN0cm9rZS1kYXNoYXJyYXk9JzggNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==",
+       "ratio": 0.2889
+      }
+     ]
     },
     {
      "text": "Zeig dein Haus. Ein Kind prüft: ☐ Dach ☐ Tür ☐ 2 Fenster",

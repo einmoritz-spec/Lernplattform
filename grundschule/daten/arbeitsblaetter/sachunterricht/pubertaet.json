@@ -152,7 +152,7 @@
    "id": "k4",
    "klasse": "4",
    "name": "Von der Befruchtung bis zur Geburt",
-   "kurz": "Stationen der Schwangerschaft ordnen, am Zeitstrahl arbeiten und erklären, was beide Eltern beitragen.",
+   "kurz": "Stationen der Schwangerschaft ordnen, am Zeitstrahl arbeiten und damit eine Behauptung prüfen.",
    "s": {
     "titel": "Von der Befruchtung bis zur Geburt",
     "groesse": 14,
@@ -246,8 +246,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Jonas sagt: „Das Baby entsteht nur aus etwas von der Mutter.“ Hat er recht? Erkläre.",
-     "loesung": "Nein. Es braucht die Eizelle der Frau und die Samenzelle des Mannes.",
+     "anw": "Frau Berg sagt: „Ich bin in der 8. Woche. Mein Baby strampelt so stark, dass ich es deutlich spüre.“\nKann das sein? Begründe mit dem Zeitstrahl.",
+     "loesung": "Nein. Die 8. Woche ist im 1. Drittel. Bewegungen spürt man meist erst im 2. Drittel.",
      "niveau": 3,
      "z": 2,
      "lin": "",

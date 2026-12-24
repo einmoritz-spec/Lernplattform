@@ -215,7 +215,7 @@
        "☐[x]"
       ],
       [
-       "Samu bekommt Schuhe geschenkt. Er soll sie loben.",
+       "Eine Firma schenkt Samu Schuhe. Er soll sie loben.",
        "☐[x]",
        "☐"
       ],
@@ -240,9 +240,9 @@
     },
     {
      "anw": "Eine Firma bezahlt Noa für dieses Video. Finde zwei Tricks und schreibe sie auf. Was ist mit dem Wort „Werbung“ falsch?",
-     "loesung": "Tricks, zum Beispiel: „Alle haben sie schon“ und „Nur noch heute“. „Werbung“ steht erst am Ende und ganz klein.",
+     "loesung": "",
      "niveau": 2,
-     "z": 3,
+     "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -256,6 +256,14 @@
      "bmm": 0,
      "loesung": "",
      "typ": "bild"
+    },
+    {
+     "anw": "",
+     "loesung": "Tricks, zum Beispiel: „Alle haben sie schon“ und „Nur noch heute“. „Werbung“ steht erst am Ende und ganz klein.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Jan sagt: „Ich mag Noa. Da ist es doch egal, ob sie Geld bekommt.“ Was antwortest du? Begründe.",
