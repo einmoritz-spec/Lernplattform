@@ -35,7 +35,7 @@ async function transferView(main, code){
   card.querySelector('[data-merge]').addEventListener('click', () => { merge(o); store.reload(); toast('Lernstand übernommen'); location.replace('#/'); });
 }
 
-const main = $('#main');
+let main = $('#main');
 let navIdx = -1;   // Position im Verlauf der App (für Esc = zurück)
 
 // Scrollposition je Verlaufseintrag merken: zurück (Wischgeste, Esc, Zurück-Knopf) landet wieder an derselben Stelle
@@ -67,6 +67,8 @@ async function route(){
   else { navIdx++; history.replaceState({ idx: navIdx }, ''); delete scrollPos[navIdx]; }
   routing = true;
   document.body.classList.remove('nav-away');
+  // Jede Seite bekommt einen frischen Behälter: Lauscher und spät geladene Inhalte der alten Seite laufen ins Leere
+  const neu = main.cloneNode(false); delete neu.dataset.benutzt; main.replaceWith(neu); main = neu;
   window.Laden?.an();
   try { await render(); } finally { routing = false; window.Laden?.aus(); }
   const y = back ? scrollPos[navIdx] : 0;
@@ -78,57 +80,59 @@ async function route(){
 }
 
 async function render(){
+  const seite = main;   // ist der Behälter inzwischen ein anderer, sind wir zu spät dran
   const parts = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/').filter(Boolean);
   const [a, b, c, d, e] = parts;
   window.scrollTo(0, 0);
   document.body.classList.remove('solo');
   try {
-    if(!a){ setNav({}); return homeView(main); }
-    if(a === 'wortliste'){ setNav({ page: a }); return wordListView(main); }
-    if(a === 'karteikarten'){ setNav({ page: a }); return flashcardsView(main, b && c ? `${b}/${c}` : null); }
-    if(a === 'uebertragen' && b){ setNav({ page: a }); document.title = 'Lernstand übernehmen · Englisch'; return transferView(main, parts.slice(1).join('/')); }
-    if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(main, b, c, d); }
-    if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); return vocabTestView(main); }
-    if(a === 'verbformen'){ setNav({ page: 'wortliste' }); document.title = 'Verbformen · Englisch'; return verbFormsView(main); }
-    if(a === 'trainer'){ setNav({ page: a }); document.title = 'Trainer · Englisch'; return trainerView(main); }
-    if(a === 'schreibheft'){ setNav({ page: a }); return b ? notebookEntryView(main, parts.slice(1).join('/')) : notebookView(main); }
-    if(a === 'korrektur' && b){ setNav({ page: a }); return correctionView(main, parts.slice(1).join('/')); }
-    if(a === 'rueckmeldung' && b){ setNav({ page: a }); return feedbackView(main, parts.slice(1).join('/')); }
-    if(a === 'statistik'){ setNav({ page: a }); return statsView(main); }
+    if(!a){ setNav({}); return homeView(seite); }
+    if(a === 'wortliste'){ setNav({ page: a }); document.title = 'Meine Wortliste · Englisch'; return wordListView(seite); }
+    if(a === 'karteikarten'){ setNav({ page: a }); document.title = 'Karteikarten · Englisch'; return flashcardsView(seite, b && c ? `${b}/${c}` : null); }
+    if(a === 'uebertragen' && b){ setNav({ page: a }); document.title = 'Lernstand übernehmen · Englisch'; return transferView(seite, parts.slice(1).join('/')); }
+    if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(seite, b, c, d); }
+    if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); document.title = 'Vokabeltest · Englisch'; return vocabTestView(seite); }
+    if(a === 'verbformen'){ setNav({ page: 'wortliste' }); document.title = 'Verbformen · Englisch'; return verbFormsView(seite); }
+    if(a === 'trainer'){ setNav({ page: a }); document.title = 'Trainer · Englisch'; return trainerView(seite); }
+    if(a === 'schreibheft'){ setNav({ page: a }); document.title = 'Schreibheft · Englisch'; return b ? notebookEntryView(seite, parts.slice(1).join('/')) : notebookView(seite); }
+    if(a === 'korrektur' && b){ setNav({ page: a }); document.title = 'Korrektur · Englisch'; return correctionView(seite, parts.slice(1).join('/')); }
+    if(a === 'rueckmeldung' && b){ setNav({ page: a }); document.title = 'Rückmeldung · Englisch'; return feedbackView(seite, parts.slice(1).join('/')); }
+    if(a === 'statistik'){ setNav({ page: a }); document.title = 'Mein Fortschritt · Englisch'; return statsView(seite); }
 
     const tab = tabById(a);
     if(!tab){ location.replace('#/'); return; }
     const area = areaById(a, b);
     if(!area){ location.replace(`#/${a}/${tab.areas[0].id}`); return; }
-    if(!c){ setNav({ tab: a, area: b }); document.title = `${area.title} · Englisch`; return a === 'training' && b === 'wiederholen' ? trainingHome(tab, main) : areaView(tab, area, main); }
+    if(!c){ setNav({ tab: a, area: b }); document.title = `${area.title} · Englisch`; return a === 'training' && b === 'wiederholen' ? trainingHome(tab, seite) : areaView(tab, area, seite); }
     const entry = entries.find(x => x.tab === a && x.area === b && x.id === c);
     if(!entry){ location.replace(href(entries.find(x => x.tab === a && x.area === b))); return; }
 
     setNav({ tab: a, area: b, entry: c });
     document.title = `${entry.title} · Englisch`;
     store.setLast({ href: location.hash, title: entry.title });
-    main.innerHTML = '';
-    if(entry.type === 'topic') await topicView(entry, d, e, main);
-    else if(entry.type === 'exercise') await exerciseView(entry, main);
-    else if(entry.type === 'vocab') await vocabView(entry, main);
-    else if(entry.type === 'text') await textView(entry, main);
-    else if(entry.type === 'open') await openView(entry, main);
-    else if(entry.type === 'verblist') await verbListView(entry, main);
-    else if(entry.type === 'fflist') await ffListView(entry, main);
-    else if(entry.type === 'guide') await guideView(entry, main);
-    else if(entry.type === 'exam') await examView(entry, main);
-    else if(entry.type === 'mistakes') mistakesView(entry, main);
-    else if(entry.type === 'daily') await dailyView(entry, main);
-    else if(entry.type === 'writing') await writingView(entry, main);
+    seite.innerHTML = '';
+    if(entry.type === 'topic') await topicView(entry, d, e, seite);
+    else if(entry.type === 'exercise') await exerciseView(entry, seite);
+    else if(entry.type === 'vocab') await vocabView(entry, seite);
+    else if(entry.type === 'text') await textView(entry, seite);
+    else if(entry.type === 'open') await openView(entry, seite);
+    else if(entry.type === 'verblist') await verbListView(entry, seite);
+    else if(entry.type === 'fflist') await ffListView(entry, seite);
+    else if(entry.type === 'guide') await guideView(entry, seite);
+    else if(entry.type === 'exam') await examView(entry, seite);
+    else if(entry.type === 'mistakes') mistakesView(entry, seite);
+    else if(entry.type === 'daily') await dailyView(entry, seite);
+    else if(entry.type === 'writing') await writingView(entry, seite);
+    if(seite !== main) return;
     const trainer = /^generator$|trainer$|^impuls$|^speed$/.test(entry.format || '');
     if(!trainer && !['daily', 'mistakes', 'fflist', 'verblist'].includes(entry.type)) markEntry(entry);
     backToArea(entry);
   } catch(err){
     console.error(err);
-    main.innerHTML = errorBox(err.message);
+    seite.innerHTML = errorBox(err.message);
   } finally {
     if(!a) document.title = 'Englisch';
-    fromPath();
+    if(seite === main) fromPath();
   }
 }
 

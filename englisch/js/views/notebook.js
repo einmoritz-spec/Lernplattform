@@ -1,13 +1,14 @@
 // Schreibheft (eigene Texte), Korrekturansicht (für die Lehrkraft) und Rückmeldung (zurück beim Schüler)
 import { dateLocale } from '../i18n.js';
 import { el, esc, icon, toast } from '../util.js';
-import { renderSidebar } from '../shell.js';
+import { renderSidebar, fragen } from '../shell.js';
 import { store } from '../store.js';
 import { pageHead } from './common.js';
 import { notebook, ruleLabel, ruleLink } from '../write/notebook.js';
 import { attachCheck, markedHtml, CAT_NAMES } from '../write/panel.js';
 import { checkRules } from '../write/rules.js';
 import { unpack, feedbackLink, shareLink } from '../write/share.js';
+import { cleanSubmission, cleanFeedback, cleanMarks } from '../write/eingaben.js';
 
 const date = t => new Date(t).toLocaleDateString(dateLocale(), { day: 'numeric', month: 'short' });
 const wordsOf = t => (String(t || '').match(/[A-Za-z][A-Za-z']*/g) || []).length;
@@ -94,9 +95,9 @@ export function notebookEntryView(main, id){
   const h1 = main.querySelector('.page-head h1');
   h1.parentElement.classList.add('ph-title', 'nb-ph');
   h1.before(el(`<a class="lp-back" href="#/schreibheft"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Schreibheft</span></a>`));
-  h1.after(el(`<div class="meta nb-meta"><span class="nb-state st-${k}">${label}</span><span>${esc(sourceOf(e))}</span>${e.href ? `<span>·</span><a href="${e.href}">zur Aufgabe</a>` : ''}</div>`));
+  h1.after(el(`<div class="meta nb-meta"><span class="nb-state st-${k}">${label}</span><span>${esc(sourceOf(e))}</span>${e.href ? `<span>·</span><a href="${esc(e.href)}">zur Aufgabe</a>` : ''}</div>`));
   main.querySelector('.page-head').append(el(`<button class="icon-btn plain nb-del" data-del data-tip="Text löschen">${icon('trash')}</button>`));
-  main.querySelector('[data-del]').addEventListener('click', () => { if(window.confirm('Diesen Text aus dem Schreibheft löschen?')){ notebook.remove(e.id); location.hash = '#/schreibheft'; } });
+  main.querySelector('[data-del]').addEventListener('click', () => { fragen('Diesen Text aus dem Schreibheft löschen?', 'Löschen').then(ja => { if(ja){ notebook.remove(e.id); location.hash = '#/schreibheft'; } }); });
 
   const fb = e.feedback[e.feedback.length - 1];
   const wrap = el(`<div class="nb-entry${fb ? ' has-fb' : ''}"><div class="nb-left"></div><aside class="nb-right"></aside></div>`);
@@ -112,7 +113,7 @@ export function notebookEntryView(main, id){
     left.append(txt);
     if(marks.length){
       const ml = el(`<section class="card nb-mlist"><div class="ex-head"><h3>Anmerkungen</h3><span class="score">${marks.length}</span></div>
-        <ol class="nb-marks">${marks.map(m => `<li class="cat-${m.cat}" data-i="${m.n - 1}"><span class="wc-chip cat-${m.cat}">${esc(CAT_NAMES[m.cat] || '')}</span>
+        <ol class="nb-marks">${marks.map(m => `<li class="cat-${esc(m.cat)}" data-i="${m.n - 1}"><span class="wc-chip cat-${esc(m.cat)}">${esc(CAT_NAMES[m.cat] || '')}</span>
         <q>${esc(fb.text.slice(m.s, m.e))}</q>${m.fix ? ` → <b>${esc(m.fix)}</b>` : ''}${m.note ? `<span class="nb-note">${esc(m.note)}</span>` : ''}</li>`).join('')}</ol></section>`);
       right.append(ml);
       const pick = i => wrap.querySelectorAll('.nb-fb [data-i], .nb-mlist [data-i]').forEach(x => x.classList.toggle('on', x.dataset.i === i));
@@ -122,7 +123,7 @@ export function notebookEntryView(main, id){
   }
 
   const ed = el(`<section class="card nb-edit"><div class="ex-head"><h3>${fb ? 'Überarbeiten' : 'Dein Text'}</h3><span class="score nb-count"></span></div>
-    <textarea class="field nb-ta" placeholder="Dein Text …">${esc(e.text || '')}</textarea></section>`);
+    <textarea class="field nb-ta" placeholder="Dein Text …">${esc((e.draft && store.draft(e.draft)) || e.text)}</textarea></section>`);
   left.append(ed);
   const ta = ed.querySelector('textarea'), counter = ed.querySelector('.nb-count');
   // Feld wächst mit dem Text – kein Scrollen im Kasten
@@ -146,25 +147,25 @@ export async function correctionView(main, code){
   renderSidebar(null);
   document.body.classList.add('solo');
   let o;
-  try { o = await unpack(code); } catch { main.innerHTML = pageHead({ title: 'Korrektur' }); main.append(el('<section class="card"><p class="empty">Dieser Link ist beschädigt oder unvollständig.</p></section>')); return; }
+  try { o = cleanSubmission(await unpack(code)); } catch { main.innerHTML = pageHead({ title: 'Korrektur' }); main.append(el('<section class="card"><p class="empty">Dieser Link ist beschädigt oder unvollständig.</p></section>')); return; }
   document.title = `Korrektur: ${o.ti || 'Text'}`;
   const KEY = 'lae.korr.' + o.id + '.' + o.d;
   let st; try { st = JSON.parse(localStorage.getItem(KEY)) || null; } catch { st = null; }
-  st = st || { marks: [], comment: '' };
-  const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
+  st = { marks: cleanMarks(st?.marks, o.tx.length), comment: typeof st?.comment === 'string' ? st.comment : '' };
+  const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { window.dispatchEvent(new CustomEvent('speicher-voll')); } };
   const text = o.tx;
-  main.innerHTML = pageHead({ title: o.ti || 'Text', meta: `${wordsOf(text)} Wörter · gesendet am ${date(o.d)}` });
+  main.innerHTML = pageHead({ title: o.ti || 'Text', meta: `${o.n ? `<span data-keep-de>${esc(o.n)}</span> · ` : ''}<span>${wordsOf(text)} Wörter · gesendet am ${date(o.d)}</span>` });
   const wrap = el(`<div class="write-grid kr">
     <div>${o.ta ? `<section class="card nb-task"><div class="ex-head"><h3>Aufgabe</h3></div><p>${esc(plain(o.ta))}</p></section>` : ''}
       <section class="card"><div class="ex-head"><h3>Text</h3><button class="btn ghost small" data-auto>${icon('spark')} Automatisch vormarkieren</button></div>
         <div class="kr-text"></div><div class="kr-edit" hidden></div></section></div>
     <div class="w-side"><section class="card"><div class="ex-head"><h3>Anmerkungen</h3><span class="score kr-count"></span></div><ol class="nb-marks kr-list"></ol>
-      <label class="kr-lbl">Gesamtrückmeldung</label><textarea class="field" data-tastatur="de" style="min-height:110px" placeholder="Was ist schon gut? Woran soll sie als Nächstes arbeiten?">${esc(st.comment)}</textarea>
+      <label class="kr-lbl">Gesamtrückmeldung</label><textarea class="field" data-tastatur="de" style="min-height:110px" placeholder="Was ist schon gut? Was soll als Nächstes geübt werden?">${esc(st.comment)}</textarea>
       <button class="btn" data-send style="margin-top:12px">${icon('send')} Korrektur senden</button></section></div></div>`);
   main.append(wrap);
   const tbox = wrap.querySelector('.kr-text'), edit = wrap.querySelector('.kr-edit'), listEl = wrap.querySelector('.kr-list');
   // Text in Wörter zerlegen – antippen markiert, zweites Antippen erweitert die Auswahl
-  const toks = []; { const re = /[A-Za-z0-9][A-Za-z0-9'’-]*|[^\sA-Za-z0-9]/g; let m; while((m = re.exec(text))) toks.push({ s: m.index, e: m.index + m[0].length }); }
+  const toks = []; { const re = /[\p{L}\p{N}][\p{L}\p{M}\p{N}'’-]*|[^\s\p{L}\p{N}](?:\p{M}|\p{Emoji_Modifier}|\uFE0F|\u200D\p{Extended_Pictographic})*/gu; let m; while((m = re.exec(text))) toks.push({ s: m.index, e: m.index + m[0].length }); }
   let sel = null, editing = -1;
   const markAt = (s, e) => st.marks.findIndex(m => s < m.e && e > m.s);
   function draw(){
@@ -196,21 +197,23 @@ export async function correctionView(main, code){
     edit.querySelector('[data-fix]').focus({ preventScroll: true });
   }
   const close = () => { sel = null; editing = -1; edit.hidden = true; draw(); };
+  const uebernehmen = () => {
+    const m = { c: edit.dataset.cat, fix: edit.querySelector('[data-fix]').value.trim(), note: edit.querySelector('[data-note]').value.trim() };
+    if(editing >= 0) Object.assign(st.marks[editing], m); else st.marks.push({ s: sel.s, e: sel.e, ...m });
+    st.marks.sort((a, b) => a.s - b.s); persist(); close();
+  };
+  edit.addEventListener('keydown', ev => { if(ev.key === 'Escape'){ ev.preventDefault(); ev.stopPropagation(); close(); } });
   wrap.addEventListener('click', ev => {
     const t = ev.target.closest('.kt');
     if(t){
       const tk = toks[+t.dataset.t], mi = markAt(tk.s, tk.e);
-      if(mi >= 0 && !sel){ editing = mi; sel = null; draw(); openEditor(); return; }
+      if(mi >= 0){ editing = mi; sel = null; draw(); openEditor(); return; }
       if(sel && editing < 0){ sel = { s: Math.min(sel.s, tk.s), e: Math.max(sel.e, tk.e) }; if(markAt(sel.s, sel.e) >= 0) sel = { s: tk.s, e: tk.e }; }
       else { editing = -1; sel = { s: tk.s, e: tk.e }; }
       draw(); openEditor(); return;
     }
     const c = ev.target.closest('[data-c]'); if(c){ edit.dataset.cat = c.dataset.c; edit.querySelectorAll('[data-c]').forEach(x => x.classList.toggle('on', x === c)); return; }
-    if(ev.target.closest('[data-save]')){
-      const m = { c: edit.dataset.cat, fix: edit.querySelector('[data-fix]').value.trim(), note: edit.querySelector('[data-note]').value.trim() };
-      if(editing >= 0) Object.assign(st.marks[editing], m); else st.marks.push({ s: sel.s, e: sel.e, ...m });
-      st.marks.sort((a, b) => a.s - b.s); persist(); close(); return;
-    }
+    if(ev.target.closest('[data-save]')){ uebernehmen(); return; }
     if(ev.target.closest('[data-rm]')){ st.marks.splice(editing, 1); persist(); close(); return; }
     if(ev.target.closest('[data-cancel]')){ close(); return; }
     const li = ev.target.closest('[data-m]'); if(li){ editing = +li.dataset.m; sel = null; draw(); openEditor(); edit.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
@@ -221,8 +224,12 @@ export async function correctionView(main, code){
       toast(n ? `${n} Stellen vormarkiert – bitte durchsehen` : 'Nichts Neues gefunden'); return;
     }
     if(ev.target.closest('[data-send]')){
+      // offene Anmerkung mit Inhalt nicht verlieren
+      if(!edit.hidden && (editing >= 0 || edit.querySelector('[data-fix]').value.trim() || edit.querySelector('[data-note]').value.trim())) uebernehmen();
       st.comment = wrap.querySelector('.w-side textarea').value; persist();
-      feedbackLink({ id: o.id, title: o.ti, task: o.ta, text, marks: st.marks, comment: st.comment }).then(url => shareLink(url, 'Korrektur senden'));
+      feedbackLink({ id: o.id, title: o.ti, task: o.ta, text, marks: st.marks, comment: st.comment })
+        .then(url => shareLink(url, 'Korrektur senden', 'Schick diesen Link zurück. Er wird auf dem Gerät geöffnet, auf dem der Text geschrieben wurde.'),
+          () => toast('Der Link konnte nicht erstellt werden. Bitte aktualisiere deinen Browser.'));
     }
   });
   wrap.querySelector('.w-side textarea').addEventListener('input', ev => { st.comment = ev.target.value; persist(); });
@@ -233,8 +240,8 @@ export async function correctionView(main, code){
 export async function feedbackView(main, code){
   renderSidebar(null);
   try {
-    const o = await unpack(code);
-    notebook.addFeedback({ id: o.id, title: o.ti, task: o.ta, text: o.tx, t: o.d, comment: o.c, marks: o.m.map(([s, e, c, fix, note, r]) => ({ s, e, c, fix, note, r })) });
+    const o = cleanFeedback(await unpack(code));
+    notebook.addFeedback({ id: o.id, title: o.ti, task: o.ta, text: o.tx, t: o.d, comment: o.c, marks: o.m });
     location.replace('#/schreibheft/' + encodeURIComponent(o.id));
   } catch {
     main.innerHTML = pageHead({ title: 'Rückmeldung' });

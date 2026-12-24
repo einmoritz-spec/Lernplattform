@@ -1,5 +1,5 @@
 // Rahmen der App: Kopfzeile, Unterleiste, Seitenleiste, Tastenkürzel, Suche, Einstellungen, Übersetzungs-Popup
-import { $, $$, esc, icon, gradeLabel, toast, tts } from './util.js';
+import { $, $$, el, esc, icon, gradeLabel, toast, tts } from './util.js';
 import { manifest, entries, load, href } from './data.js';
 import { store } from './store.js';
 import { translate, translateIn } from './dictionary.js';
@@ -132,6 +132,7 @@ function step(list, current, dir){
   return list[Math.max(0, Math.min(list.length - 1, (i < 0 ? (dir > 0 ? -1 : list.length) : i) + dir))];
 }
 function onKey(e){
+  if(e.key === 'Tab'){ haltFokus(e); return; }
   if((e.key === '<' || e.key === '>') && !typing(e) && !e.ctrlKey && !e.metaKey && !e.altKey && document.querySelector('.side-collapse')){
     e.preventDefault(); store.set('sideCollapsed', !store.settings().sideCollapsed); applyCollapse(); return;
   }
@@ -150,8 +151,10 @@ function onKey(e){
     return;
   }
   if(typing(e) || e.altKey || e.metaKey) return;
-  if(!$('#overlay').hidden) return;
+  if(!$('#overlay').hidden || $('.top-menu')) return;
   const k = e.key;
+  // während einer Prüfung nicht aus Versehen mit den Pfeilen wegspringen
+  if(k.startsWith('Arrow') && document.querySelector('.exam-bar[data-run]')) return;
   if(e.ctrlKey && (k === 'ArrowLeft' || k === 'ArrowRight')){
     const ids = manifest.tabs.map(t => t.id);
     const next = step(ids, nav.tab, k === 'ArrowRight' ? 1 : -1);
@@ -181,12 +184,73 @@ function onKey(e){
 }
 
 // ------------------------------------------------------------------ Overlay
+const FOKUS = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea';
+let davor = null, antwort = null, klasseOffen = null;
+function antworte(ja){ const a = antwort; antwort = null; a?.(ja); }
 export function openOverlay(html){
   const o = $('#overlay');
+  antworte(false);
+  if(o.hidden) davor = document.activeElement;
   o.innerHTML = html; o.hidden = false;
+  o.querySelector(FOKUS)?.focus({ preventScroll: true });
   return o.firstElementChild;
 }
-export function closeOverlay(){ const o = $('#overlay'); o.hidden = true; o.innerHTML = ''; }
+export function closeOverlay(){
+  const o = $('#overlay');
+  if(o.hidden) return;
+  o.hidden = true; o.innerHTML = '';
+  if(davor?.isConnected && davor !== document.body) davor.focus({ preventScroll: true });
+  davor = null;
+  antworte(false);
+  // Klasse in den Einstellungen geändert: wirkt erst jetzt
+  const h = klasseOffen; klasseOffen = null;
+  if(h !== null && h === location.hash) klasseNeu();
+}
+// Tab bleibt im offenen Fenster bzw. Menü
+function haltFokus(e){
+  const box = !$('#overlay').hidden ? $('#overlay') : $('.top-menu');
+  if(!box) return;
+  const f = $$(FOKUS, box).filter(x => x.getClientRects().length);
+  if(!f.length) return;
+  const i = f.indexOf(document.activeElement);
+  if(e.shiftKey ? i <= 0 : i < 0 || i === f.length - 1){ e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); }
+}
+// Rückfrage im Stil der App (statt confirm()): true nur bei Tipp auf „ja“
+export function fragen(text, ja = 'Ja', nein = 'Abbrechen'){
+  return new Promise(res => {
+    const box = openOverlay(`<div class="dialog frage" role="alertdialog" aria-label="Rückfrage"><div class="dialog-body pad">
+      <p>${esc(text)}</p><div class="frage-knoepfe"><button class="btn ghost" data-nein>${esc(nein)}</button><button class="btn red" data-ja>${esc(ja)}</button></div></div></div>`);
+    antwort = res;
+    const auf = Date.now();
+    box.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if(!b || Date.now() - auf < 350) return;
+      antworte(b.hasAttribute('data-ja')); closeOverlay();
+    });
+  });
+}
+
+// ------------------------------------------------------------------ Klasse wählen
+// Seite an die neue Klasse anpassen – aber nie, wenn dort schon etwas eingetragen oder angetippt ist
+function klasseNeu(){
+  const m = $('#main');
+  if(m.dataset.benutzt || m.querySelector('.opt.sel, .exam-bar[data-run]') || $$('input.blank, textarea', m).some(x => x.value.trim())) return;
+  window.dispatchEvent(new HashChangeEvent('hashchange'));
+}
+const benutzt = e => { const m = e.target.closest?.('#main'); if(m && (e.type === 'input' || e.target.closest('.card button, .opt, [draggable="true"]'))) m.dataset.benutzt = '1'; };
+document.addEventListener('input', benutzt, true);
+document.addEventListener('click', benutzt, true);
+// „In welcher Klasse bist du?“ (Startseite und Tagesmix, solange keine gewählt ist)
+export function klassenWahl(){
+  const box = el(`<div class="klassenfrage"><p>In welcher Klasse bist du?</p>
+    <div>${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<button type="button" data-k="${k}" aria-label="Klasse ${k}">${k}</button>`).join('')}</div></div>`);
+  box.addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if(!b) return;
+    store.set('klasse', +b.dataset.k); showKlasse();
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+  });
+  return box;
+}
 
 // ------------------------------------------------------------------ Suche
 let index = null;
@@ -209,7 +273,9 @@ export async function openSearch(){
   const input = box.querySelector('input'), body = box.querySelector('.dialog-body');
   let cur = 0, hits = [];
   input.focus();
-  if(!index){ body.innerHTML = '<p class="empty">Inhalte werden geladen …</p>'; index = await buildIndex(); body.innerHTML = '<p class="empty">Durchsucht alle Themen, Übungen und Texte.</p>'; }
+  if(!index){ body.innerHTML = '<p class="empty">Inhalte werden geladen …</p>'; 
+    try { index = await buildIndex(); } catch { body.innerHTML = '<p class="empty">Die Suche konnte nicht geladen werden. Prüfe deine Internetverbindung und öffne sie noch einmal.</p>'; return; }
+    body.innerHTML = '<p class="empty">Durchsucht alle Themen, Übungen und Texte.</p>'; }
   const run = () => {
     const q = input.value.trim().toLowerCase();
     if(q.length < 2){ hits = []; body.innerHTML = '<p class="empty">Durchsucht alle Themen, Übungen und Texte.</p>'; return; }
@@ -223,6 +289,7 @@ export async function openSearch(){
       : `<p class="empty">Nichts gefunden für „${esc(input.value)}“.</p>`;
   };
   input.addEventListener('input', run);
+  if(input.value) run();   // schon während des Ladens getippt
   input.addEventListener('keydown', e => {
     const items = $$('.result-item', body);
     if(e.key === 'ArrowDown' || e.key === 'ArrowUp'){
@@ -266,6 +333,7 @@ function openSettings(){
         <select data-klasse><option value="">keine Auswahl</option>${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<option value="${k}" ${k === s.klasse ? 'selected' : ''}>Klasse ${k}</option>`).join('')}</select></div>
       <div class="setting"><label>Stimme</label>
         <select data-voice><option value="">automatisch (beste Stimme)</option>${voices.map(v => `<option value="${esc(v.name)}" ${v.name === s.voice ? 'selected' : ''}>${esc(v.name.replace(/^Microsoft /, '').replace(/ - English.*$/, ''))} · ${esc(v.lang)}${tts.isNatural(v) ? ' · natürlich' : ''}</option>`).join('')}</select></div>
+      ${!voices.length ? `<p class="instruction" style="margin:-6px 0 10px;font-size:13px">Auf diesem Gerät gibt es keine englische Stimme. Vorlesen und Diktate brauchen eine – sie lässt sich in den Einstellungen des Geräts laden (Sprachausgabe, Englisch).</p>` : ''}
       ${voices.length && !tts.isNatural(voices[0]) ? `<p class="instruction" style="margin:-6px 0 10px;font-size:13px">Auf diesem Gerät gibt es nur einfache Stimmen. Natürlicher klingt es in Microsoft Edge oder mit einer „Premium“-Stimme (Mac/iPhone: Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Englisch).</p>` : ''}
       <div class="setting"><label>Sprechtempo</label>
         <span><input type="range" min="0.6" max="1.2" step="0.05" value="${s.rate || 1}" data-rate> <button class="btn ghost small" data-test>${icon('speaker')} Test</button></span></div>
@@ -276,7 +344,7 @@ function openSettings(){
         <button class="btn ghost small" data-sichern>${icon('down')} Sichern &amp; Laden</button></div>
       <div class="setting"><label>Auf anderes Gerät<small>Stand per QR-Code oder Link übertragen</small></label>
         <button class="btn ghost small" data-transfer>${icon('up')} Übertragen</button></div>
-      <div class="setting"><label>Fortschritt zurücksetzen<small>Wortliste und Karteikarten bleiben erhalten</small></label>
+      <div class="setting"><label>Fortschritt zurücksetzen<small>Wortliste, Karteikarten und Texte bleiben erhalten</small></label>
         <button class="btn ghost small" data-reset>${icon('trash')} Zurücksetzen</button></div>
       <div class="setting"><label>Tastenkürzel</label>
         <small style="text-align:right;color:var(--muted);line-height:1.7">←/→ Unterbereich · ↑/↓ Seitenleiste · Strg+←/→ Bereich<br>F Suche · H Kopfzeile aus/ein · &lt; Seitenleiste ein/aus · Esc zurück · Rechtsklick oder langes Drücken auf ein Wort = Übersetzung + Wortliste</small></div>
@@ -287,12 +355,13 @@ function openSettings(){
     if(e.target.closest('[data-sichern]')){ closeOverlay(); window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec', nurFach: true }); }
     if(e.target.closest('[data-transfer]')) openTransfer();
     if(e.target.closest('[data-teilen]')){ closeOverlay(); window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }); }
-    if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
+    if(e.target.closest('[data-reset]')) fragen('Fortschritt, Häkchen, Fehlerliste, Tagesmix und Blitzrunden wirklich löschen? Wortliste, Karteikarten und Texte bleiben.', 'Löschen', 'Abbrechen')
+      .then(ja => { if(ja){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); window.dispatchEvent(new HashChangeEvent('hashchange')); } });
   });
   // Sprache wechseln: neu laden, damit Inhalte und Oberfläche einheitlich in der neuen Sprache kommen
   box.querySelector('[data-lang]').addEventListener('change', e => { store.set('lang', e.target.value); location.reload(); });
   box.querySelector('[data-voice]').addEventListener('change', e => { store.set('voice', e.target.value); tts.resetVoices(); });
-  box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); showKlasse(); window.dispatchEvent(new HashChangeEvent('hashchange')); });
+  box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); showKlasse(); klasseOffen = location.hash; });
   box.querySelector('[data-rate]').addEventListener('change', e => store.set('rate', +e.target.value));
   tastaturSchalter(box);
 }
@@ -306,7 +375,7 @@ async function openTransfer(){
     <div class="dialog-body pad">
       ${qr ? `<div class="qr-box">${qr}</div><p class="instruction" style="text-align:center;margin:8px 0 14px">Mit der Handykamera scannen</p>` : ''}
       <div class="transfer-link"><input class="field" readonly value="${esc(link)}"><button class="btn small" data-copy>Link kopieren</button>${navigator.share ? '<button class="btn ghost small" data-share>Teilen</button>' : ''}</div>
-      <p class="instruction" style="margin:12px 0 0;font-size:13px">Fortschritt, Wortliste, Karteikarten und Fehlerliste werden auf dem anderen Gerät zusammengeführt, nichts wird überschrieben.${qr && !qrFull ? ' Der QR-Code enthält alles außer der Fehlerliste – die kommt nur per Link mit.' : ''}${!qr ? ' Für einen QR-Code ist der Stand zu groß – schick dir den Link.' : ''}</p>
+      <p class="instruction" style="margin:12px 0 0;font-size:13px">Fortschritt, Wortliste, Karteikarten und Fehlerliste werden auf dem anderen Gerät zusammengeführt, nichts wird überschrieben.${qr && !qrFull ? ' Der QR-Code enthält alles außer Fehlerliste und Blitzrunden – die kommen nur per Link mit.' : ''}${!qr ? ' Für einen QR-Code ist der Stand zu groß – schick dir den Link.' : ''}</p>
     </div></div>`);
   box.addEventListener('click', async e => {
     if(e.target.closest('[data-close]')) closeOverlay();
@@ -343,7 +412,10 @@ function placePopover(pop, rect){
   pop.hidden = false;
   const x = Math.min(window.scrollX + rect.left, window.scrollX + document.documentElement.clientWidth - pop.offsetWidth - 12);
   pop.style.left = Math.max(8, x) + 'px';
-  pop.style.top = (window.scrollY + rect.bottom + 6) + 'px';
+  // unten kein Platz (auch wegen der Reiterleiste am Handy): über dem Wort zeigen
+  const leiste = $('#tabs').getBoundingClientRect(), unten = leiste.top > innerHeight / 2 && leiste.height ? leiste.top : innerHeight;
+  const oben = rect.bottom + 6 + pop.offsetHeight > unten - 6 && rect.top - pop.offsetHeight - 6 > 0;
+  pop.style.top = (window.scrollY + (oben ? rect.top - pop.offsetHeight - 6 : rect.bottom + 6)) + 'px';
 }
 
 // Übersetzung klein und grau in Klammern hinter das Wort setzen – nur in Lesetext (Aufgabenstellungen,
@@ -488,7 +560,11 @@ const MENU = [
   { act: 'teilen', icon: 'share', title: 'Teilen' },
   { act: 'sichern', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>', title: 'Sichern & Laden' }
 ];
-function closeMenu(){ $('.top-menu')?.remove(); $('.tool-menu')?.setAttribute('aria-expanded', 'false'); }
+function closeMenu(){
+  const m = $('.top-menu'), drin = m?.contains(document.activeElement);
+  m?.remove(); $('.tool-menu')?.setAttribute('aria-expanded', 'false');
+  if(drin) $('.tool-menu')?.focus({ preventScroll: true });
+}
 function openMenu(){
   if($('.top-menu')){ closeMenu(); return; }
   const k = store.settings().klasse, btn = $('.tool-menu'), r = btn.getBoundingClientRect();
@@ -503,13 +579,14 @@ function openMenu(){
   m.style.top = (r.bottom + 8) + 'px'; m.style.right = Math.max(8, document.documentElement.clientWidth - r.right) + 'px';
   m.addEventListener('click', e => {
     const b = e.target.closest('[data-k]');
-    if(b){ store.set('klasse', store.settings().klasse === +b.dataset.k ? null : +b.dataset.k); showKlasse(); closeMenu(); window.dispatchEvent(new HashChangeEvent('hashchange')); return; }
+    if(b){ store.set('klasse', store.settings().klasse === +b.dataset.k ? null : +b.dataset.k); showKlasse(); closeMenu(); klasseNeu(); return; }
     const a = e.target.closest('[data-act]');
     if(a){ closeMenu(); const w = a.dataset.act; if(w === 'zettel'){ setTimeout(() => window.Zettel?.start()); return; } if(w === 'zettelListe'){ setTimeout(() => window.Zettel?.sammlung()); return; } w === 'search' ? openSearch() : w === 'teilen' ? window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : w === 'sichern' ? window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : openSettings(); return; }
     if(e.target.closest('a')) closeMenu();
   });
   document.body.append(m);
   btn.setAttribute('aria-expanded', 'true');
+  m.querySelector('.tm-item').focus({ preventScroll: true });
 }
 
 // ------------------------------------------------------------------ Start
@@ -542,6 +619,7 @@ export function initShell(){
     timer = setTimeout(() => { if(Date.now() - lastPress < 800) return; if(lookupAt(start.x, start.y)){ lastPress = Date.now(); window.getSelection()?.removeAllRanges(); } }, 550);
   }, { passive: true });
   document.addEventListener('touchmove', e => { const t = e.touches[0]; if(start && Math.hypot(t.clientX - start.x, t.clientY - start.y) > 10) clearTimeout(timer); }, { passive: true });
+  document.addEventListener('touchcancel', () => clearTimeout(timer));
   document.addEventListener('touchend', e => { clearTimeout(timer); if(Date.now() - lastPress < 800) e.preventDefault(); });
 }
 let lastPress = 0;

@@ -1,6 +1,7 @@
 // Verben-Trainer: endlos neue Aufgaben zu den unregelmäßigen Verben
 // {source: "wortschatz/verben/liste.json"} – Auswahl nach Aufgabenart, Verbmuster und Umfang; Stand bleibt gespeichert.
-import { esc, words, fitLine } from '../util.js';
+import { esc, words, toast, fitLine } from '../util.js';
+import { fresh, sperre, autoOpen, LEER, statsHtml, solutionHtml, emptyState } from './trainer.js';
 import { store } from '../store.js';
 import { load } from '../data.js';
 import { same, splitBlanks } from '../check.js';
@@ -25,6 +26,11 @@ const pick = a => a[Math.floor(Math.random() * a.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 const alts = s => String(s).split('/').flatMap(x => /\(e\)$/.test(x) ? [x.replace('(e)', ''), x.replace('(e)', 'e')] : [x.trim()]);
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const SELF = { my: 'myself', your: 'yourself', his: 'himself', her: 'herself', our: 'ourselves', their: 'themselves' };
+// bei diesen Verben ist die -ed-Form auch richtig (in anderer Bedeutung) – nie als falsche Antwort anbieten
+const AUCH_ED = new Set(['lie', 'hang', 'shine', 'ring', 'wind', 'fly', 'cost', 'quit', 'bet', 'spit']);
+const info = v => `${v.base} – ${v.past} – ${v.pp} · ${v.de}`;
+const forms = v => [[v.base], alts(v.past), alts(v.pp)];
 function pattern(v){
   const b = v.base, p = alts(v.past)[0], pp = alts(v.pp)[0];
   if(b === p && p === pp) return 'aaa';
@@ -38,13 +44,21 @@ function makeTask(list, f, recent){
   if(!pool.length) return null;
   for(let i = 0; i < 40; i++){
     const task = pick(f.tasks), v = pick(pool);
-    const past = alts(v.past), pp = alts(v.pp), info = `${v.base} – ${v.past} – ${v.pp} · ${v.de}`;
+    const past = alts(v.past), pp = alts(v.pp);
     let t;
     if(task === 'formen') t = { sentence: `${v.base} (${v.de.split(',')[0]}) → ___ → ___`, blanks: [past, pp] };
-    if(task === 'deutsch') t = { sentence: `${v.de.split(',')[0]} → ___ → ___ → ___`, blanks: [[v.base], past, pp] };
+    if(task === 'deutsch'){
+      const de = v.de.split(',')[0];
+      // „aufwachen“ kann awake oder wake sein – jedes Verb mit dieser Bedeutung zählt
+      const gleich = list.filter(x => x.base !== 'be' && x.de.split(',')[0] === de);
+      t = { sentence: `${de} → ___ → ___ → ___`, blanks: forms(v), ...(gleich.length > 1 ? { gleich: gleich.map(x => ({ blanks: forms(x), info: info(x), word: { en: x.base, de: x.de } })) } : {}) };
+    }
     if(task === 'wahl'){
       const which = Math.random() < .5 ? 'past' : 'pp', right = which === 'past' ? past[0] : pp[0];
-      const wrong = [...new Set([v.base + (v.base.endsWith('e') ? 'd' : 'ed'), which === 'past' ? pp[0] : past[0], v.base])].filter(x => !alts(which === 'past' ? v.past : v.pp).includes(x)).slice(0, 2);
+      // Ersatz, falls zu wenig übrig bleibt (cut – cut – cut): „cutten“, „cuts“
+      const en = v.base + (/[^aeiou][aeiou][bdgmnpt]$/.test(v.base) ? v.base.slice(-1) : '') + 'en';
+      const ed = AUCH_ED.has(v.base) ? [] : [v.base + (v.base.endsWith('e') ? 'd' : 'ed')];
+      const wrong = [...new Set([...ed, which === 'past' ? pp[0] : past[0], v.base, en, v.base + 's'])].filter(x => !(which === 'past' ? past : pp).includes(x)).slice(0, 2);
       if(wrong.length < 2) continue;
       const opts = shuffle([right, ...wrong]);
       t = { question: `${which === 'past' ? 'Simple Past' : 'Past Participle (3. Form)'} von „${v.base}“:`, options: opts, correct: opts.indexOf(right) };
@@ -54,10 +68,10 @@ function makeTask(list, f, recent){
       const kinds = f.kinds.filter(k => T[task][k]?.length); if(!kinds.length) continue;
       const kind = pick(kinds), tpl = pick(T[task][kind]);
       const [S, p, poss] = pick(kind === 'q' ? SUBJ.filter(s => s[1] !== 1) : SUBJ);
-      const c = pick(COMP[v.base]).replace(/\{poss\}/g, poss);
+      const c = pick(COMP[v.base]).replace(/\{poss\}/g, poss).replace('{refl}', SELF[poss]);
       const have = p === 3 ? 'has' : 'have', aux = task === 'past' ? 'did' : task === 'perfect' ? have : 'had';
       const sub = S === 'I' ? 'I' : S.replace(/^(He|She|We|They|You|My|Our|The)\b/, m => m.toLowerCase());
-      let sentence = tpl, blanks = [];
+      let sentence = S === 'I' ? tpl.replace('when I called', 'when Mum called') : tpl, blanks = [];
       const hint = `(${v.base})`;
       if(kind === 'q'){ sentence = sentence.replace('{Q}', '___').replace('{V}', `___ ${hint}`); blanks = [[aux], task === 'past' ? [v.base] : pp]; }
       else if(kind === 'neg'){ sentence = sentence.replace('{N}', `___ (not / ${v.base})`); blanks = [task === 'past' ? [`didn't ${v.base}`] : pp.map(x => `${aux}n't ${x}`)]; }
@@ -70,7 +84,7 @@ function makeTask(list, f, recent){
     if(!t) continue;
     const key = t.sentence || t.question;
     if(recent.includes(key)) continue;
-    return { task, info, ...t };
+    return { task, info: info(v), word: { en: v.base, de: v.de }, ...t };
   }
   return null;
 }
@@ -82,7 +96,7 @@ export function irrtrainer(set, ctx){
   const k = store.settings().klasse || 0;
   const st = {
     f: { tasks: k && k < 6 ? ['formen', 'deutsch', 'past', 'wahl'] : TASKS.map(x => x[0]), patterns: PATTERNS.map(x => x[0]), scope: k && k < 8 ? 'common' : 'all', kinds: ['aff', 'neg', 'q'], ...(saved.f || {}) },
-    open: saved.open ?? true, task: saved.task || null, values: saved.values || [], chosen: saved.chosen ?? null, answered: !!saved.answered,
+    open: saved.open ?? autoOpen(), task: saved.task || null, values: saved.values || [], chosen: saved.chosen ?? null, answered: !!saved.answered,
     ok: saved.ok || 0, all: saved.all || 0, streak: saved.streak || 0, recent: saved.recent || []
   };
   const save = () => store.set(KEY, { f: st.f, open: st.open, task: st.task, values: st.values, chosen: st.chosen, answered: st.answered, ok: st.ok, all: st.all, streak: st.streak, recent: st.recent.slice(-40) });
@@ -92,6 +106,7 @@ export function irrtrainer(set, ctx){
     <div class="gen-foot"><button class="btn" data-go>Prüfen</button><button class="btn ghost" data-skip>Überspringen</button></div></div>`;
   const $ = s => card.body.querySelector(s);
   let list = null;
+  const lock = sperre();
   const chip = (on, attrs, label, title = '') => `<button type="button" class="gf-chip${on ? ' on' : ''}" ${attrs}${title ? ` title="${esc(title)}"` : ''}>${esc(label)}</button>`;
   const toggle = (arr, v) => arr.includes(v) ? (arr.length > 1 ? arr.filter(x => x !== v) : arr) : [...arr, v];
 
@@ -123,24 +138,31 @@ export function irrtrainer(set, ctx){
     $('[data-skip]').hidden = st.answered;
     if(st.answered){
       const ok = right();
-      const sol = t.options ? '' : `<p class="gen-solution">${splitBlanks(t.sentence).map((p, i) => words(i ? p.replace(/^\s*\([^)]*\)/, '') : p) + (i < t.blanks.length ? `<b>${esc(t.blanks[i][0])}</b>` : '')).join('')}</p>`;
+      const sol = t.options ? '' : solutionHtml(t);
       $('.gen-feedback').innerHTML = `<div class="gen-fb ${ok ? 'good' : 'bad'}"><div class="gen-fb-head">${ok ? 'Richtig!' : 'Nicht ganz – so ist es richtig:'}</div>${ok ? '' : sol}
-        <div class="gen-why">${esc(t.info)}<a href="#/wortschatz/verben/liste" class="gen-rule">Liste ansehen</a></div></div>`;
+        <div class="gen-why">${esc(t.info)}<a href="#/wortschatz/verben/liste" class="gen-rule">Liste ansehen</a></div>
+        ${t.word ? '<button type="button" class="btn ghost small" data-addw>+ Wortliste</button>' : ''}</div>`;
     } else $('.gen-feedback').innerHTML = '';
   }
-  function stats(){ $('.gen-stats').innerHTML = st.all ? `<b>${st.ok}</b> von ${st.all} richtig${st.streak > 1 ? ` · Serie ${st.streak}` : ''}` : ''; }
+  function stats(){ $('.gen-stats').innerHTML = statsHtml(st); }
   function next(){
-    st.task = makeTask(list, st.f, st.recent); st.values = []; st.chosen = null; st.answered = false;
-    if(!st.task){ $('.ff-task').innerHTML = '<p class="empty">Mit dieser Auswahl gibt es keine Aufgaben.</p>'; return; }
+    if(!list) return;
+    st.task = fresh(st, recent => makeTask(list, st.f, recent)); st.values = []; st.chosen = null; st.answered = false;
+    lock.zu();
+    if(!st.task){ emptyState(card.body); save(); return; }
+    $('.gen-foot').hidden = false;
     st.recent = [...st.recent, st.task.sentence || st.task.question].slice(-40);
     save(); drawTask(); stats();
     card.body.querySelector('.ff-task input')?.focus({ preventScroll: true });
   }
   function answer(choice){
     const t = st.task;
+    if(!t) return;
     if(t.options) st.chosen = choice;
-    else { st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); if(st.values.every(v => !v.trim())) return; }
-    st.answered = true;
+    else { st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); if(st.values.every(v => !v.trim())){ $('.gen-feedback').innerHTML = LEER; $('.ff-task input').focus(); return; } }
+    st.answered = true; lock.zu();
+    const g = t.gleich?.find(x => same(st.values[0] || '', x.blanks[0]));
+    if(g) Object.assign(t, g);
     const ok = right();
     st.all++; if(ok){ st.ok++; st.streak++; } else st.streak = 0;
     if(t.options) note(ctx, 'm', { question: t.question, options: t.options, correctIndex: t.correct }, ok);
@@ -152,6 +174,8 @@ export function irrtrainer(set, ctx){
   }
   card.body.addEventListener('click', e => {
     const f = st.f; let changed = false;
+    if(lock.ist() && e.target.closest('[data-go],[data-skip],[data-opt]')) return;
+    if(e.target.closest('[data-reset]')){ st.ok = st.all = st.streak = 0; save(); stats(); card.clearResult(); return; }
     if(e.target.closest('[data-open]')){ st.open = !st.open; save(); drawFilter(); return; }
     const a = e.target.closest('[data-task]'); if(a){ f.tasks = toggle(f.tasks, a.dataset.task); changed = true; }
     const b = e.target.closest('[data-kind]'); if(b){ f.kinds = toggle(f.kinds, b.dataset.kind); changed = true; }
@@ -159,12 +183,13 @@ export function irrtrainer(set, ctx){
     const d = e.target.closest('[data-scope]'); if(d){ f.scope = d.dataset.scope; changed = true; }
     if(changed){ drawFilter(); next(); return; }
     const o = e.target.closest('[data-opt]'); if(o && !st.answered){ answer(+o.dataset.opt); return; }
+    if(e.target.closest('[data-addw]')){ const w = st.task.word; toast(store.addWord(w.en, w.de, 'Verben-Trainer') ? `„${w.en}“ in der Wortliste` : 'Steht schon in der Wortliste'); return; }
     if(e.target.closest('[data-skip]')){ next(); return; }
     if(e.target.closest('[data-go]')) st.answered ? next() : answer();
   });
-  card.body.addEventListener('input', e => { if(e.target.matches('.ff-task input')){ st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); save(); } });
+  card.body.addEventListener('input', e => { if(e.target.matches('.ff-task input')){ if(!st.answered) $('.gen-feedback').innerHTML = ''; st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); save(); } });
   card.body.addEventListener('keydown', e => {
-    if(!e.target.closest('.gen-main') || e.key !== 'Enter') return;
+    if(!e.target.closest('.gen-main') || e.key !== 'Enter' || e.target.closest('button, a')) return;   // Knöpfe und Links reagieren selbst
     e.preventDefault(); e.stopPropagation();
     const inputs = [...card.body.querySelectorAll('.ff-task input')], i = inputs.indexOf(e.target);
     if(!st.answered && i >= 0 && i < inputs.length - 1) inputs[i + 1].focus();

@@ -3,7 +3,7 @@ import { el, esc, icon } from '../util.js';
 import { manifest, entries } from '../data.js';
 import { store } from '../store.js';
 import { streak, dayDone, today } from './daily.js';
-import { renderSidebar } from '../shell.js';
+import { renderSidebar, klassenWahl } from '../shell.js';
 
 // Bilder für die Bereichs-Kacheln (SVG, nutzt die Schriften der Seite)
 const ART = {
@@ -73,6 +73,8 @@ export function homeView(main){
         <a class="mini" href="#/statistik">${icon('chart')}<span><b>Fortschritt</b><small>${entries.length} Einträge</small></span></a>
       </div>
     </div></div>`));
+  // noch keine Klasse gewählt: kurz fragen (danach steht hier nichts Zusätzliches)
+  if(!store.settings().klasse) main.querySelector('.hero-actions').before(klassenWahl());
   // Kachelbilder sollen die Fläche ausfüllen
   main.querySelectorAll('.area-art svg').forEach(s => { s.style.width = '100%'; s.style.height = '120px'; s.style.display = 'block'; });
 }
