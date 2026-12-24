@@ -63,7 +63,7 @@ function musterBild(typ) {
     s += schrift(x0 + (M.breite(n) * L) / 2, H + 28, `Figur ${n}`);
     x0 += M.breite(n) * L + luecke;
   }
-  return svg(Math.ceil(x0 - luecke + 10), Math.ceil(H + 36), s, `Streichholzmuster: Figur 1, 2 und 3 aus ${M.einheit}. Figur n besteht aus n davon.`, 560);
+  return svg(Math.ceil(x0 - luecke + 10), Math.ceil(H + 36), s, `Streichholzmuster: Figur 1, 2 und 3 aus ${M.einheit}. Figur n besteht aus n davon.`, Math.min(560, Math.round((x0 - luecke + 10) * 1.3)));
 }
 
 // ---------- Aufstellen ----------

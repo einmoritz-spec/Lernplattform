@@ -12,6 +12,16 @@ let fehler = 0, n = 0;
 const ohne = new Set(), melde = (...x) => { fehler++; if (fehler < +(process.env.MAX || 40)) console.log('✗', ...x); };
 const kaputt = (s) => /NaN|undefined|Infinity|\[object|\$\{|\\pi[a-z]|x = x =/.test(String(s ?? ''));
 const roh = (s) => String(s ?? '').replace(/<svg[\s\S]*?<\/svg>/g, (b) => b.slice(-600));
+// Zeichnung: jeder Punkt braucht zwei endliche Zahlen, sonst bricht das Zeichnen im Browser ab
+const endlich = (...v) => v.every((x) => Number.isFinite(x));
+function bildOk(wo, wann, g) {
+  if (!g) return;
+  for (const p of g.polygone || []) if (!p.punkte?.every((q) => Array.isArray(q) && endlich(q[0], q[1]))) melde(wo, wann, 'Zeichnung: Vieleck mit ungültigem Punkt');
+  for (const p of [...(g.punkte || []), ...(g.texte || [])]) if (!endlich(p.x, p.y)) melde(wo, wann, 'Zeichnung: Punkt ohne Koordinaten');
+  for (const f of g.funktionen || []) if (typeof f.f !== 'function') melde(wo, wann, 'Zeichnung: Funktion fehlt');
+  for (const f of g.flaechen || []) if (!endlich(f.a, f.b)) melde(wo, wann, 'Zeichnung: Fläche ohne Grenzen');
+}
+
 for (const id of IDS) {
   const mod = await import(`../js/trainer/${id}/index.js`);
   for (const art of [undefined, 'mix', ...(mod.arten || []).map((x) => x.id)]) {
@@ -23,6 +33,7 @@ for (const id of IDS) {
         const a = mache(), wo = `${id}/${art}/${stufe}/${4000 + i * 31}`;
         if (JSON.stringify([a.text, a.tex]) !== JSON.stringify((({ text, tex }) => [text, tex])(mache()))) melde(wo, 'nicht reproduzierbar');
         if (kaputt(a.text) || kaputt(JSON.stringify(a.tex))) melde(wo, 'Aufgabentext', roh(a.text), a.tex);
+        bildOk(wo, 'Aufgabe', a.grafik);
         const ctx = { antworten: {}, nr: 0 }, teile = [roh(a.text), JSON.stringify(a.tex)];
         let s, k = 0;
         while ((s = a.naechster(ctx))) {
@@ -36,7 +47,7 @@ for (const id of IDS) {
           else { let r; try { r = s.pruefe(w, ctx); } catch (err) { r = { ok: false, hinweis: err.message }; } if (!r.ok) { melde(wo, s.id, JSON.stringify(w).slice(0, 120), r.hinweis); break; } ctx.antworten[s.id] = r.wert ?? s.loesungWert; }
           if (w === undefined) ctx.antworten[s.id] = s.loesungWert;
           ctx.nr++;
-          a.nachSchritt?.(s.id, ctx);
+          bildOk(wo, s.id, a.nachSchritt?.(s.id, ctx));
         }
         je[stufe].add(teile.join('|'));
       }

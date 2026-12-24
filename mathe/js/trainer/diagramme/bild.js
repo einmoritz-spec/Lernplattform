@@ -15,6 +15,8 @@ function achseY(B, H, { min, max, schritt, titel, L = 40, O = 24, U = 34, jede =
   const y = (v) => O + (H - O - U) * (1 - (v - min) / (max - min));
   let s = titel ? txt(4, 12, titel, { a: 'start', s: 11, f: '#64748b' }) : '';
   const n = Math.round((max - min) / schritt);
+  // ab 13 Teilstrichen nur jeden zweiten beschriften, ab 25 jeden fünften
+  if (jede === 1) jede = n > 24 ? 5 : n > 12 ? 2 : 1;
   for (let i = 0; i <= n; i++) {
     const v = min + i * schritt;
     s += linie(L, y(v), B - 8, y(v), '#e2e8f0', 1);

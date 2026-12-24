@@ -61,7 +61,7 @@ function begriffe(stufe) {
 const RICHTUNGEN = [[1, 2], [2, 1], [1, -2], [2, -1], [1, 1], [1, -1], [3, 1], [1, 3]];
 function strecken(punkte) {
   const max = Math.max(5, ...punkte.flatMap((p) => p.map(Math.abs)));
-  return { funktionen: [], polygone: punkte.length > 2 ? [g([punkte[0], punkte[1]], 0), g([punkte[2], punkte[3]], 1)] : [], punkte: punkte.map(([x, y], i) => ({ x, y, farbe: FARBEN[i < 2 ? 0 : 1], r: 4.5, label: 'ABCD'[i] })), mitte: { x: 0, y: 0 }, einheiten: { x: 2 * max + 3, y: 2 * max + 3 } };
+  return { funktionen: [], polygone: punkte.length > 2 ? [g([punkte[0], punkte[1]], 0), ...(punkte.length > 3 ? [g([punkte[2], punkte[3]], 1)] : [])] : [], punkte: punkte.map(([x, y], i) => ({ x, y, farbe: FARBEN[i < 2 ? 0 : 1], r: 4.5, label: 'ABCD'[i] })), mitte: { x: 0, y: 0 }, einheiten: { x: 2 * max + 3, y: 2 * max + 3 } };
 }
 const richtungText = (dx, dy) => `\\(${dx}\\) nach rechts, \\(${dy}\\) nach oben`;
 
