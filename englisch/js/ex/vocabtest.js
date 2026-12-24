@@ -29,7 +29,7 @@ export function vocabTest(words, opts = {}){
 
   const head = () => `<div class="vt-top"><button class="btn ghost small" data-dir>${dirEn ? 'Deutsch' : 'Englisch'} ${icon('swap')} ${dirEn ? 'Englisch' : 'Deutsch'}</button><span class="vt-count"></span></div>`;
   function start(list){
-    queue = shuffle(list).map(w => ({ w, tries: 0 })); firstTry = 0; wrong = []; total = queue.length;
+    queue = shuffle(list).map(w => ({ w, tries: 0 })); firstTry = 0; wrong = []; total = queue.length; card.melden.neu();
     card.body.innerHTML = head() + `<div class="vt-q"></div><div class="vt-row"><input class="blank vt-in" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn" data-go>Prüfen</button></div><div class="vt-fb"></div>`;
     next();
   }
@@ -59,6 +59,7 @@ export function vocabTest(words, opts = {}){
     const alts = gleich.flatMap(w => dirEn ? altsEn(w.en) : altsDe(w.de));
     const ok = same(inp.value, alts);
     inp.classList.add(ok ? 'ok' : 'bad'); inp.readOnly = true; answered = true;
+    if(cur.tries === 0) card.melden.antwort({ ok, q: dirEn ? cur.w.de : cur.w.en, e: inp.value, r: dirEn ? cur.w.en : cur.w.de });
     if(opts.leitner && cur.tries === 0){ const b = store.box(cur.w.en); store.setBox(cur.w.en, ok ? Math.min(5, b + 1) : 1); }
     if(ok){ if(cur.tries === 0) firstTry++; queue.shift(); }
     else { if(cur.tries === 0) wrong.push(cur.w); cur.tries++; queue.push(queue.shift()); }

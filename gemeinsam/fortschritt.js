@@ -14,6 +14,8 @@ const lies = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch 
 const setze = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
 const konf = () => lies(K);
 const an = () => !!konf()?.geraet;
+// Gemeldet werden nur die Fächer aus der Einladung (Einladungen ohne Angabe stammen aus der Zeit, als es nur Mathe gab)
+const faecher = (c = konf()) => { const l = (Array.isArray(c?.faecher) ? c.faecher : []).filter((x) => Object.hasOwn(FAECHER, x)); return l.length ? l : ['mathe']; };
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
 /* ---------- Protokoll (IndexedDB): e Einträge, w Wochensummen, s Lernstand je Fach ---------- */
@@ -55,7 +57,7 @@ function form(o) {
   return x;
 }
 function eintrag(o) {
-  if (!an() || !FAECHER[o?.x] || !o.i) return;
+  if (!an() || !faecher().includes(o?.x) || !o.i) return;
   const x = form(o);
   reihe = reihe.then(() => tx('e', 'readwrite', (s) => { s('e').put(x); })).then(() => { offen(); spaeter(); }).catch(() => { });
 }
@@ -64,7 +66,7 @@ function eintrag(o) {
 let zustand = '';
 const setzeZustand = (z) => { zustand = z; dispatchEvent(new Event('lp-melden')); };
 async function inhalt() {
-  for (const [x, fn] of Object.entries(staende)) { let d; try { d = await fn(); } catch { continue; } if (d) await tx('s', 'readwrite', (s) => { s('s').put({ x, d }); }); }
+  for (const [x, fn] of Object.entries(staende)) { if (!faecher().includes(x)) continue; let d; try { d = await fn(); } catch { continue; } if (d) await tx('s', 'readwrite', (s) => { s('s').put({ x, d }); }); }
   return tx(['e', 'w', 's'], 'readonly', async (s, hol) => { const [e, w, st] = await Promise.all(['e', 'w', 's'].map((n) => hol(s(n).getAll()))); return { v: 1, zeit: Date.now(), e, w, s: Object.fromEntries(st.map((y) => [y.x, y.d])) }; });
 }
 async function meldenJetzt(knapp) {
@@ -106,9 +108,15 @@ async function verbinden(p, mitFrueher) {
   if (r?.status >= 500) return 'Der Server antwortet gerade nicht. Bitte später noch einmal.';
   if (!r?.ok) return r ? 'Der Code wurde inzwischen benutzt oder ist abgelaufen.' : 'Keine Verbindung. Bitte noch einmal versuchen.';
   await leeren();
-  if (!setze(K, { geraet: p.geraet, tok: p.eigen, schl: p.schl, von: p.von, seit: Date.now() })) { await ruf('DELETE', '/g/' + p.geraet, { tok: p.eigen }).catch(() => { }); return 'Der Speicher dieses Browsers ist voll oder gesperrt.'; }
-  if (mitFrueher) for (const [x, fn] of Object.entries(davor)) try { for (const o of await fn()) eintrag({ ...o, x }); } catch { /* ohne Früheres weiter */ }
+  if (!setze(K, { geraet: p.geraet, tok: p.eigen, schl: p.schl, von: p.von, faecher: faecher(p), seit: Date.now(), ...(mitFrueher ? { davor: faecher(p) } : {}) })) { await ruf('DELETE', '/g/' + p.geraet, { tok: p.eigen }).catch(() => { }); return 'Der Speicher dieses Browsers ist voll oder gesperrt.'; }
+  for (const x of Object.keys(davor)) await frueheres(x);
   offen(); await melden(); return '';
+}
+/* Früheres eines Fachs mitschicken. Ist das Fach gerade nicht offen, passiert es beim nächsten Öffnen dort (Merker „davor“) */
+async function frueheres(x) {
+  const c = konf(); if (!c?.davor?.includes(x) || !davor[x]) return;
+  setze(K, { ...c, davor: c.davor.filter((y) => y !== x) });
+  try { for (const o of await davor[x]()) eintrag({ ...o, x }); } catch { /* ohne Früheres weiter */ }
 }
 async function endeNachholen() {
   const l = lies(KE); if (!l?.length || !navigator.onLine) return;
@@ -140,7 +148,7 @@ function kasten(html) {
   (b.querySelector('input:not([type=checkbox])') || b.querySelector('.lpm-haupt'))?.focus({ preventScroll: true }); // am Handy zuerst lesen, nicht zum Knopf springen
   return b;
 }
-const LISTE = `<div class="lpm-karte"><h3>Das wird übertragen</h3><ul><li>welche Aufgaben du wann und wie lange geübt hast</li><li>falsche Antworten, Tipps und geöffnete Lösungen</li><li>Klassenarbeiten und Prüfungen aus der App</li></ul></div>
+const LISTE = (c) => `<div class="lpm-karte"><h3>Das wird übertragen</h3><ul><li>welche Aufgaben in ${faecher(c).map((x) => FAECHER[x]).join(' und ')} du wann und wie lange geübt hast</li><li>falsche Antworten, Tipps und geöffnete Lösungen</li><li>Klassenarbeiten und Prüfungen aus der App</li></ul></div>
   <div class="lpm-karte"><h3>Das bleibt bei dir</h3><ul><li>eigene Texte, Zettel und Notizen</li><li>deine Wortliste und Einstellungen</li></ul></div>`;
 // iPhone und iPad: Safari und die installierte App haben getrennte Speicher
 const iosBrowser = () => (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) && !navigator.standalone;
@@ -161,7 +169,7 @@ async function einladung(code) {
   const wer = esc(p.von || 'deinem Lehrer');
   const b = kasten(`<h2>Mit ${wer} verbinden</h2><p>${esc(p.von || 'Dein Lehrer')} sieht dann, was du geübt hast, und kann die nächste Stunde darauf abstimmen.</p>
     ${iosBrowser() ? `<p class="lpm-hinweis">Übst du in der App vom Home-Bildschirm? Dann verbinde dort: Einstellungen oder Menü öffnen, „Mit Lehrer verbinden“ und diesen Code eingeben: <b class="lpm-ganz">${esc(codeSchoen(codeNormal(code)))}</b></p>` : ''}
-    ${LISTE}${Object.keys(davor).length ? '<label class="lpm-haken"><input type="checkbox"><span>Auch schicken, was ich bisher geübt habe</span></label>' : ''}
+    ${LISTE(p)}${Object.keys(davor).length ? '<label class="lpm-haken"><input type="checkbox"><span>Auch schicken, was ich bisher geübt habe</span></label>' : ''}
     <p class="lpm-klein">Bist du unter 16, frag vorher deine Eltern. Trennen kannst du jederzeit, dann werden die Daten vom Server gelöscht.</p>
     <p class="lpm-fehler" role="alert"></p><div class="lpm-knoepfe"><button data-m="zu">Nicht verbinden</button><button class="lpm-haupt" data-m="ok">Verbinden</button></div>`);
   const ok = b.querySelector('[data-m="ok"]');
@@ -177,7 +185,7 @@ const wann = () => { const t = lies(KZ); return t ? new Date(t).toLocaleString('
 function zustandAnsicht(hinweis = '') {
   const c = konf(); if (!c) { codeAnsicht(); return; }
   const b = kasten(`<h2>Verbunden mit ${esc(c.von || 'deinem Lehrer')}</h2>${hinweis ? `<p class="lpm-hinweis">${esc(hinweis)}</p>` : ''}
-    <p>Zuletzt gemeldet: ${esc(wann())}${lies(KO) ? '. Neues wird geschickt, sobald du online bist.' : ''}</p>${LISTE}
+    <p>Zuletzt gemeldet: ${esc(wann())}${lies(KO) ? '. Neues wird geschickt, sobald du online bist.' : ''}</p>${LISTE(c)}
     <div class="lpm-knoepfe"><button class="lpm-weg" data-m="weg">Verbindung trennen</button><button class="lpm-haupt" data-m="zu">Fertig</button></div>`);
   b.querySelector('[data-m="weg"]').onclick = async (e) => {
     const k = e.currentTarget; if (!k.dataset.sicher) { k.dataset.sicher = '1'; k.textContent = 'Wirklich trennen und Daten löschen?'; return; }
@@ -192,7 +200,7 @@ function ausAdresse() {
   const code = location.hash.slice(LINK.length); history.replaceState(history.state, '', location.pathname + location.search + '#/'); // Code nicht im Verlauf lassen
   if (document.readyState === 'loading') addEventListener('DOMContentLoaded', () => einladung(code), { once: true }); else einladung(code);
 }
-window.LPMelden = { an, eintrag, oeffnen, melden: () => melden(), trennen, stand: (x, fn) => { staende[x] = fn; }, fruehere: (x, fn) => { davor[x] = fn; }, von: () => konf()?.von || '', zustand: () => zustand };
+window.LPMelden = { an, eintrag, oeffnen, melden: () => melden(), trennen, stand: (x, fn) => { staende[x] = fn; }, fruehere: (x, fn) => { davor[x] = fn; frueheres(x); }, von: () => konf()?.von || '', zustand: () => zustand };
 dispatchEvent(new Event('lp-melden-bereit'));
 addEventListener('hashchange', (e) => { if (location.hash.startsWith(LINK)) { e.stopImmediatePropagation(); ausAdresse(); } }, true);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && an() && lies(KO)) melden(true); });

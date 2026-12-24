@@ -1,4 +1,5 @@
 // Seiten für Übungssammlungen, Vokabeln, Texte, Schreibaufgaben und die Verbliste
+import { meldeText } from '../melden.js';
 import { $, el, esc, icon, paragraphs, words, tts, toast, shuffle, gapHint, tabellen } from '../util.js';
 import { load, href } from '../data.js';
 import { store } from '../store.js';
@@ -288,7 +289,7 @@ export async function openView(entry, main){
   g.addEventListener('change', e => {
     if(!e.target.matches('.checklist input')) return;
     store.setDraft(`${entry.key}/check`, boxes.map(b => +b.checked).join(''));
-    if(boxes.every(b => b.checked)){ store.markDone(id); score.textContent = 'geschafft'; score.className = 'score full'; toast('Alle Punkte erfüllt – stark!'); }
+    if(boxes.every(b => b.checked)){ if(!store.isDone(id)) meldeText(entry); store.markDone(id); score.textContent = 'geschafft'; score.className = 'score full'; toast('Alle Punkte erfüllt – stark!'); }
   });
   g.addEventListener('click', e => { const b = e.target.closest('[data-sample]'); if(b){ const s = b.nextElementSibling; s.hidden = !s.hidden; b.textContent = s.hidden ? 'Musterlösung zeigen' : 'Musterlösung verbergen'; } });
 }

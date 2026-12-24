@@ -21,15 +21,16 @@ function tokenGame({ set, ctx, units, renderContext }){
   let rows;
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       rows.forEach((r, i) => {
         const u = units[i], ans = r.answer.map(k => r.pool[k]);
         const ok = ans.join('|') === u.target.join('|') || (!u.cls && ans.length === u.target.length && same(ans.join(' '), [u.target.join(' ')]));
         r.state = ok ? 'ok' : ans.length ? 'bad' : ''; r.wrongAt = ok ? [] : ans.map((t, k) => t !== u.target[k]);
         draw(i);
-        if(ok) c++;
+        const satz = l => l.join(u.cls ? '' : ' ');
+        if(ok) c++; else if(ans.length) falsch.push({ i, q: u.cls ? set.items[i].context : 'Wörter ordnen', e: satz(ans), r: satz(u.target) + (u.end || '') });
       });
-      return { correct: c, total: rows.length };
+      return { correct: c, total: rows.length, falsch };
     },
     solve(){ rows.forEach((r, i) => {
       const used = new Set(); r.answer = units[i].target.map(t => { const k = r.pool.findIndex((p, j) => p === t && !used.has(j)); used.add(k); return k; });

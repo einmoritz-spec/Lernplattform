@@ -3,6 +3,7 @@ import { el, esc, icon } from '../util.js';
 import { store } from '../store.js';
 import { ruleHint } from '../mistakes.js';
 import { entryByKey } from '../data.js';
+import { meldeKarte } from '../melden.js';
 
 export function makeCard({ id, title, check, solve, reset, anchor, rule }){
   const foot = check ? `
@@ -22,6 +23,7 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
   const hint = rule && check ? ruleHint(rule) : null;
   if(hint){ const f = card.querySelector('.ex-foot'); f ? f.before(hint) : card.append(hint); }
 
+  const melden = meldeKarte(id);   // für „Mit Lehrer verbinden“
   const markBtn = card.querySelector('[data-mark]');
   const showScore = () => {
     const r = store.result(id) || {}, done = !!id && store.isDone(id);
@@ -63,7 +65,8 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
       if(save && id && !gesehen()){ store.save(id, correct, total); showScore(); }
     },
     clearResult(){ zeige('', ''); },
-    done(){ if(id){ store.markDone(id); showScore(); } }
+    done(){ if(id){ store.markDone(id); showScore(); } },
+    melden
   };
 
   card.addEventListener('click', e => {
@@ -71,10 +74,10 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
     if(!b || !card.contains(b)) return;
     if(b.dataset.a === 'check' && check){
       if(leer()) zeige('Erst Antworten eintragen', 'mid');
-      else { const r = check(); if(r){ api.result(r.correct, r.total); if(hint) hint.hidden = r.correct === r.total; } }
+      else { const r = check(); if(r){ if(!gesehen()) melden.geprueft(r); api.result(r.correct, r.total); if(hint) hint.hidden = r.correct === r.total; } }
     }
-    if(b.dataset.a === 'solve' && solve){ solve(); resultEl?.classList.add('seen'); }
-    if(b.dataset.a === 'reset' && reset){ reset(); resultEl?.classList.remove('seen'); api.clearResult(); if(hint) hint.hidden = true; }
+    if(b.dataset.a === 'solve' && solve){ if(!gesehen()) melden.loesung(); solve(); resultEl?.classList.add('seen'); }
+    if(b.dataset.a === 'reset' && reset){ reset(); melden.neu(); resultEl?.classList.remove('seen'); api.clearResult(); if(hint) hint.hidden = true; }
   });
   // Antwort geändert → alte Farben und das alte Ergebnis passen nicht mehr
   const geaendert = e => {

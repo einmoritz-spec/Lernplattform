@@ -558,7 +558,8 @@ const MENU = [
   { act: 'zettelListe', svg: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>', title: 'Notizen', count: () => window.Zettel?.anzahl() || '', neben: { act: 'zettel', tip: 'Notiz anheften', svg: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>' } },
   { act: 'settings', icon: 'gear', title: 'Einstellungen' },
   { act: 'teilen', icon: 'share', title: 'Teilen' },
-  { act: 'sichern', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>', title: 'Sichern & Laden' }
+  { act: 'sichern', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>', title: 'Sichern & Laden' },
+  { act: 'lehrer', svg: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.4-3.4 2.7-5.2 6-5.2s5.6 1.8 6 5.2M18 8v6M15 11h6"/></svg>', title: 'Mit Lehrer verbinden' }
 ];
 function closeMenu(){
   const m = $('.top-menu'), drin = m?.contains(document.activeElement);
@@ -581,7 +582,7 @@ function openMenu(){
     const b = e.target.closest('[data-k]');
     if(b){ store.set('klasse', store.settings().klasse === +b.dataset.k ? null : +b.dataset.k); showKlasse(); closeMenu(); klasseNeu(); return; }
     const a = e.target.closest('[data-act]');
-    if(a){ closeMenu(); const w = a.dataset.act; if(w === 'zettel'){ setTimeout(() => window.Zettel?.start()); return; } if(w === 'zettelListe'){ setTimeout(() => window.Zettel?.sammlung()); return; } w === 'search' ? openSearch() : w === 'teilen' ? window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : w === 'sichern' ? window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : openSettings(); return; }
+    if(a){ closeMenu(); const w = a.dataset.act; if(w === 'zettel'){ setTimeout(() => window.Zettel?.start()); return; } if(w === 'zettelListe'){ setTimeout(() => window.Zettel?.sammlung()); return; } if(w === 'lehrer'){ window.LPMelden?.oeffnen(); return; } w === 'search' ? openSearch() : w === 'teilen' ? window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : w === 'sichern' ? window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : openSettings(); return; }
     if(e.target.closest('a')) closeMenu();
   });
   document.body.append(m);

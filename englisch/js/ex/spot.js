@@ -11,7 +11,7 @@ const hits = (it, k) => Array.isArray(it.wrong) ? k >= it.wrong[0] && k <= it.wr
 export function spot(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       rows().forEach((row, i) => {
         const it = set.items[i], pick = row.querySelector('.sp.sel'), inp = row.querySelector('input');
         const okWord = pick && hits(it, +pick.dataset.k);
@@ -25,8 +25,9 @@ export function spot(set, ctx){
         const tried = pick || inp.value.trim();
         inp.classList.toggle('ok', okFix); inp.classList.toggle('bad', !okFix && !!tried);
         if(okFix) c++;
+        else if(tried) falsch.push({ i, q: it.sentence, e: `${pick ? pick.textContent : '–'} → ${inp.value.trim() || '–'}`, r: soll[0] });
       });
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     solve(){
       rows().forEach((row, i) => {

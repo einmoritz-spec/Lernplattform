@@ -8,6 +8,7 @@ import { shuffleOptions } from '../ex/choice.js';
 import { pageHead, sidebarFor, setTotals } from './common.js';
 import { fragen as frage } from '../shell.js';
 import { note } from '../mistakes.js';
+import { meldePruefung } from '../melden.js';
 
 const CONF = {
   mc:   { n: 20, min: 12, label: 'Grammatik-Prüfung', text: '20 Multiple-Choice-Fragen aus allen Themen · 12 Minuten' },
@@ -176,13 +177,14 @@ function run(entry, main, lauf, neu){
     if(submitted) return; submitted = true; abgegeben = Date.now(); clearInterval(timer); vergiss(); frageZu();
     delete bar.dataset.run; weg.remove();
     if(lauf.ende) time.textContent = uhr(rest());
-    let c = 0;
+    let c = 0; const falsch = [];
     fragen().forEach((q, i) => {
       const it = items[i];
       if(it.options){
         const pick = q.querySelector('.opt.sel'), k = pick ? +pick.dataset.o : -1;
         q.querySelectorAll('.opt').forEach(x => { const o = +x.dataset.o; x.disabled = true; if(o === it.correctIndex) x.classList.add('ok'); else if(o === k) x.classList.add('bad'); });
         if(k === it.correctIndex) c++;
+        else falsch.push({ q: it.question, e: k < 0 ? 'keine Antwort' : it.options[k], r: it.options[it.correctIndex] });
         if(k >= 0) note({ src: it.src }, 'm', it, k === it.correctIndex);   // Unbeantwortetes ist kein Fehler
       } else {
         let good = true, getippt = false;
@@ -192,11 +194,13 @@ function run(entry, main, lauf, neu){
           if(!ok){ const s = document.createElement('span'); s.className = 'solution'; s.textContent = alts[0]; inp.after(s); }
         });
         if(good) c++;
+        else falsch.push({ q: it.sentence, e: getippt ? [...q.querySelectorAll('input.blank')].map(x => x.value.trim() || '–').join(' / ') : 'keine Antwort', r: blanksOf(it).map(a => a[0]).join(' / ') });
         if(!it.vocab && (good || getippt)) note({ src: it.src }, 's', it, good);
       }
     });
     const pct = Math.round(c / items.length * 100), note6 = NOTE(pct), passed = pct >= 80;
     store.save(id, c, items.length);
+    meldePruefung({ art: lauf.art, titel: lauf.title, n: items.length, ok: c, falsch: [...falsch].sort((a, b) => (a.e === 'keine Antwort') - (b.e === 'keine Antwort')), themen: items.map(it => it.from) });
     const um = zeit ? '<span class="exam-um">Die Zeit ist um!</span> ' : '';
     if(lauf.art === 'ka'){
       if(note6 <= 2){ store.markDone(id); store.markDone(lauf.gradeId); }

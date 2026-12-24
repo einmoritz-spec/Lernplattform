@@ -132,6 +132,7 @@ export function generator(set, ctx){
     st.all++; if(right){ st.ok++; st.streak++; } else st.streak = 0;
     const b = st.by[st.task.tense] || [0, 0]; b[1]++; if(right) b[0]++; st.by[st.task.tense] = b;
     note(ctx, 's', { sentence: strip(st.task.sentence), blanks: st.task.blanks }, right);
+    card.melden.antwort({ ok: right, q: strip(st.task.sentence), e: st.values.map(v => v.trim() || '–').join(' / '), r: st.task.blanks.map(b => b[0]).join(' / ') });
     if(st.ok >= 10) card.done();
     card.result(st.ok, st.all, false);
     save(); stats();
