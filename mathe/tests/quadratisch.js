@@ -6,6 +6,7 @@ const txt = (z) => z.text().replace(/−/g, '-');
 for (const art of [undefined, ...ARTEN.map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) {
   for (let i = 0; i < (art ? 80 : 700); i++) {
     const a = neueAufgabe(stufe, art);
+    if (!a.poly) continue; // Anzahl der Lösungen: tests/muster.js
     const p = a.poly, norm = p.normiert();
     // jede passende Methode einmal durchspielen
     const methoden = ['wurzel', 'ausklammern', 'pq', 'abc', 'substitution'];

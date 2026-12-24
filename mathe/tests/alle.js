@@ -14,3 +14,4 @@ import './diagnose.js';
 import './nachhilfe.js';
 import './arten2.js';
 import './frei.js';
+import './muster.js';

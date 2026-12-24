@@ -122,8 +122,8 @@ function grad(stufe) {
 
 // ---------- sin(bx) = c ----------
 function innen(stufe) {
-  const fn = stufe === 'schwer' ? wahl(['sin', 'cos']) : 'sin', F = FN[fn];
-  const b = stufe === 'leicht' ? wahl([2, 3]) : stufe === 'mittel' ? wahl([2, 3, 0.5]) : wahl([2, 3]);
+  const fn = stufe === 'leicht' ? 'sin' : wahl(['sin', 'cos']), F = FN[fn];
+  const b = stufe === 'leicht' ? 2 : stufe === 'mittel' ? wahl([2, 3, 0.5]) : wahl([2, 3]);
   // c so wählen, dass es Lösungen gibt (bei b = 0,5 läuft u nur bis π)
   const [c, cT] = wahl(stufe === 'leicht' ? [[0.5, '\\tfrac{1}{2}'], [Math.sqrt(3) / 2, '\\tfrac{\\sqrt{3}}{2}'], [Math.SQRT1_2, '\\tfrac{\\sqrt{2}}{2}'], [1, '1']]
     : SPEZ.alle.filter((v) => v[0] !== 0 && (b !== 0.5 || v[0] > 0)));

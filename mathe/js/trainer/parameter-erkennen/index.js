@@ -68,7 +68,7 @@ function erzeuge(stufe, art) {
     const T = (2 * Math.PI) / b;
     g.T = T;
     g.f = (x) => g.a * Math.sin(b * (x - g.c)) + g.d;
-    const bTex = b === 1 ? '' : b === 2 ? '2' : b === Math.PI ? '\\pi' : '\\tfrac{\\pi}{2}';
+    const bTex = b === 1 ? '' : b === 2 ? '2' : b === Math.PI ? '\\pi ' : '\\tfrac{\\pi}{2}';
     const cTex = g.c === 0 ? 'x' : Math.abs(g.c) === Math.PI / 2 ? `x ${g.c > 0 ? '-' : '+'} \\tfrac{\\pi}{2}` : `x${vz(-g.c)}`;
     g.tex = `f(x) = ${faktor(g.a)}\\sin\\left(${bTex}${b === 1 || g.c === 0 ? cTex : `\\left(${cTex}\\right)`}\\right)${plusD(g.d)}`;
     g.punkte = [{ x: g.c, y: g.d }, { x: g.c + T / 4, y: g.d + g.a }, { x: g.c + (3 * T) / 4, y: g.d - g.a }];

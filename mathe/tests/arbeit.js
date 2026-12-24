@@ -65,7 +65,7 @@ for (const id of ids) {
 }
 
 // Generische Themen (aus Trainern): erzeugbar, Texte sauber, Code-Rundreise, Muster soweit ableitbar
-const musterTeil = (st) => (st._f ? (st._plain ? { t: st._plain } : undefined) : st.eingabe.art === 'felder' && Array.isArray(st._soll) ? Object.fromEntries(st._soll.map((v, k) => [`v${k}`, fmt(v)])) : st.eingabe.art === 'auswahl' ? st._soll : st.eingabe.art === 'reihen' ? st._soll : undefined);
+const musterTeil = (st) => (st._f ? (st._plain ? { t: st._plain } : undefined) : st.eingabe.art === 'felder' && Array.isArray(st._soll) ? Object.fromEntries(st._soll.map((v, k) => [st.eingabe.felder[k].name, fmt(v)])) : st.eingabe.art === 'auswahl' ? st._soll : st.eingabe.art === 'reihen' ? st._soll : undefined);
 let generisch = 0;
 for (const t of Object.keys(THEMEN).filter((x) => !ids.includes(x))) {
   const m = await ladeThema(t);

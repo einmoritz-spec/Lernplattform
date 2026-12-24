@@ -30,7 +30,7 @@ function eigenschaften(stufe) {
   const d = stufe === 'leicht' ? 0 : wahl([-2, -1, 0, 1, 2]);
   const f = (x) => a * Math.sin(b * (x - c)) + d;
   const T = (2 * PI) / b;
-  const bTex = b === 1 ? '' : b === PI ? '\\pi' : b === PI / 2 ? '\\tfrac{\\pi}{2}' : z(b);
+  const bTex = b === 1 ? '' : b === PI ? '\\pi ' : b === PI / 2 ? '\\tfrac{\\pi}{2}' : z(b);
   const innen = c === 0 ? `${bTex}x` : `${bTex}${bTex ? '\\left(' : ''}x ${c > 0 ? '-' : '+'} ${piTex(Math.abs(c)) === z(Math.abs(c)) ? z(Math.abs(c)) : piTex(Math.abs(c))}${bTex ? '\\right)' : ''}`;
   const tex = `f(x) = ${fakMal(a)}\\sin\\left(${innen}\\right)${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''}`;
   const sch = [
@@ -77,7 +77,7 @@ function ablesen(stufe) {
   const c = stufe === 'schwer' ? wahl([1, -1]) : 0;
   const b = (2 * PI) / p;
   const f = (x) => a * Math.sin(b * (x - c)) + d;
-  const bTex = p === 2 ? '\\pi' : (p % 2 === 0 ? `\\tfrac{\\pi}{${p / 2}}` : `\\tfrac{2\\pi}{${p}}`);
+  const bTex = p === 2 ? '\\pi ' : (p % 2 === 0 ? `\\tfrac{\\pi}{${p / 2}}` : `\\tfrac{2\\pi}{${p}}`);
   const innen = c ? `${bTex}\\left(x ${c > 0 ? '-' : '+'} ${Math.abs(c)}\\right)` : `${bTex}x`;
   const term = `${fakMal(a)}\\sin\\left(${innen}\\right)${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''}`;
   const sch = [];
@@ -102,7 +102,7 @@ function ablesen(stufe) {
 }
 
 // ---------- Wirkung der Parameter ----------
-const BW = [[2, '2', '\\tfrac{1}{2}'], [3, '3', '\\tfrac{1}{3}'], [0.5, '\\tfrac{1}{2}', '2'], [PI, '\\pi', '\\tfrac{1}{\\pi}']];
+const BW = [[2, '2', '\\tfrac{1}{2}'], [3, '3', '\\tfrac{1}{3}'], [0.5, '\\tfrac{1}{2}', '2'], [PI, '\\pi ', '\\tfrac{1}{\\pi}']];
 function parameter(stufe) {
   const a = wahl([2, 3, 0.5, -2, -1, -0.5, 1.5]), [b, bT, bInv] = wahl(BW);
   const d = stufe === 'leicht' ? 0 : wahl([-3, -1, 1, 2]);

@@ -175,7 +175,7 @@ function bauen({ f, g = null, grenzen, ns = null, text, tex, nsFrage, nsTipps })
   const schraffur = { flaechen: [{ f: fn[0], g: fn[1], a, b, farbe: FARBEN[0] }] };
   const marken = zwischen ? { punkte: grenzen.map((z) => ({ x: z, y: f.wert(z), farbe: FARBEN[5] })) } : { kreuze: grenzen.map((z) => ({ x: z, y: 0 })) };
   return {
-    text, tex, werte: { L, d, F, teilI, flaeche, f, g }, schritte,
+    text, tex, werte: { L, grenzen, d, F, teilI, flaeche, f, g }, schritte,
     grafik: { funktionen: fn.map((h, i) => ({ f: h, farbe: FARBEN[i] })), flaechen: ns ? [] : schraffur.flaechen, ...(ns ? {} : marken), ...bereich(fn, a, b) },
     nachSchritt: (sid) => (sid === 'ns' ? { ...schraffur, ...marken } : null),
   };
