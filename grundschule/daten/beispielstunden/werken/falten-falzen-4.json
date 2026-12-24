@@ -205,7 +205,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Lässt drei Paare ihre Bögen an die Tafel halten: „Zeigt den glatten Riss und die Rolle.“\nZeichnet Fasern als viele kurze Striche in eine Richtung und nennt den Begriff Laufrichtung.\nErklärt: Beim Herstellen legen sich die Fasern meist in eine Richtung.\nLässt die zwei Karten vom Anfang hochhalten: „Was vermutet ihr jetzt?“",
+    "lehrer": "Lässt drei Paare ihre Bögen an die Tafel halten: „Zeigt den glatten Riss und die Rolle.“\nZeichnet Fasern als viele kurze Striche in eine Richtung und nennt den Begriff Laufrichtung.\nErklärt: Beim Herstellen legen sich die Fasern zum Teil in eine Richtung.\nLässt die zwei Karten vom Anfang hochhalten: „Was vermutet ihr jetzt?“",
     "kinder": "Zeigen und sagen: „Entlang der Fasern reißt es glatt.“\nUnterscheiden: Riss quer zu den Fasern ist fransig.\nPrüfen die Vermutung vom Anfang: „Bei einer Karte liegt der Knick quer zu den Fasern.“",
     "medien": [
      {
@@ -367,7 +367,7 @@
   ],
   "material": "Je Paar: 2 Karten DIN A6 aus Fotokarton (eine längs, eine quer), 2 Stücke Zeitung (etwa A4), 2 Bogen Kopierpapier A5, 2 Quadrate Kopierpapier 10 cm, 4 Quadrate Fotokarton 10 cm, 1 Teller mit feuchtem Schwamm, Falzbein, Stahlmaßstab, Winkel, Lupe, 1 quadratisches Stück Altpapier\nJe Kind: 1 Quadrat Fotokarton 25 cm, Schere, Bleistift, Filzstift\nLehrkraft: Musteraufsteller, 4 Pappschablonen 21 cm × 15 cm mit Pfeil, 6 Stücke Verpackungskarton, Lappen",
   "notizen": "Plan B\n– Eine Probe zeigt nichts Deutliches: Das Ergebnis stehen lassen, die Probe wiederholen und eine zweite dazunehmen. Die Proben entscheiden, nicht die Lehrkraft.\n– Zeit knapp: Falzprobe nur ohne Rille, das Rillen beim Aufsteller vormachen.\nErwartete Ergebnisse\n– Längs zur Laufrichtung: glatter Riss, leichtes Falzen, glatte Kante. Quer: fransig und störrisch.\n– Die Rolle der Feuchtprobe liegt längs zur Laufrichtung.\nTypische Stellen\n– Pfeil nach dem Schneiden verloren: ihn auf das Stück zeichnen, das zum Aufsteller wird.\n– Zu viel Wasser: Das Papier liegt schlaff. Nur kurz auflegen.\n– Kante bleibt rau: Rille nachziehen, nicht fester drücken.\nSicherheit\n– Falzbein bleibt auf dem Tisch. Schere geschlossen weitergeben. Nasse Stellen sofort wischen.\nOrganisation\n– Zuschnitte je Paar in eine Schale legen. Schwämme stehen nur auf Tellern.",
-  "sachanalyse": "Die Laufrichtung\n– Beim Herstellen ordnen sich die meisten Fasern in eine Richtung, die Laufrichtung genannt wird [[zhdklauf]]\n– Mit den Fasern lässt sich Papier leicht biegen und falzen, quer zu ihnen wehrt es sich deutlich [[zhdklauf]]\n– Auf den schnellen Sieben der Papiermaschine richten sich die Fasern mehr oder weniger stark aus [[guvpap]]\nSo wird sie gefunden\n– Ein Riss in Laufrichtung läuft glatt, ein Riss quer dazu franst aus [[zhdklauf]]\n– Angefeuchtetes Papier rollt sich ein, die Rolle liegt längs zur Laufrichtung [[zhdklauf]]\n– Einseitig befeuchtetes Papier dehnt sich vor allem quer zur Laufrichtung [[guvpap]]\nFalzen und Anwenden\n– Ohne Falzen würde fester Karton an der Faltlinie brechen [[frfalz]]\n– Das Falzbein wird flach angesetzt und mehrmals kräftig über die Linie gezogen [[frfalz]]\n– Bei Büchern soll die Laufrichtung parallel zum Rücken liegen, sonst wellt sich der Buchblock [[guvpap]]\n– Erzeugnisse bis etwa 150 g je Quadratmeter heißen Papier, bis etwa 600 g Karton [[guvpap]]",
+  "sachanalyse": "Die Laufrichtung\n– Auf den schnell laufenden Sieben der Papiermaschine richten sich die Fasern teilweise in eine Richtung aus, die Laufrichtung [[guvpap]]\n– Mit den Fasern lässt sich Papier leicht biegen und falzen, quer zu ihnen wehrt es sich deutlich [[zhdklauf]]\nSo wird sie gefunden\n– Ein Riss in Laufrichtung läuft glatt, ein Riss quer dazu franst aus [[zhdklauf]]\n– Angefeuchtetes Papier rollt sich ein, die Rolle liegt längs zur Laufrichtung [[zhdklauf]]\n– Einseitig befeuchtetes Papier dehnt sich vor allem quer zur Laufrichtung [[guvpap]]\nFalzen und Anwenden\n– Ohne Falzen würde fester Karton an der Faltlinie brechen [[frfalz]]\n– Das Falzbein wird flach angesetzt und mehrmals kräftig über die Linie gezogen [[frfalz]]\n– Bei Büchern soll die Laufrichtung parallel zum Rücken liegen, sonst wellt sich der Buchblock [[guvpap]]\n– Erzeugnisse bis etwa 150 g je Quadratmeter heißen Papier, bis etwa 600 g Karton [[guvpap]]\n– Fester Karton wird vor dem Falten gerillt, die eingedrückte Rille wirkt wie ein Scharnier [[ptsrill]]\n– An der Rille setzt das Material dem Biegen weniger Widerstand entgegen als ungerillt [[ptsrill]]",
   "lernvoraussetzungen": "Die Kinder können mit Lineal in Zentimetern messen und an einer Linie schneiden. Falzbein und Falzen sind aus früherem Arbeiten bekannt oder werden kurz vorgemacht. Vergleiche, bei denen nur eine Sache geändert wird, sind noch ungewohnt.",
   "lv": {
    "vw": [
@@ -472,7 +472,7 @@
     "id": "k3",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Laufrichtung = Richtung, in der die meisten Fasern liegen\n\nMit den Fasern: Riss glatt, Falz leicht\nQuer zu den Fasern: Riss fransig, Falz störrisch\nRolle der Feuchtprobe: längs zur Laufrichtung"
+    "text": "Laufrichtung = Richtung, in die sich die Fasern beim Herstellen teilweise ausrichten\n\nMit den Fasern: Riss glatt, Falz leicht\nQuer zu den Fasern: Riss fransig, Falz störrisch\nRolle der Feuchtprobe: längs zur Laufrichtung"
    },
    {
     "id": "k4",
@@ -520,9 +520,9 @@
    "exemplar": "Die Laufrichtung steht für Eigenschaften eines Werkstoffs, die man nicht sieht, aber mit einer Probe herausfinden kann. Wer so an Papier herangeht, prüft später auch bei Karton, Holz oder Stoff, bevor er anreißt. Der Tischaufsteller ist das kleinste Werkstück, an dem die Richtung der Falte über das Gelingen entscheidet.",
    "gegenwart": "Drittklässler haben erlebt, dass sich eine Zeitung in eine Richtung sauber reißen lässt und in die andere zackig wird, oder dass Bastelbilder nach dem Kleben wellig werden. Erklärt hat es ihnen meist niemand. Namensschilder auf dem Tisch kennen sie aus Klasse und Familie.",
    "zukunft": "Beim Buchbinden in Klasse 4 muss die Laufrichtung parallel zum Rücken liegen, sonst wellt sich der Buchblock. Beim Holz begegnet den Kindern wieder eine Faserrichtung. Das faire Vergleichen mit nur einer Änderung wird in jedem weiteren Versuch gebraucht.",
-   "struktur": "Beim Herstellen ordnen sich die meisten Fasern in eine Richtung. Davon hängt ab, wie ein Blatt reißt, sich rollt, biegt und falzt. Die Rille ist ein zweiter, unabhängiger Einfluss auf die Kante, deshalb werden Richtung und Rille getrennt geprüft.",
+   "struktur": "Beim Herstellen richten sich die Fasern teilweise in eine Richtung aus. Davon hängt ab, wie ein Blatt reißt, sich rollt, biegt und falzt. Die Rille ist ein zweiter, unabhängiger Einfluss auf die Kante, deshalb werden Richtung und Rille getrennt geprüft.",
    "zugang": "Zwei gleich aussehende Karten verhalten sich beim Falten verschieden, und jedes Kind spürt das selbst. Die Ursache ist unsichtbar und wird erst durch Reißen und Anfeuchten erschlossen. Am Aufsteller wird die gefundene Richtung sofort gebraucht.",
-   "reduktion": "Gesagt wird: Die meisten Fasern liegen in einer Richtung. Wie die Papiermaschine das bewirkt und warum feuchte Fasern sich quer stärker dehnen, bleibt bis auf einen Satz weg. Pappe und Flächengewicht kommen nicht vor, weil nur Papier und Karton in die Hand genommen werden.",
+   "reduktion": "Gesagt wird: Die Fasern liegen zum Teil in einer Richtung. Wie die Papiermaschine das bewirkt und warum feuchte Fasern sich quer stärker dehnen, bleibt bis auf einen Satz weg. Pappe und Flächengewicht kommen nicht vor, weil nur Papier und Karton in die Hand genommen werden.",
    "methodik": "Die Proben beginnen an Papier, wo man den Unterschied am deutlichsten sieht, und wandern erst dann zum Karton. Der Fachbegriff kommt nach den zwei Proben, damit er etwas Erlebtes benennt. Die Kinder arbeiten zu zweit mit je eigenen Stücken, eine Vorführung am Pult würde das Fühlen an der Kante ersetzen.",
    "diff": "Alle bestimmen eine Laufrichtung, vergleichen Kanten und bauen den Aufsteller. Basis hat Pfeilkarte, zwei Quadrate zum Falzen und die Schablone, Erweitert alle vier Quadrate, Stahlmaßstab, Winkel und Verpackungskarton. Die Lehrkraft entscheidet bei der Zwischensicherung: Wer den Pfeil noch nicht an den glatten Riss legen kann, bekommt die Schablone.",
    "schwierig": "Kinder halten festeres Drücken für die Lösung: die quer gefalzte Karte kräftig nachstreichen und die Kante erneut vergleichen lassen. Beim Drehen des Bogens geht die Richtung verloren: vor jedem Reißen den Kreis oben malen. Anreißen quer zum Pfeil: vor dem Schneiden lässt sich die Lehrkraft Pfeil und Falte zeigen."
@@ -644,7 +644,7 @@
     },
     {
      "anw": "**Merke:** Setze die Wörter ein.",
-     "text": "Die Fasern im Papier liegen meist in einer [Richtung]. Sie heißt [Laufrichtung]. Längs dazu reißt Papier [glatt], quer dazu [fransig]. Längs dazu lässt es sich [leichter] falzen. Die Rolle der Feuchtprobe liegt [längs] zur Laufrichtung.",
+     "text": "Die Fasern im Papier liegen zum Teil in einer [Richtung]. Sie heißt [Laufrichtung]. Längs dazu reißt Papier [glatt], quer dazu [fransig]. Längs dazu lässt es sich [leichter] falzen. Die Rolle der Feuchtprobe liegt [längs] zur Laufrichtung.",
      "speicher": true,
      "laenge": "gleich",
      "reihe": [

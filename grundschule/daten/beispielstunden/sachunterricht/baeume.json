@@ -35,7 +35,7 @@
     "diff": {
      "an": true,
      "basis": "mit einem Sammelbeutel im Zweierteam und einem Bild als Suchauftrag",
-     "erw": "mit dem Auftrag, zu jedem Blatt auch eine passende Frucht zu suchen"
+     "erw": "mit dem Auftrag, zu jedem Blatt auch eine passende Frucht oder einen Zapfen zu suchen"
     }
    },
    {
@@ -203,7 +203,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Sortiert die Blätter danach noch einmal nach Rand oder Form und legt passende Früchte dazu."
+      "t": "Sortiert die Blätter danach noch einmal nach Rand oder Form und legt passende Früchte oder Zapfen dazu."
      }
     ]
    },
@@ -543,7 +543,7 @@
    },
    {
     "id": "k3",
-    "name": "Fruchtkarten",
+    "name": "Frucht- und Zapfenkarten",
     "art": "karten",
     "gr": "klein",
     "stufe": "",
@@ -575,11 +575,11 @@
     "id": "k4",
     "name": "Tafelbild und Lösungen",
     "art": "text",
-    "text": "Welcher Baum war das?\n\nLaubbaum            Nadelbaum\nBlätter             Nadeln und Zapfen\nEiche, Buche        Fichte, Kiefer\nAhorn, Birke\n\nBlatt „Blatt-Detektive“, obere Reihe: Ahorn, Fichte, Eiche\nuntere Reihe: Birke, Kiefer, Buche\n\nFrüchte: Eiche = Eichel, Buche = Buchecker, Ahorn = Propeller, Fichte = Fichtenzapfen"
+    "text": "Welcher Baum war das?\n\nLaubbaum            Nadelbaum\nBlätter             Nadeln und Zapfen\nEiche, Buche        Fichte, Kiefer\nAhorn, Birke\n\nBlatt „Blatt-Detektive“, obere Reihe: Ahorn, Fichte, Eiche\nuntere Reihe: Birke, Kiefer, Buche\n\nFrüchte und Zapfen: Eiche = Eichel, Buche = Buchecker, Ahorn = Propeller, Fichte = Fichtenzapfen"
    }
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Welche Frucht gehört dazu?",
+   "phase": "Didaktische Reserve: Welche Frucht oder welcher Zapfen gehört dazu?",
    "min": 7,
    "soz": [
     "pa"
@@ -592,20 +592,20 @@
    "tz": [
     3
    ],
-   "lehrer": "Gibt jedem Paar vier Fruchtkarten: „Legt jede Frucht auf das passende Bild von eurem Blatt „Blatt-Detektive“.“\nFragt danach: „Du findest im Herbst nur diese Frucht. Was weißt du dann über den Baum?“",
+   "lehrer": "Gibt jedem Paar vier Frucht- und Zapfenkarten: „Legt jede Karte auf das passende Bild von eurem Blatt „Blatt-Detektive“.“\nFragt danach: „Du findest im Herbst nur diese Frucht oder diesen Zapfen. Was weißt du dann über den Baum?“",
    "kinder": "Legen Eichel, Buchecker, Propeller und Fichtenzapfen zu den Blattbildern.\nSagen: „Unter der Eiche liegen Eicheln. Die Frucht verrät den Baum auch, wenn das Blatt fehlt.“",
    "medien": [
     {
      "typ": "karten",
      "ref": "k3",
-     "name": "Fruchtkarten"
+     "name": "Frucht- und Zapfenkarten"
     },
     {
      "typ": "blatt",
      "ref": "b1"
     }
    ],
-   "kommentar": "Die Frucht wird als zweites Merkmal mit dem Blatt verbunden. Das lohnt sich, wenn der Rundgang früh fertig ist oder im Winter Blätter fehlen."
+   "kommentar": "Die Frucht oder der Zapfen wird als zweites Merkmal mit dem Blatt verbunden. Das lohnt sich, wenn der Rundgang früh fertig ist oder im Winter Blätter fehlen."
   },
   "dida": {
    "exemplar": "Sechs Bäume stehen für das Bestimmen überhaupt: Man sucht ein sichtbares Merkmal und vergleicht es mit einer Karte. Wer so Eiche und Kiefer unterscheidet, kann später mit demselben Vorgehen Sträucher, Blumen oder Vögel bestimmen.",
@@ -617,7 +617,7 @@
    "reduktion": "Ausgewählt sind Eiche, Buche, Ahorn, Birke, Fichte und Kiefer, weil sich jeder an einem groben Merkmal erkennen lässt. Sträucher, Rinde, Blüten und Unterarten bleiben weg. „Nadelbäume haben Nadeln“ ist richtig. Dass Nadeln auch Blätter sind, wird hier nicht vertieft.",
    "lernaufgabe": "„Findet heraus, von welchem Baum eure Blätter sind, und sagt, woran ihr es seht.“ Die Kinder bringen ihre eigenen Fragen aus dem Sammeln mit. Weil ein Name ohne Merkmal nicht zählt, müssen sie hinschauen, vergleichen und begründen.",
    "methodik": "Erst wird gesammelt und frei geordnet, dann kommt die Bestimmungskarte. So hat die Karte etwas zu klären, was die Kinder schon beschäftigt. Sammeln läuft zu zweit, damit jeder Fund besprochen wird. Echte Funde gehen den Fotos voraus, weil man an ihnen Rand und Stiel fühlen kann.",
-   "diff": "Alle sammeln, ordnen, bestimmen und rubbeln. Basis: zwei vorgegebene Haufen, zuerst drei Bäume, Wortkarten mit Zeichnung. Erweitert: zweites Sortiermerkmal mit Früchten, sechs Bäume ohne Karte erklären, Vergleich im Steckbrief. Entschieden wird beim Sortieren: Wer Blatt und Nadel sofort trennt, bekommt das zweite Merkmal.",
+   "diff": "Alle sammeln, ordnen, bestimmen und rubbeln. Basis: zwei vorgegebene Haufen, zuerst drei Bäume, Wortkarten mit Zeichnung. Erweitert: zweites Sortiermerkmal mit Früchten und Zapfen, sechs Bäume ohne Karte erklären, Vergleich im Steckbrief. Entschieden wird beim Sortieren: Wer Blatt und Nadel sofort trennt, bekommt das zweite Merkmal.",
    "schwierig": "Jeder Nadelbaum heißt „Tanne“: den Zapfen ansehen, hängend oder stehend. Herbstblätter sind zerrissen oder stammen von anderen Bäumen: als „noch unbekannt“ auf einen eigenen Platz legen und später nachsehen. Ahorn und Birke werden beide „gezackt“ genannt: Größe und Handform vergleichen lassen.",
    "momente": "Beim Sortieren: Nennt das Team ein Merkmal oder nur „die sehen gleich aus“? Beim Bestimmen: Zeigt das Kind auf Rand, Frucht oder Nadel? Beim Rundgang: Trägt das Merkmal auch bei einem fremden Bild? Daran zeigt sich, ob mehr als der Name gelernt wurde."
   },
@@ -631,7 +631,7 @@
     "tage": 14
    },
    {
-    "t": "Suchkarten, Wortkarten und Fruchtkarten drucken und schneiden, Blätter kopieren",
+    "t": "Suchkarten, Wortkarten und Frucht- und Zapfenkarten drucken und schneiden, Blätter kopieren",
     "tage": 1
    },
    {

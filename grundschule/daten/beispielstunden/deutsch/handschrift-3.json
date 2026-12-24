@@ -299,7 +299,7 @@
   ],
   "material": "6 Stationstische (je Station 2)\nJe Stift-Tisch: 2 dünne, 2 dicke, 2 dreikantige Bleistifte, 2 Füller (einer für Linkshänder)\n24 Magnetpunkte, Timer",
   "notizen": "Organisation\n– Sechs Tische, jede Station zweimal, je zwei Paare pro Tisch.\n– Alle 6 Minuten weiter, nach 3 Minuten Rollentausch.\n– Linkshänder sitzen mit freiem linkem Arm, drehen das Blatt nach rechts und werden nicht umgewöhnt.\nPlan B\n– Zeit knapp: Station Linien nur gemeinsam an der Tafel zeigen.\n– Kein Füller für Linkshänder da: Die Zeile bleibt für diese Kinder frei.\nErwartete Ergebnisse\n– Die Wahl bei Stift, Blattlage und Linien fällt verschieden aus.\n– Bei Füßen und Rücken sind sich die meisten einig.\nHinweise\n– Tut einem Kind beim Schreiben die Hand weh, macht es eine Pause und schüttelt die Hand aus.",
-  "sachanalyse": "Haltung und Platz\n– Linkshänder brauchen links Platz, das Heft liegt nach rechts gedreht, und der Stift wird weiter oben gefasst [[lpdth26 19]]\n– Linkshänder schieben den Stift, statt ihn zu ziehen, und dürfen nicht auf die rechte Hand umgewöhnt werden [[lpdth26 19]]\n– Ein Heft im Querformat A5 ist günstig, weil man sich weniger vorbeugen muss [[bartn16 30]]\nAusprobieren statt vorschreiben\n– Am besten probieren Kinder selbst aus, ob sie ohne Linie, auf einer Grundlinie oder mit Mittelband gut schreiben [[bartn16 30]]\n– Viel Nachspuren in enger Lineatur und betont langsames Schreiben bremsen den Weg zum flüssigen Schreiben [[bruegelm16 65]]\nWorauf man schaut\n– Schriftgespräche fragen, ob Buchstaben erkennbar sind, Wörter gut lesbar und die Schrift mit Schwung geschrieben ist [[bartn16 30–31]]\n– Schwierigkeiten im Bewegungsablauf sollte man früh bemerken, weil sie sich rasch festigen [[ossner15 17]]\n– Ziel ist eine individuelle, gut leserliche und flüssige Handschrift [[lpdlsa26 26]]",
+  "sachanalyse": "Haltung und Platz\n– Für Linkshänder ist ein Platz links neben einem rechtshändigen Kind günstig, das Heft hält die rechte Hand [[schruender13 248–249]]\n– Linkshänder schieben den Stift, statt ihn zu ziehen, das stellt eigene Anforderungen an die Schreibmotorik [[lpdth26 19]]\n– Ein Heft im Querformat A5 ist günstig, weil man sich weniger vorbeugen muss [[bartn16 30]]\n– Kinder werden nicht auf die andere Hand umgewöhnt, denn die Händigkeit ist in der Hirnstruktur festgelegt [[schruender13 248]]\n– Empfohlen werden dynamisch-aktives Sitzen und wechselnde Arbeitspositionen [[dguvklas]]\nAusprobieren statt vorschreiben\n– Am besten probieren Kinder selbst aus, ob sie ohne Linie, auf einer Grundlinie oder mit Mittelband gut schreiben [[bartn16 30]]\n– Viel Nachspuren in enger Lineatur und betont langsames Schreiben bremsen den Weg zum flüssigen Schreiben [[bruegelm16 65]]\nWorauf man schaut\n– Schriftgespräche fragen, ob Buchstaben erkennbar sind, Wörter gut lesbar und die Schrift mit Schwung geschrieben ist [[bartn16 30–31]]\n– Schwierigkeiten im Bewegungsablauf sollte man früh bemerken, weil sie sich rasch festigen [[ossner15 17]]\n– Ziel ist eine individuelle, gut leserliche und flüssige Handschrift [[lpdlsa26 26]]",
   "lernvoraussetzungen": "Die Kinder schreiben kurze Wörter und Sätze in Druckschrift. Sie können zu zweit nacheinander an Stationen arbeiten.",
   "lv": {
    "vw": [
@@ -418,7 +418,7 @@
       "bild": "zeichen:schauen"
      },
      {
-      "v": "Rücken gerade?",
+      "v": "Sitzt du bequem?",
       "r": "",
       "bild": "zeichen:schauen"
      },
@@ -433,7 +433,7 @@
     "id": "k3",
     "name": "Tafelbild Schreibplatz",
     "art": "text",
-    "text": "Was hilft meiner Hand?\n\nSitzen      Blatt      Stift      Linien\n\nFüße auf dem Boden.\nRücken gerade.\nFinger locker.\nBlatt und Stift so, wie sie meiner Hand helfen."
+    "text": "Was hilft meiner Hand?\n\nSitzen      Blatt      Stift      Linien\n\nFüße auf dem Boden.\nAuch mal anders sitzen.\nFinger locker.\nBlatt und Stift so, wie sie meiner Hand helfen."
    }
   ],
   "reserve": {

@@ -198,7 +198,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Erklärt die Grenze: „Der Ranzen soll höchstens 10 % des Körpergewichts wiegen. Wer 30 kg wiegt: 30 durch 10, also 3 kg.“\nSagt: „Niemand wird gewogen. Jedes Team rechnet mit seinem Beispielkind. Wer das eigene Gewicht kennt, kann zu Hause nachrechnen.“\nMacht das Wiegen an der Kofferwaage vor und liest 0,1 kg als 100 g.\nTeilt je zwei Teams eine Waage zu und gibt dem wartenden Team den Auftrag: „Schaut in eure Ranzen und schreibt auf, was ihr heute nicht braucht. Nehmt noch nichts heraus.“",
+    "lehrer": "Erklärt die Grenze: „Eine Faustregel sagt: Der Ranzen soll höchstens 10 % des Körpergewichts wiegen. Wer 30 kg wiegt: 30 durch 10, also 3 kg.“\nSagt: „Niemand wird gewogen. Jedes Team rechnet mit seinem Beispielkind. Wer das eigene Gewicht kennt, kann zu Hause nachrechnen.“\nMacht das Wiegen an der Kofferwaage vor und liest 0,1 kg als 100 g.\nTeilt je zwei Teams eine Waage zu und gibt dem wartenden Team den Auftrag: „Schaut in eure Ranzen und schreibt auf, was ihr heute nicht braucht. Nehmt noch nichts heraus.“",
     "kinder": "Rechnen die Grenze ihres Beispielkindes aus oder lesen sie auf der Karte.\nVerteilen: Ranzen hängen, ablesen, eintragen, und wechseln reihum.\nWiegen jeden Ranzen und tragen ihn auf dem eigenen Prüfbogen ein.\nSchreiben vor oder nach dem Wiegen auf, was heute nicht gebraucht wird. Privates bleibt im Ranzen.\nErweitert rechnet die Grenze und beginnt, sobald der eigene Ranzen gewogen ist, die Packliste.",
     "medien": [
      {
@@ -336,7 +336,7 @@
   ],
   "material": "Je Kind: Blatt „Prüfbogen“, eigener Ranzen (sonst ein Ersatzranzen); Erweitert: Blatt „Packliste“\nJe Gruppe (6): Schnur 50 cm mit Endknoten, 8 Wirbelstücke (Garnrollen oder große Holzperlen), 7 Filzscheiben mit Loch, 1 Lineal\n3 Kofferwaagen (100-g-Schritte), 12 Scheren, Klebeband\n1 voller Beispielranzen, 1 großes Wirbelsäulenmodell",
   "notizen": "Plan B\n– Zeit knapp: Modell nur mit Scheiben bauen, Prüfbericht auf drei Teams kürzen.\n– Nur eine Waage: Während des Umpackens weiter wiegen.\nErwartete Ergebnisse\n– Viele Ranzen lassen sich um einige hundert Gramm leichter packen. Manche bleiben über der Grenze.\nSicherheit\n– Ranzen nur knapp über dem Tisch wiegen, Füße frei halten. Nicht schwingen.\n– Schnur nicht um Finger oder Hals wickeln.\nOrganisation und Umgang\n– Körpergewicht wird nie erfragt. Kein Kind und kein Elternhaus wird bewertet.\n– Fremde Ranzen nur mit Erlaubnis öffnen.\n– Kinder mit Rollstuhl, Korsett oder Rückenproblemen prüfen Sitzplatz oder Tasche, wie es für sie passt.\n– Wer über Rückenschmerzen klagt, spricht mit den Eltern.",
-  "sachanalyse": "Ranzen und Sitzen\n– Ein Schulranzen soll höchstens 10 % des Körpergewichts wiegen und auf dem Rücken statt über einer Schulter getragen werden [[bzgahalt 3–4]]\n– Die Gurte sind mindestens 4 cm breit, die Oberkante schließt mit den Schultern ab [[bzgahalt 3–4]]\n– Gut sitzt man, wenn die Füße ganz auf dem Boden stehen, die Ellenbogen etwa auf Tischhöhe sind und die Lehne den Rücken stützt [[bzgahalt 4]]\n– Gedehnt wird langsam und ohne Wippen [[bzgahalt 4]]\nDie Wirbelsäule\n– Sie hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Schultern, Arme und Beine [[iqws]]\n– Sie hat 7 Halswirbel, 12 Brustwirbel und 5 Lendenwirbel, dazu Kreuz- und Steißbein [[bzgahalt 5, 7]]\n– Bandscheiben zwischen den Wirbeln wirken wie Stoßdämpfer und machen die Wirbelsäule beweglich [[bzgahalt 5, 7]]\n– Bei Kindern bestehen Kreuz- und Steißbein noch aus mehreren Wirbelknochen, die erst nach und nach zusammenwachsen [[iqws]]\nGesundheit\n– Haltungsschäden entstehen zum Beispiel durch einseitige Belastung [[bzgahalt 3]]\n– Sich jeden Tag bewegen und langes Sitzen unterbrechen ist wichtig [[bzgahalt 17]]",
+  "sachanalyse": "Ranzen und Sitzen\n– Ein Schulranzen soll höchstens 10 % des Körpergewichts wiegen und auf dem Rücken statt über einer Schulter getragen werden [[bzgahalt 3–4]]\n– Diese 10-Prozent-Regel ist wissenschaftlich nicht begründet und damit umstritten [[idwranz]]\n– Die Gurte sind mindestens 4 cm breit, die Oberkante schließt mit den Schultern ab [[bzgahalt 3–4]]\n– Gut sitzt man, wenn die Füße ganz auf dem Boden stehen, die Ellenbogen etwa auf Tischhöhe sind und die Lehne den Rücken stützt [[bzgahalt 4]]\n– Gedehnt wird langsam und ohne Wippen [[bzgahalt 4]]\nDie Wirbelsäule\n– Sie hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Schultern, Arme und Beine [[iqws]]\n– Sie hat 7 Halswirbel, 12 Brustwirbel und 5 Lendenwirbel, dazu Kreuz- und Steißbein [[bzgahalt 5, 7]]\n– Bandscheiben zwischen den Wirbeln wirken wie Stoßdämpfer und machen die Wirbelsäule beweglich [[bzgahalt 5, 7]]\n– Bei Kindern bestehen Kreuz- und Steißbein noch aus mehreren Wirbelknochen, die erst nach und nach zusammenwachsen [[iqws]]\nGesundheit\n– Haltungsschäden entstehen zum Beispiel durch einseitige Belastung [[bzgahalt 3]]\n– Sich jeden Tag bewegen und langes Sitzen unterbrechen ist wichtig [[bzgahalt 17]]",
   "lernvoraussetzungen": "Die Kinder kennen Kilogramm und Gramm und können durch 10 teilen. Sie wissen, dass Knochen den Körper stützen. Wie schwer ihr Ranzen ist, wissen die meisten nicht. Arbeiten in Teams ist bekannt.",
   "lv": {
    "vw": [
@@ -500,7 +500,7 @@
     "id": "k3",
     "name": "Tafelbild und Lösungen",
     "art": "text",
-    "text": "Gut für den Rücken\n\nleicht packen: höchstens 10 % (Körpergewicht durch 10)\nauf dem Rücken, auf beiden Schultern, Oberkante an den Schultern, Gurte mindestens 4 cm\nam Platz: Füße auf den Boden, Ellenbogen auf Tischhöhe, Lehne nutzen\njeden Tag bewegen, langes Sitzen unterbrechen\n\nWirbelsäule: 7 + 12 + 5 = 24 Wirbel, dazu Kreuz- und Steißbein\n\nPackliste: 3400 g; 4700 g; 400 g zu viel; zum Beispiel bleibt das Deutschbuch in der Schule (3200 g). Die Flasche halb zu füllen spart nur etwa 300 g und reicht nicht."
+    "text": "Gut für den Rücken\n\nleicht packen: Faustregel höchstens 10 % (Körpergewicht durch 10)\nauf dem Rücken, auf beiden Schultern, Oberkante an den Schultern, Gurte mindestens 4 cm\nam Platz: Füße auf den Boden, Ellenbogen auf Tischhöhe, Lehne nutzen\njeden Tag bewegen, langes Sitzen unterbrechen\n\nWirbelsäule: 7 + 12 + 5 = 24 Wirbel, dazu Kreuz- und Steißbein\n\nPackliste: 3400 g; 4700 g; 400 g zu viel; zum Beispiel bleibt das Deutschbuch in der Schule (3200 g). Die Flasche halb zu füllen spart nur etwa 300 g und reicht nicht."
    }
   ],
   "dida": {
@@ -530,7 +530,7 @@
    },
    "bs": [
     {
-     "text": "**Die Grenze:** Höchstens **10 %** des Körpergewichts. Rechne: Körpergewicht durch 10.",
+     "text": "**Die Faustregel:** Höchstens **10 %** des Körpergewichts. Rechne: Körpergewicht durch 10.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

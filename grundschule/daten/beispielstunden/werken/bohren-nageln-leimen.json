@@ -155,7 +155,7 @@
      1,
      2
     ],
-    "lehrer": "Verteilt Blatt „Nagelprofi“ und je Paar eine Deckleiste, eine Unterleiste und Nägel in 16, 30 und 50 mm.\nFragt: „Welcher Nagel hält beide Leisten fest und piekt nicht?“\nSichert am Tafelbild: etwa ein Drittel oben, zwei Drittel unten, Kopf bündig.\nMacht langsam vor und spricht mit: Hammer weit hinten halten, Nagel unten festhalten, erst leicht klopfen, dann die Hand weg und kräftiger schlagen.",
+    "lehrer": "Verteilt Blatt „Nagelprofi“ und je Paar eine Deckleiste, eine Unterleiste und Nägel in 16, 30 und 50 mm.\nFragt: „Welcher Nagel hält beide Leisten fest und piekt nicht?“\nSichert am Tafelbild: etwa ein Drittel oben, zwei Drittel unten, Kopf bündig.\nMacht langsam vor und spricht mit: Hammer weit hinten halten, Nagel nah am Kopf halten, erst leicht klopfen, dann die Hand weg und kräftiger schlagen.",
     "kinder": "Halten die Nägel außen an die aufeinandergelegten Leisten und vergleichen.\nKreuzen auf dem Blatt an und begründen: „Nagel B passt, weil er beide Leisten hält und unten nicht herausschaut.“\nSehen beim Vormachen zu und sprechen die Schritte mit.\nBringen die Schritte auf dem Blatt in die richtige Reihenfolge.",
     "medien": [
      {
@@ -379,7 +379,7 @@
   ],
   "material": "Je Kind: 4 Deckleisten Fichte oder Kiefer (18 cm × 3 cm × 1 cm), 2 Unterleisten (18 cm × 4,8 cm × 2,4 cm), 8 Nägel 30 mm, 4 Nägel für das Probeholz, 1 Probeholz (mindestens 4 cm dick)\nJe Paar: 1 Hammer, 1 Unterlage, Lineal, Bleistift, Holzleim, feuchter Lappen; 1 Deckleiste, 1 Unterleiste und Nägel 16, 30 und 50 mm zum Entscheiden\nLehrkraft: 1 Muster, 3 Probestücke, 1 Hammer zum Vormachen, Kneifzange, Vorstecher, Nagelbohrer, Pappstreifen",
   "notizen": "Plan B\n– Zeit knapp: Jedes Paar baut nur einen Untersetzer und wechselt nach jedem zweiten Nagel. Der zweite folgt in der nächsten Stunde.\n– Holz spaltet trotz Abstand: alle Punkte mit dem Nagelbohrer vorbohren.\nErwartete Ergebnisse\n– Nagel B (30 mm) passt. 16 mm hält unten kaum, 50 mm schaut heraus.\n– Stückliste: 4 Deckleisten, 2 Unterleisten, 8 Nägel.\nSicherheit\n– Hammer nur am eigenen Platz heben, eine Armlänge Abstand.\n– Die helfende Hand bleibt am freien Ende der Leiste.\n– Vorstecher nur unter Aufsicht und nach eigener Belehrung, nie mit dem Hammer darauf schlagen.\n– Nägel in Schalen, nie in den Mund. Lange Haare zusammenbinden.\n– Holzleim nach Herstellerangaben verwenden.",
-  "sachanalyse": "Nageln\n– Die Nagellänge richtet sich nach der Materialstärke: etwa ein Drittel des Nagels sitzt im oberen und zwei Drittel im unteren Werkstück, der Kopf schließt bündig ab [[urwfha]]\n– Zum Rand des Werkstücks hält man etwa fünfmal den Nageldurchmesser Abstand [[urwfha]]\n– Der Hammer wird weit am Stielende gehalten, der Nagel unten festgehalten und zuerst nur leicht geschlagen [[hhholz]]\n– Kleine Nägel lassen sich mit einem eingeschnittenen Pappstreifen halten [[hhholz]]\nLeimen\n– Geleimte kleine Teile werden mit Leim- oder Klemmzwingen gespannt, bis der Kleber abgebunden hat [[lihhwz]]\nLöcher vorbereiten\n– Der Vorstecher wird zuerst flach angesetzt, dann senkrecht gestellt und kräftig gedrückt, ohne Hammerschläge [[lihhwz]]\n– Beim Nagelbohrer liegt das Werkstück auf einer Unterlage, die das Ausreißen verringert, und wird nie mit der anderen Hand gehalten [[lihhwz]]\n– Der Vorstecher verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]",
+  "sachanalyse": "Nageln\n– Die Nagellänge richtet sich nach der Materialstärke: etwa ein Drittel des Nagels sitzt im oberen und zwei Drittel im unteren Werkstück, der Kopf schließt bündig ab [[urwfha]]\n– Zum Rand des Werkstücks hält man etwa fünfmal den Nageldurchmesser Abstand [[urwfha]]\n– Den Hammer fasst man am Stielende, so spart man Kraft und nutzt die Schwerkraft [[hhholz]]\n– Wer den Nagel hält, fasst ihn nah am Kopf, damit er die Finger bei einem Fehlschlag noch zurückziehen kann [[dg209001]]\n– Zuerst wird nur leicht geschlagen [[hhholz]]\n– Kleine Nägel lassen sich mit einem eingeschnittenen Pappstreifen halten [[hhholz]]\nLeimen\n– Geleimte kleine Teile werden mit Leim- oder Klemmzwingen gespannt, bis der Kleber abgebunden hat [[lihhwz]]\nLöcher vorbereiten\n– Der Vorstecher wird zuerst flach angesetzt, dann senkrecht gestellt und kräftig gedrückt, ohne Hammerschläge [[lihhwz]]\n– Beim Nagelbohrer liegt das Werkstück auf einer Unterlage, die das Ausreißen verringert, und wird nie mit der anderen Hand gehalten [[lihhwz]]\n– Der Vorstecher verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]",
   "lernvoraussetzungen": "Die Kinder kennen Hammer und Nagel aus dem Alltag und haben mit dem Lineal gemessen. Die Werkraumregeln sind besprochen. Das gezielte Nageln, das Lesen einer einfachen Skizze und eine Stückliste sind für viele neu und werden in der Stunde angeleitet.",
   "lv": {
    "vw": [
@@ -485,7 +485,7 @@
    "reduktion": "Ausgewählt ist nur das Nageln in Weichholz mit unterstützendem Leim. Bohren und Schrauben bleiben weg, ebenso Nagelsorten und Nageldurchmesser. Die Regel heißt „etwa ein Drittel oben, zwei Drittel unten“ und ist als Faustregel für diese Leisten genau passend.",
    "methodik": "Erst wird entschieden, dann am Probeholz geübt, erst danach am Werkstück gearbeitet. So treffen die unsicheren ersten Schläge kein Teil, das am Ende zählt. Gearbeitet wird zu zweit mit zwei Untersetzern, damit ein Hammer je Paar reicht und doch jedes Kind acht Nägel selbst einschlägt.",
    "diff": "Alle üben am Probeholz, fügen einen Untersetzer und prüfen ihn mit denselben vier Punkten. Die Basis hat vorgestochene Punkte und den Pappstreifen in der Hand. Die Erweiterung reißt selbst an und vergleicht das Vorbohren mit dem Nagelbohrer. Entschieden wird am Probeholz: Wer beide Nägel krumm hat, arbeitet mit Nagelhalter und Loch weiter.",
-   "schwierig": "Kinder fassen den Hammer vorn am Kopf und klopfen nur zaghaft: Hand zeigen lassen und nach hinten schieben. Der Nagel kippt beim ersten Schlag: mit zwei Fingern unten halten, nur tippen, bei Bedarf Pappstreifen. Die Deckleiste verrutscht im Leim: vor dem ersten Nagel noch einmal an die Skizze halten."
+   "schwierig": "Kinder fassen den Hammer vorn am Kopf und klopfen nur zaghaft: Hand zeigen lassen und nach hinten schieben. Der Nagel kippt beim ersten Schlag: mit zwei Fingern nah am Kopf halten, nur tippen, bei Bedarf Pappstreifen. Die Deckleiste verrutscht im Leim: vor dem ersten Nagel noch einmal an die Skizze halten."
   },
   "vorher": [
    {
@@ -514,7 +514,7 @@
     "id": "k1",
     "name": "Tafelbild Nagelregeln",
     "art": "text",
-    "text": "So sitzt der Nagel richtig\netwa 1 Drittel im oberen Teil\netwa 2 Drittel im unteren Teil\nKopf bündig, keine Spitze unten\n\nHammer weit hinten halten\nNagel unten festhalten\nzuerst leicht klopfen, dann Hand weg\n\nSatzanfang: Nagel … passt, weil …"
+    "text": "So sitzt der Nagel richtig\netwa 1 Drittel im oberen Teil\netwa 2 Drittel im unteren Teil\nKopf bündig, keine Spitze unten\n\nHammer weit hinten halten\nNagel nah am Kopf halten\nzuerst leicht klopfen, dann Hand weg\n\nSatzanfang: Nagel … passt, weil …"
    },
    {
     "id": "k2",
@@ -561,7 +561,7 @@
     {
      "anw": "Nummeriere die Schritte beim Nageln.",
      "geschichte": "eigen",
-     "text": "Ich lege das Holz auf die Unterlage.\nIch halte den Nagel unten fest.\nIch klopfe zuerst nur leicht.\nSteht der Nagel, nehme ich die Hand weg.\nIch schlage kräftiger, bis der Kopf bündig ist.",
+     "text": "Ich lege das Holz auf die Unterlage.\nIch halte den Nagel nah am Kopf.\nIch klopfe zuerst nur leicht.\nSteht der Nagel, nehme ich die Hand weg.\nIch schlage kräftiger, bis der Kopf bündig ist.",
      "typ": "ordnen",
      "reihe": [
       4,

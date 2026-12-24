@@ -244,7 +244,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Ein Nachbar möchte im Mai die Hecke kurz schneiden.“\nLässt zwei Strauchgruppen sich hinsetzen.\nFragt: „Wer findet jetzt nichts mehr?“ und „Was ist mit dem Nest?“\nErklärt: „Vom 1. März bis zum 30. September schneidet man Hecken nicht ab. Dann brüten Vögel darin.“",
+    "lehrer": "Sagt: „Ein Nachbar möchte im Mai die Hecke kurz schneiden.“\nLässt zwei Strauchgruppen sich hinsetzen.\nFragt: „Wer findet jetzt nichts mehr?“ und „Was ist mit dem Nest?“\nErklärt: „Vom 1. März bis zum 30. September darf man Hecken nicht stark abschneiden. Dann brüten Vögel darin.“",
     "kinder": "Gehen wieder auf die Suche und merken, dass etwas fehlt.\nSagen: „Die Maus findet keine Nüsse“, „Das Nest ist weg.“\nSprechen: „Die Hecke bleibt stehen, weil Vögel brüten.“",
     "medien": [
      {
@@ -329,8 +329,8 @@
    }
   ],
   "material": "Decke, trockenes Laub in einer Schale, 3 Haselnüsse, Nussknacker\n3 Fries-Bahnen (Packpapier, je 1,50 m) mit vier Strauchumrissen und Namen: Hasel, Hunds-Rose, Weißdorn, Schwarzer Holunder\nKlebestifte, Buntstifte, Platz zum Stehen für 24 Kinder",
-  "notizen": "Plan B\n– Regen: Das Heckenspiel in der Turnhalle oder im freigeräumten Klassenraum.\n– Zeit knapp: Heckenspiel ohne Rollentausch.\n– Früher fertig: Ein Nest in den Strauch am Fries malen.\nErwartete Ergebnisse\n– Hasel: Futter, Nest, Versteck. Hunds-Rose und Weißdorn: Futter, Nest, Versteck. Holunder: Futter.\n– Satz: „Die Hecke bleibt stehen, weil Vögel brüten.“\nSicherheit\n– Holunderbeeren sind roh giftig. Keine Beeren von Hecken essen.\n– Im Spiel nicht stoßen, die Zweige sind die eigenen Arme.\nFür Rückfragen\n– Ein schonender Pflegeschnitt ist ganzjährig erlaubt. Im Spiel geht es um das starke Abschneiden, auf das man zur Brutzeit verzichtet.",
-  "sachanalyse": "Die Hecke als Wohnung\n– Das dichte Außenkleid der Hecke ist ein idealer Nistplatz für Vögel [[lkb 84]]\n– Viele Gehölze sind Bienenweide oder tragen Früchte für Vögel und Kleinsäuger [[lkb 84]]\n– Viele Insekten profitieren von der Hecke und sind selbst Nahrung für andere Tiere [[lkb 84]]\n– Hecken aus einheimischen Gehölzen sind wichtige Garanten für die Artenvielfalt [[lkb 84]]\nVier heimische Sträucher\n– Hasel: Die Nüsse sind vielseitig verwendbar, am Strauch leben zum Beispiel 33 Säugetierarten [[lkb 86–87]]\n– Hunds-Rose: hat Stacheln, ist Bienenweide und trägt Hagebutten [[lkb 86–87]]\n– Weißdorn: hat spitze Dornen, von ihm leben besonders viele Insektenarten [[lkb 86–87]]\n– Schwarzer Holunder: Von ihm leben die meisten Vogelarten, die Früchte sind roh giftig [[lkb 86–87]]\nPflege\n– Um brütende Vögel zu schonen, verzichtet man vom 1. März bis zum 30. September auf den Heckenschnitt [[lkb 84]]",
+  "notizen": "Plan B\n– Regen: Das Heckenspiel in der Turnhalle oder im freigeräumten Klassenraum.\n– Zeit knapp: Heckenspiel ohne Rollentausch.\n– Früher fertig: Ein Nest in den Strauch am Fries malen.\nErwartete Ergebnisse\n– Hasel: Futter, Nest, Versteck. Hunds-Rose und Weißdorn: Futter, Nest, Versteck. Holunder: Futter.\n– Satz: „Die Hecke bleibt stehen, weil Vögel brüten.“\nSicherheit\n– Holunderbeeren sind roh giftig. Keine Beeren von Hecken essen.\n– Im Spiel nicht stoßen, die Zweige sind die eigenen Arme.\nFür Rückfragen\n– Ein schonender Pflegeschnitt ist ganzjährig erlaubt. Im Spiel geht es um das starke Abschneiden, das zur Brutzeit verboten ist.",
+  "sachanalyse": "Die Hecke als Wohnung\n– Das dichte Außenkleid der Hecke ist ein idealer Nistplatz für Vögel [[lkb 84]]\n– Viele Gehölze sind Bienenweide oder tragen Früchte für Vögel und Kleinsäuger [[lkb 84]]\n– Viele Insekten profitieren von der Hecke und sind selbst Nahrung für andere Tiere [[lkb 84]]\n– Hecken aus einheimischen Gehölzen sind wichtige Garanten für die Artenvielfalt [[lkb 84]]\nVier heimische Sträucher\n– Hasel: Die Nüsse sind vielseitig verwendbar, am Strauch leben zum Beispiel 33 Säugetierarten [[lkb 86–87]]\n– Hunds-Rose: hat Stacheln, ist Bienenweide und trägt Hagebutten [[lkb 86–87]]\n– Weißdorn: hat spitze Dornen, von ihm leben besonders viele Insektenarten [[lkb 86–87]]\n– Schwarzer Holunder: Von ihm leben die meisten Vogelarten, die Früchte sind roh giftig [[lkb 86–87]]\nPflege\n– Vom 1. März bis zum 30. September ist der starke Schnitt verboten, erlaubt sind nur schonende Form- und Pflegeschnitte [[nabuheck]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze. Sie kennen Vögel, Igel und Maus und haben schon im Rollenspiel mitgemacht.",
   "lv": {
    "vw": [
@@ -500,7 +500,7 @@
     "id": "k5",
     "name": "Text zum Heckenschnitt",
     "art": "text",
-    "text": "Ein Nachbar nimmt die Schere. Er sagt: „Im Mai schneide ich die Hecke kurz.“\nZwei Sträucher setzen sich.\nTiere, sucht noch einmal. Was findet ihr jetzt nicht mehr?\nRegel: Vom 1. März bis zum 30. September schneiden wir die Hecke nicht ab."
+    "text": "Ein Nachbar nimmt die Schere. Er sagt: „Im Mai schneide ich die Hecke kurz.“\nZwei Sträucher setzen sich.\nTiere, sucht noch einmal. Was findet ihr jetzt nicht mehr?\nRegel: Vom 1. März bis zum 30. September schneiden wir die Hecke nicht stark ab."
    },
    {
     "id": "k6",
