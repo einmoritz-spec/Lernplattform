@@ -35,7 +35,7 @@
     {
      "question": "interesting",
      "options": [
-      "IN-teres-ting",
+      "IN-te-res-ting",
       "in-TE-res-ting",
       "in-te-RES-ting"
      ],
@@ -147,6 +147,246 @@
       "e-co-NO-mic"
      ],
      "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Wörter, die im Deutschen anders klingen",
+   "items": [
+    {
+     "question": "hamburger",
+     "options": [
+      "HAM-bur-ger",
+      "ham-BUR-ger",
+      "ham-bur-GER"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Internet",
+     "options": [
+      "IN-ter-net",
+      "in-TER-net",
+      "in-ter-NET"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "chocolate",
+     "options": [
+      "CHOC-o-late",
+      "choc-O-late",
+      "choc-o-LATE"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "museum",
+     "options": [
+      "MU-se-um",
+      "mu-SE-um",
+      "mu-se-UM"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "September",
+     "options": [
+      "SEP-tem-ber",
+      "sep-TEM-ber",
+      "sep-tem-BER"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "police",
+     "options": [
+      "PO-lice",
+      "po-LICE"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "develop",
+     "options": [
+      "DE-vel-op",
+      "de-VEL-op",
+      "de-vel-OP"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "category",
+     "options": [
+      "CA-te-go-ry",
+      "ca-TE-go-ry",
+      "ca-te-GO-ry"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "event",
+     "options": [
+      "E-vent",
+      "e-VENT"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "canteen",
+     "options": [
+      "CAN-teen",
+      "can-TEEN"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Endungen verraten die Betonung",
+   "items": [
+    {
+     "question": "information",
+     "options": [
+      "IN-for-ma-tion",
+      "in-for-MA-tion",
+      "in-for-ma-TION"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "engineer",
+     "options": [
+      "EN-gi-neer",
+      "en-GI-neer",
+      "en-gi-NEER"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "politics",
+     "options": [
+      "PO-li-tics",
+      "po-LI-tics",
+      "po-li-TICS"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "political",
+     "options": [
+      "PO-li-ti-cal",
+      "po-LI-ti-cal",
+      "po-li-TI-cal"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "democracy",
+     "options": [
+      "DE-mo-cra-cy",
+      "de-MO-cra-cy",
+      "de-mo-CRA-cy"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "democratic",
+     "options": [
+      "DE-mo-cra-tic",
+      "de-mo-CRA-tic",
+      "de-mo-cra-TIC"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "necessary",
+     "options": [
+      "NE-ces-sa-ry",
+      "ne-CES-sa-ry",
+      "ne-ces-SA-ry"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "necessity",
+     "options": [
+      "NE-ces-si-ty",
+      "ne-CES-si-ty",
+      "ne-ces-SI-ty"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "electricity",
+     "options": [
+      "E-lec-tri-ci-ty",
+      "e-lec-TRI-ci-ty",
+      "e-lec-tri-CI-ty"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "guarantee",
+     "options": [
+      "GUA-ran-tee",
+      "gua-RAN-tee",
+      "gua-ran-TEE"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Noch einmal: Nomen oder Verb?",
+   "items": [
+    {
+     "question": "a permit (eine Genehmigung)",
+     "options": [
+      "PER-mit",
+      "per-MIT"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "to permit (erlauben)",
+     "options": [
+      "PER-mit",
+      "per-MIT"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "a protest (ein Protest)",
+     "options": [
+      "PRO-test",
+      "pro-TEST"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "to protest (protestieren)",
+     "options": [
+      "PRO-test",
+      "pro-TEST"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "an export (eine Ausfuhr)",
+     "options": [
+      "EX-port",
+      "ex-PORT"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "to export (ausführen)",
+     "options": [
+      "EX-port",
+      "ex-PORT"
+     ],
+     "correctIndex": 1
     }
    ]
   }

@@ -21,8 +21,8 @@
      ]
     },
     {
-     "t": "Ein Satz",
-     "sentences": 1
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
     }
    ],
    "samples": [
@@ -143,8 +143,8 @@
      ]
     },
     {
-     "t": "Ein Satz",
-     "sentences": 1
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
     }
    ],
    "samples": [

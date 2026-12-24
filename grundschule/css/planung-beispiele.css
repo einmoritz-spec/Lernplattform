@@ -55,7 +55,7 @@
 .pb-seite{display:block;background:#fff;border:1px solid var(--linie);border-radius:6px;overflow:hidden;min-height:120px}
 .pb-seite svg{display:block;width:100%;height:auto;fill:revert;stroke:revert;stroke-width:revert}
 .pb-blatt:hover .pb-seite{border-color:var(--f)}
-.pb-gross{position:fixed;inset:0;z-index:900;background:rgba(20,26,34,.72);overflow:auto;padding:0 12px 24px}
+.pb-gross{position:fixed;inset:0;z-index:900;background:rgba(20,26,34,.88);overflow:auto;padding:0 12px 24px}
 .pb-gross-k{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:12px 0;color:#fff}
 .pb-gross-k b{flex:1;font-size:17px}
 .pb-gross-k svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}

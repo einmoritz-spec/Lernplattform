@@ -75,6 +75,154 @@
      "right": "unclear – check later"
     }
    ]
+  },
+  {
+   "title": "Im Wörterbuch",
+   "pairs": [
+    {
+     "left": "sth",
+     "right": "something"
+    },
+    {
+     "left": "adj",
+     "right": "adjective"
+    },
+    {
+     "left": "adv",
+     "right": "adverb"
+    },
+    {
+     "left": "prep",
+     "right": "preposition"
+    },
+    {
+     "left": "pl",
+     "right": "plural"
+    },
+    {
+     "left": "esp.",
+     "right": "especially"
+    },
+    {
+     "left": "usu.",
+     "right": "usually"
+    },
+    {
+     "left": "opp.",
+     "right": "opposite"
+    }
+   ]
+  },
+  {
+   "title": "In Nachrichten und E-Mails",
+   "pairs": [
+    {
+     "left": "asap",
+     "right": "as soon as possible"
+    },
+    {
+     "left": "btw",
+     "right": "by the way"
+    },
+    {
+     "left": "FYI",
+     "right": "for your information"
+    },
+    {
+     "left": "idk",
+     "right": "I don't know"
+    },
+    {
+     "left": "RSVP",
+     "right": "please reply"
+    },
+    {
+     "left": "PS",
+     "right": "something added after the end"
+    },
+    {
+     "left": "Re:",
+     "right": "about / concerning"
+    },
+    {
+     "left": "thx",
+     "right": "thanks"
+    }
+   ]
+  },
+  {
+   "title": "Beim Mitschreiben",
+   "pairs": [
+    {
+     "left": "w/",
+     "right": "with"
+    },
+    {
+     "left": "∵",
+     "right": "because"
+    },
+    {
+     "left": "↔",
+     "right": "both ways / connected"
+    },
+    {
+     "left": "=",
+     "right": "is the same as"
+    },
+    {
+     "left": ">",
+     "right": "more than"
+    },
+    {
+     "left": "<",
+     "right": "less than"
+    },
+    {
+     "left": "Δ",
+     "right": "change"
+    },
+    {
+     "left": "#",
+     "right": "number"
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: In Fachtexten",
+   "pairs": [
+    {
+     "left": "cf.",
+     "right": "compare"
+    },
+    {
+     "left": "et al.",
+     "right": "and other authors"
+    },
+    {
+     "left": "ibid.",
+     "right": "in the same source"
+    },
+    {
+     "left": "pp.",
+     "right": "pages"
+    },
+    {
+     "left": "NB",
+     "right": "note this well"
+    },
+    {
+     "left": "viz.",
+     "right": "namely"
+    },
+    {
+     "left": "c. (before a year)",
+     "right": "roughly (date)"
+    },
+    {
+     "left": "vs.",
+     "right": "against"
+    }
+   ]
   }
  ]
 }

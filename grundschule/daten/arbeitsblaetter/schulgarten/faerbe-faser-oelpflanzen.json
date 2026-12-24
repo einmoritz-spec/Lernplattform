@@ -1,0 +1,95 @@
+{
+ "thema": "schulgarten/faerbe-faser-oelpflanzen",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "So färben wir Stoff mit Pflanzen",
+   "kurz": "Die Schritte beim Färben ordnen, Mengen für die Pflanzenteile berechnen und den Anbau von Färberröte vorausplanen.",
+   "s": {
+    "titel": "Wir färben mit Pflanzen",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Mit Blüten, Blättern oder Wurzeln kann man Stoff färben. Der Stoff wird vorher **gebeizt**, damit die Farbe hält.\n**Vorsicht:** Herd und heißes Wasser bedient nur die Lehrkraft.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "In welcher Reihenfolge wird gefärbt? Nummeriere.",
+     "geschichte": "eigen",
+     "text": "Die Pflanzenteile klein schneiden.\nDie Stücke über Nacht in Wasser einweichen.\nAlles eine Stunde kochen und durchsieben.\nDen Stoff eine Stunde in der Farbe erhitzen.\nDen Stoff spülen, bis das Wasser klar ist.",
+     "typ": "ordnen",
+     "niveau": 1,
+     "reihe": [
+      2,
+      4,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "anw": "Für 100 g Stoff braucht ihr 400 g Pflanzenteile. Trage die fehlenden Zahlen ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Stoff",
+       "100 g",
+       "50 g",
+       "200 g",
+       "[300] g"
+      ],
+      [
+       "Pflanzenteile",
+       "400 g",
+       "[200] g",
+       "[800] g",
+       "1 200 g"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "36, 0, 0, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true,
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Drei Kinder färben je einen Schal. Ein Schal wiegt 50 g. Wie viel Pflanzenteile braucht ihr zusammen? Rechne.",
+     "loesung": "3 · 50 g = 150 g Stoff. 3 · 200 g = 600 g Pflanzenteile.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Rote Farbe gibt die Wurzel der **Färberröte**. Sie muss 3 Jahre wachsen und dann 1 Jahr lagern. Ihr sät im Frühling der 3. Klasse. In welcher Klasse könnt ihr frühestens färben? Wann hätte jemand säen müssen, damit ihr schon jetzt färben könnt?",
+     "loesung": "Frühestens in Klasse 7. Für jetzt hätte jemand vor 4 Jahren säen müssen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

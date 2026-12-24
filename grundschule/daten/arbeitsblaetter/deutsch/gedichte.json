@@ -1,0 +1,261 @@
+{
+ "thema": "deutsch/gedichte",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Was reimt sich?",
+   "kurz": "Reimwörter hören und lesen, ein Gedicht mit Reim ergänzen und einen falschen Reim entlarven.",
+   "s": {
+    "titel": "Was reimt sich?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Sprich die Wörter. Verbinde, was sich reimt.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTgwMCA4MTAiIHdpZHRoPSIxODAwIiBoZWlnaHQ9IjgxMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjUwLDApIHNjYWxlKDEuMSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0yMCA5MCBMMTAwIDIwIEwxODAgOTAiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNDAgNzQgVjE4MCBIMTYwIFY3NCIvPjxyZWN0IHg9Ijg1IiB5PSIxMjAiIHdpZHRoPSIzNCIgaGVpZ2h0PSI2MCIvPjxyZWN0IHg9IjU1IiB5PSI5OCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4Ii8+PHJlY3QgeD0iMTIwIiB5PSI5OCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4Ii8+PHBhdGggZD0iTTEzNSA0OCBWMjggSDE1NSBWNjYiLz48L2c+PC9nPjx0ZXh0IHg9IjM2MCIgeT0iMjkwIiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SGF1czwvdGV4dD48Y2lyY2xlIGN4PSIzNjAiIGN5PSIzMzAiIHI9IjEyIiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODUwLDApIHNjYWxlKDEuMSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGZpbGw9IiNiYmIiIGQ9Ik01MCAyMCBIMTUwIEwxNzUgMTg1IEgxMTggTDEwMCA3NSBMODIgMTg1IEgyNSBaIi8+PHBhdGggZD0iTTUwIDQwIEgxNTAgTTEwMCA0MCBWNzUiLz48L2c+PC9nPjx0ZXh0IHg9Ijk2MCIgeT0iMjkwIiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SG9zZTwvdGV4dD48Y2lyY2xlIGN4PSI5NjAiIGN5PSIzMzAiIHI9IjEyIiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ1MCwwKSBzY2FsZSgxLjEpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBmaWxsPSIjY2NjIiBkPSJNMTAgNzAgSDE5MCBWOTIgSDEwIFoiLz48cGF0aCBkPSJNMzAgOTIgVjE4MCBNMTcwIDkyIFYxODAgTTU1IDkyIFYxNjAgTTE0NSA5MiBWMTYwIi8+PC9nPjwvZz48dGV4dCB4PSIxNTYwIiB5PSIyOTAiIGZvbnQtZmFtaWx5PSJBbmRpa2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5UaXNjaDwvdGV4dD48Y2lyY2xlIGN4PSIxNTYwIiBjeT0iMzMwIiByPSIxMiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjM2MCIgY3k9IjQ4MCIgcj0iMTIiIGZpbGw9IiMyMjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAsNTA1KSBzY2FsZSgxLjEpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBmaWxsPSIjZGRkIiBkPSJNMjAgMTAwIEM1NSA0NSAxMjUgNDUgMTU1IDEwMCBDMTI1IDE1NSA1NSAxNTUgMjAgMTAwIFoiLz48cGF0aCBmaWxsPSIjZGRkIiBkPSJNMTU1IDEwMCBMMTkyIDYyIFYxMzggWiIvPjxjaXJjbGUgY3g9IjU1IiBjeT0iODgiIHI9IjciIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNODAgNzIgQzkyIDkwIDkyIDExMiA4MCAxMjgiLz48L2c+PC9nPjx0ZXh0IHg9IjM2MCIgeT0iNzk1IiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+RmlzY2g8L3RleHQ+PGNpcmNsZSBjeD0iOTYwIiBjeT0iNDgwIiByPSIxMiIgZmlsbD0iIzIyMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDg1MCw1MDUpIHNjYWxlKDEuMSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0zNSAxNDAgQzEwIDE1MCA1IDExMCAyMCA5NSIvPjxwYXRoIGZpbGw9IiNiYmIiIGQ9Ik00MCAxNTAgQzM1IDkwIDEwMCA4MCAxNDAgMTA1IEMxNjUgMTE1IDE4NSAxMzAgMTkyIDE0MiBDMTcwIDE1NSAxMzAgMTYwIDEwMCAxNTggQzcwIDE1OCA0NSAxNTggNDAgMTUwIFoiLz48Y2lyY2xlIGN4PSIxMjUiIGN5PSI5MiIgcj0iMjUiIGZpbGw9IiNkZGQiLz48Y2lyY2xlIGN4PSIxNTgiIGN5PSIxMjYiIHI9IjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSIxNDIiIHI9IjYiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMTcwIDE0MCBMMTUwIDE2NSBNMTc1IDE0NSBMMTcyIDE3MiBNNzUgMTU4IFYxNzAgTTEzMCAxNTggVjE3MCIvPjwvZz48L2c+PHRleHQgeD0iOTYwIiB5PSI3OTUiIGZvbnQtZmFtaWx5PSJBbmRpa2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5NYXVzPC90ZXh0PjxjaXJjbGUgY3g9IjE1NjAiIGN5PSI0ODAiIHI9IjEyIiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ1MCw1MDUpIHNjYWxlKDEuMSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xMDAgOTUgQzEwNSAxMzAgOTUgMTUwIDEwMCAxOTAiLz48cGF0aCBmaWxsPSIjY2NjIiBkPSJNMTAwIDE1MCBDNzUgMTIwIDU1IDEzMCA0NSAxNDAgQzYwIDE2NSA4NSAxNjUgMTAwIDE1MCBaIE0xMDAgMTM1IEMxMjAgMTA1IDE0NSAxMTIgMTU1IDEyMiBDMTQwIDE0OCAxMTUgMTUwIDEwMCAxMzUgWiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik01NSA0MCBDNTUgMTEwIDE0NSAxMTAgMTQ1IDQwIEMxMjggNTUgMTE4IDMwIDEwMCAyMiBDODIgMzAgNzIgNTUgNTUgNDAgWiIvPjxwYXRoIGQ9Ik0xMDAgODAgQzc1IDc1IDc1IDQ1IDEwMCA0NSBDMTE4IDQ1IDEyMCA2OCAxMDIgNjggQzkyIDY4IDkyIDU3IDEwMSA1NyIvPjwvZz48L2c+PHRleHQgeD0iMTU2MCIgeT0iNzk1IiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+Um9zZTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.45,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTgwMCA4MTAiIHdpZHRoPSIxODAwIiBoZWlnaHQ9IjgxMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjUwLDApIHNjYWxlKDEuMSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0yMCA5MCBMMTAwIDIwIEwxODAgOTAiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNDAgNzQgVjE4MCBIMTYwIFY3NCIvPjxyZWN0IHg9Ijg1IiB5PSIxMjAiIHdpZHRoPSIzNCIgaGVpZ2h0PSI2MCIvPjxyZWN0IHg9IjU1IiB5PSI5OCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4Ii8+PHJlY3QgeD0iMTIwIiB5PSI5OCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4Ii8+PHBhdGggZD0iTTEzNSA0OCBWMjggSDE1NSBWNjYiLz48L2c+PC9nPjx0ZXh0IHg9IjM2MCIgeT0iMjkwIiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SGF1czwvdGV4dD48Y2lyY2xlIGN4PSIzNjAiIGN5PSIzMzAiIHI9IjEyIiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODUwLDApIHNjYWxlKDEuMSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGZpbGw9IiNiYmIiIGQ9Ik01MCAyMCBIMTUwIEwxNzUgMTg1IEgxMTggTDEwMCA3NSBMODIgMTg1IEgyNSBaIi8+PHBhdGggZD0iTTUwIDQwIEgxNTAgTTEwMCA0MCBWNzUiLz48L2c+PC9nPjx0ZXh0IHg9Ijk2MCIgeT0iMjkwIiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SG9zZTwvdGV4dD48Y2lyY2xlIGN4PSI5NjAiIGN5PSIzMzAiIHI9IjEyIiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ1MCwwKSBzY2FsZSgxLjEpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBmaWxsPSIjY2NjIiBkPSJNMTAgNzAgSDE5MCBWOTIgSDEwIFoiLz48cGF0aCBkPSJNMzAgOTIgVjE4MCBNMTcwIDkyIFYxODAgTTU1IDkyIFYxNjAgTTE0NSA5MiBWMTYwIi8+PC9nPjwvZz48dGV4dCB4PSIxNTYwIiB5PSIyOTAiIGZvbnQtZmFtaWx5PSJBbmRpa2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5UaXNjaDwvdGV4dD48Y2lyY2xlIGN4PSIxNTYwIiBjeT0iMzMwIiByPSIxMiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjM2MCIgY3k9IjQ4MCIgcj0iMTIiIGZpbGw9IiMyMjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAsNTA1KSBzY2FsZSgxLjEpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBmaWxsPSIjZGRkIiBkPSJNMjAgMTAwIEM1NSA0NSAxMjUgNDUgMTU1IDEwMCBDMTI1IDE1NSA1NSAxNTUgMjAgMTAwIFoiLz48cGF0aCBmaWxsPSIjZGRkIiBkPSJNMTU1IDEwMCBMMTkyIDYyIFYxMzggWiIvPjxjaXJjbGUgY3g9IjU1IiBjeT0iODgiIHI9IjciIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNODAgNzIgQzkyIDkwIDkyIDExMiA4MCAxMjgiLz48L2c+PC9nPjx0ZXh0IHg9IjM2MCIgeT0iNzk1IiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+RmlzY2g8L3RleHQ+PGNpcmNsZSBjeD0iOTYwIiBjeT0iNDgwIiByPSIxMiIgZmlsbD0iIzIyMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDg1MCw1MDUpIHNjYWxlKDEuMSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0zNSAxNDAgQzEwIDE1MCA1IDExMCAyMCA5NSIvPjxwYXRoIGZpbGw9IiNiYmIiIGQ9Ik00MCAxNTAgQzM1IDkwIDEwMCA4MCAxNDAgMTA1IEMxNjUgMTE1IDE4NSAxMzAgMTkyIDE0MiBDMTcwIDE1NSAxMzAgMTYwIDEwMCAxNTggQzcwIDE1OCA0NSAxNTggNDAgMTUwIFoiLz48Y2lyY2xlIGN4PSIxMjUiIGN5PSI5MiIgcj0iMjUiIGZpbGw9IiNkZGQiLz48Y2lyY2xlIGN4PSIxNTgiIGN5PSIxMjYiIHI9IjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSIxNDIiIHI9IjYiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMTcwIDE0MCBMMTUwIDE2NSBNMTc1IDE0NSBMMTcyIDE3MiBNNzUgMTU4IFYxNzAgTTEzMCAxNTggVjE3MCIvPjwvZz48L2c+PHRleHQgeD0iOTYwIiB5PSI3OTUiIGZvbnQtZmFtaWx5PSJBbmRpa2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5NYXVzPC90ZXh0PjxjaXJjbGUgY3g9IjE1NjAiIGN5PSI0ODAiIHI9IjEyIiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ1MCw1MDUpIHNjYWxlKDEuMSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xMDAgOTUgQzEwNSAxMzAgOTUgMTUwIDEwMCAxOTAiLz48cGF0aCBmaWxsPSIjY2NjIiBkPSJNMTAwIDE1MCBDNzUgMTIwIDU1IDEzMCA0NSAxNDAgQzYwIDE2NSA4NSAxNjUgMTAwIDE1MCBaIE0xMDAgMTM1IEMxMjAgMTA1IDE0NSAxMTIgMTU1IDEyMiBDMTQwIDE0OCAxMTUgMTUwIDEwMCAxMzUgWiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik01NSA0MCBDNTUgMTEwIDE0NSAxMTAgMTQ1IDQwIEMxMjggNTUgMTE4IDMwIDEwMCAyMiBDODIgMzAgNzIgNTUgNTUgNDAgWiIvPjxwYXRoIGQ9Ik0xMDAgODAgQzc1IDc1IDc1IDQ1IDEwMCA0NSBDMTE4IDQ1IDEyMCA2OCAxMDIgNjggQzkyIDY4IDkyIDU3IDEwMSA1NyIvPjwvZz48L2c+PHRleHQgeD0iMTU2MCIgeT0iNzk1IiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+Um9zZTwvdGV4dD48bGluZSB4MT0iMzYwIiB5MT0iMzMwIiB4Mj0iOTYwIiB5Mj0iNDgwIiBzdHJva2U9IiNjMDI2MWMiIHN0cm9rZS13aWR0aD0iOCIvPjxsaW5lIHgxPSI5NjAiIHkxPSIzMzAiIHgyPSIxNTYwIiB5Mj0iNDgwIiBzdHJva2U9IiNjMDI2MWMiIHN0cm9rZS13aWR0aD0iOCIvPjxsaW5lIHgxPSIxNTYwIiB5MT0iMzMwIiB4Mj0iMzYwIiB5Mj0iNDgwIiBzdHJva2U9IiNjMDI2MWMiIHN0cm9rZS13aWR0aD0iOCIvPjwvc3ZnPg==",
+       "ratio": 0.45
+      }
+     ]
+    },
+    {
+     "anw": "Lies laut. Schreibe das Reimwort.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Vers",
+       "Reimwort"
+      ],
+      [
+       "Die Katze läuft ums Haus. Sie sucht die kleine …",
+       "[Maus]"
+      ],
+      [
+       "Die Sonne scheint heiß. Ich lecke am …",
+       "[Eis]"
+      ],
+      [
+       "Der Storch steht ganz allein auf einem langen ...",
+       "[Bein]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 15,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "125, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tom sagt: „Baum und Maus reimen sich.“ Stimmt das? Sprich genau. Schreibe ein Wort, das sich auf Baum reimt.",
+     "loesung": "Nein. Zum Beispiel: Schaum, Raum.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Verse, Strophen und Reime",
+   "kurz": "Ein kleines Gedicht untersuchen, eine vertauschte Strophe ordnen und eigene Reimverse dichten.",
+   "s": {
+    "titel": "Der Igel",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Ein **Vers** ist eine Zeile im Gedicht.\nEine **Strophe** hat mehrere Verse.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "Ein kleiner Igel, rund und braun,\nder kriecht am Abend durch den Zaun.\nEr schnuppert hier und schnuppert dort\nund trippelt durch den Garten fort.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Wie viele Verse hat diese Strophe? Schreibe die Reimwörter auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Verse",
+       "Reimpaar 1",
+       "Reimpaar 2"
+      ],
+      [
+       "[4]",
+       "braun – [Zaun]",
+       "dort – [fort]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "36, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die zweite Strophe ist durcheinander. Nummeriere die Verse von 1 bis 4. Die Reime helfen dir.",
+     "geschichte": "eigen",
+     "text": "Nun weht der Wind so kalt und rau.\nDer Igel sucht sich einen Bau.\nEr kriecht ins Laub und rollt sich ein.\nDort schläft er bis zum Sonnenschein.",
+     "typ": "ordnen",
+     "niveau": 2,
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "anw": "Im Frühling wacht der Igel auf. Dichte zwei Verse, die sich reimen.",
+     "loesung": "Zum Beispiel: Der Schnee ist fort,\nder Igel läuft von Ort zu Ort.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Sprachbilder: Vergleich und Personifikation",
+   "kurz": "Vergleiche und Personifikationen in einem Gedicht finden, ihre Wirkung erklären und selbst eines dichten.",
+   "s": {
+    "titel": "Herbstabend",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Der Wind schleicht leise um das Haus,\ner pustet die Laternen aus.\nDer Nebel liegt wie Watte da\nauf allen Wiesen, fern und nah.\n\nDie alte Weide friert und klagt,\nweil ihr der Wind die Blätter jagt.\nDer Mond hängt wie ein Lampion\nam Himmel über dem Balkon.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": true,
+     "typ": "text"
+    },
+    {
+     "anw": "Vergleich (oft mit „wie“) oder Personifikation (etwas handelt wie ein Mensch)? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Stelle",
+       "Vergleich",
+       "Personifikation"
+      ],
+      [
+       "Der Wind schleicht. (Vers 1)",
+       "☐",
+       "☒"
+      ],
+      [
+       "Der Nebel liegt wie Watte da.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Die alte Weide friert und klagt.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Der Mond hängt wie ein Lampion.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 34, 38",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wähle den Nebel oder die Weide. Was stellst du dir vor? Wie wirkt der Abend dadurch?",
+     "loesung": "Zum Beispiel: Der Nebel ist weich und dicht wie Watte. Der Abend wirkt still und gedämpft.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mia schreibt: „Der Wind weht leise um das Haus.“ Was geht dabei verloren? Dichte dann selbst zwei Reimverse mit einer Personifikation oder einem Vergleich.",
+     "loesung": "Bei „weht“ handelt der Wind nicht mehr wie ein Mensch.\nZum Beispiel: Der Regen klopft an unser Haus,\ner ruft: Nun komm doch mal heraus!",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

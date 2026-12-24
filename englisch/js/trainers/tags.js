@@ -6,10 +6,12 @@ const SUBJ = [['You', 'you', 2], ['He', 'he', 3], ['She', 'she', 3], ['We', 'we'
   ['Your parents', 'they', 4], ['Your sister', 'she', 3], ['The film', 'it', 3], ['Mr Brown', 'he', 3], ['The children', 'they', 4]];
 const PEOPLE = SUBJ.filter(s => s[1] !== 'it');
 const ADJ = ['tired', 'late', 'at home', 'from Spain', 'hungry', 'really clever', 'very busy', 'in the garden'];
+// „yesterday“: nur Zustände, die sich ändern können
+const ADJ_PAST = ['tired', 'late', 'at home', 'hungry', 'very busy', 'in the garden', 'at the cinema', 'ill'];
 const ADJ_IT = ['boring', 'really long', 'very funny', 'great'];
-const VERB = [['play', 'football'], ['like', 'pizza'], ['live', 'in Berlin'], ['speak', 'French'], ['eat', 'meat'], ['go', 'to the gym'], ['watch', 'a lot of TV'], ['drive', 'to work']];
+const VERB = [['play', 'football'], ['like', 'pizza'], ['live', 'in Berlin'], ['speak', 'French'], ['eat', 'meat'], ['go', 'to the gym'], ['watch', 'a lot of TV'], ['walk', 'the dog']];
 const PERF = [['finish', 'the project'], ['see', 'this film'], ['eat', 'lunch'], ['buy', 'the tickets'], ['be', 'to London'], ['do', 'the homework']];
-const MOD = [['can', 'swim'], ['will', 'help us'], ['should', 'call the doctor'], ['can', 'speak Italian'], ['will', 'come tomorrow'], ['would', 'like a drink']];
+const MOD = [['can', 'swim'], ['will', 'help with the shopping'], ['should', 'call the doctor'], ['can', 'speak Italian'], ['will', 'come tomorrow'], ['would', 'like a drink']];
 const SPECIAL = [
   ["I'm late again, ___?", "aren't I"], ["Let's go to the cinema, ___?", 'shall we'], ['Open the window, ___?', 'will you|won\'t you|could you|can you|would you'],
   ['Nobody called, ___?', 'did they'], ['Everybody is here, ___?', "aren't they"], ['There is a problem, ___?', "isn't there"], ['Nothing happened, ___?', 'did it'],
@@ -19,6 +21,14 @@ const SPECIAL = [
 ];
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const n = s => s + "n't";
+// Auch die Langform gilt: „aren't I“ = „am I not“, „didn't we“ = „did we not“
+const LONG = { "won't": 'will', "can't": 'can', "shan't": 'shall' };
+const withLong = tags => tags.flatMap(t => {
+  const m = t.match(/^(\w+n't|won't|can't) (\w+)$/);
+  if(!m) return [t];
+  const aux = m[2] === 'I' && m[1] === "aren't" ? 'am' : LONG[m[1]] || m[1].slice(0, -3);
+  return [t, `${aux} ${m[2]} not`];
+});
 
 function make(f, recent){
   for(let i = 0; i < 40; i++){
@@ -28,7 +38,7 @@ function make(f, recent){
     else {
       const [S, pro, p] = pick(z === 'be' ? SUBJ : PEOPLE);
       if(z === 'be'){ const aux = p === 3 ? 'is' : 'are'; const x = pro === 'it' ? pick(ADJ_IT) : pick(ADJ); s = `${S} ${neg ? n(aux) : aux} ${x}, ___?`; tag = [`${neg ? aux : n(aux)} ${pro}`]; }
-      if(z === 'bepast'){ const aux = p === 3 ? 'was' : 'were'; s = `${S} ${neg ? n(aux) : aux} ${pick(ADJ)} yesterday, ___?`; tag = [`${neg ? aux : n(aux)} ${pro}`]; }
+      if(z === 'bepast'){ const aux = p === 3 ? 'was' : 'were'; s = `${S} ${neg ? n(aux) : aux} ${pick(ADJ_PAST)} yesterday, ___?`; tag = [`${neg ? aux : n(aux)} ${pro}`]; }
       if(z === 'present'){ const [v, c] = pick(VERB), d = p === 3 ? 'does' : 'do'; s = `${S} ${neg ? `${n(d)} ${v}` : (p === 3 ? third(v) : v)} ${c}, ___?`; tag = [`${neg ? d : n(d)} ${pro}`]; }
       if(z === 'past'){ const [v, c] = pick(VERB); s = `${S} ${neg ? `didn't ${v}` : past(v)} ${c}, ___?`; tag = [`${neg ? 'did' : "didn't"} ${pro}`]; }
       if(z === 'perfect'){ const [v, c] = pick(PERF), h = p === 3 ? 'has' : 'have'; s = `${S} ${neg ? n(h) : h} ${v === 'be' ? 'been' : pp(v)} ${c}, ___?`; tag = [`${neg ? h : n(h)} ${pro}`]; }
@@ -36,7 +46,7 @@ function make(f, recent){
       info = 'Hilfsverb aus dem Satz wiederholen (ohne Hilfsverb: do/does/did) · positiver Satz → verneintes Tag, verneinter Satz → positives Tag · Pronomen statt Name';
     }
     if(!s || recent.includes(s)) continue;
-    return { type: 'blanks', sentence: s, blanks: [tag], badge: { be: 'be', bepast: 'was / were', present: 'Simple Present', past: 'Simple Past', perfect: 'Present Perfect', modal: 'Modalverben & will', special: 'Sonderfälle' }[z], info, key: s };
+    return { type: 'blanks', sentence: s, blanks: [withLong(tag)], badge: { be: 'be', bepast: 'was / were', present: 'Simple Present', past: 'Simple Past', perfect: 'Present Perfect', modal: 'Modalverben & will', special: 'Sonderfälle' }[z], info, key: s };
   }
   return null;
 }

@@ -213,6 +213,51 @@
      ]
     ]
    }
+  ],
+  "profi": [
+   {
+    "title": "A city in transition",
+    "text": "Something remarkable ___ (happen) in our city at the moment. The council ___ (turn) the old harbour into a public park, and engineers ___ (currently / remove) tonnes of polluted soil. Not everyone is pleased: several shop owners ___ (complain) that they ___ (lose) customers while the roads are closed, and they ___ (not / get) any compensation. Meanwhile, house prices in the area ___ (climb) rapidly, so some long-term residents ___ (think) of leaving. ___ (the city / become) a better place, or ___ (it / simply / become) a more expensive one? That is the question people ___ (debate) everywhere this autumn. The mayor ___ (hold) a public meeting next Thursday, and hundreds of people are expected.",
+    "blanks": [
+     [
+      "is happening"
+     ],
+     [
+      "is turning"
+     ],
+     [
+      "are currently removing"
+     ],
+     [
+      "are complaining"
+     ],
+     [
+      "are losing"
+     ],
+     [
+      "aren't getting",
+      "are not getting"
+     ],
+     [
+      "are climbing"
+     ],
+     [
+      "are thinking"
+     ],
+     [
+      "is the city becoming"
+     ],
+     [
+      "is it simply becoming"
+     ],
+     [
+      "are debating"
+     ],
+     [
+      "is holding"
+     ]
+    ]
+   }
   ]
  },
  "exercises": {
@@ -329,16 +374,15 @@
      ]
     },
     {
-     "sentence": "We ___ (wait) for the bus.",
+     "sentence": "Grandpa ___ (water) the flowers.",
      "answers": [
-      "are waiting",
-      "'re waiting"
+      "is watering"
      ]
     },
     {
-     "sentence": "The children ___ (play) outside.",
+     "sentence": "The girls ___ (skip) in the playground.",
      "answers": [
-      "are playing"
+      "are skipping"
      ]
     },
     {
@@ -387,10 +431,9 @@
      ]
     },
     {
-     "sentence": "We ___ (make) a cake.",
+     "sentence": "Our hamster ___ (hide) under the bed.",
      "answers": [
-      "are making",
-      "'re making"
+      "is hiding"
      ]
     }
    ],
@@ -448,16 +491,15 @@
      ]
     },
     {
-     "sentence": "At the moment, we ___ (not / watch) TV.",
+     "sentence": "I can't find my glasses, so I ___ (not / read) the menu.",
      "answers": [
-      "aren't watching",
-      "are not watching"
+      "am not reading"
      ]
     },
     {
-     "sentence": "___ (you / listen) to me?",
+     "sentence": "___ (the printer / work) again?",
      "answers": [
-      "are you listening"
+      "is the printer working"
      ]
     },
     {
@@ -468,7 +510,7 @@
      ]
     },
     {
-     "sentence": "Why ___ (you / laugh)?",
+     "sentence": "What ___ (you / laugh) at?",
      "answers": [
       "are you laughing"
      ]
@@ -482,10 +524,10 @@
    ],
    [
     {
-     "sentence": "She ___ (not / feel) well today, so she's staying in bed.",
+     "sentence": "Dad ___ (not / use) the car today, so you can have it.",
      "answers": [
-      "isn't feeling",
-      "is not feeling"
+      "isn't using",
+      "is not using"
      ]
     },
     {
@@ -509,17 +551,18 @@
      ]
     },
     {
-     "sentence": "Why ___ (he / shout)?",
+     "sentence": "Why is Dad in the garden? ___ (he / mow) the lawn?",
      "answers": [
-      "is he shouting"
+      "is he mowing"
      ]
     }
    ],
    [
     {
-     "sentence": "My parents ___ (redecorate) the kitchen this week.",
+     "sentence": "This term our class ___ (grow) tomatoes on the windowsill.",
      "answers": [
-      "are redecorating"
+      "is growing",
+      "are growing"
      ]
     },
     {
@@ -542,9 +585,9 @@
      ]
     },
     {
-     "sentence": "Why ___ (you / smile)?",
+     "sentence": "You look happy. Who ___ (you / text)?",
      "answers": [
-      "are you smiling"
+      "are you texting"
      ]
     },
     {
@@ -665,15 +708,15 @@
    ],
    [
     {
-     "sentence": "Listen! Somebody ___ (sing).",
+     "sentence": "Listen! An owl ___ (hoot) outside.",
      "answers": [
-      "is singing"
+      "is hooting"
      ]
     },
     {
-     "sentence": "Be quiet! The baby ___ (sleep).",
+     "sentence": "Please don't phone now. We ___ (have) dinner.",
      "answers": [
-      "is sleeping"
+      "are having"
      ]
     },
     {
@@ -707,9 +750,9 @@
   "schwer": [
    [
     {
-     "sentence": "___ you still waiting for the bus?",
+     "sentence": "Why ___ (the screen / flicker) like that?",
      "answers": [
-      "are"
+      "is the screen flickering"
      ]
     },
     {
@@ -744,9 +787,9 @@
      ]
     },
     {
-     "sentence": "___ you still working on the report?",
+     "sentence": "Smartphones ___ (become) cheaper and more powerful every year.",
      "answers": [
-      "Are"
+      "are becoming"
      ]
     }
    ],
@@ -758,15 +801,15 @@
      ]
     },
     {
-     "sentence": "More people ___ (choose) electric bikes these days.",
+     "sentence": "Sea levels ___ (rise) all over the world.",
      "answers": [
-      "are choosing"
+      "are rising"
      ]
     },
     {
-     "sentence": "___ prices still rising?",
+     "sentence": "How ___ (you / get) on with your new flatmate these days?",
      "answers": [
-      "Are"
+      "are you getting"
      ]
     },
     {
@@ -782,10 +825,9 @@
      ]
     },
     {
-     "sentence": "I hope this plan ___ (not / fail).",
+     "sentence": "Our old neighbourhood ___ (slowly / turn) into a tourist area.",
      "answers": [
-      "isn't failing",
-      "is not failing"
+      "is slowly turning"
      ]
     }
    ],
@@ -817,15 +859,15 @@
      ]
     },
     {
-     "sentence": "Prices ___ (go) up at the moment.",
+     "sentence": "Because the lift is broken this week, everyone ___ (take) the stairs.",
      "answers": [
-      "are going"
+      "is taking"
      ]
     },
     {
-     "sentence": "More and more people ___ (buy) electric cars.",
+     "sentence": "While his wrist is in plaster, Jonas ___ (write) with his left hand.",
      "answers": [
-      "are buying"
+      "is writing"
      ]
     }
    ],
@@ -889,7 +931,7 @@
      ]
     },
     {
-     "sentence": "Nobody ___ (listen) to the radio.",
+     "sentence": "You can switch that off – nobody ___ (listen).",
      "answers": [
       "is listening"
      ]
@@ -931,9 +973,15 @@
      ]
     },
     {
-     "sentence": "The climate ___ (change) faster and faster.",
-     "answers": [
-      "is changing"
+     "sentence": "More and more scientists ___ (argue) that we ___ (not / do) enough to protect the oceans.",
+     "blanks": [
+      [
+       "are arguing"
+      ],
+      [
+       "aren't doing",
+       "are not doing"
+      ]
      ]
     },
     {
@@ -1165,29 +1213,29 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ dinner right now.",
+     "question": "Shh! The grown-ups ___ about your present.",
      "options": [
-      "is cooking",
-      "cooks",
-      "are cooking"
+      "is talking",
+      "talks",
+      "are talking"
      ],
      "correctIndex": 2
     },
     {
-     "question": "I ___ my homework at the moment.",
+     "question": "I ___ for my swimming goggles. Have you seen them?",
      "options": [
-      "is doing",
-      "am doing",
-      "does"
+      "is looking",
+      "am looking",
+      "looks"
      ],
      "correctIndex": 1
     },
     {
-     "question": "They ___ football at the moment.",
+     "question": "Mia and her dad ___ a kite on the hill.",
      "options": [
-      "is playing",
-      "plays",
-      "are playing"
+      "is flying",
+      "flies",
+      "are flying"
      ],
      "correctIndex": 2
     },
@@ -1215,11 +1263,11 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ a film right now.",
+     "question": "The twins ___ a sandcastle on the beach.",
      "options": [
-      "is watching",
-      "watches",
-      "are watching"
+      "is building",
+      "builds",
+      "are building"
      ],
      "correctIndex": 2
     },
@@ -1242,20 +1290,20 @@
      "correctIndex": 1
     },
     {
-     "question": "He ___ a letter at the moment.",
+     "question": "Grandma ___ a scarf for me at the moment.",
      "options": [
-      "writes",
-      "is writing",
-      "are writing"
+      "knits",
+      "is knitting",
+      "are knitting"
      ],
      "correctIndex": 1
     },
     {
-     "question": "We ___ for the bus right now.",
+     "question": "You ___ on my foot!",
      "options": [
-      "is waiting",
-      "waits",
-      "are waiting"
+      "is standing",
+      "stands",
+      "are standing"
      ],
      "correctIndex": 2
     }
@@ -1265,38 +1313,38 @@
    "title": "Formen und Schreibweise",
    "items": [
     {
-     "question": "Look! The dog ___ the cat.",
+     "question": "Careful! The waiter ___ a tray full of glasses.",
      "options": [
-      "chases",
-      "is chasing",
-      "chasing"
+      "carries",
+      "is carrying",
+      "carrying"
      ],
      "correctIndex": 1
     },
     {
-     "question": "They ___ for the bus.",
+     "question": "Those people ___ us to follow them.",
      "options": [
-      "is waiting",
-      "are waiting",
-      "waiting"
+      "is waving for",
+      "are waving for",
+      "waving for"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She is ___ a letter.",
+     "question": "The plumber is ___ the kitchen sink.",
      "options": [
-      "writeing",
-      "writing",
-      "writting"
+      "repaireing",
+      "repairing",
+      "repairring"
      ],
      "correctIndex": 1
     },
     {
-     "question": "I ___ my homework at the moment.",
+     "question": "Why is that man ___ at us?",
      "options": [
-      "doing",
-      "am doing",
-      "does"
+      "shouts",
+      "shouting",
+      "shoutting"
      ],
      "correctIndex": 1
     },
@@ -1324,11 +1372,11 @@
    "title": "Fragen und Verneinung",
    "items": [
     {
-     "question": "___ you listening?",
+     "question": "___ your sister still using the bathroom?",
      "options": [
-      "Do",
-      "Are",
-      "Is"
+      "Does",
+      "Is",
+      "Are"
      ],
      "correctIndex": 1
     },
@@ -1351,20 +1399,20 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ watching a film right now.",
+     "question": "My shoes ___ letting in water.",
      "options": [
-      "isn't",
+      "don't",
       "aren't",
-      "don't"
+      "isn't"
      ],
      "correctIndex": 1
     },
     {
-     "question": "Is it raining? – No, it ___.",
+     "question": "Are the guests arriving already? – Yes, they ___.",
      "options": [
-      "doesn't",
-      "isn't",
-      "aren't"
+      "do",
+      "are",
+      "is"
      ],
      "correctIndex": 1
     },
@@ -1448,7 +1496,7 @@
     "Look, the baby is sleeping.",
     "What are you doing at the moment?",
     "I am not watching TV right now.",
-    "They are playing in the garden.",
+    "Our cat is chasing a butterfly.",
     "Is it raining outside?"
    ]
   },
@@ -1458,10 +1506,11 @@
    "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
    "items": [
     {
-     "task": "Verneine: She is reading a book.",
+     "task": "Verneine: She is brushing her rabbit.",
      "answers": [
-      "She isn't reading a book.",
-      "She's not reading a book."
+      "She isn't brushing her rabbit.",
+      "She is not brushing her rabbit.",
+      "She's not brushing her rabbit."
      ]
     },
     {
@@ -1479,9 +1528,9 @@
      ]
     },
     {
-     "task": "Frage mit What: He is cooking something.",
+     "task": "Frage mit What: She is drawing something.",
      "answers": [
-      "What is he cooking?"
+      "What is she drawing?"
      ]
     },
     {
@@ -1492,9 +1541,9 @@
      ]
     },
     {
-     "task": "Frage mit Where: You are going somewhere.",
+     "task": "Frage mit Why: The dog is barking.",
      "answers": [
-      "Where are you going?"
+      "Why is the dog barking?"
      ]
     }
    ]
@@ -1523,21 +1572,21 @@
      ]
     },
     {
-     "task": "They is playing cards.",
+     "task": "We is waiting outside.",
      "answers": [
-      "They are playing cards."
+      "We are waiting outside."
      ]
     },
     {
-     "task": "What you are doing?",
+     "task": "Where he is going?",
      "answers": [
-      "What are you doing?"
+      "Where is he going?"
      ]
     },
     {
-     "task": "He is makeing a cake.",
+     "task": "Mum is haveing a shower.",
      "answers": [
-      "He is making a cake."
+      "Mum is having a shower."
      ]
     }
    ]
@@ -1548,7 +1597,7 @@
    "subtitle": "Fragen, Pläne, gerade jetzt",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "What are you doing right now?",
+    "Who are you talking to?",
     "The children are playing in the garden.",
     "Is your brother watching the match?",
     "We aren't going to school tomorrow.",
@@ -1626,10 +1675,9 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "She reading a book.",
+     "task": "My brother feeding the fish.",
      "answers": [
-      "She is reading a book.",
-      "She's reading a book."
+      "My brother is feeding the fish."
      ]
     },
     {
@@ -1640,10 +1688,9 @@
      ]
     },
     {
-     "task": "I am writeing a letter.",
+     "task": "I am danceing with my friend.",
      "answers": [
-      "I am writing a letter.",
-      "I'm writing a letter."
+      "I am dancing with my friend."
      ]
     },
     {
@@ -1661,10 +1708,9 @@
      ]
     },
     {
-     "task": "We are swiming in the sea.",
+     "task": "The rabbits is eating our lettuce.",
      "answers": [
-      "We are swimming in the sea.",
-      "We're swimming in the sea."
+      "The rabbits are eating our lettuce."
      ]
     },
     {
@@ -1723,7 +1769,8 @@
     {
      "task": "Mit at the moment: We live with our grandparents.",
      "answers": [
-      "We are living with our grandparents at the moment."
+      "We are living with our grandparents at the moment.",
+      "At the moment we are living with our grandparents."
      ]
     },
     {
@@ -1736,7 +1783,8 @@
     {
      "task": "Mit today: I wear my brother's jacket.",
      "answers": [
-      "I am wearing my brother's jacket today."
+      "I am wearing my brother's jacket today.",
+      "Today I am wearing my brother's jacket."
      ]
     },
     {
@@ -1755,9 +1803,10 @@
    "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
    "items": [
     {
-     "task": "Plan: we / fly / to Rome / next Friday",
+     "task": "Plan: we / visit / the zoo / next Friday",
      "answers": [
-      "We are flying to Rome next Friday."
+      "We are visiting the zoo next Friday.",
+      "Next Friday we are visiting the zoo."
      ]
     },
     {
@@ -1837,9 +1886,9 @@
      ]
     },
     {
-     "task": "Grandpa is lieing on the sofa.",
+     "task": "The old dog is dieing of thirst.",
      "answers": [
-      "Grandpa is lying on the sofa."
+      "The old dog is dying of thirst."
      ]
     },
     {

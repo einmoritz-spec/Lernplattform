@@ -52,6 +52,36 @@
     "He did not love her"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does the simile 'as if she had announced she was joining a circus' show?",
+   "options": [
+    "Her father used to work as a performer",
+    "Jess is really planning to become a clown",
+    "Her father finds the plan absurd and risky",
+    "The family enjoys talking about holidays"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the phrase 'to dismiss older people's advice' mean?",
+   "options": [
+    "to ask politely for more of it",
+    "to write it down for later use",
+    "to repeat it to younger friends",
+    "to reject it as not worth listening to"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why does the author return to Jess at the end of the text?",
+   "options": [
+    "To illustrate that the gap can be bridged by understanding",
+    "To show that parents always win arguments with their children",
+    "To prove that gap years are better than going to university",
+    "To explain why ancient Greek writers were wrong"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -118,6 +148,76 @@
   {
    "question": "Write a short comment: \"Every generation has to find its own way.\"",
    "sample": "This statement is true in many respects. Every generation faces new problems – from war to economic crises to climate change – and must find answers that fit its own time. Advice from parents and grandparents can help, but it cannot replace one's own experience. However, finding one's own way does not mean rejecting everything older people say. The best solutions often come when generations listen to each other, as Jess and her father finally did."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "manners",
+   "de": "Manieren, Benehmen"
+  },
+  {
+   "en": "respect",
+   "de": "Respekt"
+  },
+  {
+   "en": "rebellion",
+   "de": "Auflehnung, Rebellion"
+  },
+  {
+   "en": "decade",
+   "de": "Jahrzehnt"
+  },
+  {
+   "en": "surveys",
+   "de": "Umfragen"
+  },
+  {
+   "en": "sociologists",
+   "de": "Soziologen"
+  },
+  {
+   "en": "affordable",
+   "de": "bezahlbar, erschwinglich"
+  },
+  {
+   "en": "climate",
+   "de": "Klima"
+  },
+  {
+   "en": "frustration",
+   "de": "Frust, Enttäuschung"
+  },
+  {
+   "en": "unemployment",
+   "de": "Arbeitslosigkeit"
+  },
+  {
+   "en": "childcare",
+   "de": "Kinderbetreuung"
+  },
+  {
+   "en": "compromise",
+   "de": "Kompromiss"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline how the relationship between the generations has changed, as described in the text.",
+   "words": "ca. 150 Wörter",
+   "sample": "The text explains that conflicts between young and old are nothing new. Complaints about badly behaved young people go back to ancient times, and in the 1950s and 1960s parents were alarmed by their children's music, hairstyles and protests.<br><br>Today the situation looks different in many ways. According to surveys, young people generally have a good relationship with their parents, spend much time with their families and often share their tastes and interests.<br><br>Nevertheless, there are still tensions. They are now less about lifestyle than about future prospects. Many young adults believe that secure work, a home of their own and an intact environment are harder to obtain than they were for their parents, and some blame older people for this. Older people, in turn, point to the difficulties they had to face and to the help they give their families."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author uses the story of Jess to frame the factual information.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author places a personal story around the facts and thereby makes a general topic more accessible. The article opens in the middle of a family dinner. Small details, such as the father putting down his fork, and the comparison with 'joining a circus' create a vivid and slightly humorous scene. Direct speech lets us hear the father's disappointment, and the phrase 'We didn't work this hard' already points to the difference in experience between the generations. The silence afterwards shows how deep the disagreement is.<br><br>The words 'Scenes like this' then lead from the single case to the general issue. The historical examples and research results give the topic breadth and objectivity, so that Jess no longer seems to be an exception.<br><br>In the last paragraph, the author returns to her. The compromise and the father's help with the ticket show that the conflict can be solved. Jess is given the final word. Her reflection that her father was 'just afraid' connects his reaction with the earlier point about life chances: the world seems less safe. The frame therefore not only entertains but also summarises the argument on a human level."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether taking a gap year before university is a good idea.",
+   "words": "ca. 200 Wörter",
+   "sample": "Jess wants to work on a farm in New Zealand before she starts studying. Is such a break a clever move or a waste of time?<br><br>A gap year can be very valuable. After many years of school, young people have a chance to earn money, live independently and test their interests. Someone who has worked abroad may improve a foreign language and return with more motivation and a clearer idea of which course to choose.<br><br>On the other hand, there are risks. Travelling is expensive, and not every family can afford to support it. Without a plan, months can easily be spent scrolling through job adverts at home. Some people also find it difficult to get back into the habit of studying, and they finish their degree later.<br><br>On balance, I believe a gap year is worthwhile if it has a purpose and a budget. It need not mean flying around the world: voluntary work in one's own town can be just as educational. Securing a university place beforehand, as Jess agrees to do, is a sensible safety net that should reassure worried parents."
   }
  ]
 }

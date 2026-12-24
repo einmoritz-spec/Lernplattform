@@ -29,8 +29,8 @@
   },
   {
    "en": "temperature / fever",
-   "de": "Fieber",
-   "example": "She has a high [temperature]."
+   "de": "(Körper-)Temperatur, Fieber",
+   "example": "Let me take your [temperature] with this thermometer."
   },
   {
    "en": "earache",
@@ -60,7 +60,7 @@
   {
    "en": "plaster",
    "de": "Pflaster",
-   "example": "Put a [plaster] on it."
+   "example": "It's only a small cut – a [plaster] will be enough."
   },
   {
    "en": "tablet",
@@ -74,8 +74,9 @@
   },
   {
    "en": "chemist's",
-   "de": "Apotheke, Drogerie",
-   "example": "You can get it at the [chemist's]."
+   "de": "Apotheke (britisch), Drogerie",
+   "example": "You can get your medicine at the [chemist's].",
+   "hint": "nicht: pharmacy"
   },
   {
    "en": "hospital",
@@ -90,7 +91,7 @@
   {
    "en": "nurse",
    "de": "Krankenpfleger(in)",
-   "example": "The [nurse] took my temperature."
+   "example": "The [nurse] put a clean plaster on my knee."
   },
   {
    "en": "to stay in bed",
@@ -126,6 +127,68 @@
    "en": "healthy",
    "de": "gesund",
    "example": "Eat [healthy] food."
+  },
+  {
+   "en": "cough syrup",
+   "de": "Hustensaft",
+   "example": "This [cough syrup] tastes of cherries, so I don't mind taking it.",
+   "hint": "nicht: cough mixture"
+  },
+  {
+   "en": "insect bite",
+   "de": "Insektenstich (z. B. von einer Mücke)",
+   "example": "Don't scratch that [insect bite], or it'll get worse."
+  },
+  {
+   "en": "flu",
+   "de": "Grippe",
+   "example": "Half the class is at home with [flu]."
+  },
+  {
+   "en": "bandage",
+   "de": "Verband",
+   "example": "The nurse put a [bandage] round my ankle."
+  },
+  {
+   "en": "first aid",
+   "de": "Erste Hilfe",
+   "example": "Everyone should learn [first aid] to help after an accident."
+  },
+  {
+   "en": "sunburn",
+   "de": "Sonnenbrand",
+   "example": "I stayed in the sun too long and now I've got [sunburn]."
+  },
+  {
+   "en": "to rest",
+   "de": "sich ausruhen",
+   "example": "You've been ill, so you need to [rest] for a few days."
+  },
+  {
+   "en": "crutches",
+   "de": "Krücken",
+   "example": "With a broken leg you have to walk on [crutches]."
+  },
+  {
+   "en": "dizzy",
+   "de": "schwindlig",
+   "example": "I felt [dizzy] after going round and round."
+  },
+  {
+   "en": "to be sick",
+   "de": "sich übergeben",
+   "example": "I think I'm going to [be sick] – where's the toilet?",
+   "hint": "nicht: throw up, vomit"
+  },
+  {
+   "en": "pain",
+   "de": "Schmerz(en)",
+   "example": "I've got a sharp [pain] in my knee."
+  },
+  {
+   "en": "waiting room",
+   "de": "Wartezimmer",
+   "example": "There were ten people in the doctor's [waiting room]."
   }
  ]
 }

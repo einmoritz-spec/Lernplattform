@@ -1,0 +1,60 @@
+{
+ "thema": "deutsch/schreibprozess",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Versteht man meinen Text?",
+   "kurz": "Fragen einer Leserin oder eines Lesers beantworten und einen unklaren Text verständlich neu schreiben.",
+   "s": {
+    "titel": "Versteht man meinen Text?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Mias Text",
+     "text": "Er hat es gesucht. Es war die ganze Zeit dort. Da mussten wir lachen.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Ali liest den Text und versteht nichts. Verbinde seine Fragen mit Mias Antworten.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Wer ist „er“? = mein Opa\nWas ist „es“? = sein Käppi\nWo ist „dort“? = auf seinem Kopf",
+     "reihe": [
+      2,
+      0,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Schreibe Mias Text neu. Jetzt soll Ali alles verstehen.",
+     "loesung": "Zum Beispiel: Mein Opa hat sein Käppi gesucht. Es war die ganze Zeit auf seinem Kopf. Da mussten wir lachen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum versteht Mia den Text, Ali aber nicht?",
+     "loesung": "Mia war dabei, Ali nicht. Er kennt nur den Text.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

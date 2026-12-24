@@ -1,0 +1,107 @@
+{
+ "thema": "werken/bohren-nageln-leimen",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Ein Loch bohren: Werkzeug und Plan",
+   "kurz": "Werkzeuge den Arbeitsschritten zuordnen, die Reihenfolge planen und Fehler beim Bohren begründet verbessern.",
+   "s": {
+    "titel": "Ein Loch bohren",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Auftrag:** Ein Brettchen bekommt ein Loch zum Aufhängen. Den Vorstecher benutzt du nur unter Aufsicht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzYgNDkiIHdpZHRoPSIxNzYwIiBoZWlnaHQ9IjQ5MCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgc2Fucy1zZXJpZiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIwLjAiIHk9IjAiIHdpZHRoPSIzMyIgaGVpZ2h0PSI0MCIgcng9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4wLDApIj48cGF0aCBkPSJNNiA0IEgzMCBWMzcgSDExIFYzMyBIMjYgVjggSDYgWiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjYiIHk9IjE5IiB3aWR0aD0iMTciIGhlaWdodD0iNSIgcng9IjAiIGZpbGw9IiNlM2M5YTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSI2IiB5PSIyNCIgd2lkdGg9IjE3IiBoZWlnaHQ9IjUiIHJ4PSIwIiBmaWxsPSIjYzlhNTc0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iMTIiIHk9IjgiIHdpZHRoPSIzIiBoZWlnaHQ9IjkiIHJ4PSIwIiBmaWxsPSIjODg4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iOSIgeT0iMTciIHdpZHRoPSI5IiBoZWlnaHQ9IjIiIHJ4PSIwIiBmaWxsPSIjNzc3IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iMTIiIHk9IjI5IiB3aWR0aD0iMyIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iIzc3NyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjwvZz48dGV4dCB4PSIxNi41IiB5PSI0NyIgZm9udC1zaXplPSI0LjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkE8L3RleHQ+PHJlY3QgeD0iMzUuNzUiIHk9IjAiIHdpZHRoPSIzMyIgaGVpZ2h0PSI0MCIgcng9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzUuNzUsMCkiPjxyZWN0IHg9IjEyIiB5PSIzIiB3aWR0aD0iOSIgaGVpZ2h0PSIxNSIgcng9IjQiIGZpbGw9IiNjOWE1NzQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cmVjdCB4PSIxMy41IiB5PSIxOCIgd2lkdGg9IjYiIGhlaWdodD0iMyIgcng9IjAiIGZpbGw9IiM5OTkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cGF0aCBkPSJNMTUgMjEgSDE4IFYzMSBMMTYuNSAzNyBMMTUgMzEgWiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjwvZz48dGV4dCB4PSI1Mi4yNSIgeT0iNDciIGZvbnQtc2l6ZT0iNC45IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5CPC90ZXh0PjxyZWN0IHg9IjcxLjUiIHk9IjAiIHdpZHRoPSIzMyIgaGVpZ2h0PSI0MCIgcng9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzEuNSwwKSI+PHJlY3QgeD0iNSIgeT0iMyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjM0IiByeD0iMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI1IiB5MT0iNiIgeDI9IjkiIHkyPSI2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxsaW5lIHgxPSI1IiB5MT0iOSIgeDI9IjcuNSIgeTI9IjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGxpbmUgeDE9IjUiIHkxPSIxMiIgeDI9IjcuNSIgeTI9IjEyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxsaW5lIHgxPSI1IiB5MT0iMTUiIHgyPSI3LjUiIHkyPSIxNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48bGluZSB4MT0iNSIgeTE9IjE4IiB4Mj0iNy41IiB5Mj0iMTgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGxpbmUgeDE9IjUiIHkxPSIyMSIgeDI9IjkiIHkyPSIyMSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48bGluZSB4MT0iNSIgeTE9IjI0IiB4Mj0iNy41IiB5Mj0iMjQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGxpbmUgeDE9IjUiIHkxPSIyNyIgeDI9IjcuNSIgeTI9IjI3IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxsaW5lIHgxPSI1IiB5MT0iMzAiIHgyPSI3LjUiIHkyPSIzMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48bGluZSB4MT0iNSIgeTE9IjMzIiB4Mj0iNy41IiB5Mj0iMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGxpbmUgeDE9IjUiIHkxPSIzNiIgeDI9IjkiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48cGF0aCBkPSJNMjAgNSBIMjYgVjI4IEwyMyAzNyBMMjAgMjggWiIgZmlsbD0iI2U4ZDI3YSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxwYXRoIGQ9Ik0yMS42IDMyLjggTDIzIDM3IEwyNC40IDMyLjggWiIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSIyMCIgeTE9IjkiIHgyPSIyNiIgeTI9IjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48L2c+PHRleHQgeD0iODguMCIgeT0iNDciIGZvbnQtc2l6ZT0iNC45IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5DPC90ZXh0PjxyZWN0IHg9IjEwNy4yNSIgeT0iMCIgd2lkdGg9IjMzIiBoZWlnaHQ9IjQwIiByeD0iMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDcuMjUsMCkiPjxjaXJjbGUgY3g9IjE2LjUiIGN5PSI1IiByPSIzLjUiIGZpbGw9IiNjOWE1NzQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTYuNSIgeTE9IjguNSIgeDI9IjE2LjUiIHkyPSIzMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxsaW5lIHgxPSIxNCIgeTE9IjEyLjAiIHgyPSIxOSIgeTI9IjEzLjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTQiIHkxPSIxNC42IiB4Mj0iMTkiIHkyPSIxNi4yIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE0IiB5MT0iMTcuMiIgeDI9IjE5IiB5Mj0iMTguOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxNCIgeTE9IjE5LjgiIHgyPSIxOSIgeTI9IjIxLjQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTQiIHkxPSIyMi40IiB4Mj0iMTkiIHkyPSIyNC4wIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE0IiB5MT0iMjUuMCIgeDI9IjE5IiB5Mj0iMjYuNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxyZWN0IHg9IjExLjUiIHk9IjE5IiB3aWR0aD0iMTAiIGhlaWdodD0iNCIgcng9IjEuNSIgZmlsbD0iI2M5YTU3NCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjE0LjUiIHk9IjI5IiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSIxNi41IiB5MT0iMzMiIHgyPSIxNi41IiB5Mj0iMzgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48L2c+PHRleHQgeD0iMTIzLjc1IiB5PSI0NyIgZm9udC1zaXplPSI0LjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkQ8L3RleHQ+PHJlY3QgeD0iMTQzLjAiIHk9IjAiIHdpZHRoPSIzMyIgaGVpZ2h0PSI0MCIgcng9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQzLjAsMCkiPjxyZWN0IHg9IjUiIHk9IjE0IiB3aWR0aD0iMjMiIGhlaWdodD0iMTEiIHJ4PSIyIiBmaWxsPSIjYzlhNTc0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHJlY3QgeD0iNCIgeT0iMjUiIHdpZHRoPSIyNSIgaGVpZ2h0PSI1IiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxjaXJjbGUgY3g9IjYuMCIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSI4LjMiIGN5PSIyNy41IiByPSIwLjQiIGZpbGw9IiMzMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwIi8+PGNpcmNsZSBjeD0iMTAuNiIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSIxMi44OTk5OTk5OTk5OTk5OTkiIGN5PSIyNy41IiByPSIwLjQiIGZpbGw9IiMzMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwIi8+PGNpcmNsZSBjeD0iMTUuMiIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSIxNy41IiBjeT0iMjcuNSIgcj0iMC40IiBmaWxsPSIjMzMzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMCIvPjxjaXJjbGUgY3g9IjE5Ljc5OTk5OTk5OTk5OTk5NyIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSIyMi4wOTk5OTk5OTk5OTk5OTgiIGN5PSIyNy41IiByPSIwLjQiIGZpbGw9IiMzMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwIi8+PGNpcmNsZSBjeD0iMjQuNCIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSIyNi43IiBjeT0iMjcuNSIgcj0iMC40IiBmaWxsPSIjMzMzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMCIvPjwvZz48dGV4dCB4PSIxNTkuNSIgeT0iNDciIGZvbnQtc2l6ZT0iNC45IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5FPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2784,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 168,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Welches Werkzeug passt? Schreibe den Buchstaben in die Spalte „Werkzeug“.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Arbeitsschritt",
+       "Werkzeug",
+       "Reihenfolge"
+      ],
+      [
+       "Das Loch bohren",
+       "[D]",
+       "[4]"
+      ],
+      [
+       "Die Kanten am Loch glätten",
+       "[E]",
+       "[5]"
+      ],
+      [
+       "Die Stelle für das Loch anzeichnen",
+       "[C]",
+       "[1]"
+      ],
+      [
+       "Brettchen mit Abfallholz darunter festspannen",
+       "[A]",
+       "[3]"
+      ],
+      [
+       "Ein kleines Loch als Führung einstechen",
+       "[B]",
+       "[2]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 26, 32",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Plane die Arbeit: Nummeriere in der Spalte „Reihenfolge“ von 1 bis 5.",
+     "loesung": "2 und 3 darf man auch tauschen.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Tom bohrt ohne Abfallholz und hält das Brettchen mit der Hand. Nenne zwei Dinge, die schiefgehen können. Was rätst du ihm? Begründe.",
+     "loesung": "Die Unterseite reißt aus, der Tisch bekommt ein Loch, das Brettchen dreht sich mit, die Hand kann verletzt werden. Rat: Abfallholz unterlegen, das stützt die Unterseite, und alles festspannen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "thema": "deutsch/satzglieder",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wem? Wen oder was? Objekte erfragen",
+   "kurz": "Dativ- und Akkusativobjekt mit der Frageprobe finden, auch wenn das Subjekt nicht vorn steht.",
+   "s": {
+    "titel": "Wem? Wen oder was? Objekte erfragen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "**Dativobjekt:** Frage **Wem?**\n**Akkusativobjekt:** Frage **Wen oder was?**\n**Subjekt:** Frage **Wer oder was?**",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Frage nach den Objekten und trage sie ein. Gibt es keins, mache einen Strich.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Satz",
+       "Wem?",
+       "Wen oder was?"
+      ],
+      [
+       "Oma schenkt dem Kind ein Buch.",
+       "dem Kind",
+       "ein Buch"
+      ],
+      [
+       "Der Trainer gibt der Mannschaft den Ball.",
+       "[der Mannschaft]",
+       "[den Ball]"
+      ],
+      [
+       "Die Feuerwehr hilft dem Mann.",
+       "[dem Mann]",
+       "[–]"
+      ],
+      [
+       "Papa kocht seiner Tochter eine Suppe.",
+       "[seiner Tochter]",
+       "[eine Suppe]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 40, 36",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Bestimme jedes Satzglied: Subjekt, Prädikat, Dativobjekt, Akkusativobjekt oder Zeitangabe. Du darfst S, P, D, A, Z schreiben.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "modus": "bestimmen",
+     "bez": "ortzeit",
+     "saetze": "eigen",
+     "n": 2,
+     "zl": 1,
+     "hilfe": false,
+     "text": "Am Abend {Z} | liest {P} | Opa {S} | den Kindern {D} | ein Märchen {A}.\nDen Schlüssel {A} | bringt {P} | die Nachbarin {S} | meiner Mutter {D}.",
+     "wafarb": false,
+     "typ": "satzglieder",
+     "liste": [
+      "Am Abend {Z} | liest {P} | Opa {S} | den Kindern {D} | ein Märchen {A}.",
+      "Den Schlüssel {A} | bringt {P} | die Nachbarin {S} | meiner Mutter {D}."
+     ]
+    },
+    {
+     "anw": "**Den Hund beißt der Floh.**\nTim sagt: „Der Hund steht vorn, also beißt er.“ Hat er recht? Erkläre mit einer Frage. Schreibe den Satz dann so, dass der Hund beißt.",
+     "loesung": "Nein. Wer beißt? Der Floh. „Den Hund“ ist das Akkusativobjekt. So beißt der Hund: Der Hund beißt den Floh.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

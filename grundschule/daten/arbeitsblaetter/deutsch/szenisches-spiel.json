@@ -1,0 +1,304 @@
+{
+ "thema": "deutsch/szenisches-spiel",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Gefühle spielen mit Gesicht und Körper",
+   "kurz": "Gefühle am Gesicht erkennen, selbst darstellen und prüfen, ob Worte und Körper zusammenpassen.",
+   "s": {
+    "titel": "So fühle ich mich",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Wie fühlt sich das Kind? Verbinde.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMzU2IiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjM1NiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMTUiIGN5PSI5MCIgcj0iODAiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4Ni4yIiBjeT0iNzUuNiIgcj0iNy4xOTk5OTk5OTk5OTk5OTkiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjE0My44IiBjeT0iNzUuNiIgcj0iNy4xOTk5OTk5OTk5OTk5OTkiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik03NS4wIDExNC4wIFExMTUgMTU4LjAgMTU1LjAgMTE0LjAiLz48Y2lyY2xlIGN4PSIxMTUiIGN5PSIxOTUiIHI9IjciIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIzMzgiIGN5PSI5MCIgcj0iODAiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMDkuMiIgY3k9Ijc1LjYiIHI9IjcuMTk5OTk5OTk5OTk5OTk5IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIzNjYuOCIgY3k9Ijc1LjYiIHI9IjcuMTk5OTk5OTk5OTk5OTk5IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNMzAyLjAgMTM4LjAgUTMzOCAxMDIuMCAzNzQuMCAxMzguMCIvPjxwYXRoIGQ9Ik0zNjYuOCA5MS42IHEtOC4wIDE3LjYgMCAyMC4wIHE4LjAgLTIuNCAwIC0yMC4wIiBmaWxsPSIjOTk5Ii8+PGNpcmNsZSBjeD0iMzM4IiBjeT0iMTk1IiByPSI3IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNTYxIiBjeT0iOTAiIHI9IjgwIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTMyLjIiIGN5PSI3NS42IiByPSI3LjE5OTk5OTk5OTk5OTk5OSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iNTg5LjgiIGN5PSI3NS42IiByPSI3LjE5OTk5OTk5OTk5OTk5OSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTUxMi4yIDQ1LjE5OTk5OTk5OTk5OTk5NiBMNTQ5LjgwMDAwMDAwMDAwMDEgNjQuMzk5OTk5OTk5OTk5OTkgTTYwOS44IDQ1LjE5OTk5OTk5OTk5OTk5NiBMNTcyLjE5OTk5OTk5OTk5OTkgNjQuMzk5OTk5OTk5OTk5OTkiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01MjkuMCAxMzQuMCBMNTQ1LjAgMTE4LjAgTDU2MSAxMzQuMCBMNTc3LjAgMTE4LjAgTDU5My4wIDEzNC4wIi8+PGNpcmNsZSBjeD0iNTYxIiBjeT0iMTk1IiByPSI3IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNzg0IiBjeT0iOTAiIHI9IjgwIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNzU1LjIiIGN5PSI3NS42IiByPSIxMy42MDAwMDAwMDAwMDAwMDEiLz48Y2lyY2xlIGN4PSI3NTUuMiIgY3k9Ijc1LjYiIHI9IjUuNjAwMDAwMDAwMDAwMDAwNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iODEyLjgiIGN5PSI3NS42IiByPSIxMy42MDAwMDAwMDAwMDAwMDEiLz48Y2lyY2xlIGN4PSI4MTIuOCIgY3k9Ijc1LjYiIHI9IjUuNjAwMDAwMDAwMDAwMDAwNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGVsbGlwc2UgY3g9Ijc4NCIgY3k9IjEzMC4wIiByeD0iMTYuMCIgcnk9IjI0LjAiLz48Y2lyY2xlIGN4PSI3ODQiIGN5PSIxOTUiIHI9IjciIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxMTUiIGN5PSIyNzAiIHI9IjciIGZpbGw9IiMyMjIiLz48cmVjdCB4PSI3IiB5PSIyOTAiIHdpZHRoPSIyMTYiIGhlaWdodD0iNjIiIHJ4PSIxMiIvPjx0ZXh0IHg9IjExNSIgeT0iMzMyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPnfDvHRlbmQ8L3RleHQ+PGNpcmNsZSBjeD0iMzM4IiBjeT0iMjcwIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iMjMwIiB5PSIyOTAiIHdpZHRoPSIyMTYiIGhlaWdodD0iNjIiIHJ4PSIxMiIvPjx0ZXh0IHg9IjMzOCIgeT0iMzMyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPmZyb2g8L3RleHQ+PGNpcmNsZSBjeD0iNTYxIiBjeT0iMjcwIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iNDUzIiB5PSIyOTAiIHdpZHRoPSIyMTYiIGhlaWdodD0iNjIiIHJ4PSIxMiIvPjx0ZXh0IHg9IjU2MSIgeT0iMzMyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPmVyc2Nocm9ja2VuPC90ZXh0PjxjaXJjbGUgY3g9Ijc4NCIgY3k9IjI3MCIgcj0iNyIgZmlsbD0iIzIyMiIvPjxyZWN0IHg9IjY3NiIgeT0iMjkwIiB3aWR0aD0iMjE2IiBoZWlnaHQ9IjYyIiByeD0iMTIiLz48dGV4dCB4PSI3ODQiIHk9IjMzMiIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj50cmF1cmlnPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.3956,
+     "breite": 74,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMzU2IiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjM1NiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMTUiIGN5PSI5MCIgcj0iODAiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4Ni4yIiBjeT0iNzUuNiIgcj0iNy4xOTk5OTk5OTk5OTk5OTkiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjE0My44IiBjeT0iNzUuNiIgcj0iNy4xOTk5OTk5OTk5OTk5OTkiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik03NS4wIDExNC4wIFExMTUgMTU4LjAgMTU1LjAgMTE0LjAiLz48Y2lyY2xlIGN4PSIxMTUiIGN5PSIxOTUiIHI9IjciIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIzMzgiIGN5PSI5MCIgcj0iODAiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMDkuMiIgY3k9Ijc1LjYiIHI9IjcuMTk5OTk5OTk5OTk5OTk5IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIzNjYuOCIgY3k9Ijc1LjYiIHI9IjcuMTk5OTk5OTk5OTk5OTk5IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNMzAyLjAgMTM4LjAgUTMzOCAxMDIuMCAzNzQuMCAxMzguMCIvPjxwYXRoIGQ9Ik0zNjYuOCA5MS42IHEtOC4wIDE3LjYgMCAyMC4wIHE4LjAgLTIuNCAwIC0yMC4wIiBmaWxsPSIjOTk5Ii8+PGNpcmNsZSBjeD0iMzM4IiBjeT0iMTk1IiByPSI3IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNTYxIiBjeT0iOTAiIHI9IjgwIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTMyLjIiIGN5PSI3NS42IiByPSI3LjE5OTk5OTk5OTk5OTk5OSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iNTg5LjgiIGN5PSI3NS42IiByPSI3LjE5OTk5OTk5OTk5OTk5OSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTUxMi4yIDQ1LjE5OTk5OTk5OTk5OTk5NiBMNTQ5LjgwMDAwMDAwMDAwMDEgNjQuMzk5OTk5OTk5OTk5OTkgTTYwOS44IDQ1LjE5OTk5OTk5OTk5OTk5NiBMNTcyLjE5OTk5OTk5OTk5OTkgNjQuMzk5OTk5OTk5OTk5OTkiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01MjkuMCAxMzQuMCBMNTQ1LjAgMTE4LjAgTDU2MSAxMzQuMCBMNTc3LjAgMTE4LjAgTDU5My4wIDEzNC4wIi8+PGNpcmNsZSBjeD0iNTYxIiBjeT0iMTk1IiByPSI3IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNzg0IiBjeT0iOTAiIHI9IjgwIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNzU1LjIiIGN5PSI3NS42IiByPSIxMy42MDAwMDAwMDAwMDAwMDEiLz48Y2lyY2xlIGN4PSI3NTUuMiIgY3k9Ijc1LjYiIHI9IjUuNjAwMDAwMDAwMDAwMDAwNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iODEyLjgiIGN5PSI3NS42IiByPSIxMy42MDAwMDAwMDAwMDAwMDEiLz48Y2lyY2xlIGN4PSI4MTIuOCIgY3k9Ijc1LjYiIHI9IjUuNjAwMDAwMDAwMDAwMDAwNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGVsbGlwc2UgY3g9Ijc4NCIgY3k9IjEzMC4wIiByeD0iMTYuMCIgcnk9IjI0LjAiLz48Y2lyY2xlIGN4PSI3ODQiIGN5PSIxOTUiIHI9IjciIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxMTUiIGN5PSIyNzAiIHI9IjciIGZpbGw9IiMyMjIiLz48cmVjdCB4PSI3IiB5PSIyOTAiIHdpZHRoPSIyMTYiIGhlaWdodD0iNjIiIHJ4PSIxMiIvPjx0ZXh0IHg9IjExNSIgeT0iMzMyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPnfDvHRlbmQ8L3RleHQ+PGNpcmNsZSBjeD0iMzM4IiBjeT0iMjcwIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iMjMwIiB5PSIyOTAiIHdpZHRoPSIyMTYiIGhlaWdodD0iNjIiIHJ4PSIxMiIvPjx0ZXh0IHg9IjMzOCIgeT0iMzMyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPmZyb2g8L3RleHQ+PGNpcmNsZSBjeD0iNTYxIiBjeT0iMjcwIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iNDUzIiB5PSIyOTAiIHdpZHRoPSIyMTYiIGhlaWdodD0iNjIiIHJ4PSIxMiIvPjx0ZXh0IHg9IjU2MSIgeT0iMzMyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPmVyc2Nocm9ja2VuPC90ZXh0PjxjaXJjbGUgY3g9Ijc4NCIgY3k9IjI3MCIgcj0iNyIgZmlsbD0iIzIyMiIvPjxyZWN0IHg9IjY3NiIgeT0iMjkwIiB3aWR0aD0iMjE2IiBoZWlnaHQ9IjYyIiByeD0iMTIiLz48dGV4dCB4PSI3ODQiIHk9IjMzMiIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj50cmF1cmlnPC90ZXh0PjxwYXRoIGQ9Ik0xMTUgMTk1IEwzMzggMjcwIiBzdHJva2U9IiNjODFlMWUiIHN0cm9rZS13aWR0aD0iNSIvPjxwYXRoIGQ9Ik0zMzggMTk1IEw3ODQgMjcwIiBzdHJva2U9IiNjODFlMWUiIHN0cm9rZS13aWR0aD0iNSIvPjxwYXRoIGQ9Ik01NjEgMTk1IEwxMTUgMjcwIiBzdHJva2U9IiNjODFlMWUiIHN0cm9rZS13aWR0aD0iNSIvPjxwYXRoIGQ9Ik03ODQgMTk1IEw1NjEgMjcwIiBzdHJva2U9IiNjODFlMWUiIHN0cm9rZS13aWR0aD0iNSIvPjwvc3ZnPg==",
+       "ratio": 0.3956
+      }
+     ]
+    },
+    {
+     "anw": "Male das passende Gesicht. Spiele es dann vor. Dein Partnerkind rät.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMzA4IiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjMwOCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjMwMCIgcng9IjE0Ii8+PHRleHQgeD0iMjE5IiB5PSI1MiIgZm9udC1zaXplPSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5EdSBiZWtvbW1zdDwvdGV4dD48dGV4dCB4PSIyMTkiIHk9IjEwNCIgZm9udC1zaXplPSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5laW4gR2VzY2hlbmsuPC90ZXh0PjxjaXJjbGUgY3g9IjIxOSIgY3k9IjIwNiIgcj0iODUiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI0NjYiIHk9IjQiIHdpZHRoPSI0MzAiIGhlaWdodD0iMzAwIiByeD0iMTQiLz48dGV4dCB4PSI2ODEiIHk9IjUyIiBmb250LXNpemU9IjQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkRlaW4gRWlzPC90ZXh0Pjx0ZXh0IHg9IjY4MSIgeT0iMTA0IiBmb250LXNpemU9IjQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPmbDpGxsdCBydW50ZXIuPC90ZXh0PjxjaXJjbGUgY3g9IjY4MSIgY3k9IjIwNiIgcj0iODUiIGZpbGw9IiNmZmYiLz48L3N2Zz4=",
+     "ratio": 0.3422,
+     "breite": 64,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMzA4IiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjMwOCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjMwMCIgcng9IjE0Ii8+PHRleHQgeD0iMjE5IiB5PSI1MiIgZm9udC1zaXplPSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5EdSBiZWtvbW1zdDwvdGV4dD48dGV4dCB4PSIyMTkiIHk9IjEwNCIgZm9udC1zaXplPSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5laW4gR2VzY2hlbmsuPC90ZXh0PjxjaXJjbGUgY3g9IjIxOSIgY3k9IjIwNiIgcj0iODUiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI0NjYiIHk9IjQiIHdpZHRoPSI0MzAiIGhlaWdodD0iMzAwIiByeD0iMTQiLz48dGV4dCB4PSI2ODEiIHk9IjUyIiBmb250LXNpemU9IjQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkRlaW4gRWlzPC90ZXh0Pjx0ZXh0IHg9IjY4MSIgeT0iMTA0IiBmb250LXNpemU9IjQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPmbDpGxsdCBydW50ZXIuPC90ZXh0PjxjaXJjbGUgY3g9IjY4MSIgY3k9IjIwNiIgcj0iODUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIyMTkiIGN5PSIyMDYiIHI9Ijg1IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTg4LjQiIGN5PSIxOTAuNyIgcj0iNy42NDk5OTk5OTk5OTk5OTk1IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIyNDkuNiIgY3k9IjE5MC43IiByPSI3LjY0OTk5OTk5OTk5OTk5OTUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik0xNzYuNSAyMzEuNSBRMjE5IDI3OC4yNSAyNjEuNSAyMzEuNSIvPjxjaXJjbGUgY3g9IjY4MSIgY3k9IjIwNiIgcj0iODUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI2NTAuNCIgY3k9IjE5MC43IiByPSI3LjY0OTk5OTk5OTk5OTk5OTUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjcxMS42IiBjeT0iMTkwLjciIHI9IjcuNjQ5OTk5OTk5OTk5OTk5NSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTY0Mi43NSAyNTcuMCBRNjgxIDIxOC43NSA3MTkuMjUgMjU3LjAiLz48cGF0aCBkPSJNNzExLjYgMjA3LjcgcS04LjUgMTguNyAwIDIxLjI1IHE4LjUgLTIuNTUgMCAtMjEuMjUiIGZpbGw9IiM5OTkiLz48L3N2Zz4=",
+       "ratio": 0.3422
+      }
+     ]
+    },
+    {
+     "anw": "Glaubst du Tom? Warum? Sage es deinem Partnerkind. Spiele Tom so, dass Gesicht und Worte zusammenpassen.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgNDA1IiB3aWR0aD0iNzAwIiBoZWlnaHQ9IjQwNSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIyMzAiIGN5PSIxMjAiIHI9IjYyIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjA3LjY4IiBjeT0iMTA4Ljg0IiByPSI1LjU4IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIyNTIuMzIiIGN5PSIxMDguODQiIHI9IjUuNTgiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik0yMDIuMSAxNTcuMjAwMDAwMDAwMDAwMDIgUTIzMCAxMjkuMyAyNTcuOSAxNTcuMjAwMDAwMDAwMDAwMDIiLz48cGF0aCBkPSJNMjUyLjMyIDEyMS4yNDAwMDAwMDAwMDAwMSBxLTYuMiAxMy42NCAwIDE1LjUgcTYuMiAtMS44NTk5OTk5OTk5OTk5OTk5IDAgLTE1LjUiIGZpbGw9IiM5OTkiLz48cGF0aCBkPSJNMTg2IDE5NSBRMjMwIDE2NSAyNzQgMTk1IEwyOTAgMzAwIEwxNzAgMzAwIFoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNMTg2IDIwMCBMMTU4IDI5NSBNMjc0IDIwMCBMMzAyIDI5NSBNMjAwIDMwMCB2NTUgTTI2MCAzMDAgdjU1IiBzdHJva2Utd2lkdGg9IjkiLz48cGF0aCBkPSJNMTc4IDg4IFEyMzAgMjggMjgyIDg4IiBzdHJva2Utd2lkdGg9IjEwIi8+PHJlY3QgeD0iMzQwIiB5PSI2MCIgd2lkdGg9IjM1MCIgaGVpZ2h0PSIxMjAiIHJ4PSI1MCIvPjxwYXRoIGQ9Ik0zNTAgMTUwIEwzMDUgMTY1IEwzNTUgMTIwIiBmaWxsPSIjZmZmIi8+PHRleHQgeD0iNTE1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+4oCeQWxsZXMgZ3V0IeKAnDwvdGV4dD48dGV4dCB4PSIyMzAiIHk9IjM5OCIgZm9udC1zaXplPSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5Ub208L3RleHQ+PC9zdmc+",
+     "ratio": 0.5786,
+     "breite": 50,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgNDA1IiB3aWR0aD0iNzAwIiBoZWlnaHQ9IjQwNSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIyMzAiIGN5PSIxMjAiIHI9IjYyIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjA3LjY4IiBjeT0iMTA4Ljg0IiByPSI1LjU4IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIyNTIuMzIiIGN5PSIxMDguODQiIHI9IjUuNTgiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik0yMDIuMSAxNTcuMjAwMDAwMDAwMDAwMDIgUTIzMCAxMjkuMyAyNTcuOSAxNTcuMjAwMDAwMDAwMDAwMDIiLz48cGF0aCBkPSJNMjUyLjMyIDEyMS4yNDAwMDAwMDAwMDAwMSBxLTYuMiAxMy42NCAwIDE1LjUgcTYuMiAtMS44NTk5OTk5OTk5OTk5OTk5IDAgLTE1LjUiIGZpbGw9IiM5OTkiLz48cGF0aCBkPSJNMTg2IDE5NSBRMjMwIDE2NSAyNzQgMTk1IEwyOTAgMzAwIEwxNzAgMzAwIFoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNMTg2IDIwMCBMMTU4IDI5NSBNMjc0IDIwMCBMMzAyIDI5NSBNMjAwIDMwMCB2NTUgTTI2MCAzMDAgdjU1IiBzdHJva2Utd2lkdGg9IjkiLz48cGF0aCBkPSJNMTc4IDg4IFEyMzAgMjggMjgyIDg4IiBzdHJva2Utd2lkdGg9IjEwIi8+PHJlY3QgeD0iMzQwIiB5PSI2MCIgd2lkdGg9IjM1MCIgaGVpZ2h0PSIxMjAiIHJ4PSI1MCIvPjxwYXRoIGQ9Ik0zNTAgMTUwIEwzMDUgMTY1IEwzNTUgMTIwIiBmaWxsPSIjZmZmIi8+PHRleHQgeD0iNTE1IiB5PSIxMzUiIGZvbnQtc2l6ZT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+4oCeQWxsZXMgZ3V0IeKAnDwvdGV4dD48dGV4dCB4PSIyMzAiIHk9IjM5OCIgZm9udC1zaXplPSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5Ub208L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIyNTAiIGZvbnQtc2l6ZT0iNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjODFlMWUiIHN0cm9rZT0ibm9uZSI+TmVpbjogTXVuZCB1bnRlbiw8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIzMDAiIGZvbnQtc2l6ZT0iNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjODFlMWUiIHN0cm9rZT0ibm9uZSI+QXJtZSBow6RuZ2VuLjwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjM1MCIgZm9udC1zaXplPSI0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2M4MWUxZSIgc3Ryb2tlPSJub25lIj5TdGltbWlnOiBsYWNoZW4uPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.5786
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Regieanweisungen: So klingt eine Figur",
+   "kurz": "Regieanweisungen zuordnen, selbst schreiben und zeigen, wie derselbe Satz freundlich oder genervt wirkt.",
+   "s": {
+    "titel": "So klingt eine Figur",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Die Regieanweisung steht in Klammern. Sie sagt, wie eine Figur spricht oder sich bewegt. Laut heißt nicht schreien: Sprich deutlich.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Welche Regieanweisung passt? Verbinde.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "(flüstert) = „Psst, das Baby schläft.“\n(ruft) = „Achtung, der Ball!“\n(jammert) = „Aua, mein Knie!“\n(lacht) = „Du siehst lustig aus!“",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Schreibe in die leeren Felder eine Regieanweisung in Klammern. Spielt die Szene zu zweit.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lina",
+       "(sucht aufgeregt)",
+       "„Wo ist nur meine Mütze?“"
+      ],
+      [
+       "Paul",
+       "[(hält sie hoch)]",
+       "„Ist es die hier?“"
+      ],
+      [
+       "Lina",
+       "[(strahlt)]",
+       "„Ja! Danke!“"
+      ],
+      [
+       "Paul",
+       "[(zwinkert)]",
+       "„Pass das nächste Mal besser auf.“"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "18, 52, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Sprich Pauls letzten Satz einmal freundlich, einmal genervt. Schreibe, was sich ändert. Was denkt Lina dann?",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "freundlich",
+       "genervt"
+      ],
+      [
+       "Stimme",
+       "[warm, ruhig]",
+       "[scharf, seufzt]"
+      ],
+      [
+       "Gesicht",
+       "[lächelt]",
+       "[rollt die Augen]"
+      ],
+      [
+       "Körper",
+       "[zugewandt]",
+       "[Arme verschränkt]"
+      ],
+      [
+       "Lina denkt",
+       "[Er ist nett.]",
+       "[Er ist sauer auf mich.]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "28, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Aus der Geschichte wird eine Szene",
+   "kurz": "Aus einer kurzen Geschichte eine Spielszene mit Dialog und Regieanweisungen schreiben und die Gedanken einer Figur sichtbar machen.",
+   "s": {
+    "titel": "Aus der Geschichte wird eine Szene",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Die Geschichte",
+     "text": "Gleich ist Nele mit ihrem Vortrag dran. Ihr Plakat liegt zu Hause. Jonas sieht, dass sie ganz blass ist. Nele will nicht zugeben, dass sie Angst hat.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Was braucht eure Szene? Fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ort",
+       "Klassenraum"
+      ],
+      [
+       "Figuren",
+       "[Nele, Jonas]"
+      ],
+      [
+       "Requisiten",
+       "[Zum Beispiel: Stuhl, Schultasche]"
+      ],
+      [
+       "Problem",
+       "[Nele hat ihr Plakat vergessen.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe den Dialog weiter. Mindestens vier Sätze, bei zweien eine Regieanweisung in Klammern.\nJonas (leise): „Du bist ganz blass. Was ist los?“",
+     "loesung": "Zum Beispiel: Nele (schaut weg): „Nichts. Alles gut!“\nJonas: „Und wo ist dein Plakat?“\nNele (schluckt): „Zu Hause.“\nJonas: „Wir fragen Frau Berg, ob du es an der Tafel zeichnen darfst.“",
+     "niveau": 2,
+     "z": 6,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nele sagt: „Alles gut!“ Was denkt sie wirklich? Schreibe ihre Gedanken. Wie spielst du Nele, damit das Publikum merkt, dass sie etwas verschweigt?",
+     "loesung": "Zum Beispiel: „Alle schauen mich an. Ohne Plakat blamiere ich mich.“ Ich sage „Alles gut!“ leise, schaue zu Boden und knete meine Hände.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

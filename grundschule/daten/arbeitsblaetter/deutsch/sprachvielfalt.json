@@ -1,0 +1,309 @@
+{
+ "thema": "deutsch/sprachvielfalt",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Meine Sprachen und ich",
+   "kurz": "Eine Figur in den Farben der eigenen Sprachen ausmalen, zeigen, mit wem man sie spricht, und über eine Behauptung nachdenken.",
+   "s": {
+    "titel": "Meine Sprachen und ich",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Auch Dialekt zählt.\nAuch einzelne Wörter zählen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Male für jede Sprache ein Kästchen an. Male damit die Figur aus.",
+     "loesung": "Zum Beispiel: Deutsch blau, Englisch rot.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNjAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzYwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00yMzAgNDUgYTU4IDU4IDAgMSAxIC0xIDAgeicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTIwMCAxNTggTDI2MCAxNTggQzMwMCAxNjIgMzE4IDE4NSAzMzAgMjE1IEwzOTggMzE4IEM0MTQgMzQyIDM4OCAzNjYgMzY4IDM0NCBMMzA0IDI2MiBMMzAwIDM3MiBMMzE4IDU0OCBDMzIwIDU3MCAyNzAgNTc0IDI2NiA1NTAgTDIzMiA0MTggTDIyOCA0MTggTDE5NCA1NTAgQzE5MCA1NzQgMTQwIDU3MCAxNDIgNTQ4IEwxNjAgMzcyIEwxNTYgMjYyIEw5MiAzNDQgQzcyIDM2NiA0NiAzNDIgNjIgMzE4IEwxMzAgMjE1IEMxNDIgMTg1IDE2MCAxNjIgMjAwIDE1OCBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PScyMTAnIGN5PSc5NScgcj0nNScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzI1MCcgY3k9Jzk1JyByPSc1JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTIwOCAxMjIgcTIyIDE4IDQ0IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHRleHQgeD0nNDU1JyB5PSc3MCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPk1laW5lIEZhcmJlbjwvdGV4dD48cmVjdCB4PSc0NTUnIHk9JzExMCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzUzMicgeT0nMTU0JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz5EZXV0c2NoPC90ZXh0PjxyZWN0IHg9JzQ1NScgeT0nMjE1JyB3aWR0aD0nNjAnIGhlaWdodD0nNjAnIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzUzMicgeTE9JzI2NScgeDI9JzcwNScgeTI9JzI2NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PHJlY3QgeD0nNDU1JyB5PSczMjAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTMyJyB5MT0nMzcwJyB4Mj0nNzA1JyB5Mj0nMzcwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cmVjdCB4PSc0NTUnIHk9JzQyNScgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc1MzInIHkxPSc0NzUnIHgyPSc3MDUnIHkyPSc0NzUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjwvc3ZnPg==",
+     "ratio": 0.8333,
+     "breite": 43,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNjAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzYwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00yMzAgNDUgYTU4IDU4IDAgMSAxIC0xIDAgeicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTIwMCAxNTggTDI2MCAxNTggQzMwMCAxNjIgMzE4IDE4NSAzMzAgMjE1IEwzOTggMzE4IEM0MTQgMzQyIDM4OCAzNjYgMzY4IDM0NCBMMzA0IDI2MiBMMzAwIDM3MiBMMzE4IDU0OCBDMzIwIDU3MCAyNzAgNTc0IDI2NiA1NTAgTDIzMiA0MTggTDIyOCA0MTggTDE5NCA1NTAgQzE5MCA1NzQgMTQwIDU3MCAxNDIgNTQ4IEwxNjAgMzcyIEwxNTYgMjYyIEw5MiAzNDQgQzcyIDM2NiA0NiAzNDIgNjIgMzE4IEwxMzAgMjE1IEMxNDIgMTg1IDE2MCAxNjIgMjAwIDE1OCBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PScyMTAnIGN5PSc5NScgcj0nNScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzI1MCcgY3k9Jzk1JyByPSc1JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTIwOCAxMjIgcTIyIDE4IDQ0IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHRleHQgeD0nNDU1JyB5PSc3MCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPk1laW5lIEZhcmJlbjwvdGV4dD48cmVjdCB4PSc0NTUnIHk9JzExMCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzUzMicgeT0nMTU0JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz5EZXV0c2NoPC90ZXh0PjxyZWN0IHg9JzQ1NScgeT0nMjE1JyB3aWR0aD0nNjAnIGhlaWdodD0nNjAnIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzUzMicgeTE9JzI2NScgeDI9JzcwNScgeTI9JzI2NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PHJlY3QgeD0nNDU1JyB5PSczMjAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTMyJyB5MT0nMzcwJyB4Mj0nNzA1JyB5Mj0nMzcwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cmVjdCB4PSc0NTUnIHk9JzQyNScgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc1MzInIHkxPSc0NzUnIHgyPSc3MDUnIHkyPSc0NzUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxwYXRoIGQ9J00yMzAgNDUgYTU4IDU4IDAgMSAxIC0xIDAgeicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cmVjdCB4PSc0NjUnIHk9JzEyMCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyByeD0nNCcgZmlsbD0nIzc3Nycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDY1JyB5PScyMjUnIHdpZHRoPSc0MCcgaGVpZ2h0PSc0MCcgcng9JzQnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxwYXRoIGQ9J00yMDAgMTU4IEwyNjAgMTU4IEMzMDAgMTYyIDMxOCAxODUgMzMwIDIxNSBMMzAwIDI3MCBMMzAwIDM3MiBMMTYwIDM3MiBMMTYwIDI3MCBMMTMwIDIxNSBDMTQyIDE4NSAxNjAgMTYyIDIwMCAxNTggWicgZmlsbD0nIzc3NycvPjxjaXJjbGUgY3g9Jzc5JyBjeT0nMzM1JyByPScxOCcgZmlsbD0nI2JiYicvPjxjaXJjbGUgY3g9JzM4MScgY3k9JzMzNScgcj0nMTgnIGZpbGw9JyNiYmInLz48dGV4dCB4PSc1MzInIHk9JzI2MCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPScjYzAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5FbmdsaXNjaDwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.8333
+      }
+     ]
+    },
+    {
+     "anw": "Mit wem sprichst du welche Sprache? Male die Person.\nMale ins Kästchen die Farbe der Sprache.",
+     "loesung": "Zum Beispiel: Oma Englisch, Freunde Deutsch.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMTU2IiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjE1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjQ0MiIgaGVpZ2h0PSIxNTAiIHJ4PSIxMCIvPjxyZWN0IHg9IjM5MSIgeT0iMTUiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjYiLz48cmVjdCB4PSI0NTUiIHk9IjMiIHdpZHRoPSI0NDIiIGhlaWdodD0iMTUwIiByeD0iMTAiLz48cmVjdCB4PSI4NDMiIHk9IjE1IiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+PC9zdmc+",
+     "ratio": 0.1733,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMTU2IiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjE1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjQ0MiIgaGVpZ2h0PSIxNTAiIHJ4PSIxMCIvPjxyZWN0IHg9IjM5MSIgeT0iMTUiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjYiLz48cmVjdCB4PSIzOTciIHk9IjIxIiB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjYmJiIiBzdHJva2U9Im5vbmUiLz48cmVjdCB4PSI0NTUiIHk9IjMiIHdpZHRoPSI0NDIiIGhlaWdodD0iMTUwIiByeD0iMTAiLz48cmVjdCB4PSI4NDMiIHk9IjE1IiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+PHJlY3QgeD0iODQ5IiB5PSIyMSIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiByeD0iMyIgZmlsbD0iIzc3NyIgc3Ryb2tlPSJub25lIi8+PC9zdmc+",
+       "ratio": 0.1733
+      }
+     ]
+    },
+    {
+     "anw": "Mia sagt: „Ich kann nur Deutsch.“\nSie sagt auch „Hello“ und „Ciao“.\nHat Mia recht? Erzähle.",
+     "loesung": "Nein. Hello ist Englisch, Ciao Italienisch.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Verstehen ohne gemeinsame Sprache",
+   "kurz": "Bilder als Verständigungshilfe deuten, eigene Bildkarten zeichnen und überlegen, was sich schwer zeigen lässt.",
+   "s": {
+    "titel": "Verstehen ohne gemeinsame Sprache",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Nika ist neu in der Klasse. Sie spricht noch wenig Deutsch.\nSie zeigt auf Bilder.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was will Nika sagen? Verbinde.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MjAgMzcwJyB3aWR0aD0nODIwJyBoZWlnaHQ9JzM3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzE1JyB5PScxMicgd2lkdGg9JzE3MCcgaGVpZ2h0PScxNDAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nMjIyJyB5PScxMicgd2lkdGg9JzE3MCcgaGVpZ2h0PScxNDAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nNDI5JyB5PScxMicgd2lkdGg9JzE3MCcgaGVpZ2h0PScxNDAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nNjM1JyB5PScxMicgd2lkdGg9JzE3MCcgaGVpZ2h0PScxNDAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTY1IDQwIEwxMzUgNDAgTDEyNyAxMjUgTDczIDEyNSBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNNjkgNzAgcTE1IC04IDMxIDAgdDMxIDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTEzMyA1NSBxMzUgNSAtNSA0NScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSczMDcnIGN5PSc4Micgcj0nNDUnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMzA3IDY1IGwxNyAxMiBsLTYgMjAgaC0yMiBsLTYgLTIwIHonIGZpbGw9JyM1NTUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGxpbmUgeDE9JzMwNycgeTE9JzY1JyB4Mj0nMzA3JyB5Mj0nMzgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSczMjQnIHkxPSc3NycgeDI9JzM1MCcgeTI9JzY4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48bGluZSB4MT0nMzE4JyB5MT0nOTcnIHgyPSczMzQnIHkyPScxMjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPScyOTYnIHkxPSc5NycgeDI9JzI4MCcgeTI9JzEyMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PGxpbmUgeDE9JzI5MCcgeTE9Jzc3JyB4Mj0nMjY0JyB5Mj0nNjgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxwYXRoIGQ9J000NjYgMTIwIEw0NjYgNzUgQzQ1NCAzNSA1NzQgMzUgNTYyIDc1IEw1NjIgMTIwIFonIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxsaW5lIHgxPSc0OTInIHkxPSc2MicgeDI9JzUwNCcgeTI9Jzg1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48bGluZSB4MT0nNTE2JyB5MT0nNTgnIHgyPSc1MjgnIHkyPSc4MScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PGNpcmNsZSBjeD0nNzIwJyBjeT0nODInIHI9JzUwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nNzAyJyBjeT0nNjgnIHI9JzUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc3MzgnIGN5PSc2OCcgcj0nNScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J002OTYgMTEyIHEyNCAtMjYgNDggMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNNzAyIDgwIHExMCAxNiAwIDIyIHEtMTAgLTYgMCAtMjInIGZpbGw9JyM5OTknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGNpcmNsZSBjeD0nMTAwJyBjeT0nMTUyJyByPSc3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMzA3JyBjeT0nMTUyJyByPSc3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNTE0JyBjeT0nMTUyJyByPSc3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNzIwJyBjeT0nMTUyJyByPSc3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nNScgeT0nMjYyJyB3aWR0aD0nMTkwJyBoZWlnaHQ9Jzk1JyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzEwMCcgeT0nMzAwJyBmb250LXNpemU9JzMxJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+RGFyZiBpY2g8L3RleHQ+PHRleHQgeD0nMTAwJyB5PSczNDAnIGZvbnQtc2l6ZT0nMzEnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz5taXRzcGllbGVuPzwvdGV4dD48Y2lyY2xlIGN4PScxMDAnIGN5PScyNjInIHI9JzcnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PScyMTInIHk9JzI2Micgd2lkdGg9JzE5MCcgaGVpZ2h0PSc5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMDcnIHk9JzMwMCcgZm9udC1zaXplPSczMScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkljaCBoYWJlPC90ZXh0Pjx0ZXh0IHg9JzMwNycgeT0nMzQwJyBmb250LXNpemU9JzMxJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+SHVuZ2VyLjwvdGV4dD48Y2lyY2xlIGN4PSczMDcnIGN5PScyNjInIHI9JzcnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0MTknIHk9JzI2Micgd2lkdGg9JzE5MCcgaGVpZ2h0PSc5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc1MTQnIHk9JzMwMCcgZm9udC1zaXplPSczMScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkljaCBiaW48L3RleHQ+PHRleHQgeD0nNTE0JyB5PSczNDAnIGZvbnQtc2l6ZT0nMzEnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz50cmF1cmlnLjwvdGV4dD48Y2lyY2xlIGN4PSc1MTQnIGN5PScyNjInIHI9JzcnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc2MjUnIHk9JzI2Micgd2lkdGg9JzE5MCcgaGVpZ2h0PSc5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc3MjAnIHk9JzMwMCcgZm9udC1zaXplPSczMScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkljaCBoYWJlPC90ZXh0Pjx0ZXh0IHg9JzcyMCcgeT0nMzQwJyBmb250LXNpemU9JzMxJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+RHVyc3QuPC90ZXh0PjxjaXJjbGUgY3g9JzcyMCcgY3k9JzI2Micgcj0nNycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjwvc3ZnPg==",
+     "ratio": 0.4512,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MjAgMzcwJyB3aWR0aD0nODIwJyBoZWlnaHQ9JzM3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzE1JyB5PScxMicgd2lkdGg9JzE3MCcgaGVpZ2h0PScxNDAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nMjIyJyB5PScxMicgd2lkdGg9JzE3MCcgaGVpZ2h0PScxNDAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nNDI5JyB5PScxMicgd2lkdGg9JzE3MCcgaGVpZ2h0PScxNDAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nNjM1JyB5PScxMicgd2lkdGg9JzE3MCcgaGVpZ2h0PScxNDAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTY1IDQwIEwxMzUgNDAgTDEyNyAxMjUgTDczIDEyNSBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNNjkgNzAgcTE1IC04IDMxIDAgdDMxIDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTEzMyA1NSBxMzUgNSAtNSA0NScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSczMDcnIGN5PSc4Micgcj0nNDUnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMzA3IDY1IGwxNyAxMiBsLTYgMjAgaC0yMiBsLTYgLTIwIHonIGZpbGw9JyM1NTUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGxpbmUgeDE9JzMwNycgeTE9JzY1JyB4Mj0nMzA3JyB5Mj0nMzgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSczMjQnIHkxPSc3NycgeDI9JzM1MCcgeTI9JzY4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48bGluZSB4MT0nMzE4JyB5MT0nOTcnIHgyPSczMzQnIHkyPScxMjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPScyOTYnIHkxPSc5NycgeDI9JzI4MCcgeTI9JzEyMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PGxpbmUgeDE9JzI5MCcgeTE9Jzc3JyB4Mj0nMjY0JyB5Mj0nNjgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxwYXRoIGQ9J000NjYgMTIwIEw0NjYgNzUgQzQ1NCAzNSA1NzQgMzUgNTYyIDc1IEw1NjIgMTIwIFonIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxsaW5lIHgxPSc0OTInIHkxPSc2MicgeDI9JzUwNCcgeTI9Jzg1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48bGluZSB4MT0nNTE2JyB5MT0nNTgnIHgyPSc1MjgnIHkyPSc4MScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PGNpcmNsZSBjeD0nNzIwJyBjeT0nODInIHI9JzUwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nNzAyJyBjeT0nNjgnIHI9JzUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc3MzgnIGN5PSc2OCcgcj0nNScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J002OTYgMTEyIHEyNCAtMjYgNDggMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNNzAyIDgwIHExMCAxNiAwIDIyIHEtMTAgLTYgMCAtMjInIGZpbGw9JyM5OTknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGNpcmNsZSBjeD0nMTAwJyBjeT0nMTUyJyByPSc3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMzA3JyBjeT0nMTUyJyByPSc3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNTE0JyBjeT0nMTUyJyByPSc3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNzIwJyBjeT0nMTUyJyByPSc3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nNScgeT0nMjYyJyB3aWR0aD0nMTkwJyBoZWlnaHQ9Jzk1JyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzEwMCcgeT0nMzAwJyBmb250LXNpemU9JzMxJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+RGFyZiBpY2g8L3RleHQ+PHRleHQgeD0nMTAwJyB5PSczNDAnIGZvbnQtc2l6ZT0nMzEnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz5taXRzcGllbGVuPzwvdGV4dD48Y2lyY2xlIGN4PScxMDAnIGN5PScyNjInIHI9JzcnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PScyMTInIHk9JzI2Micgd2lkdGg9JzE5MCcgaGVpZ2h0PSc5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMDcnIHk9JzMwMCcgZm9udC1zaXplPSczMScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkljaCBoYWJlPC90ZXh0Pjx0ZXh0IHg9JzMwNycgeT0nMzQwJyBmb250LXNpemU9JzMxJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+SHVuZ2VyLjwvdGV4dD48Y2lyY2xlIGN4PSczMDcnIGN5PScyNjInIHI9JzcnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0MTknIHk9JzI2Micgd2lkdGg9JzE5MCcgaGVpZ2h0PSc5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc1MTQnIHk9JzMwMCcgZm9udC1zaXplPSczMScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkljaCBiaW48L3RleHQ+PHRleHQgeD0nNTE0JyB5PSczNDAnIGZvbnQtc2l6ZT0nMzEnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz50cmF1cmlnLjwvdGV4dD48Y2lyY2xlIGN4PSc1MTQnIGN5PScyNjInIHI9JzcnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc2MjUnIHk9JzI2Micgd2lkdGg9JzE5MCcgaGVpZ2h0PSc5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc3MjAnIHk9JzMwMCcgZm9udC1zaXplPSczMScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkljaCBoYWJlPC90ZXh0Pjx0ZXh0IHg9JzcyMCcgeT0nMzQwJyBmb250LXNpemU9JzMxJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+RHVyc3QuPC90ZXh0PjxjaXJjbGUgY3g9JzcyMCcgY3k9JzI2Micgcj0nNycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSczMDcnIHkxPScxNTInIHgyPScxMDAnIHkyPScyNjInIHN0cm9rZT0nI2MwMCcgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PGxpbmUgeDE9JzUxNCcgeTE9JzE1MicgeDI9JzMwNycgeTI9JzI2Micgc3Ryb2tlPScjYzAwJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48bGluZSB4MT0nNzIwJyB5MT0nMTUyJyB4Mj0nNTE0JyB5Mj0nMjYyJyBzdHJva2U9JyNjMDAnIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPScxMDAnIHkxPScxNTInIHgyPSc3MjAnIHkyPScyNjInIHN0cm9rZT0nI2MwMCcgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PC9zdmc+",
+       "ratio": 0.4512
+      }
+     ]
+    },
+    {
+     "anw": "Sag es Nika ohne Wörter. Zeichne zwei Bildkarten.",
+     "loesung": "Zum Beispiel: Pfeil zur Halle. Ein Buch.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 36,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Komm mit zur Turnhalle!\nWir lesen jetzt.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Das Wort „morgen“ ist schwer zu zeichnen. Warum? Wie erklärst du es Nika trotzdem?",
+     "loesung": "Man sieht es nicht. Zeig im Kalender.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Tee oder chai? Wörter wandern",
+   "kurz": "Wörter aus vielen Sprachen nach te und cha ordnen, den Reiseweg erschließen und eine Regel mit einer Ausnahme prüfen.",
+   "s": {
+    "titel": "Tee oder chai? Wörter wandern",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Zwei Wörter auf Reisen",
+     "text": "Viele Sprachen sagen zum Tee **te** oder **cha** (chai). Beide Wörter kommen aus China.\n**te** kam vor allem mit Schiffen nach Europa, **cha** vor allem über Land.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Lies laut. Zu welcher Gruppe gehört das Wort? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Sprache",
+       "Wort",
+       "klingt wie",
+       "te",
+       "cha"
+      ],
+      [
+       "Deutsch",
+       "Tee",
+       "tee",
+       "☒",
+       "☐"
+      ],
+      [
+       "Türkisch",
+       "çay",
+       "tschai",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Französisch",
+       "thé",
+       "tee",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Russisch",
+       "чай",
+       "tschai",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Englisch",
+       "tea",
+       "ti",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Arabisch",
+       "شاي",
+       "schai",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Spanisch",
+       "té",
+       "te",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 8,
+     "sp": 5,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42, 36, 36, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Kam das Wort mit dem Schiff oder über Land dorthin? Schreibe.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Sprache",
+       "Niederländisch",
+       "Hindi",
+       "Dänisch"
+      ],
+      [
+       "Wort",
+       "thee",
+       "chai",
+       "te"
+      ],
+      [
+       "Weg",
+       "[Schiff]",
+       "[Land]",
+       "[Schiff]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Die Portugiesen holten den Tee mit dem Schiff. Sie sagen aber „chá“. Was heißt das für die Regel im Kasten? Vermute, wie das kam.",
+     "loesung": "Die Regel stimmt oft, aber nicht immer. Vielleicht hörten die Seeleute das Wort dort, wo man cha sagte. In China gibt es ja beide.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

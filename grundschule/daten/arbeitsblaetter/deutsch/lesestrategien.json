@@ -1,0 +1,100 @@
+{
+ "thema": "deutsch/lesestrategien",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Lese-Detektive: Was steht nicht im Text?",
+   "kurz": "Aus Hinweisen im Text und eigenem Wissen Schlüsse ziehen, die Belege nennen und selbst ein Rätsel schreiben.",
+   "s": {
+    "titel": "Was steht nicht im Text?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Lese-Detektive",
+     "text": "Nicht alles steht im Text.\nVerbinde die **Hinweise** im Text mit dem, was du schon weißt.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Was steht im Text?",
+       "Kreuze an.",
+       "Diese Wörter verraten es:"
+      ],
+      [
+       "Lena zieht die Gummistiefel an und nimmt den Schirm mit.",
+       "☐[x] Es regnet.\n☐ Es ist heiß.",
+       "Gummistiefel, Schirm"
+      ],
+      [
+       "Paul pustet sieben Kerzen aus. Alle singen für ihn.",
+       "☐[x] Geburtstag\n☐ Einschulung",
+       "[Kerzen, singen]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "72, 44, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Was steht nicht da? Kreuze an und schreibe die Verräter-Wörter auf.",
+     "niveau": 1
+    },
+    {
+     "zellen": [
+      [
+       "Was steht im Text?",
+       "Wo ist das Kind?",
+       "Diese Wörter verraten es:"
+      ],
+      [
+       "Jonas zieht die Schuhe aus. Er springt ins Becken und taucht bis zum Boden.",
+       "[im Schwimmbad]",
+       "[Becken, taucht]"
+      ],
+      [
+       "Ida flüstert. Um sie stehen hohe Regale. Sie gibt zwei Bücher zurück.",
+       "[in der Bücherei]",
+       "[flüstert, Regale, Bücher zurück]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "72, 44, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Wo ist das Kind? Es steht nicht da. Finde es heraus.",
+     "niveau": 2
+    },
+    {
+     "anw": "Schreibe selbst ein Rätsel mit zwei oder drei Sätzen. Der Ort darf nicht vorkommen. Dein Partner rät und nennt die Wörter, die es verraten.",
+     "loesung": "Zum Beispiel: Mia holt ein Brot aus dem Regal. Sie legt es aufs Band und bezahlt. (im Supermarkt)",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

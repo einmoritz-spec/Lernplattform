@@ -1,0 +1,288 @@
+{
+ "thema": "deutsch/gespraechsregeln",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Wer hört gut zu?",
+   "kurz": "Gesprächsbilder prüfen, fehlende Regeln zuordnen und höflich nachfragen, wenn man etwas nicht verstanden hat.",
+   "s": {
+    "titel": "Wer hört gut zu?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Zwei Kinder hören Mia gut zu. Kreise sie ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgNjIwIiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjYyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSI0MzAiIGhlaWdodD0iMjkwIiByeD0iMTQiLz48Y2lyY2xlIGN4PSI0NiIgY3k9IjQ2IiByPSIyNiIgZmlsbD0iI2VlZSIvPjx0ZXh0IHg9IjQ2IiB5PSI1OSIgZm9udC1zaXplPSIzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5BPC90ZXh0PjxjaXJjbGUgY3g9IjExNSIgY3k9IjE1MCIgcj0iMzgiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNzcgMTUwIFE3MyAxMDIgMTE1IDExMiBRMTU3IDEwMiAxNTMgMTUwIEwxNjEgMTc2IE03NyAxNTAgTDY5IDE3NiIvPjxjaXJjbGUgY3g9IjExNiIgY3k9IjE0MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIxMzgiIGN5PSIxNDIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTEzMyAxNTAgbDkgNyBsLTkgMyIgLz48ZWxsaXBzZSBjeD0iMTI3IiBjeT0iMTY4IiByeD0iOSIgcnk9IjciIGZpbGw9IiM0NDQiLz48cGF0aCBkPSJNODcgMjU0IEw5MyAxOTQgUTExNSAxODQgMTM3IDE5NCBMMTQzIDI1NCBaIiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTkzIDIwNCBMODEgMjQ0IE0xMzcgMjA0IEwxNDkgMjQ0IiBzdHJva2Utd2lkdGg9IjciLz48cGF0aCBkPSJNMTAyIDY4IGE1OCAzMCAwIDEgMSAxMTYgMCBhNTggMzAgMCAxIDEgLTExNiAwIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTE1MCA5NiBsLTI0IDIwIGwtNCAtMjQiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTI2IDYxIGg2OCBNMTI2IDc3IGg0OCIgc3Ryb2tlPSIjNzc3Ii8+PHRleHQgeD0iMTE1IiB5PSIyOTAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+TWlhPC90ZXh0PjxjaXJjbGUgY3g9IjMzMCIgY3k9IjE1MCIgcj0iMzgiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMDciIGN5PSIxNDIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iMzI5IiBjeT0iMTQyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik0zMTIgMTUwIGwtOSA3IGw5IDMiIC8+PHBhdGggZD0iTTMwNyAxNjYgUTMxOCAxNzUgMzI5IDE2NiIvPjxwYXRoIGQ9Ik0zMDIgMjU0IEwzMDggMTk0IFEzMzAgMTg0IDM1MiAxOTQgTDM1OCAyNTQgWiIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik0zMDggMjA0IEwyOTYgMjQ0IE0zNTIgMjA0IEwzNjQgMjQ0IiBzdHJva2Utd2lkdGg9IjciLz48cmVjdCB4PSI0NjAiIHk9IjEwIiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjI5MCIgcng9IjE0Ii8+PGNpcmNsZSBjeD0iNDk2IiBjeT0iNDYiIHI9IjI2IiBmaWxsPSIjZWVlIi8+PHRleHQgeD0iNDk2IiB5PSI1OSIgZm9udC1zaXplPSIzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5CPC90ZXh0PjxjaXJjbGUgY3g9IjU2NSIgY3k9IjE1MCIgcj0iMzgiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNTI3IDE1MCBRNTIzIDEwMiA1NjUgMTEyIFE2MDcgMTAyIDYwMyAxNTAgTDYxMSAxNzYgTTUyNyAxNTAgTDUxOSAxNzYiLz48Y2lyY2xlIGN4PSI1NjYiIGN5PSIxNDIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iNTg4IiBjeT0iMTQyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik01ODMgMTUwIGw5IDcgbC05IDMiIC8+PGVsbGlwc2UgY3g9IjU3NyIgY3k9IjE2OCIgcng9IjkiIHJ5PSI3IiBmaWxsPSIjNDQ0Ii8+PHBhdGggZD0iTTUzNyAyNTQgTDU0MyAxOTQgUTU2NSAxODQgNTg3IDE5NCBMNTkzIDI1NCBaIiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTU0MyAyMDQgTDUzMSAyNDQgTTU4NyAyMDQgTDU5OSAyNDQiIHN0cm9rZS13aWR0aD0iNyIvPjxwYXRoIGQ9Ik01NTIgNjggYTU4IDMwIDAgMSAxIDExNiAwIGE1OCAzMCAwIDEgMSAtMTE2IDAiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNjAwIDk2IGwtMjQgMjAgbC00IC0yNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik01NzYgNjEgaDY4IE01NzYgNzcgaDQ4IiBzdHJva2U9IiM3NzciLz48dGV4dCB4PSI1NjUiIHk9IjI5MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5NaWE8L3RleHQ+PGNpcmNsZSBjeD0iNzgwIiBjeT0iMTUwIiByPSIzOCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijc1NyIgY3k9IjE0MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSI3NzkiIGN5PSIxNDIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTc2MiAxNTAgbC05IDcgbDkgMyIgLz48ZWxsaXBzZSBjeD0iNzY4IiBjeT0iMTY4IiByeD0iOSIgcnk9IjciIGZpbGw9IiM0NDQiLz48cGF0aCBkPSJNNzUyIDI1NCBMNzU4IDE5NCBRNzgwIDE4NCA4MDIgMTk0IEw4MDggMjU0IFoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNzU4IDIwNCBMNzQ2IDI0NCBNODAyIDIwNCBMODE0IDI0NCIgc3Ryb2tlLXdpZHRoPSI3Ii8+PHBhdGggZD0iTTcyMiA2OCBhNTggMzAgMCAxIDEgMTE2IDAgYTU4IDMwIDAgMSAxIC0xMTYgMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik03OTAgOTYgbDI0IDIwIGw0IC0yNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik03NDYgNjEgaDY4IE03NDYgNzcgaDQ4IiBzdHJva2U9IiM3NzciLz48cmVjdCB4PSIxMCIgeT0iMzIwIiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjI5MCIgcng9IjE0Ii8+PGNpcmNsZSBjeD0iNDYiIGN5PSIzNTYiIHI9IjI2IiBmaWxsPSIjZWVlIi8+PHRleHQgeD0iNDYiIHk9IjM2OSIgZm9udC1zaXplPSIzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5DPC90ZXh0PjxjaXJjbGUgY3g9IjExNSIgY3k9IjQ2MCIgcj0iMzgiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNzcgNDYwIFE3MyA0MTIgMTE1IDQyMiBRMTU3IDQxMiAxNTMgNDYwIEwxNjEgNDg2IE03NyA0NjAgTDY5IDQ4NiIvPjxjaXJjbGUgY3g9IjExNiIgY3k9IjQ1MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIxMzgiIGN5PSI0NTIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTEzMyA0NjAgbDkgNyBsLTkgMyIgLz48ZWxsaXBzZSBjeD0iMTI3IiBjeT0iNDc4IiByeD0iOSIgcnk9IjciIGZpbGw9IiM0NDQiLz48cGF0aCBkPSJNODcgNTY0IEw5MyA1MDQgUTExNSA0OTQgMTM3IDUwNCBMMTQzIDU2NCBaIiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTkzIDUxNCBMODEgNTU0IE0xMzcgNTE0IEwxNDkgNTU0IiBzdHJva2Utd2lkdGg9IjciLz48cGF0aCBkPSJNMTAyIDM3OCBhNTggMzAgMCAxIDEgMTE2IDAgYTU4IDMwIDAgMSAxIC0xMTYgMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xNTAgNDA2IGwtMjQgMjAgbC00IC0yNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMjYgMzcxIGg2OCBNMTI2IDM4NyBoNDgiIHN0cm9rZT0iIzc3NyIvPjx0ZXh0IHg9IjExNSIgeT0iNjAwIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPk1pYTwvdGV4dD48Y2lyY2xlIGN4PSIzMjUiIGN5PSI0NjAiIHI9IjM4IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzI2IiBjeT0iNDUyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjM0OCIgY3k9IjQ1MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNMzQzIDQ2MCBsOSA3IGwtOSAzIiAvPjxwYXRoIGQ9Ik0zMjYgNDc2IFEzMzcgNDg1IDM0OCA0NzYiLz48cGF0aCBkPSJNMjk3IDU2NCBMMzAzIDUwNCBRMzI1IDQ5NCAzNDcgNTA0IEwzNTMgNTY0IFoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNMzA1IDUxNCBRMzM1IDU1NCAzNjkgNTM2IE0zNDUgNTE0IEwzNzUgNTIwIiBzdHJva2Utd2lkdGg9IjciLz48Y2lyY2xlIGN4PSIzOTEiIGN5PSI1MjgiIHI9IjIyIiBmaWxsPSIjOTk5Ii8+PHBhdGggZD0iTTM5MSA1MDYgcTE0IDIyIDAgNDQiIC8+PHJlY3QgeD0iNDYwIiB5PSIzMjAiIHdpZHRoPSI0MzAiIGhlaWdodD0iMjkwIiByeD0iMTQiLz48Y2lyY2xlIGN4PSI0OTYiIGN5PSIzNTYiIHI9IjI2IiBmaWxsPSIjZWVlIi8+PHRleHQgeD0iNDk2IiB5PSIzNjkiIGZvbnQtc2l6ZT0iMzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+RDwvdGV4dD48Y2lyY2xlIGN4PSI1NjUiIGN5PSI0NjAiIHI9IjM4IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTUyNyA0NjAgUTUyMyA0MTIgNTY1IDQyMiBRNjA3IDQxMiA2MDMgNDYwIEw2MTEgNDg2IE01MjcgNDYwIEw1MTkgNDg2Ii8+PGNpcmNsZSBjeD0iNTY2IiBjeT0iNDUyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjU4OCIgY3k9IjQ1MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNNTgzIDQ2MCBsOSA3IGwtOSAzIiAvPjxlbGxpcHNlIGN4PSI1NzciIGN5PSI0NzgiIHJ4PSI5IiByeT0iNyIgZmlsbD0iIzQ0NCIvPjxwYXRoIGQ9Ik01MzcgNTY0IEw1NDMgNTA0IFE1NjUgNDk0IDU4NyA1MDQgTDU5MyA1NjQgWiIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01NDMgNTE0IEw1MzEgNTU0IE01ODcgNTE0IEw1OTkgNTU0IiBzdHJva2Utd2lkdGg9IjciLz48cGF0aCBkPSJNNTUyIDM3OCBhNTggMzAgMCAxIDEgMTE2IDAgYTU4IDMwIDAgMSAxIC0xMTYgMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik02MDAgNDA2IGwtMjQgMjAgbC00IC0yNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik01NzYgMzcxIGg2OCBNNTc2IDM4NyBoNDgiIHN0cm9rZT0iIzc3NyIvPjx0ZXh0IHg9IjU2NSIgeT0iNjAwIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPk1pYTwvdGV4dD48Y2lyY2xlIGN4PSI3OTAiIGN5PSI0NjAiIHI9IjM4IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNzY3IiBjeT0iNDUyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9Ijc4OSIgY3k9IjQ1MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNNzcyIDQ2MCBsLTkgNyBsOSAzIiAvPjxwYXRoIGQ9Ik03NjcgNDc2IFE3NzggNDg1IDc4OSA0NzYiLz48cGF0aCBkPSJNNzYyIDU2NCBMNzY4IDUwNCBRNzkwIDQ5NCA4MTIgNTA0IEw4MTggNTY0IFoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNzY4IDUxNCBMNzQyIDQ3MCBMNzM4IDQxMCIgc3Ryb2tlLXdpZHRoPSI3Ii8+PGNpcmNsZSBjeD0iNzM4IiBjeT0iNDAwIiByPSIxMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik04MTIgNTE0IEw4MjQgNTU0IiBzdHJva2Utd2lkdGg9IjciLz48L3N2Zz4=",
+     "ratio": 0.6889,
+     "breite": 86,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgNjIwIiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjYyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSI0MzAiIGhlaWdodD0iMjkwIiByeD0iMTQiLz48Y2lyY2xlIGN4PSI0NiIgY3k9IjQ2IiByPSIyNiIgZmlsbD0iI2VlZSIvPjx0ZXh0IHg9IjQ2IiB5PSI1OSIgZm9udC1zaXplPSIzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5BPC90ZXh0PjxjaXJjbGUgY3g9IjExNSIgY3k9IjE1MCIgcj0iMzgiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNzcgMTUwIFE3MyAxMDIgMTE1IDExMiBRMTU3IDEwMiAxNTMgMTUwIEwxNjEgMTc2IE03NyAxNTAgTDY5IDE3NiIvPjxjaXJjbGUgY3g9IjExNiIgY3k9IjE0MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIxMzgiIGN5PSIxNDIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTEzMyAxNTAgbDkgNyBsLTkgMyIgLz48ZWxsaXBzZSBjeD0iMTI3IiBjeT0iMTY4IiByeD0iOSIgcnk9IjciIGZpbGw9IiM0NDQiLz48cGF0aCBkPSJNODcgMjU0IEw5MyAxOTQgUTExNSAxODQgMTM3IDE5NCBMMTQzIDI1NCBaIiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTkzIDIwNCBMODEgMjQ0IE0xMzcgMjA0IEwxNDkgMjQ0IiBzdHJva2Utd2lkdGg9IjciLz48cGF0aCBkPSJNMTAyIDY4IGE1OCAzMCAwIDEgMSAxMTYgMCBhNTggMzAgMCAxIDEgLTExNiAwIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTE1MCA5NiBsLTI0IDIwIGwtNCAtMjQiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTI2IDYxIGg2OCBNMTI2IDc3IGg0OCIgc3Ryb2tlPSIjNzc3Ii8+PHRleHQgeD0iMTE1IiB5PSIyOTAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+TWlhPC90ZXh0PjxjaXJjbGUgY3g9IjMzMCIgY3k9IjE1MCIgcj0iMzgiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMDciIGN5PSIxNDIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iMzI5IiBjeT0iMTQyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik0zMTIgMTUwIGwtOSA3IGw5IDMiIC8+PHBhdGggZD0iTTMwNyAxNjYgUTMxOCAxNzUgMzI5IDE2NiIvPjxwYXRoIGQ9Ik0zMDIgMjU0IEwzMDggMTk0IFEzMzAgMTg0IDM1MiAxOTQgTDM1OCAyNTQgWiIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik0zMDggMjA0IEwyOTYgMjQ0IE0zNTIgMjA0IEwzNjQgMjQ0IiBzdHJva2Utd2lkdGg9IjciLz48cmVjdCB4PSI0NjAiIHk9IjEwIiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjI5MCIgcng9IjE0Ii8+PGNpcmNsZSBjeD0iNDk2IiBjeT0iNDYiIHI9IjI2IiBmaWxsPSIjZWVlIi8+PHRleHQgeD0iNDk2IiB5PSI1OSIgZm9udC1zaXplPSIzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5CPC90ZXh0PjxjaXJjbGUgY3g9IjU2NSIgY3k9IjE1MCIgcj0iMzgiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNTI3IDE1MCBRNTIzIDEwMiA1NjUgMTEyIFE2MDcgMTAyIDYwMyAxNTAgTDYxMSAxNzYgTTUyNyAxNTAgTDUxOSAxNzYiLz48Y2lyY2xlIGN4PSI1NjYiIGN5PSIxNDIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iNTg4IiBjeT0iMTQyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik01ODMgMTUwIGw5IDcgbC05IDMiIC8+PGVsbGlwc2UgY3g9IjU3NyIgY3k9IjE2OCIgcng9IjkiIHJ5PSI3IiBmaWxsPSIjNDQ0Ii8+PHBhdGggZD0iTTUzNyAyNTQgTDU0MyAxOTQgUTU2NSAxODQgNTg3IDE5NCBMNTkzIDI1NCBaIiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTU0MyAyMDQgTDUzMSAyNDQgTTU4NyAyMDQgTDU5OSAyNDQiIHN0cm9rZS13aWR0aD0iNyIvPjxwYXRoIGQ9Ik01NTIgNjggYTU4IDMwIDAgMSAxIDExNiAwIGE1OCAzMCAwIDEgMSAtMTE2IDAiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNjAwIDk2IGwtMjQgMjAgbC00IC0yNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik01NzYgNjEgaDY4IE01NzYgNzcgaDQ4IiBzdHJva2U9IiM3NzciLz48dGV4dCB4PSI1NjUiIHk9IjI5MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5NaWE8L3RleHQ+PGNpcmNsZSBjeD0iNzgwIiBjeT0iMTUwIiByPSIzOCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijc1NyIgY3k9IjE0MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSI3NzkiIGN5PSIxNDIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTc2MiAxNTAgbC05IDcgbDkgMyIgLz48ZWxsaXBzZSBjeD0iNzY4IiBjeT0iMTY4IiByeD0iOSIgcnk9IjciIGZpbGw9IiM0NDQiLz48cGF0aCBkPSJNNzUyIDI1NCBMNzU4IDE5NCBRNzgwIDE4NCA4MDIgMTk0IEw4MDggMjU0IFoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNzU4IDIwNCBMNzQ2IDI0NCBNODAyIDIwNCBMODE0IDI0NCIgc3Ryb2tlLXdpZHRoPSI3Ii8+PHBhdGggZD0iTTcyMiA2OCBhNTggMzAgMCAxIDEgMTE2IDAgYTU4IDMwIDAgMSAxIC0xMTYgMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik03OTAgOTYgbDI0IDIwIGw0IC0yNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik03NDYgNjEgaDY4IE03NDYgNzcgaDQ4IiBzdHJva2U9IiM3NzciLz48cmVjdCB4PSIxMCIgeT0iMzIwIiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjI5MCIgcng9IjE0Ii8+PGNpcmNsZSBjeD0iNDYiIGN5PSIzNTYiIHI9IjI2IiBmaWxsPSIjZWVlIi8+PHRleHQgeD0iNDYiIHk9IjM2OSIgZm9udC1zaXplPSIzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5DPC90ZXh0PjxjaXJjbGUgY3g9IjExNSIgY3k9IjQ2MCIgcj0iMzgiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNzcgNDYwIFE3MyA0MTIgMTE1IDQyMiBRMTU3IDQxMiAxNTMgNDYwIEwxNjEgNDg2IE03NyA0NjAgTDY5IDQ4NiIvPjxjaXJjbGUgY3g9IjExNiIgY3k9IjQ1MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIxMzgiIGN5PSI0NTIiIHI9IjQuNSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTEzMyA0NjAgbDkgNyBsLTkgMyIgLz48ZWxsaXBzZSBjeD0iMTI3IiBjeT0iNDc4IiByeD0iOSIgcnk9IjciIGZpbGw9IiM0NDQiLz48cGF0aCBkPSJNODcgNTY0IEw5MyA1MDQgUTExNSA0OTQgMTM3IDUwNCBMMTQzIDU2NCBaIiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTkzIDUxNCBMODEgNTU0IE0xMzcgNTE0IEwxNDkgNTU0IiBzdHJva2Utd2lkdGg9IjciLz48cGF0aCBkPSJNMTAyIDM3OCBhNTggMzAgMCAxIDEgMTE2IDAgYTU4IDMwIDAgMSAxIC0xMTYgMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xNTAgNDA2IGwtMjQgMjAgbC00IC0yNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMjYgMzcxIGg2OCBNMTI2IDM4NyBoNDgiIHN0cm9rZT0iIzc3NyIvPjx0ZXh0IHg9IjExNSIgeT0iNjAwIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPk1pYTwvdGV4dD48Y2lyY2xlIGN4PSIzMjUiIGN5PSI0NjAiIHI9IjM4IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzI2IiBjeT0iNDUyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjM0OCIgY3k9IjQ1MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNMzQzIDQ2MCBsOSA3IGwtOSAzIiAvPjxwYXRoIGQ9Ik0zMjYgNDc2IFEzMzcgNDg1IDM0OCA0NzYiLz48cGF0aCBkPSJNMjk3IDU2NCBMMzAzIDUwNCBRMzI1IDQ5NCAzNDcgNTA0IEwzNTMgNTY0IFoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNMzA1IDUxNCBRMzM1IDU1NCAzNjkgNTM2IE0zNDUgNTE0IEwzNzUgNTIwIiBzdHJva2Utd2lkdGg9IjciLz48Y2lyY2xlIGN4PSIzOTEiIGN5PSI1MjgiIHI9IjIyIiBmaWxsPSIjOTk5Ii8+PHBhdGggZD0iTTM5MSA1MDYgcTE0IDIyIDAgNDQiIC8+PHJlY3QgeD0iNDYwIiB5PSIzMjAiIHdpZHRoPSI0MzAiIGhlaWdodD0iMjkwIiByeD0iMTQiLz48Y2lyY2xlIGN4PSI0OTYiIGN5PSIzNTYiIHI9IjI2IiBmaWxsPSIjZWVlIi8+PHRleHQgeD0iNDk2IiB5PSIzNjkiIGZvbnQtc2l6ZT0iMzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+RDwvdGV4dD48Y2lyY2xlIGN4PSI1NjUiIGN5PSI0NjAiIHI9IjM4IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTUyNyA0NjAgUTUyMyA0MTIgNTY1IDQyMiBRNjA3IDQxMiA2MDMgNDYwIEw2MTEgNDg2IE01MjcgNDYwIEw1MTkgNDg2Ii8+PGNpcmNsZSBjeD0iNTY2IiBjeT0iNDUyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjU4OCIgY3k9IjQ1MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNNTgzIDQ2MCBsOSA3IGwtOSAzIiAvPjxlbGxpcHNlIGN4PSI1NzciIGN5PSI0NzgiIHJ4PSI5IiByeT0iNyIgZmlsbD0iIzQ0NCIvPjxwYXRoIGQ9Ik01MzcgNTY0IEw1NDMgNTA0IFE1NjUgNDk0IDU4NyA1MDQgTDU5MyA1NjQgWiIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01NDMgNTE0IEw1MzEgNTU0IE01ODcgNTE0IEw1OTkgNTU0IiBzdHJva2Utd2lkdGg9IjciLz48cGF0aCBkPSJNNTUyIDM3OCBhNTggMzAgMCAxIDEgMTE2IDAgYTU4IDMwIDAgMSAxIC0xMTYgMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik02MDAgNDA2IGwtMjQgMjAgbC00IC0yNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik01NzYgMzcxIGg2OCBNNTc2IDM4NyBoNDgiIHN0cm9rZT0iIzc3NyIvPjx0ZXh0IHg9IjU2NSIgeT0iNjAwIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPk1pYTwvdGV4dD48Y2lyY2xlIGN4PSI3OTAiIGN5PSI0NjAiIHI9IjM4IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNzY3IiBjeT0iNDUyIiByPSI0LjUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9Ijc4OSIgY3k9IjQ1MiIgcj0iNC41IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNNzcyIDQ2MCBsLTkgNyBsOSAzIiAvPjxwYXRoIGQ9Ik03NjcgNDc2IFE3NzggNDg1IDc4OSA0NzYiLz48cGF0aCBkPSJNNzYyIDU2NCBMNzY4IDUwNCBRNzkwIDQ5NCA4MTIgNTA0IEw4MTggNTY0IFoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNzY4IDUxNCBMNzQyIDQ3MCBMNzM4IDQxMCIgc3Ryb2tlLXdpZHRoPSI3Ii8+PGNpcmNsZSBjeD0iNzM4IiBjeT0iNDAwIiByPSIxMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik04MTIgNTE0IEw4MjQgNTU0IiBzdHJva2Utd2lkdGg9IjciLz48ZWxsaXBzZSBjeD0iMzMyIiBjeT0iMTc1IiByeD0iOTIiIHJ5PSIxMjAiIHN0cm9rZT0iI2M4MWUxZSIgc3Ryb2tlLXdpZHRoPSI3Ii8+PGVsbGlwc2UgY3g9Ijc4MiIgY3k9IjQ4NSIgcng9IjkyIiByeT0iMTIwIiBzdHJva2U9IiNjODFlMWUiIHN0cm9rZS13aWR0aD0iNyIvPjwvc3ZnPg==",
+       "ratio": 0.6889
+      }
+     ]
+    },
+    {
+     "anw": "Welche Regel fehlt in Bild B und in Bild C? Schreibe B oder C dazu.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ich lasse dich ausreden.",
+       "[B]"
+      ],
+      [
+       "Ich schaue dich an.",
+       "[C]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 30",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben spricht sehr leise. Du verstehst ihn nicht. Was sagst du?",
+     "loesung": "Zum Beispiel: Sag das bitte noch einmal.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Bleib beim Thema!",
+   "kurz": "Passende Antworten erkennen, im Morgenkreis den unpassenden Beitrag finden und einen eigenen Wunsch gut anbringen.",
+   "s": {
+    "titel": "Bleib beim Thema!",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Deine Antwort passt zu dem, was das Kind vor dir gesagt hat.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Welche Antwort passt? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Ali: „Mein Hund kann Pfötchen geben.“\n+ „Kann er auch Sitz machen?“\n- „Ich mag Nudeln.“\nLea: „Ich habe gestern Kuchen gebacken.“\n- „Mein Rad ist kaputt.“\n+ „Was für ein Kuchen war das?“",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Die Klasse spricht über den Zoo. Ein Satz passt nicht. Streiche ihn durch. Schreibe unten für dieses Kind einen Satz, der passt.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lena",
+       "Die Affen waren so lustig."
+      ],
+      [
+       "Tom",
+       "Ja, ein Affe hat eine Banane geklaut!"
+      ],
+      [
+       "Pia",
+       "Ich habe neue Schuhe."
+      ],
+      [
+       "Ali",
+       "Ich habe die Giraffen gefüttert."
+      ],
+      [
+       "neu:",
+       "[Pias Satz passt nicht. Neu: Ich habe die Affen gesehen.]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "28, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Pia möchte trotzdem von ihren Schuhen erzählen. Wann passt das? Was sagt sie dann? Schreibe.",
+     "loesung": "Zum Beispiel: Nach dem Zoo-Gespräch. „Darf ich etwas anderes erzählen?“",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Gesprächsregeln: Gelten sie immer?",
+   "kurz": "Regelverstöße im Gespräch finden, eigene Regeln mit Zweck formulieren und prüfen, wann eine Ausnahme nötig ist.",
+   "s": {
+    "titel": "Gelten Gesprächsregeln immer?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Vier Kinder planen das Klassenfest. Wo wird welche Regel nicht beachtet? Schreibe die Zeile dazu.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Zeile",
+       "Wer",
+       "sagt oder tut"
+      ],
+      [
+       "1",
+       "Mika",
+       "„Wir könnten Waffeln backen, und außerdem …“"
+      ],
+      [
+       "2",
+       "Jule",
+       "ruft dazwischen: „Waffeln sind doof!“"
+      ],
+      [
+       "3",
+       "Enes",
+       "„Gestern habe ich ein Tor geschossen.“"
+      ],
+      [
+       "4",
+       "Sara",
+       "schaut ins Heft und murmelt etwas."
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 6,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16, 22, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "Regel",
+       "Zeile"
+      ],
+      [
+       "beim Thema bleiben",
+       "3"
+      ],
+      [
+       "ausreden lassen",
+       "[2]"
+      ],
+      [
+       "freundlich widersprechen",
+       "[2]"
+      ],
+      [
+       "deutlich sprechen und die anderen ansehen",
+       "[4]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 6,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 24",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe für die vier Kinder zwei Regeln auf. Beginne mit „Wir …“ und sage, wozu: „…, damit …“.",
+     "loesung": "Zum Beispiel: Wir lassen ausreden, damit jeder seinen Gedanken zu Ende sagen kann. Wir sehen uns beim Sprechen an, damit alle zuhören.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Frau Berg unterbricht Mika: „Entschuldigt, die Kerze am Fenster kippt gleich um!“ Durfte sie das? Schreibe die Regel „Wir lassen ausreden“ genauer: Wann darf man unterbrechen, und wie?",
+     "loesung": "Zum Beispiel: Ja, denn Gefahr kann nicht warten. Wir lassen ausreden. Nur bei Gefahr oder etwas sehr Dringendem unterbrechen wir und sagen: „Entschuldigt, …“",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

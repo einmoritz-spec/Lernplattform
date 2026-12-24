@@ -10,7 +10,8 @@
     {
      "task": "Wo wohnst du?",
      "answers": [
-      "Where do you live"
+      "Where do you live",
+      "Where are you living?"
      ]
     },
     {
@@ -25,14 +26,24 @@
       "What is your favourite subject",
       "what's your favourite subject",
       "what is your favorite subject",
-      "what's your favorite subject"
+      "what's your favorite subject",
+      "What is your favourite school subject",
+      "Which is your favourite subject",
+      "Which is your favourite school subject",
+      "What's your favourite school subject"
      ]
     },
     {
      "task": "Wann beginnt der Film?",
      "answers": [
       "When does the film start",
-      "when does the film begin"
+      "when does the film begin",
+      "When does the movie start",
+      "When does the movie begin",
+      "What time does the film start",
+      "What time does the film begin",
+      "What time does the movie start",
+      "What time does the movie begin"
      ]
     }
    ]
@@ -61,14 +72,24 @@
       "When do you get up at the weekend?",
       "What time do you get up at the weekend?",
       "When do you get up on the weekend?",
-      "What time do you get up on weekends?"
+      "What time do you get up on weekends?",
+      "When do you get up at weekends",
+      "When do you get up at the weekends",
+      "When do you get up on weekends",
+      "When do you get up on the weekends",
+      "What time do you get up at weekends",
+      "What time do you get up at the weekends",
+      "What time do you get up on the weekend",
+      "What time do you get up on the weekends"
      ]
     },
     {
      "task": "Was isst dein Bruder gern?",
      "answers": [
       "What does your brother like to eat?",
-      "What does your brother like eating?"
+      "What does your brother like eating?",
+      "What food does your brother like",
+      "What does your brother like"
      ]
     },
     {
@@ -93,7 +114,9 @@
      "task": "Hast du gut geschlafen?",
      "answers": [
       "Did you sleep well?",
-      "Have you slept well?"
+      "Have you slept well?",
+      "Did you have a good sleep",
+      "Did you have a good night's sleep"
      ]
     },
     {
@@ -101,7 +124,10 @@
      "answers": [
       "What did you do at the weekend?",
       "What did you do on the weekend?",
-      "What did you do last weekend?"
+      "What did you do last weekend?",
+      "What did you get up to at the weekend",
+      "What did you get up to on the weekend",
+      "What did you get up to last weekend"
      ]
     },
     {
@@ -116,7 +142,143 @@
      "answers": [
       "How did you get to school?",
       "How did you come to school?",
-      "How did you go to school?"
+      "How did you go to school?",
+      "How did you travel to school"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fragen mit can und be",
+   "items": [
+    {
+     "task": "Kannst du schwimmen?",
+     "answers": [
+      "Can you swim?"
+     ]
+    },
+    {
+     "task": "Bist du heute Abend zu Hause?",
+     "answers": [
+      "Are you at home this evening?",
+      "Are you at home tonight?",
+      "Are you home this evening?",
+      "Are you home tonight?",
+      "Will you be at home this evening?",
+      "Will you be at home tonight?",
+      "Will you be home this evening?",
+      "Will you be home tonight?"
+     ]
+    },
+    {
+     "task": "Wie spät ist es?",
+     "answers": [
+      "What time is it?",
+      "What's the time?",
+      "What is the time?"
+     ]
+    },
+    {
+     "task": "Wie viel kostet dieses T-Shirt?",
+     "answers": [
+      "How much is this T-shirt?",
+      "How much does this T-shirt cost?"
+     ]
+    },
+    {
+     "task": "Wie viele Geschwister hast du?",
+     "answers": [
+      "How many brothers and sisters do you have?",
+      "How many brothers and sisters have you got?",
+      "How many siblings do you have?",
+      "How many siblings have you got?",
+      "How many sisters and brothers do you have?",
+      "How many sisters and brothers have you got?"
+     ]
+    },
+    {
+     "task": "Wo ist mein Schlüssel?",
+     "answers": [
+      "Where is my key?",
+      "Where's my key?"
+     ]
+    },
+    {
+     "task": "Darf ich dich etwas fragen?",
+     "answers": [
+      "Can I ask you something?",
+      "Can I ask you a question?",
+      "May I ask you something?",
+      "May I ask you a question?",
+      "Could I ask you something?",
+      "Could I ask you a question?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fragen mit do, does und did",
+   "items": [
+    {
+     "task": "Woher kommst du?",
+     "answers": [
+      "Where do you come from?",
+      "Where are you from?"
+     ]
+    },
+    {
+     "task": "Wann geht deine Schwester ins Bett?",
+     "answers": [
+      "When does your sister go to bed?",
+      "What time does your sister go to bed?"
+     ]
+    },
+    {
+     "task": "Mag er Hunde?",
+     "answers": [
+      "Does he like dogs?"
+     ]
+    },
+    {
+     "task": "Wie oft hast du Sport? (Schulfach)",
+     "answers": [
+      "How often do you have PE?",
+      "How often do you have sport?",
+      "How often do you have sports?",
+      "How often do you do PE?",
+      "How often do you do sport?",
+      "How often do you do sports?",
+      "How often have you got PE?",
+      "How often have you got sport?"
+     ]
+    },
+    {
+     "task": "Was hast du zum Geburtstag bekommen?",
+     "answers": [
+      "What did you get for your birthday?",
+      "What did you receive for your birthday?"
+     ]
+    },
+    {
+     "task": "Wen hast du gestern getroffen?",
+     "answers": [
+      "Who did you meet yesterday?",
+      "Who did you see yesterday?",
+      "Who did you meet up with yesterday?",
+      "Whom did you meet yesterday?",
+      "Whom did you see yesterday?",
+      "Whom did you meet up with yesterday?"
+     ]
+    },
+    {
+     "task": "Wann seid ihr angekommen?",
+     "answers": [
+      "When did you arrive?",
+      "When did you get there?",
+      "When did you get here?",
+      "What time did you arrive?",
+      "What time did you get there?",
+      "What time did you get here?"
      ]
     }
    ]

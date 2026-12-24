@@ -67,6 +67,54 @@ window.BSP = (() => {
 
   /* ---------- Prüfung ---------- */
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
+  /* ---------- Arbeitsblätter: gilt für Beispielstunden und für die Blätter der Themenseiten (daten/arbeitsblaetter/) ---------- */
+  async function blaetterPruefen(b, { f, w, svg, fest }) {
+    const F = (ok, t) => { if (!ok) f.push(t); }, W = (ok, t) => { if (!ok) w.push(t); }, voll = s => typeof s === "string" && s.trim().length > 0;
+    /* Lineatur wie in den Heften der Klassenstufe; Häuser am Zeilenanfang nur in Klasse 1 */
+    const LIN = { 1: ["1"], 2: ["2"], 3: ["3", "4"], 4: ["4", "5"] }[b.klasse] || [], linOk = l => LIN.includes(String(l)) || ["k5", "k7", "0"].includes(String(l));
+    for (const x of b.blaetter || []) { F(String(x.s?.klasse) === String(b.klasse), `Blatt ${x.id}: s.klasse muss „${b.klasse}“ sein`); F(linOk(x.s?.lin), `Blatt ${x.id}: s.lin „${x.s?.lin ?? "fehlt"}“ passt nicht zu Klasse ${b.klasse} (${LIN.join(" oder ")}; Karo oder „0“ gehen immer)`); if (+b.klasse > 1) F(x.s?.haus !== true && x.s?.haus !== "an" && !(x.bs || []).some(y => y.haus === "an"), `Blatt ${x.id}: Schreibhäuser nur in Klasse 1`);
+      (x.bs || []).forEach((y, i) => { if (y.lin) F(linOk(y.lin), `Blatt ${x.id}, Baustein ${i + 1} (${y.typ}): lin „${y.lin}“ passt nicht zu Klasse ${b.klasse}`); }); }
+    /* Passt das Blatt zur Klasse? Schriftgröße, Satzlänge, Lese- und Schreibmenge (Richtwerte, eigene Setzung) */
+    const MASS = { 1: { gr: 16, satz: 8, wort: 45, zeil: 4 }, 2: { gr: 15, satz: 12, wort: 110, zeil: 9 }, 3: { gr: 14, satz: 16, wort: 190, zeil: 16 }, 4: { gr: 13, satz: 20, wort: 280, zeil: 22 } }[b.klasse];
+    if (MASS) for (const x of b.blaetter || []) {
+      const n = `Blatt ${x.id}`, S = [], rein = q => String(q || "").replace(/data:[^\s"]+/g, "").replace(/[*_\[\]]/g, " "); let zeilen = 0;
+      F(+(x.s?.groesse ?? 15) >= MASS.gr, `${n}: Schriftgröße ${x.s?.groesse ?? 15} ist für Klasse ${b.klasse} zu klein (mindestens ${MASS.gr})`);
+      for (const y of x.bs || []) { S.push(rein(y.anw), ...(["text", "kasten", "lesetext", "lueckentext"].includes(y.typ) ? [rein(y.titel), rein(y.text)] : [])); if (y.typ === "tabelle") for (const r of y.zellen || []) for (const q of r) S.push(rein(String(q || "").replace(/\[[^\]]*\]/g, ""))); if (["aufgabe", "linien"].includes(y.typ) && !/^(k5|k7|0)$/.test(y.lin || x.s?.lin)) zeilen += +y.z || 0; }
+      const woerter = q => q.split(/\s+/).filter(z => /\p{L}/u.test(z)).length, lang = S.flatMap(q => q.split(/[.!?:;•]+(?=\s|$)|\n/)).filter(q => woerter(q) > MASS.satz), summe = S.reduce((q, z) => q + woerter(z), 0);
+      W(!lang.length, `${n}: Satz mit mehr als ${MASS.satz} Wörtern für Klasse ${b.klasse}: ${lang.map(q => q.trim().slice(0, 60)).slice(0, 3).join(" | ")}`); W(summe <= MASS.wort, `${n}: ${summe} Wörter zu lesen, Richtwert für Klasse ${b.klasse} sind ${MASS.wort}`); W(zeilen <= MASS.zeil, `${n}: ${zeilen} Schreibzeilen, Richtwert für Klasse ${b.klasse} sind ${MASS.zeil}`);
+    }
+    for (const x of b.blaetter || []) {
+      const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0 || ["klasse", "haus", "band"].includes(y), `${n}: Einstellung s.${y} gibt es nicht`);
+      let ok = true; (x.bs || []).forEach((y, i) => { const B = AB.B[y.typ], m = `${n}, Baustein ${i + 1} (${y.typ})`; if (!B) { ok = false; f.push(m + ": gibt es nicht"); return; } F(!WEG.includes(y.typ) && !SCHWACH[y.typ]?.includes(y.modus), m + ": wird nicht mehr angeboten");
+        F(!(y.typ === "gruppen" && y.vorlage === "eigen" && !y.items?.length), m + ": eigene Vorlage braucht items, sonst bleibt die Tabelle leer");
+        const da = { ...neu(y.typ), ...y }, fl = felder(B, da), erl = new Set([...Object.keys(neu(y.typ)), ...fl.map(q => q.k), "typ", "breite", "auf", "titel", "stil", "schrift", "groesse", "seed", "niveau", "bf", "items", "reihe", "mix", "sym"]); for (const q of Object.keys(y)) W(q[0] === "_" || erl.has(q) || new RegExp(`\\b${q}\\b`).test(CODE), `${m}: Feld „${q}“ ist unbekannt`);
+        for (const q of fl) if (q.t === "wahl" && y[q.k] != null && Array.isArray(q.o)) F(q.o.some(o => String(Array.isArray(o) ? o[0] : o?.id ?? o) === String(y[q.k])), `${m}: ${q.k}=${y[q.k]} ist keine gültige Option`); });
+      if (!ok) continue; const d = blattDoc(x); d.bs.forEach((y, i) => { d.bs[i] = { ...neu(y.typ), ...y }; });
+      try { await AB.sprachenBereit?.(d); for (const loes of [false, true]) { const L = AB.layout(d, { loes }); if (loes) W(L.seiten.length === x._seiten, `${n}: Lösung hat ${L.seiten.length} statt ${x._seiten} Seiten, Lösungstexte kürzen`); else { F(L.seiten.length <= 2, `${n}: ${L.seiten.length} Seiten, höchstens 2`); x._seiten = L.seiten.length; const u = L.seiten.at(-1), voll = Math.max(0, ...u.stuecke.map(q => q.y + q.h)) / u.unten;
+          if (L.seiten.length > 1) F(voll > .45, `${n}: die letzte Seite ist fast leer, bitte kürzen oder mehr Aufgaben (Zeilen verringern, Bausteine kürzen)`); else W(voll > .5, `${n}: das Blatt ist nur zu ${Math.round(voll * 100)} % gefüllt`);
+          for (const p of L.seiten) for (const q of p.stuecke) W(!(q.off > 0), `${n}: Baustein ${q.b.typ} wird über den Seitenrand geteilt`); } L.seiten.forEach((s, i) => { const o = AB.seiteSvg(L, s, d, { id: "p" + x.id + loes + i }); W(!/NaN|undefined/.test(o.replace(/data:[^"')\s]+/g, "")), `${n}: NaN oder undefined im Bild`); svg.push({ name: x.id + (loes ? "-loesung" : "") + (L.seiten.length > 1 ? "-" + (i + 1) : ""), svg: o }); }); } fest[x.id] = JSON.parse(JSON.stringify(d.bs)).map(({ id, ...r }) => r); } catch (e) { f.push(`${n}: lässt sich nicht zeichnen (${e.message})`); }
+    }
+    for (const x of b.blaetter || []) F(!/data:image\/svg\+xml(?!;base64)[^"\\]*#/.test(JSON.stringify(x)), `Blatt ${x.id}: „#“ in einer SVG-Adresse macht das Bild kaputt, „%23“ schreiben`);
+    for (const x of b.blaetter || []) for (const y of x.bs || []) for (const q of ["anw", "text"]) W(!/(^|[^_])__(?!_)/.test(String(y[q] || "")), `Blatt ${x.id}: „__“ in ${q} wird als Formatierung gelesen, Baustein lueckentext nehmen`);
+  }
+  /* Blätter einer Themenseite: { thema, blaetter: [{ id, klasse, name, kurz, stufe?, s, bs }] } */
+  async function pruefeBlaetter(id, T0) {
+    const f = [], w = [], svg = [], fest = {}, F = (ok, t) => { if (!ok) f.push(t); }, voll = s => typeof s === "string" && s.trim().length > 0;
+    await codeLaden(); F(T0.thema === id, "thema passt nicht zum Dateinamen"); F(T0.blaetter?.length, "blaetter fehlt"); const da = new Set(), t = await thema(id);
+    for (const x of T0.blaetter || []) {
+      const n = `Blatt ${x.id}`; F(/^[a-z0-9-]+$/.test(x.id || "") && !da.has(x.id), `${n}: id fehlt oder doppelt`); da.add(x.id);
+      F(["1", "2", "3", "4"].includes(String(x.klasse)) && t.klassen.map(String).includes(String(x.klasse)), `${n}: klasse ${x.klasse} gehört nicht zum Thema`);
+      F(voll(x.name) && x.name.length <= 60, `${n}: name fehlt oder ist länger als 60 Zeichen`); F(voll(x.kurz) && x.kurz.length <= 140, `${n}: kurz fehlt oder ist länger als 140 Zeichen`); F(!x.stufe || ["basis", "erw"].includes(x.stufe), `${n}: stufe ungültig`);
+      /* Differenzierung: Sterne im Blatt oder ein Paar Basis und Erweitert */
+      const st = new Set((x.bs || []).map(y => +y.niveau || 0).filter(Boolean));
+      if (x.stufe) F(T0.blaetter.some(y => y.stufe && y.stufe !== x.stufe && String(y.klasse) === String(x.klasse) && y.paar === x.paar), `${n}: zu stufe „${x.stufe}“ fehlt das Gegenstück (gleiche klasse, gleiches paar)`);
+      else F(st.has(1) && st.has(3), `${n}: Aufgaben mit niveau 1 und 3 nötig (Sterne), hat ${[...st].sort().join(", ") || "keine"}`);
+      const reihe = (x.bs || []).map(y => +y.niveau || 0).filter(Boolean); F(reihe.every((q, i) => !i || q >= reihe[i - 1]), `${n}: Sterne müssen aufsteigen (${reihe.join(", ")})`);
+      await blaetterPruefen({ klasse: x.klasse, blaetter: [x] }, { f, w, svg, fest });
+    }
+    return { karten: [], f: f.filter(Boolean), w: w.filter(Boolean), svg, fest };
+  }
+
   async function pruefe(id, b, andere) {
     const k = b.thema, weitere = id.startsWith(k + "-") && /^[2-9]$/.test(id.slice(k.length + 1));
     const f = [], w = [], svg = [], fest = {}, F = (ok, t) => { if (!ok) f.push(t); }, W = (ok, t) => { if (!ok) w.push(t); };
@@ -154,19 +202,7 @@ F(neuTh(pl.grobMeta?.quelle?.id) || fach === "deutsch" && neuTh(pl.grobMeta2?.qu
     for (const z of pl.ziele || []) F(!/\b(er|sie|dass|indem|mit) \1\b/.test(z), `Teilziel: doppeltes Wort: ${z}`);
     /* Arbeitsblätter */
     F(Array.isArray(b.blaetter), "blaetter fehlt (leere Liste, wenn die Stunde kein Blatt braucht)");
-    /* Lineatur wie in den Heften der Klassenstufe; Häuser am Zeilenanfang nur in Klasse 1 */
-    const LIN = { 1: ["1"], 2: ["2"], 3: ["3", "4"], 4: ["4", "5"] }[b.klasse] || [], linOk = l => LIN.includes(String(l)) || ["k5", "k7", "0"].includes(String(l));
-    for (const x of b.blaetter || []) { F(String(x.s?.klasse) === String(b.klasse), `Blatt ${x.id}: s.klasse muss „${b.klasse}“ sein`); F(linOk(x.s?.lin), `Blatt ${x.id}: s.lin „${x.s?.lin ?? "fehlt"}“ passt nicht zu Klasse ${b.klasse} (${LIN.join(" oder ")}; Karo oder „0“ gehen immer)`); if (+b.klasse > 1) F(x.s?.haus !== true && x.s?.haus !== "an" && !(x.bs || []).some(y => y.haus === "an"), `Blatt ${x.id}: Schreibhäuser nur in Klasse 1`);
-      (x.bs || []).forEach((y, i) => { if (y.lin) F(linOk(y.lin), `Blatt ${x.id}, Baustein ${i + 1} (${y.typ}): lin „${y.lin}“ passt nicht zu Klasse ${b.klasse}`); }); }
-    /* Passt das Blatt zur Klasse? Schriftgröße, Satzlänge, Lese- und Schreibmenge (Richtwerte, eigene Setzung) */
-    const MASS = { 1: { gr: 16, satz: 8, wort: 45, zeil: 4 }, 2: { gr: 15, satz: 12, wort: 110, zeil: 9 }, 3: { gr: 14, satz: 16, wort: 190, zeil: 16 }, 4: { gr: 13, satz: 20, wort: 280, zeil: 22 } }[b.klasse];
-    if (MASS) for (const x of b.blaetter || []) {
-      const n = `Blatt ${x.id}`, S = [], rein = q => String(q || "").replace(/data:[^\s"]+/g, "").replace(/[*_\[\]]/g, " "); let zeilen = 0;
-      F(+(x.s?.groesse ?? 15) >= MASS.gr, `${n}: Schriftgröße ${x.s?.groesse ?? 15} ist für Klasse ${b.klasse} zu klein (mindestens ${MASS.gr})`);
-      for (const y of x.bs || []) { S.push(rein(y.anw), ...(["text", "kasten", "lesetext", "lueckentext"].includes(y.typ) ? [rein(y.titel), rein(y.text)] : [])); if (y.typ === "tabelle") for (const r of y.zellen || []) for (const q of r) S.push(rein(String(q || "").replace(/\[[^\]]*\]/g, ""))); if (["aufgabe", "linien"].includes(y.typ) && !/^(k5|k7|0)$/.test(y.lin || x.s?.lin)) zeilen += +y.z || 0; }
-      const woerter = q => q.split(/\s+/).filter(z => /\p{L}/u.test(z)).length, lang = S.flatMap(q => q.split(/[.!?:;•]+(?=\s|$)|\n/)).filter(q => woerter(q) > MASS.satz), summe = S.reduce((q, z) => q + woerter(z), 0);
-      W(!lang.length, `${n}: Satz mit mehr als ${MASS.satz} Wörtern für Klasse ${b.klasse}: ${lang.map(q => q.trim().slice(0, 60)).slice(0, 3).join(" | ")}`); W(summe <= MASS.wort, `${n}: ${summe} Wörter zu lesen, Richtwert für Klasse ${b.klasse} sind ${MASS.wort}`); W(zeilen <= MASS.zeil, `${n}: ${zeilen} Schreibzeilen, Richtwert für Klasse ${b.klasse} sind ${MASS.zeil}`);
-    }
+    await blaetterPruefen(b, { f, w, svg, fest });
     F(weitere || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");
     /* Weitere Stunden: anderer Kern, anderer Weg als jede andere Stunde des Themas */
     if (weitere) for (const [aid, a] of Object.entries(andere || {})) {
@@ -178,24 +214,11 @@ F(neuTh(pl.grobMeta?.quelle?.id) || fach === "deutsch" && neuTh(pl.grobMeta2?.qu
       const ME = l => [...new Set(l.flatMap(x => x.methoden || []))], m1 = ME(a.plan.phasen), m2 = ME(P); if (aid === k) W(m2.filter(x => !m1.includes(x)).length >= 2, `Methoden: weniger als zwei neue gegenüber ${aid}`);
       W((P[0]?.methoden || []).join() !== (a.plan.phasen[0].methoden || []).join(), `Einstieg mit denselben Methoden wie in ${aid}`);
     }
-    for (const x of b.blaetter || []) {
-      const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0 || ["klasse", "haus", "band"].includes(y), `${n}: Einstellung s.${y} gibt es nicht`);
-      let ok = true; (x.bs || []).forEach((y, i) => { const B = AB.B[y.typ], m = `${n}, Baustein ${i + 1} (${y.typ})`; if (!B) { ok = false; f.push(m + ": gibt es nicht"); return; } F(!WEG.includes(y.typ) && !SCHWACH[y.typ]?.includes(y.modus), m + ": wird nicht mehr angeboten");
-        F(!(y.typ === "gruppen" && y.vorlage === "eigen" && !y.items?.length), m + ": eigene Vorlage braucht items, sonst bleibt die Tabelle leer");
-        const da = { ...neu(y.typ), ...y }, fl = felder(B, da), erl = new Set([...Object.keys(neu(y.typ)), ...fl.map(q => q.k), "typ", "breite", "auf", "titel", "stil", "schrift", "groesse", "seed", "niveau", "bf", "items", "reihe", "mix", "sym"]); for (const q of Object.keys(y)) W(q[0] === "_" || erl.has(q) || new RegExp(`\\b${q}\\b`).test(CODE), `${m}: Feld „${q}“ ist unbekannt`);
-        for (const q of fl) if (q.t === "wahl" && y[q.k] != null && Array.isArray(q.o)) F(q.o.some(o => String(Array.isArray(o) ? o[0] : o?.id ?? o) === String(y[q.k])), `${m}: ${q.k}=${y[q.k]} ist keine gültige Option`); });
-      if (!ok) continue; const d = blattDoc(x); d.bs.forEach((y, i) => { d.bs[i] = { ...neu(y.typ), ...y }; });
-      try { await AB.sprachenBereit?.(d); for (const loes of [false, true]) { const L = AB.layout(d, { loes }); if (loes) W(L.seiten.length === x._seiten, `${n}: Lösung hat ${L.seiten.length} statt ${x._seiten} Seiten, Lösungstexte kürzen`); else { F(L.seiten.length <= 2, `${n}: ${L.seiten.length} Seiten, höchstens 2`); x._seiten = L.seiten.length; const u = L.seiten.at(-1), voll = Math.max(0, ...u.stuecke.map(q => q.y + q.h)) / u.unten;
-          if (L.seiten.length > 1) F(voll > .45, `${n}: die letzte Seite ist fast leer, bitte kürzen oder mehr Aufgaben (Zeilen verringern, Bausteine kürzen)`); else W(voll > .5, `${n}: das Blatt ist nur zu ${Math.round(voll * 100)} % gefüllt`);
-          for (const p of L.seiten) for (const q of p.stuecke) W(!(q.off > 0), `${n}: Baustein ${q.b.typ} wird über den Seitenrand geteilt`); } L.seiten.forEach((s, i) => { const o = AB.seiteSvg(L, s, d, { id: "p" + x.id + loes + i }); W(!/NaN|undefined/.test(o), `${n}: NaN oder undefined im Bild`); svg.push({ name: x.id + (loes ? "-loesung" : "") + (L.seiten.length > 1 ? "-" + (i + 1) : ""), svg: o }); }); } fest[x.id] = JSON.parse(JSON.stringify(d.bs)).map(({ id, ...r }) => r); } catch (e) { f.push(`${n}: lässt sich nicht zeichnen (${e.message})`); }
-    }
     /* Laden in die Planung */
     try { const p = Object.assign(PL.neu(), await Beispielstunden.inhalt(b)); F(!/\[\[|undefined|NaN/.test(JSON.stringify([p.sachanalyse, p.notizen, p.phasen, p.lernvoraussetzungen])), "nach dem Laden bleiben Marken oder Lücken stehen"); F(p.sachanalyse.split("\n").length === pl.sachanalyse.trim().split("\n").length, "Zeilen der Sachanalyse gehen beim Laden verloren"); F(PL.verlaufTabelle(p).length > 200, "Verlaufstabelle leer"); } catch (e) { f.push("Laden in die Planung: " + e.message); }
-    for (const x of b.blaetter || []) F(!/data:image\/svg\+xml(?!;base64)[^"\\]*#/.test(JSON.stringify(x)), `Blatt ${x.id}: „#“ in einer SVG-Adresse macht das Bild kaputt, „%23“ schreiben`);
     W(JSON.stringify(b).length < 40000, `Datei hat ${Math.round(JSON.stringify(b).length / 1000)} KB, Ziel sind 24`);
-    for (const x of b.blaetter || []) for (const y of x.bs || []) for (const q of ["anw", "text"]) W(!/(^|[^_])__(?!_)/.test(String(y[q] || "")), `Blatt ${x.id}: „__“ in ${q} wird als Formatierung gelesen, Baustein lueckentext nehmen`);
     return { karten: (pl.karten || []).map(k => ({ name: k.id, html: PlanKarten.seitenHtml({ ...k, saetze: 1 }) })), f: f.filter(Boolean), w: w.filter(Boolean), svg, fest };
   }
   const await0 = k => { if (T.has(k)) return T.get(k); if (!PL.C.Z.index.some(t => t.fach + "/" + t.id === k)) throw 0; const r = new XMLHttpRequest(); r.open("GET", `daten/themen/${k}.json`, false); r.send(); const t = JSON.parse(r.responseText); T.set(k, t); return t; };
-  return { mappe, bausteine, pruefe };
+  return { mappe, bausteine, pruefe, pruefeBlaetter };
 })();

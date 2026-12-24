@@ -1,0 +1,218 @@
+{
+ "thema": "deutsch/handlungs-produktionsorientiert",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Ente Emma: Gib der Figur eine Stimme",
+   "kurz": "Gedanken und Worte einer Figur passend zur Geschichte finden und den Schluss weitererzählen.",
+   "s": {
+    "titel": "Ente Emma am Teich",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Alle Enten schwimmen. Emma nicht.\nSie tippt nur mit einem Fuß ins Wasser.\n„Kommst du?“, ruft Paul.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was denkt Emma wohl? Kreuze an.",
+     "text": "Emma denkt:\n+ Ist das Wasser tief?\n- Ich bin die Schnellste!\n- Ich will ins Bett.",
+     "nebeneinander": false,
+     "bilder": [],
+     "bh": 25,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Was sagt Emma zu Paul? Schreibe in die Blase.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjUwIiB2aWV3Qm94PSIwIDAgNjQwIDI1MCI+PGcgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9IiNmZmYiPjxwYXRoIGQ9Ik00MCAxOTAgUTMwIDE1MCA3MCAxNDAgTDExMCAxMzggUTEwNSAxMjAgMTA4IDEwOCBRMTAwIDcwIDEzNSA2OCBRMTY1IDY4IDE2NSA5NiBMMTkwIDEwNCBMMTYzIDExMiBRMTU4IDEzMCAxNDggMTQwIFExODUgMTU1IDE3MCAxOTAgUTE1MCAyMTUgMTAwIDIxMyBRNTUgMjEyIDQwIDE5MCBaIi8+PHBhdGggZD0iTTcwIDE2NSBRMTA1IDE1MCAxMzUgMTcwIFExMTUgMTk1IDcwIDE2NVoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNMTY1IDk2IEwxOTAgMTA0IEwxNjMgMTEyIFoiIGZpbGw9IiNiYmIiLz48cGF0aCBkPSJNOTAgMjEzIEw4OCAyMzIgTDcyIDIzOCBMMTA0IDIzOCBMOTYgMjMyIEwxMDAgMjE0IE0xMjggMjEwIEwxMzQgMjI4IEwxMjIgMjM2IEwxNTYgMjM2IEwxNDAgMjI4IEwxMzggMjA4IiBmaWxsPSIjYmJiIi8+PC9nPjxjaXJjbGUgY3g9IjE0MiIgY3k9IjkyIiByPSI1IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTEwIDI0NCBxMjAgLTEwIDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTI3NSAyMCBINjAwIFE2MjUgMjAgNjI1IDQ1IFYxNTAgUTYyNSAxNzUgNjAwIDE3NSBIMjc1IFEyNTAgMTc1IDI1MCAxNTAgVjEyOCBMMjAwIDExMyBMMjUwIDk4IFY0NSBRMjUwIDIwIDI3NSAyMCBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0yNzAgOTAgSDYwNSBNMjcwIDE1MCBINjA1IiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+     "ratio": 0.390625,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 135,
+     "loesung": "",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjUwIiB2aWV3Qm94PSIwIDAgNjQwIDI1MCI+PGcgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9IiNmZmYiPjxwYXRoIGQ9Ik00MCAxOTAgUTMwIDE1MCA3MCAxNDAgTDExMCAxMzggUTEwNSAxMjAgMTA4IDEwOCBRMTAwIDcwIDEzNSA2OCBRMTY1IDY4IDE2NSA5NiBMMTkwIDEwNCBMMTYzIDExMiBRMTU4IDEzMCAxNDggMTQwIFExODUgMTU1IDE3MCAxOTAgUTE1MCAyMTUgMTAwIDIxMyBRNTUgMjEyIDQwIDE5MCBaIi8+PHBhdGggZD0iTTcwIDE2NSBRMTA1IDE1MCAxMzUgMTcwIFExMTUgMTk1IDcwIDE2NVoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNMTY1IDk2IEwxOTAgMTA0IEwxNjMgMTEyIFoiIGZpbGw9IiNiYmIiLz48cGF0aCBkPSJNOTAgMjEzIEw4OCAyMzIgTDcyIDIzOCBMMTA0IDIzOCBMOTYgMjMyIEwxMDAgMjE0IE0xMjggMjEwIEwxMzQgMjI4IEwxMjIgMjM2IEwxNTYgMjM2IEwxNDAgMjI4IEwxMzggMjA4IiBmaWxsPSIjYmJiIi8+PC9nPjxjaXJjbGUgY3g9IjE0MiIgY3k9IjkyIiByPSI1IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTEwIDI0NCBxMjAgLTEwIDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTI3NSAyMCBINjAwIFE2MjUgMjAgNjI1IDQ1IFYxNTAgUTYyNSAxNzUgNjAwIDE3NSBIMjc1IFEyNTAgMTc1IDI1MCAxNTAgVjEyOCBMMjAwIDExMyBMMjUwIDk4IFY0NSBRMjUwIDIwIDI3NSAyMCBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0yNzAgOTAgSDYwNSBNMjcwIDE1MCBINjA1IiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIGZpbGw9IiNjMjIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIzMCI+PHRleHQgeD0iMjgwIiB5PSI4NCI+WnVtIEJlaXNwaWVsOiBJY2ggdHJhdTwvdGV4dD48dGV4dCB4PSIyODAiIHk9IjE0NCI+bWljaCBub2NoIG5pY2h0LjwvdGV4dD48L2c+PC9zdmc+",
+       "ratio": 0.390625
+      }
+     ],
+     "typ": "bild"
+    },
+    {
+     "anw": "Wie traut sich Emma ins Wasser? Male und erzähle.",
+     "loesung": "Zum Beispiel: Paul schwimmt neben ihr und macht ihr Mut.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 30,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Gruselig oder fröhlich? Wörter tauschen",
+   "kurz": "Wörter in einer Geschichte austauschen und erkennen, wie sie die Stimmung verändern.",
+   "s": {
+    "titel": "Gruselig oder fröhlich?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Ich gehe durch den **dunklen / sonnigen** Garten.\nDer Wind **heult / summt** in den Bäumen.\nHinter dem Busch **lauert / hüpft** etwas.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Lies die Geschichte gruselig. Kreise dafür die passenden Wörter ein.",
+     "loesung": "dunklen, heult, lauert",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erzähle die Geschichte ganz anders: **lustig**. Setze eigene Wörter ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ich gehe durch den",
+       "[quietschbunten]",
+       "Garten."
+      ],
+      [
+       "Der Wind",
+       "[kichert]",
+       "in den Bäumen."
+      ],
+      [
+       "Hinter dem Busch",
+       "[tanzt]",
+       "etwas."
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": false,
+     "zh": 14,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "55, 0, 45",
+     "ganz": true,
+     "linien": "waag",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Am Ende kommt ein Satz dazu: **Es ist eine Katze.**\nIst die Geschichte jetzt noch gruselig? Begründe.",
+     "loesung": "Zum Beispiel: Nein, vor einer Katze habe ich keine Angst. Jetzt weiß ich, was da lauert.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Aus Sätzen werden Verse",
+   "kurz": "Zeilenumbrüche ausprobieren, laut lesen und erklären, was sie mit einem Gedicht machen.",
+   "s": {
+    "titel": "Wo beginnt die neue Zeile?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Fassung A",
+       "Fassung B"
+      ],
+      [
+       "Der Schnee fällt leise auf die Stadt\nund keiner hört ihn kommen.",
+       "Der Schnee fällt\nleise\nauf die Stadt\nund keiner\nhört ihn kommen."
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 20,
+     "kh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "anw": "Lies beide Fassungen laut. Mach nach jeder Zeile eine kleine Pause.\nWelches Wort steht in B ganz allein? Schreibe es auf.",
+     "loesung": "leise",
+     "niveau": 1,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mach aus diesem Satz dein Gedicht. Setze zuerst Striche (/), wo eine neue Zeile beginnt. Schreibe es dann in Versen auf.\n**Am Fenster sitzt die Katze und wartet, bis es dunkel wird, und dann ist sie fort.**",
+     "loesung": "Zum Beispiel: Am Fenster\nsitzt die Katze\nund wartet,\nbis es dunkel wird,\nund dann\nist sie fort.",
+     "niveau": 2,
+     "z": 6,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welches Wort wird in deinem Gedicht besonders wichtig? Erkläre, wie du das mit den Zeilen erreicht hast.",
+     "loesung": "Zum Beispiel: „fort“ steht in der letzten kurzen Zeile. Die Pause davor macht es spannend.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

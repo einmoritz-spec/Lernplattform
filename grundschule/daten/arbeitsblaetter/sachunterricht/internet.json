@@ -1,0 +1,60 @@
+{
+ "thema": "sachunterricht/internet",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wer schreibt da? Daten schützen im Chat",
+   "kurz": "Private Fragen in einem Chat erkennen, sicher handeln und überlegen, was harmlose Angaben zusammen verraten.",
+   "s": {
+    "titel": "Wer schreibt da?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNTAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzUwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMnIHk9JzMnIHdpZHRoPSc3MTQnIGhlaWdodD0nNDk0JyByeD0nMjQnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzI4JyB5PSc0MicgZm9udC1zaXplPScyNycgZm9udC13ZWlnaHQ9J2JvbGQnPlNwaWVsLUNoYXQgbWl0IOKAnktpY2tlcl83N+KAnCAoZHUga2VubnN0IGlobiBuaWNodCk8L3RleHQ+PGxpbmUgeDE9JzMnIHkxPSc2MCcgeDI9JzcxNycgeTI9JzYwJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzQ0JyBjeT0nMTAzJyByPScyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0NCcgeT0nMTEyJyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nYm9sZCc+MTwvdGV4dD48cmVjdCB4PSc4NicgeT0nNzYnIHdpZHRoPSc2MTInIGhlaWdodD0nNTQnIHJ4PScyMCcgZmlsbD0nI2U4ZThlOCcvPjx0ZXh0IHg9JzEwNicgeT0nMTEyJyBmb250LXNpemU9JzI2Jz5IYWxsbyEgRGFzIHdhciBlaW4gY29vbGVzIFRvciB2b24gZGlyITwvdGV4dD48Y2lyY2xlIGN4PSc0NCcgY3k9JzE2Nycgcj0nMjAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDQnIHk9JzE3NicgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnPjI8L3RleHQ+PHJlY3QgeD0nODYnIHk9JzE0MCcgd2lkdGg9JzYxMicgaGVpZ2h0PSc1NCcgcng9JzIwJyBmaWxsPScjZThlOGU4Jy8+PHRleHQgeD0nMTA2JyB5PScxNzYnIGZvbnQtc2l6ZT0nMjYnPkljaCBiaW4gYXVjaCAxMC4gV2llIGFsdCBiaXN0IGR1PzwvdGV4dD48Y2lyY2xlIGN4PSc0NCcgY3k9JzIzMScgcj0nMjAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDQnIHk9JzI0MCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnPjM8L3RleHQ+PHJlY3QgeD0nODYnIHk9JzIwNCcgd2lkdGg9JzYxMicgaGVpZ2h0PSc1NCcgcng9JzIwJyBmaWxsPScjZThlOGU4Jy8+PHRleHQgeD0nMTA2JyB5PScyNDAnIGZvbnQtc2l6ZT0nMjYnPkF1ZiB3ZWxjaGUgU2NodWxlIGdlaHN0IGR1PzwvdGV4dD48Y2lyY2xlIGN4PSc0NCcgY3k9JzI5NScgcj0nMjAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDQnIHk9JzMwNCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnPjQ8L3RleHQ+PHJlY3QgeD0nODYnIHk9JzI2OCcgd2lkdGg9JzYxMicgaGVpZ2h0PSc1NCcgcng9JzIwJyBmaWxsPScjZThlOGU4Jy8+PHRleHQgeD0nMTA2JyB5PSczMDQnIGZvbnQtc2l6ZT0nMjYnPldlbGNoZSBGaWd1ciBzcGllbHN0IGR1IGFtIGxpZWJzdGVuPzwvdGV4dD48Y2lyY2xlIGN4PSc0NCcgY3k9JzM1OScgcj0nMjAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDQnIHk9JzM2OCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnPjU8L3RleHQ+PHJlY3QgeD0nODYnIHk9JzMzMicgd2lkdGg9JzYxMicgaGVpZ2h0PSc1NCcgcng9JzIwJyBmaWxsPScjZThlOGU4Jy8+PHRleHQgeD0nMTA2JyB5PSczNjgnIGZvbnQtc2l6ZT0nMjYnPlNjaGljayBtaXIgZG9jaCBtYWwgZWluIEZvdG8gdm9uIGRpci48L3RleHQ+PGNpcmNsZSBjeD0nNDQnIGN5PSc0MjMnIHI9JzIwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ0JyB5PSc0MzInIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJz42PC90ZXh0PjxyZWN0IHg9Jzg2JyB5PSczOTYnIHdpZHRoPSc2MTInIGhlaWdodD0nODYnIHJ4PScyMCcgZmlsbD0nI2U4ZThlOCcvPjx0ZXh0IHg9JzEwNicgeT0nNDMyJyBmb250LXNpemU9JzI2Jz5TYWcgbWlyIGRlaW4gUGFzc3dvcnQsIGRhbm4gc2NoZW5rZSBpY2ggZGlyPC90ZXh0Pjx0ZXh0IHg9JzEwNicgeT0nNDY0JyBmb250LXNpemU9JzI2Jz4xMDAgTcO8bnplbi4gVmVycmF0ZSBlcyBrZWluZW0hPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.6944,
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNTAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzUwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMnIHk9JzMnIHdpZHRoPSc3MTQnIGhlaWdodD0nNDk0JyByeD0nMjQnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzI4JyB5PSc0MicgZm9udC1zaXplPScyNycgZm9udC13ZWlnaHQ9J2JvbGQnPlNwaWVsLUNoYXQgbWl0IOKAnktpY2tlcl83N+KAnCAoZHUga2VubnN0IGlobiBuaWNodCk8L3RleHQ+PGxpbmUgeDE9JzMnIHkxPSc2MCcgeDI9JzcxNycgeTI9JzYwJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzQ0JyBjeT0nMTAzJyByPScyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0NCcgeT0nMTEyJyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nYm9sZCc+MTwvdGV4dD48cmVjdCB4PSc4NicgeT0nNzYnIHdpZHRoPSc2MTInIGhlaWdodD0nNTQnIHJ4PScyMCcgZmlsbD0nI2U4ZThlOCcvPjx0ZXh0IHg9JzEwNicgeT0nMTEyJyBmb250LXNpemU9JzI2Jz5IYWxsbyEgRGFzIHdhciBlaW4gY29vbGVzIFRvciB2b24gZGlyITwvdGV4dD48Y2lyY2xlIGN4PSc0NCcgY3k9JzE2Nycgcj0nMjAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDQnIHk9JzE3NicgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnPjI8L3RleHQ+PHJlY3QgeD0nODYnIHk9JzE0MCcgd2lkdGg9JzYxMicgaGVpZ2h0PSc1NCcgcng9JzIwJyBmaWxsPScjZThlOGU4Jy8+PHRleHQgeD0nMTA2JyB5PScxNzYnIGZvbnQtc2l6ZT0nMjYnPkljaCBiaW4gYXVjaCAxMC4gV2llIGFsdCBiaXN0IGR1PzwvdGV4dD48Y2lyY2xlIGN4PSc0NCcgY3k9JzE2Nycgcj0nMzAnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc2Jy8+PGNpcmNsZSBjeD0nNDQnIGN5PScyMzEnIHI9JzIwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ0JyB5PScyNDAnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJz4zPC90ZXh0PjxyZWN0IHg9Jzg2JyB5PScyMDQnIHdpZHRoPSc2MTInIGhlaWdodD0nNTQnIHJ4PScyMCcgZmlsbD0nI2U4ZThlOCcvPjx0ZXh0IHg9JzEwNicgeT0nMjQwJyBmb250LXNpemU9JzI2Jz5BdWYgd2VsY2hlIFNjaHVsZSBnZWhzdCBkdT88L3RleHQ+PGNpcmNsZSBjeD0nNDQnIGN5PScyMzEnIHI9JzMwJyBmaWxsPSdub25lJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNicvPjxjaXJjbGUgY3g9JzQ0JyBjeT0nMjk1JyByPScyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0NCcgeT0nMzA0JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nYm9sZCc+NDwvdGV4dD48cmVjdCB4PSc4NicgeT0nMjY4JyB3aWR0aD0nNjEyJyBoZWlnaHQ9JzU0JyByeD0nMjAnIGZpbGw9JyNlOGU4ZTgnLz48dGV4dCB4PScxMDYnIHk9JzMwNCcgZm9udC1zaXplPScyNic+V2VsY2hlIEZpZ3VyIHNwaWVsc3QgZHUgYW0gbGllYnN0ZW4/PC90ZXh0PjxjaXJjbGUgY3g9JzQ0JyBjeT0nMzU5JyByPScyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0NCcgeT0nMzY4JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nYm9sZCc+NTwvdGV4dD48cmVjdCB4PSc4NicgeT0nMzMyJyB3aWR0aD0nNjEyJyBoZWlnaHQ9JzU0JyByeD0nMjAnIGZpbGw9JyNlOGU4ZTgnLz48dGV4dCB4PScxMDYnIHk9JzM2OCcgZm9udC1zaXplPScyNic+U2NoaWNrIG1pciBkb2NoIG1hbCBlaW4gRm90byB2b24gZGlyLjwvdGV4dD48Y2lyY2xlIGN4PSc0NCcgY3k9JzM1OScgcj0nMzAnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc2Jy8+PGNpcmNsZSBjeD0nNDQnIGN5PSc0MjMnIHI9JzIwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ0JyB5PSc0MzInIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJz42PC90ZXh0PjxyZWN0IHg9Jzg2JyB5PSczOTYnIHdpZHRoPSc2MTInIGhlaWdodD0nODYnIHJ4PScyMCcgZmlsbD0nI2U4ZThlOCcvPjx0ZXh0IHg9JzEwNicgeT0nNDMyJyBmb250LXNpemU9JzI2Jz5TYWcgbWlyIGRlaW4gUGFzc3dvcnQsIGRhbm4gc2NoZW5rZSBpY2ggZGlyPC90ZXh0Pjx0ZXh0IHg9JzEwNicgeT0nNDY0JyBmb250LXNpemU9JzI2Jz4xMDAgTcO8bnplbi4gVmVycmF0ZSBlcyBrZWluZW0hPC90ZXh0PjxjaXJjbGUgY3g9JzQ0JyBjeT0nNDIzJyByPSczMCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzYnLz48L3N2Zz4=",
+       "ratio": 0.6944
+      }
+     ]
+    },
+    {
+     "anw": "Welche Nachrichten fragen nach etwas Privatem? Kreise ihre Nummern im Chat ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Kicker_77 lässt nicht locker. Was tust du? Schreibe drei Schritte auf.",
+     "loesung": "Ich antworte nicht. Ich blockiere und melde ihn. Ich erzähle es einem Erwachsenen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mika schreibt einem Fremden an drei Tagen: „Ich gehe in die Lindenschule.“ „Dienstags um 5 habe ich Fußball im Stadtpark.“ „Ich trage immer das Trikot mit der 7.“ Jeder Satz klingt harmlos. Warum ist das zusammen gefährlich?",
+     "loesung": "Der Fremde weiß jetzt, wann und wo er Mika findet und woran er ihn erkennt.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

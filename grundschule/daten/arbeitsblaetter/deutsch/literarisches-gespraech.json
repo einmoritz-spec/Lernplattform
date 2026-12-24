@@ -1,0 +1,198 @@
+{
+ "thema": "deutsch/literarisches-gespraech",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Die rote Mütze: Ich wundere mich",
+   "kurz": "Über eine rätselhafte Geschichte staunen, eigene Ideen finden und im Kreis davon erzählen.",
+   "s": {
+    "titel": "Die rote Mütze",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Im Garten steht ein kleiner Stuhl.\nNiemand sitzt darauf.\nHeute liegt dort eine rote Mütze.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Worüber wunderst du dich? Unterstreiche einen Satz.",
+     "loesung": "Jeder Satz ist möglich.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie kam die Mütze dorthin? Male deine Idee links.",
+     "loesung": "Zum Beispiel: Der Wind hat sie dorthin geweht.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Finde eine ganz andere Idee. Male sie rechts.",
+     "loesung": "Zum Beispiel: Ein Kind hat sie vergessen.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 72,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Idee 1\nIdee 2",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "titel": "Im Kreis",
+     "text": "Ich glaube, …\nIch denke anders, weil …",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Der Koffer: auf andere antworten",
+   "kurz": "Ideen zu einer offenen Geschichte prüfen, einem Kind antworten und eine Gesprächsfrage finden.",
+   "s": {
+    "titel": "Der Koffer",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Jeden Morgen steht eine alte Frau am Bahnhof.\nNeben ihr steht ein brauner Koffer.\nDer Zug hält. Die Frau steigt nicht ein.\nSie winkt dem Zug nach.\nDann trägt sie den Koffer wieder nach Hause.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Warum steht die Frau dort? Kreuze an, was du eher glaubst.\n☐ wie Ali: Sie wartet auf jemanden.\n☐ wie Ben: Sie möchte gern verreisen.",
+     "loesung": "Beides kann stimmen.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unterstreiche im Text einen Satz, der zu deiner Wahl passt.",
+     "loesung": "Zum Beispiel: Ali: 1. Satz. Ben: 2. Satz.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lia sagt: „Der Koffer ist bestimmt leer.“\nAntworte Lia. Beginne so: **Ich glaube auch …** oder **Ich denke anders …**",
+     "loesung": "Zum Beispiel: Ich denke anders, da sind Fotos drin.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Finde eine Frage zur Geschichte, die viele Antworten hat. Schreibe die Frage und zwei Antworten auf.",
+     "loesung": "Zum Beispiel: Wem winkt sie? Ihrem Sohn. Oder einem alten Freund.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Die grüne Tür: mit dem Text begründen",
+   "kurz": "Deutungen zu einer rätselhaften Geschichte mit Textstellen stützen und im Gespräch antworten.",
+   "s": {
+    "titel": "Die grüne Tür",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Hinter unserer Schule ist ein niedriger Zaun.\nJeder kann darüber steigen.\nIm Zaun ist eine kleine grüne Tür.\nDahinter liegt nur Wiese.\nTrotzdem schließt Frau Ott die Tür jeden Abend ab.\n„Einer muss ja aufpassen“, sagt sie.\nEinmal ging sie durch die Tür in die Wiese.\nDort stand sie lange und sah zum Wald.\nDann kam sie zurück und schloss wieder ab.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": true,
+     "typ": "text"
+    },
+    {
+     "anw": "Welche Zeile passt zu der Idee? Schreibe die Nummer auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Idee",
+       "Zeile"
+      ],
+      [
+       "Paul: „Die Tür hält niemanden auf.“",
+       "2"
+      ],
+      [
+       "Ida: „Frau Ott nimmt ihre Aufgabe ernst.“",
+       "[5, 6 oder 9]"
+      ],
+      [
+       "Tom: „Frau Ott denkt an etwas.“",
+       "[8]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 30",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "„Einer muss ja aufpassen.“ Worauf passt Frau Ott wohl auf? Begründe mit einer Zeile.",
+     "loesung": "Zum Beispiel: Auf eine Erinnerung. In Zeile 8 sieht sie lange zum Wald.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mia sagt: „Die Tür ist völlig unnütz.“\nAntworte Mia mit einer Begründung. Frage sie dann etwas, das euch weiterdenken lässt.",
+     "loesung": "Zum Beispiel: Zum Absperren nützt sie nichts. Aber ihr ist sie wichtig. Was wäre ohne die Tür?",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

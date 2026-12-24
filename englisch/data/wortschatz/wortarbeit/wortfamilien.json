@@ -43,7 +43,7 @@
     },
     {
      "task": "HAPPY",
-     "sentence": "The staff seemed rather ___ with their new manager.",
+     "sentence": "After the pay cut, the staff were deeply ___ with their new manager.",
      "answers": [
       "Unhappy"
      ]
@@ -184,10 +184,159 @@
     },
     {
      "task": "HAPPY",
-     "sentence": "Her ___ was clear when she heard the news.",
+     "sentence": "Her ___ was obvious when she heard the good news.",
      "answers": [
       "happiness"
      ]
+    }
+   ]
+  },
+  {
+   "title": "Vorsilben für das Gegenteil (Klasse 8)",
+   "items": [
+    {
+     "task": "FRIENDLY",
+     "answers": [
+      "unfriendly"
+     ],
+     "sentence": "The waiter was rude and ___ to us."
+    },
+    {
+     "task": "HONEST",
+     "answers": [
+      "dishonest"
+     ],
+     "sentence": "It was ___ of him to keep the money he found."
+    },
+    {
+     "task": "PATIENT",
+     "answers": [
+      "impatient"
+     ],
+     "sentence": "Don't be so ___! The bus will come."
+    },
+    {
+     "task": "REGULAR",
+     "answers": [
+      "irregular"
+     ],
+     "sentence": "\"Go – went\" is an ___ verb."
+    },
+    {
+     "task": "LEGAL",
+     "answers": [
+      "illegal"
+     ],
+     "sentence": "It is ___ to drive without a licence."
+    },
+    {
+     "task": "UNDERSTAND",
+     "answers": [
+      "misunderstanding"
+     ],
+     "sentence": "I think there has been a ___: I meant Tuesday, not Thursday."
+    }
+   ]
+  },
+  {
+   "title": "Politik und Gesellschaft (Klasse 10)",
+   "items": [
+    {
+     "task": "EQUAL",
+     "answers": [
+      "equality"
+     ],
+     "sentence": "Women are still fighting for ___ in many workplaces."
+    },
+    {
+     "task": "GOVERN",
+     "answers": [
+      "government"
+     ],
+     "sentence": "The new ___ took office in May."
+    },
+    {
+     "task": "MIGRATE",
+     "answers": [
+      "immigration",
+      "migration"
+     ],
+     "sentence": "Many towns have been shaped by ___ from abroad."
+    },
+    {
+     "task": "SOCIAL",
+     "answers": [
+      "society"
+     ],
+     "sentence": "A free press is important for a democratic ___."
+    },
+    {
+     "task": "FREE",
+     "answers": [
+      "freedom"
+     ],
+     "sentence": "The right to ___ of speech is protected by law."
+    },
+    {
+     "task": "VOTE",
+     "answers": [
+      "voter"
+     ],
+     "sentence": "Every ___ needs to bring an ID to the polling station."
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Wissenschaft und Literatur",
+   "items": [
+    {
+     "task": "ANALYSE",
+     "answers": [
+      "analysis"
+     ],
+     "sentence": "The report offers a detailed ___ of the data."
+    },
+    {
+     "task": "SIGNIFY",
+     "answers": [
+      "significant"
+     ],
+     "sentence": "There was a ___ rise in temperatures over the decade."
+    },
+    {
+     "task": "RELY",
+     "answers": [
+      "reliable"
+     ],
+     "sentence": "These figures are old and therefore not very ___."
+    },
+    {
+     "task": "CHARACTER",
+     "answers": [
+      "characteristic"
+     ],
+     "sentence": "Humour is ___ of her early novels."
+    },
+    {
+     "task": "DESCRIBE",
+     "answers": [
+      "description"
+     ],
+     "sentence": "The author's ___ of the village is full of detail."
+    },
+    {
+     "task": "CONCLUDE",
+     "answers": [
+      "conclusion"
+     ],
+     "sentence": "The study came to the ___ that more research is needed."
+    },
+    {
+     "task": "AMBIGUITY",
+     "answers": [
+      "ambiguous"
+     ],
+     "sentence": "The ending of the story is deliberately ___."
     }
    ]
   }

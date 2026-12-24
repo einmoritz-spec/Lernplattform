@@ -1,0 +1,193 @@
+{
+ "thema": "deutsch/erzaehlung-schreiben",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Der Reihe nach: Unser Tannenbaum",
+   "kurz": "Eine Bildergeschichte ordnen, mit verschiedenen Satzanfängen erzählen und ein fehlendes Bild erschließen.",
+   "s": {
+    "titel": "Ein Baum für uns",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Nummeriere die Bilder. Erzähle die Geschichte einem Kind.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "modus": "ordnen",
+     "anzahl": 4,
+     "sp": 4,
+     "zl": 0,
+     "ueber": false,
+     "bilder": [
+      {
+       "src": "bilder/deutsch/bildergeschichten/tannenbaum-1.webp",
+       "ratio": 0.93
+      },
+      {
+       "src": "bilder/deutsch/bildergeschichten/tannenbaum-2.webp",
+       "ratio": 0.93
+      },
+      {
+       "src": "bilder/deutsch/bildergeschichten/tannenbaum-3.webp",
+       "ratio": 0.93
+      },
+      {
+       "src": "bilder/deutsch/bildergeschichten/tannenbaum-4.webp",
+       "ratio": 0.93
+      }
+     ],
+     "wortspeicher": "",
+     "typ": "bildergeschichte",
+     "vorlage": "tannenbaum",
+     "_vl": "tannenbaum",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "herkunft": "Abbildungen: Christian Junklewitz, Zebrafanclub (Klett 2025)"
+    },
+    {
+     "anw": "Schreibe zu jedem Bild einen Satz. Beginne jeden Satz anders: **Zuerst, Dann, Danach, Zum Schluss**.",
+     "loesung": "Zum Beispiel: Zuerst suchen sie einen Baum. Dann bringen sie ihn heim. Danach schmücken sie ihn. Zum Schluss liegen Geschenke da.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zwischen Bild 2 und Bild 3 fehlt ein Bild. Was ist da passiert?",
+     "loesung": "Sie haben den Baum ins Haus getragen und aufgestellt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Erzählen in der Vergangenheit",
+   "kurz": "Verben in die Vergangenheit setzen, Zeitfehler in einer Geschichte finden und die wörtliche Rede erklären.",
+   "s": {
+    "titel": "Paul im Keller",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Geschichten erzählt man meist in der **Vergangenheit**. Ergänze mit **lief, stand, rief**.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "ich sehe",
+       "ich sah"
+      ],
+      [
+       "er läuft",
+       "[er lief]"
+      ],
+      [
+       "sie steht",
+       "[sie stand]"
+      ],
+      [
+       "er ruft",
+       "[er rief]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Am Abend ging Paul in den Keller. Das Licht flackerte. Plötzlich hört er ein Kratzen. Sein Herz klopfte. Er nimmt die Taschenlampe und schlich weiter. Hinter der Kiste sitzt ein Tier. „Du bist ja nur ein Igel!“, rief Paul. Er lacht erleichtert.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Im Text sind vier Verben aus der Vergangenheit gerutscht. Unterstreiche sie und schreibe sie richtig auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "falsch",
+       "richtig"
+      ],
+      [
+       "[hört]",
+       "[hörte]"
+      ],
+      [
+       "[nimmt]",
+       "[nahm]"
+      ],
+      [
+       "[sitzt]",
+       "[saß]"
+      ],
+      [
+       "[lacht]",
+       "[lachte]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "„Du **bist** ja nur ein Igel!“ Auch „bist“ ist nicht Vergangenheit. Warum ist das trotzdem richtig?",
+     "loesung": "Paul spricht selbst. In der wörtlichen Rede steht, was er in dem Moment sagt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -22,7 +22,7 @@
      "right": "Past Progressive"
     },
     {
-     "left": "since 2019 / for years",
+     "left": "I have known her since 2019.",
      "right": "Present Perfect"
     },
     {
@@ -30,11 +30,11 @@
      "right": "Present Perfect Progressive"
     },
     {
-     "left": "by the time",
+     "left": "by the time we arrived",
      "right": "Past Perfect"
     },
     {
-     "left": "tomorrow (schon geplant)",
+     "left": "dunkle Wolken: gleich regnet es",
      "right": "going to-Future"
     },
     {
@@ -63,7 +63,7 @@
      "right": "Zweck (damit)"
     },
     {
-     "left": "while",
+     "left": "while I was cooking",
      "right": "Gleichzeitigkeit (während)"
     },
     {
@@ -116,7 +116,7 @@
      "right": "Past Perfect (Inversion)"
     },
     {
-     "left": "since I got up (still going)",
+     "left": "so far this week",
      "right": "Present Perfect"
     },
     {
@@ -134,6 +134,76 @@
     {
      "left": "as soon as he arrives, I …",
      "right": "Simple Present + will"
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: Beispielsatz → Zeit (Klasse 6)",
+   "pairs": [
+    {
+     "left": "On Mondays I play chess.",
+     "right": "Simple Present"
+    },
+    {
+     "left": "Look, Dad is cooking!",
+     "right": "Present Progressive"
+    },
+    {
+     "left": "We moved house last May.",
+     "right": "Simple Past"
+    },
+    {
+     "left": "I have never tried sushi.",
+     "right": "Present Perfect"
+    },
+    {
+     "left": "I'm going to visit Gran on Sunday.",
+     "right": "going to-Future"
+    },
+    {
+     "left": "I'm sure you'll like it.",
+     "right": "will-Future"
+    },
+    {
+     "left": "At eight I was having breakfast.",
+     "right": "Past Progressive"
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Verknüpfer im Essay",
+   "pairs": [
+    {
+     "left": "furthermore",
+     "right": "etwas hinzufügen"
+    },
+    {
+     "left": "consequently",
+     "right": "eine Folge nennen"
+    },
+    {
+     "left": "nevertheless",
+     "right": "trotz des Gesagten widersprechen"
+    },
+    {
+     "left": "for instance",
+     "right": "ein Beispiel geben"
+    },
+    {
+     "left": "in other words",
+     "right": "etwas anders sagen"
+    },
+    {
+     "left": "to sum up",
+     "right": "zusammenfassen"
+    },
+    {
+     "left": "admittedly",
+     "right": "einen Einwand zugeben"
+    },
+    {
+     "left": "above all",
+     "right": "das Wichtigste betonen"
     }
    ]
   }

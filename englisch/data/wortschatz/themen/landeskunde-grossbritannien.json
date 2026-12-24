@@ -33,9 +33,9 @@
    "example": "London has a [population] of about nine million."
   },
   {
-   "en": "capital city",
-   "de": "Hauptstadt",
-   "example": "Cardiff is the [capital city] of Wales."
+   "en": "the Tower of London",
+   "de": "der Tower von London",
+   "example": "The Crown Jewels are kept in [the Tower of London]."
   },
   {
    "en": "currency",
@@ -43,9 +43,9 @@
    "example": "The British [currency] is the pound."
   },
   {
-   "en": "tradition",
-   "de": "Tradition",
-   "example": "Drinking tea is an old British [tradition]."
+   "en": "bagpipes",
+   "de": "Dudelsack",
+   "example": "In Scotland you can often hear someone playing the [bagpipes]."
   },
   {
    "en": "to queue",
@@ -54,7 +54,7 @@
   },
   {
    "en": "pub",
-   "de": "Kneipe/Wirtshaus",
+   "de": "Kneipe, Wirtshaus",
    "example": "We had fish and chips in a traditional [pub]."
   },
   {
@@ -63,9 +63,9 @@
    "example": "Big Ben is a famous London [landmark]."
   },
   {
-   "en": "underground/tube",
-   "de": "U-Bahn (London)",
-   "example": "We took the [tube] to Oxford Circus."
+   "en": "the Tube",
+   "de": "die Londoner U-Bahn",
+   "example": "In London, people call the underground [the Tube]."
   },
   {
    "en": "afternoon tea",
@@ -100,7 +100,8 @@
   {
    "en": "neighbouring country",
    "de": "Nachbarland",
-   "example": "Ireland is Britain's [neighbouring country]."
+   "example": "France is a [neighbouring country] of Germany.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "Northern Ireland",
@@ -108,9 +109,9 @@
    "example": "Belfast is the capital of [Northern Ireland]."
   },
   {
-   "en": "the Queen / the King",
-   "de": "die Königin / der König",
-   "example": "[The King] lives in Buckingham Palace."
+   "en": "palace",
+   "de": "Palast",
+   "example": "The King's official home in London is Buckingham [Palace]."
   },
   {
    "en": "royal family",
@@ -118,14 +119,14 @@
    "example": "Many tourists are interested in the [royal family]."
   },
   {
-   "en": "double-decker",
-   "de": "Doppeldeckerbus",
-   "example": "London is famous for its red [double-deckers]."
+   "en": "kilt",
+   "de": "Kilt, Schottenrock",
+   "example": "At Scottish weddings, many men wear a [kilt]."
   },
   {
-   "en": "the Underground / the Tube",
-   "de": "Londoner U-Bahn",
-   "example": "We took [the Tube] to Oxford Circus."
+   "en": "the Houses of Parliament",
+   "de": "das Parlamentsgebäude in London (wörtlich: die „Häuser“ …)",
+   "example": "Big Ben is the bell in the clock tower of [the Houses of Parliament]."
   },
   {
    "en": "pound",
@@ -156,6 +157,41 @@
    "en": "multicultural",
    "de": "multikulturell",
    "example": "London is a very [multicultural] city."
+  },
+  {
+   "en": "the Union Jack",
+   "de": "die britische Flagge",
+   "example": "[The Union Jack] is red, white and blue."
+  },
+  {
+   "en": "the Channel Tunnel",
+   "de": "der Tunnel unter dem Ärmelkanal",
+   "example": "You can travel from England to France by train through [the Channel Tunnel]."
+  },
+  {
+   "en": "loch",
+   "de": "See (in Schottland)",
+   "example": "People say there is a monster in [Loch] Ness."
+  },
+  {
+   "en": "Welsh",
+   "de": "walisisch; Walisisch",
+   "example": "In Wales, many road signs are in English and [Welsh]."
+  },
+  {
+   "en": "guard",
+   "de": "Wache, Wachposten",
+   "example": "The [guards] outside the palace wear red coats in summer."
+  },
+  {
+   "en": "full English breakfast",
+   "de": "großes englisches Frühstück (wörtlich: ein „volles“)",
+   "example": "A [full English breakfast] includes eggs, bacon and sausages."
+  },
+  {
+   "en": "coin",
+   "de": "Münze",
+   "example": "I found a one-pound [coin] in my pocket."
   }
  ]
 }

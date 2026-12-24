@@ -1,7 +1,7 @@
 {
  "title": "Lange Sätze mit Linking Words",
  "type": "dictation",
- "instruction": "Achte auf Kommas nach However, Although-Sätzen und Einleitungen.",
+ "instruction": "Kommas zählen nicht als Fehler – schau in der Lösung aber, wo sie stehen: nach However, nach Einleitungen und nach dem Although-Satz.",
  "grade": 8,
  "sets": [
   {
@@ -46,7 +46,7 @@
      "text": "She practised every day, which is why she won."
     },
     {
-     "text": "Because of the storm, the flight was cancelled."
+     "text": "Because of the storm, the flight was delayed."
     }
    ]
   },

@@ -14,7 +14,7 @@
   },
   {
    "en": "jealous",
-   "de": "eifersüchtig",
+   "de": "eifersüchtig, neidisch",
    "example": "He was [jealous] of his friend's new bike."
   },
   {
@@ -64,7 +64,7 @@
   },
   {
    "en": "anxious",
-   "de": "ängstlich, besorgt",
+   "de": "ängstlich besorgt (verwandt mit „anxiety“), beklommen",
    "example": "She felt [anxious] before the exam."
   },
   {
@@ -78,9 +78,9 @@
    "example": "We were [disappointed] that the trip was cancelled."
   },
   {
-   "en": "to trust someone",
-   "de": "jemandem vertrauen",
-   "example": "You can [trust] me — I won't tell anyone."
+   "en": "annoyed",
+   "de": "verärgert, genervt",
+   "example": "I was [annoyed] because my sister had taken my charger again."
   },
   {
    "en": "to argue",
@@ -88,14 +88,14 @@
    "example": "My brother and I often [argue] about the TV."
   },
   {
-   "en": "to apologize",
-   "de": "sich entschuldigen",
-   "example": "You should [apologize] to your sister."
+   "en": "furious",
+   "de": "wütend, außer sich",
+   "example": "Dad was [furious] when he saw the broken window."
   },
   {
-   "en": "to forgive",
-   "de": "vergeben, verzeihen",
-   "example": "Can you ever [forgive] me?"
+   "en": "upset",
+   "de": "bestürzt, mitgenommen",
+   "example": "She was very [upset] when her dog died."
   },
   {
    "en": "mood",
@@ -110,17 +110,103 @@
   {
    "en": "moody",
    "de": "launisch",
-   "example": "Teenagers are sometimes [moody]."
+   "example": "He's so [moody]: happy one minute and angry the next."
   },
   {
    "en": "to cheer up",
-   "de": "aufheitern",
-   "example": "Let's [cheer her up]."
+   "de": "bessere Laune bekommen; aufmuntern",
+   "example": "[Cheer up]! The holidays start tomorrow."
   },
   {
    "en": "to calm down",
    "de": "sich beruhigen",
    "example": "Take a deep breath and [calm down]."
+  },
+  {
+   "en": "worried",
+   "de": "besorgt, beunruhigt",
+   "example": "Mum gets [worried] if I don't come home on time."
+  },
+  {
+   "en": "nervous",
+   "de": "nervös",
+   "example": "I always feel [nervous] before I have to give a talk."
+  },
+  {
+   "en": "grateful",
+   "de": "dankbar",
+   "example": "I'm really [grateful] for your help."
+  },
+  {
+   "en": "excited",
+   "de": "aufgeregt, voller Vorfreude",
+   "example": "The children are so [excited] about the trip that they can't sleep."
+  },
+  {
+   "en": "lonely",
+   "de": "einsam",
+   "example": "He felt [lonely] in the new town because he didn't know anyone."
+  },
+  {
+   "en": "guilty conscience",
+   "de": "schlechtes Gewissen (wörtlich: „schuldiges“)",
+   "example": "I had a [guilty conscience] because I had forgotten her birthday."
+  },
+  {
+   "en": "to lose your temper",
+   "de": "die Beherrschung verlieren",
+   "example": "Try not to shout and [lose your temper]."
+  },
+  {
+   "en": "to feel like",
+   "de": "Lust haben auf",
+   "example": "I don't [feel like] going out tonight – I'm too tired.",
+   "hint": "Wendung mit „feel“"
+  },
+  {
+   "en": "to get on someone's nerves",
+   "de": "jemandem auf die Nerven gehen",
+   "example": "I hate sitting next to him at lunch: his loud chewing really [gets on my nerves]."
+  },
+  {
+   "en": "cheerful",
+   "de": "fröhlich, gut gelaunt",
+   "example": "Our neighbour is always [cheerful] and has a smile for everyone."
+  },
+  {
+   "en": "ambitious",
+   "de": "ehrgeizig",
+   "example": "She's very [ambitious] and wants to be a top lawyer."
+  },
+  {
+   "en": "arrogant",
+   "de": "überheblich",
+   "example": "He's so [arrogant] that he thinks nobody is as clever as him."
+  },
+  {
+   "en": "modest",
+   "de": "bescheiden",
+   "example": "She's too [modest] to tell you that she won first prize."
+  },
+  {
+   "en": "sensitive",
+   "de": "empfindsam, feinfühlig",
+   "example": "He's very [sensitive] and notices immediately when someone is sad."
+  },
+  {
+   "en": "sensible",
+   "de": "vernünftig",
+   "example": "Taking a coat was very [sensible] – it's freezing now."
+  },
+  {
+   "en": "easy-going",
+   "de": "unkompliziert (darin steckt „easy“), locker",
+   "example": "Our teacher is [easy-going] and doesn't get angry about small things."
+  },
+  {
+   "en": "determined",
+   "de": "entschlossen",
+   "example": "She's [determined] to finish the race, even if it takes all day."
   }
  ]
 }

@@ -10,32 +10,51 @@
      "task": "I want to become a present for my birthday.",
      "answers": [
       "I want to get a present for my birthday.",
-      "I want to receive a present for my birthday."
+      "I want to receive a present for my birthday.",
+      "I want to have a present for my birthday.",
+      "I want a present for my birthday.",
+      "I would like to get a present for my birthday."
      ]
     },
     {
      "task": "Be careful, this mushroom contains gift!",
      "answers": [
-      "Be careful, this mushroom contains poison!"
+      "Be careful, this mushroom contains poison!",
+      "Be careful, this mushroom is poisonous!"
      ]
     },
     {
      "task": "My chef gave me the day off.",
      "answers": [
-      "My boss gave me the day off."
+      "My boss gave me the day off.",
+      "My manager gave me the day off."
      ]
     },
     {
-     "task": "Also, I am going to the cinema tonight.",
+     "task": "It was raining, also we stayed at home.",
      "answers": [
-      "So, I am going to the cinema tonight."
+      "It was raining, so we stayed at home.",
+      "It was raining, so we stayed home.",
+      "It was raining, and so we stayed at home.",
+      "It was raining, and therefore we stayed at home.",
+      "It was raining, therefore we stayed at home.",
+      "As it was raining, we stayed at home.",
+      "Because it was raining, we stayed at home."
      ]
     },
     {
-     "task": "She is a very sympathetic person, she is always so nice.",
+     "task": "She is a very sympathetic person – everyone enjoys her company.",
      "answers": [
-      "She is a very likeable person, she is always so nice.",
-      "She is a very nice person, she is always so nice."
+      "She is a very likeable person – everyone enjoys her company.",
+      "She is a very nice person – everyone enjoys her company.",
+      "She is a very pleasant person – everyone enjoys her company.",
+      "She is a very friendly person – everyone enjoys her company.",
+      "She is a very lovely person – everyone enjoys her company.",
+      "She is a very likeable person - everyone enjoys her company.",
+      "She is a very nice person - everyone enjoys her company.",
+      "She is a very pleasant person - everyone enjoys her company.",
+      "She is a very friendly person - everyone enjoys her company.",
+      "She is a very lovely person - everyone enjoys her company."
      ]
     },
     {
@@ -50,41 +69,46 @@
    "title": "Satz für Satz",
    "items": [
     {
-     "task": "I become a present for my birthday.",
+     "task": "When did you become my message?",
      "answers": [
-      "I get a present for my birthday.",
-      "I receive a present for my birthday."
+      "When did you get my message?",
+      "When did you receive my message?"
      ]
     },
     {
-     "task": "Be careful, this mushroom contains gift.",
+     "task": "The brand destroyed the old barn.",
      "answers": [
-      "Be careful, this mushroom contains poison."
+      "The fire destroyed the old barn.",
+      "The blaze destroyed the old barn."
      ]
     },
     {
-     "task": "My chef is very strict.",
+     "task": "She keeps her old coins in a dose.",
      "answers": [
-      "My boss is very strict."
+      "She keeps her old coins in a tin.",
+      "She keeps her old coins in a can.",
+      "She keeps her old coins in a box.",
+      "She keeps her old coins in a jar."
      ]
     },
     {
-     "task": "She is a very sympathetic person, everyone likes her.",
+     "task": "An eagle rolled itself into a ball in our garden.",
      "answers": [
-      "She is a very likeable person, everyone likes her.",
-      "She is a very nice person, everyone likes her."
+      "A hedgehog rolled itself into a ball in our garden."
      ]
     },
     {
      "task": "This is an actual topic in the news.",
      "answers": [
-      "This is a current topic in the news."
+      "This is a current topic in the news.",
+      "This is a topical subject in the news.",
+      "This is a topical issue in the news."
      ]
     },
     {
-     "task": "He wore a blue rock to school.",
+     "task": "You need this formular to calculate the area of a circle.",
      "answers": [
-      "He wore a blue skirt to school."
+      "You need this formula to calculate the area of a circle."
      ]
     }
    ]
@@ -99,13 +123,18 @@
       "I might call you tomorrow.",
       "I may call you tomorrow.",
       "Maybe I will call you tomorrow.",
-      "I will possibly call you tomorrow."
+      "I will possibly call you tomorrow.",
+      "I will perhaps call you tomorrow.",
+      "Perhaps I will call you tomorrow.",
+      "I will call you tomorrow, maybe."
      ]
     },
     {
      "task": "We went to the warehouse to buy new clothes.",
      "answers": [
-      "We went to the department store to buy new clothes."
+      "We went to the department store to buy new clothes.",
+      "We went to the shop to buy new clothes.",
+      "We went to the clothes shop to buy new clothes."
      ]
     },
     {
@@ -118,7 +147,9 @@
     {
      "task": "I must control my homework before school.",
      "answers": [
-      "I must check my homework before school."
+      "I must check my homework before school.",
+      "I must look over my homework before school.",
+      "I must go over my homework before school."
      ]
     },
     {
@@ -136,7 +167,8 @@
      "task": "I will become a new bike for my birthday.",
      "answers": [
       "I will get a new bike for my birthday.",
-      "I will receive a new bike for my birthday."
+      "I will receive a new bike for my birthday.",
+      "I will have a new bike for my birthday."
      ]
     },
     {
@@ -144,14 +176,19 @@
      "answers": [
       "Can you send me a message on my mobile?",
       "Can you send me a message on my mobile phone?",
-      "Can you send me a message on my phone?"
+      "Can you send me a message on my phone?",
+      "Can you send me a message on my cell phone?",
+      "Can you send a message to my mobile?"
      ]
     },
     {
      "task": "My little sister is a very brave girl – she always does what Mum says.",
      "answers": [
       "My little sister is a very good girl – she always does what Mum says.",
-      "My little sister is a very well-behaved girl – she always does what Mum says."
+      "My little sister is a very well-behaved girl – she always does what Mum says.",
+      "My little sister is a very good girl - she always does what Mum says.",
+      "My little sister is a very well-behaved girl - she always does what Mum says.",
+      "My little sister is a very obedient girl – she always does what Mum says."
      ]
     },
     {
@@ -165,19 +202,27 @@
      "task": "I need a new hose – these jeans are too small.",
      "answers": [
       "I need new trousers – these jeans are too small.",
-      "I need a new pair of trousers – these jeans are too small."
+      "I need a new pair of trousers – these jeans are too small.",
+      "I need a new pair of jeans – these jeans are too small.",
+      "I need new trousers - these jeans are too small.",
+      "I need a new pair of trousers - these jeans are too small.",
+      "I need a new pair of jeans - these jeans are too small."
      ]
     },
     {
      "task": "Who do you live? – I live in Erfurt.",
      "answers": [
-      "Where do you live? – I live in Erfurt."
+      "Where do you live? – I live in Erfurt.",
+      "Where do you live? - I live in Erfurt."
      ]
     },
     {
      "task": "I will a new phone for Christmas.",
      "answers": [
-      "I want a new phone for Christmas."
+      "I want a new phone for Christmas.",
+      "I would like a new phone for Christmas.",
+      "I will get a new phone for Christmas.",
+      "I'd like a new phone for Christmas."
      ]
     },
     {
@@ -195,7 +240,10 @@
     {
      "task": "Put your books into your map.",
      "answers": [
-      "Put your books into your folder."
+      "Put your books into your folder.",
+      "Put your books into your bag.",
+      "Put your books into your school bag.",
+      "Put your books into your schoolbag."
      ]
     },
     {
@@ -208,7 +256,8 @@
     {
      "task": "Mum hung the pictures on the wand.",
      "answers": [
-      "Mum hung the pictures on the wall."
+      "Mum hung the pictures on the wall.",
+      "Mum hung the pictures on the walls."
      ]
     }
    ]
@@ -220,14 +269,19 @@
      "task": "This film is really nervous – I want to watch something else.",
      "answers": [
       "This film is really annoying – I want to watch something else.",
-      "This film is really annoying - I want to watch something else."
+      "This film is really annoying - I want to watch something else.",
+      "This film is really irritating – I want to watch something else.",
+      "This film really gets on my nerves – I want to watch something else.",
+      "This film is really irritating - I want to watch something else.",
+      "This film really gets on my nerves - I want to watch something else."
      ]
     },
     {
      "task": "After school I want to study at a high school in Berlin.",
      "answers": [
       "After school I want to study at a university in Berlin.",
-      "After school I want to study at university in Berlin."
+      "After school I want to study at university in Berlin.",
+      "After school I want to study at a college in Berlin."
      ]
     },
     {
@@ -254,7 +308,9 @@
      "task": "Look at this build – I painted it myself.",
      "answers": [
       "Look at this picture – I painted it myself.",
-      "Look at this picture - I painted it myself."
+      "Look at this picture - I painted it myself.",
+      "Look at this painting – I painted it myself.",
+      "Look at this painting - I painted it myself."
      ]
     }
    ]
@@ -267,7 +323,14 @@
      "answers": [
       "We will possibly go to the beach tomorrow – it depends on the weather.",
       "We will perhaps go to the beach tomorrow – it depends on the weather.",
-      "We will maybe go to the beach tomorrow – it depends on the weather."
+      "We will maybe go to the beach tomorrow – it depends on the weather.",
+      "We may go to the beach tomorrow – it depends on the weather.",
+      "We might go to the beach tomorrow – it depends on the weather.",
+      "We will possibly go to the beach tomorrow - it depends on the weather.",
+      "We will perhaps go to the beach tomorrow - it depends on the weather.",
+      "We will maybe go to the beach tomorrow - it depends on the weather.",
+      "We may go to the beach tomorrow - it depends on the weather.",
+      "We might go to the beach tomorrow - it depends on the weather."
      ]
     },
     {
@@ -281,19 +344,31 @@
      "task": "My new teacher is very sympathetic – everybody likes her.",
      "answers": [
       "My new teacher is very nice – everybody likes her.",
-      "My new teacher is very likeable – everybody likes her."
+      "My new teacher is very likeable – everybody likes her.",
+      "My new teacher is very friendly – everybody likes her.",
+      "My new teacher is very pleasant – everybody likes her.",
+      "My new teacher is very lovely – everybody likes her.",
+      "My new teacher is very nice - everybody likes her.",
+      "My new teacher is very likeable - everybody likes her.",
+      "My new teacher is very friendly - everybody likes her.",
+      "My new teacher is very pleasant - everybody likes her.",
+      "My new teacher is very lovely - everybody likes her."
      ]
     },
     {
      "task": "Tom is very sensible – he cries at every sad film.",
      "answers": [
-      "Tom is very sensitive – he cries at every sad film."
+      "Tom is very sensitive – he cries at every sad film.",
+      "Tom is very emotional – he cries at every sad film.",
+      "Tom is very sensitive - he cries at every sad film.",
+      "Tom is very emotional - he cries at every sad film."
      ]
     },
     {
      "task": "I want to spend some money to the animal shelter.",
      "answers": [
-      "I want to donate some money to the animal shelter."
+      "I want to donate some money to the animal shelter.",
+      "I want to give some money to the animal shelter."
      ]
     },
     {
@@ -336,14 +411,18 @@
      "task": "We stayed in a nice pension near the beach.",
      "answers": [
       "We stayed in a nice guesthouse near the beach.",
-      "We stayed in a nice B&B near the beach."
+      "We stayed in a nice B&B near the beach.",
+      "We stayed in a nice bed and breakfast near the beach.",
+      "We stayed in a nice hotel near the beach.",
+      "We stayed in a nice guest house near the beach."
      ]
     },
     {
      "task": "The teacher wrote a long critic of my essay.",
      "answers": [
       "The teacher wrote a long criticism of my essay.",
-      "The teacher wrote a long review of my essay."
+      "The teacher wrote a long review of my essay.",
+      "The teacher wrote a long critique of my essay."
      ]
     },
     {
@@ -363,27 +442,33 @@
       "The staff of the hotel was very friendly.",
       "The staff of the hotel were very friendly.",
       "The hotel staff was very friendly.",
-      "The hotel staff were very friendly."
+      "The hotel staff were very friendly.",
+      "The employees of the hotel were very friendly.",
+      "The hotel employees were very friendly."
      ]
     },
     {
-     "task": "Her summary was short and pregnant.",
+     "task": "Her summary was clear and pregnant.",
      "answers": [
-      "Her summary was short and concise.",
-      "Her summary was short and to the point."
+      "Her summary was clear and concise.",
+      "Her summary was clear and succinct.",
+      "Her summary was clear and to the point."
      ]
     },
     {
      "task": "Let's meet in a nice local in the old town.",
      "answers": [
       "Let's meet in a nice pub in the old town.",
-      "Let's meet in a nice restaurant in the old town."
+      "Let's meet in a nice restaurant in the old town.",
+      "Let's meet in a nice café in the old town.",
+      "Let's meet in a nice bar in the old town."
      ]
     },
     {
      "task": "The police finally caught the murder.",
      "answers": [
-      "The police finally caught the murderer."
+      "The police finally caught the murderer.",
+      "The police finally caught the killer."
      ]
     },
     {
@@ -396,7 +481,9 @@
     {
      "task": "The supermarket has a special action on apples this week.",
      "answers": [
-      "The supermarket has a special offer on apples this week."
+      "The supermarket has a special offer on apples this week.",
+      "The supermarket has a special deal on apples this week.",
+      "The supermarket has a special promotion on apples this week."
      ]
     },
     {
@@ -424,7 +511,9 @@
       "The head teacher of our school gave a speech.",
       "The headteacher of our school gave a speech.",
       "The principal of our school gave a speech.",
-      "The head of our school gave a speech."
+      "The head of our school gave a speech.",
+      "The headmaster of our school gave a speech.",
+      "The headmistress of our school gave a speech."
      ]
     },
     {
@@ -443,20 +532,26 @@
      "task": "My father works for a big car concern.",
      "answers": [
       "My father works for a big car company.",
-      "My father works for a big car corporation."
+      "My father works for a big car corporation.",
+      "My father works for a big car firm.",
+      "My father works for a big car manufacturer.",
+      "My father works for a big car group."
      ]
     },
     {
      "task": "The teacher controlled our homework.",
      "answers": [
-      "The teacher checked our homework."
+      "The teacher checked our homework.",
+      "The teacher corrected our homework.",
+      "The teacher marked our homework."
      ]
     },
     {
      "task": "Put the pan on the herd.",
      "answers": [
       "Put the pan on the cooker.",
-      "Put the pan on the stove."
+      "Put the pan on the stove.",
+      "Put the pan on the hob."
      ]
     }
    ]
@@ -465,16 +560,20 @@
    "title": "Profi (Sätze)",
    "items": [
     {
-     "task": "She is very engaged in environmental projects.",
+     "task": "My cousin wants to make a stage at a publishing house.",
      "answers": [
-      "She is very committed to environmental projects.",
-      "She is very dedicated to environmental projects."
+      "My cousin wants to do an internship at a publishing house.",
+      "My cousin wants to do a work placement at a publishing house.",
+      "My cousin wants to do a placement at a publishing house.",
+      "My cousin wants to do work experience at a publishing house."
      ]
     },
     {
      "task": "Our teacher was very consequent – she never let anyone break the rules.",
      "answers": [
-      "Our teacher was very consistent – she never let anyone break the rules."
+      "Our teacher was very consistent – she never let anyone break the rules.",
+      "Our teacher was very consistent - she never let anyone break the rules.",
+      "Our teacher was very strict – she never let anyone break the rules."
      ]
     },
     {
@@ -494,28 +593,39 @@
      "task": "My uncle is an undertaker – he owns three software companies.",
      "answers": [
       "My uncle is an entrepreneur – he owns three software companies.",
-      "My uncle is a businessman – he owns three software companies."
+      "My uncle is a businessman – he owns three software companies.",
+      "My uncle is an entrepreneur - he owns three software companies.",
+      "My uncle is a businessman - he owns three software companies."
      ]
     },
     {
      "task": "The lecture for our English class is a short novel.",
      "answers": [
       "The reading for our English class is a short novel.",
-      "The reading material for our English class is a short novel."
+      "The reading material for our English class is a short novel.",
+      "The set text for our English class is a short novel."
      ]
     },
     {
      "task": "I have no lust to go out tonight.",
      "answers": [
       "I don't feel like going out tonight.",
-      "I do not feel like going out tonight."
+      "I do not feel like going out tonight.",
+      "I have no desire to go out tonight.",
+      "I don't want to go out tonight."
      ]
     },
     {
      "task": "This company is very serious – you can trust it.",
      "answers": [
       "This company is very reputable – you can trust it.",
-      "This company is very respectable – you can trust it."
+      "This company is very respectable – you can trust it.",
+      "This company is very trustworthy – you can trust it.",
+      "This company is very reliable – you can trust it.",
+      "This company is very reputable - you can trust it.",
+      "This company is very respectable - you can trust it.",
+      "This company is very trustworthy - you can trust it.",
+      "This company is very reliable - you can trust it."
      ]
     },
     {
@@ -529,7 +639,8 @@
      "task": "I am working in home office today.",
      "answers": [
       "I am working from home today.",
-      "I'm working from home today."
+      "I'm working from home today.",
+      "I work from home today."
      ]
     },
     {
@@ -559,27 +670,37 @@
     {
      "task": "The Green fraction voted against the law.",
      "answers": [
-      "The Green parliamentary group voted against the law."
+      "The Green parliamentary group voted against the law.",
+      "The Green parliamentary party voted against the law.",
+      "The Greens voted against the law."
      ]
     },
     {
      "task": "My uncle has a spleen – he collects old train tickets.",
      "answers": [
       "My uncle has a quirk – he collects old train tickets.",
-      "My uncle has an obsession – he collects old train tickets."
+      "My uncle has an obsession – he collects old train tickets.",
+      "My uncle has a strange habit – he collects old train tickets.",
+      "My uncle has a quirk - he collects old train tickets.",
+      "My uncle has an obsession - he collects old train tickets.",
+      "My uncle has a strange habit - he collects old train tickets.",
+      "My uncle has an odd habit – he collects old train tickets."
      ]
     },
     {
      "task": "She finished her promotion in chemistry last year.",
      "answers": [
       "She finished her doctorate in chemistry last year.",
-      "She finished her PhD in chemistry last year."
+      "She finished her PhD in chemistry last year.",
+      "She finished her doctoral degree in chemistry last year."
      ]
     },
     {
      "task": "The band has a probe every Friday.",
      "answers": [
-      "The band has a rehearsal every Friday."
+      "The band has a rehearsal every Friday.",
+      "The band has a practice every Friday.",
+      "The band has band practice every Friday."
      ]
     },
     {
@@ -591,13 +712,15 @@
     {
      "task": "'Yes we can' was a famous election parole.",
      "answers": [
-      "'Yes we can' was a famous election slogan."
+      "'Yes we can' was a famous election slogan.",
+      "'Yes we can' was a famous election motto."
      ]
     },
     {
      "task": "At midnight we drank a glass of sect.",
      "answers": [
-      "At midnight we drank a glass of sparkling wine."
+      "At midnight we drank a glass of sparkling wine.",
+      "At midnight we drank a glass of champagne."
      ]
     }
    ]
@@ -614,13 +737,15 @@
     {
      "task": "After work I go to the fitness studio.",
      "answers": [
-      "After work I go to the gym."
+      "After work I go to the gym.",
+      "After work I go to the fitness centre.",
+      "After work I go to a gym."
      ]
     },
     {
-     "task": "I bought a new notebook with a fast processor.",
+     "task": "The teacher switched on the beamer.",
      "answers": [
-      "I bought a new laptop with a fast processor."
+      "The teacher switched on the projector."
      ]
     },
     {

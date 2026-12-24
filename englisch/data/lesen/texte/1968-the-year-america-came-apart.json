@@ -1,7 +1,7 @@
 {
  "title": "1968 – The Year America Came Apart",
  "grade": 11,
- "text": "For many Americans, 1968 felt like the year the country was falling apart. In just twelve months, two of its most admired leaders were murdered, cities burned, students occupied universities and the war in Vietnam turned into a nightmare that was shown every evening on television.\n\nThe year began with a shock. On 30 January, during the Vietnamese New Year festival of Tet, North Vietnamese and Viet Cong troops attacked more than a hundred cities and towns in South Vietnam. Militarily, the American and South Vietnamese forces won the battle. But the images of fighting even inside the US embassy in Saigon destroyed the government's claim that the war was almost won. When the respected news anchor Walter Cronkite told his viewers that the war would probably end in a stalemate, President Lyndon B. Johnson is said to have remarked: \"If I've lost Cronkite, I've lost middle America.\" At the end of March, Johnson announced that he would not run for re-election.\n\nBy then, more than half a million American soldiers were in Vietnam, many of them young men who had been drafted against their will. Black Americans and poor whites were more likely to be sent to the front than college students, who could often postpone their military service. Anti-war protests spread across the country.\n\nOn 4 April, Martin Luther King was shot dead on a motel balcony in Memphis, Tennessee. King had led the civil rights movement for more than a decade. His non-violent campaigns had helped to achieve the Civil Rights Act of 1964, which banned discrimination in public places and at work, and the Voting Rights Act of 1965. In the days after his death, riots broke out in more than a hundred cities. Only two months later, Senator Robert Kennedy, the brother of the murdered President John F. Kennedy and a hope of many young and Black voters, was shot in Los Angeles.\n\nIn August, as the Democratic Party met in Chicago, police beat anti-war demonstrators in front of television cameras while the crowd chanted, \"The whole world is watching.\" In November, Republican Richard Nixon won the presidential election with the promise to restore \"law and order\".\n\nYet 1968 was not only a year of violence. At the Olympic Games in Mexico City, the sprinters Tommie Smith and John Carlos raised their fists on the winners' podium in protest against racism. And on Christmas Eve, the astronauts of Apollo 8 became the first humans to orbit the Moon. Their photograph \"Earthrise\", showing the blue planet rising over the lunar horizon, became one of the most famous images ever taken – a reminder, in a year of division, that all humans share one small world.",
+ "text": "For many Americans, 1968 felt like the year the country was falling apart. In just twelve months, two of its most admired leaders were murdered, cities burned, students occupied universities and the war in Vietnam turned into a nightmare that was shown every evening on television.\n\nThe year began with a shock. On 30 January, during the Vietnamese New Year festival of Tet, North Vietnamese and Viet Cong troops attacked more than a hundred cities and towns in South Vietnam. Militarily, the American and South Vietnamese forces won the battle. But the images of fighting even inside the US embassy in Saigon destroyed the government's claim that the war was almost won. When the respected news anchor Walter Cronkite told his viewers that the war was stuck in a stalemate, President Lyndon B. Johnson is said to have remarked: \"If I've lost Cronkite, I've lost middle America.\" At the end of March, Johnson announced that he would not run for re-election.\n\nBy then, more than half a million American soldiers were in Vietnam, many of them young men who had been drafted against their will. Black Americans and poor whites were more likely to be sent to the front than college students, who could often postpone their military service. Anti-war protests spread across the country.\n\nOn 4 April, Martin Luther King was shot dead on a motel balcony in Memphis, Tennessee. King had led the civil rights movement for more than a decade. His non-violent campaigns had helped to achieve the Civil Rights Act of 1964, which banned discrimination in public places and at work, and the Voting Rights Act of 1965. In the days after his death, riots broke out in more than a hundred cities. Only two months later, Senator Robert Kennedy, the brother of the murdered President John F. Kennedy and a hope of many young and Black voters, was shot in Los Angeles.\n\nIn August, as the Democratic Party met in Chicago, police beat anti-war demonstrators in front of television cameras while the crowd chanted, \"The whole world is watching.\" In November, Republican Richard Nixon won the presidential election with the promise to restore \"law and order\".\n\nYet 1968 was not only a year of violence. At the Olympic Games in Mexico City, the sprinters Tommie Smith and John Carlos raised their fists on the winners' podium in protest against racism. And on Christmas Eve, the astronauts of Apollo 8 became the first humans to orbit the Moon. Their photograph \"Earthrise\", showing the blue planet rising over the lunar horizon, became one of the most famous images ever taken – a reminder, in a year of division, that all humans share one small world.",
  "questions": [
   {
    "question": "Why was the Tet Offensive a turning point although the US won militarily?",
@@ -52,6 +52,36 @@
     "To show that 1968 was actually a boring year"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "In the first paragraph, what does the phrase 'turned into a nightmare' suggest about the war?",
+   "options": [
+    "It was mostly fought at night, when nobody could see it",
+    "It only existed in the imagination of TV viewers",
+    "It had become horrifying and seemed impossible to end",
+    "It was about to be won, but at a very high price"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why did Johnson apparently think that losing Cronkite's support was so serious?",
+   "options": [
+    "Cronkite was trusted by many ordinary Americans",
+    "Cronkite was the leader of the anti-war protests",
+    "Cronkite was going to stand against him in the election",
+    "Cronkite owned most of the American television stations"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "How does the author balance the picture of 1968 in the last paragraph?",
+   "options": [
+    "By claiming that the violence was much less serious than people thought",
+    "By arguing that space travel solved the country's political problems",
+    "By showing that all Americans supported the two sprinters' gesture",
+    "By adding moments of protest against injustice and of shared wonder"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -118,6 +148,76 @@
   {
    "question": "Assess the role of television in 1968.",
    "sample": "Television brought the war into American living rooms and showed the violence in Chicago to the whole nation. It changed public opinion, as the example of Walter Cronkite shows, and made it harder for the government to control the story. At the same time, images of riots may have frightened many viewers and helped Nixon's \"law and order\" campaign. So television did not only inform people; it also influenced political decisions."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "murdered",
+   "de": "ermordet"
+  },
+  {
+   "en": "nightmare",
+   "de": "Albtraum"
+  },
+  {
+   "en": "troops",
+   "de": "Truppen"
+  },
+  {
+   "en": "stalemate",
+   "de": "Patt, festgefahrene Lage"
+  },
+  {
+   "en": "drafted",
+   "de": "(zum Wehrdienst) einberufen"
+  },
+  {
+   "en": "postpone",
+   "de": "verschieben, aufschieben"
+  },
+  {
+   "en": "protests",
+   "de": "Proteste"
+  },
+  {
+   "en": "discrimination",
+   "de": "Diskriminierung"
+  },
+  {
+   "en": "riots",
+   "de": "Unruhen, Krawalle"
+  },
+  {
+   "en": "election",
+   "de": "Wahl"
+  },
+  {
+   "en": "violence",
+   "de": "Gewalt"
+  },
+  {
+   "en": "racism",
+   "de": "Rassismus"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise what the text says about the Vietnam War and its effects on American society in 1968.",
+   "words": "ca. 150 Wörter",
+   "sample": "The text presents the Vietnam War as one of the main reasons why America seemed to be falling apart. In January, North Vietnamese and Viet Cong troops launched the Tet Offensive. Although the American side won the battle militarily, television pictures showed that the government had been wrong to claim that victory was near. The respected news anchor Walter Cronkite described the war as a stalemate, and at the end of March President Johnson announced that he would not run again.<br><br>The war also divided society. More than half a million soldiers were in Vietnam, many of whom had been drafted against their will. Black Americans and poor whites were more likely to be sent to fight than students. As a result, protests spread across the country, and in August police beat anti-war demonstrators in Chicago while cameras were filming."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author uses language and structure to present 1968 as a turbulent but not entirely hopeless year.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author frames the text as a movement from chaos towards a glimpse of hope. The title and the first sentence use the image of a country that 'came apart' or was 'falling apart', as if America were an object breaking into pieces. A list then follows: leaders 'were murdered, cities burned, students occupied universities'. The quick succession of short clauses makes the events seem to pile up and creates a sense of loss of control.<br><br>The main part is organised chronologically. Time markers such as 'The year began with a shock', 'At the end of March', 'On 4 April' and 'In November' lead the reader through the months, so that one crisis appears to follow another without a pause. Quotations like 'The whole world is watching' make the account vivid and underline the role of the media.<br><br>The word 'Yet' marks a clear turning point. The author now mentions the protest of two athletes and the flight of Apollo 8. The final image of the 'blue planet' contrasts with the burning cities, and the phrase 'one small world' opposes the idea of a nation that has come apart. The ending therefore invites readers to see beyond the divisions without denying them."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether major sporting events are the right place for political protest, taking the example of Tommie Smith and John Carlos as a starting point.",
+   "words": "ca. 200 Wörter",
+   "sample": "When Tommie Smith and John Carlos raised their fists on the podium in Mexico City, they used a sporting moment to protest against racism. Was this the right place?<br><br>Those who say no argue that sport should unite people of different countries and opinions. If every medal ceremony became a political stage, competitions might turn into conflicts, and athletes could be put under pressure to take sides. Some causes that athletes might promote could also be deeply offensive.<br><br>On the other hand, athletes are citizens, not machines. Major events attract a worldwide audience, so they offer people who are often ignored a rare chance to be heard. The protest of 1968 was silent and peaceful, and it drew attention to a real injustice in the athletes' own country. Moreover, sport is never completely free of politics: flags and national anthems are political symbols, too.<br><br>In my view, peaceful gestures against discrimination should be allowed, because human dignity is not a party programme. However, protest should not stop others from competing or insult them. Smith and Carlos met this standard, and their courage is remembered today with good reason."
   }
  ]
 }

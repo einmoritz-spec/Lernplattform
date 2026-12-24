@@ -1,0 +1,237 @@
+{
+ "thema": "sachunterricht/experimentieren",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Rollt es? Erst vermuten, dann probieren",
+   "kurz": "Vermuten, ausprobieren, vergleichen: Was rollt, was nicht, und was rollt in jeder Lage?",
+   "s": {
+    "titel": "Rollt es?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Ball, Klotz, Buch, Dose.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Vermute: Male einen Punkt.\nProbiere: Male ein Kreuz.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzcwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjM3MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjEwIiB5PSI0IiB3aWR0aD0iNzAwIiBoZWlnaHQ9IjM2MiIgcng9IjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIiAvPjxsaW5lIHgxPSIyNTAiIHkxPSI0IiB4Mj0iMjUwIiB5Mj0iMzY2IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0ODAiIHkxPSI0IiB4Mj0iNDgwIiB5Mj0iMzY2IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxMCIgeTE9IjY2IiB4Mj0iNzEwIiB5Mj0iNjYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjEwIiB5MT0iMTY2IiB4Mj0iNzEwIiB5Mj0iMTY2IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxMCIgeTE9IjI2NiIgeDI9IjcxMCIgeTI9IjI2NiIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIzNjUiIHk9IjQ2IiBmb250LXNpemU9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+cm9sbHQ8L3RleHQ+PHRleHQgeD0iNTk1IiB5PSI0NiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPnJvbGx0IG5pY2h0PC90ZXh0PjxjaXJjbGUgY3g9IjcwIiBjeT0iMTE2IiByPSIzMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIC8+PHBhdGggZD0iTTQwIDExNnEzMCAxNCA2MCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxwYXRoIGQ9Ik03MCA4NnEtMTYgMzAgMCA2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIxNzUiIHk9IjEyNiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPkJhbGw8L3RleHQ+PHJlY3QgeD0iMzgiIHk9IjE5NiIgd2lkdGg9IjUwIiBoZWlnaHQ9IjUwIiByeD0iMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIC8+PHBhdGggZD0iTTM4IDE5NmwxNCAtMTRoNTBsLTE0IDE0eiIgZmlsbD0iI2VlZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48cGF0aCBkPSJNODggMTk2bDE0IC0xNHY1MGwtMTQgMTR6IiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjx0ZXh0IHg9IjE3NSIgeT0iMjI2IiBmb250LXNpemU9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+S2xvdHo8L3RleHQ+PHBhdGggZD0iTTI0IDMyMmwzMCAtMjhoNjZsLTMwIDI4eiIgZmlsbD0iI2VlZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48cGF0aCBkPSJNMjQgMzIyaDY2djE2aC02NnoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PHBhdGggZD0iTTkwIDMyMmwzMCAtMjh2MTZsLTMwIDI4eiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjgiIHkxPSIzMzAiIHgyPSI4NiIgeTI9IjMzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIxODAiIHk9IjMyNiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPkJ1Y2g8L3RleHQ+PC9zdmc+",
+     "ratio": 0.5139,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzcwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjM3MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjEwIiB5PSI0IiB3aWR0aD0iNzAwIiBoZWlnaHQ9IjM2MiIgcng9IjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIiAvPjxsaW5lIHgxPSIyNTAiIHkxPSI0IiB4Mj0iMjUwIiB5Mj0iMzY2IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0ODAiIHkxPSI0IiB4Mj0iNDgwIiB5Mj0iMzY2IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxMCIgeTE9IjY2IiB4Mj0iNzEwIiB5Mj0iNjYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjEwIiB5MT0iMTY2IiB4Mj0iNzEwIiB5Mj0iMTY2IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxMCIgeTE9IjI2NiIgeDI9IjcxMCIgeTI9IjI2NiIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIzNjUiIHk9IjQ2IiBmb250LXNpemU9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+cm9sbHQ8L3RleHQ+PHRleHQgeD0iNTk1IiB5PSI0NiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPnJvbGx0IG5pY2h0PC90ZXh0PjxjaXJjbGUgY3g9IjcwIiBjeT0iMTE2IiByPSIzMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIC8+PHBhdGggZD0iTTQwIDExNnEzMCAxNCA2MCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxwYXRoIGQ9Ik03MCA4NnEtMTYgMzAgMCA2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIxNzUiIHk9IjEyNiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPkJhbGw8L3RleHQ+PHJlY3QgeD0iMzgiIHk9IjE5NiIgd2lkdGg9IjUwIiBoZWlnaHQ9IjUwIiByeD0iMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIC8+PHBhdGggZD0iTTM4IDE5NmwxNCAtMTRoNTBsLTE0IDE0eiIgZmlsbD0iI2VlZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48cGF0aCBkPSJNODggMTk2bDE0IC0xNHY1MGwtMTQgMTR6IiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjx0ZXh0IHg9IjE3NSIgeT0iMjI2IiBmb250LXNpemU9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+S2xvdHo8L3RleHQ+PHBhdGggZD0iTTI0IDMyMmwzMCAtMjhoNjZsLTMwIDI4eiIgZmlsbD0iI2VlZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48cGF0aCBkPSJNMjQgMzIyaDY2djE2aC02NnoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PHBhdGggZD0iTTkwIDMyMmwzMCAtMjh2MTZsLTMwIDI4eiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjgiIHkxPSIzMzAiIHgyPSI4NiIgeTI9IjMzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIxODAiIHk9IjMyNiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPkJ1Y2g8L3RleHQ+PGNpcmNsZSBjeD0iMzMwIiBjeT0iMTE2IiByPSI5IiBmaWxsPSIjYzAwIiBzdHJva2U9IiNjMDAiIHN0cm9rZS13aWR0aD0iMiIgLz48bGluZSB4MT0iMzg0IiB5MT0iMTAwIiB4Mj0iNDE2IiB5Mj0iMTMyIiBzdHJva2U9IiNjMDAiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzODQiIHkxPSIxMzIiIHgyPSI0MTYiIHkyPSIxMDAiIHN0cm9rZT0iI2MwMCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjYxNCIgeTE9IjIwMCIgeDI9IjY0NiIgeTI9IjIzMiIgc3Ryb2tlPSIjYzAwIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjE0IiB5MT0iMjMyIiB4Mj0iNjQ2IiB5Mj0iMjAwIiBzdHJva2U9IiNjMDAiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxjaXJjbGUgY3g9IjU2MCIgY3k9IjIxNiIgcj0iOSIgZmlsbD0iI2MwMCIgc3Ryb2tlPSIjYzAwIiBzdHJva2Utd2lkdGg9IjIiIC8+PGxpbmUgeDE9IjYxNCIgeTE9IjMwMCIgeDI9IjY0NiIgeTI9IjMzMiIgc3Ryb2tlPSIjYzAwIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjE0IiB5MT0iMzMyIiB4Mj0iNjQ2IiB5Mj0iMzAwIiBzdHJva2U9IiNjMDAiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxjaXJjbGUgY3g9IjU2MCIgY3k9IjMxNiIgcj0iOSIgZmlsbD0iI2MwMCIgc3Ryb2tlPSIjYzAwIiBzdHJva2Utd2lkdGg9IjIiIC8+PC9zdmc+",
+       "ratio": 0.5139
+      }
+     ]
+    },
+    {
+     "anw": "Schubse die Dose an. Wann rollt sie? Kreise ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMTkwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjE5MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjYwIiB5PSI2IiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjE3NiIgcng9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgLz48cmVjdCB4PSIzOTAiIHk9IjYiIHdpZHRoPSIyNzAiIGhlaWdodD0iMTc2IiByeD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjxwYXRoIGQ9Ik0xNzMgMzZ2MTEwYTQyIDE0IDAgMCAwIDg0IDB2LTExMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMjE1IiBjeT0iMzYiIHJ4PSI0MiIgcnk9IjE0IiBmaWxsPSIjZWVlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik00ODUgNTZoMTEwYTE2IDQyIDAgMCAxIDAgODRoLTExMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iNDg1IiBjeT0iOTgiIHJ4PSIxNiIgcnk9IjQyIiBmaWxsPSIjZWVlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjEwNSIgeT0iNDAiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzExMSIgPnN0ZWh0PC90ZXh0Pjx0ZXh0IHg9IjQzNSIgeT0iNDAiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzExMSIgPmxpZWd0PC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2639,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 120,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMTkwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjE5MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjYwIiB5PSI2IiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjE3NiIgcng9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgLz48cmVjdCB4PSIzOTAiIHk9IjYiIHdpZHRoPSIyNzAiIGhlaWdodD0iMTc2IiByeD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjxwYXRoIGQ9Ik0xNzMgMzZ2MTEwYTQyIDE0IDAgMCAwIDg0IDB2LTExMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMjE1IiBjeT0iMzYiIHJ4PSI0MiIgcnk9IjE0IiBmaWxsPSIjZWVlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik00ODUgNTZoMTEwYTE2IDQyIDAgMCAxIDAgODRoLTExMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iNDg1IiBjeT0iOTgiIHJ4PSIxNiIgcnk9IjQyIiBmaWxsPSIjZWVlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjEwNSIgeT0iNDAiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzExMSIgPnN0ZWh0PC90ZXh0Pjx0ZXh0IHg9IjQzNSIgeT0iNDAiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzExMSIgPmxpZWd0PC90ZXh0PjxyZWN0IHg9IjM4MCIgeT0iMCIgd2lkdGg9IjI5MCIgaGVpZ2h0PSIxODgiIHJ4PSI4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAwIiBzdHJva2Utd2lkdGg9IjYiIC8+PC9zdmc+",
+       "ratio": 0.2639
+      }
+     ]
+    },
+    {
+     "anw": "Was rollt immer, egal wie du es hinlegst? Male zwei Dinge.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMTgyIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjE4MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSI2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE3MCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgLz48cmVjdCB4PSIzODAiIHk9IjYiIHdpZHRoPSIzMjAiIGhlaWdodD0iMTcwIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjwvc3ZnPg==",
+     "ratio": 0.2528,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMTgyIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjE4MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSI2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE3MCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgLz48cmVjdCB4PSIzODAiIHk9IjYiIHdpZHRoPSIzMjAiIGhlaWdodD0iMTcwIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjxjaXJjbGUgY3g9IjE4MCIgY3k9IjkwIiByPSIzMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjYzAwIiBzdHJva2Utd2lkdGg9IjMiIC8+PHBhdGggZD0iTTE1MCA5MHEzMCAxNCA2MCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxwYXRoIGQ9Ik0xODAgNjBxLTE2IDMwIDAgNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGNpcmNsZSBjeD0iNTQwIiBjeT0iOTAiIHI9IjM2IiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDAiIHN0cm9rZS13aWR0aD0iNCIgLz48dGV4dCB4PSI1NDAiIHk9IjE2MiIgZm9udC1zaXplPSIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2MwMCIgPnp1bSBCZWlzcGllbDogTXVybWVsPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.2528
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Passt das Ergebnis zur Vermutung?",
+   "kurz": "Vermutung und Beobachtung trennen, Gegenbeispiele finden und begründen, warum ein einziges schon reicht.",
+   "s": {
+    "titel": "Passt das Ergebnis zur Vermutung?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Ben **vermutet**: „Alle schweren Dinge gehen unter. Alle leichten Dinge schwimmen.“ Dann probiert er es aus. Das **beobachtet** er:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Ding",
+       "wiegt",
+       "Ben sieht",
+       "Ding",
+       "wiegt",
+       "Ben sieht"
+      ],
+      [
+       "Holzscheit",
+       "500 g",
+       "schwimmt",
+       "Melone",
+       "2 kg",
+       "schwimmt"
+      ],
+      [
+       "Eisenkugel",
+       "400 g",
+       "geht unter",
+       "Nagel",
+       "5 g",
+       "geht unter"
+      ],
+      [
+       "Stein",
+       "300 g",
+       "geht unter",
+       "Korken",
+       "5 g",
+       "schwimmt"
+      ]
+     ],
+     "zl": 4,
+     "sp": 6,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Was ist was? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Satz",
+       "Vermutung",
+       "Beobachtung"
+      ],
+      [
+       "Die Eisenkugel geht unter.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Leichte Dinge schwimmen.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Die Melone schwimmt.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Schwere Dinge gehen unter.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 7,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "0, 36, 40",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Welche Dinge passen nicht zu Bens Vermutung? Schreibe sie auf. Erkläre bei einem, warum.",
+     "loesung": "Holzscheit, Melone, Nagel. Der Nagel ist leicht und geht trotzdem unter.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ben sagt: „Bei der Eisenkugel und beim Stein stimmt es. Also habe ich recht.“ Antworte ihm.",
+     "loesung": "Nein. „Alle“ heißt jedes Ding. Schon ein Ding, das nicht passt, zeigt: Die Vermutung stimmt so nicht.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

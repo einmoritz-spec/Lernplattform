@@ -1,0 +1,216 @@
+{
+ "thema": "deutsch/woerterbuch",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Abc-Ordnung: Der zweite Buchstabe entscheidet",
+   "kurz": "Wörter nach dem Abc ordnen, beim gleichen Anfang auf den zweiten Buchstaben achten und eigene Wörter einordnen.",
+   "s": {
+    "titel": "Wer kommt zuerst?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Das Abc",
+     "text": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Nummeriere nach dem Abc.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "Platz"
+      ],
+      [
+       "Affe",
+       "1"
+      ],
+      [
+       "Maus",
+       "[3]"
+      ],
+      [
+       "Zebra",
+       "[4]"
+      ],
+      [
+       "Igel",
+       "[2]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 8,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "70, 25",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Alle beginnen mit S. Schau auf den zweiten Buchstaben. Schreibe sie geordnet auf.",
+     "woerter": "Sonne, Sand, Stern, Seil",
+     "wafarb": false,
+     "niveau": 2,
+     "typ": "abc",
+     "mix": [
+      "Stern",
+      "Sonne",
+      "Sand",
+      "Seil"
+     ]
+    },
+    {
+     "anw": "Finde zwei Wörter, die im Wörterbuch zwischen **Hase** und **Hund** stehen. Welcher Buchstabe entscheidet?",
+     "loesung": "Zum Beispiel: Haus und Hose. Bei Haus entscheidet der dritte, bei Hose der zweite Buchstabe.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Kopfwörter: Auf welcher Seite steht es?",
+   "kurz": "Eine Wörterbuchseite lesen: Artikel und Mehrzahl finden, Wörter vor, auf oder nach der Seite einordnen.",
+   "s": {
+    "titel": "Eine Seite im Wörterbuch",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE4MCA2MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmaWxsPSIjMTExIj48cmVjdCB4PSIwLjMiIHk9IjAuMyIgd2lkdGg9IjE3OS40IiBoZWlnaHQ9IjYxLjQiIHJ4PSIyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iNSIgeT0iOSIgZm9udC1zaXplPSI2LjUiIGZvbnQtd2VpZ2h0PSJib2xkIj5Lw6RmZXI8L3RleHQ+PHRleHQgeD0iMTc1IiB5PSI5IiBmb250LXNpemU9IjYuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJlbmQiPkthbW08L3RleHQ+PHBhdGggZD0iTTQgMTJIMTc2TTkwIDE1VjU5IiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMC4zIiBmaWxsPSJub25lIi8+PHRleHQgeD0iNiIgeT0iMTkiIGZvbnQtc2l6ZT0iNSI+ZGVyIDx0c3BhbiBmb250LXdlaWdodD0iYm9sZCI+S8OkZmVyPC90c3Bhbj4sIGRpZSBLw6RmZXI8L3RleHQ+PHRleHQgeD0iNiIgeT0iMjYuNyIgZm9udC1zaXplPSI1Ij5kZXIgPHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj5LYWZmZWU8L3RzcGFuPjwvdGV4dD48dGV4dCB4PSI2IiB5PSIzNC40IiBmb250LXNpemU9IjUiPmRlciA8dHNwYW4gZm9udC13ZWlnaHQ9ImJvbGQiPkvDpGZpZzwvdHNwYW4+LCBkaWUgS8OkZmlnZTwvdGV4dD48dGV4dCB4PSI2IiB5PSI0Mi4xIiBmb250LXNpemU9IjUiPjx0c3BhbiBmb250LXdlaWdodD0iYm9sZCI+a2FobDwvdHNwYW4+PC90ZXh0Pjx0ZXh0IHg9IjYiIHk9IjQ5LjgiIGZvbnQtc2l6ZT0iNSI+ZGVyIDx0c3BhbiBmb250LXdlaWdodD0iYm9sZCI+S2Fpc2VyPC90c3Bhbj4sIGRpZSBLYWlzZXI8L3RleHQ+PHRleHQgeD0iNiIgeT0iNTcuNSIgZm9udC1zaXplPSI1Ij5kZXIgPHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj5LYWthbzwvdHNwYW4+PC90ZXh0Pjx0ZXh0IHg9Ijk1IiB5PSIxOSIgZm9udC1zaXplPSI1Ij5kZXIgPHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj5LYWt0dXM8L3RzcGFuPiwgZGllIEtha3RlZW48L3RleHQ+PHRleHQgeD0iOTUiIHk9IjI2LjciIGZvbnQtc2l6ZT0iNSI+ZGFzIDx0c3BhbiBmb250LXdlaWdodD0iYm9sZCI+S2FsYjwvdHNwYW4+LCBkaWUgS8OkbGJlcjwvdGV4dD48dGV4dCB4PSI5NSIgeT0iMzQuNCIgZm9udC1zaXplPSI1Ij48dHNwYW4gZm9udC13ZWlnaHQ9ImJvbGQiPmthbHQ8L3RzcGFuPiwga8OkbHRlcjwvdGV4dD48dGV4dCB4PSI5NSIgeT0iNDIuMSIgZm9udC1zaXplPSI1Ij5kYXMgPHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj5LYW1lbDwvdHNwYW4+LCBkaWUgS2FtZWxlPC90ZXh0Pjx0ZXh0IHg9Ijk1IiB5PSI0OS44IiBmb250LXNpemU9IjUiPmRpZSA8dHNwYW4gZm9udC13ZWlnaHQ9ImJvbGQiPkthbWVyYTwvdHNwYW4+LCBkaWUgS2FtZXJhczwvdGV4dD48dGV4dCB4PSI5NSIgeT0iNTcuNSIgZm9udC1zaXplPSI1Ij5kZXIgPHRzcGFuIGZvbnQtd2VpZ2h0PSJib2xkIj5LYW1tPC90c3Bhbj4sIGRpZSBLw6RtbWU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.34444444444444444,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schlage auf der Seite nach. Trage ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "Artikel",
+       "Mehrzahl"
+      ],
+      [
+       "Kaktus",
+       "der",
+       "die Kakteen"
+      ],
+      [
+       "Käfig",
+       "[der]",
+       "[die Käfige]"
+      ],
+      [
+       "Kamera",
+       "[die]",
+       "[die Kameras]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Oben stehen das erste und das letzte Wort der Seite. Kommt das Wort davor, auf der Seite oder danach? **ä** zählt wie **a**.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "davor",
+       "auf der Seite",
+       "danach"
+      ],
+      [
+       "Kabel",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "Kanne",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Kälte",
+       "☐",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "60, 0, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum steht **Käfer** vor **Kaffee**? Und zwischen welche zwei Wörter gehört **Kajak**?",
+     "loesung": "ä zählt wie a. Der 4. Buchstabe entscheidet: e kommt vor f. Kajak gehört zwischen Kaiser und Kakao.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "title": "A Day on the Farm",
  "grade": 5,
- "text": "Last Friday, our class visited a farm outside the city. As soon as we arrived, the farmer showed us around and introduced us to the animals. There were cows, sheep, chickens, and even two friendly goats.\n\nWe helped feed the chickens and collected fresh eggs from the henhouse. Some students were a little afraid of the big cows at first, but soon everyone wanted to pet them. In the afternoon, we learned how the farmer makes cheese and butter from milk.\n\nBefore we left, the farmer gave each of us a small bag of vegetables from the garden. Everyone agreed that seeing where our food comes from was really interesting, and some students even said they want to become farmers one day.",
+ "text": "Last Friday, our class visited a farm outside the city. As soon as we arrived, the farmer, Mrs Baker, showed us around and introduced us to the animals. There were cows, sheep, chickens, and even two friendly goats. The goats were very curious. One of them tried to eat Ben's worksheet!\n\nFirst, we helped to feed the chickens and collected fresh eggs from the henhouse. The eggs were still warm, so we had to carry them very carefully in a basket. Some pupils were a little afraid of the big cows at first, but soon everyone wanted to stroke them.\n\nIn the afternoon, we learned how Mrs Baker makes cheese and butter from milk. We shook cream in a jar for a long time until it turned into butter. My arms were really tired, but the butter tasted delicious on fresh bread.\n\nBefore we left, Mrs Baker gave each of us a small bag of vegetables from her garden. Everyone agreed that it was interesting to see where our food comes from, and some pupils even said they want to become farmers one day.",
  "questions": [
   {
    "question": "When did the class visit the farm?",
@@ -44,14 +44,34 @@
    "correctIndex": 2
   },
   {
-   "question": "How did some students' feelings about the cows change?",
+   "question": "How did some pupils' feelings about the cows change?",
    "options": [
-    "They were afraid at first, but soon wanted to pet them.",
+    "They were afraid at first, but soon wanted to stroke them.",
     "They liked them at first, but then they were afraid of them.",
     "They were never interested in the cows.",
     "They were angry because the cows were moved."
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "Why did the pupils have to carry the eggs very carefully?",
+   "options": [
+    "The eggs were very heavy",
+    "The goats wanted to eat them",
+    "Eggs break easily",
+    "The farmer had already cooked them"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The goats were \"very curious\". What does \"curious\" mean here?",
+   "options": [
+    "They were very tired and slow",
+    "They were afraid of the children",
+    "They were dirty from the mud",
+    "They wanted to find out about everything"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -99,6 +119,15 @@
     "nicht im Text"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "The class made butter from cream.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
   }
  ],
  "openQuestions": [
@@ -109,6 +138,48 @@
   {
    "question": "Would you like to be a farmer one day? Why or why not?",
    "sample": "I'm not sure I would like to be a farmer, because it seems like very hard physical work every day. But I do think it would be interesting to work closely with animals and nature."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "farm",
+   "de": "Bauernhof"
+  },
+  {
+   "en": "curious",
+   "de": "neugierig"
+  },
+  {
+   "en": "henhouse",
+   "de": "Hühnerstall"
+  },
+  {
+   "en": "basket",
+   "de": "Korb"
+  },
+  {
+   "en": "afraid",
+   "de": "ängstlich"
+  },
+  {
+   "en": "stroke",
+   "de": "streicheln"
+  },
+  {
+   "en": "cream",
+   "de": "Sahne"
+  },
+  {
+   "en": "delicious",
+   "de": "lecker"
+  },
+  {
+   "en": "vegetables",
+   "de": "Gemüse"
+  },
+  {
+   "en": "goats",
+   "de": "Ziegen"
   }
  ]
 }

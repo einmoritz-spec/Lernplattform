@@ -3,14 +3,24 @@
  "grade": 9,
  "sourceTitle": "News article: \"Town plans to ban cars from city centre\"",
  "sourceText": "From next spring, cars will no longer be allowed in the centre of Brookfield, the town council announced yesterday. Only buses, taxis, bikes and delivery vans before 10 am will be able to enter the old town. The council says the plan will make the air cleaner, the streets safer and the centre more attractive for families. However, some shop owners are worried. \"Many of my customers come by car,\" says Sarah Bell, who runs a clothes shop. \"If they can't park near my shop, they will just go to the big shopping centre outside town.\" The council promises cheaper bus tickets and a new car park at the edge of the centre. What do you think? Leave a comment below.",
- "prompt": "Write a comment under the news article. State your opinion on the plan, give at least two reasons, react to the shop owner's worry and end with a suggestion or a question to other readers.",
- "wordCount": "120–150 Wörter",
+ "tasks": [
+  {
+   "prompt": "Write a comment under the news article. State your opinion on the plan, give at least two reasons, react to the shop owner's worry and end with a suggestion or a question to other readers.",
+   "sample": "I think banning cars from the city centre is a great idea. First of all, the air in Brookfield is often dirty, especially in the morning when everybody drives to work. Without cars, people could walk and cycle safely, and children could play in the streets again. Secondly, a car-free centre would be quieter and nicer, so more people might actually spend time there.<br><br>I understand Ms Bell's worry, and the council should take it seriously. But in many European cities, shops in car-free areas have more customers, not fewer, because people stay longer when they don't have to hurry back to their car. Cheap buses and a car park close to the centre are a good start.<br><br>Maybe the council could also offer free bike rental for the first year? What do other readers think – would you shop more in a car-free town?",
+   "words": "120–150 Wörter"
+  },
+  {
+   "prompt": "Write a second comment from the point of view of someone who is against the plan, for example a customer from a village outside Brookfield. Stay polite, give at least two reasons and suggest a compromise.",
+   "sample": "I can see why the council wants a quieter town centre, but I am against this plan. I live in a village outside Brookfield, where there are only four buses a day. Cheaper tickets will not help me if there is no bus when I need one.<br><br>What is more, not everybody can walk long distances. My grandmother, for example, can only get to her doctor in the old town if somebody drives her to the door.<br><br>Ms Bell is right to be worried. If small shops lose customers, some of them will close, and an empty centre is not attractive for families or anyone else.<br><br>Why not close only the main shopping street, and only at weekends, for a trial period of six months? Then the council could check the results before making a final decision.",
+   "words": "120–150 Wörter"
+  }
+ ],
+ "wordCount": "je 120–150 Wörter",
  "timeLimit": "ca. 25 Minuten",
- "sampleSolution": "I think banning cars from the city centre is a great idea. First of all, the air in Brookfield is often dirty, especially in the morning when everybody drives to work. Without cars, people could walk and cycle safely, and children could play in the streets again. Secondly, a car-free centre would be quieter and nicer, so more people might actually spend time there.<br><br>I understand Ms Bell's worry, and the council should take it seriously. But in many European cities, shops in car-free areas have more customers, not fewer, because people stay longer when they don't have to hurry back to their car. Cheap buses and a car park close to the centre are a good start.<br><br>Maybe the council could also offer free bike rental for the first year? What do other readers think – would you shop more in a car-free town?",
  "checklist": [
   "Meinung gleich am Anfang klar?",
   "Mindestens zwei Begründungen mit Beispielen?",
-  "Auf das Gegenargument (Ladenbesitzerin) eingegangen?",
+  "Auf die Gegenseite eingegangen (z. B. die Sorge der Ladenbesitzerin)?",
   "Vorschlag oder Frage an andere Leser am Ende?",
   "Höflicher, sachlicher Ton – keine Beleidigungen?",
   "Linking words (First of all, However, …)?"

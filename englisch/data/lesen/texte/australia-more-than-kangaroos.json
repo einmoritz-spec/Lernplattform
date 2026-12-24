@@ -1,7 +1,7 @@
 {
  "title": "Australia – More Than Kangaroos",
  "grade": 9,
- "text": "When people think of Australia, they often imagine kangaroos, sunny beaches and the Sydney Opera House. But the world's smallest continent – and sixth-largest country – has much more to offer.\n\nAustralia is about 21 times bigger than Germany, yet only around 27 million people live there. Most of them live in cities along the coast, such as Sydney, Melbourne and Brisbane. The huge dry centre of the country, called the Outback, is almost empty. Some children there live so far from the nearest school that they have lessons over the internet – a system that started as \"School of the Air\" using radio in the 1950s.\n\nLong before Europeans arrived, Aboriginal and Torres Strait Islander peoples had lived in Australia for more than 60,000 years, making their cultures among the oldest in the world. When British settlers came in 1788, they took the land without any agreement, and Indigenous people suffered greatly. In 2008, the Australian government officially apologised for the injustice done to Indigenous families. Today, many places have both an English and an Aboriginal name – Ayers Rock, for example, is now mostly called Uluru.\n\nAustralia is also famous for its unique wildlife: around 80 % of its mammals and plants exist nowhere else on Earth. However, climate change is a growing threat. Long droughts and extreme bushfires, like those in 2019 and 2020, destroyed millions of hectares of forest and killed or displaced around three billion animals.",
+ "text": "When people think of Australia, they often imagine kangaroos, sunny beaches and the Sydney Opera House. But the world's smallest continent – and sixth-largest country – has much more to offer.\n\nAustralia is about 21 times bigger than Germany, yet only around 27 million people live there. Most of them live in cities along the coast, such as Sydney, Melbourne and Brisbane. The huge dry centre of the country, called the Outback, is almost empty. Some children there live so far from the nearest school that they have lessons over the internet – a system that started as \"School of the Air\" using radio in the 1950s.\n\nLong before Europeans arrived, Aboriginal and Torres Strait Islander peoples had lived in Australia for more than 60,000 years, making their cultures among the oldest in the world. When British settlers came in 1788, they took the land without any agreement, and Indigenous people suffered greatly. In 2008, the Australian government officially apologised for the injustice done to Indigenous families. Today, many places have both an English and an Aboriginal name – Ayers Rock, for example, is now mostly called Uluru.\n\nAustralia is also famous for its unique wildlife: more than 80 % of its mammals and plants exist nowhere else on Earth. However, climate change is a growing threat. Long droughts and extreme bushfires, like those in 2019 and 2020, destroyed millions of hectares of forest and killed or displaced around three billion animals.",
  "questions": [
   {
    "question": "Where do most Australians live?",
@@ -37,7 +37,7 @@
    "question": "Which statement about wildlife is correct?",
    "options": [
     "Most animals were brought there from Europe",
-    "About 80 % of mammals and plants live only there",
+    "More than 80 % of mammals and plants live only there",
     "Kangaroos are an endangered species",
     "There are no dangerous animals in Australia"
    ],
@@ -52,6 +52,36 @@
     "To explain how kangaroos live and what they eat"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why did “School of the Air” use radio?",
+   "options": [
+    "Radio lessons were cheaper than books",
+    "There were no teachers in the cities",
+    "Many children lived too far from any school",
+    "Children in the cities preferred it"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "In the text, “displaced” animals are animals that …",
+   "options": [
+    "were born in another country",
+    "were kept in zoos",
+    "became much smaller",
+    "lost their homes and had to move"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why does the writer mention kangaroos and the Opera House at the beginning?",
+   "options": [
+    "To show which places tourists should visit first",
+    "To explain why Australia is so popular",
+    "To prove that most people know Australia well",
+    "To start with well-known images and go beyond them"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -74,7 +104,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Aboriginal cultures are more than 60,000 years old.",
+   "question": "Indigenous peoples have lived in Australia for more than 60,000 years.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +148,76 @@
   {
    "question": "Would you like to live in Australia? Give reasons for and against.",
    "sample": "On the one hand, the nature and the weather are fascinating. On the other hand, it is very far from my family and the risk of bushfires is worrying."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "continent",
+   "de": "Kontinent"
+  },
+  {
+   "en": "coast",
+   "de": "Küste"
+  },
+  {
+   "en": "huge",
+   "de": "riesig"
+  },
+  {
+   "en": "empty",
+   "de": "leer, menschenleer"
+  },
+  {
+   "en": "agreement",
+   "de": "Abkommen, Einigung"
+  },
+  {
+   "en": "suffered",
+   "de": "litten"
+  },
+  {
+   "en": "apologised",
+   "de": "sich entschuldigte"
+  },
+  {
+   "en": "injustice",
+   "de": "Unrecht"
+  },
+  {
+   "en": "unique",
+   "de": "einzigartig"
+  },
+  {
+   "en": "wildlife",
+   "de": "Tierwelt"
+  },
+  {
+   "en": "threat",
+   "de": "Bedrohung"
+  },
+  {
+   "en": "droughts",
+   "de": "Dürren"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline what the text says about where and how people live in Australia.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The text explains that Australia is about 21 times bigger than Germany but has only around 27 million inhabitants. Most of them live in cities on the coast, for example in Sydney, Melbourne or Brisbane.<br><br>In contrast, the dry centre of the country, the Outback, is almost empty. Because the distances there are so great, some children cannot get to a school easily. They have lessons over the internet. This system began in the 1950s, when lessons were broadcast by radio and called 'School of the Air'."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the writer tries to change the reader's picture of Australia.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer begins with familiar images: 'kangaroos, sunny beaches and the Sydney Opera House'. The phrase 'much more to offer' then makes clear that this picture is incomplete.<br><br>After that, the text presents surprising contrasts, for instance the huge size of the country and its small population. It also adds history, which tourist pictures usually leave out: Indigenous people 'suffered greatly' after 1788. Finally, figures such as 'three billion animals' show that even the famous wildlife is in danger. In this way, a holiday cliché becomes a more serious portrait."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the view that an official apology is enough to make up for past injustice.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "In my opinion, an apology is important but not enough. When the Australian government apologised in 2008, it admitted officially that Indigenous families had been treated unjustly. This shows respect and can help people to begin to trust the state again.<br><br>However, words do not change everyday life. If people still have fewer chances in education, health or work, the government should also act. It could return land, support Indigenous languages and involve communities in decisions. An apology should therefore be the first step, not the last one."
   }
  ]
 }

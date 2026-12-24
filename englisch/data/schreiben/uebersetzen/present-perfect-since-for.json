@@ -28,7 +28,8 @@
      "answers": [
       "She hasn't eaten anything since Monday",
       "she has not eaten anything since monday",
-      "she has eaten nothing since monday"
+      "she has eaten nothing since monday",
+      "She hasn't had anything to eat since Monday"
      ]
     },
     {
@@ -37,7 +38,9 @@
       "How long have you been learning English",
       "how long have you learned english",
       "how long have you studied english",
-      "how long have you been studying english"
+      "how long have you been studying english",
+      "How long have you been learning English for?",
+      "How long have you been studying English for?"
      ]
     },
     {
@@ -54,7 +57,21 @@
       "He has been playing computer games for an hour",
       "he's been playing computer games for an hour",
       "he has been playing on the computer for an hour",
-      "he's been playing on the computer for an hour"
+      "he's been playing on the computer for an hour",
+      "He has been playing computer games for one hour",
+      "He has been playing video games for an hour",
+      "He has been playing video games for one hour",
+      "He's been playing computer games for an hour",
+      "He's been playing computer games for one hour",
+      "He's been playing video games for an hour",
+      "He's been playing video games for one hour",
+      "He has been playing on the computer for one hour",
+      "He has been playing on his computer for an hour",
+      "He has been playing on his computer for one hour",
+      "He's been playing on the computer for an hour",
+      "He's been playing on the computer for one hour",
+      "He's been playing on his computer for an hour",
+      "He's been playing on his computer for one hour"
      ]
     },
     {
@@ -72,7 +89,12 @@
       "i have never been to the usa",
       "i've never been to the usa",
       "i have never been to the us",
-      "i've never been to the us"
+      "i've never been to the us",
+      "I have never been to the United States",
+      "I've never been to America",
+      "I've never been to the USA",
+      "I've never been to the US",
+      "I've never been to the United States"
      ]
     }
    ]
@@ -86,13 +108,23 @@
       "I have never eaten sushi",
       "I've never eaten sushi",
       "I have never had sushi",
-      "I've never had sushi"
+      "I've never had sushi",
+      "I have never tried sushi",
+      "I've never tried sushi"
      ]
     },
     {
      "task": "Warst du schon einmal in London?",
      "answers": [
-      "Have you ever been to London?"
+      "Have you ever been to London?",
+      "Have you ever been to London before?",
+      "Have you been to London before?",
+      "Have you ever visited to London before?",
+      "Have you ever visited London?",
+      "Have you ever visited London before?",
+      "Have you visited London?",
+      "Have you visited London before?",
+      "Have you been to London?"
      ]
     },
     {
@@ -109,7 +141,13 @@
      "answers": [
       "We haven't seen the film yet",
       "We have not seen the film yet",
-      "We haven't watched the film yet"
+      "We haven't watched the film yet",
+      "We still haven't seen the film",
+      "We still haven't watched the film",
+      "We still have not seen the film",
+      "We still have not watched the film",
+      "We haven't seen the movie yet",
+      "We haven't watched the movie yet"
      ]
     },
     {
@@ -120,7 +158,19 @@
       "He has just phoned",
       "He's just phoned",
       "He has just rung",
-      "He's just rung"
+      "He's just rung",
+      "He has just called me",
+      "He has just called us",
+      "He has just phoned me",
+      "He has just phoned us",
+      "He has just rung me",
+      "He has just rung us",
+      "He's just called me",
+      "He's just called us",
+      "He's just phoned me",
+      "He's just phoned us",
+      "He's just rung me",
+      "He's just rung us"
      ]
     },
     {
@@ -138,7 +188,8 @@
     {
      "task": "Wie lange wartest du schon?",
      "answers": [
-      "How long have you been waiting?"
+      "How long have you been waiting?",
+      "How long have you been waiting for?"
      ]
     },
     {
@@ -147,7 +198,11 @@
       "I have been waiting for twenty minutes",
       "I've been waiting for twenty minutes",
       "I have been waiting for 20 minutes",
-      "I've been waiting for 20 minutes"
+      "I've been waiting for 20 minutes",
+      "I have been waiting twenty minutes",
+      "I have been waiting 20 minutes",
+      "I've been waiting twenty minutes",
+      "I've been waiting 20 minutes"
      ]
     },
     {
@@ -157,7 +212,35 @@
       "They've been learning Spanish for three years",
       "They have learned Spanish for three years",
       "They have been studying Spanish for three years",
-      "They've been studying Spanish for three years"
+      "They've been studying Spanish for three years",
+      "They have been learning Spanish for 3 years",
+      "They have been studying Spanish for 3 years",
+      "They have been learnt Spanish for three years",
+      "They have been learnt Spanish for 3 years",
+      "They have been studied Spanish for three years",
+      "They have been studied Spanish for 3 years",
+      "They've been learning Spanish for 3 years",
+      "They've been studying Spanish for 3 years",
+      "They've been learnt Spanish for three years",
+      "They've been learnt Spanish for 3 years",
+      "They've been studied Spanish for three years",
+      "They've been studied Spanish for 3 years",
+      "They have learning Spanish for three years",
+      "They have learning Spanish for 3 years",
+      "They have studying Spanish for three years",
+      "They have studying Spanish for 3 years",
+      "They have learnt Spanish for three years",
+      "They have learnt Spanish for 3 years",
+      "They have studied Spanish for three years",
+      "They have studied Spanish for 3 years",
+      "They've learning Spanish for three years",
+      "They've learning Spanish for 3 years",
+      "They've studying Spanish for three years",
+      "They've studying Spanish for 3 years",
+      "They've learnt Spanish for three years",
+      "They've learnt Spanish for 3 years",
+      "They've studied Spanish for three years",
+      "They've studied Spanish for 3 years"
      ]
     },
     {
@@ -166,7 +249,13 @@
       "We have been friends since kindergarten",
       "We've been friends since kindergarten",
       "We have been friends since nursery school",
-      "We've been friends since nursery"
+      "We've been friends since nursery",
+      "We have been friends since nursery",
+      "We have been friends since we were in kindergarten",
+      "We have been friends since we were at nursery school",
+      "We've been friends since nursery school",
+      "We've been friends since we were in kindergarten",
+      "We've been friends since we were at nursery school"
      ]
     },
     {
@@ -174,7 +263,9 @@
      "answers": [
       "How long have you had these glasses?",
       "Since when have you had these glasses?",
-      "How long have you had those glasses?"
+      "How long have you had those glasses?",
+      "How long have you been wearing these glasses?",
+      "How long have you been wearing those glasses?"
      ]
     },
     {
@@ -182,6 +273,129 @@
      "answers": [
       "It has been snowing since yesterday",
       "It's been snowing since yesterday"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "since oder for?",
+   "items": [
+    {
+     "task": "Mein Onkel arbeitet seit zehn Jahren als Arzt.",
+     "answers": [
+      "My uncle has worked as a doctor for ten years",
+      "My uncle has worked as a doctor for 10 years",
+      "My uncle has been working as a doctor for ten years",
+      "My uncle has been working as a doctor for 10 years",
+      "My uncle has been a doctor for ten years",
+      "My uncle has been a doctor for 10 years"
+     ]
+    },
+    {
+     "task": "Ich habe mein Fahrrad seit meinem Geburtstag.",
+     "answers": [
+      "I have had my bike since my birthday",
+      "I have had my bicycle since my birthday",
+      "I've had my bike since my birthday",
+      "I've had my bicycle since my birthday",
+      "I have had this bike since my birthday",
+      "I have had this bicycle since my birthday",
+      "I've had this bike since my birthday",
+      "I've had this bicycle since my birthday"
+     ]
+    },
+    {
+     "task": "Seit wann wohnt ihr in diesem Haus?",
+     "answers": [
+      "How long have you lived in this house?",
+      "How long have you been living in this house?",
+      "Since when have you lived in this house?",
+      "Since when have you been living in this house?"
+     ]
+    },
+    {
+     "task": "Sie ist seit drei Tagen krank.",
+     "answers": [
+      "She has been ill for three days",
+      "She has been ill for 3 days",
+      "She has been sick for three days",
+      "She has been sick for 3 days",
+      "She's been ill for three days",
+      "She's been ill for 3 days",
+      "She's been sick for three days",
+      "She's been sick for 3 days"
+     ]
+    },
+    {
+     "task": "Er hat seit den Ferien nicht mehr Fußball gespielt.",
+     "answers": [
+      "He hasn't played football since the holidays",
+      "He has not played football since the holidays"
+     ]
+    },
+    {
+     "task": "Wir warten schon den ganzen Vormittag. (seit heute früh)",
+     "answers": [
+      "We have been waiting all morning",
+      "We have been waiting the whole morning",
+      "We have been waiting since this morning",
+      "We've been waiting all morning",
+      "We've been waiting the whole morning",
+      "We've been waiting since this morning"
+     ]
+    },
+    {
+     "task": "Ich habe meine beste Freundin seit zwei Wochen nicht gesehen.",
+     "answers": [
+      "I haven't seen my best friend for two weeks",
+      "I haven't seen my best friend for 2 weeks",
+      "I haven't seen my best friend in two weeks",
+      "I haven't seen my best friend in 2 weeks",
+      "I have not seen my best friend for two weeks",
+      "I have not seen my best friend for 2 weeks",
+      "I have not seen my best friend in two weeks",
+      "I have not seen my best friend in 2 weeks"
+     ]
+    },
+    {
+     "task": "Seit er umgezogen ist, hat er nicht angerufen.",
+     "answers": [
+      "He hasn't called since he moved",
+      "He hasn't called since he moved house",
+      "He hasn't called since he moved away",
+      "He hasn't phoned since he moved",
+      "He hasn't phoned since he moved house",
+      "He hasn't phoned since he moved away",
+      "He hasn't rung since he moved",
+      "He hasn't rung since he moved house",
+      "He hasn't rung since he moved away",
+      "He has not called since he moved",
+      "He has not called since he moved house",
+      "He has not called since he moved away",
+      "He has not phoned since he moved",
+      "He has not phoned since he moved house",
+      "He has not phoned since he moved away",
+      "He has not rung since he moved",
+      "He has not rung since he moved house",
+      "He has not rung since he moved away",
+      "Since he moved, he hasn't called",
+      "Since he moved, he hasn't phoned",
+      "Since he moved, he hasn't rung",
+      "Since he moved, he has not called",
+      "Since he moved, he has not phoned",
+      "Since he moved, he has not rung",
+      "Since he moved house, he hasn't called",
+      "Since he moved house, he hasn't phoned",
+      "Since he moved house, he hasn't rung",
+      "Since he moved house, he has not called",
+      "Since he moved house, he has not phoned",
+      "Since he moved house, he has not rung",
+      "Since he moved away, he hasn't called",
+      "Since he moved away, he hasn't phoned",
+      "Since he moved away, he hasn't rung",
+      "Since he moved away, he has not called",
+      "Since he moved away, he has not phoned",
+      "Since he moved away, he has not rung"
      ]
     }
    ]

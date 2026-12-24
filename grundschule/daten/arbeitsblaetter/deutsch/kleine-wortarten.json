@@ -1,0 +1,51 @@
+{
+ "thema": "deutsch/kleine-wortarten",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "weil, aber, oder: Sätze verbinden",
+   "kurz": "Passende Bindewörter wählen, Sätze verbinden und prüfen, was „weil“ bedeutet.",
+   "s": {
+    "titel": "weil, aber, oder: Sätze verbinden",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Bindewörter verbinden Sätze. Vor **weil** und **aber** steht ein Komma.\nNach **weil** rutscht das gebeugte Verb ans Ende.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Welches Bindewort passt? Kreuze an.",
+     "text": "Ich nehme den Schirm, … es regnet.\n+ weil\n- aber\n- oder\nDer Hund ist klein, … er bellt laut.\n- weil\n+ aber\n- oder\nMagst du Saft … lieber Wasser?\n- weil\n- aber\n+ oder",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl",
+     "niveau": 1
+    },
+    {
+     "anw": "Verbinde die zwei Sätze mit **weil** oder **aber**.\na) **Mia ist müde. Sie hat schlecht geschlafen.**\nb) **Tom will baden. Das Wasser ist zu kalt.**",
+     "loesung": "Mia ist müde, weil sie schlecht geschlafen hat.\nTom will baden, aber das Wasser ist zu kalt.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "„Ich bin nass, weil es regnet.“\n„Es regnet, weil ich nass bin.“\nWelcher Satz ist Unsinn? Erkläre: Was steht nach **weil**?",
+     "loesung": "Der zweite. Nach weil steht der Grund.\nDass ich nass bin, macht keinen Regen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

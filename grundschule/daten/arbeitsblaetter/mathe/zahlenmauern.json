@@ -1,0 +1,603 @@
+{
+ "thema": "mathe/zahlenmauern",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Zahlenmauern: zwei Zahlen ergeben eine",
+   "kurz": "Punkte zählen, kleine Mauern rechnen und alle Mauern mit der 7 oben finden.",
+   "s": {
+    "titel": "Zahlenmauern",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Zähle die Punkte. Schreibe oben, wie viele es zusammen sind.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTM0JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzEzNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9JyMyMjInPjxyZWN0IHg9JzU3JyB5PScwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PScyJyB5PSc2Nicgd2lkdGg9JzExMCcgaGVpZ2h0PSc2Nicgcng9JzAnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nMTEyJyB5PSc2Nicgd2lkdGg9JzExMCcgaGVpZ2h0PSc2Nicgcng9JzAnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMjUnIGN5PSc5OScgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSc1NycgY3k9Jzk5JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzEzNScgY3k9Jzk5JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzE2NycgY3k9Jzk5JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzE5OScgY3k9Jzk5JyByPScxMCcgZmlsbD0nIzMzMycvPjx0ZXh0IHg9JzExMicgeT0nNDcnIGZvbnQtc2l6ZT0nMzgnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjU8L3RleHQ+PHJlY3QgeD0nMzA1JyB5PScwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PScyNTAnIHk9JzY2JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PSczNjAnIHk9JzY2JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PScyNzMnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSczMDUnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSczMzcnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PScyNzMnIGN5PScxMTInIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nMzgzJyBjeT0nOTknIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nNDE1JyBjeT0nOTknIHI9JzEwJyBmaWxsPScjMzMzJy8+PHJlY3QgeD0nNTUzJyB5PScwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PSc0OTgnIHk9JzY2JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PSc2MDgnIHk9JzY2JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc1MjEnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSc1NTMnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSc1ODUnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSc1MjEnIGN5PScxMTInIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nNTUzJyBjeT0nMTEyJyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzYzMScgY3k9Jzg4JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzY2MycgY3k9Jzg4JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzY5NScgY3k9Jzg4JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzYzMScgY3k9JzExMicgcj0nMTAnIGZpbGw9JyMzMzMnLz48L3N2Zz4=",
+     "ratio": 0.1861,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTM0JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzEzNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9JyMyMjInPjxyZWN0IHg9JzU3JyB5PScwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PScyJyB5PSc2Nicgd2lkdGg9JzExMCcgaGVpZ2h0PSc2Nicgcng9JzAnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nMTEyJyB5PSc2Nicgd2lkdGg9JzExMCcgaGVpZ2h0PSc2Nicgcng9JzAnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMjUnIGN5PSc5OScgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSc1NycgY3k9Jzk5JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzEzNScgY3k9Jzk5JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzE2NycgY3k9Jzk5JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzE5OScgY3k9Jzk5JyByPScxMCcgZmlsbD0nIzMzMycvPjx0ZXh0IHg9JzExMicgeT0nNDcnIGZvbnQtc2l6ZT0nMzgnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjU8L3RleHQ+PHJlY3QgeD0nMzA1JyB5PScwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PScyNTAnIHk9JzY2JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PSczNjAnIHk9JzY2JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzY2JyByeD0nMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PScyNzMnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSczMDUnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSczMzcnIGN5PSc4OCcgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PScyNzMnIGN5PScxMTInIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nMzgzJyBjeT0nOTknIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nNDE1JyBjeT0nOTknIHI9JzEwJyBmaWxsPScjMzMzJy8+PHRleHQgeD0nMzYwJyB5PSc0NycgZm9udC1zaXplPSczOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2M2MjgyOCc+NjwvdGV4dD48cmVjdCB4PSc1NTMnIHk9JzAnIHdpZHRoPScxMTAnIGhlaWdodD0nNjYnIHJ4PScwJyBmaWxsPScjZmZmJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzQ5OCcgeT0nNjYnIHdpZHRoPScxMTAnIGhlaWdodD0nNjYnIHJ4PScwJyBmaWxsPScjZmZmJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzYwOCcgeT0nNjYnIHdpZHRoPScxMTAnIGhlaWdodD0nNjYnIHJ4PScwJyBmaWxsPScjZmZmJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicvPjxjaXJjbGUgY3g9JzUyMScgY3k9Jzg4JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzU1MycgY3k9Jzg4JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzU4NScgY3k9Jzg4JyByPScxMCcgZmlsbD0nIzMzMycvPjxjaXJjbGUgY3g9JzUyMScgY3k9JzExMicgcj0nMTAnIGZpbGw9JyMzMzMnLz48Y2lyY2xlIGN4PSc1NTMnIGN5PScxMTInIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nNjMxJyBjeT0nODgnIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nNjYzJyBjeT0nODgnIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nNjk1JyBjeT0nODgnIHI9JzEwJyBmaWxsPScjMzMzJy8+PGNpcmNsZSBjeD0nNjMxJyBjeT0nMTEyJyByPScxMCcgZmlsbD0nIzMzMycvPjx0ZXh0IHg9JzYwOCcgeT0nNDcnIGZvbnQtc2l6ZT0nMzgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjNjI4MjgnPjk8L3RleHQ+PC9zdmc+",
+       "ratio": 0.1861
+      }
+     ]
+    },
+    {
+     "anw": "Rechne die Mauern.",
+     "aufbau": "zufall",
+     "stufen": 3,
+     "max": 10,
+     "n": 3,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "items": [
+      {
+       "reihen": [
+        [
+         2,
+         1,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         8
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "0,1",
+        "0,2"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         4,
+         1,
+         3
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         9
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "0,1",
+        "0,2"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         2,
+         3,
+         1
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         9
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "1,0",
+        "0,2"
+       ]
+      }
+     ],
+     "sh": 11.5,
+     "niveau": 2
+    },
+    {
+     "anw": "Oben ist immer 7. Finde alle Mauern.",
+     "aufbau": "zufall",
+     "stufen": 2,
+     "max": 10,
+     "n": 8,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "items": [
+      {
+       "reihen": [
+        [
+         0,
+         7
+        ],
+        [
+         7
+        ]
+       ],
+       "sicht": [
+        "1,0"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         1,
+         6
+        ],
+        [
+         7
+        ]
+       ],
+       "sicht": [
+        "1,0"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         2,
+         5
+        ],
+        [
+         7
+        ]
+       ],
+       "sicht": [
+        "1,0"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         3,
+         4
+        ],
+        [
+         7
+        ]
+       ],
+       "sicht": [
+        "1,0"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         4,
+         3
+        ],
+        [
+         7
+        ]
+       ],
+       "sicht": [
+        "1,0"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         5,
+         2
+        ],
+        [
+         7
+        ]
+       ],
+       "sicht": [
+        "1,0"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         6,
+         1
+        ],
+        [
+         7
+        ]
+       ],
+       "sicht": [
+        "1,0"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         7,
+         0
+        ],
+        [
+         7
+        ]
+       ],
+       "sicht": [
+        "1,0"
+       ]
+      }
+     ],
+     "sh": 12,
+     "niveau": 3
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Zahlenmauern rückwärts: Was fehlt?",
+   "kurz": "Fehlende Steine mit Plus und Minus finden und erklären, wie man die mittlere Zahl unten bestimmt.",
+   "s": {
+    "titel": "Mauern rückwärts",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Zwei Steine nebeneinander ergeben zusammen den Stein darüber.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Finde die fehlenden Zahlen. Rechne plus oder minus.",
+     "aufbau": "zufall",
+     "stufen": 3,
+     "max": 1000,
+     "n": 3,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "items": [
+      {
+       "reihen": [
+        [
+         200,
+         300,
+         100
+        ],
+        [
+         500,
+         400
+        ],
+        [
+         900
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "1,0",
+        "0,2"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         350,
+         150,
+         250
+        ],
+        [
+         500,
+         400
+        ],
+        [
+         900
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "1,0",
+        "0,2"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         330,
+         120,
+         200
+        ],
+        [
+         450,
+         320
+        ],
+        [
+         770
+        ]
+       ],
+       "sicht": [
+        "0,1",
+        "1,0",
+        "1,1"
+       ]
+      }
+     ],
+     "sh": 11,
+     "niveau": 1
+    },
+    {
+     "anw": "Was fehlt? Rechne zuerst dort, wo nur ein Stein fehlt.",
+     "aufbau": "zufall",
+     "stufen": 3,
+     "max": 1000,
+     "n": 2,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "items": [
+      {
+       "reihen": [
+        [
+         250,
+         170,
+         110
+        ],
+        [
+         420,
+         280
+        ],
+        [
+         700
+        ]
+       ],
+       "sicht": [
+        "2,0",
+        "1,0",
+        "0,1"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         180,
+         270,
+         280
+        ],
+        [
+         450,
+         550
+        ],
+        [
+         1000
+        ]
+       ],
+       "sicht": [
+        "2,0",
+        "0,0",
+        "0,1"
+       ]
+      }
+     ],
+     "sh": 11,
+     "niveau": 2
+    },
+    {
+     "anw": "Unten fehlt die Mitte. Finde sie und erkläre deinen Weg. Warum gibt es keine ganze Zahl für die Mitte, wenn oben 605 statt 800 steht?",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "aufbau": "zufall",
+     "stufen": 3,
+     "max": 1000,
+     "n": 1,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "items": [
+      {
+       "reihen": [
+        [
+         200,
+         250,
+         100
+        ],
+        [
+         450,
+         350
+        ],
+        [
+         800
+        ]
+       ],
+       "sicht": [
+        "2,0",
+        "0,0",
+        "0,2"
+       ]
+      }
+     ],
+     "sh": 11,
+     "niveau": 0
+    },
+    {
+     "anw": "",
+     "loesung": "800 − 200 − 100 = 500. Die Mitte zählt zweimal, also 250. Bei 605 bleiben 305. 305 ist ungerade, man kann es nicht in zwei gleiche ganze Zahlen teilen.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Rechendreiecke: außen und innen vergleichen",
+   "kurz": "Entdecken, dass die Außensumme doppelt so groß ist wie die Innensumme, und damit begründen, was nicht geht.",
+   "s": {
+    "titel": "Rechendreiecke",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Außen steht immer die Summe der zwei Innenzahlen daneben.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Rechne die Außenzahlen aus. Das linke Dreieck ist A, das rechte B.",
+     "aufbau": "zufall",
+     "max": 1000,
+     "n": 2,
+     "modus": "innen",
+     "feld": "oben",
+     "schritt": "1",
+     "frage": false,
+     "fz": 2,
+     "typ": "rechendreieck",
+     "items": [
+      [
+       25,
+       40,
+       35
+      ],
+      [
+       120,
+       80,
+       150
+      ]
+     ],
+     "niveau": 1
+    },
+    {
+     "anw": "Addiere innen und außen. Nimm auch ein eigenes Dreieck. Was fällt dir auf?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Dreieck",
+       "A",
+       "B",
+       "Mein eigenes"
+      ],
+      [
+       "Innensumme",
+       "[100]",
+       "[350]",
+       "[z. B. 30]"
+      ],
+      [
+       "Außensumme",
+       "[200]",
+       "[700]",
+       "[z. B. 60]"
+      ],
+      [
+       "Außen : Innen",
+       "[2]",
+       "[2]",
+       "[z. B. 2]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Finde die Innenzahlen. Geht es auch mit den Außenzahlen 9, 10 und 12? Begründe mit deiner Entdeckung.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "aufbau": "zufall",
+     "max": 1000,
+     "n": 1,
+     "modus": "aussen",
+     "feld": "oben",
+     "schritt": "1",
+     "frage": false,
+     "fz": 2,
+     "typ": "rechendreieck",
+     "items": [
+      [
+       7,
+       5,
+       9
+      ]
+     ],
+     "niveau": 0
+    },
+    {
+     "anw": "",
+     "loesung": "Nein. 9 + 10 + 12 = 31. Außen ist immer doppelt so groß wie innen, also gerade. 31 ist ungerade.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

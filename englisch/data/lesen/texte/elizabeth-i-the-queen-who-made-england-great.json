@@ -1,7 +1,7 @@
 {
  "title": "Elizabeth I – The Queen Who Made England Great?",
  "grade": 11,
- "text": "When Elizabeth Tudor became Queen of England in 1558, few people expected her to last. She was twenty-five, unmarried and the daughter of Anne Boleyn, a woman her own father, Henry VIII, had executed. The country was poor, divided by religion and threatened by powerful Catholic neighbours. Forty-five years later, when she died in 1603, England had become a self-confident Protestant nation with a growing navy and a flourishing culture. No wonder her reign is still called the \"Golden Age\".\n\nOne reason for her success was her careful handling of religion. Her half-sister Mary had burned almost three hundred Protestants; Elizabeth chose a middle way. The Church of England became Protestant again, but Elizabeth famously said she did not want to \"make windows into men's souls\". As long as people went to church and obeyed the law, she did not ask what they believed in private. Later in her reign, however, when Catholic plots against her life multiplied, priests were hunted down and many Catholics were executed.\n\nHer most famous victory came in 1588. Philip II of Spain sent an enormous fleet, the Armada, to invade England. The smaller, faster English ships, bad weather and storms off the coasts of Scotland and Ireland destroyed much of the Spanish fleet. Elizabeth used the victory brilliantly for propaganda: portraits showed her with her hand on a globe, a queen whose power reached across the oceans.\n\nThe Elizabethan Age was also a time of explorers and writers. Francis Drake sailed around the world, and the first attempts were made to found an English colony in North America. In London, theatres such as the Globe attracted thousands of spectators, and a young playwright from Stratford, William Shakespeare, began his career.\n\nHistorians today paint a more mixed picture. England's wealth often came from piracy against Spanish ships, and the early slave voyages of John Hawkins were supported by the Queen. In Ireland, English rule was brutal. And while Elizabeth herself was celebrated, the lives of most ordinary people were hard, short and poor. The \"Golden Age\" was golden mainly for a small elite.\n\nStill, Elizabeth's skill as a ruler is hard to deny. A woman in a world run by men, she refused to marry, called herself the \"Virgin Queen\" and turned her single status into a political strength. \"I know I have the body of a weak and feeble woman,\" she told her soldiers in 1588, \"but I have the heart and stomach of a king.\"",
+ "text": "When Elizabeth Tudor became Queen of England in 1558, few people expected her to last. She was twenty-five, unmarried and the daughter of Anne Boleyn, a woman her own father, Henry VIII, had executed. The country was poor, divided by religion and threatened by powerful Catholic neighbours. By the time she died in 1603, after more than forty years on the throne, England had become a self-confident Protestant nation with a growing navy and a flourishing culture. No wonder her reign is still called the \"Golden Age\".\n\nOne reason for her success was her careful handling of religion. Her half-sister Mary had burned almost three hundred Protestants; Elizabeth chose a middle way. The Church of England became Protestant again, but Elizabeth is famously said to have had no wish to \"make windows into men's souls\". As long as people went to church and obeyed the law, she did not ask what they believed in private. Later in her reign, however, when Catholic plots against her life multiplied, priests were hunted down and many Catholics were executed.\n\nHer most famous victory came in 1588. Philip II of Spain sent an enormous fleet, the Armada, to invade England. The faster English ships drove the Armada away, and violent storms off the coasts of Scotland and Ireland then destroyed much of the Spanish fleet. Elizabeth used the victory brilliantly for propaganda: portraits showed her with her hand on a globe, a queen whose power reached across the oceans.\n\nThe Elizabethan Age was also a time of explorers and writers. Francis Drake sailed around the world, and the first attempts were made to found an English colony in North America. In London, theatres such as the Globe attracted thousands of spectators, and a young playwright from Stratford, William Shakespeare, began his career.\n\nHistorians today paint a more mixed picture. England's wealth often came from piracy against Spanish ships, and the early slave voyages of John Hawkins were supported by the Queen. In Ireland, English rule was brutal. And while Elizabeth herself was celebrated, the lives of most ordinary people were hard, short and poor. The \"Golden Age\" was golden mainly for a small elite.\n\nStill, Elizabeth's skill as a ruler is hard to deny. A woman in a world run by men, she refused to marry, called herself the \"Virgin Queen\" and turned her single status into a political strength. \"I know I have the body but of a weak and feeble woman,\" she told her soldiers at Tilbury in 1588, \"but I have the heart and stomach of a king.\"",
  "questions": [
   {
    "question": "Why did few people expect Elizabeth to be successful at first?",
@@ -52,6 +52,36 @@
     "She did not trust her own soldiers"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why does the author put 'Golden Age' in inverted commas near the end of the text?",
+   "options": [
+    "To show that it is the title of a famous play by Shakespeare",
+    "To stress that England found large amounts of gold at sea",
+    "To show some distance from a label that not everyone deserved",
+    "To make clear that these were the Queen's own words"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does 'multiplied' mean in 'when Catholic plots against her life multiplied'?",
+   "options": [
+    "were calculated by experts",
+    "became much more frequent",
+    "became less dangerous",
+    "were secretly forgiven"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which statement best describes the author's overall view of Elizabeth?",
+   "options": [
+    "A weak ruler who simply had a great deal of good luck",
+    "A perfect queen who improved the life of every subject",
+    "A cruel ruler who achieved nothing of lasting value",
+    "A skilful ruler whose reign nevertheless had dark sides"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -101,7 +131,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Elizabeth had three children.",
+   "question": "Elizabeth married a Spanish prince.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +148,76 @@
   {
    "question": "Comment on the way Elizabeth used images and words to strengthen her power.",
    "sample": "Elizabeth was very aware of propaganda. Portraits like the one with her hand on a globe presented her as a ruler of the seas, and her speech at Tilbury turned the common prejudice that women were weak into a sign of strength. Calling herself the \"Virgin Queen\" made her single status look like a sacrifice for her country. In my opinion, this shows that she understood that power depends not only on armies but also on how people see their leader."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "unmarried",
+   "de": "unverheiratet"
+  },
+  {
+   "en": "executed",
+   "de": "hingerichtet"
+  },
+  {
+   "en": "reign",
+   "de": "Regierungszeit"
+  },
+  {
+   "en": "religion",
+   "de": "Religion"
+  },
+  {
+   "en": "plots",
+   "de": "Verschwörungen"
+  },
+  {
+   "en": "fleet",
+   "de": "Flotte"
+  },
+  {
+   "en": "invade",
+   "de": "einmarschieren in, überfallen"
+  },
+  {
+   "en": "propaganda",
+   "de": "Propaganda"
+  },
+  {
+   "en": "explorers",
+   "de": "Entdecker"
+  },
+  {
+   "en": "playwright",
+   "de": "Dramatiker(in)"
+  },
+  {
+   "en": "piracy",
+   "de": "Piraterie"
+  },
+  {
+   "en": "brutal",
+   "de": "brutal"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise the problems Elizabeth faced at the beginning of her reign and how she dealt with religion and with Spain.",
+   "words": "ca. 150 Wörter",
+   "sample": "When Elizabeth came to the throne in 1558, her position was weak. She was young and unmarried, her mother had been executed, and England was poor, split over religion and surrounded by strong Catholic enemies.<br><br>In religious matters, Elizabeth looked for a compromise. The Church of England became Protestant again, but she did not investigate people's private beliefs as long as they attended church and respected the law. This changed later, when Catholics plotted to kill her. Priests were then persecuted and many Catholics lost their lives.<br><br>The greatest threat from abroad came in 1588, when the Spanish king sent the Armada to invade England. Quicker English ships drove it off, and storms wrecked much of it on the way home. Elizabeth cleverly used this success to present herself as a powerful ruler whose influence stretched across the seas."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine how the author questions the idea of a 'Golden Age' while still acknowledging Elizabeth's achievements.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author first builds up the positive image and then tests it. Already the title ends with a question mark, which warns the reader that the familiar praise will not simply be repeated. The introduction contrasts a 'poor' and divided country with a 'self-confident Protestant nation', and the comment 'No wonder' seems to accept the traditional label.<br><br>The following paragraphs support it with successes in religion, war, exploration and theatre. Words such as 'brilliantly', 'enormous' and 'flourishing' create admiration.<br><br>The turning point is the sentence 'Historians today paint a more mixed picture'. The metaphor of painting fits a queen who used portraits to shape her image. A series of critical facts follows: piracy, the slave voyages and 'brutal' rule in Ireland. The adjectives 'hard, short and poor' form a striking group of three, and the word play in 'golden mainly for a small elite' limits the original label.<br><br>Finally, the word 'Still' leads back to Elizabeth's skill. By ending with her own powerful words, the author gives her the last say. The result is a balanced judgement: the age was not golden for everyone, but the Queen was remarkable."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss to what extent a period in history should be judged by the standards of today.",
+   "words": "ca. 200 Wörter",
+   "sample": "The reign of Elizabeth I shows how difficult historical judgements can be. Today we condemn the slave voyages she supported and the violence in Ireland. But is it fair to apply our values to people who lived more than four hundred years ago?<br><br>Some argue that it is not. People in the sixteenth century grew up with different ideas about religion, war and human rights. If we simply divide the past into good and bad people according to modern rules, we learn little about why they acted as they did. Elizabeth, for instance, had to survive in a dangerous world.<br><br>On the other hand, the victims suffered just as much then as they would now. An enslaved person did not feel less pain because slavery was widely accepted. In addition, how we remember the past influences the present: statues and school books show what a society admires.<br><br>I believe we need both steps. First, we should try to understand a period on its own terms. Then we may, and should, say clearly what was wrong. Explaining an action is not the same as excusing it."
   }
  ]
 }

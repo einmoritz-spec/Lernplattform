@@ -1,0 +1,85 @@
+{
+ "thema": "deutsch/lesen-lernen",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Haus oder Maus? Genau lesen",
+   "kurz": "Ähnliche Wörter genau lesen, Sätze zu Bildern finden und in Quatschsätzen das falsche Wort ersetzen.",
+   "s": {
+    "titel": "Haus oder Maus?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Welches Wort passt? Kreuze an.",
+     "text": "[Bild 1]\n- Maus\n+ Haus\n- Laus\n[Bild 2]\n+ Hose\n- Rose\n- Dose",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgNDAgNTAgMTAgODYgNDAiIC8+PHBhdGggZD0iTTIyIDM2Vjc0SDc4VjM2Ii8+PHBhdGggZD0iTTQyIDc0VjUySDU4Vjc0IiBmaWxsPSIjZDlkOWQ5Ii8+PHJlY3QgeD0iMjgiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiLz48cmVjdCB4PSI2MiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIvPjwvc3ZnPg==",
+       "ratio": 0.8
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjggOEg3Mkw4MCA3NEg1OEw1MCAzMkw0MiA3NEgyMFoiIGZpbGw9IiNkOWQ5ZDkiLz48cGF0aCBkPSJNMjcgMTdINzNNNTAgMTdWMzIiLz48L3N2Zz4=",
+       "ratio": 0.8
+      }
+     ],
+     "bh": 15,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Lies. Welches Bild passt? Kreuze an.",
+     "text": "Mia hat eine Rose.\n- [Bild 2]\n+ [Bild 1]\n- [Bild 3]\nIn der Dose ist Tee.\n+ [Bild 3]\n- [Bild 2]\n- [Bild 1]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjI2IiByPSIyMCIgZmlsbD0iI2Q5ZDlkOSIvPjxwYXRoIGQ9Ik0zOCAyNkMzOCAxNCA2MiAxNCA2MiAyN0M2MiAzNyA0NSAzNyA0NSAyOEM0NSAyMiA1NiAyMSA1NSAyOCIvPjxwYXRoIGQ9Ik01MCA0NlY3NiIvPjxwYXRoIGQ9Ik01MCA2MkMzOCA2MiAzMCA1NiAyOCA1MEM0MCA0OCA0OCA1NCA1MCA2MloiLz48cGF0aCBkPSJNNTAgNjhDNjAgNzAgNzAgNjQgNzIgNTZDNjAgNTYgNTIgNjAgNTAgNjhaIi8+PC9zdmc+",
+       "ratio": 0.8
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjggOEg3Mkw4MCA3NEg1OEw1MCAzMkw0MiA3NEgyMFoiIGZpbGw9IiNkOWQ5ZDkiLz48cGF0aCBkPSJNMjcgMTdINzNNNTAgMTdWMzIiLz48L3N2Zz4=",
+       "ratio": 0.8
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjYgMThWNjZDMjYgNzcgNzQgNzcgNzQgNjZWMTgiLz48ZWxsaXBzZSBjeD0iNTAiIGN5PSIxOCIgcng9IjI0IiByeT0iOCIgZmlsbD0iI2Q5ZDlkOSIvPjxwYXRoIGQ9Ik0yNiAzMkMzMiA0MCA2OCA0MCA3NCAzMk0yNiA1NkMzMiA2NCA2OCA2NCA3NCA1NiIvPjwvc3ZnPg==",
+       "ratio": 0.8
+      }
+     ],
+     "bh": 15,
+     "niveau": 2,
+     "typ": "auswahl"
+    },
+    {
+     "zellen": [
+      [
+       "Tom wohnt in einer Maus.",
+       "[Haus]"
+      ],
+      [
+       "Ben zieht eine Rose an.",
+       "[Hose]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 13,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 45",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Ein Wort ist falsch. Streiche es. Schreibe das richtige Wort.",
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

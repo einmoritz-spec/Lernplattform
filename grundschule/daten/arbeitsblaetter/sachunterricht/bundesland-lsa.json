@@ -1,0 +1,67 @@
+{
+ "thema": "sachunterricht/bundesland-lsa",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Unser Land gab es nicht immer",
+   "kurz": "Auf einem Zeitstrahl sehen, wann es Sachsen-Anhalt gab und wann nicht, rechnen und eine Behauptung prüfen.",
+   "s": {
+    "titel": "Unser Land gab es nicht immer",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Das Land Sachsen-Anhalt gab es nicht immer.\n**1947** entstand das Land Sachsen-Anhalt.\n**1952** löste die DDR das Land auf. An seine Stelle traten die Bezirke Magdeburg und Halle.\n**1990** entstand das Land neu.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Färbe im Zeitstrahl. Grün: Das Land gibt es. Gelb: Es gibt die Bezirke.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjcwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzI3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNDAuMCcgeT0nMTQwJyB3aWR0aD0nODA4LjQnIGhlaWdodD0nNzAnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTQwLjAgMjEwVjIyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc0MC4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPjE5NDA8L3RleHQ+PHBhdGggZD0nTTEzNC4wIDIxMFYyMjQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTM0LjAnIHk9JzI1NCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+MTk1MDwvdGV4dD48cGF0aCBkPSdNMjI4LjAgMjEwVjIyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScyMjguMCcgeT0nMjU0JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz4xOTYwPC90ZXh0PjxwYXRoIGQ9J00zMjIuMCAyMTBWMjI0JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzMyMi4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPjE5NzA8L3RleHQ+PHBhdGggZD0nTTQxNi4wIDIxMFYyMjQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNDE2LjAnIHk9JzI1NCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+MTk4MDwvdGV4dD48cGF0aCBkPSdNNTEwLjAgMjEwVjIyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc1MTAuMCcgeT0nMjU0JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz4xOTkwPC90ZXh0PjxwYXRoIGQ9J002MDQuMCAyMTBWMjI0JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzYwNC4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPjIwMDA8L3RleHQ+PHBhdGggZD0nTTY5OC4wIDIxMFYyMjQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNjk4LjAnIHk9JzI1NCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+MjAxMDwvdGV4dD48cGF0aCBkPSdNNzkyLjAgMjEwVjIyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc3OTIuMCcgeT0nMjU0JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz4yMDIwPC90ZXh0PjxwYXRoIGQ9J00xMDUuOCA0OFYxNDAnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtZGFzaGFycmF5PSc4IDcnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxMDEuOCcgeT0nNDAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J2JvbGQnPjE5NDc8L3RleHQ+PHBhdGggZD0nTTE1Mi44IDEwOFYxNDAnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtZGFzaGFycmF5PSc4IDcnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNDguOCcgeT0nMTAwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz4xOTUyPC90ZXh0PjxwYXRoIGQ9J001MTAuMCAxMDhWMTQwJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWRhc2hhcnJheT0nOCA3JyBmaWxsPSdub25lJy8+PHRleHQgeD0nNTEwLjAnIHk9JzEwMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J2JvbGQnPjE5OTA8L3RleHQ+PHBhdGggZD0nTTg0OC40IDEwOFYxNDAnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJyBmaWxsPSdub25lJy8+PHRleHQgeD0nODU4LjQnIHk9JzEwMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+aGV1dGU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.3,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjcwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzI3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNDAuMCcgeT0nMTQwJyB3aWR0aD0nODA4LjQnIGhlaWdodD0nNzAnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nMTA1LjgnIHk9JzE0MCcgd2lkdGg9JzQ3LjAwMDAwMDAwMDAwMDAxNCcgaGVpZ2h0PSc3MCcgZmlsbD0nIzhmY2Y4Zicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PScxNTIuOCcgeT0nMTQwJyB3aWR0aD0nMzU3LjInIGhlaWdodD0nNzAnIGZpbGw9JyNmZmUyN2EnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzMxLjQnIHk9JzE4NScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+QmV6aXJrZTwvdGV4dD48cmVjdCB4PSc1MTAuMCcgeT0nMTQwJyB3aWR0aD0nMzM4LjQnIGhlaWdodD0nNzAnIGZpbGw9JyM4ZmNmOGYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNjc5LjInIHk9JzE4NScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TGFuZDwvdGV4dD48cGF0aCBkPSdNNDAuMCAyMTBWMjI0JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQwLjAnIHk9JzI1NCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+MTk0MDwvdGV4dD48cGF0aCBkPSdNMTM0LjAgMjEwVjIyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxMzQuMCcgeT0nMjU0JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz4xOTUwPC90ZXh0PjxwYXRoIGQ9J00yMjguMCAyMTBWMjI0JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzIyOC4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPjE5NjA8L3RleHQ+PHBhdGggZD0nTTMyMi4wIDIxMFYyMjQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzIyLjAnIHk9JzI1NCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+MTk3MDwvdGV4dD48cGF0aCBkPSdNNDE2LjAgMjEwVjIyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc0MTYuMCcgeT0nMjU0JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz4xOTgwPC90ZXh0PjxwYXRoIGQ9J001MTAuMCAyMTBWMjI0JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzUxMC4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPjE5OTA8L3RleHQ+PHBhdGggZD0nTTYwNC4wIDIxMFYyMjQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNjA0LjAnIHk9JzI1NCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+MjAwMDwvdGV4dD48cGF0aCBkPSdNNjk4LjAgMjEwVjIyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2OTguMCcgeT0nMjU0JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz4yMDEwPC90ZXh0PjxwYXRoIGQ9J003OTIuMCAyMTBWMjI0JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9Jzc5Mi4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPjIwMjA8L3RleHQ+PHBhdGggZD0nTTEwNS44IDQ4VjE0MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzggNycgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzEwMS44JyB5PSc0MCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nYm9sZCc+MTk0NzwvdGV4dD48cGF0aCBkPSdNMTUyLjggMTA4VjE0MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzggNycgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzE0OC44JyB5PScxMDAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J2JvbGQnPjE5NTI8L3RleHQ+PHBhdGggZD0nTTUxMC4wIDEwOFYxNDAnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtZGFzaGFycmF5PSc4IDcnIGZpbGw9J25vbmUnLz48dGV4dCB4PSc1MTAuMCcgeT0nMTAwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nYm9sZCc+MTk5MDwvdGV4dD48cGF0aCBkPSdNODQ4LjQgMTA4VjE0MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnIGZpbGw9J25vbmUnLz48dGV4dCB4PSc4NTguNCcgeT0nMTAwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nZW5kJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5oZXV0ZTwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.3
+      }
+     ]
+    },
+    {
+     "anw": "Wie lange bestand das Land beim ersten Mal? Wie lange gab es danach die Bezirke? Rechne.",
+     "loesung": "1952 − 1947 = 5 Jahre\n1990 − 1952 = 38 Jahre",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Frau Kurz wurde 1960 in Halle geboren. Leo sagt: „Als sie ein Baby war, lebte sie im Land Sachsen-Anhalt.“ Stimmt das? Begründe.",
+     "loesung": "Nein. Von 1952 bis 1990 gab es das Land nicht. Halle gehörte damals zum Bezirk Halle. Heute liegt Halle in Sachsen-Anhalt.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

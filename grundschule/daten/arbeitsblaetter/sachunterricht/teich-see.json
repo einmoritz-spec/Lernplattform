@@ -1,0 +1,90 @@
+{
+ "thema": "sachunterricht/teich-see",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Tümpel, Weiher, Teich oder See?",
+   "kurz": "Mit einem Bestimmungsschlüssel vier stehende Gewässer unterscheiden, Folgen ableiten und eine falsche Behauptung prüfen.",
+   "s": {
+    "titel": "Tümpel, Weiher, Teich, See",
+    "groesse": 15,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAwIDQ4NCIgd2lkdGg9IjEwMDAiIGhlaWdodD0iNDg0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9Ijc2IiByeD0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMzMwIiB5PSI1OSIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5Ucm9ja25ldCBlcyBtYW5jaG1hbCBhdXM/PC90ZXh0Pjxwb2x5bGluZSBwb2ludHM9IjY1MCw0OCA3NzAsNDgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBvbHlsaW5lIHBvaW50cz0iNzU1LDM4IDc3Miw0OCA3NTUsNTgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iNzEwIiB5PSIzNiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5qYTwvdGV4dD48cmVjdCB4PSI3ODAiIHk9IjEwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9Ijc2IiByeD0iMzgiIGZpbGw9IiNlNGU0ZTQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iODg1IiB5PSI2MSIgZm9udC1zaXplPSIzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+VMO8bXBlbDwvdGV4dD48cG9seWxpbmUgcG9pbnRzPSIzMzAsODYgMzMwLDEzOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cG9seWxpbmUgcG9pbnRzPSIzMjAsMTI0IDMzMCwxNDAgMzQwLDEyNCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSIzNTUiIHk9IjEyMyIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPm5laW48L3RleHQ+PHJlY3QgeD0iMTAiIHk9IjE0MCIgd2lkdGg9IjY0MCIgaGVpZ2h0PSI3NiIgcng9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjMzMCIgeT0iMTg5IiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPklzdCBlcyB1bnRlbiBkdW5rZWwsIHdlaWwgZXMgc28gdGllZiBpc3Q/PC90ZXh0Pjxwb2x5bGluZSBwb2ludHM9IjY1MCwxNzggNzcwLDE3OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cG9seWxpbmUgcG9pbnRzPSI3NTUsMTY4IDc3MiwxNzggNzU1LDE4OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSI3MTAiIHk9IjE2NiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5qYTwvdGV4dD48cmVjdCB4PSI3ODAiIHk9IjE0MCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI3NiIgcng9IjM4IiBmaWxsPSIjZTRlNGU0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9Ijg4NSIgeT0iMTkxIiBmb250LXNpemU9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtd2VpZ2h0PSJib2xkIj5TZWU8L3RleHQ+PHBvbHlsaW5lIHBvaW50cz0iMzMwLDIxNiAzMzAsMjY4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxwb2x5bGluZSBwb2ludHM9IjMyMCwyNTQgMzMwLDI3MCAzNDAsMjU0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjx0ZXh0IHg9IjM1NSIgeT0iMjUzIiBmb250LXNpemU9IjMyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+bmVpbjwvdGV4dD48cmVjdCB4PSIxMCIgeT0iMjcwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9Ijc2IiByeD0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMzMwIiB5PSIzMTkiIGZvbnQtc2l6ZT0iMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+SGFiZW4gTWVuc2NoZW4gZXMgYW5nZWxlZ3Q/PC90ZXh0Pjxwb2x5bGluZSBwb2ludHM9IjY1MCwzMDggNzcwLDMwOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cG9seWxpbmUgcG9pbnRzPSI3NTUsMjk4IDc3MiwzMDggNzU1LDMxOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSI3MTAiIHk9IjI5NiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5qYTwvdGV4dD48cmVjdCB4PSI3ODAiIHk9IjI3MCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI3NiIgcng9IjM4IiBmaWxsPSIjZTRlNGU0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9Ijg4NSIgeT0iMzIxIiBmb250LXNpemU9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtd2VpZ2h0PSJib2xkIj5UZWljaDwvdGV4dD48cG9seWxpbmUgcG9pbnRzPSIzMzAsMzQ2IDMzMCwzOTgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBvbHlsaW5lIHBvaW50cz0iMzIwLDM4NCAzMzAsNDAwIDM0MCwzODQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iMzU1IiB5PSIzODMiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5uZWluPC90ZXh0PjxyZWN0IHg9IjIyNSIgeT0iNDAwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9Ijc2IiByeD0iMzgiIGZpbGw9IiNlNGU0ZTQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMzMwIiB5PSI0NTEiIGZvbnQtc2l6ZT0iMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgZm9udC13ZWlnaHQ9ImJvbGQiPldlaWhlcjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.484,
+     "breite": 76,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Geh mit jedem Gewässer durch den Schlüssel. Schreibe den Namen auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Gewässer",
+       "Name"
+      ],
+      [
+       "A: immer voll, sehr tief, unten dunkel",
+       "See"
+      ],
+      [
+       "B: im Frühling voll, im Sommer ausgetrocknet",
+       "[Tümpel]"
+      ],
+      [
+       "C: immer voll, flach, von Menschen angelegt",
+       "[Teich]"
+      ],
+      [
+       "D: immer voll, flach, von selbst entstanden",
+       "[Weiher]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "146, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "In welchem Gewässer von A bis D können keine Fische auf Dauer leben? Warum?",
+     "loesung": "Im Tümpel (B). Er trocknet immer wieder aus.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Eine tiefe Kiesgrube ist jetzt immer voll Wasser. Unten ist es dunkel. Lisa sagt: „Das ist ein Teich, weil Menschen es gemacht haben.“ Hat sie recht? Begründe.",
+     "loesung": "Nein, es ist ein See. Es ist so tief, dass es unten dunkel ist. Ein See kann auch von Menschen gemacht sein.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

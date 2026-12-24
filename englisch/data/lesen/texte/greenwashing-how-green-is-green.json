@@ -1,7 +1,7 @@
 {
  "title": "Greenwashing – How Green Is Green?",
  "grade": 10,
- "text": "Walk through any supermarket and you will see it everywhere: leaves on packaging, earthy brown colours, and words like \"natural\", \"eco\" or \"planet-friendly\". Being green sells. Surveys show that most young consumers are willing to pay more for products that are better for the environment. But how many of these promises are actually true?\n\nNot as many as you might think. When the European Commission examined green claims on products and websites in 2020, it found that more than half of them were vague, misleading or simply impossible to check. This practice has a name: greenwashing – making a product or a company look more environmentally friendly than it really is.\n\nGreenwashing comes in many forms. Sometimes companies use vague words that sound good but mean nothing, such as \"eco-friendly\" without any explanation. Sometimes they highlight one small green detail – a bottle made of 30 percent recycled plastic – while hiding much bigger problems, such as the huge amount of plastic the company produces every year. Another popular trick is \"carbon offsetting\": a company keeps polluting but pays for trees to be planted elsewhere and then calls its products \"carbon neutral\". Critics point out that many of these projects are badly controlled and that a newly planted tree needs decades to absorb as much CO₂ as a flight produces in a few hours.\n\nFast fashion is a well-known example. Several clothing brands have launched \"conscious\" or \"green\" collections, while at the same time producing billions of cheap items a year, many of which end up in landfills after being worn only a few times.\n\nGovernments are starting to react. The EU has decided that, from 2026, general claims like \"environmentally friendly\" will only be allowed if companies can prove them, and claims based only on offsetting will be banned. Environmental groups welcome this, but they say consumers also need to stay critical.\n\nSo what can you do? Look for independent labels that are checked by outside organisations, ask where and how a product was made, and remember the simplest rule of sustainability: the greenest product is often the one you don't buy at all.",
+ "text": "Walk through any supermarket and you will see it everywhere: leaves on packaging, earthy brown colours, and words like \"natural\", \"eco\" or \"planet-friendly\". Being green sells. Surveys show that most young consumers are willing to pay more for products that are better for the environment. But how many of these promises are actually true?\n\nNot as many as you might think. When the European Commission examined green claims on products and websites in 2020, it found that more than half of them were vague, misleading or simply impossible to check. This practice has a name: greenwashing – making a product or a company look more environmentally friendly than it really is.\n\nGreenwashing comes in many forms. Sometimes companies use vague words that sound good but mean nothing, such as \"eco-friendly\" without any explanation. Sometimes they highlight one small green detail – a bottle made of 30 percent recycled plastic – while hiding much bigger problems, such as the huge amount of plastic the company produces every year. Another popular trick is \"carbon offsetting\": a company keeps polluting but pays for trees to be planted elsewhere and then calls its products \"carbon neutral\". Critics point out that many of these projects are badly controlled and that a newly planted tree may need many years to absorb as much CO₂ as a single passenger causes in one hour of flying.\n\nFast fashion is a well-known example. Several clothing brands have launched \"conscious\" or \"green\" collections, while at the same time producing billions of cheap items a year, many of which end up in landfills after being worn only a few times.\n\nGovernments are starting to react. Since September 2026, new EU rules have applied: general claims like \"environmentally friendly\" are only allowed if companies can prove them, and product claims such as \"climate neutral\" that are based only on offsetting are banned. Environmental groups welcome this, but they say consumers also need to stay critical.\n\nSo what can you do? Look for independent labels that are checked by outside organisations, ask where and how a product was made, and remember the simplest rule of sustainability: the greenest product is often the one you don't buy at all.",
  "questions": [
   {
    "question": "Why do companies use leaves and brown colours on their packaging?",
@@ -37,7 +37,7 @@
    "question": "Why do critics doubt \"carbon neutral\" claims based on planting trees?",
    "options": [
     "Because trees do not absorb any CO₂ at all",
-    "Poor control, and trees need decades",
+    "Poor control, and trees grow very slowly",
     "Because no trees are planted at all",
     "Because planting trees is far too expensive"
    ],
@@ -50,6 +50,36 @@
     "Only buy second-hand clothes and shoes",
     "The greenest product is the one you don't buy",
     "Pay more for eco products in special shops"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the writer mean by “Being green sells”?",
+   "options": [
+    "Green is the most popular colour for clothes",
+    "Products that seem eco-friendly attract buyers",
+    "Shops only sell environmentally friendly goods",
+    "Selling plants has become a big business"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the writer mention fast fashion?",
+   "options": [
+    "To show that clothes are now made more sustainably",
+    "To show that a “green” label can hide mass production",
+    "To recommend brands with a green collection",
+    "To explain how old clothes are recycled"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the writer's main aim?",
+   "options": [
+    "To advertise products with independent labels",
+    "To stop readers from going to supermarkets",
+    "To help readers see through green promises",
+    "To defend companies against their critics"
    ],
    "correctIndex": 2
   }
@@ -83,7 +113,7 @@
    "correctIndex": 0
   },
   {
-   "question": "From 2026, the EU wants to ban claims based only on offsetting.",
+   "question": "Since September 2026, the EU has banned product claims based only on offsetting.",
    "options": [
     "richtig",
     "falsch",
@@ -160,6 +190,26 @@
   {
    "en": "banned",
    "de": "verboten"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline the tricks companies use to appear environmentally friendly.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "According to the text, companies use several methods. First, their packaging looks natural, with leaves and earthy colours. Second, they use unclear words such as 'eco-friendly' without saying what these words mean.<br><br>Third, they draw attention to one small positive detail, for example some recycled plastic, and keep quiet about larger problems. Fourth, some firms continue to pollute, pay for new trees and then call their products 'carbon neutral'. Finally, clothing brands advertise 'green' collections although they still produce enormous numbers of cheap clothes."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse the linguistic devices the writer uses to involve and convince the reader.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer addresses the reader directly. The text begins with 'Walk through any supermarket', which invites us to picture a familiar situation. The short sentence 'Being green sells' sums up the problem in a memorable way.<br><br>A rhetorical question, 'how many of these promises are actually true?', creates doubt, and the answer 'Not as many as you might think' increases curiosity. Facts from the European Commission make the argument credible. At the end, the question 'So what can you do?' turns the reader from a consumer into someone who can act."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss who is more responsible for stopping greenwashing: the state or consumers.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Consumers can do something against greenwashing. They can look for independent labels, ask questions and refuse to buy products with empty promises. If enough people do this, companies will have to react.<br><br>Yet it is very hard to check every claim while shopping. Most people have neither the time nor the information. Governments, however, can ban misleading words and punish companies that break the rules. In my opinion, the state therefore has the greater responsibility, while consumers should remain critical and support strict laws."
   }
  ]
 }

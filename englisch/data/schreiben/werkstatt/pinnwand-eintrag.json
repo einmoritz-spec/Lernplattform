@@ -16,11 +16,11 @@
  "tasks": [
   {
    "prompt": "Write a pinboard post (40–60 words) about a clean-up day in the town park. Say what you want to do, when and where you meet and what to bring.",
-   "sample": "Clean-up day in the park!\nWhat: We collect rubbish and make our park clean.\nWhen: Saturday, 10 a.m. to 12 noon\nWhere: Meet at the main gate.\nBring: gloves and a bag.\nWho wants to join us? Please write a comment. Thank you!"
+   "sample": "Clean-up day in the park!<br>What: We collect rubbish and make our park clean.<br>When: Saturday, 10 a.m. to 12 noon<br>Where: Meet at the main gate.<br>Bring: gloves and a bag.<br>Who wants to join us? Please write a comment. Thank you!"
   },
   {
    "prompt": "Write a post for the pinboard in which you offer help at the animal shelter or in your neighbourhood. Say what you can do and when you have time (40–60 words).",
-   "sample": "I can help at the animal shelter!\nI love dogs, and I can walk them after school on Tuesdays and Thursdays. I can also help clean the cages on Saturday morning. Who wants to come with me? Write a comment below. It will be fun!"
+   "sample": "I can help at the animal shelter!<br>I love dogs, and I can walk them after school on Tuesdays and Thursdays. I can also help clean the cages on Saturday morning. Who wants to come with me? Write a comment below. It will be fun!"
   }
  ]
 }

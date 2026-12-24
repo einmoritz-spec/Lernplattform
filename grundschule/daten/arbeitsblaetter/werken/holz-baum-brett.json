@@ -1,0 +1,61 @@
+{
+ "thema": "werken/holz-baum-brett",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Vom Baum zum trockenen Brett",
+   "kurz": "Den Weg des Holzes ordnen, am Holzpolter erklären und herausfinden, warum Bretter vor dem Bauen trocknen.",
+   "s": {
+    "titel": "Vom Baum zum Brett",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Nummeriere die Schritte von 1 bis 6.",
+     "geschichte": "eigen",
+     "text": "Die Försterin markiert den Baum.\nDer Forstwirt fällt den Baum und entfernt die Äste.\nDer Rückezug bringt die Stämme an den Waldweg.\nDer Lastwagen holt die Stämme am Waldweg ab.\nIm Sägewerk werden die Stämme zu Brettern gesägt.\nDie Bretter werden getrocknet.",
+     "typ": "ordnen",
+     "niveau": 1,
+     "reihe": [
+      2,
+      5,
+      0,
+      4,
+      1,
+      3
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjAiIHdpZHRoPSIxNzAwIiBoZWlnaHQ9IjYwMCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgc2Fucy1zZXJpZiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI0NiIgY3k9IjM4LjMiIHI9IjgiIGZpbGw9IiNlM2M5YTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSI0NiIgY3k9IjM4LjMiIHI9IjQuOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iNDYiIGN5PSIzOC4zIiByPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iNjIiIGN5PSIzOC4zIiByPSI4IiBmaWxsPSIjZTNjOWEwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iNjIiIGN5PSIzOC4zIiByPSI0Ljk2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjYyIiBjeT0iMzguMyIgcj0iMi40IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9Ijc4IiBjeT0iMzguMyIgcj0iOCIgZmlsbD0iI2UzYzlhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9Ijc4IiBjeT0iMzguMyIgcj0iNC45NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSI3OCIgY3k9IjM4LjMiIHI9IjIuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSI5NCIgY3k9IjM4LjMiIHI9IjgiIGZpbGw9IiNlM2M5YTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSI5NCIgY3k9IjM4LjMiIHI9IjQuOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iOTQiIGN5PSIzOC4zIiByPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTEwIiBjeT0iMzguMyIgcj0iOCIgZmlsbD0iI2UzYzlhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9IjExMCIgY3k9IjM4LjMiIHI9IjQuOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTEwIiBjeT0iMzguMyIgcj0iMi40IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjEyNiIgY3k9IjM4LjMiIHI9IjgiIGZpbGw9IiNlM2M5YTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSIxMjYiIGN5PSIzOC4zIiByPSI0Ljk2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjEyNiIgY3k9IjM4LjMiIHI9IjIuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSI1NCIgY3k9IjI0LjgiIHI9IjgiIGZpbGw9IiNlM2M5YTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSI1NCIgY3k9IjI0LjgiIHI9IjQuOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iNTQiIGN5PSIyNC44IiByPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iNzAiIGN5PSIyNC44IiByPSI4IiBmaWxsPSIjZTNjOWEwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iNzAiIGN5PSIyNC44IiByPSI0Ljk2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjcwIiBjeT0iMjQuOCIgcj0iMi40IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9Ijg2IiBjeT0iMjQuOCIgcj0iOCIgZmlsbD0iI2UzYzlhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9Ijg2IiBjeT0iMjQuOCIgcj0iNC45NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSI4NiIgY3k9IjI0LjgiIHI9IjIuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSIxMDIiIGN5PSIyNC44IiByPSI4IiBmaWxsPSIjZTNjOWEwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iMTAyIiBjeT0iMjQuOCIgcj0iNC45NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSIxMDIiIGN5PSIyNC44IiByPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTE4IiBjeT0iMjQuOCIgcj0iOCIgZmlsbD0iI2UzYzlhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9IjExOCIgY3k9IjI0LjgiIHI9IjQuOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTE4IiBjeT0iMjQuOCIgcj0iMi40IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjYyIiBjeT0iMTEuMyIgcj0iOCIgZmlsbD0iI2UzYzlhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9IjYyIiBjeT0iMTEuMyIgcj0iNC45NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSI2MiIgY3k9IjExLjMiIHI9IjIuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSI3OCIgY3k9IjExLjMiIHI9IjgiIGZpbGw9IiNlM2M5YTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSI3OCIgY3k9IjExLjMiIHI9IjQuOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iNzgiIGN5PSIxMS4zIiByPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iOTQiIGN5PSIxMS4zIiByPSI4IiBmaWxsPSIjZTNjOWEwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iOTQiIGN5PSIxMS4zIiByPSI0Ljk2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9Ijk0IiBjeT0iMTEuMyIgcj0iMi40IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjExMCIgY3k9IjExLjMiIHI9IjgiIGZpbGw9IiNlM2M5YTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSIxMTAiIGN5PSIxMS4zIiByPSI0Ljk2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjExMCIgY3k9IjExLjMiIHI9IjIuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48cmVjdCB4PSIxNC41IiB5PSIzNiIgd2lkdGg9IjMiIGhlaWdodD0iMTAiIHJ4PSIwIiBmaWxsPSIjOTk5IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHBhdGggZD0iTTYgMzcgTDE2IDggTDI2IDM3IFoiIGZpbGw9IiNkZGQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciLz48cmVjdCB4PSIxNTIuNSIgeT0iMzYiIHdpZHRoPSIzIiBoZWlnaHQ9IjEwIiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxwYXRoIGQ9Ik0xNDQgMzcgTDE1NCA4IEwxNjQgMzcgWiIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxsaW5lIHgxPSIyIiB5MT0iNDYuNSIgeDI9IjE2OCIgeTI9IjQ2LjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48bGluZSB4MT0iMiIgeTE9IjU4IiB4Mj0iMTY4IiB5Mj0iNTgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48bGluZSB4MT0iMTAiIHkxPSI1MiIgeDI9IjE2MCIgeTI9IjUyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48L3N2Zz4=",
+     "ratio": 0.3529,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 85,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schau den Holzpolter am Waldweg an. Was ist mit den Stämmen schon passiert? Was kommt als Nächstes? Nie auf Holzpolter klettern!",
+     "loesung": "Gefällt, entastet und hergebracht. Nun holt sie ein Lastwagen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Tim schraubt 5 nasse Bretter dicht nebeneinander fest, jedes ist 20 cm breit. Später sind sie trocken und nur noch 19 cm breit. Wie viele cm Holz sind es vorher und nachher? Was sieht Tim? Was hat er vergessen?",
+     "loesung": "Vorher 100 cm, nachher 95 cm. Er sieht Lücken. Er hat vergessen, dass Holz beim Trocknen schmaler wird.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -52,6 +52,36 @@
     "It is only for people born in the USA"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Why does the author mention Andrew Carnegie and Oprah Winfrey?",
+   "options": [
+    "As economists who have studied the incomes of young Americans",
+    "As examples of people whose success seemed to confirm the Dream",
+    "As immigrants who were turned away when they reached Ellis Island",
+    "As politicians who promised to make education much cheaper"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does 'out of reach' mean in the second paragraph?",
+   "options": [
+    "easy to get",
+    "no longer wanted",
+    "impossible to achieve",
+    "difficult to understand"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How would you describe the ending of the text?",
+   "options": [
+    "Completely hopeless",
+    "Openly sarcastic",
+    "Proudly triumphant",
+    "Cautiously hopeful"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -118,6 +148,76 @@
   {
    "question": "Is there a \"German Dream\"? Compare it with the American Dream.",
    "sample": "In Germany, success is often connected with a good education and a secure job rather than with becoming rich. The state offers more security, for example free universities and health insurance, but the idea of the self-made millionaire is less important than in the USA."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "immigrants",
+   "de": "Einwanderer"
+  },
+  {
+   "en": "promise",
+   "de": "Versprechen"
+  },
+  {
+   "en": "surveys",
+   "de": "Umfragen"
+  },
+  {
+   "en": "wages",
+   "de": "Löhne"
+  },
+  {
+   "en": "costs",
+   "de": "Kosten"
+  },
+  {
+   "en": "healthcare",
+   "de": "Gesundheitsversorgung"
+  },
+  {
+   "en": "education",
+   "de": "Bildung"
+  },
+  {
+   "en": "debt",
+   "de": "Schulden"
+  },
+  {
+   "en": "parents",
+   "de": "Eltern"
+  },
+  {
+   "en": "segregation",
+   "de": "Trennung, Segregation"
+  },
+  {
+   "en": "businesses",
+   "de": "Unternehmen"
+  },
+  {
+   "en": "opportunity",
+   "de": "Chance, Möglichkeit"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Describe the idea of the American Dream and how its meaning may have changed, according to the text.",
+   "words": "ca. 150 Wörter",
+   "sample": "The American Dream is the belief that every person in the United States can become successful if they work hard, regardless of their background or wealth. For a long time, this idea attracted millions of immigrants, and famous examples of people who rose from modest beginnings appeared to show that it was true.<br><br>Nowadays, many Americans doubt it, because pay has hardly increased while important things such as housing and education have become far more expensive. Fewer people earn more than their parents did.<br><br>However, the text argues that the dream still exists. Immigrants are particularly likely to set up their own firms and often regard the country as a place full of chances. The goal may simply be more modest today: instead of great riches, many hope for a steady job, a house of their own and a better future for their children."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine how the author uses evidence and contrasts to question the American Dream.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author begins by presenting the American Dream as 'the story the United States tells about itself'. The word 'story' is revealing: a story can inspire people, but it need not be entirely true. The first paragraph then supports it with well-known names, and the verb 'seemed' already hints at doubt.<br><br>The words 'Today, however' open the critical part. A clear contrast is drawn between wages that 'have hardly risen' and costs that 'have exploded'. The dramatic verb creates the image of prices rising out of control. The author also relies on evidence: surveys, economists and especially Raj Chetty's research. The comparison between 90 per cent and about half makes the decline easy to grasp and sounds objective. Words like 'suggests', however, show that the author is careful with research results.<br><br>The expression 'And yet' introduces a second contrast, this time in favour of the dream. The example of immigrants links the ending to Ellis Island in the introduction.<br><br>Finally, 'Perhaps' offers a new interpretation rather than a yes or no. The question in the title is therefore answered indirectly: the dream survives, but in a smaller form."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the statement that hard work is enough to succeed in life.",
+   "words": "ca. 200 Wörter",
+   "sample": "'If you work hard enough, you can achieve anything.' This sentence sounds encouraging, but is it true?<br><br>Certainly, effort matters. Talented people who never practise or give up at the first difficulty rarely reach their goals. Believing that our actions make a difference also gives us the energy to try. Many immigrants have built successful businesses through years of long hours.<br><br>However, hard work alone does not explain success. A nurse or a cleaner may work extremely hard and still struggle to pay the rent. Children do not start from the same point: some have quiet rooms, private tutors and parents with useful contacts, while others have to look after younger brothers and sisters. Illness, economic crises and simple luck play a part, too.<br><br>The danger of the statement is its other side. If anyone can succeed by working, then people who are poor must be lazy. That is unfair. In my view, effort is necessary but not sufficient. A society should therefore provide good schools and affordable health care, so that hard work has a real chance to pay off."
   }
  ]
 }

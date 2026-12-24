@@ -24,7 +24,9 @@
      "task": "Verbinde mit 'so that': He studied hard. He wanted to pass the exam.",
      "answers": [
       "He studied hard so that he could pass the exam",
-      "he studied hard so that he would pass the exam"
+      "he studied hard so that he would pass the exam",
+      "He studied hard so that he might pass the exam",
+      "He studied hard so that he would be able to pass the exam"
      ]
     },
     {
@@ -56,7 +58,8 @@
     {
      "task": "Verbinde mit einem Relativsatz: I know a girl. She plays the violin.",
      "answers": [
-      "I know a girl who plays the violin."
+      "I know a girl who plays the violin.",
+      "I know a girl that plays the violin"
      ]
     },
     {
@@ -89,7 +92,8 @@
      "task": "Verbinde mit 'who': My teacher is very strict. She comes from Wales.",
      "answers": [
       "My teacher, who comes from Wales, is very strict.",
-      "My teacher who comes from Wales is very strict."
+      "My teacher who comes from Wales is very strict.",
+      "My teacher, who is very strict, comes from Wales"
      ]
     }
    ]
@@ -130,7 +134,8 @@
     {
      "task": "Verbinde mit 'until': We waited. The rain stopped.",
      "answers": [
-      "We waited until the rain stopped."
+      "We waited until the rain stopped.",
+      "We waited until the rain had stopped"
      ]
     },
     {
@@ -144,7 +149,167 @@
      "task": "Verbinde mit 'as well as': He plays football. He plays tennis.",
      "answers": [
       "He plays football as well as tennis.",
-      "He plays tennis as well as football."
+      "He plays tennis as well as football.",
+      "As well as playing football, he plays tennis",
+      "As well as playing tennis, he plays football"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: and, but, or, because, so",
+   "items": [
+    {
+     "task": "Verbinde mit 'but': I like dogs. My sister likes cats.",
+     "answers": [
+      "I like dogs, but my sister likes cats"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'because': We stayed inside. It was cold.",
+     "answers": [
+      "We stayed inside because it was cold",
+      "Because it was cold, we stayed inside"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'so': It was my birthday. We had a party.",
+     "answers": [
+      "It was my birthday, so we had a party"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'or': You can have juice. You can have water.",
+     "answers": [
+      "You can have juice or you can have water",
+      "You can have juice or water",
+      "You can have juice, or you can have water"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'and': Ben washed the car. He cleaned the windows.",
+     "answers": [
+      "Ben washed the car and cleaned the windows",
+      "Ben washed the car and he cleaned the windows"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'when': I get home. I feed my rabbit.",
+     "answers": [
+      "When I get home, I feed my rabbit",
+      "I feed my rabbit when I get home"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bedingung, Gegensatz und Grund (Klasse 9)",
+   "items": [
+    {
+     "task": "Verbinde mit 'despite': He was ill. He went to school.",
+     "answers": [
+      "Despite being ill, he went to school",
+      "He went to school despite being ill",
+      "Despite his illness, he went to school",
+      "He went to school despite his illness"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'if': She didn't set an alarm. She overslept.",
+     "answers": [
+      "If she had set an alarm, she wouldn't have overslept",
+      "She wouldn't have overslept if she had set an alarm"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'because of': The match was cancelled. It snowed heavily.",
+     "answers": [
+      "The match was cancelled because of the heavy snow",
+      "Because of the heavy snow, the match was cancelled",
+      "The match was cancelled because of heavy snow",
+      "Because of heavy snow, the match was cancelled"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'even though': They lost the game. They played well.",
+     "answers": [
+      "They lost the game even though they played well",
+      "Even though they played well, they lost the game"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'as long as': You can borrow my bike. You bring it back tonight.",
+     "answers": [
+      "You can borrow my bike as long as you bring it back tonight",
+      "As long as you bring it back tonight, you can borrow my bike"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'so … that': The box was very heavy. I couldn't lift it.",
+     "answers": [
+      "The box was so heavy that I couldn't lift it",
+      "The box was so heavy I couldn't lift it"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'in case': Take a jacket. It might get cold.",
+     "answers": [
+      "Take a jacket in case it gets cold",
+      "Take a jacket in case it might get cold",
+      "In case it gets cold, take a jacket"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Partizipien und gehobene Verknüpfer",
+   "items": [
+    {
+     "task": "Verbinde mit 'Having': She had finished the report. Then she went home.",
+     "answers": [
+      "Having finished the report, she went home",
+      "Having finished her report, she went home"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'whereas': My brother loves crowds. I prefer quiet places.",
+     "answers": [
+      "My brother loves crowds, whereas I prefer quiet places",
+      "Whereas my brother loves crowds, I prefer quiet places"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'Not only': The plan is expensive. It is also risky.",
+     "answers": [
+      "Not only is the plan expensive, but it is also risky",
+      "Not only is the plan expensive, it is also risky",
+      "Not only is the plan expensive but also risky"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'the fact that': He arrived late. This annoyed everyone.",
+     "answers": [
+      "The fact that he arrived late annoyed everyone"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'which': Prices have risen sharply. This worries many families.",
+     "answers": [
+      "Prices have risen sharply, which worries many families"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'provided that': We will support the project. It is properly funded.",
+     "answers": [
+      "We will support the project provided that it is properly funded",
+      "Provided that it is properly funded, we will support the project"
+     ]
+    },
+    {
+     "task": "Verbinde mit 'No sooner': We had left the house. It started to pour.",
+     "answers": [
+      "No sooner had we left the house than it started to pour",
+      "No sooner had we left the house than it began to pour"
      ]
     }
    ]

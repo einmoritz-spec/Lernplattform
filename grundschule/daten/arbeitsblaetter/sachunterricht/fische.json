@@ -1,0 +1,95 @@
+{
+ "thema": "sachunterricht/fische",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Was kann welcher Teil am Fisch?",
+   "kurz": "Körperteile eines Fisches benennen, ihre Aufgaben anwenden und erklären, warum die Makrele immer schwimmen muss.",
+   "s": {
+    "titel": "Was kann welcher Teil am Fisch?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe zu den Zahlen: Schwanzflosse, Bauchflosse, Seitenlinie, Brustflosse, Rückenflosse, Kiemendeckel.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MDAgMjcwJyB3aWR0aD0nNzAwJyBoZWlnaHQ9JzI3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00yNzAgNjIgUTMzMCA1IDQyMCA1OCBaJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J001MjAgMTIwIEw2MjUgNTUgUTYwMCAxMjAgNjI1IDE5MCBaJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00zMzAgMTgwIFEzNDAgMjQwIDM5NSAyMzIgTDM5MCAxODUgWicgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNOTUgMTI1IFExODAgNDUgMzIwIDUyIFE0MzAgNjIgNTI1IDExMCBMNTI1IDEzMiBRNDMwIDE5MCAzMDAgMTkyIFExNzAgMTkwIDk1IDEyNSBaJyBmaWxsPScjZWVlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE0NScgY3k9JzEwNScgcj0nMTAnIGZpbGw9J2JsYWNrJy8+PHBhdGggZD0nTTk3IDEyOCBMMTM1IDEzNScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMjAwIDcyIFEyNDUgMTI1IDIwMCAxODInIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTIzMCAxMDggUTM4MCAxMDAgNTE1IDEyMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtZGFzaGFycmF5PSc2IDgnLz48cGF0aCBkPSdNMjM1IDE0NSBRMzE1IDEzNSAzMDUgMTc1IFEyNjUgMTgwIDIzNSAxNDUgWicgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMzU1JyB5MT0nMzcnIHgyPSc0NTUnIHkyPSczMicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48Y2lyY2xlIGN4PSc0NTUnIGN5PSczMicgcj0nMjUuNScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDU1JyB5PSc0My45JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE8L3RleHQ+PGxpbmUgeDE9JzU5NScgeTE9JzE1MCcgeDI9JzY3MCcgeTI9JzIwMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48Y2lyY2xlIGN4PSc2NzAnIGN5PScyMDAnIHI9JzI1LjUnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzY3MCcgeT0nMjExLjknIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MjwvdGV4dD48bGluZSB4MT0nMjgwJyB5MT0nMTYyJyB4Mj0nMjQwJyB5Mj0nMjM4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjxjaXJjbGUgY3g9JzI0MCcgY3k9JzIzOCcgcj0nMjUuNScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjQwJyB5PScyNDkuOScgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4zPC90ZXh0PjxsaW5lIHgxPSczNzAnIHkxPScyMTUnIHgyPSc0NjAnIHkyPScyNDUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PGNpcmNsZSBjeD0nNDYwJyBjeT0nMjQ1JyByPScyNS41JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0NjAnIHk9JzI1Ni45JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjQ8L3RleHQ+PGxpbmUgeDE9JzIxMicgeTE9Jzk1JyB4Mj0nMTQwJyB5Mj0nMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PGNpcmNsZSBjeD0nMTQwJyBjeT0nMzAnIHI9JzI1LjUnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzE0MCcgeT0nNDEuOScgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz41PC90ZXh0PjxsaW5lIHgxPSc0NDAnIHkxPScxMTMnIHgyPSc1MDUnIHkyPSczMicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48Y2lyY2xlIGN4PSc1MDUnIGN5PSczMicgcj0nMjUuNScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNTA1JyB5PSc0My45JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjY8L3RleHQ+PC9zdmc+",
+     "ratio": 0.3857,
+     "breite": 56,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "[Rückenflosse]",
+       "4",
+       "[Bauchflosse]"
+      ],
+      [
+       "2",
+       "[Schwanzflosse]",
+       "5",
+       "[Kiemendeckel]"
+      ],
+      [
+       "3",
+       "[Brustflosse]",
+       "6",
+       "[Seitenlinie]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "12, 0, 12, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "",
+     "text": "**Kiemen** unter dem Deckel holen Sauerstoff aus dem Wasser. Die **Schwanzflosse** treibt an. **Brust- und Bauchflossen** lenken und bremsen. Die **Seitenlinie** spürt Hindernisse.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Was nutzt der Fisch zum Bremsen? Womit merkt er im Trüben etwas? Womit flieht er?",
+     "loesung": "Brust- und Bauchflossen, Seitenlinie, Schwanzflosse.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mit der Schwimmblase, einem Sack voll Gas, schwebt ein Fisch ohne Mühe. Die Makrele hat keine. Was muss sie tun? Warum?",
+     "loesung": "Sie muss immer schwimmen, sonst sinkt sie, weil nichts sie in der Schwebe hält.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

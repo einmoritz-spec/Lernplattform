@@ -1,0 +1,94 @@
+{
+ "thema": "werken/foerdertechnik",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Warum kippt der Kran nicht?",
+   "kurz": "Kranteile benennen und untersuchen, wie Last, Abstand zum Turm und Gegengewicht zusammenspielen.",
+   "s": {
+    "titel": "Warum kippt der Kran nicht?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Probiere es aus:** Halte eine volle Flasche nah am Bauch, dann weit vor dir.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Beschrifte den Kran: **Turm**, **Ausleger**, **Gegengewicht**.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xIC0xIDE0MCA2MCIgd2lkdGg9IjE0MDAiIGhlaWdodD0iNjAwIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsNCkiPjxsaW5lIHgxPSI0MCIgeTE9IjUyIiB4Mj0iMTAwIiB5Mj0iNTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cmVjdCB4PSI2MyIgeT0iNDgiIHdpZHRoPSIxNCIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjY3LjUiIHk9IjEyIiB3aWR0aD0iNSIgaGVpZ2h0PSIzNiIgcng9IjAiIGZpbGw9IiNmMmNmNjMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iNjcuNSIgeTE9IjE4IiB4Mj0iNzIuNSIgeTI9IjEyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjY3LjUiIHkxPSIyNSIgeDI9IjcyLjUiIHkyPSIxOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxsaW5lIHgxPSI2Ny41IiB5MT0iMzIiIHgyPSI3Mi41IiB5Mj0iMjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48bGluZSB4MT0iNjcuNSIgeTE9IjM5IiB4Mj0iNzIuNSIgeTI9IjMzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjY3LjUiIHkxPSI0NiIgeDI9IjcyLjUiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxyZWN0IHg9IjUwIiB5PSI5IiB3aWR0aD0iNTIiIGhlaWdodD0iNCIgcng9IjAiIGZpbGw9IiNmMmNmNjMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSI1MCIgeT0iMTMiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIwIiBmaWxsPSIjNzc3IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9Ijk4IiB5MT0iMTMiIHgyPSI5OCIgeTI9IjMwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iOTMuNSIgeT0iMzAiIHdpZHRoPSI5IiBoZWlnaHQ9IjgiIHJ4PSIwIiBmaWxsPSIjYzlhNTc0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PC9nPjxsaW5lIHgxPSI1NCIgeTE9IjIyIiB4Mj0iNDYiIHkyPSIyOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjAiIHk9IjIzIiB3aWR0aD0iNDYiIGhlaWdodD0iMTEiIHJ4PSIxLjUiIGZpbGw9IndoaXRlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjcyIiB5MT0iNDQiIHgyPSI4NiIgeTI9IjUwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iODYiIHk9IjQ1IiB3aWR0aD0iNTIiIGhlaWdodD0iMTEiIHJ4PSIxLjUiIGZpbGw9IndoaXRlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjkwIiB5MT0iMTQiIHgyPSI5MiIgeTI9IjExIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iNzAiIHk9IjAiIHdpZHRoPSI1MiIgaGVpZ2h0PSIxMSIgcng9IjEuNSIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48L3N2Zz4=",
+     "ratio": 0.4286,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 116,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xIC0xIDE0MCA2MCIgd2lkdGg9IjE0MDAiIGhlaWdodD0iNjAwIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsNCkiPjxsaW5lIHgxPSI0MCIgeTE9IjUyIiB4Mj0iMTAwIiB5Mj0iNTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cmVjdCB4PSI2MyIgeT0iNDgiIHdpZHRoPSIxNCIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjY3LjUiIHk9IjEyIiB3aWR0aD0iNSIgaGVpZ2h0PSIzNiIgcng9IjAiIGZpbGw9IiNmMmNmNjMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iNjcuNSIgeTE9IjE4IiB4Mj0iNzIuNSIgeTI9IjEyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjY3LjUiIHkxPSIyNSIgeDI9IjcyLjUiIHkyPSIxOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxsaW5lIHgxPSI2Ny41IiB5MT0iMzIiIHgyPSI3Mi41IiB5Mj0iMjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48bGluZSB4MT0iNjcuNSIgeTE9IjM5IiB4Mj0iNzIuNSIgeTI9IjMzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjY3LjUiIHkxPSI0NiIgeDI9IjcyLjUiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxyZWN0IHg9IjUwIiB5PSI5IiB3aWR0aD0iNTIiIGhlaWdodD0iNCIgcng9IjAiIGZpbGw9IiNmMmNmNjMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSI1MCIgeT0iMTMiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIwIiBmaWxsPSIjNzc3IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9Ijk4IiB5MT0iMTMiIHgyPSI5OCIgeTI9IjMwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iOTMuNSIgeT0iMzAiIHdpZHRoPSI5IiBoZWlnaHQ9IjgiIHJ4PSIwIiBmaWxsPSIjYzlhNTc0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PC9nPjxsaW5lIHgxPSI1NCIgeTE9IjIyIiB4Mj0iNDYiIHkyPSIyOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjAiIHk9IjIzIiB3aWR0aD0iNDYiIGhlaWdodD0iMTEiIHJ4PSIxLjUiIGZpbGw9IndoaXRlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHRleHQgeD0iMjMuMCIgeT0iMzAuNSIgZm9udC1zaXplPSI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjYzYyODI4IiBzdHJva2U9Im5vbmUiPkdlZ2VuZ2V3aWNodDwvdGV4dD48bGluZSB4MT0iNzIiIHkxPSI0NCIgeDI9Ijg2IiB5Mj0iNTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSI4NiIgeT0iNDUiIHdpZHRoPSI1MiIgaGVpZ2h0PSIxMSIgcng9IjEuNSIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48dGV4dCB4PSIxMTIuMCIgeT0iNTIuNSIgZm9udC1zaXplPSI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjYzYyODI4IiBzdHJva2U9Im5vbmUiPlR1cm08L3RleHQ+PGxpbmUgeDE9IjkwIiB5MT0iMTQiIHgyPSI5MiIgeTI9IjExIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iNzAiIHk9IjAiIHdpZHRoPSI1MiIgaGVpZ2h0PSIxMSIgcng9IjEuNSIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48dGV4dCB4PSI5Ni4wIiB5PSI3LjUiIGZvbnQtc2l6ZT0iNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iI2M2MjgyOCIgc3Ryb2tlPSJub25lIj5BdXNsZWdlcjwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.4203
+      }
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Je weiter außen die Last hängt, desto …\n+ leichter kippt der Kran um.\n- sicherer steht der Kran.",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Alle drei Kräne haben das gleiche Gegengewicht. Welcher kippt am ehesten nach vorn? Welcher am wenigsten? Begründe.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgNTUiIHdpZHRoPSIyMDAwIiBoZWlnaHQ9IjU1MCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgc2Fucy1zZXJpZiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLC03KSI+PGxpbmUgeDE9IjIiIHkxPSI1MiIgeDI9IjYyIiB5Mj0iNTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cmVjdCB4PSIyNSIgeT0iNDgiIHdpZHRoPSIxNCIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjI5LjUiIHk9IjEyIiB3aWR0aD0iNSIgaGVpZ2h0PSIzNiIgcng9IjAiIGZpbGw9IiNmMmNmNjMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMjkuNSIgeTE9IjE4IiB4Mj0iMzQuNSIgeTI9IjEyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjI5LjUiIHkxPSIyNSIgeDI9IjM0LjUiIHkyPSIxOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxsaW5lIHgxPSIyOS41IiB5MT0iMzIiIHgyPSIzNC41IiB5Mj0iMjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48bGluZSB4MT0iMjkuNSIgeTE9IjM5IiB4Mj0iMzQuNSIgeTI9IjMzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjI5LjUiIHkxPSI0NiIgeDI9IjM0LjUiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxyZWN0IHg9IjEyIiB5PSI5IiB3aWR0aD0iNTIiIGhlaWdodD0iNCIgcng9IjAiIGZpbGw9IiNmMmNmNjMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSIxMiIgeT0iMTMiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIwIiBmaWxsPSIjNzc3IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjYyIiB5MT0iMTMiIHgyPSI2MiIgeTI9IjMwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iNTcuNSIgeT0iMzAiIHdpZHRoPSI5IiBoZWlnaHQ9IjgiIHJ4PSIwIiBmaWxsPSIjYzlhNTc0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjY3IiB5MT0iNTIiIHgyPSIxMjciIHkyPSI1MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxyZWN0IHg9IjkwIiB5PSI0OCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjQiIHJ4PSIwIiBmaWxsPSIjOTk5IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iOTQuNSIgeT0iMTIiIHdpZHRoPSI1IiBoZWlnaHQ9IjM2IiByeD0iMCIgZmlsbD0iI2YyY2Y2MyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI5NC41IiB5MT0iMTgiIHgyPSI5OS41IiB5Mj0iMTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48bGluZSB4MT0iOTQuNSIgeTE9IjI1IiB4Mj0iOTkuNSIgeTI9IjE5IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9Ijk0LjUiIHkxPSIzMiIgeDI9Ijk5LjUiIHkyPSIyNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxsaW5lIHgxPSI5NC41IiB5MT0iMzkiIHgyPSI5OS41IiB5Mj0iMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48bGluZSB4MT0iOTQuNSIgeTE9IjQ2IiB4Mj0iOTkuNSIgeTI9IjQwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHJlY3QgeD0iNzciIHk9IjkiIHdpZHRoPSI1MiIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iI2YyY2Y2MyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9Ijc3IiB5PSIxMyIgd2lkdGg9IjkiIGhlaWdodD0iOSIgcng9IjAiIGZpbGw9IiM3NzciIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTA3IiB5MT0iMTMiIHgyPSIxMDciIHkyPSIzMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjEwMi41IiB5PSIzMCIgd2lkdGg9IjkiIGhlaWdodD0iOCIgcng9IjAiIGZpbGw9IiNjOWE1NzQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTMyIiB5MT0iNTIiIHgyPSIxOTIiIHkyPSI1MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxyZWN0IHg9IjE1NSIgeT0iNDgiIHdpZHRoPSIxNCIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjE1OS41IiB5PSIxMiIgd2lkdGg9IjUiIGhlaWdodD0iMzYiIHJ4PSIwIiBmaWxsPSIjZjJjZjYzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE1OS41IiB5MT0iMTgiIHgyPSIxNjQuNSIgeTI9IjEyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjE1OS41IiB5MT0iMjUiIHgyPSIxNjQuNSIgeTI9IjE5IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjE1OS41IiB5MT0iMzIiIHgyPSIxNjQuNSIgeTI9IjI2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjE1OS41IiB5MT0iMzkiIHgyPSIxNjQuNSIgeTI9IjMzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PGxpbmUgeDE9IjE1OS41IiB5MT0iNDYiIHgyPSIxNjQuNSIgeTI9IjQwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHJlY3QgeD0iMTQyIiB5PSI5IiB3aWR0aD0iNTIiIGhlaWdodD0iNCIgcng9IjAiIGZpbGw9IiNmMmNmNjMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSIxNDIiIHk9IjEzIiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMCIgZmlsbD0iIzc3NyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxOTIiIHkxPSIxMyIgeDI9IjE5MiIgeTI9IjMwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iMTg3LjUiIHk9IjMwIiB3aWR0aD0iOSIgaGVpZ2h0PSI4IiByeD0iMCIgZmlsbD0iI2M5YTU3NCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjE4Ny41IiB5PSIzOCIgd2lkdGg9IjkiIGhlaWdodD0iOCIgcng9IjAiIGZpbGw9IiNjOWE1NzQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48L2c+PHRleHQgeD0iMzIiIHk9IjUzLjUiIGZvbnQtc2l6ZT0iOC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5BPC90ZXh0Pjx0ZXh0IHg9Ijk3IiB5PSI1My41IiBmb250LXNpemU9IjguNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+QjwvdGV4dD48dGV4dCB4PSIxNjIiIHk9IjUzLjUiIGZvbnQtc2l6ZT0iOC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5DPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.275,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 125,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "",
+     "loesung": "C am ehesten: schwere Last, weit außen. B am wenigsten: leichte Last, nah am Turm.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ben baut ein riesiges Gegengewicht an. Er sagt: „Jetzt kann der Kran nie mehr kippen.“ Am Haken hängt nichts. Stimmt das? Begründe.",
+     "loesung": "Nein. Ohne Last kann das große Gegengewicht den Kran nach hinten kippen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

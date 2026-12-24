@@ -1,0 +1,283 @@
+{
+ "thema": "mathe/rechengesetze",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Plus leicht gemacht: eine Zahl gibt ab",
+   "kurz": "Summen durch gegensinniges Verändern leichter rechnen und prüfen, ob das auch bei Minus geht.",
+   "s": {
+    "titel": "Plus leicht gemacht",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Eine Zahl gibt der anderen etwas ab. Die **Summe bleibt gleich**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzYgMjcnIHdpZHRoPSc3MDQnIGhlaWdodD0nMTA4JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc2Jz48cmVjdCB4PScyMC4wJyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PScyMi42JyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PScyNS4yJyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PScyNy44JyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSczMC40JyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSczMy4wJyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSczNS42JyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSczOC4yJyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc0MC44JyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc0My40MDAwMDAwMDAwMDAwMDYnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzQ2LjAnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzQ4LjYnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzUxLjInIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzUzLjgwMDAwMDAwMDAwMDAwNCcgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNTYuNCcgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNTkuMCcgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNjEuNicgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNjQuMicgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNjYuODAwMDAwMDAwMDAwMDEnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzY5LjQnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzcyLjAnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9Jzc0LjYnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9Jzc3LjInIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9Jzc5LjgwMDAwMDAwMDAwMDAxJyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc4Mi40JyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc4NS4wJyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc4Ny42MDAwMDAwMDAwMDAwMScgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nOTAuMicgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nOTIuOCcgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nOTUuNCcgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nOTguMCcgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nMTAwLjYwMDAwMDAwMDAwMDAxJyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PScxMDMuMicgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nMTA1LjgnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzEwOC40JyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PScxMTEuMCcgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nMTEzLjYwMDAwMDAwMDAwMDAxJyB5PSc0JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PScxMTYuMicgeT0nNCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nMTE4LjgnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzIwLjAnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nMjIuNicgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PScyNS4yJyB5PScxOCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzI3LjgnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nMzAuNCcgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSczMy4wJyB5PScxOCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzM1LjYnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nMzguMicgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc0MC44JyB5PScxOCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzQzLjQwMDAwMDAwMDAwMDAwNicgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc0Ni4wJyB5PScxOCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzQ4LjYnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNTEuMicgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc1My44MDAwMDAwMDAwMDAwMDQnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNTYuNCcgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc1OS4wJyB5PScxOCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzYxLjYnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNjQuMicgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc2Ni44MDAwMDAwMDAwMDAwMScgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc2OS40JyB5PScxOCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzcyLjAnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nNzQuNicgeT0nMTgnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuMjUnLz48cmVjdCB4PSc3Ny4yJyB5PScxOCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9Jzc5LjgwMDAwMDAwMDAwMDAxJyB5PScxOCcgd2lkdGg9JzIuNicgaGVpZ2h0PSc4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC4yNScvPjxyZWN0IHg9JzgyLjQnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjI1Jy8+PHJlY3QgeD0nMTIxLjQnIHk9JzQnIHdpZHRoPScyLjYnIGhlaWdodD0nOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicvPjxyZWN0IHg9Jzg1LjAnIHk9JzE4JyB3aWR0aD0nMi42JyBoZWlnaHQ9JzgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjOTk5JyBzdHJva2Utd2lkdGg9JzAuNCcvPjxwYXRoIGQ9J004Ni4zIDE3IEM5NS40IDEzIDExMy42MDAwMDAwMDAwMDAwMSAxNCAxMjIuNyAxMycgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xMTkuNyAxMyBMMTIyLjcgMTMgTDEyMS4yIDE1LjYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PScxNycgeT0nMTAnIGZvbnQtc2l6ZT0nNicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snPjM5PC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNCcgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nZW5kJyBmaWxsPSdibGFjayc+MjY8L3RleHQ+PHRleHQgeD0nMTMwJyB5PScxMCcgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz5iZWtvbW10IDE8L3RleHQ+PHRleHQgeD0nMTMwJyB5PScyNCcgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz5naWJ0IDEgYWI8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1534,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 176,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Mache die Aufgabe leichter wie im Beispiel. Rechne.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "schwer",
+       "leichter",
+       "Ergebnis"
+      ],
+      [
+       "39 + 26",
+       "40 + 25",
+       "65"
+      ],
+      [
+       "49 + 34",
+       "[50 + 33]",
+       "[83]"
+      ],
+      [
+       "28 + 57",
+       "[30 + 55]",
+       "[85]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "55, 75, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Zahl soll voll werden? Entscheide selbst und rechne.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "schwer",
+       "leichter",
+       "Ergebnis"
+      ],
+      [
+       "198 + 356",
+       "[200 + 354]",
+       "[554]"
+      ],
+      [
+       "273 + 499",
+       "[272 + 500]",
+       "[772]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "55, 75, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mia macht es bei Minus genauso: 63 − 29 = 64 − 28. Stimmt das? Rechne beide Aufgaben. Wie muss Mia die Zahlen verändern? Zeige es am unteren Strich und erkläre.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzYgNDgnIHdpZHRoPSc3MDQnIGhlaWdodD0nMTkyJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc2Jz48bGluZSB4MT0nNScgeTE9JzEyJyB4Mj0nMTcxJyB5Mj0nMTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMzEuNicgeTE9JzkuNScgeDI9JzMxLjYnIHkyPScxNC41JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nMzEuNicgeT0nMjEnIGZvbnQtc2l6ZT0nNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjI5PC90ZXh0PjxsaW5lIHgxPScxNDMuOCcgeTE9JzkuNScgeDI9JzE0My44JyB5Mj0nMTQuNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzE0My44JyB5PScyMScgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+NjM8L3RleHQ+PHBhdGggZD0nTTMxLjYgOSBRODcuNyAtMyAxNDMuOCA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nODcuNycgeT0nOS41JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5VbnRlcnNjaGllZDwvdGV4dD48bGluZSB4MT0nNScgeTE9JzMxJyB4Mj0nMTcxJyB5Mj0nMzEnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNScgeTE9JzQ3JyB4Mj0nMTcxJyB5Mj0nNDcnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScwLjMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvc3ZnPg==",
+     "ratio": 0.2727,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 176,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzYgNDgnIHdpZHRoPSc3MDQnIGhlaWdodD0nMTkyJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc2Jz48bGluZSB4MT0nNScgeTE9JzEyJyB4Mj0nMTcxJyB5Mj0nMTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMzEuNicgeTE9JzkuNScgeDI9JzMxLjYnIHkyPScxNC41JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nMzEuNicgeT0nMjEnIGZvbnQtc2l6ZT0nNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjI5PC90ZXh0PjxsaW5lIHgxPScxNDMuOCcgeTE9JzkuNScgeDI9JzE0My44JyB5Mj0nMTQuNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzE0My44JyB5PScyMScgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+NjM8L3RleHQ+PHBhdGggZD0nTTMxLjYgOSBRODcuNyAtMyAxNDMuOCA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nODcuNycgeT0nOS41JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5VbnRlcnNjaGllZDwvdGV4dD48bGluZSB4MT0nNScgeTE9JzMxJyB4Mj0nMTcxJyB5Mj0nMzEnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNScgeTE9JzQ3JyB4Mj0nMTcxJyB5Mj0nNDcnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScwLjMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSczNC45JyB5MT0nMjguNScgeDI9JzM0LjknIHkyPSczMy41JyBzdHJva2U9JyNjMDAnIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSczNC45JyB5PSc0MCcgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJz4zMDwvdGV4dD48bGluZSB4MT0nMTQ3LjEnIHkxPScyOC41JyB4Mj0nMTQ3LjEnIHkyPSczMy41JyBzdHJva2U9JyNjMDAnIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PScxNDcuMScgeT0nNDAnIGZvbnQtc2l6ZT0nNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCc+NjQ8L3RleHQ+PHBhdGggZD0nTTM0LjkgMjggUTkxLjAgMTggMTQ3LjEgMjgnIGZpbGw9J25vbmUnIHN0cm9rZT0nI2MwMCcgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzkxLjAnIHk9JzIyJyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPjM0PC90ZXh0Pjx0ZXh0IHg9JzkxJyB5PSczOScgZm9udC1zaXplPSc1LjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPk5laW46IDY0IOKIkiAyOCA9IDM2LCBuaWNodCAzNC48L3RleHQ+PHRleHQgeD0nODgnIHk9JzQ1LjUnIGZvbnQtc2l6ZT0nNS41JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJz5CZWlkZSBnbGVpY2ggdmllbCBtZWhyOiA2NCDiiJIgMzAgPSAzNDwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.2727
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Malaufgaben zerlegen: kein Teil darf fehlen",
+   "kurz": "Große Malaufgaben am Rechteck zerlegen, geschickte Zerlegungen wählen und einen Zerlegungsfehler erklären.",
+   "s": {
+    "titel": "Mal in Teilen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Du darfst eine Zahl zerlegen. Rechne jeden Teil mal und setze zusammen. Das ist das **Verteilungsgesetz**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Rechne die Teile der Rechtecke und addiere sie.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzYgMzEnIHdpZHRoPSc3MDQnIGhlaWdodD0nMTI0JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc2Jz48cmVjdCB4PScxNCcgeT0nOScgd2lkdGg9JzQ0JyBoZWlnaHQ9JzE4JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC42Jy8+PHRleHQgeD0nMzYuMCcgeT0nNycgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+MTA8L3RleHQ+PHJlY3QgeD0nNTgnIHk9JzknIHdpZHRoPScyMCcgaGVpZ2h0PScxOCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicvPjx0ZXh0IHg9JzY4LjAnIHk9JzcnIGZvbnQtc2l6ZT0nNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjQ8L3RleHQ+PHRleHQgeD0nMTEnIHk9JzIwLjAnIGZvbnQtc2l6ZT0nNicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snPjY8L3RleHQ+PHJlY3QgeD0nMTAyJyB5PSc5JyB3aWR0aD0nNDQnIGhlaWdodD0nMjEnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48dGV4dCB4PScxMjQuMCcgeT0nNycgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+MTA8L3RleHQ+PHJlY3QgeD0nMTQ2JyB5PSc5JyB3aWR0aD0nMjgnIGhlaWdodD0nMjEnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48dGV4dCB4PScxNjAuMCcgeT0nNycgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+NjwvdGV4dD48dGV4dCB4PSc5OScgeT0nMjEuNScgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nZW5kJyBmaWxsPSdibGFjayc+NzwvdGV4dD48dGV4dCB4PSc0JyB5PSc3JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5BPC90ZXh0Pjx0ZXh0IHg9JzkxJyB5PSc3JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5CPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.1761,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 176,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "erster Teil",
+       "zweiter Teil",
+       "zusammen"
+      ],
+      [
+       "A  6 · 14",
+       "6 · 10 = [60]",
+       "6 · 4 = [24]",
+       "[84]"
+      ],
+      [
+       "B  7 · 16",
+       "[7 · 10 = 70]",
+       "[7 · 6 = 42]",
+       "[112]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zerlege geschickt. Manchmal hilft auch Minus.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Aufgabe",
+       "So zerlege ich",
+       "Ergebnis"
+      ],
+      [
+       "6 · 45",
+       "[6 · 40 + 6 · 5]",
+       "[270]"
+      ],
+      [
+       "4 · 99",
+       "[4 · 100 − 4 · 1]",
+       "[396]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 110, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Lisa rechnet 14 · 23 nur mit den grauen Feldern: 200 + 12 = 212. Was hat sie vergessen? Beschrifte die weißen Felder. Rechne richtig und erkläre.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzYgNjQnIHdpZHRoPSc3MDQnIGhlaWdodD0nMjU2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc2Jz48dGV4dCB4PSc1MicgeT0nNicgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+MjA8L3RleHQ+PHRleHQgeD0nMTIyJyB5PSc2JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4zPC90ZXh0Pjx0ZXh0IHg9JzgnIHk9JzIwJyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xMDwvdGV4dD48dGV4dCB4PSc4JyB5PSczOScgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+NDwvdGV4dD48cmVjdCB4PScxNCcgeT0nOScgd2lkdGg9JzEwNCcgaGVpZ2h0PScxOCcgcng9JzAnIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC42Jy8+PHRleHQgeD0nNjYuMCcgeT0nMjAuMCcgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+MTAgwrcgMjAgPSAyMDA8L3RleHQ+PHJlY3QgeD0nMTE4JyB5PSc5JyB3aWR0aD0nMzQnIGhlaWdodD0nMTgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48cmVjdCB4PScxNCcgeT0nMjcnIHdpZHRoPScxMDQnIGhlaWdodD0nMTgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48cmVjdCB4PScxMTgnIHk9JzI3JyB3aWR0aD0nMzQnIGhlaWdodD0nMTgnIHJ4PScwJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicvPjx0ZXh0IHg9JzEzNS4wJyB5PSczOC4wJyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz40IMK3IDMgPSAxMjwvdGV4dD48bGluZSB4MT0nNScgeTE9JzU0JyB4Mj0nMTcxJyB5Mj0nNTQnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScwLjMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc1JyB5MT0nNjMnIHgyPScxNzEnIHkyPSc2Mycgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzAuMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PC9zdmc+",
+     "ratio": 0.3636,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 176,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzYgNjQnIHdpZHRoPSc3MDQnIGhlaWdodD0nMjU2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc2Jz48dGV4dCB4PSc1MicgeT0nNicgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+MjA8L3RleHQ+PHRleHQgeD0nMTIyJyB5PSc2JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4zPC90ZXh0Pjx0ZXh0IHg9JzgnIHk9JzIwJyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xMDwvdGV4dD48dGV4dCB4PSc4JyB5PSczOScgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+NDwvdGV4dD48cmVjdCB4PScxNCcgeT0nOScgd2lkdGg9JzEwNCcgaGVpZ2h0PScxOCcgcng9JzAnIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC42Jy8+PHRleHQgeD0nNjYuMCcgeT0nMjAuMCcgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+MTAgwrcgMjAgPSAyMDA8L3RleHQ+PHJlY3QgeD0nMTE4JyB5PSc5JyB3aWR0aD0nMzQnIGhlaWdodD0nMTgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48cmVjdCB4PScxNCcgeT0nMjcnIHdpZHRoPScxMDQnIGhlaWdodD0nMTgnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48cmVjdCB4PScxMTgnIHk9JzI3JyB3aWR0aD0nMzQnIGhlaWdodD0nMTgnIHJ4PScwJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicvPjx0ZXh0IHg9JzEzNS4wJyB5PSczOC4wJyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz40IMK3IDMgPSAxMjwvdGV4dD48bGluZSB4MT0nNScgeTE9JzU0JyB4Mj0nMTcxJyB5Mj0nNTQnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScwLjMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc1JyB5MT0nNjMnIHgyPScxNzEnIHkyPSc2Mycgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzAuMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nMTM1JyB5PScyMCcgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJz4xMCDCtyAzID0gMzA8L3RleHQ+PHRleHQgeD0nNjYnIHk9JzM4JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPjQgwrcgMjAgPSA4MDwvdGV4dD48dGV4dCB4PSc4OCcgeT0nNTIuNScgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJz5MaXNhIGhhdCAxMCDCtyAzIHVuZCA0IMK3IDIwIHZlcmdlc3Nlbi48L3RleHQ+PHRleHQgeD0nODgnIHk9JzYxLjUnIGZvbnQtc2l6ZT0nNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCc+MjAwICsgMzAgKyA4MCArIDEyID0gMzIyPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.3636
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

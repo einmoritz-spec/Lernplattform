@@ -3,9 +3,10 @@
  "grade": 6,
  "words": [
   {
-   "en": "teacher",
-   "de": "Lehrer(in)",
-   "example": "My aunt is a [teacher]."
+   "en": "builder",
+   "de": "Bauarbeiter(in)",
+   "example": "The [builders] are putting up a new house.",
+   "hint": "ein Wort mit b"
   },
   {
    "en": "police officer",
@@ -38,19 +39,19 @@
    "example": "I'm going to the [hairdresser's]."
   },
   {
-   "en": "shop assistant",
-   "de": "Verkäufer(in)",
-   "example": "The [shop assistant] was very friendly."
+   "en": "florist",
+   "de": "Blumenhändler(in), Florist(in)",
+   "example": "The [florist] made a lovely bunch of roses."
   },
   {
    "en": "waiter / waitress",
    "de": "Kellner(in)",
-   "example": "The [waiter] brought the menu."
+   "example": "The [waiter] said he would bring the menu."
   },
   {
-   "en": "cook / chef",
-   "de": "Koch, Köchin",
-   "example": "He is a [chef] in a hotel."
+   "en": "chef",
+   "de": "Koch, Köchin (im Restaurant, Wort mit ch)",
+   "example": "He is the head [chef] in a hotel kitchen."
   },
   {
    "en": "pilot",
@@ -103,14 +104,14 @@
    "example": "The [postman] comes at ten."
   },
   {
-   "en": "nurse",
-   "de": "Krankenpfleger(in)",
-   "example": "My mum is a [nurse]."
+   "en": "electrician",
+   "de": "Elektriker(in)",
+   "example": "The lights don't work, so we've called an [electrician]."
   },
   {
    "en": "to work as",
    "de": "arbeiten als",
-   "example": "He [works as] a gardener."
+   "example": "In the holidays she [works as] a lifeguard at the pool."
   },
   {
    "en": "to earn",
@@ -123,9 +124,60 @@
    "example": "Being a vet is my [dream job]."
   },
   {
-   "en": "uniform",
-   "de": "Uniform",
-   "example": "Pilots wear a [uniform]."
+   "en": "office",
+   "de": "Büro",
+   "example": "My mum works at a desk in an [office]."
+  },
+  {
+   "en": "gardener",
+   "de": "Gärtner(in)",
+   "example": "The [gardener] is cutting the grass."
+  },
+  {
+   "en": "photographer",
+   "de": "Fotograf(in)",
+   "example": "A [photographer] took pictures of our class."
+  },
+  {
+   "en": "author",
+   "de": "Autor(in)",
+   "example": "J. K. Rowling is the [author] of the Harry Potter books."
+  },
+  {
+   "en": "carpenter",
+   "de": "Tischler(in), Zimmermann",
+   "example": "The [carpenter] made a table out of wood.",
+   "hint": "Wort mit c"
+  },
+  {
+   "en": "flight attendant",
+   "de": "Flugbegleiter(in)",
+   "example": "The [flight attendant] brought us drinks on the plane."
+  },
+  {
+   "en": "cleaner",
+   "de": "Reinigungskraft",
+   "example": "The [cleaner] comes in the evening when the offices are empty."
+  },
+  {
+   "en": "sailor",
+   "de": "Seemann, Matrose",
+   "example": "The [sailor] has been at sea for three months."
+  },
+  {
+   "en": "boss",
+   "de": "Chef(in), Vorgesetzte(r)",
+   "example": "I have to ask my [boss] for a day off."
+  },
+  {
+   "en": "to become",
+   "de": "werden",
+   "example": "She studied for six years and finally [became] a doctor."
+  },
+  {
+   "en": "zookeeper",
+   "de": "Tierpfleger(in) im Zoo",
+   "example": "The [zookeeper] feeds the lions every afternoon."
   }
  ]
 }

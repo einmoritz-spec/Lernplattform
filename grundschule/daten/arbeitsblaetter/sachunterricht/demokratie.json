@@ -1,0 +1,82 @@
+{
+ "thema": "sachunterricht/demokratie",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Die Mehrheit entscheidet. Und die anderen?",
+   "kurz": "Eine Abstimmung auswerten, einen Kompromiss finden und prüfen, was eine Mehrheit nicht beschließen darf.",
+   "s": {
+    "titel": "Die Mehrheit entscheidet",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Bei einer Abstimmung gilt, was die **Mehrheit** will. Das sind die meisten. Die **Minderheit** nimmt das an.\nBei einem **Kompromiss** stecken alle ein Stück zurück.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "Die Klasse 3b stimmt ab: Wohin geht der Ausflug? Jedes Kind hat eine Stimme.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Zähle die Striche. Trage die Zahlen ein und kreise den Sieger ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMjAwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjIwMCIgZm9udC1mYW1pbHk9IkFyaWFsIj48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSI3MDAiIGhlaWdodD0iNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE3MCAxMHY2Mk01NjAgMTB2NjIiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjgiIHk9IjUwIiBmb250LXNpemU9IjI4Ij5ab288L3RleHQ+PHBhdGggZD0iTTIwMCAyMyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjE0IDIzIHYzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMjggMjMgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI0MiAyMyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTkwIDUzIEwyNTIgMjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjc4IDIzIHYzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yOTIgMjMgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMwNiAyMyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzIwIDIzIHYzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNjggNTMgTDMzMCAyOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zNTYgMjMgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iNjAwIiB5PSIyMCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYzNSIgeT0iNTEiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjExPC90ZXh0PjxyZWN0IHg9IjEwIiB5PSI3MiIgd2lkdGg9IjcwMCIgaGVpZ2h0PSI2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTcwIDcydjYyTTU2MCA3MnY2MiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyOCIgeT0iMTEyIiBmb250LXNpemU9IjI4Ij5XYWxkPC90ZXh0PjxwYXRoIGQ9Ik0yMDAgODUgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIxNCA4NSB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjI4IDg1IHYzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNDIgODUgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE5MCAxMTUgTDI1MiA5MSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNzggODUgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI5MiA4NSB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI2MDAiIHk9IjgyIiB3aWR0aD0iNzAiIGhlaWdodD0iNDIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMTAiIHk9IjEzNCIgd2lkdGg9IjcwMCIgaGVpZ2h0PSI2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTcwIDEzNHY2Mk01NjAgMTM0djYyIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjI4IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMjgiPk11c2V1bTwvdGV4dD48cGF0aCBkPSJNMjAwIDE0NyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjE0IDE0NyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjI4IDE0NyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI2MDAiIHk9IjE0NCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+     "ratio": 0.2778,
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMjAwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjIwMCIgZm9udC1mYW1pbHk9IkFyaWFsIj48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSI3MDAiIGhlaWdodD0iNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE3MCAxMHY2Mk01NjAgMTB2NjIiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjgiIHk9IjUwIiBmb250LXNpemU9IjI4Ij5ab288L3RleHQ+PHBhdGggZD0iTTIwMCAyMyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjE0IDIzIHYzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMjggMjMgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI0MiAyMyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTkwIDUzIEwyNTIgMjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjc4IDIzIHYzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yOTIgMjMgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMwNiAyMyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzIwIDIzIHYzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNjggNTMgTDMzMCAyOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zNTYgMjMgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iNjAwIiB5PSIyMCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYzNSIgeT0iNTEiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjExPC90ZXh0PjxyZWN0IHg9IjEwIiB5PSI3MiIgd2lkdGg9IjcwMCIgaGVpZ2h0PSI2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTcwIDcydjYyTTU2MCA3MnY2MiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyOCIgeT0iMTEyIiBmb250LXNpemU9IjI4Ij5XYWxkPC90ZXh0PjxwYXRoIGQ9Ik0yMDAgODUgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIxNCA4NSB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjI4IDg1IHYzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNDIgODUgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE5MCAxMTUgTDI1MiA5MSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNzggODUgdjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI5MiA4NSB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI2MDAiIHk9IjgyIiB3aWR0aD0iNzAiIGhlaWdodD0iNDIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMTAiIHk9IjEzNCIgd2lkdGg9IjcwMCIgaGVpZ2h0PSI2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTcwIDEzNHY2Mk01NjAgMTM0djYyIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjI4IiB5PSIxNzQiIGZvbnQtc2l6ZT0iMjgiPk11c2V1bTwvdGV4dD48cGF0aCBkPSJNMjAwIDE0NyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjE0IDE0NyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjI4IDE0NyB2MzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI2MDAiIHk9IjE0NCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYzNSIgeT0iMTEzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYzAxODJiIj43PC90ZXh0Pjx0ZXh0IHg9IjYzNSIgeT0iMTc1IiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYzAxODJiIj4zPC90ZXh0PjxlbGxpcHNlIGN4PSI3NSIgY3k9IjQxIiByeD0iNTgiIHJ5PSIyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAxODJiIiBzdHJva2Utd2lkdGg9IjUiLz48L3N2Zz4=",
+       "ratio": 0.2778
+      }
+     ]
+    },
+    {
+     "anw": "Wie viele Kinder haben nicht für den Sieger gestimmt?",
+     "loesung": "10 Kinder (7 und 3).",
+     "niveau": 1,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Turnhalle ist nur einmal frei. 11 Kinder wollen Fußball, 10 wollen Völkerball. Finde einen Kompromiss.",
+     "loesung": "Zum Beispiel: Erst spielen alle Fußball, dann alle Völkerball. Jeder bekommt die halbe Zeit.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "19 Kinder stimmen dafür: „Paul darf nie mehr mitspielen.“ Nur 2 sind dagegen. Darf die Mehrheit das bestimmen? Begründe.",
+     "loesung": "Nein. Die Mehrheit darf nicht alles. Paul gehört zur Klasse. Seine Würde zählt, auch wenn viele gegen ihn sind.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
