@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2, pr-ls-nawi12
 bild: sachunterricht/keimling.svg
-buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14 | spmono 1
+buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14 | spmono 1 | spspra 1 | spblatt 1 | spfrucht 1
 schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
@@ -105,11 +105,11 @@ Um die Vorteile des Pikierens für das Pflanzenwachstum zu verdeutlichen, könne
 ## Wortschatz
 ### Aufbau der Pflanze
 - das Grundorgan: Wurzel, Sprossachse (Stängel) und Blatt sind die drei Grundorgane der Sprosspflanzen [[splgo 1]]
-- die Wurzel: verankert die Pflanze und nimmt Wasser und Nährstoffe auf [[splgo 1]]
-- die Sprossachse (der Stängel): trägt die Pflanze und leitet Wasser und Nährstoffe nach oben [[splgo 1]]
-- das Blatt: stellt mit Sonnenlicht die Nahrung her [[splgo 1]]
+- die Wurzel: verankert die Pflanze und nimmt Wasser und Nährstoffe auf [[spwur 1]]
+- die Sprossachse (der Stängel): trägt die Pflanze und leitet Wasser und Nährstoffe nach oben [[spspra 1]]
+- das Blatt: Organ der Fotosynthese; es fängt Licht ein, tauscht Gase aus und gibt Wasserdampf ab [[spblatt 1]]
 - die Blüte: Kurzspross mit umgestalteten Blättern, die der geschlechtlichen Fortpflanzung dienen [[skblu 1]]
-- die Frucht: entsteht nach der Bestäubung und enthält Samen, die verbreitet werden [[splgo 1]]
+- die Frucht: umschließt die Samen bis zur Reife und dient dann ihrer Ausbreitung [[spfrucht 1]]
 - die Bestäubung: Pollen wird durch Tiere oder den Wind auf die Narbe einer Blüte getragen [[lkb 50]]
 ### Was Pflanzen brauchen
 - die Spaltöffnung: kleine Öffnung an der Blattunterseite, die sich öffnen und schließen kann [[wb 24–25]]; durch sie verdunstet Wasser und gelangt Kohlenstoffdioxid ins Blatt [[ubastom 14]]

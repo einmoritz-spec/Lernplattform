@@ -10,7 +10,7 @@ schlagworte: Wasservögel, Ente, Gründeln, Tauchen, Schwan, Gans, Schnabel, Sei
 feld: wasser
 ---
 ## Sachinfo
-Wasservögel sind Vögel, die ihre Nahrung am oder im Wasser finden und dort oft auch brüten. Die Bezeichnung fasst Vögel nach ihrer Lebensweise zusammen: Im engeren Sinn meint sie umgangssprachlich Vögel mit Schwimmfüßen, im weiteren Sinn auch andere Vögel, die im oder am Wasser leben. [[spwasv 1]] Verwandtschaftlich gehören sie zu ganz verschiedenen Gruppen, etwa Entenvögel, Reiher, Rallen, Möwen oder Singvögel, wie die Übersicht zeigt. Das Buch stellt **98 Arten** vor, vom Höckerschwan bis zur Rohrammer. Allgemeines über Vögel (Federn, Körperbau, Vogelschutz im Garten) steht im Thema [Vögel](#/thema/sachunterricht/voegel). Hier geht es um das, was Vögel am Wasser besonders macht. Alles Folgende ist aus den Artporträts zusammengetragen. Die Steckbriefe aller Arten stehen unten im Arten-Browser. [[tpw 64–119]]
+Als **Wasservögel** bezeichnet man umgangssprachlich im engeren Sinn Vögel mit Schwimmfüßen, im weiteren Sinn auch andere Vögel, die im oder am Wasser leben. [[spwasv 1]] Verwandtschaftlich gehören sie zu ganz verschiedenen Gruppen, etwa Entenvögel, Reiher, Rallen, Möwen oder Singvögel, wie die Übersicht zeigt. Das Buch stellt **98 Arten** vor, vom Höckerschwan bis zur Rohrammer. Allgemeines über Vögel (Federn, Körperbau, Vogelschutz im Garten) steht im Thema [Vögel](#/thema/sachunterricht/voegel). Hier geht es um das, was Vögel am Wasser besonders macht. Alles Folgende ist aus den Artporträts zusammengetragen. Die Steckbriefe aller Arten stehen unten im Arten-Browser. [[tpw 64–119]]
 
 ### Die Gruppen im Überblick
 | Gruppe | Beispiele | Besonderes | Buchseiten |
