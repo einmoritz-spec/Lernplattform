@@ -34,7 +34,7 @@ node --no-warnings schueler/test/fremd_test.cjs
 node --no-warnings schueler/test/mathe_test.cjs [Bilderordner]
 ```
 
-Die letzten beiden brauchen Playwright und laufen ganz im Speicher, ohne Netz. Mit Bilderordner legen sie Screenshots ab.
+Die letzten drei brauchen Playwright und laufen ganz im Speicher, ohne Netz. Mit Bilderordner legen sie Screenshots ab.
 
 ## Anschluss der Fächer
 
