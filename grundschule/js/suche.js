@@ -83,7 +83,7 @@ window.Suche = (() => {
   }
 
   /* ---------- Quellen (einmal vorbereitet, Eigenes bei jedem Öffnen frisch) ---------- */
-  let Q = {}, bs = null, volltextLaeuft = false, stundenRoh = null, refRoh = null;
+  let Q = {}, bs = null, volltextLaeuft = false, stundenRoh = null, refRoh = null, wegeRoh = null;
   const lies = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
   const feld = (o, titel, text) => Object.defineProperties(o, { titel0: { value: titel }, ti: { value: glatt(titel) }, tx: { value: glatt(text) } });
   const fachFarbe = f => FAECHER[f] ? `var(--${f})` : "var(--akzent)";
@@ -139,10 +139,19 @@ window.Suche = (() => {
     const t = Z.index.find(t => themaKey(t) === s.thema);
     return feld({ s, t, kl: s.klasse, roh: s.kurz }, s.titel, s.kurz + " " + (t?.titel || ""));
   });
-  const referendariat = () => Q.ref ||= !refRoh ? null : refRoh.eintraege.map(e => {
+  /* Stationen des Referendariats (Schritte, „Gut zu wissen“, Teile des Entwurfs) und die Unterlagen */
+  const refWege = () => {
+    const f = (h, b, k, text) => feld({ href: "#/referendariat/" + h, b, k: "Referendariat · " + k, ic: IC.buch, f: "var(--zs-gsz)" }, b, text + " " + k + " referendariat");
+    return !wegeRoh ? [] : [...wegeRoh.stationen.flatMap(s => [f(s.id, s.name, "Station", s.satz), ...s.schritte.map(x => f(`${s.id}/${x.id}`, x.titel, s.name, x.text + " " + (x.liste || []).join(" "))),
+      ...s.wissen.map((x, i) => f(`${s.id}/w${i}`, x.titel, s.name, x.text))]), f("entwurf", "Entwurf", "Station", "unterrichtsentwurf lehrprobe prüfung gliederung"),
+      ...wegeRoh.entwurf.teile.map(x => f("entwurf/" + x.id, x.name, "Entwurf", x.text + " " + (x.liste || []).join(" "))),
+      f("pruefung/note", "Gesamtnote ausrechnen", "Praktische Prüfung", "notenrechner vornote punkte bestanden"), f("muendlich/fragen", "Fragen üben", "Mündliche Prüfung", "prüfungsfragen handlungsfelder"),
+      f("lehrprobe/bild", "Woran die Note hängt", "Lehrprobe", "leistungsbild bewertung kriterien noten")];
+  };
+  const referendariat = () => Q.ref ||= !refRoh ? null : refWege().concat(refRoh.eintraege.map(e => {
     const titel = e.gruppe ? e.gruppe + " · " + e.kurz : e.titel, kat = refRoh.kategorien.find(k => k.id === e.kat)?.name || "";
     return feld({ href: e.word || "#", buch: e.word ? "" : `ref-${e.id}|${e.start || 1}`, lade: !!e.word, b: titel, k: [kat, e.word ? "Word-Vorlage" : e.seiten + " S."].join(" · "), ic: IC.blatt, f: "var(--akzent)" }, titel, [e.titel, kat, "referendariat"].join(" "));
-  });
+  }));
   const arten = () => Q.arten ||= !Z.arten?.length ? null : Z.arten.map(x => feld({ x }, [x.a.name, ...x.a.alias].join(" "), x.a.latein));
   const hefte = () => Q.hefte ||= !Z.hefte?.length ? null : Z.hefte.flatMap(h => h.artikel.map(a => feld({ a }, a.titel, a.text + " " + a.material + " " + h.titel)));
   /* Texte der Themen liegen getrennt vom Verzeichnis, damit die App schneller startet (ältere index.json enthält sie noch) */
@@ -300,7 +309,8 @@ window.Suche = (() => {
     /* Beispielstunden und Referendariat erst jetzt laden */
     if (!stundenRoh) fetch("daten/beispielstunden.json").then(r => r.json()).then(d => { stundenRoh = d; Q.stunden = null; nachladen(); }).catch(() => { });
     else Q.stunden = null;   // ausgeblendete Fächer können sich geändert haben
-    if (!refRoh) fetch("daten/referendariat.json").then(r => r.json()).then(d => { refRoh = d; nachladen(); }).catch(() => { });
+    if (!refRoh) fetch("daten/referendariat.json").then(r => r.json()).then(d => { refRoh = d; Q.ref = null; nachladen(); }).catch(() => { });
+    if (!wegeRoh) fetch("daten/referendariat-wege.json").then(r => r.json()).then(d => { wegeRoh = d; Q.ref = null; nachladen(); }).catch(() => { });
     if (!Z.arten && window.Artenbrowser) { Z.arten = []; Artenbrowser.suchListe().then(l => { Z.arten = l; nachladen(); }).catch(() => { }); }
     volltext();
   }

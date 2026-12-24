@@ -48,6 +48,7 @@ html.gs-dunkel[data-akzent] body,html.gs-dunkel[data-akzent] body[data-fach]{--a
 html.gs-dunkel[data-akzent] body[data-fach=mathe] [style*="var(--mathe)"],html.gs-dunkel[data-akzent] body[data-fach=deutsch] [style*="var(--deutsch)"],
 html.gs-dunkel[data-akzent] body[data-fach=sachunterricht] [style*="var(--sachunterricht)"],html.gs-dunkel[data-akzent] body[data-fach=schulgarten] [style*="var(--schulgarten)"],
 html.gs-dunkel[data-akzent] body[data-fach=werken] [style*="var(--werken)"]{--akzent:var(--akzent-wahl-d)!important;--akzent-hell:color-mix(in srgb,var(--akzent-wahl) 22%,#25282c)!important}
+html.gs-dunkel body[data-fach=referendariat]{--akzent-hell:color-mix(in srgb,var(--zs-gsz) 20%,#25282c)}
 html.gs-dunkel body[data-fach=gestalten]{--akzent-hell:color-mix(in srgb,var(--zs-fm) 20%,#25282c)}
 html.gs-dunkel body{background:var(--papier);color:var(--tinte)}
 }

@@ -172,6 +172,9 @@ Arten: Grundlagen, Unterrichtsidee, Leistung & Beurteilung, Eltern, Knobelei. `v
 
 **Startseite** (`js/zeitschriften.js`, `css/zeitschriften.css`, Plan: `plan/ZEITSCHRIFTEN_START_PLAN.md`): Handy und Tablet „Bühne“, größere Bildschirme „Regal“ (je Zeitschrift eine lückenlose Reihe, neueste zuerst; mit Suche oder Klasse eine Trefferliste, `js/zeitschriften-suche.js`). Heftseite: `js/zeitschriften-heft.js`, `css/zeitschriften-heft.css`. Titelseiten in `bilder/zeitschriften/cover/`, Farben in `daten/cover.json`. **Nach neuen Heften** (PDF in `lernplattform-privat/dateien/grundschule/zeitschriften/pdf/`, Eintrag in `daten/zeitschriften.json`): `python3 tools/bauen.py --bilder`. Hefte ohne Titelseite in der PDF zeigen eine schlichte Ersatzseite; eigenes Bild: `python3 tools/bauen.py --bilder gm-73=titel.jpg`.
 
+## Referendariat
+`js/referendariat.js`, `css/referendariat.css`, Inhalte in `daten/referendariat-wege.json` (jede Aussage mit Seitenbeleg), Dateiliste in `daten/referendariat.json`. **Nach neuen PDFs** in `referendariat/`: `python3 tools/referendariat.py`. Aufbau und Regeln: `plan/REFERENDARIAT_PLAN.md`. Prüfen: `node tools/test/referendariat_test.js`.
+
 ## Bewertungsbögen (Arbeitsblatt-Tool)
 
 Bereich „Bewertung und Checklisten“ → „Bewertungsbogen“: Buchvorstellung, Gedicht aufsagen, Plakat, Präsentation, Geschichten (Kurs 1/2, 3/4) oder eigene Kriterien, als Checkliste, Smiley-Bogen, Bewertung je Kind oder Klassenübersicht (wechselt automatisch auf Querformat). Immer eine Seite, nie Seitenumbruch. Daten: `js/blatt/bewertung-daten.js`, Baustein: `js/blatt/bausteine-bewertung.js`, Vorlagen und Themenvorschläge ebenfalls vorhanden. Plan: `plan/BEWERTUNG_PLAN.md`.
