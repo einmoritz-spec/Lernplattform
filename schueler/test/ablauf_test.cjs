@@ -1,21 +1,9 @@
 /* Ganzer Ablauf im Browser mit einem Lehrergerät und zwei erfundenen Schülern: node --no-warnings schueler/test/ablauf_test.cjs [Bilderordner]
-   Der Server läuft dabei im Speicher (d1.mjs), es geht nichts ins Netz. Mathe bekommt fortschritt.js für den Test eingespielt, solange es dort noch fehlt. */
-const { chromium, devices } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), assert = require('assert/strict');
-const WURZEL = path.join(__dirname, '../..'), BILD = process.argv[2], TAG = 864e5, CODE = 'TEST-EINRICHTUNG', PW = 'ein langes Passwort', BOESE = BILD ? 'Prozent und Zinsen' : '<img src=x onerror="window.__boese=1">';
-const ART = { html: 'text/html', js: 'text/javascript', css: 'text/css', svg: 'image/svg+xml', json: 'application/json', woff2: 'font/woff2', webmanifest: 'application/json' };
+   Der Server läuft dabei im Speicher (d1.mjs), es geht nichts ins Netz. */
+const { devices } = require('playwright'), path = require('path'), assert = require('assert/strict'), umgebung = require('./umgebung.cjs');
+const BILD = process.argv[2], TAG = 864e5, CODE = 'TEST-EINRICHTUNG', PW = 'ein langes Passwort', BOESE = BILD ? 'Prozent und Zinsen' : '<img src=x onerror="window.__boese=1">';
 (async () => {
-  const { neuerServer } = await import('./d1.mjs'), { sha } = await import('../../gemeinsam/fortschritt-kern.js'), S = neuerServer(await sha('TESTEINRICHTUNG'));
-  const web = http.createServer((q, a) => { let p = path.join(WURZEL, decodeURIComponent(new URL(q.url, 'http://x').pathname)); if (p.endsWith('/')) p += 'index.html'; fs.readFile(p, (f, d) => { if (f) { a.writeHead(404).end(); return; } a.writeHead(200, { 'Content-Type': ART[p.split('.').pop()] || 'application/octet-stream' }); a.end(d); }); });
-  await new Promise((ok) => web.listen(0, ok)); const BASIS = `http://localhost:${web.address().port}/`;
-  const br = await chromium.launch(), fehler = [];
-  async function geraet(opt = {}) {
-    const c = await br.newContext({ locale: 'de-DE', timezoneId: 'Europe/Berlin', serviceWorkers: 'block', ...opt }); c.setDefaultTimeout(8000);
-    await c.route((u) => u.hostname !== 'localhost', (r) => r.abort());
-    await c.route('https://lernplattform-schueler.einmoritz.workers.dev/**', async (r) => { const q = r.request(), b = q.postDataBuffer(), h = q.headers(), st = c.stoer?.(q); if (st === 'weg') return r.abort(); if (st?.warte) await st.warte; const a = await S.fetch(q.url(), { method: q.method(), headers: { ...h, origin: BASIS.slice(0, -1) }, body: b || undefined, ...(b ? { duplex: 'half' } : {}) }); if (st === 'antwort') return r.abort(); await r.fulfill({ status: a.status, headers: Object.fromEntries(a.headers), body: Buffer.from(await a.arrayBuffer()) }); });
-    await c.route(/\/mathe\/(\?.*)?$/, async (r) => { const a = await r.fetch(), t = await a.text(); await r.fulfill({ response: a, body: t.includes('gemeinsam/fortschritt.js') ? t : t.replace('</head>', '<script type="module" src="../gemeinsam/fortschritt.js"></script></head>') }); });
-    const p = await c.newPage(); p.on('pageerror', (x) => fehler.push(x.message)); p.on('console', (m) => { if (/Content Security Policy/.test(m.text())) fehler.push(m.text()); }); return p;
-  }
-  let n = 0; const fall = async (name, fn) => { try { await fn(); n++; console.log('✓', name); } catch (x) { console.error('✗', name, '\n ', x.message.slice(0, 900)); await br.close(); process.exit(1); } }; // die Schritte bauen aufeinander auf
+  const { S, BASIS, fehler, geraet, fall, ende } = await umgebung();
   const bild = (p, name) => (BILD ? p.screenshot({ path: path.join(BILD, name + '.png') }) : 0);
   const breit = (p) => p.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
   const zaehl = (t) => S.db.roh.prepare(`SELECT count(*) n FROM ${t}`).get().n;
@@ -54,7 +42,7 @@ const ART = { html: 'text/html', js: 'text/javascript', css: 'text/css', svg: 'i
     await L.click('[data-a=einladen]'); await L.locator('dialog .qr').waitFor(); await L.click('dialog [data-a=zu]'); await L.click('[data-a=bearbeiten]'); await L.click('[data-a=loeschen]'); await L.click('[data-a=loeschen]'); await L.getByText('alle Daten sind gelöscht').waitFor(); });
   await fall('Benutzter Code gilt nicht noch einmal', async () => { const X = await geraet(); await X.goto(links.Mia); await X.getByText('wurde schon benutzt').waitFor(); await X.context().close(); });
   await fall('Übungen kommen an, Fehler werden sichtbar', async () => {
-    await eintraege(M, [...uebungen(0, 'vieta', 'Satz von Vieta', 6, 4), ...uebungen(2, 'ergaenzung', 'Quadratische Ergänzung', 5, 2, { h: { muster: true } }), ...uebungen(3, 'parabel', 'Parabeln', 9, 1), ...uebungen(9, 'parabel', 'Parabeln', 4, 0), ...uebungen(1, 'text', 'Textaufgaben zu Parabeln', 2, 0, { fertig: false })]);
+    await eintraege(M, [...uebungen(0, 'vieta', 'Satz von Vieta', 6, 4), ...uebungen(2, 'ergaenzung', 'Quadratische Ergänzung', 5, 2, { h: { loesung: true } }), ...uebungen(3, 'parabel', 'Parabeln', 9, 1), ...uebungen(9, 'parabel', 'Parabeln', 4, 0), ...uebungen(1, 'text', 'Textaufgaben zu Parabeln', 2, 0, { fertig: false })]);
     await eintraege(N, [{ i: 'b1', x: 'mathe', u: 'u', t: BOESE, z: Date.now(), d: 60, fertig: true, f: [{ q: BOESE, e: BOESE, r: BOESE }] }, { i: 'b2', x: 'mathe', u: 'u', t: BOESE, z: Date.now(), d: 60, fertig: true, f: [{ q: BOESE, e: BOESE, r: BOESE }] }]);
     await L.reload(); await anmelden(L, PW); await L.getByText('20 Aufgaben').waitFor(); assert.equal(await L.locator('.zeile', { hasText: 'Mia' }).locator('.chip').count(), 2); await bild(L, 'uebersicht');
     await L.click('.zeile:has-text("Mia")'); await L.getByText('4 von 6 mit Fehlern').waitFor(); await L.getByText('eingegeben: −2 und −3').first().waitFor(); assert.equal(await L.locator('.zahlen dd').first().textContent(), '24'); });
@@ -83,5 +71,5 @@ const ART = { html: 'text/html', js: 'text/javascript', css: 'text/css', svg: 'i
     await eintraege(M, uebungen(0, 'x', 'X', 1, 0)); await M.getByText('wurde beendet').waitFor(); assert.equal(await M.evaluate(() => LPMelden.an()), false); });
   await fall('Nach zehn Minuten Ruhe gesperrt', async () => { const [z] = [await geraet()]; await z.clock.install(); await z.goto(BASIS + 'schueler/'); await z.click('[data-a=ersatz]'); await z.fill('[name=code]', ersatz); await z.fill('[name=pw]', PW); await z.fill('[name=pw2]', PW); await z.click('form .haupt'); await z.locator('.zeile').first().waitFor(); await z.clock.runFor(11 * 60e3); await z.getByText('Anmelden').first().waitFor(); });
   await fall('Keine Skriptfehler, keine CSP-Verstöße', async () => assert.deepEqual(fehler, []));
-  console.log(n, 'bestanden'); await br.close(); web.close();
+  await ende();
 })().catch((x) => { console.error(x); process.exit(1); });
