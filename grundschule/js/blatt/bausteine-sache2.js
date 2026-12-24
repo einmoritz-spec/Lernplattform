@@ -125,7 +125,7 @@ baustein("kwl", {
    In Gruppen sortieren
    ===================================================================== */
 const GRUPPEN = {
-  schwimmt: { name: "Schwimmt – sinkt", spalten: ["schwimmt", "sinkt"], items: [["Korken", 0], ["Holzklotz", 0], ["Apfel", 0], ["Knete als Boot", 0], ["Radiergummi aus Kunststoff", 0], ["Stein", 1], ["Glasmurmel", 1], ["Löffel aus Metall", 1], ["Knete als Kugel", 1], ["Schraube", 1]] },
+  schwimmt: { name: "Schwimmt – sinkt", spalten: ["schwimmt", "sinkt"], items: [["Korken", 0], ["Holzklotz", 0], ["Apfel", 0], ["Knete als Boot", 0], ["Kerze", 0], ["Stein", 1], ["Glasmurmel", 1], ["Löffel aus Metall", 1], ["Knete als Kugel", 1], ["Schraube", 1]] },
   magnet: { name: "Magnetisch – nicht magnetisch", spalten: ["wird angezogen", "wird nicht angezogen"], items: [["Büroklammer", 0], ["Nagel aus Eisen", 0], ["Schraube aus Stahl", 0], ["Konservendose", 0], ["Alufolie", 1], ["Holzstück", 1], ["Plastiklöffel", 1], ["Papier", 1], ["Kupferdraht", 1], ["Glasmurmel", 1]] },
   stoffe: { name: "Stoffe: Holz, Metall, Kunststoff, Glas", spalten: ["Holz", "Metall", "Kunststoff", "Glas"], items: [["Zahnstocher", 0], ["Streichholz", 0], ["Brett", 0], ["Schlüssel", 1], ["Nagel", 1], ["Topf", 1], ["Legostein", 2], ["Zahnbürste", 2], ["Trinkflasche aus PET", 2], ["Fensterscheibe", 3], ["Trinkglas", 3], ["Marmeladenglas", 3]] },
   muell: { name: "Müll trennen", spalten: ["Papier", "Bioabfall", "Verpackung", "Restmüll"], items: [["Zeitung", 0], ["Eierkarton", 0], ["Pappkarton", 0], ["Apfelrest", 1], ["Bananenschale", 1], ["Kaffeesatz", 1], ["Joghurtbecher", 2], ["Konservendose", 2], ["Chipstüte", 2], ["Staubsaugerbeutel", 3], ["Kaugummi", 3], ["Asche", 3]] },

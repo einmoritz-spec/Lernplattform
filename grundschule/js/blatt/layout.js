@@ -454,7 +454,7 @@ function angleichen(teile, c0) {
 }
 
 /* Bausteine, die zwischen ihren Abschnitten über eine Seite umbrechen dürfen (Fließtext, Schreiblinien, Aufgabenlisten) */
-const TEILBAR = new Set(["umschreiben", "markieren", "text", "linien", "lesetext", "sachaufgabe", "aufgabe", "kasten", "tabelle", "fehlertext", "schreibplan", "lueckentext", "dosendiktat"]);
+const TEILBAR = new Set(["umschreiben", "markieren", "text", "linien", "lesetext", "sachaufgabe", "aufgabe", "kasten", "tabelle", "fehlertext", "schreibplan", "lueckentext", "dosendiktat", "wortbausteine"]);
 /* ganzes Dokument auf Seiten verteilen */
 /* Lesehilfe als zusätzliche Seiten: vorne das Blatt ohne, hinten dasselbe Blatt mit Lesehilfe */
 function layout(doc, o = {}) {
@@ -585,7 +585,7 @@ function layoutEinfach(doc, o = {}) {
       // Zusammenhängende Bausteine (Tafeln, Tabellen-Grafiken, Rätsel …) nie über eine Seite teilen: lieber auf der nächsten Seite beginnen.
       // Nur Text-artige Bausteine mit unabhängigen Abschnitten dürfen umbrechen – oder wenn der Baustein größer als eine ganze Seite ist.
       const ganzePassen = z.h <= unten - oben(seite.nr + 1) + .01;
-      if (n < 400 && ganzePassen && !amAnfang(unten) && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ))) { neu = weiter(unten) || neu; continue; }
+      if (n < 400 && ganzePassen && !amAnfang(unten) && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ) && !z.teile[0].b.ganz)) { neu = weiter(unten) || neu; continue; }
       if (teilbar) {
         const t = z.teile[0], kz = kopfZeile(t); let off = 0;
         for (let q = 0; ; q++) {

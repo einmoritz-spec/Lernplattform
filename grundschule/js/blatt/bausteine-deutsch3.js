@@ -453,7 +453,9 @@ baustein("wortfeld", {
     const ew = txtBreite(wort, { ...o, b: true }) + 10;
     for (let i = 0; i < n; i++) {
       const a = -Math.PI / 2 + i * 2 * Math.PI / n, ex = cx + Math.cos(a) * rx, ey = cy + Math.sin(a) * (H / 2 - 5);
-      svg += S.linie(cx + Math.cos(a) * ew / 2, cy + Math.sin(a) * 7, ex - Math.cos(a) * 2, ey - Math.sin(a) * 2, { d: .35 });
+      /* unten steht das Wort über der Linie: der Strahl endet vor dem Wort */
+      const auf = Math.sin(a) > .3 && Math.abs(Math.cos(a)) < .75 ? c.size * .85 * PT + 1 : 0;
+      svg += S.linie(cx + Math.cos(a) * ew / 2, cy + Math.sin(a) * 7, ex - Math.cos(a) * 2, ey - Math.sin(a) * 2 - auf, { d: .35 });
       const lx = Math.abs(Math.cos(a)) < .3 ? ex - 17 : Math.cos(a) > 0 ? ex : ex - 34;
       svg += S.linie(lx, ey + 1, lx + 34, ey + 1, { d: .3 });
       if (c.loes) svg += txt(lx + 17, ey, d.wahl[i], { ...o, size: c.size * .85, anchor: "mitte", farbe: L });

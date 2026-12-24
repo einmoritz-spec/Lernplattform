@@ -37,6 +37,7 @@ baustein("tagbogen", {
     for (const b of BOEGEN) {
       const p = bogen(b.dekl), y0 = Y(p[24][1]), by = y0 - rs - 1.2 - bh;
       svg += S.pfad("M" + p.map(([a, h]) => `${r2(X(a))} ${r2(Y(h))}`).join("L"), { d: .7, farbe: b.farbe }) + S.kreis(X(180), y0, rs, { fill: "#ffd84d", farbe: "#e0a400", d: .4 });
+      const tw = txtBreite(tag(b), { fam: c.fam, size: kl }); svg += S.rect(W / 2 - tw / 2 - 1, by - 1.6 - kl * PT * .85, tw + 2, kl * PT * 1.15, { fill: "#f3f8fd", farbe: "none" });   // Bogenlinie nicht durch das Datum
       svg += txt(W / 2, by - 1.6, tag(b), { fam: c.fam, size: kl, anchor: "mitte" }) + S.rect((W - bw) / 2, by, bw, bh, { d: .4, fill: "#fff", rx: 1 }) + (c.loes ? txt(W / 2, by + bh / 2 + fz * .35, b.jz, { ...o, size: Math.min(c.size, (bw - 3) / txtBreite(b.jz, { fam: c.fam, size: 1 })), anchor: "mitte", farbe: FARBE.loes }) : "");
     }
     let y = yh + 6;

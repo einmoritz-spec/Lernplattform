@@ -168,7 +168,7 @@ baustein("windtagebuch", {
     const kopfT = satzT(c, "Tag", 0, y + 3, spalte); s += kopfT.svg; y += 3 + kopfT.h + 1; s += S.linie(0, y, c.w, y, { d: .5 });
     for (const name of tage) {
       let h = zh;
-      if (name) { const t = satzT(c, name, 0, y + zh / 2 - fsz(c) * .75, spalte - 1, { size: halb ? c.size * .78 : c.size }); s += t.svg; h = Math.max(zh, t.h + 3); }
+      if (name) { const t = satzT(c, name, 0, y + zh / 2 - fsz(c) * .75, spalte - 1, { size: Math.min(halb ? c.size * .78 : c.size, (spalte - 1.5) / txtBreite(name, { fam: c.fam, size: 1 })) }); s += t.svg; h = Math.max(zh, t.h + 3); }
       for (let i = 0; i < 5; i++) s += baum(spalte + i * rest + (rest - 33 * k) / 2, y + .6, k, i);
       y += h; s += S.linie(0, y, c.w, y, { d: .25 }); br.push(y);
     }

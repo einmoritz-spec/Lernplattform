@@ -19,7 +19,7 @@ const ZEICHEN = {
   Times: null,
 };
 const FARBE = { tinte: "#16202b", loes: "#d22f27", grau: "#8a939d", hell: "#c9ced4", linie: "#2f3a46", flaeche: "#eef1f4", mark: "#fff0a0" };
-const SONDER = { "·": "malpunkt", "☐": "box", "□": "box", "★": "stern", "☆": "sternleer", "✓": "haken", "✔": "haken", "○": "kreis", "◯": "kreis" };
+const SONDER = { "·": "malpunkt", "☐": "box", "□": "box", "★": "stern", "☆": "sternleer", "✓": "haken", "✔": "haken", "○": "kreis", "◯": "kreis", "☒": "boxkreuz" };
 
 const x = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const r2 = n => Math.round(n * 100) / 100;
@@ -91,7 +91,16 @@ async function schriftenLaden(doc) {
 }
 
 /* ---------- Auszeichnung: **fett**  *kursiv*  __unterstrichen__  ==markiert== ---------- */
+/* Schreiblinien im Text („Name: ______“): drei und mehr Unterstriche sowie ein einzelnes „__“ ohne Gegenstück sind keine Auszeichnung und bleiben stehen */
+function linienSchuetzen(s) {
+  if (!s.includes("__")) return s;
+  s = s.replace(/(?<![\\_])_{3,}/g, m => "\\_".repeat(m.length));
+  const paare = [...s.matchAll(/(?<!\\)__/g)];
+  if (paare.length % 2) { const i = paare[paare.length - 1].index; s = s.slice(0, i) + "\\_\\_" + s.slice(i + 2); }
+  return s;
+}
 function parse(s) {
+  s = linienSchuetzen(String(s));
   const runs = []; let st = { b: false, i: false, u: false, m: false }, buf = "";
   const flush = () => { if (buf) runs.push({ t: buf, ...st }); buf = ""; };
   for (let p = 0; p < s.length; p++) {
@@ -107,7 +116,7 @@ function parse(s) {
   flush();
   return runs;
 }
-const ohneAuszeichnung = s => String(s || "").replace(/\\([*_=\\])|\*\*|__|==|\*/g, (m, e) => e || "");
+const ohneAuszeichnung = s => linienSchuetzen(String(s || "")).replace(/\\([*_=\\])|\*\*|__|==|\*/g, (m, e) => e || "");
 // Reiner Text → Auszeichnung mit Escapes (damit z. B. „3 * 4“ nichts umschaltet)
 const schuetze = t => String(t).replace(/\\(?=[*_=\\]|$)/g, "\\\\").replace(/\*/g, "\\*").replace(/__/g, "\\_\\_").replace(/==/g, "\\=\\=");
 // Läufe {t,b,i,u,m}|{nl} → Auszeichnung; schließt alles sauber
@@ -348,7 +357,7 @@ function satzRoh(inhalt, o) {
         xx += s.w;
       }
     });
-    zInfo.push({ y0: y, y1: y + LH, grund: bl });
+    zInfo.push({ y0: y, y1: y + LH, grund: bl, leer: !!z.leer });
     y += LH;
   }
   return { h: zeilen.length * LH, svg, zeilen: zInfo, LH, breite: Math.max(0, ...zeilen.map(z => z.w + z.einzug)) };
@@ -414,6 +423,17 @@ function sperrGrund(T, t) {
   return "";
 }
 function textEl(xx, y, t, o) {
+  /* Unterstriche als Schreiblinie: durchgezogen zeichnen, in manchen Schriften haben die Zeichen Lücken */
+  if (/_{3}/.test(t) && !(o.anchor && o.anchor !== "links")) {
+    const d = o.size * PT; let aus = "";
+    for (const teil of String(t).split(/(_{3,})/)) {
+      if (!teil) continue;
+      const w = mess(teil, o.fam, o.size, o.b, o.i);
+      aus += teil.startsWith("___") ? `<line x1="${r2(xx)}" x2="${r2(xx + w)}" y1="${r2(y + d * .16)}" y2="${r2(y + d * .16)}" stroke="${FARBE.linie}" stroke-width=".3"/>` : textEl(xx, y, teil, o);
+      xx += w;
+    }
+    return aus;
+  }
   let ov = null, n = -1;
   if (TX && !o.ohneTx && o.farbe !== FARBE.loes) {
     n = TX.n++;
@@ -547,6 +567,7 @@ const txtBreite = (t, o = {}) => teileNachSchrift(String(t), o.fam || "GS").redu
 function sonder(art, xx, bl, size, farbe) {
   const d = size * PT, s = d * .7, y = bl - d * .62, cx = xx + d * .41;
   if (art === "malpunkt") return `<circle cx="${r2(xx + d * .25)}" cy="${r2(bl - d * .3)}" r="${r2(d * .075)}" fill="${farbe}"/>`;
+  if (art === "boxkreuz") { const k = s * .22; return sonder("box", xx, bl, size, farbe) + `<path d="M${r2(cx - s / 2 + k)} ${r2(y + k)}l${r2(s - 2 * k)} ${r2(s - 2 * k)}M${r2(cx + s / 2 - k)} ${r2(y + k)}l${r2(2 * k - s)} ${r2(s - 2 * k)}" fill="none" stroke="${farbe}" stroke-width="${r2(d * .09)}" stroke-linecap="round"/>`; }
   if (art === "box") return `<rect x="${r2(cx - s / 2)}" y="${r2(y)}" width="${r2(s)}" height="${r2(s)}" fill="none" stroke="${farbe}" stroke-width="${r2(d * .05)}" rx="${r2(d * .05)}"/>`;
   if (art === "kreis") return `<circle cx="${r2(cx)}" cy="${r2(y + s / 2)}" r="${r2(s / 2)}" fill="none" stroke="${farbe}" stroke-width="${r2(d * .05)}"/>`;
   if (art === "haken") return `<path d="M${r2(cx - s * .4)} ${r2(y + s * .55)}l${r2(s * .3)} ${r2(s * .3)} ${r2(s * .5)} ${r2(-s * .75)}" fill="none" stroke="${farbe}" stroke-width="${r2(d * .09)}" stroke-linecap="round" stroke-linejoin="round"/>`;
