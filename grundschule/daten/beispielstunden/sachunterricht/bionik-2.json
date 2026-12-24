@@ -1,0 +1,668 @@
+{
+ "thema": "sachunterricht/bionik",
+ "titel": "Von der Natur abgeschaut? Das Erfinderbüro",
+ "kurz": "Die Kinder ordnen Vorbild, Trick und Technik, prüfen, was wirklich abgeschaut ist, und entwerfen eine eigene Erfindung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Vorgehen der Bionik an Beispielen erklären und für eine eigene Erfindungsidee nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-10",
+    "t": "das Prinzip der Bionik anhand ausgewählter Phänomene aus dem Pflanzen- und Tierreich erklären und deren Übertragung auf die Technik beschreiben."
+   }
+  },
+  "kinderziel": "Heute arbeiten wir im Erfinderbüro: Wir finden Tricks der Natur und machen daraus eine eigene Erfindung.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Karten zu Natur und Technik",
+     "mass": "vollständig",
+     "inhalt": "sechs Vorbilder und ihre technischen Anwendungen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Paaren und Bildern an der Tafel",
+     "erw": "mit eigener Erklärung zu jedem Paar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Beispiel",
+     "mass": "mit den drei Schritten Erforschen, Vereinfachen, Umsetzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie aus einem Vorbild eine Erfindung wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Tafelbild",
+     "erw": "an einem selbst gewählten Beispiel"
+    },
+    "quelle": {
+     "id": "th26-s-10",
+     "t": "das Prinzip der Bionik anhand ausgewählter Phänomene aus dem Pflanzen- und Tierreich erklären und deren Übertragung auf die Technik beschreiben."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Vogel und Flugzeug",
+     "mass": "mit mindestens einem Grund",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum genaues Nachbauen oft nicht gelingt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „Auftrieb“ und „Vortrieb“",
+     "erw": "mit einem zweiten Beispiel für unabhängige Lösungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einer Trickkarte und einer Problemkarte",
+     "mass": "mit Skizze und Beschriftung",
+     "inhalt": "eine eigene bionische Erfindung",
+     "op": "entwerfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebenem Paar aus Trick und Problem",
+     "erw": "mit einer Einschätzung, was noch nicht klappen wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Leonardos Flügel",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt den Text von Leonardo da Vinci und hält vor dem Ende an.\nFragt: „Er hat Vögel genau beobachtet. Trotzdem konnte niemand damit fliegen. Warum?“\nHält Vermutungen an der Tafel fest, ohne sie zu bewerten.\nNennt das Ziel der Stunde.",
+    "kinder": "Hören zu.\nVermuten, zum Beispiel „Der Mensch ist zu schwer“, „Die Arme sind zu schwach“.\nStellen eigene Fragen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext Leonardo"
+     }
+    ],
+    "kommentar": "Ein berühmtes Scheitern weckt die Frage, wie man richtig von der Natur lernt. Die Vermutungen werden später wieder aufgegriffen."
+   },
+   {
+    "phase": "Natur trifft Technik",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Kartensatz.\nSagt: „Findet die Paare. Sagt bei jedem Paar, welcher Trick darin steckt.“\nFragt nach: „Woran erkennst du, dass die beiden zusammengehören?“",
+    "kinder": "Legen die Karten aus und bilden Paare.\nErklären sich den Trick, zum Beispiel „Haken und Schlaufen“.\nVergleichen mit der Nachbargruppe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Naturkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Technikkarten"
+     }
+    ],
+    "kommentar": "Sechs Beispiele zeigen die Breite der Bionik. Der Trick steht auf der Naturkarte, damit nicht geraten, sondern begründet wird.",
+    "auftrag": [
+     "16 Minuten",
+     "Findet zu jeder Naturkarte die passende Technikkarte.",
+     "Zu viert",
+     "Bilder an der Tafel, Nachbargruppe",
+     "Fertig, wenn sechs Paare liegen und ihr jeden Trick nennen könnt.",
+     "Vergleicht mit der Nachbargruppe.",
+     "Sechs Kartenpaare"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnen mit Klette, Lotusblatt, Fächerpalme und Bocksbart, die auch als Bild an der Tafel hängen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären zu jedem Paar, was in der Technik anders ist als in der Natur."
+     }
+    ]
+   },
+   {
+    "phase": "Drei Schritte der Bionik",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Entwickelt am Klettverschluss die drei Schritte an der Tafel.\nKehrt zu Leonardo zurück: „Der Vogelflügel macht zwei Dinge zugleich: Auftrieb und Vortrieb. Wie löst das Flugzeug das?“\nZeigt die Karte mit den Saugnäpfen: „Der Käfer hat Saugnäpfe, wir haben Saugnäpfe. Abgeschaut?“",
+    "kinder": "Nennen: „Er hat die Klette unter dem Mikroskop erforscht.“\nErklären: „Die Flügel sind starr, der Motor schiebt.“\nErfahren, dass die Saugnäpfe unabhängig entstanden sind, und sagen: „Ähnlich ist nicht immer abgeschaut.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wort- und Beispielkarten"
+     }
+    ],
+    "kommentar": "Der bekannte Klettverschluss trägt die drei Schritte. Das Flugzeug zeigt, dass erst das Vereinfachen den Erfolg brachte."
+   },
+   {
+    "phase": "Im Erfinderbüro",
+    "min": 30,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt jedes Paar eine Problemkarte ziehen und eine Naturkarte dazu wählen.\nSagt: „Zeichnet eure Erfindung und beschriftet, wo der Trick steckt.“\nFragt: „Was habt ihr aus der Natur übernommen, was habt ihr geändert?“",
+    "kinder": "Wählen einen Trick, der zum Problem passt.\nFüllen den Erfinderplan aus, zeichnen und beschriften.\nPrüfen gegenseitig: Ist der Trick erkennbar?",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Problemkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Naturkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Entwurf verlangt, das Prinzip vom Vorbild zu lösen. Ob die Erfindung gebaut werden könnte, ist zweitrangig, der Trick muss passen.",
+    "auftrag": [
+     "30 Minuten",
+     "Entwerft eine Erfindung, die einen Trick der Natur nutzt.",
+     "Zu zweit",
+     "Drei Schritte an der Tafel, Naturkarten",
+     "Fertig, wenn Zeichnung, Beschriftung und Satz da sind.",
+     "Zeigt auf der Zeichnung mit dem Finger, wo der Trick steckt.",
+     "Erfinderplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommen das Paar „Der Turnbeutel geht immer auf“ und Klette und arbeiten mit Satzanfängen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zusätzlich auf, was an ihrer Erfindung noch nicht klappen wird."
+     }
+    ]
+   },
+   {
+    "phase": "Patentamt",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt die Pläne aus und gibt jedem Kind zwei Klebepunkte.\nSagt: „Klebt einen Punkt dorthin, wo ihr den Trick sofort erkennt.“\nLässt zwei Paare ihre Erfindung in drei Sätzen vorstellen.",
+    "kinder": "Gehen herum und lesen.\nKleben ihre Punkte und begründen.\nStellen vor: Vorbild, Trick, Erfindung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 2 Klebepunkte"
+     }
+    ],
+    "kommentar": "Bewertet wird, ob das Prinzip erkennbar ist. Schönes Zeichnen bringt keinen Vorteil."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest eine Vermutung vom Anfang vor: „Was sagt ihr jetzt dazu?“\nFragt: „Warum lohnt es sich, Pflanzen und Tiere zu achten, wenn man Erfinder ist?“",
+    "kinder": "Prüfen die Vermutung und verbessern sie.\nAntworten mit Beispielen aus der Stunde.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext Leonardo"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf Leonardo schließt den Bogen. Die letzte Frage öffnet den Blick auf die Natur als Vorbild."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 Satz Naturkarten, 1 Satz Technikkarten\nJe Paar: 1 Erfinderplan, 1 Problemkarte, Buntstifte\nJe Kind: 2 Klebepunkte",
+  "notizen": "Plan B\n– Zeit knapp: Patentamt weglassen und zwei Pläne in der Reflexion zeigen.\n– 45 Minuten: nach den drei Schritten aufhören, das Erfinderbüro folgt in der nächsten Stunde.\nErwartete Ergebnisse\n– Paare: Klette und Klettverschluss, Lotusblatt und Farbe, Haihaut und Rillenfolie, Fächerpalme und Wellpappe, Stabheuschrecke und Laufroboter, Wiesen-Bocksbart und Fallschirm.\n– Beispiele für Erfindungen: Regenjacke mit Noppen, Turnbeutel mit Haken und Schlaufen, faltbares Regal aus Pappe.\nOrganisation\n– Die Naturkarten bleiben nach der Zuordnung auf dem Tisch, sie werden im Erfinderbüro gebraucht.\n– Wer nicht gern zeichnet, beschriftet und schreibt, das Partnerkind zeichnet.",
+  "sachanalyse": "Bionik\n– Bionik überträgt Verfahren, Bauweisen und Entwicklungsprinzipien der Natur in technische Anwendungen [[spbionik]]\n– Eine genaue Kopie ist nicht möglich, das Ergebnis ist ein von der Natur angeregtes Neuerfinden [[spbionik]]\nVorbilder und Anwendungen\n– George de Mestral sah unter dem Mikroskop die Häkchen der Klette und entwickelte ein Band mit Haken und eines mit Schlaufen [[igeklett]]\n– Wasser läuft auf dem genoppten Lotusblatt als Kugel ab und nimmt den Schmutz mit, danach entstanden schmutzabweisende Farben [[spbionik]]\n– Feine Längsrippen auf den Schuppen schneller Haie verringern die Reibung, eine Rillenfolie senkte sie am Flugzeug um 6 % [[spbionik]]\n– Das Blatt der Fächerpalme ist gefaltet und hält dem Wind stand, das Falten nutzt man bei Wellpappe [[bionicgs]]\n– Bei der schnell laufenden Stabheuschrecke stehen immer drei von sechs Beinen fest, danach wurde der Laufroboter LAURON gebaut [[spbionik]]\n– George Cayley nahm die Flugfrucht des Wiesen-Bocksbarts als Vorlage für einen Fallschirm [[spbionik]]\nGrenzen\n– Leonardos Schlagflügel konnten nicht funktionieren, weil ein Mensch für seine Muskelkraft zu schwer ist [[spbionik]]\n– Beim Flugzeug sorgen starre Tragflächen für den Auftrieb und ein Motor für den Vortrieb [[spbionik]]\n– Technische Saugnäpfe und die des Gelbrandkäfers entstanden unabhängig voneinander [[spbionik]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Texte lesen, Skizzen beschriften und zu zweit planen. Sie kennen Klettverschluss, Flugzeug und Saugnapf aus dem Alltag. Dass einige Erfindungen auf Pflanzen und Tiere zurückgehen, wissen manche, das Wort Bionik meist nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sachtexte lesen und verstehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Skizzen beschriften",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Klettverschluss und Wellpappe aus dem Alltag kennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Ideen anderer sachlich beurteilen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bionik heißt, die Natur genau nachzubauen."
+    },
+    {
+     "t": "Flugzeuge fliegen wie Vögel."
+    },
+    {
+     "t": "Was ähnlich aussieht, wurde abgeschaut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgegebenes Paar aus Trick und Problem, Satzanfänge auf dem Plan",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage nach den Schwächen der eigenen Erfindung",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Schritte sichtbar an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten je Gruppe in Umschlägen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext Leonardo",
+    "art": "text",
+    "text": "Vor gut 500 Jahren lebte in Italien Leonardo da Vinci. Er wollte wissen, wie Vögel fliegen. Er schaute genau hin: Beim Schlag nach unten spreizen sie die Federn, beim Schlag nach oben legen sie sie zusammen.\n\nDann zeichnete er große Flügel für Menschen. Man sollte sie mit eigener Kraft auf und ab schlagen.\n\n(Pause: Warum konnte das nicht gelingen?)\n\nFür die Lehrkraft: Ein Mensch ist für seine Muskelkraft viel zu schwer."
+   },
+   {
+    "id": "k2",
+    "name": "Naturkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Klette: Haken bleiben an Schlaufen hängen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lotusblatt: feine Noppen, Wasser rollt ab",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haihaut: feine Rippen bremsen weniger",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fächerpalme: Falten machen stabil",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stabheuschrecke: drei Beine stehen immer fest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wiesen-Bocksbart: Schirm trägt den Samen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Technikkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Klettverschluss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schmutzabweisende Farbe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rillenfolie für Flugzeuge",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wellpappe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "sechsbeiniger Laufroboter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fallschirm von Cayley",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So arbeitet die Bionik\n\n1. Erforschen: Die Klette hat kleine Haken.\n2. Vereinfachen: Haken halten sich an Schlaufen fest.\n3. Umsetzen: Klettverschluss aus zwei Bändern\n\nVogel: Der Flügel macht Auftrieb und Vortrieb.\nFlugzeug: Tragfläche für den Auftrieb, Motor für den Vortrieb"
+   },
+   {
+    "id": "k5",
+    "name": "Wort- und Beispielkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Auftrieb: hält in der Luft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vortrieb: treibt nach vorn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gelbrandkäfer: Saugnäpfe an den Vorderbeinen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Saugnapf im Bad",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Problemkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Der Turnbeutel geht immer auf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Jacke wird bei Regen schmutzig.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Regal aus Pappe knickt ein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Paket soll sanft landen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Wagen kommt nicht über Steine.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Spielboot ist zu langsam.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Karten drucken, schneiden und je Gruppe in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "Tafelbild vorbereiten, Schritte noch verdeckt",
+    "tage": 0
+   },
+   {
+    "t": "Eine Naturkarte und eine Problemkarte selbst durchspielen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Tausch im Büro",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Lässt je zwei Paare ihre Pläne tauschen.\nSagt: „Gebt dem anderen Paar einen Tipp, wie der Trick noch besser wirkt.“",
+   "kinder": "Lesen den fremden Plan.\nGeben einen Tipp und begründen ihn mit dem Vorbild.\nErgänzen den eigenen Plan.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Pläne früh fertig sind. Wer eine fremde Idee verbessert, muss das Prinzip verstanden haben."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler öffnen täglich Klettverschlüsse und haben Flugzeuge gesehen. Viele erfinden gern und zeichnen Maschinen. Woher Ideen für Erfindungen kommen, haben sie selten überlegt.",
+   "zukunft": "Die drei Schritte lassen sich auf jedes neue Beispiel übertragen und helfen später in Biologie und Technik. Wer prüft, ob etwas wirklich abgeschaut ist, übt den kritischen Umgang mit schönen Geschichten.",
+   "struktur": "Zwischen Vorbild und Erfindung steht das Prinzip. Nur wer es herauslöst, kann mit anderem Material dieselbe Wirkung erreichen. Am Flugzeug wird das deutlich: Auftrieb und Vortrieb sind beim Vogel verbunden und in der Technik getrennt.",
+   "exemplar": "Der Klettverschluss steht für den gelungenen Weg vom Hinschauen zur Erfindung, Leonardos Flügel für das bloße Kopieren. Beide zusammen zeigen, was Bionik kann und wo ihre Grenze liegt.",
+   "zugang": "Ein kluger Mensch beobachtet genau und scheitert trotzdem. Dieser Widerspruch macht neugierig auf das richtige Vorgehen. Die Karten geben den Kindern danach viele Beispiele in die Hand.",
+   "bildung": "Die Kinder erfahren die Natur als Quelle von Ideen, die Achtung verdient. Sie erleben zugleich, dass Erfinden Arbeit ist: hinschauen, vereinfachen, ausprobieren und auch ein Scheitern ernst nehmen.",
+   "reduktion": "Statt „Abstrahieren“ heißt der zweite Schritt „Vereinfachen“. Das trifft den Sinn, weil Unwichtiges wegfällt. Zahlen zu Reibung und Schuppengröße bleiben weg. Wie Auftrieb entsteht, wird nicht erklärt, nur wozu er dient.",
+   "lernaufgabe": "„Entwerft eine Erfindung, die einen Trick der Natur nutzt und ein Problem aus dem Alltag löst.“ Die Kinder müssen Trick und Problem passend verbinden und zeigen, was sie übernommen und was sie verändert haben.",
+   "methodik": "Erst viele Beispiele, dann die Schritte: So haben die Kinder Stoff, an dem sie das gemeinsame Muster erkennen. Entworfen wird zu zweit, damit jeder Gedanke ausgesprochen wird. In Vierergruppen würden einige nur zusehen.",
+   "diff": "Alle ordnen zu und entwerfen. Basis beginnt mit vier Paaren und erhält eine feste Verbindung von Trick und Problem. Erweitert schätzt Schwächen der eigenen Idee ein. Findet ein Paar nach fünf Minuten keinen Trick, bekommt es die Karte der Klette.",
+   "schwierig": "Kinder zeichnen das Tier statt der Erfindung: „Zeig mir, was davon gebaut wird.“ Der Trick fehlt in der Zeichnung: mit Rot einkreisen lassen. „Alles Ähnliche ist abgeschaut“: an die Saugnäpfe erinnern.",
+   "momente": "Beim Zuordnen zeigt sich, ob Kinder mit dem Trick begründen oder nur raten. Im Erfinderbüro wird sichtbar, ob sie das Prinzip vom Tier lösen. In der Reflexion zeigt sich, ob Leonardos Problem verstanden ist."
+  },
+  "ziele": [
+   "Der Schüler kann mit den Karten zu Natur und Technik vollständig sechs Vorbilder und ihre technischen Anwendungen zuordnen.",
+   "Der Schüler kann an einem Beispiel mit den drei Schritten Erforschen, Vereinfachen, Umsetzen erklären, wie aus einem Vorbild eine Erfindung wird.",
+   "Der Schüler kann am Beispiel von Vogel und Flugzeug mit mindestens einem Grund begründen, warum genaues Nachbauen oft nicht gelingt.",
+   "Der Schüler kann mit einer Trickkarte und einer Problemkarte mit Skizze und Beschriftung eine eigene bionische Erfindung entwerfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Erfinderplan",
+   "s": {
+    "titel": "Unser Erfinderplan",
+    "groesse": 13,
+    "lin": "5",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Welches Problem wollt ihr lösen?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welches Vorbild aus der Natur hilft? Was ist sein Trick?",
+     "loesung": "Beispiel: Die Klette. Ihre Haken halten sich an Schlaufen fest.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 95,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "So sieht unsere Erfindung aus (beschriftet)",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Das haben wir übernommen. Das haben wir geändert.",
+     "loesung": "Beispiel: Übernommen haben wir die Haken. Geändert haben wir das Material.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was klappt vielleicht noch nicht? Warum?",
+     "loesung": "Beispiel: Der Verschluss hält nicht, wenn Sand zwischen den Haken steckt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

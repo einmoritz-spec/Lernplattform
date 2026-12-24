@@ -1,0 +1,624 @@
+{
+ "thema": "sachunterricht/bionik",
+ "titel": "Papier wird stark: der Trick der Fächerpalme",
+ "kurz": "Die Kinder bauen Papierbrücken, entdecken das Falten als Trick der Palme und finden ihn in Wellpappe wieder.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Falten als Bauprinzip aus der Natur erforschen und auf ein eigenes Bauwerk aus Papier übertragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-10",
+    "t": "das Prinzip der Bionik anhand ausgewählter Phänomene aus dem Pflanzen- und Tierreich erklären und deren Übertragung auf die Technik beschreiben."
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie ein Palmenblatt uns hilft, eine starke Brücke zu bauen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich von glattem und gefaltetem Papier",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Unterschied in der Tragkraft",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „hängt durch“ und „trägt“",
+     "erw": "mit einer Vermutung, woran es liegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einem Blatt A4 und zwei Bücherstapeln",
+     "mass": "in einem fairen Test mit gleichem Abstand",
+     "inhalt": "die Tragkraft von drei Papierbrücken",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgezeichneten Faltlinien",
+     "erw": "mit einer eigenen vierten Form"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bild der Fächerpalme und an einem Stück Wellpappe",
+     "mass": "in einem Satz mit „wie“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "welcher Trick aus der Natur in der Technik steckt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Pappe ist gefaltet wie …“",
+     "erw": "mit einem weiteren Beispiel aus dem Alltag"
+    },
+    "quelle": {
+     "id": "th26-s-10",
+     "t": "das Prinzip der Bionik anhand ausgewählter Phänomene aus dem Pflanzen- und Tierreich erklären und deren Übertragung auf die Technik beschreiben."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Test",
+     "mass": "begründet",
+     "inhalt": "die eigene Brücke",
+     "op": "verbessern"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Tippkarte",
+     "erw": "mit weniger Papier bei gleicher Last"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Die schwache Brücke",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein glattes Blatt über zwei Bücherstapel und hält einen Stift darüber.\nFragt: „Trägt die Brücke den Stift? Daumen hoch oder runter.“\nLegt den Stift ab, das Blatt rutscht durch.\nSagt: „Ich habe nur dieses eine Blatt. Kein Kleber, keine Schere. Kann es trotzdem halten?“",
+    "kinder": "Schauen zu und zeigen ihre Vermutung.\nBeschreiben: „Das Blatt hängt durch.“\nNennen Ideen, zum Beispiel „doppelt legen“, „rollen“, „knicken“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Blatt A4, 2 Bücherstapel, 1 Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Der Fehlschlag vor aller Augen macht aus einem Alltagsding ein Problem. Die Ideen der Kinder bleiben unbewertet stehen und werden gleich geprüft."
+   },
+   {
+    "phase": "Brückentest",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt das Testblatt und klärt: „Was muss bei jeder Brücke gleich sein?“\nZeigt den Abstand: eine Handspanne, mit Klebeband markiert.\nMacht das Aufsetzen vor: eine Münze nach der anderen, in die Mitte.\nGeht herum und fragt: „Wo knickt die Brücke zuerst ein?“",
+    "kinder": "Antworten: „Der Abstand, das Papier und die Münzen.“\nBauen nacheinander drei Brücken: glatt, einmal längs geknickt, wie eine Ziehharmonika gefaltet.\nSchreiben ihre Vermutung auf, legen Münzen auf und zählen.\nTragen ein, bei welcher Münze die Brücke nachgibt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Blätter A4, 2 Bücherstapel, 30 gleiche Münzen oder Unterlegscheiben, Klebeband"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Drei Formen aus gleichem Papier lenken den Blick auf die Form. Weil Münzen gezählt werden, lassen sich die Gruppen vergleichen.",
+    "auftrag": [
+     "24 Minuten",
+     "Baut drei Brücken und zählt, wie viele Münzen sie tragen.",
+     "Zu viert, jedes Kind hat eine Aufgabe",
+     "Testblatt, Muster an der Tafel",
+     "Fertig, wenn alle drei Zeilen ausgefüllt sind.",
+     "War der Abstand immer gleich? Messt nach.",
+     "Testblatt Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Falten die Ziehharmonika auf Papier mit vorgezeichneten Linien und nutzen die Wortkarten für den Ergebnissatz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfinden nach den drei Pflichtbrücken eine vierte Form und testen sie auf dieselbe Weise."
+     }
+    ]
+   },
+   {
+    "phase": "Der Trick der Palme",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Sammelt die Ergebnisse in einer Tabelle an der Tafel.\nZeichnet das gefaltete Blatt einer Fächerpalme an und sagt: „Dieses Blatt ist groß und dünn, und der Wind zerrt daran. Was fällt euch auf?“\nGibt jedem Paar ein Stück Wellpappe: „Schaut von der Seite hinein.“\nFührt ein: „Wenn Technik einen Trick aus der Natur nutzt, heißt das Bionik.“",
+    "kinder": "Vergleichen: „Die Ziehharmonika trägt am meisten.“\nEntdecken: „Das Blatt hat auch Falten.“\nSehen in der Pappe die Wellen.\nSagen: „Die Pappe ist gefaltet wie das Palmenblatt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "14 Stücke Wellpappe mit offener Kante"
+     }
+    ],
+    "kommentar": "Erst haben die Kinder das Prinzip selbst gefunden, dann begegnet es ihnen im Blatt und in der Pappe. So wird der neue Begriff an etwas Bekanntes geknüpft."
+   },
+   {
+    "phase": "Sichern",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verweist auf Aufgabe 2 und 3 des Testblatts.\nFragt leise nach: „Was genau ist bei Blatt und Pappe gleich?“",
+    "kinder": "Ergänzen den Satz zur Wellpappe.\nKreuzen an, was zur Bionik stimmt.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Jedes Kind hält das Prinzip einmal allein fest, bevor es wieder gebaut wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Bearbeite Aufgabe 2 und 3.",
+     "Allein, dann vergleichen",
+     "Tafelbild, Wortkarten",
+     "Fertig, wenn der Satz steht und alles angekreuzt ist.",
+     "Vergleiche mit deinem Nachbarkind.",
+     "Testblatt Aufgabe 2 und 3"
+    ]
+   },
+   {
+    "phase": "Unsere beste Brücke",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Versuch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt die Aufgabe: „Baut aus höchstens zwei Blättern eine Brücke, die eine volle Federtasche trägt. Nutzt den Trick der Palme.“\nLässt zuerst eine Skizze machen.\nFragt beim Testen: „Was ändert ihr als Nächstes? Warum genau das?“",
+    "kinder": "Zeichnen ihre Idee.\nFalten, bauen, legen die Federtasche auf.\nVerbessern, zum Beispiel engere Falten oder ein glattes Blatt obendrauf.\nSchreiben auf, was die Verbesserung gebracht hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 8 Blätter A4, 1 Federtasche"
+     }
+    ],
+    "kommentar": "Nach dem Erforschen wird das Prinzip angewendet. Die Grenze von zwei Blättern verlangt Überlegen statt Stapeln.",
+    "auftrag": [
+     "24 Minuten",
+     "Baut mit höchstens zwei Blättern eine Brücke für eine Federtasche.",
+     "Zu viert",
+     "Tippkarten am Pult",
+     "Fertig, wenn die Federtasche zehn Sekunden liegen bleibt.",
+     "Zählt zusammen langsam bis zehn.",
+     "Skizze und Brücke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Holen eine Tippkarte und bauen zuerst mit einem gefalteten Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Versuchen es mit nur einem Blatt oder vergrößern den Abstand."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Brücken auf den Tischen stehen und die Gruppen einmal herumgehen.\nFragt: „Welche Verbesserung hat am meisten geholfen?“\nFragt: „Ein Kind sagt: Bionik heißt, wir basteln ein Palmenblatt nach. Stimmt das?“\nLässt den Satz beenden: „Der Trick der Palme ist …“",
+    "kinder": "Schauen und vergleichen.\nBegründen: „Engere Falten, weil …“\nAntworten: „Nein, wir haben nur den Trick benutzt.“\nBeenden den Satz reihum.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Brücken der Gruppen"
+     }
+    ],
+    "kommentar": "Die Aussage des Kindes prüft, ob das Prinzip vom Aussehen getrennt wird. Darin liegt der Kern der Bionik."
+   }
+  ],
+  "material": "Je Gruppe (6): 12 Blätter A4, 2 Bücherstapel, 30 gleiche Münzen oder Unterlegscheiben, Klebeband, 1 Federtasche\nJe Paar: 1 Stück Wellpappe, etwa 10 cm breit, mit offener Kante\nLehrkraft: 1 Blatt A4, 2 Bücherstapel, 1 Stift",
+  "notizen": "Plan B\n– Zeit knapp: „Unsere beste Brücke“ als eigene Stunde, nach dem Sichern gleich zur Reflexion.\n– Zu wenige Münzen: Büroklammern oder Bausteine gleicher Größe.\nErwartete Ergebnisse\n– Das glatte Blatt trägt fast nichts, das gefaltete am meisten. Die Zahlen unterscheiden sich je nach Papier und Falten.\n– Gibt die Ziehharmonika seitlich nach, hilft ein glattes Blatt darüber oder ein Streifen Klebeband an den Enden.\nSicherheit\n– Bücherstapel niedrig halten, damit nichts auf Füße fällt.\nOrganisation\n– Aufgaben in der Gruppe: falten, auflegen, zählen, schreiben. Nach jeder Brücke wechseln.\n– Wer nicht falten kann, legt auf und zählt.",
+  "sachanalyse": "Bionik\n– Bionik überträgt Verfahren und Bauweisen der Natur in technische Anwendungen [[spbionik]]\n– Eine genaue Kopie der Natur ist in der Technik nicht möglich. Das Prinzip wird vereinfacht und neu gestaltet [[spbionik]]\nFalten macht stabil\n– Das Blatt der Fächerpalme ist wie eine Ziehharmonika gefaltet und hält so dem Wind stand [[bionicgs]]\n– Auch Papier wird durch Falten stabiler, das nutzt man bei Wellpappe [[bionicgs]]\n– Ein glattes Blatt zwischen zwei Büchern trägt den Stift nicht, ein gefaltetes trägt ihn [[bionicgs]]\nLeicht und stabil in der Natur\n– Die sechseckigen Zellen machen die Bienenwabe stabil [[bionicgs]]\n– Bäume und Knochen sind so leicht wie möglich und so fest wie nötig [[spbionik]]",
+  "lernvoraussetzungen": "Die Kinder können Papier falten, in Gruppen mit festen Aufgaben arbeiten und Ergebnisse in eine Tabelle eintragen. Dass die Form eines Materials über seine Tragkraft entscheidet, haben viele beim Basteln erlebt, aber noch nicht untersucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Papier sauber falten",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Ergebnisse in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Beobachtungen in ganzen Sätzen beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich in der Gruppe absprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Papier ist immer schwach."
+    },
+    {
+     "t": "Nur dickeres Papier trägt mehr."
+    },
+    {
+     "t": "Bionik heißt, die Natur nachzubauen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Papier mit vorgezeichneten Faltlinien und Tippkarten",
+     "art": "diff"
+    },
+    {
+     "t": "Vierte Brückenform und weniger Papier für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten und Satzanfänge für das Vergleichen",
+     "art": "sprache"
+    },
+    {
+     "t": "Münzen abzählen und in Bechern bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hängt durch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "trägt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "glatt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gefaltet",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Der Trick der Palme\n\nglattes Blatt: hängt durch\ngefaltetes Blatt: trägt\n\nNatur: Blatt der Fächerpalme\nTechnik: Wellpappe\n\nBionik: Technik nutzt einen Trick aus der Natur."
+   },
+   {
+    "id": "k3",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Tipp 1: Faltet ein Blatt wie eine Ziehharmonika.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tipp 2: Macht die Falten enger.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tipp 3: Legt ein glattes Blatt auf das gefaltete.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Alle drei Brücken mit dem Papier der Klasse ausprobieren und die Münzen zählen",
+    "tage": 3
+   },
+   {
+    "t": "Wellpappe in Stücke schneiden, Münzen in 6 Becher abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Für die Basis Faltlinien im Abstand von 2 cm auf Papier zeichnen und kopieren",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Falten suchen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Geht leise durch den Raum. Wo steckt der Falttrick noch?“\nFragt: „Wozu ist das dort gefaltet?“",
+   "kinder": "Suchen, zum Beispiel an Heizkörper, Ordner, Karton oder Vorhang.\nZeigen ihren Fund und begründen, ob die Falten dort stark machen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Brücken früh stehen. Die Kinder prüfen, ob eine Falte wirklich stabil macht oder nur so aussieht."
+  },
+  "dida": {
+   "gegenwart": "Kinder dieser Klasse falten Flieger und Fächer, tragen Kartons und kennen Wellpappe von Paketen. Dass in der Pappe ein gefaltetes Papier steckt, haben die wenigsten gesehen.",
+   "zukunft": "Das Prinzip „Form macht stabil“ trägt später beim Bauen von Brücken und Türmen und beim Verstehen von Profilen aus Blech. Der Weg vom Vorbild über das Prinzip zur Anwendung gilt für jede weitere Bionikstunde.",
+   "struktur": "Die Menge an Papier bleibt gleich, nur die Form ändert sich. Durch die Falten wird aus demselben Blatt eine stabile Brücke. Genau dieser Zusammenhang von Form und Tragkraft verbindet Blatt, Papierbrücke und Pappe.",
+   "exemplar": "Die Falte steht für alle Bauweisen, die mit wenig Material viel tragen, so wie die Bienenwabe. An ihr lässt sich zeigen, was Bionik ausmacht: Übernommen wird ein Prinzip und nicht das Aussehen.",
+   "zugang": "Ein einzelnes Blatt soll einen Stift tragen und versagt. Dasselbe Blatt schafft es nach wenigen Handgriffen. Dieser Gegensatz ist mit den Händen erfahrbar und weckt die Frage nach dem Grund.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen für schwierige Aufgaben gute Lösungen haben und dass Menschen davon lernen können. Sie erleben sich selbst als Erfinder, die durch Probieren und Verbessern weiterkommen.",
+   "reduktion": "Kräfte wie Druck und Zug werden nicht benannt, es bleibt bei „hängt durch“ und „trägt“. Die Palme ist nur durch eine Zeichnung vertreten. Von den vielen Beispielen der Bionik kommt allein das Falten vor, damit das Prinzip klar wird.",
+   "lernaufgabe": "„Baut aus höchstens zwei Blättern eine Brücke, die eine volle Federtasche trägt.“ Die Kinder müssen das gefundene Prinzip auswählen, anwenden und nach dem Test gezielt verändern.",
+   "methodik": "Die Kinder testen, bevor sie die Palme sehen, damit sie das Prinzip selbst entdecken und es im Blatt wiedererkennen. Ein Bild am Anfang hätte die Lösung verraten. Gruppen sind sinnvoll, weil Auflegen, Zählen und Schreiben gleichzeitig nötig sind.",
+   "diff": "Alle testen drei Brücken und bauen eine eigene. Basis arbeitet mit Faltlinien, Wortkarten und Tippkarten. Erweitert prüft eine vierte Form oder spart Papier. Wer nach dem ersten Fehlversuch nicht weiterkommt, bekommt Tipp 1.",
+   "schwierig": "Die Ziehharmonika rutscht auseinander: Enden mit Klebeband sichern. Münzen liegen am Rand: auf die Mitte zeigen. Kinder sagen „weil es dicker ist“: beide Blätter wieder glatt streichen und aufeinanderlegen, sie sind gleich.",
+   "momente": "Beim Brückentest zeigt sich, ob Gruppen von selbst auf gleichen Abstand achten. Beim Bauen wird sichtbar, ob sie nach einem Fehlversuch gezielt etwas ändern. In der Reflexion zeigt sich, ob Kinder zwischen Trick und Nachbau unterscheiden."
+  },
+  "ziele": [
+   "Der Schüler kann beim Vergleich von glattem und gefaltetem Papier mit eigenen Worten den Unterschied in der Tragkraft beschreiben.",
+   "Der Schüler kann mit einem Blatt A4 und zwei Bücherstapeln in einem fairen Test mit gleichem Abstand die Tragkraft von drei Papierbrücken untersuchen.",
+   "Der Schüler kann am Bild der Fächerpalme und an einem Stück Wellpappe in einem Satz mit „wie“ erklären, welcher Trick aus der Natur in der Technik steckt.",
+   "Der Schüler kann nach dem Test begründet die eigene Brücke verbessern."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Testblatt Brücken",
+   "s": {
+    "titel": "Welche Brücke trägt am meisten?",
+    "groesse": 13,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Testet die drei Brücken. Der Abstand bleibt immer gleich.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Brücke",
+       "Ich vermute: So viele Münzen",
+       "So viele Münzen trägt sie"
+      ],
+      [
+       "glatt",
+       "",
+       ""
+      ],
+      [
+       "einmal geknickt",
+       "",
+       ""
+      ],
+      [
+       "wie eine Ziehharmonika",
+       "",
+       ""
+      ],
+      [
+       "unsere eigene Form",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ergänze: Wellpappe ist stark, weil …",
+     "loesung": "Wellpappe ist stark, weil das Papier in der Mitte gefaltet ist wie das Blatt der Fächerpalme.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was stimmt? Kreuze an.",
+     "text": "Bionik nutzt Tricks aus der Natur für die Technik. = r\nBionik heißt, die Natur genau nachzubauen. = f\nEin gefaltetes Blatt trägt mehr als ein glattes. = r",
+     "typ": "richtigfalsch"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unsere beste Brücke",
+   "s": {
+    "titel": "Unsere beste Brücke",
+    "groesse": 13,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Aufgabe:** Baut aus höchstens **zwei Blättern** eine Brücke, die eine volle Federtasche trägt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "n": 2,
+     "h": 75,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "So planen wir sie\nSo sieht sie am Ende aus",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Was habt ihr verbessert? Was hat es gebracht?",
+     "loesung": "Beispiel: Wir haben die Falten enger gemacht. Danach ist die Brücke nicht mehr durchgehangen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

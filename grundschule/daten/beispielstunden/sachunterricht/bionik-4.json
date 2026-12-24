@@ -1,0 +1,508 @@
+{
+ "thema": "sachunterricht/bionik",
+ "titel": "Das Blatt, das sich selbst putzt",
+ "kurz": "Die Kinder bestäuben Blätter, lassen Wasser darüberlaufen und entdecken, wie Tropfen den Schmutz mitnehmen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Abperlen von Wasser an Blättern erforschen und als Vorbild für saubere Flächen erkennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-10",
+    "t": "das Prinzip der Bionik anhand ausgewählter Phänomene aus dem Pflanzen- und Tierreich erklären und deren Übertragung auf die Technik beschreiben."
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie ein Blatt ohne Seife sauber wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Tropfenversuch",
+     "mass": "genau",
+     "inhalt": "das Verhalten von Wasser auf zwei Blättern",
+     "op": "beobachten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „perlt ab“ und „verläuft“",
+     "erw": "mit einer Zeichnung der Tropfenform"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Versuch mit Mehl",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wie der Tropfen den Schmutz mitnimmt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Tropfen nimmt …“",
+     "erw": "im Vergleich der beiden Blätter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel schmutziger Dinge",
+     "mass": "mit mindestens einer Idee",
+     "inhalt": "einen Nutzen des Blatt-Tricks",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildern von Jacke, Hauswand und Löffel",
+     "erw": "mit einer Begründung"
+    },
+    "quelle": {
+     "id": "th26-s-10",
+     "t": "den praktischen Nutzen ausgewählter Erfindungen, inspiriert durch die Natur, erkennen und wertschätzen,"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Wer putzt das Blatt?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält ein Kohlrabiblatt hoch, streut etwas Mehl darauf und seufzt: „Jetzt ist es schmutzig.“\nFragt: „Draußen wird es auch staubig. Wer putzt dort die Blätter?“\nSammelt die Vermutungen.",
+    "kinder": "Vermuten: „Der Regen“, „Der Wind“, „Niemand“.\nStellen Fragen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kohlrabiblatt, etwas Mehl"
+     }
+    ],
+    "kommentar": "Die Frage ist einfach und wirkt ein wenig komisch. Sie führt ohne Umweg zum Versuch mit Wasser."
+   },
+   {
+    "phase": "Tropfen beobachten",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt Schalen mit je einem Kohlrabiblatt und einem Stück glatter Folie.\nSagt: „Setzt mit der Pipette drei Tropfen auf jede Fläche. Kippt dann vorsichtig.“\nFragt: „Welche Form hat der Tropfen?“",
+    "kinder": "Tropfen abwechselnd.\nSehen: Auf dem Blatt steht der Tropfen rund wie eine Kugel und rollt.\nSehen: Auf der Folie wird er flacher oder läuft als Spur.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Schale, 1 Kohlrabiblatt, 1 Stück glatte Folie, Pipette, Becher Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Zuerst geht es nur um das Wasser. So achten die Kinder auf die Tropfenform, bevor der Schmutz dazukommt.",
+    "auftrag": [
+     "9 Minuten",
+     "Tropft Wasser auf beide Flächen und kippt sie.",
+     "Zu zweit, abwechselnd",
+     "Wortkarten",
+     "Fertig, wenn ihr beide Tropfen verglichen habt.",
+     "Tropft noch einmal, wenn ihr unsicher seid.",
+     "Tropfen vergleichen"
+    ]
+   },
+   {
+    "phase": "Der Schmutztest",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Streut jedem Paar eine Prise Mehl auf Blatt und Folie.\nSagt: „Erst vermuten, dann tropfen, dann kippen.“\nFragt: „Wo ist das Mehl jetzt?“",
+    "kinder": "Kreuzen ihre Vermutung an.\nTropfen und kippen.\nSehen, dass der Tropfen auf dem Blatt das Mehl mitnimmt.\nZeichnen, was sie sehen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Mehl, Teelöffel"
+     }
+    ],
+    "kommentar": "Blatt und Folie werden gleich behandelt, dadurch fällt der Unterschied auf. Das weiße Mehl ist auf dem grünen Blatt gut zu sehen.",
+    "auftrag": [
+     "14 Minuten",
+     "Testet, welche Fläche sauber wird, und zeichnet es.",
+     "Zu zweit, jedes Kind zeichnet",
+     "Wortkarten, Partnerkind",
+     "Fertig, wenn beide Zeichnungen fertig sind.",
+     "Vergleicht eure Zeichnung mit der echten Fläche.",
+     "Blatt Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen und beschriften mit den Wortkarten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben dazu einen Satz, der Blatt und Folie vergleicht."
+     }
+    ]
+   },
+   {
+    "phase": "Der Trick des Blattes",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt die Bildkarte: „So sieht es aus, wenn man ganz stark vergrößert.“\nSagt: „Beim Lotusblatt hat man den Trick zuerst verstanden. Es hat winzige Noppen.“\nFragt: „Was sollte bei uns auch so sauber bleiben?“\nErzählt: Es gibt Farben, die diesen Trick nutzen.",
+    "kinder": "Beschreiben die Noppen und den runden Tropfen.\nErklären: „Der Tropfen rollt und nimmt den Schmutz mit.“\nSammeln Ideen: Jacke, Fenster, Hauswand, Löffel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarte Lotusblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Vergrößerung erklärt, was mit bloßem Auge nicht zu sehen ist. Danach denken die Kinder selbst wie Erfinder."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hält das Blatt vom Anfang noch einmal hoch: „Wer putzt es denn nun?“\nFragt: „Ein Kind sagt: Das Blatt ist sauber, weil es ganz glatt ist. Was sagst du?“\nLässt den Satz beenden: „Mit dem Trick des Blattes möchte ich …“",
+    "kinder": "Antworten: „Der Regen, weil die Tropfen abrollen.“\nWidersprechen: „Es hat kleine Noppen.“\nNennen reihum eine Idee.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kohlrabiblatt vom Anfang"
+     }
+    ],
+    "kommentar": "Die falsche Aussage über das glatte Blatt prüft, ob die Vergrößerung verstanden wurde."
+   }
+  ],
+  "material": "Je Paar (12): 1 Schale, 1 frisches Kohlrabiblatt, 1 Stück glatte Folie gleicher Größe, 1 Pipette, 1 Becher Wasser, 1 Tuch\nLehrkraft: 1 Kohlrabiblatt, Mehl, Teelöffel",
+  "notizen": "Plan B\n– Kein Kohlrabi: Kapuzinerkresse aus dem Schulgarten geht auch.\n– Blätter perlen nicht mehr: Sie sind zu alt oder berieben. Frische nehmen und nur am Stiel anfassen.\nErwartete Ergebnisse\n– Auf dem Blatt rollt der Tropfen und nimmt Mehl mit. Auf der Folie bleibt mehr Mehl zurück oder es verschmiert.\nSicherheit\n– Mehl nicht pusten. Bei Allergie gegen Getreide feinen Lehmstaub nehmen. Nasse Stellen am Boden gleich wischen.\nOrganisation\n– Nur wenig Mehl, eine Prise reicht. Die Lehrkraft streut.\n– Wer die Pipette schwer drücken kann, tropft mit einem Teelöffel.",
+  "sachanalyse": "Der Lotuseffekt\n– Die Oberfläche des Lotusblatts ist mit winzigen Wachskristallen besetzt und dadurch fein genoppt [[spbionik]]\n– Wasser läuft darauf als Kugel ab, nimmt den Schmutz auf und trägt ihn fort [[spbionik]]\n– Auf einer glatten Fläche verläuft das Wasser und kriecht über den Schmutz hinweg [[spbionik]]\n– Die Blätter der Lotosblume ragen über das Wasser [[splotos]]\nVersuch\n– Blätter von Kohlrabi oder Kapuzinerkresse dünn mit Mehl oder Lehmstaub bestreuen und Wasser ablaufen lassen [[freilotus]]\n– Das Wasser perlt ab, nimmt den Schmutz mit und das Blatt wird wieder sauber [[freilotus]]\nVorbild für die Technik\n– Nach diesem Prinzip entstanden schmutzabweisende Lacke, Farben und andere Beschichtungen [[spbionik]]",
+  "lernvoraussetzungen": "Die Kinder können mit einer Pipette tropfen und zu zweit einen Versuch durchführen. Regentropfen auf Blättern haben alle schon gesehen, aber selten genau betrachtet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit einer Pipette tropfen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung ankreuzen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Beobachtungen zeichnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Regen auf Pflanzen gesehen haben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Blatt ist sauber, weil es ganz glatt ist."
+    },
+    {
+     "t": "Ohne Seife wird nichts sauber."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten und Satzanfang für das Beschreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleichssatz zu Blatt und Folie",
+     "art": "diff"
+    },
+    {
+     "t": "Folie als glatte Vergleichsfläche",
+     "art": "material"
+    },
+    {
+     "t": "Mehl nur von der Lehrkraft streuen lassen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "perlt ab",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "verläuft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "flach",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nimmt Schmutz mit",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarte Lotusblatt",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Glatte Fläche und Lotusblatt",
+      "r": "",
+      "bild": "bilder/sachunterricht/lotuseffekt.svg"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Der Trick des Blattes\n\nDas Blatt hat winzige Noppen.\nDer Tropfen bleibt rund und rollt.\nEr nimmt den Schmutz mit.\n\nDas haben sich Menschen abgeschaut: Farbe, die sauber bleibt."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Frische Kohlrabiblätter besorgen, zum Beispiel vom Markt",
+    "tage": 1
+   },
+   {
+    "t": "Versuch mit genau diesen Blättern und dieser Folie ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Folie in Stücke von etwa 10 mal 10 cm schneiden",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Reiben und tropfen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Reibt eine Ecke des Blattes kräftig mit dem Finger. Was macht der Tropfen dort?“",
+   "kinder": "Reiben, tropfen und vergleichen die geriebene mit der unberührten Stelle.\nBeschreiben, was sie sehen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Blatt und Pipette vom Versuch"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Paare früh fertig sind. Der Versuch lenkt den Blick auf die Oberfläche als Ort des Tricks."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler sehen nach dem Regen Tropfen auf Blättern und müssen selbst Hände und Schuhe putzen. Dass ein Blatt ohne Hilfe sauber wird, ist für sie überraschend.",
+   "zukunft": "Das Beobachten von Wasser hilft bei späteren Versuchen zu Stoffen und Oberflächen. In Klasse 3 und 4 begegnet den Kindern der Trick als Beispiel für Bionik wieder.",
+   "struktur": "Drei Dinge hängen zusammen: Die genoppte Fläche hält den Tropfen rund, der runde Tropfen rollt, und beim Rollen nimmt er den Schmutz mit. Auf der glatten Fläche verläuft das Wasser und lässt Schmutz liegen.",
+   "exemplar": "Das Blatt steht für viele Oberflächen, deren Trick man erst in der Vergrößerung sieht. Es zeigt, dass Menschen durch genaues Hinschauen auf neue Ideen kommen.",
+   "zugang": "Mehl auf einem Blatt und die Frage, wer es putzt, sind schnell verstanden. Der rollende Tropfen ist schön anzusehen, und die weiße Spur macht die Wirkung sofort sichtbar.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen sich auf erstaunliche Weise selbst helfen. Sie üben, einer Vermutung nicht zu trauen, bevor sie nachgesehen haben.",
+   "reduktion": "Wachskristalle werden zu „winzigen Noppen“. Das ist richtig, weil sie die Fläche noppig machen. Das Wort Lotuseffekt darf fallen, muss aber nicht gelernt werden. Warum Wasser runde Tropfen bildet, bleibt offen.",
+   "lernaufgabe": "„Findet heraus, wie das Blatt ohne Seife sauber wird.“ Die Kinder müssen vergleichen, genau hinsehen und den Weg des Mehls verfolgen.",
+   "methodik": "Das Wasser kommt vor dem Mehl, damit jeweils nur eine Sache neu ist. Die Folie dient als glatter Vergleich, ohne sie bliebe das Besondere am Blatt unbemerkt. Gezeichnet wird, weil Zeichnen zum genauen Hinsehen zwingt.",
+   "diff": "Alle tropfen, testen und zeichnen. Basis nutzt Wortkarten und einen Satzanfang. Erweitert schreibt einen Vergleich. Wer den Unterschied nicht sieht, wiederholt den Versuch mit nur einem großen Tropfen.",
+   "schwierig": "Zu viel Mehl macht Brei: neues Blatt, nur eine Prise. Das Blatt wurde gerieben und das Wasser haftet: andere Stelle wählen. „Der Tropfen wischt“: fragen, was der Tropfen auf der Folie tut.",
+   "momente": "Beim ersten Tropfen zeigt sich, wer die Form beschreibt. Beim Schmutztest wird sichtbar, ob Kinder Blatt und Folie wirklich gleich behandeln. In der Reflexion zeigt sich, ob die Noppen als Grund genannt werden."
+  },
+  "ziele": [
+   "Der Schüler kann beim Tropfenversuch genau das Verhalten von Wasser auf zwei Blättern beobachten.",
+   "Der Schüler kann nach dem Versuch mit Mehl mit eigenen Worten beschreiben, wie der Tropfen den Schmutz mitnimmt.",
+   "Der Schüler kann am Beispiel schmutziger Dinge mit mindestens einer Idee einen Nutzen des Blatt-Tricks nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wer wird sauber?",
+   "s": {
+    "titel": "Wer wird sauber?",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Was vermutest du? Kreuze an.",
+     "loesung": "Das Blatt wird sauber.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "wird sauber",
+       "bleibt schmutzig"
+      ],
+      [
+       "Blatt",
+       "",
+       ""
+      ],
+      [
+       "Folie",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Zeichne nach dem Versuch: Wo ist der Tropfen? Wo ist das Mehl?",
+     "n": 2,
+     "h": 48,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Blatt\nFolie",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Der Tropfen auf dem Blatt nimmt …",
+     "loesung": "Der Tropfen auf dem Blatt nimmt den Schmutz mit.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was sollte auch so sauber bleiben? Warum?",
+     "loesung": "Beispiel: Meine Jacke, weil sie draußen schnell schmutzig wird.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
