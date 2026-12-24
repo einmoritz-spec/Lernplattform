@@ -31,15 +31,15 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "beispiel", "werkzeug", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "beispiel", "werkzeug", "blaetter", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
-  aufgaben: "Aufgaben", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
+  blaetter: "Arbeitsblätter", aufgaben: "Aufgaben zum Zusammenstellen", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
 /* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter */
 const THEMA_REITER = [
   ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "wortschatz", "bilder"]],
   ["unterricht", "Unterricht", ["beispiel", "werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
   ["hefte", "Zeitschriften", ["zeitschriften"]],
-  ["material", "Aufgaben & Material", ["aufgaben", "medien"]],
+  ["material", "Aufgaben & Material", ["blaetter", "aufgaben", "medien"]],
   ["einordnung", "Einordnung", ["lehrplan", "perspektivrahmen", "bildungsstandards", "ziele", "quellen"]]];
 const reiterVon = key => (THEMA_REITER.find(r => r[2].includes(key)) || THEMA_REITER[0])[0];
 
@@ -378,6 +378,7 @@ async function zeigeThema(fach, id) {
   for (const key of ABSCHNITT_REIHE) {
     if (key === "bilder" && bvOben) { teile.push({ key, html: '<div class="bv-slot"></div>' }); continue; }
     if (key === "beispiel") { teile.push({ key, html: `<div id="themaBeispiel"></div>` }); continue; }
+    if (key === "blaetter") { teile.push({ key, html: `<div id="themaBlaetter" class="tb-warten"></div>` }); continue; }
     if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
@@ -438,6 +439,8 @@ async function zeigeThema(fach, id) {
     for (const w of t.werkzeuge) Werkzeuge.zeige(w, box);
   }
   { const box = $("#themaBeispiel"); if (box) Promise.all([cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]).then(() => Beispielstunden.themenKarte(box, key)).catch(() => box.closest(".abschnitt")?.remove()); }
+  { const box = $("#themaBlaetter"); if (box) ersteSicht(box).then(() => Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]))
+    .then(() => box.isConnected && ThemaBlaetter.zeige(box, { key, titel: t.titel, klassen: Z.klassen, kern: blattKern })).catch(e => { console.error(e); box.closest(".abschnitt")?.remove(); }); }
   vorschlaegeZeigen(t, key);
   if ($("#themaHefte")) {
     const zeigen = () => ThemaHefte.zeige($("#themaHefte"), { thema: id, liste: heftListe, ideen: heftIdeen, klassenwahl: Z.klassen, chips: a => zsThemenChips(a, id),
