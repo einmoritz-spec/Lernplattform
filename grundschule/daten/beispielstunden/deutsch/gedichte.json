@@ -666,7 +666,8 @@
      "spalten": 12,
      "typ": "bewertung",
      "text": "macht Pausen\nbetont wichtige Wörter\nspricht leise und laut passend\nspricht nicht zu schnell\nman spürt die Stimmung\nist gut zu verstehen",
-     "titelAn": false
+     "titelAn": false,
+     "gr": "normal"
     },
     {
      "anw": "Mir hat gefallen, dass du … Schreibe den Satz zu Ende und begründe.",

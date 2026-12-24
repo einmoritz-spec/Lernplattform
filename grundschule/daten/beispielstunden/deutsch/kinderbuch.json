@@ -664,7 +664,8 @@
      "spalten": 12,
      "typ": "bewertung",
      "text": "Ich habe den Titel und die Hauptfigur erfahren.\nDie Dinge wurden gut erklärt.\nDas Vorlesen war gut zu verstehen.\nIch habe Lust auf das Buch bekommen.\nDas Ende wurde nicht verraten.",
-     "titelAn": false
+     "titelAn": false,
+     "gr": "normal"
     },
     {
      "anw": "Dieses hat mir gefallen und diese Frage habe ich noch:",
