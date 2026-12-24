@@ -51,7 +51,7 @@ export function teileFormel(t) {
 const INDEX = '₁₂₃₄₅₆₇₈₉';
 
 export class SchrittAnsicht {
-  constructor(huelle, { onGrafik, onFertig, onProtokoll, loeserLink = null, erklaerung = null, titel = '', mitLeiste = true, wozu = null, frei = null, onModus = null } = {}) {
+  constructor(huelle, { onGrafik, onFertig, onProtokoll, onFehler, loeserLink = null, erklaerung = null, titel = '', mitLeiste = true, wozu = null, frei = null, onModus = null } = {}) {
     this.wozu = wozu;
     this.frei = frei;
     this.onModus = onModus;
@@ -59,6 +59,7 @@ export class SchrittAnsicht {
     this.mitLeiste = mitLeiste;
     this.huelle = huelle;
     this.onProtokoll = onProtokoll;
+    this.onFehler = onFehler;
     this.erklaerung = erklaerung;
     this.titel = titel;
     this.onGrafik = onGrafik;
@@ -284,7 +285,7 @@ export class SchrittAnsicht {
         this.ctx.antworten[s.id] = r.wert ?? antwort;
         this.abschliessen(li, s, r.hinweis ? `<span class="nebenbei">${mitFormeln(r.hinweis)}</span>` : '', false);
       } else {
-        const p = this.ps(s); if (p.fehl.length < 6) p.fehl.push(antwort); this.melde();
+        const p = this.ps(s); if (p.fehl.length < 6) p.fehl.push(antwort); this.onFehler?.(s, antwort); this.melde();
         li._markiere?.(r.falsche || []);
         rueck.className = 'schritt-rueck falsch';
         // Erkannter Fehler (Vorzeichen, Faktor, Komma …) zuerst; die allgemeine Regel darunter, damit der Tipp nicht nur wiederholt wird
@@ -355,6 +356,7 @@ export class SchrittAnsicht {
     if (!alt) { this.weiterAb = null; return false; }
     const p = this.ps(s);
     p.fehl = Array.isArray(alt.fehl) ? alt.fehl.slice(0, 6) : [];
+    for (const a of p.fehl) this.onFehler?.(s, a);
     p.tipps = +alt.tipps || 0; p.erklaert = !!alt.erklaert;
     this.ctx.tipps += p.tipps + (p.erklaert ? 1 : 0);
     if (alt.aufgedeckt) { aufdecken(); return true; }
@@ -514,6 +516,7 @@ SchrittAnsicht.prototype.starteFrei = function () {
         rueck.innerHTML = `${icon('check')}<span>Richtig.${r.hinweis ? ` <span class="nebenbei">${mitFormeln(r.hinweis)}</span>` : ''}</span>`;
       } else {
         if (p.fehl.length < 6) p.fehl.push(antwort);
+        this.onFehler?.(w.s, antwort);
         el._markiere?.(r.falsche || []);
         rueck.className = 'schritt-rueck falsch';
         rueck.innerHTML = `${icon('close')}<span>${mitFormeln(diag || r.hinweis || 'Das stimmt noch nicht.')}</span>`;

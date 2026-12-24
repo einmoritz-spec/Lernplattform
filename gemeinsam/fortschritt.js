@@ -47,11 +47,11 @@ let reihe = Promise.resolve(), uhr = 0;
 const staende = {}, davor = {};
 const spaeter = (ms = PAUSE) => { clearTimeout(uhr); uhr = setTimeout(melden, ms); };
 const offen = () => setze(KO, Date.now() + Math.random());
-const kurz = (v, n) => (v == null ? undefined : String(v).slice(0, n));
+const kurz = (v, n) => { if (v == null) return undefined; const t = String(v); if (t.length <= n) return t; const k = t.slice(0, n), i = k.lastIndexOf('\\('); return (i > k.lastIndexOf('\\)') ? k.slice(0, i) : k).trimEnd() + ' …'; }; // Formeln \( … \) nicht mittendrin kappen
 function form(o) {
   const x = { i: String(o.i), x: o.x, u: kurz(o.u, 120), t: kurz(o.t, 120), th: kurz(o.th, 120), st: kurz(o.st, 20), art: o.art || 'aufgabe', z: o.z || Date.now(), d: Math.round(o.d || 0), n: o.n || 0, ok: o.ok || 0, fertig: !!o.fertig };
   if (o.h && Object.values(o.h).some(Boolean)) x.h = o.h;
-  if (o.f?.length) x.f = o.f.slice(0, 8).map((y) => ({ q: kurz(y.q, 300), e: kurz(y.e, 200), r: kurz(y.r, 200) }));
+  if (o.f?.length) x.f = o.f.slice(0, 8).map((y) => ({ q: kurz(y.q, 400), e: kurz(y.e, 300), r: kurz(y.r, 300) }));
   return x;
 }
 function eintrag(o) {

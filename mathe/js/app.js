@@ -14,6 +14,7 @@ import { ERKLAERUNGEN as ERKL } from './trainer/erklaerungen.js';
 import { sucheIndex, finde } from './suche.js';
 import { touchHinweise } from './ui/tipp-touch.js';
 import { formelKopieren } from './ui/kopieren.js';
+import { meldeLauf, verbindeMelden } from './melden.js';
 import { pruefeSpeicher, stufeOk, maskiert } from './sicher.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -32,6 +33,7 @@ const VERLAUF_MAX = 400;
 const neueEid = () => `v${Date.now().toString(36)}${Math.floor(Math.random() * 1296).toString(36)}`;
 function inVerlauf(e) { speicher.verlauf.unshift(e); if (speicher.verlauf.length > VERLAUF_MAX) speicher.verlauf.length = VERLAUF_MAX; }
 const sichern = () => { try { localStorage.setItem(SPEICHER, JSON.stringify(speicher)); } catch { /* privat */ } };
+verbindeMelden(speicher);
 
 // ---------- Kunst für die Bereichs-Einstiege ----------
 const KUNST = {
@@ -585,7 +587,9 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       }
       Object.assign(eintrag, { ende: Date.now(), schritte: p.schritte, reihenfolge: p.reihenfolge, muster: p.muster, fertig: p.fertig, tipps: p.tipps, aufgedeckt: p.aufgedeckt });
       sichern();
+      lauf.protokoll(p, `m${eintrag.eid}`);
     },
+    onFehler: (s, a) => { if (!rb && !nurAnsehen) lauf.fehler(aufgabe, s, a); },
     onGrafik: (s, ctx) => {
       const u = aufgabe.nachSchritt?.(s.id, ctx);
       if (u?.balken) balken?.setze(u.balken);
@@ -609,10 +613,11 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       neu();
     },
   });
-  let samen, eintrag = null, ersteRunde = true;
+  let samen, eintrag = null, ersteRunde = true, lauf = null;
   const neu = async () => {
     samen = ersteRunde && festSamen != null ? festSamen : neuerSamen();
     ersteRunde = false; eintrag = null; nurAnsehen = false;
+    lauf = meldeLauf({ u: id, t: tr.titel, th: t.titel, st: stufe });
     await zeigeAufgabe();
   };
   // Aufgabe (zum aktuellen Samen) anzeigen – auch beim Wechsel zwischen „Schritt für Schritt“ und „Frei lösen“
@@ -940,6 +945,7 @@ async function init() {
   $('#werkzeugMenue').addEventListener('click', (e) => { if (e.target.closest('[data-zettel-neu], [data-zettel-liste]')) { $('#werkzeugMenue').hidden = true; $('#knopfMenue').classList.remove('offen'); } }, true);
   $('#knopfSichern').onclick = () => { $('#werkzeugMenue').hidden = true; window.LernplattformSicherung?.oeffnen({ akzent: 'var(--blau)', flaeche: 'var(--hell)' }); };
   $('#knopfTeilen').onclick = () => { $('#werkzeugMenue').hidden = true; window.LernplattformTeilen?.oeffnen({ akzent: 'var(--blau)', flaeche: 'var(--hell)' }); };
+  $('#knopfMelden').onclick = () => { $('#werkzeugMenue').hidden = true; window.LPMelden?.oeffnen(); };
   $('#knopfReset').onclick = () => { $('#werkzeugMenue').hidden = true; zuruecksetzen(); };
   $('#knopfRechner').onclick = () => { if (document.body.dataset.rechnerSperre) { flash('Hier ohne Taschenrechner'); return; } rechner.umschalten(); };
   document.addEventListener('taschenrechner', (e) => $('#knopfRechner').classList.toggle('aktiv', e.detail));

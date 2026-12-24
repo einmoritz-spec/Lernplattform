@@ -30,10 +30,13 @@ Trennen (Schüler), Gerät entfernen oder Schüler löschen (Lehrkraft) löscht 
 node --no-warnings schueler/test/server_test.mjs
 node schueler/test/auswertung_test.mjs
 node --no-warnings schueler/test/ablauf_test.cjs [Bilderordner]
+node --no-warnings schueler/test/mathe_test.cjs [Bilderordner]
 ```
 
-Der Ablauftest braucht Playwright und läuft ganz im Speicher, ohne Netz. Mit Bilderordner legt er Screenshots ab.
+Die letzten beiden brauchen Playwright und laufen ganz im Speicher, ohne Netz. Mit Bilderordner legen sie Screenshots ab.
 
-## Noch offen
+## Anschluss der Fächer
 
-`fortschritt.js` ist in Mathe und Englisch noch nicht eingebunden. Bis dahin tun Einladungslinks dort nichts.
+- **Mathe** (`mathe/js/melden.js`): Übungen, Nachhilfe, Klassenarbeiten und der Lernstand. Texte gehen als Klartext mit Formeln in `\( … \)` hinaus, die Lehrerseite zeichnet sie mit KaTeX. „Ganzer Lernstand“ öffnet den Link aus `mathe/js/lernstand.js`.
+- **Englisch**: noch nicht angeschlossen.
+- Eine nur angesehene Musterlösung zählt nicht als gelöste Aufgabe.
