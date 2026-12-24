@@ -142,7 +142,9 @@
       kopie.addEventListener("click", e => {
         const z = e.target.closest("[data-ziel]"); if (!z) return;
         e.preventDefault(); blattZu();
-        springe(document.getElementById(z.dataset.ziel));
+        const ziel = document.getElementById(z.dataset.ziel);
+        ziel?.closest(".si-b.zu")?._knopf?.click();
+        springe(ziel);
       });
       return el;
     };

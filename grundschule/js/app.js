@@ -572,11 +572,39 @@ function sachinfoRaster() {
       $$(":scope > ul", b).forEach(u => { const li = [...u.children]; if (li.length >= 6 && li.every(l => l.textContent.length < 180)) u.classList.add("si-zweier"); });
     });
     if (r.children.length === 1) r.firstElementChild.classList.add("si-kopf");
+    siKlappen(r);
     siPacken(r);
     const ro = new ResizeObserver(() => { cancelAnimationFrame(r._f); r._f = requestAnimationFrame(() => siPacken(r)); });
     ro.observe(r); $$(".si-b", r).forEach(b => ro.observe(b));
     document.fonts?.ready.then(() => siPacken(r));
   });
+}
+/* Handy: lange Sachinfos zeigen nur die Überschriften, Antippen klappt auf (die Regeln dazu gelten nur im schmalen Fenster, siehe mobil.css).
+   Was offen war, bleibt offen, wenn man auf die Seite zurückkommt. */
+const siOffen = new Map();
+function siKlappen(r) {
+  const bs = $$(":scope > .si-b", r).filter(b => b.firstElementChild?.nodeName === "H4");
+  if (!r.closest('[data-key="sachinfo"]') || bs.length < 4 || r.textContent.length < 5000) return;
+  const seite = location.hash.split("?")[0], offen = siOffen.get(seite) || bs.map((b, i) => i === 0);
+  siOffen.set(seite, offen);
+  const alle = document.createElement("button"); alle.className = "si-alle";
+  const zeigen = () => {
+    bs.forEach((b, i) => { b.classList.toggle("zu", !offen[i]); b._knopf.setAttribute("aria-expanded", !!offen[i]); });
+    alle.textContent = bs.every((b, i) => offen[i]) ? "Alle zuklappen" : "Alle aufklappen";
+  };
+  bs.forEach((b, i) => {
+    b.classList.add("klapp");
+    const h = b.firstElementChild, k = b._knopf = document.createElement("button");
+    k.className = "si-pfeil"; k.setAttribute("aria-label", "Auf- oder zuklappen"); k.innerHTML = '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
+    h.appendChild(k);
+    h.addEventListener("click", e => {
+      if (innerWidth > 700 || e.target.closest("a, .quelle, .ohnebeleg, button:not(.si-pfeil)")) return;
+      offen[i] = !offen[i]; zeigen();
+    });
+  });
+  alle.onclick = () => { const auf = !bs.every((b, i) => offen[i]); bs.forEach((b, i) => offen[i] = auf); zeigen(); };
+  r.closest(".abschnitt").querySelector("h2").appendChild(alle);
+  zeigen();
 }
 function siPacken(r) {
   if (!r.isConnected || !r.offsetParent) return;
@@ -1380,7 +1408,9 @@ function zeigeLader(art = "portal", ort = haupt(), opt = {}) {
 async function skripteLaden(liste, lader, bis = 1) {
   const offen = liste.filter(f => !geladen[`js/blatt/${f}.js`]); let n = 0;
   lader?.setze(.04);
-  await Promise.all(liste.map(f => ladeSkript(`js/blatt/${f}.js`).then(() => { if (offen.includes(f)) lader?.setze(++n / offen.length * bis); })));
+  const alle = Promise.all(liste.map(f => ladeSkript(`js/blatt/${f}.js`).then(() => { if (offen.includes(f)) lader?.setze(++n / offen.length * bis); })));
+  if (offen.length) window.LernplattformOffline?.vorrangFuer?.(alle); // der Offline-Vorrat wartet so lange
+  await alle;
 }
 
 window.skripteLaden = skripteLaden; // für Pakete, die sich selbst nachladen (z. B. Übersetzungsdaten)
@@ -1419,7 +1449,9 @@ async function zeigeBlatt(teil) {
   catch (e) { console.error(e); lader ? lader.fehler("Das Arbeitsblatt konnte nicht geladen werden. Bitte prüfe die Internetverbindung und versuche es noch einmal.", () => zeigeBlatt(teil)) : null; return; }
   await blattUebernehmen(); if (!da()) return;
   lader?.setze(.95);
-  await ABEditor.zeige(blattApi, teil);
+  const zeigen = ABEditor.zeige(blattApi, teil);
+  if (lader) window.LernplattformOffline?.vorrangFuer?.(zeigen);
+  await zeigen;
 }
 /* frühere Arbeitsblatt-Liste (nur Aufgaben) einmalig übernehmen */
 async function blattUebernehmen() {

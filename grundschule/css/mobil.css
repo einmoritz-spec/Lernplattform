@@ -319,3 +319,18 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
 }
 /* Handy: Karten im Arten-Browser voll berechnen, sonst landet der Sprung über die Inhaltsleiste daneben */
 @media (max-width:700px){.arb-k{content-visibility:visible}}
+.arb-mehr,.si-pfeil,.si-alle{display:none}
+@media screen and (max-width:700px){
+  .arb-mehr{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border:1px solid var(--linie);border-radius:12px;background:var(--karte);color:var(--akzent);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+  .arb-mehr small{color:var(--grau);font-weight:600;font-size:12.5px}
+  /* Lange Sachinfos: nur Überschriften, Antippen klappt auf */
+  .abschnitt h2:has(.si-alle){display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .si-alle{display:block;min-height:40px;padding:0 2px;border:0;background:none;color:var(--akzent);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+  .si-raster.ein .si-b.klapp+.si-b.klapp{margin-top:0}
+  .si-b.klapp>h4:first-child{display:flex;align-items:center;flex-wrap:nowrap;gap:8px;min-height:50px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .si-b.klapp.zu>:not(h4:first-child){display:none!important}
+  .si-b.klapp:not(.zu){padding-bottom:18px}
+  .si-pfeil{display:grid;place-items:center;flex:none;width:36px;height:40px;margin:0 -8px 0 auto;border:0;padding:0;background:none;color:var(--akzent);cursor:pointer}
+  .si-pfeil svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transform:rotate(180deg)}
+  .si-b.zu .si-pfeil svg{transform:none}
+}

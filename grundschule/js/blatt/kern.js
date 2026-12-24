@@ -44,11 +44,14 @@ function mess(t, fam, size, b, i) {   // Breite in mm, size in pt
   return w * size * PT * (b && !ECHT(fam) ? 1.02 : 1);
 }
 /* Schriften: die Grundausstattung wird immer geladen; Times (4 Dateien, 1,5 MB) und Noto Arabisch nur, wenn ein Blatt sie braucht.
+   Noto und die Lautbilder (GSB, zusammen 430 KB) kommen vorab, wenn das Blatt sie braucht, sonst kurz nach dem Öffnen im Hintergrund.
    Wird eine davon trotzdem früher zum Messen gebraucht, lädt mess() sie nach, verwirft die Zwischenergebnisse und zeichnet den Editor neu. */
-const SCHRIFTEN_BASIS = ["400 10px GS", "400 10px Noto", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Serif4", "italic 400 10px Serif4"];
+const SCHRIFTEN_BASIS = ["400 10px GS", "400 10px GSL", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Serif4", "italic 400 10px Serif4"];
 const SPAET = {
   Times: { f: ["400 10px Times", "700 10px Times", "italic 400 10px Times", "italic 700 10px Times"], da: false, p: null },
   NotoAr: { f: ["400 10px NotoAr"], da: false, p: null },
+  Noto: { f: ["400 10px Noto"], da: false, p: null },
+  GSB: { f: ["400 10px GSB"], da: false, p: null },
 };
 const RTL_SPRACHEN = new Set(["ar", "fa", "ps", "ckb", "ur"]);
 function schriftSpaet(fam, neuZeichnen) {
@@ -59,11 +62,14 @@ function schriftSpaet(fam, neuZeichnen) {
   return L.p;
 }
 /* welche Schriften braucht dieses Blatt zusätzlich? */
+const MIT_NOTO = /"typ":"(vielwort|tierruf|schriften|regionalwort)"|"vq":true/, MIT_GSB = /"typ":"(anlaut|lautelegen|lautwo|zauberwort)"/;
 function spaetFuer(doc) {
   const out = [];
   if (!doc) return out;
   if (doc.s?.schrift === "times" || (doc.bs || []).some(b => b.fam === "times" || b.fam === "Times")) out.push("Times");
   if (RTL_SPRACHEN.has(doc.s?.sprache)) out.push("NotoAr");
+  if (doc.s?.sprache || MIT_NOTO.test(JSON.stringify(doc.bs || []))) out.push("Noto");
+  if (MIT_GSB.test(JSON.stringify(doc.bs || []))) out.push("GSB");
   return out;
 }
 /* Artdaten (Lebensraum, Fotos) vorab per fetch laden: synchrones XHR geht am Service Worker vorbei, offline blieben die Bausteine leer.
@@ -80,7 +86,7 @@ async function schriftenLaden(doc) {
   basisDa ||= Promise.all(SCHRIFTEN_BASIS.map(f => document.fonts.load(f).catch(() => {})));
   await basisDa;
   await Promise.all(spaetFuer(doc).map(f => schriftSpaet(f)));
-  if (neu) messCache.clear();
+  if (neu) { messCache.clear(); setTimeout(() => { schriftSpaet("GSB"); schriftSpaet("Noto"); }, 3000); }
   await arten;
 }
 
