@@ -1,0 +1,335 @@
+{
+ "thema": "werken/praesentieren-bewerten",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Ist alles dran? Häuser prüfen",
+   "kurz": "Klebebilder mit einer Bild-Prüfkarte vergleichen, Fehlendes ergänzen und ein eigenes, anderes Haus planen.",
+   "s": {
+    "titel": "Ist alles dran?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTI4JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzEyOCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PSc0JyB5PSc0JyB3aWR0aD0nNzEyJyBoZWlnaHQ9JzEyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzE2Jy8+PHRleHQgeD0nMjQnIHk9Jzc0JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+QWxsZXMgZHJhbj88L3RleHQ+PHBvbHlnb24gcG9pbnRzPScyNTAsODAgMzAwLDM0IDM1MCw4MCcgZmlsbD0nbGlnaHRncmF5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48dGV4dCB4PSczMDAnIHk9JzExNCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjEgRGFjaDwvdGV4dD48cmVjdCB4PSc0MjAnIHk9JzI4JyB3aWR0aD0nMzYnIGhlaWdodD0nNTgnIGZpbGw9J2xpZ2h0Z3JheScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxjaXJjbGUgY3g9JzQ0NycgY3k9JzU4JyByPSc0JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNDM4JyB5PScxMTQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xIFTDvHI8L3RleHQ+PHJlY3QgeD0nNTYwJyB5PSc0MCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxsaW5lIHgxPSc1ODAnIHkxPSc0MCcgeDI9JzU4MCcgeTI9JzgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc1NjAnIHkxPSc2MCcgeDI9JzYwMCcgeTI9JzYwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxyZWN0IHg9JzYxMCcgeT0nNDAnIHdpZHRoPSc0MCcgaGVpZ2h0PSc0MCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nNjMwJyB5MT0nNDAnIHgyPSc2MzAnIHkyPSc4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNjEwJyB5MT0nNjAnIHgyPSc2NTAnIHkyPSc2MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSc2MDUnIHk9JzExNCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjIgRmVuc3RlcjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.1778,
+     "breite": 94,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Wo ist alles dran? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3NjAgMzMwJyB3aWR0aD0nNzYwJyBoZWlnaHQ9JzMzMCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PSczMCcgeT0nMTEwJyB3aWR0aD0nMjAwJyBoZWlnaHQ9JzE1MCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48cG9seWdvbiBwb2ludHM9JzE2LDExMCAxMzAsMzAgMjQ0LDExMCcgZmlsbD0nbGlnaHRncmF5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cmVjdCB4PSc1MCcgeT0nMTMwJyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PGxpbmUgeDE9JzcyJyB5MT0nMTMwJyB4Mj0nNzInIHkyPScxNzQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzUwJyB5MT0nMTUyJyB4Mj0nOTQnIHkyPScxNTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMTY2JyB5PScxMzAnIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nMTg4JyB5MT0nMTMwJyB4Mj0nMTg4JyB5Mj0nMTc0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxNjYnIHkxPScxNTInIHgyPScyMTAnIHkyPScxNTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMTA3JyB5PScxOTAnIHdpZHRoPSc0NicgaGVpZ2h0PSc3MCcgZmlsbD0nbGlnaHRncmF5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PGNpcmNsZSBjeD0nMTQxJyBjeT0nMjI4JyByPSc0JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nOTAnIHk9JzMxMicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSJib2xkIj5BPC90ZXh0PjxyZWN0IHg9JzEzNScgeT0nMjgyJyB3aWR0aD0nMzYnIGhlaWdodD0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PHJlY3QgeD0nMjgwJyB5PScxMTAnIHdpZHRoPScyMDAnIGhlaWdodD0nMTUwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxwb2x5Z29uIHBvaW50cz0nMjY2LDExMCAzODAsMzAgNDk0LDExMCcgZmlsbD0nbGlnaHRncmF5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cmVjdCB4PSczMDAnIHk9JzEzMCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxsaW5lIHgxPSczMjInIHkxPScxMzAnIHgyPSczMjInIHkyPScxNzQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzMwMCcgeTE9JzE1MicgeDI9JzM0NCcgeTI9JzE1Micgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PSczNTcnIHk9JzE5MCcgd2lkdGg9JzQ2JyBoZWlnaHQ9JzcwJyBmaWxsPSdsaWdodGdyYXknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48Y2lyY2xlIGN4PSczOTEnIGN5PScyMjgnIHI9JzQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSczNDAnIHk9JzMxMicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSJib2xkIj5CPC90ZXh0PjxyZWN0IHg9JzM4NScgeT0nMjgyJyB3aWR0aD0nMzYnIGhlaWdodD0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PHJlY3QgeD0nNTMwJyB5PScxMTAnIHdpZHRoPScyMDAnIGhlaWdodD0nMTUwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxwb2x5Z29uIHBvaW50cz0nNTE2LDExMCA2MzAsMzAgNzQ0LDExMCcgZmlsbD0nbGlnaHRncmF5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cmVjdCB4PSc1NTAnIHk9JzEzMCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxsaW5lIHgxPSc1NzInIHkxPScxMzAnIHgyPSc1NzInIHkyPScxNzQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzE1MicgeDI9JzU5NCcgeTI9JzE1Micgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PSc2NjYnIHk9JzEzMCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxsaW5lIHgxPSc2ODgnIHkxPScxMzAnIHgyPSc2ODgnIHkyPScxNzQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzY2NicgeTE9JzE1MicgeDI9JzcxMCcgeTI9JzE1Micgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSc1OTAnIHk9JzMxMicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSJib2xkIj5DPC90ZXh0PjxyZWN0IHg9JzYzNScgeT0nMjgyJyB3aWR0aD0nMzYnIGhlaWdodD0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PC9zdmc+",
+     "ratio": 0.4342,
+     "breite": 94,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3NjAgMzMwJyB3aWR0aD0nNzYwJyBoZWlnaHQ9JzMzMCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PSczMCcgeT0nMTEwJyB3aWR0aD0nMjAwJyBoZWlnaHQ9JzE1MCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48cG9seWdvbiBwb2ludHM9JzE2LDExMCAxMzAsMzAgMjQ0LDExMCcgZmlsbD0nbGlnaHRncmF5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cmVjdCB4PSc1MCcgeT0nMTMwJyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PGxpbmUgeDE9JzcyJyB5MT0nMTMwJyB4Mj0nNzInIHkyPScxNzQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzUwJyB5MT0nMTUyJyB4Mj0nOTQnIHkyPScxNTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMTY2JyB5PScxMzAnIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nMTg4JyB5MT0nMTMwJyB4Mj0nMTg4JyB5Mj0nMTc0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxNjYnIHkxPScxNTInIHgyPScyMTAnIHkyPScxNTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMTA3JyB5PScxOTAnIHdpZHRoPSc0NicgaGVpZ2h0PSc3MCcgZmlsbD0nbGlnaHRncmF5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PGNpcmNsZSBjeD0nMTQxJyBjeT0nMjI4JyByPSc0JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nOTAnIHk9JzMxMicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSJib2xkIj5BPC90ZXh0PjxyZWN0IHg9JzEzNScgeT0nMjgyJyB3aWR0aD0nMzYnIGhlaWdodD0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PGxpbmUgeDE9JzE0MScgeTE9JzI4OCcgeDI9JzE2NScgeTI9JzMxMicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMTY1JyB5MT0nMjg4JyB4Mj0nMTQxJyB5Mj0nMzEyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxyZWN0IHg9JzI4MCcgeT0nMTEwJyB3aWR0aD0nMjAwJyBoZWlnaHQ9JzE1MCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48cG9seWdvbiBwb2ludHM9JzI2NiwxMTAgMzgwLDMwIDQ5NCwxMTAnIGZpbGw9J2xpZ2h0Z3JheScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHJlY3QgeD0nMzAwJyB5PScxMzAnIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nMzIyJyB5MT0nMTMwJyB4Mj0nMzIyJyB5Mj0nMTc0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSczMDAnIHkxPScxNTInIHgyPSczNDQnIHkyPScxNTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNDE2JyB5PScxMzAnIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgcng9JzAnIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPjxsaW5lIHgxPSc0MzgnIHkxPScxMzAnIHgyPSc0MzgnIHkyPScxNzQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtZGFzaGFycmF5PSI3IDUiLz48bGluZSB4MT0nNDE2JyB5MT0nMTUyJyB4Mj0nNDYwJyB5Mj0nMTUyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWRhc2hhcnJheT0iNyA1Ii8+PHJlY3QgeD0nMzU3JyB5PScxOTAnIHdpZHRoPSc0NicgaGVpZ2h0PSc3MCcgZmlsbD0nbGlnaHRncmF5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PGNpcmNsZSBjeD0nMzkxJyBjeT0nMjI4JyByPSc0JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzQwJyB5PSczMTInIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48cmVjdCB4PSczODUnIHk9JzI4Micgd2lkdGg9JzM2JyBoZWlnaHQ9JzM2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxyZWN0IHg9JzUzMCcgeT0nMTEwJyB3aWR0aD0nMjAwJyBoZWlnaHQ9JzE1MCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48cG9seWdvbiBwb2ludHM9JzUxNiwxMTAgNjMwLDMwIDc0NCwxMTAnIGZpbGw9J2xpZ2h0Z3JheScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHJlY3QgeD0nNTUwJyB5PScxMzAnIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nNTcyJyB5MT0nMTMwJyB4Mj0nNTcyJyB5Mj0nMTc0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc1NTAnIHkxPScxNTInIHgyPSc1OTQnIHkyPScxNTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNjY2JyB5PScxMzAnIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nNjg4JyB5MT0nMTMwJyB4Mj0nNjg4JyB5Mj0nMTc0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc2NjYnIHkxPScxNTInIHgyPSc3MTAnIHkyPScxNTInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNjA3JyB5PScxOTAnIHdpZHRoPSc0NicgaGVpZ2h0PSc3MCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgcng9JzAnIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPjxjaXJjbGUgY3g9JzY0MScgY3k9JzIyOCcgcj0nNCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzU5MCcgeT0nMzEyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9ImJvbGQiPkM8L3RleHQ+PHJlY3QgeD0nNjM1JyB5PScyODInIHdpZHRoPSczNicgaGVpZ2h0PSczNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48L3N2Zz4=",
+       "ratio": 0.4342
+      }
+     ]
+    },
+    {
+     "anw": "Male bei B und C dazu, was fehlt.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male ein anderes Haus. Es soll auch alles haben.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 52,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "text": "Zeig dein Haus. Ein Kind prüft: ☐ Dach ☐ Tür ☐ 2 Fenster",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Wie gearbeitet, wie geworden?",
+   "kurz": "Prüfpunkte zur Arbeit und zum Ergebnis unterscheiden, eigene finden und erklären, warum beides zählt.",
+   "s": {
+    "titel": "Wie gearbeitet? Wie geworden?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Wir prüfen zwei Dinge: die **Arbeit** und das **Ergebnis**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Prüfst du die Arbeit oder das Ergebnis? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Prüfpunkt",
+       "Arbeit",
+       "Ergebnis"
+      ],
+      [
+       "Ich habe alles bereitgelegt.",
+       "☒",
+       "☐"
+      ],
+      [
+       "Die Kanten sind gerade.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Ich habe die Schere sicher benutzt.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Alle Teile sind dran.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Mein Platz war ordentlich.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Das Rad dreht sich.",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 28, 28",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Du bastelst eine Windmühle. Schreibe zwei eigene Prüfpunkte.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Arbeit",
+       "[Zum Beispiel: Ich habe die Nadel vorsichtig benutzt.]"
+      ],
+      [
+       "Ergebnis",
+       "[Zum Beispiel: Die Flügel drehen sich.]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 15,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Noras Boot schwimmt. Aber ihre Schere lag offen herum. Nora sagt: „Alles war gut.“ Stimmt das? Erkläre.",
+     "loesung": "Nein. Das Ergebnis ist gut, die Arbeit war nicht sicher.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Prüfbar oder nur Meinung?",
+   "kurz": "Kriterien für eine Papierbrücke prüfbar formulieren und klären, warum zwei Kinder verschieden urteilen.",
+   "s": {
+    "titel": "Prüfbar oder nur Meinung?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Welches Kriterium kann man nachprüfen? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kriterium für die Papierbrücke",
+       "kann man prüfen",
+       "nur Meinung"
+      ],
+      [
+       "Die Brücke trägt 5 Hefte.",
+       "☒",
+       "☐"
+      ],
+      [
+       "Die Brücke ist cool.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Sie reicht über eine Lücke von 20 cm.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Die Farbe gefällt mir.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Wir haben nur Papier und Kleber benutzt.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 36, 30",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mache prüfbar: „Die Brücke ist stabil.“ Schreibe das Kriterium und wie ihr es testet.",
+     "loesung": "Zum Beispiel: Sie trägt 1 Minute lang 5 Hefte. Test: Hefte auflegen, Zeit messen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ali gibt sich bei „sauber geklebt“ 3 Sterne. Mia gibt ihm nur 1 Stern. Beide haben genau hingeschaut. Wie kann das sein?",
+     "loesung": "Zum Beispiel: „Sauber“ versteht jedes Kind anders.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lege fest, wofür es wie viele Sterne gibt, damit beide gleich urteilen.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Sterne",
+       "So sieht die Klebestelle aus"
+      ],
+      [
+       "★★★",
+       "[Zum Beispiel: fest und ohne sichtbare Klebereste]"
+      ],
+      [
+       "★★",
+       "[fest, aber man sieht Klebereste]"
+      ],
+      [
+       "★",
+       "[eine Stelle geht auf]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "24, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "thema": "werken/messen-anreissen",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Mit der Schablone anreißen",
+   "kurz": "Schablone und Anriss zuordnen, sauberes Anreißen erkennen und Holz sparen.",
+   "s": {
+    "titel": "Mit der Schablone anreißen",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Anreißen heißt: Du zeichnest die Form auf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTAyIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjQwOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAgMykiIGQ9Ik0wIDE0IEwxNSAwIEwzMCAxNCBMMzAgMzIgTDAgMzIgWiIgZmlsbD0iI2FhYSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIgLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjQxIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NSAzKSIgZD0iTTAgMTYgUTEwIDIgMjIgMTYgTDMxIDcgTDMxIDI1IEwyMiAxNiBRMTAgMzAgMCAxNiBaIiBmaWxsPSIjYWFhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxjaXJjbGUgY3g9IjkwIiBjeT0iNDEiIHI9IjEuOCIgZmlsbD0iIzAwMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzMCAzKSIgZD0iTTIgMTYgUTIgMCAxNiAwIFEzMCAwIDMwIDE2IEwyMSAxNiBMMjEgMzIgTDExIDMyIEwxMSAxNiBaIiBmaWxsPSIjYWFhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxjaXJjbGUgY3g9IjE0NSIgY3k9IjQxIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjYyIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCA2OCkiIGQ9Ik0yIDE2IFEyIDAgMTYgMCBRMzAgMCAzMCAxNiBMMjEgMTYgTDIxIDMyIEwxMSAzMiBMMTEgMTYgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48Y2lyY2xlIGN4PSI5MCIgY3k9IjYyIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NSA2OCkiIGQ9Ik0wIDE0IEwxNSAwIEwzMCAxNCBMMzAgMzIgTDAgMzIgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48Y2lyY2xlIGN4PSIxNDUiIGN5PSI2MiIgcj0iMS44IiBmaWxsPSIjMDAwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45Ii8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMwIDY4KSIgZD0iTTAgMTYgUTEwIDIgMjIgMTYgTDMxIDcgTDMxIDI1IEwyMiAxNiBRMTAgMzAgMCAxNiBaIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjwvc3ZnPg==",
+     "ratio": 0.5667,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 122,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTAyIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjQwOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAgMykiIGQ9Ik0wIDE0IEwxNSAwIEwzMCAxNCBMMzAgMzIgTDAgMzIgWiIgZmlsbD0iI2FhYSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIgLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjQxIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NSAzKSIgZD0iTTAgMTYgUTEwIDIgMjIgMTYgTDMxIDcgTDMxIDI1IEwyMiAxNiBRMTAgMzAgMCAxNiBaIiBmaWxsPSIjYWFhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxjaXJjbGUgY3g9IjkwIiBjeT0iNDEiIHI9IjEuOCIgZmlsbD0iIzAwMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzMCAzKSIgZD0iTTIgMTYgUTIgMCAxNiAwIFEzMCAwIDMwIDE2IEwyMSAxNiBMMjEgMzIgTDExIDMyIEwxMSAxNiBaIiBmaWxsPSIjYWFhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxjaXJjbGUgY3g9IjE0NSIgY3k9IjQxIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjYyIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCA2OCkiIGQ9Ik0yIDE2IFEyIDAgMTYgMCBRMzAgMCAzMCAxNiBMMjEgMTYgTDIxIDMyIEwxMSAzMiBMMTEgMTYgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48Y2lyY2xlIGN4PSI5MCIgY3k9IjYyIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NSA2OCkiIGQ9Ik0wIDE0IEwxNSAwIEwzMCAxNCBMMzAgMzIgTDAgMzIgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48Y2lyY2xlIGN4PSIxNDUiIGN5PSI2MiIgcj0iMS44IiBmaWxsPSIjMDAwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45Ii8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMwIDY4KSIgZD0iTTAgMTYgUTEwIDIgMjIgMTYgTDMxIDcgTDMxIDI1IEwyMiAxNiBRMTAgMzAgMCAxNiBaIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0zNSA0MSBMOTAgNjIiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48cGF0aCBkPSJNOTAgNDEgTDE0NSA2MiIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxwYXRoIGQ9Ik0xNDUgNDEgTDM1IDYyIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS40Ii8+PC9zdmc+",
+       "ratio": 0.5667
+      }
+     ]
+    },
+    {
+     "anw": "Welche Schablone war es? Verbinde.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzcgNTgiIHdpZHRoPSI3MDgiIGhlaWdodD0iMjMyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSIyIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjkiIHk9IjExIiBmb250LXNpemU9IjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwMDAiIHN0cm9rZT0ibm9uZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkE8L3RleHQ+PHJlY3QgeD0iNDQiIHk9IjQ0IiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4IDkpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMgMTMpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHJlY3QgeD0iNjEiIHk9IjIiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1NCIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iNjciIHk9IjExIiBmb250LXNpemU9IjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwMDAiIHN0cm9rZT0ibm9uZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkI8L3RleHQ+PHJlY3QgeD0iMTAyIiB5PSI0NCIgd2lkdGg9IjkiIGhlaWdodD0iOSIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjkgMTIpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHJlY3QgeD0iMTE5IiB5PSIyIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjEyNSIgeT0iMTEiIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+QzwvdGV4dD48cmVjdCB4PSIxNjAiIHk9IjQ0IiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjcgMTIpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwxOCAzMiBNOCAzMiBMMCAzMiBMMCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48L3N2Zz4=",
+     "ratio": 0.3277,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 134,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzcgNTgiIHdpZHRoPSI3MDgiIGhlaWdodD0iMjMyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSIyIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjkiIHk9IjExIiBmb250LXNpemU9IjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwMDAiIHN0cm9rZT0ibm9uZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkE8L3RleHQ+PHJlY3QgeD0iNDQiIHk9IjQ0IiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4IDkpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMgMTMpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHJlY3QgeD0iNjEiIHk9IjIiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1NCIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iNjciIHk9IjExIiBmb250LXNpemU9IjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwMDAiIHN0cm9rZT0ibm9uZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkI8L3RleHQ+PHJlY3QgeD0iMTAyIiB5PSI0NCIgd2lkdGg9IjkiIGhlaWdodD0iOSIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjkgMTIpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHJlY3QgeD0iMTE5IiB5PSIyIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjEyNSIgeT0iMTEiIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+QzwvdGV4dD48cmVjdCB4PSIxNjAiIHk9IjQ0IiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjcgMTIpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwxOCAzMiBNOCAzMiBMMCAzMiBMMCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48cGF0aCBkPSJNMTAzIDQ2IGw3IDcgTTExMCA0NiBsLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIvPjwvc3ZnPg==",
+       "ratio": 0.3277
+      }
+     ]
+    },
+    {
+     "anw": "Welches Haus ist gut angerissen? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzcgNTIiIHdpZHRoPSI3MDgiIGhlaWdodD0iMjA4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48dGV4dCB4PSI0MyIgeT0iNyIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDAwIiBzdHJva2U9Im5vbmUiIGZvbnQtd2VpZ2h0PSJib2xkIj5NaWE8L3RleHQ+PHJlY3QgeD0iNSIgeT0iMTEiIHdpZHRoPSI3NiIgaGVpZ2h0PSIzOCIgcng9IjEiIGZpbGw9IiNlZWUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjIiIC8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNyAxNCkiIGQ9Ik0wIDE0IEwxNSAwIEwzMCAxNCBMMzAgMzIgTDAgMzIgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48dGV4dCB4PSIxMzUiIHk9IjciIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+QmVuPC90ZXh0PjxyZWN0IHg9Ijk3IiB5PSIxMSIgd2lkdGg9Ijc2IiBoZWlnaHQ9IjM4IiByeD0iMSIgZmlsbD0iI2VlZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIgLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjAgMTQpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PC9zdmc+",
+     "ratio": 0.2938,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 134,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzcgNTIiIHdpZHRoPSI3MDgiIGhlaWdodD0iMjA4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48dGV4dCB4PSI0MyIgeT0iNyIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDAwIiBzdHJva2U9Im5vbmUiIGZvbnQtd2VpZ2h0PSJib2xkIj5NaWE8L3RleHQ+PHJlY3QgeD0iNSIgeT0iMTEiIHdpZHRoPSI3NiIgaGVpZ2h0PSIzOCIgcng9IjEiIGZpbGw9IiNlZWUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjIiIC8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNyAxNCkiIGQ9Ik0wIDE0IEwxNSAwIEwzMCAxNCBMMzAgMzIgTDAgMzIgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48dGV4dCB4PSIxMzUiIHk9IjciIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+QmVuPC90ZXh0PjxyZWN0IHg9Ijk3IiB5PSIxMSIgd2lkdGg9Ijc2IiBoZWlnaHQ9IjM4IiByeD0iMSIgZmlsbD0iI2VlZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuMiIgLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjAgMTQpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDUgMTQpIiBkPSJNMCAxNCBMMTUgMCBMMzAgMTQgTDMwIDMyIEwwIDMyIFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIvPjx0ZXh0IHg9IjYwIiB5PSIzOCIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDAwIiBzdHJva2U9Im5vbmUiPk1pYSE8L3RleHQ+PC9zdmc+",
+       "ratio": 0.2938
+      }
+     ]
+    },
+    {
+     "anw": "Noch ein Haus soll auf das Brett. Bei wem geht das? Male es. Erzähle.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Anreißen: Wo wird gesägt?",
+   "kurz": "Von der Bezugskante messen, mit zwei Strichen anreißen und einen schiefen Anriss finden.",
+   "s": {
+    "titel": "Anreißen: Wo wird gesägt?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Lineal und Bleistift. Lege die Null an die dicke Kante. Mache oben und unten einen kleinen Strich. Verbinde beide.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Brett A ist schon bei 2 cm angerissen. Reiße es auch bei 5 cm an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMzgiIHdpZHRoPSI2MDAiIGhlaWdodD0iMTUyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxMCIgeT0iOCIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyNCIgcng9IjAiIGZpbGw9IiNlZWUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTEwIDYgVjM0IiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTMwIDggdjMgTTMwIDMyIHYtMyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwYXRoIGQ9Ik0zMCA4IEwzMCAzMiIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjMwIiB5PSIzNyIgZm9udC1zaXplPSI1LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwMDAiIHN0cm9rZT0ibm9uZSI+MiBjbTwvdGV4dD48dGV4dCB4PSIxMjUiIHk9IjIyIiBmb250LXNpemU9IjYiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzAwMCIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+QnJldHQgQTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2533,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMzgiIHdpZHRoPSI2MDAiIGhlaWdodD0iMTUyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxMCIgeT0iOCIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyNCIgcng9IjAiIGZpbGw9IiNlZWUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTEwIDYgVjM0IiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTMwIDggdjMgTTMwIDMyIHYtMyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwYXRoIGQ9Ik0zMCA4IEwzMCAzMiIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjMwIiB5PSIzNyIgZm9udC1zaXplPSI1LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwMDAiIHN0cm9rZT0ibm9uZSI+MiBjbTwvdGV4dD48dGV4dCB4PSIxMjUiIHk9IjIyIiBmb250LXNpemU9IjYiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzAwMCIgc3Ryb2tlPSJub25lIiBmb250LXdlaWdodD0iYm9sZCI+QnJldHQgQTwvdGV4dD48cGF0aCBkPSJNNjAgOCB2MyBNNjAgMzIgdi0zIiBzdHJva2U9IiNkMDAiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBhdGggZD0iTTYwIDggTDYwIDMyIiBzdHJva2U9IiNkMDAiIHN0cm9rZS13aWR0aD0iMC42Ii8+PC9zdmc+",
+       "ratio": 0.2533
+      }
+     ]
+    },
+    {
+     "anw": "Du brauchst 2 Klötze. Jeder ist 4 cm lang. Reiße auf Brett B an. Rest: ______ cm",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMjkiIHdpZHRoPSI2MDAiIGhlaWdodD0iMTE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxMCIgeT0iMyIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyNCIgcng9IjAiIGZpbGw9IiNlZWUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTEwIDEgVjI5IiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMTI1IiB5PSIxNyIgZm9udC1zaXplPSI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMwMDAiIHN0cm9rZT0ibm9uZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkJyZXR0IEI8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1933,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMjkiIHdpZHRoPSI2MDAiIGhlaWdodD0iMTE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxMCIgeT0iMyIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyNCIgcng9IjAiIGZpbGw9IiNlZWUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTEwIDEgVjI5IiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMTI1IiB5PSIxNyIgZm9udC1zaXplPSI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMwMDAiIHN0cm9rZT0ibm9uZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkJyZXR0IEI8L3RleHQ+PHBhdGggZD0iTTUwIDMgdjMgTTUwIDI3IHYtMyIgc3Ryb2tlPSIjZDAwIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwYXRoIGQ9Ik01MCAzIEw1MCAyNyIgc3Ryb2tlPSIjZDAwIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik05MCAzIHYzIE05MCAyNyB2LTMiIHN0cm9rZT0iI2QwMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cGF0aCBkPSJNOTAgMyBMOTAgMjciIHN0cm9rZT0iI2QwMCIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48dGV4dCB4PSIxMjEiIHk9IjI2IiBmb250LXNpemU9IjUuNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjZDAwIiBzdHJva2U9Im5vbmUiPlJlc3Q6IDMgY208L3RleHQ+PC9zdmc+",
+       "ratio": 0.1933
+      }
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMjkiIHdpZHRoPSI2MDAiIGhlaWdodD0iMTE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxMCIgeT0iMyIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyNCIgcng9IjAiIGZpbGw9IiNlZWUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTEwIDEgVjI5IiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTcwIDMgdjMgTTgwIDI3IHYtMyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwYXRoIGQ9Ik03MCAzIEw4MCAyNyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjEyNSIgeT0iMTciIGZvbnQtc2l6ZT0iNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMDAwIiBzdHJva2U9Im5vbmUiIGZvbnQtd2VpZ2h0PSJib2xkIj5CcmV0dCBDPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.1933,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMjkiIHdpZHRoPSI2MDAiIGhlaWdodD0iMTE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxMCIgeT0iMyIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyNCIgcng9IjAiIGZpbGw9IiNlZWUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTEwIDEgVjI5IiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTcwIDMgdjMgTTgwIDI3IHYtMyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwYXRoIGQ9Ik03MCAzIEw4MCAyNyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjEyNSIgeT0iMTciIGZvbnQtc2l6ZT0iNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMDAwIiBzdHJva2U9Im5vbmUiIGZvbnQtd2VpZ2h0PSJib2xkIj5CcmV0dCBDPC90ZXh0PjxwYXRoIGQ9Ik03MCAzIHYzIE03MCAyNyB2LTMiIHN0cm9rZT0iI2QwMCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cGF0aCBkPSJNNzAgMyBMNzAgMjciIHN0cm9rZT0iI2QwMCIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48L3N2Zz4=",
+       "ratio": 0.1933
+      }
+     ]
+    },
+    {
+     "anw": "Pia wollte Brett C bei 6 cm anreißen. Miss oben und unten. Was ist falsch? Wie wird der Schnitt?",
+     "loesung": "Unten sind es 7 cm. Der Schnitt wird schief.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

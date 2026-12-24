@@ -1,0 +1,111 @@
+{
+ "thema": "werken/energie-kraftwerk",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Erneuerbar oder nicht? Und was, wenn es Nacht ist?",
+   "kurz": "Energieträger einordnen, Vorteile erneuerbarer Energie nennen und eine Lösung für windstille Nächte begründen.",
+   "s": {
+    "titel": "Woher nehmen wir die Energie?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Erneuerbare** Energien gehen fast nie aus.\nKohle, Erdöl und Erdgas gehen irgendwann aus. Beim Verbrennen entsteht Kohlendioxid. Dieses Treibhausgas verstärkt die Erwärmung der Erde. Auch das Uran für Kernkraftwerke ist nicht erneuerbar.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Erneuerbar oder nicht? Kreuze an. Wind ist schon fertig.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Energieträger",
+       "erneuerbar",
+       "nicht erneuerbar"
+      ],
+      [
+       "Wind",
+       "☒",
+       "☐"
+      ],
+      [
+       "Kohle",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Sonne",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Erdgas",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Wasser im Fluss",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Uran",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Pflanzen und Holz (Biomasse)",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Erdöl",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 9,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 40, 40",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Der Ort will Strom aus Wind statt aus Kohle. Nenne zwei Vorteile.",
+     "loesung": "Wind geht fast nie aus. Beim Windrad wird kein Kohlendioxid frei, weil nichts verbrennt.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Sonnendorf hat nur Solaranlagen und Windräder. Heute Nacht weht kein Wind. Trotzdem soll das Licht brennen. Was rätst du? Schreibe zwei Ideen und begründe.",
+     "loesung": "Strom speichern, der am Tag übrig ist. Zusätzlich Wasserkraft nutzen, denn Flüsse fließen auch nachts.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
