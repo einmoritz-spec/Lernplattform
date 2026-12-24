@@ -96,7 +96,7 @@ sechs
 wachsen
 wechseln
 ` },
-{ id: "merk-i-lang", name: "Merkwörter mit langes i ohne e", q: "gwb", w: `
+{ id: "merk-i-lang", name: "Merkwörter mit langem i ohne ie", q: "gwb", w: `
 wir
 dir
 Tiger
@@ -105,7 +105,7 @@ Igel
 Primel
 Kino
 ` },
-{ id: "merk-doppelvokal", name: "Merkwörter mit doppelter Vokal", q: "gwb", w: `
+{ id: "merk-doppelvokal", name: "Merkwörter mit doppeltem Vokal", q: "gwb", w: `
 Aal
 Saal
 Haar

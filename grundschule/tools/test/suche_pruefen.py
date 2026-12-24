@@ -58,5 +58,21 @@ with sync_playwright() as p:
             pruefe(f"{name}: {ziel} öffnen", pr() and s.locator("#suche").is_hidden(), s.evaluate("location.hash"))
         s.goto("about:blank"); s.goto(U + "#/mathe"); s.wait_for_timeout(1200); s.evaluate("localStorage.setItem('gsp.abNamen', JSON.stringify({ 't:zahlenmauer': 'Steinpyramide' }))"); suche("steinpyramide")
         pruefe(f"{name}: umbenannter Baustein", "Steinpyramide" in text(), text()[:200]); c.close()
+    # Alltagseingaben: Füllwörter, Tippfehler, andere Wörter, Beispielstunden, Klassenleben, Referendariat, Seiten
+    c = b.new_context(viewport={"width": 1366, "height": 768}, service_workers="block"); s = c.new_page(); s.on("pageerror", lambda e: fehler.append(str(e)))
+    s.goto(U); s.wait_for_function("window.ABSpeicher"); s.wait_for_timeout(800); s.keyboard.press("f"); s.wait_for_timeout(3000)
+    def liste(q):
+        s.fill("#suchEingabe", q); s.wait_for_timeout(350)
+        return s.evaluate("""(() => { let g = ""; const o = []; for (const c of document.querySelector('#suchTreffer').children) { if (c.matches('.su-gr')) g = c.firstChild.textContent; else if (c.matches('a')) o.push(g + ': ' + c.querySelector('b').textContent); else o.push(c.textContent); } return o; })()""")
+    for q, soll in (("Einmaleins Klasse 2 Arbeitsblatt", "Bausteine: Einmaleins"), ("Arbeitsblatt Nomen", "Themen: Nomen und Artikel"), ("Uhrzeit Arbeitsblatt", "Themen: Zeit – Uhr"), ("1x1", "Themen: Einmaleins"), ("die uhr", "Themen: Zeit – Uhr"),
+                    ("das und dass", "Themen: Kleine Wortarten"), ("das und dass", "Themen: Haupt- und Nebensatz"), ("Symetrie", "Symmetrie"), ("Eichörnchen", "Eichhörnchen"), ("Grosschreibung", "Themen: Groß- und Kleinschreibung"),
+                    ("Fahrradprüfung", "Themen: Fahrrad"), ("Sexualkunde", "Pubertät"), ("Vertretungsstunde", "Klassenleben: "), ("Sankt Martin", "Klassenleben: Liederbuch"), ("Weihnachten", "Klassenleben: Liederbuch"), ("Igel", "Beispielstunden: "), ("Igel", "Themen: Tiere im Winter"),
+                    ("Lehrprobe", "Referendariat: "), ("Niederschrift", "Referendariat: Niederschrift"), ("Einstellungen", "Öffnen: Einstellungen"), ("Backup", "Öffnen: Sichern"), ("Offline", "Öffnen: Offline"), ("Dunkler Modus", "Öffnen: Dunkler Modus")):
+        l = liste(q); pruefe(f"Eingabe „{q}“ → {soll}", any(soll in x for x in l[:14]), str(l[:6]))
+    l = liste("Igel"); i = lambda t: next((n for n, x in enumerate(l) if t in x), 99)
+    pruefe("Eingabe „Igel“: ganzes Wort vor Wortteil", i("Tiere im Winter") < i("Seeigel"), str(l))
+    liste("Einstellungen"); s.click("#suchTreffer a[data-knopf]"); s.wait_for_timeout(500); pruefe("Einstellungen öffnen aus der Suche", s.locator("#faecher").is_visible())
+    s.keyboard.press("Escape"); s.keyboard.press("f"); liste("Niederschrift"); s.click("#suchTreffer a[data-buch]"); s.wait_for_timeout(3000); pruefe("Referendariat-Dokument öffnet den Leser", s.locator(".pdl-pop").count() > 0 and s.locator("#suche").is_hidden(), s.evaluate("[...document.body.children].map(x => x.tagName + '.' + x.className).join(' ')"))
+    c.close()
     pruefe("keine Skriptfehler", not [f for f in fehler if "Access is denied" not in f], str(fehler[:3])); b.close()
 sys.exit(1 if schlecht else 0)

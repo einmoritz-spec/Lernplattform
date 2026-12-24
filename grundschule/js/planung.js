@@ -353,7 +353,7 @@
     const belegt = x => [...x.querySelectorAll("*")].some(y => !y.children.length && !y.closest("h3,[hidden]") && y.textContent.trim());
     $$(".pl-box", w).forEach(b => { if (belegt(b) || $("img,svg.da,.pl-ab", b)) return; b.hidden = true; $(`[data-n="${b.id}"]`, w)?.remove(); $(`[data-s="${b.id}"]`, w)?.remove(); });
     $$(".pl-zwei,.pl-spalte", w).forEach(z => { const n = [...z.children].filter(x => !x.hidden && !(x.matches(".pl-spalte") && ![...x.children].some(y => !y.hidden))).length; z.hidden = !n; z.classList.toggle("eine", n === 1); });
-    const a = aktionen(el, p, t, bz, () => { });
+    const a = aktionen(el, p, t, bz, () => { }, o.oeffneBlatt);
     $("#plHalten", w).onclick = () => a.halten(); $("#plExport", w).onclick = e => exportMenue(e.currentTarget, p, a, true); $("#plMehr", w).onclick = () => mehrBlatt(p, a, true);
     $("#plThema", w).onclick = () => { if (p.thema) location.hash = "#/thema/" + p.thema; };
     sprungBinden(el); navBinden(el, p);
@@ -599,7 +599,7 @@
 
   /* ---------- Aktionen der Stunde (Exportieren-Menü, Handy-Blatt) ---------- */
   const ei0 = p => p.einheit && einheitVon(p) ? "/" + p.einheit : window.PlanKlassen?.aktiv() ? "" : "/alle"; // wohin nach dem Löschen
-  function aktionen(el, p, t, bz, neu) {
+  function aktionen(el, p, t, bz, neu, blattZeigen) {
     const KL = window.PlanKlassen;
     return {
       ueber: async () => { await litLaden(); let td = null; try { td = t && await C.thema(t.fach, t.id); } catch { } await window.ZielWerkstatt.laden(); await window.LernVoraussetzungen.laden(); uebersichtDrucken(p, t, bz, sachGewaehlt(p, sachinfoVon(td, C.Z.land))); },
@@ -607,7 +607,7 @@
       word: () => word(p, t),
       entwurf: async () => { await litLaden(); if (!window.APA) await new Promise((ok, f) => { const sc = document.createElement("script"); sc.src = "js/apa.js"; sc.onload = ok; sc.onerror = f; document.head.append(sc); }); window.PlanungEntwurf.dialog($("#plExport", el) || $("#plMehr", el), p); },
       teilen: () => teilen(p),
-      halten: async () => { if (!window.PlanungHalten) await new Promise((ok, f) => { const sc = document.createElement("script"); sc.src = "js/planung-halten.js"; sc.onload = ok; sc.onerror = f; document.head.append(sc); }); window.PlanungHalten.start(p, t); },
+      halten: async () => { if (!window.PlanungHalten) await new Promise((ok, f) => { const sc = document.createElement("script"); sc.src = "js/planung-halten.js"; sc.onload = ok; sc.onerror = f; document.head.append(sc); }); window.PlanungHalten.start(p, t, blattZeigen); },
       vorlage: () => { const q = KL.kopieIn(null, null, p); location.hash = "#/gestalten/planung/" + q.id; KL.hinweis("Kopie angelegt – Termin und Reflexion sind leer"); },
       verschieben: modus => { const r = KL.verschieben(p, modus); if (!r.ok) return KL.hinweis(r.grund); neu(); KL.hinweis(r.n === 1 ? "1 Stunde verschoben" : `${r.n} Stunden verschoben`, () => { r.zurueck(); neu(); }); },
       loeschen: () => { const ziel = ei0(p); loeschen(p, () => { location.hash = "#/gestalten/planung" + ziel; }, () => { location.hash = "#/gestalten/planung/" + p.id; }); },
@@ -701,22 +701,61 @@
   async function packen(o) { const st = new Blob([JSON.stringify(o)]).stream().pipeThrough(new CompressionStream("deflate-raw")); return b64u(await new Response(st).arrayBuffer()); }
   async function entpacken(t) { const st = new Blob([vonB64u(t)]).stream().pipeThrough(new DecompressionStream("deflate-raw")); return JSON.parse(await new Response(st).text()); }
   const sauber = p => { const q = structuredClone(p); delete q.quelle; return q; };
-  function teilen(p) {
+  /* Arbeitsblätter der geteilten Stunden: unveränderte Beispielblätter nur als Kennung, eigene ganz (ohne sie, wenn der Link zu groß würde) */
+  const LINK_MAX = 100000;
+  async function blaetterFuer(stunden) {
+    const refs = [...new Set(stunden.flatMap(alleMedien).filter(m => m.typ === "blatt" && m.ref).map(m => m.ref))], bl = {}, eigene = [];
+    if (refs.length) await window.ABSpeicher.init();
+    for (const r of refs) {
+      const d = ABSpeicher.holen(r); if (!d) continue;
+      if (await window.Beispielstunden.unveraendert(d)) bl[r] = { bsp: d.bsp };
+      else { const { id, quelle, ...rest } = d; bl[r] = { d: rest }; eigene.push(r); }
+    }
+    return { bl, eigene };
+  }
+  async function paket(stunden, einheiten) {
+    const s = stunden.map(sauber), e = einheiten.map(sauber), { bl, eigene } = await blaetterFuer(s), n = Object.keys(bl).length;
+    let daten = await packen(n ? { s, e, bl } : { s, e }), ohne = 0;
+    if (daten.length > LINK_MAX && eigene.length) { eigene.forEach(r => { bl[r] = { fehlt: 1 }; }); ohne = eigene.length; daten = await packen({ s, e, bl }); }
+    return { daten, mit: n - ohne, ohne };
+  }
+  const blattHinweis = x => x.ohne ? (x.ohne === 1 ? "1 Arbeitsblatt ist zu groß und fehlt im Link" : `${x.ohne} Arbeitsblätter sind zu groß und fehlen im Link`)
+    : x.mit ? (x.mit === 1 ? "mit 1 Arbeitsblatt" : `mit ${x.mit} Arbeitsblättern`) : "";
+  async function teilen(p) {
     const basis = (window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname) + "?planung";
-    const nS = P.length, nE = E.length, ei = p && einheitVon(p);
+    const nS = P.length, nE = E.length;
     const zahl = [nS && nS + (nS === 1 ? " Stunde" : " Stunden"), nE && nE + (nE === 1 ? " Einheit" : " Einheiten")].filter(Boolean).join(", ");
+    const pakete = {};
+    if (p) pakete.stunde = await paket([{ ...p, einheit: "" }], []);
+    if (nS + nE > (p ? 1 : 0)) pakete.alle = await paket(P, E);
+    const klein = (text, x) => [text, blattHinweis(x)].filter(Boolean).join(" · ");
     const wahl = [{ id: "leer", titel: "Nur die Stundenplanung", klein: "leer, ohne deine Planungen", icon: IC.tabelle },
-      ...(p ? [{ id: "stunde", titel: "Mit dieser Stunde", klein: p.titel || themaVon(p)?.titel || "die aktuelle Stunde", icon: IC.ueber }] : []),
-      ...(nS + nE > (p ? 1 : 0) ? [{ id: "alle", titel: "Mit allen Planungen", klein: zahl, icon: IC.einheit }] : [])];
-    const link = async id => {
-      if (id === "leer") return basis + "#/gestalten/planung";
-      const daten = id === "stunde" ? { s: [sauber(p)], e: [] } : { s: P.map(sauber), e: E.map(sauber) };
-      if (id === "stunde") daten.s[0].einheit = "";
-      return basis + "#/gestalten/planung/teilen/" + await packen(daten);
-    };
+      ...(pakete.stunde ? [{ id: "stunde", titel: "Mit dieser Stunde", klein: klein(p.titel || themaVon(p)?.titel || "die aktuelle Stunde", pakete.stunde), icon: IC.ueber }] : []),
+      ...(pakete.alle ? [{ id: "alle", titel: "Mit allen Planungen", klein: klein(zahl, pakete.alle), icon: IC.einheit }] : [])];
+    const link = async id => basis + "#/gestalten/planung" + (id === "leer" ? "" : "/teilen/" + pakete[id].daten);
     const opt = { titel: "Stundenplanung teilen", titelSenden: p?.titel || "Stundenplanung", akzent: "var(--akzent, #2d6cdf)", start: p ? "stunde" : wahl.length > 1 ? "alle" : "leer", wahl, link };
     if (window.LernplattformTeilen?.werkzeug) { window.LernplattformTeilen.werkzeug(opt); return; }
     link(opt.start).then(async u => { try { await navigator.clipboard.writeText(u); } catch { prompt("Link zum Teilen:", u); } });
+  }
+  /* Mitgeschickte Blätter anlegen und die Verweise der Stunden darauf umstellen; fehlende bleiben als Name stehen */
+  async function blaetterEmpfangen(bl, stunden, marke) {
+    await window.ABSpeicher.init(); const vorher = ABSpeicher.aktuell()?.id, neu = new Map();
+    for (const [alt, x] of Object.entries(bl)) {
+      try {
+        if (x.bsp) {
+          const [id, blatt] = x.bsp.split("|"), b = await window.Beispielstunden.holen(id), v = b.blaetter.find(y => y.id === blatt);
+          neu.set(alt, (await window.Beispielstunden.blaetterAnlegen({ ...b, blaetter: [v] }, b.titel)).get(blatt).id);
+        } else if (x.d) neu.set(alt, (await ABSpeicher.neu({ ...x.d, id: uid(), quelle: marke })).id);
+      } catch (e) { console.error(e); }
+    }
+    if (vorher) ABSpeicher.setze(vorher);
+    let fehlt = 0;
+    for (const s of stunden) for (const ph of [...(s.phasen || []), ...(s.reserve ? [s.reserve] : [])]) ph.medien = (ph.medien || []).map(m => {
+      if (m.typ !== "blatt" || !m.ref) return m;
+      if (neu.has(m.ref)) return { ...m, ref: neu.get(m.ref) };
+      fehlt++; return { typ: "frei", ref: "", name: m.name + " (Blatt fehlt)" };
+    });
+    return fehlt;
   }
   async function empfangen(daten) {
     const marke = daten.slice(0, 48) + daten.length;
@@ -727,7 +766,11 @@
     for (const x of [...(d.s || []), ...(d.e || [])]) neuId.set(x.id, uid());
     const es = (d.e || []).map(e => ({ ...e, id: neuId.get(e.id), quelle: marke, stunden: (e.stunden || []).map(id => neuId.get(id)).filter(Boolean), geaendert: Date.now() }));
     const ps = (d.s || []).map(x => { const q = { ...x, id: neuId.get(x.id), quelle: marke, einheit: x.einheit ? neuId.get(x.einheit) || "" : "", geaendert: Date.now() }; window.PlanungVerlauf.migrieren(q); return q; });
+    /* die Klasse des Absenders gibt es hier nicht: Stufe und Termin bleiben */
+    ps.concat(es).forEach(x => { if (x.kl && !window.PlanKlassen?.fuer(x.kl)) x.kl = ""; });
+    const fehlt = d.bl ? await blaetterEmpfangen(d.bl, ps, marke) : 0;
     P.push(...ps); E.push(...es); allesSichern();
+    if (fehlt) window.PlanKlassen?.hinweis("Nicht alle Arbeitsblätter wurden mitgeschickt");
     return ps.length + es.length === 1 ? (ps[0] || es[0]).id : "";
   }
 
@@ -846,11 +889,23 @@
       if (id === "teilen" && ctx.daten) { empfangen(ctx.daten).then(z => location.replace("#/gestalten/planung" + (z ? "/" + z : ""))); el.innerHTML = `<div class="seite leer">Planung wird übernommen …</div>`; return; }
       if (!C.Z.kl) fetch("daten/klassenleben.json").then(r => r.json()).then(d => { C.Z.kl ||= d; }).catch(() => { });
       if (id === "beispiele") return window.Beispielstunden.zeige(el, ctx.beispiel);
+      window.Beispielstunden.ziel(null); // der aus der Woche gemerkte Platz gilt nur für diesen Besuch der Beispiele
       const e = id && E.find(x => x.id === id); if (e) { litLaden().then(() => window.PlanungEinheit.editor(el, e)); return; }
       if (id === "alle") return uebersicht(el);
       const p = id && fuer(id); if (id && !p) { location.replace("#/gestalten/planung"); return; }
       if (p) return editor(el, p);
       window.PlanWoche ? window.PlanWoche.zeige(el) : uebersicht(el);
+    },
+    /* Knopf „Stunde planen“ der Themenseite (nach init): neue Stunde mit Thema und Fach, noch ohne Termin; eine leere wird wiederverwendet */
+    neuZuThema(key) {
+      let p = P.find(x => x.thema === key && !x.datum && window.Beispielstunden.leer(x));
+      if (!p) {
+        p = neu(); p.thema = key; p.fach = key.split("/")[0]; p.datum = "";
+        const stufen = themaVon(p)?.klassen || [], k = window.PlanKlassen?.liste().length ? window.PlanKlassen.klassenFuer("").find(x => window.PlanKlassen.stufenVon(x.stufe).some(n => stufen.map(String).includes(String(n)))) : null;
+        if (k) { p.kl = k.id; p.klasse = k.stufe; } else if (stufen.length === 1) p.klasse = String(stufen[0]);
+        P.push(p); allesSichern();
+      }
+      return p.id;
     },
     /* ohne Anzeige vorbereiten (Startseiten-Widgets) */
     init(ctx) { C = ctx; P.forEach(window.PlanungVerlauf.migrieren); if (!C.Z.kl) fetch("daten/klassenleben.json").then(r => r.json()).then(d => { C.Z.kl ||= d; }).catch(() => { }); },

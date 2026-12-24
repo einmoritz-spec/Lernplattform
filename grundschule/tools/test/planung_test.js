@@ -60,7 +60,7 @@ function docxText(datei) {
     p = (await P(g))[1]; pruefe("Versuch aus dem Thema als Material", p.phasen[1].medien[0]?.name === "Einen Draht magnetisieren" && p.phasen[1].medien[0].ref === "sachunterricht/magnetismus?abschnitt=versuche", p.phasen[1].medien);
     const vor = await g.$$eval(".pl-bz", x => x.length); await g.hover(".pl-bz"); await g.click(".pl-bz [data-bzaus]"); await g.waitForSelector("#plBzAlle");
     pruefe("Lehrplanbezug ausblenden", await g.$$eval(".pl-bz", x => x.length) === vor - 1); await g.click("#plBzAlle"); await g.waitForFunction(n => document.querySelectorAll(".pl-bz").length === n, vor);
-    await g.click(".pl-sach summary"); await g.click('[data-sa="3"]'); await g.click("#plSach"); await g.keyboard.type("Mein eigener Satz.");
+    await g.click(".pl-sach summary"); await g.locator(".pl-sa", { has: g.locator("h4", { hasText: "Magnetisieren" }) }).locator("[data-sa]").click(); /* nach Überschrift, die Reihenfolge der Abschnitte kann sich ändern */ await g.click("#plSach"); await g.keyboard.type("Mein eigener Satz.");
     pruefe("Sachanalyse: Stand wird angezeigt", await g.innerText("#plSaStand") === "Im Entwurf: 1 Abschnitt aus dem Thema mit Quellen und dein Text", await g.innerText("#plSaStand"));
     const entwurf = async () => { await g.click("#plExport"); await g.click('.pl-exp-pop [data-a="entwurf"]'); await g.waitForSelector("#peLos"); const [d] = await Promise.all([g.waitForEvent("download", { timeout: 30000 }), g.click("#peLos")]); return docxText(await d.path()); };
     let t = await entwurf(); const an = t.lastIndexOf("Sachanalyse"), sach = t.slice(an, t.indexOf("Didaktische Reduktion", an));
@@ -85,6 +85,12 @@ function docxText(datei) {
     g = await seite([ALT]); await oeffne(g, "#/gestalten/planung/alt1"); await g.click("#plNotizen"); await g.keyboard.press("End"); await g.keyboard.type("!"); await g.waitForTimeout(500); await g.reload(); await g.waitForSelector(".pl-ed");
     p = (await P(g))[0]; pruefe("Alte Planung: alle Angaben erhalten", ["titel", "thema", "datum", "beginn", "dauer", "material", "sachanalyse", "lernvoraussetzungen"].every(k => p[k] === ALT[k]) && p.notizen === "Notiz!" && p.ziele.join() === ALT.ziele.join() && p.phasen[0].ort === "Sitzkreis" && p.phasen[1].methoden[0] === "Eigenes Format" && p.phasen[0].medien[0].name === "Truhe" && !p.sachTeile && !p.bezugAus, p);
     pruefe("Alte Planung: im Entwurf weiter nur der eigene Text", await g.innerText("#plSaStand") === "Im Entwurf: nur dein Text");
+    /* 90 Minuten vor einem anderen Fach: das bleibt sichtbar; ohne Termin steht die Stunde unter der Woche */
+    const roh = (id, o) => ({ id, titel: id, thema: "", fach: "sachunterricht", klasse: "3", kl: "k1", datum: "", std: null, beginn: "08:00", dauer: 45, ziele: [""], phasen: [], geaendert: 1, ...o });
+    g = await seite([roh("lang", { datum: "2027-01-06", std: 4, dauer: 90 }), roh("vorne", { datum: "2027-01-04", std: 3, dauer: 90 }), roh("offen")]); await oeffne(g, "#/gestalten/planung"); await g.click('[data-w="7"]'); await g.click('.pw-kopf [data-w="7"]'); await g.waitForSelector('[data-p="vorne"]');
+    pruefe("90 Min. verdeckt kein anderes Fach", await g.locator('[data-slot="2027-01-04|4"]').count() === 1 && await g.locator('[data-tag="2027-01-04"] .pw-s').count() === 4 && /90 Min/.test(await g.innerText('[data-p="vorne"]')));
+    await g.click('[data-legen="offen"]'); await g.click(".pl-pop [data-platz]"); await g.waitForSelector('[data-p="offen"]');
+    p = (await P(g)).find(x => x.id === "offen"); pruefe("Stunde ohne Termin in die Woche gelegt", p.datum >= "2027-01-04" && p.std > 0, p);
     pruefe("Keine Skriptfehler", !fehler.length, fehler);
   } catch (e) { schlecht++; console.log("✗ abgebrochen:", e.message, fehler); }
   await br.close(); console.log(`${ok} bestanden, ${schlecht} fehlgeschlagen`); process.exit(schlecht ? 1 : 0);

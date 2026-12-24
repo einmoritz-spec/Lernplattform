@@ -243,14 +243,21 @@
     /* Gruppen gleichmäßig auf Reihen verteilen (nie eine einzelne Gruppe allein in der letzten Reihe) */
     const raster = $(".kw-g-raster", el);
     if (n) {
-      const maxS = Math.max(1, Math.floor(raster.clientWidth / (innerWidth < 600 ? 150 : 210))), reihen = Math.ceil(n / Math.min(n, maxS)), spalten = Math.ceil(n / reihen);
-      raster.style.gridTemplateColumns = `repeat(${spalten}, minmax(0, 1fr))`;
+      const maxS = Math.max(1, Math.floor(raster.clientWidth / (innerWidth < 600 ? 150 : 210)));
       /* Schriftgröße so wählen, dass die Gruppen die Bühne gut füllen (Höhe und längster Name) */
       const buehne = $(".kw-buehne", el), andere = [...buehne.children].filter(x => x !== raster).reduce((a, x) => a + x.offsetHeight + 12, 0);
       const luecke = parseFloat(getComputedStyle(raster).rowGap) || 16;
-      const hoehe = (buehne.clientHeight - andere - luecke * (reihen - 1)) / reihen, breite = (raster.clientWidth - luecke * (spalten - 1)) / spalten;
-      const laengster = Math.max(4, ...gruppen.flat().map(id => (name.get(id)?.name || "").length));
-      const fs = Math.max(16, Math.min(64, (hoehe - 20) / (maxG * 1.72 + 1.9), (breite - 44) / (laengster * .6)));
+      const laengster = Math.max(2.4, ...gruppen.flat().map(id => KL.namenBreite(name.get(id)?.name || "")));
+      const masse = reihen => {
+        const spalten = Math.ceil(n / reihen), hoehe = (buehne.clientHeight - andere - luecke * (reihen - 1)) / reihen, breite = (raster.clientWidth - luecke * (spalten - 1)) / spalten;
+        return { spalten, fb: (breite - 46) / laengster, fh: (hoehe - 20) / (maxG * 1.72 + 1.9) }; // 46: Ränder von Karte und Namensschild
+      };
+      let reihen = Math.ceil(n / Math.min(n, maxS)), m = masse(reihen);
+      /* wird ein langer Name zu klein, lieber eine Reihe mehr, solange die Schrift dadurch wächst */
+      for (let r = reihen + 1; m.fb < 24 && r <= n; r++) { const x = masse(r); if (Math.min(x.fb, x.fh) > Math.min(m.fb, m.fh)) { m = x; reihen = r; } }
+      raster.style.gridTemplateColumns = `repeat(${m.spalten}, minmax(0, 1fr))`;
+      const fs = Math.max(16, Math.min(64, m.fh, m.fb));
+      if (!document.fonts.check("700 20px Andika")) document.fonts.load("700 20px Andika").then(l => { if (l.length) neuLayout(); }, () => { }); // erst mit der richtigen Schrift passt die Messung
       raster.style.setProperty("--fs", fs.toFixed(1) + "px");
     }
     /* Namensliste vor dem Bilden: Schrift so groß, wie der Platz es hergibt */

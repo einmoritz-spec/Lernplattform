@@ -71,3 +71,4 @@
 .pb-auf dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:6px 0 0}
 .pb-auf dt{color:var(--grau);font-size:.88em}
 .pb-auf dd{margin:0}
+@media(max-width:700px){.pb .pb-seg{flex-wrap:wrap;overflow:visible;height:auto}}

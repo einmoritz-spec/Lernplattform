@@ -185,15 +185,16 @@
     else { const n = $(".kw-s-flaeche", el); n.scrollLeft = (n.scrollWidth - n.clientWidth) / 2; } // am Handy in der Mitte beginnen (Tafel zu sehen)
     binden(k, p);
   }
+  /* belegter Teil des Raums: Tische samt Stühlen und die Tafel */
+  function ausschnitt(p) {
+    const l = p.tische.map(t => { const f = form(t), [x, y] = punkt(t.x, t.y, f.b, f.h); return [x - ST - .6, y - ST - .6, x + f.b + ST + .6, y + f.h + ST + .6]; }), g = gedreht();
+    l.push([RW / 2 - 24, g ? RH - 4 : 0, RW / 2 + 24, g ? RH : 4]);
+    return [Math.min(...l.map(q => q[0])), Math.min(...l.map(q => q[1])), Math.max(...l.map(q => q[2])), Math.max(...l.map(q => q[3]))];
+  }
   /* Maßstab: der belegte Teil des Raums füllt die Bühne (beim Stellen der ganze Raum); am Handy nie kleiner als gut lesbar, dann wird gescrollt */
   function masse() {
     const k = el && klasse(), p = k && plan(k), b = el && $(".kw-buehne", el), r = el && $(".kw-s-raum", el); if (!p || !r) return;
-    let [x0, y0, x1, y1] = [0, 0, RW, RH];
-    if (!stellen) {
-      const l = p.tische.map(t => { const f = form(t), [x, y] = punkt(t.x, t.y, f.b, f.h); return [x - ST - .6, y - ST - .6, x + f.b + ST + .6, y + f.h + ST + .6]; }), g = gedreht();
-      l.push([RW / 2 - 24, g ? RH - 4 : 0, RW / 2 + 24, g ? RH : 4]);
-      x0 = Math.min(...l.map(q => q[0])); y0 = Math.min(...l.map(q => q[1])); x1 = Math.max(...l.map(q => q[2])); y1 = Math.max(...l.map(q => q[3]));
-    }
+    const [x0, y0, x1, y1] = stellen ? [0, 0, RW, RH] : ausschnitt(p);
     const bw = b.clientWidth, bh = b.clientHeight, passt = Math.min(bw / (x1 - x0), bh / (y1 - y0), 15), u = Math.max(passt, bw < 600 && !feld ? (stellen ? 2.9 : 4.2) : 1);
     r.style.cssText = `--u:${u.toFixed(3)}px;--x0:${x0.toFixed(2)};--y0:${y0.toFixed(2)};width:${((x1 - x0) * u).toFixed(1)}px;height:${((y1 - y0) * u).toFixed(1)}px`;
     /* Schrift: passt für übliche Namen; längere werden einzeln kleiner */
@@ -344,6 +345,14 @@
         if (ev.target.closest("[data-los]")) { q.remove(); drucken(k, p); } };
     });
   }
+  /* Name passt in den Platz; lange Doppelnamen gehen auf zwei Zeilen, damit sie lesbar bleiben */
+  function druckName(n, cx, cy) {
+    const gr = z => Math.min(3.9, (PB - 1.4) / Math.max(...z.map(KL.namenBreite)));
+    let zeilen = [n]; const teile = n.match(/[^ -]+[ -]?/g);
+    if (gr(zeilen) < 2.6 && teile?.length > 1) { const m = Math.ceil(teile.length / 2); zeilen = [teile.slice(0, m).join("").trim(), teile.slice(m).join("").trim()]; }
+    const s = gr(zeilen);
+    return zeilen.map((z, i) => `<text x="${cx}" y="${(cy + 1.3 + (i - (zeilen.length - 1) / 2) * s * 1.15).toFixed(2)}" font-size="${s.toFixed(2)}">${esc(z)}</text>`).join("");
+  }
   function druckHtml(k, p) {
     const voll = E().druckNamen, nm = new Map(k.kinder.map(c => [c.id, voll ? c.name : (c.name.match(/\p{L}/u)?.[0] || "K").toUpperCase() + "."])), g = gedreht(), titel = `Sitzplan ${k.name}${p.name !== "Sitzplan" ? " – " + p.name : ""}`;
     const svg = p.tische.map(t => {
@@ -353,11 +362,12 @@
         const stuhl = { u: [cx - 3, py + PH + .5, 6, 1.5], o: [cx - 3, py - 2, 6, 1.5], l: [px - 2, cy - 2.6, 1.5, 5.2], r: [px + PB + .5, cy - 2.6, 1.5, 5.2] }[st];
         if (stuhl) s += `<rect x="${stuhl[0]}" y="${stuhl[1]}" width="${stuhl[2]}" height="${stuhl[3]}" rx=".75" fill="#bbb"/>`;
         s += `<rect x="${px + (t.a === "k" ? .5 : 0)}" y="${py + (t.a === "k" ? .5 : 0)}" width="${PB - (t.a === "k" ? 1 : 0)}" height="${PH - (t.a === "k" ? 1 : 0)}" rx="${t.a === "k" ? 4 : .6}" fill="#fff" stroke="#777" stroke-width=".25"/>`;
-        const n = nm.get(p.wer[t.id + ":" + i]); if (n) s += `<text x="${cx}" y="${cy + 1.3}" font-size="${Math.min(3.9, 13.4 / (n.length * .58)).toFixed(2)}">${esc(n)}</text>`; });
+        const n = nm.get(p.wer[t.id + ":" + i]); if (n) s += druckName(n, cx, cy); });
       return s + (t.a === "k" ? "" : `<rect x="${x}" y="${y}" width="${f.b}" height="${f.h}" rx="1.4" fill="none" stroke="#333" stroke-width=".5"/>`);
     }).join("");
     const [tx, ty] = punkt(RW / 2 - 24, 0, 48, 4);
-    return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(new URL(".", location.href).href)}"><title>${esc(titel)}</title><style>@font-face{font-family:Andika;font-weight:700;src:url(fonts/andika-latin-700-normal.woff2)}@font-face{font-family:Nunito;font-weight:800;src:url(fonts/nunito-latin-800-normal.woff2)}@page{size:A4 landscape;margin:0}html,body{margin:0}body{box-sizing:border-box;width:297mm;height:209mm;padding:12mm 14mm;font-family:Nunito,sans-serif;display:flex;flex-direction:column;gap:6mm}h1{margin:0;font-size:16pt;font-weight:800}svg{flex:1;min-height:0;width:100%}text{text-anchor:middle;font-weight:700;font-family:Andika,sans-serif;fill:#111}</style></head><body><h1>${esc(titel)}</h1><svg viewBox="-3 -1 ${RW + 6} ${RH + 4}"><rect x="${tx}" y="${ty}" width="48" height="4" rx="1" fill="#333"/><text x="${tx + 24}" y="${ty + 2.9}" font-size="2.6" style="fill:#fff">Tafel</text>${svg}</svg></body></html>`;
+    const [x0, y0, x1, y1] = ausschnitt(p);
+    return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(new URL(".", location.href).href)}"><title>${esc(titel)}</title><style>@font-face{font-family:Andika;font-weight:700;src:url(fonts/andika-latin-700-normal.woff2)}@font-face{font-family:Nunito;font-weight:800;src:url(fonts/nunito-latin-800-normal.woff2)}@page{size:A4 landscape;margin:0}html,body{margin:0}body{box-sizing:border-box;width:297mm;height:209mm;padding:12mm 14mm;font-family:Nunito,sans-serif;display:flex;flex-direction:column;gap:6mm}h1{margin:0;font-size:16pt;font-weight:800}svg{flex:1;min-height:0;width:100%}text{text-anchor:middle;font-weight:700;font-family:Andika,sans-serif;fill:#111}</style></head><body><h1>${esc(titel)}</h1><svg viewBox="${x0} ${y0} ${x1 - x0} ${y1 - y0}"><rect x="${tx}" y="${ty}" width="48" height="4" rx="1" fill="#333"/><text x="${tx + 24}" y="${ty + 2.9}" font-size="2.6" style="fill:#fff">Tafel</text>${svg}</svg></body></html>`;
   }
   function drucken(k, p) {
     const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0"; f.srcdoc = druckHtml(k, p);

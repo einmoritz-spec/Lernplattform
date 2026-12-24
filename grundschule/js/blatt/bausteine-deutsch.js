@@ -19,16 +19,17 @@ AB.wortThemen = (gruppe, themen) => {
 const WLAENGE = { alle: [2, 99], kurz: [3, 5], mittel: [4, 7], lang: [6, 99] };
 const wNorm = w => w.toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, "");
 /* alle passenden Wörter der gewählten Themen (ohne Doppelte) */
-function wortPool(d, maxLen = 99) {
+/* hinweis: nur Wörter mit Hinweis (Kreuzworträtsel) */
+function wortPool(d, maxLen = 99, hinweis) {
   const [a, b] = WLAENGE[d.laenge] || WLAENGE.alle, gesehen = new Set(), out = [];
   for (const id of d.themen || []) for (const p of (AB.quelleAus?.(AB.WORT.themen[id]?.q) ? [] : AB.WORT.themen[id]?.paare || [])) {
-    const n = wNorm(p.w); if (n.length < a || n.length > Math.min(b, maxLen) || gesehen.has(n)) continue;
+    const n = wNorm(p.w); if ((hinweis && !p.h) || n.length < a || n.length > Math.min(b, maxLen) || gesehen.has(n)) continue;
     gesehen.add(n); out.push(p);
   }
   return out;
 }
 /* zufällige Auswahl; „ohne“: Wörter, die nicht mehr gezogen werden sollen */
-const wortZiehen = (d, maxLen, n, ohne = new Set()) => mischen(wortPool(d, maxLen).filter(p => !ohne.has(wNorm(p.w)))).slice(0, n);
+const wortZiehen = (d, maxLen, n, ohne = new Set(), hinweis) => mischen(wortPool(d, maxLen, hinweis).filter(p => !ohne.has(wNorm(p.w)))).slice(0, n);
 const ausThemen = d => d.quelle === "themen" && (d.themen || []).length;
 const wortSig = (d, maxLen) => JSON.stringify([d.themen, d.anzahl, d.laenge, maxLen]);
 /* gemeinsame Felder für Suchsel und Kreuzworträtsel */
@@ -118,7 +119,7 @@ baustein("lueckentext", {
       for (const w of items) { const bw = txtBreite(w, o); if (xx + bw > c.w - pad && xx > pad) { xx = pad; zy += lh; } inner += txt(xx, zy + lh * .7, w, o); xx += bw + 7; }
       const h = zy + lh + pad;
       svg += S.rect(.2, .2, c.w - .4, h, { d: .35, rx: 2, strich: "1.6 1.1" }) + inner;
-      y = h + 4; br.push(y);
+      y = h + 4;   // kein Umbruch direkt nach dem Wortspeicher: er bleibt beim Text
     }
     const s = satz(runs, { w: c.w, size: c.size, fam: c.fam, lh: 1.75, loes: c.loes, y0: y });
     svg += s.svg; s.zeilen.forEach(zz => br.push(zz.y1));
@@ -135,37 +136,18 @@ baustein("lueckentext", {
 });
 
 /* ---------- Silben ---------- */
-const VOK = "aeiouäöüyAEIOUÄÖÜY";
-const ZWIELAUT = ["ei", "ai", "au", "eu", "äu", "ie", "aa", "ee", "oo"];
-const EINHEIT = ["sch", "ch", "ck", "ph", "qu", "th"];
-function silben(wort) {
-  if (wort.includes("|")) return wort.split("|");
-  const w = wort, lw = w.toLowerCase();
-  // Laute bilden
-  const t = []; let i = 0;
-  while (i < w.length) {
-    const rest = lw.slice(i);
-    const zw = ZWIELAUT.find(x => rest.startsWith(x));
-    if (zw) { t.push({ v: true, s: w.slice(i, i + zw.length) }); i += zw.length; continue; }
-    const ei = EINHEIT.find(x => rest.startsWith(x));
-    if (ei) { t.push({ v: false, s: w.slice(i, i + ei.length), e: true }); i += ei.length; continue; }
-    t.push({ v: VOK.includes(w[i]), s: w[i] }); i++;
-  }
-  const vi = t.map((x, k) => (x.v ? k : -1)).filter(k => k >= 0);
-  if (vi.length < 2) return [w];
-  const grenzen = [];
-  for (let k = 0; k < vi.length - 1; k++) {
-    const a = vi[k], b = vi[k + 1], kons = b - a - 1;
-    if (kons <= 0) grenzen.push(b);
-    else if (kons === 1) grenzen.push(a + 1);
-    else grenzen.push(b - 1);
-  }
-  const out = []; let start = 0;
-  for (const g of grenzen) { out.push(t.slice(start, g).map(x => x.s).join("")); start = g; }
-  out.push(t.slice(start).map(x => x.s).join(""));
-  return out.filter(Boolean);
+/* Trennung wie in der Lesehilfe (silben.js, wird später geladen); eigene Trennung mit „|“ geht vor */
+/* silben.js trennt wie am Zeilenende; für Silbenbögen braucht es an wenigen Stellen die Sprechsilbe (Le-o, A-cker, da-raus) */
+const SPRECH = Object.fromEntries("Le|o The|o The|a|ter Ra|di|o Ko|a|la Vi|ta|min Vi|ta|mi|ne Pul|lo|ver".split(" ").map(x => [x.replace(/\|/g, "").toLowerCase(), x.split("|")]));
+function silben(w) {
+  if (w.includes("|")) return w.split("|").filter(Boolean);
+  const x = SPRECH[w.toLowerCase()]; if (x) { let i = 0; return x.map(t => w.slice(i, i += t.length)); }
+  const s = [...AB.silben(w)];
+  if (s[0].length > 2 && /^[aeouäöü](ck|sch|ch|pr|kr|dr|tr|gr)[aeiouäöüy]/i.test(s[0])) s.splice(0, 1, s[0][0], s[0].slice(1));
+  if (s.length > 1 && /^(dar|her|hin|wor)$/i.test(s[0]) && /^[aeiouäöü]/i.test(s[1])) s.splice(0, 2, s[0].slice(0, -1), s[0].slice(-1) + s[1]);
+  return s;
 }
-AB.silben = silben;
+AB.sprechsilben = silben;
 /* Mitsprechen: „Lange Wörter gliedern“ (ssf S. 12) – Silbenbögen unter das Wort malen, das Wort in Silben getrennt daneben schreiben */
 const GLIEDERN_TEXT = "Wol|ken|krat|zer Kar|tof|fel|puf|fer Re|gen|bo|gen|far|ben Ap|fel|ku|chen|duft Ben|zin|ka|nis|ter Som|mer|spros|sen Sand|kas|ten|kin|der Klas|sen|kas|se Feu|er|sa|la|man|der Wasch|ma|schi|nen|ge|räu|sche E|le|fan|ten|kin|der Kin|der|wa|gen|rä|der";
 const SIL_ANW = "Ich male unter jedes Wort Silbenbögen und schreibe dann die Wörter in Silben getrennt daneben.", SIL_STD = "Lies die Wörter in Silben.";
@@ -586,17 +568,19 @@ baustein("suchsel", {
 });
 
 /* ---------- Kreuzworträtsel ---------- */
+/* Nummern in den Kästchen: 7,5 pt, in sehr kleinen Kästchen höchstens 40 % der Kante */
+const kwKlein = k => Math.min(7.5, k * .4 / PT);
 function kwGen(d) {
   if (d.fest) { d.kw = JSON.parse(JSON.stringify(d.fest)); return; }   // festes Gitter aus einem Buch (Treppenrätsel, Rätselkamm …)
   if (ausThemen(d)) {
     const sig = wortSig(d, 14);
-    if (d.zugSig !== sig) { d.text = wortZiehen(d, 14, d.anzahl || 8).map(p => `${p.w} = ${p.h}`).join("\n"); d.zugSig = sig; }
+    if (d.zugSig !== sig) { d.text = wortZiehen(d, 14, d.anzahl || 8, undefined, true).map(p => `${p.w} = ${p.h}`).join("\n"); d.zugSig = sig; }
     kwLegen(d);
     for (let runde = 0; runde < 5; runde++) {
       const drin = new Set(d.kw.woerter.map(q => q.w)), zeilen = String(d.text).split("\n").filter(Boolean);
       const raus = zeilen.filter(z => !drin.has(wNorm(z.split("=")[0])));
       if (!raus.length) break;
-      const neu = wortZiehen(d, 14, raus.length, new Set(zeilen.map(z => wNorm(z.split("=")[0]))));
+      const neu = wortZiehen(d, 14, raus.length, new Set(zeilen.map(z => wNorm(z.split("=")[0]))), true);
       if (!neu.length) break;
       d.text = [...zeilen.filter(z => !raus.includes(z)), ...neu.map(p => `${p.w} = ${p.h}`)].join("\n"); kwLegen(d);
     }
@@ -608,6 +592,7 @@ function kwGen(d) {
 const kwFehlt = d => { if (!d.kw || d.fest) return []; const drin = d.kw.woerter.map(q => q.w); return String(d.text || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => z.split("=")[0].trim()).filter(w => { const n = wNorm(w), i = drin.indexOf(n); if (i < 0) return n.length > 1; drin.splice(i, 1); return false; }); };
 function kwLegen(d) {
   const paare = String(d.text || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const [w, ...h] = s.split("="); return { w: w.trim().toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, ""), h: h.join("=").trim() }; }).filter(p => p.w.length > 1);
+  if (!paare.length) { d.kw = { w: 1, h: 0, woerter: [] }; return; }
   let best = null;
   for (let versuch = 0; versuch < 40; versuch++) {
     const reihe = versuch ? mischen(paare) : [...paare].sort((a, b) => b.w.length - a.w.length);
@@ -662,6 +647,7 @@ function kwFelder(d) {
   d.kw.woerter.forEach((q, wi) => { for (let i = 0; i < q.w.length; i++) { const z = kwZelle(q, i), f = felder.get(z) || { ch: q.w[i], ws: [] }; f.ws.push(wi); felder.set(z, f); } });
   return felder;
 }
+const kwLeer = d => ausThemen(d) && d.kw && !d.kw.woerter.length, KW_LEER = "Diese Themen haben keine Hinweise";
 const kwMaxLw = d => Math.min(14, [...kwFelder(d).values()].filter(f => f.ws.length === 1).length);
 function kwLoesung(d) {
   if (!d.kw) return;
@@ -713,6 +699,7 @@ const kwLwWarnung = d => d.lw !== false && d.kw?.loes && !d.kw.loes.zellen ? `Da
 /* Lösungswort an/aus oder eigenes Wort: Rätsel bleibt gleich, bekannte Lösungswörter werden wiederverwendet */
 function kwLwPruefen(d) {
   if (d.fest) return;
+  if (!d.kw.woerter.length) { d.kw.loes = null; return; }
   const sig = (d.lw !== false) + "|" + wNorm(d.lwort || "");
   if (d.kw.loes !== undefined && d.kw.lwSig === sig) return;
   const cache = d.kw.lwCache ||= {};
@@ -727,8 +714,9 @@ baustein("kreuzwort", {
   anw: "Löse das Kreuzworträtsel.",
   f: [...THEMEN_FELDER, { t: "lang", k: "text", l: "Wort = Hinweis (je Zeile)", zeilen: 7, gen: true },
     { t: "an", k: "lw", l: "Lösungswort", standard: true }, { t: "text", k: "lwort", l: "Eigenes Lösungswort (leer = automatisch)", wenn: d => d.lw !== false },
-    { t: "info", live: true, html: d => { const lw = kwLwWarnung(d); if (lw) return `<div class="ab-warn"><b>${AB.x(lw)}</b><small>Anderes Wort wählen oder neu würfeln.</small></div>`; const f = kwFehlt(d); return f.length ? `<div class="ab-warn"><b>${f.length === 1 ? "Ein Wort passt" : f.length + " Wörter passen"} nicht ins Rätsel</b><span>${f.map(AB.x).join(", ")}</span><small>Neu würfeln oder andere Wörter wählen.</small></div>` : ""; } }, { t: "wuerfel", l: "Neu würfeln" }],
-  warnung: d => { if (kwLwWarnung(d)) return "Lösungswort passt nicht"; const n = kwFehlt(d).length; return n ? (n === 1 ? "1 Wort passt nicht ins Rätsel" : n + " Wörter passen nicht ins Rätsel") : ""; },
+    { t: "info", live: true, html: d => { const lw = kwLwWarnung(d); if (lw) return `<div class="ab-warn"><b>${AB.x(lw)}</b><small>Anderes Wort wählen oder neu würfeln.</small></div>`; if (kwLeer(d)) return `<div class="ab-warn"><b>${KW_LEER}</b><small>Andere Themen wählen.</small></div>`; const f = kwFehlt(d); return f.length ? `<div class="ab-warn"><b>${f.length === 1 ? "Ein Wort passt" : f.length + " Wörter passen"} nicht ins Rätsel</b><span>${f.map(AB.x).join(", ")}</span><small>Neu würfeln oder andere Wörter wählen.</small></div>` : ""; } }, { t: "wuerfel", l: "Neu würfeln" }],
+  warnung: d => { if (kwLeer(d)) return KW_LEER; if (kwLwWarnung(d)) return "Lösungswort passt nicht"; const n = kwFehlt(d).length; if (n) return n === 1 ? "1 Wort passt nicht ins Rätsel" : n + " Wörter passen nicht ins Rätsel"; return !d.fest && d.kw?.woerter.some(q => !q.h) ? "Wörter ohne Hinweis: neu würfeln oder Hinweis ergänzen" : ""; },
+  themaPasst: t => t.paare.some(p => p.h),   // Themen ohne Hinweise (Merkwörter) gehen im Kreuzworträtsel nicht
   gen(d) { kwGen(d); kwLwPruefen(d); },
   render(d, c) {
     if (!d.kw || (d.fest && d.kw.w !== d.fest.w)) { kwGen(d); }
@@ -744,10 +732,10 @@ baustein("kreuzwort", {
       const [x, y] = key.split(",").map(Number), li = lz.indexOf(key);
       svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: li >= 0 && !d.kw.kreise ? "#e3e8ee" : "#fff" });
       if (li >= 0 && d.kw.kreise) svg += S.kreis(ox + x * k + k / 2, y * k + k / 2, k * .42, { d: .45, farbe: "#6f8fb3" });   // Lösungsfelder als Kreise (wie im Buch)
-      if (li >= 0) svg += txt(ox + x * k + k - k * .17, y * k + k - k * .12, String(li + 1), { fam: AB.bs(), size: k * .2 / PT, anchor: "mitte", farbe: FARBE.grau });
+      if (li >= 0) svg += txt(ox + x * k + k - k * .17, y * k + k - k * .12, String(li + 1), { fam: AB.bs(), size: kwKlein(k), anchor: "mitte", farbe: FARBE.tinte });
       if (c.loes || vor.has(key)) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: AB.bs(), size: k * .55 / PT, anchor: "mitte", farbe: vor.has(key) ? FARBE.tinte : L });
     }
-    for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + k * .08, y * k + k * .28, String(nr), { fam: AB.bs(), size: k * .26 / PT, farbe: FARBE.grau }); }
+    for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + k * .08, y * k + k * .34, String(nr), { fam: AB.bs(), size: kwKlein(k), farbe: FARBE.tinte }); }
     let y = h * k + Math.max(6, fz * 1.2);
     const o = { fam: c.fam, size: c.size * .9 };
     if (lz.length) {
@@ -758,7 +746,7 @@ baustein("kreuzwort", {
       svg += txt(0, ly, "Lösungswort:", { ...o, b: true });
       if (!daneben) y += zh * 1.6;
       for (let i = 0; i < n; i++) {
-        svg += S.rect(x0 + i * kb, y, kb, kb, { d: .45, fill: "#e3e8ee" }) + txt(x0 + i * kb + kb - kb * .17, y + kb - kb * .12, String(i + 1), { fam: AB.bs(), size: kb * .2 / PT, anchor: "mitte", farbe: FARBE.grau });
+        svg += S.rect(x0 + i * kb, y, kb, kb, { d: .45, fill: "#e3e8ee" }) + txt(x0 + i * kb + kb - kb * .17, y + kb - kb * .12, String(i + 1), { fam: AB.bs(), size: kwKlein(kb), anchor: "mitte", farbe: FARBE.tinte });
         if (c.loes) svg += txt(x0 + i * kb + kb / 2, y + kb * .74, wort[i], { fam: AB.bs(), size: kb * .55 / PT, anchor: "mitte", farbe: L });
       }
       y += kb + Math.max(7, fz * 1.5);
@@ -951,7 +939,7 @@ function sortierGen(d) {
   }
   if (d.art === "silben") {
     const ws = zeilen(String(d.woerter || "").replace(/,/g, "\n"));
-    const gruppen = {}; for (const w of ws) { const n = AB.silben(w).length; (gruppen[n] ||= []).push(w.replace(/\|/g, "")); }
+    const gruppen = {}; for (const w of ws) { const n = AB.sprechsilben(w).length; (gruppen[n] ||= []).push(w.replace(/\|/g, "")); }
     const ks = Object.keys(gruppen).map(Number).sort((a, b) => a - b);
     d.kat = ks.map(k => [k === 1 ? "1 Silbe" : `${k} Silben`, gruppen[k]]);
   } else {

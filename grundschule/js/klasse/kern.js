@@ -73,6 +73,10 @@
   // immer dasselbe gespeicherte Objekt zurückgeben (fehlende Werte nur ergänzen) – sonst geht z. B. „E().x = !E().x“ ins Leere
   const einst = (werkzeug, std) => { const ort = klasse()?.einst || D.einst, e = ort[werkzeug] ||= {}; for (const k in std) if (!(k in e)) e[k] = std[k]; return e; };
 
+  /* Breite eines Namens in Vielfachen der Schriftgröße (Andika fett), damit lange Namen in Karten und Plätze passen */
+  let messen = null;
+  const namenBreite = n => { messen ||= document.createElement("canvas").getContext("2d"); messen.font = "700 100px Andika, Nunito, sans-serif"; return messen.measureText(n).width / 100; };
+
   /* ---------- Werkzeuge ---------- */
   const W = {}, REIHE = [];
   function werkzeug(id, def) { W[id] = def; if (!REIHE.includes(id)) REIHE.push(id); }
@@ -788,7 +792,7 @@
   const FARBEN = ["#dbe7fc", "#fde1d8", "#d7f0e0", "#fdf0c4", "#e9defb", "#d6eef6", "#fbe0ec", "#e8ecd2", "#f6e3cf", "#dfe4f2"];
   const FARB_RAND = ["#5b8fe6", "#e58466", "#4fae7a", "#d9a92c", "#9473db", "#4aa3c4", "#d9729c", "#8f9a4c", "#c98a4c", "#7182b3"];
 
-  window.KL = { timerSichern, timerAbgeben, timerUebernehmen: () => { timerHolen(true); T.hoerer.forEach(f => f("tick")); timerChip(); }, sitzPruefen, D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, jahrgang, jgZaehlt, jgNorm, jahrgaenge, einst,
+  window.KL = { timerSichern, timerAbgeben, timerUebernehmen: () => { timerHolen(true); T.hoerer.forEach(f => f("tick")); timerChip(); }, sitzPruefen, D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, jahrgang, jgZaehlt, jgNorm, jahrgaenge, einst, namenBreite,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
     get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, geh, neuLaden, anzeigeZeit,
     liste: () => REIHE.filter(inLeisteZeigen).map(w => ({ w, name: W[w].name, ic: W[w].ic || "M4 4h16v16H4z" })), ICON_EINST, AUGE, AUGE_ZU };

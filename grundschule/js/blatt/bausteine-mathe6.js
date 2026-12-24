@@ -172,7 +172,7 @@ baustein("zerlegen", {
     anwJe(d, ZL_ANW, d.modus || "box");
     const n = d.n || 6, z = d.zahl || 8;
     if (d.modus === "fuenf") d.items = Array.from({ length: n }, () => { const t = zufall(6, 10); return [t, 5]; });
-    else d.items = Array.from({ length: n }, () => { const t = d.modus === "box" ? z : z; const a = zufall(1, t - 1); return [t, a]; });
+    else { let topf = []; d.items = Array.from({ length: n }, () => { if (!topf.length) topf = mischen(Array.from({ length: Math.max(1, z - 1) }, (_, i) => i + 1)); return [z, topf.pop()]; }); }   // ohne Zurücklegen: erst alle Zerlegungen, dann wieder von vorn
   },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, bh = K(c) * 1.2 + 2.5, z = d.zahl || 8;
@@ -882,7 +882,7 @@ baustein("kalender", {
     const m = +d.monat || 1, j = +d.jahr || 2026, nt = tage(j, m), q = [], rnd = (a, b) => zufall(a, b);
     if (d.modus === "zeitspannen") {
       const a = rnd(2, 10), b = rnd(a + 5, nt - 2), e = rnd(3, 8), z = rnd(2, nt - 12);
-      q.push([`Vom ${a}. bis zum ${b}. ${MON[m - 1]} sind es`, String(b - a), "Tage"]); q.push([`Der ${z}. ist ein ${WT[wtag(j, m, z)]}. Der ${z + 7}. ist ein`, WT[wtag(j, m, z + 7)], ""]);
+      q.push([`Der ${b}. ${MON[m - 1]} ist`, String(b - a), `Tage nach dem ${a}.`]); q.push([`Der ${z}. ist ein ${WT[wtag(j, m, z)]}. Der ${z + 7}. ist ein`, WT[wtag(j, m, z + 7)], ""]);
       q.push([`${e} Wochen sind`, String(e * 7), "Tage"]); q.push([`10 Tage nach dem ${z}. ${MON[m - 1]} ist der`, (z + 10) + ".", MON[m - 1]]);
     } else {
       const t1 = rnd(8, 27), cnt = WT.map((_, w) => { let k = 0; for (let t = 1; t <= nt; t++) if (wtag(j, m, t) === w) k++; return k; }), w = rnd(0, 4);
@@ -891,6 +891,8 @@ baustein("kalender", {
     d.fragen = q;
   },
   render(d, c) {
+    /* ältere Blätter: „Vom 3. bis zum 9. sind es … Tage“ ließ 6 und 7 zu */
+    d.fragen = d.fragen?.map(f => { const m0 = /^Vom (\d+)\. bis zum (\d+)\. (\S+) sind es$/.exec(f[0]); return m0 ? [`Der ${m0[2]}. ${m0[3]} ist`, f[1], `Tage nach dem ${m0[1]}.`] : f; });
     const o = { fam: c.fam, size: c.size }, m = +d.monat || 1, j = +d.jahr || 2026, nt = tage(j, m), off = wtag(j, m, 1), cw = 13, ch = 8.5, rows = Math.ceil((off + nt) / 7);
     let svg = txt(0, 5, `${MON[m - 1]} ${j}`, { ...o, b: true, farbe: "#2d6cdf" }), y0 = 9;
     ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].forEach((t, i) => svg += S.rect(i * cw, y0, cw, ch, { fill: "#e6eef9", d: .3 }) + txt(i * cw + cw / 2, y0 + ch / 2 + K(c) * .3, t, { ...o, size: c.size * .8, anchor: "mitte", b: true }));

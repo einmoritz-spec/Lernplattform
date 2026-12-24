@@ -22,7 +22,7 @@ April = Monat mit wechselhaftem Wetter
 Mai = Monat, in dem vieles blüht
 Ostern = Fest im Frühling
 Frühjahrsputz = großes Aufräumen und Putzen
-Märzenbecher = weiße Glockenblume im Frühling
+Märzenbecher = weiße Blume mit Glockenblüten
 ` },
 { id: "sommer", name: "Sommer", w: `
 Sonne = scheint im Sommer lange

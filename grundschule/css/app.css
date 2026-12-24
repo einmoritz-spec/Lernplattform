@@ -8,7 +8,7 @@
 @font-face{font-family:Andika;font-weight:700;font-display:swap;src:url(../fonts/andika-latin-700-normal.woff2) format("woff2")}
 
 :root{
-  --papier:#faf8f4; --karte:#fff; --tinte:#1e2633; --grau:#6b7280; --hell:#9aa1ab; --linie:#e8e4dc; --flaeche:#f2efe8;
+  --papier:#faf8f4; --karte:#fff; --tinte:#1e2633; --grau:#5b6270; --hell:#666d79; --linie:#e8e4dc; --flaeche:#f2efe8;
   --mathe:#2d6cdf; --mathe-hell:#e8f0fd; --deutsch:#e2513b; --deutsch-hell:#fdecea; --sachunterricht:#23935a; --sachunterricht-hell:#e5f5ec; --schulgarten:#7c8f1c; --schulgarten-hell:#f2f5e1; --werken:#b3652a; --werken-hell:#f8ede3;
   --akzent:#2d6cdf; --akzent-hell:#e8f0fd;
   --zs-gsm:#c07a12; --zs-gm:#2d6cdf; --zs-gd:#e2513b; --zs-gs:#23935a; --zs-fm:#8a5cc7; --zs-pg:#5a6b7d; --zs-kk:#c2477a; --zs-htw:#8d6e2e; --zs-gsz:#0f7f86; --zs-bp:#b0336b;
@@ -61,8 +61,10 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .zaehler:empty{display:none}
 .knoepfe{position:relative}
 .menue-punkt{position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--akzent)}
-.gs-menue{position:absolute;top:calc(100% - 4px);right:20px;z-index:70;min-width:220px;padding:6px;background:var(--karte);border:1px solid var(--linie);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+.gs-menue{position:absolute;top:calc(100% - 4px);right:20px;z-index:70;min-width:220px;padding:6px;background:var(--karte);border:1px solid var(--linie);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.14);max-height:calc(100vh - var(--kopf));max-height:calc(100dvh - var(--kopf));overflow:auto;overscroll-behavior:contain}
 .gs-menue[hidden]{display:none}
+/* offenes Menü: Zettel der Seite verdecken keine Einträge (app.js markiert sie) */
+body:has(#gsMenue:not([hidden])) .zt.unterm-menue{visibility:hidden}
 .gs-menue-trenner{border:0;border-top:1px solid var(--linie);margin:5px 10px}
 .gs-menue-eintrag{display:flex;align-items:center;gap:11px;width:100%;height:42px;padding:0 12px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tinte);text-align:left}
 .gs-menue-eintrag:hover{background:var(--flaeche)}
@@ -153,6 +155,9 @@ body.kopf-weg .thema-kopf{top:0}
 .thema-kopf .aktionen button.an{color:var(--akzent)}
 .thema-kopf .aktionen button.an svg{fill:currentColor}
 .thema-kopf .aktionen svg{width:20px;height:20px}
+.thema-kopf .aktionen button.plan-knopf{width:auto;display:flex;align-items:center;gap:6px;padding:0 12px;font:800 13.5px Nunito,sans-serif;white-space:nowrap}
+.thema-kopf .aktionen .plan-knopf[data-tip]::after{content:none}
+@media(max-width:700px){.thema-kopf .aktionen button.plan-knopf{width:40px;padding:0;justify-content:center}.thema-kopf .aktionen .plan-knopf span{display:none}}
 .thema-kopf.klein{padding-top:10px;padding-bottom:10px;border-bottom-color:var(--linie)}
 .thema-kopf.klein .tbild{width:44px;height:44px;border-radius:10px}
 .thema-kopf.klein h1{font-size:21px}
@@ -754,7 +759,7 @@ body.ab-modus .blatt-chip{display:none}
 .knoepfe{align-items:center}
 
 /* Fachliteratur */
-.quelle{color:var(--hell);font-size:.72em;font-weight:700;text-decoration:none;white-space:nowrap;margin-left:2px;vertical-align:.12em;opacity:.85}
+.quelle{color:var(--hell);font-size:.72em;font-weight:700;text-decoration:none;white-space:nowrap;margin-left:2px;vertical-align:.12em}
 .quelle:hover{color:var(--akzent);text-decoration:underline;opacity:1}
 .ohnebeleg{font-size:.68em;font-weight:700;color:#b07a2a;background:#f6ecd8;border-radius:5px;padding:1px 6px;margin-left:3px;white-space:nowrap;vertical-align:.1em}
 .im-buch{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--grau);text-decoration:none;padding:2px 9px;border-radius:999px;background:var(--akzent-hell)}

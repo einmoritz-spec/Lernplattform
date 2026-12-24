@@ -9,14 +9,8 @@ const L = FARBE.loes;
 const BUCH = "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023";
 const GWF = "Gewässerfibel (BMLEH 2025)";
 
-/* ---------- Artdaten (Lebensraum, Fotos) – einmal laden und merken ---------- */
-let TPW = null;
-function tpw() {
-  if (TPW) return TPW;
-  TPW = new Map();
-  try { const x = new XMLHttpRequest(); x.open("GET", "daten/arten/tpw.json", false); x.send(); for (const a of JSON.parse(x.responseText).arten) TPW.set(a.id, a); } catch { /* ohne Daten: leer */ }
-  return TPW;
-}
+/* ---------- Artdaten (Lebensraum, Fotos) – kern.js lädt sie vor dem Zeichnen ---------- */
+const tpw = () => AB.artDaten;
 /* Hauptfoto einer Art: das erste Foto, das das Tier bzw. die Pflanze selbst zeigt (nicht Larve, Laich, Fraßspuren …) */
 const NEBEN = /larve|laich|kaulquappe|bäume|fressplatz|muschelbank|eingegraben|mehrere/i;
 function hauptbild(a) { const l = a?.bilder || []; const b = l.find(x => !NEBEN.test(x.titel || "")) || l[0]; return b ? { src: b.src, r: (b.b || 16) / (b.h || 9), foto: b.foto || "" } : null; }

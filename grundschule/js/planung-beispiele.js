@@ -162,6 +162,11 @@
     });
   }
 
+  /* Gespeichertes oder mitgegebenes Blatt groß zeigen */
+  async function zeigeBlatt(d, name, bearbeiten) {
+    try { await window.Portal.blattKern(); try { await AB.sprachenBereit?.(d); } catch { } gross(d, name, bearbeiten); } catch (e) { console.error(e); window.PlanKlassen?.hinweis("Das Blatt konnte nicht geladen werden"); }
+  }
+
   /* Eine Beispielstunde ansehen: dieselbe Seite wie eine eigene Planung (PL.editor), nur gesperrt. Hier steht deshalb kein eigenes Layout –
      dazu kommen allein der Weg zurück, die anderen Stunden zum Thema und „In meine Planung“. */
   async function ansicht(el, id) {
@@ -175,20 +180,36 @@
       kopf: `<div class="pb-oben"><a class="pl-knopf" href="#/gestalten/planung/beispiele">${IC.links}Beispielstunden</a>${alle.length > 1 ? `<nav aria-label="Stunden zu diesem Thema">${alle.map(x => `<a class="${x.id === id ? "an" : ""}" href="${adresse(x.id)}"><small>Kl. ${esc(x.klasse)}</small>${esc(x.titel)}</a>`).join("")}</nav>` : ""}</div>`,
       knopf: `<button class="pl-knopf haupt" data-nimm data-ansehen>${IC.plus}In meine Planung</button>`,
       blatt: ref => docs.get(ref),
-      oeffneBlatt: async ref => { const x = b.blaetter.find(y => y.id === ref), d = docs.get(ref); if (!x) return;
-        try { await window.Portal.blattKern(); try { await AB.sprachenBereit?.(d); } catch { } gross(d, x.name, () => bearbeiten(x)); } catch (e) { console.error(e); window.PlanKlassen?.hinweis("Das Blatt konnte nicht geladen werden"); } },
+      oeffneBlatt: async (ref, nurZeigen) => { const x = b.blaetter.find(y => y.id === ref); if (x) await zeigeBlatt(docs.get(ref), x.name, nurZeigen ? null : () => bearbeiten(x)); },
     });
     const k = el.querySelector("[data-nimm]"); if (!k) return;
-    k.onclick = async () => {
+    const nimm = async ziel => {
       k.disabled = true;
-      try { const q = await uebernehmen(id); location.hash = "#/gestalten/planung/" + q.id; window.PlanKlassen?.hinweis(b.blaetter?.length ? "Übernommen, die Blätter liegen unter „Meine Blätter“" : "Übernommen"); } catch (err) { console.error(err); k.disabled = false; window.PlanKlassen?.hinweis("Das Übernehmen hat nicht geklappt"); }
+      const KL = window.PlanKlassen, blaetter = b.blaetter?.length ? ", die Blätter liegen unter „Meine Blätter“" : "";
+      try {
+        const q = await uebernehmen(id, ziel ? { ziel } : {}), kl = q.kl && KL?.fuer(q.kl), weg = kl ? KL.imWeg(kl, q) : "";
+        location.hash = "#/gestalten/planung/" + q.id;
+        KL?.hinweis(weg ? `Die Stunde dauert ${q.dauer} Min., danach steht ${weg} im Plan` : q.datum ? "Übernommen" + blaetter : KL.liste().length ? "Übernommen. In der Woche steht sie unter „Noch ohne Termin“" : "Übernommen" + blaetter);
+      } catch (err) { console.error(err); k.disabled = false; KL?.hinweis("Das Übernehmen hat nicht geklappt"); }
     };
+    /* aus der Woche kommt der Platz mit; sonst die nächste freie Stunde anbieten */
+    k.onclick = () => {
+      const KL = window.PlanKlassen, klassen = ZIEL?.k ? [ZIEL.k] : KL?.klassenFuer(b.klasse) || [];
+      if (ZIEL?.slot || !klassen.length) return nimm();
+      KL.platzWahl(k, klassen, b.thema.split("/")[0], b.dauer, (kl, slot) => nimm({ k: kl, slot }));
+    };
+  }
+  /* Ist das Blatt noch genau das aus der Beispielstunde? Dann genügt beim Teilen seine Kennung */
+  async function unveraendert(d) {
+    if (!d?.bsp) return false;
+    const [id, x] = d.bsp.split("|"), b = await holen(id).catch(() => null), v = b?.blaetter?.find(y => y.id === x);
+    return !!v && d.bspInhalt === JSON.stringify([v.s, v.bs]) && JSON.stringify([ohneOrdner(d.s), ohneId(d.bs)]) === JSON.stringify([{ ...ABSpeicher.leer().s, ...v.s }, v.bs]) && !d.frei?.length;
   }
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
   function seiten(d, id, loes = false) { try { const Lx = AB.layout(d, { loes }); return Lx.seiten.map((s, i) => AB.seiteSvg(Lx, s, d, { id: id + "s" + i })); } catch (e) { console.error(e); return []; } }
-  function gross(d, name, bearbeiten) {
+  function gross(d, name, bearbeiten) { // ohne bearbeiten: nur zeigen (Tafelansicht)
     const { esc, IC } = L(), h = document.createElement("div"); h.className = "pb-gross";
-    h.innerHTML = `<div class="pb-gross-k"><b>${esc(name)}</b><div class="pl-seg"><button data-l="0" class="an">Blatt</button><button data-l="1">Lösung</button></div><button class="pl-knopf haupt" data-bearbeiten>Bearbeiten</button><button class="pl-rund" data-zu aria-label="Schließen">${IC.weg}</button></div><div class="pb-gross-s"></div>`;
+    h.innerHTML = `<div class="pb-gross-k"><b>${esc(name)}</b><div class="pl-seg"><button data-l="0" class="an">Blatt</button><button data-l="1">Lösung</button></div>${bearbeiten ? `<button class="pl-knopf haupt" data-bearbeiten>Bearbeiten</button>` : ""}<button class="pl-rund" data-zu aria-label="Schließen">${IC.weg}</button></div><div class="pb-gross-s"></div>`;
     const zeig = l => { h.querySelector(".pb-gross-s").innerHTML = seiten(d, "pg" + l, !!l).map(s => `<div class="pb-seite">${s}</div>`).join(""); };
     const zu = () => { h.remove(); removeEventListener("keydown", taste, true); }, taste = e => { if (e.key === "Escape") { e.stopPropagation(); e.preventDefault(); zu(); } };
     h.onclick = e => { const bb = e.target.closest("[data-bearbeiten]"); if (bb) { bb.disabled = true; bearbeiten().then(zu, err => { console.error(err); bb.disabled = false; window.PlanKlassen?.hinweis("Das Blatt ließ sich nicht öffnen"); }); return; }
@@ -196,6 +217,8 @@
     addEventListener("keydown", taste, true); document.body.append(h); zeig(0);
   }
 
-  window.Beispielstunden = { merken, original, verzeichnis, holen, eintraege, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
-    ziel: z => { ZIEL = z; }, zeige: (el, id) => id ? ansicht(el, id) : galerie(el) };
+  /* Platz für die nächste Übernahme merken; aus einer Klasse heraus auch gleich ihre Stufe filtern */
+  const ziel = z => { ZIEL = z; if (z?.k) { const s = window.PlanKlassen.stufenVon(z.k.stufe); F.klasse = s.length === 1 ? String(s[0]) : ""; } };
+  window.Beispielstunden = { merken, original, zeigeBlatt, unveraendert, blaetterAnlegen, verzeichnis, holen, eintraege, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
+    ziel, zeige: (el, id) => id ? ansicht(el, id) : galerie(el) };
 })();

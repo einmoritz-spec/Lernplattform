@@ -284,6 +284,7 @@ AB.exportWord = async (doc, art) => {
       if (!zeile || summe + f > 1.001 || f > .999) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
       const hatNr = s.nummern !== false && b.nr !== false && (def.nummer || (def.anw !== undefined && (b.anw || "").trim()));
       zeile.teile.push({ b, f, nr: hatNr ? ++nr : 0 }); summe += f;
+      if (b.typ === "linie" && b.art === "schere") nr = 0;   // wie im Layout: nach der Schnittlinie wieder bei 1
       if (f > .999) zeile = null;
     }
     /* freie Bilder: an den ersten Baustein ihrer Seite hängen */

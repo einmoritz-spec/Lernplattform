@@ -13,6 +13,7 @@
   const FACH = 'grundschule';
   const K = 'lernplattform:sync', KB = K + '.basis', KO = K + '.offen', KZ = K + '.zeit';
   const AUSNAHMEN = ['gsp.desktop', 'gsp.gcal']; // gehören zum Gerät bzw. sind nur Zwischenspeicher
+  const FEST = 'lernplattform:zettelFest'; // angeheftete Zettel: gelten in allen Fächern, reisen mit
   const RUNDEN = 250000, LINK = '#lpsync=';
   const PAUSE = 4000, MIN_ABSTAND = 15000, ABFRAGE = 60000;
 
@@ -26,7 +27,7 @@
   const an = () => !!konf()?.raum;
 
   /* ---------- Änderungen bemerken ---------- */
-  const zaehlt = (k) => typeof k === 'string' && k.startsWith('gsp.') && !k.startsWith('gsp.beob.') && !AUSNAHMEN.includes(k); // Beobachtungen zu Kindern bleiben auf dem Gerät (js/beobachtung/tresor.js)
+  const zaehlt = (k) => k === FEST || (typeof k === 'string' && k.startsWith('gsp.') && !k.startsWith('gsp.beob.') && !AUSNAHMEN.includes(k)); // Beobachtungen zu Kindern bleiben auf dem Gerät (js/beobachtung/tresor.js)
   let still = 0, timer = 0, letzte = 0, zahl = 0; // zahl: Änderungen seit dem Öffnen
   function geaendert() {
     if (still || !an()) return;
@@ -83,7 +84,7 @@
   /* ---------- Stand dieses Geräts als Einträge ---------- */
   const hash = (t) => { let h1 = 0xdeadbeef, h2 = 0x41c6ce57; for (let i = 0; i < t.length; i++) { const c = t.charCodeAt(i); h1 = Math.imul(h1 ^ c, 2654435761); h2 = Math.imul(h2 ^ c, 1597334677); } h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909); h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909); return (h2 >>> 0).toString(36) + (h1 >>> 0).toString(36) + t.length.toString(36); };
   const schluesselVon = (w, kp) => Array.isArray(kp) ? kp.map((p) => schluesselVon(w, p)) : String(kp).split('.').reduce((o, p) => o?.[p], w);
-  async function stand() {
+  async function stand(mitDateien = false) {
     const I = window.LernplattformSicherung.intern, items = {}, schema = {};
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (zaehlt(k)) items['ls:' + k] = lsGet(k); }
     const da = await I.dbNamen();
@@ -93,7 +94,7 @@
       schema[name] = { version: d.version, speicher: d.speicher.map(({ name: n, keyPath, autoIncrement, indizes }) => ({ name: n, keyPath, autoIncrement, indizes })) };
       for (const s of d.speicher) for (const e of s.eintraege) {
         const key = s.keyPath == null ? e.k : schluesselVon(e.w, s.keyPath);
-        items['db:' + name + '\u0001' + s.name + '\u0001' + JSON.stringify(await I.kodiere(key, true))] = await I.kodiere(e.w, false);
+        items['db:' + name + '\u0001' + s.name + '\u0001' + JSON.stringify(await I.kodiere(key, true))] = await I.kodiere(e.w, mitDateien);
       }
     }
     return { items, schema };
@@ -111,6 +112,7 @@
       const l = lokal[id], f = fern[id], lh = h(l), fh = h(f), bh = basis[id];
       let v;
       if (lh === fh) v = l;
+      else if (id === 'ls:' + FEST && (l === undefined || f === undefined)) v = l ?? f; // wird nie entfernt (leer = []): fehlt er, kennt das Gerät ihn noch nicht
       else if (lh === bh) v = f;           // nur woanders geändert
       else if (fh === bh) v = l;           // nur hier geändert
       else if (l === undefined || f === undefined) v = id.startsWith(KORB) ? undefined : l ?? f; // hier gelöscht, dort geändert: behalten
@@ -164,6 +166,28 @@
     return Object.keys(ls).length + Object.values(dbs).reduce((n, x) => n + Object.values(x).reduce((m, l) => m + l.length, 0), 0);
   }
 
+  /* Beim Beitritt: das von selbst angelegte, nie benutzte leere Blatt dieses Geräts nicht zu den anderen tragen */
+  function leereWeg(erg, fern) {
+    const blatt = BLATT + 'blaetter';
+    if (!Object.keys(fern).some((id) => id.startsWith(blatt))) return erg;
+    for (const [id, d] of Object.entries(erg)) if (id.startsWith(blatt) && !(id in fern) && d.name === 'Arbeitsblatt' && d.s?.titel === 'Arbeitsblatt' && !d.bs?.length && !d.frei?.length && d.geaendert - d.erstellt < 2000) delete erg[id];
+    return erg;
+  }
+
+  /* Sicherung laden bei aktivem Sync (gemeinsam/sicherung.js): den Stand davor merken und danach dazumischen –
+     Neueres bleibt, die ältere Fassung landet im Papierkorb. Bis zum Neuladen wird nicht abgeglichen. */
+  let halt = false;
+  async function vorLaden() {
+    halt = true; clearTimeout(timer); await laeuft;
+    await window.Papierkorb?.liste(); await window.ABSpeicher?.fluss?.(); window.Zusammen.alleSichern();
+    return stand(true);
+  }
+  async function nachLaden(vorher) {
+    const { items, schema } = await stand(true);
+    await eintragen(items, abgleichen(items, vorher.items, {}, 'fern'), { ...vorher.schema, ...schema });
+  }
+  const weiter = () => { halt = false; };
+
   const inhaltMerken = (items, basis) => window.Zusammen.basis.schreiben(Object.fromEntries(Object.entries(items).filter(([id, v]) => id.startsWith('ls:') && h(v) === basis[id])));
 
   /* ---------- Ablauf ---------- */
@@ -174,18 +198,20 @@
 
   // darfNeuLaden: Änderungen von anderen Geräten sofort übernehmen (Seite lädt neu). Sonst Hinweis „Aktualisieren“.
   function sync(grund, { darfNeuLaden = !aktiv, beitreten = false } = {}) {
-    if (!an() || !window.LernplattformSicherung) return Promise.resolve();
+    if (halt || !an() || !window.LernplattformSicherung) return Promise.resolve();
     if (laeuft) { nochmal = true; return laeuft; }
     clearTimeout(timer);
     laeuft = (async () => {
       const c = konf();
+      beitreten ||= !!c.beitritt; // nach dem Laden einer Sicherung: wie beim ersten Verbinden zusammenführen
       try {
         if (!navigator.onLine) { setzeZustand('offline'); return; }
         setzeZustand('laeuft');
         for (let versuch = 0; versuch < 4; versuch++) {
           await window.Papierkorb?.liste(); // legt seine Datenbank an, falls es sie noch nicht gibt
           await window.ABSpeicher?.fluss?.(); window.Zusammen.alleSichern(); // was die Werkzeuge noch nicht geschrieben haben
-          const basis = jget(KB, {}), inhalt = (await window.Zusammen.basis.lesen()) || null, vorher = zahl, offen = lsGet(KO) === '1' || beitreten;
+          const basis = jget(KB, {}), inhalt = (await window.Zusammen.basis.lesen()) || null, vorher = zahl;
+          const offen = lsGet(KO) === '1' || beitreten || h(lsGet(FEST) ?? undefined) !== basis['ls:' + FEST]; // angeheftet wird auch in Mathe und Englisch
           const fern = await holen(c, beitreten ? -1 : c.rev ?? -1);
           if (fern.daten === null && fern.rev === c.rev && !offen) { // nichts zu tun – nur beim ersten Mal den gemeinsamen Inhalt merken
             if (!inhalt) await inhaltMerken((await stand()).items, basis);
@@ -194,6 +220,7 @@
           const { items, schema } = await stand();
           const fernItems = fern.daten?.items ?? null;
           const erg = fernItems ? abgleichen(items, fernItems, basis, beitreten ? 'fern' : 'lokal', inhalt || {}) : items;
+          if (beitreten && fernItems) leereWeg(erg, fernItems);
           const hierAnders = fernItems && Object.keys({ ...items, ...erg }).some((id) => h(items[id]) !== h(erg[id]));
           if (hierAnders && !darfNeuLaden) { wartet = true; hinweis(); setzeZustand('wartet'); return; }
           const neuSchema = { ...(fern.daten?.schema || {}), ...schema };
@@ -206,7 +233,7 @@
           }
           const n = hierAnders ? await eintragen(items, erg, fern.daten?.schema) : 0;
           const neuBasis = hashes(erg); await inhaltMerken(erg, neuBasis);
-          lsSet(KB, JSON.stringify(neuBasis)); lsSet(K, JSON.stringify({ ...konf(), rev })); if (n || zahl === vorher) lsSet(KO, null); // inzwischen Neues: bleibt offen
+          lsSet(KB, JSON.stringify(neuBasis)); lsSet(K, JSON.stringify({ ...konf(), rev, beitritt: undefined })); if (n || zahl === vorher) lsSet(KO, null); // inzwischen Neues: bleibt offen
           lsSet(KZ, String(Date.now())); letzte = Date.now(); wartet = false; hinweisWeg();
           if (n) { try { sessionStorage.setItem(K + '.neu', '1'); } catch { /* egal */ } still++; location.reload(); return; }
           break;
@@ -418,5 +445,5 @@
   // Link geöffnet, während die App schon offen ist
   addEventListener('hashchange', () => { if (!location.hash.startsWith(LINK)) return; const c = location.hash.slice(LINK.length); history.replaceState(history.state, '', location.pathname + location.search); window.LernplattformSicherung?.oeffnen({ akzent: 'var(--akzent)', flaeche: 'var(--flaeche)' }); setTimeout(() => verbinden(c), 30); });
 
-  window.LernplattformSync = { zeile, binden, ansicht, sync, an };
+  window.LernplattformSync = { zeile, binden, ansicht, sync, an, vorLaden, nachLaden, weiter, abgleichen, hash };
 })();

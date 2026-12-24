@@ -117,17 +117,9 @@ const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte"];
 const WUSST = "Wusstest du";
 let KID = 0;
 
-/* Daten aus daten/arten/tpw.json (Lebensraum, Maße der Fotos, Untergruppe) – einmal laden und merken */
-let TPW = null;
-function tpwDaten() {
-  if (TPW) return TPW;
-  TPW = new Map();
-  try {
-    const x = new XMLHttpRequest(); x.open("GET", "daten/arten/tpw.json", false); x.send();
-    for (const a of JSON.parse(x.responseText).arten) TPW.set(a.id, a);
-  } catch { /* ohne Zusatzdaten: Lebensraum leer, Fotos im Format 16:9 angenommen */ }
-  return TPW;
-}
+/* Daten aus daten/arten/tpw.json (Lebensraum, Maße der Fotos, Untergruppe) – kern.js lädt sie vor dem Zeichnen;
+   ohne sie: Lebensraum leer, Fotos im Format 16:9 angenommen */
+const tpwDaten = () => AB.artDaten;
 const tpwId = s => s && s.werk === "tpw";
 
 /* Kartenmodell einer Art: Foto(s) mit Seitenverhältnis, Lebensraum, Felder */

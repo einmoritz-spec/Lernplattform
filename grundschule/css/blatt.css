@@ -211,6 +211,8 @@ body.ab-geteilt .ab-bs:hover{outline:0}
   .ab-druckseite svg{display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 .ab-kopfwahl{z-index:1}
+.ab-fehlt{max-width:440px;margin:12vh auto;padding:0 20px;text-align:center}
+.ab-fehlt div{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 /* Breite am Rand ziehen */
 .ab-rand{position:absolute;top:50%;width:8px;height:34px;max-height:80%;transform:translateY(-50%);background:#fff;border:2px solid var(--akzent);border-radius:5px;cursor:ew-resize;z-index:4;touch-action:none}
 .ab-rand.links{left:-5px}
@@ -1000,6 +1002,8 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-rahmen.handy #abWuerfelAlle{display:none}
 .ab-rahmen.handy .ab-leiste .ab-k-schrift>svg:first-child{display:block}
 html:has(body.ab-modus),body.ab-modus{overflow:clip}
+/* beim Drucken nicht beschneiden: Querseiten zwischen Hochseiten sind breiter als das Fenster */
+@media print{html:has(body.ab-druckt),body.ab-druckt{overflow:visible}}
 .ab-rahmen .ab-titel.zweizeilig{flex-wrap:wrap;height:auto;padding-top:calc(8px + env(safe-area-inset-top));row-gap:4px}
 .ab-titel.zweizeilig .ab-leiste{order:9;flex:1 0 100%;height:44px;border-top:1px solid #f1eee8}
 .ab-titel.zweizeilig .ab-leiste>.ab-trenn:first-child{display:none}

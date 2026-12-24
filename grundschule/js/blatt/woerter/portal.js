@@ -229,7 +229,7 @@ Wasser = trinkt man (mit ss)
 Tasse = daraus trinkt man Kakao (mit ss)
 Kuss = gibt man lieben Menschen (mit ss)
 Hose = Kleidungsstück für die Beine
-Rose = Blume mit Dornen
+Rose = Blume mit Stacheln
 stimmhaft = summendes s wie in „Sonne“
 Eszett = anderer Name für ß` },
 { id: "p-sachtexte", name: "Sachtexte", w: `
@@ -442,7 +442,7 @@ Radius = Abstand von der Mitte zum Rand
 senkrecht = steht wie ein Turm auf einer Linie
 parallel = Linien, die sich nie treffen
 Strecke = gerade Linie mit zwei Endpunkten
-Rechteck = Viereck mit vier rechten Winkeln, nicht alle Seiten gleich
+Rechteck = Viereck mit vier rechten Winkeln
 Bleistift = muss für genaues Zeichnen spitz sein` },
 { id: "p-halbschriftlich", name: "Halbschriftliches Rechnen", w: `
 Zwischenschritt = Teilergebnis auf dem Weg
@@ -624,7 +624,7 @@ Reihe = 3, 6, 9, 12 … ist die Dreier…` },
 Umfang = Länge des Randes rundherum
 Fläche = so viel Platz bedeckt eine Form
 Quadrat = vier gleich lange Seiten
-Rechteck = Viereck mit vier rechten Winkeln, nicht alle Seiten gleich
+Rechteck = Viereck mit vier rechten Winkeln
 Zentimeter = Längenmaß, hundert sind ein Meter
 Kästchen = damit misst man Flächen auf Karopapier
 auslegen = Fläche mit Plättchen bedecken

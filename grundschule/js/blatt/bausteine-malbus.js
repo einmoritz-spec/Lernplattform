@@ -21,17 +21,20 @@ const KEYS = ["o0", "o1", "l0", "l1", "c00", "c01", "c10", "c11"];
 const INNEN = ["c00", "c01", "c10", "c11"], RAND = ["o0", "o1", "l0", "l1"];
 
 /* Zahlenbereiche: woraus der Generator zieht (gen) und was beim Lösen erlaubt ist (alle) */
+const E10 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+/* Bei Zehnerzahlen stehen oben nur Zehner, links nur Einer: sonst wandert der Faktor 10 und nichts ist eindeutig */
 const BEREICH = {
-  e1x1: { oben: [2, 3, 4, 5, 6, 7, 8, 9], links: [2, 3, 4, 5, 6, 7, 8, 9], alle: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] },
-  zehner: { oben: [20, 30, 40, 50, 60, 70, 80, 90], links: [2, 3, 4, 5, 6, 7, 8, 9], alle: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90] },
+  e1x1: { oben: [2, 3, 4, 5, 6, 7, 8, 9], links: [2, 3, 4, 5, 6, 7, 8, 9], alleO: E10, alleL: E10 },
+  zehner: { oben: [20, 30, 40, 50, 60, 70, 80, 90], links: [2, 3, 4, 5, 6, 7, 8, 9], alleO: [10, 20, 30, 40, 50, 60, 70, 80, 90], alleL: E10 },
 };
+const HINWEIS_Z = " Oben stehen Zehnerzahlen.";
 const werte = ([a, b, c, d]) => ({ o0: a, o1: b, l0: c, l1: d, c00: c * a, c01: c * b, c10: d * a, c11: d * b });
 /* derselbe Bus, nur Zeilen/Spalten oder oben/links vertauscht */
 const schluessel = ([a, b, c, d]) => { const p = [Math.min(a, b), Math.max(a, b)].join(","), q = [Math.min(c, d), Math.max(c, d)].join(","); return [p, q].sort().join("|"); };
 
 function loesungen(bekannt, z) {
-  const A = BEREICH[z].alle, out = [];
-  for (const a of A) for (const b of A) for (const c of A) for (const d of A) {
+  const { alleO: A, alleL: B } = BEREICH[z], out = [];
+  for (const a of A) for (const b of A) for (const c of B) for (const d of B) {
     const w = werte([a, b, c, d]);
     if (Object.entries(bekannt).every(([k, v]) => w[k] === v)) out.push([a, b, c, d]);
   }
@@ -40,15 +43,15 @@ function loesungen(bekannt, z) {
 const sortiert = l => [...l].sort((x, y) => x - y).join(",");
 /* „verloren“: alle 8 Zahlen gegeben – eindeutig bis auf Vertauschen */
 function verlorenEindeutig(t, z) {
-  const ziel = sortiert(Object.values(werte(t))), A = BEREICH[z].alle, k = new Set();
-  for (const a of A) for (const b of A) for (const c of A) for (const d of A) if (sortiert(Object.values(werte([a, b, c, d]))) === ziel) k.add(schluessel([a, b, c, d]));
+  const ziel = sortiert(Object.values(werte(t))), { alleO: A, alleL: B } = BEREICH[z], k = new Set();
+  for (const a of A) for (const b of A) for (const c of B) for (const d of B) if (sortiert(Object.values(werte([a, b, c, d]))) === ziel) k.add(schluessel([a, b, c, d]));
   return k.size === 1;
 }
 /* „fehlt“: 7 Zahlen gegeben – die fehlende Zahl und der Bus müssen eindeutig sein */
 function fehltEindeutig(t, weg, z) {
   const w = Object.values(werte(t)), rest = [...w]; rest.splice(rest.indexOf(weg), 1);
-  const A = BEREICH[z].alle, k = new Set(), fehl = new Set();
-  for (const a of A) for (const b of A) for (const c of A) for (const d of A) {
+  const { alleO: A, alleL: B } = BEREICH[z], k = new Set(), fehl = new Set();
+  for (const a of A) for (const b of A) for (const c of B) for (const d of B) {
     const v = Object.values(werte([a, b, c, d])), r = [...v];
     let ok = true; for (const x of rest) { const i = r.indexOf(x); if (i < 0) { ok = false; break; } r.splice(i, 1); }
     if (ok) { k.add(schluessel([a, b, c, d])); fehl.add(r[0]); }
@@ -67,7 +70,10 @@ function zieh(z, alt) {
   return [B.oben[0], B.oben[1], B.links[0], B.links[1]];
 }
 function eins(modus, z, alt, schwer) {
-  for (let v = 0; v < 120; v++) {
+  let best = null;
+  /* die Art der Aufgabe wird nie still gewechselt: weiterziehen, bis ein eindeutiger Bus da ist */
+  for (let v = 0; v < 2000; v++) {
+    if (v === 120 && best) return best;
     const t = zieh(z, alt), w = werte(t);
     if (modus === "innen") return { t, sicht: RAND };
     if (modus === "rand") { const bek = Object.fromEntries(INNEN.map(k => [k, w[k]])); if (eindeutig(t, bek, z)) return { t, sicht: INNEN }; continue; }
@@ -81,6 +87,7 @@ function eins(modus, z, alt, schwer) {
         if (eindeutig(t, Object.fromEntries(probe.map(x => [x, w[x]])), z)) sicht = probe;
       }
       if (sicht.length === ziel) return { t, sicht };
+      if (!best || sicht.length < best.sicht.length) best = { t, sicht };
       continue;
     }
     if (modus === "verloren") { if (verlorenEindeutig(t, z)) return { t, sicht: [], vorrat: mischen(Object.values(w)) }; continue; }
@@ -93,10 +100,10 @@ function eins(modus, z, alt, schwer) {
       continue;
     }
   }
-  const t = zieh(z, alt); return { t, sicht: RAND };
+  return best || { t: zieh(z, alt), sicht: RAND };
 }
 function busGen(d) {
-  if (!d.anw || Object.values(ANW).includes(d.anw)) d.anw = ANW[d.modus || "innen"];
+  if (!d.anw || Object.values(ANW).some(a => d.anw === a || d.anw === a + HINWEIS_Z)) d.anw = ANW[d.modus || "innen"] + (d.zahlen === "zehner" && (d.modus || "innen") !== "innen" ? HINWEIS_Z : "");
   const alt = new Set();
   d.items = Array.from({ length: d.n || 4 }, () => eins(d.modus || "innen", d.zahlen || "e1x1", alt, d.schwer));
 }
@@ -158,7 +165,7 @@ baustein("malbus", {
   zahlEdit(d, [i, k], v) {
     const it = d.items?.[i]; if (!it || !RAND.includes(k) || !Number.isInteger(v) || v < 1 || v > 1000) return false;
     const t = [...it.t]; t[RAND.indexOf(k)] = v; const w = werte(t), z = d.zahlen || "e1x1";
-    const B = BEREICH[z]; if (!t.every(x => B.alle.includes(x) || x > 10)) return false;
+    const B = BEREICH[z]; if (!t.every((x, j) => (j < 2 ? B.alleO : B.alleL).includes(x) || x > 10)) return false;
     if (d.modus === "rand" || d.modus === "kreuz") { const bek = Object.fromEntries(it.sicht.map(x => [x, w[x]])); if (loesungen(bek, z).length > 1) return false; }
     it.t = t;
     if (it.vorrat) { const r = Object.values(w); if (it.fehlt != null) { const wegI = r.indexOf(it.fehlt) >= 0 ? r.indexOf(it.fehlt) : 0; it.fehlt = r[wegI]; r.splice(wegI, 1); } it.vorrat = mischen(r); }

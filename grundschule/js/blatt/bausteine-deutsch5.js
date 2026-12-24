@@ -433,25 +433,19 @@ baustein("steigern", {
    Verben konjugieren
    ===================================================================== */
 const PERS = ["ich", "du", "er/sie/es", "wir", "ihr", "sie"];
+/* alle sechs Präsensformen wie bei den Zeitformen; trennbare Verben mit Vorsilbe am Ende („du stehst auf“) */
 function konj(v) {
-  const inf = v[0], er = v[1];
-  if (/eln$/.test(inf) && er === inf.slice(0, -1) + "t") { const b = inf.slice(0, -1); return [b.slice(0, -2) + "le", b + "st", b + "t", inf, b + "t", inf]; }
-  if (/ern$/.test(inf) && er === inf.slice(0, -1) + "t") { const b = inf.slice(0, -1); return [b + "e", b + "st", b + "t", inf, b + "t", inf]; }
-  const MODAL = { dürfen: "darf", können: "kann", mögen: "mag", müssen: "muss", sollen: "soll", wollen: "will", wissen: "weiß" };
-  if (MODAL[inf]) { const m = MODAL[inf], st = inf.slice(0, -2); return [m, m + (/[sß]$/.test(m) ? "t" : "st"), m, inf, st + "t", inf]; }
-  if (inf === "basteln") return ["bastle", "bastelst", "bastelt", "basteln", "bastelt", "basteln"];
-  if (inf === "klettern") return ["klettere", "kletterst", "klettert", "klettern", "klettert", "klettern"];
-  const stamm = inf.slice(0, -2), reg = er === stamm + "t" || er === stamm + "et";
-  const du = reg ? (/[sßxz]$|tz$/.test(stamm) ? stamm + "t" : /[dt]$/.test(stamm) ? stamm + "est" : stamm + "st") : (/st$/.test(er) ? er : er.replace(/t$/, "") + "st");
-  const ihr = /[dt]$/.test(stamm) ? stamm + "et" : stamm + "t";
-  return [stamm + "e", du, er, inf, ihr, inf];
+  const f = AB.zfPraesens(v);
+  return v[6] ? f.map(x => x + " " + v[6]) : f;
 }
 const KJ_ANW = { tabelle: "Schreibe die Verbformen auf.", grundform: "Schreibe die Grundform auf." };
-/* eigene Verben: bekannte aus der Liste, sonst regelmäßig gebildet oder mit angegebener er/sie/es-Form */
-function eigenVerb(inf, er) {
-  const bek = (AB.VERBEN || []).find(v => v[0] === inf); if (bek && !er) return bek;
-  const st = inf.replace(/e?n$/, ""), et = /(?:[dt]|(?:ch|[bdfgkpt])[nm])$/.test(st), reg = st + (et ? "et" : "t");
-  return [inf, er || reg, "", "hat", "", (er || reg) === reg ? 1 : 0];
+/* eigene Verben: bekannte und zusammengesetzte wie bei den Zeitformen, sonst regelmäßig gebildet oder mit angegebener er/sie/es-Form */
+function eigenVerb(z) {
+  const [roh = "", er] = z.split(/\s*[,;]\s*/), inf = roh.toLowerCase(), v = AB.zfVerb(inf);
+  if (!v) return null;
+  if (!er) return [inf, ...v.slice(1)];
+  const q = er.split(/\s+/), teil = q.length > 1 ? q.pop() : v[6], e = q.join(" "), reg = e === v[1] ? v[5] : 0;
+  return teil ? [inf, e, "", "hat", "", reg, teil] : [inf, e, "", "hat", "", reg];
 }
 baustein("konjugieren", {
   name: "Verben konjugieren", kat: "deutsch", such: "verben konjugieren personalformen ich du er sie es wir ihr grundform infinitiv beugen verbformen",
@@ -471,13 +465,14 @@ baustein("konjugieren", {
     hinweis: "Die Formen werden ergänzt. Unregelmäßige Verben, die nicht bekannt sind, so schreiben: „fangen, fängt“ (Infinitiv, er/sie/es).",
     apply(d) {
       d.ev = {}; const P = [1, 3, 2, 4, 0, 5], fehl = [];
-      d.items = zeilen(d.eigenVB).map((z, i) => { const [inf, er] = z.split(/\s*[,;]\s*/); if (!/^[a-zäöüß]{3,}en$|^[a-zäöüß]{2,}(eln|ern)$/i.test(inf || "")) { fehl.push(z); return null; } const v = eigenVerb(inf, er); d.ev[inf] = v; return [inf, P[i % 6], v[1], v[5]]; }).filter(Boolean);
+      d.items = zeilen(d.eigenVB).map((z, i) => { const v = eigenVerb(z); if (!v) { fehl.push(z); return null; } d.ev[v[0]] = v; return [v[0], P[i % 6], v[1], v[5]]; }).filter(Boolean);
       return fehl;
     },
   },
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, it = d.items || [], V = { ...Object.fromEntries((AB.VERBEN || []).map(v => [v[0], v])), ...(d.eigenAn ? d.ev : {}) }, bh = K(c) * 1.2 + 2.5;
-    if (d.modus === "grundform") return zellen(c, it, 80, ([inf, p]) => { const f = konj(V[inf])[p], t = `${["ich", "du", "er", "wir", "ihr", "sie"][p]} ${f} →`, tw = txtBreite(t, o); return { svg: txt(0, bh / 2 + K(c) * .35, t, o) + kasten(tw + 3, 0, 34, bh, inf, c), h: bh }; }, 6, 3);
+    const o = { fam: c.fam, size: c.size }, it = d.items || [], /* eigene Verben aus der Eingabe neu bilden (ältere Blätter haben noch fehlerhafte er-Formen gespeichert) */
+      V = { ...Object.fromEntries((AB.VERBEN || []).map(v => [v[0], v])), ...(d.eigenAn ? { ...d.ev, ...Object.fromEntries(zeilen(d.eigenVB).map(eigenVerb).filter(Boolean).map(v => [v[0], v])) } : {}) }, bh = K(c) * 1.2 + 2.5;
+    if (d.modus === "grundform") return zellen(c, it, 80, ([inf, p]) => { const f = konj(V[inf.toLowerCase()] || V[inf])[p], t = `${["ich", "du", "er", "wir", "ihr", "sie"][p]} ${f} →`, tw = txtBreite(t, o); return { svg: txt(0, bh / 2 + K(c) * .35, t, o) + kasten(tw + 3, 0, 34, bh, inf, c), h: bh }; }, 6, 3);
     /* Pronomenspalte nur so breit wie nötig; Verbspalten mindestens 16 mm – sonst Tabelle in Blöcke untereinander teilen */
     const op = { ...o, size: c.size * .8 }, lw = Math.min(24, Math.max(...PERS.map(pn => txtBreite(pn, op))) + 4), hh = K(c) * 1.2 + 3;
     const proBlock = Math.max(1, Math.min(it.length, Math.floor((c.w - lw) / 16))), cw = Math.min(40, (c.w - lw) / proBlock), gap = 5;
@@ -485,7 +480,7 @@ baustein("konjugieren", {
     for (let b0 = 0; b0 < it.length; b0 += proBlock) {
       const y0 = (b0 / proBlock) * (hh * 7 + gap), teil = it.slice(b0, b0 + proBlock);
       teil.forEach(([inf], q) => { const x = lw + q * cw; svg += S.rect(x, y0, cw, hh, { fill: "#eef1f4", d: .35 }) + AB.kopfZelle(x, y0, cw, hh, inf, { ...o, b: true, size: c.size * .85 }, 1); });
-      PERS.forEach((pn, r) => { const y = y0 + hh + r * hh; svg += S.rect(0, y, lw, hh, { fill: "#f6f7f9", d: .3 }) + txt(2, y + hh * .7, pn, { ...op, farbe: G }); teil.forEach(([inf, p], q) => { const x = lw + q * cw, f = konj(V[inf])[r], vor = r === p; svg += S.rect(x, y, cw, hh, { d: .3 }) + (vor ? AB.kopfZelle(x, y, cw, hh, f, o, 1) : c.loes ? AB.kopfZelle(x, y, cw, hh, f, { ...o, farbe: L }, 1) : ""); }); });
+      PERS.forEach((pn, r) => { const y = y0 + hh + r * hh; svg += S.rect(0, y, lw, hh, { fill: "#f6f7f9", d: .3 }) + txt(2, y + hh * .7, pn, { ...op, farbe: G }); teil.forEach(([inf, p], q) => { const x = lw + q * cw, f = konj(V[inf.toLowerCase()] || V[inf])[r], vor = r === p; svg += S.rect(x, y, cw, hh, { d: .3 }) + (vor ? AB.kopfZelle(x, y, cw, hh, f, o, 1) : c.loes ? AB.kopfZelle(x, y, cw, hh, f, { ...o, farbe: L }, 1) : ""); }); });
       if (b0 + proBlock < it.length) br.push(y0 + hh * 7 + gap / 2);
     }
     return { h: Math.ceil(it.length / proBlock) * (hh * 7 + gap) - gap, svg, br };

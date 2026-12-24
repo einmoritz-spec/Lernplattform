@@ -12,7 +12,14 @@
     await new Promise(ok => { const s = document.createElement("script"); s.src = "js/klasse/arbeitsform-bilder.js"; s.onload = s.onerror = ok; document.head.append(s); });
   }
 
-  async function start(p, t) {
+  /* zeigeBlatt(ref): Blätter der Beispielansicht; sonst die gespeicherten */
+  async function blatt(ref) {
+    await window.ABSpeicher.init();
+    const d = ABSpeicher.holen(ref); if (!d) return window.PlanKlassen?.hinweis("Dieses Blatt gibt es nicht mehr");
+    await window.Beispielstunden.zeigeBlatt(d, d.name || "Arbeitsblatt");
+  }
+
+  async function start(p, t, zeigeBlatt = blatt) {
     await bilderLaden();
     const { esc, IC, uhr } = L(), V = window.PlanungVerlauf;
     const phasen = [...p.phasen, ...(p.reserve ? [p.reserve] : [])].filter(x => +x.min > 0); if (!phasen.length) return;
@@ -37,7 +44,7 @@
             <h1>${esc(x.phase || "Phase")}</h1>
             ${bilder.length ? `<div class="ph-bilder">${bilder.map((b, j) => `${j ? `<span class="ph-dann">${IC.links}</span>` : ""}<figure>${b[2]}<figcaption>${esc(b[0].replace(/\u00ad/g, ""))}</figcaption></figure>`).join("")}</div>` : ""}
             ${x.ort ? `<div class="ph-ort">${esc(x.ort)}</div>` : ""}
-            ${x.medien.length ? `<div class="ph-mat">${x.medien.map(m => m.typ === "karten" ? `<button data-karten="${esc(m.ref)}">${esc(m.name)}</button>` : `<span>${esc(m.name)}</span>`).join("")}</div>` : ""}
+            ${x.medien.length ? `<div class="ph-mat">${x.medien.map(m => m.typ === "karten" ? `<button data-karten="${esc(m.ref)}">${esc(m.name)}</button>` : m.typ === "blatt" && m.ref ? `<button data-blatt="${esc(m.ref)}">${esc(m.name)}</button>` : `<span>${esc(m.name)}</span>`).join("")}</div>` : ""}
           </div>
           <button class="ph-pfeil rechts" data-schritt="1" ${i < phasen.length - 1 ? "" : "disabled"} aria-label="Nächste Phase">${IC.links}</button>
         </div>
@@ -58,7 +65,7 @@
     const umschalten = () => { if (pause) { start = performance.now(); pause = false; } else { vorher = gelaufen(); pause = true; } zeichne(); };
     const zu = () => { cancelAnimationFrame(raf); removeEventListener("keydown", taste, true); el.remove(); el = null; document.body.classList.remove("ph-auf"); if (document.fullscreenElement) document.exitFullscreen?.().catch(() => { }); };
     const taste = e => {
-      if (!el || document.querySelector(".pk-hg")) return;
+      if (!el || document.querySelector(".pk-hg, .pb-gross")) return;
       if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); zu(); }
       else if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); e.stopPropagation(); gehe(i + 1); }
       else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); e.stopPropagation(); gehe(i - 1); }
@@ -69,6 +76,7 @@
       const s = e.target.closest("[data-schritt]"), g = e.target.closest("[data-gehe]");
       if (s) gehe(i + +s.dataset.schritt); else if (g) gehe(+g.dataset.gehe);
       else if (e.target.closest("[data-karten]")) { const k = (p.karten || []).find(y => y.id === e.target.closest("[data-karten]").dataset.karten); if (k) window.PlanKarten.oeffnen(k); }
+      else if (e.target.closest("[data-blatt]")) zeigeBlatt(e.target.closest("[data-blatt]").dataset.blatt, true);
       else if (e.target.closest("[data-pause]")) umschalten();
       else if (e.target.closest("[data-notiz]")) { notizen = !notizen; zeichne(); }
       else if (e.target.closest("[data-zu]")) zu();

@@ -37,7 +37,7 @@
   /* unterlegene Fassung beim Zusammenführen; je Eintrag und Stunde nur eine */
   const eintragFassung = (art, e) => ({ id: `f-${art}-${e.id}-${Math.floor((+e.geaendert || Date.now()) / 36e5)}`, art, name: nameVon(art, e), weg: Date.now(), fassung: +e.geaendert || Date.now(), daten: { e } });
   const fassung = (art, e) => { const x = eintragFassung(art, JSON.parse(JSON.stringify(e))); if (art === 'zettel' && !(e.t || '').trim()) return Promise.resolve(null); return hinein(art, x.name, x.daten, { id: x.id, fassung: x.fassung }); };
-  const klar = (h) => { const d = document.createElement('div'); d.innerHTML = String(h || '').replace(/<(br|div|p|li)\b/gi, ' <$1'); return d.textContent.replace(/\s+/g, ' ').trim(); };
+  const klar = (h) => { const d = new DOMParser().parseFromString(String(h || '').replace(/<(br|div|p|li)\b/gi, ' <$1'), 'text/html').body; /* lädt keine Bilder, führt nichts aus */ return d.textContent.replace(/\s+/g, ' ').trim(); };
   const nameVon = (art, e) => art === 'zettel' ? klar(e.t).slice(0, 80) : e.name || e.titel || '';
 
   /* ---------- Zurückholen ---------- */

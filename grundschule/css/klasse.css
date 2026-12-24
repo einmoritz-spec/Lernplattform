@@ -153,6 +153,13 @@ body.kw-oben .kw-x{opacity:1;transform:none;pointer-events:auto}
 .kw-pop-neu{display:flex;gap:6px}
 .kw-pop-neu input{flex:1}
 .kw-pop textarea{resize:vertical;width:100%;box-sizing:border-box}
+.kw-li-koepfe{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.kw-li-koepfe input{font:600 14px Nunito,sans-serif;color:var(--tinte);background:var(--karte);border:1.5px solid var(--linie);border-radius:10px;padding:7px 10px;outline:none;min-width:0;width:100%;box-sizing:border-box}
+.kw-li-koepfe input:focus{border-color:var(--akzent)}
+.kw-li-meldung{width:max-content;max-width:min(560px,calc(100vw - 24px));box-sizing:border-box;text-align:center}
+.kw-tp-leer-liste>div{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.kw-tp-leer-liste>div:empty{display:none}
+.kw-pop-schalter small{margin-left:auto;padding-left:12px;color:var(--hell)}
 .kw-pop-eintrag{display:flex;align-items:center;gap:9px;width:100%;border:0;background:none;padding:8px 8px;border-radius:9px;cursor:pointer;font:700 14px Nunito,sans-serif;color:var(--tinte);text-align:left}
 .kw-pop-eintrag:hover{background:var(--flaeche)}
 .kw-pop-eintrag small{margin-left:auto;color:var(--hell);font-weight:700}
@@ -474,7 +481,7 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4cqw,120px)}
 .kw-g-kopf b{font-size:max(15px,calc(var(--fs,24px) * .62));font-weight:800;color:color-mix(in srgb,var(--gr) 70%,#1e2633)}
 .kw-g-schnitt{margin-left:auto;font-size:12.5px;font-weight:800;color:color-mix(in srgb,var(--gr) 70%,#1e2633);opacity:.85}
 .kw-g-karte ul{list-style:none;margin:0;padding:4px 10px 12px;display:flex;flex-direction:column;gap:calc(var(--fs,24px) * .16)}
-.kw-g-karte li{display:flex;align-items:center;gap:8px;font:700 var(--fs,24px)/1.2 Andika,Nunito,sans-serif;color:#1e2633;padding:5px 10px;border-radius:11px;background:rgba(255,255,255,.62);cursor:grab;touch-action:none;user-select:none}
+.kw-g-karte li{overflow-wrap:anywhere;display:flex;align-items:center;gap:8px;font:700 var(--fs,24px)/1.2 Andika,Nunito,sans-serif;color:#1e2633;padding:5px 10px;border-radius:11px;background:rgba(255,255,255,.62);cursor:grab;touch-action:none;user-select:none}
 .kw-g-karte li.weg{opacity:.3}
 .kw-g-geist{position:fixed;z-index:90;pointer-events:none;list-style:none;font:700 22px Andika,Nunito,sans-serif;padding:6px 12px;border-radius:10px;background:var(--karte);box-shadow:0 10px 30px rgba(30,38,51,.25);color:var(--tinte)}
 .kw-niv{margin-left:auto;font:800 12px Nunito,sans-serif;font-style:normal;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff}
@@ -644,6 +651,7 @@ html.gs-dunkel .kw-a-karte,html.gs-dunkel .kw-z-karte{box-shadow:0 10px 34px rgb
 .kw-li-kinder table.gitter tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;border-top:1px solid var(--linie)}
 .kw-li-kinder table.gitter td{display:block;border-top:0;padding:6px 4px}
 .kw-li-kinder table.gitter td.name{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding-left:6px}
+.kw-li-kinder table.gitter td.name span{max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}
 .kw-li-kinder table.gitter td.da{padding:6px 6px}
 .kw-li-kinder table.gitter,.kw-li-kinder table.gitter thead,.kw-li-kinder table.gitter thead tr,.kw-li-kinder table.gitter th{border:0;box-shadow:none;background:none}
 @media (max-width:600px){.kw-li-geraet{display:none}}

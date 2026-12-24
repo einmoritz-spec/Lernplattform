@@ -128,7 +128,12 @@ html.gs-dunkel .bo-datum input{color-scheme:dark}
 .bo-stufen button:hover{color:var(--tinte)}
 .bo-stufen button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(30,38,51,.14)}
 .bo-stufen .an .bo-k{color:var(--akzent)}
-.bo-neu-f{display:flex;justify-content:flex-end;gap:8px}
+.bo-neu-f{display:flex;justify-content:flex-end;align-items:center;gap:8px}
+.bo-hinweis{font-size:13.5px;font-weight:800;color:#b23a27}
+.bo-neu-f .bo-hinweis{margin-right:auto}
+.bo-hinweis:empty{display:none}
+html.gs-dunkel .bo-hinweis{color:#f09a89}
+.bo-w.fehlt{border-color:#d64545}
 .bo .pl-knopf:disabled{opacity:.45;cursor:default}
 
 /* Ganze Klasse */

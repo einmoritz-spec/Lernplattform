@@ -66,13 +66,22 @@ function spaetFuer(doc) {
   if (RTL_SPRACHEN.has(doc.s?.sprache)) out.push("NotoAr");
   return out;
 }
+/* Artdaten (Lebensraum, Fotos) vorab per fetch laden: synchrones XHR geht am Service Worker vorbei, offline blieben die Bausteine leer.
+   Ein Fehlschlag wird nicht gemerkt, beim nächsten Öffnen wird wieder geladen. */
+const artDaten = new Map();
+let artP = null;
+const artenLaden = () => artP ||= fetch("daten/arten/tpw.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(j => { for (const a of j.arten) artDaten.set(a.id, a); window.AB?.cacheLeeren?.(); })
+  .catch(e => { artP = null; console.warn("Artdaten", e); });
 let basisDa = null;
 async function schriftenLaden(doc) {
+  const arten = artenLaden();
   const neu = !basisDa;
   basisDa ||= Promise.all(SCHRIFTEN_BASIS.map(f => document.fonts.load(f).catch(() => {})));
   await basisDa;
   await Promise.all(spaetFuer(doc).map(f => schriftSpaet(f)));
   if (neu) messCache.clear();
+  await arten;
 }
 
 /* ---------- Auszeichnung: **fett**  *kursiv*  __unterstrichen__  ==markiert== ---------- */
@@ -1305,6 +1314,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
+return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, artDaten, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
   behalten, anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, zeilenAbstand, dehnExtra, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
