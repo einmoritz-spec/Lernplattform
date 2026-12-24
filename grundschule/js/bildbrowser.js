@@ -199,17 +199,17 @@ function baueBrowser(wurzel, opt) {
   function vorschau(i) {
     const b = z.liste[i]; if (!b) return;
     z.vorschauI = i;
-    const pfad = b.k ? b.k.pfad : [];
+    const pfad = b.k ? b.k.pfad : [], bq = window.AB?.bq, quelle = bq ? bq.text(b.bq || bq.appQuelle(b.src)) : "";   // im Arbeitsblatt-Editor auch die Quelle
     vor.innerHTML = `<div class="bb-v-box">
       <button class="bb-v-pfeil l" data-v="-1" aria-label="Vorheriges"${i ? "" : " disabled"}>${IC.links}</button>
-      <figure><img src="${esc(b.src)}" alt=""><figcaption><b>${esc(b.titel || "")}</b>${pfad.length ? `<span>${pfad.map(x => `<a data-k="${x.id}">${esc(x.name)}</a>`).join(" › ")}${b.ug && b.ug !== b.titel ? ` › ${esc(b.ug)}` : ""}</span>` : ""}</figcaption></figure>
+      <figure><img src="${esc(b.src)}" alt=""><figcaption><b>${esc(b.titel || "")}</b>${pfad.length ? `<span>${pfad.map(x => `<a data-k="${x.id}">${esc(x.name)}</a>`).join(" › ")}${b.ug && b.ug !== b.titel ? ` › ${esc(b.ug)}` : ""}</span>` : ""}${quelle ? `<span>Quelle: ${esc(quelle)}</span>` : ""}</figcaption></figure>
       <button class="bb-v-pfeil r" data-v="1" aria-label="Nächstes"${i < z.liste.length - 1 ? "" : " disabled"}>${IC.pfeil}</button>
       <div class="bb-v-knoepfe">${opt.waehlen ? `<button class="knopf haupt" data-v="nehmen">Einfügen</button>` : ""}${b.k?.link && opt.vorschau ? `<a class="knopf" href="${esc(b.k.link)}">${esc(b.k.name)} öffnen</a>` : ""}<button class="bb-kn" data-v="zu" data-tip="Schließen" aria-label="Schließen">${IC.zu}</button></div>
     </div>`;
     vor.hidden = false;
   }
   const vorschauZu = () => { vor.hidden = true; vor.innerHTML = ""; const f = inhalt.querySelector(`[data-i="${z.vorschauI}"]`); f?.focus({ preventScroll: true }); z.vorschauI = -1; };
-  const nehmen = i => { const b = z.liste[i]; if (!b) return; if (!opt.waehlen) { vorschau(i); return; } merkeZuletzt(b); opt.waehlen({ src: b.src, titel: b.titel }); };
+  const nehmen = i => { const b = z.liste[i]; if (!b) return; if (!opt.waehlen) { vorschau(i); return; } merkeZuletzt(b); opt.waehlen({ src: b.src, titel: b.titel, ...(b.bq ? { bq: b.bq } : {}) }); };
 
   /* ---------- Ereignisse ---------- */
   wurzel.addEventListener("click", async e => {

@@ -240,7 +240,7 @@ function eigBinden() {
     const t = gewaehlt()[0];
     if (a === "luecke") textEinsetzen((v, m, h) => m.trim() ? { text: v + "{" + m + "}" + h, pos: v.length + m.length + 2 } : null);
     else if (a === "spalte") spaltenWahl(e.target.closest("[data-a]"));
-    else if (a === "bildwahl") window.ABEditor?.galerie?.(r => { if (!r?.src || !t) return; merken(); t.src = r.src; alles(); }, true);
+    else if (a === "bildwahl") window.ABEditor?.galerie?.(r => { if (!r?.src || !t) return; merken(); t.src = r.src; if (r.bq) t.bq = r.bq; else delete t.bq; alles(); }, true);
     else if (a === "rfNeu") { merken(); const k = neuerSchluessel(); F.spalten.push({ k, l: "Stimmt", art: "rf" }); if (t) t.sp = k; alles(); inhaltZeichnen(); }
     else if (a === "weg") loeschen();
     else if (a === "vorne" || a === "hinten") { if (!t) return; merken(); F.teile = F.teile.filter(x => x !== t); a === "vorne" ? F.teile.push(t) : F.teile.unshift(t); nurAnsicht(); }

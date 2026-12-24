@@ -37,7 +37,12 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
-     "typ": "bild"
+     "typ": "bild",
+     "bq": {
+      "a": "buch",
+      "t": "BMLEH, Gartenfibel 2025",
+      "s": "60, 61"
+     }
     },
     {
      "zellen": [
