@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Holzgewinnung, Hart- und Weichholz, Sperrholz und andere Holzwerkstoffe, Handelsformen, Holzberufe.
 lehrplan: th26-we-7, th26-we-8, th26-we-9, th10-we-9, th10-we-10, th10-we-11, th10-we-12, pr-nawi-tb1, pr-te-tb2
 bild: werken/baum-brett.svg
-buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89, 19 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1 | wb 38, 20, 39 | dwholz 1 | ubapilz 1 | dwkern 1 | ubathg 1 | dg209044 30 | ubaein 13–14, 14, 11 | dwfurn 1 | dwsperr 1 | dwsplint 1 | ubaspan 1
+buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89, 19 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1 | wb 38, 20, 39 | dwholz 1 | ubapilz 1 | dwkern 1 | ubathg 1 | dg209044 30 | ubaein 13–14, 14, 11 | dwfurn 1 | dwsperr 1 | dwsplint 1 | ubaspan 1 | forstav 1 | holzbmav 1 | tischlav 1–2 | ausbauav 1 | drechsav 1 | bootsbav 1058–1059 | dwdsschr 1
 laender: th
 schlagworte: Holz, Baum, Wald, Förster, Forstwirt, Sägewerk, Brett, Leiste, Vierkantstab, Rundstab, Kantholz, Vollholz, Hartholz, Weichholz, Nadelholz, Laubholz, Sperrholz, Furnier, Spanplatte, Faserplatte, MDF, Jahresringe, Maserung, Ast, Quellen, Schwinden, Tischler, Zimmerer
 ---
@@ -103,6 +103,18 @@ Für den Werkunterricht sind vor allem Schnittholz und Furniersperrholz von Bede
 
 ### Handelsformen
 Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark, 80–300 mm breit), **Bohle** (mindestens 40 mm stark, breiter als doppelt so stark), **Kantholz** (mindestens 60 mm breit, Höhe mindestens so groß wie die Breite) und **Latte** (höchstens 40 mm breit und 80 mm hoch). [[urwfho 1]]
+
+### Berufe rund ums Holz
+| Beruf | Arbeitsgebiet | Ausbildungsdauer |
+|---|---|---|
+| **Forstwirt/in** | Wald: Waldbewirtschaftung, Naturschutz und Landschaftspflege, Ernte und Aufbereitung von Forsterzeugnissen, Forsttechnik | 3 Jahre [[forstav 1]] |
+| **Holzbearbeitungsmechaniker/in** | Holz sortieren und vermessen, Maschinen bedienen, Produktion überwachen, Holz trocknen und lagern; wählbare Schwerpunkte sind Säge-, Hobelwerks-, Leimholz- und Holzwerkstofferzeugnisse | 3 Jahre [[holzbmav 1]] |
+| **Tischler/in** | Erzeugnisse gestalten und konstruieren, Teile aus Holz, Holzwerkstoffen und anderen Werkstoffen herstellen und zusammenbauen, Oberflächen behandeln, montieren und instand halten | 3 Jahre [[tischlav 1–2]] |
+| **Zimmerer/Zimmerin** | Arbeit am Bau: Holzbauteile und Holzkonstruktionen herstellen, einbauen, sanieren und instand halten | 3 Jahre [[ausbauav 1]] |
+| **Drechsler/in** (Fachrichtung Drechseln) | Stücke entwerfen, herstellen und ihre Oberflächen behandeln; die andere Fachrichtung der Ausbildung ist das Elfenbeinschnitzen | 3 Jahre [[drechsav 1]] |
+| **Bootsbauer/in** | Fachrichtung Neu-, Aus- und Umbau (z. B. Rümpfe, Decks, Innenausbauten, Masten) oder Fachrichtung Technik (z. B. Bordelektrik, Antriebsanlagen) | 3½ Jahre [[bootsbav 1058–1059]] |
+
+**Schreiner** und **Tischler** bezeichnen denselben Beruf. Amtlich heißt er in Deutschland und Österreich Tischler, in der Schweiz Schreiner; in der Alltagssprache Süddeutschlands und im mittleren Westdeutschland sagt man meist Schreiner. [[dwdsschr 1]] Die Ausbildungsordnungen grenzen ihn so vom Zimmerer ab: Der Tischler stellt **Erzeugnisse** her [[tischlav 1–2]], der Zimmerer Holzkonstruktionen und Bauteile, und er richtet dafür Baustellen ein. [[ausbauav 1]]
 
 ## Typische Fehler
 - „Einen Baum fällen ist immer schlecht für den Wald.“ Nachhaltig heißt: Es wird nur so viel Holz entnommen, wie nachwächst. [[wf 7]]
