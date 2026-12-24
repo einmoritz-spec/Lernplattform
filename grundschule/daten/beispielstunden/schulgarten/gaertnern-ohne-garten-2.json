@@ -801,8 +801,8 @@
      "anw": "Ein Feigenbaum im 70-Liter-Kübel braucht an einem heißen Tag rund 10 Liter. Wie viele Liter sind das an 5 heißen Tagen?",
      "loesung": "5 · 10 Liter = 50 Liter",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

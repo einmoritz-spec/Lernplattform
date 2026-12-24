@@ -661,8 +661,8 @@
      "anw": "Zähle deine Treppe. Wie viele Zahlen sind es zusammen?",
      "loesung": "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 = 36 Zahlen",
      "niveau": 1,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

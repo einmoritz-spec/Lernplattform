@@ -620,24 +620,24 @@
      "anw": "Lege die Streifen nebeneinander und lies schräg ab: 4 · 36, 3 · 42 und 6 · 34.",
      "loesung": "4 · 36 = 144, 3 · 42 = 126, 6 · 34 = 204",
      "niveau": 1,
-     "z": 2,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Rechne ebenso: 4 · 278, 6 · 507 und 7 · 465.",
      "loesung": "4 · 278 = 1112, 6 · 507 = 3042, 7 · 465 = 3255",
      "niveau": 2,
-     "z": 2,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "23 · 478: Lies die Zeile 2 (Zehner) und die Zeile 3 (Einer) ab. Prüfe mit dem Malkreuz.",
      "loesung": "20 · 478 = 9560, 3 · 478 = 1434, zusammen 10 994",
      "niveau": 3,
-     "z": 3,
-     "lin": "",
+     "z": 6,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

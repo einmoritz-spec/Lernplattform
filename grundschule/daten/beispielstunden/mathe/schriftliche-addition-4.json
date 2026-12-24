@@ -709,8 +709,8 @@
      "anw": "Mit drei Rädern: Was zeigt dein Werk bei 99 + 1 und bei 98 + 5?",
      "loesung": "99 + 1 = 100 und 98 + 5 = 103",
      "niveau": 3,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k7",
      "typ": "aufgabe"
     }
    ]

@@ -671,16 +671,16 @@
      "anw": "Wie viele Kinder mehr haben „Fangen“ als „Klettern“ gewählt?",
      "loesung": "9 − 3 = 6 Kinder",
      "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k7",
      "typ": "aufgabe"
     },
     {
      "anw": "Wie viele Kinder sind es zusammen?",
      "loesung": "9 + 4 + 7 + 3 = 23 Kinder",
      "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k7",
      "typ": "aufgabe"
     },
     {
