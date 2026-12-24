@@ -858,9 +858,12 @@ baustein("ablesen", {
       } else {
         const cx = 20, cy = 24, R = 19; svg += S.kreis(cx, cy, R, { d: .45, fill: "#fff" });
         const ang = t => t / 1000 * 2 * Math.PI, pt = (t, r) => [cx + r * Math.sin(ang(t)), cy - r * Math.cos(ang(t))];
-        for (let t = 0; t < 1000; t += 50) { const a1 = pt(t, R - (t % 250 === 0 ? 4 : 2.2)), a2 = pt(t, R - .6); svg += S.linie(a1[0], a1[1], a2[0], a2[1], { farbe: T, d: t % 250 === 0 ? .4 : .22 }); if (t % 250 === 0) { const q = pt(t, R - 7); svg += txt(q[0], q[1] + 1.1, String(t), { ...o, size: c.size * .55, anchor: "mitte" }); } }
+        for (let t = 0; t < 1000; t += 50) { const a1 = pt(t, R - (t % 250 === 0 ? 4 : 2.2)), a2 = pt(t, R - .6); svg += S.linie(a1[0], a1[1], a2[0], a2[1], { farbe: T, d: t % 250 === 0 ? .4 : .22 }); }
+        if (draw) { const q = pt(v, R - 3); svg += S.linie(cx, cy, q[0], q[1], { farbe: ab ? "#c0392b" : L, d: .6 }); }
+        /* Zahlen über dem Zeiger, mit weißem Grund: bleiben lesbar */
+        for (let t = 0; t < 1000; t += 250) { const q = pt(t, R - 7), zs = c.size * .55, zw = txtBreite(String(t), { ...o, size: zs }) + .8; svg += S.rect(q[0] - zw / 2, q[1] + 1.1 - zs * PT * .85, zw, zs * PT * 1.05, { fill: "#fff", farbe: "none" }) + txt(q[0], q[1] + 1.1, String(t), { ...o, size: zs, anchor: "mitte" }); }
         svg += txt(cx, cy + 9, "g", { ...o, size: c.size * .6, anchor: "mitte", farbe: G }); svg += S.kreis(cx, cy, 1.2, { fill: T, d: 0 });
-        if (draw) { const q = pt(v, R - 3); svg += S.linie(cx, cy, q[0], q[1], { farbe: ab ? "#c0392b" : L, d: .6 }); } H = 46;
+        H = 46;
       }
       svg += ab ? kasten(2, H + 1, 20, bh, v, c, { max: c.size }) + txt(24, H + 1 + bh / 2 + K(c) * .33, unit, o) : txt(2, H + 1 + bh / 2 + K(c) * .33, `${v} ${unit}`, { ...o, b: true });
       return { svg, h: H + bh + 1 };

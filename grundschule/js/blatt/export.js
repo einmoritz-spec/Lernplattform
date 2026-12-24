@@ -70,6 +70,9 @@ AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
       await bilderVorbereiten(el);
       // Richtungszeichen nur für die Anzeige im Browser; die PDF-Ausgabe ordnet Arabisch/Persisch selbst
       for (const t of el.querySelectorAll("text")) if (t.textContent.includes("\u061c")) t.textContent = t.textContent.replace(/\u061c/g, "").replace(/^(.*?)([.!:]+)$/, "$2$1");
+      // Umrisse von Text (fette Grundschrift) verkleinert svg2pdf nicht mit: Strichbreite selbst auf den Maßstab der Gruppe bringen
+      const mass = q => { const m = q.getScreenCTM(); return m ? Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)) : 0; }, seite = mass(el);
+      if (seite) for (const t of el.querySelectorAll("text[stroke-width]")) { const f = mass(t) / seite; if (f && Math.abs(f - 1) > .01) t.setAttribute("stroke-width", +(t.getAttribute("stroke-width") * f).toFixed(3)); }
       const [w, h] = d(i);
       if (i) pdf.addPage([w, h], w > h ? "landscape" : "portrait");
       await pdf.svg(el, { x: 0, y: 0, width: w, height: h });
@@ -130,7 +133,7 @@ function textAuszug(inhalt, w, h) {
   try {
     const wurzel = svg.getScreenCTM()?.inverse(); if (!wurzel) return { svg: inhalt, texte };
     for (const el of [...svg.querySelectorAll("text")]) {
-      if (el.closest("defs, clipPath, mask, pattern, symbol")) continue;
+      if (el.closest("defs, clipPath, mask, pattern, symbol, [data-svgbild]")) continue;   // eingesetzte SVG-Bilder bleiben ganz
       const fam = el.getAttribute("font-family") || "GS"; if (!OBERLAENGE[fam]) continue;   // Bildzeichen bleiben im Bild
       if (el.querySelector("tspan")) continue;                                              // farbige Silben (Lesehilfe) bleiben im Bild
       if (/transparent/.test(el.getAttribute("fill") || "") || el.getAttribute("fill-opacity") === "0") continue;   // unsichtbare Platzhalter (Selbst eintragen)
