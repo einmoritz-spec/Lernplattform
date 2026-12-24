@@ -3,12 +3,12 @@
 
 import { Bruch, kgV } from '../../core/bruch.js';
 import { Zahl } from '../../core/zahl.js';
-import { enthaelt, MPoly, alsPoly, ausPoly, tex, polyTex, zahl, variablenVon, echteVariablen, nennerMitVariable, alsRational, wertBruch, einsetzen, EingabeFehler } from '../../core/symbolik.js';
+import { enthaelt, kinder, MPoly, alsPoly, ausPoly, tex, polyTex, zahl, variablenVon, echteVariablen, nennerMitVariable, alsRational, wertBruch, wertZahl, einsetzen, EingabeFehler } from '../../core/symbolik.js';
 import { zerlege, zerlegungTex, ausMPoly, zuMPoly, kgVZerlegung, teileZerlegung } from '../../core/faktor.js';
 import { schritt as termSchritt } from './vereinfachen.js';
 import { loesePoly, exakt, ordinal } from './polygleichung.js';
 import { stelleUm } from './formel.js';
-import { istTranszendent, loeseTranszendent } from './transzendent.js';
+import { istTranszendent, loeseTranszendent, loeseMitZahlen } from './transzendent.js';
 import { loeseUngleichung } from './ungleichung.js';
 
 export const GRUNDMENGEN = { N: '\\mathbb{N}', Z: '\\mathbb{Z}', Q: '\\mathbb{Q}', R: '\\mathbb{R}' };
@@ -52,7 +52,39 @@ function negativeExponenten(k) {
   return k;
 }
 
+// Zahlen ohne Variable wie √16, |−2|, lg(100) oder sin(π/6) sofort ausrechnen, wenn ein Bruch herauskommt
+const rechenbar = (k) => (k.t === 'fn' || (k.t === 'pow' && (k.wurzel || k.b.t === 'div' || (k.b.t === 'kl' && k.b.a.t === 'div')))) && !echteVariablen(k).length;
+const bruchVon = (w) => { for (let n = 1; n <= 1000; n++) { const z = Math.round(w * n); if (Math.abs(z / n - w) <= 1e-13 * Math.max(1, Math.abs(w))) return new Bruch(z, n); } return null; };
+export function konstantenAusrechnen(k, grad = false) {
+  if (rechenbar(k)) {
+    const w = wertZahl(k, { __grad: grad });
+    const b = Number.isFinite(w) && Math.abs(w) < 1e9 ? bruchVon(w) : null;
+    if (b) return zahl(b);
+  }
+  if (!kinder(k).length) return k;
+  let anders = false;
+  const n = (x) => { const y = konstantenAusrechnen(x, grad); if (y !== x) anders = true; return y; };
+  let neu = k;
+  switch (k.t) {
+    case 'add': neu = { ...k, a: k.a.map((x) => ({ s: x.s, k: n(x.k) })) }; break;
+    case 'mul': neu = { ...k, a: k.a.map(n) }; break;
+    case 'div': neu = { ...k, z: n(k.z), n: n(k.n) }; break;
+    case 'pow': neu = { ...k, a: n(k.a), b: n(k.b) }; break;
+    case 'neg': case 'kl': case 'fn': neu = { ...k, a: n(k.a) }; break;
+    case 'gl': neu = { ...k, l: n(k.l), r: n(k.r) }; break;
+  }
+  return anders ? neu : k;
+}
+
 export function loeseGleichung(baum, opt = {}) {
+  const ausgerechnet = konstantenAusrechnen(baum, opt.winkel === 'grad');
+  if (ausgerechnet !== baum) {
+    const r = loeseGleichung(ausgerechnet, opt);
+    const schritt = { titel: 'Zahlen ausrechnen', zeilen: ['Ausdrücke ohne Variable kann man sofort ausrechnen.'], tex: tex(ausgerechnet) };
+    if (r.schritte?.[0] && ['Gleichung', 'Ungleichung', 'Formel'].includes(r.schritte[0].titel)) r.schritte.splice(0, 1, { ...r.schritte[0], tex: tex(baum) }, schritt);
+    else r.schritte?.unshift({ titel: baum.rel ? 'Ungleichung' : 'Gleichung', tex: tex(baum) }, schritt);
+    return r;
+  }
   const neg = negativeExponenten(baum);
   if (tex(neg) !== tex(baum)) {
     const r = loeseGleichung(neg, opt);
@@ -62,6 +94,8 @@ export function loeseGleichung(baum, opt = {}) {
     return r;
   }
   const vars = echteVariablen(baum);
+  const basis = gesuchteBasis(baum, opt);
+  if (basis) return basis;
   if (baum.rel) return loeseUngleichung(baum, opt);
   if (istTranszendent(baum)) return loeseTranszendent(baum, opt);
   const mitPi = [...variablenVon(baum)].some((v) => v === 'π' || v === 'e');
@@ -69,8 +103,32 @@ export function loeseGleichung(baum, opt = {}) {
     const nach = opt.nach && vars.includes(opt.nach) ? opt.nach : standardZiel(baum);
     return { ...stelleUm(baum, nach), typ: 'formel', merk: 'formel', variable: nach };
   }
+  if (vars.length === 1 && enthaelt(baum, (k) => (k.t === 'fn' || (k.t === 'pow' && k.wurzel)) && !echteVariablen(k).length) && (!alsPoly(baum.l) || !alsPoly(baum.r))) return loeseMitZahlen(baum, vars[0], opt);
   if (nennerMitVariable(baum).length) return bruchgleichung(baum, opt);
   return polynomGleichung(baum, opt);
+}
+
+// log_x(8) = 3: Gesucht ist die Basis → x^3 = 8 mit x > 0 und x ≠ 1
+function gesuchteBasis(baum, opt) {
+  if (baum.rel) return null;
+  const seiten = [[ohneKl(baum.l), baum.r], [ohneKl(baum.r), baum.l]];
+  const treffer = seiten.find(([k, w]) => k.t === 'fn' && k.n === 'log' && k.basis && ohneKl(k.basis).t === 'v' && !echteVariablen(k.a).length && !echteVariablen(w).length);
+  if (!treffer) return null;
+  const [k, w] = treffer;
+  const v = ohneKl(k.basis).n;
+  const c = alsPoly(w), a = alsPoly(k.a);
+  if (!c?.konstant || !a?.konstant || !c.wert.ganz || c.wert.null || Math.abs(c.wert.z) > 12 || a.wert.vz <= 0) return null;
+  const pot = { t: 'pow', a: { t: 'v', n: v }, b: zahl(c.wert.abs()) };
+  const rechts = zahl(c.wert.vz < 0 ? new Bruch(1).div(a.wert) : a.wert);
+  const r = polynomGleichung({ t: 'gl', l: pot, r: rechts }, { grund: opt.grund, ohneKopf: true });
+  const passt = (l) => l.wert > 0 && Math.abs(l.wert - 1) > 1e-12;
+  const drin = (r.loesungen || []).filter(passt);
+  const schritte = [
+    { titel: 'Gleichung', tex: gl(baum.l, baum.r) },
+    { titel: 'Als Potenz schreiben', zeilen: [`\\(\\log_{${v}}(a) = c\\) bedeutet \\(${v}^{c} = a\\). Eine Basis ist immer positiv und nie 1.`], tex: gl(pot, rechts) },
+    ...r.schritte.filter((s) => s.titel !== 'Grundmenge prüfen'),
+  ];
+  return { schritte, typ: 'logarithmusgleichung', merk: 'logarithmus', variable: v, loesungen: drin, art: drin.length ? 'eindeutig' : 'keine', text: drin.length ? 'Eine Lösung' : 'Keine Lösung', tex: drin.length ? `\\mathbb{L} = \\{${drin.map((l) => l.tex).join(';\\ ')}\\}` : '\\mathbb{L} = \\{\\,\\}' };
 }
 
 export function standardZiel(baum) {
@@ -86,7 +144,7 @@ export function polynomGleichung(baum, { grund = 'R', methode = 'passend', ohneK
   const schritte = [];
   let L = baum.l, R = baum.r;
   if (!ohneKopf) schritte.push({ titel: 'Gleichung', tex: gl(L, R) });
-  if (!alsPoly(L) || !alsPoly(R)) throw new EingabeFehler('Steht die Variable im Exponenten, kann der Löser das noch nicht.');
+  if (!alsPoly(L) || !alsPoly(R)) throw new EingabeFehler('Diese Gleichung kann der Löser noch nicht lösen.');
   const vars = [...variablenVon(baum)];
 
   const np = nullprodukt(L, R, methode);
@@ -303,7 +361,7 @@ function bruchgleichung(baum, { grund = 'R', methode = 'passend' } = {}) {
     return { t: 'add', a };
   };
   const L2 = neueSeite(glieder[0]), R2 = neueSeite(glieder[1]);
-  schritte.push({ titel: 'Mit dem Hauptnenner multiplizieren', op: `\\cdot ${hnTex}`, zeilen: ['Jeder Bruch wird mit dem Hauptnenner multipliziert. Sein eigener Nenner kürzt sich weg, übrig bleibt der Rest des Hauptnenners mal Zähler.'], tex: gl(L2, R2) });
+  schritte.push({ titel: 'Mit dem Hauptnenner multiplizieren', op: /^(\d*)[a-z](\^\{\d+\})?$|^\d+$|^\\left.*\\right\)(\^\{\d+\})?$/.test(hnTex) || /\\right\)\\left\(/.test(hnTex) ? `\\cdot ${hnTex}` : `\\cdot \\left(${hnTex}\\right)`, zeilen: ['Jeder Bruch wird mit dem Hauptnenner multipliziert. Sein eigener Nenner kürzt sich weg, übrig bleibt der Rest des Hauptnenners mal Zähler.'], tex: gl(L2, R2) });
   const inner = polynomGleichung({ t: 'gl', l: L2, r: R2 }, { grund: 'R', methode, ohneKopf: true });
   schritte.push(...inner.schritte.filter((s) => s.titel !== 'Grundmenge prüfen'));
   const D = ausgeschlossen.length ? `\\mathbb{R} \\setminus \\{${ausgeschlossen.map((x) => x.tex).join(';\\ ')}\\}` : '\\mathbb{R}';

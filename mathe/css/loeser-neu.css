@@ -1,0 +1,50 @@
+/* Ergänzungen zu „Gleichungen & Terme“ und zum Taschenrechner */
+
+/* „Selbst versuchen“ passt ganz in den Umschalter */
+.rw .lo-modus { align-self: flex-start; }
+.rw .lo-modus button { flex: 1 0 auto; padding-left: 14px; padding-right: 14px; }
+
+/* Finger: Tippflächen mindestens 40 px hoch */
+@media (pointer: coarse) {
+  html .lo .segment button { min-height: 40px; min-width: 40px; }
+  .lo-bib-k button { min-height: 40px; align-items: center; }
+  .lo .rw-chip { min-height: 40px; }
+}
+
+/* Taschenrechner: alles muss ins Fenster passen (Laptop, Tablet quer, kleines Handy) */
+.tr-fenster { max-height: calc(100vh - 12px); overflow-y: auto; scrollbar-width: thin; }
+@media (max-height: 860px) and (min-width: 701px) {
+  .tr-anzeige { min-height: 104px; }
+  .tr-zelle > i { height: 12px; line-height: 12px; }
+  .tr-taste { height: 33px; }
+  .tr-zahlen .tr-taste { height: 40px; }
+}
+@media (max-width: 700px) {
+  .tr-fenster { max-height: 98vh; }
+  .tr-kopf { position: sticky; top: -6px; z-index: 3; background: #f1f5f9; }
+}
+@media (max-width: 700px) and (min-height: 800px) {
+  .tr-taste { height: 40px; }
+  .tr-zahlen .tr-taste { height: 46px; }
+}
+@media (max-width: 700px) and (max-height: 700px) {
+  .tr-anzeige { min-height: 88px; padding: 4px 12px 6px; }
+  .tr-formel { min-height: 34px; padding: 2px 0; font-size: 17px; }
+  .tr-ergebnis { min-height: 36px; }
+  .tr-haupt { font-size: 22px; }
+  .tr-fn { margin-top: 4px; row-gap: 0; }
+  .tr-zelle > i { height: 11px; line-height: 11px; font-size: 9px; }
+  .tr-zahlen { margin-top: 5px; padding-top: 4px; row-gap: 2px; }
+  .tr-taste { height: 28px; }
+  .tr-zahlen .tr-taste { height: 34px; }
+}
+/* Mit dem Finger: Knöpfe oben groß genug treffen */
+@media (pointer: coarse) {
+  .tr-ikon, .tr-titel { min-width: 40px; min-height: 40px; }
+  .tr-kopf { padding-bottom: 2px; }
+  .tr-status .chip { position: relative; }
+  .tr-status .chip::after { content: ''; position: absolute; inset: -12px -3px; }
+  .tr-vl-kopf button { min-height: 40px; min-width: 56px; }
+  .tr-vl-eintrag button { min-height: 40px; }
+  .tr-vars button { flex: 1; min-width: 30px; height: 40px; }
+}

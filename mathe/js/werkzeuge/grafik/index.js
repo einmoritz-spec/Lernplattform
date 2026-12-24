@@ -6,9 +6,9 @@ import { zufallsMenue } from '../../ui/zufallsmenue.js';
 import { icon } from '../../ui/icons.js';
 import { formel } from '../../ui/formel.js';
 import { feld } from '../../ui/eingabe.js';
-import { einlesen, tex } from '../../core/ausdruck.js';
-import { Kurve, schnittpunkte, parameterVon } from '../../core/kurve.js';
-import { leer, neueFunktion, neueId, NAMEN_P, alsLink, ausLink, ergaenzen } from './zustand.js';
+import { einlesenFunktion, istStueckweise, kurveAus, funktionTex, parameterVonFunktion, schnittpunkte } from '../../core/stueckweise.js';
+import { listenSchalter, hinweisLeiste } from './liste.js';
+import { leer, neueFunktion, neueId, NAMEN_F, NAMEN_P, alsLink, ausLink, ergaenzen } from './zustand.js';
 
 const WERKZEUGE = [
   { id: 'bewegen', icon: 'hand', tip: 'Bewegen' },
@@ -23,6 +23,7 @@ const WERKZEUGE = [
   { id: 'radierer', icon: 'eraser', tip: 'Radierer' },
 ];
 const HINWEIS = {
+  punkt: 'Tippe, um einen Punkt zu setzen', stift: 'Zeichne mit dem Finger oder der Maus', radierer: 'Wische über Striche',
   ns: 'Graph anklicken', ex: 'Graph anklicken', wp: 'Graph anklicken', tangente: 'Auf den Graphen tippen und ziehen',
   flaeche: 'Graph anklicken', schnitt: 'Ersten Graphen anklicken', schnitt2: 'Zweiten Graphen anklicken',
 };
@@ -31,9 +32,14 @@ const tief = (n) => String(n).split('').map((d) => TIEF[d]).join('');
 const nameMitIndex = (b, i, n) => (n > 1 ? `${b}${tief(i + 1)}` : b);
 const texIndex = (b, i, n) => (n > 1 ? `${b}_{${i + 1}}` : b);
 const runden = (v, s = 0.5) => Math.round(v / s) * s;
+const MAX_PUNKTE = 12;                       // so viele Merkmale werden höchstens aufgelistet
+// „y = …“ oder „f(x) = …“ vor dem Term darf man mitschreiben
+const ohneKopf = (t) => t.replace(/^\s*(?:y|[a-zA-Z]\s*\(\s*x\s*\))\s*=/, '');
 
 export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
-  let z = ausLink(location.hash) || (speicher.grafikZustand ? ergaenzen(speicher.grafikZustand) : leer());
+  const ausgeteilt = ausLink(location.hash);
+  const eigener = speicher.grafikZustand ? JSON.parse(JSON.stringify(speicher.grafikZustand)) : null;
+  let z = ausgeteilt || (speicher.grafikZustand ? ergaenzen(speicher.grafikZustand) : leer());
   let werkzeug = 'bewegen';
   let schnittWahl = null;
   let kurven = new Map();          // id → { kurve } | { fehler }
@@ -47,7 +53,7 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
         <button class="symbol" data-g="neu" data-tip="Alles leeren" aria-label="Leeren">${icon('reset')}</button>
       </div>
       <div class="g-funktionen"></div>
-      <div class="g-plus-zeile"><button class="knopf leise g-plus" data-g="plus">${icon('plus')}<span>Funktion</span></button><button class="knopf leise g-plus" data-g="zufall" data-tip="Zufällige Funktion einer Kategorie">${icon('zufall')}<span>Zufall</span></button></div>
+      <div class="g-plus-zeile"><button class="knopf leise g-plus" data-g="plus">${icon('plus')}<span>Funktion</span></button><button class="knopf leise g-plus" data-g="zufall" data-tip="Zufällige Funktion einer Kategorie">${icon('zufall')}<span>Zufall</span></button><button class="knopf leise g-plus" data-g="stueck" data-tip="Verschiedene Terme für verschiedene Abschnitte der x-Achse">${icon('stueck')}<span>Abschnitte</span></button></div>
       <div class="g-parameter"></div>
       <div class="g-objekte"></div>
       <div class="g-tabelle" hidden></div>
@@ -67,8 +73,9 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
     for (const f of z.funktionen) {
       if (!f.term.trim()) continue;
       try {
-        const baum = einlesen(f.term);
-        kurven.set(f.id, { kurve: new Kurve(baum, werte), baum });
+        const baum = einlesenFunktion(ohneKopf(f.term));
+        if (parameterVonFunktion(baum).has('y')) throw new Error('Hier gibt es nur x. Ein y kannst du nicht verwenden.');
+        kurven.set(f.id, { kurve: kurveAus(baum, werte), baum });
       } catch (e) { kurven.set(f.id, { fehler: e.message }); }
     }
   }
@@ -78,15 +85,21 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   // ---------- Zeichnen ----------
   const ansicht = () => g.view;
   const merkmale = (f) => {
-    const k = kurveVon(f.id), b = ansicht();
-    const ber = { xMin: b.xMin, xMax: b.xMax };
+    const b = ansicht();
     const imBild = (p) => p.x >= b.xMin - 1e-9 && p.x <= b.xMax + 1e-9;
     return {
-      ns: f.ns ? k.nullstellen(ber) : [],
-      ex: f.ex ? k.extrema(ber) : [],
-      wp: f.wp ? k.wendepunkte(ber) : [],
+      ns: f.ns ? merk(f.id, 'nullstellen') : [],
+      ex: f.ex ? merk(f.id, 'extrema') : [],
+      wp: f.wp ? merk(f.id, 'wendepunkte') : [],
       imBild,
     };
+  };
+  const merk = (id, art) => {
+    const k = kurveVon(id), b = ansicht();
+    const schluessel = k.ganz ? art : `${art} ${b.xMin} ${b.xMax}`;
+    k.merker ||= new Map();
+    if (!k.merker.has(schluessel)) { if (k.merker.size > 40) k.merker.clear(); k.merker.set(schluessel, k[art]({ xMin: b.xMin, xMax: b.xMax })); }
+    return k.merker.get(schluessel);
   };
 
   function zeichneVorher(p) {
@@ -132,12 +145,19 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
       const f = z.funktionen.find((x) => x.id === t.f), k = kurveVon(t.f);
       if (!f || !k || !f.an) continue;
       const g1 = t.art === 'normale' ? k.normale(t.x0) : k.tangente(t.x0);
+      if (g1.fehlt) continue;
       linie(p, g1.m, g1.n, '#7c3aed', g1.senkrecht ? t.x0 : null);
     }
     p.strokes(z.striche, '#1e293b', 3);
   }
 
   function zeichneOben(p) {
+    // Ränder der Abschnitte: gefüllt = gehört dazu, offen = gehört nicht dazu
+    for (const f of sichtbar()) for (const q of kurveVon(f.id).raender?.() || []) {
+      const { ctx } = p;
+      ctx.save(); ctx.beginPath(); ctx.arc(p.px(q.x), p.py(q.y), 4.5, 0, Math.PI * 2);
+      ctx.fillStyle = q.voll ? f.farbe : '#fff'; ctx.fill(); ctx.strokeStyle = f.farbe; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
+    }
     for (const f of sichtbar()) {
       const m = merkmale(f);
       const marke = (liste, buchst, farbe) => {
@@ -148,6 +168,7 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
           const b = buchst === 'EX' ? q.art[0] : buchst === 'WP' && q.art === 'SP' ? 'SP' : buchst;
           const gleiche = nb.filter((r) => (buchst === 'EX' ? r.art === q.art : true));
           const idx = gleiche.indexOf(q);
+          if (nb.length > MAX_PUNKTE) return;   // sonst nur Punkte, keine Namen
           p.label(nameMitIndex(b, idx, gleiche.length), q.x, q.y, farbe, { align: 'left', base: 'bottom', dx: 7, dy: -5 });
         });
       };
@@ -165,7 +186,7 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
       alle.push(...schnittpunkte(k1, k2, ansicht()));
     }
     const sb = alle.filter((q) => q.x >= ansicht().xMin && q.x <= ansicht().xMax);
-    for (const q of sb) { p.point(q.x, q.y, '#0f172a', 5); p.label(nameMitIndex('S', si++, sb.length), q.x, q.y, '#0f172a', { align: 'left', base: 'bottom', dx: 7, dy: -5 }); }
+    for (const q of sb) { p.point(q.x, q.y, '#0f172a', 5); if (sb.length <= MAX_PUNKTE) p.label(nameMitIndex('S', si++, sb.length), q.x, q.y, '#0f172a', { align: 'left', base: 'bottom', dx: 7, dy: -5 }); }
     // Tangentenpunkte
     for (const t of z.tangenten) {
       const k = kurveVon(t.f); if (!k) continue;
@@ -201,12 +222,22 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
     let best = null;
     for (const f of sichtbar()) {
       const k = kurveVon(f.id);
-      for (let dx = -6; dx <= 6; dx += 2) {
+      let alt = null;
+      for (let dx = -max; dx <= max; dx++) {
         const x = g.ebene.toMath(q.x + dx, q.y).x;
         const y = k.f(x);
-        if (!Number.isFinite(y)) continue;
-        const d = Math.hypot(dx, g.ebene.py(y) - q.y);
-        if (d < max && (!best || d < best.d)) best = { f, k, d, x };
+        if (!Number.isFinite(y)) { alt = null; continue; }
+        const neu = { x: q.x + dx, y: g.ebene.py(y) };
+        // Abstand zum Teilstück, damit auch steile Graphen getroffen werden
+        let px = neu.x, py = neu.y;
+        if (alt && Math.abs(neu.y - alt.y) < 200) {
+          const vx = neu.x - alt.x, vy = neu.y - alt.y;
+          const t = Math.max(0, Math.min(1, ((q.x - alt.x) * vx + (q.y - alt.y) * vy) / (vx * vx + vy * vy)));
+          px = alt.x + t * vx; py = alt.y + t * vy;
+        }
+        alt = neu;
+        const d = Math.hypot(px - q.x, py - q.y);
+        if (d < max && (!best || d < best.d)) best = { f, k, d, x: g.ebene.toMath(px, q.y).x };
       }
     }
     if (!best && sichtbar().length === 1 && ['ns', 'ex', 'wp', 'flaeche'].includes(werkzeug)) {
@@ -216,7 +247,24 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
     return best;
   }
 
-  const nahe = (q, x, y, r = 14) => Math.hypot(g.ebene.px(x) - q.x, g.ebene.py(y) - q.y) < r;
+  const nahe = (q, x, y, r = 18) => Math.hypot(g.ebene.px(x) - q.x, g.ebene.py(y) - q.y) < r;
+  // bereits gesetzten Griff unter dem Finger finden
+  function griff(q, art) {
+    if (!art || art === 'punkt') for (const pt of z.punkte) {
+      const k = pt.auf && kurveVon(pt.auf);
+      if (nahe(q, pt.x, k ? k.f(pt.x) : pt.y)) return { art: 'punkt', pt };
+    }
+    if (!art || art === 'tangente') for (const t of z.tangenten) { const k = kurveVon(t.f); if (k && nahe(q, t.x0, k.f(t.x0))) return { art: 'tangente', t }; }
+    if (!art || art === 'flaeche') for (const fl of z.flaechen) for (const s of ['a', 'b']) if (nahe(q, fl[s], 0)) return { art: 'grenze', fl, s };
+    return null;
+  }
+  // Grenze in den Bereich schieben, in dem f definiert ist
+  function imDefinitionsbereich(k, rand, innen) {
+    if (Number.isFinite(k.f(rand))) return rand;
+    let lo = rand, hi = innen;
+    for (let i = 0; i < 40; i++) { const mitte = (lo + hi) / 2; if (Number.isFinite(k.f(mitte))) hi = mitte; else lo = mitte; }
+    return +(hi + (innen > rand ? 1e-6 : -1e-6)).toFixed(6);
+  }
 
   // Rasten: Raster (½) und Merkmale der Kurve
   function rasteX(qx, k) {
@@ -235,32 +283,29 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   const zeiger = {
     down(q) {
       const m = g.ebene.toMath(q.x, q.y);
-      if (werkzeug === 'bewegen') {
-        for (const pt of z.punkte) {
-          const k = pt.auf && kurveVon(pt.auf);
-          if (nahe(q, pt.x, k ? k.f(pt.x) : pt.y)) { zug = { art: 'punkt', pt }; return true; }
-        }
-        for (const t of z.tangenten) { const k = kurveVon(t.f); if (k && nahe(q, t.x0, k.f(t.x0))) { zug = { art: 'tangente', t }; return true; } }
-        for (const fl of z.flaechen) for (const s of ['a', 'b']) if (nahe(q, fl[s], 0)) { zug = { art: 'grenze', fl, s }; return true; }
-        return false;
-      }
+      if (werkzeug === 'bewegen') { zug = griff(q); return !!zug; }
       if (werkzeug === 'punkt') {
+        if ((zug = griff(q, 'punkt'))) return true;
         const t = naechsteKurve(q, 12);
         const pt = { id: neueId(), name: freierName(), x: t ? rasteX(q.x, t.k) : rasteFrei(m.x, q.x, 'x'), y: t ? 0 : rasteFrei(m.y, q.y, 'y'), auf: t ? t.f.id : null };
         z.punkte.push(pt);
-        zug = { art: 'punkt', pt };
+        zug = { art: 'punkt', pt, zurueck: () => { z.punkte = z.punkte.filter((o) => o !== pt); } };
         aendern();
         return true;
       }
       if (['ns', 'ex', 'wp'].includes(werkzeug)) {
         const t = naechsteKurve(q);
-        if (t) { t.f[werkzeug] = !t.f[werkzeug]; aendern(true); }
+        if (!t) return false;                 // daneben: Bild verschieben
+        const art = werkzeug;
+        t.f[art] = !t.f[art];
+        zug = { art: 'schalter', zurueck: () => { t.f[art] = !t.f[art]; } };
+        aendern(true);
         return true;
       }
       if (werkzeug === 'schnitt') {
         const t = naechsteKurve(q);
-        if (!t) return true;
-        if (!schnittWahl) { schnittWahl = t.f.id; hinweis(HINWEIS.schnitt2); }
+        if (!t) return false;
+        if (!schnittWahl) { schnittWahl = t.f.id; hinweis(HINWEIS.schnitt2); g.neu(); }
         else if (schnittWahl !== t.f.id) {
           if (!z.schnitte.some((s) => (s.f === schnittWahl && s.g === t.f.id) || (s.g === schnittWahl && s.f === t.f.id))) z.schnitte.push({ f: schnittWahl, g: t.f.id });
           schnittWahl = null; hinweis(HINWEIS.schnitt);
@@ -269,29 +314,36 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
         return true;
       }
       if (werkzeug === 'tangente') {
+        if ((zug = griff(q, 'tangente'))) return true;
         const t = naechsteKurve(q);
-        if (!t) return true;
+        if (!t) return false;
         const tg = { id: neueId(), f: t.f.id, x0: rasteX(q.x, null), art: 'tangente' };
         z.tangenten.push(tg);
-        zug = { art: 'tangente', t: tg };
+        zug = { art: 'tangente', t: tg, zurueck: () => { z.tangenten = z.tangenten.filter((o) => o !== tg); } };
         aendern(true);
         return true;
       }
       if (werkzeug === 'flaeche') {
+        if ((zug = griff(q, 'flaeche'))) return true;
         const t = naechsteKurve(q);
-        if (!t) return true;
+        if (!t) return false;
         // zwischen den benachbarten Nullstellen, sonst ±1
-        const ns = t.k.nullstellen(ansicht()).map((p) => p.x);
+        const ns = merk(t.f.id, 'nullstellen').map((p) => p.x);
         const links = ns.filter((x) => x <= t.x).pop(), rechts = ns.find((x) => x > t.x);
-        const a = links ?? runden(t.x) - 1, b = rechts ?? runden(t.x) + 1;
-        z.flaechen.push({ id: neueId(), f: t.f.id, a: +a.toFixed(6), b: +b.toFixed(6) });
-        aendern(true);
+        let a = links ?? runden(t.x) - 1, b = rechts ?? runden(t.x) + 1;
+        a = imDefinitionsbereich(t.k, a, t.x); b = imDefinitionsbereich(t.k, b, t.x);
+        const fl = { id: neueId(), f: t.f.id, a: +a.toFixed(6), b: +b.toFixed(6) };
+        if (!z.flaechen.some((o) => o.f === fl.f && o.a === fl.a && o.b === fl.b)) {
+          z.flaechen.push(fl);
+          zug = { art: 'schalter', zurueck: () => { z.flaechen = z.flaechen.filter((o) => o !== fl); } };
+          aendern(true);
+        }
         return true;
       }
       if (werkzeug === 'stift') {
         const s = [m];
         z.striche.push(s);
-        zug = { art: 'strich', s };
+        zug = { art: 'strich', s, zurueck: () => { z.striche = z.striche.filter((o) => o !== s); } };
         return true;
       }
       if (werkzeug === 'radierer') { radiere(q); zug = { art: 'radieren' }; return true; }
@@ -315,7 +367,8 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
       listeErgebnisse();
     },
     up() { if (zug) { zug = null; speichern(); } },
-    abbruch() { if (zug?.art === 'strich') z.striche.pop(); zug = null; },
+    // zweiter Finger: es war Zoomen, also das eben Angelegte wieder wegnehmen
+    abbruch() { if (zug?.zurueck) { zug.zurueck(); aendern(true); } zug = null; },
     hover(q) {
       const c = g.canvas;
       if (werkzeug === 'bewegen') {
@@ -340,11 +393,21 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   }
   function radiere(q) {
     const vorher = z.striche.length;
-    z.striche = z.striche.filter((s) => !s.some((p) => Math.hypot(g.ebene.px(p.x) - q.x, g.ebene.py(p.y) - q.y) < 14));
+    const nah = (a, b) => {
+      const ax = g.ebene.px(a.x), ay = g.ebene.py(a.y), vx = g.ebene.px(b.x) - ax, vy = g.ebene.py(b.y) - ay;
+      const t = Math.max(0, Math.min(1, ((q.x - ax) * vx + (q.y - ay) * vy) / (vx * vx + vy * vy || 1)));
+      return Math.hypot(ax + t * vx - q.x, ay + t * vy - q.y) < 14;
+    };
+    z.striche = z.striche.filter((s) => !s.some((p, i) => nah(p, s[i + 1] || p)));
     if (z.striche.length !== vorher) g.neu();
   }
 
   const g = new Grafik($('.g-flaeche'), { zeiger, extra: { vorher: zeichneVorher, nachher: zeichneNachher, oben: zeichneOben } });
+  const ansichtMerken = () => { if (z.sicht) g.kam = { ...z.sicht }; else g.kam = { cx: 0, cy: 0, zoom: 1 }; };
+  ansichtMerken();
+  g.beiAnsicht = () => { z.sicht = { cx: +g.kam.cx.toFixed(3), cy: +g.kam.cy.toFixed(3), zoom: +g.kam.zoom.toFixed(4) }; speichern(); };
+  listenSchalter($('.werkzeug'), $('.werkzeug-liste'));
+  const leiste = hinweisLeiste($('.werkzeug-liste'));
 
   // ---------- Liste ----------
   function baueFunktionen() {
@@ -361,10 +424,13 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
         <div class="g-f-chips">
           ${[['ns', 'Nullstellen'], ['ex', 'Extrema'], ['wp', 'Wendepunkte'], ['abl', `${f.name}′`]].map(([k, t]) => `<button class="g-chip${f[k] ? ' an' : ''}" data-a="${k}">${t}</button>`).join('')}
         </div>
+        <div class="g-f-stueck"></div>
         <div class="g-f-erg"></div>
         <div class="g-f-fehler"></div>`;
       zeile.querySelector('.g-f-feld').append(fe);
-      fe.querySelector('input').addEventListener('input', (e) => { f.term = e.target.value; aendern(true, false); });
+      const tasten = () => { const i = fe.querySelector('input'); if (istStueckweise(f.term)) i.dataset.tastaturExtra = 'für ; < > ≤ ≥ ␣'; else delete i.dataset.tastaturExtra; };
+      tasten();
+      fe.querySelector('input').addEventListener('input', (e) => { f.term = e.target.value; tasten(); aendern(true, false); });
       zeile.addEventListener('click', (e) => {
         const a = e.target.closest('[data-a]')?.dataset.a;
         if (!a) return;
@@ -383,7 +449,7 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
 
   function baueParameter() {
     const genutzt = new Set();
-    for (const f of z.funktionen) { try { parameterVon(einlesen(f.term)).forEach((p) => genutzt.add(p)); } catch { /* Tippfehler */ } }
+    for (const f of z.funktionen) { try { parameterVonFunktion(einlesenFunktion(ohneKopf(f.term))).forEach((p) => { if (p !== 'x' && p !== 'y') genutzt.add(p); }); } catch { /* Tippfehler */ } }
     for (const p of genutzt) z.parameter[p] ||= { wert: 1, min: -5, max: 5, schritt: 0.1 };
     const box = $('.g-parameter');
     const vorhanden = [...box.querySelectorAll('[data-p]')].map((e) => e.dataset.p).join();
@@ -401,10 +467,11 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
     box.querySelectorAll('.regler').forEach((el) => {
       const p = el.dataset.p, r = z.parameter[p];
       const range = el.querySelector('[type=range]'), wert = el.querySelector('.regler-wert');
-      range.addEventListener('input', () => { r.wert = +range.value; wert.value = String(r.wert).replace('.', ','); aendern(false); });
+      range.addEventListener('input', () => { stopp(); r.wert = +range.value; wert.value = String(r.wert).replace('.', ','); aendern(false); });
       wert.addEventListener('change', () => {
-        const v = parseFloat(wert.value.replace(',', '.'));
-        if (!Number.isFinite(v)) return;
+        stopp();
+        const v = Number(wert.value.trim().replace(',', '.').replace('−', '-') || NaN);
+        if (!Number.isFinite(v) || Math.abs(v) > 1e6) { wert.value = String(r.wert).replace('.', ','); flash('Gib eine Zahl ein.'); return; }
         r.wert = v;
         if (v < r.min) { r.min = Math.floor(v); range.min = r.min; }
         if (v > r.max) { r.max = Math.ceil(v); range.max = r.max; }
@@ -415,47 +482,71 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
     });
   }
 
+  function stopp() {
+    if (!animation) return;
+    cancelAnimationFrame(animation.id); clearTimeout(animation.timer);
+    animation = null;
+    huelle.querySelectorAll('.regler-play').forEach((b) => { b.innerHTML = icon('play'); });
+    speichern();
+  }
+
   function spielen(p, knopf) {
-    if (animation?.p === p) { cancelAnimationFrame(animation.id); animation = null; knopf.innerHTML = icon('play'); return; }
-    if (animation) { cancelAnimationFrame(animation.id); huelle.querySelectorAll('.regler-play').forEach((b) => { b.innerHTML = icon('play'); }); }
+    const war = animation?.p;
+    stopp();
+    if (war === p) return;
     knopf.innerHTML = icon('pause');
     const r = z.parameter[p];
-    let richtung = 1;
+    let richtung = r.wert >= r.max ? -1 : 1;
     const el = huelle.querySelector(`[data-p="${p}"]`);
+    const lauf = animation = { p, id: 0, timer: 0 };
     const schritt = () => {
+      if (animation !== lauf) return;
+      if (!el.isConnected) { stopp(); return; }
       r.wert = +(r.wert + richtung * r.schritt).toFixed(4);
       if (r.wert >= r.max || r.wert <= r.min) { richtung *= -1; r.wert = Math.max(r.min, Math.min(r.max, r.wert)); }
       el.querySelector('[type=range]').value = r.wert;
       el.querySelector('.regler-wert').value = String(r.wert).replace('.', ',');
       berechne(); g.setze({ funktionen: sichtbar().map((f) => ({ f: kurveVon(f.id).f, farbe: f.farbe })) });
-      animation = { p, id: requestAnimationFrame(() => setTimeout(schritt, 40)) };
+      lauf.id = requestAnimationFrame(() => { lauf.timer = setTimeout(schritt, 40); });
     };
     schritt();
   }
 
-  let letzteErg = '';
+  // Liegt f in einem ganzen Abschnitt auf der x-Achse? (z. B. 0 oder |x| − x)
+  function nullAufStueck(k) {
+    const b = ansicht();
+    let n = 0;
+    for (let i = 0; i <= 60; i++) if (k.f(b.xMin + ((b.xMax - b.xMin) * i) / 60) === 0) n++;
+    return n > 5;
+  }
+
   function listeErgebnisse() {
-    const html = [];
     for (const f of z.funktionen) {
       const zeile = huelle.querySelector(`.g-f[data-id="${f.id}"]`);
       if (!zeile) continue;
       const e = kurven.get(f.id);
       zeile.classList.toggle('fehler', !!e?.fehler);
       zeile.querySelector('.g-f-fehler').textContent = e?.fehler || '';
+      const st = zeile.querySelector('.g-f-stueck'), stTex = e?.baum?.t === 'stueck' && f.an ? `${f.name}(x) = ${funktionTex(e.baum)}` : '';
+      if ((st.dataset.s || '') !== stTex) { st.innerHTML = stTex ? formel(stTex) : ''; st.dataset.s = stTex; }
       const box = zeile.querySelector('.g-f-erg');
       if (!e?.kurve || !f.an) { if (box.innerHTML) box.innerHTML = ''; continue; }
       const m = merkmale(f);
       const zeilen = [];
       const pkt = (n, q) => `${n}\\left(${q.xTex} \\mid ${q.yTex}\\right)`;
-      if (f.ns) zeilen.push(m.ns.length ? m.ns.map((q, i) => pkt(texIndex('N', i, m.ns.length), q)) : ['\\text{keine Nullstellen}']);
+      const kurz = (l) => (l.length > MAX_PUNKTE ? [...l.slice(0, MAX_PUNKTE), `\\text{und ${l.length - MAX_PUNKTE} weitere}`] : l);
+      if (f.ns) zeilen.push(m.ns.length ? kurz(m.ns.map((q, i) => pkt(texIndex('N', i, m.ns.length), q))) : [nullAufStueck(e.kurve) ? '\\text{ganze Stücke liegen auf der x-Achse}' : '\\text{keine Nullstellen}']);
       if (f.ex) {
         const hp = m.ex.filter((q) => q.art === 'HP'), tp = m.ex.filter((q) => q.art === 'TP');
-        zeilen.push(m.ex.length ? [...hp.map((q, i) => pkt(texIndex('H', i, hp.length), q)), ...tp.map((q, i) => pkt(texIndex('T', i, tp.length), q))] : ['\\text{keine Extrempunkte}']);
+        zeilen.push(m.ex.length ? kurz([...hp.map((q, i) => pkt(texIndex('H', i, hp.length), q)), ...tp.map((q, i) => pkt(texIndex('T', i, tp.length), q))]) : ['\\text{keine Extrempunkte}']);
       }
-      if (f.wp) zeilen.push(m.wp.length ? m.wp.map((q, i) => pkt(q.art === 'SP' ? 'SP' : texIndex('W', i, m.wp.length), q)) : ['\\text{keine Wendepunkte}']);
-      if (f.abl && e.kurve.poly) zeilen.push([`${f.name}'(x) = ${e.kurve.poly.ableitung().tex()}`]);
+      if (f.wp) zeilen.push(m.wp.length ? kurz(m.wp.map((q, i) => pkt(q.art === 'SP' ? 'SP' : texIndex('W', i, m.wp.length), q))) : ['\\text{keine Wendepunkte}']);
+      const abl = f.abl && (e.kurve.poly ? e.kurve.poly.ableitung().tex() : e.kurve.ableitungTex?.());
+      if (abl) zeilen.push([`${f.name}'(x) = ${abl}`]);
+      if (f.abl && !abl) zeilen.push([`\\text{${f.name}′ ist gestrichelt gezeichnet}`]);
+      // bei nicht ganzrationalen Funktionen wird nur im Bild gesucht
+      if (!e.kurve.ganz && (f.ns || f.ex || f.wp)) zeilen.push(['\\text{gesucht im sichtbaren Bereich}']);
       const neu = zeilen.map((z1) => `<div class="g-pkte">${z1.map((t) => `<span>${formel(t)}</span>`).join('')}</div>`).join('');
-      html.push(neu);
       if (box.dataset.s !== neu) { box.innerHTML = neu; box.dataset.s = neu; }
     }
     // Objekte
@@ -469,7 +560,7 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
     z.tangenten.forEach((t, i) => {
       const k = kurveVon(t.f); if (!k) return;
       const gl = t.art === 'normale' ? k.normale(t.x0) : k.tangente(t.x0);
-      ob.push({ id: t.id, art: 'tangenten', tex: `${t.art === 'normale' ? 'n' : 't'}_{${fName(t.f)}}\\colon\\; ${gl.tex}`, extra: `<button class="g-chip${t.art === 'normale' ? ' an' : ''}" data-normale="${t.id}">Normale</button>` });
+      ob.push({ id: t.id, art: 'tangenten', tex: `${t.art === 'normale' ? 'n' : 't'}_{${fName(t.f)}}\\colon\\; ${gl.tex}${gl.fehlt ? '' : `\\quad (x_0 = ${zahl(t.x0)})`}`, extra: `<button class="g-chip${t.art === 'normale' ? ' an' : ''}" data-normale="${t.id}">Normale</button>` });
     });
     z.flaechen.forEach((fl) => {
       const k = kurveVon(fl.f); if (!k) return;
@@ -477,7 +568,10 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
       const I = k.integral(a, b);
       // Flächeninhalt zwischen Graph und x-Achse (Beträge), wenn er vom Integral abweicht
       let A = 0, neg = false; const N = 2000, h = (b - a) / N;
-      for (let i = 0; i < N; i++) { const y = k.f(a + (i + 0.5) * h); if (Number.isFinite(y)) { A += Math.abs(y) * h; if (y < -1e-12) neg = true; } }
+      let pos = false;
+      for (let i = 0; i < N; i++) { const y = k.f(a + (i + 0.5) * h); if (Number.isFinite(y)) { A += Math.abs(y) * h; if (y < -1e-12) neg = true; if (y > 1e-12) pos = true; } }
+      if (I.fehlt) { ob.push({ id: fl.id, art: 'flaechen', tex: `\\text{Kein Integral: ${fName(fl.f)} hat hier eine Lücke.}` }); return; }
+      neg = neg && (pos || A > 0);
       ob.push({ id: fl.id, art: 'flaechen', tex: `\\int_{${zahl(a)}}^{${zahl(b)}} ${fName(fl.f)}(x)\\,\\mathrm{d}x ${I.tex.startsWith('\\approx') ? '' : '= '}${I.tex}${neg ? `\\qquad A \\approx ${zahl(+A.toFixed(3))}` : ''}` });
     });
     z.schnitte.forEach((s, i) => {
@@ -492,7 +586,6 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
     if (!ziel) return;
     if (ziel.dataset.s !== obHtml) { ziel.innerHTML = obHtml; ziel.dataset.s = obHtml; }
     if (!$('.g-tabelle').hidden) tabelle();
-    letzteErg = html.join('');
   }
 
   const zahl = (v) => {
@@ -515,23 +608,21 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   let tStart = -3, tSchritt = 1;
   function tabelle() {
     const box = $('.g-tabelle');
+    if (!box.firstChild) box.innerHTML = `<div class="t-einst"><label>Start <input data-t="start" value="${String(tStart).replace('.', ',')}" inputmode="decimal"></label><label>Schritt <input data-t="schritt" value="${String(tSchritt).replace('.', ',')}" inputmode="decimal"></label></div><div class="t-werte"></div>`;
     const fs = sichtbar();
-    const kopf = `<div class="t-einst"><label>Start <input data-t="start" value="${String(tStart).replace('.', ',')}" inputmode="decimal"></label><label>Schritt <input data-t="schritt" value="${String(tSchritt).replace('.', ',')}" inputmode="decimal"></label></div>`;
     const zeilen = Array.from({ length: 11 }, (_, i) => +(tStart + i * tSchritt).toFixed(6));
-    const t = `<table><thead><tr><th>${formel('x')}</th>${fs.map((f) => `<th style="color:${f.farbe}">${formel(`${f.name}(x)`)}</th>`).join('')}</tr></thead>
+    const neu = `<table><thead><tr><th>${formel('x')}</th>${fs.map((f) => `<th style="color:${f.farbe}">${formel(`${f.name}(x)`)}</th>`).join('')}</tr></thead>
       <tbody>${zeilen.map((x) => `<tr><td>${zahlText(x)}</td>${fs.map((f) => `<td>${zahlText(kurveVon(f.id).f(x))}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-    const neu = kopf + t;
-    if (box.dataset.s === neu) return;
-    const aktiv = document.activeElement?.dataset?.t;
-    box.innerHTML = neu; box.dataset.s = neu;
-    if (aktiv) { const el = box.querySelector(`[data-t="${aktiv}"]`); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+    const ziel = box.querySelector('.t-werte');
+    if (ziel.dataset.s !== neu) { ziel.innerHTML = neu; ziel.dataset.s = neu; }
   }
   const zahlText = (v) => (Number.isFinite(v) ? String(+v.toFixed(3)).replace('.', ',').replace('-', '−') : '—');
   $('.g-tabelle').addEventListener('input', (e) => {
-    const v = parseFloat(e.target.value.replace(',', '.'));
-    if (!Number.isFinite(v)) return;
-    if (e.target.dataset.t === 'start') tStart = v;
-    if (e.target.dataset.t === 'schritt' && v > 0) tSchritt = v;
+    const v = Number(e.target.value.trim().replace(',', '.').replace('−', '-') || NaN);
+    const ok = Number.isFinite(v) && Math.abs(v) <= 1e6 && (e.target.dataset.t === 'start' || v > 0);
+    e.target.classList.toggle('falsch', !ok);
+    if (!ok) return;
+    if (e.target.dataset.t === 'start') tStart = v; else tSchritt = v;
     tabelle();
   });
 
@@ -549,16 +640,31 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   huelle.querySelector('.g-werkzeuge').addEventListener('click', (e) => { const b = e.target.closest('[data-w]'); if (b) setzeWerkzeug(b.dataset.w); });
   huelle.querySelector('.werkzeug-liste').addEventListener('click', async (e) => {
     const a = e.target.closest('[data-g]')?.dataset.g;
-    if (a === 'plus') { z.funktionen.push(neueFunktion(z.funktionen.length)); aendern(true); huelle.querySelector('.g-f:last-child input').focus(); }
+    if (a === 'plus') { z.funktionen.push(frischeFunktion()); aendern(true); huelle.querySelector('.g-f:last-child input').focus(); }
+    if (a === 'stueck') {
+      const muster = 'x^2 für x < 1; 2x - 1 für x ≥ 1';
+      const frei = z.funktionen.find((f) => !f.term.trim());
+      const f = frei || frischeFunktion();
+      f.term = muster;
+      if (!frei) z.funktionen.push(f);
+      aendern(true);
+      const i = huelle.querySelector(`.g-f[data-id="${f.id}"] input`);
+      i.scrollIntoView({ block: 'nearest' }); i.focus(); i.select();
+    }
     if (a === 'zufall') {
       zufallsMenue(e.target.closest('[data-g]'), KATEGORIEN_2D, (id) => {
         const leer = z.funktionen.find((f) => !f.term.trim());
-        if (leer) leer.term = zufallsFunktion(id); else z.funktionen.push(neueFunktion(z.funktionen.length, zufallsFunktion(id)));
+        if (leer) leer.term = zufallsFunktion(id); else z.funktionen.push(frischeFunktion(zufallsFunktion(id)));
         aendern(true);
       });
     }
-    if (a === 'tabelle') { const t = $('.g-tabelle'); t.hidden = !t.hidden; e.target.closest('[data-g]').classList.toggle('an', !t.hidden); if (!t.hidden) tabelle(); }
-    if (a === 'neu') { z = { ...leer(), funktionen: [neueFunktion(0, '')], parameter: {} }; aendern(true); }
+    if (a === 'tabelle') { const t = $('.g-tabelle'); t.hidden = !t.hidden; e.target.closest('[data-g]').classList.toggle('an', !t.hidden); if (!t.hidden) { tabelle(); t.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } }
+    if (a === 'neu') {
+      const vorher = z;
+      stopp();
+      lade({ ...leer(), funktionen: [neueFunktion(0, '')], parameter: {} });
+      leiste.zeige('Alles geleert.', 'Rückgängig', () => lade(vorher));
+    }
     if (a === 'teilen') {
       const link = alsLink(z);
       try {
@@ -567,6 +673,24 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
       } catch { /* abgebrochen */ }
     }
   });
+
+  // neue Funktion mit freiem Namen und freier Farbe
+  function frischeFunktion(term = '') {
+    const namen = new Set(z.funktionen.map((f) => f.name)), farben = z.funktionen.map((f) => f.farbe);
+    const f = neueFunktion(z.funktionen.length, term);
+    f.name = NAMEN_F.find((n) => !namen.has(n)) || f.name;
+    f.farbe = FARBEN.find((c) => !farben.includes(c)) || f.farbe;
+    return f;
+  }
+
+  function lade(neu) {
+    stopp();
+    z = neu;
+    schnittWahl = null;
+    ansichtMerken();
+    $('.g-parameter').innerHTML = '';
+    aendern(true);
+  }
 
   // ---------- Ablauf ----------
   let speicherTimer = 0;
@@ -592,7 +716,9 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   baueFunktionen();
   aendern(false);
   setzeWerkzeug('bewegen');
+  if (ausgeteilt && eigener) leiste.zeige('Geteilte Grafik geöffnet.', 'Meine Grafik zurückholen', () => lade(ergaenzen(eigener)));
+  else if (!ausgeteilt && /[?&]d=/.test(location.hash)) leiste.zeige('Der Link ist unvollständig und ließ sich nicht öffnen.');
   if (/[?&]d=/.test(location.hash)) history.replaceState(null, '', '#/werkzeug/grafik');
 
-  return () => { document.removeEventListener('keydown', taste); if (animation) cancelAnimationFrame(animation.id); if (speicherTimer) { clearTimeout(speicherTimer); speicher.grafikZustand = z; sichern(); } };
+  return () => { document.removeEventListener('keydown', taste); if (animation) { cancelAnimationFrame(animation.id); clearTimeout(animation.timer); animation = null; } if (speicherTimer) { clearTimeout(speicherTimer); speicher.grafikZustand = z; sichern(); } };
 }

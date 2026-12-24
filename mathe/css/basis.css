@@ -228,7 +228,7 @@ h1, h2 { letter-spacing: -.02em; }
   .reiter { order: 3; flex-basis: 100%; gap: 0; flex-wrap: nowrap; }
   .reiter a { flex: 1 1 auto; min-width: 0; justify-content: center; padding: 0 2px; height: 42px; margin-top: 0; font-size: 14px; letter-spacing: -.01em; overflow: hidden; }
   .reiter .kurz, .kopf.reiter-kurz .reiter .kurz { display: none; }
-  .reiter .mini { display: inline; overflow: hidden; text-overflow: ellipsis; }
+  .reiter .mini, .kopf.reiter-kurz .reiter .mini { display: inline; overflow: hidden; text-overflow: ellipsis; }
   .unterleiste { padding: 0 6px; justify-content: space-between; gap: 0; }
   .unterleiste a { padding: 0 8px; font-size: 13.5px; }
   .unterleiste .lang { display: none; }
@@ -257,6 +257,12 @@ h1, h2 { letter-spacing: -.02em; }
 .kopf.reiter-mini .reiter a { padding: 0 11px; }
 .kopf.reiter-mini .kopf-zeile { gap: 12px; }
 .kopf.reiter-mini .logo span { display: none; }
+/* Handy: immer genau ein Name, vier gleichmäßig verteilte Reiter (muss nach den Regeln oben stehen) */
+@media (max-width: 640px) {
+  .kopf .reiter .kurz, .kopf.reiter-kurz .reiter .kurz { display: none; }
+  .kopf .reiter .mini, .kopf.reiter-kurz .reiter .mini { display: inline; }
+  .kopf .reiter a, .kopf.reiter-mini .reiter a { padding: 0 4px; }
+}
 @media (max-width: 640px) {
   .symbolleiste.an { display: grid; grid-template-columns: repeat(auto-fit, minmax(30px, 1fr)); gap: 3px; padding-left: 6px; padding-right: 6px; }
   .symbolleiste button { min-width: 0; }

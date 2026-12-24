@@ -24,22 +24,46 @@ export async function arbeitSeite(host, teile, ktx) {
   if (!a || a === 't') return konfigurator(host, ktx, a === 't' ? b : null);
   if (a === 'ergebnis') {
     const e = speicher.verlauf.find((x) => x.eid === b && x.art === 'arbeit');
-    if (!e) { location.hash = '#/arbeit'; return null; }
-    const arbeit = ausCode(e.code);
-    auswertung(host, await baue(arbeit), e, ktx);
+    const arbeit = e && ausCode(e.code);
+    if (!arbeit) { location.replace('#/arbeit'); return null; }
+    const gebaut = await baue(arbeit).catch(() => null);
+    if (!gebaut) return kaputt(host);
+    auswertung(host, gebaut, e, ktx);
     return null;
   }
   const arbeit = ausCode(a);
-  if (!arbeit) { location.hash = '#/arbeit'; return null; }
-  const gebaut = await baue(arbeit);
+  const gebaut = arbeit && await baue(arbeit).catch(() => null);
+  if (!gebaut) return kaputt(host);
   if (b === 'start') {
     let l = speicher.arbeiten.laufend;
+    // eine andere angefangene Arbeit nicht stillschweigend überschreiben: erst fragen (Vorschau)
+    if (l && l.code !== a && hatAntworten(l)) { location.replace(`#/arbeit/${a}`); return null; }
     if (!l || l.code !== a) l = speicher.arbeiten.laufend = { code: a, start: Date.now(), antworten: {} };
     sichern();
     return arbeitAnsicht(host, gebaut, ktx, { code: a, laufend: l });
   }
   if (b === 'druck') return druckSeite(host, gebaut, a);
   return vorschau(host, gebaut, a, ktx);
+}
+
+const kaputt = (host) => {
+  host.innerHTML = `<section class="arb arb-konfig"><header class="arb-leiste"><h1>Klassenarbeit</h1></header>
+    <div class="arb-karte-gross"><p class="arb-text">Diese Arbeit lässt sich nicht öffnen. Der Link ist unvollständig oder veraltet.</p><a class="knopf haupt gross" href="#/arbeit">Neue Klassenarbeit erstellen</a></div></section>`;
+  return null;
+};
+const hatAntworten = (l) => Object.keys(l?.antworten || {}).length > 0;
+const seit = (ms) => new Date(ms).toLocaleString('de-DE', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+
+// Hinweis auf eine angefangene Arbeit mit „Weiterschreiben“ und „Verwerfen“
+const laufendHTML = (l) => `<div class="arb-laufend"><span><b>Du hast eine angefangene Arbeit.</b><small>Begonnen am ${seit(l.start)} Uhr. ${Object.keys(l.antworten || {}).length} ${Object.keys(l.antworten || {}).length === 1 ? 'Antwort ist' : 'Antworten sind'} gespeichert.</small></span>
+  <a class="knopf haupt" href="#/arbeit/${l.code}/start">${icon('play')}Weiterschreiben</a><button type="button" class="knopf" data-verwerfen>Verwerfen</button></div>`;
+function laufendKnoepfe(host, { speicher, sichern }) {
+  const bt = host.querySelector('[data-verwerfen]'); if (!bt) return;
+  bt.onclick = () => {
+    if (!bt.dataset.sicher) { bt.dataset.sicher = '1'; bt.textContent = 'Wirklich verwerfen?'; return; }
+    delete speicher.arbeiten.laufend; sichern(); bt.closest('.arb-laufend').remove();
+    const start = host.querySelector('#arbStart'); if (start) start.innerHTML = `${icon('play')}Starten`;
+  };
 }
 
 // ---------- Konfigurator ----------
@@ -63,6 +87,7 @@ function konfigurator(host, ktx, vorThema) {
   };
   host.innerHTML = `<section class="arb arb-konfig">
     <header class="arb-leiste"><h1>Klassenarbeit erstellen</h1></header>
+    ${speicher.arbeiten.laufend ? laufendHTML(speicher.arbeiten.laufend) : ''}
     <div class="arb-karte-gross">
       <h2>Themen</h2>
       <label class="arb-suche">${icon('suche')}<input type="search" placeholder="Thema suchen …" id="arbSuche"></label>
@@ -79,12 +104,15 @@ function konfigurator(host, ktx, vorThema) {
         <div><h3>Ablauf</h3>${seg('m', k.m)}</div>
       </div>
       <button class="knopf haupt gross" id="arbBauen">${icon('liste')}Zusammenstellen</button>
+      <p class="arb-hinweis" id="arbHinweis">Wähle mindestens ein Thema.</p>
     </div>
   </section>`;
+  laufendKnoepfe(host, ktx);
   const zaehle = () => {
     k.themen = [...host.querySelectorAll('#arbThemen input:checked')].map((i) => i.value);
     host.querySelectorAll('[data-z]').forEach((s) => { const n = s.closest('details').querySelectorAll('input:checked').length; s.textContent = n ? `${n} gewählt` : ''; });
     host.querySelector('#arbBauen').disabled = !k.themen.length;
+    host.querySelector('#arbHinweis').hidden = !!k.themen.length;
     host.querySelectorAll('.arb-unter').forEach((d) => { d.hidden = !k.themen.includes(d.dataset.t); });
     sichern();
   };
@@ -114,7 +142,13 @@ function konfigurator(host, ktx, vorThema) {
     const n = s.dataset.f; k[n] = n === 'd' ? +bt.dataset.v : bt.dataset.v; sichern();
     s.querySelectorAll('[data-v]').forEach((x) => x.classList.toggle('aktiv', x === bt));
   }));
-  host.querySelector('#arbBauen').onclick = async () => {
+  if (vorThema) {
+    // „Teste dich“: das gewählte Thema in der Liste sichtbar machen
+    const box = host.querySelector('#arbThemen'), el = box.querySelector(`input[value="${vorThema}"]`)?.closest('label');
+    if (el) requestAnimationFrame(() => { box.scrollTop += el.getBoundingClientRect().top - box.getBoundingClientRect().top - 48; });
+  }
+  host.querySelector('#arbBauen').onclick = async (ev) => {
+    const bt = ev.currentTarget; bt.disabled = true; bt.textContent = 'Wird zusammengestellt …';
     const arbeit = await plane({ themen: k.themen, teile: Object.fromEntries(Object.entries(k.teile || {}).filter(([t]) => k.themen.includes(t))), d: k.d, n: k.n, h: k.h, m: k.m });
     location.hash = `#/arbeit/${zuCode(arbeit)}`;
   };
@@ -123,13 +157,18 @@ function konfigurator(host, ktx, vorThema) {
 
 // ---------- Vorschau ----------
 function vorschau(host, b, code, ktx) {
-  const { flash } = ktx;
+  const { flash, speicher, sichern } = ktx;
+  const l = speicher.arbeiten.laufend;
+  const diese = l?.code === code;
+  const zuKurz = b.aufgaben.reduce((s, a) => s + a.pt, 0) < DAUER[b.d].pt * 0.7;
   const umbauen = (p) => { location.hash = `#/arbeit/${zuCode({ ...b, p })}`; };
   const titelVon = (a) => (a.typ === 'kurz' ? 'Kurzaufgaben' : `${TYPEN[a.typ]}`);
   const gesamt = b.aufgaben.reduce((s, a) => s + a.pt, 0);
   host.innerHTML = `<section class="arb arb-vorschau">
     <header class="arb-leiste"><a class="zurueck" href="#/arbeit">${icon('zurueck')}Einstellungen</a><h1>Vorschau</h1>
       <span class="arb-pt">${gesamt} Punkte · ${b.d} min · ${NIVEAU[b.n]?.titel || ''}</span></header>
+    ${l && !diese ? laufendHTML(l) : ''}
+    ${zuKurz ? `<p class="arb-hinweis warn">Für ${b.d} Minuten gibt es zu dieser Auswahl nicht genug Aufgaben. Wähle mehr Themen oder eine kürzere Dauer.</p>` : ''}
     <div class="arb-vliste">${b.aufgaben.map((a, i) => `<article class="arb-vkarte">
       <header><b>Aufgabe ${i + 1}</b><span class="arb-typ">${titelVon(a)}</span><span class="arb-p">${a.pt} P</span>
         <span class="arb-vwerk">
@@ -137,15 +176,25 @@ function vorschau(host, b, code, ktx) {
           ${a.typ !== 'kurz' ? `<button data-akt="tausch" data-i="${i}" data-tip="Andere Aufgabe" aria-label="Andere Aufgabe">${icon('reset')}</button>
           <button data-akt="weg" data-i="${i}" data-tip="Entfernen" aria-label="Entfernen">${icon('close')}</button>` : ''}
         </span></header>
-      <div class="arb-vtext">${a.grafik || a.balken || a.raum ? `<div class="arb-vbild" id="vb${i}"></div>` : ''}${a.typ === 'kurz' ? `<ol>${a.teile.map((t) => `<li>${mitFormeln(t.step.frage)}</li>`).join('')}</ol>` : `<p>${mitFormeln(a.text || '')}</p>${texZeilen(a.tex)}<ul class="arb-vteile">${a.teile.map((t) => `<li>${mitFormeln(t.step.frage)}<em>${t.p} P</em></li>`).join('')}</ul>`}</div>
+      <div class="arb-vtext">${a.grafik || a.balken || a.raum ? `<div class="arb-vbild" id="vb${i}"></div>` : ''}${a.typ === 'kurz' ? `<ol>${a.teile.map((t) => `<li>${mitFormeln(t.step.frage)}</li>`).join('')}</ol>` : `<p>${mitFormeln(a.text || '')}</p>${texZeilen(a.tex)}<ul class="arb-vteile">${a.teile.map((t) => `<li>${mitFormeln(t.step.frage)}<em>${t.p} P</em>${t.step.eingabe.reihen ? `<div class="arb-vreihen">${t.step.eingabe.reihen.map((r) => `<div>${mitFormeln(r.label)}</div>`).join('')}</div>` : ''}</li>`).join('')}</ul>`}</div>
     </article>`).join('')}</div>
     <div class="arb-aktionen">
-      <a class="knopf haupt gross" href="#/arbeit/${code}/start">${icon('play')}Starten</a>
+      <a class="knopf haupt gross" id="arbStart" href="#/arbeit/${code}/start">${icon('play')}${diese ? 'Weiterschreiben' : 'Starten'}</a>
       <a class="knopf" href="#/arbeit/${code}/druck">${icon('tabelle')}Drucken</a>
       <button class="knopf" id="arbTeilen">${icon('share')}Link kopieren</button>
       <button class="knopf" id="arbNeuAlles">${icon('reset')}Neu zusammenstellen</button>
     </div>
   </section>`;
+  laufendKnoepfe(host, ktx);
+  host.querySelector('#arbStart').onclick = (e) => {
+    const alt = speicher.arbeiten.laufend;
+    if (!alt || alt.code === code || !hatAntworten(alt)) return;
+    e.preventDefault();
+    const bt = e.currentTarget;
+    if (!bt.dataset.sicher) { bt.dataset.sicher = '1'; bt.textContent = 'Alte Arbeit verwerfen und starten?'; return; }
+    delete speicher.arbeiten.laufend; sichern();
+    location.hash = `#/arbeit/${code}/start`;
+  };
   b.aufgaben.forEach((a, i) => {
     const h = host.querySelector(`#vb${i}`); if (!h) return;
     if (a.grafik) zeigeGrafik(h, a.grafik);
@@ -168,10 +217,12 @@ function vorschau(host, b, code, ktx) {
     umbauen(p);
   });
   host.querySelector('#arbTeilen').onclick = async () => {
-    try { await navigator.clipboard.writeText(location.href.replace(/\/start$/, '')); flash('Link kopiert'); } catch { flash('Kopieren nicht möglich'); }
+    const url = location.href.replace(/\/start$/, '');
+    try { await navigator.clipboard.writeText(url); flash('Link kopiert'); } catch { prompt('Link kopieren:', url); }
   };
-  host.querySelector('#arbNeuAlles').onclick = async () => {
-    const neu = await plane({ themen: b.themen, d: b.d, n: b.n, h: b.h, m: b.m });
+  host.querySelector('#arbNeuAlles').onclick = async (ev) => {
+    ev.currentTarget.disabled = true;
+    const neu = await plane({ themen: b.themen, teile: b.teile, d: b.d, n: b.n, h: b.h, m: b.m });
     location.hash = `#/arbeit/${zuCode(neu)}`;
   };
   return null;

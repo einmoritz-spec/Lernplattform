@@ -38,6 +38,8 @@ export async function plane(konfig, seed = Math.floor(Math.random() * 2 ** 31)) 
   const nKurz = (await kurzVerfuegbar(themen, teile)) ? Math.min(DAUER[d].kurz, kurzMax) : 0;
   const rest = kat.filter((b) => b.typ !== 'kurz');
   let beste = null, besteWert = Infinity;
+  // Bei wenigen Bausteinen (ein Unterthema) darf jeder öfter vorkommen, jeweils mit neuen Zahlen
+  const oft = rest.length && rest.length < 6 ? 4 : 2;
   for (let versuch = 0; versuch < 120; versuch++) {
     const dupe = versuch >= 70;
     const wahl = [];
@@ -46,7 +48,7 @@ export async function plane(konfig, seed = Math.floor(Math.random() * 2 ** 31)) 
     // Zufällig auffüllen, bis die Punkte erreicht sind
     let schutz = 0;
     while (pt < ziel * 0.95 && schutz++ < 30 && wahl.length < MAXN[d]) {
-      const kand = (dupe ? rest.filter((b) => wahl.filter((w) => w.id === b.id).length < 2) : frei).filter((b) => pt + b.pt <= ziel * 1.12);
+      const kand = (dupe ? rest.filter((b) => wahl.filter((w) => w.id === b.id).length < oft) : frei).filter((b) => pt + b.pt <= ziel * 1.12);
       if (!kand.length) break;
       const b = kand[Math.floor(rng() * kand.length)];
       wahl.push(b);

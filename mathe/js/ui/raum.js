@@ -43,14 +43,18 @@ export class Raum3D {
     let m = 4;
     const pk = (p) => { if (p) for (const v of p) if (Number.isFinite(v)) m = Math.max(m, Math.abs(v)); };
     for (const o of this.objekte) {
-      if (o.hilfe) continue;
+      // Schnittpunkte mit ins Bild holen, sehr weit entfernte aber nicht
+      if (o.hilfe) { if (o.art === 'punkt' && o.p.every((v) => Math.abs(v) <= 15)) pk(o.p); continue; }
       if (o.art === 'punkt') pk(o.p);
       if (o.art === 'vektor') { pk(o.von || [0, 0, 0]); pk(add(o.von || [0, 0, 0], o.v)); }
       if (o.art === 'strecke') { pk(o.a); pk(o.b); }
       if (o.art === 'dreieck') o.ecken.forEach(pk);
       if (o.art === 'gerade') pk(o.p);
     }
-    this.bereich = Math.min(30, Math.ceil(m + 1));
+    // große Zahlen: Bereich auf ein Vielfaches der Karobreite runden
+    this.bereich = Math.ceil(Math.min(m, 1e9) + 1);
+    const k = karo(this.bereich);
+    this.bereich = Math.ceil(this.bereich / k) * k;
   }
 
   // ---------- Projektion ----------
@@ -98,7 +102,8 @@ export class Raum3D {
     for (const [name, [a, b]] of Object.entries(ebenen)) {
       if (!this.gitter[name]) continue;
       c.strokeStyle = farben[name];
-      for (let i = -R; i <= R; i++) {
+      const k = karo(R);
+      for (let i = -R; i <= R; i += k) {
         const p1 = [0, 0, 0], p2 = [0, 0, 0], q1 = [0, 0, 0], q2 = [0, 0, 0];
         p1[a] = i; p1[b] = -R; p2[a] = i; p2[b] = R;
         q1[a] = -R; q1[b] = i; q2[a] = R; q2[b] = i;
@@ -191,7 +196,8 @@ export class Raum3D {
 
   _achsen() {
     const c = this.ctx, R = this.bereich + 0.8;
-    const schritt = [1, 2, 5, 10].find((k) => this.s * k >= 28) || 10;
+    let schritt = 1;
+    for (let z = 1; this.s * schritt < 28; z *= 10) schritt = [z * 2, z * 5, z * 10].find((k) => this.s * k >= 28) || z * 10;
     [['x', [1, 0, 0]], ['y', [0, 1, 0]], ['z', [0, 0, 1]]].forEach(([n, e]) => {
       c.strokeStyle = ACHSE; c.lineWidth = 1.4;
       this._pfeil(mal(e, -this.bereich), mal(e, R), ACHSE);
@@ -240,6 +246,10 @@ export class Raum3D {
 }
 
 // ---------- Hilfen ----------
+// Karobreite: 1, bei großem Bereich 2, 5, 10 … (höchstens etwa 24 Linien je Richtung)
+function karo(R) {
+  for (let z = 1; ; z *= 10) for (const k of [z, 2 * z, 5 * z]) if (R / k <= 12) return k;
+}
 function mitteTiefe(r, poly) { return poly.reduce((s, p) => s + r.p2(p).t, 0) / poly.length; }
 
 // Schnitt der Ebene n·x = d mit dem Würfel [-R, R]³ als Vieleck

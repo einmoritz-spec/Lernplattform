@@ -101,5 +101,30 @@ console.log(`Generische Bausteine geprüft: ${generisch}`);
   pruef(r.p > 0 && r.p < r.max, `Teilpunkte: ${r.p}/${r.max}`);
 }
 
+// Kurzaufgaben: keine Frage doppelt, Punkte zählen für das richtige Thema, Balkendiagramm bleibt erhalten
+{
+  for (let sd = 1; sd <= 30; sd++) {
+    const e = await materialisiere('K2:natuerliche-zahlen:10', sd * 311);
+    const k = e.teile.map((t) => JSON.stringify([t.step.frage, (t.step.eingabe.optionen || []).map((o) => o.text).sort(), (t.step.eingabe.reihen || []).map((r) => r.label)]));
+    pruef(new Set(k).size === k.length, `doppelte Kurzaufgabe #${sd}`);
+  }
+  const gemischt = await materialisiere('K2:brueche+trigonometrie:8', 5);
+  const r = bewerte({ aufgaben: [gemischt], pt: gemischt.pt }, {});
+  pruef(new Set(r.aufgaben[0].teile.map((t) => t.thema)).size === 2, 'Thema je Kurzaufgabe');
+  pruef(!!(await materialisiere('daten-darstellen:diagramme:leicht', 7919)).balken, 'Balken fehlt');
+  pruef((await materialisiere('quadratische-gleichungen-und-funktionen:quadratische-gleichungen:mittel', 11)).grafik === null, 'Schaubild verrät die Lösung');
+}
+
+// Lernstand: verfallene Wiederholungen zählen nicht, Daten aus Links werden gesäubert
+{
+  const { standDaten, saeubern, tagNr } = await import('../js/lernstand.js');
+  const h = tagNr();
+  const d = standDaten({ klasse: 10, wdh: { ableiten: { f: h - 30, s: 0, n: 1, st: 'leicht' }, terme: { f: h - 2, s: 0, n: 1, st: 'leicht' } } });
+  pruef(!d.w.ableiten && !!d.w.terme, 'verfallene Wiederholung');
+  pruef(JSON.stringify(saeubern(d)) === JSON.stringify(d), 'eigener Stand bleibt gleich');
+  const x = saeubern({ v: 1, k: '<img>', h: 1, f: { a: ['<b>', 1] }, q: {}, akt: ['<i>'], a: [[1, '<s>', 40, {}, 1, 0]], w: { a: [1, 0, 1, '"><x'] } });
+  pruef(!JSON.stringify(x).includes('<'), 'HTML aus dem Link');
+}
+
 console.log(fehler ? `Klassenarbeiten: ${fehler} von ${n} Prüfungen fehlgeschlagen` : `Klassenarbeiten: ${n} Prüfungen ✓`);
 if (fehler) process.exitCode = 1;

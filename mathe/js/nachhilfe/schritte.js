@@ -32,7 +32,7 @@ export function M({ titel, frage, soll, tex, v = 'x', tipps = [], loesung }) {
 export function S({ titel, frage, tipps = [], loesung }) {
   return {
     titel, frage, _selbst: true,
-    eingabe: { art: 'auswahl', optionen: [{ id: 'ok', text: 'Erledigt – Lösung zeigen' }] },
+    eingabe: { art: 'auswahl', optionen: [{ id: 'ok', text: 'Erledigt, Lösung zeigen' }] },
     pruefe: () => ({ ok: true, wert: 'ok' }),
     tipps, loesung, loesungWert: 'ok', zusammenfassung: () => loesung,
   };

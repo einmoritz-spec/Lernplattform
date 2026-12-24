@@ -1,0 +1,5 @@
+/* Lernstand: Ergänzungen zu seiten.css */
+.ls-wdh small { white-space: normal; }
+.ls-los, .ls-zurapp { display: inline-flex; margin-top: 12px; text-decoration: none; }
+.ls-zurapp { margin-top: 24px; }
+@media (pointer: coarse) { .ls-kopf .ul-knopf { min-width: 42px; min-height: 42px; justify-content: center; } }

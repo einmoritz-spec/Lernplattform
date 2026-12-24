@@ -15,3 +15,6 @@ import './nachhilfe.js';
 import './arten2.js';
 import './frei.js';
 import './muster.js';
+import './lesarten.js';
+import './rechner5.js';
+import './stueckweise.js';
