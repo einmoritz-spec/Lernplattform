@@ -1,125 +1,221 @@
 // Trainer: Strahlensätze
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, zahlWert, dezTex, mischen } from '../gemeinsam.js';
+import { wahl, zufall, zahlWert, mischen } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
+import * as B from './bilder.js';
+import { nt, nk } from '../koerper/teil.js';
 
 export const titel = 'Strahlensätze';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
-const d = (v) => String(+v.toFixed(2)).replace('.', ',');
 const nahe = (e, s) => { const v = zahlWert(e); return Number.isFinite(v) && Math.abs(v - s) <= 0.011; };
+const r2 = (v) => +v.toFixed(2);
+const NAME = { SA: 'SA', SB: 'SB', SAs: "SA'", SBs: "SB'", AAs: "AA'", BBs: "BB'", AB: 'AB', AsBs: "A'B'" };
+const SATZ = {
+  erster: '1. Strahlensatz: Die Abschnitte auf dem einen Strahl verhalten sich wie die entsprechenden Abschnitte auf dem anderen.',
+  zweiter: '2. Strahlensatz: Die Parallelenabschnitte verhalten sich wie die zugehörigen Strahlabschnitte ab \\(S\\).',
+};
 
-function figur(stufe) {
-  const a = zufall(2, 6), k = wahl([1.5, 2, 2.5, 3]), c = zufall(2, 7), p = zufall(2, 5);
-  const L = { SA: a, SB: a * k, SAs: c, SBs: c * k, AAs: p, BBs: p * k, AB: a * (k - 1), AsBs: c * (k - 1) };
-  let gegeben, gesucht, satzTipp, formel;
-  if (stufe === 'leicht') { gegeben = ['SA', 'SB', 'SAs']; gesucht = 'SBs'; satzTipp = '1. Strahlensatz: \\(\\frac{SB\'}{SA\'} = \\frac{SB}{SA}\\)'; formel = `SB' = ${a * k} \\cdot \\frac{${c}}{${a}}`.replace(`${a * k}`, d(a * k)); }
-  else if (stufe === 'mittel') { gegeben = ['SA', 'SB', 'AAs']; gesucht = 'BBs'; satzTipp = '2. Strahlensatz: \\(\\frac{BB\'}{AA\'} = \\frac{SB}{SA}\\)'; formel = `BB' = ${p} \\cdot \\frac{${d(a * k)}}{${a}}`; }
-  else { gegeben = ['SA', 'AB', 'SAs']; gesucht = 'AsBs'; satzTipp = '1. Strahlensatz mit Abschnitten: \\(\\frac{A\'B\'}{SA\'} = \\frac{AB}{SA}\\)'; formel = `A'B' = ${c} \\cdot \\frac{${d(a * (k - 1))}}{${a}}`; }
-  const NAME = { SA: 'SA', SB: 'SB', SAs: "SA'", SBs: "SB'", AAs: "AA'", BBs: "BB'", AB: 'AB', AsBs: "A'B'" };
-
-  // Zeichnung: Strahlen von S, Längen maßstäblich zu den Zahlen
-  const r1 = [Math.cos(0.38), Math.sin(0.38)], r2 = [Math.cos(-0.32), Math.sin(-0.32)];
-  const f = 9 / Math.max(a * k, c * k);
-  const P = (r, l) => [r[0] * l * f, r[1] * l * f];
-  const S = [0, 0], A = P(r1, a), Bp = P(r1, a * k), As = P(r2, c), Bs = P(r2, c * k);
-  const ende1 = P(r1, a * k * 1.15), ende2 = P(r2, c * k * 1.15);
-  const mitte = (u, v, dy = 0.5) => [(u[0] + v[0]) / 2, (u[1] + v[1]) / 2 + dy];
-  const auf = (u, v, t, dy) => [u[0] + (v[0] - u[0]) * t, u[1] + (v[1] - u[1]) * t + dy];
-  const pos = { SA: mitte(S, A), SB: auf(S, Bp, 0.8, 0.75), SAs: mitte(S, As, -0.55), SBs: auf(S, Bs, 0.8, -0.8), AAs: [A[0] + 0.55, (A[1] + As[1]) / 2], BBs: [Bp[0] + 0.6, (Bp[1] + Bs[1]) / 2], AB: mitte(A, Bp), AsBs: mitte(As, Bs, -0.55) };
-  const gez = new Set();
-  const bild = () => ({
-    raster: false, funktionen: [],
-    polygone: [
-      { punkte: [S, ende1], farbe: '#475569', fuellen: false, breite: 1.8 },
-      { punkte: [S, ende2], farbe: '#475569', fuellen: false, breite: 1.8 },
-      { punkte: [A, As], farbe: FARBEN[0], fuellen: false, breite: 2.4 },
-      { punkte: [Bp, Bs], farbe: FARBEN[0], fuellen: false, breite: 2.4 },
+// Aufgabentypen je Art und Stufe: Gleichung gesucht/d = n/m, gegeben = [d, n, m] bzw. was in der Figur steht
+const t = (tex, v) => ({ tex, v });
+const s = (L, k) => t(NAME[k], L[k]);
+const TYPEN = {
+  erster: {
+    leicht: [(L) => ({ ges: 'SBs', geg: ['SA', 'SB', 'SAs'], d: s(L, 'SAs'), n: s(L, 'SB'), m: s(L, 'SA') })],
+    mittel: [
+      (L) => ({ ges: 'SA', geg: ['SB', 'SAs', 'SBs'], d: s(L, 'SB'), n: s(L, 'SAs'), m: s(L, 'SBs') }),
+      (L) => ({ ges: 'SAs', geg: ['SA', 'SB', 'SBs'], d: s(L, 'SBs'), n: s(L, 'SA'), m: s(L, 'SB') }),
     ],
+    schwer: [
+      (L) => ({ x: true, ges: 'SBs', geg: ['SA', 'SB', 'SAs'], d: s(L, 'SAs'), n: s(L, 'SB'), m: s(L, 'SA') }),
+      (L) => ({ x: true, ges: 'SAs', geg: ['SA', 'SB', 'SBs'], d: s(L, 'SBs'), n: s(L, 'SA'), m: s(L, 'SB') }),
+    ],
+  },
+  zweiter: {
+    leicht: [(L) => ({ ges: 'BBs', geg: ['SA', 'SB', 'AAs'], d: s(L, 'AAs'), n: s(L, 'SB'), m: s(L, 'SA') })],
+    mittel: [
+      (L) => ({ ges: 'AAs', geg: ['SA', 'SB', 'BBs'], d: s(L, 'BBs'), n: s(L, 'SA'), m: s(L, 'SB') }),
+      (L) => ({ ges: 'BBs', geg: ['SAs', 'SBs', 'AAs'], d: s(L, 'AAs'), n: s(L, 'SBs'), m: s(L, 'SAs') }),
+    ],
+    schwer: [
+      (L) => ({ x: true, ges: 'BBs', geg: ['SA', 'SB', 'AAs'], d: s(L, 'AAs'), n: s(L, 'SB'), m: s(L, 'SA') }),
+      (L) => ({ x: true, ges: 'SB', geg: ['SA', 'AAs', 'BBs'], d: s(L, 'SA'), n: s(L, 'BBs'), m: s(L, 'AAs') }),
+      (L) => ({ x: true, ges: 'SAs', geg: ['AAs', 'BBs', 'SBs'], d: s(L, 'SBs'), n: s(L, 'AAs'), m: s(L, 'BBs') }),
+    ],
+  },
+  abschnitte: {
+    leicht: [(L) => ({ ges: 'AsBs', geg: ['SA', 'AB', 'SAs'], d: s(L, 'SAs'), n: s(L, 'AB'), m: s(L, 'SA') })],
+    mittel: [
+      (L) => ({ ges: 'SAs', geg: ['SA', 'AB', 'SBs'], d: s(L, 'SBs'), n: s(L, 'SA'), m: t('SA + AB', L.SB) }),
+      (L) => ({ ges: 'AB', geg: ['SA', 'SAs', 'AsBs'], d: s(L, 'SA'), n: s(L, 'AsBs'), m: s(L, 'SAs') }),
+    ],
+    schwer: [
+      (L) => ({ ges: 'SA', geg: ['SB', 'SAs', 'AsBs'], d: s(L, 'SB'), n: s(L, 'SAs'), m: t("SA' + A'B'", L.SBs) }),
+      (L) => ({ ges: 'SAs', geg: ['SBs', 'SA', 'AB'], d: s(L, 'SBs'), n: s(L, 'SA'), m: t('SA + AB', L.SB) }),
+    ],
+  },
+};
+
+// Längen mit zwei Parallelen; x = S liegt zwischen den Parallelen
+function laengen(stufe, x) {
+  for (;;) {
+    const k = wahl(stufe === 'leicht' ? [2, 3] : [1.5, 2, 2.5, 3]);
+    const a = stufe === 'leicht' ? zufall(2, 6) : wahl([2, 2.4, 3, 3.2, 3.6, 4, 4.5, 5, 6]);
+    const c = stufe === 'leicht' ? zufall(2, 7) : wahl([2, 2.6, 2.8, 3, 3.4, 4, 4.2, 5, 5.4, 6, 7]);
+    const phi = (zufall(32, 62) * Math.PI) / 180;
+    const sehne = Math.sqrt(a * a + c * c - 2 * a * c * Math.cos(phi));
+    const p = stufe === 'leicht' ? Math.round(sehne) : +sehne.toFixed(1);
+    const w = Math.acos((a * a + c * c - p * p) / (2 * a * c));
+    if (!(w > 0.5 && w < 1.2) || Math.abs(a - c) < 0.3 || Math.abs(p - a) < 0.3 || Math.max(a, c) / Math.min(a, c) > 1.9) continue;
+    const f = x ? k + 1 : k - 1;
+    return { w, L: { SA: a, SB: r2(a * k), SAs: c, SBs: r2(c * k), AAs: p, BBs: r2(p * k), AB: r2(a * f), AsBs: r2(c * f) } };
+  }
+}
+
+// Zeichnung maßstäblich zu den Längen
+function zeichnung(L, w, x, geg, ges) {
+  const o = w * 0.55, u = w - o, r1 = [Math.cos(o), Math.sin(o)], r3 = [Math.cos(-u), Math.sin(-u)];
+  const k = L.SB / L.SA, f = 9 / (x ? Math.max(L.SA + L.SB, L.SAs + L.SBs) : Math.max(L.SB, L.SBs));
+  const P = (r, l) => [r[0] * l * f, r[1] * l * f];
+  const S = [0, 0], A = P(r1, L.SA), As = P(r3, L.SAs), Bp = P(r1, x ? -L.SB : L.SB), Bs = P(r3, x ? -L.SBs : L.SBs);
+  const nr = (r, sig) => [-r[1] * sig, r[0] * sig]; // Normale
+  const n1 = nr(r1, 1), n2 = nr(r3, -1); // jeweils vom Winkelfeld weg
+  const pl = (p, q, d) => [p[0] + q[0] * d, p[1] + q[1] * d];
+  const mi = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
+  const lang = (r) => (x ? [P(r, -k * (r === r1 ? L.SA : L.SAs) * 1.15), P(r, (r === r1 ? L.SA : L.SAs) * 1.35)] : [S, P(r, (r === r1 ? L.SB : L.SBs) * 1.13)]);
+  const strich = (p, q, farbe = '#475569', breite = 1.8) => ({ punkte: [p, q], farbe, fuellen: false, breite });
+  const masslinien = [], lab = {};
+  lab.SA = pl(mi(S, A), n1, 0.55); lab.SAs = pl(mi(S, As), n2, 0.6);
+  lab.AB = pl(mi(A, Bp), n1, x ? -0.55 : 0.55); lab.AsBs = pl(mi(As, Bs), n2, x ? -0.6 : 0.6);
+  // SB und SB' als eigene Maßlinie außerhalb, damit klar ist, welche Strecke gemeint ist
+  for (const [key, B0, n] of [['SB', Bp, n1], ['SBs', Bs, n2]]) {
+    if (x) { lab[key] = pl(mi(S, B0), n, 0.55); continue; }
+    const d = 1.15;
+    lab[key] = pl(mi(S, B0), n, d + 0.5);
+    if (geg.includes(key) || ges === key) masslinien.push(strich(pl(S, n, d), pl(B0, n, d), '#94a3b8', 1.2), strich(pl(S, n, d - 0.2), pl(S, n, d + 0.2), '#94a3b8', 1.2), strich(pl(B0, n, d - 0.2), pl(B0, n, d + 0.2), '#94a3b8', 1.2));
+  }
+  const rechts = (p, q) => { const m = mi(p, q); return [m[0] + (p[0] >= -0.1 ? 0.75 : -0.75), m[1]]; };
+  lab.AAs = x ? rechts(A, As) : [mi(A, As)[0] + 0.7, mi(A, As)[1]]; lab.BBs = x ? rechts(Bp, Bs) : [mi(Bp, Bs)[0] + 0.75, mi(Bp, Bs)[1]];
+  const enden = [...lang(r1), ...lang(r3), ...Object.entries(lab).filter(([key]) => geg.includes(key) || key === ges).map(([, p]) => p)];
+  const xs = enden.map((p) => p[0]), ys = enden.map((p) => p[1]);
+  const bild = (gezeigt) => ({
+    raster: false, funktionen: [],
+    polygone: [strich(...lang(r1)), strich(...lang(r3)), strich(A, As, FARBEN[0], 2.4), strich(Bp, Bs, FARBEN[0], 2.4), ...masslinien],
     texte: [
-      ...[['S', S, -0.5, 0], ['A', A, 0, 0.55], ['B', Bp, 0, 0.6], ["A'", As, 0, -0.6], ["B'", Bs, 0, -0.6]].map(([t, q, dx, dy]) => ({ x: q[0] + dx, y: q[1] + dy, text: t, farbe: '#0f172a', size: 14 })),
-      ...gegeben.map((g) => ({ x: pos[g][0], y: pos[g][1], text: `${NAME[g]} = ${d(L[g])}`, farbe: FARBEN[0], size: 13 })),
-      { x: pos[gesucht][0], y: pos[gesucht][1], text: gez.has('x') ? `${NAME[gesucht]} = ${d(L[gesucht])}` : `${NAME[gesucht]} = ?`, farbe: FARBEN[1], size: 13 },
+      ...[['S', S, x ? 0 : -0.5, x ? -0.6 : 0], ['A', A, -0.15, 0.5], ['B', Bp, x ? -0.45 : 0.1, x ? -0.45 : 0.55], ["A'", As, -0.15, -0.5], ["B'", Bs, x ? -0.45 : 0.1, x ? 0.45 : -0.55]].map(([text, q, dx, dy]) => ({ x: q[0] + dx, y: q[1] + dy, text, farbe: '#0f172a', size: 14 })),
+      ...geg.map((g) => ({ x: lab[g][0], y: lab[g][1], text: `${NAME[g]} = ${nk(L[g])}`, farbe: FARBEN[0], size: 13 })),
+      { x: lab[ges][0], y: lab[ges][1], text: gezeigt ? `${NAME[ges]} = ${nk(L[ges])}` : `${NAME[ges]} = ?`, farbe: FARBEN[1], size: 13 },
     ],
     punkte: [S, A, Bp, As, Bs].map((q) => ({ x: q[0], y: q[1], farbe: '#0f172a', r: 3.5 })),
   });
-
-  const fertig = [];
-  const S2 = {
-    satz: () => ({
-      id: 'satz', titel: 'Welcher Ansatz?', _soll: 'r',
-      frage: 'Welches Verhältnis passt? (Die Geraden \\(AA\'\\) und \\(BB\'\\) sind parallel.)',
-      eingabe: { art: 'auswahl', optionen: mischen([
-        { id: 'r', text: stufe === 'leicht' ? "\\(\\frac{SB'}{SA'} = \\frac{SB}{SA}\\)" : stufe === 'mittel' ? "\\(\\frac{BB'}{AA'} = \\frac{SB}{SA}\\)" : "\\(\\frac{A'B'}{SA'} = \\frac{AB}{SA}\\)" },
-        { id: 'f1', text: stufe === 'leicht' ? "\\(\\frac{SB'}{SA'} = \\frac{SA}{SB}\\)" : stufe === 'mittel' ? "\\(\\frac{BB'}{AA'} = \\frac{AB}{SA}\\)" : "\\(\\frac{A'B'}{SA'} = \\frac{SA}{AB}\\)" },
-        { id: 'f2', text: stufe === 'leicht' ? "\\(\\frac{SB'}{SB} = \\frac{SA}{SA'}\\)" : stufe === 'mittel' ? "\\(\\frac{BB'}{SB} = \\frac{SA}{AA'}\\)" : "\\(\\frac{A'B'}{AB} = \\frac{SA}{SA'}\\)" },
-      ]) },
-      pruefe: (w) => (w === 'r' ? { ok: true, wert: w } : { ok: false, hinweis: stufe === 'mittel' ? 'Beim 2. Strahlensatz: Parallelenabschnitte verhalten sich wie die zugehörigen Strahlabschnitte ab \\(S\\).' : 'Gleiche Lage auf beiden Strahlen: Zähler zu Zähler, Nenner zu Nenner.' }),
-      tipps: [satzTipp],
-      loesung: satzTipp, loesungWert: 'r', zusammenfassung: () => satzTipp,
-    }),
-    x: () => ({
-      id: 'x', titel: `Länge ${NAME[gesucht]}`, _antwort: { x: String(+L[gesucht].toFixed(4)).replace('.', ',') },
-      frage: `Berechne \\(${NAME[gesucht]}\\) (in cm).`,
-      eingabe: { art: 'felder', felder: [{ name: 'x', label: `${NAME[gesucht]} =`, nach: '\\text{ cm}', vorschau: false }] },
-      pruefe: (w) => {
-        if (nahe(w.x, L[gesucht])) return { ok: true };
-        const falsch = stufe === 'schwer' ? c * k : stufe === 'leicht' ? (c * a) / (a * k) : (p * a) / (a * k);
-        if (nahe(w.x, falsch)) return { ok: false, hinweis: stufe === 'schwer' ? "Das ist \\(SB'\\) – gesucht ist nur der Abschnitt \\(A'B'\\)." : 'Verhältnis umgedreht – das Ergebnis muss größer sein.' };
-        return { ok: false, hinweis: 'Verhältnisgleichung nach der gesuchten Länge auflösen.' };
-      },
-      tipps: [`\\(${formel}\\)`],
-      loesung: `\\(${formel} = ${dezTex(L[gesucht], 2)}\\text{ cm}\\)`, loesungWert: true, zusammenfassung: () => `\\(${NAME[gesucht]} = ${dezTex(L[gesucht], 2)}\\text{ cm}\\)`,
-    }),
-  };
   return {
-    text: 'Die Geraden \\(AA\'\\) und \\(BB\'\\) sind parallel (Skizze nicht maßstäblich).', tex: gegeben.map((g) => `${NAME[g]} = ${d(L[g]).replace(',', '{,}')}\\,\\text{cm}`),
-    grafik: { ...bild(), mitte: { x: 5, y: 0 }, einheiten: { x: 13, y: 11 } }, werte: { L, gesucht },
-    nachSchritt: (sid) => { gez.add(sid); const x = bild(); return { texte: x.texte }; },
-    naechster() { const id = ['satz', 'x'].find((q) => !fertig.includes(q)); if (!id) return null; fertig.push(id); return S2[id](); },
+    bild,
+    ansicht: { mitte: { x: (Math.min(...xs) + Math.max(...xs)) / 2, y: (Math.min(...ys) + Math.max(...ys)) / 2 }, einheiten: { x: Math.max(...xs) - Math.min(...xs) + 2.6, y: Math.max(...ys) - Math.min(...ys) + 2 } },
   };
+}
+
+function figur(art, stufe) {
+  const vorlage = wahl(TYPEN[art][stufe]);
+  const x = !!vorlage({ SA: 1, SB: 2, SAs: 1, SBs: 2, AAs: 1, BBs: 2, AB: 1, AsBs: 1 }).x;
+  const { L, w } = laengen(stufe, x);
+  const T = vorlage(L), { ges, geg, d, n, m } = T;
+  const u = t(NAME[ges], L[ges]);
+  const br = (p, q) => `\\frac{${p.tex}}{${q.tex}}`;
+  const gl = (p, q, r, q2) => ({ tex: `\\(${br(p, q)} = ${br(r, q2)}\\)`, wahr: Math.abs(p.v / q.v - r.v / q2.v) < 0.03 });
+  const richtig = gl(u, d, n, m);
+  const falsche = [gl(u, d, m, n), gl(u, n, m, d), gl(u, m, d, n), gl(d, u, n, m), gl(n, u, d, m), gl(u, m, n, d)].filter((g) => !g.wahr).slice(0, 2);
+  const zk = zeichnung(L, w, x, geg, ges);
+  const gez = new Set();
+  const wert = L[ges];
+  const rechnung = `\\(${NAME[ges]} = ${nt(d.v)} \\cdot \\frac{${nt(n.v)}}{${nt(m.v)}} = ${nt(wert)}\\text{ cm}\\)`;
+  const vorab = art === 'abschnitte' && m.tex.includes('+') ? `Erst addieren: \\(${m.tex} = ${nt(m.v)}\\) cm.` : null;
+  const satzTipp = art === 'zweiter' ? SATZ.zweiter : SATZ.erster;
+  const schritte = [
+    auswahlSchritt({ id: 'satz', titel: 'Welcher Ansatz?', frage: 'Welche Verhältnisgleichung passt?', soll: 'r',
+      optionen: mischen([{ id: 'r', text: richtig.tex }, ...falsche.map((g, i) => ({ id: `f${i}`, text: g.tex }))]),
+      tipps: [satzTipp, 'Vergleiche Strecken in gleicher Lage: Was im Zähler zusammengehört, muss auch im Nenner zusammengehören.'], loesung: richtig.tex }),
+    zahlSchritt({ id: 'x', titel: `Länge ${NAME[ges]}`, frage: `Berechne \\(${NAME[ges]}\\) (in cm).`, felder: [{ label: `${NAME[ges]} =`, soll: wert, nach: '\\text{ cm}' }],
+      tipps: [vorab || 'Löse die Verhältnisgleichung nach der gesuchten Länge auf.', `\\(${NAME[ges]} = ${nt(d.v)} \\cdot \\frac{${nt(n.v)}}{${nt(m.v)}}\\)`], loesung: rechnung }),
+  ];
+  // Eingabefeld heißt „x“ (wie bisher)
+  const xs = schritte[1];
+  xs.eingabe = { art: 'felder', felder: [{ name: 'x', label: `${NAME[ges]} =`, nach: '\\text{ cm}', vorschau: false }] };
+  xs._antwort = { x: String(wert).replace('.', ',') };
+  xs.pruefe = (e) => {
+    if (nahe(e.x, wert)) return { ok: true };
+    if (nahe(e.x, (d.v * m.v) / n.v)) return { ok: false, hinweis: 'Das Verhältnis ist umgedreht. Schau in der Figur, ob die gesuchte Strecke länger oder kürzer sein muss.' };
+    if (ges === 'AsBs' && nahe(e.x, L.SBs)) return { ok: false, hinweis: "Das ist \\(SB'\\). Gesucht ist nur der Abschnitt \\(A'B'\\)." };
+    if (art === 'zweiter' && (ges === 'BBs' || ges === 'AAs') && L.AB && nahe(e.x, ges === 'BBs' ? (L.AAs * L.AB) / L.SA : (L.BBs * L.SA) / L.AB)) return { ok: false, hinweis: 'Beim 2. Strahlensatz zählen die Strahlabschnitte immer ab \\(S\\).' };
+    return { ok: false, hinweis: 'Stelle die Verhältnisgleichung auf und löse nach der gesuchten Länge auf.' };
+  };
+  const a = folge({ text: `Die Geraden \\(AA'\\) und \\(BB'\\) sind parallel.${x ? ' Der Punkt \\(S\\) liegt zwischen ihnen.' : ''}`, tex: geg.map((g) => `${NAME[g]} = ${nt(L[g])}\\,\\text{cm}`), grafik: { ...zk.bild(false), ...zk.ansicht }, schritte });
+  a.werte = { L, gesucht: ges };
+  a.nachSchritt = (sid) => { gez.add(sid); return gez.has('x') ? { texte: zk.bild(true).texte } : null; };
+  return a;
 }
 
 // ---------- Sachaufgaben ----------
-function sach(stufe) {
-  const typ = wahl(stufe === 'leicht' ? ['schatten', 'schatten', 'stab'] : ['schatten', 'stab', 'fluss']);
-  if (typ === 'schatten') {
-    const g = wahl([1.6, 1.7, 1.8]), sg = wahl([1.2, 2, 2.4, 3]), k = wahl([5, 6, 8, 10, 12]);
-    const sb = +(sg * k).toFixed(2), hb = +(g * k).toFixed(2);
-    return folge({ text: `Ein ${d(g)} m großer Mensch wirft einen ${d(sg)} m langen Schatten. Zur selben Zeit ist der Schatten eines Baumes ${d(sb)} m lang.`, tex: null, schritte: [
-      auswahlSchritt({ id: 'ans', titel: 'Ansatz', frage: 'Welche Verhältnisgleichung passt (h: Baumhöhe)?', optionen: mischen([{ id: 'r', text: `\\(\\frac{h}{${dezTex(g, 2)}} = \\frac{${dezTex(sb, 2)}}{${dezTex(sg, 2)}}\\)` }, { id: 'f1', text: `\\(\\frac{h}{${dezTex(g, 2)}} = \\frac{${dezTex(sg, 2)}}{${dezTex(sb, 2)}}\\)` }, { id: 'f2', text: `\\(\\frac{h}{${dezTex(sb, 2)}} = \\frac{${dezTex(sg, 2)}}{${dezTex(g, 2)}}\\)` }]), soll: 'r',
-        tipps: ['Die Sonnenstrahlen sind parallel: Höhen verhalten sich wie die Schattenlängen.'], loesung: `\\(\\frac{h}{${dezTex(g, 2)}} = \\frac{${dezTex(sb, 2)}}{${dezTex(sg, 2)}}\\) (2. Strahlensatz)` }),
-      zahlSchritt({ id: 'h', titel: 'Baumhöhe', frage: 'Wie hoch ist der Baum?', felder: [{ label: 'h =', soll: hb, nach: '\\text{ m}' }], tipps: [`\\(h = ${dezTex(g, 2)} \\cdot \\frac{${dezTex(sb, 2)}}{${dezTex(sg, 2)}}\\)`], loesung: `\\(h = ${dezTex(hb, 2)}\\text{ m}\\)`,
-        falsch: [{ werte: [+(g * sg / sb).toFixed(4)], hinweis: 'Verhältnis umgedreht – der Baum muss größer sein als der Mensch.' }] }),
-    ] });
-  }
-  if (typ === 'stab') {
-    const arm = wahl([0.6, 0.65, 0.7]), stab = wahl([0.3, 0.35, 0.4]), weg = wahl([20, 30, 40, 50]);
-    const h = +(stab * weg / arm).toFixed(2);
-    return folge({ text: `Mit dem Försterdreieck wird eine Baumhöhe geschätzt: Ein Stab der Länge ${d(stab)} m wird mit ausgestrecktem Arm (${d(arm)} m vom Auge) senkrecht gehalten. Er deckt den Baum genau ab, wenn man ${weg} m vom Baum entfernt steht.`, tex: null, schritte: [
-      auswahlSchritt({ id: 'ans', titel: 'Ansatz', frage: 'Welche Gleichung passt (h: Baumhöhe)?', optionen: mischen([{ id: 'r', text: `\\(\\frac{h}{${dezTex(stab, 2)}} = \\frac{${weg}}{${dezTex(arm, 2)}}\\)` }, { id: 'f1', text: `\\(\\frac{h}{${dezTex(arm, 2)}} = \\frac{${weg}}{${dezTex(stab, 2)}}\\)` }, { id: 'f2', text: `\\(\\frac{h}{${weg}} = \\frac{${dezTex(arm, 2)}}{${dezTex(stab, 2)}}\\)` }]), soll: 'r',
-        tipps: ['Das Auge ist das Zentrum S. Stab und Baum sind parallel.', 'Höhe zu Höhe wie Entfernung zu Entfernung.'], loesung: `\\(\\frac{h}{${dezTex(stab, 2)}} = \\frac{${weg}}{${dezTex(arm, 2)}}\\)` }),
-      zahlSchritt({ id: 'h', titel: 'Baumhöhe', frage: 'Wie hoch ist der Baum ungefähr? (zwei Nachkommastellen)', felder: [{ label: 'h \\approx', soll: h, nach: '\\text{ m}' }], tipps: [`\\(h = ${dezTex(stab, 2)} \\cdot \\frac{${weg}}{${dezTex(arm, 2)}}\\)`], loesung: `\\(h \\approx ${dezTex(h, 2)}\\text{ m}\\)` }),
-    ] });
-  }
-  const a = wahl([4, 5, 6]), b = wahl([6, 8, 10]), c = wahl([10, 12, 15]);
-  const x = +(b * c / a).toFixed(2);
-  return folge({ text: `Um die Breite \\(x\\) eines Flusses zu bestimmen, wird am Ufer gemessen: Zwei parallele Peilstrecken sind ${a} m und ${c} m lang; die kürzere liegt ${b} m vom Peilpunkt S entfernt, die längere genau am gegenüberliegenden Ufer. Die Flussbreite ist der Abstand zwischen den beiden Parallelen.`, tex: null, schritte: [
-    zahlSchritt({ id: 'ges', titel: 'Entfernung zur längeren Strecke', frage: 'Wie weit ist die längere Peilstrecke von S entfernt? (zwei Nachkommastellen)', felder: [{ label: 'e \\approx', soll: x, nach: '\\text{ m}' }], tipps: [`2. Strahlensatz: \\(\\frac{e}{${b}} = \\frac{${c}}{${a}}\\)`], loesung: `\\(e = ${b} \\cdot \\frac{${c}}{${a}} \\approx ${dezTex(x, 2)}\\text{ m}\\)` }),
-    zahlSchritt({ id: 'x', titel: 'Flussbreite', frage: 'Wie breit ist der Fluss? (zwei Nachkommastellen)', felder: [{ label: 'x \\approx', soll: +(x - b).toFixed(2), nach: '\\text{ m}' }], tipps: ['Von der Gesamtentfernung den Abstand bis zur kürzeren Strecke abziehen.'], loesung: `\\(x = ${dezTex(x, 2)} - ${b} \\approx ${dezTex(x - b, 2)}\\text{ m}\\)` }),
+const frag = (g, titelText, frage, soll, tipps, rechnung, falsch = []) => zahlSchritt({ id: g, titel: titelText, frage, felder: [{ label: `${g} ${Math.abs(soll * 100 - Math.round(soll * 100)) < 1e-6 ? '=' : '\\approx'}`, soll, nach: '\\text{ m}' }], tipps, loesung: `\\(${g} ${rechnung}\\text{ m}\\)`, falsch: falsch.filter(([w]) => Math.abs(w - soll) > 0.05).map(([w, h]) => ({ werte: [w], hinweis: h })) });
+const ansatz = (frage, richtig, falsche, tipps) => auswahlSchritt({ id: 'ans', titel: 'Ansatz', frage, soll: 'r', optionen: mischen([{ id: 'r', text: richtig }, ...falsche.map((x, i) => ({ id: `f${i}`, text: x }))]), tipps, loesung: richtig });
+const fr = (a, b, c, d) => `\\(\\frac{${a}}{${b}} = \\frac{${c}}{${d}}\\)`;
+
+function schatten() {
+  const [wer, g] = wahl([['Jana', 1.6], ['Herr Yilmaz', 1.8], ['Tim', 1.5], ['Ein Messstab', 2]]);
+  const sg = wahl([1.2, 2.4, 2.5, 3]), k = wahl([4, 5, 6, 8, 10]), sb = r2(sg * k), h = r2(g * k);
+  const ding = wahl(['Baum', 'Fahnenmast', 'Turm', 'Laternenmast']);
+  return folge({ text: `${wer} ist ${nk(g)} m ${wer === 'Ein Messstab' ? 'lang, steht senkrecht' : 'groß'} und wirft einen ${nk(sg)} m langen Schatten. Zur selben Zeit ist der Schatten eines ${ding === 'Turm' ? 'Turms' : `${ding}es`} ${nk(sb)} m lang.${B.schatten({ g, sg, h, sb })}`, tex: null, schritte: [
+    ansatz('Welche Verhältnisgleichung passt (\\(h\\): gesuchte Höhe)?', fr('h', nt(g), nt(sb), nt(sg)), [fr('h', nt(g), nt(sg), nt(sb)), fr('h', nt(sb), nt(sg), nt(g))], ['Die Sonnenstrahlen sind parallel.', 'Höhen verhalten sich wie die Schattenlängen.']),
+    frag('h', 'Höhe', `Wie hoch ist der ${ding}?`, h, ['Löse nach \\(h\\) auf.', `\\(h = ${nt(g)} \\cdot \\frac{${nt(sb)}}{${nt(sg)}}\\)`], `= ${nt(g)} \\cdot \\frac{${nt(sb)}}{${nt(sg)}} = ${nt(h)}`, [[(g * sg) / sb, 'Verhältnis umgedreht: Das Gesuchte ist größer.']]),
   ] });
 }
+
+function spiegel() {
+  const a = wahl([1.4, 1.5, 1.6]), e = wahl([2, 2.5, 4]), k = wahl([3, 4, 5, 6]), d = r2(e * k), h = r2(a * k);
+  const ding = wahl(['Kirchturms', 'Baums', 'Hauses']);
+  return folge({ text: `Ein Spiegel liegt flach auf dem Boden, ${nk(d)} m vom Fuß eines ${ding} entfernt. Mia steht ${nk(e)} m hinter dem Spiegel und sieht darin gerade die Spitze. Ihre Augen sind ${nk(a)} m über dem Boden.${B.spiegel({ a, e, d, h })}`, tex: null, schritte: [
+    ansatz('Welche Gleichung passt (\\(h\\): gesuchte Höhe)?', fr('h', nt(a), nt(d), nt(e)), [fr('h', nt(a), nt(e), nt(d)), fr('h', nt(a), nt(r2(d + e)), nt(e))], ['Der Lichtstrahl wird am Spiegel unter demselben Winkel zurückgeworfen.', 'Die beiden rechtwinkligen Dreiecke am Spiegel sind ähnlich.']),
+    frag('h', 'Höhe', 'Wie hoch ist das Gebäude oder der Baum?', h, ['Höhe zu Augenhöhe wie Abstand zu Abstand.', `\\(h = ${nt(a)} \\cdot \\frac{${nt(d)}}{${nt(e)}}\\)`], `= ${nt(a)} \\cdot \\frac{${nt(d)}}{${nt(e)}} = ${nt(h)}`, [[(a * (d + e)) / e, 'Gemessen wird vom Spiegel aus, nicht von Mia aus.']]),
+  ] });
+}
+
+function foerster() {
+  const arm = wahl([0.6, 0.65, 0.7]), stab = wahl([0.3, 0.35, 0.4]), weg = wahl([20, 30, 40, 50]), h = r2((stab * weg) / arm);
+  return folge({ text: `Ein Förster peilt einen Baum an: Er hält einen ${nk(stab)} m langen Stab senkrecht, ${nk(arm)} m vom Auge entfernt. Aus ${weg} m Entfernung zum Baum verdeckt der Stab den Baum genau.${B.foerster({ arm, stab, weg, h })}`, tex: null, schritte: [
+    ansatz('Welche Gleichung passt (\\(h\\): Baumhöhe)?', fr('h', nt(stab), weg, nt(arm)), [fr('h', nt(arm), weg, nt(stab)), fr('h', weg, nt(arm), nt(stab))], ['Das Auge ist das Zentrum \\(S\\). Stab und Baum sind parallel.', 'Höhe zu Höhe wie Entfernung zu Entfernung.']),
+    frag('h', 'Baumhöhe', 'Wie hoch ist der Baum ungefähr? Runde auf zwei Nachkommastellen.', h, ['2. Strahlensatz mit dem Auge als Zentrum.', `\\(h = ${nt(stab)} \\cdot \\frac{${weg}}{${nt(arm)}}\\)`], `\\approx ${nt(h)}`),
+  ] });
+}
+
+function fluss() {
+  const a = wahl([8, 10, 12]), c = wahl([20, 24, 30, 36, 42]), b = wahl([6, 9, 12, 15]);
+  const e = r2((b * c) / a), x = r2((b * c) / a - b);
+  return folge({ text: `Lukas will die Breite \\(x\\) eines Flusses bestimmen, ohne hinüberzugehen. Am anderen Ufer stehen zwei Bäume, laut Karte ${c} m voneinander entfernt. Lukas stellt sich ${b} m hinter sein Ufer (Punkt \\(S\\)) und steckt am Ufer zwei Stäbe so, dass jeder genau vor einem Baum erscheint. Die Stäbe sind ${a} m auseinander, beide Ufer sind parallel.${B.fluss({ a, b, c })}`, tex: null, schritte: [
+    frag('e', 'Entfernung bis zum anderen Ufer', `Wie weit ist das andere Ufer von \\(S\\) entfernt?${Math.abs(e * 100 - Math.round(e * 100)) < 1e-6 ? '' : ' Runde auf zwei Nachkommastellen.'}`, e, ['Abstände von \\(S\\) verhalten sich wie die parallelen Strecken.', `\\(\\frac{e}{${b}} = \\frac{${c}}{${a}}\\)`], `= ${b} \\cdot \\frac{${c}}{${a}} = ${nt(e)}`, [[(b * a) / c, 'Verhältnis umgedreht.']]),
+    frag('x', 'Flussbreite', 'Wie breit ist der Fluss?', x, ['Lukas steht nicht direkt am Ufer.', `Ziehe die ${b} m ab.`], `= ${nt(e)} - ${b} = ${nt(x)}`, [[e, `Von der Entfernung musst du noch die ${b} m bis zum Ufer abziehen.`]]),
+  ] });
+}
+
+function wand() {
+  const [g, sg] = wahl([[1, 1.5], [1, 2], [1.5, 2.4], [2, 2.5], [1.2, 1.6]]), k = wahl([3, 4, 5, 6]);
+  const s = r2(sg * k), w = wahl([1, 1.5, 2, 2.5]), oben = r2(g * k), h = r2(oben + w);
+  return folge({ text: `Der Schatten eines Baumes fällt teilweise auf eine Hauswand: ${nk(s)} m liegen am Boden, dann reicht er noch ${nk(w)} m an der Wand hoch. Gleichzeitig wirft ein senkrechter ${nk(g)} m langer Stab auf ebenem Boden einen ${nk(sg)} m langen Schatten.${B.wand({ s, w, h })}`, tex: null, schritte: [
+    frag('a', 'Höhe über dem Wandschatten', 'Um wie viel ist der Baum höher als der Schatten an der Wand reicht?', oben, ['Zeichne in Gedanken eine Waagrechte vom Schattenende an der Wand zum Baum.', `Das Dreieck darüber ist ähnlich zum Stab-Dreieck und ${nk(s)} m lang.`], `= ${nt(g)} \\cdot \\frac{${nt(s)}}{${nt(sg)}} = ${nt(oben)}`, [[h, 'Hier ist nur der Teil über der Waagrechten gesucht.']]),
+    frag('h', 'Baumhöhe', 'Wie hoch ist der Baum?', h, ['Der Teil an der Wand kommt noch dazu.'], `= ${nt(oben)} + ${nt(w)} = ${nt(h)}`, [[oben, 'Der Wandschatten fehlt noch.']]),
+  ] });
+}
+
+const SACH = { leicht: [schatten], mittel: [spiegel, foerster], schwer: [fluss, wand] };
 
 export const arten = [
   { id: 'erster', titel: '1. Strahlensatz' },
   { id: 'zweiter', titel: '2. Strahlensatz' },
   { id: 'abschnitte', titel: 'Abschnitte auf den Strahlen' },
-  { id: 'sach', titel: 'Sachaufgaben (Schatten, Försterdreieck)' },
+  { id: 'sach', titel: 'Sachaufgaben (Schatten, Spiegel, Fluss)' },
 ];
-const ARTSTUFE = { erster: 'leicht', zweiter: 'mittel', abschnitte: 'schwer' };
 export function neueAufgabe(stufe, art) {
   if (art === 'mix') art = wahl(arten).id;
-  if (art === 'sach') return sach(stufe);
-  return figur(ARTSTUFE[art] || stufe);
+  const st = stufen.includes(stufe) ? stufe : 'mittel';
+  if (art === 'sach') return wahl(SACH[st])();
+  return figur(TYPEN[art] ? art : { leicht: 'erster', mittel: 'zweiter', schwer: 'abschnitte' }[st], st);
 }

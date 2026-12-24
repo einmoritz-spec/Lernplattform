@@ -1,0 +1,553 @@
+{
+ "thema": "deutsch/sachtexte",
+ "titel": "Wirklich oder ausgedacht? Zwei Bücher über den Igel",
+ "kurz": "Die Kinder hören aus zwei Bilderbüchern, entscheiden mit Handzeichen, sortieren Igelkarten und malen ein wirkliches und ein ausgedachtes Igelbild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "deutsch/bilderbuch"
+ ],
+ "plan": {
+  "grobziel": "Erzählende Bilderbücher und Sachbilderbücher nach Inhalt und Absicht vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "Gemeinsamkeiten und Unterschiede zwischen Textsorten herausarbeiten und in Form, Inhalt und Intention vergleichen"
+   }
+  },
+  "grobziel2": "Beim Vorlesen sinnverstehend zuhören und das Verständnis durch Zeichen ausdrücken",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "ihr Verständnis zum Ausdruck bringen"
+   }
+  },
+  "kinderziel": "Ich merke, ob ein Bild zeigt, was es wirklich gibt, oder etwas Ausgedachtes.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorlesen aus zwei Bilderbüchern",
+     "mass": "mit einem Handzeichen",
+     "inhalt": "Wirkliches und Ausgedachtes",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "nur durch Zeigen",
+     "erw": "mit einem Grund aus Bild oder Erzählung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Igelkarten",
+     "mass": "durch Legen und Sagen",
+     "inhalt": "Bilder nach wirklich, ausgedacht oder beidem",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "vier eindeutige Karten",
+     "erw": "sieben Karten mit Grenzfall und Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Blatt",
+     "mass": "mit je einem passenden Bild",
+     "inhalt": "ein wirkliches und ein erfundenes Igelbild",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "je ein Bild mit Karte als Vorbild",
+     "erw": "mit zwei Dingen je Feld und einem Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Kreisgespräch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "zu einer Frage das passende Buch",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf ein Buch",
+     "erw": "mit einem Grund „weil …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Zwei Bücher, ein Tier",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt zwei Bilderbücher zum selben Tier in die Kreismitte, zum Beispiel zum Igel, beide zugeschlagen. Wartet.\nFragt: „Was ist auf beiden Büchern? Was seht ihr auf dem einen, was nicht auf dem anderen?“\nFragt: „Was glaubt ihr, was in den Büchern passiert?“\nSagt: „Heute finden wir heraus: Erzählt ein Buch eine Geschichte oder erklärt es etwas Wirkliches?“",
+    "kinder": "Schauen und zeigen.\nSagen: „Auf beiden ist ein Igel.“ „Der eine hat einen Schal.“ „Der andere sieht aus wie ein echter.“\nVermuten: „Der mit dem Schal erlebt etwas.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Bilderbücher zum selben Tier"
+     }
+    ],
+    "kommentar": "Zwei Bücher nebeneinander machen den Unterschied zu einer Frage, auf die jedes Kind eine Vermutung hat.",
+    "kommentarAp": "Jede Beobachtung zählt, auch eine zu Farbe oder Form."
+   },
+   {
+    "phase": "Verstehensphase: Hören und zeigen",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht zwei Handzeichen vor: „Gibt es das wirklich? Dann legt die flache Hand aufs Knie. Ist es ausgedacht? Dann dreht einen Finger in der Luft, wie einen Zauberstab.“ Probt beide.\nLiest abwechselnd zwei Seiten aus jedem Buch und zeigt die Bilder. Hält nach etwa jeder zweiten Aussage an: „Gibt es das wirklich?“\nFragt nach: „Woher weißt du das? Schau auf das Bild.“\nNennt am Ende beide Arten: „Das Buch mit der Geschichte ist ein erzählendes Bilderbuch. Das andere ist ein Sachbilderbuch.“ Legt unter jedes Buch das passende Zeichen.\nSagt: „Manchmal ist beides drin. Dann dürft ihr beide Zeichen zeigen.“",
+    "kinder": "Hören zu, schauen und zeigen die Handzeichen.\nSagen: „Ein Igel kann nicht sprechen.“ „Stacheln hat er wirklich.“\nSprechen die Wörter Sachbuch und Geschichte nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Bilderbücher zum selben Tier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für die zwei Bucharten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ersatztexte zum Vorlesen"
+     }
+    ],
+    "kommentar": "Die Handzeichen verlangen bei jeder Seite eine Entscheidung, ohne dass gelesen wird. Die Begriffe kommen erst, wenn die Kinder den Unterschied schon erlebt haben.",
+    "kommentarAp": "Zeigen ist immer erlaubt. Niemand muss laut begründen.",
+    "auftrag": [
+     "11 Minuten",
+     "Höre zu und zeige: Gibt es das wirklich oder ist es ausgedacht?",
+     "Die ganze Klasse",
+     "Die zwei Handzeichen, die Bilder",
+     "Fertig, wenn die vier Seiten gelesen sind.",
+     "Die Lehrkraft schaut auf die Hände.",
+     "Zwei Bücher"
+    ]
+   },
+   {
+    "phase": "Übungsphase: Igelkarten sortieren",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt je Paar zwei Zeichenkärtchen auf den Tisch: links die Lupe, rechts den Stern. Gibt jedem Paar das Tütchen mit den Karten A, C, D und E. Schnelle und sichere Paare bekommen B, F und G gleich oder nach den ersten drei Karten dazu.\nSagt: „Nehmt abwechselnd eine Karte. Sagt: Das gibt es wirklich. Oder: Das ist ausgedacht. Passt eine Karte zu beidem, legt sie in die Mitte.“\nHilft, wo Paare streiten: „Was auf der Karte gibt es wirklich? Was nicht?“\nZeigt nach sieben Minuten allen die Karte G mit der Sprechblase: „Dieser Igel sagt: Ich fresse Käfer. Wohin legt ihr die Karte und warum?“",
+    "kinder": "Ziehen abwechselnd, sagen den Satz und legen die Karte.\nBei der Sprechblase sagen manche: „Der Igel kann nicht sprechen.“ „Aber Käfer frisst er wirklich.“\nLegen die Karte in die Mitte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Igelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen für die Tische"
+     }
+    ],
+    "kommentar": "Das Sortieren überträgt die Unterscheidung vom Buch auf einzelne Bilder. Die Sprechblase hält bewusst beides zugleich aus.",
+    "kommentarAp": "Zu zweit und mit festem Wechsel kommt jedes Kind zum Zug.",
+    "auftrag": [
+     "10 Minuten",
+     "Sortiert die Igelkarten: wirklich, ausgedacht oder beides.",
+     "Zu zweit",
+     "Zeichenkärtchen Lupe und Stern",
+     "Fertig, wenn alle eure Karten liegen.",
+     "Schaut beim Nachbarpaar: Liegt eine Karte anders?",
+     "Igelkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert vier Karten: A Käfer, C Winternest, D Fahrrad, E Kakao. Zeigt statt zu sprechen mit den Handzeichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert alle sieben Karten, sagt zu jeder einen Grund und beschreibt nach der Sprechblase eine weitere Karte, die beides zeigt."
+     }
+    ]
+   },
+   {
+    "phase": "Anwendungsphase: Meine zwei Igelbilder",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Blatt: oben die Lupe, unten der Stern.\nSagt: „Oben malst du etwas, das ein Igel wirklich tut. Unten malst du eine erfundene Igelgeschichte.“\nFragt beim Herumgehen: „Gibt es das? Woher weißt du es?“ und hört auf die Antwort.\nErinnert nach acht Minuten: „Noch eine kleine Sache, dann legen wir die Stifte weg.“",
+    "kinder": "Malen oben zum Beispiel einen Igel mit Käfer im Laub, unten einen Igel mit Mütze im Bus.\nErzählen leise, was zu sehen ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Doppelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Selbst zu malen zwingt dazu, die beiden Arten auch zu unterscheiden, wenn niemand eine Karte vorgibt.",
+    "kommentarAp": "Jedes Bild ist richtig, solange das Kind die Seite erklären kann.",
+    "auftrag": [
+     "10 Minuten",
+     "Male oben etwas Wirkliches und unten etwas Ausgedachtes über den Igel.",
+     "Allein",
+     "Igelkarten auf dem Tisch",
+     "Fertig, wenn oben und unten etwas zu sehen ist.",
+     "Zeige deinem Nachbarkind die Lupe und den Stern.",
+     "Doppelbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt je ein großes Bild und darf eine Igelkarte als Vorbild nebenlegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt in jedem Feld zwei Dinge und erzählt oben in einem Satz, was wirklich ist, und unten, was erfunden ist."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welches Buch nehme ich wann?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet drei Kinder, ihr Blatt zu zeigen. Die anderen zeigen zu jedem Bild: Hand aufs Knie oder Zauberfinger.\nStellt beide Bücher auf: „Du willst wissen, was ein Igel frisst. Welches Buch nimmst du?“ „Du willst eine Gutenachtgeschichte. Welches?“\nFragt: „Woran merkt ihr, was ein Buch tut?“\nDaumenprobe: „Ich kann sagen, ob ein Bild wirklich oder ausgedacht ist.“",
+    "kinder": "Zeigen zu den Bildern die Handzeichen.\nZeigen auf das passende Buch und sagen: „Das, da ist ein echter Igel drin.“\nSagen: „Wenn der Igel Kleider trägt, ist es ausgedacht.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Bilderbücher"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Doppelbild"
+     }
+    ],
+    "kommentar": "Die Frage nach dem Anlass zeigt, wozu die Unterscheidung nützt. Die Antworten sind die Zusammenfassung der Stunde in Kindersprache.",
+    "kommentarAp": "Freiwillig zeigen. Die Gruppe schaut wohlwollend."
+   }
+  ],
+  "material": "2 Bilderbücher zum selben Tier (erzählend und Sachbilderbuch), bei Igel passen sie zu den Karten\nJe Paar: 7 Igelkarten, 2 Zeichenkärtchen (Lupe, Stern)\nJe Kind: Blatt „Doppelbild“, Buntstifte\n2 große Zeichenschilder, 1 Stapel Bücher aus der Klassenbücherei für die Reserve",
+  "notizen": "Plan B\n– Keine zwei Bücher zum Igel: ein anderes Tier wählen oder die Ersatztexte vorlesen und dazu die Karten zeigen.\n– Unruhe beim Hören: nach jeder Seite ein kurzes Aufstehen, Arme wie Stacheln.\n– Zeit knapp: nur sechs Karten ohne Sprechblase sortieren, die Sprechblase zeigt die Lehrkraft allen.\nAuswahl der Bücher\n– Erzählendes Buch: Tier spricht oder trägt Kleidung und erlebt etwas.\n– Sachbuch: Fotos oder genaue Zeichnungen, kurzer Text zum Leben des Tiers.\n– Nur Seiten zeigen, nichts abfotografieren oder kopieren.\nErwartete Ergebnisse\n– Käfer, Einrollen, Winternest: wirklich. Fahrrad, Kakao, Schulweg: ausgedacht. Sprechblase: beides.",
+  "sachanalyse": "Zwei Arten von Bilderbüchern\n– Man kann ein Bilderbuch in erzählendes Bilderbuch und Sachbilderbuch unterscheiden [[thi 222]]\n– Das erzählende Bilderbuch greift Themen der kindlichen Lebenswelt in erfundener Form auf [[thi 222]]\n– Im Sachbilderbuch veranschaulichen Bild und Text vor allem Themen aus Natur, Technik und Umwelt [[thi 222]]\n– Die Grenzen sind teilweise unscharf, es gibt auch erzählende Bücher mit Lernanteilen [[thi 222]]\nBild und Sprache\n– Bilderbücher verbinden Bild und Sprache, um zu erzählen oder zu informieren [[staiger22 4]]\n– Viel Bild heißt nicht automatisch leichter verständlich, diese Annahme unterschätzt Kinder und das Medium [[staiger22 5]]\n– Bei Sachtexten soll eindeutig sein, auf welche Wirklichkeit sie sich beziehen, bei Literatur kann das offen bleiben [[zabka22 50]]\nBegriffe im Lehrplan\n– Kinder unterscheiden Merkmale erzählender Texte und verschiedene Sorten von Sachtexten, das Sachbuch gehört dazu [[lpdlsa26 20]]",
+  "lernvoraussetzungen": "Die Kinder kennen Bilderbücher aus dem Vorlesen und wissen, dass Geschichten erfunden sein können. Lesen ist nicht nötig, Zuhören, Zeigen und Malen genügen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer Vorleseszene einige Minuten folgen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Zeichen für zwei Antworten nutzen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Dinge, Tiere und ihr Verhalten auf Bildern beschreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was in einem Buch steht, ist wahr."
+    },
+    {
+     "t": "Ein sprechendes Tier gibt es auch wirklich, wenn es so gemalt ist."
+    },
+    {
+     "t": "Ein Buch mit Bildern ist immer eine Geschichte."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weniger Karten und nur Handzeichen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Grund nennen und eine eigene Karte erfinden für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter wirklich und ausgedacht bei jeder Handbewegung mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei Bücher vorher auswählen und die Vorlesestellen markieren",
+     "art": "material"
+    },
+    {
+     "t": "Kartensätze vor der Stunde schneiden und paarweise in Tütchen packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "In der Schul- oder Stadtbücherei zwei Bilderbücher zum selben Tier ausleihen und je zwei Seiten zum Vorlesen markieren",
+    "tage": 10
+   },
+   {
+    "t": "Die Vorleseseiten selbst laut lesen und prüfen, ob darin Wirkliches und Ausgedachtes deutlich vorkommen",
+    "tage": 3
+   },
+   {
+    "t": "Igelkarten und Zeichenkärtchen drucken und schneiden: zwölf Tütchen mit A, C, D, E und den Kärtchen, zwölf Umschläge mit B, F, G",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren und zwei große Zeichenschilder drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Igelkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "A",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='20 40 180 95' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M34 108L34 108L22 99L37 94L29 81L45 82L42 67L57 73L61 58L72 68L81 56L88 69L101 60L103 75L118 71L114 85L130 86Q130 86 144 100Q130 110 114 108Z'/><circle cx='122' cy='92' r='3'/><circle cx='145' cy='100' r='4' fill='black'/><path d='M54 108v10h9M98 108v10h9'/><ellipse cx='172' cy='108' rx='11' ry='8'/><path d='M172 100v16M163 103l-7-5M161 109l-8 1M164 114l-6 6M181 103l7-5M183 109l8 1M180 114l6 6'/><path d='M6 122h188'/></svg>"
+     },
+     {
+      "v": "B",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='30 8 145 132' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M130 74L143 85L127 89L135 104L118 102L120 119L105 111L101 127L90 114L79 127L75 111L60 119L62 102L45 104L53 89L37 85L50 74L37 63L53 59L45 44L62 46L60 29L75 37L79 21L90 34L101 21L105 37L120 29L118 46L135 44L127 59L143 63L130 74Z'/><path d='M122 104q20 2 34 16-20 6-40-6'/><circle cx='156' cy='120' r='4' fill='black'/><circle cx='134' cy='110' r='2'/><path d='M62 58l8 12M84 46l4 14M106 52l-4 14M64 90l12 8M92 76l6 12M112 80l-8 12'/><path d='M20 134h170'/></svg>"
+     },
+     {
+      "v": "C",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 5 205 150' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(34 48) rotate(-35) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(78 34) rotate(25) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(124 40) rotate(-20) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><path d='M47 104L36 96L49 92L42 81L56 82L54 69L66 74L69 62L79 70L86 60L93 71L103 63L105 76L118 72L114 84L128 85Q128 85 140 97Q128 106 115 104Z' fill='white'/><path d='M116 90q5 4 10 0'/><circle cx='141' cy='97' r='3' fill='black'/><path d='M170 52h12l-12 14h12M188 26h10l-10 11h10'/><g transform='translate(24 100) rotate(-70) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(36 126) rotate(50) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(70 128) rotate(100) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(106 126) rotate(75) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(142 128) rotate(115) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(172 110) rotate(35) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g></svg>"
+     },
+     {
+      "v": "D",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='20 28 165 118' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='52' cy='116' r='26'/><circle cx='150' cy='116' r='26'/><path d='M52 116L86 80H128L150 116M86 80L100 116H52M100 116L128 80M128 80l-6-16h14M78 74h16'/><path d='M59 66L59 66L51 60L60 57L56 49L65 50L64 41L73 44L75 35L82 41L88 34L92 42L100 36L101 45L111 43L108 52L118 52Q118 52 127 61Q118 67 108 66Z'/><circle cx='113' cy='56' r='2'/><circle cx='128' cy='61' r='2' fill='black'/><path d='M71 66v6h6M98 66v6h6'/></svg>"
+     },
+     {
+      "v": "E",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 40 192 105' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M24 108L24 108L13 100L27 95L20 84L34 84L32 71L45 76L48 63L59 72L67 61L73 73L85 65L86 78L100 74L96 87L111 88Q111 88 123 101Q111 110 96 108Z'/><circle cx='104' cy='94' r='3'/><circle cx='124' cy='101' r='4' fill='black'/><path d='M42 108v9h8M82 108v9h8'/><path d='M120 108h80M128 108v34M192 108v34'/><path d='M138 72h30v24q0 12-15 12t-15-12z'/><path d='M168 78q16 0 12 12t-14 10M146 62q-6-8 0-16M160 62q-6-8 0-16'/></svg>"
+     },
+     {
+      "v": "F",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='25 22 215 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M56 100L44 91L59 86L51 73L67 74L64 59L79 65L83 50L94 60L103 48L110 61L123 52L125 67L140 63L136 77L152 78Q152 78 166 92Q152 102 136 100Z'/><circle cx='144' cy='84' r='3'/><circle cx='167' cy='92' r='4' fill='black'/><path d='M76 100v10h9M120 100v10h9'/><rect x='66' y='34' width='48' height='42' rx='9' fill='white'/><path d='M66 52q24 14 48 0M90 55v8M80 34q10-14 20 0M80 76q-4 14 8 24M108 76q6 12 0 24'/><path d='M186 130V88l23-22 23 22v42zM202 130v-20h14v20M209 66V34h18l-5 7 5 7h-18'/><circle cx='209' cy='91' r='7'/><path d='M30 130h206'/></svg>"
+     },
+     {
+      "v": "G",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 0 190 140' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M25 126L25 126L14 118L27 114L20 103L34 104L32 91L44 96L47 84L57 92L64 82L71 93L81 85L83 98L96 94L92 106L106 107Q106 107 118 119Q106 128 93 126Z'/><circle cx='99' cy='112' r='3'/><circle cx='119' cy='119' r='3' fill='black'/><path d='M42 126v8h8M79 126v8h8'/><path d='M96 20q0-14 16-14h60q18 0 18 16v34q0 16-18 16h-40l-18 14 4-16q-22-4-22-18z'/><ellipse cx='144' cy='40' rx='11' ry='8'/><path d='M144 32v16M135 35l-7-5M133 41l-8 1M136 46l-6 6M153 35l7-5M155 41l8 1M152 46l6 6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen für die zwei Bucharten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "wirklich",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "ausgedacht",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6l7 18 19 1-15 12 5 19-16-11-16 11 5-19L6 25l19-1z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichen für die Tische",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "wirklich",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "ausgedacht",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6l7 18 19 1-15 12 5 19-16-11-16 11 5-19L6 25l19-1z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ersatztexte zum Vorlesen",
+    "art": "text",
+    "text": "Erzählend: Pips und der Schal\nPips, der Igel, wachte auf und fror. „Ich brauche einen Schal“, sagte er. Er fuhr mit dem Rad zum Laden. Dort kaufte er einen roten Schal und trank danach eine Tasse Kakao.\n\nErklärend: So lebt der Igel\nDer Igel ist nachts unterwegs. Er frisst vor allem Insekten, zum Beispiel Käfer und Raupen. Wenn Gefahr droht, rollt er sich ein. Seine Stacheln schützen ihn. Im Winter schläft er in einem Nest aus Laub."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Bücher sortieren",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt jeder Gruppe drei Bücher aus der Klassenbücherei hin.\nSagt: „Schaut Titel, Bilder und eine Seite an. Legt die Bücher zur Lupe, zum Stern oder in die Mitte.“\nFragt: „Was hat euch geholfen zu entscheiden?“",
+   "kinder": "Blättern, betrachten und legen jedes Buch zu einem Zeichen.\nSagen: „Da sind echte Fotos, das ist Sachbuch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 3 Bücher"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Zeichen für die Tische"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Bilder früh fertig sind. Die Kinder übertragen die Unterscheidung auf neue Bücher und merken, dass manche Bücher nicht sofort eindeutig sind. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder bekommen Bilderbücher vorgelesen und sehen Filme, in denen Tiere sprechen oder Kleider tragen. Sie fragen oft, ob es das wirklich gibt. Genau diese Frage wird heute zu einem Werkzeug, mit dem sie Bücher unterscheiden.",
+   "zukunft": "Aus der Unterscheidung wirklich oder ausgedacht wird später das Wissen über Textsorten, Sachtexte und Erzählungen. Sie ist auch die erste Form davon, eine Quelle zu prüfen: Was soll dieses Bild oder dieser Satz, und darf ich ihm als Auskunft glauben?",
+   "exemplar": "Die zwei Igelbücher stehen für die Unterscheidung von erzählenden und erklärenden Medien, die auch für Filme und Hörspiele gilt. Die Sprechblase zeigt exemplarisch, dass ein Buch beides tun kann.",
+   "struktur": "Entscheidend sind zwei Fragen: Gibt es das, was gezeigt wird, und will die Seite eine Geschichte erzählen oder etwas erklären? Meist passen beide zusammen, aber nicht immer. Darum gibt es eine Mitte.",
+   "zugang": "Zwei Bücher zum selben Tier machen den Unterschied sichtbar, weil sonst alles gleich ist. Die Handzeichen lassen jedes Kind mitentscheiden, auch wenn es noch nicht sprechen mag oder wenig Deutsch spricht. Die Karten zeigen große, einfache Zeichnungen.",
+   "reduktion": "Auf zwei Arten und eine Mitte beschränkt. Unterschiedliche Sachtextsorten, Gattungen und Layout bleiben weg. Gesagt wird „wirklich“ und „ausgedacht“ statt fiktional und faktual. Die Vereinfachung ist vertretbar, weil auch in Geschichten Wirkliches vorkommt und die Mitte dafür offen bleibt.",
+   "methodik": "Erst das Vorlesen mit Handzeichen, dann die Begriffe, dann das Legen in Paaren und erst dann eigenes Malen. So wird die Unterscheidung mehrfach gebraucht, ohne zu lesen. Die Karten sind eigene Zeichnungen, damit keine Buchseiten kopiert werden müssen und die Sortierung auch ohne passende Bücher gelingt.",
+   "diff": "Alle hören, sortieren und malen. Basis hat vier eindeutige Karten und antwortet mit Zeichen. Erweitert bekommt alle sieben Karten, begründet und erfindet eine weitere. Die Lehrkraft entscheidet beim Sortieren: Wer drei Karten ohne Zögern legt, nimmt die übrigen dazu.",
+   "schwierig": "Ein Kind hält ein sprechendes Tier für echt: auf das Zauberfinger-Zeichen zeigen und fragen, ob es schon einen Igel reden gehört hat. Ein Kind sagt bei Stacheln „ausgedacht“: das Sachbuchbild danebenlegen. Bei der Sprechblase streiten Paare: beide Teile nacheinander zeigen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vorlesen aus zwei Bilderbüchern mit einem Handzeichen Wirkliches und Ausgedachtes unterscheiden.",
+   "Die Schülerinnen und Schüler können mit den Igelkarten durch Legen und Sagen Bilder nach wirklich, ausgedacht oder beidem ordnen.",
+   "Die Schülerinnen und Schüler können auf dem Blatt mit je einem passenden Bild ein wirkliches und ein erfundenes Igelbild gestalten.",
+   "Die Schülerinnen und Schüler können im Kreisgespräch mit eigenen Worten zu einer Frage das passende Buch auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Doppelbild",
+   "s": {
+    "titel": "Mein Igel",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 208' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='3' width='164' height='97' rx='5'/><rect x='3' y='108' width='164' height='97' rx='5'/><g transform='translate(8 8) scale(0.34)'><circle cx='26' cy='26' r='16'/><path d='M38 38l18 18'/></g><g transform='translate(8 113) scale(0.34)'><path d='M32 6l7 18 19 1-15 12 5 19-16-11-16 11 5-19L6 25l19-1z'/></g></svg>",
+     "ratio": 1.224,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

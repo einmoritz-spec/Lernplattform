@@ -7,7 +7,7 @@ export const bausteine = bauePaket('natuerliche-zahlen', {
     { text: 'Die Zahl 51 ist eine Primzahl.', wahr: false, grund: 'Es gilt \\(51 = 3 \\cdot 17\\).' },
     { text: 'Der ggT von 12 und 18 ist 6.', wahr: true },
     { text: 'Das kgV von 4 und 6 ist 24.', wahr: false, grund: 'Das kgV ist 12.' },
-    { text: 'Die Zahl 0 ist durch jede natürliche Zahl teilbar.', wahr: true },
+    { text: 'Die Zahl 0 ist durch jede natürliche Zahl außer 0 teilbar.', wahr: true },
   ],
   fehlerSpez: () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 9);
     return { text: `Jonas berechnet \\(${a} + ${b} \\cdot ${c}\\).`, zeilen: [`${a} + ${b} \\cdot ${c} = ${a + b} \\cdot ${c}`, `= ${(a + b) * c}`], fz: 0, erkl: 'Punktrechnung geht vor Strichrechnung.', frage2: 'Wie groß ist der Wert richtig?', soll: a + b * c, loes2: `\\(${a} + ${b * c} = ${a + b * c}\\)` }; },

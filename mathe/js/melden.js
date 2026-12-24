@@ -10,9 +10,13 @@ const melde = (o) => window.LPMelden?.eintrag({ x: X, ...o });
 const neueId = () => `m${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
 
 const FORMEL = /(\\\(.+?\\\))/s;
+// Zeichnungen fallen weg, ihre Beschriftung wäre ohne Bild unlesbar. Der Anker hält Leerzeichen am Anfang eines Teils
+const teilText = (t) => new DOMParser().parseFromString(`<body><i></i>${t.replace(/<\/t[dh]>/gi, ' | ').replace(/<\/?(br|p|li|div|table|tr)\b[^>]*>/gi, ' ')}`, 'text/html').body.textContent.replace(/\s+/g, ' ');
 export function klartext(html) {
-  return String(html ?? '').split(FORMEL).map((t, i) => (i % 2 ? t : new DOMParser().parseFromString(t.replace(/<(br|\/p|\/li|\/div|\/td)\b[^>]*>/gi, ' '), 'text/html').body.textContent.replace(/\s+/g, ' '))).join('').trim();
+  return String(html ?? '').replace(/<svg[\s\S]*?<\/svg>/gi, ' ').split(FORMEL).map((t, i) => (i % 2 ? t : teilText(t))).join('').replace(/(\| )+(?=\||$)/g, '').replace(/ {2,}/g, ' ').trim();
 }
+// Kürzen, ohne eine Formel zu zerschneiden
+const kurz = (t, n = 200) => { if (t.length <= n) return t; const k = t.slice(0, n).replace(/\s\S*$/, ''), i = k.lastIndexOf('\\('); return `${(i > k.lastIndexOf('\\)') ? k.slice(0, i) : k).trimEnd()} …`; };
 const f = (t) => `\\(${t}\\)`;
 const wert = (v) => { const w = String(v ?? '').trim(); if (!w) return '–'; try { return f(tex(einlesen(w))); } catch { return w; } };
 
@@ -22,7 +26,7 @@ export function eingabeText(s, a) {
   if (a == null) return '';
   const teile = () => {
     if (e.art === 'ziehen') return e.karten.map((k) => `${k.text} → ${e.namen?.[a[k.id]] || '–'}`);
-    if (e.art === 'auswahl') { const o = e.optionen.find((x) => String(x.id) === String(a)); return [o ? o.text : wert(a)]; }
+    if (e.art === 'auswahl') { const o = e.optionen.find((x) => String(x.id) === String(a)); return [o ? klartext(o.text) || `Bild ${e.optionen.indexOf(o) + 1}` : wert(a)]; }
     if (e.art === 'felder') return e.felder.map((x) => [x.label ? f(x.label) : '', wert(a[x.name]), x.nach ? f(x.nach) : ''].filter(Boolean).join(' '));
     if (e.art === 'menge') return a.keine ? ['keine Lösung'] : a.werte.map(wert);
     if (e.art === 'punkte') return a.keine ? ['keiner'] : a.punkte.map((p) => `(${wert(p.x)} | ${wert(p.y)})`);
@@ -33,7 +37,7 @@ export function eingabeText(s, a) {
   };
   try { return klartext(teile().join('; ')); } catch { return klartext(typeof a === 'object' ? JSON.stringify(a) : a); }
 }
-const aufgabeText = (a) => { const t = Array.isArray(a?.tex) ? a.tex[0] : a?.tex; return t ? f(t) : klartext(a?.text).slice(0, 160); };
+const aufgabeText = (a) => { const t = Array.isArray(a?.tex) ? a.tex[0] : a?.tex; return t ? f(t) : kurz(klartext(a?.text)); };
 const fehlerVon = (aufgabe, s, antwort) => ({ q: `${aufgabeText(aufgabe)} · ${klartext(s.titel)}`, e: eingabeText(s, antwort), r: klartext(s.loesung) });
 
 // Eine Aufgabe von Anfang bis Ende. merk: Stand einer angefangenen Aufgabe (i, z, d) nach dem Neuladen
@@ -69,7 +73,7 @@ function frueheres(speicher) {
     const d = Math.min(Math.round((e.dauer ?? (e.ende - e.zeit) / 1000) || 0), 3600);
     if (e.art === 'arbeit') { const l = (e.themen || []).map((t) => n[t]).filter(Boolean); return [{ i: `m${e.eid}`, u: `arbeit:${(e.themen || []).join('+')}`, t: `Klassenarbeit${l.length ? ': ' + l.join(', ') : ''}`, th: l.join(', '), art: 'arbeit', z: e.zeit, d, n: e.max, ok: e.p, fertig: true }]; }
     if (e.art !== 'aufgabe' || !m[e.id]) return [];
-    const q = Array.isArray(e.tex) ? e.tex[0] : e.tex, falsch = Object.values(e.schritte || {}).flatMap((p) => (p.fehl || []).map((a) => ({ q: `${q ? f(q) : klartext(e.text).slice(0, 160)} · ${klartext(p.titel)}`, e: typeof a === 'string' ? wert(a) : Object.values(a).flat().filter((v) => typeof v === 'string').map(wert).join('; ') })));
+    const q = Array.isArray(e.tex) ? e.tex[0] : e.tex, falsch = Object.values(e.schritte || {}).flatMap((p) => (p.fehl || []).map((a) => ({ q: `${q ? f(q) : kurz(klartext(e.text))} · ${klartext(p.titel)}`, e: typeof a === 'string' ? wert(a) : Object.values(a).flat().filter((v) => typeof v === 'string').map(wert).join('; ') })));
     return [{ i: `m${e.eid}`, u: e.id, ...m[e.id], st: e.stufe, z: e.zeit, d, fertig: !!e.fertig, f: falsch, h: { tipps: e.tipps || 0, muster: !!e.muster, loesung: !!e.aufgedeckt } }];
   });
 }

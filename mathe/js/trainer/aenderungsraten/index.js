@@ -4,7 +4,7 @@ import { Polynom } from '../../core/polynom.js';
 import { Bruch } from '../../core/bruch.js';
 const P = (l) => new Polynom(l.map((v) => Bruch.ausDezimal(v)));
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, nichtNull, zahlWert, dezTex, T, artZweig } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, zahlWert, dezTex, T } from '../gemeinsam.js';
 import { merke } from '../../core/diagnose.js';
 
 export const titel = 'Änderungsraten';
@@ -18,24 +18,28 @@ export const arten = [
   { id: 'sachaufgabe', titel: 'Sachaufgabe: Geschwindigkeit' },
 ];
 export function neueAufgabe(stufe, art) {
-  ({ stufe } = artZweig(art, { funktion: stufe === 'schwer' ? 'mittel' : stufe, sachaufgabe: 'schwer' }, stufe));
+  if (art === 'mix') art = wahl(arten).id;
+  // ohne gewählte Art: schwer ist die Sachaufgabe, sonst der Funktionsterm
+  const istSach = art ? art === 'sachaufgabe' : stufe === 'schwer';
+  // funktion schwer: an welcher Stelle ist die lokale Rate so groß wie die mittlere?
+  const umkehr = !istSach && stufe === 'schwer';
   let p, x1, x2, x0, text, einheit = '', name = 'f', vName = 'x', sach = null;
-  if (stufe === 'schwer') {
-    const v0 = wahl([15, 20, 25]), h0 = wahl([0, 1, 2]);
+  if (istSach) {
+    const v0 = wahl([15, 20, 25, 30]), h0 = wahl([0, 1, 2]);
     p = P([h0, v0, -5]); name = 'h'; vName = 't';
-    x1 = 0; x2 = wahl([1, 2]); x0 = wahl([1, 2, 3]);
+    x1 = stufe === 'schwer' ? 1 : 0; x2 = x1 + wahl([1, 2]); x0 = stufe === 'leicht' ? wahl([1, 2]) : wahl([1, 2, 3]);
     sach = { v0, h0, tS: v0 / 10 };
     sach.th = wahl([
       { satz: 'Ein Ball wird senkrecht nach oben geworfen. Seine', der: 'der Ball', sein: 'seine' },
       { satz: 'Ein Stein wird senkrecht nach oben geworfen. Seine', der: 'der Stein', sein: 'seine' },
       { satz: 'Eine Spielzeugrakete wird senkrecht nach oben abgeschossen. Ihre', der: 'die Spielzeugrakete', sein: 'ihre' },
-      { satz: 'Ein Wasserball wird senkrecht nach oben geschlagen. Seine', der: 'der Wasserball', sein: 'seine' },
+      { satz: 'Ein Tennisball wird senkrecht nach oben geschlagen. Seine', der: 'der Tennisball', sein: 'seine' },
     ]);
     text = `${sach.th.satz} Höhe (in m) nach \\(t\\) Sekunden ist \\(h(t)\\).`;
     einheit = '\\tfrac{\\text{m}}{\\text{s}}';
   } else {
-    p = stufe === 'leicht' ? P([zufall(-3, 3), zufall(-3, 3), nichtNull(-2, 2) / 2]) : P([zufall(-2, 2), zufall(-3, 3), 0, wahl([0.25, -0.25, 0.5, -0.5])]);
-    x1 = zufall(-3, 0); x2 = x1 + zufall(2, 4); x0 = zufall(-2, 2);
+    p = stufe === 'leicht' ? P([zufall(-3, 3), zufall(-3, 3), wahl([1, -1, 2, 0.5])]) : umkehr ? P([zufall(-5, 5), zufall(-6, 6), wahl([1, -1, 2, -2, 0.5, -0.5])]) : P([zufall(-2, 2), zufall(-3, 3), 0, wahl([0.25, -0.25, 0.5, -0.5])]);
+    x1 = stufe === 'leicht' ? zufall(0, 1) : zufall(-3, 0); x2 = x1 + (umkehr ? wahl([2, 3, 4, 5]) : zufall(2, 4)); x0 = zufall(-2, 3);
     text = `Gegeben ist die Funktion \\(f\\).`;
   }
   const f = (x) => p.wert(x), d = p.ableitung();
@@ -43,7 +47,7 @@ export function neueAufgabe(stufe, art) {
   const fertig = [], gez = new Set();
   const S = {
     werte: () => ({
-      id: 'werte', titel: 'Funktionswerte',
+      id: 'werte', titel: 'Funktionswerte', _soll: [f(x1), f(x2)],
       frage: `Berechne \\(${name}(${x1})\\) und \\(${name}(${x2})\\).`,
       eingabe: { art: 'felder', felder: [{ name: 'a', label: `${name}(${x1}) =`, vorschau: false }, { name: 'b', label: `${name}(${x2}) =`, vorschau: false }] },
       pruefe: (w) => {
@@ -59,7 +63,7 @@ export function neueAufgabe(stufe, art) {
       zusammenfassung: () => `\\(${name}(${x1}) = ${dezTex(f(x1), 3)},\\ ${name}(${x2}) = ${dezTex(f(x2), 3)}\\)`,
     }),
     ms: () => ({
-      id: 'ms', titel: 'Mittlere Änderungsrate',
+      id: 'ms', titel: 'Mittlere Änderungsrate', _soll: [ms],
       frage: `Berechne die mittlere Änderungsrate im Intervall \\([${x1};\\ ${x2}]\\)${sach ? ' – die Durchschnittsgeschwindigkeit' : ''}.`,
       eingabe: { art: 'felder', felder: [{ name: 'm', label: 'm_s =', nach: einheit, vorschau: false }] },
       pruefe: (w) => {
@@ -78,7 +82,7 @@ export function neueAufgabe(stufe, art) {
       zusammenfassung: () => `\\(m_s ${Number.isInteger(+ms.toFixed(9)) ? '=' : '\\approx'} ${dezTex(ms, 3)}\\)`,
     }),
     mt: () => ({
-      id: 'mt', titel: 'Lokale Änderungsrate',
+      id: 'mt', titel: 'Lokale Änderungsrate', _soll: [mt],
       frage: `Berechne die lokale Änderungsrate an der Stelle \\(${vName} = ${x0}\\)${sach ? ' – die Momentangeschwindigkeit' : ''}.`,
       eingabe: { art: 'felder', felder: [{ name: 'm', label: `${name}'(${x0}) =`, nach: einheit, vorschau: false }] },
       pruefe: (w) => {
@@ -94,7 +98,7 @@ export function neueAufgabe(stufe, art) {
       loesung: `\\(${name}'(${x0}) = ${dezTex(mt, 3)}\\)`, loesungWert: true, zusammenfassung: () => `\\(${name}'(${x0}) = ${dezTex(mt, 3)}\\)`,
     }),
     hoch: () => ({
-      id: 'hoch', titel: 'Höchster Punkt',
+      id: 'hoch', titel: 'Höchster Punkt', _soll: [sach?.tS],
       frage: `Wann erreicht ${sach.th.der} ${sach.th.sein} größte Höhe? (Dort ist die Geschwindigkeit 0.)`,
       eingabe: { art: 'felder', felder: [{ name: 't', label: 't =', nach: '\\text{ s}', vorschau: false }] },
       pruefe: (w) => {
@@ -110,20 +114,39 @@ export function neueAufgabe(stufe, art) {
       loesung: `\\(${d.tex().replace(/x/g, 't')} = 0 \\Rightarrow t = ${dezTex(sach?.tS ?? 0, 2)}\\text{ s}\\)`, loesungWert: true, zusammenfassung: () => `\\(t = ${dezTex(sach?.tS ?? 0, 2)}\\text{ s}\\)`,
     }),
   };
-  const reihe = stufe === 'leicht' ? ['werte', 'ms', 'mt'] : stufe === 'mittel' ? ['ms', 'mt'] : ['ms', 'mt', 'hoch'];
+  const xg = (x1 + x2) / 2; // bei Parabeln liegt die gesuchte Stelle in der Mitte
+  S.xg = () => ({
+    id: 'xg', titel: 'Gleiche Änderungsrate',
+    frage: `An welcher Stelle \\(x\\) ist die lokale Änderungsrate so groß wie die mittlere Änderungsrate im Intervall \\([${x1};\\ ${x2}]\\)?`,
+    _soll: [xg],
+    eingabe: { art: 'felder', felder: [{ name: 'v0', label: 'x =', vorschau: false }] },
+    pruefe: (w) => {
+      if (nahe(w.v0, xg)) return { ok: true };
+      if (nahe(w.v0, ms)) return { ok: false, hinweis: 'Das ist die mittlere Änderungsrate selbst. Gesucht ist die Stelle \\(x\\), an der \\(f\'(x)\\) diesen Wert hat.' };
+      if (nahe(w.v0, d.wert(ms))) return { ok: false, hinweis: 'Du hast \\(m_s\\) in \\(f\'\\) eingesetzt. Setze stattdessen \\(f\'(x) = m_s\\) und löse nach \\(x\\).' };
+      const v = zahlWert(w.v0);
+      if (Number.isFinite(v)) merke({ art: 'zahl', a: v, b: xg });
+      return { ok: false, hinweis: 'Setze \\(f\'(x) = m_s\\) und löse nach \\(x\\).' };
+    },
+    tipps: ['Lokale Änderungsrate heißt \\(f\'(x)\\). Setze sie gleich \\(m_s\\).', `\\(${d.tex()} = ${dezTex(ms, 3)}\\)`],
+    loesung: `\\(f'(x) = m_s:\\ ${d.tex()} = ${dezTex(ms, 3)} \\Rightarrow x = ${dezTex(xg, 3)}\\)`, loesungWert: true, zusammenfassung: () => `\\(x = ${dezTex(xg, 3)}\\)`,
+  });
+  const reihe = umkehr ? ['ms', 'xg'] : sach ? (stufe === 'leicht' ? ['werte', 'ms'] : stufe === 'mittel' ? ['ms', 'mt'] : ['ms', 'mt', 'hoch'])
+    : stufe === 'leicht' ? ['werte', 'ms', 'mt'] : ['ms', 'mt'];
   const bild = () => ({
     funktionen: [
       { f: (x) => (sach && (x < 0 || x > 2 * sach.tS + 0.3) ? NaN : f(x)), farbe: FARBEN[0] },
       ...(gez.has('ms') ? [{ f: (x) => f(x1) + ms * (x - x1), farbe: FARBEN[1], breite: 2, gestrichelt: true }] : []),
+      ...(gez.has('xg') ? [{ f: (x) => f(xg) + ms * (x - xg), farbe: FARBEN[2], breite: 2 }] : []),
       ...(gez.has('mt') ? [{ f: (x) => f(x0) + mt * (x - x0), farbe: FARBEN[2], breite: 2 }] : []),
     ],
     // Stufe „leicht“ erfragt f(x1), f(x2) selbst: die Punkte erst nach diesem Schritt zeigen
-    punkte: [...(stufe !== 'leicht' || gez.has('werte') ? [{ x: x1, y: f(x1), farbe: FARBEN[1] }, { x: x2, y: f(x2), farbe: FARBEN[1] }] : []), ...(gez.has('ms') ? [{ x: x0, y: f(x0), farbe: FARBEN[2] }] : [])],
+    punkte: [...(gez.has('xg') ? [{ x: xg, y: f(xg), farbe: FARBEN[2] }] : []), ...(stufe !== 'leicht' || gez.has('werte') ? [{ x: x1, y: f(x1), farbe: FARBEN[1] }, { x: x2, y: f(x2), farbe: FARBEN[1] }] : []), ...(gez.has('ms') ? [{ x: x0, y: f(x0), farbe: FARBEN[2] }] : [])],
   });
   const ys = [f(x1), f(x2), f(x0)], my = (Math.min(...ys) + Math.max(...ys)) / 2;
   return {
     text, tex: `${name}(${vName}) = ${p.tex().replace(/x/g, vName)}`,
-    grafik: { ...bild(), mitte: { x: sach ? sach.tS : (x1 + x2) / 2, y: sach ? (sach.h0 + 5 * sach.tS ** 2) / 2 : my }, einheiten: sach ? { x: 2 * sach.tS + 2, y: sach.h0 + 5 * sach.tS ** 2 + 6 } : { x: 14, y: 14 } },
+    grafik: { ...bild(), mitte: { x: sach ? sach.tS : (x1 + x2) / 2, y: sach ? (sach.h0 + 5 * sach.tS ** 2) / 2 : my }, einheiten: sach ? { x: 2 * sach.tS + 2, y: sach.h0 + 5 * sach.tS ** 2 + 6, frei: true } : { x: 14, y: 14 } },
     werte: { p, x1, x2, x0, ms, mt, sach },
     nachSchritt: (sid) => { gez.add(sid); return bild(); },
     naechster() { const id = reihe.find((x) => !fertig.includes(x)); if (!id) return null; fertig.push(id); return S[id](); },

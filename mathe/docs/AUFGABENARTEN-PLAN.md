@@ -11,7 +11,7 @@ Wunsch (Dez. 2026): Pro Übung nicht nur leicht/mittel/schwer desselben Typs, so
 - Tests: Jeder Trainer-Test läuft zusätzlich über alle Arten.
 
 ## Umgesetzt (Stand 19. Dez. 2026)
-Alle 161 Übungen haben Aufgabenarten. Abgeglichen mit dem Fachlehrplan Gymnasium Sachsen-Anhalt (2022):
+Alle 180 Übungen haben Aufgabenarten. Abgeglichen mit dem Fachlehrplan Gymnasium Sachsen-Anhalt (2022):
 
 - Teilaufgaben-Übungen: Generatoren tragen ihre Art (`als('art', …)` in potenzen/gemeinsam.js); `artTeile` zieht zuerst
   aus der gewählten Stufe, dann aus der Nachbarstufe. Neue Generatoren (`neu(...)` in klasse56.js) erscheinen nur bei

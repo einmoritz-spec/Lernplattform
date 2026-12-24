@@ -1,6 +1,7 @@
 // Trainer: Kugeln – Gleichung, Lage von Punkten, Tangentialebene
 
-import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
+import { wahl, zufall, mischen, nichtNull } from '../gemeinsam.js';
+import * as H from '../vektoren/hilfe.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Kugeln im Raum';
@@ -25,12 +26,17 @@ export const arten = [
   { id: 'gleichung', titel: 'Punkt und Kugelgleichung' },
   { id: 'ebene', titel: 'Kugel und Ebene' },
 ];
-export function neueAufgabe(stufe, aart) {
-  ({ stufe } = artZweig(aart, { punkt: 'leicht', gleichung: 'mittel', ebene: 'schwer' }, stufe));
+export function neueAufgabe(stufeWahl, aart) {
+  const [typ, stufe] = H.waehle(stufeWahl, aart, arten, ['punkt', 'gleichung', 'ebene']);
   const M = [zufall(-3, 3), zufall(-3, 3), zufall(-3, 3)];
   const q = wahl(QU), r = q[3], d = mischen(q.slice(0, 3)).map((v) => v * wahl([1, -1]));
   const P = M.map((m, i) => m + d[i]);
-  if (stufe === 'leicht') {
+  if (typ === 'punkt' && stufe === 'mittel') return abstandLage(M);
+  if (typ === 'punkt' && stufe === 'schwer') return fehlendeKoordinate(M, r, d);
+  if (typ === 'gleichung' && stufe === 'leicht') return ablesen(M);
+  if (typ === 'gleichung' && stufe === 'schwer') return ergaenzen(M);
+  if (typ === 'ebene' && stufe === 'leicht') return achsenEbene(M);
+  if (typ === 'punkt') {
     // Q liegt auf, in oder außerhalb – immer genau auf einer Koordinatenachse neben M
     const kl0 = wahl([2, 3, 4, 5, 6, 7, 8]), lage = wahl(['auf', 'auf', 'in', 'aus']);
     const rr = wahl([true, false]) ? kl0 : zufall(2, 8);
@@ -44,7 +50,7 @@ export function neueAufgabe(stufe, aart) {
       auswahlSchritt({ id: 'l', titel: 'Lage', frage: `Wo liegt \\(Q(${Q.join(' \\mid ')})\\) in Bezug auf die Kugel?`, optionen: [{ id: 'auf', text: 'auf der Kugel' }, { id: 'in', text: 'innerhalb' }, { id: 'aus', text: 'außerhalb' }], soll: lage, tipps: ['Abstand \\(|MQ|\\) mit dem Radius vergleichen.', `\\(\\overrightarrow{MQ} = Q - M = ${vt(Q.map((v, i) => v - M[i]))}\\). Wie lang ist dieser Vektor im Vergleich zu \\(r = ${ra}\\)?`], loesung: `\\(|MQ| = ${ab}\\ ${lage === 'auf' ? '=' : lage === 'in' ? '<' : '>'}\\ r = ${ra}\\) – ${LAGE[lage]}`, hinweise: { auf: 'Auf der Kugel läge \\(Q\\) nur, wenn \\(|MQ|\\) genau gleich \\(r\\) wäre. Berechne \\(|MQ|\\) und vergleiche.', in: 'Innerhalb läge \\(Q\\) nur, wenn \\(|MQ|\\) kleiner als \\(r\\) wäre. Berechne \\(|MQ|\\) und vergleiche.', aus: 'Außerhalb läge \\(Q\\) nur, wenn \\(|MQ|\\) größer als \\(r\\) wäre. Berechne \\(|MQ|\\) und vergleiche.' } }),
     ] });
   }
-  if (stufe === 'mittel') {
+  if (typ === 'gleichung') {
     const lage = wahl(['auf', 'in', 'aus']);
     let R = r, Q = P;
     if (lage !== 'auf') {
@@ -66,7 +72,8 @@ export function neueAufgabe(stufe, aart) {
     ] });
   }
   // schwer: drei Varianten – Tangentialebene (Kugel als Gleichung oder mit M und r) oder Berührt die Ebene die Kugel?
-  const art = wahl(['gleichung', 'mr', 'ebene']);
+  const art = stufe === 'schwer' ? wahl(['gleichung', 'mr', 'schnitt']) : 'ebene';
+  if (art === 'schnitt') return schnittkreis(M);
   if (art === 'ebene') {
     const qn = wahl(QN), n = mischen(qn.slice(0, 3)).map((v) => v * wahl([1, -1])), N = qn[3];
     const R = zufall(2, 8), lg = wahl(['auf', 'in', 'aus']);
@@ -87,8 +94,8 @@ export function neueAufgabe(stufe, aart) {
   }
   const dd = d.reduce((sm, v, i) => sm + v * P[i], 0);
   const kopf = art === 'gleichung'
-    ? { text: wahl(['Bestimme die Tangentialebene \\(T\\) der Kugel im Punkt \\(P\\) (Koordinatenform \\(n_1x + n_2y + n_3z = c\\)).', 'Die Kugel \\(K\\) wird im Punkt \\(P\\) von der Ebene \\(T\\) berührt. Bestimme \\(T\\) in Koordinatenform \\(n_1x + n_2y + n_3z = c\\).']), tex: [`K\\colon\\ ${kug(M, r * r)}`, `P(${P.join(' \\mid ')})`] }
-    : { text: wahl(['Der Punkt \\(P\\) liegt auf der Kugel mit Mittelpunkt \\(M\\) und Radius \\(r\\). Bestimme die Tangentialebene \\(T\\) in \\(P\\) (Koordinatenform \\(n_1x + n_2y + n_3z = c\\)).', 'Eine Kugel hat den Mittelpunkt \\(M\\) und den Radius \\(r\\). Stelle die Gleichung der Tangentialebene \\(T\\) im Kugelpunkt \\(P\\) auf (Koordinatenform).']), tex: [`M(${M.join(' \\mid ')}),\\quad r = ${r}`, `P(${P.join(' \\mid ')})`] };
+    ? { text: wahl(['Bestimme die Tangentialebene \\(T\\) der Kugel im Punkt \\(P\\) (Koordinatenform \\(ax + by + cz = d\\)).', 'Die Kugel \\(K\\) wird im Punkt \\(P\\) von der Ebene \\(T\\) berührt. Bestimme \\(T\\) in Koordinatenform \\(ax + by + cz = d\\).']), tex: [`K\\colon\\ ${kug(M, r * r)}`, `P(${P.join(' \\mid ')})`] }
+    : { text: wahl(['Der Punkt \\(P\\) liegt auf der Kugel mit Mittelpunkt \\(M\\) und Radius \\(r\\). Bestimme die Tangentialebene \\(T\\) in \\(P\\) (Koordinatenform \\(ax + by + cz = d\\)).', 'Eine Kugel hat den Mittelpunkt \\(M\\) und den Radius \\(r\\). Stelle die Gleichung der Tangentialebene \\(T\\) im Kugelpunkt \\(P\\) auf (Koordinatenform).']), tex: [`M(${M.join(' \\mid ')}),\\quad r = ${r}`, `P(${P.join(' \\mid ')})`] };
   const gcd = (a, b) => (b ? gcd(b, a % b) : Math.abs(a)), g = d.reduce((a, b) => gcd(a, b));
   return folge({ ...kopf, schritte: [
     zahlSchritt({ id: 'n', titel: 'Normalenvektor', frage: 'Der Berührradius \\(\\overrightarrow{MP}\\) steht senkrecht auf \\(T\\). Berechne ihn.', felder: [{ label: 'n_1 =', soll: d[0] }, { label: 'n_2 =', soll: d[1] }, { label: 'n_3 =', soll: d[2] }], tipps: ['\\(\\overrightarrow{MP} = P - M\\)', `\\(\\overrightarrow{MP} = ${vt(P)} - ${vt(M)}\\) – koordinatenweise subtrahieren.`], loesung: `\\(\\vec{n} = ${vt(d)}\\)`, falsch: ohne([
@@ -102,5 +109,73 @@ export function neueAufgabe(stufe, aart) {
       { werte: [d.reduce((sm, v, i) => sm + v * M[i], 0)], hinweis: 'Das ist \\(\\vec{n} \\cdot \\vec{m}\\). Die Tangentialebene geht aber durch \\(P\\): setze die Koordinaten von \\(P\\) ein.' },
       { werte: [r * r], hinweis: '\\(r^2\\) steht in der Kugelgleichung. Bei der Ebene ergibt sich \\(c\\) aus dem Einsetzen von \\(P\\) in die linke Seite.' },
     ], [dd]), loesung: `\\(c = ${kk(d[0])} \\cdot ${kk(P[0])} + ${kk(d[1])} \\cdot ${kk(P[1])} + ${kk(d[2])} \\cdot ${kk(P[2])} = ${dd}\\)` }),
+  ] });
+}
+
+const OPT = [{ id: 'auf', text: 'auf der Kugel' }, { id: 'in', text: 'innerhalb' }, { id: 'aus', text: 'außerhalb' }];
+const lageVon = (e, q) => (e === q ? 'auf' : e < q ? 'in' : 'aus');
+const radius = (R, frage = 'Wie groß ist der Radius?') => zahlSchritt({ id: 'rad', titel: 'Radius', frage, felder: [{ label: 'r =', soll: R }], tipps: ['Rechts in der Gleichung steht \\(r^2\\).', `\\(r = \\sqrt{${R * R}}\\)`], loesung: `\\(r = ${R}\\)`, falsch: ohne([{ werte: [R * R], hinweis: 'Noch die Wurzel ziehen.' }], [R]) });
+const mitte = (M, gl) => zahlSchritt({ id: 'M', titel: 'Mittelpunkt', frage: 'Gib den Mittelpunkt \\(M\\) an.', felder: M.map((m, i) => ({ label: `m_${i + 1} =`, soll: m })), tipps: ['Vergleiche mit \\((x - m_1)^2 + (y - m_2)^2 + (z - m_3)^2 = r^2\\).', 'Das Vorzeichen in der Klammer ist das Gegenteil der Koordinate.'], loesung: `\\(M(${M.join(' \\mid ')})\\)`, falsch: ohne([{ werte: M.map((m) => -m + 0), hinweis: 'Die Vorzeichen sind umgekehrt: \\((x + 2)^2\\) gehört zu \\(m_1 = -2\\).' }], M) });
+
+// punkt mittel: schräg liegender Punkt
+function abstandLage(M) {
+  const R = zufall(3, 9), lage = wahl(['auf', 'in', 'aus']);
+  const q = wahl(QU.filter((x) => x[3] <= 11)), D = mischen(q.slice(0, 3)).map((v) => v * wahl([1, -1]));
+  const ra = lage === 'auf' ? q[3] : lage === 'in' ? q[3] + zufall(1, 3) : Math.max(1, q[3] - zufall(1, 2));
+  const Q = M.map((m, i) => m + D[i]);
+  return folge({ text: 'Eine Kugel hat den Mittelpunkt \\(M\\) und den Radius \\(r\\).', tex: [`M(${M.join(' \\mid ')}),\\quad r = ${ra}`, `Q(${Q.join(' \\mid ')})`], schritte: [
+    zahlSchritt({ id: 'd', titel: 'Abstand', frage: 'Berechne den Abstand \\(|MQ|\\).', felder: [{ label: '|MQ| =', soll: q[3] }], tipps: ['\\(|MQ|\\) ist die Länge des Vektors \\(Q - M\\).', `\\(\\overrightarrow{MQ} = ${vt(D)}\\)`], loesung: `\\(|MQ| = \\sqrt{${D.map((v) => `${kk(v)}^2`).join(' + ')}} = ${q[3]}\\)`, falsch: ohne([{ werte: [q[3] ** 2], hinweis: 'Noch die Wurzel ziehen.' }], [q[3]]) }),
+    auswahlSchritt({ id: 'l', titel: 'Lage', frage: `Wo liegt \\(Q\\)? Vergleiche mit \\(r = ${ra}\\).`, optionen: OPT, soll: lageVon(q[3], ra), tipps: ['Gleich: auf der Kugel. Kleiner: innerhalb. Größer: außerhalb.', `\\(|MQ|\\) mit \\(${ra}\\) vergleichen.`], loesung: `\\(Q\\) liegt ${LAGE[lageVon(q[3], ra)]}.` }),
+  ] });
+}
+
+// punkt schwer: Koordinate so bestimmen, dass Q auf der Kugel liegt
+function fehlendeKoordinate(M, r, d) {
+  const i = zufall(0, 2), k = Math.abs(d[i]) || 0;
+  const Q = M.map((m, j) => (j === i ? 't' : m + d[j]));
+  const rest = r * r - k * k;
+  return folge({ text: 'Für welche Werte von \\(t\\) liegt \\(Q\\) auf der Kugel?', tex: [`K\\colon\\ ${kug(M, r * r)}`, `Q(${Q.join(' \\mid ')})`], schritte: [
+    zahlSchritt({ id: 'c', titel: 'Einsetzen', frage: `Setze \\(Q\\) ein. Es bleibt \\((t ${M[i] < 0 ? '+' : '-'} ${Math.abs(M[i])})^2 = c\\). Bestimme \\(c\\).`, felder: [{ label: 'c =', soll: k * k }], tipps: ['Die beiden bekannten Koordinaten liefern Zahlen. Bringe sie auf die rechte Seite.', `Rechne \\(c = ${r * r}\\) minus die beiden bekannten Quadrate, hier zusammen \\(${rest}\\).`], loesung: `\\(c = ${r * r} - ${rest} = ${k * k}\\)` }),
+    zahlSchritt({ id: 't', titel: 'Lösungen', frage: 'Gib beide Werte für \\(t\\) an, zuerst den größeren.', felder: [{ label: 't_1 =', soll: M[i] + k }, { label: 't_2 =', soll: M[i] - k }], tipps: ['Beim Wurzelziehen gibt es zwei Vorzeichen.', `\\(t ${M[i] < 0 ? '+' : '-'} ${Math.abs(M[i])} = \\pm ${k}\\)`], loesung: `\\(t_1 = ${M[i] + k},\\ t_2 = ${M[i] - k}\\)` }),
+  ] });
+}
+
+function ablesen(M) {
+  const R = zufall(2, 9);
+  return folge({ text: 'Lies Mittelpunkt und Radius der Kugel ab.', tex: `K\\colon\\ ${kug(M, R * R)}`, schritte: [mitte(M), radius(R)] });
+}
+
+// gleichung schwer: quadratische Ergänzung im Raum
+function ergaenzen(M0) {
+  const M = M0.map((m) => m || nichtNull(-3, 3)), R = zufall(2, 7);
+  const F = M.reduce((s, m) => s + m * m, 0) - R * R;
+  const lin = M.map((m, i) => ` ${-2 * m < 0 ? '-' : '+'} ${Math.abs(2 * m)}${'xyz'[i]}`).join('');
+  return folge({ text: 'Bestimme Mittelpunkt und Radius der Kugel.', tex: `K\\colon\\ x^2 + y^2 + z^2${lin}${F ? ` ${F < 0 ? '-' : '+'} ${Math.abs(F)}` : ''} = 0`, schritte: [
+    { ...mitte(M), frage: 'Ergänze quadratisch in \\(x\\), \\(y\\) und \\(z\\). Wo liegt der Mittelpunkt?', tipps: ['Fasse die Terme zu jeder Variablen zusammen und ergänze quadratisch.', `\\(x^2 ${-2 * M[0] < 0 ? '-' : '+'} ${Math.abs(2 * M[0])}x = (x ${-M[0] < 0 ? '-' : '+'} ${Math.abs(M[0])})^2 - ${M[0] * M[0]}\\)`] },
+    { ...radius(R), tipps: ['Die ergänzten Quadrate wandern mit der Zahl auf die rechte Seite.', `\\(r^2 = ${M.map((m) => m * m).join(' + ')} - ${kk(F)}\\)`] },
+  ] });
+}
+
+// ebene leicht: Ebene parallel zu einer Koordinatenebene
+function achsenEbene(M) {
+  const i = zufall(0, 2), R = zufall(2, 8), lg = wahl(['auf', 'in', 'aus']);
+  const t = lg === 'auf' ? R : lg === 'in' ? zufall(0, R - 1) : R + zufall(1, 3), c = M[i] + wahl([1, -1]) * t;
+  const x = 'xyz'[i];
+  return folge({ text: 'Untersuche, wie die Ebene \\(E\\) zur Kugel liegt.', tex: [`K\\colon\\ ${kug(M, R * R)}`, `E\\colon\\ ${x} = ${c}`], schritte: [
+    zahlSchritt({ id: 'd', titel: 'Abstand', frage: 'Wie weit ist der Mittelpunkt \\(M\\) von \\(E\\) entfernt?', felder: [{ label: 'd =', soll: t }], tipps: [`\\(E\\) enthält alle Punkte mit \\(${x} = ${c}\\).`, `Vergleiche die ${x}-Koordinate von \\(M\\) mit \\(${c}\\).`], loesung: `\\(d = |${M[i]} - ${kk(c)}| = ${t}\\)` }),
+    auswahlSchritt({ id: 'l', titel: 'Lage', frage: `Vergleiche mit \\(r = ${R}\\).`, optionen: [{ id: 'auf', text: 'E berührt die Kugel' }, { id: 'in', text: 'E schneidet die Kugel' }, { id: 'aus', text: 'kein gemeinsamer Punkt' }], soll: lg, tipps: ['\\(d = r\\): berührt, \\(d < r\\): schneidet, \\(d > r\\): kein Punkt.', `\\(d = ${t}\\), \\(r = ${R}\\)`], loesung: `\\(d = ${t}\\ ${lg === 'auf' ? '=' : lg === 'in' ? '<' : '>'}\\ r = ${R}\\)` }),
+  ] });
+}
+
+// ebene schwer: Schnittkreis
+function schnittkreis(M) {
+  const [a, b, c, N] = wahl(QN), n = mischen([a, b, c]).map((v) => v * wahl([1, -1]));
+  const [d, rs, R] = wahl([[3, 4, 5], [4, 3, 5], [6, 8, 10], [8, 6, 10], [5, 12, 13]]), s = wahl([1, -1]);
+  const nm = n.reduce((sm, v, i) => sm + v * M[i], 0), e = nm - s * d * N;
+  const F = M.map((m, i) => m - (s * d * n[i]) / N);
+  const bruchM = F.map((x) => String(+x.toFixed(4)));
+  return folge({ text: 'Die Ebene \\(E\\) schneidet die Kugel in einem Kreis. Bestimme dessen Radius.', tex: [`K\\colon\\ ${kug(M, R * R)}`, `E\\colon\\ ${ebene(n)} = ${e}`], schritte: [
+    zahlSchritt({ id: 'd', titel: 'Abstand von M zu E', frage: 'Wie weit ist der Mittelpunkt von der Ebene entfernt?', felder: [{ label: 'd =', soll: d }], tipps: ['Hessesche Abstandsformel.', `\\(d = \\frac{|${nm} - ${kk(e)}|}{${N}}\\)`], loesung: `\\(d = \\frac{|${nm} - ${kk(e)}|}{${N}} = ${d}\\)` }),
+    zahlSchritt({ id: 'rs', titel: 'Radius des Schnittkreises', frage: 'Wie groß ist der Radius \\(r_s\\) des Schnittkreises?', felder: [{ label: 'r_s =', soll: rs }], tipps: ['Mittelpunkt der Kugel, Mittelpunkt des Kreises und ein Kreispunkt bilden ein rechtwinkliges Dreieck.', `\\(r_s = \\sqrt{r^2 - d^2} = \\sqrt{${R * R} - ${d * d}}\\)`], falsch: ohne([{ werte: [R - d], hinweis: 'Nimm den Satz des Pythagoras, nicht die Differenz.' }, { werte: [rs * rs], hinweis: 'Noch die Wurzel ziehen.' }], [rs]), loesung: `\\(r_s = \\sqrt{${R * R} - ${d * d}} = ${rs}\\). Der Mittelpunkt des Kreises ist der Fußpunkt des Lots von \\(M\\) auf \\(E\\)${bruchM.every((x) => x.length < 6) ? `: \\((${bruchM.map((x) => x.replace('.', '{,}')).join(' \\mid ')})\\)` : ''}.` }),
   ] });
 }

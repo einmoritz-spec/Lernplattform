@@ -102,6 +102,11 @@
           "id": "dreieckskonstruktion"
         },
         {
+          "titel": "Dreiecke",
+          "art": "trainer",
+          "id": "dreiecke"
+        },
+        {
           "titel": "Vierecke",
           "art": "trainer",
           "id": "vierecke"
@@ -158,6 +163,11 @@
           "id": "text-koerper"
         },
         {
+          "titel": "Netze, Schrägbild, Zweitafelbild",
+          "art": "trainer",
+          "id": "koerperdarstellung"
+        },
+        {
           "titel": "Pyramidenstumpf",
           "art": "trainer",
           "id": "pyramidenstumpf"
@@ -206,6 +216,11 @@
           "titel": "Pythagoras: Umkehrung und im Raum",
           "art": "trainer",
           "id": "pythagoras2"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-pythagoras"
         }
       ]
     },
@@ -304,6 +319,11 @@
       "inhalte": "Parameter-, Normalen-, Koordinatenform, Lagebeziehungen, Abstände, Winkel",
       "module": [
         {
+          "titel": "Geraden im Raum",
+          "art": "trainer",
+          "id": "geraden-raum"
+        },
+        {
           "titel": "Lagebeziehungen",
           "art": "trainer",
           "id": "lagebeziehungen"
@@ -312,6 +332,11 @@
           "titel": "Schnittgerade zweier Ebenen",
           "art": "trainer",
           "id": "schnittgerade"
+        },
+        {
+          "titel": "Schnittwinkel und Spiegeln",
+          "art": "trainer",
+          "id": "schnittwinkel"
         },
         {
           "titel": "Abstände",

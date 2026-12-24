@@ -71,29 +71,34 @@ function loesbarkeit() {
 // ---------- Lange Textaufgaben ----------
 function kino() {
   let e, k, e1, k1, e2, k2;
-  do { e1 = wahl([1, 2]); k1 = wahl([2, 3]); e2 = wahl([2, 3]); k2 = wahl([1, 2]); } while (!det2(e1, k1, e2, k2) || (e1 === e2));
-  e = wahl([8, 9, 10, 11, 12]); k = wahl([5, 6, 7]);
-  const A = e1 * e + k1 * k, B = e2 * e + k2 * k;
+  let A, B; // A = B würde zwei Auswahloptionen gleich machen
+  do {
+    e1 = wahl([1, 2]); k1 = wahl([2, 3]); e2 = wahl([2, 3]); k2 = wahl([1, 2]);
+    e = wahl([8, 9, 10, 11, 12]); k = wahl([5, 6, 7]);
+    A = e1 * e + k1 * k; B = e2 * e + k2 * k;
+  } while (!det2(e1, k1, e2, k2) || e1 === e2 || A === B);
+  const t = (a, v) => `${a === 1 ? '' : a}${v}`;
+  const g = (a, b, r) => `\\(${t(a, 'x')} + ${t(b, 'y')} = ${r}\\)`;
   const nK = wahl([20, 24, 25]), s = wahl([2, 3, 4, 5]), F = 2 * e + 2 * k - s;
   const m = wahl([2, 3, 4, 5]), rest = wahl(Array.from({ length: k - 1 }, (_, i) => i + 1)), G = 2 * e + m * k + rest, nMin = m + 1;
-  const proz = +((k / e) * 100).toFixed(1);
+  const proz = (k / e) * 100;
   return aufgabe({
     text: `Im Kino kostet der Eintritt für Erwachsene \\(x\\) € und für Kinder \\(y\\) € (jeweils pro Person). Eine Familie mit ${e1} Erwachsenen und ${k1} Kindern zahlt zusammen ${A} €, eine zweite Familie mit ${e2} Erwachsenen und ${k2} ${k2 === 1 ? 'Kind' : 'Kindern'} zahlt ${B} €.`,
     teile: [
       auswahl('Welches Gleichungssystem beschreibt die Situation?', [
-        `\\(${e1}x + ${k1}y = ${A}\\) und \\(${e2}x + ${k2}y = ${B}\\)`,
-        `\\(${k1}x + ${e1}y = ${A}\\) und \\(${k2}x + ${e2}y = ${B}\\)`,
-        `\\(${e1}x + ${k1}y = ${B}\\) und \\(${e2}x + ${k2}y = ${A}\\)`,
+        `${g(e1, k1, A)} und ${g(e2, k2, B)}`,
+        `${g(k1, e1, A)} und ${g(k2, e2, B)}`,
+        `${g(e1, k1, B)} und ${g(e2, k2, A)}`,
         `\\(x + y = ${A}\\) und \\(x + y = ${B}\\)`,
-      ], 0, { p: 2, afb: 1, loesung: `\\(${e1}x + ${k1}y = ${A}\\) und \\(${e2}x + ${k2}y = ${B}\\)` }),
+      ], 0, { p: 2, afb: 1, loesung: `${g(e1, k1, A)} und ${g(e2, k2, B)}` }),
       zahl('Berechne die beiden Eintrittspreise.', [{ label: 'x =', soll: e, nach: '\\text{ €}' }, { label: 'y =', soll: k, nach: '\\text{ €}' }], {
         p: 3, afb: 2, tipps: ['Additions- oder Einsetzungsverfahren.'], loesung: `\\(x = ${e}\\text{ €},\\ y = ${k}\\text{ €}\\)`,
       }),
-      zahl(`Eine Schulklasse besucht das Kino: ${nK} Kinder und 2 Lehrkräfte (Erwachsene). Wie viel muss die Klasse insgesamt zahlen? (Kontrolle: Erwachsene ${e} €, Kinder ${k} €)`, [{ label: 'Z =', soll: 2 * e + nK * k, nach: '\\text{ €}' }], {
+      zahl(`Eine Schulklasse besucht das Kino: ${nK} Kinder und 2 Lehrkräfte (Erwachsene). Wie viel muss die Klasse insgesamt zahlen?`, [{ label: 'Z =', soll: 2 * e + nK * k, nach: '\\text{ €}' }], {
         p: 2, afb: 2, loesung: `\\(Z = 2 \\cdot ${e} + ${nK} \\cdot ${k} = ${2 * e + nK * k}\\text{ €}\\)`,
       }),
       zahl('Wie viel Prozent des Erwachsenenpreises kostet ein Kind? (auf eine Nachkommastelle gerundet)', [{ label: 'p =', soll: proz, nach: '\\,\\%' }], {
-        p: 2, afb: 2, tipps: ['\\(p = \\frac{y}{x}\\)'], loesung: `\\(\\frac{${k}}{${e}} \\approx ${zt(proz, 1)}\\,\\%\\)`,
+        p: 2, afb: 2, tol: 0.06, tipps: ['\\(p = \\frac{y}{x}\\)'], loesung: `\\(\\frac{${k}}{${e}} \\approx ${zt(proz, 1)}\\,\\%\\)`,
       }),
       zahl(`Die Familienkarte (2 Erwachsene, 2 Kinder) kostet ${F} €. Wie viel spart man gegenüber den Einzelpreisen?`, [{ label: 'E =', soll: s, nach: '\\text{ €}' }], {
         p: 2, afb: 2, loesung: `\\(2 \\cdot ${e} + 2 \\cdot ${k} - ${F} = ${s}\\text{ €}\\)`,
@@ -111,7 +116,7 @@ function muesli() {
     const ph = wahl([2, 3]), pf = wahl([6, 8, 10]), pn = wahl([12, 14, 16]);
     if ((r + 1) * pf - (ph * r + pn) === 0) continue;
     const T = H + F + N, C = ph * H + pf * F + pn * N;
-    const preisKg = C / T, gramm = (N / T) * 2500, proz = +(((0.25 * pn * N) / C) * 100).toFixed(1);
+    const preisKg = C / T, gramm = (N / T) * 2500, proz = ((0.25 * pn * N) / C) * 100;
     return aufgabe({
       text: `Ein Hofladen mischt Müsli aus Haferflocken (\\(H\\) kg zu ${ph} €/kg), Trockenfrüchten (\\(F\\) kg zu ${pf} €/kg) und Nüssen (\\(N\\) kg zu ${pn} €/kg). Die Mischung wiegt insgesamt ${T} kg und kostet im Einkauf ${C} €. Es ist ${r}-mal so viel Haferflocken wie Nüsse enthalten.`,
       teile: [
@@ -126,11 +131,11 @@ function muesli() {
         zahl('Eine Kundin kauft 2,5 kg der Mischung. Wie viel Gramm Nüsse sind darin? (auf ganze Gramm gerundet)', [{ label: 'm \\approx', soll: gramm, nach: '\\text{ g}' }], {
           tol: 0.51, p: 2, afb: 2, tipps: ['Anteil der Nüsse an der Gesamtmasse.'], loesung: `\\(\\frac{${N}}{${T}} \\cdot 2500\\text{ g} \\approx ${Math.round(gramm)}\\text{ g}\\)`,
         }),
-        auswahl('Eine Lösung des Systems wäre \\(N = -1\\). Warum passt sie nicht zur Situation?', [
-          'Eine Menge kann nicht negativ sein.', 'Nüsse sind teurer als Haferflocken.', 'Die Gleichung III wäre dann nicht erfüllt.', 'Die Mengen müssen ganze Zahlen sein.',
-        ], 0, { p: 2, afb: 3, loesung: 'Eine Menge in kg kann nicht negativ sein – die Lösung ist rechnerisch möglich, aber sachlich unsinnig.' }),
+        auswahl('Tom rechnet bei einer ähnlichen Mischung \\(N = -1\\) aus. Was bedeutet das?', [
+          'Rechnung oder Angaben stimmen nicht, denn eine Menge kann nicht negativ sein.', 'Nüsse sind teurer als Haferflocken.', 'Die Gleichung III wäre dann nicht erfüllt.', 'Die Mengen müssen ganze Zahlen sein.',
+        ], 0, { p: 2, afb: 3, loesung: 'Eine Menge in kg kann nicht negativ sein. Also passt das Ergebnis nicht zur Situation.' }),
         zahl(`Der Preis für Nüsse steigt um 25 %. Um wie viel Prozent steigt dadurch der Einkaufspreis der Mischung? (auf eine Nachkommastelle gerundet)`, [{ label: 'p \\approx', soll: proz, nach: '\\,\\%' }], {
-          p: 3, afb: 3, tipps: ['Nur der Nussanteil wird teurer.'], loesung: `\\(\\frac{0{,}25 \\cdot ${pn} \\cdot ${N}}{${C}} \\approx ${zt(proz, 1)}\\,\\%\\)`,
+          tol: 0.06, p: 3, afb: 3, tipps: ['Nur der Nussanteil wird teurer.'], loesung: `\\(\\frac{0{,}25 \\cdot ${pn} \\cdot ${N}}{${C}} \\approx ${zt(proz, 1)}\\,\\%\\)`,
         }),
       ],
     });
@@ -152,17 +157,17 @@ export const kurz = [
     const m = wahl([-2, -1, 2, 3]), b1 = zufall(-4, 4), typ = wahl(['parallel', 'identisch', 'schnitt']);
     const b2 = typ === 'identisch' ? b1 : typ === 'parallel' ? b1 + wahl([-3, 2, 4]) : b1 + wahl([-2, 3]);
     const m2 = typ === 'schnitt' ? m + wahl([-1, 1, 2]) : m;
-    const t = (mm, bb) => `y = ${mm === 1 ? '' : mm === -1 ? '-' : mm}x ${bb < 0 ? '-' : '+'} ${Math.abs(bb)}`;
+    const t = gerade;
     const i = typ === 'schnitt' ? 0 : typ === 'parallel' ? 1 : 2;
     return auswahl(`Wie viele Lösungen hat das System \\(${t(m, b1)}\\) und \\(${t(m2, b2)}\\)?`, ['genau eine', 'keine', 'unendlich viele'], i, { mischen: false, loesung: ['Verschiedene Steigungen: ein Schnittpunkt.', 'Gleiche Steigung, verschiedene Achsenabschnitte: parallel.', 'Gleiche Geraden: unendlich viele Lösungen.'][i] });
   },
   () => {
     const a = nz(1, 4), f = nz(-3, 3);
-    return zahl(`Gleichung I: \\(${a}x + 2y = 7\\). Gleichung II: \\(${-a * f}x + y = 1\\). Mit welcher Zahl muss man Gleichung I multiplizieren, damit beim Addieren \\(x\\) wegfällt?`.replace(`${-a * f}x`, `${-a * f}x`), [{ label: 'Faktor', soll: f }], { loesung: `\\(${a} \\cdot ${f} = ${a * f}\\), also Faktor \\(${f}\\)` });
+    return zahl(`Gleichung I: \\(${a === 1 ? '' : a}x + 2y = 7\\). Gleichung II: \\(${-a * f === 1 ? '' : -a * f === -1 ? '-' : -a * f}x + y = 1\\). Mit welcher Zahl muss man Gleichung I multiplizieren, damit beim Addieren \\(x\\) wegfällt?`, [{ label: 'Faktor', soll: f }], { loesung: `\\(${a} \\cdot ${f < 0 ? `(${f})` : f} = ${a * f}\\), also Faktor \\(${f}\\)` });
   },
   () => {
     const x = zufall(1, 6), y = zufall(1, 6), s = 2 * x + 3 * y, t = 3 * x - 3 * y;
-    return zahl(`I: \\(2x + 3y = ${s}\\) und II: \\(3x - 3y = ${t}\\). Addiere beide Gleichungen: \\(5x = {?}\\)`, [{ label: '5x =', soll: s + t }], { loesung: `\\(${s} + ${t} = ${s + t}\\)` });
+    return zahl(`I: \\(2x + 3y = ${s}\\) und II: \\(3x - 3y = ${t}\\). Addiere beide Gleichungen: \\(5x = {?}\\)`, [{ label: '5x =', soll: s + t }], { loesung: `\\(${s} + ${t < 0 ? `(${t})` : t} = ${s + t}\\)` });
   },
   () => {
     const x = zufall(1, 5), b = nz(-3, 4), a = wahl([2, 3]), c = wahl([2, 3, 4]);
@@ -174,13 +179,14 @@ export const kurz = [
     return zahl(`Zwei Zahlen haben die Summe ${s} und die Differenz ${d}. Wie heißt die größere Zahl?`, [{ label: 'x =', soll: a }], { loesung: `\\(x + y = ${s},\\ x - y = ${d} \\Rightarrow x = ${a}\\)` });
   },
   () => {
-    const x = zufall(-3, 5), m1 = nz(-2, 3), m2 = m1 + nz(-3, 3);
-    if (m2 === m1) return kurz0();
+    const x = zufall(-3, 5), m1 = nz(-2, 3);
+    let m2;
+    do { m2 = m1 + nz(-3, 3); } while (m2 === 0);
     const b1 = zufall(-4, 4), b2 = b1 + (m1 - m2) * x;
-    return zahl(`Die Geraden \\(y = ${m1}x ${b1 < 0 ? '-' : '+'} ${Math.abs(b1)}\\) und \\(y = ${m2}x ${b2 < 0 ? '-' : '+'} ${Math.abs(b2)}\\) schneiden sich. Wie lautet die \\(x\\)-Koordinate des Schnittpunkts?`, [{ label: 'x =', soll: x }], { loesung: `Gleichsetzen: \\(${m1}x ${b1 < 0 ? '-' : '+'} ${Math.abs(b1)} = ${m2}x ${b2 < 0 ? '-' : '+'} ${Math.abs(b2)}\\), also \\(x = ${x}\\).` });
+    return zahl(`Die Geraden \\(${gerade(m1, b1)}\\) und \\(${gerade(m2, b2)}\\) schneiden sich. Wie lautet die \\(x\\)-Koordinate des Schnittpunkts?`, [{ label: 'x =', soll: x }], { loesung: `Gleichsetzen: \\(${gerade(m1, b1).slice(4)} = ${gerade(m2, b2).slice(4)}\\), also \\(x = ${x}\\).` });
   },
   () => {
-    const h = wahl([2, 3]), s = wahl([1, 2]), n1 = zufall(3, 6), n2 = zufall(2, 5), A = h * n1 + s * n2;
+    const h = wahl([2, 3]), s = wahl([1, 2]), n1 = zufall(3, 6), n2 = wahl([2, 3, 4, 5].filter((v) => v !== n1)), A = h * n1 + s * n2;
     return auswahl(`${n1} Hefte (je \\(x\\) €) und ${n2} Stifte (je \\(y\\) €) kosten zusammen ${A} €. Welche Gleichung passt?`, [`\\(${n1}x + ${n2}y = ${A}\\)`, `\\(${n2}x + ${n1}y = ${A}\\)`, `\\(x + y = ${A}\\)`, `\\(${n1}x \\cdot ${n2}y = ${A}\\)`], 0, { loesung: `\\(${n1}x + ${n2}y = ${A}\\)` });
   },
   () => {
@@ -188,11 +194,14 @@ export const kurz = [
     return zahl(`Ein System hat die Lösung \\((${x}\\mid ${y})\\). Beide Gleichungen werden mit ${k} multipliziert. Wie groß ist \\(x + y\\) in der Lösung des neuen Systems?`, [{ label: 'x + y =', soll: x + y }], { loesung: 'Äquivalenzumformung: die Lösung bleibt gleich.' });
   },
 ];
-function kurz0() { return kurz[1](); }
 
 
 // ---------- Weitere Aufgabentypen ----------
-const gerade = (m, b) => `y = ${m === 1 ? '' : m === -1 ? '-' : m}x ${b < 0 ? '-' : '+'} ${Math.abs(b)}`;
+function gerade(m, b) {
+  const x = m === 0 ? '' : `${m === 1 ? '' : m === -1 ? '-' : m}x`;
+  if (!x) return `y = ${b}`;
+  return `y = ${x}${b === 0 ? '' : ` ${b < 0 ? '-' : '+'} ${Math.abs(b)}`}`;
+}
 
 function lgsWahrfalsch() {
   const s = system2(4), falsch = Math.random() < 0.5;
@@ -225,7 +234,7 @@ function lgsFehler() {
     return aufgabe({
       text: 'Lena löst das Gleichungssystem mit dem Additionsverfahren. In ihrer Rechnung steckt genau ein Fehler.',
       tex: [zeilen(gl([a1, 1], ['x', 'y'], c1), gl([a2, -1], ['x', 'y'], c2)),
-        `\\text{I + II: } ${S}x = ${z1}`, `x = ${x1}`, `\\text{I: } ${a1} \\cdot ${x1} + y = ${c1} \\Rightarrow y = ${y1}`],
+        `\\text{I + II: } ${S}x = ${z1}`, `x = ${x1}`, `\\text{I: } ${a1} \\cdot ${x1 < 0 ? `(${x1})` : x1} + y = ${c1} \\Rightarrow y = ${y1}`],
       teile: [
         auswahl('In welcher Zeile steckt der erste Fehler?', ['In der Zeile „I + II“', 'In der Zeile „x = …“', 'In der Zeile mit „y = …“'], zeile - 1, { mischen: false, p: 1, afb: 2, loesung: ['Die Summe der rechten Seiten stimmt nicht.', 'Die Division ist falsch.', 'Beim Einsetzen ist ein Fehler passiert.'][zeile - 1] }),
         zahl('Wie lautet die richtige Lösung?', [{ label: 'x =', soll: x }, { label: 'y =', soll: y }], { p: 2, afb: 2, loesung: `\\(x = ${x},\\ y = ${y}\\)` }),

@@ -2,7 +2,8 @@
 
 import { Bruch } from '../core/bruch.js';
 import { wahl, zufall, nichtNull, mischen, zahlWert, dezTex } from './gemeinsam.js';
-import { zahlTeil, auswahlTeil, teilAufgabe, als, artTeile } from './potenzen/gemeinsam.js';
+import { zahlTeil, auswahlTeil, felderTeil, teilAufgabe, als, artTeile } from './potenzen/gemeinsam.js';
+import { zeichnung, quaderBild, dreieckWSW, viereckWinkel, paraBild, trapBild, kreuzungBild, parallelenBild, feldWinkel, dir, plus, minus, mitte, FARBE } from './geometrie-skizzen.js';
 
 const B = (z, n = 1) => new Bruch(z, n);
 const d = (v) => String(+(+v).toFixed(6)).replace('.', '{,}');
@@ -16,396 +17,636 @@ const mitArten = (fn, arten) => Object.assign((stufe, art) => fn(stufe, art === 
 const A = (...l) => l.map(([id, titel]) => ({ id, titel }));
 const JN = [{ id: 'ja', text: 'ja' }, { id: 'nein', text: 'nein' }];
 
+// ---------- Auswahl der Teilaufgaben für Rechenregeln, Teilbarkeit, ggT/kgV, Umkehraufgabe ----------
+// VORRAT[art][stufe] = Generatoren; jede Stufe hat ihre eigenen. Ohne Art: aus verschiedenen Arten gemischt
+const ziehe = (VORRAT, stufe, art, n) => {
+  const reihen = (VORRAT[art] ? [art] : mischen(Object.keys(VORRAT))).map((a) => mischen(VORRAT[a][stufe] || VORRAT[a].mittel));
+  const teile = [], gesehen = new Set();
+  for (let i = 0; teile.length < n && i < 80; i++) {
+    const r = reihen[i % reihen.length];
+    const t = r[Math.floor(i / reihen.length) % r.length]();
+    const k = `${t.tex}|${t.frage || ''}`;
+    if (!gesehen.has(k)) { gesehen.add(k); teile.push(t); }
+  }
+  return teile;
+};
+const fz = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\\,');
+// große Ergebnisse dürfen mit Lücken oder Tausenderpunkten eingegeben werden
+const locker = (teil) => {
+  const p = teil.pruefe;
+  teil.pruefe = (w, c) => p({ v: String(w.v).replace(/\\,/g, '').replace(/(?<![\d,])\d{1,3}(?:[ \u00a0\u2009\u202f.]\d{3})+(?!\d)/g, (m) => m.replace(/\D/g, '')) }, c);
+  return teil;
+};
+// Term ausrechnen
+const rechne = (tex, soll, tipps, weg, falsch = []) => locker(zahlTeil({ tex, soll, tipps, loesung: weg ? `${weg} = ${fz(soll)}` : fz(soll), falsch: falsch.filter((f) => f.wert !== soll) }));
+// Zahl für das Kästchen gesucht
+const kasten = (gleichung, soll, tipps, weg) => locker(zahlTeil({ titel: 'Kästchen', frage: `Welche Zahl gehört ins Kästchen? \\(${gleichung}\\)`, tex: '\\square', soll, tipps, loesung: weg }));
+
 // ---------- Rechenregeln ----------
-export const rechenregeln = mitArten((stufe, art) => teilAufgabe(art === 'gesetze' ? 'Rechne vorteilhaft mit den Rechengesetzen.' : art === 'potenz' ? 'Berechne die Potenzen.' : art === 'kopf' ? 'Rechne im Kopf.' : 'Berechne – achte auf die Reihenfolge.', nimm({
-  leicht: [
-    neu(als('potenz', () => { const a = zufall(11, 20); return zahlTeil({ tex: `${a}^2`, soll: a * a, tipps: [`\\(${a}^2 = ${a} \\cdot ${a}\\)`], loesung: `${a} \\cdot ${a} = ${a * a}`, falsch: [{ wert: 2 * a, hinweis: 'Quadrieren heißt mit sich selbst malnehmen, nicht verdoppeln.' }] }); })),
-    neu(als('potenz', () => { const n = zufall(2, 6); return zahlTeil({ tex: `10^{${n}}`, soll: 10 ** n, tipps: ['Die Hochzahl gibt die Anzahl der Nullen an.'], loesung: `${10 ** n}`, falsch: [{ wert: 10 * n, hinweis: 'Zehnerpotenz: eine 1 mit so vielen Nullen, wie die Hochzahl angibt.' }] }); })),
-    neu(als('gesetze', () => { const a = zufall(13, 87), m = zufall(12, 79); const b = 100 - a; return zahlTeil({ tex: `${a} + ${m} + ${b}`, soll: a + m + b, tipps: [`Kommutativgesetz: \\(${a} + ${b} = 100\\) zuerst.`], loesung: `${a} + ${b} + ${m} = 100 + ${m} = ${100 + m}` }); })),
-    als('vorrang', () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 20); return zahlTeil({ tex: `${c} + ${a} \\cdot ${b}`, soll: c + a * b, tipps: ['Punkt vor Strich.'], loesung: `${c} + ${a * b} = ${c + a * b}`, falsch: [{ wert: (c + a) * b, hinweis: 'Punkt vor Strich: Erst multiplizieren.' }] }); }),
-    als('vorrang', () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 9); return zahlTeil({ tex: `(${a} + ${b}) \\cdot ${c}`, soll: (a + b) * c, tipps: ['Klammern zuerst.'], loesung: `${a + b} \\cdot ${c} = ${(a + b) * c}`, falsch: [{ wert: a + b * c, hinweis: 'Klammern zuerst.' }] }); }),
-    als('kopf', () => { const a = zufall(12, 99), b = zufall(12, 99); return zahlTeil({ tex: `${a} + ${b}`, soll: a + b, tipps: ['Zehner und Einer getrennt addieren.'], loesung: `${a + b}` }); }),
-    als('kopf', () => { const q = zufall(3, 12), b = zufall(3, 9); return zahlTeil({ tex: `${q * b} : ${b}`, soll: q, tipps: ['Welche Zahl mal \\(' + b + '\\) ergibt die erste Zahl?'], loesung: `${q}` }); }),
-  ],
-  mittel: [
-    als('vorrang', () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 6), e = zufall(10, 60); return zahlTeil({ tex: `${e} - ${a} \\cdot ${b} + ${c * 4} : ${c}`, soll: e - a * b + 4, tipps: ['Erst alle Punktrechnungen, dann von links nach rechts.'], loesung: `${e} - ${a * b} + 4 = ${e - a * b + 4}` }); }),
-    als('gesetze', () => { const a = zufall(11, 49); return zahlTeil({ tex: `4 \\cdot ${a} \\cdot 25`, soll: 100 * a, tipps: ['Kommutativgesetz: \\(4 \\cdot 25 = 100\\) zuerst.'], loesung: `100 \\cdot ${a} = ${100 * a}` }); }),
-    als('gesetze', () => { const a = zufall(2, 9), b = zufall(11, 19); return zahlTeil({ tex: `${a} \\cdot ${b}`, soll: a * b, tipps: [`Distributivgesetz: \\(${a} \\cdot 10 + ${a} \\cdot ${b - 10}\\)`], loesung: `${a * 10} + ${a * (b - 10)} = ${a * b}` }); }),
-    als('potenz', () => { const a = zufall(2, 5), n = zufall(2, 4); return zahlTeil({ tex: `${a}^{${n}}`, soll: a ** n, tipps: [`\\(${a}^{${n}}\\) heißt: \\(${n}\\)-mal die ${a} multiplizieren.`], loesung: `${Array(n).fill(a).join(' \\cdot ')} = ${a ** n}`, falsch: [{ wert: a * n, hinweis: 'Potenz ist wiederholtes Multiplizieren, nicht \\(a \\cdot n\\).' }] }); }),
-  ],
-  schwer: [
-    als('vorrang', () => { const a = zufall(2, 6), b = zufall(2, 6), c = zufall(1, 5); return zahlTeil({ tex: `${a * 10} - (${b} + ${c})^2 : ${b + c}`, soll: a * 10 - (b + c), tipps: ['Klammer, dann Potenz, dann Punkt, dann Strich.'], loesung: `${a * 10} - ${(b + c) ** 2} : ${b + c} = ${a * 10 - (b + c)}` }); }),
-    als('gesetze', () => { const a = zufall(101, 199), b = zufall(101, 199); return zahlTeil({ tex: `${a} \\cdot 99`, soll: a * 99, tipps: [`\\(${a} \\cdot 100 - ${a}\\)`], loesung: `${a * 100} - ${a} = ${a * 99}` }); }),
-    als('gesetze', () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 9); return zahlTeil({ tex: `${a} \\cdot ${b} + ${a} \\cdot ${c}`, soll: a * (b + c), tipps: ['Ausklammern: \\(a \\cdot (b + c)\\).'], loesung: `${a} \\cdot ${b + c} = ${a * (b + c)}` }); }),
-    als('potenz', () => { const x = zufall(2, 9), y = zufall(2, 4); return zahlTeil({ tex: `2^{${y}} \\cdot ${x} - ${x}^2`, soll: 2 ** y * x - x * x, tipps: ['Potenzen zuerst ausrechnen.'], loesung: `${2 ** y * x} - ${x * x} = ${2 ** y * x - x * x}` }); }),
-  ],
-}, stufe, 4, art)), A(['vorrang', 'Reihenfolge: Klammer, Punkt vor Strich'], ['gesetze', 'Rechengesetze: vorteilhaft rechnen'], ['potenz', 'Potenzen und Quadratzahlen'], ['kopf', 'Kopfrechnen']));
+const PUNKT = 'Punkt vor Strich: Rechne zuerst alle Mal- und Geteiltaufgaben.';
+const RECHNEN = {
+  vorrang: {
+    leicht: [
+      () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 20); return rechne(`${c} + ${a} \\cdot ${b}`, c + a * b, [PUNKT], `${c} + ${a * b}`, [{ wert: (c + a) * b, hinweis: 'Punkt vor Strich: Erst multiplizieren.' }]); },
+      () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(1, 20); return rechne(`${a} \\cdot ${b} - ${c > a * b ? 1 : c}`, a * b - (c > a * b ? 1 : c), [PUNKT], `${a * b} - ${c > a * b ? 1 : c}`); },
+      () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 9); return rechne(`(${a} + ${b}) \\cdot ${c}`, (a + b) * c, ['Klammern zuerst.'], `${a + b} \\cdot ${c}`, [{ wert: a + b * c, hinweis: 'Die Klammer wird zuerst gerechnet.' }]); },
+      () => { const c = zufall(2, 9), q = zufall(2, 9), a = zufall(1, c * q - 1); return rechne(`(${a} + ${c * q - a}) : ${c}`, q, ['Klammern zuerst.'], `${c * q} : ${c}`); },
+    ],
+    mittel: [
+      () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 6), q = zufall(3, 9), e = a * b + zufall(5, 40); return rechne(`${e} - ${a} \\cdot ${b} + ${c * q} : ${c}`, e - a * b + q, [PUNKT, 'Danach von links nach rechts.'], `${e} - ${a * b} + ${q}`); },
+      () => { const a = zufall(3, 9), b = zufall(3, 9), c = zufall(12, 20), e = zufall(3, 9); return rechne(`(${a} + ${b}) \\cdot (${c} - ${e})`, (a + b) * (c - e), ['Rechne zuerst beide Klammern aus.', 'Dann die beiden Ergebnisse malnehmen.'], `${a + b} \\cdot ${c - e}`); },
+      () => { const b = zufall(12, 30), c = zufall(2, 9), a = zufall(2, 6), e = zufall(10, 40); return rechne(`${e} + ${a} \\cdot (${b} - ${c})`, e + a * (b - c), ['Zuerst die Klammer, dann Punkt, dann Strich.'], `${e} + ${a} \\cdot ${b - c} = ${e} + ${a * (b - c)}`, [{ wert: (e + a) * (b - c), hinweis: 'Vor der Addition muss erst multipliziert werden.' }]); },
+      () => { const a = zufall(30, 60), b = zufall(5, 20), c = zufall(2, a - b - 1); return rechne(`${a + 20} - (${b} + ${c}) - ${a + 20 - b - c > 10 ? 10 : 1}`, a + 20 - b - c - (a + 20 - b - c > 10 ? 10 : 1), ['Zuerst die Klammer, dann von links nach rechts.'], `${a + 20} - ${b + c} - ${a + 20 - b - c > 10 ? 10 : 1}`); },
+    ],
+    schwer: [
+      () => { const s = zufall(3, 9), b = zufall(1, s - 1), a = zufall(2, 9) * 10; return rechne(`${a} - (${b} + ${s - b})^2 : ${s}`, a - s, ['Reihenfolge: Klammer, Potenz, Punkt, Strich.'], `${a} - ${s * s} : ${s} = ${a} - ${s}`); },
+      () => { const a = zufall(2, 6), b = zufall(8, 15), c = zufall(2, 7), e = zufall(2, 5); return rechne(`${e} \\cdot [${b * 2} - ${a} \\cdot (${c + 1} - ${c - 1})]`, e * (b * 2 - a * 2), ['Arbeite von innen nach außen: zuerst die runde Klammer.', 'In der eckigen Klammer gilt wieder Punkt vor Strich.'], `${e} \\cdot [${b * 2} - ${a} \\cdot 2] = ${e} \\cdot ${b * 2 - a * 2}`); },
+      () => { const a = zufall(2, 9), x = zufall(3, 15), b = zufall(2, 9); return kasten(`${a} \\cdot (\\square + ${b}) = ${a * (x + b)}`, x, [`Welche Zahl mal ${a} ergibt ${a * (x + b)}? So groß ist die ganze Klammer.`, `Ziehe dann ${b} ab.`], `${a * (x + b)} : ${a} = ${x + b},\\quad ${x + b} - ${b} = ${x}`); },
+      () => { const q = zufall(3, 9), c = zufall(3, 9), a = zufall(2, 9), b = zufall(2, 9), s = a * b + q; return kasten(`${a} \\cdot ${b} + \\square : ${c} = ${s}`, q * c, ['Rechne zuerst das Produkt aus.', `Was fehlt dann noch bis ${s}? So viel ergibt die Division.`], `${s} - ${a * b} = ${q},\\quad ${q} \\cdot ${c} = ${q * c}`); },
+    ],
+  },
+  gesetze: {
+    leicht: [
+      () => { const a = zufall(13, 87), m = zufall(12, 79), b = 100 - a; return rechne(`${a} + ${m} + ${b}`, 100 + m, ['Welche zwei Zahlen ergeben zusammen 100?', 'Summanden darf man vertauschen.'], `(${a} + ${b}) + ${m} = 100 + ${m}`); },
+      () => { const a = zufall(13, 97), [p, q] = wahl([[2, 5], [5, 2], [5, 20], [20, 5]]); return rechne(`${p} \\cdot ${a} \\cdot ${q}`, p * q * a, ['Faktoren darf man vertauschen. Suche zwei, die 10 oder 100 ergeben.'], `(${p} \\cdot ${q}) \\cdot ${a} = ${p * q} \\cdot ${a}`); },
+      () => { const a = zufall(11, 45), b = zufall(11, 45), c = 50 - a, e = 50 - b; return rechne(`${a} + ${b} + ${c} + ${e}`, 100, ['Suche Paare, die eine glatte Zahl ergeben.'], `(${a} + ${c}) + (${b} + ${e}) = 50 + 50`); },
+    ],
+    mittel: [
+      () => { const a = zufall(11, 89), [p, q] = wahl([[4, 25], [25, 4], [2, 50], [8, 125]]); return rechne(`${p} \\cdot ${a} \\cdot ${q}`, p * q * a, ['Suche zwei Faktoren, die eine Stufenzahl ergeben (10, 100, 1000).'], `(${p} \\cdot ${q}) \\cdot ${a} = ${fz(p * q)} \\cdot ${a}`); },
+      () => { const a = zufall(3, 9), b = zufall(11, 29), ges = wahl([10, 100]), c = zufall(1, ges - 1); return rechne(`${b} \\cdot ${c} + ${b} \\cdot ${ges - c}`, b * ges, ['Beide Produkte haben denselben Faktor. Klammere ihn aus.', `\\(a \\cdot b + a \\cdot c = a \\cdot (b + c)\\)`], `${b} \\cdot (${c} + ${ges - c}) = ${b} \\cdot ${ges}`); },
+      () => { const a = zufall(3, 9), z = zufall(2, 9) * 10, e = zufall(2, 9); return rechne(`${a} \\cdot ${z + e}`, a * (z + e), [`Zerlege: \\(${z + e} = ${z} + ${e}\\).`, 'Multipliziere beide Teile und addiere.'], `${a} \\cdot ${z} + ${a} \\cdot ${e} = ${a * z} + ${a * e}`); },
+    ],
+    schwer: [
+      () => { const a = zufall(12, 89), n = wahl([99, 101, 98, 102]), r = n < 100 ? '-' : '+', k = Math.abs(n - 100); return rechne(`${a} \\cdot ${n}`, a * n, [`Schreibe ${n} als \\(100 ${r} ${k}\\).`, 'Dann das Distributivgesetz anwenden.'], `${a} \\cdot 100 ${r} ${a} \\cdot ${k} = ${fz(a * 100)} ${r} ${a * k}`); },
+      () => { const a = zufall(3, 9), x = wahl([8, 12, 16, 24, 32]); return rechne(`25 \\cdot ${x} \\cdot ${a}`, 25 * x * a, [`Zerlege ${x} so, dass ein Faktor 4 entsteht.`, '\\(25 \\cdot 4 = 100\\).'], `(25 \\cdot 4) \\cdot ${x / 4} \\cdot ${a} = 100 \\cdot ${(x / 4) * a}`); },
+      () => { const b = zufall(23, 89), c = zufall(3, 9) * 10 + zufall(1, 9), ges = 100; return rechne(`${b} \\cdot ${ges + c} - ${b} \\cdot ${c}`, b * ges, ['Beide Produkte haben denselben Faktor.', 'Klammere ihn aus. In der Klammer bleibt eine Differenz.'], `${b} \\cdot (${ges + c} - ${c}) = ${b} \\cdot 100`); },
+      () => { const d = wahl([4, 6, 7, 8]), q = zufall(11, 19), t = d * 100; return rechne(`(${t} + ${d * q}) : ${d}`, 100 + q, ['Du darfst jeden Summanden einzeln teilen.'], `${t} : ${d} + ${d * q} : ${d} = 100 + ${q}`); },
+    ],
+  },
+  potenz: {
+    leicht: [
+      () => { const a = zufall(2, 10); return rechne(`${a}^2`, a * a, [`\\(${a}^2 = ${a} \\cdot ${a}\\)`], `${a} \\cdot ${a}`, [{ wert: 2 * a, hinweis: 'Quadrieren heißt: die Zahl mit sich selbst malnehmen, nicht verdoppeln.' }]); },
+      () => { const n = zufall(2, 6); return rechne(`10^{${n}}`, 10 ** n, ['Die Hochzahl gibt bei Zehnerpotenzen die Anzahl der Nullen an.'], '', [{ wert: 10 * n, hinweis: 'Zehnerpotenz: eine 1 mit so vielen Nullen, wie die Hochzahl angibt.' }]); },
+      () => { const a = zufall(2, 5); return rechne(`${a}^3`, a ** 3, [`\\(${a}^3\\) heißt: dreimal die ${a} malnehmen.`], `${a} \\cdot ${a} \\cdot ${a}`, [{ wert: 3 * a, hinweis: 'Potenz heißt wiederholt malnehmen, nicht mal die Hochzahl.' }]); },
+    ],
+    mittel: [
+      () => { const a = zufall(11, 20); return rechne(`${a}^2`, a * a, [`\\(${a}^2 = ${a} \\cdot ${a}\\)`], `${a} \\cdot ${a}`, [{ wert: 2 * a, hinweis: 'Quadrieren ist nicht Verdoppeln.' }]); },
+      () => { const [a, n] = wahl([[2, 4], [2, 5], [2, 6], [3, 4], [4, 3], [5, 3], [6, 3], [3, 5]]); return rechne(`${a}^{${n}}`, a ** n, [`Die ${a} steht ${n}-mal als Faktor da.`], Array(n).fill(a).join(' \\cdot '), [{ wert: a * n, hinweis: 'Potenz ist wiederholtes Multiplizieren, nicht \\(a \\cdot n\\).' }]); },
+      () => { const a = zufall(3, 9), b = zufall(2, 6); return rechne(`${a}^2 + ${b}^3`, a * a + b ** 3, ['Rechne zuerst jede Potenz einzeln aus.'], `${a * a} + ${b ** 3}`); },
+      () => { const a = zufall(3, 9), n = zufall(3, 5); return rechne(`${a} \\cdot 10^{${n}}`, a * 10 ** n, ['Potenz vor Punktrechnung.'], `${a} \\cdot ${fz(10 ** n)}`); },
+    ],
+    schwer: [
+      () => { const a = zufall(2, 5), b = zufall(2, 4), c = zufall(2, 4); return rechne(`${a} \\cdot ${b}^3 - ${c}^2`, a * b ** 3 - c * c, ['Potenzen zuerst, dann Punkt, dann Strich.'], `${a} \\cdot ${b ** 3} - ${c * c} = ${a * b ** 3} - ${c * c}`); },
+      () => { const a = zufall(3, 12), b = zufall(2, 8); return rechne(`(${a} + ${b})^2 - (${a}^2 + ${b}^2)`, 2 * a * b, ['Links wird zuerst addiert und dann quadriert.', 'Rechts wird zuerst quadriert und dann addiert.'], `${(a + b) ** 2} - ${a * a + b * b}`, [{ wert: 0, hinweis: '\\((a+b)^2\\) ist nicht dasselbe wie \\(a^2+b^2\\). Rechne beide einzeln aus.' }]); },
+      () => { const [b, n] = wahl([[2, 5], [2, 6], [2, 7], [3, 4], [3, 3], [4, 3], [5, 3], [5, 4], [6, 3]]); return kasten(`${b}^{\\square} = ${b ** n}`, n, [`Nimm die ${b} so oft mit sich selbst mal, bis ${b ** n} herauskommt. Zähle mit.`], `${Array(n).fill(b).join(' \\cdot ')} = ${b ** n},\\quad \\square = ${n}`); },
+      () => { const a = zufall(4, 15), x = zufall(1, 9); return kasten(`\\square^2 + ${x} = ${a * a + x}`, a, ['Ziehe zuerst den zweiten Summanden ab.', 'Welche Zahl ergibt mit sich selbst malgenommen den Rest?'], `\\square^2 = ${a * a},\\quad \\square = ${a}`); },
+    ],
+  },
+  kopf: {
+    leicht: [
+      () => { const a = zufall(12, 89), b = zufall(3, 9); return rechne(`${a} + ${b}`, a + b, ['Gehe zuerst bis zum nächsten Zehner.'], ''); },
+      () => { const a = zufall(21, 99), b = zufall(3, 9); return rechne(`${a} - ${b}`, a - b, ['Gehe zuerst bis zum vorigen Zehner zurück.'], ''); },
+      () => { const a = zufall(2, 9), b = zufall(3, 9); return rechne(`${a} \\cdot ${b}`, a * b, ['Das ist eine Aufgabe aus dem kleinen Einmaleins.'], ''); },
+      () => { const q = zufall(2, 9), b = zufall(3, 9); return rechne(`${q * b} : ${b}`, q, [`Welche Zahl mal ${b} ergibt ${q * b}?`], ''); },
+    ],
+    mittel: [
+      () => { const a = zufall(36, 89), b = zufall(27, 79); return rechne(`${a} + ${b}`, a + b, ['Addiere erst die Zehner, dann die Einer.'], `${a} + ${b - (b % 10)} + ${b % 10}`); },
+      () => { const a = zufall(61, 99), b = zufall(15, a - 7); return rechne(`${a} - ${b}`, a - b, ['Ziehe erst die Zehner ab, dann die Einer.'], `${a} - ${b - (b % 10)} - ${b % 10}`); },
+      () => { const a = zufall(3, 9), b = zufall(12, 25); return rechne(`${a} \\cdot ${b}`, a * b, ['Zerlege den zweiten Faktor in Zehner und Einer.'], `${a} \\cdot ${b - (b % 10)} + ${a} \\cdot ${b % 10}`); },
+      () => { const q = zufall(3, 9) * 10, b = zufall(3, 9); return rechne(`${q * b} : ${b}`, q, ['Rechne erst ohne die Null am Ende.'], ''); },
+    ],
+    schwer: [
+      () => { const a = zufall(250, 690), b = wahl([99, 98, 199, 198, 297]); return rechne(`${a} + ${b}`, a + b, ['Runde die zweite Zahl auf und ziehe den Rest wieder ab.'], `${a} + ${Math.ceil(b / 100) * 100} - ${Math.ceil(b / 100) * 100 - b}`); },
+      () => { const s = 1000, a = zufall(123, 877); return kasten(`${a} + \\square = ${fz(s)}`, s - a, ['Ergänze zuerst bis zum nächsten Zehner, dann bis zum nächsten Hunderter.'], `\\square = ${fz(s)} - ${a} = ${s - a}`); },
+      () => { const a = zufall(13, 19), b = zufall(12, 18); return rechne(`${a} \\cdot ${b}`, a * b, ['Zerlege einen Faktor: erst mal 10, dann mal den Rest.'], `${a} \\cdot 10 + ${a} \\cdot ${b - 10} = ${a * 10} + ${a * (b - 10)}`); },
+      () => { const d = wahl([4, 6, 7, 8, 12]), q = zufall(13, 29); return rechne(`${d * q} : ${d}`, q, [`Zerlege ${d * q} in Teile, die du leicht durch ${d} teilen kannst.`], `(${d * 10} + ${d * (q - 10)}) : ${d} = 10 + ${q - 10}`); },
+    ],
+  },
+};
+const REGEL_TEXT = { vorrang: 'Berechne. Achte auf die Reihenfolge.', gesetze: 'Rechne vorteilhaft mit den Rechengesetzen.', potenz: 'Rechne mit Potenzen.', kopf: 'Rechne im Kopf.' };
+export const rechenregeln = mitArten((stufe, art) => teilAufgabe(REGEL_TEXT[art] || 'Berechne. Nutze die Rechenregeln.', ziehe(RECHNEN, stufe, art, 4)), A(['vorrang', 'Reihenfolge: Klammer, Punkt vor Strich'], ['gesetze', 'Rechengesetze: vorteilhaft rechnen'], ['potenz', 'Potenzen und Quadratzahlen'], ['kopf', 'Kopfrechnen']));
 
 // ---------- Teilbarkeit und Primfaktoren ----------
+const istPrim = (x) => { if (x < 2) return false; for (let p = 2; p * p <= x; p++) if (x % p === 0) return false; return true; };
+const faktoren = (n) => { const f = []; for (let p = 2, m = n; m > 1; p++) while (m % p === 0) { f.push(p); m /= p; } return f; };
+const HOCHZ = { '²': '^2', '³': '^3', '⁴': '^4', '⁵': '^5', '⁶': '^6' };
 function pfTeil(n) {
-  const fak = []; let m = n; for (let p = 2; m > 1; p++) while (m % p === 0) { fak.push(p); m /= p; }
-  const prim = (x) => x > 1 && [...Array(Math.floor(Math.sqrt(x)) - 1)].every((_, i) => x % (i + 2) !== 0);
+  const fak = faktoren(n);
   return {
     art: 'pf', tex: `${n}`, _pf: fak.join('*'),
     eingabe: { art: 'felder', felder: [{ name: 'v', label: `${n} =`, breit: true, platzhalter: 'z. B. 2·2·3', vorschau: false }] },
     pruefe: (w) => {
-      const teile = w.v.replace(/\^(\d+)/g, (m0, e) => `^${e}`).split(/[*·x×]/).map((t) => t.trim()).filter(Boolean);
+      const teile = w.v.replace(/[²³⁴⁵⁶]/g, (m) => HOCHZ[m]).split(/[*·⋅x×]/).map((t) => t.trim()).filter(Boolean);
+      if (!teile.length || !teile.every((t) => /^\d+(\s*\^\s*\d)?$/.test(t))) return { ok: false, hinweis: 'Schreibe nur Primzahlen mit · dazwischen, z. B. 2·2·3.' };
       const zahlen = teile.flatMap((t) => { const [b, e] = t.split('^'); return Array(+(e || 1)).fill(+b); });
-      if (zahlen.some((z) => !Number.isInteger(z))) return { ok: false, hinweis: 'Schreibe die Faktoren mit · dazwischen, z. B. 2·2·3.' };
-      if (zahlen.reduce((a, b) => a * b, 1) !== n) return { ok: false, hinweis: 'Das Produkt ergibt nicht ' + n + '.' };
-      const nicht = zahlen.find((z) => !prim(z));
-      if (nicht) return { ok: false, hinweis: `\\(${nicht}\\) ist keine Primzahl – weiter zerlegen.` };
+      if (zahlen.reduce((a, b) => a * b, 1) !== n) return { ok: false, hinweis: `Das Produkt ergibt nicht ${n}.` };
+      const nicht = zahlen.find((z) => !istPrim(z));
+      if (nicht !== undefined) return { ok: false, hinweis: `\\(${nicht}\\) ist keine Primzahl. ${nicht === 1 ? 'Lass die 1 weg.' : 'Zerlege weiter.'}` };
       return { ok: true };
     },
-    tipps: ['Teile immer wieder durch die kleinste mögliche Primzahl (2, 3, 5, 7, …).'], loesung: `\\(${n} = ${fak.join(' \\cdot ')}\\)`,
+    tipps: ['Teile zuerst durch die kleinste Primzahl, die passt (2, 3, 5, 7, …).', 'Mach mit dem Ergebnis weiter, bis eine Primzahl übrig bleibt.'], loesung: `\\(${n} = ${fak.join(' \\cdot ')}\\)`,
   };
 }
-const teilbarkeitAlt = (stufe) => {
-  const regeln = [[2, 'die letzte Ziffer gerade ist'], [3, 'die Quersumme durch 3 teilbar ist'], [4, 'die letzten beiden Ziffern eine durch 4 teilbare Zahl bilden'], [5, 'die letzte Ziffer 0 oder 5 ist'], [9, 'die Quersumme durch 9 teilbar ist']];
-  const t = () => { const [k, r] = wahl(regeln); const n = zufall(100, 9999); const ja = n % k === 0; return auswahlTeil({ titel: `Teilbar durch ${k}?`, frage: `Ist \\(${n}\\) durch \\(${k}\\) teilbar?`, optionen: JN, soll: ja ? 'ja' : 'nein', tipps: [`Eine Zahl ist durch ${k} teilbar, wenn ${r}.`], loesung: ja ? `ja: \\(${n} : ${k} = ${n / k}\\)` : `nein: \\(${n} : ${k} = ${Math.floor(n / k)}\\) Rest \\(${n % k}\\)` }); };
-  const prim = () => { const n = wahl([51, 57, 61, 67, 71, 73, 79, 83, 87, 89, 91, 97, 101, 103, 107, 111, 113, 119, 121, 127, 131, 133, 137, 139, 143, 149, 151, 157, 161, 163, 169, 173, 179, 187, 191, 193, 197, 199, 203, 209, 211, 221]); const p = [...Array(Math.floor(Math.sqrt(n)) - 1)].every((_, i) => n % (i + 2) !== 0); return auswahlTeil({ titel: 'Primzahl?', frage: `Ist \\(${n}\\) eine Primzahl?`, optionen: JN, soll: p ? 'ja' : 'nein', tipps: ['Prüfe die Teiler 2, 3, 5, 7, 11, 13 – bis zur Wurzel der Zahl reicht.'], loesung: p ? `ja, \\(${n}\\) ist eine Primzahl` : `nein – ${n} = ${[...Array(n)].map((_, i) => i + 2).find((q) => n % q === 0)} · ${n / [...Array(n)].map((_, i) => i + 2).find((q) => n % q === 0)}` }); };
-  const pf = (lo, hi) => () => pfTeil(wahl([...Array(hi - lo)].map((_, i) => lo + i).filter((x) => [...Array(Math.floor(Math.sqrt(x)) - 1)].some((_, i) => x % (i + 2) === 0))));
-  if (teilbarkeitAlt.art) {
-    const a = teilbarkeitAlt.art; teilbarkeitAlt.art = null;
-    const bereich = stufe === 'leicht' ? [12, 60] : stufe === 'mittel' ? [20, 200] : [100, 1000];
-    const teile = a === 'regeln' ? [t(), t(), t(), t()] : a === 'prim' ? [prim(), prim(), prim(), prim()] : [pf(...bereich)(), pf(...bereich)(), pf(...bereich)()];
-    return teilAufgabe(a === 'regeln' ? 'Teilbarkeitsregeln anwenden.' : a === 'prim' ? 'Primzahl oder nicht?' : 'Zerlege in Primfaktoren (Faktoren mit · trennen, z. B. 2·2·3).', teile);
-  }
-  const teile = stufe === 'leicht' ? [t(), t(), t(), prim()] : stufe === 'mittel' ? [t(), prim(), pf(20, 100)(), pf(20, 100)()] : [prim(), pf(100, 400)(), pf(100, 400)(), pf(400, 1000)()];
-  return teilAufgabe(stufe === 'leicht' ? 'Teilbarkeitsregeln anwenden.' : 'Teilbarkeit und Primfaktorzerlegung (Faktoren mit · trennen, z. B. 2·2·3).', teile);
+const qs = (n) => String(n).split('').reduce((s, z) => s + +z, 0);
+const REGEL = {
+  2: ['die letzte Ziffer gerade ist', (n) => `Die letzte Ziffer ist ${n % 10}.`],
+  3: ['die Quersumme durch 3 teilbar ist', (n) => `Die Quersumme ist ${qs(n)}.`],
+  4: ['die letzten beiden Ziffern eine durch 4 teilbare Zahl bilden', (n) => `Die letzten beiden Ziffern bilden die Zahl ${n % 100}.`],
+  5: ['die letzte Ziffer 0 oder 5 ist', (n) => `Die letzte Ziffer ist ${n % 10}.`],
+  6: ['sie durch 2 und durch 3 teilbar ist', (n) => `Die letzte Ziffer ist ${n % 10}, die Quersumme ist ${qs(n)}.`],
+  9: ['die Quersumme durch 9 teilbar ist', (n) => `Die Quersumme ist ${qs(n)}.`],
+  10: ['die letzte Ziffer 0 ist', (n) => `Die letzte Ziffer ist ${n % 10}.`],
+  12: ['sie durch 3 und durch 4 teilbar ist', (n) => `Die Quersumme ist ${qs(n)}, die letzten beiden Ziffern bilden ${n % 100}.`],
+  15: ['sie durch 3 und durch 5 teilbar ist', (n) => `Die letzte Ziffer ist ${n % 10}, die Quersumme ist ${qs(n)}.`],
+  25: ['die letzten beiden Ziffern 00, 25, 50 oder 75 sind', (n) => `Die letzten beiden Ziffern bilden die Zahl ${n % 100}.`],
 };
-export const teilbarkeit = mitArten((stufe, art) => { teilbarkeitAlt.art = art || null; return teilbarkeitAlt(stufe); }, A(['regeln', 'Teilbarkeitsregeln'], ['prim', 'Primzahlen erkennen'], ['zerlegung', 'Primfaktorzerlegung']));
+const regelTeil = (teiler, lo, hi) => () => {
+  const k = wahl(teiler), ja = Math.random() < 0.5;
+  let n = k * zufall(Math.ceil(lo / k), Math.floor(hi / k));
+  if (!ja) n += zufall(1, k - 1);
+  const [regel, check] = REGEL[k];
+  return auswahlTeil({ titel: `Teilbar durch ${k}?`, frage: `Ist \\(${fz(n)}\\) durch \\(${k}\\) teilbar?`, optionen: JN, soll: ja ? 'ja' : 'nein', tipps: [`Eine Zahl ist durch ${k} teilbar, wenn ${regel}.`], loesung: `${ja ? 'ja' : 'nein'}. ${check(n)}` });
+};
+const primTeil = (prim, nicht) => () => {
+  const n = wahl(Math.random() < 0.5 ? prim : nicht), p = istPrim(n), t = faktoren(n)[0];
+  return auswahlTeil({ titel: 'Primzahl?', frage: `Ist \\(${n}\\) eine Primzahl?`, optionen: JN, soll: p ? 'ja' : 'nein', tipps: ['Eine Primzahl hat genau zwei Teiler: 1 und sich selbst.', 'Probiere die Teiler 2, 3, 5, 7, 11, 13.'], loesung: n === 1 ? 'nein. \\(1\\) hat nur einen Teiler, eine Primzahl hat genau zwei.' : p ? `ja, \\(${n}\\) ist eine Primzahl.` : `nein, denn \\(${n} = ${t} \\cdot ${n / t}\\).` });
+};
+const zerlegbar = (lo, hi, min) => () => { let n; do n = zufall(lo, hi); while (faktoren(n).length < min || faktoren(n).some((p) => p > 31)); return pfTeil(n); };
+const TEILBAR = {
+  regeln: {
+    leicht: [regelTeil([2], 12, 999), regelTeil([5], 12, 999), regelTeil([10], 20, 999), regelTeil([3], 12, 99)],
+    mittel: [regelTeil([3], 100, 9999), regelTeil([4], 100, 9999), regelTeil([9], 100, 9999), regelTeil([3, 9], 1000, 9999)],
+    schwer: [
+      regelTeil([6, 12, 15], 1000, 99999),
+      regelTeil([4, 25], 10000, 999999),
+      () => {
+        const k = wahl([3, 9]);
+        const a = zufall(1, 9), b = zufall(0, 9), c = zufall(0, 9);
+        const z = [...Array(10).keys()].find((x) => (a + b + c + x) % k === 0);
+        return zahlTeil({ titel: 'Fehlende Ziffer', frage: `In der Zahl \\(${a}${b}\\square${c}\\) fehlt eine Ziffer. Welches ist die <b>kleinste</b> Ziffer, mit der die Zahl durch \\(${k}\\) teilbar ist?`, tex: '\\square', soll: z, tipps: [`Entscheidend ist die Quersumme. Sie muss durch ${k} teilbar sein.`, `Die drei bekannten Ziffern haben die Summe ${a + b + c}.`], loesung: `Quersumme \\(${a + b + c} + ${z} = ${a + b + c + z}\\), das ist durch \\(${k}\\) teilbar.` });
+      },
+    ],
+  },
+  prim: {
+    leicht: [primTeil([2, 3, 5, 7, 11, 13, 17, 19, 23, 29], [1, 4, 9, 15, 21, 25, 27]), primTeil([11, 13, 17, 19, 23, 29, 31, 37], [12, 14, 15, 21, 27, 33, 35, 39])],
+    mittel: [primTeil([41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97], [49, 51, 57, 63, 69, 77, 81, 87, 91, 93]), primTeil([31, 37, 41, 53, 67, 79, 89], [39, 49, 51, 57, 87, 91])],
+    schwer: [
+      primTeil([101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199, 211, 223, 227], [119, 121, 133, 143, 161, 169, 187, 203, 209, 217, 221, 247]),
+      () => { const n = zufall(31, 140); let p = n + 1; while (!istPrim(p)) p++; return zahlTeil({ titel: 'Nächste Primzahl', frage: `Wie heißt die kleinste Primzahl, die größer als \\(${n}\\) ist?`, tex: 'p', soll: p, tipps: ['Prüfe die nächsten Zahlen der Reihe nach.', 'Gerade Zahlen und Zahlen mit der Endziffer 5 kannst du gleich weglassen.'], loesung: `\\(p = ${p}\\)` }); },
+    ],
+  },
+  zerlegung: {
+    leicht: [zerlegbar(8, 50, 2)],
+    mittel: [zerlegbar(48, 200, 3)],
+    schwer: [
+      zerlegbar(200, 1000, 4),
+      () => {
+        const [p, q] = wahl([[2, 3], [2, 5], [3, 5], [2, 7]]), a = zufall(2, 3), b = zufall(1, 2), n = p ** a * q ** b;
+        const t = [...Array(n)].map((_, i) => i + 1).filter((x) => n % x === 0);
+        return zahlTeil({ titel: 'Teiler zählen', frage: `Wie viele Teiler hat die Zahl \\(${n}\\)? (1 und \\(${n}\\) zählen mit.)`, tex: '\\text{Anzahl}', soll: t.length, tipps: ['Schreibe die Teiler als Paare auf: \\(1 \\cdot\\) …, \\(2 \\cdot\\) … und so weiter.'], loesung: `Teiler: ${t.join(', ')}. Das sind \\(${t.length}\\).` });
+      },
+    ],
+  },
+};
+const TEILBAR_TEXT = { regeln: 'Teilbarkeitsregeln anwenden.', prim: 'Primzahl oder nicht?', zerlegung: 'Zerlege in Primfaktoren. Trenne die Faktoren mit ·, z. B. 2·2·3.' };
+export const teilbarkeit = mitArten((stufe, art) => teilAufgabe(TEILBAR_TEXT[art] || 'Teilbarkeit und Primzahlen. Trenne Primfaktoren mit ·, z. B. 2·2·3.', ziehe(TEILBAR, stufe, art, art === 'zerlegung' ? 3 : 4)), A(['regeln', 'Teilbarkeitsregeln'], ['prim', 'Primzahlen erkennen'], ['zerlegung', 'Primfaktorzerlegung']));
 
 // ---------- ggT und kgV ----------
-const ggtkgvAlt = (stufe) => {
-  const paar = () => { const g = wahl(stufe === 'leicht' ? [2, 3, 4, 5, 6] : [4, 6, 8, 9, 12, 15]); let a, b; do { a = g * zufall(2, stufe === 'schwer' ? 12 : 7); b = g * zufall(2, stufe === 'schwer' ? 12 : 7); } while (a === b); return [a, b]; };
-  const [a, b] = paar(), [c, e] = paar();
-  const teile = [
-    zahlTeil({ titel: 'ggT', tex: `\\text{ggT}(${a}, ${b})`, soll: ggt(a, b), tipps: ['Größte Zahl, die beide teilt – Teilermengen oder Primfaktoren vergleichen.'], loesung: `\\text{ggT}(${a}, ${b}) = ${ggt(a, b)}`, falsch: [{ wert: kgv(a, b), hinweis: 'Das ist das kgV.' }] }),
-    zahlTeil({ titel: 'kgV', tex: `\\text{kgV}(${c}, ${e})`, soll: kgv(c, e), tipps: ['Kleinste Zahl, die Vielfaches von beiden ist.'], loesung: `\\text{kgV}(${c}, ${e}) = ${kgv(c, e)}`, falsch: [{ wert: c * e, hinweis: 'Das Produkt ist ein gemeinsames Vielfaches, aber nicht unbedingt das kleinste.' }] }),
-  ];
-  if (stufe !== 'leicht') teile.push(zahlTeil({ titel: 'Sachaufgabe', frage: `Zwei Busse fahren gleichzeitig ab. Der eine fährt alle ${c} Minuten, der andere alle ${e} Minuten. Nach wie vielen Minuten fahren sie wieder gleichzeitig ab?`, tex: 't', einheit: '\\text{ min}', soll: kgv(c, e), tipps: ['Gesucht ist ein gemeinsames Vielfaches.'], loesung: `\\text{kgV} = ${kgv(c, e)}\\text{ min}` }));
-  if (stufe === 'schwer') teile.push(zahlTeil({ titel: 'Sachaufgabe', frage: `${a} Äpfel und ${b} Birnen sollen so auf Körbe verteilt werden, dass in jedem Korb gleich viele Äpfel und gleich viele Birnen liegen. Wie viele Körbe sind höchstens möglich?`, tex: 'n', soll: ggt(a, b), tipps: ['Gesucht ist ein gemeinsamer Teiler – der größte.'], loesung: `\\text{ggT} = ${ggt(a, b)}` }));
-  return teilAufgabe('Größter gemeinsamer Teiler und kleinstes gemeinsames Vielfaches.', teile);
+// zwei verschiedene Zahlen g·m und g·n mit teilerfremden m, n: der ggT ist genau g
+const paarG = (gs, max) => { const g = wahl(gs); let m, n; do { m = zufall(2, max); n = zufall(2, max); } while (m === n || ggt(m, n) > 1); return [g * m, g * n, g]; };
+const GTIPP = ['Schreibe die Teiler der kleineren Zahl auf. Welcher ist auch Teiler der anderen?', 'Oder zerlege beide in Primfaktoren und nimm die gemeinsamen.'];
+const KTIPP = ['Schreibe Vielfache der größeren Zahl auf.', 'Das erste, das auch Vielfaches der anderen Zahl ist, ist das kgV.'];
+const ggtT = (gs, max) => () => { const [a, b, g] = paarG(gs, max); return zahlTeil({ titel: 'ggT', tex: `\\text{ggT}(${a}, ${b})`, soll: g, tipps: GTIPP, loesung: `\\text{ggT}(${a}, ${b}) = ${g}`, falsch: [{ wert: kgv(a, b), hinweis: 'Das ist das kgV.' }] }); };
+const kgvT = (gs, max) => () => { const [a, b] = paarG(gs, max); return zahlTeil({ titel: 'kgV', tex: `\\text{kgV}(${a}, ${b})`, soll: kgv(a, b), tipps: KTIPP, loesung: `\\text{kgV}(${a}, ${b}) = ${kgv(a, b)}`, falsch: [{ wert: a * b, hinweis: 'Das Produkt ist ein gemeinsames Vielfaches, aber nicht das kleinste.' }, { wert: ggt(a, b), hinweis: 'Das ist der ggT.' }] }); };
+const bus = (gs, max) => () => {
+  const [a, b] = paarG(gs, max), k = kgv(a, b);
+  const s = wahl([
+    ['Zwei Buslinien fahren gleichzeitig am Bahnhof ab.', `Linie 1 fährt alle ${a} Minuten, Linie 2 alle ${b} Minuten. Nach wie vielen Minuten fahren beide wieder gleichzeitig ab?`, 'min'],
+    ['Zwei Leuchttürme blinken gerade gleichzeitig.', `Der eine blinkt alle ${a} Sekunden, der andere alle ${b} Sekunden. Nach wie vielen Sekunden blinken sie wieder gleichzeitig?`, 's'],
+    ['Ole und Pia gehen heute beide ins Training.', `Ole trainiert alle ${a} Tage, Pia alle ${b} Tage. Nach wie vielen Tagen treffen sie sich wieder?`, 'Tage'],
+  ]);
+  return zahlTeil({ titel: 'Wieder gleichzeitig', frage: `${s[0]} ${s[1]}`, tex: 't', einheit: `\\text{ ${s[2]}}`, soll: k, tipps: ['Die gesuchte Zeit muss ein Vielfaches von beiden Zahlen sein.', 'Gesucht ist das kleinste gemeinsame Vielfache.'], loesung: `\\text{kgV}(${a}, ${b}) = ${k}\\text{ ${s[2]}}`, falsch: [{ wert: a * b, hinweis: 'Sie treffen sich schon früher wieder. Suche das kleinste gemeinsame Vielfache.' }] });
 };
-
-const paarG = (stufe) => { const g = wahl(stufe === 'leicht' ? [2, 3, 4, 5, 6] : [4, 6, 8, 9, 12, 15]); let a, b; do { a = g * zufall(2, stufe === 'schwer' ? 12 : 7); b = g * zufall(2, stufe === 'schwer' ? 12 : 7); } while (a === b); return [a, b]; };
-const GGT = Object.fromEntries(['leicht', 'mittel', 'schwer'].map((st) => [st, [
-  als('ggt', () => { const [a, b] = paarG(st); return zahlTeil({ titel: 'ggT', tex: `\\text{ggT}(${a}, ${b})`, soll: ggt(a, b), tipps: ['Größte Zahl, die beide teilt – Teilermengen oder Primfaktoren vergleichen.'], loesung: `\\text{ggT}(${a}, ${b}) = ${ggt(a, b)}`, falsch: [{ wert: kgv(a, b), hinweis: 'Das ist das kgV.' }] }); }),
-  als('kgv', () => { const [a, b] = paarG(st); return zahlTeil({ titel: 'kgV', tex: `\\text{kgV}(${a}, ${b})`, soll: kgv(a, b), tipps: ['Kleinste Zahl, die Vielfaches von beiden ist.'], loesung: `\\text{kgV}(${a}, ${b}) = ${kgv(a, b)}`, falsch: [{ wert: a * b, hinweis: 'Das Produkt ist ein gemeinsames Vielfaches, aber nicht unbedingt das kleinste.' }] }); }),
-  ...(st === 'leicht' ? [] : [als('ggt', () => { const g = wahl([2, 3, 4]); const [a, b, c] = [g * 3, g * 5, g * 7].map((x) => x * wahl([1, 2])); return zahlTeil({ titel: 'ggT von drei Zahlen', tex: `\\text{ggT}(${a}, ${b}, ${c})`, soll: ggt(ggt(a, b), c), tipps: ['Erst ggT der ersten beiden, dann mit der dritten.'], loesung: `${ggt(ggt(a, b), c)}` }); })]),
-  als('sach', () => { const [c, e] = paarG(st); return zahlTeil({ titel: 'Busse', frage: `Zwei Busse fahren gleichzeitig ab. Der eine fährt alle ${c} Minuten, der andere alle ${e} Minuten. Nach wie vielen Minuten fahren sie wieder gleichzeitig ab?`, tex: 't', einheit: '\\text{ min}', soll: kgv(c, e), tipps: ['Gesucht ist ein gemeinsames Vielfaches – das kleinste.'], loesung: `\\text{kgV}(${c}, ${e}) = ${kgv(c, e)}\\text{ min}` }); }),
-  als('sach', () => { const [a, b] = paarG(st); return zahlTeil({ titel: 'Körbe', frage: `${a} Äpfel und ${b} Birnen sollen so auf Körbe verteilt werden, dass in jedem Korb gleich viele Äpfel und gleich viele Birnen liegen. Wie viele Körbe sind höchstens möglich?`, tex: 'n', soll: ggt(a, b), tipps: ['Gesucht ist ein gemeinsamer Teiler – der größte.'], loesung: `\\text{ggT}(${a}, ${b}) = ${ggt(a, b)}` }); }),
-  als('sach', () => { const [a, b] = paarG(st); return zahlTeil({ titel: 'Quadratische Fliesen', frage: `Ein Raum ist ${a} dm lang und ${b} dm breit. Er soll mit möglichst großen quadratischen Fliesen ohne Zuschnitt ausgelegt werden. Wie lang ist eine Fliesenseite?`, tex: 's', einheit: '\\text{ dm}', soll: ggt(a, b), tipps: ['Die Seitenlänge muss beide Maße teilen.'], loesung: `\\text{ggT}(${a}, ${b}) = ${ggt(a, b)}\\text{ dm}` }); }),
-]]));
-export const ggtkgv = mitArten((stufe, art) => (art ? teilAufgabe(art === 'sach' ? 'Löse mit ggT oder kgV.' : 'Größter gemeinsamer Teiler und kleinstes gemeinsames Vielfaches.', nimm(GGT, stufe, 3, art)) : ggtkgvAlt(stufe)), A(['ggt', 'Größter gemeinsamer Teiler'], ['kgv', 'Kleinstes gemeinsames Vielfaches'], ['sach', 'Sachaufgaben mit ggT und kgV']));
+const teilen = (gs, max) => () => {
+  const [a, b, g] = paarG(gs, max);
+  const s = wahl([
+    { t: 'Körbe', f: `${a} Äpfel und ${b} Birnen werden auf Körbe verteilt. Alle Körbe sollen gleich gefüllt sein, nichts bleibt übrig. Wie viele Körbe sind höchstens möglich?`, x: 'n', e: '' },
+    { t: 'Bänder', f: `Zwei Bänder sind ${a} cm und ${b} cm lang. Sie sollen ohne Rest in gleich lange, möglichst lange Stücke geschnitten werden. Wie lang ist ein Stück?`, x: 's', e: '\\text{ cm}' },
+    { t: 'Quadratische Fliesen', f: `Ein Raum ist ${a} dm lang und ${b} dm breit. Er soll mit möglichst großen quadratischen Fliesen ohne Zuschnitt ausgelegt werden. Wie lang ist eine Fliesenseite?`, x: 's', e: '\\text{ dm}' },
+  ]);
+  return zahlTeil({ titel: s.t, frage: s.f, tex: s.x, einheit: s.e, soll: g, tipps: ['Die gesuchte Zahl muss beide Zahlen teilen.', 'Gesucht ist der größte gemeinsame Teiler.'], loesung: `\\text{ggT}(${a}, ${b}) = ${g}${s.e}` });
+};
+const GKV = {
+  ggt: {
+    leicht: [ggtT([2, 3, 4, 5, 6], 6)],
+    mittel: [ggtT([6, 8, 9, 12, 14, 15, 18], 9)],
+    schwer: [
+      () => { const g = wahl([6, 8, 9, 12, 14, 15]); let l; do l = mischen([2, 3, 5, 7, 11, 13]).slice(0, 3).map((x) => x * wahl([1, 2])); while (ggt(ggt(l[0], l[1]), l[2]) > 1); const [a, b, c] = l.map((x) => x * g); return zahlTeil({ titel: 'ggT von drei Zahlen', tex: `\\text{ggT}(${a}, ${b}, ${c})`, soll: g, tipps: ['Bestimme erst den ggT der ersten beiden Zahlen.', 'Nimm dann den ggT davon mit der dritten Zahl.'], loesung: `\\text{ggT}(${ggt(a, b)}, ${c}) = ${g}` }); },
+      ggtT([12, 16, 18, 21, 24], 17),
+      () => { const [a, b, g] = paarG([4, 6, 8, 9, 12], 7); return zahlTeil({ titel: 'Zusammenhang', frage: `Zwei Zahlen haben den ggT \\(${g}\\) und das kgV \\(${kgv(a, b)}\\). Eine der Zahlen ist \\(${a}\\). Wie heißt die andere?`, tex: 'b', soll: b, tipps: ['Es gilt: ggT mal kgV ist gleich dem Produkt der beiden Zahlen.', `Rechne \\(${g} \\cdot ${kgv(a, b)}\\) und teile durch \\(${a}\\).`], loesung: `b = ${g} \\cdot ${kgv(a, b)} : ${a} = ${b}` }); },
+    ],
+  },
+  kgv: {
+    leicht: [kgvT([1, 2], 6), kgvT([2, 3], 5)],
+    mittel: [kgvT([3, 4, 5, 6, 8], 7)],
+    schwer: [
+      () => { const l = mischen([4, 6, 8, 9, 10, 12, 15, 18, 20]).slice(0, 3), [a, b, c] = l, k = kgv(kgv(a, b), c); return zahlTeil({ titel: 'kgV von drei Zahlen', tex: `\\text{kgV}(${a}, ${b}, ${c})`, soll: k, tipps: ['Bestimme erst das kgV der ersten beiden Zahlen.', 'Nimm dann das kgV davon mit der dritten Zahl.'], loesung: `\\text{kgV}(${kgv(a, b)}, ${c}) = ${k}` }); },
+      kgvT([6, 8, 9, 12, 15], 9),
+      () => { const [a, b] = paarG([2, 3, 4, 6], 7), k = kgv(a, b), ab = zufall(3, 8) * 100; const v = Math.floor(ab / k) + 1; return zahlTeil({ titel: 'Gemeinsames Vielfaches', frage: `Welches ist das kleinste gemeinsame Vielfache von \\(${a}\\) und \\(${b}\\), das größer als \\(${ab}\\) ist?`, tex: 'v', soll: v * k, tipps: ['Alle gemeinsamen Vielfachen sind Vielfache des kgV.'], loesung: `\\text{kgV} = ${k},\\quad ${v} \\cdot ${k} = ${v * k}` }); },
+    ],
+  },
+  sach: {
+    leicht: [bus([1, 2], 6), teilen([3, 4, 5, 6], 5)],
+    mittel: [bus([2, 3, 4, 5], 7), teilen([6, 8, 9, 12, 15], 7)],
+    schwer: [
+      () => { const [a, b] = paarG([2, 3, 4, 5], 6), k = kgv(a, b), std = wahl([2, 3, 4]); const n = Math.floor((std * 60) / k); return zahlTeil({ titel: 'Wie oft?', frage: `Um 8 Uhr fahren zwei Busse gleichzeitig ab. Einer fährt alle ${a} Minuten, der andere alle ${b} Minuten. Wie oft fahren sie danach bis ${8 + std} Uhr noch gleichzeitig ab? (${8 + std} Uhr zählt mit.)`, tex: 'n', soll: n, tipps: ['Bestimme zuerst, nach wie vielen Minuten sie sich wieder treffen.', `Wie oft passt diese Zeit in ${std * 60} Minuten?`], loesung: `\\text{kgV} = ${k},\\quad ${std * 60} : ${k} = ${n}${(std * 60) % k ? `\\ \\text{Rest}\\ ${(std * 60) % k}` : ''}` }); },
+      () => { const [a, b, g] = paarG([6, 8, 12, 15], 7); return zahlTeil({ titel: 'Fliesen zählen', frage: `Ein Boden ist ${a * 10} cm lang und ${b * 10} cm breit. Er wird mit möglichst großen quadratischen Fliesen ohne Zuschnitt belegt. Wie viele Fliesen braucht man?`, tex: 'n', soll: (a / g) * (b / g), tipps: ['Bestimme zuerst die größte mögliche Seitenlänge.', 'Wie viele Fliesen passen dann in die Länge und wie viele in die Breite?'], loesung: `\\text{ggT}(${a * 10}, ${b * 10}) = ${g * 10},\\quad ${a / g} \\cdot ${b / g} = ${(a / g) * (b / g)}` }); },
+      () => { const [a, b] = paarG([1, 2], 6), z = a * 6, y = b * 6; return zahlTeil({ titel: 'Zahnräder', frage: `Ein Zahnrad mit ${z} Zähnen greift in ein Zahnrad mit ${y} Zähnen. Wie viele Umdrehungen macht das Rad mit ${z} Zähnen, bis beide wieder in der Startstellung sind?`, tex: 'n', soll: kgv(z, y) / z, tipps: ['Beide Räder müssen gleich viele Zähne weitergedreht haben: ein gemeinsames Vielfaches.', `Teile das kgV durch ${z}.`], loesung: `\\text{kgV}(${z}, ${y}) = ${kgv(z, y)},\\quad ${kgv(z, y)} : ${z} = ${kgv(z, y) / z}` }); },
+    ],
+  },
+};
+export const ggtkgv = mitArten((stufe, art) => teilAufgabe(art === 'sach' ? 'Löse mit ggT oder kgV.' : 'Größter gemeinsamer Teiler und kleinstes gemeinsames Vielfaches.', ziehe(GKV, stufe, art, 3)), A(['ggt', 'Größter gemeinsamer Teiler'], ['kgv', 'Kleinstes gemeinsames Vielfaches'], ['sach', 'Sachaufgaben mit ggT und kgV']));
 
 // ---------- Gleichungen mit Umkehraufgabe ----------
-export const umkehraufgabe = mitArten((stufe, art) => teilAufgabe(art === 'raetsel' ? 'Löse die Zahlenrätsel.' : 'Löse mit der Umkehraufgabe.', nimm({
+const gl = (tex, x, tipps, weg, falsch = []) => zahlTeil({ frage: `Löse die Gleichung \\(${tex}\\).`, tex: 'x', soll: x, tipps, loesung: weg, falsch: falsch.filter((f) => f.wert !== x && f.wert >= 0) });
+const raetsel = (frage, x, tipps, weg, falsch) => zahlTeil({ titel: 'Zahlenrätsel', frage, tex: 'x', soll: x, tipps, loesung: weg, falsch });
+// Probe: erst beide Seiten ausrechnen, dann entscheiden
+const probeTeile = (links, rechts, v, l, r, ein) => [
+  zahlTeil({ titel: 'Einsetzen', frage: `Ist \\(x = ${v}\\) eine Lösung von \\(${links} = ${rechts}\\)? Berechne zuerst den Wert der linken Seite.`, tex: '\\text{links}', soll: l, tipps: [`Ersetze jedes \\(x\\) durch \\(${v}\\).`], loesung: `\\text{links: } ${ein} = ${l}` }),
+  auswahlTeil({ titel: 'Entscheiden', frage: `Ist also \\(x = ${v}\\) eine Lösung von \\(${links} = ${rechts}\\)?`, optionen: JN, soll: l === r ? 'ja' : 'nein', tipps: ['Lösung heißt: Beide Seiten haben denselben Wert.'], loesung: l === r ? `ja, beide Seiten sind \\(${l}\\).` : `nein: links \\(${l}\\), rechts \\(${r}\\).` }),
+];
+const PROBE = {
+  leicht: () => { const a = zufall(3, 20), x = zufall(4, 25), ja = Math.random() < 0.5, v = ja ? x : x + wahl([-2, -1, 1, 2]), f = wahl([2, 3, 4, 5]); return Math.random() < 0.5 ? probeTeile(`x + ${a}`, x + a, v, v + a, x + a, `${v} + ${a}`) : probeTeile(`${f} \\cdot x`, f * x, v, f * v, f * x, `${f} \\cdot ${v}`); },
+  mittel: () => { const a = zufall(3, 9), x = zufall(3, 12), b = zufall(2, a * 2), ja = Math.random() < 0.5, v = ja ? x : x + wahl([-1, 1, 2]); return probeTeile(`${a} \\cdot x - ${b}`, a * x - b, v, a * v - b, a * x - b, `${a} \\cdot ${v} - ${b}`); },
+  schwer: () => { const c = zufall(2, 4), a = c + zufall(1, 4), x = zufall(4, 12), b = zufall(1, 9), e = (a - c) * x - b, ja = Math.random() < 0.5, v = ja ? x : x + wahl([-1, 1, 2]); const rechts = `${c} \\cdot x ${e < 0 ? '-' : '+'} ${Math.abs(e)}`, l = a * v - b, r = c * v + e; const [p, q] = probeTeile(`${a} \\cdot x - ${b}`, rechts, v, l, r, `${a} \\cdot ${v} - ${b}`); q.tipps = [`Rechne auch die rechte Seite mit \\(x = ${v}\\) aus und vergleiche.`]; return [p, q]; },
+};
+const ungl = (rel, x, tipps, weg, falsch = [], kleinste = false) => zahlTeil({ titel: 'Ungleichung', frage: `Welches ist die <b>${kleinste ? 'kleinste' : 'größte'}</b> natürliche Zahl \\(x\\), für die \\(${rel}\\) gilt?`, tex: 'x', soll: x, tipps, loesung: weg, falsch });
+const GRENZE = 'Die Grenze selbst erfüllt die Ungleichung nicht. Prüfe durch Einsetzen.';
+const GLEICH = 'Löse zuerst die zugehörige Gleichung. Prüfe dann durch Einsetzen.';
+const UNGL = {
   leicht: [
-    neu(als('raetsel', () => { const x = zufall(3, 30), b = zufall(4, 25); return zahlTeil({ titel: 'Zahlenrätsel', frage: `Ich denke mir eine Zahl und addiere ${b}. Ich erhalte ${x + b}. Welche Zahl?`, tex: 'x', soll: x, tipps: ['Rückwärts rechnen: subtrahieren.'], loesung: `${x + b} - ${b} = ${x}` }); })),
-    neu(als('raetsel', () => { const x = zufall(2, 12), a = zufall(3, 9); return zahlTeil({ titel: 'Zahlenrätsel', frage: `Wenn ich meine Zahl mit ${a} multipliziere, erhalte ich ${a * x}. Welche Zahl ist es?`, tex: 'x', soll: x, tipps: ['Umkehraufgabe: dividieren.'], loesung: `${a * x} : ${a} = ${x}` }); })),
-    als('einschritt', () => { const x = zufall(3, 40), a = zufall(5, 50); return zahlTeil({ tex: `x + ${a} = ${x + a} \\Rightarrow x`, soll: x, tipps: ['Umkehraufgabe: subtrahieren.'], loesung: `x = ${x + a} - ${a} = ${x}` }); }),
-    als('einschritt', () => { const x = zufall(20, 90), a = zufall(3, 19); return zahlTeil({ tex: `x - ${a} = ${x - a} \\Rightarrow x`, soll: x, tipps: ['Umkehraufgabe: addieren.'], loesung: `x = ${x - a} + ${a} = ${x}`, falsch: [{ wert: x - 2 * a, hinweis: 'Umkehraufgabe von „minus“ ist „plus“.' }] }); }),
-    als('einschritt', () => { const x = zufall(2, 12), a = zufall(2, 9); return zahlTeil({ tex: `${a} \\cdot x = ${a * x} \\Rightarrow x`, soll: x, tipps: ['Umkehraufgabe: dividieren.'], loesung: `x = ${a * x} : ${a} = ${x}` }); }),
-    als('einschritt', () => { const x = zufall(2, 12) * 3, a = 3; return zahlTeil({ tex: `x : ${a} = ${x / a} \\Rightarrow x`, soll: x, tipps: ['Umkehraufgabe: multiplizieren.'], loesung: `x = ${x / a} \\cdot ${a} = ${x}` }); }),
+    () => { const x = zufall(5, 30), a = zufall(3, 20), c = x + a + 1; return ungl(`x + ${a} < ${c}`, x, [GLEICH, `\\(x + ${a} = ${c}\\) gilt für \\(x = ${c - a}\\).`], `x < ${c - a},\\ \\text{also}\\ x = ${x}`, [{ wert: x + 1, hinweis: GRENZE }]); },
+    () => { const a = zufall(2, 9), x = zufall(3, 12), c = a * x + zufall(1, a - 1); return ungl(`${a} \\cdot x < ${c}`, x, [`Suche in der ${a}er-Reihe die letzte Zahl unter ${c}.`], `${a} \\cdot ${x} = ${a * x} < ${c},\\ \\text{aber}\\ ${a} \\cdot ${x + 1} = ${a * (x + 1)} > ${c}`, [{ wert: x + 1, hinweis: 'Setze ein: Dann ist die linke Seite schon zu groß.' }]); },
+    () => { const x = zufall(3, 20), a = zufall(10, 30); return ungl(`x - ${a} > 0`, a + 1, [GLEICH], `x > ${a},\\ \\text{also}\\ x = ${a + 1}`, [{ wert: a, hinweis: GRENZE }], true); },
   ],
   mittel: [
-    als('zweischritt', () => { const x = zufall(2, 12), a = zufall(2, 9), b = zufall(1, 20); return zahlTeil({ tex: `${a} \\cdot x + ${b} = ${a * x + b} \\Rightarrow x`, soll: x, tipps: [`Erst \\(-${b}\\), dann \\(: ${a}\\).`], loesung: `${a}x = ${a * x} \\Rightarrow x = ${x}` }); }),
-    als('zweischritt', () => { const x = zufall(2, 12), a = zufall(2, 9), b = zufall(1, 15); return zahlTeil({ tex: `${a} \\cdot x - ${b} = ${a * x - b} \\Rightarrow x`, soll: x, tipps: [`Erst \\(+${b}\\), dann \\(: ${a}\\).`], loesung: `${a}x = ${a * x} \\Rightarrow x = ${x}` }); }),
-    als('zweischritt', () => { const x = zufall(2, 9) * 4, b = zufall(1, 9); return zahlTeil({ tex: `x : 4 + ${b} = ${x / 4 + b} \\Rightarrow x`, soll: x, tipps: [`Erst \\(-${b}\\), dann \\(\\cdot 4\\).`], loesung: `x : 4 = ${x / 4} \\Rightarrow x = ${x}` }); }),
+    () => { const a = zufall(2, 9), x = zufall(3, 12), b = zufall(3, 20), c = a * x + b + zufall(1, a - 1); return ungl(`${a} \\cdot x + ${b} < ${c}`, x, [`Ziehe zuerst ${b} ab. Wie groß darf \\(${a} \\cdot x\\) höchstens sein?`, 'Suche dann die letzte passende Zahl.'], `${a}x < ${c - b},\\ \\text{also}\\ x = ${x}`, [{ wert: x + 1, hinweis: GRENZE }]); },
+    () => { const a = zufall(2, 9), x = zufall(3, 12), b = zufall(3, 20), c = a * x + b; return ungl(`${a} \\cdot x + ${b} \\le ${c}`, x, ['Das Zeichen \\(\\le\\) heißt „kleiner oder gleich“.', 'Löse die Gleichung. Gehört die Grenze dazu?'], `${a}x \\le ${c - b},\\ \\text{also}\\ x = ${x}`, [{ wert: x - 1, hinweis: 'Bei „kleiner oder gleich“ gehört die Grenze noch dazu.' }]); },
+    () => { const a = zufall(3, 9), x = zufall(4, 12), b = zufall(2, 15), c = a * x - b - zufall(1, a - 1); return ungl(`${a} \\cdot x - ${b} > ${c}`, x, [`Addiere ${b}. Wie groß muss \\(${a} \\cdot x\\) mindestens sein?`], `${a}x > ${c + b},\\ \\text{also}\\ x = ${x}`, [{ wert: x - 1, hinweis: GRENZE }], true); },
   ],
   schwer: [
-    als('zweischritt', () => { const x = zufall(2, 9), a = zufall(2, 6), b = zufall(2, 9); return zahlTeil({ tex: `${a} \\cdot (x + ${b}) = ${a * (x + b)} \\Rightarrow x`, soll: x, tipps: [`Erst \\(: ${a}\\), dann \\(-${b}\\).`], loesung: `x + ${b} = ${x + b} \\Rightarrow x = ${x}` }); }),
-    als('raetsel', () => { const x = zufall(2, 9), b = zufall(2, 20); return zahlTeil({ titel: 'Zahlenrätsel', frage: `Ich denke mir eine Zahl, verdreifache sie und addiere ${b}. Das Ergebnis ist ${3 * x + b}. Welche Zahl?`, tex: 'x', soll: x, tipps: ['Rückwärts rechnen: erst subtrahieren, dann teilen.'], loesung: `(${3 * x + b} - ${b}) : 3 = ${x}` }); }),
-    als('raetsel', () => { const x = zufall(10, 30), b = zufall(3, 9); return zahlTeil({ titel: 'Zahlenrätsel', frage: `Wenn man von einer Zahl ${b} abzieht und das Ergebnis halbiert, erhält man ${(x - b) / 2}. Welche Zahl?`.replace(/(\d+)\.5/, '$1,5'), tex: 'x', soll: x, tipps: ['Rückwärts: verdoppeln, dann addieren.'], loesung: `${dt((x - b) / 2)} \\cdot 2 + ${b} = ${x}` }); }),
+    () => { const preis = zufall(3, 9), x = zufall(5, 14), fix = zufall(4, 12), geld = preis * x + fix + zufall(1, preis - 1); return zahlTeil({ titel: 'Reicht das Geld?', frage: `Im Freizeitpark kostet der Eintritt ${fix} € und jede Fahrt ${preis} €. Du hast ${geld} € dabei. Wie viele Fahrten sind höchstens möglich?`, tex: 'x', soll: x, tipps: [`Stelle auf: \\(${preis} \\cdot x + ${fix} \\le ${geld}\\).`, 'Ziehe zuerst den Eintritt ab.'], loesung: `${preis}x \\le ${geld - fix},\\ \\text{also}\\ x = ${x}`, falsch: [{ wert: x + 1, hinweis: 'Dafür reicht das Geld nicht. Runde ab.' }] }); },
+    () => { const a = zufall(3, 8), b = zufall(2, 9), x = zufall(3, 12), c = a * (x + b) + zufall(1, a - 1); return ungl(`${a} \\cdot (x + ${b}) < ${c}`, x, [`Wie groß darf die Klammer höchstens sein? Rechne \\(${c} : ${a}\\).`, `Ziehe dann ${b} ab.`], `x + ${b} \\le ${x + b},\\ \\text{also}\\ x = ${x}`, [{ wert: x + 1, hinweis: GRENZE }]); },
+    () => { const q = zufall(3, 9), k = zufall(3, 9), b = zufall(2, 12); return ungl(`x : ${k} + ${b} > ${q + b}`, q * k + 1, [`Ziehe ${b} ab. Wie groß muss \\(x : ${k}\\) sein?`, 'Überlege, welche Zahl gerade noch nicht reicht.'], `x : ${k} > ${q},\\ \\text{also}\\ x > ${q * k}\\ \\text{und}\\ x = ${q * k + 1}`, [{ wert: q * k, hinweis: GRENZE }], true); },
   ],
-}, stufe, stufe === 'leicht' || art ? 4 : 3, art)), A(['einschritt', 'Ein Rechenschritt'], ['zweischritt', 'Zwei Rechenschritte'], ['raetsel', 'Zahlenrätsel']));
-
-// ---------- Bruchrechnen ----------
-const bTex = (b) => b.tex();
-export const bruchrechnen = mitArten((stufe, art) => {
-  const br = () => { let b; do { b = B(zufall(1, 8), zufall(2, 9)); } while (b.n === 1); return b; };
-  const vorrat = {
+};
+const UMKEHR = {
+  einschritt: {
     leicht: [
-      neu(als('kuerzen', () => { let z, n; do { z = zufall(1, 5); n = z + zufall(1, 6); } while (ggt(z, n) > 1); const k = wahl([2, 3, 4, 5, 6]); return zahlTeil({ titel: 'Erweitern', frage: `Erweitere \\(\\frac{${z}}{${n}}\\) auf den Nenner ${n * k}. Wie heißt der neue Zähler?`, tex: '\\text{Zähler}', soll: z * k, tipps: [`Der Nenner wurde mit \\(${k}\\) multipliziert – der Zähler auch.`], loesung: `\\frac{${z}}{${n}} = \\frac{${z * k}}{${n * k}}`, falsch: [{ wert: z + (n * k - n), hinweis: 'Beim Erweitern wird multipliziert, nicht addiert.' }] }); })),
-      neu(als('anteile', () => { const n = wahl([20, 24, 25, 30, 36]), k = wahl([2, 3, 4, 5, 6].filter((x) => n % x === 0)), z = wahl([1, 2, 3].filter((y) => y < k)); const teil = (n / k) * z; return zahlTeil({ titel: 'Anteil als Bruch', frage: `Von ${n} Kindern einer Klasse spielen ${teil} ein Instrument. Welcher Anteil ist das (gekürzter Bruch)?`, tex: '\\text{Anteil}', soll: teil / n, tipps: ['Anteil = Teil : Ganzes, dann kürzen.'], loesung: `\\frac{${teil}}{${n}} = ${bTex(B(teil, n))}` }); })),
-      als('addieren', () => { const n = zufall(3, 12), a = zufall(1, n - 1), b = zufall(1, n - 1); const s = B(a + b, n); return zahlTeil({ tex: `\\frac{${a}}{${n}} + \\frac{${b}}{${n}}`, soll: s.wert, tipps: ['Gleiche Nenner: Zähler addieren, Nenner bleibt.'], loesung: `\\frac{${a + b}}{${n}}${B(a + b, n).n !== n ? ` = ${bTex(s)}` : ''}`, falsch: [{ wert: (a + b) / (2 * n), hinweis: 'Den Nenner nicht addieren.' }] }); }),
-      als('kuerzen', () => { const g = zufall(2, 6), z = zufall(1, 7), n = z + zufall(1, 7); return zahlTeil({ titel: 'Kürzen', tex: `\\frac{${z * g}}{${n * g}}`, soll: z / n, tipps: [`Zähler und Nenner durch denselben Teiler teilen.`], loesung: `${bTex(B(z, n))}` }); }),
-      als('anteile', () => { const z = zufall(1, 5), n = z + zufall(1, 5), k = zufall(2, 6); return zahlTeil({ titel: 'Anteil', frage: `Wie viel sind \\(\\frac{${z}}{${n}}\\) von \\(${n * k * 10}\\) €?`, tex: 'x', einheit: '\\text{ €}', soll: z * k * 10, tipps: ['Erst durch den Nenner teilen, dann mal den Zähler.'], loesung: `${n * k * 10} : ${n} \\cdot ${z} = ${z * k * 10}\\text{ €}` }); }),
+      () => { const x = zufall(3, 20), a = zufall(3, 20); return gl(`x + ${a} = ${x + a}`, x, ['Die Umkehraufgabe zu „plus“ ist „minus“.'], `x = ${x + a} - ${a} = ${x}`); },
+      () => { const x = zufall(12, 40), a = zufall(3, 11); return gl(`x - ${a} = ${x - a}`, x, ['Die Umkehraufgabe zu „minus“ ist „plus“.'], `x = ${x - a} + ${a} = ${x}`, [{ wert: x - 2 * a, hinweis: 'Die Umkehraufgabe von „minus“ ist „plus“.' }]); },
+      () => { const x = zufall(2, 10), a = zufall(2, 9); return gl(`${a} \\cdot x = ${a * x}`, x, ['Die Umkehraufgabe zu „mal“ ist „geteilt“.'], `x = ${a * x} : ${a} = ${x}`); },
+      () => { const q = zufall(2, 10), a = zufall(2, 9); return gl(`x : ${a} = ${q}`, q * a, ['Die Umkehraufgabe zu „geteilt“ ist „mal“.'], `x = ${q} \\cdot ${a} = ${q * a}`); },
     ],
     mittel: [
-      als('addieren', () => { const p = br(), q = br(); return zahlTeil({ tex: `${bTex(p)} + ${bTex(q)}`, soll: p.add(q).wert, tipps: ['Gleichnamig machen (Hauptnenner), dann Zähler addieren.'], loesung: `${bTex(p.add(q))}`, falsch: [{ wert: (p.z + q.z) / (p.n + q.n), hinweis: 'Nenner werden nicht addiert.' }] }); }),
-      als('addieren', () => { let p, q; do { p = br(); q = br(); } while (p.wert <= q.wert); return zahlTeil({ tex: `${bTex(p)} - ${bTex(q)}`, soll: p.sub(q).wert, tipps: ['Hauptnenner bilden.'], loesung: `${bTex(p.sub(q))}` }); }),
-      als('multiplizieren', () => { const p = br(), q = br(); return zahlTeil({ tex: `${bTex(p)} \\cdot ${bTex(q)}`, soll: p.mul(q).wert, tipps: ['Zähler mal Zähler, Nenner mal Nenner.'], loesung: `${bTex(p.mul(q))}` }); }),
-      als('multiplizieren', () => { const p = br(), q = br(); return zahlTeil({ tex: `${bTex(p)} : ${bTex(q)}`, soll: p.div(q).wert, tipps: ['Mit dem Kehrwert multiplizieren.'], loesung: `${bTex(p)} \\cdot ${bTex(B(q.n, q.z))} = ${bTex(p.div(q))}`, falsch: [{ wert: p.mul(q).wert, hinweis: 'Beim Dividieren mit dem Kehrwert multiplizieren.' }] }); }),
+      () => { const x = zufall(45, 480), a = zufall(38, 390); return gl(`${x + a} = x + ${a}`, x, ['Die Unbekannte steht rechts. Welche Umkehraufgabe liefert \\(x\\)?'], `x = ${x + a} - ${a} = ${x}`); },
+      () => { const x = zufall(150, 600), a = zufall(45, 140); return gl(`x - ${a} = ${x - a}`, x, ['Die Umkehraufgabe zu „minus“ ist „plus“.'], `x = ${x - a} + ${a} = ${x}`); },
+      () => { const x = zufall(12, 35), a = zufall(4, 12); return gl(`${a} \\cdot x = ${a * x}`, x, [`Teile \\(${a * x}\\) durch \\(${a}\\).`], `x = ${a * x} : ${a} = ${x}`); },
+      () => { const q = zufall(12, 45), a = zufall(3, 12); return gl(`x : ${a} = ${q}`, q * a, ['Die Umkehraufgabe zu „geteilt“ ist „mal“.'], `x = ${q} \\cdot ${a} = ${q * a}`); },
     ],
     schwer: [
-      als('addieren', () => { const g = zufall(1, 3), p = br(), q = br(); const s = B(g).add(p).sub(q); return zahlTeil({ tex: `${g}${bTex(p)} - ${bTex(q)}`, soll: s.wert, tipps: ['Gemischte Zahl erst in einen Bruch umwandeln.'], loesung: `${bTex(s)}` }); }),
-      als('gemischt', () => { const p = br(), q = br(), r = br(); const s = p.add(q.mul(r)); return zahlTeil({ tex: `${bTex(p)} + ${bTex(q)} \\cdot ${bTex(r)}`, soll: s.wert, tipps: ['Punkt vor Strich.'], loesung: `${bTex(s)}`, falsch: [{ wert: p.add(q).mul(r).wert, hinweis: 'Punkt vor Strich.' }] }); }),
-      als('anteile', () => { const n = wahl([3, 4, 5, 8]), z = zufall(1, n - 1), ges = zufall(2, 6) * n * 3; return zahlTeil({ titel: 'Rest', frage: `Von ${ges} Schülerinnen und Schülern fahren \\(\\frac{${z}}{${n}}\\) mit dem Rad, \\(\\frac{1}{3}\\) vom Rest mit dem Bus. Wie viele fahren mit dem Bus?`, tex: 'x', soll: (ges - (ges * z) / n) / 3, tipps: ['Erst den Rest berechnen, dann davon ein Drittel.'], loesung: `${ges - (ges * z) / n} : 3 = ${(ges - (ges * z) / n) / 3}`, falsch: [{ wert: ges / 3, hinweis: '„Vom Rest“ – nicht von allen.' }] }); }),
+      () => { const x = zufall(17, 88), a = x + zufall(15, 90); return gl(`${a} - x = ${a - x}`, x, ['Vorsicht: \\(x\\) wird abgezogen.', `Überlege: Was muss man von ${a} wegnehmen, damit ${a - x} bleibt?`], `x = ${a} - ${a - x} = ${x}`, [{ wert: a + (a - x), hinweis: 'Hier ist \\(x\\) die Zahl, die abgezogen wird. Addieren führt nicht zum Ziel.' }]); },
+      () => { const x = zufall(3, 12), q = zufall(4, 15); return gl(`${q * x} : x = ${q}`, x, ['Vorsicht: Durch \\(x\\) wird geteilt.', `Wie oft passt ${q} in ${q * x}?`], `x = ${q * x} : ${q} = ${x}`); },
+      () => { const x = zufall(2, 20) / 2 + 0.5, a = zufall(3, 8); return gl(`x \\cdot ${a} = ${d(x * a)}`, x, ['Die Umkehraufgabe zu „mal“ ist „geteilt“.', 'Das Ergebnis muss keine ganze Zahl sein.'], `x = ${d(x * a)} : ${a} = ${d(x)}`); },
+      () => { const x = zufall(120, 900), a = zufall(110, 800); return gl(`x - ${a} = ${x}`, x + a, ['Die Zahl rechts ist das Ergebnis der Subtraktion.', 'Die Umkehraufgabe zu „minus“ ist „plus“.'], `x = ${x} + ${a} = ${x + a}`); },
     ],
-  };
-  return teilAufgabe('Berechne. Ergebnisse als gekürzter Bruch (z. B. 7/12) oder Zahl.', nimm(vorrat, stufe, art ? 4 : stufe === 'leicht' || stufe === 'schwer' ? 3 : 4, art));
-}, A(['kuerzen', 'Kürzen und erweitern'], ['addieren', 'Addieren und subtrahieren'], ['multiplizieren', 'Multiplizieren und dividieren'], ['anteile', 'Anteile berechnen'], ['gemischt', 'Gemischte Aufgaben']));
-
-// ---------- Bruch ↔ Dezimalzahl ----------
-export const bruchdezimal = mitArten((stufe, art) => teilAufgabe(art === 'vergleichen' ? 'Vergleiche.' : 'Wandle um.', nimm({
-  leicht: [
-    neu(als('vergleichen', () => { const [z, n] = wahl([[3, 4], [2, 5], [1, 4], [3, 5], [7, 10], [1, 2]]); const v = z / n, w = +(v + wahl([-0.05, 0.05, 0.1, -0.1])).toFixed(2); return zahlTeil({ titel: 'Größere Zahl', frage: `Welche Zahl ist größer: \\(\\frac{${z}}{${n}}\\) oder \\(${d(w)}\\)? Gib die größere als Dezimalzahl an.`, tex: 'x', soll: Math.max(v, w), tipps: ['Den Bruch in eine Dezimalzahl umwandeln, dann vergleichen.'], loesung: `\\frac{${z}}{${n}} = ${d(v)}${v > w ? ' >' : ' <'} ${d(w)}` }); })),
-    neu(als('vergleichen', () => { const l = mischen([[1, 2], [2, 5], [3, 4], [1, 5], [7, 10]]).slice(0, 3); const max = l.reduce((m, q) => Math.max(m, q[0] / q[1]), 0); return zahlTeil({ titel: 'Größter Bruch', frage: `Welcher Bruch ist am größten: ${l.map(([z, n]) => `\\(\\frac{${z}}{${n}}\\)`).join(', ')}? Gib ihn als Dezimalzahl an.`, tex: 'x', soll: max, tipps: ['Alle als Dezimalzahl schreiben oder gleichnamig machen.'], loesung: `${l.map(([z, n]) => `\\frac{${z}}{${n}} = ${d(z / n)}`).join(';\\ ')}` }); })),
-    als('bruchdez', () => { const [z, n] = wahl([[1, 2], [1, 4], [3, 4], [1, 5], [2, 5], [3, 10], [7, 10], [1, 8]]); return zahlTeil({ tex: `\\frac{${z}}{${n}}`, soll: z / n, tipps: ['Auf Zehntel, Hundertstel oder Tausendstel erweitern.'], loesung: `${d(z / n)}` }); }),
-    als('dezbruch', () => { const v = zufall(1, 99) / 100; return zahlTeil({ titel: 'Als Bruch', frage: `Schreibe \\(${d(v)}\\) als gekürzten Bruch.`, tex: `${d(v)}`, soll: v, tipps: ['Nachkommastellen geben den Nenner: 0,25 = 25/100.'], loesung: `${d(v)} = ${bTex(B(Math.round(v * 100), 100))}` }); }),
-    als('prozent', () => { const p = wahl([5, 10, 20, 25, 40, 50, 75]); return zahlTeil({ titel: 'Prozent', frage: `Wie viel Prozent sind \\(${bTex(B(p, 100))}\\)?`, tex: 'p', einheit: '\\,\\%', soll: p, tipps: ['Auf Hundertstel erweitern.'], loesung: `${p}\\,\\%` }); }),
-  ],
-  mittel: [
-    als('bruchdez', () => { const [z, n] = wahl([[3, 8], [5, 8], [7, 20], [9, 25], [11, 40]]); return zahlTeil({ tex: `\\frac{${z}}{${n}}`, soll: z / n, tipps: ['Zähler durch Nenner teilen (schriftlich).'], loesung: `${d(z / n)}` }); }),
-    als('dezbruch', () => { const v = zufall(1, 999) / 1000; return zahlTeil({ titel: 'Als Bruch', frage: `Schreibe \\(${d(v)}\\) als gekürzten Bruch.`, tex: `${d(v)}`, soll: v, tipps: ['Drei Nachkommastellen: Tausendstel.'], loesung: `${bTex(B(Math.round(v * 1000), 1000))}` }); }),
-    als('bruchdez', () => { const [z, n] = wahl([[1, 3], [2, 3], [1, 6], [5, 6], [1, 9]]); return zahlTeil({ titel: 'Periode', frage: `Wandle \\(\\frac{${z}}{${n}}\\) in eine Dezimalzahl um (auf drei Stellen gerundet).`, tex: `\\frac{${z}}{${n}}`, soll: z / n, tol: 0.0006, tipps: ['Es entsteht eine Periode.'], loesung: `${d(+(z / n).toFixed(3))}\\ldots` }); }),
-  ],
-  schwer: [
-    als('dezbruch', () => { const v = wahl([0.125, 0.375, 0.625, 0.875, 1.25, 2.75]); return zahlTeil({ titel: 'Als Bruch', frage: `Schreibe \\(${d(v)}\\) als gekürzten Bruch.`, tex: `${d(v)}`, soll: v, tipps: ['Tausendstel, dann kürzen.'], loesung: `${bTex(Bruch.ausDezimal(v))}` }); }),
-    als('vergleichen', () => { const [z, n] = wahl([[1, 3], [2, 9], [4, 11], [1, 7]]); return zahlTeil({ titel: 'Ordnen', frage: `Welche Zahl ist größer: \\(\\frac{${z}}{${n}}\\) oder \\(${d(+(z / n + 0.01).toFixed(2))}\\)? Gib die größere an.`, tex: 'x', soll: +(z / n + 0.01).toFixed(2), tipps: ['Beide als Dezimalzahl schreiben und vergleichen.'], loesung: `${d(+(z / n + 0.01).toFixed(2))}` }); }),
-    als('prozent', () => { const p = wahl([12.5, 37.5, 62.5, 87.5]); return zahlTeil({ titel: 'Prozent als Bruch', frage: `Schreibe \\(${d(p)}\\,\\%\\) als gekürzten Bruch.`, tex: 'x', soll: p / 100, tipps: ['Prozent heißt Hundertstel: 12,5 % = 0,125.'], loesung: `${bTex(Bruch.ausDezimal(p / 100))}` }); }),
-  ],
-}, stufe, art ? 4 : 3, art)), A(['bruchdez', 'Bruch in Dezimalzahl'], ['dezbruch', 'Dezimalzahl in Bruch'], ['prozent', 'Prozentschreibweise'], ['vergleichen', 'Vergleichen und ordnen']));
-
-// ---------- Einheiten ----------
-const EINH = {
-  laenge: { e: ['mm', 'cm', 'dm', 'm', 'km'], f: [1, 10, 100, 1000, 1e6] },
-  masse: { e: ['mg', 'g', 'kg', 't'], f: [1, 1000, 1e6, 1e9] },
-  zeit: { e: ['s', 'min', 'h'], f: [1, 60, 3600] },
-  flaeche: { e: ['mm^2', 'cm^2', 'dm^2', 'm^2'], f: [1, 100, 1e4, 1e6] },
-  volumen: { e: ['cm^3', 'dm^3', 'm^3'], f: [1, 1000, 1e6] },
+  },
+  zweischritt: {
+    leicht: [
+      () => { const x = zufall(2, 9), a = zufall(2, 5), b = zufall(1, 10); return gl(`${a} \\cdot x + ${b} = ${a * x + b}`, x, ['Mache zuerst den letzten Rechenschritt rückgängig.', `Erst \\(-${b}\\), dann \\(: ${a}\\).`], `${a}x = ${a * x},\\quad x = ${x}`); },
+      () => { const x = zufall(2, 9), a = zufall(2, 5), b = zufall(1, a * 2 - 1); return gl(`${a} \\cdot x - ${b} = ${a * x - b}`, x, ['Mache zuerst den letzten Rechenschritt rückgängig.', `Erst \\(+${b}\\), dann \\(: ${a}\\).`], `${a}x = ${a * x},\\quad x = ${x}`); },
+    ],
+    mittel: [
+      () => { const x = zufall(3, 15), a = zufall(4, 12), b = zufall(12, 60); return gl(`${a} \\cdot x + ${b} = ${a * x + b}`, x, ['Mache zuerst den letzten Rechenschritt rückgängig.', `Erst \\(-${b}\\), dann \\(: ${a}\\).`], `${a}x = ${a * x},\\quad x = ${x}`); },
+      () => { const q = zufall(3, 12), k = zufall(3, 9), b = zufall(2, 15); return gl(`x : ${k} + ${b} = ${q + b}`, q * k, ['Zuerst die Addition rückgängig machen.', `Erst \\(-${b}\\), dann \\(\\cdot ${k}\\).`], `x : ${k} = ${q},\\quad x = ${q * k}`); },
+      () => { const q = zufall(6, 15), k = zufall(3, 9), b = zufall(2, 5); return gl(`x : ${k} - ${b} = ${q - b}`, q * k, ['Zuerst die Subtraktion rückgängig machen.'], `x : ${k} = ${q},\\quad x = ${q * k}`); },
+    ],
+    schwer: [
+      () => { const x = zufall(3, 15), a = zufall(3, 9), b = zufall(3, 12); return gl(`${a} \\cdot (x + ${b}) = ${a * (x + b)}`, x, [`Zuerst die ganze Klammer bestimmen: \\(: ${a}\\).`, `Dann \\(-${b}\\).`], `x + ${b} = ${x + b},\\quad x = ${x}`); },
+      () => { const q = zufall(4, 15), a = zufall(3, 9), b = zufall(5, 30); return gl(`(x - ${b}) : ${a} = ${q}`, q * a + b, ['Die Klammer wurde zuerst gerechnet, also löst du sie zuletzt auf.', `Erst \\(\\cdot ${a}\\), dann \\(+${b}\\).`], `x - ${b} = ${q * a},\\quad x = ${q * a + b}`); },
+      () => { const x = zufall(3, 12), a = zufall(3, 9), c = a * x + zufall(8, 40); return gl(`${c} - ${a} \\cdot x = ${c - a * x}`, x, [`Bestimme zuerst, wie groß \\(${a} \\cdot x\\) ist.`, `Was muss man von ${c} abziehen, damit ${c - a * x} bleibt?`], `${a}x = ${c} - ${c - a * x} = ${a * x},\\quad x = ${x}`); },
+      () => { const x = zufall(3, 12), a = zufall(3, 8), p = zufall(2, 9), r = zufall(2, 9); return gl(`${a} \\cdot x + ${p} \\cdot ${r} = ${a * x + p * r}`, x, ['Rechne zuerst das Produkt ohne \\(x\\) aus.'], `${a}x + ${p * r} = ${a * x + p * r},\\quad ${a}x = ${a * x},\\quad x = ${x}`); },
+    ],
+  },
+  raetsel: {
+    leicht: [
+      () => { const x = zufall(5, 30), b = zufall(4, 25); return raetsel(`Ich denke mir eine Zahl und addiere ${b}. Ich erhalte ${x + b}. Wie heißt die Zahl?`, x, ['Rechne rückwärts: subtrahieren.'], `${x + b} - ${b} = ${x}`); },
+      () => { const x = zufall(20, 60), b = zufall(4, 18); return raetsel(`Ich ziehe von meiner Zahl ${b} ab und erhalte ${x - b}. Wie heißt die Zahl?`, x, ['Rechne rückwärts: addieren.'], `${x - b} + ${b} = ${x}`); },
+      () => { const x = zufall(3, 12), a = zufall(3, 9); return raetsel(`Wenn ich meine Zahl mit ${a} multipliziere, erhalte ich ${a * x}. Wie heißt die Zahl?`, x, ['Rechne rückwärts: dividieren.'], `${a * x} : ${a} = ${x}`); },
+    ],
+    mittel: [
+      () => { const x = zufall(4, 25), [wort, k] = wahl([['verdopple', 2], ['verdreifache', 3], ['vervierfache', 4], ['verfünffache', 5]]), b = zufall(5, 30); return raetsel(`Ich denke mir eine Zahl, ${wort} sie und addiere ${b}. Das Ergebnis ist ${k * x + b}. Wie heißt die Zahl?`, x, ['Rechne rückwärts, beginne beim letzten Schritt.', 'Erst subtrahieren, dann teilen.'], `(${k * x + b} - ${b}) : ${k} = ${x}`); },
+      () => { const q = zufall(5, 20), k = zufall(3, 8), b = zufall(2, q - 1); return raetsel(`Teilt man eine Zahl durch ${k} und zieht dann ${b} ab, so erhält man ${q - b}. Wie heißt die Zahl?`, q * k, ['Rechne rückwärts: erst addieren, dann malnehmen.'], `(${q - b} + ${b}) \\cdot ${k} = ${q * k}`); },
+    ],
+    schwer: [
+      () => { const h = zufall(3, 20), b = zufall(3, 15), x = 2 * h + b; return raetsel(`Zieht man von einer Zahl ${b} ab und halbiert das Ergebnis, erhält man ${h}. Wie heißt die Zahl?`, x, ['Rechne rückwärts: Was war vor dem Halbieren da?', 'Erst verdoppeln, dann addieren.'], `${h} \\cdot 2 + ${b} = ${x}`, [{ wert: (h + b) * 2, hinweis: 'Zuerst das Halbieren rückgängig machen, dann das Abziehen.' }]); },
+      () => { const x = zufall(5, 15), k = zufall(3, 6), b = zufall(2, 9), c = zufall(2, 5), z = (x + b) * k - c; return raetsel(`Zu einer Zahl addiert man ${b}, nimmt das Ergebnis mal ${k} und zieht dann ${c} ab. Man erhält ${z}. Wie heißt die Zahl?`, x, ['Drei Schritte rückwärts, beginne beim letzten.', `Erst \\(+${c}\\), dann \\(: ${k}\\), dann \\(-${b}\\).`], `(${z} + ${c}) : ${k} - ${b} = ${x}`); },
+      () => { const x = zufall(8, 40), d2 = zufall(3, 12); return raetsel(`Zwei Zahlen unterscheiden sich um ${d2}. Zusammen ergeben sie ${2 * x + d2}. Wie heißt die kleinere Zahl?`, x, ['Die größere Zahl ist die kleinere plus den Unterschied.', 'Ziehe den Unterschied von der Summe ab. Dann bleiben zwei gleich große Zahlen.'], `(${2 * x + d2} - ${d2}) : 2 = ${x}`); },
+    ],
+  },
 };
-export const einheiten = mitArten((stufe, art) => {
-  const arten = art ? [art, art, art, art] : stufe === 'leicht' ? ['laenge', 'masse', 'zeit'] : stufe === 'mittel' ? ['laenge', 'masse', 'zeit', 'flaeche'] : ['flaeche', 'volumen', 'zeit', 'masse'];
-  const teile = mischen(arten).slice(0, 4).map((a) => {
-    const E = EINH[a]; let i, j, wert, soll;
-    do {
-      do { i = zufall(0, E.e.length - 1); j = zufall(0, E.e.length - 1); } while (i === j || Math.abs(i - j) > (stufe === 'leicht' ? 1 : 2));
-      wert = a === 'zeit' ? (i > j ? zufall(1, 12) / wahl([1, 2, 4]) : zufall(1, 20) * (j === 2 && i === 0 ? 360 : 15)) : stufe === 'leicht' ? zufall(2, 90) : zufall(1, 999) / wahl([1, 10]);
-      soll = (wert * E.f[i]) / E.f[j];
-    } while (Math.abs(soll * 1000 - Math.round(soll * 1000)) > 1e-6);
-    const ex = (s) => s.replace('^', '^{') + (s.includes('^') ? '}' : '');
-    return zahlTeil({ tex: `${d(wert)}\\,\\text{${E.e[i].split('^')[0]}}${E.e[i].includes('^') ? `^${E.e[i].split('^')[1]}` : ''}`, label: '=', einheit: `\\,\\text{${E.e[j].split('^')[0]}}${E.e[j].includes('^') ? `^${E.e[j].split('^')[1]}` : ''}`, soll, tol: Math.abs(soll) * 1e-9 + 1e-9, tipps: [`Umrechnungszahl: ${a === 'zeit' ? '60' : a === 'flaeche' ? '100' : a === 'volumen' ? '1000' : a === 'masse' ? '1000' : '10 bzw. 1000'}. Größere Einheit → kleinere: multiplizieren.`], loesung: `${d(wert)}\\,\\text{${ex(E.e[i])}} = ${d(soll)}\\,\\text{${ex(E.e[j])}}`.replace(/\\text\{([a-z]+)\^\{(\d)\}\}/g, '\\text{$1}^$2'), falsch: [{ wert: (wert * E.f[j]) / E.f[i], hinweis: 'Falsche Richtung: In die kleinere Einheit wird die Zahl größer.' }] });
-  });
-  return teilAufgabe('Rechne in die angegebene Einheit um.', teile);
-}, A(['laenge', 'Längen'], ['masse', 'Massen'], ['zeit', 'Zeit'], ['flaeche', 'Flächeninhalte'], ['volumen', 'Volumen']));
+const UMKEHR_TEXT = { raetsel: 'Löse die Zahlenrätsel.', probe: 'Mache die Probe: Setze ein und vergleiche.', ungleichung: 'Löse die Ungleichungen. Natürliche Zahlen sind 1, 2, 3, …' };
+export const umkehraufgabe = mitArten((stufe, art) => {
+  if (art === 'probe') return teilAufgabe(UMKEHR_TEXT.probe, [...PROBE[stufe](), ...PROBE[stufe]()]);
+  if (art === 'ungleichung') return teilAufgabe(UMKEHR_TEXT.ungleichung, mischen(UNGL[stufe]).slice(0, 3).map((g) => g()));
+  return teilAufgabe(UMKEHR_TEXT[art] || 'Löse mit der Umkehraufgabe.', ziehe(UMKEHR, stufe, art, stufe === 'schwer' ? 3 : 4));
+}, A(['einschritt', 'Ein Rechenschritt'], ['zweischritt', 'Zwei Rechenschritte'], ['raetsel', 'Zahlenrätsel'], ['probe', 'Probe: Ist es eine Lösung?'], ['ungleichung', 'Einfache Ungleichungen']));
 
-// ---------- Maßstab ----------
-export const massstab = (stufe) => {
-  const M = wahl(stufe === 'leicht' ? [100, 1000, 10000] : [25000, 50000, 100000, 200000]);
-  const karte = zufall(2, 12) + (stufe === 'leicht' ? 0 : wahl([0, 0.5]));
-  const real = karte * M; // cm
-  const teile = [
-    zahlTeil({ titel: 'Wirklichkeit', frage: `Maßstab 1 : ${M.toLocaleString('de-DE')}. Auf der Karte sind es ${dt(karte)} cm. Wie lang ist die Strecke in Wirklichkeit?`, tex: 's', einheit: stufe === 'leicht' ? '\\text{ m}' : '\\text{ km}', soll: stufe === 'leicht' ? real / 100 : real / 100000, tol: 1e-6, tipps: ['Kartenlänge mal Maßstabszahl, dann umrechnen.'], loesung: `${dt(karte)} \\cdot ${M} = ${real}\\text{ cm} = ${stufe === 'leicht' ? `${d(real / 100)}\\text{ m}` : `${d(real / 100000)}\\text{ km}`}` }),
-  ];
-  const realKm = zufall(2, 30), kartenCm = (realKm * 100000) / M;
-  if (stufe !== 'leicht') teile.push(zahlTeil({ titel: 'Karte', frage: `Maßstab 1 : ${M.toLocaleString('de-DE')}. Wie lang sind ${realKm} km auf der Karte?`, tex: 'k', einheit: '\\text{ cm}', soll: kartenCm, tol: 1e-6, tipps: ['km in cm umrechnen, dann durch die Maßstabszahl teilen.'], loesung: `${realKm * 100000} : ${M} = ${d(kartenCm)}\\text{ cm}` }));
-  if (stufe === 'schwer') teile.push(zahlTeil({ titel: 'Maßstab bestimmen', frage: `Eine Strecke von 3 km ist auf einem Plan 6 cm lang. Gib die Maßstabszahl an (1 : ?).`, tex: '1 :', label: '', soll: 50000, tipps: ['3 km = 300 000 cm, durch 6 teilen.'], loesung: '1 : 50\\,000' }));
-  if (stufe === 'leicht') teile.push(zahlTeil({ titel: 'Vergrößerung', frage: 'Eine Ameise ist 4 mm lang. Im Buch ist sie im Maßstab 10 : 1 abgebildet. Wie lang ist das Bild?', tex: 'b', einheit: '\\text{ cm}', soll: 4, tipps: ['10 : 1 heißt: zehnmal so groß.'], loesung: '40\\text{ mm} = 4\\text{ cm}' }));
-  return teilAufgabe('Maßstab.', teile);
-};
-
-// ---------- Dezimalbrüche ----------
-export const dezimal = mitArten((stufe, art) => teilAufgabe(art === 'runden' ? 'Runde.' : art === 'sach' ? 'Löse die Sachaufgaben.' : 'Rechne mit Dezimalzahlen.', nimm({
-  leicht: [
-    neu(als('runden', () => { const a = zufall(1001, 9999) / 100, st = wahl([0, 1]); return zahlTeil({ titel: 'Runden', frage: `Runde \\(${d(a)}\\) auf ${st ? 'Zehntel' : 'Ganze'}.`, tex: 'x', soll: +a.toFixed(st), tipps: [`Schau auf die ${st ? 'zweite Nachkommastelle' : 'erste Nachkommastelle'}: ab 5 aufrunden.`], loesung: `${d(a)} \\approx ${d(+a.toFixed(st))}` }); })),
-    neu(als('runden', () => { const a = zufall(10001, 99999) / 1000; return zahlTeil({ titel: 'Runden', frage: `Runde \\(${d(a)}\\) auf Hundertstel.`, tex: 'x', soll: +a.toFixed(2), tipps: ['Auf die dritte Nachkommastelle schauen.'], loesung: `${d(a)} \\approx ${d(+a.toFixed(2))}` }); })),
-    neu(als('sach', () => { const p = [zufall(89, 399) / 100, zufall(49, 299) / 100, zufall(99, 599) / 100]; const s2 = +(p[0] + p[1] + p[2]).toFixed(2); return zahlTeil({ titel: 'Kassenzettel', frage: `Auf dem Kassenzettel stehen ${p.map((x) => x.toFixed(2).replace('.', ',') + ' €').join(', ')}. Wie viel kostet alles zusammen?`, tex: 'x', einheit: '\\text{ €}', soll: s2, tipps: ['Komma unter Komma addieren.'], loesung: `${d(s2)}\\text{ €}` }); })),
-    neu(als('sach', () => { const l = zufall(12, 45) / 10, n = zufall(3, 8); return zahlTeil({ titel: 'Stoffband', frage: `Ein Band ist ${dt(l * n)} m lang und wird in ${n} gleich lange Stücke geschnitten. Wie lang ist ein Stück?`, tex: 'x', einheit: '\\text{ m}', soll: l, tipps: ['Dividieren durch eine natürliche Zahl.'], loesung: `${d(l * n)} : ${n} = ${d(l)}\\text{ m}` }); })),
-    als('addsub', () => { const a = zufall(11, 999) / 10, b = zufall(11, 999) / 100; return zahlTeil({ tex: `${d(a)} + ${d(b)}`, soll: +(a + b).toFixed(6), tipps: ['Komma unter Komma schreiben.'], loesung: `${d(+(a + b).toFixed(6))}` }); }),
-    als('addsub', () => { const a = zufall(500, 999) / 10, b = zufall(11, 499) / 100; return zahlTeil({ tex: `${d(a)} - ${d(b)}`, soll: +(a - b).toFixed(6), tipps: ['Komma unter Komma, fehlende Stellen mit 0 auffüllen.'], loesung: `${d(+(a - b).toFixed(6))}` }); }),
-    als('multdiv', () => { const a = zufall(11, 999) / 100, k = wahl([10, 100, 1000]); return zahlTeil({ tex: `${d(a)} \\cdot ${k}`, soll: +(a * k).toFixed(6), tipps: ['Komma um so viele Stellen nach rechts, wie die Stufenzahl Nullen hat.'], loesung: `${d(+(a * k).toFixed(6))}` }); }),
-  ],
-  mittel: [
-    als('multdiv', () => { const a = zufall(11, 99) / 10, b = zufall(2, 9) / 10; return zahlTeil({ tex: `${d(a)} \\cdot ${d(b)}`, soll: +(a * b).toFixed(6), tipps: ['Ohne Komma multiplizieren, dann so viele Nachkommastellen wie beide Faktoren zusammen.'], loesung: `${d(+(a * b).toFixed(6))}`, falsch: [{ wert: a * b * 10, hinweis: 'Zähle die Nachkommastellen beider Faktoren zusammen.' }] }); }),
-    als('multdiv', () => { const q = zufall(11, 99) / 10, b = zufall(2, 9); return zahlTeil({ tex: `${d(+(q * b).toFixed(6))} : ${b}`, soll: q, tipps: ['Beim Überschreiten des Kommas im Ergebnis das Komma setzen.'], loesung: `${d(q)}` }); }),
-    als('multdiv', () => { const q = zufall(2, 9), b = zufall(2, 9) / 10; return zahlTeil({ tex: `${d(+(q * b).toFixed(6))} : ${d(b)}`, soll: q, tipps: ['Kommas in beiden Zahlen gleich weit verschieben, bis der Divisor ganz ist.'], loesung: `${d(+(q * b * 10).toFixed(6))} : ${b * 10} = ${q}` }); }),
-  ],
-  schwer: [
-    als('multdiv', () => { const a = zufall(11, 99) / 100, b = zufall(11, 99) / 10, c = zufall(2, 9); return zahlTeil({ tex: `${d(b)} - ${d(a)} \\cdot ${c}`, soll: +(b - a * c).toFixed(6), tipps: ['Punkt vor Strich.'], loesung: `${d(b)} - ${d(+(a * c).toFixed(6))} = ${d(+(b - a * c).toFixed(6))}` }); }),
-    als('sach', () => { const p = zufall(11, 99) / 100, m = zufall(2, 9); return zahlTeil({ titel: 'Einkauf', frage: `${m} Brötchen kosten je ${dt(p)} €. Du bezahlst mit 10 €. Wie viel bekommst du zurück?`, tex: 'x', einheit: '\\text{ €}', soll: +(10 - p * m).toFixed(6), tipps: ['Gesamtpreis berechnen, von 10 € abziehen.'], loesung: `10 - ${d(+(p * m).toFixed(6))} = ${d(+(10 - p * m).toFixed(6))}\\text{ €}` }); }),
-    als('runden', () => { const a = zufall(101, 999) / 100; return zahlTeil({ titel: 'Runden', frage: `Runde \\(${d(a * 1.37)}\\) auf eine Nachkommastelle.`.replace(/(\d+[.,]\d{4})\d+/, '$1'), tex: 'x', soll: +(+(a * 1.37).toFixed(4)).toFixed(1), tipps: ['Auf die zweite Nachkommastelle schauen: ab 5 aufrunden.'], loesung: `${d(+(+(a * 1.37).toFixed(4)).toFixed(1))}` }); }),
-  ],
-}, stufe, art ? 4 : 3, art)), A(['addsub', 'Addieren und subtrahieren'], ['multdiv', 'Multiplizieren und dividieren'], ['runden', 'Runden'], ['sach', 'Sachaufgaben mit Geld und Längen']));
-
-// ---------- Dreisatz ----------
-const dreisatzAlt = (stufe) => {
-  const t = [];
-  const m = zufall(2, 8), p = zufall(2, 9) / 2, n = zufall(3, 12);
-  t.push(zahlTeil({ titel: 'Proportional', frage: `${m} Hefte kosten ${dt(m * p)} €. Wie viel kosten ${n} Hefte?`, tex: 'x', einheit: '\\text{ €}', soll: n * p, tipps: ['Erst auf 1 Heft, dann auf die gesuchte Anzahl.'], loesung: `${dt(m * p)} : ${m} \\cdot ${n} = ${d(n * p)}\\text{ €}` }));
-  const a = wahl([2, 3, 4, 6]), tage = wahl([12, 18, 24, 36]), b = wahl([3, 4, 6, 8, 9].filter((x) => x !== a && (a * tage) % x === 0));
-  if (stufe !== 'leicht' && b) t.push(zahlTeil({ titel: 'Antiproportional', frage: `${a} Personen brauchen für eine Arbeit ${tage} Stunden. Wie lange brauchen ${b} Personen?`, tex: 't', einheit: '\\text{ h}', soll: (a * tage) / b, tipps: ['Mehr Personen – weniger Zeit: erst auf 1 Person (mal), dann auf die neue Anzahl (geteilt).'], loesung: `${tage} \\cdot ${a} : ${b} = ${d((a * tage) / b)}\\text{ h}`, falsch: [{ wert: (tage * b) / a, hinweis: 'Das ist antiproportional: Mehr Personen brauchen weniger Zeit.' }] }));
-  const l = zufall(20, 60), km = zufall(2, 6) * 100;
-  t.push(zahlTeil({ titel: 'Verbrauch', frage: `Ein Auto braucht auf ${km} km ${l} Liter. Wie viel braucht es auf 100 km?`, tex: 'V', einheit: '\\text{ l}', soll: (l * 100) / km, tol: 0.006, tipps: ['Durch die Anzahl der Hunderter teilen.'], loesung: `${l} : ${km / 100} = ${d((l * 100) / km)}\\text{ l}` }));
-  if (stufe === 'schwer') { const k = wahl([4, 5, 6]), w = wahl([8, 10, 12]), z = wahl([2, 3]); t.push(zahlTeil({ titel: 'Zweifacher Dreisatz', frage: `${k} Pumpen leeren ein Becken in ${w} Stunden. Wie lange brauchen ${k * z} Pumpen für ein halb so großes Becken?`, tex: 't', einheit: '\\text{ h}', soll: w / z / 2, tipps: ['Erst die Pumpenzahl berücksichtigen, dann die Beckengröße.'], loesung: `${w} : ${z} : 2 = ${d(w / z / 2)}\\text{ h}` })); }
-  return teilAufgabe('Dreisatz: proportional und antiproportional.', t);
-};
-
-const ZUORD = [{ id: 'p', text: 'proportional' }, { id: 'a', text: 'antiproportional' }, { id: 'n', text: 'weder noch' }];
-const DREISATZ = {
-  leicht: [
-    als('prop', () => { const m = zufall(2, 8), p = zufall(2, 9) / 2; let n; do { n = zufall(3, 12); } while (n === m); return zahlTeil({ titel: 'Hefte', frage: `${m} Hefte kosten ${dt(m * p)} €. Wie viel kosten ${n} Hefte?`, tex: 'x', einheit: '\\text{ €}', soll: n * p, tipps: ['Erst auf 1 Heft, dann auf die gesuchte Anzahl.'], loesung: `${dt(m * p)} : ${m} \\cdot ${n} = ${d(n * p)}\\text{ €}` }); }),
-    als('prop', () => { const g = wahl([200, 250, 300]), pers = 4, neu2 = wahl([2, 6, 8, 10]); return zahlTeil({ titel: 'Rezept', frage: `Für ${pers} Personen braucht man ${g} g Mehl. Wie viel Mehl braucht man für ${neu2} Personen?`, tex: 'm', einheit: '\\text{ g}', soll: (g / pers) * neu2, tipps: ['Erst auf 1 Person, dann auf die neue Personenzahl.'], loesung: `${g} : ${pers} \\cdot ${neu2} = ${d((g / pers) * neu2)}\\text{ g}` }); }),
-    als('anti', () => { const a = wahl([2, 3, 4, 6]), tage = wahl([12, 18, 24, 36]), b = wahl([3, 4, 6, 8, 9].filter((x) => x !== a && (a * tage) % x === 0)); return zahlTeil({ titel: 'Arbeit teilen', frage: `${a} Personen brauchen für eine Arbeit ${tage} Stunden. Wie lange brauchen ${b} Personen?`, tex: 't', einheit: '\\text{ h}', soll: (a * tage) / b, tipps: ['Mehr Personen – weniger Zeit: erst auf 1 Person (mal), dann auf die neue Anzahl (geteilt).'], loesung: `${tage} \\cdot ${a} : ${b} = ${d((a * tage) / b)}\\text{ h}`, falsch: [{ wert: (tage * b) / a, hinweis: 'Das ist antiproportional: Mehr Personen brauchen weniger Zeit.' }] }); }),
-    als('anti', () => { const st = wahl([24, 36, 48]), k = wahl([4, 6, 8].filter((x) => st % x === 0)), k2 = wahl([2, 3, 12].filter((x) => st % x === 0 && x !== k)); return zahlTeil({ titel: 'Gummibärchen', frage: `Eine Tüte Gummibärchen reicht für ${k} Kinder mit je ${st / k} Stück. Wie viele bekommt jedes Kind, wenn ${k2} Kinder teilen?`, tex: 'x', soll: st / k2, tipps: ['Erst die Gesamtzahl berechnen, dann neu aufteilen.'], loesung: `${k} \\cdot ${st / k} = ${st};\\ ${st} : ${k2} = ${st / k2}` }); }),
-    als('erkennen', () => { const [txt, soll] = wahl([['Anzahl Brötchen → Preis', 'p'], ['Anzahl der Arbeiter → benötigte Zeit (gleiche Arbeit)', 'a'], ['Alter eines Kindes → Körpergröße', 'n'], ['Geschwindigkeit → Fahrzeit für dieselbe Strecke', 'a'], ['Menge Benzin → Preis an der Zapfsäule', 'p'], ['Seitenlänge eines Quadrats → Flächeninhalt', 'n']]); return auswahlTeil({ titel: 'Zuordnung erkennen', frage: `Welche Zuordnung liegt vor? ${txt}`, optionen: ZUORD, soll, tipps: ['Proportional: doppelt so viel → doppelt so viel. Antiproportional: doppelt so viel → halb so viel.'], loesung: soll === 'p' ? 'proportional (je mehr, desto mehr – im gleichen Verhältnis)' : soll === 'a' ? 'antiproportional (doppelt so viel → halb so viel)' : 'weder noch – kein festes Verhältnis' }); }),
-  ],
-  mittel: [
-    als('prop', () => { const l = zufall(20, 60), km = zufall(2, 6) * 100; return zahlTeil({ titel: 'Verbrauch', frage: `Ein Auto braucht auf ${km} km ${l} Liter. Wie viel braucht es auf 100 km?${Number.isInteger((l * 10000) / km) ? '' : ' (zwei Nachkommastellen)'}`, tex: 'V', einheit: '\\text{ l}', soll: (l * 100) / km, tol: 0.006, tipps: ['Durch die Anzahl der Hunderter teilen.'], loesung: `${l} : ${km / 100} = ${d((l * 100) / km)}\\text{ l}` }); }),
-    als('prop', () => { const h = wahl([3, 4, 5, 6]), lohn = wahl([12.5, 13, 14, 15.5]), h2 = h + zufall(2, 6); return zahlTeil({ titel: 'Lohn', frage: `Für ${h} Stunden Arbeit bekommt Mia ${dt(h * lohn)} €. Wie viel bekommt sie für ${h2} Stunden?`, tex: 'L', einheit: '\\text{ €}', soll: h2 * lohn, tipps: ['Erst den Lohn für 1 Stunde berechnen.'], loesung: `${dt(h * lohn)} : ${h} \\cdot ${h2} = ${d(h2 * lohn)}\\text{ €}` }); }),
-    als('anti', () => { const v = wahl([60, 80, 100, 120]), t = wahl([2, 3, 4]), v2 = wahl([40, 50, 80, 90, 120, 150, 160].filter((x) => x !== v && (v * t * 4) % x === 0)); return zahlTeil({ titel: 'Fahrzeit', frage: `Bei ${v} km/h dauert eine Fahrt ${t} Stunden. Wie lange dauert sie bei ${v2} km/h?`, tex: 't', einheit: '\\text{ h}', soll: (v * t) / v2, tipps: ['Schneller → kürzere Zeit: antiproportional.'], loesung: `${v} \\cdot ${t} : ${v2} = ${d((v * t) / v2)}\\text{ h}` }); }),
-    als('zweifach', () => { const m = wahl([2, 3, 4]), st = wahl([120, 180, 240]), h = wahl([2, 3]), m2 = wahl([5, 6]), h2 = wahl([4, 5]); const proMh = st / (m * h); return zahlTeil({ titel: 'Maschinen', frage: `${m} Maschinen stellen in ${h} Stunden ${st} Teile her. Wie viele Teile stellen ${m2} Maschinen in ${h2} Stunden her?`, tex: 'n', soll: proMh * m2 * h2, tipps: ['Erst: 1 Maschine in 1 Stunde.', `\\(${st} : ${m} : ${h} = ${d(proMh)}\\)`], loesung: `${st} : ${m} : ${h} \\cdot ${m2} \\cdot ${h2} = ${d(proMh * m2 * h2)}` }); }),
-    als('erkennen', () => { const k = wahl([2, 3, 4]), ys = [12, 12 * k]; const xs = [3, 3 * k]; const anti = Math.random() < 0.5; const y2 = anti ? 12 / k : 12 * k; return auswahlTeil({ titel: 'Tabelle prüfen', frage: `Zu \\(x = ${xs[0]}\\) gehört \\(y = 12\\), zu \\(x = ${xs[1]}\\) gehört \\(y = ${d(y2)}\\). Welche Zuordnung kann das sein?`, optionen: ZUORD.slice(0, 2), soll: anti ? 'a' : 'p', tipps: ['Quotient \\(\\frac{y}{x}\\) gleich → proportional; Produkt \\(x \\cdot y\\) gleich → antiproportional.'], loesung: anti ? `antiproportional: \\(${xs[0]} \\cdot 12 = ${xs[1]} \\cdot ${d(y2)}\\)` : `proportional: \\(\\frac{12}{${xs[0]}} = \\frac{${d(y2)}}{${xs[1]}}\\)` }); void ys; }),
-  ],
-  schwer: [
-    als('zweifach', () => { const k = wahl([4, 5, 6]), w = wahl([12, 18, 24]), z = wahl([2, 3]); return zahlTeil({ titel: 'Pumpen', frage: `${k} Pumpen leeren ein Becken in ${w} Stunden. Wie lange brauchen ${k * z} Pumpen für ein halb so großes Becken?`, tex: 't', einheit: '\\text{ h}', soll: w / z / 2, tipps: ['Erst die Pumpenzahl berücksichtigen, dann die Beckengröße.'], loesung: `${w} : ${z} : 2 = ${d(w / z / 2)}\\text{ h}` }); }),
-    als('anti', () => { const t = wahl([10, 12, 15]), kuehe = wahl([20, 30]); const k2 = kuehe + 10; const tage = (kuehe * t) / k2; return zahlTeil({ titel: 'Futtervorrat', frage: `Ein Futtervorrat reicht für ${kuehe} Kühe ${t} Tage. Wie lange reicht er für ${k2} Kühe?`, tex: 't', einheit: '\\text{ Tage}', soll: tage, tol: 0.006, tipps: ['Mehr Kühe → kürzere Zeit (antiproportional).', `\\(${kuehe} \\cdot ${t} : ${k2}\\)`], loesung: `${kuehe} \\cdot ${t} : ${k2} \\approx ${d(+tage.toFixed(2))}\\text{ Tage}` }); }),
-    als('zweifach', () => { const a = wahl([4, 6]), t = wahl([3, 4, 5]), f = a * t * wahl([10, 12]), a2 = wahl([3, 8, 12].filter((x) => x !== a)), f2 = f * wahl([2, 1.5]); const tage = (f2 / f) * ((a * t) / a2); return zahlTeil({ titel: 'Pflastern', frage: `${a} Arbeiter pflastern in ${t} Tagen ${f} m² Fläche. Wie viele Tage brauchen ${a2} Arbeiter für ${d(f2)} m²?${Number.isInteger(tage * 100) ? '' : ' (zwei Nachkommastellen)'}`, tex: 't', einheit: '\\text{ Tage}', soll: tage, tol: 0.006, tipps: ['Erst: Wie viel schafft 1 Arbeiter an 1 Tag?', `\\(${f} : ${a} : ${t} = ${d(f / a / t)}\\) m² pro Arbeiter und Tag.`], loesung: `${d(f2)} : (${a2} \\cdot ${d(f / a / t)}) ${Number.isInteger(tage * 100) ? '=' : '\\approx'} ${d(+tage.toFixed(2))}\\text{ Tage}` }); }),
-    als('prop', () => { const l = wahl([5.5, 6, 6.5, 7]), tank = wahl([40, 45, 50]); return zahlTeil({ titel: 'Reichweite', frage: `Ein Auto verbraucht ${dt(l)} l auf 100 km. Wie weit kommt es mit ${tank} l? (ganze km)`, tex: 's', einheit: '\\text{ km}', soll: Math.round((tank / l) * 100), tol: 0.6, tipps: ['Wie oft passen die Liter für 100 km in den Tank?'], loesung: `${tank} : ${dt(l)} \\cdot 100 \\approx ${Math.round((tank / l) * 100)}\\text{ km}` }); }),
-    als('anti', () => { const n = wahl([6, 8, 12]), b = wahl([30, 40, 60]), n2 = wahl([4, 10, 15, 20].filter((x) => (n * b) % x === 0)); return zahlTeil({ titel: 'Fliesen', frage: `Für einen Boden braucht man ${n * b} kleine Fliesen. Wie viele Reihen werden es, wenn in jede Reihe ${n2} Fliesen passen?`, tex: 'r', soll: (n * b) / n2, tipps: ['Gesamtzahl durch Fliesen pro Reihe.'], loesung: `${n * b} : ${n2} = ${(n * b) / n2}` }); }),
-  ],
-};
-const dreisatzArt = (stufe, art) => teilAufgabe(art === 'erkennen' ? 'Proportional oder antiproportional?' : 'Löse mit dem Dreisatz.', nimm(DREISATZ, stufe, art === 'erkennen' ? 3 : 3, art));
-export const dreisatz = mitArten((stufe, art) => (art ? dreisatzArt(stufe, art) : dreisatzAlt(stufe)), A(['prop', 'Proportionale Zuordnungen'], ['anti', 'Antiproportionale Zuordnungen'], ['zweifach', 'Zusammengesetzter Dreisatz'], ['erkennen', 'Zuordnungen erkennen']));
+// ---------- Bruchrechnen, Bruch ↔ Dezimalzahl, Einheiten, Maßstab, Dezimalbrüche, Dreisatz ----------
+// Die Generatoren stehen in den Ordnern der Übungen.
+export { bruchrechnen } from './bruchrechnen/index.js';
+export { bruchdezimal } from './bruchdezimal/index.js';
+export { einheiten } from './einheiten/index.js';
+export { massstab } from './massstab/index.js';
+export { dezimal } from './dezimal/index.js';
+export { dreisatz } from './dreisatz/index.js';
 
 // ---------- Flächen und Volumen ----------
-export const flaechen56 = (stufe) => teilAufgabe('Berechne.', nimm({
+// Skizzen: maßstäblich, sehr schmale Figuren werden etwas angeglichen
+const glatt = (a, b) => { const g = Math.max(a, b) * 0.35; return [Math.max(a, g), Math.max(b, g)]; };
+const ZEICHNUNG = () => zeichnung({ breite: 230, hoehe: 140 });
+const rechteckBild = (a, b, ta, tb) => {
+  const [x, y] = glatt(a, b);
+  return ZEICHNUNG().vieleck([[0, 0], [x, 0], [x, y], [0, y]], { seiten: [ta, tb] }).svg('Skizze eines Rechtecks mit beschrifteten Seiten');
+};
+// Dreieck mit Grundseite g, Höhe h und Höhenfußpunkt bei x (x < 0 oder x > g: Höhe liegt außen)
+const hoehenBild = (g, h, x, tg, th) => {
+  const k = Math.max(h, g * 0.35), Z = zeichnung({ breite: 240, hoehe: 140 }), A = [0, 0], B = [g, 0], C = [x, k], F = [x, 0];
+  Z.poly([A, B, C]);
+  if (x < 0) Z.linie(F, A, { strich: true, farbe: FARBE.grau });
+  if (x > g) Z.linie(B, F, { strich: true, farbe: FARBE.grau });
+  if (x !== 0 && x !== g) Z.linie(C, F, { strich: true, farbe: FARBE.rot });
+  Z.recht(F, x > g / 2 ? A : B, C);
+  Z.text([g / 2, 0], tg, { dy: 14 });
+  Z.text([x, k / 2], th, x === 0 || x > g ? { dx: x === 0 ? -9 : 9, anker: x === 0 ? 'end' : 'start' } : { dx: 8, anker: 'start' });
+  return Z.svg('Skizze eines Dreiecks mit Grundseite und zugehöriger Höhe');
+};
+// L-Figur: Rechteck B × H, oben rechts fehlt ein Rechteck x × y
+const lBild = (B0, H, x, y, t) => {
+  const Z = zeichnung({ breite: 240, hoehe: 160 });
+  const P = [[0, 0], [B0, 0], [B0, H - y], [B0 - x, H - y], [B0 - x, H], [0, H]];
+  Z.vieleck(P, { seiten: [t.unten, t.rechts, t.stufeW, t.stufeH, t.oben, t.links] });
+  return Z.svg('Skizze einer L-förmigen Fläche, alle Ecken sind rechtwinklig');
+};
+const hausBild = (b, h, d0, tb, th, td) => {
+  const Z = zeichnung({ breite: 200, hoehe: 170 }), P = [[0, 0], [b, 0], [b, h], [b / 2, h + d0], [0, h]];
+  Z.poly(P).linie([0, h], [b, h], { strich: true }).linie([b / 2, h], [b / 2, h + d0], { strich: true, farbe: FARBE.rot }).recht([b / 2, h], [b, h], [b / 2, h + d0], { s: 10 });
+  Z.text([b / 2, 0], tb, { dy: 14 }).text([b, h / 2], th, { dx: 8, anker: 'start' }).text([b / 2, h + d0 * 0.35], td, { dx: -7, anker: 'end', farbe: FARBE.rot });
+  return Z.svg('Skizze einer Hauswand: unten ein Rechteck, darauf ein Dreieck');
+};
+const quaderSk = (a, b, c, u = 'cm') => quaderBild(a, b, c, { a: `${a} ${u}`, b: `${b} ${u}`, c: `${c} ${u}` });
+const tz = (v) => (v >= 10000 ? String(v).replace(/\B(?=(\d{3})+$)/g, '\\,') : String(v));
+const fl = (o) => zahlTeil({ tex: 'A', einheit: '\\text{ cm}^2', ...o });
+const lg = (tex, o) => zahlTeil({ tex, einheit: '\\text{ cm}', ...o });
+const vo = (o) => zahlTeil({ tex: 'V', einheit: '\\text{ cm}^3', ...o });
+const ob = (o) => zahlTeil({ tex: 'O', einheit: '\\text{ cm}^2', ...o });
+
+const FLAECHE = {
   leicht: [
-    () => { const a = zufall(2, 15), b = zufall(2, 12); return zahlTeil({ titel: 'Rechteck – Fläche', frage: `Ein Rechteck ist ${a} cm lang und ${b} cm breit.`, tex: 'A', einheit: '\\text{ cm}^2', soll: a * b, tipps: ['\\(A = a \\cdot b\\)'], loesung: `${a} \\cdot ${b} = ${a * b}\\text{ cm}^2`, falsch: [{ wert: 2 * (a + b), hinweis: 'Das ist der Umfang.' }] }); },
-    () => { const a = zufall(2, 15), b = zufall(2, 12); return zahlTeil({ titel: 'Rechteck – Umfang', frage: `Ein Rechteck ist ${a} cm lang und ${b} cm breit.`, tex: 'u', einheit: '\\text{ cm}', soll: 2 * (a + b), tipps: ['\\(u = 2a + 2b\\)'], loesung: `2 \\cdot ${a} + 2 \\cdot ${b} = ${2 * (a + b)}\\text{ cm}`, falsch: [{ wert: a * b, hinweis: 'Das ist die Fläche.' }, { wert: a + b, hinweis: 'Jede Seite kommt zweimal vor.' }] }); },
-    () => { const a = zufall(2, 9); return zahlTeil({ titel: 'Würfel – Volumen', frage: `Ein Würfel hat die Kantenlänge ${a} cm.`, tex: 'V', einheit: '\\text{ cm}^3', soll: a ** 3, tipps: ['\\(V = a \\cdot a \\cdot a\\)'], loesung: `${a ** 3}\\text{ cm}^3` }); },
+    als('rechteck', () => { const a = zufall(4, 12), b = zufall(2, 8); return fl({ titel: 'Rechteck – Fläche', frage: `Wie groß ist der Flächeninhalt?${rechteckBild(a, b, `${a} cm`, `${b} cm`)}`, soll: a * b, tipps: ['Lege die Fläche in Gedanken mit Quadraten von 1 cm² aus.', '\\(A = a \\cdot b\\)'], loesung: `A = ${a} \\cdot ${b} = ${a * b}\\text{ cm}^2`, falsch: [{ wert: 2 * (a + b), hinweis: 'Das ist der Umfang.' }] }); }),
+    als('rechteck', () => { const a = zufall(4, 12), b = zufall(2, 8); return lg('u', { titel: 'Rechteck – Umfang', frage: `Wie groß ist der Umfang?${rechteckBild(a, b, `${a} cm`, `${b} cm`)}`, soll: 2 * (a + b), tipps: ['Der Umfang ist einmal außen herum.', 'Jede der beiden Längen kommt zweimal vor.'], loesung: `u = 2 \\cdot ${a} + 2 \\cdot ${b} = ${2 * (a + b)}\\text{ cm}`, falsch: [{ wert: a * b, hinweis: 'Das ist der Flächeninhalt.' }, { wert: a + b, hinweis: 'Jede Seite kommt zweimal vor.' }] }); }),
+    als('rechteck', () => { const a = zufall(2, 6); return vo({ titel: 'Würfel – Volumen', frage: `Ein Würfel hat die Kantenlänge ${a} cm. Berechne sein Volumen.${quaderBild(a, a, a, { a: `${a} cm` }, { label: 'Schrägbild eines Würfels' })}`, soll: a ** 3, tipps: ['Wie viele Würfel mit 1 cm Kantenlänge passen hinein?', '\\(V = a \\cdot a \\cdot a\\)'], loesung: `V = ${a} \\cdot ${a} \\cdot ${a} = ${a ** 3}\\text{ cm}^3`, falsch: [{ wert: 3 * a, hinweis: 'Multipliziere die drei Kanten, addiere sie nicht.' }, { wert: 6 * a * a, hinweis: 'Das ist die Oberfläche.' }] }); }),
+    als('dreieck', () => { let g, h; do { g = zufall(4, 12); h = zufall(3, 9); } while ((g * h) % 2); return fl({ titel: 'Rechtwinkliges Dreieck', frage: `Berechne den Flächeninhalt.${hoehenBild(g, h, 0, `${g} cm`, `${h} cm`)}`, soll: (g * h) / 2, tipps: ['Das Dreieck ist genau die Hälfte eines Rechtecks.', '\\(A = \\frac{g \\cdot h}{2}\\)'], loesung: `A = \\frac{${g} \\cdot ${h}}{2} = ${(g * h) / 2}\\text{ cm}^2`, falsch: [{ wert: g * h, hinweis: 'Ein Dreieck ist halb so groß wie das Rechteck.' }] }); }),
+    als('dreieck', () => { const a = zufall(3, 8), b = zufall(2, 6), c = zufall(2, 6); return vo({ titel: 'Quader – Volumen', frage: `Berechne das Volumen des Quaders.${quaderSk(a, b, c)}`, soll: a * b * c, tipps: ['Zähle, wie viele 1-cm-Würfel in eine Schicht passen und wie viele Schichten es sind.', '\\(V = a \\cdot b \\cdot c\\)'], loesung: `V = ${a} \\cdot ${b} \\cdot ${c} = ${a * b * c}\\text{ cm}^3`, falsch: [{ wert: a + b + c, hinweis: 'Multipliziere die drei Kanten.' }] }); }),
+    als('dreieck', () => { const a = zufall(3, 9), b = zufall(2, 9); return lg('b', { titel: 'Seite gesucht', frage: `Das Rechteck hat den Flächeninhalt ${a * b} cm². Wie lang ist die zweite Seite?${rechteckBild(a, b, `${a} cm`, '?')}`, soll: b, tipps: ['Welche Zahl mal ' + a + ' ergibt ' + a * b + '?', '\\(b = A : a\\)'], loesung: `b = ${a * b} : ${a} = ${b}\\text{ cm}`, falsch: [{ wert: a * b - a, hinweis: 'Umkehraufgabe von „mal“ ist „geteilt“.' }] }); }),
+    als('zusammengesetzt', () => { const x = zufall(2, 5), y = zufall(2, 4), B0 = x + zufall(3, 6), H = y + zufall(2, 4); return fl({ titel: 'Ecke ausgeschnitten', frage: `Aus einem Rechteck (${B0} cm × ${H} cm) wird an einer Ecke ein Rechteck (${x} cm × ${y} cm) herausgeschnitten. Wie groß ist die Restfläche?${lBild(B0, H, x, y, { unten: `${B0} cm`, links: `${H} cm`, stufeW: `${x} cm`, stufeH: `${y} cm` })}`, soll: B0 * H - x * y, tipps: ['Berechne erst das ganze Rechteck.', 'Ziehe dann das fehlende Stück ab.'], loesung: `A = ${B0} \\cdot ${H} - ${x} \\cdot ${y} = ${B0 * H - x * y}\\text{ cm}^2`, falsch: [{ wert: B0 * H, hinweis: 'Das ausgeschnittene Stück muss noch weg.' }, { wert: B0 * H + x * y, hinweis: 'Das Stück fehlt, also abziehen.' }] }); }),
+    als('zusammengesetzt', () => { const a = zufall(3, 6), b = zufall(3, 6), c = zufall(2, 5), e = zufall(1, b - 1); const Z = zeichnung({ breite: 240, hoehe: 140 }); Z.poly([[0, 0], [a, 0], [a, b], [0, b]]).poly([[a, 0], [a + c, 0], [a + c, e], [a, e]], { fill: FARBE.hell }).text([a / 2, 0], `${a} cm`, { dy: 14 }).text([0, b / 2], `${b} cm`, { dx: -8, anker: 'end' }).text([a + c / 2, 0], `${c} cm`, { dy: 14 }).text([a + c, e / 2], `${e} cm`, { dx: 8, anker: 'start' }); return fl({ titel: 'Zwei Rechtecke', frage: `Die Figur besteht aus zwei Rechtecken. Wie groß ist ihr Flächeninhalt?${Z.svg('Zwei Rechtecke nebeneinander')}`, soll: a * b + c * e, tipps: ['Berechne jedes Rechteck für sich.', 'Addiere die beiden Flächen.'], loesung: `A = ${a} \\cdot ${b} + ${c} \\cdot ${e} = ${a * b + c * e}\\text{ cm}^2`, falsch: [{ wert: (a + c) * b, hinweis: 'Das rechte Rechteck ist nicht so hoch wie das linke.' }] }); }),
+    als('zusammengesetzt', () => { const a = zufall(3, 6), b = zufall(2, 5), n = zufall(2, 4); return zahlTeil({ titel: 'Zimmerboden', frage: `In einem ${a} m langen und ${b} m breiten Zimmer liegt ein Teppich von ${n} m². Wie viele Quadratmeter Boden bleiben frei?`, tex: 'A', einheit: '\\text{ m}^2', soll: a * b - n, tipps: ['Wie groß ist der ganze Boden?', 'Ziehe die Teppichfläche ab.'], loesung: `A = ${a} \\cdot ${b} - ${n} = ${a * b - n}\\text{ m}^2` }); }),
   ],
   mittel: [
-    () => { const g = zufall(3, 14), h = zufall(2, 10); return zahlTeil({ titel: 'Dreieck', frage: `Ein Dreieck hat die Grundseite ${g} cm und die Höhe ${h} cm.`, tex: 'A', einheit: '\\text{ cm}^2', soll: (g * h) / 2, tol: 0.006, tipps: ['\\(A = \\frac{g \\cdot h}{2}\\)'], loesung: `\\frac{${g} \\cdot ${h}}{2} = ${d((g * h) / 2)}\\text{ cm}^2`, falsch: [{ wert: g * h, hinweis: 'Ein Dreieck ist halb so groß wie das Rechteck.' }] }); },
-    () => { const a = zufall(2, 9), b = zufall(2, 9), c = zufall(2, 9); return zahlTeil({ titel: 'Quader – Oberfläche', frage: `Ein Quader ist ${a} cm lang, ${b} cm breit und ${c} cm hoch.`, tex: 'O', einheit: '\\text{ cm}^2', soll: 2 * (a * b + a * c + b * c), tipps: ['Sechs Flächen, je zwei gleich.'], loesung: `${2 * (a * b + a * c + b * c)}\\text{ cm}^2` }); },
-    () => { const A = zufall(3, 12) * zufall(2, 9), a = [2, 3, 4, 6].find((x) => A % x === 0) || 1; return zahlTeil({ titel: 'Seite gesucht', frage: `Ein Rechteck hat den Flächeninhalt ${A} cm² und die Länge ${a} cm. Wie breit ist es?`, tex: 'b', einheit: '\\text{ cm}', soll: A / a, tipps: ['\\(b = A : a\\)'], loesung: `${A} : ${a} = ${A / a}\\text{ cm}` }); },
+    als('rechteck', () => { const a = zufall(11, 19) / 10, b = 10 * zufall(3, 8); return fl({ titel: 'Verschiedene Einheiten', frage: `Ein Tischläufer ist ${dt(a)} m lang und ${b} cm breit. Wie groß ist seine Fläche in cm²?`, soll: Math.round(a * 100) * b, tipps: ['Bringe zuerst beide Längen in cm.', `\\(${d(a)}\\text{ m} = ${Math.round(a * 100)}\\text{ cm}\\)`], loesung: `A = ${Math.round(a * 100)} \\cdot ${b} = ${tz(Math.round(a * 100) * b)}\\text{ cm}^2`, falsch: [{ wert: a * b, hinweis: 'Erst beide Längen in dieselbe Einheit umwandeln.' }] }); }),
+    als('rechteck', () => { const a = zufall(3, 9); return ob({ titel: 'Würfel – Oberfläche', frage: `Eine würfelförmige Schachtel hat die Kantenlänge ${a} cm. Wie viel Karton braucht man ohne Klebefalze?${quaderBild(a, a, a, { a: `${a} cm` }, { label: 'Schrägbild eines Würfels' })}`, soll: 6 * a * a, tipps: ['Aus wie vielen Quadraten besteht die Schachtel?', '\\(O = 6 \\cdot a \\cdot a\\)'], loesung: `O = 6 \\cdot ${a} \\cdot ${a} = ${6 * a * a}\\text{ cm}^2`, falsch: [{ wert: a ** 3, hinweis: 'Das ist das Volumen.' }, { wert: 4 * a * a, hinweis: 'Ein Würfel hat sechs Flächen, auch Boden und Deckel.' }] }); }),
+    als('rechteck', () => { const s = zufall(4, 15); return fl({ titel: 'Quadrat aus dem Umfang', frage: `Ein Quadrat hat den Umfang ${4 * s} cm. Wie groß ist sein Flächeninhalt?`, soll: s * s, tipps: ['Wie lang ist eine Seite?', 'Alle vier Seiten sind gleich lang.'], loesung: `a = ${4 * s} : 4 = ${s}\\text{ cm},\\ A = ${s} \\cdot ${s} = ${s * s}\\text{ cm}^2`, falsch: [{ wert: s, hinweis: 'Das ist erst die Seitenlänge.' }] }); }),
+    als('dreieck', () => { let g, h; do { g = zufall(5, 14); h = zufall(3, 9); } while ((g * h) % 2); const x = zufall(2, g - 2); return fl({ titel: 'Dreieck mit Höhe', frage: `Berechne den Flächeninhalt.${hoehenBild(g, h, x, `${g} cm`, `${h} cm`)}`, soll: (g * h) / 2, tipps: ['Die Höhe steht senkrecht auf der Grundseite.', '\\(A = \\frac{g \\cdot h}{2}\\)'], loesung: `A = \\frac{${g} \\cdot ${h}}{2} = ${(g * h) / 2}\\text{ cm}^2`, falsch: [{ wert: g * h, hinweis: 'Ein Dreieck ist halb so groß wie das Rechteck.' }] }); }),
+    als('dreieck', () => { const a = zufall(3, 9), b = zufall(2, 7), c = zufall(2, 7), O = 2 * (a * b + a * c + b * c); return ob({ titel: 'Quader – Oberfläche', frage: `Berechne die Oberfläche des Quaders.${quaderSk(a, b, c)}`, soll: O, tipps: ['Der Quader hat drei verschiedene Rechtecke, jedes zweimal.', '\\(O = 2 \\cdot (a \\cdot b + a \\cdot c + b \\cdot c)\\)'], loesung: `O = 2 \\cdot (${a * b} + ${a * c} + ${b * c}) = ${O}\\text{ cm}^2`, falsch: [{ wert: O / 2, hinweis: 'Jede der drei Flächen gibt es zweimal.' }, { wert: a * b * c, hinweis: 'Das ist das Volumen.' }] }); }),
+    als('dreieck', () => { const a = zufall(3, 8), b = zufall(2, 6), c = zufall(2, 9); return lg('c', { titel: 'Höhe des Quaders', frage: `Ein Quader hat das Volumen ${a * b * c} cm³. Er ist ${a} cm lang und ${b} cm breit. Wie hoch ist er?`, soll: c, tipps: ['Wie groß ist die Grundfläche?', 'Teile das Volumen durch die Grundfläche.'], loesung: `c = ${a * b * c} : (${a} \\cdot ${b}) = ${c}\\text{ cm}` }); }),
+    als('zusammengesetzt', () => { const x = zufall(2, 5), y = zufall(2, 4), B0 = x + zufall(3, 6), H = y + zufall(2, 4); return fl({ titel: 'L-förmige Fläche', frage: `Berechne den Flächeninhalt. Überlege zuerst, welche Länge du brauchst.${lBild(B0, H, x, y, { unten: `${B0} cm`, links: `${H} cm`, oben: `${B0 - x} cm`, rechts: `${H - y} cm` })}`, soll: B0 * H - x * y, tipps: ['Zerlege die Figur in zwei Rechtecke oder ergänze sie zu einem großen.', `Die fehlende Ecke ist \\(${B0} - ${B0 - x}\\) cm breit und \\(${H} - ${H - y}\\) cm hoch.`], loesung: `A = ${B0} \\cdot ${H} - ${x} \\cdot ${y} = ${B0 * H - x * y}\\text{ cm}^2`, falsch: [{ wert: B0 * H, hinweis: 'Die Ecke oben rechts fehlt.' }] }); }),
+    als('zusammengesetzt', () => { const b = 2 * zufall(3, 5), h = zufall(3, 5), d0 = zufall(2, 4); return zahlTeil({ titel: 'Hauswand', frage: `Die Giebelwand eines Hauses soll gestrichen werden. Wie groß ist sie?${hausBild(b, h, d0, `${b} m`, `${h} m`, `${d0} m`)}`, tex: 'A', einheit: '\\text{ m}^2', soll: b * h + (b * d0) / 2, tipps: ['Zerlege in ein Rechteck und ein Dreieck.', 'Die Grundseite des Dreiecks ist so lang wie das Rechteck.'], loesung: `A = ${b} \\cdot ${h} + \\frac{${b} \\cdot ${d0}}{2} = ${b * h + (b * d0) / 2}\\text{ m}^2`, falsch: [{ wert: b * h + b * d0, hinweis: 'Beim Dreieck musst du noch durch 2 teilen.' }] }); }),
+    als('zusammengesetzt', () => { const l = zufall(4, 8) * 10, b = zufall(2, 4) * 10, h = zufall(3, 5) * 10; return zahlTeil({ titel: 'Aquarium', frage: `Ein Aquarium ist innen ${l} cm lang, ${b} cm breit und ${h} cm hoch. Wie viele Liter passen hinein?`, tex: 'V', einheit: '\\text{ l}', soll: (l * b * h) / 1000, tipps: ['\\(1\\text{ l} = 1\\text{ dm}^3\\)', 'Rechne alle Längen zuerst in dm um.'], loesung: `V = ${l / 10} \\cdot ${b / 10} \\cdot ${h / 10} = ${(l * b * h) / 1000}\\text{ l}`, falsch: [{ wert: l * b * h, hinweis: 'Das sind cm³. 1000 cm³ sind 1 Liter.' }] }); }),
   ],
   schwer: [
-    () => { const a = zufall(6, 12), b = zufall(5, 10), c = zufall(2, a - 2), e = zufall(2, b - 2); return zahlTeil({ titel: 'Zusammengesetzte Fläche', frage: `Aus einem Rechteck (${a} cm × ${b} cm) wird an einer Ecke ein Rechteck (${c} cm × ${e} cm) ausgeschnitten. Wie groß ist die Restfläche?`, tex: 'A', einheit: '\\text{ cm}^2', soll: a * b - c * e, tipps: ['Große Fläche minus ausgeschnittene Fläche.'], loesung: `${a * b} - ${c * e} = ${a * b - c * e}\\text{ cm}^2` }); },
-    () => { const l = zufall(3, 8) * 10, b = zufall(2, 5) * 10, h = zufall(2, 6) * 10; return zahlTeil({ titel: 'Aquarium', frage: `Ein Aquarium ist ${l} cm lang, ${b} cm breit und ${h} cm hoch. Wie viele Liter passen hinein? (1 l = 1 dm³)`, tex: 'V', einheit: '\\text{ l}', soll: (l * b * h) / 1000, tipps: ['In dm umrechnen: 10 cm = 1 dm.'], loesung: `${l / 10} \\cdot ${b / 10} \\cdot ${h / 10} = ${(l * b * h) / 1000}\\text{ l}`, falsch: [{ wert: l * b * h, hinweis: 'Das sind cm³ – noch in Liter umrechnen.' }] }); },
-    () => { const a = zufall(2, 8); return zahlTeil({ titel: 'Kantenlänge verdoppeln', frage: `Die Kantenlänge eines Würfels wird verdoppelt. Wie viel Mal so groß wird das Volumen?`, tex: '\\text{Faktor}', soll: 8, tipps: ['\\((2a)^3 = 8a^3\\)'], loesung: '8', falsch: [{ wert: 2, hinweis: 'Alle drei Kanten werden verdoppelt.' }] }); },
+    als('rechteck', () => { const a = zufall(5, 15), b = zufall(3, 12); return fl({ titel: 'Erst die Seite, dann die Fläche', frage: `Ein Rechteck hat den Umfang ${2 * (a + b)} cm und ist ${a} cm lang. Wie groß ist sein Flächeninhalt?`, soll: a * b, tipps: ['Länge und Breite zusammen sind der halbe Umfang.', 'Bestimme zuerst die Breite.'], loesung: `b = ${a + b} - ${a} = ${b}\\text{ cm},\\ A = ${a} \\cdot ${b} = ${a * b}\\text{ cm}^2`, falsch: [{ wert: a * (2 * (a + b) - a), hinweis: 'Die Breite ist der halbe Umfang minus die Länge.' }] }); }),
+    als('rechteck', () => { const a = zufall(2, 9); return vo({ titel: 'Von der Oberfläche zum Volumen', frage: `Ein Würfel hat die Oberfläche ${6 * a * a} cm². Berechne sein Volumen.`, soll: a ** 3, tipps: ['Wie groß ist eine der sechs Flächen?', 'Aus der Fläche eines Quadrats findest du die Kantenlänge.'], loesung: `${6 * a * a} : 6 = ${a * a},\\ a = ${a}\\text{ cm},\\ V = ${a ** 3}\\text{ cm}^3` }); }),
+    als('rechteck', () => { const k = wahl([2, 3]), was = wahl(['V', 'O']), f = was === 'V' ? k ** 3 : k * k; return zahlTeil({ titel: 'Kanten vervielfachen', frage: `Alle Kanten eines Würfels werden ${k === 2 ? 'verdoppelt' : 'verdreifacht'}. Auf das Wievielfache wächst ${was === 'V' ? 'das Volumen' : 'die Oberfläche'}?`, tex: '\\text{Faktor}', soll: f, tipps: ['Probiere es mit der Kantenlänge 1 cm aus.', was === 'V' ? 'Beim Volumen wirkt der Faktor in drei Richtungen.' : 'Bei jeder Fläche wirkt der Faktor in zwei Richtungen.'], loesung: was === 'V' ? `${k} \\cdot ${k} \\cdot ${k} = ${f}` : `${k} \\cdot ${k} = ${f}`, falsch: [{ wert: k, hinweis: 'Der Faktor wirkt in jede Richtung.' }] }); }),
+    als('dreieck', () => { let g, h; do { g = zufall(4, 10); h = zufall(3, 9); } while ((g * h) % 2); const x = g + zufall(2, 4); return fl({ titel: 'Höhe außerhalb', frage: `Berechne den Flächeninhalt des blauen Dreiecks.${hoehenBild(g, h, x, `${g} cm`, `${h} cm`)}`, soll: (g * h) / 2, tipps: ['Die Grundseite ist nur die Seite des Dreiecks, nicht die gestrichelte Verlängerung.', 'Die Höhe darf auch außerhalb des Dreiecks liegen.'], loesung: `A = \\frac{${g} \\cdot ${h}}{2} = ${(g * h) / 2}\\text{ cm}^2`, falsch: [{ wert: (x * h) / 2, hinweis: 'Die gestrichelte Verlängerung gehört nicht zur Grundseite.' }] }); }),
+    als('dreieck', () => { let g, h; do { g = zufall(4, 14); h = zufall(3, 12); } while ((g * h) % 2); return lg('h', { titel: 'Höhe im Dreieck', frage: `Ein Dreieck mit der Grundseite ${g} cm hat den Flächeninhalt ${(g * h) / 2} cm². Wie lang ist die zugehörige Höhe?`, soll: h, tipps: ['Verdopple zuerst die Fläche: Das ist das Rechteck um das Dreieck.', '\\(h = 2 \\cdot A : g\\)'], loesung: `h = 2 \\cdot ${(g * h) / 2} : ${g} = ${h}\\text{ cm}`, falsch: [{ wert: h / 2, hinweis: 'Beim Dreieck musst du die Fläche zuerst verdoppeln.' }] }); }),
+    als('dreieck', () => { const a = zufall(3, 8), b = zufall(2, 6), c = zufall(2, 9), O = 2 * (a * b + a * c + b * c); return lg('c', { titel: 'Höhe aus der Oberfläche', frage: `Ein Quader ist ${a} cm lang und ${b} cm breit. Seine Oberfläche ist ${O} cm². Wie hoch ist er?`, soll: c, tipps: ['Ziehe zuerst Boden und Deckel ab.', `Der Rest ist der Mantel: ein Streifen mit der Länge \\(2 \\cdot (${a} + ${b})\\) und der Höhe \\(c\\).`], loesung: `${O} - 2 \\cdot ${a * b} = ${O - 2 * a * b},\\ c = ${O - 2 * a * b} : ${2 * (a + b)} = ${c}\\text{ cm}` }); }),
+    als('zusammengesetzt', () => { const x = zufall(2, 5), y = zufall(2, 4), B0 = x + zufall(3, 6), H = y + zufall(2, 4); return lg('u', { titel: 'Umfang der L-Figur', frage: `Wie groß ist der Umfang dieser Figur?${lBild(B0, H, x, y, { unten: `${B0} cm`, links: `${H} cm`, stufeW: `${x} cm`, stufeH: `${y} cm` })}`, soll: 2 * (B0 + H), tipps: ['Du brauchst zuerst die beiden unbeschrifteten Seiten.', 'Vergleiche den Umfang mit dem des großen Rechtecks.'], loesung: `u = ${B0} + ${H - y} + ${x} + ${y} + ${B0 - x} + ${H} = ${2 * (B0 + H)}\\text{ cm}`, falsch: [{ wert: B0 + H + x + y, hinweis: 'Zwei Seiten sind nicht beschriftet. Sie gehören auch zum Umfang.' }] }); }),
+    als('zusammengesetzt', () => { const a = zufall(5, 9), b = zufall(3, 6), w = wahl([1, 2]); const A = (a + 2 * w) * (b + 2 * w) - a * b; const Z = zeichnung({ breite: 240, hoehe: 160 }); Z.poly([[-w, -w], [a + w, -w], [a + w, b + w], [-w, b + w]], { fill: FARBE.hell }).poly([[0, 0], [a, 0], [a, b], [0, b]], { fill: FARBE.dunkel }).text([a / 2, 0], `${a} m`, { dy: -11 }).text([0, b / 2], `${b} m`, { dx: 8, anker: 'start' }).text([a / 2, b * 0.72], 'Beet').linie([a, b * 0.65], [a + w, b * 0.65], { farbe: FARBE.rot }).text([a + w, b * 0.65], `${w} m`, { dx: 8, anker: 'start', farbe: FARBE.rot }); return zahlTeil({ titel: 'Weg um das Beet', frage: `Um ein rechteckiges Beet führt ringsum ein ${w} m breiter Weg. Wie groß ist die Fläche des Weges?${Z.svg('Rechteckiges Beet mit einem gleich breiten Weg ringsum')}`, tex: 'A', einheit: '\\text{ m}^2', soll: A, tipps: ['Rechne: äußeres Rechteck minus Beet.', 'Der Weg liegt auf beiden Seiten, also wird jede Länge um die doppelte Wegbreite größer.'], loesung: `A = ${a + 2 * w} \\cdot ${b + 2 * w} - ${a} \\cdot ${b} = ${A}\\text{ m}^2`, falsch: [{ wert: (a + w) * (b + w) - a * b, hinweis: 'Der Weg liegt auf beiden Seiten: Zähle die Breite zweimal dazu.' }] }); }),
+    als('zusammengesetzt', () => { const l = wahl([50, 60, 80]), b = wahl([30, 40]), h = zufall(2, 4) * 10, liter = (l * b * h) / 1000; return lg('h', { titel: 'Wasserhöhe', frage: `In ein Aquarium (innen ${l} cm lang, ${b} cm breit) werden ${liter} Liter Wasser gefüllt. Wie hoch steht das Wasser?`, soll: h, tipps: ['Rechne Liter in cm³ um: \\(1\\text{ l} = 1000\\text{ cm}^3\\).', 'Teile das Volumen durch die Grundfläche.'], loesung: `h = ${tz(liter * 1000)} : (${l} \\cdot ${b}) = ${h}\\text{ cm}` }); }),
   ],
-}, stufe, 3));
+};
+export const flaechen56 = mitArten((stufe, art) => teilAufgabe('Berechne.', art ? nimm(FLAECHE, stufe, 3, art) : ['rechteck', 'dreieck', 'zusammengesetzt'].map((x) => wahl(FLAECHE[stufe].filter((g) => g.art === x))())),
+  A(['rechteck', 'Rechteck und Würfel'], ['dreieck', 'Dreieck, Quader, Seite gesucht'], ['zusammengesetzt', 'Zusammengesetzt und Sachaufgaben']));
 
 // ---------- Winkelbeziehungen ----------
-const winkelAlt = (stufe) => {
-  const a = zufall(25, 155);
-  const t = [
-    zahlTeil({ titel: 'Nebenwinkel', frage: `Zwei Nebenwinkel: \\(\\alpha = ${a}^\\circ\\). Wie groß ist \\(\\beta\\)?`, tex: '\\beta', einheit: '^\\circ', soll: 180 - a, tipps: ['Nebenwinkel ergänzen sich zu 180°.'], loesung: `180^\\circ - ${a}^\\circ = ${180 - a}^\\circ` }),
-    zahlTeil({ titel: 'Scheitelwinkel', frage: `Zwei Geraden schneiden sich. Ein Winkel ist ${a}°. Wie groß ist sein Scheitelwinkel?`, tex: '\\gamma', einheit: '^\\circ', soll: a, tipps: ['Scheitelwinkel sind gleich groß.'], loesung: `${a}^\\circ`, falsch: [{ wert: 180 - a, hinweis: 'Das ist der Nebenwinkel – der Scheitelwinkel liegt gegenüber.' }] }),
-  ];
-  const b = zufall(30, 80), c = zufall(30, 80);
-  t.push(zahlTeil({ titel: 'Winkelsumme im Dreieck', frage: `In einem Dreieck ist \\(\\alpha = ${b}^\\circ\\) und \\(\\beta = ${c}^\\circ\\).`, tex: '\\gamma', einheit: '^\\circ', soll: 180 - b - c, tipps: ['Die Winkelsumme im Dreieck ist 180°.'], loesung: `180^\\circ - ${b}^\\circ - ${c}^\\circ = ${180 - b - c}^\\circ` }));
-  if (stufe !== 'leicht') t.push(zahlTeil({ titel: 'Stufenwinkel', frage: `Zwei parallele Geraden werden von einer dritten geschnitten. Ein Winkel ist ${a}°. Wie groß ist der Wechselwinkel?`, tex: '\\delta', einheit: '^\\circ', soll: a, tipps: ['An Parallelen sind Stufen- und Wechselwinkel gleich groß.'], loesung: `${a}^\\circ` }));
-  if (stufe === 'schwer') { const s = zufall(20, 75); t.push(zahlTeil({ titel: 'Gleichschenkliges Dreieck', frage: `In einem gleichschenkligen Dreieck ist der Winkel an der Spitze ${180 - 2 * s}°. Wie groß ist ein Basiswinkel?`, tex: '\\alpha', einheit: '^\\circ', soll: s, tipps: ['Die beiden Basiswinkel sind gleich, zusammen mit der Spitze 180°.'], loesung: `(180^\\circ - ${180 - 2 * s}^\\circ) : 2 = ${s}^\\circ` })); t.push(zahlTeil({ titel: 'Viereck', frage: `In einem Viereck sind drei Winkel 85°, 100° und ${a > 120 ? 70 : a}°. Wie groß ist der vierte?`, tex: '\\delta', einheit: '^\\circ', soll: 360 - 185 - (a > 120 ? 70 : a), tipps: ['Die Winkelsumme im Viereck ist 360°.'], loesung: `${360 - 185 - (a > 120 ? 70 : a)}^\\circ` })); }
-  return teilAufgabe('Winkel an Geraden und in Figuren.', t);
+const wi = (o) => zahlTeil({ einheit: '^\\circ', ...o });
+const NEBEN = 'Nebenwinkel ergänzen sich zu 180°.';
+// schräge Gerade: nicht zu flach und nicht fast senkrecht, damit die Felder Platz haben
+const schraeg56 = () => { let w; do w = zufall(48, 132); while (Math.abs(w - 90) < 8); return w; };
+const dreieckBild = (al, be, texte, ecken = ['A', 'B', 'C']) => zeichnung({ breite: 240, hoehe: 150 }).vieleck(dreieckWSW(6, al, be), { ecken, winkel: texte }).svg('Dreieck ABC mit beschrifteten Winkeln');
+const vierBild = (al, be, de, texte) => {
+  for (const f of [0.7, 0.55, 0.9, 1.15, 0.4]) {
+    const v = viereckWinkel(al, be, de, 6, 6 * f);
+    if (v) return zeichnung({ breite: 240, hoehe: 160 }).vieleck(v, { ecken: ['A', 'B', 'C', 'D'], winkel: texte }).svg('Viereck ABCD mit beschrifteten Winkeln');
+  }
+  return '';
 };
-
 const WINKEL = {
   leicht: [
-    als('geraden', () => { const a = zufall(25, 155); return zahlTeil({ titel: 'Nebenwinkel', frage: `Zwei Nebenwinkel: \\(\\alpha = ${a}^\\circ\\). Wie groß ist \\(\\beta\\)?`, tex: '\\beta', einheit: '^\\circ', soll: 180 - a, tipps: ['Nebenwinkel ergänzen sich zu 180°.'], loesung: `180^\\circ - ${a}^\\circ = ${180 - a}^\\circ` }); }),
-    als('geraden', () => { const a = zufall(25, 155); return zahlTeil({ titel: 'Scheitelwinkel', frage: `Zwei Geraden schneiden sich. Ein Winkel ist ${a}°. Wie groß ist sein Scheitelwinkel?`, tex: '\\gamma', einheit: '^\\circ', soll: a, tipps: ['Scheitelwinkel sind gleich groß.'], loesung: `${a}^\\circ`, falsch: [{ wert: 180 - a, hinweis: 'Das ist der Nebenwinkel – der Scheitelwinkel liegt gegenüber und ist gleich groß.' }] }); }),
-    als('dreieck', () => { const b = zufall(30, 80), c = zufall(30, 80); return zahlTeil({ titel: 'Winkelsumme im Dreieck', frage: `In einem Dreieck ist \\(\\alpha = ${b}^\\circ\\) und \\(\\beta = ${c}^\\circ\\).`, tex: '\\gamma', einheit: '^\\circ', soll: 180 - b - c, tipps: ['Die Winkelsumme im Dreieck ist 180°.'], loesung: `180^\\circ - ${b}^\\circ - ${c}^\\circ = ${180 - b - c}^\\circ` }); }),
-    als('dreieck', () => { const b = zufall(20, 70); return zahlTeil({ titel: 'Rechtwinkliges Dreieck', frage: `In einem rechtwinkligen Dreieck ist ein spitzer Winkel ${b}°. Wie groß ist der andere spitze Winkel?`, tex: '\\beta', einheit: '^\\circ', soll: 90 - b, tipps: ['Der rechte Winkel hat 90°, zusammen sind es 180°.'], loesung: `180^\\circ - 90^\\circ - ${b}^\\circ = ${90 - b}^\\circ` }); }),
-    als('vieleck', () => { const w = [zufall(70, 110), zufall(70, 110), zufall(70, 110)]; return zahlTeil({ titel: 'Viereck', frage: `In einem Viereck sind drei Winkel ${w.join('°, ')}°. Wie groß ist der vierte?`, tex: '\\delta', einheit: '^\\circ', soll: 360 - w[0] - w[1] - w[2], tipps: ['Die Winkelsumme im Viereck ist 360°.'], loesung: `360^\\circ - ${w[0] + w[1] + w[2]}^\\circ = ${360 - w[0] - w[1] - w[2]}^\\circ`, falsch: [{ wert: 180 - w[0] - w[1] - w[2], hinweis: 'Im Viereck sind es 360°, nicht 180°.' }] }); }),
+    als('geraden', () => { const a = schraeg56(), f = wahl([1, 2]), ist = feldWinkel(a, f); return wi({ titel: 'Nebenwinkel', frage: `Wie groß ist \\(\\beta\\)?${kreuzungBild(a, [{ feld: f, text: `${ist}°` }, { feld: f === 1 ? 2 : 1, text: 'β', farbe: FARBE.gruen }])}`, tex: '\\beta', soll: 180 - ist, tipps: ['Die beiden Winkel liegen nebeneinander an einer Geraden.', NEBEN], loesung: `\\beta = 180^\\circ - ${ist}^\\circ = ${180 - ist}^\\circ` }); }),
+    als('geraden', () => { const a = schraeg56(), f = wahl([1, 2]), ist = feldWinkel(a, f); return wi({ titel: 'Scheitelwinkel', frage: `Wie groß ist \\(\\gamma\\)?${kreuzungBild(a, [{ feld: f, text: `${ist}°` }, { feld: f + 2, text: 'γ', farbe: FARBE.gruen }])}`, tex: '\\gamma', soll: ist, tipps: ['Die beiden Winkel liegen sich am Schnittpunkt gegenüber.', 'Scheitelwinkel sind gleich groß.'], loesung: `\\gamma = ${ist}^\\circ`, falsch: [{ wert: 180 - ist, hinweis: 'Das wäre der Nebenwinkel. Gegenüberliegende Winkel sind gleich groß.' }] }); }),
+    als('geraden', () => { const x = zufall(20, 70); const Z = zeichnung({ breite: 240, hoehe: 120 }); Z.linie([-4, 0], [4, 0]).linie([0, 0], [0, 3]).linie([0, 0], dir(x, 3.4)).recht([0, 0], [0, 1], [-1, 0], { farbe: FARBE.grau }).bogen([0, 0], [1, 0], dir(x), { text: `${x}°`, r: 34 }).bogen([0, 0], dir(x), [0, 1], { text: 'δ', farbe: FARBE.gruen, r: 24 }); return wi({ titel: 'Drei Winkel an der Geraden', frage: `Wie groß ist \\(\\delta\\)?${Z.svg('Eine Gerade mit einem senkrechten und einem schrägen Strahl')}`, tex: '\\delta', soll: 90 - x, tipps: ['Links ist ein rechter Winkel.', 'Alle drei Winkel zusammen ergeben 180°.'], loesung: `\\delta = 180^\\circ - 90^\\circ - ${x}^\\circ = ${90 - x}^\\circ`, falsch: [{ wert: 180 - x, hinweis: 'Der rechte Winkel links gehört auch zum gestreckten Winkel.' }] }); }),
+    als('dreieck', () => { const b = zufall(35, 75), c = zufall(35, 75); return wi({ titel: 'Winkelsumme im Dreieck', frage: `Wie groß ist \\(\\gamma\\)?${dreieckBild(b, c, [`${b}°`, `${c}°`, 'γ'])}`, tex: '\\gamma', soll: 180 - b - c, tipps: ['Die Winkelsumme im Dreieck ist 180°.'], loesung: `\\gamma = 180^\\circ - ${b}^\\circ - ${c}^\\circ = ${180 - b - c}^\\circ`, falsch: [{ wert: 360 - b - c, hinweis: 'Im Dreieck sind es 180°, nicht 360°.' }] }); }),
+    als('dreieck', () => { const b = zufall(25, 65); return wi({ titel: 'Rechtwinkliges Dreieck', frage: `Wie groß ist \\(\\beta\\)?${dreieckBild(90, b, [true, 'β', `${90 - b}°`])}`, tex: '\\beta', soll: b, tipps: ['Der rechte Winkel hat 90°.', 'Die beiden spitzen Winkel ergeben zusammen 90°.'], loesung: `\\beta = 180^\\circ - 90^\\circ - ${90 - b}^\\circ = ${b}^\\circ` }); }),
+    als('dreieck', () => wi({ titel: 'Gleichseitiges Dreieck', frage: 'Alle drei Seiten eines Dreiecks sind gleich lang. Wie groß ist jeder Winkel?', tex: '\\alpha', soll: 60, tipps: ['Dann sind auch alle drei Winkel gleich groß.', 'Verteile 180° auf drei Winkel.'], loesung: '\\alpha = 180^\\circ : 3 = 60^\\circ' })),
+    als('vieleck', () => { let w; do w = [zufall(70, 115), zufall(70, 115), zufall(70, 115)]; while (360 - w[0] - w[1] - w[2] < 50 || 360 - w[0] - w[1] - w[2] > 140 || !vierBild(w[0], w[1], 360 - w[0] - w[1] - w[2], [])); const v = 360 - w[0] - w[1] - w[2]; return wi({ titel: 'Viereck', frage: `Wie groß ist \\(\\delta\\)?${vierBild(w[0], w[1], v, [`${w[0]}°`, `${w[1]}°`, `${w[2]}°`, 'δ'])}`, tex: '\\delta', soll: v, tipps: ['Die Winkelsumme im Viereck ist 360°.'], loesung: `\\delta = 360^\\circ - ${w[0]}^\\circ - ${w[1]}^\\circ - ${w[2]}^\\circ = ${v}^\\circ`, falsch: [{ wert: 180 - w[0] - w[1] - w[2], hinweis: 'Im Viereck sind es 360°, nicht 180°.' }] }); }),
+    als('vieleck', () => { const w = zufall(55, 125); return wi({ titel: 'Zwei rechte Winkel', frage: `In einem Viereck sind zwei Winkel rechte Winkel. Ein dritter Winkel ist ${w}° groß. Wie groß ist der vierte?`, tex: '\\delta', soll: 180 - w, tipps: ['Die beiden rechten Winkel sind zusammen 180°.', 'Die Winkelsumme im Viereck ist 360°.'], loesung: `\\delta = 360^\\circ - 2 \\cdot 90^\\circ - ${w}^\\circ = ${180 - w}^\\circ` }); }),
+    als('vieleck', () => { const w = wahl([[80, 'Drei Winkel sind je 80°'], [75, 'Drei Winkel sind je 75°'], [95, 'Drei Winkel sind je 95°'], [100, 'Drei Winkel sind je 100°'], [85, 'Drei Winkel sind je 85°'], [105, 'Drei Winkel sind je 105°']]); return wi({ titel: 'Drei gleiche Winkel', frage: `${w[1]} groß. Wie groß ist der vierte Winkel im Viereck?`, tex: '\\delta', soll: 360 - 3 * w[0], tipps: ['Wie groß sind die drei Winkel zusammen?', 'Ergänze auf 360°.'], loesung: `\\delta = 360^\\circ - 3 \\cdot ${w[0]}^\\circ = ${360 - 3 * w[0]}^\\circ` }); }),
   ],
   mittel: [
-    als('geraden', () => { const a = zufall(25, 155); return zahlTeil({ titel: 'Wechselwinkel', frage: `Zwei parallele Geraden werden von einer dritten geschnitten. Ein Winkel ist ${a}°. Wie groß ist der Wechselwinkel?`, tex: '\\delta', einheit: '^\\circ', soll: a, tipps: ['An Parallelen sind Stufen- und Wechselwinkel gleich groß.'], loesung: `${a}^\\circ` }); }),
-    als('geraden', () => { const a = zufall(25, 155); return zahlTeil({ titel: 'Stufen- und Nebenwinkel', frage: `Zwei parallele Geraden werden von einer dritten geschnitten. An der ersten Parallele ist ein Winkel ${a}°. Wie groß ist der Nebenwinkel seines Stufenwinkels?`, tex: '\\varepsilon', einheit: '^\\circ', soll: 180 - a, tipps: ['Stufenwinkel ist gleich groß, der Nebenwinkel ergänzt zu 180°.'], loesung: `180^\\circ - ${a}^\\circ = ${180 - a}^\\circ` }); }),
-    als('dreieck', () => { const s2 = zufall(20, 75); return zahlTeil({ titel: 'Gleichschenkliges Dreieck', frage: `In einem gleichschenkligen Dreieck ist der Winkel an der Spitze ${180 - 2 * s2}°. Wie groß ist ein Basiswinkel?`, tex: '\\alpha', einheit: '^\\circ', soll: s2, tipps: ['Die beiden Basiswinkel sind gleich, zusammen mit der Spitze 180°.'], loesung: `(180^\\circ - ${180 - 2 * s2}^\\circ) : 2 = ${s2}^\\circ` }); }),
-    als('dreieck', () => { const b = zufall(30, 70), c = zufall(30, 70); return zahlTeil({ titel: 'Außenwinkel', frage: `In einem Dreieck ist \\(\\alpha = ${b}^\\circ\\) und \\(\\beta = ${c}^\\circ\\). Wie groß ist der Außenwinkel bei \\(\\gamma\\)?`, tex: "\\gamma'", einheit: '^\\circ', soll: b + c, tipps: ['Der Außenwinkel ist Nebenwinkel von \\(\\gamma\\).', 'Er ist so groß wie die beiden nicht anliegenden Innenwinkel zusammen.'], loesung: `\\gamma = ${180 - b - c}^\\circ,\\ \\gamma' = 180^\\circ - ${180 - b - c}^\\circ = ${b + c}^\\circ` }); }),
-    als('vieleck', () => { const a = zufall(50, 80); return zahlTeil({ titel: 'Parallelogramm', frage: `In einem Parallelogramm ist ein Winkel ${a}°. Wie groß ist ein benachbarter Winkel?`, tex: '\\beta', einheit: '^\\circ', soll: 180 - a, tipps: ['Benachbarte Winkel im Parallelogramm ergänzen sich zu 180°.'], loesung: `180^\\circ - ${a}^\\circ = ${180 - a}^\\circ` }); }),
+    als('geraden', () => { const a = schraeg56(), f = wahl([1, 2, 3, 4]), ist = feldWinkel(a, f); return wi({ titel: 'Stufenwinkel', frage: `\\(g\\) und \\(h\\) sind parallel. Wie groß ist \\(\\varepsilon\\)?${parallelenBild(a, [{ an: 'g', feld: f, text: `${ist}°` }, { an: 'h', feld: f, text: 'ε', farbe: FARBE.gruen }])}`, tex: '\\varepsilon', soll: ist, tipps: ['Vergleiche die Lage der beiden Winkel an ihren Schnittpunkten.', 'Stufenwinkel an Parallelen sind gleich groß.'], loesung: `\\varepsilon = ${ist}^\\circ\\ \\text{(Stufenwinkel)}`, falsch: [{ wert: 180 - ist, hinweis: 'Beide Winkel liegen an ihrer Kreuzung an derselben Stelle. Dann sind sie gleich groß.' }] }); }),
+    als('geraden', () => { const a = schraeg56(), f = wahl([1, 2]), ist = feldWinkel(a, f); return wi({ titel: 'Wechselwinkel', frage: `\\(g\\) und \\(h\\) sind parallel. Wie groß ist \\(\\delta\\)?${parallelenBild(a, [{ an: 'h', feld: f + 2, text: `${ist}°` }, { an: 'g', feld: f, text: 'δ', farbe: FARBE.gruen }])}`, tex: '\\delta', soll: ist, tipps: ['Die Winkel liegen auf verschiedenen Seiten der schrägen Geraden.', 'Wechselwinkel an Parallelen sind gleich groß.'], loesung: `\\delta = ${ist}^\\circ\\ \\text{(Wechselwinkel)}`, falsch: [{ wert: 180 - ist, hinweis: 'Die beiden Winkel sehen gleich weit geöffnet aus. Es sind Wechselwinkel.' }] }); }),
+    als('geraden', () => { const a = schraeg56(), f = wahl([1, 2]), ist = feldWinkel(a, f); return wi({ titel: 'Zwei Schritte', frage: `\\(g\\) und \\(h\\) sind parallel. Wie groß ist \\(\\varphi\\)?${parallelenBild(a, [{ an: 'g', feld: f, text: `${ist}°` }, { an: 'h', feld: f === 1 ? 2 : 1, text: 'φ', farbe: FARBE.gruen }])}`, tex: '\\varphi', soll: 180 - ist, tipps: ['Übertrage zuerst den gegebenen Winkel als Stufenwinkel nach oben.', NEBEN], loesung: `\\text{Stufenwinkel } ${ist}^\\circ,\\ \\varphi = 180^\\circ - ${ist}^\\circ = ${180 - ist}^\\circ`, falsch: [{ wert: ist, hinweis: 'Der gesuchte Winkel ist der Nebenwinkel des Stufenwinkels.' }] }); }),
+    als('dreieck', () => { const s = zufall(35, 72); return wi({ titel: 'Gleichschenkliges Dreieck', frage: `Die Seiten \\(AC\\) und \\(BC\\) sind gleich lang. Wie groß ist \\(\\alpha\\)?${dreieckBild(s, s, ['α', 'β', `${180 - 2 * s}°`])}`, tex: '\\alpha', soll: s, tipps: ['Die beiden Basiswinkel \\(\\alpha\\) und \\(\\beta\\) sind gleich groß.', 'Verteile den Rest zu 180° gleichmäßig.'], loesung: `\\alpha = (180^\\circ - ${180 - 2 * s}^\\circ) : 2 = ${s}^\\circ`, falsch: [{ wert: 2 * s, hinweis: 'Das sind beide Basiswinkel zusammen.' }] }); }),
+    als('dreieck', () => { const s = zufall(35, 72); return wi({ titel: 'Spitze gesucht', frage: `Die Seiten \\(AC\\) und \\(BC\\) sind gleich lang. Wie groß ist \\(\\gamma\\)?${dreieckBild(s, s, [`${s}°`, '', 'γ'])}`, tex: '\\gamma', soll: 180 - 2 * s, tipps: ['Wie groß ist der zweite Basiswinkel?', 'Die Winkelsumme ist 180°.'], loesung: `\\gamma = 180^\\circ - 2 \\cdot ${s}^\\circ = ${180 - 2 * s}^\\circ`, falsch: [{ wert: 180 - s, hinweis: 'Beide Basiswinkel abziehen.' }] }); }),
+    als('dreieck', () => { const b = zufall(35, 70), c = zufall(35, 70); const [P, Q, R] = dreieckWSW(6, b, c), Z = zeichnung({ breite: 260, hoehe: 160 }); Z.vieleck([P, Q, R], { ecken: ['A', '', 'C'], winkel: [`${b}°`, '', `${180 - b - c}°`] }).linie(Q, [8.2, 0], { strich: true }).bogen(Q, [8.2, 0], R, { text: 'δ', farbe: FARBE.gruen }).text(Q, 'B', { dy: 15 }); return wi({ titel: 'Außenwinkel', frage: `Wie groß ist der Außenwinkel \\(\\delta\\)?${Z.svg('Dreieck ABC, die Seite AB ist über B hinaus verlängert')}`, tex: '\\delta', soll: 180 - c, tipps: ['Berechne zuerst den Innenwinkel bei \\(B\\).', 'Außenwinkel und Innenwinkel sind Nebenwinkel.'], loesung: `\\delta = ${b}^\\circ + ${180 - b - c}^\\circ = ${180 - c}^\\circ`, falsch: [{ wert: c, hinweis: 'Das ist der Innenwinkel bei B. Gesucht ist sein Nebenwinkel.' }] }); }),
+    als('vieleck', () => { const a = zufall(55, 80); const Z = zeichnung({ breite: 250, hoehe: 140 }), D = dir(a, 4); Z.vieleck([[0, 0], [6, 0], plus([6, 0], D), D], { ecken: ['A', 'B', 'C', 'D'], winkel: [`${a}°`, 'β'] }); return wi({ titel: 'Parallelogramm', frage: `\\(ABCD\\) ist ein Parallelogramm. Wie groß ist \\(\\beta\\)?${Z.svg('Parallelogramm ABCD')}`, tex: '\\beta', soll: 180 - a, tipps: ['Die gegenüberliegenden Seiten sind parallel.', 'Benachbarte Winkel ergänzen sich zu 180°.'], loesung: `\\beta = 180^\\circ - ${a}^\\circ = ${180 - a}^\\circ`, falsch: [{ wert: a, hinweis: 'Gleich groß sind nur gegenüberliegende Winkel.' }] }); }),
+    als('vieleck', () => { const a = zufall(55, 78); const h = 3, k = h / Math.tan((a * Math.PI) / 180); const Z = zeichnung({ breite: 250, hoehe: 140 }); Z.vieleck([[0, 0], [7, 0], [7 - k, h], [k, h]], { ecken: ['A', 'B', 'C', 'D'], winkel: [`${a}°`, '', 'γ'] }).marke([0, 0], [k, h]).marke([7, 0], [7 - k, h]); return wi({ titel: 'Gleichschenkliges Trapez', frage: `\\(ABCD\\) ist ein gleichschenkliges Trapez. Wie groß ist \\(\\gamma\\)?${Z.svg('Gleichschenkliges Trapez ABCD mit zwei gleich langen Schenkeln')}`, tex: '\\gamma', soll: 180 - a, tipps: ['Bei \\(B\\) ist der Winkel so groß wie bei \\(A\\).', 'An einem Schenkel ergänzen sich die beiden Winkel zu 180°.'], loesung: `\\beta = ${a}^\\circ,\\ \\gamma = 180^\\circ - ${a}^\\circ = ${180 - a}^\\circ` }); }),
+    als('vieleck', () => { const a = 2 * zufall(30, 55), b = zufall(95, 125); const g = (360 - a - 2 * b); return g < 30 ? wi({ titel: 'Drachenviereck', frage: `In einem Drachenviereck sind die beiden gleich großen Winkel je 100°, ein dritter Winkel ist ${a}°. Wie groß ist der vierte?`, tex: '\\delta', soll: 160 - a, tipps: ['Zwei gegenüberliegende Winkel sind gleich groß.', 'Die Winkelsumme ist 360°.'], loesung: `\\delta = 360^\\circ - 2 \\cdot 100^\\circ - ${a}^\\circ = ${160 - a}^\\circ` }) : wi({ titel: 'Drachenviereck', frage: `In einem Drachenviereck sind die beiden gleich großen Winkel je ${b}°, ein dritter Winkel ist ${a}°. Wie groß ist der vierte?`, tex: '\\delta', soll: g, tipps: ['Zwei gegenüberliegende Winkel sind gleich groß.', 'Die Winkelsumme ist 360°.'], loesung: `\\delta = 360^\\circ - 2 \\cdot ${b}^\\circ - ${a}^\\circ = ${g}^\\circ` }); }),
   ],
   schwer: [
-    als('vieleck', () => { const n = wahl([5, 6, 8]); return zahlTeil({ titel: 'Regelmäßiges Vieleck', frage: `Wie groß ist ein Innenwinkel in einem regelmäßigen ${n}-Eck?`, tex: '\\alpha', einheit: '^\\circ', soll: ((n - 2) * 180) / n, tipps: ['Winkelsumme im n-Eck: \\((n - 2) \\cdot 180^\\circ\\).', 'Dann durch die Anzahl der Ecken teilen.'], loesung: `\\frac{${n - 2} \\cdot 180^\\circ}{${n}} = ${((n - 2) * 180) / n}^\\circ` }); }),
-    als('dreieck', () => { const x = zufall(15, 35); return zahlTeil({ titel: 'Winkel mit Variable', frage: `In einem Dreieck ist \\(\\beta\\) doppelt so groß wie \\(\\alpha\\), und \\(\\gamma\\) ist ${180 - 3 * x - x}° größer als \\(\\alpha\\). Wie groß ist \\(\\alpha\\)?`, tex: '\\alpha', einheit: '^\\circ', soll: x, tipps: ['\\(\\alpha + 2\\alpha + (\\alpha + d) = 180^\\circ\\)'], loesung: `4\\alpha + ${180 - 4 * x} = 180 \\Rightarrow \\alpha = ${x}^\\circ` }); }),
-    als('geraden', () => { const d2 = wahl([20, 30, 40, 50, 60]); const x = (180 + d2) / 2; return zahlTeil({ titel: 'Nebenwinkel mit Bedingung', frage: `Zwei Geraden schneiden sich. Ein Winkel ist um ${d2}° größer als sein Nebenwinkel. Wie groß ist der größere Winkel?`, tex: '\\alpha', einheit: '^\\circ', soll: x, tipps: ['\\(\\alpha + (\\alpha - ' + d2 + '^\\circ) = 180^\\circ\\)'], loesung: `2\\alpha - ${d2}^\\circ = 180^\\circ \\Rightarrow \\alpha = ${x}^\\circ`, falsch: [{ wert: x - d2, hinweis: 'Das ist der kleinere Winkel.' }] }); }),
+    als('geraden', () => { const k = wahl([2, 3, 4, 5, 8]), x = 180 / (k + 1); return wi({ titel: 'Nebenwinkel mit Faktor', frage: `Zwei Geraden schneiden sich. Ein Winkel ist ${k === 2 ? 'doppelt' : `${k}-mal`} so groß wie sein Nebenwinkel. Wie groß ist der größere Winkel?`, tex: '\\alpha', soll: k * x, tipps: ['Nenne den kleineren Winkel \\(x\\). Wie groß ist dann der andere?', `\\(x + ${k} \\cdot x = 180^\\circ\\)`], loesung: `${k + 1} \\cdot x = 180^\\circ,\\ x = ${x}^\\circ,\\ \\alpha = ${k} \\cdot ${x}^\\circ = ${k * x}^\\circ`, falsch: [{ wert: x, hinweis: 'Das ist der kleinere Winkel.' }] }); }),
+    als('geraden', () => { const d0 = 2 * zufall(8, 40), x = 90 + d0 / 2; return wi({ titel: 'Nebenwinkel mit Unterschied', frage: `Zwei Geraden schneiden sich. Ein Winkel ist um ${d0}° größer als sein Nebenwinkel. Wie groß ist der größere Winkel?`, tex: '\\alpha', soll: x, tipps: ['Beide zusammen sind 180°.', `Ziehe die ${d0}° ab. Dann bleiben zwei gleiche Teile.`], loesung: `(180^\\circ - ${d0}^\\circ) : 2 = ${x - d0}^\\circ,\\ \\alpha = ${x - d0}^\\circ + ${d0}^\\circ = ${x}^\\circ`, falsch: [{ wert: x - d0, hinweis: 'Das ist der kleinere Winkel.' }] }); }),
+    als('geraden', () => { let a, b; do { a = zufall(40, 70); b = zufall(40, 70); } while (Math.abs(a - b) < 6); const Z = zeichnung({ breite: 250, hoehe: 180 }); const H = 4, S = [0, H], P = [-H / Math.tan((a * Math.PI) / 180), 0], Q = [H / Math.tan((b * Math.PI) / 180), 0], x0 = P[0] - 1.6, x1 = Q[0] + 1.6; Z.linie([x0, 0], [x1, 0]).linie([x0, H], [x1, H]).linie(P, S).linie(Q, S).pfeil([x0 + 0.5, 0], [1, 0]).pfeil([x0 + 0.5, H], [1, 0]).text([x1, 0], 'g', { dx: 12, farbe: FARBE.grau }).text([x1, H], 'h', { dx: 12, farbe: FARBE.grau }).bogen(P, [x1, 0], S, { text: `${a}°` }).bogen(Q, S, [x0, 0], { text: `${b}°` }).bogen(S, P, Q, { text: 'γ', farbe: FARBE.gruen }); return wi({ titel: 'Winkel zwischen Parallelen', frage: `\\(g\\) und \\(h\\) sind parallel. Wie groß ist \\(\\gamma\\)?${Z.svg('Zwischen zwei Parallelen g und h liegt ein Dreieck mit der Spitze auf h')}`, tex: '\\gamma', soll: 180 - a - b, tipps: ['Die Gerade \\(g\\) und die beiden schrägen Strecken bilden ein Dreieck.', 'Winkelsumme im Dreieck: 180°.'], loesung: `\\gamma = 180^\\circ - ${a}^\\circ - ${b}^\\circ = ${180 - a - b}^\\circ` }); }),
+    als('dreieck', () => { let x, e; do { x = zufall(20, 40); e = 180 - 4 * x; } while (e < 10); return wi({ titel: 'Winkel mit Variable', frage: `In einem Dreieck ist \\(\\beta\\) doppelt so groß wie \\(\\alpha\\). \\(\\gamma\\) ist um ${e}° größer als \\(\\alpha\\). Wie groß ist \\(\\alpha\\)?`, tex: '\\alpha', soll: x, tipps: ['Drücke alle drei Winkel durch \\(\\alpha\\) aus.', `\\(\\alpha + 2\\alpha + (\\alpha + ${e}^\\circ) = 180^\\circ\\)`], loesung: `4\\alpha + ${e}^\\circ = 180^\\circ,\\ \\alpha = ${x}^\\circ` }); }),
+    als('dreieck', () => { const s = zufall(40, 70); const [P, Q, R] = dreieckWSW(6, s, s), Z = zeichnung({ breite: 260, hoehe: 160 }); Z.vieleck([P, Q, R], { ecken: ['A', '', 'C'], winkel: ['', '', 'γ'] }).linie(Q, [8.2, 0], { strich: true }).bogen(Q, [8.2, 0], R, { text: `${180 - s}°`, farbe: FARBE.gruen }).text(Q, 'B', { dy: 15 }).marke(P, R).marke(Q, R); return wi({ titel: 'Vom Außenwinkel zur Spitze', frage: `Die Seiten \\(AC\\) und \\(BC\\) sind gleich lang. Wie groß ist \\(\\gamma\\)?${Z.svg('Gleichschenkliges Dreieck ABC mit Außenwinkel bei B')}`, tex: '\\gamma', soll: 180 - 2 * s, tipps: ['Berechne zuerst den Innenwinkel bei \\(B\\).', 'Wie groß ist dann der Winkel bei \\(A\\)?'], loesung: `\\beta = 180^\\circ - ${180 - s}^\\circ = ${s}^\\circ = \\alpha,\\ \\gamma = 180^\\circ - 2 \\cdot ${s}^\\circ = ${180 - 2 * s}^\\circ` }); }),
+    als('dreieck', () => { const k = wahl([[1, 2, 3], [2, 3, 4], [3, 4, 5], [1, 1, 2], [1, 4, 5], [2, 3, 5]]), x = 180 / (k[0] + k[1] + k[2]); return wi({ titel: 'Verhältnis der Winkel', frage: `Die Winkel eines Dreiecks verhalten sich wie ${k.join(' : ')}. Wie groß ist der größte Winkel?`, tex: '\\gamma', soll: k[2] * x, tipps: [`Teile 180° in ${k[0] + k[1] + k[2]} gleiche Teile.`, `Der größte Winkel besteht aus ${k[2]} Teilen.`], loesung: `180^\\circ : ${k[0] + k[1] + k[2]} = ${x}^\\circ,\\ \\gamma = ${k[2]} \\cdot ${x}^\\circ = ${k[2] * x}^\\circ` }); }),
+    als('vieleck', () => { const n = wahl([5, 6, 8, 9, 10, 12]), P = Array.from({ length: n }, (_, i) => dir(-90 - 180 / n + (i * 360) / n, 3)); const Z = zeichnung({ breite: 170, hoehe: 150 }); Z.vieleck(P, { winkel: ['α'], r: 20 }); return wi({ titel: 'Regelmäßiges Vieleck', frage: `Wie groß ist ein Innenwinkel im regelmäßigen ${n}-Eck?${Z.svg(`Regelmäßiges ${n}-Eck, ein Innenwinkel ist markiert`)}`, tex: '\\alpha', soll: ((n - 2) * 180) / n, tipps: [`Von einer Ecke aus lässt sich das ${n}-Eck in ${n - 2} Dreiecke zerlegen.`, 'Teile die Winkelsumme durch die Anzahl der Ecken.'], loesung: `\\alpha = \\frac{${n - 2} \\cdot 180^\\circ}{${n}} = ${((n - 2) * 180) / n}^\\circ` }); }),
+    als('vieleck', () => { const n = wahl([7, 8, 9, 10, 11, 12, 15]); return zahlTeil({ titel: 'Ecken gesucht', frage: `Die Innenwinkel eines Vielecks ergeben zusammen ${(n - 2) * 180}°. Wie viele Ecken hat es?`, tex: 'n', soll: n, tipps: ['Jedes Dreieck der Zerlegung liefert 180°.', 'Ein n-Eck lässt sich in n − 2 Dreiecke zerlegen.'], loesung: `${(n - 2) * 180} : 180 = ${n - 2},\\ n = ${n - 2} + 2 = ${n}`, falsch: [{ wert: n - 2, hinweis: 'Das ist die Anzahl der Dreiecke. Das Vieleck hat zwei Ecken mehr.' }] }); }),
+    als('vieleck', () => { const n = wahl([5, 6, 8, 9, 10, 12, 18]), w = ((n - 2) * 180) / n; return zahlTeil({ titel: 'Vom Innenwinkel zum Vieleck', frage: `In einem regelmäßigen Vieleck ist jeder Innenwinkel ${w}° groß. Wie viele Ecken hat es?`, tex: 'n', soll: n, tipps: ['Wie groß ist der Außenwinkel an jeder Ecke?', 'Alle Außenwinkel zusammen ergeben 360°.'], loesung: `180^\\circ - ${w}^\\circ = ${180 - w}^\\circ,\\ n = 360^\\circ : ${180 - w}^\\circ = ${n}` }); }),
   ],
 };
-export const winkelbeziehungen = mitArten((stufe, art) => (art ? teilAufgabe('Bestimme die gesuchten Winkel.', nimm(WINKEL, stufe, 3, art)) : winkelAlt(stufe)), A(['geraden', 'Winkel an Geraden'], ['dreieck', 'Winkel im Dreieck'], ['vieleck', 'Winkel in Vierecken und Vielecken']));
+const WINKEL_ARTEN = ['geraden', 'dreieck', 'vieleck'];
+export const winkelbeziehungen = mitArten((stufe, art) => teilAufgabe('Bestimme die gesuchten Größen.', art ? nimm(WINKEL, stufe, 3, art) : WINKEL_ARTEN.map((x) => wahl(WINKEL[stufe].filter((g) => g.art === x))())),
+  A(['geraden', 'Winkel an Geraden'], ['dreieck', 'Winkel im Dreieck'], ['vieleck', 'Winkel in Vierecken und Vielecken']));
 
 // ---------- Vierecke ----------
-const viereckeAlt = (stufe) => {
-  const g = zufall(3, 12), h = zufall(2, 9), a = zufall(4, 12), c = zufall(2, a - 1), e = zufall(3, 10), f = zufall(3, 10);
-  const t = [
-    (() => { const [frage, soll, tipp] = wahl([
-      ['Welches Viereck hat vier gleich lange Seiten, aber nicht unbedingt rechte Winkel?', 'raute', 'Beim Rechteck sind nur gegenüberliegende Seiten gleich lang.'],
-      ['Welches Viereck hat vier rechte Winkel, aber nicht unbedingt gleich lange Seiten?', 'rechteck', 'Das Quadrat hat zusätzlich gleich lange Seiten.'],
-      ['Welches Viereck hat genau ein Paar paralleler Seiten?', 'trapez', 'Beim Parallelogramm sind beide Paare parallel.'],
-      ['Bei welchem Viereck stehen die Diagonalen senkrecht aufeinander und eine halbiert die andere – aber die Seiten sind nicht alle gleich lang?', 'drachen', 'Zwei Paare benachbarter gleich langer Seiten.'],
-      ['Welches Viereck hat zwei Paare paralleler Seiten, aber keine rechten Winkel und nicht alle Seiten gleich lang?', 'parallelogramm', 'Rechteck und Raute sind Sonderfälle davon.'],
-    ]); return auswahlTeil({ titel: 'Eigenschaften', frage, optionen: mischen([{ id: 'raute', text: 'Raute' }, { id: 'rechteck', text: 'Rechteck' }, { id: 'drachen', text: 'Drachenviereck' }, { id: 'trapez', text: 'Trapez' }, { id: 'parallelogramm', text: 'Parallelogramm' }]), soll, tipps: [tipp], loesung: { raute: 'Raute', rechteck: 'Rechteck', trapez: 'Trapez', drachen: 'Drachenviereck', parallelogramm: 'Parallelogramm' }[soll] }); })(),
-    zahlTeil({ titel: 'Parallelogramm', frage: `Ein Parallelogramm hat die Grundseite ${g} cm und die Höhe ${h} cm.`, tex: 'A', einheit: '\\text{ cm}^2', soll: g * h, tipps: ['\\(A = g \\cdot h\\) – nicht die schräge Seite nehmen.'], loesung: `${g} \\cdot ${h} = ${g * h}\\text{ cm}^2` }),
-  ];
-  if (stufe !== 'leicht') t.push(zahlTeil({ titel: 'Trapez', frage: `Ein Trapez hat die parallelen Seiten ${a} cm und ${c} cm und die Höhe ${h} cm.`, tex: 'A', einheit: '\\text{ cm}^2', soll: ((a + c) / 2) * h, tol: 0.006, tipps: ['\\(A = \\frac{a + c}{2} \\cdot h\\)'], loesung: `\\frac{${a} + ${c}}{2} \\cdot ${h} = ${d(((a + c) / 2) * h)}\\text{ cm}^2` }));
-  if (stufe === 'schwer') { t.push(zahlTeil({ titel: 'Drachenviereck', frage: `Ein Drachenviereck hat die Diagonalen ${e} cm und ${f} cm.`, tex: 'A', einheit: '\\text{ cm}^2', soll: (e * f) / 2, tol: 0.006, tipps: ['\\(A = \\frac{e \\cdot f}{2}\\)'], loesung: `\\frac{${e} \\cdot ${f}}{2} = ${d((e * f) / 2)}\\text{ cm}^2` })); t.push(auswahlTeil({ titel: 'Haus der Vierecke', frage: 'Welche Aussage stimmt?', optionen: mischen([{ id: 'a', text: 'Jedes Quadrat ist ein Rechteck.' }, { id: 'b', text: 'Jedes Rechteck ist ein Quadrat.' }, { id: 'c', text: 'Jede Raute ist ein Quadrat.' }, { id: 'd', text: 'Jedes Trapez ist ein Parallelogramm.' }]), soll: 'a', tipps: ['Das Quadrat hat alle Eigenschaften der anderen Vierecke.'], loesung: 'Jedes Quadrat ist ein Rechteck.' })); }
-  return teilAufgabe('Vierecke: Eigenschaften und Flächen.', t);
-};
-
-const VIER_EIG = [
-  ['Welches Viereck hat vier gleich lange Seiten, aber nicht unbedingt rechte Winkel?', 'raute', 'Beim Rechteck sind nur gegenüberliegende Seiten gleich lang.'],
-  ['Welches Viereck hat vier rechte Winkel, aber nicht unbedingt gleich lange Seiten?', 'rechteck', 'Das Quadrat hat zusätzlich gleich lange Seiten.'],
-  ['Welches Viereck hat genau ein Paar paralleler Seiten?', 'trapez', 'Beim Parallelogramm sind beide Paare parallel.'],
-  ['Bei welchem Viereck stehen die Diagonalen senkrecht aufeinander und eine halbiert die andere – aber die Seiten sind nicht alle gleich lang?', 'drachen', 'Zwei Paare benachbarter gleich langer Seiten.'],
-  ['Welches Viereck hat zwei Paare paralleler Seiten, aber keine rechten Winkel und nicht alle Seiten gleich lang?', 'parallelogramm', 'Rechteck und Raute sind Sonderfälle davon.'],
-  ['Welches Viereck hat vier gleich lange Seiten und vier rechte Winkel?', 'quadrat', 'Es ist Rechteck und Raute zugleich.'],
-  ['Bei welchem Viereck sind die Diagonalen gleich lang und halbieren sich, stehen aber nicht senkrecht aufeinander?', 'rechteck', 'Beim Quadrat stünden sie zusätzlich senkrecht.'],
-];
 const VNAMEN = { raute: 'Raute', rechteck: 'Rechteck', trapez: 'Trapez', drachen: 'Drachenviereck', parallelogramm: 'Parallelogramm', quadrat: 'Quadrat' };
-const eigTeil = () => { const [frage, soll, tipp] = wahl(VIER_EIG); return auswahlTeil({ titel: 'Eigenschaften', frage, optionen: mischen(Object.entries(VNAMEN).map(([id, text]) => ({ id, text }))), soll, tipps: [tipp], loesung: VNAMEN[soll] }); };
+const VFORM = {
+  quadrat: [[0, 0], [4, 0], [4, 4], [0, 4]], rechteck: [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], raute: [[0, 0], [4, 0], [6.3, 3.27], [2.3, 3.27]],
+  parallelogramm: [[0, 0], [6, 0], [7.6, 3], [1.6, 3]], trapez: [[0, 0], [7, 0], [5, 3], [1, 3]], drachen: [[2.5, 0], [5, 3.6], [2.5, 5.2], [0, 3.6]],
+};
+const nameOptionen = () => mischen(Object.entries(VNAMEN).map(([id, text]) => ({ id, text })));
+// Bild eines Vierecks (gedreht), gleiche Strichzahl = gleich lange Seiten
+function formBild(id) {
+  const w = (wahl([0, 12, 25, -18, 40]) * Math.PI) / 180, P = VFORM[id].map(([x, y]) => [x * Math.cos(w) - y * Math.sin(w), x * Math.sin(w) + y * Math.cos(w)]);
+  const Z = zeichnung({ breite: 190, hoehe: 140 });
+  Z.poly(P);
+  const gleich = { quadrat: [1, 1, 1, 1], raute: [1, 1, 1, 1], rechteck: [1, 2, 1, 2], parallelogramm: [1, 2, 1, 2], trapez: [0, 0, 0, 0], drachen: [1, 2, 2, 1] }[id];
+  gleich.forEach((n, i) => n && Z.marke(P[i], P[(i + 1) % 4], n));
+  if (id === 'quadrat' || id === 'rechteck') P.forEach((p, i) => Z.recht(p, P[(i + 1) % 4], P[(i + 3) % 4], { s: 10 }));
+  if (id === 'trapez') { const d = minus(P[1], P[0]); Z.pfeil(mitte(P[0], P[1]), d).pfeil(mitte(P[3], P[2]), d); }
+  return Z.svg('Skizze eines Vierecks. Gleich viele Striche bedeuten gleich lange Seiten.');
+}
+const VIER_EIG = [
+  ['Welches Viereck hat vier gleich lange Seiten, aber nicht unbedingt rechte Winkel?', 'raute', 'Beim Rechteck sind nur die gegenüberliegenden Seiten gleich lang.'],
+  ['Welches Viereck hat vier rechte Winkel, aber nicht unbedingt vier gleich lange Seiten?', 'rechteck', 'Das Quadrat hat zusätzlich gleich lange Seiten.'],
+  ['Welches Viereck hat genau ein Paar paralleler Seiten?', 'trapez', 'Beim Parallelogramm sind beide Paare parallel.'],
+  ['Bei welchem Viereck stehen die Diagonalen senkrecht aufeinander und nur eine wird von der anderen halbiert?', 'drachen', 'Es hat zwei Paare gleich langer Nachbarseiten.'],
+  ['Welches Viereck hat zwei Paare paralleler Seiten, aber weder rechte Winkel noch vier gleich lange Seiten?', 'parallelogramm', 'Rechteck und Raute sind Sonderfälle davon.'],
+  ['Welches Viereck hat vier gleich lange Seiten und vier rechte Winkel?', 'quadrat', 'Es ist Rechteck und Raute zugleich.'],
+  ['Bei welchem Viereck sind die Diagonalen gleich lang und halbieren sich, stehen aber nicht unbedingt senkrecht aufeinander?', 'rechteck', 'Beim Quadrat stehen sie zusätzlich senkrecht.'],
+  ['Bei welchem Viereck halbieren sich die Diagonalen und stehen senkrecht aufeinander, sind aber nicht unbedingt gleich lang?', 'raute', 'Alle vier Seiten sind gleich lang.'],
+];
+const eigTeil = () => { const [frage, soll, tipp] = wahl(VIER_EIG); return auswahlTeil({ titel: 'Eigenschaften', frage, optionen: nameOptionen(), soll, tipps: [tipp], loesung: VNAMEN[soll] }); };
+const bildTeil = () => { const id = wahl(Object.keys(VFORM)); return auswahlTeil({ titel: 'Viereck benennen', frage: `Wie heißt dieses Viereck? Wähle den genauesten Namen.${formBild(id)}`, optionen: nameOptionen(), soll: id, tipps: ['Achte auf die Striche (gleich lange Seiten), auf rechte Winkel und auf parallele Seiten.'], loesung: VNAMEN[id] }); };
+const aussageTeil = (liste) => () => { const [txt, soll, warum] = wahl(liste); return auswahlTeil({ titel: 'Haus der Vierecke', frage: `Stimmt die Aussage? ${txt}`, optionen: JN, soll, tipps: ['Ein Sonderfall erfüllt alle Eigenschaften des allgemeineren Vierecks.', 'Suche ein Gegenbeispiel.'], loesung: `${soll}: ${warum}` }); };
+const AUSSAGEN = [
+  ['Jedes Quadrat ist ein Rechteck.', 'ja', 'Es hat vier rechte Winkel.'], ['Jedes Rechteck ist ein Quadrat.', 'nein', 'Die Seiten können verschieden lang sein.'],
+  ['Jede Raute ist ein Parallelogramm.', 'ja', 'Gegenüberliegende Seiten sind parallel.'], ['Jedes Trapez ist ein Parallelogramm.', 'nein', 'Beim Trapez muss nur ein Seitenpaar parallel sein.'],
+  ['Jedes Parallelogramm ist ein Trapez.', 'ja', 'Es hat mindestens ein Paar paralleler Seiten.'], ['Jedes Drachenviereck ist eine Raute.', 'nein', 'Es müssen nicht alle vier Seiten gleich lang sein.'],
+];
+const AUSSAGEN_SCHWER = [
+  ['Jede Raute ist ein Drachenviereck.', 'ja', 'Sie hat zwei Paare gleich langer Nachbarseiten.'], ['Ein Rechteck mit senkrechten Diagonalen ist ein Quadrat.', 'ja', 'Senkrechte Diagonalen machen alle Seiten gleich lang.'],
+  ['Ein Viereck mit gleich langen Diagonalen ist immer ein Rechteck.', 'nein', 'Ein gleichschenkliges Trapez hat auch gleich lange Diagonalen.'], ['Ein Viereck mit senkrechten Diagonalen ist immer eine Raute.', 'nein', 'Auch das Drachenviereck hat senkrechte Diagonalen.'],
+  ['Ein Parallelogramm mit einem rechten Winkel ist ein Rechteck.', 'ja', 'Dann sind alle vier Winkel rechte Winkel.'], ['Ein Viereck mit vier gleich langen Seiten ist immer ein Quadrat.', 'nein', 'Es kann auch eine Raute ohne rechte Winkel sein.'],
+  ['Ein Drachenviereck, das zugleich ein Parallelogramm ist, ist eine Raute.', 'ja', 'Dann sind alle vier Seiten gleich lang.'],
+];
+const achsenTeil = () => { const [name, n, warum] = wahl([['ein Quadrat', 4, 'beide Diagonalen und beide Mittellinien'], ['ein Rechteck (kein Quadrat)', 2, 'die beiden Mittellinien'], ['eine Raute (kein Quadrat)', 2, 'die beiden Diagonalen'], ['ein Drachenviereck (keine Raute)', 1, 'eine Diagonale'], ['ein gleichschenkliges Trapez (kein Rechteck)', 1, 'die Gerade durch die Mittelpunkte der parallelen Seiten'], ['ein Parallelogramm (kein Rechteck, keine Raute)', 0, 'keine, es ist nur punktsymmetrisch']]); return zahlTeil({ titel: 'Symmetrieachsen', frage: `Wie viele Symmetrieachsen hat ${name}?`, tex: '\\text{Anzahl}', soll: n, tipps: ['Prüfe die Diagonalen und die Mittellinien: Passt beim Falten alles aufeinander?'], loesung: `${n}\\ \\text{(${warum})}` }); };
+
+const diagBild = (e, f, drachen, te, tf) => {
+  const y = drachen ? f * 0.68 : f / 2, Z = zeichnung({ breite: 190, hoehe: 160 }), L = [0, y], R = [e, y], U = [e / 2, 0], O = [e / 2, f];
+  Z.poly([U, R, O, L]).linie(L, R, { strich: true, farbe: FARBE.rot }).linie(U, O, { strich: true, farbe: FARBE.gruen }).recht([e / 2, y], R, O, { s: 9, farbe: FARBE.grau });
+  Z.text([e * 0.25, y], te, { dy: 13, farbe: FARBE.rot }).text([e / 2, y * 0.45], tf, { dx: 8, anker: 'start', farbe: FARBE.gruen });
+  return Z.svg(`${drachen ? 'Drachenviereck' : 'Raute'} mit den beiden Diagonalen`);
+};
+const paraMasse = () => { const h = zufall(3, 6); return [zufall(5, 10), h, h + zufall(1, 2)]; };
 const VIERECK = {
   leicht: [
-    als('eigenschaften', eigTeil), als('eigenschaften', eigTeil),
-    als('eigenschaften', () => { const [txt, soll] = wahl([['Jedes Quadrat ist ein Rechteck.', 'ja'], ['Jedes Rechteck ist ein Quadrat.', 'nein'], ['Jede Raute ist ein Parallelogramm.', 'ja'], ['Jedes Trapez ist ein Parallelogramm.', 'nein'], ['Jedes Parallelogramm ist ein Trapez.', 'ja'], ['Jeder Drachen ist eine Raute.', 'nein']]); return auswahlTeil({ titel: 'Haus der Vierecke', frage: `Stimmt die Aussage? ${txt}`, optionen: JN, soll, tipps: ['Ein Sonderfall erfüllt alle Eigenschaften des allgemeineren Vierecks.'], loesung: soll === 'ja' ? 'ja, es ist ein Sonderfall davon' : 'nein, nicht immer' }); }),
-    als('flaeche', () => { const g = zufall(3, 12), h = zufall(2, 9); return zahlTeil({ titel: 'Parallelogramm', frage: `Ein Parallelogramm hat die Grundseite ${g} cm und die Höhe ${h} cm.`, tex: 'A', einheit: '\\text{ cm}^2', soll: g * h, tipps: ['\\(A = g \\cdot h\\) – nicht die schräge Seite nehmen.'], loesung: `${g} \\cdot ${h} = ${g * h}\\text{ cm}^2` }); }),
-    als('flaeche', () => { const a = zufall(3, 12), b = zufall(2, 9); return zahlTeil({ titel: 'Rechteck – Umfang', frage: `Ein Rechteck ist ${a} cm lang und ${b} cm breit. Berechne den Umfang.`, tex: 'u', einheit: '\\text{ cm}', soll: 2 * (a + b), tipps: ['\\(u = 2a + 2b\\)'], loesung: `2 \\cdot ${a} + 2 \\cdot ${b} = ${2 * (a + b)}\\text{ cm}` }); }),
-    als('rueckwaerts', () => { const g = zufall(3, 12), h = zufall(2, 9); return zahlTeil({ titel: 'Höhe gesucht', frage: `Ein Parallelogramm hat den Flächeninhalt ${g * h} cm² und die Grundseite ${g} cm. Wie lang ist die Höhe?`, tex: 'h', einheit: '\\text{ cm}', soll: h, tipps: ['\\(h = A : g\\)'], loesung: `${g * h} : ${g} = ${h}\\text{ cm}` }); }),
-    als('rueckwaerts', () => { const a = zufall(3, 12), b = zufall(2, 9); return zahlTeil({ titel: 'Seite gesucht', frage: `Ein Rechteck hat den Umfang ${2 * (a + b)} cm und die Länge ${a} cm. Wie breit ist es?`, tex: 'b', einheit: '\\text{ cm}', soll: b, tipps: ['Halber Umfang = Länge + Breite.'], loesung: `${a + b} - ${a} = ${b}\\text{ cm}` }); }),
+    als('eigenschaften', bildTeil), als('eigenschaften', bildTeil), als('eigenschaften', aussageTeil(AUSSAGEN.slice(0, 4))),
+    als('flaeche', () => { const [g, h, b] = paraMasse(); return fl({ titel: 'Parallelogramm', frage: `Berechne den Flächeninhalt.${paraBild(g, h, b, `${g} cm`, `${h} cm`, `${b} cm`)}`, soll: g * h, tipps: ['Du brauchst die Grundseite und die Höhe, die senkrecht dazu steht.', '\\(A = g \\cdot h\\)'], loesung: `A = ${g} \\cdot ${h} = ${g * h}\\text{ cm}^2`, falsch: [{ wert: g * b, hinweis: 'Nicht die schräge Seite, sondern die Höhe.' }] }); }),
+    als('flaeche', () => { const [g, h, b] = paraMasse(); return lg('u', { titel: 'Umfang', frage: `Berechne den Umfang des Parallelogramms.${paraBild(g, h, b, `${g} cm`, `${h} cm`, `${b} cm`)}`, soll: 2 * (g + b), tipps: ['Gegenüberliegende Seiten sind gleich lang.', 'Die Höhe gehört nicht zum Rand.'], loesung: `u = 2 \\cdot ${g} + 2 \\cdot ${b} = ${2 * (g + b)}\\text{ cm}`, falsch: [{ wert: 2 * (g + h), hinweis: 'Die Höhe ist keine Seite. Nimm die schräge Seite.' }] }); }),
+    als('flaeche', () => { const e = 2 * zufall(3, 6), f = zufall(4, 9); return fl({ titel: 'Raute', frage: `Berechne den Flächeninhalt der Raute.${diagBild(e, f, false, `e = ${e} cm`, `f = ${f} cm`)}`, soll: (e * f) / 2, tipps: ['Die Raute füllt genau die Hälfte des Rechtecks mit den Seiten e und f.', '\\(A = \\frac{e \\cdot f}{2}\\)'], loesung: `A = \\frac{${e} \\cdot ${f}}{2} = ${(e * f) / 2}\\text{ cm}^2`, falsch: [{ wert: e * f, hinweis: 'Noch durch 2 teilen.' }] }); }),
+    als('rueckwaerts', () => { const [g, h, b] = paraMasse(); return lg('h', { titel: 'Höhe gesucht', frage: `Das Parallelogramm hat den Flächeninhalt ${g * h} cm². Wie lang ist die Höhe?${paraBild(g, h, b, `${g} cm`, 'h = ?')}`, soll: h, tipps: ['\\(A = g \\cdot h\\)', 'Teile den Flächeninhalt durch die Grundseite.'], loesung: `h = ${g * h} : ${g} = ${h}\\text{ cm}` }); }),
+    als('rueckwaerts', () => { const a = zufall(5, 12), b = zufall(2, 9); return lg('b', { titel: 'Seite gesucht', frage: `Ein Rechteck hat den Umfang ${2 * (a + b)} cm und ist ${a} cm lang. Wie breit ist es?`, soll: b, tipps: ['Der halbe Umfang ist Länge plus Breite.'], loesung: `b = ${a + b} - ${a} = ${b}\\text{ cm}`, falsch: [{ wert: 2 * (a + b) - a, hinweis: 'Halbiere zuerst den Umfang.' }] }); }),
+    als('rueckwaerts', () => { const a = zufall(3, 15); return lg('a', { titel: 'Rautenseite', frage: `Eine Raute hat den Umfang ${4 * a} cm. Wie lang ist eine Seite?`, soll: a, tipps: ['Alle vier Seiten sind gleich lang.'], loesung: `a = ${4 * a} : 4 = ${a}\\text{ cm}` }); }),
   ],
   mittel: [
-    als('flaeche', () => { const a = zufall(4, 12), c = zufall(2, a - 1), h = zufall(2, 9); return zahlTeil({ titel: 'Trapez', frage: `Ein Trapez hat die parallelen Seiten ${a} cm und ${c} cm und die Höhe ${h} cm.`, tex: 'A', einheit: '\\text{ cm}^2', soll: ((a + c) / 2) * h, tol: 0.006, tipps: ['\\(A = \\frac{a + c}{2} \\cdot h\\)'], loesung: `\\frac{${a} + ${c}}{2} \\cdot ${h} = ${d(((a + c) / 2) * h)}\\text{ cm}^2` }); }),
-    als('flaeche', () => { const e = zufall(3, 10), f = zufall(3, 10); return zahlTeil({ titel: 'Raute', frage: `Eine Raute hat die Diagonalen ${e} cm und ${f} cm.`, tex: 'A', einheit: '\\text{ cm}^2', soll: (e * f) / 2, tol: 0.006, tipps: ['\\(A = \\frac{e \\cdot f}{2}\\)'], loesung: `\\frac{${e} \\cdot ${f}}{2} = ${d((e * f) / 2)}\\text{ cm}^2` }); }),
-    als('rueckwaerts', () => { const a = zufall(5, 12), c = zufall(2, a - 1), h = zufall(2, 8); const A0 = ((a + c) / 2) * h; return zahlTeil({ titel: 'Trapezhöhe', frage: `Ein Trapez hat den Flächeninhalt ${d(A0).replace('{,}', ',')} cm² und die parallelen Seiten ${a} cm und ${c} cm. Wie hoch ist es?`, tex: 'h', einheit: '\\text{ cm}', soll: h, tipps: ['\\(h = A : \\frac{a + c}{2}\\)'], loesung: `${d(A0)} : ${d((a + c) / 2)} = ${h}\\text{ cm}` }); }),
-    als('eigenschaften', eigTeil),
+    als('eigenschaften', eigTeil), als('eigenschaften', eigTeil), als('eigenschaften', achsenTeil), als('eigenschaften', aussageTeil(AUSSAGEN)),
+    als('flaeche', () => { let a, c, h; do { c = zufall(3, 7); a = c + zufall(2, 6); h = zufall(3, 6); } while (((a + c) * h) % 2); return fl({ titel: 'Trapez', frage: `Berechne den Flächeninhalt.${trapBild(a, c, h, `${a} cm`, `${c} cm`, `${h} cm`)}`, soll: ((a + c) * h) / 2, tipps: ['Addiere zuerst die beiden parallelen Seiten.', '\\(A = \\frac{a + c}{2} \\cdot h\\)'], loesung: `A = \\frac{${a} + ${c}}{2} \\cdot ${h} = ${((a + c) * h) / 2}\\text{ cm}^2`, falsch: [{ wert: (a + c) * h, hinweis: 'Noch durch 2 teilen.' }, { wert: a * h, hinweis: 'Auch die zweite parallele Seite zählt.' }] }); }),
+    als('flaeche', () => { const e = 2 * zufall(3, 6), f = zufall(5, 10); return fl({ titel: 'Drachenviereck', frage: `Berechne den Flächeninhalt.${diagBild(e, f, true, `${e} cm`, `${f} cm`)}`, soll: (e * f) / 2, tipps: ['Die beiden Diagonalen stehen senkrecht aufeinander.', '\\(A = \\frac{e \\cdot f}{2}\\)'], loesung: `A = \\frac{${e} \\cdot ${f}}{2} = ${(e * f) / 2}\\text{ cm}^2`, falsch: [{ wert: e * f, hinweis: 'Noch durch 2 teilen.' }] }); }),
+    als('flaeche', () => { const g = zufall(12, 25) / 10, h = zufall(4, 9); return fl({ titel: 'Einheiten beachten', frage: `Ein Parallelogramm hat die Grundseite ${dt(g)} dm und die zugehörige Höhe ${h} cm. Berechne den Flächeninhalt in cm².`, soll: Math.round(g * 10) * h, tipps: ['Rechne zuerst dm in cm um.'], loesung: `A = ${Math.round(g * 10)} \\cdot ${h} = ${Math.round(g * 10) * h}\\text{ cm}^2`, falsch: [{ wert: g * h, hinweis: 'Erst beide Längen in cm angeben.' }] }); }),
+    als('rueckwaerts', () => { let a, c, h; do { c = zufall(3, 7); a = c + zufall(2, 6); h = zufall(3, 6); } while ((a + c) % 2); const A0 = ((a + c) / 2) * h; return lg('h', { titel: 'Trapezhöhe', frage: `Das Trapez hat den Flächeninhalt ${A0} cm². Wie hoch ist es?${trapBild(a, c, h, `${a} cm`, `${c} cm`, 'h = ?')}`, soll: h, tipps: ['Berechne zuerst die Mittellinie.', '\\(h = A : \\frac{a + c}{2}\\)'], loesung: `h = ${A0} : ${(a + c) / 2} = ${h}\\text{ cm}` }); }),
+    als('rueckwaerts', () => { const e = 2 * zufall(2, 6), f = zufall(4, 12); return lg('f', { titel: 'Diagonale gesucht', frage: `Eine Raute hat den Flächeninhalt ${(e * f) / 2} cm². Eine Diagonale ist ${e} cm lang. Wie lang ist die andere?`, soll: f, tipps: ['Verdopple zuerst den Flächeninhalt.', '\\(f = 2 \\cdot A : e\\)'], loesung: `f = ${e * f} : ${e} = ${f}\\text{ cm}`, falsch: [{ wert: f / 2, hinweis: 'Zuerst die Fläche verdoppeln.' }] }); }),
+    als('rueckwaerts', () => { const g = zufall(5, 12), b = zufall(3, 9); return lg('b', { titel: 'Schräge Seite', frage: `Ein Parallelogramm hat den Umfang ${2 * (g + b)} cm. Eine Seite ist ${g} cm lang. Wie lang ist die Nachbarseite?`, soll: b, tipps: ['Zwei Nachbarseiten sind zusammen der halbe Umfang.'], loesung: `b = ${g + b} - ${g} = ${b}\\text{ cm}` }); }),
   ],
   schwer: [
-    als('flaeche', () => { const e = zufall(3, 10), f = zufall(3, 10); return zahlTeil({ titel: 'Drachenviereck', frage: `Ein Drachenviereck hat die Diagonalen ${e} cm und ${f} cm.`, tex: 'A', einheit: '\\text{ cm}^2', soll: (e * f) / 2, tol: 0.006, tipps: ['\\(A = \\frac{e \\cdot f}{2}\\)'], loesung: `\\frac{${e} \\cdot ${f}}{2} = ${d((e * f) / 2)}\\text{ cm}^2` }); }),
-    als('flaeche', () => { const a = zufall(6, 12), b = zufall(4, 8), c = zufall(2, a - 2); return zahlTeil({ titel: 'Zusammengesetzt', frage: `Ein Grundstück besteht aus einem Rechteck (${a} m × ${b} m) und einem daran anschließenden Dreieck mit Grundseite ${b} m und Höhe ${c} m.`, tex: 'A', einheit: '\\text{ m}^2', soll: a * b + (b * c) / 2, tol: 0.006, tipps: ['Teilflächen einzeln berechnen und addieren.'], loesung: `${a * b} + ${d((b * c) / 2)} = ${d(a * b + (b * c) / 2)}\\text{ m}^2` }); }),
-    als('rueckwaerts', () => { const e = zufall(4, 12), f = zufall(4, 12); return zahlTeil({ titel: 'Diagonale gesucht', frage: `Eine Raute hat den Flächeninhalt ${d((e * f) / 2).replace('{,}', ',')} cm², eine Diagonale ist ${e} cm lang. Wie lang ist die andere?`, tex: 'f', einheit: '\\text{ cm}', soll: f, tipps: ['\\(f = 2A : e\\)'], loesung: `2 \\cdot ${d((e * f) / 2)} : ${e} = ${f}\\text{ cm}` }); }),
+    als('eigenschaften', aussageTeil(AUSSAGEN_SCHWER)), als('eigenschaften', aussageTeil(AUSSAGEN_SCHWER)), als('eigenschaften', aussageTeil(AUSSAGEN_SCHWER)), als('eigenschaften', eigTeil),
+    als('flaeche', () => { const a = zufall(6, 12), b = 2 * zufall(2, 4), c = zufall(2, 5); const Z = zeichnung({ breite: 250, hoehe: 130 }); Z.poly([[0, 0], [a, 0], [a + c, b / 2], [a, b], [0, b]]).linie([a, 0], [a, b], { strich: true }).linie([a, b / 2], [a + c, b / 2], { strich: true, farbe: FARBE.rot }).recht([a, b / 2], [a + c, b / 2], [a, b], { s: 9 }).text([a / 2, 0], `${a} m`, { dy: 14 }).text([0, b / 2], `${b} m`, { dx: -8, anker: 'end' }).text([a + c / 2, b / 2], `${c} m`, { dy: 13, farbe: FARBE.rot }); return zahlTeil({ titel: 'Grundstück', frage: `Wie groß ist das Grundstück?${Z.svg('Rechteck mit angesetztem Dreieck')}`, tex: 'A', einheit: '\\text{ m}^2', soll: a * b + (b * c) / 2, tipps: ['Zerlege in ein Rechteck und ein Dreieck.', 'Die Grundseite des Dreiecks ist die rechte Rechteckseite.'], loesung: `A = ${a} \\cdot ${b} + \\frac{${b} \\cdot ${c}}{2} = ${a * b + (b * c) / 2}\\text{ m}^2`, falsch: [{ wert: a * b + b * c, hinweis: 'Beim Dreieck noch durch 2 teilen.' }] }); }),
+    als('flaeche', () => { const e = 2 * zufall(3, 5), f = 2 * zufall(4, 7); return fl({ titel: 'Drachen aus Leisten', frage: `Für einen Lenkdrachen werden zwei Leisten von ${e * 10} cm und ${f * 10} cm Länge über Kreuz befestigt und an den Enden mit Stoff bespannt. Wie viele cm² Stoff liegen in der Fläche?`, soll: (e * f * 100) / 2, tipps: ['Die Leisten sind die Diagonalen eines Drachenvierecks.'], loesung: `A = \\frac{${e * 10} \\cdot ${f * 10}}{2} = ${(e * f * 100) / 2}\\text{ cm}^2`, falsch: [{ wert: e * f * 100, hinweis: 'Die Fläche ist nur halb so groß wie das Rechteck.' }] }); }),
+    als('flaeche', () => { const g = zufall(8, 14), h = zufall(5, 8), w = zufall(2, 3); return zahlTeil({ titel: 'Wiese mit Weg', frage: `Eine Wiese hat die Form eines Parallelogramms (Grundseite ${g} m, Höhe ${h} m). Quer hindurch führt ein Weg, der ebenfalls ein Parallelogramm ist (Grundseite ${w} m, Höhe ${h} m). Wie groß ist die Rasenfläche ohne Weg?`, tex: 'A', einheit: '\\text{ m}^2', soll: (g - w) * h, tipps: ['Berechne Wiese und Weg einzeln.', 'Ziehe den Weg ab.'], loesung: `A = ${g} \\cdot ${h} - ${w} \\cdot ${h} = ${(g - w) * h}\\text{ m}^2` }); }),
+    als('rueckwaerts', () => { let a, c, h; do { c = zufall(3, 7); a = c + zufall(2, 6); h = 2 * zufall(2, 4); } while (((a + c) * h) % 2); const A0 = ((a + c) * h) / 2; return lg('c', { titel: 'Parallele Seite gesucht', frage: `Ein Trapez hat den Flächeninhalt ${A0} cm², die Höhe ${h} cm und eine parallele Seite a = ${a} cm. Wie lang ist die andere parallele Seite c?`, soll: c, tipps: ['Bestimme zuerst \\(a + c\\).', '\\(a + c = 2 \\cdot A : h\\)'], loesung: `a + c = ${2 * A0} : ${h} = ${a + c},\\ c = ${a + c} - ${a} = ${c}\\text{ cm}`, falsch: [{ wert: a + c, hinweis: 'Das ist a + c. Ziehe a noch ab.' }] }); }),
+    als('rueckwaerts', () => { let g, h, h2, b; do { g = 2 * zufall(3, 8); h = zufall(3, 9); h2 = zufall(3, 9); b = (g * h) / h2; } while (!Number.isInteger(b) || b === g || h > b || h2 > g); return lg('b', { titel: 'Zwei Höhen', frage: `In einem Parallelogramm gehört zur Seite a = ${g} cm die Höhe ${h} cm. Zur Nachbarseite b gehört die Höhe ${h2} cm. Wie lang ist b?`, soll: b, tipps: ['Berechne den Flächeninhalt mit der Seite a.', 'Derselbe Flächeninhalt ist auch b mal der zweiten Höhe.'], loesung: `A = ${g} \\cdot ${h} = ${g * h},\\ b = ${g * h} : ${h2} = ${b}\\text{ cm}` }); }),
+    als('rueckwaerts', () => { const s = zufall(3, 9), k = zufall(2, 4); return lg('a', { titel: 'Gleiche Fläche', frage: `Ein Rechteck ist ${s * k * k} cm lang und ${s} cm breit. Wie lang ist die Seite eines Quadrats mit demselben Flächeninhalt?`, soll: s * k, tipps: ['Berechne den Flächeninhalt des Rechtecks.', 'Welche Zahl mal sich selbst ergibt diesen Wert?'], loesung: `A = ${s * s * k * k},\\ a = ${s * k}\\text{ cm}` }); }),
   ],
 };
-export const vierecke = mitArten((stufe, art) => (art ? teilAufgabe(art === 'eigenschaften' ? 'Vierecke und ihre Eigenschaften.' : 'Berechne.', nimm(VIERECK, stufe, art === 'eigenschaften' ? 3 : 3, art)) : viereckeAlt(stufe)), A(['eigenschaften', 'Eigenschaften und Haus der Vierecke'], ['flaeche', 'Flächeninhalt und Umfang'], ['rueckwaerts', 'Seiten und Höhen rückwärts']));
+export const vierecke = mitArten((stufe, art) => teilAufgabe(art === 'eigenschaften' ? 'Vierecke und ihre Eigenschaften.' : art ? 'Berechne.' : 'Vierecke: Eigenschaften, Flächen und Seiten.', art ? nimm(VIERECK, stufe, 3, art) : ['eigenschaften', 'flaeche', 'rueckwaerts'].map((x) => wahl(VIERECK[stufe].filter((g) => g.art === x))())),
+  A(['eigenschaften', 'Eigenschaften und Haus der Vierecke'], ['flaeche', 'Flächeninhalt und Umfang'], ['rueckwaerts', 'Seiten und Höhen rückwärts']));
 
 // ---------- Kenngrößen ----------
+// Kenngrößen: Datenreihen mit passenden Mittelwerten würfeln
+const kgSumme = (l) => l.reduce((a, b) => a + b, 0);
+const kgSort = (l) => [...l].sort((a, b) => a - b);
+const kgMedian = (l) => { const s = kgSort(l), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const kgModi = (l) => { const c = {}; l.forEach((v) => { c[v] = (c[v] || 0) + 1; }); const m = Math.max(...Object.values(c)); return Object.keys(c).filter((k) => c[k] === m).map(Number); };
+const kgReihe = (n, a, b, ok) => { let w; do w = Array.from({ length: n }, () => zufall(a, b)); while (!ok(w)); return w; };
+const kgListe = (l) => `\\(${l.join(';\\ ')}\\)`;
+const KG_KONTEXT = [
+  ['Punkte beim Vokabeltest', 1, 15], ['Minuten für den Schulweg', 5, 25], ['Sprungweiten in dm', 24, 40], ['gelesene Seiten pro Tag', 3, 30], ['Körbe beim Basketball', 0, 12],
+];
+const kgMittel = (daten, komma) => { const m = kgSumme(daten) / daten.length; const glatt = Math.abs(m * 100 - Math.round(m * 100)) < 1e-9; return zahlTeil({ titel: 'Mittelwert', frage: `Daten: ${kgListe(daten)}. Berechne den Mittelwert${komma ? '. Runde auf zwei Nachkommastellen, falls nötig' : ''}.`, tex: '\\bar{x}', soll: m, runden: !glatt, tipps: ['Alle Werte addieren, dann durch die Anzahl teilen.', `Die Summe ist \\(${kgSumme(daten)}\\).`], loesung: `\\bar{x} = \\frac{${kgSumme(daten)}}{${daten.length}} ${glatt ? '=' : '\\approx'} ${dezTex(m, 2)}` }); };
+const kgMed = (daten) => zahlTeil({ titel: 'Median', frage: `Daten: ${kgListe(daten)}. Bestimme den Median.`, tex: '\\tilde{x}', soll: kgMedian(daten), tipps: ['Sortiere zuerst die Werte.', daten.length % 2 ? 'Der Median ist der Wert genau in der Mitte.' : 'Nimm den Mittelwert der beiden mittleren Werte.'], loesung: `\\text{sortiert: } ${kgSort(daten).join(';\\ ')} \\Rightarrow \\tilde{x} = ${dezTex(kgMedian(daten), 2)}`, falsch: [{ wert: daten.length % 2 ? daten[(daten.length - 1) / 2] : (daten[daten.length / 2 - 1] + daten[daten.length / 2]) / 2, hinweis: 'Erst sortieren, dann die Mitte suchen.' }].filter((f) => Math.abs(f.wert - kgMedian(daten)) > 0.01) });
+const kgSpann = (daten) => zahlTeil({ titel: 'Spannweite', frage: `Daten: ${kgListe(daten)}. Wie groß ist die Spannweite?`, tex: 'w', soll: Math.max(...daten) - Math.min(...daten), tipps: ['Spannweite = größter Wert minus kleinster Wert.'], loesung: `w = ${Math.max(...daten)} - ${Math.min(...daten)} = ${Math.max(...daten) - Math.min(...daten)}` });
+const kgModal = (daten) => zahlTeil({ titel: 'Modalwert', frage: `Daten: ${kgListe(daten)}. Wie heißt der Modalwert?`, tex: '\\text{Modalwert}', soll: kgModi(daten)[0], tipps: ['Der Modalwert ist der Wert, der am häufigsten vorkommt.'], loesung: `\\text{Modalwert} = ${kgModi(daten)[0]}` });
+
 const kenngroessenAlt = (stufe) => {
-  const n = stufe === 'leicht' ? 5 : stufe === 'mittel' ? 7 : 8;
-  const daten = Array.from({ length: n }, () => zufall(1, 12) * (stufe === 'schwer' ? 1 : 1));
-  if (stufe === 'schwer') daten[0] = daten[1];
-  const s = [...daten].sort((x, y) => x - y), sum = daten.reduce((x, y) => x + y, 0);
-  const med = n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2;
-  const t = [
-    zahlTeil({ titel: 'Mittelwert', frage: `Daten: \\(${daten.join(';\\ ')}\\)`, tex: '\\bar{x}', soll: sum / n, runden: !Number.isInteger(sum / n), tipps: ['Alle Werte addieren, durch die Anzahl teilen.'], loesung: `\\frac{${sum}}{${n}} ${Number.isInteger(sum / n) ? '=' : '\\approx'} ${dezTex(sum / n, 2)}` }),
-    zahlTeil({ titel: 'Spannweite', frage: `Daten: \\(${daten.join(';\\ ')}\\)`, tex: 'w', soll: s[n - 1] - s[0], tipps: ['Größter minus kleinster Wert.'], loesung: `${s[n - 1]} - ${s[0]} = ${s[n - 1] - s[0]}` }),
-  ];
-  if (stufe !== 'leicht') t.push(zahlTeil({ titel: 'Median', frage: `Daten: \\(${daten.join(';\\ ')}\\)`, tex: '\\tilde{x}', soll: med, tipps: ['Sortieren, dann den mittleren Wert (bzw. Mittelwert der beiden mittleren).'], loesung: `\\text{sortiert: } ${s.join(';\\ ')} \\Rightarrow ${dezTex(med, 2)}` }));
-  if (stufe === 'schwer') { const cnt = {}; daten.forEach((v) => { cnt[v] = (cnt[v] || 0) + 1; }); const mx = Math.max(...Object.values(cnt)); const mod = Object.keys(cnt).filter((k) => cnt[k] === mx).map(Number); if (mod.length === 1) t.push(zahlTeil({ titel: 'Modalwert', frage: `Daten: \\(${daten.join(';\\ ')}\\)`, tex: '\\text{Modalwert}', soll: mod[0], tipps: ['Der Wert, der am häufigsten vorkommt.'], loesung: `${mod[0]}` })); }
-  return teilAufgabe('Kenngrößen einer Datenreihe.', t);
+  const [was, a, b] = wahl(KG_KONTEXT);
+  if (stufe === 'leicht') {
+    const d = kgReihe(5, a, b, (w) => kgSumme(w) % 5 === 0 && new Set(w).size > 2);
+    return teilAufgabe(`Kenngrößen: ${was}.`, [kgSpann(d), kgMed(d), kgMittel(d)]);
+  }
+  if (stufe === 'mittel') {
+    const d = kgReihe(7, a, b, (w) => kgModi(w).length === 1 && new Set(w).size < 7 && kgMedian(w) !== w[3]);
+    return teilAufgabe(`Kenngrößen: ${was}.`, [kgMittel(d, true), kgSpann(d), kgMed(d), kgModal(d)]);
+  }
+  // Häufigkeitstabelle
+  const noten = [1, 2, 3, 4, 5, 6];
+  const h = kgReihe(6, 1, 8, (w) => { const l = noten.flatMap((v, i) => Array(w[i]).fill(v)); return kgModi(l).length === 1 && l.length % 2 === 0; });
+  const l = noten.flatMap((v, i) => Array(h[i]).fill(v)), n = l.length, s = kgSumme(l), m = s / n;
+  const tab = `Notenspiegel einer Klassenarbeit (Note: Anzahl): ${noten.map((v, i) => `${v}: ${h[i]}-mal`).join(', ')}.`;
+  return teilAufgabe(tab, [
+    zahlTeil({ titel: 'Anzahl', frage: 'Wie viele Arbeiten wurden geschrieben?', tex: 'n', soll: n, tipps: ['Addiere alle Anzahlen.'], loesung: `n = ${h.join(' + ')} = ${n}`, falsch: [{ wert: 6, hinweis: 'Gesucht ist die Zahl der Arbeiten, nicht die Zahl der Noten.' }] }),
+    zahlTeil({ titel: 'Notendurchschnitt', frage: 'Berechne den Notendurchschnitt. Runde auf zwei Nachkommastellen.', tex: '\\bar{x}', soll: m, runden: true, tipps: ['Jede Note so oft zählen, wie sie vorkommt.', 'Note mal Anzahl rechnen, alles addieren, durch \\(n\\) teilen.'], loesung: `\\bar{x} = \\frac{${noten.map((v, i) => `${v} \\cdot ${h[i]}`).join(' + ')}}{${n}} = \\frac{${s}}{${n}} ${Math.abs(m * 100 - Math.round(m * 100)) < 1e-9 ? '=' : '\\approx'} ${dezTex(m, 2)}`, falsch: [{ wert: 3.5, hinweis: 'Du hast nur die Noten gemittelt. Jede Note zählt so oft, wie sie vorkommt.' }].filter((f) => Math.abs(f.wert - m) > 0.01) }),
+    zahlTeil({ titel: 'Median', frage: 'Welche Note ist der Median?', tex: '\\tilde{x}', soll: kgMedian(l), tipps: ['Stell dir alle Noten sortiert in einer Reihe vor.', `Gesucht ist der Mittelwert aus der ${n / 2}. und der ${n / 2 + 1}. Note.`], loesung: `${n / 2}.\\text{ und }${n / 2 + 1}.\\text{ Wert: } \\tilde{x} = ${dezTex(kgMedian(l), 1)}` }),
+    zahlTeil({ titel: 'Modalwert', frage: 'Welche Note ist der Modalwert?', tex: '\\text{Modalwert}', soll: kgModi(l)[0], tipps: ['Welche Note kommt am häufigsten vor?'], loesung: `\\text{Modalwert} = ${kgModi(l)[0]}`, falsch: [{ wert: Math.max(...h), hinweis: 'Das ist die größte Anzahl. Gefragt ist die zugehörige Note.' }].filter((f) => f.wert !== kgModi(l)[0]) }),
+  ]);
 };
 
+const KG_NAMEN = ['Mia', 'Yusuf', 'Lena', 'Tom', 'Sara', 'Luis'];
 const KENN = {
   leicht: [
-    als('rueckwaerts', () => { const n = 4, m = zufall(4, 9); const w = Array.from({ length: n - 1 }, () => zufall(1, 12)); const x = m * n - w.reduce((a, b) => a + b, 0); if (x < 0 || x > 20) return KENN.leicht[0](); return zahlTeil({ titel: 'Fehlender Wert', frage: `Vier Werte haben den Mittelwert ${m}. Drei davon sind ${w.join(', ')}. Wie heißt der vierte?`, tex: 'x', soll: x, tipps: ['Summe aller Werte = Mittelwert · Anzahl.', `\\(${m} \\cdot ${n} = ${m * n}\\)`], loesung: `${m * n} - ${w.reduce((a, b) => a + b, 0)} = ${x}` }); }),
-    als('ausreisser', () => { const basis = Array.from({ length: 5 }, () => zufall(4, 9)); const aus = zufall(30, 60); const daten = mischen([...basis, aus]); const s = [...daten].sort((a, b) => a - b); return zahlTeil({ titel: 'Ausreißer', frage: `Daten: \\(${daten.join(';\\ ')}\\). Welcher Wert ist ein Ausreißer?`, tex: 'x', soll: aus, tipps: ['Ein Ausreißer liegt weit weg von allen anderen Werten.'], loesung: `${aus}` + ` – die übrigen liegen zwischen ${s[0]} und ${s[4]}` }); }),
+    als('rueckwaerts', () => { const m = zufall(4, 9), w = kgReihe(3, 1, 12, (l) => 4 * m - kgSumme(l) >= 0 && 4 * m - kgSumme(l) <= 15), x = 4 * m - kgSumme(w); return zahlTeil({ titel: 'Fehlender Wert', frage: `Vier Zahlen haben den Mittelwert ${m}. Drei davon sind ${w.join(', ')}. Wie heißt die vierte?`, tex: 'x', soll: x, tipps: ['Summe aller Werte = Mittelwert · Anzahl.', `\\(${m} \\cdot 4 = ${4 * m}\\)`], loesung: `x = ${4 * m} - (${w.join(' + ')}) = ${x}`, falsch: x === m ? [] : [{ wert: m, hinweis: 'Die vierte Zahl muss nicht gleich dem Mittelwert sein. Rechne über die Summe.' }] }); }),
+    als('rueckwaerts', () => { const n = zufall(4, 9), m = zufall(3, 12); return zahlTeil({ titel: 'Summe', frage: `${n} Zahlen haben den Mittelwert ${m}. Wie groß ist ihre Summe?`, tex: 's', soll: n * m, tipps: ['Mittelwert = Summe : Anzahl. Kehre die Rechnung um.'], loesung: `s = ${m} \\cdot ${n} = ${n * m}` }); }),
+    als('rueckwaerts', () => { const n = zufall(4, 9), m = zufall(3, 12); return zahlTeil({ titel: 'Anzahl', frage: `Die Summe mehrerer Werte ist ${n * m}, ihr Mittelwert ist ${m}. Wie viele Werte sind es?`, tex: 'n', soll: n, tipps: ['Anzahl = Summe : Mittelwert.'], loesung: `n = ${n * m} : ${m} = ${n}` }); }),
+    als('ausreisser', () => { const basis = Array.from({ length: 5 }, () => zufall(4, 9)); const aus = zufall(30, 60); const daten = mischen([...basis, aus]); return zahlTeil({ titel: 'Ausreißer finden', frage: `Daten: ${kgListe(daten)}. Welcher Wert ist ein Ausreißer?`, tex: 'x', soll: aus, tipps: ['Ein Ausreißer liegt weit weg von allen anderen Werten.'], loesung: `x = ${aus}\\text{, die übrigen liegen zwischen }${Math.min(...basis)}\\text{ und }${Math.max(...basis)}` }); }),
+    als('ausreisser', () => { const basis = Array.from({ length: 5 }, () => zufall(21, 29)); const aus = zufall(1, 4); const daten = mischen([...basis, aus]); return zahlTeil({ titel: 'Ausreißer nach unten', frage: `So viele Minuten hat ${wahl(KG_NAMEN)} an sechs Tagen für die Hausaufgaben gebraucht: ${kgListe(daten)}. Welcher Wert passt nicht zu den anderen?`, tex: 'x', soll: aus, tipps: ['Auch ein sehr kleiner Wert kann ein Ausreißer sein.'], loesung: `x = ${aus}` }); }),
+    als('ausreisser', () => { const d = kgReihe(4, 5, 9, (l) => kgSumme(l) % 4 === 0), aus = d[0] + 5 * zufall(4, 8); const m1 = kgSumme([...d, aus]) / 5; return zahlTeil({ titel: 'Ohne den Ausreißer', frage: `Daten: ${kgListe([...d, aus])}. Berechne den Mittelwert ohne den Ausreißer ${aus}.`, tex: '\\bar{x}', soll: kgSumme(d) / 4, tipps: ['Lass den Ausreißer weg und teile durch die neue Anzahl.'], loesung: `\\bar{x} = \\frac{${d.join(' + ')}}{4} = ${dezTex(kgSumme(d) / 4, 2)}`, falsch: [{ wert: m1, hinweis: 'Das ist der Mittelwert mit Ausreißer.' }] }); }),
   ],
   mittel: [
-    als('rueckwaerts', () => { const n = 5, m = zufall(5, 12); const w = Array.from({ length: n - 1 }, () => zufall(2, 18)); const x = m * n - w.reduce((a, b) => a + b, 0); if (x < 0 || x > 25) return KENN.mittel[0](); return zahlTeil({ titel: 'Fehlender Wert', frage: `Fünf Spieler erzielen im Schnitt ${m} Punkte. Vier haben ${w.join(', ')} Punkte. Wie viele Punkte hat der fünfte?`, tex: 'x', soll: x, tipps: ['Gesamtpunktzahl = Mittelwert · Anzahl.'], loesung: `${m * n} - ${w.reduce((a, b) => a + b, 0)} = ${x}` }); }),
-    als('ausreisser', () => { const basis = Array.from({ length: 6 }, () => zufall(10, 20)); const aus = zufall(70, 99); const daten = [...basis, aus]; const s = [...daten].sort((a, b) => a - b); const mo = daten.reduce((a, b) => a + b, 0) / 7, mo2 = basis.reduce((a, b) => a + b, 0) / 6; const med = s[3], med2 = [...basis].sort((a, b) => a - b); const md2 = (med2[2] + med2[3]) / 2; const sm = Math.abs(mo - mo2) > Math.abs(med - md2) ? 'mittel' : 'median'; return auswahlTeil({ titel: 'Wirkung eines Ausreißers', frage: `Daten: \\(${daten.join(';\\ ')}\\). Welcher Kennwert ändert sich stärker, wenn man den Ausreißer ${aus} weglässt?`, optionen: [{ id: 'mittel', text: 'der Mittelwert' }, { id: 'median', text: 'der Median' }], soll: sm, tipps: ['Der Mittelwert nutzt alle Zahlenwerte, der Median nur die Reihenfolge.'], loesung: `Mittelwert: \\(${dezTex(mo, 2)} \\to ${dezTex(mo2, 2)}\\), Median: \\(${dezTex(med, 2)} \\to ${dezTex(md2, 2)}\\) – der ${sm === 'mittel' ? 'Mittelwert' : 'Median'} ändert sich stärker.` }); }),
+    als('rueckwaerts', () => { const m = zufall(8, 14), w = kgReihe(4, 4, 18, (l) => 5 * m - kgSumme(l) >= 0 && 5 * m - kgSumme(l) <= 20), x = 5 * m - kgSumme(w); return zahlTeil({ titel: 'Fehlender Wert', frage: `Fünf Spielerinnen erzielen im Schnitt ${m} Punkte. Vier haben ${w.join(', ')} Punkte. Wie viele Punkte hat die fünfte?`, tex: 'x', soll: x, tipps: ['Gesamtpunktzahl = Mittelwert · Anzahl.', `Ziehe die vier bekannten Werte von \\(${5 * m}\\) ab.`], loesung: `x = ${5 * m} - (${w.join(' + ')}) = ${x}` }); }),
+    als('rueckwaerts', () => { const m = zufall(2, 3), noten = kgReihe(4, 1, 5, (l) => 5 * m - kgSumme(l) >= 1 && 5 * m - kgSumme(l) <= 6), x = 5 * m - kgSumme(noten); return zahlTeil({ titel: 'Notenwunsch', frage: `${wahl(KG_NAMEN)} hat die Noten ${noten.join(', ')}. Welche Note braucht es in der fünften Arbeit für den Durchschnitt ${m},0?`, tex: 'x', soll: x, tipps: ['Welche Notensumme ergibt bei fünf Arbeiten diesen Durchschnitt?'], loesung: `x = ${m} \\cdot 5 - ${kgSumme(noten)} = ${x}` }); }),
+    als('rueckwaerts', () => { const n = 6, m = zufall(12, 20), d = wahl([6, 12, 18]); return zahlTeil({ titel: 'Ein Wert ändert sich', frage: `${n} Werte haben den Mittelwert ${m}. Einer der Werte wird um ${d} vergrößert. Wie groß ist der neue Mittelwert?`, tex: '\\bar{x}', soll: m + d / n, tipps: ['Um wie viel wächst die Summe?', `Die Erhöhung verteilt sich auf alle ${n} Werte.`], loesung: `\\bar{x} = ${m} + ${d} : ${n} = ${m + d / n}`, falsch: [{ wert: m + d, hinweis: 'Nur ein Wert wächst. Die Erhöhung wird auf alle Werte verteilt.' }] }); }),
+    als('ausreisser', () => { const basis = Array.from({ length: 6 }, () => zufall(10, 20)); const aus = zufall(70, 99); const daten = mischen([...basis, aus]); return auswahlTeil({ titel: 'Wirkung eines Ausreißers', frage: `Daten: ${kgListe(daten)}. Welcher Kennwert ändert sich stärker, wenn man den Ausreißer ${aus} weglässt?`, optionen: [{ id: 'mittel', text: 'der Mittelwert' }, { id: 'median', text: 'der Median' }], soll: 'mittel', tipps: ['Der Mittelwert nutzt alle Zahlenwerte, der Median nur die Reihenfolge.'], loesung: `Mittelwert: \\(${dezTex(kgSumme(daten) / 7, 2)} \\to ${dezTex(kgSumme(basis) / 6, 2)}\\), Median: \\(${dezTex(kgMedian(daten), 2)} \\to ${dezTex(kgMedian(basis), 2)}\\). Der Mittelwert ändert sich stärker.` }); }),
+    als('ausreisser', () => { const basis = Array.from({ length: 6 }, () => zufall(11, 19)), aus = zufall(80, 99), daten = mischen([...basis, aus]); return zahlTeil({ titel: 'Robuster Kennwert', frage: `Daten: ${kgListe(daten)}. Ein Wert ist ein Ausreißer. Bestimme den Median aller sieben Werte.`, tex: '\\tilde{x}', soll: kgMedian(daten), tipps: ['Sortiere. Der Ausreißer steht am Ende.', 'Der Median ist der 4. Wert.'], loesung: `\\text{sortiert: } ${kgSort(daten).join(';\\ ')} \\Rightarrow \\tilde{x} = ${kgMedian(daten)}` }); }),
+    als('ausreisser', () => { const [szene, soll] = wahl([['Fünf Freunde vergleichen ihr Taschengeld. Vier bekommen etwa 20 Euro, einer 200 Euro. Welcher Kennwert beschreibt die Gruppe besser?', 'median'], ['In einer Straße stehen vier Häuser mit 6 m Höhe und ein Turm mit 60 m. Welcher Kennwert beschreibt eine typische Höhe besser?', 'median'], ['Sechs Kinder brauchen 11 bis 13 Minuten zur Schule, eines braucht 75 Minuten. Welcher Kennwert zeigt die typische Zeit besser?', 'median']]); return auswahlTeil({ titel: 'Passender Kennwert', frage: szene, optionen: [{ id: 'mittel', text: 'der Mittelwert' }, { id: 'median', text: 'der Median' }], soll, tipps: ['Welcher Kennwert wird von einem einzelnen sehr großen Wert kaum verändert?'], loesung: 'Der Median, weil der Ausreißer den Mittelwert stark nach oben zieht.' }); }),
   ],
   schwer: [
-    als('rueckwaerts', () => { const n = zufall(5, 8), m = zufall(6, 10), neu2 = m + wahl([1, 2]); const x = neu2 * (n + 1) - m * n; return zahlTeil({ titel: 'Neuer Mittelwert', frage: `${n} Kinder sind im Schnitt ${m} Jahre alt. Ein weiteres Kind kommt dazu, jetzt liegt der Schnitt bei ${neu2} Jahren. Wie alt ist das neue Kind?`, tex: 'x', einheit: '\\text{ Jahre}', soll: x, tipps: ['Altersumme vorher und nachher berechnen.', `\\(${neu2} \\cdot ${n + 1} - ${m} \\cdot ${n}\\)`], loesung: `${neu2 * (n + 1)} - ${m * n} = ${x}\\text{ Jahre}` }); }),
+    als('rueckwaerts', () => { const n = zufall(5, 8), m = zufall(9, 12), neu2 = m + wahl([1, 2]), x = neu2 * (n + 1) - m * n; return zahlTeil({ titel: 'Neuer Mittelwert', frage: `${n} Kinder sind im Schnitt ${m} Jahre alt. Ein weiteres Kind kommt dazu, jetzt liegt der Schnitt bei ${neu2} Jahren. Wie alt ist das neue Kind?`, tex: 'x', einheit: '\\text{ Jahre}', soll: x, tipps: ['Berechne die Alterssumme vorher und nachher.', `\\(${neu2} \\cdot ${n + 1} - ${m} \\cdot ${n}\\)`], loesung: `x = ${neu2 * (n + 1)} - ${m * n} = ${x}`, falsch: [{ wert: neu2, hinweis: 'Ein Kind mit genau diesem Alter würde den Schnitt nicht so weit heben.' }] }); }),
+    als('rueckwaerts', () => { const a = zufall(10, 15), b = zufall(10, 15), ma = zufall(8, 12), mb = ma + 5, m = (a * ma + b * mb) / (a + b); return zahlTeil({ titel: 'Zwei Gruppen', frage: `Gruppe A (${a} Kinder) erreicht im Schnitt ${ma} Punkte, Gruppe B (${b} Kinder) im Schnitt ${mb} Punkte. Wie groß ist der Mittelwert aller Kinder? Runde auf zwei Nachkommastellen, falls nötig.`, tex: '\\bar{x}', soll: m, runden: true, tipps: ['Berechne die Punktesumme jeder Gruppe.', 'Teile die Gesamtsumme durch die Zahl aller Kinder.'], loesung: `\\bar{x} = \\frac{${a} \\cdot ${ma} + ${b} \\cdot ${mb}}{${a + b}} ${Math.abs(m * 100 - Math.round(m * 100)) < 1e-9 ? '=' : '\\approx'} ${dezTex(m, 2)}`, falsch: a === b ? [] : [{ wert: (ma + mb) / 2, hinweis: 'Die Gruppen sind verschieden groß. Gewichte die Mittelwerte mit der Anzahl.' }] }); }),
+    als('rueckwaerts', () => { const med = zufall(8, 14), d = [...kgReihe(2, 2, med - 1, () => true), ...kgReihe(2, med + 1, med + 9, () => true)]; const m = zufall(med - 1, med + 2), y = 5 * m - kgSumme(d); if (y < 0 || y > 40) return KENN.schwer[2](); return zahlTeil({ titel: 'Mittelwert und fünfter Wert', frage: `Zu den Werten ${kgListe(mischen(d))} kommt ein fünfter. Danach ist der Mittelwert ${m}. Wie heißt der fünfte Wert?`, tex: 'x', soll: y, tipps: ['Wie groß muss die Summe aller fünf Werte sein?'], loesung: `x = 5 \\cdot ${m} - ${kgSumme(d)} = ${y}` }); }),
+    als('ausreisser', () => { const d = kgReihe(5, 12, 18, (l) => kgSumme(l) % 5 === 0), aus = zufall(60, 90), m0 = kgSumme(d) / 5, m1 = (kgSumme(d) + aus) / 6; return felderTeil({ titel: 'Ausreißer und Kennwerte', frage: `Daten: ${kgListe(mischen([...d, aus]))}. Um wie viel wird der Mittelwert kleiner, wenn man den Ausreißer ${aus} streicht? Und um wie viel der Median? Runde auf zwei Nachkommastellen, falls nötig.`, felder: [{ label: '\\text{Mittelwert:}', soll: +(m1 - m0).toFixed(2) }, { label: '\\text{Median:}', soll: kgMedian([...d, aus]) - kgMedian(d) }], tol: 0.006, tipps: ['Berechne beide Kennwerte mit und ohne Ausreißer.'], loesung: `Mittelwert: \\(${dezTex(m1, 2)} - ${dezTex(m0, 2)} \\approx ${dezTex(m1 - m0, 2)}\\), Median: \\(${dezTex(kgMedian([...d, aus]), 2)} - ${dezTex(kgMedian(d), 2)} = ${dezTex(kgMedian([...d, aus]) - kgMedian(d), 2)}\\)` }); }),
+    als('ausreisser', () => { const d = kgReihe(4, 30, 40, (l) => kgSumme(l) % 4 === 0), m0 = kgSumme(d) / 4, m = m0 - zufall(5, 7), y = 5 * m - kgSumme(d); return zahlTeil({ titel: 'Ausreißer gesucht', frage: `Vier Messwerte sind ${d.join(', ')}. Ein fünfter Wert ist ein Ausreißer und drückt den Mittelwert auf ${m}. Wie heißt er?`, tex: 'x', soll: y, tipps: ['Gesamtsumme = Mittelwert · 5.'], loesung: `x = 5 \\cdot ${m} - ${kgSumme(d)} = ${y}` }); }),
   ],
 };
 export const kenngroessen = mitArten((stufe, art) => (art && art !== 'berechnen' ? teilAufgabe(art === 'ausreisser' ? 'Ausreißer erkennen und beurteilen.' : 'Rückwärts mit dem Mittelwert rechnen.', nimm(KENN, stufe, 3, art)) : kenngroessenAlt(stufe)), A(['berechnen', 'Kenngrößen berechnen'], ['rueckwaerts', 'Fehlende Werte zum Mittelwert'], ['ausreisser', 'Ausreißer']));

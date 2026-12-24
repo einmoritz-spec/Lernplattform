@@ -1,7 +1,7 @@
 // Klassenarbeit Gleichungen und Ungleichungen: weitere Aufgabentypen
 import { zahl, auswahl, aufgabe, wahl, zufall, nz, mischen, reihen, wahrfalsch } from '../../gemeinsam.js';
 const T = 'gleichungen-und-ungleichungen';
-const lin = (a, b) => `${a === 1 ? '' : a === -1 ? '-' : a}x ${b < 0 ? '-' : '+'} ${Math.abs(b)}`;
+const lin = (a, b) => `${a === 1 ? '' : a === -1 ? '-' : a}x ${b < 0 ? '-' : '+'} ${Math.abs(b)}`.replace(' + 0', '');
 
 function wf() {
   const x = zufall(-4, 6), a = wahl([2, 3, 4, 5]), b = nz(-6, 6), falsch = Math.random() < 0.5, z = falsch ? x + wahl([-2, -1, 1, 2]) : x;
@@ -22,7 +22,7 @@ function fehler() {
   return aufgabe({
     text: `Mara löst \\(${a}x + ${b} = ${c}\\). In ihrer Rechnung steckt genau ein Fehler.`, tex: [l1, l2],
     teile: [
-      auswahl('In welcher Zeile steckt der Fehler?', ['In der ersten Zeile', 'In der zweiten Zeile'], fz - 1, { mischen: false, p: 1, afb: 2, loesung: fz === 1 ? 'Die \\(' + b + '\\) muss subtrahiert werden.' : 'Es muss durch \\(' + a + '\\) geteilt werden.' }),
+      auswahl('In welcher Zeile steckt der Fehler?', ['In der ersten Zeile', 'In der zweiten Zeile'], fz - 1, { mischen: false, p: 1, afb: 2, loesung: fz === 1 ? 'Die Zahl \\(' + b + '\\) muss subtrahiert werden.' : 'Es muss durch \\(' + a + '\\) geteilt werden.' }),
       zahl('Wie lautet die richtige Lösung?', [{ label: 'x =', soll: x }], { p: 2, afb: 2, loesung: `\\(x = ${x}\\)` }),
     ],
   });

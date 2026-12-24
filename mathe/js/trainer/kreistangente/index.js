@@ -1,7 +1,8 @@
 // Trainer: Tangenten an Kreise im Koordinatensystem
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, artZweig } from '../gemeinsam.js';
+import { wahl, zufall } from '../gemeinsam.js';
+import * as H from '../vektoren/hilfe.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Tangenten an Kreise';
@@ -26,57 +27,103 @@ export const arten = [
   { id: 'steigung', titel: 'Tangente als y = mx + n' },
   { id: 'aussen', titel: 'Tangente von außen' },
 ];
-export function neueAufgabe(stufe, art) {
-  ({ stufe } = artZweig(art, { normalform: 'leicht', steigung: 'mittel', aussen: 'schwer' }, stufe));
-  const M = [zufall(-3, 3), zufall(-3, 3)], [u, v, r0] = wahl(TRIPEL), sx = wahl([1, -1]), sy = wahl([1, -1]);
-  const r = r0, P = [M[0] + sx * u, M[1] + sy * v];
-  const nv = [P[0] - M[0], P[1] - M[1]]; // Normalenvektor der Tangente
+const fz = (v) => kz(v).replace(',', '{,}');
+const linear = (u, v) => H.linear([u, v]);
+const frac = (p, q) => H.bruch(p, q);
+const zufallsPunkt = (M) => {
+  const [u, v, r] = wahl(TRIPEL), sx = wahl([1, -1]), sy = wahl([1, -1]);
+  return { r, P: [M[0] + sx * u, M[1] + sy * v] };
+};
+const radiusVektor = (M, P, nv) => zahlSchritt({ id: 'n', titel: 'Berührradius', frage: 'Berechne den Vektor \\(\\overrightarrow{MP}\\). Er steht senkrecht auf der Tangente.', felder: [{ label: 'x =', soll: nv[0] }, { label: 'y =', soll: nv[1] }], tipps: ['\\(\\overrightarrow{MP} = P - M\\)', `Rechne \\(${P[0]} - ${kk(M[0])}\\) und \\(${P[1]} - ${kk(M[1])}\\).`], loesung: `\\(\\overrightarrow{MP} = \\begin{pmatrix} ${nv[0]} \\\\ ${nv[1]} \\end{pmatrix}\\)`, falsch: ohne([
+  { werte: [-nv[0], -nv[1]], hinweis: '„Spitze minus Fuß“: \\(\\overrightarrow{MP} = P - M\\).' },
+  { werte: P, hinweis: 'Das sind die Koordinaten von \\(P\\). Gesucht ist der Verbindungsvektor \\(P - M\\).' },
+  { werte: [-nv[1], nv[0]], hinweis: 'Das ist ein Richtungsvektor der Tangente. Gesucht ist der Berührradius.' },
+], nv) });
+// Tangente u x + v y = c, jedes Vielfache zählt
+const tangentenSchritt = (nv, P) => {
+  const c = nv[0] * P[0] + nv[1] * P[1], soll = [nv[0], nv[1], c];
+  return H.frei({ id: 'g', titel: 'Tangentengleichung', frage: 'Stelle die Tangente in der Form \\(ax + by = c\\) auf.', felder: ['a', 'b', 'c'].map((x, i) => ({ label: `${x} =`, soll: soll[i] })),
+    pruefe: (w) => (H.parallel(w, soll) && !H.nullv(w) ? true : H.parallel(w.slice(0, 2), nv) ? 'Die linke Seite passt. Setze \\(P\\) ein, um die rechte Seite zu bestimmen.' : null),
+    tipps: ['\\(\\overrightarrow{MP}\\) ist ein Normalenvektor der Tangente: seine Koordinaten sind \\(a\\) und \\(b\\).', `\\(${linear(nv[0], nv[1])} = c\\). Setze \\(P(${P[0]} \\mid ${P[1]})\\) ein.`], loesung: `\\(t\\colon\\ ${linear(nv[0], nv[1])} = ${c}\\) (auch Vielfache sind richtig)` });
+};
+
+function normalform(stufe) {
+  const M = stufe === 'leicht' ? [0, 0] : [zufall(-3, 3) || 2, zufall(-3, 3)];
+  const { r, P } = zufallsPunkt(M), nv = [P[0] - M[0], P[1] - M[1]];
   const m = -nv[0] / nv[1], n = P[1] - m * P[0];
-  const radSt = `\\frac{${nv[1]}}{${nv[0]}}`;
-  const mFalsch = ohne([
-    { werte: [nv[1] / nv[0]], hinweis: 'Das ist die Steigung des Radius \\(MP\\). Die Tangente steht senkrecht darauf: negativer Kehrwert.' },
-    { werte: [-nv[1] / nv[0]], hinweis: 'Das Vorzeichen stimmt, aber für senkrechte Geraden gilt \\(m_1 \\cdot m_2 = -1\\): Auch Zähler und Nenner müssen vertauscht werden.' },
-    { werte: [nv[0] / nv[1]], hinweis: 'Zähler und Nenner sind vertauscht, aber das Vorzeichen fehlt: Für senkrechte Geraden gilt \\(m_1 \\cdot m_2 = -1\\).' },
+  const schwer = stufe === 'schwer';
+  const schritte = [radiusVektor(M, P, nv), tangentenSchritt(nv, P)];
+  if (schwer) {
+    const oben = nv[1] > 0;
+    schritte.unshift(zahlSchritt({ id: 'y', titel: 'Fehlende Koordinate', frage: `\\(P\\) liegt ${oben ? 'oberhalb' : 'unterhalb'} von \\(M\\). Bestimme \\(y_P\\).`, felder: [{ label: 'y_P =', soll: P[1] }], tipps: ['Setze \\(x_P\\) in die Kreisgleichung ein.', `\\((y - ${kk(M[1])})^2 = ${r * r} - ${nv[0] * nv[0]}\\)`], loesung: `\\((y_P - ${kk(M[1])})^2 = ${nv[1] * nv[1]} \\Rightarrow y_P = ${P[1]}\\)`, falsch: ohne([{ werte: [2 * M[1] - P[1]], hinweis: 'Das ist die andere Lösung. Achte auf die Lage von \\(P\\).' }], [P[1]]) }));
+  }
+  return folge({ text: 'Der Punkt \\(P\\) liegt auf dem Kreis \\(k\\). Bestimme die Tangente in \\(P\\).', tex: [kreisTex(M[0], M[1], r), `P(${P[0]} \\mid ${schwer ? 'y_P' : P[1]})`], grafik: bild(M, r, schwer ? null : P, null, 0), grafikNach: (sid) => (sid === 'g' ? bild(M, r, P, m, n) : null), schritte });
+}
+
+function steigung(stufe) {
+  if (stufe === 'schwer') return paralleleTangenten();
+  const M = stufe === 'leicht' ? [0, 0] : [zufall(-3, 3) || -2, zufall(-3, 3)];
+  const { r, P } = zufallsPunkt(M), nv = [P[0] - M[0], P[1] - M[1]];
+  const m = -nv[0] / nv[1], n = P[1] - m * P[0];
+  const mF = ohne([
+    { werte: [nv[1] / nv[0]], hinweis: 'Das ist die Steigung des Radius. Die Tangente steht senkrecht darauf.' },
+    { werte: [nv[0] / nv[1]], hinweis: 'Das Vorzeichen fehlt: \\(m_1 \\cdot m_2 = -1\\).' },
+    { werte: [-nv[1] / nv[0]], hinweis: 'Auch Zähler und Nenner müssen vertauscht werden.' },
   ], [m]);
-  const mTipp = `Der Radius \\(MP\\) hat die Steigung \\(${radSt}\\). Die Tangente ist dazu senkrecht: \\(m_1 \\cdot m_2 = -1\\).`;
-  if (stufe === 'leicht') {
-    return folge({ text: 'Der Punkt \\(P\\) liegt auf dem Kreis \\(k\\). Bestimme die Tangente in \\(P\\).', tex: [kreisTex(M[0], M[1], r), `P(${P[0]} \\mid ${P[1]})`], grafik: bild(M, r, P, null, 0), grafikNach: (sid) => (sid === 'm' ? bild(M, r, P, m, n) : null), schritte: [
-      zahlSchritt({ id: 'n', titel: 'Berührradius', frage: 'Berechne den Vektor \\(\\overrightarrow{MP}\\). Er steht senkrecht auf der Tangente.', felder: [{ label: 'x =', soll: nv[0] }, { label: 'y =', soll: nv[1] }], tipps: ['\\(\\overrightarrow{MP} = P - M\\)', `Rechne \\(${P[0]} - ${kk(M[0])}\\) und \\(${P[1]} - ${kk(M[1])}\\).`], loesung: `\\(\\overrightarrow{MP} = \\begin{pmatrix} ${nv[0]} \\\\ ${nv[1]} \\end{pmatrix}\\)`, falsch: ohne([
-        { werte: [-nv[0], -nv[1]], hinweis: '„Spitze minus Fuß“: \\(\\overrightarrow{MP} = P - M\\), nicht \\(M - P\\).' },
-        { werte: [P[0], P[1]], hinweis: 'Das sind die Koordinaten von \\(P\\). Der Berührradius ist der Verbindungsvektor \\(P - M\\).' },
-        { werte: [-nv[1], nv[0]], hinweis: 'Das ist ein Richtungsvektor der Tangente. Gesucht ist der Berührradius \\(MP\\), der senkrecht darauf steht.' },
-        { werte: [nv[1], -nv[0]], hinweis: 'Das ist ein Richtungsvektor der Tangente. Gesucht ist der Berührradius \\(MP\\), der senkrecht darauf steht.' },
-        { werte: [P[0] + M[0], P[1] + M[1]], hinweis: 'Beim Verbindungsvektor wird subtrahiert, nicht addiert: \\(P - M\\).' },
-      ], nv) }),
-      zahlSchritt({ id: 'm', titel: 'Steigung', frage: 'Welche Steigung \\(m\\) hat die Tangente? (Senkrecht zu \\(\\overrightarrow{MP}\\))', felder: [{ label: 'm =', soll: m }], tol: 0.011, tipps: ['Steigung des Radius \\(\\frac{y}{x}\\); die Tangente hat den negativen Kehrwert.', mTipp], falsch: mFalsch, loesung: `\\(m = -\\frac{${nv[0]}}{${nv[1]}} \\approx ${kz(m)}\\)` }),
-    ] });
-  }
-  if (stufe === 'mittel') {
-    return folge({ text: 'Bestimme die Gleichung der Tangente \\(t\\colon\\ y = mx + n\\) an den Kreis im Punkt \\(P\\).', tex: [kreisTex(M[0], M[1], r), `P(${P[0]} \\mid ${P[1]})`], grafik: bild(M, r, P, null, 0), grafikNach: (sid) => (sid === 'n' ? bild(M, r, P, m, n) : null), schritte: [
-      zahlSchritt({ id: 'm', titel: 'Steigung', frage: 'Steigung \\(m\\) der Tangente:', felder: [{ label: 'm =', soll: m }], tol: 0.011, tipps: ['Tangente \\(\\perp\\) Radius \\(MP\\): \\(m = -\\frac{x_P - x_M}{y_P - y_M}\\).', mTipp], falsch: mFalsch, loesung: `\\(m \\approx ${kz(m)}\\)` }),
-      zahlSchritt({ id: 'n', titel: 'y-Achsenabschnitt', frage: 'Setze \\(P\\) in \\(y = mx + n\\) ein und berechne \\(n\\).', felder: [{ label: 'n =', soll: n }], tol: 0.011, tipps: ['\\(n = y_P - m \\cdot x_P\\)', `\\(${P[1]} = ${kz(m).replace(",", "{,}")} \\cdot ${kk(P[0])} + n\\) – nach \\(n\\) auflösen.`], falsch: ohne([
-        { werte: [P[1] + m * P[0]], hinweis: 'Vorzeichenfehler beim Umstellen: aus \\(y_P = m x_P + n\\) folgt \\(n = y_P - m x_P\\).' },
-        { werte: [P[1]], hinweis: 'Das ist nur \\(y_P\\). Der Term \\(m \\cdot x_P\\) muss noch abgezogen werden.' },
-        { werte: [-m * P[0]], hinweis: 'Das ist nur \\(-m x_P\\). Es fehlt noch \\(y_P\\): \\(n = y_P - m x_P\\).' },
-      ], [n]), loesung: `\\(n = ${P[1]} - ${kz(m)} \\cdot ${P[0] < 0 ? `(${P[0]})` : P[0]} \\approx ${kz(n)}\\)` }),
-    ] });
-  }
-  // schwer: Punkt außerhalb – Tangentenlänge; Berührpunkt auf Kreis prüfen
-  const rr = u, e = r0, waag = wahl([true, false]), PP = waag ? [M[0] + sx * e, M[1]] : [M[0], M[1] + sy * e], len = v;
-  const koord = waag ? 'y' : 'x', pi = waag ? 0 : 1;
-  return folge({ text: `Vom Punkt \\(P\\) außerhalb des Kreises wird eine Tangente an \\(k\\) gelegt. Die Tangente berührt den Kreis im Punkt \\(B\\); \\(\\overline{PB}\\) ist die Tangentenstrecke.`, tex: [kreisTex(M[0], M[1], rr), `P(${PP[0]} \\mid ${PP[1]})`], grafik: { ...bild(M, rr, PP, 0, 0), funktionen: [] }, schritte: [
-    zahlSchritt({ id: 'd', titel: 'Abstand', frage: 'Wie weit ist \\(P\\) vom Mittelpunkt \\(M\\) entfernt?', felder: [{ label: '|MP| =', soll: e }], tipps: [`Beide Punkte haben dieselbe ${koord}-Koordinate: Betrag der Differenz der ${waag ? 'x' : 'y'}-Werte.`, `\\(|MP| = |${PP[pi]} - ${kk(M[pi])}|\\)`], falsch: ohne([
-      { werte: [Math.abs(PP[pi])], hinweis: `Das ist die ${waag ? 'x' : 'y'}-Koordinate von \\(P\\), nicht der Abstand zu \\(M\\). Subtrahiere die ${waag ? 'x' : 'y'}-Koordinate von \\(M\\).` },
-      { werte: [e * e], hinweis: 'Das ist das Quadrat des Abstands. Gefragt ist \\(|MP|\\) selbst.' },
-      { werte: [Math.abs(PP[pi] + M[pi])], hinweis: `Der Abstand ist der Betrag der Differenz der ${waag ? 'x' : 'y'}-Werte, nicht ihrer Summe.` },
-    ], [e]), loesung: `\\(|MP| = ${e}\\)` }),
-    zahlSchritt({ id: 'l', titel: 'Tangentenlänge', frage: `Berechne \\(|PB|\\). Das Dreieck \\(MBP\\) hat bei \\(B\\) einen rechten Winkel (Tangente \\(\\perp\\) Radius), \\(r = ${rr}\\).`, felder: [{ label: '|PB| =', soll: len }], tol: 0.011, tipps: ['Pythagoras: \\(|PB|^2 = |MP|^2 - r^2\\)', `Die Hypotenuse ist \\(MP\\) (gegenüber dem rechten Winkel bei \\(B\\)): \\(|PB|^2 = ${e}^2 - ${rr}^2\\). Danach die Wurzel ziehen.`], falsch: ohne([
-      { werte: [e - rr], hinweis: 'Abstand minus Radius ist die Länge der Strecke von \\(P\\) zum Kreis auf der Geraden \\(MP\\), nicht die Tangentenstrecke. Nutze den Satz des Pythagoras.' },
-      { werte: [Math.sqrt(e * e + rr * rr)], hinweis: '\\(|MP|\\) ist die Hypotenuse, also \\(|PB|^2 = |MP|^2 - r^2\\) (Minus, nicht Plus).' },
-      { werte: [e * e - rr * rr], hinweis: 'Das ist \\(|PB|^2\\). Noch die Wurzel ziehen.' },
-      { werte: [rr], hinweis: 'Das ist der Radius. Gesucht ist die Tangentenstrecke \\(PB\\) – eine Kathete im Dreieck \\(MBP\\).' },
-      { werte: [e], hinweis: 'Das ist \\(|MP|\\), die Hypotenuse. Die Tangentenstrecke \\(PB\\) ist eine Kathete.' },
-    ], [len]), loesung: `\\(|PB| = \\sqrt{${e}^2 - ${rr}^2} = \\sqrt{${len * len}} = ${len}\\)` }),
-    auswahlSchritt({ id: 'a', titel: 'Anzahl', frage: 'Wie viele Tangenten gibt es von \\(P\\) an den Kreis?', optionen: [{ id: '0', text: 'keine' }, { id: '1', text: 'genau eine' }, { id: '2', text: 'genau zwei' }], soll: '2', tipps: ['Von einem Punkt außerhalb des Kreises gibt es zwei Tangenten.', `Vergleiche \\(|MP| = ${e}\\) mit \\(r = ${rr}\\): Liegt \\(P\\) innerhalb, auf oder außerhalb des Kreises?`], hinweise: { 0: 'Keine Tangente gäbe es nur, wenn \\(P\\) innerhalb des Kreises läge. Hier ist \\(|MP|\\) größer als \\(r\\).', 1: 'Genau eine Tangente gibt es nur, wenn \\(P\\) auf dem Kreis liegt (\\(|MP| = r\\)). Hier liegt \\(P\\) außerhalb.' }, loesung: 'Zwei Tangenten (symmetrisch zur Geraden \\(MP\\)).' }),
+  return folge({ text: 'Bestimme die Gleichung der Tangente \\(t\\colon\\ y = mx + n\\) an den Kreis im Punkt \\(P\\).', tex: [kreisTex(M[0], M[1], r), `P(${P[0]} \\mid ${P[1]})`], grafik: bild(M, r, P, null, 0), grafikNach: (sid) => (sid === 'n' ? bild(M, r, P, m, n) : null), schritte: [
+    zahlSchritt({ id: 'm', titel: 'Steigung', frage: 'Welche Steigung \\(m\\) hat die Tangente? Gib einen Bruch an oder runde auf zwei Nachkommastellen.', felder: [{ label: 'm =', soll: m }], tipps: ['Die Tangente steht senkrecht auf dem Radius \\(MP\\).', `\\(MP\\) hat die Steigung \\(${frac(nv[1], nv[0])}\\). Bilde den negativen Kehrwert.`], falsch: mF, loesung: `\\(m = ${frac(-nv[0], nv[1])}\\)` }),
+    zahlSchritt({ id: 'n', titel: 'y-Achsenabschnitt', frage: 'Berechne \\(n\\) mit dem genauen Wert von \\(m\\). Gib einen Bruch an oder runde auf zwei Nachkommastellen.', felder: [{ label: 'n =', soll: n }], tipps: ['\\(P\\) liegt auf der Tangente: \\(n = y_P - m \\cdot x_P\\).', `\\(n = ${P[1]} - \\left(${frac(-nv[0], nv[1])}\\right) \\cdot ${kk(P[0])}\\)`], falsch: ohne([{ werte: [P[1] + m * P[0]], hinweis: 'Vorzeichenfehler: \\(n = y_P - m x_P\\).' }], [n]), loesung: `\\(n = ${P[1]} - \\left(${frac(-nv[0], nv[1])}\\right) \\cdot ${kk(P[0])} = ${frac(P[1] * nv[1] + nv[0] * P[0], nv[1])}\\)` }),
   ] });
+}
+
+// Tangenten mit vorgegebener Steigung
+function paralleleTangenten() {
+  const [p, q, w] = wahl([[3, 4, 5], [4, 3, 5], [12, 5, 13], [5, 12, 13]]), s = wahl([1, -1]);
+  const m = (s * p) / q, k = wahl([1, 1, 2]), r = q * k;
+  const M = [zufall(-2, 2), zufall(-3, 3)];
+  const n0 = M[1] - m * M[0], h = w * k; // Abstand r in y-Richtung: r · √(1 + m²)
+  const soll = [n0 + h, n0 - h];
+  return folge({ text: `Bestimme die beiden Tangenten an den Kreis mit der Steigung \\(m = ${frac(s * p, q)}\\).`, tex: kreisTex(M[0], M[1], r), grafik: bild(M, r, null, null, 0),
+    grafikNach: (sid) => (sid === 'n' ? { ...bild(M, r, null, m, soll[0]), funktionen: soll.map((n) => ({ f: (x) => m * x + n, farbe: FARBEN[1] })) } : null), schritte: [
+      zahlSchritt({ id: 'w', titel: 'Faktor', frage: 'Der Abstand der Geraden \\(y = mx + n\\) von \\(M\\) ist \\(\\frac{|m x_M - y_M + n|}{\\sqrt{m^2 + 1}}\\). Berechne \\(\\sqrt{m^2 + 1}\\) als Bruch oder auf zwei Nachkommastellen.', felder: [{ label: '\\sqrt{m^2+1} =', soll: w / q }], tipps: ['Quadriere \\(m\\), addiere 1 und ziehe die Wurzel.', `\\(\\sqrt{\\frac{${p * p}}{${q * q}} + 1}\\)`], loesung: `\\(\\sqrt{m^2 + 1} = ${frac(w, q)}\\)` }),
+      H.zweiZahlen({ id: 'n', titel: 'Achsenabschnitte', frage: 'Die Tangenten haben von \\(M\\) den Abstand \\(r\\). Gib beide Werte für \\(n\\) an (Bruch oder zwei Nachkommastellen).', namen: ['n_1', 'n_2'], soll, tipps: [`Setze den Abstand gleich \\(r = ${r}\\).`, `\\(|${frac(s * p, q)} \\cdot ${kk(M[0])} - ${kk(M[1])} + n| = ${r} \\cdot ${frac(w, q)} = ${h}\\)`], loesung: `\\(n_1 = ${frac(Math.round(soll[0] * q), q)},\\ n_2 = ${frac(Math.round(soll[1] * q), q)}\\)` }),
+    ] });
+}
+
+function aussen(stufe) {
+  const M = [zufall(-3, 3), zufall(-3, 3)];
+  const pyth = (e, r) => zahlSchritt({ id: 'l', titel: 'Tangentenlänge', frage: `Wie lang ist die Tangentenstrecke \\(\\overline{PB}\\) zum Berührpunkt \\(B\\)?${Number.isInteger(Math.sqrt(e - r * r)) ? '' : ' Runde auf zwei Nachkommastellen.'}`, felder: [{ label: '|PB| =', soll: Math.sqrt(e - r * r) }], tipps: ['Das Dreieck \\(MBP\\) hat bei \\(B\\) einen rechten Winkel.', `\\(|PB|^2 = |MP|^2 - r^2 = ${e} - ${r * r}\\)`], loesung: `\\(|PB| = \\sqrt{${e} - ${r * r}} ${Number.isInteger(Math.sqrt(e - r * r)) ? '=' : '\\approx'} ${fz(Math.sqrt(e - r * r))}\\)`, falsch: ohne([{ werte: [Math.sqrt(e + r * r)], hinweis: '\\(MP\\) ist die Hypotenuse: subtrahieren.' }, { werte: [e - r * r], hinweis: 'Noch die Wurzel ziehen.' }], [Math.sqrt(e - r * r)]) });
+  const abst = (d, PP) => zahlSchritt({ id: 'd', titel: 'Abstand', frage: `Wie weit ist \\(P\\) von \\(M\\) entfernt?${Number.isInteger(d) ? '' : ' Runde auf zwei Nachkommastellen.'}`, felder: [{ label: '|MP| =', soll: d }], tipps: ['Abstand zweier Punkte mit Pythagoras.', `\\(\\sqrt{(${PP[0]} - ${kk(M[0])})^2 + (${PP[1]} - ${kk(M[1])})^2}\\)`], loesung: `\\(|MP| = \\sqrt{${(PP[0] - M[0]) ** 2 + (PP[1] - M[1]) ** 2}} ${Number.isInteger(d) ? '=' : '\\approx'} ${fz(d)}\\)`, falsch: ohne([{ werte: [d * d], hinweis: 'Noch die Wurzel ziehen.' }], [d]) });
+  const text = 'Vom Punkt \\(P\\) außerhalb des Kreises wird eine Tangente an \\(k\\) gelegt. Sie berührt den Kreis im Punkt \\(B\\).';
+  const anzahl = auswahlSchritt({ id: 'a', titel: 'Anzahl', frage: 'Wie viele Tangenten gibt es von \\(P\\) an den Kreis?', optionen: [{ id: '0', text: 'keine' }, { id: '1', text: 'genau eine' }, { id: '2', text: 'genau zwei' }], soll: '2', tipps: ['Überlege, ob \\(P\\) innerhalb, auf oder außerhalb des Kreises liegt.', 'Außerhalb: Man kann auf beiden Seiten am Kreis vorbei.'], loesung: 'Zwei Tangenten (symmetrisch zur Geraden \\(MP\\)).' });
+  if (stufe === 'schwer') {
+    const [r, len, e] = wahl([[3, 4, 5], [4, 3, 5], [6, 8, 10]]), waag = wahl([true, false]), sg = wahl([1, -1]);
+    const PP = waag ? [M[0] + sg * e, M[1]] : [M[0], M[1] + sg * e];
+    const a = (r * r) / e, b = (r * len) / e;
+    const B = [1, -1].map((z) => (waag ? [M[0] + sg * a, M[1] + z * b] : [M[0] + z * b, M[1] + sg * a]).map((x) => +x.toFixed(4)));
+    B.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+    return folge({ text: 'Von \\(P\\) werden beide Tangenten an den Kreis gelegt. Bestimme die Berührpunkte.', tex: [kreisTex(M[0], M[1], r), `P(${PP[0]} \\mid ${PP[1]})`], grafik: bild(M, r, PP, null, 0), schritte: [
+      pyth(e * e, r),
+      zahlSchritt({ id: 'd', titel: 'Fußpunkt', frage: `Die Berührsehne schneidet \\(\\overline{MP}\\) in einem Punkt \\(F\\). Wie weit ist \\(F\\) von \\(M\\) entfernt?`, felder: [{ label: '|MF| =', soll: a }], tipps: ['Im rechtwinkligen Dreieck \\(MBP\\) hilft der Kathetensatz.', `\\(r^2 = |MF| \\cdot |MP|\\), also \\(|MF| = \\frac{${r * r}}{${e}}\\).`], loesung: `\\(|MF| = \\frac{r^2}{|MP|} = ${fz(a)}\\)` }),
+      zahlSchritt({ id: 'b', titel: 'Berührpunkte', frage: `Gib beide Berührpunkte an, zuerst den mit dem kleineren ${waag ? '\\(y\\)' : '\\(x\\)'}-Wert.`, felder: ['x_1', 'y_1', 'x_2', 'y_2'].map((x, i) => ({ label: `${x} =`, soll: B.flat()[i] })), tipps: [`Von \\(F\\) aus gehst du senkrecht zu \\(MP\\) um die Höhe \\(h\\) des Dreiecks \\(MBP\\).`, `\\(h = \\frac{r \\cdot |PB|}{|MP|} = ${fz(b)}\\)`], loesung: `\\(B_1(${B[0].map(fz).join(' \\mid ')}),\\ B_2(${B[1].map(fz).join(' \\mid ')})\\)` }),
+    ] });
+  }
+  let PP, r, d;
+  if (stufe === 'leicht') {
+    const [rr, , e] = wahl([[3, 4, 5], [6, 8, 10], [5, 12, 13], [4, 3, 5]]), waag = wahl([true, false]), sg = wahl([1, -1]);
+    r = rr; d = e; PP = waag ? [M[0] + sg * e, M[1]] : [M[0], M[1] + sg * e];
+  } else {
+    r = zufall(2, 5);
+    let dx, dy;
+    do { dx = zufall(-8, 8); dy = zufall(-8, 8); } while (!dx || !dy || dx * dx + dy * dy <= r * r + 4);
+    PP = [M[0] + dx, M[1] + dy]; d = Math.hypot(dx, dy);
+  }
+  const e2 = (PP[0] - M[0]) ** 2 + (PP[1] - M[1]) ** 2;
+  return folge({ text, tex: [kreisTex(M[0], M[1], r), `P(${PP[0]} \\mid ${PP[1]})`], grafik: bild(M, r, PP, null, 0), schritte: [abst(d, PP), pyth(e2, r), anzahl] });
+}
+
+const BAU = { normalform, steigung, aussen };
+export function neueAufgabe(stufe, art) {
+  const [a, s] = H.waehle(stufe, art, arten, ['normalform', 'steigung', 'aussen']);
+  return BAU[a](s);
 }

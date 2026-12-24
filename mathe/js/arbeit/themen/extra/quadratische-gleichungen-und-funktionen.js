@@ -1,14 +1,15 @@
 // Klassenarbeit quadratische Gleichungen und Funktionen: weitere Aufgabentypen
 import { zahl, auswahl, aufgabe, wahl, zufall, nz, mischen, reihen, wahrfalsch } from '../../gemeinsam.js';
 
-const term = (p, q) => `x^2 ${p < 0 ? '-' : '+'} ${Math.abs(p) === 1 ? '' : Math.abs(p)}x ${q < 0 ? '-' : '+'} ${Math.abs(q)}`.replace('+ 0', '').trim();
-const sch = (u, v) => `f(x) = (x ${u > 0 ? '-' : '+'} ${Math.abs(u)})^2 ${v < 0 ? '-' : '+'} ${Math.abs(v)}`.replace('(x + 0)', 'x').replace('(x - 0)', 'x');
+const teil = (k, x = '') => (k === 0 ? '' : ` ${k < 0 ? '-' : '+'} ${x && Math.abs(k) === 1 ? '' : Math.abs(k)}${x}`);
+const term = (p, q) => `x^2${teil(p, 'x')}${teil(q)}`;
+const sch = (u, v) => `f(x) = ${u === 0 ? 'x' : `(x${teil(-u)})`}^2${teil(v)}`;
 
 function wf() {
   const r1 = zufall(-3, 5), r2 = zufall(-3, 5), p = -(r1 + r2), q = r1 * r2, falsch = Math.random() < 0.5;
   const z = falsch ? r1 + wahl([-2, -1, 1, 2]) : r1;
   const pool = [
-    { text: `\\(x = ${z}\\) ist eine Lösung von \\(${term(p, q)} = 0\\).`, wahr: z === r1 || z === r2, grund: `Die Lösungen sind ${r1} und ${r2}.` },
+    { text: `\\(x = ${z}\\) ist eine Lösung von \\(${term(p, q)} = 0\\).`, wahr: z === r1 || z === r2, grund: r1 === r2 ? `Die einzige Lösung ist ${r1}.` : `Die Lösungen sind ${r1} und ${r2}.` },
     { text: 'Die Gleichung \\(x^2 + 1 = 0\\) hat in \\(\\mathbb{R}\\) keine Lösung.', wahr: true },
     { text: 'Jede quadratische Gleichung hat genau zwei reelle Lösungen.', wahr: false, grund: 'Es können auch eine oder keine sein.' },
     { text: 'Eine Parabel mit \\(a > 0\\) ist nach oben geöffnet.', wahr: true },
@@ -24,7 +25,7 @@ function fehler() {
   for (;;) {
     const a = zufall(-3, 4), d = zufall(1, 4), p = -2 * a, q = a * a - d * d, fz = wahl([1, 2, 3]);
     let D = d * d, w = d, ax = a;
-    let dd = d + nz(-2, 2); if (dd < 1 || dd === d) continue;
+    let dd = d + nz(-2, 2); if (dd < 1 || dd === d || (fz === 3 && a === 0)) continue;
     if (fz === 1) { D = dd * dd; w = dd; }
     if (fz === 2) { w = dd; }
     if (fz === 3) ax = -a;

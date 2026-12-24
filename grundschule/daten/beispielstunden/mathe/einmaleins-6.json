@@ -1,0 +1,603 @@
+{
+ "thema": "mathe/einmaleins",
+ "titel": "3 mehr oder 3-mal so viele? Zwei Sätze, zwei Türme",
+ "kurz": "Die Kinder bauen zu zwei ähnlichen Sätzen Würfeltürme, lesen Bilder auf beide Arten und erfinden Vergleichsrätsel.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Additive und multiplikative Vergleiche in Handlung, Bild und Sprache unterscheiden und anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "in dynamischen und statischen Situationen (z. B. Hinzufügen, Vereinigen, Vergleichen, Wegnehmen, Vervielfachen und Teilen) die Grundrechenoperationen erkennen und anwenden"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, was „mehr“ und was „mal so viele“ bedeutet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit zwei Türmen aus Steckwürfeln",
+     "mass": "richtig",
+     "inhalt": "zu den Sätzen „3 mehr“ und „3-mal so viele“ die passende Anzahl",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "für 1, 2, 4 und 5 Würfel mit Satzkarte daneben",
+     "erw": "mit Vorhersage vor dem Bauen und auch für 10 Würfel ohne Bauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den eigenen Türmen",
+     "mass": "in ganzen Sätzen",
+     "inhalt": "den Unterschied zwischen „3 mehr“ und „3-mal so viele“",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Lia hat … mehr“ und „Ben hat … so viele“",
+     "erw": "mit dem Grund, warum beide Türme nie gleich hoch werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu Bildern von zwei Türmen",
+     "mass": "zutreffend",
+     "inhalt": "beide Vergleichssätze",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zu den Bildern A bis C, bei Bedarf nachgebaut",
+     "erw": "auch zu Bild D und mit dem Grund, warum dort kein „mal so viele“ passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für ein Partnerkind",
+     "mass": "selbstständig",
+     "inhalt": "ein Vergleichsrätsel",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Lückensatz und nachgelegten Würfeln",
+     "erw": "mit zwei Bedingungen, die zusammen nur eine Lösung haben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Sätze über Jona",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt einen Turm aus 4 Würfeln hin: „Das sind die Murmeln von Jona.“\nHängt zwei Satzstreifen auf und liest vor: „Lia hat 3 mehr als Jona.“ „Ben hat 3-mal so viele wie Jona.“\nFragt: „Haben Lia und Ben gleich viele? Legt euch fest.“\nSammelt Daumen und zwei Begründungen, ohne zu entscheiden.\nSagt: „Heute bauen wir beide Sätze und finden heraus, was sie bedeuten.“",
+    "kinder": "Zeigen ja, nein oder unsicher.\nVermuten zum Beispiel: „Beide haben 7.“ „Ben hat 12, weil es dreimal ist.“\nMerken sich ihre Vermutung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Turm aus 4 Würfeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Die zwei Sätze klingen ähnlich und enthalten dieselbe Zahl. Die Festlegung vorab macht das spätere Ergebnis zu einer eigenen Entdeckung."
+   },
+   {
+    "phase": "Zwei Türme bauen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt je Paar 30 Würfel und das Blatt „Zwei Türme“.\nMacht am Turm mit 4 vor: „Für Lia baue ich Jonas Turm nach und setze 3 Würfel in einer anderen Farbe dazu. Für Ben baue ich Jonas Turm dreimal, jedes Stück in einer Farbe, und stecke die drei zusammen.“\nSagt: „Für die 10 reichen eure Würfel nicht. Diese Zeile schafft ihr im Kopf.“\nGeht herum und fragt: „Zeig mir im Ben-Turm Jonas Turm. Wie oft steckt er darin?“\nBei schnellen Paaren: „Gibt es eine Zahl für Jona, bei der Lia und Ben gleich viele haben?“",
+    "kinder": "Bauen für 4, 5, 2 und 1 Würfel beide Türme, tragen die Zahlen ein und schreiben, wer mehr hat.\nRechnen die Zeile für 10 im Kopf.\nStellen fest: „Bei Jona 1 hat auf einmal Lia mehr.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Türme"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 30 Steckwürfel in 3 Farben"
+     }
+    ],
+    "kommentar": "Im Ben-Turm bleiben Jonas Stücke als Farbblöcke sichtbar, so wird „dreimal“ als drei gleich große Gruppen gelesen. Mit verschiedenen Zahlen zeigt sich, dass „3 mehr“ immer 3 bleibt, „3-mal so viele“ aber mitwächst.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut zu Jona den Lia-Turm und den Ben-Turm und füllt die Tabelle aus.",
+     "Zu zweit: Ein Kind baut Lia, das andere Ben, dann wird getauscht.",
+     "Würfel in drei Farben, Satzstreifen an der Tafel",
+     "Fertig, wenn die Zeilen 4, 5, 2 und 1 voll sind.",
+     "Türme nebeneinanderstellen und gemeinsam nachzählen.",
+     "Blatt „Zwei Türme“ und Würfel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen für 4, 5, 2 und 1 jeden Turm mit Würfeln. Jedes Jona-Stück hat nur eine Farbe, Lias 3 zusätzliche Würfel eine andere."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen jede Zeile zuerst voraus und prüfen mit Würfeln, rechnen die 10 ohne Bauen und untersuchen die Frage nach der gleichen Höhe."
+     }
+    ]
+   },
+   {
+    "phase": "Was ist der Unterschied?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt ein Paar die Türme für 4 und für 1 zeigen: „Was bleibt gleich, was ändert sich?“\nSchreibt das Tafelbild an.\nDreht die Sätze um: „Ben hat 12. Er hat 3-mal so viele wie Jona. Wie viele hat Jona?“ Lässt den Ben-Turm in 3 gleiche Teile brechen.\nSagt: „Dann hat Jona ein Drittel so viele wie Ben.“",
+    "kinder": "Sagen: „Bei 3 mehr kommen immer 3 dazu, bei dreimal kommen ganze Türme dazu.“\nBrechen den Turm: „12 : 3 = 4.“\nSprechen: „Lia hat 3 mehr als Jona, Jona hat 3 weniger als Lia.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Türme eines Paares"
+     }
+    ],
+    "kommentar": "Beim Zerbrechen wird aus der Malaufgabe sichtbar eine Geteiltaufgabe. Das Umdrehen beider Sätze verhindert, dass Kinder nur auf das Wort „mal“ oder „mehr“ reagieren."
+   },
+   {
+    "phase": "Bilder lesen und Rätsel schreiben",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt Bild A: „Dazu passen zwei wahre Sätze. Wer findet beide?“\nErklärt den Auftrag: erst die Bilder, dann ein Rätsel für das Partnerkind.\nGibt Schnellen eine Knobelkarte.\nFragt bei Bild D: „Warum findest du keinen Satz mit mal?“",
+    "kinder": "Schreiben zu den Bildern zwei Sätze, zum Beispiel: „Mia hat 4 mehr als Tom. Mia hat 3-mal so viele wie Tom.“\nSchreiben ein Rätsel und tauschen.\nLösen das Rätsel mit Würfeln oder im Kopf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Bilder und Rätsel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Knobelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Würfel"
+     }
+    ],
+    "kommentar": "Dasselbe Bild trägt beide Sätze. So lernen die Kinder, dass nicht die Mengen „plus“ oder „mal“ sind, sondern die Art, wie man sie vergleicht.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreibe zu den Bildern zwei Sätze und erfinde dann ein Rätsel.",
+     "Erst allein, dann tauschst du das Rätsel mit dem Partnerkind.",
+     "Würfel zum Nachbauen, Tafelbild",
+     "Fertig, wenn zu A bis C je zwei Sätze stehen und dein Rätsel gelöst ist.",
+     "Das Partnerkind löst dein Rätsel und du prüfst mit Würfeln.",
+     "Blatt „Bilder und Rätsel“, für Schnelle Knobelkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen die Bilder A bis C mit Würfeln nach und nutzen für das Rätsel den Lückensatz auf dem Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lösen auch Bild D, ziehen eine Knobelkarte mit zwei Bedingungen und bauen ihr Rätsel nach diesem Muster."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Dreimal mehr?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt Bild A und Bild D: „Welche Sätze habt ihr gefunden? Warum passt bei D kein Satz mit mal?“ Lässt ein Kind sein Rätsel vorlesen und die Klasse lösen.\nKehrt zum Anfang zurück: „Wer hat seine Vermutung geändert? Warum?“\nLegt eine Sprechblase hin: „Ich habe dreimal mehr.“ Fragt: „Wie viele sind das, wenn der andere 4 hat?“\nSammelt Meinungen und erklärt: „Manche verstehen 12, manche 16. Wir sagen darum: dreimal so viele.“\nSchreibt an: „Ali hat 5. Eva hat 2 mehr. Tim hat 2-mal so viele wie Ali. Wie viele haben Eva und Tim?“ Verteilt die Zettel und sammelt sie am Ende ein.",
+    "kinder": "Nennen die Sätze: „Mia hat 4 mehr als Tom. Mia hat 3-mal so viele wie Tom.“ „7 kann man nicht aus Fünfern bauen.“\nLösen das vorgelesene Rätsel.\nBerichten: „Ich dachte, beide haben 7. Ben hat aber 12.“\nDiskutieren über 12 oder 16.\nSchreiben: Eva 7, Tim 10.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Die unklare Wendung macht bewusst, warum in Mathe genau gesprochen wird. Die Zettel zeigen, wer die beiden Vergleiche schon auseinanderhält."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 30 Steckwürfel in 3 Farben\nJe Paar: Blatt „Zwei Türme“ (b1)\nJe Kind: Blatt „Bilder und Rätsel“ (b2), Bleistift, 1 Zettel\nSatzstreifen (k1), Knobelkarten (k2) für die Schnellen, Tafelbild (k3)\nReserve: die Würfel vom Bauen",
+  "notizen": "Plan B\n– Zu wenig Würfel: Türme in Kästchen auf Karopapier malen.\n– Wenig Zeit: Bild D und die Knobelkarten weglassen.\nErwartete Ergebnisse\n– Tabelle: 4: 7, 12. 5: 8, 15. 2: 5, 6. 1: 4, 3 (Lia hat mehr). 10: 13, 30.\n– Knobelkarten: Jona 4, Jona 6, Lia 10, Tom 6.\nOrganisation\n– Würfel vorher zu je 30 in Schalen zählen, je 10 pro Farbe.\n– Türme liegend bauen, dann kippen sie nicht.",
+  "sachanalyse": "Zwei Arten zu vergleichen\n– Beim Vergleichen werden zwischen Anzahlen oder Größen multiplikative Vergleiche hergestellt [[pkarsv 24]]\n– Ein Beispiel: Mila hat dreimal so viele Bonbons wie Thea [[pkarsv 24]]\n– Der multiplikative Vergleich beschreibt die Beziehung zwischen zwei Mengen oder Größen mit „dreimal so viel wie“ [[pwb 233]]\n– Beim Addieren kann man auch vergleichen, etwa wenn im Garten 3 Kinder mehr sind als im Haus [[pkarsv 24]]\n– Die Vorstellung vom Vergleichen soll in Alltagssituationen und Malaufgaben aktiviert werden [[pkaw100mv]]\nGenau sprechen\n– „Dreimal so teuer“ und „dreimal teurer“ verstehen die meisten gleich, einige lesen „dreimal teurer“ aber als 40 statt 30 Euro bei 10 Euro Ausgangspreis [[gramalsw]]\n– Wer genau verstanden werden will, sagt bei dem Dreifachen besser „dreimal so groß“ [[gramalsw]]\nGleich große Gruppen\n– Multiplikation ist das Operieren mit gleich großen Gruppen, nicht nur eine verkürzte Addition [[pkarsv 44]]\n– Eine bedeutungsbezogene Sprache wie „3 Vierer“ kommt vor „3 mal 4“ [[pkarsv 26]]",
+  "lernvoraussetzungen": "Die Kinder kennen Malaufgaben als gleich große Gruppen, rechnen das kleine Einmaleins mit Ableiten und lesen kurze Vergleichssätze.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben als gleich große Gruppen deuten",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Sätze mit „mehr“ und „weniger“ verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "mit Würfeln zu zweit nach Absprache bauen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„3 mehr“ und „3-mal so viele“ bedeuten ungefähr dasselbe."
+    },
+    {
+     "t": "Bei „weniger“ rechnet man immer minus, bei „mehr“ immer plus."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Jonas Anteil in eigener Farbe bauen, Lückensatz für das Rätsel",
+     "art": "diff"
+    },
+    {
+     "t": "Knobelkarten mit zwei Bedingungen für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „… hat … mehr als …“ und „…-mal so viele wie …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel zu je 30 vorzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Satzstreifen und Knobelkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren: Zwei Türme je Paar, Bilder und Rätsel je Kind",
+    "tage": 1
+   },
+   {
+    "t": "Je Paar 30 Steckwürfel in eine Schale zählen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lia hat 3 mehr als Jona."
+     },
+     {
+      "v": "Ben hat 3-mal so viele wie Jona."
+     },
+     {
+      "v": "Ich habe dreimal mehr."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Knobelkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Lia hat 3 mehr als Jona. Ben hat 3-mal so viele wie Jona. Ben hat 5 mehr als Lia. Wie viele hat Jona?"
+     },
+     {
+      "v": "Lia hat 3 mehr als Jona. Ben hat 3-mal so viele wie Jona. Ben hat 9 mehr als Lia. Wie viele hat Jona?"
+     },
+     {
+      "v": "Jona hat ein Drittel so viele wie Ben. Ben hat 21. Lia hat 3 mehr als Jona. Wie viele hat Lia?"
+     },
+     {
+      "v": "Mia hat doppelt so viele wie Tom. Tom hat 6 weniger als Mia. Wie viele hat Tom?"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Jona      Lia: 3 mehr      Ben: 3-mal so viele\n4              7 = 4 + 3          12 = 3 · 4\n1              4 = 1 + 3           3 = 3 · 1\n\n„3 mehr“: Der Unterschied ist immer 3.\n„3-mal so viele“: Jonas Turm dreimal.\n\nUmgekehrt:\nLia hat 3 mehr. Jona hat 3 weniger.\nBen hat 3-mal so viele. Jona hat ein Drittel so viele.\n12 : 3 = 4\n\nLösungen Knobelkarten: Jona 4; Jona 6; Lia 10; Tom 6"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gleich hoch?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "„Jetzt heißen die Sätze: Lia hat 2 mehr als Jona. Ben hat 2-mal so viele wie Jona. Gibt es jetzt eine Zahl, bei der Lia und Ben gleich viele haben? Und bei 3 mehr und 3-mal so viele?“",
+   "kinder": "Probieren 1, 2 und 3 mit Würfeln.\nFinden: „Bei Jona 2 haben beide 4.“ Bei 3 mehr bleibt immer jemand vorn: Bei 1 führt Lia, ab 2 führt Ben.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Würfel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Rätsel schnell gehen. Die Kinder sehen, dass es von den Zahlen abhängt, ob zwei Vergleiche zum selben Ergebnis führen. Für das Stundenziel wird sie nicht gebraucht."
+  },
+  "dida": {
+   "exemplar": "An „3 mehr“ und „3-mal so viele“ lernen die Kinder zwei grundverschiedene Arten, Mengen zu vergleichen. Dieselbe Unterscheidung brauchen sie bei Preisen, Längen und Zeiten.",
+   "gegenwart": "Drittklässler vergleichen ständig: Wer hat mehr Sammelkarten, wessen Turm ist doppelt so hoch. Dabei mischen sich „mehr“ und „mal“ leicht, auch weil man im Alltag „dreimal mehr“ hört.",
+   "zukunft": "Das Vergleichen mit Vielfachen bereitet Vergrößern und Verkleinern, Zuordnungen und später Anteile und Prozente vor. Wer „ein Drittel so viele“ als Umkehrung von „dreimal so viele“ kennt, hat einen ersten Zugang zum Bruchbegriff.",
+   "struktur": "Beim additiven Vergleich bleibt der Unterschied fest, das Verhältnis ändert sich. Beim multiplikativen Vergleich bleibt das Verhältnis fest, der Unterschied wächst mit der Ausgangszahl. Jede Aussage lässt sich aus beiden Richtungen sagen.",
+   "zugang": "Zwei Sätze mit derselben Zahl 3 erzeugen die Frage, ob sie dasselbe meinen. Die Türme machen beides greifbar: Beim einen wird etwas aufgesteckt, beim anderen der ganze Turm vervielfacht.",
+   "reduktion": "Verglichen werden nur Anzahlen mit kleinen ganzen Zahlen, meist mit dem Faktor 3, auf den Bildern auch 2 und 4. Brüche werden nur als „ein Drittel so viele“ angesprochen. Größen wie Geld und Längen bleiben weg, damit die Sprache im Mittelpunkt steht.",
+   "methodik": "Zuerst wird vermutet, dann gebaut, erst danach gesprochen. Das Bauen mit denselben Zahlen lässt die Sätze unmittelbar vergleichen. Bilder kommen nach dem Material, weil sie nur gelesen werden können, wenn die Handlung schon bekannt ist. Die Rätsel verlangen, selbst einen Vergleich zu formulieren.",
+   "diff": "Alle bauen die Türme und lesen Bilder. Basis hat die Würfel bei jeder Aufgabe, die Bilder A bis C und den Lückensatz. Erweitert sagt voraus, bearbeitet Bild D und die Knobelkarten mit zwei Bedingungen. Entschieden wird nach der Tabelle: Wer die Zahlen für 10 richtig vorhersagt, bekommt eine Knobelkarte.",
+   "schwierig": "Ein Kind rechnet bei „3-mal so viele“ 4 + 3: den Ben-Turm in Jonas Blöcke zerlegen lassen, „Wie oft steckt Jonas Turm darin?“. Ein Kind dreht die Richtung um und gibt Jona 3 mehr: mit dem Finger auf den Namen vor „hat“ zeigen. Bei „ein Drittel“ wird malgenommen: fragen, ob Jona mehr oder weniger als Ben hat."
+  },
+  "ziele": [
+   "Der Schüler kann mit zwei Türmen aus Steckwürfeln richtig zu den Sätzen „3 mehr“ und „3-mal so viele“ die passende Anzahl legen.",
+   "Der Schüler kann an den eigenen Türmen in ganzen Sätzen den Unterschied zwischen „3 mehr“ und „3-mal so viele“ erklären.",
+   "Der Schüler kann zu Bildern von zwei Türmen zutreffend beide Vergleichssätze formulieren.",
+   "Der Schüler kann für ein Partnerkind selbstständig ein Vergleichsrätsel erfinden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zwei Türme",
+   "s": {
+    "titel": "Zwei Türme: mehr oder mal?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Die zwei Sätze",
+     "text": "Lia hat 3 mehr als Jona.\nBen hat 3-mal so viele wie Jona.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Baut beide Türme und füllt die Tabelle aus. In der ersten Spalte steht, wie viele Würfel Jona hat.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Jona",
+       "Lia hat 3 mehr",
+       "Ben hat 3-mal so viele",
+       "Wer hat mehr?"
+      ],
+      [
+       "4",
+       "[7]",
+       "[12]",
+       "[Ben]"
+      ],
+      [
+       "5",
+       "[8]",
+       "[15]",
+       "[Ben]"
+      ],
+      [
+       "2",
+       "[5]",
+       "[6]",
+       "[Ben]"
+      ],
+      [
+       "1",
+       "[4]",
+       "[3]",
+       "[Lia]"
+      ],
+      [
+       "10",
+       "[13]",
+       "[30]",
+       "[Ben]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "25,45,55,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Gibt es eine Zahl für Jona, bei der Lia und Ben gleich viele haben? Begründe.",
+     "loesung": "Nein. Bei 1 hat Lia mehr, ab 2 hat Ben mehr und der Abstand wächst.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bilder und Rätsel",
+   "s": {
+    "titel": "Bilder lesen und Rätsel schreiben",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 250' width='600' height='250'><text x='25' y='24' font-family='sans-serif' font-size='22' font-weight='bold' text-anchor='start'>A</text><text x='25' y='57' font-family='sans-serif' font-size='18' font-weight='normal' text-anchor='start'>Tom</text><rect x='70' y='40' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='88' y='40' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><text x='25' y='97' font-family='sans-serif' font-size='18' font-weight='normal' text-anchor='start'>Mia</text><rect x='70' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='88' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='106' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='124' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='142' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='160' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><text x='325' y='24' font-family='sans-serif' font-size='22' font-weight='bold' text-anchor='start'>B</text><text x='325' y='57' font-family='sans-serif' font-size='18' font-weight='normal' text-anchor='start'>Ali</text><rect x='370' y='40' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='388' y='40' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='406' y='40' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='424' y='40' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><text x='325' y='97' font-family='sans-serif' font-size='18' font-weight='normal' text-anchor='start'>Eva</text><rect x='370' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='388' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='406' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='424' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='442' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='460' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='478' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='496' y='80' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><text x='25' y='149' font-family='sans-serif' font-size='22' font-weight='bold' text-anchor='start'>C</text><text x='25' y='182' font-family='sans-serif' font-size='18' font-weight='normal' text-anchor='start'>Ole</text><rect x='70' y='165' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='88' y='165' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='106' y='165' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><text x='25' y='222' font-family='sans-serif' font-size='18' font-weight='normal' text-anchor='start'>Ida</text><rect x='70' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='88' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='106' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='124' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='142' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='160' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='178' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='196' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='214' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='232' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='250' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='268' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><text x='325' y='149' font-family='sans-serif' font-size='22' font-weight='bold' text-anchor='start'>D</text><text x='325' y='182' font-family='sans-serif' font-size='18' font-weight='normal' text-anchor='start'>Kim</text><rect x='370' y='165' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='388' y='165' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='406' y='165' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='424' y='165' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><rect x='442' y='165' width='18' height='24' fill='silver' stroke='black' stroke-width='2' /><text x='325' y='222' font-family='sans-serif' font-size='18' font-weight='normal' text-anchor='start'>Nico</text><rect x='370' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='388' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='406' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='424' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='442' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='460' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /><rect x='478' y='205' width='18' height='24' fill='white' stroke='black' stroke-width='2' /></svg>",
+     "ratio": 0.417,
+     "breite": 78,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schreibe zu jedem Bild: … hat … mehr als … . Und wenn es passt: … hat …-mal so viele wie … .",
+     "loesung": "A: Mia hat 4 mehr als Tom. Mia hat 3-mal so viele wie Tom.\nB: Eva hat 4 mehr als Ali. Eva hat 2-mal so viele wie Ali.\nC: Ida hat 9 mehr als Ole. Ida hat 4-mal so viele wie Ole.\nD: Nico hat 2 mehr als Kim. Ein Satz mit „mal so viele“ passt nicht, denn 7 ist kein Vielfaches von 5.",
+     "niveau": 2,
+     "z": 7,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde ein Rätsel für dein Partnerkind. Du darfst so beginnen: „Ich habe … . Du hast … mehr. Oder: …-mal so viele. Wie viele …?“",
+     "loesung": "Zum Beispiel: Ich habe 6. Du hast 3-mal so viele. Wie viele hast du? (18)",
+     "niveau": 1,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

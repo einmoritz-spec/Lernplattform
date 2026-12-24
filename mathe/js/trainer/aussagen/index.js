@@ -1,11 +1,11 @@
 // Trainer: Aussagen, Umkehrung und Gegenbeispiele
-import { wahl, mischen, artZweig } from '../gemeinsam.js';
+import { wahl, mischen, zufall } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Aussagen und Umkehrung';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 const WF = [{ id: 'w', text: 'wahr' }, { id: 'f', text: 'falsch' }];
-// Aussagen für die Stufe „leicht“: [Text, Wahrheitswert, Begründung bzw. Gegenbeispiel]
+// Aussagen zu „Wahr oder falsch?“: [Text, Wahrheitswert, Begründung bzw. Gegenbeispiel]
 const AUSSAGEN = [
   ['Jede durch 6 teilbare Zahl ist durch 3 teilbar.', 'w', 'Wer durch 6 teilbar ist, hat den Faktor 3.'],
   ['Jede durch 3 teilbare Zahl ist durch 6 teilbar.', 'f', 'Gegenbeispiel: 9 ist durch 3, aber nicht durch 6 teilbar.'],
@@ -59,7 +59,7 @@ const SAETZE = [
   { S: 'ein Dreieck', P: 'es', a: ['hat', 'zwei gleich große Winkel'], b: ['ist', 'gleichschenklig'], s: 'w', l: 'Gleiche Basiswinkel gelten genau im gleichschenkligen Dreieck.' },
   { S: 'ein Viereck', P: 'es', a: ['ist', 'ein Rechteck'], b: ['hat', 'vier rechte Winkel'], s: 'w', l: 'Vier rechte Winkel machen das Viereck zum Rechteck.' },
   { f: ['\\(x = 3\\)', '\\(x \\ne 3\\)', '\\(x^2 = 9\\)', '\\(x^2 \\ne 9\\)'], s: 'f', l: 'Gegenbeispiel: \\(x = -3\\).' },
-  { S: 'eine Zahl', P: 'sie', a: ['ist', 'durch 10 teilbar'], b: ['endet', 'auf 0'], s: 'w', l: 'Beides ist gleichwertig.' },
+  { S: 'eine Zahl', P: 'sie', a: ['ist', 'durch 10 teilbar'], b: ['endet', 'auf 0'], s: 'w', l: 'Endet eine Zahl auf 0, ist sie ein Vielfaches von 10.' },
   { S: 'eine Zahl', P: 'sie', a: ['ist', 'durch 9 teilbar'], b: ['hat', 'eine durch 3 teilbare Quersumme'], s: 'f', l: 'Gegenbeispiel: 12 hat die Quersumme 3, ist aber nicht durch 9 teilbar.' },
   { S: 'eine Zahl', P: 'sie', a: ['ist', 'durch 6 teilbar'], b: ['ist', 'durch 3 teilbar'], s: 'f', l: 'Gegenbeispiel: 9 ist durch 3, aber nicht durch 6 teilbar.' },
   { S: 'eine Zahl', P: 'sie', a: ['endet', 'auf 5'], b: ['ist', 'durch 5 teilbar'], s: 'f', l: 'Gegenbeispiel: 10 ist durch 5 teilbar, endet aber auf 0.' },
@@ -90,10 +90,14 @@ function wennDann(e, { vertauscht = false, nicht = false } = {}) {
     return `Wenn ${x}, dann ${y}.`;
   }
   const [va, pa] = e.a, [vb, pb] = e.b;
-  const sub = ([v, p]) => `${e.S} ${nicht ? 'nicht ' : ''}${p} ${v}`;
+  // Relativsatz („zwei Winkel, die …“): das Verb steht davor, nicht dahinter
+  const sub = ([v, p]) => {
+    const [kern, rel] = p.split(', die ');
+    return `${e.S} ${nicht ? 'nicht ' : ''}${kern} ${v}${rel ? `, die ${rel},` : ''}`;
+  };
   const haupt = ([v, p]) => `${v} ${e.P} ${nicht ? 'nicht ' : ''}${p}`;
   const satz = vertauscht ? `Wenn ${sub([vb, pb])}, dann ${haupt([va, pa])}.` : `Wenn ${sub([va, pa])}, dann ${haupt([vb, pb])}.`;
-  return satz.replace(/nicht ein /g, 'kein ').replace(/nicht eine /g, 'keine ');
+  return satz.replace(/,\./g, '.').replace(/,,/g, ',').replace(/nicht ein /g, 'kein ').replace(/nicht eine /g, 'keine ');
 }
 
 const ja_nein = [{ id: 'j', text: 'ja' }, { id: 'n', text: 'nein' }];
@@ -159,36 +163,99 @@ const GEGEN = [
   },
 ];
 
-function neueAufgabeStufe(stufe) {
-  if (stufe === 'leicht') {
-    let auswahl = mischen(AUSSAGEN).slice(0, 3);
-    // nicht alle drei gleich: sonst rät man nach Muster
-    if (auswahl.every((x) => x[1] === auswahl[0][1])) {
-      const andere = mischen(AUSSAGEN.filter((x) => x[1] !== auswahl[0][1]))[0];
-      auswahl = [auswahl[0], auswahl[1], andere];
-    }
-    return folge({ text: 'Entscheide, ob die Aussagen wahr oder falsch sind.', schritte: auswahl.map(([t, s, l], i) => auswahlSchritt({ id: `a${i}`, titel: `Aussage ${i + 1}`, frage: t, optionen: WF, soll: s, tipps: ['Eine Aussage ist falsch, sobald es ein Gegenbeispiel gibt.'], loesung: l })) });
-  }
-  if (stufe === 'mittel') {
-    const e = wahl(SAETZE);
-    const orig = wennDann(e), richtig = wennDann(e, { vertauscht: true });
-    const optionen = mischen([richtig, orig, wennDann(e, { nicht: true })]).map((t) => ({ id: t, text: t }));
-    return folge({ text: `Gegeben ist die Aussage: ${orig}`, schritte: [
-      auswahlSchritt({ id: 'u', titel: 'Umkehrung', frage: 'Wie lautet die Umkehrung?', optionen, soll: richtig, tipps: ['Bei der Umkehrung tauschen Voraussetzung und Folgerung die Plätze.'], loesung: richtig }),
-      auswahlSchritt({ id: 'w', titel: 'Wahrheitsgehalt', frage: 'Ist die Umkehrung wahr?', optionen: WF, soll: e.s, tipps: ['Suche ein Gegenbeispiel.'], loesung: e.l }),
-    ] });
-  }
-  const g = wahl(GEGEN)();
-  return folge({ text: g.text.includes('Widerlege') ? g.text : `${g.text} Widerlege sie mit einem Gegenbeispiel.`, schritte: g.schritte });
+// ---------- Wahr oder falsch: drei Schwierigkeiten ----------
+const MEHR = [
+  ['Jede durch 10 teilbare Zahl ist auch durch 5 teilbar.', 'w', 'Wegen \\(10 = 2 \\cdot 5\\) steckt die 5 in jedem Vielfachen von 10.'],
+  ['Jedes Dreieck hat mindestens zwei spitze Winkel.', 'w', 'Zwei Winkel ab 90° wären zusammen schon mindestens 180°.'],
+  ['Ein Dreieck kann zwei rechte Winkel haben.', 'f', 'Zwei rechte Winkel sind schon 180°, für den dritten bliebe nichts übrig.'],
+  ['Das Produkt zweier negativer Zahlen ist negativ.', 'f', 'Gegenbeispiel: \\((-2) \\cdot (-3) = 6\\).'],
+  ['Wenn man eine Zahl durch eine Zahl zwischen 0 und 1 teilt, wird das Ergebnis immer größer als die Zahl.', 'f', 'Gegenbeispiel: \\(-4 : 0{,}5 = -8\\) ist kleiner als \\(-4\\). Auch bei 0 stimmt es nicht.'],
+  ['Jedes Viereck mit vier gleich langen Seiten ist ein Parallelogramm.', 'w', 'Es ist eine Raute, und jede Raute ist ein Parallelogramm.'],
+  ['Für alle reellen Zahlen \\(a\\) und \\(b\\) gilt: \\(|a + b| = |a| + |b|\\).', 'f', 'Gegenbeispiel: \\(a = 2\\), \\(b = -2\\): \\(0 \\ne 4\\).'],
+  ['Für jede natürliche Zahl \\(n\\) ist \\(n^2 + n\\) gerade.', 'w', '\\(n^2 + n = n(n+1)\\): Von zwei Nachbarzahlen ist eine gerade.'],
+  ['Für jede natürliche Zahl \\(n\\) ist \\(n^2 + n + 11\\) eine Primzahl.', 'f', 'Gegenbeispiel: \\(n = 10\\): \\(121 = 11 \\cdot 11\\).'],
+  ['Zwei Rechtecke mit gleichem Flächeninhalt haben auch den gleichen Umfang.', 'f', 'Gegenbeispiel: \\(4 \\times 4\\) hat Umfang 16, \\(2 \\times 8\\) hat Umfang 20.'],
+  ['Die Summe aus einer Zahl und ihrem Quadrat ist nie negativ.', 'f', 'Gegenbeispiel: \\(x = -0{,}5\\): \\(-0{,}5 + 0{,}25 < 0\\).'],
+];
+const ALLE_AUSSAGEN = [...AUSSAGEN, ...MEHR];
+const hat = (t, ...teile) => teile.some((x) => t.includes(x));
+const SCHWER = ALLE_AUSSAGEN.filter(([t]) => hat(t, 'reellen', 'x^2', 'natürliche Zahl \\(n', 'gleichem Flächeninhalt', 'ihrem Quadrat', 'zwischen 0 und 1'));
+const MITTEL = ALLE_AUSSAGEN.filter((x) => !SCHWER.includes(x) && hat(x[0], 'Raute', 'Parallelogramm', 'Summe', 'Produkt', 'und durch', 'Diagonalen', 'Sehne', 'Primzahl', 'spitze', 'Dreiecke', 'Geraden'));
+const LEICHT = ALLE_AUSSAGEN.filter((x) => !SCHWER.includes(x) && !MITTEL.includes(x));
+
+function wahrFalsch(stufe) {
+  const pool = { leicht: LEICHT, mittel: MITTEL, schwer: SCHWER }[stufe], n = stufe === 'leicht' ? 3 : 4;
+  let auswahl = mischen(pool).slice(0, n);
+  // nicht alle gleich: sonst rät man nach Muster
+  if (auswahl.every((x) => x[1] === auswahl[0][1])) auswahl[n - 1] = wahl(pool.filter((x) => x[1] !== auswahl[0][1]));
+  const tipp = stufe === 'schwer' ? 'Teste auch negative Zahlen, die 0 und Zahlen zwischen 0 und 1.' : 'Eine Aussage ist falsch, sobald es ein einziges Gegenbeispiel gibt.';
+  return folge({ text: 'Entscheide, ob die Aussagen wahr oder falsch sind.', schritte: auswahl.map(([t, s, l], i) => auswahlSchritt({ id: `a${i}`, titel: `Aussage ${i + 1}`, frage: t, optionen: WF, soll: s, tipps: [tipp], loesung: l })) });
 }
 
-// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+// ---------- Umkehrung ----------
+function umkehrung(stufe) {
+  // leicht: nur Sätze in Worten, sonst alle
+  const e = wahl(stufe === 'leicht' ? SAETZE.filter((x) => !x.f && !x.S.includes('\\(')) : SAETZE);
+  const orig = wennDann(e), richtig = wennDann(e, { vertauscht: true });
+  const falschNicht = wennDann(e, { nicht: true });
+  const optionen = mischen([richtig, orig, falschNicht]).map((t) => ({ id: t, text: t }));
+  const schritte = [
+    auswahlSchritt({ id: 'u', titel: 'Umkehrung', frage: 'Wie lautet die Umkehrung?', optionen, soll: richtig, tipps: ['Bei der Umkehrung tauschen Voraussetzung und Folgerung die Plätze.'], loesung: richtig }),
+    auswahlSchritt({ id: 'w', titel: 'Wahrheitsgehalt', frage: 'Ist die Umkehrung wahr?', optionen: WF, soll: e.s, tipps: ['Lies die Umkehrung genau. Gilt sie wirklich immer?', 'Suche ein Gegenbeispiel.'], loesung: e.l }),
+  ];
+  if (stufe === 'mittel') schritte.push(auswahlSchritt({ id: 'g', titel: 'Genau dann, wenn', frage: 'Darf man aus Satz und Umkehrung einen „Genau dann, wenn“-Satz bilden?', optionen: ja_nein, soll: e.s === 'w' ? 'j' : 'n', tipps: ['„Genau dann, wenn“ bedeutet: Beide Richtungen gelten.'], loesung: e.s === 'w' ? 'Ja. Der Satz und seine Umkehrung sind beide wahr.' : 'Nein. Der Satz ist wahr, die Umkehrung aber nicht.' }));
+  if (stufe === 'schwer') {
+    const kontra = wennDann(e, { vertauscht: true, nicht: true });
+    schritte.push(
+      auswahlSchritt({ id: 'k', titel: 'Vertauschen und verneinen', frage: 'Welcher Satz entsteht, wenn du Voraussetzung und Folgerung vertauschst und beide verneinst?', optionen: mischen([kontra, falschNicht, richtig]).map((t) => ({ id: t, text: t })), soll: kontra, tipps: ['Zuerst die Umkehrung bilden.', 'Dann in beiden Teilsätzen „nicht“ oder „kein“ einsetzen.'], loesung: kontra }),
+      auswahlSchritt({ id: 'kw', titel: 'Gilt dieser Satz?', frage: 'Ist dieser neue Satz wahr?', optionen: WF, soll: 'w', tipps: ['Der Ausgangssatz ist wahr. Stell dir vor, die Folgerung trifft nicht zu. Kann dann die Voraussetzung stimmen?'], loesung: 'Wahr. Würde die Voraussetzung gelten, dann auch die Folgerung. Fehlt die Folgerung, kann also die Voraussetzung nicht gelten.' }),
+    );
+  }
+  return folge({ text: `Gegeben ist die wahre Aussage: ${orig}`, schritte });
+}
+
+// ---------- Gegenbeispiel: leicht wird aus Vorschlägen gewählt ----------
+const de = (v) => String(v).replace('.', '{,}');
+function auswahlBeispiel(behauptung, richtig, andere, tipp, pruefen, warum) {
+  const optionen = mischen([richtig, ...andere]).map((v) => ({ id: String(v), text: `\\(${de(v)}\\)` }));
+  return folge({ text: `Behauptung: „${behauptung}“ Die Behauptung ist falsch.`, schritte: [
+    auswahlSchritt({ id: 'g', titel: 'Gegenbeispiel wählen', frage: 'Welche Zahl ist ein Gegenbeispiel?', optionen, soll: String(richtig), tipps: ['Ein Gegenbeispiel erfüllt die Voraussetzung, aber nicht die Folgerung.', tipp], loesung: warum }),
+    pruefen,
+  ] });
+}
+const LEICHT_GEGEN = [
+  () => {
+    const a = zufall(2, 12), k = wahl([5, 7, 9, 11]), m = zufall(1, 5), r = a * k;
+    return auswahlBeispiel(`Jede durch ${a} teilbare Zahl ist auch durch ${2 * a} teilbar.`, r, [2 * a * m, 2 * a * (m + 2), r + 1], `Prüfe zuerst: Welche Zahlen sind durch ${a} teilbar?`,
+      zahlSchritt({ id: 'r', titel: 'Prüfen', frage: `Welcher Rest bleibt, wenn du ${r} durch ${2 * a} teilst?`, felder: [{ label: 'Rest =', soll: a }], tipps: [`Wie oft passt ${2 * a} ganz in ${r}?`], loesung: `\\(${r} = ${(k - 1) / 2} \\cdot ${2 * a} + ${a}\\), Rest ${a}` }),
+      `${r} ist durch ${a} teilbar, aber nicht durch ${2 * a}.`);
+  },
+  () => {
+    const n = zufall(2, 12);
+    return auswahlBeispiel('Das Doppelte einer Zahl ist immer größer als die Zahl selbst.', -n, [zufall(1, 9), zufall(10, 20), 0.5], 'Probiere auch negative Zahlen aus.',
+      zahlSchritt({ id: 'r', titel: 'Prüfen', frage: `Wie groß ist das Doppelte von \\(${-n}\\)?`, felder: [{ label: '2x =', soll: -2 * n }], tipps: ['Mal 2 rechnen, das Vorzeichen bleibt.'], loesung: `\\(2 \\cdot (${-n}) = ${-2 * n}\\), und \\(${-2 * n} < ${-n}\\)` }),
+      `\\(${-2 * n}\\) ist kleiner als \\(${-n}\\).`);
+  },
+  () => {
+    const x = zufall(2, 9) / 10;
+    return auswahlBeispiel('Das Quadrat einer Zahl ist immer mindestens so groß wie die Zahl selbst.', x, [zufall(2, 6), -zufall(2, 6), 1], 'Probiere Zahlen zwischen 0 und 1.',
+      zahlSchritt({ id: 'r', titel: 'Prüfen', frage: `Berechne \\(${de(x)}^2\\).`, felder: [{ label: 'x^2 =', soll: +(x * x).toFixed(2) }], tol: 0.001, tipps: [`\\(${de(x)} \\cdot ${de(x)}\\)`], loesung: `\\(${de(x)}^2 = ${de(+(x * x).toFixed(2))}\\), und das ist kleiner als \\(${de(x)}\\)` }),
+      `\\(${de(x)}^2\\) ist kleiner als \\(${de(x)}\\).`);
+  },
+];
+function gegenbeispiel(stufe) {
+  if (stufe === 'leicht') return wahl(LEICHT_GEGEN)();
+  const g = wahl((stufe === 'mittel' ? [0, 4, 5] : [1, 2, 3, 6]).map((i) => GEGEN[i]))();
+  return folge({ text: g.text, schritte: g.schritte });
+}
+
 export const arten = [
   { id: 'wahrfalsch', titel: 'Wahr oder falsch?' },
   { id: 'umkehrung', titel: 'Umkehrung' },
   { id: 'gegenbeispiel', titel: 'Gegenbeispiel finden' },
 ];
+const POOLS = { wahrfalsch: wahrFalsch, umkehrung, gegenbeispiel };
 export function neueAufgabe(stufe, art) {
-  ({ stufe } = artZweig(art, { wahrfalsch: 'leicht', umkehrung: 'mittel', gegenbeispiel: 'schwer' }, stufe));
-  return neueAufgabeStufe(stufe);
+  if (!art || art === 'mix') art = wahl(arten).id;
+  return POOLS[art](stufe);
 }

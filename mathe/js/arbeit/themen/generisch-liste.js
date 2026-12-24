@@ -9,7 +9,8 @@ export const GENERISCH = {
     "rechenregeln",
     "teilbarkeit",
     "ggtkgv",
-    "ganzezahlen"
+    "ganzezahlen",
+    "text-natuerlich"
   ],
   "gleichungssysteme-zwei-variablen": [
     "lgsparam",
@@ -17,18 +18,21 @@ export const GENERISCH = {
     "text-lgs2"
   ],
   "einfache-gleichungen": [
-    "umkehraufgabe"
+    "umkehraufgabe",
+    "terme56"
   ],
   "brueche": [
     "zahlenstrahl",
     "gemischtezahlen",
     "bruchrechnen",
     "bruchteile",
-    "bruchdezimal"
+    "bruchdezimal",
+    "text-brueche"
   ],
   "groessen": [
     "einheiten",
-    "massstab"
+    "massstab",
+    "text-groessen"
   ],
   "dezimalbrueche": [
     "stellenwert",
@@ -48,7 +52,8 @@ export const GENERISCH = {
     "ungleichungen",
     "gleichungen",
     "formeln",
-    "text-gleichungen"
+    "text-gleichungen",
+    "betragsgleichungen"
   ],
   "arbeiten-mit-variablen": [
     "aussagen",
@@ -78,7 +83,8 @@ export const GENERISCH = {
   "dreiecke-und-vierecke": [
     "dreieckspunkte",
     "dreieckskonstruktion",
-    "vierecke"
+    "vierecke",
+    "dreiecke"
   ],
   "grundbegriffe-und-abbildungen": [
     "symmetrie",
@@ -97,7 +103,8 @@ export const GENERISCH = {
   "koerper": [
     "pyramidenstumpf",
     "koerper",
-    "text-koerper"
+    "text-koerper",
+    "koerperdarstellung"
   ],
   "aehnlichkeit": [
     "strahlensaetze",
@@ -106,7 +113,8 @@ export const GENERISCH = {
   "satzgruppe-des-pythagoras": [
     "pythagoras2",
     "pythagoras",
-    "kathetensatz"
+    "kathetensatz",
+    "text-pythagoras"
   ],
   "trigonometrie": [
     "drehwinkel",
@@ -118,7 +126,9 @@ export const GENERISCH = {
     "lagebeziehungen",
     "schnittgerade",
     "abstaende",
-    "ebenenformen"
+    "ebenenformen",
+    "geraden-raum",
+    "schnittwinkel"
   ],
   "kreise-in-koordinaten": [
     "kreisgleichung",
@@ -134,7 +144,8 @@ export const GENERISCH = {
     "steigung",
     "geradengleichung",
     "schnittpunkt",
-    "text-lineare-funktionen"
+    "text-lineare-funktionen",
+    "lineare-eigenschaften"
   ],
   "quadratische-gleichungen-und-funktionen": [
     "bruchgl2",
@@ -159,7 +170,9 @@ export const GENERISCH = {
     "umkehrfunktion",
     "parameter-erkennen",
     "wachstum",
-    "text-funktionsklassen"
+    "text-funktionsklassen",
+    "funktionen-veraendern",
+    "trig-gleichungen"
   ],
   "grenzwerte-und-aenderungsraten": [
     "grenzwerte",
@@ -176,14 +189,17 @@ export const GENERISCH = {
     "tangente",
     "extremwert",
     "steckbrief",
-    "text-differential"
+    "text-differential",
+    "ableitungsgraph",
+    "funktionenscharen"
   ],
   "integralrechnung": [
     "rotationsvolumen",
     "stammfunktionen",
     "flaechen",
     "aufleiten",
-    "text-integral"
+    "text-integral",
+    "bestimmtes-integral"
   ],
   "daten-darstellen": [
     "zufall56",
@@ -199,11 +215,13 @@ export const GENERISCH = {
   ],
   "mehrstufige-zufallsversuche": [
     "kombinatorik",
-    "baumdiagramm"
+    "baumdiagramm",
+    "text-wahrscheinlichkeit"
   ],
   "haeufigkeitsverteilungen": [
     "streuung",
-    "boxplot"
+    "boxplot",
+    "histogramm"
   ],
   "zufallsgroessen": [
     "erwartungswert",
@@ -222,6 +240,7 @@ export const GENERISCH = {
   "normalverteilung-und-intervalle": [
     "hypothesentest",
     "beurteilende-statistik",
-    "normalverteilung"
+    "normalverteilung",
+    "text-normalverteilung"
   ]
 };

@@ -13,6 +13,6 @@ export const bausteine = bauePaket('zufallsgroessen', {
     const E = a * 0.5 + b * 0.5;
     return { text: `Eine Zufallsgröße nimmt die Werte ${a} und ${b} jeweils mit der Wahrscheinlichkeit 0,5 an. Ina berechnet \\(E(X)\\).`, zeilen: [`E(X) = ${a} \\cdot 0{,}5 \\cdot ${b} \\cdot 0{,}5`, `E(X) = ${String(a * b * 0.25).replace('.', '{,}')}`], fz: 0, erkl: 'Die Produkte \\(x_i \\cdot p_i\\) werden addiert, nicht multipliziert.', frage2: 'Wie groß ist der Erwartungswert richtig?', label: 'E(X) =', soll: E, tol: 0.011, loes2: `\\(${a} \\cdot 0{,}5 + ${b} \\cdot 0{,}5 = ${String(E).replace('.', '{,}')}\\)` }; },
   begr: () => ({ text: 'Ein Spiel kostet 2 € Einsatz, der Erwartungswert der Auszahlung beträgt 1,50 €.', frage: 'Was bedeutet das auf lange Sicht?', optionen: ['Man verliert im Mittel 0,50 € pro Spiel.', 'Man gewinnt 1,50 € pro Spiel.', 'Man gewinnt immer.', 'Das Spiel ist fair.'], loesung: '\\(1{,}50 - 2 = -0{,}50\\)' }),
-  zuord: () => ({ text: 'Ordne jedem Begriff die Bedeutung zu.', optionen: ['mittlerer Wert auf lange Sicht', 'Maß für die Streuung', 'Wurzel der Varianz'], paare: [['Erwartungswert', 0], ['Varianz', 1], ['Standardabweichung', 2]], afb: 1 }),
+  zuord: () => ({ text: 'Ordne jedem Begriff die Bedeutung zu.', optionen: ['mittlerer Wert auf lange Sicht', 'mittlere quadratische Abweichung vom Erwartungswert', 'Wurzel der Varianz'], paare: [['Erwartungswert', 0], ['Varianz', 1], ['Standardabweichung', 2]], afb: 1 }),
 });
 void zufall;

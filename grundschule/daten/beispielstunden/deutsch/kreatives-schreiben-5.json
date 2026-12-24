@@ -1,0 +1,624 @@
+{
+ "thema": "deutsch/kreatives-schreiben",
+ "titel": "Mir fällt nichts ein! Fünf Minuten, in denen der Stift weiterläuft",
+ "kurz": "Die Kinder erleben die Sperre vor dem perfekten Satz, schreiben fünf Minuten frei und machen aus einer Fundstelle den Anfang eines Textes.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Freischreiben in eigene Texte hineinfinden und mit Schreibblockaden konstruktiv umgehen",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "mit Schreibblockaden konstruktiv umgehen"
+   }
+  },
+  "grobziel2": "Sich im Gespräch über Erfahrungen beim Schreiben mit konstruktiven Beiträgen beteiligen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "sich mit konstruktiven Beiträgen in vertrauten Gesprächssituationen beteiligen"
+   }
+  },
+  "kinderziel": "Ich probiere aus, wie mein Stift weiterläuft, auch wenn mir erst nichts einfällt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in fünf Minuten Freischreiben",
+     "mass": "ohne zu streichen oder zu verbessern",
+     "inhalt": "eigene Einfälle zu einem Startwort",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Startwortkarte, Hilfekarte und auch nur einzelnen Wörtern",
+     "erw": "mit eigenem Startwort und Wechsel in die Ich-Form eines Dings"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im eigenen Freitext",
+     "mass": "nach einem eigenen Eindruck",
+     "inhalt": "eine Fundstelle für einen neuen Anfang",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "ein Wort oder eine Wortgruppe unterstreichen",
+     "erw": "eine ganze Stelle unterstreichen und sagen, was an ihr reizt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "ausgehend von der Fundstelle",
+     "mass": "in mindestens zwei verständlichen Sätzen",
+     "inhalt": "einen Anfang für einen eigenen Text",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "zwei Sätze mit vorgegebenem Satzbeginn",
+     "erw": "zwei verschiedene Anfänge und eine begründete Wahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "am eigenen Erlebnis",
+     "inhalt": "eine Hilfe gegen den stockenden Anfang",
+     "op": "beschreiben"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mir half …“",
+     "erw": "mit Begründung, wann die Hilfe nicht reicht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Der perfekte erste Satz",
+    "min": 6,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält ein leeres Blatt hoch und wartet. Schreibt DRAUSSEN an die Tafel und teilt das Arbeitsblatt aus.\nSagt: „Schreibt bei Aufgabe 1 den allerbesten ersten Satz dazu. Er muss sofort perfekt sein: spannend, schön und ohne Fehler. Ihr habt zwei Minuten.“ Stellt den Timer.\nSagt danach: „Das war absichtlich schwer. Niemand muss den Satz zeigen. Was ist in eurem Kopf passiert?“\nSchreibt die Antworten unter „Was bremst“ an die Tafel.\nSagt: „Wenn einem nichts einfällt oder man nicht anfangen kann, nennt man das Schreibblockade. Heute probiert ihr einen Trick dagegen aus.“",
+    "kinder": "Schreiben auf dem Blatt bei Aufgabe 1 einen Satz oder sitzen davor.\nNennen zum Beispiel: „Mir ist nichts eingefallen.“ „Ich habe dauernd durchgestrichen.“ „Ich hatte Angst, dass er doof ist.“ „Bei mir ging es gut.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt"
+     },
+     {
+      "typ": "frei",
+      "name": "1 leeres DIN-A4-Blatt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die übertriebene Vorgabe macht für kurze Zeit erlebbar, wie Anspruch den Anfang bremst. So hat der folgende Trick ein Problem, das er lösen soll.",
+    "kommentarAp": "Die Lehrkraft nimmt den Druck sofort wieder heraus. Wem der Satz leicht fiel, gehört genauso dazu."
+   },
+   {
+    "phase": "Erarbeitungsphase: Der Stift läuft weiter",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Unser Ziel: Fünf Minuten schreiben, ohne anzuhalten. Danach holt ihr euch daraus einen Anfang.“\nSchreibt eine Minute lang groß an die Tafel und spricht mit, zum Beispiel: „Draußen ist es grau und ich denke an meine Stiefel die Stiefel die Stiefel mir fällt nichts ein nichts ein da klappert ein Fenster“.\nFragt: „Was habe ich gemacht, als nichts mehr kam? Was habe ich nicht gemacht?“\nDeckt die vorher an die Tafel geschriebenen Regeln von der Regelkarte auf und liest sie vor. Sagt: „Euren Freitext liest niemand, auch ich nicht, außer ihr zeigt ihn.“",
+    "kinder": "Antworten: „Sie haben ein Wort wiederholt.“ „Sie haben geschrieben, dass nichts kommt.“ „Sie haben nichts durchgestrichen.“\nLesen die Regeln mit und fragen nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarte Freischreiben"
+     }
+    ],
+    "kommentar": "Die Kinder sehen am Beispiel, dass auch stockende und banale Sätze zählen. Ohne dieses Vorbild würden viele wieder auf den guten Satz warten.",
+    "kommentarAp": "Die Lehrkraft macht sich als Schreibende mit stockenden Sätzen sichtbar. Das entlastet Kinder, die sich für ihr Stocken schämen."
+   },
+   {
+    "phase": "Schreibphase: Fünf Minuten ohne Stopp",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je ein liniertes Blatt und legt die Startwörter aus: „Nimm ein Wort oder ein eigenes. Du darfst auch ganz woanders landen.“\nSagt: „Wenn das Signal kommt, legt den Stift weg. Vorher läuft er.“ Stellt den Timer auf fünf Minuten.\nSagt leise zu den Kindern mit dem Zusatz: „Wenn dein Stift zum ersten Mal stockt, schreib als das Ding oder das Wetter weiter: Ich …“\nSchreibt sichtbar selbst mit und geht nicht lesend durch die Reihen.\nGibt nach dem Signal eine halbe Minute zum Händeausschütteln.",
+    "kinder": "Wählen ein Startwort und schreiben fünf Minuten auf ihr eigenes Blatt.\nSchauen bei Stockungen auf die Hilfekarte.\nSchütteln die Schreibhand aus.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Startwörter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Hilfen, wenn der Stift stehen will"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 liniertes DIN-A4-Blatt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die feste kurze Zeit ist eine überschaubare Zusage an zögernde Kinder. Die stille, mitschreibende Lehrkraft zeigt, dass gerade niemand bewertet wird.",
+    "kommentarAp": "Ein gemeinsamer stiller Schreibraum ohne Blicke auf fremde Blätter.",
+    "auftrag": [
+     "8 Minuten, davon 5 Minuten Schreiben",
+     "Schreibe, ohne anzuhalten, ohne zu streichen und ohne zu verbessern.",
+     "Allein",
+     "Startwörter und Hilfekarte",
+     "Fertig, wenn das Signal kommt.",
+     "Nur du selbst schaust darauf.",
+     "Liniertes Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt ein Startwort mit Bild und legt die Hilfekarte neben das Blatt. Einzelne Wörter und Wortgruppen zählen genauso wie Sätze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt ein eigenes Startwort. Stockt der Stift zum ersten Mal, schreibt das Kind als das Ding oder das Wetter weiter, in der Ich-Form."
+     }
+    ]
+   },
+   {
+    "phase": "Vertiefungsphase: Von der Fundstelle zum Anfang",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Jetzt kommt die zweite Runde. Lies deinen Freitext leise. Unterstreiche eine Stelle, die dich überrascht, komisch ist oder gut klingt.“\nZeigt an der eigenen Tafelzeile: unterstreicht „die Stiefel die Stiefel“ und macht daraus: „Die Stiefel standen vor der Tür und gehörten niemandem.“\nSagt: „Schreib die Stelle bei Aufgabe 2 ab und mach bei Aufgabe 3 einen Anfang daraus. Jetzt darfst du streichen und verbessern.“\nFragt einzelne Kinder: „Was soll nach deinem Anfang passieren?“",
+    "kinder": "Lesen leise, unterstreichen eine Stelle und schreiben sie ab.\nSchreiben daraus zwei bis vier Sätze, streichen und ändern Wörter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt"
+     },
+     {
+      "typ": "frei",
+      "name": "Freitextblatt"
+     }
+    ],
+    "kommentar": "Erst jetzt wird ausgewählt und verbessert. Die Trennung zeigt, dass Einfallen und Überarbeiten zwei verschiedene Arbeiten sind.",
+    "kommentarAp": "Wer keine Stelle findet, bekommt Zeit und die Frage „Welches Wort magst du?“, nicht den Hinweis, dass der Text zu kurz ist.",
+    "auftrag": [
+     "11 Minuten",
+     "Suche eine Fundstelle und schreibe daraus einen Anfang.",
+     "Allein",
+     "Tafelbeispiel, Satzanfänge auf der Hilfekarte",
+     "Fertig, wenn mindestens zwei Sätze dastehen.",
+     "Lies deinen Anfang flüsternd.",
+     "Aufgaben 2 und 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Unterstreicht ein Wort oder eine Wortgruppe und schreibt zwei Sätze, der erste darf mit „Als …“ oder „Eines Tages …“ beginnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt aus derselben Fundstelle zwei verschiedene Anfänge, einen spannenden und einen lustigen, und kreuzt den an, der weitergehen soll."
+     }
+    ]
+   },
+   {
+    "phase": "Präsentationsphase: Nur die Fundstelle wird geteilt",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Vorlesen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Lest nur Aufgabe 2 und 3 vor. Der Freitext bleibt umgedreht. Wer nicht vorlesen mag, sagt: Heute höre ich zu.“\nZeigt die Satzanfänge: „Neugierig macht mich …“ und „Ich möchte wissen …“\nBittet zum Schluss zwei Freiwillige, Fundstelle und Anfang laut zu lesen.",
+    "kinder": "Lesen dem Partnerkind Fundstelle und Anfang vor oder hören nur zu.\nSagen: „Neugierig macht mich, wem die Stiefel gehören.“\nZwei Kinder lesen vor, die anderen hören zu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge für die Rückmeldung"
+     }
+    ],
+    "kommentar": "Eine Frage zum Anfang zeigt dem schreibenden Kind, dass sein Einfall weiterführt. Geteilt wird nur, was es selbst ausgewählt hat.",
+    "kommentarAp": "Zuhören ohne Bewertung. Ob jemand liest, entscheidet jedes Kind selbst.",
+    "auftrag": [
+     "4 Minuten zu zweit, 2 Minuten im Plenum",
+     "Lies Fundstelle und Anfang vor und höre eine Rückfrage.",
+     "Zu zweit",
+     "Zwei Satzanfänge an der Tafel",
+     "Fertig, wenn jedes Kind eine Rückfrage gehört oder gestellt hat.",
+     "Daumen: Ich habe eine Frage gestellt oder bekommen.",
+     "Aufgaben 2 und 3"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hilft beim Anfangen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Denk an den perfekten Satz und an das Freischreiben. Wobei kam dein Stift besser in Gang? Kreuze es bei Aufgabe 4 an und schreib auf, was dir hilft.“\nFragt: „Was hat dir geholfen? Was hat nicht geholfen?“ Schreibt die Antworten auf das Plakat „Wenn mir nichts einfällt“.\nSagt: „Freischreiben ist ein Trick von mehreren. Wer etwas anderes braucht, darf malen, erzählen oder ein Cluster machen.“\nDaumenprobe: „Ich weiß, womit ich beim nächsten Mal anfange.“",
+    "kinder": "Kreuzen an und schreiben bei Aufgabe 4.\nSagen zum Beispiel: „Beim Freischreiben musste ich nicht so lange überlegen.“ „Das Wiederholen hat geholfen.“ „Bei mir war die Uhr nervig.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat und dicker Stift"
+     }
+    ],
+    "kommentar": "Der Vergleich zweier eigener Schreibversuche macht die Erfahrung sichtbar, ohne Texte zu bewerten. Auch ein „hat nicht geholfen“ ist ein nützliches Ergebnis.",
+    "kommentarAp": "Jede Erfahrung wird gleich ernst genommen. Niemand muss etwas aus seinem Text erzählen."
+   }
+  ],
+  "material": "Je Kind: Arbeitsblatt, 1 liniertes DIN-A4-Blatt (Lineatur 4), Füller oder Stift\nFür die Klasse: 1 leeres Blatt zum Zeigen, Timer, Plakat „Wenn mir nichts einfällt“ mit dickem Stift, Karten k1 bis k4",
+  "notizen": "Plan B\n– Ein Kind schreibt gar nicht: daneben setzen, das erste Wort laut sagen lassen und aufschreiben, dann weiterschreiben lassen.\n– Unruhe beim Freischreiben: Timer weg vom Blickfeld, Fenster zu, nach dem Signal erst reden.\n– Zeit knapp: Präsentation nur zu zweit, ohne Vorlesen im Plenum.\nErwartete Ergebnisse\n– Viele empfinden das Freischreiben als leichter. Wem der perfekte Satz leichter fiel, sagt, warum. Das bleibt so stehen.\nOrganisation\n– Freitexte bleiben bei den Kindern und werden nicht eingesammelt oder korrigiert.\n– Zeigt ein Kind etwas, das Sorge macht, vertraulich und ruhig nachfragen und die Schulregeln zum Kinderschutz beachten.",
+  "sachanalyse": "Wenn nichts kommt\n– Eine Schreibblockade ist die Unfähigkeit, etwas zu schreiben oder zu verfassen, zum Beispiel weil Einfälle ausbleiben [[dwdsblok]]\n– Für das Schreiben an Universitäten nennt die Psychologische Beratung der FU Berlin mangelnde Kenntnisse der Arbeitstechniken und Anforderungen als häufigste Ursache [[fupuesch]]\n– Dort wird auch beschrieben, dass der innere Zwang, Grandioses leisten zu müssen, das Zeigen eigener Ergebnisse erschweren kann [[fupuesch]]\nFreischreiben (Anleitung für Studierende)\n– Beim Freewriting hält man Gedanken möglichst schnell und unzensiert fest [[tudfree]]\n– Man schaut nicht zurück und streicht nichts, sprachliche Richtigkeit spielt dabei keine Rolle [[tudfree]]\n– Stockt der Schreibfluss, kann man den letzten Satz oder das letzte Wort wiederholen [[tudfree]]\n– Die Anleitung rät zu einem Zeitrahmen von 5 bis 10 Minuten, in dem man nicht aufhört zu schreiben [[tudfree]]\nIn der Grundschule\n– Angst vor Fehlern kann beim Schreiben zu Blockaden führen, deshalb bleiben Rechtschreibung und Grammatik beim kreativen Schreiben außen vor [[wag14 27]]\n– Die besten Ideen kommen oft erst während des Schreibens [[wag14 27]]\n– Assoziative Schreibverfahren können Schreibblockaden lösen, weil die Gedanken nicht als falsch gewertet werden [[wag14 20]]\n– Für kreative Texte wird von einer fest vorgegebenen Schreibzeit abgeraten, weil sie Ruhe und Zeit brauchen [[wag14 27]]\n– Ob ein Kind Persönliches preisgibt oder vorliest, entscheidet es selbst [[wag14 28]]",
+  "lernvoraussetzungen": "Die Kinder schreiben eigene Sätze zu einem Wort und kennen das Unterstreichen und Abschreiben. Sie haben schon erlebt, dass ein Text nach dem ersten Schreiben verändert werden kann.",
+  "lv": {
+   "vw": [
+    {
+     "t": "fünf Minuten ohne Unterbrechung an einer Sache bleiben",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eigene Sätze verständlich aufschreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Stelle im eigenen Text markieren und abschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Text muss beim ersten Schreiben gleich gut sein."
+    },
+    {
+     "t": "Wem nichts einfällt, der kann nicht gut schreiben."
+    },
+    {
+     "t": "Verbessern heißt nur Fehler suchen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Startwortkarten, Hilfekarte und Wörter statt Sätze für Kinder, die schwer beginnen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenes Startwort, Ich-Form eines Dings und zwei Anfänge für sichere Schreibende",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für Rückfrage und Reflexion sichtbar halten",
+     "art": "sprache"
+    },
+    {
+     "t": "Kinder mit Schreibhemmung dürfen diktieren oder ein Tablet zum Tippen nutzen",
+     "art": "methode"
+    },
+    {
+     "t": "Regelkarte, Startwörter und liniertes Papier vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Das Freischreiben selbst fünf Minuten ausprobieren und eine eigene Fundstelle mit Anfang bereithalten",
+    "tage": 2
+   },
+   {
+    "t": "Arbeitsblatt kopieren, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Liniertes Papier in der Lineatur der Klasse bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Die fünf Regeln der Regelkarte groß an die Tafel schreiben und zuklappen",
+    "tage": 0
+   },
+   {
+    "t": "Plakat mit der Überschrift „Wenn mir nichts einfällt“ vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarte Freischreiben",
+    "art": "text",
+    "text": "Freischreiben: 5 Minuten\n\n1. Der Stift bleibt in Bewegung.\n2. Nichts streichen, nicht zurücklesen.\n3. Fehler sind jetzt egal.\n4. Stockt es, schreib das letzte Wort noch einmal.\n5. Dein Freitext gehört dir."
+   },
+   {
+    "id": "k2",
+    "name": "Startwörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Regen",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Wind",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Sonne",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Stein",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "Haus",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Pflanze",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Tür",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 58V6h32v52M8 58h48'/><circle cx='40' cy='34' r='2'/></svg>"
+     },
+     {
+      "v": "Nacht",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 8a24 24 0 1 0 16 38a20 20 0 0 1-16-38z'/><path d='M50 12l2 6 6 2-6 2-2 6-2-6-6-2 6-2z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Hilfekarte: Wenn der Stift stehen will",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "1. Schreib das letzte Wort noch einmal.\n2. Schreib: Mir fällt gerade ein …\n3. Schau dich um. Schreib, was du siehst.\nAnfänge: Als … · Eines Tages … · Plötzlich …"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfänge für die Rückmeldung",
+    "art": "karten",
+    "gr": "streifen",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Neugierig macht mich …"
+     },
+     {
+      "v": "Ich möchte wissen …"
+     },
+     {
+      "v": "Mir half …"
+     },
+     {
+      "v": "Beim nächsten Mal fange ich an mit …"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Dieselbe Stelle, eine andere Form",
+   "min": 6,
+   "soz": [
+    "ea"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Nimm deine Fundstelle noch einmal. Mach daraus jetzt eine Frage, eine Überschrift und eine erste Gedichtzeile.“\nFragt: „Welche Form passt am besten zu deiner Stelle? Warum?“",
+   "kinder": "Schreiben die drei Formen unter ihren Anfang oder auf das Freitextblatt.\nSagen zum Beispiel: „Die Frage passt, weil man wissen will, wem die Stiefel gehören.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Arbeitsblatt"
+    },
+    {
+     "typ": "frei",
+     "name": "Freitextblatt"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Fundstellen schnell gefunden sind. Die Kinder erfahren, dass ein Einfall zu mehreren Texten führen kann. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "dida": {
+   "gegenwart": "Kinder in Klasse 4 sollen Geschichten, Briefe und Berichte schreiben und sitzen dabei oft vor dem leeren Blatt. Viele streichen den ersten Satz mehrmals durch oder fragen, ob er so richtig ist. Heute erleben sie einen Ausweg, den sie bei jeder Schreibaufgabe selbst einsetzen können.",
+   "zukunft": "Wer weiß, dass Einfälle sammeln und Text verbessern zwei getrennte Schritte sind, kann später Entwürfe planen und überarbeiten. Auf der Fundstelle baut das Arbeiten mit Rohtexten in weiteren Schreibstunden auf. Auch beim Lernen für Vorträge hilft es, zunächst ungeordnet aufzuschreiben, was man weiß.",
+   "exemplar": "Das fünfminütige Freischreiben steht für viele Verfahren, die den Anfang vom Anspruch auf ein fertiges Ergebnis trennen, etwa Cluster, Wörtersammlung oder lautes Erzählen vorab. Exemplarisch ist die Einsicht, dass ein Text nicht in einem Zug entsteht.",
+   "struktur": "Die Stunde zeigt eine Beziehung zwischen Anspruch und Schreibfluss: Wer beim ersten Satz schon bewertet, kommt schwerer voran. Darum folgen auf das unzensierte Schreiben das Auswählen und erst dann das Verbessern. Die Fundstelle verbindet beide Schritte.",
+   "zugang": "Ein absichtlich überzogener Auftrag erzeugt das Problem, das die Kinder kennen. Das Vorschreiben mit stockenden Sätzen an der Tafel nimmt die Angst, etwas Falsches zu schreiben. Die Startwörter geben einen Zugang, ohne das Thema festzulegen.",
+   "reduktion": "Ausgewählt sind fünf Minuten Freischreiben, eine Fundstelle und ein Anfang. Die Anleitung aus der Hochschule wird für Kinder verkürzt: Einzelne Wörter zählen, und die Ich-Form bleibt Zusatz. Ursachen von Blockaden werden nicht erklärt, nur als „Was bremst“ gesammelt. Der fertige Text ist bewusst nicht Ziel der Stunde.",
+   "methodik": "Erst erleben die Kinder die Sperre, dann sehen sie ein Vorbild und schreiben allein. Das Ausgewählte wird erst danach geteilt, weil Freitexte privat bleiben sollen. Für fertige Geschichten wäre eine knappe feste Zeit ungünstig. Hier begrenzt der Timer nur den Anlauf, der Anfang bekommt mehr Zeit. Die Freewriting-Anleitung selbst sieht 5 bis 10 Minuten vor, gewählt ist das kürzeste Maß. Ein Partnergespräch ersetzt eine lange Vorleserunde.",
+   "diff": "Alle schreiben frei, wählen eine Stelle und beginnen einen Text. Basis hat Startwortkarten und Hilfekarte, darf Wortgruppen schreiben und nimmt einen Satzbeginn. Erweitert wählt ein eigenes Wort, wechselt die Perspektive und schreibt zwei Anfänge. Die Lehrkraft entscheidet nach der ersten Minute: Wer noch nichts geschrieben hat, bekommt die Hilfekarte.",
+   "schwierig": "Ein Kind fragt „Wie schreibt man …?“: auf die Regel „Fehler sind egal“ zeigen. Ein Kind hört auf zu schreiben: das letzte Wort vorsprechen und wiederholen lassen. Ein Kind findet keine Fundstelle: fragen, welches Wort es laut am liebsten sagt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in fünf Minuten Freischreiben ohne zu streichen oder zu verbessern eigene Einfälle zu einem Startwort aufschreiben.",
+   "Die Schülerinnen und Schüler können im eigenen Freitext nach einem eigenen Eindruck eine Fundstelle für einen neuen Anfang auswählen.",
+   "Die Schülerinnen und Schüler können ausgehend von der Fundstelle in mindestens zwei verständlichen Sätzen einen Anfang für einen eigenen Text formulieren.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch am eigenen Erlebnis eine Hilfe gegen den stockenden Anfang beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fünf Minuten ohne Stopp",
+   "s": {
+    "titel": "Mein Anfang entsteht",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe zu DRAUSSEN den allerbesten ersten Satz.",
+     "loesung": "Zum Beispiel: Draußen wartet etwas, das niemand kennt.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "art": "linie",
+     "typ": "linie"
+    },
+    {
+     "anw": "Meine Fundstelle: Schreibe die unterstrichene Stelle aus deinem Freitext ab.",
+     "loesung": "Zum Beispiel: die Stiefel die Stiefel",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mache daraus den Anfang eines Textes. Du darfst streichen und verbessern.",
+     "loesung": "Zum Beispiel: Die Stiefel standen vor der Tür und gehörten niemandem. Als ich hineinschaute, raschelte es.",
+     "niveau": 0,
+     "z": 9,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was ging leichter? Kreuze an: ☐ der perfekte Satz  ☐ das Freischreiben. Was hilft dir, wenn dir nichts einfällt?",
+     "loesung": "Beide Kreuze sind möglich. Zum Beispiel: Ich schreibe einfach los und wiederhole ein Wort, bis mir etwas einfällt.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

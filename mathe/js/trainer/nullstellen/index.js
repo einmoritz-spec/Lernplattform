@@ -4,7 +4,7 @@ import { Bruch } from '../../core/bruch.js';
 import { Polynom } from '../../core/polynom.js';
 import { loesePolynom, pq } from '../../core/loesen.js';
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, nichtNull, T, zahlGleich, zahlWert, termGleich, alsFn, mengeTex, pruefeMenge } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, mischen, T, zahlGleich, zahlWert, termGleich, alsFn, mengeTex, pruefeMenge } from '../gemeinsam.js';
 
 const alsSicher = (e) => { const f = alsFn(e); return (x) => { try { return f(x); } catch { return NaN; } }; };
 
@@ -44,53 +44,79 @@ export const arten = [
   { id: 'division', titel: 'Polynomdivision' },
 ];
 
+const wurzelQuadrat = (spanne) => {
+  let p, q;
+  do { p = zufall(-spanne, spanne); q = zufall(-8, 4); } while (p * p / 4 - q <= 0 || Number.isInteger(Math.sqrt(p * p / 4 - q) * 2));
+  return new Polynom([q, p, 1]);
+};
+const zweiGanz = (ohne = []) => { let r1, r2; do { r1 = nichtNull(-6, 6); r2 = nichtNull(-6, 6); } while (r1 === r2 || ohne.includes(r1) || ohne.includes(r2)); return [r1, r2]; };
+const vorfaktor = (a) => (a === 1 ? '' : a === -1 ? '-' : T(a));
+const klammern = (f) => `\\left(${f.tex()}\\right)`;
+
+function produktAufgabe(stufe) {
+  const a = stufe === 'leicht' ? wahl([1, 1, 2, -1]) : wahl([2, -1, 3, -2, 0.5]);
+  if (stufe === 'schwer') {
+    // Faktoren vom Typ (mx − n), (x² − c) und (x² + c), der nie 0 wird
+    const m = wahl([2, 3, 4, 5]), n = nichtNull(-9, 9), c = wahl([4, 9, 16, 25, 2, 5]), d = zufall(1, 9);
+    const lm = new Polynom([-n, m]), quad = new Polynom([-c, 0, 1]), nie = new Polynom([d, 0, 1]);
+    const mitX = wahl([true, false]);
+    const faktoren = [...(mitX ? [X] : []), lm, quad, nie];
+    const tex = `${mitX ? 'x' : ''}${mischen([lm, quad, nie]).map(klammern).join('')}`;
+    return { typ: 'produkt', poly: produktVon(...faktoren), tex, methoden: ['nullprodukt'] };
+  }
+  const r = zweiGanz();
+  if (stufe === 'mittel') {
+    let r3; do { r3 = nichtNull(-6, 6); } while (r.includes(r3));
+    r.push(Math.random() < 0.6 ? 0 : r3);
+  }
+  const faktoren = r.map((x) => (x === 0 ? X : lin(x)));
+  const tex = `${vorfaktor(a)}${r.includes(0) ? 'x' : ''}${faktoren.filter((f, i) => r[i] !== 0).map(klammern).join('')}`;
+  return { typ: 'produkt', poly: produktVon(...faktoren).mal(a), tex, methoden: ['nullprodukt'] };
+}
+
 function erzeuge(stufe, art) {
   const typ = wahl(ART_TYPEN[art] || TYPEN[stufe]);
-  const a = stufe === 'leicht' ? wahl([1, 1, 2, -1]) : wahl([1, 2, -1, 0.5, 3, -2]);
-  const ganz = () => nichtNull(-5, 5);
-  if (typ === 'produkt') {
-    let r = [ganz(), ganz(), stufe === 'leicht' ? null : ganz()].filter((x) => x !== null);
-    r = [...new Set(r)];
-    if (Math.random() < 0.4) r[0] = 0;
-    const faktoren = r.map((x) => (x === 0 ? X : lin(x)));
-    const poly = produktVon(...faktoren).mal(a);
-    const tex = `${a === 1 ? '' : a === -1 ? '-' : T(a)}${faktoren.map((f, i) => (r[i] === 0 ? 'x' : `\\left(${f.tex()}\\right)`)).join('')}`;
-    return { typ, poly, tex, methoden: ['nullprodukt'] };
-  }
+  const leicht = stufe === 'leicht', schwer = stufe === 'schwer';
+  const a = leicht ? 1 : schwer ? wahl([-1, 0.5, -0.5, 3, -2, 0.25]) : wahl([1, 2, -1, 3, -2]);
+  if (typ === 'produkt') return produktAufgabe(stufe);
   if (typ === 'quadratisch') {
-    const fall = wahl(['ganz', 'ganz', 'wurzel']);
-    let poly;
-    if (fall === 'ganz') { let r1, r2; do { r1 = ganz(); r2 = ganz(); } while (r1 === r2); poly = produktVon(lin(r1), lin(r2)).mal(a); }
-    else { let p, q; do { p = zufall(-6, 6); q = zufall(-8, 4); } while (p * p / 4 - q <= 0 || Number.isInteger(Math.sqrt(p * p / 4 - q) * 2)); poly = new Polynom([q, p, 1]).mal(a); }
-    return { typ, poly, methoden: ['formel'] };
+    if (schwer) {
+      const fall = wahl(['wurzel', 'wurzel', 'doppelt', 'keine']);
+      let poly;
+      if (fall === 'wurzel') poly = wurzelQuadrat(8);
+      else if (fall === 'doppelt') { const r = nichtNull(-7, 7); poly = produktVon(lin(r), lin(r)); }
+      else { const h = zufall(-4, 4); poly = new Polynom([h * h + zufall(1, 6), -2 * h, 1]); }
+      return { typ, poly: poly.mal(a), methoden: ['formel'] };
+    }
+    const [r1, r2] = zweiGanz();
+    return { typ, poly: produktVon(lin(r1), lin(r2)).mal(leicht ? 1 : wahl([2, -1, 3, -2])), methoden: ['formel'] };
   }
   if (typ === 'ausklammern2') {
-    // a x² + b x  oder  a x³ + b x²
-    const r = ganz(), k = wahl([1, 2]);
-    const poly = produktVon(X.hoch(k), lin(r)).mal(a);
-    return { typ, poly, methoden: ['ausklammern'], k };
+    const r = nichtNull(leicht ? -8 : -6, leicht ? 8 : 6), k = leicht ? 1 : wahl([1, 2]);
+    return { typ, poly: produktVon(X.hoch(k), lin(r)).mal(leicht ? wahl([1, 1, 2, -1, 3]) : a), methoden: ['ausklammern'], k };
   }
   if (typ === 'ausklammern3') {
-    // x(ax² + bx + c)
-    let r1, r2; do { r1 = ganz(); r2 = ganz(); } while (r1 === r2);
-    const innen = Math.random() < 0.3 ? (() => { let p, q; do { p = zufall(-6, 6); q = zufall(-6, 4); } while (p * p / 4 - q <= 0 || Number.isInteger(Math.sqrt(p * p / 4 - q) * 2)); return new Polynom([q, p, 1]); })() : produktVon(lin(r1), lin(r2));
+    const innen = schwer ? wurzelQuadrat(6) : produktVon(...zweiGanz().map(lin));
     return { typ, poly: produktVon(X, innen).mal(a), methoden: ['ausklammern'], k: 1 };
   }
   if (typ === 'x2klammer') {
-    let r1, r2; do { r1 = ganz(); r2 = ganz(); } while (r1 === r2);
-    return { typ, poly: produktVon(X.hoch(2), lin(r1), lin(r2)).mal(a), methoden: ['ausklammern'], k: 2 };
+    const innen = schwer && Math.random() < 0.4 ? wurzelQuadrat(6) : produktVon(...zweiGanz().map(lin));
+    return { typ, poly: produktVon(X.hoch(2), innen).mal(leicht ? 1 : a), methoden: ['ausklammern'], k: 2 };
   }
   if (typ === 'biquadratisch') {
-    const z1 = wahl([1, 4, 9]), z2 = wahl([4, 9, 16, -1, -4, 2]);
+    // leicht: zwei Quadratzahlen; mittel: ein z negativ oder null Lösungen; schwer: Vorfaktor und krumme Wurzeln
+    const z1 = wahl(leicht ? [1, 4, 9, 16, 25] : [1, 4, 9, 16]);
+    const z2 = wahl(leicht ? [4, 9, 16, 25, 36] : schwer ? [2, 3, 5, 6, 7, -2, -3] : [-1, -4, -9, -16, 4, 25]);
     if (z1 === z2) return erzeuge(stufe, art);
-    return { typ, poly: produktVon(new Polynom([-z1, 0, 1]), new Polynom([-z2, 0, 1])).mal(wahl([1, 1, 2, -1])), methoden: ['substitution'] };
+    return { typ, poly: produktVon(new Polynom([-z1, 0, 1]), new Polynom([-z2, 0, 1])).mal(leicht ? 1 : schwer ? wahl([2, -1, 0.5, -2, 3]) : wahl([1, 1, 2, -1])), methoden: ['substitution'] };
   }
   // division: kubisch mit ganzzahliger Nullstelle, Rest quadratisch
-  const r0 = wahl([1, -1, 2, -2, 3]);
+  const r0 = wahl(leicht ? [1, -1, 2] : [1, -1, 2, -2, 3, -3]);
   let rest;
-  if (Math.random() < 0.5) { let r1, r2; do { r1 = ganz(); r2 = ganz(); } while (r1 === r2 || r1 === r0 || r2 === r0); rest = produktVon(lin(r1), lin(r2)); }
-  else { let p, q; do { p = zufall(-5, 5); q = zufall(-6, 4); } while (p * p / 4 - q <= 0 || Number.isInteger(Math.sqrt(p * p / 4 - q) * 2) || Math.abs(r0 * r0 + p * r0 + q) < 1e-9); rest = new Polynom([q, p, 1]); }
-  return { typ, poly: produktVon(lin(r0), rest).mal(wahl([1, 1, 2, -1])), methoden: ['division'] };
+  if (leicht || (!schwer && Math.random() < 0.6)) rest = produktVon(...zweiGanz([r0]).map(lin));
+  else if (schwer && Math.random() < 0.3) { let r; do r = nichtNull(-5, 5); while (r === r0); rest = produktVon(lin(r), lin(r)); }
+  else { do rest = wurzelQuadrat(5); while (Math.abs(rest.wert(r0)) < 1e-9); }
+  return { typ, poly: produktVon(lin(r0), rest).mal(leicht ? 1 : schwer ? wahl([2, -1, -2, 3]) : wahl([1, 1, 2, -1])), methoden: ['division'] };
 }
 
 export function neueAufgabe(stufe, art) {
@@ -101,7 +127,7 @@ export function neueAufgabe(stufe, art) {
   const fTex = g.tex || p.tex();
   const fertig = [];
 
-  const nach = (sid) => (['L'].includes(sid) ? { kreuze: loes.map((z) => ({ x: z.wert, y: 0 })) } : null);
+  const nach = (sid) => (sid === 'L' ? { funktionen: [{ f: (x) => p.wert(x), farbe: FARBEN[0] }], kreuze: loes.map((z) => ({ x: z.wert, y: 0 })) } : null);
 
   const S = {
     methode: () => ({
@@ -240,7 +266,7 @@ export function neueAufgabe(stufe, art) {
         return { ok: false, hinweis: DIV_REGEL };
       },
       tipps: [DIV_REGEL,
-        `Das Ergebnis hat Grad ${p.grad - 1} und beginnt mit \\(${T(p.leit)}x^{${p.grad - 1}}\\). Der erste Schritt ist also \\(${T(p.leit)}x^{${p.grad}} : x\\).`],
+        `Das Ergebnis hat Grad ${p.grad - 1} und beginnt mit \\(${p.leit.eq(1) ? '' : p.leit.eq(-1) ? '-' : T(p.leit)}x^{${p.grad - 1}}\\). Der erste Schritt ist also \\(${p.leit.eq(1) ? '' : p.leit.eq(-1) ? '-' : T(p.leit)}x^{${p.grad}} : x\\).`],
       loesung: `\\(${g.quotient.tex()}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(f(x) = \\left(${lin(g.x0).tex()}\\right)\\left(${g.quotient.tex()}\\right)\\)`,
 };
@@ -283,9 +309,12 @@ export function neueAufgabe(stufe, art) {
 
   const xs = loes.map((z) => z.wert);
   const mitte = xs.length ? (Math.min(...xs) + Math.max(...xs)) / 2 : 0;
+  // krumme Lösungen: sagen, wie gerundet wird (Wurzelschreibweise geht immer)
+  const krumm = loes.some((z) => !z.rational);
   return {
-    text: 'Bestimme die Nullstellen.', tex: `f(x) = ${fTex}`, poly: p, loesungen: loes, typ: g.typ, g,
-    grafik: { f: (x) => p.wert(x), mitte: { x: Math.max(-4, Math.min(4, mitte)), y: 0 }, einheiten: { x: 12, y: 10 } },
+    text: krumm ? 'Bestimme die Nullstellen. Gib krumme Werte exakt mit Wurzel oder auf drei Nachkommastellen an.' : 'Bestimme die Nullstellen.', tex: `f(x) = ${fTex}`, poly: p, loesungen: loes, typ: g.typ, g,
+    // Der Graph erscheint erst nach dem letzten Schritt, sonst liest man die Nullstellen einfach ab.
+    grafik: { funktionen: [], mitte: { x: Math.max(-4, Math.min(4, mitte)), y: 0 }, einheiten: { x: 12, y: 10 } },
     nachSchritt: nach,
     naechster(ctx) {
       for (const n of reihe(ctx)) {

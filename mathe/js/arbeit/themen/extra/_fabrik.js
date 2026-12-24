@@ -1,6 +1,6 @@
 // Gemeinsame Fabrik für die Zusatztypen (Wahr/Falsch, Fehler finden, Begründen, Zuordnen)
 import { zahl, auswahl, aufgabe, mischen, reihen, wahrfalsch } from '../../gemeinsam.js';
-const kommaZ = (x, n = 2) => String(+(+x).toFixed(n)).replace('.', ',');
+const kommaZ = (x, n = 2) => String(+(+x).toFixed(n)).replace('.', '{,}');
 
 // wfPool(): Liste {text,wahr,grund?}; 4 Aussagen werden gezogen
 export function bauePaket(T, { wfPool, fehlerSpez, begr, zuord }) {

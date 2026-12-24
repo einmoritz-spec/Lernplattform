@@ -17,15 +17,15 @@ function wf() {
 }
 function fehler() {
   const a = nz(2, 5), n = wahl([2, 3, 4]), b = nz(-5, 5), c = nz(2, 9), fz = wahl([1, 2, 3]);
-  const lA = fz === 1 ? `(${ter(a, n)})' = ${a * n}x^{${n}}` : `(${ter(a, n)})' = ${a * n}x^{${n - 1}}`;
-  const lB = fz === 2 ? `(${b}x)' = ${b}x` : `(${b}x)' = ${b}`;
+  const lA = fz === 1 ? `(${ter(a, n)})' = ${ter(a * n, n)}` : `(${ter(a, n)})' = ${ter(a * n, n - 1)}`;
+  const lB = fz === 2 ? `(${ter(b, 1)})' = ${ter(b, 1)}` : `(${ter(b, 1)})' = ${b}`;
   const lC = fz === 3 ? `(${c})' = ${c}` : `(${c})' = 0`;
   const x0 = 2, w = a * n * x0 ** (n - 1) + b;
   return aufgabe({
-    text: `Für \\(f(x) = ${ter(a, n)} ${b < 0 ? '-' : '+'} ${Math.abs(b)}x + ${c}\\) leitet Emil Term für Term ab. Genau eine Zeile ist falsch.`, tex: [lA, lB, lC],
+    text: `Für \\(f(x) = ${ter(a, n)} ${b < 0 ? '-' : '+'} ${ter(Math.abs(b), 1)} + ${c}\\) leitet Emil Term für Term ab. Genau eine Zeile ist falsch.`, tex: [lA, lB, lC],
     teile: [
       auswahl('Welche Zeile ist falsch?', ['Die erste Zeile', 'Die zweite Zeile', 'Die dritte Zeile'], fz - 1, { mischen: false, p: 1, afb: 2, loesung: ['Der Exponent muss um 1 sinken.', 'Die Ableitung von \\(bx\\) ist \\(b\\).', 'Die Ableitung einer Konstanten ist 0.'][fz - 1] }),
-      zahl(`Berechne \\(f'(${x0})\\).`, [{ label: `f'(${x0}) =`, soll: w }], { p: 2, afb: 2, loesung: `\\(f'(x) = ${a * n}x^{${n - 1}} ${b < 0 ? '-' : '+'} ${Math.abs(b)}\\), also \\(f'(${x0}) = ${w}\\)` }),
+      zahl(`Berechne \\(f'(${x0})\\).`, [{ label: `f'(${x0}) =`, soll: w }], { p: 2, afb: 2, loesung: `\\(f'(x) = ${ter(a * n, n - 1)} ${b < 0 ? '-' : '+'} ${Math.abs(b)}\\), also \\(f'(${x0}) = ${w}\\)` }),
     ],
   });
 }

@@ -54,6 +54,11 @@
           "id": "zahlenfolgen"
         },
         {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-natuerlich"
+        },
+        {
           "titel": "Zahlenrechner",
           "art": "werkzeug"
         }
@@ -69,6 +74,11 @@
           "titel": "Gleichungen mit Umkehraufgabe",
           "art": "trainer",
           "id": "umkehraufgabe"
+        },
+        {
+          "titel": "Terme und Variablen",
+          "art": "trainer",
+          "id": "terme56"
         },
         {
           "titel": "Löser",
@@ -108,6 +118,11 @@
           "id": "zahlenstrahl"
         },
         {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-brueche"
+        },
+        {
           "titel": "Bruchrechner",
           "art": "werkzeug"
         }
@@ -128,6 +143,11 @@
           "titel": "Maßstab",
           "art": "trainer",
           "id": "massstab"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-groessen"
         }
       ]
     },
@@ -204,6 +224,11 @@
           "titel": "Gleichungen lösen – Schritt für Schritt",
           "art": "trainer",
           "id": "gleichungen"
+        },
+        {
+          "titel": "Verhältnis-, Bruch- und Betragsgleichungen",
+          "art": "trainer",
+          "id": "betragsgleichungen"
         },
         {
           "titel": "Formeln umstellen",

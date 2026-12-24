@@ -31,41 +31,71 @@ function linear(text) {
   return [a, b];
 }
 
-function erzeuge(stufe) {
-  const x0 = nichtNull(-6, 6);
-  if (stufe === 'leicht') {
-    for (;;) {
-      const a = nichtNull(-6, 9), c = zufall(-5, 5);
+// Summand-Liste als Text: [[2, 'x'], [-3, '']] → „2x - 3“ (ohne 1x, 0x, + -)
+const term = (...g) => {
+  const l = g.filter(([k]) => k !== 0);
+  if (!l.length) return '0';
+  return l.map(([k, v], i) => `${i ? (k < 0 ? ' - ' : ' + ') : k < 0 ? '-' : ''}${v && Math.abs(k) === 1 ? '' : Math.abs(k)}${v}`).join('');
+};
+// Klammerprodukt k(x + m) mit Vorzeichen davor
+const klammer = (k, m, erstes = true) => `${erstes ? (k < 0 ? '-' : '') : k < 0 ? ' - ' : ' + '}${Math.abs(k) === 1 ? '' : Math.abs(k)}(${term([1, 'x'], [m, ''])})`;
+const zahlDazu = (s) => (s ? ` ${s < 0 ? '-' : '+'} ${Math.abs(s)}` : '');
+
+function erzeuge(art, stufe) {
+  for (let versuch = 0; versuch < 2000; versuch++) {
+    if (art === 'beiderseits') {
+      if (stufe === 'leicht') {
+        const x0 = zufall(1, 9), a = zufall(3, 8), c = zufall(1, a - 1), b = zufall(1, 9), d = (a - c) * x0 + b;
+        return { x0, L: term([a, 'x'], [b, '']), R: term([c, 'x'], [d, '']) };
+      }
+      const x0 = nichtNull(-8, 8), a = nichtNull(-7, 9), c = nichtNull(-7, 7), b = nichtNull(-15, 15);
       if (a === c) continue;
-      const b = zufall(-12, 12), d = (a - c) * x0 + b;
-      const L = `${a}x ${b < 0 ? '-' : '+'} ${Math.abs(b)}`;
-      const R = c ? `${c}x ${d < 0 ? '-' : '+'} ${Math.abs(d)}` : `${d}`;
-      return { x0, L, R };
+      if (stufe === 'mittel') return { x0, L: term([a, 'x'], [b, '']), R: term([c, 'x'], [(a - c) * x0 + b, '']) };
+      // schwer: auf beiden Seiten erst zusammenfassen
+      const e = nichtNull(-6, 6), f = nichtNull(-9, 9), g = nichtNull(-6, 6);
+      if (a + e === c + g || a + e === 0 || c + g === 0) continue;
+      const d = (a + e - c - g) * x0 + b - f;
+      if (d === 0 || Math.abs(d) > 40) continue;
+      return { x0, L: term([a, 'x'], [b, ''], [e, 'x']), R: term([c, 'x'], [d, ''], [g, 'x'], [f, '']) };
     }
-  }
-  if (stufe === 'mittel') {
-    for (;;) {
-      const k = nichtNull(-4, 5), m = nichtNull(-6, 6), p = nichtNull(-4, 4), q = nichtNull(-5, 5), s = zufall(-9, 9);
-      // k(x + m) + s = p(x − q) + r
+    if (art === 'klammern') {
+      const x0 = stufe === 'leicht' ? zufall(1, 9) : nichtNull(-7, 7);
+      if (stufe === 'leicht') {
+        const k = zufall(2, 6), m = nichtNull(-6, 6);
+        return { x0, L: klammer(k, m), R: `${k * (x0 + m)}` };
+      }
+      const k = nichtNull(-4, 5), m = nichtNull(-6, 6), p = nichtNull(-4, 4), q = nichtNull(-5, 5);
       if (k === p || Math.abs(k) < 2 || Math.abs(p) < 2) continue;
-      const r = k * (x0 + m) + s - p * (x0 - q);
-      const L = `${k}(x ${m < 0 ? '-' : '+'} ${Math.abs(m)})${s ? ` ${s < 0 ? '-' : '+'} ${Math.abs(s)}` : ''}`;
-      const R = `${p}(x ${q < 0 ? '+' : '-'} ${Math.abs(q)})${r ? ` ${r < 0 ? '-' : '+'} ${Math.abs(r)}` : ''}`;
-      return { x0, L, R };
+      if (stufe === 'mittel') {
+        const s = zufall(-9, 9), r = k * (x0 + m) + s - p * (x0 + q);
+        return { x0, L: `${klammer(k, m)}${zahlDazu(s)}`, R: `${klammer(p, q)}${zahlDazu(r)}` };
+      }
+      const n = nichtNull(-4, 4), j = nichtNull(-6, 6);
+      const links = k - n, rechts = p;
+      if (links === rechts || n === 0) continue;
+      const r = k * (x0 + m) - n * (x0 + j) - p * (x0 + q);
+      if (Math.abs(r) > 60) continue;
+      return { x0, L: `${klammer(k, m)}${klammer(-n, j, false)}`, R: `${klammer(p, q)}${zahlDazu(r)}` };
     }
-  }
-  for (;;) {
+    // Brüche
+    if (stufe === 'leicht') {
+      const n = zufall(2, 6), q = nichtNull(-6, 8), b = nichtNull(-9, 9), x0 = n * q;
+      return { x0, L: `x/${n}${zahlDazu(b)}`, R: `${q + b}` };
+    }
+    if (stufe === 'mittel') {
+      const [a, b] = wahl([[2, 3], [3, 4], [2, 5], [3, 6], [4, 6], [2, 4]]), v = kgv(a, b) * nichtNull(-3, 3), plus = wahl([true, false]);
+      return { x0: v, L: `x/${a} ${plus ? '+' : '-'} x/${b}`, R: `${plus ? v / a + v / b : v / a - v / b}` };
+    }
     const k1 = wahl([2, 3, 4, 5]), k2 = wahl([2, 3, 4, 6]);
     if (k1 === k2) continue;
-    const m = nichtNull(-5, 5), n = nichtNull(-5, 5);
+    const x0 = nichtNull(-9, 9), m = nichtNull(-5, 5), n = nichtNull(-5, 5);
     const rhs = B((x0 + m) / k1 - (x0 - n) / k2);
-    if (rhs.n !== 1 && !(rhs.n <= 4)) continue;
-    const L = `(x ${m < 0 ? '-' : '+'} ${Math.abs(m)})/${k1} - (x ${n < 0 ? '+' : '-'} ${Math.abs(n)})/${k2}`;
-    const R = rhs.n === 1 ? `${rhs.z}` : `${rhs.z}/${rhs.n}`;
-    if (Math.abs(1 / k1 - 1 / k2) < 1e-9) continue;
-    return { x0, L, R };
+    if (rhs.n > 4) continue;
+    return { x0, L: `(${term([1, 'x'], [m, ''])})/${k1} - (${term([1, 'x'], [-n, ''])})/${k2}`, R: rhs.n === 1 ? `${rhs.z}` : `${rhs.z}/${rhs.n}` };
   }
+  return { x0: 2, L: '3x + 1', R: 'x + 5' };
 }
+const kgv = (a, b) => (a * b) / ggt(a, b);
 
 // nächste Musterumformung
 function naechsteMuster(z, start) {
@@ -88,57 +118,72 @@ export const arten = [
   { id: 'brueche', titel: 'Gleichungen mit Brüchen' },
   { id: 'loesbarkeit', titel: 'Lösbarkeit und Grundbereich' },
 ];
-const ARTSTUFE = { beiderseits: 'leicht', klammern: 'mittel', brueche: 'schwer' };
 
 // Gleichungen ohne oder mit unendlich vielen Lösungen, Lösbarkeit im Grundbereich
 function loesbarkeit(stufe) {
   const typ = wahl(['eine', 'keine', 'unendlich']);
-  const k = nichtNull(2, 5) * (stufe === 'leicht' ? 1 : wahl([1, -1])), m = nichtNull(-6, 6);
-  const v = (z) => (z < 0 ? `- ${Math.abs(z)}` : `+ ${z}`);
-  const Ltex = `${k}(x ${v(m)})`;
-  let Rtex, x0 = null;
-  if (typ === 'unendlich') Rtex = `${k}x ${v(k * m)}`;
-  else if (typ === 'keine') { const dd = nichtNull(-5, 5); Rtex = `${k}x ${v(k * m + dd)}`; }
-  else {
-    const e = nichtNull(-3, 3), c = k + e;
-    x0 = wahl(stufe === 'leicht' ? [-3, -2, -1, 2, 3, 4] : [-3, -2, 2, 3, 0.5, -0.5, 1.5]);
-    const r = k * (x0 + m) - c * x0;
-    Rtex = `${c === 1 ? '' : c === -1 ? '-' : c}x ${v(r)}`;
-    if (!Number.isInteger(r)) return loesbarkeit(stufe);
+  let Ltex, Rtex, x0 = null, ausL;
+  for (let versuch = 0; versuch < 2000; versuch++) {
+    const k = stufe === 'leicht' ? zufall(2, 6) : nichtNull(2, 5) * wahl([1, -1]), m = stufe === 'leicht' ? zufall(1, 6) : nichtNull(-6, 6);
+    // schwer: links zusätzlich eine zweite Klammer
+    const j = stufe === 'schwer' ? nichtNull(2, 4) : 0, i = nichtNull(-4, 4);
+    const a = k + j, c0 = k * m + j * i;
+    if (a === 0) continue;
+    Ltex = j ? `${klammer(k, m)}${klammer(j, i, false)}` : klammer(k, m);
+    ausL = term([a, 'x'], [c0, '']);
+    let c = a, d;
+    x0 = null;
+    if (typ === 'unendlich') d = c0;
+    else if (typ === 'keine') d = c0 + nichtNull(-5, 5);
+    else {
+      c = a + nichtNull(-3, 3);
+      x0 = wahl(stufe === 'leicht' ? [1, 2, 3, 4, 5] : stufe === 'mittel' ? [-4, -3, -2, 2, 3, 4] : [-3, -2, 2, 0.5, -0.5, 1.5]);
+      d = c0 + (a - c) * x0;
+    }
+    if (c === 0 || !Number.isInteger(d)) continue;
+    // mittel und leicht: rechts schon ausmultipliziert; schwer: rechts wieder eine Klammer, wenn sie aufgeht
+    Rtex = stufe === 'schwer' && Math.abs(c) > 1 && d % c === 0 && d !== 0 ? klammer(c, d / c) : term([c, 'x'], [d, '']);
+    if (Ltex === Rtex) continue;
+    break;
   }
+  const v = (z) => String(z).replace('.', '{,}');
   const ANZ = [{ id: 'eine', text: 'genau eine Lösung' }, { id: 'keine', text: 'keine Lösung' }, { id: 'unendlich', text: 'unendlich viele Lösungen' }];
   const sch = [
     { id: 'anz', titel: 'Anzahl der Lösungen', frage: 'Wie viele Lösungen hat die Gleichung? Multipliziere zuerst aus.', _soll: typ, eingabe: { art: 'auswahl', optionen: ANZ },
       pruefe: (w) => (w === typ ? { ok: true, wert: w } : { ok: false, hinweis: w === 'eine' ? 'Nach dem Ausmultiplizieren fallen die \\(x\\)-Terme weg. Was bleibt übrig – eine wahre oder eine falsche Aussage?' : 'Vergleiche die \\(x\\)-Terme auf beiden Seiten nach dem Ausmultiplizieren.' }),
-      tipps: [`Ausmultiplizieren: \\(${k}(x ${v(m)}) = ${k}x ${v(k * m)}\\)`, 'Gleiche \\(x\\)-Terme auf beiden Seiten → die \\(x\\) fallen weg. Wahre Aussage: unendlich viele Lösungen, falsche Aussage: keine.'],
-      loesung: typ === 'eine' ? `genau eine: \\(x = ${String(x0).replace('.', '{,}')}\\)` : typ === 'keine' ? 'keine Lösung – es bleibt eine falsche Aussage, \\(\\mathbb{L} = \\{\\,\\}\\)' : 'unendlich viele – es bleibt eine wahre Aussage, \\(\\mathbb{L} = \\mathbb{Q}\\)', loesungWert: typ },
+      tipps: [`Links ausmultiplizieren und zusammenfassen: \\(${Ltex} = ${ausL}\\)`, 'Gleiche \\(x\\)-Terme auf beiden Seiten → die \\(x\\) fallen weg. Wahre Aussage: unendlich viele Lösungen, falsche Aussage: keine.'],
+      loesung: typ === 'eine' ? `genau eine Lösung: \\(x = ${v(x0)}\\)` : typ === 'keine' ? 'keine Lösung – es bleibt eine falsche Aussage, \\(\\mathbb{L} = \\{\\,\\}\\)' : 'unendlich viele – es bleibt eine wahre Aussage, \\(\\mathbb{L} = \\mathbb{Q}\\)', loesungWert: typ },
   ];
   if (typ === 'eine') {
     sch.push({ id: 'x', titel: 'Lösung', frage: 'Bestimme die Lösung.', _soll: [x0], eingabe: { art: 'felder', felder: [{ name: 'v0', label: 'x =', vorschau: false }] },
       pruefe: (w) => { const z = zahlWert(w.v0); return Number.isFinite(z) && Math.abs(z - x0) < 1e-9 ? { ok: true } : { ok: false, hinweis: 'Alle \\(x\\)-Terme auf eine Seite, Zahlen auf die andere.' }; },
       tipps: ['Ausmultiplizieren, dann wie gewohnt umformen.'], loesung: `\\(x = ${String(x0).replace('.', '{,}')}\\)`, loesungWert: true });
-    const inN = Number.isInteger(x0) && x0 > 0;
+    const inN = Number.isInteger(x0) && x0 >= 0;
     sch.push({ id: 'grund', titel: 'Grundbereich', frage: 'Ist die Gleichung im Grundbereich der natürlichen Zahlen \\(\\mathbb{N}\\) lösbar?', _soll: inN ? 'ja' : 'nein', eingabe: { art: 'auswahl', optionen: [{ id: 'ja', text: 'ja' }, { id: 'nein', text: 'nein' }] },
       pruefe: (w) => (w === (inN ? 'ja' : 'nein') ? { ok: true, wert: w } : { ok: false, hinweis: 'Natürliche Zahlen sind 0, 1, 2, 3, … – keine negativen Zahlen und keine Brüche.' }),
       tipps: ['Gehört die Lösung zu \\(\\mathbb{N} = \\{0; 1; 2; \\ldots\\}\\)?'], loesung: inN ? `ja, \\(${x0} \\in \\mathbb{N}\\)` : `nein, \\(${String(x0).replace('.', '{,}')} \\notin \\mathbb{N}\\) – in \\(\\mathbb{N}\\) ist \\(\\mathbb{L} = \\{\\,\\}\\)`, loesungWert: inN ? 'ja' : 'nein' });
   }
   const fertig2 = [];
-  return { text: 'Untersuche die Gleichung.', tex: `${Ltex} = ${Rtex}`.replace(/\b1x/g, 'x'), grafik: null, werte: { typ, x0 },
+  return { text: 'Untersuche die Gleichung.', tex: `${Ltex} = ${Rtex}`, grafik: null, werte: { typ, x0 },
     naechster() { const st = sch.find((x) => !fertig2.includes(x.id)); if (!st) return null; fertig2.push(st.id); return st; } };
 }
 
 export function neueAufgabe(stufeWahl, art) {
   if (art === 'mix') art = wahl(arten).id;
   if (art === 'loesbarkeit') return loesbarkeit(stufeWahl);
-  const stufe = ARTSTUFE[art] || stufeWahl;
-  const G = erzeuge(stufe);
+  const stufe = stufeWahl;
+  const gewaehlt = art && art !== 'loesbarkeit' && ['beiderseits', 'klammern', 'brueche'].includes(art) ? art : { leicht: 'beiderseits', mittel: 'klammern', schwer: 'brueche' }[stufe];
+  const G = erzeuge(gewaehlt, stufe);
+  // Steht die Gleichung schon geordnet da (ax + b = cx + d), beginnt die Musterlösung direkt mit dem Sortieren
+  const geordnet = (t) => /^-?\d*x?( [+-] \d+)?$/.test(t);
+  const schonGeordnet = geordnet(G.L) && geordnet(G.R);
   const start = { L: linear(G.L), R: linear(G.R) };
   let aktuell = start, schritt = 0, fertig = false;
   const startTex = `${tex(einlesen(G.L))} = ${tex(einlesen(G.R))}`;
 
   const S = () => {
     const nr = schritt, vorher = aktuell;
-    const muster = naechsteMuster(aktuell, nr === 0);
+    const muster = naechsteMuster(aktuell, nr === 0 && !schonGeordnet);
     const musterText = `${linText(...muster.L)} = ${linText(...muster.R)}`;
     return {
       id: `u${nr}`, titel: nr === 0 ? 'Erste Umformung' : `Umformung ${nr + 1}`, _antwort: { g: musterText },
