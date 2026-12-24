@@ -1,0 +1,1632 @@
+{
+ "id": "subjunctive",
+ "title": "Subjunctive: It is vital that he be informed",
+ "grade": 12,
+ "explanation": "subjunctive.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Doctor's Orders",
+    "text": "The doctor insists that my grandfather ___ (stay) in bed. She recommends that he ___ (drink) plenty of water. It is important that he ___ (take) his tablets. He demanded that his newspaper ___ (be) brought to him. My grandmother suggested that he ___ (stop) complaining.",
+    "blanks": [
+     [
+      "stay",
+      "should stay"
+     ],
+     [
+      "drink",
+      "should drink"
+     ],
+     [
+      "take",
+      "should take"
+     ],
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "stop",
+      "should stop"
+     ]
+    ]
+   },
+   {
+    "title": "Class Rules",
+    "text": "Our teacher asks that every pupil ___ (arrive) on time. It is essential that nobody ___ (use) a phone during lessons. The head has requested that the library ___ (remain) quiet. I suggested that we ___ (be) allowed to eat in the classroom. The answer was no.",
+    "blanks": [
+     [
+      "arrive",
+      "should arrive"
+     ],
+     [
+      "use",
+      "should use"
+     ],
+     [
+      "remain",
+      "should remain"
+     ],
+     [
+      "be",
+      "should be"
+     ]
+    ]
+   },
+   {
+    "title": "At the Theatre",
+    "text": "It is vital that the audience ___ (switch) off their phones. The director insists that the lead actor ___ (rehearse) every day. If I ___ (be) him, I would be exhausted. He proposed that the premiere ___ (be) moved to May. So ___ it!",
+    "blanks": [
+     [
+      "switch",
+      "should switch"
+     ],
+     [
+      "rehearse",
+      "should rehearse"
+     ],
+     [
+      "were"
+     ],
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "be"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Letter from the Residents",
+    "text": "We demand that the council ___ (repair) the playground at once. It is essential that every swing ___ (be) checked. We also recommend that a fence ___ (be) put up. We also ask that dogs ___ (not / allow) on the grass. If the mayor ___ (be) to visit, she would see the problem herself.",
+    "blanks": [
+     [
+      "repair",
+      "should repair"
+     ],
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "not be allowed",
+      "should not be allowed"
+     ],
+     [
+      "were"
+     ]
+    ]
+   },
+   {
+    "title": "Scholarship Conditions",
+    "text": "The foundation requires that each student ___ (keep) an average grade of B. It is advisable that applicants ___ (submit) their forms early. The rules stipulate that no candidate ___ (receive) two awards. It is only fair that the committee ___ (be) independent. Long ___ (live) curiosity!",
+    "blanks": [
+     [
+      "keep",
+      "should keep"
+     ],
+     [
+      "submit",
+      "should submit"
+     ],
+     [
+      "receive",
+      "should receive"
+     ],
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "live"
+     ]
+    ]
+   },
+   {
+    "title": "A Difficult Decision",
+    "text": "My parents suggested that I ___ (take) a gap year. My uncle urged that I ___ (go) to university straight away. \"If I ___ (be) you,\" said my sister, \"I'd ignore them both.\" It is crucial that the decision ___ (be) mine, ___ (be) it right or wrong.",
+    "blanks": [
+     [
+      "take",
+      "should take"
+     ],
+     [
+      "go",
+      "should go"
+     ],
+     [
+      "were"
+     ],
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "be"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Press Statement",
+    "text": "The union insists that no employee ___ (be) dismissed without a hearing. It is imperative that management ___ (listen). We propose that an independent expert ___ (examine) the figures. We further request that the deadline ___ (not / be) brought forward. ___ (be) talks to fail, a strike would follow.",
+    "blanks": [
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "listen",
+      "should listen"
+     ],
+     [
+      "examine",
+      "should examine"
+     ],
+     [
+      "not be",
+      "should not be"
+     ],
+     [
+      "Were"
+     ]
+    ]
+   },
+   {
+    "title": "Museum Loan",
+    "text": "The contract requires that the painting ___ (be) kept in a dark room. The owner stipulated that it ___ (not / be) photographed. It is vital that the temperature ___ (remain) constant. The curator recommended that a guard ___ (stand) nearby. ___ what may, the exhibition will open on Friday.",
+    "blanks": [
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "not be",
+      "should not be"
+     ],
+     [
+      "remain",
+      "should remain"
+     ],
+     [
+      "stand",
+      "should stand"
+     ],
+     [
+      "Come"
+     ]
+    ]
+   },
+   {
+    "title": "Expedition Notes",
+    "text": "It was essential that each member ___ (carry) a radio. The leader ordered that nobody ___ (leave) the camp alone. She spoke of the glacier as though it ___ (be) alive. Lest anyone ___ (forget), she repeated the rule every evening. ___ (have) we ignored her, things might have ended badly.",
+    "blanks": [
+     [
+      "carry",
+      "should carry"
+     ],
+     [
+      "leave",
+      "should leave"
+     ],
+     [
+      "were"
+     ],
+     [
+      "forget",
+      "should forget"
+     ],
+     [
+      "Had"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A Motion in the Debating Club",
+    "text": "Be it ___ (resolve) that this house ___ (support) votes at sixteen. The chair moved that each speaker ___ (be) given five minutes. The opposition asked that the vote ___ (not / be) taken before the break. ___ be it from me to interrupt, said the judge, but it is essential that everybody ___ (remain) polite. ___ it to say that the evening was lively. If only such debates ___ (be) shorter!",
+    "blanks": [
+     [
+      "resolved"
+     ],
+     [
+      "support",
+      "should support"
+     ],
+     [
+      "be",
+      "should be"
+     ],
+     [
+      "not be",
+      "should not be"
+     ],
+     [
+      "Far"
+     ],
+     [
+      "remain",
+      "should remain"
+     ],
+     [
+      "Suffice"
+     ],
+     [
+      "were"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "The teacher suggests that Ben ___ (read) more.",
+     "answers": [
+      "read",
+      "should read"
+     ]
+    },
+    {
+     "sentence": "I recommend that she ___ (see) a dentist.",
+     "answers": [
+      "see",
+      "should see"
+     ]
+    },
+    {
+     "sentence": "Mum insists that my brother ___ (tidy) his room.",
+     "answers": [
+      "tidy",
+      "should tidy"
+     ]
+    },
+    {
+     "sentence": "The coach demands that everyone ___ (train) twice a week.",
+     "answers": [
+      "train",
+      "should train"
+     ]
+    },
+    {
+     "sentence": "He asked that the window ___ (be) closed.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "They suggest that the party ___ (start) at six.",
+     "answers": [
+      "start",
+      "should start"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It is important that he ___ (be) honest.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "It is essential that the dog ___ (get) fresh water.",
+     "answers": [
+      "get",
+      "should get"
+     ]
+    },
+    {
+     "sentence": "It is vital that she ___ (know) the truth.",
+     "answers": [
+      "know",
+      "should know"
+     ]
+    },
+    {
+     "sentence": "It is necessary that every visitor ___ (sign) the book.",
+     "answers": [
+      "sign",
+      "should sign"
+     ]
+    },
+    {
+     "sentence": "It is essential that we ___ (be) on time.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "It is important that the baby ___ (sleep) enough.",
+     "answers": [
+      "sleep",
+      "should sleep"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If I ___ (be) you, I would apologise.",
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "If he ___ (be) taller, he could reach the shelf.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "She talks to me as if I ___ (be) five years old.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "I wish it ___ (be) Friday.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "If I ___ (be) rich, I would travel all year.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "Just suppose she ___ (be) the winner. What then?",
+     "answers": [
+      "were",
+      "was"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The doctor advised that he ___ (not / smoke) any more.",
+     "answers": [
+      "not smoke",
+      "should not smoke"
+     ]
+    },
+    {
+     "sentence": "We request that visitors ___ (not / feed) the animals.",
+     "answers": [
+      "not feed",
+      "should not feed"
+     ]
+    },
+    {
+     "sentence": "It is important that you ___ (not / be) late.",
+     "answers": [
+      "not be",
+      "should not be"
+     ]
+    },
+    {
+     "sentence": "She suggested that we ___ (not / tell) anyone.",
+     "answers": [
+      "not tell",
+      "should not tell"
+     ]
+    },
+    {
+     "sentence": "___ save the King! (Gott)",
+     "answers": [
+      "God"
+     ]
+    },
+    {
+     "sentence": "___ you like it or not, we have to go. (ob … oder)",
+     "answers": [
+      "Whether"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "The committee proposed that the fee ___ (be) reduced.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "The judge ordered that the man ___ (be) released.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "Parents demanded that the school ___ (provide) warm meals.",
+     "answers": [
+      "provide",
+      "should provide"
+     ]
+    },
+    {
+     "sentence": "The report recommends that the law ___ (be) changed.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "She insisted that her son ___ (receive) a fair hearing.",
+     "answers": [
+      "receive",
+      "should receive"
+     ]
+    },
+    {
+     "sentence": "The guide urged that nobody ___ (touch) the statues.",
+     "answers": [
+      "touch",
+      "should touch"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It is crucial that the government ___ (act) now.",
+     "answers": [
+      "act",
+      "should act"
+     ]
+    },
+    {
+     "sentence": "It is desirable that each child ___ (learn) to swim.",
+     "answers": [
+      "learn",
+      "should learn"
+     ]
+    },
+    {
+     "sentence": "It is imperative that the matter ___ (be) investigated.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "It was essential that the news ___ (remain) secret.",
+     "answers": [
+      "remain",
+      "should remain"
+     ]
+    },
+    {
+     "sentence": "It is advisable that he ___ (consult) a lawyer.",
+     "answers": [
+      "consult",
+      "should consult"
+     ]
+    },
+    {
+     "sentence": "It is only right that she ___ (be) told.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He insisted that he ___ (be) innocent – and he was. (Behauptung)",
+     "answers": [
+      "was",
+      "had been"
+     ]
+    },
+    {
+     "sentence": "He insisted that the meeting ___ (be) postponed. (Forderung)",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "The smoke suggests that something ___ (be) burning. (Andeutung)",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "Jo suggests that our team ___ (meet) on Sunday. (Vorschlag)",
+     "answers": [
+      "meet",
+      "should meet"
+     ]
+    },
+    {
+     "sentence": "Her smile suggested that she already ___ (know). (Andeutung)",
+     "answers": [
+      "knew",
+      "had known"
+     ]
+    },
+    {
+     "sentence": "Her doctor suggested that she ___ (rest). (Rat)",
+     "answers": [
+      "rest",
+      "should rest"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ that as it may, we cannot wait. (Wie dem auch sei)",
+     "answers": [
+      "Be"
+     ]
+    },
+    {
+     "sentence": "So ___ it. (Dann ist es eben so.)",
+     "answers": [
+      "be"
+     ]
+    },
+    {
+     "sentence": "Long ___ freedom!",
+     "answers": [
+      "live"
+     ]
+    },
+    {
+     "sentence": "God ___ you. (segne)",
+     "answers": [
+      "bless"
+     ]
+    },
+    {
+     "sentence": "___ forbid that it should happen again. (Gott)",
+     "answers": [
+      "God",
+      "Heaven"
+     ]
+    },
+    {
+     "sentence": "Heaven ___ us! (helfe)",
+     "answers": [
+      "help"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Her request that the interview ___ (be) recorded was refused.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "Our demand is that all charges ___ (be) dropped.",
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "The suggestion that pupils ___ (wear) uniforms caused a row.",
+     "answers": [
+      "wear",
+      "should wear"
+     ]
+    },
+    {
+     "sentence": "On condition that the money ___ (be) repaid, he agreed.",
+     "answers": [
+      "be",
+      "should be",
+      "is"
+     ]
+    },
+    {
+     "sentence": "His recommendation was that she ___ (apply) again.",
+     "answers": [
+      "apply",
+      "should apply"
+     ]
+    },
+    {
+     "sentence": "There is a requirement that every car ___ (carry) a warning triangle.",
+     "answers": [
+      "carry",
+      "should carry"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ I in your position, I would think twice. (If … ohne if)",
+     "answers": [
+      "Were"
+     ]
+    },
+    {
+     "sentence": "___ it not for the volunteers, the club would close.",
+     "answers": [
+      "Were"
+     ]
+    },
+    {
+     "sentence": "___ it not been for your help, I would have failed.",
+     "answers": [
+      "Had"
+     ]
+    },
+    {
+     "sentence": "___ anyone ask, I'm at the library. (Falls)",
+     "answers": [
+      "Should"
+     ]
+    },
+    {
+     "sentence": "If the sun ___ (be) to disappear, we would not notice for eight minutes.",
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "If it ___ not for my glasses, I couldn't read a word.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Come what ___, we will finish the project.",
+     "answers": [
+      "may"
+     ]
+    },
+    {
+     "sentence": "Far ___ it from me to criticise, but …",
+     "answers": [
+      "be"
+     ]
+    },
+    {
+     "sentence": "Suffice it ___ say that we were not amused.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "Be it large ___ small, every donation helps.",
+     "answers": [
+      "or"
+     ]
+    },
+    {
+     "sentence": "She took notes lest she ___ (forget) anything.",
+     "answers": [
+      "forget",
+      "should forget",
+      "might forget"
+     ]
+    },
+    {
+     "sentence": "Would that it ___ (be) so simple! (Wenn es doch nur …)",
+     "answers": [
+      "were"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It is essential that he ___ (inform) at once. (Passiv)",
+     "answers": [
+      "be informed",
+      "should be informed"
+     ]
+    },
+    {
+     "sentence": "The manager asked that the files ___ (not / delete). (Passiv)",
+     "answers": [
+      "not be deleted",
+      "should not be deleted"
+     ]
+    },
+    {
+     "sentence": "We propose that the vote ___ (hold) next week. (Passiv)",
+     "answers": [
+      "be held",
+      "should be held"
+     ]
+    },
+    {
+     "sentence": "It is vital that the children ___ (not / leave) alone. (Passiv)",
+     "answers": [
+      "not be left",
+      "should not be left"
+     ]
+    },
+    {
+     "sentence": "She demanded that her name ___ (remove) from the list. (Passiv)",
+     "answers": [
+      "be removed",
+      "should be removed"
+     ]
+    },
+    {
+     "sentence": "They insisted that the contract ___ (sign) that day. (Passiv)",
+     "answers": [
+      "be signed",
+      "should be signed"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "It is essential that the witness ___ (not / contact) by the press and that her address ___ (keep) secret.",
+     "blanks": [
+      [
+       "not be contacted",
+       "should not be contacted"
+      ],
+      [
+       "be kept",
+       "should be kept"
+      ]
+     ]
+    },
+    {
+     "sentence": "The board insisted that he ___ (resign), although he insisted that he ___ (do) nothing wrong.",
+     "blanks": [
+      [
+       "resign",
+       "should resign"
+      ],
+      [
+       "had done"
+      ]
+     ]
+    },
+    {
+     "sentence": "If she ___ (be) here now, she would suggest that we ___ (start) again.",
+     "blanks": [
+      [
+       "were",
+       "was"
+      ],
+      [
+       "start",
+       "should start",
+       "started"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ it rain, the organisers ask that guests ___ (move) indoors.",
+     "blanks": [
+      [
+       "Should"
+      ],
+      [
+       "move",
+       "should move"
+      ]
+     ]
+    },
+    {
+     "sentence": "The evidence suggests that he ___ (be) at home that night; his lawyer suggests that he ___ (call) as a witness.",
+     "blanks": [
+      [
+       "was",
+       "had been"
+      ],
+      [
+       "be called",
+       "should be called"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ it not ___ (be) for one brave nurse, the demand that conditions ___ (improve) might never have been heard.",
+     "blanks": [
+      [
+       "Had"
+      ],
+      [
+       "been"
+      ],
+      [
+       "be improved",
+       "improve",
+       "should improve",
+       "should be improved"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It is high time the report ___ (publish) and vital that nothing ___ (leave) out.",
+     "blanks": [
+      [
+       "was published",
+       "were published"
+      ],
+      [
+       "be left",
+       "should be left"
+      ]
+     ]
+    },
+    {
+     "sentence": "He behaves as though he ___ (be) the owner; I suggest someone ___ (remind) him who pays the rent.",
+     "blanks": [
+      [
+       "were",
+       "was"
+      ],
+      [
+       "remind",
+       "should remind"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ that as it may, it is imperative that the deadline ___ (meet).",
+     "blanks": [
+      [
+       "Be"
+      ],
+      [
+       "be met",
+       "should be met"
+      ]
+     ]
+    },
+    {
+     "sentence": "The doctors recommended that she ___ (not / fly) until she ___ (recover).",
+     "blanks": [
+      [
+       "not fly",
+       "should not fly"
+      ],
+      [
+       "had recovered",
+       "recovered",
+       "has recovered"
+      ]
+     ]
+    },
+    {
+     "sentence": "Whether the accused ___ (be) rich or poor, the law requires that he ___ (treat) equally.",
+     "blanks": [
+      [
+       "be",
+       "is",
+       "was",
+       "were"
+      ],
+      [
+       "be treated",
+       "should be treated"
+      ]
+     ]
+    },
+    {
+     "sentence": "I'd rather he ___ (be) more careful, but it is not necessary that he ___ (be) perfect.",
+     "blanks": [
+      [
+       "were",
+       "was"
+      ],
+      [
+       "be",
+       "should be"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "Vorschläge und Forderungen",
+   "It is … that",
+   "were nach if, as if, wish",
+   "Verneinung und feste Wendungen"
+  ],
+  "mittel": [
+   "Amtliche Texte",
+   "It is … that (gehoben)",
+   "Vorschlag oder Tatsache?",
+   "Erstarrte Formen"
+  ],
+  "schwer": [
+   "Nach Nomen",
+   "Ohne if",
+   "Wendungen für Kenner",
+   "Subjunktiv im Passiv"
+  ],
+  "profi": [
+   "Zwei Lücken",
+   "Alles zusammen"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Die richtige Form",
+   "items": [
+    {
+     "question": "It is vital that he ___ informed.",
+     "options": [
+      "be",
+      "will be",
+      "being",
+      "to be"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I suggest that she ___ a day off.",
+     "options": [
+      "to take",
+      "take",
+      "taking",
+      "will take"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They demanded that the prisoner ___ released.",
+     "options": [
+      "to be",
+      "being",
+      "be",
+      "been"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "It is important that you ___ late.",
+     "options": [
+      "not be",
+      "don't be",
+      "not to be",
+      "be not to"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The rules require that every member ___ a fee.",
+     "options": [
+      "to pay",
+      "pay",
+      "paying",
+      "must to pay"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If I ___ you, I'd wait.",
+     "options": [
+      "am",
+      "would be",
+      "were",
+      "be"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Wo steckt ein Subjunktiv?",
+   "items": [
+    {
+     "question": "Which sentence uses the subjunctive?",
+     "options": [
+      "We know that he arrives early.",
+      "We ask that he arrive early.",
+      "He usually arrives early."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence uses the subjunctive?",
+     "options": [
+      "If she was at home, I didn't see her.",
+      "She was mayor for years.",
+      "If she were mayor, things would change."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence uses the subjunctive?",
+     "options": [
+      "God save the Queen.",
+      "God knows what happened.",
+      "She saves money every month."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence uses the subjunctive?",
+     "options": [
+      "The driver wears a belt.",
+      "A driver must wear a belt.",
+      "The law requires that a driver wear a belt."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence uses the subjunctive?",
+     "options": [
+      "It is essential that the door remain shut.",
+      "The door remains shut all day.",
+      "The door will remain shut."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is a demand, not a fact?",
+     "options": [
+      "She insisted that he was there.",
+      "She insisted that he be there.",
+      "She knew that he was there."
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Britisch: should",
+   "items": [
+    {
+     "question": "„I suggest that he go.“ Typisch britische Alternative:",
+     "options": [
+      "I suggest him to go.",
+      "I suggest that he would go.",
+      "I suggest that he should go.",
+      "I suggest him going to go."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is wrong?",
+     "options": [
+      "I suggest that you wait.",
+      "I suggest that you should wait.",
+      "I suggest waiting.",
+      "I suggest you to wait."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Which sentence is wrong?",
+     "options": [
+      "He demanded me to leave.",
+      "He demanded that I leave.",
+      "He demanded that I should leave.",
+      "He demanded an apology."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is wrong?",
+     "options": [
+      "It is essential that he be informed.",
+      "It is essential that he should be informed.",
+      "It is essential that he to be informed.",
+      "It is essential for him to be informed."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„Should you need help, call me.“ heißt:",
+     "options": [
+      "Du solltest um Hilfe rufen.",
+      "Du hättest anrufen sollen.",
+      "Weil du Hilfe brauchst, ruf an.",
+      "Falls du Hilfe brauchst, ruf mich an."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "„Were he to resign, …“ heißt:",
+     "options": [
+      "Falls er zurücktreten sollte, …",
+      "Als er zurücktrat, …",
+      "Er war dabei zurückzutreten, …",
+      "Obwohl er zurücktrat, …"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Feste Wendungen",
+   "items": [
+    {
+     "question": "„Come what may“ bedeutet …",
+     "options": [
+      "komm, wann du magst",
+      "was im Mai kommt",
+      "es kommt, wie es kommt",
+      "komme, was wolle"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "„So be it.“ bedeutet …",
+     "options": [
+      "Dann soll es so sein.",
+      "So ist es immer gewesen.",
+      "Das kann nicht sein.",
+      "So schlimm ist es nicht."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„Suffice it to say …“ bedeutet …",
+     "options": [
+      "Es ist schwer zu sagen …",
+      "Es genügt zu sagen …",
+      "Man darf nicht sagen …",
+      "Genug geredet …"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„Far be it from me to …“ bedeutet …",
+     "options": [
+      "Ich bin weit davon entfernt, wohnhaft zu sein.",
+      "Es dauert noch lange, bis ich …",
+      "Ich habe schon lange vor, …",
+      "Es liegt mir fern, …"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "„Be that as it may“ bedeutet …",
+     "options": [
+      "wie dem auch sei",
+      "so soll es sein",
+      "falls es im Mai ist",
+      "es mag wohl sein, dass"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„Lest we forget“ bedeutet …",
+     "options": [
+      "falls wir vergessen haben",
+      "damit wir nicht vergessen",
+      "lasst uns vergessen",
+      "wir vergessen zuletzt"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Förmlich fordern",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "It is vital that he be informed.",
+    "We recommend that the bridge be closed.",
+    "She insisted that I stay for dinner.",
+    "The committee proposed that the rule be abolished.",
+    "If I were in your shoes, I would refuse.",
+    "It is essential that nobody enter the building.",
+    "Far be it from me to judge you."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Mit that + Subjunktiv",
+   "instruction": "Forme den Satz mit dem Anfang in Klammern um und benutze that.",
+   "items": [
+    {
+     "task": "Subjunktiv: He must be there (It is vital …)",
+     "answers": [
+      "It is vital that he be there.",
+      "It is vital that he should be there."
+     ]
+    },
+    {
+     "task": "Subjunktiv: She should see a doctor (I suggest …)",
+     "answers": [
+      "I suggest that she see a doctor.",
+      "I suggest that she should see a doctor.",
+      "I suggest she see a doctor."
+     ]
+    },
+    {
+     "task": "Subjunktiv: You mustn't park here (They insist …)",
+     "answers": [
+      "They insist that you not park here.",
+      "They insist that you should not park here."
+     ]
+    },
+    {
+     "task": "Subjunktiv: The shop must close (The inspector ordered …)",
+     "answers": [
+      "The inspector ordered that the shop be closed.",
+      "The inspector ordered that the shop should be closed.",
+      "The inspector ordered that the shop close.",
+      "The inspector ordered that the shop should close."
+     ]
+    },
+    {
+     "task": "Subjunktiv: Please send the form today (We ask …)",
+     "answers": [
+      "We ask that you send the form today.",
+      "We ask that you should send the form today.",
+      "We ask that the form be sent today."
+     ]
+    },
+    {
+     "task": "Subjunktiv: Someone has to tell him (It is important …)",
+     "answers": [
+      "It is important that someone tell him.",
+      "It is important that someone should tell him.",
+      "It is important that he be told."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Ohne if",
+   "instruction": "Schreibe den Satz ohne if und beginne mit dem Wort in Klammern.",
+   "items": [
+    {
+     "task": "Inversion: If I were rich, I'd help (Were …)",
+     "answers": [
+      "Were I rich, I'd help.",
+      "Were I rich, I would help."
+     ]
+    },
+    {
+     "task": "Inversion: If you should need me, ring (Should …)",
+     "answers": [
+      "Should you need me, ring."
+     ]
+    },
+    {
+     "task": "Inversion: If he had asked, I'd have said yes (Had …)",
+     "answers": [
+      "Had he asked, I'd have said yes.",
+      "Had he asked, I would have said yes."
+     ]
+    },
+    {
+     "task": "Inversion: If it were not for you, I'd quit (Were …)",
+     "answers": [
+      "Were it not for you, I'd quit.",
+      "Were it not for you, I would quit."
+     ]
+    },
+    {
+     "task": "Inversion: If she were to win, we'd be amazed (Were …)",
+     "answers": [
+      "Were she to win, we'd be amazed.",
+      "Were she to win, we would be amazed."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Höflich, aber falsch",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig (wo es passt mit that).",
+   "items": [
+    {
+     "task": "I suggest him to take the train.",
+     "answers": [
+      "I suggest that he take the train.",
+      "I suggest that he should take the train.",
+      "I suggest he take the train.",
+      "I suggest that he takes the train.",
+      "I suggest taking the train."
+     ]
+    },
+    {
+     "task": "She demanded me to apologise.",
+     "answers": [
+      "She demanded that I apologise.",
+      "She demanded that I should apologise.",
+      "She demanded I apologise."
+     ]
+    },
+    {
+     "task": "It is vital that he will be informed.",
+     "answers": [
+      "It is vital that he be informed.",
+      "It is vital that he should be informed."
+     ]
+    },
+    {
+     "task": "We insist that nobody to leave.",
+     "answers": [
+      "We insist that nobody leave.",
+      "We insist that nobody should leave."
+     ]
+    },
+    {
+     "task": "If I would be you, I'd stay.",
+     "answers": [
+      "If I were you, I'd stay.",
+      "If I were you, I would stay.",
+      "If I was you, I'd stay."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Forderungen und Wendungen",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Wenn ich du wäre, würde ich gehen.",
+     "answers": [
+      "If I were you, I would go.",
+      "If I were you, I'd go.",
+      "If I were you, I would leave.",
+      "If I were you, I'd leave."
+     ]
+    },
+    {
+     "task": "Es ist wichtig, dass sie pünktlich ist.",
+     "answers": [
+      "It is important that she be on time.",
+      "It is important that she should be on time.",
+      "It is important that she is on time.",
+      "It is important for her to be on time.",
+      "It is important that she be punctual."
+     ]
+    },
+    {
+     "task": "Ich schlage vor, dass wir eine Pause machen.",
+     "answers": [
+      "I suggest that we take a break.",
+      "I suggest we take a break.",
+      "I suggest that we should take a break.",
+      "I suggest taking a break.",
+      "I propose that we take a break.",
+      "I suggest that we have a break."
+     ]
+    },
+    {
+     "task": "Er bestand darauf, dass ich bleibe.",
+     "answers": [
+      "He insisted that I stay.",
+      "He insisted that I should stay.",
+      "He insisted on my staying.",
+      "He insisted on me staying."
+     ]
+    },
+    {
+     "task": "Komme, was wolle.",
+     "answers": [
+      "Come what may."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Subjunktiv und Verwandtes",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The judge ordered that he was released at once.",
+     "wrong": 5,
+     "answers": [
+      "be",
+      "should be"
+     ]
+    },
+    {
+     "sentence": "It is essential that every pupil to bring a pencil.",
+     "wrong": [
+      6,
+      7
+     ],
+     "answers": [
+      "bring",
+      "should bring"
+     ]
+    },
+    {
+     "sentence": "If I would tell you the truth, you wouldn't believe me.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "told",
+      "were to tell",
+      "was to tell"
+     ]
+    },
+    {
+     "sentence": "We recommend that the museum staying open longer.",
+     "wrong": 5,
+     "answers": [
+      "stay",
+      "should stay"
+     ]
+    },
+    {
+     "sentence": "So is it, if you really want to leave.",
+     "wrong": 1,
+     "answers": [
+      "be"
+     ]
+    },
+    {
+     "sentence": "Be that as it might, the answer is no.",
+     "wrong": 4,
+     "answers": [
+      "may"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Wendung und Bedeutung",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Come what may",
+     "right": "Komme, was wolle"
+    },
+    {
+     "left": "So be it",
+     "right": "Dann sei es so"
+    },
+    {
+     "left": "Be that as it may",
+     "right": "Wie dem auch sei"
+    },
+    {
+     "left": "Suffice it to say",
+     "right": "Es genügt zu sagen"
+    },
+    {
+     "left": "Far be it from me",
+     "right": "Es liegt mir fern"
+    },
+    {
+     "left": "God forbid",
+     "right": "Gott bewahre"
+    },
+    {
+     "left": "Long live the Queen",
+     "right": "Hoch lebe die Königin"
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satz und Umschreibung",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Were I you, I would refuse.",
+     "right": "If I were you, I'd say no."
+    },
+    {
+     "left": "Had I known, I would have come.",
+     "right": "I didn't know, so I stayed away."
+    },
+    {
+     "left": "Should you see her, say hello.",
+     "right": "If you happen to meet her, greet her."
+    },
+    {
+     "left": "Were it not for the rain, we would go.",
+     "right": "The rain is keeping us here."
+    },
+    {
+     "left": "She suggested that he leave.",
+     "right": "Her advice was to go."
+    },
+    {
+     "left": "He insisted that he was there.",
+     "right": "He claimed to have been present."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Forderung oder Tatsache?",
+   "instruction": "Steht nach that der Subjunktiv (Forderung, Vorschlag) oder die normale Zeit (Tatsache)?",
+   "categories": [
+    "Subjunktiv",
+    "normale Zeit"
+   ],
+   "items": [
+    {
+     "text": "I demand that …",
+     "cat": 0
+    },
+    {
+     "text": "It is vital that …",
+     "cat": 0
+    },
+    {
+     "text": "She proposed that …",
+     "cat": 0
+    },
+    {
+     "text": "We request that …",
+     "cat": 0
+    },
+    {
+     "text": "It is essential that …",
+     "cat": 0
+    },
+    {
+     "text": "I know that …",
+     "cat": 1
+    },
+    {
+     "text": "It is obvious that …",
+     "cat": 1
+    },
+    {
+     "text": "She noticed that …",
+     "cat": 1
+    },
+    {
+     "text": "It is a fact that …",
+     "cat": 1
+    },
+    {
+     "text": "He remembered that …",
+     "cat": 1
+    }
+   ]
+  }
+ ]
+}

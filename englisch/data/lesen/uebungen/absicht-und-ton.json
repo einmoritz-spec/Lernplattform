@@ -1,0 +1,333 @@
+{
+ "title": "Absicht und Ton",
+ "type": "mc",
+ "instruction": "Was will der Text erreichen, und wie klingt er? Achte auf die Wortwahl.",
+ "grade": 10,
+ "sets": [
+  {
+   "title": "Was will der Text?",
+   "items": [
+    {
+     "question": "\"Cut the potatoes into thin slices, dry them well and spread them on a tray. Turn them after ten minutes.\" → What is the writer's main aim?",
+     "options": [
+      "to entertain",
+      "to persuade",
+      "to complain",
+      "to instruct"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"Our river needs you! Bring gloves and boots on Saturday and help us clear it. One morning can make all the difference.\" → What is the writer's main aim?",
+     "options": [
+      "to get readers to take part",
+      "to describe the history of a river",
+      "to warn readers against swimming",
+      "to sell gloves and boots"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"The hedgehog is active mainly at night. It feeds on beetles, caterpillars and other small creatures and hibernates in winter.\" → What is the writer's main aim?",
+     "options": [
+      "to persuade",
+      "to inform",
+      "to amuse",
+      "to apologise"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"Dear Mrs Kaur, I am so sorry about your window. My ball went further than I meant it to. I would like to pay for the glass.\" → What is the writer's main aim?",
+     "options": [
+      "to complain about a neighbour",
+      "to ask for the ball to be thrown back",
+      "to apologise and offer to help",
+      "to explain how windows are made"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"My alarm clock and I have a simple agreement: it screams, and I pretend to be dead. So far, I am winning.\" → What is the writer's main aim?",
+     "options": [
+      "to instruct",
+      "to warn",
+      "to report",
+      "to amuse"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"Before you click 'buy', ask yourself: will I still wear this in a year? If not, leave it on the screen.\" → What is the writer's main aim?",
+     "options": [
+      "to make readers think before shopping",
+      "to advertise a new collection",
+      "to explain how online payment works",
+      "to describe the writer's wardrobe"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Welcher Ton? (Grundgefühle)",
+   "items": [
+    {
+     "question": "\"We did it! After three years of rain, mud and cake sales, the new playground is finally open!\" → How would you describe the tone?",
+     "options": [
+      "bitter and angry",
+      "joyful and proud",
+      "calm and neutral",
+      "worried and anxious"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"The house is very quiet now. Her cup still stands by the sink, and I cannot bring myself to move it.\" → How would you describe the tone?",
+     "options": [
+      "cheerful",
+      "sarcastic",
+      "sad",
+      "angry"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"This is the third time my parcel has been left in the rain. I expect a refund and an explanation by Friday.\" → How would you describe the tone?",
+     "options": [
+      "grateful and warm",
+      "playful and light",
+      "shy and uncertain",
+      "annoyed and firm"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"What if I forget the words? What if my voice shakes? Ten more minutes and it's my turn.\" → How would you describe the tone?",
+     "options": [
+      "nervous",
+      "confident",
+      "bored",
+      "proud"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Thank you for staying late, for explaining it a fourth time and for never once sighing. It meant a lot.\" → How would you describe the tone?",
+     "options": [
+      "critical",
+      "grateful",
+      "ironic",
+      "indifferent"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"The shop opens at nine and closes at six. It is located between the bank and the post office.\" → How would you describe the tone?",
+     "options": [
+      "enthusiastic",
+      "nostalgic",
+      "neutral",
+      "disappointed"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Ironie und Untertöne (Klasse 10)",
+   "items": [
+    {
+     "question": "\"Oh, wonderful. Another software update, just as I was about to save my work. My day is complete.\" → How would you describe the tone?",
+     "options": [
+      "delighted",
+      "neutral",
+      "hopeful",
+      "sarcastic"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"When I was small, the corner shop smelled of liquorice and newspapers, and Mr Bell always knew your name. You don't get that any more.\" → How would you describe the tone?",
+     "options": [
+      "nostalgic",
+      "furious",
+      "scornful",
+      "matter-of-fact"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"The minister assures us that the trains are 'largely on time'. Passengers on platform two, now in their second hour, may see it differently.\" → How would you describe the tone?",
+     "options": [
+      "admiring",
+      "ironic",
+      "sympathetic to the minister",
+      "purely factual"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"Results so far are encouraging, but the trial was small. It would be premature to speak of a breakthrough.\" → How would you describe the tone?",
+     "options": [
+      "enthusiastic",
+      "dismissive",
+      "cautious",
+      "alarmed"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"Nobody is asking you to give up your car. Just try the bus once a week. You might even enjoy reading on the way.\" → How would you describe the tone?",
+     "options": [
+      "threatening",
+      "resigned",
+      "mocking",
+      "friendly and persuasive"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"Yet another report, yet another promise, and the roof of our school still leaks. How long are we supposed to wait?\" → How would you describe the tone?",
+     "options": [
+      "frustrated",
+      "optimistic",
+      "detached",
+      "amused"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Absicht",
+   "items": [
+    {
+     "question": "\"Those who call the library a luxury have presumably never been unable to afford a book.\" → What is the writer's main aim?",
+     "options": [
+      "to report how many books libraries lend",
+      "to attack the view that libraries are unnecessary",
+      "to argue that books should be more expensive",
+      "to praise people who buy their own books"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"It is true that the scheme has its faults. It is slow, it is costly and the forms are a nightmare. It is still far better than having nothing.\" → What is the writer's main aim?",
+     "options": [
+      "to demand that the scheme be abolished",
+      "to explain step by step how to fill in the forms",
+      "to defend the scheme while admitting weaknesses",
+      "to claim that the scheme works perfectly"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"Imagine waking up to find that the sea is in your kitchen. For families on this coast, that is not a film scene; it is a memory.\" → What is the writer's main aim?",
+     "options": [
+      "to review a disaster film",
+      "to advise readers on kitchen design",
+      "to deny that flooding is a risk",
+      "to make a distant problem feel personal"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"Let us by all means ban everything that might possibly hurt someone. We could start with stairs, and then move on to soup.\" → What is the writer's main aim?",
+     "options": [
+      "to ridicule excessive safety rules",
+      "to propose a serious ban on soup",
+      "to warn of the dangers of stairs",
+      "to inform readers about household accidents"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Figures differ between studies, and each method has its limits. What they agree on is the direction of the trend.\" → What is the writer's main aim?",
+     "options": [
+      "to prove that all the studies are worthless",
+      "to give a balanced assessment of the evidence",
+      "to persuade readers to fund research",
+      "to tell an entertaining story about numbers"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"You, the class of this year, will inherit problems you did not create. I will not apologise for hoping that you solve them better than we did.\" → What is the writer's main aim?",
+     "options": [
+      "to complain about lazy pupils",
+      "to apply for a teaching post",
+      "to encourage an audience of school leavers",
+      "to report exam results to parents"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Ton und Haltung",
+   "items": [
+    {
+     "question": "\"The proposal is not without a certain charm, in the way that a sandcastle is not without a certain charm shortly before high tide.\" → How would you describe the tone?",
+     "options": [
+      "warmly supportive",
+      "strictly neutral",
+      "deeply moved",
+      "wittily dismissive"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"We were told the factory would bring prosperity. It brought lorries, noise and, for eighteen months, some jobs.\" → How would you describe the tone?",
+     "options": [
+      "disillusioned",
+      "triumphant",
+      "light-hearted",
+      "reverent"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"One may reasonably doubt whether a single test can capture what a young person knows, let alone what they may become.\" → How would you describe the tone?",
+     "options": [
+      "aggressive",
+      "measured and sceptical",
+      "enthusiastic",
+      "flippant"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"She never raised her voice. She simply turned up, year after year, until the doors that had been shut began to open.\" → How would you describe the tone?",
+     "options": [
+      "mocking",
+      "indifferent",
+      "admiring",
+      "resentful"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"Act now or explain to your grandchildren why you did not. There is no third option, and there is very little time.\" → How would you describe the tone?",
+     "options": [
+      "relaxed",
+      "ironic",
+      "nostalgic",
+      "urgent"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"Whether the change will help is, frankly, anyone's guess. It might; it might not. We shall see.\" → How would you describe the tone?",
+     "options": [
+      "non-committal",
+      "passionate",
+      "outraged",
+      "confident"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

@@ -2,62 +2,82 @@
  "title": "My First Day at a New School",
  "grade": 6,
  "listening": true,
- "text": "Hi! I wanted to tell you about my first day at my new school. I was really nervous in the morning because I didn't know anyone. My mum walked me to the gate, and then I had to go in alone.\n\nIn my first class, a girl called Emma smiled at me and asked if I wanted to sit next to her. We talked during the break, and I found out she also likes drawing and video games. At lunchtime, she introduced me to her other friends.\n\nBy the end of the day, I already felt much more comfortable. Emma even invited me to her house on Saturday. I think making a new friend on the very first day was the best thing that could have happened.",
+ "text": "Mia: Hi, Jamie! It's me, Mia. You wanted to hear about my first day at my new school, so here's a long voice message for you.\n\nMia: I was really nervous in the morning. I couldn't even eat my toast! I didn't know anyone there. My mum walked with me to the gate, and then I had to go in alone. The building is huge, and I got lost twice before I found the right room.\n\nMia: In my first class, which was maths, a girl called Emma smiled at me and asked if I wanted to sit next to her. I was so happy! We talked during the break, and I found out that she also likes drawing and video games. At lunchtime, she took me to the canteen and introduced me to her friends. They asked me lots of questions about our old town.\n\nMia: In the afternoon, we had art. I drew a cat, and the teacher hung it on the wall! By the end of the day, I felt much better. Emma even invited me to her house on Saturday.\n\nMia: There's only one problem: I miss you! Can you visit me in the holidays? Send me a message soon. Bye!",
  "questions": [
   {
-   "question": "How did the narrator feel in the morning?",
+   "question": "How does Mia send her news to Jamie?",
    "options": [
-    "Excited",
-    "Nervous",
-    "Angry",
-    "Tired"
+    "In a letter",
+    "As a recording",
+    "On a video call",
+    "In an email"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Who invited the narrator to sit together?",
+   "question": "How did Mia feel in the morning?",
    "options": [
-    "A teacher",
-    "A boy called Sam from the front row",
-    "A girl called Emma",
-    "Nobody"
+    "Excited",
+    "Worried",
+    "Angry",
+    "Bored"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened inside the school building?",
+   "options": [
+    "She fell on the stairs",
+    "She could not find her way",
+    "She met her old teacher",
+    "She lost her bag"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where did Mia first meet Emma?",
+   "options": [
+    "At the gate",
+    "In the canteen",
+    "In a maths lesson",
+    "In an art lesson"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What do the narrator and Emma both like?",
+   "question": "What do Mia and Emma both enjoy?",
    "options": [
     "Football and music",
-    "Drawing and video games",
+    "Drawing and computer games",
     "Reading and cooking",
     "Swimming and dancing"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What happened at the end of the day?",
+   "question": "What happened to Mia's picture?",
    "options": [
-    "The narrator went home crying",
-    "Emma invited the narrator to her house",
-    "The narrator changed schools again",
-    "Nothing special happened"
+    "She threw it in the bin",
+    "It was put up for everyone to see",
+    "She took it home",
+    "She gave it to Emma as a present"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What does Emma's behaviour suggest about her personality?",
+   "question": "What does Mia want Jamie to do?",
    "options": [
-    "She is shy and avoids talking to new students",
-    "She is kind and welcoming towards new students",
-    "She doesn't enjoy making new friends",
-    "She is only interested in video games"
+    "Change schools",
+    "Send her a picture",
+    "Come to see her",
+    "Call Emma"
    ],
-   "correctIndex": 1
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "The narrator's dad walked him/her to school.",
+   "question": "Mia's dad took her to the school gate.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +86,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Emma likes drawing and video games.",
+   "question": "Mia did not have any breakfast toast that morning.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +95,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Emma sits next to the narrator.",
+   "question": "Emma asked Mia to sit with her.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +104,16 @@
    "correctIndex": 0
   },
   {
-   "question": "The narrator's new school is in another city.",
+   "question": "Emma's friends wanted to know about Mia's old home.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Emma's house is near the school.",
    "options": [
     "richtig",
     "falsch",
@@ -93,13 +122,13 @@
    "correctIndex": 2
   },
   {
-   "question": "Emma invited the narrator to her house on Saturday.",
+   "question": "Mia has forgotten all about Jamie.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
@@ -109,7 +138,45 @@
   },
   {
    "question": "Describe a time when you felt nervous about something new. What happened?",
-   "sample": "I felt nervous on my first day at a new sports club because I didn't know anyone. But after talking to one person, I quickly felt more comfortable, similar to how the narrator felt after meeting Emma."
+   "sample": "I felt nervous on my first day at a new sports club because I didn't know anyone. But after I had talked to one girl, I felt much better."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "voice message",
+   "de": "Sprachnachricht"
+  },
+  {
+   "en": "nervous",
+   "de": "nervös, aufgeregt"
+  },
+  {
+   "en": "gate",
+   "de": "Tor"
+  },
+  {
+   "en": "to get lost",
+   "de": "sich verlaufen"
+  },
+  {
+   "en": "canteen",
+   "de": "Mensa"
+  },
+  {
+   "en": "to introduce",
+   "de": "vorstellen"
+  },
+  {
+   "en": "to invite",
+   "de": "einladen"
+  },
+  {
+   "en": "to miss",
+   "de": "vermissen"
+  },
+  {
+   "en": "to hang (hung)",
+   "de": "aufhängen"
   }
  ]
 }

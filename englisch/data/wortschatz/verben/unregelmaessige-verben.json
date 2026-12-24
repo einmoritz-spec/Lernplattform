@@ -25,12 +25,54 @@
       "saw"
      ]
     ]
+   },
+   {
+    "title": "The School Trip",
+    "text": "Last Tuesday our class ___ (go) to a farm. We ___ (see) pigs, goats and a very big bull. The farmer ___ (give) us some fresh milk, and we ___ (drink) it all. Then we ___ (make) our own butter.",
+    "blanks": [
+     [
+      "went"
+     ],
+     [
+      "saw"
+     ],
+     [
+      "gave"
+     ],
+     [
+      "drank"
+     ],
+     [
+      "made"
+     ]
+    ]
+   },
+   {
+    "title": "A Lost Glove",
+    "text": "Yesterday I ___ (lose) a glove on the way home. I ___ (run) back to the park and ___ (look) under every bench. In the end, a lady ___ (come) up to me. She ___ (have) my glove in her hand!",
+    "blanks": [
+     [
+      "lost"
+     ],
+     [
+      "ran"
+     ],
+     [
+      "looked"
+     ],
+     [
+      "came"
+     ],
+     [
+      "had"
+     ]
+    ]
    }
   ],
   "mittel": [
    {
     "title": "The Letter",
-    "text": "I have ___ (write) a letter to my pen friend. I ___ (send) it yesterday. She has never ___ (be) to Germany, so I ___ (tell) her about our town. I have ___ (put) a photo in the envelope, too.",
+    "text": "I have ___ (write) a long letter to my pen friend. I ___ (send) a postcard last week, too. She has never ___ (be) to Germany, so yesterday I ___ (tell) her all about our town. I have ___ (put) some photos in the envelope.",
     "blanks": [
      [
       "written"
@@ -46,6 +88,48 @@
      ],
      [
       "put"
+     ]
+    ]
+   },
+   {
+    "title": "A Phone Call",
+    "text": "'Hi, Jess! Have you ___ (hear) the news? Our band has ___ (win) the competition!' 'No way! Who ___ (tell) you?' 'Mr Ali ___ (ring) me ten minutes ago. I have never ___ (feel) so happy.'",
+    "blanks": [
+     [
+      "heard"
+     ],
+     [
+      "won"
+     ],
+     [
+      "told"
+     ],
+     [
+      "rang"
+     ],
+     [
+      "felt"
+     ]
+    ]
+   },
+   {
+    "title": "Tidying Up",
+    "text": "I've ___ (do) most of the housework. I ___ (sweep) the floor an hour ago, and I've just ___ (hang) up the washing. My brother hasn't ___ (begin) yet. He ___ (say) he was too tired.",
+    "blanks": [
+     [
+      "done"
+     ],
+     [
+      "swept"
+     ],
+     [
+      "hung"
+     ],
+     [
+      "begun"
+     ],
+     [
+      "said"
      ]
     ]
    }
@@ -75,6 +159,85 @@
      ],
      [
       "felt"
+     ]
+    ]
+   },
+   {
+    "title": "The Old Diary",
+    "text": "While we were clearing the attic, we ___ (find) a diary that my great-grandmother had ___ (keep) as a girl. Some pages had been ___ (tear) out, but most could still be read. She had ___ (grow) up in a small village and had ___ (teach) herself to play the violin. One entry ___ (make) us all laugh.",
+    "blanks": [
+     [
+      "found"
+     ],
+     [
+      "kept"
+     ],
+     [
+      "torn"
+     ],
+     [
+      "grown"
+     ],
+     [
+      "taught"
+     ],
+     [
+      "made"
+     ]
+    ]
+   },
+   {
+    "title": "Storm Night",
+    "text": "The wind ___ (blow) all night. By morning, a huge tree had ___ (fall) across the road, and several roofs had been badly ___ (hit). Our neighbours' shed had ___ (fly) into the pond. Luckily, nobody was ___ (hurt). We ___ (spend) the whole day clearing up.",
+    "blanks": [
+     [
+      "blew"
+     ],
+     [
+      "fallen"
+     ],
+     [
+      "hit"
+     ],
+     [
+      "flown"
+     ],
+     [
+      "hurt"
+     ],
+     [
+      "spent"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A Night at the Museum",
+    "text": "The guard had ___ (shut) the doors at six, as usual. Around midnight he was ___ (wake) by a noise. Something had ___ (shake) one of the glass cases. He ___ (creep) along the corridor, ___ (hold) his breath. The case was empty: the golden mask had been ___ (steal). Or so he thought, until he saw that it had simply ___ (slide) behind its stand.",
+    "blanks": [
+     [
+      "shut"
+     ],
+     [
+      "woken",
+      "awoken",
+      "woken up"
+     ],
+     [
+      "shaken"
+     ],
+     [
+      "crept"
+     ],
+     [
+      "holding"
+     ],
+     [
+      "stolen"
+     ],
+     [
+      "slid"
      ]
     ]
    }
@@ -110,27 +273,28 @@
     {
      "sentence": "He ___ (take) the bus to work this morning.",
      "answers": [
-      "took"
+      "took",
+      "has taken"
      ]
     }
    ],
    [
     {
-     "sentence": "Yesterday, she ___ (see) a shooting star.",
+     "sentence": "Last night I ___ (sleep) for ten hours.",
      "answers": [
-      "saw"
+      "slept"
      ]
     },
     {
-     "sentence": "We ___ (take) the early train yesterday.",
+     "sentence": "We ___ (swim) in the lake yesterday.",
      "answers": [
-      "took"
+      "swam"
      ]
     },
     {
-     "sentence": "He ___ (give) her a present last Christmas.",
+     "sentence": "Grandma ___ (tell) us a funny story last Sunday.",
      "answers": [
-      "gave"
+      "told"
      ]
     },
     {
@@ -177,6 +341,50 @@
       "ran"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "On Saturday we ___ (ride) our bikes to the river.",
+     "answers": [
+      "rode"
+     ]
+    },
+    {
+     "sentence": "My little brother ___ (fall) into a puddle yesterday.",
+     "answers": [
+      "fell"
+     ]
+    },
+    {
+     "sentence": "I ___ (meet) some friends in town last Friday.",
+     "answers": [
+      "met"
+     ]
+    },
+    {
+     "sentence": "Mum ___ (drive) us to the zoo last Sunday.",
+     "answers": [
+      "drove"
+     ]
+    },
+    {
+     "sentence": "We ___ (feed) the goats there.",
+     "answers": [
+      "fed"
+     ]
+    },
+    {
+     "sentence": "Lisa ___ (win) the race last weekend.",
+     "answers": [
+      "won"
+     ]
+    },
+    {
+     "sentence": "In the evening I ___ (read) a comic in bed.",
+     "answers": [
+      "read"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -200,7 +408,7 @@
      ]
     },
     {
-     "sentence": "They ___ (not / know) about the change.",
+     "sentence": "Nobody told them, so they ___ (not / know) about the new timetable.",
      "answers": [
       "didn't know"
      ]
@@ -229,25 +437,105 @@
      "sentence": "We ___ (think) about it for a long time.",
      "answers": [
       "thought",
-      "have thought"
+      "have thought",
+      "have been thinking"
      ]
     },
     {
-     "sentence": "They ___ (not / understand) the question.",
+     "sentence": "The teacher spoke too fast, so they ___ (not / understand) her question.",
      "answers": [
-      "didn't understand"
+      "didn't understand",
+      "couldn't understand"
      ]
     },
     {
-     "sentence": "They ___ (steal) nothing, it was a mistake.",
+     "sentence": "A magpie ___ (steal) my sister's ring last summer.",
      "answers": [
       "stole"
      ]
     },
     {
-     "sentence": "We ___ (forget) to lock the door.",
+     "sentence": "Oh no, we ___ (forget) to lock the door this morning!",
      "answers": [
-      "forgot"
+      "forgot",
+      "have forgotten"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Have you ever ___ (swim) in the sea at night?",
+     "answers": [
+      "swum"
+     ]
+    },
+    {
+     "sentence": "I've just ___ (make) a fresh pot of tea.",
+     "answers": [
+      "made"
+     ]
+    },
+    {
+     "sentence": "My parents have never ___ (ride) a horse.",
+     "answers": [
+      "ridden"
+     ]
+    },
+    {
+     "sentence": "Someone has ___ (take) my umbrella!",
+     "answers": [
+      "taken"
+     ]
+    },
+    {
+     "sentence": "We haven't ___ (see) Grandpa since Easter.",
+     "answers": [
+      "seen"
+     ]
+    },
+    {
+     "sentence": "The bell has ___ (ring). Hurry up!",
+     "answers": [
+      "rung"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "How much ___ (your new trainers / cost)?",
+     "answers": [
+      "did your new trainers cost",
+      "do your new trainers cost"
+     ]
+    },
+    {
+     "sentence": "Why ___ (you / leave) the party so early yesterday?",
+     "answers": [
+      "did you leave"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / hear) the alarm this morning, so I was late.",
+     "answers": [
+      "didn't hear"
+     ]
+    },
+    {
+     "sentence": "Has your sister ___ (choose) a present yet?",
+     "answers": [
+      "chosen"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / win) a single match last season.",
+     "answers": [
+      "didn't win"
+     ]
+    },
+    {
+     "sentence": "Have you ___ (give) the dog its dinner?",
+     "answers": [
+      "given"
      ]
     }
    ]
@@ -263,7 +551,8 @@
     {
      "sentence": "The window ___ (break) during the storm. (Passiv)",
      "answers": [
-      "was broken"
+      "was broken",
+      "got broken"
      ]
     },
     {
@@ -279,7 +568,7 @@
      ]
     },
     {
-     "sentence": "By the time she arrived, we ___ (already / leave).",
+     "sentence": "When I got to the station, my train ___ (already / leave).",
      "answers": [
       "had already left"
      ]
@@ -287,22 +576,24 @@
    ],
    [
     {
-     "sentence": "The cake ___ (eat) before the party even started. (Passiv)",
+     "sentence": "The cake ___ (eat) before the party had even started. (Passiv)",
      "answers": [
       "was eaten",
-      "had been eaten"
+      "had been eaten",
+      "had all been eaten",
+      "was all eaten"
      ]
     },
     {
-     "sentence": "This castle ___ (build) centuries ago. (Passiv)",
+     "sentence": "These photographs ___ (take) by my great-grandfather. (Passiv)",
      "answers": [
-      "was built"
+      "were taken"
      ]
     },
     {
-     "sentence": "By the time I got there, the meeting ___ (already / begin).",
+     "sentence": "When the police came, the thief ___ (already / run) away.",
      "answers": [
-      "had already begun"
+      "had already run"
      ]
     },
     {
@@ -312,9 +603,90 @@
      ]
     },
     {
-     "sentence": "This tower ___ (build) hundreds of years ago. (Passiv)",
+     "sentence": "The secret letters ___ (hide) under the floor for over fifty years before we found them. (Passiv)",
      "answers": [
-      "was built"
+      "had been hidden",
+      "were hidden"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I couldn't get in because I ___ (lose) my key.",
+     "answers": [
+      "had lost"
+     ]
+    },
+    {
+     "sentence": "After she ___ (write) the last page, she closed the book and smiled.",
+     "answers": [
+      "had written"
+     ]
+    },
+    {
+     "sentence": "He was nervous: he ___ (never / fly) before.",
+     "answers": [
+      "had never flown"
+     ]
+    },
+    {
+     "sentence": "The roads were icy because it ___ (freeze) during the night.",
+     "answers": [
+      "had frozen"
+     ]
+    },
+    {
+     "sentence": "We were hungry because we ___ (not / eat) all day.",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ]
+    },
+    {
+     "sentence": "By the time the doctor arrived, the fever ___ (go) down.",
+     "answers": [
+      "had gone"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "This song ___ (sing) by millions of fans every year.",
+     "answers": [
+      "is sung"
+     ]
+    },
+    {
+     "sentence": "The thief ___ (catch) a few hours later.",
+     "answers": [
+      "was caught"
+     ]
+    },
+    {
+     "sentence": "English ___ (speak) all over the world.",
+     "answers": [
+      "is spoken"
+     ]
+    },
+    {
+     "sentence": "The new library ___ (build) next year.",
+     "answers": [
+      "will be built",
+      "is going to be built",
+      "is being built"
+     ]
+    },
+    {
+     "sentence": "Two windows ___ (break) in last night's storm.",
+     "answers": [
+      "were broken",
+      "got broken"
+     ]
+    },
+    {
+     "sentence": "The winner has just ___ (choose).",
+     "answers": [
+      "been chosen"
      ]
     }
    ]
@@ -336,7 +708,8 @@
     {
      "sentence": "She ___ (lay) the table before the guests arrived.",
      "answers": [
-      "laid"
+      "laid",
+      "had laid"
      ]
     },
     {
@@ -357,7 +730,102 @@
       "froze"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (lie) down on the sofa and ___ (fall) asleep at once.",
+     "blanks": [
+      [
+       "lay"
+      ],
+      [
+       "fell"
+      ]
+     ]
+    },
+    {
+     "sentence": "After he ___ (lay) the last brick, he ___ (stand) back to admire the wall.",
+     "blanks": [
+      [
+       "had laid",
+       "laid"
+      ],
+      [
+       "stood"
+      ]
+     ]
+    },
+    {
+     "sentence": "The sun had already ___ (rise) when we finally ___ (set) off.",
+     "blanks": [
+      [
+       "risen"
+      ],
+      [
+       "set"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (wear) a coat that had once ___ (be) her grandmother's.",
+     "blanks": [
+      [
+       "wore",
+       "was wearing"
+      ],
+      [
+       "been"
+      ]
+     ]
+    },
+    {
+     "sentence": "By the time the alarm ___ (ring), the burglars had ___ (flee).",
+     "blanks": [
+      [
+       "rang",
+       "had rung"
+      ],
+      [
+       "fled"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (swear) that he had never ___ (speak) to the man.",
+     "blanks": [
+      [
+       "swore"
+      ],
+      [
+       "spoken"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "Am Wochenende"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Present Perfect: schon, noch nie, gerade",
+   "Fragen und Verneinungen"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Past Perfect",
+   "Passiv"
+  ],
+  "profi": [
+   "",
+   "Zwei Formen in einem Satz"
   ]
  },
  "multipleChoice": [
@@ -365,7 +833,7 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "Yesterday, I ___ to the cinema.",
+     "question": "Last night we ___ to the theatre.",
      "options": [
       "go",
       "went",
@@ -383,7 +851,7 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ pizza last night.",
+     "question": "They ___ fish and chips on the beach yesterday.",
      "options": [
       "eat",
       "ate",
@@ -419,7 +887,7 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ a great time.",
+     "question": "We ___ a great time at the party last night.",
      "options": [
       "have",
       "had",
@@ -460,7 +928,7 @@
      "correctIndex": 2
     },
     {
-     "question": "We ___ pasta for dinner.",
+     "question": "Dad ___ tomato soup for lunch yesterday.",
      "options": [
       "make",
       "made",
@@ -469,7 +937,7 @@
      "correctIndex": 1
     },
     {
-     "question": "They ___ the truth eventually.",
+     "question": "Yesterday they ___ a secret door behind the shelf.",
      "options": [
       "find",
       "found",
@@ -483,6 +951,115 @@
       "learn",
       "learns",
       "learnt"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Runde 3",
+   "items": [
+    {
+     "question": "The river has ___ its banks before.",
+     "options": [
+      "bursted",
+      "burst",
+      "bursting"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Grandma has ___ me a scarf.",
+     "options": [
+      "knittened",
+      "knitting",
+      "knitted"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The prisoner ___ through the window last night.",
+     "options": [
+      "fled",
+      "fleed",
+      "flown"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Who has ___ my sandwich?",
+     "options": [
+      "ate",
+      "eaten",
+      "eated"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He ___ the ball over the fence yesterday.",
+     "options": [
+      "throwed",
+      "thrown",
+      "threw"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I have never ___ a suit.",
+     "options": [
+      "worn",
+      "wore",
+      "weared"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 4",
+   "items": [
+    {
+     "question": "Yesterday the cat ___ under the bed all afternoon.",
+     "options": [
+      "laid",
+      "lay",
+      "lied down"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'm sure I ___ my keys on this table an hour ago.",
+     "options": [
+      "lay",
+      "lain",
+      "laid"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The balloon slowly ___ into the sky.",
+     "options": [
+      "rose",
+      "raised",
+      "risen"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The ship had ___ before help arrived.",
+     "options": [
+      "sank",
+      "sunk",
+      "sinked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ that she would tell nobody.",
+     "options": [
+      "sworn",
+      "sweared",
+      "swore"
      ],
      "correctIndex": 2
     }
@@ -594,7 +1171,7 @@
    "items": [
     "I saw a great film yesterday.",
     "She has never been to London.",
-    "We bought some bread at the bakery.",
+    "My dad bought fresh bread at the bakery.",
     "Have you finished your homework?",
     "He took the bus to school.",
     "They have already eaten lunch."
@@ -659,6 +1236,266 @@
      "text": "take",
      "cat": 2
     }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "In die Vergangenheit setzen",
+   "instruction": "Schreibe den Satz im Simple Past.",
+   "items": [
+    {
+     "task": "Simple Past: I get up at seven.",
+     "answers": [
+      "I got up at seven.",
+      "I got up at 7."
+     ]
+    },
+    {
+     "task": "Simple Past: She takes the bus to school.",
+     "answers": [
+      "She took the bus to school."
+     ]
+    },
+    {
+     "task": "Simple Past: We do not know the answer.",
+     "answers": [
+      "We did not know the answer."
+     ]
+    },
+    {
+     "task": "Simple Past: Do you speak English at home?",
+     "answers": [
+      "Did you speak English at home?"
+     ]
+    },
+    {
+     "task": "Simple Past: The shop sells old maps.",
+     "answers": [
+      "The shop sold old maps."
+     ]
+    },
+    {
+     "task": "Simple Past: He cannot find his shoes.",
+     "answers": [
+      "He could not find his shoes.",
+      "He couldn't find his shoes."
+     ]
+    },
+    {
+     "task": "Simple Past: They fly to Spain every summer.",
+     "answers": [
+      "They flew to Spain every summer.",
+      "Every summer they flew to Spain."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Falsche Formen",
+   "instruction": "Schreibe den Satz richtig auf.",
+   "items": [
+    {
+     "task": "We swimmed in the sea yesterday.",
+     "answers": [
+      "We swam in the sea yesterday."
+     ]
+    },
+    {
+     "task": "My brother has broke the window.",
+     "answers": [
+      "My brother has broken the window.",
+      "My brother broke the window."
+     ]
+    },
+    {
+     "task": "Did you saw the match last night?",
+     "answers": [
+      "Did you see the match last night?"
+     ]
+    },
+    {
+     "task": "The phone rung twice this morning.",
+     "answers": [
+      "The phone rang twice this morning."
+     ]
+    },
+    {
+     "task": "I have never drove a tractor.",
+     "answers": [
+      "I have never driven a tractor."
+     ]
+    },
+    {
+     "task": "She teached me a new card game.",
+     "answers": [
+      "She taught me a new card game."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Für Fortgeschrittene",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The cup felt off the table and smashed.",
+     "wrong": 2,
+     "answers": [
+      "fell"
+     ]
+    },
+    {
+     "sentence": "He has drank all the lemonade.",
+     "wrong": 2,
+     "answers": [
+      "drunk"
+     ]
+    },
+    {
+     "sentence": "The sun had already rose when I woke up.",
+     "wrong": 4,
+     "answers": [
+      "risen"
+     ]
+    },
+    {
+     "sentence": "Somebody has stole my bike!",
+     "wrong": 2,
+     "answers": [
+      "stolen"
+     ]
+    },
+    {
+     "sentence": "We leaved the house at eight.",
+     "wrong": 1,
+     "answers": [
+      "left"
+     ]
+    },
+    {
+     "sentence": "The window was broke by a stone.",
+     "wrong": 3,
+     "answers": [
+      "broken"
+     ]
+    },
+    {
+     "sentence": "She sayed nothing about it.",
+     "wrong": 1,
+     "answers": [
+      "said"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Deutsch und Simple Past",
+   "instruction": "Verbinde das deutsche Verb mit der englischen Vergangenheitsform.",
+   "pairs": [
+    {
+     "left": "fangen",
+     "right": "caught"
+    },
+    {
+     "left": "lehren",
+     "right": "taught"
+    },
+    {
+     "left": "denken",
+     "right": "thought"
+    },
+    {
+     "left": "bringen",
+     "right": "brought"
+    },
+    {
+     "left": "fühlen",
+     "right": "felt"
+    },
+    {
+     "left": "fallen",
+     "right": "fell"
+    },
+    {
+     "left": "fliegen",
+     "right": "flew"
+    },
+    {
+     "left": "werfen",
+     "right": "threw"
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Simple Past oder Past Participle?",
+   "instruction": "Welche Form ist das? Ordne zu.",
+   "categories": [
+    "nur Simple Past",
+    "nur Past Participle"
+   ],
+   "items": [
+    {
+     "text": "went",
+     "cat": 0
+    },
+    {
+     "text": "gone",
+     "cat": 1
+    },
+    {
+     "text": "saw",
+     "cat": 0
+    },
+    {
+     "text": "seen",
+     "cat": 1
+    },
+    {
+     "text": "took",
+     "cat": 0
+    },
+    {
+     "text": "taken",
+     "cat": 1
+    },
+    {
+     "text": "sang",
+     "cat": 0
+    },
+    {
+     "text": "sung",
+     "cat": 1
+    },
+    {
+     "text": "wrote",
+     "cat": 0
+    },
+    {
+     "text": "written",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Unregelmäßige Verben im Satz",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My grandfather taught me to swim.",
+    "Somebody has eaten all my biscuits.",
+    "The little boy fell off the swing.",
+    "Did you hear that strange noise?",
+    "She had never seen snow before."
    ]
   }
  ]

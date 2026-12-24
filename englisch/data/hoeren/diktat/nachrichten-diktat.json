@@ -1,17 +1,17 @@
 {
- "title": "Nachrichten – Passiv und Zahlen",
+ "title": "Nachrichten – Passiv",
  "type": "dictation",
- "instruction": "Zahlen ab zehn als Ziffern schreiben. Achte auf die Passivformen.",
+ "instruction": "Meldungen wie im Radio. Achte auf die Passivformen.",
  "grade": 10,
  "sets": [
   {
    "title": "Gemischt",
    "items": [
     {
-     "text": "A new bridge will be opened in the city centre next month."
+     "text": "A new bridge will be opened near the station next month."
     },
     {
-     "text": "More than 2,000 people were evacuated after the floods."
+     "text": "Thousands of people were evacuated after the floods."
     },
     {
      "text": "The suspect has been arrested and is being questioned by police."
@@ -23,7 +23,7 @@
      "text": "Scientists have discovered a new species of frog in the rainforest."
     },
     {
-     "text": "The match had to be cancelled because of heavy snow."
+     "text": "The match had to be postponed because of heavy snow."
     }
    ]
   },
@@ -34,16 +34,16 @@
      "text": "Heavy rain is expected in the north of England tomorrow."
     },
     {
-     "text": "Temperatures will drop to minus five degrees overnight."
+     "text": "Temperatures will drop well below zero overnight."
     },
     {
-     "text": "The motorway was closed for three hours after an accident."
+     "text": "The motorway was closed all morning after an accident."
     },
     {
      "text": "Several trains have been delayed because of the snow."
     },
     {
-     "text": "Drivers are advised to avoid the city centre."
+     "text": "Drivers are advised to take great care on the roads."
     },
     {
      "text": "The weather is expected to improve by the weekend."
@@ -54,13 +54,13 @@
    "title": "Sport und Kultur",
    "items": [
     {
-     "text": "The national team won the match two to one last night."
+     "text": "The national team was beaten in the final minute last night."
     },
     {
-     "text": "The final will be played in front of 80,000 fans."
+     "text": "The final will be played in front of a huge crowd."
     },
     {
-     "text": "A painting by Turner was sold for 12 million pounds."
+     "text": "A painting by Turner was sold at auction for a record price."
     },
     {
      "text": "The festival is visited by thousands of people every year."

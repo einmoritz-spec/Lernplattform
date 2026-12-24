@@ -14,7 +14,10 @@
       "i'm going to visit my grandma tomorrow",
       "i am going to visit my granny tomorrow",
       "i am going to visit my grandmother tomorrow",
-      "i am going to see my grandma tomorrow"
+      "i am going to see my grandma tomorrow",
+      "I'm going to visit my grandmother tomorrow",
+      "I'm going to see my grandma tomorrow",
+      "I'm going to see my grandmother tomorrow"
      ]
     },
     {
@@ -22,7 +25,11 @@
      "answers": [
       "She is going to buy a new phone",
       "she is going to buy a new mobile phone",
-      "she is going to buy a new mobile"
+      "she is going to buy a new mobile",
+      "She is going to buy a new smartphone",
+      "She is going to get a new phone",
+      "She is going to get a new mobile",
+      "She is going to get a new smartphone"
      ]
     },
     {
@@ -30,7 +37,8 @@
      "answers": [
       "We are not going to travel to Italy",
       "we aren't going to travel to italy",
-      "we are not going to go to italy"
+      "we are not going to go to italy",
+      "We aren't going to go to Italy"
      ]
     },
     {
@@ -51,7 +59,9 @@
       "We're going to bake a cake on Saturday",
       "We are going to bake a cake on Saturday",
       "On Saturday we're going to bake a cake",
-      "On Saturday we are going to bake a cake"
+      "On Saturday we are going to bake a cake",
+      "We're going to make a cake on Saturday",
+      "We are going to make a cake on Saturday"
      ]
     },
     {
@@ -67,7 +77,8 @@
     {
      "task": "Was wirst du am Sonntag machen?",
      "answers": [
-      "What are you going to do on Sunday?"
+      "What are you going to do on Sunday?",
+      "What are you doing on Sunday?"
      ]
     },
     {
@@ -110,7 +121,16 @@
       "Careful! You're going to fall",
       "Look out! You are going to fall",
       "Be careful! You are going to fall",
-      "Watch out! You are going to fall"
+      "Watch out! You are going to fall",
+      "Be careful! You're going to fall down",
+      "Be careful! You're going to fall over",
+      "Watch out! You're going to fall down",
+      "Watch out! You're going to fall over",
+      "Careful! You're going to fall down",
+      "Careful! You're going to fall over",
+      "Look out! You're going to fall",
+      "Look out! You're going to fall down",
+      "Look out! You're going to fall over"
      ]
     },
     {
@@ -119,7 +139,9 @@
       "The bus is full – we aren't going to get a seat",
       "The bus is full – we're not going to get a seat",
       "The bus is full – we are not going to get a seat",
-      "The bus is full, we're not going to get a seat"
+      "The bus is full, we're not going to get a seat",
+      "The bus is full – we aren't going to find a seat",
+      "The bus is full – we're not going to find a seat"
      ]
     },
     {
@@ -130,7 +152,175 @@
       "She didn't study – she's not going to pass the test",
       "She hasn't learned – she isn't going to pass the test",
       "She didn't learn – she is not going to pass the test",
-      "She hasn't studied – she's not going to pass the test"
+      "She hasn't studied – she's not going to pass the test",
+      "She didn't study – she isn't going to pass the exam",
+      "She hasn't studied – she isn't going to pass the exam",
+      "She didn't study, so she isn't going to pass the test",
+      "She didn't study, so she isn't going to pass the exam",
+      "She didn't study, so she's not going to pass the test",
+      "She didn't study, so she's not going to pass the exam",
+      "She didn't learn, so she isn't going to pass the test",
+      "She didn't learn, so she isn't going to pass the exam",
+      "She didn't learn, so she's not going to pass the test",
+      "She didn't learn, so she's not going to pass the exam",
+      "She didn't revise, so she isn't going to pass the test",
+      "She didn't revise, so she isn't going to pass the exam",
+      "She didn't revise, so she's not going to pass the test",
+      "She didn't revise, so she's not going to pass the exam",
+      "She hasn't studied – she's not going to pass the exam",
+      "She hasn't learnt – she isn't going to pass the test",
+      "She hasn't learnt – she isn't going to pass the exam",
+      "She hasn't learnt – she's not going to pass the test",
+      "She hasn't learnt – she's not going to pass the exam",
+      "She hasn't revised – she isn't going to pass the test",
+      "She hasn't revised – she isn't going to pass the exam",
+      "She hasn't revised – she's not going to pass the test",
+      "She hasn't revised – she's not going to pass the exam"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Absichten",
+   "items": [
+    {
+     "task": "Ich werde Gitarre lernen.",
+     "answers": [
+      "I'm going to learn to play the guitar",
+      "I'm going to learn the guitar",
+      "I'm going to learn to play guitar",
+      "I'm going to learn guitar"
+     ]
+    },
+    {
+     "task": "Wir werden unser Zimmer streichen.",
+     "answers": [
+      "We are going to paint our room"
+     ]
+    },
+    {
+     "task": "Mein Vater wird mit dem Rauchen aufhören.",
+     "answers": [
+      "My dad is going to stop smoking",
+      "My dad is going to give up smoking",
+      "My dad is going to quit smoking",
+      "My father is going to stop smoking",
+      "My father is going to give up smoking",
+      "My father is going to quit smoking"
+     ]
+    },
+    {
+     "task": "Sie werden im Juli nach Irland fliegen.",
+     "answers": [
+      "They are going to fly to Ireland in July",
+      "They are going to travel to Ireland in July",
+      "They are going to go to Ireland in July",
+      "In July they are going to fly to Ireland",
+      "In July they are going to travel to Ireland",
+      "In July they are going to go to Ireland"
+     ]
+    },
+    {
+     "task": "Ich werde heute nicht fernsehen.",
+     "answers": [
+      "I'm not going to watch TV today",
+      "I'm not going to watch television today",
+      "I'm not going to watch telly today"
+     ]
+    },
+    {
+     "task": "Er wird sich für das Schwimmteam anmelden.",
+     "answers": [
+      "He is going to sign up for the swimming team",
+      "He is going to join the swimming team",
+      "He is going to apply for the swimming team",
+      "He is going to join the swim team"
+     ]
+    },
+    {
+     "task": "Unsere Klasse wird Geld für das Tierheim sammeln.",
+     "answers": [
+      "Our class is going to collect money for the animal shelter",
+      "Our class is going to raise money for the animal shelter"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fragen und Vorhersagen",
+   "items": [
+    {
+     "task": "Wirst du deine Tante einladen?",
+     "answers": [
+      "Are you going to invite your aunt?",
+      "Are you going to invite your auntie?"
+     ]
+    },
+    {
+     "task": "Was wird sie studieren?",
+     "answers": [
+      "What is she going to study?"
+     ]
+    },
+    {
+     "task": "Wo werdet ihr übernachten?",
+     "answers": [
+      "Where are you going to stay?",
+      "Where are you going to sleep?",
+      "Where are you going to spend the night?",
+      "Where are you going to stay the night?",
+      "Where are you going to stay overnight?"
+     ]
+    },
+    {
+     "task": "Vorsicht, das Glas wird gleich herunterfallen!",
+     "answers": [
+      "Careful, the glass is going to fall!",
+      "Careful, the glass is going to fall off!",
+      "Careful, the glass is going to fall down!",
+      "Be careful, the glass is going to fall!",
+      "Be careful, the glass is going to fall off!",
+      "Be careful, the glass is going to fall down!",
+      "Watch out, the glass is going to fall!",
+      "Watch out, the glass is going to fall off!",
+      "Watch out, the glass is going to fall down!",
+      "Look out, the glass is going to fall!",
+      "Look out, the glass is going to fall off!",
+      "Look out, the glass is going to fall down!"
+     ]
+    },
+    {
+     "task": "Ich glaube, mir wird schlecht.",
+     "answers": [
+      "I think I'm going to be sick",
+      "I think I'm going to feel sick",
+      "I think I'm going to throw up",
+      "I think that I'm going to be sick",
+      "I think that I'm going to feel sick",
+      "I think that I'm going to throw up"
+     ]
+    },
+    {
+     "task": "Schau dir den Himmel an! Es wird schneien.",
+     "answers": [
+      "Look at the sky! It's going to snow"
+     ]
+    },
+    {
+     "task": "Wird er beim Konzert singen?",
+     "answers": [
+      "Is he going to sing at the concert?"
+     ]
+    },
+    {
+     "task": "Wirst du am Wochenende deine Freunde treffen?",
+     "answers": [
+      "Are you going to meet your friends at the weekend?",
+      "Are you going to meet your friends on the weekend?",
+      "Are you going to see your friends at the weekend?",
+      "Are you going to see your friends on the weekend?",
+      "Are you going to meet up with your friends at the weekend?",
+      "Are you going to meet up with your friends on the weekend?"
      ]
     }
    ]

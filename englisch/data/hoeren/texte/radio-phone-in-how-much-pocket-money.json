@@ -5,59 +5,89 @@
  "text": "Presenter: Good afternoon and welcome to \"Teen Talk\". Today's question: how much pocket money should teenagers get – and should they have to work for it? Our first caller is Jake from Leeds. Hi, Jake!\n\nJake: Hi! I'm fourteen and I get ten pounds a week. But I have to do jobs for it – I walk the dog every day, empty the dishwasher and mow the lawn at weekends. If I don't do the jobs, I don't get the money.\n\nPresenter: Do you think that's fair?\n\nJake: Yeah, I think so. My dad says money doesn't grow on trees. And I've saved quite a lot – I'm buying a new bike next month.\n\nPresenter: Well done! Next we have Sophie from Bristol.\n\nSophie: Hello! I'm thirteen. I get twenty pounds a month, and I don't have to do anything for it. My mum says helping at home is something everyone in the family does anyway – you shouldn't get paid for it.\n\nPresenter: Interesting. What do you spend it on?\n\nSophie: Mostly on snacks and phone credit. Sometimes clothes. To be honest, it's usually gone after two weeks.\n\nPresenter: Ah, a common problem! Our last caller is Mr Hughes, a teacher and father of three.\n\nMr Hughes: Good afternoon. I think the amount is less important than learning how to manage money. My kids get a fixed amount every month, and they have to plan with it – that includes things like bus tickets and presents for friends' birthdays. If it's gone, it's gone. It's better to learn that at thirteen than at twenty-five with a credit card.\n\nPresenter: Great advice. And according to a recent survey, the average teenager in the UK gets around eight pounds a week. So, listeners – are you above or below average? Send us a message. After the news, we'll talk about part-time jobs.",
  "questions": [
   {
-   "question": "How much pocket money does Jake get?",
+   "question": "What two things is today's programme about?",
    "options": [
-    "Five pounds a week",
-    "Ten pounds a week",
-    "Twenty pounds a month",
-    "Nothing"
+    "Saving and spending",
+    "The amount of money and working for it",
+    "Banks, savings and credit cards",
+    "School marks and rewards"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What does Jake have to do for his money?",
+   "question": "What happens if Jake doesn't do his jobs?",
    "options": [
-    "Nothing, he gets it every week anyway",
-    "Jobs like walking the dog",
-    "He has to get good marks at school",
-    "He has to babysit his little sister"
+    "His dad does them for him",
+    "He gets no money",
+    "He gets half the money",
+    "He has to do more the next week"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What does Sophie's mum think?",
+   "question": "What is Jake saving for?",
    "options": [
-    "Children should be paid for all housework",
-    "Helping at home is normal, not paid work",
-    "Children should not get any pocket money",
-    "Sophie should get a job at the weekend"
+    "A new phone",
+    "Something to ride",
+    "A holiday",
+    "Clothes"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What is Mr Hughes's main point?",
+   "question": "Why doesn't Sophie get paid for helping at home?",
    "options": [
-    "Teenagers need more money",
-    "Learning to manage money is most important",
-    "Pocket money is a bad idea for all children",
-    "Children should have credit cards"
+    "She never helps at home",
+    "Her mum thinks it is part of family life",
+    "Her family cannot afford to pay her",
+    "She is too young to help"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How much does the average UK teenager get?",
+   "question": "What is Sophie's problem with her money?",
    "options": [
-    "About £8 a week",
-    "About £20 a week",
-    "About £2 a week",
-    "About £50 a month"
+    "She has nothing to spend it on",
+    "It runs out too soon",
+    "Her mum keeps it for her",
+    "She has lost it"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
+  },
+  {
+   "question": "What do Mr Hughes's children have to pay for with their money?",
+   "options": [
+    "School lunches and books",
+    "Travel and gifts for friends",
+    "Holidays and mobile phones",
+    "Food for the family dog"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does Mr Hughes mention a credit card?",
+   "options": [
+    "He wants his children to have one",
+    "Mistakes are less costly when you are young",
+    "He thinks thirteen-year-olds should get one",
+    "He lost money with one himself"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the next topic after the news?",
+   "options": [
+    "Holidays",
+    "Saving money",
+    "Work for young people",
+    "School uniforms"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "Jake is fourteen.",
+   "question": "Jake walks the dog every day to earn his money.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Jake wants to buy a new phone.",
+   "question": "Sophie gets twenty pounds every week.",
    "options": [
     "richtig",
     "falsch",
@@ -75,16 +105,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Sophie's money usually lasts the whole month.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "Mr Hughes has three children.",
+   "question": "Sophie sometimes spends her money on clothes.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +114,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Mr Hughes's children must buy their own bus tickets.",
+   "question": "Mr Hughes works at a school and has three children.",
    "options": [
     "richtig",
     "falsch",
@@ -102,13 +123,22 @@
    "correctIndex": 0
   },
   {
-   "question": "After the news they will talk about holidays.",
+   "question": "Mr Hughes's eldest child is thirteen.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 1
+   "correctIndex": 2
+  },
+  {
+   "question": "According to a survey, British teenagers get about eight pounds a week on average.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
   }
  ],
  "openQuestions": [
@@ -119,6 +149,48 @@
   {
    "question": "Which system do you think is best? Explain.",
    "sample": "I like Mr Hughes's system best, because teenagers learn to plan and to be responsible with money. I also think it is fair to help at home without being paid, as Sophie's mum says, because everyone in a family should help."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "pocket money",
+   "de": "Taschengeld"
+  },
+  {
+   "en": "caller",
+   "de": "Anrufer(in)"
+  },
+  {
+   "en": "dishwasher",
+   "de": "Spülmaschine"
+  },
+  {
+   "en": "to mow the lawn",
+   "de": "Rasen mähen"
+  },
+  {
+   "en": "to save",
+   "de": "sparen"
+  },
+  {
+   "en": "phone credit",
+   "de": "Handyguthaben"
+  },
+  {
+   "en": "fixed amount",
+   "de": "fester Betrag"
+  },
+  {
+   "en": "to manage money",
+   "de": "mit Geld umgehen"
+  },
+  {
+   "en": "average",
+   "de": "Durchschnitt"
+  },
+  {
+   "en": "survey",
+   "de": "Umfrage"
   }
  ]
 }

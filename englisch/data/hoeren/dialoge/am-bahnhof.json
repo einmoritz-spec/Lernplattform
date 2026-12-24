@@ -15,8 +15,8 @@
      "who": "you",
      "options": [
       "A ticket to Liverpool, please.",
-      "I go to Liverpool.",
-      "Liverpool, give me."
+      "I'd like a ticket after Liverpool, please.",
+      "I want to become a ticket to Liverpool, please."
      ],
      "correctIndex": 0
     },
@@ -28,8 +28,8 @@
      "who": "you",
      "options": [
       "Return, please. I'm coming back this evening.",
-      "Return, please. I came back this evening.",
-      "Yes, please."
+      "Return, please. I come back this evening yet.",
+      "Return, please. I came back this evening."
      ],
      "correctIndex": 0
     },
@@ -42,7 +42,7 @@
      "options": [
       "Yes, I'm twelve.",
       "Yes, I have twelve years.",
-      "Yes, I am twelve years."
+      "Yes, I'm twelve years."
      ],
      "correctIndex": 0
     },
@@ -54,8 +54,8 @@
      "who": "you",
      "options": [
       "Can I pay by card, please?",
-      "Can I pay per card, please?",
-      "Can I pay over card, please?"
+      "Can I pay with cart, please?",
+      "Can I pay per card, please?"
      ],
      "correctIndex": 0
     },
@@ -67,8 +67,8 @@
      "who": "you",
      "options": [
       "Which platform does the train leave from?",
-      "Where does the train go off?",
-      "Which platform leaves the train?"
+      "From which platform drives the train off?",
+      "Which platform leaves the train from?"
      ],
      "correctIndex": 0
     },
@@ -81,7 +81,7 @@
      "options": [
       "How long does the journey take?",
       "How long takes the journey?",
-      "How long is the journey taking?"
+      "How long does the journey need?"
      ],
      "correctIndex": 0
     },
@@ -93,8 +93,8 @@
      "who": "you",
      "options": [
       "Thank you, goodbye!",
-      "Thank you, you too!",
-      "Bye, see you later!"
+      "Thank you, the same to you!",
+      "Please, goodbye!"
      ],
      "correctIndex": 0
     }
@@ -112,8 +112,8 @@
      "who": "you",
      "options": [
       "Hello. I'd like to know what's happening with the train to Liverpool.",
-      "Hello. I would like to know what happens with the Liverpool train.",
-      "Hello. I want know about the train Liverpool."
+      "Hello. I'd like to know what is with the train to Liverpool.",
+      "Hello. I'd like to know what does happen with the train to Liverpool."
      ],
      "correctIndex": 0
     },
@@ -125,8 +125,8 @@
      "who": "you",
      "options": [
       "Oh dear. Will I still be able to catch my connection in Liverpool?",
-      "Oh dear. Can I still catch my connection in Liverpool?",
-      "Oh dear. Will I can catch my connection?"
+      "Oh dear. Will I still can catch my connection in Liverpool?",
+      "Oh dear. Will I still be able to reach my connection in Liverpool?"
      ],
      "correctIndex": 0
     },
@@ -138,8 +138,8 @@
      "who": "you",
      "options": [
       "That's good news. Which platform does the train leave from?",
-      "That's good news. From which platform leaves the train?",
-      "That is good news. Which platform is the train?"
+      "That's a good news. Which platform does the train leave from?",
+      "That's good news. On which platform drives the train?"
      ],
      "correctIndex": 0
     },
@@ -151,10 +151,72 @@
      "who": "you",
      "options": [
       "Thank you very much. That's very helpful.",
-      "Thank you very much. That is very helped.",
-      "Thanks, that is helpfully."
+      "Thank you very much. That's very helpfully.",
+      "Thank you very much. You've helped to me a lot."
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Im Zug",
+   "situation": "Du sitzt im Zug nach Liverpool. Eine Frau steht neben dem freien Platz, danach kommt der Schaffner.",
+   "lines": [
+    {
+     "who": "Passenger",
+     "text": "Excuse me, is this seat taken?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "No, it's free. Please sit down.",
+      "No, it isn't occupied yet from someone. Sit!",
+      "Yes, it's free. Please sit down."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Passenger",
+     "text": "Thank you. Would you mind if I opened the window?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "No, not at all. Go ahead.",
+      "Yes, please. I would mind it very much to open.",
+      "Yes, of course I mind. Go ahead."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Guard",
+     "text": "Tickets, please!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Here you are. Do I have to change anywhere?",
+      "Here you are. Do I must change anywhere?",
+      "Please. Do I have to change the train somewhere else place?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Guard",
+     "text": "No, this train goes straight to Liverpool Lime Street."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Great. What time do we get there?",
+      "Great. What time do we become there?",
+      "Great. How late do we arrive there?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Guard",
+     "text": "At five to eleven, if there are no more delays."
     }
    ]
   }

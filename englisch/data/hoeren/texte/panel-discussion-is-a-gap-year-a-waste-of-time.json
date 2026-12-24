@@ -5,68 +5,89 @@
  "text": "Moderator: Good evening. After their final exams, more and more young people take a gap year before they start university or an apprenticeship. Tonight we're asking: is it a valuable experience – or just a long holiday? With me are Laura, who has just come back from a gap year, Mr Thomas, a university admissions officer, and Mrs Patel, a careers adviser. Laura, what did you do?\n\nLaura: I spent six months volunteering at a school in Ghana and then three months travelling in South America. Before that, I worked in a supermarket to save money. Honestly, I learned more in that year than in my last two years at school. I had to organise everything myself, deal with problems in a foreign language and live with very little money. And I finally found out what I want to study: education.\n\nModerator: Mr Thomas, do universities like students who take a gap year?\n\nMr Thomas: In general, yes – if the year is used well. Students who have taken a gap year are often more mature and more motivated. They know why they are at university. But \"used well\" is important. If someone spends the year sleeping late and playing video games, it doesn't help anyone.\n\nModerator: Mrs Patel, are there any risks?\n\nMrs Patel: There are a few. Some students find it hard to get back into studying after a year away. And a gap year abroad can be expensive – not every family can afford it, so it can become a privilege for richer students. I always say: a gap year doesn't have to mean travelling to the other side of the world. You can do an internship, a voluntary social year in Germany or work and save money.\n\nLaura: I agree. I paid for most of my trip myself, and the volunteering programme was partly funded. It's not only for rich kids.\n\nModerator: Final question to all of you: what makes a good gap year?\n\nMr Thomas: A plan. Know what you want to get out of it.\n\nMrs Patel: Something that challenges you – new skills, new people, new responsibilities.\n\nLaura: And openness. Say yes to things that scare you a little.\n\nModerator: Thank you all very much.",
  "questions": [
   {
-   "question": "What did Laura do during her gap year?",
+   "question": "What did Laura do before she went abroad?",
    "options": [
-    "She stayed at home and worked in a café",
-    "She volunteered in Ghana and travelled",
-    "She studied at a university in the USA",
-    "She worked in a bank to save money"
+    "She started a degree",
+    "She earned money in a shop",
+    "She did an internship at a school",
+    "She took a language course"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What did Laura find out during her year?",
+   "question": "What did Laura discover about her future?",
    "options": [
-    "That she wants to study education",
-    "That she hates travelling",
-    "That she wants to become a doctor",
-    "That she never wants to study"
+    "She does not want to study",
+    "She wants to study education",
+    "She wants to work in South America",
+    "She wants to run a supermarket"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
-   "question": "When do universities like gap years, according to Mr Thomas?",
+   "question": "On what condition does Mr Thomas welcome a gap year?",
    "options": [
-    "Always",
-    "Never",
-    "If the year is used well",
-    "Only if students travel abroad"
+    "Students must go abroad",
+    "Students must be over twenty",
+    "The time must be spent sensibly",
+    "Students must apply early"
    ],
    "correctIndex": 2
   },
   {
-   "question": "Which risk does Mrs Patel mention?",
+   "question": "Which of these is NOT a quality Mr Thomas sees in such students?",
    "options": [
-    "Students forget their language skills abroad",
-    "Gap years abroad can favour richer students",
-    "Students become too mature for university",
-    "Universities refuse to accept gap-year students"
+    "Maturity",
+    "Motivation",
+    "Better marks at school",
+    "Knowing why they are at university"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What concern does Mrs Patel raise about travelling?",
+   "options": [
+    "It is often dangerous",
+    "Only some families can pay for it",
+    "Universities do not count it",
+    "It takes too long to plan"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What does Laura say makes a good gap year?",
+   "question": "What does Mrs Patel point out as an alternative to going far away?",
    "options": [
-    "Lots of money",
-    "Openness to new experiences",
-    "A good camera and a lot of luggage",
-    "Staying with friends"
+    "Watching films in other languages",
+    "Doing a year of social work at home",
+    "Staying at school for another year",
+    "Starting university part-time"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Laura react to Mrs Patel's point about money?",
+   "options": [
+    "She says it only applies to others",
+    "She agrees and adds how she managed",
+    "She gets angry",
+    "She changes the subject"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which answer to the final question comes from Mr Thomas?",
+   "options": [
+    "Be open to things that frighten you",
+    "Have a clear idea of your aims",
+    "Meet people who challenge you",
+    "Save as much money as you can"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Laura worked in a supermarket before her gap year.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
-  },
-  {
-   "question": "Laura spent nine months in Ghana.",
+   "question": "Laura spent all nine months abroad in Ghana.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +96,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Mr Thomas works at a university.",
+   "question": "Laura says the year taught her more than her final two school years.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +105,16 @@
    "correctIndex": 0
   },
   {
-   "question": "Mrs Patel thinks a gap year must be spent abroad.",
+   "question": "Mr Thomas is involved in choosing university students.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mrs Patel says you can only have a good gap year far from home.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +123,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Laura paid for most of her trip herself.",
+   "question": "Laura's volunteering programme received some funding.",
    "options": [
     "richtig",
     "falsch",
@@ -119,6 +149,44 @@
   {
    "question": "Would you take a gap year? Explain your plans.",
    "sample": "I would like to take a gap year because I am not sure yet what I want to study. I would work for a few months to save money and then do voluntary work abroad, for example in an environmental project. I think this would help me to become more independent and find out what really interests me."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "gap year",
+   "de": "Auszeit nach der Schule, Zwischenjahr"
+  },
+  {
+   "en": "apprenticeship",
+   "de": "Ausbildung, Lehre"
+  },
+  {
+   "en": "admissions officer",
+   "de": "Zulassungsbeauftragte(r)"
+  },
+  {
+   "en": "careers adviser",
+   "de": "Berufsberater(in)"
+  },
+  {
+   "en": "mature",
+   "de": "reif"
+  },
+  {
+   "en": "internship",
+   "de": "Praktikum"
+  },
+  {
+   "en": "to afford",
+   "de": "sich leisten"
+  },
+  {
+   "en": "privilege",
+   "de": "Privileg"
+  },
+  {
+   "en": "to challenge",
+   "de": "herausfordern"
   }
  ]
 }

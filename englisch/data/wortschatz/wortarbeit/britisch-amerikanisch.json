@@ -79,6 +79,117 @@
      "right": "schedule"
     }
    ]
+  },
+  {
+   "title": "Haus und Kleidung",
+   "pairs": [
+    {
+     "left": "tap",
+     "right": "faucet"
+    },
+    {
+     "left": "wardrobe",
+     "right": "closet"
+    },
+    {
+     "left": "cupboard",
+     "right": "cabinet"
+    },
+    {
+     "left": "garden",
+     "right": "yard"
+    },
+    {
+     "left": "trousers",
+     "right": "pants"
+    },
+    {
+     "left": "trainers",
+     "right": "sneakers"
+    },
+    {
+     "left": "jumper",
+     "right": "sweater"
+    },
+    {
+     "left": "nappy",
+     "right": "diaper"
+    }
+   ]
+  },
+  {
+   "title": "Unterwegs",
+   "pairs": [
+    {
+     "left": "lorry",
+     "right": "truck"
+    },
+    {
+     "left": "car park",
+     "right": "parking lot"
+    },
+    {
+     "left": "pavement",
+     "right": "sidewalk"
+    },
+    {
+     "left": "boot (of a car)",
+     "right": "trunk"
+    },
+    {
+     "left": "windscreen",
+     "right": "windshield"
+    },
+    {
+     "left": "single ticket",
+     "right": "one-way ticket"
+    },
+    {
+     "left": "return ticket",
+     "right": "round-trip ticket"
+    },
+    {
+     "left": "railway",
+     "right": "railroad"
+    }
+   ]
+  },
+  {
+   "title": "Schule, Einkaufen, Alltag",
+   "pairs": [
+    {
+     "left": "marks",
+     "right": "grades"
+    },
+    {
+     "left": "head teacher",
+     "right": "principal"
+    },
+    {
+     "left": "rubber",
+     "right": "eraser"
+    },
+    {
+     "left": "chemist's",
+     "right": "drugstore"
+    },
+    {
+     "left": "till",
+     "right": "checkout counter"
+    },
+    {
+     "left": "torch",
+     "right": "flashlight"
+    },
+    {
+     "left": "post",
+     "right": "mail"
+    },
+    {
+     "left": "film",
+     "right": "movie"
+    }
+   ]
   }
  ]
 }

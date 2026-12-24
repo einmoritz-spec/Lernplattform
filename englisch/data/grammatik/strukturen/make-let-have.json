@@ -31,6 +31,70 @@
      "to",
      "makes"
     ]
+   },
+   {
+    "title": "Dog Sitting",
+    "text": "I'm looking after Bruno this week. His owner ___ me take him for long walks, but she doesn't ___ me give him chocolate. Bruno isn't ___ to sleep on the bed. Still, his big eyes always ___ me feel sorry for him. Last night I ___ him lie next to me.",
+    "blanks": [
+     [
+      "lets",
+      "has",
+      "makes"
+     ],
+     [
+      "let"
+     ],
+     [
+      "allowed"
+     ],
+     [
+      "make"
+     ],
+     [
+      "let"
+     ]
+    ],
+    "words": [
+     "lets",
+     "let",
+     "allowed",
+     "make",
+     "made",
+     "to",
+     "makes"
+    ]
+   },
+   {
+    "title": "Cooking with Aunt Jo",
+    "text": "My aunt is a chef. She ___ me wash my hands first; there's no arguing about that. Then she ___ me choose what we cook. I'm not ___ to use the big knife yet. Once she even ___ me to try snails! I must say they ___ me feel a bit ill.",
+    "blanks": [
+     [
+      "makes",
+      "has"
+     ],
+     [
+      "lets"
+     ],
+     [
+      "allowed"
+     ],
+     [
+      "got",
+      "persuaded"
+     ],
+     [
+      "made"
+     ]
+    ],
+    "words": [
+     "makes",
+     "lets",
+     "allowed",
+     "got",
+     "made",
+     "let",
+     "had"
+    ]
    }
   ],
   "mittel": [
@@ -39,10 +103,12 @@
     "text": "Our car made a strange noise, so Dad ___ the mechanic look at it. The mechanic ___ us wait for two hours. Dad tried to ___ him to work faster, but it didn't help. In the end, he ___ Dad drive the car home – but we were ___ to pay €400!",
     "blanks": [
      [
-      "had"
+      "had",
+      "let"
      ],
      [
-      "made"
+      "made",
+      "had"
      ],
      [
       "get"
@@ -51,7 +117,57 @@
       "let"
      ],
      [
+      "made",
+      "forced"
+     ]
+    ]
+   },
+   {
+    "title": "The School Magazine",
+    "text": "Our editor, Priya, is very good at getting things done. She ___ everyone hand in their articles by Monday; there are no excuses. She even ___ the headteacher to write a column. We're ___ to choose our own topics, and she ___ us use her camera. Last week she ___ me rewrite my report three times!",
+    "blanks": [
+     [
+      "makes",
+      "has"
+     ],
+     [
+      "got",
+      "persuaded"
+     ],
+     [
+      "allowed",
+      "permitted"
+     ],
+     [
+      "lets"
+     ],
+     [
+      "made",
+      "had"
+     ]
+    ]
+   },
+   {
+    "title": "Moving House",
+    "text": "When we moved, we ___ a company carry the heavy furniture. Dad ___ my uncle to drive the van. My little brother wasn't ___ to lift anything, which ___ him very cross. In the end, to cheer him up, Mum ___ him pack his own toys.",
+    "blanks": [
+     [
+      "had"
+     ],
+     [
+      "got",
+      "persuaded"
+     ],
+     [
+      "allowed",
+      "permitted"
+     ],
+     [
       "made"
+     ],
+     [
+      "let",
+      "had"
      ]
     ]
    }
@@ -59,25 +175,108 @@
   "schwer": [
    {
     "title": "Summer Camp Rules",
-    "text": "At summer camp we weren't ___ to use our phones during the day. The leaders ___ us get up at seven every morning, and we were ___ to swim in the cold lake. But they ___ us choose our own activities in the afternoon. I ___ my friend ___ join the film club with me.",
+    "text": "At summer camp we weren't ___ to use our phones during the day. The leaders ___ us get up at seven every morning, and we were ___ (gezwungen) to swim in the cold lake. But they ___ us choose our own activities in the afternoon. I ___ my friend ___ join the film club with me.",
     "blanks": [
      [
-      "allowed"
+      "allowed",
+      "permitted"
      ],
      [
       "made"
      ],
      [
-      "made"
+      "made",
+      "forced"
      ],
      [
       "let"
      ],
      [
-      "got"
+      "got",
+      "persuaded"
      ],
      [
       "to"
+     ]
+    ]
+   },
+   {
+    "title": "The Exchange Student",
+    "text": "My host family in France was strict about language: they ___ me speak French at dinner, and English wasn't ___. At first this made me ___ (feel) like a small child. Gradually my host brother got me ___ (join) his football team, where the coach had us ___ (practise) until dark. When I left, they ___ me promise to come back.",
+    "blanks": [
+     [
+      "made",
+      "had"
+     ],
+     [
+      "allowed",
+      "permitted"
+     ],
+     [
+      "feel"
+     ],
+     [
+      "to join"
+     ],
+     [
+      "practise"
+     ],
+     [
+      "made"
+     ]
+    ]
+   },
+   {
+    "title": "Fair Rules?",
+    "text": "In our survey, many teenagers said their parents let them ___ (stay) out late at weekends. Fewer were allowed ___ (dye) their hair. Almost all had been made ___ (apologise) to a brother or sister at least once. One girl had even got her parents ___ (sign) a written contract. \"They can't make me ___ (tidy) on Sundays now,\" she said.",
+    "blanks": [
+     [
+      "stay"
+     ],
+     [
+      "to dye"
+     ],
+     [
+      "to apologise"
+     ],
+     [
+      "to sign"
+     ],
+     [
+      "tidy"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "On a Film Set",
+    "text": "Working as an extra sounds glamorous, but be prepared: they may have you ___ (stand) in the cold for hours. You will be made ___ (change) your clothes again and again, and you won't be ___ to take any photos. A good assistant director can get two hundred people ___ (move) in the same direction at once. Ours had us ___ (walk) past the same shop eleven times. Nobody ___ us sit down until the light had gone. Still, I wouldn't let that ___ (put) you off.",
+    "blanks": [
+     [
+      "stand",
+      "standing"
+     ],
+     [
+      "to change"
+     ],
+     [
+      "allowed",
+      "permitted"
+     ],
+     [
+      "to move",
+      "moving"
+     ],
+     [
+      "walk",
+      "walking"
+     ],
+     [
+      "let"
+     ],
+     [
+      "put"
      ]
     ]
    }
@@ -160,6 +359,82 @@
       "to go"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Dad makes me ___ (walk) the dog before school.",
+     "answers": [
+      "walk"
+     ]
+    },
+    {
+     "sentence": "Mum lets us ___ (eat) pizza on Fridays.",
+     "answers": [
+      "eat"
+     ]
+    },
+    {
+     "sentence": "I'm not allowed ___ (watch) horror films.",
+     "answers": [
+      "to watch"
+     ]
+    },
+    {
+     "sentence": "My brother got me ___ (tidy) his room for two euros.",
+     "answers": [
+      "to tidy"
+     ]
+    },
+    {
+     "sentence": "We had a man ___ (fix) the heating.",
+     "answers": [
+      "fix"
+     ]
+    },
+    {
+     "sentence": "This song always makes me ___ (dance).",
+     "answers": [
+      "dance"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Our art teacher lets us ___ (listen) to music while we paint.",
+     "answers": [
+      "listen"
+     ]
+    },
+    {
+     "sentence": "The head made the whole class ___ (stay) behind.",
+     "answers": [
+      "stay"
+     ]
+    },
+    {
+     "sentence": "Are you allowed ___ (bring) your own lunch?",
+     "answers": [
+      "to bring"
+     ]
+    },
+    {
+     "sentence": "Can you get Jonas ___ (lend) us his calculator?",
+     "answers": [
+      "to lend"
+     ]
+    },
+    {
+     "sentence": "We were made ___ (copy) the sentence ten times.",
+     "answers": [
+      "to copy"
+     ]
+    },
+    {
+     "sentence": "Please let me ___ (finish) my sentence.",
+     "answers": [
+      "finish"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -177,15 +452,17 @@
      ]
     },
     {
-     "sentence": "Ich darf nicht rauchen. → I'm not ___ to smoke.",
+     "sentence": "Ich darf keinen Kaffee trinken. → I'm not ___ to drink coffee.",
      "answers": [
-      "allowed"
+      "allowed",
+      "permitted"
      ]
     },
     {
      "sentence": "Er brachte mich dazu, mitzukommen. → He ___ me to come along.",
      "answers": [
-      "got"
+      "got",
+      "persuaded"
      ]
     },
     {
@@ -197,7 +474,8 @@
     {
      "sentence": "Wir wurden gezwungen, unsere Handys abzugeben. → We were ___ to hand in our phones.",
      "answers": [
-      "made"
+      "made",
+      "forced"
      ]
     }
    ],
@@ -221,7 +499,7 @@
      ]
     },
     {
-     "sentence": "Meine Oma ließ mich immer Kuchen backen. → My grandma always ___ me bake cakes.",
+     "sentence": "Meine Oma erlaubte mir immer, beim Backen mitzuhelfen. → My grandma always ___ me help with the baking.",
      "answers": [
       "let"
      ]
@@ -233,9 +511,90 @@
      ]
     },
     {
-     "sentence": "Ich lasse den Friseur meine Haare schneiden. → I ___ the hairdresser cut my hair.",
+     "sentence": "Ich lasse den Friseur meine Haare schneiden. (veranlassen, nicht: erlauben) → I ___ the hairdresser cut my hair.",
      "answers": [
-      "have"
+      "have",
+      "will have",
+      "am having"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Die Nachricht brachte sie zum Weinen. → The news ___ her cry.",
+     "answers": [
+      "made"
+     ]
+    },
+    {
+     "sentence": "Unser Nachbar lässt uns seine Leiter benutzen. → Our neighbour ___ us use his ladder.",
+     "answers": [
+      "lets"
+     ]
+    },
+    {
+     "sentence": "Ich habe meinen Vater dazu gebracht, mir ein Rad zu kaufen. → I ___ my dad to buy me a bike.",
+     "answers": [
+      "got",
+      "persuaded"
+     ]
+    },
+    {
+     "sentence": "Die Chefin lässt ihren Assistenten die Briefe öffnen. (Auftrag) → The boss ___ her assistant open the letters.",
+     "answers": [
+      "has"
+     ]
+    },
+    {
+     "sentence": "Du darfst hier nicht parken. → You aren't ___ to park here.",
+     "answers": [
+      "allowed",
+      "permitted"
+     ]
+    },
+    {
+     "sentence": "Man zwang den Fahrer auszusteigen. → The driver was ___ to get out.",
+     "answers": [
+      "made",
+      "forced"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Das Geräusch ließ mich zusammenzucken. → The noise made me ___ . (jump)",
+     "answers": [
+      "jump"
+     ]
+    },
+    {
+     "sentence": "Sie ließ sich nicht überreden. → She didn't let anyone ___ her. (persuade)",
+     "answers": [
+      "persuade"
+     ]
+    },
+    {
+     "sentence": "Er wurde gezwungen zuzugeben, dass er gelogen hatte. → He was made ___ that he had lied. (admit)",
+     "answers": [
+      "to admit"
+     ]
+    },
+    {
+     "sentence": "Wie hast du ihn dazu gebracht zu singen? → How did you get him ___ ? (sing)",
+     "answers": [
+      "to sing"
+     ]
+    },
+    {
+     "sentence": "Lass die Katze nicht entwischen! → Don't let the cat ___ ! (escape)",
+     "answers": [
+      "escape"
+     ]
+    },
+    {
+     "sentence": "Sind Haustiere im Hotel erlaubt? → Are guests allowed ___ pets to the hotel? (bring)",
+     "answers": [
+      "to bring"
      ]
     }
    ]
@@ -295,13 +654,15 @@
     {
      "sentence": "Korrigiere: She let me to use her phone. → ___",
      "answers": [
-      "She let me use her phone."
+      "She let me use her phone.",
+      "She allowed me to use her phone."
      ]
     },
     {
      "sentence": "Korrigiere: I got him fix my computer. → ___",
      "answers": [
-      "I got him to fix my computer."
+      "I got him to fix my computer.",
+      "I had him fix my computer."
      ]
     },
     {
@@ -317,6 +678,85 @@
       "My parents don't let me go out."
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Umformen: Her parents wouldn't allow her to go. → Her parents wouldn't ___ . (let)",
+     "answers": [
+      "let her go"
+     ]
+    },
+    {
+     "sentence": "Umformen: The police forced the men to lie down. → The police ___ down. (make)",
+     "answers": [
+      "made the men lie"
+     ]
+    },
+    {
+     "sentence": "Umformen: The coach forced them to train in the rain. → They ___ in the rain. (make, Passiv)",
+     "answers": [
+      "were made to train"
+     ]
+    },
+    {
+     "sentence": "Umformen: I asked the porter to carry our bags, and he did. → I ___ our bags. (have)",
+     "answers": [
+      "had the porter carry",
+      "had him carry"
+     ]
+    },
+    {
+     "sentence": "Umformen: She convinced her boss to give her Friday off. → She ___ her Friday off. (get)",
+     "answers": [
+      "got her boss to give"
+     ]
+    },
+    {
+     "sentence": "Umformen: Nobody lets us use the lift. → We aren't ___ the lift.",
+     "answers": [
+      "allowed to use",
+      "permitted to use"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Umformen: It was impossible to persuade him to smile. → We couldn't ___ . (get)",
+     "answers": [
+      "get him to smile"
+     ]
+    },
+    {
+     "sentence": "Umformen: Because of the storm, we had to cancel the trip. → The storm made ___ the trip.",
+     "answers": [
+      "us cancel",
+      "us call off"
+     ]
+    },
+    {
+     "sentence": "Umformen: Do your parents permit you to have a motorbike? → Do your parents ___ a motorbike? (let)",
+     "answers": [
+      "let you have"
+     ]
+    },
+    {
+     "sentence": "Umformen: A dentist is going to check my teeth. → I'm going to ___ . (have)",
+     "answers": [
+      "have my teeth checked"
+     ]
+    },
+    {
+     "sentence": "Umformen: The guide will show you round; I'll arrange it. → I'll have ___ round. (mit „the guide“)",
+     "answers": [
+      "the guide show you"
+     ]
+    },
+    {
+     "sentence": "Umformen: They used to force children to eat everything. → Children used to ___ everything. (make)",
+     "answers": [
+      "be made to eat"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -325,41 +765,181 @@
      "sentence": "Meine Mutter lässt mich nicht allein nach London fahren. → ___",
      "answers": [
       "My mother doesn't let me go to London alone.",
+      "My mother doesn't let me go to London on my own.",
+      "My mother doesn't let me go to London by myself.",
+      "My mother doesn't let me travel to London alone.",
+      "My mother doesn't let me travel to London on my own.",
+      "My mother doesn't let me travel to London by myself.",
+      "My mother won't let me go to London alone.",
+      "My mother won't let me go to London on my own.",
+      "My mother won't let me go to London by myself.",
+      "My mother won't let me travel to London alone.",
+      "My mother won't let me travel to London on my own.",
+      "My mother won't let me travel to London by myself.",
+      "My mum doesn't let me go to London alone.",
+      "My mum doesn't let me go to London on my own.",
+      "My mum doesn't let me go to London by myself.",
       "My mum doesn't let me travel to London alone.",
-      "My mother won't let me go to London alone."
+      "My mum doesn't let me travel to London on my own.",
+      "My mum doesn't let me travel to London by myself.",
+      "My mum won't let me go to London alone.",
+      "My mum won't let me go to London on my own.",
+      "My mum won't let me go to London by myself.",
+      "My mum won't let me travel to London alone.",
+      "My mum won't let me travel to London on my own.",
+      "My mum won't let me travel to London by myself.",
+      "My mother doesn't allow me to go to London alone.",
+      "My mother doesn't allow me to go to London on my own.",
+      "My mother doesn't allow me to go to London by myself.",
+      "My mother doesn't allow me to travel to London alone.",
+      "My mother doesn't allow me to travel to London on my own.",
+      "My mother doesn't allow me to travel to London by myself.",
+      "My mother won't allow me to go to London alone.",
+      "My mother won't allow me to go to London on my own.",
+      "My mother won't allow me to go to London by myself.",
+      "My mother won't allow me to travel to London alone.",
+      "My mother won't allow me to travel to London on my own.",
+      "My mother won't allow me to travel to London by myself.",
+      "My mum doesn't allow me to go to London alone.",
+      "My mum doesn't allow me to go to London on my own.",
+      "My mum doesn't allow me to go to London by myself.",
+      "My mum doesn't allow me to travel to London alone.",
+      "My mum doesn't allow me to travel to London on my own.",
+      "My mum doesn't allow me to travel to London by myself.",
+      "My mum won't allow me to go to London alone.",
+      "My mum won't allow me to go to London on my own.",
+      "My mum won't allow me to go to London by myself.",
+      "My mum won't allow me to travel to London alone.",
+      "My mum won't allow me to travel to London on my own.",
+      "My mum won't allow me to travel to London by myself."
      ]
     },
     {
      "sentence": "Der Trainer ließ uns zehn Runden laufen. (zwang) → ___",
      "answers": [
-      "The coach made us run ten laps."
+      "The coach made us run ten laps.",
+      "The coach made us run ten rounds.",
+      "The coach made us do ten laps.",
+      "The coach made us do ten rounds.",
+      "The trainer made us run ten laps.",
+      "The trainer made us run ten rounds.",
+      "The trainer made us do ten laps.",
+      "The trainer made us do ten rounds.",
+      "The coach forced us to run ten laps.",
+      "The coach forced us to run ten rounds.",
+      "The coach forced us to do ten laps.",
+      "The coach forced us to do ten rounds.",
+      "The trainer forced us to run ten laps.",
+      "The trainer forced us to run ten rounds.",
+      "The trainer forced us to do ten laps.",
+      "The trainer forced us to do ten rounds."
      ]
     },
     {
      "sentence": "Ich durfte das Auto meines Vaters fahren. → ___",
      "answers": [
       "I was allowed to drive my father's car.",
-      "I was allowed to drive my dad's car."
+      "I was allowed to drive my dad's car.",
+      "My father let me drive his car.",
+      "My dad let me drive his car.",
+      "I was permitted to drive my father's car.",
+      "I was permitted to drive my dad's car."
      ]
     },
     {
      "sentence": "Wir wurden gezwungen, eine Stunde zu warten. → ___",
      "answers": [
       "We were made to wait for an hour.",
-      "We were made to wait an hour."
+      "We were made to wait for one hour.",
+      "We were made to wait an hour.",
+      "We were made to wait one hour.",
+      "We were forced to wait for an hour.",
+      "We were forced to wait for one hour.",
+      "We were forced to wait an hour.",
+      "We were forced to wait one hour."
      ]
     },
     {
      "sentence": "Ich brachte meinen Bruder dazu, das Geschirr zu spülen. → ___",
      "answers": [
       "I got my brother to do the washing-up.",
-      "I got my brother to wash the dishes."
+      "I got my brother to wash the dishes.",
+      "I got my brother to do the dishes.",
+      "I got my brother to wash up.",
+      "I got my brother to do the washing up.",
+      "I persuaded my brother to do the washing-up.",
+      "I persuaded my brother to wash the dishes.",
+      "I persuaded my brother to do the dishes.",
+      "I persuaded my brother to wash up.",
+      "I persuaded my brother to do the washing up."
      ]
     },
     {
      "sentence": "Lass mich darüber nachdenken. → ___",
      "answers": [
-      "Let me think about it."
+      "Let me think about it.",
+      "Let me think about that.",
+      "Let me think it over."
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Not only did they make us ___ (queue), we were also made ___ (pay) twice.",
+     "blanks": [
+      [
+       "queue"
+      ],
+      [
+       "to pay"
+      ]
+     ]
+    },
+    {
+     "sentence": "I'd love to get my parents ___ (let) me ___ (spend) a year abroad.",
+     "blanks": [
+      [
+       "to let"
+      ],
+      [
+       "spend"
+      ]
+     ]
+    },
+    {
+     "sentence": "Having been made ___ (wait) for an hour, she wasn't going to let the manager ___ (get) away with a shrug.",
+     "blanks": [
+      [
+       "to wait"
+      ],
+      [
+       "get"
+      ]
+     ]
+    },
+    {
+     "sentence": "The director had the actors ___ (repeat) the scene until she was satisfied, and only then were they allowed ___ (leave).",
+     "blanks": [
+      [
+       "repeat"
+      ],
+      [
+       "to leave"
+      ]
+     ]
+    },
+    {
+     "sentence": "Die Geschichte brachte mich zum Nachdenken. → The story got me ___ . (think)",
+     "answers": [
+      "thinking",
+      "to think"
+     ]
+    },
+    {
+     "sentence": "So lasse ich nicht mit mir reden. → I won't have you ___ to me like that. (speak)",
+     "answers": [
+      "speaking",
+      "speak"
      ]
     }
    ]
@@ -374,7 +954,8 @@
      "options": [
       "allow",
       "let",
-      "make to"
+      "make to",
+      "get"
      ],
      "correctIndex": 1
     },
@@ -383,7 +964,8 @@
      "options": [
       "to learn",
       "learn",
-      "learning"
+      "learning",
+      "learned"
      ],
      "correctIndex": 1
     },
@@ -392,7 +974,8 @@
      "options": [
       "let",
       "allowed",
-      "made"
+      "made",
+      "had"
      ],
      "correctIndex": 1
     },
@@ -401,7 +984,8 @@
      "options": [
       "help",
       "to help",
-      "helping"
+      "helping",
+      "helped"
      ],
      "correctIndex": 1
     },
@@ -410,7 +994,8 @@
      "options": [
       "wait",
       "to wait",
-      "waiting"
+      "waiting",
+      "to waiting"
      ],
      "correctIndex": 1
     },
@@ -419,7 +1004,8 @@
      "options": [
       "They let us to go.",
       "They let us go.",
-      "They let us going."
+      "They let us going.",
+      "They let us went."
      ],
      "correctIndex": 1
     }
@@ -433,7 +1019,8 @@
      "options": [
       "let",
       "make",
-      "allow"
+      "allow",
+      "get"
      ],
      "correctIndex": 1
     },
@@ -442,7 +1029,8 @@
      "options": [
       "have",
       "get",
-      "let to"
+      "let to",
+      "ask"
      ],
      "correctIndex": 0
     },
@@ -451,7 +1039,8 @@
      "options": [
       "I wasn't let go.",
       "I wasn't allowed to go.",
-      "I wasn't made go."
+      "I wasn't made go.",
+      "I didn't let to go."
      ],
      "correctIndex": 1
     },
@@ -460,7 +1049,8 @@
      "options": [
       "Make",
       "Let",
-      "Allow"
+      "Allow",
+      "Have to"
      ],
      "correctIndex": 1
     },
@@ -469,7 +1059,8 @@
      "options": [
       "lets",
       "makes",
-      "allows"
+      "allows",
+      "gets"
      ],
      "correctIndex": 1
     },
@@ -478,7 +1069,138 @@
      "options": [
       "allow",
       "let",
-      "make to"
+      "make to",
+      "get"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "make, let, have oder get?",
+   "items": [
+    {
+     "question": "I couldn't ___ the printer to work.",
+     "options": [
+      "make",
+      "let",
+      "get",
+      "have"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The guard ___ us open our bags; we had no choice.",
+     "options": [
+      "made",
+      "let",
+      "got",
+      "allowed"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Our landlady doesn't ___ us keep pets.",
+     "options": [
+      "allow",
+      "let",
+      "get",
+      "permit"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We'll ___ a painter do the ceiling; it's too high for us.",
+     "options": [
+      "have",
+      "get",
+      "let to",
+      "order"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "How did you ___ your sister to lend you her tablet?",
+     "options": [
+      "make",
+      "let",
+      "get",
+      "have"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The smell of onions always ___ my eyes water.",
+     "options": [
+      "lets",
+      "gets",
+      "makes",
+      "has"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Aktiv, Passiv und Grundform",
+   "items": [
+    {
+     "question": "Visitors are not allowed ___ the statues.",
+     "options": [
+      "touch",
+      "to touch",
+      "touching",
+      "touched"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The suspect was made ___ his pockets.",
+     "options": [
+      "empty",
+      "to empty",
+      "emptying",
+      "emptied"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence means that I gave him permission?",
+     "options": [
+      "I made him stay.",
+      "I let him stay.",
+      "I got him to stay.",
+      "I had him stay."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Don't let the soup ___ cold.",
+     "options": [
+      "get",
+      "to get",
+      "getting",
+      "gets"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She had her assistant ___ the tickets.",
+     "options": [
+      "book",
+      "to book",
+      "booking",
+      "booked"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He was ___ to leave the room after the argument.",
+     "options": [
+      "let",
+      "told",
+      "made him",
+      "allow"
      ],
      "correctIndex": 1
     }
@@ -505,11 +1227,11 @@
     {
      "sentence": "My parents let me to go to the concert.",
      "wrong": [
-      2,
-      4
+      4,
+      5
      ],
      "answers": [
-      "let me"
+      "go"
      ]
     },
     {
@@ -545,32 +1267,32 @@
   {
    "format": "match",
    "title": "Satzhälften verbinden",
-   "subtitle": "Satzhälften verbinden",
+   "subtitle": "Wer lässt wen was tun?",
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
-     "left": "My parents let me",
-     "right": "stay up late on Saturdays."
+     "left": "The customs officer made her",
+     "right": "open her suitcase."
     },
     {
-     "left": "The coach made us",
-     "right": "run ten laps."
+     "left": "I can't swim today because my doctor won't let me",
+     "right": "go near the water."
     },
     {
-     "left": "I'm having my bike",
-     "right": "repaired at the moment."
+     "left": "Our team is so slow that the coach is having us",
+     "right": "train twice a day."
     },
     {
-     "left": "She got her friend",
-     "right": "to help her with the project."
+     "left": "After hours of begging, Lina got her mum",
+     "right": "to say yes."
     },
     {
-     "left": "Don't make me",
-     "right": "laugh!"
+     "left": "That clown's face always makes me",
+     "right": "laugh out loud."
     },
     {
-     "left": "We had the windows",
-     "right": "cleaned last week."
+     "left": "The roof was leaking, so we had it",
+     "right": "repaired."
     }
    ]
   },
@@ -662,7 +1384,9 @@
      "task": "A mechanic is repairing our car. (have)",
      "answers": [
       "We are having our car repaired.",
-      "We're having our car repaired."
+      "We're having our car repaired.",
+      "We are having our car repaired by a mechanic.",
+      "We're having our car repaired by a mechanic."
      ]
     }
    ]
@@ -674,44 +1398,42 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "My parents let me to stay up late.",
+     "sentence": "Our neighbour lets his dog to bark all night.",
+     "wrong": [
+      5,
+      6
+     ],
+     "answers": [
+      "bark"
+     ]
+    },
+    {
+     "sentence": "The onions made her to cry.",
      "wrong": [
       4,
       5
      ],
      "answers": [
-      "stay"
+      "cry"
      ]
     },
     {
-     "sentence": "The film made me to laugh.",
-     "wrong": [
-      4,
-      5
-     ],
+     "sentence": "I couldn't get the engine starting.",
+     "wrong": 5,
      "answers": [
-      "laugh"
+      "to start",
+      "started"
      ]
     },
     {
-     "sentence": "The boss made her to work late.",
-     "wrong": [
-      4,
-      5
-     ],
-     "answers": [
-      "work"
-     ]
-    },
-    {
-     "sentence": "He got the car repair.",
-     "wrong": 4,
+     "sentence": "He is getting the car repair.",
+     "wrong": 5,
      "answers": [
       "repaired"
      ]
     },
     {
-     "sentence": "I had my bike to repair yesterday.",
+     "sentence": "Dad had the roof to repair last autumn.",
      "wrong": [
       4,
       5
@@ -732,15 +1454,210 @@
   {
    "format": "order",
    "title": "Sätze bauen",
-   "subtitle": "Sätze bauen",
+   "subtitle": "Kurze Alltagssätze",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "the teacher made us write the test again",
-    "she lets her children play outside",
-    "we had the windows cleaned last week",
-    "he got his brother to help him",
-    "my dad had me wash the car"
+    "The teacher made us sit in alphabetical order.",
+    "She lets her children play in the street.",
+    "We had the chimney swept last week.",
+    "He got his brother to help him.",
+    "My dad had me wash the car."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Lassen auf Englisch",
+   "instruction": "Übersetze den Satz ins Englische und schreibe ihn ganz auf.",
+   "items": [
+    {
+     "task": "Meine Eltern lassen mich bei meiner Freundin übernachten.",
+     "answers": [
+      "My parents let me stay the night at my friend's.",
+      "My parents let me stay the night at my friend's house.",
+      "My parents let me stay the night at my friend's place.",
+      "My parents let me stay overnight at my friend's.",
+      "My parents let me stay overnight at my friend's house.",
+      "My parents let me stay overnight at my friend's place.",
+      "My parents let me sleep at my friend's.",
+      "My parents let me sleep at my friend's house.",
+      "My parents let me sleep at my friend's place.",
+      "My parents let me stay over at my friend's.",
+      "My parents let me stay over at my friend's house.",
+      "My parents let me stay over at my friend's place.",
+      "My parents allow me to stay the night at my friend's.",
+      "My parents allow me to stay the night at my friend's house.",
+      "My parents allow me to stay the night at my friend's place.",
+      "My parents allow me to stay overnight at my friend's.",
+      "My parents allow me to stay overnight at my friend's house.",
+      "My parents allow me to stay overnight at my friend's place.",
+      "My parents allow me to sleep at my friend's.",
+      "My parents allow me to sleep at my friend's house.",
+      "My parents allow me to sleep at my friend's place.",
+      "My parents allow me to stay over at my friend's.",
+      "My parents allow me to stay over at my friend's house.",
+      "My parents allow me to stay over at my friend's place.",
+      "My parents let me sleep over at my friend's.",
+      "My parents let me sleep over at my friend's house.",
+      "My parents let me sleep over at my friend's place.",
+      "My parents allow me to sleep over at my friend's.",
+      "My parents allow me to sleep over at my friend's house.",
+      "My parents allow me to sleep over at my friend's place."
+     ]
+    },
+    {
+     "task": "Der Film brachte uns alle zum Lachen.",
+     "answers": [
+      "The film made us all laugh.",
+      "The film made all of us laugh."
+     ]
+    },
+    {
+     "task": "Ich habe mir gestern die Haare schneiden lassen.",
+     "answers": [
+      "I had my hair cut yesterday.",
+      "I got my hair cut yesterday."
+     ]
+    },
+    {
+     "task": "Lass den Hund nicht auf das Sofa!",
+     "answers": [
+      "Don't let the dog on the sofa.",
+      "Don't let the dog onto the sofa.",
+      "Don't let the dog on to the sofa.",
+      "Don't let the dog get on the sofa.",
+      "Don't let the dog get onto the sofa.",
+      "Don't let the dog jump on the sofa.",
+      "Don't let the dog jump onto the sofa.",
+      "Don't let the dog go on the sofa."
+     ]
+    },
+    {
+     "task": "Kannst du ihn dazu bringen, mitzumachen?",
+     "answers": [
+      "Can you get him to join in?",
+      "Can you get him to take part?",
+      "Could you get him to join in?",
+      "Could you get him to take part?",
+      "Can you persuade him to join in?",
+      "Can you persuade him to take part?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "make, let und get reparieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig auf.",
+   "items": [
+    {
+     "task": "The officer made him to show his licence.",
+     "answers": [
+      "The officer made him show his licence."
+     ]
+    },
+    {
+     "task": "We weren't let to take photos.",
+     "answers": [
+      "We weren't allowed to take photos."
+     ]
+    },
+    {
+     "task": "I'll get my cousin design the poster.",
+     "answers": [
+      "I'll get my cousin to design the poster.",
+      "I'll have my cousin design the poster."
+     ]
+    },
+    {
+     "task": "Her parents don't let her to ride a scooter.",
+     "answers": [
+      "Her parents don't let her ride a scooter.",
+      "Her parents don't allow her to ride a scooter."
+     ]
+    },
+    {
+     "task": "She had her bag steal on the train.",
+     "answers": [
+      "She had her bag stolen on the train."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Passiv und Verbformen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The players were made run in the snow.",
+     "wrong": 4,
+     "answers": [
+      "to run"
+     ]
+    },
+    {
+     "sentence": "I'm not allow to watch that series.",
+     "wrong": 2,
+     "answers": [
+      "allowed"
+     ]
+    },
+    {
+     "sentence": "Mum got Dad paint the fence.",
+     "wrong": 3,
+     "answers": [
+      "to paint"
+     ]
+    },
+    {
+     "sentence": "The loud music lets it hard to concentrate.",
+     "wrong": 3,
+     "answers": [
+      "makes"
+     ]
+    },
+    {
+     "sentence": "Nothing could make her changed her mind.",
+     "wrong": 4,
+     "answers": [
+      "change"
+     ]
+    },
+    {
+     "sentence": "We had our photo take at the fair.",
+     "wrong": 4,
+     "answers": [
+      "taken"
+     ]
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Zu Hause",
+   "In der Schule"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Das richtige Verb",
+   "to oder nicht?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Umformen",
+   "Bedeutung genau treffen"
+  ],
+  "profi": [
+   "",
+   "Alles gemischt"
+  ]
+ }
 }

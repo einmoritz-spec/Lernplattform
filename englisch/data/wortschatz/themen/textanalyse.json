@@ -18,14 +18,15 @@
    "example": "The [protagonist] is a sixteen-year-old girl."
   },
   {
-   "en": "setting",
-   "de": "Schauplatz, Zeit und Ort",
-   "example": "The [setting] is a small town in the 1960s."
+   "en": "historical context",
+   "de": "historischer Kontext",
+   "example": "To understand the speech, you have to see it in its [historical context]."
   },
   {
-   "en": "plot",
-   "de": "Handlung",
-   "example": "The [plot] is full of surprises."
+   "en": "storyline",
+   "de": "Handlungsstrang",
+   "example": "The second [storyline] follows the girl's brother.",
+   "hint": "ein Wort, nicht: plot line"
   },
   {
    "en": "climax",
@@ -68,14 +69,15 @@
    "example": "The author's [intention] is to warn the reader."
   },
   {
-   "en": "target group",
-   "de": "Zielgruppe",
-   "example": "The [target group] of the advert is young people."
+   "en": "intended readership",
+   "de": "beabsichtigte Leserschaft",
+   "example": "The simple language suggests that the book's [intended readership] is children.",
+   "hint": "nicht: target audience"
   },
   {
-   "en": "register",
-   "de": "Sprachebene",
-   "example": "The speech is written in a formal [register]."
+   "en": "style",
+   "de": "Stil",
+   "example": "The text is written in a very formal [style]."
   },
   {
    "en": "imagery",
@@ -83,9 +85,9 @@
    "example": "The poem is full of nature [imagery]."
   },
   {
-   "en": "to persuade",
-   "de": "überzeugen",
-   "example": "The speaker tries to [persuade] the audience."
+   "en": "to appeal to",
+   "de": "sich wenden an, ansprechen",
+   "example": "The advert tries to [appeal to] parents' fears."
   },
   {
    "en": "line",
@@ -108,14 +110,101 @@
    "example": "[Analyse] the way the author presents the character."
   },
   {
-   "en": "to interpret",
-   "de": "deuten",
-   "example": "How would you [interpret] the ending?"
+   "en": "to draw a conclusion",
+   "de": "eine Schlussfolgerung ziehen",
+   "example": "From these details we can [draw a conclusion] about the narrator's age."
   },
   {
-   "en": "evidence",
-   "de": "Beleg",
-   "example": "Give [evidence] from the text."
+   "en": "to substantiate",
+   "de": "belegen, untermauern",
+   "example": "Use quotations to [substantiate] your interpretation.",
+   "hint": "nicht: support, back up"
+  },
+  {
+   "en": "to illustrate",
+   "de": "veranschaulichen",
+   "example": "The example is meant to [illustrate] the problem."
+  },
+  {
+   "en": "to suggest",
+   "de": "nahelegen",
+   "example": "The broken mirror seems to [suggest] that the marriage is over."
+  },
+  {
+   "en": "to depict",
+   "de": "schildern",
+   "example": "The novel [depicts] life in a small fishing village.",
+   "hint": "nicht: portray"
+  },
+  {
+   "en": "to highlight",
+   "de": "herausstellen",
+   "example": "The writer uses contrast to [highlight] the gap between rich and poor."
+  },
+  {
+   "en": "to create an effect",
+   "de": "eine Wirkung erzeugen",
+   "example": "Short sentences can [create an effect] that makes the reader feel the character's panic."
+  },
+  {
+   "en": "metaphor",
+   "de": "Metapher, bildlicher Vergleich ohne „wie“",
+   "example": "\"Time is money\" is a well-known [metaphor]."
+  },
+  {
+   "en": "simile",
+   "de": "Vergleich (mit „like“ oder „as“)",
+   "example": "\"As brave as a lion\" is a [simile]."
+  },
+  {
+   "en": "personification",
+   "de": "Vermenschlichung",
+   "example": "\"The wind whispered\" is an example of [personification]."
+  },
+  {
+   "en": "alliteration",
+   "de": "Stabreim",
+   "example": "\"Peter Piper picked a peck\" is a famous [alliteration]."
+  },
+  {
+   "en": "repetition",
+   "de": "Wiederholung",
+   "example": "The [repetition] of \"never again\" makes the message memorable."
+  },
+  {
+   "en": "rhetorical question",
+   "de": "rhetorische Frage",
+   "example": "\"Who would not want peace?\" is a [rhetorical question]."
+  },
+  {
+   "en": "omniscient narrator",
+   "de": "allwissender Erzähler",
+   "example": "An [omniscient narrator] knows what every character thinks and feels."
+  },
+  {
+   "en": "stream of consciousness",
+   "de": "Bewusstseinsstrom",
+   "example": "The passage is written as a [stream of consciousness] without clear sentence breaks."
+  },
+  {
+   "en": "turning point",
+   "de": "Wendepunkt",
+   "example": "The letter is the [turning point] after which nothing is the same."
+  },
+  {
+   "en": "character trait",
+   "de": "Charaktereigenschaft",
+   "example": "Greed is the old man's most striking [character trait]."
+  },
+  {
+   "en": "rhetorical device",
+   "de": "rhetorisches Mittel, Stilmittel",
+   "example": "Irony is a [rhetorical device] that says the opposite of what is meant."
+  },
+  {
+   "en": "structure",
+   "de": "Aufbau",
+   "example": "The [structure] of the essay is clear: introduction, two arguments, conclusion."
   }
  ]
 }

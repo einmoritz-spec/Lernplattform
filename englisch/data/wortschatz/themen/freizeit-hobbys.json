@@ -18,14 +18,14 @@
    "example": "My grandma likes to [paint] flowers."
   },
   {
-   "en": "team",
-   "de": "Mannschaft",
-   "example": "Our [team] won the match 3:1."
+   "en": "to go camping",
+   "de": "zelten gehen",
+   "example": "In summer we [go camping] and sleep in a tent."
   },
   {
-   "en": "weekend",
-   "de": "Wochenende",
-   "example": "What are you doing at the [weekend]?"
+   "en": "to go ice skating",
+   "de": "Schlittschuh laufen gehen",
+   "example": "When the lake is frozen, we [go ice skating]."
   },
   {
    "en": "to relax",
@@ -148,14 +148,15 @@
    "example": "What kind of [music] do you like?"
   },
   {
-   "en": "concert",
-   "de": "Konzert",
-   "example": "I went to my first [concert]."
+   "en": "to do crafts",
+   "de": "basteln",
+   "example": "On rainy days we [do crafts] with paper and glue.",
+   "hint": "zwei Wörter mit „do“"
   },
   {
-   "en": "instrument",
-   "de": "Instrument",
-   "example": "Do you play an [instrument]?"
+   "en": "comic",
+   "de": "Comic",
+   "example": "I'm reading a [comic] about a superhero."
   },
   {
    "en": "video game",
@@ -185,7 +186,7 @@
   {
    "en": "boring",
    "de": "langweilig",
-   "example": "The film was [boring]."
+   "example": "The match was so [boring] that I nearly fell asleep."
   },
   {
    "en": "exciting",

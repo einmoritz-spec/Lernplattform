@@ -1,123 +1,223 @@
 {
-  "title": "Can AI Do My Homework?",
-  "grade": 10,
-  "text": "When chatbots that can write essays in seconds became widely available, many teachers were alarmed. If a computer program can produce a perfect summary of a novel, what is the point of setting it as homework? Some schools reacted by banning the tools completely; others decided to integrate them into their lessons.\n\nSupporters argue that artificial intelligence can be a powerful learning tool. A chatbot can explain a grammar rule in different ways until a student understands it, give instant feedback on a text, or suggest ideas when someone is stuck. For students who cannot afford private tutoring, this kind of support could make education fairer.\n\nCritics, however, warn that relying on AI may prevent students from developing important skills. Writing is not only about producing a text; it is also a way of thinking. If students let a machine do the thinking for them, they may never learn to structure an argument themselves. Moreover, chatbots sometimes present invented facts in a very convincing way — a phenomenon often called \"hallucination\". Students who cannot check the information may simply believe it.\n\nMany experts therefore suggest a middle way. Instead of asking whether AI should be allowed, schools should teach students how to use it critically: to question its answers, to check sources and to be honest about when they have used it. Some teachers now ask students to hand in their conversation with the chatbot together with their final text, so that the learning process becomes visible. After all, the aim of homework has never been the finished product — it has always been what happens in the student's head while producing it.",
-  "questions": [
-    {
-      "question": "How did schools first react to AI chatbots, according to the text?",
-      "options": [
-        "They all welcomed them from the first day",
-        "Some banned them, others integrated them",
-        "They ignored them",
-        "They replaced teachers with them"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Why could AI make education fairer, according to supporters?",
-      "options": [
-        "It is cheaper than buying new school books",
-        "It helps those who can't pay for tutoring",
-        "It gives everyone the same grades in the end",
-        "It makes homework completely unnecessary"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What does “hallucination” mean in this text?",
-      "options": [
-        "A student's daydream during a lesson",
-        "A chatbot inventing facts that sound true",
-        "A type of computer virus that spreads online",
-        "A creative writing exercise for students"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Why do some teachers ask students to hand in their chatbot conversation?",
-      "options": [
-        "To check the spelling in the conversation",
-        "To make the learning process visible",
-        "To punish students who used a chatbot",
-        "To train the chatbot with better answers"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What is the main point of the last sentence?",
-      "options": [
-        "Homework should be abolished",
-        "Learning matters more than the final result",
-        "Finished products are the most important thing",
-        "Students should work in groups"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "trueFalse": [
-    {
-      "question": "All schools have banned AI chatbots.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Chatbots can give feedback on texts immediately.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "The writer believes writing is also a way of thinking.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "Chatbots never make mistakes.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Most students use AI for their homework every day.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "question": "Experts suggest teaching students to use AI critically.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Should students be allowed to use AI for homework? Give your opinion with reasons.",
-      "sample": "I think students should be allowed to use AI, but only in a transparent way. It can explain things that I don't understand in class. However, I should still write my own texts, because otherwise I don't learn how to argue. Teachers could ask us to say how we used the tool."
-    },
-    {
-      "question": "How can you check whether information from a chatbot is correct?",
-      "sample": "I can compare it with reliable sources such as textbooks, encyclopaedias or official websites, ask for the sources and check them, and be careful with numbers, dates and quotes."
-    }
-  ]
+ "title": "Can AI Do My Homework?",
+ "grade": 10,
+ "text": "When chatbots that can write essays in seconds became widely available, many teachers were alarmed. If a computer program can produce a perfect summary of a novel, what is the point of setting it as homework? Some schools reacted by banning the tools completely; others decided to integrate them into their lessons.\n\nSupporters argue that artificial intelligence can be a powerful learning tool. A chatbot can explain a grammar rule in different ways until a student understands it, give instant feedback on a text, or suggest ideas when someone is stuck. For students who cannot afford private tutoring, this kind of support could make education fairer.\n\nCritics, however, warn that relying on AI may prevent students from developing important skills. Writing is not only about producing a text; it is also a way of thinking. If students let a machine do the thinking for them, they may never learn to structure an argument themselves. Moreover, chatbots sometimes present invented facts in a very convincing way — a phenomenon often called \"hallucination\". Students who cannot check the information may simply believe it.\n\nMany experts therefore suggest a middle way. Instead of asking whether AI should be allowed, schools should teach students how to use it critically: to question its answers, to check sources and to be honest about when they have used it. Some teachers now ask students to hand in their conversation with the chatbot together with their final text, so that the learning process becomes visible. After all, the aim of homework has never been the finished product — it has always been what happens in the student's head while producing it.",
+ "questions": [
+  {
+   "question": "How did schools first react to AI chatbots, according to the text?",
+   "options": [
+    "They all welcomed them from the first day",
+    "Some banned them, others integrated them",
+    "They ignored them",
+    "They replaced teachers with them"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why could AI make education fairer, according to supporters?",
+   "options": [
+    "It is cheaper than buying new school books",
+    "It helps those who can't pay for tutoring",
+    "It gives everyone the same grades in the end",
+    "It makes homework completely unnecessary"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does “hallucination” mean in this text?",
+   "options": [
+    "A student's daydream during a lesson",
+    "A chatbot inventing facts that sound true",
+    "A type of computer virus that spreads online",
+    "A creative writing exercise for students"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why do some teachers ask students to hand in their chatbot conversation?",
+   "options": [
+    "To check the spelling in the conversation",
+    "To make the learning process visible",
+    "To punish students who used a chatbot",
+    "To train the chatbot with better answers"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the main point of the last sentence?",
+   "options": [
+    "Homework should be abolished",
+    "Learning matters more than the final result",
+    "Finished products are the most important thing",
+    "Students should work in groups"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the writer suggest with the question “what is the point of setting it as homework?”",
+   "options": [
+    "Teachers have never liked giving homework",
+    "Some tasks may no longer make sense in the old way",
+    "Summaries of novels are too hard for students",
+    "Chatbots cannot write good summaries"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which risk for students who cannot check information is mentioned?",
+   "options": [
+    "They may be punished by their teachers",
+    "They may forget their grammar rules",
+    "They may believe facts that are made up",
+    "They may have to pay for the chatbot"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How does the writer deal with the two sides of the debate?",
+   "options": [
+    "The writer only presents the supporters' view",
+    "The writer rejects both sides as unimportant",
+    "The writer presents both and then a middle way",
+    "The writer only warns against using AI"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "All schools have banned AI chatbots.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Chatbots can give feedback on texts immediately.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The writer believes writing is also a way of thinking.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Chatbots never make mistakes.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Most students use AI for their homework every day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Experts suggest teaching students to use AI critically.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Should students be allowed to use AI for homework? Give your opinion with reasons.",
+   "sample": "I think students should be allowed to use AI, but only in a transparent way. It can explain things that I don't understand in class. However, I should still write my own texts, because otherwise I don't learn how to argue. Teachers could ask us to say how we used the tool."
+  },
+  {
+   "question": "How can you check whether information from a chatbot is correct?",
+   "sample": "I can compare it with reliable sources such as textbooks, encyclopaedias or official websites, ask for the sources and check them, and be careful with numbers, dates and quotes."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "banning",
+   "de": "Verbieten"
+  },
+  {
+   "en": "integrate",
+   "de": "einbauen, integrieren"
+  },
+  {
+   "en": "argue",
+   "de": "vorbringen, argumentieren"
+  },
+  {
+   "en": "instant",
+   "de": "sofortig"
+  },
+  {
+   "en": "afford",
+   "de": "sich leisten"
+  },
+  {
+   "en": "warn",
+   "de": "warnen"
+  },
+  {
+   "en": "skills",
+   "de": "Fähigkeiten"
+  },
+  {
+   "en": "argument",
+   "de": "Argumentation"
+  },
+  {
+   "en": "invented",
+   "de": "erfunden"
+  },
+  {
+   "en": "convincing",
+   "de": "überzeugend"
+  },
+  {
+   "en": "critically",
+   "de": "kritisch"
+  },
+  {
+   "en": "visible",
+   "de": "sichtbar"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise the arguments of supporters and critics of AI in schools.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Supporters see AI as a useful learning tool. A chatbot can explain a rule in several ways, give feedback at once and offer ideas when a student does not know how to go on. It could also help students whose families cannot pay for private lessons.<br><br>Critics, however, fear that students will not develop important skills if the machine does the work. They stress that writing is a form of thinking. In addition, chatbots sometimes invent facts and present them so convincingly that students may not notice."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine how the structure of the text leads the reader to the writer's conclusion.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The text starts with a problem: teachers are 'alarmed', and the rhetorical question 'what is the point of setting it as homework?' draws the reader in.<br><br>The writer then gives each side its own paragraph. The linking word 'however' clearly marks the change from advantages to dangers. Because both positions are explained fairly, the 'middle way' in the last paragraph seems reasonable. It is made concrete by the example of teachers who ask for the chat as well as the final text. The last sentence, introduced by 'After all', sums up the main idea: learning matters more than the product."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether handing in the chat with the chatbot is a good solution for homework.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "This idea has clear advantages. The teacher can see which questions a student asked and whether he or she simply copied an answer or worked with it critically. It also encourages honesty, because using AI is no longer something to hide.<br><br>On the other hand, there are problems. Students could use a second chatbot without showing that conversation, and reading long chats would take teachers a lot of time. I think the method is useful for some larger tasks. However, it should be combined with writing in class, where students have to think on their own."
+  }
+ ]
 }

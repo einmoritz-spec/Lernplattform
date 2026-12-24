@@ -8,14 +8,14 @@
    "example": "Most people live in [urban] areas."
   },
   {
-   "en": "rural",
-   "de": "ländlich",
-   "example": "Life in [rural] areas can be lonely."
+   "en": "provincial",
+   "de": "provinziell, abgelegen",
+   "example": "He left his [provincial] home town to study in the capital."
   },
   {
-   "en": "countryside",
-   "de": "Land, ländliche Gegend",
-   "example": "They moved to the [countryside]."
+   "en": "village life",
+   "de": "Dorfleben",
+   "example": "[Village life] is quiet, and everyone knows everyone."
   },
   {
    "en": "suburbs",
@@ -53,9 +53,10 @@
    "example": "Villages need better [infrastructure]."
   },
   {
-   "en": "public transport",
-   "de": "öffentlicher Nahverkehr",
-   "example": "[Public transport] in rural areas is poor."
+   "en": "car-dependent",
+   "de": "auf das Auto angewiesen",
+   "example": "Without buses, people in the valley are completely [car-dependent].",
+   "hint": "ein Wort mit Bindestrich"
   },
   {
    "en": "broadband",
@@ -63,9 +64,9 @@
    "example": "Fast [broadband] makes remote work possible."
   },
   {
-   "en": "remote work",
-   "de": "Fernarbeit",
-   "example": "[Remote work] allows people to live in the country."
+   "en": "working from home",
+   "de": "Homeoffice",
+   "example": "[Working from home] saves me two hours of travel a day."
   },
   {
    "en": "to depopulate",
@@ -123,9 +124,91 @@
    "example": "The village has few [amenities]."
   },
   {
-   "en": "brain drain",
-   "de": "Abwanderung junger Fachkräfte",
-   "example": "Rural regions suffer from a [brain drain]."
+   "en": "rural exodus",
+   "de": "Landflucht",
+   "example": "The [rural exodus] leaves many farmhouses empty.",
+   "hint": "Wendung mit e im zweiten Wort"
+  },
+  {
+   "en": "outskirts",
+   "de": "Stadtrand",
+   "example": "The factory is on the [outskirts] of the town."
+  },
+  {
+   "en": "city centre",
+   "de": "Innenstadt",
+   "example": "Cars are banned from the [city centre] on Saturdays."
+  },
+  {
+   "en": "inner city",
+   "de": "innerstädtisches Problemviertel",
+   "example": "The charity works with young people in the [inner city]."
+  },
+  {
+   "en": "metropolis",
+   "de": "Weltstadt, Metropole",
+   "example": "Tokyo is a vast [metropolis] that never seems to sleep."
+  },
+  {
+   "en": "high-rise building",
+   "de": "Hochhaus (Ausdruck mit „high“)",
+   "example": "They live on the twentieth floor of a [high-rise building]."
+  },
+  {
+   "en": "housing estate",
+   "de": "Wohnsiedlung",
+   "example": "A new [housing estate] is being built on the old airfield."
+  },
+  {
+   "en": "tenant",
+   "de": "Mieter(in)",
+   "example": "The [tenant] pays the landlord every month."
+  },
+  {
+   "en": "landlord",
+   "de": "Vermieter",
+   "example": "Our [landlord] says he is too busy to repair the heating."
+  },
+  {
+   "en": "property prices",
+   "de": "Immobilienpreise",
+   "example": "Rising [property prices] make it impossible for many to buy a home.",
+   "hint": "Wendung mit „property“"
+  },
+  {
+   "en": "overcrowded",
+   "de": "überfüllt",
+   "example": "The morning trains are hopelessly [overcrowded]."
+  },
+  {
+   "en": "deprived",
+   "de": "sozial schwach, benachteiligt (Gegend)",
+   "example": "The school is in one of the most [deprived] areas of the city."
+  },
+  {
+   "en": "run-down",
+   "de": "heruntergekommen",
+   "example": "The [run-down] warehouses have been turned into smart flats."
+  },
+  {
+   "en": "to regenerate",
+   "de": "neu beleben, sanieren",
+   "example": "The city spent millions to [regenerate] the old docklands."
+  },
+  {
+   "en": "to move away",
+   "de": "wegziehen",
+   "example": "Many school-leavers [move away] to find work."
+  },
+  {
+   "en": "tranquil",
+   "de": "beschaulich (gehobenes Wort mit t)",
+   "example": "We spent a week in a [tranquil] village where you only heard birds."
+  },
+  {
+   "en": "hectic",
+   "de": "hektisch",
+   "example": "After the [hectic] pace of London, the island felt like another world."
   }
  ]
 }

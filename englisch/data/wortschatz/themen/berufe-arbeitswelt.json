@@ -3,9 +3,9 @@
  "grade": 9,
  "words": [
   {
-   "en": "job",
-   "de": "Job, Arbeitsstelle",
-   "example": "My brother found a summer [job] at a café."
+   "en": "staff",
+   "de": "Personal, Belegschaft",
+   "example": "The hotel [staff] were very friendly and helpful."
   },
   {
    "en": "career",
@@ -28,9 +28,10 @@
    "example": "I sent my [application] last week."
   },
   {
-   "en": "interview",
-   "de": "Interview; Vorstellungsgespräch",
-   "example": "I'm nervous about the job [interview] tomorrow."
+   "en": "candidate",
+   "de": "Kandidat(in), Bewerber(in)",
+   "example": "We have interviewed three [candidates] for the position.",
+   "hint": "Wort mit c"
   },
   {
    "en": "employer",
@@ -88,9 +89,9 @@
    "example": "My grandpa wants to [retire] next year."
   },
   {
-   "en": "part-time job",
-   "de": "Teilzeitjob/Nebenjob",
-   "example": "Many students have a [part-time job]."
+   "en": "profession",
+   "de": "Beruf (meist mit Studium)",
+   "example": "Medicine is a [profession] that requires many years of study."
   },
   {
    "en": "qualification",
@@ -108,14 +109,14 @@
    "example": "Attach your [CV] to the email."
   },
   {
-   "en": "job interview",
-   "de": "Vorstellungsgespräch",
-   "example": "I'm nervous about my [job interview]."
+   "en": "occupation",
+   "de": "Beruf, Tätigkeit (auf Formularen)",
+   "example": "Please write your name, age and [occupation] on the form."
   },
   {
-   "en": "skills",
-   "de": "Fähigkeiten",
-   "example": "You need good computer [skills]."
+   "en": "full-time",
+   "de": "ganztags, Vollzeit-",
+   "example": "After university she got a [full-time] job with 40 hours a week."
   },
   {
    "en": "work experience",
@@ -123,9 +124,9 @@
    "example": "I did my [work experience] at a vet's."
   },
   {
-   "en": "to be self-employed",
-   "de": "selbstständig sein",
-   "example": "My mum [is self-employed]."
+   "en": "part-time",
+   "de": "halbtags, Teilzeit-",
+   "example": "My dad works [part-time] so he can look after my little sister."
   },
   {
    "en": "unemployed",
@@ -136,6 +137,61 @@
    "en": "shift",
    "de": "Schicht",
    "example": "Nurses often work night [shifts]."
+  },
+  {
+   "en": "wage",
+   "de": "Lohn",
+   "example": "The waiter's [wage] is paid every Friday."
+  },
+  {
+   "en": "overtime",
+   "de": "Überstunden",
+   "example": "I had to work [overtime] because a colleague was ill."
+  },
+  {
+   "en": "to hire",
+   "de": "einstellen (Personal – Wort mit h)",
+   "example": "The shop wants to [hire] two new assistants before Christmas."
+  },
+  {
+   "en": "to sack",
+   "de": "feuern, rausschmeißen",
+   "example": "His boss threatened to [sack] him for always being late."
+  },
+  {
+   "en": "to quit",
+   "de": "kündigen",
+   "example": "She decided to [quit] her job and travel around the world."
+  },
+  {
+   "en": "apprentice",
+   "de": "Auszubildende(r), Lehrling",
+   "example": "He's an [apprentice] to an electrician."
+  },
+  {
+   "en": "trainee",
+   "de": "Nachwuchskraft in Ausbildung, Trainee",
+   "example": "As a [trainee] nurse, she learns on the ward and at college."
+  },
+  {
+   "en": "vacancy",
+   "de": "freie Stelle",
+   "example": "There is a [vacancy] for a receptionist at the hotel."
+  },
+  {
+   "en": "job advert",
+   "de": "Stellenanzeige",
+   "example": "I saw a [job advert] for a lifeguard in the local paper."
+  },
+  {
+   "en": "reference",
+   "de": "Empfehlungsschreiben",
+   "example": "My old boss wrote me a very good [reference]."
+  },
+  {
+   "en": "to run a business",
+   "de": "ein Unternehmen führen",
+   "example": "It's hard work to [run a business] on your own."
   }
  ]
 }

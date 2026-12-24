@@ -1,0 +1,302 @@
+{
+ "title": "Argumente ausbauen",
+ "intro": "Eine Meinung allein überzeugt niemanden. Ein starkes Argument hat drei Teile: Behauptung, Begründung und Beispiel. Die Behauptung ist vorgegeben – bau sie aus.",
+ "tips": [
+  "Behauptung → Begründung (because, This is because …) → Beispiel (For example …) → Folge (As a result …, Therefore …)",
+  "Frag dich nach jedem Satz: Warum? Und was folgt daraus?",
+  "Ein gut ausgebautes Argument ist besser als drei kurze."
+ ],
+ "itemTitle": "Argument",
+ "help": [
+  "argumentieren",
+  "meinung",
+  "beispiel"
+ ],
+ "items": [
+  {
+   "given": "School should start later in the morning.",
+   "rows": 6,
+   "checks": [
+    {
+     "t": "Begründung (because, since, This is because …)",
+     "any": [
+      "because",
+      "since",
+      "this is because",
+      "the reason is"
+     ]
+    },
+    {
+     "t": "Beispiel (for example, for instance, such as …)",
+     "any": [
+      "for example",
+      "for instance",
+      "such as"
+     ]
+    },
+    {
+     "t": "Folge (as a result, therefore, so …)",
+     "any": [
+      "as a result",
+      "therefore",
+      "that is why",
+      "that's why",
+      "so",
+      "this means",
+      "consequently"
+     ]
+    },
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 45 Wörter",
+     "min": 45
+    }
+   ],
+   "samples": [
+    "School should start later in the morning because many teenagers find it hard to fall asleep early. For example, I am often still awake at eleven o'clock, although my alarm rings at six. As a result, a lot of students are too tired to concentrate in the first lesson. A later start would therefore help us to learn more."
+   ]
+  },
+  {
+   "given": "Every class should look after a school garden.",
+   "rows": 6,
+   "checks": [
+    {
+     "t": "Begründung (because, since, This is because …)",
+     "any": [
+      "because",
+      "since",
+      "this is because",
+      "the reason is"
+     ]
+    },
+    {
+     "t": "Beispiel (for example, for instance, such as …)",
+     "any": [
+      "for example",
+      "for instance",
+      "such as"
+     ]
+    },
+    {
+     "t": "Folge (as a result, therefore, so …)",
+     "any": [
+      "as a result",
+      "therefore",
+      "that is why",
+      "that's why",
+      "so",
+      "this means",
+      "consequently"
+     ]
+    },
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 45 Wörter",
+     "min": 45
+    }
+   ],
+   "samples": [
+    "Every class should look after a school garden because we learn best when we do things ourselves. For example, you understand how plants grow much better if you have grown tomatoes on your own. Working in a garden also means sharing jobs. As a result, classmates get to know each other and work better as a team."
+   ]
+  },
+  {
+   "given": "Young people spend too much time on their phones.",
+   "rows": 6,
+   "checks": [
+    {
+     "t": "Begründung (because, since, This is because …)",
+     "any": [
+      "because",
+      "since",
+      "this is because",
+      "the reason is"
+     ]
+    },
+    {
+     "t": "Beispiel (for example, for instance, such as …)",
+     "any": [
+      "for example",
+      "for instance",
+      "such as"
+     ]
+    },
+    {
+     "t": "Folge (as a result, therefore, so …)",
+     "any": [
+      "as a result",
+      "therefore",
+      "that is why",
+      "that's why",
+      "so",
+      "this means",
+      "consequently"
+     ]
+    },
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 45 Wörter",
+     "min": 45
+    }
+   ],
+   "samples": [
+    "Many young people spend too much time on their phones because apps are designed to keep them scrolling. For instance, a short video is followed by another one automatically, and suddenly an hour has passed. As a result, there is less time left for sleep, sport and friends. That is why everyone should set clear limits."
+   ]
+  },
+  {
+   "given": "Teenagers should have a weekend job.",
+   "rows": 6,
+   "checks": [
+    {
+     "t": "Begründung (because, since, This is because …)",
+     "any": [
+      "because",
+      "since",
+      "this is because",
+      "the reason is"
+     ]
+    },
+    {
+     "t": "Beispiel (for example, for instance, such as …)",
+     "any": [
+      "for example",
+      "for instance",
+      "such as"
+     ]
+    },
+    {
+     "t": "Folge (as a result, therefore, so …)",
+     "any": [
+      "as a result",
+      "therefore",
+      "that is why",
+      "that's why",
+      "so",
+      "this means",
+      "consequently"
+     ]
+    },
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 45 Wörter",
+     "min": 45
+    }
+   ],
+   "samples": [
+    "Teenagers should have a weekend job because it teaches them how hard it is to earn money. For example, someone who delivers newspapers for two hours will think twice before spending the money on sweets. Young people also learn to be on time and to talk to adults. Therefore, a small job is good preparation for working life."
+   ]
+  },
+  {
+   "given": "Homework should not be given over the holidays.",
+   "rows": 6,
+   "checks": [
+    {
+     "t": "Begründung (because, since, This is because …)",
+     "any": [
+      "because",
+      "since",
+      "this is because",
+      "the reason is"
+     ]
+    },
+    {
+     "t": "Beispiel (for example, for instance, such as …)",
+     "any": [
+      "for example",
+      "for instance",
+      "such as"
+     ]
+    },
+    {
+     "t": "Folge (as a result, therefore, so …)",
+     "any": [
+      "as a result",
+      "therefore",
+      "that is why",
+      "that's why",
+      "so",
+      "this means",
+      "consequently"
+     ]
+    },
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 45 Wörter",
+     "min": 45
+    }
+   ],
+   "samples": [
+    "Homework should not be given over the holidays because students need a real break to recharge. For example, after weeks of tests many of us feel completely worn out. If we have to write essays during the holidays, we never really switch off. As a result, we come back to school tired instead of fresh."
+   ]
+  },
+  {
+   "title": "Gegenargument entkräften",
+   "given": "Some people say that school uniforms take away students' personality.",
+   "rows": 7,
+   "help": [
+    "argumentieren",
+    "meinung"
+   ],
+   "checks": [
+    {
+     "t": "Gegenposition aufgreifen (It is true that …, Some people say …)",
+     "any": [
+      "it is true that",
+      "it's true that",
+      "some people",
+      "admittedly",
+      "of course",
+      "although"
+     ]
+    },
+    {
+     "t": "Widerspruch (however, but, nevertheless …)",
+     "any": [
+      "however",
+      "but",
+      "nevertheless",
+      "yet",
+      "on the other hand"
+     ]
+    },
+    {
+     "t": "Begründung",
+     "any": [
+      "because",
+      "since",
+      "this is because"
+     ]
+    },
+    {
+     "t": "Beispiel",
+     "any": [
+      "for example",
+      "for instance",
+      "such as"
+     ]
+    },
+    {
+     "t": "Mindestens 45 Wörter",
+     "min": 45
+    }
+   ],
+   "samples": [
+    "It is true that a uniform makes students look alike. However, our personality is not only shown by our clothes. It can be seen in what we say and do, because character matters more than a T-shirt. For example, two pupils in the same blue jumper can have completely different interests, talents and opinions."
+   ]
+  }
+ ]
+}

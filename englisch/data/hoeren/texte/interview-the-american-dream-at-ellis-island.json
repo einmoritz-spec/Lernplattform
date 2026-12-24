@@ -5,59 +5,89 @@
  "text": "Host: Welcome back to \"History Talks\". I'm standing in the Great Hall on Ellis Island, in New York Harbor, with historian Dr Maria Lopez. Dr Lopez, what happened in this room?\n\nDr Lopez: Between 1892 and 1954, about twelve million immigrants passed through this building. Imagine – you've been at sea for a week or two, often in the cheapest, most crowded part of the ship, and the first thing you see of America is the Statue of Liberty. Then you're brought here, into this huge hall, with thousands of other people speaking dozens of languages.\n\nHost: And what happened to them?\n\nDr Lopez: They were inspected. Doctors watched them climb the stairs to see who was out of breath. If they suspected an illness, they wrote a letter on your coat with chalk – an \"E\" for eye problems, for example. Inspectors asked questions: Where are you going? Do you have money? Do you have a job? Most people were allowed in after a few hours. Only about two per cent were sent back. But for those families, it was a tragedy. That's why some people called this place the \"Island of Tears\".\n\nHost: Why did so many people come?\n\nDr Lopez: For many reasons. Some fled poverty and hunger – in Ireland, in southern Italy. Jews fled persecution in Russia and Eastern Europe. Others simply wanted a better life. They believed in what we call the American Dream – the idea that in America, anyone can succeed if they work hard enough, no matter where they come from.\n\nHost: Did it come true?\n\nDr Lopez: For some, yes. Their children went to college; their grandchildren became doctors, senators, business leaders. But most of the first generation worked extremely hard in factories, mines or sweatshops for very little money. And they faced prejudice. Signs saying \"No Irish need apply\" were common. In the 1920s, new laws limited immigration, especially from southern and eastern Europe and almost completely from Asia.\n\nHost: Today, immigration is again one of the most controversial topics in American politics.\n\nDr Lopez: Exactly. The questions haven't really changed. Who should be allowed to come? How many? What do newcomers owe their new country – and what does the country owe them? Interestingly, around forty per cent of Americans can trace at least one ancestor back to this island. So when people argue about immigrants today, they are often talking about people very much like their own great-grandparents.\n\nHost: Dr Lopez, thank you.\n\nDr Lopez: My pleasure.",
  "questions": [
   {
-   "question": "How many immigrants passed through Ellis Island?",
+   "question": "Where are the host and Dr Lopez talking?",
    "options": [
-    "About two million",
-    "About twelve million",
-    "About forty million",
-    "About one million"
+    "On a ship in the harbour",
+    "In the large hall where newcomers were checked",
+    "At the foot of the Statue of Liberty",
+    "In a university library"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why did doctors watch immigrants climb the stairs?",
+   "question": "Which part of the ship did many immigrants travel in?",
    "options": [
-    "To see who was strong enough to work hard",
-    "To see who was out of breath and maybe ill",
-    "To count how many people had arrived",
-    "To take photographs for the newspapers"
+    "The upper deck",
+    "The cheapest and most crowded part",
+    "The private cabins near the captain",
+    "The open deck at the front"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why was Ellis Island called the \"Island of Tears\"?",
+   "question": "What were doctors looking for when people climbed the stairs?",
    "options": [
-    "Because it rained a lot",
-    "Because some families were sent back",
-    "Because the food was bad",
-    "Because nobody there spoke any English"
+    "Strong workers",
+    "Signs of poor health",
+    "Hidden luggage",
+    "People without tickets"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What does Dr Lopez say about the first generation of immigrants?",
+   "question": "What did the inspectors want to know?",
    "options": [
-    "They all became rich very quickly",
-    "Most worked hard for little money",
-    "They did not want to work in factories",
-    "They returned home after a year or two"
+    "Which religion people had",
+    "Where people were heading and how they would live",
+    "Whether people spoke English",
+    "Why people had left their families"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What is Dr Lopez's point about today's debate on immigration?",
+   "question": "What gave the island its sad nickname?",
    "options": [
-    "It has nothing at all to do with American history",
-    "The questions are similar to those of the past",
-    "Nobody in America is interested in it",
-    "All Americans agree"
+    "Its rainy weather",
+    "The suffering of families who were turned away",
+    "The long sea journey",
+    "The closing of the station"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did many Jews leave Russia and Eastern Europe?",
+   "options": [
+    "To study in America",
+    "To escape persecution",
+    "To find gold",
+    "To join the army"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What obstacles did the first generation face?",
+   "options": [
+    "A shortage of any kind of work",
+    "Hard, badly paid work and prejudice",
+    "Trouble with the new language only",
+    "Too few factories to work in"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does Dr Lopez mention great-grandparents?",
+   "options": [
+    "To show how proud she is of her own family",
+    "To show that today's critics often descend from immigrants",
+    "To say that immigration to America has now completely stopped",
+    "To explain how Ellis Island first got its name"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Ellis Island was used as an immigration station until 1954.",
+   "question": "The immigration station was in use for more than sixty years.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "About half of the immigrants were sent back.",
+   "question": "Most immigrants had to stay on the island for several weeks.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +105,7 @@
    "correctIndex": 1
   },
   {
-   "question": "An \"E\" written on a coat stood for eye problems.",
+   "question": "Only a small share of arrivals were not allowed in.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +114,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Laws in the 1920s limited immigration.",
+   "question": "Immigration from Asia was almost completely stopped in the 1920s.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +123,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Dr Lopez's own family came through Ellis Island.",
+   "question": "Dr Lopez's own ancestors came through Ellis Island.",
    "options": [
     "richtig",
     "falsch",
@@ -102,13 +132,13 @@
    "correctIndex": 2
   },
   {
-   "question": "Around forty per cent of Americans have an ancestor who came through Ellis Island.",
+   "question": "Dr Lopez says today's questions about immigration are completely new.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
@@ -119,6 +149,48 @@
   {
    "question": "\"When people argue about immigrants today, they are often talking about people very much like their own great-grandparents.\" Comment.",
    "sample": "This statement reminds Americans that most of them are descendants of immigrants who were also poor, spoke other languages and faced prejudice. It suggests that today's newcomers deserve the same chance. On the other hand, every country has to decide how many people it can integrate. Still, I think remembering one's own family history can make the debate more humane."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "immigrant",
+   "de": "Einwanderer, Einwanderin"
+  },
+  {
+   "en": "to inspect",
+   "de": "untersuchen, kontrollieren"
+  },
+  {
+   "en": "illness",
+   "de": "Krankheit"
+  },
+  {
+   "en": "to send back",
+   "de": "zurückschicken"
+  },
+  {
+   "en": "poverty",
+   "de": "Armut"
+  },
+  {
+   "en": "persecution",
+   "de": "Verfolgung"
+  },
+  {
+   "en": "to succeed",
+   "de": "Erfolg haben"
+  },
+  {
+   "en": "sweatshop",
+   "de": "Ausbeuterbetrieb"
+  },
+  {
+   "en": "prejudice",
+   "de": "Vorurteil"
+  },
+  {
+   "en": "ancestor",
+   "de": "Vorfahre"
   }
  ]
 }

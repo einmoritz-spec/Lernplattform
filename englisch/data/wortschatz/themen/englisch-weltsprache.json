@@ -28,9 +28,9 @@
    "example": "English is an [official language] in India."
   },
   {
-   "en": "accent",
-   "de": "Akzent",
-   "example": "She has a strong Scottish [accent]."
+   "en": "foreign language",
+   "de": "Fremdsprache",
+   "example": "English is the first [foreign language] that most German pupils learn."
   },
   {
    "en": "dialect",
@@ -78,9 +78,9 @@
    "example": "The [Commonwealth] has 56 member states."
   },
   {
-   "en": "slang",
-   "de": "Umgangssprache, Slang",
-   "example": "Young people often use [slang]."
+   "en": "second language",
+   "de": "Zweitsprache",
+   "example": "In Singapore, many people use English as a [second language] at work."
   },
   {
    "en": "loanword",
@@ -101,6 +101,91 @@
    "en": "vocabulary",
    "de": "Wortschatz",
    "example": "Reading helps you build your [vocabulary]."
+  },
+  {
+   "en": "pronunciation",
+   "de": "Aussprache",
+   "example": "English [pronunciation] is difficult because words aren't spoken as they're written."
+  },
+  {
+   "en": "spelling",
+   "de": "Rechtschreibung, Schreibweise",
+   "example": "\"Colour\" is the British [spelling] and \"color\" is the American one."
+  },
+  {
+   "en": "grammar",
+   "de": "Grammatik",
+   "example": "You can speak without perfect [grammar], but it helps to know the rules."
+  },
+  {
+   "en": "meaning",
+   "de": "Bedeutung",
+   "example": "Look up the [meaning] of the word in a dictionary."
+  },
+  {
+   "en": "dictionary",
+   "de": "Wörterbuch",
+   "example": "If you don't know a word, look it up in a [dictionary]."
+  },
+  {
+   "en": "translation",
+   "de": "Übersetzung",
+   "example": "This is a good [translation]: it sounds like natural German."
+  },
+  {
+   "en": "to translate",
+   "de": "übersetzen",
+   "example": "Can you [translate] this sentence into English?"
+  },
+  {
+   "en": "to interpret",
+   "de": "dolmetschen",
+   "example": "She was asked to [interpret] for the French visitors."
+  },
+  {
+   "en": "to make yourself understood",
+   "de": "sich verständlich machen",
+   "example": "It's not easy to [make yourself understood] in a language you hardly know."
+  },
+  {
+   "en": "to get by",
+   "de": "zurechtkommen, sich durchschlagen",
+   "example": "I know enough Italian to [get by] on holiday."
+  },
+  {
+   "en": "to improve",
+   "de": "verbessern",
+   "example": "Watching films in English is a great way to [improve] your listening skills."
+  },
+  {
+   "en": "language barrier",
+   "de": "Sprachbarriere",
+   "example": "The [language barrier] made it hard to explain what was wrong."
+  },
+  {
+   "en": "phrase",
+   "de": "Phrase, Wendung (ähnlich wie im Deutschen)",
+   "example": "\"How do you do?\" is a very formal [phrase]."
+  },
+  {
+   "en": "idiom",
+   "de": "Redensart (Fremdwort wie im Deutschen)",
+   "example": "\"It's raining cats and dogs\" is a funny English [idiom]."
+  },
+  {
+   "en": "false friend",
+   "de": "falscher Freund (Wort)",
+   "example": "The English word \"gift\" is a [false friend] for German speakers."
+  },
+  {
+   "en": "to spread",
+   "de": "sich verbreiten",
+   "example": "English began to [spread] around the world with the British Empire."
+  },
+  {
+   "en": "global village",
+   "de": "globales Dorf",
+   "example": "Thanks to the internet, the world is like a [global village]."
   }
  ]
 }

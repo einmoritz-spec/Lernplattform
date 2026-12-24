@@ -8,19 +8,19 @@
    "example": "[The American Dream] promises success through hard work."
   },
   {
-   "en": "opportunity",
-   "de": "Chance, Möglichkeit",
-   "example": "Many immigrants came to the USA in search of [opportunity]."
+   "en": "upward mobility",
+   "de": "sozialer Aufstieg (wörtlich: Mobilität nach oben)",
+   "example": "A good education is often seen as the key to [upward mobility]."
   },
   {
-   "en": "immigrant",
-   "de": "Einwanderer/Einwanderin",
-   "example": "Ellis Island was the first stop for millions of [immigrants]."
+   "en": "newcomer",
+   "de": "Neuankömmling",
+   "example": "Every [newcomer] had to find work and a place to live."
   },
   {
-   "en": "melting pot",
-   "de": "Schmelztiegel",
-   "example": "The USA has often been called a [melting pot]."
+   "en": "to assimilate",
+   "de": "sich angleichen, sich assimilieren",
+   "example": "Many families tried to [assimilate] by speaking only English."
   },
   {
    "en": "salad bowl",
@@ -48,9 +48,9 @@
    "example": "[Segregation] in schools was declared illegal in 1954."
   },
   {
-   "en": "discrimination",
-   "de": "Diskriminierung",
-   "example": "Many minorities still face [discrimination]."
+   "en": "to be disadvantaged",
+   "de": "benachteiligt sein",
+   "example": "Children from poor areas are likely to [be disadvantaged] from the start."
   },
   {
    "en": "the Constitution",
@@ -63,14 +63,14 @@
    "example": "The First [Amendment] guarantees freedom of religion."
   },
   {
-   "en": "Congress",
-   "de": "Kongress",
-   "example": "Laws are passed by [Congress]."
+   "en": "House of Representatives",
+   "de": "Repräsentantenhaus",
+   "example": "The [House of Representatives] has 435 voting members."
   },
   {
-   "en": "the Supreme Court",
-   "de": "der Oberste Gerichtshof",
-   "example": "[The Supreme Court] decides on constitutional questions."
+   "en": "federal government",
+   "de": "Bundesregierung (USA)",
+   "example": "Defence is a task of the [federal government], not of the individual states."
   },
   {
    "en": "to be elected",
@@ -116,6 +116,92 @@
    "en": "gun control",
    "de": "Waffenkontrolle",
    "example": "[Gun control] is a controversial topic."
+  },
+  {
+   "en": "Declaration of Independence",
+   "de": "Unabhängigkeitserklärung",
+   "example": "The [Declaration of Independence] was adopted on 4 July 1776."
+  },
+  {
+   "en": "Founding Fathers",
+   "de": "Gründerväter",
+   "example": "The [Founding Fathers] wanted to prevent any one person from having too much power."
+  },
+  {
+   "en": "liberty",
+   "de": "Freiheit (Ideal)",
+   "example": "The statue in New York harbour is a symbol of [liberty]."
+  },
+  {
+   "en": "pursuit of happiness",
+   "de": "Streben nach Glück",
+   "example": "The [pursuit of happiness] is one of the rights named in 1776."
+  },
+  {
+   "en": "individualism",
+   "de": "Individualismus",
+   "example": "American [individualism] stresses that everyone is responsible for their own success."
+  },
+  {
+   "en": "wagon train",
+   "de": "Siedlertreck (Planwagenkolonne)",
+   "example": "Families travelled west in a [wagon train] for months."
+  },
+  {
+   "en": "plantation",
+   "de": "Plantage",
+   "example": "Enslaved people were forced to work on cotton [plantations]."
+  },
+  {
+   "en": "to emancipate",
+   "de": "(aus der Sklaverei) befreien (formelles Wort mit e)",
+   "example": "Lincoln's proclamation of 1863 was a step to [emancipate] enslaved people."
+  },
+  {
+   "en": "reservation",
+   "de": "Reservat",
+   "example": "Many tribes were forced to live on a [reservation]."
+  },
+  {
+   "en": "hard-working",
+   "de": "fleißig",
+   "example": "The myth says that any [hard-working] person can become rich.",
+   "hint": "nicht: industrious"
+  },
+  {
+   "en": "consumer society",
+   "de": "Konsumgesellschaft",
+   "example": "Shopping malls are symbols of the [consumer society]."
+  },
+  {
+   "en": "health insurance",
+   "de": "Krankenversicherung",
+   "example": "Without [health insurance], a hospital stay can be extremely expensive."
+  },
+  {
+   "en": "right to bear arms",
+   "de": "Recht auf Waffenbesitz",
+   "example": "The Second Amendment protects the [right to bear arms]."
+  },
+  {
+   "en": "electoral college",
+   "de": "Wahlmännergremium",
+   "example": "The President is chosen by the [electoral college]."
+  },
+  {
+   "en": "bipartisan",
+   "de": "parteiübergreifend",
+   "example": "The law had [bipartisan] support from both sides of the chamber."
+  },
+  {
+   "en": "disillusionment",
+   "de": "Ernüchterung",
+   "example": "Many stories describe the [disillusionment] of people whose dreams failed."
+  },
+  {
+   "en": "rags-to-riches story",
+   "de": "Geschichte vom Tellerwäscher zum Millionär",
+   "example": "His life is a classic [rags-to-riches story]."
   }
  ]
 }

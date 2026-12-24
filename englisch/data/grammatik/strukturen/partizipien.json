@@ -35,6 +35,77 @@
      "stood",
      "making"
     ]
+   },
+   {
+    "title": "At the Station",
+    "text": "The man ___ a huge suitcase is looking for platform five. The train ___ at platform two has just come from Hamburg. A woman ___ a red uniform is helping an old couple. All the tickets ___ online are cheaper. A boy ___ on a bench is fast asleep.",
+    "blanks": [
+     [
+      "carrying"
+     ],
+     [
+      "arriving",
+      "standing",
+      "waiting"
+     ],
+     [
+      "wearing"
+     ],
+     [
+      "bought",
+      "booked",
+      "sold"
+     ],
+     [
+      "lying",
+      "sitting"
+     ]
+    ],
+    "words": [
+     "carrying",
+     "arriving",
+     "wearing",
+     "bought",
+     "lying",
+     "carried",
+     "wore",
+     "buying"
+    ]
+   },
+   {
+    "title": "A School Exhibition",
+    "text": "The pictures ___ on the walls were painted by Year 10. The girl ___ visitors at the door is our class speaker. There is also a model city ___ of cardboard. Parents ___ the exhibition can vote for their favourite work. The money ___ will go to an animal shelter.",
+    "blanks": [
+     [
+      "hanging",
+      "hung",
+      "displayed"
+     ],
+     [
+      "welcoming"
+     ],
+     [
+      "made",
+      "built"
+     ],
+     [
+      "visiting"
+     ],
+     [
+      "collected",
+      "raised"
+     ]
+    ],
+    "words": [
+     "hanging",
+     "welcoming",
+     "made",
+     "visiting",
+     "collected",
+     "hang",
+     "welcomed",
+     "visit"
+    ]
    }
   ],
   "mittel": [
@@ -58,7 +129,62 @@
       "sitting"
      ],
      [
-      "lost"
+      "lost",
+      "having been lost"
+     ]
+    ]
+   },
+   {
+    "title": "A Night Without Power",
+    "text": "___ (sit) in the dark, we suddenly realised how much we depend on electricity. ___ (not / be able) to charge our phones, we had to talk to each other. My father, ___ (arm) with a torch, went to check the fuses. ___ (find) nothing wrong, he knocked at our neighbour's door. The whole street was dark, and people were standing outside, ___ (look) up at the stars. ___ (cook) over a candle, the soup took an hour, but it tasted wonderful.",
+    "blanks": [
+     [
+      "Sitting"
+     ],
+     [
+      "Not being able"
+     ],
+     [
+      "armed"
+     ],
+     [
+      "Having found",
+      "Finding"
+     ],
+     [
+      "looking"
+     ],
+     [
+      "Cooked"
+     ]
+    ]
+   },
+   {
+    "title": "The Young Inventor",
+    "text": "___ (annoy) by the plastic litter on the beach, a fifteen-year-old girl decided to do something. ___ (spend) weeks in her garage, she built a small machine ___ (collect) bottle caps from the sand. ___ (interview) by a local radio station, she explained her idea calmly. The machine, ___ (make) from old bicycle parts, now works every weekend. ___ (hear) the programme, two engineers offered to help.",
+    "blanks": [
+     [
+      "Annoyed"
+     ],
+     [
+      "Having spent",
+      "After spending",
+      "Spending"
+     ],
+     [
+      "collecting",
+      "to collect"
+     ],
+     [
+      "Interviewed",
+      "When interviewed"
+     ],
+     [
+      "made"
+     ],
+     [
+      "Having heard",
+      "Hearing"
      ]
     ]
    }
@@ -87,6 +213,98 @@
       "Being"
      ]
     ]
+   },
+   {
+    "title": "Fake News",
+    "text": "___ (share) thousands of times within an hour, the photo seemed to prove that a shark was swimming down a flooded street. Few people stopped to check. ___ (look) closely, however, one could see that the shadows did not match. A journalist ___ (investigate) the case found the original picture, ___ (take) years earlier in an aquarium. ___ (expose), the author of the post deleted his account, ___ (leave) many followers ___ (confuse).",
+    "blanks": [
+     [
+      "Shared",
+      "Having been shared"
+     ],
+     [
+      "Looking"
+     ],
+     [
+      "investigating"
+     ],
+     [
+      "taken"
+     ],
+     [
+      "Exposed",
+      "Having been exposed",
+      "When exposed",
+      "Once exposed",
+      "After being exposed"
+     ],
+     [
+      "leaving"
+     ],
+     [
+      "confused"
+     ]
+    ]
+   },
+   {
+    "title": "Cities of the Future",
+    "text": "Architects ___ (plan) tomorrow's cities face a difficult task. ___ (design) for cars, many streets leave little room for people. ___ (realise) this, some councils have closed their centres to traffic. Trees ___ (plant) along the pavements help to cool the air, and roofs ___ (cover) in grass absorb rain. ___ (ask) about the changes, most residents say they would not go back.",
+    "blanks": [
+     [
+      "planning"
+     ],
+     [
+      "Designed"
+     ],
+     [
+      "Having realised",
+      "Realising"
+     ],
+     [
+      "planted"
+     ],
+     [
+      "covered"
+     ],
+     [
+      "Asked",
+      "When asked"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Reading Habits",
+    "text": "___ (base) on interviews with 2,000 teenagers, the survey offers a surprising picture. Far from ___ (abandon) books, many young people read more than their parents expected, often ___ (switch) between paper and screen. Those ___ (question) said that recommendations ___ (post) by friends mattered more than reviews. Having said that, a third admitted ___ (not / finish) a single novel in the past year. ___ (take) together, the results suggest that reading is not dying but changing, with libraries ___ (play) a new role.",
+    "blanks": [
+     [
+      "Based"
+     ],
+     [
+      "abandoning",
+      "having abandoned"
+     ],
+     [
+      "switching"
+     ],
+     [
+      "questioned"
+     ],
+     [
+      "posted"
+     ],
+     [
+      "not having finished",
+      "not finishing"
+     ],
+     [
+      "Taken"
+     ],
+     [
+      "playing"
+     ]
+    ]
    }
   ]
  },
@@ -108,7 +326,8 @@
     {
      "sentence": "The cars ___ (make) here are sold everywhere.",
      "answers": [
-      "made"
+      "made",
+      "being made"
      ]
     },
     {
@@ -132,7 +351,7 @@
    ],
    [
     {
-     "sentence": "I saw a man ___ (run) down the street.",
+     "sentence": "There is a man ___ (run) down the street.",
      "answers": [
       "running"
      ]
@@ -165,6 +384,82 @@
      "sentence": "The pizza ___ (order) for us arrived cold.",
      "answers": [
       "ordered"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The woman ___ (wait) outside is from the local newspaper.",
+     "answers": [
+      "waiting"
+     ]
+    },
+    {
+     "sentence": "Do you know the people ___ (move) in next door?",
+     "answers": [
+      "moving"
+     ]
+    },
+    {
+     "sentence": "There were hundreds of students ___ (march) through the city.",
+     "answers": [
+      "marching"
+     ]
+    },
+    {
+     "sentence": "Anyone ___ (travel) without a ticket has to pay a fine.",
+     "answers": [
+      "travelling"
+     ]
+    },
+    {
+     "sentence": "The scientist ___ (lead) the study works in Vienna.",
+     "answers": [
+      "leading"
+     ]
+    },
+    {
+     "sentence": "A bus ___ (carry) forty tourists broke down on the motorway.",
+     "answers": [
+      "carrying"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The photos ___ (post) online last night have disappeared.",
+     "answers": [
+      "posted"
+     ]
+    },
+    {
+     "sentence": "Food ___ (grow) without pesticides is usually more expensive.",
+     "answers": [
+      "grown"
+     ]
+    },
+    {
+     "sentence": "The phone ___ (find) in the park belongs to a nurse.",
+     "answers": [
+      "found"
+     ]
+    },
+    {
+     "sentence": "Most of the questions ___ (ask) in the survey were about sleep.",
+     "answers": [
+      "asked"
+     ]
+    },
+    {
+     "sentence": "The man ___ (choose) as mayor used to be a teacher.",
+     "answers": [
+      "chosen"
+     ]
+    },
+    {
+     "sentence": "Goods ___ (buy) on the internet can often be returned.",
+     "answers": [
+      "bought"
      ]
     }
    ]
@@ -224,7 +519,8 @@
     {
      "sentence": "___ (tell) to wait, we sat down.",
      "answers": [
-      "Told"
+      "Told",
+      "Having been told"
      ]
     },
     {
@@ -245,6 +541,93 @@
       "Written"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ (compare) with last year, sales of electric bikes have doubled.",
+     "answers": [
+      "Compared"
+     ]
+    },
+    {
+     "sentence": "___ (watch) the news, I suddenly recognised my old neighbour.",
+     "answers": [
+      "Watching",
+      "While watching"
+     ]
+    },
+    {
+     "sentence": "___ (ask) about the scandal, the minister refused to comment.",
+     "answers": [
+      "Asked",
+      "When asked",
+      "Having been asked"
+     ]
+    },
+    {
+     "sentence": "The firefighters worked all night, ___ (try) to save the old library.",
+     "answers": [
+      "trying"
+     ]
+    },
+    {
+     "sentence": "___ (see) from the plane, the fields looked like a chessboard.",
+     "answers": [
+      "Seen"
+     ]
+    },
+    {
+     "sentence": "___ (not / understand) the question, he asked the interviewer to repeat it.",
+     "answers": [
+      "Not understanding"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (spend) all her money, she had to ask her parents for help.",
+     "answers": [
+      "Having spent"
+     ]
+    },
+    {
+     "sentence": "___ (never / see) the sea before, the boy was speechless.",
+     "answers": [
+      "Never having seen",
+      "Having never seen"
+     ]
+    },
+    {
+     "sentence": "___ (read) the article, I changed my mind about the topic.",
+     "answers": [
+      "Having read",
+      "Reading",
+      "After reading",
+      "After having read"
+     ]
+    },
+    {
+     "sentence": "___ (not / sleep) for two days, the doctor could hardly stand.",
+     "answers": [
+      "Not having slept",
+      "Having not slept"
+     ]
+    },
+    {
+     "sentence": "___ (win) the election, the party promised quick reforms.",
+     "answers": [
+      "Having won",
+      "After winning",
+      "Winning",
+      "On winning"
+     ]
+    },
+    {
+     "sentence": "___ (live) abroad for years, she now speaks three languages fluently.",
+     "answers": [
+      "Having lived"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -252,7 +635,9 @@
     {
      "sentence": "Kürze: After she had read the email, she called me. → ___, she called me.",
      "answers": [
-      "Having read the email"
+      "Having read the email",
+      "After reading the email",
+      "After having read the email"
      ]
     },
     {
@@ -325,7 +710,94 @@
     {
      "sentence": "Kürze: After they had been warned, the climbers turned back. → ___, the climbers turned back.",
      "answers": [
-      "Having been warned"
+      "Having been warned",
+      "After being warned",
+      "Warned"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Kürze: While he was waiting for the results, he could not eat. → While ___, he could not eat.",
+     "answers": [
+      "waiting for the results"
+     ]
+    },
+    {
+     "sentence": "Kürze: Before you sign the contract, read it carefully. → Before ___, read it carefully.",
+     "answers": [
+      "signing the contract",
+      "signing"
+     ]
+    },
+    {
+     "sentence": "Kürze: Although she was offered the job, she turned it down. → Although ___ the job, she turned it down.",
+     "answers": [
+      "offered",
+      "being offered",
+      "having been offered"
+     ]
+    },
+    {
+     "sentence": "Kürze: If it is used correctly, the software saves a lot of time. → If ___, the software saves a lot of time.",
+     "answers": [
+      "used correctly"
+     ]
+    },
+    {
+     "sentence": "Kürze: Since he moved to Berlin, he has made many friends. → Since ___ to Berlin, he has made many friends.",
+     "answers": [
+      "moving",
+      "having moved"
+     ]
+    },
+    {
+     "sentence": "Kürze: Unless it is stated otherwise, all prices include tax. → Unless ___, all prices include tax.",
+     "answers": [
+      "stated otherwise",
+      "otherwise stated"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Kürze: Because the factory has been closed for years, it is now falling apart. → ___ for years, the factory is now falling apart.",
+     "answers": [
+      "Having been closed",
+      "Closed"
+     ]
+    },
+    {
+     "sentence": "Kürze: The protesters shouted slogans and waved their banners. → The protesters shouted slogans, ___.",
+     "answers": [
+      "waving their banners"
+     ]
+    },
+    {
+     "sentence": "Kürze: The measures which are being discussed in parliament are controversial. → The measures ___ in parliament are controversial.",
+     "answers": [
+      "being discussed",
+      "discussed",
+      "under discussion"
+     ]
+    },
+    {
+     "sentence": "Kürze: As we did not know the area, we relied on a map. → ___ the area, we relied on a map.",
+     "answers": [
+      "Not knowing"
+     ]
+    },
+    {
+     "sentence": "Kürze: Once the vaccine had been tested, it was approved. → Once ___, the vaccine was approved.",
+     "answers": [
+      "tested",
+      "having been tested"
+     ]
+    },
+    {
+     "sentence": "Kürze: The report, which was published in May, shocked the public. → The report, ___, shocked the public.",
+     "answers": [
+      "published in May"
      ]
     }
    ]
@@ -399,6 +871,79 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ (judge) by the comments online, the series ___ (release) last Friday has been a huge success.",
+     "blanks": [
+      [
+       "Judging"
+      ],
+      [
+       "released"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (consider) her age, the girl ___ (speak) at the climate summit was remarkably confident.",
+     "blanks": [
+      [
+       "Considering",
+       "Given"
+      ],
+      [
+       "speaking"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (generally / speak), people ___ (raise) in big cities are used to noise.",
+     "blanks": [
+      [
+       "Generally speaking"
+      ],
+      [
+       "raised",
+       "brought up"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (not / invite) to the talks, the union felt ___ (ignore).",
+     "blanks": [
+      [
+       "Not having been invited",
+       "Not being invited",
+       "Not invited",
+       "Having not been invited"
+      ],
+      [
+       "ignored"
+      ]
+     ]
+    },
+    {
+     "sentence": "The data ___ (collect) over ten years show a clear trend, ___ (suggest) that our habits are changing.",
+     "blanks": [
+      [
+       "collected"
+      ],
+      [
+       "suggesting"
+      ]
+     ]
+    },
+    {
+     "sentence": "With the deadline ___ (approach) and several pages still ___ (miss), nobody at the school magazine went home early.",
+     "blanks": [
+      [
+       "approaching"
+      ],
+      [
+       "missing"
+      ]
+     ]
+    }
    ]
   ]
  },
@@ -407,29 +952,32 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "The man ___ next to me was very friendly.",
+     "question": "The woman ___ to the receptionist is our new headteacher.",
      "options": [
-      "sat",
-      "sitting",
-      "sits"
+      "talk",
+      "talking",
+      "talks",
+      "is talking"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ in 1880, the house is very old.",
+     "question": "___ in 1880, the theatre is one of the oldest in the country.",
      "options": [
       "Building",
       "Built",
-      "Having building"
+      "To build",
+      "Having built"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ my homework, I went out.",
+     "question": "___ the report, she switched off her computer.",
      "options": [
       "Finished",
       "Having finished",
-      "Having finish"
+      "Having finish",
+      "Being finished"
      ],
      "correctIndex": 1
     },
@@ -443,11 +991,12 @@
      "correctIndex": 1
     },
     {
-     "question": "The language ___ in Mexico is Spanish.",
+     "question": "Most of the goods ___ from China arrive by ship.",
      "options": [
-      "speaking",
-      "spoken",
-      "spoke"
+      "importing",
+      "imported",
+      "import",
+      "are imported"
      ],
      "correctIndex": 1
     },
@@ -511,13 +1060,144 @@
      "correctIndex": 1
     },
     {
-     "question": "Partizipialkonstruktionen findet man vor allem …",
+     "question": "\"Because she felt ill, she went home.\" – Which is the shortest correct version?",
      "options": [
-      "in Smalltalk",
-      "in geschriebenen Texten",
-      "in Fragen"
+      "Feeling ill, she went home.",
+      "Felt ill, she went home.",
+      "Having feel ill, she went home.",
+      "To feel ill, she went home."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "-ing oder 3. Form?",
+   "items": [
+    {
+     "question": "___ by his boss, he worked twice as hard.",
+     "options": [
+      "Encouraging",
+      "Encouraged",
+      "Encourage",
+      "Having encouraging"
      ],
      "correctIndex": 1
+    },
+    {
+     "question": "The crowd stood in silence, ___ at the burnt-out building.",
+     "options": [
+      "stared",
+      "stare",
+      "staring",
+      "to staring"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Animals ___ in captivity often find it hard to survive in the wild.",
+     "options": [
+      "raised",
+      "raising",
+      "rose",
+      "having raised"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ no experience, she did not expect to get the job.",
+     "options": [
+      "Had",
+      "Has",
+      "Being had",
+      "Having"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The bill ___ by parliament last week will become law in June.",
+     "options": [
+      "passing",
+      "pass",
+      "passed",
+      "having passed"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I could hear the neighbours ___ about money again.",
+     "options": [
+      "arguing",
+      "argued",
+      "to argue",
+      "argues"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Stil und Fallen",
+   "items": [
+    {
+     "question": "Which sentence has a dangling participle?",
+     "options": [
+      "Driving to work, I heard the news.",
+      "Driving to work, the radio announced the news.",
+      "Driven by hunger, the fox came into town.",
+      "Having parked the car, she ran inside."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ permitting, the open-air concert will go ahead.",
+     "options": [
+      "Weathering",
+      "Weathered",
+      "The weather's",
+      "Weather"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "___ from his accent, he must be from Scotland.",
+     "options": [
+      "Judged",
+      "Judging",
+      "Judge",
+      "To judged"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ been warned twice, he had no excuse.",
+     "options": [
+      "Being",
+      "Had",
+      "Having",
+      "Have"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"The girl interviewed by the reporter was shy.\" – Who asked the questions?",
+     "options": [
+      "the reporter",
+      "the girl",
+      "we do not know",
+      "the girl and the reporter"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ so many times before, the joke was no longer funny.",
+     "options": [
+      "Having told",
+      "Telling",
+      "Being telling",
+      "Having been told"
+     ],
+     "correctIndex": 3
     }
    ]
   }
@@ -529,10 +1209,10 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "The man sat next to me was friendly.",
+     "sentence": "The man wait at the gate is my uncle.",
      "wrong": 2,
      "answers": [
-      "sitting"
+      "waiting"
      ]
     },
     {
@@ -553,27 +1233,24 @@
      ]
     },
     {
-     "sentence": "Knowing not the way, we asked a woman.",
-     "wrong": [
-      0,
-      1
-     ],
+     "sentence": "Having wrote the letter, she posted it at once.",
+     "wrong": 1,
      "answers": [
-      "Not knowing"
+      "written"
      ]
     },
     {
-     "sentence": "The language speaking in Brazil is Portuguese.",
+     "sentence": "Most products selling in this shop are local.",
      "wrong": 2,
      "answers": [
-      "spoken"
+      "sold"
      ]
     },
     {
-     "sentence": "Building in 1890, the house is very old.",
+     "sentence": "Painting by a child, the picture still won a prize.",
      "wrong": 0,
      "answers": [
-      "Built"
+      "Painted"
      ]
     }
    ]
@@ -585,29 +1262,355 @@
    "pairs": [
     {
      "left": "The girl sitting next to me",
-     "right": "is my cousin."
+     "right": "is allergic to cats."
     },
     {
-     "left": "Built in 1890,",
-     "right": "the bridge is still in use."
+     "left": "Built out of recycled plastic,",
+     "right": "the bench will not rot."
     },
     {
-     "left": "Having finished his work,",
-     "right": "he went home."
+     "left": "Having missed the last bus,",
+     "right": "we had to walk home."
     },
     {
-     "left": "Not knowing what to do,",
-     "right": "she called her mum."
+     "left": "Not wanting to wake the baby,",
+     "right": "he closed the door quietly."
     },
     {
-     "left": "The cars made in this factory",
-     "right": "are sold worldwide."
+     "left": "The answers given by the candidate",
+     "right": "surprised the journalists."
     },
     {
-     "left": "Walking through the park,",
-     "right": "I saw a fox."
+     "left": "Looking down from the tower,",
+     "right": "you can see the whole harbour."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Partizipien im Satz",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The man standing at the door is our new neighbour.",
+    "Not knowing the answer, I kept quiet.",
+    "Having packed their bags, they left the hotel.",
+    "Most of the houses damaged by the flood have been repaired.",
+    "Shocked by the news, nobody said a word.",
+    "Written in simple language, the leaflet helps many patients."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Zwei Sätze, ein Partizip",
+   "instruction": "Verbinde die beiden Sätze. Beginne mit einem Partizip.",
+   "items": [
+    {
+     "task": "Join them: He opened the letter. He started to cry.",
+     "answers": [
+      "Opening the letter, he started to cry.",
+      "Having opened the letter, he started to cry.",
+      "On opening the letter, he started to cry."
+     ]
+    },
+    {
+     "task": "Join them: She had finished her exams. She went travelling.",
+     "answers": [
+      "Having finished her exams, she went travelling.",
+      "Having finished her exams, she went traveling.",
+      "After finishing her exams, she went travelling.",
+      "After having finished her exams, she went travelling."
+     ]
+    },
+    {
+     "task": "Join them: I did not want to disturb him. I left a note.",
+     "answers": [
+      "Not wanting to disturb him, I left a note."
+     ]
+    },
+    {
+     "task": "Join them: The church was destroyed in the war. It was rebuilt in 1960.",
+     "answers": [
+      "Destroyed in the war, the church was rebuilt in 1960.",
+      "Having been destroyed in the war, the church was rebuilt in 1960."
+     ]
+    },
+    {
+     "task": "Join them: They were surrounded by photographers. They could not move.",
+     "answers": [
+      "Surrounded by photographers, they could not move.",
+      "Being surrounded by photographers, they could not move."
+     ]
+    },
+    {
+     "task": "Join them: He has never been to Asia. He does not know what to expect.",
+     "answers": [
+      "Never having been to Asia, he does not know what to expect.",
+      "Having never been to Asia, he does not know what to expect.",
+      "Not having been to Asia before, he does not know what to expect."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Aktiv oder passiv?",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The documents signing by the director are on your desk.",
+     "wrong": 2,
+     "answers": [
+      "signed"
+     ]
+    },
+    {
+     "sentence": "Exciting about the trip, the children could not sleep.",
+     "wrong": 0,
+     "answers": [
+      "Excited"
+     ]
+    },
+    {
+     "sentence": "The woman interviewed the candidates is the new manager.",
+     "wrong": 2,
+     "answers": [
+      "interviewing"
+     ]
+    },
+    {
+     "sentence": "Having being warned, the hikers stayed in the valley.",
+     "wrong": 1,
+     "answers": [
+      "been"
+     ]
+    },
+    {
+     "sentence": "Surround by mountains, the village is hard to reach.",
+     "wrong": 0,
+     "answers": [
+      "Surrounded"
+     ]
+    },
+    {
+     "sentence": "She stood at the window, watched the storm.",
+     "wrong": 5,
+     "answers": [
+      "watching"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze ins Englische und benutze ein Partizip. Beginne mit den Wörtern in Klammern.",
+   "items": [
+    {
+     "task": "Da ich nicht wusste, was ich sagen sollte, lächelte ich nur. (Not knowing …)",
+     "answers": [
+      "Not knowing what to say, I just smiled.",
+      "Not knowing what to say, I only smiled.",
+      "Not knowing what to say, I simply smiled."
+     ]
+    },
+    {
+     "task": "Nachdem er die Zeitung gelesen hatte, rief er seine Schwester an. (Having …)",
+     "answers": [
+      "Having read the newspaper, he called his sister.",
+      "Having read the newspaper, he phoned his sister.",
+      "Having read the newspaper, he rang his sister.",
+      "Having read the paper, he called his sister.",
+      "Having read the paper, he phoned his sister.",
+      "Having read the paper, he rang his sister.",
+      "After reading the newspaper, he called his sister.",
+      "After reading the newspaper, he phoned his sister.",
+      "After reading the paper, he called his sister.",
+      "After having read the newspaper, he called his sister."
+     ]
+    },
+    {
+     "task": "Die Frau, die neben mir saß, war Ärztin. (The woman …)",
+     "answers": [
+      "The woman sitting next to me was a doctor.",
+      "The woman sitting beside me was a doctor."
+     ]
+    },
+    {
+     "task": "Die in diesem Labor entwickelte App ist kostenlos. (The app …)",
+     "answers": [
+      "The app developed in this laboratory is free.",
+      "The app developed in this lab is free.",
+      "The app developed in this lab is free of charge.",
+      "The app developed in this laboratory is free of charge."
+     ]
+    },
+    {
+     "task": "Von oben gesehen sieht der See wie ein Herz aus. (Seen …)",
+     "answers": [
+      "Seen from above, the lake looks like a heart."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Was drückt das Partizip aus?",
+   "instruction": "Ordne die Sätze danach, was das Partizip ersetzt: eine Zeit, einen Grund oder einen Relativsatz.",
+   "categories": [
+    "Zeit",
+    "Grund",
+    "Relativsatz"
+   ],
+   "items": [
+    {
+     "text": "Having finished dinner, we went for a walk.",
+     "cat": 0
+    },
+    {
+     "text": "Being a vegetarian, she ordered the soup.",
+     "cat": 1
+    },
+    {
+     "text": "The man selling newspapers knows everybody.",
+     "cat": 2
+    },
+    {
+     "text": "Crossing the bridge, I dropped my glasses.",
+     "cat": 0
+    },
+    {
+     "text": "Not having a car, he depends on the bus.",
+     "cat": 1
+    },
+    {
+     "text": "Cars parked here will be removed.",
+     "cat": 2
+    },
+    {
+     "text": "On hearing the result, the team cheered.",
+     "cat": 0
+    },
+    {
+     "text": "Worried about the exam, Jana could not sleep.",
+     "cat": 1
+    },
+    {
+     "text": "The song played at the end was by a local band.",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Feste Wendungen mit Partizip",
+   "instruction": "Verbinde die Wendung mit dem passenden Satz.",
+   "pairs": [
+    {
+     "left": "Generally speaking,",
+     "right": "most people need more sleep than they get."
+    },
+    {
+     "left": "Judging by the dark clouds,",
+     "right": "we are in for a storm."
+    },
+    {
+     "left": "Considering her age,",
+     "right": "my grandmother is remarkably fit."
+    },
+    {
+     "left": "Strictly speaking,",
+     "right": "a tomato is a fruit, not a vegetable."
+    },
+    {
+     "left": "Talking of holidays,",
+     "right": "have you booked your flight yet?"
+    },
+    {
+     "left": "Weather permitting,",
+     "right": "the match will be played outdoors."
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Schiefe Bezüge",
+   "instruction": "Das Partizip passt nicht zum Subjekt. Schreib den Satz so um, dass er richtig ist.",
+   "items": [
+    {
+     "task": "Looking out of the window, a rainbow appeared. (Beginne mit: Looking …, I …; Verb: see)",
+     "answers": [
+      "Looking out of the window, I saw a rainbow.",
+      "Looking out of the window, I saw a rainbow appear.",
+      "Looking out of the window, I saw a rainbow appearing."
+     ]
+    },
+    {
+     "task": "Built in 1889, millions of people visit the Eiffel Tower. (Beginne mit: Built in 1889, the Eiffel Tower …; Verb: attract)",
+     "answers": [
+      "Built in 1889, the Eiffel Tower attracts millions of people.",
+      "Built in 1889, the Eiffel Tower attracts millions of visitors.",
+      "Built in 1889, the Eiffel Tower attracts millions of people every year.",
+      "Built in 1889, the Eiffel Tower attracts millions of visitors every year."
+     ]
+    },
+    {
+     "task": "Having eaten dinner, the dishes were washed. (Subjekt: we)",
+     "answers": [
+      "Having eaten dinner, we washed the dishes.",
+      "Having eaten dinner, we did the dishes.",
+      "Having eaten dinner, we did the washing-up."
+     ]
+    },
+    {
+     "task": "Being very tired, the alarm did not wake her. (Subjekt: she; Verb: hear)",
+     "answers": [
+      "Being very tired, she did not hear the alarm.",
+      "Being very tired, she did not wake up when the alarm went off.",
+      "Being very tired, she was not woken by the alarm."
+     ]
+    },
+    {
+     "task": "Driving through the city, the traffic lights were all red. (Subjekt: we; Verb: find)",
+     "answers": [
+      "Driving through the city, we found that all the traffic lights were red.",
+      "Driving through the city, we found all the traffic lights red.",
+      "Driving through the city, we found all the traffic lights were red.",
+      "Driving through the city, we found that the traffic lights were all red.",
+      "Driving through the city, we found the traffic lights all red."
+     ]
     }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Relativsätze mit -ing",
+   "Relativsätze mit 3. Form"
+  ],
+  "mittel": [
+   "",
+   "",
+   "-ing oder 3. Form?",
+   "Vorher: having + 3. Form"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Kürzen mit Konjunktion",
+   "Aktiv, passiv, vorher"
+  ],
+  "profi": [
+   "",
+   "Aufsatzstil"
+  ]
+ }
 }

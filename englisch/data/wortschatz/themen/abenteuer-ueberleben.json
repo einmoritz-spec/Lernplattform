@@ -28,14 +28,14 @@
    "example": "The path along the cliff is [dangerous]."
   },
   {
-   "en": "to get lost",
-   "de": "sich verlaufen",
-   "example": "We [got lost] in the forest."
+   "en": "expedition",
+   "de": "Forschungsreise, Expedition",
+   "example": "Scientists went on an [expedition] to the South Pole."
   },
   {
-   "en": "map",
-   "de": "Karte",
-   "example": "Can you read a [map]?"
+   "en": "journey of a lifetime",
+   "de": "die Reise seines Lebens (mit journey)",
+   "example": "Sailing around the world was the [journey of a lifetime] for them."
   },
   {
    "en": "compass",
@@ -73,14 +73,15 @@
    "example": "Jaguars live in the [jungle]."
   },
   {
-   "en": "storm",
-   "de": "Sturm",
-   "example": "The [storm] destroyed the tent."
+   "en": "wilderness",
+   "de": "Wildnis",
+   "example": "They spent a week in the [wilderness], far from any road or village."
   },
   {
    "en": "to be scared",
    "de": "Angst haben",
-   "example": "I [was scared] of the dark."
+   "example": "When I was little, I [was scared] of the dark.",
+   "hint": "nicht: afraid"
   },
   {
    "en": "brave",
@@ -88,9 +89,9 @@
    "example": "That was very [brave] of you."
   },
   {
-   "en": "torch",
-   "de": "Taschenlampe",
-   "example": "Take a [torch] with you."
+   "en": "binoculars",
+   "de": "Fernglas",
+   "example": "With my [binoculars] I could see a ship far out at sea."
   },
   {
    "en": "first aid kit",
@@ -113,19 +114,104 @@
    "example": "We [made a fire] to keep warm."
   },
   {
-   "en": "to explore",
-   "de": "erkunden",
-   "example": "Let's [explore] the island."
+   "en": "to hike",
+   "de": "wandern",
+   "example": "We're going to [hike] across the mountains with our backpacks."
   },
   {
-   "en": "island",
-   "de": "Insel",
-   "example": "They were stranded on an [island]."
+   "en": "rucksack",
+   "de": "Rucksack",
+   "example": "Put some water and a sandwich in your [rucksack] before the hike."
   },
   {
    "en": "risk",
    "de": "Risiko",
    "example": "Climbing without a rope is a big [risk]."
+  },
+  {
+   "en": "to camp",
+   "de": "zelten",
+   "example": "We [camped] by the river for two nights."
+  },
+  {
+   "en": "sleeping bag",
+   "de": "Schlafsack",
+   "example": "It was so cold that I slept in my [sleeping bag] with my jumper on."
+  },
+  {
+   "en": "to put up a tent",
+   "de": "ein Zelt aufbauen",
+   "example": "It isn't easy to [put up a tent] in a strong wind."
+  },
+  {
+   "en": "rope",
+   "de": "Seil",
+   "example": "Tie the [rope] tightly to the tree before you climb down."
+  },
+  {
+   "en": "supplies",
+   "de": "Vorräte",
+   "example": "After five days our food [supplies] had almost run out."
+  },
+  {
+   "en": "to run low",
+   "de": "knapp werden",
+   "example": "Our water began to [run low] on the third day."
+  },
+  {
+   "en": "to be in danger",
+   "de": "in Gefahr sein",
+   "example": "Tell an adult at once if someone seems to [be in danger]."
+  },
+  {
+   "en": "emergency",
+   "de": "Notfall",
+   "example": "In an [emergency], dial 999 or 112."
+  },
+  {
+   "en": "rescue team",
+   "de": "Rettungsmannschaft",
+   "example": "A [rescue team] with dogs searched for the missing walkers."
+  },
+  {
+   "en": "to call for help",
+   "de": "um Hilfe rufen",
+   "example": "Without a phone signal, they had no way to [call for help]."
+  },
+  {
+   "en": "courage",
+   "de": "Mut",
+   "example": "It takes a lot of [courage] to jump into cold water."
+  },
+  {
+   "en": "to give directions",
+   "de": "den Weg beschreiben",
+   "example": "A park ranger can [give directions] to walkers who are lost."
+  },
+  {
+   "en": "avalanche",
+   "de": "Lawine",
+   "example": "The skiers were warned that an [avalanche] could happen."
+  },
+  {
+   "en": "waterfall",
+   "de": "Wasserfall",
+   "example": "We heard the [waterfall] long before we could see the water."
+  },
+  {
+   "en": "valley",
+   "de": "Tal",
+   "example": "The village lies in a deep [valley] between two mountains."
+  },
+  {
+   "en": "stranded",
+   "de": "gestrandet, festsitzend",
+   "example": "The boat broke down and left us [stranded] on the beach."
+  },
+  {
+   "en": "to freeze",
+   "de": "frieren, erfrieren",
+   "example": "Without warm clothes you could [freeze] to death out there."
   }
  ]
 }

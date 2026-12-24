@@ -75,7 +75,7 @@
   {
    "en": "Thanksgiving",
    "de": "Thanksgiving (US-Erntedankfest)",
-   "example": "Americans eat turkey at [Thanksgiving]."
+   "example": "In the USA, [Thanksgiving] is celebrated in November."
   },
   {
    "en": "tradition",
@@ -105,7 +105,8 @@
   {
    "en": "Merry Christmas!",
    "de": "Frohe Weihnachten!",
-   "example": "[Merry Christmas] and a Happy New Year!"
+   "example": "[Merry Christmas], Grandma! Here's your present.",
+   "hint": "nicht mit „Happy“"
   },
   {
    "en": "to dress up",
@@ -115,7 +116,7 @@
   {
    "en": "turkey",
    "de": "Truthahn",
-   "example": "We had [turkey] for Christmas dinner."
+   "example": "We had a big roast [turkey] with potatoes and vegetables."
   },
   {
    "en": "religious",
@@ -126,6 +127,62 @@
    "en": "bank holiday",
    "de": "Feiertag (GB)",
    "example": "Monday is a [bank holiday], so there's no school."
+  },
+  {
+   "en": "Christmas tree",
+   "de": "Weihnachtsbaum",
+   "example": "We hang stars and lights on the [Christmas tree]."
+  },
+  {
+   "en": "Christmas carol",
+   "de": "Weihnachtslied",
+   "example": "We sang a [Christmas carol] in front of our neighbours' door.",
+   "hint": "zwei Wörter"
+  },
+  {
+   "en": "stocking",
+   "de": "(Weihnachts-)Strumpf",
+   "example": "British children hang up a [stocking] for Father Christmas."
+  },
+  {
+   "en": "Advent calendar",
+   "de": "Adventskalender",
+   "example": "I open one door of my [Advent calendar] every morning."
+  },
+  {
+   "en": "Valentine's Day",
+   "de": "Valentinstag",
+   "example": "He sent her a red rose on [Valentine's Day]."
+  },
+  {
+   "en": "surprise",
+   "de": "Überraschung",
+   "example": "Don't tell Mum about the party – it's a [surprise]!"
+  },
+  {
+   "en": "to blow out",
+   "de": "auspusten",
+   "example": "Can you [blow out] all the candles at once?"
+  },
+  {
+   "en": "to make a wish",
+   "de": "sich etwas wünschen",
+   "example": "Close your eyes and [make a wish]."
+  },
+  {
+   "en": "to hide",
+   "de": "verstecken",
+   "example": "On Easter morning, Dad goes into the garden to [hide] the eggs."
+  },
+  {
+   "en": "Happy New Year!",
+   "de": "Frohes neues Jahr!",
+   "example": "It's midnight! [Happy New Year]!"
+  },
+  {
+   "en": "Congratulations!",
+   "de": "Herzlichen Glückwunsch!",
+   "example": "You've won first prize? [Congratulations]!"
   }
  ]
 }

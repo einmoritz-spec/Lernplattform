@@ -5,59 +5,89 @@
  "text": "Presenter: In some countries, schools are experimenting with a four-day week. Pupils spend longer days at school from Monday to Thursday and have Fridays off. Supporters say it improves well-being; critics fear it harms learning. Our reporter Mia has been to a school in Colorado in the United States, where the four-day week was introduced five years ago.\n\nMia: The school I visited introduced the four-day week mainly to save money. Fewer school days mean lower costs for buses, heating and cleaning – an important factor for schools in rural areas with small budgets. The principal told me they also hoped it would help them find teachers. \"Many teachers find a three-day weekend very attractive,\" she said. \"Since we changed, we've had far more applications.\"\n\nPresenter: And the students?\n\nMia: Most of the students I spoke to love it. They use Fridays for part-time jobs, sports or just to rest. One girl told me she now has time for doctor's appointments without missing lessons. But others admitted that the longer days are exhausting, especially in the last lesson, which ends at a quarter to five.\n\nPresenter: What about results?\n\nMia: That's where it gets complicated. Some studies show no big difference in test scores. Others suggest that, over several years, students in four-day schools learn slightly less, particularly in maths. Parents are divided, too. Families with younger children often have to pay for childcare on Fridays, which can be a real problem for those on low incomes.\n\nPresenter: So, would it work in Germany?\n\nMia: Experts I talked to are cautious. They say a four-day week only works if the time is used well and if there are good offers for children on the free day. In other words: it's not just about the number of days, but about what happens in them.",
  "questions": [
   {
-   "question": "Why did the school in Colorado introduce the four-day week?",
+   "question": "How is the school week arranged in this model?",
    "options": [
-    "To improve test results",
-    "Mainly to save money",
-    "Because parents asked for it",
-    "Because of a law"
+    "Four short days and a free Monday",
+    "Longer days and no lessons on Fridays",
+    "Five short days",
+    "Three days at school and two at home"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What effect did the change have on teacher recruitment?",
+   "question": "What was the main reason for the change at the Colorado school?",
    "options": [
-    "Fewer teachers applied",
-    "More teachers applied",
-    "Teachers left the school",
-    "Nothing changed"
+    "Better exam results",
+    "Saving money",
+    "Pressure from parents",
+    "A new law"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What do some students find difficult?",
+   "question": "What did the principal notice after the change?",
    "options": [
-    "The long school days",
-    "Having Fridays off",
-    "Finding part-time jobs",
-    "Getting to school"
+    "Fewer teachers wanted to work there",
+    "Many more teachers wanted a job there",
+    "Teachers became ill less often",
+    "Teachers asked for more money"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
-   "question": "What do studies say about results?",
+   "question": "What advantage does one girl mention?",
    "options": [
-    "Results are much better in all subjects",
-    "Results are clearly worse in all subjects",
-    "Mixed, with slightly lower maths results",
-    "There are no studies about it yet"
+    "She has much less homework than before",
+    "She can see a doctor without missing school",
+    "She now gets better marks in maths",
+    "She can sleep longer every morning"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How do some students feel at the end of a long day?",
+   "options": [
+    "Full of energy",
+    "Very tired",
+    "Bored with sport",
+    "Angry with their teachers"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do the studies on results show?",
+   "options": [
+    "A clear improvement in every single subject",
+    "A very sharp drop in all of the subjects",
+    "No clear picture, perhaps a small drop in maths",
+    "Nothing yet, as nobody has studied it"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What is the experts' main point?",
+   "question": "For whom can free Fridays become a money problem?",
    "options": [
-    "A four-day week is always a bad idea for pupils",
-    "Germany should introduce it immediately everywhere",
-    "It depends on how the time is used",
-    "Only rural schools should try it out"
+    "Older students with part-time jobs",
+    "Teachers in cities",
+    "Low-income parents of young children",
+    "The bus companies"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "What is the experts' attitude to trying it in Germany?",
+   "options": [
+    "Enthusiastic",
+    "Careful",
+    "Completely negative",
+    "Indifferent"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "The school introduced the four-day week five years ago.",
+   "question": "The school Mia visited has had a four-day week for five years.",
    "options": [
     "richtig",
     "falsch",
@@ -66,25 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The last lesson ends at half past three.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "All students love the four-day week.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "Families with young children may have to pay for childcare on Fridays.",
+   "question": "Lower costs for buses and heating were part of the reason.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +105,25 @@
    "correctIndex": 0
   },
   {
-   "question": "The school has more than 1,000 students.",
+   "question": "All the students Mia spoke to find the long days easy.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The last lesson finishes at half past three.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The school has more than a thousand pupils.",
    "options": [
     "richtig",
     "falsch",
@@ -102,7 +132,7 @@
    "correctIndex": 2
   },
   {
-   "question": "Experts in Germany are very enthusiastic about the idea.",
+   "question": "The experts say the number of school days is all that matters.",
    "options": [
     "richtig",
     "falsch",
@@ -119,6 +149,48 @@
   {
    "question": "Would you like a four-day school week? Write a short comment.",
    "sample": "I would like a four-day week because I could use Fridays for sports and to relax. However, I think the long days would make it hard to concentrate in the afternoon, so the timetable would need longer breaks."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "well-being",
+   "de": "Wohlbefinden"
+  },
+  {
+   "en": "to introduce",
+   "de": "einführen"
+  },
+  {
+   "en": "rural",
+   "de": "ländlich"
+  },
+  {
+   "en": "principal",
+   "de": "Schulleiter(in)"
+  },
+  {
+   "en": "application",
+   "de": "Bewerbung"
+  },
+  {
+   "en": "exhausting",
+   "de": "anstrengend"
+  },
+  {
+   "en": "appointment",
+   "de": "Termin"
+  },
+  {
+   "en": "childcare",
+   "de": "Kinderbetreuung"
+  },
+  {
+   "en": "low income",
+   "de": "geringes Einkommen"
+  },
+  {
+   "en": "cautious",
+   "de": "vorsichtig"
   }
  ]
 }

@@ -71,7 +71,7 @@
      "correctIndex": 1
     },
     {
-     "question": "___ sports",
+     "question": "___ sport",
      "options": [
       "make",
       "do"
@@ -171,6 +171,232 @@
       "taught"
      ],
      "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "have oder take?",
+   "mode": "choice",
+   "items": [
+    {
+     "question": "___ a shower in the morning",
+     "options": [
+      "make",
+      "have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ a photo of the view",
+     "options": [
+      "take",
+      "make"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ a good time",
+     "options": [
+      "make",
+      "have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ the bus to school",
+     "options": [
+      "take",
+      "make"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ an exam",
+     "options": [
+      "make",
+      "take"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ a look at this",
+     "options": [
+      "have",
+      "do"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ part in a competition",
+     "options": [
+      "do",
+      "take"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ a rest after lunch",
+     "options": [
+      "have",
+      "make"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Verb und Nomen (Klasse 9–10)",
+   "mode": "choice",
+   "items": [
+    {
+     "question": "___ attention in class",
+     "options": [
+      "pay",
+      "give",
+      "make"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ a promise",
+     "options": [
+      "hold",
+      "keep",
+      "save"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ an effort",
+     "options": [
+      "do",
+      "take",
+      "make"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ damage to the environment",
+     "options": [
+      "cause",
+      "make",
+      "do"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ a question",
+     "options": [
+      "make",
+      "ask",
+      "say"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ research on a topic",
+     "options": [
+      "make",
+      "take",
+      "do"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ a conclusion",
+     "options": [
+      "draw",
+      "pull",
+      "write"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ money for charity",
+     "options": [
+      "rise",
+      "raise",
+      "lift"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Adjektiv und Nomen",
+   "mode": "choice",
+   "items": [
+    {
+     "question": "___ rain",
+     "options": [
+      "strong",
+      "big",
+      "heavy"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "a ___ majority",
+     "options": [
+      "vast",
+      "high",
+      "wide"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ aware of the risks",
+     "options": [
+      "sharply",
+      "keenly",
+      "toughly"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "a ___ criminal",
+     "options": [
+      "hard",
+      "strict",
+      "hardened"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ traffic",
+     "options": [
+      "heavy",
+      "strong",
+      "full"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "a ___ difference",
+     "options": [
+      "pointed",
+      "marked",
+      "noted"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "to be ___ opposed",
+     "options": [
+      "sourly",
+      "sharply",
+      "bitterly"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "a ___ argument",
+     "options": [
+      "compelling",
+      "forcing",
+      "pressing"
+     ],
+     "correctIndex": 0
     }
    ]
   }

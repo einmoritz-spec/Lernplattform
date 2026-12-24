@@ -109,12 +109,18 @@ const RAW = [
   ['generous', 'lang', 'großzügig', ['My aunt', 'my uncle'], 'She is the ___ person I know.'],
   ['good', 'unr', 'gut', ['This pizza', 'the last one'], 'This is the ___ day of the holidays.'],
   ['bad', 'unr', 'schlecht', ['The weather today', 'the weather yesterday'], 'That was the ___ film of the year.'],
-  ['far', 'unr', 'weit', ['Australia', 'America'], 'Pluto is one of the ___ objects from the sun.'],
+  ['far', 'unr', 'weit', ['Australia is ___ away from Germany than America.|farther/further', ''], 'Neptune is the ___ planet from the sun.'],
   ['little', 'unr', 'wenig', ['I have ___ time than you.|less', ''], 'He has the ___ money of all of us.'],
   ['much', 'unr', 'viel', ['She has ___ homework than me.|more', ''], 'Who has the ___ money in your family?']
 ];
 const IRR = { good: ['better', 'best'], bad: ['worse', 'worst'], far: ['farther|further', 'farthest|furthest'], little: ['less', 'least'], much: ['more', 'most'] };
+// zweisilbige Adjektive, bei denen auch more/most richtig ist
+const ALSO_MORE = ['friendly', 'quiet'];
 export function forms(a, k){
+  if(ALSO_MORE.includes(a)){
+    const stem = a === 'friendly' ? 'friendli' : a;
+    return [[stem + 'er', `more ${a}`], [stem + 'est', `most ${a}`]];
+  }
   if(IRR[a]) return [IRR[a][0].split('|'), IRR[a][1].split('|')];
   if(k === 'lang') return [[`more ${a}`], [`most ${a}`]];
   if(k === 'e') return [[a + 'r'], [a + 'st']];
@@ -137,9 +143,9 @@ function wrong(a, k, which){
     if(k === 'e') out.add(a + er);
     out.add(`${mm} ${a}`);
   }
+  if(ALSO_MORE.includes(a)){ out.delete(`${mm} ${a}`); out.add(`${mm} ${a}${er}`); }
+  if(a === 'dry'){ out.delete('dryer'); out.delete('dryest'); out.add(`${mm} dryer`.replace('dryer', which === 0 ? 'dryier' : 'dryiest')); }
   out.delete(right);
-  // „more quiet“, „dryer“ … sind gebräuchlich – nicht als falsch anbieten
-  if(a === 'quiet' || a === 'dry'){ out.delete(`${mm} ${a}`); out.delete(a + er); out.add((a === 'dry' ? 'driy' : 'quiett') + er); }
   return [...out];
 }
 export const ADJ = RAW.map(([a, k, de, cmp, sup]) => ({ a, k, de, cmp, sup }));
@@ -147,7 +153,9 @@ export const ADJ = RAW.map(([a, k, de, cmp, sup]) => ({ a, k, de, cmp, sup }));
 const pick = l => l[Math.floor(Math.random() * l.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-const lowFirst = s => s.replace(/^(A|An|The|My|Our|Your|This|That|His|Her|Fruit|Autumn|Football|Health|Honey|Maths)\b/, m => m.toLowerCase());
+const lowFirst = s => s.replace(/^(A|An|The|My|Our|Your|This|That|Her|His|Football|Fruit|Health|Honey|Maths|Question|Autumn)\b/, m => m.toLowerCase());
+// nur bei diesen Vergleichen darf „genauso … wie“ stehen (kein nachprüfbares Weltwissen)
+const PERSONAL = /^(My|Our|Her|His|Your|This|Tom|Mrs|The (new|second|first|ending|teacher|hike|book|lake|village|bus|library|kitten|bakery))\b/;
 const isAre = s => /^(The Netherlands|Maths|Physics|The Pacific|The Atlantic|Honey|Your face|This sand|The Thames|Yours)$/i.test(s) ? 'is' : /^(I|you|we|they)$/i.test(s) || / and /.test(s) || /s$/.test(s.split(' ').pop()) && !/(ss|us|is)$/.test(s.split(' ').pop()) ? 'are' : 'is';
 
 export const TASKS = [
@@ -187,7 +195,7 @@ export function adjTask({ kinds, tasks, recent = [] }){
     let task;
     if(t === 'formen') task = { task: t, sentence: `${w.a} (${w.de}) → ___ → the ___`, blanks: [c, s], info };
     if(t === 'vergleich'){
-      if(!w.cmp[1]){ const [sent, ans] = w.cmp[0].split('|'); task = { task: t, sentence: sent.replace('___', `___ (${w.a})`), blanks: [[ans]], info }; }
+      if(!w.cmp[1]){ const [sent, ans] = w.cmp[0].split('|'); task = { task: t, sentence: sent.replace('___', `___ (${w.a})`), blanks: [ans.split('/')], info }; }
       else { const [A, B] = w.cmp; task = { task: t, sentence: `${A} ${isAre(A)} ___ (${w.a}) than ${B}.`, blanks: [c], info }; }
     }
     if(t === 'superlativ') task = { task: t, sentence: w.sup.replace('___', `___ (${w.a})`), blanks: [s], info };
@@ -195,12 +203,13 @@ export function adjTask({ kinds, tasks, recent = [] }){
       if(!w.cmp[1]) continue;
       const [A, B] = w.cmp, be = isAre(A);
       if(['far', 'little', 'much'].includes(w.a)) continue;
-      const v = Math.random() < .5 ? 0 : Math.random() < .5 ? 1 : 2;
+      let v = Math.random() < .5 ? 0 : Math.random() < .5 ? 1 : 2;
+      if(v === 1 && !PERSONAL.test(A)) v = 2;
       if(v === 0){
         const opts = shuffle([`not as ${w.a} as`, `as ${w.a} as`, `${c[0]} than`]);
         task = { task: t, question: `${A} ${be} ${c[0]} than ${B}. → ${B === 'me' ? 'I am' : `${cap(B)} ${isAre(B)}`} ___ ${lowFirst(A)}.`, options: opts, correct: opts.indexOf(`not as ${w.a} as`), info: 'not as … as = weniger … als' };
       } else if(v === 1) task = { task: t, sentence: `${A} ${be} just as ___ (${w.a}) as ${B} – they are the same.`, blanks: [[w.a]], info: 'as + Grundform + as = genauso … wie' };
-      else task = { task: t, sentence: `${A} ${be} not as ___ (${w.a}) as ${B}.`, blanks: [[w.a]], info: 'not as + Grundform + as = nicht so … wie' };
+      else task = { task: t, sentence: `${B === 'me' ? 'I am' : `${cap(B)} ${isAre(B)}`} not as ___ (${w.a}) as ${lowFirst(A)}.`, blanks: [[w.a]], info: 'not as + Grundform + as = nicht so … wie' };
     }
     if(t === 'wahl'){
       const which = Math.random() < .5 ? 0 : 1, right = which ? `the ${s[0]}` : c[0];

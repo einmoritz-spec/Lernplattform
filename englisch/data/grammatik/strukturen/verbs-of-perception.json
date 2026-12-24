@@ -32,6 +32,51 @@
      "to",
      "sang"
     ]
+   },
+   {
+    "title": "In the Garden",
+    "text": "I was lying on the grass when I saw a hedgehog ___ (cross, ganz) the whole lawn. Then I watched it ___ (drink, andauernd) from the cat's bowl for ages. Suddenly I heard our gate ___ (squeak, kurz) and saw my sister ___ (come) in. \"Shh!\" I said, but the hedgehog had already heard her ___ (shout) \"Hello!\"",
+    "blanks": [
+     [
+      "cross"
+     ],
+     [
+      "drinking"
+     ],
+     [
+      "squeak"
+     ],
+     [
+      "come",
+      "coming"
+     ],
+     [
+      "shout",
+      "shouting"
+     ]
+    ]
+   },
+   {
+    "title": "At the Swimming Pool",
+    "text": "From the café I can see my little brother ___ (splash) about in the water. I hear the lifeguard ___ (blow) her whistle once. Then I watch a boy ___ (jump, ganz) off the high board. I can smell chips ___ (fry), and suddenly I feel something wet ___ (touch) my leg: a dog!",
+    "blanks": [
+     [
+      "splashing"
+     ],
+     [
+      "blow"
+     ],
+     [
+      "jump"
+     ],
+     [
+      "frying"
+     ],
+     [
+      "touch",
+      "touching"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -58,6 +103,52 @@
       "getting"
      ]
     ]
+   },
+   {
+    "title": "The Concert",
+    "text": "When we arrived, we could hear the band ___ (tune) their instruments. Then we saw the singer ___ (walk, ganz) onto the stage and heard thousands of people ___ (cheer). During the last song, I felt the floor ___ (vibrate, andauernd) under my feet. I had never heard my favourite song ___ (play, Passiv) live before.",
+    "blanks": [
+     [
+      "tuning"
+     ],
+     [
+      "walk"
+     ],
+     [
+      "cheer",
+      "cheering"
+     ],
+     [
+      "vibrating"
+     ],
+     [
+      "played",
+      "being played"
+     ]
+    ]
+   },
+   {
+    "title": "The Break-in",
+    "text": "A neighbour told the police that she had noticed a van ___ (wait) outside the house for most of the evening. At about eleven she heard a window ___ (break, ganz) and saw two people ___ (climb) over the fence. \"I watched them ___ (load, andauernd) boxes into the van while I was on the phone to you,\" she said. The two were later seen ___ (drive) towards the motorway.",
+    "blanks": [
+     [
+      "waiting"
+     ],
+     [
+      "break"
+     ],
+     [
+      "climb",
+      "climbing"
+     ],
+     [
+      "loading"
+     ],
+     [
+      "to drive",
+      "driving"
+     ]
+    ]
    }
   ],
   "schwer": [
@@ -80,6 +171,95 @@
      [
       "to say",
       "saying"
+     ]
+    ]
+   },
+   {
+    "title": "The Eclipse",
+    "text": "Hundreds of us stood on the hill to see the moon ___ (move) slowly across the sun. We watched the light ___ (fade, andauernd) minute by minute. As darkness fell, we heard the birds ___ (stop, ganz) singing, and I felt the temperature ___ (drop). Some people were heard ___ (gasp). I had often heard the experience ___ (describe, Passiv), but nothing had prepared me for it.",
+    "blanks": [
+     [
+      "moving",
+      "move"
+     ],
+     [
+      "fading"
+     ],
+     [
+      "stop"
+     ],
+     [
+      "drop",
+      "dropping"
+     ],
+     [
+      "to gasp",
+      "gasping"
+     ],
+     [
+      "described",
+      "being described"
+     ]
+    ]
+   },
+   {
+    "title": "Rush Hour",
+    "text": "On the platform, a man was seen ___ (drop) his wallet. A girl who had watched it ___ (fall) tried to catch up with him, but the doors closed. She could hear the guard ___ (blow) his whistle. Just then she saw the man ___ (wave) frantically from inside the train. He was later heard ___ (say) that he had never seen anyone ___ (run) so fast.",
+    "blanks": [
+     [
+      "to drop",
+      "dropping"
+     ],
+     [
+      "fall"
+     ],
+     [
+      "blowing",
+      "blow"
+     ],
+     [
+      "waving"
+     ],
+     [
+      "to say",
+      "saying"
+     ],
+     [
+      "run"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "In the Witness Box",
+    "text": "\"You say you saw the defendant ___ (leave) the gallery,\" said the barrister. \"Did you actually see him ___ (carry) anything?\" The guard hesitated. \"I noticed something ___ (stick out) from under his coat, but I didn't hear any alarm ___ (go off).\" \"And yet you were overheard ___ (tell) a colleague that you had watched the whole theft ___ (happen).\" The guard could feel every eye in the room ___ (turn) on him.",
+    "blanks": [
+     [
+      "leave",
+      "leaving"
+     ],
+     [
+      "carrying",
+      "carry"
+     ],
+     [
+      "sticking out"
+     ],
+     [
+      "go off"
+     ],
+     [
+      "telling",
+      "to tell"
+     ],
+     [
+      "happen",
+      "happening"
+     ],
+     [
+      "turn",
+      "turning"
      ]
     ]
    }
@@ -111,7 +291,8 @@
     {
      "sentence": "Did you hear the phone ___ (ring)?",
      "answers": [
-      "ring"
+      "ring",
+      "ringing"
      ]
     },
     {
@@ -123,7 +304,8 @@
     {
      "sentence": "I felt something ___ (touch) my arm.",
      "answers": [
-      "touch"
+      "touch",
+      "touching"
      ]
     }
    ],
@@ -131,7 +313,8 @@
     {
      "sentence": "They saw the plane ___ (land).",
      "answers": [
-      "land"
+      "land",
+      "landing"
      ]
     },
     {
@@ -144,7 +327,8 @@
     {
      "sentence": "We watched the sun ___ (set).",
      "answers": [
-      "set"
+      "set",
+      "setting"
      ]
     },
     {
@@ -156,13 +340,93 @@
     {
      "sentence": "He heard his name ___ (call).",
      "answers": [
-      "called"
+      "called",
+      "being called"
      ]
     },
     {
      "sentence": "I saw the bus ___ (leave) without me.",
      "answers": [
-      "leave"
+      "leave",
+      "leaving"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I saw a squirrel ___ (jump, ganz) from one roof to the other.",
+     "answers": [
+      "jump"
+     ]
+    },
+    {
+     "sentence": "We watched Dad ___ (toss, ganz) the pancake once and catch it.",
+     "answers": [
+      "toss"
+     ]
+    },
+    {
+     "sentence": "She heard the garden gate ___ (bang, ganz) once.",
+     "answers": [
+      "bang"
+     ]
+    },
+    {
+     "sentence": "Did you see Ali ___ (win) the race?",
+     "answers": [
+      "win",
+      "winning"
+     ]
+    },
+    {
+     "sentence": "I felt a raindrop ___ (land, ganz) on my nose.",
+     "answers": [
+      "land"
+     ]
+    },
+    {
+     "sentence": "We watched the chick ___ (break, ganz) out of its egg.",
+     "answers": [
+      "break"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I saw some ducks ___ (sleep) by the pond.",
+     "answers": [
+      "sleeping"
+     ]
+    },
+    {
+     "sentence": "When I walked past the hall, I heard the choir ___ (practise).",
+     "answers": [
+      "practising"
+     ]
+    },
+    {
+     "sentence": "She noticed her cat ___ (hide) under the bed.",
+     "answers": [
+      "hiding"
+     ]
+    },
+    {
+     "sentence": "We could smell onions ___ (fry).",
+     "answers": [
+      "frying"
+     ]
+    },
+    {
+     "sentence": "Look! Can you see the boys ___ (climb, gerade) that tree?",
+     "answers": [
+      "climbing",
+      "climb"
+     ]
+    },
+    {
+     "sentence": "I could feel my hands ___ (get) colder and colder.",
+     "answers": [
+      "getting"
      ]
     }
    ]
@@ -176,7 +440,7 @@
      ]
     },
     {
-     "sentence": "We could hear the neighbours ___ (argue) for hours.",
+     "sentence": "We could hear the neighbours ___ (argue, andauernd) for hours.",
      "answers": [
       "arguing"
      ]
@@ -249,6 +513,88 @@
       "beat"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I heard the vase ___ (crash, ganz) to the floor.",
+     "answers": [
+      "crash"
+     ]
+    },
+    {
+     "sentence": "We watched the street artist ___ (draw, andauernd) for a while before we moved on.",
+     "answers": [
+      "drawing"
+     ]
+    },
+    {
+     "sentence": "Nobody noticed the toddler ___ (open, ganz) the gate.",
+     "answers": [
+      "open"
+     ]
+    },
+    {
+     "sentence": "Through the wall I could hear someone ___ (snore, andauernd).",
+     "answers": [
+      "snoring"
+     ]
+    },
+    {
+     "sentence": "She watched the bus ___ (disappear, ganz) round the corner.",
+     "answers": [
+      "disappear"
+     ]
+    },
+    {
+     "sentence": "As I was waking up, I heard my parents ___ (whisper, andauernd) in the kitchen.",
+     "answers": [
+      "whispering"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He watched his old school ___ (pull down, Passiv).",
+     "answers": [
+      "being pulled down",
+      "pulled down"
+     ]
+    },
+    {
+     "sentence": "Have you ever heard this song ___ (play, Passiv) on a violin?",
+     "answers": [
+      "played",
+      "being played"
+     ]
+    },
+    {
+     "sentence": "We saw the winner ___ (present, Passiv) with a golden cup.",
+     "answers": [
+      "presented",
+      "being presented"
+     ]
+    },
+    {
+     "sentence": "I heard my flight ___ (announce, Passiv).",
+     "answers": [
+      "announced",
+      "being announced"
+     ]
+    },
+    {
+     "sentence": "She felt herself ___ (lift, Passiv) off her feet by the wind.",
+     "answers": [
+      "lifted",
+      "being lifted"
+     ]
+    },
+    {
+     "sentence": "They watched the new statue ___ (unveil, Passiv).",
+     "answers": [
+      "being unveiled",
+      "unveiled"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -277,13 +623,15 @@
     {
      "sentence": "I have never heard him ___ (complain).",
      "answers": [
-      "complain"
+      "complain",
+      "complaining"
      ]
     },
     {
      "sentence": "We watched the firefighters ___ (put out) the fire.",
      "answers": [
-      "put out"
+      "put out",
+      "putting out"
      ]
     },
     {
@@ -340,18 +688,102 @@
       "going"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "The fox was seen ___ (run) across the school playground.",
+     "answers": [
+      "to run",
+      "running"
+     ]
+    },
+    {
+     "sentence": "The witness was heard ___ (say) that the light had been green.",
+     "answers": [
+      "to say",
+      "saying"
+     ]
+    },
+    {
+     "sentence": "Several people were seen ___ (take) photos through the windows.",
+     "answers": [
+      "taking",
+      "to take"
+     ]
+    },
+    {
+     "sentence": "The lights were seen ___ (go) out just before midnight.",
+     "answers": [
+      "to go",
+      "going"
+     ]
+    },
+    {
+     "sentence": "She was overheard ___ (tell) her colleague that she was leaving.",
+     "answers": [
+      "telling",
+      "to tell"
+     ]
+    },
+    {
+     "sentence": "Nobody was seen ___ (enter) the building after six.",
+     "answers": [
+      "to enter",
+      "entering"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I overheard two strangers ___ (discuss) my favourite book.",
+     "answers": [
+      "discussing",
+      "discuss"
+     ]
+    },
+    {
+     "sentence": "We sat and listened to the waves ___ (break) on the rocks.",
+     "answers": [
+      "breaking",
+      "break"
+     ]
+    },
+    {
+     "sentence": "I've never seen her ___ (lose) her temper.",
+     "answers": [
+      "lose"
+     ]
+    },
+    {
+     "sentence": "Did you hear the announcer ___ (mispronounce) her name?",
+     "answers": [
+      "mispronounce"
+     ]
+    },
+    {
+     "sentence": "I looked out and saw that it ___ (snow) again.",
+     "answers": [
+      "was snowing"
+     ]
+    },
+    {
+     "sentence": "From the way he spoke, I could see that he ___ (be) nervous.",
+     "answers": [
+      "was"
+     ]
+    }
    ]
   ],
   "profi": [
    [
     {
-     "sentence": "I heard her ___ (sing, ganz) the whole song, but I only caught him ___ (sing, Ausschnitt) a few notes.",
+     "sentence": "I saw her ___ (swim, ganz) across the whole lake, but I only saw him ___ (swim, Ausschnitt) for a moment as my train rushed past.",
      "blanks": [
       [
-       "sing"
+       "swim"
       ],
       [
-       "singing"
+       "swimming"
       ]
      ]
     },
@@ -372,7 +804,8 @@
      "sentence": "We could hear the rain ___ (fall) while we watched the clock ___ (tick, andauernd).",
      "blanks": [
       [
-       "falling"
+       "falling",
+       "fall"
       ],
       [
        "ticking"
@@ -403,6 +836,94 @@
       "breaking"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I saw the lorry ___ (skid, ganz) and then heard someone ___ (shout, andauernd) for help over and over again.",
+     "blanks": [
+      [
+       "skid"
+      ],
+      [
+       "shouting"
+      ]
+     ]
+    },
+    {
+     "sentence": "The minister was heard ___ (describe) the plan as \"madness\", although nobody actually saw him ___ (leave) the meeting.",
+     "blanks": [
+      [
+       "to describe",
+       "describing"
+      ],
+      [
+       "leave",
+       "leaving"
+      ]
+     ]
+    },
+    {
+     "sentence": "She stood on the quay, ___ (watch) the ferry ___ (carry) her son further and further away.",
+     "blanks": [
+      [
+       "watching"
+      ],
+      [
+       "carrying",
+       "carry"
+      ]
+     ]
+    },
+    {
+     "sentence": "Having heard the story ___ (tell, Passiv) so many times, I was surprised to see it ___ (act out, Passiv) on stage.",
+     "blanks": [
+      [
+       "told",
+       "being told"
+      ],
+      [
+       "acted out",
+       "being acted out"
+      ]
+     ]
+    },
+    {
+     "sentence": "He pretended not to notice the waiter ___ (spill) soup on his sleeve, but we all heard him ___ (gasp, ganz).",
+     "blanks": [
+      [
+       "spill",
+       "spilling"
+      ],
+      [
+       "gasp"
+      ]
+     ]
+    },
+    {
+     "sentence": "Nobody had ever seen the professor ___ (lose) control, so when she was heard ___ (laugh) uncontrollably, the whole corridor fell silent.",
+     "blanks": [
+      [
+       "lose"
+      ],
+      [
+       "laughing",
+       "to laugh"
+      ]
+     ]
+    },
+    {
+     "sentence": "I couldn't help watching the sparks ___ (rise) from the fire and ___ (vanish) into the dark.",
+     "blanks": [
+      [
+       "rise",
+       "rising"
+      ],
+      [
+       "vanish",
+       "vanishing"
+      ]
+     ]
+    }
    ]
   ]
  },
@@ -429,20 +950,20 @@
      "correctIndex": 1
     },
     {
-     "question": "He was seen ___ the building.",
+     "question": "The officer was heard ___ the crowd to stay back.",
      "options": [
-      "leave",
-      "to leave",
-      "left"
+      "warn",
+      "warned",
+      "to warn"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "I heard the door ___. (kurz, abgeschlossen)",
+     "question": "We saw the old chimney ___ – it took just three seconds.",
      "options": [
-      "slam",
-      "to slam",
-      "slammed"
+      "collapse",
+      "to collapse",
+      "collapsed"
      ],
      "correctIndex": 0
     },
@@ -456,11 +977,11 @@
      "correctIndex": 1
     },
     {
-     "question": "I felt something ___ my leg.",
+     "question": "She could feel a spider ___ slowly up her arm for what seemed like ages.",
      "options": [
-      "to touch",
-      "touch",
-      "touched"
+      "to crawl",
+      "crawling",
+      "crawled"
      ],
      "correctIndex": 1
     }
@@ -506,20 +1027,138 @@
      "correctIndex": 0
     },
     {
-     "question": "I heard my name ___.",
+     "question": "I've hardly ever heard my surname ___ correctly.",
      "options": [
-      "call",
-      "calling",
-      "called"
+      "pronounce",
+      "pronounced",
+      "pronouncing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He was last seen ___ towards the harbour with a blue rucksack.",
+     "options": [
+      "walking",
+      "walk",
+      "walked"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Was bedeutet der Satz?",
+   "items": [
+    {
+     "question": "„I saw her paint the door.“",
+     "options": [
+      "I saw only a moment of her work.",
+      "I saw the door after she had painted it.",
+      "I watched until the job was done."
      ],
      "correctIndex": 2
     },
     {
-     "question": "They were seen ___ the house late at night.",
+     "question": "„I saw her painting the door.“",
+     "options": [
+      "I watched her from start to finish.",
+      "Someone else was painting her door.",
+      "She was in the middle of the job when I saw her."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„I heard him knock.“ – How many times did he knock?",
+     "options": [
+      "Again and again.",
+      "Probably once.",
+      "Not at all."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„I heard him knocking.“ – What did I hear?",
+     "options": [
+      "a series of knocks going on",
+      "one single knock",
+      "someone talking about knocking"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„I saw that he had been crying.“",
+     "options": [
+      "I watched him while he cried.",
+      "He cried because I saw him.",
+      "I could tell from his face afterwards."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„I heard that the band had split up.“",
+     "options": [
+      "I was there when they argued.",
+      "Someone told me the news.",
+      "I listened to their last concert."
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Passiv und Partizip",
+   "items": [
+    {
+     "question": "The climbers were last seen ___ base camp at dawn.",
      "options": [
       "leave",
-      "leaving",
+      "to leave",
       "left"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It was strange to hear my own voice ___ back to me.",
+     "options": [
+      "play",
+      "to play",
+      "played"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The boy was seen ___ a paper plane during the lesson.",
+     "options": [
+      "throw",
+      "throwing",
+      "threw"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Did you watch the new bridge ___ into place?",
+     "options": [
+      "lifting",
+      "to lift",
+      "being lifted"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "She was heard ___ that she would never go back.",
+     "options": [
+      "to say",
+      "say",
+      "said"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Have you ever seen a volcano ___?",
+     "options": [
+      "to erupt",
+      "erupt",
+      "erupted"
      ],
      "correctIndex": 1
     }
@@ -544,10 +1183,11 @@
      ]
     },
     {
-     "sentence": "We heard the baby cried all night.",
-     "wrong": 4,
+     "sentence": "We lay awake and listened to the baby cried all night.",
+     "wrong": 8,
      "answers": [
-      "crying"
+      "crying",
+      "cry"
      ]
     },
     {
@@ -570,17 +1210,21 @@
      ]
     },
     {
-     "sentence": "Did you hear the door slammed?",
+     "sentence": "Did you hear the phone rang?",
      "wrong": 5,
      "answers": [
-      "slam"
+      "ring",
+      "ringing"
      ]
     },
     {
-     "sentence": "She noticed a man stood at the corner.",
-     "wrong": 4,
+     "sentence": "I could smell something to burn.",
+     "wrong": [
+      4,
+      5
+     ],
      "answers": [
-      "standing"
+      "burning"
      ]
     }
    ]
@@ -591,30 +1235,340 @@
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
-     "left": "I heard the door",
-     "right": "slam in the middle of the night."
+     "left": "We watched the magician",
+     "right": "pull a rabbit out of his hat."
     },
     {
-     "left": "We could hear the rain",
-     "right": "falling all afternoon."
+     "left": "We lay in our tent and listened to the owls",
+     "right": "hooting in the trees."
     },
     {
-     "left": "He was seen",
-     "right": "to leave the bank at 3 pm."
+     "left": "The goalkeeper was seen",
+     "right": "to argue with the referee."
     },
     {
-     "left": "I watched the sun",
-     "right": "set over the sea."
+     "left": "From the bridge we saw a swan",
+     "right": "building its nest on the bank."
     },
     {
-     "left": "She felt somebody",
-     "right": "touch her shoulder."
+     "left": "Suddenly I felt the chair",
+     "right": "break under me."
     },
     {
      "left": "Can you smell something",
      "right": "burning in the kitchen?"
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wer nimmt was wahr?",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "We heard somebody playing the trumpet.",
+    "I felt something crawl across my neck.",
+    "Did you see the goalkeeper drop the ball?",
+    "She noticed two strangers looking at her house.",
+    "I have never heard him say sorry."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Im Passiv",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The suspect was seen to climb over the wall.",
+    "He was heard shouting at the top of his voice.",
+    "We saw our old school being pulled down.",
+    "The children were heard to laugh behind the door.",
+    "She was seen leaving the house with a large suitcase."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Sätze verbinden und ins Passiv setzen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Ein Satz: He crossed the road. I saw it all.",
+     "answers": [
+      "I saw him cross the road."
+     ]
+    },
+    {
+     "task": "Ein Satz: She was practising the flute. I heard.",
+     "answers": [
+      "I heard her practising the flute."
+     ]
+    },
+    {
+     "task": "Ein Satz: Tom was sleeping in class. We noticed.",
+     "answers": [
+      "We noticed Tom sleeping in class.",
+      "We noticed Tom was sleeping in class.",
+      "We noticed that Tom was sleeping in class."
+     ]
+    },
+    {
+     "task": "Ins Passiv: Someone saw him enter the cellar.",
+     "answers": [
+      "He was seen to enter the cellar.",
+      "He was seen entering the cellar."
+     ]
+    },
+    {
+     "task": "Ins Passiv: They heard her cry for help.",
+     "answers": [
+      "She was heard to cry for help.",
+      "She was heard crying for help."
+     ]
+    },
+    {
+     "task": "Aktiv mit Someone: The man was seen to hide a bag.",
+     "answers": [
+      "Someone saw the man hide a bag.",
+      "Someone saw the man hiding a bag."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I heard her to laugh.",
+     "answers": [
+      "I heard her laugh.",
+      "I heard her laughing."
+     ]
+    },
+    {
+     "task": "We saw the dog that it ran into the lake.",
+     "answers": [
+      "We saw the dog run into the lake.",
+      "We saw the dog running into the lake."
+     ]
+    },
+    {
+     "task": "He was seen run away.",
+     "answers": [
+      "He was seen to run away.",
+      "He was seen running away."
+     ]
+    },
+    {
+     "task": "Did you notice him to leave?",
+     "answers": [
+      "Did you notice him leave?",
+      "Did you notice him leaving?"
+     ]
+    },
+    {
+     "task": "I felt my heart to beat faster.",
+     "answers": [
+      "I felt my heart beat faster.",
+      "I felt my heart beating faster."
+     ]
+    },
+    {
+     "task": "She watched the boys played football.",
+     "answers": [
+      "She watched the boys play football.",
+      "She watched the boys playing football."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Gesehen, gehört, gespürt",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Ich sah ihn aus dem Haus gehen.",
+     "answers": [
+      "I saw him leave the house.",
+      "I saw him leaving the house.",
+      "I saw him go out of the house.",
+      "I saw him going out of the house."
+     ]
+    },
+    {
+     "task": "Wir hörten die Kinder im Garten lachen.",
+     "answers": [
+      "We heard the children laughing in the garden.",
+      "We heard the children laugh in the garden.",
+      "We could hear the children laughing in the garden."
+     ]
+    },
+    {
+     "task": "Hast du gesehen, wie der Unfall passiert ist?",
+     "answers": [
+      "Did you see the accident happen?",
+      "Have you seen the accident happen?"
+     ]
+    },
+    {
+     "task": "Ich spürte, wie etwas mein Bein berührte.",
+     "answers": [
+      "I felt something touch my leg.",
+      "I felt something touching my leg."
+     ]
+    },
+    {
+     "task": "Sie wurde gesehen, als sie das Museum verließ.",
+     "answers": [
+      "She was seen leaving the museum.",
+      "She was seen to leave the museum."
+     ]
+    },
+    {
+     "task": "Riechst du, dass etwas anbrennt?",
+     "answers": [
+      "Can you smell something burning?",
+      "Do you smell something burning?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Grundform oder -ing?",
+   "instruction": "Welche Form passt zur Situation? Ordne zu.",
+   "categories": [
+    "Grundform (ganz oder kurz)",
+    "-ing (Ausschnitt oder andauernd)"
+   ],
+   "items": [
+    {
+     "text": "A door slams once.",
+     "cat": 0
+    },
+    {
+     "text": "A balloon pops.",
+     "cat": 0
+    },
+    {
+     "text": "You watch a whole penalty, from run-up to goal.",
+     "cat": 0
+    },
+    {
+     "text": "A friend dives in and you watch her reach the other side.",
+     "cat": 0
+    },
+    {
+     "text": "A neighbour's dog barks all night.",
+     "cat": 1
+    },
+    {
+     "text": "You walk past a window while someone is ironing.",
+     "cat": 1
+    },
+    {
+     "text": "Rain drums on the roof for hours.",
+     "cat": 1
+    },
+    {
+     "text": "From the bus you glimpse a man mowing his lawn.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Noch mehr Stolperfallen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I watched the balloon to float away.",
+     "wrong": [
+      4,
+      5
+     ],
+     "answers": [
+      "float",
+      "floating"
+     ]
+    },
+    {
+     "sentence": "Can you hear the wolves howled?",
+     "wrong": 5,
+     "answers": [
+      "howling",
+      "howl"
+     ]
+    },
+    {
+     "sentence": "The burglar was seen climb through a window.",
+     "wrong": 4,
+     "answers": [
+      "to climb",
+      "climbing"
+     ]
+    },
+    {
+     "sentence": "I've never seen my grandma to dance before.",
+     "wrong": [
+      5,
+      6
+     ],
+     "answers": [
+      "dance"
+     ]
+    },
+    {
+     "sentence": "We heard somebody sang in the stairwell.",
+     "wrong": 3,
+     "answers": [
+      "singing",
+      "sing"
+     ]
+    },
+    {
+     "sentence": "She felt the boat to rock under her feet.",
+     "wrong": [
+      4,
+      5
+     ],
+     "answers": [
+      "rock",
+      "rocking"
+     ]
+    }
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Von Anfang bis Ende",
+   "Mittendrin: die -ing-Form"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Ganz oder mittendrin?",
+   "Passiv-Sinn: hören, wie etwas getan wird"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Jemand wurde gesehen …",
+   "overhear, listen to und see that"
+  ],
+  "profi": [
+   "",
+   "Zwei Formen in einem Satz"
+  ]
+ }
 }

@@ -1289,7 +1289,7 @@ body.home .tabs{visibility:hidden}
 /* Aufgabenformate auf allen Bildschirmen: eine Zeile mit dem aktiven Format, Pfeil klappt alle untereinander auf */
 .fmt-bar{display:flex;flex-wrap:nowrap;margin:0 0 14px;border-radius:12px}
 .fmt,.fmt.learn,.fmt-bar.many .fmt{display:none;flex:1 1 auto;min-width:0;padding:9px 12px;gap:10px;box-shadow:none;background:#fff}
-.fmt.active,.fmt-bar.many .fmt.active{display:flex}
+.fmt.active,.fmt-bar .fmt.active{display:flex}
 .fmt.active::after,.fmt-p{display:none}
 .fmt-t{flex-direction:row;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden;font-size:15px}
 .fmt-t small{margin:0;font-size:12px}

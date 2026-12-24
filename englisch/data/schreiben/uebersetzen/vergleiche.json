@@ -13,7 +13,9 @@
       "My brother is taller than me",
       "my brother is taller than i am",
       "my brother is bigger than me",
-      "my brother is bigger than i am"
+      "my brother is bigger than i am",
+      "My brother is taller than I",
+      "My brother is bigger than I"
      ]
     },
     {
@@ -29,7 +31,12 @@
       "That is the best restaurant in the city",
       "this is the best restaurant in the city",
       "this is the best restaurant in town",
-      "that is the best restaurant in town"
+      "that is the best restaurant in town",
+      "This is the best restaurant in the town",
+      "That is the best restaurant in the town",
+      "It is the best restaurant in the city",
+      "It is the best restaurant in town",
+      "It is the best restaurant in the town"
      ]
     },
     {
@@ -39,7 +46,13 @@
       "it is colder today than yesterday",
       "today it is colder than yesterday",
       "it is colder today than it was yesterday",
-      "today is colder than yesterday was"
+      "today is colder than yesterday was",
+      "It's colder today than yesterday",
+      "It's colder today than it was yesterday",
+      "Today is colder than it was yesterday",
+      "Today it is colder than it was yesterday",
+      "Today it's colder than yesterday",
+      "Today it's colder than it was yesterday"
      ]
     }
    ]
@@ -50,7 +63,8 @@
     {
      "task": "Ein Elefant ist schwerer als ein Pferd.",
      "answers": [
-      "An elephant is heavier than a horse"
+      "An elephant is heavier than a horse",
+      "An elephant weighs more than a horse"
      ]
     },
     {
@@ -63,7 +77,9 @@
     {
      "task": "Die Giraffe ist das größte Tier im Zoo.",
      "answers": [
-      "The giraffe is the tallest animal in the zoo"
+      "The giraffe is the tallest animal in the zoo",
+      "The giraffe is the biggest animal in the zoo",
+      "The giraffe is the largest animal in the zoo"
      ]
     },
     {
@@ -71,7 +87,22 @@
      "answers": [
       "My dog isn't as fast as yours",
       "My dog is not as fast as yours",
-      "My dog isn't as quick as yours"
+      "My dog isn't as quick as yours",
+      "My dog isn't as fast as your dog",
+      "My dog isn't as quick as your dog",
+      "My dog isn't so fast as yours",
+      "My dog isn't so fast as your dog",
+      "My dog isn't so quick as yours",
+      "My dog isn't so quick as your dog",
+      "My dog is not as fast as your dog",
+      "My dog is not as quick as yours",
+      "My dog is not as quick as your dog",
+      "My dog is not so fast as yours",
+      "My dog is not so fast as your dog",
+      "My dog is not so quick as yours",
+      "My dog is not so quick as your dog",
+      "My dog is slower than yours",
+      "My dog is slower than your dog"
      ]
     },
     {
@@ -79,7 +110,12 @@
      "answers": [
       "Winter is the coldest season",
       "Winter is the coldest season of the year",
-      "The winter is the coldest season"
+      "The winter is the coldest season",
+      "Winter is the coldest time",
+      "Winter is the coldest time of the year",
+      "The winter is the coldest season of the year",
+      "The winter is the coldest time",
+      "The winter is the coldest time of the year"
      ]
     }
    ]
@@ -91,7 +127,16 @@
      "task": "Ich finde Englisch einfacher als Französisch.",
      "answers": [
       "I think English is easier than French",
-      "I find English easier than French"
+      "I find English easier than French",
+      "I think English easier than French",
+      "I find English is easier than French",
+      "I believe English easier than French",
+      "I believe English is easier than French",
+      "I think that English is easier than French",
+      "I think that English is simpler than French",
+      "I think English is simpler than French",
+      "In my opinion English is easier than French",
+      "In my opinion English is simpler than French"
      ]
     },
     {
@@ -99,7 +144,9 @@
      "answers": [
       "That was the funniest film of the year",
       "It was the funniest film of the year",
-      "That was the funniest movie of the year"
+      "That was the funniest movie of the year",
+      "That was the funniest film this year",
+      "It was the funniest film this year"
      ]
     },
     {
@@ -114,7 +161,22 @@
       "This is the most expensive phone in the shop",
       "That is the most expensive phone in the shop",
       "This is the most expensive mobile in the shop",
-      "That's the most expensive phone in the shop"
+      "That's the most expensive phone in the shop",
+      "This is the most expensive phone in the store",
+      "This is the most expensive mobile in the store",
+      "This is the most expensive smartphone in the shop",
+      "This is the most expensive smartphone in the store",
+      "That is the most expensive phone in the store",
+      "That is the most expensive mobile in the shop",
+      "That is the most expensive mobile in the store",
+      "That is the most expensive smartphone in the shop",
+      "That is the most expensive smartphone in the store",
+      "It is the most expensive phone in the shop",
+      "It is the most expensive phone in the store",
+      "It is the most expensive mobile in the shop",
+      "It is the most expensive mobile in the store",
+      "It is the most expensive smartphone in the shop",
+      "It is the most expensive smartphone in the store"
      ]
     },
     {
@@ -123,7 +185,174 @@
       "The more I practise, the better I get",
       "The more I practice, the better I get",
       "The more I practise, the better I become",
-      "The more I practice, the better I become"
+      "The more I practice, the better I become",
+      "The more I practise, the better I am",
+      "The more I practice, the better I am"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Schule und Freizeit",
+   "items": [
+    {
+     "task": "Mathe ist schwieriger als Kunst.",
+     "answers": [
+      "Maths is more difficult than art",
+      "Maths is harder than art",
+      "Math is more difficult than art",
+      "Math is harder than art"
+     ]
+    },
+    {
+     "task": "Meine Tasche ist schwerer als deine.",
+     "answers": [
+      "My bag is heavier than yours",
+      "My bag is heavier than your bag"
+     ]
+    },
+    {
+     "task": "Sie ist die beste Schülerin in unserer Klasse.",
+     "answers": [
+      "She is the best student in our class",
+      "She is the best pupil in our class"
+     ]
+    },
+    {
+     "task": "Heute war schlechter als gestern.",
+     "answers": [
+      "Today was worse than yesterday",
+      "Today was worse than yesterday was"
+     ]
+    },
+    {
+     "task": "Er läuft schneller als sein Bruder.",
+     "answers": [
+      "He runs faster than his brother",
+      "He runs more quickly than his brother",
+      "He runs quicker than his brother",
+      "He is running faster than his brother",
+      "He is running more quickly than his brother",
+      "He is running quicker than his brother"
+     ]
+    },
+    {
+     "task": "Dieser Test war genauso leicht wie der letzte.",
+     "answers": [
+      "This test was just as easy as the last one",
+      "This test was just as easy as the last test",
+      "This test was as easy as the last one",
+      "This test was as easy as the last test"
+     ]
+    },
+    {
+     "task": "Das ist die langweiligste Sendung im Fernsehen.",
+     "answers": [
+      "This is the most boring programme on TV",
+      "This is the most boring programme on television",
+      "This is the most boring show on TV",
+      "This is the most boring show on television",
+      "This is the most boring program on TV",
+      "This is the most boring program on television",
+      "That is the most boring programme on TV",
+      "That is the most boring programme on television",
+      "That is the most boring show on TV",
+      "That is the most boring show on television",
+      "That is the most boring program on TV",
+      "That is the most boring program on television",
+      "It is the most boring programme on TV",
+      "It is the most boring programme on television",
+      "It is the most boring show on TV",
+      "It is the most boring show on television",
+      "It is the most boring program on TV",
+      "It is the most boring program on television"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Städte, Wetter, Rekorde",
+   "items": [
+    {
+     "task": "Der Nil ist länger als der Rhein.",
+     "answers": [
+      "The Nile is longer than the Rhine",
+      "The Nile is longer than the River Rhine",
+      "The River Nile is longer than the Rhine",
+      "The River Nile is longer than the River Rhine"
+     ]
+    },
+    {
+     "task": "Unser Haus ist weiter vom Bahnhof entfernt als eures.",
+     "answers": [
+      "Our house is further from the station than yours",
+      "Our house is further from the station than your house",
+      "Our house is further away from the station than yours",
+      "Our house is further away from the station than your house",
+      "Our house is farther from the station than yours",
+      "Our house is farther from the station than your house",
+      "Our house is farther away from the station than yours",
+      "Our house is farther away from the station than your house",
+      "Our house is further from the railway station than yours",
+      "Our house is further from the railway station than your house",
+      "Our house is further from the train station than yours",
+      "Our house is further from the train station than your house",
+      "Our house is further away from the railway station than yours",
+      "Our house is further away from the railway station than your house",
+      "Our house is further away from the train station than yours",
+      "Our house is further away from the train station than your house",
+      "Our house is farther from the railway station than yours",
+      "Our house is farther from the railway station than your house",
+      "Our house is farther from the train station than yours",
+      "Our house is farther from the train station than your house",
+      "Our house is farther away from the railway station than yours",
+      "Our house is farther away from the railway station than your house",
+      "Our house is farther away from the train station than yours",
+      "Our house is farther away from the train station than your house"
+     ]
+    },
+    {
+     "task": "August ist oft der wärmste Monat.",
+     "answers": [
+      "August is often the warmest month",
+      "August is often the hottest month"
+     ]
+    },
+    {
+     "task": "Züge sind weniger gefährlich als Autos.",
+     "answers": [
+      "Trains are less dangerous than cars"
+     ]
+    },
+    {
+     "task": "Es wird immer kälter.",
+     "answers": [
+      "It is getting colder and colder",
+      "It's getting colder and colder",
+      "It is becoming colder and colder",
+      "It's becoming colder and colder"
+     ]
+    },
+    {
+     "task": "Mount Everest ist der höchste Berg der Welt.",
+     "answers": [
+      "Mount Everest is the highest mountain in the world",
+      "Mount Everest is the tallest mountain in the world",
+      "Mt Everest is the highest mountain in the world",
+      "Mt Everest is the tallest mountain in the world"
+     ]
+    },
+    {
+     "task": "Je früher wir losfahren, desto besser.",
+     "answers": [
+      "The earlier we leave, the better",
+      "The earlier we set off, the better",
+      "The earlier we set out, the better",
+      "The earlier we start, the better",
+      "The sooner we leave, the better",
+      "The sooner we set off, the better",
+      "The sooner we set out, the better",
+      "The sooner we start, the better"
      ]
     }
    ]

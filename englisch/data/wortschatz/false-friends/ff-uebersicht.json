@@ -13,7 +13,8 @@
       "gift"
      ],
      [
-      "kind"
+      "kind",
+      "nice"
      ],
      [
       "become"
@@ -26,12 +27,68 @@
      "poison",
      "get"
     ]
+   },
+   {
+    "title": "At the School Fair",
+    "text": "Our class sold cakes at the school fair. My dad is a ___ (Koch), so he helped us. A woman bought ten muffins as a ___ (Geschenk) for her neighbours. She was very ___ (nett) and gave us some extra money. We want to ___ (spenden) all of it to the animal shelter.",
+    "blanks": [
+     [
+      "chef",
+      "cook"
+     ],
+     [
+      "present",
+      "gift"
+     ],
+     [
+      "kind",
+      "nice"
+     ],
+     [
+      "donate"
+     ]
+    ],
+    "words": [
+     "chef",
+     "present",
+     "kind",
+     "donate",
+     "spend",
+     "boss"
+    ]
+   },
+   {
+    "title": "A Walk in the Morning",
+    "text": "This morning there was a lot of ___ (Nebel) in the park. My dog ran behind a big ___ (Fels) and started to bark. Was there a ___ (Ratte)? No, it was only an old ___ (Rock, Kleidungsstück) that somebody had lost!",
+    "blanks": [
+     [
+      "mist",
+      "fog"
+     ],
+     [
+      "rock"
+     ],
+     [
+      "rat"
+     ],
+     [
+      "skirt"
+     ]
+    ],
+    "words": [
+     "rat",
+     "skirt",
+     "rock",
+     "mist",
+     "rubbish",
+     "roof"
+    ]
    }
   ],
   "mittel": [
    {
     "title": "My Weekend Plans",
-    "text": "This weekend, I want to ___ (verbringen) some time with my friends. Last time, we waited for the bus for an hour, but we ___ (schließlich) got to the cinema. The ___ (tatsächlich) plan for Saturday depends on the weather.",
+    "text": "This weekend, I want to ___ (verbringen) some time with my friends. Last time, we waited for the bus for an hour, but we ___ (schließlich, Wort mit e) got to the cinema. The ___ (tatsächlich) plan for Saturday depends on the weather.",
     "blanks": [
      [
       "spend"
@@ -40,6 +97,59 @@
       "eventually"
      ],
      [
+      "actual",
+      "real"
+     ]
+    ]
+   },
+   {
+    "title": "The New Neighbour",
+    "text": "Our new neighbour is a very ___ (sympathisch) woman. She used to be the ___ (Chef) of a small company, but now she wants to ___ (werden) a painter. Some of her ___ (Kunst) is already hanging in a café. ___ (Eventuell) she will give me painting lessons.",
+    "blanks": [
+     [
+      "nice",
+      "likeable",
+      "likable",
+      "friendly",
+      "pleasant"
+     ],
+     [
+      "boss",
+      "manager",
+      "head"
+     ],
+     [
+      "become",
+      "be"
+     ],
+     [
+      "art"
+     ],
+     [
+      "Perhaps",
+      "Maybe",
+      "Possibly"
+     ]
+    ]
+   },
+   {
+    "title": "A Birthday Surprise",
+    "text": "I ___ (bekam) a strange parcel on my birthday. There was no name on it, ___ (also) I didn't know who had sent it. Inside there was a piece of soft ___ (Stoff) and a note: 'The ___ (tatsächlich) present is in the garden.' And there it was: a new bike!",
+    "blanks": [
+     [
+      "got",
+      "received"
+     ],
+     [
+      "so"
+     ],
+     [
+      "fabric",
+      "material",
+      "cloth"
+     ],
+     [
+      "real",
       "actual"
      ]
     ]
@@ -51,16 +161,122 @@
     "text": "The ___ (verärgert) customer complained to the ___ (Koch) about his meal. He said he wanted a more ___ (vernünftig) menu with fewer strange ___ (Arten) of food.",
     "blanks": [
      [
-      "irritated"
+      "irritated",
+      "annoyed",
+      "angry",
+      "cross"
      ],
      [
-      "chef"
+      "chef",
+      "cook"
      ],
      [
-      "sensible"
+      "sensible",
+      "reasonable"
      ],
      [
-      "kinds"
+      "kinds",
+      "types",
+      "sorts"
+     ]
+    ]
+   },
+   {
+    "title": "Science Day",
+    "text": "For our science project we visited a ___ (Fabrik) that makes medicine. Our guide explained that the ___ (Gift) of some snakes may ___ (schließlich) lead to new drugs. Of course, the workers have to be ___ (vernünftig) and wear gloves. At the end, we asked about her ___ (aktuell) research, and she ___ (verbrachte) another half an hour answering our questions.",
+    "blanks": [
+     [
+      "factory"
+     ],
+     [
+      "venom",
+      "poison"
+     ],
+     [
+      "eventually",
+      "ultimately",
+      "one day"
+     ],
+     [
+      "sensible",
+      "careful"
+     ],
+     [
+      "current",
+      "latest"
+     ],
+     [
+      "spent"
+     ]
+    ]
+   },
+   {
+    "title": "The Lost Wallet",
+    "text": "A boy found a wallet on a ___ (Fels) near the beach. He was ___ (mutig) enough to ask a stranger for ___ (Rat). The man looked ___ (verärgert) at first, but he was ___ (eigentlich) very ___ (mitfühlend) and drove the boy to the police station.",
+    "blanks": [
+     [
+      "rock"
+     ],
+     [
+      "brave",
+      "courageous"
+     ],
+     [
+      "advice"
+     ],
+     [
+      "irritated",
+      "annoyed",
+      "angry",
+      "cross"
+     ],
+     [
+      "actually",
+      "in fact"
+     ],
+     [
+      "sympathetic",
+      "understanding",
+      "compassionate",
+      "kind"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A Letter of Complaint",
+    "text": "Dear Sir or Madam, I am writing about our dinner at your restaurant last Friday. I was extremely ___ (verärgert) because your ___ (Koch) had forgotten that my son cannot eat nuts. The waiter was not very ___ (mitfühlend), and your ___ (Chef) never came to our table. In the end, we did not even ___ (bekommen) an apology. ___ (Eventuell) you could check your ___ (aktuell) menu and mark all the dishes that contain nuts.",
+    "blanks": [
+     [
+      "irritated",
+      "annoyed",
+      "angry",
+      "upset",
+      "cross"
+     ],
+     [
+      "chef",
+      "cook"
+     ],
+     [
+      "sympathetic",
+      "understanding"
+     ],
+     [
+      "manager",
+      "boss"
+     ],
+     [
+      "get",
+      "receive"
+     ],
+     [
+      "Perhaps",
+      "Maybe"
+     ],
+     [
+      "current"
      ]
     ]
    }
@@ -72,7 +288,8 @@
     {
      "sentence": "I want to ___ (werden) a doctor one day.",
      "answers": [
-      "become"
+      "become",
+      "be"
      ]
     },
     {
@@ -86,13 +303,15 @@
      "sentence": "My mum is very ___ (nett) to everyone.",
      "answers": [
       "kind",
-      "nice"
+      "nice",
+      "friendly"
      ]
     },
     {
      "sentence": "She is very ___ (mutig) — she isn't scared of anything.",
      "answers": [
-      "brave"
+      "brave",
+      "courageous"
      ]
     },
     {
@@ -111,43 +330,126 @@
    ],
    [
     {
-     "sentence": "He gave her a beautiful ___ (Geschenk).",
+     "sentence": "Which ___ (Rock, Kleidungsstück) do you want to wear today?",
      "answers": [
-      "gift",
-      "present"
+      "skirt"
      ]
     },
     {
-     "sentence": "She is very ___ (nett) to strangers.",
+     "sentence": "Every ___ (Kind) in our class has a locker.",
      "answers": [
-      "kind",
-      "nice"
+      "child"
      ]
     },
     {
      "sentence": "The children were very ___ (brav) today.",
      "answers": [
       "well-behaved",
-      "good"
+      "good",
+      "well behaved"
      ]
     },
     {
-     "sentence": "Be careful, that plant contains ___ (Gift).",
+     "sentence": "Wait here, I'll be back very ___ (bald).",
      "answers": [
-      "poison"
+      "soon"
      ]
     },
     {
-     "sentence": "The dog was very ___ (brav) at the vet.",
+     "sentence": "There's a big poster on the ___ (Wand) in my room.",
      "answers": [
-      "well-behaved",
-      "good"
+      "wall"
      ]
     },
     {
-     "sentence": "She wants to ___ (werden) a doctor.",
+     "sentence": "Please switch on the lamp. It isn't ___ (hell) enough in here.",
      "answers": [
-      "become"
+      "light",
+      "bright"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We ___ (bekommen) a lot of homework on Mondays.",
+     "answers": [
+      "get",
+      "have",
+      "receive"
+     ]
+    },
+    {
+     "sentence": "Our school canteen has a new ___ (Koch).",
+     "answers": [
+      "cook",
+      "chef"
+     ]
+    },
+    {
+     "sentence": "My favourite subject at school is ___ (Kunst).",
+     "answers": [
+      "art"
+     ]
+    },
+    {
+     "sentence": "It was very ___ (nett) of you to carry my bag.",
+     "answers": [
+      "kind",
+      "nice"
+     ]
+    },
+    {
+     "sentence": "When I'm older, I want to ___ (werden) a firefighter.",
+     "answers": [
+      "become",
+      "be"
+     ]
+    },
+    {
+     "sentence": "We always ___ (verbringen) the summer holidays with Grandma.",
+     "answers": [
+      "spend"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Help! There is a ___ (Ratte) in our garden shed!",
+     "answers": [
+      "rat"
+     ]
+    },
+    {
+     "sentence": "Dad can give you some good ___ (Rat) about bikes.",
+     "answers": [
+      "advice"
+     ]
+    },
+    {
+     "sentence": "The weather was really ___ (schlecht), so we stayed inside.",
+     "answers": [
+      "bad",
+      "poor"
+     ]
+    },
+    {
+     "sentence": "I like cats, and I ___ (auch) like dogs.",
+     "answers": [
+      "also"
+     ]
+    },
+    {
+     "sentence": "Grandpa gave me a small ___ (Geschenk) at Easter.",
+     "answers": [
+      "present",
+      "gift"
+     ]
+    },
+    {
+     "sentence": "Hurry up! The film will start ___ (bald).",
+     "answers": [
+      "soon",
+      "shortly"
      ]
     }
    ]
@@ -165,7 +467,8 @@
      "sentence": "What is the ___ (tatsächlich) reason for the delay?",
      "answers": [
       "actual",
-      "real"
+      "real",
+      "true"
      ]
     },
     {
@@ -179,83 +482,143 @@
      "answers": [
       "eventually",
       "finally",
-      "in the end"
+      "in the end",
+      "at last"
      ]
     },
     {
      "sentence": "It was very ___ (mutig) of you to try that.",
      "answers": [
-      "brave"
+      "brave",
+      "courageous"
      ]
     }
    ],
    [
     {
-     "sentence": "The ___ (Koch) of the restaurant prepared a special dish.",
+     "sentence": "Mum asked her ___ (Chef) for a day off.",
      "answers": [
-      "chef",
-      "cook"
+      "boss",
+      "manager"
      ]
     },
     {
      "sentence": "This is the ___ (aktuelle) situation.",
      "answers": [
-      "current"
+      "current",
+      "present"
      ]
     },
     {
-     "sentence": "She wore a lovely blue ___ (Rock, Kleidungsstück).",
+     "sentence": "I'd love to ___ (bekommen) a dog for my birthday.",
      "answers": [
-      "skirt"
+      "get",
+      "have",
+      "receive"
      ]
     },
     {
-     "sentence": "We ___ (schließlich) found the right address.",
+     "sentence": "The shop sells wool, silk and other ___ (Stoffe).",
      "answers": [
-      "eventually",
-      "finally",
-      "in the end"
+      "fabrics",
+      "materials",
+      "textiles"
      ]
     },
     {
-     "sentence": "It was ___ (mutig) of you to tell the truth.",
+     "sentence": "Her dad works in a car ___ (Fabrik).",
      "answers": [
-      "brave"
+      "factory",
+      "plant"
      ]
     }
    ],
    [
     {
-     "sentence": "The ___ (Koch) prepared a delicious three-course meal.",
+     "sentence": "In the story, a good ___ (Fee) gives the girl three wishes.",
      "answers": [
-      "chef",
-      "cook"
+      "fairy"
      ]
     },
     {
-     "sentence": "What's the ___ (aktuelle) situation with the project?",
+     "sentence": "Do you ___ (spenden) any money to animal charities?",
      "answers": [
-      "current"
+      "donate",
+      "give"
      ]
     },
     {
-     "sentence": "She bought a red ___ (Rock).",
+     "sentence": "The magician tapped his hat with his ___ (Zauberstab).",
      "answers": [
-      "skirt"
+      "wand",
+      "magic wand"
      ]
     },
     {
-     "sentence": "After hours of searching, we ___ (schließlich) found it.",
+     "sentence": "There was thick ___ (Nebel) over the fields this morning.",
+     "answers": [
+      "mist",
+      "fog"
+     ]
+    },
+    {
+     "sentence": "The sports club charges a small ___ (Gebühr) every month.",
+     "answers": [
+      "fee",
+      "charge"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Which ___ (Art) of music do you like best?",
+     "answers": [
+      "kind",
+      "type",
+      "sort"
+     ]
+    },
+    {
+     "sentence": "I'm really tired, ___ (also) I'm going to bed.",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "The match was boring at first, but ___ (schließlich) it got exciting.",
      "answers": [
       "eventually",
       "finally",
-      "in the end"
+      "in the end",
+      "at last"
      ]
     },
     {
-     "sentence": "He was very ___ (mutig) to jump into the cold water.",
+     "sentence": "There's no soap left in the ___ (Bad).",
      "answers": [
-      "brave"
+      "bathroom"
+     ]
+    },
+    {
+     "sentence": "My uncle is almost ___ (kahl), so he often wears a cap.",
+     "answers": [
+      "bald"
+     ]
+    },
+    {
+     "sentence": "The climbers had their lunch on a large ___ (Fels).",
+     "answers": [
+      "rock"
+     ]
+    },
+    {
+     "sentence": "Our new neighbour seems really ___ (sympathisch).",
+     "answers": [
+      "nice",
+      "likeable",
+      "likable",
+      "friendly",
+      "pleasant"
      ]
     }
    ]
@@ -271,7 +634,8 @@
     {
      "sentence": "Please don't ___ (ausgeben) all your money on sweets.",
      "answers": [
-      "spend"
+      "spend",
+      "waste"
      ]
     },
     {
@@ -279,7 +643,8 @@
      "answers": [
       "irritated",
       "annoyed",
-      "angry"
+      "angry",
+      "cross"
      ]
     },
     {
@@ -289,9 +654,11 @@
      ]
     },
     {
-     "sentence": "The doctor gave her some good ___ (Rat).",
+     "sentence": "___ (Eventuell) we could meet on Sunday, but I'm not sure yet.",
      "answers": [
-      "advice"
+      "Perhaps",
+      "Maybe",
+      "Possibly"
      ]
     },
     {
@@ -301,51 +668,151 @@
      ]
     },
     {
-     "sentence": "He felt ___ (verärgert) by the constant noise.",
+     "sentence": "My little brother is really ___ (sensibel): one harsh word and he cries.",
      "answers": [
-      "irritated",
-      "annoyed",
-      "angry"
+      "sensitive"
      ]
     }
    ],
    [
     {
-     "sentence": "The gallery displayed some modern ___ (Kunst).",
+     "sentence": "Nobody expected it, but the ___ (tatsächlich) number of visitors was much higher.",
      "answers": [
-      "art"
+      "actual",
+      "real",
+      "true"
      ]
     },
     {
-     "sentence": "This berry contains a deadly ___ (Gift).",
+     "sentence": "It would be ___ (vernünftig) to take a coat with you.",
      "answers": [
+      "sensible",
+      "wise",
+      "reasonable",
+      "a good idea"
+     ]
+    },
+    {
+     "sentence": "Our history teacher had a ___ (genial) idea for the project.",
+     "answers": [
+      "brilliant",
+      "great",
+      "ingenious",
+      "clever"
+     ]
+    },
+    {
+     "sentence": "She was very ___ (mitfühlend) when I told her about my problem.",
+     "answers": [
+      "sympathetic",
+      "compassionate",
+      "understanding"
+     ]
+    },
+    {
+     "sentence": "Our whole class is going to ___ (spenden) the money to a children's hospital.",
+     "answers": [
+      "donate",
+      "give"
+     ]
+    },
+    {
+     "sentence": "The snake's bite injects ___ (Gift) into its prey.",
+     "answers": [
+      "venom",
+      "poison"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Scientists hope that the new drug will ___ (schließlich) help millions of people.",
+     "answers": [
+      "eventually",
+      "ultimately",
+      "finally",
+      "in the end"
+     ]
+    },
+    {
+     "sentence": "The ___ (aktuell) figures show that fewer teenagers are smoking.",
+     "answers": [
+      "current",
+      "latest"
+     ]
+    },
+    {
+     "sentence": "Many old ___ (Fabriken) have been turned into flats.",
+     "answers": [
+      "factories"
+     ]
+    },
+    {
+     "sentence": "Researchers study how spider ___ (Gift) affects the nerves.",
+     "answers": [
+      "venom",
       "poison"
      ]
     },
     {
-     "sentence": "She gave him some helpful ___ (Rat).",
+     "sentence": "The charity is asking people to ___ (spenden) warm clothes.",
      "answers": [
-      "advice"
+      "donate",
+      "give"
      ]
     },
     {
-     "sentence": "He was ___ (verärgert) by the delay.",
-     "answers": [
-      "irritated",
-      "annoyed",
-      "angry"
-     ]
-    },
-    {
-     "sentence": "The exhibition showed contemporary ___ (Kunst).",
+     "sentence": "The exhibition shows ___ (Kunst) from all over Africa.",
      "answers": [
       "art"
      ]
+    }
+   ],
+   [
+    {
+     "sentence": "He didn't mean to ___ (verärgern) you. He was only joking.",
+     "answers": [
+      "annoy",
+      "irritate",
+      "anger",
+      "upset"
+     ]
     },
     {
-     "sentence": "The snake's bite contains ___ (Gift).",
+     "sentence": "Stop arguing about silly things and be ___ (vernünftig)!",
      "answers": [
-      "poison"
+      "sensible",
+      "reasonable"
+     ]
+    },
+    {
+     "sentence": "The twins promised to be ___ (brav) while their parents were out.",
+     "answers": [
+      "good",
+      "well-behaved",
+      "well behaved"
+     ]
+    },
+    {
+     "sentence": "The painting isn't ___ (tatsächlich) a Picasso; it's only a copy.",
+     "answers": [
+      "actually",
+      "really",
+      "in fact"
+     ]
+    },
+    {
+     "sentence": "Her jokes about other people are not always ___ (nett).",
+     "answers": [
+      "kind",
+      "nice"
+     ]
+    },
+    {
+     "sentence": "I thought the party was tomorrow, but ___ (tatsächlich) it was yesterday.",
+     "answers": [
+      "actually",
+      "in fact"
      ]
     }
    ]
@@ -360,10 +827,9 @@
      ]
     },
     {
-     "sentence": "Thank you for the lovely ___ (Geschenk)!",
+     "sentence": "The villain in the story secretly put ___ (Gift) into the king's wine.",
      "answers": [
-      "gift",
-      "present"
+      "poison"
      ]
     },
     {
@@ -394,7 +860,113 @@
       "soon"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "My dad's ___ (Chef) used to be a ___ (Koch) before he opened his bike shop.",
+     "blanks": [
+      [
+       "boss",
+       "manager"
+      ],
+      [
+       "chef",
+       "cook"
+      ]
+     ]
+    },
+    {
+     "sentence": "If you don't ___ (bekommen) enough sleep, you'll ___ (werden) ill.",
+     "blanks": [
+      [
+       "get"
+      ],
+      [
+       "become",
+       "get",
+       "be",
+       "fall"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (Also), what ___ (Art) of present would you like this year?",
+     "blanks": [
+      [
+       "So",
+       "Well",
+       "Then"
+      ],
+      [
+       "kind",
+       "sort",
+       "type"
+      ]
+     ]
+    },
+    {
+     "sentence": "Let me give you some ___ (Rat): never feed a ___ (Ratte) at the table!",
+     "blanks": [
+      [
+       "advice"
+      ],
+      [
+       "rat"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (brav) little girl wasn't ___ (mutig) enough to stroke the huge dog.",
+     "blanks": [
+      [
+       "well-behaved",
+       "well behaved",
+       "good"
+      ],
+      [
+       "brave",
+       "courageous",
+       "bold"
+      ]
+     ]
+    },
+    {
+     "sentence": "Ben is a very ___ (vernünftig) boy, but he can also be quite ___ (sensibel).",
+     "blanks": [
+      [
+       "sensible",
+       "reasonable"
+      ],
+      [
+       "sensitive"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Schule und Alltag",
+   "Zu Hause und unterwegs"
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "Gemischt: zweimal hinschauen"
+  ],
+  "schwer": [
+   "",
+   "",
+   "False Friends im Sachtext",
+   "Zwischen den Zeilen"
+  ],
+  "profi": [
+   "",
+   "Zwei Fallen auf einmal"
   ]
  },
  "multipleChoice": [
@@ -402,44 +974,50 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "'become' bedeutet wirklich:",
+     "question": "Was passt? — I ___ a letter from my pen friend yesterday.",
      "options": [
-      "bekommen",
-      "werden"
+      "became",
+      "got",
+      "was",
+      "began"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'gift' bedeutet wirklich:",
+     "question": "The bottle has a skull on it because it contains ___.",
      "options": [
-      "Geschenk",
-      "Gift (poison)"
+      "gift",
+      "present",
+      "poison"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Mum's ___ says that she can work from home on Fridays.",
+     "options": [
+      "boss",
+      "chef",
+      "cook"
      ],
      "correctIndex": 0
     },
     {
-     "question": "'chef' bedeutet wirklich:",
-     "options": [
-      "Chef (boss)",
-      "Koch"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "'actual' bedeutet wirklich:",
+     "question": "'The actual number of visitors was 500.' — Was bedeutet 'actual'?",
      "options": [
       "aktuell",
-      "tatsächlich"
+      "tatsächlich",
+      "ungefähr"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'sensible' bedeutet wirklich:",
+     "question": "'It was sensible to take an umbrella.' — Was bedeutet 'sensible'?",
      "options": [
       "sensibel",
+      "unnötig",
       "vernünftig"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     }
    ]
   },
@@ -447,42 +1025,47 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "'become' bedeutet wirklich:",
+     "question": "Lina loves animals, so she wants to ___ a vet.",
      "options": [
-      "bekommen",
-      "werden"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "'gift' bedeutet wirklich:",
-     "options": [
-      "Geschenk",
-      "Gift"
+      "become",
+      "get",
+      "receive"
      ],
      "correctIndex": 0
     },
     {
-     "question": "'chef' bedeutet wirklich:",
+     "question": "Thank you for the ___! I love my new skates.",
      "options": [
-      "Chef",
-      "Koch"
+      "poison",
+      "present",
+      "presence"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'brave' bedeutet wirklich:",
+     "question": "The ___ in our favourite restaurant makes wonderful soup.",
      "options": [
+      "boss",
+      "chief",
+      "chef"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "'The little dog was very brave.' — Was bedeutet 'brave'?",
+     "options": [
+      "mutig",
       "brav",
-      "mutig"
+      "bissig"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
-     "question": "'kind' bedeutet wirklich:",
+     "question": "'That's very kind of you.' — Was bedeutet 'kind'?",
      "options": [
-      "Kind",
-      "nett"
+      "kindisch",
+      "nett",
+      "kindlich"
      ],
      "correctIndex": 1
     }
@@ -492,44 +1075,135 @@
    "title": "Runde 3",
    "items": [
     {
-     "question": "'poison' bedeutet wirklich:",
+     "question": "'Careful, that's poison!' — Was bedeutet 'poison'?",
      "options": [
       "Geschenk",
+      "Portion",
       "Gift"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "'actual' bedeutet wirklich:",
+     "question": "'Eventually the rain stopped.' — Was bedeutet 'eventually'?",
      "options": [
-      "aktuell",
-      "tatsächlich"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "'eventually' bedeutet wirklich:",
-     "options": [
+      "schließlich",
       "eventuell",
-      "schließlich"
+      "plötzlich"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Don't be so ___! It was only a joke.",
+     "options": [
+      "sensible",
+      "sensitive",
+      "genial"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'sensible' bedeutet wirklich:",
+     "question": "'We went to an art exhibition.' — Was bedeutet 'art'?",
      "options": [
-      "sensibel",
-      "vernünftig"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "'art' bedeutet wirklich:",
-     "options": [
-      "artig",
+      "Art",
+      "Arbeit",
       "Kunst"
      ],
+     "correctIndex": 2
+    },
+    {
+     "question": "'Mist covered the whole valley.' — Was bedeutet 'mist'?",
+     "options": [
+      "Nebel",
+      "Mist",
+      "Moos"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 4",
+   "items": [
+    {
+     "question": "'We climbed over the rocks.' — Was bedeutet 'rocks'?",
+     "options": [
+      "Röcke",
+      "Felsen",
+      "Rockbands"
+     ],
      "correctIndex": 1
+    },
+    {
+     "question": "Grandpa hasn't got any hair: he's completely ___.",
+     "options": [
+      "bold",
+      "soon",
+      "bald"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Don't worry, dinner will be ready ___.",
+     "options": [
+      "soon",
+      "bald",
+      "so"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'm hungry. ___, let's make some sandwiches.",
+     "options": [
+      "Also",
+      "So",
+      "Too"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The witch waved her ___ and the frog turned into a prince.",
+     "options": [
+      "wall",
+      "wind",
+      "wand"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Members of the club pay a small ___ of five euros a month.",
+     "options": [
+      "fee",
+      "fairy",
+      "feather"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Please donate your old toys.' — Was bedeutet 'donate'?",
+     "options": [
+      "wegwerfen",
+      "spenden",
+      "reparieren"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This jacket is made of a very warm ___.",
+     "options": [
+      "factory",
+      "figure",
+      "fabric"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "'The noise irritated him.' — Was bedeutet 'irritated'?",
+     "options": [
+      "verärgerte",
+      "verwirrte",
+      "begeisterte"
+     ],
+     "correctIndex": 0
     }
    ]
   }
@@ -612,11 +1286,12 @@
      ]
     },
     {
-     "sentence": "The children were very brave and sat quietly.",
+     "sentence": "The children were so brave at dinner: nobody shouted or threw food.",
      "wrong": 4,
      "answers": [
-      "good",
-      "well-behaved"
+      "The children were so good at dinner: nobody shouted or threw food.",
+      "The children were so well-behaved at dinner: nobody shouted or threw food.",
+      "The children were so well behaved at dinner: nobody shouted or threw food."
      ]
     },
     {
@@ -624,7 +1299,8 @@
      "wrong": 4,
      "answers": [
       "kind",
-      "type"
+      "type",
+      "sort"
      ]
     }
    ]
@@ -668,7 +1344,7 @@
      "cat": 0
     },
     {
-     "text": "She's very sensible to noise. (empfindlich)",
+     "text": "She's very sensible about money. (sensibel)",
      "cat": 1
     }
    ]
@@ -682,8 +1358,277 @@
     "I want to become a vet.",
     "The chef made a delicious soup.",
     "That was a very sensible idea.",
-    "She was very brave in the dark forest.",
-    "Eventually we found the way home."
+    "Her little brother is very brave.",
+    "Our new boss is really kind."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze den Satz ins Englische.",
+   "items": [
+    {
+     "task": "Ich bekomme ein Fahrrad.",
+     "answers": [
+      "I am getting a bike.",
+      "I'm getting a bike.",
+      "I get a bike.",
+      "I will get a bike.",
+      "I'm going to get a bike.",
+      "I am getting a bicycle."
+     ]
+    },
+    {
+     "task": "Sie will Ärztin werden.",
+     "answers": [
+      "She wants to become a doctor.",
+      "She wants to be a doctor."
+     ]
+    },
+    {
+     "task": "Mein Chef ist sehr nett.",
+     "answers": [
+      "My boss is very nice.",
+      "My boss is very kind.",
+      "My boss is really nice.",
+      "My boss is really kind.",
+      "My manager is very nice.",
+      "My manager is very kind."
+     ]
+    },
+    {
+     "task": "Das war eine vernünftige Idee.",
+     "answers": [
+      "That was a sensible idea.",
+      "It was a sensible idea.",
+      "That was a reasonable idea."
+     ]
+    },
+    {
+     "task": "Der Hund ist sehr mutig.",
+     "answers": [
+      "The dog is very brave.",
+      "The dog is very courageous."
+     ]
+    },
+    {
+     "task": "Vielen Dank für das Geschenk!",
+     "answers": [
+      "Thank you very much for the present!",
+      "Thank you very much for the gift!",
+      "Thank you so much for the present!",
+      "Thank you so much for the gift!",
+      "Thanks a lot for the present!",
+      "Thanks a lot for the gift!",
+      "Many thanks for the present!",
+      "Many thanks for the gift!"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Ein falscher Freund pro Satz",
+   "instruction": "Schreibe den Satz richtig auf.",
+   "items": [
+    {
+     "task": "The chef of our company is on holiday.",
+     "answers": [
+      "The boss of our company is on holiday.",
+      "The head of our company is on holiday.",
+      "The manager of our company is on holiday."
+     ]
+    },
+    {
+     "task": "Can I become a glass of water, please?",
+     "answers": [
+      "Can I have a glass of water, please?",
+      "Can I get a glass of water, please?",
+      "Could I have a glass of water, please?",
+      "May I have a glass of water, please?"
+     ]
+    },
+    {
+     "task": "I have to go now. I'll see you bald!",
+     "answers": [
+      "I have to go now. I'll see you soon!",
+      "I have to go now. See you soon!"
+     ]
+    },
+    {
+     "task": "Dad hung the clock on the wand.",
+     "answers": [
+      "Dad hung the clock on the wall."
+     ]
+    },
+    {
+     "task": "Our neighbours have got three kinds: two girls and a boy.",
+     "answers": [
+      "Our neighbours have got three children: two girls and a boy.",
+      "Our neighbours have got three kids: two girls and a boy."
+     ]
+    },
+    {
+     "task": "What art of dog is that?",
+     "answers": [
+      "What kind of dog is that?",
+      "What sort of dog is that?",
+      "What type of dog is that?",
+      "What breed of dog is that?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Welche Hälfte passt?",
+   "instruction": "Verbinde die passenden Satzhälften.",
+   "pairs": [
+    {
+     "left": "The snake is dangerous because",
+     "right": "its bite contains venom."
+    },
+    {
+     "left": "I saved my pocket money, so",
+     "right": "I could buy her a lovely present."
+    },
+    {
+     "left": "After three hours in the queue,",
+     "right": "we eventually got our tickets."
+    },
+    {
+     "left": "Our chef is famous for",
+     "right": "the soups he cooks."
+    },
+    {
+     "left": "If you are sensible,",
+     "right": "you'll wear a helmet on your bike."
+    },
+    {
+     "left": "The twins were so well-behaved that",
+     "right": "the babysitter had nothing to do."
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Noch mehr falsche Freunde",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Our car was built in a fabric near Leipzig.",
+     "wrong": 6,
+     "answers": [
+      "factory",
+      "plant"
+     ]
+    },
+    {
+     "sentence": "She is wearing a short black rock today.",
+     "wrong": 6,
+     "answers": [
+      "skirt"
+     ]
+    },
+    {
+     "sentence": "It's cold and windy, also take your coat.",
+     "wrong": 4,
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "Your plan is simply genial – why didn't I think of it?",
+     "wrong": 4,
+     "answers": [
+      "brilliant",
+      "ingenious",
+      "clever",
+      "great"
+     ]
+    },
+    {
+     "sentence": "My little sister wants to become a puppy for Christmas.",
+     "wrong": 5,
+     "answers": [
+      "get",
+      "have"
+     ]
+    },
+    {
+     "sentence": "We spend twenty euros to the Red Cross every year.",
+     "wrong": 1,
+     "answers": [
+      "donate",
+      "give"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Gegenstand, Person oder Eigenschaft?",
+   "instruction": "Was bezeichnet das englische Wort? Ordne zu.",
+   "categories": [
+    "Gegenstand",
+    "Person",
+    "Eigenschaft"
+   ],
+   "items": [
+    {
+     "text": "wand",
+     "cat": 0
+    },
+    {
+     "text": "chef",
+     "cat": 1
+    },
+    {
+     "text": "brave",
+     "cat": 2
+    },
+    {
+     "text": "rock",
+     "cat": 0
+    },
+    {
+     "text": "boss",
+     "cat": 1
+    },
+    {
+     "text": "sensible",
+     "cat": 2
+    },
+    {
+     "text": "fairy",
+     "cat": 1
+    },
+    {
+     "text": "bald",
+     "cat": 2
+    },
+    {
+     "text": "skirt",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Aufgepasst bei become und get",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My brother wants to become a pilot.",
+    "Did you get my message?",
+    "What kind of music do you like?",
+    "Her dad works as a chef.",
+    "Can you give me some advice?"
    ]
   }
  ]

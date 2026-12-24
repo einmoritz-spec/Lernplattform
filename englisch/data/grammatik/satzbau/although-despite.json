@@ -7,7 +7,7 @@
   "leicht": [
    {
     "title": "The Match",
-    "text": "___ the bad weather, the match took place. ___ our team played well, we lost 2–1. Our coach was disappointed, ___ he said we had made progress. My brother enjoyed the game, ___ I was just cold and wet. We lost. ___, we are still second in the league.",
+    "text": "___ the bad weather, the match took place. ___ our team played well, we lost 2–1. Our coach was disappointed, ___ he said we had made progress. My brother enjoyed the game, ___ I was just cold and wet. The result still hurts. ___, we are second in the league.",
     "blanks": [
      [
       "Despite"
@@ -16,10 +16,14 @@
       "Although"
      ],
      [
-      "but"
+      "but",
+      "although",
+      "though"
      ],
      [
-      "whereas"
+      "whereas",
+      "but",
+      "while"
      ],
      [
       "However"
@@ -33,6 +37,72 @@
      "whereas",
      "because",
      "so"
+    ]
+   },
+   {
+    "title": "Our New Puppy",
+    "text": "We love our new puppy ___ she chews everything. ___ her small size, she is very loud. My dad wanted a cat, ___ Mum and I wanted a dog. ___ Dad says she is a nuisance, he takes her for a walk every morning. Yesterday she ate one of his slippers. ___, he wasn't angry for long.",
+    "blanks": [
+     [
+      "although",
+      "even though",
+      "though"
+     ],
+     [
+      "Despite"
+     ],
+     [
+      "but",
+      "whereas",
+      "while"
+     ],
+     [
+      "Although"
+     ],
+     [
+      "However",
+      "Nevertheless"
+     ]
+    ],
+    "words": [
+     "although",
+     "Despite",
+     "but",
+     "Although",
+     "However",
+     "because",
+     "of"
+    ]
+   },
+   {
+    "title": "School Sports Day",
+    "text": "___ it was very hot, Sports Day went ahead. Ali ran the 100 metres in ___ of a sore foot. Our class is small, ___ we won the relay race. The high jump was cancelled, ___. ___ the heat, everybody had fun.",
+    "blanks": [
+     [
+      "Although"
+     ],
+     [
+      "spite"
+     ],
+     [
+      "but"
+     ],
+     [
+      "though",
+      "however"
+     ],
+     [
+      "Despite"
+     ]
+    ],
+    "words": [
+     "Although",
+     "spite",
+     "but",
+     "though",
+     "Despite",
+     "however",
+     "because"
     ]
    }
   ],
@@ -52,11 +122,70 @@
      ],
      [
       "However",
-      "Nevertheless"
+      "Nevertheless",
+      "Nonetheless",
+      "Still",
+      "Even so"
      ],
      [
       "whereas",
-      "while"
+      "while",
+      "but"
+     ]
+    ]
+   },
+   {
+    "title": "The School Garden",
+    "text": "___ nobody had much experience, our class decided to start a garden. The soil was full of stones. ___, we didn't give up. ___ the dry summer, the tomatoes grew well. The carrots were tiny, ___ the pumpkins were enormous. In ___ of all the work, everyone wants to carry on next year.",
+    "blanks": [
+     [
+      "Although",
+      "Even though",
+      "Though",
+      "While"
+     ],
+     [
+      "However",
+      "Nevertheless",
+      "Still"
+     ],
+     [
+      "Despite",
+      "In spite of"
+     ],
+     [
+      "whereas",
+      "while",
+      "but"
+     ],
+     [
+      "spite"
+     ]
+    ]
+   },
+   {
+    "title": "Night Train",
+    "text": "I usually can't sleep on trains. Last night was different, ___. ___ the narrow bed, I slept for eight hours. ___ the man in the next compartment snored loudly, I didn't hear a thing. My sister, ___, was awake all night. ___ being exhausted, she insisted on sightseeing straight away.",
+    "blanks": [
+     [
+      "though",
+      "however"
+     ],
+     [
+      "Despite",
+      "In spite of"
+     ],
+     [
+      "Although",
+      "Even though",
+      "Though"
+     ],
+     [
+      "however"
+     ],
+     [
+      "Despite",
+      "In spite of"
      ]
     ]
    }
@@ -77,11 +206,115 @@
      ],
      [
       "However",
-      "Nevertheless"
+      "Nevertheless",
+      "Nonetheless",
+      "Still",
+      "Even so"
      ],
      [
       "Despite",
       "In spite of"
+     ]
+    ]
+   },
+   {
+    "title": "Screen Time",
+    "text": "___ many parents worry about screens, research on the subject is not as clear as you might think. ___ the alarming headlines, moderate use does not seem to harm most teenagers. Late-night scrolling, ___, is a different matter: it can cost you valuable sleep. ___ knowing this, many of us keep our phones by the bed. Some schools have banned phones completely, ___ others allow them in certain lessons.",
+    "blanks": [
+     [
+      "Although",
+      "Even though",
+      "Though",
+      "While",
+      "Whilst"
+     ],
+     [
+      "Despite",
+      "In spite of"
+     ],
+     [
+      "however",
+      "though"
+     ],
+     [
+      "Despite",
+      "In spite of"
+     ],
+     [
+      "whereas",
+      "while",
+      "but",
+      "whilst"
+     ]
+    ]
+   },
+   {
+    "title": "The Lighthouse Keeper",
+    "text": "___ the fact that the lighthouse had not been used for years, a light was burning in its window. Ewan was frightened. ___, he pushed open the door. ___ the darkness, he managed to find the stairs. The steps creaked with every movement, ___ he tried to be quiet. At the top he found nobody. The lamp was still warm, ___.",
+    "blanks": [
+     [
+      "Despite",
+      "In spite of"
+     ],
+     [
+      "Nevertheless",
+      "However",
+      "Still",
+      "Nonetheless",
+      "Even so"
+     ],
+     [
+      "Despite",
+      "In spite of"
+     ],
+     [
+      "although",
+      "even though",
+      "though"
+     ],
+     [
+      "though",
+      "however"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A Four-Day Week?",
+    "text": "Supporters of the four-day week claim that people get just as much done ___ working fewer hours. ___ this may be true in many offices, it is harder to imagine in hospitals. Critics also point to the costs. ___, several companies that tried the idea have decided to keep it. ___ having doubts at first, their managers report that staff are less often ill. Office workers can often reorganise their week, ___ a bus driver cannot simply drive faster. In ___ of these difficulties, the debate is unlikely to go away.",
+    "blanks": [
+     [
+      "despite",
+      "in spite of",
+      "while",
+      "whilst"
+     ],
+     [
+      "Although",
+      "While",
+      "Even though",
+      "Though",
+      "Whilst"
+     ],
+     [
+      "Nevertheless",
+      "However",
+      "Still",
+      "Nonetheless",
+      "Even so"
+     ],
+     [
+      "Despite"
+     ],
+     [
+      "whereas",
+      "while",
+      "but",
+      "whilst"
+     ],
+     [
+      "spite"
      ]
     ]
    }
@@ -97,7 +330,7 @@
      ]
     },
     {
-     "sentence": "___ the cold, we went swimming. (Although/Despite)",
+     "sentence": "___ her sore knee, Jana finished the hike. (Although/Despite)",
      "answers": [
       "Despite"
      ]
@@ -109,7 +342,7 @@
      ]
     },
     {
-     "sentence": "He failed the test ___ studying hard. (although/despite)",
+     "sentence": "Our neighbours keep five hens ___ having only a tiny garden. (although/despite)",
      "answers": [
       "despite"
      ]
@@ -121,7 +354,7 @@
      ]
     },
     {
-     "sentence": "The hotel was nice. ___ , the food was terrible. (However/Although)",
+     "sentence": "The hotel was nice. ___, the food was terrible. (However/Although)",
      "answers": [
       "However"
      ]
@@ -153,7 +386,7 @@
      ]
     },
     {
-     "sentence": "It was a great film. A bit long, ___ . (though/although)",
+     "sentence": "It was a great film. A bit long, ___. (though/although)",
      "answers": [
       "though"
      ]
@@ -162,6 +395,82 @@
      "sentence": "___ the fact that it was late, they kept working. (Despite/Although)",
      "answers": [
       "Despite"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ the dog is very old, he still loves long walks. (Although/Despite)",
+     "answers": [
+      "Although"
+     ]
+    },
+    {
+     "sentence": "___ the long queue, we waited for ice cream. (Although/Despite)",
+     "answers": [
+      "Despite"
+     ]
+    },
+    {
+     "sentence": "I wore shorts ___ it was only five degrees. (although/despite)",
+     "answers": [
+      "although"
+     ]
+    },
+    {
+     "sentence": "Emma sang in the show ___ her sore throat. (although/despite)",
+     "answers": [
+      "despite"
+     ]
+    },
+    {
+     "sentence": "In ___ of the snow, the school stayed open.",
+     "answers": [
+      "spite"
+     ]
+    },
+    {
+     "sentence": "___ I set two alarms, I overslept. (Although/Despite)",
+     "answers": [
+      "Although"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Cats like to be alone, ___ dogs love company. (whereas/despite)",
+     "answers": [
+      "whereas"
+     ]
+    },
+    {
+     "sentence": "We wanted to go camping. ___, our tent had a hole in it. (However/Despite)",
+     "answers": [
+      "However"
+     ]
+    },
+    {
+     "sentence": "My room is small, ___ it is very cosy. (but/despite)",
+     "answers": [
+      "but"
+     ]
+    },
+    {
+     "sentence": "___ my brother is only six, he can play chess. (Although/In spite of)",
+     "answers": [
+      "Although"
+     ]
+    },
+    {
+     "sentence": "___ his fear of water, Omar learned to swim. (Even though/Despite)",
+     "answers": [
+      "Despite"
+     ]
+    },
+    {
+     "sentence": "The cake looked strange. It tasted wonderful, ___. (though/whereas)",
+     "answers": [
+      "though"
      ]
     }
    ]
@@ -191,17 +500,23 @@
      ]
     },
     {
-     "sentence": "Er ist reich. Trotzdem ist er nicht glücklich. → He is rich. ___ , he isn't happy.",
+     "sentence": "Er ist reich. Trotzdem ist er nicht glücklich. → He is rich. ___, he isn't happy.",
      "answers": [
       "However",
-      "Nevertheless"
+      "Nevertheless",
+      "Nonetheless",
+      "Still",
+      "Even so",
+      "Yet"
      ]
     },
     {
      "sentence": "Ich liebe Mathe, während mein Bruder es hasst. → I love maths, ___ my brother hates it.",
      "answers": [
       "whereas",
-      "while"
+      "while",
+      "but",
+      "whilst"
      ]
     },
     {
@@ -215,10 +530,13 @@
    ],
    [
     {
-     "sentence": "Trotz der Tatsache, dass es spät war, … → ___ it was late, …",
+     "sentence": "Trotz der Tatsache, dass sie erst 15 ist, schreibt sie für ein Magazin. → ___ she is only 15, she writes for a magazine.",
      "answers": [
       "Despite the fact that",
-      "In spite of the fact that"
+      "In spite of the fact that",
+      "Although",
+      "Even though",
+      "Though"
      ]
     },
     {
@@ -244,16 +562,110 @@
      ]
     },
     {
-     "sentence": "Das Essen war teuer. Es war allerdings sehr gut. → The food was expensive. It was very good, ___ .",
+     "sentence": "Das Essen war teuer. Es war allerdings sehr gut. → The food was expensive. It was very good, ___.",
      "answers": [
+      "though",
+      "however"
+     ]
+    },
+    {
+     "sentence": "Obwohl ich krank war, ging ich zur Schule. (despite) → ___ ill, I went to school.",
+     "answers": [
+      "Despite being",
+      "In spite of being"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (live) next to the sea, Grandpa never learned to swim. (despite)",
+     "answers": [
+      "Despite living",
+      "In spite of living"
+     ]
+    },
+    {
+     "sentence": "Mia got full marks in spite of ___ (miss) two lessons.",
+     "answers": [
+      "missing",
+      "having missed"
+     ]
+    },
+    {
+     "sentence": "Despite ___ (be) only twelve, he speaks to adults with great confidence.",
+     "answers": [
+      "being"
+     ]
+    },
+    {
+     "sentence": "We couldn't find the museum despite ___ (have) a map.",
+     "answers": [
+      "having"
+     ]
+    },
+    {
+     "sentence": "___ (feel) nervous, she gave a brilliant talk. (in spite of)",
+     "answers": [
+      "In spite of feeling"
+     ]
+    },
+    {
+     "sentence": "Despite ___ (not / eat) all day, I wasn't hungry.",
+     "answers": [
+      "not eating",
+      "not having eaten",
+      "having not eaten"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Er kam, obwohl er keine Lust hatte. → He came ___ he didn't feel like it.",
+     "answers": [
+      "although",
+      "even though",
       "though"
      ]
     },
     {
-     "sentence": "Obwohl ich krank war, ging ich zur Schule. → ___ ill, I went to school.",
+     "sentence": "Trotz seiner langen Beine ist er ein langsamer Läufer. → ___ his long legs, he is a slow runner.",
      "answers": [
-      "Despite being",
-      "In spite of being"
+      "Despite",
+      "In spite of"
+     ]
+    },
+    {
+     "sentence": "Wir hatten Spaß, obwohl das Zelt undicht war. → We had fun ___ the tent leaked.",
+     "answers": [
+      "although",
+      "even though",
+      "though"
+     ]
+    },
+    {
+     "sentence": "Der Film gewann keinen Preis. Trotzdem war er ein großer Erfolg. → The film didn't win a prize. ___, it was a huge success.",
+     "answers": [
+      "However",
+      "Nevertheless",
+      "Nonetheless",
+      "Still",
+      "Even so"
+     ]
+    },
+    {
+     "sentence": "Städte sind laut, wohingegen Dörfer oft still sind. → Towns are noisy, ___ villages are often quiet.",
+     "answers": [
+      "whereas",
+      "while",
+      "but",
+      "whilst"
+     ]
+    },
+    {
+     "sentence": "Trotz der Tatsache, dass wir zu spät waren, ließ man uns hinein. → ___ fact that we were late, they let us in.",
+     "answers": [
+      "Despite the",
+      "In spite of the"
      ]
     }
    ]
@@ -310,43 +722,160 @@
      "sentence": "Korrigiere: Despite it was raining, we played. → ___",
      "answers": [
       "Although it was raining, we played.",
-      "Despite the rain, we played."
+      "Even though it was raining, we played.",
+      "Though it was raining, we played.",
+      "We played although it was raining.",
+      "We played even though it was raining.",
+      "We played though it was raining.",
+      "Despite the rain, we played.",
+      "In spite of the rain, we played.",
+      "We played despite the rain.",
+      "We played in spite of the rain.",
+      "Despite the fact that it was raining, we played.",
+      "In spite of the fact that it was raining, we played."
      ]
     },
     {
      "sentence": "Korrigiere: In spite the noise, she slept. → ___",
      "answers": [
       "In spite of the noise, she slept.",
-      "Despite the noise, she slept."
+      "Despite the noise, she slept.",
+      "She slept in spite of the noise.",
+      "She slept despite the noise."
      ]
     },
     {
      "sentence": "Korrigiere: Although he was ill, but he went to work. → ___",
      "answers": [
       "Although he was ill, he went to work.",
-      "He was ill, but he went to work."
+      "Even though he was ill, he went to work.",
+      "Though he was ill, he went to work.",
+      "He was ill, but he went to work.",
+      "He went to work although he was ill.",
+      "He went to work even though he was ill.",
+      "He went to work though he was ill."
      ]
     },
     {
      "sentence": "Korrigiere: However it was late, we stayed. → ___",
      "answers": [
       "Although it was late, we stayed.",
-      "It was late. However, we stayed."
+      "Even though it was late, we stayed.",
+      "Though it was late, we stayed.",
+      "It was late. However, we stayed.",
+      "We stayed although it was late.",
+      "We stayed even though it was late.",
+      "It was late, but we stayed."
      ]
     },
     {
      "sentence": "Korrigiere: Despite of the weather, we went out. → ___",
      "answers": [
       "Despite the weather, we went out.",
-      "In spite of the weather, we went out."
+      "In spite of the weather, we went out.",
+      "We went out despite the weather.",
+      "We went out in spite of the weather."
      ]
     },
     {
      "sentence": "Korrigiere: She passed despite she didn't study. → ___",
      "answers": [
       "She passed although she didn't study.",
+      "She passed even though she didn't study.",
+      "She passed though she didn't study.",
       "She passed despite not studying.",
-      "She passed even though she didn't study."
+      "She passed in spite of not studying.",
+      "She passed despite the fact that she didn't study.",
+      "She passed in spite of the fact that she didn't study."
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Although he is popular, he often feels lonely. → Despite ___, he often feels lonely. (popularity)",
+     "answers": [
+      "his popularity",
+      "being popular",
+      "being so popular"
+     ]
+    },
+    {
+     "sentence": "Although the streets were icy, the postman came. → Despite ___ streets, the postman came.",
+     "answers": [
+      "the icy"
+     ]
+    },
+    {
+     "sentence": "Despite her poor health, she travelled widely. → Although her health ___, she travelled widely.",
+     "answers": [
+      "was poor",
+      "was bad"
+     ]
+    },
+    {
+     "sentence": "Although they had searched for hours, they found nothing. → Despite ___ for hours, they found nothing.",
+     "answers": [
+      "searching",
+      "having searched"
+     ]
+    },
+    {
+     "sentence": "In spite of the delay, we caught our connection. → Although the train ___, we caught our connection. (be late)",
+     "answers": [
+      "was late",
+      "had been late"
+     ]
+    },
+    {
+     "sentence": "Although she didn't have any money, she was happy. → Despite ___ any money, she was happy.",
+     "answers": [
+      "not having"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Obwohl sie so reich ist, fährt sie Bus. → Despite ___ so rich, she takes the bus.",
+     "answers": [
+      "being"
+     ]
+    },
+    {
+     "sentence": "Er half uns, obwohl er selbst viel zu tun hatte. → He helped us, ___ a lot to do himself. (despite)",
+     "answers": [
+      "despite having",
+      "in spite of having"
+     ]
+    },
+    {
+     "sentence": "So sehr ich Hunde auch mag, ich kann keinen halten. → Much as I like dogs, I can't keep one. = ___ I like dogs very much, I can't keep one.",
+     "answers": [
+      "Although",
+      "Even though",
+      "Though",
+      "While",
+      "Whilst"
+     ]
+    },
+    {
+     "sentence": "Die Reise war anstrengend. Sie hat sich trotzdem gelohnt. → The journey was tiring. It was worth it, ___.",
+     "answers": [
+      "though",
+      "however",
+      "nevertheless",
+      "nonetheless"
+     ]
+    },
+    {
+     "sentence": "Trotz allem bleibt er optimistisch. → ___ of everything, he remains optimistic.",
+     "answers": [
+      "In spite"
+     ]
+    },
+    {
+     "sentence": "Obwohl man ihn gewarnt hatte, ging er aufs Eis. → Despite ___ been warned, he walked onto the ice.",
+     "answers": [
+      "having"
      ]
     }
    ]
@@ -357,46 +886,293 @@
      "sentence": "Obwohl die Wohnung klein war, fühlten wir uns wohl. → ___",
      "answers": [
       "Although the flat was small, we felt at home.",
+      "Although the flat was small, we felt comfortable.",
+      "Although the flat was small, we felt comfortable there.",
+      "Although the flat was small, we felt at home there.",
+      "Although the flat was small, we felt happy there.",
+      "Although the flat was little, we felt at home.",
+      "Although the flat was little, we felt comfortable.",
+      "Although the flat was little, we felt comfortable there.",
+      "Although the flat was little, we felt at home there.",
+      "Although the flat was little, we felt happy there.",
+      "Even though the flat was small, we felt at home.",
       "Even though the flat was small, we felt comfortable.",
-      "Although the flat was small, we felt comfortable."
+      "Even though the flat was small, we felt comfortable there.",
+      "Even though the flat was small, we felt at home there.",
+      "Even though the flat was small, we felt happy there.",
+      "Even though the flat was little, we felt at home.",
+      "Even though the flat was little, we felt comfortable.",
+      "Even though the flat was little, we felt comfortable there.",
+      "Even though the flat was little, we felt at home there.",
+      "Even though the flat was little, we felt happy there.",
+      "Though the flat was small, we felt at home.",
+      "Though the flat was small, we felt comfortable.",
+      "Though the flat was small, we felt comfortable there.",
+      "Though the flat was small, we felt at home there.",
+      "Though the flat was small, we felt happy there.",
+      "Though the flat was little, we felt at home.",
+      "Though the flat was little, we felt comfortable.",
+      "Though the flat was little, we felt comfortable there.",
+      "Though the flat was little, we felt at home there.",
+      "Though the flat was little, we felt happy there.",
+      "We felt at home although the flat was small.",
+      "We felt at home even though the flat was small.",
+      "We felt comfortable although the flat was small.",
+      "We felt comfortable even though the flat was small.",
+      "We felt comfortable there although the flat was small.",
+      "We felt comfortable there even though the flat was small.",
+      "Despite the small flat, we felt at home.",
+      "Despite the small flat, we felt comfortable.",
+      "In spite of the small flat, we felt at home.",
+      "In spite of the small flat, we felt comfortable."
      ]
     },
     {
      "sentence": "Trotz des schlechten Wetters fand das Konzert statt. → ___",
      "answers": [
       "Despite the bad weather, the concert took place.",
-      "In spite of the bad weather, the concert took place."
+      "Despite the bad weather, the concert went ahead.",
+      "In spite of the bad weather, the concert took place.",
+      "In spite of the bad weather, the concert went ahead.",
+      "The concert took place despite the bad weather.",
+      "The concert took place in spite of the bad weather.",
+      "The concert went ahead despite the bad weather.",
+      "The concert went ahead in spite of the bad weather.",
+      "Although the weather was bad, the concert took place.",
+      "Although the weather was bad, the concert went ahead.",
+      "Even though the weather was bad, the concert took place.",
+      "Even though the weather was bad, the concert went ahead."
      ]
     },
     {
      "sentence": "Er hat zwar viel gelernt, trotzdem hat er die Prüfung nicht bestanden. → ___",
      "answers": [
       "He studied a lot. However, he didn't pass the exam.",
+      "He studied a lot. However, he didn't pass the test.",
+      "He studied a lot. However, he failed the exam.",
+      "He studied a lot. However, he failed the test.",
+      "He studied a lot. Nevertheless, he didn't pass the exam.",
+      "He studied a lot. Nevertheless, he didn't pass the test.",
       "He studied a lot. Nevertheless, he failed the exam.",
-      "He studied a lot. However, he failed the exam."
+      "He studied a lot. Nevertheless, he failed the test.",
+      "Although he studied a lot, he didn't pass the exam.",
+      "Although he studied a lot, he didn't pass the test.",
+      "Although he studied a lot, he failed the exam.",
+      "Although he studied a lot, he failed the test.",
+      "Although he studied hard, he didn't pass the exam.",
+      "Although he studied hard, he didn't pass the test.",
+      "Although he studied hard, he failed the exam.",
+      "Although he studied hard, he failed the test.",
+      "Although he had studied a lot, he didn't pass the exam.",
+      "Although he had studied a lot, he didn't pass the test.",
+      "Although he had studied a lot, he failed the exam.",
+      "Although he had studied a lot, he failed the test.",
+      "Although he had studied hard, he didn't pass the exam.",
+      "Although he had studied hard, he didn't pass the test.",
+      "Although he had studied hard, he failed the exam.",
+      "Although he had studied hard, he failed the test.",
+      "Even though he studied a lot, he didn't pass the exam.",
+      "Even though he studied a lot, he didn't pass the test.",
+      "Even though he studied a lot, he failed the exam.",
+      "Even though he studied a lot, he failed the test.",
+      "Even though he studied hard, he didn't pass the exam.",
+      "Even though he studied hard, he didn't pass the test.",
+      "Even though he studied hard, he failed the exam.",
+      "Even though he studied hard, he failed the test.",
+      "Even though he had studied a lot, he didn't pass the exam.",
+      "Even though he had studied a lot, he didn't pass the test.",
+      "Even though he had studied a lot, he failed the exam.",
+      "Even though he had studied a lot, he failed the test.",
+      "Even though he had studied hard, he didn't pass the exam.",
+      "Even though he had studied hard, he didn't pass the test.",
+      "Even though he had studied hard, he failed the exam.",
+      "Even though he had studied hard, he failed the test.",
+      "He studied a lot, but he still didn't pass the exam.",
+      "He studied a lot, but he still didn't pass the test.",
+      "He studied a lot, but he still failed the exam.",
+      "He studied a lot, but he still failed the test.",
+      "He studied a lot, but he didn't pass the exam.",
+      "He studied a lot, but he didn't pass the test.",
+      "He studied a lot, but he failed the exam.",
+      "He studied a lot, but he failed the test.",
+      "He studied hard, but he still didn't pass the exam.",
+      "He studied hard, but he still didn't pass the test.",
+      "He studied hard, but he still failed the exam.",
+      "He studied hard, but he still failed the test.",
+      "He studied hard, but he didn't pass the exam.",
+      "He studied hard, but he didn't pass the test.",
+      "He studied hard, but he failed the exam.",
+      "He studied hard, but he failed the test.",
+      "He had studied a lot, but he still didn't pass the exam.",
+      "He had studied a lot, but he still didn't pass the test.",
+      "He had studied a lot, but he still failed the exam.",
+      "He had studied a lot, but he still failed the test.",
+      "He had studied a lot, but he didn't pass the exam.",
+      "He had studied a lot, but he didn't pass the test.",
+      "He had studied a lot, but he failed the exam.",
+      "He had studied a lot, but he failed the test.",
+      "He had studied hard, but he still didn't pass the exam.",
+      "He had studied hard, but he still didn't pass the test.",
+      "He had studied hard, but he still failed the exam.",
+      "He had studied hard, but he still failed the test.",
+      "He had studied hard, but he didn't pass the exam.",
+      "He had studied hard, but he didn't pass the test.",
+      "He had studied hard, but he failed the exam.",
+      "He had studied hard, but he failed the test.",
+      "He studied hard. However, he didn't pass the exam.",
+      "He studied hard. However, he didn't pass the test.",
+      "He studied hard. However, he failed the exam.",
+      "He studied hard. However, he failed the test.",
+      "He studied hard. Nevertheless, he didn't pass the exam.",
+      "He studied hard. Nevertheless, he didn't pass the test.",
+      "He studied hard. Nevertheless, he failed the exam.",
+      "He studied hard. Nevertheless, he failed the test."
      ]
     },
     {
      "sentence": "Meine Schwester liebt Partys, wohingegen ich lieber zu Hause bleibe. → ___",
      "answers": [
       "My sister loves parties, whereas I prefer to stay at home.",
-      "My sister loves parties, while I prefer to stay at home."
+      "My sister loves parties, whereas I prefer staying at home.",
+      "My sister loves parties, while I prefer to stay at home.",
+      "My sister loves parties, while I prefer staying at home.",
+      "My sister loves parties, whereas I'd rather stay at home.",
+      "My sister loves parties, while I'd rather stay at home.",
+      "Whereas my sister loves parties, I prefer to stay at home.",
+      "Whereas my sister loves parties, I prefer staying at home.",
+      "While my sister loves parties, I prefer to stay at home.",
+      "While my sister loves parties, I prefer staying at home."
      ]
     },
     {
      "sentence": "Trotz ihrer Verletzung gewann sie das Spiel. → ___",
      "answers": [
       "Despite her injury, she won the match.",
+      "Despite her injury, she won the game.",
       "In spite of her injury, she won the match.",
-      "Despite her injury, she won the game."
+      "In spite of her injury, she won the game.",
+      "She won the match despite her injury.",
+      "She won the match in spite of her injury.",
+      "She won the game despite her injury.",
+      "She won the game in spite of her injury.",
+      "Although she was injured, she won the match.",
+      "Although she was injured, she won the game.",
+      "Even though she was injured, she won the match.",
+      "Even though she was injured, she won the game."
      ]
     },
     {
      "sentence": "Obwohl es spät war, rief er mich an. → ___",
      "answers": [
       "Although it was late, he called me.",
+      "Although it was late, he phoned me.",
+      "Although it was late, he rang me.",
       "Even though it was late, he called me.",
-      "Although it was late, he phoned me."
+      "Even though it was late, he phoned me.",
+      "Even though it was late, he rang me.",
+      "Though it was late, he called me.",
+      "Though it was late, he phoned me.",
+      "Though it was late, he rang me.",
+      "He called me although it was late.",
+      "He called me even though it was late.",
+      "He phoned me although it was late.",
+      "He phoned me even though it was late.",
+      "He rang me although it was late.",
+      "He rang me even though it was late."
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (although/despite) the forecast was bad, we set off, and ___ (although/despite) the rain we had a wonderful day.",
+     "blanks": [
+      [
+       "Although"
+      ],
+      [
+       "despite"
+      ]
+     ]
+    },
+    {
+     "sentence": "The theory is elegant. It has, ___, never been proved, ___ many scientists believe it is true.",
+     "blanks": [
+      [
+       "however",
+       "though"
+      ],
+      [
+       "although",
+       "even though",
+       "though",
+       "but",
+       "yet"
+      ]
+     ]
+    },
+    {
+     "sentence": "Despite ___ (train) for months, she had to give up, ___ her friend, who had hardly trained at all, reached the finish.",
+     "blanks": [
+      [
+       "training",
+       "having trained"
+      ],
+      [
+       "whereas",
+       "while",
+       "but",
+       "whilst"
+      ]
+     ]
+    },
+    {
+     "sentence": "In ___ of ___ (warn) twice, he parked in front of the gate again.",
+     "blanks": [
+      [
+       "spite"
+      ],
+      [
+       "being warned",
+       "having been warned"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ the fact ___ the law is popular, it may not work.",
+     "blanks": [
+      [
+       "Despite",
+       "In spite of"
+      ],
+      [
+       "that"
+      ]
+     ]
+    },
+    {
+     "sentence": "Much ___ I admire her courage, I ___ (not / can) agree with her.",
+     "blanks": [
+      [
+       "as"
+      ],
+      [
+       "can't",
+       "cannot",
+       "can not"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ promising to be on time, Ben was late. This time, ___, nobody seemed to mind.",
+     "blanks": [
+      [
+       "Despite",
+       "In spite of"
+      ],
+      [
+       "however",
+       "though"
+      ]
      ]
     }
    ]
@@ -411,16 +1187,18 @@
      "options": [
       "Although",
       "Despite",
-      "However"
+      "However",
+      "In spite"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ it rained, we had a great day.",
+     "question": "___ the shop was closed, all the lights were on.",
      "options": [
       "Despite",
       "In spite of",
-      "Although"
+      "Although",
+      "However"
      ],
      "correctIndex": 2
     },
@@ -429,16 +1207,18 @@
      "options": [
       "the",
       "of",
-      "that"
+      "that",
+      "for"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She was ill. ___ , she went to work.",
+     "question": "She was ill. ___, she went to work.",
      "options": [
       "Although",
       "Despite",
-      "However"
+      "However",
+      "Whereas"
      ],
      "correctIndex": 2
     },
@@ -447,7 +1227,8 @@
      "options": [
       "although",
       "despite",
-      "however"
+      "however",
+      "even though"
      ],
      "correctIndex": 1
     },
@@ -456,7 +1237,8 @@
      "options": [
       "despite",
       "whereas",
-      "however"
+      "however",
+      "in spite of"
      ],
      "correctIndex": 1
     }
@@ -470,7 +1252,8 @@
      "options": [
       "Although",
       "Despite",
-      "However"
+      "However",
+      "Even though"
      ],
      "correctIndex": 1
     },
@@ -479,16 +1262,18 @@
      "options": [
       "Although it was cold, we swam.",
       "Despite the cold, we swam.",
-      "Despite it was cold, we swam."
+      "Despite it was cold, we swam.",
+      "In spite of the cold, we swam."
      ],
      "correctIndex": 2
     },
     {
-     "question": "The film was good. A bit too long, ___ .",
+     "question": "The hotel was miles from the beach. It had a lovely pool, ___.",
      "options": [
       "although",
       "though",
-      "despite"
+      "despite",
+      "whereas"
      ],
      "correctIndex": 1
     },
@@ -497,7 +1282,8 @@
      "options": [
       "Although",
       "Despite",
-      "However"
+      "However",
+      "Even though"
      ],
      "correctIndex": 1
     },
@@ -506,7 +1292,8 @@
      "options": [
       "Although he tried, but he failed.",
       "Although he tried, he failed.",
-      "Despite he tried, he failed."
+      "Despite he tried, he failed.",
+      "In spite of he tried, he failed."
      ],
      "correctIndex": 1
     },
@@ -515,7 +1302,138 @@
      "options": [
       "Despite",
       "In spite of",
-      "Even though"
+      "Even though",
+      "Despite of"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Trotz oder obwohl?",
+   "items": [
+    {
+     "question": "Mum went jogging ___ the icy pavements.",
+     "options": [
+      "in spite of",
+      "even though",
+      "although",
+      "however"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The castle is still open to visitors, ___ parts of it are being repaired.",
+     "options": [
+      "despite",
+      "in spite of",
+      "although",
+      "nevertheless"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ losing the first two sets, the Spanish player won the match.",
+     "options": [
+      "Although",
+      "Despite",
+      "Even though",
+      "However"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The new library is bright and modern, ___ the old one was dark and cramped.",
+     "options": [
+      "despite",
+      "nevertheless",
+      "whereas",
+      "in spite of"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Nobody believed her story. ___, it turned out to be true.",
+     "options": [
+      "Although",
+      "Whereas",
+      "Nevertheless",
+      "Despite"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ his shyness, Finn volunteered to present the project.",
+     "options": [
+      "Even though",
+      "Although",
+      "However",
+      "Despite"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Satzbau und Zeichen",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "The path was steep. However, we reached the top.",
+      "The path was steep, however we reached the top.",
+      "The path was steep. Despite, we reached the top.",
+      "However the path was steep, we reached the top."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Despite ___ all night, the nurse stayed friendly.",
+     "options": [
+      "she worked",
+      "working",
+      "to work",
+      "she was working"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ she had a map, she got lost in the old town.",
+     "options": [
+      "Despite",
+      "Even though",
+      "However",
+      "In spite of"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The museum is free. The special exhibition, ___, costs £8.",
+     "options": [
+      "although",
+      "despite",
+      "however",
+      "whereas"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Despite the fact ___ he is a vegetarian, he works in a butcher's shop.",
+     "options": [
+      "of",
+      "that",
+      "which",
+      "what"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It was only a small mistake, ___ it cost us the whole game.",
+     "options": [
+      "despite",
+      "however",
+      "but",
+      "in spite of"
      ],
      "correctIndex": 2
     }
@@ -550,14 +1468,15 @@
      "wrong": 4,
      "answers": [
       "although",
-      "even though"
+      "even though",
+      "though"
      ]
     },
     {
      "sentence": "In spite the traffic, we arrived on time.",
-     "wrong": 2,
+     "wrong": 1,
      "answers": [
-      "of"
+      "spite of"
      ]
     },
     {
@@ -575,7 +1494,9 @@
      "sentence": "I like him. Although, he can be annoying.",
      "wrong": 3,
      "answers": [
-      "However"
+      "However",
+      "Still",
+      "Nevertheless"
      ]
     }
    ]
@@ -587,28 +1508,28 @@
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
-     "left": "Although it was raining,",
-     "right": "we played football."
+     "left": "Although it was pouring with rain,",
+     "right": "the open-air concert went ahead."
     },
     {
-     "left": "Despite the noise,",
-     "right": "I fell asleep quickly."
+     "left": "Despite the noise from the street,",
+     "right": "the baby didn't wake up."
     },
     {
-     "left": "In spite of being ill,",
-     "right": "she went to work."
+     "left": "In spite of being allergic to cats,",
+     "right": "Nina has two at home."
     },
     {
-     "left": "The hotel was expensive.",
-     "right": "However, the rooms were small."
+     "left": "The hotel was very expensive.",
+     "right": "However, our room was tiny and damp."
     },
     {
-     "left": "Even though he is rich,",
-     "right": "he lives in a small flat."
+     "left": "Even though he is a millionaire,",
+     "right": "my neighbour still drives an old van."
     },
     {
-     "left": "Despite feeling nervous,",
-     "right": "he gave a great speech."
+     "left": "Despite having stage fright,",
+     "right": "Paul sang a solo."
     }
    ]
   },
@@ -675,35 +1596,43 @@
    "format": "free",
    "title": "Umformen",
    "subtitle": "Sätze verbinden",
-   "instruction": "Verbinde die Sätze mit dem Wort in Klammern und schreibe den ganzen Satz.",
+   "instruction": "Verbinde die Sätze mit dem angegebenen Wort und schreibe das Ganze auf.",
    "items": [
     {
-     "task": "It was cold. We went swimming. (although)",
+     "task": "Nutze although: It was foggy. The plane landed safely.",
      "answers": [
-      "Although it was cold, we went swimming.",
-      "We went swimming although it was cold."
+      "Although it was foggy, the plane landed safely.",
+      "The plane landed safely although it was foggy."
      ]
     },
     {
-     "task": "It was cold. We went swimming. (despite)",
+     "task": "Nutze despite: The shoes were expensive. She bought them.",
      "answers": [
-      "Despite the cold, we went swimming.",
-      "We went swimming despite the cold.",
-      "Despite the cold weather, we went swimming."
+      "Despite the high price, she bought the shoes.",
+      "Despite the price, she bought the shoes.",
+      "She bought the shoes despite the high price.",
+      "She bought the shoes despite the price.",
+      "Despite the shoes being expensive, she bought them.",
+      "Despite the fact that the shoes were expensive, she bought them.",
+      "She bought the shoes despite the fact that they were expensive.",
+      "Despite their high price, she bought the shoes.",
+      "Despite their price, she bought the shoes."
      ]
     },
     {
-     "task": "She was ill. She went to school. (in spite of)",
+     "task": "Nutze in spite of: She was ill. She went to school.",
      "answers": [
       "In spite of being ill, she went to school.",
       "In spite of her illness, she went to school.",
-      "She went to school in spite of being ill."
+      "She went to school in spite of being ill.",
+      "She went to school in spite of her illness."
      ]
     },
     {
-     "task": "The film was long. It was exciting. (however)",
+     "task": "Nutze however: The film was long. It was exciting.",
      "answers": [
-      "The film was long. However, it was exciting."
+      "The film was long. However, it was exciting.",
+      "The film was long. It was exciting, however."
      ]
     }
    ]
@@ -715,24 +1644,28 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "Despite it was raining, we went out.",
-     "wrong": 0,
-     "answers": [
-      "Although"
-     ]
-    },
-    {
-     "sentence": "Although the rain, we went out.",
-     "wrong": 0,
-     "answers": [
-      "Despite"
-     ]
-    },
-    {
-     "sentence": "She passed the test although her hard work.",
+     "sentence": "He lost the race although all his training.",
      "wrong": 4,
      "answers": [
-      "despite"
+      "despite",
+      "in spite of"
+     ]
+    },
+    {
+     "sentence": "We booked the trip although the high price.",
+     "wrong": 4,
+     "answers": [
+      "despite",
+      "in spite of"
+     ]
+    },
+    {
+     "sentence": "Despite she is eighty, my gran still cycles.",
+     "wrong": 0,
+     "answers": [
+      "Although",
+      "Even though",
+      "Though"
      ]
     },
     {
@@ -742,24 +1675,27 @@
       4
      ],
      "answers": [
-      "in spite of"
+      "although",
+      "even though",
+      "though"
      ]
     },
     {
-     "sentence": "Despite of the noise, I fell asleep.",
+     "sentence": "Despite of her cold, Amira sang in the choir.",
      "wrong": [
       0,
       1
      ],
      "answers": [
-      "Despite"
+      "Despite",
+      "In spite of"
      ]
     },
     {
-     "sentence": "However he was ill, he went to school.",
-     "wrong": 0,
+     "sentence": "Despite be the youngest, Leo is the team captain.",
+     "wrong": 1,
      "answers": [
-      "Although"
+      "being"
      ]
     }
    ]
@@ -770,12 +1706,341 @@
    "subtitle": "Gegensätze",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "despite the cold weather we went swimming",
-    "although she was tired she finished the book",
-    "in spite of his injury he won the race",
-    "he failed the exam although he had studied hard",
-    "despite being hungry she didn't eat anything"
+    "Despite the cold water, we went swimming.",
+    "Although she was tired, she finished the book.",
+    "In spite of his injury, he won the race.",
+    "Although he had studied hard, he failed the exam.",
+    "Despite being hungry, she didn't eat anything."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Obwohl und trotz",
+   "instruction": "Übersetze den Satz ins Englische und schreibe ihn ganz auf.",
+   "items": [
+    {
+     "task": "Obwohl ich müde bin, kann ich nicht schlafen.",
+     "answers": [
+      "Although I am tired, I can't sleep.",
+      "Although I am tired, I can't get to sleep.",
+      "Although I am tired, I can't fall asleep.",
+      "Although I am tired, I cannot sleep.",
+      "Although I am tired, I cannot get to sleep.",
+      "Although I am tired, I cannot fall asleep.",
+      "Even though I am tired, I can't sleep.",
+      "Even though I am tired, I can't get to sleep.",
+      "Even though I am tired, I can't fall asleep.",
+      "Even though I am tired, I cannot sleep.",
+      "Even though I am tired, I cannot get to sleep.",
+      "Even though I am tired, I cannot fall asleep.",
+      "Though I am tired, I can't sleep.",
+      "Though I am tired, I can't get to sleep.",
+      "Though I am tired, I can't fall asleep.",
+      "Though I am tired, I cannot sleep.",
+      "Though I am tired, I cannot get to sleep.",
+      "Though I am tired, I cannot fall asleep.",
+      "I can't sleep although I am tired.",
+      "I can't sleep even though I am tired.",
+      "I can't sleep though I am tired.",
+      "I can't get to sleep although I am tired.",
+      "I can't get to sleep even though I am tired.",
+      "I can't get to sleep though I am tired.",
+      "I can't fall asleep although I am tired.",
+      "I can't fall asleep even though I am tired.",
+      "I can't fall asleep though I am tired.",
+      "I cannot sleep although I am tired.",
+      "I cannot sleep even though I am tired.",
+      "I cannot sleep though I am tired.",
+      "I cannot get to sleep although I am tired.",
+      "I cannot get to sleep even though I am tired.",
+      "I cannot get to sleep though I am tired.",
+      "I cannot fall asleep although I am tired.",
+      "I cannot fall asleep even though I am tired.",
+      "I cannot fall asleep though I am tired."
+     ]
+    },
+    {
+     "task": "Trotz des starken Windes segelten sie weiter.",
+     "answers": [
+      "Despite the strong wind, they carried on sailing.",
+      "Despite the strong wind, they continued sailing.",
+      "Despite the strong wind, they continued to sail.",
+      "Despite the strong wind, they kept sailing.",
+      "Despite the strong wind, they sailed on.",
+      "Despite the strong wind, they went on sailing.",
+      "Despite the strong wind, they kept on sailing.",
+      "In spite of the strong wind, they carried on sailing.",
+      "In spite of the strong wind, they continued sailing.",
+      "In spite of the strong wind, they continued to sail.",
+      "In spite of the strong wind, they kept sailing.",
+      "In spite of the strong wind, they sailed on.",
+      "In spite of the strong wind, they went on sailing.",
+      "In spite of the strong wind, they kept on sailing.",
+      "They carried on sailing despite the strong wind.",
+      "They carried on sailing in spite of the strong wind.",
+      "They continued sailing despite the strong wind.",
+      "They continued sailing in spite of the strong wind.",
+      "They continued to sail despite the strong wind.",
+      "They continued to sail in spite of the strong wind.",
+      "They kept sailing despite the strong wind.",
+      "They kept sailing in spite of the strong wind.",
+      "They sailed on despite the strong wind.",
+      "They sailed on in spite of the strong wind.",
+      "They went on sailing despite the strong wind.",
+      "They went on sailing in spite of the strong wind."
+     ]
+    },
+    {
+     "task": "Das Zimmer war klein. Es war jedoch sehr gemütlich.",
+     "answers": [
+      "The room was small. However, it was very cosy.",
+      "The room was small. However, it was very comfortable.",
+      "The room was small. Nevertheless, it was very cosy.",
+      "The room was small. Nevertheless, it was very comfortable.",
+      "The room was small. It was very cosy, however.",
+      "The room was small. It was very cosy, though.",
+      "The room was small. It was very comfortable, however.",
+      "The room was small. It was very comfortable, though."
+     ]
+    },
+    {
+     "task": "Meine Oma liest gern, während mein Opa lieber fernsieht.",
+     "answers": [
+      "My grandma likes reading, whereas my grandpa prefers watching TV.",
+      "My grandma likes reading, whereas my grandpa prefers watching television.",
+      "My grandma likes reading, whereas my grandpa prefers to watch TV.",
+      "My grandma likes reading, whereas my grandad prefers watching TV.",
+      "My grandma likes reading, whereas my grandad prefers watching television.",
+      "My grandma likes reading, whereas my grandad prefers to watch TV.",
+      "My grandma likes reading, while my grandpa prefers watching TV.",
+      "My grandma likes reading, while my grandpa prefers watching television.",
+      "My grandma likes reading, while my grandpa prefers to watch TV.",
+      "My grandma likes reading, while my grandad prefers watching TV.",
+      "My grandma likes reading, while my grandad prefers watching television.",
+      "My grandma likes reading, while my grandad prefers to watch TV.",
+      "My grandma loves reading, whereas my grandpa prefers watching TV.",
+      "My grandma loves reading, whereas my grandpa prefers watching television.",
+      "My grandma loves reading, whereas my grandpa prefers to watch TV.",
+      "My grandma loves reading, whereas my grandad prefers watching TV.",
+      "My grandma loves reading, whereas my grandad prefers watching television.",
+      "My grandma loves reading, whereas my grandad prefers to watch TV.",
+      "My grandma loves reading, while my grandpa prefers watching TV.",
+      "My grandma loves reading, while my grandpa prefers watching television.",
+      "My grandma loves reading, while my grandpa prefers to watch TV.",
+      "My grandma loves reading, while my grandad prefers watching TV.",
+      "My grandma loves reading, while my grandad prefers watching television.",
+      "My grandma loves reading, while my grandad prefers to watch TV.",
+      "My grandma enjoys reading, whereas my grandpa prefers watching TV.",
+      "My grandma enjoys reading, whereas my grandpa prefers watching television.",
+      "My grandma enjoys reading, whereas my grandpa prefers to watch TV.",
+      "My grandma enjoys reading, whereas my grandad prefers watching TV.",
+      "My grandma enjoys reading, whereas my grandad prefers watching television.",
+      "My grandma enjoys reading, whereas my grandad prefers to watch TV.",
+      "My grandma enjoys reading, while my grandpa prefers watching TV.",
+      "My grandma enjoys reading, while my grandpa prefers watching television.",
+      "My grandma enjoys reading, while my grandpa prefers to watch TV.",
+      "My grandma enjoys reading, while my grandad prefers watching TV.",
+      "My grandma enjoys reading, while my grandad prefers watching television.",
+      "My grandma enjoys reading, while my grandad prefers to watch TV.",
+      "My gran likes reading, whereas my grandpa prefers watching TV.",
+      "My gran likes reading, whereas my grandpa prefers watching television.",
+      "My gran likes reading, whereas my grandpa prefers to watch TV.",
+      "My gran likes reading, whereas my grandad prefers watching TV.",
+      "My gran likes reading, whereas my grandad prefers watching television.",
+      "My gran likes reading, whereas my grandad prefers to watch TV.",
+      "My gran likes reading, while my grandpa prefers watching TV.",
+      "My gran likes reading, while my grandpa prefers watching television.",
+      "My gran likes reading, while my grandpa prefers to watch TV.",
+      "My gran likes reading, while my grandad prefers watching TV.",
+      "My gran likes reading, while my grandad prefers watching television.",
+      "My gran likes reading, while my grandad prefers to watch TV.",
+      "My gran loves reading, whereas my grandpa prefers watching TV.",
+      "My gran loves reading, whereas my grandpa prefers watching television.",
+      "My gran loves reading, whereas my grandpa prefers to watch TV.",
+      "My gran loves reading, whereas my grandad prefers watching TV.",
+      "My gran loves reading, whereas my grandad prefers watching television.",
+      "My gran loves reading, whereas my grandad prefers to watch TV.",
+      "My gran loves reading, while my grandpa prefers watching TV.",
+      "My gran loves reading, while my grandpa prefers watching television.",
+      "My gran loves reading, while my grandpa prefers to watch TV.",
+      "My gran loves reading, while my grandad prefers watching TV.",
+      "My gran loves reading, while my grandad prefers watching television.",
+      "My gran loves reading, while my grandad prefers to watch TV.",
+      "My gran enjoys reading, whereas my grandpa prefers watching TV.",
+      "My gran enjoys reading, whereas my grandpa prefers watching television.",
+      "My gran enjoys reading, whereas my grandpa prefers to watch TV.",
+      "My gran enjoys reading, whereas my grandad prefers watching TV.",
+      "My gran enjoys reading, whereas my grandad prefers watching television.",
+      "My gran enjoys reading, whereas my grandad prefers to watch TV.",
+      "My gran enjoys reading, while my grandpa prefers watching TV.",
+      "My gran enjoys reading, while my grandpa prefers watching television.",
+      "My gran enjoys reading, while my grandpa prefers to watch TV.",
+      "My gran enjoys reading, while my grandad prefers watching TV.",
+      "My gran enjoys reading, while my grandad prefers watching television.",
+      "My gran enjoys reading, while my grandad prefers to watch TV.",
+      "My grandma likes to read, whereas my grandpa prefers watching TV.",
+      "My grandma likes to read, whereas my grandpa prefers watching television.",
+      "My grandma likes to read, whereas my grandpa prefers to watch TV.",
+      "My grandma likes to read, whereas my grandad prefers watching TV.",
+      "My grandma likes to read, whereas my grandad prefers watching television.",
+      "My grandma likes to read, whereas my grandad prefers to watch TV.",
+      "My grandma likes to read, while my grandpa prefers watching TV.",
+      "My grandma likes to read, while my grandpa prefers watching television.",
+      "My grandma likes to read, while my grandpa prefers to watch TV.",
+      "My grandma likes to read, while my grandad prefers watching TV.",
+      "My grandma likes to read, while my grandad prefers watching television.",
+      "My grandma likes to read, while my grandad prefers to watch TV.",
+      "My gran likes to read, whereas my grandpa prefers watching TV.",
+      "My gran likes to read, whereas my grandpa prefers watching television.",
+      "My gran likes to read, whereas my grandpa prefers to watch TV.",
+      "My gran likes to read, whereas my grandad prefers watching TV.",
+      "My gran likes to read, whereas my grandad prefers watching television.",
+      "My gran likes to read, whereas my grandad prefers to watch TV.",
+      "My gran likes to read, while my grandpa prefers watching TV.",
+      "My gran likes to read, while my grandpa prefers watching television.",
+      "My gran likes to read, while my grandpa prefers to watch TV.",
+      "My gran likes to read, while my grandad prefers watching TV.",
+      "My gran likes to read, while my grandad prefers watching television.",
+      "My gran likes to read, while my grandad prefers to watch TV."
+     ]
+    },
+    {
+     "task": "Sie nahm den Job an, obwohl er schlecht bezahlt war.",
+     "answers": [
+      "She took the job although it was badly paid.",
+      "She took the job although it was poorly paid.",
+      "She took the job even though it was badly paid.",
+      "She took the job even though it was poorly paid.",
+      "She took the job though it was badly paid.",
+      "She took the job though it was poorly paid.",
+      "She accepted the job although it was badly paid.",
+      "She accepted the job although it was poorly paid.",
+      "She accepted the job even though it was badly paid.",
+      "She accepted the job even though it was poorly paid.",
+      "She accepted the job though it was badly paid.",
+      "She accepted the job though it was poorly paid.",
+      "Although the job was badly paid, she took it.",
+      "Although the job was badly paid, she took the job.",
+      "Although the job was badly paid, she accepted it.",
+      "Although the job was badly paid, she accepted the job.",
+      "Although the job was poorly paid, she took it.",
+      "Although the job was poorly paid, she took the job.",
+      "Although the job was poorly paid, she accepted it.",
+      "Although the job was poorly paid, she accepted the job.",
+      "Although it was badly paid, she took it.",
+      "Although it was badly paid, she took the job.",
+      "Although it was badly paid, she accepted it.",
+      "Although it was badly paid, she accepted the job.",
+      "Although it was poorly paid, she took it.",
+      "Although it was poorly paid, she took the job.",
+      "Although it was poorly paid, she accepted it.",
+      "Although it was poorly paid, she accepted the job.",
+      "Even though the job was badly paid, she took it.",
+      "Even though the job was badly paid, she took the job.",
+      "Even though the job was badly paid, she accepted it.",
+      "Even though the job was badly paid, she accepted the job.",
+      "Even though the job was poorly paid, she took it.",
+      "Even though the job was poorly paid, she took the job.",
+      "Even though the job was poorly paid, she accepted it.",
+      "Even though the job was poorly paid, she accepted the job.",
+      "Even though it was badly paid, she took it.",
+      "Even though it was badly paid, she took the job.",
+      "Even though it was badly paid, she accepted it.",
+      "Even though it was badly paid, she accepted the job.",
+      "Even though it was poorly paid, she took it.",
+      "Even though it was poorly paid, she took the job.",
+      "Even though it was poorly paid, she accepted it.",
+      "Even though it was poorly paid, she accepted the job."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Doppelt und falsch verbunden",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig auf.",
+   "items": [
+    {
+     "task": "Despite she has a car, she walks to work.",
+     "answers": [
+      "Although she has a car, she walks to work.",
+      "Even though she has a car, she walks to work.",
+      "Though she has a car, she walks to work.",
+      "Despite having a car, she walks to work.",
+      "In spite of having a car, she walks to work."
+     ]
+    },
+    {
+     "task": "Even though the test was hard, but everyone passed.",
+     "answers": [
+      "Even though the test was hard, everyone passed.",
+      "Although the test was hard, everyone passed.",
+      "The test was hard, but everyone passed."
+     ]
+    },
+    {
+     "task": "The team played badly. Despite, they won.",
+     "answers": [
+      "The team played badly. However, they won.",
+      "The team played badly. Nevertheless, they won.",
+      "The team played badly. Still, they won.",
+      "The team played badly. Even so, they won.",
+      "The team played badly. Despite this, they won.",
+      "Although the team played badly, they won.",
+      "Even though the team played badly, they won."
+     ]
+    },
+    {
+     "task": "In spite of he is rich, he lives simply.",
+     "answers": [
+      "Although he is rich, he lives simply.",
+      "Even though he is rich, he lives simply.",
+      "Though he is rich, he lives simply.",
+      "In spite of being rich, he lives simply.",
+      "Despite being rich, he lives simply.",
+      "In spite of the fact that he is rich, he lives simply."
+     ]
+    },
+    {
+     "task": "Although her broken arm, she wrote the exam.",
+     "answers": [
+      "Despite her broken arm, she wrote the exam.",
+      "Despite her broken arm, she took the exam.",
+      "Despite her broken arm, she sat the exam.",
+      "In spite of her broken arm, she wrote the exam.",
+      "In spite of her broken arm, she took the exam.",
+      "In spite of her broken arm, she sat the exam.",
+      "Although she had a broken arm, she wrote the exam.",
+      "Although her arm was broken, she wrote the exam."
+     ]
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Obwohl oder trotz?",
+   "Aber, jedoch, während"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Trotz + -ing",
+   "Satz oder Nomen?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Vom Satz zum Nomen",
+   "Ganze Satzteile"
+  ],
+  "profi": [
+   "",
+   "Mehrere Lücken"
+  ]
+ }
 }

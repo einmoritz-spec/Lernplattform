@@ -8,19 +8,19 @@
    "example": "Smoking is bad for your [health]."
   },
   {
-   "en": "healthy",
-   "de": "gesund",
-   "example": "Vegetables are [healthy]."
+   "en": "disease",
+   "de": "(ansteckende oder schwere) Krankheit",
+   "example": "Malaria is a [disease] that is spread by mosquitoes."
   },
   {
    "en": "illness",
-   "de": "Krankheit",
+   "de": "Krankheit, Leiden",
    "example": "He missed school because of a long [illness]."
   },
   {
    "en": "to feel sick",
-   "de": "sich krank fühlen",
-   "example": "I [feel sick] after that roller coaster."
+   "de": "mir ist schlecht",
+   "example": "Please don't offer me any food – I [feel sick] after that roller coaster."
   },
   {
    "en": "symptom",
@@ -58,9 +58,9 @@
    "example": "Exams can cause a lot of [stress]."
   },
   {
-   "en": "to relax",
-   "de": "sich entspannen",
-   "example": "Yoga helps me [relax]."
+   "en": "germs",
+   "de": "Krankheitserreger, Keime",
+   "example": "Wash your hands to get rid of [germs]."
   },
   {
    "en": "habit",
@@ -78,9 +78,9 @@
    "example": "Burgers and chips are [junk food]."
   },
   {
-   "en": "appointment (with a doctor)",
-   "de": "Termin (beim Arzt)",
-   "example": "I've got an [appointment] with the dentist at three."
+   "en": "check-up",
+   "de": "Vorsorgeuntersuchung",
+   "example": "I go to the dentist for a [check-up] twice a year."
   },
   {
    "en": "to prevent",
@@ -93,9 +93,9 @@
    "example": "Talking about your feelings is good for your [mental health]."
   },
   {
-   "en": "sleep",
-   "de": "Schlaf",
-   "example": "Teenagers need about nine hours of [sleep]."
+   "en": "contagious",
+   "de": "ansteckend",
+   "example": "Yawning is [contagious]: when one person starts, everybody does it."
   },
   {
    "en": "treatment",
@@ -108,9 +108,9 @@
    "example": "Fast food is often [unhealthy]."
   },
   {
-   "en": "vitamins",
-   "de": "Vitamine",
-   "example": "Oranges contain lots of [vitamins]."
+   "en": "sickness bug",
+   "de": "Magen-Darm-Infekt (wörtlich: „Übelkeits-Virus“)",
+   "example": "Half the class is at home with a [sickness bug]."
   },
   {
    "en": "overweight",
@@ -123,9 +123,9 @@
    "example": "He missed the match because of an [injury]."
   },
   {
-   "en": "medicine",
-   "de": "Medikament",
-   "example": "Take this [medicine] twice a day."
+   "en": "painkiller",
+   "de": "Schmerzmittel",
+   "example": "The dentist gave me a [painkiller] for my toothache."
   },
   {
    "en": "addicted",
@@ -136,6 +136,79 @@
    "en": "to give up",
    "de": "aufgeben, aufhören mit",
    "example": "My dad [gave up] smoking last year."
+  },
+  {
+   "en": "allergy",
+   "de": "Allergie",
+   "example": "I've got a nut [allergy], so I can't eat that cake."
+  },
+  {
+   "en": "to faint",
+   "de": "ohnmächtig werden",
+   "example": "It was so hot that I thought I was going to [faint].",
+   "hint": "ein Wort"
+  },
+  {
+   "en": "to get enough sleep",
+   "de": "genug Schlaf bekommen",
+   "example": "You can't concentrate if you don't [get enough sleep]."
+  },
+  {
+   "en": "to keep fit",
+   "de": "sich fit halten",
+   "example": "My grandma goes swimming every day to [keep fit].",
+   "hint": "mit „keep“"
+  },
+  {
+   "en": "to put on weight",
+   "de": "zunehmen",
+   "example": "If you eat lots of sweets and never move, you'll [put on weight].",
+   "hint": "Wendung mit „put“"
+  },
+  {
+   "en": "to lose weight",
+   "de": "abnehmen",
+   "example": "He wants to [lose weight], so he's eating less and cycling more."
+  },
+  {
+   "en": "nutrition",
+   "de": "Ernährungslehre, Nährstoffversorgung",
+   "example": "Good [nutrition] is especially important for growing children."
+  },
+  {
+   "en": "nutritious",
+   "de": "nahrhaft",
+   "example": "Lentils are cheap and very [nutritious]."
+  },
+  {
+   "en": "protein",
+   "de": "Eiweiß (Nährstoff)",
+   "example": "Eggs, beans and fish contain a lot of [protein]."
+  },
+  {
+   "en": "fibre",
+   "de": "Ballaststoffe",
+   "example": "Wholemeal bread is rich in [fibre]."
+  },
+  {
+   "en": "ready meal",
+   "de": "Fertiggericht",
+   "example": "A [ready meal] is quick, but it often contains too much salt."
+  },
+  {
+   "en": "vegetarian",
+   "de": "vegetarisch",
+   "example": "She doesn't eat meat or fish because she follows a [vegetarian] diet."
+  },
+  {
+   "en": "immune system",
+   "de": "Immunsystem, Abwehrkräfte",
+   "example": "Sleep and fresh air help your [immune system] to fight illnesses."
+  },
+  {
+   "en": "vaccination",
+   "de": "Impfung (förmliches Wort)",
+   "example": "You need a [vaccination] before you travel to some countries."
   }
  ]
 }

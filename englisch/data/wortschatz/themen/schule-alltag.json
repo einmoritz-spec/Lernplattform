@@ -49,8 +49,8 @@
   },
   {
    "en": "exam",
-   "de": "Klassenarbeit / Prüfung",
-   "example": "We have a maths [exam] on Friday."
+   "de": "Prüfung, Examen",
+   "example": "She passed her A-level maths [exam] last summer."
   },
   {
    "en": "to learn",
@@ -65,7 +65,7 @@
   {
    "en": "pupil",
    "de": "Schüler(in)",
-   "example": "There are 28 [pupils] in my class."
+   "example": "Our primary school has about six hundred [pupils]."
   },
   {
    "en": "headteacher",
@@ -95,7 +95,7 @@
   {
    "en": "pencil",
    "de": "Bleistift",
-   "example": "Use a [pencil] for drawing."
+   "example": "Draw it in [pencil] first, so you can rub it out."
   },
   {
    "en": "schoolbag",
@@ -164,7 +164,7 @@
   },
   {
    "en": "test",
-   "de": "Test, Arbeit",
+   "de": "Test (kurze Arbeit)",
    "example": "We have a vocabulary [test] tomorrow."
   },
   {

@@ -223,6 +223,7 @@ export function gapHint(w, word){
     de = first;
     for(const m of more){ if(`${de}, ${m}`.length > 60) break; de += `, ${m}`; }
   }
+  if(w.hint) de += `; ${w.hint}`;   // hint: grenzt Synonyme ab, z. B. „nicht: answer“
   const n = s => String(s).toLowerCase().replace(/\(.*?\)/g, '').replace(/[.,!?…–—"“”]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^to /, '');
   const same = String(w.en).split(/\s*[/;]\s*/).map(n).includes(n(word));
   return same ? de : `${de}; Form anpassen`;

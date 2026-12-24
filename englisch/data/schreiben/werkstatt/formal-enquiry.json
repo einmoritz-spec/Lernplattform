@@ -19,12 +19,12 @@
   },
   {
    "prompt": "You are planning a class trip to Edinburgh. Write an email to a youth hostel asking about beds for 25 pupils and three teachers, meals, prices and a possible group discount.",
-   "sample": "Subject: Enquiry about group accommodation<br><br>Dear Sir or Madam,<br><br>I am a teacher at a grammar school in Germany, and I am planning a class trip to Edinburgh from 15 to 19 May. We would be 25 pupils and three teachers. Could you please tell me whether you have enough beds for this period? I would also like to know the price per person, whether breakfast and dinner are included, and whether you offer a group discount.<br><br>I would be grateful for a reply by the end of the month.<br><br>Yours faithfully,<br>Mr Hartmann",
+   "sample": "Subject: Enquiry about group accommodation<br><br>Dear Sir or Madam,<br><br>I am a pupil at a grammar school in Germany, and I am writing on behalf of my class. We are planning a trip to Edinburgh from 15 to 19 May with 25 pupils and three teachers. Could you please tell me whether you have enough beds for this period? I would also like to know the price per person, whether breakfast and dinner are included, and whether you offer a group discount.<br><br>I would be grateful for a reply by the end of the month.<br><br>Yours faithfully,<br>Tom Hartmann",
    "words": "70–110 Wörter"
   },
   {
    "prompt": "You have found an advert for an English-language theatre workshop for teenagers in Dublin. Write an email asking for more information about dates, costs, requirements and whether accommodation is available.",
-   "sample": "Dear Sir or Madam,<br><br>I have seen your advert for the summer theatre workshop on your website, and I am very interested in taking part. I am 16 and have been acting in my school's drama club for three years. Could you tell me the exact dates and how much the workshop costs? I would also like to know if there are any requirements, for example an audition, and whether you can help with finding accommodation.<br><br>Thank you very much in advance.<br><br>Kind regards,<br>Lara Neumann",
+   "sample": "Dear Sir or Madam,<br><br>I have seen your advert for the summer theatre workshop on your website, and I am very interested in taking part. I am 16 and have been acting in my school's drama club for three years. Could you tell me the exact dates and how much the workshop costs? I would also like to know if there are any requirements, for example an audition, and whether you can help with finding accommodation.<br><br>Thank you very much in advance.<br><br>Yours faithfully,<br>Lara Neumann",
    "words": "70–100 Wörter"
   }
  ]

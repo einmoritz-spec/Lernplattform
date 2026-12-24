@@ -14,13 +14,13 @@
   },
   {
    "en": "embryo",
-   "de": "Embryo",
-   "example": "Changes to an [embryo] are passed on."
+   "de": "Keimling im Frühstadium",
+   "example": "At this early stage, the [embryo] is only a few millimetres long."
   },
   {
    "en": "designer baby",
-   "de": "Designerbaby",
-   "example": "Critics warn against [designer babies]."
+   "de": "Wunschkind nach genetischem Bauplan",
+   "example": "Critics fear parents might one day order a [designer baby]."
   },
   {
    "en": "hereditary disease",
@@ -30,7 +30,7 @@
   {
    "en": "to clone",
    "de": "klonen",
-   "example": "Dolly the sheep was the first [cloned] mammal."
+   "example": "In 1996, scientists in Scotland managed to [clone] a sheep."
   },
   {
    "en": "animal testing",
@@ -43,14 +43,14 @@
    "example": "Should [organ donation] be the default?"
   },
   {
-   "en": "artificial intelligence",
-   "de": "künstliche Intelligenz",
-   "example": "Who is responsible when [artificial intelligence] makes mistakes?"
+   "en": "stem cell",
+   "de": "Stammzelle",
+   "example": "A [stem cell] can develop into many different types of cell."
   },
   {
-   "en": "algorithm",
-   "de": "Algorithmus",
-   "example": "An [algorithm] decides what you see online."
+   "en": "genome",
+   "de": "Erbgut, Genom",
+   "example": "Scientists finished mapping the human [genome] in the early 2000s."
   },
   {
    "en": "data protection",
@@ -58,9 +58,9 @@
    "example": "[Data protection] laws are strict in the EU."
   },
   {
-   "en": "surveillance",
-   "de": "Überwachung",
-   "example": "Facial recognition makes mass [surveillance] possible."
+   "en": "clinical trial",
+   "de": "klinische Studie",
+   "example": "The new drug is being tested in a [clinical trial]."
   },
   {
    "en": "to regulate",
@@ -101,6 +101,101 @@
    "en": "scientific breakthrough",
    "de": "wissenschaftlicher Durchbruch",
    "example": "CRISPR was a [scientific breakthrough]."
+  },
+  {
+   "en": "placebo",
+   "de": "Scheinmedikament",
+   "example": "Half of the patients were given a [placebo] with no active ingredient."
+  },
+  {
+   "en": "euthanasia",
+   "de": "Sterbehilfe",
+   "example": "[Euthanasia] is legal in the Netherlands under strict conditions."
+  },
+  {
+   "en": "abortion",
+   "de": "Schwangerschaftsabbruch",
+   "example": "The debate about [abortion] divides many societies."
+  },
+  {
+   "en": "fertility treatment",
+   "de": "Kinderwunschbehandlung",
+   "example": "After years of trying, the couple started [fertility treatment]."
+  },
+  {
+   "en": "organ transplant",
+   "de": "Organverpflanzung",
+   "example": "He needed an [organ transplant] to survive."
+  },
+  {
+   "en": "genetically modified",
+   "de": "gentechnisch verändert",
+   "example": "In the EU, [genetically modified] food must be labelled."
+  },
+  {
+   "en": "to prohibit",
+   "de": "untersagen",
+   "example": "Many countries [prohibit] the cloning of humans."
+  },
+  {
+   "en": "to permit",
+   "de": "gestatten",
+   "example": "The law does not [permit] research on embryos older than 14 days."
+  },
+  {
+   "en": "to justify",
+   "de": "rechtfertigen",
+   "example": "Can the possible cures [justify] the risks?"
+  },
+  {
+   "en": "to outweigh",
+   "de": "überwiegen",
+   "example": "For most patients, the benefits clearly [outweigh] the dangers."
+  },
+  {
+   "en": "to interfere with",
+   "de": "eingreifen in",
+   "example": "Some people believe we should not [interfere with] nature."
+  },
+  {
+   "en": "to eradicate",
+   "de": "ausrotten (Krankheit)",
+   "example": "Vaccination helped to [eradicate] smallpox."
+  },
+  {
+   "en": "to diagnose",
+   "de": "diagnostizieren",
+   "example": "Modern scans help doctors to [diagnose] tumours early."
+  },
+  {
+   "en": "ethics committee",
+   "de": "Ethikkommission",
+   "example": "An [ethics committee] has to approve the study first."
+  },
+  {
+   "en": "informed",
+   "de": "gut unterrichtet, aufgeklärt",
+   "example": "Patients must be able to make an [informed] decision."
+  },
+  {
+   "en": "irreversible",
+   "de": "unumkehrbar",
+   "example": "Changes to the germ line are [irreversible]."
+  },
+  {
+   "en": "controversy",
+   "de": "Streit, Kontroverse",
+   "example": "The experiment caused a huge [controversy] around the world."
+  },
+  {
+   "en": "integrity",
+   "de": "Redlichkeit, Integrität",
+   "example": "Scientific [integrity] means reporting results honestly, even disappointing ones."
+  },
+  {
+   "en": "to falsify",
+   "de": "fälschen (Daten)",
+   "example": "The researcher lost his job because he had tried to [falsify] data."
   }
  ]
 }

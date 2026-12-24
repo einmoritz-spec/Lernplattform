@@ -25,6 +25,57 @@
       "of"
      ]
     ]
+   },
+   {
+    "title": "Our New Puppy",
+    "text": "We've got a new puppy, and I'm very happy ___ him. He belongs ___ the whole family, but I look ___ him most of the time. He is afraid ___ the vacuum cleaner. When I call him, he doesn't always listen ___ me. He just looks ___ me and wags his tail.",
+    "blanks": [
+     [
+      "with",
+      "about"
+     ],
+     [
+      "to"
+     ],
+     [
+      "after"
+     ],
+     [
+      "of"
+     ],
+     [
+      "to"
+     ],
+     [
+      "at"
+     ]
+    ]
+   },
+   {
+    "title": "School Trip",
+    "text": "Our class is really excited ___ the trip to the coast. Some of us are not very good ___ getting up early, so we mustn't be late ___ the bus. Mr Adams says we have to pay ___ the boat tour ourselves. I'm interested ___ the lighthouse, but my friend only thinks ___ food.",
+    "blanks": [
+     [
+      "about",
+      "for"
+     ],
+     [
+      "at"
+     ],
+     [
+      "for"
+     ],
+     [
+      "for"
+     ],
+     [
+      "in"
+     ],
+     [
+      "about",
+      "of"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -45,7 +96,60 @@
       "with"
      ],
      [
+      "about",
+      "of"
+     ]
+    ]
+   },
+   {
+    "title": "The Band",
+    "text": "Jamie dreams ___ playing in a famous band. He spends most of his pocket money ___ guitar strings. His parents don't always agree ___ him about practising at night, and the neighbours have complained ___ it twice. Still, they are proud ___ him. Next month he is going to take part ___ a competition.",
+    "blanks": [
+     [
+      "of",
       "about"
+     ],
+     [
+      "on"
+     ],
+     [
+      "with"
+     ],
+     [
+      "about",
+      "of"
+     ],
+     [
+      "of"
+     ],
+     [
+      "in"
+     ]
+    ]
+   },
+   {
+    "title": "A Quiet Weekend",
+    "text": "I wanted to concentrate ___ my history project, but my sister asked me ___ help. She was worried ___ her maths test. At first I was a bit annoyed ___ her, but then I remembered how bad I used to be ___ fractions. In the end she thanked me ___ explaining them.",
+    "blanks": [
+     [
+      "on"
+     ],
+     [
+      "for"
+     ],
+     [
+      "about"
+     ],
+     [
+      "with",
+      "at",
+      "by"
+     ],
+     [
+      "at"
+     ],
+     [
+      "for"
      ]
     ]
    }
@@ -72,6 +176,91 @@
      ],
      [
       "of"
+     ]
+    ]
+   },
+   {
+    "title": "The Missing Cake",
+    "text": "When the cake disappeared, Dad immediately accused the dog ___ eating it. My brother, who is famous ___ his sweet tooth, insisted ___ his innocence. Mum wasn't convinced ___ either story. She reminded us ___ the crumbs on the stairs and blamed my brother ___ the whole thing. He finally apologised ___ lying.",
+    "blanks": [
+     [
+      "of"
+     ],
+     [
+      "for"
+     ],
+     [
+      "on"
+     ],
+     [
+      "by"
+     ],
+     [
+      "of"
+     ],
+     [
+      "for"
+     ],
+     [
+      "for"
+     ]
+    ]
+   },
+   {
+    "title": "A Charity Run",
+    "text": "Our school succeeded ___ raising over two thousand pounds. The money will be spent ___ equipment for a local hospital. Many people congratulated the organisers ___ their work. Not everyone was capable ___ running five kilometres, so some walked instead. Heavy rain did not prevent them ___ finishing, and nobody suffered ___ more than wet socks.",
+    "blanks": [
+     [
+      "in"
+     ],
+     [
+      "on"
+     ],
+     [
+      "on"
+     ],
+     [
+      "of"
+     ],
+     [
+      "from"
+     ],
+     [
+      "from"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A Speech to New Pupils",
+    "text": "Some of you may be nervous ___ starting here, and that is nothing to be ashamed ___. Most of us are not used ___ being the youngest again. You can always rely ___ your tutor. We don't object ___ questions; on the contrary, we insist ___ them. Take part ___ as much as you can, and soon you will be looking forward ___ coming here every morning.",
+    "blanks": [
+     [
+      "about"
+     ],
+     [
+      "of"
+     ],
+     [
+      "to"
+     ],
+     [
+      "on",
+      "upon"
+     ],
+     [
+      "to"
+     ],
+     [
+      "on",
+      "upon"
+     ],
+     [
+      "in"
+     ],
+     [
+      "to"
      ]
     ]
    }
@@ -117,15 +306,15 @@
      ]
     },
     {
-     "sentence": "She is good ___ drawing.",
+     "sentence": "Can you listen ___ me for a minute?",
      "answers": [
-      "at"
+      "to"
      ]
     }
    ],
    [
     {
-     "sentence": "We are looking ___ our keys.",
+     "sentence": "I can't find my glasses. I've been looking ___ them all morning. (suchen)",
      "answers": [
       "for"
      ]
@@ -134,7 +323,8 @@
      "sentence": "He is bored ___ this lesson.",
      "answers": [
       "with",
-      "of"
+      "of",
+      "by"
      ]
     },
     {
@@ -159,6 +349,85 @@
      "sentence": "She is engaged ___ a nice man.",
      "answers": [
       "to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We usually listen ___ the radio at breakfast.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "Look ___ this photo. Isn't it funny?",
+     "answers": [
+      "at"
+     ]
+    },
+    {
+     "sentence": "Don't forget to ask ___ the bill. (um etwas bitten)",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "Whose turn is it to pay ___ the ice cream?",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "This camera belongs ___ our school.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "We talked ___ our holiday plans all evening.",
+     "answers": [
+      "about"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My dad is very keen ___ gardening.",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "The box was full ___ old comics.",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "Why are you so angry ___ me?",
+     "answers": [
+      "with",
+      "at"
+     ]
+    },
+    {
+     "sentence": "That singer is very popular ___ teenagers.",
+     "answers": [
+      "with",
+      "among"
+     ]
+    },
+    {
+     "sentence": "Our neighbours are always kind ___ us.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "I'm really sorry ___ the broken window.",
+     "answers": [
+      "about",
+      "for"
      ]
     }
    ]
@@ -186,13 +455,14 @@
     {
      "sentence": "They complained ___ the noise.",
      "answers": [
-      "about"
+      "about",
+      "of"
      ]
     },
     {
-     "sentence": "This decision depends ___ you.",
+     "sentence": "Stop laughing ___ my haircut!",
      "answers": [
-      "on"
+      "at"
      ]
     },
     {
@@ -202,9 +472,9 @@
      ]
     },
     {
-     "sentence": "He's proud ___ his achievements.",
+     "sentence": "Who is going to look ___ your rabbit while you're away?",
      "answers": [
-      "of"
+      "after"
      ]
     }
    ],
@@ -216,22 +486,23 @@
      ]
     },
     {
-     "sentence": "This choice depends ___ the budget.",
+     "sentence": "My little brother still believes ___ Father Christmas.",
      "answers": [
-      "on"
+      "in"
      ]
     },
     {
-     "sentence": "I agree ___ your plan.",
+     "sentence": "I often dream ___ living by the sea.",
      "answers": [
-      "with",
-      "to"
+      "of",
+      "about"
      ]
     },
     {
      "sentence": "She's ashamed ___ her mistake.",
      "answers": [
-      "of"
+      "of",
+      "about"
      ]
     },
     {
@@ -244,7 +515,90 @@
     {
      "sentence": "He's excited ___ the trip.",
      "answers": [
+      "about",
+      "for"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We spent all our money ___ tickets.",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "Nobody asked me ___ my opinion.",
+     "answers": [
+      "for",
       "about"
+     ]
+    },
+    {
+     "sentence": "Do you care ___ the environment?",
+     "answers": [
+      "about",
+      "for"
+     ]
+    },
+    {
+     "sentence": "I borrowed a charger ___ my cousin.",
+     "answers": [
+      "from"
+     ]
+    },
+    {
+     "sentence": "Please thank your mum ___ the lovely cake.",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "They have invited us ___ their wedding.",
+     "answers": [
+      "to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She was very surprised ___ the news.",
+     "answers": [
+      "by",
+      "at"
+     ]
+    },
+    {
+     "sentence": "I'm a bit nervous ___ my piano lesson.",
+     "answers": [
+      "about"
+     ]
+    },
+    {
+     "sentence": "Our teacher wasn't satisfied ___ our answers.",
+     "answers": [
+      "with"
+     ]
+    },
+    {
+     "sentence": "Fans were disappointed ___ the result.",
+     "answers": [
+      "with",
+      "by",
+      "at",
+      "about"
+     ]
+    },
+    {
+     "sentence": "Are you capable ___ keeping a secret?",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "He is terrible ___ remembering names.",
+     "answers": [
+      "at"
      ]
     }
    ]
@@ -260,7 +614,8 @@
     {
      "sentence": "The success of the project depends ___ everyone's effort.",
      "answers": [
-      "on"
+      "on",
+      "upon"
      ]
     },
     {
@@ -270,9 +625,9 @@
      ]
     },
     {
-     "sentence": "The result depends ___ how hard you work.",
+     "sentence": "Are you going to take part ___ the talent show?",
      "answers": [
-      "on"
+      "in"
      ]
     },
     {
@@ -282,53 +637,54 @@
      ]
     },
     {
-     "sentence": "He apologised ___ his behaviour.",
+     "sentence": "My sister is allergic ___ cats.",
      "answers": [
-      "for"
+      "to"
      ]
     },
     {
-     "sentence": "Success depends ___ hard work.",
+     "sentence": "The streets were crowded ___ tourists.",
      "answers": [
-      "on"
+      "with"
      ]
     }
    ],
    [
     {
-     "sentence": "This box consists ___ old letters.",
+     "sentence": "Your bike is very similar ___ mine.",
      "answers": [
-      "of"
+      "to"
      ]
     },
     {
-     "sentence": "The result depends ___ your effort.",
-     "answers": [
-      "on"
-     ]
-    },
-    {
-     "sentence": "She's famous ___ her novels.",
+     "sentence": "Who is responsible ___ this mess?",
      "answers": [
       "for"
      ]
     },
     {
-     "sentence": "She apologised ___ forgetting the meeting.",
-     "answers": [
-      "for"
-     ]
-    },
-    {
-     "sentence": "This meal consists ___ five courses.",
-     "answers": [
-      "of"
-     ]
-    },
-    {
-     "sentence": "Success depends ___ practice.",
+     "sentence": "I can't concentrate ___ my book with that music on.",
      "answers": [
       "on"
+     ]
+    },
+    {
+     "sentence": "Grandpa has been suffering ___ back pain for years.",
+     "answers": [
+      "from"
+     ]
+    },
+    {
+     "sentence": "Life in a village is quite different ___ life in a city.",
+     "answers": [
+      "from",
+      "to"
+     ]
+    },
+    {
+     "sentence": "Ben is jealous ___ his sister's new phone.",
+     "answers": [
+      "of"
      ]
     },
     {
@@ -337,47 +693,223 @@
       "for"
      ]
     }
-   ]
-  ],
-  "profi": [
+   ],
    [
     {
-     "sentence": "She is very good ___ explaining things.",
+     "sentence": "The referee accused him ___ cheating.",
      "answers": [
-      "at"
+      "of"
      ]
     },
     {
-     "sentence": "I'm looking forward ___ meeting you.",
+     "sentence": "You can't blame the dog ___ everything.",
      "answers": [
-      "to"
+      "for"
      ]
     },
     {
-     "sentence": "He insisted ___ paying for the meal.",
+     "sentence": "This smell reminds me ___ our summer in Italy.",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "The heavy snow prevented us ___ leaving the village.",
+     "answers": [
+      "from"
+     ]
+    },
+    {
+     "sentence": "Everyone congratulated Mia ___ winning the race.",
      "answers": [
       "on"
      ]
     },
     {
-     "sentence": "We're not used ___ getting up so early.",
+     "sentence": "The lifeguard warned the children ___ the strong current.",
      "answers": [
-      "to"
+      "about",
+      "of",
+      "against"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We arrived ___ the airport two hours early.",
+     "answers": [
+      "at"
      ]
     },
     {
-     "sentence": "She succeeded ___ passing all her exams.",
+     "sentence": "They arrived ___ Japan on Monday.",
      "answers": [
       "in"
      ]
     },
     {
-     "sentence": "Who does this bag belong ___?",
+     "sentence": "What do you think ___ my new jacket? (deine Meinung)",
      "answers": [
-      "to"
+      "of",
+      "about"
+     ]
+    },
+    {
+     "sentence": "Sunscreen protects your skin ___ the sun.",
+     "answers": [
+      "from",
+      "against"
+     ]
+    },
+    {
+     "sentence": "I've applied ___ a summer job at the zoo.",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "Have you heard ___ Sam since he moved away? (Nachricht von ihm)",
+     "answers": [
+      "from"
      ]
     }
    ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Instead ___ complaining about the rules, she suggested new ones.",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "What are you looking forward ___ most this summer?",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "The committee objected ___ spending so much on a single event.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "He has always taken great pride ___ his work.",
+     "answers": [
+      "in"
+     ]
+    },
+    {
+     "sentence": "We had no difficulty ___ finding volunteers.",
+     "answers": [
+      "in"
+     ]
+    },
+    {
+     "sentence": "That's exactly the kind of music I'm really fond ___.",
+     "answers": [
+      "of"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She apologised ___ her neighbours ___ the noise.",
+     "blanks": [
+      [
+       "to"
+      ],
+      [
+       "for"
+      ]
+     ]
+    },
+    {
+     "sentence": "I argued ___ my brother ___ whose turn it was.",
+     "blanks": [
+      [
+       "with"
+      ],
+      [
+       "about",
+       "over"
+      ]
+     ]
+    },
+    {
+     "sentence": "He is not used ___ being laughed ___.",
+     "blanks": [
+      [
+       "to"
+      ],
+      [
+       "at"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who were you talking ___ and what were you talking ___?",
+     "blanks": [
+      [
+       "to",
+       "with"
+      ],
+      [
+       "about"
+      ]
+     ]
+    },
+    {
+     "sentence": "Our success depends ___ whether we can rely ___ our sponsors.",
+     "blanks": [
+      [
+       "on",
+       "upon"
+      ],
+      [
+       "on",
+       "upon"
+      ]
+     ]
+    },
+    {
+     "sentence": "They complained ___ the manager ___ the cold food.",
+     "blanks": [
+      [
+       "to"
+      ],
+      [
+       "about"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Verben im Alltag",
+   "Adjektive und Gefühle"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Verb + Präposition",
+   "Adjektiv + Präposition"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Drei Teile: Verb, Person, Präposition",
+   "Auf die Bedeutung achten"
+  ],
+  "profi": [
+   "",
+   "Zwei Präpositionen in einem Satz"
   ]
  },
  "multipleChoice": [
@@ -385,67 +917,74 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "I'm interested ___ history.",
+     "question": "Are you interested ___ joining our chess club?",
      "options": [
       "in",
       "on",
-      "at"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "She is afraid ___ spiders.",
-     "options": [
-      "of",
-      "from",
-      "at"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "This depends ___ the weather.",
-     "options": [
-      "of",
-      "on",
-      "at"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "He apologized ___ being late.",
-     "options": [
-      "of",
       "for",
-      "about"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "They complained ___ the noise.",
-     "options": [
-      "of",
-      "about",
-      "at"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "I'm scared ___ spiders.",
-     "options": [
-      "of",
-      "from",
       "at"
      ],
      "correctIndex": 0
     },
     {
-     "question": "She is good ___ chess.",
+     "question": "Little Emma is afraid ___ thunder.",
      "options": [
-      "in",
+      "from",
+      "before",
+      "of",
+      "with"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Whether we eat outside depends ___ the temperature.",
+     "options": [
+      "of",
+      "from",
       "at",
       "on"
      ],
+     "correctIndex": 3
+    },
+    {
+     "question": "I must apologise ___ my late reply.",
+     "options": [
+      "for",
+      "about",
+      "of",
+      "on"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Several guests complained ___ the cold showers.",
+     "options": [
+      "from",
+      "against",
+      "about",
+      "on"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "My gran is scared ___ lifts.",
+     "options": [
+      "from",
+      "of",
+      "for",
+      "before"
+     ],
      "correctIndex": 1
+    },
+    {
+     "question": "Lily is surprisingly good ___ juggling.",
+     "options": [
+      "at",
+      "on",
+      "to",
+      "with"
+     ],
+     "correctIndex": 0
     }
    ]
   },
@@ -453,65 +992,215 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "We are looking ___ the exit.",
+     "question": "I'm searching ___ a present for my dad.",
      "options": [
       "for",
-      "at",
-      "of"
+      "after",
+      "on",
+      "to"
      ],
      "correctIndex": 0
     },
     {
-     "question": "He apologised ___ being rude.",
+     "question": "It was rude ___ him to leave without a word.",
      "options": [
+      "from",
+      "by",
       "of",
-      "for",
-      "about"
+      "at"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Uncle Ray is very fond ___ old films.",
+     "options": [
+      "on",
+      "of",
+      "at",
+      "for"
      ],
      "correctIndex": 1
     },
     {
-     "question": "He is fond ___ music.",
+     "question": "We are waiting ___ the rain to stop.",
+     "options": [
+      "of",
+      "at",
+      "for",
+      "until"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "He's hopeless ___ keeping his room tidy.",
+     "options": [
+      "on",
+      "by",
+      "to",
+      "at"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "She's married ___ a firefighter.",
+     "options": [
+      "with",
+      "to",
+      "at",
+      "by"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The twins argue ___ the front seat every single day.",
+     "options": [
+      "from",
+      "at",
+      "on",
+      "about"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Typische deutsche Fallen",
+   "items": [
+    {
+     "question": "Ich warte auf dich. – I'm waiting ___ you.",
+     "options": [
+      "for",
+      "on",
+      "at",
+      "to"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Er ist gut in Sport. – He's good ___ sport.",
+     "options": [
+      "for",
+      "on",
+      "at",
+      "by"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Das hängt von dir ab. – That depends ___ you.",
      "options": [
       "of",
       "from",
-      "at"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "She is bad ___ sports.",
-     "options": [
-      "in",
-      "at",
+      "off",
       "on"
      ],
-     "correctIndex": 1
+     "correctIndex": 3
     },
     {
-     "question": "We are searching ___ a solution.",
+     "question": "Sie ist stolz auf ihren Sohn. – She's proud ___ her son.",
      "options": [
-      "for",
+      "on",
       "at",
-      "of"
+      "of",
+      "with"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Ich denke an dich. – I'm thinking ___ you.",
+     "options": [
+      "of",
+      "on",
+      "at",
+      "to"
      ],
      "correctIndex": 0
     },
     {
-     "question": "She apologised ___ the delay.",
+     "question": "Wir nehmen an dem Lauf teil. – We're taking part ___ the run.",
      "options": [
-      "of",
-      "for",
-      "about"
+      "on",
+      "in",
+      "at",
+      "to"
      ],
      "correctIndex": 1
     },
     {
-     "question": "They argued ___ the price.",
+     "question": "Er hat mich um Hilfe gebeten. – He asked me ___ help.",
      "options": [
-      "of",
       "about",
-      "at"
+      "for",
+      "on",
+      "of"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Welcher Satz stimmt?",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I'm looking forward to see you.",
+      "I'm looking forward to seeing you.",
+      "I'm looking forward seeing you."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She insisted to pay.",
+      "She insisted on paying.",
+      "She insisted for paying."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "For what are you looking for?",
+      "What are you looking for?",
+      "What are you looking after it?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "He's used to work at night.",
+      "He's used to working at night.",
+      "He's used working at night."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "They succeeded to open the door.",
+      "They succeeded in opening the door.",
+      "They succeeded at open the door."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "Let's discuss about the problem.",
+      "Let's discuss the problem.",
+      "Let's discuss on the problem."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I phoned to my aunt last night.",
+      "I phoned my aunt last night.",
+      "I phoned with my aunt last night."
      ],
      "correctIndex": 1
     }
@@ -525,42 +1214,43 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "I'm interested for history.",
-     "wrong": 2,
+     "sentence": "I'm really interested for astronomy.",
+     "wrong": 3,
      "answers": [
       "in"
      ]
     },
     {
-     "sentence": "She is afraid from spiders.",
-     "wrong": 3,
+     "sentence": "My cousin is afraid from the dentist.",
+     "wrong": 4,
      "answers": [
       "of"
      ]
     },
     {
-     "sentence": "It depends of the weather.",
-     "wrong": 2,
+     "sentence": "Whether we go depends of my parents.",
+     "wrong": 4,
      "answers": [
-      "on"
+      "on",
+      "upon"
      ]
     },
     {
-     "sentence": "We are waiting on the bus.",
-     "wrong": 3,
+     "sentence": "We have been waiting on the postman all day.",
+     "wrong": 4,
      "answers": [
       "for"
      ]
     },
     {
-     "sentence": "He is good in maths.",
-     "wrong": 3,
+     "sentence": "Zoe is very good in tennis.",
+     "wrong": 4,
      "answers": [
       "at"
      ]
     },
     {
-     "sentence": "I'm looking forward to see you.",
+     "sentence": "He's looking forward to see the new stadium.",
      "wrong": [
       3,
       4
@@ -577,28 +1267,322 @@
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
-     "left": "She is proud",
-     "right": "of her results."
+     "left": "The soup consists",
+     "right": "of lentils and carrots."
     },
     {
-     "left": "They complained",
-     "right": "about the noise."
+     "left": "My aunt suffers",
+     "right": "from hay fever."
     },
     {
-     "left": "I agree",
-     "right": "with you."
+     "left": "The whole class laughed",
+     "right": "at my joke."
     },
     {
-     "left": "He apologised",
-     "right": "for being late."
+     "left": "You can rely",
+     "right": "on your best friend."
     },
     {
-     "left": "This book belongs",
-     "right": "to my brother."
+     "left": "This old watch belonged",
+     "right": "to my great-grandfather."
     },
     {
-     "left": "She succeeded",
-     "right": "in passing all her exams."
+     "left": "Edinburgh is famous",
+     "right": "for its castle."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "in, on oder of?",
+   "instruction": "Welche Präposition gehört dazu?",
+   "categories": [
+    "in",
+    "on",
+    "of"
+   ],
+   "items": [
+    {
+     "text": "to believe …",
+     "cat": 0
+    },
+    {
+     "text": "to depend …",
+     "cat": 1
+    },
+    {
+     "text": "to be capable …",
+     "cat": 2
+    },
+    {
+     "text": "to succeed …",
+     "cat": 0
+    },
+    {
+     "text": "to insist …",
+     "cat": 1
+    },
+    {
+     "text": "to be jealous …",
+     "cat": 2
+    },
+    {
+     "text": "to be keen …",
+     "cat": 1
+    },
+    {
+     "text": "to take part …",
+     "cat": 0
+    },
+    {
+     "text": "to remind somebody …",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Präposition am richtigen Platz",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "What are you so worried about?",
+    "I'm not very good at remembering birthdays.",
+    "Who does this scarf belong to?",
+    "My parents are proud of my sister.",
+    "We are looking forward to the holidays.",
+    "She thanked her uncle for the lovely present."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Deutsch gedacht, falsch gesagt",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I'm waiting of the summer holidays.",
+     "answers": [
+      "I'm waiting for the summer holidays."
+     ]
+    },
+    {
+     "task": "My sister is married with a Scot.",
+     "answers": [
+      "My sister is married to a Scot."
+     ]
+    },
+    {
+     "task": "Can you explain me the rules?",
+     "answers": [
+      "Can you explain the rules to me?"
+     ]
+    },
+    {
+     "task": "We discussed about the film.",
+     "answers": [
+      "We discussed the film.",
+      "We talked about the film."
+     ]
+    },
+    {
+     "task": "He is angry on his brother.",
+     "answers": [
+      "He is angry with his brother.",
+      "He is angry at his brother."
+     ]
+    },
+    {
+     "task": "I'm not used to get up early.",
+     "answers": [
+      "I'm not used to getting up early."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Mit der Wendung in Klammern",
+   "instruction": "Schreibe den Satz mit der Wendung, die vorne steht.",
+   "items": [
+    {
+     "task": "be interested in: I find space exciting.",
+     "answers": [
+      "I am interested in space."
+     ]
+    },
+    {
+     "task": "belong to: These keys are Tom's.",
+     "answers": [
+      "These keys belong to Tom."
+     ]
+    },
+    {
+     "task": "be afraid of: Snakes frighten her.",
+     "answers": [
+      "She is afraid of snakes."
+     ]
+    },
+    {
+     "task": "be good at: He draws very well.",
+     "answers": [
+      "He is very good at drawing.",
+      "He is good at drawing."
+     ]
+    },
+    {
+     "task": "apologise for: He said sorry because he was late.",
+     "answers": [
+      "He apologised for being late."
+     ]
+    },
+    {
+     "task": "be fond of: My grandma likes crosswords very much.",
+     "answers": [
+      "My grandma is very fond of crosswords.",
+      "My grandma is fond of crosswords."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Feste Verbindungen",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Ich interessiere mich für Geschichte.",
+     "answers": [
+      "I am interested in history."
+     ]
+    },
+    {
+     "task": "Worauf wartest du?",
+     "answers": [
+      "What are you waiting for?"
+     ]
+    },
+    {
+     "task": "Sie hat Angst vor großen Hunden.",
+     "answers": [
+      "She is afraid of big dogs.",
+      "She is scared of big dogs.",
+      "She is frightened of big dogs."
+     ]
+    },
+    {
+     "task": "Das hängt vom Wetter ab.",
+     "answers": [
+      "That depends on the weather.",
+      "It depends on the weather.",
+      "This depends on the weather."
+     ]
+    },
+    {
+     "task": "Wir freuen uns darauf, euch zu sehen.",
+     "answers": [
+      "We are looking forward to seeing you.",
+      "We look forward to seeing you."
+     ]
+    },
+    {
+     "task": "Er passt auf seine kleine Schwester auf.",
+     "answers": [
+      "He looks after his little sister.",
+      "He is looking after his little sister.",
+      "He takes care of his little sister.",
+      "He is taking care of his little sister."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Für Profis",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "She congratulated me for my exam results.",
+     "wrong": 3,
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "The roof protects the bikes of the rain.",
+     "wrong": 5,
+     "answers": [
+      "from",
+      "against"
+     ]
+    },
+    {
+     "sentence": "He is responsible of the school website.",
+     "wrong": 3,
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "We were very surprised from her answer.",
+     "wrong": 4,
+     "answers": [
+      "by",
+      "at"
+     ]
+    },
+    {
+     "sentence": "They insisted to drive us home.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "on driving"
+     ]
+    },
+    {
+     "sentence": "This recipe is similar as the one I use.",
+     "wrong": 4,
+     "answers": [
+      "to"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Welche Person, welche Sache?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "The police accused the man",
+     "right": "of stealing a car."
+    },
+    {
+     "left": "The doctor warned Grandpa",
+     "right": "about eating too much salt."
+    },
+    {
+     "left": "I must thank you",
+     "right": "for your brilliant idea."
+    },
+    {
+     "left": "The fence prevents the sheep",
+     "right": "from running onto the road."
+    },
+    {
+     "left": "We congratulated our coach",
+     "right": "on her fiftieth birthday."
+    },
+    {
+     "left": "My aunt invited the whole family",
+     "right": "to her housewarming party."
     }
    ]
   }

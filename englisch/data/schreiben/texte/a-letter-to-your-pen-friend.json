@@ -5,26 +5,27 @@
  "timeLimit": "ca. 20 Minuten",
  "checklist": [
   "Anrede und Schlussformel vorhanden?",
-  "Schule beschrieben (Aussehen, Fächer)?",
-  "Eigene Meinung geäußert (mag ich / mag ich nicht)?",
+  "Alle Punkte der Aufgabe beantwortet?",
+  "Eigene Meinung oder Gefühle geäußert (I like …, my favourite …, which is a pity)?",
   "Mindestens zwei Fragen an den Brieffreund gestellt?",
   "Wortzahl ungefähr eingehalten?"
  ],
  "tasks": [
   {
-   "prompt": "Write a letter to your English pen friend. Describe your school: What does it look like? What subjects do you have? What do you like or dislike about it? Also ask your pen friend two questions about their own school.",
-   "sample": "Dear Alex,<br><br>Thanks for your last letter! You asked about my school, so let me tell you a bit about it.<br><br>My school is quite big and modern. We have about 800 students and lots of different subjects, like Maths, English, Biology and Art. My favourite subject is Art because our teacher is really creative and we get to try lots of different techniques.<br><br>What I don't like so much is that school starts really early — at eight o'clock! I'm definitely not a morning person.<br><br>What is your school like? Do you also have a subject you really enjoy? And how many students are there at your school?<br><br>Write back soon!<br>Best wishes,<br>Emma",
+   "prompt": "Write a letter to your English pen friend. Describe your school: What does it look like? What subjects do you have? What do you like or dislike about it? Also ask your pen friend two questions about their school.",
+   "sample": "Dear Alex,<br><br>Thanks for your last letter! You asked about my school, so let me tell you a bit about it.<br><br>My school is quite big and modern. We have about 800 students and lots of different subjects, like Maths, English, Biology and Art. We also have a bright new library. My favourite subject is Art because our teacher is really creative and we get to try lots of different techniques.<br><br>What I don't like so much is that school starts really early — at eight o'clock! I'm definitely not a morning person.<br><br>What is your school like? Do you also have a subject you really enjoy? And how many students are there at your school?<br><br>Write back soon!<br>Best wishes,<br>Emma",
    "words": "120–150 Wörter"
   },
   {
-   "prompt": "Write a letter to your pen friend about your town or village. Say where it is, what there is to see and do there and what you would like to change.",
-   "sample": "Dear Alex,<br><br>Thanks for your last letter! Now I'm going to tell you about my town. I live in a small town in the east of Germany, about an hour from Berlin. There is a market square with old houses, a castle and a big park with a lake.<br><br>In summer we swim in the lake, and in winter there is an ice rink. There isn't a cinema, which is a pity. I would like to have a skatepark, too.<br><br>What is your town like? Is there a lot to do there?<br><br>Best wishes,\nMia",
+   "prompt": "Write a letter to your pen friend about your town or village. Say where it is, what there is to see and do there and what you would like to change. Ask your pen friend two questions.",
+   "sample": "Dear Alex,<br><br>Thanks for your last letter! Now I'm going to tell you about my town. I live in a small town in the east of Germany, about an hour from Berlin. There is a market square with old houses, a castle and a big park with a lake.<br><br>In summer we swim in the lake, and in winter there is an ice rink. There isn't a cinema, which is a pity. I would also like to have a skatepark.<br><br>What is your town like? Is there a lot to do there?<br><br>Best wishes,<br>Mia",
    "words": "80–110 Wörter"
   },
   {
-   "prompt": "Write a letter to your pen friend about your family and pets. Describe two people in your family and say what you do together at the weekend.",
-   "sample": "Dear Alex,<br><br>This time I'm writing about my family. There are five of us: my parents, my older brother Jan, my little sister Lea and me. My dad is a nurse, and my mum works in a bookshop.<br><br>Jan is sixteen and plays the guitar in a band. Lea is only five and loves drawing. We also have a cat called Milo.<br><br>At the weekend we often go for a walk in the forest or cook pizza together. Do you have any brothers or sisters?<br><br>Love,\nMia",
+   "prompt": "Write a letter to your pen friend about your family and pets. Describe two people in your family and say what you do together at the weekend. Ask your pen friend two questions.",
+   "sample": "Dear Alex,<br><br>This time I'm writing about my family. There are five of us: my parents, my older brother Jan, my little sister Lea and me. My dad is a nurse, and my mum works in a bookshop.<br><br>Jan is sixteen and plays the guitar in a band. Lea is only five and loves drawing. We also have a cat called Milo.<br><br>At the weekend we often go for a walk in the forest or cook pizza together. Do you have any brothers or sisters? What do you do at the weekend?<br><br>Love,<br>Mia",
    "words": "70–100 Wörter"
   }
- ]
+ ],
+ "guide": "<p>In einem Brief an eine Brieffreundin oder einen Brieffreund erzählst du persönlich und freundlich von dir. Der Ton ist locker: Kurzformen wie <em>I'm</em> und <em>don't</em> sind erlaubt.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anrede</strong></td><td>Dear Alex, / Hi Alex,</td></tr><tr><td><strong>Einstieg</strong></td><td>Danke für den letzten Brief, Überleitung zum Thema</td></tr><tr><td><strong>Hauptteil</strong></td><td>Ein Gedanke pro Absatz: beschreiben, dann sagen, wie du es findest</td></tr><tr><td><strong>Fragen</strong></td><td>Zwei Fragen, damit Alex etwas zu antworten hat</td></tr><tr><td><strong>Schluss</strong></td><td>Write back soon! / Best wishes, / Love, + dein Name</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Einstieg</strong></p><ul class=\"phrases\"><li><em>Thanks for your last letter!</em></li><li><em>How are you? I hope you're well.</em></li><li><em>You asked about …, so let me tell you about it.</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Beschreiben</strong></p><ul class=\"phrases\"><li><em>There is … / There are …</em></li><li><em>My favourite … is … because …</em></li><li><em>What I don't like so much is …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Fragen und Schluss</strong></p><ul class=\"phrases\"><li><em>What is your … like?</em></li><li><em>Do you have …?</em></li><li><em>I'm looking forward to your letter.</em></li><li><em>Write back soon!</em></li></ul>\n<h4>Tipps</h4><ul><li>Fächer und Sprachen schreibt man unterschiedlich: <em>Maths, Art</em> klein oder groß, aber <em>English, German, French</em> immer groß.</li><li>Nach der Anrede beginnt der erste Satz mit einem Großbuchstaben.</li><li>Verbinde Sätze mit <em>and, but, because</em>.</li></ul>"
 }

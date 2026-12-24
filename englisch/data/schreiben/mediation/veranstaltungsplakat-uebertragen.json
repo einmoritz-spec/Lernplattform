@@ -3,11 +3,14 @@
   "grade": 7,
   "germanText": "Sommerfest der Schulgemeinschaft — Samstag, 12. Juli, ab 14 Uhr auf dem Schulhof. Es gibt Live-Musik von der Schulband, einen Flohmarkt, gegrillte Speisen und Kuchen von den Eltern sowie ein großes Wasserspiel-Turnier für die jüngeren Klassen. Der Eintritt ist frei, für Essen und Getränke wird um eine kleine Spende gebeten. Alle sind herzlich willkommen — bringt Familie und Freunde mit!",
   "prompt": "Ein neuer Austauschschüler aus Kanada versteht das Plakat nicht. Erkläre ihm auf Englisch, was an diesem Tag geboten wird.",
-  "sampleSolution": "There's a summer festival at our school on Saturday, July 12th, starting at 2 pm in the schoolyard. There will be live music from the school band, a flea market, barbecue food and cakes made by parents, and a big water game tournament for the younger students. Entry is free, but there's a small donation for food and drinks. Everyone is welcome, so feel free to bring your family and friends!",
+  "sampleSolution": "There's a summer festival at our school on Saturday, July 12th, starting at 2 pm in the schoolyard. There will be live music from the school band, a flea market, barbecue food and cakes made by parents, and a big water game tournament for the younger students. Entry is free, but they're asking for a small donation for food and drinks. Everyone is welcome, so feel free to bring your family and friends!",
   "checklist": [
     "Datum, Uhrzeit und Ort genannt?",
     "Mindestens drei Angebote/Aktivitäten genannt?",
     "Hinweis auf Eintritt/Kosten gegeben?",
     "Einladung an Familie/Freunde erwähnt?"
-  ]
+  ],
+  "guide": "<p>Du erklärst einem neuen Mitschüler, was auf dem Plakat steht, und lädst ihn ein.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anfang</strong></td><td>Was, wann, wo?</td></tr><tr><td><strong>Mitte</strong></td><td>Das Programm.</td></tr><tr><td><strong>Schluss</strong></td><td>Kosten und Einladung.</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Ankündigen</strong></p><ul class=\"phrases\"><li><em>There's a … at our school on …</em></li><li><em>It starts at …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Programm</strong></p><ul class=\"phrases\"><li><em>There will be …</em></li><li><em>You can …</em></li><li><em>There is also …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Einladen</strong></p><ul class=\"phrases\"><li><em>Entry is free.</em></li><li><em>Why don't you come along?</em></li><li><em>Feel free to bring …</em></li></ul>\n<h4>Tipps</h4><ul><li>„Flohmarkt“ = <em>flea market</em>, „Spende“ = <em>donation</em>.</li><li>Für angekündigte Dinge passt <em>there will be</em>.</li><li>Du musst das Plakat nicht Satz für Satz wiedergeben.</li></ul>",
+  "wordCount": "ca. 60–90 Wörter",
+  "timeLimit": "ca. 15 Minuten"
 }

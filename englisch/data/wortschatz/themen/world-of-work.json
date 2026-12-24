@@ -13,14 +13,15 @@
    "example": "Women now make up almost half of the [workforce]."
   },
   {
-   "en": "employer",
-   "de": "Arbeitgeber(in)",
-   "example": "Many [employers] now offer remote work."
+   "en": "recruiter",
+   "de": "Personalvermittler(in)",
+   "example": "A [recruiter] contacted me about a job I hadn't applied for."
   },
   {
-   "en": "employee",
-   "de": "Arbeitnehmer(in), Angestellte(r)",
-   "example": "The company has 2,000 [employees]."
+   "en": "human resources",
+   "de": "Personalabteilung",
+   "example": "Please send your application to [human resources].",
+   "hint": "2 Wörter"
   },
   {
    "en": "unemployment",
@@ -33,14 +34,14 @@
    "example": "Her [career path] took her from Berlin to Singapore."
   },
   {
-   "en": "qualification",
-   "de": "Qualifikation, Abschluss",
-   "example": "You need a university [qualification] for this job."
+   "en": "vocational training",
+   "de": "Berufsausbildung",
+   "example": "[Vocational training] combines work in a company with lessons at college."
   },
   {
-   "en": "skill",
-   "de": "Fähigkeit, Kompetenz",
-   "example": "Problem-solving is a key [skill] for the future."
+   "en": "competence",
+   "de": "Kompetenz",
+   "example": "Nobody doubts her [competence] to run the department."
   },
   {
    "en": "soft skills",
@@ -53,9 +54,9 @@
    "example": "He started an [apprenticeship] as an electrician."
   },
   {
-   "en": "internship",
-   "de": "Praktikum",
-   "example": "She did a three-month [internship] at a law firm."
+   "en": "work placement",
+   "de": "Schülerpraktikum, Praxisphase",
+   "example": "In Year 10, pupils do a two-week [work placement]."
   },
   {
    "en": "lifelong learning",
@@ -73,19 +74,19 @@
    "example": "[Automation] has replaced many jobs in factories."
   },
   {
-   "en": "artificial intelligence (AI)",
-   "de": "künstliche Intelligenz (KI)",
-   "example": "[Artificial intelligence] can already write simple texts."
+   "en": "chatbot",
+   "de": "Dialogprogramm, Chatbot",
+   "example": "The firm uses a [chatbot] to answer simple customer questions."
   },
   {
-   "en": "to replace",
-   "de": "ersetzen",
-   "example": "Will robots [replace] human workers?"
+   "en": "to make redundant",
+   "de": "betriebsbedingt entlassen (mit make)",
+   "example": "Dozens of employees were [made redundant] when the orders dried up."
   },
   {
-   "en": "digitalization",
+   "en": "digitalisation",
    "de": "Digitalisierung",
-   "example": "[Digitalization] has changed almost every job."
+   "example": "[Digitalisation] has changed almost every job."
   },
   {
    "en": "remote work",
@@ -113,14 +114,14 @@
    "example": "A four-day week could improve the [work-life balance]."
   },
   {
-   "en": "salary",
-   "de": "Gehalt",
-   "example": "The [salary] is good, but the hours are long."
+   "en": "earnings",
+   "de": "Verdienst, Einkünfte",
+   "example": "She depends on her [earnings] from translating books."
   },
   {
-   "en": "wage",
-   "de": "Lohn",
-   "example": "The minimum [wage] was raised last year."
+   "en": "pay rise",
+   "de": "Gehaltserhöhung",
+   "example": "The workers have asked for a [pay rise] because prices have gone up."
   },
   {
    "en": "minimum wage",
@@ -138,9 +139,9 @@
    "example": "The [trade union] negotiated higher wages."
   },
   {
-   "en": "outsourcing",
-   "de": "Auslagerung",
-   "example": "[Outsourcing] moved many jobs to countries with lower wages."
+   "en": "shift work",
+   "de": "Schichtarbeit",
+   "example": "[Shift work] can make it hard to sleep regularly."
   },
   {
    "en": "global job market",
@@ -153,14 +154,75 @@
    "example": "Women are still fighting for [equal pay]."
   },
   {
-   "en": "glass ceiling",
-   "de": "gläserne Decke",
-   "example": "She broke through the [glass ceiling] and became CEO."
+   "en": "promotion",
+   "de": "Beförderung",
+   "example": "After two successful years, she got a [promotion] to team leader."
   },
   {
-   "en": "burnout",
-   "de": "Burn-out",
-   "example": "Long hours and stress can lead to [burnout]."
+   "en": "to hand in your notice",
+   "de": "die Kündigung einreichen (mit notice)",
+   "example": "He decided to [hand in his notice] and travel for a year."
+  },
+  {
+   "en": "to earn a living",
+   "de": "seinen Lebensunterhalt verdienen (mit earn)",
+   "example": "Few writers can [earn a living] from their books alone."
+  },
+  {
+   "en": "to recruit",
+   "de": "anwerben",
+   "example": "The company plans to [recruit] twenty new apprentices this year."
+  },
+  {
+   "en": "to dismiss",
+   "de": "entlassen (wegen Fehlverhaltens)",
+   "example": "The firm may [dismiss] anyone who steals from it."
+  },
+  {
+   "en": "to go on strike",
+   "de": "streiken",
+   "example": "The drivers voted to [go on strike] for better pay."
+  },
+  {
+   "en": "to negotiate",
+   "de": "verhandeln",
+   "example": "You can sometimes [negotiate] your starting pay."
+  },
+  {
+   "en": "job satisfaction",
+   "de": "Arbeitszufriedenheit",
+   "example": "Good pay alone does not guarantee [job satisfaction]."
+  },
+  {
+   "en": "entrepreneur",
+   "de": "Unternehmer(in), Gründer(in)",
+   "example": "The young [entrepreneur] started her business from her bedroom."
+  },
+  {
+   "en": "flexible working hours",
+   "de": "gleitende Arbeitszeit",
+   "example": "[Flexible working hours] allow parents to start late."
+  },
+  {
+   "en": "to take on responsibility",
+   "de": "Verantwortung übernehmen (mit on)",
+   "example": "In this role you will have to [take on responsibility] for a small team."
+  },
+  {
+   "en": "prospects",
+   "de": "Aussichten, Perspektiven",
+   "example": "The job offers excellent [prospects] for promotion."
+  },
+  {
+   "en": "applicant",
+   "de": "Bewerber(in)",
+   "example": "Each [applicant] was invited to a short interview."
+  },
+  {
+   "en": "job listing",
+   "de": "Stellenausschreibung",
+   "example": "I found the [job listing] for a part-time receptionist online.",
+   "hint": "nicht: advert"
   }
  ]
 }

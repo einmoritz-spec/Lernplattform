@@ -1,114 +1,214 @@
 {
-  "title": "The Rise of Social Media",
-  "grade": 10,
-  "text": "Twenty years ago, most teenagers spent their free time meeting friends in person, talking on the phone, or writing letters. Today, a large part of young people's social lives happens online, through apps and platforms that did not even exist a generation ago.\n\nSocial media has changed the way people communicate in several ways. It has become much easier to stay in touch with friends who live far away, to share photos and opinions instantly, and to discover new interests and communities. For many teenagers, social media is also an important source of news and entertainment.\n\nHowever, researchers have pointed out several possible downsides. Spending too much time online has been linked to poor sleep, increased anxiety, and difficulty concentrating on schoolwork. There is also growing concern about cyberbullying, as well as about the pressure some young people feel to look \"perfect\" in photos, which are often edited before being posted.\n\nAs a reaction to these problems, some schools have introduced rules limiting phone use during lessons, and a number of countries are now discussing whether social media should be restricted for younger users. Meanwhile, many teenagers themselves have started taking short breaks from social media, sometimes called a \"digital detox\", in order to spend more time with friends and family in real life.\n\nLike most new technologies, social media appears to bring both clear benefits and real risks – and finding the right balance seems to be the biggest challenge for this generation.",
-  "questions": [
-    {
-      "question": "How did most teenagers stay in touch with friends twenty years ago, according to the text?",
-      "options": [
-        "Only through social media and chat apps",
-        "In person, by phone or by letter",
-        "Through video calls on their computers",
-        "They didn't stay in touch at all"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Which of these is mentioned as a possible downside of social media?",
-      "options": [
-        "Better sleep",
-        "Improved concentration",
-        "Poor sleep and anxiety",
-        "More free time"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "question": "What have some schools done in reaction to these problems?",
-      "options": [
-        "Banned homework for all students",
-        "Introduced rules limiting phone use",
-        "Given every student a new phone",
-        "Cancelled all lessons"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What is a 'digital detox', according to the text?",
-      "options": [
-        "A new social media app",
-        "A type of cyberbullying on social media",
-        "A short break from social media",
-        "A school subject"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "question": "What does the term 'digital detox' suggest about how some teenagers view social media?",
-      "options": [
-        "They think it's completely harmless and unproblematic",
-        "They recognise it can be overused and want a break from it",
-        "They want to delete their accounts forever",
-        "They believe it should be banned by law"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "trueFalse": [
-    {
-      "question": "Twenty years ago, teenagers met friends online most of the time.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Photos on social media are often edited.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "All countries have banned social media for young users.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "A digital detox means taking a break from social media.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "Most teenagers spend more than five hours a day online.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 2
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "What do you think are the biggest benefits and risks of social media for teenagers?",
-      "sample": "I think a big benefit is staying connected with friends and finding communities with similar interests. A big risk is comparing yourself to edited photos online, which the text mentions can create pressure to look 'perfect'."
-    },
-    {
-      "question": "Do you think schools should limit phone use during lessons? Why or why not?",
-      "sample": "I think some limits make sense because phones can be very distracting during lessons. However, I think students should still be allowed to use them during breaks to stay in touch with family if needed."
-    }
-  ]
+ "title": "The Rise of Social Media",
+ "grade": 10,
+ "text": "Twenty years ago, most teenagers spent their free time meeting friends in person, talking on the phone, or sending short text messages. Today, a large part of young people's social lives happens online, through apps and platforms that did not even exist a generation ago.\n\nSocial media has changed the way people communicate in several ways. It has become much easier to stay in touch with friends who live far away, to share photos and opinions instantly, and to discover new interests and communities. For many teenagers, social media is also an important source of news and entertainment.\n\nHowever, researchers have pointed out several possible downsides. Spending too much time online has been linked to poor sleep, increased anxiety, and difficulty concentrating on schoolwork. There is also growing concern about cyberbullying, as well as about the pressure some young people feel to look \"perfect\" in photos, which are often edited before being posted.\n\nAs a reaction to these problems, some schools have introduced rules limiting phone use during lessons, and in December 2025 Australia became the first country to ban social media accounts for children under sixteen. Other countries are discussing similar rules. Meanwhile, many teenagers themselves have started taking short breaks from social media, sometimes called a \"digital detox\", in order to spend more time with friends and family in real life.\n\nLike most new technologies, social media appears to bring both clear benefits and real risks – and finding the right balance seems to be the biggest challenge for this generation.",
+ "questions": [
+  {
+   "question": "How did most teenagers stay in touch with friends twenty years ago, according to the text?",
+   "options": [
+    "Only through social media and chat apps",
+    "In person, by phone or by text message",
+    "Through video calls on their computers",
+    "They didn't stay in touch at all"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which of these is mentioned as a possible downside of social media?",
+   "options": [
+    "Better sleep",
+    "Improved concentration",
+    "Poor sleep and anxiety",
+    "More free time"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What have some schools done in reaction to these problems?",
+   "options": [
+    "Banned homework for all students",
+    "Introduced rules limiting phone use",
+    "Given every student a new phone",
+    "Cancelled all lessons"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is a 'digital detox', according to the text?",
+   "options": [
+    "A new social media app",
+    "A type of cyberbullying on social media",
+    "A short break from social media",
+    "A school subject"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the term 'digital detox' suggest about how some teenagers view social media?",
+   "options": [
+    "They think it's completely harmless and unproblematic",
+    "They recognise it can be overused and want a break from it",
+    "They want to delete their accounts forever",
+    "They believe it should be banned by law"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does “has been linked to poor sleep” mean?",
+   "options": [
+    "It always causes people to stay awake",
+    "There is a link to click for better sleep",
+    "Poor sleep has been proved to be harmless",
+    "A connection with poor sleep has been observed"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why does the writer put “perfect” in quotation marks?",
+   "options": [
+    "To quote a famous photographer",
+    "To show that this perfection is not real",
+    "To praise the quality of the photos",
+    "To name an app for editing pictures"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did Australia do in December 2025?",
+   "options": [
+    "It banned smartphones for all adults",
+    "It closed every social media company",
+    "It made lessons about apps compulsory",
+    "It banned accounts for children under sixteen"
+   ],
+   "correctIndex": 3
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Twenty years ago, teenagers met friends online most of the time.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Photos on social media are often edited.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "All countries have banned social media for young users.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "A digital detox means taking a break from social media.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Most teenagers spend more than five hours a day online.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "What do you think are the biggest benefits and risks of social media for teenagers?",
+   "sample": "I think a big benefit is staying connected with friends and finding communities with similar interests. A big risk is comparing yourself to edited photos online, which the text mentions can create pressure to look 'perfect'."
+  },
+  {
+   "question": "Do you think schools should limit phone use during lessons? Why or why not?",
+   "sample": "I think some limits make sense because phones can be very distracting during lessons. However, I think students should still be allowed to use them during breaks to stay in touch with family if needed."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "communicate",
+   "de": "kommunizieren"
+  },
+  {
+   "en": "instantly",
+   "de": "sofort"
+  },
+  {
+   "en": "communities",
+   "de": "Gemeinschaften"
+  },
+  {
+   "en": "downsides",
+   "de": "Nachteile"
+  },
+  {
+   "en": "linked",
+   "de": "in Verbindung gebracht"
+  },
+  {
+   "en": "anxiety",
+   "de": "Angstzustände"
+  },
+  {
+   "en": "concern",
+   "de": "Sorge"
+  },
+  {
+   "en": "edited",
+   "de": "bearbeitet"
+  },
+  {
+   "en": "restricted",
+   "de": "eingeschränkt"
+  },
+  {
+   "en": "breaks",
+   "de": "Pausen"
+  },
+  {
+   "en": "benefits",
+   "de": "Vorteile"
+  },
+  {
+   "en": "balance",
+   "de": "Gleichgewicht"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline the ways in which people and institutions have reacted to the problems of social media.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The text mentions reactions at different levels. Some schools have made rules which restrict the use of phones in lessons.<br><br>Governments are also becoming active. Australia was the first country to prohibit accounts for children under sixteen, and other states are debating similar measures. In addition, many teenagers are reacting on their own. They stay away from social media for a while, which is sometimes called a 'digital detox', so that they have more time to meet friends and family face to face."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse the language the writer uses to avoid making exaggerated claims.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer chooses cautious wording. Problems are described as 'possible downsides', and time online 'has been linked to' poor sleep, which does not say that it is the only cause.<br><br>Phrases such as 'some young people' and 'many teenagers' avoid generalising about everyone. In the last paragraph, 'appears to bring' and 'seems to be' make the conclusion careful. The writer also shows advantages before disadvantages and ends with the word 'balance'. All this makes the text sound objective and trustworthy rather than alarming."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the decision to ban social media accounts for children under sixteen.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "A ban can give children time to develop self-confidence without constant comparison. It also helps parents, who no longer have to argue that everyone else is allowed to use the apps.<br><br>However, young people may get round the rule with false information or move to less safe websites. They also lose a way of staying in contact and finding information. I would prefer strict rules for the companies, such as safer settings for young users, and lessons that teach how to use these platforms sensibly."
+  }
+ ]
 }

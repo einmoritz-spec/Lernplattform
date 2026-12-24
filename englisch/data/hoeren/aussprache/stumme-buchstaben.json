@@ -210,6 +210,160 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Alltagswörter",
+   "items": [
+    {
+     "question": "walk",
+     "options": [
+      "w",
+      "l",
+      "k"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "comb",
+     "options": [
+      "c",
+      "m",
+      "b"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "guitar",
+     "options": [
+      "g",
+      "u",
+      "t"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Christmas",
+     "options": [
+      "r",
+      "t",
+      "m"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "cupboard",
+     "options": [
+      "c",
+      "p",
+      "d"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "sign",
+     "options": [
+      "s",
+      "g",
+      "n"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "two",
+     "options": [
+      "t",
+      "w",
+      "o"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "ghost",
+     "options": [
+      "g",
+      "h",
+      "t"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Für Fortgeschrittene",
+   "items": [
+    {
+     "question": "salmon",
+     "options": [
+      "m",
+      "l",
+      "n"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "biscuit",
+     "options": [
+      "b",
+      "u",
+      "t"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "campaign",
+     "options": [
+      "c",
+      "p",
+      "g"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "fasten",
+     "options": [
+      "f",
+      "s",
+      "t"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "handkerchief",
+     "options": [
+      "d",
+      "k",
+      "f"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "plumber",
+     "options": [
+      "p",
+      "m",
+      "b"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "vehicle",
+     "options": [
+      "v",
+      "h",
+      "l"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "should",
+     "options": [
+      "s",
+      "l",
+      "d"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ]
 }
