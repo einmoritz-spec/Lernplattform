@@ -178,6 +178,9 @@ def main():
     for p in sorted((DATEIEN / "grundschule").rglob("*")):
         if p.is_file():
             c = p.read_bytes(); liste.append([p.relative_to(DATEIEN).as_posix(), git_sha(c)[:12], len(c)])
+    # Online-PDFs, die der Worker durchreicht („leser“ in literatur.json): nur diese Adressen ruft er ab
+    extern = {b["id"]: b["pdf"].split("#")[0] for b in json.loads((GS / "daten" / "literatur.json").read_text(encoding="utf-8")) if b.get("leser")}
+    schreiben(DATEIEN / "extern.json", json.dumps(extern, ensure_ascii=False, indent=0).encode())
     s = json.dumps(liste, ensure_ascii=False, separators=(",", ":")); st = hashlib.sha1(s.encode()).hexdigest()[:12]
     schreiben(DATEIEN / "liste.json", ('{"stand":"' + st + '","dateien":' + s + "}").encode()); schreiben(DATEIEN / "stand.json", ('{"stand":"' + st + '"}').encode())
     print(f"Fertig: {len(nur)} Daten-Dateien nur geschützt, zusammen {len(liste)} geschützte Dateien, {sum(x[2] for x in liste) / 1e6:.0f} MB")

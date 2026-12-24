@@ -103,7 +103,8 @@ async function ausHeften(e, pfad, h) {
   }
 }
 
-/* Begleitmaterial der Zeitschriften (Cloudflare R2, grundschule/material/…): nur auf freigeschalteten Geräten, direkt vom Worker */
+/* Begleitmaterial der Zeitschriften (Cloudflare R2, grundschule/material/…): nur auf freigeschalteten Geräten, direkt vom Worker.
+   Ebenso Online-PDFs der Quellen, die der Worker vom Original durchreicht (grundschule/extern/<id>.pdf) */
 async function ausMaterial(req, pfad, h) {
   if (!h) return new Response('', { status: 404 });
   const kopf = { Authorization: 'Bearer ' + h.schluessel }; if (req.headers.has('range')) kopf.Range = req.headers.get('range');
@@ -128,7 +129,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   let pfad = ''; try { pfad = decodeURIComponent(url.pathname.slice(BASIS_PFAD.length)); } catch { /* seltsame Adresse */ }
-  if (pfad.startsWith('grundschule/material/')) { e.respondWith(hefte().then((h) => ausMaterial(req, pfad, h))); return; }
+  if (/^grundschule\/(material|extern)\//.test(pfad)) { e.respondWith(hefte().then((h) => ausMaterial(req, pfad, h))); return; }
   if (pfad.startsWith('grundschule/')) {
     e.respondWith(hefte().then((h) => h && h.karte.has(pfad) ? ausHeften(e, pfad, h) : !h && HEFTE_ORDNER.test(pfad) ? new Response('', { status: 404 }) : netzZuerst(e)));
     return;
