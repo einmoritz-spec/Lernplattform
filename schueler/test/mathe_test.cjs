@@ -26,6 +26,12 @@ const path = require('path'), assert = require('assert/strict'), umgebung = requ
   await fall('Klassenarbeit mit Punkten und falschen Teilen', async () => {
     const thema = await M.evaluate(async () => { const [{ alleThemen }, { hatArbeit }] = await Promise.all([import('./js/daten.js'), import('./js/arbeit/bausteine.js')]); return alleThemen().find((t) => hatArbeit(t.id)).id; }); await geh('#/arbeit/t/' + thema); await M.click('#arbBauen'); await M.locator('#arbStart').click(); await M.locator('#arbAbgeben').waitFor(); await M.click('#arbAbgeben'); await M.click('#arbAbgeben'); await M.waitForFunction(() => location.hash.includes('ergebnis')); await warte();
     const [e] = (await lies()).filter((x) => x.art === 'arbeit'); assert.ok(e.n > 5); assert.equal(e.ok, 0); assert.match(e.t, /^Klassenarbeit/); assert.equal(e.f[0].e, 'keine Antwort'); assert.equal(e.f.length, 8); });
+  await fall('Texte: ohne Zeichnung, Formeln ganz, Bildauswahl benannt', async () => {
+    const r = await M.evaluate(async () => { const { klartext, eingabeText, meldeLauf } = await import('./js/melden.js'), alt = LPMelden.eintrag; let e; LPMelden.eintrag = (o) => { e = o; };
+      const bild = '<svg><text>3 cm</text></svg>', s = { titel: 'Netz', loesung: 'x', eingabe: { art: 'auswahl', optionen: [{ id: 'a', text: bild }, { id: 'b', text: bild }] } }, lauf = meldeLauf({ u: 'x', t: 'x', th: 'x', st: 'leicht' });
+      lauf.fehler({ text: `Der Punkt \\(P\\) liegt hier. ${'Wort '.repeat(34)}\\(\\vec v = 2\\) und weiter` }, s, 'b'); lauf.protokoll({ fertig: true }); LPMelden.eintrag = alt;
+      return [klartext(`Gegeben ist \\(f\\) und <b>g</b>.${bild}`), klartext('Plan:<table><tr><th>A</th><th>B</th></tr></table>'), eingabeText(s, 'b'), e.f[0].q]; });
+    assert.deepEqual(r.slice(0, 3), ['Gegeben ist \\(f\\) und g.', 'Plan: A | B', 'Bild 2']); assert.match(r[3], /^Der Punkt \\\(P\\\) liegt hier\. (Wort )+… · Netz$/); });
   await fall('Lehrerseite zeigt alles mit gezeichneten Formeln', async () => {
     await M.evaluate(() => LPMelden.melden()); await L.reload(); await L.fill('[name=pw]', PW); await L.click('form .haupt'); await L.click('.zeile:has-text("Mia")'); await L.getByText('Daran hakt es').waitFor();
     assert.ok(await L.locator('.beispiel .katex').count() > 1); await L.getByText(/0 von \d+ Punkten/).first().waitFor(); assert.ok(!(await L.locator('main').innerText()).includes('\\(')); if (BILD) await L.screenshot({ path: path.join(BILD, 'mathe-schuelerseite.png'), fullPage: true });
