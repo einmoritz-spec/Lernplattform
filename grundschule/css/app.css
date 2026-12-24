@@ -17,6 +17,7 @@
 body[data-fach=deutsch]{--akzent:var(--deutsch);--akzent-hell:var(--deutsch-hell)}
 body[data-fach=sachunterricht]{--akzent:var(--sachunterricht);--akzent-hell:var(--sachunterricht-hell)}
 body[data-fach=gestalten]{--akzent:var(--zs-fm);--akzent-hell:#f0e8fa}
+body[data-fach=referendariat]{--akzent:var(--zs-gsz);--akzent-hell:#e2f2f2}
 body[data-fach=schulgarten]{--akzent:var(--schulgarten);--akzent-hell:var(--schulgarten-hell)}
 body[data-fach=werken]{--akzent:var(--werken);--akzent-hell:var(--werken-hell)}
 *{box-sizing:border-box}

@@ -10,13 +10,29 @@ geteilt von Emily. Moritz beginnt den Vorbereitungsdienst erst im Winter 2027 �
 - Komprimieren wie bekannt (tools/pdf_klein.py), ausfüllbare Formulare nie komprimieren und ausfüllbar lassen.
 - Nur das in die Werkzeuge übernehmen, was die Stunden- oder Jahresplanung konkret verbessert; dort klein und minimalistisch
   mit „S.“-Link auf die Seite der Datei verweisen. Auch Begriffe aus Tänzer u. a. (GUS) dort verlinken, wo sie genutzt werden.
-- Später sollen die Unterlagen auch beim Orga-Papierkram helfen – jetzt noch nicht.
+- Später sollen die Unterlagen auch beim Orga-Papierkram helfen (seit 24. Dez. 2026 umgesetzt, siehe „Aufbau des Bereichs“).
 
 ## Umsetzung
 - Dateien: `referendariat/<slug>.pdf` (Word-Vorlagen als .docx), Liste: `daten/referendariat.json`
   (Kategorien, Einträge mit Titel, Seiten, ausfüllbar), dazu je Eintrag ein Literatur-Eintrag `ref-<slug>` (reihe „ref“) in
   `daten/literatur.json`, damit `data-buch="ref-…|S"`-Links überall mit dem Leser gehen. Die Info-Literaturliste blendet reihe „ref“ aus.
-- Seite `#/referendariat` (Burger-Menü). Formulare: Knopf „Ausfüllen“ öffnet das Original-PDF im Browser.
+- Seite `#/referendariat/unterlagen` (Burger-Menü › Referendariat). Formulare: Knopf „Ausfüllen“ öffnet das Original-PDF im Browser.
+
+## Aufbau des Bereichs (24. Dez. 2026)
+Nach Stationen statt nach Dateien, weil man mit einer Frage kommt („Was muss ich bis wann tun?“) und nicht mit einem Dateinamen.
+- **Überblick** `#/referendariat`: Einstellungstermin wählen (Februar, Mai, August, November), „Als Nächstes“, Stationen, Fahrplan über zwölf Monate.
+- **Bewerbung, Ausbildung, Unterrichtsbesuch, Lehrprobe, Praktische Prüfung, Mündliche Prüfung** `#/referendariat/<station>[/<schritt>]`:
+  Schritte zum Abhaken, „Gut zu wissen“, passende Unterlagen. Werkzeuge: Ablauf des Tages, Leistungsbild je Note, Gesamtnote (§ 27), Übungsfragen.
+- **Entwurf** `#/referendariat/entwurf`: elf Teile mit Leitfragen, gilt für Lehrprobe und Prüfung.
+- **Unterlagen** `#/referendariat/unterlagen[/<kategorie>]`: alle Dateien, Suche in Titeln und Seitentexten.
+- Inhalte stehen in `daten/referendariat-wege.json`, jede Aussage mit Beleg `<id>|<PDF-Seite>`. Ohne Beleg nichts eintragen.
+- `python3 tools/referendariat.py` baut Leistungsbilder, Fragen und Seitentexte aus den PDFs (nach neuen oder geänderten PDFs laufen lassen).
+  Nicht im Seitentext: Rathmann (nur mit Code) und der Bildungsplan 2015 (die Fassung 2019 ist drin).
+- Fristen in Werktagen zählen ohne Samstage (§ 24 Abs. 7) und ohne Feiertage in Thüringen (`daten/kalender.json`).
+- Der Fahrplan gilt für zwölf Monate, denn nur dafür gibt es eine Terminkette. Für 18 Monate liegt keine Unterlage vor.
+- Bewerbungsfristen 2026 stammen aus den Folien der Infoveranstaltung und sind als Anhaltspunkt gekennzeichnet; neue Termine stehen beim Ministerium.
+- Eigene Angaben (Termine, Häkchen, Notizen) liegen nur im Browser unter `gsp.ref` und gehen mit Sichern & Laden mit.
+- Test: `node tools/test/referendariat_test.js`.
 
 ## Erkenntnisse für die Planung (Studienseminar Erfurt)
 - Entwurf (ref-entwurf-anforderungen): Deckblatt, Gliederung, Analyse relevanter Lernvoraussetzungen, Sachanalyse,
