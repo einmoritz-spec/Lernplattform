@@ -125,6 +125,7 @@ export function forms(a, k){
   if(k === 'lang') return [[`more ${a}`], [`most ${a}`]];
   if(k === 'e') return [[a + 'r'], [a + 'st']];
   if(k === 'dopp') return [[a + a.slice(-1) + 'er'], [a + a.slice(-1) + 'est']];
+  if(a === 'dry') return [['drier', 'dryer'], ['driest', 'dryest']];
   if(k === 'y') return [[a.slice(0, -1) + 'ier'], [a.slice(0, -1) + 'iest']];
   return [[a + 'er'], [a + 'est']];
 }
@@ -155,7 +156,7 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const lowFirst = s => s.replace(/^(A|An|The|My|Our|Your|This|That|Her|His|Football|Fruit|Health|Honey|Maths|Question|Autumn)\b/, m => m.toLowerCase());
 // nur bei diesen Vergleichen darf „genauso … wie“ stehen (kein nachprüfbares Weltwissen)
 const PERSONAL = /^(My|Our|Her|His|Your|This|Tom|Mrs|The (new|second|first|ending|teacher|hike|book|lake|village|bus|library|kitten|bakery))\b/;
-const isAre = s => /^(The Netherlands|Maths|Physics|The Pacific|The Atlantic|Honey|Your face|This sand)$/i.test(s) ? 'is' : /^(I|you|we|they)$/i.test(s) || / and /.test(s) || /s$/.test(s.split(' ').pop()) && !/(ss|us|is)$/.test(s.split(' ').pop()) ? 'are' : 'is';
+const isAre = s => /^(The Netherlands|Maths|Physics|The Pacific|The Atlantic|Honey|Your face|This sand|The Thames|Yours)$/i.test(s) ? 'is' : /^(I|you|we|they)$/i.test(s) || / and /.test(s) || /s$/.test(s.split(' ').pop()) && !/(ss|us|is)$/.test(s.split(' ').pop()) ? 'are' : 'is';
 
 export const TASKS = [
   { id: 'formen', title: 'Formen bilden' },

@@ -40,7 +40,7 @@ export function trainingHome(tab, main){
       <a class="tg-daily${fertig ? ' fertig' : ''}" href="${href(daily)}">
         <span class="tg-k">Jeden Tag</span><b>Tagesmix</b>
         <span class="tg-st">${status}</span>
-        <span class="tg-foot"><span class="tg-dots">${IDS(d).map(id => `<i class="${store.isDone(id) ? 'on' : ''}"></i>`).join('')}</span>
+        <span class="tg-foot"><span class="tg-dots">${IDS(d).map(id => `<i class="${fertig || store.isDone(id) ? 'on' : ''}"></i>`).join('')}</span>
           <span>${s ? `Serie: ${s} ${s === 1 ? 'Tag' : 'Tage'}` : 'Starte deine Serie'}</span><span class="tg-go">${fertig ? 'Ansehen' : teile ? 'Weiter' : 'Starten'}</span></span>
       </a>
       <a class="tg-mist${offen ? '' : ' leer'}" href="${href(mist)}">

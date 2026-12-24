@@ -35,6 +35,8 @@ assets/                 Icon und Schriften (selbst gehostet)
 ../sw.js, ../manifest.webmanifest   Offline-Nutzung und App-Installation (gemeinsam für die Lernplattform)
 tools/index.mjs         zählt Übungen, baut Suchindex und Dateiliste neu
 tools/pruefen.mjs       prüft alle Inhaltsdateien auf typische Fehler
+tools/check_pruefen.mjs prüft den Antwortvergleich (js/check.js) mit Beispielpaaren und allen Lösungen in data/
+tools/links_pruefen.mjs prüft, dass Eingaben aus Links (Korrektur, Rückmeldung, Übertragen) streng geprüft werden
 tools/lernpfad-pruefen.mjs  prüft data/lernpfad.json (jeder Eintrag einer Klasse genau einmal im Lernpfad)
 ```
 
@@ -178,6 +180,15 @@ Im Repository unter **Settings → Pages** bei „Source“ *Deploy from a branc
 | Rechtsklick oder langes Drücken auf ein englisches Wort (überall) | Übersetzung anzeigen und automatisch in die Wortliste übernehmen |
 | Enter in einer Lücke | zur nächsten Lücke, in der letzten: prüfen |
 
+## Verhalten der Übungen
+
+- „Lösung“ angesehen: „Prüfen“ zeigt das Ergebnis, gewertet wird erst wieder nach „Zurücksetzen“ (`js/ex/card.js`, `card.revealed`).
+- „Prüfen“ ohne Eingabe deckt nichts auf. Bei Multiple Choice werden nur beantwortete Fragen aufgelöst.
+- Laufende Prüfungen liegen in `sessionStorage` und gehen nach Neuladen oder Seitenwechsel weiter, die Zeit läuft echt.
+- Jeder Seitenwechsel bekommt einen frischen `#main`-Behälter (`js/main.js`). Ereignisse an `main` hängen, nie an `document`, dann enden sie mit der Seite.
+- Rückfragen mit `fragen(text, ja, nein)` aus `js/shell.js`, nie mit `confirm()`.
+- Breite Tabellen mit viel Text: `tabellen(root)` aus `js/util.js` stapelt sie am Handy.
+
 ## Lizenzen
 
-Die Schriften liegen in `assets/fonts` und stehen unter der SIL Open Font License 1.1 (Bricolage Grotesque, Lexend) – siehe die beiliegenden Lizenzdateien. Es werden keine externen Dienste geladen.
+Die Schriften liegen in `assets/fonts` und stehen unter der SIL Open Font License 1.1 (Bricolage Grotesque, Lexend) – siehe die beiliegenden Lizenzdateien. Es werden keine externen Dienste geladen. Einzige Ausnahme: Beim freien Schreiben schickt „Prüfen“ den Text an LanguageTool (languagetool.org), das steht auch unter dem Textfeld.

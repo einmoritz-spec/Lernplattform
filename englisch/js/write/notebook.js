@@ -1,7 +1,12 @@
 // Schreibheft: alle eigenen Texte mit Versionen, Prüfergebnissen und Rückmeldungen (localStorage „lae.texts“)
+import { toast } from '../util.js';
+import { cleanEntries } from './eingaben.js';
+
 const K = 'lae.texts';
-const all = () => { try { return JSON.parse(localStorage.getItem(K) || '[]'); } catch { return []; } };
-const save = list => { try { localStorage.setItem(K, JSON.stringify(list)); } catch {} };
+const all = () => { try { return cleanEntries(JSON.parse(localStorage.getItem(K) || '[]')); } catch { return []; } };
+const save = list => { try { localStorage.setItem(K, JSON.stringify(list)); return true; } catch { window.dispatchEvent(new CustomEvent('speicher-voll')); return false; } };
+// Speicher voll (auch aus store.js gemeldet): sagen statt still verlieren; verzögert, damit kein Lob-Hinweis darüberliegt
+window.addEventListener('speicher-voll', () => setTimeout(() => toast('Nicht gespeichert – der Speicher ist voll. Kopier deinen Text, bevor du die Seite verlässt.'), 0));
 
 // Bezeichnungen für die häufigsten Fehler
 export const RULE_LABELS = {
@@ -18,8 +23,9 @@ export const RULE_LABELS = {
   agree: ['I agree (ohne am)', null], 'i-klein': ['„I“ groß schreiben', null], satzanfang: ['Satzanfang groß', null], 'eigenname-klein': ['Tage, Monate, Sprachen groß', null],
   schreibung: ['Rechtschreibung', null], doppelt: ['doppelte Wörter', null]
 };
-export const ruleLabel = r => RULE_LABELS[r] ? RULE_LABELS[r][0] : r.startsWith('lt-') ? r.slice(3) : r.startsWith('wortfeld-') ? `abwechslungsreiche Wörter statt „${r.slice(9)}“` : r;
-export const ruleLink = r => RULE_LABELS[r] ? RULE_LABELS[r][1] : null;
+const known = r => Object.hasOwn(RULE_LABELS, r);
+export const ruleLabel = r => known(r) ? RULE_LABELS[r][0] : r.startsWith('lt-') ? r.slice(3) : r.startsWith('wortfeld-') ? `abwechslungsreiche Wörter statt „${r.slice(9)}“` : r;
+export const ruleLink = r => known(r) ? RULE_LABELS[r][1] : null;
 
 export const notebook = {
   list: () => all().sort((a, b) => (b.updated || 0) - (a.updated || 0)),
@@ -34,7 +40,7 @@ export const notebook = {
   // Ergebnis einer Prüfung als Version ablegen
   addCheck(ctx, text, findings){
     const list = all(); let e = list.find(x => x.id === ctx.id);
-    if(!e){ this.upsert(ctx, text); return this.addCheck(ctx, text, findings); }
+    if(!e){ e = { id: ctx.id, created: Date.now(), versions: [], feedback: [] }; list.push(e); }
     const words = (text.match(/[A-Za-z][A-Za-z']*/g) || []).length;
     const rules = {}; findings.filter(f => f.cat !== 'stil').forEach(f => rules[f.rule] = (rules[f.rule] || 0) + 1);
     const last = e.versions[e.versions.length - 1];
@@ -55,11 +61,11 @@ export const notebook = {
   remove(id){ save(all().filter(x => x.id !== id)); },
   // häufigste Fehler über alle Texte (jeweils letzte Version)
   topRules(){
-    const c = {};
+    const c = Object.create(null);
     all().forEach(e => {
-      const mine = {}, v = e.versions[e.versions.length - 1];
+      const mine = Object.create(null), v = e.versions[e.versions.length - 1];
       if(v) for(const r in v.rules) mine[r] = v.rules[r];
-      const fb = e.feedback[e.feedback.length - 1], fr = {};
+      const fb = e.feedback[e.feedback.length - 1], fr = Object.create(null);
       if(fb) fb.marks.forEach(m => { if(m.r) fr[m.r] = (fr[m.r] || 0) + 1; });
       for(const r in fr) mine[r] = Math.max(mine[r] || 0, fr[r]);
       for(const r in mine) c[r] = (c[r] || 0) + mine[r];

@@ -80,7 +80,7 @@ export function checkRules(raw){
   W.forEach((t, i) => {
     if(t.w === 'i') add(t.s, t.e, 'rechtschreibung', 'i-klein', 'Großschreibung', '„I“ (ich) schreibt man im Englischen immer groß.', 'I');
     if(t.lw in COMMON_SHORT && COMMON_SHORT[t.lw]) add(t.s, t.e, 'rechtschreibung', 'schreibung', 'Rechtschreibung', 'Dieses Wort ist falsch geschrieben. Sprich es langsam und überleg, welche Buchstaben fehlen, zu viel sind oder vertauscht wurden.', COMMON_SHORT[t.lw]);
-    if(/^(monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|june|july|august|september|october|november|december|english|german|french|spanish|england|germany|london|berlin)$/.test(t.w))
+    if(/^(monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|april|june|july|august|september|october|november|december|english|german|french|spanish|england|germany|london|berlin)$/.test(t.w))
       add(t.s, t.e, 'rechtschreibung', 'eigenname-klein', 'Großschreibung', 'Wochentage, Monate, Sprachen, Länder und Städte schreibt man im Englischen groß.', cap(t.w));
     if(BAD_PAST[t.lw]) add(t.s, t.e, 'grammatik', 'past-irregular', 'Verbform', 'Dieses Verb ist unregelmäßig – die Vergangenheit bildet man nicht mit -ed.', BAD_PAST[t.lw], LINKS.verbs);
     if(UNCOUNT[t.lw]) add(t.s, t.e, 'grammatik', 'uncountable', 'Mehrzahl', `„${UNCOUNT[t.lw]}“ ist im Englischen nicht zählbar und hat keine Mehrzahl mit -s.`, UNCOUNT[t.lw], LINKS.article);
@@ -98,9 +98,9 @@ export function checkRules(raw){
     const prev = text.slice(0, st.s).replace(/\s+$/, '');
     if(st.s > 0 && !/\s/.test(text[st.s - 1])) return;            // z. B. www.bbc.co.uk
     if(/\b([a-z]\.){1,3}$|\b(Mr|Mrs|Ms|Dr|St|etc|e\.g|i\.e)\.$/i.test(prev)) return;   // a.m., Mr. …
-    if(first && (prev === '' || /[.!?]$/.test(prev))) add(st.s, st.s + first[0].length, 'rechtschreibung', 'satzanfang', 'Satzanfang', 'Am Satzanfang schreibt man groß.', cap(first[0]));
+    if(first && (prev === '' || (/[.!?]$/.test(prev) && !/\.\.$/.test(prev)))) add(st.s, st.s + first[0].length, 'rechtschreibung', 'satzanfang', 'Satzanfang', 'Am Satzanfang schreibt man groß.', cap(first[0]));
   });
-  { const re = / +([,.!?])/g; let m; while((m = re.exec(text))) add(m.index, m.index + m[0].length, 'zeichen', 'leer-vor-zeichen', 'Leerzeichen', 'Vor Satzzeichen steht kein Leerzeichen.', m[1]); }
+  { const re = / +([,.!?])(?![.\d])/g; let m; while((m = re.exec(text))) add(m.index, m.index + m[0].length, 'zeichen', 'leer-vor-zeichen', 'Leerzeichen', 'Vor Satzzeichen steht kein Leerzeichen.', m[1]); }
   { const re = /[,.!?](?=[A-Za-z])/g; let m; while((m = re.exec(text))){ const before = text.slice(0, m.index), after = text.slice(m.index + 1);
       if(/\d$/.test(before) || /\b(Mr|Mrs|Ms|Dr|St|[a-z])$/i.test(before) && m[0] === '.' && (/^[a-z]\./i.test(after) || /\b[a-z]$/i.test(before)) || /[@\/]|www|\.(com|de|org|net|uk)\b/i.test(before.split(/\s/).pop() + after.split(/\s/)[0])) continue; add(m.index, m.index + 1, 'zeichen', 'leer-nach-zeichen', 'Leerzeichen', 'Nach einem Satzzeichen folgt ein Leerzeichen.', m[0] + ' '); } }
   { const t = text.replace(/\s+$/, ''), last = t.split('\n').pop(); if(t.length > 25 && /[A-Za-z]$/.test(t) && (last.match(/[A-Za-z']+/g) || []).length >= 5) add(t.length - 1, t.length, 'zeichen', 'kein-punkt', 'Satzende', 'Am Ende des Textes fehlt ein Satzzeichen (Punkt, Frage- oder Ausrufezeichen).', null); }
@@ -116,12 +116,15 @@ export function checkRules(raw){
       if(m) add(a.s, a.s + m[0].length, 'wortwahl', 'age', 'Alter angeben', 'Das Alter gibt man mit „be“ an: I am 12 (years old).', `${!p ? 'am' : p.lw === 'i' ? 'am' : /^(you|we|they)$/.test(p.lw) ? 'are' : 'is'} ${m[2]} years old`);
     }
     // since + Zeitraum
-    if(a.lw === 'since' && /^\s*(\d+|two|three|four|five|six|ten|a few|many|some)\s+(days?|weeks?|months?|years?|hours?|minutes?)\b/.test(text.slice(a.e, a.e + 24)))
+    if(a.lw === 'since' && /^\s*(\d+|two|three|four|five|six|ten|a few|many|some)\s+(days?|weeks?|months?|years?|hours?|minutes?)\b(?!\s+(ago|before|after|later))/.test(text.slice(a.e, a.e + 32)))
       add(a.s, a.e, 'grammatik', 'since-for', 'since oder for?', '„since“ steht vor einem Zeitpunkt (since Monday), „for“ vor einem Zeitraum (for two years).', 'for', LINKS.perfect);
     // my sister have / the boy don't
-    if(/^(my|his|her|our|your|their|the|this|that)$/.test(a.lw) && c && gap(a, b) && gap(b, c) && /^[a-z]+$/.test(b.lw) && !/(s|people|children|men|women|police|family|team|class|parents)$/.test(b.lw) && b.lw.length > 2 && /^(have|don't|dont)$/.test(c.lw) && !(W[i + 3] && /^(to|got)$/.test(W[i + 3].lw) && false))
+    if(/^(my|his|her|our|your|their|the|this|that)$/.test(a.lw) && c && gap(a, b) && gap(b, c) && /^[a-z]+$/.test(b.lw) && !/(s|people|children|men|women|police|family|team|class|parents)$/.test(b.lw) && b.lw.length > 2 && !/^(you|they|we|she|who|one)$/.test(b.lw) && !(p && /^(and|or)$/.test(p.lw)) && /^(have|don't|dont)$/.test(c.lw) && !(W[i + 3] && /^(to|got)$/.test(W[i + 3].lw) && false))
       add(c.s, c.e, 'grammatik', 'he-she-it-s', 'Verbform', `„${b.w}“ ist eine Person oder Sache (he, she oder it) – darum ${c.lw === 'have' ? '„has“' : '„doesn\'t“'}.`, c.lw === 'have' ? 'has' : "doesn't", LINKS.present);
     if(!gap(a, b)) continue;
+    // Pronomen ist nicht das Subjekt: „next to you is“, „Neither of you was“, „Tom and I are“
+    const noSubj = p && gap(p, a) && (/^(to|of|for|with|behind|near|than|like|about|from|at|by|without)$/.test(p.lw) || (/^(and|or|nor)$/.test(p.lw) && /^(are|were|have)$/.test(b.lw)));
+    if(noSubj && /^(is|am|are|was|were|has|have)$/.test(b.lw)) continue;
     // he go / she like
     if(PRONOUN_S.test(a.w) && VERBS[b.lw] && !/^(read|put|cut|hurt)$/.test(b.lw) && !(p && BLOCK_BEFORE.test(p.lw)))
       add(b.s, b.e, 'grammatik', 'he-she-it-s', 'Verbform', 'Bei he, she, it hängt im Simple Present ein -s an das Verb. („he, she, it – das s muss mit“)', VERBS[b.lw], LINKS.present);
@@ -146,22 +149,24 @@ export function checkRules(raw){
     // I am agree
     if((a.lw === 'am' || a.lw === "i'm" || a.lw === 'is' || a.lw === 'are') && b.lw === 'agree') add(a.s, b.e, 'grammatik', 'agree', 'Ausdruck', '„agree“ ist ein Verb – man sagt „I agree“ ohne „am“.', a.lw === "i'm" ? 'I agree' : 'agree');
     // more better
-    if((a.lw === 'more' || a.lw === 'most') && /^(better|best|bigger|smaller|taller|older|younger|faster|nicer|happier|biggest|smallest|easier|cheaper|longer|worse|worst)$/.test(b.lw))
+    if((a.lw === 'more' || a.lw === 'most') && /^(better|best|bigger|smaller|taller|older|younger|faster|nicer|happier|biggest|smallest|easier|cheaper|longer|worse|worst)$/.test(b.lw) && text[b.e] !== '-')
       add(a.s, b.e, 'grammatik', 'more-er', 'Steigerung', 'Doppelt gesteigert: entweder „-er/-est“ oder „more/most“, nicht beides.', b.w, LINKS.compare);
     // a apple / an dog
-    if(a.lw === 'a' && /^[aeiou]/.test(b.lw) && !VOWEL_EXCEPT.test(b.lw) && b.w !== 'I' ) add(a.s, a.e, 'grammatik', 'a-an', 'Artikel', 'Vor einem Vokal-Laut (a, e, i, o, u) heißt es „an“.', a.w === 'A' ? 'An' : 'an', LINKS.article);
+    const abbr = /^([A-Z0-9]{2,}|[A-Z](-|$))/.test(b.w);                                  // MP3, FBI, X-ray
+    const letter = a.w === 'A' && p && !/[.!?]/.test(text.slice(p.e, a.s));                // „an A in …“, „Plan A is“
+    if(!abbr && !letter && a.lw === 'a' && /^[aeiou]/.test(b.lw) && !VOWEL_EXCEPT.test(b.lw) && b.w !== 'I' ) add(a.s, a.e, 'grammatik', 'a-an', 'Artikel', 'Vor einem Vokal-Laut (a, e, i, o, u) heißt es „an“.', a.w === 'A' ? 'An' : 'an', LINKS.article);
     if(SILENT_H.test(b.lw) && a.lw === 'a') add(a.s, a.e, 'grammatik', 'a-an', 'Artikel', 'Bei „hour“ und „honest“ spricht man das h nicht – darum „an“.', 'an', LINKS.article);
-    if(a.lw === 'an' && /^[b-df-hj-np-tv-z]/.test(b.lw) && !SILENT_H.test(b.lw)) add(a.s, a.e, 'grammatik', 'a-an', 'Artikel', 'Vor einem Konsonanten-Laut heißt es „a“.', 'a', LINKS.article);
+    if(!abbr && a.lw === 'an' && /^[b-df-hj-np-tv-z]/.test(b.lw) && !SILENT_H.test(b.lw)) add(a.s, a.e, 'grammatik', 'a-an', 'Artikel', 'Vor einem Konsonanten-Laut heißt es „a“.', 'a', LINKS.article);
     // listen music, go to home
     if(/^(listen|listens|listened|listening)$/.test(a.lw) && /^(music|the|my|your|his|her|our|their|a|an|songs?|radio|podcasts?|him|me|them|us)$/.test(b.lw)) add(a.s, a.e, 'grammatik', 'listen-to', 'Präposition', 'Man sagt „listen to something“.', a.w + ' to', LINKS.prep);
     if(/^(go|goes|went|come|came|comes|get|got)$/.test(a.lw) && b.lw === 'to' && c && c.lw === 'home' && gap(b, c)) add(b.s, c.e, 'grammatik', 'go-home', 'Präposition', 'Bei „home“ fällt das „to“ weg: go home, come home, get home.', 'home', LINKS.prep);
     if(/^(explain|explained|explains)$/.test(a.lw) && /^(me|him|her|us|them)$/.test(b.lw)) add(a.s, b.e, 'grammatik', 'explain-to', 'Präposition', 'Man sagt „explain something to somebody“.', `${a.w} to ${b.w}`, LINKS.prep);
-    if(/^(discuss|discussed)$/.test(a.lw) && b.lw === 'about') add(b.s, b.e, 'grammatik', 'discuss', 'Präposition', 'Nach „discuss“ steht kein „about“.', '', LINKS.prep);
+    if(/^(discuss|discussed)$/.test(a.lw) && b.lw === 'about') add(a.e, b.e, 'grammatik', 'discuss', 'Präposition', 'Nach „discuss“ steht kein „about“.', '', LINKS.prep);
     // Germanismen mit make
     if(/^(make|makes|made|making)$/.test(a.lw)){
       const rest = text.slice(b.s, b.s + 20).toLowerCase();
       const pick = (re, verb, tip) => { if(re.test(rest)){ const m = rest.match(re); add(a.s, b.s + m[0].length, 'wortwahl', 'make-do', 'Wortwahl', tip, verb); return true; } };
-      pick(/^(a |some )?(photo|photos|picture|pictures)\b/, 'take ' + rest.match(/^(a |some )?(photos?|pictures?)/)?.[0], 'Fotos „macht“ man im Englischen nicht – man sagt „take a photo“.')
+      pick(/^(a |some )?(photo|photos|picture|pictures)\b(?!\s+(frame|book))/, ({ make: 'take', makes: 'takes', made: 'took', making: 'taking' })[a.lw] + ' ' + rest.match(/^(a |some )?(photos?|pictures?)/)?.[0], 'Fotos „macht“ man im Englischen nicht – man sagt „take a photo“.')
         || pick(/^(my |your |his |her |our |their |the )?homework\b/, 'do ' + (rest.match(/^(my |your |his |her |our |their |the )?homework/)?.[0] || 'homework'), 'Hausaufgaben: „do your homework“.')
         || pick(/^(sport|sports)\b/, 'do sport', 'Sport treiben: „do sport“.')
         || pick(/^a (party)\b/, 'have a party', 'Eine Party feiern: „have a party“ oder „throw a party“.')
@@ -173,9 +178,29 @@ export function checkRules(raw){
       add(b.s, c.e, 'grammatik', 'wortstellung', 'Wortstellung', 'Im Englischen bleibt die Reihenfolge Subjekt – Verb, auch wenn der Satz mit einer Zeitangabe beginnt: „Yesterday I went …“', `${c.w === 'i' ? 'I' : c.w} ${b.w}`, LINKS.order);
   }
 
+  const PAT = [
+    [/\b(i am|i'm|he is|she is|he's|she's|you are) \d+ years\b(?=\s*(?:[.!?,]|and\b|but\b|$))/gi, 'age', 'Nach der Zahl: „years old“ (oder „years“ weglassen).', m => m[0] + ' old'],
+    [/\bit's to\b(?= (cold|hot|late|big|small|expensive|far))/gi, 'too', '„zu“ (zu sehr) heißt „too“.', () => "it's too"],
+    [/(?<=^|[.!?]\s+|,\s*)your welcome\b(?=\s*(?:[.!?,]|$))/gi, 'youre', '„Gern geschehen“ = you’re welcome.', () => "You're welcome"],
+    [/\bits (a|an|the|not)\b/gi, 'its', '„it’s“ = it is.', m => "It's " + m[1]],
+    [/\btheir (is|are)\b/gi, 'there', '„es gibt“ = there is / there are.', m => 'there ' + m[1]],
+    [/\b(taller|bigger|smaller|older|younger|faster|better|worse|more \w+) then\b(?= (?:me|you|him|her|us|them|i|he|she|we|they|my|your|his|our|their|the|a|an)\b)/gi, 'than', 'Beim Vergleich: „than“.', m => m[1] + ' than'],
+    [/(?<!\b(?:the|a|his|her|my|your|their|our|no|free|good|what|all|as|everything|anything|best) (?:\w+ )?)\b(can|must|will|should|could|would) to\b(?! (the|a|an|my)\b)/gi, 'modal-to', 'Nach can, must, will … steht kein „to“.', m => m[1]],
+    [/(?<!\b(?:the|a|his|her|my|your|their|our|free) )\b(will|would|don't|doesn't) can\b/gi, 'modal-can', 'Zwei Hilfsverben: benutze „be able to“ oder nur „can“ bzw. „can’t“.', m => /n't/.test(m[1]) ? "can't" : m[1] + ' be able to'],
+    [/(?<!\b(?:the|a|this|that|his|her|my|your|their|our|free) )\b(can|must|will|should|could|would) (sings|goes|plays|likes|comes|does|has|swims|speaks|works|makes|takes)\b/gi, 'modal-s', 'Nach can, will … steht die Grundform.', m => m[1] + ' ' + Object.keys(VERBS).find(k => VERBS[k] === m[2].toLowerCase())],
+    [/(?<!\b(?:do|did|does) )\b(am|is|are) (go|play|have|make|come|eat|watch)\b(?! (and|or)\b)/gi, 'be-base', 'Entweder „I go“ (ohne am/are) oder „I am going“.', m => m[2]],
+    [/\blook(ing|s)? forward to (see|hear|meet)\b/gi, 'forward-ing', '„look forward to“ + -ing.', m => `look${m[1] || ''} forward to ${m[2]}ing`],
+    [/(?<!\b(?:very|pretty) )(?:(?<!\bhow )\bmuch (brothers|sisters|friends|books|people|things|pets|animals)\b|(?<=\bhow )much (brothers|sisters|friends|books|people|things|pets|animals)\b(?= (?:do|does|are|did|have)\b))/gi, 'much-many', 'Zählbares: „many“.', m => 'many ' + (m[1] || m[2])],
+    [/\bthis (people|children|men|women)\b(?!')/gi, 'these', 'Mehrzahl: „these“.', m => 'these ' + m[1]],
+    [/\bthere is (many|two|three|four|five)\b/gi, 'there-are', 'Mehrzahl: „there are“.', m => 'there are ' + m[1]],
+    [/\bthere are (a|an|one)\b(?! (lot|few|number|couple|or|hundred|thousand|million|dozen|good|great)\b)/gi, 'there-is', 'Einzahl: „there is“.', m => 'there is ' + m[1]],
+    [/(?<=\b(?:is|are|am|was|were) )(?<!\bthere (?:is|are|was|were) )more (tall|big|small|old|young|fast|nice|happy|easy|cheap|long)\b(?!-| (people|things))|\bmore (tall|big|small|old|young|fast|nice|happy|easy|cheap|long)\b(?= than\b)/gi, 'er-form', 'Kurze Adjektive steigert man mit -er.', m => { const w = m[1] || m[3]; return ({ big: 'bigger', happy: 'happier', easy: 'easier', nice: 'nicer' })[w.toLowerCase()] || w + 'er'; }]
+  ];
+  PAT.forEach(([re, rule, tip, fix]) => { for(const m of text.matchAll(re)) add(m.index, m.index + m[0].length, 'grammatik', rule, 'Prüfen', tip, /^[A-Z]/.test(m[0]) ? cap(fix(m)) : fix(m)); });
+
   // Zeitform passt nicht zum Signalwort der Vergangenheit
   sentences.forEach(st => {
-    if(!PAST_SIGNAL.test(st.t)) return;
+    if(!PAST_SIGNAL.test(st.t) || /\b(since|now|today|nowadays|says?|said|that)\b/i.test(st.t)) return;
     const SW = W.filter(t => t.s >= st.s && t.e <= st.e);
     for(let i = 0; i < SW.length - 1; i++){
       const a = SW[i], b = SW[i + 1];

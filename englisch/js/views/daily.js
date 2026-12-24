@@ -1,8 +1,8 @@
 // Tagesmix: jeden Tag eine feste Mischung aus offenen Fehlern, Grammatik und Vokabeln der eigenen Klasse
 import { dateLocale } from '../i18n.js';
-import { el, esc, icon } from '../util.js';
+import { el, esc, icon, gapHint } from '../util.js';
 import { load, entries, entryByKey, href } from '../data.js';
-import { renderRail } from '../shell.js';
+import { renderRail, klassenWahl } from '../shell.js';
 import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
 import { shuffleOptions } from '../ex/choice.js';
@@ -47,7 +47,13 @@ export async function dailyView(entry, main){
   const fehler = entries.find(e => e.type === 'mistakes');
   renderRail([{ href: href(entry), icon: 'play', tip: 'Tagesmix', active: true },
     ...(fehler ? [{ href: href(fehler), icon: 'reset', tip: 'Meine Fehler', badge: store.mistakes().length || '' }] : [])]);
-  const klasse = store.settings().klasse || 12;
+  const klasse = store.settings().klasse;
+  if(!klasse){   // ohne Klasse passt der Mix nicht – erst fragen
+    main.innerHTML = pageHead({ title: 'Tagesmix' });
+    const card = el(`<section class="card"></section>`);
+    card.append(klassenWahl()); main.append(card);
+    return;
+  }
   const d = today(), rnd = seeded(d + klasse);
   const levels = g => g >= klasse ? ['leicht', 'mittel'] : g >= klasse - 2 ? ['mittel', 'schwer'] : ['schwer', 'profi'];
 
@@ -79,13 +85,18 @@ export async function dailyView(entry, main){
     const words = udata.flatMap(u => u.words).filter(w => w.example);
     const low = Math.min(...words.map(w => store.box(w.en)));
     const vocab = pick(words.filter(w => store.box(w.en) <= low + 1), 6, rnd).map(w => ({
-      sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en, _de: w.de
+      sentence: w.example.replace(/\[.*?\]/, `___ (${gapHint(w, w.example.match(/\[(.*?)\]/)[1])})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en, _de: w.de
     }));
     tdata = tdata0;
     mix = { d, klasse, gram: sentences.slice(0, 8), mc: mcs.slice(0, 6).map(it => ({ ...shuffleOptions(it), _src: it._src })), vocab, retry: [], antworten: [] };
   }
   const merke = () => { try { localStorage.setItem(KEY, JSON.stringify(mix)); } catch { /* voll */ } };
   merke();
+  // Mix in einem zweiten Tab weitergemacht oder zurückgesetzt: hier neu zeichnen, statt ihn später zu überschreiben
+  window.addEventListener('storage', function neu(e){
+    if(!main.isConnected) return window.removeEventListener('storage', neu);
+    if(e.key === KEY) window.dispatchEvent(new HashChangeEvent('hashchange'));
+  });
 
   const s = streak();
   main.innerHTML = pageHead({ title: 'Tagesmix', meta: `Klasse ${klasse} · ${new Date().toLocaleDateString(dateLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}` });
@@ -100,7 +111,8 @@ export async function dailyView(entry, main){
   tdata.forEach(({ t, x }) => poolOf[t.key] = levels(t.grade || 5).flatMap(lv => (x.exercises?.[lv] || []).flat()));
   let retry = [], timer = null, anchor = null;
   mix.gram.forEach(x => shown.add(x.sentence)); mix.retry.flat().forEach(x => shown.add(x.sentence));
-  const onItem = (it, ok) => { if(ok || !it._src) return; retry.push(it._src); clearTimeout(timer); timer = setTimeout(showRetry, 0); };
+  mix.retried ||= [];   // je falschem Satz nur ein neuer, auch bei mehrmaligem „Prüfen“
+  const onItem = (it, ok) => { if(ok || !it._src || mix.retried.includes(it.sentence)) return; mix.retried.push(it.sentence); merke(); retry.push(it._src); clearTimeout(timer); timer = setTimeout(showRetry, 0); };
   async function showRetry(){
     const items = [];
     for(const key of retry){
@@ -134,14 +146,15 @@ export async function dailyView(entry, main){
     onItem: (it, ok) => { const b = store.box(it._en); store.setBox(it._en, ok ? Math.min(5, b + 1) : 1); } }), 'Setze das englische Wort für den Begriff in Klammern ein.');
   main.append(vocCard);
 
-  // Ein Teil ist fertig, sobald er mit allen Antworten geprüft wurde – dann automatisch abhaken
+  // Ein Teil ist fertig, sobald er mit allen Antworten und mindestens 80 % richtig geprüft wurde – dann automatisch abhaken
   [[gram, ida], [mcCard, idb], [vocCard, idc]].forEach(([c, id]) => {
     c?.addEventListener('click', e => {
       if(!e.target.closest('[data-a="check"]')) return;
       setTimeout(() => {
         const ins = [...c.querySelectorAll('input.blank')], qs = [...c.querySelectorAll('.mc-q')];
         const voll = ins.every(x => x.value.trim()) && qs.every(q => q.querySelector('.opt.sel'));
-        if(voll && !store.isDone(id)) store.markDone(id);
+        const r = store.result(id);
+        if(voll && !c.querySelector('.result.seen') && r?.total && r.best / r.total >= 0.8 && !store.isDone(id)) store.markDone(id);
       });
     });
   });

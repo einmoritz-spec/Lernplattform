@@ -22,6 +22,8 @@ export function speed(set0, ctx){
   const HAS_VERBS = set.items.some(it => verbOf(it));
   let showDe = !!store.settings().blitzDe;
   let st = null;
+  let t0 = 0;   // Sperre gegen Doppeltippen: die nächste Aufgabe wird nicht blind beantwortet
+  const zuFrueh = () => Date.now() - t0 < 350;
   const TARGET = Math.min(10, set.items.length);
   // Teile (z. B. Simple Past / Present / Perfect) wählbar – standardmäßig alle gemischt
   const TAGS = [...new Set(set.items.map(it => it.tag).filter(Boolean))];
@@ -85,6 +87,8 @@ export function speed(set0, ctx){
     fitLine(card.body.querySelector('.sp-q:not(.small)'), 15); fitLine(card.body.querySelector('.sp-last'), 12, true);
   }
   function answer(ok, given){
+    if(zuFrueh()) return;
+    t0 = Date.now();
     const it = set.items[st.order[st.pos]];
     st.last = { ok, q: (on.length === 1 && it.plain ? it.plain : it.prompt) ?? it.question, sol: [].concat(it.answer ?? it.options?.[it.correctIndex]).join(' / ') };
     if(!ok && !st.wrong.some(w => w.it === it)) st.wrong.push({ it, q: it.prompt ?? it.question, sol: st.last.sol, given: (given || '').trim() });
@@ -97,7 +101,7 @@ export function speed(set0, ctx){
     store.addBlitzRun(key, { ok: st.ok, bad: st.bad, streak: st.maxStreak || 0, parts: TAGS.length > 1 && on.length < TAGS.length ? on.map(short) : null });
     if(st.ok + st.bad > 0) store.markDone(key);   // gespielt – zählt im Lernpfad
     const res = { ok: st.ok, bad: st.bad, rec, streak: st.maxStreak || 0, ...collect(st.wrong) };
-    st = null; idle(res);
+    st = null; t0 = Date.now(); idle(res);
   }
   // falsche Verben mit Übersetzung (und unregelmäßigen Formen) automatisch in die Wortliste
   function collect(list){
@@ -120,6 +124,8 @@ export function speed(set0, ctx){
       return;
     }
     if(e.target.closest('[data-go]')){
+      if(st || zuFrueh()) return;
+      t0 = Date.now();
       st = { order: mixOrder(), pos: 0, ok: 0, bad: 0, streak: 0, left: SEC, last: null, wrong: [] };
       st.timer = setInterval(() => {
         if(!card.el.isConnected){ clearInterval(st.timer); return; }
@@ -144,7 +150,7 @@ export function speed(set0, ctx){
     if(e.target.closest('[data-ok]')){ const v = card.body.querySelector('input').value; answer(same(v, [].concat(it.answer)), v); }
   });
   card.body.addEventListener('keydown', e => {
-    if(e.key === 'Enter' && st && e.target.matches('input')){ e.preventDefault(); e.stopPropagation(); answer(same(e.target.value, [].concat(set.items[st.order[st.pos]].answer)), e.target.value); }
+    if(e.key === 'Enter' && st && e.target.matches('input')){ e.preventDefault(); e.stopPropagation(); if(!e.repeat) answer(same(e.target.value, [].concat(set.items[st.order[st.pos]].answer)), e.target.value); }
   }, true);
   idle();
   return card.el;

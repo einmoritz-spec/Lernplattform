@@ -16,7 +16,10 @@ export function spot(set, ctx){
         const it = set.items[i], pick = row.querySelector('.sp.sel'), inp = row.querySelector('input');
         const okWord = pick && hits(it, +pick.dataset.k);
         // auch richtig: die Eingabe ergibt zusammen mit dem Rest des Satzes den richtigen Satz
-        const okFix = okWord && (same(inp.value, it.answers) || same(fullWith(it, inp.value), it.answers.map(a => fullWith(it, a))));
+        const soll = it.answers.map(a => fullWith(it, a));
+        // … auch wenn nur das eine angetippte Wort ersetzt wird oder der ganze richtige Satz im Feld steht
+        const okFix = okWord && (same(inp.value, it.answers) || same(inp.value, soll)
+          || same(fullWith(it, inp.value), soll) || same(fullWith({ ...it, wrong: +pick.dataset.k }, inp.value), soll));
         row.querySelectorAll('.sp').forEach(s => s.classList.remove('ok', 'bad'));
         if(pick) pick.classList.add(okWord ? 'ok' : 'bad');
         const tried = pick || inp.value.trim();
@@ -29,7 +32,7 @@ export function spot(set, ctx){
       rows().forEach((row, i) => {
         const it = set.items[i];
         row.querySelectorAll('.sp').forEach(s => s.classList.toggle('sol', hits(it, +s.dataset.k)));
-        const sol = row.querySelector('.solution'); sol.textContent = '→ ' + it.answers[0]; sol.hidden = false;
+        const sol = row.querySelector('.solution'); sol.textContent = it.answers[0]; sol.hidden = false;
       });
     },
     reset(){
@@ -46,8 +49,11 @@ export function spot(set, ctx){
   card.body.addEventListener('click', e => {
     const b = e.target.closest('.sp'); if(!b) return;
     const row = b.closest('.spot-row');
-    row.querySelectorAll('.sp').forEach(s => s.classList.toggle('sel', s === b && !b.classList.contains('sel')));
-    if(b.classList.contains('sel')) row.querySelector('input').focus();
+    const an = !b.classList.contains('sel');
+    row.querySelectorAll('.sp').forEach(s => { s.classList.remove('ok', 'bad'); s.classList.toggle('sel', s === b && an); });
+    card.clearResult();
+    // am Touchgerät nicht selbst fokussieren – sonst öffnet sich die Tastatur erst beim zweiten Antippen des Felds
+    if(an && !matchMedia('(pointer: coarse)').matches) row.querySelector('input').focus();
   });
   return card.el;
 }
