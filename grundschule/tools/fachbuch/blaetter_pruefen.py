@@ -10,7 +10,7 @@ os.chdir(os.path.join(os.path.dirname(__file__), "..", ".."))
 srv = subprocess.Popen(["python3", "-m", "http.server", "8797"], cwd="..", stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)
 async def main():
     async with async_playwright() as p:
-        b = await p.chromium.launch(); pg = await b.new_page(viewport={"width": 1400, "height": 2000})
+        b = await p.chromium.launch(); pg = await b.new_page(bypass_csp=True, viewport={"width": 1400, "height": 2000})
         errs = []; pg.on("pageerror", lambda e: errs.append(str(e))); pg.on("console", lambda m: m.type == "error" and errs.append(m.text))
         await pg.goto("http://localhost:8797/grundschule/#/arbeitsblatt")
         await pg.evaluate("localStorage.setItem('gsp.abBausteine', JSON.stringify({aus:[],weg:[],buecher:[],buecherAn:['%s']}))" % q)

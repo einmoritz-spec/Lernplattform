@@ -8,7 +8,7 @@ from designer_hilfe import URL, kopie
 def ds():
     with sync_playwright() as p:
         br = p.chromium.launch()
-        pg = br.new_page(viewport={"width": 1440, "height": 1000})
+        pg = br.new_page(bypass_csp=True, viewport={"width": 1440, "height": 1000})
         pg.fehler = []
         pg.on("pageerror", lambda e: pg.fehler.append(str(e)))
         pg.goto(URL)
