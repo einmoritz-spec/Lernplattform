@@ -1,12 +1,12 @@
 {
  "thema": "deutsch/handlungs-produktionsorientiert",
- "titel": "„Ich bin das Fenster“: Die Bremer Stadtmusikanten auf dem Boden",
- "kurz": "Aus Tüchern und Fundstücken entsteht der Märchenweg; die Kinder sprechen als Dinge, raten den Ort und legen das Bild Stück für Stück.",
+ "titel": "Ein fünfter Musikant: Wer kommt noch mit nach Bremen?",
+ "kurz": "Die Kinder erfinden zu den Bremer Stadtmusikanten ein fünftes Tier, malen es, spielen die Begegnung am Weg und setzen es in den Tierturm am Fenster ein.",
  "klasse": "1",
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Ein gehörtes Märchen mit Tüchern und Dingen als Weg durch vier Orte gestalten",
+  "grobziel": "Ein gehörtes Märchen um eine selbst erfundene Figur erweitern und die Begegnung szenisch spielen",
   "grobMeta": {
    "th": [
     "sach",
@@ -18,7 +18,7 @@
     "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
    }
   },
-  "grobziel2": "Erlebnisse aus dem Märchen aus der Sicht eines Dings nacherzählen",
+  "grobziel2": "Zum Märchen mündlich weitererzählen, wie die neue Figur dazukommt",
   "grobMeta2": {
    "th": [
     "sach",
@@ -30,274 +30,307 @@
     "t": "Geschichten nach- und weitererzählen"
    }
   },
-  "kinderziel": "Heute erzählen wir das Märchen so, wie es die Dinge erlebt haben.",
+  "kinderziel": "Heute erfinden wir ein fünftes Tier und spielen, wie es mitkommt.",
   "zieleMeta": [
    {
-    "teile": {
-     "subj": "Die Schülerinnen und Schüler",
-     "bed": "mit einem Ding in der Hand",
-     "mass": "passend zum Märchen",
-     "inhalt": "in der Ich-Form ein Erlebnis dieses Dings",
-     "op": "erzählen"
-    },
-    "th": [
-     "sach"
-    ],
-    "ab": "II",
     "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
-    "diff": {
-     "an": true,
-     "basis": "mit dem Satz „Ich habe gesehen …“ und dem Namen des Dings",
-     "erw": "zusätzlich sagen, was das Ding nicht wissen kann, weil es nicht dabei war"
-    }
-   },
-   {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "beim Ding-Rätsel",
+     "bed": "nach dem Hören an den Bildkarten",
      "mass": "richtig",
-     "inhalt": "jedem Rätselsatz den passenden Ort auf dem Märchenweg",
-     "op": "zuordnen"
+     "inhalt": "den Grund",
+     "op": "nennen",
+     "nach": "warum die vier Tiere fortgehen"
     },
     "th": [
      "sach"
     ],
     "ab": "I",
-    "kb": "Sprechen",
     "diff": {
      "an": true,
-     "basis": "auf das Tuch zeigen",
-     "erw": "den Ort nennen und mit „weil“ begründen"
+     "basis": "durch Zeigen auf das Tier und die passende Karte",
+     "erw": "für alle vier Tiere in eigenen Worten"
     }
    },
    {
+    "kb": "Sprechen",
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "in der Ortsgruppe",
-     "mass": "gemeinsam",
-     "inhalt": "mit einem Tuch und Fundstücken einen Märchenort",
-     "op": "legen"
+     "bed": "mit einem gemalten fünften Tier",
+     "mass": "passend zum Märchen",
+     "inhalt": "",
+     "op": "erfinden",
+     "nach": "warum dieses Tier nicht bleiben kann und was es kann"
     },
     "th": [
-     "sozial",
-     "methode"
+     "sach",
+     "selbst"
     ],
     "ab": "II",
-    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
-     "basis": "ein vorgegebenes Ding auf das Tuch legen und benennen",
-     "erw": "mit der Gruppe entscheiden, wo jedes Ding liegen soll, und das begründen"
+     "basis": "mit einem Tier aus den Beispielkarten",
+     "erw": "mit einem eigenen Tier und einem eigenen Grund"
+    }
+   },
+   {
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Spiel am Weg",
+     "mass": "der Reihe nach",
+     "inhalt": "die Begegnung mit dem Esel",
+     "op": "spielen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich kann …“",
+     "erw": "mit Frage und Antwort und einer eigenen Stimme"
+    }
+   },
+   {
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am großen Tierturm",
+     "mass": "mit einem Grund",
+     "inhalt": "den Platz des neuen Tieres am Fenster",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen: oben oder unten",
+     "erw": "mit „weil“ und dem Vergleich zu einem anderen Tier"
     }
    }
   ],
   "phasen": [
    {
-    "phase": "Märchen hören: Wir wandern mit",
-    "min": 10,
+    "phase": "Märchen hören: Vier gehen fort",
+    "min": 11,
     "soz": [
      "kl"
     ],
     "ort": "Sitzkreis",
     "methoden": [
-     "Erzählen"
-    ],
-    "tz": [
-     2
-    ],
-    "lehrer": "Hängt die vier Ortsschilder vorher an vier Stellen des Raums auf und setzt sich mit den Kindern zum ersten Schild.\nSagt: „Ich erzähle von vier Tieren. Wenn ich zweimal klatsche, schleichen wir leise zum nächsten Ort.“\nErzählt „Die Bremer Stadtmusikanten“ frei. Klatscht bei jedem Ortswechsel zweimal und geht voran.\nFragt am Ende: „An welchen vier Orten waren wir?“",
-    "kinder": "Setzen sich beim ersten Schild.\nHören zu.\nSchleichen beim Klatschen zum nächsten Schild und setzen sich wieder.\nSagen: „Beim Müller!“, „Auf dem Weg!“, „Im Wald!“, „Im Räuberhaus!“",
-    "medien": [
-     {
-      "typ": "karten",
-      "ref": "k3",
-      "name": "Erzähltext"
-     },
-     {
-      "typ": "karten",
-      "ref": "k1",
-      "name": "Ortsschilder"
-     },
-     {
-      "typ": "frei",
-      "name": "Triangel oder Hände zum Klatschen"
-     }
-    ],
-    "kommentar": "Das freie Erzählen hält den Blickkontakt. Die Bewegung an vier Stellen macht den Weg der Tiere als Reihenfolge von Orten erlebbar, die später zum Gerüst wird.",
-    "kommentarAp": "Ein bekanntes Ritual im Kreis mit wenig Sitzen am Stück. Alle sind beteiligt, ohne sprechen zu müssen."
-   },
-   {
-    "phase": "Orte legen und ein Ding wählen",
-    "min": 8,
-    "soz": [
-     "ga"
-    ],
-    "ort": "an Stationen",
-    "methoden": [
-     "Aufgaben bearbeiten"
-    ],
-    "tz": [
-     3
-    ],
-    "lehrer": "Teilt vier Gruppen mit je sechs Kindern ein und gibt jeder ein Tuch und eine Kiste.\nZeigt mit dem Tuch: „Legt euren Ort. Dann nimmt jedes Kind ein Ding in die Hand.“\nGeht von Gruppe zu Gruppe, benennt jedes Ding mit dem Kind und fragt: „Was ist hier im Märchen passiert?“",
-    "kinder": "Gehen zu ihrem Schild.\nBreiten das Tuch aus und packen die Kiste aus.\nWählen ein Ding, zum Beispiel das Fenster, und behalten es in der Hand.",
-    "medien": [
-     {
-      "typ": "frei",
-      "name": "vier Tücher in Braun, Grau, Grün, Rot"
-     },
-     {
-      "typ": "frei",
-      "name": "vier Kisten mit je sechs Dingen"
-     },
-     {
-      "typ": "karten",
-      "ref": "k4",
-      "name": "Packliste"
-     }
-    ],
-    "kommentar": "Jedes Kind bekommt genau ein Ding und damit eine eigene Aufgabe. Das Tuch wird zuerst leer als Ort festgelegt, die Dinge kommen erst durch das Erzählen dazu.",
-    "kommentarAp": "Handeln vor Sprechen entlastet. Die Kinder einigen sich selbst, wer was bekommt, die Lehrkraft hilft nur bei Streit.",
-    "auftrag": [
-     "8 Minuten",
-     "Legt euer Tuch hin und nehmt euch jeder ein Ding.",
-     "In der Ortsgruppe zu sechst",
-     "Ortsschild mit Bild",
-     "Fertig, wenn das Tuch liegt und jedes Kind ein Ding hat.",
-     "Zeigt der Lehrkraft euer Ding und sagt seinen Namen.",
-     "Ein Tuch und ein Ding in der Hand"
-    ]
-   },
-   {
-    "phase": "Proben: Was habe ich gesehen?",
-    "min": 7,
-    "soz": [
-     "pa"
-    ],
-    "ort": "an Stationen",
-    "methoden": [
-     "Vormachen",
-     "Rollenspiel"
+     "Erzählen",
+     "Stummer Impuls"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Versteckt das Fenster hinter dem Rücken und macht vor: „Ich habe gesehen, wie vier Tiere durch mich hereingekracht sind. Ich bin das Fenster.“\nFragt: „Weiß ich, was der Müller gesagt hat? Nein, ich war nicht dabei.“\nLässt zu zweit üben: erst ein Kind, dann das andere. Zeigt dabei auf die Karten mit Auge und Sprechblase.\nFlüstert Kindern, die stocken, einen Anfang zu: „Ich habe gesehen …“",
-    "kinder": "Hören das Beispiel.\nSchütteln den Kopf: „Du warst ja nicht beim Müller.“\nSprechen zweimal ihre zwei Sätze, das Partnerkind sagt, ob es im Märchen so war.",
+    "lehrer": "Zeigt die Bilder von Esel, Hund, Katze und Hahn und erzählt „Die Bremer Stadtmusikanten“ frei.\nHält bei jedem neuen Tier kurz an: „Warum will es nicht bleiben?“\nErzählt zu Ende und legt die vier Tiere an der Tafel zu einem Turm übereinander.",
+    "kinder": "Hören zu.\nNennen die Gründe: „Der Esel ist alt.“ „Der Hahn soll in die Suppe.“\nSchauen auf den Turm und nennen die Tiere von unten nach oben.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "die Dinge der Kinder"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzähltext „Die Bremer Stadtmusikanten“"
      },
      {
       "typ": "karten",
-      "ref": "k2",
-      "name": "Satzzeichen"
+      "ref": "k1",
+      "name": "Vier Tiere"
      }
     ],
-    "kommentar": "Der Probelauf zu zweit macht sicher, bevor die Kinder vor allen sprechen. Das Beispiel zeigt, dass ein Ding nur von seinem Ort weiß.",
-    "kommentarAp": "Leises Üben gibt jedem Kind eine geschützte Runde. Wer nicht sprechen mag, darf sein Ding zeigen und das Partnerkind spricht den Anfang mit.",
+    "kommentar": "Die wiederholte Frage beim Erzählen holt das Muster heraus, nach dem die Kinder später selbst erfinden. Der Turm an der Tafel bleibt als Bild stehen.",
+    "kommentarAp": "Zuhören im Kreis braucht kein Lesen. Die kurzen Zwischenfragen geben jedem Kind eine Gelegenheit, ein Wort beizutragen."
+   },
+   {
+    "phase": "Das Muster: Jeder hat einen Grund",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt drei Zeichenkarten hin: Uhr für „alt“, Topf für „Gefahr“, Hand für „Komm mit“.\nFragt: „Was ist bei allen gleich?“\nSagt: „Unterwegs könnte noch jemand am Weg sitzen.“",
+    "kinder": "Ordnen die Tiere den Karten zu.\nSagen: „Alle können nicht bleiben. Der Esel nimmt sie mit.“\nVermuten, wer noch kommen könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für Grund und Einladung"
+     }
+    ],
+    "kommentar": "Die drei Zeichen sind das Gerüst zum Erfinden: Grund, Weg, Einladung. Ohne sie bliebe die neue Figur ein beliebiges Tier.",
+    "kommentarAp": "Drei Zeichen statt Erklärungen entlasten Kinder mit wenig Deutsch. Sie können auch zeigen."
+   },
+   {
+    "phase": "Mein fünftes Tier",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt leere Tierkarten und Beispielbilder und sagt zu jedem den Grund: Die Kuh gibt keine Milch, die Ziege ist zu alt, die Ente soll in den Topf.\nSagt: „Mal dein Tier. Überlege: Warum muss es fort? Was kann es?“\nGeht herum, lässt jedes Kind beides flüstern.",
+    "kinder": "Wählen oder erfinden ein Tier und malen es groß.\nFlüstern: „Meine Kuh gibt keine Milch mehr. Sie kann laut muhen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Malkarten fünftes Tier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Beispieltiere"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Beim Malen entsteht die Figur, bevor sie sprechen muss. Die zwei Fragen halten die Erfindung an das Märchen gebunden.",
     "auftrag": [
-     "7 Minuten",
-     "Sage erst, was dein Ding gesehen hat, dann seinen Namen.",
-     "Zu zweit in der Gruppe",
-     "Bildkarten Auge und Sprechblase, Partnerkind",
-     "Fertig, wenn beide ihre Sätze zweimal gesagt haben.",
-     "Das Partnerkind nickt, wenn es im Märchen so war.",
-     "Zwei Sätze zu deinem Ding"
+     "10 Minuten",
+     "Male dein Tier und sage, warum es fortgeht.",
+     "Allein, flüstern mit dem Nachbarkind",
+     "Beispieltiere, Zeichenkarten",
+     "Fertig, wenn dein Tier gemalt ist und du einen Grund weißt.",
+     "Sage den Grund deinem Nachbarkind.",
+     "Mein fünftes Tier"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Sagen „Ich habe gesehen …“ mit einem Erlebnis und dann „Ich bin …“. Das Partnerkind hilft beim Anfang und beim Namen des Dings."
+      "t": "Nimmt ein Beispieltier und sagt nur, was es kann."
      },
      {
       "n": "Erweitert",
-      "t": "Überlegen zusätzlich, was ihr Ding nicht wissen kann, und sagen es dem Partnerkind."
+      "t": "Erfindet ein eigenes Tier mit eigenem Grund und überlegt sich sein Geräusch."
      }
-    ]
+    ],
+    "kommentarAp": "Jedes Kind hat eine eigene Aufgabe und Zeit zum Überlegen. Flüstern schützt vor dem Sprechen vor allen."
    },
    {
-    "phase": "Ding-Rätsel: Das Bodenbild wächst",
-    "min": 12,
+    "phase": "Am Weg: Komm mit!",
+    "min": 10,
     "soz": [
-     "kl"
+     "ga"
     ],
-    "ort": "Sitzkreis",
+    "ort": "im Schulhaus",
     "methoden": [
-     "Lernspiel",
-     "Erzählkreis"
+     "Rollenspiel",
+     "Vormachen"
     ],
     "tz": [
-     1,
-     2
+     3
     ],
-    "lehrer": "Legt mit den Gruppen die vier Tücher in eine Reihe: Hof, Weg, Wald, Haus. Alle setzen sich im Kreis und mischen sich. Jedes Kind hält sein Ding hinter dem Rücken.\nSagt: „Ein Kind erzählt. Alle zeigen auf das Tuch. Dann zeigt das Kind sein Ding und legt es dort ab.“\nRuft kreuz und quer auf, je Kind etwa 20 Sekunden.\nFragt nach einigen Dingen: „War das am Anfang oder am Ende der Reise?“\nGeht am Schluss mit dem Finger den Weg ab und lässt je Tuch ein Kind noch einmal sprechen.",
-    "kinder": "Sprechen zum Beispiel: „Ich habe gesehen, wie ein alter Esel fortging. Ich bin der Sack.“\nZeigen auf das braune Tuch, erst dann kommt das Ding hervor und wird abgelegt.\nAntworten: „Am Anfang, noch beim Müller.“",
+    "lehrer": "Macht mit einem Kind vor: Sie ist der Esel, das Kind sitzt am Weg und klagt. Sie fragt: „Was kannst du?“ und lädt ein: „Komm mit, wir gehen nach Bremen.“\nBildet Vierergruppen mit Eselsband und lässt den Esel nach jeder Begegnung wechseln.\nHilft mit den Satzanfängen.",
+    "kinder": "Ein Kind ist Esel und geht den Weg.\nDie anderen sitzen als ihr Tier am Weg und sagen ihren Grund.\nDer Esel fragt und lädt ein, das Tier geht hinter ihm her.\nDann ist ein anderes Kind der Esel.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "die vier Tücher und 24 Dinge"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "die gemalten Tiere"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Satzanfänge"
      },
      {
       "typ": "frei",
-      "name": "Kamera oder Tablet für ein Foto der Dinge"
+      "name": "6 Stirnbänder für die Esel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
      }
     ],
-    "kommentar": "Das versteckte Ding macht aus dem Vorstellen ein Rätsel: Die anderen müssen dem Erlebnis zuhören, um den Ort zu finden. Weil kreuz und quer aufgerufen wird, ordnen sie das Märchen im Kopf.",
-    "kommentarAp": "Zeigen statt Rufen hält die Gruppe ruhig und gibt auch stillen Kindern eine Antwort."
+    "kommentar": "Die feste Folge aus Klage, Frage und Einladung trägt auch zögernde Kinder. Im Gehen hinter dem Esel wächst die Gruppe sichtbar.",
+    "auftrag": [
+     "10 Minuten",
+     "Sitz am Weg, sag deinen Grund und geh mit.",
+     "In der Vierergruppe, jedes Kind einmal Esel",
+     "Satzanfänge mit Zeichen",
+     "Fertig, wenn jedes Kind einmal Esel und einmal Tier war.",
+     "Die Gruppe zählt ihre Tiere im Zug.",
+     "Begegnung am Weg"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt „Ich kann …“ und macht das Geräusch dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt auch den Esel mit eigener Frage und eigener Einladung."
+     }
+    ],
+    "kommentarAp": "Nach dem Sitzen kommt Bewegung. Kleine Gruppen geben Sicherheit, die feste Satzfolge hilft Zögernden."
    },
    {
-    "phase": "Reflexion",
-    "min": 8,
+    "phase": "Reflexion: Wohin im Turm?",
+    "min": 9,
     "soz": [
      "kl"
     ],
-    "ort": "Sitzkreis",
+    "ort": "Halbkreis",
     "methoden": [
-     "Kreisgespräch",
-     "Daumenprobe"
+     "Präsentation",
+     "Unterrichtsgespräch"
     ],
     "tz": [
-     1,
-     2
+     4
     ],
-    "lehrer": "Fragt: „Welches Ding hat am meisten erlebt? Woran merkst du das?“\nHält den Sack hoch: „Was weiß der Sack nicht? Und warum?“\nFotografiert das Bodenbild ohne Kinder für die Leseecke.\nDaumenprobe: „Ich weiß, an welchem Ort mein Ding war.“",
-    "kinder": "Antworten: „Das Fenster, da sind alle hereingekommen.“\nSagen: „Vom Räuberhaus weiß er nichts, er war beim Müller.“\nZeigen mit dem Daumen.",
+    "lehrer": "Lässt nacheinander einige Kinder ihr Tier am Tafelturm anbringen und fragt: „Oben oder unten? Warum?“\nFragt: „Was hätten die Räuber gedacht?“\nAlle Tiere machen zum Schluss gemeinsam ihre Musik, auf ein Zeichen still.",
+    "kinder": "Hängen ihr Tier an den Turm: „Die Kuh muss unten stehen, sie ist schwer.“\nStimmen zu oder widersprechen.\nMachen gemeinsam ihr Geräusch und hören auf das Zeichen auf.",
     "medien": [
      {
       "typ": "frei",
-      "name": "das fertige Bodenbild"
+      "name": "Magnete, der Tierturm an der Tafel"
      }
     ],
-    "kommentar": "Die Frage nach dem Nichtwissen sichert die Einsicht der Stunde in Worten: Jedes Ding kennt nur seinen Ort.",
-    "kommentarAp": "Der Daumen braucht kein Lesen. Das Foto würdigt die Arbeit und bleibt sichtbar."
+    "kommentar": "Die Platzfrage verlangt, die neue Figur mit den alten zu vergleichen. Das gemeinsame Geräusch nimmt den Höhepunkt des Märchens auf.",
+    "kommentarAp": "Zum Schluss wird die Arbeit sichtbar gewürdigt. Das Stoppzeichen führt aus dem Lauten zurück in die Ruhe."
    }
   ],
-  "material": "4 Tücher (braun, grau, grün, rot)\n4 Kisten mit je 6 Dingen (Packliste)\n1 Triangel, 1 Kamera oder Tablet",
-  "notizen": "Plan B\n– Zeit knapp: Beim Rätsel sprechen nur 16 Kinder, die anderen legen ihr Ding still dazu.\n– Zu unruhig beim Gehen: Die Kinder bleiben sitzen und zeigen beim Klatschen auf das nächste Schild.\nErwartete Ergebnisse\n– Jeder Satz gilt, der an diesem Ort geschehen kann, zum Beispiel der Wegstein: „Auf mir lag ein alter Hund.“\nSicherheit\n– Steine werden gelegt, nicht geworfen. Keine echten Lebensmittel, kein Mehl.\nOrganisation\n– Wer nicht sprechen mag, zeigt sein Ding, das Partnerkind spricht mit.",
-  "sachanalyse": "Aus der Sicht eines Dings\n– Für die Grundschule eignet sich das Erzählen aus der Sicht eines Gegenstands, bei illustrierten Büchern eines abgebildeten [[spin10 224–227]]\n– Beim Märchen können Kinder eine Figur oder einen Gegenstand an den passenden Ort legen und aus dessen Sicht erzählen, etwa „Ich bin die Wiege“ [[richter05 116–119]]\n– Ältere Kinder erzählen nur so viel, wie diese Figur wissen kann [[richter05 116–119]]\nSzenen legen\n– Beim Strukturlegen stellen Gruppen mit Gegenständen eine Szene abbildhaft oder symbolisch auf und besprechen sie [[spin10 229]]\n– Eigenes Tun ermöglicht intensiveres Lernen als bloße Belehrung [[spin06hpo 252–253]]\n– Haas will sinnliche und gefühlsmäßige Zugänge stärken und auch langsamere Kinder einbeziehen [[spin06hpo 254–255]]\n– Spinner betont die Rolle der Vorstellungskraft und das Verstehen des Fremden [[spin06hpo 254–255]]\nGrenzen\n– Ein Verfahren ohne Blick auf Text und Ziel wird beliebig [[spin06hpo 255–257]]",
-  "lernvoraussetzungen": "Die Kinder hören gern Geschichten und kennen den Sitzkreis. Sie sprechen kurze Sätze vor der Gruppe, teils noch zögernd. Lesen und Schreiben werden für die Stunde nicht gebraucht.",
+  "material": "Je Kind: Buntstifte\n6 Stirnbänder mit Eselsohren, Magnete, freie Fläche für 6 Wege",
+  "notizen": "Plan B\n– Kein Platz zum Gehen: Der Esel geht um den Gruppentisch.\n– Zeit knapp: Nur drei Kinder hängen ihr Tier an den Turm.\nErwartete Ergebnisse\n– Gründe zu den Beispieltieren vorsagen: Kuh gibt keine Milch, Ziege ist zu alt, Ente soll in den Topf.\n– Jedes Tier gilt, wenn es einen Grund und etwas hat, das es kann. Ein kleines Tier steht oben, ein schweres unten.\nSicherheit\n– Niemand stellt sich auf ein anderes Kind, der Turm entsteht nur an der Tafel. Im Spiel nicht schubsen.\nOrganisation\n– Wer nicht sprechen mag, zeigt sein Bild und geht mit, das Partnerkind sagt den Satz.\n– Ein Tier soll in den Topf: ruhig bleiben, das Tier entkommt ja.",
+  "sachanalyse": "Weitererzählen und hineinschreiben\n– Für die Grundschule eignet es sich, nach dem Muster eines Textes einen eigenen zu gestalten [[spin10 224–227]]\n– Kinder können dabei mehr übernehmen, als sie benennen können [[spin10 224–227]]\n– In Bildern zu den Bremern lässt sich eine Aussonderung der Alten lesen, die gemeinsam neu anfangen [[richter05 124–130]]\nSpielen und Verstehen\n– Eigenes Tun ermöglicht intensiveres Lernen als bloße Belehrung [[spin06hpo 252–253]]\n– Spinner betont die Rolle der Vorstellungskraft und das Verstehen des Fremden [[spin06hpo 254–255]]\n– Haas will sinnliche und gefühlsmäßige Zugänge stärken und auch langsamere Kinder einbeziehen [[spin06hpo 254–255]]\nGrenzen\n– Ein Verfahren ohne Blick auf Text und Ziel wird beliebig [[spin06hpo 255–257]]",
+  "lernvoraussetzungen": "Die Kinder hören gern Geschichten, kennen den Sitzkreis und sprechen kurze Sätze vor der Gruppe, teils noch zögernd. Lesen und Schreiben werden nicht gebraucht.",
   "lv": {
    "vw": [
     {
      "t": "einer erzählten Geschichte mehrere Minuten zuhören",
      "kb": "selbst",
      "tz": [
-      1,
-      2
+      1
      ]
     },
     {
-     "t": "Orte und Figuren benennen",
+     "t": "Tiere benennen und malen",
      "kb": "sach",
      "tz": [
-      1,
       2
      ]
     },
     {
-     "t": "sich in der Gruppe über Dinge einigen",
+     "t": "in der Gruppe abwechselnd spielen",
      "kb": "selbst",
      "tz": [
       3
@@ -306,30 +339,27 @@
    ],
    "vst": [
     {
-     "t": "Ein Ding kann alles wissen, was in der Geschichte passiert."
+     "t": "Eine Märchenfigur darf man nicht dazuerfinden."
     },
     {
-     "t": "Die Reihenfolge der Orte geht beim Erzählen durcheinander."
-    },
-    {
-     "t": "Als Ding erzählen heißt, das ganze Märchen nachzuerzählen."
+     "t": "Die Reihenfolge der Tiere im Turm ist beliebig."
     }
    ],
    "kons": [
     {
-     "t": "Satzmuster und Partnerkind für Basis",
+     "t": "Beispieltiere für Kinder ohne Idee",
      "art": "diff"
     },
     {
-     "t": "Zusatzfrage nach dem Nichtwissen für Erweitert",
+     "t": "Eigene Einladung und Begründung für sichere Kinder",
      "art": "diff"
     },
     {
-     "t": "Dinge mit dem Kind benennen, besonders Mühlstein und Wegweiser",
+     "t": "Satzanfänge mit Zeichen vorsprechen",
      "art": "sprache"
     },
     {
-     "t": "Vier Kisten und Tücher vor der Stunde packen",
+     "t": "Stirnbänder und Fläche vorbereiten",
      "art": "orga"
     }
    ],
@@ -337,58 +367,64 @@
    "erT": ""
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können mit einem Ding in der Hand passend zum Märchen in der Ich-Form ein Erlebnis dieses Dings erzählen.",
-   "Die Schülerinnen und Schüler können beim Ding-Rätsel richtig jedem Rätselsatz den passenden Ort auf dem Märchenweg zuordnen.",
-   "Die Schülerinnen und Schüler können in der Ortsgruppe gemeinsam mit einem Tuch und Fundstücken einen Märchenort legen."
+   "Die Schülerinnen und Schüler können nach dem Hören an den Bildkarten richtig den Grund nennen, warum die vier Tiere fortgehen.",
+   "Die Schülerinnen und Schüler können mit einem gemalten fünften Tier passend zum Märchen erfinden, warum dieses Tier nicht bleiben kann und was es kann.",
+   "Die Schülerinnen und Schüler können im Spiel am Weg der Reihe nach die Begegnung mit dem Esel spielen.",
+   "Die Schülerinnen und Schüler können am großen Tierturm mit einem Grund den Platz des neuen Tieres am Fenster begründen."
   ],
   "karten": [
    {
     "id": "k1",
-    "name": "Ortsschilder",
+    "name": "Vier Tiere",
     "art": "karten",
     "gr": "gross",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "Sack",
+      "v": "Esel",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 14q8 6 16 0l-4 10q18 12 14 30q-18 8-36 0q-4-18 14-30z'/><path d='M27 23h10'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='40' cy='50' rx='18' ry='24'/><path d='M28 30L16 4q14 2 20 22M52 30L64 4q-14 2-20 22'/><circle cx='33' cy='44' r='2' fill='black'/><circle cx='47' cy='44' r='2' fill='black'/><ellipse cx='40' cy='64' rx='10' ry='7'/></svg>"
      },
      {
-      "v": "Stein",
+      "v": "Hund",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52L12 32L26 18L44 20L58 34L60 52Z'/><path d='M26 18l4 12l14-10M30 30l-6 10'/><path d='M3 56h58'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='40' cy='42' r='22'/><path d='M22 30q-16 4-10 28q10 0 12-18M58 30q16 4 10 28q-10 0-12-18'/><circle cx='32' cy='38' r='2' fill='black'/><circle cx='48' cy='38' r='2' fill='black'/><ellipse cx='40' cy='50' rx='5' ry='4' fill='black'/></svg>"
      },
      {
-      "v": "Baum",
+      "v": "Katze",
       "r": "",
-      "bild": "bilder/deutsch/bwgs/baum.webp"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='40' cy='46' r='22'/><path d='M22 34L18 10l18 15M58 34l4-24l-18 15M30 52H10M30 56l-18 8M50 52h20M50 56l18 8'/><circle cx='32' cy='42' r='2' fill='black'/><circle cx='48' cy='42' r='2' fill='black'/></svg>"
      },
      {
-      "v": "Fenster",
+      "v": "Hahn",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='8' width='44' height='48'/><path d='M32 8v48M10 32h44'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='40' cy='44' r='20'/><path d='M30 26q-2-16 8-10q2-14 10-4q12-6 6 14M60 40l14 6l-14 8M50 62q-2 14 8 10'/><circle cx='46' cy='40' r='2' fill='black'/></svg>"
      }
     ]
    },
    {
     "id": "k2",
-    "name": "Satzzeichen für die Proben",
+    "name": "Zeichen für Grund und Einladung",
     "art": "karten",
     "gr": "gross",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "Ich habe gesehen …",
+      "v": "alt",
       "r": "",
-      "bild": "zeichen:schauen"
+      "bild": "uhr:11:55"
      },
      {
-      "v": "Ich bin …",
+      "v": "Gefahr",
       "r": "",
-      "bild": "zeichen:sprechen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 30h52v30q0 10-10 10H24q-10 0-10-10zM8 30h64M30 20q-6-6 0-12M50 20q-6-6 0-12'/></svg>"
+     },
+     {
+      "v": "Komm mit!",
+      "r": "",
+      "bild": "zeichen:pfeil"
      }
     ]
    },
@@ -400,13 +436,72 @@
    },
    {
     "id": "k4",
-    "name": "Packliste für die vier Kisten",
-    "art": "text",
-    "text": "Je Kiste sechs Dinge. Ersatz aus dem Klassenraum ist erlaubt.\n\nHof (braunes Tuch): Stoffbeutel (Sack), Schnur (Strick), leerer Becher (Futtereimer), runder Stein (Mühlstein), weißes Tuch (Mehl), Buch hochkant (Stalltür)\n\nWeg (graues Tuch): flacher Stein (Wegstein), Stab mit Papierpfeil (Wegweiser nach Bremen), schwarzer Papierkreis (Mauseloch), gelbe Wolle (Gras), zwei Klötze (Tor), Fußspur aus Papier\n\nWald (grünes Tuch): großer Baustein (Baum), Stock (Ast), Zapfen (Wipfel), Blatt aus Papier, gelber Kreis (Mond), gelbes Papierviereck (Licht)\n\nHaus (rotes Tuch): Papierrahmen (Fenster), Schachtel (Tisch), Pappteller (Teller), rotes Papier mit zwei Steinen (Herd), Pappe (Tür), braune Wolle (Misthaufen)"
+    "name": "Malkarten fünftes Tier",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Mein Tier",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Beispieltiere",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 70' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='22' y='16' width='36' height='42' rx='16'/><path d='M22 22Q8 22 6 8M58 22q14 0 16-14M22 30L8 36M58 30l14 6'/><ellipse cx='40' cy='52' rx='16' ry='10'/><circle cx='33' cy='30' r='2' fill='black'/><circle cx='47' cy='30' r='2' fill='black'/><circle cx='34' cy='52' r='2' fill='black'/><circle cx='46' cy='52' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Ziege",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 70' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 22h28l-6 34H32zM30 22Q20 2 8 8M50 22Q60 2 72 8M26 28L10 34M54 28l16 6M36 56l4 12l4-12'/><circle cx='34' cy='32' r='2' fill='black'/><circle cx='46' cy='32' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Ente",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 70' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='20' r='13'/><path d='M18 20L4 24l15 5M28 32q-6 30 26 30q22 0 22-24q-14 8-34 0'/><circle cx='28' cy='16' r='2' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Ich muss fort.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ich kann …",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Komm mit!",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
    }
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Sack und Fenster unterhalten sich",
+   "phase": "Didaktische Reserve: Ein Räuber kommt zurück",
    "min": 6,
    "soz": [
     "kl"
@@ -416,47 +511,52 @@
     "Rollenspiel"
    ],
    "tz": [
-    1
+    3,
+    4
    ],
-   "lehrer": "Holt zwei Kinder mit Sack und Fenster in die Mitte.\nSagt: „Der Sack war nie im Räuberhaus. Er fragt: Was ist aus dem Esel geworden? Das Fenster erzählt.“\nFragt danach den Kreis: „Was konnte das Fenster dem Sack nicht sagen?“\nLässt ein zweites Paar mit zwei anderen Dingen spielen.",
-   "kinder": "Spielen das Gespräch: „Der Esel ist mit dem Hund und der Katze durch mich hereingekommen.“\nSagen: „Wie er beim Müller war, das weiß das Fenster nicht.“",
+   "lehrer": "Sagt: „In der Nacht schleicht ein Räuber zurück. Die Katze kratzt, der Hund beißt. Was tut dein Tier?“\nSpielt selbst leise den Räuber.",
+   "kinder": "Überlegen und zeigen ohne Berühren, was ihr Tier tut, zum Beispiel muhen oder flattern.",
    "medien": [
     {
      "typ": "frei",
-     "name": "Sack und Fenster aus den Kisten"
+     "name": "freie Fläche"
     }
    ],
-   "kommentar": "Im Gespräch zweier Dinge ergänzt jedes, was dem anderen fehlt. Die Reserve lohnt sich, wenn das Rätsel früh fertig ist."
+   "kommentar": "Lohnt sich, wenn der Turm früh steht. Die Kinder führen ihre Figur an einer weiteren Stelle der Handlung fort.",
+   "kommentarAp": "Kurzes Spiel ohne Berühren, das auch stille Kinder durch Bewegungen mitmachen lässt."
   },
   "vorher": [
-   {
-    "t": "Vier Kisten nach der Packliste packen und vier Tücher besorgen",
-    "tage": 3
-   },
-   {
-    "t": "Ortsschilder und Satzzeichen drucken",
-    "tage": 1
-   },
    {
     "t": "Märchen einmal laut frei erzählen üben",
     "tage": 1
    },
    {
-    "t": "Raum für den Weg freiräumen und die vier Schilder aufhängen",
+    "t": "Karten drucken und schneiden, je Kind eine Malkarte",
+    "tage": 1
+   },
+   {
+    "t": "6 Stirnbänder aus Papier mit Eselsohren vorbereiten",
+    "tage": 2
+   },
+   {
+    "t": "Fläche für den Weg klären, Stoppzeichen festlegen",
     "tage": 0
    }
   ],
   "dida": {
-   "exemplar": "Die Bremer Stadtmusikanten sind ein Wegmärchen: Die Handlung wandert von Ort zu Ort. Daran lernen die Kinder, was sie auf andere Wegmärchen übertragen können. Orte ordnen eine Geschichte, und was man über sie erzählt, hängt davon ab, wo man steht.",
-   "gegenwart": "Erstklässler sprechen beim Spielen oft für Kuscheltiere und Figuren. Einem Fenster oder Sack eine Stimme zu geben, knüpft daran an. Viele kennen die vier Tiere von Bildern, auch wenn sie den Verlauf nicht sicher erzählen können.",
-   "zukunft": "Aus einer begrenzten Sicht zu erzählen, ist der erste Schritt zur Unterscheidung von Erzähler und Figur. Das Ordnen nach Orten hilft später beim Gliedern und Nacherzählen längerer Geschichten.",
-   "struktur": "Vier Orte folgen aufeinander: Hof, Weg, Wald, Haus. An jedem geschieht etwas, das nur dort geschehen kann. Ein Ding gehört zu einem Ort, deshalb bestimmt sein Platz, was es erzählen darf.",
-   "zugang": "Die Kinder gehen den Weg zuerst selbst mit und haben danach ein Ding in der Hand. Das Greifbare entlastet das Gedächtnis: Wer den Sack hält, braucht sich nur an die Stelle mit dem Sack zu erinnern. Das Versteck hinter dem Rücken macht die anderen neugierig.",
-   "reduktion": "Von jedem Tier bleibt nur der Grund seines Fortgehens, die vielen Gespräche entfallen. Vier Orte genügen für das Märchen. „Aus der Sicht“ wird nicht benannt, sondern mit „Ich habe gesehen“ erlebt. Dass ein Ding nichts von anderen Orten weiß, ist eine Spielregel.",
-   "methodik": "Das Märchen wird frei erzählt, weil die Kinder noch nicht lesen und der Blickkontakt hält. Gelegt wird erst das Tuch als Ort, dann kommt das Ding dazu. Ein gemaltes Bild wäre für sechs Kinder je Gruppe zu eng und zu langsam. Im Rätsel wird kreuz und quer aufgerufen, weil ein Aufruf der Reihe nach das Ordnen erübrigen würde.",
-   "diff": "Alle wählen ein Ding, erzählen ein Erlebnis und legen es ab. Basis spricht zwei kurze Sätze mit Hilfe des Partnerkinds und zeigt im Rätsel auf das Tuch. Erweitert sagt, was das Ding nicht wissen kann, und begründet den Ort mit „weil“. Die Lehrkraft entscheidet in der Probe: Wer sofort beide Sätze sagt, bekommt die Zusatzfrage.",
-   "schwierig": "Ein Kind erzählt als Ding das ganze Märchen: Auf das Tuch zeigen und fragen, was genau hier war. Ein Kind verrät den Namen zuerst: Weiterspielen und fragen, wie es an den Ort gehört. Zwei Kinder wollen dasselbe Ding: Eines nimmt ein anderes und erzählt vom selben Ort."
+   "exemplar": "Die Bremer Stadtmusikanten reihen Begegnungen aneinander, die alle gleich gebaut sind. An solchen Kettenmärchen lässt sich ein Muster erkennen und selbst weiterführen. Die erfundene fünfte Figur zeigt, ob das Muster verstanden ist.",
+   "gegenwart": "Erstklässler spielen gern Tiere und erfinden beim Spielen neue Mitspieler. Dazugehören und mitgenommen werden kennen sie vom Schulhof, wenn jemand fragt, ob er mitspielen darf.",
+   "zukunft": "Nach dem Muster eines Textes Neues zu erfinden, kehrt beim Schreiben eigener Geschichten und Fortsetzungen wieder. Auch das Begründen einer Figur durch ihren Anlass braucht man dabei.",
+   "struktur": "Jedes Tier hat einen Grund zu gehen, trifft den Zug, wird eingeladen und bekommt am Fenster seinen Platz. Die Reihenfolge der Größe bestimmt, wer unten steht. Wer ein neues Tier erfindet, muss diese Schritte erfüllen.",
+   "zugang": "Die Frage, wer noch am Weg sitzen könnte, öffnet das Märchen. Das eigene Bild macht die Figur greifbar. Strittig wird der Platz im Turm, denn nicht jedes Tier passt oben.",
+   "reduktion": "Die Gespräche des Märchens werden auf Grund, Frage und Einladung verkürzt. Was die Räuber denken, wird nur gestreift. Dass ein Tier auf dem anderen steht, ist Spiel und wird nur an der Tafel gelegt, nicht geturnt.",
+   "methodik": "Erst wird erzählt, dann das Muster benannt, dann gemalt, gespielt und zum Schluss eingeordnet. Geschrieben wird nicht, weil Erstklässler ihre Erfindung sagen können. Das Spiel findet in kleinen Gruppen statt, damit jedes Kind spricht. Ein Arbeitsblatt zum Ausmalen der vier Tiere ließe keinen Platz für eine eigene Figur.",
+   "diff": "Alle malen ein Tier und gehen im Spiel mit. Basis nimmt ein Beispieltier und sagt „Ich kann …“. Erweitert erfindet Tier und Grund selbst, spielt den Esel und begründet den Platz mit „weil“. Die Lehrkraft entscheidet beim Malen: Wer Grund und Fähigkeit schon flüstert, bekommt den Auftrag mit dem eigenen Geräusch.",
+   "schwierig": "Ein Kind erfindet eine Figur ohne Grund: mit den Zeichenkarten fragen, warum sie nicht zu Hause bleibt. Mehrere wählen dasselbe Tier: beide gelten lassen und nach verschiedenen Gründen fragen. Das Geräusch wird laut und lang: ein festes Stoppzeichen vorher üben."
   }
  },
- "blaetter": []
+ "blaetter": [],
+ "quellenThemen": [
+  "deutsch/maerchen"
+ ]
 }

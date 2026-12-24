@@ -244,54 +244,6 @@
     ]
    },
    {
-    "phase": "Ins Heft: Türme und Minusaufgabe",
-    "min": 8,
-    "soz": [
-     "pa"
-    ],
-    "ort": "am Platz",
-    "methoden": [
-     "Hefteintrag",
-     "Partnerkontrolle"
-    ],
-    "tz": [
-     3
-    ],
-    "lehrer": "Malt an der Tafel zwei Kästchenstreifen, 8 rot und 5 blau, und umkreist den Rest. Schreibt darunter 8 − 5 = 3 und spricht: „Acht, davon haben fünf einen Partner, drei bleiben.“\nSagt: „Malt eines eurer Turmpaare und schreibt die Aufgabe dazu.“\nFragt: „Welche Zahl schreibst du zuerst? Wo ist die 3 in deinem Bild?“",
-    "kinder": "Bauen ein Turmpaar noch einmal und legen es neben das Heft.\nMalen für jeden Stein ein Kästchen, die Streifen beginnen auf derselben Höhe.\nSchreiben die Minusaufgabe darunter, die größere Zahl zuerst, und zeigen sie dem Partnerkind.",
-    "medien": [
-     {
-      "typ": "frei",
-      "name": "12 rote und 12 blaue Magnetplättchen, zwei Würfeltürme mit 5 und 9"
-     },
-     {
-      "typ": "karten",
-      "ref": "k4",
-      "name": "Tafelbild und Lösungen"
-     }
-    ],
-    "kommentar": "Zu demselben Bild stehen Minus und Ergänzen nebeneinander. Der vorgespielte Fehler lenkt den Blick darauf, dass Steine ohne Partner gezählt werden und keine Zahlen auf dem Weg.",
-    "auftrag": [
-     "8 Minuten",
-     "Male zwei Türme und schreibe die Minusaufgabe.",
-     "Jedes Kind im eigenen Heft, Kontrolle zu zweit",
-     "Gebaute Türme daneben, Vorbild an der Tafel",
-     "Fertig, wenn ein Turmpaar mit Aufgabe im Heft steht.",
-     "Partnerkind zeigt im Bild die drei Zahlen",
-     "Heft"
-    ],
-    "teile": [
-     {
-      "n": "Basis",
-      "t": "Malt die beiden Türme direkt neben den Würfeln ab und schreibt nur die Minusaufgabe."
-     },
-     {
-      "n": "Erweitert",
-      "t": "Schreibt zu jedem Turmpaar auch die Ergänzungsaufgabe, zum Beispiel 5 + 3 = 8."
-     }
-    ]
-   },
-   {
     "phase": "Ergebnissicherung",
     "min": 9,
     "soz": [
@@ -309,6 +261,36 @@
     ],
     "lehrer": "Legt an der Tafel 9 rote und darunter 6 blaue Magnete, Anfang an Anfang.\nSchreibt 9 − 6 = 3 und fragt: „Hier geht doch niemand weg. Passt das Minus trotzdem?“ Lässt je ein Paar mit dem Strich verbinden und umkreist den Rest.\nSchreibt 6 + 3 = 9 und fragt: „Passt das auch? Wo seht ihr das Plus?“ Legt 3 blaue Magnete neben die blaue Reihe.\nErzählt: „Nele vergleicht 5 und 9 und sagt: 3 mehr, denn dazwischen liegen 6, 7 und 8.“ Lässt mit zwei Türmen nachprüfen.",
     "kinder": "Verbinden die Paare: „Die 6 Paare haben beide. 3 Rote bleiben übrig.“\nErklären: „Blau braucht noch 3, dann sind es 9.“\nBauen 5 und 9 nach, zeigen 4 Steine ohne Partner: „Es sind 4 mehr. Man zählt die Steine, nicht die Zahlen dazwischen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 rote und 12 blaue Magnetplättchen, zwei Würfeltürme mit 5 und 9"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Zu demselben Bild stehen Minus und Ergänzen nebeneinander. Der vorgespielte Fehler lenkt den Blick darauf, dass Steine ohne Partner gezählt werden und keine Zahlen auf dem Weg."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt nacheinander zwei Würfelstangen nebeneinander: 7 und 5, 4 und 10, 8 und 8. Sagt: „Zeigt den Unterschied mit den Fingern, wenn ich klatsche.“\nFragt: „Wann hast du heute Minus gebraucht, obwohl nichts weggekommen ist?“\nLässt auf Smileys zeigen: „Ich finde heraus, wie viele mehr es sind.“ Sammelt die Würfel ein.",
+    "kinder": "Zeigen 2, 6 und eine Faust für 0 und erklären eine Lösung.\nSagen zum Beispiel „Beim Turmvergleich“.\nZeigen auf ein Smiley und räumen die Würfel nach Farben in die Kisten.",
     "medien": [
      {
       "typ": "frei",

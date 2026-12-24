@@ -1,7 +1,7 @@
 {
  "thema": "sachunterricht/kompass",
  "titel": "Dreh dich um: Wo ist jetzt rechts, und wo ist das Fenster?",
- "kurz": "Die Kinder drehen sich, zeigen und lotsen sich im Raum und entdecken, dass rechts und links mitwandern, feste Dinge aber an ihrem Platz bleiben.",
+ "kurz": "Die Kinder drehen sich und zeigen im Raum, prüfen zu zweit, welche Ortsangabe nach dem Drehen noch stimmt, und merken: Rechts wandert mit, das Fenster bleibt.",
  "klasse": "1",
  "dauer": 45,
  "funktion": "Einführung",
@@ -63,20 +63,21 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "als Lotse für ein Partnerkind",
-     "mass": "klar und rücksichtsvoll",
-     "inhalt": "einen kurzen Weg zu einem Raumzeichen",
-     "op": "ansagen"
+     "bed": "mit einem Stein auf dem Tisch",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "prüfen",
+     "nach": "welcher von zwei Sätzen über seinen Platz nach dem Drehen noch stimmt"
     },
     "th": [
-     "sozial",
+     "sach",
      "methode"
     ],
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit „Geh zum …“ und dem Namen des Zeichens",
-     "erw": "zusätzlich mit „Dreh dich nach rechts“ und einem Vergleich beider Ansagen"
+     "basis": "mit dem Zeigen auf die Ja- oder Nein-Karte",
+     "erw": "mit einem eigenen Satz, der auch nach dem nächsten Drehen noch stimmt"
     }
    },
    {
@@ -211,51 +212,55 @@
     ]
    },
    {
-    "phase": "Lotsen mit zwei Arten von Rufen",
+    "phase": "Stimmt der Satz noch?",
     "min": 10,
     "soz": [
      "pa"
     ],
-    "ort": "im Schulhaus",
+    "ort": "am Platz",
     "methoden": [
-     "Rollenspiel",
-     "Erkunden"
+     "Versuch",
+     "Partnerinterview"
     ],
     "tz": [
      3
     ],
-    "lehrer": "Räumt mit der Klasse einen Platz in der Mitte frei oder geht in den Flur mit vier Schildern.\nTeilt in Lotsenpaare. Sechs Paare gehen, sechs Paare schauen zu und halten Abstand.\nRunde 1: „Ruft nur feste Zeichen: Geh zur Tafel.“ Runde 2: „Ruft nur: Geh vor, dreh dich nach rechts, stopp.“\nLässt nach drei Minuten tauschen.\nFragt: „Was war leichter? Wann hat dein Kind sich vertan?“",
-    "kinder": "Gehen langsam, mit offenen Augen, und tun nur, was der Lotse sagt.\nZuschauende heben die Hand, wenn ein Kind falsch abbiegt.\nSagen: „Bei ‚Tafel‘ wusste ich sofort, wohin. Bei ‚rechts‘ musste ich überlegen.“",
+    "lehrer": "Legt einen Stein an die Kante eines Tisches, die zum Fenster zeigt, und stellt sich so, dass der Stein rechts liegt.\nSagt zwei Sätze: „Der Stein liegt rechts von mir.“ „Der Stein liegt auf der Fensterseite.“\nDreht sich um und fragt: „Welcher Satz stimmt noch?“ Ein Kind zeigt die Ja-Karte oder die Nein-Karte.\nLässt die Paare spielen und fragt herumgehend: „Wer hat sich bewegt, du oder der Stein?“\nFragt am Ende: „Welchen Satz kannst du einem Kind sagen, das gerade woanders hinschaut?“",
+    "kinder": "Ein Kind legt den Stein an eine Tischkante, der Stein bleibt dann liegen.\nEs sagt beide Sätze mit „rechts“ oder „links“ und mit dem Namen der Seite.\nDas Partnerkind dreht sich um und prüft beide Sätze mit den Karten.\nSie wechseln und legen den Stein an eine andere Kante.\nSagen: „Mit ‚Fenster‘ stimmt es immer noch.“",
     "medien": [
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Lotsenkarten"
+      "name": "Ja- und Nein-Karte"
      },
      {
       "typ": "karten",
       "ref": "k1",
       "name": "Zeichenschilder an den Wänden"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Stein"
      }
     ],
-    "kommentar": "Der Vergleich beider Arten zu rufen an demselben Weg zeigt, was feste Zeichen leisten. Die Zuschauenden prüfen mit und warten nicht untätig.",
+    "kommentar": "Derselbe Stein bekommt zwei Sätze, und nur einer hält der Drehung stand. So prüfen die Kinder die Sprache selbst und nicht nur die Armrichtung.",
     "auftrag": [
-     "4 Minuten je Hälfte",
-     "Lotse dein Kind zu einem Zeichen.",
-     "Zu zweit, eine Hälfte geht, die andere prüft",
-     "Lotsenkarten mit Bildzeichen",
-     "Fertig, wenn jedes Paar beide Arten ausprobiert hat.",
-     "Die Zuschauenden heben die Hand.",
-     "Lotsenspiel"
+     "10 Minuten",
+     "Lege den Stein, sage zwei Sätze, dreh dich und prüfe.",
+     "Zu zweit, abwechselnd",
+     "Ja- und Nein-Karte, Zeichenschilder",
+     "Fertig, wenn jedes Kind den Stein an zwei Kanten gelegt hat.",
+     "Das Partnerkind zeigt mit.",
+     "Stein-Probe"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Lotst nur mit „Geh zum …“ und dem Namen eines Zeichens, das Partnerkind wiederholt das Wort."
+      "t": "Legt den Stein zur Tür oder zum Fenster, dreht sich einmal halb und zeigt zu jedem Satz die Ja- oder die Nein-Karte."
      },
      {
       "n": "Erweitert",
-      "t": "Lotst den Weg erst mit Zeichen, dann mit „rechts“ und „links“ aus der Sicht des gehenden Kindes und sagt, welche Ansage sicherer war."
+      "t": "Sagt vor dem Drehen voraus, welcher Satz falsch wird, und sucht danach für „links“ eine Drehung, bei der der Satz wieder stimmt."
      }
     ]
    },
@@ -285,8 +290,8 @@
     "kommentar": "Die Schilder am Boden sind eine Verkleinerung des Raumes. Das Tier erlaubt, von außen auf das Drehen zu schauen, und die Frage nach draußen trägt den Gedanken weiter."
    }
   ],
-  "material": "24 Klebepunkte, 4 A3-Blätter, 24 Malkarten A6, Buntstifte, Klebestifte, Klebeband, 1 Kuscheltier\nFür die Reserve: je Paar 1 Spielfigur",
-  "notizen": "Plan B\n– Zeit knapp: Schilder vorher aufhängen und nur vom Kind benennen lassen.\n– Liegt das Fenster links statt rechts, wird zur anderen Hand gedreht und entsprechend gefragt.\n– Raum zu eng: Lotsen im Flur, die Schilder mit Klebeband anbringen.\n– Kein Regal an der vierten Wand: Garderobe oder Waschbecken nehmen, Karte selbst malen.\nErwartetes Ergebnis\n– Nach der Vierteldrehung nach rechts ist das, was rechts war, vor einem.\nSicherheit\n– Gehen statt laufen, Augen beim Lotsen offen, freie Fläche ohne Stühle.\n– Kinder nicht festhalten oder schieben.\n– Wer nicht gehen mag oder kann, lotst oder prüft im Sitzen.",
+  "material": "24 Klebepunkte, 4 A3-Blätter, 24 Malkarten A6, Buntstifte, Klebestifte, Klebeband, 1 Kuscheltier, 12 Steine oder Bausteine (je Paar 1)\nFür die Reserve: je Paar 1 Spielfigur",
+  "notizen": "Plan B\n– Zeit knapp: Schilder vorher aufhängen und nur vom Kind benennen lassen.\n– Liegt das Fenster links statt rechts, wird zur anderen Hand gedreht und entsprechend gefragt.\n– Wenig Platz zum Drehen: Die Paare knien am Tisch und drehen nur den Oberkörper.\n– Kein Regal an der vierten Wand: Garderobe oder Waschbecken nehmen, Karte selbst malen.\nErwartetes Ergebnis\n– Nach der Vierteldrehung nach rechts ist das, was rechts war, vor einem.\nSicherheit\n– Stühle vor dem Drehen an den Tisch schieben. Steine werden gelegt, nicht geworfen.\n– Wer sich nicht drehen kann, prüft, während das Partnerkind sich dreht.",
   "sachanalyse": "Feste Punkte als Hilfe\n– Sonnenstand und markante Punkte sind natürliche Orientierungsmittel, Kompass und mobile Navigation technische [[lpslsa26 24]]\n– Kinder orientieren sich besser, wenn sie ihre Karte nach dem Gelände ausrichten und selbst unterwegs sind [[adaraum18 201]]\n– Nachts hilft der Polarstern, Norden zu finden [[hdast]]\n– Die Sonne geht im Osten auf und im Westen unter [[rlpkar]]\n– Am genauesten richtet man eine Karte mit dem Kompass nach der Umgebung aus [[spein]]\nWie Kinder sich zurechtfinden\n– In einem unbekannten Raum orientiert man sich zuerst an Landmarken, also an auffälligen Dingen [[adaraum18 199]]\n– Karten lernen Kinder schrittweise lesen, zuerst am Schulzimmer, dann am Schulhaus und Schulgelände [[adaraum18 206]]\n– Himmelsrichtungen und Landmarken helfen, die eigene Umgebung zu beschreiben [[prsu13 50]]",
   "lernvoraussetzungen": "Die Kinder kennen die Wörter vorn und hinten aus dem Alltag, rechts und links sind oft noch unsicher. Sie können zu zweit kurze Ansagen befolgen. Lesen ist nicht nötig.",
   "lv": {
@@ -346,12 +351,12 @@
   "ziele": [
    "Der Schüler kann nach einer Vierteldrehung richtig die Lage der vier Raumzeichen mit „vor mir“, „hinter mir“, „rechts“ und „links“ beschreiben.",
    "Der Schüler kann bei Ansagen mit Raumzeichen und mit „rechts“ aufmerksam den Unterschied zwischen festen und mitdrehenden Richtungen zeigen.",
-   "Der Schüler kann als Lotse für ein Partnerkind klar und rücksichtsvoll einen kurzen Weg zu einem Raumzeichen ansagen.",
+   "Der Schüler kann mit einem Stein auf dem Tisch richtig prüfen, welcher von zwei Sätzen über seinen Platz nach dem Drehen noch stimmt.",
    "Der Schüler kann am Richtungskreis mit eigenen Worten erklären, warum feste Dinge beim Zurechtfinden helfen."
   ],
   "vorher": [
    {
-    "t": "Zeichenschilder und Lotsenkarten drucken, Malkarten A6 schneiden",
+    "t": "Zeichenschilder und Ja-Nein-Karten drucken, Malkarten A6 schneiden",
     "tage": 1
    },
    {
@@ -359,7 +364,7 @@
     "tage": 1
    },
    {
-    "t": "Freie Fläche oder Flur für das Lotsen klären",
+    "t": "12 Steine sammeln und prüfen, ob jedes Paar um seinen Tischplatz Platz zum Drehen hat",
     "tage": 0
    }
   ],
@@ -426,21 +431,21 @@
    },
    {
     "id": "k3",
-    "name": "Lotsenkarten",
+    "name": "Ja- und Nein-Karte",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
     "saetze": 12,
     "liste": [
      {
-      "v": "Zum Zeichen",
+      "v": "Stimmt noch",
       "r": "",
-      "bild": "zeichen:haus"
+      "bild": "zeichen:ja"
      },
      {
-      "v": "Nach rechts",
+      "v": "Stimmt nicht",
       "r": "",
-      "bild": "zeichen:pfeil"
+      "bild": "zeichen:nein"
      }
     ]
    },
@@ -472,7 +477,7 @@
      "name": "je Paar 1 Spielfigur mit erkennbarem Gesicht"
     }
    ],
-   "kommentar": "Lohnt sich, wenn das Lotsen früh endet. Sich in eine Figur zu versetzen ist der nächste Schritt nach dem eigenen Drehen. Für das Stundenziel ist sie nicht nötig."
+   "kommentar": "Lohnt sich, wenn die Stein-Probe früh endet. Sich in eine Figur zu versetzen ist der nächste Schritt nach dem eigenen Drehen. Für das Stundenziel ist sie nicht nötig."
   },
   "dida": {
    "gegenwart": "Jeden Tag hören Erstklässler „stell dich rechts an“ oder „das liegt links von dir“ und zeigen oft in die falsche Richtung. Gleichzeitig finden sie ihren Platz, die Tür und die Garderobe mühelos. Beides zusammenzubringen hilft im Klassenraum und auf dem Schulweg.",
@@ -483,10 +488,10 @@
    "bildung": "Bildungsinhalt ist, dass eine Angabe davon abhängen kann, wer sie macht und wohin er schaut. Die Kinder erfahren, dass Verständigen gelingt, wenn man sich auf etwas einigt, das alle gleich sehen.",
    "reduktion": "Ausgewählt sind nur vier Lagewörter, eine Vierteldrehung und vier Zeichen im Raum. Himmelsrichtungen, Kompass, Sonne und Plan bleiben weg. „Das Fenster bleibt“ gilt für den Platz im Raum. Dass es auch dann links oder rechts sein kann, je nachdem, wie jemand steht, ist gerade der Inhalt der Stunde.",
    "lernaufgabe": "„Dreh dich. Was ist jetzt hinter dir, und was ist noch an seinem Platz?“ Die Frage lässt jedes Kind am eigenen Körper prüfen und führt über das Vergleichen mit dem Partner zu der Einsicht, dass feste Dinge für alle gleich liegen.",
-   "methodik": "Zuerst schauen alle in eine Richtung, damit das spätere Durcheinander auffällt. Die Schilder entstehen vor dem Spiel, weil die Kinder sie dann sicher erkennen. Beim Lotsen bleiben die Augen offen, damit nicht Angst, sondern die Ansage über den Weg entscheidet. Die Halbierung in Gehende und Prüfende hält den Raum überschaubar.",
-   "diff": "Alle drehen, zeigen und lotsen. Basis: „vor mir“ und „hinter mir“, Lotsen nur mit festen Zeichen. Erweitert: alle vier Lagewörter, Voraussage vor der Drehung, beide Lotsenarten im Vergleich. Die Lehrkraft schaut beim ersten Paardurchgang: Wer zögert, bleibt bei zwei Lagewörtern.",
+   "methodik": "Zuerst schauen alle in eine Richtung, damit das spätere Durcheinander auffällt. Die Schilder entstehen vor dem Spiel, weil die Kinder sie dann sicher erkennen. Danach beschreiben die Kinder einen liegenden Stein: Er bleibt an seinem Platz, so kann sich nur der Satz ändern. Ja- und Nein-Karten lassen auch stille Kinder urteilen.",
+   "diff": "Alle drehen, zeigen und prüfen Sätze. Basis: „vor mir“ und „hinter mir“, bei der Stein-Probe eine halbe Drehung und die Karten. Erweitert: alle vier Lagewörter, Voraussage vor der Drehung und eine Drehung suchen, die den Satz wieder wahr macht. Die Lehrkraft schaut beim ersten Paardurchgang: Wer zögert, bleibt bei der halben Drehung.",
    "schwierig": "Kinder drehen halb oder zweimal: an einem Klebestreifen am Boden ausrichten lassen. Rechts und links werden verwechselt: auf den Klebepunkt zeigen. Ein Kind sagt „Das Fenster ist jetzt woanders“: gemeinsam hingehen und anfassen.",
-   "momente": "Beim Drehspiel: Sucht das Kind die Tür mit den Augen oder sagt es die alte Antwort? Beim Standfest: Merkt es von sich aus, dass die Arme durcheinandergehen? Beim Richtungskreis: Trennt es, was mit dem Tier wandert und was liegen bleibt?"
+   "momente": "Beim Drehspiel: Sucht das Kind die Tür mit den Augen oder sagt es die alte Antwort? Bei der Stein-Probe: Schaut es nach dem Drehen erst auf den Stein, bevor es eine Karte zeigt? Beim Richtungskreis: Trennt es, was mit dem Tier wandert und was liegen bleibt?"
   }
  },
  "blaetter": []

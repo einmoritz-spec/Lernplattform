@@ -1,7 +1,7 @@
 {
  "thema": "mathe/schriftliche-subtraktion",
- "titel": "Dein Turm, mein Turm: Wie viel guckt oben über?",
- "kurz": "Die Kinder vergleichen Würfeltürme im Spiel, stecken die fehlenden Würfel auf und malen das überstehende Stück.",
+ "titel": "Zehn passen rein: Wie viele fehlen noch?",
+ "kurz": "Die Kinder füllen Eierschachteln mit zehn Plätzen, sagen vor dem Auffüllen, wie viele fehlen, und bauen ein Klappbild mit Lösung.",
  "klasse": "1",
  "dauer": 45,
  "funktion": "Einführung",
@@ -10,7 +10,7 @@
   "mathe/zahlen-bis-20"
  ],
  "plan": {
-  "grobziel": "Unterschiede zweier Anzahlen beim Vergleichen und Ergänzen von Türmen bestimmen",
+  "grobziel": "Fehlende Anzahlen bis 10 durch Ergänzen an der Zehnerschachtel bestimmen",
   "grobMeta": {
    "th": [
     "sach",
@@ -26,35 +26,38 @@
    "Mathematisch darstellen",
    "Mathematisch kommunizieren"
   ],
-  "kinderziel": "Heute finde ich heraus, wie viel mehr ein Turm hat und wie viele dem kleinen fehlen.",
+  "kinderziel": "Heute finde ich heraus, wie viele noch fehlen, bis zehn voll sind.",
   "zieleMeta": [
    {
+    "pk": [
+     "Mathematisch darstellen"
+    ],
     "teile": {
      "subj": "Der Schüler",
-     "bed": "an zwei nebeneinander stehenden Türmen",
-     "mass": "sicher",
-     "inhalt": "das überstehende Stück",
-     "op": "zeigen"
+     "bed": "an einer teilweise gefüllten Zehnerschachtel",
+     "mass": "richtig",
+     "inhalt": "die leeren Plätze",
+     "op": "zeigen und zählen"
     },
     "th": [
      "sach"
     ],
     "ab": "I",
-    "pk": [
-     "Mathematisch darstellen"
-    ],
     "diff": {
      "an": true,
-     "basis": "mit Würfelzahlen bis 3",
-     "erw": "bevor die Türme gebaut sind"
+     "basis": "mit einem Finger in jedem leeren Fach",
+     "erw": "in einem Blick, ohne jedes Fach anzutippen"
     }
    },
    {
+    "pk": [
+     "Mathematisch darstellen"
+    ],
     "teile": {
      "subj": "Der Schüler",
-     "bed": "durch Aufstecken andersfarbiger Würfel",
+     "bed": "durch Auffüllen mit einer zweiten Farbe",
      "mass": "richtig",
-     "inhalt": "die fehlende Anzahl bis zur gleichen Höhe",
+     "inhalt": "die fehlende Anzahl bis 10",
      "op": "bestimmen"
     },
     "th": [
@@ -62,64 +65,61 @@
      "methode"
     ],
     "ab": "II",
-    "pk": [
-     "Mathematisch darstellen"
-    ],
     "diff": {
      "an": true,
-     "basis": "Würfel für Würfel",
-     "erw": "durch Vorhersagen und Nachprüfen"
+     "basis": "Stein für Stein mit lautem Mitzählen",
+     "erw": "durch eine Vorhersage vor dem Auffüllen"
     }
    },
    {
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
     "teile": {
      "subj": "Der Schüler",
-     "bed": "im Gespräch im Halbkreis",
+     "bed": "beim Vergleichen zweier Schachteln",
      "mass": "mit eigenen Worten",
      "inhalt": "",
      "op": "erklären",
-     "nach": "dass ganz verschiedene Türme gleich weit auseinander sein können"
+     "nach": "dass mit jedem Stein mehr in der Schachtel einer weniger fehlt"
     },
     "th": [
      "sach",
      "sozial"
     ],
     "ab": "III",
-    "pk": [
-     "Mathematisch kommunizieren"
-    ],
     "diff": {
      "an": true,
-     "basis": "an zwei Turmpaaren mit dem Satz „Bei beiden gucken 3 drüber“",
-     "erw": "mit einem eigenen dritten Turmpaar"
+     "basis": "an den Schachteln 7 und 8 mit dem Zeigen auf die leeren Fächer",
+     "erw": "an 7 und 3 mit dem Tauschen der Farben"
     }
    },
    {
+    "pk": [
+     "Mathematisch darstellen"
+    ],
     "teile": {
      "subj": "Der Schüler",
-     "bed": "auf dem Karoblatt",
+     "bed": "auf einem Klappbild mit zehn Feldern",
      "mass": "sorgfältig",
-     "inhalt": "ein Turmpaar mit rot gefärbtem Überstand",
-     "op": "malen"
+     "inhalt": "ein Rätsel aus gemalten und fehlenden Steinen",
+     "op": "herstellen"
     },
     "th": [
      "methode",
      "selbst"
     ],
     "ab": "II",
-    "pk": [
-     "Mathematisch darstellen"
-    ],
     "diff": {
      "an": true,
-     "basis": "mit den echten Türmen als Vorlage",
-     "erw": "mit drei verschiedenen Turmpaaren mit dem Unterschied 4"
+     "basis": "nach einer gelegten Schachtel als Vorlage",
+     "erw": "mit einem zweiten Rätsel ohne Schachtel"
     }
    }
   ],
   "phasen": [
    {
-    "phase": "Einstieg: Zwei Türme",
+    "phase": "Einstieg: Die Schachtel der Bäckerin",
     "min": 7,
     "soz": [
      "kl"
@@ -132,12 +132,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt wortlos zwei Türme nebeneinander auf den Boden, einen aus 8 blauen und einen aus 5 gelben Steckwürfeln. Wartet.\nFragt: „Wer hat mehr?“ und dann: „Wie viel mehr? Zeig es mit dem Finger.“\nLässt ein Kind die Würfel abdecken, die beide haben, und zeigen, was übersteht.\nSagt den Satz vor: „Der blaue Turm ist um 3 höher.“",
-    "kinder": "Zeigen auf den höheren Turm.\nZeigen am Turm das Stück, das oben übersteht, und zählen: „1, 2, 3.“\nSprechen nach: „Der blaue ist um 3 höher.“",
+    "lehrer": "Legt eine offene Eierschachtel mit 10 Fächern in die Mitte, 7 Fächer mit hellen Steinen als Eiern gefüllt.\nErzählt: „Die Bäckerin verkauft nur volle Schachteln. Sind das schon genug?“\nFragt: „Wie viele fehlen? Zeig erst mit den Fingern, sag noch nichts.“\nLässt ein Kind dunkle Steine in die leeren Fächer legen und zählen.\nSagt den Satz vor: „7 sind drin, 3 fehlen.“",
+    "kinder": "Schauen auf die Fächer und rufen: „Da ist noch Platz!“\nZeigen mit den Fingern, wie viele sie vermuten.\nEin Kind legt 3 dunkle Steine nach und zählt nur diese.\nSprechen nach: „7 sind drin, 3 fehlen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Türme aus 8 blauen und 5 gelben Würfeln"
+      "name": "1 Eierschachtel mit 10 Fächern, 7 helle und 3 dunkle Steine"
      },
      {
       "typ": "karten",
@@ -145,10 +145,10 @@
       "name": "Satz an der Tafel"
      }
     ],
-    "kommentar": "Die Türme stehen auf derselben Höhe, deshalb sieht man den Unterschied, ohne etwas wegzunehmen. Das Zeigen geht dem Rechnen voraus."
+    "kommentar": "Die leeren Fächer sind sichtbar, also lässt sich das Fehlende zeigen, bevor es da ist. Die zweite Farbe hält nach dem Auffüllen fest, wie viele es waren."
    },
    {
-    "phase": "Würfelspiel: Wer guckt drüber?",
+    "phase": "Würfelspiel: Schachtel voll!",
     "min": 11,
     "soz": [
      "pa"
@@ -158,14 +158,15 @@
      "Lernspiel"
     ],
     "tz": [
-     1
+     1,
+     2
     ],
-    "lehrer": "Macht das Spiel mit einem Kind vor: beide würfeln, bauen und stellen die Türme nebeneinander.\nSagt: „Wer den höheren Turm hat, bekommt so viele Steine, wie oben überstehen.“\nGeht herum und fragt: „Wo fängt das Überstehen an? Zeig es mir.“",
-    "kinder": "Würfeln, bauen und vergleichen.\nZeigen mit dem Finger auf die überstehenden Würfel und zählen sie laut.\nDas Kind mit dem höheren Turm nimmt so viele Steine. Bei gleicher Höhe nimmt niemand etwas.\nBauen die Türme ab und würfeln neu.",
+    "lehrer": "Macht mit einem Kind vor: würfeln, so viele Steine in die eigene Schachtel legen, dann sagen, wie viele noch fehlen.\nZeigt die Regel für das Ende: Ist die Zahl größer als die leeren Plätze, bleibt der Wurf liegen und das andere Kind ist dran.\nGeht herum und fragt: „Wie viele fehlen dir? Woran siehst du das?“",
+    "kinder": "Würfeln und füllen erst die obere Reihe, dann die untere.\nSagen nach jedem Zug: „Mir fehlen …“\nDas Partnerkind zählt die leeren Fächer nach.\nWer voll hat, ruft „Voll!“, leert die Schachtel und beginnt neu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar 20 Steckwürfel in zwei Farben, 2 Würfel, 30 Muggelsteine"
+      "name": "je Paar 2 Eierschachteln mit 10 Fächern, 20 Muggelsteine, 1 Würfel"
      },
      {
       "typ": "karten",
@@ -178,77 +179,72 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jede Runde stellt dieselbe Frage mit neuen Zahlen. Die Steine geben dem Unterschied eine Menge, die man anfassen kann.",
+    "kommentar": "Nach jedem Wurf steht dieselbe Frage mit einer neuen Zahl da. Die feste Reihenfolge beim Füllen macht die leeren Plätze auf einen Blick überschaubar.",
     "auftrag": [
      "11 Minuten",
-     "Würfelt, baut Türme und zählt, was übersteht.",
-     "Zu zweit mit zwei Würfeln",
+     "Würfle, lege hinein und sage, wie viele fehlen.",
+     "Zu zweit, jedes Kind eine Schachtel",
      "Spielregel in Zeichen, Lehrkraft",
      "Fertig, wenn das Zeichen ertönt.",
-     "Das andere Kind zählt nach.",
-     "Türmespiel"
+     "Das andere Kind zählt die leeren Fächer.",
+     "Schachtelspiel"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Würfelt mit einem Würfel, auf dem nur 1, 2 und 3 Punkte stehen, und zählt mit dem Finger."
+      "t": "Würfelt mit dem Würfel, der nur 1, 2 und 3 Punkte hat, und tippt jedes leere Fach beim Zählen an."
      },
      {
       "n": "Erweitert",
-      "t": "Würfelt mit dem normalen Würfel und sagt den Unterschied, bevor die Türme gebaut sind."
+      "t": "Sagt die fehlende Zahl sofort und vorher auch, welcher Wurf die Schachtel genau füllt."
      }
     ]
    },
    {
-    "phase": "Der kleine Turm will wachsen",
-    "min": 7,
+    "phase": "Deckel zu: Errate, was fehlt",
+    "min": 8,
     "soz": [
      "pa"
     ],
     "ort": "am Platz",
     "methoden": [
      "Erkunden",
-     "Aufgaben bearbeiten"
+     "Lernspiel"
     ],
     "tz": [
      2
     ],
-    "lehrer": "Zeigt an zwei Türmen (7 und 4): „Der kleine will so groß sein wie der große. Wie viele Würfel fehlen? Ratet erst.“\nLegt eine dritte Würfelfarbe bereit und lässt aufstecken.\nFragt: „Stimmt deine Zahl? Wo sind die neuen Würfel?“",
-    "kinder": "Raten leise eine Zahl und zeigen sie mit den Fingern.\nStecken die rote Farbe auf, bis beide Türme gleich hoch sind, und zählen nur die roten.\nSagen: „3 haben gefehlt.“\nSpielen noch zwei Runden mit eigenen Würfelzahlen.",
+    "lehrer": "Füllt eine Schachtel mit 6 Steinen, zeigt sie kurz und schließt den Deckel.\nFragt: „Wie viele fehlen bis 10? Legt so viele dunkle Steine vor euch.“\nÖffnet und lässt die dunklen Steine in die leeren Fächer setzen.\nLässt dann die Paare abwechselnd stellen.",
+    "kinder": "Merken sich die Schachtel, legen dunkle Steine bereit und prüfen nach dem Öffnen.\nZu zweit: Ein Kind füllt, das andere schaut, der Deckel geht zu, dann wird geraten und geprüft.\nSagen: „Passt genau!“ oder „Einer bleibt übrig.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar 6 rote Steckwürfel zusätzlich"
-     },
-     {
-      "typ": "karten",
-      "ref": "k2",
-      "name": "Satz an der Tafel"
+      "name": "die Schachteln und je Paar 10 dunkle Steine"
      }
     ],
-    "kommentar": "Das Aufstecken macht aus dem Vergleichen ein Ergänzen: Die fehlenden Würfel haben eine eigene Farbe und lassen sich zählen. Später hilft diese Sicht beim Auffüllen.",
+    "kommentar": "Bei geschlossenem Deckel helfen die Fächer nur noch als Bild im Kopf. Das Nachsetzen zeigt jedem Paar selbst, ob die Zahl stimmte.",
     "auftrag": [
-     "7 Minuten",
-     "Stecke so viele rote Würfel auf, dass beide Türme gleich hoch sind.",
-     "Zu zweit, abwechselnd raten und stecken",
-     "Satz „… haben gefehlt“",
-     "Fertig, wenn beide Türme gleich hoch sind.",
-     "Beide zählen die roten Würfel.",
-     "Turmpaare ergänzen"
+     "8 Minuten",
+     "Schau kurz und lege so viele Steine bereit, wie fehlen.",
+     "Zu zweit, abwechselnd",
+     "Offene Schachtel zum Prüfen",
+     "Fertig, wenn jedes Kind dreimal geraten hat.",
+     "Die Steine in die leeren Fächer setzen.",
+     "Deckel-Rätsel"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Baut den kleinen Turm neben den großen und steckt einen Würfel nach dem anderen auf."
+      "t": "Schaut, so lange es will, und füllt nur mit 7, 8 oder 9 Steinen."
      },
      {
       "n": "Erweitert",
-      "t": "Sagt die fehlende Zahl, ohne zu stecken, und prüft dann."
+      "t": "Rät bei jeder Füllung und legt danach die Tausch-Schachtel: so viele helle, wie vorher dunkle fehlten."
      }
     ]
    },
    {
-    "phase": "Mein Turmpaar malen",
+    "phase": "Mein Klapprätsel",
     "min": 11,
     "soz": [
      "ea"
@@ -258,67 +254,75 @@
      "Aufgaben bearbeiten"
     ],
     "tz": [
-     1,
      4
     ],
-    "lehrer": "Zeigt am Karoblatt, wie ein Kästchen ein Würfel wird: zwei Türme, unten auf derselben Linie.\nSagt: „Male das Stück, das übersteht, rot an.“\nGeht herum und fragt: „Wie viel höher ist dein Turm?“\nSchreibt auf Wunsch die Zahl daneben.",
-    "kinder": "Malen zwei Türme aus Kästchen, beide beginnen auf der unteren Linie.\nMalen die überstehenden Kästchen rot an.\nSagen: „Meiner ist um 3 höher.“\nWer schon fertig ist, malt ein zweites Paar mit derselben roten Höhe.",
+    "lehrer": "Zeigt das Blatt mit dem Zehnerfeld und den Streifen darunter zum Umklappen.\nMacht vor: „Oben male ich, was drin ist. Unter die Klappe male ich so viele rote Kreise, wie fehlen.“\nGeht herum und fragt: „Passt beides zusammen in das Feld?“",
+    "kinder": "Legen zuerst eine Schachtel mit eigener Anzahl.\nMalen die Kreise in das Zehnerfeld und lassen die übrigen Felder leer.\nKlappen den Streifen nach hinten und malen die fehlenden Kreise rot darauf.\nZeigen das Rätsel einem Nachbarkind, das rät und aufklappt.",
     "medien": [
      {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
       "typ": "frei",
-      "name": "je Kind 1 Karoblatt (2 cm Kästchen), Buntstifte"
+      "name": "Buntstifte"
      }
     ],
-    "kommentar": "Beim Malen wird die Handlung zum Bild. Die gemeinsame Grundlinie ist die Bedingung dafür, dass der Unterschied richtig zu sehen ist.",
+    "kommentar": "Auf dem Blatt stehen die Frage und die Lösung getrennt. Wer ein Rätsel für andere macht, muss beide Teile der Zehn zusammen denken.",
     "auftrag": [
      "11 Minuten",
-     "Male zwei Türme und färbe das Überstehende rot.",
-     "Allein",
-     "Eigene Türme als Vorlage stehen lassen",
-     "Fertig, wenn das Rote zu sehen ist und du den Satz sagen kannst.",
-     "Sag es deinem Nachbarkind.",
-     "Bild vom Turmpaar"
+     "Male ein Rätsel: oben, was drin ist, unter der Klappe, was fehlt.",
+     "Allein, dann ein Nachbarkind raten lassen",
+     "Eigene Schachtel als Vorlage",
+     "Fertig, wenn das Nachbarkind geraten und aufgeklappt hat.",
+     "Kreise oben und unten zusammen sind zehn.",
+     "Klapprätsel"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Baut zuerst die zwei Türme, legt sie aufs Papier und malt am Rand entlang Kästchen für Kästchen."
+      "t": "Legt die Steine zuerst direkt auf das Feld, malt jeden an seinem Platz nach und malt unter die Klappe so viele, wie leer geblieben sind."
      },
      {
       "n": "Erweitert",
-      "t": "Sucht Turmpaare mit 4 roten Kästchen, etwa 5 und 1, 6 und 2, 7 und 3, und malt so viele davon, wie auf das Blatt passen."
+      "t": "Macht beide Rätsel auf dem Blatt und denkt sich beim zweiten die Zahl ohne Schachtel aus."
      }
     ]
    },
    {
-    "phase": "Reflexion: Gleich viel drüber",
-    "min": 9,
+    "phase": "Reflexion: Einer mehr, einer weniger",
+    "min": 8,
     "soz": [
      "kl"
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Galeriegang",
+     "Unterrichtsgespräch",
      "Daumenprobe"
     ],
     "tz": [
      3
     ],
-    "lehrer": "Legt die Bilder in den Halbkreis und lässt kurz schauen.\nBaut zwei Paare: 7 und 4, daneben 5 und 2. Fragt: „Ganz verschiedene Türme. Was ist gleich?“\nBaut 6 und 6: „Wie viel steht hier über?“\nFragt: „Findet noch ein Paar mit 3 obendrauf.“\nDaumenprobe: „Ich kann zeigen, wie viel mehr ein Turm hat.“",
-    "kinder": "Schauen auf die Bilder und zeigen auf ein rotes Stück.\nStellen fest: „Bei beiden gucken 3 drüber.“\nSagen bei 6 und 6: „Nichts steht über, sie sind gleich.“\nNennen zum Beispiel 6 und 3.\nZeigen mit dem Daumen.",
+    "lehrer": "Stellt drei Schachteln mit 7, 8 und 9 hellen Steinen nebeneinander.\nFragt: „Wie viele fehlen jeweils? Was fällt euch auf?“\nZeigt eine Schachtel mit 3 Steinen neben der mit 7: „Was haben die beiden miteinander zu tun?“\nDaumenprobe: „Ich kann sagen, wie viele bis zehn fehlen.“",
+    "kinder": "Nennen 3, 2 und 1 und zeigen auf die leeren Fächer.\nSagen: „Immer einer mehr drin, immer einer weniger leer.“\nEntdecken: „Bei 3 fehlen 7, bei 7 fehlen 3.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kinderbilder, Steckwürfel für die zwei Turmpaare"
+      "name": "3 Eierschachteln mit 7, 8 und 9 Steinen, 1 Schachtel mit 3 Steinen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
-    "kommentar": "Die zwei verschiedenen Paare zeigen, dass der Unterschied nicht an der Höhe eines Turms hängt. Das gleich hohe Paar macht klar, was kein Unterschied heißt."
+    "kommentar": "Die Reihe 7, 8, 9 macht die Beziehung zwischen Vorhandenem und Fehlendem sichtbar. Das Paar 7 und 3 bündelt sie zu zwei Teilen derselben Zehn."
    }
   ],
-  "material": "Je Paar (12): 20 Steckwürfel in zwei Farben und 6 rote, 2 Würfel (für Basis-Paare 2 Würfel mit 1, 2, 3, 1, 2, 3), 30 Muggelsteine\nJe Kind: 1 Karoblatt mit 2 cm Kästchen, Buntstifte\nLehrkraft: 2 Türme (8 blau, 5 gelb) und Würfel für die Paare 7 und 4, 5 und 2, 6 und 6",
-  "notizen": "Plan B\n– Ohne Steckwürfel: Muggelsteine in zwei Reihen legen, Anfang an Anfang.\n– Zeit knapp: nur ein Bild malen, im Halbkreis reichen die Paare 7 und 4 sowie 5 und 2.\nErwartetes Ergebnis\n– Bei 7 und 4 sowie 5 und 2 stehen je 3 Würfel über, bei 6 und 6 keiner.\nSicherheit\n– Muggelsteine nicht in den Mund.\nBeobachten\n– Wer beide Türme ganz zählt, bekommt die Frage: „Wie viele haben beide?“",
-  "sachanalyse": "Ergänzen und Abziehen\n– Abziehen und Ergänzen sollen möglichst ab Klasse 1 gleich viel Platz im Unterricht haben [[pkbbi2 5]]\n– Später wird beim Auffüllen aus einer Minusaufgabe eine Ergänzungsaufgabe [[pkbbi2 5]]\n– Manchmal ist Ergänzen der geschickte Weg, etwa von 698 bis 701 [[pkbsr 2]]\nUnterschiede bestimmen\n– Ein Unterschied kann in Bewegung (Ergänzen) oder ruhend (Vergleichen) bestimmt werden [[pkarsv 24]]\n– Anzahlen lassen sich durch Abzählen oder durch Eins-zu-eins-Zuordnung vergleichen [[pkazvh 1]]\n– Das Bestimmen des Unterschieds bereitet Ergänzungsaufgaben wie 5 + __ = 8 vor [[pkazvh 1]]\n– Manche zählen als Unterschied die Zahlen, die zwischen den beiden Zahlen liegen [[pkasvh 3]]\n– Darstellungen mit Material, Bild und Sprache werden immer wieder verbunden [[pkarsv 20]]",
-  "lernvoraussetzungen": "Die Kinder zählen bis 10 sicher ab, können Steckwürfel zu Türmen zusammenstecken und Würfelbilder lesen. Lesen und Schreiben sind nicht nötig.",
+  "material": "Je Paar (12): 2 Eierschachteln mit 10 Fächern, 20 helle und 10 dunkle Muggelsteine, 1 Würfel (für Basis-Paare mit 1, 2, 3, 1, 2, 3)\nJe Kind: Blatt „Mein Klapprätsel“, Buntstifte\nLehrkraft: 4 Eierschachteln, 40 Steine",
+  "notizen": "Plan B\n– Keine Eierschachteln: Zehnerfelder mit 2 mal 5 Kästchen auf Karton. Statt Deckel zu legt das Kind ein Blatt darüber.\n– Zeit knapp: Deckel-Rätsel nur einmal gemeinsam.\nErwartete Ergebnisse\n– Einstieg: 3 fehlen. Reflexion: bei 7, 8, 9 fehlen 3, 2, 1, bei 3 fehlen 7.\nSicherheit und Hygiene\n– Nur saubere, unbeschädigte Schachteln verwenden, keine mit Eiresten. Steine nicht in den Mund.\nOrganisation\n– Immer zuerst die obere Reihe füllen. Das vorher gemeinsam zeigen.",
+  "sachanalyse": "Ergänzen und Abziehen\n– Abziehen und Ergänzen sollen möglichst ab Klasse 1 gleich viel Platz im Unterricht haben [[pkbbi2 5]]\n– Später wird beim Auffüllen aus einer Minusaufgabe eine Ergänzungsaufgabe [[pkbbi2 5]]\n– Manchmal ist Ergänzen der geschickte Weg, etwa von 698 bis 701 [[pkbsr 2]]\nDas Fehlende bestimmen\n– Ein Unterschied kann in Bewegung (Ergänzen) oder ruhend (Vergleichen) bestimmt werden [[pkarsv 24]]\n– Das Bestimmen des Unterschieds bereitet Ergänzungsaufgaben wie 5 + __ = 8 vor [[pkazvh 1]]\n– Darstellungen mit Material, Bild und Sprache werden immer wieder verbunden [[pkarsv 20]]",
+  "lernvoraussetzungen": "Die Kinder zählen bis 10 sicher ab und lesen Würfelbilder. Sie können zu zweit abwechselnd handeln. Lesen und Schreiben sind nicht nötig.",
   "lv": {
    "vw": [
     {
@@ -340,34 +344,33 @@
      "t": "mit einem Partnerkind abwechseln",
      "kb": "selbst",
      "tz": [
-      1,
       2
      ]
     }
    ],
    "vst": [
     {
-     "t": "„Mehr“ heißt: der ganze höhere Turm wird gezählt, nicht nur das Überstehende."
+     "t": "Gefragt „Wie viele fehlen?“ nennen manche die Zahl der vorhandenen Dinge."
     },
     {
-     "t": "Zwei Türme lassen sich auch vergleichen, wenn sie nicht auf derselben Linie stehen."
+     "t": "Nach dem Auffüllen wird alles neu gezählt statt nur das Dazugelegte."
     }
    ],
    "kons": [
     {
-     "t": "Würfel nur bis 3 und Türme als Vorlage für Kinder, die mehr Zeit brauchen",
+     "t": "Würfel bis 3 und längeres Schauen für Kinder, die mehr Zeit brauchen",
      "art": "diff"
     },
     {
-     "t": "Vorhersagen und Paare mit Unterschied 4 für schnelle Kinder",
+     "t": "Vorhersagen und Tausch-Schachteln für schnelle Kinder",
      "art": "diff"
     },
     {
-     "t": "„Höher“, „fehlen“ und „gleich“ mit Gesten begleiten",
+     "t": "„drin“, „leer“ und „fehlt“ mit Zeigen begleiten",
      "art": "sprache"
     },
     {
-     "t": "Eine Unterlage je Paar, damit die Türme auf derselben Höhe stehen",
+     "t": "Schachteln frühzeitig sammeln",
      "art": "material"
     }
    ],
@@ -376,15 +379,19 @@
   },
   "vorher": [
    {
-    "t": "12 Schalen mit Steckwürfeln in zwei Farben, 6 roten, 2 Würfeln und 30 Muggelsteinen packen",
+    "t": "24 Eierschachteln mit 10 Fächern sammeln oder Zehnerfelder auf Karton zeichnen",
+    "tage": 14
+   },
+   {
+    "t": "Je Paar 20 helle und 10 dunkle Muggelsteine in eine Schale abzählen",
     "tage": 1
    },
    {
-    "t": "4 Würfel mit den Zahlen 1, 2, 3 bekleben (für die Basis-Paare)",
+    "t": "Würfel mit zweimal 1, 2, 3 für die Basis-Paare bekleben",
     "tage": 1
    },
    {
-    "t": "Karoblätter mit 2 cm Kästchen kopieren",
+    "t": "Blatt und Karten drucken",
     "tage": 1
    }
   ],
@@ -403,19 +410,19 @@
       "bild": "zeichen:zuzweit"
      },
      {
-      "v": "bauen",
-      "r": "",
-      "bild": "zeichen:bauen"
-     },
-     {
-      "v": "vergleichen",
-      "r": "",
-      "bild": "zeichen:schauen"
-     },
-     {
-      "v": "Steine holen",
+      "v": "hineinlegen",
       "r": "",
       "bild": "zeichen:holen"
+     },
+     {
+      "v": "„Mir fehlen …“",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "nachzählen",
+      "r": "",
+      "bild": "zeichen:schauen"
      }
     ]
    },
@@ -423,50 +430,77 @@
     "id": "k2",
     "name": "Satz an der Tafel",
     "art": "text",
-    "text": "Der … Turm ist um … höher.\n… Würfel haben gefehlt."
+    "text": "… sind drin, … fehlen."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "drin    fehlt\n  7       3\n  8       2\n  9       1\n  3       7\nZusammen sind es immer 10.\n\nZwei Schachteln: 16 da, bis 20 fehlen 4. 12 da, bis 20 fehlen 8."
    }
   ],
   "ziele": [
-   "Der Schüler kann an zwei nebeneinander stehenden Türmen sicher das überstehende Stück zeigen.",
-   "Der Schüler kann durch Aufstecken andersfarbiger Würfel richtig die fehlende Anzahl bis zur gleichen Höhe bestimmen.",
-   "Der Schüler kann im Gespräch im Halbkreis mit eigenen Worten erklären, dass ganz verschiedene Türme gleich weit auseinander sein können.",
-   "Der Schüler kann auf dem Karoblatt sorgfältig ein Turmpaar mit rot gefärbtem Überstand malen."
+   "Der Schüler kann an einer teilweise gefüllten Zehnerschachtel richtig die leeren Plätze zeigen und zählen.",
+   "Der Schüler kann durch Auffüllen mit einer zweiten Farbe richtig die fehlende Anzahl bis 10 bestimmen.",
+   "Der Schüler kann beim Vergleichen zweier Schachteln mit eigenen Worten erklären, dass mit jedem Stein mehr in der Schachtel einer weniger fehlt.",
+   "Der Schüler kann auf einem Klappbild mit zehn Feldern sorgfältig ein Rätsel aus gemalten und fehlenden Steinen herstellen."
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Der Turm hinter dem Tuch",
-   "min": 5,
+   "phase": "Didaktische Reserve: Zwei Schachteln, zwanzig Eier",
+   "min": 6,
    "soz": [
-    "kl"
+    "pa"
    ],
-   "ort": "Halbkreis",
+   "ort": "am Platz",
    "methoden": [
-    "Lernspiel"
+    "Erkunden"
    ],
    "tz": [
     2,
     3
    ],
-   "lehrer": "Stellt einen Turm aus 4 gelben Würfeln hin und hält einen zweiten hinter einem Tuch: „Mein Turm ist um 2 höher. Baut ihn.“\nHebt das Tuch und lässt vergleichen. Dann: „Mein nächster Turm ist um 3 kleiner als ein Turm mit 8.“",
-   "kinder": "Bauen den 4er-Turm nach, stecken 2 Würfel auf und zeigen 6.\nVergleichen mit dem verdeckten Turm.\nNehmen beim zweiten Mal von 8 Würfeln 3 ab und zeigen 5.",
+   "lehrer": "Stellt zwei Schachteln nebeneinander, eine voll, in der anderen 6 Steine.\nFragt: „Die Bäckerin braucht 20. Wie viele fehlen noch?“\nDann: „Und wenn in der zweiten nur 2 liegen?“",
+   "kinder": "Zählen die leeren Fächer der zweiten Schachtel und sagen: „4 fehlen.“\nLegen weitere Füllungen und vergleichen: „Es ist wie bei einer Schachtel.“",
    "medien": [
     {
      "typ": "frei",
-     "name": "1 Tuch, Steckwürfel"
+     "name": "je Paar die 2 Schachteln und Steine"
     }
    ],
-   "kommentar": "Lohnt sich, wenn die Bilder früh fertig sind. Jetzt ist der Unterschied bekannt und ein Turm gesucht, die Kinder benutzen die Beziehung also andersherum."
+   "kommentar": "Lohnt sich für Paare, die ihr Klapprätsel früh fertig haben. Sie sehen, dass über zehn nur die angefangene Schachtel zählt."
   },
   "dida": {
-   "exemplar": "Zwei Türme nebeneinander sind der durchsichtigste Fall eines Unterschieds. Was beide haben, steht Seite an Seite, was nur einer hat, guckt oben heraus. Daran lässt sich jeder Vergleich zweier Anzahlen erklären, auch bei Plättchenreihen oder Strichlisten.",
-   "gegenwart": "„Du hast mehr als ich“ ist in Klasse 1 ein täglicher Streit beim Bauen, Sammeln und Teilen. Die Frage, wie viel mehr, können viele noch nicht beantworten, weil sie nur den ganzen Turm zählen.",
-   "zukunft": "Später werden aus dem Aufstecken Aufgaben wie 5 + __ = 8, noch später das Auffüllen beim schriftlichen Subtrahieren. Der Unterschied kehrt auch beim Ablesen von Säulendiagrammen wieder.",
-   "struktur": "Zwei Anzahlen und ihr Unterschied hängen fest zusammen: Kleiner Turm und Überstand ergeben den großen. Deshalb können Türme ganz verschieden hoch sein und doch gleich weit auseinander. Bei gleicher Höhe gibt es keinen Unterschied.",
-   "zugang": "Die Türme werden wortlos hingestellt, und alle sehen sofort, welcher höher ist. Die Nachfrage „Wie viel höher?“ kann man nicht mehr durch Hinsehen allein beantworten. Steine als Gewinn machen den Überstand zu etwas, das man haben will.",
-   "reduktion": "Verglichen wird nur bis 10 und nur in der Höhe. Minuszeichen, Gleichung und das Wort Unterschied bleiben weg, die Kinder sagen „um 3 höher“ oder „3 fehlen“. Das ist fachlich richtig, weil Vergleichen und Ergänzen denselben Unterschied bestimmen.",
-   "methodik": "Zuerst wird nur gezeigt, dann gezählt, dann aufgesteckt, zuletzt gemalt. Wer sofort malt, malt zwei Türme und sieht den Überstand nicht als eigenes Stück. Das Spiel zu zweit kommt früh, weil jedes Kind viele Vergleiche braucht und im Kreis nur wenige drankämen.",
-   "diff": "Alle würfeln, bauen, ergänzen und malen. Basis würfelt mit den Zahlen 1 bis 3 und malt am Turm entlang. Erweitert sagt den Unterschied vor dem Bauen und sucht mehrere Paare mit Unterschied 4. Wer im Spiel den ganzen Turm zählt, bekommt den kleinen Würfel.",
-   "schwierig": "Ein Kind zählt den ganzen höheren Turm: den gleichen Teil mit der Hand abdecken. Türme stehen verschieden hoch, weil einer auf dem Mäppchen steht: beide auf den Tisch stellen lassen. Beim Malen beginnen die Türme nicht auf einer Linie: die untere Linie vorher mit dem Finger nachfahren."
+   "exemplar": "Die Zehnerschachtel steht für jede Lage, in der ein festes Ziel bekannt ist und nur ein Teil davon vorliegt. Die Kinder bestimmen dann das Fehlende, ohne etwas wegzunehmen. So geht es auch beim Geld, das noch bis zum Preis fehlt, oder bei Plätzen, die am Tisch noch frei sind.",
+   "gegenwart": "Erstklässler kennen Eierschachteln, Stickerseiten und Sitzreihen, in denen noch Plätze frei sind. Sie sagen oft „da fehlt noch was“. Wie viele es sind, zählen viele erst, wenn die Dinge dazugelegt werden.",
+   "zukunft": "Die Zerlegungen der Zehn tragen später das Rechnen über den Zehner. Aus „bis 10 fehlen 3“ wird in höheren Klassen das Auffüllen Stelle für Stelle beim schriftlichen Subtrahieren.",
+   "struktur": "Vorhandene und fehlende Steine ergeben zusammen immer zehn. Ändert sich der eine Teil um eins, ändert sich der andere um eins in die Gegenrichtung. Die Teile lassen sich tauschen: 7 und 3, 3 und 7.",
+   "zugang": "Die Bäckerin verkauft nur volle Schachteln, darum lohnt die Frage, ob es schon genug sind. Die leeren Fächer machen das Fehlende sichtbar. Fragwürdig wird es, wenn der Deckel zugeht und die Zahl trotzdem genannt werden soll.",
+   "reduktion": "Gerechnet wird nur bis zur Zehn, als Ganzes in zwei Reihen zu fünf. Minus- und Gleichheitszeichen werden nicht verlangt, die Kinder sagen „7 sind drin, 3 fehlen“. Das ist fachlich richtig, denn Ergänzen ist eine Deutung des Subtrahierens.",
+   "methodik": "Zuerst wird an der offenen Schachtel gezeigt, dann im Spiel oft wiederholt, dann mit geschlossenem Deckel aus dem Kopf bestimmt und zuletzt gemalt. Ein Arbeitsblatt am Anfang ließe die Kinder Kreise abzählen, ohne das Auffüllen zu erleben. Die Schachtel statt loser Steine gibt die Zehn fest vor.",
+   "diff": "Alle füllen, raten und malen ein Rätsel. Basis würfelt nur 1 bis 3, darf länger schauen und malt nach der gelegten Schachtel. Erweitert sagt voraus, legt Tausch-Schachteln und malt ein zweites Rätsel. Gewechselt wird, sobald ein Kind zweimal ohne Antippen richtig nennt.",
+   "schwierig": "Ein Kind nennt die Zahl der vorhandenen Steine: auf die leeren Fächer zeigen und fragen, was fehlt. Ein Kind zählt beim Auffüllen alle Steine: nur die dunklen noch einmal herausnehmen und zählen lassen. Auf dem Blatt liegen oben und unten zusammen nicht zehn: Schachtel nachlegen und vergleichen."
   }
  },
- "blaetter": []
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Klapprätsel",
+   "s": {
+    "titel": "Mein Klapprätsel",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221040%22%20height%3D%22640%22%20viewBox%3D%220%200%20520%20320%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%223%22%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22110%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22210%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22310%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22410%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22110%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22210%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22310%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22410%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Cline%20x1%3D%2210%22%20y1%3D%2210%22%20x2%3D%22510%22%20y2%3D%2210%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22225%22%20x2%3D%22520%22%20y2%3D%22225%22%20stroke-dasharray%3D%2210%208%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22238%22%20width%3D%22500%22%20height%3D%2278%22%20rx%3D%2210%22%20stroke%3D%22%23c00%22/%3E%3C/svg%3E"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221040%22%20height%3D%22640%22%20viewBox%3D%220%200%20520%20320%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%223%22%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22110%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22210%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22310%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22410%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22110%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22210%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22310%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Crect%20x%3D%22410%22%20y%3D%22110%22%20width%3D%22100%22%20height%3D%22100%22/%3E%3Cline%20x1%3D%2210%22%20y1%3D%2210%22%20x2%3D%22510%22%20y2%3D%2210%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22225%22%20x2%3D%22520%22%20y2%3D%22225%22%20stroke-dasharray%3D%2210%208%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22238%22%20width%3D%22500%22%20height%3D%2278%22%20rx%3D%2210%22%20stroke%3D%22%23c00%22/%3E%3C/svg%3E"
+    }
+   ]
+  }
+ ]
 }

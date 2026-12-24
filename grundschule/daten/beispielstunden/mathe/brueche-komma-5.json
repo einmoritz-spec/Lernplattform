@@ -179,7 +179,7 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Münzen machen aus den Stellen etwas zum Anfassen. Die Sprechweise mit Stellen verhindert, dass 3,05 als „drei Komma fünf“ gelesen wird.",
+    "kommentar": "Die Münzen machen aus den Stellen etwas zum Anfassen. Die Sprechweise mit Stellen soll verhindern, dass 3,05 als „drei Komma fünf“ gelesen wird.",
     "auftrag": [
      "18 Minuten",
      "Lege die Beträge und trage die Stellen ein.",
@@ -395,7 +395,7 @@
   ],
   "material": "Rechengeld je Paar: 10 Münzen zu 1 €, 10 zu 10 ct, 15 zu 1 ct (12 Paare)\nRund 120 Blankokarten DIN A7, dicke Stifte, rund 110 grüne Klebepunkte\n1 Bleistift, 1 Schild „2,4 €“",
   "notizen": "Plan B\n– Zeit knapp: Jedes Kind schreibt nur drei Schilder, Aufgabe 4 entfällt.\n– Zu wenig Rechengeld: Münzen als Kreise mit 1 €, 10 und 1 auf Karopapier schneiden.\nErwartete Ergebnisse\n– Schilder siehe Lösungen. Fehler zeigen sich meist bei Beträgen mit Null: 7 ct, 5 ct, 107 ct, 305 ct.\n– 1,5 € sind 1,50 €, am Stand schreibt man 1,50 €.\nOrganisation\n– Jedes Paar bekommt einen Satz Auftragskarten.\n– Rechengeld am Ende zählen und eintüten.\n– Die geprüften Schilder für den Basar aufheben.",
-  "sachanalyse": "Das Komma bei Geld\n– Geldbeträge werden im Alltag fast immer als Kommazahl angegeben [[pwb 161]]\n– Wird das Komma nur als Trennung von Einheit und Untereinheit gelernt, begünstigt das eine falsche Vorstellung [[pwb 175]]\n– Eine Sprechweise wie zwei Euro dreiundvierzig stützt diese Vorstellung, Stellen mitsprechen beugt vor [[pwb 183–185]]\n– Geldbeträge helfen beim Rechnen, der Vorteil endet bei zwei Stellen hinter dem Komma [[pwb 174]]\nStellenwerte\n– Eine Null mitten in der Zahl zeigt eine leere Stelle, eine Null am Ende hinter dem Komma ändert die Größe nicht [[pwb 182]]\nMünzen\n– Kinder sollen Beträge auf verschiedene Weise legen und dabei Anzahl und Wert der Münzen unterscheiden [[pkemige2]]\n– Geld ist eine Zählgröße, 1 Cent ist im Zahlungsverkehr die kleinste Einheit [[pkemige1]]",
+  "sachanalyse": "Das Komma bei Geld\n– Geldbeträge werden im Alltag fast immer als Kommazahl angegeben [[pwb 161]]\n– Wird das Komma nur als Trennung von Einheit und Untereinheit gelernt, begünstigt das eine falsche Vorstellung [[pwb 175]]\n– Die Sprechweise „zwei Euro dreiundvierzig“ stützt diese Vorstellung; Grundvorstellungen aktivieren eher Sprechweisen, die die Stellenwerte mitsprechen [[pwb 183–185]]\n– Geldbeträge helfen beim Rechnen, der Vorteil endet bei zwei Stellen hinter dem Komma [[pwb 174]]\nStellenwerte\n– Eine Null mitten in der Zahl zeigt eine leere Stelle, eine Null am Ende hinter dem Komma ändert die Größe nicht [[pwb 182]]\nMünzen\n– Kinder sollen Beträge auf verschiedene Weise legen und dabei Anzahl und Wert der Münzen unterscheiden [[pkemige2]]\n– Geld ist eine Zählgröße, 1 Cent ist im Zahlungsverkehr die kleinste Einheit [[pkemige1]]",
   "lernvoraussetzungen": "Die Kinder kennen die Euro-Münzen und den Zusammenhang 1 € = 100 ct, rechnen sicher mit Zehnern und Einern und lesen kurze Aufgaben.",
   "lv": {
    "vw": [

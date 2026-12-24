@@ -143,7 +143,7 @@
      3,
      4
     ],
-    "lehrer": "Gibt jeder Gruppe die Regelkarten.\nLiest mit den Kindern: Wolke, Blitz und Donner, sichere Orte.\nRechnet an der Tafel vor: 12 Sekunden durch 3 sind 4 Kilometer.\nLässt jedes Paar 24 und 33 Sekunden rechnen.\nSagt: „Spätestens bei unter 30 Sekunden muss man in Sicherheit sein. Donner heißt: weg vom freien Feld und von einzelnen Bäumen.“\nBetont: „Eine offene Hütte ohne Blitzableiter schützt nicht.“",
+    "lehrer": "Gibt jeder Gruppe die Regelkarten.\nLiest mit den Kindern: Wolke, Blitz und Donner, sichere Orte.\nRechnet an der Tafel vor: 12 Sekunden durch 3 sind 4 Kilometer.\nLässt jedes Paar 24 und 33 Sekunden rechnen.\nSagt: „Spätestens bei unter 30 Sekunden muss man in Sicherheit sein. Donner heißt: weg vom freien Feld und von einzelnen Bäumen.“\nLegt für die Planung fest: „Sicher sind für uns nur ein Haus oder ein Auto. Die offene Hütte zählt nicht dazu.“",
     "kinder": "Lesen die Karten reihum.\nRechnen: 24 durch 3 sind 8 Kilometer, 33 durch 3 sind 11 Kilometer.\nSagen: „11 Kilometer ist noch etwas weiter als 10, 8 ist nah.“\nSortieren: Haus und Auto sind Schutz, Feld und Eiche nicht.",
     "medien": [
      {
@@ -330,7 +330,7 @@
      3
     ],
     "lehrer": "Ruft zwei Gruppen auf, die Plan und eine Entscheidung vorstellen.\nBittet die anderen: „Prüft an den Regeln. Stimmt etwas nicht?“\nFragt: „Warum ist die Hütte keine sichere Lösung?“\nZeigt, dass zwei verschiedene Pläne richtig sein können.",
-    "kinder": "Stellen den Plan vor.\nPrüfen und widersprechen: „Um 13 Uhr seid ihr noch bei der Eiche.“\nAntworten: „Die Hütte ist offen und hat keinen Blitzableiter.“\nVergleichen Zeiten.",
+    "kinder": "Stellen den Plan vor.\nPrüfen und widersprechen: „Um 13 Uhr seid ihr noch bei der Eiche.“\nAntworten: „Die Hütte ist offen. Sie ist kein Haus und kein Auto.“\nVergleichen Zeiten.",
     "medien": [
      {
       "typ": "frei",
@@ -396,7 +396,7 @@
    }
   ],
   "material": "Je Gruppe (6 Gruppen): 4 Kopien Blatt 1, 1 grüner und 1 roter Stift\nJe Kind: 1 Blatt 2, Bleistift\nTafel mit Zeitstrahl von 9 bis 15 Uhr, Magnete",
-  "notizen": "Plan B\n– Zeit knapp: Jede Gruppe zieht zwei Ereigniskarten, nur eine Gruppe stellt vor.\nErwartetes Ergebnis\n– Ankunft Gasthaus spätestens 12:30 Uhr. Sichere Orte sind Schule und Gasthaus. Eiche, Wiese und offene Hütte schützen nicht.\n– Lösungen der Ereigniskarten und ein Beispielplan stehen auf der Lösungskarte.\nSicherheit und Schutz\n– Route, Orte und Zeiten sind erfunden. Über einen echten Ausflug entscheidet die Schule.\n– Kein Schreckensbericht über Unfälle. Kinder mit Angst dürfen ohne Vorlesen mitarbeiten.\n– Fragt ein Kind, was ohne jeden Unterschlupf zu tun ist: weg von Bäumen und Anhöhen, in eine Senke hocken, Füße zusammen.",
+  "notizen": "Plan B\n– Zeit knapp: Jede Gruppe zieht zwei Ereigniskarten, nur eine Gruppe stellt vor.\nErwartetes Ergebnis\n– Ankunft Gasthaus spätestens 12:30 Uhr. Sichere Orte sind Schule und Gasthaus. Eiche und Wiese schützen nicht.\n– Planungsannahme: Die offene Hütte der erfundenen Route hat keinen Blitzschutz und zählt nicht als sicherer Ort.\n– Lösungen der Ereigniskarten und ein Beispielplan stehen auf der Lösungskarte.\nSicherheit und Schutz\n– Route, Orte und Zeiten sind erfunden. Über einen echten Ausflug entscheidet die Schule.\n– Kein Schreckensbericht über Unfälle. Kinder mit Angst dürfen ohne Vorlesen mitarbeiten.\n– Fragt ein Kind, was ohne jeden Unterschlupf zu tun ist: weg von Bäumen und Anhöhen, in eine Senke hocken, Füße zusammen.",
   "sachanalyse": "Vorhersage und Gewitter\n– Schon beim ersten hörbaren Donner gilt: weg vom freien Feld und von einzelnen Bäumen [[vdebl]]\n– Spätestens wenn das Gewitter näher als etwa 10 km ist, sucht man Schutz in einem Gebäude oder zur Not im Auto [[dwdge]]\n– Das sind weniger als 30 Sekunden zwischen Blitz und Donner [[dwdge]]\n– Die Sekunden zwischen Blitz und Donner durch 3 ergeben die Entfernung in Kilometern [[dwdge]]\nWolken lesen\n– Ein oben ambossförmig ausgebreiteter Wolkenturm ist ein Zeichen für die Gewitterwolke Cumulonimbus [[dwdcb]]\n– Wolken bestehen aus winzigen Wassertröpfchen oder Eiskristallen [[dwdwo]]\n– Niederschlag fällt, wenn Tröpfchen oder Kristalle für den Aufwind zu schwer werden [[spektns]]\nWetter\n– Wetter wird durch Wetterelemente wie Bewölkung, Niederschlag und Wind beschrieben [[dwdwe]]",
   "lernvoraussetzungen": "Die Kinder kennen Gewitter aus eigenem Erleben. Addieren von Minuten und Umrechnen in Stunden wird in Mathematik angebahnt, durch 3 teilen können sie im kleinen Einmaleins. Gruppenarbeit mit Rollen ist bekannt.",
   "lv": {
@@ -500,7 +500,7 @@
       "bild": ""
      },
      {
-      "v": "Eine offene Hütte ohne Blitzableiter schützt nicht.",
+      "v": "Die offene Hütte ist kein Haus: Sie zählt nicht als sicher.",
       "r": "",
       "bild": ""
      },
@@ -602,7 +602,7 @@
     "id": "k6",
     "name": "Regelsätze",
     "art": "text",
-    "text": "1. Bei Donner verlasse ich das freie Feld.\n2. Ich stelle mich nicht unter einen einzelnen Baum.\n3. Ein Haus ist der sicherste Ort, zur Not ein Auto.\n4. Unter 30 Sekunden gehe ich sofort in Sicherheit.\n5. Eine offene Hütte ohne Blitzableiter schützt nicht.\n6. Ich plane so, dass ich früh genug zurück bin."
+    "text": "1. Bei Donner verlasse ich das freie Feld.\n2. Ich stelle mich nicht unter einen einzelnen Baum.\n3. Ein Haus ist der sicherste Ort, zur Not ein Auto.\n4. Unter 30 Sekunden gehe ich sofort in Sicherheit.\n5. Eine offene Hütte zählt nicht als sicherer Ort.\n6. Ich plane so, dass ich früh genug zurück bin."
    },
    {
     "id": "k7",
@@ -822,7 +822,7 @@
      "anw": "Schreibe drei Regeln für dich auf.",
      "z": 8,
      "lin": "4",
-     "loesung": "Bei Donner weg vom freien Feld und von einzelnen Bäumen. Unter 30 Sekunden: in ein Haus oder ins Auto. Eine offene Hütte schützt nicht."
+     "loesung": "Bei Donner weg vom freien Feld und von einzelnen Bäumen. Unter 30 Sekunden: in ein Haus oder ins Auto. Eine offene Hütte zählt nicht als sicherer Ort."
     },
     {
      "typ": "aufgabe",
