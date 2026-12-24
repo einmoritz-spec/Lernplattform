@@ -53,7 +53,7 @@ baustein("futoshiki", {
   stufen: { leicht: { gr: "4", schwer: "leicht" }, mittel: { gr: "4", schwer: "mittel" }, knifflig: { gr: "5", schwer: "mittel" } },
   render(d, c) {
     if (!d.items) this.gen(d);
-    const n = d.items[0].n, k = 10, lk = 5, iw = n * k + (n - 1) * lk, gap = 10, R = raster(d.items.length, c.w, iw, gap), fs = Math.min(c.size * 1.05, 6 / PT);
+    const n = d.items[0].n, k = c.w < 120 || n > 4 ? 10 : 12, lk = k / 2, iw = n * k + (n - 1) * lk, gap = 12, R = raster(d.items.length, c.w, iw, gap), fs = Math.min(c.size * 1.15, k * .6 / PT);
     let svg = "";
     const kopf = satz([{ t: "Zahlen: ", b: true }, { t: Array.from({ length: n }, (_, i) => i + 1).join(", ") }], { w: c.w, size: c.size * .9, fam: c.fam }), y0 = kopf.h + 3;
     svg += kopf.svg;
@@ -148,7 +148,7 @@ baustein("logical", {
   render(d, c) {
     if (!d.lo) loGen(d);
     const { n, W, hin, speicher } = d.lo, sz = SZENEN[d.lo.szene] || SZENEN.haeuser, o = { fam: c.fam, size: c.size }; let svg = "", y = 0; const br = [];
-    hin.forEach((t, i) => { const s = satz(t, { ...o, w: c.w - 9, x0: 9, y0: y, lh: 1.45 }); svg += txt(6, s.zeilen[0].grund, `${i + 1}.`, { ...o, anchor: "rechts", farbe: FARBE.grau }) + s.svg; y += s.h + .8; br.push(y); });
+    hin.forEach((t, i) => { const s = satz(t, { ...o, w: c.w - 9, x0: 9, y0: y, lh: 1.45 }), g = s.zeilen[0].grund; /* Kästchen zum Abhaken */ svg += S.rect(1, g - 4, 4.6, 4.6, { d: .4, rx: .8 }) + s.svg; y += s.h + .8; br.push(y); });
     y += 3; br.length = Math.max(0, br.length - 1);
     const zk = ["Farbe", "Name", sz.dritte], lw = Math.max(...zk.map(t => txtBreite(t, { ...o, b: true }))) + 5, sw = (c.w - lw) / n, bh = Math.min(30, sw * .8), bw = Math.min(sw - 6, bh * 1.15), zh = Math.max(10, c.size * PT * 2);
     for (let i = 0; i < n; i++) svg += loBild(d.lo.szene, lw + i * sw + (sw - bw) / 2, y, bw, bh, c.loes ? FARBEN[W[0][i]] : "");
@@ -159,8 +159,9 @@ baustein("logical", {
       y += zh;
     });
     /* alle Wörter vorgeben: Ein Wert, der in keinem Hinweis steht, bleibt sonst unlösbar */
-    const s = satz(speicher.map((l, i) => l.join(", ")).join("  ·  "), { ...o, size: c.size * .9, w: c.w - 6, x0: 3, y0: y + 5 });
-    svg += S.rect(0, y + 3, c.w, s.h + 4, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + s.svg; y += s.h + 7;
+    let ys = y + 5.5, sv = "";
+    speicher.forEach((l, i) => { const s = satz(l.join(", "), { ...o, w: c.w - lw - 3, x0: lw, y0: ys }); sv += txt(2.5, s.zeilen[0].grund, zk[i] + ":", { ...o, b: true }) + s.svg; ys += s.h + .6; });
+    svg += S.rect(0, y + 4, c.w, ys - y - 2, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + sv; y = ys + 2;
     return { h: y, svg, br };
   },
 });
@@ -192,11 +193,11 @@ baustein("spaziergang", {
     const o = { fam: c.fam, size: c.size }; let svg = "", y = 0; const br = [];
     if (d.voll === false) { const s = satz(`Für das Lösungswort fehlen noch ${d.lw - d.p.length} Aufgaben.`, { ...o, w: c.w, farbe: L }); svg += s.svg; y += s.h + 2; }
     if (d.teil !== "karten") {
-      const nr = 10, bb = 14, lw = Math.min(50, c.w * .3), aw = c.w - nr - bb - lw, kh = 9;
-      let x = 0; for (const [t, w] of [["Nr.", nr], ["Aufgabe", aw], ["Lösung", lw], ["", bb]]) { svg += S.rect(x, y, w, kh, { d: .35, fill: "#eef1f4" }) + txt(x + w / 2, y + kh / 2 + c.size * PT * .3, t, { ...o, size: c.size * .85, b: true, anchor: "mitte" }); x += w; }
+      const nr = 10, bb = c.w < 120 ? 20 : 26, lw = Math.min(50, c.w * .3), aw = c.w - nr - bb - lw, kh = 9;
+      let x = 0; for (const [t, w] of [["Nr.", nr], ["Aufgabe", aw], ["Lösung", lw], ["Buchstabe", bb]]) { svg += S.rect(x, y, w, kh, { d: .35, fill: "#eef1f4" }) + txt(x + w / 2, y + kh / 2 + c.size * PT * .3, t, { ...o, size: Math.min(c.size * .85, (w - 1.5) / txtBreite(t, { fam: c.fam, size: 1, b: true })), b: true, anchor: "mitte" }); x += w; }
       y += kh;
       d.p.forEach((p, i) => {
-        const s = satz(p.a, { ...o, w: aw - 5, x0: nr + 2.5, y0: 0 }), h = Math.max(11, s.h + 3), g = y + h / 2 + c.size * PT * .35;
+        const s = satz(p.a, { ...o, w: aw - 5, x0: nr + 2.5, y0: 0 }), h = Math.max(c.w < 120 ? 11 : 13, s.h + 3), g = y + h / 2 + c.size * PT * .35;
         svg += S.rect(0, y, nr, h, { d: .35 }) + S.rect(nr, y, aw, h, { d: .35 }) + S.rect(nr + aw, y, lw, h, { d: .35 }) + S.rect(nr + aw + lw, y, bb, h, { d: .35 })
           + txt(nr / 2, g, String(i + 1), { ...o, anchor: "mitte", farbe: FARBE.grau }) + S.g(0, y + (h - s.h) / 2, s.svg);
         if (c.loes) svg += txt(nr + aw + lw / 2, g, p.e, { ...o, size: Math.min(c.size, (lw - 3) / Math.max(1, txtBreite(p.e, { fam: c.fam, size: 1 }))), anchor: "mitte", farbe: L }) + txt(nr + aw + lw + bb / 2, g, p.b, { ...o, b: true, anchor: "mitte", farbe: L });

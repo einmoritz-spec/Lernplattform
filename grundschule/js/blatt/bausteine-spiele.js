@@ -294,13 +294,14 @@ baustein("kette", {
     for (let i = 0; i < n; i++) karten.push({ i, hab: i ? P[i - 1][1] : ring ? P[n - 1][1] : null, frag: P[i][0] });
     if (!ring) karten.push({ i: n, hab: P[n - 1][1], frag: null });
     const reihe = d.gemischt === false ? karten : nachMix(karten, d.mix), [sp, zeilen] = { 4: [2, 2], 8: [2, 4], 12: [3, 4] }[d.je] || [2, 4];
-    const K = AB.bogenKasten(c, d, sp, zeilen), kopf = 6.5, halb = K.h / 2;
-    einheitlich(reihe.flatMap(k => [k.hab, k.frag]).filter(Boolean), K.w - 4, halb - kopf - 1, { ...c, size: c.size * 1.25 });
-    const teil = (t, inh, y, w, h) => txt(w / 2, y + 4.6, t, { fam: c.fam, size: Math.min(c.size * .85, 13), anchor: "mitte", farbe: FARBE.grau }) + inhalt(d, { ...c, size: c.size * 1.25 }, 2, y + kopf, w - 4, h - kopf - 1, inh);
+    const K = AB.bogenKasten(c, d, sp, zeilen), kopf = 7.5, halb = K.h / 2;
+    einheitlich(reihe.flatMap(k => [k.hab, k.frag]).filter(Boolean), K.w - 4, halb - kopf - 1, { ...c, size: c.size * 1.6 });
+    const teil = (t, inh, y, w, h) => txt(w / 2, y + 5.6, t, { fam: c.fam, size: Math.min(c.size, 15), anchor: "mitte" }) + inhalt(d, { ...c, size: c.size * 1.6 }, 2, y + kopf, w - 4, h - kopf - 1, inh);
     const rand = (t, y, w, h) => txt(w / 2, y + h / 2 + c.size * PT * .5, t, { fam: c.fam, size: c.size * 1.4, b: true, anchor: "mitte" });
     return AB.kartenBogen(c, d, sp, zeilen, reihe.length, (m, w, h) => {
       const k = reihe[m], hh = h / 2;
-      return (k.hab ? teil("Ich habe", k.hab, 0, w, hh) : rand("Start", 0, w, hh)) + S.linie(0, hh, w, hh, { d: .3, farbe: FARBE.linie })
+      /* Die Frage ist grau hinterlegt: So sieht man auf einen Blick, was man hat und was man fragt */
+      return (k.frag ? S.rect(0, hh, w, hh, { fill: "#eef1f4", farbe: "none", rx: 2 }) : "") + (k.hab ? teil("Ich habe", k.hab, 0, w, hh) : rand("Start", 0, w, hh))
         + (k.frag ? teil("Wer hat?", k.frag, hh, w, hh) : rand("Ende", hh, w, hh)) + (c.loes ? rotNr(w, 3.5, k.i + 1, c) : "");
     });
   },
