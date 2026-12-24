@@ -1095,7 +1095,8 @@
       "org": "Landeszentrum Wald Sachsen-Anhalt",
       "ohneJahr": true,
       "url": "https://hausdeswaldes.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLU/Landeszentrum_Wald/HdW-Medien/UEberwintern_Text_Bild.pdf"
-    }
+    },
+    "kopie": "buecher/quelle-hdw.pdf"
   },
   {
     "id": "lsb",
@@ -7847,7 +7848,7 @@
     "jahr": "2018",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 6,
     "versatz": 0,
     "drive": "",
     "pdf": "https://doi.org/10.3389/fped.2018.00115",
@@ -7863,7 +7864,8 @@
       ],
       "verlag": "Frontiers in Pediatrics, 6, 115",
       "url": "https://doi.org/10.3389/fped.2018.00115"
-    }
+    },
+    "kopie": "buecher/quelle-zech.pdf"
   },
   {
     "id": "pkhmk",
@@ -11670,7 +11672,7 @@
     "jahr": "2024",
     "isbn": "",
     "fach": "werken",
-    "seiten": 1,
+    "seiten": 60,
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.thuenen.de/media/institute/wo/Waldmonitoring/THG/Dokumente/BWI-2022_Broschuere_bf-neu.pdf",
@@ -11679,7 +11681,7 @@
       "zusatz": "Thünen-Institut für Waldökosysteme",
       "url": "https://www.thuenen.de/media/institute/wo/Waldmonitoring/THG/Dokumente/BWI-2022_Broschuere_bf-neu.pdf"
     },
-    "web": true
+    "kopie": "buecher/quelle-bwi22.pdf"
   },
   {
     "id": "bnwdarr",
@@ -11891,7 +11893,7 @@
     "jahr": "2022",
     "isbn": "",
     "fach": "schulgarten",
-    "seiten": 1,
+    "seiten": 11,
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.klimaatlas.nrw.de/sites/default/files/2022-11/Methodik_Klima_03_Niederschlagssumme.pdf",
@@ -11900,7 +11902,7 @@
       "zusatz": "Klimaatlas NRW, Stand 24.10.2022",
       "url": "https://www.klimaatlas.nrw.de/sites/default/files/2022-11/Methodik_Klima_03_Niederschlagssumme.pdf"
     },
-    "web": true
+    "kopie": "buecher/quelle-lanuvns.pdf"
   },
   {
     "id": "nabkg",
@@ -11952,8 +11954,8 @@
     "jahr": "2025",
     "isbn": "",
     "fach": "schulgarten",
-    "seiten": 1,
-    "versatz": 0,
+    "seiten": 629,
+    "versatz": 2,
     "drive": "",
     "pdf": "https://doi.org/10.19217/skr731",
     "apa": {
@@ -11966,7 +11968,7 @@
       "zusatz": "BfN-Schriften 731",
       "url": "https://doi.org/10.19217/skr731"
     },
-    "web": true
+    "kopie": "buecher/quelle-bfn731.pdf"
   },
   {
     "id": "lflsf",
@@ -12400,7 +12402,7 @@
     "jahr": "2025",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 2,
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.nationalpark-wattenmeer.de/wp-content/uploads/2025/03/FB_Gezeiten.pdf",
@@ -12409,7 +12411,8 @@
       "zusatz": "Faltblatt",
       "url": "https://www.nationalpark-wattenmeer.de/wp-content/uploads/2025/03/FB_Gezeiten.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-nlpgez.pdf"
   },
   {
     "id": "dsagez",
@@ -12487,7 +12490,7 @@
     "jahr": "2024",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 4,
     "versatz": 0,
     "drive": "",
     "pdf": "https://thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2024/2024-10-08_Bundeswaldinventur_2022/2024-10-08_PM_BWI.pdf",
@@ -12496,7 +12499,8 @@
       "zusatz": "Pressemitteilung vom 08.10.2024; abgerufen am 17.12.2026",
       "url": "https://thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2024/2024-10-08_Bundeswaldinventur_2022/2024-10-08_PM_BWI.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-thbwipm.pdf"
   },
   {
     "id": "frsaftv5",
@@ -15442,7 +15446,7 @@
     "jahr": "2026",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 25,
     "versatz": 0,
     "drive": "",
     "pdf": "https://staatskanzlei.hessen.de/sites/staatskanzlei.hessen.de/files/2026-06/kinder-hessenpass_web.pdf",
@@ -15450,7 +15454,8 @@
       "org": "Hessische Staatskanzlei",
       "url": "https://staatskanzlei.hessen.de/sites/staatskanzlei.hessen.de/files/2026-06/kinder-hessenpass_web.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-khp26.pdf"
   },
   {
     "id": "bpbth22",
@@ -15983,7 +15988,7 @@
     "jahr": "2020",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 31,
     "versatz": 0,
     "drive": "",
     "pdf": "https://verwaltungsportal.hessen.de/sites/default/files/media_documents/1400_Tourismus_in_Hessen_2020_Zahlen_und_Fakten_20200709.pdf",
@@ -15991,7 +15996,8 @@
       "org": "Hessisches Ministerium für Wirtschaft, Energie, Verkehr und Wohnen",
       "url": "https://verwaltungsportal.hessen.de/sites/default/files/media_documents/1400_Tourismus_in_Hessen_2020_Zahlen_und_Fakten_20200709.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-tihe20.pdf"
   },
   {
     "id": "rpks",
@@ -16282,7 +16288,7 @@
     "jahr": "2005",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 66,
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.ptb.de/cms/fileadmin/internet/publikationen/masstaebe/Hefte_Komplett_PDF/mst06.pdf",
@@ -16290,7 +16296,8 @@
       "org": "Physikalisch-Technische Bundesanstalt",
       "url": "https://www.ptb.de/cms/fileadmin/internet/publikationen/masstaebe/Hefte_Komplett_PDF/mst06.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-ptbms6.pdf"
   },
   {
     "id": "spuhr",
@@ -18470,7 +18477,7 @@
     "jahr": "",
     "isbn": "",
     "fach": "werken",
-    "seiten": 1,
+    "seiten": 5,
     "versatz": 0,
     "drive": "",
     "pdf": "https://journals.ub.uni-heidelberg.de/index.php/nbdpfbw/article/download/11510/5364",
@@ -18479,7 +18486,8 @@
       "url": "https://journals.ub.uni-heidelberg.de/index.php/nbdpfbw/article/download/11510/5364",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-dpbrad.pdf"
   },
   {
     "id": "lmhbc",
@@ -20923,7 +20931,7 @@
     "jahr": "",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 35,
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmv.de/SharedDocs/DE/Publikationen/StV/kleines-verkehrs-abc-fuer-unterwegs.pdf?__blob=publicationFile",
@@ -20932,7 +20940,8 @@
       "url": "https://www.bmv.de/SharedDocs/DE/Publikationen/StV/kleines-verkehrs-abc-fuer-unterwegs.pdf?__blob=publicationFile",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-bmvabc.pdf"
   },
   {
     "id": "kjmmae",
@@ -22535,7 +22544,7 @@
     "jahr": "2009",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 24,
     "versatz": 0,
     "drive": "",
     "pdf": "https://doi.org/10.58938/ni440",
@@ -22546,7 +22555,8 @@
       "verlag": "Namenkundliche Informationen, 95/96",
       "url": "https://doi.org/10.58938/ni440"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-nileben.pdf"
   },
   {
     "id": "musham",
@@ -26435,7 +26445,7 @@
     "isbn": "",
     "fach": "sachunterricht",
     "seiten": 5,
-    "versatz": 0,
+    "versatz": -488,
     "drive": "",
     "pdf": "https://meridian.allenpress.com/szf/article-pdf/154/12/489/1964928/szf_2003_0489.pdf",
     "apa": {
@@ -26450,7 +26460,7 @@
         "seiten": "489–493"
       }
     },
-    "web": true
+    "kopie": "buecher/quelle-niemzs03.pdf"
   },
   {
     "id": "dpumschl",
@@ -26545,7 +26555,7 @@
     "jahr": "2018",
     "isbn": "978-3-403-07786-2",
     "fach": "werken",
-    "seiten": 1,
+    "seiten": 4,
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.netzwerk-lernen.de/downloads/vorschau/NWL/2018/1/NWL162412018_vorschau.pdf",
@@ -26557,7 +26567,8 @@
       "verlag": "Auer",
       "url": "https://www.netzwerk-lernen.de/downloads/vorschau/NWL/2018/1/NWL162412018_vorschau.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-webbri.pdf"
   },
   {
     "id": "vznrwsalz",
@@ -31040,8 +31051,8 @@
     "jahr": "2017",
     "isbn": "",
     "fach": "deutsch",
-    "seiten": 331,
-    "versatz": 0,
+    "seiten": 424,
+    "versatz": 1,
     "drive": "",
     "pdf": "https://fis.uni-bamberg.de/bitstreams/e1aa155a-de44-4ed3-9496-868fc8a676c7/download",
     "apa": {
@@ -31052,7 +31063,7 @@
       "zusatz": "Bamberger Studien zu Literatur, Kultur und Medien, Band 21; abgerufen am 23.12.2026",
       "url": "https://fis.uni-bamberg.de/bitstreams/e1aa155a-de44-4ed3-9496-868fc8a676c7/download"
     },
-    "web": true
+    "kopie": "buecher/quelle-sikwolf.pdf"
   },
   {
     "id": "lessfab",
@@ -34427,7 +34438,7 @@
     "jahr": "2008",
     "isbn": "",
     "fach": "mathe",
-    "seiten": 63,
+    "seiten": 67,
     "versatz": 0,
     "drive": "",
     "pdf": "https://ph-ludwigsburg.de/fileadmin/phlb/hochschule/fakultaet2/mathematik_gemeinsam/Ehemalige/Krauter/Skripte/FD_Sachrechnen_2014_11_10.pdf",
@@ -34439,7 +34450,7 @@
         "Krauter, S."
       ]
     },
-    "web": true
+    "kopie": "buecher/quelle-krausach.pdf"
   },
   {
     "id": "bpbgf",
@@ -34789,8 +34800,8 @@
     "jahr": "2013",
     "isbn": "",
     "fach": "mathe",
-    "seiten": 1,
-    "versatz": 0,
+    "seiten": 2,
+    "versatz": -45,
     "drive": "",
     "pdf": "https://www.ptb.de/cms/fileadmin/internet/publikationen/masstaebe/heft_12/mst12VonDerElleZurNaturkonstante.pdf",
     "apa": {
@@ -34799,7 +34810,7 @@
       "url": "https://www.ptb.de/cms/fileadmin/internet/publikationen/masstaebe/heft_12/mst12VonDerElleZurNaturkonstante.pdf",
       "org": "Physikalisch-Technische Bundesanstalt"
     },
-    "web": true
+    "kopie": "buecher/quelle-ptbelle.pdf"
   },
   {
     "id": "pkprv",
@@ -40420,7 +40431,7 @@
     "jahr": "2025",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 2,
     "versatz": 0,
     "drive": "",
     "pdf": "https://mpfs.de/app/uploads/2025/05/PM_KIM-Studie-2024.pdf",
@@ -40430,7 +40441,8 @@
       "url": "https://mpfs.de/app/uploads/2025/05/PM_KIM-Studie-2024.pdf",
       "org": "Medienpädagogischer Forschungsverbund Südwest"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/quelle-kim24.pdf"
   },
   {
     "id": "dwdseeg",
@@ -41599,7 +41611,7 @@
     "jahr": "2026",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 16,
+    "seiten": 10,
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.nationalpark-wattenmeer.de/wp-content/uploads/2026/04/bro_robben_202602_web.pdf",
@@ -41608,7 +41620,27 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.nationalpark-wattenmeer.de/wp-content/uploads/2026/04/bro_robben_202602_web.pdf"
     },
-    "web": true
+    "kopie": "buecher/quelle-nprobben.pdf",
+    "seitenkarte": {
+      "1": 2,
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 5,
+      "8": 5,
+      "9": 6,
+      "10": 6,
+      "11": 7,
+      "12": 7,
+      "13": 8,
+      "14": 8,
+      "15": 9,
+      "16": 9,
+      "17": 10,
+      "18": 10
+    }
   },
   {
     "id": "ifeu20",
@@ -43518,8 +43550,8 @@
     "jahr": "2025",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 100,
-    "versatz": 0,
+    "seiten": 67,
+    "versatz": 3,
     "drive": "",
     "pdf": "https://register.awmf.org/assets/guidelines/083-021l_S3_Kariespraevention-bei-bleibenden-Zaehnen-grundlegende-Empfehlungen_2025-04.pdf",
     "apa": {
@@ -43528,7 +43560,7 @@
       "zusatz": "Stand 28.01.2025; abgerufen am 23.12.2026",
       "url": "https://register.awmf.org/assets/guidelines/083-021l_S3_Kariespraevention-bei-bleibenden-Zaehnen-grundlegende-Empfehlungen_2025-04.pdf"
     },
-    "web": true
+    "kopie": "buecher/quelle-dgzkar.pdf"
   },
   {
     "id": "rostchro",
@@ -49122,7 +49154,8 @@
       "zusatz": "Grundschule aktuell, Heft 119, S. 23–25; online auf pedocs.de; abgerufen am 24.12.2026",
       "url": "https://www.pedocs.de/volltexte/2019/17767/pdf/GSV_2012_Falcke_Bionik_Fliegen_in_Natur_und_Technik.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bionicgs",
@@ -49143,7 +49176,8 @@
       "ohneJahr": true,
       "url": "https://www.bionicum.de/wp-content/uploads/2023/05/390e2601.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bionicms",
@@ -49164,7 +49198,8 @@
       "ohneJahr": true,
       "url": "https://www.bionicum.de/wp-content/uploads/2023/05/646d5eb9.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "freilotus",
@@ -49185,7 +49220,8 @@
       "ohneJahr": true,
       "url": "https://www.uni-bremen.de/fileadmin/user_upload/sites/freiex/MINT_Lotus_Effekt.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "opwerk",
@@ -49206,7 +49242,8 @@
       "url": "https://www.opitec.com/media/a6/03/97/1763389276/Z301D002bd.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nawiwerk",
@@ -49227,7 +49264,8 @@
       "url": "https://nawitas.uni-koeln.de/sites/nawitas/user_upload/Dokumente/UR_Fahrzeugbau_1-2/Werkzeugfuehrerschein_PDF.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lozahl",
@@ -49276,7 +49314,8 @@
       "url": "https://www.edu.lmu.de/esE/aktuelles/tag_der_forschung/gewinnerposter/poster-veronika-kratschmann.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "pkzmheft",
@@ -49326,7 +49365,8 @@
       },
       "url": "https://epub.uni-regensburg.de/43781/1/gsum20160139.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "groeger20",
@@ -49349,7 +49389,8 @@
       "zusatz": "Abschlussarbeit; abgerufen am 24.12.2026",
       "url": "https://www.theaterwerkstatt-heidelberg.de/wp-content/uploads/2020/11/AA_Julia_Gro%CC%88ger_BF16_1_Stimme_Sprache_Grundschule.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "vzessen",
@@ -49370,6 +49411,7 @@
       "url": "https://www.verbraucherzentrale.nrw/sites/default/files/2017-06/1%20Woher%20kommt%20mein%20Essen_%20Handbuch.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   }
 ]
