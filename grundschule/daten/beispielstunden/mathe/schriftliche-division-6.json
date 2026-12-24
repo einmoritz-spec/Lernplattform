@@ -1,0 +1,646 @@
+{
+ "thema": "mathe/schriftliche-division",
+ "titel": "286 oder 2860? Die Null, die man leicht verschluckt",
+ "kurz": "Die Kinder sagen die Stellen des Ergebnisses voraus, markieren jede Null, prüfen mit Mal und bauen eigene Null-Aufgaben.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Schriftliche Divisionen mit Nullen im Ergebnis verständig ausführen und mit der Probe prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute passe ich auf, dass im Ergebnis keine Null fehlt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Ergebnissen zu 2 432 : 8",
+     "mass": "mit dem Überschlag 8 · 300",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "welches Ergebnis stimmen kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Vergleichsaufgabe 8 · 300 = 2 400 am Rechenstrich",
+     "erw": "auch mit der Stellenzahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Rechnen",
+     "mass": "richtig",
+     "inhalt": "die Anzahl der Stellen im Ergebnis",
+     "op": "vorhersagen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Stellentafel T H Z E über dem Dividenden",
+     "erw": "mit einer Begründung zur ersten Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim schriftlichen Dividieren",
+     "mass": "an jeder Stelle vollständig",
+     "inhalt": "eine Null im Ergebnis, wo der Divisor nullmal passt,",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit farbiger Null und Stellentafel",
+     "erw": "bei zwei Nullen und bei Aufgaben mit 40 030"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Probe durch Malnehmen",
+     "mass": "selbstständig",
+     "inhalt": "das Ergebnis",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rechengeld zum Nachlegen",
+     "erw": "und eine eigene Aufgabe mit Null rückwärts bauen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 34 oder 304?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vier Ecken",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „2 432 : 8“ und darunter zwei Ergebnisse: „34“ und „304“. Zwei Ecken heißen „34“ und „304“, zwei „keines“ und „weiß noch nicht“.\nSagt: „Rechnet noch nicht. Geht in die Ecke, deren Ergebnis stimmen kann, und überlegt euch einen Grund.“\nHält Gründe fest: 8 · 300 = 2 400, 8 · 34 = 272.\nFragt: „Wo ist bei 34 die Null geblieben?“ und nennt das Ziel: „Heute sorgt ihr dafür, dass keine Null verschwindet.“",
+    "kinder": "Gehen in eine Ecke.\nÜberlegen: „34 · 8 ist viel zu klein.“ „8 mal 300 sind schon 2 400.“\nVermuten: „Die Null fehlt in der Mitte.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Der Vergleich zeigt ohne Rechenaufwand, dass 34 unmöglich ist. Das gibt den Kindern das Werkzeug Überschlag, bevor sie selbst rechnen."
+   },
+   {
+    "phase": "Stellen vorhersagen",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt „2 002 : 7“ und fragt: „Passt die 7 in die 2 Tausender? Wo fängt das Ergebnis an?“\nZeichnet drei Kästchen unter H Z E. Spricht: „7 passt 0-mal in die 2, also nehme ich die Hunderter dazu. Ganz vorn schreibe ich dafür keine Null.“\nLässt zu zweit für 8 760 : 4 und 12 246 : 6 Kästchen zeichnen und die Anzahl begründen.\nBestätigt: 4 passt in die 8 Tausender, also vier Kästchen. Bei 12 246 passt die 6 nicht in die 1 Zehntausender, also wieder vier.",
+    "kinder": "Vergleichen: „2 Tausender kann man nicht durch 7 teilen, ohne umzutauschen.“\nZeichnen Kästchen für die Stellen.\nSagen für 8 760 : 4: „4 passt in 8, vier Kästchen.“\nSagen für 12 246 : 6: „12 Tausender durch 6, vier Kästchen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wer die Kästchen vor dem Rechnen setzt, merkt sofort, wenn hinten oder in der Mitte eines leer bleibt. Das macht die Null zu einer Pflichtstelle."
+   },
+   {
+    "phase": "Rechnen, markieren, prüfen",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar das Blatt und sagt: „Erst Kästchen, dann rechnen. Malt jede Null im Ergebnis farbig an. Dann Probe mit Mal.“\nBeobachtet die Nullstellen und fragt: „Wie oft passt die 8 in die 3 Zehner?“\nLegt den Basiskindern Rechengeld hin und lässt das Teilen der Hunderter nachlegen.",
+    "kinder": "Rechnen abwechselnd: Ein Kind schreibt, eines spricht die Schritte.\nMarkieren die Null: 8 760 : 4 = 2 190.\nRechnen die Probe schriftlich, zum Beispiel 2 041 · 6 = 12 246.\nVergleichen die Stellenzahl mit ihren Kästchen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sprechhilfe"
+     },
+     {
+      "typ": "frei",
+      "name": "Rechengeld, Farbstifte"
+     }
+    ],
+    "kommentar": "Sprechen und Schreiben im Wechsel macht die Nullschritte hörbar. Die Probe liefert das Urteil ohne die Lehrkraft.",
+    "auftrag": [
+     "15 Minuten",
+     "Rechne mit Kästchen, Farbe für Nullen und Probe.",
+     "Zu zweit, abwechselnd sprechen und schreiben",
+     "Stellentafel, Rechengeld, Tafelbeispiel",
+     "Fertig, wenn drei Aufgaben mit Probe stimmen.",
+     "Probe: Ergebnis mal Teiler ergibt den Dividenden",
+     "Aufgaben auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet 2 432 : 8, 8 760 : 4 und 3 120 : 6 mit der Stellentafel T H Z E über Dividend und Ergebnis, legt bei Bedarf mit Rechengeld nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet 12 246 : 6, 6 018 : 6 und 40 030 : 5, sagt vorher jede Nullstelle und erklärt sie dem Partnerkind. Wer noch Zeit hat, rechnet 2 842 : 7."
+     }
+    ]
+   },
+   {
+    "phase": "Eigene Null-Aufgaben bauen",
+    "min": 9,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Erfindet ein Ergebnis mit einer Null, zum Beispiel 405. Nehmt es mal 6. Gebt die Aufgabe dem Nachbarpaar.“\nFragt: „Wo muss die Null bei euch landen?“\nSammelt eine Aufgabe an der Tafel und rechnet sie gemeinsam nur bis zur Nullstelle.",
+    "kinder": "Wählen ein Ergebnis mit Null, etwa 405 oder 1 003.\nMultiplizieren mit dem Teiler: 405 · 6 = 2 430.\nTauschen die Aufgabe 2 430 : 6 mit dem Nachbarpaar.\nKontrollieren, ob 405 herauskommt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kästchenpapier"
+     }
+    ],
+    "kommentar": "Vom Ergebnis her denken zeigt, wie eine Null entsteht. Wer eine Aufgabe baut, muss die Nullstelle selbst bestimmen.",
+    "auftrag": [
+     "9 Minuten",
+     "Baut eine Aufgabe, bei der eine Null im Ergebnis entsteht, und tauscht.",
+     "Zu zweit, dann mit dem Nachbarpaar",
+     "Beispiel 405 · 6 an der Tafel",
+     "Fertig, wenn das Nachbarpaar eure Aufgabe gelöst hat.",
+     "Ergebnis mit eurem ausgedachten Ergebnis vergleichen.",
+     "Eigene Aufgabe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt ein Ergebnis mit einer Null am Ende, zum Beispiel 140, und nimmt es mal 3."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut eine Aufgabe mit zwei Nullen im Ergebnis, zum Beispiel aus 1 003 · 6."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Bevor ich abgebe",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was prüft ihr ab jetzt, bevor ihr eine Geteiltaufgabe abgebt?“\nSammelt Ideen zu drei Punkten an der Tafel.\nGibt jedem Kind eine Karte: „Schreibe deine drei Prüfschritte auf.“\nZeigt: „5 075 : 5 = 115.“ „Kann das stimmen?“",
+    "kinder": "Nennen: „Stellen überlegt?“ „Alle Ziffern heruntergeholt?“ „Probe gemacht?“\nSchreiben ihre Checkliste.\nAntworten: „Nein, 5 · 115 ist nur 575. Es fehlt eine Null: 1 015.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Meine Checkliste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die eigene Checkliste hält fest, was in der Stunde gelernt wurde. Die falsche Aufgabe zeigt, ob das Kind Überschlag und Stellenzahl nutzt."
+   }
+  ],
+  "material": "Rechengeld (Hunderter, Zehner, Einer) und Tausender-Karten für die Basiskinder, je Paar ein Satz\nFarbstifte, Kästchenpapier, je Kind 1 Blatt\nFür die Reserve: die Vorhersagekarten",
+  "notizen": "Plan B\n– Verfahren sitzt noch nicht: Basiskinder rechnen nur 8 760 : 4 und 3 120 : 6 schrittweise mit Rechengeld und schreiben daneben die Ziffern.\n– Zeit knapp: eigene Aufgaben als Hausaufgabe, Checkliste trotzdem.\nErwartete Ergebnisse\n– Siehe Tafelbild. Vorhersagekarten: 1 206, 1 003, 1 003, 1 010, 2 010.\nOrganisation\n– Paare mit gemischter Sicherheit bilden; das sichere Kind spricht zuerst nicht vor, sondern prüft.\n– Ein Lösungsblatt nur für die Lehrkraft bereitlegen.",
+  "sachanalyse": "Nullen im Ergebnis\n– Die Rechnung ist auch bei aufgegangener Division nicht beendet, wenn noch eine Null an der Einerstelle steht, so bei 8 760 : 4 = 2 190 [[pkemhdiv3 1]]\n– Nullen an anderen Stellen des Dividenden werden wie alle Ziffern heruntergeholt, etwa 2 002 : 7 = 286 [[pkemhdiv3 2]]\n– Die Null an einer Stelle, die 0-mal teilbar ist, lassen Kinder häufig weg [[pkemhdiv3 2]]\n– Oft wird keine Null notiert, wenn nach dem Herunterholen der Stellenwert nicht durch den Divisor geteilt werden kann [[pkemhdivw]]\nPrüfen und Fehler\n– Die Probe durch Malnehmen kontrolliert, ob die Division stimmt [[pkemhdiv3 1]]\n– Die Stellenzahl der Probe lässt sich mit der Divisionsaufgabe vergleichen [[pkemhdiv3 2]]\n– Zu viele Ziffern heruntergeholt ergibt etwa 34 statt 304 bei 2 432 : 8 [[pkemhdiv4 2, 4]]\nHilfen\n– Passt der Divisor nicht in die erste Ziffer, nimmt man die nächste Stelle dazu [[pkemhdiv2 2]]\n– Stellenwerte T H Z E helfen am Anfang bei der stellengerechten Notation [[pkemhdiv2 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Ablauf der schriftlichen Division durch einstellige Zahlen und das Einmaleins weitgehend. Nullen im Ergebnis sind noch eine Fehlerstelle.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die vier Schritte teilen, malnehmen, abziehen, herunterholen ausführen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "schriftlich mit einstelligem Faktor multiplizieren",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Partnerarbeit mit Sprechen und Schreiben abwechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Null am Ende kann man weglassen, weil sie nichts bedeutet."
+    },
+    {
+     "t": "Wenn der Rest null ist, ist die Rechnung fertig.",
+     "b": [
+      "pkemhdiv3",
+      "1"
+     ]
+    },
+    {
+     "t": "Passt der Divisor nicht, schreibt man nichts und holt die nächste Ziffer.",
+     "b": [
+      "pkemhdivw",
+      ""
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stellentafel und Rechengeld für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgaben mit zwei Nullen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechsatz „passt 0-mal“ sichtbar an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Rechengeld und Farbstifte bereitlegen",
+     "art": "material"
+    },
+    {
+     "t": "Paare vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blätter kopieren, Lösungsblatt für die Lehrkraft ausfüllen",
+    "tage": 1
+   },
+   {
+    "t": "Rechengeld je Basispaar abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Sprechkarte, Checklisten- und Vorhersagekarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Kein Ergebnis ohne Null!\n\n2 432 : 8   8 · 300 = 2 400, also 304 (nicht 34)\n2 002 : 7 = 286      (H Z E)\n8 760 : 4 = 2 190    (T H Z E)\n12 246 : 6 = 2 041   (T H Z E)\nProbe: Ergebnis · Teiler = Dividend\nGanz vorn im Ergebnis steht keine Null. In der Mitte und am Ende darf keine fehlen.\n\nLösungen Blatt: 2 432 : 8 = 304, 8 760 : 4 = 2 190, 3 120 : 6 = 520, 2 842 : 7 = 406, 12 246 : 6 = 2 041, 4 860 : 9 = 540, 6 018 : 6 = 1 003, 40 030 : 5 = 8 006"
+   },
+   {
+    "id": "k2",
+    "name": "Meine Checkliste",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Bevor ich abgebe:\n1 ______\n2 ______\n3 ______",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sprechhilfe",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mitten in der Rechnung: „… passt 0-mal in die …. Ich schreibe 0 ins Ergebnis und hole die nächste Ziffer.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorhersagekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "4 824 : 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 018 : 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9 027 : 9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 070 : 7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12 060 : 6",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo sitzt die Null?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt Karten mit Aufgaben aus: „Sagt nur: Anfang, Mitte oder Ende.“ Dann wird gerechnet.",
+   "kinder": "Sagen voraus, an welcher Stelle eine Null stehen wird, zum Beispiel bei 6 018 : 6 „zweimal in der Mitte“.\nRechnen nach und vergleichen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Vorhersagekarten"
+    }
+   ],
+   "kommentar": "Die Vorhersage ohne Rechnung vertieft den Blick auf die Stellen. Lohnt sich, wenn die eigenen Aufgaben schnell gelöst sind."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler teilen größere Mengen schriftlich und geben oft ein Ergebnis ab, das eine Null verloren hat, ohne es zu merken. Das falsche Ergebnis sieht wie jede andere Zahl aus.",
+   "zukunft": "Stellenbewusstes Teilen braucht man später bei Dezimalzahlen und bei zweistelligen Divisoren. Überschlag und Probe bleiben Werkzeuge für jedes Rechnen, auch mit dem Taschenrechner.",
+   "struktur": "Jede Stelle des Quotienten steht für einen Stellenwert. Passt der Divisor nullmal in eine Stelle, wird trotzdem eine Ziffer notiert. Ohne sie rutschen alle folgenden Ziffern auf falsche Plätze.",
+   "exemplar": "Die Aufgaben zeigen die Null in der Mitte, am Ende und zweimal. An diesen Lagen können die Kinder jede andere Division mit Null einordnen.",
+   "zugang": "Zwei Ergebnisse, die sich nur durch eine Null unterscheiden, werfen sofort die Frage auf, welches stimmt. Die Kinder entscheiden es mit dem Überschlag, bevor sie das Verfahren anfassen.",
+   "reduktion": "Gearbeitet wird mit einstelligem Teiler und ohne Rest. Dezimalstellen, Sachaufgaben und zweistellige Divisoren bleiben weg. Die Sprechweise ist vereinfacht auf den Nullsatz.",
+   "methodik": "Vorhersage kommt vor dem Rechnen, weil Fehler dann an der Stellenzahl auffallen und nicht erst an der Lösung. Rechnen im Wechsel von Sprechen und Schreiben ersetzt das stille Üben. Die eigene Aufgabe wird vom Ergebnis her gebaut und macht den Ursprung der Null verständlich.",
+   "diff": "Alle sagen Stellen voraus, rechnen mit Probe und bauen eine Aufgabe. Basis nutzt Stellentafel und Rechengeld und bleibt bei einer Null am Ende oder in der Mitte. Erweitert rechnet mit zwei Nullen und erklärt. Die Lehrkraft entscheidet nach dem Einstieg, wer die Stellentafel bekommt.",
+   "schwierig": "Die Null an der Einerstelle fehlt: auf die Kästchen zeigen lassen. Ein Kind holt zwei Ziffern auf einmal: eine nach der anderen herunterholen und jeweils fragen, wie oft der Divisor passt. Die Probe wird übersprungen: die Partnerin unterschreibt erst nach der Probe."
+  },
+  "ziele": [
+   "Der Schüler kann an zwei Ergebnissen zu 2 432 : 8 mit dem Überschlag 8 · 300 begründen, welches Ergebnis stimmen kann.",
+   "Der Schüler kann vor dem Rechnen richtig die Anzahl der Stellen im Ergebnis vorhersagen.",
+   "Der Schüler kann beim schriftlichen Dividieren an jeder Stelle vollständig eine Null im Ergebnis, wo der Divisor nullmal passt, notieren.",
+   "Der Schüler kann mit der Probe durch Malnehmen selbstständig das Ergebnis prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Keine Null verschlucken",
+   "s": {
+    "titel": "Keine Null verschlucken",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Setze zuerst die Kästchen für das Ergebnis, dann rechne. Male jede Null im Ergebnis farbig an. Rechne die Probe mit Mal auf das freie Karo.",
+     "aufbau": "zufall",
+     "op": ":",
+     "n": 3,
+     "stellen": 4,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "eigenAn": true,
+     "eigSchr": "2432 : 8\n8760 : 4\n3120 : 6",
+     "typ": "schriftlich",
+     "niveau": 1,
+     "items": [
+      {
+       "zs": [
+        2432,
+        8
+       ],
+       "rest": 0
+      },
+      {
+       "zs": [
+        8760,
+        4
+       ],
+       "rest": 0
+      },
+      {
+       "zs": [
+        3120,
+        6
+       ],
+       "rest": 0
+      }
+     ]
+    },
+    {
+     "anw": "Sage vorher, wo die Null steht. Rechne dann.",
+     "aufbau": "zufall",
+     "op": ":",
+     "n": 3,
+     "stellen": 4,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "eigenAn": true,
+     "eigSchr": "2842 : 7\n12246 : 6\n4860 : 9",
+     "typ": "schriftlich",
+     "niveau": 2,
+     "items": [
+      {
+       "zs": [
+        2842,
+        7
+       ],
+       "rest": 0
+      },
+      {
+       "zs": [
+        12246,
+        6
+       ],
+       "rest": 0
+      },
+      {
+       "zs": [
+        4860,
+        9
+       ],
+       "rest": 0
+      }
+     ]
+    },
+    {
+     "anw": "Hier sind es zwei Nullen.",
+     "aufbau": "zufall",
+     "op": ":",
+     "n": 2,
+     "stellen": 4,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "eigenAn": true,
+     "eigSchr": "6018 : 6\n40030 : 5",
+     "typ": "schriftlich",
+     "niveau": 3,
+     "items": [
+      {
+       "zs": [
+        6018,
+        6
+       ],
+       "rest": 0
+      },
+      {
+       "zs": [
+        40030,
+        5
+       ],
+       "rest": 0
+      }
+     ]
+    },
+    {
+     "anw": "Baue eine eigene Aufgabe mit Null im Ergebnis. Denke rückwärts: Ergebnis mal Teiler.",
+     "loesung": "Zum Beispiel 405 · 6 = 2 430, also 2 430 : 6 = 405.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "k5",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

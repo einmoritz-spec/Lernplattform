@@ -1,0 +1,759 @@
+{
+ "thema": "sachunterricht/insekten-bienen",
+ "titel": "60 000 Schwestern, eine Mutter: Wer macht was im Bienenstock?",
+ "kurz": "Die Kinder durchleben als Arbeiterinnen vier Aufgaben, erfinden eine Zeichensprache, bilden die Wintertraube und retten ein Volk ohne Königin.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Lebenslauf einer Arbeiterin im Bienenvolk dokumentieren und die Arbeitsteilung erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+   }
+  },
+  "kinderziel": "Heute lebe ich als Biene und finde heraus, wer im Bienenvolk was macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach den vier Aufgaben im Umschlag",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Aufgaben einer Arbeiterin in der Lebensleiste",
+     "op": "dokumentieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Bildkarten zum Aufkleben",
+     "erw": "mit eigenen Wörtern und je einem weil-Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Larvenkarten und der Regelkarte",
+     "mass": "begründet",
+     "inhalt": "das passende Bienenwesen zu jeder Larve",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zuordnen und das Vorlesen der passenden Regel",
+     "erw": "durch eine schriftliche Erklärung mit „befruchtet“ und „Futtersaft“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "ohne Worte und für die anderen verständlich",
+     "inhalt": "den Weg zu einer Blüte mit selbst erfundenen Zeichen",
+     "op": "mitteilen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen der Richtung und Schritten als Fingerzahl",
+     "erw": "mit Zeichen, die Richtung und Weg zugleich zeigen, und einem Vergleich mit dem Bienentanz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Fall der fehlenden Königin",
+     "mass": "mit Hilfe der Futterregel",
+     "inhalt": "eine Lösung für das Volk",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Sie füttern eine Larve …“",
+     "erw": "mit der zusätzlichen Überlegung, was bei nur unbefruchteten Eiern geschieht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Mutter und sehr viele Schwestern",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt das Punkteblatt in die Mitte: „Jeder Punkt ist eine Biene. Wie viele sind das?“\nVerteilt 60 Blätter, jedes Kind legt zwei oder drei in zehn Reihen zu sechs.\nZählt mit: „Eine Reihe sind 6000, zehn Reihen sind 60 000 Bienen. So groß kann ein Volk im Sommer werden.“\nRechnet vor: „Unsere Klasse hat 24 Kinder. Sie passt 2500-mal in dieses Volk.“\nSetzt einen roten Punkt: „Eine davon ist die Mutter, die Königin. Dazu ein paar hundert Männchen, die Drohnen. Fast alle anderen sind ihre Töchter.“\nFragt: „Wer macht in so einer riesigen Familie was?“ Sammelt Vermutungen an der Tafel.",
+    "kinder": "Prüfen an einem Block: 20 in einer Reihe, fünf Reihen sind 100, zehn Blöcke sind 1000.\nLegen die Blätter aus und zählen in Tausenderschritten.\nStaunen und vermuten: „Die Königin befiehlt.“ „Jede Biene hat ihren Beruf.“ „Alle sammeln Honig.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Punkteblätter, 60 Stück"
+     },
+     {
+      "typ": "frei",
+      "name": "1 roter Klebepunkt"
+     }
+    ],
+    "kommentar": "Die große Zahl wird als Fläche sichtbar und begehbar. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Ein Arbeiterinnenleben: Umschlag 1 bis 3",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Erklärt: „Ihr seid jetzt Arbeiterinnen. Jede Aufgabe kommt, wenn ihr alt genug seid. Die Tage sind nur ungefähre Werte.“\nZeigt an einem Förmchen, wie geputzt wird, und erklärt „befruchtet“: „Zum Ei der Mutter kam eine Zelle vom Vater.“\nGibt Umschlag 1 aus, nach 7 Minuten Umschlag 2, nach weiteren 12 Umschlag 3. Die letzten 2 Minuten jedes Umschlags sind zum Eintragen.\nFragt am Tisch: „Warum ist Larve B anders als Larve C? Das Ei war doch bei beiden befruchtet.“ Zu den Waben: „Zählt die Lücken. Was bedeutet eine Lücke für das Wachs?“",
+    "kinder": "Putzen Förmchen, prüfen und legen ein Reiskorn hinein.\nOrdnen jeder Larve ein Bienenwesen zu und lesen die Regel als Begründung vor: „B wird Königin, weil sie nur Futtersaft bekommt.“\nLegen Plättchen und Sechsecke, sehen Lücken nur zwischen den runden.\nTragen nach jedem Umschlag eine Zeile in die Lebensleiste ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Umschlagkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Larven- und Regelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bildkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Lebensleiste"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Sechsecke"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 8 Muffinförmchen mit Papierkrümeln, 4 Pinsel, 8 Reiskörner, 16 Wendeplättchen"
+     }
+    ],
+    "kommentar": "Die Reihenfolge der Umschläge ist selbst die Information: Die Aufgabe hängt vom Alter ab. Jede Aufgabe hat eine Handlung, an die sich die Zeile in der Leiste anknüpft.",
+    "auftrag": [
+     "30 Minuten",
+     "Erledigt die Aufgaben nacheinander und tragt jede in eure Lebensleiste ein.",
+     "In der Vierergruppe, Eintragen allein",
+     "Umschlagkarten, Regelkarte, Bildkarten",
+     "Fertig, wenn drei Zeilen der Leiste gefüllt sind.",
+     "Die Gruppe prüft: Reihenfolge und Begründung",
+     "Zellen putzen, Larven füttern, Waben bauen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt nach jeder Aufgabe die passende Bildkarte in die Leiste und sagt einem Kind, wozu das Volk sie braucht. Bei den Larven legt das Kind die Karten und liest die Regel vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt das Wort und den weil-Satz selbst. Wer früh fertig ist, bearbeitet die Sternaufgabe zu „befruchtet“ und „Futtersaft“."
+     }
+    ]
+   },
+   {
+    "phase": "Umschlag 4: Wo ist die Blüte?",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch",
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt aufstehen: „Ihr seid etwa 21 Tage alt und dürft hinaus. Wer eine Blüte findet, muss es den Schwestern sagen, aber ohne Worte.“\nVerabredet: kein Sprechen, keine Geräusche, nicht auf die Karte zeigen. Jedes Kind ist einmal Sammlerin.\nNach vier Runden: „Welche Zeichen habt ihr erfunden? Würde eine Gruppe die Zeichen der anderen verstehen?“\nMacht den Schwänzeltanz vor: eine gerade Strecke wackelnd laufen, im Bogen zurück. „Die Richtung der Strecke sagt, wohin, ihre Länge, wie weit. Die Richtung hat mit der Sonne zu tun. Alle Bienen im Volk verstehen das.“\nLässt die vierte Zeile ausfüllen.",
+    "kinder": "Zeigen den Weg mit Armen, Schritten, Fingern oder einem Tanz.\nDie Gruppe nennt danach Richtung und Schrittzahl, die Sammlerin nickt oder schüttelt den Kopf. Die Karte kommt wieder unter den Stapel.\nVergleichen: „Wir hatten die Finger für die Schritte, die anderen sind gehüpft.“\nProbieren den Schwänzeltanz und tragen „Nektar und Pollen sammeln“ ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Blütenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Umschlagkarte 4"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Lebensleiste"
+     }
+    ],
+    "kommentar": "Wer selbst eine Nachricht ohne Sprache übermitteln muss, versteht, wozu die Tänze gut sind. Das Stehen und Bewegen entlastet nach dem langen Sitzen.",
+    "auftrag": [
+     "8 Minuten Spiel",
+     "Zeigt den Weg zu eurer Blüte ohne Worte.",
+     "In der Vierergruppe, reihum",
+     "Blütenkarte",
+     "Fertig, wenn jedes Kind einmal Sammlerin war.",
+     "Die Gruppe nennt Richtung und Schritte",
+     "Blütentanz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt die Richtung mit dem ganzen Arm und die Schritte mit den Fingern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet ein Zeichen, das Richtung und Weg in einer Bewegung zeigt, ohne Finger zu zählen."
+     }
+    ]
+   },
+   {
+    "phase": "Wintertraube: eng zusammen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Fragt: „Draußen friert es. Keine Blüte blüht. Was nun?“\nStellt das Kind mit dem Königinnenschild in die Mitte, andere stellen sich locker eng darum. Wer das nicht mag, wird Wetterbeobachterin am Rand.\nFragt: „Wem ist wärmer, innen oder außen?“ Lässt die Plätze tauschen: „Die Äußeren werden von innen abgelöst und gefüttert.“\nNimmt 40 Punkteblätter weg: „Im Winter sind es etwa 20 000.“ Zeigt einen Teelöffel: „Etwa so viel Honig macht eine Biene in ihrem ganzen Leben. Wovon leben sie jetzt?“",
+    "kinder": "Stellen die Traube und spüren: innen ist es wärmer.\nTauschen ruhig von außen nach innen.\nZählen die Blätter: 60 weniger 40 sind 20.\nAntworten: „Vom Vorrat, den sie im Sommer gesammelt haben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "ausgelegte Punkteblätter"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Teelöffel, 1 Königinnenschild"
+     }
+    ],
+    "kommentar": "Die Körper machen die gegenseitige Wärme erfahrbar, die weggenommenen Blätter die kleinere Zahl. Der Löffel verbindet Winter und Sammelarbeit."
+   },
+   {
+    "phase": "Notfall: Die Königin ist fort",
+    "min": 14,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest den Fall vor und hängt Larvenkarte B und C an die Tafel.\nGibt 1 Minute allein, 3 Minuten zu zweit: „Schreibt: Das Volk kann … Das klappt, weil …“\nSammelt und fragt nach: „Wann wäre es zu spät? Was, wenn nur unbefruchtete Eier da sind?“ Erwartet: zu spät, wenn die Larve schon anderes Futter bekommen hat.\nHält die Lösung im Tafelbild fest: „Arbeiterinnen füttern eine ganz junge Larve aus einem befruchteten Ei nur noch mit Futtersaft. Sie kann Königin werden.“",
+    "kinder": "Überlegen mit der Regelkarte, besprechen sich und schreiben zwei Sätze unter die Leiste oder ins Heft.\nSagen: „Sie geben einer jungen Larve nur Futtersaft.“\nErkennen: „Aus unbefruchteten Eiern kommen nur Drohnen, dann gibt es keine neue Königin.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fall und Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarte"
+     }
+    ],
+    "kommentar": "Der Fall verlangt, die Futterregel umzudrehen und zu nutzen. Erst allein, dann zu zweit, damit jedes Kind eine eigene Idee einbringt.",
+    "auftrag": [
+     "4 Minuten",
+     "Rettet das Volk und begründet.",
+     "Zuerst allein, dann zu zweit",
+     "Regelkarte; Satzanfang „Das Volk kann …“, für die Basis „Sie füttern eine Larve …“",
+     "Fertig, wenn zwei Sätze dastehen.",
+     "Vergleich im Plenum",
+     "Fall „Die Königin ist fort“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karte „Königin“ neben die Karte „Larve B“ und spricht den Satz „Sie füttern eine Larve …“ zu Ende."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Begründung und den Sonderfall mit unbefruchteten Eiern auf."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer macht was?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest die Vermutungen vom Anfang vor: „Befiehlt die Königin? Hat jede Biene ihren Beruf?“\nFragt: „Was würde passieren, wenn eine Altersgruppe fehlt?“\nLässt die Lebensleisten hochhalten und jedes Kind einen Satz sagen: „Das Volk braucht mich, wenn ich …“",
+    "kinder": "Berichtigen: „Die Königin legt vor allem Eier. Die Aufgaben wechseln mit dem Alter.“\nÜberlegen: „Dann bekommen die Larven nichts.“\nSagen ihren Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Lebensleisten"
+     }
+    ],
+    "kommentar": "Die Rückschau auf die eigenen Vermutungen zeigt, was sich verändert hat: vom Beruf für immer zur Aufgabe, die wechselt."
+   }
+  ],
+  "material": "Je Gruppe (6): 4 Umschläge mit den Umschlagkarten; Umschlag 1: 8 Muffinförmchen mit Papierkrümeln, 4 Pinsel, 8 Reiskörner; Umschlag 2: Larven- und Regelkarten; Umschlag 3: 16 runde Wendeplättchen, 20 Sechsecke; Umschlag 4: 4 Blütenkarten\nJe Kind: Lebensleiste, Stift, Kleber (Basis: 4 Bildkarten)\nLehrkraft: 60 Punkteblätter, 1 roter Klebepunkt, Teelöffel, Königinnenschild, Tafelbild",
+  "notizen": "Plan B\n– Zeit knapp: Umschlag 3 nur vormachen, jede Gruppe legt 6 Sechsecke.\n– Kein Platz für 60 Blätter: an die Wand im Flur heften oder 20 legen und dreimal denken.\nErwartete Ergebnisse\n– Larve A Drohne, B Königin, C Arbeiterin.\n– Sechsecke liegen ohne Lücken, runde Plättchen nicht.\n– Notfall: eine sehr junge Larve aus befruchtetem Ei nur mit Futtersaft füttern.\nSicherheit\n– Keine lebenden Bienen und kein Kosten von Honig in der Stunde.\n– Reiskörner nicht in Mund oder Nase.\n– Traube ohne Drängeln, Teilnahme freiwillig.",
+  "sachanalyse": "Das Bienenvolk\n– Die Königin legt bis zu 2000 Eier am Tag [[nabhb]]\n– Im Sommer steigt die Zahl der Arbeiterinnen auf bis zu 60 000, die die Larven bis zur Verpuppung pflegen und füttern [[nabhb]]\n– Die Tiere eines Volkes teilen sich die Aufgaben, etwa Waben bauen, Nektar sammeln und den Stock verteidigen [[laf 49]]\nAlter und Aufgabe\n– Zellen putzen an Tag 1 und 2, Larven füttern ab Tag 3, sammeln ab etwa Tag 21; die Tage sind Richtwerte [[lavesbb]]\n– Arbeiterinnen und Königinnen entstehen aus befruchteten, Drohnen aus unbefruchteten Eiern [[lavesbb]]\n– Die Königinnenlarve bekommt während der ganzen Versorgung nur Futtersaft [[lavesbb]]\n– Die Waben bestehen aus sechseckigen Zellen [[lavesbb]]\n– Die Tanzsprache teilt die Lage von Nahrungsquellen und neuen Behausungen mit [[lavesbb]]\n– Ein Volk vermehrt sich durch Schwärmen: Die Hälfte zieht mit der alten Königin aus [[lavesbb]]\nDer Winter\n– Im Winter sind es nur etwa 20 000 Bienen, die sich in der Wintertraube gegenseitig wärmen, die Königin sitzt in der Mitte [[nabbw]]\n– Bienen aus der wärmeren Mitte lösen die äußeren ab und füttern sie [[nabbw]]\n– Das Volk lebt vom im Sommer angelegten Honig oder vom Zuckerwasser, das der Imker statt des entnommenen Honigs füttert [[nabhb]]\n– Eine Honigbiene erzeugt in ihrem kurzen Leben etwa einen Teelöffel Honig [[laf 48]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Bienen Insekten sind und an Blüten sammeln. Sie können kurze Aufgabenkarten lesen, in der Vierergruppe arbeiten und Zahlen bis 1000 erfassen; größere Zahlen werden nur veranschaulicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Aufgabenkarten lesen und in der Gruppe ausführen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen Satz mit „weil“ bilden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe reihum eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Bienen eines Volkes tun dasselbe, nämlich Honig sammeln."
+    },
+    {
+     "t": "Die Königin befiehlt und die anderen gehorchen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zum Aufkleben statt Schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe und Sonderfall für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "befruchtet, Larve, Futtersaft an der Tafel mit Bild klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge vorab packen und in Lebensreihenfolge nummerieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "60 Punkteblätter drucken (einseitig, einfaches Papier)",
+    "tage": 3
+   },
+   {
+    "t": "Sechsecke 6-mal auf gelbes Papier drucken und ausschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, je Gruppe 4 Umschläge packen",
+    "tage": 1
+   },
+   {
+    "t": "Raum prüfen: Gibt es Tür, Fenster, Tafel und Rückwand als vier Richtungen? Sonst Blütenkarten anpassen.",
+    "tage": 1
+   },
+   {
+    "t": "Förmchen mit Papierkrümeln füllen und Schwänzeltanz einmal selbst ausprobieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Umschlagkarten: Aufgaben der Arbeiterin",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Umschlag 1, Tag 1 und 2: Putzt die Zellen mit dem Pinsel. Erst wenn die Gruppe sagt „sauber“, darf ein Reiskorn als Ei hinein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Umschlag 2, ab Tag 3: Füttert die Larven. Lest die Regelkarte. Legt zu jeder Larve, was aus ihr wird. Sagt jedes Mal: „weil …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Umschlag 3, danach: Baut Waben. Legt eine Fläche erst mit runden Plättchen, dann mit Sechsecken. Wo bleiben Lücken?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Umschlag 4, etwa ab Tag 21: Sammelt. Eine Biene zieht eine Blütenkarte. Sie zeigt den Weg ohne Worte. Die anderen raten.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Larven, Regel und Bienenwesen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Larve A: Das Ei war nicht befruchtet.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Larve B: Das Ei war befruchtet. Die Larve bekommt die ganze Zeit nur Futtersaft.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Larve C: Das Ei war befruchtet. Die Larve bekommt nicht die ganze Zeit nur Futtersaft.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Regel: Nicht befruchtet: Drohne. Befruchtet: Weibchen. Die ganze Zeit nur Futtersaft: Königin. Sonst: Arbeiterin.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Königin: legt die Eier.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Arbeiterin: putzt, füttert, baut und sammelt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Drohne: ist männlich.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Blütenkarten für die Sammlerin",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Deine Blüte: Richtung Fenster, 6 Schritte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Deine Blüte: Richtung Tür, 3 Schritte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Deine Blüte: Richtung Tafel, 8 Schritte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Deine Blüte: Richtung Rückwand, 4 Schritte.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bildkarten für die Lebensleiste",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Zellen putzen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 8h24l12 22-12 22H20L8 30z'/><path d='M44 14L28 34'/><path d='M22 30l12 10-10 8-10-8z'/></svg>"
+     },
+     {
+      "v": "Larven füttern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 44q-2-18 16-18t16 12q-2 10-14 8t-8-8'/><circle cx='22' cy='34' r='2' fill='black'/><ellipse cx='50' cy='16' rx='8' ry='6'/><path d='M45 21L34 30'/></svg>"
+     },
+     {
+      "v": "Waben bauen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 10h14l7 12-7 12H14L7 22z'/><path d='M36 22h14l7 12-7 12H36l-7-12z'/><path d='M14 34h14l7 12-7 12H14L7 46z'/></svg>"
+     },
+     {
+      "v": "Nektar und Pollen sammeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='44' r='6'/><circle cx='20' cy='31' r='7'/><circle cx='32' cy='41' r='7'/><circle cx='28' cy='55' r='7'/><circle cx='12' cy='55' r='7'/><circle cx='8' cy='41' r='7'/><ellipse cx='46' cy='18' rx='12' ry='8'/><path d='M42 11v14M49 11v14'/><ellipse cx='42' cy='7' rx='6' ry='4'/><ellipse cx='53' cy='7' rx='6' ry='4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Fall und Tafelbild",
+    "art": "text",
+    "text": "Fall:\n„Heute Morgen ist die Königin verschwunden. In den Waben liegen ganz junge Larven. Sie kommen aus befruchteten Eiern. Was kann das Volk tun?“\n\nTafelbild:\nEin Volk, viele Aufgaben\nKönigin: Eier (bis 2000 am Tag)\nDrohnen: männlich\nArbeiterinnen: putzen → füttern → bauen → sammeln\n(die Aufgabe wechselt mit dem Alter)\nSommer: bis 60 000   Winter: etwa 20 000\nWintertraube: Königin in der Mitte, Honigvorrat"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Volk wird zu groß",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Erzählt: „Im Frühsommer wird es eng. Die alte Königin zieht mit einem Teil der Arbeiterinnen aus. Wir nennen das Schwärmen. Was brauchen die Bienen, die zurückbleiben, und was die, die ausziehen?“\nSammelt in zwei Spalten.",
+   "kinder": "Überlegen zu zweit: „Die Zurückgebliebenen brauchen eine neue Königin, also Futtersaft für eine Larve. Der Schwarm braucht eine neue Wohnung und neue Waben. Eine Sammlerin kann den Ort tanzen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit zwei Spalten „bleiben“ und „ausziehen“"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Fall schnell gelöst ist: Futterregel, Wabenbau und Tanz werden an einer neuen Lage gemeinsam gebraucht."
+  },
+  "dida": {
+   "gegenwart": "Bienen an Klee und Obstblüten sehen die Kinder auf dem Schulhof, Honig kennen sie vom Frühstück. Selbst leben sie in Familie und Klasse, in denen nicht alle dasselbe tun. Dass eine Biene nacheinander verschiedene Aufgaben hat, ist vielen vermutlich neu.",
+   "zukunft": "Arbeitsteilung, Fortpflanzung und Überwinterung begegnen später bei Ameisen, Wespen und anderen Tieren wieder. Die Einsicht, dass gleiche Anlagen unter anderen Bedingungen zu Verschiedenem führen, trägt bis in die Biologie der weiterführenden Schule.",
+   "struktur": "Das Volk hängt an drei Beziehungen. Aus befruchtet oder nicht und aus dem Futter folgt, welches Tier entsteht. Aus dem Alter folgt, welche Arbeit die Arbeiterin tut. Aus Vorrat und enger Traube folgt, dass das Volk den Winter übersteht.",
+   "exemplar": "Das Bienenvolk steht für Tiere, die nur als Gemeinschaft überleben. An ihm lässt sich zeigen, wie viele Einzelne ohne Chef zusammenwirken, weil jedes in seinem Alter das Nötige tut.",
+   "zugang": "Sechzig Blätter mit Punkten machen die Menge sichtbar. Dann schlüpfen die Kinder selbst in die Rolle: Sie putzen, füttern, bauen und suchen Zeichen für den Weg. Der Fall mit der fehlenden Königin macht aus dem Gelernten eine Aufgabe, die gelöst werden will.",
+   "bildung": "Die Kinder erfahren, dass ein Lebewesen in einer Gemeinschaft viele Aufgaben nacheinander übernehmen kann und dass jede gebraucht wird. Sie erleben sich als Teil einer Gruppe, in der das eigene Tun für andere zählt, und als Menschen, die ein Problem aus Regeln lösen können.",
+   "reduktion": "Ausgewählt sind vier Altersaufgaben mit ungefähren Tagen. Wachdienst, Nektarabnahme, Winterbienen mit ihrer längeren Lebenszeit, Chromosomen und die genaue Lage zur Sonne beim Tanz bleiben weg. Der Satz „Sonst Arbeiterin“ vereinfacht die Fütterung, stimmt aber in der Richtung: Entscheidend ist, ob eine Larve nur Futtersaft erhält.",
+   "lernaufgabe": "„Heute Morgen ist die Königin verschwunden. In den Waben liegen ganz junge Larven aus befruchteten Eiern. Was kann das Volk tun?“ Die Aufgabe ist offen genug für eigene Ideen, lässt sich aber nur mit der Regel begründen, die die Kinder beim Füttern selbst angewendet haben.",
+   "methodik": "Die Umschläge kommen in Lebensreihenfolge an den Tisch statt als Stationen zum Wandern, damit die Reihenfolge nicht durcheinandergerät. Jedes Kind führt eine eigene Leiste. Der Tanz steht nach den Sitzaufgaben, die Traube danach als gemeinsames Bild für den Winter. Der Fall kommt zuletzt, weil er alles vorher braucht.",
+   "diff": "Alle erledigen die vier Aufgaben und lösen den Fall. Basis: Bildkarten zum Aufkleben, Regel vorlesen, Satzanfang. Erweitert: eigene weil-Sätze, Sternaufgabe, Tanzzeichen ohne Fingerzählen, Sonderfall. Entschieden wird nach dem ersten Umschlag: Wer beim Eintragen noch kein Wort hat, erhält die Bildkarten.",
+   "schwierig": "Kinder halten die Tage für feste Termine: auf „ungefähr“ an der Leiste zeigen. „Befruchtet“ wird mit „gefüttert“ verwechselt: erst nach dem Ei fragen, dann nach dem Futter. Bei den Waben fällt jemandem ein, dass auch Quadrate passen: bestätigen und sagen, dass das Sechseck fast so rund ist wie die Plättchen und trotzdem keine Lücke lässt.",
+   "momente": "Beim Füttern: Nennt das Kind Ei und Futter oder nur eines davon? Beim Tanz: Ändert es sein Zeichen, wenn die Gruppe es nicht versteht? Beim Fall: Greift es von selbst zur Futterregel? Daran zeigt sich, ob aus dem Zuordnen ein Verwenden geworden ist."
+  },
+  "ziele": [
+   "Der Schüler kann nach den vier Aufgaben im Umschlag in der richtigen Reihenfolge die Aufgaben einer Arbeiterin in der Lebensleiste dokumentieren.",
+   "Der Schüler kann mit den Larvenkarten und der Regelkarte begründet das passende Bienenwesen zu jeder Larve zuordnen.",
+   "Der Schüler kann in der Vierergruppe ohne Worte und für die anderen verständlich den Weg zu einer Blüte mit selbst erfundenen Zeichen mitteilen.",
+   "Der Schüler kann im Fall der fehlenden Königin mit Hilfe der Futterregel eine Lösung für das Volk begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Lebensleiste einer Arbeiterin",
+   "s": {
+    "titel": "Ein Arbeiterinnenleben",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Trage nach jeder Aufgabe ein, was du getan hast. Schreibe ein Wort und male ein kleines Bild.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wann?",
+       "Meine Aufgabe",
+       "Das Volk braucht das, weil …"
+      ],
+      [
+       "Tag 1 und 2",
+       "[Zellen putzen]",
+       "[nur in saubere Zellen kommt ein Ei.]"
+      ],
+      [
+       "etwa ab Tag 3",
+       "[Larven füttern]",
+       "[die Larven sonst nicht wachsen.]"
+      ],
+      [
+       "danach",
+       "[Waben bauen]",
+       "[Eier, Larven und Vorrat Platz brauchen.]"
+      ],
+      [
+       "etwa ab Tag 21",
+       "[Nektar und Pollen sammeln]",
+       "[alle Futter brauchen, auch im Winter.]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 34,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 68, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Eine Königin und eine Arbeiterin kommen beide aus einem befruchteten Ei. Warum sind sie verschieden? Schreibe mit den Wörtern „befruchtet“ und „Futtersaft“.",
+     "loesung": "Beide Eier sind befruchtet. Die Königinlarve bekommt die ganze Zeit nur Futtersaft. Die Arbeiterin nicht.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Ein Blatt, 1000 Bienen",
+   "s": {
+    "titel": "1000 Bienen",
+    "groesse": 15,
+    "lin": "0",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Jeder Punkt ist **eine** Biene. In einem Block sind 100 Punkte. Auf dem Blatt sind **1000**.",
+     "align": "mitte",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 840 828' width='840' height='828' font-family='sans-serif'%3E%3Cdefs%3E%3Cpattern id='p' width='20' height='28' patternUnits='userSpaceOnUse'%3E%3Ccircle cx='10' cy='14' r='6.5' fill='black'/%3E%3C/pattern%3E%3C/defs%3E%3Cg transform='translate(0 0)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(440 0)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(0 172)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(440 172)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(0 344)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(440 344)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(0 516)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(440 516)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(0 688)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3Cg transform='translate(440 688)'%3E%3Crect width='400' height='140' fill='url(%23p)'/%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.9857,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Sechsecke für die Waben",
+   "s": {
+    "titel": "Sechsecke zum Ausschneiden",
+    "groesse": 15,
+    "lin": "0",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 840 980' width='840' height='980' font-family='sans-serif'%3E%3Cpolygon points='212.0,110.0 166.0,189.7 74.0,189.7 28.0,110.0 74.0,30.3 166.0,30.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='412.0,110.0 366.0,189.7 274.0,189.7 228.0,110.0 274.0,30.3 366.0,30.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='612.0,110.0 566.0,189.7 474.0,189.7 428.0,110.0 474.0,30.3 566.0,30.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='812.0,110.0 766.0,189.7 674.0,189.7 628.0,110.0 674.0,30.3 766.0,30.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='212.0,300.0 166.0,379.7 74.0,379.7 28.0,300.0 74.0,220.3 166.0,220.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='412.0,300.0 366.0,379.7 274.0,379.7 228.0,300.0 274.0,220.3 366.0,220.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='612.0,300.0 566.0,379.7 474.0,379.7 428.0,300.0 474.0,220.3 566.0,220.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='812.0,300.0 766.0,379.7 674.0,379.7 628.0,300.0 674.0,220.3 766.0,220.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='212.0,490.0 166.0,569.7 74.0,569.7 28.0,490.0 74.0,410.3 166.0,410.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='412.0,490.0 366.0,569.7 274.0,569.7 228.0,490.0 274.0,410.3 366.0,410.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='612.0,490.0 566.0,569.7 474.0,569.7 428.0,490.0 474.0,410.3 566.0,410.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='812.0,490.0 766.0,569.7 674.0,569.7 628.0,490.0 674.0,410.3 766.0,410.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='212.0,680.0 166.0,759.7 74.0,759.7 28.0,680.0 74.0,600.3 166.0,600.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='412.0,680.0 366.0,759.7 274.0,759.7 228.0,680.0 274.0,600.3 366.0,600.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='612.0,680.0 566.0,759.7 474.0,759.7 428.0,680.0 474.0,600.3 566.0,600.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='812.0,680.0 766.0,759.7 674.0,759.7 628.0,680.0 674.0,600.3 766.0,600.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='212.0,870.0 166.0,949.7 74.0,949.7 28.0,870.0 74.0,790.3 166.0,790.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='412.0,870.0 366.0,949.7 274.0,949.7 228.0,870.0 274.0,790.3 366.0,790.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='612.0,870.0 566.0,949.7 474.0,949.7 428.0,870.0 474.0,790.3 566.0,790.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpolygon points='812.0,870.0 766.0,949.7 674.0,949.7 628.0,870.0 674.0,790.3 766.0,790.3' fill='none' stroke='black' stroke-width='2.5'/%3E%3C/svg%3E",
+     "ratio": 1.1667,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

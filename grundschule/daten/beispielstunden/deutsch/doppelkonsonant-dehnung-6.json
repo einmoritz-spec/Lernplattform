@@ -1,0 +1,628 @@
+{
+ "thema": "deutsch/doppelkonsonant-dehnung",
+ "titel": "Wo ist das zweite k geblieben? Jacke, Katze und ihr Trick",
+ "kurz": "Die Kinder entdecken, dass ck und tz verkleidete Doppelte sind, und warum in Wolke und Herz nur k und z stehen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Schreibbesonderheiten bei ck und tz entdecken und mit k und z vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "gesprochene und geschriebene Sprache miteinander vergleichen und davon ausgehend Schreibbesonderheiten entdecken"
+   }
+  },
+  "grobziel2": "Nachdenkwörter mit ck und tz richtig aufschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Mitsprechwörter (alphabetische Strategie), Nachdenkwörter (morphematische und orthografische Strategie) und Merkwörter unterscheiden"
+   }
+  },
+  "kinderziel": "Ich weiß, wann ich ck und tz schreibe und wann nur k oder z.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Sprechen der Forscherwörter",
+     "mass": "genau",
+     "inhalt": "den kurzen Selbstlaut vor ck und tz",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Wörtern",
+     "erw": "mit sechs Wörtern, auch beim Silbenklatschen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Wörtern wie Wolke und Herz",
+     "mass": "begründet",
+     "inhalt": "die Schreibung mit k oder z",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "indem sie den Buchstaben davor zeigen",
+     "erw": "indem sie den Grund in einem Satz nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Klappkarte",
+     "mass": "richtig",
+     "inhalt": "Beispiele für ck und tz",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Jacke und Katze",
+     "erw": "mit der l-n-r-Regel und eigenem Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei Lückenwörtern",
+     "mass": "richtig",
+     "inhalt": "zwischen ck, tz, k und z",
+     "op": "entscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei Wörtern mit ck und tz",
+     "erw": "auch bei Schaukel und Heizung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ball, Sonne und Ja_e",
+    "min": 6,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „Ball“ und „Sonne“ an. Fragt: „Was steht hier doppelt? Wie klingt der Selbstlaut davor?“\nSchreibt darunter „Ja_e“ und zeigt eine Jacke.\nSagt: „Schreibt auf euren Zettel, was in die Lücke gehört.“\nSammelt die Vorschläge an der Tafel, auch „Jakke“, und fragt: „Was meint ihr? Wir finden es heraus.“",
+    "kinder": "Sprechen „Ball“ und „Sonne“ und nennen die doppelten Buchstaben.\nSchreiben eine Vermutung: kk, k, ck.\nZeigen den Zettel dem Nachbarn.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Jacke, kleine Zettel, Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder kennen die Verdopplung schon. An der Lücke merken sie selbst, dass bei k etwas anders sein muss.",
+    "kommentarAp": "Jede Vermutung darf stehen bleiben. Niemand wird für „kk“ ausgelacht."
+   },
+   {
+    "phase": "Entdecken: Das versteckte Doppelte",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar die sechs Forscherkarten.\nMacht am Wort „Ecke“ vor: kurz sprechen, den Selbstlaut unterpunkten, das ck einkreisen.\nSagt: „Sprecht jedes Wort. Klingt der Selbstlaut kurz? Was folgt danach?“\nFragt beim Herumgehen: „Wie müsste das Wort mit zwei gleichen Buchstaben aussehen?“",
+    "kinder": "Sprechen abwechselnd die Wörter, unterpunkten den kurzen Selbstlaut und kreisen ck oder tz ein.\nSagen: „Da steht ck statt kk.“, „Hier tz statt zz.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherkarten"
+     }
+    ],
+    "kommentar": "Am Selbstlaut erkennen die Kinder die Kürze, am Buchstabenpaar die Schreibweise. Beides verbindet erst die Regel.",
+    "kommentarAp": "Die Aufgabe ist für jedes Paar lösbar. Das Sprechen wechselt, so übt jedes Kind.",
+    "auftrag": [
+     "9 Minuten",
+     "Sprecht die Wörter und markiert.",
+     "Zu zweit",
+     "Beispiel „Ecke“ an der Tafel",
+     "Alle sechs Wörter sind markiert.",
+     "Vergleich mit dem Nachbarpaar",
+     "Kurzen Selbstlaut und ck oder tz finden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Markiert vier Wörter: Jacke, Ecke, Katze, Mütze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Markiert alle sechs und spricht jedes Wort einmal langsam in Silben und klatscht dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Gegenprobe: Wer steht schon davor?",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Hier sind vier Wörter. Kurzer Selbstlaut und trotzdem kein ck und kein tz. Warum wohl?“\nLegt die Gegenwörter aus und lässt die Paare forschen.\nSammelt: „Vor dem k oder z steht schon l, n oder r.“\nEntwickelt das Tafelbild und spricht den Merkspruch: „Nach l, n, r, das merke ja, steht nie tz und nie ck.“",
+    "kinder": "Lesen Wolke, Bank, Herz, Pilz und kreisen den Buchstaben vor k oder z ein.\nVergleichen: „Bei Wolke steht l davor.“\nSprechen den Spruch mit und formulieren die Regel mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gegenwörter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreide"
+     }
+    ],
+    "kommentar": "Die Gegenwörter zeigen die Grenze der Regel. So setzt kein Kind ck in Wörter, wo schon zwei verschiedene Buchstaben stehen.",
+    "kommentarAp": "Die Paare dürfen sich die Regel gegenseitig erklären, das entlastet leise Kinder.",
+    "auftrag": [
+     "8 Minuten",
+     "Findet den Buchstaben vor k oder z.",
+     "Zu zweit, dann alle",
+     "Die Forscherkarten zum Vergleichen",
+     "Jedes Paar hat einen Grund genannt.",
+     "Tafelbild gemeinsam",
+     "Vier Gegenwörter untersuchen"
+    ]
+   },
+   {
+    "phase": "Sichern: Die Klappkarte",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt eine gefaltete Klappkarte: außen „kk? zz?“, innen die Lösung.\nSagt: „Die Doppelten sind verkleidet. Schreibt außen die Frage und innen je ein Beispiel.“\nHilft beim Falten und zeigt das Tafelbild.\nLässt die Karten im Paar aufklappen und erklären.",
+    "kinder": "Falten das Kärtchen, schreiben außen „kk ?“ und „zz ?“ und innen ck mit Jacke, tz mit Katze und die l-n-r-Regel.\nStellen die Karte dem Nachbarn als Rätsel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Vorlage Klappkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Karteikarten A6, Stifte"
+     }
+    ],
+    "kommentar": "Die Klappkarte zwingt, die Regel selbst zu ordnen. Das Aufklappen macht aus dem Merken ein kleines Spiel.",
+    "kommentarAp": "Die eigene Karte macht stolz und darf mit nach Hause.",
+    "auftrag": [
+     "8 Minuten",
+     "Faltet, schreibt außen die Frage und innen die Lösung.",
+     "Allein, dann zu zweit zeigen",
+     "Tafelbild und Vorlage",
+     "Außen und innen ist geschrieben.",
+     "Nachbar liest und prüft",
+     "Meine Klappkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt innen nur ck mit Jacke und tz mit Katze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich die l-n-r-Regel und ein eigenes Beispiel."
+     }
+    ]
+   },
+   {
+    "phase": "Üben: Lückenwörter und Reime",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die erste Aufgabe vor.\nSagt: „Sprecht zuerst das Wort und hört auf den Selbstlaut. Schaut dann auf den Buchstaben davor.“\nSetzt sich zu Kindern, die raten, und lässt sie sprechen.\nZeigt am Ende die Lösung.",
+    "kinder": "Setzen ck, tz, k und z ein und finden zu backen und sitzen ein Reimwort.\nVergleichen zu zweit und berichtigen mit einem Stift.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "ck oder k? tz oder z?"
+     }
+    ],
+    "kommentar": "Die zweite Aufgabe mischt beide Fälle, sodass Kinder wirklich entscheiden müssen.",
+    "kommentarAp": "Die Sterne zeigen den Anspruch, jede Aufgabe ist in Ruhe zu schaffen.",
+    "auftrag": [
+     "8 Minuten",
+     "Setzt ein und findet Reime.",
+     "Allein, dann Vergleich",
+     "Klappkarte und Tafelbild",
+     "Aufgabe 1 ist fertig.",
+     "Lösungsblatt an der Tafel",
+     "Blatt „ck oder k? tz oder z?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet Aufgabe 1, danach die erste Zeile von Aufgabe 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alles und erklärt bei Schaukel und Heizung, warum nur k und z passen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Jacke mit ck, warum?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt noch einmal „Ja_e“: „Was gehört hinein und warum?“\nFragt: „Und bei der Wolke? Warum dort kein ck?“\nSagt: „Es gibt Ausnahmen, zum Beispiel Pizza.“ Schreibt Pizza an.\nLässt mit dem Daumen zeigen: „Ich kann ck und tz erklären.“",
+    "kinder": "Antworten: „Jacke mit ck, weil das a kurz ist.“\nErklären: „Bei Wolke steht schon das l da.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf den Anfang macht den Lernweg sichtbar. Pizza bereitet darauf vor, dass Fremdwörter eigene Wege gehen.",
+    "kommentarAp": "Die Daumenprobe ist leise und zeigt, wer noch Hilfe braucht."
+   }
+  ],
+  "material": "1 Jacke, 24 kleine Zettel\nForscherkarten und Gegenwörter je Paar (12 Sätze)\n24 Karteikarten A6\n24 Arbeitsblätter, 1 Lösungsblatt an der Tafel\nKreide",
+  "notizen": "Plan B\n– Zeit knapp: Reime auf dem Blatt weglassen.\n– Kinder verwechseln kurz und lang: Paare mit Ofen und offen vorsprechen und die Hand zeigen lassen.\nErwartete Ergebnisse\n– Lücken 1: Decke, Mütze, Jacke, Pfütze, Zucker, Katze.\n– Lücken 2: Wolke, Herz, Bank, Pilz, sitzen, backen.\n– Reime (Beispiele): backen, packen; sitzen, schwitzen. Auch hacken, Spitzen sind richtig.\n– Schaukel und Heizung mit k und z.\nOrganisation\n– Karten paarweise in Umschläge stecken.",
+  "sachanalyse": "Die Regel\n– Verdoppelt wird in der Regel nur, wenn im Wortstamm auf den betonten kurzen Vokal ein einzelner Konsonant folgt [[rdrreg]]\n– Statt kk wird ck geschrieben, etwa in Acker und locken [[rdrreg]]\n– Statt zz wird tz geschrieben, etwa in Katze und Schutz [[rdrreg]]\n– Jacke und Katze zeigen ck und tz als Schreibung für das doppelte k und z [[hgr 9]]\n– Nach kurzem Vokal stehen zwei Konsonanten, zwei unterschiedliche wie in Nest oder zwei gleiche wie in Ball [[hgr 9]]\nDie Grenze\n– Vor zwei verschiedenen Konsonanten ist der betonte Vokal in der Regel kurz, eine besondere Kennzeichnung gibt es nur vor einem einzelnen [[rdrreg]]\n– Ausnahmen von ck und tz sind Fremdwörter wie Mokka, Sakko, Pizza und Skizze [[rdrreg]]\nHören und Schreiben\n– Man hört bei Hüte und Hütte nur ein t, den Unterschied macht der Vokal [[betzdroll20 52]]\n– Am Zeilenende wird ck nicht in k und k getrennt, sondern steht vor der zweiten Silbe, wie in We-cker [[betzdroll20 52]]",
+  "lernvoraussetzungen": "Die Kinder kennen Doppelkonsonanten in Wörtern wie Ball und Sonne und unterscheiden lange und kurze Selbstlaute beim Sprechen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze und lange Selbstlaute beim Sprechen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd sprechen und prüfen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder schreiben Jakke oder Kaze."
+    },
+    {
+     "t": "Manche Kinder setzen ck auch nach l, n oder r ein."
+    },
+    {
+     "t": "Manche Kinder glauben, man höre den doppelten Buchstaben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nur ck und tz für die Basis, gemischte Lücken danach",
+     "art": "diff"
+    },
+    {
+     "t": "Schaukel und Heizung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter langsam vorsprechen, Selbstlaut mit kurzer Handbewegung zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Falten der Klappkarte vormachen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Forscherwörter und Gegenwörter drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Arbeitsblätter und Lösungsblatt kopieren, eine Klappkarte zum Zeigen falten",
+    "tage": 1
+   },
+   {
+    "t": "Eine Jacke bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherwörter mit ck und tz",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "die Jacke"
+     },
+     {
+      "v": "die Ecke"
+     },
+     {
+      "v": "der Zucker"
+     },
+     {
+      "v": "die Katze"
+     },
+     {
+      "v": "die Mütze"
+     },
+     {
+      "v": "die Pfütze"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gegenwörter mit l, n, r",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "die Wolke"
+     },
+     {
+      "v": "die Bank"
+     },
+     {
+      "v": "das Herz"
+     },
+     {
+      "v": "der Pilz"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild: Verkleidete Doppelte",
+    "art": "text",
+    "text": "Nach KURZEM Selbstlaut:\nkk verkleidet sich als ck   die Jacke\nzz verkleidet sich als tz   die Katze\n\nSteht davor schon l, n oder r:\nnur k oder z   die Wolke, die Bank, das Herz, der Pilz"
+   },
+   {
+    "id": "k5",
+    "name": "Klappkarte (Vorlage für die Kinder)",
+    "art": "text",
+    "text": "AUSSEN:\nkk ?   zz ?\nIch bin verkleidet. Wer bin ich?\n\nINNEN LINKS:\nck: die Jacke\ntz: die Katze\n\nINNEN RECHTS:\nnach l, n, r nur k oder z\ndie Wolke, das Herz"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wörter-Fang",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Ein Kind sagt ein Wort: Stock, Rock, Schmutz, Kerze, Balken. Das andere zeigt mit den Fingern: eins für ck, zwei für tz, drei für nur k oder z.“\nSchreibt nach jeder Runde das Wort zur Prüfung an.",
+   "kinder": "Sprechen, hören auf den Selbstlaut und zeigen die Zahl. Stock eins, Rock eins, Schmutz zwei, Kerze drei, Balken drei.\nPrüfen an der Tafel.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel, Kreide"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle früh fertig sind. Die Entscheidung geschieht jetzt ohne Lücke allein nach dem Klang und dem Buchstaben davor."
+  },
+  "dida": {
+   "exemplar": "Jacke und Katze stehen für alle Wörter, in denen ein kurzer Selbstlaut vor nur einem k oder z steht. An ihnen lernen die Kinder, dass Schreibung nicht nur gehört, sondern nach einer Ordnung entschieden wird.",
+   "gegenwart": "Zweitklässler schreiben Decke, Mütze, Zucker oder Katze in ihren ersten Geschichten oft. Falsch geschrieben fallen diese Wörter schnell auf, die Kinder wollen sie können.",
+   "zukunft": "Die Frage, was vor dem k steht, kehrt bei Wörtern wie Ecken, Plätze oder Wolken wieder. Später leiten die Kinder Jacke aus Jacken ab und trennen am Zeilenende richtig.",
+   "struktur": "Ein kurzer betonter Selbstlaut und ein einzelner Konsonant verlangen die Kennzeichnung. Bei k und z heißt sie ck und tz. Stehen zwei verschiedene Konsonanten hintereinander, ist die Kürze schon angezeigt.",
+   "zugang": "Die Lücke in „Ja_e“ fordert die Kinder heraus, das Bekannte, das Doppelte, auf k anzuwenden und dabei zu stutzen. Die Gegenwörter Wolke und Herz zeigen, dass die Frage nach dem Buchstaben davor entscheidet.",
+   "reduktion": "Gewählt sind häufige Wörter mit deutlich kurzem oder langem Laut. Die vier Bedingungen der Verdopplung werden auf „kurzer Selbstlaut und nur ein Konsonant“ vereinfacht. Das ist für diese Wörter richtig, Fremdwörter wie Pizza bleiben eine benannte Ausnahme.",
+   "methodik": "Erst markieren die Kinder die Wörter mit ck und tz, dann erst kommt die Gegengruppe. So entsteht die Regel und dann ihre Grenze. Eine Regelansage am Anfang würde das Staunen über die Verkleidung nehmen.",
+   "diff": "Alle markieren, falten und üben an denselben Wörtern. Basis hat weniger Wörter und die leichten Lücken, Erweitert klatscht Silben, begründet und knackt Schaukel und Heizung. Wer die Regel sicher erklärt, geht auf dem Blatt gleich zu Schaukel und Heizung.",
+   "schwierig": "Kinder schreiben „Jakke“: Die Klappkarte zeigt die Verkleidung, das Wort wird neu geschrieben. Sie setzen ck in „Wolke“ ein: Gemeinsam den Buchstaben davor zeigen. Sie hören lang und kurz nicht sicher: Ofen und offen vorsprechen lassen und den Unterschied mit dem Mund spüren."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Sprechen der Forscherwörter genau den kurzen Selbstlaut vor ck und tz zeigen.",
+   "Die Schülerinnen und Schüler können an Wörtern wie Wolke und Herz begründet die Schreibung mit k oder z erklären.",
+   "Die Schülerinnen und Schüler können auf der Klappkarte richtig Beispiele für ck und tz aufschreiben.",
+   "Die Schülerinnen und Schüler können bei Lückenwörtern richtig zwischen ck, tz, k und z entscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "ck oder k? tz oder z?",
+   "s": {
+    "titel": "ck oder k? tz oder z?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Setze **ck** oder **tz** ein.",
+     "text": "die De[ck]e · die Mü[tz]e\ndie Ja[ck]e · die Pfü[tz]e\nder Zu[ck]er · die Ka[tz]e",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      5,
+      1,
+      4,
+      0,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 1
+    },
+    {
+     "anw": "Achtung! Steht davor l, n oder r?\nSetze **ck**, **k**, **tz** oder **z** ein.",
+     "text": "die Wol[k]e · das Her[z]\ndie Ban[k] · der Pil[z]\nsi[tz]en · ba[ck]en",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      5,
+      3,
+      2,
+      4,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 2
+    },
+    {
+     "anw": "Finde ein Reimwort.",
+     "text": "backen und [pa]cken\nsitzen und [schwi]tzen",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 2
+    },
+    {
+     "anw": "Setze **k** oder **z** ein. Warum nicht ck oder tz?",
+     "text": "die Schau[k]el · die Hei[z]ung",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 3
+    },
+    {
+     "anw": "Schreibe deinen Grund auf.",
+     "loesung": "Nach au und ei kommt kein ck und kein tz. Au und ei sind nicht kurz.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "thema": "deutsch/sprachvielfalt",
+ "titel": "Mein Sprachen-Ich: Welche Farben hat deine Sprache?",
+ "kurz": "Die Kinder malen ihre Sprachenfigur, zeigen, mit wem sie wie sprechen, und prüfen an Mia, ob auch einzelne Wörter zählen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Neben der eigenen Sprache auch andere Sprachen und Wörter wertschätzen und dabei die eigene Sprachenvielfalt wahrnehmen",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-7",
+    "t": "neben der eigenen auch andere Sprachen wertschätzen"
+   }
+  },
+  "grobziel2": "Von eigenen Erfahrungen mit Sprachen und Wörtern anschaulich zu und vor anderen erzählen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "von eigenen Erfahrungen und Erlebnissen erzählen"
+   }
+  },
+  "kinderziel": "Heute male ich, wie ich spreche, und mit wem.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Tonis Figur und bei sich selbst",
+     "mass": "mit mindestens einem Beispiel",
+     "inhalt": "verschiedene Arten zu grüßen",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch ein Grußwort oder eine Grußgeste",
+     "erw": "mit zwei Grüßen und der Angabe, wen man damit begrüßt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Farben auf dem Blatt",
+     "mass": "selbst gewählt",
+     "inhalt": "die eigenen Sprachen oder Wörter",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Farben und kleinen Zeichen neben den Kästchen",
+     "erw": "mit einem geschriebenen Wort zu mindestens einer Farbe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch zu zweit",
+     "mass": "verständlich",
+     "inhalt": "",
+     "op": "erzählen",
+     "nach": "mit wem sie wie sprechen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Mit … spreche ich …“ und Zeigen auf das Kästchen",
+     "erw": "mit einer Begründung zu einer Person"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel von Mia",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum auch einzelne Wörter zu Mias Sprachen gehören"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Daumenzeichen und das Wort „Ciao“ oder „Hello“",
+     "erw": "mit dem Unterschied zwischen ein Wort kennen und eine Sprache sprechen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Kreis",
+     "mass": "aufmerksam",
+     "inhalt": "Wörter anderer Kinder und Sprachen",
+     "op": "nachsprechen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort, das zuvor zweimal vorgesprochen wurde",
+     "erw": "mit einem Wort und der Angabe, von wem es kommt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Toni hat viele Farben",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die große Figur auf A3 in die Mitte, noch ohne Farben. Wartet.\nLiest „Toni erzählt“ und malt bei jedem Teil ein Stück der Figur mit einem dicken Stift an: blau, gelb, grün.\nFragt: „Ist das alles Toni? Warum hat Toni drei Farben?“\nSagt das Ziel: „Heute finden wir heraus, welche Farben ihr habt.“",
+    "kinder": "Schauen auf die leere Figur und vermuten, was kommt.\nHören zu und sehen, wie die Farben entstehen.\nSagen: „Toni redet verschieden“, „Bei Oma anders als in der Schule.“\nSprechen „Ciao“ und „Semmel“ leise nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Toni erzählt"
+     },
+     {
+      "typ": "frei",
+      "name": "1 große Figur (Blatt auf A3 kopiert), Stifte blau, gelb, grün"
+     }
+    ],
+    "kommentar": "Eine erfundene Figur zeigt das Prinzip, ohne dass ein Kind als Erstes von sich erzählen muss. Die Farben entstehen vor ihren Augen und werden so verständlich.",
+    "kommentarAp": "Niemand steht im Mittelpunkt. Die Figur gehört keinem Kind, alle dürfen über sie sprechen."
+   },
+   {
+    "phase": "Wie sagst du Hallo?",
+    "min": 7,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Partnerinterview",
+     "Brainstorming"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Heftet die vier Bilder an: zu Hause, Oma, Sport, Freunde. „Stellt euch vor, ihr kommt dort an. Wie sagt ihr Hallo?“\nLässt zu zweit flüstern und dann aufstehen und das Hallo zum Nachbarkind sagen.\nBittet Freiwillige, ein Hallo in die Runde zu sagen. Alle sprechen es nach.\nSchreibt jedes genannte Wort in eine Sprechblase. Kommt nur „Hallo“, ergänzt sie „Tschüs“, „Tach“ oder „Ciao“ und fragt: „Wann sagt man das?“",
+    "kinder": "Flüstern dem Nachbarkind ihr Hallo zu.\nStehen auf, grüßen und setzen sich wieder.\nRufen Wörter wie „Hallo“, „Hi“, „Tach“ oder ein Wort aus der Familiensprache.\nSprechen nach und freuen sich über neue Wörter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bilder: zu Hause, Oma, Sport, Freunde"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen sprechen und zuhören"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Grüßen ist in jeder Sprache und jedem Dialekt vorhanden. So hat jedes Kind etwas beizutragen, auch wenn es nur Deutsch spricht.",
+    "kommentarAp": "Das Flüstern zu zweit nimmt die Angst vor der großen Runde. Wer nicht laut sprechen will, hört zu und spricht nach.",
+    "auftrag": [
+     "2 Minuten zu zweit, 5 Minuten im Kreis",
+     "Flüstert euch euer Hallo zu und steht auf.",
+     "Zu zweit mit dem Nachbarkind",
+     "Bildkarten an der Tafel",
+     "Fertig, wenn jedes Kind einmal gegrüßt hat.",
+     "Im Kreis sprechen alle die Wörter nach.",
+     "„Wie sagst du Hallo?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagen ein Wort zum Gruß oder zeigen eine Geste und sprechen die Wörter der anderen nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen zwei verschiedene Grüße und dazu, wen sie damit begrüßen."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Figur bekommt Farben",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt am A3-Blatt: „In jedes Kästchen kommt eine Farbe. Daneben male ich ein Zeichen oder schreibe die Sprache.“ Macht „Deutsch“ blau vor.\nSagt: „Auch Dialekt zählt. Auch ein einziges Wort zählt. Wer nichts von zu Hause zeigen will, nimmt Lieblingswörter.“\nTeilt das Blatt aus. Fragt einzeln: „Wofür ist diese Farbe?“ und schreibt die Sprache, wenn das Kind sie nennt.\nGibt nach 9 Minuten ein Zeichen: „Noch 3 Minuten. Malt die Figur fertig aus.“",
+    "kinder": "Schauen zu und sagen, welche Farbe Deutsch bekommt.\nWählen eine Farbe für Deutsch und weitere Farben für andere Sprachen oder Wörter.\nMalen die Figur in ihren Farben aus, zum Beispiel blau und grün.\nNennen der Lehrkraft leise, wofür eine Farbe steht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Sprachen und ich"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Sätze Buntstifte"
+     }
+    ],
+    "kommentar": "Die Figur macht das Unsichtbare sichtbar: Was ein Kind sprechen oder verstehen kann, liegt nun als Farbe vor ihm und kann verglichen werden.",
+    "kommentarAp": "Jedes Kind entscheidet selbst, was auf sein Blatt kommt. Lieblingswörter sind ein vollwertiger Weg.",
+    "auftrag": [
+     "12 Minuten",
+     "Male für jede Sprache oder jedes Wort ein Kästchen in einer Farbe an und male die Figur damit aus.",
+     "Allein",
+     "Lehrkraft, das große Beispiel, Nachbarkind",
+     "Fertig, wenn mindestens zwei Kästchen und die Figur farbig sind.",
+     "Du zeigst auf eine Farbe und sagst, wofür sie steht.",
+     "Blatt „Meine Sprachen und ich“, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen zwei oder drei Kästchen farbig an und damit die Figur. Neben das Kästchen malen sie ein kleines Zeichen, zum Beispiel ein Haus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben neben mindestens ein Kästchen ein Wort dieser Sprache, gern auch in anderer Schrift, oder lautgetreu mit den Buchstaben, die sie kennen."
+     }
+    ]
+   },
+   {
+    "phase": "Mit wem spreche ich so?",
+    "min": 7,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die beiden Felder unten auf dem Blatt: „Malt zwei Personen. Malt ins Kästchen die Farbe, in der ihr mit ihnen sprecht.“\nMacht an Toni vor: Oma, gelbes Kästchen.\nNach 4 Minuten: „Zeigt eurem Partner eine Person. Erzählt: Mit … spreche ich …“ Hängt den Satzanfang als Zeichen „sprechen“ an.\nHört bei mehreren Paaren mit.",
+    "kinder": "Malen zwei Personen, mit denen sie sprechen, zum Beispiel die Mutter und einen Freund.\nMalen ins Kästchen die passende Farbe.\nErzählen dem Nachbarkind: „Mit meinem Freund spreche ich Deutsch.“\nFragen nach: „Und mit wem die grüne Farbe?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Sprachen und ich"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen zu zweit und sprechen"
+     }
+    ],
+    "kommentar": "Der Wechsel je nach Gegenüber ist der Kern. Er wird erst sichtbar, wenn eine Person neben der Farbe steht.",
+    "kommentarAp": "Zu zweit erzählt es sich leichter. Niemand muss vor der Klasse Privates sagen.",
+    "auftrag": [
+     "7 Minuten, davon 4 Minuten malen",
+     "Male zwei Personen und die Farbe deiner Sprache ins Kästchen. Erzähle dann.",
+     "Erst allein, dann zu zweit",
+     "Toni als Beispiel an der Tafel, Satzanfang „Mit … spreche ich …“",
+     "Fertig, wenn zwei Personen gemalt sind und du eine erzählt hast.",
+     "Das Nachbarkind wiederholt, mit wem du welche Farbe sprichst.",
+     "Blatt, Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen eine oder zwei Personen, zeigen auf das Kästchen und nennen die Person."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen dazu, warum sie mit dieser Person so sprechen, zum Beispiel weil die Oma nur so gut versteht."
+     }
+    ]
+   },
+   {
+    "phase": "Hat Mia recht?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest vor: „Mia sagt: Ich kann nur Deutsch. Sie sagt auch „Hello“ und „Ciao“.“ Fragt: „Hat Mia recht?“\nLässt mit Daumen zeigen und zwei bis drei Kinder begründen.\nFasst zusammen: „Mia spricht Deutsch. Und sie kennt schon Wörter aus anderen Sprachen. Beides gehört zu ihr.“",
+    "kinder": "Zeigen Daumen hoch, quer oder runter.\nBegründen: „Nein, Ciao ist nicht Deutsch“, „Sie kann doch nicht richtig Italienisch.“\nMerken: Auch einzelne Wörter zählen, ganz sprechen kann man die Sprache damit noch nicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Sprachen und ich, Aufgabe 3"
+     }
+    ],
+    "kommentar": "Der Fall zwingt zum Abwägen zwischen „eine Sprache können“ und „ein Wort kennen“. So wird die Regel nicht nur nachgesprochen.",
+    "kommentarAp": "Mia ist erfunden. So darf jeder frei urteilen, ohne über ein Kind der Klasse zu sprechen."
+   },
+   {
+    "phase": "Reflexion: Unsere Sprachen-Wand",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Bittet, mit dem Blatt in den Kreis zu kommen: „Wer möchte, legt seine Figur nachher an die Wand. Wer nicht, behält sie.“\nLässt reihum jedes Kind kurz eine Farbe zeigen oder ein Wort sagen, „weiter“ ist erlaubt.\nFragt: „Was habt ihr bei einem anderen Kind gehört, das ihr noch nicht kanntet?“ Alle sprechen ein Wort nach.\nSchließt mit dem Rückbezug: „Wir haben verschiedene Farben. Und je nachdem, mit wem wir sprechen, wählen wir.“",
+    "kinder": "Zeigen eine Farbe oder sagen ein Wort.\nNennen ein neu gehörtes Wort, zum Beispiel aus Tonis Semmel oder einer Familiensprache.\nSprechen das Wort gemeinsam nach.\nLegen die Figur an die Wand oder stecken sie in die Mappe. Die Lehrkraft heftet sie nach der Stunde an.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Figuren der Kinder"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebeband oder Magnete, freie Wandfläche"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild Sprachen-Wand"
+     }
+    ],
+    "kommentar": "Die Wand zeigt viele verschiedene Figuren nebeneinander, ohne dass eine richtiger ist. Das Nachsprechen macht aus fremden Wörtern gemeinsame.",
+    "kommentarAp": "Das Mitmachen bleibt freiwillig. So wird die Wand ein Angebot und keine Pflicht."
+   }
+  ],
+  "material": "Blatt „Meine Sprachen und ich“, 26 Kopien und 1 Kopie auf A3\n24 Sätze Buntstifte, 3 dicke Stifte in Blau, Gelb und Grün\nKlebeband oder Magnete für die Sprachen-Wand\nEtwa 12 Sprechblasen aus Papier für die Grußwörter",
+  "notizen": "Plan B\n– Keine Zweitsprache in der Klasse: Dialekt, Grußwörter und Lieblingswörter tragen die Stunde genauso.\n– Zeit knapp: nur eine Person malen, Mia nur mit Daumenprobe.\n\nErwartete Ergebnisse\n– Jedes Kind hat mindestens zwei Farben oder Zeichen und eine Person, mit der es spricht.\n– Zu Mia: Sie spricht Deutsch und kennt Wörter aus Englisch (Hello) und Italienisch (Ciao). „Nur Deutsch“ stimmt darum nicht ganz, sprechen kann sie die beiden Sprachen aber noch nicht.\n\nOrganisation\n– Niemand muss Familiensprache oder Herkunft nennen. „Weiter“ ist immer erlaubt.\n– Die Bilder zeigen Beispiele. Wer keine Oma besucht, denkt an eine andere vertraute Person.\n– Wörter nicht bewerten und nicht nachäffen. Richtige Aussprache erfragt man beim Kind.",
+  "lernvoraussetzungen": "Die Kinder können zuhören, eine Person malen und ein Wort nachsprechen. Lesen ist nicht nötig, die Lehrkraft liest vor und macht vor. Manche Kinder sprechen zu Hause eine weitere Sprache oder Mundart, andere nur Deutsch.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Kästchen ausmalen und dabei eine Farbe zuordnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein Wort laut oder leise nachsprechen",
+     "kb": "sach",
+     "tz": [
+      5
+     ]
+    },
+    {
+     "t": "die anderen ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur wer eine zweite Sprache perfekt spricht, kann mehr als Deutsch."
+    },
+    {
+     "t": "Wie man bei Oma spricht, ist kein richtiges Deutsch."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Toni als erfundene Figur und Zeichen statt Wörter für Kinder, die noch nicht schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Schnelle Kinder schreiben ein Wort und erklären den Wechsel",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Sprache, Wort, Hallo, sprechen beim Handeln wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Blätter vorab kopieren und eine A3-Figur vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die Grußwörter der Gegend prüfen und in Tonis Text „Semmel“ notfalls durch das örtliche Wort ersetzen",
+    "tage": 2
+   },
+   {
+    "t": "Blatt „Meine Sprachen und ich“ 26-mal und einmal auf A3 kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarten, Zeichen und Tafelbild bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Toni erzählt (Vorlesetext)",
+    "art": "text",
+    "text": "Das ist Toni. Toni ist eine erfundene Figur.\n\nIn der Schule sagt Toni: „Guten Morgen.“\nIn der Schule sagt Toni zum Essen in der Dose „Brötchen“.\n\nBei Oma sagt Toni: „Morgen!“\nUnd zum Brötchen sagt Toni dort „Semmel“.\n\nBeim Abschied ruft Toni: „Ciao!“\n\nAll das gehört zu Toni.\nDarum bekommt Toni drei Farben."
+   },
+   {
+    "id": "k2",
+    "name": "Mit wem? Bilder für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "zu Hause",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "bei Oma",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='28' r='15'/><circle cx='32' cy='9' r='6'/><circle cx='26' cy='28' r='4.5'/><circle cx='38' cy='28' r='4.5'/><path d='M30.5 28h3M26 36q6 4 12 0'/><path d='M12 60q4-14 20-14t20 14'/></svg>"
+     },
+     {
+      "v": "Sport",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Freunde",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragszeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "malen",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "zu zweit",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "sprechen",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "zuhören",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Sprachen-Wand\n\n(oben: Tonis Figur in drei Farben)\nblau = in der Schule: Guten Morgen, Brötchen\ngelb = bei Oma: Morgen, Semmel\ngrün = beim Abschied: Ciao\n\nSo sagen wir Hallo:\n(Sprechblasen mit den Wörtern der Kinder)\n\n(unten: die Figuren der Kinder, die mitmachen möchten)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wort-Geschenke",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    5
+   ],
+   "lehrer": "Sagt: „Schenkt eurem Partnerkind ein Wort: ein Grußwort, ein Lieblingswort oder ein Wort von zu Hause.“\nLässt die Paare mit dem Klatschrhythmus des Wortes üben und dann tauschen.\nHolt zwei Paare nach vorn, die ihr Geschenk zeigen.",
+   "kinder": "Sagen das Wort und klatschen seine Silben.\nSprechen das geschenkte Wort nach, bis es passt.\nZeigen ihr neues Wort den anderen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Figuren früh fertig sind. Jedes Kind nimmt ein neues Wort mit. Ohne die Reserve fehlt für das Ziel nichts."
+  },
+  "dida": {
+   "exemplar": "Die Figur steht für jeden Menschen, der je nach Gegenüber anders spricht. An Grußwörtern zeigt sich das auf kleinstem Raum, denn jedes Kind grüßt Lehrerin, Oma und Freund nicht gleich. Von dort lässt es sich auf Höflichkeit, Dialekt und Fremdsprache übertragen.",
+   "gegenwart": "Die Kinder grüßen täglich mehrmals und sprechen zu Hause, auf dem Hof und in der Klasse verschieden, meist ohne es zu merken. Manche hören in der Familie eine weitere Sprache, andere nur Deutsch mit regionalen Wörtern.",
+   "zukunft": "Aus der Erfahrung, dass die Sprachform zur Person passen soll, wird später die Unterscheidung von Alltags- und Standardsprache. Der Blick auf eigene Wörter hilft beim Englischlernen und beim Vergleich von Sprachen.",
+   "struktur": "Es hängt zusammen: Wer spricht, mit wem, wo und in welchem Ton. Eine Sprache oder ein Wort gehört zu einem Menschen, die Wahl hängt vom Gegenüber ab. Ein Wort kennen ist etwas anderes als eine Sprache sprechen, beides gehört aber zum eigenen Sprachenschatz.",
+   "zugang": "Die erfundene Figur Toni bekommt vor den Augen der Kinder Farben, also wird sichtbar, was man sonst nur hört. Der Gruß im Kreis lässt jedes Kind sofort handeln. Die Behauptung von Mia macht fragwürdig, was eben noch selbstverständlich schien.",
+   "reduktion": "Ausgewählt sind Grüße und wenige Wörter, nicht Grammatik oder Aussprache. Die Begriffe Dialekt und Mehrsprachigkeit müssen nicht gelernt werden. Vereinfacht wird, dass eine Farbe für eine Sprache oder eine Sprechweise steht, obwohl sich Sprachen im Kopf nicht sauber trennen lassen. Für Klasse 1 bleibt das richtig, weil es um das Wahrnehmen geht.",
+   "methodik": "Erst die fremde Figur, dann die eigene: So ist das Muster klar, bevor es persönlich wird. Die Farben kommen vor den Personen, weil die Kinder zuerst sammeln müssen, was sie haben. Ein Stuhlkreisgespräch allein würde nur die Mutigen zu Wort kommen lassen, das Blatt gibt allen etwas in die Hand.",
+   "diff": "Alle arbeiten an Figur und Person. Basis: Farben, kleine Zeichen und zeigendes Erzählen. Erweitert: ein geschriebenes Wort und eine Begründung, warum man mit jemandem so spricht. Die Lehrkraft entscheidet beim Rundgang: Wer nach zwei Minuten noch kein Kästchen angemalt hat, bekommt Beispiele aus Tonis Figur.",
+   "schwierig": "Ein Kind sagt „Ich habe nur eine Sprache“: an seinen Grüßen oder Lieblingswörtern zwei Farben suchen. Kinder lachen über ein fremdes Wort: ruhig wiederholen und fragen, ob wir es auch lernen dürfen. Ein Kind möchte nichts von zu Hause zeigen: Lieblingswörter anbieten und nicht nachfragen."
+  },
+  "sachanalyse": "Ein Repertoire, viele Wege\n– Alle sprachlichen Mittel eines Menschen lassen sich als ein gemeinsames Repertoire verstehen, aus dem er auswählt, statt zwischen getrennten Sprachen zu wechseln [[gantefort20 2–4]]\n– Dieses Repertoire ist auch bei einsprachigen Menschen höchst individuell [[gantefort20 4]]\n– Zur Verständigung werden die Mittel gewählt, die alle Beteiligten teilen [[gantefort20 4]]\n– Das eigene sprachliche Repertoire ist eng mit der Identität verbunden, wie Studien mit Sprachenporträts zeigen [[gantefort20 3]]\n– Wertschätzung der in der Familie gebrauchten Sprachmittel kann helfen, ein positives Selbstkonzept zu entwickeln [[gantefort20 3]]\nKinder in der Klasse\n– Kinder wachsen einsprachig, gleichzeitig mit zwei Sprachen oder nacheinander mehrsprachig auf [[sks 10]]\n– Kinder, die Deutsch nacheinander lernen, können Wörter für Familie oder Wohnen in der Familiensprache besser kennen, Schulwörter eher auf Deutsch [[sks 15]]\n– Je mehr und länger ein Kind Deutsch hört, desto umfangreicher kann sich sein deutscher Wortschatz entwickeln [[sks 15]]\nSo lässt sich arbeiten\n– Das Nachdenken über die eigene Sprachbiografie gibt Aufgaben Lebensweltbezug und fördert das mehrsprachige Selbstverständnis [[bredth21 1–3]]\n– Mehrsprachiger Unterricht ist auch mit Sprachen möglich, die die Lehrkraft nicht spricht [[bredth21 1–3]]\n– Kinder sind eher bereit, mehrsprachig zu sprechen, wenn die Lehrkraft dazu auffordert und sie die Familiensprache gut können [[gantefort20 7]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Tonis Figur und bei sich selbst mit mindestens einem Beispiel verschiedene Arten zu grüßen nennen.",
+   "Die Schülerinnen und Schüler können mit Farben auf dem Blatt selbst gewählt die eigenen Sprachen oder Wörter darstellen.",
+   "Die Schülerinnen und Schüler können im Gespräch zu zweit verständlich erzählen mit wem sie wie sprechen.",
+   "Die Schülerinnen und Schüler können am Beispiel von Mia mit einem Grund erklären, warum auch einzelne Wörter zu Mias Sprachen gehören.",
+   "Die Schülerinnen und Schüler können im Kreis aufmerksam Wörter anderer Kinder und Sprachen nachsprechen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Sprachen und ich",
+   "s": {
+    "titel": "Meine Sprachen und ich",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Jede Sprache bekommt eine Farbe. Jedes Wort auch.\nMale die Kästchen und die Figur an.",
+     "loesung": "Zum Beispiel: Deutsch und Englisch.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNjAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzYwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00yMzAgNDUgYTU4IDU4IDAgMSAxIC0xIDAgeicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTIwMCAxNTggTDI2MCAxNTggQzMwMCAxNjIgMzE4IDE4NSAzMzAgMjE1IEwzOTggMzE4IEM0MTQgMzQyIDM4OCAzNjYgMzY4IDM0NCBMMzA0IDI2MiBMMzAwIDM3MiBMMzE4IDU0OCBDMzIwIDU3MCAyNzAgNTc0IDI2NiA1NTAgTDIzMiA0MTggTDIyOCA0MTggTDE5NCA1NTAgQzE5MCA1NzQgMTQwIDU3MCAxNDIgNTQ4IEwxNjAgMzcyIEwxNTYgMjYyIEw5MiAzNDQgQzcyIDM2NiA0NiAzNDIgNjIgMzE4IEwxMzAgMjE1IEMxNDIgMTg1IDE2MCAxNjIgMjAwIDE1OCBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PScyMTAnIGN5PSc5NScgcj0nNScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzI1MCcgY3k9Jzk1JyByPSc1JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTIwOCAxMjIgcTIyIDE4IDQ0IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHRleHQgeD0nNDU1JyB5PSc3MCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPk1laW5lIEZhcmJlbjwvdGV4dD48cmVjdCB4PSc0NTUnIHk9JzExMCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzUzMicgeT0nMTU0JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz5EZXV0c2NoPC90ZXh0PjxyZWN0IHg9JzQ1NScgeT0nMjE1JyB3aWR0aD0nNjAnIGhlaWdodD0nNjAnIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzUzMicgeTE9JzI2NScgeDI9JzcwNScgeTI9JzI2NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PHJlY3QgeD0nNDU1JyB5PSczMjAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTMyJyB5MT0nMzcwJyB4Mj0nNzA1JyB5Mj0nMzcwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cmVjdCB4PSc0NTUnIHk9JzQyNScgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc1MzInIHkxPSc0NzUnIHgyPSc3MDUnIHkyPSc0NzUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjwvc3ZnPg==",
+     "ratio": 0.8333,
+     "breite": 46,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNjAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzYwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00yMzAgNDUgYTU4IDU4IDAgMSAxIC0xIDAgeicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTIwMCAxNTggTDI2MCAxNTggQzMwMCAxNjIgMzE4IDE4NSAzMzAgMjE1IEwzOTggMzE4IEM0MTQgMzQyIDM4OCAzNjYgMzY4IDM0NCBMMzA0IDI2MiBMMzAwIDM3MiBMMzE4IDU0OCBDMzIwIDU3MCAyNzAgNTc0IDI2NiA1NTAgTDIzMiA0MTggTDIyOCA0MTggTDE5NCA1NTAgQzE5MCA1NzQgMTQwIDU3MCAxNDIgNTQ4IEwxNjAgMzcyIEwxNTYgMjYyIEw5MiAzNDQgQzcyIDM2NiA0NiAzNDIgNjIgMzE4IEwxMzAgMjE1IEMxNDIgMTg1IDE2MCAxNjIgMjAwIDE1OCBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PScyMTAnIGN5PSc5NScgcj0nNScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzI1MCcgY3k9Jzk1JyByPSc1JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTIwOCAxMjIgcTIyIDE4IDQ0IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHRleHQgeD0nNDU1JyB5PSc3MCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPk1laW5lIEZhcmJlbjwvdGV4dD48cmVjdCB4PSc0NTUnIHk9JzExMCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzUzMicgeT0nMTU0JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz5EZXV0c2NoPC90ZXh0PjxyZWN0IHg9JzQ1NScgeT0nMjE1JyB3aWR0aD0nNjAnIGhlaWdodD0nNjAnIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzUzMicgeTE9JzI2NScgeDI9JzcwNScgeTI9JzI2NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PHJlY3QgeD0nNDU1JyB5PSczMjAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTMyJyB5MT0nMzcwJyB4Mj0nNzA1JyB5Mj0nMzcwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cmVjdCB4PSc0NTUnIHk9JzQyNScgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc1MzInIHkxPSc0NzUnIHgyPSc3MDUnIHkyPSc0NzUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxwYXRoIGQ9J00yMzAgNDUgYTU4IDU4IDAgMSAxIC0xIDAgeicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cmVjdCB4PSc0NjUnIHk9JzEyMCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyByeD0nNCcgZmlsbD0nIzc3Nycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDY1JyB5PScyMjUnIHdpZHRoPSc0MCcgaGVpZ2h0PSc0MCcgcng9JzQnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxwYXRoIGQ9J00yMDAgMTU4IEwyNjAgMTU4IEMzMDAgMTYyIDMxOCAxODUgMzMwIDIxNSBMMzAwIDI3MCBMMzAwIDM3MiBMMTYwIDM3MiBMMTYwIDI3MCBMMTMwIDIxNSBDMTQyIDE4NSAxNjAgMTYyIDIwMCAxNTggWicgZmlsbD0nIzc3NycvPjxjaXJjbGUgY3g9Jzc5JyBjeT0nMzM1JyByPScxOCcgZmlsbD0nI2JiYicvPjxjaXJjbGUgY3g9JzM4MScgY3k9JzMzNScgcj0nMTgnIGZpbGw9JyNiYmInLz48dGV4dCB4PSc1MzInIHk9JzI2MCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPScjYzAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5FbmdsaXNjaDwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.8333
+      }
+     ]
+    },
+    {
+     "anw": "Mit wem sprichst du wie? Male die Person.\nMale ins Kästchen die passende Farbe.",
+     "loesung": "Zum Beispiel: Oma hellgrau, Freunde dunkelgrau.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMjE1IiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjQ0MiIgaGVpZ2h0PSIyMDkiIHJ4PSIxMCIvPjxyZWN0IHg9IjM5MSIgeT0iMTUiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjYiLz48cmVjdCB4PSI0NTUiIHk9IjMiIHdpZHRoPSI0NDIiIGhlaWdodD0iMjA5IiByeD0iMTAiLz48cmVjdCB4PSI4NDMiIHk9IjE1IiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+PC9zdmc+",
+     "ratio": 0.2389,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMjE1IiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjQ0MiIgaGVpZ2h0PSIyMDkiIHJ4PSIxMCIvPjxyZWN0IHg9IjM5MSIgeT0iMTUiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjYiLz48cmVjdCB4PSIzOTciIHk9IjIxIiB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjYmJiIiBzdHJva2U9Im5vbmUiLz48cmVjdCB4PSI0NTUiIHk9IjMiIHdpZHRoPSI0NDIiIGhlaWdodD0iMjA5IiByeD0iMTAiLz48cmVjdCB4PSI4NDMiIHk9IjE1IiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+PHJlY3QgeD0iODQ5IiB5PSIyMSIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI4IiByeD0iMyIgZmlsbD0iIzc3NyIgc3Ryb2tlPSJub25lIi8+PC9zdmc+",
+       "ratio": 0.2389
+      }
+     ]
+    },
+    {
+     "anw": "Mia sagt: „Ich kann nur Deutsch.“\nSie sagt auch „Hello“ und „Ciao“.\nHat Mia recht? Erzähle.",
+     "loesung": "Nicht ganz: Hello ist Englisch, Ciao Italienisch.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

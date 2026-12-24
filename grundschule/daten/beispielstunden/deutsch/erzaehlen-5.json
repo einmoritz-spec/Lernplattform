@@ -1,0 +1,676 @@
+{
+ "thema": "deutsch/erzaehlen",
+ "titel": "Ein Pflaster, ein Stein, ein Zettel: Dieses Ding weiß etwas",
+ "kurz": "Zu einem Ding wählen die Kinder einen einzigen Augenblick, malen ihn und erzählen ihn zweimal so, dass andere nachfragen wollen.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Von einem eigenen oder erdachten Erlebnis zu einem Ding anschaulich und verständlich erzählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "von eigenen Erfahrungen und Erlebnissen erzählen"
+   }
+  },
+  "grobziel2": "Beim Zuhören gezielt Fragen stellen und so das Erzählen eines anderen Kindes weiterbringen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "gezielt Fragen stellen"
+   }
+  },
+  "kinderziel": "Heute erzähle ich von einem Augenblick, und die anderen wollen mehr wissen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Ding und eigenem Bild",
+     "mass": "verständlich und ohne alles aufzuzählen",
+     "inhalt": "den einen wichtigen Augenblick",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "entlang der Fragekarten Wer, Wo, Wie war das, auch mit Zeigen am Bild",
+     "erw": "mit einem Beginn mitten im Augenblick"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einem Blatt mit Rahmen",
+     "mass": "gezielt",
+     "inhalt": "nur den Augenblick mit dem Ding",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit sich selbst und dem Ding groß im Bild",
+     "erw": "mit Gefühl im Gesicht und Ort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einer Fragekarte",
+     "mass": "passend und freundlich",
+     "inhalt": "eine Frage zum Augenblick eines anderen Kindes",
+     "op": "stellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen Wer und Wo",
+     "erw": "mit einer eigenen Frage ohne Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei einem neuen Partner",
+     "mass": "eigenständig",
+     "inhalt": "die Antwort auf eine Frage in die Erzählung",
+     "op": "einbauen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Antwort, zum Beispiel wer dabei war",
+     "erw": "mit zwei Antworten und dem Ort erst später"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "an einem Beispiel",
+     "inhalt": "eine Frage, die beim Erzählen geholfen hat,",
+     "op": "benennen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Fragekarte",
+     "erw": "mit der Begründung, was die Zuhörenden vorher nicht wussten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierung: Die Muschel weiß etwas",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine Muschel auf ein Tuch und wartet. „Diese Muschel weiß etwas. Hört zweimal zu.“\nErzählt die erste Art als Liste, mit gleicher Stimme. Fragt: „Wie war das zum Zuhören?“\nErzählt die zweite Art: nur den Augenblick mit der Welle, langsam, mit Pause vor „Schwapp!“.\nFragt: „Wobei wolltet ihr mehr wissen?“ Antwortet auf jede Frage kurz und freut sich darüber.\nSagt: „Heute sucht ihr einen Augenblick, der zu einem Ding gehört. Ausgedacht ist auch erlaubt.“",
+    "kinder": "Schauen auf die Muschel und vermuten, woher sie kommt.\nHören die Liste, sagen „langweilig“ oder „ich weiß nicht, was passiert ist“.\nHören die zweite Art still und reißen die Augen auf.\nFragen: „War der Schuh weg?“, „Wer war noch da?“\nWiederholen: „Ein Ding, ein Augenblick.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Muschel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Muschel und 1 Tuch"
+     }
+    ],
+    "kommentar": "Zwei Fassungen derselben Erinnerung zeigen den Unterschied zwischen Aufzählen und Erzählen ohne jede Regel. Die Nachfragen der Kinder beweisen, dass der Augenblick neugierig macht.",
+    "kommentarAp": "Die Lehrkraft macht zuerst den Anfang und freut sich über Fragen. So ist klar: Wer erzählt, bekommt Interesse und keine Note."
+   },
+   {
+    "phase": "Ein Ding wählen",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Dinge aus der Kiste auf vier Tabletts in den Kreis und zeigt: Pflaster, Fahrkarte, Stein, Knopf, Feder, Schlüssel.\n„Wählt euer Ding. Mitgebrachtes geht vor. Wer keins hat, nimmt eins vom Tablett.“\nSchickt alle vier Sechsergruppen gleichzeitig, jede zu ihrem Tablett.\nLässt jedes Kind dem Nachbarkind nur das Ding zeigen und eines sagen: „Mein Ding ist …“",
+    "kinder": "Schauen auf ihr Tablett und wählen ein Ding.\nHalten ihr Ding in der Hand und befühlen es.\nSagen dem Nachbarkind: „Mein Ding ist ein Knopf.“\nÜberlegen still, ob ihnen dazu ein Augenblick einfällt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Dingekiste mit mindestens 40 Dingen, auf 4 Tabletts verteilt, mitgebrachte Dinge der Kinder"
+     }
+    ],
+    "kommentar": "Ein Ding in der Hand weckt Erinnerungen und gibt Kindern, denen das Wochenende nichts hergibt, einen Anker. Erfundenes ist gleichwertig.",
+    "kommentarAp": "Niemand muss Privates zeigen. Die Kiste stellt alle gleich, auch wer nichts mitbringen konnte.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nehmen ein Ding aus der Kiste, nennen es und zeigen, was man damit tun kann."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennen das Ding und sagen leise in einem Satz, wobei es dabei war oder sein könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Den Augenblick malen",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt an der Tafel die Muschel: „Ich male nicht den ganzen Tag. Nur den Augenblick: Welle, Schuh, ich.“ Zeichnet drei Striche.\nTeilt A4-Blätter mit einem großen Rahmen aus. „Nur der Augenblick mit dem Ding.“\nGeht herum und fragt leise: „Was passiert genau jetzt auf deinem Bild?“\nErinnert nach 8 Minuten: „Ding dazumalen, wenn es noch fehlt.“",
+    "kinder": "Schauen, wie aus Strichen ein Bild des Augenblicks wird.\nMalen nur diesen Augenblick, mit dem Ding in der Mitte.\nAntworten: „Ich rutsche gerade auf dem Eis aus.“\nErgänzen Ding, Gesicht oder Ort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 A4-Blätter mit Rahmen, Buntstifte"
+     }
+    ],
+    "kommentar": "Das Bild legt den Augenblick fest, bevor gesprochen wird. So hat jedes Kind einen Anker und muss beim Erzählen nicht gleichzeitig erfinden.",
+    "kommentarAp": "Malen ist ruhig und ohne Schreiben. Kinder, die noch wenig Deutsch sprechen, bereiten hier ihr Erzählen vor.",
+    "auftrag": [
+     "12 Minuten",
+     "Male nur den Augenblick mit deinem Ding.",
+     "Allein",
+     "Die Muschel an der Tafel, Lehrkraft fragt nach",
+     "Fertig, wenn das Ding und du im Bild zu sehen sind.",
+     "Du zeigst auf das Ding im Bild und sagst, was gerade passiert.",
+     "Blatt mit dem Bild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen sich und das Ding groß. Weiteres ist freiwillig."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malen dazu das Gesicht mit Gefühl und eine zweite Person oder den Ort."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Standbild",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause",
+     "Standbild"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Stellt euch hin wie in eurem Augenblick. Auf mein Klatschen friert ihr ein.“\nKlatscht, geht durch den Raum und rät: „Du rutschst? Du suchst etwas?“\nKlatscht noch einmal: „Jetzt bewegt euch in Zeitlupe weiter.“",
+    "kinder": "Stehen auf und suchen die Haltung.\nFrieren ein, bis die Lehrkraft rät.\nBewegen sich langsam weiter und setzen sich.",
+    "medien": [],
+    "kommentar": "Der Körper macht den Augenblick spürbar und bereitet die Stimme und Gesten beim Erzählen vor. Die Bewegung tut nach dem Malen gut.",
+    "kommentarAp": "Alle bewegen sich gleichzeitig, niemand wird allein betrachtet."
+   },
+   {
+    "phase": "Fragen üben an der Muschel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Heftet die vier Fragekarten an und liest jede mit Zeigen vor.\nSagt: „Ich erzähle noch einmal nur einen Teil. Wer fragen will, zeigt auf eine Karte.“\nErzählt wieder: „Da kam eine Welle.“ Bricht ab. Nimmt drei Fragen an und antwortet kurz.\nZeigt, wie eine Frage höflich klingt: „Wer war dabei?“ Ohne „Das stimmt nicht“.",
+    "kinder": "Sprechen die Fragen mit.\nZeigen auf eine Karte und fragen.\nStellen Fragen wie „Wo war das?“, „Wie war das für dich?“\nMerken: Fragen helfen dem Erzählen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen fragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Fragen zu stellen ist schwerer als zu erzählen. Vor der Gruppenarbeit üben alle mit sichtbaren Karten, damit später niemand stumm dasitzt.",
+    "kommentarAp": "Am Beispiel der Lehrkraft kann niemand etwas falsch machen. Die Karten tragen auch leise Kinder."
+   },
+   {
+    "phase": "Verstehen: Erzählen und fragen zu viert",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erzählen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt Vierergruppen mit je einem Satz Fragekarten. Legt die drei Zeichen hin: erzählen, fragen, zuhören.\nSagt: „Jedes Kind erzählt einmal. Die anderen fragen, jede Frage wird gleich beantwortet. Dann tauschen.“\nGibt alle zweieinhalb Minuten ein Klangzeichen: „Nächstes Kind.“\nHört bei jeder Gruppe kurz zu und lobt eine gute Frage wörtlich: „Gut, du wolltest wissen, wo das war.“",
+    "kinder": "Legen Ding und Bild vor sich.\nErzählen eine Minute von ihrem Augenblick.\nFragen mit einer Karte, zum Beispiel „Wer war dabei?“, und bekommen eine Antwort.\nWechseln beim Klang die Rolle, bis alle vier dran waren.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zeichen am Tisch"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangschale oder Triangel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer, zweieinhalb Minuten je Kind"
+     }
+    ],
+    "kommentar": "Jedes Kind erzählt und fragt in kurzer Zeit. Die Antwort kommt sofort, so merken die Erzählenden, was den Zuhörenden fehlt.",
+    "kommentarAp": "In der kleinen Gruppe wird nicht bewertet. Wer nicht erzählen möchte, zeigt sein Bild und beschreibt das Ding.",
+    "auftrag": [
+     "12 Minuten, etwa zweieinhalb je Kind",
+     "Erzähle deinen Augenblick. Frage die anderen nach ihrem.",
+     "Zu viert",
+     "Fragekarten, Zeichen auf dem Tisch, Bild und Ding",
+     "Fertig, wenn alle vier erzählt haben und jedes Kind eine Frage bekommen hat.",
+     "Jedes Kind nennt am Ende eine Frage, die ihm gestellt wurde.",
+     "Ding, Bild und Fragekarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erzählen entlang der drei Karten Wer, Wo, Wie war das, auch in kurzen Sätzen oder mit Zeigen am Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beginnen mitten im Augenblick und lassen die anderen erst durch Fragen erfahren, wo es war."
+     }
+    ]
+   },
+   {
+    "phase": "Anschluss: Noch einmal erzählt, als Standbild gespiegelt",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erzählen",
+     "Standbild"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt erzählt ihr noch einmal. Baut die Antwort gleich ein, bevor jemand fragen muss. Das andere Kind stellt danach euren Augenblick als Standbild.“\nMacht es vor: „Ich stand am Meer, mit Mama. Da kam die Welle …“ Ein Kind stellt das Standbild, die Lehrkraft sagt „Genau so“ oder ändert die Haltung.\nSchickt die Kinder mit Ding und Bild los: „Sucht ein Kind aus einer anderen Gruppe.“\nRuft nach 4 Minuten: „Tauschen.“ Wer früh fertig ist, sucht ein weiteres Kind. Hört bei mehreren Paaren mit und fragt: „Was ist heute neu dabei?“",
+    "kinder": "Überlegen kurz, welche Frage sie bekommen haben.\nSuchen ein neues Partnerkind.\nErzählen den Augenblick mit der Antwort eingebaut, zum Beispiel „Mit meinem Opa, am Teich …“\nStellen als Zuhörende den gehörten Augenblick als Standbild. Die Erzählenden sagen „Genau so“ oder zeigen, was anders war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ding und Bild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen tauschen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer, 4 Minuten je Runde"
+     }
+    ],
+    "kommentar": "Zum zweiten Mal vor einem neuen Ohr wird aus der Antwort ein Teil der Erzählung. Das Standbild zeigt den Erzählenden sofort, was beim Zuhören angekommen ist.",
+    "kommentarAp": "Das Partnerkind ist frisch, so lohnt sich das Erzählen. Zu zweit fällt es vielen leichter als vor vielen.",
+    "auftrag": [
+     "12 Minuten, 4 Minuten je Runde",
+     "Erzähle deinen Augenblick noch einmal. Stelle dann den Augenblick des anderen als Standbild.",
+     "Zu zweit mit einem neuen Partner",
+     "Bild, Ding und deine eigene Erinnerung an die Frage",
+     "Fertig, wenn beide erzählt und beide ein Standbild gestellt haben.",
+     "Die Erzählenden sagen „Genau so“ oder zeigen, was anders war.",
+     "Ding und Bild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erzählen am Bild entlang und bauen eine Antwort ein, zum Beispiel wer dabei war."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beginnen mitten im Augenblick, sagen den Ort erst später und bauen zwei Antworten ein."
+     }
+    ]
+   },
+   {
+    "phase": "Erzählstuhl und Wäscheleine",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Stellt einen Stuhl als Erzählstuhl in den Kreis und lädt zwei bis drei Freiwillige ein.\nBittet die anderen: „Merkt euch: Was war der Augenblick?“ Danach stellt ein Kind eine Frage.\nSagt nach jeder Erzählung nur, was neugierig gemacht hat.\nLässt die anderen Kinder ihr Bild zeigen und an die Leine klammern, mit dem Ding in eine Schale darunter.",
+    "kinder": "Erzählen im Erzählstuhl mit Ding in der Hand.\nHören zu und fragen: „Und dann?“\nSagen, welcher Augenblick es war.\nHängen ihr Bild an die Leine und legen das Ding ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stuhl, 6 m Schnur, 24 Klammern, 1 Schale"
+     }
+    ],
+    "kommentar": "Die Freiwilligen zeigen, wie ein Augenblick für viele klingt. Die Wäscheleine gibt jedem Bild einen Platz, auch wenn nicht alle vorn sprechen.",
+    "kommentarAp": "Freiwilligkeit schützt scheue Kinder. Gelobt wird, was neugierig macht, nicht wie gut das Deutsch ist."
+   },
+   {
+    "phase": "Reflexion: Welche Frage hat geholfen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt die Fragekarten: „Welche Frage hat dir beim zweiten Erzählen geholfen?“ Lässt ein Kind auf eine Karte zeigen und sagen, warum.\nFragt: „Was war beim zweiten Mal anders?“\nSagt: „Ein Ding kann ganz viel wissen. Man muss nur den richtigen Augenblick suchen.“\nDaumenprobe: „Ich habe erzählt, was wichtig war.“ Sammelt die Dinge wieder ein und bittet, Mitgebrachtes in die Tasche zu stecken.",
+    "kinder": "Zeigen auf eine Karte: „Wo, weil man das Meer nicht wusste.“\nSagen: „Ich habe zuerst vom Wasser erzählt.“\nZeigen mit dem Daumen.\nStecken ihr Ding ein oder legen es zurück in die Kiste.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Dingekiste"
+     }
+    ],
+    "kommentar": "Die Kinder benennen die Hilfe, die sie erfahren haben. So wissen sie beim nächsten Erzählkreis, womit sie selbst nachfragen können.",
+    "kommentarAp": "Daumen statt Zensur: Jeder darf sich ehrlich einschätzen."
+   }
+  ],
+  "material": "1 Muschel, 1 Tuch\nDingekiste mit mindestens 40 sauberen, stumpfen Dingen (Pflaster original verpackt, alte Fahrkarten, Steine, Knöpfe, Federn, Schlüssel)\n24 A4-Blätter mit großem Rahmen (Vorlage mit dickem Stift selbst ziehen), Buntstifte\nKlangschale oder Triangel, Timer\n1 Erzählstuhl, 6 m Schnur, 24 Klammern, 1 Schale",
+  "notizen": "Plan B\n– Wenige Dinge mitgebracht: Die Kiste reicht allein.\n– Ein Kind findet keinen Augenblick: Ding beschreiben oder gemeinsam einen erfinden.\n– Unruhe: Erzählrunde 1 auf zwei Kinder kürzen, die anderen in der zweiten Runde.\n\nErwartete Ergebnisse\n– Die Erzählung gilt, wenn man einen Augenblick erkennt und eine Frage beantwortet ist. Länge und Fehlerfreiheit zählen nicht.\n\nSchutz und Organisation\n– Belastende Erlebnisse (Unfall, Verlust, Streit) nicht vor der Gruppe vertiefen: freundlich zuhören, Gespräch danach anbieten.\n– Kein Kind muss Privates sagen. Ausgedachtes gilt.\n– Keine wertvollen Dinge annehmen.",
+  "lernvoraussetzungen": "Die Kinder können kurz zuhören, ein Ding benennen und einfache Sätze mündlich bilden. Lesen und Schreiben sind nicht nötig. Manche erzählen ausführlich, andere nur mit Hilfe von Fragen oder mit Zeigen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Satz zu einem Ding sagen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe abwechselnd sprechen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "mit Buntstiften eine Szene malen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erzählen heißt, alles der Reihe nach zu sagen."
+    },
+    {
+     "t": "Nur etwas Besonderes oder Aufregendes ist erzählenswert."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragekarten und Bild als Erzählhilfe für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Schnelle Kinder beginnen mitten im Augenblick",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge wie „Da war …“ und „Dann …“ in der Runde vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Vor der Stunde Kiste und Blätter richten, Eltern um ein kleines Ding bitten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die Eltern bitten, dem Kind ein kleines Ding mitzugeben, das zu einem Erlebnis gehört. Freiwillig, nichts Wertvolles",
+    "tage": 5
+   },
+   {
+    "t": "Dingekiste mit mindestens 40 sauberen Dingen zusammenstellen",
+    "tage": 2
+   },
+   {
+    "t": "Einen großen Rahmen auf ein A4-Blatt zeichnen und 26-mal kopieren, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Wäscheleine spannen und Erzählstuhl stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die Muschel (zweimal erzählen)",
+    "art": "text",
+    "text": "Die Muschel: erste Art\n„Wir waren am Meer. Dann haben wir gegessen. Dann bin ich gelaufen. Dann habe ich eine Muschel gefunden. Dann sind wir heimgefahren. Dann habe ich geschlafen.“\n\nPause. Fragen: „Wie war das zum Zuhören?“\n\nDie Muschel: zweite Art\n„Ich stand ganz vorn im nassen Sand. Da lag die Muschel. Genau da, wo das Wasser hinkommt. Ich habe mich gebückt. Da kam eine Welle, viel größer als die anderen. Schwapp! Mein Schuh war weg. Er schwamm davon. Zuerst habe ich geschrien. Dann musste ich lachen. Und die Muschel, die hatte ich trotzdem in der Hand.“\n\nFrage: „Wobei wolltet ihr mehr wissen?“"
+   },
+   {
+    "id": "k2",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wer war dabei?",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Wo war das?",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Wie war das für dich?",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><circle cx='18' cy='32' r='14'/><circle cx='46' cy='32' r='14'/><path d='M12 28h1M23 28h1M40 28h1M51 28h1M11 38q7 6 14 0M39 40q7-6 14 0'/></svg>"
+     },
+     {
+      "v": "Und dann?",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragszeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "malen",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "erzählen",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "fragen",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "tauschen",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Dieses Ding weiß etwas.\n\n(Muschel)   Nur ein Augenblick!\n\nWer?     Wo?     Wie war das?     Und dann?\n(neben jedes Wort eine Fragekarte heften)"
+   },
+   {
+    "id": "k5",
+    "name": "Zeichen für den Gruppentisch",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich erzähle.",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ich frage.",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Ich höre.",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mit der passenden Stimme",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erzählen",
+    "Rollenspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Erzählt nur den spannendsten Satz eures Augenblicks. Macht die Stimme so, wie ihr euch gefühlt habt.“\nMacht es vor: „Schwapp!“ laut, „Mein Schuh …“ leise.\nLässt die Paare raten: „War das fröhlich, erschrocken oder traurig?“",
+   "kinder": "Sprechen den Satz laut, leise, schnell oder langsam.\nRaten das Gefühl des anderen.\nProbieren den Satz ein zweites Mal.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle Paare früh fertig sind. Stimme und Tempo machen aus dem Satz ein Erlebnis für die Zuhörenden. Das Stundenziel steht auch ohne diesen Schritt."
+  },
+  "dida": {
+   "exemplar": "Der Augenblick mit dem Ding steht für jedes Erlebte, das man anderen weitergeben will. Am Ding lässt sich zeigen, dass Erzählen Auswählen ist: Aus einem Tag wird der eine Moment, der für einen selbst wichtig war. Dasselbe gilt später für Geschichten im Unterricht und zu Hause.",
+   "gegenwart": "Die Kinder kommen mit Fundstücken, Pflastern und Fahrkarten in die Schule und wollen davon berichten. Im Morgenkreis wird daraus oft eine Liste. Hier erleben sie, wie aus dem Ding eine Geschichte wird, auf die jemand antworten kann.",
+   "zukunft": "Auf dem Auswählen und Ausgestalten baut das schriftliche Erzählen auf. Das Nachfragen wird zur Rückmeldung in Schreibkonferenzen. Wer früh an die Zuhörenden denkt, kann später Berichte und Vorträge verständlicher aufbauen.",
+   "struktur": "Ein Ding führt zu einer Erinnerung, aus der ein Augenblick ausgewählt wird. Ob er verständlich ist, hängt davon ab, was die Zuhörenden wissen. Ihre Fragen zeigen die Lücken, die Antworten werden Teil der nächsten Erzählung.",
+   "zugang": "Zwei Fassungen derselben Muschelgeschichte machen den Unterschied hörbar und fragwürdig: Warum will man bei der zweiten mehr wissen? Das Ding in der Hand macht die Erinnerung greifbar, das Bild hält sie fest.",
+   "reduktion": "Ausgewählt ist nur ein Augenblick mit wenigen Fragen. Aufbau mit Einleitung, Höhepunkt und Schluss bleibt weg, weil Kinder dafür Hilfe durch Zuhörende brauchen. Die Grenze zwischen Erlebtem und Erfundenem wird nicht geprüft. Fachlich bleibt das richtig, denn auch Erzählen von Erfundenem ist Erzählen.",
+   "methodik": "Gemalt wird vor dem Erzählen, damit niemand im Kreis erst suchen muss. Die Fragen werden am Lehrkraftbeispiel geübt, bevor sie Kinder treffen. Zu viert erzählen alle in kurzer Zeit, statt nacheinander im großen Kreis zu warten, und der neue Partner gibt der zweiten Fassung einen Sinn.",
+   "diff": "Alle erzählen denselben Augenblick zweimal. Basis: drei Fragekarten und das Bild, kurze Sätze oder Zeigen, eine Antwort einbauen. Erweitert: Beginn mitten im Augenblick, Ort erst nach den Fragen, zwei Antworten. Entschieden wird in der ersten Runde: Wer ohne Hilfe nicht anfängt, bekommt die Karte Wer als Start.",
+   "schwierig": "Ein Kind zählt den ganzen Tag auf: nach dem Ding fragen, „Was ist dabei passiert?“. Zuhörende schweigen: eine Karte in die Hand geben und vorsprechen. Ein Kind will nur das Ding zeigen: beschreiben lassen, das zählt und öffnet oft den Weg zur Geschichte."
+  },
+  "sachanalyse": "Was Erzählen ausmacht\n– Beim Erzählen werden Ereignisse zu zeitlichen und ursächlichen Ketten verbunden, die gemeinsam eine Handlung bilden [[erzfaeh 2]]\n– Man unterscheidet das Erzählen von Selbsterlebtem und das Erzählen von Fantasiegeschichten [[dehn15 17]]\n– Mündliches Erzählen ist in ein Gespräch eingebettet, Zuhörende wirken durch Fragen am Verlauf mit [[ohlh11]]\n– In einer Untersuchung wurden Kinder beim zweiten Versuch selbstständiger, nachdem Erwachsene sie beim Erzählen unterstützt hatten [[ohlh11]]\nErzählwürdigkeit\n– Erzählwürdig ist, was für Erzählende oder Zuhörende bedeutsam ist, ein Höhepunkt ist dafür nicht nötig [[dehn15 14]]\n– Im Montagserzählkreis zählen Kinder oft nur eine Abfolge von Ereignissen auf [[dehn15 14]]\n– Erwachsene können durch Nachfragen zeigen, dass etwas erzählenswert ist, ein „Na und?“ würgt das Weitererzählen ab [[dehn15 14]]\n– Kinder brauchen besonders bei der Orientierung (wer, wo) und beim Ordnen die Nachfragen Erwachsener [[dehn15 15–16]]\nKinder und Erzählen\n– Fantasiegeschichten entwickeln sich deutlich schneller als das Erzählen von Selbsterlebtem [[dehn15 18]]\n– Aufgaben sollen das Eigene schützen und auch eine sachliche Beschreibung zulassen [[dehn15 13]]\n– In der direkten Zweierbeziehung können Kinder ihre Erzählkompetenz am besten entwickeln [[sks 78]]\n– Mitbringsel können Anhaltspunkte für Erinnerungen an Erlebtes sein [[sks 79]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Ding und eigenem Bild verständlich und ohne alles aufzuzählen den einen wichtigen Augenblick erzählen.",
+   "Die Schülerinnen und Schüler können auf einem Blatt mit Rahmen gezielt nur den Augenblick mit dem Ding zeichnen.",
+   "Die Schülerinnen und Schüler können mit einer Fragekarte passend und freundlich eine Frage zum Augenblick eines anderen Kindes stellen.",
+   "Die Schülerinnen und Schüler können bei einem neuen Partner eigenständig die Antwort auf eine Frage in die Erzählung einbauen.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch an einem Beispiel eine Frage, die beim Erzählen geholfen hat, benennen."
+  ]
+ },
+ "blaetter": []
+}

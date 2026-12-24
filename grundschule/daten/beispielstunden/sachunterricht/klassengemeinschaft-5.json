@@ -1,0 +1,629 @@
+{
+ "thema": "sachunterricht/klassengemeinschaft",
+ "titel": "Heute Freund, morgen nicht? Was eine Freundschaft aushält",
+ "kurz": "Die Kinder bauen eine Freundschaftsbrücke, prüfen sie mit Streitfällen und denken im Gespräch nach, ob Streit eine Freundschaft beenden muss.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Freundschaft als Beziehung untersuchen, in der beide zählen, und begründen, was sie aushält",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-22",
+    "t": "Handlungssituationen in ausgewählten Gemeinschaften (Klassengemeinschaft, Schulgemeinschaft, Familie, Verein, …) mit Blick auf demokratische Werte und Normen reflektieren"
+   }
+  },
+  "kinderziel": "Heute überlege ich, was eine Freundschaft stark macht und was ein Streit mit ihr macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Freundschaftsbrücke",
+     "mass": "mit eigenen Worten",
+     "inhalt": "drei Eigenschaften einer Freundschaft",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten als Vorrat",
+     "erw": "mit eigenen Formulierungen und je einem Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu den Streitfällen in der Gruppe",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "die Folgen für die Freundschaft",
+     "op": "einschätzen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Karten zu den Schildern „hält“, „wackelt“ oder „bricht“",
+     "erw": "mit einem zweiten Urteil aus der Sicht des anderen Kindes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis",
+     "mass": "mit Bezug auf einen Beitrag davor",
+     "inhalt": "die eigene Meinung dazu, ob Streit eine Freundschaft beenden muss,",
+     "op": "begründen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich denke, …, weil …“",
+     "erw": "mit einem Gegenbeispiel zu einer Behauptung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Zettel",
+     "mass": "in einem ehrlichen Satz",
+     "inhalt": "einen eigenen Beitrag zu einer guten Freundschaft",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Als Freund kann ich …“",
+     "erw": "mit dem Zusatz, was das für das andere Kind bedeutet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Welcher Satz passt?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt drei Satzkarten in die Mitte: „Ein Freund spielt mit mir.“ „Ein Freund macht, was ich will.“ „Ein Freund hilft, wenn es schwer ist.“\nSagt: „Überlege still: Welcher Satz passt am besten? Stecke deine Klammer an die Karte.“\nFragt: „Wer will erklären, warum? Du musst nichts sagen.“\nFragt nach: „Was wäre, wenn beide nur machen wollen, was ihnen gefällt?“\nStellt die Frage der Stunde: „Was hält eine Freundschaft aus?“",
+    "kinder": "Lesen still, stecken ihre Klammer.\nBegründen etwa: „Helfen ist wichtig, weil man nicht allein ist.“ oder „Wer nur bestimmt, ist kein Freund.“\nÄußern Zweifel: „Beides stimmt irgendwie.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Satzkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Wäscheklammer"
+     }
+    ],
+    "kommentar": "Drei Sätze bieten verschiedene Sichtweisen von Freundschaft an, ohne eine als falsch zu brandmarken. Die Klammer lässt jedes Kind Stellung nehmen, ohne sprechen zu müssen."
+   },
+   {
+    "phase": "Die Brücke bauen: drei Pfeiler",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe das Blatt mit der Brücke und vier Streifen.\nSagt: „Jedes Kind schreibt auf seinen Streifen: Ein Freund … Dann wählt ihr drei Pfeiler, ohne die eure Brücke einstürzt. In jeden Kasten kommen nur ein oder zwei Wörter.“\nFragt beim Rundgang: „Warum gerade dieser Pfeiler? Was würde ohne ihn passieren?“",
+    "kinder": "Schreiben je einen Satz, zum Beispiel „Ein Freund hört zu.“\nEinigen sich auf drei Pfeiler und schreiben je ein Stichwort in die Kästen, etwa „zuhören“.\nBegründen: „Ohne Ehrlichkeit kann man nichts glauben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten als Hilfe"
+     },
+     {
+      "typ": "frei",
+      "name": "Papierstreifen, Stifte"
+     }
+    ],
+    "kommentar": "Die Einigung auf nur drei Pfeiler zwingt zum Begründen und Abwägen. Jedes Kind hat zuvor eine eigene Idee aufgeschrieben.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibe einen Satz und wählt gemeinsam drei Pfeiler.",
+     "In der Vierergruppe, erst allein",
+     "Wortkarten am Tisch",
+     "Fertig, wenn drei Pfeiler beschriftet sind.",
+     "Sagt laut, warum jeder Pfeiler wichtig ist",
+     "Seite 1 der Brücke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht sich aus den Wortkarten einen Pfeiler aus und sagt, warum er zählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt einen eigenen Satz ohne Karten und nennt ein Beispiel aus einer erfundenen Situation."
+     }
+    ]
+   },
+   {
+    "phase": "Belastungsprobe: Hält die Brücke?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Jetzt kommt Gewicht auf die Brücke. Jule und Nuri sind erfunden.“\nVerteilt sechs Belastungskarten, die Gruppe zieht drei.\nFragt beim Rundgang: „Hält die Brücke, wackelt sie oder bricht sie? Was würde helfen?“\nBei Karte 2: „Schlimme Geheimnisse, die Angst machen, darf man immer einem Großen sagen.“\nLässt zwei Gruppen denselben Fall vergleichen.",
+    "kinder": "Lesen eine Karte reihum, entscheiden und tragen „hält“, „wackelt“ oder „bricht“ ein.\nSchreiben, was hilft: „Nuri sagen, was weh getan hat.“\nStellen fest: „Die anderen haben anders entschieden.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Belastungskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Schilder: hält, wackelt, bricht"
+     }
+    ],
+    "kommentar": "Verschiedene Urteile zur selben Karte sind erwünscht. Sie zeigen, dass es darauf ankommt, wie beide Seiten die Sache erleben.",
+    "auftrag": [
+     "12 Minuten",
+     "Zieht drei Karten und prüft eure Brücke.",
+     "In der Gruppe, reihum vorlesen",
+     "Fragen: Wie fühlt sich Jule? Wie fühlt sich Nuri?",
+     "Fertig, wenn drei Zeilen ausgefüllt sind.",
+     "Vergleich mit einer Gruppe mit gleicher Karte",
+     "Seite 1, untere Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt jede gezogene Karte erst zu einem der Schilder „hält“, „wackelt“ oder „bricht“ und begründet eine davon mündlich. Danach wird eingetragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt für eine Karte, warum Jule und Nuri sie verschieden sehen könnten, und erfindet eine vierte Belastung."
+     }
+    ]
+   },
+   {
+    "phase": "Gesprächskreis: Streit und Freundschaft",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt den Redestein in die Mitte und die Satzanfänge hin.\nFragt: „Kann man befreundet sein und streiten?“\nWenn es stockt: „Bei welcher Karte hat eure Brücke nur gewackelt?“\nFragt dann: „Kann man jemanden zum Freund machen, der nicht will?“\nFasst zwei Meinungen zusammen, ohne zu entscheiden.",
+    "kinder": "Sprechen mit dem Redestein, beziehen sich aufeinander: „Ich sehe das wie Ali, weil …“\nSagen etwa: „Streit geht vorbei, wenn man redet.“ oder „Zustimmen muss man schon selbst.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "frei",
+      "name": "Redestein"
+     }
+    ],
+    "kommentar": "Das Gespräch löst das Urteil vom Einzelfall und führt zu allgemeinen Fragen. Die Lehrkraft hält sich mit eigenen Urteilen zurück."
+   },
+   {
+    "phase": "Reflexion: Als Freund kann ich …",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Gibt jedem Kind einen Zettel: „Schreibe für dich: Als Freund kann ich … Keine Namen.“\nSagt: „Den Zettel darfst du behalten. Wer mag, liest vor.“\nZeigt die drei Sätze vom Anfang: „Würdest du deine Klammer jetzt woanders hinstecken?“\nDaumenprobe: „Ein Streit muss eine Freundschaft nicht beenden.“",
+    "kinder": "Schreiben leise: „Als Freund kann ich zuhören.“\nZeigen mit dem Daumen und dürfen ihre Klammer versetzen.\nManche sagen: „Ich habe mich umentschieden, weil …“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Satzkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     }
+    ],
+    "kommentar": "Der Zettel bleibt privat und bindet den Gedanken an das eigene Handeln. Der Rückgriff auf die erste Wahl macht einen Lernweg sichtbar."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Blatt „Unsere Freundschaftsbrücke“, 4 Papierstreifen, 1 Satz Wortkarten, 6 Belastungskarten im Umschlag, 3 Schilder „hält“, „wackelt“, „bricht“\nJe Kind: 1 Wäscheklammer, 1 Zettel, Stift\nDrei große Satzkarten, Redestein, Satzanfänge",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Belastungskarten je Gruppe, Gesprächskreis auf eine Frage kürzen.\n– Gruppe einigt sich nicht: je zwei Pfeiler wählen und den dritten auslosen.\nErwartete Ergebnisse\n– Pfeiler wie zuhören, helfen, ehrlich sein, Zeit haben, ein Nein annehmen.\n– Urteile zu den Karten dürfen verschieden sein, wenn sie begründet sind.\nSensibel\n– Niemand nennt wirkliche Freunde oder Streit aus der Klasse. Bei Geheimnissen, die Angst machen: Ansprechperson nennen, Schutzkonzept beachten.\n– Kinder ohne feste Freundschaft im Blick behalten, Gruppen vorab selbst einteilen.",
+  "sachanalyse": "Was Kinder unter Freundschaft verstehen\n– Das Verständnis hängt davon ab, wie gut Kinder eigene und fremde Sicht auseinanderhalten und aufeinander beziehen [[valtin20]]\n– Auf der einfachsten Stufe nach Selman ist Freund, wer gerade mitspielt, auf Stufe 1, wer sich den eigenen Wünschen fügt [[valtin20]]\n– Auf Stufe 2 zählen beide Seiten, die Freundschaft ist aber eine Gut-Wetter-Beziehung [[valtin20]]\n– Erst Stufe 3 ist eine stabile Beziehung mit Vertrauen und Verlässlichkeit, die auch Stürme übersteht [[valtin20]]\nWas Achtjährige schon wissen\n– In Valtins Befragung erwarteten Achtjährige, dass Freunde einander in Notlagen helfen [[valtin20]]\n– Sie wussten, dass jemand nicht von selbst zum Freund wird, sondern zustimmen muss [[valtin20]]\n– Freundschaften geben Anerkennung, bringen aber auch Kritik und Zurückweisung [[valtin20]]\nWarum es Kinder bewegt\n– In einer Befragung gehörte zum Glück der Kinder auch Integration, also dazuzugehören [[biethand18 273]]\n– Traurig sind sie zum Beispiel bei Streit mit anderen Kindern oder wenn sie allein sind [[biethand18 277]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Fälle lesen, in der Gruppe nacheinander sprechen und Sätze mit „weil“ bilden. Gesprächsregeln mit einem Redezeichen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich kurz in eine erfundene Person hineindenken",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Eigenschaften wie ehrlich und hilfsbereit verstehen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Freund ist, wer tut, was ich will.",
+     "b": [
+      "valtin20"
+     ]
+    },
+    {
+     "t": "Nach einem Streit ist die Freundschaft vorbei.",
+     "b": [
+      "valtin20"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten und Satzanfänge für Kinder, die Wörter suchen",
+     "art": "diff"
+    },
+    {
+     "t": "Perspektivenwechsel und eigene Belastungskarte für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Pfeiler, belasten, zustimmen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vorab selbst einteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blätter, Satzkarten, Schilder und Belastungskarten drucken und schneiden, Umschläge packen",
+    "tage": 2
+   },
+   {
+    "t": "Gruppen so einteilen, dass kein Kind allein bleibt",
+    "tage": 1
+   },
+   {
+    "t": "Redestein, Klammern und Zettel bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Satzkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ein Freund spielt mit mir.",
+      "r": ""
+     },
+     {
+      "v": "Ein Freund macht, was ich will.",
+      "r": ""
+     },
+     {
+      "v": "Ein Freund hilft, wenn es schwer ist.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "zuhören",
+      "r": ""
+     },
+     {
+      "v": "helfen",
+      "r": ""
+     },
+     {
+      "v": "ehrlich sein",
+      "r": ""
+     },
+     {
+      "v": "Zeit haben",
+      "r": ""
+     },
+     {
+      "v": "zusammen lachen",
+      "r": ""
+     },
+     {
+      "v": "ein Nein annehmen",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Belastungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1: Jule will heute lieber mit jemand anderem spielen. Nuri steht allein da.",
+      "r": ""
+     },
+     {
+      "v": "2: Nuri hat ein Geheimnis von Jule weitererzählt.",
+      "r": ""
+     },
+     {
+      "v": "3: Jule zieht in eine andere Stadt.",
+      "r": ""
+     },
+     {
+      "v": "4: Jule und Nuri streiten, wer den Ball zuerst bekommt.",
+      "r": ""
+     },
+     {
+      "v": "5: Nuri will, dass Jule nicht mehr mit Pia spielt.",
+      "r": ""
+     },
+     {
+      "v": "6: Jule hilft Nuri nicht, weil sie selbst traurig ist.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich denke, …, weil …",
+      "r": ""
+     },
+     {
+      "v": "Ich sehe das wie …, weil …",
+      "r": ""
+     },
+     {
+      "v": "Ich sehe das anders, weil …",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Schilder: hält, wackelt, bricht",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "hält",
+      "r": ""
+     },
+     {
+      "v": "wackelt",
+      "r": ""
+     },
+     {
+      "v": "bricht",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Sichtweisen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar die Karte 1: „Einer ist Jule, einer Nuri. Jeder sagt, wie es sich für ihn anfühlt. Dann sucht ihr gemeinsam eine Lösung.“\nFragt zwei Paare: „Was hat sich beim Zuhören verändert?“",
+   "kinder": "Spielen: „Ich wollte mit dir spielen.“ „Ich wollte mal etwas anderes.“\nSagen: „Morgen spielen wir wieder zusammen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Belastungskarte 1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Belastungsprobe schnell geht. Das Spielen beider Rollen hilft, die Sicht des anderen mitzudenken."
+  },
+  "dida": {
+   "exemplar": "Die Brücke mit Pfeilern und Belastungen steht für jede Beziehung, die Vertrauen braucht. An einem kleinen Streit lässt sich lernen, dass Nähe Schwierigkeiten aushalten kann und Grenzen hat.",
+   "gegenwart": "Die Kinder erleben täglich, dass jemand heute mit anderen spielt, ein Geheimnis weitergibt oder beim Teilen streitet. Viele fragen sich dann, ob die Freundschaft noch gilt.",
+   "zukunft": "Aus dem Nachdenken über beide Seiten wachsen Konfliktlösen, Klassenrat und Kompromisse. In höheren Klassen tritt die Frage nach Vertrauen und Selbstständigkeit hinzu.",
+   "struktur": "Freundschaft hängt an beiden Seiten: an Zustimmung, Hilfe und Verlässlichkeit. Belastungen wirken darauf, wie beide etwas erleben, und Gespräche können reparieren. Ein Streit allein entscheidet noch nicht.",
+   "zugang": "Die Brücke macht das Unsichtbare anfassbar: Pfeiler tragen, Gewicht drückt, Reparatur stützt. Die erfundenen Kinder Jule und Nuri lassen Gefühle zu, ohne dass jemand von sich erzählen muss.",
+   "reduktion": "Ausgewählt sind drei Pfeiler und wenige Streitfälle. Die Stufen des Freundschaftsverständnisses bleiben Hintergrund der Lehrkraft. Das Brückenbild vereinfacht, denn Freundschaften sind nicht nur stabil oder kaputt, deshalb darf sie auch wackeln.",
+   "methodik": "Die Wahl mit der Klammer zeigt das Vorverständnis. Erst danach bauen die Gruppen, damit die eigenen Ideen nicht von der Lehrkraft kommen. Das Gespräch folgt auf die Fälle, weil die Kinder dann Beispiele haben, auf die sie sich berufen können.",
+   "diff": "Alle bauen, prüfen und sprechen. Basis nutzt Wortkarten, legt die Belastungskarten erst zu den Schildern „hält“, „wackelt“ oder „bricht“ und antwortet mit Satzanfang. Erweitert nimmt die Sicht des anderen ein und erfindet Belastungen. Wer in der Gruppe schweigt, liest die nächste Karte vor.",
+   "schwierig": "Kinder nennen wirkliche Namen: freundlich an Jule und Nuri erinnern. Die Gruppe sagt sofort „bricht“: fragen, was Jule und Nuri noch sagen könnten. Ein Kind sagt „Ich habe keine Freunde“: nicht vor der Klasse vertiefen, später allein zuhören.",
+   "bildung": "Die Kinder erfahren, dass Freundschaft etwas ist, das man gestalten kann und bei dem das Gegenüber mitentscheidet. Sie erleben, dass andere über dieselbe Sache anders denken dürfen.",
+   "lernaufgabe": "„Welche drei Pfeiler braucht eine Brücke, damit sie diese Belastung aushält?“ Die Aufgabe verlangt eine Auswahl und ein Urteil, für das es keine fertige Lösung gibt, und führt so zum Gespräch.",
+   "momente": "Beim Wählen der Pfeiler: Begründet das Kind, was ohne den Pfeiler fehlt? Bei den Fällen: Nennt es beide Seiten? Im Gespräch: Bezieht es sich auf einen Vorredner? Beim Zettel: Nennt es etwas, was es selbst tun kann?"
+  },
+  "ziele": [
+   "Der Schüler kann auf der Freundschaftsbrücke mit eigenen Worten drei Eigenschaften einer Freundschaft benennen.",
+   "Der Schüler kann zu den Streitfällen in der Gruppe mit einem „weil“-Satz die Folgen für die Freundschaft einschätzen.",
+   "Der Schüler kann im Gesprächskreis mit Bezug auf einen Beitrag davor die eigene Meinung dazu, ob Streit eine Freundschaft beenden muss, begründen.",
+   "Der Schüler kann am eigenen Zettel in einem ehrlichen Satz einen eigenen Beitrag zu einer guten Freundschaft aufschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "3",
+   "name": "Unsere Freundschaftsbrücke",
+   "kurz": "Drei Pfeiler beschriften und Belastungen prüfen.",
+   "s": {
+    "titel": "Unsere Freundschaftsbrücke",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibt drei Pfeiler in die Brücke.",
+     "loesung": "Zum Beispiel: zuhören, helfen, ehrlich sein.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 142' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40H316M4 56H316'/><path d='M4 40Q22 34 30 40M290 40Q300 34 316 40'/><path d='M30 40V56'/><path d='M60 40V56'/><path d='M90 40V56'/><path d='M120 40V56'/><path d='M150 40V56'/><path d='M180 40V56'/><path d='M210 40V56'/><path d='M240 40V56'/><path d='M270 40V56'/><rect x='30' y='56' width='62' height='74' rx='3' fill='white'/><rect x='129' y='56' width='62' height='74' rx='3' fill='white'/><rect x='228' y='56' width='62' height='74' rx='3' fill='white'/><text x='61' y='70' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Pfeiler 1</text><text x='160' y='70' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Pfeiler 2</text><text x='259' y='70' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Pfeiler 3</text><path d='M2 136q10-5 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0' stroke-width='1.5'/></svg>",
+     "ratio": 0.444,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 180,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Prüft drei Belastungskarten.",
+     "loesung": "Verschiedene Urteile sind richtig, wenn sie begründet sind.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Was ist passiert?",
+       "hält, wackelt oder bricht?",
+       "Was kann helfen?"
+      ],
+      [
+       "Karte __",
+       "",
+       ""
+      ],
+      [
+       "Karte __",
+       "",
+       ""
+      ],
+      [
+       "Karte __",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 24,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "40,45,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

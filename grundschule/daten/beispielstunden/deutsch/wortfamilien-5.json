@@ -1,0 +1,741 @@
+{
+ "thema": "deutsch/wortfamilien",
+ "titel": "Spruch, Sprache, sprechen: Verwandte, die sich verkleiden",
+ "kurz": "Die Kinder ordnen Wörter mit wechselndem Selbstlaut, beweisen die Verwandtschaft und prüfen Zweifelsfälle an der Herkunft.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wortfamilien mit wechselndem Stammvokal bilden und die Verwandtschaft mit Bedeutung und Herkunft begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Wortfamilien und Wortfelder bilden"
+   }
+  },
+  "grobziel2": "Vermutungen über Sprache verständlich vortragen und im Austausch prüfen",
+  "grobMeta2": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "eigene Gedanken und Meinungen verständlich vortragen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Wörter verwandt sind, obwohl sie anders aussehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich von sprechen, Spruch und Sprache",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Vermutung zur Verwandtschaft",
+     "op": "äußern"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Daumen und ein Stichwort",
+     "erw": "auch mit dem Widerspruch zur Regel vom gleichen Stamm"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Sortieren der Wortkarten",
+     "mass": "begründet",
+     "inhalt": "Wörter mit wechselndem Selbstlaut ihren Familien",
+     "op": "zuordnen"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zwei Familien mit je einem Beweissatz",
+     "erw": "alle vier Familien mit je einem zusätzlichen Wort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Wortpaaren",
+     "mass": "richtig",
+     "inhalt": "Umlaut und alten Selbstlautwechsel",
+     "op": "unterscheiden"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Beispiel Grube, Grübchen",
+     "erw": "mit selbst gefundenen Paaren zu beiden Arten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Herkunftskarten",
+     "mass": "nachvollziehbar",
+     "inhalt": "über die Verwandtschaft von ähnlich klingenden Wörtern",
+     "op": "entscheiden"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "beim Vorstellen nachvollziehen, warum Fahne nicht zu fahren gehört",
+     "erw": "selbst an der Familie fahren prüfen und die Täuschung erklären"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Stammbaum-Plakat",
+     "mass": "abgesprochen und verlässlich",
+     "inhalt": "die eigene Aufgabe in der Gruppe",
+     "op": "erfüllen"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "Wörter aufkleben oder abschreiben",
+     "erw": "Vermutung und Prüfung der Gruppe erklären"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Sind Sprache und Spruch verwandt?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Karten „sprechen“, „der Spruch“, „die Sprache“ nebeneinander.\nSagt: „Sind das Verwandte? Ihr kennt die Regel: gleicher Wortstamm. Zeigt mir den Stamm.“\nBittet: „Sagt eurem Nachbarn, was ihr meint und warum.“\nSammelt und schreibt die Frage an: „Gibt es Verwandte, die sich verkleiden?“",
+    "kinder": "Suchen den Stamm: sprech, spruch, sprach.\nStutzen: „Die sehen nicht gleich aus.“, „Aber es geht immer ums Reden.“\nZeigen mit dem Daumen: verwandt oder nicht.\nBegründen: „Beim Spruch sagt man etwas, das ist Sprechen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Die bisherige Regel vom gleichen Stamm reicht hier nicht. Der Widerspruch zwischen Bedeutung und Aussehen macht die Frage nötig.",
+    "kommentarAp": "Meinungen sind erlaubt und werden nicht sofort bewertet."
+   },
+   {
+    "phase": "Forschungsauftrag 1: Familien finden und beweisen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt jeder Vierergruppe den Umschlag mit 16 Karten aus: „Vier Familien. Zu jedem Paar Verwandten sagt ein Beweissatz, was die Wörter miteinander zu tun haben.“\nMacht vor: „Die Grube gräbt man.“\nFragt beim Rundgang: „Was bleibt gleich? Was wechselt? Woran merkt ihr, dass es zusammengehört?“",
+    "kinder": "Legen vier Haufen und ordnen die Selbstlaute: „Bei graben wird a zu u.“\nSagen Beweissätze: „Beim Schreiten macht man Schritte.“, „Ein Spruch wird gesprochen.“\nStreiten bei „Genuss“ und „ungenießbar“.\nKreisen in Gedanken die gleichen Mitlaute ein: sch, r, t.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "16 Wortkarten"
+     }
+    ],
+    "kommentar": "Sortieren macht die Bedeutung zum Prüfstein. Der Beweissatz verlangt, die Verwandtschaft in Worte zu fassen, statt nur nach Aussehen zu gehen.",
+    "kommentarAp": "In der Gruppe darf man sich irren und umlegen. Jedes Kind legt ein Paar.",
+    "auftrag": [
+     "12 Minuten",
+     "Ordnet die Karten in vier Familien und sagt Beweissätze.",
+     "Zu viert, reihum",
+     "Beweissatz an der Tafel, Wörterbuch",
+     "Fertig, wenn jede Familie einen Beweissatz hat.",
+     "Eine Nachbargruppe hört einen Satz an",
+     "Familien ordnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit den Familien graben und sprechen (acht Karten) und sagt zu je zwei Wörtern einen kurzen Beweissatz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet alle 16 Karten und sucht zu jeder Familie ein weiteres Wort, das noch nicht dabei ist."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Arten von Verkleidung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt „Grube, Grübchen“ und „graben, Grube“ an.\nFragt: „Bei welchem könnt ihr ein neues Wort genauso bauen?“\nSagt: „Erfindet ein Tier: der Knorp. Wie heißt das kleine Tier?“\nErklärt knapp: „Der Umlaut wird heute noch neu gebildet. Den alten Wechsel wie sprechen, Spruch erfindet man nicht mehr.“\nLässt Paare ein Paar in eine Spalte einordnen.",
+    "kinder": "Antworten: „Knörpchen!“\nStellen fest: „Beim kleinen Tier geht das von allein.“\nOrdnen ein: „Sturm, stürmen ist Umlaut.“, „schreiten, Schritt ist alt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das erfundene Wort zeigt, dass der Umlaut noch lebendig ist, der ältere Wechsel nicht. So wird aus der Sortierung ein Begriff davon, warum Verwandte unterschiedlich aussehen.",
+    "kommentarAp": "Ein Fantasietier lockert auf und alle können mitmachen."
+   },
+   {
+    "phase": "Forschungsauftrag 2: Stammbäume und Überraschungsverwandte",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Recherche"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Gibt vier Gruppen je eine der vier Familien als Plakat: das Verb in die Mitte, die Verwandten als Äste, der wechselnde Selbstlaut farbig.\nGibt zwei Gruppen die Familie fahren mit einem Verdacht-Umschlag: „Welche Wörter gehören dazu? Erst vermuten, dann die Herkunftskarten öffnen.“\nSagt: „Jede Gruppe wählt ihren Überraschungsverwandten.“\nHilft beim Aufteilen: Schreiben, Beweissatz, Vorstellen.",
+    "kinder": "Schreiben das Verb in die Mitte, ziehen Äste, schreiben die Verwandten daran und markieren die Selbstlaute farbig.\nDie fahren-Gruppen vermuten: „Fahne gehört sicher dazu!“ und prüfen: „Nein. Aber fertig gehört dazu!“\nWählen einen Überraschungsverwandten und erklären ihn sich.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Familie fahren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Herkunftskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Plakate A3, Filzstifte"
+     }
+    ],
+    "kommentar": "Das Plakat hält fest, was Sortieren und Beweisen ergeben haben. Die Herkunft zeigt, dass Aussehen und Klang täuschen können und dass Geschichte Wörter verändert.",
+    "kommentarAp": "Jedes Kind der Gruppe hat eine Aufgabe. Die Überraschung motiviert zum Vorstellen.",
+    "auftrag": [
+     "13 Minuten",
+     "Macht den Stammbaum eurer Familie mit einem Überraschungsverwandten.",
+     "Vierergruppe mit Rollen",
+     "Herkunftskarten, Lehrkraft",
+     "Fertig, wenn drei Äste beschriftet sind und ein Überraschungsverwandter markiert ist.",
+     "Jedes Gruppenkind kann ihn erklären",
+     "Stammbaum-Plakat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die vier Gruppen mit den Familien aus den 16 Karten: Wörter aufkleben oder abschreiben und zu zwei Ästen einen Beweissatz schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die zwei Gruppen mit der Familie fahren: vermuten, mit den Herkunftskarten prüfen und die Täuschung mit Fahne erklären."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Woran erkennt man Verwandte?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Hängt die Plakate auf. Jede Gruppe nennt in einem Satz ihren Überraschungsverwandten.\nFragt: „Was verrät die Verwandtschaft? Was kann täuschen?“\nSchreibt „genießen, Genuss, Nuss“ an: „Wer gehört zusammen? Schreibt auf euren Zettel und warum.“\nSammelt die Zettel ein.",
+    "kinder": "Stellen vor: „Bei uns ist es fertig, das hieß zur Fahrt bereit.“\nAntworten: „Die Bedeutung, die Mitlaute, die Herkunft. Nur der Klang täuscht.“\nSchreiben: „genießen und Genuss gehören zusammen, die Nuss nicht. Sie ist eine Frucht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Der Nuss-Fall prüft, ob Kinder nun an Bedeutung denken statt an die ersten Buchstaben.",
+    "kommentarAp": "Der Zettel ist eine stille Antwort, auch für leise Kinder."
+   }
+  ],
+  "material": "6 Umschläge mit den 16 Wortkarten (k1)\n2 Umschläge mit den Wortkarten fahren (k2)\n2 Sätze Herkunftskarten (k3), in einem verschlossenen Umschlag\n6 Plakate A3, Filzstifte in zwei Farben, Klebestifte\n24 Zettel, 24 Blätter für die Reserve",
+  "notizen": "Plan B\n– Zeit knapp: Plakat nur mit zwei Ästen, Überraschungsverwandter mündlich.\n– Vier Familien zu viel: Die Basisgruppen arbeiten nur mit graben und sprechen.\n\nErwartete Ergebnisse\n– „Grab“ kann als Verwandter genannt werden: gelten lassen und im Herkunftswörterbuch prüfen, nicht raten.\n– Fahne wird oft zu fahren gelegt. Das ist gewollt und wird mit der Karte geklärt.\n– Zettel: genießen und Genuss gehören zusammen, Nuss klingt nur ähnlich.\n\nOrganisation\n– Umschläge vorbereiten, Herkunftskarten erst nach dem Vermuten ausgeben.",
+  "sachanalyse": "Familien mit wechselndem Selbstlaut\n– Eine Wortfamilie besteht aus verwandten Wörtern verschiedener Wortarten mit gleichem Wortstamm [[gsg 73]]\n– Bei der Ableitung kann der Wortstamm verändert werden, wie bei fliegen, der Flug [[gsg 78]]\n– So gehören sprechen, der Spruch, die Sprache und gesprächig zusammen, ebenso graben, der Gräber, die Grube [[gsg 82]]\n– Weitere Beispiele sind schreiten, der Schritt und genießen, der Genuss, genüsslich [[gsg 82]]\nZwei Arten des Wechsels\n– Der Umlaut hängt vom Vokal der folgenden Silbe ab und wird noch heute gebildet [[grumlaut]]\n– Der ältere Ablaut, wie in springen, sprang, ist heute nicht mehr produktiv [[grablaut]]\n– Auch Formen wie Wurf oder tränken zählen zur Ableitung [[grwbart]]\nHerkunft entscheidet Zweifelsfälle\n– fahren bezeichnete ursprünglich jede Art der Fortbewegung [[dwfahren]]\n– Zur selben Wurzel wie fahren gehören Fähre, Fahrt, Furt und führen [[dwfahren]]\n– fertig ist von Fahrt abgeleitet und hieß ursprünglich „zur Fahrt bereit“ [[dwfertig]]\n– Fahne geht auf eine andere Wurzel mit der Bedeutung Gewebe zurück [[dwfahne]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wortfamilien mit gleichem Stamm und die Umlaute. Sie arbeiten in Gruppen mit Rollen und können einen Satz als Beweis formulieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wortfamilien mit gleichem Stamm bilden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Selbstlaute und Umlaute benennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Verwandte Wörter haben immer denselben Stamm mit denselben Selbstlauten."
+    },
+    {
+     "t": "Wörter, die ähnlich klingen, sind verwandt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Familien statt vier für Kinder, die mehr Zeit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Herkunftsarbeit an der Familie fahren für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzrahmen „… gehört zu …, weil …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge mit den Karten vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten k1 sechsmal, k2 und k3 zweimal drucken, schneiden und in Umschläge packen",
+    "tage": 3
+   },
+   {
+    "t": "Blatt für die Reserve 24-mal kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Ein Herkunftswörterbuch oder das DWDS am Lehrkraftgerät bereithalten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "16 Wortkarten: vier Familien",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "sprechen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Spruch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Sprache",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Gespräch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schreiten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Schritt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Fortschritt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "überschreiten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "genießen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Genuss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "genüsslich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ungenießbar",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "graben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Graben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Grube",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Grübchen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten zur Familie fahren",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "fahren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Fahrt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Fähre",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "führen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Furt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "fertig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Fahne",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Herkunftskarten (erst nach dem Vermuten)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "fahren: Früher hieß das jede Art, sich fortzubewegen: gehen, reiten, schwimmen, fliegen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Furt: eine flache Stelle zum Durchqueren eines Flusses. Sie gehört zu fahren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "fertig: Früher hieß es „zur Fahrt bereit“. Es gehört zu fahren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Fahne: Sie kommt von einem alten Wort für Gewebe und Tuch. Sie gehört nicht zu fahren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "führen und die Fähre gehören zu derselben alten Wurzel wie fahren.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild: Verwandte, die sich verkleiden",
+    "art": "text",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "text": "Verwandte, die sich verkleiden\n\nFamilie: gleiche Herkunft, meist ähnliche Bedeutung.\nDer Selbstlaut darf wechseln.\nMitlaute geben einen Hinweis: sch r t, g r b\n\nZWEI ARTEN DES WECHSELS\nUmlaut (heute noch neu gebildet): a-ä, o-ö, u-ü, au-äu\nGrube, Grübchen · Sturm, stürmen\n\nAlter Wechsel (nicht mehr neu): sprechen, Spruch, Sprache\ngraben, Grube · schreiten, Schritt\n\nBeweis: Ein Satz oder die Herkunft.\nFahne klingt wie fahren, gehört aber nicht dazu."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich von sprechen, Spruch und Sprache mit einem Grund eine Vermutung zur Verwandtschaft äußern.",
+   "Die Schülerinnen und Schüler können beim Sortieren der Wortkarten begründet Wörter mit wechselndem Selbstlaut ihren Familien zuordnen.",
+   "Die Schülerinnen und Schüler können an Wortpaaren richtig Umlaut und alten Selbstlautwechsel unterscheiden.",
+   "Die Schülerinnen und Schüler können mit Herkunftskarten nachvollziehbar über die Verwandtschaft von ähnlich klingenden Wörtern entscheiden.",
+   "Die Schülerinnen und Schüler können beim Stammbaum-Plakat abgesprochen und verlässlich die eigene Aufgabe in der Gruppe erfüllen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blatt „Verwandt trotz anderem Selbstlaut“",
+   "min": 8,
+   "soz": [
+    "ea"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Selbstkontrolle"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Verteilt das Blatt: „Zuerst Aufgabe 1: die Familien sprechen, ziehen, schließen. Dann Aufgabe 3: Hat Lea recht?“\nKlappt nach 5 Minuten die Lösung auf.\nFragt: „Was hat Lea übersehen?“",
+   "kinder": "Ordnen die Wörter und begründen bei Lea: „Der Fluss gehört zu fließen.“\nVergleichen mit der Lösung.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Verwandt trotz anderem Selbstlaut"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Gruppen oder als Einzelsicherung. Die neuen Familien ziehen und schließen zeigen, ob die Kriterien übertragen werden.",
+   "kommentarAp": "In Einzelarbeit kann jedes Kind in Ruhe zeigen, was es verstanden hat."
+  },
+  "dida": {
+   "exemplar": "Die vier Familien und die Familie fahren zeigen, dass Verwandtschaft von Wörtern nicht immer am Aussehen zu erkennen ist. Die Kinder lernen an diesen Beispielen die Mittel, mit denen man auch andere Verdachtsfälle prüft: Bedeutung, Beweissatz und Herkunft.",
+   "gegenwart": "Viertklässler schreiben und lesen Wörter wie Spruch, Schritt oder fertig täglich, ohne an sprechen, schreiten oder fahren zu denken. Beim Rechtschreiben suchen sie Verwandte, etwa für ä und äu.",
+   "zukunft": "In der weiterführenden Schule folgen Wortbildung, starke Verben und Fremdsprachen. Wer weiß, dass sich Wörter über die Zeit verändern, erschließt auch unbekannte Wörter und Herkünfte.",
+   "struktur": "Verwandte Wörter teilen die Herkunft, meist auch eine Bedeutung im Kern und Mitlaute. Der Selbstlaut kann durch Umlaut oder durch den alten Ablaut wechseln. Ähnlicher Klang allein ist kein Beweis, die Herkunft entscheidet.",
+   "zugang": "Die Frage, ob Sprache und Spruch verwandt sind, bringt die bisherige Regel ins Wanken. Das Sortieren mit Karten macht Vermutungen sichtbar, die Herkunftskarten lösen die Zweifel.",
+   "reduktion": "Der Umlaut wird nur mit „a zu ä“ und so weiter beschrieben, Regeln zum Lautumfeld bleiben weg. Ablaut heißt „alter Wechsel“. Vom Wandel der Wörter wird nur erzählt, was die Karten sagen. Dass die Herkunft nicht immer mit der heutigen Bedeutung übereinstimmt, wird als Besonderheit benannt.",
+   "methodik": "Erst Bedeutung, dann Form: So werden die Kinder nicht nur nach Buchstaben sortieren. Zwei Gruppen forschen an der Herkunft, vier an Familien mit sichtbarem Wechsel. Ein Lehrervortrag zur Sprachgeschichte würde das Prüfen verhindern.",
+   "diff": "Alle sortieren, begründen und gestalten ein Plakat. Basis beginnt mit zwei Familien und kurzem Beweissatz. Erweitert prüft mit den Herkunftskarten einen Verdacht. Legt eine Gruppe nur nach Buchstaben, bittet die Lehrkraft um den Beweissatz.",
+   "schwierig": "Kinder wollen Wörter nur wegen gleicher Buchstaben zusammenlegen: Die Lehrkraft fragt nach der Sache hinter dem Wort. Die Gruppe findet keinen Beweissatz: Sie bekommt den Satzrahmen „Beim … macht man …“. Fahne wird zu fahren gelegt: Die Herkunftskarte klärt es, ohne die Vermutung abzuwerten."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Verwandt trotz anderem Selbstlaut",
+   "s": {
+    "titel": "Verwandt trotz anderem Selbstlaut",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "In einer Wortfamilie kann sich der Stamm ändern:\n**fliegen**, der **Flug**, der **Flügel**",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Ordne die Wörter in die Familien:\n**die Sprache, der Zug, das Schloss, der Spruch, der Anzug, der Schlüssel,\ndas Gespräch, der Verschluss, der Aufzug**",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "sprechen",
+       "ziehen",
+       "schließen"
+      ],
+      [
+       "[die Sprache]",
+       "[der Zug]",
+       "[das Schloss]"
+      ],
+      [
+       "[der Spruch]",
+       "[der Anzug]",
+       "[der Schlüssel]"
+      ],
+      [
+       "[das Gespräch]",
+       "[der Aufzug]",
+       "[der Verschluss]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Bilde zu jedem Verb ein verwandtes Nomen, bei dem sich der Stamm ändert. Unterstreiche, was anders ist.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Verb",
+       "Nomen mit Artikel"
+      ],
+      [
+       "werfen",
+       "[der Wurf]"
+      ],
+      [
+       "springen",
+       "[der Sprung]"
+      ],
+      [
+       "beißen",
+       "[der Biss]"
+      ],
+      [
+       "fließen",
+       "[der Fluss]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Lea sagt: „**fliegen, die Fliege, der Flug** und **der Fluss** sind eine Familie, denn alle beginnen mit Fl.“\nHat sie recht? Erkläre, woran man eine Familie erkennt.",
+     "loesung": "Nein. Der Fluss gehört zu fließen. Verwandte Wörter haben etwas mit derselben Sache zu tun, nicht nur gleiche Buchstaben.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:deutsch/wortfamilien#k4"
+  }
+ ]
+}

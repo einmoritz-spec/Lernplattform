@@ -1,0 +1,635 @@
+{
+ "thema": "sachunterricht/saison-region",
+ "titel": "Schiff oder Flugzeug? Zwei Ananas, eine sehr ungleiche Reise",
+ "kurz": "Die Kinder messen Wege am Globus, bauen Papiersäulen für den Klimaabdruck und formulieren eine Einkaufsregel mit Zahlenbeleg.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Kaufentscheidungen bei Obst und Gemüse mit Blick auf Transport und Anbau analysieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-25",
+    "t": "ausgewählte Kaufentscheidungen mit Blick auf ökologische, soziale und ökonomische Voraussetzungen und Folgen analysieren"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, was beim Klima mehr zählt: der Weg oder das Fahrzeug.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Globus und mit den Zahlenkarten",
+     "mass": "genau",
+     "inhalt": "Wege und Klimawerte von Lebensmitteln",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach Länge der Fäden und Streifen",
+     "erw": "mit dem Verhältnis der beiden Ananas"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Papiersäulen",
+     "mass": "mit Zahlen",
+     "inhalt": "den Einfluss von Transportmittel und Anbau",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an einem Beispielpaar",
+     "erw": "an zwei Beispielpaaren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für den Einkauf",
+     "mass": "mit einem Zahlenbeleg",
+     "inhalt": "eine Regel",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfang",
+     "erw": "mit einer Grenze der Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Schluss",
+     "mass": "ehrlich",
+     "inhalt": "eine Grenze der Zahlen",
+     "op": "benennen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Stichworte Wasser und Arbeit",
+     "erw": "mit eigenen Beispielen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was ist schlimmer?",
+    "min": 6,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt zwei Ananas (oder zwei Bilder) nebeneinander, unter eine ein Schild „Schiff“, unter die andere „Flugzeug“. Wartet.\nLegt danach einen Apfel mit dem Schild „aus Neuseeland, mit dem Schiff“ dazu.\nFragt: „Was ist schlimmer für das Klima: der längere Weg oder das schnellere Fahrzeug?“\nLässt jedes Kind A (längerer Weg) oder B (schnelleres Fahrzeug) auf einen Zettel schreiben und heftet die Zettel an die Tafel.",
+    "kinder": "Vermuten zum Beispiel: „Neuseeland ist am weitesten, also am schlimmsten.“\nSchreiben A oder B auf den Zettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Ananas oder Bilder, 1 Apfel, 3 Schilder, 24 kleine Zettel"
+     }
+    ],
+    "kommentar": "Die Zettel halten die erste Vorstellung fest, dass die Entfernung allein zählt. Am Ende können die Kinder selbst prüfen, was davon bleibt."
+   },
+   {
+    "phase": "Wie weit ist das?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält einen Globus. Lässt ein Kind einen Faden von Deutschland nach Neuseeland, ein anderes nach Costa Rica (dort wachsen zum Beispiel Ananas) und eines nach Spanien spannen.\nSagt: „Legt die Fäden nebeneinander. Welcher ist am längsten?“\nNennt die Luftlinie auf den Schildern: Neuseeland etwa 18 000 km, Costa Rica etwa 9 000 km, Südspanien etwa 2 000 km, Region weniger als 100 km. Sagt: „Das ist der kürzeste Weg durch die Luft. Schiffe müssen um Länder herumfahren, ihr Weg ist oft noch länger.“",
+    "kinder": "Spannen die Fäden, ordnen sie nach Länge und ordnen die Schilder zu.\nStellen fest: „Neuseeland ist ungefähr doppelt so weit wie Costa Rica.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Globus, 3 Fäden, 4 Kilometerschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wegschilder"
+     }
+    ],
+    "kommentar": "Am Globus sieht man den kürzesten Weg richtig. Der Faden macht Entfernung vergleichbar, bevor Zahlen zur Klimawirkung ins Spiel kommen."
+   },
+   {
+    "phase": "Säulen aus Papier",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe die Zahlenkarten und Papierrollen: „1 Zentimeter Streifen steht für 100 Gramm Treibhausgase, umgerechnet in CO₂, je Kilogramm.“\nMacht am Apfel aus der Region vor: 300 g sind 3 cm.\nSagt: „Messt, schneidet, klebt die Streifen auf das Plakat. Erst schätzen, dann messen.“\nGeht umher: „Passt dein Streifen auf das Plakat?“",
+    "kinder": "Messen und schneiden Streifen: Apfel aus der Region 3 cm, Apfel aus Neuseeland 8 cm, Erdbeeren aus Spanien 4 cm, Ananas mit dem Schiff 6 cm, Ananas mit dem Flugzeug 151 cm.\nRollen den langen Streifen quer durch den Raum und staunen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zahlenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Rolle Kassenpapier, Lineal oder Maßband, Schere, Kleber, Plakat"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Ananas, eine Reise"
+     }
+    ],
+    "kommentar": "Dass der Flugstreifen nicht aufs Plakat passt, prägt sich ein. Messen verbindet Zahl und Größe, ohne dass die Kinder mit Kommazahlen rechnen müssen.",
+    "auftrag": [
+     "13 Minuten",
+     "Baut zu fünf Lebensmitteln Papiersäulen und legt sie nebeneinander.",
+     "In der Vierergruppe: eine Person liest, eine misst, eine schneidet, eine klebt",
+     "Zahlenkarten, Maßband, Beispielstreifen",
+     "Fertig, wenn fünf Streifen nebeneinander liegen",
+     "Vergleich mit der Nachbargruppe",
+     "Säulen für den Klimaabdruck"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut die vier kurzen und den langen Streifen nach den Zahlenkarten und ordnet sie vom kürzesten zum längsten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Berechnet zusätzlich, wie oft der Schiffsstreifen in den Flugstreifen passt, und schreibt das Ergebnis auf das Blatt."
+     }
+    ]
+   },
+   {
+    "phase": "Stimmt unsere Vermutung?",
+    "min": 6,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt auf die Zettel vom Anfang: „Längerer Weg oder schnelleres Fahrzeug?“\nFragt: „Die Ananas aus Costa Rica reist halb so weit wie der Apfel aus Neuseeland. Warum hat sie mit dem Flugzeug den viel längeren Streifen?“\nSchreibt an: „Womit etwas reist, zählt sehr.“\nLässt dann Aufgabe 3 auf dem Blatt beantworten.",
+    "kinder": "Vergleichen die Streifen mit der Vermutung: „Der weite Weg mit dem Schiff ist nicht so schlimm wie der kurze mit dem Flugzeug.“\nSagen: „Die geflogene Ananas ist etwa 25-mal so hoch wie die verschiffte.“\nSchreiben die Antwort zu Aufgabe 3.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Ananas, eine Reise"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen ihre Vermutung an ihren eigenen Streifen. Sich zu irren wird als Gewinn besprochen."
+   },
+   {
+    "phase": "Gegenbeispiel: Die Tomate",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt zwei Schilder hin: „Tomate aus Deutschland, im beheizten Gewächshaus“ und „Tomate aus Südeuropa, im Freiland“.\nFragt: „Welche hat den längeren Streifen? Vermutet erst.“\nZeigt dann die Streifen mit 29 cm und 4 cm und schreibt 2 900 g und 400 g dazu.\nFragt: „Was war hier wichtiger als der Weg?“",
+    "kinder": "Vermuten zu zweit und zeigen auf ein Schild.\nSehen die Streifen: „Die deutsche Tomate aus der Heizung ist viel schlimmer.“\nSagen: „Auch wie sie wächst, zählt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tomatenschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "2 vorbereitete Streifen: 29 cm und 4 cm"
+     }
+    ],
+    "kommentar": "Das Gegenbeispiel verhindert, dass aus der ersten Regel „aus Deutschland ist immer gut“ wird. Es zeigt den zweiten wichtigen Faktor."
+   },
+   {
+    "phase": "Reflexion: Unsere Einkaufsregel",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt 5 Minuten: „Schreibe eine Einkaufsregel und eine Zahl, die sie stützt.“\nFragt danach: „Was sagen unsere Zahlen nicht?“ (Wasser, Arbeit, Geschmack, Jahr 2019, Durchschnitt).\nSagt: „Ihr müsst nicht perfekt einkaufen. Jeder Schritt zählt.“",
+    "kinder": "Schreiben zum Beispiel: „Kauf keine geflogenen Früchte. Die Flugananas ist etwa 25-mal so klimaschädlich wie die Schiffsananas.“\nLesen zwei oder drei Regeln vor und nennen eine Grenze der Zahlen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Ananas, eine Reise"
+     }
+    ],
+    "kommentar": "Die Regel wird erst gültig mit einem Beleg und einer Grenze. So lernen die Kinder, Zahlen nicht als ganze Wahrheit zu nehmen.",
+    "auftrag": [
+     "8 Minuten",
+     "Formuliert eine Einkaufsregel mit Zahlenbeleg.",
+     "Jedes Kind für sich, dann Austausch in der Klasse",
+     "Satzanfang „Kauf lieber …, weil …“",
+     "Fertig, wenn Regel und Zahl stehen",
+     "Zwei Kinder lesen vor",
+     "Einkaufsregel schreiben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vervollständigt den Satzanfang „Kauf lieber …, weil …“ mit einem Streifen als Beleg."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Regel mit einer Zahl und einem Satz, was die Zahl nicht zeigt."
+     }
+    ]
+   }
+  ],
+  "material": "2 Ananas (oder Bilder), 1 Apfel, 3 Schilder, 24 Zettel\n1 Globus, 3 Fäden\nJe Gruppe (6 Gruppen): 1 Kassenrolle, Maßband oder Lineal, Schere, Kleber, Plakat\n4 vorbereitete Streifen (29, 4, 3 und 34 cm)",
+  "notizen": "Plan B\n– Kein Globus: eine Weltkarte zeigen und die Schilder daneben heften, die Fadenlänge weglassen.\n– Zeit knapp: nur Ananas und Neuseelandapfel bauen.\nErwartete Ergebnisse\n– Streifen 3, 8, 4, 6, 151 cm; Tomaten 29 und 4 cm. Verhältnis der Ananas etwa 25.\n– Regel zum Beispiel: keine geflogene Ware, Saisonobst aus der Nähe, Tomaten aus beheizten Häusern meiden.\nSicherheit und Organisation\n– Scheren liegen nach dem Schneiden auf dem Tisch. Den langen Streifen nicht über Laufwege spannen.\n– Niemand wird nach dem Einkauf der Familie befragt.",
+  "sachanalyse": "Wovon der Klimawert abhängt\n– Ananas per Schiff verursacht 0,6, per Flugzeug 15,1 kg CO₂-Äquivalente je kg [[ifeu20]]\n– Ein Apfel aus der Region im Herbst hat 0,3, ein Apfel aus Neuseeland 0,8 kg je kg [[ifeu20]]\n– Erdbeeren aus Spanien liegen bei 0,4, „Winter-Erdbeeren“ bei 3,4 kg je kg [[ifeu20]]\n– Tomaten aus dem beheizten Gewächshaus in Deutschland liegen bei 2,9, Freilandtomaten aus Südeuropa bei 0,4 kg je kg [[ifeu20]]\n– Die Werte gelten bis zur Supermarktkasse und beziehen sich auf 2019 [[ifeu20]]\nWas Kinder wissen sollten\n– Flugzeuge stoßen besonders viel CO₂ aus [[akl 4]]\n– Bananen und Apfelsinen kommen mit dem Schiff und sind damit klimafreundlicher als geflogene Mangos oder Ananas [[akl 4]]\n– Leicht verderbliche Ware aus fernen Ländern wurde vermutlich geflogen; die Bezeichnung „regional“ ist nicht geschützt [[ubaklern]]\n– Saisonale Produkte aus der Region helfen, Gemüse aus beheizten Gewächshäusern zu vermeiden [[ubaklern]]\nEhrlich bleiben\n– Jeder Kilometer verbraucht Energie und erzeugt Abgase [[akl 4]]\n– Alles auf einmal geht oft nicht, aber jeder kleine Schritt zählt [[akl 2]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Lineal in Zentimetern messen, Zahlen bis 20 000 lesen und Wege am Globus finden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zentimeter messen und Streifen schneiden",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "große Zahlen lesen und vergleichen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung äußern und ändern",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was von weit her kommt, ist immer am schlimmsten."
+    },
+    {
+     "t": "Regional ist immer die bessere Wahl."
+    },
+    {
+     "t": "Gramm Treibhausgase sind das Gewicht der Frucht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Streifen nach Karten und Satzanfang",
+     "art": "diff"
+    },
+    {
+     "t": "Verhältnis berechnen und Grenze nennen",
+     "art": "diff"
+    },
+    {
+     "t": "Wort Treibhausgase mit CO₂ erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Kassenrollen und Scheren vorab richten",
+     "art": "orga"
+    },
+    {
+     "t": "Keine Schuldzuweisung beim Einkauf zu Hause",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Globus und mit den Zahlenkarten genau Wege und Klimawerte von Lebensmitteln vergleichen.",
+   "Der Schüler kann an den Papiersäulen mit Zahlen den Einfluss von Transportmittel und Anbau erklären.",
+   "Der Schüler kann für den Einkauf mit einem Zahlenbeleg eine Regel formulieren.",
+   "Der Schüler kann am Schluss ehrlich eine Grenze der Zahlen benennen."
+  ],
+  "vorher": [
+   {
+    "t": "2 Ananas, 1 Apfel und einen Globus besorgen (Bilder reichen)",
+    "tage": 3
+   },
+   {
+    "t": "Kassenrollen besorgen (je Gruppe eine, mindestens 2 m), Zahlenkarten, Schilder und Blätter drucken",
+    "tage": 2
+   },
+   {
+    "t": "Zwei Streifen zu 29 cm und 4 cm für die Tomate vorbereiten, für die Reserve 3 cm und 34 cm",
+    "tage": 1
+   },
+   {
+    "t": "Zahlen mit der Quelle abgleichen und Schilder an die Tafel legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wegschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Neuseeland: etwa 18 000 km (Apfel)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Costa Rica: etwa 9 000 km (Beispiel Ananas)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Südspanien: etwa 2 000 km (Erdbeere)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Aus der Region: unter 100 km (Apfel)",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zahlenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Apfel aus der Region (Herbst)",
+      "r": "300 g Treibhausgase je kg = 3 cm",
+      "bild": ""
+     },
+     {
+      "v": "Apfel aus Neuseeland (mit dem Schiff)",
+      "r": "800 g Treibhausgase je kg = 8 cm",
+      "bild": ""
+     },
+     {
+      "v": "Erdbeeren aus Spanien",
+      "r": "400 g Treibhausgase je kg = 4 cm",
+      "bild": ""
+     },
+     {
+      "v": "Ananas mit dem Schiff",
+      "r": "600 g Treibhausgase je kg = 6 cm",
+      "bild": ""
+     },
+     {
+      "v": "Ananas mit dem Flugzeug",
+      "r": "15 100 g Treibhausgase je kg = 151 cm",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tomatenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tomate aus Deutschland, aus dem beheizten Gewächshaus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tomate aus Südeuropa, aus dem Freiland",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was ist schlimmer: der Weg oder das Fahrzeug?\n\n1 cm = 100 g Treibhausgase je kg Frucht\nApfel Region 3     Apfel Neuseeland (Schiff) 8\nErdbeeren Spanien 4\nAnanas Schiff 6     Ananas Flugzeug 151\nTomate Gewächshaus 29     Tomate Freiland Südeuropa 4\n\nWomit es reist und wie es wächst, zählt sehr."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Winter-Erdbeeren",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an: Erdbeeren aus der Region, saisonal: 300 g. Erdbeeren im Winter: 3400 g. Fragt: „Wie oft passt der kurze Streifen in den langen? Was würdest du im Januar essen?“",
+   "kinder": "Rechnen: 34 cm durch 3 cm, etwas mehr als 11-mal. Nennen zum Beispiel: „Äpfel aus dem Lager.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Streifen: 3 cm und 34 cm"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Methode auf ein neues Beispiel an und denken an Ersatz. Die Reserve lohnt sich, wenn die Regeln früh fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Ananas, Erdbeeren und Äpfel aus aller Welt liegen das ganze Jahr im Laden. Die Kinder dieser Klasse entscheiden beim Einkauf mit, hören Sätze wie „von weit her ist schlecht“ und wundern sich, wenn Obst sehr unterschiedlich aussieht und schmeckt.",
+   "zukunft": "Der Vergleich mit gleichem Maßstab bereitet das Lesen von Diagrammen und Klimaangaben vor. Die Einsicht, dass mehrere Faktoren zusammenwirken, trägt spätere Gespräche über Energie, Verkehr und Konsum.",
+   "struktur": "Die Klimawirkung eines Lebensmittels hängt von mehreren Dingen ab: vom Anbau, vom Fahrzeug und auch vom Weg. Das Fahrzeug und eine Heizung können viel größer sein als eine lange Strecke. Darum führt kein einzelnes Merkmal wie „regional“ sicher zum Ziel.",
+   "exemplar": "Die beiden Ananas sind ein klares Beispiel dafür, dass gleiche Ware sehr verschiedene Folgen haben kann. Dieselbe Frage lässt sich bei Blumen, Kleidung oder einer Reise stellen: womit, woher, wie hergestellt.",
+   "zugang": "Zwei gleich aussehende Früchte mit verschiedenen Schildern widersprechen dem Augenschein. Der Globus macht Wege vergleichbar, der lange Streifen macht Zahlen körperlich erfahrbar. Die eigene Vermutung am Anfang gibt jedem Kind etwas zu prüfen.",
+   "bildung": "Bildungsinhalt ist, dass Entscheidungen im Alltag Folgen für das Klima haben und dass man sie mit belegten Vergleichen begründen kann. Die Kinder erfahren sich als urteilsfähig, ohne dass ihnen Angst oder Schuld gemacht wird.",
+   "reduktion": "Verglichen wird nur die Klimawirkung je Kilogramm an der Supermarktkasse, im Jahresdurchschnitt. Wasser, Arbeitsbedingungen und Verpackung bleiben bewusst weg und werden nur als Grenze genannt. Die Zahlen sind gerundet, die Wege Luftlinien, deshalb heißt es „ungefähr“.",
+   "lernaufgabe": "„Baut die Säulen und entscheidet: Stimmt eure Vermutung, dass der längere Weg am schlimmsten ist?“ Die Kinder messen, vergleichen und widersprechen sich selbst, wenn die Streifen anders sind als erwartet. Die Einkaufsregel am Ende verlangt, dass sie ihre Meinung mit einer Zahl belegen.",
+   "methodik": "Erst vermuten, dann Wege und erst danach Klimazahlen: So wird sichtbar, dass Weg und Wirkung nicht dasselbe sind. Papierstreifen ersetzen Klötze, weil 151 Klötze je Gruppe kaum zu beschaffen sind und der Streifen den Größenunterschied stärker zeigt. Die Tomate kommt zum Schluss, weil sie die neue Regel noch einmal in Frage stellt.",
+   "diff": "Alle bauen Säulen, vergleichen und schreiben eine Regel. Basis: Streifen nach Karten und eine Regel mit Satzanfang. Erweitert: Verhältnis der beiden Ananas berechnen und eine Grenze der Zahlen nennen. Die Lehrkraft gibt die Rechnung an Gruppen, deren Streifen nach acht Minuten liegen.",
+   "schwierig": "Die Kinder halten Gramm Treibhausgase für das Gewicht der Frucht: an der Karte „je Kilogramm Frucht“ zeigen. Ein Kind will den Apfel aus Neuseeland nie mehr kaufen: an die Zahl 800 gegen 15 100 erinnern. Ein Kind berichtet, dass zu Hause Flugfrüchte gegessen werden: nicht bewerten.",
+   "momente": "Bei der Vermutung: Nennt das Kind nur den Weg? Beim Bauen: Misst es richtig und staunt es über den Unterschied? Bei der Tomate: Fragt es nach dem Anbau? In der Regel: Verwendet es eine Zahl und nennt es eine Grenze?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zwei Ananas, eine Reise",
+   "s": {
+    "titel": "Zwei Ananas, eine Reise",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Treibhausgase (umgerechnet in CO₂) für 1 kg Frucht bis zur Supermarktkasse. Die Zahlen sind von 2019 und Durchschnittswerte. 1 cm Streifen = 100 g.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Trage die Länge der Streifen ein. Kreise den längsten ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lebensmittel",
+       "g CO₂",
+       "Länge in cm"
+      ],
+      [
+       "Apfel aus der Region",
+       "300",
+       "[3]"
+      ],
+      [
+       "Apfel aus Neuseeland (Schiff)",
+       "800",
+       "[8]"
+      ],
+      [
+       "Erdbeeren aus Spanien",
+       "400",
+       "[4]"
+      ],
+      [
+       "Ananas mit dem Schiff",
+       "600",
+       "[6]"
+      ],
+      [
+       "Ananas mit dem Flugzeug",
+       "15 100",
+       "[151]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 30, 40",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Wie oft passt der Schiffsstreifen der Ananas in den Flugstreifen? Rechne.",
+     "loesung": "151 : 6 ist etwa 25. Etwa 25-mal.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Der Apfel aus Neuseeland reist viel weiter als eine Ananas aus Costa Rica. Warum ist sein Streifen trotzdem viel kürzer als der Streifen der Flugananas?",
+     "loesung": "Er kommt mit dem Schiff. Ein Flugzeug stößt viel mehr Treibhausgase aus.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Deine Einkaufsregel mit einer Zahl. Was zeigt die Zahl nicht?",
+     "loesung": "Kauf keine geflogene Ananas: 15 100 g statt 600 g. Die Zahl zeigt nicht den Wasserverbrauch und nicht die Arbeit.",
+     "niveau": 2,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

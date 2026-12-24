@@ -1,0 +1,785 @@
+{
+ "thema": "sachunterricht/milch",
+ "titel": "Bunter Becher, blasser Becher: Was steckt im Kinderjoghurt?",
+ "kurz": "Die Kinder entlarven Lockmittel, bauen Zuckertürme zu Milchbechern und mischen ihren eigenen Joghurt, bei dem sie über den Zucker entscheiden.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Milchprodukte nach ihrem Zuckergehalt vergleichen und als Teil einer gesunden Ernährung beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Lebensmittel nach Kriterien einer gesunden Ernährung beurteilen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie viel Zucker in Milchbechern steckt, und mische meinen eigenen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer echten Verpackung",
+     "mass": "mit Klebepunkten",
+     "inhalt": "mindestens zwei Lockmittel",
+     "op": "benennen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Kleben und Zeigen",
+     "erw": "mit einem Satz, ob das Lockmittel etwas mit dem Inhalt zu tun hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Würfelzucker nach den Becherkarten",
+     "mass": "richtig abgezählt",
+     "inhalt": "die Zuckermenge verschiedener Milchbecher",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen der Türme vom niedrigsten zum höchsten",
+     "erw": "mit der Ersparnis für fünf Schultage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Mischen mit Naturjoghurt und Obst",
+     "mass": "nach eigenem Kosten",
+     "inhalt": "ein eigenes Becherrezept",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit gemalten Zutaten",
+     "erw": "mit zwei Sätzen mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Sortierkarten",
+     "mass": "mit Begründung",
+     "inhalt": "Milch, süße Milch und Süßigkeit",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "bei zwei Karten mit „Da ist viel Zucker drin“",
+     "erw": "mit der Erklärung, warum der Milchsnack keine Milchmahlzeit ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zubereiten und Probieren",
+     "mass": "sauber und rücksichtsvoll",
+     "inhalt": "die Hygiene- und Probierregeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Erinnerung durch das Regelzeichen",
+     "erw": "auch als Vorbild für die eigene Gruppe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Becher",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt auf ein Tuch einen bunten, leeren Kinderjoghurtbecher und einen schlichten Becher Naturjoghurt. Wartet.\nSagt: „Du darfst dir einen aussuchen. Welchen nimmst du? Leg deinen Stein davor.“\nFragt: „Warum gerade den?“ Schreibt die Wörter der Kinder auf Wortstreifen.\nZeigt auf beide Becher: „Von außen sieht man viel. Was man nicht sieht, ist der Zucker.“\nNennt das Ziel: „Heute finden wir heraus, wie viel Zucker in Milchbechern steckt und wie ihr selbst darüber bestimmt.“",
+    "kinder": "Legen ihren Stein vor einen Becher. Jede Wahl ist in Ordnung.\nBegründen zum Beispiel: „Der ist bunt“, „Da ist ein Tier drauf“, „Den kenne ich“, „Naturjoghurt mag ich nicht.“\nVermuten: „Im bunten ist mehr Zucker.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 bunter Kinderjoghurtbecher (leer, gespült, Markenname abgeklebt), 1 Becher Naturjoghurt, 24 Steine, 6 Wortstreifen"
+     }
+    ],
+    "kommentar": "Die eigene Wahl macht neugierig auf das, was man den Bechern nicht ansieht. Sie wird nicht bewertet, denn niemand soll sich für sein Lieblingsessen schämen."
+   },
+   {
+    "phase": "Was lockt uns an?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Präsentation"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe 1 bis 2 gespülte Verpackungen, 8 Klebepunkte und die Lockmittelkarten. Liest die Karten vor.\nSagt: „Klebt auf jedes Lockmittel einen Punkt. Die Karte daneben sagt, was es ist.“\nGeht herum und fragt: „Hat die Figur etwas mit Milch zu tun?“\nJede Gruppe zeigt ein Lockmittel. Sagt zusammenfassend: „Die Verpackung soll gefallen. Über den Zucker sagt sie auf den ersten Blick nichts.“",
+    "kinder": "Suchen auf der Verpackung nach Figur, bunten Farben, lustigem Namen, besonderer Form und Zugabe.\nKleben Punkte, legen die passende Karte dazu.\nZeigen zum Beispiel: „Hier ist ein Drache. Der hat nichts mit Joghurt zu tun.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lockmittelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 bis 2 leere, gespülte Verpackungen und 8 Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Punkte zwingen zum genauen Hinsehen. So wird aus „schön“ ein benennbares Mittel.",
+    "auftrag": [
+     "10 Minuten",
+     "Sucht auf der Verpackung, was euch zum Kaufen locken soll.",
+     "In der Vierergruppe, jedes Kind klebt 2 Punkte",
+     "Lockmittelkarten, Lehrkraft",
+     "Fertig, wenn jede Karte geprüft ist",
+     "Jede Gruppe zeigt ein Lockmittel",
+     "Klebepunkte auf die Lockmittel setzen"
+    ]
+   },
+   {
+    "phase": "Zuckertürme bauen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Galeriegang"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt jeder Gruppe Würfelzucker, einen blauen Papierstreifen und die vier Becherkarten hin.\nSagt: „Schätzt zuerst: Wie viele Würfel stecken im Fruchtjoghurt? Legt so viele neben die Karte. Dann dreht die Karte um, lest die Zahl und baut den Turm.“\nErklärt am ersten Turm: „Ungefähr 2 Würfel Zucker bringt die Milch selbst mit. Die stehen unten auf dem blauen Streifen. Alles darüber hat jemand dazugegeben, als Zucker oder mit Obst.“\nStellt nach den Türmen die neue Frage: „Du mischst halb Fruchtjoghurt und halb Naturjoghurt in einen Becher. Wie hoch wird der Turm?“\nLässt die Gruppen kurz an den Nachbartischen schauen.",
+    "kinder": "Schätzen, legen die geschätzten Würfel hin, drehen die Karte um und vergleichen mit der Zahl auf der Rückseite.\nBauen vier Türme: 2, 6, 5 und 7 Würfel. Stellen die unteren 2 Würfel auf den blauen Streifen.\nStaunen zum Beispiel: „Der Kakao ist am höchsten.“\nHalbieren für halb und halb: 3 Würfel vom Fruchtturm, 1 vom Naturturm, zusammen 4.\nSchauen an einem anderen Tisch und vergleichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Becherkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sparfrage für Schnelle"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Schale mit 30 Würfeln Zucker, 1 blauer Papierstreifen"
+     }
+    ],
+    "kommentar": "Die Türme machen eine Menge sichtbar, die man im Becher nicht sieht. Erst schätzen und dann bauen lässt die Kinder ihre eigene Erwartung prüfen.",
+    "auftrag": [
+     "18 Minuten",
+     "Schätzt und baut für jeden Becher einen Zuckerturm.",
+     "In der Vierergruppe, jedes Kind baut einen Turm",
+     "Becherkarten, blauer Streifen, Würfelzahl zum Abzählen",
+     "Fertig, wenn vier Türme und der Halb-halb-Turm stehen",
+     "Vergleich mit einem Nachbartisch",
+     "Zuckertürme zu vier Bechern und zu halb und halb"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut die vier Türme nach den Zahlen, zählt laut und ordnet sie vom niedrigsten zum höchsten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die Sparfrage: Wie viele Würfel spart man in 5 Schultagen mit halb und halb statt Fruchtjoghurt?"
+     }
+    ]
+   },
+   {
+    "phase": "Hände waschen, Tisch umbauen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Lässt die Türme auf ein Tablett stellen: „Dieser Zucker wird nicht gegessen.“\nSchickt die Gruppen nacheinander zum Händewaschen. Wer wartet, spielt mit: „Zucker“ heißt klein machen, „Obst“ heißt sich strecken.\nWischt mit je einem Kind pro Gruppe den Tisch ab.\nWiederholt die Probierregeln: „Jeder Löffel geht nur in den eigenen Becher. Niemand sagt „Igitt“.“",
+    "kinder": "Räumen die Würfel weg, waschen die Hände und bewegen sich beim Warten.\nHolen Becher, Löffel und Brettchen für die Gruppe.\nNennen eine Probierregel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seife, Papiertücher, 6 Lappen, 1 Tablett für die Zuckertürme"
+     }
+    ],
+    "kommentar": "Die Wege zum Waschbecken sind eingeplant, damit beim Zubereiten niemand hetzt und die Hände wirklich sauber sind."
+   },
+   {
+    "phase": "Unser Becher: selbst gemischt",
+    "min": 27,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Stellt je Gruppe Naturjoghurt, weiches Obst, einen kleinen Becher Fruchtjoghurt, ein Schälchen Zucker und Löffel hin. Sagt: „Schneidet das Obst klein, mischt es in euren Becher und kostet. Erst danach darf wer will ein bisschen süßen.“\nZeigt die Chefkochprobe: mit dem Rührlöffel etwas auf den Probierlöffel geben, der Rührlöffel kommt nie in den Mund. In die gemeinsamen Becher und Schälchen kommen nur die Gruppenlöffel.\nNach dem ersten Kosten: „Jetzt halb und halb: Gib zu einem Löffel Fruchtjoghurt einen Löffel aus deinem Becher. Was schmeckst du?“\nVerteilt das Blatt. Lässt danach gemeinsam abräumen und die Tische abwischen.",
+    "kinder": "Schneiden Banane mit dem Tafelmesser im Krallengriff, die Birnenstücke sind vorbereitet.\nMischen 3 Löffel Naturjoghurt mit Obst im eigenen Becher und kosten.\nEntscheiden selbst, ob sie eine Messerspitze Zucker brauchen, und kosten noch einmal.\nMischen halb und halb und vergleichen: „Mir schmeckt meiner“, „Der gekaufte ist süßer.“\nMalen und schreiben ihr Becherrezept, räumen ab und wischen den Tisch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Becher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Rezept für den Gruppentisch"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 500 g Naturjoghurt, 1 Becher Fruchtjoghurt (150 g), 2 Bananen, 2 weiche Birnen, 1 Schälchen Zucker"
+     }
+    ],
+    "kommentar": "Wer selbst süßt, erlebt, dass er über den Zucker entscheidet. Das Kosten vor dem Zuckern zeigt, ob die Frucht schon genügt.",
+    "auftrag": [
+     "27 Minuten",
+     "Mischt euren Becher, kostet, süßt nur wenig und haltet euer Rezept fest.",
+     "Jedes Kind den eigenen Becher, Zutaten teilt die Gruppe",
+     "Rezeptkarte auf dem Tisch, Chefkochprobe",
+     "Fertig, wenn dein Rezept auf dem Blatt steht",
+     "Zeig dein Blatt deinem Nachbarkind",
+     "Obstjoghurt selbst mischen und Becherrezept"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt ihren Becher und die Würfel in die Tabelle. Den Namen schreiben sie mit Hilfe, Aufgabe 4 erzählen sie dem Nachbarkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt bei Aufgabe 4 zwei Sätze mit „Ich nehme … weil …“."
+     }
+    ]
+   },
+   {
+    "phase": "Milch oder Süßigkeit?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt drei Überschriften aus: „Milch“, „süße Milch: einmal am Tag“, „Süßigkeit“. Liest die Sortierkarten vor.\nSagt: „Legt jede Karte unter eine Überschrift. Bei zwei Karten müsst ihr mir sagen, warum.“\nFragt: „Der Milchsnack wirbt mit viel Milch. Wo liegt er? Wie viele müsstest du essen, um ein großes Glas Milch zu bekommen?“\nLöst auf: „Ungefähr 20 Stück. Darum ist er eine Süßigkeit.“",
+    "kinder": "Sortieren die elf Karten in der Gruppe.\nBegründen: „Im Pudding ist Milch, aber auch viel Zucker.“\nSchätzen beim Milchsnack und staunen über die Auflösung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sortierkarten"
+     }
+    ],
+    "kommentar": "Drei Fächer statt zwei lassen Raum für das, was Milch liefert und trotzdem süß ist. So wird nichts verboten, sondern eingeordnet.",
+    "auftrag": [
+     "12 Minuten",
+     "Sortiert die Karten in drei Gruppen.",
+     "In der Vierergruppe, reihum eine Karte",
+     "Zuckertürme zum Erinnern",
+     "Fertig, wenn alle Karten liegen",
+     "Lösung mit der Lehrkraft vergleichen",
+     "Karten Milch, süße Milch, Süßigkeit"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer bestimmt den Zucker?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Stellt die zwei Becher vom Anfang wieder hin und legt das Rezeptblatt eines Kindes daneben.\nFragt: „Welchen nimmst du jetzt? Oder mischst du selbst? Warum?“\nFragt: „Was hat dich an der Verpackung gelockt?“\nDaumenprobe: „Ich kann selbst bestimmen, wie viel Zucker in meinem Becher ist.“\nSchlussfrage zum Mitnehmen: „Welches Lockmittel findest du beim nächsten Einkauf?“",
+    "kinder": "Wählen neu oder bleiben bei ihrer Wahl und begründen: „Halb und halb, das ist nicht so süß.“\nNennen ein Lockmittel.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die zwei Becher vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Wahl vom Anfang wird mit neuem Wissen wiederholt. Auch beim alten Becher zu bleiben ist erlaubt, wenn das Kind weiß, was darin ist."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 30 Würfelzucker in einer Schale, 1 blauer Papierstreifen, 1 bis 2 Verpackungen, 8 Klebepunkte, 500 g Naturjoghurt, 1 Becher Fruchtjoghurt, 2 Bananen, 2 Birnen, 1 Schälchen Zucker mit eigenem Löffel, 2 Gruppenlöffel (für Naturjoghurt und Fruchtjoghurt)\nJe Kind: 1 Becher, 2 Löffel (Rührlöffel und Probierlöffel), 1 Brettchen, 1 Tafelmesser, Buntstifte\nLehrkraft: 2 Becher für den Einstieg, 24 Steine, Wortstreifen, Lappen, Müllbeutel",
+  "notizen": "Plan B\n– Keine Lebensmittel möglich: Türme und Sortieren wie geplant, statt Mischen ein Becherrezept malen und zu Hause probieren.\n– Zeit knapp: Halb-halb nur als Turm, ohne zweites Kosten.\nErwartete Ergebnisse\n– Türme 2, 6, 5, 7 Würfel; halb und halb 4; Ersparnis 5 mal 2 = 10 Würfel.\n– Milch: Milch, Naturjoghurt, Käse, Kräuterquark. Süße Milch: Kakao, Milchreis, Pudding. Süßigkeit: Eis, Milchsnack, Schokowaffel, Milchschokolade.\nSicherheit und Hygiene\n– Kinder mit Allergie oder Unverträglichkeit haben eigenes Geschirr und den geklärten Ersatz; im Zweifel kosten sie nicht.\n– Keine frische Kiwi, Ananas oder Papaya. Nur Tafelmesser.\n– Turmzucker wird nicht gegessen. Joghurtreste nicht aufheben.",
+  "sachanalyse": "Zucker im Becher\n– Süße Milchprodukte wie Fruchtjoghurt, Pudding, Obstquark und Milchmischgetränke enthalten 9 bis 18 % Zucker [[mfj 29]]\n– Pro Becher oder Glas ergibt das etwa 5 bis 7 Zuckerwürfel [[mfj 29]]\n– In 100 ml Milch stecken von Natur aus rund 4,8 g Milchzucker [[mfj 29]]\n– Auf der Verpackung stehen verschiedene Zuckerarten, etwa Milchzucker, Traubenzucker, Fruchtzucker und Kristallzucker [[mfj 29]]\n– Fertige Fruchtjoghurts enthalten in der Regel wenig Frucht, dafür viel Zucker und Aromen [[mfj 20]]\n– Zucker sparen kann man, indem man fertigen Fruchtjoghurt mit Naturjoghurt mischt oder Milchspeisen mit viel Frucht und wenig Zucker selbst macht [[mfj 28]]\n– Beim Zuckern lotet jedes Kind seine eigene Süßschwelle aus: erst probieren, dann höchstens sparsam süßen [[mfj 29]]\nLocken und einordnen\n– Ein blasser Naturjoghurt neben einem bunten Kinderprodukt zeigt schnell, was das Kinderprodukt anziehend macht [[mfj 32]]\n– Kindermilchsnacks wirken wie Milchmahlzeiten; für 200 ml Milch müsste man je nach Produkt etwa 20 Stück essen [[mfj 29]]\n– Kakao, Milchmischgetränke, Milchreis und Pudding liefern viel Milch, aber auch Zucker: nur eine süße Milchportion am Tag [[mfj 19]]\n– Speiseeis, Schokowaffeln, Milchsnacks und Milchschokolade zählen als Süßigkeiten [[mfj 19]]\nVorsorge\n– Allergien und Unverträglichkeiten werden vorher geklärt, etwa mit einem Elternbrief [[mfj 5]]\n– Vor der Arbeit Hände waschen, sauber arbeiten und Milchprodukte kühlen [[mfj 35]]",
+  "lernvoraussetzungen": "Die Kinder kennen Joghurt und Pudding und zählen sicher bis 20. Halbieren kleiner gerader Zahlen ist mit Material möglich. Sie können kurze Sätze lesen und schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kleine Mengen abzählen und vergleichen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit dem Tafelmesser weiches Obst schneiden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander handeln",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was bunt ist und mit Milch wirbt, ist gesund."
+    },
+    {
+     "t": "Ein Kindermilchsnack ersetzt ein Glas Milch.",
+     "b": [
+      "mfj",
+      "29"
+     ]
+    },
+    {
+     "t": "Joghurt ohne Zucker schmeckt nicht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Türme zählen und ordnen, Zutaten malen, Hilfe beim Namen",
+     "art": "diff"
+    },
+    {
+     "t": "Sparfrage und Begründungssätze für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Zucker, Becher, Würfel, süß, mehr, weniger beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien und Ersatzprodukte vor dem Einkauf klären",
+     "art": "orga"
+    },
+    {
+     "t": "Niemand muss berichten, was es zu Hause gibt",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an einer echten Verpackung mit Klebepunkten mindestens zwei Lockmittel benennen.",
+   "Der Schüler kann mit Würfelzucker nach den Becherkarten richtig abgezählt die Zuckermenge verschiedener Milchbecher vergleichen.",
+   "Der Schüler kann beim Mischen mit Naturjoghurt und Obst nach eigenem Kosten ein eigenes Becherrezept zusammenstellen.",
+   "Der Schüler kann mit den Sortierkarten mit Begründung Milch, süße Milch und Süßigkeit unterscheiden.",
+   "Der Schüler kann beim Zubereiten und Probieren sauber und rücksichtsvoll die Hygiene- und Probierregeln einhalten."
+  ],
+  "vorher": [
+   {
+    "t": "Elternbrief: Milcheiweißallergie, Laktoseintoleranz, andere Allergien (auch Soja, Obst) und Essregeln erfragen; Verpackungen sammeln lassen",
+    "tage": 14
+   },
+   {
+    "t": "Etwa 14 leere Verpackungen von süßen Milchprodukten spülen und trocknen, Markennamen abkleben",
+    "tage": 5
+   },
+   {
+    "t": "Auf den Nährwertangaben der gezeigten Becher nachsehen: Gramm Zucker je Becher geteilt durch 3 gibt die Würfelzahl. Bei anderen Werten die Becherkarten anpassen; die Halb-halb-Zahl neu rechnen",
+    "tage": 3
+   },
+   {
+    "t": "Einkaufen: 6 mal 500 g Naturjoghurt, 6 Becher Fruchtjoghurt, 12 Bananen, 12 weiche Birnen, 2 Päckchen Würfelzucker zu 500 g, wenig Zucker; Ersatz für Kinder mit Allergie nach Elternauskunft",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden (Becherkarten doppelseitig, die Zahl steht auf der Rückseite), blaue Papierstreifen zuschneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Obst waschen, Birnen in Spalten schneiden, Milchprodukte bis zum Mischen kühl stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Becherkarten (Beispielwerte)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Naturjoghurt\nein Becher",
+      "r": "2 Würfel",
+      "bild": ""
+     },
+     {
+      "v": "Fruchtjoghurt\nein Becher",
+      "r": "6 Würfel",
+      "bild": ""
+     },
+     {
+      "v": "Schokopudding\nein Becher",
+      "r": "5 Würfel",
+      "bild": ""
+     },
+     {
+      "v": "Kakaotrunk\nein Fläschchen",
+      "r": "7 Würfel",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Lockmittelkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Figur",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bunte Farben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lustiger Name",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "besondere Form",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zugabe: Sticker oder Spielzeug",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sortierkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Milch",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/milch.webp"
+     },
+     {
+      "v": "Naturjoghurt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Käse",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/kaese.webp"
+     },
+     {
+      "v": "Kräuterquark",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kakao",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Milchreis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schokopudding",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Milchsnack aus dem Kühlregal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schokowaffel mit Milchcreme",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Milchschokolade",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Überschrift:\nMilch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Überschrift:\nsüße Milch: einmal am Tag",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Überschrift:\nSüßigkeit",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sparfrage für Schnelle",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "5 Tage halb und halb: Wie viele Würfel sparst du?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie viel Zucker ist im Becher?\n\nNaturjoghurt      ■■                2\nFruchtjoghurt     ■■■■■■        6\nhalb und halb     ■■■■            4\n\nUnten 2: Milchzucker, von selbst in der Milch.\nIch bestimme mit!"
+   },
+   {
+    "id": "k6",
+    "name": "Rezept für den Gruppentisch",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mein Obstjoghurt\n1. Hände waschen.\n2. 3 Löffel Naturjoghurt in meinen Becher.\n3. Obst schneiden und dazugeben.\n4. Umrühren und kosten.\n5. Wenn nötig: 1 Messerspitze Zucker. Wieder kosten.\n6. Halb und halb: 1 Löffel von meinem und 1 Löffel Fruchtjoghurt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Werbung für den blassen Becher",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Präsentation"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Paar einen Papierstreifen, der um den Naturjoghurt passt: „Macht den blassen Becher so lockend, dass ein Kind ihn nimmt. Aber ihr dürft nichts Falsches versprechen.“\nFragt zu zwei Entwürfen: „Welches Lockmittel habt ihr benutzt? Stimmt, was da steht?“",
+   "kinder": "Malen ein Etikett mit Figur, Namen und Farbe.\nErklären: „Unser Becher heißt Obst-Zauber. Das Obst mischst du selbst hinein.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Papierstreifen (etwa 24 cm mal 7 cm), Buntstifte"
+    }
+   ],
+   "kommentar": "Die Kinder benutzen die Lockmittel nun selbst und merken, dass sie mit dem Inhalt nichts zu tun haben müssen. Die Reserve lohnt sich, wenn die Gruppen früh sortiert haben."
+  },
+  "dida": {
+   "gegenwart": "Die Becher mit Figuren und Sammelbildern stehen in vielen Brotdosen und Kühlschränken und sind beim Einkauf oft auf Augenhöhe der Kinder. Ob es sie zu Hause gibt, entscheiden meist die Erwachsenen. Kinder dieser Klasse dürfen aber oft mitwählen und sagen deutlich, was sie wollen.",
+   "zukunft": "Auf den Zuckertürmen baut später das Lesen der Nährwertangabe auf, auch die Frage nach anderen Namen für Zucker. Der Blick auf Lockmittel kehrt bei Werbung und Konsum in höheren Klassen wieder. Das Mischen halb und halb ist der erste Schritt zum Rechnen mit Anteilen.",
+   "struktur": "Ein Becher besteht aus Milch mit etwas Zucker von Natur aus, aus Obst und oft aus zugesetztem Zucker. Die Verpackung wirbt unabhängig vom Inhalt. Wer selbst mischt, legt das Verhältnis der Teile fest und damit die Süße.",
+   "exemplar": "Der Kinderjoghurt steht für viele Lebensmittel, die bunt und nach Gesundheit aussehen und doch viel Zucker enthalten, etwa Getränke oder Frühstücksflocken. Die Kinder lernen, dass Aussehen und Inhalt zwei Fragen sind.",
+   "zugang": "Die Wahl zwischen zwei Bechern macht die Sache persönlich. Was unsichtbar ist, wird mit Würfelzucker zum Turm, den man anfassen, zählen und vergleichen kann. Das Kosten am Ende prüft die Vermutung, dass ohne viel Zucker nichts schmeckt.",
+   "bildung": "Bildungsinhalt ist, dass man bei Essen mitentscheiden kann, wenn man weiß, was darin steckt und was nur locken soll. Die Kinder erleben ihren eigenen Geschmack als veränderbar und ihr Urteil als etwas, das zählt, ohne dass ein Lebensmittel verboten wird.",
+   "reduktion": "Betrachtet wird nur der Zucker. Fett, Eiweiß und Kalzium bleiben weg, damit eine Vergleichsgröße klar ist. Die Würfelzahlen sind gerundete Beispielwerte für die gezeigten Becher, auch die 2 Würfel aus der Milch selbst, die bei größeren Portionen etwas mehr wären. Dass auch Obst eigene Süße mitbringt, wird gesagt, aber nicht in Würfel umgerechnet, weil das für Klasse 2 zu viel wäre.",
+   "lernaufgabe": "„Mische deinen eigenen Becher so, dass er dir schmeckt und du weißt, wie viel Zucker du dazugegeben hast.“ Die Aufgabe verlangt eine eigene Entscheidung, ein Probieren und ein Festhalten. Die Türme davor liefern den Maßstab, mit dem die Kinder ihre Mischung mit dem gekauften Becher vergleichen.",
+   "methodik": "Zuerst die Verpackung, dann der Inhalt: Die Kinder durchschauen die Locke, bevor sie die Zahlen sehen. Gebaut wird in Gruppen, gemischt jedes Kind für sich, weil Geschmack eine eigene Sache ist. Ein Arbeitsblatt kommt erst nach dem Kosten, damit es eine Erfahrung festhält und nicht ersetzt. Ein Vortrag über gesunde Ernährung würde Kinder mit anderem Essen zu Hause beschämen.",
+   "diff": "Alle schätzen, bauen, mischen und sortieren. Basis: Türme nach Zahlen abzählen und ordnen, Zutaten in den Becher malen, Name mit Hilfe. Erweitert: die Sparfrage für fünf Schultage auf dem Streifen und zwei Sätze mit „weil“. Die Lehrkraft gibt die Sparfrage an Gruppen, deren vier Türme stehen, bevor die Hälfte der Zeit um ist.",
+   "schwierig": "Ein Kind hält den ganzen Zucker im Turm für hineingeschüttet: auf den blauen Streifen zeigen und fragen, was die Milch von selbst mitbringt. Ein Kind sagt „Naturjoghurt ist eklig“: mischen lassen, erst dann urteilen, niemand muss aufessen. Die Würfel wandern in den Mund: die Regel vorher nennen und das Tablett nach der Phase wegstellen.",
+   "momente": "Beim Kleben: Benennt das Kind ein Lockmittel oder nur „schön“? Beim Turmbau: Zählt es und vergleicht es „mehr“ und „weniger“? Beim Mischen: Kostet es vor dem Zuckern und begründet seine Entscheidung? Beim Sortieren: Erklärt es den Pudding mit beidem, Milch und Zucker?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Becher",
+   "s": {
+    "titel": "Mein Becher",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Male deinen Becher. Male hinein, was du genommen hast.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 52,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Male die Zuckerwürfel.",
+     "loesung": "6 und 4 Würfel",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Becher",
+       "Würfel"
+      ],
+      [
+       "Fruchtjoghurt",
+       ""
+      ],
+      [
+       "halb und halb",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 17,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "55, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Gib deinem Becher einen Namen.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zucker dazu? Schreibe oder erzähle, warum.",
+     "loesung": "Zum Beispiel: Nein, das Obst ist süß.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

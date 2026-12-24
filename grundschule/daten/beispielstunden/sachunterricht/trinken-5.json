@@ -1,0 +1,743 @@
+{
+ "thema": "sachunterricht/trinken",
+ "titel": "Wohin verschwindet der Schluck? Die Reise des Wassers durch dich",
+ "kurz": "Die Kinder verfolgen einen Schluck über Darm, Blut und Niere, spielen die Niere mit Plättchen und lösen, warum Ben am heißen Tag kaum musste.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zusammenhänge zwischen Trinken, Schwitzen und Gesundheit am Weg des Wassers durch den Körper erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Zusammenhänge zwischen Lebensstil und Gesundheit erkennen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wohin das Wasser geht, das ich trinke.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Stationskarten",
+     "mass": "in richtiger Reihenfolge",
+     "inhalt": "den Weg des Wassers vom Mund bis zur Blase",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den sechs Stationskarten",
+     "erw": "zusätzlich mit den Wegen über Haut und Lunge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Nierenspiel",
+     "mass": "nach der Spielregel",
+     "inhalt": "die Aufgabe der Niere",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in einer Rolle mit vorgegebener Zahl",
+     "erw": "in der Rolle Niere oder Gehirn mit gesprochener Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Ben",
+     "mass": "mit den Wörtern Schweiß und Niere",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man an heißen Tagen selten muss, obwohl man wie immer trinkt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ben hat viel geschwitzt. Darum …“",
+     "erw": "mit einem begründeten Rat für den nächsten heißen Tag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Kreisgespräch",
+     "mass": "sicher",
+     "inhalt": "mindestens zwei Zeichen für fehlendes Wasser",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Nennen von zwei Zeichen, zur Not mit Blick auf das Tafelbild",
+     "erw": "mit einer Erklärung, was der Körper dabei tut"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Bens Rätsel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest Bens Geschichte vor und gießt dabei langsam ein Glas Wasser ein.\nStellt das Glas in die Mitte und wartet.\nFragt: „Ben hat getrunken wie immer. Warum musste er fast nie zur Toilette? Wo ist das Wasser geblieben?“\nSchreibt die Vermutungen mit Namenskürzel an die Tafel, ohne zu bewerten.\nSagt: „Heute verfolgen wir einen Schluck durch den Körper. Am Ende löst ihr Bens Rätsel.“",
+    "kinder": "Hören zu und schauen auf das Glas.\nVermuten zum Beispiel: „Er hat es ausgeschwitzt“, „Es ist noch im Bauch“, „Es ist im Blut“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Geschichte zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Glas und 1 Krug Wasser"
+     }
+    ],
+    "kommentar": "Ein Rätsel aus dem Alltag erzeugt die Frage, die der Weg und das Spiel später beantworten. Die festgehaltenen Vermutungen geben am Ende den Vergleich."
+   },
+   {
+    "phase": "Der Weg des Schlucks",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar die sechs Stationskarten und das Forscherblatt.\nSagt: „Legt die Karten in die Reihenfolge, die ihr für richtig haltet. Lest dann jede Karte genau.“\nGeht herum und fragt: „Wie kommt das Wasser vom Darm zur Niere?“\nLässt ein Paar seine Reihe laut vorlesen, klärt: Das Wasser fließt nicht durch ein Rohr vom Magen in die Blase. Es muss erst ins Blut.\nSchreibt erst jetzt die richtige Reihe an die Tafel.\nLässt den Weg an der Figur blau einzeichnen und die Stationen beschriften.",
+    "kinder": "Legen die Karten, lesen und tauschen bei Bedarf.\nErklären: „Vom Darm geht es ins Blut, das Blut fließt zur Niere.“\nBeschriften die Figur auf dem Forscherblatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zusatzkarten für Schnelle"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt, Aufgabe 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Legen zwingt zu einer Entscheidung, bevor gelesen wird. Der Umweg über das Blut ist die Stelle, an der viele Vorstellungen umlernen müssen.",
+    "auftrag": [
+     "9 Minuten",
+     "Legt die Stationen in die richtige Reihenfolge und beschriftet die Figur.",
+     "Zu zweit",
+     "Die Sätze auf den Karten",
+     "Fertig, wenn alle Stationen beschriftet sind und der Weg blau ist.",
+     "Vergleich mit der Reihe an der Tafel",
+     "Stationskarten und Forscherblatt Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die sechs Stationskarten und schreibt die Wörter an die Figur. Das Gehirn darf frei bleiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt zusätzlich die Karten Gehirn und Haut und Lunge an die passende Stelle und erklärt einander, auf welchen Wegen Wasser den Körper verlässt."
+     }
+    ]
+   },
+   {
+    "phase": "Wir spielen die Niere",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und gibt jeder die Spielfelder, 40 Plättchen, Rollen- und Rundenkarten.\nErklärt: „Ein Plättchen ist ein Stück Wasser. 20 im Blut: Dann ist alles in Ordnung.“\nMacht Runde 1 mit einer Gruppe in der Mitte vor, dann spielen alle Runde 1 selbst noch einmal und weiter.\nFragt an den Tischen: „Niere, warum legst du jetzt nur ein Plättchen in die Blase?“\nStoppt nach Runde 4: „Was hat die Niere in jeder Runde versucht?“",
+    "kinder": "Legen 20 Plättchen ins Blut und spielen die Runden 1 bis 4.\nZählen, rufen bei weniger als 20 „Durst!“ und tragen die Zahlen ein.\nSagen: „Die Niere will, dass im Blut gleich viel bleibt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rundenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Spielregel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 40 Plättchen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt, Aufgabe 2"
+     }
+    ],
+    "kommentar": "Im Spiel entscheidet ein Kind selbst, was in die Blase kommt, und spürt die Regel: Die Niere gleicht aus. Runde 2 liefert die Daten für Bens Rätsel.",
+    "auftrag": [
+     "14 Minuten",
+     "Spielt die Niere in vier Runden und schreibt jede Runde auf.",
+     "In Vierergruppen mit festen Rollen",
+     "Spielregel auf der Karte, das Vorspiel in der Mitte",
+     "Fertig, wenn vier Zeilen in der Tabelle stehen.",
+     "Alle in der Gruppe vergleichen die Zahlen, dann Vergleich an der Tafel",
+     "Nierenspiel und Forscherblatt Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt die Runden 1 bis 4. Die Rolle Trinken oder Haut und Lunge passt gut, weil nur die Zahl von der Karte zu legen ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Übernimmt Niere oder Gehirn und begründet laut. Danach spielt die Gruppe Runde 5 (Durchfall) und sagt vorher, ob das Gehirn ruft."
+     }
+    ]
+   },
+   {
+    "phase": "Bens Rätsel lösen",
+    "min": 6,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt das Glas wieder hin: „Jetzt seid ihr dran. Warum musste Ben so selten? Schaut auf Runde 2.“\nGibt 2 Minuten zum Schreiben allein, dann 1 Minute Vergleich mit dem Nachbarkind.\nLässt fertige Kinder die Sternaufgabe mit dem Rat an Ben bearbeiten.",
+    "kinder": "Schreiben die Erklärung mit Schweiß und Niere.\nLesen sie dem Nachbarkind vor und ergänzen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt, Aufgaben 3 und 4"
+     }
+    ],
+    "kommentar": "Die Erklärung muss Ursache (Schwitzen) und Reaktion (Niere hält zurück) verknüpfen. Allein vor dem Austausch, damit jedes Kind selbst denkt.",
+    "auftrag": [
+     "4 Minuten",
+     "Erklärt, warum Ben so selten zur Toilette musste.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Tabellenzeile zu Runde 2 und die Wörter Schweiß und Niere",
+     "Fertig, wenn zwei Sätze stehen.",
+     "Vorlesen beim Nachbarkind",
+     "Forscherblatt Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt Aufgabe 3. Hilfe: „Ben hat viel geschwitzt. Darum hat die Niere …“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich Aufgabe 4: Was rät man Ben für den nächsten heißen Tag?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagt dein Körper?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Kreisgespräch",
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Geht die Vermutungen vom Anfang durch: „Welche passt, welche nur halb?“\nLässt zwei Kinder ihre Erklärung zu Ben vorlesen.\nErzählt: „In echt holt die Niere fast alles zurück. Bei einem Erwachsenen entstehen am Tag etwa 170 Liter Vorharn, so viel wie 17 volle Zehnlitereimer. Von 100 Teilen holt die Niere 99 zurück.“\nFragt: „Woran merkt man, dass Wasser fehlt?“ und ergänzt die Warnzeichen am Tafelbild.\nDaumenprobe: „Ich weiß, warum ich an heißen Tagen mehr trinken soll.“",
+    "kinder": "Vergleichen ihre Vermutungen mit dem Gelernten.\nStaunen über die 170 Liter.\nNennen Warnzeichen: Durst, trockener Mund, Kopfweh, müde, selten und dunkler Urin.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt"
+     }
+    ],
+    "kommentar": "Die große Zahl zeigt, wie stark die Niere spart. Die Warnzeichen machen aus dem Modell etwas, das am nächsten heißen Tag nützt. Über eigene Toilettengänge muss niemand sprechen."
+   }
+  ],
+  "material": "Je Paar: 1 Satz Stationskarten, 1 blauer Stift (12 Paare)\nJe Gruppe (6): 4 Spielfeldschilder, 40 Plättchen (zum Beispiel Wendeplättchen), 1 Satz Rollen- und Rundenkarten, 1 Spielregel\nJe Kind: 1 Forscherblatt, Bleistift\nLehrkraft: Glas, Krug mit Wasser, Tafelbild; für die Reserve 6 leere Kärtchen",
+  "notizen": "Plan B\n– Zeit knapp: nur Runde 1 bis 3 spielen, Runde 4 im Gespräch.\n– Zählen stockt: Blut in zwei Zehnerreihen legen lassen.\nErwartete Ergebnisse\n– Blase, Blut, Durst: Runde 1: 4, 20, nein. Runde 2: 1, 20, nein. Runde 3: 1, 16, ja. Runde 4: 2, 20, nein. Runde 5: 1, 18, ja.\nSicherheit\n– Plättchen sind keine Bonbons, nichts in den Mund.\n– Niemand berichtet von eigenen Toilettengängen oder Beschwerden. Wer nachfragt, bekommt ein Einzelgespräch.\n– Getränke dürfen in der Stunde jederzeit geholt werden.",
+  "sachanalyse": "Wasser im Körper\n– Bei Erwachsenen macht Wasser etwa 50 bis 60 % des Körpergewichts aus [[iqdehy]]\n– Der Körper braucht Wasser für fast alle Funktionen, etwa für Körpertemperatur, Verdauung und die Entgiftung durch die Niere [[iqdehy]]\n– Die Flüssigkeit des Blutes, das Blutplasma, besteht zu über 90 % aus Wasser [[iqblut]]\nDer Weg des Wassers\n– Im Dünndarm wird bereits ein großer Teil der Flüssigkeit wieder aufgenommen, im Dickdarm noch mehr Wasser entzogen [[iqdarm]]\n– Bei Durchfall schafft es der Dickdarm nicht mehr, genügend Wasser aus dem Stuhl aufzunehmen [[iqdarm]]\n– Die Nieren regeln den Flüssigkeitshaushalt: Sie halten Wasser zurück oder scheiden vermehrt Wasser mit dem Urin aus [[iqnier]]\n– Am Tag entstehen in den Nieren etwa 170 Liter Primärharn, eine Vorstufe des Urins [[iqharn]]\n– Etwa 99 % dieser Flüssigkeit und viele verwertbare Stoffe nehmen die Nierenzellen wieder auf [[iqharn]]\nDurst und Wassermangel\n– Der Hypothalamus, ein Teil des Zwischenhirns, reguliert zum Beispiel Hunger, Durst und Schlaf [[iqhirn]]\n– Nimmt die Flüssigkeitsmenge insgesamt ab, setzt das Durstgefühl ein und die Niere hält Wasser im Körper [[iqdehy]]\n– Besonders an heißen Tagen oder nach dem Sport kommt es leicht dazu, dass dem Körper Flüssigkeit fehlt [[iqdehy]]\n– Erste Anzeichen sind neben Durst häufig trockener Mund, Konzentrationsstörungen, Kopfschmerzen, seltener Harndrang oder dunklerer Urin [[iqdehy]]\n– Ein leichter Mangel macht sich oft gar nicht bemerkbar [[iqdehy]]\n– Wer zu wenig trinkt, bekommt Kopfweh und kann sich schlecht konzentrieren [[lef 37]]",
+  "lernvoraussetzungen": "Die Kinder kennen Durst, Schwitzen und den Gang zur Toilette aus eigener Erfahrung und können Zahlen bis 30 sicher ergänzen und wegnehmen. Organnamen wie Magen und Darm sind vielen geläufig, die Niere oft weniger.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Plättchen bis 30 dazulegen, wegnehmen und zählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und eine Reihenfolge daraus bilden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Rolle übernehmen und abwarten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Getränk läuft wie durch ein Rohr vom Magen direkt in die Blase."
+    },
+    {
+     "t": "Was man trinkt, kommt genauso viel wieder als Urin heraus."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stationskarten mit einem Satz je Station, Basis ohne Gehirn und Haut",
+     "art": "diff"
+    },
+    {
+     "t": "Rollen nach Anspruch verteilen, Runde 5 für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Niere, Darm, Blase, Vorharn beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen und Karten in Beuteln je Gruppe vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Forscherblatt kopieren (24 Stück)",
+    "tage": 1
+   },
+   {
+    "t": "Stations-, Zusatz-, Rollen-, Runden- und Schilderkarten drucken und schneiden, je Paar und Gruppe in Umschläge sortieren",
+    "tage": 2
+   },
+   {
+    "t": "Je Gruppe 40 Plättchen in einen Beutel zählen",
+    "tage": 1
+   },
+   {
+    "t": "Das Nierenspiel einmal selbst alle fünf Runden durchspielen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Mund: Du nimmst einen Schluck und schluckst ihn hinunter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Magen: Hier sammelt sich der Schluck kurz mit dem Essen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Darm: Hier geht das meiste Wasser durch die Darmwand ins Blut.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blut: Es besteht zum großen Teil aus Wasser und bringt es überallhin.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Niere: Sie prüft das Blut. Überschüssiges Wasser gibt sie ab.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blase: Hier sammelt sich der Urin, bis du zur Toilette gehst.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zusatzkarten für Schnelle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Gehirn: Es meldet Durst, wenn Wasser fehlt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haut und Lunge: Beim Schwitzen und Atmen geht Wasser verloren.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten Nierenspiel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Trinken: Du legst Plättchen aus dem Vorrat ins Blut.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Haut und Lunge: Du nimmst Plättchen aus dem Blut ins Feld Haut und Lunge.",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Niere: Du legst Plättchen aus dem Blut in die Blase.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Gehirn: Du zählst das Blut. Unter 20 rufst du: Durst!",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rundenkarten Nierenspiel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Runde 1, normaler Tag: Trinken 6. Haut und Lunge 2.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Runde 2, Sporttag, heiß: Trinken 6. Haut und Lunge 5.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Runde 3, heiß, kaum getrunken: Trinken 2. Haut und Lunge 5.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Runde 4, du hörst auf den Durst: Trinken 8. Haut und Lunge 2.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Runde 5, Durchfall (neu mit 20): Du trinkst 4, nur 1 kommt ins Blut, 3 gehen verloren. Haut und Lunge 2.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Schilder für die Spielfelder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Blut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blase",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haut und Lunge",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vorrat",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Geschichte zum Vorlesen",
+    "art": "text",
+    "text": "Gestern war Sporttag. Es war richtig heiß.\nBen ist gelaufen, gesprungen und hat geworfen. Sein T-Shirt war nass geschwitzt.\nGetrunken hat er wie immer: zwei Flaschen Wasser.\nAm Abend sagt Ben: „Komisch. Ich musste heute fast nie zur Toilette.“\nWo ist denn das ganze Wasser geblieben?"
+   },
+   {
+    "id": "k7",
+    "name": "Spielregel Nierenspiel",
+    "art": "text",
+    "text": "Start: 20 Plättchen liegen im Feld Blut.\n1. Trinken legt die Zahl von der Rundenkarte aus dem Vorrat ins Blut.\n2. Haut und Lunge legt ihre Zahl aus dem Blut ins Feld Haut und Lunge.\n3. Niere legt alles, was über 20 ist, in die Blase. Mindestens 1 Plättchen muss immer in die Blase, denn Abfallstoffe müssen raus.\n4. Gehirn zählt das Blut. Sind es weniger als 20, ruft es „Durst!“.\nDann schreiben alle auf. Blase und Haut und Lunge kommen zurück in den Vorrat.\nRunde 5 beginnt wieder mit 20 im Blut."
+   },
+   {
+    "id": "k8",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wohin geht der Schluck?\nMund → Magen → Darm → Blut → Niere → Blase\nHaut und Lunge: Wasser geht auch beim Schwitzen und Atmen verloren.\nDie Niere spart, wenn wenig da ist. Das Gehirn meldet Durst.\nWarnzeichen: Durst, trockener Mund, Kopfweh, müde, seltener und dunkler Urin"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eigene Rundenkarte",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jeder Gruppe einen leeren Zettel: „Erfindet eine Runde, bei der am Ende Durst gemeldet wird. Sagt vorher die Zahlen voraus.“\nLässt die Gruppe die Karte mit einer Nachbargruppe tauschen und nachspielen.",
+   "kinder": "Schreiben zum Beispiel: „Wanderung, Flasche vergessen: Trinken 1, Haut und Lunge 6.“\nSpielen die fremde Karte und prüfen die Vorhersage.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 leere Kärtchen"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Regel selbst an und prüfen ihre Vorhersage. Lohnt sich, wenn die Gruppen schnell gespielt haben."
+  },
+  "dida": {
+   "exemplar": "Am Weg eines Schlucks lässt sich zeigen, dass der Körper Stoffe aufnimmt, mit dem Blut verteilt und Überschüssiges wieder abgibt. Die Niere steht dabei für eine Grundidee, die später bei Temperatur, Atmung und Ernährung wiederkehrt: Der Körper regelt selbst, damit innen möglichst viel gleich bleibt.",
+   "gegenwart": "Die Kinder trinken jeden Tag, schwitzen beim Sport und merken, wie oft sie zur Toilette müssen. Dass das zusammenhängt, haben die meisten noch nie bedacht. An heißen Tagen und beim Magen-Darm-Infekt brauchen sie dieses Wissen ganz konkret.",
+   "zukunft": "Aufbauend folgen in höheren Klassen Verdauung, Blutkreislauf und Ausscheidung als zusammenhängende Organsysteme. Auch die Idee des Regelkreises, die hier als Spielregel erscheint, wird dort wieder aufgenommen. Für die eigene Gesundheit bleibt die Fähigkeit, Warnzeichen zu lesen.",
+   "struktur": "Aufnahme (Trinken), Weg (Darm, Blut), Verlust (Schweiß, Atem, Urin, bei Durchfall auch Stuhl) und Regelung (Niere, Durst) hängen voneinander ab. Je mehr über Haut und Lunge verloren geht, desto weniger gibt die Niere ab. Reicht das Sparen nicht, meldet das Gehirn Durst.",
+   "zugang": "Bens Beobachtung widerspricht der Erwartung, dass alles Getrunkene wieder herauskommt. Das Glas in der Mitte hält die Frage sichtbar. Plättchen machen das unsichtbare Wasser zählbar, und jedes Kind hat eine Rolle im Körper.",
+   "bildung": "Die Kinder erfahren, dass ihr Körper unbemerkt für sie arbeitet und zugleich Signale gibt, auf die sie selbst hören müssen. Sie erleben sich als Menschen, die eine alltägliche Beobachtung an sich erklären und daraus eine Handlung ableiten können.",
+   "reduktion": "Ausgewählt sind Darm, Blut, Niere, Blase und Durst. Hormone, Salze und der Feinbau der Niere bleiben weg. Die 20 Plättchen sind ein Modell: In Wirklichkeit schwankt die Wassermenge etwas, die Niere arbeitet ununterbrochen, und der Schluck mischt sich mit dem ganzen Körperwasser. Richtig bleibt die Richtung: Bei Verlust spart die Niere, bei Überschuss gibt sie mehr ab.",
+   "lernaufgabe": "„Warum musste Ben am heißen Sporttag fast nie zur Toilette, obwohl er so viel getrunken hat wie immer?“ Die Frage lässt sich nicht mit einem Wort beantworten. Sie führt dazu, den Weg zu klären, die Niere zu spielen und aus Runde 2 selbst eine Erklärung zu bauen.",
+   "momente": "Beim Legen der Stationen: Setzt das Kind das Blut vor die Niere und begründet es? Im Spiel: Sagt die Niere vor dem Legen, wie viele Plättchen kommen und warum? Beim Schreiben: Verbindet der Satz Schwitzen und Sparen, oder steht nur eines davon da?",
+   "methodik": "Zuerst wird der Weg geklärt, damit die Niere im Spiel einen Ort hat. Das Spiel kommt vor der Erklärung, weil die Regel erst handelnd erlebt wird und die Tabelle Belege liefert. Ein Film zum Harnsystem würde die Antwort vorwegnehmen und das Regeln nicht selbst erfahren lassen.",
+   "diff": "Alle legen den Weg, spielen das Nierenspiel und erklären Bens Rätsel. Basis legt sechs Stationen, spielt eine Rolle mit fester Zahl und nutzt den Satzanfang. Erweitert legt Haut, Lunge und Gehirn dazu, übernimmt Niere oder Gehirn, spielt Runde 5 und rät Ben. Entschieden wird nach der ersten Kartenreihe: Wer sie sicher begründet, bekommt die Zusatzkarten.",
+   "schwierig": "„Vom Magen direkt in die Blase“: die Figur zeigen und fragen, ob dort ein Rohr ist, dann die Darmkarte lesen lassen. Kinder verwechseln im Spiel die Richtung: Schilder groß auslegen und beim Legen „vom Blut in die Blase“ mitsprechen. Manche schließen, wer selten muss, habe genug: Runde 2 und die Warnzeichen gegenüberstellen."
+  },
+  "ziele": [
+   "Der Schüler kann mit den Stationskarten in richtiger Reihenfolge den Weg des Wassers vom Mund bis zur Blase legen.",
+   "Der Schüler kann im Nierenspiel nach der Spielregel die Aufgabe der Niere darstellen.",
+   "Der Schüler kann am Beispiel von Ben mit den Wörtern Schweiß und Niere begründen, warum man an heißen Tagen selten muss, obwohl man wie immer trinkt.",
+   "Der Schüler kann im Kreisgespräch sicher mindestens zwei Zeichen für fehlendes Wasser nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Die Reise eines Schlucks",
+   "s": {
+    "titel": "Wohin geht der Schluck?",
+    "groesse": 15,
+    "klasse": "3",
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die Stationen an die Figur: Mund, Magen, Darm, Blut, Niere, Blase, Gehirn. Male den Weg des Wassers blau.",
+     "loesung": "A Mund, B Gehirn, C Blut (Ader), D Magen, E Darm, F Niere, G Blase",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 900' width='1000' height='900' font-family='sans-serif' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='500' cy='110' r='85'/%3E%3Ccircle cx='470' cy='92' r='6'/%3E%3Ccircle cx='530' cy='92' r='6'/%3E%3Cpath d='M478 140q22 12 44 0'/%3E%3Cpath d='M470 193v27M530 193v27'/%3E%3Cpath d='M470 220C380 225 360 250 340 330L300 520q12 22 34 8l60-170M530 220c90 5 110 30 130 110l40 190q-12 22-34 8l-60-170M394 358v250l-22 260h66l44-220h36l44 220h66l-22-260V358'/%3E%3Cpath d='M500 160v190' stroke-dasharray='2 12'/%3E%3Cpath d='M495 350c60-20 90 20 70 55c-20 32-80 30-90 5c14 4 40-2 35-22z' fill='%23eee'/%3E%3Cpath d='M445 465q55-30 110 0q20 20-10 28q-60 0-90 8q-30 14 10 28q50 8 85-6q28 20 0 35q-55 12-95 0'/%3E%3Cpath d='M416 420c-24 4-24 52 2 56c14 0 8-18 8-28s6-30-10-28zM584 420c24 4 24 52-2 56c-14 0-8-18-8-28s-6-30 10-28z' fill='%23ddd'/%3E%3Ccircle cx='500' cy='590' r='26' fill='%23eee'/%3E%3Cpath d='M424 470q10 80 55 112M576 470q-10 80-55 112' stroke-width='2'/%3E%3Cpath d='M380 300q-25 70-55 190' stroke='%23b00' stroke-width='6'/%3E%3Cpath d='M380 300q30 45 36 122M445 467q-14-16-25-21' stroke='%23b00' stroke-width='6'/%3E%3Crect x='10' y='110' width='270' height='80' rx='10' fill='white'/%3E%3Ctext x='36' y='162' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3EA%3C/text%3E%3Cpath d='M65 168h195' stroke-width='2'/%3E%3Cpath d='M280 150L478 140' stroke-width='2.5'/%3E%3Ccircle cx='478' cy='140' r='7' fill='%23222'/%3E%3Crect x='720' y='40' width='270' height='80' rx='10' fill='white'/%3E%3Ctext x='746' y='92' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3EB%3C/text%3E%3Cpath d='M775 98h195' stroke-width='2'/%3E%3Cpath d='M720 80L540 55' stroke-width='2.5'/%3E%3Ccircle cx='540' cy='55' r='7' fill='%23222'/%3E%3Crect x='10' y='270' width='270' height='80' rx='10' fill='white'/%3E%3Ctext x='36' y='322' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3EC%3C/text%3E%3Cpath d='M65 328h195' stroke-width='2'/%3E%3Cpath d='M280 310L345 420' stroke-width='2.5'/%3E%3Ccircle cx='345' cy='420' r='7' fill='%23222'/%3E%3Crect x='720' y='330' width='270' height='80' rx='10' fill='white'/%3E%3Ctext x='746' y='382' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3ED%3C/text%3E%3Cpath d='M775 388h195' stroke-width='2'/%3E%3Cpath d='M720 370L560 385' stroke-width='2.5'/%3E%3Ccircle cx='560' cy='385' r='7' fill='%23222'/%3E%3Crect x='10' y='520' width='270' height='80' rx='10' fill='white'/%3E%3Ctext x='36' y='572' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3EE%3C/text%3E%3Cpath d='M65 578h195' stroke-width='2'/%3E%3Cpath d='M280 560L452 515' stroke-width='2.5'/%3E%3Ccircle cx='452' cy='515' r='7' fill='%23222'/%3E%3Crect x='720' y='470' width='270' height='80' rx='10' fill='white'/%3E%3Ctext x='746' y='522' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3EF%3C/text%3E%3Cpath d='M775 528h195' stroke-width='2'/%3E%3Cpath d='M720 510L586 448' stroke-width='2.5'/%3E%3Ccircle cx='586' cy='448' r='7' fill='%23222'/%3E%3Crect x='720' y='610' width='270' height='80' rx='10' fill='white'/%3E%3Ctext x='746' y='662' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3EG%3C/text%3E%3Cpath d='M775 668h195' stroke-width='2'/%3E%3Cpath d='M720 650L522 592' stroke-width='2.5'/%3E%3Ccircle cx='522' cy='592' r='7' fill='%23222'/%3E%3C/svg%3E",
+     "ratio": 0.9,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Spielt die Niere. Schreibt nach jeder Runde auf.",
+     "loesung": "Runde 1: 4 in die Blase, 20 im Blut, kein Durst. Runde 2: 1, 20, nein. Runde 3: 1, 16, ja. Runde 4: 2, 20, nein. Runde 5: 1, 18, ja.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Runde",
+       "in die Blase",
+       "im Blut",
+       "Durst?"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5 ★★★",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "34,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben hat am heißen Sporttag so viel getrunken wie immer. Er musste fast nie zur Toilette. Warum? Schreibe mit den Wörtern Schweiß und Niere.",
+     "loesung": "Ben hat viel geschwitzt. Dabei ging viel Wasser verloren. Darum hat die Niere Wasser zurückgehalten und nur wenig in die Blase gegeben.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was rätst du Ben für den nächsten heißen Tag? Begründe.",
+     "loesung": "Er soll mehr trinken als sonst, weil er beim Schwitzen mehr Wasser verliert. Seltenes Müssen zeigt: Der Körper spart schon.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
