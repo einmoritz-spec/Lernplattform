@@ -47,6 +47,7 @@ function aufbau({ p, x0, m, y0 }, stufe, art, extra) {
   const mN = new Bruch(-1).div(m), nN = y0.sub(mN.mul(x0));
   const fTex = p.tex(), d = p.ableitung();
   const xT = n.neg().div(m); // Nullstelle der Tangente
+  const glatt = Number.isInteger(+(xT.wert * 100).toFixed(9));
   const P = `P\\left(${T(x0)} \\mid ${T(y0)}\\right)`;
   const fertig = [];
   const gezeigt = new Set();
@@ -76,7 +77,7 @@ function aufbau({ p, x0, m, y0 }, stufe, art, extra) {
         if (Number.isFinite(zahlWert(w.a)) && /^[-+\d.,\s/()]+$/.test(String(w.a))) return { ok: false, hinweis: 'Das ist eine Zahl. Hier suchst du erst die Funktion \\(f\'(x)\\); den Wert bei \\(x_0\\) setzt du danach ein.' };
         return { ok: false, hinweis: 'Potenzregel: \\((x^n)\' = n \\cdot x^{n-1}\\), Zahlen ohne \\(x\\) fallen weg. Vergiss nicht, den Faktor vor \\(x\\) mit dem Exponenten zu multiplizieren.' };
       },
-      tipps: ['Summand für Summand ableiten: \\((x^n)\' = n \\cdot x^{n-1}\\), ein Summand ohne \\(x\\) wird 0.', `Zum Beispiel wird das höchste Glied \\(${p.leit.eq(1) ? '' : p.leit.eq(-1) ? '-' : T(p.leit)}x^{${p.grad}}\\) zu \\(${T(d.leit)}x^{${p.grad - 1}}\\).`],
+      tipps: ['Summand für Summand ableiten: \\((x^n)\' = n \\cdot x^{n-1}\\), ein Summand ohne \\(x\\) wird 0.', `Zum Beispiel wird das höchste Glied \\(${p.leit.eq(1) ? '' : p.leit.eq(-1) ? '-' : T(p.leit)}x^{${p.grad}}\\) zu \\(${T(d.leit)}${p.grad === 2 ? 'x' : `x^{${p.grad - 1}}`}\\).`],
       loesung: `\\(f'(x) = ${d.tex()}\\)`, loesungWert: true, zusammenfassung: () => `\\(f'(x) = ${d.tex()}\\)`,
     }),
     m: () => ({
@@ -147,10 +148,10 @@ function aufbau({ p, x0, m, y0 }, stufe, art, extra) {
     }),
     xs: () => ({
       id: 'xs', titel: 'Schnitt mit der x-Achse',
-      frage: 'Wo schneidet die Tangente die x-Achse?',
+      frage: `Wo schneidet die Tangente die x-Achse?${glatt ? '' : ' Gib den Wert als Bruch oder auf zwei Nachkommastellen an.'}`,
       eingabe: { art: 'felder', felder: [{ name: 'x', label: 'x =' }] },
       pruefe: (w) => {
-        if (zahlGleich(w.x, xT.wert, 1e-3)) return { ok: true };
+        if (zahlGleich(w.x, xT.wert, glatt ? 1e-3 : 0.0051)) return { ok: true };
         if (zahlGleich(w.x, n.wert)) return { ok: false, hinweis: 'Das ist der \\(y\\)-Achsenabschnitt \\(n\\) (Schnitt mit der \\(y\\)-Achse). Für die \\(x\\)-Achse setzt du \\(y = 0\\).' };
         if (zahlGleich(w.x, x0.wert)) return { ok: false, hinweis: 'Das ist die Berührstelle \\(x_0\\). Gesucht ist die Stelle, an der die Tangente die \\(x\\)-Achse schneidet: \\(t(x) = 0\\).' };
         if (Math.abs(zahlWert(w.x) - (-n.wert * m.wert)) < 1e-3) return { ok: false, hinweis: 'Du hast mit \\(m\\) multipliziert statt geteilt: \\(m \\cdot x + n = 0\\) ergibt \\(x = -\\frac{n}{m}\\).' };

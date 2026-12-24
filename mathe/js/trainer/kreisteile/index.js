@@ -16,7 +16,7 @@ const cm = '\\text{ cm}', cm2 = '\\text{ cm}^2';
 const RUND = 'Ergebnisse auf zwei Nachkommastellen (oder exakt mit \\(\\pi\\)).';
 
 // Skizze: Ausschnitt oben, Beschriftung von r, α, b und A je nach Stand
-function skizze(al, beschr) {
+function skizze(al, beschr, sehne) {
   const von = 90 - al / 2, bis = 90 + al / 2, E1 = auf(R, von), E2 = auf(R, bis);
   const bogenPkte = Array.from({ length: 41 }, (_, i) => auf(R, von + (al * i) / 40));
   return (gez) => {
@@ -26,12 +26,12 @@ function skizze(al, beschr) {
     texte.push({ x: bp[0], y: bp[1], text: t('b').text, farbe: t('b').farbe, size: 13 });
     const rm = auf(R / 2, von - 4);
     texte.push({ x: rm[0] + 0.35, y: rm[1] - 0.35, text: t('r').text, farbe: t('r').farbe, size: 13 });
-    const am = auf(R * 0.68, 90);
+    const am = auf(R * (sehne ? 0.87 : 0.68), 90);
     if (al >= 60) texte.push({ x: am[0], y: am[1], text: t('A').text, farbe: t('A').farbe, size: 13 });
     else { const aa = auf(R + 0.6, bis + 22); texte.push({ x: aa[0], y: aa[1], text: t('A').text, farbe: t('A').farbe, size: 13 }); }
     return {
       raster: false, funktionen: [],
-      polygone: [kreisLinie(R, M, '#cbd5e1'), { punkte: [M, ...bogenPkte], farbe: BLAU, fuellen: true, breite: 2 }, ...bogenLinie(R, von, bis, M, t('b').farbe, 3.2), strecke(M, E1, DUNKEL), strecke(M, E2, DUNKEL)],
+      polygone: [kreisLinie(R, M, '#cbd5e1'), { punkte: [M, ...bogenPkte], farbe: BLAU, fuellen: true, breite: 2 }, ...bogenLinie(R, von, bis, M, t('b').farbe, 3.2), strecke(M, E1, DUNKEL), strecke(M, E2, DUNKEL), ...(sehne ? [strecke(E1, E2, DUNKEL)] : [])],
       boegen: [winkel(M, E1, E2, t('a').farbe, al === 90 && false, 22)],
       texte, punkte: [{ x: 0, y: 0, farbe: DUNKEL, r: 3.5 }],
     };
@@ -40,8 +40,8 @@ function skizze(al, beschr) {
 // Beschriftung: gegeben (blau), gesucht (rot ?), gelöst (grün)
 const lab = (txt, schritt) => (gez) => (!schritt ? { text: txt, farbe: BLAU } : gez.has(schritt) ? { text: txt, farbe: GRUEN } : { text: `${txt.split(' = ')[0]} = ?`, farbe: ROT });
 
-function aufgabe({ text, tex, al, beschr, schritte }) {
-  const bild = skizze(al, beschr), gez = new Set();
+function aufgabe({ text, tex, al, beschr, schritte, sehne }) {
+  const bild = skizze(al, beschr, sehne), gez = new Set();
   const a = folge({ text: `${text} ${RUND}`, tex, schritte, grafik: { ...bild(gez), mitte: { x: 0, y: 1.2 }, einheiten: { x: 11, y: 9.5 } } });
   a.nachSchritt = (sid) => { gez.add(sid); const b = bild(gez); return { polygone: b.polygone, boegen: b.boegen, texte: b.texte }; };
   return a;
@@ -129,7 +129,7 @@ function einfach() {
 function abschnitt() {
   const r = zufall(3, 20), A = (P * r * r) / 4, D = (r * r) / 2;
   return aufgabe({
-    text: `Von einem Viertelkreis mit dem Radius ${r} cm wird entlang der Sehne ein Dreieck abgeschnitten. Übrig bleibt der Kreisabschnitt.`, tex: [`r = ${r}\\,\\text{cm}`, '\\alpha = 90^\\circ'], al: 90,
+    text: `Von einem Viertelkreis mit dem Radius ${r} cm wird entlang der Sehne ein Dreieck abgeschnitten. Übrig bleibt der Kreisabschnitt.`, tex: [`r = ${r}\\,\\text{cm}`, '\\alpha = 90^\\circ'], al: 90, sehne: true,
     beschr: beschrStandard(r, 90),
     schritte: [
       aSchritt(r, 90),

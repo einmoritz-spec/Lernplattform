@@ -165,8 +165,8 @@ const SACH = {
     () => {
       const start = zufall(-8, 6), d = [zufall(2, 9), -zufall(4, 12), nichtNull(-6, 6)];
       const ende = start + d[0] + d[1] + d[2];
-      const t = (v) => (v > 0 ? `steigt um ${v} Grad` : `sinkt um ${-v} Grad`);
-      return folge({ text: `Die Temperatur in einer Wetterstation ${t(d[0])}, dann ${t(d[1])} und am Ende ${t(d[2])}. Zum Schluss zeigt das Thermometer ${m(ende)} °C.`, schritte: [
+      const t = (v, sie = '') => (v > 0 ? `steigt${sie} um ${v} Grad` : `sinkt${sie} um ${-v} Grad`);
+      return folge({ text: `Die Temperatur in einer Wetterstation ${t(d[0])}, dann ${t(d[1], ' sie')} und am Ende ${t(d[2], ' sie')}. Zum Schluss zeigt das Thermometer ${m(ende)} °C.`, schritte: [
         zs('a', 'Gesamtänderung', 'Wie groß ist die Änderung insgesamt? Gib sie mit Vorzeichen an.', ende - start, ['Zähle Anstiege positiv und Abnahmen negativ.'], `\\(${d[0]} + (${d[1]}) + (${d[2]}) = ${ende - start}\\)`, '\\text{Änderung} =', grad),
         zs('b', 'Anfang', 'Wie warm war es am Anfang?', start, ['Rechne rückwärts: Endwert minus Gesamtänderung.'], `\\(${ende} - (${ende - start}) = ${start}\\), also ${m(start)} °C`, '=', grad),
       ] });

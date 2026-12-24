@@ -42,16 +42,17 @@ function loese(fn, c, von = 0, bis = TAU) {
 }
 
 // Einheitskreis mit der Geraden y = c (Sinus) bzw. x = c (Kosinus)
-function kreisBild(fn, c) {
+function kreisBild(fn, c, grad = false) {
   const R = 100, m = 150, px = (x) => (m + x * R).toFixed(1), py = (y) => (m - y * R).toFixed(1);
+  const marken = grad ? ['0°', '90°', '180°', '270°'] : ['0', 'π/2', 'π', '3π/2'];
   const txt = (x, y, t, anker = 'middle', farbe = '#475569') => `<text x="${x}" y="${y}" font-size="14" text-anchor="${anker}" fill="${farbe}">${t}</text>`;
   const linie = fn === 'sin'
     ? `<line x1="26" y1="${py(c)}" x2="274" y2="${py(c)}" stroke="#e11d48" stroke-width="2.5"/>${txt(274, +py(c) + (c > 0.9 ? 16 : -6), `y = ${String(+c.toFixed(2)).replace('.', ',')}`, 'end', '#e11d48')}`
-    : `<line x1="${px(c)}" y1="30" x2="${px(c)}" y2="270" stroke="#e11d48" stroke-width="2.5"/>${txt(+px(c) + (c > 0.5 ? -6 : 6), 62, `x = ${String(+c.toFixed(2)).replace('.', ',')}`, c > 0.5 ? 'end' : 'start', '#e11d48')}`;
+    : `<line x1="${px(c)}" y1="30" x2="${px(c)}" y2="270" stroke="#e11d48" stroke-width="2.5"/>${txt(px(c), 289, `x = ${String(+c.toFixed(2)).replace('.', ',').replace('-', '−')}`, 'middle', '#e11d48')}`;
   return `<svg viewBox="0 0 300 300" width="100%" role="img" aria-label="Einheitskreis mit der Geraden ${fn === 'sin' ? 'y' : 'x'} = ${String(+c.toFixed(2)).replace('.', ',')}" style="display:block;max-width:300px;margin:10px auto 0;font-family:Inter,system-ui,sans-serif">`
     + `<line x1="20" y1="${m}" x2="280" y2="${m}" stroke="#475569" stroke-width="1.4"/><line x1="${m}" y1="280" x2="${m}" y2="20" stroke="#475569" stroke-width="1.4"/>`
     + `<circle cx="${m}" cy="${m}" r="${R}" fill="none" stroke="#2563eb" stroke-width="2.5"/>${linie}`
-    + txt(m + R + 6, m + 17, '0', 'start') + txt(m + 7, 40, 'π/2', 'start') + txt(m - R - 6, m + 17, 'π', 'end') + txt(m + 7, m + R + 18, '3π/2', 'start') + '</svg>';
+    + txt(m + R + 6, m + 17, marken[0], 'start') + txt(m + 7, 40, marken[1], 'start') + txt(m - R - 6, m + 17, marken[2], 'end') + txt(m + 7, m + R + 18, marken[3], 'start') + '</svg>';
 }
 
 // Schritt „alle Lösungen“: Reihenfolge der Eingaben ist egal
@@ -117,7 +118,7 @@ function grad(stufe) {
   const rad = (x * PI) / 180;
   if (stufe !== 'schwer') schritte.push(zahlSchritt({ id: 'bm', titel: 'Ins Bogenmaß umrechnen', frage: `Gib die kleinste positive Lösung im Bogenmaß an (${EINGABE}).`, felder: [{ label: 'x =', soll: rad }], tol: 0.006,
     falsch: [{ werte: [(x * 180) / PI], hinweis: 'Umgekehrt: Von Grad ins Bogenmaß mit \\(\\frac{\\pi}{180^\\circ}\\) multiplizieren.' }], tipps: ['\\(360^\\circ\\) entsprechen \\(2\\pi\\).', 'Rechne \\(x \\cdot \\dfrac{\\pi}{180^\\circ}\\).'], loesung: `\\(${g(x)}^\\circ \\cdot \\dfrac{\\pi}{180^\\circ} ${piTex(rad) === null ? '\\approx' : '='} ${bogen(rad)}\\)` }));
-  return folge({ text: `Bestimme alle Lösungen im Intervall \\(${intervall}\\) (Gradmaß).${kreisBild(fn, c)}`, tex: `${F.t}(x) = ${cT}`, schritte });
+  return folge({ text: `Bestimme alle Lösungen im Intervall \\(${intervall}\\) (Gradmaß).${kreisBild(fn, c, true)}`, tex: `${F.t}(x) = ${cT}`, schritte });
 }
 
 // ---------- sin(bx) = c ----------
@@ -166,7 +167,7 @@ function sach(stufe) {
   const A = wahl([1.5, 2, 2.5, 3]), d = wahl([4, 5, 6]), k = wahl(stufe === 'mittel' ? [0.6, -0.4, 0.8, -0.8] : [0.2, 0.4, 0.6, -0.2, -0.6]);
   const H = +(d + k * A).toFixed(2), c = (H - d) / A, l = loese('sin', c).map((u) => (u * 6) / PI);
   const txt = `Der Wasserstand in einem Hafen ist \\(W(t) = ${komma(A)}\\sin\\left(\\tfrac{\\pi}{6} t\\right) + ${d}\\) (\\(t\\) in Stunden ab Mitternacht, \\(W\\) in Metern).`;
-  const iso = zahlSchritt({ id: 'iso', titel: 'Gleichung umstellen', frage: `Welchen Wert hat der Sinus, wenn das Wasser ${komma(H)} m hoch steht?`, felder: [{ label: '\\sin(\\ldots) =', soll: c }], tol: 0.001, tipps: [`Setze \\(W(t) = ${komma(H)}\\).`, 'Erst den Mittelwert abziehen, dann durch die Amplitude teilen.'], loesung: `\\(\\sin\\left(\\tfrac{\\pi}{6} t\\right) = ${komma(c, 3)}\\)` });
+  const iso = zahlSchritt({ id: 'iso', titel: 'Gleichung umstellen', frage: `Welchen Wert hat der Sinus, wenn das Wasser \\(${komma(H)}\\) m hoch steht?`, felder: [{ label: '\\sin(\\ldots) =', soll: c }], tol: 0.001, tipps: [`Setze \\(W(t) = ${komma(H)}\\).`, 'Erst den Mittelwert abziehen, dann durch die Amplitude teilen.'], loesung: `\\(\\sin\\left(\\tfrac{\\pi}{6} t\\right) = ${komma(c, 3)}\\)` });
   const zeiten = alle({ frage: 'Wann steht das Wasser in den ersten 12 Stunden so hoch? (in Stunden, auf zwei Nachkommastellen)', soll: l, name: 't', tipps: ['Taschenrechner im Bogenmaß. Die zweite Lösung für \\(u\\) ist \\(\\pi - u_1\\).', 'Teile \\(u\\) durch \\(\\tfrac{\\pi}{6}\\). Negative Zeiten um eine Periode (12 h) verschieben.'], loesung: `\\(t_1 \\approx ${komma(l[0])}\\), \\(t_2 \\approx ${komma(l[1])}\\)` });
   if (stufe === 'mittel') return folge({ text: txt, tex: null, schritte: [iso, zeiten] });
   // schwer: wie lange liegt der Stand über bzw. unter H

@@ -49,12 +49,12 @@ function tiere(s) {
     });
   }
   return aufgabe(s, {
-    text: `${ort} Zusammen sind es ${n} ${kopf} mit ${R} ${was}. Wie viele ${A} (\\(${a}\\)) und ${B} (\\(${b}\\)) sind es?`,
+    text: `${ort} Zusammen sind es ${n} ${kopf} mit ${R} ${was}n. Wie viele ${A} (\\(${a}\\)) und ${B} (\\(${b}\\)) sind es?`,
     richtig: [`${a} + ${b} &= ${n}`, `${ba}${a} + ${bb}${b} &= ${R}`],
     falsch: [{ g: [`${a} + ${b} &= ${R}`, `${ba}${a} + ${bb}${b} &= ${n}`], hinweis: `Anzahl der ${kopf} und der ${was} vertauscht.` }, { g: [`${a} + ${b} &= ${n}`, `${bb}${a} + ${ba}${b} &= ${R}`], hinweis: `Ordne die Zahl der ${was} richtig zu.` }],
     namen: [a, b], werte: [x, y], einheiten: [{ wort: `Anzahl der ${A}` }, { wort: `Anzahl der ${B}` }],
     loesWeg: [`Stelle die erste Gleichung nach \\(${b}\\) oder \\(${a}\\) um und setze ein.`, `\\(${ba}${a} + ${bb}(${n} - ${a}) = ${R}\\)`],
-    zusatz: s === 'mittel' ? frage('Anteil', `Wie viele ${was} haben die ${B} zusammen?`, '\\text{Anzahl} =', bb * y, [`Jedes der ${B} hat ${bb} ${was}.`], `\\(${bb} \\cdot ${y} = ${bb * y}\\)`) : null,
+    zusatz: s === 'mittel' ? frage('Anteil', `Wie viele ${was} haben die ${B} zusammen?`, '\\text{Anzahl} =', bb * y, [`${B === 'Spinnen' ? 'Jede' : 'Jedes'} der ${B} hat ${bb} ${was}.`], `\\(${bb} \\cdot ${y} = ${bb * y}\\)`) : null,
   });
 }
 
@@ -126,7 +126,7 @@ function tarif(s) {
   if (s === 'schwer') {
     const n1 = zufall(2, 4), n2 = n1 + zufall(2, 4), k1 = g1 + p1 * n1, k2 = g1 + p1 * n2;
     return aufgabe(s, {
-      text: `Ein ${wer} verlangt eine feste ${fest === 'Jahresbeitrag' ? 'Jahresgebühr' : fest} und einen Preis ${je}. Für ${n1} ${einheit} zahlt man ${k1} €, für ${n2} ${einheit} ${k2} €. Bestimme den Preis ${je} (\\(p\\)) und die feste Gebühr (\\(f\\)).`,
+      text: `${wer === 'Kletterhalle' ? 'Eine' : 'Ein'} ${wer} verlangt eine feste ${fest === 'Jahresbeitrag' ? 'Jahresgebühr' : fest} und einen Preis ${je}. Für ${n1} ${einheit} zahlt man ${k1} €, für ${n2} ${einheit} ${k2} €. Bestimme den Preis ${je} (\\(p\\)) und die feste Gebühr (\\(f\\)).`,
       richtig: [`${n1}p + f &= ${k1}`, `${n2}p + f &= ${k2}`],
       falsch: [{ g: [`p + ${n1}f &= ${k1}`, `p + ${n2}f &= ${k2}`], hinweis: 'Die feste Gebühr fällt nur einmal an.' }, { g: [`${n1}p &= ${k1}`, `${n2}p &= ${k2}`], hinweis: 'Die feste Gebühr fehlt.' }],
       namen: ['p', 'f'], werte: [p1, g1], einheiten: [{ wort: `Preis ${je}`, tex: '\\text{ €}' }, { wort: 'feste Gebühr', tex: '\\text{ €}' }],
@@ -160,7 +160,7 @@ function muenzen(s) {
   const x = zufall(3, s === 'leicht' ? 9 : 20), y = zufall(3, s === 'leicht' ? 9 : 20), n = x + y, S = wa * x + wb * y;
   const term = (p, q) => `${p}x + ${q === 1 ? '' : z(q)}y`;
   return aufgabe(s, {
-    text: `In der Spardose von ${n1} liegen nur ${na} und ${nb}, zusammen ${n} Stück im Wert von ${tx(S)} €. Wie viele ${na} (\\(x\\)) und ${nb} (\\(y\\)) sind es?`,
+    text: `In der Spardose von ${n1} liegen nur ${na} und ${nb}, zusammen ${n} Stück im Wert von ${Number.isInteger(S) ? S : S.toFixed(2).replace('.', ',')} €. Wie viele ${na} (\\(x\\)) und ${nb} (\\(y\\)) sind es?`,
     richtig: [`x + y &= ${n}`, `${term(wa, wb)} &= ${z(S)}`],
     falsch: [{ g: [`x + y &= ${n}`, `${term(wa, s === 'leicht' ? 2 : 50)} &= ${z(S)}`], hinweis: s === 'leicht' ? 'Prüfe, was jede Münze wert ist.' : 'Einheiten angleichen: 50 Cent sind 0,5 €.' }, { g: [`x + y &= ${z(S)}`, `${term(wa, wb)} &= ${n}`], hinweis: 'Anzahl und Wert vertauscht.' }],
     namen: ['x', 'y'], werte: [x, y], einheiten: [{ wort: `Anzahl ${na}` }, { wort: `Anzahl ${nb}` }],

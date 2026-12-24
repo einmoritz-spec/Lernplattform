@@ -81,6 +81,7 @@ function geschwister(s) {
 }
 function familie(s) {
   const [k] = namen(), x = zufall(8, 14);
+  const klein = (t) => t.charAt(0).toLowerCase() + t.slice(1); // nur der Artikel wird klein
   const wer = wahl([['Der Vater', 'des Vaters'], ['Die Tante', 'der Tante'], ['Der Onkel', 'des Onkels']]);
   if (s === 'leicht') {
     const f = wahl([3, 4]);
@@ -91,11 +92,11 @@ function familie(s) {
   }
   const n = s === 'mittel' ? zufall(4, 10) : -zufall(3, 5), f = s === 'mittel' ? 2 : 6;
   const alt = f * (x + n) - n;
-  const wann = n > 0 ? `In ${n} Jahren wird ${wer[0].toLowerCase()} doppelt so alt sein wie ${k} dann.` : `Vor ${-n} Jahren war ${wer[0].toLowerCase()} ${f}-mal so alt wie ${k} damals.`;
-  return { text: `Heute ist ${wer[0].toLowerCase()} ${alt - x} Jahre älter als ${k}. ${wann}`, teile: [
+  const wann = n > 0 ? `In ${n} Jahren wird ${klein(wer[0])} doppelt so alt sein wie ${k} dann.` : `Vor ${-n} Jahren war ${klein(wer[0])} ${f}-mal so alt wie ${k} damals.`;
+  return { text: `Heute ist ${klein(wer[0])} ${alt - x} Jahre älter als ${k}. ${wann}`, teile: [
     ansatz(`Welche Gleichung passt? (\\(x\\) ist das heutige Alter von ${k}.)`, `x + ${alt - x} ${vz(n)} = ${f} \\cdot (x ${vz(n)})`, [[`x + ${alt - x} = ${f} \\cdot (x ${vz(n)})`, 'Die Zeit vergeht für beide.'], [`x + ${alt - x} ${vz(n)} = ${f}x ${vz(n)}`, 'Das ganze Alter des Kindes zu diesem Zeitpunkt wird vervielfacht: Klammer!']], ['Schreibe beide Alter zum genannten Zeitpunkt auf.']),
     ein(`Alter von ${k}`, `Wie alt ist ${k} heute?`, 'x =', x, ['Klammer ausmultiplizieren, dann sortieren.'], `\\(x + ${alt - x + n} = ${f}x ${vz(f * n)} \\Rightarrow x = ${x}\\)`, J),
-    ein('Alter heute', `Wie alt ist ${wer[0].toLowerCase()} heute?`, 'y =', alt, [`\\(x + ${alt - x}\\)`], `\\(${x} + ${alt - x} = ${alt}\\)`, J),
+    ein('Alter heute', `Wie alt ist ${klein(wer[0])} heute?`, 'y =', alt, [`\\(x + ${alt - x}\\)`], `\\(${x} + ${alt - x} = ${alt}\\)`, J),
   ] };
 }
 

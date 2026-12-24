@@ -127,7 +127,7 @@ export function neueAufgabe(stufe, art) {
   const fTex = g.tex || p.tex();
   const fertig = [];
 
-  const nach = (sid) => (['L'].includes(sid) ? { kreuze: loes.map((z) => ({ x: z.wert, y: 0 })) } : null);
+  const nach = (sid) => (sid === 'L' ? { funktionen: [{ f: (x) => p.wert(x), farbe: FARBEN[0] }], kreuze: loes.map((z) => ({ x: z.wert, y: 0 })) } : null);
 
   const S = {
     methode: () => ({
@@ -266,7 +266,7 @@ export function neueAufgabe(stufe, art) {
         return { ok: false, hinweis: DIV_REGEL };
       },
       tipps: [DIV_REGEL,
-        `Das Ergebnis hat Grad ${p.grad - 1} und beginnt mit \\(${T(p.leit)}x^{${p.grad - 1}}\\). Der erste Schritt ist also \\(${T(p.leit)}x^{${p.grad}} : x\\).`],
+        `Das Ergebnis hat Grad ${p.grad - 1} und beginnt mit \\(${p.leit.eq(1) ? '' : p.leit.eq(-1) ? '-' : T(p.leit)}x^{${p.grad - 1}}\\). Der erste Schritt ist also \\(${p.leit.eq(1) ? '' : p.leit.eq(-1) ? '-' : T(p.leit)}x^{${p.grad}} : x\\).`],
       loesung: `\\(${g.quotient.tex()}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(f(x) = \\left(${lin(g.x0).tex()}\\right)\\left(${g.quotient.tex()}\\right)\\)`,
 };
@@ -313,7 +313,8 @@ export function neueAufgabe(stufe, art) {
   const krumm = loes.some((z) => !z.rational);
   return {
     text: krumm ? 'Bestimme die Nullstellen. Gib krumme Werte exakt mit Wurzel oder auf drei Nachkommastellen an.' : 'Bestimme die Nullstellen.', tex: `f(x) = ${fTex}`, poly: p, loesungen: loes, typ: g.typ, g,
-    grafik: { f: (x) => p.wert(x), mitte: { x: Math.max(-4, Math.min(4, mitte)), y: 0 }, einheiten: { x: 12, y: 10 } },
+    // Der Graph erscheint erst nach dem letzten Schritt, sonst liest man die Nullstellen einfach ab.
+    grafik: { funktionen: [], mitte: { x: Math.max(-4, Math.min(4, mitte)), y: 0 }, einheiten: { x: 12, y: 10 } },
     nachSchritt: nach,
     naechster(ctx) {
       for (const n of reihe(ctx)) {

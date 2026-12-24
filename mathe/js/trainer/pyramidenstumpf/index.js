@@ -37,10 +37,10 @@ function volumen(stufe) {
     ] });
   }
   // schwer: Füllmenge und rückwärts die Höhe
-  const s = a * a + a * b + b * b, hh = 3 * zufall(2, 6), liter = (hh * s) / 3 / 1000;
-  const A = 10 * a, Bb = 10 * b, H = 10 * hh, voll = (H / 3) * (A * A + A * Bb + Bb * Bb) / 1000, V2 = wahl([0.5, 0.25, 0.75]) * voll;
+  // H ein Vielfaches von 24: alle Liter-Angaben haben höchstens zwei Nachkommastellen
+  const A = 5 * a, Bb = 5 * b, H = 24 * zufall(1, 4), voll = (H / 3) * (A * A + A * Bb + Bb * Bb) / 1000, V2 = wahl([0.5, 0.25, 0.75]) * voll;
   const h2 = (3 * V2 * 1000) / (A * A + A * Bb + Bb * Bb);
-  return folge({ text: `Ein Blumenkübel ist ein Pyramidenstumpf: oben ${A} cm, unten ${Bb} cm Seitenlänge (quadratisch), ${H} cm hoch.${stumpf({ a: A, b: Bb, h: H, ta: `${A} cm`, tb: `${Bb} cm`, th: `${H} cm`, label: 'Blumenkübel als Pyramidenstumpf (mit der großen Fläche unten gezeichnet)' })}Ein zweiter Kübel hat dieselben Grundflächen, soll aber nur ${nk(V2)} Liter fassen.`, tex: null, schritte: [
+  return folge({ text: `Ein standfester Blumenkübel ist ein Pyramidenstumpf: unten ${A} cm, oben ${Bb} cm Seitenlänge (quadratisch), ${H} cm hoch.${stumpf({ a: A, b: Bb, h: H, ta: `${A} cm`, tb: `${Bb} cm`, th: `${H} cm`, label: 'Blumenkübel als Pyramidenstumpf' })}Ein zweiter Kübel hat dieselben Grundflächen, soll aber nur ${nk(V2)} Liter fassen.`, tex: null, schritte: [
     Z('v', 'Fassungsvermögen', `Wie viele Liter fasst der erste Kübel (1 l = 1000 cm³)?${hinweis(voll)}`, [feld(`V ${glatt(voll) ? '=' : '\\approx'}`, voll)], ['Berechne zuerst \\(A_1\\), \\(A_2\\) und \\(\\sqrt{A_1 A_2}\\).', `\\(V = \\frac{${H}}{3}(${A * A} + ${A * Bb} + ${Bb * Bb})\\) in cm³, dann durch 1000.`], `\\(V = \\frac{${H}}{3} \\cdot ${nt(A * A + A * Bb + Bb * Bb)} ${zahl(voll * 1000)}\\text{ cm}^3 ${zahl(voll)}\\text{ l}\\)`),
     Z('h', 'Höhe gesucht', `Wie hoch muss der zweite Kübel sein (in cm)?${hinweis(h2)}`, [feld(`h_2 ${glatt(h2) ? '=' : '\\approx'}`, h2)], ['Stelle die Volumenformel nach \\(h\\) um. Rechne in cm³.', '\\(h = \\frac{3V}{A_1 + \\sqrt{A_1 A_2} + A_2}\\)'], `\\(h_2 = \\frac{3 \\cdot ${nt(V2 * 1000)}}{${nt(A * A + A * Bb + Bb * Bb)}} ${zahl(h2)}\\text{ cm}\\)`, [[h2 / 3, 'Beim Umstellen wird mit 3 multipliziert.']]),
   ] });

@@ -212,9 +212,20 @@ export const arten = [
   { id: 'aufstellen', titel: 'Funktionsterm aus Punkten' },
   { id: 'verschieben', titel: 'Verschobene Graphen' },
 ];
+// Die gemeinsamen Zuordnen-Tipps sprechen von Geraden und y-Achsenabschnitt: hier passend zu Potenzfunktionen
+function mitPotenzTipps(aufgabe) {
+  const naechster = aufgabe.naechster;
+  aufgabe.naechster = (ctx) => {
+    const s = naechster(ctx);
+    if (s?.id === 'z') s.tipps = ['Steht \\(x\\) im Nenner, hat der Graph zwei Äste und eine Polstelle bei \\(x = 0\\).', 'Gerader Exponent: Der Graph ist achsensymmetrisch zur y-Achse. Ungerader Exponent: punktsymmetrisch zum Ursprung.', 'Das Vorzeichen der Zahl vorne zeigt, ob der rechte Teil des Graphen über oder unter der x-Achse liegt.'];
+    if (s?.id === 'wert') s.tipps = [s.tipps[0], 'Rechne zuerst die Potenz von \\(x\\) aus. Dann erst kommt die Zahl davor (mal nehmen oder, beim Bruch, teilen).'];
+    return s;
+  };
+  return aufgabe;
+}
 export function neueAufgabe(stufe, art) {
   if (art === 'mix') art = wahl(arten).id;
-  if (art === 'zuordnen') return graphen(stufe, 'potenz');
+  if (art === 'zuordnen') return mitPotenzTipps(graphen(stufe, 'potenz'));
   if (art === 'aufstellen') return aufstellen(stufe);
   if (art === 'verschieben') return verschieben(stufe);
   return eigenschaften(stufe);

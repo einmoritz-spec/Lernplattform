@@ -55,8 +55,8 @@ function einsetzen(stufe) {
     const b = nichtNull(-4, 4), k = nichtNull(-3, 3), c = zufall(1, 7), y = nichtNull(-3, 4);
     let t; do { t = zufall(-6, 7); } while (t === k * b || t === 0);
     const e = k * c + y * (t - k * b), x = c - b * y;
-    return folge({ text: 'Löse das System für den angegebenen Wert von \\(t\\).', tex: system(`x${glied(b, 'y')} = ${c}`, `${kf(k)}x${glied(t, 'y')} = ${e}`), schritte: [
-      zahlSchritt({ id: 'y', titel: 'y bestimmen', frage: 'Eliminiere \\(x\\) und bestimme \\(y\\).', felder: [{ label: 'y =', soll: y }], tipps: [`Multipliziere I mit \\(${k}\\) und subtrahiere von II.`, `\\((${t} - ${kl(k * b)})\\,y = ${e} - ${kl(k * c)}\\)`], loesung: `\\(${kf(t - k * b)}y = ${e - k * c} \\Rightarrow y = ${y}\\)` }),
+    return folge({ text: `Löse das System für \\(t = ${t}\\).`, tex: system(`x${glied(b, 'y')} = ${c}`, `${kf(k)}x + t\\,y = ${e}`), schritte: [
+      zahlSchritt({ id: 'y', titel: 'y bestimmen', frage: `Setze \\(t = ${t}\\) ein, eliminiere \\(x\\) und bestimme \\(y\\).`, felder: [{ label: 'y =', soll: y }], tipps: [`Multipliziere I mit \\(${k}\\) und subtrahiere von II.`, `\\((${t} - ${kl(k * b)})\\,y = ${e} - ${kl(k * c)}\\)`], loesung: `\\(${kf(t - k * b)}y = ${e - k * c} \\Rightarrow y = ${y}\\)` }),
       zahlSchritt({ id: 'x', titel: 'x bestimmen', frage: 'Setze \\(y\\) in I ein.', felder: [{ label: 'x =', soll: x }], tipps: [`\\(x${glied(b, `\\cdot ${kl(y)}`)} = ${c}\\)`], loesung: `\\(x = ${rueck(c, b, y)} = ${x}\\)` }),
     ] });
   }

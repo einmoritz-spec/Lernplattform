@@ -91,7 +91,7 @@ function kontrolle(ding, dinge, maschine, stufe) {
   if (stufe === 'mittel') {
     const k = zufall(1, 2);
     return teile(`${kopf} Es werden ${n} ${dinge} zufällig geprüft.`, [
-      sGenau('Genau', `Wie wahrscheinlich sind genau ${k} ${k === 1 ? ding : dinge} fehlerhaft?`, n, p, k),
+      sGenau('Genau', `Wie wahrscheinlich ${k === 1 ? 'ist' : 'sind'} genau ${k} ${k === 1 ? ding : dinge} fehlerhaft?`, n, p, k),
       sHoechstens('Höchstens', `Wie wahrscheinlich sind höchstens ${k + 1} ${dinge} fehlerhaft?`, n, p, k + 1),
       sMindestens('Mindestens eines', `Wie wahrscheinlich ist mindestens ein ${ding} fehlerhaft?`, n, p, 1),
     ]);
@@ -114,7 +114,7 @@ function sport(wer, pron, tat, wurf, stufe) {
   if (stufe === 'leicht') return teile(text, [sMu('Erwartung', `Wie viele Treffer sind bei ${n * 4} ${wurf} zu erwarten?`, n * 4, p), sAlle('Alle Treffer', `Wie wahrscheinlich trifft ${pron} bei ${n} Versuchen jedes Mal?`, n, p)]);
   if (stufe === 'mittel') {
     const k = n - zufall(1, 2);
-    return teile(`${text} Es folgen ${n} ${wurf}.`, [sGenau('Genau', `Wie wahrscheinlich sind genau ${k} Treffer?`, n, p, k), sMindestens('Mindestens', `Wie wahrscheinlich sind mindestens ${k} Treffer?`, n, p, k)]);
+    return teile(`${text} Es folgen ${n} ${wurf.replace(/n$/, '')}.`, [sGenau('Genau', `Wie wahrscheinlich sind genau ${k} Treffer?`, n, p, k), sMindestens('Mindestens', `Wie wahrscheinlich sind mindestens ${k} Treffer?`, n, p, k)]);
   }
   const ziel = wahl([0.95, 0.99]), k = zufall(3, 5);
   return teile(text, [
@@ -134,8 +134,8 @@ function ueberbuchung(o, stufe) {
     sMindestens('Überbucht', `Wie wahrscheinlich erscheinen mehr Personen, als es ${o.platz} gibt?`, n, p, s + 1),
     sHoechstens('Platz frei', `Wie wahrscheinlich bleibt mindestens ein Platz leer?`, n, p, s - 1),
   ]);
-  const grenze = wahl([0.1, 0.2]);
-  const pp = 0.9;
+  const pp = 0.8;
+  const grenze = wahl([0.1, 0.2].filter((g) => pp ** (s + 1) <= g)); // mindestens eine Überbuchung muss erlaubt sein
   let m = s;
   while (1 - kum(m + 1, pp, s) <= grenze) m++;
   return teile(`${o.wer} hat ${s} ${o.platz}. Erfahrungsgemäß erscheint jede gebuchte Person mit der Wahrscheinlichkeit ${prz(pp)}. Es sollen mehr ${o.karten} vergeben werden, als Plätze da sind.`, [
@@ -174,28 +174,28 @@ function merkmal(o, stufe) {
   const { p } = o;
   if (stufe === 'leicht') {
     const n = wahl([50, 100, 200]);
-    return teile(`${o.kopf} ${o.gruppe(n)}`, [sMu('Erwartung', `Wie viele davon ${o.frage} im Mittel?`, n, p), sKeiner('Niemand', `Wie wahrscheinlich ${o.keiner}?`, 10, p)].map((s, i) => { if (i === 1) s.frage = `Nun sind es nur 10 Personen. ${s.frage}`; return s; }));
+    return teile(`${o.kopf} ${o.gruppe(n)}`, [sMu('Erwartung', `Wie viele davon ${o.frage} im Mittel?`, n, p), sKeiner('Niemand', `Wie wahrscheinlich ${o.keiner}?`, 10, p)].map((s, i) => { if (i === 1) s.frage = `Nun sind es nur 10 ${o.wort || 'Personen'}. ${s.frage}`; return s; }));
   }
   const n = wahl([20, 25, 30, 50]);
   if (stufe === 'mittel') {
     const k = Math.max(2, Math.round(n * p));
-    return teile(`${o.kopf} ${o.gruppe(n)}`, [sMindestens('Mindestens eine', `Wie wahrscheinlich ${o.eine}?`, n, p, 1), sMindestens('Mehrere', `Wie wahrscheinlich sind es mindestens ${k} Personen?`, n, p, k)]);
+    return teile(`${o.kopf} ${o.gruppe(n)}`, [sMindestens('Mindestens eine', `Wie wahrscheinlich ${o.eine}?`, n, p, 1), sMindestens('Mehrere', `Wie wahrscheinlich sind es mindestens ${k} ${o.wort || 'Personen'}?`, n, p, k)]);
   }
   const ziel = wahl([0.9, 0.95, 0.99]);
   const nMin = kleinstesN(p, 1, ziel);
   return teile(o.kopf, [
-    sMindestN('Wie viele Personen?', `Wie viele Personen braucht man mindestens, damit mit mindestens ${prz(ziel)} Wahrscheinlichkeit mindestens eine dabei ist, die ${o.relativ}?`, p, 1, ziel),
-    sMindestens('Noch eine zweite', `Es kommen genau ${nMin} Personen. Wie wahrscheinlich sind dann mindestens zwei dabei, die ${o.relativ}?`, nMin, p, 2),
+    sMindestN(`Wie viele ${o.wort || 'Personen'}?`, `Wie viele ${o.wort || 'Personen'} braucht man mindestens, damit mit mindestens ${prz(ziel)} Wahrscheinlichkeit mindestens ${o.wort ? 'einer dabei ist, der' : 'eine dabei ist, die'} ${o.relativ}?`, p, 1, ziel),
+    sMindestens('Noch eine zweite', `Es kommen genau ${nMin} ${o.wort || 'Personen'}. Wie wahrscheinlich sind dann mindestens zwei dabei, die ${o.mehrere}?`, nMin, p, 2),
   ]);
 }
 const blut = (s) => {
   const [g, p] = wahl([['0 negativ', 0.06], ['B positiv', 0.09], ['A negativ', 0.06]]);
-  return merkmal({ p, kopf: `Etwa ${prz(p)} der Menschen in Deutschland haben die Blutgruppe ${g}.`, gruppe: (n) => `Zu einer Blutspende kommen ${n} zufällig ausgewählte Personen.`, frage: `haben ${g}`, keiner: `hat niemand ${g}`, eine: `hat mindestens eine Person ${g}`, relativ: `${g} hat` }, s);
+  return merkmal({ p, kopf: `Etwa ${prz(p)} der Menschen in Deutschland haben die Blutgruppe ${g}.`, gruppe: (n) => `Zu einer Blutspende kommen ${n} zufällig ausgewählte Personen.`, frage: `haben ${g}`, keiner: `hat niemand ${g}`, eine: `hat mindestens eine Person ${g}`, relativ: `${g} hat`, mehrere: `${g} haben` }, s);
 };
 const farbsehen = (s) => {
   const links = Math.random() < 0.5;
   const verb = links ? 'sind linkshändig' : 'haben eine Rot-Grün-Sehschwäche', p = links ? 0.1 : 0.08;
-  return merkmal({ p, kopf: links ? 'Etwa 10 % aller Menschen sind linkshändig.' : 'Etwa 8 % aller Männer haben eine Rot-Grün-Sehschwäche.', gruppe: (n) => `Es werden ${n} ${links ? 'Personen' : 'Männer'} zufällig ausgewählt.`, frage: verb, keiner: links ? 'ist niemand linkshändig' : 'hat keiner die Sehschwäche', eine: links ? 'ist mindestens eine Person linkshändig' : 'hat mindestens einer die Sehschwäche', relativ: links ? 'linkshändig ist' : 'die Sehschwäche hat' }, s);
+  return merkmal({ p, kopf: links ? 'Etwa 10 % aller Menschen sind linkshändig.' : 'Etwa 8 % aller Männer haben eine Rot-Grün-Sehschwäche.', gruppe: (n) => `Es werden ${n} ${links ? 'Personen' : 'Männer'} zufällig ausgewählt.`, frage: verb, keiner: links ? 'ist niemand linkshändig' : 'hat keiner die Sehschwäche', eine: links ? 'ist mindestens eine Person linkshändig' : 'hat mindestens einer die Sehschwäche', relativ: links ? 'linkshändig ist' : 'die Sehschwäche hat', mehrere: links ? 'linkshändig sind' : 'die Sehschwäche haben', wort: links ? undefined : 'Männer' }, s);
 };
 
 const KARTE = situationen([

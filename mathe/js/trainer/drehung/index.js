@@ -46,7 +46,7 @@ function punkt(stufe) {
   let p, r;
   do { p = [nichtNull(-5, 5), nichtNull(-5, 5)]; r = [nichtNull(-5, 5), nichtNull(-5, 5)]; } while (String(p) === String(r));
   const w = wahl([90, 180, 270]), q = dreh(p, w), rr = dreh(r, w);
-  return folge({ text: `Bei einer Drehung um den Ursprung wird \\(${P('P', p)}\\) auf \\(${P("P'", q)}\\) abgebildet.`, grafik: bild([O, ['P', p], ['P′', q, 1], ['R', r, 2]]), schritte: [
+  return folge({ text: `Bei einer Drehung um den Ursprung wird \\(${P('P', p)}\\) auf \\(${P("P'", q)}\\) abgebildet. Der Punkt \\(R\\) aus der Zeichnung wird genauso gedreht.`, grafik: bild([O, ['P', p], ['P′', q, 1], ['R', r, 2]]), schritte: [
     winkelSchritt(w, 'P', "P'"),
     koord({ id: 'k', name: "R'", soll: rr, titel: 'Zweiter Punkt', tipps: [`Dieselbe Drehung wirkt auf \\(${P('R', r)}\\).`, 'Übertrage die Regel, die du an P erkannt hast.'], falsch: andersHerum(r, w) }),
   ] });

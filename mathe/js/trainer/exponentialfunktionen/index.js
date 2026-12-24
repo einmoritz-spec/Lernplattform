@@ -42,7 +42,7 @@ function eigenschaften(stufe) {
       falsch: [
         ...(d ? [{ werte: [c], hinweis: `Die Verschiebung \\(${d > 0 ? `+ ${d}` : `- ${-d}`}\\) gehört auch dazu.` }, { werte: [d], hinweis: '\\(a^0\\) ist 1, nicht 0 – der Faktor \\(c\\) bleibt stehen.' }] : [{ werte: [0], hinweis: '\\(a^0\\) ist 1, nicht 0.' }]),
         ...(a !== 1 ? [{ werte: [c * a + d], hinweis: '\\(a^0 = 1\\), nicht \\(a\\).' }] : []),
-      ], loesung: `\\(f(0) = ${c === 1 ? '' : c === -1 ? '-' : `${z(c)} \\cdot `}1${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''} = ${z(c + d)} \\Rightarrow S_y(0 \\mid ${z(c + d)})\\)` }),
+      ], loesung: `\\(f(0) = ${c === 1 ? '' : c === -1 ? '-' : `${z(c)} \\cdot `}1${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''}${Math.abs(c) === 1 && !d ? '' : ` = ${z(c + d)}`} \\Rightarrow S_y(0 \\mid ${z(c + d)})\\)` }),
     auswahlSchritt({ id: 'mono', titel: 'Monotonie', frage: 'Wie verläuft der Graph?', optionen: VERLAUF, soll: wachsend ? 'wachsend' : 'fallend',
       tipps: [`Basis \\(a = ${z(a)}\\) ist ${a > 1 ? 'größer' : 'kleiner'} als 1${c < 0 ? ', aber der Vorfaktor ist negativ (Spiegelung an der x-Achse)' : ''}.`, 'Setze zwei Werte ein, z. B. \\(f(0)\\) und \\(f(1)\\), und vergleiche.'],
       hinweise: { konstant: 'Konstant wäre der Graph nur bei der Basis \\(a = 1\\).', [wachsend ? 'fallend' : 'wachsend']: c < 0 ? 'Der negative Vorfaktor spiegelt den Graphen an der x-Achse – das kehrt die Richtung um.' : `Bei \\(a ${a > 1 ? '> 1' : '< 1'}\\) wird \\(a^x\\) mit wachsendem \\(x\\) ${a > 1 ? 'größer' : 'kleiner'}.` },

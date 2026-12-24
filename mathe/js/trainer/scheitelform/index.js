@@ -36,7 +36,7 @@ function vorwaerts(stufe) {
   schritte.push(zahlSchritt({ id: 'sf', titel: 'Scheitelform', frage: `Schreibe \\(f\\) als \\(${fk(a)}(x + d)^2 + e\\).`, felder: [{ label: 'd =', soll: d }, { label: 'e =', soll: e }], tipps: ['\\(x^2 + px + \\left(\\frac{p}{2}\\right)^2 = \\left(x + \\frac{p}{2}\\right)^2\\) – die Ergänzung wieder abziehen.'], loesung: `\\(f(x) = ${sf(a, d, e)}\\)` }));
   schritte.push(zahlSchritt({ id: 'S', titel: 'Scheitelpunkt', frage: 'Gib den Scheitelpunkt \\(S(x_S \\mid y_S)\\) an.', felder: [{ label: 'x_S =', soll: xs }, { label: 'y_S =', soll: ys }], tipps: ['In \\((x + d)^2\\) ist \\(x_S = -d\\) (Vorzeichen drehen).'], loesung: `\\(S(${dz(xs)} \\mid ${dz(ys)})\\)`, falsch: [{ werte: [d, e], hinweis: 'Das Vorzeichen von \\(d\\) dreht sich: \\(x_S = -d\\).' }] }));
   if (stufe !== 'leicht') schritte.push(art(a));
-  const g = folge({ text: 'Bestimme die Scheitelform und den Scheitelpunkt.', tex: `f(x) = ${normal(a, b, c)}`, grafik: bild(f, xs, ys), schritte, grafikNach: (sid) => (sid === 'S' ? { punkte: scheitelPunkt(xs, ys) } : null) });
+  const g = folge({ text: 'Bestimme die Scheitelform und den Scheitelpunkt.', tex: `f(x) = ${normal(a, b, c)}`, grafik: { ...bild(f, xs, ys), funktionen: [] }, schritte, grafikNach: (sid) => (sid === 'S' ? { funktionen: [{ f, farbe: FARBEN[0] }], punkte: scheitelPunkt(xs, ys) } : null) });
   return g;
 }
 

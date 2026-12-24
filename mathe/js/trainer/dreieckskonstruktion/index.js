@@ -65,7 +65,7 @@ function kongruenz(stufe) {
   const c = zufall(5, 9), al = 5 * zufall(7, 15), be = 5 * zufall(7, 14), ga = 180 - al - be;
   const P = dreieckWSW(c, al, be);
   return folge({ text: `Gegeben sind \\(c = ${c}\\) cm, \\(\\alpha = ${al}^\\circ\\) und \\(\\gamma = ${ga}^\\circ\\).${planfigur(P, ['c', 'A', 'C'], { c: `${c} cm`, A: `${al}°`, C: `${ga}°` })}`, schritte: [
-    zahlSchritt({ id: 'b', titel: 'Passender Winkel', frage: 'Damit WSW gilt, brauchst du beide Winkel an der Seite \\(c\\). Wie groß ist \\(\\beta\\)?', felder: [{ label: '\\beta =', soll: be, nach: '^\\circ' }], tipps: ['Welche Winkel liegen an der Seite c?', 'Winkelsumme im Dreieck: 180°.'], loesung: `\\(\\beta = 180^\\circ - ${al}^\\circ - ${ga}^\\circ = ${be}^\\circ\\)` }),
+    zahlSchritt({ id: 'b', titel: 'Passender Winkel', frage: 'Für die Konstruktion brauchst du beide Winkel an der Seite \\(c\\). Wie groß ist \\(\\beta\\)?', felder: [{ label: '\\beta =', soll: be, nach: '^\\circ' }], tipps: ['Welche Winkel liegen an der Seite c?', 'Winkelsumme im Dreieck: 180°.'], loesung: `\\(\\beta = 180^\\circ - ${al}^\\circ - ${ga}^\\circ = ${be}^\\circ\\)` }),
     auswahlSchritt({ id: 'k', titel: 'Kongruenzsatz', frage: 'Mit welchem Satz kannst du jetzt konstruieren?', optionen: SATZ.slice(0, 3), soll: 'wsw', tipps: ['Gegeben sind nun c und die beiden Winkel an c.'], loesung: satzText('wsw') }),
     wahlSchritt('n', 'Nur Winkel', 'Und wenn nur die drei Winkel gegeben wären: Wie viele Dreiecke passen dazu?', 'Beliebig viele, verschieden groß', ['Genau eines', 'Keines'], ['Vergrößere ein Dreieck: Ändern sich die Winkel?']),
   ] });

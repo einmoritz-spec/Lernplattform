@@ -54,9 +54,9 @@ const modell = () => {
 
 // Maßstab bestimmen
 const bestimme = (k, wert, e, was) => {
-  const cm = r6(wert * (e === 'km' ? 100000 : 100)), M = r6(cm / k);
-  return teil({ titel: 'Maßstab bestimmen', frage: `${was}: ${dt(k)} cm im Plan sind ${dt(wert)} ${e} in Wirklichkeit. Gib die Maßstabszahl an.`, label: '1 :', soll: M, form: 'zahl',
-    tipps: [`Wandle ${dt(wert)} ${e} in cm um.`, `Wie viele cm in Wirklichkeit gehören zu 1 cm im Plan? Teile durch \\(${d(k)}\\).`],
+  const cm = r6(wert * (e === 'km' ? 100000 : 100)), M = r6(cm / k), wo = /karte/i.test(was) ? 'auf der Karte' : 'im Plan';
+  return teil({ titel: 'Maßstab bestimmen', frage: `${was}: ${dt(k)} cm ${wo} sind ${dt(wert)} ${e} in Wirklichkeit. Gib die Maßstabszahl an.`, label: '1 :', soll: M, form: 'zahl',
+    tipps: [`Wandle ${dt(wert)} ${e} in cm um.`, `Wie viele cm in Wirklichkeit gehören zu 1 cm ${wo}? Teile durch \\(${d(k)}\\).`],
     loesung: `${d(wert)}\\text{ ${e}} = ${d(cm)}\\text{ cm}, \\quad ${d(cm)} : ${d(k)} = ${d(M)} \\;\\Rightarrow\\; 1 : ${d(M)}` });
 };
 const bestimmeUndNutze = () => {

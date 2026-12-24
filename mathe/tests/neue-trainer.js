@@ -64,7 +64,7 @@ for (const [thema, ids] of Object.entries(UNTER)) for (const tid of ids) {
   for (const seed of [1, 2, 3]) {
     const b = await baue(await plane({ themen: [thema], d: 45, n: 'standard', h: 'tr', m: 'arbeit', teile: { [thema]: [tid] } }, seed));
     const ant = {};
-    b.aufgaben.forEach((x, i) => x.teile.forEach((t, j) => { const st = t.step; ant[`${i}:${j}`] = Array.isArray(st._soll) ? Object.fromEntries(st._soll.map((v, k) => [`v${k}`, fmt(v)])) : st._soll; }));
+    b.aufgaben.forEach((x, i) => x.teile.forEach((t, j) => { const st = t.step; const f = st.eingabe?.felder; ant[`${i}:${j}`] = Array.isArray(st._soll) ? Object.fromEntries(st._soll.map((v, k) => [f?.[k]?.name ?? `v${k}`, fmt(v)])) : st._soll; }));
     const r = bewerte(b, ant);
     nArbeit++;
     if (!b.aufgaben.some((x) => x.typ !== 'kurz')) melde(thema, tid, 'keine Aufgaben');

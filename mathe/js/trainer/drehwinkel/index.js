@@ -1,5 +1,5 @@
 // Trainer: Drehung um beliebige Winkel (Drehmatrix mit Sinus und Kosinus)
-import { zufall, wahl, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, zahlWert } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { FARBEN } from '../../ui/grafik.js';
 
@@ -58,9 +58,16 @@ function ursprung(stufe) {
   // rückwärts: Bildpunkt gegeben, Urpunkt gesucht
   const g = wahl([30, 45, 60, 120, 135]), P = [nichtNull(-5, 5), nichtNull(-5, 5)], Q = dre(P[0], P[1], g).map(r2);
   return folge({ text: `Eine Drehung um den Ursprung um \\(${g}^\\circ\\) gegen den Uhrzeigersinn hat den Bildpunkt \\(P'${P2(Q)}\\) geliefert (gerundet). Wo lag \\(P\\)? Runde auf ganze Zahlen.`, grafik: bild(O, Q, Q, false, "P'"), schritte: [
-    zahlSchritt({ id: 'w', titel: 'Rückdrehung', frage: 'Um welchen Winkel musst du \\(P\'\\) drehen, um wieder bei \\(P\\) zu landen? (Gegen den Uhrzeigersinn ist positiv.)', felder: [{ label: '\\varphi =', soll: -g, nach: '^\\circ' }], tipps: ['Du machst die Drehung rückgängig.', 'Gleicher Winkel, andere Richtung.'], loesung: `\\(\\varphi = -${g}^\\circ\\)`, falsch: [{ werte: [360 - g], hinweis: 'Das führt auch zum Ziel. Gib hier aber den negativen Winkel an.' }] }),
+    beideRichtungen(g, zahlSchritt({ id: 'w', titel: 'Rückdrehung', frage: 'Um welchen Winkel musst du \\(P\'\\) drehen, um wieder bei \\(P\\) zu landen? (Gegen den Uhrzeigersinn ist positiv.)', felder: [{ label: '\\varphi =', soll: -g, nach: '^\\circ' }], tipps: ['Du machst die Drehung rückgängig.', 'Gleicher Winkel, andere Richtung.'], loesung: `\\(\\varphi = -${g}^\\circ\\) (ebenso richtig: \\(${360 - g}^\\circ\\))` })),
     zahlSchritt({ tol: 0.05, id: 'q', titel: 'Urpunkt', frage: 'Berechne \\(P\\).', felder: [{ label: 'x =', soll: P[0] }, { label: 'y =', soll: P[1] }], tipps: [`Setze \\(P'\\) und \\(\\varphi = -${g}^\\circ\\) ein.`, MATRIX], loesung: formel(Q, -g, P, 'x', 'y') }),
   ], grafikNach: (sid) => (sid === 'q' ? bild(O, P, Q, true) : bild(O, Q, Q, false, "P'")) });
+}
+
+// -g und 360° - g führen zum selben Punkt: beides zählt
+function beideRichtungen(g, s) {
+  const pruefe = s.pruefe;
+  s.pruefe = (w) => (Math.abs(zahlWert(w.v0) - (360 - g)) < 0.011 ? { ok: true } : pruefe(w));
+  return s;
 }
 
 function kossin(stufe) {

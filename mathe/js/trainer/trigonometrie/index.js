@@ -341,7 +341,8 @@ function flaeche(stufe) {
     s1.loesung = s1.loesung.replace('\\text{ cm}^2', '\\text{ m}^2');
     s1.zusammenfassung = () => s1.loesung;
     s1.eingabe.felder[0].nach = '\\text{ m}^2';
-    const s2 = feld('preis', 'K', A * preis, { titel: 'Kosten', frage: `1 m² kostet ${preis} €. Was kostet das ganze ${was} (in €)?`, tipps: ['Fläche mal Preis pro Quadratmeter.'], weg: `${d2(A)} \\cdot ${preis}`, zeigt: '' });
+    const K = (Math.round(A * 100) / 100) * preis; // mit der gerundeten Fläche, wie im Lösungsweg
+    const s2 = feld('preis', 'K', K, { titel: 'Kosten', frage: `1 m² kostet ${preis} €. Was kostet das ganze ${was} (in €)?`, tipps: ['Fläche mal Preis pro Quadratmeter.'], weg: `${d2(A)} \\cdot ${preis}`, zeigt: '' });
     s2.pruefe = (v) => (nahe(v.x, A * preis, 0.01 * preis + 0.02) ? { ok: true } : { ok: false, hinweis: 'Fläche mal Preis pro Quadratmeter.' });
     return aufgabe({ T, bekannt: ['a', 'b', 'gamma'], gesucht: [], text: `${wer} hat zwei Seiten von \\(${dz(T.a)}\\) m und \\(${dz(T.b)}\\) m. Sie schließen den Winkel \\(\\gamma = ${T.gamma}^\\circ\\) ein.`, tex: `a = ${dz(T.a)}\\,\\text{m},\\quad b = ${dz(T.b)}\\,\\text{m},\\quad \\gamma = ${T.gamma}^\\circ`, schritte: [formel(), s1, s2] });
   }

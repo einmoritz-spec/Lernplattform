@@ -189,7 +189,9 @@ const jahre = () => {
   const K = wahl([1000, 2000, 5000]), p = wahl([3, 4, 5, 6, 8]), q = 1 + p / 100, ziel = K * wahl([1.2, 1.3, 1.5]);
   let n = 0, v = K;
   while (v <= ziel + 1e-6) { v *= q; n++; }
-  return teil({ titel: 'Wie viele Jahre?', frage: `${euro(K)} werden mit ${p} % Zinseszins angelegt. Nach wie vielen ganzen Jahren sind erstmals mehr als ${euro(ziel)} auf dem Konto?`, tex: 'n', soll: n, einheit: '\\text{ Jahre}', tipps: [`Multipliziere immer wieder mit \\(${z(q)}\\).`, 'Zähle mit, bis der Betrag überschritten ist.'], loesung: `${n} \\text{, denn } ${z(K)} \\cdot ${z(q)}^{${n}} \\approx ${z(v)} \\text{ und nach ${n - 1} Jahren erst } ${z(v / q)}` });
+  const t = teil({ titel: 'Wie viele Jahre?', frage: `${euro(K)} werden mit ${p} % Zinseszins angelegt. Nach wie vielen ganzen Jahren sind erstmals mehr als ${euro(ziel)} auf dem Konto?`, tex: 'n', soll: n, einheit: '\\text{ Jahre}', tipps: [`Multipliziere immer wieder mit \\(${z(q)}\\).`, 'Zähle mit, bis der Betrag überschritten ist.'] });
+  t.loesung = `\\(${z(K)} \\cdot ${z(q)}^{${n - 1}} \\approx ${z(v / q)} \\le ${z(ziel)},\\quad ${z(K)} \\cdot ${z(q)}^{${n}} \\approx ${z(v)} > ${z(ziel)} \\;\\Rightarrow\\; n = ${n}\\)`;
+  return t;
 };
 
 const POOLS = {

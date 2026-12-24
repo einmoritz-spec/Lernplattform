@@ -46,7 +46,7 @@ function backen(stufe) {
   if (stufe === 'leicht') {
     const s = zufall(9, 15) * 60 + wahl([0, 10, 20]);
     return { text: `${ablauf} Die Arbeit beginnt um ${uhr(s)} Uhr.`, teile: [
-      uhrzeit('a', 'In den Ofen', 'Wann ist die Vorbereitung fertig?', s + vor, ['Zähle die Vorbereitungszeit dazu.'], `${uhr(s)} Uhr + ${vor} min = ${uhr(s + vor)} Uhr`),
+      uhrzeit('a', 'Vorbereitung fertig', 'Wann ist die Vorbereitung fertig?', s + vor, ['Zähle die Vorbereitungszeit dazu.'], `${uhr(s)} Uhr + ${vor} min = ${uhr(s + vor)} Uhr`),
       uhrzeit('b', 'Ruhezeit vorbei', 'Wann ist die Ruhezeit vorbei?', s + vor + ruh, ['Beginne beim Ende der Vorbereitung.'], `${uhr(s + vor)} Uhr + ${ruh} min = ${uhr(s + vor + ruh)} Uhr`),
     ] };
   }
@@ -114,7 +114,9 @@ function faehre(stufe) {
       uhrzeit('b', 'Wieder am Festland', 'Wann ist die Familie wieder am Festland?', letzte + fahr, ['Letzte Abfahrt plus Fahrzeit.'], `${uhr(letzte)} Uhr + ${fahr} min = ${uhr(letzte + fahr)} Uhr`),
     ] };
   }
-  const bedarf = zufall(2, 3) * 60 + wahl([0, 15, 30]), spaet = [...hin].reverse().find((h) => h + fahr + bedarf <= letzte);
+  // mindestens 5 min Reserve, damit man die letzte Fähre nicht auf die Minute erreicht
+  let bedarf, spaet;
+  do { bedarf = zufall(2, 3) * 60 + wahl([0, 15, 30]); spaet = [...hin].reverse().find((h) => h + fahr + bedarf <= letzte); } while (letzte - spaet - fahr - bedarf < 5);
   return { text: `${text}Auf der Insel dauert der Rundweg ${hm(bedarf)}. Danach soll noch eine Fähre zurück erreicht werden.`, teile: [
     uhrzeit('a', 'Spätester Start', 'Welche ist die späteste Hinfahrt, nach der man den ganzen Rundweg noch schafft? Gib die Abfahrtszeit an.', spaet, ['Die letzte Rückfahrt ist die Grenze. Rechne rückwärts.', `Spätestens um ${uhr(letzte - bedarf)} Uhr muss man auf der Insel sein.`], `${uhr(spaet)} Uhr, denn ${uhr(spaet)} Uhr + ${fahr} min + ${hm(bedarf)} = ${uhr(spaet + fahr + bedarf)} Uhr`),
     dauer('b', 'Reserve', `Wie viel Zeit bleibt dann bis zur letzten Rückfahrt noch übrig?`, letzte - spaet - fahr - bedarf, ['Letzte Rückfahrt minus Ende des Rundwegs.'], `${uhr(letzte)} Uhr − ${uhr(spaet + fahr + bedarf)} Uhr = ${hm(letzte - spaet - fahr - bedarf)}`),
@@ -191,7 +193,10 @@ function rucksack(stufe) {
 }
 function bretter(stufe) {
   const wer = NAME(), was = wahl([['ein Regal', 'Brett', 'Bretter'], ['ein Vogelhaus', 'Leiste', 'Leisten'], ['einen Rahmen', 'Leiste', 'Leisten']]);
-  const stueck = zufall(7, 17) * 5, n = zufall(3, 6), lang = wahl([300, 360, 400, 450].filter((x) => x > n * stueck)) ?? 600, gesamt = n * stueck, rest = lang - gesamt;
+  let stueck, n, lang;
+  // schwer: Die Stange darf nicht restlos aufgehen, sonst geht es in Wirklichkeit wegen der Sägeschnitte nicht
+  do { stueck = zufall(7, 17) * 5; n = zufall(3, 6); lang = wahl([300, 360, 400, 450].filter((x) => x > n * stueck)) ?? 600; } while (stufe === 'schwer' && lang % stueck === 0);
+  const gesamt = n * stueck, rest = lang - gesamt;
   const text = `${wer} baut ${was[0]} und braucht ${n} Stücke zu je ${mcm(stueck)}. Gesägt wird aus einer ${mcm(lang)} langen ${was[1] === 'Brett' ? 'Latte' : 'Leiste'}.`;
   const a = zweiFelder('a', 'Benötigte Länge', 'Wie lang sind alle Stücke zusammen?', gesamt, 100, 'm', 'cm', ['Rechne in cm: Anzahl mal Länge.', '100 cm sind 1 m.'], `${n} · ${stueck} cm = ${gesamt} cm = ${mcm(gesamt)}`);
   if (stufe === 'leicht') return { text, teile: [a, zahl('b', 'Rest', 'Wie viele Zentimeter bleiben übrig?', rest, ['Ganze Länge minus gebrauchte Länge.'], `${lang} cm − ${gesamt} cm = ${rest} cm`, 'cm')] };
@@ -200,10 +205,10 @@ function bretter(stufe) {
     return { text: `${text} Bei jedem der ${n} Schnitte gehen ${s} mm als Sägespäne verloren.`, teile: [a, zahl('b', 'Rest', 'Wie lang ist der Rest? Gib ihn in cm an.', r(rest - verschnitt), ['Berechne zuerst, was durch das Sägen verloren geht.', `\\(${n} \\cdot ${s}\\) mm \\(= ${d(verschnitt)}\\) cm`], `${lang} cm − ${gesamt} cm − ${d(verschnitt).replace('{,}', ',')} cm = ${dt(r(rest - verschnitt))} cm`, 'cm')] };
   }
   const k = zufall(3, 8), alle = k * n, pro = Math.floor(lang / stueck), latten = Math.ceil(alle / pro);
-  return { text: `${wer} leitet eine Werk-AG. ${k} Kinder bauen ${was[0]}, jedes braucht ${n} Stücke zu je ${mcm(stueck)}. Gekauft werden Stangen von ${mcm(lang)} Länge. Stücke dürfen nicht zusammengeklebt werden.`, teile: [
+  return { text: `${wer} leitet eine Werk-AG. ${k} Kinder bauen ${was[0]}, jedes braucht ${n} Stücke zu je ${mcm(stueck)}. Gekauft werden Stangen von ${mcm(lang)} Länge. Stücke dürfen nicht zusammengeklebt werden. Rechne ohne Verlust durch das Sägen.`, teile: [
     zahl('a', 'Stücke je Stange', 'Wie viele Stücke kann man aus einer Stange sägen?', pro, ['Wie oft passt ein Stück in die Stange?', 'Runde ab.'], `${lang} : ${stueck} ergibt ${pro} ganze Stücke`),
     zahl('b', 'Anzahl der Stangen', 'Wie viele Stangen müssen gekauft werden?', latten, [`Wie viele Stücke braucht man insgesamt?`, 'Hier musst du aufrunden.'], `${k} · ${n} = ${alle} Stücke, ${alle} : ${pro} aufgerundet: ${latten}`),
-    zweiFelder('c', 'Gesamter Verschnitt', 'Wie viel Holz bleibt insgesamt übrig (Sägespäne nicht mitgerechnet)?', latten * lang - alle * stueck, 100, 'm', 'cm', ['Gekaufte Länge minus gebrauchte Länge.'], `${latten * lang} cm − ${alle * stueck} cm = ${mcm(latten * lang - alle * stueck)}`),
+    zweiFelder('c', 'Gesamter Verschnitt', 'Wie viel Holz bleibt insgesamt übrig?', latten * lang - alle * stueck, 100, 'm', 'cm', ['Gekaufte Länge minus gebrauchte Länge.'], `${latten * lang} cm − ${alle * stueck} cm = ${mcm(latten * lang - alle * stueck)}`),
   ] };
 }
 

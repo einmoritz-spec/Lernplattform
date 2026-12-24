@@ -540,7 +540,7 @@ function optimierung(V) {
       zusammenfassung: () => `\\(${name}'(x) = ${abl.tex()},\\quad ${name}''(x) = ${abl2.tex()}\\)`,
     }),
     x: () => {
-      const X_REGEL = `Setze \\(${name}'(x) = 0\\) und löse nach \\(x\\) auf – ${abl.grad === 1 ? 'eine lineare Gleichung' : 'quadratische Gleichung: pq-Formel oder nach \\(x^2\\) auflösen'}.`;
+      const X_REGEL = `Setze \\(${name}'(x) = 0\\) und löse nach \\(x\\) auf – ${abl.grad === 1 ? 'eine lineare Gleichung' : abl.k[0].null ? 'ohne Zahl ohne \\(x\\): \\(x\\) ausklammern' : abl.k[1].null ? 'nach \\(x^2\\) auflösen und die Wurzel ziehen' : 'quadratische Gleichung: pq-Formel'}.`;
       return {
       id: 'x', titel: 'Extremstelle',
       frage: `Löse \\(${name}'(x) = 0\\). Welche Lösung ist sinnvoll? Krumme Werte auf zwei Nachkommastellen.`,
@@ -575,7 +575,7 @@ function optimierung(V) {
         if (Math.abs(v - abl.wert(xE)) < 0.011 && Math.abs(wert) > 0.011) return { ok: false, hinweis: `Das ist \\(${name}'(x) = 0\\) an der Extremstelle. Setze \\(x\\) in \\(${name}\\) ein, nicht in die Ableitung.` };
         return { ok: false, hinweis: WERT_REGEL };
       },
-      tipps: [WERT_REGEL, `\\(${name}(x) = ${ziel.tex()}\\): Setze \\(x \\approx ${zahl(xE)}\\) ein und rechne Potenzen vor Punkt vor Strich.`],
+      tipps: [WERT_REGEL, `\\(${name}(x) = ${ziel.tex()}\\): Setze \\(x ${Number.isInteger(+xE.toFixed(9)) ? '=' : '\\approx'} ${zahl(xE)}\\) ein und rechne Potenzen vor Punkt vor Strich.`],
       loesung: `\\(${name}_{\\max} ${Math.abs(wert - +wert.toFixed(2)) < 1e-9 ? '=' : '\\approx'} ${zahl(wert)}\\ \\text{${V.einheit}}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(${name}_{\\max} ${Math.abs(wert - +wert.toFixed(2)) < 1e-9 ? '=' : '\\approx'} ${zahl(wert)}\\ \\text{${V.einheit}}\\)`,
       };

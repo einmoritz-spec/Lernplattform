@@ -60,6 +60,7 @@ const BOEGEN = [
   { name: 'Ein parabelförmiger Tunnelquerschnitt', paare: [[8, 6], [8, 8], [10, 5], [12, 9], [16, 8]], bogen: 'Der Tunnel', obj: 'der Tunnel', fahr: 'Ein Lastwagen', teil: 'über der Fahrbahn', boden: 'am Boden' },
   { name: 'Ein parabelförmiges Hallentor', paare: [[8, 6], [8, 8], [10, 5], [12, 9]], bogen: 'Das Tor', obj: 'das Tor', fahr: 'Ein Transporter', teil: 'über dem Boden', boden: 'am Boden' },
 ];
+const ggT = (a, b) => (b ? ggT(b, a % b) : a);
 function bruecke(stufe) {
   const K = wahl(BOEGEN), [w, H] = wahl(K.paare), x1 = w / 4;
   const a = -H / (w / 2) ** 2, f = (x) => a * x * x + H, hh = H / 2, bb = 2 * Math.sqrt((hh - H) / a);
@@ -70,7 +71,7 @@ function bruecke(stufe) {
   const breite = Z({ titel: 'Breite in halber Höhe', frage: `Wie breit ist ${K.obj} in ${zk(hh)} m Höhe? (zwei Nachkommastellen)`, felder: [{ label: 'b \\approx', soll: bb, nach: '\\text{ m}' }], tipps: [`Löse \\(f(x) = ${zt(hh)}\\).`, 'Die Breite reicht von \\(-x\\) bis \\(x\\).'], loesung: `\\(x = \\pm ${zt(bb / 2)} \\Rightarrow b \\approx ${zt(bb)}\\text{ m}\\)` });
   if (stufe === 'leicht') {
     const term = `${zt(a, 6)}x^2 + ${H}`;
-    return { text: `${K.name} wird durch \\(f(x) = -\\frac{${H}}{${zt((w / 2) ** 2)}}x^2 + ${H}\\) beschrieben (\\(x\\) und \\(f(x)\\) in m, Ursprung in der Mitte ${K.boden}).`, teile: [
+    return { text: `${K.name} wird durch \\(f(x) = -\\frac{${H / ggT(H, (w / 2) ** 2)}}{${(w / 2) ** 2 / ggT(H, (w / 2) ** 2)}}x^2 + ${H}\\) beschrieben (\\(x\\) und \\(f(x)\\) in m, Ursprung in der Mitte ${K.boden}).`, teile: [
       Z({ titel: 'Höhe in der Mitte', frage: `Wie hoch ist ${K.obj} in der Mitte?`, felder: [{ label: 'f(0) =', soll: H, nach: '\\text{ m}' }], tipps: ['In der Mitte ist \\(x = 0\\).'], loesung: `\\(f(0) = ${H}\\text{ m}\\)` }),
       hoehe,
       Z({ titel: 'Gesamtbreite', frage: `Wie breit ist ${K.obj} ${K.boden}?`, felder: [{ label: 'b =', soll: w, nach: '\\text{ m}' }], tipps: ['Dort ist \\(f(x) = 0\\).', 'Die Breite ist der Abstand der beiden Nullstellen.'], loesung: `\\(x = \\pm ${zt(w / 2)}\\), also \\(b = ${w}\\text{ m}\\)` })], grafik };
@@ -109,7 +110,7 @@ function gewinn(stufe) {
   }
   if (stufe === 'mittel') {
     return { text, teile: [
-      Z({ titel: 'Gewinnschwelle', frage: 'Ab welcher Menge wird Gewinn gemacht? (zwei Nachkommastellen)', felder: [{ label: 'x \\approx', soll: x1 }], tipps: ['Die Gewinnschwelle ist die kleinere Nullstelle von \\(G\\).'], loesung: `\\(x \\approx ${zt(x1)}\\), also ab ${Math.floor(x1) + 1} ${E[1]}` }), max], grafik };
+      Z({ titel: 'Gewinnschwelle', frage: `Ab wie vielen ${E[1]} wird Gewinn gemacht? (ganze Zahl)`, felder: [{ label: 'x =', soll: Math.floor(x1 + 1e-9) + 1 }], tol: 0, tipps: ['Die Gewinnschwelle ist die kleinere Nullstelle von \\(G\\).', 'Gewinn wird erst oberhalb dieser Stelle gemacht. Runde auf die nächste ganze Zahl auf.'], loesung: `\\(G(x) = 0\\) bei \\(x \\approx ${zt(x1)}\\), also ab ${Math.floor(x1 + 1e-9) + 1} ${E[1]}` }), max], grafik };
   }
   return { text, teile: [
     Z({ titel: 'Gewinnzone', frage: 'Zwischen welchen Mengen \\(x_1 < x_2\\) wird Gewinn gemacht?', felder: [{ label: 'x_1 =', soll: x1 }, { label: 'x_2 =', soll: x2 }], tipps: ['Bestimme die Nullstellen von \\(G\\).', 'Teile zuerst durch den Faktor vor \\(x^2\\).'], loesung: `\\(${gt.replace('G(x) = ', '')} = 0 \\Rightarrow x_1 = ${x1},\\ x_2 = ${x2}\\)` }),

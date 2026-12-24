@@ -35,7 +35,7 @@ function bakterien(stufe) {
         [r(2 / k, 4), `Der Faktor gilt für eine Stunde und wird ${k}-mal multipliziert: \\(a^{${k}} = 2\\).`],
         [r(2 ** k, 4), `Gesucht ist die Zahl, die ${k}-mal mit sich multipliziert 2 ergibt – also die ${k}-te Wurzel, nicht \\(2^{${k}}\\).`],
       ]),
-      tipps: ['In \\(k\\) Stunden wird \\(k\\)-mal mit \\(a\\) multipliziert: \\(a^k = 2\\).', `\\(a^{${k}} = 2\\Rightarrow a = \\sqrt[${k}]{2}\\), also \\(2^{1/${k}}\\) in den Taschenrechner.`], loesung: `\\(a = \\sqrt[${k}]{2} \\approx ${zt(a, 4)}\\) (also etwa ${zt((a - 1) * 100, 1)} % pro Stunde)` }),
+      tipps: ['In \\(k\\) Stunden wird \\(k\\)-mal mit \\(a\\) multipliziert: \\(a^k = 2\\).', `\\(a^{${k}} = 2\\Rightarrow a = \\sqrt[${k}]{2}\\), also \\(2^{1/${k}}\\) in den Taschenrechner.`], loesung: `\\(a = \\sqrt[${k}]{2} \\approx ${zt(a, 4)}\\) (also etwa \\(${zt((a - 1) * 100, 1)}\\,\\%\\) pro Stunde)` }),
   ];
   if (stufe !== 'leicht') teile.push(Z({ titel: 'Zeitpunkt', frage: `Nach wie vielen Stunden ist die Anzahl auf das ${faktor}-Fache gewachsen? (zwei Nachkommastellen)`, felder: [{ label: 't \\approx', soll: tz, nach: '\\text{ h}' }],
     falsch: nur([tz], [
@@ -156,7 +156,7 @@ function gezeiten(stufe = 'mittel') {
           [[A0, -A0], 'Das sind die Abweichungen vom Mittelwert. Der Mittelwert \\(' + d + '\\) kommt noch dazu.'],
           [[d, d], 'Der Mittelwert ist weder Hoch- noch Niedrigwasser: Gehe die Amplitude nach oben bzw. unten.'],
         ]),
-        tipps: ['Mittelwert ± Amplitude.', `Der Mittelwert ist ${d} m, die Amplitude ${zt(A0)} m: \\(${d} + ${zt(A0)}\\) und \\(${d} - ${zt(A0)}\\).`], loesung: `\\(W_{\\max} = ${zt(d + A0)}\\text{ m},\\ W_{\\min} = ${zt(d - A0)}\\text{ m}\\)` }),
+        tipps: ['Mittelwert ± Amplitude.', `Der Mittelwert ist ${d} m, die Amplitude \\(${zt(A0)}\\) m: \\(${d} + ${zt(A0)}\\) und \\(${d} - ${zt(A0)}\\).`], loesung: `\\(W_{\\max} = ${zt(d + A0)}\\text{ m},\\ W_{\\min} = ${zt(d - A0)}\\text{ m}\\)` }),
       Z({ titel: 'Zeit zwischen zwei Hochwassern', frage: 'Wie viele Stunden liegen zwischen zwei Hochwassern?', felder: [{ label: 'p =', soll: 12, nach: '\\text{ h}' }],
         falsch: nur([12], [
           [6, 'Das ist nur die halbe Periode: Zeit von Hochwasser bis Niedrigwasser.'],
@@ -170,8 +170,8 @@ function gezeiten(stufe = 'mittel') {
           [A0 * Math.sin((Math.PI / 6) * t1), `Der Mittelwert (${d} m) fehlt.`],
           [A0 * Math.sin(t1) + d, 'Im Sinus steht \\(\\frac{\\pi}{6} \\cdot t\\), nicht nur \\(t\\).'],
         ]),
-        tipps: ['Einsetzen, Bogenmaß.', `Berechne zuerst \\(\\frac{\\pi}{6} \\cdot ${t1}\\), davon den Sinus, mal ${zt(A0)}, plus ${d}.`], loesung: `\\(W(${t1}) \\approx ${zt(W(t1))}\\text{ m}\\)` }),
-      Z({ titel: 'Zeitpunkt', frage: `Wann erreicht das Wasser nach Mitternacht zum ersten Mal ${zt(wz)} m?`, felder: [{ label: 't =', soll: tz, nach: '\\text{ Uhr}' }],
+        tipps: ['Einsetzen, Bogenmaß.', `Berechne zuerst \\(\\frac{\\pi}{6} \\cdot ${t1}\\), davon den Sinus, mal \\(${zt(A0)}\\), plus ${d}.`], loesung: `\\(W(${t1}) \\approx ${zt(W(t1))}\\text{ m}\\)` }),
+      Z({ titel: 'Zeitpunkt', frage: `Wann erreicht das Wasser nach Mitternacht zum ersten Mal \\(${zt(wz)}\\) m?`, felder: [{ label: 't =', soll: tz, nach: '\\text{ Uhr}' }],
         falsch: nur([tz], [
           [(Math.PI / 6) * tz, 'Das ist der Wert von \\(\\frac{\\pi}{6} t\\), also das Argument des Sinus. Löse noch nach \\(t\\) auf.'],
           [30 * tz, 'Hier wird im Bogenmaß gerechnet, nicht in Grad.'],

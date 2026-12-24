@@ -93,7 +93,7 @@ function tank(stufe) {
   if (stufe === 'leicht') return { text, teile: [fn, wert('W', t1, f, '\\text{ l}', `Wie viel Wasser ist es nach ${t1} Minuten?`, 'Menge')], grafik };
   const ziel = leeren ? v0 : voll, t = (ziel - start) / m;
   return { text, teile: [fn,
-    Z({ titel: leeren ? 'Restmenge erreicht' : 'Füllzeit', frage: leeren ? `Nach wie vielen Minuten sind noch ${ziel} Liter übrig?` : `Nach wie vielen Minuten ist ${K.V.toLowerCase()} voll?`, felder: [{ label: 't =', soll: t, nach: '\\text{ min}' }], tipps: [`\\(W(t) = ${ziel}\\)`, 'Nach \\(t\\) auflösen.'], loesung: `\\(${leeren ? vonStart(start, m, 't') : lin(m, start, 't')} = ${ziel} \\Rightarrow t = ${zt(t)}\\)` }),
+    Z({ titel: leeren ? 'Restmenge erreicht' : 'Füllzeit', frage: leeren ? `Nach wie vielen Minuten sind noch ${ziel} Liter übrig?` : `Nach wie vielen Minuten ist ${K.V.charAt(0).toLowerCase() + K.V.slice(1)} voll?`, felder: [{ label: 't =', soll: t, nach: '\\text{ min}' }], tipps: [`\\(W(t) = ${ziel}\\)`, 'Nach \\(t\\) auflösen.'], loesung: `\\(${leeren ? vonStart(start, m, 't') : lin(m, start, 't')} = ${ziel} \\Rightarrow t = ${zt(t)}\\)` }),
     Z({ titel: 'Steigung deuten', frage: `Um wie viele Liter ${leeren ? 'nimmt die Menge in einer Viertelstunde ab' : 'nimmt die Menge in einer Viertelstunde zu'}?`, felder: [{ label: '\\text{Änderung} =', soll: 15 * q, nach: '\\text{ l}' }], tipps: ['Die Steigung gibt die Änderung pro Minute an.'], loesung: `\\(15 \\cdot ${q} = ${15 * q}\\)` }),
   ], grafik };
 }

@@ -29,7 +29,7 @@ const LEICHT = [
   als('definition', () => { const k = zufall(-3, 5); const arg = 10 ** k; const at = arg < 1 ? String(arg).replace('.', '{,}') : tsd(arg); return zahlTeil({ tex: `\\lg(${at})`, soll: k, tipps: ['\\(\\lg\\) ist der Logarithmus zur Basis 10.'], loesung: `\\lg(${at}) = ${k}` }); }),
   als('definition', () => { const k = zufall(2, 6); return zahlTeil({ tex: `\\ln\\left(e^{${k}}\\right)`, soll: k, tipps: ['\\(\\ln\\) und \\(e^x\\) heben sich auf.'], loesung: `\\ln(e^{${k}}) = ${k}` }); }),
   als('definition', () => { const b = wahl([2, 3, 4, 9]); return zahlTeil({ tex: `\\log_{${b}}(\\sqrt{${b}})`, soll: 0.5, tipps: ['\\(\\sqrt{b} = b^{\\frac{1}{2}}\\)'], loesung: `\\log_{${b}}(\\sqrt{${b}}) = \\frac{1}{2}` }); }),
-  als('definition', () => { const b = wahl([2, 5, 7, 10]); return zahlTeil({ tex: `\\log_{${b}}(1)`, soll: 0, tipps: ['Jede Zahl hoch 0 ist 1.'], loesung: `\\log_{${b}}(1) = 0` }); }),
+  als('definition', () => { const b = wahl([2, 5, 7]); return zahlTeil({ tex: `\\log_{${b}}(1)`, soll: 0, tipps: ['Jede Zahl hoch 0 ist 1.'], loesung: `\\log_{${b}}(1) = 0` }); }),
 ];
 
 const EXTRA = {

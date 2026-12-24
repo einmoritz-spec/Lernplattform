@@ -7,6 +7,13 @@ export const titel = 'Monte-Carlo-Simulation';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 const anz = (label, soll) => ({ label, soll, typ: 'anzahl' });
 
+// wer mit dem auf drei Stellen gerundeten Anteil weiterrechnet, liegt ebenfalls richtig
+function auchGerundet(tol, soll, schritt) {
+  const genau = schritt.pruefe;
+  schritt.pruefe = (w) => (Math.abs(Number(String(w.v0).replace(/[\s.]/g, '')) - soll) <= tol + 1e-9 ? { ok: true } : genau(w));
+  return schritt;
+}
+
 // ---------- Hochrechnen ----------
 const SIMS = [
   ['Ein Programm simuliert', 'Würfe mit zwei Würfeln', 'Pasch'],
@@ -28,7 +35,7 @@ function hochrechnen(stufe) {
     const p = wahl([0.2, 0.3, 0.4, 0.6, 0.7]), ks = [0, 1, 2].map(() => Math.round(200 * p) + zufall(-12, 12)), K = ks[0] + ks[1] + ks[2], h = K / 600, f = wahl([10, 20, 50]);
     return folge({ text: `${wer} dreimal je 200 ${was}. „${e}“ trat ${ks[0]}-mal, ${ks[1]}-mal und ${ks[2]}-mal ein.`, schritte: [
       S({ id: 'h', titel: 'Zusammenfassen', frage: 'Wie groß ist die relative Häufigkeit über alle Versuche? Runde auf drei Nachkommastellen.', felder: [{ label: 'h \\approx', soll: h, typ: 'w' }], tipps: ['Addiere die Treffer und teile durch die Gesamtzahl der Versuche.', 'Es sind 600 Versuche.'], loesung: `\\(h = \\frac{${ks.join(' + ')}}{600} = \\frac{${K}}{600} ${gl(h)}\\)` }),
-      S({ id: 'e', titel: 'Hochrechnung', frage: `Wie oft erwartest du „${e}“ bei \\(${gz(600 * f)}\\) Versuchen?`, felder: [anz('\\text{Anzahl} \\approx', K * f)], tipps: ['Die 600 Versuche passen mehrmals in die große Zahl.'], loesung: `\\(\\frac{${K}}{600} \\cdot ${gz(600 * f)} = ${gz(K * f)}\\)` }),
+      auchGerundet(600 * f * 0.0005, K * f, S({ id: 'e', titel: 'Hochrechnung', frage: `Wie oft erwartest du „${e}“ bei \\(${gz(600 * f)}\\) Versuchen?`, felder: [anz('\\text{Anzahl} \\approx', K * f)], tipps: ['Die 600 Versuche passen mehrmals in die große Zahl.'], loesung: `\\(\\frac{${K}}{600} \\cdot ${gz(600 * f)} = ${gz(K * f)}\\)` })),
     ] });
   }
   const s = wahl([5, 6, 7, 9]), paare = 36, l = []; for (let a = 1; a <= 6; a++) for (let b = 1; b <= 6; b++) if (a + b === s) l.push(1);
@@ -111,7 +118,7 @@ function simulation(stufe) {
   const w = wahl([3, 4]), r = block(w, () => zufall(1, 6));
   const treffer = r.filter((x) => x.includes('6')).length, exakt = 100 * (1 - (5 / 6) ** w);
   return folge({ text: `Es wird ${w}-mal gewürfelt. Gesucht ist die Wahrscheinlichkeit für mindestens eine 6. Zehn simulierte Durchgänge:${liste(r)}`, schritte: [
-    S({ id: 't', titel: 'Treffer zählen', frage: 'In wie vielen Durchgängen kommt mindestens eine 6 vor?', felder: [anz('\\text{Treffer} =', treffer)], tipps: ['Jeder Block ist ein Durchgang.'], loesung: `${treffer} Blöcke enthalten eine 6.` }),
+    S({ id: 't', titel: 'Treffer zählen', frage: 'In wie vielen Durchgängen kommt mindestens eine 6 vor?', felder: [anz('\\text{Treffer} =', treffer)], tipps: ['Jeder Block ist ein Durchgang.'], loesung: `Blöcke mit mindestens einer 6: ${treffer}` }),
     S({ id: 's', titel: 'Schätzung', frage: 'Welche Wahrscheinlichkeit in Prozent schätzt die Simulation?', felder: [{ label: 'P \\approx', soll: treffer * 10, typ: 'p', nach: '\\%' }], tipps: ['Treffer durch 10 Durchgänge.'], loesung: `\\(\\frac{${treffer}}{10} = ${treffer * 10}\\,\\%\\)` }),
     S({ id: 'x', titel: 'Exakter Wert', frage: 'Berechne die exakte Wahrscheinlichkeit über das Gegenereignis in Prozent, eine Nachkommastelle.', felder: [{ label: 'P =', soll: exakt, typ: 'p', nach: '\\%' }], tipps: [`Gegenereignis: bei allen ${w} Würfen keine 6.`, `\\(P = 1 - \\left(\\frac{5}{6}\\right)^{${w}}\\)`], loesung: `\\(1 - \\left(\\frac{5}{6}\\right)^{${w}} ${pz(exakt / 100)}\\)` }),
     besser(),

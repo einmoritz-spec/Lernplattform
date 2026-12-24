@@ -119,7 +119,7 @@ function pyr(stufe) {
     return folge({ text: `Eine quadratische Pyramide hat die Grundkante ${a} cm und die Seitenkante ${s} cm.${bild(a, h, { ta: `${a} cm`, ts: `${s} cm`, th: 'h', td: 'd/2' })}`, schritte: [
       Z('d', 'Halbe Diagonale', 'Wie lang ist die halbe Diagonale der Grundfläche?', '\\tfrac{d}{2}', hd, ['\\(d = a\\sqrt{2}\\)'], `\\tfrac{${a}\\sqrt{2}}{2}`, 'cm'),
       Z('h', 'Höhe', 'Wie hoch ist die Pyramide?', 'h', h, ['Dreieck aus \\(h\\), \\(\\tfrac{d}{2}\\) und \\(s\\).', '\\(h = \\sqrt{s^2 - (\\tfrac{d}{2})^2}\\)'], `\\sqrt{${s * s} - ${(a * a) / 2}}`, 'cm'),
-      zahlSchritt({ id: 'v', titel: 'Volumen', frage: 'Wie groß ist das Volumen? Runde auf zwei Nachkommastellen.', felder: [{ label: 'V \\approx', soll: r2(V), nach: '\\text{ cm}^3' }], tol: r2((a * a) / 3 * 0.006 + 0.01), tipps: ['\\(V = \\frac{1}{3} a^2 h\\)'], loesung: `\\(V = \\frac{1}{3} \\cdot ${a * a} \\cdot ${nt(h)} \\approx ${nt(V)}\\text{ cm}^3\\)` }),
+      zahlSchritt({ id: 'v', titel: 'Volumen', frage: 'Wie groß ist das Volumen? Runde auf zwei Nachkommastellen.', felder: [{ label: 'V \\approx', soll: r2(V), nach: '\\text{ cm}^3' }], tol: r2((a * a) / 3 * 0.006 + 0.01), tipps: ['\\(V = \\frac{1}{3} a^2 h\\)'], loesung: `\\(V = \\frac{1}{3} \\cdot ${a * a} \\cdot h \\approx ${nt(V)}\\text{ cm}^3\\) (mit dem ungerundeten \\(h\\) gerechnet)` }),
     ] });
   }
   const fk = wahl([1, 2]), [x, y, z] = wahl([[3, 4, 5], [6, 8, 10], [5, 12, 13], [9, 12, 15], [8, 15, 17], [12, 9, 15]]).map((v) => v * fk), a = 2 * x, h = y, V = (a * a * h) / 3;

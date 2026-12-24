@@ -107,7 +107,7 @@ export function neueAufgabe(stufe, art) {
   const p = (v) => (rel ? v : v / N);
   const pA = p(zA), pB = p(sB), pAB = p(ab);
   const bruch = (a, b) => `\\dfrac{${zeig(a, rel)}}{${zeig(b, rel)}}`;
-  const kopfAbs = `${sz.text} Es wurden ${N} ${sz.wer} erfasst. Die Zahlen aus der Tafel:`;
+  const kopfAbs = `${sz.text} Es wurden ${N} ${sz.wer} erfasst. Ein Teil der Vierfeldertafel ist schon ausgefüllt.`;
   let fest, text, fragen;
 
   const sPA = () => wkt('pa', 'Wahrscheinlichkeit', `Wie wahrscheinlich ist es, dass bei einem zufällig gewählten Fall „${sz.zeilen[0]}“ zutrifft?`, `P(${A}) =`, pA, [`Summe der Zeile „${sz.zeilen[0]}“ durch die Gesamtzahl.`, `\\(${bruch(zA, N)}\\)`], [[pB, 'Das ist die Spalte. Gesucht ist die Zeile.'], [pAB, 'Das ist nur das Innenfeld.']], `\\(P(${A}) ${gl(pA)}\\)`);

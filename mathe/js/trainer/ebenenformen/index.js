@@ -205,7 +205,7 @@ function normalenform(stufe) {
   if (stufe === 'leicht') {
     return H.aufgabe({ text: 'Die Ebene ist in Normalenform gegeben. Wandle sie in Koordinatenform um.', tex: NF, schritte: [
       H.zahl({ id: 'd', titel: 'Rechte Seite', frage: `\\(E\\colon\\ ${H.linear(n)} = d\\). Bestimme \\(d\\).`, label: 'd =', soll: d, tipps: ['Ausmultiplizieren: \\(\\vec{x} \\cdot \\vec{n} - \\vec{a} \\cdot \\vec{n} = 0\\).', `\\(d = ${H.rechnung(A, n)}\\)`], loesung: `\\(d = \\vec{a} \\cdot \\vec{n} = ${d}\\)` }),
-      H.auswahlSchritt({ id: 'p', titel: 'Punktprobe', frage: `Liegt \\(${pTex(R.add(A, n), 'P')}\\) in \\(E\\)?`, optionen: [{ id: 'ja', text: 'ja' }, { id: 'nein', text: 'nein' }], soll: 'nein', tipps: ['Setze \\(P\\) in die Koordinatenform ein.', '\\(P\\) entsteht, wenn man von \\(A\\) aus senkrecht zur Ebene geht.'], loesung: `Nein: links ergibt sich \\(${R.skalar(n, R.add(A, n))} \\neq ${d}\\).` }),
+      H.auswahlSchritt({ id: 'p', titel: 'Punktprobe', frage: `Liegt \\(${pTex(R.add(A, n), 'P')}\\) in \\(E\\)?`, optionen: [{ id: 'ja', text: 'ja' }, { id: 'nein', text: 'nein' }], soll: 'nein', tipps: ['Setze \\(P\\) in die Koordinatenform ein.', 'Rechne die linke Seite mit den Koordinaten von \\(P\\) aus und vergleiche mit der rechten.'], loesung: `Nein: links ergibt sich \\(${R.skalar(n, R.add(A, n))} \\neq ${d}\\).` }),
     ], objekte: obj, werte: { n, d } });
   }
   if (stufe === 'mittel') {

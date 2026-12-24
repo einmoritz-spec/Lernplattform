@@ -84,7 +84,7 @@ const FAK = {
   schwer: [
     () => { const a = nichtNull(-9, 9), b = nichtNull(-9, 9); if (a === -b) return FAK.schwer[0](); const p = P(-a, 1).mal(P(-b, 1)); return formTeil({ tex: p.tex(), soll: `(x-(${a}))*(x-(${b}))`, form: 'produkt', tipps: [`Gesucht sind zwei Zahlen mit dem Produkt \\(${p.koef(0).wert}\\) und der Summe \\(${p.koef(1).wert}\\).`, 'Dann gilt \\((x + m)(x + n)\\).'], loesung: `(${lin(1, -a)})(${lin(1, -b)})` }); },
     () => { const a = nichtNull(-6, 6), k = nichtNull(2, 6), m = nichtNull(-6, 6); return formTeil({ tex: `x(${lin(1, a)}) ${m < 0 ? '-' : '+'} ${Math.abs(m)}(${lin(1, a)})`, soll: `(x+(${a}))*(x+(${m}))`, form: 'produkt', tipps: ['Beide Summanden enthalten dieselbe Klammer.', 'Klammere die ganze Klammer aus.'], loesung: `(${lin(1, a)})(${lin(1, m)})` }); },
-    () => { const g = zufall(2, 6), [a, b] = teilerfremd(); return formTeil({ tex: summeTex([[g * a, 'x^3'], [g * b, 'x^2']]), soll: `${g}*x^2*(${a}*x+(${b}))`, form: 'produkt', tipps: [`Klammere die höchste gemeinsame Potenz aus.`], loesung: `${g}x^{2}(${lin(a, b)})` }); },
+    () => { const g = zufall(2, 6), [a, b] = teilerfremd(); return formTeil({ tex: summeTex([[g * a, 'x^3'], [g * b, 'x^2']]), soll: `${g}*x^2*(${a}*x+(${b}))`, form: 'produkt', tipps: [`Klammere die höchste gemeinsame Potenz aus.`], loesung: a < 0 ? `-${g}x^{2}(${lin(-a, -b)})` : `${g}x^{2}(${lin(a, b)})` }); },
   ],
 };
 

@@ -19,7 +19,7 @@ const piTex = (v) => {
   }
   return z(v);
 };
-const zahlT = (v) => (v === 0.5 ? '\\tfrac{1}{2}' : v === -0.5 ? '-\\tfrac{1}{2}' : z(v));
+const zahlT = (v) => (v === 0.5 ? '\\tfrac{1}{2}' : v === -0.5 ? '-\\tfrac{1}{2}' : v === 1 / 3 ? '\\tfrac{1}{3}' : z(v));
 
 // Grundfunktionen: f, TeX und Eingabeform mit eingesetztem Argument, gut ablesbare Punkte
 const G = {
@@ -101,7 +101,7 @@ function wirkung(stufe) {
   return folge({
     text: `Wie entsteht der Graph von \\(h\\) aus dem Graphen von \\(f(x) = ${G[k].name}\\)?`, tex: `h(x) = ${termTex(k, a, b, c, d, aus)}`,
     grafik: grafikLeer(k === 'sin' ? c : c / 2, d / 2),
-    schritte: [reihenSchritt({ id: 'wirk', titel: 'Wirkung der Parameter', frage: 'Lies die Wirkungen so ab, wie sie im Term stehen.', reihen,
+    schritte: [reihenSchritt({ id: 'wirk', titel: 'Wirkung der Parameter', frage: 'Lies die Wirkungen aus der Form \\(h(x) = a \\cdot f(b \\cdot (x - c)) + d\\) ab.', reihen,
       tipps: ['Form: \\(h(x) = a \\cdot f(b \\cdot (x - c)) + d\\).', aus ? `Klammere zuerst aus: \\(${arg(k, b, c, true)} = ${arg(k, b, c)}\\).` : 'Was außen steht, wirkt in y-Richtung. Was beim \\(x\\) steht, wirkt in x-Richtung, und zwar „umgekehrt“.'],
       loesung: `\\(h(x) = ${termTex(k, a, b, c, d)}\\): ${reihen.map((r) => `${r.label}: ${r.soll}`).join('; ')}` })],
     grafikNach: () => beide(k, h),
@@ -195,13 +195,14 @@ function reihenfolge(stufe) {
     const reihe = [...(c ? [`${wegX(k, c)} verschoben`] : []), ...(erstStrecken ? [tun, hoch] : [hoch, tun])];
     const richtig = erstStrecken ? `${vorT}${kern} + ${v}` : `${vorT}\\left(${kern} + ${v}\\right)`;
     const andere = erstStrecken ? `${vorT}\\left(${kern} + ${v}\\right)` : `${vorT}${kern} + ${v}`;
-    const opts = [['r', richtig], ['f', andere], ['g', `${vorT}${kern} - ${v}`], ['i', c ? `${vorT}${T(arg(k, 1, -c))} + ${v}` : `${vorT}${T(`x + ${v}`)}`]];
+    // beim Spiegeln wäre „-kern - v“ dasselbe wie „-(kern + v)“, darum dort: Spiegelung vergessen
+    const opts = [['r', richtig], ['f', andere], ['g', spiegel ? `${kern} + ${v}` : `${vorT}${kern} - ${v}`], ['i', c ? `${vorT}${T(arg(k, 1, -c))} + ${v}` : `${vorT}${T(`x + ${v}`)}`]];
     const faktorT = spiegel ? `-${v}` : `${s * v}`;
     return folge({
       text: `Der Graph von \\(f(x) = ${g.name}\\) wird nacheinander ${reihe.join(', dann ')}.`, tex: null,
       schritte: [
         auswahlSchritt({ id: 'term', titel: 'Passender Term', frage: 'Welcher Term entsteht?', optionen: opt(opts), soll: 'r',
-          hinweise: { f: 'Die Reihenfolge ist vertauscht. Ein Schritt in y-Richtung wirkt auf alles, was vorher da war.', g: 'Nach oben heißt plus.', i: 'Prüfe, wo die Zahl stehen muss: beim \\(x\\) oder hinter dem Funktionsterm.' },
+          hinweise: { f: 'Die Reihenfolge ist vertauscht. Ein Schritt in y-Richtung wirkt auf alles, was vorher da war.', g: spiegel ? 'Die Spiegelung fehlt.' : 'Nach oben heißt plus.', i: 'Prüfe, wo die Zahl stehen muss: beim \\(x\\) oder hinter dem Funktionsterm.' },
           tipps: ['Schreibe nach jedem Schritt den Zwischenterm auf.', 'Strecken bzw. Spiegeln multipliziert den ganzen bisherigen Term.'], loesung: `\\(h(x) = ${richtig}\\)` }),
         zahlSchritt({ id: 'ende', titel: 'Reihenfolge prüfen', frage: `Um wie viel ist \\(h\\) am Ende gegenüber \\(${vorT}${kern}\\) in \\(y\\)-Richtung verschoben? (nach unten negativ)`, felder: [{ label: 'd =', soll: erstStrecken ? v : (spiegel ? -v : s * v) }],
           tipps: ['Multipliziere die Klammer aus, falls es eine gibt.', 'Die Zahl ohne \\(f\\) am Ende ist die Verschiebung.'], falsch: erstStrecken ? [] : [{ werte: [v], hinweis: 'Die Verschiebung wurde danach noch gestreckt bzw. gespiegelt.' }],

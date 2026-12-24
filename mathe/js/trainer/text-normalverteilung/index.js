@@ -41,8 +41,8 @@ const abfuell = (stufe) => {
   const smax = (mu - o.soll) / z;
   const tab = [Math.round(z * 100) / 100, 1.645, 1.64, 1.65, 2.33].filter((v) => Math.abs(v - z) < 0.006);
   return aufgabe({ text: kopf, mu, s, schritte: [
-    zahl({ id: 'mu', titel: 'Maschine einstellen', frage: `Höchstens ${zk(anteil * 100)} % der ${o.mz} sollen weniger als ${o.soll} ${o.e} enthalten. Auf welchen Mittelwert \\(\\mu\\) muss man die Maschine bei \\(\\sigma = ${s}\\) mindestens einstellen? (eine Nachkommastelle)`, felder: [{ label: '\\mu \\approx', soll: muNeu, auch: tab.map((v) => o.soll + v * s), nach: `\\text{ ${o.e}}` }], tol: 0.051,
-      tipps: [`Es soll \\(P(X < ${o.soll}) = ${zt(anteil)}\\) gelten.`, `\\(\\frac{${o.soll} - \\mu}{${s}} = -${zt(z, 3)}\\) nach \\(\\mu\\) auflösen.`], falsch: [[o.soll - z * s, 'Der Mittelwert muss über der Angabe auf dem Etikett liegen.'], [o.soll + PhiInv(1 - anteil / 2) * s, 'Es zählt nur eine Seite: zu wenig.']], loesung: `\\(\\mu = ${o.soll} + ${zt(z, 3)} \\cdot ${s} ${gl(muNeu, 1)}\\)` }),
+    zahl({ id: 'mu', titel: 'Maschine einstellen', frage: `Höchstens ${zk(anteil * 100)} % der ${o.mz} sollen weniger als ${o.soll} ${o.e} enthalten. Auf welchen Mittelwert \\(\\mu\\) muss man die Maschine bei \\(\\sigma = ${s}\\) mindestens einstellen? (eine Nachkommastelle)`, felder: [{ label: '\\mu \\approx', soll: muNeu, auch: [...tab.map((v) => o.soll + v * s), Math.ceil(muNeu * 10 - 1e-9) / 10], nach: `\\text{ ${o.e}}` }], tol: 0.051,
+      tipps: [`Es soll \\(P(X < ${o.soll}) = ${zt(anteil)}\\) gelten.`, `\\(\\frac{${o.soll} - \\mu}{${s}} = -${zt(z, 3)}\\) nach \\(\\mu\\) auflösen.`], falsch: [[o.soll - z * s, 'Der Mittelwert muss über der Angabe auf dem Etikett liegen.'], [o.soll + PhiInv(1 - anteil / 2) * s, 'Es zählt nur eine Seite: zu wenig.']], loesung: `\\(\\mu = ${o.soll} + ${zt(z, 3)} \\cdot ${s} ${gl(muNeu, 2)}\\), also mindestens \\(${zt(Math.ceil(muNeu * 10 - 1e-9) / 10, 1)}\\) ${o.e}` }),
     zahl({ id: 'sigma', titel: 'Genauer abfüllen', frage: `Stattdessen soll \\(\\mu = ${mu}\\) ${o.e} bleiben. Wie groß darf \\(\\sigma\\) dann höchstens sein? (zwei Nachkommastellen)`, felder: [{ label: '\\sigma \\approx', soll: smax, auch: tab.map((v) => (mu - o.soll) / v), nach: `\\text{ ${o.e}}` }], tol: 0.011,
       tipps: ['Der z-Wert bleibt derselbe, nun ist \\(\\sigma\\) unbekannt.', `\\(\\sigma = \\frac{${mu} - ${o.soll}}{${zt(z, 3)}}\\)`], falsch: [[(mu - o.soll) * z, 'Es muss geteilt werden.']], loesung: `\\(\\sigma \\le \\frac{${mu - o.soll}}{${zt(z, 3)}} \\approx ${zt(smax, 2)}\\)` }),
   ] });
@@ -136,8 +136,8 @@ const grenze = (stufe) => {
   const tab = [Math.round(z * 100) / 100, 1.645, 1.64, 1.65].filter((v) => Math.abs(v - z) < 0.006);
   return aufgabe({ text: kopf, mu, s, schritte: [
     unten(a, 'unten', 'Grenze zum Anteil'),
-    zahl({ id: 'muneu', titel: 'Mittelwert anheben', frage: `Durch Verbesserungen soll nur noch ein Anteil von ${zk(a2 * 100)} % unter ${zt(c, 0).replace('\\,', ' ')} ${inE} liegen (\\(\\sigma\\) bleibt). Wie groß muss \\(\\mu\\) dann mindestens sein? (auf eine ganze Zahl gerundet)`, felder: [{ label: '\\mu \\approx', soll: Math.round(muNeu), auch: [muNeu, ...tab.map((v) => Math.round(c + v * s))] }], tol: 0.51,
-      tipps: [`Gesucht: \\(P(X < ${zt(c, 0)}) = ${zt(a2)}\\).`, `\\(\\mu = ${zt(c, 0)} + ${zt(z, 3)} \\cdot ${zt(s, 0)}\\)`], falsch: [[c - z * s, 'Der neue Mittelwert liegt über der Grenze.']], loesung: `\\(\\mu = ${zt(c, 0)} + ${zt(z, 3)} \\cdot ${zt(s, 0)} \\approx ${zt(Math.round(muNeu), 0)}\\)` }),
+    zahl({ id: 'muneu', titel: 'Mittelwert anheben', frage: `Durch Verbesserungen soll nur noch ein Anteil von ${zk(a2 * 100)} % unter ${zt(c, 0).replace('\\,', ' ')} ${inE} liegen (\\(\\sigma\\) bleibt). Wie groß muss \\(\\mu\\) dann mindestens sein? (ganze Zahl)`, felder: [{ label: '\\mu \\approx', soll: Math.ceil(muNeu), auch: [muNeu, ...tab.map((v) => Math.ceil(c + v * s))] }], tol: 0.02,
+      tipps: [`Gesucht: \\(P(X < ${zt(c, 0)}) = ${zt(a2)}\\).`, `\\(\\mu = ${zt(c, 0)} + ${zt(z, 3)} \\cdot ${zt(s, 0)}\\)`], falsch: [[c - z * s, 'Der neue Mittelwert liegt über der Grenze.']], loesung: `\\(\\mu = ${zt(c, 0)} + ${zt(z, 3)} \\cdot ${zt(s, 0)} ${gl(muNeu, 2)}\\), also mindestens \\(${zt(Math.ceil(muNeu), 0)}\\)` }),
   ] });
 };
 

@@ -202,7 +202,7 @@ export function neueAufgabe(stufe, art) {
       tipps: [p.koef(0).null ? 'Klammere \\(x\\) (oder \\(x^2\\)) aus und nutze den Satz vom Nullprodukt.' : 'Nur gerade Potenzen? Dann Substitution \\(z = x^2\\).',
         (() => {
           const m = p.k.findIndex((c) => !c.null);
-          if (m > 0) return `Die kleinste Potenz ist \\(x^{${m}}\\): Klammere sie aus. In der Klammer bleibt eine Gleichung vom Grad ${grad - m}; setze beide Faktoren gleich 0.`;
+          if (m > 0) return `Die kleinste Potenz ist \\(${m === 1 ? 'x' : `x^{${m}}`}\\): Klammere sie aus. In der Klammer bleibt eine Gleichung vom Grad ${grad - m}; setze beide Faktoren gleich 0.`;
           if (gerade && grad === 4) return 'Hier kommen nur \\(x^4\\), \\(x^2\\) und eine Zahl vor: Setze \\(z = x^2\\), löse die quadratische Gleichung in \\(z\\) und ziehe dann die Wurzel (beide Vorzeichen).';
           return 'Rate eine ganzzahlige Nullstelle (Teiler der Zahl ohne \\(x\\)) und dividiere durch \\((x - x_0)\\).';
         })(), 'Doppelte Nullstellen nur einmal angeben.'],
@@ -225,7 +225,7 @@ export function neueAufgabe(stufe, art) {
         return { ok: false, hinweis: ABL_REGEL };
       },
       tipps: [ABL_REGEL,
-        `Zum Beispiel: Das höchste Glied \\(${T(p.leit)}x^{${grad}}\\) wird zu \\(${T(d1.leit)}x^{${grad - 1}}\\).`],
+        `Zum Beispiel: Das höchste Glied \\(${T(p.leit)}x^{${grad}}\\) wird zu \\(${T(d1.leit)}${grad === 2 ? 'x' : `x^{${grad - 1}}`}\\).`],
       loesung: `\\(f'(x) = ${d1.tex()},\\quad f''(x) = ${d2.tex()}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(f'(x) = ${d1.tex()},\\quad f''(x) = ${d2.tex()}\\)`,
     }),

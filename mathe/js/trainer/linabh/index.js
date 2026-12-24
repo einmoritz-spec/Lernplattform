@@ -36,7 +36,7 @@ function zweiRueckwaerts() {
       zahlSchritt({ id: 'k', titel: 'Faktor', frage: 'Es muss \\(\\vec{a} = k \\cdot \\vec{b}\\) gelten. Bestimme \\(k\\).', felder: [{ label: 'k =', soll: f }], tol: 1e-6, tipps: ['Nur in einer Zeile sind beide Zahlen bekannt.', `\\(${a[0]} = k \\cdot ${k(b[0])}\\)`], loesung: `\\(k = \\frac{${a[0]}}{${b[0]}} = ${dezTex(f, 3)}\\)`, falsch: fa(f, 1 / f, 'Umgekehrt: Teile die Zahl aus \\(\\vec{a}\\) durch die aus \\(\\vec{b}\\).') }),
       zahlSchritt({ id: 'tu', titel: 'Fehlende Zahlen', frage: 'Berechne \\(t\\) und \\(u\\).', felder: [{ label: 't =', soll: f * b[1] }, { label: 'u =', soll: a[2] / f }], tipps: ['Der gleiche Faktor gilt in der zweiten und dritten Zeile.', `\\(t = k \\cdot ${k(b[1])}\\) und \\(${a[2]} = k \\cdot u\\)`], loesung: `\\(t = ${dezTex(f * b[1], 3)},\\ u = ${a[2]} : ${k(f)} = ${dezTex(a[2] / f, 3)}\\)` }),
     ],
-  }), [a, b], ['a', 'b']);
+  }), [(g) => (g.has('tu') ? a : null), (g) => (g.has('tu') ? b : null)], ['a', 'b']);
 }
 
 // zwei Vektoren: Vielfache?

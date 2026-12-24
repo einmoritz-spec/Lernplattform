@@ -87,7 +87,7 @@ function zuordnen(stufe) {
 }
 
 // ---------- Art: rationale Zahlen ----------
-const bruchSchritt = (id, frage, z, n, tipps, weg) => zahlSchritt({ id, titel: 'Als Bruch', frage: `${frage} Gib Zähler und Nenner des vollständig gekürzten Bruchs an.`, felder: [{ label: '\\text{Zähler} =', soll: z / ggt(z, n) }, { label: '\\text{Nenner} =', soll: n / ggt(z, n) }], tipps, loesung: `\\(${weg} = \\frac{${z / ggt(z, n)}}{${n / ggt(z, n)}}\\)` });
+const bruchSchritt = (id, frage, z, n, tipps, weg) => zahlSchritt({ id, titel: 'Als Bruch', frage: `${frage} Gib Zähler und Nenner des vollständig gekürzten Bruchs an.`, felder: [{ label: '\\text{Zähler} =', soll: z / ggt(z, n) }, { label: '\\text{Nenner} =', soll: n / ggt(z, n) }], tipps, loesung: (z / ggt(z, n) === z && n / ggt(z, n) === n) ? `\\(${weg}\\)` : `\\(${weg} = \\frac{${z / ggt(z, n)}}{${n / ggt(z, n)}}\\)` });
 function rational(stufe) {
   if (stufe === 'leicht') {
     const [dez, z, n] = wahl([['0{,}75', 75, 100], ['0{,}4', 4, 10], ['0{,}125', 125, 1000], ['1{,}6', 16, 10], ['0{,}05', 5, 100], ['2{,}25', 225, 100], ['0{,}36', 36, 100], ['0{,}8', 8, 10]]);
@@ -104,7 +104,7 @@ function rational(stufe) {
     const nurQ = wahl(MITTEL.filter((x) => x[1] === 'Q')), andere = ['N', 'Z', 'R'].map((x) => wahl([...LEICHT, ...MITTEL].filter((y) => y[1] === x && !y[2])));
     return folge({ text: 'Rationale Zahlen lassen sich immer als Bruch schreiben.', schritte: [
       auswahlSchritt({ id: 'q', titel: 'Rational, aber nicht ganz', frage: 'Welche Zahl liegt in \\(\\mathbb{Q}\\), aber nicht in \\(\\mathbb{Z}\\)?', optionen: mischen([nurQ, ...andere]).map((x) => ({ id: x[0], text: `\\(${x[0]}\\)` })), soll: nurQ[0], tipps: ['Gesucht ist ein Bruch oder eine abbrechende bzw. periodische Dezimalzahl, die keine ganze Zahl ist.'], loesung: `\\(${nurQ[0]}\\)` }),
-      bruchSchritt('b', `Schreibe \\(${dez}\\) als Bruch.`, k, n, [`Setze \\(x = ${dez}\\). Was ergibt \\(${n + 1}x - x\\)?`, `\\(${n}x = ${k}\\)`], `\\frac{${k}}{${n}}`),
+      bruchSchritt('b', `Schreibe \\(${dez}\\) als Bruch.`, k, n, [`Setze \\(x = ${dez}\\). Was ergibt \\(${n + 1}x - x\\)?`, `\\(${n}x = ${k}\\)`], `x = \\frac{${k}}{${n}}`),
     ] });
   }
   // gemischt periodisch 0,a\overline{b}
@@ -113,7 +113,7 @@ function rational(stufe) {
   const zwischen = zahlSchritt({ id: 'w', titel: 'Dazwischen', frage: `Gib irgendeine rationale Zahl an, die zwischen \\(${String(u).replace('.', '{,}')}\\) und \\(${String(ob).replace('.', '{,}')}\\) liegt.`, felder: [{ label: 'r =', soll: mitte }], tipps: ['Schreibe beide Zahlen mit zwei Nachkommastellen.'], loesung: `z. B. \\(${String(mitte).replace('.', '{,}')}\\)` });
   zwischen.pruefe = (w) => { const v = zahlWert(w.v0); return Number.isFinite(v) && v > u + 1e-12 && v < ob - 1e-12 && !/√|sqrt|pi|π/.test(w.v0) ? { ok: true } : { ok: false, hinweis: 'Die Zahl muss echt zwischen den beiden Grenzen liegen und rational sein.' }; };
   return folge({ text: 'Rationale Zahlen genau untersucht.', schritte: [
-    bruchSchritt('b', `Schreibe \\(0{,}${a}\\overline{${b}}\\) als Bruch.`, z, 90, [`Setze \\(x = 0{,}${a}\\overline{${b}}\\). Vergleiche \\(100x\\) und \\(10x\\): Die Perioden heben sich auf.`, `\\(100x - 10x = ${z}\\)`], `\\frac{${z}}{90}`),
+    bruchSchritt('b', `Schreibe \\(0{,}${a}\\overline{${b}}\\) als Bruch.`, z, 90, [`Setze \\(x = 0{,}${a}\\overline{${b}}\\). Vergleiche \\(100x\\) und \\(10x\\): Die Perioden heben sich auf.`, `\\(100x - 10x = ${z}\\)`], `x = \\frac{${z}}{90}`),
     zwischen,
   ] });
 }

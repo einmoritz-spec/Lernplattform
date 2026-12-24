@@ -119,15 +119,15 @@ function volumen(stufe) {
     ] });
   }
   if (stufe === 'mittel') {
-    const k = wahl([2, 3, 4, 1.5]), O = 2 * zufall(10, 60), V = 8 * zufall(3, 40);
+    const k = wahl([2, 3, 4, 1.5]), V = 8 * zufall(3, 40), O = 2 * Math.round(V ** (2 / 3) * zufall(55, 80) / 20); // Oberfläche passt zum Volumen (mind. ca. 4,84 V^(2/3))
     const ding = wahl([['Eine Dose', 'Eine zweite, ähnliche Dose'], ['Eine Flasche', 'Eine zweite, ähnliche Flasche'], ['Eine Schachtel', 'Eine zweite, ähnliche Schachtel'], ['Eine Vase', 'Eine zweite, ähnliche Vase']]);
     return folge({ text: `${ding[0]} hat die Oberfläche ${O} cm² und fasst ${V} cm³. ${ding[1]} ist in jeder Länge ${nk(k)}-mal so groß.`, tex: null, schritte: [
       zahl1('O', 'Oberfläche', 'Wie groß ist ihre Oberfläche (in cm²)?', 'O_2 =', O * k * k, ['Oberflächen sind Flächen.', 'Faktor \\(k^2\\).'], `\\(O_2 = ${nt(k)}^2 \\cdot ${O} = ${nt(O * k * k)}\\text{ cm}^2\\)`, [[O * k, 'Bei Flächen gilt \\(k^2\\).']]),
       zahl1('V', 'Volumen', 'Wie viel fasst sie (in cm³)?', 'V_2 =', V * k ** 3, ['Faktor \\(k^3\\).'], `\\(V_2 = ${nt(k)}^3 \\cdot ${V} = ${nt(V * k ** 3)}\\text{ cm}^3\\)`, [[V * k, 'Beim Volumen gilt \\(k^3\\).'], [V * k * k, 'Das wäre der Faktor für Flächen.']]),
     ] });
   }
-  const k = wahl([2, 3, 4, 5]), V = zufall(2, 12) * 5, A = 2 * zufall(5, 30);
-  const m = wahl([['Ein Modellauto', 'das echte Auto'], ['Ein Modell eines Brunnens', 'der echte Brunnen'], ['Eine kleine Pyramide aus Ton', 'die große Pyramide aus Ton']]);
+  const k = wahl([2, 3, 4, 5]), V = zufall(2, 12) * 5, A = 2 * Math.round((V / 2) ** (2 / 3) * zufall(55, 80) / 20); // Dichte ca. 2 g/cm³, Oberfläche dazu passend
+  const m = wahl([['Eine kleine Figur aus Gips', 'die große Figur'], ['Eine kleine Statue aus Gips', 'die große Statue'], ['Eine kleine Pyramide aus Ton', 'die große Pyramide aus Ton']]);
   return folge({ text: `${m[0]} wiegt ${V} g. Aus demselben Material ist ${m[1].replace(/^(das|der|die) /, '$1 ähnliche, ')} massiv gebaut und wiegt ${nk(V * k ** 3)} g. Die Oberfläche des kleinen Körpers ist ${A} cm².`, tex: null, schritte: [
     zahl1('k', 'Streckfaktor', 'Mit welchem Faktor \\(k\\) sind die Längen gewachsen?', 'k =', k, ['Bei gleichem Material wächst die Masse wie das Volumen.', '\\(k^3\\) ist der Quotient der Massen.'], `\\(k^3 = \\frac{${nt(V * k ** 3)}}{${V}} = ${k ** 3} \\Rightarrow k = ${k}\\)`, [[k ** 3, 'Das ist \\(k^3\\). Gesucht ist der Faktor für Längen.']]),
     zahl1('A', 'Oberfläche', 'Wie groß ist die Oberfläche des großen Körpers (in cm²)?', 'O_2 =', A * k * k, ['Für Flächen gilt \\(k^2\\).'], `\\(O_2 = ${k}^2 \\cdot ${A} = ${nt(A * k * k)}\\text{ cm}^2\\)`, [[A * k, 'Flächen wachsen mit \\(k^2\\).'], [A * k ** 3, 'Das wäre der Faktor für Volumen.']]),

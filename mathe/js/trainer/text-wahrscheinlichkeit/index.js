@@ -84,7 +84,7 @@ function ampeln(stufe) {
   if (stufe === 'schwer') {
     const g = zufall(5, 7) / 10, nachG = zufall(7, 9) / 10, nachR = zufall(2, 4) / 10, ges = g * nachG + (1 - g) * nachR;
     const bild = baum([{ name: 'grün', p: dk(g), kinder: [{ name: 'grün', p: dk(nachG) }, { name: 'rot', p: '?' }] }, { name: 'rot', p: '?', kinder: [{ name: 'grün', p: dk(nachR) }, { name: 'rot', p: '?' }] }]);
-    return folge({ text: `Auf ${a}s Schulweg sind zwei Ampeln aufeinander abgestimmt. Die erste ist mit ${dk(g * 100)} % grün. Danach ist die zweite mit ${dk(nachG * 100)} % grün, nach Rot an der ersten nur mit ${dk(nachR * 100)} %. ${W_HINWEIS}${bild}`, schritte: [
+    return folge({ text: `Auf ${a.endsWith('s') ? `${a}’` : `${a}s`} Schulweg sind zwei Ampeln aufeinander abgestimmt. Die erste ist mit ${dk(g * 100)} % grün. Danach ist die zweite mit ${dk(nachG * 100)} % grün, nach Rot an der ersten nur mit ${dk(nachR * 100)} %. ${W_HINWEIS}${bild}`, schritte: [
       W('gg', 'Grüne Welle', 'Wie wahrscheinlich sind beide Ampeln grün?', g * nachG, ['Oberster Pfad.'], `${nz(g)} \\cdot ${nz(nachG)} = ${nz(g * nachG)}`),
       W('zweite', 'Zweite Ampel grün', 'Wie wahrscheinlich ist die zweite Ampel grün?', ges, ['Zwei Pfade enden auf Grün.', 'Die erste Ampel kann grün oder rot gewesen sein.'], `${nz(g)} \\cdot ${nz(nachG)} + ${nz(1 - g)} \\cdot ${nz(nachR)} = ${nz(ges)}`, [{ wert: (nachG + nachR) / 2, hinweis: 'Die beiden Fälle sind nicht gleich häufig.' }]),
       W('einmal', 'Genau einmal Rot', 'Wie wahrscheinlich muss man genau einmal warten?', g * (1 - nachG) + (1 - g) * nachR, ['Grün dann Rot oder Rot dann Grün.'], `${nz(g)} \\cdot ${nz(1 - nachG)} + ${nz(1 - g)} \\cdot ${nz(nachR)} = ${nz(g * (1 - nachG) + (1 - g) * nachR)}`),

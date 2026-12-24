@@ -6,7 +6,9 @@ export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
 const zs = exaktSchritt;
-const zahl = (id, titel_, frage, soll, tipps, loesung, nach = '', extra = {}) => zs({ id, titel: titel_, frage, felder: [{ label: '=', soll, nach: nach ? `\\text{ ${nach}}` : '' }], tipps, loesung, ...extra });
+// „: 1 ·“ und „· 1“ weglassen
+const ohneEins = (t) => t.replace(/ : 1 \\cdot /g, ' \\cdot ').replace(/ \\cdot 1(?![\d{,])/g, '');
+const zahl = (id, titel_, frage, soll, tipps, loesung, nach = '', extra = {}) => zs({ id, titel: titel_, frage, felder: [{ label: '=', soll, nach: nach ? `\\text{ ${nach}}` : '' }], tipps: tipps.map(ohneEins), loesung: ohneEins(loesung), ...extra });
 const bruch = (id, titel_, frage, soll, tipps, loesung, extra = {}) => bruchSchritt({ id, titel: titel_, frage, soll, tipps, loesung, ...extra });
 const name2 = () => mischen(['Lena', 'Tarek', 'Sofia', 'Ben', 'Amira', 'Jakob', 'Elif', 'Paul']).slice(0, 2);
 const teilerfremd = (n) => { let z; do z = zufall(1, n - 1); while (ggt(z, n) > 1); return z; };
@@ -28,7 +30,7 @@ function schulweg(stufe) {
     const [a, b] = zweiAnteile([3, 4, 5, 6, 8]), h = kgv(a[1], b[1]), g = h * (h < 10 ? 4 : h < 16 ? 2 : 1);
     const x = (g / a[1]) * a[0], y = (g / b[1]) * b[0], r = B(g - x - y, g);
     return { text: `${ort} sind ${g} Kinder. \\(${bt(a[0], a[1])}\\) ${a1}, \\(${bt(b[0], b[1])}\\) ${a2}, alle anderen ${a3}.`, teile: [
-      zs({ id: 'a', titel: 'Beide Gruppen', frage: `Wie viele Kinder ${a1}, wie viele ${a2}?`, felder: [{ label: '1.\\ \\text{Gruppe} =', soll: x }, { label: '2.\\ \\text{Gruppe} =', soll: y }], tipps: ['Berechne jeden Anteil von allen Kindern.', `\\(${g} : ${a[1]} \\cdot ${a[0]}\\)`], loesung: `\\(${g} : ${a[1]} \\cdot ${a[0]} = ${x}\\) und \\(${g} : ${b[1]} \\cdot ${b[0]} = ${y}\\)` }),
+      zs({ id: 'a', titel: 'Beide Gruppen', frage: `Wie viele Kinder ${a1}, wie viele ${a2}?`, felder: [{ label: '1.\\ \\text{Gruppe} =', soll: x }, { label: '2.\\ \\text{Gruppe} =', soll: y }], tipps: ['Berechne jeden Anteil von allen Kindern.', ohneEins(`\\(${g} : ${a[1]} \\cdot ${a[0]}\\)`)], loesung: ohneEins(`\\(${g} : ${a[1]} \\cdot ${a[0]} = ${x}\\) und \\(${g} : ${b[1]} \\cdot ${b[0]} = ${y}\\)`) }),
       bruch('b', 'Anteil der Übrigen', `Welcher Anteil der Kinder ${a3 === 'gehen zu Fuß' ? 'geht zu Fuß' : 'schwimmt'}? Gib ihn gekürzt an.`, r, ['Wie viele Kinder bleiben übrig?', `Teile diese Zahl durch ${g} und kürze.`], `\\(${g} - ${x} - ${y} = ${g - x - y}\\), also \\(${bt(g - x - y, g)}${r.n !== g ? ` = ${r.tex()}` : ''}\\)`),
     ] };
   }
@@ -42,7 +44,8 @@ function schulweg(stufe) {
 function beet(stufe) {
   const wo = wahl(['Ein Schulgarten', 'Ein Gemüsefeld']);
   if (stufe === 'leicht') {
-    const n = wahl([3, 4, 5, 6, 8]), z = teilerfremd(n), g = n * zufall(3, 9);
+    const n = wahl([3, 4, 5, 6, 8]), g = n * zufall(3, 9);
+    let z; do z = teilerfremd(n); while (z === 1); // sonst wäre b) dieselbe Frage wie a)
     return { text: `${wo} ist ${g} m² groß. Auf \\(${bt(z, n)}\\) der Fläche wachsen Kartoffeln.${streifenSvg(n, z, { aria: 'Feld als Streifen aus gleich großen Teilen, ein Anteil gefärbt' })}`, teile: [
       zahl('a', 'Ein Streifen', 'Wie groß ist ein Teil des Streifens?', g / n, ['Alle Teile zusammen sind die ganze Fläche.'], `\\(${g} : ${n} = ${g / n}\\) m²`, 'm²'),
       zahl('b', 'Kartoffeln', 'Auf wie vielen Quadratmetern wachsen Kartoffeln?', (g / n) * z, [`Es sind \\(${z}\\) Teile.`], `\\(${g / n} \\cdot ${z} = ${(g / n) * z}\\) m²`, 'm²'),
@@ -133,13 +136,14 @@ function pfannkuchen(stufe) {
   const liter = wahl([2, 3]), mal = B(liter).div(m), k = zufall(2, 7);
   const vorrat = mehl * k, persMehl = 4 * k, persMilch = mal.wert * 4, pers = Math.floor(Math.min(persMehl, persMilch) + 1e-9);
   return { text: `${basis} In der Küche sind ${liter} l Milch und ${dt(vorrat)} g Mehl.`, teile: [
-    zahl('a', 'Reichweite der Milch', 'Für wie viele Personen reicht die Milch?', Math.floor(persMilch + 1e-9), [`Wie oft passt \\(${bt(milch[0], milch[1])}\\) l in ${liter} l?`, 'Jedes Mal reicht es für 4 Personen. Runde auf ganze Personen ab.'], `\\(${liter} : ${bt(milch[0], milch[1])} = ${mitGem(mal)}\\), mal 4: ${d(+persMilch.toFixed(2))}`, 'Personen'),
+    zahl('a', 'Reichweite der Milch', 'Für wie viele Personen reicht die Milch?', Math.floor(persMilch + 1e-9), [`Wie oft passt \\(${bt(milch[0], milch[1])}\\) l in ${liter} l?`, 'Jedes Mal reicht es für 4 Personen. Runde auf ganze Personen ab.'], `\\(${liter} : ${bt(milch[0], milch[1])} = ${mitGem(mal)}\\), mal 4: \\(${Number.isInteger(+persMilch.toFixed(6)) ? '=' : '\\approx'} ${d(+persMilch.toFixed(2))}\\)`, 'Personen'),
     zahl('b', 'Beide Zutaten', 'Für wie viele Personen kann man wirklich kochen?', pers, ['Berechne auch, wie weit das Mehl reicht.', 'Die Zutat, die zuerst ausgeht, entscheidet.'], `Mehl reicht für ${persMehl} Personen, also höchstens ${pers} Personen.`, 'Personen'),
   ] };
 }
 function bowle(stufe) {
   const anlass = wahl(['Für das Klassenfest', 'Für einen Geburtstag']);
-  const saft = wahl([[3, 4], [3, 2], [5, 4]]), wasser = wahl([[1, 2], [3, 4], [1, 4]]), s = B(...saft), w = B(...wasser), ges = s.add(w);
+  let s, w, ges; // schwer nicht genau 1 l, sonst ist der Saftanteil schon die Saftmenge
+  do { s = B(...wahl([[3, 4], [3, 2], [5, 4]])); w = B(...wahl([[1, 2], [3, 4], [1, 4]])); ges = s.add(w); } while (stufe === 'schwer' && ges.wert === 1);
   const menge = (x) => (x.wert > 1 ? gemTex(x) : x.tex());
   const text = `${anlass} werden \\(${menge(s)}\\) l Apfelsaft und \\(${menge(w)}\\) l Sprudel gemischt.`;
   const gesamt = bruch('a', 'Menge', 'Wie viel Liter Schorle entstehen?', ges, ['Addiere die beiden Mengen.', 'Mache die Brüche gleichnamig.'], `\\(${s.tex()} + ${w.tex()} = ${mitGem(ges)}\\) l`, { einheit: '\\text{ l}' });
@@ -155,7 +159,7 @@ function bowle(stufe) {
   return { text, teile: [
     gesamt,
     bruch('b', 'Saftanteil', 'Welcher Anteil der Schorle ist Saft?', anteil, ['Anteil = Saftmenge : Gesamtmenge.', `Rechne \\(${s.tex()} : ${ges.tex()}\\).`], `\\(${s.tex()} : ${ges.tex()} = ${anteil.tex()}\\)`),
-    bruch('c', 'Größere Menge', `Es sollen ${neu} l Schorle im gleichen Verhältnis werden. Wie viel Liter Saft braucht man?`, anteil.mul(neu), ['Der Anteil von Saft bleibt gleich.'], `\\(${anteil.tex()} \\cdot ${neu} = ${mitGem(anteil.mul(neu))}\\) l`, { einheit: '\\text{ l}' }),
+    bruch('c', 'Größere Menge', `Es sollen ${neu} l Schorle im gleichen Verhältnis werden. Wie viel Liter Saft braucht man? (Bruch oder gemischte Zahl)`, anteil.mul(neu), ['Der Anteil von Saft bleibt gleich.'], `\\(${anteil.tex()} \\cdot ${neu} = ${mitGem(anteil.mul(neu))}\\) l`, { einheit: '\\text{ l}' }),
   ] };
 }
 

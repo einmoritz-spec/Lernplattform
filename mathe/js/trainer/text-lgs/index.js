@@ -65,7 +65,7 @@ function mischung(stufe) {
     const o = wahl([{ wer: 'Im Labor', was: 'Salzlösung' }, { wer: 'Im Chemieunterricht', was: 'Zuckerlösung' }, { wer: 'In einer Gärtnerei', was: 'Düngerlösung' }]);
     let p1, p2, x, y, pm;
     do { p1 = wahl([2, 5, 10]); p2 = wahl([20, 25, 30, 40]); x = zufall(2, 18); y = zufall(2, 18); pm = (p1 * x + p2 * y) / (x + y); } while (Math.abs(pm * 10 - Math.round(pm * 10)) > 1e-9 || x === y);
-    return { text: `${o.wer} soll aus ${p1}-prozentiger und ${p2}-prozentiger ${o.was} genau ${x + y} Liter ${zk(pm)}-prozentige ${o.was} gemischt werden. Wie viele Liter braucht man von der schwächeren (\\(a\\)) und der stärkeren (\\(b\\)) Lösung?`,
+    return { text: `${o.wer} sollen aus ${p1}-prozentiger und ${p2}-prozentiger ${o.was} genau ${x + y} Liter ${zk(pm)}-prozentige ${o.was} gemischt werden. Wie viele Liter braucht man von der schwächeren (\\(a\\)) und der stärkeren (\\(b\\)) Lösung?`,
       teile: [loesen(['a', 'b'], [x, y], ['\\text{ l}', '\\text{ l}'], `Menge: \\(a + b = ${x + y}\\). Gelöster Stoff: \\(${zt(p1 / 100)}a + ${zt(p2 / 100)}b = ${zt(pm / 100, 4)} \\cdot ${x + y}\\).`,
         [...fa([x, y], [y, x], 'Vertauscht: \\(a\\) gehört zur schwächeren Lösung.'), ...fa([x, y], [(x + y) / 2, (x + y) / 2], 'Gleiche Mengen ergäben den Mittelwert der beiden Prozentzahlen.')])] };
   }
@@ -80,9 +80,9 @@ function mischung(stufe) {
 
 function drei(stufe) {
   const o = wahl([
-    { wer: 'Ein Imbiss verkauft', sg: ['Brötchen', 'Würstchen', 'Getränke'] },
-    { wer: 'Ein Schreibwarenladen verkauft', sg: ['Hefte', 'Stifte', 'Ordner'] },
-    { wer: 'Ein Hofladen verkauft', sg: ['Gurken', 'Salatköpfe', 'Eierschachteln'] },
+    { wer: 'Ein Imbiss verkauft', sg: ['Brötchen', 'Würstchen', 'Getränke'], eins: ['Brötchen', 'Würstchen', 'Getränk'] },
+    { wer: 'Ein Schreibwarenladen verkauft', sg: ['Hefte', 'Stifte', 'Ordner'], eins: ['Heft', 'Stift', 'Ordner'] },
+    { wer: 'Ein Hofladen verkauft', sg: ['Gurken', 'Salatköpfe', 'Eierschachteln'], eins: ['Gurke', 'Salatkopf', 'Eierschachtel'] },
   ]);
   const [A, B, C] = o.sg;
   if (stufe === 'leicht') {
@@ -105,7 +105,7 @@ function drei(stufe) {
     M = [0, 1, 2].map(() => [zufall(0, 3), zufall(0, 3), zufall(1, 3)]);
     det = M[0][0] * (M[1][1] * M[2][2] - M[1][2] * M[2][1]) - M[0][1] * (M[1][0] * M[2][2] - M[1][2] * M[2][0]) + M[0][2] * (M[1][0] * M[2][1] - M[1][1] * M[2][0]);
   } while (!det || M.some((z) => z.filter(Boolean).length < 2));
-  const kauf = M.map((z) => [z.map((n, i) => (n ? `${n}-mal ${o.sg[i]}` : null)).filter(Boolean).join(', '), z.reduce((sm, n, i) => sm + n * preis[i], 0)]);
+  const kauf = M.map((z) => [z.map((n, i) => (n ? `${n} ${n === 1 ? o.eins[i] : o.sg[i]}` : null)).filter(Boolean).join(', '), z.reduce((sm, n, i) => sm + n * preis[i], 0)]);
   return { text: `${o.wer.replace(' verkauft', ' hat drei Kunden')}. ${kauf.map(([w, s], i) => `Kunde ${i + 1} kauft ${w} und zahlt ${s} €.`).join(' ')} Was kostet je ein Stück: ${A} (\\(x\\)), ${B} (\\(y\\)), ${C} (\\(z\\))?`,
     teile: [loesen(['x', 'y', 'z'], preis, ['\\text{ €}', '\\text{ €}', '\\text{ €}'], `Die Gleichungen: \\(${M.map((z, i) => `${gl(z.map((n, j) => [n, 'xyz'[j]]).filter(([n]) => n))} = ${kauf[i][1]}`).join(',\\quad ')}\\).`)] };
 }

@@ -73,11 +73,14 @@ const ANTI = {
     ] });
   },
   schwer: () => {
-    const K = wahl([48, 72, 96, 120]), a = wahl([3, 4, 6, 8]), f = wahl([2, 3].filter((x) => Number.isInteger((K * 4) / (a * x)))), mehr = wahl([2, 3, 4].filter((m) => K % (a + m) === 0).concat([a]));
+    // die drei neuen x-Werte (mal f, plus mehr, mal g) sind immer verschieden
+    const K = wahl([48, 72, 96, 120]), a = wahl([3, 4, 6, 8]), f = wahl([2, 3].filter((x) => Number.isInteger((K * 2) / (a * x))));
+    const mehr = wahl([1, 2, 3, 4, 5, 6].filter((m) => K % (a + m) === 0 && a + m !== a * f)), g = wahl([2, 3, 4].filter((x) => x !== f && a * x !== a + mehr));
+    const teil = { 2: 'halb so groß', 3: 'nur noch ein Drittel so groß', 4: 'nur noch ein Viertel so groß' }[g];
     return folge({ text: 'Die Zuordnung ist antiproportional.', tex: tabelle([a], [K / a]), schritte: [
       schritt({ id: 'v', titel: 'x vervielfachen', frage: `x wird ${f}-mal so groß. Welcher y-Wert gehört dann dazu?`, felder: [{ label: 'y =', soll: r(K / (a * f)) }], tipps: ['Was passiert mit y, wenn x größer wird?', `y wird durch \\(${f}\\) geteilt.`], loesung: `\\(${K / a} : ${f} = ${d(K / a / f)}\\)` }),
       schritt({ id: 'p', titel: 'x vergrößern um', frage: `x wird (vom Anfang aus) um ${mehr} größer. Welcher y-Wert gehört dann dazu?`, felder: [{ label: 'y =', soll: r(K / (a + mehr)) }], tipps: ['„Um“ heißt addieren, nicht vervielfachen. Nutze das Produkt \\(x \\cdot y\\).', `Neuer x-Wert: \\(${a + mehr}\\)`], loesung: `\\(${K} : ${a + mehr} = ${d(K / (a + mehr))}\\)` }),
-      schritt({ id: 'h', titel: 'y vorgegeben', frage: `Wie groß muss x sein, damit y halb so groß wie am Anfang ist?`, felder: [{ label: 'x =', soll: 2 * a }], tipps: ['Halbes y gehört zu doppeltem x.'], loesung: `\\(2 \\cdot ${a} = ${2 * a}\\)` }),
+      schritt({ id: 'h', titel: 'y vorgegeben', frage: `Wie groß muss x sein, damit y ${teil} wie am Anfang ist?`, felder: [{ label: 'x =', soll: g * a }], tipps: ['Wird y durch eine Zahl geteilt, wird x mit derselben Zahl malgenommen.'], loesung: `\\(${g} \\cdot ${a} = ${g * a}\\)` }),
     ] });
   },
 };
@@ -121,7 +124,7 @@ function graph({ xmax, xs, ymax, ys, xName, yName, linien, punkte = [] }) {
 const PREISE = [['Eis', 'Kugeln', 'Preis in €'], ['Brezeln', 'Anzahl', 'Preis in €'], ['Kopien', 'Blätter', 'Preis in ct'], ['Kirschen', 'Gewicht in kg', 'Preis in €']];
 const GRAPH = {
   leicht: () => {
-    const [was, xn, yn] = wahl(PREISE), k = was === 'Kopien' ? wahl([5, 10]) : wahl([1, 2, 3, 4]), x1 = zufall(2, 4), x2 = zufall(5, 8);
+    const [was, xn, yn] = wahl(PREISE), k = was === 'Kopien' ? wahl([5, 10]) : wahl([2, 3, 4]), x1 = zufall(2, 4), x2 = zufall(5, 8);
     const bild = graph({ xmax: 8, xs: 1, ymax: 8 * k, ys: k, xName: xn, yName: yn, linien: [{ f: (x) => k * x, von: 0, bis: 8 }], punkte: [[x1, k * x1], [x2, k * x2]] });
     return folge({ text: `${was}: Lies die Werte aus dem Graphen ab.${bild}`, schritte: [
       schritt({ id: 'a', titel: 'Ablesen', frage: `Welcher y-Wert gehört zu \\(x = ${x2}\\)?`, felder: [{ label: 'y =', soll: k * x2 }], tipps: [`Gehe von ${x2} auf der x-Achse senkrecht nach oben bis zur Linie.`, 'Dann waagerecht zur y-Achse.'], loesung: `\\(y = ${k * x2}\\)` }),

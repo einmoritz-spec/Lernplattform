@@ -37,10 +37,10 @@ const stufenzahl = (teilen) => () => {
 
 // ---------- Runden ----------
 const NAMEN = ['Ganze', 'Zehntel', 'Hundertstel', 'Tausendstel'];
-const rundTeil = (v, st, frageZusatz = '') => {
+const rundTeil = (v, st, rechnung = '') => {
   const soll = +(Math.round(v * 10 ** st + 1e-7) / 10 ** st).toFixed(st);
-  return teil({ titel: 'Runden', frage: `${frageZusatz}Runde \\(${d(v)}\\) auf ${NAMEN[st]}.`, label: '\\approx', soll, antwort: st ? soll.toFixed(st).replace('.', ',') : String(soll), form: 'dez',
-    tipps: [`Schau auf die Ziffer direkt hinter der ${['Einerstelle', '1.', '2.', '3.'][st]}${st ? ' Nachkommastelle' : ''}.`, 'Bei 0 bis 4 rundest du ab, bei 5 bis 9 auf.'], loesung: `${d(v)} \\approx ${soll.toFixed(st).replace('.', '{,}')}` });
+  return teil({ titel: 'Runden', frage: rechnung ? `Berechne \\(${rechnung}\\). Runde das Ergebnis auf ${NAMEN[st]}.` : `Runde \\(${d(v)}\\) auf ${NAMEN[st]}.`, label: '\\approx', soll, antwort: st ? soll.toFixed(st).replace('.', ',') : String(soll), form: 'dez',
+    tipps: [`Schau auf die Ziffer direkt hinter der ${['Einerstelle', '1.', '2.', '3.'][st]}${st ? ' Nachkommastelle' : ''}.`, 'Bei 0 bis 4 rundest du ab, bei 5 bis 9 auf.'], loesung: `${rechnung ? `${rechnung} = ` : ''}${d(v)} \\approx ${soll.toFixed(st).replace('.', '{,}')}` });
 };
 const grenzen = () => {
   const st = wahl([1, 2]), x = (st === 1 ? zufall(12, 98) : zufall(105, 995)) / 10 ** st, klein = Math.random() < 0.5;
@@ -48,7 +48,7 @@ const grenzen = () => {
   return teil({ titel: klein ? 'Kleinste Zahl' : 'Größte Zahl', frage: `Eine Zahl mit ${st + 1} Nachkommastellen ergibt auf ${NAMEN[st]} gerundet \\(${x.toFixed(st).replace('.', '{,}')}\\). Wie heißt die ${klein ? 'kleinste' : 'größte'} solche Zahl?`, soll, form: 'dez',
     tipps: [klein ? 'Ab der Ziffer 5 wird aufgerundet.' : 'Bis zur Ziffer 4 wird abgerundet.', 'Probiere aus und runde zur Kontrolle zurück.'], loesung: `${d(soll)} \\approx ${x.toFixed(st).replace('.', '{,}')}` });
 };
-const runRechnen = () => { let a, b, v; do { a = ungerade(12, 98, 1); b = ungerade(13, 97, 2); v = r6(a * b); } while (stellenNach(v) < 2); return rundTeil(v, stellenNach(v) > 2 ? wahl([1, 2]) : 1, `Berechne \\(${d(a)} \\cdot ${d(b)}\\). `); };
+const runRechnen = () => { let a, b, v; do { a = ungerade(12, 98, 1); b = ungerade(13, 97, 2); v = r6(a * b); } while (stellenNach(v) < 2); return rundTeil(v, stellenNach(v) > 2 ? wahl([1, 2]) : 1, `${d(a)} \\cdot ${d(b)}`); };
 
 // ---------- Sachaufgaben ----------
 const kasse = () => {
@@ -88,7 +88,7 @@ const V = {
     mittel: [() => plus(ungerade(11, 999, 1), ungerade(11, 999, 2)), () => minus(zufall(12, 90), ungerade(101, 999, 2)), () => minus(ungerade(500, 999, 1), ungerade(1001, 4999, 3))],
     schwer: [
       () => { const a = ungerade(101, 499, 2), b = ungerade(11, 99, 1), c = ungerade(101, 399, 2); return rechne(`${d(r6(a + c))} + ${d(b)} - ${d(c)}`, a + b, ['Schau genau hin: Zwei Zahlen passen gut zusammen.', `Rechne zuerst \\(${d(r6(a + c))} - ${d(c)}\\).`]); },
-      () => { const x = ungerade(101, 999, 2), a = ungerade(101, 999, 2), s = r6(x + a), links = Math.random() < 0.5; return teil({ titel: 'Lücke', frage: 'Welche Zahl gehört in das Kästchen?', tex: links ? `\\square + ${d(a)} = ${d(s)}` : `${d(s)} - \\square = ${d(a)}`, label: '\\square =', soll: x, form: 'dez', tipps: ['Rechne rückwärts mit der Umkehraufgabe.', `Rechne \\(${d(s)} - ${d(a)}\\).`], loesung: `\\square = ${d(s)} - ${d(a)} = ${d(x)}` }); },
+      () => { const x = ungerade(101, 999, 2), a = ungerade(101, 999, 2), s = r6(x + a), links = Math.random() < 0.5, gl = links ? `\\square + ${d(a)} = ${d(s)}` : `${d(s)} - \\square = ${d(a)}`; return teil({ titel: 'Lücke', frage: `Welche Zahl gehört in das Kästchen? \\(${gl}\\)`, tex: gl, label: '\\square =', soll: x, form: 'dez', tipps: ['Rechne rückwärts mit der Umkehraufgabe.', `Rechne \\(${d(s)} - ${d(a)}\\).`], loesung: `\\square = ${d(s)} - ${d(a)} = ${d(x)}` }); },
       () => { const a = ungerade(105, 395, 2), b = ungerade(11, 99, 1), c = ungerade(1001, 2999, 3); const s = r6(a + b + c); return rechne(`20 - (${d(a)} + ${d(b)} + ${d(c)})`, 20 - s, ['Die Klammer zuerst.', `\\(${d(a)} + ${d(b)} + ${d(c)} = ${d(s)}\\)`], `20 - ${d(s)} = ${d(20 - s)}`); },
     ],
   },
@@ -99,7 +99,7 @@ const V = {
       () => durch(ungerade(11, 99, 1), ungerade(11, 45, 2)),
       () => { const a = ungerade(2, 9, 1), c = zufall(2, 9), b = ungerade(101, 199, 1); return rechne(`${d(b)} - ${d(a)} \\cdot ${c}`, b - a * c, ['Punkt vor Strich.'], `${d(b)} - ${d(a * c)} = ${d(b - a * c)}`); },
       () => { const s = ungerade(2, 9, 1), a = ungerade(11, 49, 1), b = r6(10 - a); return rechne(`${d(a)} \\cdot ${d(s)} + ${d(b)} \\cdot ${d(s)}`, 10 * s, ['Klammere den gemeinsamen Faktor aus.', `\\(${d(a)} + ${d(b)} = 10\\)`], `(${d(a)} + ${d(b)}) \\cdot ${d(s)} = 10 \\cdot ${d(s)} = ${d(10 * s)}`); },
-      () => { const x = ungerade(11, 99, 1), a = wahl([0.4, 0.5, 0.8, 1.2, 2.5]); return teil({ titel: 'Lücke', frage: 'Welche Zahl gehört in das Kästchen?', tex: `\\square \\cdot ${d(a)} = ${d(x * a)}`, label: '\\square =', soll: x, form: 'dez', tipps: ['Die Umkehrung von „mal“ ist „geteilt“.', `Rechne \\(${d(x * a)} : ${d(a)}\\).`], loesung: `\\square = ${d(x * a)} : ${d(a)} = ${d(x)}` }); },
+      () => { const x = ungerade(11, 99, 1), a = wahl([0.4, 0.5, 0.8, 1.2, 2.5]); return teil({ titel: 'Lücke', frage: `Welche Zahl gehört in das Kästchen? \\(\\square \\cdot ${d(a)} = ${d(x * a)}\\)`, tex: `\\square \\cdot ${d(a)} = ${d(x * a)}`, label: '\\square =', soll: x, form: 'dez', tipps: ['Die Umkehrung von „mal“ ist „geteilt“.', `Rechne \\(${d(x * a)} : ${d(a)}\\).`], loesung: `\\square = ${d(x * a)} : ${d(a)} = ${d(x)}` }); },
     ],
   },
   runden: {

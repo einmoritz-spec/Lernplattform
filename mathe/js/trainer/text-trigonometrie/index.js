@@ -149,10 +149,10 @@ function winkelPaar() {
   }
 }
 function zweiStandorte(stufe) {
-  const [ein, , des] = wahl(HOCH), wer = wahl(['Eine Vermesserin', 'Ein Förster', 'Die Klasse 9b', 'Ein Geologe']);
+  const [, , des] = wahl(HOCH), wer = wahl(['Eine Vermesserin', 'Ein Förster', 'Die Klasse 9b', 'Ein Geologe']);
   if (stufe === 'leicht') {
     const x = wahl([30, 40, 50, 60]), al = wahl([30, 35, 40, 45]), d = wahl([15, 20, 30]), h = x * tan(al), be = grad(Math.atan(h / (x + d)));
-    return { text: `Gesucht ist ${ein}. Vom Punkt \\(B\\), ${x} m vom Fuß entfernt, sieht man die Spitze unter ${al}°. Der Punkt \\(A\\) liegt ${d} m weiter weg auf derselben Geraden.${B.zweiOrte({ alpha: be, beta: al, h, td: `${d} m`, th: 'h', tw1: 'α', tw2: `${al}°` })}`, teile: [
+    return { text: `Gesucht ist die Höhe ${des}. Vom Punkt \\(B\\), ${x} m vom Fuß entfernt, sieht man die Spitze unter ${al}°. Der Punkt \\(A\\) liegt ${d} m weiter weg auf derselben Geraden.${B.zweiOrte({ alpha: be, beta: al, h, td: `${d} m`, th: 'h', tw1: 'α', tw2: `${al}°` })}`, teile: [
       zahl('Höhe', `Wie groß ist die Höhe ${des}?`, 'h', M, h, `${x} \\cdot \\tan(${al}^\\circ)`, ['Rechtwinkliges Dreieck aus \\(B\\), Fußpunkt und Spitze.', 'Tangens.']),
       zahl('Winkel in A', 'Unter welchem Höhenwinkel sieht man die Spitze von \\(A\\) aus (in Grad)?', '\\alpha', '°', be, `\\tan^{-1}\\left(\\frac{${nt(h)}}{${x + d}}\\right)`, [`\\(A\\) ist \\(${x} + ${d}\\) m vom Fuß entfernt.`, 'Umkehrfunktion des Tangens.']),
     ] };

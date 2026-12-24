@@ -142,7 +142,8 @@ function flaeche(stufe) {
   }
   if (stufe === 'mittel') {
     // stumpfwinklig: die Höhe liegt außerhalb
-    const [u, h, s] = wahl([[3, 4, 5], [6, 8, 10], [8, 6, 10], [5, 12, 13], [9, 12, 15]]), g = zufall(4, 9), links = Math.random() < 0.5;
+    const [u, h, s] = wahl([[3, 4, 5], [6, 8, 10], [8, 6, 10], [5, 12, 13], [9, 12, 15]]), links = Math.random() < 0.5;
+    let g; do g = zufall(4, 9); while (g === h || g === s); // sonst stehen zwei gleiche Antworten zur Wahl
     const bild = hoehenBild(g, links ? -u : g + u, h, { tg: `${g} cm`, th: `${h} cm`, [links ? 'tb' : 'ta']: `${s} cm` });
     return folge({ text: `Berechne den Flächeninhalt. Nicht jede Angabe wird gebraucht.${bild}`, schritte: [
       auswahlSchritt({ id: 'w', titel: 'Passendes Paar', frage: 'Welche zwei Längen gehören für die Flächenformel zusammen?', optionen: mischen([{ id: 'gh', text: `${g} cm und ${h} cm` }, { id: 'gs', text: `${g} cm und ${s} cm` }, { id: 'sh', text: `${s} cm und ${h} cm` }]), soll: 'gh', tipps: ['Die Höhe steht senkrecht auf der Grundseite oder ihrer Verlängerung.'], loesung: `Grundseite ${g} cm und Höhe ${h} cm (rechter Winkel).` }),

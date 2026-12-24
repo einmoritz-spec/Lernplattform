@@ -121,19 +121,19 @@ function intSchritt({ id, titel, d, dName, a, b, f, zwischen, frage }) {
   return s;
 }
 
-function flaechenSchritt(teilI, flaeche, extra = []) {
+function flaechenSchritt(teilI, flaeche, extra = [], zwischen = false) {
   const mehr = teilI.length > 1;
   const gesamt = teilI.reduce((s, I) => s.add(I), B(0));
   return schritt({
     id: 'A', titel: 'Flächeninhalt', frage: `Wie groß ist die Fläche?${rundeHinweis(flaeche)}`, feld: 'A', label: 'A =', soll: flaeche,
     falsch: [
       [-flaeche.wert, 'Flächen sind nie negativ. Nimm den Betrag.'],
-      ...(mehr ? [[Math.abs(gesamt.wert), 'Teile unter der x-Achse zählen beim Integral negativ. Addiere die Beträge der Teilintegrale.'],
+      ...(mehr ? [[Math.abs(gesamt.wert), zwischen ? 'Die Teilintegrale zählen mit Vorzeichen. Für die Fläche addierst du ihre Beträge.' : 'Teile unter der x-Achse zählen beim Integral negativ. Addiere die Beträge der Teilintegrale.'],
         ...teilI.map((I) => [Math.abs(I.wert), 'Das ist nur eine Teilfläche. Addiere alle Teilstücke.'])] : []),
       ...extra,
     ],
     sonst: mehr ? 'Addiere die Beträge aller Teilintegrale.' : 'Die Fläche ist der Betrag des Integrals.',
-    tipps: [mehr ? 'Addiere die Beträge der Teilintegrale.' : 'Nimm den Betrag des Integrals.', mehr ? 'Ein Teilintegral unter der x-Achse ist negativ. Nimm von jedem den Betrag und addiere erst dann.' : 'Ist das Integral negativ, lass das Minuszeichen weg.'],
+    tipps: [mehr ? 'Addiere die Beträge der Teilintegrale.' : 'Nimm den Betrag des Integrals.', mehr ? (zwischen ? 'Verläuft der erste Graph im Teilstück unter dem zweiten, ist das Teilintegral negativ. Nimm von jedem den Betrag und addiere erst dann.' : 'Ein Teilintegral unter der x-Achse ist negativ. Nimm von jedem den Betrag und addiere erst dann.') : 'Ist das Integral negativ, lass das Minuszeichen weg.'],
     loesung: `\\(A = ${mehr ? teilI.map((I) => `${T(I.abs())}`).join(' + ') + ' = ' : ''}${wertTex(flaeche)}\\)`, zusammen: `\\(A = ${wertTex(flaeche)}\\)`,
   });
 }
@@ -163,7 +163,7 @@ function bauen({ f, g = null, grenzen, ns = null, text, tex, nsFrage, nsTipps })
     ...(zwischen ? [diffSchritt(f, g, d)] : []),
     stammSchritt(d, dName, zwischen),
     ...(einzig ? [] : teilI.map((I, i) => intSchritt({ id: `I${i}`, titel: teilI.length > 1 ? `Teilintegral ${i + 1}` : 'Integral', d, dName, a: grenzen[i], b: grenzen[i + 1], f, zwischen }))),
-    flaechenSchritt(teilI, flaeche, zwischen ? [[Math.abs(integral(f, grenzen[0], grenzen[grenzen.length - 1]).wert), 'Für die Fläche zwischen zwei Graphen integrierst du die Differenz \\(f - g\\).']] : []),
+    flaechenSchritt(teilI, flaeche, zwischen ? [[Math.abs(integral(f, grenzen[0], grenzen[grenzen.length - 1]).wert), 'Für die Fläche zwischen zwei Graphen integrierst du die Differenz \\(f - g\\).']] : [], zwischen),
   ];
   if (einzig) {
     const A = schritte[schritte.length - 1];
@@ -307,7 +307,7 @@ function tangenteAufgabe(stufe) {
   const I1 = integral(f.sub(t1), p, s), I2 = integral(f.sub(t2), s, q), flaeche = I1.add(I2).abs();
   const fn = [(x) => f.wert(x), (x) => t1.wert(x), (x) => t2.wert(x)];
   const st1 = tSchritt('t1', p, 't_1'), st2 = tSchritt('t2', q, 't_2');
-  const teil = (id, nr, I, t, u, o) => schritt({ id, titel: `Teilfläche ${nr}`, frage: `Berechne \\(\\displaystyle\\int_{${u}}^{${o}} \\big(f(x) - t_${nr}(x)\\big)\\,dx\\).${rundeHinweis(I)}`, feld: 'I', label: 'I =', soll: I,
+  const teil = (id, nr, I, t, u, o) => schritt({ id, titel: `Teilintegral ${nr}`, frage: `Berechne \\(\\displaystyle\\int_{${u}}^{${o}} \\big(f(x) - t_${nr}(x)\\big)\\,dx\\).${rundeHinweis(I)}`, feld: 'I', label: 'I =', soll: I,
     falsch: [[-I.wert, 'Vorzeichen: Rechne \\(f - t\\), obere Grenze minus untere Grenze.'], [integral(f, u, o).wert, 'Zieh die Tangente ab.']], sonst: 'Bilde zuerst die Differenz \\(f - t\\), dann die Stammfunktion.',
     tipps: ['Vereinfache zuerst \\(f(x) - t(x)\\). Es entsteht ein Vielfaches eines Binoms.', `\\(f(x) - t_${nr}(x) = ${f.sub(t).tex()}\\)`], loesung: `\\(${wertTex(I)}\\)` });
   return {
@@ -316,7 +316,7 @@ function tangenteAufgabe(stufe) {
     werte: { L: [B(p), B(q)], flaeche, f, teilI: [I1, I2], tangenten: [t1, t2], schnitt: s },
     schritte: [st1, st2,
       schritt({ id: 's', titel: 'Schnittstelle', frage: 'An welcher Stelle schneiden sich die beiden Tangenten?', feld: 'x', label: 'x_S =', soll: B(s), sonst: 'Setze \\(t_1(x) = t_2(x)\\).', tipps: ['Setze die Tangententerme gleich.', `\\(${t1.tex()} = ${t2.tex()}\\)`], loesung: `\\(x_S = ${s}\\)` }),
-      teil('I0', 1, I1, t1, p, s), teil('I1', 2, I2, t2, s, q), flaechenSchritt([I1, I2], flaeche)],
+      teil('I0', 1, I1, t1, p, s), teil('I1', 2, I2, t2, s, q), flaechenSchritt([I1, I2], flaeche, [], true)],
     grafik: { funktionen: [{ f: fn[0], farbe: FARBEN[0] }], ...bereich(fn, p, q) },
     nachSchritt: (sid) => (sid === 't2' ? { funktionen: fn.map((h, i) => ({ f: h, farbe: FARBEN[i] })), flaechen: [{ f: fn[0], g: fn[1], a: p, b: s, farbe: FARBEN[0] }, { f: fn[0], g: fn[2], a: s, b: q, farbe: FARBEN[0] }] } : null),
   };

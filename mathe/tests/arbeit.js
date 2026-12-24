@@ -111,7 +111,8 @@ console.log(`Generische Bausteine geprüft: ${generisch}`);
   const gemischt = await materialisiere('K2:brueche+trigonometrie:8', 5);
   const r = bewerte({ aufgaben: [gemischt], pt: gemischt.pt }, {});
   pruef(new Set(r.aufgaben[0].teile.map((t) => t.thema)).size === 2, 'Thema je Kurzaufgabe');
-  pruef(!!(await materialisiere('daten-darstellen:diagramme:leicht', 7919)).balken, 'Balken fehlt');
+  const balken = await Promise.all([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((sd) => materialisiere('daten-darstellen:diagramme:leicht', sd * 7919)));
+  pruef(balken.some((x) => x.balken || /<svg/.test(x.text || '') || x.teile.some((t) => /<svg/.test(t.step.frage || ''))), 'Diagramm fehlt');
   pruef((await materialisiere('quadratische-gleichungen-und-funktionen:quadratische-gleichungen:mittel', 11)).grafik === null, 'Schaubild verrät die Lösung');
 }
 

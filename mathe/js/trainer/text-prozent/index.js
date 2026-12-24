@@ -168,12 +168,31 @@ function zinseszins(s) {
   return { text: `${wer} legt ${t(K)} € für ${n === 2 ? 'zwei' : n} Jahre an. Der Zinssatz ist ${p} % im Jahr, die Zinsen werden mitverzinst.`, teile };
 }
 
+// Menschen gibt es nur ganz: Ist der Wert keine ganze Zahl, wird nach der gerundeten Anzahl gefragt
+function anzahl(exakt, n, rechnung, q, linear) {
+  const ganz = Math.abs(exakt - Math.round(exakt)) < 1e-7, soll = Math.round(exakt);
+  const st = ein(`Nach ${n} Jahren`, `Wie viele sind es nach ${n} Jahren, wenn es so weitergeht?${ganz ? '' : ' Runde auf eine ganze Zahl.'}`, `N_{${n}}`, soll, '', [`${n}-mal mit \\(${q}\\) multiplizieren.`], rechnung, [[linear, 'Die Prozente beziehen sich jedes Jahr auf den neuen Wert.']]);
+  if (!ganz) {
+    st.loesung = `\\(N_{${n}} = ${rechnung} \\approx ${soll}\\)`;
+    st.zusammenfassung = () => st.loesung;
+    const pruefe = st.pruefe;
+    st.pruefe = (w) => (Math.abs(zahlWert(w.v0) - exakt) <= 0.0051 ? { ok: true } : pruefe(w));
+  }
+  return st;
+}
+
 function wachstum(s) {
   const n0 = wahl([200, 400, 500, 800]), p = wahl(nach(s, [10, 20], [5, 10, 15], [8, 12, 25])), ab = wahl([false, true]), q = ab ? 1 - p / 100 : 1 + p / 100;
   const n = nach(s, 2, 3, 5), was = ab ? 'sinkt' : 'steigt';
   const teile = [ein('Nach 1 Jahr', 'Wie viele sind es nach einem Jahr?', 'N_1', +(n0 * q).toFixed(4), '', [`Faktor \\(${z(q)}\\)`], `${n0} \\cdot ${z(q)}`),
-    ein(`Nach ${n} Jahren`, `Wie viele sind es nach ${n} Jahren, wenn es so weitergeht?`, `N_{${n}}`, n0 * q ** n, '', [`${n}-mal mit \\(${z(q)}\\) multiplizieren.`], `${n0} \\cdot ${z(q)}^{${n}}`, [[n0 * (1 + ((ab ? -p : p) * n) / 100), 'Die Prozente beziehen sich jedes Jahr auf den neuen Wert.']])];
-  if (s === 'schwer') teile.push(ein('Insgesamt', `Um wie viel Prozent hat sich die Zahl nach ${n} Jahren insgesamt verändert? (Betrag)`, 'p', +(Math.abs(q ** n - 1) * 100).toFixed(8), PZ, ['Gesamtfaktor mit 1 vergleichen.'], `|${z(q)}^{${n}} - 1| \\cdot 100\\,\\%`));
+    anzahl(n0 * q ** n, n, `${n0} \\cdot ${z(q)}^{${n}}`, z(q), n0 * (1 + ((ab ? -p : p) * n) / 100))];
+  if (s === 'schwer') {
+    const st = ein('Insgesamt', `Um wie viel Prozent hat sich die Zahl nach ${n} Jahren insgesamt verändert? (Betrag)`, 'p', +(Math.abs(q ** n - 1) * 100).toFixed(8), PZ, ['Gesamtfaktor mit 1 vergleichen.'], `|${z(q)}^{${n}} - 1| \\cdot 100\\,\\%`);
+    // wer mit der gerundeten Mitgliederzahl weiterrechnet, liegt auch richtig
+    const gerundet = Math.abs(Math.round(n0 * q ** n) / n0 - 1) * 100, pruefe = st.pruefe;
+    st.pruefe = (w) => (Math.abs(zahlWert(w.v0) - gerundet) <= 0.0051 ? { ok: true } : pruefe(w));
+    teile.push(st);
+  }
   return { text: `Ein Verein hat ${n0} Mitglieder. Die Zahl ${was} jedes Jahr um ${p} %.`, teile };
 }
 

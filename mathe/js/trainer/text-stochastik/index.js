@@ -1,6 +1,6 @@
 // Textaufgaben: Wahrscheinlichkeit, Baumdiagramm, Erwartungswert im Alltag
 import { zufall, wahl } from '../gemeinsam.js';
-import { zt, gl, geld, prz, wkt, zahl, auswahlSchritt, teile, situationen } from '../binomial/hilfe.js';
+import { zt, zk, gl, geld, prz, wkt, zahl, auswahlSchritt, teile, situationen } from '../binomial/hilfe.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -56,8 +56,8 @@ const testMit = (o) => (stufe) => {
   const K = o.K, T = 'T', nK = `\\overline{${K}}`;
   if (stufe === 'leicht') {
     const N = 10000, a = Math.round(N * kr), b = Math.round(a * se), c = Math.round((N - a) * fp);
-    return teile(`${text} Stell dir ${zt(N, 0)} ${o.ding} vor, bei denen alles genau diesen Anteilen entspricht.`, [
-      zahl({ titel: 'Häufigkeiten', frage: `Wie viele sind „${o.ja} und ${o.pos}“, wie viele „${o.nein} und ${o.pos}“?`, felder: [{ label: `\\text{${o.ja}, ${o.pos}}`, soll: b }, { label: `\\text{${o.nein}, ${o.pos}}`, soll: c }], tol: 0.5, tipps: [`Zuerst aufteilen: ${o.ja} sind ${prz(kr)} von ${zt(N, 0)}.`, `${o.ja}: ${zt(a, 0)}, ${o.nein}: ${zt(N - a, 0)}. Davon jeweils den Anteil der Positiven nehmen.`], falsch: [[[c, b], 'Die beiden Felder sind vertauscht.']], loesung: `\\(${zt(a, 0)} \\cdot ${zt(se)} \\approx ${zt(b, 0)}\\) und \\(${zt(N - a, 0)} \\cdot ${zt(fp)} \\approx ${zt(c, 0)}\\)` }),
+    return teile(`${text} Stell dir ${zk(N, 0)} ${o.ding} vor, bei denen alles genau diesen Anteilen entspricht.`, [
+      zahl({ titel: 'Häufigkeiten', frage: `Wie viele sind „${o.ja} und ${o.pos}“, wie viele „${o.nein} und ${o.pos}“?`, felder: [{ label: `\\text{${o.ja}, ${o.pos}}`, soll: b }, { label: `\\text{${o.nein}, ${o.pos}}`, soll: c }], tol: 0.5, tipps: [`Zuerst aufteilen: ${o.ja} sind ${prz(kr)} von ${zk(N, 0)}.`, `${o.ja}: ${zk(a, 0)}, ${o.nein}: ${zk(N - a, 0)}. Davon jeweils den Anteil der Positiven nehmen.`], falsch: [[[c, b], 'Die beiden Felder sind vertauscht.']], loesung: `\\(${zt(a, 0)} \\cdot ${zt(se)} ${gl(a * se, 0)}\\) und \\(${zt(N - a, 0)} \\cdot ${zt(fp)} ${gl((N - a) * fp, 0)}\\)` }),
       wkt({ titel: 'Anteil unter den Positiven', frage: `Welcher Anteil aller Fälle mit Ergebnis „${o.pos}“ ist wirklich ${o.ja}? (vier Nachkommastellen)`, soll: b / (b + c), tipps: ['Nur die Positiven betrachten.', `\\(\\dfrac{${zt(b, 0)}}{${zt(b, 0)} + ${zt(c, 0)}}\\)`], falsch: [[se, 'Das ist der Anteil der Positiven unter denen, die es wirklich sind. Gefragt ist umgekehrt.'], [b / N, 'Teile durch die Zahl aller Positiven, nicht durch alle.']], loesung: `\\(\\dfrac{${zt(b, 0)}}{${zt(b + c, 0)}} ${gl(b / (b + c))}\\)` }),
     ]);
   }
@@ -125,7 +125,7 @@ const budeMit = (rahmen) => (stufe) => {
   const n = wahl([200, 400, 500, 1000]);
   const h = n / 100, k = n / wahl([10, 20]), wh = wahl([20, 25, 30]), wk = wahl([2, 3]);
   const aus = (h * wh + k * wk) / n;
-  const kopf = `${rahmen} liegen ${zt(n, 0)} Lose in der Trommel: ${h} Hauptgewinne im Wert von ${wh} € und ${k} Kleingewinne im Wert von ${wk} €. Der Rest sind Nieten.`;
+  const kopf = `${rahmen} liegen ${zk(n, 0)} Lose in der Trommel: ${h} Hauptgewinne im Wert von ${wh} € und ${k} Kleingewinne im Wert von ${wk} €. Der Rest sind Nieten.`;
   if (stufe === 'leicht') return teile(kopf, [
     wkt({ titel: 'Irgendein Gewinn', frage: 'Wie wahrscheinlich ist das erste Los ein Gewinn?', soll: (h + k) / n, tipps: ['Haupt- und Kleingewinne zusammenzählen.', `\\(${br(h + k, n)}\\)`], falsch: [[h / n, 'Die Kleingewinne zählen auch.']], loesung: `\\(${br(h + k, n)} ${gl((h + k) / n)}\\)` }),
     sEur({ titel: 'Wert pro Los', frage: 'Wie viel ist ein Los im Mittel wert?', soll: aus, tipps: ['Wert mal Wahrscheinlichkeit, dann addieren.', `\\(${wh} \\cdot ${br(h, n)} + ${wk} \\cdot ${br(k, n)}\\)`], falsch: [[wh + wk, 'Die Werte müssen noch mit den Wahrscheinlichkeiten gewichtet werden.']], loesung: `\\(${wh} \\cdot ${br(h, n)} + ${wk} \\cdot ${br(k, n)} ${gl(aus, 2)}\\,€\\)` }),
@@ -153,7 +153,7 @@ const VERS = [
 const versMit = (o) => (stufe) => {
   const w = wahl(o.wert), r = wahl(o.rep), p = wahl([0.01, 0.02, 0.04, 0.05]), q = wahl([0.05, 0.08, 0.1]);
   const E = p * w + q * r;
-  const eins = `Eine Versicherung bietet Schutz für ${o.ding} im Wert von ${zt(w, 0)} €. Innerhalb eines Jahres wird es mit der Wahrscheinlichkeit ${prz(p)} ${o.total}. Dann zahlt sie den vollen Wert.`;
+  const eins = `Eine Versicherung bietet Schutz für ${o.ding} im Wert von ${zk(w, 0)} €. Innerhalb eines Jahres wird es mit der Wahrscheinlichkeit ${prz(p)} ${o.total}. Dann zahlt sie den vollen Wert.`;
   if (stufe === 'leicht') return teile(eins, [
     sEur({ titel: 'Erwartete Zahlung', frage: 'Wie viel zahlt die Versicherung im Mittel pro Vertrag und Jahr?', soll: p * w, tipps: ['Schadenshöhe mal Wahrscheinlichkeit.', `\\(${zt(w, 0)} \\cdot ${zt(p)}\\)`], falsch: [[w, 'Der volle Wert wird nur selten gezahlt.']], loesung: `\\(${zt(w, 0)} \\cdot ${zt(p)} = ${geld(p * w)}\\,€\\)` }),
     sAnzahl({ titel: 'Schadensfälle', frage: 'Die Versicherung hat 2000 solche Verträge. Wie viele Schadensfälle erwartet sie pro Jahr?', soll: 2000 * p, tipps: ['Anzahl der Verträge mal Wahrscheinlichkeit.', `\\(2000 \\cdot ${zt(p)}\\)`], loesung: `\\(2000 \\cdot ${zt(p)} = ${zt(2000 * p, 0)}\\)` }),

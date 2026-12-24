@@ -135,7 +135,7 @@ function zweitafel(stufe) {
     const ids = mischen([art, ...mischen(Object.keys(ZT).filter((x) => x !== art)).slice(0, 3)]);
     const oben = { rechteck: 'ein Rechteck', dreieck: 'ein Dreieck', kreis: 'ein Kreis' };
     return folge({ text: `${erkl}${B.zweitafel({ auf: k.auf, grund: k.grund, w, h, d })}`, schritte: [
-      W('a', 'Ansicht von vorne', 'Welche Form sieht man von vorne (im Aufriss)?', Object.entries(oben).map(([id, t]) => ({ id, text: t })), k.auf, ['Der Aufriss liegt über der Linie (bei A).'], `Von vorne sieht man ${oben[k.auf]}.`),
+      W('a', 'Ansicht von vorne', 'Welche Form sieht man von vorne (im Aufriss)?', Object.entries(oben).map(([id, t]) => ({ id, text: t })), k.auf, ['Der Aufriss liegt über der Linie (bei A).'], `Von vorne sieht man ${oben[k.auf].replace('ein Kreis', 'einen Kreis')}.`),
       W('k', 'Körper zuordnen', 'Zu welchem Körper gehört das Zweitafelbild?', ids.map((id) => ({ id, text: ZT[id].name })), art, ['Aufriss: Ansicht von vorne. Grundriss: Ansicht von oben.', 'Welcher Körper hat von oben genau diese Form?'], `Es ist ein ${k.name}.`.replace('ein Kugel', 'eine Kugel').replace('ein quadratische', 'eine quadratische')),
     ] });
   }

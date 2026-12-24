@@ -46,7 +46,7 @@ function relativ(stufe) {
 function prognose(stufe) {
   const v = wahl(VERSUCHE);
   if (stufe === 'leicht') {
-    const p = 5 * zufall(4, 15), N = wahl([200, 300, 400, 500, 600, 1000]);
+    const p = Math.round(100 * wahl(v.p)) + wahl([-5, 0, 5]), N = wahl([200, 300, 400, 500, 600, 1000]); // passend zum Versuch
     return folge({ text: `${v.was}. Aus langen Versuchsreihen weiß man: „${v.e}“ tritt mit einer relativen Häufigkeit von etwa ${p} % ein.`, schritte: [
       S({ id: 'prog', titel: 'Vorhersage', frage: `Wie oft erwartest du „${v.e}“ bei ${N} Versuchen?`, felder: [anz('\\text{Anzahl} \\approx', (p * N) / 100)], tipps: [`\\(${p}\\,\\%\\) von ${N} berechnen.`], loesung: `\\(${nz(p / 100)} \\cdot ${N} = ${(p * N) / 100}\\)` }),
       S({ id: 'nicht', titel: 'Gegenereignis', frage: `Und wie oft erwartest du das Gegenteil?`, felder: [anz('\\text{Anzahl} \\approx', N - (p * N) / 100)], tipps: ['Alle Versuche minus die erwarteten Treffer.'], loesung: `\\(${N} - ${(p * N) / 100} = ${N - (p * N) / 100}\\)` }),

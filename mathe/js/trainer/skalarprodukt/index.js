@@ -90,7 +90,7 @@ function orthogonal(stufe) {
     schritte: [vektor({ id: 'n', titel: 'Senkrechter Vektor', frage: 'Gib einen Vektor \\(\\vec{n} \\neq \\vec{0}\\) an, der zu \\(\\vec{a}\\) und \\(\\vec{b}\\) orthogonal ist.', name: 'n', soll: n, vielfach: true,
       tipps: ['Beide Skalarprodukte \\(\\vec{a} \\cdot \\vec{n}\\) und \\(\\vec{b} \\cdot \\vec{n}\\) müssen \\(0\\) sein.', `\\(${H.linear(a, ['n_1', 'n_2', 'n_3'])} = 0\\) und \\(${H.linear(b, ['n_1', 'n_2', 'n_3'])} = 0\\). Wähle eine Koordinate frei und löse, oder nimm das Vektorprodukt.`],
       loesung: `z. B. \\(\\vec{n} = ${vt(n)}\\) (jedes Vielfache ist auch richtig)` }),
-    zahl({ id: 'probe', titel: 'Probe', frage: `Welche Länge hat der Vektor \\(${vt(n)}\\)? Runde auf zwei Nachkommastellen.`, label: '|\\vec{n}| \\approx', soll: laenge(n), tipps: ['\\(|\\vec{n}| = \\sqrt{n_1^2 + n_2^2 + n_3^2}\\)', `\\(\\sqrt{${H.quadrate(n)}}\\)`], loesung: `\\(|\\vec{n}| = ${H.wurzelTex(dot(n, n))}\\)` })] });
+    zahl({ id: 'probe', titel: 'Länge', frage: `Ein senkrechter Vektor ist zum Beispiel \\(${vt(n)}\\). Welche Länge hat er? Runde auf zwei Nachkommastellen.`, label: '|\\vec{n}| \\approx', soll: laenge(n), tipps: ['\\(|\\vec{n}| = \\sqrt{n_1^2 + n_2^2 + n_3^2}\\)', `\\(\\sqrt{${H.quadrate(n)}}\\)`], loesung: `\\(|\\vec{n}| = ${H.wurzelTex(dot(n, n))}\\)` })] });
 }
 
 function parameter(stufe) {

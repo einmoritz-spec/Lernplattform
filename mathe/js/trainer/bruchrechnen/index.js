@@ -62,7 +62,8 @@ const kuerzen = (kl) => () => {
 };
 const luecke = () => {
   const [z, n] = echt(), k = zufall(3, 9), oben = Math.random() < 0.5;
-  return teil({ titel: 'Lücke', frage: 'Welche Zahl gehört in das Kästchen?', tex: `${bt(z, n)} = ${oben ? bt('\\square', n * k) : bt(z * k, '\\square')}`, label: '\\square =', soll: oben ? z * k : n * k, form: 'zahl',
+  const gl = `${bt(z, n)} = ${oben ? bt('\\square', n * k) : bt(z * k, '\\square')}`;
+  return teil({ titel: 'Lücke', frage: `Welche Zahl gehört in das Kästchen? \\(${gl}\\)`, tex: gl, label: '\\square =', soll: oben ? z * k : n * k, form: 'zahl',
     tipps: [`Womit wurde der ${oben ? 'Nenner' : 'Zähler'} malgenommen?`, `Es wurde mit \\(${k}\\) erweitert.`], loesung: `${bt(z, n)} = ${bt(z * k, n * k)}` });
 };
 const produktKuerzen = () => {
@@ -169,7 +170,7 @@ const V = {
     schwer: [
       () => { const a = gz(1, 3), b = gz(1, 3); const r = gw(a).add(gw(b)); return teil({ titel: 'Gemischte Zahlen addieren', tex: `${gt(a)} + ${gt(b)}`, soll: r, tipps: ['Wandle beide in unechte Brüche um. Oder addiere erst die Ganzen, dann die Brüche.', `\\(${gt(a)} = ${gu(a)}\\) und \\(${gt(b)} = ${gu(b)}\\)`], loesung: `${gt(a)} + ${gt(b)} = ${gu(a)} + ${gu(b)} = ${mitGem(r)}` }); },
       () => { let a, b; do { a = gz(3, 6); b = gz(1, 2); } while (a[1] / a[2] >= b[1] / b[2]); const r = gw(a).sub(gw(b)); return teil({ titel: 'Gemischte Zahlen subtrahieren', tex: `${gt(a)} - ${gt(b)}`, soll: r, tipps: ['Der Bruchteil vorne ist kleiner als hinten. Wandle deshalb in unechte Brüche um.', `\\(${gt(a)} = ${gu(a)}\\) und \\(${gt(b)} = ${gu(b)}\\)`], loesung: `${gt(a)} - ${gt(b)} = ${gu(a)} - ${gu(b)} = ${mitGem(r)}` }); },
-      () => { const [p, q] = zwei((a, b) => a[0] / a[1] < b[0] / b[1]); const x = br(q).sub(br(p)); return teil({ titel: 'Lücke', frage: 'Welcher Bruch gehört in das Kästchen?', tex: `${t(p)} + \\square = ${t(q)}`, label: '\\square =', soll: x, form: 'bruch', tipps: ['Rechne rückwärts: Was musst du subtrahieren?', `Rechne \\(${t(q)} - ${t(p)}\\).`], loesung: `\\square = ${t(q)} - ${t(p)} = ${x.tex()}` }); },
+      () => { const [p, q] = zwei((a, b) => a[0] / a[1] < b[0] / b[1]); const x = br(q).sub(br(p)); return teil({ titel: 'Lücke', frage: `Welcher Bruch gehört in das Kästchen? \\(${t(p)} + \\square = ${t(q)}\\)`, tex: `${t(p)} + \\square = ${t(q)}`, label: '\\square =', soll: x, form: 'bruch', tipps: ['Rechne rückwärts: Was musst du subtrahieren?', `Rechne \\(${t(q)} - ${t(p)}\\).`], loesung: `\\square = ${t(q)} - ${t(p)} = ${x.tex()}` }); },
       () => { const [p, q] = zwei(undefined, 6), s = echt(6); const r = br(p).add(br(q)).sub(br(s)); if (r.z <= 0) return summe(p, q); return teil({ titel: 'Drei Brüche', tex: `${t(p)} + ${t(q)} - ${t(s)}`, soll: r, tipps: ['Suche einen Nenner, in den alle drei Nenner passen.'], loesung: `${t(p)} + ${t(q)} - ${t(s)} = ${mitGem(r)}` }); },
     ],
   },
@@ -183,7 +184,7 @@ const V = {
     schwer: [
       () => { const a = gz(1, 3), p = echt(8, 3), r = gw(a).mul(br(p)); return teil({ titel: 'Gemischte Zahl mal Bruch', tex: `${gt(a)} \\cdot ${t(p)}`, soll: r, tipps: ['Wandle die gemischte Zahl zuerst in einen unechten Bruch um.', `\\(${gt(a)} = ${gu(a)}\\)`], loesung: `${gt(a)} \\cdot ${t(p)} = ${gu(a)} \\cdot ${t(p)} = ${mitGem(r)}`, falsch: [{ wert: a[0] + (a[1] * p[0]) / (a[2] * p[1]), hinweis: 'Die Ganzen müssen auch mit dem Bruch malgenommen werden.' }] }); },
       () => { const a = gz(1, 5), b = gz(1, 2), r = gw(a).div(gw(b)); return teil({ titel: 'Gemischte Zahlen teilen', tex: `${gt(a)} : ${gt(b)}`, soll: r, tipps: ['Wandle beide in unechte Brüche um.', `Rechne \\(${gu(a)} : ${gu(b)}\\) mit dem Kehrwert.`], loesung: `${gu(a)} : ${gu(b)} = ${gu(a)} \\cdot ${bt(b[2], b[0] * b[2] + b[1])} = ${mitGem(r)}` }); },
-      () => { const p = echt(), x = echt(), r = br(p).mul(br(x)); return teil({ titel: 'Lücke', frage: 'Welcher Bruch gehört in das Kästchen?', tex: `${t(p)} \\cdot \\square = ${r.tex()}`, label: '\\square =', soll: br(x), form: 'bruch', tipps: ['Die Umkehrung von „mal“ ist „geteilt“.', `Rechne \\(${r.tex()} : ${t(p)}\\).`], loesung: `\\square = ${r.tex()} : ${t(p)} = ${br(x).tex()}` }); },
+      () => { const p = echt(), x = echt(), r = br(p).mul(br(x)); return teil({ titel: 'Lücke', frage: `Welcher Bruch gehört in das Kästchen? \\(${t(p)} \\cdot \\square = ${r.tex()}\\)`, tex: `${t(p)} \\cdot \\square = ${r.tex()}`, label: '\\square =', soll: br(x), form: 'bruch', tipps: ['Die Umkehrung von „mal“ ist „geteilt“.', `Rechne \\(${r.tex()} : ${t(p)}\\).`], loesung: `\\square = ${r.tex()} : ${t(p)} = ${br(x).tex()}` }); },
     ],
   },
   anteile: {

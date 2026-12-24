@@ -139,11 +139,11 @@ function flaeche(stufe) {
     loesung: `\\(\\vec{n} = ${vt(d.AB)} \\times ${vt(d.AC)} = ${vt(d.n)}\\)`,
     falsch: [{ werte: mal(-1, d.n), hinweis: 'Reihenfolge vertauscht: Das ist \\(\\overrightarrow{AC} \\times \\overrightarrow{AB}\\).' }],
   });
-  const q = dot(d.n, d.n);
+  const q = dot(d.n, d.n), glatt = Number.isInteger(Math.sqrt(q)), gleich = glatt ? '=' : '\\approx';
   const aS = zahl({
-    id: 'flaeche', titel: 'Flächeninhalt', frage: 'Wie groß ist der Flächeninhalt des Dreiecks? Runde auf zwei Nachkommastellen.', label: 'A \\approx', soll: d.flaeche,
+    id: 'flaeche', titel: 'Flächeninhalt', frage: `Wie groß ist der Flächeninhalt des Dreiecks?${glatt ? '' : ' Runde auf zwei Nachkommastellen.'}`, label: `A ${gleich}`, soll: d.flaeche,
     tipps: ['\\(A = \\frac{1}{2} |\\overrightarrow{AB} \\times \\overrightarrow{AC}|\\)', `\\(A = \\frac{1}{2} \\sqrt{${quadrate(d.n)}}\\)`],
-    loesung: `\\(A = \\frac{1}{2}\\sqrt{${q}} \\approx ${z(d.flaeche, 2)}\\)`,
+    loesung: `\\(A = \\frac{1}{2}\\sqrt{${q}} ${gleich} ${z(d.flaeche, 2)}\\)`,
     falsch: [{ werte: [2 * d.flaeche], hinweis: 'Das ist das Parallelogramm. Das Dreieck ist halb so groß.' }],
   });
   const basis = [verbindung('AB', 'AB', d.A, d.B, 'A', 'B'), verbindung('AC', 'AC', d.A, d.C, 'A', 'C')];

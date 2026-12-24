@@ -9,9 +9,11 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const fa = (soll, liste) => liste.filter(([v]) => Math.abs(v - soll) > 0.02 + Math.abs(soll) * 1e-4).map(([v, hinweis]) => ({ werte: [v], hinweis }));
 
 // Lineare Änderungsrate r(t) = a·t + b: Zufluss (Liter) oder Geschwindigkeit (m/s) – gleicher Aufbau
+const kf = (v) => (v === 1 ? '' : zt(v)); // Koeffizient vor t: nie „1t“
+
 function linear({ kurz = false, text, a, b, T, V0, einheit, rateEinheit, fA, fB, fC, fD, rechts, bestandLabel, teilA = 'Zufluss', nm = 'r', Nm = 'R', zeitW = 'Minute' }) {
   const r = (t) => a * t + b, F = (t) => (a / 2) * t * t + b * t, t1 = zufall(1, T - 1);
-  const Rt = `${zt(a / 2)}t^2 + ${b}t`;
+  const Rt = `${kf(a / 2)}t^2 + ${b}t`;
   const fn = `${nm}(t)`, Fn = `${Nm}`;
   const grafik = kontextGrafik({ funktionen: [r, { f: (t) => (t >= 0 && t <= T ? r(t) : NaN), farbe: '#2563eb' }], x: [0, T + 1], y: [0, r(T)] });
   const alle = { text, grafik,
@@ -52,12 +54,12 @@ function wegLinear(kurz) {
   const T = fahrzeug === 'auto' ? wahl([6, 8, 10]) : wahl([10, 15, 20]);
   const V0 = wahl([0, 20, 50]);
   const [wer, subj] = fahrzeug === 'auto' ? ['Ein Auto fährt an einer Startlinie vorbei und beschleunigt', 'das Auto'] : ['Eine Radfahrerin wird auf einer Strecke schneller', 'die Radfahrerin'];
-  const start = V0 ? `Zu Beginn ist ${subj} ${V0} m hinter der Startlinie.` : `Zu Beginn ist ${subj} genau an der Startlinie.`;
+  const start = V0 ? `Zu Beginn ist ${subj} schon ${V0} m von der Startlinie entfernt und fährt von ihr weg.` : `Zu Beginn ist ${subj} genau an der Startlinie.`;
   return linear({
     kurz,
-    text: `${wer} mit der Geschwindigkeit \\(v(t) = ${zt(a)}t + ${b}\\) (Meter pro Sekunde, \\(t\\) in Sekunden). ${start}`,
+    text: `${wer} mit der Geschwindigkeit \\(v(t) = ${a === 1 ? '' : zt(a)}t + ${b}\\) (Meter pro Sekunde, \\(t\\) in Sekunden). ${start}`,
     a, b, T, V0, einheit: '\\text{ m}', rateEinheit: '\\,\\tfrac{\\text{m}}{\\text{s}}', bestandLabel: 's', teilA: 'Strecke', nm: 'v', Nm: 'S', zeitW: 'Sekunde',
-    fA: (t) => `Welche Strecke legt ${subj} in den ersten ${t} Sekunden zurück?`, fB: (t) => `Wie weit hinter der Startlinie ist ${subj} nach ${t} Sekunden?`,
+    fA: (t) => `Welche Strecke legt ${subj} in den ersten ${t} Sekunden zurück?`, fB: (t) => `Wie weit ist ${subj} nach ${t} Sekunden von der Startlinie entfernt?`,
     fC: (t1, t) => `Welche Strecke legt ${subj} zwischen Sekunde ${t1} und Sekunde ${t} zurück?`, fD: (t) => `Wie groß ist die Durchschnittsgeschwindigkeit in den ersten ${t} Sekunden?`,
     rechts: { konstant: 'Geschwindigkeit mal Zeit gilt nur bei gleichbleibender Geschwindigkeit.', gleich: 'die Geschwindigkeit gleich' },
   });
@@ -157,7 +159,7 @@ function bremsen() {
     grafik: kontextGrafik({ funktionen: [(t) => (t >= 0 && t <= ts ? v0 - a * t : NaN)], x: [0, ts], y: [0, v0] }),
     teile: [
       Z({ titel: 'Stillstand', frage: 'Nach welcher Zeit steht das Fahrzeug? (Bruch oder zwei Nachkommastellen)', felder: [{ label: 't =', soll: ts, nach: '\\text{ s}' }], tipps: ['Stillstand heißt: Die Geschwindigkeit ist 0.', `Löse \\(${v0} - ${a === 1 ? '' : a}t = 0\\).`], loesung: `\\(t = ${zt(ts)}\\text{ s}\\)` }),
-      Z({ titel: 'Bremsweg', frage: 'Wie lang ist der Bremsweg? (zwei Nachkommastellen)', felder: [{ label: 's \\approx', soll: s, nach: '\\text{ m}' }], tipps: ['Der Weg ist das Integral der Geschwindigkeit.', `Integriere von 0 bis zum Stillstand: \\(S(t) = ${v0}t - ${zt(a / 2)}t^2\\).`],
+      Z({ titel: 'Bremsweg', frage: 'Wie lang ist der Bremsweg? (zwei Nachkommastellen)', felder: [{ label: 's \\approx', soll: s, nach: '\\text{ m}' }], tipps: ['Der Weg ist das Integral der Geschwindigkeit.', `Integriere von 0 bis zum Stillstand: \\(S(t) = ${v0}t - ${kf(a / 2)}t^2\\).`],
         falsch: fa(s, [[v0 * ts, 'So wäre es, wenn das Fahrzeug nicht langsamer würde. Integriere \\(v(t)\\).']]), loesung: `\\(\\int_0^{${zt(ts)}} v(t)\\,dt = ${zt(s)}\\text{ m}\\)` }),
       A_({ titel: 'Reicht das?', frage: `Kommt das Fahrzeug vor dem Hindernis (${dist} m) zum Stehen?`, optionen: [{ id: 'ja', text: 'ja' }, { id: 'nein', text: 'nein' }], soll: s < dist ? 'ja' : 'nein', tipps: ['Vergleiche den Bremsweg mit der Entfernung.'],
         loesung: s < dist ? `Ja: \\(${zt(s)}\\text{ m} < ${dist}\\text{ m}\\).` : `Nein: \\(${zt(s)}\\text{ m} > ${dist}\\text{ m}\\).` }),
@@ -171,9 +173,9 @@ function laden() {
   return { text: `${was}. Die Ladeleistung sinkt dabei gleichmäßig: \\(p(t) = ${zt(P0)} - ${m === 1 ? '' : zt(m)}t\\) (kW, \\(t\\) in Stunden, \\(0 \\le t \\le ${D}\\)).`,
     grafik: kontextGrafik({ funktionen: [(t) => (t >= 0 && t <= D ? P0 - m * t : NaN)], x: [0, D], y: [0, P0] }),
     teile: [
-      Z({ titel: 'Geladene Energie', frage: `Wie viel Energie wird in den ${D} Stunden geladen?`, felder: [{ label: 'E =', soll: E, nach: '\\text{ kWh}' }], tipps: ['Energie ist das Integral der Leistung über die Zeit.', `\\(\\int_0^{${D}} p(t)\\,dt\\) mit der Stammfunktion \\(${zt(P0)}t - ${zt(m / 2, 3)}t^2\\).`],
-        falsch: fa(E, [[P0 * D, 'So wäre es, wenn die Leistung gleich bliebe. Sie sinkt aber.'], [P0 * D - m * D * D, `Die Stammfunktion von \\(${zt(m)}t\\) ist \\(${zt(m / 2, 3)}t^2\\).`]]), loesung: `\\(E = ${zt(E)}\\text{ kWh}\\)` }),
-      Z({ titel: 'Mittlere Leistung', frage: 'Wie groß ist die mittlere Ladeleistung?', felder: [{ label: '\\bar p =', soll: E / D, nach: '\\text{ kW}' }], tipps: ['Energie durch Zeit.', `Teile die Energie durch ${D}.`], loesung: `\\(\\bar p = \\dfrac{${zt(E)}}{${D}} = ${zt(E / D, 3)}\\text{ kW}\\)` }),
+      Z({ titel: 'Geladene Energie', frage: `Wie viel Energie wird in den ${D} Stunden geladen?`, felder: [{ label: 'E =', soll: E, nach: '\\text{ kWh}' }], tipps: ['Energie ist das Integral der Leistung über die Zeit.', `\\(\\int_0^{${D}} p(t)\\,dt\\) mit der Stammfunktion \\(${kf(P0)}t - ${m / 2 === 1 ? '' : zt(m / 2, 3)}t^2\\).`],
+        falsch: fa(E, [[P0 * D, 'So wäre es, wenn die Leistung gleich bliebe. Sie sinkt aber.'], [P0 * D - m * D * D, `Die Stammfunktion von \\(${zt(m)}t\\) ist \\(${zt(m / 2, 3)}t^2\\).`]]), loesung: `\\(E = ${zt(E, 3)}\\text{ kWh}\\)` }),
+      Z({ titel: 'Mittlere Leistung', frage: 'Wie groß ist die mittlere Ladeleistung?', felder: [{ label: '\\bar p =', soll: E / D, nach: '\\text{ kW}' }], tipps: ['Energie durch Zeit.', `Teile die Energie durch ${D}.`], loesung: `\\(\\bar p = \\dfrac{${zt(E, 3)}}{${D}} = ${zt(E / D, 3)}\\text{ kW}\\)` }),
     ] };
 }
 
@@ -187,7 +189,7 @@ function ueberschuss() {
       Z({ titel: 'Beginn des Überschusses', frage: 'Ab welchem \\(t\\) liefert die Anlage mehr, als verbraucht wird? (zwei Nachkommastellen, Bogenmaß)', felder: [{ label: 't_1 \\approx', soll: t1, nach: '\\text{ h}' }], tipps: [`Löse \\(p(t) = ${v}\\).`, `\\(\\sin\\left(\\tfrac{\\pi}{12}t\\right) = \\tfrac{${v}}{${P}}\\). Wende \\(\\sin^{-1}\\) an und multipliziere mit \\(\\tfrac{12}{\\pi}\\).`], loesung: `\\(t_1 = \\tfrac{12}{\\pi}\\sin^{-1}\\left(\\tfrac{${v}}{${P}}\\right) \\approx ${zt(t1)}\\)` }),
       Z({ titel: 'Ende des Überschusses', frage: 'Bis zu welchem \\(t\\) gibt es Überschuss? (zwei Nachkommastellen)', felder: [{ label: 't_2 \\approx', soll: t2, nach: '\\text{ h}' }], tipps: ['Der Graph ist symmetrisch zu \\(t = 6\\).', '\\(t_2 = 12 - t_1\\)'], loesung: `\\(t_2 = 12 - t_1 \\approx ${zt(t2)}\\)` }),
       Z({ titel: 'Überschussenergie', frage: 'Wie viel Energie bleibt in dieser Zeit übrig? (zwei Nachkommastellen; rechne mit ungerundeten Grenzen)', felder: [{ label: 'E_{\\ddot{U}} \\approx', soll: U, nach: '\\text{ kWh}' }], tol: 0.03,
-        tipps: ['Integriere die Differenz aus Erzeugung und Verbrauch.', `\\(\\int_{t_1}^{t_2} \\big(p(t) - ${v}\\big)\\,dt\\), Stammfunktion \\(-\\tfrac{${12 * P}}{\\pi}\\cos\\left(\\tfrac{\\pi}{12}t\\right) - ${v}t\\).`],
+        tipps: ['Integriere die Differenz aus Erzeugung und Verbrauch.', `\\(\\int_{t_1}^{t_2} \\big(p(t) - ${v}\\big)\\,dt\\), Stammfunktion \\(-\\tfrac{${12 * P}}{\\pi}\\cos\\left(\\tfrac{\\pi}{12}t\\right) - ${kf(v)}t\\).`],
         falsch: fa(U, [[Eges, 'Das ist die gesamte erzeugte Energie. Zieh den Verbrauch ab und integriere nur von \\(t_1\\) bis \\(t_2\\).'], [Eges - v * D, 'Über den ganzen Tag verrechnet sich der Mangel morgens und abends mit dem Überschuss. Integriere nur von \\(t_1\\) bis \\(t_2\\).']]), loesung: `\\(E_{\\ddot{U}} \\approx ${zt(U)}\\text{ kWh}\\)` }),
     ] };
 }
@@ -262,7 +264,7 @@ function bilanz(stufe) {
   const d = F(T);
   return { text, grafik, teile: [
     ...max,
-    Z({ titel: 'Integral über die ganze Zeit', frage: `Berechne \\(\\int_0^{${T}} r(t)\\,dt\\).`, felder: [{ label: 'I =', soll: d, nach: K.tex }], tipps: [`Stammfunktion \\(R(t) = ${b}t - ${a / 2}t^2\\)`, `Berechne \\(R(${T}) - R(0)\\).`], loesung: `\\(I = ${zt(d)}\\)` }),
+    Z({ titel: 'Integral über die ganze Zeit', frage: `Berechne \\(\\int_0^{${T}} r(t)\\,dt\\).`, felder: [{ label: 'I =', soll: d, nach: K.tex }], tipps: [`Stammfunktion \\(R(t) = ${b}t - ${kf(a / 2)}t^2\\)`, `Berechne \\(R(${T}) - R(0)\\).`], loesung: `\\(I = ${zt(d)}\\)` }),
     A_({ titel: 'Deutung', frage: 'Was bedeutet dieser Wert?', optionen: [
       { id: 'mehr', text: `Am Ende sind es ${Math.abs(d)} ${K.E} mehr als zu Beginn.` }, { id: 'weniger', text: `Am Ende sind es ${Math.abs(d)} ${K.E} weniger als zu Beginn.` },
       { id: 'bestand', text: `Am Ende sind es insgesamt ${Math.abs(d)} ${K.E}.` }], soll: d < 0 ? 'weniger' : 'mehr',
@@ -296,10 +298,10 @@ function mittelwert(stufe) {
     return { text: `${wo} wird ${start} die Temperatur gemessen. Sie wird durch \\(f(t) = ${a} ${o > 0 ? '+' : '-'} ${zt(k * D)}t ${o > 0 ? '-' : '+'} ${zt(k)}t^2\\) beschrieben (°C, \\(t\\) in Stunden, \\(0 \\le t \\le ${D}\\)).`,
       grafik: kontextGrafik({ funktionen: [(x) => (x >= 0 && x <= D ? f(x) : NaN)], x: [0, D], y: [0, hoch] }),
       teile: [
-        Z({ titel: 'Integral', frage: `Berechne \\(\\int_0^{${D}} f(t)\\,dt\\). (zwei Nachkommastellen)`, felder: [{ label: 'I \\approx', soll: I }], tipps: ['Summand für Summand aufleiten.', `\\(F(t) = ${a}t ${o > 0 ? '+' : '-'} ${zt((k * D) / 2)}t^2 ${o > 0 ? '-' : '+'} \\tfrac{${zt(k)}}{3}t^3\\)`], loesung: `\\(I \\approx ${zt(I)}\\)` }),
+        Z({ titel: 'Integral', frage: `Berechne \\(\\int_0^{${D}} f(t)\\,dt\\). (zwei Nachkommastellen)`, felder: [{ label: 'I \\approx', soll: I }], tipps: ['Summand für Summand aufleiten.', `\\(F(t) = ${a}t ${o > 0 ? '+' : '-'} ${kf((k * D) / 2)}t^2 ${o > 0 ? '-' : '+'} \\tfrac{${zt(k)}}{3}t^3\\)`], loesung: `\\(I \\approx ${zt(I)}\\)` }),
         Z({ titel: 'Durchschnittstemperatur', frage: 'Wie hoch ist die durchschnittliche Temperatur? (zwei Nachkommastellen)', felder: [{ label: '\\bar f \\approx', soll: M, nach: '\\,°\\text{C}' }], tipps: ['Mittelwert: Integral durch Intervalllänge.', `Teile durch ${D}.`],
           falsch: fa(M, [[(a + ext) / 2, 'Der Durchschnitt aus kleinstem und größtem Wert ist nicht der Mittelwert der Funktion. Nimm das Integral.']]), loesung: `\\(\\bar f \\approx ${zt(M)}\\,°\\text{C}\\)` }),
-        A_({ titel: 'Vergleich', frage: `Die kleinste Temperatur ist ${zt(tief)} °C, die größte ${zt(hoch)} °C. Wo liegt der Mittelwert der Funktion im Vergleich zur Mitte \\(${zt((tief + hoch) / 2)}\\,°\\text{C}\\)?`, optionen: [{ id: 'ueber', text: 'darüber' }, { id: 'gleich', text: 'genau dort' }, { id: 'unter', text: 'darunter' }], soll: o > 0 ? 'ueber' : 'unter',
+        A_({ titel: 'Vergleich', frage: `Die kleinste Temperatur ist \\(${zt(tief)}\\) °C, die größte \\(${zt(hoch)}\\) °C. Wo liegt der Mittelwert der Funktion im Vergleich zur Mitte \\(${zt((tief + hoch) / 2)}\\,°\\text{C}\\)?`, optionen: [{ id: 'ueber', text: 'darüber' }, { id: 'gleich', text: 'genau dort' }, { id: 'unter', text: 'darunter' }], soll: o > 0 ? 'ueber' : 'unter',
           tipps: ['Vergleiche dein Ergebnis aus b) mit der Mitte.', 'Am Graphen: In der Nähe des Scheitels verweilt die Temperatur lange.'], loesung: `\\(\\bar f \\approx ${zt(M)}\\), also ${o > 0 ? 'darüber' : 'darunter'}. Die Temperatur bleibt lange in der Nähe des ${o > 0 ? 'größten' : 'kleinsten'} Wertes.` }),
       ] };
   }

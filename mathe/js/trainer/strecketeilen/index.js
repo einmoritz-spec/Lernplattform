@@ -4,8 +4,9 @@ import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Strecken teilen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
-const P = (n, p) => `${n}(${p.join(' \\mid ')})`;
-const vt = (u) => `\\begin{pmatrix} ${u.join(' \\\\ ')} \\end{pmatrix}`;
+const dk = (v) => String(v).replace('.', '{,}');
+const P = (n, p) => `${n}(${p.map(dk).join(' \\mid ')})`;
+const vt = (u) => `\\begin{pmatrix} ${u.map(dk).join(' \\\\ ')} \\end{pmatrix}`;
 const kk = (v) => (v < 0 ? `(${v})` : `${v}`);
 const add = (a, b) => a.map((x, i) => x + b[i]);
 const minus = (b, a) => b.map((x, i) => x - a[i]);
@@ -87,7 +88,7 @@ function schwerpunkt(stufe) {
   if (stufe === 'mittel') {
     return folge({ text: 'Bestimme den Schwerpunkt \\(S\\) über eine Seitenhalbierende. \\(S\\) teilt sie im Verhältnis \\(2:1\\).', tex, schritte: [
       mitte(B, C, 'm', 'M', 'B', 'C'),
-      punkt({ id: 's', titel: 'Schwerpunkt', frage: 'Gehe von \\(A\\) aus zwei Drittel des Weges zu \\(M\\).', name: 'S', soll: S, tipps: ['\\(\\vec{s} = \\vec{a} + \\frac{2}{3}\\overrightarrow{AM}\\)', `\\(\\overrightarrow{AM} = ${vt(minus(M, A).map((x) => String(x).replace('.', '{,}')))}\\)`], falsch: [{ werte: add(A, mal(1 / 3, minus(M, A))), hinweis: 'Von der Ecke aus sind es zwei Drittel, nicht ein Drittel.' }], loesung: `\\(\\vec{s} = \\vec{a} + \\frac{2}{3}\\overrightarrow{AM} = ${vt(S)}\\)` })] });
+      punkt({ id: 's', titel: 'Schwerpunkt', frage: 'Gehe von \\(A\\) aus zwei Drittel des Weges zu \\(M\\).', name: 'S', soll: S, tipps: ['\\(\\vec{s} = \\vec{a} + \\frac{2}{3}\\overrightarrow{AM}\\)', `\\(\\overrightarrow{AM} = ${vt(minus(M, A))}\\)`], falsch: [{ werte: add(A, mal(1 / 3, minus(M, A))), hinweis: 'Von der Ecke aus sind es zwei Drittel, nicht ein Drittel.' }], loesung: `\\(\\vec{s} = \\vec{a} + \\frac{2}{3}\\overrightarrow{AM} = ${vt(S)}\\)` })] });
   }
   return folge({ text: 'Vom Dreieck \\(ABC\\) sind zwei Ecken und der Schwerpunkt \\(S\\) bekannt.', tex: `${P('A', A)},\\quad ${P('B', B)},\\quad ${P('S', S)}`, schritte: [
     punkt({ id: 's', titel: 'Dritte Ecke', frage: 'Berechne \\(C\\).', name: 'C', soll: C, tipps: ['Stelle \\(\\vec{s} = \\frac{1}{3}(\\vec{a} + \\vec{b} + \\vec{c})\\) nach \\(\\vec{c}\\) um.', '\\(\\vec{c} = 3\\vec{s} - \\vec{a} - \\vec{b}\\)'], falsch: [{ werte: minus(minus(S, A), B), hinweis: 'Erst \\(\\vec{s}\\) mit 3 multiplizieren.' }], loesung: `\\(\\vec{c} = 3\\vec{s} - \\vec{a} - \\vec{b} = ${vt(C)}\\)` }),

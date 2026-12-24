@@ -72,7 +72,7 @@ function addition(stufe) {
     // Ereignisse ohne gemeinsames Ergebnis
     const N = wahl([8, 10, 12, 20]), a = zufall(1, Math.floor(N / 2) - 1), b = zufall(1, N - a - 2);
     const farben = mischen(['rot', 'blau', 'grün', 'gelb', 'weiß']);
-    return folge({ text: `Ein Glücksrad hat ${N} gleich große Felder: ${a} sind ${farben[0]}, ${b} sind ${farben[1]}, die übrigen ${farben[2]}. ${HINWEIS}`, tex: `A: \\text{${farben[0]}},\\quad B: \\text{${farben[1]}}`, schritte: [
+    return folge({ text: `Ein Glücksrad hat ${N} gleich große Felder: ${a} ${a === 1 ? 'ist' : 'sind'} ${farben[0]}, ${b} ${b === 1 ? 'ist' : 'sind'} ${farben[1]}, die übrigen ${farben[2]}. ${HINWEIS}`, tex: `A: \\text{${farben[0]}},\\quad B: \\text{${farben[1]}}`, schritte: [
       S({ id: 'ab', titel: 'Einzeln', frage: 'Bestimme beide Wahrscheinlichkeiten.', felder: [P('P(A) =', a / N), P('P(B) =', b / N)], tipps: ['Passende Felder durch alle Felder.'], loesung: `\\(P(A) = \\frac{${a}}{${N}},\\ P(B) = \\frac{${b}}{${N}}\\)` }),
       S({ id: 'o', titel: 'Oder', frage: `Wie wahrscheinlich ist ${farben[0]} oder ${farben[1]}?`, felder: [P('P(A \\cup B) =', (a + b) / N)], tipps: ['Kein Feld hat zwei Farben. Du darfst einfach addieren.'], loesung: `\\(\\frac{${a}}{${N}} + \\frac{${b}}{${N}} = ${bruch(a + b, N)}\\)` }),
       S({ id: 'k', titel: 'Weder noch', frage: `Wie wahrscheinlich ist weder ${farben[0]} noch ${farben[1]}?`, felder: [P('P =', (N - a - b) / N)], tipps: ['Gegenereignis zu „A oder B“.'], loesung: `\\(1 - ${bruch(a + b, N)} = ${bruch(N - a - b, N)}\\)` }),

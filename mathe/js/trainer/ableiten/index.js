@@ -95,7 +95,7 @@ function summand(art, stufe) {
       return {
         tex: `\\frac{${c.ganz ? c.tex() : c.z}}{${c.ganz ? '' : c.n}x${n === 1 ? '' : `^{${n}}`}}`, a: `${koefA(c)}/x^${n}`,
         abl: `${koefA(d)}/x^${n + 1}`, ablTex: `${d.vz < 0 ? '-' : ''}\\frac{${d.abs().z}}{${d.abs().n === 1 ? '' : d.abs().n}x^{${n + 1}}}`,
-        regel: `\\(\\frac{1}{x^{${n}}} = x^{-${n}}\\), Potenzregel: \\((x^{-${n}})' = -${n} x^{-${n + 1}}\\).`,
+        regel: `\\(\\frac{1}{x${n === 1 ? '' : `^{${n}}`}} = x^{-${n}}\\), Potenzregel: \\((x^{-${n}})' = -${n === 1 ? '' : `${n} `}x^{-${n + 1}}\\).`,
         fehler: [{ a: `${koefA(c.mul(-n))}/x^${n - 1}`, h: `Der Exponent wird kleiner: \\(-${n} - 1 = -${n + 1}\\).` }, { a: `${koefA(c.mul(n))}/x^${n + 1}`, h: 'Achte auf das Minus: Der Exponent ist negativ.' }, { a: `${koefA(c)}*x^(-${n})`, h: `Das ist nur die Umformung \\(\\frac{1}{x^{${n}}} = x^{-${n}}\\). Jetzt noch nach der Potenzregel ableiten.` }, { a: '0', h: 'Nicht Zähler und Nenner einzeln ableiten (Zahl wird 0). Schreibe den Bruch als Potenz mit negativem Exponenten und leite diese ab.' }, { a: `${koefA(c)}/(${n}*x^${n - 1})`, h: 'Nicht nur den Nenner ableiten. Schreibe den Bruch als Potenz mit negativem Exponenten und wende die Potenzregel an.' }],
         tipp2: `Schreibe den Bruch mit negativem Exponenten: \\(${c.tex()} \\cdot x^{-${n}}\\). Leite diese Potenz ab: Exponent \\(-${n}\\) als Faktor nach vorne, Exponent um 1 verringern.`,
       };

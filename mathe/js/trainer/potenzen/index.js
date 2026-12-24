@@ -46,7 +46,7 @@ const LEICHT = [
 
 const dz = (v) => String(v).replace('.', '{,}');
 const tsd = (v) => (v >= 10000 ? String(v).replace(/\B(?=(\d{3})+$)/g, '\\,') : String(v));
-const VORS = [['k', 'Kilo', 3, 'm', 'Meter'], ['M', 'Mega', 6, 'W', 'Watt'], ['G', 'Giga', 9, 'B', 'Byte'], ['m', 'Milli', -3, 'g', 'Gramm'], ['\\mu', 'Mikro', -6, 'm', 'Meter'], ['n', 'Nano', -9, 'm', 'Meter']];
+const VORS = [['k', 'Kilo', 3, 'm', 'Meter'], ['M', 'Mega', 6, 'W', 'Watt'], ['G', 'Giga', 9, 'B', 'Byte'], ['m', 'Milli', -3, 'g', 'Gramm'], ['\\mu ', 'Mikro', -6, 'm', 'Meter'], ['n', 'Nano', -9, 'm', 'Meter']];
 const mant = () => wahl([1.2, 2.5, 3.4, 4.7, 5.06, 6.8, 7.25, 8.1, 9.3]);
 const ZEHNER_L = [
   als('zehner', () => { const a = mant(), k = zufall(4, 9); const v = +(a * 10 ** k).toPrecision(10); return wissTeil({ titel: 'Große Zahl', frage: `Schreibe \\(${v.toLocaleString('de-DE').replace(/\./g, '\\,')}\\) in wissenschaftlicher Schreibweise.`, wert: v, tipps: ['Setze das Komma hinter die erste Ziffer und zähle, um wie viele Stellen es nach links wandert.'] }); }),

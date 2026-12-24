@@ -75,8 +75,9 @@ export function neueAufgabe(stufe, art) {
   }
   if (stufe === 'schwer') {
     // Gleichung f(x) = w rückwärts lösen
-    const k = log ? (b === 10 ? 1 : wahl([2, 3])) : wahl([2, 4, 5]);
-    const w = a * (log ? k : k) + d, uw = log ? b ** k : k * k, xw = c + s * uw;
+    // nicht f(x) = 0: Das wäre noch einmal die Nullstelle
+    const k = wahl((log ? (b === 10 ? [1, 2] : [2, 3]) : [2, 4, 5]).filter((v) => Math.abs(a * v + d) > 1e-9));
+    const w = a * k + d, uw = log ? b ** k : k * k, xw = c + s * uw;
     if (!(log && b === Math.E)) {
       const kern = log ? `${bTex}\\left(${innen}\\right)` : `\\sqrt{${innen}}`;
       sch.push(zahlSchritt({ id: 'gl', titel: 'Gleichung lösen', frage: `Für welches \\(x\\) gilt \\(f(x) = ${z(w)}\\)?`, felder: [{ label: 'x =', soll: xw }], tol: 0.006,

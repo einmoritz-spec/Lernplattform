@@ -9,7 +9,7 @@ const LINIEN = [{ id: 'm', text: 'Mittelsenkrechten' }, { id: 'w', text: 'Winkel
 const PUNKTE = [
   { f: 'Der Umkreismittelpunkt', kurz: 'Umkreismittelpunkt', soll: 'm', eig: 'von allen drei Ecken gleich weit entfernt ist', l: 'Er hat von allen drei Ecken gleichen Abstand. Das gilt auf jeder Mittelsenkrechten.' },
   { f: 'Der Inkreismittelpunkt', kurz: 'Inkreismittelpunkt', soll: 'w', eig: 'von allen drei Seiten gleich weit entfernt ist', l: 'Er hat von allen drei Seiten gleichen Abstand. Das gilt auf jeder Winkelhalbierenden.' },
-  { f: 'Der Schwerpunkt', kurz: 'Schwerpunkt', soll: 's', eig: 'jede Seitenhalbierende im Verhältnis 2 : 1 teilt', l: 'Die Seitenhalbierenden schneiden sich im Schwerpunkt und teilen sich dort 2 : 1.' },
+  { f: 'Der Schwerpunkt', kurz: 'Schwerpunkt', soll: 's', eig: 'im Gleichgewicht hält', l: 'Die Seitenhalbierenden schneiden sich im Schwerpunkt und teilen sich dort 2 : 1.' },
   { f: 'Der Höhenschnittpunkt', kurz: 'Höhenschnittpunkt', soll: 'h', eig: null, l: 'Die drei Höhen schneiden sich in einem Punkt.' },
 ];
 const LINIE_NAME = { m: 'Mittelsenkrechten', w: 'Winkelhalbierenden', h: 'Höhen', s: 'Seitenhalbierenden' };
@@ -67,7 +67,9 @@ function punktFrage(p, i) {
   if (form === 'C') {
     return auswahlSchritt({ id: `p${i}`, titel: LINIE_NAME[p.soll], frage: `Die ${LINIE_NAME[p.soll]} eines Dreiecks schneiden sich im …`, optionen: PUNKT_OPT, soll: p.soll, tipps: ['Überlege, welche Eigenschaft der Schnittpunkt dieser Linien hat.'], loesung: `${p.f}. ${p.l}` });
   }
-  const frage = form === 'A' ? `${p.f} ist der Schnittpunkt der …` : `Welche Linien schneiden sich in dem Punkt, der ${p.eig}?`;
+  const frage = form === 'A' ? `${p.f} ist der Schnittpunkt der …`
+    : p.soll === 's' ? 'Du willst ein Dreieck aus Pappe auf einer Nadelspitze balancieren. Welche Linien schneiden sich in diesem Punkt?'
+      : `Welche Linien schneiden sich in dem Punkt, der ${p.eig}?`;
   return auswahlSchritt({ id: `p${i}`, titel: p.kurz, frage, optionen: LINIEN, soll: p.soll, tipps: ['Überlege, welche Eigenschaft der Punkt haben soll (gleicher Abstand zu Ecken, zu Seiten, …).'], loesung: p.l });
 }
 

@@ -7,10 +7,10 @@ export const titel = 'Vierfeldertafel und Baumdiagramm';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
 const SZENEN = [
-  { eins: 'eine Person', pro: 'sie', wer: 'Personen', text: 'Bei einem Gesundheitstest wird untersucht, ob eine Person eine bestimmte Erkrankung hat (\\(K\\)) und ob der Test positiv ausfällt (\\(T\\)).', a: 'erkrankt', na: 'gesund', b: 'positiv', nb: 'negativ', A: 'K', B: 'T', satzA: 'erkrankt ist', satzB: 'positiv getestet wird' },
-  { eins: 'eine Person', pro: 'sie', wer: 'Jugendliche', text: 'In einer Umfrage unter Jugendlichen wird erfasst, ob jemand ein Instrument spielt (\\(I\\)) und ob jemand im Schulchor singt (\\(C\\)).', a: 'Instrument', na: 'kein Instrument', b: 'Chor', nb: 'kein Chor', A: 'I', B: 'C', satzA: 'ein Instrument spielt', satzB: 'im Chor singt' },
-  { eins: 'ein Bauteil', pro: 'es', wer: 'Bauteile', text: 'In einer Fabrik ist ein Teil der Bauteile defekt (\\(D\\)). Eine automatische Prüfung schlägt Alarm (\\(A\\)) – nicht immer zu Recht.', a: 'defekt', na: 'in Ordnung', b: 'Alarm', nb: 'kein Alarm', A: 'D', B: 'A', satzA: 'defekt ist', satzB: 'einen Alarm auslöst' },
-  { eins: 'ein Fahrgast', pro: 'er', wer: 'Fahrgäste', text: 'Bei einer Kontrolle im Bus wird erfasst, ob Fahrgäste eine Monatskarte haben (\\(M\\)) und ob sie täglich fahren (\\(F\\)).', a: 'Monatskarte', na: 'keine Monatskarte', b: 'täglich', nb: 'nicht täglich', A: 'M', B: 'F', satzA: 'eine Monatskarte hat', satzB: 'täglich fährt' },
+  { eins: 'eine Person', pro: 'sie', wer: 'Personen', dat: 'Personen', text: 'Bei einem Gesundheitstest wird untersucht, ob eine Person eine bestimmte Erkrankung hat (\\(K\\)) und ob der Test positiv ausfällt (\\(T\\)).', a: 'erkrankt', na: 'gesund', b: 'positiv', nb: 'negativ', A: 'K', B: 'T', satzA: 'erkrankt ist', satzB: 'positiv getestet wird' },
+  { eins: 'eine Person', pro: 'sie', wer: 'Jugendliche', dat: 'Jugendlichen', text: 'In einer Umfrage unter Jugendlichen wird erfasst, ob jemand ein Instrument spielt (\\(I\\)) und ob jemand im Schulchor singt (\\(C\\)).', a: 'Instrument', na: 'kein Instrument', b: 'Chor', nb: 'kein Chor', A: 'I', B: 'C', satzA: 'ein Instrument spielt', satzB: 'im Chor singt' },
+  { eins: 'ein Bauteil', pro: 'es', wer: 'Bauteile', dat: 'Bauteilen', text: 'In einer Fabrik ist ein Teil der Bauteile defekt (\\(D\\)). Eine automatische Prüfung schlägt Alarm (\\(A\\)) – nicht immer zu Recht.', a: 'defekt', na: 'in Ordnung', b: 'Alarm', nb: 'kein Alarm', A: 'D', B: 'A', satzA: 'defekt ist', satzB: 'einen Alarm auslöst' },
+  { eins: 'ein Fahrgast', pro: 'er', wer: 'Fahrgäste', dat: 'Fahrgästen', text: 'Bei einer Kontrolle im Bus wird erfasst, ob Fahrgäste eine Monatskarte haben (\\(M\\)) und ob sie täglich fahren (\\(F\\)).', a: 'Monatskarte', na: 'keine Monatskarte', b: 'täglich', nb: 'nicht täglich', A: 'M', B: 'F', satzA: 'eine Monatskarte hat', satzB: 'täglich fährt' },
 ];
 
 const nahe = (e, s, tol = 1e-4) => { const v = zahlWert(String(e).replace('%', '').trim()) / (String(e).includes('%') ? 100 : 1); return Number.isFinite(v) && Math.abs(v - s) <= tol; };
@@ -65,7 +65,7 @@ function daten(art, stufe, sz) {
   if (art === 'bayes' && stufe === 'leicht') {
     const N = 1000, pA = wahl([0.1, 0.2, 0.3, 0.4]), q1 = wahl([0.7, 0.8, 0.9]), q2 = wahl([0.1, 0.2, 0.3]);
     const a = Math.round(N * pA), ab = Math.round(a * q1), nab = Math.round((N - a) * q2);
-    return { N, absolut: true, T: [[ab, a - ab], [nab, N - a - nab]], zellen: ['r2c2'], text: `${sz.text} Von ${N} ${sz.wer} erfüllen ${a} die Eigenschaft \\(${A}\\). Davon erfüllen ${ab} auch \\(${B}\\). Von den übrigen erfüllen ${nab} die Eigenschaft \\(${B}\\).` };
+    return { N, absolut: true, T: [[ab, a - ab], [nab, N - a - nab]], zellen: ['r2c2'], text: `${sz.text} Von ${N} ${sz.dat} erfüllen ${a} die Eigenschaft \\(${A}\\). Davon erfüllen ${ab} auch \\(${B}\\). Von den übrigen erfüllen ${nab} die Eigenschaft \\(${B}\\).` };
   }
   if (art === 'bayes' && stufe === 'mittel') {
     const pA = wahl([0.1, 0.2, 0.25, 0.3, 0.4, 0.05]), q1 = wahl([0.9, 0.8, 0.95, 0.7, 0.6]), q2 = wahl([0.05, 0.1, 0.2, 0.3, 0.4]);

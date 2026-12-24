@@ -33,7 +33,7 @@ export function neueAufgabe(stufe, art) {
       { satz: 'Ein Ball wird senkrecht nach oben geworfen. Seine', der: 'der Ball', sein: 'seine' },
       { satz: 'Ein Stein wird senkrecht nach oben geworfen. Seine', der: 'der Stein', sein: 'seine' },
       { satz: 'Eine Spielzeugrakete wird senkrecht nach oben abgeschossen. Ihre', der: 'die Spielzeugrakete', sein: 'ihre' },
-      { satz: 'Ein Wasserball wird senkrecht nach oben geschlagen. Seine', der: 'der Wasserball', sein: 'seine' },
+      { satz: 'Ein Tennisball wird senkrecht nach oben geschlagen. Seine', der: 'der Tennisball', sein: 'seine' },
     ]);
     text = `${sach.th.satz} Höhe (in m) nach \\(t\\) Sekunden ist \\(h(t)\\).`;
     einheit = '\\tfrac{\\text{m}}{\\text{s}}';
@@ -146,7 +146,7 @@ export function neueAufgabe(stufe, art) {
   const ys = [f(x1), f(x2), f(x0)], my = (Math.min(...ys) + Math.max(...ys)) / 2;
   return {
     text, tex: `${name}(${vName}) = ${p.tex().replace(/x/g, vName)}`,
-    grafik: { ...bild(), mitte: { x: sach ? sach.tS : (x1 + x2) / 2, y: sach ? (sach.h0 + 5 * sach.tS ** 2) / 2 : my }, einheiten: sach ? { x: 2 * sach.tS + 2, y: sach.h0 + 5 * sach.tS ** 2 + 6 } : { x: 14, y: 14 } },
+    grafik: { ...bild(), mitte: { x: sach ? sach.tS : (x1 + x2) / 2, y: sach ? (sach.h0 + 5 * sach.tS ** 2) / 2 : my }, einheiten: sach ? { x: 2 * sach.tS + 2, y: sach.h0 + 5 * sach.tS ** 2 + 6, frei: true } : { x: 14, y: 14 } },
     werte: { p, x1, x2, x0, ms, mt, sach },
     nachSchritt: (sid) => { gez.add(sid); return bild(); },
     naechster() { const id = reihe.find((x) => !fertig.includes(x)); if (!id) return null; fertig.push(id); return S[id](); },

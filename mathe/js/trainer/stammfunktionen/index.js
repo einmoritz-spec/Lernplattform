@@ -388,6 +388,7 @@ function punktAufgabe(stufe) {
   const y0 = nichtNull(-6, 8), C = Math.round((y0 - F0) * 1000) / 1000;
   const C_ = `${FTex} ${C === 0 ? '' : vz(C)}`;
   const Fx1 = x1 === null ? null : alsFn(F)(x1) + C;
+  const glatt = x1 !== null && Math.abs(Fx1 * 100 - Math.round(Fx1 * 100)) < 1e-7, gleich = glatt ? '=' : '\\approx';
   const fehler = [[F0 - y0, 'Vorzeichen: \\(C = y_0 - F(x_0)\\), nicht \\(F(x_0) - y_0\\).'], [y0, `Du hast \\(F(${x0})\\) vergessen. Setze \\(x = ${x0}\\) wirklich ein, auch \\(e^0 = 1\\) und \\(\\cos(0) = 1\\) sind nicht 0.`], [y0 + F0, 'Vorzeichen: \\(F(x_0)\\) wird abgezogen.']]
     .filter(([v]) => Math.abs(v - C) > 0.01).map(([v, hinweis]) => ({ werte: [v], hinweis }));
   return {
@@ -397,8 +398,8 @@ function punktAufgabe(stufe) {
         tipps: ['Leite jeden Summanden einzeln auf.', 'Die Konstante \\(C\\) bestimmst du erst im nächsten Schritt.'], loesung: `\\(F(x) = ${FTex} + C\\)` }),
       zahlSchritt({ id: 'C', titel: 'Konstante bestimmen', frage: `Nimm die Stammfunktion \\(F(x) = ${FTex} + C\\). Für welches \\(C\\) gilt \\(F(${x0}) = ${y0}\\)?`, felder: [{ label: 'C =', soll: C }], tol: 0.001, falsch: fehler,
         tipps: [`Setze \\(x = ${x0}\\) in \\(F\\) ein und setze das Ergebnis gleich \\(${y0}\\).`, `Berechne zuerst \\(F(${x0})\\) ohne \\(C\\). Dann gilt \\(C = ${y0} - F(${x0})\\).`], loesung: `\\(C = ${y0} - ${F0 < 0 ? `(${tz(F0)})` : tz(F0)} = ${tz(C)}\\)` }),
-      ...(x1 === null ? [] : [zahlSchritt({ id: 'W', titel: 'Weiterer Funktionswert', frage: `Wie groß ist \\(F(${x1})\\) für diese Stammfunktion? Runde auf zwei Nachkommastellen.`, felder: [{ label: `F(${x1}) \\approx`, soll: +Fx1.toFixed(2) }],
-        tipps: [`Setze \\(x = ${x1}\\) in \\(F(x) = ${C_}\\) ein.`, 'Rechne mit dem Taschenrechner. Winkel stehen im Bogenmaß.'], loesung: `\\(F(${x1}) \\approx ${tz(Fx1)}\\)`,
+      ...(x1 === null ? [] : [zahlSchritt({ id: 'W', titel: 'Weiterer Funktionswert', frage: `Wie groß ist \\(F(${x1})\\) für diese Stammfunktion?${glatt ? '' : ' Runde auf zwei Nachkommastellen.'}`, felder: [{ label: `F(${x1}) ${gleich}`, soll: +Fx1.toFixed(2) }],
+        tipps: [`Setze \\(x = ${x1}\\) in \\(F(x) = ${C_}\\) ein.`, 'Rechne mit dem Taschenrechner. Winkel stehen im Bogenmaß.'], loesung: `\\(F(${x1}) ${gleich} ${tz(Fx1)}\\)`,
         falsch: Math.abs(C) > 0.05 ? [{ werte: [Fx1 - C], hinweis: 'Die Konstante \\(C\\) fehlt noch.' }] : [] })]),
     ],
   };

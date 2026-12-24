@@ -107,26 +107,34 @@ function urne(stufe, mit) {
 
 // ---------- Mindestens einmal ----------
 const VERSUCHE = [
-  { text: (p) => `Ein Glücksrad bleibt mit ${p} % Wahrscheinlichkeit auf „Gewinn“ stehen.`, was: 'Gewinn', tun: 'gedreht', k: ['G', 'N'] },
-  { text: (p) => `Ein Blumensamen keimt nicht mit ${p} % Wahrscheinlichkeit.`, was: 'ein Samen, der nicht keimt', tun: 'ausgesät', k: ['K̄', 'K'] },
-  { text: (p) => `Eine Basketballerin trifft von der Dreierlinie mit ${p} % Wahrscheinlichkeit.`, was: 'Treffer', tun: 'geworfen', k: ['T', 'F'] },
-  { text: (p) => `In jeder Packung steckt mit ${p} % Wahrscheinlichkeit ein Glitzersticker.`, was: 'Glitzersticker', tun: 'geöffnet', k: ['G', 'N'] },
+  { text: (p) => `Ein Glücksrad bleibt mit ${p} % Wahrscheinlichkeit auf „Gewinn“ stehen.`, k: ['G', 'N'],
+    zwei: 'Du drehst zweimal.', mehr: (n) => `Du drehst ${n}-mal.`, nie: 'Wie wahrscheinlich gewinnst du kein einziges Mal?', mind: 'Wie wahrscheinlich gewinnst du mindestens einmal?', immer: (n) => `Wie wahrscheinlich gewinnst du alle ${n} Male?`,
+    wieoft: (z) => `Wie oft muss man mindestens drehen, um mit mindestens ${z} % Wahrscheinlichkeit wenigstens einmal zu gewinnen?` },
+  { text: (p) => `Ein Blumensamen keimt mit ${p} % Wahrscheinlichkeit nicht.`, k: ['K̄', 'K'],
+    zwei: 'Du säst zwei Samen aus.', mehr: (n) => `Du säst ${n} Samen aus.`, nie: 'Wie wahrscheinlich keimen alle diese Samen?', mind: 'Wie wahrscheinlich keimt mindestens einer dieser Samen nicht?', immer: (n) => `Wie wahrscheinlich keimt keiner der ${n} Samen?`,
+    wieoft: (z) => `Wie viele Samen muss man mindestens aussäen, damit mit mindestens ${z} % Wahrscheinlichkeit wenigstens einer nicht keimt?` },
+  { text: (p) => `Eine Basketballerin trifft von der Dreierlinie mit ${p} % Wahrscheinlichkeit.`, k: ['T', 'F'],
+    zwei: 'Sie wirft zweimal.', mehr: (n) => `Sie wirft ${n}-mal.`, nie: 'Wie wahrscheinlich trifft sie kein einziges Mal?', mind: 'Wie wahrscheinlich trifft sie mindestens einmal?', immer: (n) => `Wie wahrscheinlich trifft sie alle ${n} Male?`,
+    wieoft: (z) => `Wie oft muss sie mindestens werfen, um mit mindestens ${z} % Wahrscheinlichkeit wenigstens einmal zu treffen?` },
+  { text: (p) => `In jeder Packung steckt mit ${p} % Wahrscheinlichkeit ein Glitzersticker.`, k: ['G', 'N'],
+    zwei: 'Du öffnest zwei Packungen.', mehr: (n) => `Du öffnest ${n} Packungen.`, nie: 'Wie wahrscheinlich findest du keinen einzigen Glitzersticker?', mind: 'Wie wahrscheinlich findest du mindestens einen Glitzersticker?', immer: (n) => `Wie wahrscheinlich steckt in allen ${n} Packungen ein Glitzersticker?`,
+    wieoft: (z) => `Wie viele Packungen muss man mindestens öffnen, um mit mindestens ${z} % Wahrscheinlichkeit wenigstens einen Glitzersticker zu finden?` },
 ];
 function mindestens(stufe) {
   const v = wahl(VERSUCHE);
   if (stufe === 'leicht') {
     const p = 10 * zufall(1, 6), q = 100 - p;
-    return teilAufgabe(`${v.text(p)} Zwei Versuche sind unabhängig. ${W_HINWEIS}${stufenBaum([[[v.k[0], dk(p / 100)], [v.k[1], dk(q / 100)]], [[v.k[0], dk(p / 100)], [v.k[1], dk(q / 100)]]])}`, [
-      W('Gar nicht', `Wie wahrscheinlich tritt „${v.was}“ bei zwei Versuchen kein einziges Mal ein?`, 'P', (q / 100) ** 2, ['Nur ein Pfad passt.', `Zweimal ${v.k[1]}: multiplizieren.`], `${nz(q / 100)} \\cdot ${nz(q / 100)} = ${nz((q / 100) ** 2)}`),
-      W('Mindestens einmal', 'Wie wahrscheinlich tritt es mindestens einmal ein?', 'P', 1 - (q / 100) ** 2, ['Gegenereignis zu „kein einziges Mal“.', '\\(1 - P(\\text{nie})\\)'], `1 - ${nz((q / 100) ** 2)} = ${nz(1 - (q / 100) ** 2)}`, [{ wert: (2 * p) / 100, hinweis: 'Du darfst die Wahrscheinlichkeiten nicht einfach addieren. Nutze das Gegenereignis.' }]),
+    return teilAufgabe(`${v.text(p)} ${v.zwei} Die Versuche sind unabhängig. ${W_HINWEIS}${stufenBaum([[[v.k[0], dk(p / 100)], [v.k[1], dk(q / 100)]], [[v.k[0], dk(p / 100)], [v.k[1], dk(q / 100)]]])}`, [
+      W('Gar nicht', v.nie, 'P', (q / 100) ** 2, ['Nur ein Pfad passt.', `Zweimal ${v.k[1]}: multiplizieren.`], `${nz(q / 100)} \\cdot ${nz(q / 100)} = ${nz((q / 100) ** 2)}`),
+      W('Mindestens einmal', v.mind, 'P', 1 - (q / 100) ** 2, ['Das ist das Gegenereignis zur vorigen Frage.', '\\(1 - P(\\text{nie})\\)'], `1 - ${nz((q / 100) ** 2)} = ${nz(1 - (q / 100) ** 2)}`, [{ wert: (2 * p) / 100, hinweis: 'Du darfst die Wahrscheinlichkeiten nicht einfach addieren. Nutze das Gegenereignis.' }]),
     ]);
   }
   if (stufe === 'mittel') {
     const p = 5 * zufall(4, 9), n = wahl([3, 4]), q = 1 - p / 100, nie = q ** n;
-    return teilAufgabe(`${v.text(p)} Es wird ${n}-mal ${v.tun}, die Versuche sind unabhängig. ${W_HINWEIS}`, [
-      W('Nie', 'Wie wahrscheinlich geschieht es kein einziges Mal?', 'P', nie, [`Ein einziger Pfad mit ${n} Ästen „nicht“.`, `\\(${nz(q)}^{${n}}\\)`], `${nz(q)}^{${n}} ${gl(nie, 4)}`),
-      W('Mindestens einmal', 'Wie wahrscheinlich geschieht es mindestens einmal?', 'P', 1 - nie, ['Gegenereignis.', '\\(1 - P(\\text{nie})\\)'], `1 - ${nz(q)}^{${n}} ${gl(1 - nie, 4)}`, [{ wert: (n * p) / 100, hinweis: 'Addieren geht hier nicht. Nutze das Gegenereignis.' }]),
-      W('Immer', `Wie wahrscheinlich geschieht es alle ${n} Male?`, 'P', (p / 100) ** n, ['Wieder nur ein Pfad.', `\\(${nz(p / 100)}^{${n}}\\)`], `${nz(p / 100)}^{${n}} ${gl((p / 100) ** n, 5)}`),
+    return teilAufgabe(`${v.text(p)} ${v.mehr(n)} Die Versuche sind unabhängig. ${W_HINWEIS}`, [
+      W('Nie', v.nie, 'P', nie, [`Ein einziger Pfad mit ${n} Ästen „nicht“.`, `\\(${nz(q)}^{${n}}\\)`], `${nz(q)}^{${n}} ${gl(nie, 4)}`),
+      W('Mindestens einmal', v.mind, 'P', 1 - nie, ['Gegenereignis.', '\\(1 - P(\\text{nie})\\)'], `1 - ${nz(q)}^{${n}} ${gl(1 - nie, 4)}`, [{ wert: (n * p) / 100, hinweis: 'Addieren geht hier nicht. Nutze das Gegenereignis.' }]),
+      W('Immer', v.immer(n), 'P', (p / 100) ** n, ['Wieder nur ein Pfad.', `\\(${nz(p / 100)}^{${n}}\\)`], `${nz(p / 100)}^{${n}} ${gl((p / 100) ** n, 5)}`),
     ]);
   }
   // rückwärts: wie oft braucht man mindestens?
@@ -134,8 +142,8 @@ function mindestens(stufe) {
   do { p = wahl([10, 15, 20, 25, 30, 40]); ziel = wahl([80, 90, 95, 99]); n = Math.ceil(Math.log(1 - ziel / 100) / Math.log(1 - p / 100)); } while (n > 30 || Math.abs(1 - (1 - p / 100) ** n - ziel / 100) < 0.002);
   const q = 1 - p / 100;
   return teilAufgabe(`${v.text(p)} Die Versuche sind unabhängig.`, [
-    T({ titel: 'Nie', frage: 'Wie wahrscheinlich ist es, dass es bei 5 Versuchen nie geschieht? Runde auf drei Nachkommastellen.', soll: q ** 5, tipps: [`Ein Pfad mit 5 Ästen der Wahrscheinlichkeit ${dk(q)}.`], loesung: `${nz(q)}^5 ${gl(q ** 5, 4)}` }),
-    T({ titel: 'Wie oft?', frage: `Wie oft muss man es mindestens versuchen, damit es mit mindestens ${ziel} % Wahrscheinlichkeit wenigstens einmal geschieht?`, tex: 'n', soll: n, typ: 'anzahl', tipps: [`Gesucht ist das kleinste \\(n\\) mit \\(1 - ${nz(q)}^n \\ge ${nz(ziel / 100)}\\).`, `Das heißt \\(${nz(q)}^n \\le ${nz(1 - ziel / 100)}\\). Probiere mit dem Taschenrechner.`], loesung: `${nz(q)}^{${n - 1}} ${gl(q ** (n - 1), 4)} > ${nz(1 - ziel / 100)},\\quad ${nz(q)}^{${n}} ${gl(q ** n, 4)} \\le ${nz(1 - ziel / 100)},\\quad n = ${n}`, falsch: [{ wert: n - 1, hinweis: 'Ein Versuch fehlt noch: Prüfe, ob die Grenze wirklich erreicht ist.' }] }),
+    T({ titel: 'Nie', frage: `${v.mehr(5)} ${v.nie} Runde auf drei Nachkommastellen.`, soll: q ** 5, tipps: [`Ein Pfad mit 5 Ästen der Wahrscheinlichkeit ${dk(q)}.`], loesung: `${nz(q)}^5 ${gl(q ** 5, 4)}` }),
+    T({ titel: 'Wie oft?', frage: v.wieoft(ziel), tex: 'n', soll: n, typ: 'anzahl', tipps: [`Gesucht ist das kleinste \\(n\\) mit \\(1 - ${nz(q)}^n \\ge ${nz(ziel / 100)}\\).`, `Das heißt \\(${nz(q)}^n \\le ${nz(1 - ziel / 100)}\\). Probiere mit dem Taschenrechner.`], loesung: `${nz(q)}^{${n - 1}} ${gl(q ** (n - 1), 4)} > ${nz(1 - ziel / 100)},\\quad ${nz(q)}^{${n}} ${gl(q ** n, 4)} \\le ${nz(1 - ziel / 100)},\\quad n = ${n}`, falsch: [{ wert: n - 1, hinweis: 'Ein Versuch fehlt noch: Prüfe, ob die Grenze wirklich erreicht ist.' }] }),
   ]);
 }
 
@@ -166,7 +174,7 @@ function ungleich(stufe) {
   do { p = 10 * zufall(5, 9); q = 5 * zufall(8, 19); } while (p === q);
   const a = p / 100, b = q / 100;
   const bild = stufe === 'leicht' ? stufenBaum([[[c.k[0][0], dk(a)], [c.k[0][1] === c.k[0][0].toLowerCase() ? `nicht ${c.k[0][0]}` : c.k[0][1], dk(1 - a)]], [[c.k[1][0], dk(b)], [c.k[1][1] === c.k[1][0].toLowerCase() ? `nicht ${c.k[1][0]}` : c.k[1][1], dk(1 - b)]]]) : '';
-  const beide = W('Beide', `Wie wahrscheinlich gilt: ${c.e[0]} und ${c.e[1]}?`, 'P', a * b, ['Ein Pfad: multiplizieren.'], `${nz(a)} \\cdot ${nz(b)} = ${nz(a * b)}`, [{ wert: (a + b) / 2, hinweis: 'Entlang eines Pfades wird multipliziert.' }]);
+  const beide = W('Beide', `Wie wahrscheinlich trifft beides zu: ${c.e[0]} und ${c.e[1]}?`, 'P', a * b, ['Ein Pfad: multiplizieren.'], `${nz(a)} \\cdot ${nz(b)} = ${nz(a * b)}`, [{ wert: (a + b) / 2, hinweis: 'Entlang eines Pfades wird multipliziert.' }]);
   const keins = W('Keines', 'Wie wahrscheinlich tritt keines von beiden ein?', 'P', (1 - a) * (1 - b), ['Nimm für beide Stufen die Gegenwahrscheinlichkeit.'], `${nz(1 - a)} \\cdot ${nz(1 - b)} = ${nz((1 - a) * (1 - b))}`);
   const genau = W('Genau eines', 'Wie wahrscheinlich tritt genau eines von beiden ein?', 'P', a * (1 - b) + (1 - a) * b, ['Zwei Pfade passen.', 'Erst multiplizieren, dann addieren.'], `${nz(a)} \\cdot ${nz(1 - b)} + ${nz(1 - a)} \\cdot ${nz(b)} = ${nz(a * (1 - b) + (1 - a) * b)}`, [{ wert: a * (1 - b), hinweis: 'Es gibt zwei solche Pfade.' }]);
   return teilAufgabe(`${c.text(p, q)} ${W_HINWEIS}${bild}`, stufe === 'leicht' ? [beide, keins] : [beide, genau, W('Mindestens eines', 'Wie wahrscheinlich tritt mindestens eines ein?', 'P', 1 - (1 - a) * (1 - b), ['Gegenereignis zu „keines“.'], `1 - ${nz(1 - a)} \\cdot ${nz(1 - b)} = ${nz(1 - (1 - a) * (1 - b))}`, [{ wert: a * b, hinweis: '„Mindestens eines“ enthält auch die Fälle, in denen nur eines eintritt.' }])]);

@@ -130,7 +130,8 @@ function werteLeicht() {
   ] });
 }
 function werteMittel() {
-    const a = wahl([-3, -2, -1, 2, 3, 1]), b = zufall(-6, 6), p = zufall(-3, 4), q = zufall(1, 4), x0 = zufall(1, 4);
+    const a = wahl([-3, -2, -1, 2, 3, 1]), b = zufall(-6, 6), q = zufall(1, 4), x0 = zufall(1, 4);
+    let p; do p = zufall(-3, 4); while (p === -q); // sonst zweimal dieselbe Frage
     const f = (x) => a * x * x + b, c = f(x0);
     const vq = (x) => a * -(x * x) + b, qa = (x) => (a * x) ** 2 + b, lin = (x) => a * 2 * x + b;
     return folge({ text: 'Gegeben ist eine Funktion.', tex: `f(x) = ${fak(a)}x^2${b === 0 ? '' : vz(b).replace(/^ /, ' ')}`, schritte: [
@@ -140,14 +141,14 @@ function werteMittel() {
         { werte: [lin(p), lin(-q)], hinweis: '\\(x^2\\) heißt \\(x \\cdot x\\), nicht \\(2 \\cdot x\\).' },
         { werte: [f(p) - b, f(-q) - b], hinweis: 'Die Zahl am Ende des Terms gehört auch zum Funktionswert: Sie wird zuletzt addiert.' },
       ]),
-      tipps: ['Den Wert für \\(x\\) einsetzen (Klammern bei negativen Zahlen!).', `Setze \\(x = ${p}\\) und \\(x = -${q}\\) in \\(${fak(a)}x^2${b === 0 ? '' : vz(b)}\\) ein: erst quadrieren, dann mit \\(${a}\\) malnehmen, dann addieren.`], loesung: `\\(f(${p}) = ${f(p)}\\), \\(f(-${q}) = ${f(-q)}\\)` }),
+      tipps: ['Den Wert für \\(x\\) einsetzen (Klammern bei negativen Zahlen!).', `Setze \\(x = ${p}\\) und \\(x = -${q}\\) in \\(${fak(a)}x^2${b === 0 ? '' : vz(b)}\\) ein: erst quadrieren${a === 1 ? '' : a === -1 ? ', dann das Vorzeichen umdrehen' : `, dann mit \\(${a}\\) malnehmen`}${b ? `, dann \\(${Math.abs(b)}\\) ${b > 0 ? 'addieren' : 'subtrahieren'}` : ''}.`], loesung: `\\(f(${p}) = ${f(p)}\\), \\(f(-${q}) = ${f(-q)}\\)` }),
       zahlSchritt({ id: 'u', titel: 'Umkehrfrage', frage: `Für welches \\(x > 0\\) gilt \\(f(x) = ${c}\\)?`, felder: [{ label: 'x =', soll: x0 }], falsch: nur([x0], [
         { werte: [Math.sqrt(c / a)], hinweis: 'Zuerst die Zahl am Ende des Terms auf die andere Seite bringen, dann erst durch den Faktor vor \\(x^2\\) teilen.' },
         { werte: [(c - b) / a], hinweis: 'Das ist \\(x^2\\). Ziehe noch die Wurzel.' },
         { werte: [Math.sqrt(c - b)], hinweis: 'Teile auch durch den Faktor vor \\(x^2\\), bevor du die Wurzel ziehst.' },
         { werte: [(c - b) / a / 2], hinweis: 'Das Gegenteil von \\(x^2\\) ist die Wurzel, nicht das Halbieren.' },
         { werte: [-x0], hinweis: 'Die Aufgabe verlangt \\(x > 0\\). Die negative Lösung gehört nicht dazu.' },
-      ]), tipps: ['Gleichung \\(f(x) = c\\) nach \\(x\\) auflösen.', `Löse \\(${fak(a)}x^2${b === 0 ? '' : vz(b)} = ${c}\\): ${b === 0 ? '' : `erst \\(${Math.abs(b)}\\) ${b > 0 ? 'subtrahieren' : 'addieren'}, `}dann durch \\(${a}\\) teilen, dann die Wurzel ziehen.`], loesung: `\\(${fak(a)}x^2 = ${c - b} \\Rightarrow x^2 = ${(c - b) / a} \\Rightarrow x = ${x0}\\)` }),
+      ]), tipps: ['Gleichung \\(f(x) = c\\) nach \\(x\\) auflösen.', `Löse \\(${fak(a)}x^2${b === 0 ? '' : vz(b)} = ${c}\\): ${[b === 0 ? '' : `\\(${Math.abs(b)}\\) ${b > 0 ? 'subtrahieren' : 'addieren'}`, a === 1 ? '' : `durch \\(${a}\\) teilen`, 'die Wurzel ziehen'].filter(Boolean).join(', dann ')}.`], loesung: `\\(${a === 1 ? '' : `${fak(a)}x^2 = ${c - b} \\Rightarrow `}x^2 = ${(c - b) / a} \\Rightarrow x = ${x0}\\)` }),
     ] });
 }
 function werteSchwer() {
@@ -161,11 +162,13 @@ function werteSchwer() {
 }
 
 // ---------- Definitions- und Wertemenge ----------
+// Ungleichungen als Menge schreiben (D = x ≥ 5 wäre keine Menge)
+const alsMenge = (s) => (/^[xy] /.test(s) ? `\\{${s[0]} \\in \\mathbb{R} \\mid ${s}\\}` : s);
 const mengenOpt = (r, liste) => mischen([...new Set([r, ...liste])].slice(0, 4)).map((t) => ({ id: t, text: `\\(${t}\\)` }));
 function dw(tex, D, W, andereD, andereW, tippsD, tippsW) {
   return folge({ text: 'Bestimme Definitions- und Wertemenge.', tex, schritte: [
-    auswahlSchritt({ id: 'd', titel: 'Definitionsmenge', frage: 'Welche \\(x\\)-Werte sind erlaubt?', optionen: mengenOpt(D, andereD), soll: D, tipps: tippsD, loesung: `\\(D = ${D}\\)` }),
-    auswahlSchritt({ id: 'w', titel: 'Wertemenge', frage: 'Welche \\(y\\)-Werte kommen vor?', optionen: mengenOpt(W, andereW), soll: W, tipps: tippsW, loesung: `\\(W = ${W}\\)` }),
+    auswahlSchritt({ id: 'd', titel: 'Definitionsmenge', frage: 'Welche \\(x\\)-Werte sind erlaubt?', optionen: mengenOpt(D, andereD), soll: D, tipps: tippsD, loesung: `\\(D = ${alsMenge(D)}\\)` }),
+    auswahlSchritt({ id: 'w', titel: 'Wertemenge', frage: 'Welche \\(y\\)-Werte kommen vor?', optionen: mengenOpt(W, andereW), soll: W, tipps: tippsW, loesung: `\\(W = ${alsMenge(W)}\\)` }),
   ] });
 }
 function mengenLeicht() {
@@ -197,8 +200,8 @@ function mengenMittel() {
       quad: { '\\mathbb{R}': 'Ein Quadrat ist nie negativ, die Werte haben also eine untere Grenze.', '\\mathbb{R} \\setminus \\{0\\}': 'Die Wertemenge hat eine untere Grenze. Es geht nicht um einen ausgeschlossenen Wert.', 'y \\ge 0': 'Das gilt nur für \\(x^2\\) allein. Die addierte Zahl verschiebt die ganze Parabel nach oben oder unten.', [`y \\le ${c}`]: 'Die Parabel ist nach oben geöffnet: Die Werte werden beliebig groß. Die Zahl ist der kleinste Wert.' },
     }[g.art];
     return folge({ text: 'Bestimme Definitions- und Wertemenge.', tex: g.f, schritte: [
-      auswahlSchritt({ id: 'd', titel: 'Definitionsmenge', frage: 'Welche \\(x\\)-Werte sind erlaubt?', optionen: falsche(g.D, alleD), soll: g.D, hinweise: HD, tipps: [g.fd, g.d2], loesung: `\\(D = ${g.D}\\)` }),
-      auswahlSchritt({ id: 'w', titel: 'Wertemenge', frage: 'Welche \\(y\\)-Werte kommen vor?', optionen: falsche(g.W, alleW), soll: g.W, hinweise: HW, tipps: ['Überlege, welche Funktionswerte überhaupt erreichbar sind.', g.w2], loesung: `\\(W = ${g.W}\\)` }),
+      auswahlSchritt({ id: 'd', titel: 'Definitionsmenge', frage: 'Welche \\(x\\)-Werte sind erlaubt?', optionen: falsche(g.D, alleD), soll: g.D, hinweise: HD, tipps: [g.fd, g.d2], loesung: `\\(D = ${alsMenge(g.D)}\\)` }),
+      auswahlSchritt({ id: 'w', titel: 'Wertemenge', frage: 'Welche \\(y\\)-Werte kommen vor?', optionen: falsche(g.W, alleW), soll: g.W, hinweise: HW, tipps: ['Überlege, welche Funktionswerte überhaupt erreichbar sind.', g.w2], loesung: `\\(W = ${alsMenge(g.W)}\\)` }),
     ] });
 }
 function mengenSchwer() {

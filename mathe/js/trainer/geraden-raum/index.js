@@ -93,7 +93,7 @@ function spurpunkte(stufe) {
     u[k] = 0;
     const fehlt = EBENEN.find((e) => e[1] === k), andere = EBENEN.filter((e) => e !== fehlt);
     return H.aufgabe({ text: 'Untersuche die Spurpunkte der Geraden \\(g\\), also ihre Schnittpunkte mit den Koordinatenebenen.', tex: H.geradeTex(p, u),
-      objekte: [H.oGerade(p, u, 'g'), ...andere.map((e) => H.oPunkt(spur(p, u, e).S, `S_${e[0]}`, H.ROT, `S${e[0]}`))],
+      objekte: [H.oGerade(p, u, 'g'), ...andere.map((e) => H.oPunkt(spur(p, u, e).S, `S${e[0]}`, H.ROT, `S${e[0]}`))],
       schritte: [
         H.auswahlSchritt({ id: 'f', titel: 'Fehlender Spurpunkt', frage: 'Welche Koordinatenebene trifft \\(g\\) nicht?', optionen: EBENEN.map((e) => ({ id: e[0], text: `${e[0]}-Ebene` })), soll: fehlt[0], tipps: ['Schau auf den Richtungsvektor: Welche Koordinate ändert sich nie?', 'Ist eine Koordinate überall gleich und nicht 0, wird die passende Ebene nie erreicht.'], loesung: `\\(${fehlt[2]} = ${p[k]}\\) für alle \\(t\\): \\(g\\) ist parallel zur \\(${fehlt[0]}\\)-Ebene.` }),
         ...andere.map((e) => spur(p, u, e).schritt),
@@ -109,7 +109,7 @@ function spurpunkte(stufe) {
     for (const e of wahlE) p[e[1]] = u[e[1]] * nichtNull(-3, 3);
   } while (wahlE.length === 2 && H.nullv(sub(spur(p, u, wahlE[0]).S, spur(p, u, wahlE[1]).S)));
   const liste = wahlE.map((e) => spur(p, u, e));
-  const objekte = [H.oGerade(p, u, 'g'), ...liste.map((s, i) => H.oPunkt(s.S, `S_${wahlE[i][0]}`, H.ROT, s.schritt.id))];
+  const objekte = [H.oGerade(p, u, 'g'), ...liste.map((s, i) => H.oPunkt(s.S, `S${wahlE[i][0]}`, H.ROT, s.schritt.id))];
   if (stufe === 'leicht') {
     const e = wahlE[0], i = e[1];
     return H.aufgabe({ text: `Bestimme den Spurpunkt der Geraden \\(g\\) in der \\(${e[0]}\\)-Ebene.`, tex: H.geradeTex(p, u), objekte,

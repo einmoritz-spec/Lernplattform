@@ -89,7 +89,7 @@ const LUECKE = {
   mittel: [
     () => { const p = zufall(2, 5), q = zufall(2, 7), plus = PM(), s = plus ? '+' : '-'; return luecke(`Ergänze: \\((\\Box ${s} ${q})^2 = ${p * p}x^2 ${s} ${2 * p * q}x + ${q * q}\\)`, `${p}*x`, `${p}x`, [`Was ergibt quadriert \\(${p * p}x^2\\)?`], [{ term: `${p * p}*x`, hinweis: 'Gesucht ist, was quadriert das erste Glied ergibt.' }]); },
     () => { const p = zufall(2, 5), q = zufall(2, 7), plus = PM(), s = plus ? '+' : '-'; return luecke(`Ergänze: \\((${p}x ${s} ${q})^2 = ${p * p}x^2 ${s} \\Box + ${q * q}\\)`, `${2 * p * q}*x`, `${2 * p * q}x`, [`\\(2 \\cdot ${p}x \\cdot ${q}\\)`], [{ term: `${p * q}*x`, hinweis: 'Vergiss den Faktor 2 nicht.' }]); },
-    () => { const q = zufall(2, 8), a = zufall(1, 6), plus = PM(), s = plus ? '+' : '-'; return luecke(`Ergänze: \\((x ${s} \\Box)^2 = x^2 ${s} ${2 * a * q}y x + \\ldots\\) Was gehört in das Kästchen?`, `${a * q}*y`, `${a * q}y`, ['Das mittlere Glied ist \\(2 \\cdot x \\cdot b\\). Teile durch \\(2x\\).'], [], ['y']); },
+    () => { const q = zufall(2, 8), a = zufall(1, 6), plus = PM(), s = plus ? '+' : '-'; return luecke(`Ergänze: \\((x ${s} \\Box)^2 = x^2 ${s} ${2 * a * q}xy + \\ldots\\) Was gehört in das Kästchen?`, `${a * q}*y`, `${a * q}y`, ['Das mittlere Glied ist \\(2 \\cdot x \\cdot b\\). Teile durch \\(2x\\).'], [], ['y']); },
   ],
   schwer: [
     () => { const p = zufall(2, 5), q = zufall(2, 6); return luecke(`Ergänze: \\((\\Box - ${q}b)^2 = ${p * p}a^2 - ${2 * p * q}ab + ${q * q}b^2\\)`, `${p}*a`, `${p}a`, ['Welcher Term ergibt quadriert das erste Glied?'], [], ['a', 'b']); },

@@ -83,11 +83,11 @@ function extremwert(stufe) {
   let text, tex, a, b, tipp1, ns, fmax = 'A_{max}', fl = '\\text{ m}^2', einh = '\\text{ m}', frageX = 'Bei welcher Länge \\(x\\) ist die Fläche am größten?', frageA = 'Wie groß ist die größte Fläche?', t1 = 'Fläche als Parabel', t3 = 'Größte Fläche', N = 'A', xEinh = '\\text{ m}';
   const V = stufe === 'leicht' ? wahl(['umfang', 'summe']) : stufe === 'mittel' ? wahl(['wand', 'wand', 'ecke']) : wahl(['zwei', 'preis', 'preis']);
   if (V === 'wand') {
-    const [was, lo, hi] = wahl([['Ein rechteckiges Beet an einer Hauswand wird', 5, 30], ['Ein Kaninchengehege an einer Gartenmauer wird', 3, 8], ['Ein Hühnerauslauf an einer Garagenwand wird', 3, 8]]), L = 4 * zufall(lo, hi);
+    const [was, lo, hi] = wahl([['Ein rechteckiges Beet an einer Hauswand wird', 3, 8], ['Ein Kaninchengehege an einer Gartenmauer wird', 3, 8], ['Ein Hühnerauslauf an einer Garagenwand wird', 3, 8]]), L = 4 * zufall(lo, hi);
     text = `${was} an drei Seiten mit \\(${L}\\) m Zaun umrandet. \\(x\\) ist die Länge der beiden Seiten senkrecht zur Wand. Wie groß wird die Fläche höchstens?`; tex = `A(x) = x\\,(${L} - 2x)`; a = -2; b = L; tipp1 = `Die Seite parallel zur Wand ist \\(${L} - 2x\\) lang.`; ns = L / 2;
   } else if (V === 'ecke') {
-    const L = 2 * zufall(6, 30), was = wahl(['Ein Sandkasten', 'Ein Kompostplatz', 'Ein Holzlager']);
-    text = `${was} wird in eine Mauerecke gebaut. Zwei Seiten sind Mauer, für die beiden anderen stehen zusammen \\(${L}\\) m Bretter zur Verfügung. Wie groß kann die Fläche werden?`; tex = `A(x) = x\\,(${L} - x)`; a = -1; b = L; tipp1 = `Ist eine Brettseite \\(x\\) lang, bleibt für die andere \\(${L} - x\\).`; ns = L;
+    const [was, lo, hi] = wahl([['Ein Sandkasten', 3, 4], ['Ein Kompostplatz', 3, 5], ['Ein Holzlager', 4, 9]]), L = 2 * zufall(lo, hi);
+    text = `${was} wird in eine Mauerecke gebaut. Zwei Seiten sind Mauer, für die beiden anderen stehen zusammen \\(${L}\\) m Bretter zur Verfügung. Eine Brettseite ist \\(x\\) lang. Wie groß kann die Fläche werden?`; tex = `A(x) = x\\,(${L} - x)`; a = -1; b = L; tipp1 = `Ist eine Brettseite \\(x\\) lang, bleibt für die andere \\(${L} - x\\).`; ns = L;
   } else if (V === 'umfang') {
     const U = 4 * zufall(4, 20), was = wahl(['Ein rechteckiges Beet', 'Ein rechteckiger Sandkasten', 'Eine rechteckige Weide']);
     text = `${was} hat einen Umfang von \\(${U}\\) m. \\(x\\) ist eine Seitenlänge. Wie groß kann die Fläche höchstens werden?`; tex = `A(x) = x\\,(${U / 2} - x)`; a = -1; b = U / 2; tipp1 = `Die andere Seite ist der halbe Umfang minus \\(x\\).`; ns = U / 2;

@@ -101,7 +101,7 @@ const ZUSAMMEN = {
 // ---------- Rückwärtsaufgaben ----------
 const RUECK = {
   leicht: [
-    () => { const a = zufall(3, 9), b = zufall(2, 8), h = zufall(2, 12); return H({ titel: 'Quader: Höhe', frage: `Ein Quader hat das Volumen ${a * b * h} cm³. Er ist ${a} cm lang und ${b} cm breit. Wie hoch ist er?`, bild: quaderBild(a, b, h, { th: 'h = ?' }), soll: h, weg: `\\frac{${a * b * h}}{${a} \\cdot ${b}}`, tipps: ['\\(V = a \\cdot b \\cdot h\\) nach \\(h\\) umstellen.'] }); },
+    () => { const a = zufall(3, 9), b = zufall(2, 8), h = zufall(2, 12); return H({ titel: 'Quader: Höhe', frage: `Ein Quader hat das Volumen ${a * b * h} cm³. Er ist ${a} cm lang und ${b} cm breit. Wie hoch ist er?`, bild: quaderBild(a, b, h, { th: 'h = ?', label: `Schrägbild eines Quaders, ${a} cm lang, ${b} cm breit, Höhe gesucht` }), soll: h, weg: `\\frac{${a * b * h}}{${a} \\cdot ${b}}`, tipps: ['\\(V = a \\cdot b \\cdot h\\) nach \\(h\\) umstellen.'] }); },
     () => { const a = zufall(2, 9); return teil({ titel: 'Würfel: Kante', frage: `Ein Würfel hat die Oberfläche ${6 * a * a} cm². Wie lang ist eine Kante?`, sym: 'a', einheit: 'cm', soll: a, weg: `\\sqrt{\\frac{${6 * a * a}}{6}}`, tipps: ['Eine der sechs Flächen: \\(O : 6\\).', 'Die Kante ist die Wurzel aus dem Flächeninhalt.'], falsch: [[a * a, 'Das ist eine Fläche. Ziehe noch die Wurzel.']] }); },
     () => { const G = zufall(8, 40), h = zufall(3, 12); return H({ titel: 'Prisma: Höhe', frage: `Ein Prisma hat die Grundfläche ${G} cm² und das Volumen ${G * h} cm³. Wie hoch ist es?`, soll: h, weg: `\\frac{${G * h}}{${G}}`, tipps: ['\\(V = G \\cdot h\\) nach \\(h\\) umstellen.'] }); },
   ],
