@@ -147,7 +147,7 @@
      },
      {
       "typ": "frei",
-      "name": "9 Packungen Mehl (oder Bilder), 1 Glas mit 35 g Mehl, Bild von 9 Eimern"
+      "name": "3 Packungen Mehl (oder Bilder), 1 Glas mit 300 g Mehl, Bild von 9 Eimern"
      },
      {
       "typ": "werkz",
@@ -342,9 +342,9 @@
     "kommentar": "Die Abstimmung zeigt, dass gleiches Wissen zu verschiedenen Entscheidungen führen kann. Die zweite Frage der Zielscheibe macht das Zuhören zum Thema, von dem beim Gruppenpuzzle alle abhängen."
    }
   ],
-  "material": "Je Kind: 1 Expertenkarte (Blatt „Fachleute für die Tomate“ sechsmal), 1 Zeichenkarte, 1 Zettel, Stifte, Heft\n24 Zettel als Vorrat für zweite Zettel, Klebeband\n1 Tomate, 1 Wollschal, 4 Schilder Klima, Wasser, Ernte, Was kann ich tun\n9 Packungen Mehl zu 1 kg (oder gezeichnet), 1 Glas mit 35 g Mehl, Bild von 9 Eimern\nZielscheibe, 48 Klebepunkte",
-  "notizen": "Plan B\n– Zeit knapp: keine Zettel, die Gründe nur an die Waage sagen. Im Heft reicht ein Satz mit zwei Gründen.\n– Ein Kind fehlt: In der Stammgruppe liest ein anderes dessen Karte vor.\nZahlen richtig lesen\n– Die Mehlpackungen zeigen nur, wie viel mehr 9,3 kg als 35 g sind. CO₂ ist ein Gas, kein Pulver.\n– Die Zahlen stammen aus einem Buch für Erwachsene und gelten für die dort betrachteten Bedingungen.\nOrganisation und Umgang\n– Kein Land und keine Familie wird schlechtgemacht. Die Arbeitsbedingungen gelten für manche Betriebe, nicht für alle.\n– Die Tomate wird nur angeschaut.",
-  "sachanalyse": "Tomate und Klima\n– Geerntet wird in Deutschland im Freien etwa von Mitte Juli bis in den Herbst [[boese20 50]]\n– Entscheidend fürs Klima ist die Heizung im Gewächshaus: etwa 9,3 kg CO₂ je Kilogramm Tomaten aus dem beheizten Treibhaus, 35 g aus dem Freiland [[boese20 51]]\n– Bio-Tomaten aus dem beheizten Treibhaus schneiden kaum besser ab [[boese20 51]]\nWasser und Menschen\n– Ein Kilogramm Tomaten braucht im Durchschnitt 88 Liter Wasser [[boese20 51]]\n– Im trockenen Almería ist der Grundwasserspiegel stark gesunken [[boese20 51]]\n– Viele Saisonkräfte arbeiten bei der Ernte für wenig Geld [[boese20 51–52]]\n– Manche leben in notdürftigen Unterkünften ohne Wasser und Strom [[boese20 52]]\nHandeln\n– Man kann im Winter auf frische Tomaten verzichten und im Sommer auf der Packung nach dem Anbaugebiet sehen; Bio schützt Böden und Grundwasser [[boese20 53]]\n– Frost, Nässe, Hagel oder Sturm machen den Anbau unsicher, Erzeuger müssen oft schnell reagieren [[laf 75]]",
+  "material": "Je Kind: 1 Expertenkarte (Blatt „Fachleute für die Tomate“ sechsmal), 1 Zeichenkarte, 1 Zettel, Stifte, Heft\n24 Zettel als Vorrat für zweite Zettel, Klebeband\n1 Tomate, 1 Wollschal, 4 Schilder Klima, Wasser, Ernte, Was kann ich tun\n3 Packungen Mehl zu 1 kg (oder gezeichnet), 1 Glas mit 300 g Mehl, Bild von 9 Eimern\nZielscheibe, 48 Klebepunkte",
+  "notizen": "Plan B\n– Zeit knapp: keine Zettel, die Gründe nur an die Waage sagen. Im Heft reicht ein Satz mit zwei Gründen.\n– Ein Kind fehlt: In der Stammgruppe liest ein anderes dessen Karte vor.\nZahlen richtig lesen\n– Die Mehlpackungen zeigen nur, wie viel mehr 2,9 kg als 0,3 kg sind. CO₂ ist ein Gas, kein Pulver.\n– Die CO₂-Zahlen stammen aus einer Studie des Instituts ifeu (Bezugsjahr 2019) und zählen andere Treibhausgase mit. Die übrigen Zahlen stammen aus einem Buch für Erwachsene.\nOrganisation und Umgang\n– Kein Land und keine Familie wird schlechtgemacht. Die Arbeitsbedingungen gelten für manche Betriebe, nicht für alle.\n– Die Tomate wird nur angeschaut.",
+  "sachanalyse": "Tomate und Klima\n– Geerntet wird in Deutschland im Freien etwa von Mitte Juli bis in den Herbst [[boese20 50]]\n– Entscheidend fürs Klima ist die Heizung im Gewächshaus: 2,9 kg CO₂-Äquivalente je Kilogramm Tomaten aus dem beheizten Gewächshaus in Deutschland, 0,3 kg bei saisonalen aus Deutschland [[ifeu20]] [[boese20 51]]\n– Bio-Tomaten aus dem beheizten Treibhaus schneiden kaum besser ab [[ifeu20]] [[boese20 51]]\nWasser und Menschen\n– Ein Kilogramm Tomaten braucht im Durchschnitt 88 Liter Wasser [[boese20 51]]\n– Im trockenen Almería ist der Grundwasserspiegel stark gesunken [[boese20 51]]\n– Viele Saisonkräfte arbeiten bei der Ernte für wenig Geld [[boese20 51–52]]\n– Manche leben in notdürftigen Unterkünften ohne Wasser und Strom [[boese20 52]]\nHandeln\n– Man kann im Winter auf frische Tomaten verzichten und im Sommer auf der Packung nach dem Anbaugebiet sehen; Bio schützt Böden und Grundwasser [[boese20 53]]\n– Frost, Nässe, Hagel oder Sturm machen den Anbau unsicher, Erzeuger müssen oft schnell reagieren [[laf 75]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Obst und Gemüse zu verschiedenen Zeiten reif werden. Dass Heizen, Wasser und Arbeit hinter einer Frucht stehen, ist vielen neu. Kurze Sachtexte lesen sie mit Hilfe. Arbeiten in wechselnden Gruppen sollte vorher kurz erklärt werden.",
   "lv": {
    "vw": [
@@ -451,7 +451,7 @@
     "tage": 1
    },
    {
-    "t": "Eine Tomate kaufen, 35 g Mehl in ein Glas wiegen, 9 Mehlpackungen leihen oder zeichnen",
+    "t": "Eine Tomate kaufen, 300 g Mehl in ein Glas wiegen, 3 Mehlpackungen leihen oder zeichnen",
     "tage": 1
    },
    {
@@ -504,7 +504,7 @@
    "struktur": "Die Jahreszeit bestimmt, ob Tomaten hier draußen reifen. Fehlt die Wärme, wird geheizt oder aus dem Süden geholt, und daran hängen CO₂, Wasser und Erntearbeit. Die Gründe ziehen nicht alle in dieselbe Richtung, deshalb braucht es eine Abwägung statt einer Regel.",
    "zugang": "Eine Tomate, der man Fragen stellen darf, erlaubt auch Kindern ohne Vorwissen einen Beitrag. Mehlpackungen und Eimer machen Mengen begreifbar, die als Zahl nichts sagen, und die Zeichen geben jedem Bericht einen Gegenstand.",
    "bildung": "Bildungsinhalt ist, dass ein niedriger Preis nicht alle Kosten zeigt und Menschen anderswo davon betroffen sein können. Die Kinder erleben, dass ihr Bericht für die Gruppe gebraucht wird und dass sie zu einer offenen Frage eine eigene Haltung begründen dürfen.",
-   "reduktion": "Aus der Vielfalt rund um die Tomate bleiben Heizen, Wasser, Erntearbeit und eigenes Handeln. Sorten, Anbau, Verarbeitung und Preise fehlen. „Fast 9 Eimer“ und „mehr als 9 Kilogramm“ runden die Buchwerte, ohne die Größenordnung zu ändern.",
+   "reduktion": "Aus der Vielfalt rund um die Tomate bleiben Heizen, Wasser, Erntearbeit und eigenes Handeln. Sorten, Anbau, Verarbeitung und Preise fehlen. „Fast 9 Eimer“ rundet den Buchwert, „fast 3 Kilogramm“ den Studienwert, ohne die Größenordnung zu ändern.",
    "lernaufgabe": "„Was kostet eine Tomate im Winter außer Geld, und was würdest du tun?“ Die erste Teilfrage zwingt zum Zusammentragen von vier Antworten, die kein Kind allein hat. Die zweite lässt sich nur mit eigenen Gewichten beantworten und hat keine Musterlösung.",
    "methodik": "Das Gruppenpuzzle ersetzt den Lehrervortrag, weil jedes Kind dann einen Teil erklären muss. Gewogen wird erst, wenn alle vier Berichte gehört sind, und abgestimmt erst nach dem eigenen Heftsatz. Ein Film über Gewächshäuser läge nahe, gäbe aber Bilder und Urteil gleich mit.",
    "diff": "Alle lesen eine Karte, berichten und entscheiden. Basis übt zwei unterstrichene Sätze mit Zeichen und Menge und nutzt im Heft das Satzmuster. Erweitert bearbeitet den Profistreifen und schreibt einen Gegengrund. Wer in der Expertengruppe nach der ersten Runde noch abliest, bekommt nur einen Satz zum Merken.",
@@ -525,7 +525,7 @@
    "bs": [
     {
      "titel": "Karte Klima · Dein Zeichen: Wärmflasche",
-     "text": "Tomaten brauchen Wärme.\nBei uns im Freien sind sie etwa von Mitte Juli bis in den Herbst reif.\nIm Winter brauchen sie hier ein warmes Gewächshaus. Das **Heizen** belastet das Klima.\nCO₂ ist ein Gas. Zu viel davon erwärmt die Erde.\n**1 Kilogramm Tomaten** aus dem geheizten Gewächshaus: **mehr als 9 Kilogramm CO₂**.\nAus dem Freiland: nur **35 Gramm**.",
+     "text": "Tomaten brauchen Wärme.\nBei uns im Freien sind sie etwa von Mitte Juli bis in den Herbst reif.\nIm Winter brauchen sie hier ein warmes Gewächshaus. Das **Heizen** belastet das Klima.\nCO₂ ist ein Gas. Zu viel davon erwärmt die Erde.\n**1 Kilogramm Tomaten** aus dem geheizten Gewächshaus: **fast 3 Kilogramm CO₂**.\nAus Deutschland zur richtigen Jahreszeit: nur etwa **300 Gramm**.",
      "stil": "rahmen",
      "align": "links",
      "typ": "kasten"

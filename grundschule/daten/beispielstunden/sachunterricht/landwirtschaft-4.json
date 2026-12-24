@@ -353,8 +353,8 @@
    }
   ],
   "material": "1 Gummistiefel mit Erde, 1 Kalenderblatt „Januar“\nJe Gruppe (6): 4 farbige Blätter (Winter, Frühling, Sommer, Herbst) und 1 weißes Blatt „jeden Tag“\n4 Tücher in vier Farben\nJe Kind: das Blatt (beide Seiten auf festem Papier, einseitig gedruckt), 1 Musterklammer, Schere, Buntstifte, Kleber\nLehrkraft: 1 fertiges Muster, Prickelnadel mit Unterlage\nFür die Reserve: die Jahresuhren, 1 Kalender",
-  "notizen": "Plan B\n– Zeit knapp: nur die große Scheibe ausmalen, die kleine Scheibe und das Basteln zu Hause oder in der nächsten Stunde.\n– Schneiden dauert: Kreise vorher grob vorschneiden.\nErwartete Ergebnisse\n– Winter: Maschinen reparieren, Wintergetreide wartet im Frost. Frühling: Sommergetreide säen, Raps blüht, frisches Gras. Sommer: Heu, Getreide ernten. Herbst: Wintergetreide säen, Zuckerrüben ernten.\n– Jeden Tag: füttern und tränken, melken, Eier einsammeln, ausmisten.\n– Die Wiese wird auch schon im Frühling gemäht; das gilt ebenfalls.\nSicherheit\n– Die Prickelnadel führt nur die Lehrkraft oder ein Kind mit Unterlage am Platz. Klammern flach umbiegen.",
-  "sachanalyse": "Säen und Ernten\n– Sommergetreide wird erst ab dem Frühjahr gesät, Wintergetreide schon ab September des Vorjahres [[laf 11]]\n– Wintergetreide braucht eine Frostperiode, um im nächsten Jahr Blüten und Samen zu bilden [[laf 11]]\n– Winter- und Sommergetreide werden beide ab Juli reif und geerntet [[laf 11]]\n– Wichtige Sommerformen sind Hafer, Sommergerste und Körnermais [[laf 11]]\n– Wegen der längeren Wachstumszeit bringt Wintergetreide mehr Ertrag [[laf 11]]\n– Im April und Mai blüht der Raps gelb, seine Samen liefern Öl [[laf 21]]\nWiese und Tiere\n– Die Wiese wird etwa für Heu gemäht, oder die Tiere grasen selbst auf der Weide [[laf 24]]\n– Kühe bekommen vom Frühling bis zum Herbst frisches Grünfutter [[mfj 23]]\n– Eine Kuh trinkt an jedem Tag 80 bis 120 Liter Wasser [[mfj 23]]",
+  "notizen": "Plan B\n– Zeit knapp: nur die große Scheibe ausmalen, die kleine Scheibe und das Basteln zu Hause oder in der nächsten Stunde.\n– Schneiden dauert: Kreise vorher grob vorschneiden.\nErwartete Ergebnisse\n– Winter: Maschinen reparieren, Wintergetreide wächst nach der Kälte weiter. Frühling: Sommergetreide säen, Raps blüht, frisches Gras. Sommer: Heu, Getreide ernten. Herbst: Wintergetreide säen, Zuckerrüben ernten.\n– Jeden Tag: füttern und tränken, melken, Eier einsammeln, ausmisten.\n– Die Wiese wird auch schon im Frühling gemäht; das gilt ebenfalls.\nSicherheit\n– Die Prickelnadel führt nur die Lehrkraft oder ein Kind mit Unterlage am Platz. Klammern flach umbiegen.",
+  "sachanalyse": "Säen und Ernten\n– Sommergetreide wird erst ab dem Frühjahr gesät, Wintergetreide schon ab September des Vorjahres [[laf 11]]\n– Wintergetreide braucht eine Kälteperiode, um danach Ähren zu schieben und zu fruchten [[laf 11]]\n– Winter- und Sommergetreide werden beide ab Juli reif und geerntet [[laf 11]]\n– Wichtige Sommerformen sind Hafer, Sommergerste und Körnermais [[laf 11]]\n– Wegen der längeren Wachstumszeit bringt Wintergetreide mehr Ertrag [[laf 11]]\n– Im April und Mai blüht der Raps gelb, seine Samen liefern Öl [[laf 21]]\nWiese und Tiere\n– Die Wiese wird etwa für Heu gemäht, oder die Tiere grasen selbst auf der Weide [[laf 24]]\n– Kühe bekommen vom Frühling bis zum Herbst frisches Grünfutter [[mfj 23]]\n– Eine Kuh trinkt an jedem Tag 80 bis 120 Liter Wasser [[mfj 23]]",
   "lernvoraussetzungen": "Die Kinder kennen die vier Jahreszeiten und einige Monatsnamen. Kurze Sätze lesen sie mit etwas Hilfe. Schneiden an einer Linie und Kleben gelingen. Arbeit zu viert ist bekannt.",
   "lv": {
    "vw": [
@@ -443,7 +443,7 @@
       "bild": "zeichen:bauen"
      },
      {
-      "v": "Das Wintergetreide bekommt Frost.",
+      "v": "Das Wintergetreide steht in der Kälte.",
       "r": "Winter",
       "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 6v52M10 19l44 26M54 19L10 45M24 10l8 8 8-8M24 54l8-8 8 8'/%3E%3C/g%3E%3C/svg%3E"
      },
@@ -508,7 +508,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Frost",
+      "v": "Kälte",
       "r": "",
       "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 6v52M10 19l44 26M54 19L10 45M24 10l8 8 8-8M24 54l8-8 8 8'/%3E%3C/g%3E%3C/svg%3E"
      },
@@ -569,7 +569,7 @@
    "reduktion": "Vier Jahreszeiten ersetzen die genauen Termine, die je nach Wetter und Sorte schwanken. Ausgewählt sind wenige Arbeiten eines Hofs mit Feldern und Tieren; Höfe ohne Tiere haben im Winter mehr Ruhe. „Keine Ferien“ meint: Die Tiere brauchen jeden Tag jemanden, Urlaub geht nur mit Vertretung. Weinbau, Gemüse, Obst und Düngen bleiben weg.",
    "lernaufgabe": "„Baue eine Uhr, mit der du zeigen kannst, was auf dem Hof geschieht, und beantworte damit: Hat die Bäuerin im Januar Ferien?“ Jedes Kind muss auswählen, was in welches Feld und in die Mitte gehört, und kann sich dabei auf die eigenen Entscheidungen stützen.",
    "methodik": "Die Karten werden erst in Gruppen gelegt und dann auf dem Boden zusammengeführt, weil der Kreis beim Gehen erlebbar wird, bevor er als Scheibe gebaut wird. Die Bewegungspause übt die Reihenfolge. Eine Zeitleiste wurde verworfen, weil sie ein Ende hätte und die Wiederkehr verdecken würde.",
-   "diff": "Alle legen die Karten und bauen die Uhr. Basis hat Karten mit Bildzeichen, liest mit einem Partner und klebt vier Bildkarten ein. Erweitert begründet strittige Karten, malt und beschriftet selbst und schreibt die Sache mit dem Frost auf. Entschieden wird an der Gruppe: Wer die Karten fließend liest, bekommt das Erweiterte.",
+   "diff": "Alle legen die Karten und bauen die Uhr. Basis hat Karten mit Bildzeichen, liest mit einem Partner und klebt vier Bildkarten ein. Erweitert begründet strittige Karten, malt und beschriftet selbst und schreibt die Sache mit der Kälte auf. Entschieden wird an der Gruppe: Wer die Karten fließend liest, bekommt das Erweiterte.",
    "schwierig": "Kinder ordnen „Kühe fressen“ einer Jahreszeit zu: fragen, ob die Kuh im Winter nichts frisst. Sie glauben, Säen sei immer im Frühling: den Weg des Wintergetreides über die Tücher zeigen. Beim Basteln wird die kleine Scheibe auf den Rand der großen geklebt: an das Muster halten und die Klammer erklären.",
    "momente": "Beim Legen zeigt sich, ob ein Kind Jahreszeit und jeden Tag trennt. Im Kreis wird hörbar, ob es „wieder“ oder „von vorn“ sagt. Beim Bauen zeigt die Verteilung der Bilder die Zuordnung. In der Reflexion macht der „weil“-Satz sichtbar, ob es mit dem Tagesrhythmus begründet."
   },
@@ -636,7 +636,7 @@
     },
     {
      "anw": "Warum wird der Winterweizen schon im Herbst gesät?",
-     "loesung": "Er braucht Frost. Nur dann bildet er im nächsten Jahr Blüten und Körner.",
+     "loesung": "Er braucht Kälte. Nur dann bildet er im nächsten Jahr Ähren und Körner.",
      "niveau": 3,
      "z": 3,
      "lin": "",

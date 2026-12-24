@@ -111,7 +111,7 @@
     "diff": {
      "an": true,
      "basis": "mit einem Satzanfang „Ich putze …, weil …“",
-     "erw": "mit einer Regel für die Zeit nach saurem Essen"
+     "erw": "mit einer zweiten Regel, zum Beispiel für Süßes"
     },
     "quelle": {
      "id": "th26-s-5",
@@ -380,7 +380,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Ergänzt Wissen, das der Versuch nicht zeigt: „Mindestens zweimal am Tag mit Fluorid-Zahnpasta putzen und wenig Süßes. Nach saurem Essen oder Trinken 30 Minuten warten.“\nSagt: „Schreibe eine Regel für deinen Tag mit ‚weil‘.“\nLässt das Partnerkind prüfen: Passt das Weil zur Regel?",
+    "lehrer": "Ergänzt Wissen, das der Versuch nicht zeigt: „Mindestens zweimal am Tag mit Fluorid-Zahnpasta putzen und wenig Süßes. Oft heißt es auch: Nach saurem Essen 30 Minuten mit dem Putzen warten. Ob das nötig ist, darüber ist man sich nicht einig.“\nSagt: „Schreibe eine Regel für deinen Tag mit ‚weil‘.“\nLässt das Partnerkind prüfen: Passt das Weil zur Regel?",
     "kinder": "Schreiben eine Regel, zum Beispiel: „Ich putze abends nach dem Essen, weil der Belag sonst Säure macht.“\nLesen vor und prüfen.",
     "medien": [
      {
@@ -388,7 +388,7 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Die Regel verbindet den Versuch mit dem Alltag. Die Wartezeit nach Saurem überrascht viele und wird begründet besprochen.",
+    "kommentar": "Die Regel verbindet den Versuch mit dem Alltag. Die Wartezeit nach Saurem ist umstritten und wird darum nicht als feste Regel verlangt.",
     "auftrag": [
      "11 Minuten",
      "Schreibe eine Zahnregel mit „weil“.",
@@ -405,7 +405,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Schreibt eine Regel für die Zeit nach saurem Essen mit Begründung."
+      "t": "Schreibt eine zweite Regel mit Begründung, zum Beispiel für Süßes."
      }
     ]
    },
@@ -442,7 +442,7 @@
   ],
   "material": "8 hart gekochte weiße Eier (6 und 2 Ersatz), abgekühlt\nJe Gruppe: 1 Tube oder Klecks Fluorid-Zahnpasta ohne Calciumcarbonat, Schale, Glas mit etwa 250 ml Speiseessig (5 Prozent), Löffel, Küchenpapier, Lupe, Bleistift\nZahnbild, Timer, Waschbecken",
   "notizen": "Plan B\n– Ergebnis nicht eindeutig: nicht umdeuten. Fragen: War die Paste dick genug? Wurde sie ganz abgespült? Wurde die freie Hälfte berührt?\n– Dann das Foto vom eigenen Probelauf daneben zeigen und beides vergleichen.\n– Zeit knapp: Zahnregel mündlich, Aufgabe 6 weglassen.\nErwartetes Ergebnis\n– An der freien Hälfte steigen mehr Bläschen auf als an der bestrichenen.\nSicherheit\n– Nur Speiseessig, keine Essigessenz. Nichts vom Versuch essen.\n– Essig nicht ins Gesicht. Bei Spritzern im Auge sofort mit Wasser spülen.\n– Kinder mit Ei-Allergie fassen das Ei nicht an und übernehmen Uhr und Protokoll.\nOrganisation\n– Wer früher fertig ist, vergleicht die Schale mit der Lupe an beiden Hälften.\n– Fluorid als Schutz ist Wissen aus Quellen, nicht Ergebnis dieses Versuchs.",
-  "sachanalyse": "Wie ein Loch entsteht\n– Bakterien im Zahnbelag machen aus Zucker Säure, die den Zahn angreift [[iqkar]]\n– Entscheidend für Karies sind bakterienreiche Beläge, die Säure entkalkt den Zahn [[skkar]]\n– Der Zahnschmelz ist der härteste Stoff im Körper und wächst nicht nach [[kzbau]]\n– Unter dem Schmelz liegt das knochenähnliche Zahnbein, innen das Zahnmark mit Nerven [[iqzah]]\nVersuch mit dem Ei\n– Eine mit Fluorid-Zahnpasta eingeriebene Eihälfte wartet 15 Minuten, wird abgewaschen und kommt 5 Minuten in Essig, vorher wird vermutet [[mes 18]]\nSchutz\n– Mindestens zweimal täglich mit Fluorid-Zahnpasta putzen und wenig Süßes essen [[iqkar]]\n– Mit den ersten bleibenden Zähnen passt Junior- oder Erwachsenenzahnpasta [[bzflu]]\n– Nach sauren Lebensmitteln wartet man 30 Minuten mit dem Putzen [[bzgm18 4]]",
+  "sachanalyse": "Wie ein Loch entsteht\n– Bakterien im Zahnbelag machen aus Zucker Säure, die den Zahn angreift [[skkar]]\n– Entscheidend für Karies sind bakterienreiche Beläge, die Säure entkalkt den Zahn [[skkar]]\n– Der Zahnschmelz ist der härteste Stoff im Körper und wächst nicht nach [[kzbau]]\n– Unter dem Schmelz liegt das knochenähnliche Zahnbein, innen das Zahnmark mit Nerven [[iqzah]]\nVersuch mit dem Ei\n– Eine mit Fluorid-Zahnpasta eingeriebene Eihälfte wartet 15 Minuten, wird abgewaschen und kommt 5 Minuten in Essig, vorher wird vermutet [[mes 18]]\nSchutz\n– Mindestens zweimal täglich mit Fluorid-Zahnpasta putzen und wenig Süßes essen [[iqkar]]\n– Mit den ersten bleibenden Zähnen passt Junior- oder Erwachsenenzahnpasta [[bzflu]]\n– Ob man nach sauren Lebensmitteln mit dem Putzen warten soll, ist umstritten: Oft werden 30 Minuten empfohlen, eine Metaanalyse von 2020 fand an menschlichem Zahnschmelz keinen Nutzen des Wartens [[zmputz]] [[bzgm18 4]]",
   "lernvoraussetzungen": "Die Kinder putzen ihre Zähne und kennen das Wort Karies teilweise. Sie können Vermutungen ankreuzen, in Gruppen arbeiten und kurze Beobachtungen aufschreiben.",
   "lv": {
    "vw": [

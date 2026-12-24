@@ -343,7 +343,7 @@
   ],
   "material": "Je Gruppe (6 Gruppen): 1 Plakat A3, grüne und graue Filzstifte, Kleber\nJe Kind: 1 Zettel für die Vermutung\nKlasse: Magnete, Platz zum Aufhängen der Plakate",
   "notizen": "Plan B\n– Kein Platz zum Aufhängen: Plakate auf die Tische legen und die Gruppen wandern lassen.\n– Zeit knapp: Prüffall nur mit Stern 1 und 2.\nErwartete Ergebnisse\n– Laubwald: kalt, hell, dunkel. Steppe: Winter, kurz feucht, trocken. Berge: Frost, kurz frostfrei, Frost.\n– Regel: Wo die gute Zeit kurz ist, hilft ein Vorrat, sie zu nutzen.\n– Beim erfundenen Ort sind begründete Antworten auf beiden Seiten richtig.\nOrganisation\n– Die Rollen Vorlesen, Zeichnen, Schreiben, Zeit vor dem Verteilen ansagen.",
-  "sachanalyse": "Drei Orte mit kurzer Wachstumszeit\n– Im Laubwald bekommt der Boden im zeitigen Frühjahr noch viel Sonne, weil Bäume und Sträucher ihr Laub erst später entfalten [[bgbm 6]]\n– Ist das Laubdach geschlossen, wird es am Waldboden zum Wachsen viel zu dunkel [[bgbm 6]]\n– In den Steppen Zentralasiens ist nach dem langen Winter nur kurz genug Feuchtigkeit da, der trockene Sommer lässt alles verdorren [[bgbm 6]]\n– Von dort stammen die meisten Tulpenarten [[bgbm 6]]\n– Schneeglöckchen und Krokus kommen aus den Bergen, wo es nur kurze Zeit ohne Frost ist [[bgbm 6]]\nVorrat und Konkurrenz\n– Mit dem Speicherorgan können Frühblüher sehr schnell austreiben, blühen und fruchten [[bgbm 6]]\n– Gleichzeitiges Blühen aller Arten hieße starke Konkurrenz um Licht, Nährstoffe, Wasser und Bestäuber [[bgbm 7]]\n– Einjährige Pflanzen sind keine Frühblüher: Sämlinge sind gegen das Wetter im frühen Frühjahr zu empfindlich und brauchen zu lange bis zur Blüte [[bgbm 7]]\n– Wann ein Frühblüher blüht, richtet sich nach Witterung, Temperatur und Sonneneinstrahlung; nach milden Wintern kommen die ersten schon im Januar [[bgbm 1]]",
+  "sachanalyse": "Drei Orte mit kurzer Wachstumszeit\n– Im Laubwald gelangt im frühen Frühjahr noch sehr viel Sonnenlicht auf den Boden, weil Bäume und Sträucher viel länger brauchen, um ihr Laub zu entfalten [[nbfrueh]]\n– Haben die Bäume ihr volles Laubdach entfaltet, ist es für die meisten Frühblüher zu dunkel zum Wachsen [[bgbm 6]]\n– In den Steppen Zentralasiens ist nach dem langen Winter nur kurz genug Feuchtigkeit da, der trockene Sommer lässt alles verdorren [[bgbm 6]]\n– Von dort stammen die meisten Tulpenarten [[bgbm 6]]\n– Schneeglöckchen und Krokus kommen aus den Bergen, wo es nur kurze Zeit ohne Frost ist [[bgbm 6]]\nVorrat und Konkurrenz\n– Mit dem Speicherorgan können Frühblüher sehr schnell austreiben, blühen und fruchten [[bgbm 6]]\n– Gleichzeitiges Blühen aller Arten hieße starke Konkurrenz um Licht, Nährstoffe, Wasser und Bestäuber [[bgbm 7]]\n– Unter den typischen Frühblühern gibt es keine einjährigen Pflanzen: Das Wetter im frühen Frühjahr ist für Sämlinge zu gefährlich, und sie brauchen zu lange bis zur Blüte [[bgbm 7]]\n– Wann ein Frühblüher blüht, richtet sich nach Witterung, Temperatur und Sonneneinstrahlung; nach milden Wintern kommen die ersten schon im Januar [[bgbm 1]]",
   "lernvoraussetzungen": "Die Kinder kennen Zwiebel, Knolle oder Erdspross als Vorratsorgane zumindest vom Hören, können kurze Sachtexte lesen und in der Gruppe Stichworte notieren.",
   "lv": {
    "vw": [
@@ -473,7 +473,7 @@
     "saetze": 2,
     "liste": [
      {
-      "v": "Laubwald: Buschwindröschen mit Erdspross. Nach dem kalten Winter kommt im frühen Frühjahr viel Sonne auf den Boden. Später öffnen die Bäume ihr Laub, dann ist es viel zu dunkel.",
+      "v": "Laubwald: Buschwindröschen mit Erdspross. Nach dem kalten Winter kommt im frühen Frühjahr viel Sonne auf den Boden. Später öffnen die Bäume ihr Laub, dann ist es für die meisten Frühblüher zu dunkel.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 90 h80'/><path d='M30 90 V50 M70 90 V46'/><path d='M30 50 l-14 -16 M30 58 l14 -18 M70 46 l-14 -18 M70 56 l16 -16 M30 50 V30 M70 46 V22'/><circle cx='50' cy='80' r='4'/><path d='M50 84 v6'/></svg>"
      },
@@ -647,7 +647,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum sind einjährige Pflanzen keine Frühblüher? Ein Satz.",
+     "anw": "Warum gibt es unter den typischen Frühblühern keine einjährigen Pflanzen? Ein Satz.",
      "loesung": "Sie müssen erst aus Samen wachsen und brauchen dafür zu lange.",
      "niveau": 1,
      "z": 2,

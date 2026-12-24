@@ -74,7 +74,7 @@
      "mass": "ohne bestimmte Zahlen",
      "inhalt": "",
      "op": "begründen",
-     "nach": "warum die Mittelzahl immer die Hälfte der Zielzahl ist"
+     "nach": "warum die Mittelzahl bei Start 0 immer die Hälfte der Zielzahl ist"
     },
     "th": [
      "sach"
@@ -373,7 +373,7 @@
   ],
   "material": "Je Gruppe: 9 weiße A4-Blätter als großes Gitter\nJe Basis-Paar 40 Plättchen in zwei Farben\nWäscheleine, 11 Klammern, farbige Kreide, Dokumentenkamera",
   "notizen": "Plan B\n– Ohne rotes und blaues Papier genügen die Muster auf den Karten: Streifen und Punkte.\n– Zeit knapp: Die Vorhersage zur 100 wandert in die Reflexion, Aufgabe 4 entfällt.\nErwartete Ergebnisse\n– Elf Paare, Mittelzahl 10, jede Diagonale 30. Weitere Lösungen liegen beim Wortspeicher.\nOrganisation\n– Zwölf Paare, später sechs Vierergruppen. Wer früh fertig ist, gibt zwei Felder eines Gitters vor und lässt den Nachbarn den Rest finden.",
-  "sachanalyse": "Aufbau und Auftrag\n– Im Zahlengitter steht links oben die Startzahl, nach rechts wird die obere, nach unten die linke Pluszahl addiert [[selter04 3]]\n– Gleiche Pluszahlen und die 0 sind erlaubt [[selter04 3]]\n– Ein Forscherauftrag verlangt möglichst viele Paare zur Zielzahl 20 samt Bericht über das Vorgehen [[selter04 4–5]]\nWas Kinder tun und finden\n– Manche probieren ungeordnet, andere nutzen Tauschpaare, zerlegen die Mittelzahl oder verändern die Pluszahlen gegensinnig [[selter04 4–5]]\n– Beim geordneten Aufhängen aller Gitter zur Zielzahl 20 zeigt sich: Die Mittelzahl ist stets 10 und jede Diagonale ergibt 30 [[selter04 6]]\n– Rechts oben, links unten und rechts unten stehen immer gerade Zahlen [[selter04 6]]\nBegründung und Weiterführung\n– Mit Startzahl 0 und den Pluszahlen a und b ergeben die Diagonalen 3a + 3b, die Eckzahlen 2a, 2b und 2a + 2b [[selter04 7]]\n– Weiterforschen lässt sich an anderen Zielzahlen und Startzahlen oder an größeren Gittern [[selter04 4, 8]]",
+  "sachanalyse": "Aufbau und Auftrag\n– Im Zahlengitter steht links oben die Startzahl, nach rechts wird die obere, nach unten die linke Pluszahl addiert [[selter04 3]]\n– Gleiche Pluszahlen und die 0 sind erlaubt [[selter04 3]]\n– Ein Forscherauftrag verlangt möglichst viele Paare zur Zielzahl 20 samt Bericht über das Vorgehen [[selter04 4–5]]\nWas Kinder tun und finden\n– Manche probieren ungeordnet, andere nutzen Tauschpaare, zerlegen die Mittelzahl oder verändern die Pluszahlen gegensinnig [[selter04 4–5]]\n– Beim geordneten Aufhängen aller Gitter mit Startzahl 0 und Zielzahl 20 zeigt sich: Die Mittelzahl ist stets 10 und jede Diagonale ergibt 30 [[selter04 6]]\n– Bei diesen Gittern stehen rechts oben, links unten und rechts unten immer gerade Zahlen [[selter04 6]]\nBegründung und Weiterführung\n– Mit Startzahl 0 und den Pluszahlen a und b ergeben die Diagonalen 3a + 3b, die Eckzahlen 2a, 2b und 2a + 2b [[selter04 7]]\n– Weiterforschen lässt sich an anderen Zielzahlen und Startzahlen oder an größeren Gittern [[selter04 4, 8]]",
   "lernvoraussetzungen": "Die Kinder addieren sicher im Zahlenraum bis 100, kennen gerade und ungerade Zahlen und haben schon Muster in Aufgabenfolgen beschrieben. Das Zahlengitter ist neu.",
   "lv": {
    "vw": [
@@ -433,7 +433,7 @@
   "ziele": [
    "Der Schüler kann am Zahlengitter mit Startzahl 0 möglichst vollständig und geordnet alle Pluszahlpaare zur Zielzahl 20 finden.",
    "Der Schüler kann an der geordneten Gitterwand mit den Wörtern Mittelzahl, Diagonale und Zielzahl Muster über alle Gitter beschreiben.",
-   "Der Schüler kann mit roten und blauen Tüten ohne bestimmte Zahlen begründen, warum die Mittelzahl immer die Hälfte der Zielzahl ist.",
+   "Der Schüler kann mit roten und blauen Tüten ohne bestimmte Zahlen begründen, warum die Mittelzahl bei Start 0 immer die Hälfte der Zielzahl ist.",
    "Der Schüler kann im Forscherbericht mit Begründung die Mittelzahl und eine Diagonale zur Zielzahl 100 vorhersagen."
   ],
   "vorher": [
@@ -503,7 +503,7 @@
     "id": "k4",
     "name": "Wortspeicher und Lösungen",
     "art": "text",
-    "text": "Startzahl (links oben), Pluszahl, Mittelzahl (Mitte), Zielzahl (rechts unten), Randzahlen, Diagonale\n\nBeispiel + 3 nach rechts, + 7 nach unten:\n0, 3, 6\n7, 10, 13\n14, 17, 20\n\nElf Paare (rechts, unten): 0 und 10, 1 und 9, 2 und 8, 3 und 7, 4 und 6, 5 und 5, 6 und 4, 7 und 3, 8 und 2, 9 und 1, 10 und 0.\n\nImmer gleich: Mittelzahl 10, jede Diagonale 30. Rechts oben, links unten und rechts unten stehen gerade Zahlen.\n\nTüten (r rot, b blau):\n0, r, r r\nb, r b, r r b\nb b, r b b, r r b b\nMitte r b, Ziel zweimal r b. Diagonalen: je 3 r und 3 b.\n\nZiel 100: Mittelzahl 50, Diagonale 150. Ziel 22: zwölf Paare, Mittelzahl 11."
+    "text": "Startzahl (links oben), Pluszahl, Mittelzahl (Mitte), Zielzahl (rechts unten), Randzahlen, Diagonale\n\nBeispiel + 3 nach rechts, + 7 nach unten:\n0, 3, 6\n7, 10, 13\n14, 17, 20\n\nElf Paare (rechts, unten): 0 und 10, 1 und 9, 2 und 8, 3 und 7, 4 und 6, 5 und 5, 6 und 4, 7 und 3, 8 und 2, 9 und 1, 10 und 0.\n\nImmer gleich bei Start 0 und Ziel 20: Mittelzahl 10, jede Diagonale 30. Rechts oben, links unten und rechts unten stehen gerade Zahlen.\n\nTüten (r rot, b blau):\n0, r, r r\nb, r b, r r b\nb b, r b b, r r b b\nMitte r b, Ziel zweimal r b. Diagonalen: je 3 r und 3 b.\n\nZiel 100: Mittelzahl 50, Diagonale 150. Ziel 22: zwölf Paare, Mittelzahl 11."
    }
   ],
   "reserve": {
@@ -684,7 +684,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum ist die Mitte immer die Hälfte der Zielzahl? Zeichne Tüten und erkläre.",
+     "anw": "Warum ist die Mitte bei Start 0 die halbe Zielzahl? Zeichne Tüten und erkläre.",
      "loesung": "In der Mitte liegen eine rote und eine blaue Tüte. Im Ziel liegen zwei rote und zwei blaue. Das Ziel ist also zweimal die Mitte.",
      "niveau": 0,
      "z": 6,

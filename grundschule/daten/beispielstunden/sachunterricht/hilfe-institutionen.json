@@ -353,7 +353,7 @@
   ],
   "material": "Je Kind: 1 Expertenkarte der eigenen Farbe und 1 Einsatzbogen (Blätter)\n24 Farbkarten in vier Farben, Ablaufplakat (vier Ecken, Stammgruppe)\nDorfplan Lindenbach, 5 Spielfiguren mit Namensschildern\nFür die Reserve: 6 Zettel\nTimer",
   "notizen": "Plan B\n– Zeit knapp: Die zwei Fragen unter dem Einsatzplan entfallen. In der Sicherung nur die Meldungen 3 und 6 besprechen.\n– Eine Stammgruppe hat drei Kinder: Ein Kind übernimmt zwei Zeilen mit einem Partnerkind aus der Expertengruppe.\nErwartete Ergebnisse\n– Lösungen stehen auf der Lösungskarte am Lehrertisch.\n– Meldung 3 braucht sicher zwei Helfende: retten und versorgen.\nSicherheit und Sensibles\n– Lindenbach ist erfunden. Niemand muss von eigenem Hochwasser erzählen.\n– Deutlich sagen: Kinder gehen nie selbst ins Wasser.\nOrganisation\n– Sprache: Einsatz, Organisation, ehrenamtlich und Katastrophe mit Bild an der Tafel erklären.",
-  "sachanalyse": "Zusammenwirken im Unglück\n– Bei Katastrophen wie Hochwasser helfen unter anderem Feuerwehr, THW, DRK und DLRG, sie üben regelmäßig gemeinsam und legen vorher die Aufgaben fest [[hlkat]]\n– Zu den großen Hilfsorganisationen gehören DRK, Johanniter, Malteser, Arbeiter-Samariter-Bund und DLRG [[bmihi]]\nAufgaben der Helfenden\n– Die Feuerwehr ist unter der 112 erreichbar und hilft bei Bränden, Unfällen und Überschwemmungen [[bpbfw]]\n– Sie pumpt nach Starkregen Keller aus und birgt auch Tiere [[mffw]]\n– Die Polizei sorgt für öffentliche Sicherheit und Ordnung, wehrt Gefahren ab, schützt Menschen und verfolgt Straftaten [[hlpol]]\n– Der Rettungsdienst versorgt Verletzte und Kranke [[drkrd]] [[dguveh 8]]\n– Das Technische Hilfswerk leistet technische Hilfe bei Katastrophen und sorgt zum Beispiel für sauberes Trinkwasser [[mfthw]]\n– Die DLRG ist auf das Wasser spezialisiert und leistet Wasserrettungsdienst [[dlrglb]]\nEhrenamt und Gemeinde\n– Freiwillige Feuerwehrleute haben andere Berufe und arbeiten meist ehrenamtlich, also ohne Lohn [[mffw]]\n– Die Gemeinde stellt unter anderem eine Feuerwehr und bezahlt ihre Aufgaben mit Steuern, für manche Leistungen auch mit Gebühren [[hlgem]]\n– Die 112 ruft Feuerwehr und Rettungsdienst, die 110 die Polizei [[johnot]]",
+  "sachanalyse": "Zusammenwirken im Unglück\n– Bei Katastrophen wirken freiwillige Feuerwehren, THW und Hilfsorganisationen mit, die Ehrenamtlichen werden ausgebildet und üben regelmäßig [[zimm26]]\n– Zu den großen Hilfsorganisationen gehören DRK, Johanniter, Malteser, Arbeiter-Samariter-Bund und DLRG [[bmihi]]\nAufgaben der Helfenden\n– Die Feuerwehr ist unter der 112 erreichbar und hilft bei Bränden, Unfällen und Überschwemmungen [[bpbfw]]\n– Sie bekämpft Brände und Explosionen, leistet technische Hilfe, rettet Tiere und wirkt im Katastrophenschutz mit [[zimm26]]\n– Die Polizei verfolgt Straftaten und wehrt Gefahren ab, dabei ist sie selbst an Recht und Gesetz gebunden [[bpbpoliz]]\n– Der Rettungsdienst versorgt Verletzte und Kranke [[drkrd]] [[dguveh 8]]\n– Das Technische Hilfswerk hilft, Verkehrswege zu schützen, errichtet Notunterkünfte und versorgt die Bevölkerung im Notfall mit Strom und Wasser [[zimm26]]\n– Die DLRG ist auf das Wasser spezialisiert und leistet Wasserrettungsdienst [[dlrglb]]\nEhrenamt und Gemeinde\n– Wer in der freiwilligen Feuerwehr mitmacht, tut das in der Regel ehrenamtlich, also nicht als Beruf [[zimm26]]\n– Die Gemeinde stellt unter anderem die Feuerwehr und bezahlt ihre Aufgaben mit Steuern und Zuweisungen, für manche Leistungen kommen Gebühren dazu [[poetzgem]]\n– Die 112 ruft Feuerwehr und Rettungsdienst, die 110 die Polizei [[bnetza110]]",
   "lernvoraussetzungen": "Viele Kinder kennen Feuerwehr, Polizei und Rettungswagen aus dem Alltag oder dem Fernsehen. Die Feuerwehr wird oft nur mit Löschen verbunden. Kurze Sachtexte mit Hilfe lesen und in Gruppen arbeiten ist bekannt, das Gruppenpuzzle braucht eine klare Erklärung.",
   "lv": {
    "vw": [
@@ -397,7 +397,7 @@
     {
      "t": "Die 112 und die 110 werden verwechselt.",
      "b": [
-      "johnot"
+      "bnetza110"
      ]
     },
     {
@@ -485,7 +485,7 @@
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 26h48v12H8zM14 26l8 12M28 26l8 12M42 26l8 12M14 38v16M50 38v16'/></svg>"
      },
      {
-      "v": "Das THW bringt sauberes Wasser.",
+      "v": "Das THW bringt Wasser.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8q18 24 18 32a18 16 0 0 1-36 0q0-8 18-32zM24 40l6 6 12-12'/></svg>"
      },
@@ -545,13 +545,13 @@
     "id": "k4",
     "name": "Lösungskarte Einsatzplan",
     "art": "text",
-    "text": "1  Feuerwehr: pumpt den Keller aus.\n2  Feuerwehr: holt die Katze.\n3  DLRG: rettet aus dem Wasser. Rettungsdienst: versorgt den Mann.\n     Auch die Feuerwehr hilft bei Überschwemmungen.\n4  Rettungsdienst: versorgt die Frau.\n5  Polizei: sorgt dafür, dass niemand in Gefahr fährt.\n6  THW: sorgt für sauberes Trinkwasser.\n\nAndere Antworten gelten, wenn die Gruppe sie mit ihren Karten begründet."
+    "text": "1  Feuerwehr: pumpt den Keller aus.\n2  Feuerwehr: holt die Katze.\n3  DLRG: rettet aus dem Wasser. Rettungsdienst: versorgt den Mann.\n     Auch die Feuerwehr hilft bei Überschwemmungen.\n4  Rettungsdienst: versorgt die Frau.\n5  Polizei: sorgt dafür, dass niemand in Gefahr fährt.\n6  THW: versorgt die Menschen mit Wasser.\n\nAndere Antworten gelten, wenn die Gruppe sie mit ihren Karten begründet."
    },
    {
     "id": "k5",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Lindenbach hilft zusammen\n\nFeuerwehr          pumpt und holt Tiere\nPolizei            schützt und sichert\nTHW                Technik, Trinkwasser\nRettungsdienst     versorgt Verletzte\nDLRG               rettet aus dem Wasser\n\nJeder hat seine Aufgabe. Gemeinsam geht es schneller.\n\nDu: Abstand vom Wasser, Erwachsene holen, 112 oder 110."
+    "text": "Lindenbach hilft zusammen\n\nFeuerwehr          pumpt und holt Tiere\nPolizei            wehrt Gefahren ab\nTHW                Technik, Strom, Wasser\nRettungsdienst     versorgt Verletzte\nDLRG               rettet aus dem Wasser\n\nJeder hat seine Aufgabe. Gemeinsam geht es schneller.\n\nDu: Abstand vom Wasser, Erwachsene holen, 112 oder 110."
    }
   ],
   "vorher": [
@@ -583,7 +583,7 @@
    "lernaufgabe": "„In Lindenbach kommen sechs Meldungen an. Wer kommt, was tut er, und wo braucht es zwei?“ Keine Karte beantwortet alle Meldungen, deshalb müssen die Kinder einander befragen und ihre Entscheidung begründen.",
    "methodik": "Das Gruppenpuzzle passt, weil sich das Wissen in vier gleich große Teile zerlegen lässt und der Einsatzplan alle vier braucht. Ein Vortrag über alle Organisationen wäre schneller, ließe aber jedes Kind ohne eigene Zuständigkeit. Die Pause liegt am Wechsel, die Sicherung am Dorfplan holt alle Gruppen auf ein gemeinsames Bild.",
    "diff": "Alle werden Fachleute, berichten und planen. Basis nutzt die fett gedruckten Stichwörter und vier Meldungen mit dem Kasten der Helfenden. Erweitert liest den Sternabschnitt, löst alle sechs Meldungen und begründet das Vorausplanen. Die Lehrkraft entscheidet beim Erklären ohne Karte, wer noch mit Stichwörtern üben muss.",
-   "schwierig": "Die Kinder schreiben die ganze Karte ab: nur zwei Aufgaben zulassen und nach dem wichtigsten Wort fragen. Ein Kind berichtet, die anderen schreiben nichts mit: Der Bericht wird erst beendet, wenn alle die Zeile haben. „Die Feuerwehr macht alles“: auf die Meldung zum Trinkwasser zeigen und die THW-Fachperson fragen.",
+   "schwierig": "Die Kinder schreiben die ganze Karte ab: nur zwei Aufgaben zulassen und nach dem wichtigsten Wort fragen. Ein Kind berichtet, die anderen schreiben nichts mit: Der Bericht wird erst beendet, wenn alle die Zeile haben. „Die Feuerwehr macht alles“: auf die Meldung zum Leitungswasser zeigen und die THW-Fachperson fragen.",
    "momente": "Beim Üben in der Expertengruppe: Erklärt das Kind eine Aufgabe in eigenen Worten mit einem Beispiel? Beim Einsatzplan: Fragt die Gruppe ihre Fachperson oder rät sie? Am Dorfplan: Nennt ein Kind bei Meldung 3 zwei Tätigkeiten und ihre Reihenfolge?"
   }
  },
@@ -611,7 +611,7 @@
     },
     {
      "titel": "Polizei",
-     "text": "Du rufst sie mit der **110**. Sie sorgt für **Sicherheit und Ordnung**.\nSie **wehrt Gefahren ab**, **schützt Menschen** und **verfolgt Straftaten**.\n★ Am häufigsten triffst du die Schutz- und Verkehrspolizei. Auf dem Wasser ist die Wasserschutzpolizei zuständig.",
+     "text": "Du rufst sie mit der **110**. Sie **verfolgt Straftaten** und **wehrt Gefahren ab**.\n★ Die Polizei muss sich selbst an Recht und Gesetz halten. In den Ländern gibt es die Schutzpolizei in Uniform und die Kriminalpolizei.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -622,7 +622,7 @@
     },
     {
      "titel": "Technisches Hilfswerk (THW)",
-     "text": "Das THW hilft **mit Technik** bei **Katastrophen**.\nEs kann zum Beispiel für **sauberes Trinkwasser** sorgen.\n★ Fast alle Helfenden machen ehrenamtlich mit, also ohne Lohn. In die THW-Jugend kann man ab 10 Jahren.",
+     "text": "Das THW hilft **mit Technik** bei **Katastrophen**.\nEs kann die Menschen im Notfall mit **Strom und Wasser** versorgen.\n★ Fast alle Helfenden machen ehrenamtlich mit, also ohne Lohn. Die Grundausbildung dauert etwa 100 Stunden.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -671,12 +671,12 @@
       [
        "Polizei",
        "[Gefahren abwehren]",
-       "[Menschen schützen]"
+       "[Straftaten verfolgen]"
       ],
       [
        "THW",
        "[mit Technik bei Katastrophen helfen]",
-       "[für sauberes Trinkwasser sorgen]"
+       "[mit Strom und Wasser versorgen]"
       ],
       [
        "Rettungsdienst und DLRG",
@@ -753,7 +753,7 @@
       [
        "★ 6 Das Wasser aus dem Hahn ist nicht mehr sauber.",
        "[THW]",
-       "[sorgt für sauberes Trinkwasser]"
+       "[versorgt mit Wasser]"
       ]
      ],
      "zl": 7,

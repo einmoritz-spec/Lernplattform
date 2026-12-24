@@ -288,7 +288,7 @@
      4
     ],
     "lehrer": "Zeigt das Plakat mit den Fragen beider Arten und liest zwei vor.\nFragt: „Woran seht ihr, dass es eine Frage ist?“ und „Welche hat euch mehr verraten? Warum?“\nVerwandelt mit den Kindern „Ist es aus Metall?“ in „Woraus ist es?“ und vergleicht die Antworten.\nSichert den Satz: „Ja-Nein-Fragen beginnen meist mit dem Verb, W-Fragen mit einem Fragewort.“\nÖffnet den Sack und lässt jedes Kind auf einen der drei Smileys zeigen: „Ich finde eine gute Frage.“",
-    "kinder": "Lesen die Fragen mit steigender Stimme.\nNennen: „Am Ende steht das Fragezeichen, vorn steht wo oder ist.“\nBegründen: „Bei ‚Woraus?‘ erfahre ich das Material, bei ‚Ist es aus Metall?‘ nur Ja.“\nSehen den Schneebesen, zeigen auf den Smiley.",
+    "kinder": "Lesen die Fragen vor.\nNennen: „Am Ende steht das Fragezeichen, vorn steht wo oder ist.“\nBegründen: „Bei ‚Woraus?‘ erfahre ich das Material, bei ‚Ist es aus Metall?‘ nur Ja.“\nSehen den Schneebesen, zeigen auf den Smiley.",
     "medien": [
      {
       "typ": "frei",
