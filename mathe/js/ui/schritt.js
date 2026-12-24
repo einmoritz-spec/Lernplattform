@@ -66,9 +66,11 @@ export class SchrittAnsicht {
   }
 
   // rueckblick: gespeichertes Protokoll – alle Schritte werden mit Lösung und den damaligen Eingaben gezeigt
+  // fortsetzen: Protokoll einer angefangenen Aufgabe – erledigte Schritte werden noch einmal geprüft und übernommen
   // kopie: erzeugt dieselbe Aufgabe noch einmal (gleicher Samen) – für den Lösungsweg-Überblick und „Frei lösen“
-  starte(aufgabe, { rueckblick = null, modus = 'schritte', kopie = null } = {}) {
+  starte(aufgabe, { rueckblick = null, modus = 'schritte', kopie = null, fortsetzen = null } = {}) {
     this.aufgabe = aufgabe;
+    this.weiterAb = fortsetzen;
     this.ctx = { antworten: {}, tipps: 0, aufgedeckt: 0, nr: 0 };
     this.rueckblick = rueckblick;
     this.muster = !!rueckblick;
@@ -339,11 +341,30 @@ export class SchrittAnsicht {
     };
     li._aufdecken = aufdecken;
     if (this.muster) { aufdecken(); return; }
+    if (this.weiterAb && this.uebernimm(s, li, aufdecken)) return;
     setTimeout(() => {
       li.querySelector('input')?.focus({ preventScroll: true });
       if (erster) return;   // neue Aufgabe: oben anfangen, damit die Aufgabe selbst zu sehen ist
       li.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }, 60);
+  }
+
+  // Angefangene Aufgabe: diesen Schritt aus dem gespeicherten Protokoll übernehmen; false = ab hier selbst weiterrechnen
+  uebernimm(s, li, aufdecken) {
+    const alt = this.weiterAb.schritte?.[s.id];
+    if (!alt) { this.weiterAb = null; return false; }
+    const p = this.ps(s);
+    p.fehl = Array.isArray(alt.fehl) ? alt.fehl.slice(0, 6) : [];
+    p.tipps = +alt.tipps || 0; p.erklaert = !!alt.erklaert;
+    this.ctx.tipps += p.tipps + (p.erklaert ? 1 : 0);
+    if (alt.aufgedeckt) { aufdecken(); return true; }
+    let r = null;
+    if (alt.eingabe != null) { try { r = pruefeLesarten(s, alt.eingabe, this.ctx); } catch { /* passt nicht mehr zur Aufgabe */ } }
+    if (!r?.ok) { this.weiterAb = null; return false; }
+    p.eingabe = alt.eingabe;
+    this.ctx.antworten[s.id] = r.wert ?? alt.eingabe;
+    this.abschliessen(li, s, '', false);
+    return true;
   }
 
   baueEingabe(s, ein, li) { return baueEingabe(s, ein, li); }

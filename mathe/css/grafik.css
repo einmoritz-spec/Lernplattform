@@ -46,7 +46,8 @@
 .g-chip:hover { border-color: var(--farbe, #2563eb); color: var(--text); }
 .g-chip.an { background: color-mix(in srgb, var(--farbe, #2563eb) 12%, #fff); border-color: var(--farbe, #2563eb); color: var(--text); }
 .g-f-erg { margin: 4px 0 0 22px; font-size: 13.5px; color: #334155; display: flex; flex-direction: column; gap: 2px; overflow-x: auto; }
-.g-f-erg:empty { display: none; }
+.g-f-erg:empty, .g-f-stueck:empty { display: none; }
+.g-f-stueck { margin: 6px 0 0 22px; font-size: 14px; color: var(--text); overflow-x: auto; overflow-y: hidden; }
 .g-f-fehler { margin: 4px 0 0 22px; font-size: 12.5px; color: #be123c; }
 .g-f-fehler:empty { display: none; }
 .g-plus { align-self: flex-start; height: 36px; font-size: 14px; }
@@ -157,7 +158,7 @@
   .liste-schalter { display: block; flex: none; height: 30px; width: 100%; background: #fff; border-top: 1px solid var(--linie); border-bottom: 1px solid var(--linie); color: var(--grau); font-size: 12px; font-weight: 600; }
   .g-f { padding: 4px 6px 6px; }
   .g-f-chips { margin-left: 0; }
-  .g-f-erg, .g-f-fehler { margin-left: 4px; }
+  .g-f-erg, .g-f-fehler, .g-f-stueck { margin-left: 4px; }
   .werkzeug-flaeche > .g-flaeche { position: relative; inset: auto; flex: 1; min-height: 0; }
   .werkzeug-flaeche > .g-flaeche > canvas { position: absolute; inset: 0; }
   /* Leiste unter der Zeichnung, damit nichts verdeckt wird */

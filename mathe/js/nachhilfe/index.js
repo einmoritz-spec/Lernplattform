@@ -98,6 +98,13 @@ async function aufgabeSeite(ansicht, s, def, { speicher, sichern, flash }) {
       const u = aufgabe.nachSchritt?.(st.id, ctx);
       if (u) { grafik.setze(u); fl.classList.remove('ohne-grafik'); requestAnimationFrame(() => window.dispatchEvent(new Event('resize'))); }
     },
+    // Angefangenes merken, damit es nach dem Neuladen weitergeht
+    onProtokoll: (p) => {
+      const offen = (speicher.nachhilfeOffen ||= {});
+      if (p.fertig) delete offen[schluessel(s, def)];
+      else offen[schluessel(s, def)] = { schritte: p.schritte };
+      sichern();
+    },
     onFertig: ({ ohneHilfe, nurMelden, nochmal }) => {
       if (nochmal) { starte(); return; }
       if (nurMelden) {
@@ -109,9 +116,9 @@ async function aufgabeSeite(ansicht, s, def, { speicher, sichern, flash }) {
       location.hash = nach ? link(nach) : '#/nachhilfe';
     },
   });
-  const starte = () => {
+  const starte = (fortsetzen = null) => {
     aufgabe = baue(def);
-    ansichtSchritte.starte(aufgabe);
+    ansichtSchritte.starte(aufgabe, { fortsetzen });
     // Abbildung aus dem Buch (als SVG nachgezeichnet) direkt in den Aufgabenkasten
     if (def.bild) $('#schritte .aufgabe').insertAdjacentHTML('beforeend', `<div class="nh-bild">${def.bild}</div>`);
     const gr = aufgabe.grafik;
@@ -126,6 +133,7 @@ async function aufgabeSeite(ansicht, s, def, { speicher, sichern, flash }) {
   };
   $('#knopfWie')?.addEventListener('click', () => ansichtSchritte.zeigeErklaerung());
   $('#knopfMuster').addEventListener('click', () => ansichtSchritte.musterloesung());
-  $('#nochmal').addEventListener('click', () => { starte(); flash?.('Neu gestartet'); });
-  starte();
+  $('#nochmal').addEventListener('click', () => { if (speicher.nachhilfeOffen) { delete speicher.nachhilfeOffen[schluessel(s, def)]; sichern(); } starte(); flash?.('Neu gestartet'); });
+  // erst Bild und Grafik aufbauen, dann die erledigten Schritte übernehmen
+  starte(speicher.nachhilfeOffen?.[schluessel(s, def)] || null);
 }

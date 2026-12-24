@@ -3,8 +3,8 @@ import { hydrateIcons, icon } from './ui/icons.js';
 import { mitFormeln, formel } from './ui/formel.js';
 import { SchrittAnsicht } from './ui/schritt.js';
 import { Grafik, FARBEN } from './ui/grafik.js';
-import { tex, einlesen } from './core/ausdruck.js';
-const einlesenSicher = (t) => einlesen(t);
+import { tex } from './core/ausdruck.js';
+import { einlesenFunktion, funktionTex } from './core/stueckweise.js';
 import { aufgabeMitSamen, neuerSamen } from './core/samen.js';
 import { KURZ } from './trainer/kurz.js';
 import { taschenrechner } from './ui/taschenrechner.js';
@@ -242,7 +242,7 @@ function werkzeugInhalt(e) {
   if (e.art === 'grafik') {
     const f = (e.zustand.funktionen || []).filter((x) => x.term?.trim()).slice(0, 3);
     const rest = (e.zustand.funktionen || []).length - f.length + (e.zustand.punkte || []).length;
-    return f.map((x) => { try { return formel(`${x.name}(x) = ${tex(einlesenSicher(x.term))}`); } catch { return `<code>${maskiert(x.name)}(x) = ${maskiert(x.term)}</code>`; } }).join('') + (rest > 0 ? `<span class="vl-mehr">+${rest}</span>` : '');
+    return f.map((x) => { try { return formel(`${x.name}(x) = ${funktionTex(einlesenFunktion(x.term))}`); } catch { return `<code>${maskiert(x.name)}(x) = ${maskiert(x.term)}</code>`; } }).join('') + (rest > 0 ? `<span class="vl-mehr">+${rest}</span>` : '');
   }
   const z = (e.zustand.zeilen || []).filter((x) => x.text?.trim());
   return `<span class="vl-zeilen">${z.slice(0, 4).map((x) => `<code>${x.text.replace(/[<>&]/g, '')}</code>`).join('')}${z.length > 4 ? `<span class="vl-mehr">+${z.length - 4}</span>` : ''}</span>`;

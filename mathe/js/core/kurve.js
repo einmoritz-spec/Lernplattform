@@ -51,6 +51,7 @@ export class Kurve {
     this.f = (x) => { try { return auswerten(this.baum, { x }); } catch { return NaN; } };
     const p = alsPolynom(this.baum);
     this.poly = brauchbar(p) ? p : null;
+    this.ganz = !!this.poly;
     this.fp = this.poly ? ((d) => (x) => d.wert(x))(this.poly.ableitung()) : derivative(this.f);
     this.fpp = this.poly ? ((d) => (x) => d.wert(x))(this.poly.ableitung().ableitung()) : secondDerivative(this.f);
   }
@@ -168,7 +169,7 @@ export class Kurve {
     if (this.poly && rund(a) && rund(b)) {
       const F = new Polynom([0, ...this.poly.k.map((c, i) => c.div(i + 1))]);
       const w = F.wertExakt(Bruch.ausDezimal(+b.toFixed(2))).sub(F.wertExakt(Bruch.ausDezimal(+a.toFixed(2))));
-      return { wert: w.wert, tex: w.ganz || w.n <= 1000 ? w.tex() : `\\approx ${dez(w.wert, 3)}`, exakt: true };
+      return { wert: w.wert, bruch: w, tex: w.ganz || w.n <= 1000 ? w.tex() : `\\approx ${dez(w.wert, 3)}`, exakt: true };
     }
     const lo = Math.min(a, b), hi = Math.max(a, b);
     if (!this.poly && hatLuecke(this.f, lo, hi)) return { wert: NaN, tex: '', exakt: false, fehlt: true };

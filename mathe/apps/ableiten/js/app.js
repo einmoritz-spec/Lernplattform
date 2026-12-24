@@ -54,6 +54,41 @@ function persist() {
   } catch { /* privater Modus */ }
 }
 
+// Eigene Zeichnung merken, damit sie Neuladen und Seitenwechsel übersteht
+const ZEICHNUNG = 'ableiten:zeichnung';
+const gemerkt = (() => { try { return JSON.parse(localStorage.getItem(ZEICHNUNG)); } catch { return null; } })();
+let zeichnungTimer = 0;
+function zeichnungSichern(sofort = false) {
+  clearTimeout(zeichnungTimer);
+  if (!sofort) { zeichnungTimer = setTimeout(() => zeichnungSichern(true), 250); return; }
+  zeichnungTimer = 0;
+  const r = (v) => +v.toFixed(3);
+  try {
+    if (!state.strokes.length && !state.zeros.length && !state.dots.length) { localStorage.removeItem(ZEICHNUNG); return; }
+    localStorage.setItem(ZEICHNUNG, JSON.stringify({
+      expr: state.expr, cam: state.cam, peeked: state.peeked, scoredExpr: state.scoredExpr,
+      strokes: state.strokes.map((s) => s.map((p) => [r(p.x), r(p.y)])),
+      zeros: state.zeros.map((z) => r(z.x)), dots: state.dots.map((d) => [r(d.x), r(d.y)]),
+    }));
+  } catch { /* privater Modus oder Speicher voll */ }
+}
+// Nur zur selben Funktion zurückholen; Unbrauchbares wird übergangen
+function zeichnungHolen(z) {
+  if (!z || z.expr !== state.expr) return;
+  const punkt = (p) => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite);
+  const liste = (l) => (Array.isArray(l) ? l : []);
+  state.strokes = liste(z.strokes).filter((s) => Array.isArray(s) && s.length && s.every(punkt)).map((s) => s.map(([x, y]) => ({ x, y })));
+  state.zeros = liste(z.zeros).filter(Number.isFinite).map((x) => ({ x }));
+  state.dots = liste(z.dots).filter(punkt).map(([x, y]) => ({ x, y }));
+  const c = z.cam;
+  if (c && [c.cx, c.cy, c.zoom].every(Number.isFinite)) state.cam = { cx: c.cx, cy: c.cy, zoom: Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, c.zoom)) };
+  state.peeked = !!z.peeked;
+  state.scoredExpr = z.scoredExpr === state.expr ? state.expr : null;
+  zeichnungSichern();
+  requestRender();
+}
+window.addEventListener('pagehide', () => { if (zeichnungTimer) zeichnungSichern(true); });
+
 const top = new Plane($('#cvTop'), state.view);
 const bottom = new Plane($('#cvBottom'), state.view);
 const ruler = new Ruler();
@@ -146,6 +181,7 @@ function setFunction(expr, { resetDrawing = true } = {}) {
     state.strokes = []; state.zeros = []; state.dots = []; state.history = [];
     closeGuide(false);
     setSolution(false);
+    zeichnungSichern();
   }
   if (changed || resetDrawing) { state.peeked = false; state.scoredExpr = null; }
   hideToast();
@@ -809,7 +845,7 @@ function syncStreak() {
 // ---------- Bedienelemente ----------
 function setSolution(on) {
   state.solution = on;
-  if (on) state.peeked = true;
+  if (on) { state.peeked = true; zeichnungSichern(); }
   syncSolutionBtn();
   requestRender();
 }
@@ -905,6 +941,7 @@ function evaluateStep() {
 }
 
 function drawingChanged() {
+  zeichnungSichern();
   if (state.guide >= 0) {
     const before = state.solved.has(state.guide);
     evaluateStep();
@@ -1206,6 +1243,7 @@ if (!(fromUrl && setFunction(fromUrl))) {
   if (!(saved.expr && setFunction(saved.expr))) setFunction(DEFAULT_EXPR);
   if (fromUrl) flash('Die Funktion im Link konnte ich nicht lesen.');
 }
+zeichnungHolen(gemerkt);
 document.fonts?.ready.then(() => { passeFnText(); requestRender(); });
 
 // ---------- Werkzeugleiste links oder rechts (ziehen oder klicken) ----------
