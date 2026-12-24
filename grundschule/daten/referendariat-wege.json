@@ -1,0 +1,167 @@
+{
+ "hinweis": "Stationen des Vorbereitungsdienstes (Lehramt Grundschule, Thüringen). q = Beleg „<id>|<PDF-Seite>|<Beschriftung>“, dok = Unterlagen aus referendariat.json, app = Werkzeuge der App. m = Monat(e) des Vorbereitungsdienstes bei 12 Monaten Dauer, je Einstellungstermin nach Monatsnummer (2, 5, 8, 11) oder für alle gleich.",
+ "phasen": [
+  {"m": [1, 1], "name": "Ankommen", "h": [[9, 13], null, null], "text": "Hospitation und angeleiteter Unterricht"},
+  {"m": [2, 3], "name": "Einsteigen", "h": [null, [4, 6], [2, 4]]},
+  {"m": [4, 6], "name": "Ausbauen", "h": [null, [3, 5], [4, 6]]},
+  {"m": [7, 12], "name": "Selbstständig bis zur Prüfung", "h": [null, [1, 3], [8, 12]]}
+ ],
+ "phasenQ": ["terminkette|1"],
+ "fristen": [
+  {"id": "stundenplan", "schritt": "stundenplan", "name": "Stundenplan ablegen", "m": [1, 1], "zu": "ausbildung", "q": "terminkette|1"},
+  {"id": "blp-anmelden", "schritt": "anmelden", "name": "Lehrproben anmelden", "m": [3, 7], "zu": "lehrprobe", "q": "terminkette|1"},
+  {"id": "blp", "schritt": "tag", "name": "Zwei benotete Lehrproben", "m": [4, 7], "zu": "lehrprobe", "q": "terminkette|1", "gross": 1},
+  {"id": "gespraech", "schritt": "gespraech", "name": "Gespräche zum Ausbildungsstand", "m": [6, 7], "zu": "ausbildung", "q": "terminkette|1"},
+  {"id": "pruefung-melden", "schritt": "melden", "name": "Prüfung melden: F 140, Terminvorschläge, Stoffplanung", "kurz": "Prüfung melden", "m": {"2": [8, 8], "5": [8, 8], "8": [8, 8], "11": [7, 7]}, "zu": "pruefung", "q": {"2": "terminkette|1", "5": "terminkette|2", "8": "terminkette|2", "11": "terminkette|2"}},
+  {"id": "plp", "schritt": "tag", "name": "Praktische Prüfung", "m": {"2": [10, 11], "5": [10, 11], "8": [9, 11], "11": [8, 12]}, "zu": "pruefung", "q": {"2": "terminkette|1", "5": "terminkette|2", "8": "terminkette|2", "11": "terminkette|2"}, "gross": 1},
+  {"id": "mp", "schritt": "tag", "name": "Mündliche Prüfung", "m": {"2": [12, 12], "5": [11, 12], "8": [11, 12], "11": [10, 12]}, "zu": "muendlich", "q": {"2": "terminkette|1", "5": "terminkette|2", "8": "terminkette|2", "11": "terminkette|2"}, "gross": 1}
+ ],
+ "stationen": [
+  {
+   "id": "bewerbung", "name": "Bewerbung", "satz": "Vom Online-Antrag bis zum ersten Tag",
+   "schritte": [
+    {"id": "termin", "titel": "Einstellungstermin wählen", "text": "Der Vorbereitungsdienst beginnt in vier Epochen im Jahr: ab Februar, Mai, August oder November. Er dauert 18 Monate, mit Anrechnung in der Regel 12.", "q": ["ausbildungsleitfaden|6"]},
+    {"id": "online", "titel": "Online bewerben", "text": "Konto im Bewerbungsportal anlegen und die Nutzerhinweise lesen. Schulamtsbereiche in die gewünschte Reihenfolge bringen. Wünsche zu Schule oder Gegend gehören ins Bemerkungsfeld, ein eigenes Schreiben ist nicht nötig.", "q": ["infoveranstaltung-notizen|1"],
+     "links": [["Bewerbungsportal", "https://vorbereitungsdienst.tmbjs.de/"], ["Ministerium: Merkblatt und Termine", "https://bildung.thueringen.de/lehrkraefte/lehrerbildung/vorbereitungsdienst"]], "tabelle": "bewerbung"},
+    {"id": "unterlagen", "titel": "Unterlagen zusammenstellen", "text": "Zum Antrag gehören:", "liste": ["Lebenslauf, eigenhändig unterschrieben", "Geburtsurkunde, gegebenenfalls Heiratsurkunde und Geburtsurkunden der Kinder", "beglaubigte Kopien der Zeugnisse", "Nachweis der Praktika", "beim Fach Religion die kirchliche Erlaubnis", "erweitertes Führungszeugnis, sobald dazu aufgefordert wird"], "abhaken": 1, "q": ["thuerazstplvo|6|§ 4", "thuerazstplvo|7|§ 4"]},
+    {"id": "senden", "titel": "Ausdrucken, unterschreiben, abschicken", "text": "Der Antrag muss auf Papier unterschrieben sein, eine digitale Unterschrift reicht nicht. Das Zeugnis darf bis zur Nachreichfrist folgen.", "q": ["infoveranstaltung-notizen|1"]},
+    {"id": "platz", "titel": "Auf die Zulassung warten", "text": "Gibt es mehr Bewerbungen als Plätze, gehen 60 % nach Qualifikation, 30 % nach Wartezeit und 10 % an Härtefälle.", "q": ["regelung-zulassung|2", "regelung-zulassung|3"]},
+    {"id": "anrechnung", "titel": "Anrechnung klären", "zeit": "In den ersten zwei Wochen", "text": "Praktika aus dem Studium werden ohne Antrag geprüft und können um bis zu sechs Monate verkürzen. Sollen weitere berufspraktische Tätigkeiten zählen, muss der Antrag innerhalb von zwei Wochen nach Beginn gestellt sein.", "q": ["thuerazstplvo|8|§ 7"]}
+   ],
+   "wissen": [
+    {"titel": "Status", "text": "Beamtenverhältnis auf Widerruf.", "q": ["thuerazstplvo|7|§ 6"]},
+    {"titel": "Teilzeit", "text": "Möglich mit der Hälfte, zwei Dritteln oder drei Vierteln der Zeit, wenn die Voraussetzungen vorliegen. Der Antrag geht spätestens zu Beginn an das Schulamt.", "q": ["thuerazstplvo|8|§ 6"]},
+    {"titel": "Angehörige an der Schule", "text": "An der Ausbildungsschule und der Regionalstelle des Seminars dürfen keine Angehörigen arbeiten. Dazu gehört zum Start eine Erklärung.", "q": ["ausschluss-verwandtschaft|1"]},
+    {"titel": "Lücke zwischen Studium und Start", "text": "Für die Wochen dazwischen bei der Agentur für Arbeit melden.", "q": ["infoveranstaltung-notizen|1"]},
+    {"titel": "Nebentätigkeit", "text": "Bis zu einem Fünftel der Zeit, mit formlosem Antrag beim Studienseminar.", "q": ["infoveranstaltung-notizen|2"]},
+    {"titel": "Seminar und Schulamt", "text": "Die Dienstaufsicht hat das Schulamt, Dienstvorgesetzte ist die Schulleitung. Die Fachaufsicht über Ausbildung und Prüfung liegt bei der Seminarleitung.", "q": ["ausbildungsleitfaden|6"]}
+   ],
+   "dok": ["infoveranstaltung-notizen", "regelung-zulassung", "stammdatenblatt", "ausschluss-verwandtschaft", "belehrung-mitwirkungspflicht", "schulamt-mittelthueringen", "thuerazstplvo", "thuerlbg"]
+  },
+  {
+   "id": "ausbildung", "name": "Ausbildung", "satz": "Schule, Seminar, Portfolio und was regelmäßig fällig ist",
+   "schritte": [
+    {"id": "abstimmen", "zeit": "Zum Start", "titel": "Mit der Schule abstimmen", "text": "Die Schulleitung benennt eine verantwortliche Person für die Ausbildung und für jedes Fach eine fachbegleitende Lehrkraft.", "q": ["thuerazstplvo|14|§ 13"], "dok": ["handeln-paragraf-13"]},
+    {"id": "stundenplan", "m": [1, 1], "zeit": "Bis Ende des 1. Monats", "titel": "Stundenplan ablegen", "text": "Im Raum der Schulcloud hinterlegen, bei jeder Änderung neu.", "q": ["terminkette|1"]},
+    {"id": "doku", "zeit": "Bis zum 3. jedes Monats", "titel": "Schulische Ausbildung dokumentieren", "text": "Nachweis des Vormonats im Raum ablegen und per E-Mail an die Schulleitung schicken.", "q": ["terminkette|1"], "dok": ["ausbildungsdoku-schulisch"], "immer": 1},
+    {"id": "portfolio", "zeit": "Von Anfang an", "titel": "Portfolio führen", "text": "Mit der Ist-Stand-Analyse beginnen und daraus eigene Ziele ableiten. Ein gutes Ziel ist:", "liste": ["positiv formuliert und attraktiv", "durch eigenes Handeln erreichbar", "überschaubar und auf eine Situation bezogen", "durch Beobachtung überprüfbar", "mit einem Zeitpunkt versehen"], "q": ["portfolio-kriterien-ziele|1", "thuerazstplvo|4|§ 2"], "dok": ["portfolio-ist-stand", "portfolio-kriterien-ziele"]},
+    {"id": "lernzirkel", "zeit": "Regelmäßig", "titel": "Im Lernzirkel arbeiten", "text": "Ein Treffen läuft in sechs Schritten:", "liste": ["ankommen und Anliegen sammeln", "gemeinsam auf Praxis schauen: Hospitation und Nachbesprechung", "beraten und reflektieren: Fallberatung und Peer-Feedback", "an der eigenen Entwicklungsaufgabe arbeiten", "Erkenntnisse festhalten", "das nächste Treffen vorbereiten"], "nummern": 1, "q": ["lernzirkel-ablauf|1", "lernzirkel-ablauf|2"], "dok": ["lernzirkel-ablauf", "lernzirkel-entwicklungsaufgaben", "lernzirkel-entwicklungsaufgaben-schritte", "lernzirkel-peer-feedback", "lernzirkel-peer-feedback-schritte", "fallberatung-handout", "fallberatung-protokoll"], "immer": 1},
+    {"id": "gespraech", "m": [6, 7], "zeit": "6. bis 7. Monat", "titel": "Gespräch zum Ausbildungsstand vorbereiten", "text": "Vorher schriftlich in Stichpunkten über diese Punkte nachdenken. Das Gespräch berät, es wird nicht benotet.", "liste": ["Voraussetzungen: Studium, Schule, Seminar", "Unterrichten: planen, durchführen, reflektieren", "Erziehen", "Beurteilen", "Innovieren", "Auftreten in Schule und Seminar", "Mitarbeit in den Seminaren", "Schwerpunkte für die restliche Zeit"], "nummern": 1, "q": ["ausbildungsstand-stichpunkte|1", "ausbildungsstand-stichpunkte|2", "thuerazstplvo|16|§ 15"], "dok": ["ausbildungsstand-stichpunkte", "ausbildungsstand-tabelle", "ausbildungsstand-niederschrift"]},
+    {"id": "abgabe", "zeit": "Zum Schluss", "titel": "Individuelle Dokumentation abgeben", "text": "Während der Ausbildung laufend ausfüllen, am Ende ausdrucken, unterschreiben und abgeben.", "q": ["ausbildungsdoku-individuell|2"], "dok": ["ausbildungsdoku-individuell"]}
+   ],
+   "wissen": [
+    {"titel": "Wie viele Stunden?", "text": "Bis zu 15 Wochenstunden Ausbildungsunterricht. Davon im Durchschnitt bis zu 8 selbstständig, zeitweise bis zu 12.", "q": ["thuerazstplvo|14|§ 13"]},
+    {"titel": "Wie viele Klassen?", "text": "Empfohlen sind höchstens drei Ausbildungsklassen.", "q": ["ausbildungsleitfaden|8"]},
+    {"titel": "Krank", "text": "Sofort in der Schule und im Seminar melden. Das Original der Krankschreibung bekommt die Schule, das Seminar eine Kopie.", "q": ["ausbildungsleitfaden|21"]},
+    {"titel": "Urlaub", "text": "Grundsätzlich nur in der unterrichtsfreien Zeit.", "q": ["ausbildungsleitfaden|21"]},
+    {"titel": "Vertretung", "text": "Bis zu 3 Stunden im Monat, möglichst in den eigenen Klassen. Mehr nur, wenn die Seminarleitung zustimmt.", "q": ["ausbildungsleitfaden|21"]},
+    {"titel": "Hofaufsicht", "text": "Empfohlen sind höchstens zwei.", "q": ["ausbildungsleitfaden|21"]},
+    {"titel": "Wandertag und Klassenfahrt", "text": "Außerhalb des Schulgeländes nur als zweite Aufsichtsperson.", "q": ["ausbildungsleitfaden|21", "thuerazstplvo|14|§ 13"]},
+    {"titel": "Seminar geht vor", "text": "Ausbildungsveranstaltungen gehen jeder anderen Tätigkeit vor.", "q": ["ausbildungsdoku-individuell|2"]},
+    {"titel": "Fotos und Videos", "text": "Aufnahmen von Seminarteilnehmenden brauchen eine Einwilligung.", "q": ["einwilligung-foto-ton-video|1"]}
+   ],
+   "dok": ["ausbildungsleitfaden", "terminkette", "ausbildungsplan-kalender", "freistellung-seminar", "einwilligung-foto-ton-video", "lehrerdienstordnung", "thueringer-urlaubsverordnung", "thueringer-schulordnung"]
+  },
+  {
+   "id": "besuch", "name": "Unterrichtsbesuch", "satz": "Planen, zeigen, reflektieren, besprechen",
+   "schritte": [
+    {"id": "kurzplan", "zeit": "Vorher", "titel": "Kurze Planung schreiben", "text": "Für einen Besuch genügen die Minimalanforderungen:", "liste": ["Deckblatt", "Lernziele mit Lernbereich, Hauptziel und Teilzielen", "Verlaufstabelle", "Anhang nach Bedarf", "Angabe, ob und wie KI genutzt wurde"], "abhaken": 1, "mehrfach": 1, "q": ["planungsunterlagen-minimalanforderungen|1"], "dok": ["planungsunterlagen-minimalanforderungen", "hospitation-deckblatt", "hospitation-deckblatt-word"], "app": [["Stunde planen", "#/gestalten/planung"], ["Beispielstunden ansehen", "#/gestalten/planung/beispiele"]]},
+    {"id": "ziele", "zeit": "Vorher", "titel": "Teilziele überprüfbar formulieren", "text": "Muster: „Der Schüler kann …“ mit Verhalten (Verb), Inhalt (was?), Bedingung (womit?) und Qualität (wie?). Nicht immer braucht es alle vier. Eine Sachkompetenz muss dabei sein.", "q": ["ma-hinweise-unterrichtsplanung|4", "ma-hinweise-unterrichtsplanung|5"], "dok": ["operatoren-zielformulierung", "hsk-teilzielformulierungen", "hsk-zielformulierungen-beispiele"], "app": [["Lehrplan öffnen", "#/lehrplan"]]},
+    {"id": "niederschrift", "zeit": "Vorher", "titel": "Niederschrift vorausfüllen", "text": "Das Formular bringt die auszubildende Person zum Besuch schon vorausgefüllt mit.", "q": ["unterrichtsbesuch-niederschrift|1"], "dok": ["unterrichtsbesuch-niederschrift"]},
+    {"id": "reflexion", "zeit": "Direkt danach", "titel": "Stunde reflektieren", "text": "10 bis 15 Minuten, in dieser Reihenfolge:", "liste": ["Gesamteindruck in zwei bis drei Sätzen", "Lernziele und wie weit sie erreicht wurden", "Beobachtungen, Ursachen, Alternativen", "Abweichungen von der Planung", "Fazit in zwei bis drei Sätzen"], "nummern": 1, "q": ["reflexion-auswertung|1"], "dok": ["reflexion-auswertung", "reflexionsschwerpunkte"]},
+    {"id": "besprechung", "zeit": "Danach", "titel": "Besprechen und Ziele festhalten", "text": "Grundlage sind zwei bis drei vorher abgesprochene Schwerpunkte. Die Ziele für die Weiterarbeit kommen in den Beobachtungsbogen, der nächste Besuch knüpft daran an.", "q": ["ausbildungsleitfaden|12"], "dok": ["nachbesprechung"]}
+   ],
+   "wissen": [
+    {"titel": "Mathematik", "text": "In der Stunde in der Regel zwei allgemeine mathematische Kompetenzen in den Mittelpunkt stellen und angeben.", "q": ["ma-hinweise-unterrichtsplanung|2"]},
+    {"titel": "Deutsch", "text": "Integrativ planen: Zwei Lernbereiche verbinden, einer steht im Mittelpunkt, der andere unterstützt ihn.", "q": ["ma-hinweise-unterrichtsplanung|1"]},
+    {"titel": "Abschluss der Stunde", "text": "Jede Stunde endet mit Ergebnissicherung, Rückmeldung und Ausblick. Für eine Reflexion mit den Kindern etwa 8 Minuten einplanen und die Impulsfragen vorher ausformulieren.", "q": ["ma-hinweise-unterrichtsplanung|8"]},
+    {"titel": "Einstieg", "text": "Begrüßungsritual, Ablauf und Stundenziel sind noch kein Einstieg. Der Einstieg aktiviert Vorwissen und macht neugierig.", "q": ["ma-hinweise-unterrichtsplanung|7"]}
+   ],
+   "dok": ["ma-hinweise-unterrichtsplanung", "de-hinweise-unterrichtsplanung", "de-startseminar", "hsk-planung-von-unterricht", "hsk-medien", "meyer-indikatoren", "tabelle-offene-unterrichtsformen", "ma-hospitationsauftrag"]
+  },
+  {
+   "id": "lehrprobe", "name": "Lehrprobe", "satz": "Zwei benotete Lehrproben in der ersten Hälfte",
+   "termine": ["blp"], "werkzeuge": ["ablauf", "bild"],
+   "schritte": [
+    {"id": "faecher", "titel": "Zwei Fächer wählen", "text": "Die Lehrproben finden in zwei der drei Ausbildungsfächer nach eigener Wahl statt. Im dritten Fach ist dann die praktische Prüfung Pflicht.", "q": ["thuerazstplvo|15|§ 14"]},
+    {"id": "thema", "titel": "Termin und Thema absprechen", "text": "Den Termin mit der Schulleitung abstimmen. Das Thema wird im Einvernehmen mit der Fachleitung ausgewählt.", "q": ["ausbildungsleitfaden|18", "thuerazstplvo|15|§ 14"]},
+    {"id": "anmelden", "vor": ["blp", "tage", 14], "zeit": "Spätestens 2 Wochen vorher", "titel": "Lehrprobe anmelden", "text": "Formblatt im Raum der Schulcloud ablegen.", "q": ["blp-anmeldung|1"], "dok": ["blp-anmeldung"]},
+    {"id": "entwurf", "titel": "Entwurf schreiben", "text": "8 bis 12 Seiten ohne Anlagen. Alle elf Teile mit Leitfragen stehen unter „Entwurf“.", "q": ["entwurf-anforderungen|1"], "dok": ["blp-deckblatt"], "app": [["Zum Entwurf", "#/referendariat/entwurf"]]},
+    {"id": "abgeben", "vor": ["blp", "werktage", 1], "zeit": "Letzter Werktag vorher, bis 12 Uhr", "titel": "Entwurf abgeben", "text": "Im Schulsekretariat, Eingang mit Stempel und Unterschrift bestätigen lassen. Zusätzlich digital an alle, die an der Lehrprobe teilnehmen.", "q": ["ausbildungsleitfaden|18"]},
+    {"id": "raum", "titel": "Den Tag vorbereiten", "text": "Einen Beratungsraum organisieren. Nach dem Unterricht bleiben 20 Minuten je Fach, um die Reflexion vorzubereiten.", "q": ["ausbildungsleitfaden|18"], "dok": ["blp-zeitplan", "reflexionsschwerpunkte"]},
+    {"id": "tag", "tag": "blp", "zeit": "Am Tag", "titel": "Halten, reflektieren, besprechen", "text": "Für jedes Fach gibt es eine eigene Note. Von der Niederschrift über Besprechung und Note gibt es eine Kopie.", "q": ["thuerazstplvo|16|§ 14"]}
+   ],
+   "wissen": [
+    {"titel": "Wer dabei ist", "text": "Seminarleitung oder Vertretung, die Fachleitung, die Schulleitung oder die für Ausbildung verantwortliche Person und die fachbegleitende Lehrkraft.", "q": ["ausbildungsleitfaden|18"]},
+    {"titel": "Krank am Termin", "text": "Unverzüglich nachweisen, mit ärztlichem Zeugnis. Die Lehrprobe wird dann nachgeholt.", "q": ["thuerazstplvo|15|§ 14"]},
+    {"titel": "Was zählt", "text": "Die Lehrproben gehen nicht einzeln in die Gesamtnote ein. Dort zählt die Vornote, die aus den Beurteilungen entsteht.", "q": ["thuerazstplvo|16|§ 15", "thuerazstplvo|22|§ 27"]}
+   ],
+   "dok": ["entwurf-anforderungen", "blp-deckblatt", "blp-anmeldung", "blp-zeitplan", "leistungsbilder-praktisch", "leistungsbilder-hinweise", "unterrichtsbesuch-niederschrift", "reflexionsschwerpunkte"]
+  },
+  {
+   "id": "pruefung", "name": "Praktische Prüfung", "satz": "Zwei Prüfungslehrproben und die Gesamtnote",
+   "termine": ["plp1", "plp2"], "werkzeuge": ["bild", "note"],
+   "schritte": [
+    {"id": "faecher", "titel": "Prüfungsfächer festlegen", "text": "Eine Prüfungslehrprobe liegt in dem Fach, in dem es keine Lehrprobe gab. Die zweite in einem der anderen beiden Fächer nach eigener Wahl.", "q": ["thuerazstplvo|20|§ 24"]},
+    {"id": "melden", "frist": "pruefung-melden", "titel": "Prüfung melden", "text": "In einem Monat sind drei Dinge fällig:", "liste": ["Formular F 140 zur Gliederung der Prüfung, im Original", "Terminvorschläge mit Unterschrift der Schulleitung, per E-Mail", "Stoff- und Kompetenzplanung für die Prüfungsklassen, im Raum der Schulcloud"], "abhaken": 1, "q": ["terminkette|1", "terminkette|2"], "dok": ["pruefung-terminvorschlaege"], "links": [["Formulare des Landesprüfungsamts", "https://bildung.thueringen.de/lehrkraefte/lehrerbildung/landespruefungsamt"]], "app": [["Jahresplan öffnen", "#/gestalten/jahr"]]},
+    {"id": "thema", "vorThema": 1, "zeit": "10 oder 5 Werktage vorher", "titel": "Thema erhalten und bestätigen", "text": "Liegen beide Prüfungslehrproben an einem Tag, kommt das Thema am zehnten Werktag vorher. An zwei Tagen kommt es jeweils am fünften. Den Erhalt per E-Mail bestätigen.", "q": ["thuerazstplvo|20|§ 24", "terminkette|1"]},
+    {"id": "entwurf", "titel": "Entwurf schreiben", "text": "Gleiche Vorgaben wie bei der Lehrprobe, dazu das Deckblatt F 225.", "q": ["entwurf-anforderungen|1"], "dok": ["pruefung-deckblatt"], "app": [["Zum Entwurf", "#/referendariat/entwurf"]]},
+    {"id": "frei", "titel": "Freistellung beantragen", "text": "Auf Antrag stellt die Schulleitung am letzten Unterrichtstag vor der Prüfung frei.", "q": ["thuerazstplvo|20|§ 24"]},
+    {"id": "abgeben", "vor": ["plp", "werktage", 1], "zeit": "Letzter Werktag vorher, bis 12 Uhr", "titel": "Entwurf abgeben", "text": "Ein Exemplar für jedes Mitglied des Ausschusses, zusätzlich digital. Kommt der Entwurf zu spät, muss die Prüfungslehrprobe wiederholt werden.", "q": ["ausbildungsleitfaden|19", "thuerazstplvo|20|§ 24"]},
+    {"id": "tag", "tag": "plp1", "zeit": "Am Tag", "titel": "Unterrichten und reflektieren", "text": "Nach dem Unterricht gibt es 20 Minuten je Stunde zur Vorbereitung der Reflexion. Danach folgen Anhörung, Beratung und Note mit Begründung. Der Sitzplan mit Vornamen liegt für die Kommission bereit.", "q": ["ausbildungsleitfaden|19", "entwurf-anforderungen|4"], "dok": ["reflexionsschwerpunkte"]}
+   ],
+   "wissen": [
+    {"titel": "Aufteilung der Prüfungstage", "text": "Entweder beide Prüfungslehrproben an einem Tag und die mündliche Prüfung am anderen. Oder an jedem der zwei Tage eine Prüfungslehrprobe und eine mündliche Teilprüfung.", "q": ["thuerazstplvo|19|§ 23"]},
+    {"titel": "Vornote", "text": "Sie zählt zur Hälfte und wird spätestens 14 Tage vor der letzten Prüfung eröffnet und besprochen.", "q": ["thuerazstplvo|16|§ 15", "ausbildungsleitfaden|14"]},
+    {"titel": "Nachteilsausgleich", "text": "Bei einer Behinderung wird er für praktische und mündliche Prüfung gewährt.", "q": ["thuerazstplvo|19|§ 23"]},
+    {"titel": "Krank", "text": "Bei Krankheit am Prüfungstag verlangt das Landesprüfungsamt ein amtsärztliches Zeugnis.", "q": ["hinweise-zweite-staatspruefung|12", "thuerazstplvo|24|§ 29"]},
+    {"titel": "Nicht bestanden", "text": "Die Prüfung kann einmal wiederholt werden.", "q": ["thuerazstplvo|25|§ 33"]}
+   ],
+   "dok": ["hinweise-zweite-staatspruefung", "pruefung-deckblatt", "pruefung-terminvorschlaege", "entwurf-anforderungen", "leistungsbilder-praktisch", "leistungsbilder-hinweise", "de-praktische-pruefung-beispiel", "ausbildung-zweite-staatspruefung"]
+  },
+  {
+   "id": "muendlich", "name": "Mündliche Prüfung", "satz": "Zwei Teilprüfungen zu je 30 Minuten",
+   "termine": ["mp"], "werkzeuge": ["fragen", "bild"], "bild": "muendlich",
+   "schritte": [
+    {"id": "faecher", "titel": "Fächer klären", "text": "Zwei Teilprüfungen in zwei der drei Fächer. Eine davon in dem Fach, das nicht praktisch geprüft wurde.", "q": ["thuerazstplvo|21|§ 25"]},
+    {"id": "feld", "vor": ["mp", "werktage", 5], "zeit": "Spätestens 5 Werktage vorher", "titel": "Handlungsfeld melden", "text": "Formular F 240 abgeben.", "q": ["terminkette|1"], "links": [["Formulare des Landesprüfungsamts", "https://bildung.thueringen.de/lehrkraefte/lehrerbildung/landespruefungsamt"]]},
+    {"id": "praesentation", "titel": "Präsentation vorbereiten", "text": "Eine komplexe Situation aus dem Schulalltag theoriegeleitet analysieren, auf das Fach beziehen und an der eigenen Praxis reflektieren. Danach kann sich ein Gespräch anschließen.", "q": ["hinweise-zweite-staatspruefung|10"]},
+    {"id": "material", "titel": "Eigenes Material auswählen", "text": "Selbst erstellte Schülermaterialien und gelungene Beispiele aus dem Portfolio dürfen zur Veranschaulichung mit. Rechtsgrundlagen können als Hilfsmittel zugelassen werden.", "q": ["hinweise-zweite-staatspruefung|10"]},
+    {"id": "tag", "tag": "mp", "zeit": "Am Tag", "titel": "Prüfung ablegen", "text": "Jede Teilprüfung dauert 30 Minuten. Die Note wird im Anschluss mit Begründung bekannt gegeben.", "q": ["thuerazstplvo|21|§ 25"]},
+    {"id": "zeugnis", "zeit": "Letzter Tag", "titel": "Zeugnis abholen", "text": "Die Übergabe oder Abholung ist ab dem letzten Tag des Vorbereitungsdienstes möglich.", "q": ["terminkette|1"]}
+   ],
+   "wissen": [
+    {"titel": "Was überzeugt", "text": "Begründete Schwerpunkte, Bezüge zu Recht, Lehrplan und Fachliteratur, ein Wechsel der Perspektive und tragfähige Folgerungen für die Praxis.", "q": ["hinweise-zweite-staatspruefung|11"]},
+    {"titel": "Akten einsehen", "text": "Innerhalb eines Jahres nach der Prüfung ist Einsicht in die Prüfungsakten möglich.", "q": ["thuerazstplvo|25|§ 34"]}
+   ],
+   "dok": ["hinweise-zweite-staatspruefung", "leistungsbilder-muendlich", "thueringer-schulgesetz", "thueringer-schulordnung", "lehrerdienstordnung", "schwerpunkte-allgemein"]
+  }
+ ],
+ "bewerbung": {
+  "titel": "Fristen 2026 als Anhaltspunkt", "kopf": ["Einstellung", "Bewerbung bis", "Nachreichen bis"],
+  "zeilen": [["Mai 2026", "5. Januar 2026", "13. März 2026"], ["August 2026", "31. März 2026", "21. Mai 2026"], ["November 2026", "30. Juni 2026", "16. September 2026"]],
+  "fuss": "Folien der Infoveranstaltung vom 28.01.2026. Die Termine für andere Jahre stehen beim Ministerium.",
+  "url": "https://www.uni-erfurt.de/fileadmin/einrichtung/erfurt-school-of-education/ELsA/Veranstaltungen/Infos_VD_Uni_Erfurt_28.01.2026.pdf"
+ },
+ "ablauf": {"q": ["blp-zeitplan|1", "blp-zeitplan|2"], "zeilen": [
+  ["Lehrprobe Fach 1", 45], ["Lehrprobe Fach 2", 45], ["Pause", 5, "p"], ["Reflexion Fach 1 vorbereiten", 20], ["Anhörung Fach 1", 20], ["Notenfindung Fach 1, dabei Reflexion Fach 2 vorbereiten", 20], ["Note Fach 1", 5], ["Besprechung Fach 1", 45, "max"], ["Pause", 10, "p"], ["Anhörung Fach 2", 20], ["Notenfindung Fach 2", 20, "p"], ["Note Fach 2", 5], ["Besprechung Fach 2", 45, "max"]]},
+ "entwurf": {
+  "form": [["Umfang", "8 bis 12 Seiten ohne Anlagen"], ["Schrift", "Arial, 12 pt, Blocksatz"], ["Zeilenabstand", "1,5"], ["Zitieren", "DIN 1505"], ["Druck", "beidseitig möglich"]],
+  "formQ": ["entwurf-anforderungen|1"],
+  "teile": [
+   {"id": "deckblatt", "name": "Deckblatt", "text": "Für die Lehrprobe das Deckblatt des Seminars, für die Prüfung das Formular F 225.", "dok": ["blp-deckblatt", "pruefung-deckblatt"]},
+   {"id": "gliederung", "name": "Gliederung", "text": "Inhaltsverzeichnis mit allen Teilen.", "q": ["entwurf-anforderungen|1"]},
+   {"id": "lernvoraussetzungen", "name": "Lernvoraussetzungen", "text": "Nur, was für diese Stunde wichtig ist. Namen der Kinder verschlüsseln.", "liste": ["Klasse: Größe, Zusammensetzung, Arbeitsklima, besondere Situationen", "Fachlich und methodisch: Was kann die Mehrheit, wer weicht nach oben oder unten ab?", "Getrennt nach Sach-, Methoden-, Selbst- und Sozialkompetenz", "Raum und Material, falls für die Stunde wichtig"], "q": ["entwurf-anforderungen|1", "entwurf-anforderungen|2"], "dok": ["ma-lernvoraussetzungen-beispiel", "foerderschwerpunkte-fachbegriffe"]},
+   {"id": "sachanalyse", "name": "Sachanalyse", "text": "Das Thema fachlich klären, unabhängig von Klasse, Lehrbuch und Stunde. Fachliteratur genau angeben.", "q": ["entwurf-anforderungen|2"], "app": [["Sachwissen zum Thema suchen", "suche"]]},
+   {"id": "reduktion", "name": "Didaktische Reduktion", "text": "Begründen, was davon in die Stunde kommt. Dazu gehört die Einordnung in die Unterrichtseinheit.", "liste": ["Bezug zu Lehrplan, Bildungsplan, Bildungsstandards, in Heimat- und Sachkunde auch Perspektivrahmen", "Exemplarisch: Welches Prinzip lässt sich daran erkennen?", "Gegenwart: Was bedeutet das Thema heute für die Kinder?", "Zukunft: Wofür brauchen sie es später?", "Struktur: Was ging voraus, was folgt?", "Zugang: Wie wird der Inhalt anschaulich und interessant?"], "q": ["entwurf-anforderungen|2", "entwurf-anforderungen|3", "ma-hinweise-unterrichtsplanung|3"], "app": [["Lehrplan öffnen", "#/lehrplan"], ["Einheit planen", "#/gestalten/planung"]]},
+   {"id": "methodik", "name": "Methodische Entscheidungen", "text": "Das Vorgehen begründen, nicht den Ablauf nacherzählen. Alles bezieht sich auf die Analysen davor.", "liste": ["Wie berücksichtige ich Voraussetzungen, Lerntempo und Interessen?", "Welche Rolle habe ich?", "Welches Helfersystem gibt es?", "Wie setze ich eine individuelle Bezugsnorm um?", "Wie lernen die Kinder zu reflektieren?", "Welcher Lernzuwachs ist zu erwarten?", "Welche Schwierigkeiten können auftreten, welche Alternativen gibt es?"], "q": ["entwurf-anforderungen|3"], "dok": ["hsk-methoden"]},
+   {"id": "ziele", "name": "Ziele", "text": "Hauptziel und Teilziele kompetenzorientiert formulieren. Die Teilziele genauer fassen als das Hauptziel und Differenzierung berücksichtigen.", "q": ["entwurf-anforderungen|3"], "dok": ["operatoren-zielformulierung", "hsk-teilzielformulierungen"]},
+   {"id": "verlauf", "name": "Verlaufsplan", "text": "Tabelle mit Zeit, Artikulation, Tätigkeit von Lehrkraft und Kindern, Medien und Bemerkungen. Bei Bedarf eine didaktische Reserve einplanen.", "q": ["entwurf-anforderungen|4"], "app": [["Verlauf in der Stundenplanung anlegen", "#/gestalten/planung"], ["Beispielstunden ansehen", "#/gestalten/planung/beispiele"]]},
+   {"id": "literatur", "name": "Literatur", "text": "Alle Quellen nach DIN 1505. Wurde KI verwendet, den Prompt angeben und übernommenen Text als Zitat kennzeichnen.", "q": ["entwurf-anforderungen|4"]},
+   {"id": "erklaerung", "name": "Eigenständigkeitserklärung", "text": "Mit Datum, Ort und Unterschrift.", "zitat": "Ich versichere, dass ich den Unterrichtsentwurf ohne fremde Hilfe verfasst und mich anderer als der von mir angegebenen Hilfsmittel nicht bedient habe. Diese Versicherung gilt auch für Zeichnungen, Skizzen und bildliche Darstellungen.", "q": ["entwurf-anforderungen|4"]},
+   {"id": "anlagen", "name": "Anlagen", "text": "Alles, was in der Stunde verwendet wird:", "liste": ["Arbeitsaufträge, Arbeitsblätter und Materialien mit Quelle, auch bei eigenen", "Kopien der benutzten Buch- und Arbeitsheftseiten", "Regeln, Rituale, Symbole", "Tafelbilder", "Sitzplan ohne Namen", "falls nötig Aufgaben für Lernbegleitung oder Teampartner"], "q": ["entwurf-anforderungen|4"], "dok": ["tabelle-offene-unterrichtsformen"], "app": [["Arbeitsblatt erstellen", "#/arbeitsblatt"]]}
+  ],
+  "beispiele": ["de-praktische-pruefung-beispiel", "ma-lernvoraussetzungen-beispiel", "hsk-checkliste-planung", "entwurf-anforderungen"]
+ },
+ "note": {"q": ["thuerazstplvo|22|§ 26", "thuerazstplvo|22|§ 27", "thuerazstplvo|23"]}
+}

@@ -2035,6 +2035,7 @@ function ebeneHoeher(h) {
   const p = h.replace(/^#\/?/, "").split("/");
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
+  if (p[0] === "referendariat" && p[1]) return "#/referendariat";
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[3]) return `#/gestalten/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[2]) return `#/gestalten/${p[1]}`;
@@ -2113,7 +2114,7 @@ async function routeZeigen(p) {
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
-  else if (p[0] === "referendariat") { kopf(""); const da = nochDa(); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); if (da()) await window.Referendariat.zeige(haupt(), unterleiste, p[1]); }
+  else if (p[0] === "referendariat") { kopf("referendariat"); const da = nochDa(); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); if (da()) await window.Referendariat.zeige(haupt(), unterleiste, p[1], p[2]); }
   else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2], p[3], p[4]);
   else if (p[0] === "klasse") await zeigeKlasse(p[1]);
   else if (p[0] === "vorlesen") zeigeVorlesen();
@@ -2162,7 +2163,7 @@ function binden() {
     const pdf = e.target.closest("[data-pdf]");
     if (pdf) { e.preventDefault(); const [l, f, s] = pdf.dataset.pdf.split("|"); oeffneSeite(l, f, s, pdf); }
   });
-  $("#kLehrplan").onclick = () => { const f = document.body.dataset.fach || "mathe"; location.hash = `#/lehrplan/${f}`; };
+  $("#kLehrplan").onclick = () => { const f = document.body.dataset.fach; location.hash = `#/lehrplan/${FAECHER[f] ? f : "mathe"}`; };
   $("#kMerk").onclick = () => location.hash = "#/merkliste";
   $("#kZettelListe").onclick = () => location.hash = "#/zettel";
   $("#kBlatt").onclick = () => location.hash = "#/arbeitsblatt";
