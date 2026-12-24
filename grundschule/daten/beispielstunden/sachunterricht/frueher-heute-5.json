@@ -1,0 +1,925 @@
+{
+ "thema": "sachunterricht/frueher-heute",
+ "titel": "Samstags in die Schule: Zwei Menschen erinnern sich an die DDR",
+ "kurz": "Die Kinder prüfen zwei ausgedachte Erinnerungen mit Belegkarten, unterscheiden Belegtes, Gefühltes und Offenes und urteilen mit beiden Seiten.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Erinnerungen an die DDR mit Belegen vergleichen und dabei Perspektiven unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-13",
+    "t": "verstehen, dass Geschichte aus Quellen rekonstruiert wird und Darstellungen der Vergangenheit von Perspektiven und Interessen geprägt sind,"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, was Menschen über ihre Kindheit erzählen und was Belege zeigen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Zeitstrahl",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "Gründung der DDR, Mauerbau, Grenzöffnung und heute",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vier beschrifteten Kärtchen",
+     "erw": "und ausrechnen, wie alt eine Person damals war"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Sätzen einer ausgedachten Erinnerung",
+     "mass": "mit Hilfe der Belegkarten begründet",
+     "inhalt": "passende, teils passende, gefühlte und offene Aussagen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an sechs Sätzen mit fünf Belegkarten",
+     "erw": "an sechs Sätzen mit fünf Belegkarten und der Frage, was die übrigen Karten ergänzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der zwei Erinnerungen",
+     "mass": "mit mindestens einem Grund",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum zwei Menschen dieselbe Zeit verschieden erzählen können"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Sie haben Verschiedenes erlebt, denn …“",
+     "erw": "mit zwei Gründen, auch dass sich Erinnerung mit den Jahren ändern kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Belegkarten",
+     "mass": "mit einer guten und einer schweren Seite",
+     "inhalt": "ein eigenes Urteil über eine Kindheit in der DDR",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Satzanfängen",
+     "erw": "mit einem vierten Satz darüber, was offen bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für ein Gespräch mit Zeitzeugen",
+     "mass": "offen und ohne Wertung",
+     "inhalt": "zwei Fragen nach Schönem und Schwerem",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Frageanfängen",
+     "erw": "mit je einer Nachfrage nach einem selbst erlebten Beispiel"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Stundenplan mit Samstag",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Heftet den ausgedachten Stundenplan eines Kindes von 1986 an die Tafel und wartet.\nFragt: „Was fällt euch auf?“\nSagt: „So ein Plan gehörte zu einem Land, das es heute nicht mehr gibt: die DDR. Thüringen gehörte dazu.“\nErklärt: „Manche Menschen erinnern sich gern daran, andere nicht. Heute prüfen wir, was stimmt und was man nicht wissen kann.“\nZeichnet eine Linie mit „eher gut“, „eher schwer“, „weiß ich noch nicht“. Jedes Kind klebt ohne Namen einen Punkt.\nSagt: „Alle drei Plätze sind richtig. Ihr dürft später umkleben. Zu Hause muss niemand etwas erzählen.“",
+    "kinder": "Entdecken: „Die haben am Samstag Unterricht!“, „Schulgarten hatten die auch!“\nVermuten, aus welcher Zeit der Plan kommt.\nKleben ihren Punkt, manche bei „weiß ich noch nicht“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stundenplan von 1986 (ausgedacht)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Der Samstag ist für Kinder unerwartet und lässt fragen, statt zu urteilen. Der Punkt hält die erste Vorstellung fest, ohne jemanden festzulegen."
+   },
+   {
+    "phase": "Wann war das? Der Zeitstrahl",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine Schnur mit den Karten „1949“, „1961“, „1989“, „1990“, „heute“ aus und verteilt die vier Ereigniskarten an vier Kinder.\nLässt sie zuordnen. Die anderen zeigen mit dem Daumen, ob jede Karte richtig liegt.\nFragt: „Eine Frau wurde 1978 geboren. Wie alt war sie 1986? Wie alt ist sie heute?“\nStellt zwei ausgedachte Personen vor: „Frau Seidel und Herr Brandt gibt es nicht. Ich habe sie nach belegten Angaben erfunden, damit wir üben können, ohne über echte Familien zu reden.“",
+    "kinder": "Legen die Karten: 1949 DDR gegründet, 1961 Mauer gebaut, 1989 Grenze geöffnet, 1990 Deutschland vereint, heute.\nRechnen: 1986 war sie 8. Heute ist sie fast 50.\nFragen nach: „Kennen die das wirklich?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeitstrahlkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Schnur, 5 Wäscheklammern"
+     }
+    ],
+    "kommentar": "Ohne Zeitvorstellung bleibt „früher“ ein Brei. Die Rechnung macht sichtbar, dass Menschen, die die DDR als Kind erlebt haben, heute noch leben und erzählen können."
+   },
+   {
+    "phase": "Zwei Erinnerungen lesen",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und teilt in jeder in zwei Paare.\nGibt Paar A das Blatt von Frau Seidel, Paar B das von Herrn Brandt.\nSagt: „Lest die sechs Sätze. Sprecht: Was hat die Person erlebt? Welcher Satz ist ein Gefühl? Noch nichts ankreuzen.“\nGeht herum und klärt Wörter wie Pioniere (Kinderorganisation des Staates) und Abitur (Abschluss, mit dem man studieren darf).",
+    "kinder": "Lesen abwechselnd vor und erklären sich die Sätze.\nMarkieren mit dem Finger, was sie überrascht.\nVermuten: „Das mit dem Kindergarten kann man bestimmt nachprüfen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Erinnerung von Frau Seidel (ausgedacht)"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Erinnerung von Herrn Brandt (ausgedacht)"
+     }
+    ],
+    "kommentar": "Erst lesen, dann prüfen: So verstehen die Kinder den Satz, bevor sie ihn bewerten. Zu zweit fällt das Vorlesen leichter.",
+    "auftrag": [
+     "11 Minuten",
+     "Lest die Erinnerung und sprecht darüber, was die Person erlebt hat.",
+     "Zu zweit, abwechselnd einen Satz",
+     "Wortkarten an der Tafel, Lehrkraft",
+     "Fertig, wenn beide jeden Satz erklären können.",
+     "Paar erzählt sich gegenseitig den Inhalt",
+     "Blatt „Frau Seidel“ oder „Herr Brandt“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Paar A liest Frau Seidel (kurze Sätze aus ihrem Alltag als Kind)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Paar B liest Herrn Brandt (Sätze mit mehr Politik und Meinung)."
+     }
+    ]
+   },
+   {
+    "phase": "Was lässt sich belegen? Die Belegkarten",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Recherche"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die vier Urteilskarten „passt“, „passt zum Teil“, „Gefühl oder Meinung“, „offen“ an die Tafel und macht Satz 2 vor: Samstag, Karte B, „passt“.\nSagt: „Eine Karte zeigt, was es gab. Ob es bei dieser Person genau so war, weiß nur sie.“\nVerteilt je Gruppe den Umschlag: Paar A bekommt die Karten A, B, C, E, H, Paar B die Karten D, F, G, I, J.\nFragt an den Tischen: „Sagt die Karte dasselbe wie der Satz? Oder nur ungefähr?“",
+    "kinder": "Suchen zu jedem Satz eine Karte und tragen Buchstabe und Urteil ein.\nStreiten über Satz 4: „Freiwillig stimmt, aber es gab Druck. Also nur zum Teil.“\nMerken: Zu manchen Sätzen gibt es keine Karte, manche Karten passen zu keinem Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Belegkarten A bis J"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Tabelle zu Frau Seidel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Tabelle zu Herrn Brandt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Vierfach-Entscheidung zwingt zum genauen Vergleichen. „Offen“ und „zum Teil“ verhindern, dass Kinder nur richtig oder falsch kennen.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft jeden Satz: Gibt es eine Karte, die dazu passt?",
+     "Zu zweit in der Vierergruppe",
+     "Fünf Belegkarten, Urteilskarten an der Tafel",
+     "Fertig, wenn hinter jedem Satz ein Urteil steht.",
+     "Das andere Paar prüft zwei Urteile",
+     "Tabelle auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Paar A prüft die sechs Sätze von Frau Seidel mit den Karten A, B, C, E, H."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Paar B prüft die sechs Sätze von Herrn Brandt mit den Karten D, F, G, I, J und überlegt, was die übrigen Karten noch erzählen."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Ecken: Wie sicher ist der Satz?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vier Ecken",
+     "Bewegungspause",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt die Urteilskarten in vier Ecken.\nLiest nacheinander die Sätze 4, 8, 11 und 5 vor. Die Kinder gehen in die Ecke, die sie für richtig halten.\nBittet das Paar, das den Satz bearbeitet hat: „Lest eure Karte vor.“ Wer überzeugt wurde, darf die Ecke wechseln.\nFragt am Ende: „Wie kann es sein, dass beide Recht haben, obwohl sie Verschiedenes erzählen?“ Schreibt als Hilfe an die Tafel: „Sie haben Verschiedenes erlebt, denn …“",
+    "kinder": "Gehen in eine Ecke, begründen und wechseln, wenn die Karte etwas anderes zeigt.\nErklären: „Satz 4 passt nur zum Teil, weil die Eltern oft Druck bekamen.“\nAntworten: „Jeder hat etwas anderes erlebt.“, „Sie erinnern sich an andere Sachen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Urteilskarten für die Ecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Belegkarten A bis J"
+     }
+    ],
+    "kommentar": "Bewegung nach langem Sitzen. Wer die Karte nicht selbst hatte, hört die Begründung von einem anderen Kind und entscheidet neu."
+   },
+   {
+    "phase": "Mein Urteil: beide Seiten",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Verteilt das dritte Blatt und zeigt die Satzanfänge.\nSagt: „Schreibt, was für Kinder gut sein konnte, was schwer war und was ihr nicht wissen könnt. Nennt zu jeder Seite den Buchstaben einer Karte.“\nLässt beide Paare ihre Karten in die Tischmitte legen, sodass alle zehn Karten zur Wahl stehen: „Ihr dürft auch Karten des anderen Paares nutzen. Lest sie zuerst.“\nHilft Kindern, die nur eine Seite nennen: „Such eine Karte, die etwas anderes zeigt.“",
+    "kinder": "Schreiben drei oder vier Sätze, etwa: „Gut war für viele, dass Kindergartenplätze nichts kosteten (A). Schwer war, dass man nicht überallhin reisen durfte (F).“\nSchreiben auf, was offen bleibt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Mein Urteil und meine Fragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Belegkarten A bis J"
+     }
+    ],
+    "kommentar": "Jedes Kind urteilt selbst. Die Buchstaben binden die Meinung an einen Beleg, ohne das Gefühl zu verbieten.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe dein Urteil mit einer guten und einer schweren Seite.",
+     "Jedes Kind für sich",
+     "Satzanfänge, alle zehn Belegkarten auf dem Tisch",
+     "Fertig, wenn beide Seiten mit Buchstaben dastehen.",
+     "Partnerkontrolle: Sind beide Seiten da?",
+     "Blatt „Mein Urteil“, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Sätze mit den Satzanfängen, je ein Kartenbuchstabe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier Sätze: eine gute Seite, eine schwere Seite, was offen bleibt und ein Grund, warum zwei Menschen dieselbe Zeit verschieden erzählen."
+     }
+    ]
+   },
+   {
+    "phase": "Fragen an Menschen, die dabei waren",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Fragt: „Ihr wollt jemanden fragen, der dabei war. Was fragt ihr, damit die Person nicht nur das Schöne oder nur das Schwere erzählt?“\nZeigt zwei Beispiele: „War das nicht schlimm?“ und „Was war schwer für Sie?“ Fragt: „Welche Frage lässt die Person frei erzählen?“\nSagt: „Ein Gespräch zu Hause ist freiwillig. Manche Menschen möchten nicht erzählen. Das ist in Ordnung.“",
+    "kinder": "Vergleichen die Beispielfragen: „Die erste sagt schon, was man antworten soll.“\nSchreiben zu zweit zwei offene Fragen und lesen sie sich vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Mein Urteil und meine Fragen, Aufgabe 2"
+     }
+    ],
+    "kommentar": "Die Kinder wenden an, dass Erinnerung Seiten hat: Eine gute Frage lässt beide zu. Das Produkt kann weiterverwendet werden.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibt zwei Fragen nach Schönem und nach Schwerem.",
+     "Zu zweit",
+     "Frageanfänge: Wie war es, als …? Woran erinnern Sie sich …?",
+     "Fertig, wenn beide Fragen offen sind.",
+     "Ein anderes Paar prüft: Kann man nur Ja sagen?",
+     "Blatt „Mein Urteil“, Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Fragen mit den Frageanfängen vom Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zu jeder Frage eine Nachfrage nach einem eigenen Erlebnis."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Darf mein Punkt umziehen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die Punktelinie vom Anfang: „Möchtet ihr einen neuen Punkt kleben? Ihr dürft auch bleiben.“\nFragt: „Was hat euch geholfen, genauer zu urteilen?“\nLiest die ausgedachte Aussage vor: „Damals war alles besser.“ Fragt: „Was würdet ihr zurückfragen?“\nSchließt: „Eine Erinnerung gehört dem Menschen. Belege zeigen, was es in seiner Zeit gab.“",
+    "kinder": "Kleben eventuell einen neuen Punkt und sagen einen Satz: „Ich habe jetzt ‚weiß ich noch nicht‘, weil es auf die Familie ankam.“\nSchlagen Rückfragen vor: „Was meinen Sie mit besser?“, „War es für alle so?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte in zweiter Farbe"
+     }
+    ],
+    "kommentar": "Der zweite Punkt zeigt, dass Urteile sich ändern dürfen, wenn man mehr weiß. Die Rückfrage überträgt das Gelernte auf ein echtes Gespräch."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 Umschlag mit Belegkarten A bis J\nTafel: Stundenplan, Zeitstrahlkarten, 1 Schnur, 5 Wäscheklammern, 4 Urteilskarten für die Ecken\n24 Klebepunkte in zwei Farben (48 Stück)\nBlätter: je 12-mal „Frau Seidel“ und „Herr Brandt“, 24-mal „Mein Urteil“",
+  "notizen": "Plan B\n– Zeit knapp: in den Ecken nur Satz 4 und 8. Die Fragen als Hausaufgabe.\n– Keine vier freien Ecken: Kinder heben Urteilskarten am Platz.\nErwartetes Ergebnis\n– 1 A passt, 2 B passt, 3 Gefühl, 4 C zum Teil, 5 offen, 6 E passt, 7 G passt, 8 D passt, 9 F passt, 10 offen, 11 G zum Teil, 12 Meinung.\nOrganisation\n– Niemand berichtet von der eigenen Familie, außer er möchte es. Keine Familie wird bewertet.\n– Fragt ein Kind nach Gewalt oder Haft, kurz und ehrlich antworten, nicht ausmalen.",
+  "sachanalyse": "Kindheit und Schule in der DDR\n– Jede Familie hatte Anspruch auf einen kostenlosen Krippen- und Kindergartenplatz [[bpbkrip]]\n– Nur etwa zehn Prozent eines Jahrgangs kamen auf die Erweiterte Oberschule zum Abitur, neben den Leistungen zählte die politische Haltung [[bpbkrip]]\n– Unterrichtet wurde auch am Samstag, zur Fünftagewoche gingen die Schulen erst im Umbruch von 1989/90 über [[schmbr90]]\n– Die Mitgliedschaft bei den Pionieren war formal freiwillig, meist traten ganze Klassen ein, Eltern wurden häufig unter Druck gesetzt [[bpbpio]]\n– Ab der 7. Klasse war Staatsbürgerkunde Pflicht, Ziel der Bildung war die „sozialistische Persönlichkeit“ [[bpbpio]]\nMangel, Grenzen, Freiräume\n– Viele Waren waren knapp und nur selten zu bekommen, auch Wohnraum fehlte [[bpbalt]]\n– In die Bundesrepublik durften Menschen unterhalb des Rentenalters nur einzeln, auf Antrag und bei Anlässen wie Familienfesten oder Todesfällen reisen [[bpbalt]]\n– Die Staatssicherheit überwachte die Bevölkerung, zugleich suchten Menschen Freiräume, etwa im Kleingarten [[bpbalt]]\n– Nur für die Lehrkraft: Als unangepasst geltende Jugendliche konnten in Jugendwerkhöfe kommen, mit Drill und teils brutaler psychischer Gewalt [[bpbpio]]\nErinnerung und Kinder\n– In einer sächsischen Längsschnittstudie hielten zuletzt 70 Prozent der Befragten die Schulbildung in der DDR für besser als die heutige [[bpberin]]\n– Eine positive Erinnerung heißt nicht, dass die Schulzeit damals auch so erlebt wurde [[bpberin]]\n– Unterschiedliche Aussagen in Quellen lassen sich auf Interessen, Erfahrungen und Wissen zurückführen [[prsu13 60]]\n– Kinder halten Berichte von Zeitzeugen und vertrauten Erwachsenen für verlässlich [[kuebler18 243]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Unterschied zwischen früher und heute und haben mit Jahreszahlen gerechnet. Sie lesen kurze Sachtexte und schreiben begründende Sätze. Vorwissen zur DDR ist sehr verschieden und nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Jahreszahlen der Reihe nach ordnen und Altersangaben berechnen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und mit eigenen Worten wiedergeben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine andere Meinung anhören, ohne sie abzuwerten",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer dabei war, erzählt genau, wie es war.",
+     "b": [
+      "kuebler18",
+      "243"
+     ]
+    },
+    {
+     "t": "Früher war alles schlechter oder alles besser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Paar A mit kurzen Sätzen, Satzanfänge für das Urteil, Frageanfänge für das Gespräch",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zu übrigen Karten für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Pioniere, Abitur, Stasi beim ersten Auftreten erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Elterninfo vorab und Belegkarten je Gruppe im Umschlag",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann auf dem Zeitstrahl in der richtigen Reihenfolge Gründung der DDR, Mauerbau, Grenzöffnung und heute ordnen.",
+   "Der Schüler kann an den Sätzen einer ausgedachten Erinnerung mit Hilfe der Belegkarten begründet passende, teils passende, gefühlte und offene Aussagen unterscheiden.",
+   "Der Schüler kann am Beispiel der zwei Erinnerungen mit mindestens einem Grund erklären, warum zwei Menschen dieselbe Zeit verschieden erzählen können.",
+   "Der Schüler kann mit den Belegkarten mit einer guten und einer schweren Seite ein eigenes Urteil über eine Kindheit in der DDR formulieren.",
+   "Der Schüler kann für ein Gespräch mit Zeitzeugen offen und ohne Wertung zwei Fragen nach Schönem und Schwerem formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Elterninfo: Die Klasse lernt an erfundenen Personen, wie man Erinnerungen an die DDR prüft. Niemand muss Familiengeschichten erzählen; wer möchte, darf von zu Hause berichten.",
+    "tage": 7
+   },
+   {
+    "t": "Belegkarten 6-mal drucken, schneiden und in 6 Umschläge stecken (Paar A: A, B, C, E, H; Paar B: D, F, G, I, J)",
+    "tage": 2
+   },
+   {
+    "t": "Die Wörter Pioniere, Abitur, Staatsbürgerkunde und Stasi für die Tafel vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Stundenplan groß drucken, Zeitstrahlkarten und Urteilskarten schneiden, Blätter kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Belegkarten A bis J",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A: Jede Familie hatte Anspruch auf einen kostenlosen Platz in Krippe und Kindergarten. Geöffnet war meist von 6 bis 19 Uhr.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B: Auch am Samstag war Unterricht. Die Schulwoche mit fünf Tagen kam erst um 1989 und 1990.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C: Die Pioniere waren formal freiwillig. Meist trat aber die ganze Klasse ein. Eltern wurden oft unter Druck gesetzt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D: Nur etwa 10 von 100 Jugendlichen kamen auf die Schule zum Abitur. Es zählten die Noten und die Einstellung zum Staat.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E: Viele Waren waren knapp und nur selten zu bekommen. Auch Wohnungen fehlten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F: In die Bundesrepublik (den Westen) durfte man vor der Rente nur allein, auf Antrag und zu Anlässen wie Familienfesten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "G: Die Stasi (Geheimpolizei) überwachte die Bevölkerung. Viele waren unsicher, wem sie was sagen konnten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "H: Viele Menschen suchten Freiräume, zum Beispiel im Kleingarten oder auf einem Wochenendgrundstück.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "I: Weil vieles fehlte, hatten die Menschen oft Verständnis füreinander.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "J: Die Schulen sollten die Kinder im Sinne des Staates erziehen. Ab Klasse 7 gab es das Pflichtfach Staatsbürgerkunde.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeitstrahlkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1949",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1961",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1989",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1990",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "heute",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "DDR gegründet",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mauer gebaut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Grenze geöffnet",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Deutschland vereint",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stundenplan von 1986 (ausgedacht)",
+    "art": "text",
+    "text": "Stundenplan von Katrin, Klasse 3, Jahr 1986\n(ausgedacht)\n\nMontag       Deutsch, Mathe, Sport, Heimatkunde, Musik\nDienstag     Mathe, Deutsch, Werken, Sport\nMittwoch     Deutsch, Mathe, Schulgarten, Zeichnen\nDonnerstag   Mathe, Deutsch, Musik, Heimatkunde\nFreitag      Deutsch, Mathe, Sport, Musik\nSamstag      Deutsch, Mathe, Werken (nur bis mittags)"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Kindheit in der DDR: eher gut, eher schwer?\n\neher gut        weiß ich noch nicht        eher schwer\n\nZeitstrahl:  1949     1961     1989     1990     heute\n\npasst: Die Karte sagt dasselbe.\nzum Teil: Die Karte zeigt, dass nur ein Teil stimmt.\nGefühl oder Meinung: Niemand kann es beweisen.\noffen: Keine Karte sagt etwas dazu.\n\nMerke: Eine Karte zeigt, was es gab.\nWie es bei einer Person war, weiß nur sie."
+   },
+   {
+    "id": "k5",
+    "name": "Urteilskarten für die Ecken",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "passt",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "passt zum Teil",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Gefühl oder Meinung",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "offen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Dieselbe Person, zwei Zeiten",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Liest zwei ausgedachte Sätze derselben Person vor. 1990: „Die Schule war streng, ich bin froh, dass sich etwas ändert.“ Heute: „Meine Schule damals war richtig gut.“\nSagt: „Beide Sätze sind erfunden. In einer Befragung in Sachsen urteilten viele Erwachsene später gut über ihre Schule, obwohl ihre Sätze von 1990 nicht nur gut klangen.“\nFragt: „Wie kann das sein? Ist eine Aussage gelogen?“",
+   "kinder": "Vermuten: „Man vergisst das Schlechte.“, „Später vergleicht man mit etwas anderem.“\nSagen: „Gelogen ist es nicht, die Erinnerung hat sich verändert.“",
+   "medien": [],
+   "kommentar": "Vertieft, warum Erinnerungen keine Fotos der Vergangenheit sind. Lohnt sich, wenn die Ecken schnell geklärt sind. Ohne sie ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "An zwei Erinnerungen an dieselbe Zeit lernen die Kinder etwas, das für jede Erzählung über früher gilt: Wer erzählt, wählt aus und wertet. Ob es um die DDR, die Nachkriegszeit oder den Krieg geht, hilft dieselbe Frage: Was lässt sich belegen, was ist erlebt, was bleibt offen?",
+   "gegenwart": "In vielen Familien in Thüringen leben Menschen, die in der DDR aufgewachsen sind, andere sind aus dem Westen oder aus anderen Ländern gekommen. Kinder hören Sätze wie „Früher war das so“ am Küchentisch und wissen oft nicht, was sie davon halten sollen.",
+   "zukunft": "Später werden die Teilung Deutschlands, die friedliche Revolution und die Einheit ausführlich behandelt. Dort wird gebraucht, was hier beginnt: Urteile an Belege binden und mehrere Sichtweisen aushalten.",
+   "struktur": "Drei Dinge hängen zusammen: was in der Zeit geschehen ist, was ein Mensch davon erlebt hat und wie er sich heute daran erinnert. Belege prüfen das erste, die Person selbst kennt das zweite, und das dritte kann sich mit den Jahren verändern. Darum widersprechen sich Erinnerungen, ohne dass jemand lügt.",
+   "zugang": "Der Samstag im Stundenplan ist ein kleines, greifbares Fundstück, das fragwürdig wirkt. Zwei Personen mit Namen und Geburtsjahr geben dem Land ein Gesicht, sind aber erfunden, sodass niemand über die eigene Familie urteilen muss.",
+   "bildung": "Die Kinder erfahren, dass Menschen dieselbe Zeit verschieden erlebt haben und dass ein faires Urteil beide Seiten hört. Sie erleben sich als jemanden, der eine erste Meinung haben darf und sie mit neuem Wissen ändert.",
+   "reduktion": "Ausgewählt sind Alltag und Schule: Betreuung, Samstagsunterricht, Pioniere, Abitur, Mangel, Reisen, Überwachung und Freiräume. Flucht, Mauertote, Haft, Jugendwerkhöfe und Gewalt bleiben aus den Kinderhänden heraus. Die Karten sagen „viele“ und „oft“, wo nicht alle gemeint sind, und sind darum vereinfacht, aber nicht falsch.",
+   "lernaufgabe": "„Frau Seidel und Herr Brandt erinnern sich verschieden. Prüft mit den Karten, was ihr belegen könnt, und schreibt ein Urteil, das eine gute und eine schwere Seite ernst nimmt.“ Die Aufgabe zwingt zum Vergleichen und Entscheiden, die Antwort steht auf keiner Karte fertig da.",
+   "methodik": "Lesen kommt vor dem Prüfen, damit die Kinder erst verstehen, was die Person sagt. Zwei Paare mit verschiedenen Texten haben eine echte Informationslücke, die in den Vier Ecken gefüllt wird. Belegkarten statt freier Recherche im Netz halten die Aussagen überprüfbar und altersgemäß.",
+   "diff": "Alle prüfen sechs Sätze mit fünf Karten und schreiben ein Urteil. Basis liest Frau Seidel mit kurzen Sätzen und nutzt die Satzanfänge. Erweitert liest Herrn Brandt, deutet übrige Karten und begründet, warum sich Erinnerungen unterscheiden. Entschieden wird nach der Lesephase: Wer die Sätze nicht erklären kann, wechselt zum Blatt Seidel.",
+   "schwierig": "Ein Kind sagt, seine Oma habe es ganz anders erzählt: Dank aussprechen, „Das ist ihre Erinnerung“ und fragen, was davon zu einer Karte passt. Kinder ordnen „passt“ als „wahr für diese Person“ ein: auf den Merksatz zeigen, dass die Karte nur zeigt, was es gab. Ein Kind fragt nach Gefängnis oder Mauer: kurz und ehrlich antworten, dass es schweres Unrecht gab und Menschen an der Grenze starben, und später im kleinen Kreis weiterreden.",
+   "momente": "Beim Eintragen: Unterscheidet das Kind „passt“ von „zum Teil“ und nennt den Teil, der fehlt? In den Ecken: Wechselt es die Ecke wegen eines Belegs oder wegen der Mehrheit? Beim Urteil: Stehen eine gute und eine schwere Seite da, oder kippt der Text in eine Richtung?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Frau Seidel erinnert sich",
+   "s": {
+    "titel": "Frau Seidel erinnert sich",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Ausgedacht",
+     "text": "Frau Seidel gibt es nicht. Sie wurde für diese Stunde erfunden: geboren 1978, aufgewachsen in Gera.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Prüfe jeden Satz mit den Belegkarten. Trage den Buchstaben ein (oder einen Strich) und schreibe: passt, zum Teil, Gefühl, Meinung oder offen.",
+     "loesung": "1 A passt, 2 B passt, 3 Gefühl, 4 C zum Teil, 5 offen, 6 E passt",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nr.",
+       "Das erzählt die Person",
+       "Karte",
+       "Urteil"
+      ],
+      [
+       "1",
+       "Ich ging in den Kindergarten. Meine Eltern mussten dafür nichts bezahlen.",
+       "[A]",
+       "[passt]"
+      ],
+      [
+       "2",
+       "Am Samstag hatten wir auch Schule.",
+       "[B]",
+       "[passt]"
+      ],
+      [
+       "3",
+       "Unsere Pioniernachmittage waren für mich das Schönste.",
+       "[–]",
+       "[Gefühl]"
+      ],
+      [
+       "4",
+       "Bei den Pionieren mitzumachen war immer ganz freiwillig.",
+       "[C]",
+       "[zum Teil]"
+      ],
+      [
+       "5",
+       "Unsere Sommerferien waren acht Wochen lang.",
+       "[–]",
+       "[offen]"
+      ],
+      [
+       "6",
+       "Manche Sachen gab es bei uns nur selten zu kaufen.",
+       "[E]",
+       "[passt]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 19,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "12,0,18,32",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Herr Brandt erinnert sich",
+   "s": {
+    "titel": "Herr Brandt erinnert sich",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Ausgedacht",
+     "text": "Herr Brandt gibt es nicht. Er wurde für diese Stunde erfunden: geboren 1971, aufgewachsen in einem Dorf in Thüringen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Prüfe jeden Satz mit den Belegkarten. Trage den Buchstaben ein (oder einen Strich) und schreibe: passt, zum Teil, Gefühl, Meinung oder offen.",
+     "loesung": "7 G passt, 8 D passt (so etwas gab es; ob es bei ihm genau daran lag, weiß nur er), 9 F passt, 10 offen, 11 G zum Teil, 12 Meinung",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nr.",
+       "Das erzählt die Person",
+       "Karte",
+       "Urteil"
+      ],
+      [
+       "7",
+       "Meine Eltern haben gut überlegt, wem sie was erzählen.",
+       "[G]",
+       "[passt]"
+      ],
+      [
+       "8",
+       "Ich hatte gute Noten und durfte trotzdem nicht zum Abitur.",
+       "[D]",
+       "[passt]"
+      ],
+      [
+       "9",
+       "Meine Tante wohnte im Westen. Wir durften sie nicht einfach besuchen.",
+       "[F]",
+       "[passt]"
+      ],
+      [
+       "10",
+       "In meiner Klasse waren 32 Kinder.",
+       "[–]",
+       "[offen]"
+      ],
+      [
+       "11",
+       "Jeder Mensch wurde den ganzen Tag belauscht.",
+       "[G]",
+       "[zum Teil]"
+      ],
+      [
+       "12",
+       "Ich finde, man hat uns zu viel vorgeschrieben.",
+       "[–]",
+       "[Meinung]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 19,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "12,0,18,32",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Mein Urteil und meine Fragen",
+   "s": {
+    "titel": "Mein Urteil und meine Fragen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Wie war eine Kindheit in der DDR? Schreibe über eine gute und eine schwere Seite. Nenne Kartenbuchstaben. Satzanfänge: Gut war für viele … Schwer war … Nicht wissen kann ich …",
+     "loesung": "Zum Beispiel: Gut war für viele, dass es einen kostenlosen Kindergartenplatz gab (A). Schwer war, dass man nicht überallhin reisen durfte (F). Nicht wissen kann ich, ob alle es so empfunden haben.",
+     "niveau": 0,
+     "z": 8,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe zwei Fragen an einen Menschen, der dabei war. Eine nach etwas Schönem, eine nach etwas Schwerem. Anfänge: Woran erinnern Sie sich …? Wie war es für Sie, als …?",
+     "loesung": "Zum Beispiel: Woran erinnern Sie sich gern aus Ihrer Schulzeit? Was war damals für Sie schwer?",
+     "niveau": 0,
+     "z": 6,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

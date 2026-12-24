@@ -1,0 +1,1026 @@
+{
+ "thema": "sachunterricht/konsum-werbung",
+ "titel": "„Nur 30 Edelsteine!“ Was kostet das Gratisspiel wirklich?",
+ "kurz": "Die Kinder spielen ein erfundenes Gratisspiel aus Papier, rechnen danach die Euro aus, entlarven Tricks und geben Mia einen Rat.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Modellspiel untersuchen, wie ein Gratisspiel zum Bezahlen lockt, und Schutz ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-25",
+    "t": "den Einfluss digitaler Medien auf individuelle Kaufentscheidungen erkennen und reflektieren (MB)."
+   }
+  },
+  "kinderziel": "Heute findest du heraus, wie ein Gratisspiel Geld verdient und wie du dich schützt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Kassenzettel des eigenen Spiels",
+     "mass": "rechnerisch richtig",
+     "inhalt": "die ausgegebenen Euro-Beträge",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Addieren zweier Pakete mit einer Cent-Hilfe",
+     "erw": "und zusätzlich die Summe für sieben Tage mit dem Taschengeld vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Trickkarten",
+     "mass": "mit einem Beispiel aus der eigenen Spielrunde",
+     "inhalt": "Tricks des Spiels",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an drei Karten mit Bezug auf die Runde",
+     "erw": "an allen sechs Karten und mit einer eigenen Erklärung, warum der Trick wirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu jedem genannten Trick",
+     "mass": "passend",
+     "inhalt": "eine Schutzregel",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Schutzkarten zum Anlegen",
+     "erw": "und mit einer selbst formulierten Regel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am erfundenen Fall Mia",
+     "mass": "mit einem Grund aus dem Recht",
+     "inhalt": "einen Rat",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mia sollte … , weil …“",
+     "erw": "und zusätzlich mit dem, was die Familie ändern kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gratis und trotzdem Geld?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt ein selbst gemaltes Plakat auf: ein Blumenbeet und groß „GRATIS!“. Wartet.\nFragt: „Das Spiel kostet nichts. Womit verdient die Firma Geld?“\nLässt zu zweit flüstern und sammelt an der Tafel unter „Vermutungen“.\nSagt: „Wir probieren ein Spiel aus, das ich erfunden habe. Niemand muss erzählen, was er selbst schon gekauft hat.“",
+    "kinder": "Schauen auf das Plakat.\nVermuten zu zweit: „Mit Werbung.“ „Man muss später etwas kaufen.“ „Man kann Sachen für Figuren kaufen.“\nLesen ihre Vermutungen vor.\nHören die Regel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Vermutungen bleiben stehen und werden am Ende geprüft. So hat die ganze Stunde eine Frage."
+   },
+   {
+    "phase": "Wir spielen „Funkelgarten“",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet sechs Vierergruppen mit einem Shop-Kind und drei Spielenden. Verteilt Blätter, Shop-Zettel und Würfel.\nSpielt Runde 1 langsam an der Tafel mit: erst 1 Beet malen, dann Angebot hören, entscheiden, Edelsteine rechnen.\nGeht herum. Lässt jede Entscheidung gelten und sagt nichts zu Euro.\nGibt bei Bedarf alle 2 Minuten ein Zeichen für die nächste Runde.\nSagt zum Schluss: „Stopp. Blätter hinlegen, Shop-Zettel umdrehen.“",
+    "kinder": "Verteilen die Rollen: Shop und Spielende.\nMalen in jeder Runde 1 Beet gratis.\nEntscheiden beim Angebot selbst, rechnen die Edelsteine aus und malen die Blumen.\nWer zu wenig hat, kauft beim Shop ein Paket oder verzichtet. Der Shop macht Striche.\nZählen am Ende die Beete: Manche haben 16, manche nicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Garten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Shop-Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Würfel, Buntstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder erleben die Verlockungen, bevor sie benannt werden. Der Shop nennt keine Euro-Summen, damit erst die Abrechnung zeigt, was zusammenkommt.",
+    "auftrag": [
+     "24 Minuten",
+     "Spielt acht Runden. Jede Entscheidung trifft jedes Kind selbst.",
+     "In Vierergruppen mit Shop und drei Spielenden",
+     "Regelkasten, Shop-Zettel, Lehrkraft",
+     "Fertig, wenn Runde 8 gespielt ist.",
+     "Edelsteine-Tabelle und Kassenzettel",
+     "Spiel „Funkelgarten“"
+    ],
+    "teile": [
+     {
+      "n": "Shop",
+      "t": "Ein Kind liest das Angebot vor, macht Striche und beobachtet, wann die anderen zugreifen."
+     },
+     {
+      "n": "Spielende",
+      "t": "Drei Kinder spielen je ein eigenes Blatt und rechnen die Edelsteine."
+     },
+     {
+      "n": "Basis und Erweitert",
+      "t": "Basis bekommt eine Edelstein-Leiste in Zehnern von 0 bis 600 auf den Tisch. Erweitert führt das Konto allein und überlegt vor jeder Runde, ob das Ziel noch ohne Kauf geht."
+     }
+    ]
+   },
+   {
+    "phase": "Die Abrechnung: Was hat es gekostet?",
+    "min": 14,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Jetzt rechnet ihr um. Holt euren Kassenzettel.“\nLässt die Shop-Kinder ausrechnen, wie viel der Shop von ihrer Gruppe bekommen hat.\nSchreibt als Hilfe an: 0,99 € = 99 Cent, fast 1 €. 4,99 € fast 5 €. 9,99 € fast 10 €.\nSagt: „Wer nichts gekauft hat, rechnet den Kassenzettel eines Nachbarkindes nach.“\nHilft beim Addieren und lässt Gruppen ihre Summen vergleichen.\nZeigt an der Tafel zwei Wege: 5,98 € (1 Beutel und 1 Säckchen) und 5,94 € (6 Säckchen). Fragt: „Was fällt euch auf?“\nVerrät: „Ohne Kauf kommt man höchstens auf 14 Beete. So habe ich das Spiel gebaut.“",
+    "kinder": "Lesen die Striche ab. Die Shop-Kinder addieren die Striche der ganzen Gruppe.\nRechnen: Anzahl mal Preis, dann zusammen. Wer nichts gekauft hat, rechnet die Zahlen eines Nachbarkindes nach.\nPrüfen die Summe mit dem Nachbarkind.\nStellen fest: Die kleinen Pakete wirken billig, zusammen wird es viel.\nStaunen und vergleichen: „Ich hatte 0 € und 14 Beete.“ „Ich habe fast 6 € ausgegeben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Abrechnung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst die Umrechnung macht aus Edelsteinen Geld. Wer nichts gekauft hat, sieht zugleich, dass das Ziel ohne Geld nicht erreichbar war.",
+    "auftrag": [
+     "14 Minuten",
+     "Rechne aus, wie viel Euro dein Spiel gekostet hat.",
+     "Erst allein, dann in der Gruppe vergleichen",
+     "Cent-Hilfe an der Tafel, Lehrkraft",
+     "Fertig, wenn die Summe und eine Vergleichszahl dastehen.",
+     "Partnerkontrolle",
+     "Blatt „Was hat mein Spiel gekostet?“ Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet nur die Summe mit der Cent-Hilfe und darf zuerst auf volle Euro runden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet genau, dann auch für 7 Tage und prüft, ob es eine billigere Kombination gibt."
+     },
+     {
+      "n": "Shop",
+      "t": "Rechnet aus den Strichen, wie viel Euro der Shop von der Gruppe bekommen hat."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Kaufen oder warten?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft Lock-Sätze und Schutz-Sätze gemischt. Locken: „Nur noch 5 Sekunden!“, „Heute geschenkt!“, „Nur noch 2 Blumen!“, „Nur jetzt!“\nSchützen: „Frag erst.“, „Warte bis morgen.“, „Rechne in Euro um.“, „Passwort für jeden Kauf.“\nSagt: „Bei einem Lock-Satz hüpft ihr einmal und setzt euch dann ganz ruhig. Bei einem Schutz-Satz streckt ihr euch.“",
+    "kinder": "Stehen auf und hören den Satz.\nHüpfen bei Lock-Sätzen und setzen sich, stehen dann wieder auf.\nStrecken sich bei Schutz-Sätzen.",
+    "medien": [],
+    "kommentar": "Die Pause löst die Spannung und übt schon die Unterscheidung zwischen Locken und Schützen."
+   },
+   {
+    "phase": "Die Trickdetektive",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe Trickkarten und Schutzkarten: „Welcher Trick kam in welcher Runde vor? Welche Regel hilft dagegen?“\nErklärt zwei Wörter: „Drittanbietersperre heißt, über die Handyrechnung kann niemand mehr etwas abbuchen. Zahlungsart ist zum Beispiel die Karte, die im Tablet gespeichert ist.“\nFragt beim Herumgehen: „Woran hast du das im Spiel gemerkt?“\nSammelt drei Paare an der Tafel.\nErgänzt: „Manche Spiele arbeiten so, andere nicht. Und eine Regel hilft nicht allein, mehrere zusammen sind besser.“",
+    "kinder": "Legen die Trickkarten an die Runden: Countdown bei Runde 4, Truhe bei 3 und 6, „Fast geschafft“ bei 8.\nLegen zu jedem Trick eine Schutzkarte.\nSchreiben zwei Paare auf ihr Blatt.\nBegründen: „Bei Edelsteinen merkt man nicht, dass es Geld ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Trickkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schutzkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Abrechnung Aufgabe 3"
+     }
+    ],
+    "kommentar": "Die Karten geben den Erlebnissen Namen. Das Zuordnen verlangt, Ursache und Gegenmittel zu verbinden.",
+    "auftrag": [
+     "14 Minuten",
+     "Legt zu jedem Trick eine passende Schutzregel und schreibt zwei Paare auf.",
+     "In der Vierergruppe",
+     "Trickkarten, Schutzkarten, Blatt „Mein Garten“",
+     "Fertig, wenn alle Tricks einen Schutz haben.",
+     "Eine Gruppe liest, die anderen ergänzen",
+     "Trickkarten und Schutzkarten, dann Blatt „Was hat mein Spiel gekostet?“ Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet mit drei Trickkarten (Geschenk, Countdown, Truhe) und drei Schutzkarten (Vorher in Euro umrechnen, Warten und Erwachsene fragen, Passwort für jeden Kauf)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet mit allen sechs Karten und erfindet eine weitere Regel."
+     }
+    ]
+   },
+   {
+    "phase": "Der Fall Mia",
+    "min": 17,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Textarbeit",
+     "Rollenspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest den Fall vor und gibt je Gruppe die Fallkarte.\nFragt: „Wie viel Geld ist das? War es Mias eigenes Geld?“\nLiest die Hilfekarte zum Taschengeldparagraph vor: „Ohne die Eltern gilt ein Kauf nur, wenn ein Kind ihn sofort mit Geld bezahlt, das es dafür oder zur freien Verfügung bekommen hat.“\nSpielt mit einem Kind vor, wie Mia mit dem Vater spricht: ehrlich und ohne Ausrede.\nErklärt: „Die Eltern müssen dem Kauf zustimmen. Sagen sie Nein, gilt er nicht und muss in der Regel nicht bezahlt werden. Dafür müssen sie es schnell dem Anbieter sagen.“",
+    "kinder": "Hören den Fall.\nRechnen 3 mal 9,99 € = 29,97 €.\nSagen: „Nein, es war die Karte vom Vater.“\nSpielen zu zweit das Gespräch Mia und Vater.\nSchreiben ihren Rat mit Grund auf das Blatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fallkarte Mia"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Hilfekarte Recht"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Abrechnung Aufgabe 4"
+     }
+    ],
+    "kommentar": "Der Fall führt vom Spiel in die echte Welt und trennt, was Taschengeld erlaubt, von dem, was nur Eltern entscheiden. Das geübte Gespräch senkt die Scham, einen Fehler zu gestehen.",
+    "auftrag": [
+     "12 Minuten",
+     "Gib Mia einen Rat und begründe ihn.",
+     "Zu zweit spielen, dann allein schreiben",
+     "Fallkarte, Hilfekarte Recht",
+     "Fertig, wenn ein Rat mit „weil“ dasteht.",
+     "Zwei Ratschläge vorlesen",
+     "Rat für Mia"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt den Satzanfang „Mia sollte … , weil …“ und spricht den Rat zuerst."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt auch auf, was die Familie am Tablet ändern sollte."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Womit verdient das Gratisspiel Geld?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt wieder die Vermutungen: „Welche stimmt, welche fehlt?“\nFragt: „Welcher Trick hat dich beinahe erwischt?“ Nimmt jede Antwort ohne Kommentar an.\nGibt je Kind einen Zettel: „Schreibe eine Regel, die du einem jüngeren Kind sagst.“\nSchließt: „Wenn etwas schiefgeht, ist es besser, es sofort zu sagen.“",
+    "kinder": "Vergleichen die Vermutungen: „Man kauft Edelsteine.“\nNennen Tricks oder sagen „Ich sage nichts“.\nSchreiben eine Regel auf den Zettel.\nLesen zwei Regeln vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Zettel A6"
+     }
+    ],
+    "kommentar": "Der Blick auf die erste Vermutung zeigt den Lernweg. Die Regel für ein jüngeres Kind verlangt, sie in eigene Worte zu fassen."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Würfel, 4 Buntstiftsätze, 1 Satz Trickkarten und Schutzkarten, 1 Fallkarte Mia\nJe Spielkind (18): Blatt „Mein Garten“ und Blatt „Abrechnung“; je Shop-Kind (6): Shop-Zettel, Blatt „Abrechnung“\nTafel oder Plakat „GRATIS!“, Kreide\n24 Zettel A6\nBasis: je Tisch eine Edelstein-Leiste in Zehnerschritten (0 bis 600, zwei Streifen aneinandergeklebt)\nReserve: 6 leere Blätter",
+  "notizen": "Plan B\n– Spiel dauert zu lange: nach Runde 6 stoppen, das Ziel heißt dann 12 Beete.\n– Ein Shop-Kind kann nicht gut lesen: Lehrkraft liest dort die Angebote.\nErwartete Ergebnisse\n– Ohne Kauf höchstens 14 Beete, bei sparsamer Wahl 0,99 € und 16 Beete, bei allen Angeboten rund 6 €.\n– Rechnung: 5,98 € (Beutel und Säckchen), 5,94 € (6 Säckchen), 7 Tage zu 5,98 € sind 41,86 €.\nOrganisation\n– Kein echtes Geld, keine Geräte, keine echten App-Namen. Niemand berichtet eigene Käufe.\n– Das Shop-Kind rechnet am Ende mit den anderen die Abrechnung aus den Strichen.",
+  "sachanalyse": "Wie Gratisspiele verdienen\n– Bei kostenlosen Spielen können Käufe im Spiel das Spielen später teuer machen [[vzingame]]\n– Oft summieren sich viele kleine Käufe zu einer großen Summe [[vzingame]]\n– Mit einer Spielwährung kann man den Überblick über die Kosten verlieren [[vzingame]]\n– Zu den manipulativen Gestaltungen, die zum Geldausgeben drängen, gehören zeitlich begrenzte Angebote mit Countdown [[vzingame]]\n– Ohne Passwort- oder Fingerabdruckschutz sind unbeabsichtigte Käufe leicht möglich [[vzingame]]\nSchutz\n– Ein Passwortschutz hilft, unbeabsichtigte Käufe zu vermeiden [[vzappkauf]]\n– Eine Drittanbietersperre verhindert, dass Anbieter allein mit der Telefonnummer eine Zahlung auslösen [[vzappkauf]]\n– Verweigern die Eltern die Genehmigung, besteht grundsätzlich keine Zahlungspflicht [[vzappkauf]]\n– Ungewollte Käufe nicht lange hinnehmen, sonst kann rechtlich der Anschein entstehen, sie seien geduldet [[vzappkauf]]\nRecht und Geld\n– Ab 7 Jahren sind Kinder beschränkt geschäftsfähig [[bpbgesch]]\n– Der Taschengeldparagraph gilt, wenn das Kind die Leistung mit Mitteln bewirkt, die ihm dafür oder frei überlassen wurden [[bgb]]\n– Zahlt man nicht sofort, müssen Eltern dem Internetkauf zustimmen, ohne Zustimmung ist er unwirksam [[vzkind]]\n– Fordert der Anbieter die Eltern auf, bleiben ihnen zwei Wochen für die Genehmigung [[bgb108]]\n– Ein Bestellknopf im Netz muss klar sagen, dass er zum Zahlen verpflichtet [[bgb312j]]\n– Empfohlen werden für 10 Jahre 5 bis 5,60 € Taschengeld je Woche [[gvs 33]]",
+  "lernvoraussetzungen": "Die Kinder kennen Geldbeträge mit Komma und addieren sie mit Hilfe. Viele haben schon von Spielen auf Tablet oder Handy gehört, ein eigenes Gerät ist nicht nötig. Gruppenarbeit mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Euro-Beträge mit Komma addieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Regeln eines Würfelspiels befolgen und in der Gruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wunsch und Bedürfnis unterscheiden",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gratis heißt, dass es gar nichts kostet."
+    },
+    {
+     "t": "Edelsteine sind nur Spielzeug und haben mit echtem Geld nichts zu tun."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Edelstein-Leiste in Zehnern und Cent-Hilfe für Kinder, die beim Rechnen unsicher sind",
+     "art": "diff"
+    },
+    {
+     "t": "Billigste Kombination und Wochenvergleich für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter wie Angebot, Paket, Passwort, Genehmigung erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Blätter und Karten vorher ordnen, Spiel einmal allein durchspielen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern kurz informieren: erfundenes Kaufspiel, kein echtes Geld, keine Geräte",
+    "tage": 7
+   },
+   {
+    "t": "Spiel einmal selbst durchspielen und die Runden abschätzen",
+    "tage": 3
+   },
+   {
+    "t": "Blätter kopieren (18 Gärten, 6 Shop-Zettel, 24 Abrechnungen), Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Plakat „GRATIS!“ mit einem Blumenbeet malen",
+    "tage": 1
+   },
+   {
+    "t": "Würfel, Stifte und Edelstein-Leisten (0 bis 600 in Zehnern) bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Trickkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Geschenk am Anfang: 100 Edelsteine gratis. So fängt das Kaufen an.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Edelsteine statt Euro: Man merkt nicht, dass es Geld ist.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pakete passen nicht: Kanne 30, Säckchen 40. Ein Rest bleibt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Countdown „Nur jetzt!“: keine Zeit zum Überlegen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Glückstruhe: Man zahlt und weiß nicht, was kommt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fast geschafft: „Nur noch 2!“ Man will nicht aufhören.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schutzkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Keine Zahlungsart speichern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Passwort für jeden Kauf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Drittanbietersperre beim Handy",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vorher in Euro umrechnen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Warten und Erwachsene fragen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Aus Versehen gekauft? Sofort sagen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fallkarte Mia",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mia (10, erfunden) spielt auf Papas Tablet. Seine Karte ist gespeichert, ohne Passwort. Sie kauft dreimal die Schatzkiste zu 9,99 €. Später sieht Papa die Abbuchung.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Womit verdient ein Gratisspiel Geld?\n\nVermutungen:\n\nGeld zählen:   99 Cent sind fast 1 €\n4,99 € fast 5 €     9,99 € fast 10 €\n\nTrick   gegen   Schutz\n\nErst fragen. Fehler sofort sagen."
+   },
+   {
+    "id": "k5",
+    "name": "Hilfekarte Recht",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mit Taschengeld darfst du manches selbst sofort bezahlen. Sonst müssen die Eltern zustimmen. Sagen sie Nein, gilt der Kauf nicht.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Shop-Geheimnis",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Brainstorming"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Fragt die Shop-Kinder: „Wann haben die anderen zugegriffen?“\nSagt: „Stellt euch vor, ihr baut ein faires Spiel. Was würdet ihr am Shop ändern? Nennt zwei Änderungen.“",
+   "kinder": "Berichten: „Bei ‚Nur jetzt‘ haben alle schnell Ja gesagt.“\nSchlagen vor: Preise in Euro zeigen, keinen Countdown, fragen, ob die Eltern es wissen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 leere Blätter"
+    }
+   ],
+   "kommentar": "Die Kinder drehen die Sicht um und sehen, dass ein Spiel so oder anders gestaltet werden kann. Lohnt sich, wenn der Fall früh besprochen ist."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder in Klasse 4 spielen auf Tablet oder Handy der Familie oder kennen Spiele von anderen. Angebote mit Edelsteinen, Münzen oder Truhen sehen sie dort, ohne die Preise zusammenzurechnen. Dass hinter einem Fingertipp Geld der Eltern stecken kann, ist dort nicht zu sehen.",
+   "zukunft": "Später begegnen ihnen Abos, Ratenkäufe und Verträge mit laufenden Kosten. Wer einmal gemerkt hat, dass ein kleiner Betrag sich zu einer großen Summe addiert, prüft auch dort genauer. Das Rechnen mit Geld wird in Mathematik weiter gebraucht.",
+   "struktur": "Die Spielwährung trennt das Zahlen vom Geld, gesperrte Wege und Zeitdruck lenken die Entscheidung, gespeicherte Zahlungsdaten machen das Zahlen leicht. Erst die Umrechnung stellt den Zusammenhang wieder her. Recht und Technik schützen an verschiedenen Stellen.",
+   "exemplar": "Funkelgarten steht für Gratisspiele, die mit Käufen im Spiel verdienen. Dieselben Fragen gelten für jede App, die kostenlos beginnt: Womit verdient sie Geld, was lockt mich, und was kostet es wirklich?",
+   "zugang": "Die Kinder spielen selbst und merken, wie gern man zugreift. Erst danach zeigt der Kassenzettel die Euro. Weil das Spiel aus Papier ist, braucht niemand ein Gerät, und niemand muss Privates erzählen.",
+   "bildung": "Bildungsinhalt ist, dass Angebote gestaltet werden, um unser Handeln zu lenken, und dass wir sie durchschauen können. Die Kinder erfahren, dass Zugreifen normal ist und dass man sich schützen und Fehler ohne Scham sagen kann.",
+   "reduktion": "Ausgewählt sind sechs Tricks, drei Pakete und ein Fall. Abos, Werbung, Datensammeln und Sucht bleiben weg. Das Recht ist auf das Wesentliche verkürzt: eigenes Geld sofort bezahlt oder Zustimmung der Eltern. Die Lage im Einzelfall kann verwickelter sein, deshalb heißt der Rat, sofort mit Erwachsenen zu sprechen.",
+   "lernaufgabe": "„Spiele Funkelgarten und finde heraus, womit das Gratisspiel Geld verdient. Was kostet es wirklich, und wie schützt du dich?“ Die Aufgabe führt vom eigenen Entscheiden über das Rechnen zum Begründen eines Rats.",
+   "methodik": "Gespielt wird vor dem Erklären, damit die Tricks erlebt sind. Die Abrechnung kommt getrennt, weil das Umrechnen die entscheidende Erkenntnis ist. Der Fall Mia steht am Schluss, weil er Rechnung und Recht zusammenführt. Ein Erklärvideo hätte die eigene Entscheidung nicht ersetzt.",
+   "diff": "Alle spielen, rechnen und geben einen Rat. Basis nutzt die Edelstein-Leiste, die Cent-Hilfe und drei Trickkarten. Erweitert rechnet genau und für sieben Tage, sucht die billigste Kombination und ergänzt eine Regel. Wer in Runde 2 beim Kontorechnen stockt, bekommt die Leiste.",
+   "schwierig": "Kinder schummeln beim Gratisbeet oder Konto: in der Gruppe vergleichen lassen. Ein Kind fühlt sich beim Kaufen ertappt: betonen, dass Kaufen erlaubt war und das Spiel so gebaut ist. Ein Kind sagt, Eltern bekommen immer das Geld zurück: auf die Fallfrage verweisen und sagen, dass man schnell handeln und darüber sprechen muss.",
+   "momente": "Beim Spiel: Entscheidet das Kind schnell beim Countdown? Beim Abrechnen: Erkennt es, dass zwei Säckchen mehr kosten als gedacht? Beim Zuordnen: Passt die Regel zum Trick? Beim Fall: Nennt es das eigene Geld als Bedingung oder rät es, sofort mit Eltern zu sprechen?"
+  },
+  "ziele": [
+   "Der Schüler kann am Kassenzettel des eigenen Spiels rechnerisch richtig die ausgegebenen Euro-Beträge berechnen.",
+   "Der Schüler kann mit den Trickkarten mit einem Beispiel aus der eigenen Spielrunde Tricks des Spiels benennen.",
+   "Der Schüler kann zu jedem genannten Trick passend eine Schutzregel zuordnen.",
+   "Der Schüler kann am erfundenen Fall Mia mit einem Grund aus dem Recht einen Rat formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Funkelgarten: Mein Garten",
+   "s": {
+    "titel": "Funkelgarten: mein Garten",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So gewinnst du",
+     "text": "Ziel: In 8 Runden blühen **16 Beete**. Jede Runde: **1 Beet gratis** anmalen, dann entscheidest du über das Angebot. Start: **100 Edelsteine** geschenkt. Funkelgarten ist erfunden.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzODggMTAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc0JyB5PSc0JyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9JzI2JyBjeT0nMjYnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScxMCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xPC90ZXh0PjxyZWN0IHg9JzUyJyB5PSc0JyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9Jzc0JyBjeT0nMjYnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PSc1OCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4yPC90ZXh0PjxyZWN0IHg9JzEwMCcgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScxMjInIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzEwNicgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4zPC90ZXh0PjxyZWN0IHg9JzE0OCcgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScxNzAnIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzE1NCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz40PC90ZXh0PjxyZWN0IHg9JzE5NicgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScyMTgnIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzIwMicgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz41PC90ZXh0PjxyZWN0IHg9JzI0NCcgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScyNjYnIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzI1MCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz42PC90ZXh0PjxyZWN0IHg9JzI5MicgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PSczMTQnIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzI5OCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz43PC90ZXh0PjxyZWN0IHg9JzM0MCcgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PSczNjInIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzM0NicgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz44PC90ZXh0PjxyZWN0IHg9JzQnIHk9JzUyJyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9JzI2JyBjeT0nNzQnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScxMCcgeT0nNjUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz45PC90ZXh0PjxyZWN0IHg9JzUyJyB5PSc1Micgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PSc3NCcgY3k9Jzc0JyByPSc3JyBzdHJva2UtZGFzaGFycmF5PSczIDQnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nNTgnIHk9JzY1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTA8L3RleHQ+PHJlY3QgeD0nMTAwJyB5PSc1Micgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScxMjInIGN5PSc3NCcgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzEwNicgeT0nNjUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xMTwvdGV4dD48cmVjdCB4PScxNDgnIHk9JzUyJyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9JzE3MCcgY3k9Jzc0JyByPSc3JyBzdHJva2UtZGFzaGFycmF5PSczIDQnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMTU0JyB5PSc2NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjEyPC90ZXh0PjxyZWN0IHg9JzE5NicgeT0nNTInIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgcng9JzEwJy8+PGNpcmNsZSBjeD0nMjE4JyBjeT0nNzQnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScyMDInIHk9JzY1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTM8L3RleHQ+PHJlY3QgeD0nMjQ0JyB5PSc1Micgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScyNjYnIGN5PSc3NCcgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzI1MCcgeT0nNjUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xNDwvdGV4dD48cmVjdCB4PScyOTInIHk9JzUyJyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9JzMxNCcgY3k9Jzc0JyByPSc3JyBzdHJva2UtZGFzaGFycmF5PSczIDQnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMjk4JyB5PSc2NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjE1PC90ZXh0PjxyZWN0IHg9JzM0MCcgeT0nNTInIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgcng9JzEwJy8+PGNpcmNsZSBjeD0nMzYyJyBjeT0nNzQnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PSczNDYnIHk9JzY1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTY8L3RleHQ+PC9zdmc+",
+     "ratio": 0.258,
+     "breite": 76,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Male die Beete aus, sobald dort eine Blume wächst.",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schreibe nach jeder Runde auf, was du getan hast, und rechne deine Edelsteine aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Runde",
+       "Angebot genommen? Was?",
+       "Edelsteine weg",
+       "neu dazu",
+       "Edelsteine übrig"
+      ],
+      [
+       "Start",
+       "",
+       "",
+       "",
+       "100"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 10,
+     "sp": 5,
+     "kopf": true,
+     "zh": 7,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16,62,26,22,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Abrechnung und Schutzplan",
+   "s": {
+    "titel": "Was hat mein Spiel gekostet?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Hole den Kassenzettel beim Shop. Trage ein und rechne aus, wie viel Euro du ausgegeben hast.",
+     "loesung": "Beispiel: 4,99 € + 0,99 € = 5,98 €",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Paket",
+       "Preis",
+       "Wie oft gekauft?",
+       "zusammen"
+      ],
+      [
+       "Säckchen (40)",
+       "0,99 €",
+       "",
+       ""
+      ],
+      [
+       "Beutel (220)",
+       "4,99 €",
+       "",
+       ""
+      ],
+      [
+       "Schatzkiste (500)",
+       "9,99 €",
+       "",
+       ""
+      ],
+      [
+       "Alles zusammen",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "52,26,42,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Stell dir vor, du spielst 7 Tage genauso. Wie viel Euro wären das? Vergleiche mit 5 bis 5,60 € Taschengeld pro Woche.",
+     "loesung": "Beispiel: 7 · 5,98 € = 41,86 €, viel mehr als 5 €.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe zwei Tricks aus dem Spiel auf und zu jedem eine Schutzregel.",
+     "loesung": "z. B. Countdown: warten und fragen",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Trick im Spiel",
+       "So schütze ich mich"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 14,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "80,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Fall Mia: Was rätst du Mia? Begründe deinen Rat mit einem Satz zum Recht.",
+     "loesung": "z. B.: Sag es sofort. Die Eltern dürfen Nein sagen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Shop-Zettel für das Shop-Kind",
+   "s": {
+    "titel": "Du bist der Shop",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Lies in jeder Runde das Angebot vor, wenn alle ihr Gratis-Beet gemalt haben. Frage freundlich: „Möchtest du das?“ Wem Edelsteine fehlen, dem bietest du die Pakete an. Die Person wählt, und du machst einen Strich im Kassenzettel. Nenne den Preis nur, wenn jemand danach fragt. Überrede niemanden mit eigenen Worten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Runde",
+       "Angebot",
+       "kostet",
+       "das bekommt man"
+      ],
+      [
+       "1",
+       "Turbo-Kanne",
+       "30",
+       "2 Blumen"
+      ],
+      [
+       "2",
+       "Goldener Zaun",
+       "40",
+       "nur Schmuck"
+      ],
+      [
+       "3",
+       "Zaubertruhe (würfeln!)",
+       "50",
+       "5 oder 6: 3 Blumen, sonst 1 Stern"
+      ],
+      [
+       "4",
+       "„Nur jetzt!“ Turbo (zähle 5 bis 1)",
+       "30",
+       "2 Blumen"
+      ],
+      [
+       "5",
+       "Glitzer-Schmetterling",
+       "40",
+       "nur Schmuck"
+      ],
+      [
+       "6",
+       "Zaubertruhe (würfeln!)",
+       "50",
+       "5 oder 6: 3 Blumen, sonst 1 Stern"
+      ],
+      [
+       "7",
+       "Turbo-Kanne",
+       "30",
+       "2 Blumen"
+      ],
+      [
+       "8",
+       "„Fast geschafft!“ Doppel-Turbo",
+       "60",
+       "4 Blumen"
+      ]
+     ],
+     "zl": 9,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16,66,18,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**Edelstein-Laden:** Säckchen 40 Edelsteine 0,99 € · Beutel 220 Edelsteine 4,99 € · **Beliebt!** Schatzkiste 500 Edelsteine 9,99 €",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Kassenzettel (Striche)",
+       "Säckchen 40",
+       "Beutel 220",
+       "Kiste 500"
+      ],
+      [
+       "Name:",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Name:",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Name:",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "58,38,38,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}
