@@ -6,18 +6,22 @@ kurz: Totholz, Teich, Hecke, Trockenmauer und Kalkschotterbeet: Lebensräume anl
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/lebensraeume.svg
 laender: th
-buch: lkb 78–90 | mat 3.5, 3.6 | gaf 70–71 | bfn731 26, 547
+buch: lkb 78–90 | mat 3.5, 3.6 | gaf 70–71 | bfn731 26, 547 | ubabtp 1 | bfngru 4 | dguvau 35 | tpw 8 | nabuheck 1
 schlagworte: Biotop, Lebensraum, Totholz, Holzbiene, Gartenteich, Schulteich, Folienteich, Flachwasserzone, Sumpfzone, Teichtiere, Teichpflanzen, Libelle, Exuvie, Hecke, Wildobst, Trockenmauer, Zimbelkraut, Eidechse, Kalkschotterbeet, Blumenwiese, Extremstandort
 ---
 ## Sachinfo
 ### Biotope im Schulgarten [[lkb 78]]
 Neben dem klassischen Arbeitsgarten werden **sekundäre, vom Menschen gestaltete Lebensräume** geschaffen. Sie bieten Platz für Pflanzengemeinschaften und Tiere. Traditionell heißen sie **„Biotope“**, ökologisch gesehen sind es **kleine Ökosysteme**, die den Kindern **authentische Naturerfahrungen** ermöglichen. Im Vordergrund stehen Anlage, Erhalt und Erkundung der Lebensbedingungen.
+Fachlich ist ein **Biotop** ein einheitlicher, gegen die Umgebung abgegrenzter Lebensraum, in dem bestimmte Gemeinschaften von Tier- und Pflanzenarten leben. [[ubabtp 1]] Der Lebensraum mit seinen unbelebten (**abiotischen**) Bedingungen und die Lebensgemeinschaft (**Biozönose**) bilden zusammen ein **Ökosystem**, in dem sich die Faktoren wechselseitig beeinflussen: Pflanzen bauen als **Produzenten** Biomasse auf, **Konsumenten** fressen sie oder einander, **Destruenten** bauen abgestorbenes Material wieder zu Mineralstoffen ab. [[lkb 133]]
 - Beispiele: Landschaftshecken und Gehölzgruppen, **Feuchtbiotope** (Teiche, Bachläufe), **Trockenmauern** und Kies- oder Sandstandorte als **Trockenbiotope**, Streuobstwiesen, artenreiche Heuwiesen und Ruderal- oder Sukzessionsflächen als Beobachtungs- und Experimentierräume.
 - Biotope werden meist am **Rand des Schulgeländes** angelegt, wo weniger Betrieb herrscht. Sie brauchen **verantwortliche Pflege** und Respekt vor den Lebewesen.
 - Anlage, Pflege und Nutzung sind ein **langfristiger Prozess**, denn meist herrschen nicht von vornherein die passenden Standortbedingungen (Beispiel: artenreiche Wiese). Man braucht Fachwissen, Geduld, Ausdauer und eine pflegerische Grundhaltung.
 
+### Sukzession und Pflege [[lkb 133]]
+Ein Garten bleibt nicht, wie er angelegt wurde. Ohne regelmäßige Eingriffe entwickelt sich die Vegetation weiter (**Sukzession**), in Mitteleuropa bis zum Wald als Endstadium (**Klimax**). Pflege heißt deshalb, bestimmte Pflanzen und Tiere zu fördern oder zurückzudrängen und Boden, Wasserhaushalt und Struktur gezielt zu beeinflussen, damit der gewünschte Lebensraum erhalten bleibt.
+
 ### Vom Rasen zur Blumenwiese [[lkb 78]]
-Es genügt nicht, das häufige Mähen einzustellen: Im Boden sind noch so viele Mineralstoffe, dass zunächst **Löwenzahn und Gräser** dominieren. Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**.
+Es genügt nicht, das häufige Mähen einzustellen: Im Boden sind noch so viele Mineralstoffe, dass zunächst **Löwenzahn und Gräser** dominieren. Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**. Das zeigt sich im Grünland: Wenig gedüngtes und selten geschnittenes **Extensivgrünland** ist meist artenreicher, häufiges Mähen und hohe Düngergaben führen zu artenarmen Beständen. [[bfngru 4]]
 - Der Boden muss **abgemagert** werden: durch konsequente **Mahd zweimal im Jahr**, bei der das **Heu entfernt** wird. Es kann mehr als 10 Jahre dauern, bis die Artenvielfalt merklich steigt.
 - Oder man entfernt den mineralstoffreichen Oberboden, bringt eventuell „mageres“ Substrat aus und sät eine **standortgerechte Wildwiesenmischung** aus.
 - Viele Handelsmischungen setzen auf ein buntes erstes Jahr mit **einjährigen Erstbesiedlern** wie Klatschmohn, die später wieder verschwinden. Besser ist ausgewähltes Saatgut von Wildpflanzengärtnereien; für die regionale Artenvielfalt eignet sich auch **Heudrusch** (zusammengekehrtes Saatgut leer gewordener Heulager) von ansässigen Bauernhöfen.
@@ -37,12 +41,13 @@ Ein naturnah angelegter Teich ist ein beliebter Platz zum Verweilen. Wasser wirk
 ### Planung und Bau des Teichs
 - **Lage:** am Rand des Schulgeländes, abseits von Verkehrswegen und Spielbereichen. Zum Weg hin kommt ein **Geländer oder eine Absperrung**, dazu eine **Flachwasserzone**, die mindestens einen Meter ins Gewässer reicht. Für Amphibien sollte der Teich so liegen, dass sie ohne Straße zu- und abwandern können. [[lkb 80]]
 - **Sonne:** mindestens den halben Tag. Sonst kümmern die Pflanzen und blühen nicht. **Bäume und Großsträucher** in direkter Nachbarschaft sind kritisch: Schatten, Wurzeln, Laub. Wird das tote Laub abgebaut, entsteht **Sauerstoffmangel** am Grund, im schlimmsten Fall **kippt** das Gewässer um. [[lkb 80]]
-- **Größe und Tiefe:** mindestens **30 m²** (ca. 6 × 5 m), damit sich die Zonen von der Flachwasserzone bis zur Tiefenzone anlegen lassen. Größere Teiche sind leichter zu pflegen und verlanden nicht gleich. Die **Mindesttiefe ist 70 cm**, damit auch in harten Wintern unter dem Eis ein Rückzugsraum bleibt. **Tiefer als 100 cm** sollte ein Schulteich aus Sicherheitsgründen nicht sein. [[lkb 80]]
+- **Größe und Tiefe:** mindestens **30 m²** (ca. 6 × 5 m), damit sich die Zonen von der Flachwasserzone bis zur Tiefenzone anlegen lassen. Größere Teiche sind leichter zu pflegen und verlanden nicht gleich. Die **Mindesttiefe ist 70 cm**, damit auch in harten Wintern unter dem Eis ein Rückzugsraum bleibt. **Tiefer als 100 cm** sollte ein Schulteich aus Sicherheitsgründen nicht sein. [[lkb 80]] Dass unter dem Eis flüssiges Wasser bleiben kann, liegt an der **Dichteanomalie**: Wasser ist bei 4 °C am dichtesten, dieses schwere Wasser sammelt sich im Winter am Grund, während das leichtere Eis oben schwimmt und gegen weitere Abkühlung isoliert. Das setzt ein ausreichend tiefes Gewässer voraus. [[tpw 8]]
+- **Wassertiefe und Ertrinkungsschutz:** Die ökologisch begründete Mindesttiefe und die Sicherheitsvorgabe sind zu unterscheiden. Die gesetzliche Unfallversicherung empfiehlt für Schule und Hort höchstens **40 cm** Wassertiefe. Größere Tiefen bis 1,20 m verlangen besondere Schutzmaßnahmen, etwa eine mindestens 1 m breite, höchstens 40 cm tiefe Flachwasserzone mit anschließendem stabilem Teichgitter oder Zäune und Geländer an Ufern ohne Flachwasser. [[dguvau 35]] Ein Teich mit 70 bis 100 cm Tiefe liegt über der Empfehlung und braucht deshalb diese Sicherungen.
 - **Aushub:** Die Böschung ist höchstens **30° steil**, damit das Substrat nicht abrutscht. Der Teichrand liegt überall gleich hoch, das prüft man zum Beispiel mit einer Schlauchwaage. Mit dem Aushub lässt sich an anderer Stelle ein Hügel formen. [[lkb 81]]
 - **Abdichtung:** Bei einem Folienteich liegt eine mindestens 1 mm dicke **Folie** aus Kautschuk oder PVC auf Sand oder Teichvlies; sie wird in einem Stück bestellt und großzügig bemessen. Chlorhaltiges PVC ist aus Umweltgründen nicht empfehlenswert, aber günstiger als künstlicher Kautschuk (EPDM). Am Rand wird die Folie hochgeführt und mit Steinen oder Kies überdeckt: Diese **Kapillarsperre** verhindert, dass Wasser wie durch einen Docht aus dem Teich gesaugt wird. Alternativ dichtet man die Grube mit gestampftem Ton ab. [[lkb 81]]
 - **Substrat:** Auf die Abdichtung kommt eine etwa 10 cm dicke Schicht aus **Sand, Kies oder Rohboden**, keinesfalls Gartenboden oder gedüngte Erde: Überdüngung führt zu **Algenblüte und Eutrophierung**. [[lkb 81]]
 - Die Pflanzen werden in **Körbe mit Teicherde** gepflanzt und mit den Körben eingesetzt. **Erst nach der Pflanzung wird Wasser eingefüllt.** [[lkb 81]]
-- **Profil:** Sumpfzone (0–30 cm), Flachwasserzone (30–50 cm) und Tiefwasserzone (80–100 cm); zum Weg hin eine 1 m breite Flachwasserzone mit Trittsteinen und niedrigem Bewuchs und eine Absperrung, das entfernte Ufer z. B. mit Blumenbinse, Sumpf-Schwertlilie oder anderen hohen Stauden. Von einem Steg aus lassen sich die Wassertiere gut beobachten; seine Stützen stehen einbetoniert in einer Kunststoffwanne auf der Folie. [[lkb 80–81]]
+- **Profil:** Sumpfzone (0–30 cm), Flachwasserzone (30–50 cm) und Tiefwasserzone (80–100 cm); zum Weg hin eine 1 m breite Flachwasserzone mit Trittsteinen und niedrigem Bewuchs (als Ertrinkungsschutz höchstens 40 cm tief [[dguvau 35]]) und eine Absperrung, das entfernte Ufer z. B. mit Blumenbinse, Sumpf-Schwertlilie oder anderen hohen Stauden. Von einem Steg aus lassen sich die Wassertiere gut beobachten; seine Stützen stehen einbetoniert in einer Kunststoffwanne auf der Folie. [[lkb 80–81]]
 
 ### Pflanzen für den Gartenteich
 - Es werden **ausschließlich einheimische Arten** verwendet, nur dann haben auch die mit ihnen lebenden Tiere einen Vorteil. [[lkb 82]]
@@ -96,7 +101,7 @@ Bäume sind Persönlichkeiten: Sie füllen Räume, spenden Schatten und gleichen
 
 ### Hecken pflegen [[lkb 84]]
 - **Schnitthecken** (Hainbuche, Liguster, Feldahorn, Hartriegel, Eibe, Buchsbaum) brauchen regelmäßige Pflege. Ein schonender Pflegeschnitt ist ganzjährig erlaubt (§ 39 Bundesnaturschutzgesetz). Um brütende Vögel zu schonen, verzichtet man **vom 1. März bis 30. September** darauf. Ein Schnitt im **Winterhalbjahr** genügt. Die elektrische Heckenschere führt ein Erwachsener mit Sicherheitsausrüstung. Lebende Zäune aus Korbweide braucht mindestens einmal im Jahr Pflege.
-- **Naturgewachsene Hecken** brauchen weniger Pflege: Etwa alle **10 Jahre** werden die Sträucher **„auf den Stock gesetzt“**, also etwa kniehoch (60–90 cm) abgeschnitten, ebenfalls nicht zwischen 1. März und 30. September. Der Stock treibt aus schlafenden Knospen mehrfach aus, dort bauen heckenbrütende Vögel gern ihre Nester.
+- **Naturgewachsene Hecken** brauchen weniger Pflege: Etwa alle **10 Jahre** werden die Sträucher **„auf den Stock gesetzt“**, also etwa kniehoch (60–90 cm) abgeschnitten, ebenfalls nicht zwischen 1. März und 30. September: In dieser Zeit verbietet das Bundesnaturschutzgesetz den starken Schnitt, erlaubt sind nur schonende Form- und Pflegeschnitte. [[nabuheck 1]] Der Stock treibt aus schlafenden Knospen mehrfach aus, dort bauen heckenbrütende Vögel gern ihre Nester.
 - Der Gehölzschnitt dient als Füllung für Hochbeete, als Feuerholz, lange gerade Stöcke von Hasel oder Blutrotem Hartriegel als Rankhilfen oder für Stockbrot. **Niemals Stöcke vom Pfaffenhütchen** verwenden: giftig.
 
 Kleine Sprachecke: Die **Stockente** heißt so, weil sie gern in auf den Stock gesetzten Weiden nistet.
@@ -172,7 +177,7 @@ Wenig Substrat und Trockenheit lassen anspruchsvolle Pflanzen schlecht wachsen. 
 - Wasserpflanzen dürfe man in der Natur ausgraben. Viele sind selten und geschützt. [[lkb 82]]
 - Totholz sei Abfall. Es ist Lebensraum für Pilze, Käfer, Wildbienen und Wirbeltiere. [[lkb 78]]
 - Thuja und Kirschlorbeer seien gute Heckenpflanzen. Einheimische Gehölze sind besser. [[lkb 84]]
-- Hecken schneide man im Sommer. Vom 1. März bis zum 30. September verzichtet man darauf. [[lkb 84]]
+- Hecken dürfe man jederzeit auf den Stock setzen. Vom 1. März bis zum 30. September sind nur schonende Form- und Pflegeschnitte erlaubt. [[nabuheck 1]]
 
 ## Bilder
 ![Holzbiene an Schmetterlingsblüte](schulgarten/lebensraeume/holzbiene.webp)
@@ -275,7 +280,7 @@ Blütenstiel und Fruchtstiel vergleichen: Wohin wachsen sie?
 - der Laich: Der erste Laich im Frühjahr zeigt, dass sich die Geduld gelohnt hat [[lkb 84]]
 ### Hecken und Gehölze
 - die Hecke: bietet Sichtschutz, dämpft etwas den Lärm, filtert Staub und hält Wind ab [[lkb 84]]
-- die Schnitthecke: z. B. Hainbuche, Liguster, Feldahorn; braucht regelmäßige Pflege; vom 1. März bis 30. September kein Schnitt [[lkb 84]]
+- die Schnitthecke: z. B. Hainbuche, Liguster, Feldahorn; braucht regelmäßige Pflege; um brütende Vögel zu schonen, verzichtet man vom 1. März bis 30. September auf den Schnitt [[lkb 84]]
 - die naturgewachsene Hecke: braucht weniger Pflege; etwa alle 10 Jahre werden die Sträucher „auf den Stock gesetzt“ [[lkb 84]]
 - auf den Stock setzen: Sträucher etwa kniehoch (60–90 cm) abschneiden; der Stock treibt aus schlafenden Knospen mehrfach aus [[lkb 84]]
 - das Wildobst: Wildformen von Obst wie Wildbirne, Wildapfel, Vogelkirsche; dazu Gehölze mit essbaren Früchten wie Kornelkirsche, Sanddorn und Holunder [[lkb 85]]

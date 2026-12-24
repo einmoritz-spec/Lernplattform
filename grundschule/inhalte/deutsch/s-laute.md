@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Stimmhaftes und stimmloses s, ss nach kurzem Vokal, ß nach langem Vokal oder Doppellaut.
 lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8, kmk-d-sc2
 bild: deutsch/s-laute.svg
-buch: hgr 9–10, 48–49, 53–54 | ssf 19, 26, 78 | gsg 20, 58, 116, 119–120 | rdrreg 34, 48 | duddass 1 | betzdroll20 66–72, 112–118, 160 | mueller14 11 | aadgsanl 1 | bwrsr 11 | gramsverd 1
+buch: hgr 9–10, 48–49, 53–54 | ssf 19, 26, 78 | gsg 20, 58, 116, 119–120 | rdrreg 34, 48 | duddass 1 | betzdroll20 66–72, 112–118, 160 | mueller14 11 | aadgsanl 1 | bwrsr 11 | gramsverd 1 | galleszet 2
 schlagworte: s-Laute, ß, ss, stimmhaft, stimmlos, Eszett, das, dass, Verlängern, Auslautverhärtung
 ---
 ## Sachinfo
@@ -36,17 +36,19 @@ Beispiele aus dem Grundwortschatz NRW: *außerdem, draußen, Fuß, gießen, gro�
 
 Steht zwischen zwei Silben nur ein s-Laut, lassen sich drei Fälle unterscheiden: [[betzdroll20 67–70]]
 - **s:** stimmhaft nach langem Vokal (*Ro-se*).
-- **ß:** stimmlos nach langem Vokal oder Doppellaut (*Grü-ße*). Manchmal unterscheidet nur das zwei Wörter: *reisen* und *reißen*.
-- **ss:** nach kurzem Vokal, der s-Laut gehört zu beiden Silben (*wis-sen*).
+- **ß:** stimmlos nach langem Vokal oder Doppellaut (*Grü-ße*). Manchmal unterscheidet nur das zwei Wörter: *reisen* und *reißen*. [[betzdroll20 68]]
+- **ss:** nach kurzem Vokal, der s-Laut gehört zu beiden Silben (*wis-sen*). [[betzdroll20 69]]
 
-Folgt im Wortstamm auf das stimmlose s noch ein Konsonant, bleibt es beim einfachen s, auch nach langem Vokal oder Doppellaut: *Wüs-te, Geis-ter*. [[betzdroll20 68–69]] [[rdrreg 48]]
+Folgt im Wortstamm auf das stimmlose s noch ein Konsonant, bleibt es beim einfachen s, auch nach langem Vokal oder Doppellaut: *Wüs-te, Geis-ter*. [[betzdroll20 68–69]] [[rdrreg 48]] Der Grund liegt im Silbenbau: *ß* steht am Anfang der zweiten Silbe und gliedert dort das Wort (*hei-ßen*). Am Ende der betonten Silbe genügt das einfache *s*, um den stimmlosen Laut anzuzeigen. [[betzdroll20 68–69]]
+
+Endet ein Verb- oder Adjektivstamm auf *s, ss, ß, x* oder *z*, entfällt das *s* der Endung *-st*: *du reist, du hasst, du reißt, du sitzt, größte*. [[rdrreg 48]]
 
 ### Verlängern: s am Wortende
 Als **Auslautverhärtung** werden am Wort- oder Silbenende stimmlos gesprochene Phoneme /p/, /t/ und /k/, /s/ bezeichnet, die im (oft mit dem Vokal e) verlängerten Wort oder in der Verb-Grundform stimmhaft sind: *Los – Lose, liest – lesen* (ebenso *Sieb – Siebe, Rad – Räder, Weg – Wege, legt – legen*). Dieses Phänomen gehört zum **morphematischen Prinzip**. [[hgr 53]]
 
 Das morphematische Prinzip besteht darin, dass Morpheme, die kleinsten bedeutungstragenden Einheiten der Sprache, stets gleich geschrieben werden, damit Leserinnen und Leser die Bedeutung schnell erfassen können. Deshalb schreibt man *Los* mit s wie in *Lose*. [[hgr 10]]
 
-Auch bei *ss* und *ß* hilft das Verlängern: *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß). Nach langem Vokal oder Diphthong wird ß geschrieben, wenn im Wortstamm kein weiterer Konsonant folgt. [[rdrreg 34, 48]]
+Auch bei *ss* und *ß* hilft das Verlängern: *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß). Nach langem Vokal oder Diphthong wird ß geschrieben, wenn im Wortstamm kein weiterer Konsonant folgt. Kein ß steht dagegen in Wörtern mit Auslautverhärtung wie *Haus, Maus* und *Preis* (*Häuser, Mäuse, Preise*) und als Ausnahme in *aus*. [[rdrreg 48]]
 
 Bei einsilbigen Wörtern entscheidet die zweisilbige Form: *Gras* hat s wegen *Gräser*, *Kloß* hat ß wegen *Klöße*. Am Wort allein hört man den Unterschied nicht. [[betzdroll20 71]]
 
@@ -71,6 +73,9 @@ Die Probe hat Grenzen. Je nach Fall passt nur eines der Ersatzwörter, deshalb d
 Meist wird *das* geschrieben, wo *dass* stehen müsste; der umgekehrte Fehler ist selten. Hören oder aus Silben herleiten lässt sich das zweite s nicht. Kinder müssen also den Bau des Satzes erfassen und nicht nur ein einzelnes Wort lernen. [[betzdroll20 112–113]]
 
 Oft wird eine Verwechslung mit dem Relativpronomen vermutet. Untersuchungen an Texten sprechen eher dafür, dass Schreibende die Grenze zwischen den beiden Sätzen nicht wahrnehmen: Vor einem falschen *das* fehlt fast immer auch das Komma. Vor allem zwischen Klasse 4 und 6 gehen hinweisendes *das* und *dass* in Kindertexten noch ineinander über. [[betzdroll20 115–116]]
+
+### Entwicklung der ß-Schreibung
+Das *ß* (**Eszett**) ist aus Buchstabenverbindungen (**Ligaturen**) hervorgegangen: aus dem langen s (*ſ*) mit dem runden *s* und, vor allem in der Frakturschrift, aus dem langen s mit *z*. Bis zur Reform von 1996 hatte *ß* zwei Aufgaben: Es stand für den einfachen Konsonanten nach langem Vokal und Doppellaut, und es diente außerdem als grafische Variante von *ss*. Die zweite Verwendung wurde abgeschafft. [[galleszet 2]] Steht *ß* nicht zur Verfügung, schreibt man *ss*. In Großbuchstaben ist neben *SS* auch der Großbuchstabe *ẞ* möglich (*STRAẞE, STRASSE*). [[rdrreg 48]]
 
 ### Merkwörter
 Kinder, die stimmhaft und stimmlos nicht unterscheiden, sollten häufige Wörter mit ß als Merkwörter lernen. [[betzdroll20 70]] Ein Behelf für s-Laute nach langem Vokal oder Doppellaut: ß schreiben, wenn in der Wortfamilie ss oder tz vorkommt (*gießen – gegossen, Schweiß – schwitzen*). Wörter wie *Gruß, Fuß, Gras* und *Glas* müssen diese Kinder sich dagegen merken. [[bwrsr 11]]
@@ -131,7 +136,7 @@ In der Schweiz und in Liechtenstein kann man immer *ss* schreiben (*Straße – 
 - das Silbengelenk: ein Konsonant, der zu zwei Silben gehört und doppelt geschrieben wird (wis-sen) [[betzdroll20 69]]
 - das morphematische Prinzip: Morpheme werden stets gleich geschrieben, damit die Bedeutung schnell erfasst wird; deshalb schreibt man Los mit s [[hgr 10]]
 - das Morphem: kleinste bedeutungstragende Einheit der Sprache [[hgr 10]]
-- verlängern: auch bei ss und ß hilfreich (Fluss – Flüsse, Fuß – Füße) [[rdrreg 34, 48]]
+- verlängern: auch bei ss und ß hilfreich (Fluss – Flüsse, Fuß – Füße) [[rdrreg 48]] [[betzdroll20 71]]
 ### das oder dass?
 - der Artikel: das ist der bestimmte Artikel (das Hemd) [[gsg 20]]
 - das Demonstrativpronomen: hinweisendes Fürwort; zeigt auf etwas oder weist auf etwas Gesagtes hin [[gsg 58, 61]]

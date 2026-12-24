@@ -3,14 +3,14 @@ titel: Wasservögel
 bereich: natur
 klassen: 2, 3, 4
 kurz: Schwimmen, Gründeln und Tauchen, Schnäbel und Nahrung, Zugvögel und Brüten im Schilf – Vögel an Teich, Fluss und Küste.
-lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
+lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/voegel/eisvogel.webp
-buch: tpw 46–48, 64–119 | gwf 56–57, 62–63, 66–67, 76–77, 86–91 | berwvf 1
+buch: tpw 46–48, 64–119 | gwf 56–57, 62–63, 66–67, 76–77, 86–91 | berwvf 1 | spwasv 1 | nabwb 1 | nabuwund 1 | ubarams 3
 schlagworte: Wasservögel, Ente, Gründeln, Tauchen, Schwan, Gans, Schnabel, Seihen, Zugvogel, Wintergast, Schilf, Nest, Brutröhre, Eisvogel, Reiher, Kormoran, Haubentaucher, Möwe, Watvogel, Vogelschutz, feld Wasser
 feld: wasser
 ---
 ## Sachinfo
-Wasservögel sind Vögel, die ihre Nahrung am oder im Wasser finden und dort oft auch brüten. Das Buch stellt **98 Arten** vor, vom Höckerschwan bis zur Rohrammer. Allgemeines über Vögel (Federn, Körperbau, Vogelschutz im Garten) steht im Thema [Vögel](#/thema/sachunterricht/voegel). Hier geht es um das, was Vögel am Wasser besonders macht. Alles Folgende ist aus den Artporträts zusammengetragen. Die Steckbriefe aller Arten stehen unten im Arten-Browser. [[tpw 64–119]]
+Als **Wasservögel** bezeichnet man umgangssprachlich im engeren Sinn Vögel mit Schwimmfüßen, im weiteren Sinn auch andere Vögel, die im oder am Wasser leben. [[spwasv 1]] Verwandtschaftlich gehören sie zu ganz verschiedenen Gruppen, etwa Entenvögel, Reiher, Rallen, Möwen oder Singvögel, wie die Übersicht zeigt. Das Buch stellt **98 Arten** vor, vom Höckerschwan bis zur Rohrammer. Allgemeines über Vögel (Federn, Körperbau, Vogelschutz im Garten) steht im Thema [Vögel](#/thema/sachunterricht/voegel). Hier geht es um das, was Vögel am Wasser besonders macht. Alles Folgende ist aus den Artporträts zusammengetragen. Die Steckbriefe aller Arten stehen unten im Arten-Browser. [[tpw 64–119]]
 
 ### Die Gruppen im Überblick
 | Gruppe | Beispiele | Besonderes | Buchseiten |
@@ -66,13 +66,19 @@ Muscheln stehen bei der [[art Eiderente]] (zusammen mit Krebsen) und der [[art R
 
 Die Greifvögel packen ihre Beute mit den **Krallen**: Der [[art Seeadler]] greift Fische bis 5 kg von der Wasseroberfläche und zwingt Wasservögel durch mehrfache Angriffe zum wiederholten Abtauchen, bis sie müde sind. [[tpw 86–87]]
 
-### Gefieder und Wasser
+### Gefieder, Nässe und Kälte
+Vögel sind gleichwarm und müssen ihre Körpertemperatur von 38 bis 42 °C auch im kalten Wasser und im Winter halten. Bei Kälte plustern sie ihr Gefieder auf: Die eingeschlossene warme Luft wirkt wie ein Polster, und die kugelige Form hat im Verhältnis zum Volumen die kleinste Oberfläche, über die Wärme verloren geht. [[nabwb 1]] Außen schützen wetterfeste **Deckfedern** die darunter liegenden wärmenden **Daunen** vor Nässe. [[nabuwund 1]]
+
+**Warum Enten auf dem Eis nicht festfrieren:** In den unbefiederten Beinen liegt ein **Wundernetz** aus eng benachbarten feinen Blutgefäßen. Das warme Blut, das vom Körper in die Füße fließt, gibt seine Wärme an das kalte Blut ab, das zurückströmt. Nach diesem Prinzip des **Wärmetauschers** (Gegenstrom) bleiben die Füße zwar gut durchblutet, aber kalt: Sie verlieren kaum Wärme und schmelzen das Eis nicht an. Nur kranke oder verletzte Vögel, die sich lange nicht bewegen, können bei anhaltendem Frost einfrieren. [[nabuwund 1]]
+
 - Beim [[art Kormoran]] ist das Gefieder **nicht wasserabweisend**. Er muss es nach jedem Tauchgang trocknen und breitet dazu die Flügel aus. [[tpw 80–81]]
 - Gänse, Enten und Wasseramseln fetten dagegen ihr Gefieder mit dem Sekret der **Bürzeldrüse** ein. Reiher haben nur eine verkümmerte Bürzeldrüse; sie pudern ihr Gefieder mit dem Pulver ständig nachwachsender **Puderdunen**. [[gwf 67]]
 - Die Eiderente polstert ihr Nest mit Daunen. Das Buch erwähnt, dass der Mensch diese Daunen als Füllung für Federbetten und Jacken nutzt. [[tpw 74–75]]
 - Viele Arten haben ein **Prachtkleid** und ein unscheinbareres **Schlichtkleid**. Bei der [[art Stockente]] hat das Männchen im Prachtkleid einen metallisch grünen Kopf mit weißem Halsring, das Weibchen ist bräunlich. [[tpw 68–69]]
 
 ### Zugvögel, Wintergäste und Jahresvögel
+Zugvögel ziehen in erster Linie nicht wegen der Kälte fort, sondern weil im Winter die Nahrung knapp wird. [[nabuwund 1]] Zwischen Fortziehen und Bleiben gibt es Zwischenformen: **Strichvögel**, zu denen auch Enten zählen, weichen schlechten Witterungsverhältnissen nur über kurze Strecken aus, bei **Teilziehern** zieht nur ein Teil der Tiere. Weil es wärmer wird, ziehen manche Arten heute kürzere Strecken oder gar nicht mehr. Der Zug kostet viel Energie und ist gefährlich, unter anderem durch veränderte Lebensräume in den Wintergebieten, Schlechtwetter und illegalen Vogelfang. [[nabwb 1]]
+
 Nicht alle Vögel am Wasser sind das ganze Jahr hier:
 
 | Typ | Beispiele aus den Porträts | Beleg |
@@ -116,6 +122,7 @@ Viele Wasservögel zeigen auffällige Balz: der **Pinguintanz** der Haubentauche
 Einige Gänse haben sich bei uns erst durch den Menschen verbreitet: die [[art Kanadagans]] (ab dem 17. Jahrhundert als Parkvogel aus Nordamerika), die [[art Nilgans]] (aus Afrika, im 18. Jahrhundert in England eingebürgert) und die [[art Rostgans]] (stammt von Parktieren ab, Heimat Zentralasien). [[tpw 66–69]]
 
 ### Schutz und Beobachten
+- **Internationaler Schutz:** Die **Ramsar-Konvention** von 1971 ist das Übereinkommen über Feuchtgebiete von internationaler Bedeutung, insbesondere als Lebensraum für Wasser- und Watvögel. [[ubarams 3]]
 - **Störungen vermeiden:** Wasservögel nie an ihren Nestern stören, sonst gefährdet man den Bruterfolg. Beobachten am besten mit dem Fernglas (8–10-fach); Beobachtungsstationen („Hides“) und Aussichtstürme erlauben Nähe ohne Störung. [[tpw 48]] [[tpw 51–52]]
 - **Lebensräume erhalten:** Kiebitze brauchen Flächen mit sehr kurzer Vegetation zum Brüten. Flussseeschwalben nutzen an Seen und Flüssen künstliche Inseln und Flöße als Brutplätze. Die Rohrdommel ist auf ausgedehnte, mehrjährige Schilfbestände angewiesen. Der Flussregenpfeifer brütet auch in Kiesgruben. [[tpw 90–93]] [[tpw 82–83]] [[tpw 108–109]]
 - **Müll:** Junge Basstölpel verenden immer wieder in den Maschen von Plastiknetzen, mit denen die Altvögel die Nester auspolstern. [[tpw 80–81]]

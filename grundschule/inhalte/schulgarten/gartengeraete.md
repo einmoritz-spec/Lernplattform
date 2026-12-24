@@ -6,7 +6,7 @@ kurz: Werkzeuge kennen, richtig benutzen, pflegen – und Regeln für die Sicher
 lehrplan: th26-sg-4, th10-sg-2, pr-te-tb2
 bild: schulgarten/buch/geraete-lkb29.webp
 laender: th
-buch: lkb 22, 29–31, 115–116 | mat 1.9 | gaf 43, 51 | lkb 32, 139
+buch: lkb 22, 29–31, 115–116 | mat 1.9 | gaf 43, 51 | lkb 32, 139 | moelkg 44 | dguv3 12 | dguv81 21 | gischn 1 | giplatz 1 | ubapak 1–3, 3
 schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkelle, Gießkanne, Schubkarre, Gartenschere, Sicherheit, Handschuhe, Giftpflanzen, Unfall
 ---
 ## Sachinfo
@@ -43,6 +43,11 @@ Die unterschiedlichen Arbeiten erfordern das jeweils passende Werkzeug. Für die
 - **Großgeräte:** Bei vielen Gehölzen kann ein Gartenhäcksler sinnvoll sein, größere Rasenflächen brauchen einen Rasenmäher, bei nur zweimaliger Mahd im Jahr einen Balken- oder Kreiselmäher. Die Anschaffung stimmt man wegen der knappen Budgets mit Schulträger oder Hausmeister ab; wegen der besonderen Sicherheitsmaßnahmen setzt meist der kommunale Bauhof oder der Hausmeister sie ein.
 - Neue Gärten bekommen ihre Geräte nach und nach, z. B. durch Elternspenden oder Sponsoring örtlicher Gartenbaubetriebe.
 
+### Wie Werkzeuge Kraft sparen
+Viele Gartengeräte sind **Hebel**. Jeder Hebel hat einen **Drehpunkt**, einen **Kraftarm**, an dem man drückt oder hebt, und einen **Lastarm**, an dem die Wirkung entsteht. Beim **zweiseitigen Hebel** liegen Kraft- und Lastarm auf verschiedenen Seiten des Drehpunkts, wie bei einer Schere oder Zange. Beim **einseitigen Hebel** liegen sie auf derselben Seite, wie bei der Schubkarre. [[moelkg 44]]
+
+Es gilt das **Hebelgesetz**: Kraft mal Kraftarm ist gleich Last mal Lastarm. Je länger der Kraftarm im Vergleich zum Lastarm ist, desto weniger Kraft braucht man. Deshalb lässt sich mit langen Griffen und nahe am Drehpunkt leichter schneiden. Die Ersparnis hat ihren Preis, denn die Hände müssen dafür einen längeren Weg zurücklegen. [[moelkg 44]]
+
 ### Richtig arbeiten [[lkb 31]]
 Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt. Geräte müssen robust sein, und doch überschätzen viele ihre Stabilität: Schon zahlreiche Spaten sind beim Hebeln zerbrochen. Den Spaten setzt man vor allem in schweren Böden so an, dass nur eine **kleine Bodenmenge** bewegt wird; dann verkantet er nicht.
 
@@ -52,10 +57,12 @@ Die wichtigsten Gefahrenquellen sind **offene Wasserflächen**, **giftige Pflanz
 - Werkzeuge müssen so benutzt, befördert oder abgelegt werden, dass sie weder den Benutzer noch andere verletzen können. Beispiel aus dem Buch: Eine liegen gelassene Harke, auf die jemand tritt, schlägt mit dem Stiel an den Kopf.
 - Bei Unfällen in Gartenberufen stehen Handgeräte wie Gartenschere, Messer, Hammer und Spaten an der Spitze.
 - Die **Schulgartenordnung** soll auf den sicheren Umgang verweisen. Zur Feststellung von Gefahren sind regelmäßig Gefährdungsbeurteilungen durchzuführen; über bekannte Gefahren werden die Betroffenen durch Sicherheitsunterweisungen regelmäßig informiert (Hinweise: „Richtlinien zur Sicherheit im Unterricht“ der KMK, „Handbuch der Arbeitssicherheit“ der Gartenbau-Berufsgenossenschaft).
-- Elektrische Anlagen, Kabel und Elektrowerkzeuge müssen laut Arbeitsschutzgesetz (ArbSchG) und Unfallverhütungsvorschrift (BGV A3) regelmäßig überprüft werden.
+- Elektrische Anlagen, Kabel und Elektrowerkzeuge müssen laut Arbeitsschutzgesetz (ArbSchG) und Unfallverhütungsvorschrift (BGV A3) regelmäßig überprüft werden. [[lkb 22]] Die frühere BGV A3 heißt heute **DGUV Vorschrift 3**. [[dguv3 12]]
 - Größere Geräte wie Mäher oder Häcksler dürfen nur von eingewiesenen Erwachsenen mit Sicherheitsschuhen, gegebenenfalls Gehörschutz und Schutzbrille bedient werden.
-- Teiche sollten sich entfernt von Wege- und Spielbereichen befinden und vor allem in den Uferbereichen gesichert werden, z. B. durch eine Einfriedung, ein Geländer oder bei einer Wassertiefe von maximal 1,2 m durch eine Flachwasserzone, die mindestens einen Meter in das Gewässer hineinreicht.
-- Auf giftige Pflanzen mit hohem Gefahrenpotenzial wie Pfaffenhütchen, Stechpalme, Seidelbast oder Goldregen sollte in Spielbereichen unbedingt verzichtet werden.
+- Teiche sollten sich entfernt von Wege- und Spielbereichen befinden und vor allem in den Uferbereichen gesichert werden, z. B. durch eine Einfriedung, ein Geländer oder bei einer Wassertiefe von maximal 1,2 m durch eine Flachwasserzone, die mindestens einen Meter in das Gewässer hineinreicht. [[lkb 22]] In den Durchführungsanweisungen zur Unfallverhütungsvorschrift Schulen gilt eine solche Wasseranlage am Rand des Pausenhofs als Beispiel für sichere Gestaltung, wenn die mindestens 1 m breite Flachwasserzone höchstens 0,40 m tief ist. [[dguv81 21]]
+- Auf giftige Pflanzen mit hohem Gefahrenpotenzial wie Pfaffenhütchen, Stechpalme, Seidelbast oder Goldregen sollte in Spielbereichen unbedingt verzichtet werden. [[lkb 22]]
+- **Verletzungen und Tetanus:** Bei einer Schnittwunde sollte der Impfschutz gegen **Tetanus** (Wundstarrkrampf) überprüft und bei Bedarf aufgefrischt werden. [[gischn 1]] Empfohlen ist eine Auffrischung alle zehn Jahre, bei sehr tiefen oder verschmutzten Wunden schon dann, wenn die letzte Impfung länger als fünf Jahre zurückliegt. [[giplatz 1]]
+- **Schadstoffe in Griffen:** Griffe aus Gummi, weichem PVC oder schwarzem Kunststoff können **PAK** (polyzyklische aromatische Kohlenwasserstoffe) enthalten, von denen viele krebserregend sind (Stand 2010). [[ubapak 1–3]] Ein Warnzeichen ist ein starker Geruch nach Gummi oder Öl; das freiwillige **GS-Zeichen** wird an Produkte vergeben, die auch auf PAK geprüft sind. [[ubapak 3]]
 
 ### Giftpflanzen
 Mit zunehmender Naturentfremdung geht das Wissen über den richtigen Umgang mit Giftpflanzen verloren; dann ist keine realistische Einschätzung mehr möglich und es entsteht leicht Hysterie. Die Gefahr sollte weder über- noch unterschätzt werden: Kleine Kinder stecken alles in den Mund (das kann nur eine Aufsichtsperson verhindern), ältere naschen aus Neugier eine giftige Beere, Jugendliche „experimentieren“ z. B. mit Engelstrompete oder Stechapfel. Tödliche Vergiftungen entstehen eher durch **Verwechslungen**, etwa wenn Herbstzeitlose oder Maiglöckchen mit Bärlauch verwechselt und in großer Menge gegessen werden. Paracelsus: Allein die Dosis macht das Gift – der Übergang von der Heil- zur Giftpflanze ist fließend. [[lkb 115]]

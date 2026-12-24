@@ -5,26 +5,26 @@ klassen: 3, 4
 kurz: Schaltzeichen und Schaltplan, Leiter und Nichtleiter, Reihen- und Parallelschaltung, Fehlersuche, Licht und Motor einbauen.
 lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-nawi-tb3
 bild: werken/schaltzeichen.svg
-buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26, 24 | lpwe26 19, 18 | leizl 1 | leirp 1 | suprasy 1 | moeller18 165–166 | isbsz 1 | leimod 1 | haifoe 473 | leifrag 1 | fauled 5 | leikabel 1 | scilu 1, 3–4 | nawiein 1 | dshweb 1 | vdekind 1 | nbwstrom 1
+buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26, 24 | lpwe26 19, 18 | leizl 1 | leirp 1 | suprasy 1 | moeller18 165–166 | isbsz 1 | leimod 1 | haifoe 473 | leifrag 1 | fauled 5 | leikabel 1 | scilu 1, 3–4 | nawiein 1 | dshweb 1 | vdekind 1 | nbwstrom 1 | leiatom 1 | leikreis 1 | leisst 1 | leiwid 1 | leiundod 1 | leiled 1 | leikurz 1 | ubaenhh 37
 werkzeug: stromkreis
 laender: th
 schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, Minuspol, Leitung, Kabel, Schalter, Taster, Glühlampe, LED, Motor, Summer, Schaltzeichen, Schaltplan, Leiter, Nichtleiter, Isolator, Reihenschaltung, Parallelschaltung, Funktionsprobe, Fehlersuche, Kurzschluss, Sicherheit
 ---
 ## Sachinfo
-### Schutzmaßnahmen und Werkzeuge [[swk 20, 23–24, 40, 43]]
-- Vor dem Arbeiten: **Belehrung über Schutzmaßnahmen zum Umgang mit elektrischem Strom** – ausschließlich Nutzung der **Schülerstromversorgung**. Zum Testen der Leitfähigkeit: Flachbatterie/zentrale Stromversorgung bis 24 Volt.
-- **Recherchieren und Besprechen von Schutzmaßnahmen und Verhaltensweisen im Umgang mit elektrischem Strom** anhand von Experimenten zur Leitfähigkeit der Materialien.
-- **Ziehen von Schlussfolgerungen** aus den gewonnenen Ergebnissen hinsichtlich der Leitfähigkeit der Materialien (z. B. Kunststoffhüllen bei Kabeln und Werkzeugen, Schutzmaßnahmen).
-- **Erstellen eines Schaltplanes** mit Hilfe vorgegebener Bauteile.
-
-| Arbeitsmittel | Verwendungszweck in der Grundschule |
-|---|---|
-| **Abisolierzange** | Vorbereitung von Leitungen für die Arbeit am einfachen Stromkreis |
-| **Seitenschneider** | Trennen von Draht, Litze etc. |
-| **Lötkolben** (mit Zubehör) | für Reparaturarbeiten |
-
 ### Der einfache Stromkreis
 Ein Stromkreis besteht aus einer **Energiequelle**, **Leitungen** und einem **Verbraucher** und funktioniert nur, wenn er **geschlossen** ist; ein **Schalter** unterbricht den Stromfluss. [[bfstrom 2, 3]] In der Handreichung wird ausschließlich die **Schülerstromversorgung** genutzt (Flachbatterie oder zentrale Stromversorgung bis 24 Volt). [[swk 20, 23]]
+
+### Was im Stromkreis passiert
+In Metallen geben die Atome Elektronen ab. Diese **freien Elektronen** können sich zwischen den ortsfesten, positiv geladenen **Atomrümpfen** bewegen. Schließt man den Leiter an die Pole einer Stromquelle an, bewegen sie sich in Richtung Pluspol, und der Minuspol liefert Elektronen nach. In **Isolatoren** sind die Elektronen dagegen an ihr Atom gebunden. [[leiatom 1]]
+
+Drei Größen beschreiben den Stromkreis:
+- **Spannung** (Volt): kennzeichnet die „Stärke“ der Quelle und ist die Ursache für den Strom. [[leikreis 1]]
+- **Stromstärke** (Ampere): die elektrische Ladung, die je Sekunde durch den Leiterquerschnitt fließt. [[leisst 1]]
+- **Widerstand** (Ohm): Lässt ein Stromkreis bei gleicher Spannung den kleineren Strom zu, hat er den größeren Widerstand. [[leiwid 1]]
+
+Aus Spannung und Stromstärke ergibt sich die **Leistung** eines elektrischen Geräts, also die je Zeit umgesetzte Energie: Watt = Volt × Ampere. [[ubaenhh 37]]
+
+Die **technische Stromrichtung** ist vom Plus- zum Minuspol festgelegt. Die Elektronen bewegen sich in Gegenrichtung, vom Minus- zum Pluspol. [[leisst 1]]
 
 ### Schaltzeichen und Schaltplan
 Mit Symbolen lassen sich Schaltungen übersichtlich zeichnen. [[suprasy 1]] Die Kinder kennen die genormten **Symbole** für Spannungsquelle, Leitung, Schalter, Glühlampe und Motor [[lpwe10 24]] und lesen damit den Schaltplan eines einfachen Stromkreises. [[lpwe26 19]] So sehen sie aus: [[isbsz 1]]
@@ -41,18 +41,41 @@ Mit Symbolen lassen sich Schaltungen übersichtlich zeichnen. [[suprasy 1]] Die 
 ### Leiter und Nichtleiter
 In der Handreichung wird die Leitfähigkeit verschiedener Materialien mit Leitungsdrähten, Glühlampe, Fassung und Flachbatterie getestet [[swk 23]]: **Metalle** leiten meist, **Kunststoff** und **Holz** verhindern den Stromfluss. [[bfstrom 4]]
 - **Leiter:** Metalle (Kupfer, Eisen, Aluminium – Büroklammer, Münze, Alufolie, Schlüssel), Graphit (Bleistiftmine). [[scilu 4]]
-- **Nichtleiter (Isolatoren):** Kunststoff, Gummi, Holz, Glas, Papier, Stoff, Wolle.
+- **Nichtleiter (Isolatoren):** Kunststoff, Holz, Glas [[scilu 4]], Papier und Textilien. [[scilu 1, 4]]
 Kabel bestehen deshalb aus einem **Kupferdraht** (Leiter) mit einer **Kunststoffhülle** (Isolator) [[leikabel 1]]: Innen leitet das Metall, außen isoliert die Hülle. [[scilu 4]]
 
 ### Reihen- und Parallelschaltung
 - **Reihenschaltung:** Lämpchen hintereinander – sie leuchten schwächer als eines allein [[leizl 1]]; dreht man eins heraus, gehen alle aus. [[leirp 1]]
-- **Parallelschaltung:** Lämpchen nebeneinander – an jedem liegt die gleiche, volle Spannung. [[leirp 1]]
+- **Parallelschaltung:** Lämpchen nebeneinander – an jedem liegt die gleiche, volle Spannung. [[leirp 1]] Dreht man eins heraus, leuchten die anderen weiter. [[leirp 1]]
+
+### Schaltungen mit zwei Schaltern
+- **UND-Schaltung:** Damit Strom fließt, müssen alle Schalter geschlossen sein; die Lampe leuchtet nur, wenn der eine **und** der andere Schalter geschlossen ist. [[leiundod 1]]
+- **ODER-Schaltung:** Es genügt, dass einer der Schalter geschlossen ist. [[leiundod 1]]
+- **Wechselschaltung:** Mit zwei Umschaltern lässt sich die Lampe von zwei Stellen aus schalten: Egal welchen man betätigt, eine ausgeschaltete Lampe leuchtet danach und eine leuchtende geht aus. [[leiundod 1]]
+
+### Leuchtdiode (LED)
+Eine **Leuchtdiode** leuchtet nur, wenn sie in **Durchlassrichtung** angeschlossen ist. [[leiled 1]] Sie hat einen Plus- und einen Minuspol; das längere Beinchen ist der Pluspol. [[scilu 3]]
+
+### Kurzschluss
+Verbindet ein Draht die beiden Pole direkt, ohne Verbraucher, entsteht ein **Kurzschluss**: Die Batterie kann sich stark erhitzen und sogar explodieren, der Draht kann durchbrennen. [[scilu 1]] Legt man ein Kupferkabel parallel zu einem Lämpchen, fließt durch den Lampenzweig fast kein Strom mehr, und das Lämpchen erlischt, weil der größere Teil der Ladungen den besser leitenden Weg nimmt. [[leikurz 1]]
 
 ### Sicherheit
 - Strom aus der **Steckdose** darf nicht für Experimente genutzt werden [[bfstrom 2]] – bereits 230 Volt Wechselspannung können tödlich sein. [[suvast 1]]
 - Batterie **nicht kurzschließen** (Pole direkt verbinden): Sie kann sich stark erhitzen und sogar explodieren, der Draht kann durchbrennen [[scilu 1]].
 - Keine beschädigten Kabel oder Geräte benutzen und Geräte nicht in der Nähe von Wasser bedienen [[dshweb 1]].
 - Abstand zu Oberleitungen der Bahn und zu Hochspannungsleitungen [[vdekind 1]]; Drachen mit mehreren hundert Metern Abstand zu Freileitungen [[nbwstrom 1]] steigen lassen.
+
+### Schutzmaßnahmen und Werkzeuge [[swk 20, 23–24, 40, 43]]
+- Vor dem Arbeiten: **Belehrung über Schutzmaßnahmen zum Umgang mit elektrischem Strom** – ausschließlich Nutzung der **Schülerstromversorgung**. Zum Testen der Leitfähigkeit: Flachbatterie/zentrale Stromversorgung bis 24 Volt.
+- **Recherchieren und Besprechen von Schutzmaßnahmen und Verhaltensweisen im Umgang mit elektrischem Strom** anhand von Experimenten zur Leitfähigkeit der Materialien.
+- **Ziehen von Schlussfolgerungen** aus den gewonnenen Ergebnissen hinsichtlich der Leitfähigkeit der Materialien (z. B. Kunststoffhüllen bei Kabeln und Werkzeugen, Schutzmaßnahmen).
+- **Erstellen eines Schaltplanes** mit Hilfe vorgegebener Bauteile.
+
+| Arbeitsmittel | Verwendungszweck in der Grundschule |
+|---|---|
+| **Abisolierzange** | Vorbereitung von Leitungen für die Arbeit am einfachen Stromkreis |
+| **Seitenschneider** | Trennen von Draht, Litze etc. |
+| **Lötkolben** (mit Zubehör) | für Reparaturarbeiten |
 
 ### Strom im Werkstück
 Mit dem Stromkreis werden Werkstücke lebendig: Beleuchtung in einer Puppenstube, Gespensterburg oder Schatztruhe, Laterne, Frage-Antwort-Spiel mit Signallampe, **Heißer Draht** (Geschicklichkeitsspiel), Motor an Seilwinde oder Kran. [[lpwe10 26]]

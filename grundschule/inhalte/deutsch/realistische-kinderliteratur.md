@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Geschichten, die so passieren könnten – Lebenswelt wiedererkennen, Fremdes verstehen und darüber ins Gespräch kommen.
 lehrplan: lsa-d34-erschliessen, lsa-d34-textwissen, he-d-rezipieren, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/realistische-kinderliteratur.svg
-buch: kruse12 4–7 | spin10 193–194 | spin06ll 5
+buch: kruse12 4–7 | spin10 193–194 | spin06ll 5 | staiger22 18 | thi 222, 221–222 | ewers70 1 | gessnerkj 1 | bpbemil 1
 schlagworte: realistische Kinderliteratur, Kinderroman, problemorientierter Kinderroman, psychologischer Kinderroman, tragikomischer Kinderroman, Problembilderbuch, Lebensweltbezug, Perspektivenübernahme, Empathie, Alterität, fantastisch, Hirbel, Rico, Lesetagebuch
 ---
 ## Sachinfo
@@ -14,6 +14,13 @@ schlagworte: realistische Kinderliteratur, Kinderroman, problemorientierter Kind
 Im Alltag nennen wir realistisch, was machbar oder zumindest wahrscheinlich ist. Bei literarischen Texten heißt das: Das Erzählte lässt sich mit unserem Verständnis von Wirklichkeit vereinbaren. Kommen Übersinnliches, Magisches oder Märchenhaftes ins Spiel, sprechen wir von **fantastischer** Literatur – dort tummeln sich Feen, Hexen und Monster in Welten, in denen das Unmögliche möglich wird. Realistische Literatur bezieht sich dagegen auf die empirische, reale Welt und versucht sie mit vielen Darstellungsmitteln zu erfassen – die äußere Wirklichkeit ebenso wie Gedanken, Gefühle, Sehnsüchte und Träume.
 
 Auch für das Bilderbuch gilt diese Unterscheidung: Eine Geschichte ist möglich (Realistik) oder nach unserem Wirklichkeitsmodell nicht möglich (Fantastik). [[staiger22 18]] Im erzählenden Bilderbuch mischen sich beide Ebenen auffallend häufig. [[thi 222]]
+
+### Die Wende um 1970 [[ewers70 1]]
+Ein schon früher erfolgreiches Kinderbuch mit einer Handlung ohne Fantastisches ist Erich Kästners *Emil und die Detektive* (1929). Es erzählt, wie ein Junge in Berlin zusammen mit anderen Kindern den Mann verfolgt, der ihm sein Geld gestohlen hat. Der selbstständig handelnde Kindertyp dieses Buches löste das bis dahin bestimmende Ideal des gehorsamen Kindes ab. [[bpbemil 1]]
+
+Um 1970 beginnt für die Kinder- und Jugendliteratur im westlichen deutschsprachigen Raum eine neue Ära. Die moderne Kinderliteratur davor wollte die Kindheit als eigene **Gegenwelt** zur Erwachsenenwelt darstellen. Das neue Kindheitsbild betont dagegen, was Kinder und Erwachsene gemeinsam haben. [[ewers70 1]] Erzählt werden nun auch Beziehungsprobleme der Eltern, Scheidung, die Berufstätigkeit der Mutter oder die Arbeitslosigkeit des Vaters. Zur bevorzugten Form wird der **psychologische Roman** mit Ich-Erzählung, personalem Erzählen und innerem Monolog. [[ewers70 1]]
+
+In den 1970er-Jahren kommt auch die **problemorientierte** Kinder- und Jugendliteratur auf. Sie ist sozialkritisch ausgerichtet, erzählt gesellschaftliche Probleme in einer wirklichkeitsnahen, beispielhaften Geschichte und öffnet sich für zuvor tabuisierte Stoffe wie Krieg, Faschismus, Arbeitslosigkeit, Gewalt oder Drogen. [[gessnerkj 1]] Kritisch ist daran, dass die Interessen der jungen Lesenden hinter das Problem zurücktreten und sich die Texte eher an den Erziehungsabsichten der Erwachsenen orientieren. Nach heutiger Auffassung reicht ein aktuelles Thema allein nicht mehr aus. [[gessnerkj 1]]
 
 ### Spielarten des realistischen Kinderromans [[kruse12 4–5]]
 - **Problemorientiert:** Peter Härtlings *Das war der Hirbel* (1973) erzählt ungeschönt vom Leben eines kranken Jungen im Kinderheim – mit Mitteln von Reportage, Bericht und Kommentar. Eine so wertungsfreie Darstellung war damals neu.
@@ -40,7 +47,7 @@ Kinder mögen, was „wahr“ ist oder sein könnte: Ihr Weltwissen und ihre Erf
 ## Typische Fehler
 - Das Buch wird nur als Anlass für ein Sachgespräch über Krankheit, Behinderung oder Scheidung gelesen. [[kruse12 5]]
 - „Realistisch“ heiße „wirklich passiert“. Die Geschichte ist erfunden, sie könnte aber so geschehen. [[kruse12 4]]
-- Kinder ordnen dem Text einfach eigene Alltagserfahrungen zu, statt genau hinzusehen, wie es im Buch ist. [[spin06ll 5]]
+- Kinder ordnen dem Text einfach eigene Alltagserfahrungen zu, statt genau hinzusehen, wie es im Buch ist. [[spin06ll 8]]
 
 ## Bilder
 ![Realistische Kinderliteratur](deutsch/realistische-kinderliteratur.svg)

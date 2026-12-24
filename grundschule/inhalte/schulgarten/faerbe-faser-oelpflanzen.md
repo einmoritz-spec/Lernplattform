@@ -6,12 +6,14 @@ kurz: Mit Pflanzen färben, Fasern aus Brennnesseln gewinnen und Öl aus Samen: 
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb5, pr-ne
 bild: schulgarten/faerben.svg
 laender: th
-buch: lkb 105–107 | mat 4.27 | risu 30–31
+buch: lkb 105–107 | mat 4.27 | risu 30–31 | spbeizen 1 | spfarbst 1 | dmanilin 1 | ubafaser 41, 65, 65–66 | ubaklh 23 | dwwaid 1 | ubabvt 76
 schlagworte: Färbepflanzen, Naturfarben, Färben, Beizen, Flotte, Färberröte, Krapp, Saflor, Färberwaid, Färbergarten, Faserpflanzen, Brennnessel, Fasernessel, Saat-Lein, Ölpflanzen, Sonnenblume, Raps, Olive, Fettfleckprobe, Wolle, Baumwolle
 ---
 ## Sachinfo
 ### Färben mit Pflanzenfarben [[lkb 105]]
 Das Färben mit Pflanzenfarben ist **so alt wie die Menschheit**. Blüten und Früchte, aber auch Wurzeln, Stängel, Rinde und Blätter enthalten **Farbstoffe und Pigmente** in unterschiedlicher Zusammensetzung. Es können ganz unterschiedliche Farbtöne gewonnen werden, je nachdem, welcher Stoff und welches Farbbad (**Flotte**) verwendet wird.
+
+Bis ins 19. Jahrhundert stellte man Farben aus pflanzlichen Rohstoffen, vor allem **Indigo** und **Krapp**, sowie aus Mineralien her. 1856 gelang William Henry Perkin der erste synthetische **Teerfarbstoff** (ursprünglich Anilinfarbe genannt), und Indigo und Krapp verloren schnell an Bedeutung. Die billig herzustellenden Teerfarben machten farbige Kleidung, die vorher der Oberschicht vorbehalten war, für die breite Bevölkerung erschwinglich. [[dmanilin 1]]
 
 ### Färbepflanzen anbauen
 Der Anbau von Färbepflanzen ist eine **anspruchsvolle Aufgabe**. [[lkb 105]]
@@ -29,16 +31,23 @@ Bei vielen Färbepflanzen geben die deutschen und die wissenschaftlichen Namen e
 | Färber-Ginster | Genista tinctoria |
 | Färber-Hundskamille | Anthemis tinctoria |
 | Färber-Distel (Saflor) | Carthamus tinctorius |
-| Färber-Scharte | Serrulata tinctoria |
+| Färber-Scharte | Serratula tinctoria |
 | Färber-Resede (Färber-Wau) | Reseda luteola |
 | Färber-Knöterich | Persicaria tinctoria |
 | Färber-Meier | Asperula tinctoria |
+
+Der **Färberwaid** ist ein Kreuzblütler mit kleinen gelben Blüten, bläulich grünen Blättern und Schotenfrüchten. Aus ihm wird ein blauer Farbstoff gewonnen. [[dwwaid 1]]
 
 ### Stoffe zum Färben [[lkb 106]]
 Baumwolle, Wolle und Seide eignen sich unterschiedlich gut zum Färben.
 - **Baumwolle, Leinen und Nessel** bestehen aus pflanzlichen **Zellulosefasern**.
 - **Wolle und Seide** sind Fasern tierischen Ursprungs und aus **Eiweiß** aufgebaut.
 - In der Regel werden Stoffe vor dem Färben **vorbehandelt (gebeizt)**, damit die Färbung von Dauer ist.
+
+### Was beim Beizen und Küpen geschieht
+Beim **Beizen** wird die Faser mit der Lösung eines Metallsalzes getränkt, zum Beispiel eines Aluminium- oder Eisensalzes. Daraus entstehen auf der Faser fein verteilte Metallhydroxide. Farbstoffe mit passenden Atomgruppen (etwa OH- oder COOH-Gruppen) binden an das Metall und bilden unlösliche, farbige **Komplexverbindungen**, sogenannte **Farblacke**. [[spfarbst 1]] Weil sich der Farbstoff nicht mehr in Wasser löst, hält die Färbung. Die Farbe hängt auch vom Metall ab: **Alizarin**, ein Farbstoff aus der Krappwurzel, färbt mit Aluminium rot, mit Eisen violett. [[spbeizen 1]] [[spfarbst 1]]
+
+Der blaue Farbstoff **Indigo** wird anders aufgebracht, in der **Küpenfärbung**. Er ist wasserunlöslich. Ein Reduktionsmittel verwandelt ihn in eine lösliche, fast farblose Form, mit der die Faser getränkt wird. An der Luft oxidiert diese wieder zum unlöslichen Farbstoff, der nun in der Faser festsitzt. [[spfarbst 1]]
 
 ### Ein einfaches Färbeverfahren [[lkb 106]]
 Zum Färben von **100 g Stoff** werden etwa **400 g Pflanzenteile** benötigt.
@@ -56,14 +65,19 @@ Der Essener Künstler Peter Reichenbach gründete 2006 die Initiative **„seven
 - Die Färbergärten sind ein leicht durchführbares Modellprojekt zur **Partizipation**, wie sie die Bildung für nachhaltige Entwicklung fordert.
 
 ### Faserpflanzen
-Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht angebaut** werden. [[lkb 106]]
+Nach dem Teil der Pflanze unterscheidet man **Samenfasern** wie Baumwolle und **Bastfasern** wie Flachs, Hanf und Nessel. [[ubafaser 41, 65]] Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht angebaut** werden. [[lkb 106]]
 - **Hanf** scheidet im Schulgarten aus gesetzlichen Gründen aus, obwohl er als Faserhanf landwirtschaftlich angebaut wird. [[lkb 106]]
 - **Saat-Lein** (Linum usitatissimum) hat in letzter Zeit wieder an Bedeutung gewonnen. Er ist aber schwierig zu verarbeiten und eignet sich im Schulgarten in erster Linie als **Blickfang**. [[lkb 106–107]]
 - Im schulischen Bereich kann die **Große Brennnessel** (Urtica dioica) für die Fasergewinnung verwendet werden. Aus einer besonderen Zuchtform, der **Fasernessel**, wird noch heute Nesselgewebe hergestellt. [[mat 4.27]]
 
+**Bastfasern** muss man nach der Ernte vom inneren Stängel und von der äußeren Schale trennen. Dieser **Aufschluss** geschieht mechanisch, chemisch, biologisch oder mit Dampf. Bei der **Wasserröste** und der **Tauröste** wirken Mikroorganismen und Feuchtigkeit auf die Stängel ein und entfernen die Pektine und Hemicellulosen, die die Faserbündel umgeben. [[ubafaser 65–66]]
+- **Leinen** aus Flachs wirkt kühlend, ist wenig anfällig gegen Schmutz und Bakterien, aber wenig scheuerfest. Der Anbau braucht weniger Wasser und Dünger als der von Baumwolle, die Verarbeitung dagegen viel Energie. [[ubaklh 23]]
+- Beim Anbau von **Nesseln** sind chemische Pflanzenschutzmittel nicht nötig, weil bisher keine Schadorganismen beobachtet wurden. Hohe Fasererträge setzen humose, nährstoffreiche Böden voraus. [[ubafaser 65]]
+
 ### Ölpflanzen [[lkb 107]]
 Samen oder Früchte vieler Kulturpflanzen werden zur Ölproduktion verwendet, zum Beispiel von **Saat-Lein, Sonnenblume, Raps, Färberdistel (Saflor), Walnuss und Olive**.
 - Die Ölgewinnung ist in der Regel **sehr aufwändig** und erfordert hochwertige Pressen. Die Ausbeute ist eher gering: **5 kg Sonnenblumenkerne ergeben höchstens einen Liter Öl.**
+- Öl wird **mechanisch** durch Pressen von Samen und Nüssen oder mit **Lösungsmitteln** wie Hexan gewonnen. In der Industrie werden ölreiche Saaten gereinigt, zerkleinert und gepresst. Enthält der Presskuchen noch viel Öl (12 bis 25 %), löst man es mit Hexan heraus (**Extraktion**); das Lösungsmittel wird zurückgewonnen. Beim **Raffinieren** entfernt man aus dem Öl unerwünschte Schleim-, Farb- und Geruchsstoffe sowie freie Fettsäuren. [[ubabvt 76]]
 - Im Schulgarten können Beete mit **Saat-Lein, Raps, Saflor und Sonnenblumen** angelegt werden. **Oliven** lassen sich im Kübel kultivieren.
 - Der Ölgehalt von Früchten oder Samen lässt sich mit einer einfachen **Fettfleckprobe** nachweisen.
 

@@ -6,7 +6,7 @@ kurz: Richtig ernten, lagern, trocknen und aus der Ernte Speisen zubereiten.
 lehrplan: th26-sg-6, th10-sg-2, pr-ges, pr-ne, pr-nawi-tb5
 bild: schulgarten/ernte.svg
 laender: th
-buch: lkb 47–50, 166–168 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4 | mfj 16
+buch: lkb 47–50, 166–168 | spkons 1 | bfrkraut 1 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4 | mfj 16 | gaf 15 | lef 19, 21 | bfrsol 1 | zgt 8 | nbdoerr 1 | oss 3 | ubabvt 46 | dwwelk 1
 schlagworte: Ernte, Erntezeit, Erntetermin, lagern, überwintern, trocknen, Apfelringe, Apfelkompott, einkochen, Flammkuchen, Holzbackofen, Brötchen, Vitamin C, Solanin, Saisonkalender, nachhaltig, Gemüse waschen
 ---
 ## Sachinfo
@@ -45,6 +45,8 @@ Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander rei
 - **Tomaten, Paprika, Auberginen** sollen richtig **reif** sein: viel Aroma, wenig **Solanin**.
 - **Zuckererbsen, Bohnen, Gurken, Zucchini** erntet man **unreif und fleischig**, solange die Samen noch klein sind. Zucchini sind etwa **einen Tag nach der Blüte** am besten und werden dann schnell größer und weniger lecker.
 - Regelmäßiges Ernten unreifer Früchte regt neue **Blüten und weitere Früchte** an.
+- Schmecken Zucchini, Gurken oder Kürbisse **bitter**, ist Vorsicht geboten: Sie können den Giftstoff **Cucurbitacin** enthalten, der Speichelfluss, Durchfall und Erbrechen auslösen kann. [[gaf 15]]
+- Rohe **Bohnen** enthalten den Giftstoff **Phasin**, der beim Kochen zerstört wird. [[lef 19]]
 
 ### Samen ernten
 - Auf die **unreifen, noch weichen Samen** kommt es bei Zuckermais, Feuerbohnen, Puffbohnen und Schal- oder Markerbsen an; sie werden mit **sauberen Händen „gepuhlt“**. [[lkb 48]]
@@ -58,23 +60,38 @@ Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander rei
 - Wer Möglichkeiten zum Lagern hat, kann im Winter auf eigene Produkte zurückgreifen. Vorräte anzulegen war früher selbstverständlich; im Sinne der **Bildung für nachhaltige Entwicklung** ist die Verwendung **saisonaler Produkte** ein wichtiges Thema.
 
 ### Lagern
+Frisches Obst und Gemüse atmet auch nach der Ernte und erzeugt dabei Wärme. [[ubabvt 46]] **Welk** nennt man Pflanzenteile, die infolge eines gestörten Wasserhaushalts schlaff geworden sind. [[dwwelk 1]]
+
 - **Wurzelgemüse** überwintert in **Eimern in feuchtem Sand** an einem **kühlen, frostfreien Ort**, ideal ist ein **ungeheizter Keller**. Dort lassen sich auch **Kohlköpfe an den Strünken aufhängen**. [[lkb 49]]
 - **Kartoffeln** müssen **dunkel** lagern, sonst werden sie grün und durch **Solanin giftig**. [[lkb 50]]
 - Überwintertes Gemüse wie Karotten und Kartoffeln kann im Frühling wieder ins Beet gepflanzt und zum **Blühen** gebracht werden. [[lkb 50]]
 - Gelagert wird nur **unverletztes, einwandfreies** Gemüse. Die Vorräte regelmäßig kontrollieren und **faulige Stücke sofort aussortieren**, damit sie anderes nicht anstecken. [[lkb 50]]
 - **Scharfe Paprika** lassen sich zu Ketten auffädeln und **luftig trocknen**; **Kürbisse** sind dekorativ und lagern gut. [[lkb 49]]
 
+Der Giftstoff in grünen Kartoffeln gehört zu den **Glykoalkaloiden** (vor allem α-Solanin und α-Chaconin), mit denen die Pflanze Schädlinge und Krankheitserreger abwehrt. Das Bundesinstitut für Risikobewertung rät, Kartoffeln kühl, dunkel und trocken zu lagern, grüne Stellen und Keime großzügig zu entfernen und keimende oder mehrfach grün gefleckte Knollen nicht zu essen. Kleine Kinder sollten keine ungeschälten Kartoffeln essen. [[bfrsol 1]]
+
+### Reifen, Verderben, Haltbarmachen
+Lebensmittel verderben vor allem durch **Mikroorganismen**, außerdem durch Enzyme und durch Vorgänge wie Austrocknen und Oxidation. **Konservieren** heißt, diese Einflüsse auszuschalten oder zu bremsen. Mikroorganismen brauchen frei verfügbares Wasser: Trocknen entzieht es, viel Zucker oder Salz bindet es. Säuren wie Essig-, Milch- oder Zitronensäure hemmen die Keime. Erhitzen tötet sie ab, Bakteriensporen überstehen aber das Pasteurisieren. Kühlen und Gefrieren bremsen die Keime nur und töten sie nicht. [[spkons 1]]
+
+- Tomaten und Äpfel geben das Gas **Ethylen** ab. Es lässt Obst und Gemüse in ihrer Nähe schneller reifen und schließlich verderben. Man bewahrt sie deshalb getrennt auf; nur Unreifes legt man dazu. [[lef 21]]
+- **Schimmelpilze** bilden Pilzgifte (**Mykotoxine**), die sich im ganzen Lebensmittel ausbreiten können. Verschimmeltes wird deshalb meist weggeworfen; bei Hartkäse lässt sich leichter Befall großzügig wegschneiden. [[zgt 8]]
+- Beim **Dörren** verdunstet Wasser, und der Gehalt an Fruchtzucker steigt, was vor Bakterien und Schimmelpilzen schützt. Etwa die Hälfte des Vitamin C geht dabei verloren. Schon im Mittelalter trocknete man Obst in der Sonne, um es im Winter zu essen. [[nbdoerr 1]]
+- Zur Dörrtemperatur gibt es unterschiedliche Angaben: Der NABU hält unter 50 °C für ideal [[nbdoerr 1]], die Anleitung unten arbeitet mit 80 °C. [[mat 4.18]]
+
 ### Apfelringe herstellen [[mat 4.18]]
 Überschüsse und Äpfel mit kleinen Faulstellen (großzügig ausschneiden) werden zu Apfelringen. **Trocken gelagert mindestens ein Jahr haltbar.**
 - Schälen, angefaulte Stellen entfernen, Kerngehäuse ausstechen, **etwa 5 mm dicke Ringe** schneiden und in **Zitronensaft** tauchen. Dicht an dicht auf Backpapier legen.
 - Im Backofen bei **80 °C Heißluft etwa 90 Minuten** dörren, zwischendurch wenden, **Tür einen Spalt offen** lassen, damit die Feuchtigkeit abzieht.
-- Vor dem Verpacken prüfen: Die Ringe sollen **fest und kross** sein. Erst bei einem Wassergehalt **deutlich unter 50 %** haben Pilze und Bakterien keine Chance. In **dicht schließende Dosen oder Gläser** füllen (Vorratsschädlinge wie Mehlmotten).
+- Vor dem Verpacken prüfen: Die Ringe sollen **fest und kross** sein. Was noch feucht ist, kann schimmeln, denn Pilze und Bakterien brauchen freies Wasser. [[spkons 1]] In **dicht schließende Dosen oder Gläser** füllen (Vorratsschädlinge wie Mehlmotten).
 - Anregungen: verschiedene Apfelsorten vergleichen (z. B. „Schöner aus Boskoop“), ohne Zitronensaft, mit Schale, auch Zwetschgen und Birnen trocknen.
+
+Angeschnittene Äpfel werden braun, weil beim Schneiden Zellen zerstört werden und deren **Polyphenole** mit dem Luftsauerstoff braune Farbstoffe (Melanine) bilden. Zitronensäure oder Vitamin C halten die Reaktion auf, weil sie anstelle der Polyphenole oxidiert werden. [[oss 3]]
 
 ### Apfelkompott kochen [[mat 4.19]]
 Für angeschlagene, nicht lagerfähige Äpfel. Zutaten für 1 kg Äpfel: 25 g Butter, 100 g Zucker, 250 ml Wasser, 1 Zimtstange, 1 Sternanis.
 - Äpfel schälen, vierteln, entkernen, klein schneiden. Butter schmelzen, Zucker **goldbraun anrösten**, nach dem Abkühlen Wasser zugeben und rühren, bis sich der Karamell löst. Äpfel zugeben und **10–15 Minuten weich kochen**; Zimt und Sternanis entfernen.
 - **Einkochen:** sehr heiß in mit kochendem Wasser ausgespülte Schraubgläser füllen, Deckel (ebenfalls ausgespült) fest zuschrauben, **5–10 Minuten auf den Kopf** stellen (Vorsicht heiß, Topflappen), danach umdrehen, auskühlen lassen, **beschriften**. So etwa **ein Jahr haltbar**. Ob der Inhalt in Ordnung ist, erkennt man daran, dass sich der Deckel mit einem „Plopp“ öffnet.
+- Beim Einwecken werden nicht alle Keime abgetötet; vor dem Verderben schützen der luftdichte Verschluss und die Fruchtsäure. [[spkons 1]]
 - Durch ein Sieb passiert wird daraus **Apfelmus**.
 
 ### Im Holzbackofen backen [[mat 4.20]]
@@ -95,11 +112,10 @@ Erntefrischer Salat lässt sich mit **Essig, Öl und frischen Kräutern** aus Kr
 
 Kinder, die zu Hause keinen Salat mögen, essen ihn im Garten eher, weil er selbst angebaut und gemeinsam zubereitet ist. Mit Kartoffelsorten mit gefärbten Knollen („Blauer Schwede“, „Rote Emma“) gibt es einen **bunten Kartoffelsalat**. [[lkb 167]]
 
-### Essig und Öl mit Kräutern aromatisieren [[lkb 167]]
-- Nur **hochwertiges Öl bzw. Essig** verwenden.
-- Pflanzenteile in eine Glasflasche geben, mit Öl oder Essig **vollständig bedecken** und fest verschließen. **Unbedeckte Teile schimmeln.**
-- Etwa **zwei bis drei Wochen** auf der sonnigen Fensterbank stehen lassen. Kräuter in Öl **täglich einmal kräftig schütteln**, in Essig nur ab und zu.
-- Im **Essig** bleiben die Pflanzenteile (sieht dekorativ aus). Aus dem **Öl** werden alle Teile herausgefiltert, das Öl kommt in **lichtdichte Flaschen** und wird **kühl und dunkel** aufbewahrt.
+### Kräuteressig und Kräuteröl
+Zum Aromatisieren von **Essig** gibt man Pflanzenteile und hochwertigen Essig in eine Glasflasche, bedeckt sie **vollständig** (unbedeckte Teile schimmeln) und verschließt die Flasche fest. Sie steht etwa zwei bis drei Wochen auf der sonnigen Fensterbank und wird ab und zu geschüttelt; die Pflanzenteile bleiben im Essig. [[lkb 167]] Essigsäure hemmt das Wachstum von Keimen. [[spkons 1]]
+
+**Kräuteröl darf nicht so angesetzt werden**, auch wenn ältere Gartenanleitungen das beschreiben. Auf Kräutern können Sporen des Bakteriums **Clostridium botulinum** haften, die durch Waschen nicht vollständig verschwinden. Unter Öl fehlt Sauerstoff; dort kann sich das Bakterium vermehren und Nervengifte bilden, die **Botulismus**, eine gefährliche Vergiftung, auslösen. Sicher abgetötet werden die Sporen erst ab 121 °C, was im Haushalt nicht erreichbar ist, und Kühlen allein genügt nicht. Das Bundesinstitut für Risikobewertung rät deshalb davon ab, Kräuteröle selbst auf Vorrat herzustellen und zu lagern; besonders riskant ist ihre Verwendung für Salate und andere rohe Speisen. [[bfrkraut 1]]
 
 ### Gemüsesuppen [[lkb 167]] [[mat 4.28]]
 Aus Möhren, Sellerie, Lauch, Blumenkohl oder Kürbis lässt sich einfach eine Suppe kochen. Gemeinsames Kleinschneiden, Kochen und Essen fördert das **Gemeinschaftserleben**. Bei genug Suppe können Parallelklasse oder Eltern eingeladen werden. Der Tisch wird mit **Schnittblumen** aus dem Garten dekoriert.
@@ -118,7 +134,7 @@ Aus Möhren, Sellerie, Lauch, Blumenkohl oder Kürbis lässt sich einfach eine S
 ### Apfelmus, Apfelsaft und mehr [[lkb 168]]
 - **Apfelsaft** mit einer Saftpresse keltern. Frisch gepresster Saft schmeckt aromatisch und süß, darf aber **nur in Maßen** getrunken werden, weil er **abführend** wirkt.
 - **Apfelmus:** Äpfel schälen, klein schneiden und verkochen, evtl. mit Zimt und Honig. [[mat 4.19]]
-- **Apfelringe:** Äpfel schälen, Kerngehäuse entfernen, in **0,5 cm dicke Scheiben** schneiden und an einem warmen, trockenen Ort oder im Backofen bei etwa 80 °C und leicht geöffneter Tür **zwei Stunden** trocknen. [[mat 4.18]]
+- **Apfelringe:** Äpfel schälen, Kerngehäuse entfernen, in **0,5 cm dicke Scheiben** schneiden und an einem warmen, trockenen Ort oder im Backofen bei etwa 80 °C und leicht geöffneter Tür **zwei Stunden** trocknen. [[lkb 168]]
 - Aus Beeren **Marmelade oder Gelee** kochen, mit einem Mixer **Smoothies** aus Obst oder Gemüse (zum Beispiel aus frischen Erdbeeren) herstellen. Man kann alle Geschmacksrichtungen kombinieren und probiert so auch Ungewohntes.
 
 ### Frisches aus dem Ofen [[lkb 168–169]] [[mat 4.21]] [[mat 4.22]]
@@ -165,7 +181,7 @@ Holzmenge abwiegen, Temperaturen von Backfläche, Decke und Wand alle 15 Minuten
 - **Paprika und Kräuter** trocknen, Zwiebel- oder Knoblauchzöpfe flechten. [[lkb 49]]
 - **Apfelringe und Apfelkompott** herstellen. [[mat 4.18]]
 - **Backtag** im Holzbackofen: Flammkuchen, Brötchen. [[mat 4.20]]
-- **Kräuteressig und Kräuteröl** ansetzen. [[lkb 167]]
+- **Kräuteressig** ansetzen (kein Kräuteröl auf Vorrat, Botulismusgefahr). [[lkb 167]] [[bfrkraut 1]]
 - **Eigene Teemischung** zusammenstellen, mit Schild. [[lkb 168]]
 - **Gemüsesuppe** kochen und Eltern oder Parallelklasse einladen. [[lkb 167]] [[mat 4.28]]
 - **Kräuterbrote verkaufen**, vom Erlös Saatgut kaufen. [[lkb 167]]
@@ -217,7 +233,7 @@ Holzmenge abwiegen, Temperaturen von Backfläche, Decke und Wand alle 15 Minuten
 - der Brotschieber: damit „schießt“ man den Flammkuchen in den Ofen ein [[mat 4.21]]
 - das Vollkornbrötchen: Teig aus Weizenvollkornmehl und Weizenmehl, Hefe in ca. 40 °C warmem Wasser gelöst [[mat 4.22]]
 - die Konservierung: Schüler üben Techniken der Nahrungszubereitung und Konservierung [[lkb 166]]
-- aromatisieren: Pflanzenteile in einer Glasflasche mit Öl oder Essig vollständig bedecken und zwei bis drei Wochen auf der sonnigen Fensterbank stehen lassen [[lkb 167]]
+- aromatisieren: Essig bekommt den Geschmack von Kräutern, wenn sie zwei bis drei Wochen vollständig bedeckt darin liegen [[lkb 167]]
 - das Pesto: aus Basilikum lässt es sich kochen [[lkb 167]]
 - keltern: Apfelsaft mit einer Saftpresse keltern [[lkb 168]]
 - der Krallengriff: beim Zerkleinern liegt das Gemüse immer auf dem Brett; der Krallengriff wird vorgeführt [[mfj 16]]

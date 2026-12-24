@@ -6,10 +6,22 @@ kurz: Beete anlegen, Mischkultur und Fruchtfolge planen, Gemüse pflegen und ric
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-ges
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23 | gaf 14–19 | splsk 1
+buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23 | gaf 14–19 | splsk 1 | dguvpfl 35, 8 | dwdsgem 1 | dwobst 1 | bfrsol 1
 schlagworte: Gemüse, Beet, Beetplan, Radieschen, Möhre, Salat, Kohlrabi, Bohne, Erbse, Kartoffel, Tomate, Kürbis, Zucchini, gießen, hacken, jäten, mulchen, Mischkultur, Fruchtfolge, Starkzehrer, Mittelzehrer, Schwachzehrer, ausgeizen, Schnecken, Pflegeplan, Tropfbewässerung, Regenwasser
 ---
 ## Sachinfo
+### Was ist Gemüse?
+**Gemüse** ist eine Sammelbezeichnung für krautige (nicht verholzende) Pflanzen, die im Garten oder auf dem Feld angebaut werden und roh oder gekocht als Nahrung dienen; Kartoffel und Erdbeere zählt das Wörterbuch nicht dazu. [[dwdsgem 1]] **Obst** ist dagegen die Sammelbezeichnung für Früchte und Beeren, die als Nahrung dienen. [[dwobst 1]] Die Küchensprache ordnet also nach Verwendung, nicht nach dem Bau der Pflanze. Beim Gemüse werden ganz verschiedene Pflanzenteile gegessen, auch Früchte. [[lkb 47–48]]
+
+### Gemüse nach Pflanzenteilen [[lkb 47–48]]
+Bei der Ernte ist es sinnvoll, zwischen **Wurzel-, Spross-, Blatt- und Fruchtgemüse** zu unterscheiden.
+- **Wurzel- und Sprossgemüse:** Rettich, Radieschen, Sellerie oder Karotten; die Grabegabel hilft beim Lockern, danach lässt es sich leicht aus der Erde ziehen.
+- **Blattgemüse:** Kopfsalat, Feldsalat, Spinat, Rucola oder Kresse werden über der Erde abgeschnitten. Ähnlich erntet man Weißkohl, Rotkohl und Kohlrabi.
+- **Fruchtgemüse:** Zucchini, Zuckermais, Paprika, Aubergine, Tomaten, Zuckererbsen, Bohnen und Gurken. Botanisch erntet man hier Früchte; weil sie nacheinander reif werden, wird mehrfach geerntet.
+
+### Vom Wildkraut zur Sorte
+Viele Gemüse sind durch **Züchtung** aus Wildpflanzen entstanden. Alle Kohlsorten wie Kohlrabi, Brokkoli und Rosenkohl gehen auf den **Wildkohl** (Klippenkohl) der Atlantikküste zurück. Vermutlich wählten schon die ersten sesshaften Bauern Pflanzen mit erwünschten Eigenschaften aus und säten nur deren Samen wieder aus; durch mehrfache **Auslese** entstanden so neue Formen. Bereits die Römer kannten verschiedene Kohlsorten. [[lkb 51]]
+
 ### Beete anlegen [[lkb 37]]
 Schüler bevorzugen **eigene Beete**, die sie zu zweit oder in Kleingruppen pflegen. Ein Beet für die ganze Klasse bleibt die Ausnahme: Man fühlt sich weniger verantwortlich, und die Kinder behindern sich beim Arbeiten.
 - **Größe:** für Grundschulkinder reicht eine Fläche von **1 m²**, Jugendliche und erwachsene Anfänger kommen mit **4 m²** gut zurecht.
@@ -34,6 +46,8 @@ Der Boden wird schon vor der Bepflanzung gelockert (Gabelspaten, Sauzahn; die Ha
 
 ### Stark-, Mittel- und Schwachzehrer [[lkb 39]]
 Nutzpflanzen werden nach ihrem Mineralstoffbedarf eingeteilt. Die Einteilung ist grob, die Übergänge fließen, und je nach Quelle weicht sie ab. Während der Wachstumszeit gibt es je nach Bedarf weitere Düngergaben (**Kopfdüngung**).
+
+Gedüngt wird, weil mit der Ernte Mineralstoffe vom Beet getragen werden; der Kompost gibt sie nur teilweise zurück. [[lkb 59]] Am wichtigsten sind Verbindungen von Stickstoff, Phosphor und Kalium. [[lkb 61]]
 
 | Starkzehrer | Mittelzehrer | Schwachzehrer |
 |---|---|---|
@@ -183,11 +197,13 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 - **Tropfbewässerung** für Dauerkulturen (Rabatten, Beerenhecken, Staudenbeete) und Kübel: spart bis zu 60 % Wasser gegenüber Beregnung, die Blätter bleiben trocken, Pilzbefall wird minimiert. Mit Zeitschaltuhr und Feuchtefühler bedarfsgerecht, mit Einzeltropfern auch für Kübelpflanzen; je komplexer, desto eher gibt es technische Störungen oder „menschliches Versagen“. Dann ist vielleicht ein Gießdienst besser. [[lkb 68]]
 - **Regenwasser** ist kostenlos, entlastet Trinkwasseraufbereitung und Kanalisation und ist kalkarm und temperiert. Im Sommerhalbjahr kommen im Mittel **300 Liter pro m² Dachfläche** zusammen. Das Dach der Gartenhütte liefert wenig, ein Fallrohr vom Schulgebäude deutlich mehr (die Schulleitung wendet sich ans Bauamt, damit ein Wassersammler ins Fallrohr eingebaut wird; manche Systeme stoppen den Zufluss bei voller Tonne). Auch beim Sammeln von Regenwasser gilt: Tonnen mit Deckel oder geschlossene Zisternen verwenden. Das Wasser wird aus einem Hahn in die Kannen gezapft oder per Schlauch oder Tropfbewässerung verteilt; für eine fast drucklose Tropfbewässerung muss die Tonne **1,5 m erhöht** stehen. [[lkb 68]]
 
-### Gemüse nach Pflanzenteilen [[lkb 47–48]]
-Bei der Ernte ist es sinnvoll, zwischen **Wurzel-, Spross-, Blatt- und Fruchtgemüse** zu unterscheiden.
-- **Wurzel- und Sprossgemüse:** Rettich, Radieschen, Sellerie oder Karotten; die Grabegabel hilft beim Lockern, danach lässt es sich leicht aus der Erde ziehen.
-- **Blattgemüse:** Kopfsalat, Feldsalat, Spinat, Rucola oder Kresse werden über der Erde abgeschnitten; ähnlich werden Weißkohl, Rotkohl und Kohlrabi geerntet.
-- **Fruchtgemüse:** Zucchini, Zuckermais, Paprika, Aubergine, Tomaten, Zuckererbsen, Bohnen und Gurken; weil die Früchte nacheinander reif werden, wird mehrfach geerntet.
+### Lagern und Haltbarmachen
+Kürbisse, Karotten, Sellerie und Rote Bete werden vor dem ersten Frost geerntet. Feldsalat, Pastinaken, Lauch und Rosenkohl sind **winterhart** und können im Beet bleiben. [[lkb 49]] Wurzelgemüse übersteht den Winter in feuchtem Sand an einem kühlen, frostfreien Ort. Eingelagert wird nur unverletztes Gemüse, und Faulendes wird sofort aussortiert, damit es nichts ansteckt. [[lkb 49–50]]
+
+### Was man nicht roh oder grün essen darf
+- **Bohnen:** Rohe Samen und Hülsen enthalten den Giftstoff **Phasin**, der Übelkeit, Erbrechen und Krämpfe auslösen kann. Er ist ein Eiweiß und wird durch Kochen zerstört, durch Trocknen aber nicht. [[dguvpfl 35]]
+- **Grüne Tomaten:** Unreife Tomaten enthalten ein Nervengift, das erst mit der Reife abgebaut wird; in der reifen Frucht ist nur noch wenig davon enthalten. [[dguvpfl 8]]
+- **Kartoffeln:** Grüne, keimende oder beschädigte Knollen können zu Vergiftungen durch **Glykoalkaloide** wie Solanin führen. Kartoffeln werden deshalb kühl, dunkel und trocken gelagert, grüne Stellen und Keimansätze („Augen“) werden großzügig entfernt, stark grüne oder keimende Knollen isst man nicht. [[bfrsol 1]]
 
 ### Beet ist nicht gleich Beet
 Wo ziehe ich mein Gemüse vor und wie sorge ich trotz mäßigen Bodens für eine üppige Ernte? Alles eine Frage des richtigen Beets. [[gaf 18]]

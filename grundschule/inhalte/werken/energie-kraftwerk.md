@@ -5,13 +5,39 @@ klassen: 3, 4
 kurz: Energieträger, erneuerbare Energien, der Weg des Stroms und Tipps zum Stromsparen.
 lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-ne
 bild: werken/kraftwerk.svg
-buch: swk 20–24, 26, 45 | ubaee 1 | bmwenetz 1 | suvast 1 | dbstrom 1 | dbsich 1 | spenerg 1 | uiuerz 1 | leiee 1 | vzstrom 1 | vzgeld 1
+buch: swk 20–24, 26, 45 | ubaee 1 | bmwenetz 1 | suvast 1 | dbstrom 1 | dbsich 1 | spenerg 1 | uiuerz 1 | leiee 1 | vzstrom 1 | vzgeld 1 | leien 1 | leieh2 1 | uiugs 1 | uiukw 1 | ubaee25 7, 11 | leiind 1 | leikohle 1 | leikkw 1 | basea 1 | leihoch 1 | ubakomp 1 | ubaenhh 37 | dwdswg 1
 laender: th
 schlagworte: Energie, Energieträger, Kraftwerk, Generator, Turbine, Kohle, Braunkohle, Erdgas, Erdöl, Windkraft, Windrad, Solarzelle, Photovoltaik, Wasserkraft, Biogas, erneuerbar, Hochspannung, Umspannwerk, Strommast, Trafostation, Hausanschluss, Stromzähler, Steckdose, Stromsparen, Stand-by, LED, Klima
 ---
 ## Sachinfo
-### Erneuerbare Energiequellen
-Die Lernenden kennen erneuerbare Energiequellen und wenden ihr Wissen über einfache Stromkreise auf das Entwickeln und Bauen technischer Objekte an. Ausgewählte Energiearten und -formen aus dem Lebensumfeld werden miteinander diskutiert und verglichen: [[swk 20]]
+### Was ist Energie?
+Energie kann von einer Form in eine andere umgewandelt und von einem Körper auf einen anderen übertragen werden. Dabei geht keine Energie verloren und es kommt keine hinzu (**Energieerhaltung**). [[leien 1]] Ein Kraftwerk erzeugt deshalb keine Energie, sondern wandelt Energie um. Bei jeder Umwandlung wird ein Teil **entwertet**, lässt sich also nicht mehr nutzen. [[leien 1]] Elektrische Energie wird meist in **Kilowattstunden** (kWh) angegeben. Die verbindliche Energieeinheit der Physik ist das **Joule** (J). [[leieh2 1]]
+
+**Leistung** ist die pro Zeit umgesetzte Energie. Ihre Einheit ist das **Watt** (W); 1.000 W sind 1 **Kilowatt** (kW), 1.000 kW sind 1 **Megawatt** (MW). Läuft ein Gerät mit einer Leistung von 1 kW eine Stunde lang, verbraucht es 1 kWh, das sind 1.000 Wattstunden; eine Wattstunde entspricht 3.600 J. Bei einem elektrischen Gerät lässt sich die Leistung als Spannung mal Stromstärke berechnen (Watt = Volt × Ampere). [[ubaenhh 37]]
+
+### Energieträger
+Zur Stromerzeugung werden vor allem folgende Energieträger genutzt:
+- **Fossile Energieträger** (Öl, Kohle, Gas) sind nicht unendlich verfügbar. [[uiugs 1]] Bei ihrer Verbrennung wird das Treibhausgas **Kohlendioxid** frei. [[uiukw 1]]
+- **Erneuerbare Energien** (Wind, Wasser, Sonne, Erdwärme, Bioenergie) stehen nahezu unendlich zur Verfügung. [[uiugs 1]]
+- **Kernenergie** wird aus Uran gewonnen und zählt nicht zu den erneuerbaren Energien. [[uiugs 1]]
+
+**Treibhauseffekt:** Treibhausgase lassen die kurzwellige Strahlung der Sonne nahezu ungehindert passieren, nehmen aber einen Teil der langwelligen Wärmestrahlung der Erde auf. Ein natürlicher Treibhauseffekt ist für das Leben auf der Erde notwendig. Das zusätzliche Kohlendioxid aus der Verbrennung von Öl, Kohle und Gas verstärkt ihn. [[uiukw 1]]
+
+Der Anteil der **erneuerbaren Energien** am Bruttostromverbrauch in Deutschland stieg zwischen 2000 und 2025 von 6,3 % auf 55,1 %. [[ubaee 1]] Wichtigster Energieträger der Stromerzeugung war 2025 die **Windenergie**, an zweiter Stelle stand die **Photovoltaik**. Wind und Sonne lieferten zusammen mehr als drei Viertel des erneuerbaren Stroms, der Rest stammte aus Biomasse, Wasserkraft und Geothermie. [[ubaee25 7]]
+
+### Wie ein Kraftwerk Strom erzeugt
+**Der Generator:** Er wandelt eine Drehbewegung in elektrische Energie um. [[leikohle 1]] Grundlage ist die **elektromagnetische Induktion**: Bewegt sich ein Magnet in einer Spule, entsteht eine elektrische Spannung. [[leiind 1]]
+
+- **Kohle- oder Gaskraftwerk:** Der Brennstoff wird im Kessel verbrannt, mit der Wärme erzeugt man Dampf. [[spenerg 1]] Der **Dampf** treibt eine **Turbine** an. [[uiuerz 1]] Deren Welle dreht den **Generator**, der die Rotationsenergie in elektrische Energie umwandelt. [[leikohle 1]] Der **Wirkungsgrad** beschreibt das Verhältnis zwischen nutzbarer und aufgewandter Energie. [[dwdswg 1]] Im Kohlekraftwerk wird er umso höher, je größer der Temperaturunterschied des Dampfes in der Turbine ist. [[leikohle 1]]
+- **Kernkraftwerk:** Im Reaktor wird Uran gespalten. Die Bruchstücke werden im Wasser abgebremst und erwärmen es; Dampfturbine und Generator wandeln die Energie dann in elektrische Energie um. [[leikkw 1]] In Deutschland wurden die letzten drei Kernkraftwerke am 15. April 2023 abgeschaltet. [[basea 1]]
+- **Wasserkraftwerk:** Hier treibt **Wasser** aus Flüssen oder Stauseen die Anlage an. [[uiuerz 1]]
+- **Windenergieanlage:** Der **Wind** treibt sie an. [[uiuerz 1]]
+- **Solarzelle:** Sie wandelt die Strahlung der Sonne **direkt** in elektrische Energie um. [[leiee 1]]
+
+Auch Wind und Wasserkraft gehen auf die Sonne zurück: Sie erwärmt die Erde ungleich, so entsteht Wind. Und sie lässt Wasser verdunsten, das als Regen wieder herabfällt. [[uiuerz 1]]
+
+### Erneuerbare Energien vergleichen
+Erneuerbare Energien lassen sich unter verschiedenen Gesichtspunkten vergleichen: [[swk 21]]
 
 - **Erneuerbare Energiequellen:** Sonnenlicht (Photovoltaik), Sonnenwärme (Solarthermie), Wasserkraft, Windkraft, Biomasse [[swk 21]]
 - **Thematische Schwerpunkte:** Umweltfreundlichkeit, Kostenfaktor (kurz-, mittel- und langfristig), Einsatzmöglichkeiten, Effektivität, Nutzungsdauer [[swk 21]]
@@ -23,21 +49,12 @@ Das Kennenlernen erneuerbarer Energiequellen wird vorangestellt, um ein Produkt 
 
 Die Lernenden erkennen, dass ein Wasserrad die Nutzung der Wasserkraft ermöglicht. Bauteile der Wasserkraftanlage der Handreichung: **Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED**. Als Generator wird ein Motor verwendet; statt der LED (5 mm, Low-Current 2 mA) kann ein Messgerät angeschlossen werden. Die Holzkonstruktion der Handreichung ermöglicht, dass das durch die Lernenden gefertigte Wasserrad zu einer Wasserkraftanlage mit Anschluss an einen Stromkreis genutzt werden kann. [[swk 26]]
 
-### Energieträger
-Der Anteil der **erneuerbaren Energien** am Bruttostromverbrauch in Deutschland stieg zwischen 2000 und 2025 von 6,3 % auf 55,1 %. [[ubaee 1]] Energieträger zur Stromerzeugung sind:
-- **fossile Energieträger:** Braunkohle, Steinkohle, Erdgas, Erdöl – sie sind vor Millionen Jahren entstanden, gehen zur Neige und setzen beim Verbrennen **Kohlendioxid** frei, das das Klima erwärmt.
-- **erneuerbare Energien:** **Sonne**, **Wind**, **Wasser**, Biomasse (Holz, Biogas) und Erdwärme – sie stehen immer wieder zur Verfügung und verursachen beim Betrieb kaum Kohlendioxid. In Deutschland stammt heute ein großer Teil des Stroms aus erneuerbaren Quellen, vor allem aus Wind und Sonne.
-
-### Wie ein Kraftwerk Strom erzeugt
-- **Kohle- oder Gaskraftwerk:** Der Brennstoff wird im Kessel verbrannt, mit der Wärme erzeugt man Dampf. [[spenerg 1]] Der **Dampf** treibt eine **Turbine** an. [[uiuerz 1]]
-- **Wasserkraftwerk:** Hier treibt **Wasser** aus Flüssen oder Stauseen die Anlage an. [[uiuerz 1]]
-- **Windenergieanlage:** Der **Wind** treibt sie an. [[uiuerz 1]]
-- **Solarzelle:** Sie wandelt die Strahlung der Sonne **direkt** in elektrische Energie um. [[leiee 1]]
-
-Auch Wind und Wasserkraft gehen auf die Sonne zurück: Sie erwärmt die Erde ungleich, so entsteht Wind. Und sie lässt Wasser verdunsten, das als Regen wieder herabfällt. [[uiuerz 1]]
-
 ### Der Weg des Stroms
 Das **Übertragungsnetz** transportiert den Strom mit **Höchstspannung** (220 oder 380 Kilovolt); über **Umspannwerke** gelangt er in die Verteilnetze (Hoch-, Mittel- und Niederspannung). Das **Niederspannungsnetz** (230 V oder 400 V) dient der Feinverteilung – an ihm sind die privaten Haushalte angeschlossen. [[bmwenetz 1]]
+
+**Warum Hochspannung?** Bei hoher Spannung genügt für dieselbe Leistung ein kleiner Strom in der Leitung. Das verringert die **Verlustleistung** auf dem Transportweg, die mit der Stromstärke quadratisch wächst. **Transformatoren** erhöhen deshalb die Spannung für den Transport und senken sie vor dem Verbraucher wieder. [[leihoch 1]]
+
+**Erzeugung und Verbrauch ausgleichen:** Strom aus Wind und Sonne steht schwankend zur Verfügung. Ausgeglichen wird das durch die Kombination verschiedener erneuerbarer Quellen, durch **Speicher**, durch einen flexibleren Verbrauch (**Lastmanagement**) und durch den Austausch im europäischen Strombinnenmarkt. Als Langzeitspeicher kann aus erneuerbarem Strom **Wasserstoff** erzeugt und später wieder verstromt werden. [[ubakomp 1]]
 
 ### Gefahren
 Bereits **230 Volt** Wechselspannung (Netzspannung) können tödlich sein. [[suvast 1]] Durch Bahn-Oberleitungen fließen **15.000 Volt**, das 65-Fache der Steckdose; schon in einem Abstand von 1,5 Metern kann der Strom überspringen. Deshalb nie auf Wagen oder Oberleitungsmasten klettern; auch das Betreten von Bahnanlagen ist verboten. [[dbstrom 1]] Auf Hochspannungsmasten zu steigen ist ebenfalls lebensgefährlich, und Drachen oder Modellflugzeuge darf man nie in der Nähe von Ober- und Hochspannungsleitungen steigen lassen. [[dbsich 1]]
@@ -49,7 +66,7 @@ Bereits **230 Volt** Wechselspannung (Netzspannung) können tödlich sein. [[suv
 - Wäsche an der Luft trocknen; bei Geräten, die man nicht nutzt, den Stecker ziehen. [[vzgeld 1]]
 
 ## Typische Fehler
-- „Strom kommt aus der Steckdose.“ Er wird im Kraftwerk erzeugt und über Übertragungs- und Verteilnetze bis ins Haus geleitet. [[bmwenetz 1]]
+- „Strom kommt aus der Steckdose.“ Die elektrische Energie wird im Kraftwerk aus anderen Energieformen gewandelt und über Übertragungs- und Verteilnetze bis ins Haus geleitet. [[bmwenetz 1]]
 - Ausgeschaltet heiße, dass nichts verbraucht wird. Im Stand-by verbrauchen Geräte weiter Strom. [[vzstrom 1]]
 - Alle Kraftwerke brauchten Feuer. Wasser und Wind treiben Anlagen direkt an [[uiuerz 1]], Solarzellen wandeln die Strahlung der Sonne direkt um. [[leiee 1]]
 - Gefährlich sei nur, was man berührt. An Bahn-Oberleitungen kann der Strom schon aus 1,5 Metern überspringen. [[dbstrom 1]]
@@ -81,14 +98,14 @@ Die Handreichung verknüpft die Lernbereiche „Nutzen von elektrischem Strom“
 ## Wortschatz
 ### Energiequellen
 - der Energieträger: dient zur Stromerzeugung; es gibt fossile Energieträger und erneuerbare Energien [[ubaee 1]]
-- die erneuerbare Energie: steht immer wieder zur Verfügung und verursacht beim Betrieb kaum Kohlendioxid; Beispiele sind Sonne, Wind, Wasser, Biomasse und Erdwärme [[ubaee 1]]
-- fossil: Energieträger wie Braunkohle, Steinkohle, Erdgas und Erdöl; sie sind vor Millionen Jahren entstanden und gehen zur Neige [[ubaee 1]]
-- das Kohlendioxid: wird beim Verbrennen fossiler Energieträger frei und erwärmt das Klima [[ubaee 1]]
+- die erneuerbare Energie: steht nahezu unendlich zur Verfügung; Beispiele sind Sonne, Wind, Wasser, Bioenergie und Erdwärme [[uiugs 1]]
+- fossil: Energieträger wie Kohle, Erdöl und Erdgas; sie sind nicht unendlich verfügbar [[uiugs 1]]
+- das Kohlendioxid: Treibhausgas, das beim Verbrennen fossiler Energieträger frei wird [[uiukw 1]]
 - die Photovoltaik: Nutzung von Sonnenlicht als erneuerbare Energiequelle [[swk 21]]
 - die Solarthermie: Nutzung von Sonnenwärme als erneuerbare Energiequelle [[swk 21]]
 - die Wasserkraft: erneuerbare Energiequelle [[swk 21]]
 - die Windkraft: erneuerbare Energiequelle [[swk 21]]
-- die Biomasse: erneuerbare Energiequelle, z. B. Holz und Biogas [[swk 21]]
+- die Biomasse: erneuerbare Energiequelle, z. B. Brennholz und Biogas [[swk 21]] [[ubaee25 11]]
 ### Wasserkraftanlage
 - das Wasserrad: ermöglicht die Nutzung der Wasserkraft [[swk 26]]
 - die Welle: Bauteil der Wasserkraftanlage (Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED) [[swk 26]]

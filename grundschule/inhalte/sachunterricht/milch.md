@@ -3,9 +3,9 @@ titel: Milch und Milchprodukte
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Vielfalt der Milchprodukte, Weg der Milch von der Weide in den Kühlschrank, Quark und Butter selbst machen, Zucker in Milchprodukten, Kakao, Werbung.
-lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th15-s-2, pr-ges, pr-nawi-tb4
+lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th26-s-5, th15-s-2, pr-ges, pr-nawi-tb4
 bild: sachunterricht/milch.svg
-buch: mfj 4–39 | sas 20–21 | laf 34–35 | lef 42–45 | sepg 1
+buch: mfj 4–39 | sas 20–21 | laf 34–35 | lef 42–45 | sepg 1 | dgeempf 1 | iqlakt 1 | ubaklern 1 | iqdurchf 1 | dwkas 1 | dwger 1 | dwlab 1 | spcasein 1
 schlagworte: Milch, Milchprodukte, Joghurt, Quark, Käse, Butter, Buttermilch, Molke, Sahne, Kuh, Molkerei, Frischmilch, H-Milch, ESL-Milch, Rohmilch, pasteurisieren, homogenisieren, Laktose, Milchzucker, Milcheiweiß, Kakao, Schulmilch, Kühlschrank, MHD, Nudging, Werbung
 ---
 ## Sachinfo
@@ -16,8 +16,12 @@ Milch ist **kein Durstlöscher**: Sie liefert Eiweiß (für Muskeln und Wachstum
 
 Hinweis zur Pyramide: Das Heft (2017) zeigt eine ältere Fassung, in der Milch mit Fisch, Fleisch, Wurst und Eiern auf einer Ebene steht; im aktuellen Poster hat Milch eine eigene Ebene (siehe [Gesunde Ernährung](#/thema/sachunterricht/ernaehrung)).
 
+Die DGE empfiehlt Erwachsenen täglich Milch und Milchprodukte; sie liefern Eiweiß, Kalzium, Jod sowie die Vitamine B2 und B12 (Stand 2024). [[dgeempf 1]]
+
 ### Nicht jeder verträgt Milch [[mfj 5]]
 Allergien und Unverträglichkeiten vor Projektbeginn mit dem **Elternbrief** klären. Bei einer **Milcheiweißallergie** reagiert der Körper auf Eiweiße der Milch; meist wissen die Kinder selbst, welche Produkte oder Alternativen (zum Beispiel aus Soja oder Getreide) sie vertragen. Die **Laktoseintoleranz** ist keine Allergie: Es fehlt ganz oder teilweise das Enzym Laktase, das den Milchzucker spaltet; das kann zu Völlegefühl, Durchfall, Blähungen, Krämpfen, Übelkeit und Erbrechen führen. Laktosefreie Produkte sind nur bei nachgewiesener Diagnose nötig; Hart- und Schnittkäse sowie Sauermilchprodukte (Joghurt, saure Sahne, Dickmilch) werden meist gut vertragen.
+
+Milchzucker (**Laktose**) besteht aus den zwei Zuckern Glukose und Galaktose. Erst wenn das Enzym Laktase ihn im Dünndarm gespalten hat, kann er aufgenommen werden. Säuglinge bilden besonders viel Laktase; bei manchen Menschen reicht die Bildung nach der Entwöhnung nicht mehr aus. Gelangt viel ungespaltene Laktose in den Dickdarm, vergären Bakterien sie zu Gasen und anderen Stoffen, was Blähungen und Durchfall verursachen kann. [[iqlakt 1]]
 
 ### Von der Weide in den Kühlschrank
 Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh muss jedes Jahr ein Kalb bekommen – nur dann kann sie viel Milch geben. Sie wird im Melkstand gemolken, die Milch fließt automatisch in einen großen Milchtank und wird dort gekühlt, der Milchtankwagen holt sie ab, in der Molkerei wird sie genau untersucht und weiterbehandelt (hier entstehen Butter, Sahne, Joghurt, Quark und andere Milchprodukte), und im Kühlwagen kommt sie ins Geschäft. [[mfj 23]] Nicht nur die Verarbeitung ist teuer, auch die Erzeugung, denn die Kühe brauchen viel Futter und Wasser. Abschlussfrage für die Kinder: Wie gehst du in Zukunft mit der Milch um? [[mfj 22]] Eine Kuh braucht pro Tag [[mfj 23]]
@@ -25,6 +29,8 @@ Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh muss j
 - **40 bis 60 kg Silage** bzw. Heu, [[mfj 23]]
 - je nach Milchleistung **1 bis 8 kg Kraftfutter** (1 bis 8 Pakete Mehl), [[mfj 23]]
 - vom Frühling bis Herbst frisches Grünfutter. [[mfj 23]]
+
+Milch und Milchprodukte sind besonders klimabelastend; Käse verursacht zum Beispiel ähnlich hohe Treibhausgasemissionen wie Geflügel- und Schweinefleisch. [[ubaklern 1]]
 
 ### Kleines Milchlexikon [[mfj 23]]
 | Milchsorte | Erklärung |
@@ -41,6 +47,8 @@ Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh muss j
 
 **Homogenisieren:** Die großen Fetttropfen der frisch gemolkenen Milch werden durch eine Düse gedrückt, dadurch kleiner und fein verteilt – die Milch „rahmt“ nicht mehr auf. [[mfj 48]]
 
+Rohmilch und Produkte daraus können **Campylobacter**-Bakterien enthalten, häufige Auslöser von Durchfallerkrankungen. [[iqdurchf 1]] Durch das Erhitzen in der Molkerei werden Keime abgetötet, die die Milch verderben lassen oder krank machen können. [[lef 42]]
+
 ### Milch richtig lagern [[mfj 7]]
 Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank – ausgenommen verschlossene H-Milch und H-Milchprodukte. Optimal ist das **mittlere Fach bei etwa 5 °C**, geöffnete Milchtüten stehen gut in der Tür. Geöffnete Packungen immer gut verschließen, weil Milch Fremdgerüche annimmt. Das **Mindesthaltbarkeitsdatum** gilt nur für die original verschlossene Packung; ist es abgelaufen, ist das Produkt nicht zwangsläufig verdorben, sollte aber mit Nase und Zunge geprüft werden. Angebrochene Milch zügig verbrauchen. Übrigens mögen die meisten Kinder gekühlte Milch (auch H-Milch) lieber.
 - Frischmilch (pasteurisiert): ungeöffnet gekühlt 7 bis 10 Tage haltbar, geöffnet gekühlt bis zu 5 Tage
@@ -53,6 +61,8 @@ Zitronensäure lässt das **Milcheiweiß gerinnen** – es bilden sich weiße Fl
 Die Vielfalt ist groß: Bei Trinkmilch gibt es vier Fettgehaltsstufen und drei Varianten der Haltbarkeit, dazu Bio- und konventionelle Milch. Milchprodukte umfassen **Sauermilchprodukte** (mit Milchsäurebakterien und/oder Lab – einem Enzymgemisch für die Käseherstellung – dick gelegt), **Frischkäse** als Sammelbegriff für Käsesorten ohne Reifung (Speisequark, Schichtkäse, Rahm- und Doppelrahmfrischkäse, körniger Frischkäse) und **gereiften Käse**; hinzu kommen viele Varianten mit Früchten oder Kräutern. [[mfj 9]]
 
 **Butter:** In Sahne sind Fettkügelchen mit einer dünnen Eiweißhülle fein im Wasser verteilt (Öl-in-Wasser-Emulsion). Beim Schütteln platzt die Hülle, die Fettteilchen lagern sich zusammen und schließen Luft ein: Zuerst entsteht steife Schlagsahne. Wird weitergeschüttelt, entweicht die Luft wieder, die Fettteilchen lagern sich dichter zusammen und der wässrige Anteil trennt sich ab: Butter, eine Wasser-in-Öl-Emulsion. Übrig bleibt Buttermilch. [[mfj 37]]
+
+**Warum Milch gerinnt:** Der Hauptbestandteil des Eiweißes der Kuhmilch ist **Kasein**. [[dwkas 1]] Beim Gerinnen wird eine Flüssigkeit wie Milch flockig, klumpig oder fest. [[dwger 1]] Das lässt sich auf zwei Wegen erreichen: durch Säure, etwa Zitronensäure oder die Säure von Milchsäurebakterien, oder durch **Lab**. [[mfj 9]] [[mfj 27]] Milchsäurebakterien verwandeln Zucker in Milchsäure (dasselbe geschieht beim Sauerkraut) [[laf 61]], deshalb schmeckt Joghurt leicht säuerlich. [[lef 45]] Das Lab stammt aus dem Magen des Kalbes, wo es die Milch gerinnen lässt; als Handelsprodukt wird es aus zerkleinerten Labmägen gewonnen. [[dwlab 1]] In der Milch bilden die Kaseinteilchen winzige Verbände, die **Micellen**, und bleiben so fein verteilt. Säure und eiweißspaltende Enzyme wie das Lab lassen den Kaseinbestandteil κ-Kasein ausflocken: Die Milch gerinnt, und die flüssige Molke bleibt übrig. [[spcasein 1]]
 
 ### Zucker in Milchprodukten [[mfj 29]]
 Süße Milchprodukte wie Fruchtjoghurt, Pudding-Dessert, Obstquark und Milchmischgetränke enthalten **9 bis 18 % Zucker** – pro Becher oder Glas etwa **5 bis 7 Zuckerwürfel**. Auf der Verpackung stehen verschiedene Zuckerarten, zum Beispiel Milchzucker (Laktose), Traubenzucker (Dextrose), Fruchtzucker (Fruktose) und Kristallzucker (Saccharose). **Milchzucker** steckt von Natur aus in der Milch (rund 4,8 g in 100 ml) – man schmeckt ihn kaum. Um mit Kindermilchsnacks 200 ml Milch aufzunehmen, müsste man etwa 20 Stück essen – mit je nach Produkt rund 75 Würfeln Zucker und 160 g Fett. Fertige Fruchtjoghurts enthalten meist wenig Frucht, dafür viel Zucker und Aromen. [[mfj 20]]

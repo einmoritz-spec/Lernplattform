@@ -3,17 +3,22 @@ titel: Fische
 bereich: natur
 klassen: 3, 4
 kurz: Kiemen und Sauerstoff, Fische im Winter, Räuber und Friedfische, Laichen und Wanderfische, Leitfische in Bach, Fluss und See.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
+lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/fische/bachforelle.webp
-buch: tpw 46–48, 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81 | spfried 1
+buch: tpw 46–48, 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81 | spfried 1 | nabufisch 1 | bfnrlfi 1 | ubahydro 1 | nabubitt 1 | dwdsrogn 1 | dwdsmilc 1 | dwdslaic 1 | nabuforel 1
 schlagworte: Fische, Kiemen, Sauerstoff, Forelle, Karpfen, Raubfisch, Friedfisch, Laichen, Winter, Winterstarre, Lachs, Aal, Wanderfische, Fischtreppe, Leitfisch, Fischregion, Hecht, Zander, Barsch, Stichling, Regenbogenforelle, Angeln, feld Wasser
 feld: wasser
 ---
 ## Sachinfo
+### Was sind Fische?
+**Fische** ist eine Sammelbezeichnung für alle Wirbeltiere, die ursprünglich im Wasser leben, wechselwarm sind, sich mit Flossen fortbewegen und in den allermeisten Fällen mit Kiemen atmen. Kopf, Rumpf und Schwanz bilden einen einheitlichen, meist stromlinienförmigen Körper. Früher galten die Fische als eine einzige Klasse der Wirbeltiere; heute unterscheidet man vier Klassen: **Inger** (Schleimaale), **Neunaugen**, **Knorpelfische** und **Knochenfische**. Weltweit kennt man etwa 33.000 Arten, in Deutschland leben knapp 200. Fische sind die ältesten Wirbeltiere; ihre Entwicklung begann vor rund 500 Millionen Jahren. [[nabufisch 1]]
+
 Das Buch stellt **44 Fischarten** vor: Lachse und Forellen, Karpfenfische, Barsche, weitere Süßwasserfische und Meeresfische. Diese Seite sammelt das Querschnittswissen: wie Fische atmen, was sie brauchen, wie sie überwintern, was sie fressen, wie sie sich fortpflanzen, wohin sie wandern und welche Arten in welchem Gewässer zu Hause sind. Wo Fische und ihr Lebensraum zusammengehören, verweisen die Themen [Bach und Fluss](#/thema/sachunterricht/bach-fluss), [Teich und See](#/thema/sachunterricht/teich-see) und [Meer und Küste](#/thema/sachunterricht/meer-kueste). [[tpw 130–151]]
 
 ### Körperbau und Atmung
 **Atmen mit Kiemen:** Fische holen den lebensnotwendigen Sauerstoff mit ihren Atmungsorganen, den **Kiemen**, aus dem Wasser. [[tpw 9]]
+
+**Fortbewegung:** Wasser ist viel dichter als Luft, der Widerstand ist deshalb groß. Die meisten Fische haben sehr kräftige Muskeln, die blockweise zu beiden Seiten der Wirbelsäule liegen; bei Forelle und Hecht machen sie rund zwei Drittel des Körpers aus. Abwechselnd angespannt erzeugen sie eine Schlängelbewegung, deren Kraft vor allem auf den Schwanz übertragen wird. Die Körperform passt zur Lebensweise: Der lange, muskulöse Hecht kann aus dem Stand vorschnellen, ein kurzer, hochrückiger Körper wie der der Brachse eignet sich zum Manövrieren, wobei Brust- und Bauchflossen als Ruder und Bremsen dienen. [[nabufisch 1]]
 
 **Körperform und Merkmale** (aus den Porträts):
 | Merkmal | Beispiele | Buchseiten |
@@ -30,9 +35,11 @@ Das Buch stellt **44 Fischarten** vor: Lachse und Forellen, Karpfenfische, Barsc
 | **Seitenlinie** | deutlich bei der Bachschmerle, sehr kurz beim [[art Moderlieschen]] und [[art Bitterling]], fehlt beim [[art Hering]] | S. 138–145 |
 | Maulstellung | oberständig: Moderlieschen, Rotfeder; endständig: Rotauge, Döbel; unterständig: Barbe, Dorsch; rüsselartig vorstülpbar: Karpfen, Schleie, Brachse | S. 134–145 |
 
-**Schwimmblase:** Die Makrele hat keine Schwimmblase und muss deshalb unentwegt schwimmen. [[tpw 146–147]]
+**Schwimmblase:** Die hohe Dichte des Wassers trägt die Fische, sodass sie fast schwerelos sind. Indem ein Fisch seine gasgefüllte Schwimmblase etwas füllt oder entleert, schwebt er ohne Kraftaufwand höher oder tiefer. [[nabufisch 1]] Die Makrele hat keine Schwimmblase und muss deshalb unentwegt schwimmen. [[tpw 146–147]]
 
-**Wechselwarm:** Fische sind wechselwarme Tiere – ihre Körpertemperatur folgt der Wassertemperatur. [[tpw 14]]
+**Sinne:** Unter Wasser ist für die meisten Fische der Geruchssinn wichtiger als das Sehen; er hilft beim Erkennen von Partnern und Nachwuchs, und Elritzen warnen Artgenossen mit ins Wasser abgegebenen Schreckstoffen. Geschmacksknospen sitzen bei manchen Arten auf der ganzen Haut, besonders dicht an den Barteln. Mit dem **Seitenlinienorgan**, einem Kanal in der Haut, der durch Poren mit dem Wasser verbunden ist, nehmen Fische feinste Schwankungen des Wasserdrucks wahr und erkennen so andere Tiere und Hindernisse (**Ferntastsinn**). [[nabufisch 1]]
+
+**Wechselwarm:** Fische sind wechselwarme Tiere – ihre Körpertemperatur folgt der Wassertemperatur. [[tpw 14]] Jede Art hat ein Temperaturoptimum; karpfenartige Fische bevorzugen warmes, lachsartige kälteres Wasser. [[nabufisch 1]]
 
 ### Sauerstoff: Forelle und Karpfen
 Kaltes Wasser kann mehr Sauerstoff binden als warmes: Wasser knapp über dem Gefrierpunkt enthält fast doppelt so viel Sauerstoff wie Wasser mit 30 °C. Der tatsächliche Gehalt liegt meist darunter, weil Abbauprozesse (Verschmutzung, Atmung von Tieren und Pflanzen) Sauerstoff verbrauchen. Sauerstoff ist daher für Wassertiere ein kostbares Gut. [[tpw 8–9]]
@@ -79,11 +86,11 @@ Die Bezeichnung **Friedfisch** kommt im Buch nicht vor. Friedfische sind pflanze
 Das Gleichgewicht im See beschreibt das Thema [Lebensraum Gewässer](#/thema/sachunterricht/gewaesser): Kleinfische wie Brachse und Rotauge sind Beute von Hecht, Zander, Wels und Fischadler. [[gwf 83]]
 
 ### Laichen und Brutpflege
-**Laich** sind die Eier der Fische. Die Porträts zeigen viele Wege:
+**Laich** sind die Eier der Fische. Fischeier heißen auch **Rogen**, ein weiblicher Fisch mit Eiern ist ein **Rogner**. [[dwdsrogn 1]] Den männlichen, besonders den geschlechtsreifen Fisch nennt man **Milchner**; die Samenflüssigkeit der Fische heißt **Milch**. [[dwdsmilc 1]] **Laichen** bedeutet, den Laich abzulegen. [[dwdslaic 1]] Bei den Forellen schlüpft die Brut nach sechs bis acht Wochen und lebt dann noch vier bis sechs Wochen im Kies von ihrem **Dottersack**, bevor sie beginnt, Insektenlarven und Krebstiere zu jagen. [[nabuforel 1]] Die Porträts zeigen viele Wege:
 - **Laichmulden im Kies:** Bachforellen-Weibchen schlagen mit dem Schwanz Mulden ins Kiesbett; die Larven bleiben etwa 20 Tage im Lückensystem zwischen den Steinen. [[tpw 130–131]]
 - **Laichzug flussaufwärts:** Barben ziehen von Mai bis Juli in Scharen flussaufwärts und laichen über flachen Kiesstrecken mit starker Strömung. Elritzen wandern im Frühling kurz bachaufwärts bzw. ans Seeufer. [[tpw 134–135]] [[tpw 138–139]]
 - **Eier an Pflanzen oder Steinen:** Rotauge (klebrige Eier an Wasserpflanzen), Gründling (Mai–Juni; Männchen mit Laichausschlag, Eier klumpenweise an Steinen und Pflanzen). [[tpw 136–139]]
-- **Eier in Muscheln:** Der [[art Bitterling]] legt seine Eier mit einer Legeröhre in den Kiemenraum von Fluss- oder Teichmuscheln; die Jungfische verlassen die Muschel nach 4–5 Wochen. [[tpw 138–139]]
+- **Eier in Muscheln:** Der [[art Bitterling]] legt seine Eier mit einer Legeröhre in den Kiemenraum von Fluss- oder Teichmuscheln; die Jungfische verlassen die Muschel nach 4–5 Wochen. [[tpw 138–139]] Das Männchen gibt nach der Eiablage seine Spermien ab, die mit dem Atemwasser in die Muschel gelangen und dort die Eier befruchten. [[nabubitt 1]]
 - **Nestbau und Brutpflege durch das Männchen:** [[art Dreistachliger Stichling]] (Bodennest, Zick-Zack-Tanz, bewacht Nest und Junge), [[art Moderlieschen]] und [[art Groppe]] (bewachen die Eier und fächeln Frischwasser zu), [[art Bachschmerle]] (bewacht die Eier), [[art Zander]] (bleibt am Nest, bis die Larven schlüpfen), [[art Butterfisch]] (bewacht Eier zwischen Steinen). [[tpw 138–147]]
 - **Lebendgebärend:** Die [[art Aalmutter]] bringt 30–400 voll entwickelte Junge zur Welt. [[tpw 146–147]]
 - **Viele Eier:** Der [[art Steinbutt]] legt bis zu 15 Millionen Eier (April–August). Die [[art Makrele]] ist Portionslaicher und gibt Eier in Etappen ab. [[tpw 146–147]] [[tpw 150–151]]
@@ -133,7 +140,9 @@ Die [[art Regenbogenforelle]] erkennt man am violett schillernden „Regenbogenb
 Wer angeln will, braucht einen **Fischereischein** (meist nach einer Prüfung) und einen **Erlaubnisschein** für das jeweilige Gewässer. Die meisten Süßwasserfische aus Deutschland – vor allem Forellen und Karpfen – stammen aus **Aquakultur** (Zuchtteichen). [[gwf 59]] [[gwf 81]] Beim Karpfen gibt es Zuchtformen: Spiegelkarpfen haben nur wenige, sehr große Schuppen, Lederkarpfen sind meist schuppenlos; der Wildkarpfen ist vollständig beschuppt. [[tpw 134–135]]
 
 ### Schutz
-- Gestaute und verbaute Flüsse unterbrechen die Wege der Fische; Fischtreppen helfen. [[tpw 25–26]]
+- **Gefährdung:** Von den 90 bewerteten einheimischen Süßwasserfisch- und Neunaugenarten ist mehr als die Hälfte bestandsgefährdet oder ausgestorben; 11 Arten sind vom Aussterben bedroht, darunter der Lachs (Rote Liste, Stand 2023/24). Die wichtigste Ursache sind Eingriffe des Menschen wie Ausbau und Regulierung der Gewässer, die Wanderwege versperren und flache Uferbereiche und Auen zerstören. Dazu kommen Verletzungen an Wasserkraftwerken, Dürresommer, höhere Wassertemperaturen und gebietsfremde Arten. Die hitzeempfindliche heimische Forelle wird heute als gefährdet eingestuft. [[bfnrlfi 1]]
+- **Querbauwerke:** Mehr als 215.000 künstliche Querbauwerke wie Wehre und Staudämme beeinträchtigen Deutschlands Bäche und Flüsse; im Mittel steht an fast jedem zweiten Kilometer eines. 81 Prozent der Gewässer sind durch eine verschlechterte Gewässerstruktur belastet (Stand 2024). [[ubahydro 1]]
+- **Überdüngung:** Gelangen viele Phosphate in einen See, wuchern Algen. Beim Abbau der abgestorbenen Algen wird Sauerstoff verbraucht, sodass in der Tiefe sauerstofffreie Zonen entstehen, vor allem im Sommer, wenn sich das Wasser nicht durchmischt. Besonders leiden Arten, die am Grund laichen, weil sich ihre Eier ohne Sauerstoff nicht entwickeln. Die Phosphatbelastung der deutschen Gewässer hat allerdings deutlich nachgelassen, vor allem dank veränderter Waschmittel. [[nabufisch 1]]
 - In nährstoffreichen Gewässern neigen Kaulbarsche zur Massenvermehrung und bleiben klein („Verbuttung“); in nahrungsarmen Gewässern bleiben Karauschen kleinwüchsig. [[tpw 134–143]]
 - Zu saures Wasser kann für viele Wassertiere unbewohnbar werden; Bachforellen überleben nur in Gewässern, die sich nie über 20 °C erwärmen. [[tpw 9]]
 - **Nie allein** ans Wasser. [[gwf 77]]

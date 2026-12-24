@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Methodische Reihe, Arbeitsablaufplan, Piktogramme, technische Skizze und Stückliste lesen und nutzen.
 lehrplan: th26-we-2, th26-we-5, th26-we-8, th26-we-11, th10-we-2, th10-we-3, th10-we-6, th10-we-10, th10-we-11, th10-we-14, pr-te-dah1, pr-te-dah5
 bild: werken/methodische-reihe.svg
-buch: swk 5, 7, 11, 20, 22, 27, 30–33, 37, 41 | lpwe26 11, 14
+buch: swk 5, 7, 11, 20, 22, 27, 30–33, 37, 41 | lpwe26 11, 14 | dwskizze 1 | lpwe10 10 | dwmassst 1 | isbwe10 11 | dwstueckl 1 | dwpikto 1 | lpwe10 11
 werkzeug: reihe
 laender: th
 schlagworte: Planen, Arbeitsplan, Arbeitsablaufplan, Methodische Reihe, Piktogramm, technische Skizze, Stückliste, Original, Bauanleitung, Arbeitsschritte, Reihenfolge, Werkzeuge auswählen
@@ -70,6 +70,17 @@ Vom **Verwendungszweck** ausgehend wählen die Kinder geeignetes Material aus un
 
 ### Die Orientierungshilfen
 In der Schuleingangsphase nutzen die Kinder Orientierungshilfen (**Original**, **Methodische Reihe** – auch digital, **Piktogramme**, **technische Skizze**) bei der Arbeitsausführung. [[lpwe26 11]] In Klassenstufe 4 nutzen sie technische Skizzen, **Stücklisten**, **Arbeitsablaufpläne** und Methodische Reihen bei der Ausführung des Arbeitsprozesses zur Information und **Selbstkontrolle**. [[lpwe26 14]]
+
+### Skizze, Zeichnung, Stückliste und Piktogramm
+Eine **Skizze** ist eine Zeichnung, die sich auf das Wesentliche beschränkt und als Entwurf dienen kann. [[dwskizze 1]] Schon eine einfache technische Skizze gibt in **einer Ansicht** Form und Abmessungen eines Einzelteils mit **Maßangaben** an. [[lpwe10 10]] Der **Maßstab** einer Zeichnung ist das Verhältnis der gezeichneten Strecken zu ihrer wirklichen Länge. [[dwmassst 1]]
+
+In der normgerechten technischen Zeichnung wird ein Werkstück in der **Dreitafelprojektion** bemaßt: in der Vorderansicht, der Seitenansicht von links und der Draufsicht. Zur Veranschaulichung dienen außerdem bemaßte räumliche Freihandzeichnungen. [[isbwe10 11]]
+
+Eine **Stückliste** stellt alle Einzelteile zusammen, die für die Fertigung eines Erzeugnisses erforderlich sind. [[dwstueckl 1]] Sie beantwortet also die Frage, woraus das Werkstück besteht, während der Arbeitsablaufplan die Reihenfolge der Schritte und die Arbeitsmittel festhält. [[swk 22]]
+
+Die **Methodische Reihe** ist nach den Fertigungsstufen eines Werkstücks gegliedert und dient bei der Arbeit als Hinweisgeber und zur Selbstkontrolle. [[lpwe10 11]]
+
+Ein **Piktogramm** ist eine stilisierte Darstellung, die eine bestimmte Information oder Orientierungshilfe vermittelt, wie ein Wegweiser im Bahnhof. [[dwpikto 1]]
 
 ## Typische Fehler
 - Die Kinder fangen sofort an zu bauen. Vor dem Fertigen stehen Material prüfen, messen und anreißen. [[swk 22]]

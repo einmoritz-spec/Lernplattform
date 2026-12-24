@@ -6,18 +6,20 @@ kurz: Blumenbeete und Rabatten planen: Sommerblumen, Zweijährige, Stauden und Z
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/blumen.svg
 laender: th
-buch: lkb 54, 109–115 | mat 1.13 | gaf 10–13, 30–33
+buch: lkb 54, 109–115 | mat 1.13 | gaf 10–13, 30–33 | nbbiene 1 | nbfrueh 1 | spzier 1
 schlagworte: Blumen, Zierpflanzen, Rabatte, Sommerblumen, einjährig, zweijährig, Staude, Zwiebel, Knolle, Tulpe, Narzisse, Krokus, Dahlie, Sonnenblume, Ringelblume, Kapuzinerkresse, Löwenmäulchen, Tastpflanze, Duftpflanze, Trockenblume, Schnittblume, ungefüllt, Vorkultur, Samentüte
 ---
 ## Sachinfo
 ### Blumenbeete und Rabatten
+**Zierpflanzen** sind Kulturpflanzen, die wegen ihres Schmuckwerts gehalten werden. Viele von ihnen stammen aus den Tropen oder Subtropen. [[spzier 1]]
+
 Wie in alten Bauerngärten blühen im Schulgarten vielgestaltige **Sommerblumen und Stauden** die ganze Saison hindurch. Sie stehen in Zierpflanzenbeeten oder umranden als **Rabatten** die Nutzpflanzenbeete. [[lkb 109]]
-- Die Vielfalt der Pflanzen lockt eine Vielfalt von Tieren an: Blüten sind **Nahrungsquelle für Bestäuber**.
+- Die Vielfalt der Pflanzen lockt eine Vielfalt von Tieren an: Blüten sind **Nahrungsquelle für Bestäuber**. [[lkb 109]]
 - Rabattenpflanzen, die bestimmte Schädlinge anlocken, **lenken** diese von den Nutzpflanzenbeeten **ab**. [[lkb 109]]
 - Bei der Bepflanzung berücksichtigt man **Blütenfarbe, Blütezeit, Wuchshöhe** und die **Lebensdauer** der Pflanzen, denn manche müssen jedes Jahr neu ausgesät werden. Die Lebensdauer reicht von einjährigen Sommerblumen über Zweijährige bis zu mehrjährigen Stauden, zu denen auch Zwiebel- und Knollenpflanzen gehören. [[lkb 111]]
 
 ### Ungefüllt und besonders [[lkb 111]]
-Im naturnahen Garten bevorzugt man **ungefüllte Sorten**, da **gefüllte keinen Pollen** für Insekten bereithalten. Für den Schulgarten zählen nicht nur Blütenpracht und Nahrungsangebot für Tiere, sondern auch Auffälligkeiten und Besonderheiten:
+Im naturnahen Garten bevorzugt man **ungefüllte Sorten**, da **gefüllte keinen Pollen** für Insekten bereithalten. [[lkb 111]] Bei **gefüllten Blüten** sind durch Züchtung die Staubblätter zu Blütenblättern geworden; sie bieten nur noch Farbe, und Bienen finden darin auch keinen Nektar. [[nbbiene 1]] Für den Schulgarten zählen nicht nur Blütenpracht und Nahrungsangebot für Tiere, sondern auch Auffälligkeiten und Besonderheiten:
 - **Maskenblumen** wie das Löwenmäulchen: Beim seitlichen Zusammendrücken öffnet es sein „Mäulchen“.
 - **Essbare Blüten** wie die Kapuzinerkresse.
 - **Blüten für Salben** und Ähnliches, z. B. Ringelblumen.
@@ -31,16 +33,27 @@ Sie durchlaufen **Keimung, Blüte und Samenbildung innerhalb eines Gartenjahres*
 - Viele sind **kälteempfindlich** und stammen aus wärmeren Regionen: Im **März** legt man eine **Vorkultur** im Gewächshaus oder auf der sonnigen Fensterbank an. **Mitte Mai** kommen sie ins Beet und blühen noch vor den Sommerferien.
 - Sie bevorzugen meist einen sonnigen, nährstoffreichen Standort. Werden **abgeblühte Teile entfernt**, bilden sie neue Blüten.
 
+An Pflanzen, deren verwelkte Blüten stehen bleiben, entstehen Früchte, während regelmäßiges Ausputzen zu weiteren Knospen und Blüten führt. [[lkb 148]] Dass Fruchtbildung auf Kosten des weiteren Wachstums gehen kann, zeigt das Basilikum: Blüht es, bildet es keine neuen Blätter mehr und „investiert“ vermehrt in Früchte und Samen. [[lkb 147]]
+
 ### Zweijährige [[lkb 113]]
 Sie werden **im Sommer ausgesät** und überwintern als **Rosette**. Erst im **zweiten Jahr** entwickelt sich der Blütenstand. Nach der Samenreife sterben sie ab. Sät man sie jährlich aus, hat man immer Pflanzen im Rosetten- und im blühenden Stadium. Entfernt man abgeblühte Teile, bilden sie neue Blüten.
 
+### Fleißige Wanderinnen [[gaf 13]]
+Abwechslung im Garten gesucht? Mit Sommerblumen sind jedes Jahr neue Kombinationen möglich. Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn die Samenstände ausreifen dürfen und die verwelkten Blüten nicht zu früh abgeschnitten werden. Dadurch erhält der Garten ein lebendiges Bild, das in jedem Jahr ein wenig anders aussieht. Noch ein Vorteil: Man spart sich viel gärtnerische Mühe, weil die Pflanzen die Aussaat selbst übernehmen und sich im Garten verbreiten. Für Wildbienen, Hummeln und andere Insekten wird so eine feste Nahrungsquelle geschaffen, die ausgiebig genutzt wird und den heimischen Garten zu einem dauerhaften Treffpunkt für die Tiere werden lässt. [[gaf 13]]
+
 ### Stauden [[lkb 113]]
+Stauden sind mehrjährige, winterharte Pflanzen, deren oberirdischer Pflanzenteil nicht oder nur gering verholzt. Sie unterscheiden sich von anderen krautigen Pflanzen darin, dass sie nach dem Winter immer wieder aus einer Zwiebel, einem Wurzelstock oder einem anderen Wurzelspeicher austreiben und nicht wieder ausgesät werden müssen. [[gaf 32]]
+
 Stauden wachsen **jahrelang am gleichen Standort**. Auch hier regt das Entfernen verwelkter Blüten eine Nachblüte an.
 - Viele kann man im Winter **handbreit über dem Boden zurückschneiden**, sie treiben im Frühjahr neu aus. Im naturnahen Garten lässt man **einige als Überwinterungsort für Insekten** stehen und schneidet sie erst im Frühjahr.
 - Lässt die Wuchskraft nach, wechselt man den Standort. Gelegentlich kann man Stauden **teilen**, das fördert den Wuchs.
 
+**Düngen, aber richtig:** Mit dem Düngen sollte man immer etwas vorsichtig sein. Viele Stauden freuen sich jedoch im Frühling über etwas organischen Langzeitdünger und belohnen diese Aufmerksamkeit über viele Jahre hinweg mit üppiger Blüte. Als organischer Dünger eignen sich zum Beispiel Kompost und Hornspäne. Sie geben die Nährstoffe über einen längeren Zeitraum ab. Weil die Pflanzen nach ihren Nährstoffen „suchen“ müssen, bilden sie ein kräftiges Wurzelwerk aus und sind damit standfester. Mineralische Dünger sind hingegen nicht empfehlenswert. Sie werden häufig überdosiert und führen zu übergroßen, krankheitsanfälligen Pflanzen. [[gaf 33]]
+
 ### Zwiebeln und Knollen
 Manche Pflanzen besitzen **Speicherorgane** wie Zwiebeln oder Knollen, mit denen sie im Boden überwintern. Damit die **Frühblüher** früh blühen und eine erste Nahrungsquelle für Insekten darstellen, werden sie schon **im Herbst** in die Erde gesteckt. [[lkb 113–114]]
+- Pflanzen mit unterirdischen Speicher- und Erneuerungsorganen heißen **Geophyten** (Erdpflanzen). In Zwiebeln, Knollen oder Wurzelstöcken haben sie in der vorigen Vegetationsperiode Nährstoffe gesammelt, vor allem Stärke. Damit treiben sie im Frühling rasch aus und bilden Blätter. Bevor die oberirdischen Teile absterben, füllen sie die Speicher erneut. [[nbfrueh 1]]
+- Die Frühblüher des Laubwalds nutzen so die Zeit, bevor die Bäume Laub tragen: Vor der Laubentfaltung gelangt rund die Hälfte des Sonnenlichts bis zur Krautschicht, später ist es unter dem Blätterdach zu dunkel für viele von ihnen. [[nbfrueh 1]]
 - **Sommerblühende** Zwiebel- oder Knollenpflanzen wie **Dahlien** überstehen den Winter im Freiland nicht. Sie werden **Anfang Mai gepflanzt**, vorher einige Stunden in Wasser gelegt, nach dem Abblühen im Herbst **ausgegraben** und an einem kühlen, aber frostfreien Ort aufbewahrt. Dahlien sind hervorragende Schnittblumen. [[lkb 114]]
 - Winterharte Zwiebelpflanzen mit Pflanzzeit im Herbst: Armenische Traubenhyazinthe, Märzenbecher, Kaiserkrone, Frühlings-Krokus, Gelbe Narzisse (Osterglocke), Kleines Schneeglöckchen und Gesners Tulpe (Tabelle unten). [[lkb 115]]
 
@@ -48,7 +61,7 @@ Manche Pflanzen besitzen **Speicherorgane** wie Zwiebeln oder Knollen, mit denen
 Die meisten Frühblüher wie Tulpen, Narzissen oder Traubenhyazinthen lassen sich vermehren: Nach der Blüte, wenn die Blätter gelblich oder welk sind, werden die Pflanzen ausgegraben. Man findet große **Ersatzzwiebeln** und kleine **Brutzwiebeln**. Am besten pflanzt man sie gleich wieder in verbesserte, mit Kompost versetzte und gedüngte Erde, oder hebt sie bis zum Herbst auf. Aus kleinen Brutzwiebeln werden meist erst nach mehr als 3 Jahren wieder große blühende Pflanzen. Nur Tulpen aus Brut- oder Tochterzwiebeln haben die gleichen Eigenschaften wie die Mutterpflanze, aus Samen entstehen sehr unterschiedlich blühende Pflanzen.
 
 ### Auswahl für den Schulgarten
-Die Tabellen nennen für den Schulgarten besonders geeignete Arten und Sorten. Verwendung: S = Schnittblume, D = Duftpflanze, T = Tastpflanze, Tr = zum Trocknen; Monate in römischen Ziffern. Rosen und Zwergsträucher, die ebenfalls für Rabatten geeignet sind, behandelt das Buch hier nicht. [[lkb 111]]
+Die Tabellen nennen für den Schulgarten besonders geeignete Arten und Sorten. Verwendung: S = Schnittblume, D = Duftpflanze, T = Tastpflanze, Tr = zum Trocknen; Monate in römischen Ziffern. Rosen und Zwergsträucher, die ebenfalls für Rabatten geeignet sind, behandelt das Buch hier nicht. [[lkb 111]] Manche Zierpflanzen sind giftig: Akelei und Rittersporn in der Staudentabelle [[lkb 114]], sehr giftig sind zum Beispiel Eisenhut, Roter Fingerhut und Maiglöckchen. [[gaf 24–25]]
 
 **Einjährige Sommerblumen** [[lkb 112]]
 
@@ -132,14 +145,6 @@ Die Tabellen nennen für den Schulgarten besonders geeignete Arten und Sorten. V
 | Gelbe Narzisse, Osterglocke | *Narcissus pseudonarcissus* | gelb / III–IV | 25–30 | IX–XII |
 | Kleines Schneeglöckchen | *Galanthus nivalis* | weiß / II–III | 12–15 | IX–XII |
 | Gesners Tulpe | *Tulipa gesneriana* | gelb, rot, bunt / IV–VI | 15–60 | IX–XII |
-
-### Fleißige Wanderinnen [[gaf 12]]
-Abwechslung im Garten gesucht? Mit Sommerblumen sind jedes Jahr neue Kombinationen möglich. Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn die Samenstände ausreifen dürfen und die verwelkten Blüten nicht zu früh abgeschnitten werden. Dadurch erhält der Garten ein lebendiges Bild, das in jedem Jahr ein wenig anders aussieht. Noch ein Vorteil: Man spart sich viel gärtnerische Mühe, weil die Pflanzen die Aussaat selbst übernehmen und sich im Garten verbreiten. Für Wildbienen, Hummeln und andere Insekten wird so eine feste Nahrungsquelle geschaffen, die ausgiebig genutzt wird und den heimischen Garten zu einem dauerhaften Treffpunkt für die Tiere werden lässt. [[gaf 13]]
-
-### Jahr für Jahr eine Schönheit: Die Staude
-Stauden sind mehrjährige, winterharte Pflanzen, deren oberirdischer Pflanzenteil nicht oder nur gering verholzt. Sie unterscheiden sich von anderen krautigen Pflanzen darin, dass sie nach dem Winter immer wieder aus einer Zwiebel, einem Wurzelstock oder einem anderen Wurzelspeicher austreiben und nicht wieder ausgesät werden müssen. [[gaf 32]]
-
-**Düngen, aber richtig:** Mit dem Düngen sollte man immer etwas vorsichtig sein. Viele Stauden freuen sich jedoch im Frühling über etwas organischen Langzeitdünger und belohnen diese Aufmerksamkeit über viele Jahre hinweg mit üppiger Blüte. Als organischer Dünger eignen sich zum Beispiel Kompost und Hornspäne. Sie geben die Nährstoffe über einen längeren Zeitraum ab. Weil die Pflanzen nach ihren Nährstoffen „suchen“ müssen, bilden sie ein kräftiges Wurzelwerk aus und sind damit standfester. Mineralische Dünger sind hingegen nicht empfehlenswert. Sie werden häufig überdosiert und führen zu übergroßen, krankheitsanfälligen Pflanzen. [[gaf 33]]
 
 ## Steckbriefe
 :::steckbrief Stiefmütterchen [[gaf 10–11]]

@@ -5,12 +5,20 @@ klassen: 1, 2, 3, 4
 kurz: Mit Schablone, Stahlmaßstab, Geodreieck und Anschlagwinkel genau anzeichnen und prüfen.
 lehrplan: th26-we-2, th26-we-5, th26-we-8, th10-we-2, th10-we-6, th10-we-10, pr-te-dah1, pr-te-tb2
 bild: werken/messen.svg
-buch: swk 12–14, 22, 31, 33, 39, 43 | lpwe26 11 | lihhwz 5 | lpwe10 10
+buch: swk 12–14, 22, 31, 33, 39, 43 | lpwe26 11 | lihhwz 5 | lpwe10 10 | dwmessen 1 | dmmass 1 | dwreissn 1 | dwmessf 1 | dwtoler 1 | dwdlf6 21, 185 | dwpara 1
 werkzeug: massstab
 laender: th
 schlagworte: Messen, Anreißen, Anzeichnen, Schablone, Stahlmaßstab, Lineal, Geodreieck, Anschlagwinkel, Flachwinkel, Bezugskante, Bezugslinie, Zentimeter, Millimeter, Lichtspaltmethode, Prüfen
 ---
 ## Sachinfo
+### Messen, Anreißen, Prüfen
+**Messen** heißt, etwas nach seiner Größe zu bestimmen. [[dwmessen 1]] Voraussetzung jeder Messung ist eine festgelegte **Maßeinheit**. Längeneinheiten waren jahrhundertelang von Land zu Land und von Herrscher zu Herrscher verschieden, was vor allem den Handel behinderte. Erst im Zuge der Französischen Revolution entstand ein einheitliches Maßsystem mit dem **Urmeter**; als internationaler Standard wurden seine Einheiten allerdings erst fast 200 Jahre später anerkannt. Heute ist der **Meter** die Strecke, die Licht im Vakuum in 1/299 792 458 Sekunde zurücklegt; seit 2019 werden alle Basiseinheiten des Internationalen Einheitensystems (SI) von Naturkonstanten abgeleitet. [[dmmass 1]]
+
+Beim **Anreißen** werden Linien und Maße auf das Werkstück übertragen, das bearbeitet werden soll. Dafür gibt es unter anderem die **Reißnadel**, eine Stahlnadel mit gehärteter Spitze. [[dwreissn 1]] **Prüfen** kann maßlich geschehen, also durch Messen, oder nichtmaßlich, zum Beispiel durch Betrachten und Betasten. [[lpwe10 17]]
+
+### Messfehler und Toleranz
+Ein **Messfehler** ist die Abweichung eines gemessenen Wertes vom wirklichen Wert. Er entsteht durch falsche Handhabung, etwa falsches Anlegen oder Ablesen, oder durch Mängel des Messgeräts. [[dwmessf 1]] Ein Ablesefehler bei analogen Anzeigen ist der **Parallaxenfehler**. [[dwdlf6 21]] **Parallaxe** nennt man die scheinbare Verschiebung eines Objekts vor dem Hintergrund, wenn man es von verschiedenen Standorten aus betrachtet. [[dwpara 1]] Deshalb soll sich zum Beispiel die Skala eines Barometers etwa in Augenhöhe befinden. [[dwdlf6 185]] In der Technik wird festgelegt, wie weit ein Maß abweichen darf: Die zulässige Abweichung vom vorgeschriebenen Maß heißt **Toleranz**, zum Beispiel plus oder minus 1 mm. [[dwtoler 1]]
+
 ### Mess- und Prüfwerkzeuge
 Aus der kleinen Werkzeug-, Geräte- und Maschinenkunde der Handreichung: [[swk 39, 43]]
 
@@ -25,16 +33,16 @@ In den Arbeitsablaufplänen der Handreichung stehen Messen und Anreißen immer a
 ### Mit dem Stahlmaßstab messen
 In der Schuleingangsphase wird unter Anleitung mit dem **Stahlmaßstab** in **cm**-Einheiten gemessen und angerissen, in Klassenstufe 4 mit Stahlmaßstab und Geodreieck in **mm**-Einheiten geprüft, gemessen und angerissen. [[lpwe26 11]] Das Lineal sorgfältig am **Nullpunkt** anlegen. [[lihhwz 5]] Weitere Regeln:
 - Immer von einer geraden **Bezugskante** aus messen.
-- Den Maßstab flach auflegen und **senkrecht von oben** ablesen (sonst entsteht ein Ablesefehler).
-- Das Maß mit einem kurzen Strich markieren, dann mit dem Winkel die Linie ziehen.
+- Den Maßstab sorgfältig anlegen und ablesen, denn falsches Anlegen oder Ablesen verfälscht das Maß. [[dwmessf 1]]
+- Das Maß zuerst mit einem kleinen Strich markieren, dann mit dem Winkel die durchgehende Linie ziehen. [[lihhwz 5]]
 
 ### Rechte Winkel anreißen
 Mit dem **Anschlagwinkel** zuerst kleine Markierungsstriche setzen, dann den dicken Schenkel an die Holzkante setzen und bis zum Markierungsstrich verschieben und eine durchgehende Linie ziehen; beim Ablängen an mindestens zwei Kanten anzeichnen, damit der Schnitt gerade wird. [[lihhwz 5]]
 
 ### Prüfen
 - **Maßlich prüfen:** Prüfen durch Messen mit dem Stahlmaßstab. [[lpwe10 10]]
-- **Winkligkeit prüfen (Lichtspaltmethode):** Anschlagwinkel an die Kante halten und gegen das Licht schauen. Ist ein Lichtspalt zu sehen, ist die Kante nicht rechtwinklig. Die beste Kante wird als **Bezugskante** gekennzeichnet.
-- **Durch Betrachten prüfen:** Oberfläche, Astlöcher, Risse, Verzug.
+- **Winkligkeit prüfen:** Die Winkligkeit von Schnittholz wird mit der **Lichtspaltmethode** geprüft; mit dem Anschlagwinkel und dem Bleistift wird dann eine Bezugslinie gekennzeichnet. [[lpwe10 17]]
+- **Durch Betrachten und Betasten prüfen:** Härte, Oberflächenbeschaffenheit, Verwerfungen und Astlöcher des Materials. [[lpwe10 17]]
 
 ## Typische Fehler
 - Gemessen wird ab der Kante des Lineals statt ab dem Nullpunkt. [[lihhwz 5]]

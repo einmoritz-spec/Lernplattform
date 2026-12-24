@@ -3,9 +3,9 @@ titel: Getreide und Brot
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Getreidearten, Getreideprodukte, Vollkorn, Haferflocken selbst machen, Brot mit allen Sinnen testen.
-lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th15-s-2, th15-s-6, pr-ges, pr-nawi-tb4
+lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th26-s-5, th15-s-2, th15-s-6, pr-ges, pr-nawi-tb4
 bild: sachunterricht/getreide-brot.svg
-buch: mgt 2–7 | sas 16–19 | fdk 4, 6 | laf 6, 14–15 | lef 9–13
+buch: mgt 2–7 | sas 16–19 | fdk 4, 6 | laf 6, 14–15 | lef 9–13 | dwkleie 1 | dwmehlt 1 | dwgluten 1 | dwtreib 1 | dwhefe 1 | dwhefpi 1 | dwsauert 1 | dwstaerk 1 | iqdarm 1 | dgeempf 1 | iqzoel 1 | iqzoel2 1 | spbrot 1 | dwdenat 1
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Reis, Hirse, Dinkel, Vollkorn, Auszugsmehl, Mehltype, Keimling, Mehlkörper, Schale, Brot, Brötchen, Haferflocken, Nudeln, Couscous, Bulgur, Graupen, Müsli, Bäckerei, Mühle
 ---
 ## Sachinfo
@@ -24,6 +24,24 @@ Werden alle essbaren Teile des Korns verwendet, spricht man von **Vollkorn**. Vo
 - **Bio-Brot:** Alle Zutaten stammen aus ökologischem Anbau; es kann Vollkorn-, Weiß-, Misch- oder Körnerbrot sein.
 
 Kinder, die Vollkorn nicht kennen, reagieren oft skeptisch und müssen sich an den Geschmack gewöhnen. Es hilft, Bekanntes und Unbekanntes zunächst zu **mischen**.
+
+### Vom Korn zum Mehl
+Beim Mahlen des Getreides bleiben Schalen und Hülsen als **Kleie** zurück. [[dwkleie 1]] Die **Mehltype** auf der Packung gibt an, wie viel Mineralstoffe eine Mehlsorte enthält. [[dwmehlt 1]]
+
+### Wie aus Mehl Brotteig wird
+**Gluten** (Klebereiweiß) ist ein Eiweißstoff vieler Getreidearten, der zusammen mit Flüssigkeit für die klebrige Beschaffenheit des Teiges sorgt. [[dwgluten 1]] Weizen enthält viel davon und eignet sich deshalb besonders für Brot und Backwaren [[laf 9]]; Gerste mangelt es daran, sie ist zum Backen wenig geeignet. [[laf 10]]
+
+Damit der Teig aufgeht und locker wird, setzt man ein **Treibmittel** zu, zum Beispiel Hefe oder Backpulver. [[dwtreib 1]] **Hefe** besteht aus Hefepilzen und dient zur Gärung und zum Treiben von Teig. [[dwhefe 1]] Hefepilze sind Einzeller, die Zucker in Alkohol und Kohlendioxid (umgangssprachlich Kohlensäure) aufspalten. [[dwhefpi 1]] [[spbrot 1]] **Sauerteig** ist ein gärender Mehlteig, der dem Brotteig zugesetzt wird: Er lockert das Brot und gibt ihm einen säuerlichen Geschmack. [[dwsauert 1]]
+
+Bei Weizenmehl quellen vor allem das Klebereiweiß und die Stärke und bilden ein Teiggerüst. Beim Roggenmehl sind dagegen vor allem quellfähige Schleimstoffe (**Pentosane**) für die Backeigenschaft verantwortlich; wird der Teig mit Sauerteig angesäuert, können auch die Roggenproteine quellen. Die Säure stammt von den Bakterien des Sauerteigs, die vor allem Milchsäure bilden. [[spbrot 1]]
+
+### Was beim Backen passiert
+Brot wird meist bei 200 bis 250 °C gebacken. Zuerst bildet sich verstärkt Gas, bei höheren Temperaturen sterben die Mikroorganismen ab. Die Stärke **verkleistert**, und der Kleber **denaturiert** [[spbrot 1]]: Das Eiweiß wird durch die Hitze verändert und gerinnt. [[dwdenat 1]] Ab etwa 100 °C verdampft Wasser, und es entstehen braune Stoffe (**Maillard-Reaktion**). Für das Aroma des Brotes ist die Bildung des Krustenaromas entscheidend. [[spbrot 1]]
+
+### Getreide in der Ernährung
+**Stärke** ist ein Vorratsstoff der Pflanzen, der aus Traubenzucker gebildet wird. [[dwstaerk 1]] Bei der Verdauung spalten Enzyme Kohlenhydrate im Dünndarm in Zucker. [[iqdarm 1]] Die DGE empfiehlt, bei Getreide die Vollkornvariante zu wählen (Stand 2024). [[dgeempf 1]]
+
+Bei der **Zöliakie** wird Gluten nicht vertragen. Sie ist eine **Autoimmunerkrankung**: Schon kleinste Mengen Gluten können eine Entzündung der Dünndarmschleimhaut auslösen. [[iqzoel 1]] Dabei werden die Darmzotten flacher, die Oberfläche wird kleiner, und der Darm nimmt weniger Nährstoffe auf. Die einzige, dafür sehr wirksame Behandlung ist eine glutenfreie Ernährung. [[iqzoel2 1]] Von einer Weizenallergie und einer Weizensensitivität unterscheidet sie sich durch die Autoimmunreaktion. [[iqzoel 1]]
 
 ### Müsli oder Süßigkeit? [[sas 17]]
 Wer sein Müsli selbst aus Vollkornflocken, Obst und Joghurt mischt, hat die Zuckermenge im Griff. Bei fertigen Mischungen verrät das Zutatenverzeichnis den Zuckergehalt. Stark gezuckerte Fertigmüslis gelten in der Ernährungspyramide nicht als Getreideportion, sondern gehören zu den Süßigkeiten in der Spitze.
@@ -168,6 +186,9 @@ Hände waschen, Geschichte „Ein Getreidekorn erzählt“ [[mat sas:2]] mit Äh
 - die Zutatenliste: verrät, ob ein Brot Vollkorn enthält oder nur durch Zutaten wie Malz dunkel gefärbt ist [[mgt 5]]
 - das Malz: Zutat, die ein Brot dunkel färben kann [[mgt 5]]
 - die Ballaststoffe: stecken vor allem in der Schale des Getreidekorns [[mgt 2]]
+- die Kleie: Schalen und Hülsen, die beim Mahlen des Getreides zurückbleiben [[dwkleie 1]]
+- die Hefe: besteht aus Hefepilzen; lässt Teig aufgehen [[dwhefe 1]]
+- der Sauerteig: gärender Mehlteig, der das Brot locker macht und säuerlich schmecken lässt [[dwsauert 1]]
 
 ## Bücher und Medien
 - BZfE: *Mission: Getreide aufspüren* und Feinschmeckerkurs *Schmecken mit allen Sinnen* – siehe Literatur

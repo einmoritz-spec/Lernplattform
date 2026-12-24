@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Was ein Feuer braucht, wie man es löscht und wie man sich im Brandfall verhält.
 lehrplan: lsa-s34-energie, he-s-natur, th26-s-8, th26-s-6, th15-s-10, th15-s-12, pr-nawi-tb2, pr-nawi-tb1
 bild: sachunterricht/feuer.svg
-buch: lfr 16–19, 39–45, 63–67, 78–86, 142–149, 162–165 | imbwfw 1 | bfchron 1
+buch: lfr 16–19, 39–45, 63–67, 78–86, 142–149, 162–165 | imbwfw 1 | bfchron 1 | dguv205 10, 11, 41, 14 | gans03 46 | beck12 1
 schlagworte: Feuer, Verbrennung, Verbrennungsdreieck, brennbares Material, Sauerstoff, Zündtemperatur, Mengenverhältnis, löschen, Ersticken, Kühlen, Fettexplosion, Brandrauch, Kohlenmonoxid, Rauchwarnmelder, Fluchtweg, Sammelstelle, Rettungszeichen, Notruf, 112, fünf W, Sirene, Feuerwehr, Retten, Löschen, Bergen, Schützen, Brandschutzerziehung
 ---
 ## Sachinfo
@@ -19,6 +19,15 @@ In der Mitte des Dreiecks steht als weitere Bedingung das **richtige Mengenverh�
 
 Die Kinder können die Voraussetzungen selbst finden: Unter Gläsern verschiedener Größe zeigt sich, dass Feuer **Brennstoff (Kerzenwachs) und Luft** braucht. Schnelles Reiben der Hände zeigt, dass Feuer auch eine bestimmte **Entzündungstemperatur** braucht.
 
+### Was bei einer Verbrennung geschieht
+Verbrennung ist ein in Einzelstufen ablaufender chemischer Vorgang: Der brennbare Stoff reagiert mit Sauerstoff, dabei wird Wärme frei. [[dguv205 10]] Eine solche Reaktion mit Sauerstoff heißt **Oxidation**. Sauerstoff selbst ist nicht brennbar, er fördert die Verbrennung. Er macht 21 Volumenprozent der Luft aus, und schon eine geringe Erhöhung seines Anteils beschleunigt die Verbrennung deutlich. [[dguv205 11]] Damit ein Brand entsteht, braucht es einen brennbaren Stoff, der mit Sauerstoff ein zündfähiges Gemisch bildet, und eine Zündquelle mit ausreichender Energie. [[dguv205 10]]
+
+Zwei Temperaturen sind zu unterscheiden: [[dguv205 11]]
+- **Zündtemperatur:** die niedrigste Temperatur, auf die ein Stoff oder eine Kontaktoberfläche erhitzt werden muss, damit er sich ohne Zündfunken allein durch die Temperatur entzündet [[dguv205 11]]
+- **Flammpunkt** (bei brennbaren Flüssigkeiten): die niedrigste Temperatur, bei der sich so viel Dampf bildet, dass eine Zündquelle ihn entzünden kann [[dguv205 11]]
+
+An der **Kerze** lässt sich der Ablauf verfolgen: Das bei Raumtemperatur feste Wachs schmilzt erst, wenn der Docht angezündet ist. Die Kapillarwirkung des Dochtes liefert ständig flüssigen Brennstoff nach. Die Flamme zerlegt die langen Molekülketten in kleinere, gasförmige Teile. Deren Wasserstoff verbindet sich mit dem Luftsauerstoff zu Wasser, die Flamme wird fast tausend Grad heiß. Der Kohlenstoff bildet Rußteilchen, die gelb aufglühen und schließlich zu Kohlendioxid verbrennen. [[gans03 46]]
+
 ### Erscheinungsformen und Eigenschaften des Feuers [[lfr 17]]
 Ein Feuer erkennt man an drei Erscheinungsformen:
 1. **Licht** – Laterne, Fackel, Kerze
@@ -26,6 +35,9 @@ Ein Feuer erkennt man an drei Erscheinungsformen:
 3. **Stoffliche Umwandlung** – Asche, Brandflecken, Rauch und giftige Gase (z. B. CO und CO₂)
 
 Die Menschen haben diese Erscheinungsformen genutzt (Licht, Wärme, Kochen, Schutz vor Tieren), das Feuer bringt aber auch Gefahren: **Feuer als Freund und Feind**.
+
+### Mensch und Feuer
+Die kontrollierte Nutzung des Feuers war entscheidend für die Entwicklung des Menschen. Der bislang älteste direkte Nachweis ist nach einem Bericht von 2012 eine etwa eine Million Jahre alte Feuerstelle in der Wonderwerk-Höhle in Südafrika. Weil die Stelle tief in der Höhle liegt, schließen die Forscher eine natürliche Brandursache aus. Hinweise darauf, dass die Urmenschen das Feuer selbst entzündet hatten, fanden sie aber nicht. [[beck12 1]]
 
 ### Was brennt?
 Wie leicht etwas brennt, hängt vom Stoff und von seiner Form ab: Ein **dicker Holzklotz** lässt sich mit einem Streichholz nicht anzünden, **Holzspäne** oder ein dünner Holzstab schon, ein **Kieselstein** gar nicht. Der dicke Holzklotz brennt erst, wenn genügend Wärme zur Verfügung gestellt wird (Lehrerversuch mit dem Bunsenbrenner). [[lfr 41–42]]
@@ -35,25 +47,37 @@ Bei **brennbaren Flüssigkeiten** brennen nur die **Dämpfe**: Kaltes Dieselöl 
 Ordnung nach Brennbarkeit im Arbeitsblatt: **brennt nicht** – Backstein, Eimer, Schere; **brennt gut** – Holz, Becher, T-Shirt, Kohle, Wolle, Nudeln; **brennt sehr gut** – Zeitung, Stroh, Benzin, Holzspäne. Fehlt eine der drei Voraussetzungen, „erlischt das Feuer oder kann gar nicht entstehen“. [[lfr 57]]
 
 ### Löschen
-Nimmt man eine der drei Grundvoraussetzungen einer Verbrennung weg, geht das Feuer aus:
-- **Luft – Ersticken** (z. B. Glas über die Kerze, Deckel auf den Topf)
+Nimmt man eine der drei Grundvoraussetzungen einer Verbrennung weg, geht das Feuer aus: [[lfr 44]]
+- **Luft – Ersticken** (z. B. Glas über die Kerze, Deckel auf den Topf) [[lfr 44–45, 50–51]]
 - **Stoff – Entfernen**
 - **Temperatur – Kühlen**
 
 Mit dem Verbrennungsdreieck aus dem Materialkoffer lässt sich das zeigen: Nimmt man einen Schenkel weg, bricht das Dreieck laut krachend in sich zusammen – das Feuer ist gelöscht. [[lfr 44]]
 
+**Löschpulver** wirkt, indem die Pulverwolke chemisch in den Verbrennungsvorgang eingreift. ABC-Pulver eignet sich für Flammen- und Glutbrände, BC-Pulver nur für Flammenbrände. [[dguv205 43]] Das Kohlendioxid aus dem Feuerlöscher erstickt, weil es den Luftsauerstoff über dem Brandgut verdrängt; in kleinen, engen Räumen kann sein Einsatz für Menschen lebensgefährlich sein. [[dguv205 43]]
+
 **Kohlenstoffdioxid** löscht eine Kerzenflamme, weil es die Luft verdrängt; es entsteht z. B., wenn Natron mit Essig oder eine Brausetablette mit Wasser reagiert, und ist auch in der Kohlensäure des Mineralwassers enthalten (dort ist die Wirkung am schwächsten). [[lfr 53–55]]
 
 Die Feuerwehr wählt das Löschmittel danach, was brennt: **Wasser** (z. B. brennendes Holz), **Schaum oder Pulver** (z. B. brennendes Benzin), bei Elektroanlagen meist **Löschgas (Kohlendioxid)**, um weitere Kurzschlüsse oder ein zu starkes Verschmutzen der Anlagen zu vermeiden. [[lfr 163]]
 
+Nach **Brandklassen** wird eingeteilt, was brennt. Danach richtet sich das Löschmittel, denn ein Löschmittel für alle Brände gibt es nicht. [[dguv205 42]] Die Klassen nach der Norm DIN EN 2: [[dguv205 14]]
+
+| Klasse | brennender Stoff | Beispiele |
+|---|---|---|
+| A | feste Stoffe, meist organisch, die unter Glutbildung brennen | Holz, Papier, Stroh, Textilien |
+| B | flüssige oder flüssig werdende Stoffe | Benzin, Öle, Lacke, Harze, Wachse |
+| C | Gase | Methan, Propan, Wasserstoff, Erdgas |
+| D | Metalle | Aluminium, Magnesium, Lithium |
+| F | Speiseöle und -fette in Frittier- und Fettbackgeräten | Frittierfett |
+
 **Fettexplosion:** „Eine Fettexplosion tritt auf, wenn fälschlicherweise versucht wird, einen Fettbrand mit Wasser oder z. B. Getränken zu löschen.“ Brennendes Fett oder Öl ist mehrere hundert Grad Celsius heiß, also deutlich heißer als siedendes Wasser. Gießt man Wasser (oder ein Getränk) darauf, verdampft es schlagartig und reißt brennendes Fett mit aus dem Topf. Die feinen Fetttröpfchen kommen mit dem Luftsauerstoff in Berührung, fangen schnell Feuer und steigen mit der erhitzten Luft als **Feuersäule** auf, die sich zu einem Pilz formt. Das kann auch bei erhitztem Wachs passieren. Die Verdampfung des Wassers ist die physikalische Phase (Änderung des Aggregatzustands), die Verbrennung der Fetttröpfchen die chemische Phase (Stoffumwandlung). [[lfr 45]] Richtig: einen **Deckel** auf Topf oder Pfanne geben. [[lfr 199]]
 
 ### Sicherer Umgang mit offenem Feuer
-So zündet man ein Streichholz an, ohne sich zu verbrennen:
-1. Streichholz aus der Schachtel nehmen und die Schachtel schließen.
+So zündet man ein Streichholz an, ohne sich zu verbrennen: [[lfr 39]]
+1. Streichholz aus der Schachtel nehmen und die Schachtel schließen. [[lfr 39]]
 2. Streichholz zwischen Daumen und Zeigefinger halten.
 3. Vom Körper weg über die Reibefläche streichen.
-4. Das brennende Streichholz waagrecht halten – nicht nach oben oder unten – und die Kerze anzünden.
+4. Das brennende Streichholz waagrecht halten – nicht nach oben oder unten – und die Kerze anzünden. [[lfr 39]]
 5. Streichholz auspusten, einen Augenblick warten und auf eine feuerfeste Unterlage legen. [[lfr 39]]
 
 Zu kurze, abgebrannte oder zerbrochene Zündhölzer benutzt man nicht mehr. [[lfr 48]]
@@ -62,7 +86,7 @@ Zu kurze, abgebrannte oder zerbrochene Zündhölzer benutzt man nicht mehr. [[lf
 
 Ein **sicheres Lagerfeuer** liegt auf einem sicheren Platz, ist mit Steinen umrandet („weil Steine nicht brennen können“), trockenes Holz ist in der Mitte gestapelt, und ein Eimer Wasser steht bereit. [[lfr 46–47]] Am Ende wird die Glut abgelöscht und der Feuerplatz gesichert, damit sich das Feuer in der Nacht nicht neu entzünden kann. [[lfr 69]]
 
-> Versuche mit Feuer nur mit Lehrkraft, auf feuerfester Unterlage, Haare zusammengebunden, Löschmittel bereit.
+> Versuche mit Feuer nur mit Lehrkraft, auf feuerfester Unterlage, Haare zusammengebunden, Löschmittel bereit. [[lfr 41]]
 
 ### Gefahren durch Feuer und Rauch
 Ein Feuer nimmt man mit mehreren Sinnen wahr: Man sieht Flammen und Rauch, riecht und schmeckt den Rauch, spürt die Wärme auf der Haut und hört das Knistern. Im Sinnes-Memory: Riechen – Nase – Rauch, Schmecken – Mund – Rauch, Fühlen – Haut – Wärme, Hören – Ohr – Knistern, Sehen – Auge – Flammen und Rauch. [[lfr 63]] [[lfr 65]]
@@ -108,7 +132,7 @@ In Schulen und anderen öffentlichen Gebäuden sind Rauchmelder dagegen mit eine
 ### Der Notruf
 Ist eine Gefahr erkannt, muss schnell und richtig gehandelt werden, ohne sich dabei selbst in Gefahr zu bringen. [[lfr 142]]
 
-Die europaweit gültige Notrufnummer für Feuerwehr und Rettungsdienst ist **112**. Die **fünf W**:
+Die europaweit gültige Notrufnummer für Feuerwehr und Rettungsdienst ist **112**. Die **fünf W**: [[lfr 142–144]]
 1. **Wer** meldet?
 2. **Wo** ist es passiert?
 3. **Was** ist passiert?
@@ -202,11 +226,13 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 - der Sauerstoff: Bestandteil der Luft, den die Flamme braucht; die Kerze erlischt, wenn der Anteil von 21 % auf ca. 16 % gesunken ist [[lfr 50–52]]
 - die Zündtemperatur: Temperatur, die ein Stoff zum Brennen braucht, auch Entzündungstemperatur [[lfr 16, 43–44]]
 - das Mengenverhältnis: richtiges Verhältnis von brennbarem Material und Sauerstoff, steht in der Mitte des Verbrennungsdreiecks [[lfr 16, 43–44]]
+- die Oxidation: Reaktion eines Stoffes mit Sauerstoff; bei der Verbrennung wird dabei Wärme frei [[dguv205 10]]
+- der Flammpunkt: niedrigste Temperatur, bei der eine Flüssigkeit genug Dampf bildet, um entzündet zu werden [[dguv205 11]]
 - die stoffliche Umwandlung: Erscheinungsform des Feuers: Asche, Brandflecken, Rauch und giftige Gase [[lfr 17]]
 - die brennbare Flüssigkeit: bei ihr brennen nur die Dämpfe; kaltes Benzin brennt, kaltes Dieselöl erst erwärmt [[lfr 58–59]]
 ### Löschen
 - löschen: eine der drei Grundvoraussetzungen wegnehmen, dann geht das Feuer aus [[lfr 44]]
-- das Ersticken: Löschen durch Wegnehmen der Luft, z. B. Glas über die Kerze oder Deckel auf den Topf [[lfr 44]]
+- das Ersticken: Löschen durch Wegnehmen der Luft, z. B. Glas über die Kerze oder Deckel auf den Topf [[lfr 44–45, 50–51]]
 - das Entfernen: Löschen durch Wegnehmen des Stoffes [[lfr 44]]
 - das Kühlen: Löschen durch Senken der Temperatur [[lfr 44]]
 - das Kohlenstoffdioxid: löscht die Kerzenflamme, weil es die Luft verdrängt [[lfr 53–55]]
@@ -230,7 +256,7 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 - die Brandmeldeanlage: in Schulen und öffentlichen Gebäuden mit den Rauchmeldern verbunden [[lfr 84]]
 ### Notruf und Warnung
 - der Notruf: Anruf bei der europaweit gültigen Nummer 112 für Feuerwehr und Rettungsdienst [[lfr 142–143]]
-- die fünf W: Wer meldet? Wo ist es passiert? Was ist passiert? Wie viele sind betroffen? Warten auf Rückfragen! [[lfr 142–143]]
+- die fünf W: Wer meldet? Wo ist es passiert? Was ist passiert? Wie viele sind betroffen? Warten auf Rückfragen! [[lfr 142–144]]
 - die Leitstelle: nimmt den Notruf an, stellt Rückfragen und löst den Alarm aus [[lfr 146]]
 - die Alarmzeit: Zeit vom Notruf bis zur Ankunft der Feuerwehr am Ort des Geschehens [[lfr 147]]
 - die Sirene: dreimal an- und abschwellender Ton alarmiert die Feuerwehr; einminütiger Heulton warnt, einminütiger gleichbleibender Ton entwarnt [[lfr 148]]

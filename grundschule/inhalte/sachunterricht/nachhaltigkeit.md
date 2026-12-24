@@ -5,12 +5,14 @@ klassen: 3, 4
 kurz: Was nachhaltig bedeutet, die 17 Ziele der Vereinten Nationen und wie Kinder über Zukunftsfragen nachdenken.
 lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-beurteilen, th26-s-26, pr-ne, pr-sowi-tb3, pr-geo-tb2
 bild: sachunterricht/nachhaltigkeit.svg
-buch: wulfgr20 7, 18, 23, 26, 27 | wulfzi20 35–40, 43–46 | adaerde18 218, 219
+buch: wulfgr20 7, 18, 23, 26, 27 | wulfzi20 35–40, 43–46 | adaerde18 218, 219 | ueko14 1 | unsdg25 1 | pufenh 100, 105, 107 | bpbpb 1 | bpbsdgd 1 | bpbdns 1
 schlagworte: Nachhaltigkeit, nachhaltig, 17 Ziele, SDG, Agenda 2030, BNE, Bildung für nachhaltige Entwicklung, Zukunft, Umwelt, Gerechtigkeit, Vereinte Nationen, Eine Welt
 ---
 ## Sachinfo
 ### Was heißt nachhaltig?
 **Nachhaltig** ist eine Entwicklung, wenn sie auf der ganzen Welt und über viele Generationen weitergehen kann, ohne dass Natur und Gesellschaft Schaden nehmen. [[wulfgr20 7]] Die Menschen heute sollen gut leben, und die Menschen später sollen noch selbst wählen können, wie sie leben wollen. [[wulfzi20 37]]
+
+Der Fachbegriff lautet **nachhaltige Entwicklung** (englisch sustainable development). Gemeint ist kein erreichter Zustand, sondern ein langfristiger Prozess, in dem sich die Weltgesellschaft wandelt und umgestaltet. [[wulfzi20 36]] Der Brundtland-Bericht beschreibt eine Entwicklung, die die Bedürfnisse heutiger Generationen berücksichtigt, ohne die vorhersehbaren Bedürfnisse künftiger Generationen zu gefährden. [[wulfzi20 35]]
 
 > Nachhaltig heißt: Die Menschen heute bekommen, was sie brauchen, und die Menschen später auch. [[wulfzi20 35]]
 
@@ -19,12 +21,36 @@ schlagworte: Nachhaltigkeit, nachhaltig, 17 Ziele, SDG, Agenda 2030, BNE, Bildun
 - **Wirtschaft:** Sie soll umwelt- und sozialverträglich sein und weniger knappe Rohstoffe verbrauchen. [[wulfzi20 36]]
 - **Gesellschaft:** Hier geht es vor allem um Gerechtigkeit. [[wulfzi20 36]]
 
-Was in einem Bereich geschieht, wirkt auf die anderen. Fachleute nennen diese Vernetzung **Retinität**, vom lateinischen Wort für Netz. Auch Orte hängen zusammen: Was wir hier tun, hat Folgen anderswo, und umgekehrt. Gerechtigkeit meint zweierlei, nämlich zwischen den Menschen heute und denen, die nach uns kommen, und zwischen reichen und armen Teilen der Welt. [[wulfzi20 36]]
+Was in einem Bereich geschieht, wirkt auf die anderen. Fachleute nennen diese Vernetzung **Retinität**, vom lateinischen Wort für Netz. Auch Orte hängen zusammen: Was wir hier tun, hat Folgen anderswo, und umgekehrt. Gerechtigkeit meint zweierlei, nämlich zwischen den Menschen heute und denen, die nach uns kommen, und zwischen reichen und armen Teilen der Welt. [[wulfzi20 36]] Die Fachsprache nennt die erste **intergenerationale**, die zweite **intragenerationale** Gerechtigkeit. [[wulfgr20 12]]
+
+Statt von „Säulen“ sprechen Fachleute inzwischen häufiger von **Dimensionen**, weil die drei Bereiche nicht nebeneinander stehen, sondern ineinandergreifen. [[pufenh 100]]
+
+### Starke und schwache Nachhaltigkeit
+Umstritten ist, ob sich verbrauchte Natur (das **Naturkapital**) durch Güter ersetzen lässt, die Menschen geschaffen haben, etwa Maschinen und Gebäude (**Sachkapital**). Die Positionen bilden eine Spanne: [[pufenh 105]]
+- **Schwache Nachhaltigkeit** stammt aus der neoklassischen Wirtschaftswissenschaft. Sie stellt den Menschen und seine Bedürfnisse in den Mittelpunkt, setzt auf Wirtschaftswachstum und hält Naturkapital für durch Sachkapital ersetzbar. [[pufenh 105]]
+- **Starke Nachhaltigkeit** wird von der ökologischen Ökonomie vertreten. Der Schutz und Erhalt der Ökosysteme ist danach unter allen Umständen zu gewährleisten und geht jeder Nutzenrechnung voraus. Ihre Vertreter setzen auf Vorbeugung statt auf nachträgliche Reparatur. [[pufenh 107]]
+
+Die beiden Extreme gelten auch als einseitig, weil sie den mehrdimensionalen Charakter des Leitbilds verkennen. [[pufenh 105]]
+
+### Planetare Grenzen
+Das Konzept der **planetaren Grenzen** (planetary boundaries) wurde 2009 von einer Forschungsgruppe um Johan Rockström veröffentlicht. Es beschreibt einen „sicheren Handlungsraum“ für die Menschheit: Die vergleichsweise stabilen Umweltbedingungen der bisherigen Nacheiszeit (**Holozän**), in denen sich die Zivilisationen entwickelt haben, sollen nicht verlassen werden. Als Grenzen gelten zum Beispiel der Klimawandel, der Verlust der biologischen Vielfalt und der Eingriff in den Stickstoffkreislauf; schon 2009 galten diese drei als überschritten. [[bpbpb 1]]
+
+### Wege zur Nachhaltigkeit: vier Strategien
+Umgesetzt werden soll nachhaltige Entwicklung durch Strategien, die ökologische, wirtschaftliche und gesellschaftliche Aspekte verbinden: [[wulfgr20 13]]
+- **Effizienz:** Rohstoffe werden ergiebiger genutzt, zum Beispiel durch bessere Technik und Logistik. [[wulfgr20 13]]
+- **Konsistenz:** Stoff- und Energieströme werden nach Menge und Art an das angepasst, was sich in der Umwelt erneuern kann, etwa durch nachwachsende Rohstoffe. [[wulfgr20 13]]
+- **Permanenz:** Produkte sollen länger halten. [[wulfgr20 13]]
+- **Suffizienz:** Konsum und Lebensstil ändern sich; Lebensqualität wird weniger an materiellen Gütern gemessen, eine gewisse Genügsamkeit gehört dazu. [[wulfgr20 13]]
+
+Die Strategien ergänzen sich. Nach einer viel zitierten Einschätzung bleibt ein Gewinn an Effizienz ohne Richtung, wenn keine Suffizienz hinzukommt. [[wulfgr20 13]]
 
 ### Wie die Idee entstand
+Das Wort stammt aus der **Forstwirtschaft**: Hans Carl von Carlowitz forderte 1713 in seiner „Sylvicultura oeconomica“ eine „nachhaltende Nutzung“ der Wälder. [[ueko14 1]] Umwelt schützende Aktivitäten gibt es zwar seit mehreren Jahrhunderten, systematisch betrieben werden Natur- und Umweltschutz aber erst seit dem 20. Jahrhundert. [[wulfgr20 5]] In den 1960er Jahren machten das Buch „Silent Spring“ von Rachel Carson sowie verschmutzte Luft, Flüsse und Seen die Kosten des Wohlstands bewusst. [[wulfgr20 5]] Anfang der 1970er Jahre wies der Bericht an den Club of Rome („Die Grenzen des Wachstums“) auf Zusammenhänge zwischen Bevölkerungswachstum, Nahrungsmittelproduktion, Kapitalzuwachs, Rohstoffverbrauch und Umweltverschmutzung hin. [[wulfgr20 6]]
+
+- **1972:** In Stockholm findet die erste Weltkonferenz der Vereinten Nationen zur Umwelt des Menschen statt. [[wulfgr20 6]]
 - **1987:** Der Brundtland-Bericht der Vereinten Nationen macht den Gedanken der nachhaltigen Entwicklung bekannt. [[wulfzi20 35]]
-- **1992:** In Rio de Janeiro beraten Vertreterinnen und Vertreter aus 178 Ländern über Umwelt und Entwicklung. [[wulfgr20 7]]
-- **2015:** In New York beschließen die Vereinten Nationen die **Agenda 2030** mit 17 Zielen. Alle Staaten sollen dazu beitragen, arme wie reiche, und niemand soll zurückgelassen werden. [[wulfzi20 37]]
+- **1992:** In Rio de Janeiro beraten Vertreterinnen und Vertreter aus 178 Ländern über Umwelt und Entwicklung. [[wulfgr20 7]] Ergebnisse sind unter anderem das Aktionsprogramm **Agenda 21**, die Rio-Deklaration mit dem Vorsorge- und dem Verursacherprinzip und eine Walderklärung. [[wulfgr20 7]] Außerdem wurden zwei völkerrechtlich verbindliche Abkommen zum Klima und zur biologischen Vielfalt vereinbart, die kurz zuvor ausgehandelt worden waren. [[wulfgr20 7–8]]
+- **2015:** In New York beschließen die Vereinten Nationen die **Agenda 2030** mit 17 Zielen. Alle Staaten sollen dazu beitragen, arme wie reiche, und niemand soll zurückgelassen werden. [[wulfzi20 37]] Die Agenda ist rechtlich nicht bindend; sie dient Politik, Wirtschaft und Gesellschaft als Orientierungsrahmen. [[bpbsdgd 1]]
 
 ### Die 17 Ziele in einfachen Worten [[wulfzi20 39]]
 | Nr. | Ziel | Passendes Thema |
@@ -47,15 +73,20 @@ Was in einem Bereich geschieht, wirkt auf die anderen. Fachleute nennen diese Ve
 | 16 | Frieden und Recht für alle | [Klassengemeinschaft](#/thema/sachunterricht/klassengemeinschaft) |
 | 17 | Alle Länder arbeiten zusammen | [Vielfalt](#/thema/sachunterricht/vielfalt) |
 
-Zu den 17 Zielen gehören 169 Unterziele. [[wulfzi20 38]] Fünf Wörter fassen sie zusammen: Menschen, Planet, Wohlstand, Frieden und Partnerschaft. [[wulfzi20 37–38]]
+Fünf Wörter fassen die Ziele zusammen: Menschen, Planet, Wohlstand, Frieden und Partnerschaft. [[wulfzi20 37–38]] Zu den 17 Zielen gehören 169 Unterziele. [[wulfzi20 38]] **Stand 2025:** Nach dem Bericht der Vereinten Nationen sind nur 35 Prozent der Ziele auf dem richtigen Weg oder machen mäßige Fortschritte, fast die Hälfte kommt zu langsam voran, und bei 18 Prozent gibt es sogar Rückschritte. [[unsdg25 1]]
+
+### Die Deutsche Nachhaltigkeitsstrategie
+Die Bundesregierung beschloss 2002 eine nationale Nachhaltigkeitsstrategie und entwickelt sie seither weiter. Seit der Neuauflage von 2016 orientiert sich die **Deutsche Nachhaltigkeitsstrategie** an der Agenda 2030 und setzt deren Ziele auf nationaler Ebene um. Fortschritte werden an Indikatoren mit festen Zielwerten und Zieljahren gemessen; nach dem Stand von 2024 sind es 75 Indikatoren. [[bpbdns 1]]
 
 ### Kontrovers und ohne erhobenen Zeigefinger
 Bei Fragen der Nachhaltigkeit widersprechen sich Interessen, und einfache Lösungen gibt es kaum. Gerade darüber zu sprechen, lohnt sich. [[wulfgr20 23]] Den einen richtigen nachhaltigen Lebensstil gibt es nicht. [[wulfgr20 18]]
 
+Auch der Begriff selbst ist umstritten. Kritisiert wird er als künstliche Harmonisierung von Gruppen mit widerstreitenden Interessen, als ein von den Industrieländern dem globalen Süden vorgegebenes Beteiligungsangebot oder wegen seiner Unschärfe als „Containerbegriff“. [[wulfgr20 11–12]] In der Bildung wurde früh davor gewarnt, das Leitbild als Norm unkritisch zu übernehmen; es soll kritisch geprüft werden. [[wulfgr20 14]]
+
 Für den Unterricht helfen die drei Grundsätze des **Beutelsbacher Konsenses** von 1976 [[wulfgr20 27]]:
-- Die Lehrkraft drängt den Kindern ihre Meinung nicht auf.
-- Was umstritten ist, wird auch im Unterricht als umstritten gezeigt.
-- Die Kinder denken von ihren eigenen Interessen aus und vertreten ihre Meinung.
+- Die Lehrkraft drängt den Kindern ihre Meinung nicht auf. [[wulfgr20 27]]
+- Was umstritten ist, wird auch im Unterricht als umstritten gezeigt. [[wulfgr20 27]]
+- Die Kinder denken von ihren eigenen Interessen aus und vertreten ihre Meinung. [[wulfgr20 27]]
 
 ## Typische Fehler
 - „Nachhaltigkeit ist nur Umweltschutz.“ Wirtschaft und Gerechtigkeit gehören ebenso dazu. [[wulfzi20 36]]

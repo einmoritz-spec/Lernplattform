@@ -5,13 +5,18 @@ klassen: 3, 4
 kurz: Holzgewinnung, Hart- und Weichholz, Sperrholz und andere Holzwerkstoffe, Handelsformen, Holzberufe.
 lehrplan: th26-we-7, th26-we-8, th26-we-9, th10-we-9, th10-we-10, th10-we-11, th10-we-12, pr-nawi-tb1, pr-te-tb2
 bild: werken/baum-brett.svg
-buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89, 19 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1 | wb 38, 20, 39
+buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89, 19 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1 | wb 38, 20, 39 | dwholz 1 | ubapilz 1 | dwkern 1 | ubathg 1 | dg209044 30 | ubaein 13–14, 14, 11 | dwfurn 1 | dwsperr 1 | dwsplint 1 | ubaspan 1
 laender: th
 schlagworte: Holz, Baum, Wald, Förster, Forstwirt, Sägewerk, Brett, Leiste, Vierkantstab, Rundstab, Kantholz, Vollholz, Hartholz, Weichholz, Nadelholz, Laubholz, Sperrholz, Furnier, Spanplatte, Faserplatte, MDF, Jahresringe, Maserung, Ast, Quellen, Schwinden, Tischler, Zimmerer
 ---
 ## Sachinfo
+### Was Holz ist und wie ein Stamm aufgebaut ist
+**Holz** ist das Gewebe, das bei Bäumen und Sträuchern unter der Rinde liegt. Seine Zellen haben harte, verdickte Wände, die vor allem aus **Zellulose** und **Lignin** bestehen. [[dwholz 1]] Daneben enthält Holz **Hemizellulose**. [[ubapilz 1]] Lignin wirkt wie ein natürlicher Klebstoff: Es verklebt die Holzfasern miteinander und verleiht dem Holz Härte und Festigkeit. Macht heißer Wasserdampf das Lignin weich, lässt sich zum Beispiel Buchenholz biegen, und nach dem Abkühlen behält es die neue Form. [[wb 21]]
+
+Außen umgibt die **Borke** den Stamm. Sie besteht vor allem aus Korkzellen, ist wasserdicht und schützt den Holzkörper vor Pilzen, Bakterien und Insekten. [[wb 63]] Unter der Rinde liegt das **Kambium**, das Wachstumsgewebe des Baumes. [[wb 9]] Das innere, sehr harte und dunkel gefärbte Holz heißt **Kernholz**, zum Beispiel bei der Eiche. [[dwkern 1]] Das weichere Holz zwischen Kernholz und Kambium heißt **Splintholz**. [[dwsplint 1]]
+
 ### Holz ist ein wichtiger Rohstoff
-Der Mensch hat den Wald schon immer genutzt. Sein Holz ist als Baumaterial und Brennstoff unverzichtbar, auch heute noch. Wir nutzen Holz, um Wärme zu erzeugen und um Häuser, Brücken, Werkzeuge, Möbel und Musikinstrumente zu bauen. Wir alle nutzen täglich Holz, oft sogar, ohne uns dessen bewusst zu sein: Papier besteht aus Holzfasern, die man Zellulose nennt. Zeitungen, Bücher, Brötchentüten, Küchenrollen und Toilettenpapier werden daraus gemacht. [[wf 78]]
+Der Mensch hat den Wald schon immer genutzt. Sein Holz ist als Baumaterial und Brennstoff unverzichtbar, auch heute noch. Wir nutzen Holz, um Wärme zu erzeugen und um Häuser, Brücken, Werkzeuge, Möbel und Musikinstrumente zu bauen. Wir alle nutzen täglich Holz, oft sogar, ohne uns dessen bewusst zu sein: Aus Holzfasern wird zum Beispiel Papier gemacht. Zeitungen, Bücher, Brötchentüten, Küchenrollen und Toilettenpapier entstehen daraus. [[wf 78]] Holz ist außerdem seit sehr langer Zeit ein Werkstoff: Schon vor 400.000 Jahren benutzten Jäger Wurfspeere aus Fichtenholz. [[wb 39]]
 
 Um die Wälder zu bewahren, ist es wichtig, sie **nachhaltig** zu bewirtschaften. Das heißt, dass dem Wald nur so viel Holz entnommen wird, wie auch wieder nachwächst. Die Idee stammt aus dem 18. Jahrhundert: Im Mittelalter wurden viele Wälder für Landwirtschaft und Städte gerodet oder durch Nutzung überbeansprucht. Erst als das Holz knapp zu werden drohte, begann ein Umdenken, das im 18. Jahrhundert in Deutschland in die Idee der Nachhaltigkeit mündete. Heute wird Nachhaltigkeit umfassender interpretiert: Der Wald der Zukunft soll dauerhaft naturnah, artenreich und vital sein und somit auch den wichtigen Rohstoff Holz liefern. [[wf 17]]
 
@@ -60,8 +65,10 @@ Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz. [[wf 84]]
 ### Was die Jahresringe erzählen [[wf 31]]
 Bäume bekommen keine Falten, wenn sie altern, sie bekommen **Jahresringe**. An ihnen lässt sich ablesen, wie alt der Baum wurde und wie er gelebt hat. Sind die Ringe breit, hatte der Baum ein gutes Jahr; schmale Ringe erzählen von mageren Jahren mit Trockenheit oder Schädlingen. Jahresringe entstehen durch den jahreszeitlich bedingten Wachstumsrhythmus: Im Frühjahr wächst der Baum schnell und bildet das **Frühholz** aus – den meist heller gefärbten, größeren Teil eines Jahresrings. Zum Herbst hin verlangsamt sich das Wachstum und die dunklere, schmale **Spätholzschicht** entsteht.
 
-### Holz speichert Kohlenstoff [[wf 82]]
-Die Bäume sind kleine Fabriken mit Sonnenantrieb. Aus Sonne, Wasser und dem Kohlendioxid (CO2) der Luft erzeugen sie Sauerstoff und Zucker. Dieser Vorgang heißt **Fotosynthese**. Aus dem Zucker bauen die Bäume dann neue Triebe, Knospen, Blätter, Blüten, Früchte, Wurzeln, Rinde und Holz. Im Holz wird der Kohlenstoff aus der Luft gespeichert. Mit dem Holz können energieintensive Rohstoffe, wie Metall und Plastik, und fossile Brennstoffe ersetzt werden. So wird weniger CO2 freigesetzt. Allein die Wälder in Deutschland binden so jährlich 44 Millionen Tonnen CO2. Dieser positive Effekt wird noch verstärkt durch weitere 8 Millionen Tonnen, die in Holzprodukten wie Möbeln oder Häusern aus Holz langfristig gespeichert werden. [[wf 79]]
+### Holz speichert Kohlenstoff [[wf 79]]
+Die Bäume sind kleine Fabriken mit Sonnenantrieb. Aus Sonne, Wasser und dem Kohlendioxid (CO2) der Luft erzeugen sie Sauerstoff und Zucker. Dieser Vorgang heißt **Fotosynthese**. Aus dem Zucker bauen die Bäume dann neue Triebe, Knospen, Blätter, Blüten, Früchte, Wurzeln, Rinde und Holz. Im Holz wird der Kohlenstoff aus der Luft gespeichert. Mit dem Holz können energieintensive Rohstoffe, wie Metall und Plastik, und fossile Brennstoffe ersetzt werden. So wird weniger CO2 freigesetzt. [[wf 79]]
+
+Die Wälder in Deutschland nahmen im Jahr 2025 in der Bilanz rund 19,3 Millionen Tonnen CO2-Äquivalente auf, Holzprodukte speicherten zusätzlich 1,7 Millionen Tonnen (Stand August 2026). Diese Leistung ist nicht sicher: Sie schwankt mit dem Wetter, seit 2018 sind durch Borkenkäfer und Stürme viele Bäume abgestorben, und seit dem Jahr 2000 werden die natürlichen Senken in Deutschland schwächer. Die gesamte Landnutzung, zu der auch der Wald gezählt wird, gab 2025 mehr Treibhausgase ab, als sie aufnahm. [[ubathg 1]]
 
 ### Der deutsche Wald in Zahlen [[wf 88]]
 Nach der Waldfibel (Stand Juni 2025): 32 % der Landesfläche sind bewaldet. 117,4 Mio. Kubikmeter Holz wachsen pro Jahr nach, 62 Mio. Kubikmeter Holz werden pro Jahr geerntet. Die häufigsten Bäume im deutschen Wald: Fichte 25 %, Kiefer 23 %, Buche 16 %, Eiche 10 %, Birke 5,0 %. 76 Baumarten wachsen im deutschen Wald. Der Wald gehört zu 47,9 % Privatleuten, zu 30,1 % den Ländern, zu 18,5 % Städten und Kommunen und zu 3,3 % dem Bund. [[wf 89]]
@@ -69,19 +76,28 @@ Nach der Waldfibel (Stand Juni 2025): 32 % der Landesfläche sind bewaldet. 117,
 Nach der Bundeswaldinventur 2022 sind die häufigsten Baumarten **Kiefer** (22 % des Holzbodens), Fichte (21 %), Buche (17 %) und Eiche (12 %). [[bwi22 6]]
 
 ### Hart- und Weichholz
-Holzarten werden nach ihrer Dichte eingeteilt: Liegt die Darrdichte (Dichte des völlig trockenen Holzes) **über 0,55 g/cm³**, spricht man von **Hartholz**, darunter von **Weichholz**. [[bnwdarr 1]]
-- **Weichholz:** Fichte, Kiefer, Tanne, Lärche, aber auch die Laubhölzer Linde, Pappel, Weide.
-- **Hartholz:** Buche, Eiche, Esche, Ahorn, Birke, Nussbaum.
-Die Regel „Nadelholz = weich, Laubholz = hart“ stimmt meistens, aber nicht immer. In der Grundschule wird überwiegend **Weichholz** (Kiefer, Fichte, Linde) bearbeitet. **Nagelprobe:** Nägel mit gleich vielen Hammerschlägen in verschiedene Hölzer schlagen und die Eindringtiefe vergleichen; **Sägeprobe:** Sägezüge zählen.
+Die **Darrdichte** ist die durchschnittliche Rohdichte von trockenem Holz bei null Prozent Holzfeuchte. [[bnwdarr 1]]
+Das Holz der Fichte und der Weißtanne ist leicht und weich. [[wb 65]] Buchenholz ist dagegen sehr hart, zäh und abriebfest [[wb 20]], und das härteste einheimische Holz liefert die Hainbuche. [[wf 31]] „Hartholz“ wird nicht überall gleich verwendet: Im Gefahrstoffrecht zählen zu den krebserzeugenden Hartholzarten (TRGS 906) zum Beispiel auch Linde, Pappel und Weide. [[dg209044 30]]
+
+**Nagelprobe:** Nägel mit gleich vielen Hammerschlägen in verschiedene Hölzer schlagen und die Eindringtiefe vergleichen; **Sägeprobe:** Sägezüge zählen.
 
 ### Holz „arbeitet“
 Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz **quellen** und **schwinden**; Klimaschwankungen führen im Außenbereich zu Rissen, Quell- und Schwindverformungen, Krümmungen und Verdrehungen. Holz soll trocken verbaut werden. [[urwfho 1]] Schutz: gut getrocknetes Holz verwenden, trocken lagern, Oberflächen behandeln (→ Oberflächen schützen).
 
+### Holz vor Pilzen schützen
+**Holzzerstörende Pilze** bauen mit ihren Enzymen Lignin, Zellulose und Hemizellulose ab. Entscheidend ist die Feuchtigkeit: Trockenes Holz können sie im Regelfall nicht befallen. [[ubapilz 1]] Deshalb schützt man Holz im Freien vor allem durch die Bauweise (**konstruktiver Holzschutz**): mit einem ausreichend großen Dachüberstand, ohne direkten Erdkontakt und außerhalb der Spritzwasserzone, die bis etwa 30 Zentimeter über den Boden reicht. Besonders leicht nimmt das **Hirnholz** Feuchtigkeit auf, also die quer zur Faserrichtung geschnittene Fläche. [[ubapilz 1]]
+
 ### Holzwerkstoffe
+**Holzwerkstoffe** sind Platten, die aus zerlegtem und wieder verbundenem Holz hergestellt werden, aus Furnierlagen, Spänen oder Fasern. Sie sind eine kostengünstige Alternative zum Massivholz; häufig wird dafür schwaches Holz verwendet, das bei der Pflege des Waldes anfällt. [[ubaein 13–14]]
 - **Vollholz:** Schnittholz aus dem Stamm.
-- **Furniersperrholz:** mehrere Lagen Schälfurnier (etwa 3 mm), deren Faserrichtung lagenweise um **90°** verdreht ist.
-- **Spanplatte** und **OSB:** aus Abfällen der Holzindustrie; OSB besteht aus langen, ausgerichteten Spänen, die Spanplatte aus kleineren, nicht ausgerichteten Spänen.
-- **Holzfaserplatten** (MDF, HDF): aus einzelnen Fasern.
+- **Furnier:** eine dünne Platte aus Holz oder Edelholz, die meist als Verkleidung auf weniger wertvolles Holz aufgezogen wird. [[dwfurn 1]]
+- **Furniersperrholz:** mehrere Lagen Schälfurnier (etwa 3 mm), deren Faserrichtung lagenweise um **90°** verdreht ist. [[urwfho 1]] Sperrholz besteht aus mindestens drei verleimten Furnierlagen. [[ubaein 14]] Weil sich die Faserrichtungen kreuzen, wird das Verziehen des Holzes verhindert, „gesperrt“; daher kommt der Name. [[dwsperr 1]]
+- **Tischlerplatte:** Zwischen zwei Lagen Furnier liegen Holzleisten. [[ubaein 14]]
+- **Spanplatte:** besteht aus Spänen verschiedener Größe; dafür können auch Reste der Massivholzverarbeitung genutzt werden. [[ubaein 14]]
+- **OSB-Platte:** besteht aus langen, ausgerichteten Spänen. [[urwfho 1]]
+- **Holzfaserplatten** (MDF, HDF): Feine Holzfasern werden zu einer gleichmäßigen Platte verpresst. [[ubaein 14]]
+
+Aus Holzwerkstoffen kann **Formaldehyd** in die Raumluft gelangen, ein Stoff, der Augen und Schleimhäute reizt; auch reines Holz gibt geringe Mengen ab. [[ubaein 11]] Holzwerkstoffe und Möbel daraus dürfen nicht in den Verkehr gebracht werden, wenn sie in einer Prüfkammer unter festgelegten Bedingungen mehr als 62 µg Formaldehyd je Kubikmeter Luft (0,05 ppm, Teile auf eine Million) abgeben; ab Sommer 2026 ist dafür eine europäische Verordnung maßgeblich (Stand April 2026). [[ubaspan 1]]
 
 Für den Werkunterricht sind vor allem Schnittholz und Furniersperrholz von Bedeutung; OSB-Platten eignen sich weniger, weil ihre Schnittkanten sehr rau sind und die Splittergefahr hoch ist. [[urwfho 1]]
 
@@ -90,7 +106,6 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 
 ## Typische Fehler
 - „Einen Baum fällen ist immer schlecht für den Wald.“ Nachhaltig heißt: Es wird nur so viel Holz entnommen, wie nachwächst. [[wf 7]]
-- Hartholz stamme immer vom Laubbaum. Entscheidend ist die Dichte des trockenen Holzes. [[bnwdarr 1]]
 - Ein Brett verändere sich nicht mehr. Holz schrumpft beim Trocknen und quillt bei Nässe. [[wb 20]]
 - Holzstapel im Wald werden als Klettergerüst benutzt. Das ist sehr gefährlich und verboten. [[wf 84]]
 
@@ -135,12 +150,13 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 - der Jahresring: entsteht durch den jahreszeitlichen Wachstumsrhythmus; an ihm lässt sich ablesen, wie alt der Baum wurde [[wf 31]]
 - das Frühholz: im Frühjahr gebildeter, meist hellerer, größerer Teil eines Jahresrings [[wf 31]]
 - das Spätholz: dunklere, schmale Schicht, die zum Herbst hin entsteht [[wf 31]]
-- die Zellulose: Holzfasern, aus denen Papier besteht [[wf 78]]
-- die Fotosynthese: Aus Sonne, Wasser und Kohlendioxid erzeugen Bäume Sauerstoff und Zucker [[wf 82]]
+- die Zellulose: Bestandteil der Zellwände des Holzes, neben Lignin [[dwholz 1]]
+- das Lignin: natürlicher Klebstoff, der die Holzfasern verklebt und das Holz hart und fest macht [[wb 21]]
+- die Borke: äußere, wasserdichte Schicht, die den Stamm schützt [[wb 63]]
+- das Kambium: Wachstumsgewebe unter der Rinde [[wb 9]]
+- die Fotosynthese: Aus Sonne, Wasser und Kohlendioxid erzeugen Bäume Sauerstoff und Zucker [[wf 79]]
 - das Kohlendioxid: wird im Holz als Kohlenstoff gespeichert [[wf 82]]
-- das Hartholz: Holz mit einer Darrdichte über 0,55 g/cm³ [[bnwdarr 1]]
-- das Weichholz: Holz mit einer Darrdichte unter 0,55 g/cm³; in der Grundschule wird überwiegend Weichholz bearbeitet [[bnwdarr 1]]
-- die Darrdichte: Dichte des völlig trockenen Holzes [[bnwdarr 1]]
+- die Darrdichte: Rohdichte von trockenem Holz bei null Prozent Holzfeuchte [[bnwdarr 1]]
 - quellen: Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz quellen [[urwfho 1]]
 - schwinden: Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz schwinden [[urwfho 1]]
 - die Nagelprobe
@@ -148,6 +164,7 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 ### Holzwerkstoffe und Handelsformen
 - das Vollholz
 - das Schnittholz: im Sägewerk zugeschnittenes Holz, z. B. Brett, Bohle, Kantholz oder Latte [[urwfho 1]]
+- das Furnier: dünne Platte oder Schicht aus Holz [[dwfurn 1]]
 - das Furniersperrholz: mehrere Lagen Schälfurnier, deren Faserrichtung lagenweise um 90° verdreht ist; für den Werkunterricht gut geeignet [[urwfho 1]]
 - die Spanplatte: Holzwerkstoff aus kleineren, nicht ausgerichteten Spänen [[urwfho 1]]
 - die OSB-Platte: Holzwerkstoff aus langen, ausgerichteten Spänen; Schnittkanten rau, Splittergefahr hoch [[urwfho 1]]

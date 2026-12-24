@@ -3,18 +3,18 @@ titel: Lebensmittel wertschätzen
 bereich: gesellschaft
 klassen: 2, 3, 4
 kurz: Warum so viele Lebensmittel im Müll landen, was in ihnen steckt, mit den Sinnen prüfen statt wegwerfen, Mindesthaltbarkeits- und Verbrauchsdatum, richtig lagern, Resteküche und Initiativen, die Lebensmittel retten.
-lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-natur, he-s-beurteilen, th15-s-12, pr-ne, pr-sowi-tb4, pr-nawi-dah4
+lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-natur, he-s-beurteilen, th26-s-9, th15-s-12, pr-ne, pr-sowi-tb4, pr-nawi-dah4
 bild: sachunterricht/lebensmittel-wertschaetzen.svg
-buch: zgt 1–13 | mlr 2–8 | laf 23, 75 | lef 15, 29, 45, 47, 51 | spebr 1
+buch: zgt 1–13 | mlr 2–8 | laf 23, 75 | lef 15, 29, 45, 47, 51 | spebr 1 | ubaah 1 | ubaver 1 | dwdoerr 1 | dwpoekel 1 | dwkons 1
 schlagworte: Lebensmittelverschwendung, Lebensmittel retten, Lebensmittelabfall, wegwerfen, Reste, Resteküche, Resteverwertung, Mindesthaltbarkeitsdatum, MHD, Verbrauchsdatum, Haltbarkeit, Schimmel, Lagerung, Kühlschrank, Vorratsschrank, Gefrierfach, krummes Gemüse, Foodsharing, Tafel, Retterbox, Mensa, Zu gut für die Tonne, Gelbes Band, Mundraub, Nachernte, reif, Fruchtreife, braune Äpfel, Apfel, Wasser, Ressourcen, Einkaufen
 ---
 ## Sachinfo
-Lebensmittel sind doppelt wertvoll: Sie sind unsere **Mittel zum Leben**, und in ihnen stecken Wasser, Energie, gesunder Boden und die Arbeit vieler Menschen. Wer sie wegwirft, verschwendet all das. Das Thema setzt deshalb bei dem an, was Kinder selbst beeinflussen können: Pausenbrot, Reste, Aufbewahrung. Die Zahlen stammen aus dem Lehrkräfteheft „Zu gut für die Tonne!“ (Stand Mai 2025). [[zgt 4]]
+Lebensmittel sind doppelt wertvoll: Sie sind unsere **Mittel zum Leben**, und in ihnen stecken Wasser, Energie, gesunder Boden und die Arbeit vieler Menschen. Wer sie wegwirft, verschwendet all das. Das Thema setzt deshalb bei dem an, was Kinder selbst beeinflussen können: Pausenbrot, Reste, Aufbewahrung. Die Zahlen stammen, wo nicht anders angegeben, aus dem Lehrkräfteheft „Zu gut für die Tonne!“ (Stand Mai 2025). [[zgt 4]]
 
 ### Was und wie viel werfen wir weg? [[zgt 1]]
 - **Weltweit:** Etwa 14 % aller erzeugten Lebensmittel erreichen den Handel nicht (FAO 2019). In Haushalten, Gastronomie und Handel werden weitere rund 931 Millionen Tonnen weggeworfen (UNEP 2021).
 - **Deutschland:** rund 11 Millionen Tonnen im Jahr. Im privaten Haushalt wirft jede Person durchschnittlich **74,5 kg** im Jahr weg (Umweltbundesamt, Berichtsjahr 2022) – darin sind auch nicht vermeidbare Abfälle wie Schalen oder Kaffeesatz enthalten. Knapp die Hälfte gilt als vermeidbar.
-- **Wo?** Private Haushalte 58 %, Außer-Haus-Verpflegung 18 %, Verarbeitung 15 %, Handel 7 %, Landwirtschaft 2 %.
+- **Wo?** (Stand 2024, insgesamt knapp 11 Millionen Tonnen) Private Haushalte rund 58 %, Außer-Haus-Verpflegung 16 %, Verarbeitung etwa 17 %, Handel rund 7 %, Landwirtschaft ungefähr 2 %. Nicht alles davon ist vermeidbar, denn auch Knochen und Schalen zählen mit. [[ubaah 1]]
 - **Was?** Vermeidbare Abfälle im Haushalt: Obst und Gemüse 35 %, Zubereitetes 15 %, Brot und Backwaren 13 %, Getränke 12 %, Milchprodukte 9 %, Sonstiges 7 %, Fertigprodukte 6 %, Fleisch, Wurst und Fisch 4 % (GfK 2021, gerundet).
 - Das BZfE-Heft „Mission: Lebensmittel retten“ (2026) nennt rund 75 kg pro Person und Jahr; am häufigsten landen Obst und Gemüse im Müll, danach Brot und Backwaren. [[mlr 2]] [[mlr 4]]
 - Die Landfibel (Stand Juni 2025) schreibt: „In Deutschland entstehen jedes Jahr rund 11 Millionen Tonnen Lebensmittelabfälle. Der Großteil der Lebensmittelabfälle fällt in privaten Haushalten an. Jede Verbraucherin bzw. jeder Verbraucher wirft etwa 78 Kilogramm Lebensmittel im Jahr weg. Hauptgrund ist der Verderb frischer und zubereiteter Lebensmittel.“ [[laf 23]]
@@ -41,8 +41,12 @@ Für ein Kilogramm Äpfel werden mehr als 800 Liter Wasser gebraucht – rund zw
 ### Schön ist nicht gleich lecker [[mat mlr:4]] [[mlr 2, 4, 6]]
 Optisch perfektes Obst und Gemüse schmeckt nicht zwingend besser als „lustig gewachsenes“ – eine krumme Möhre oder ein Apfel mit Verwachsungen ist genauso gut. Obst schmeckt am besten, wenn es **reif** ist: Beim Vergleich unterschiedlich reifer Früchte (eine Banane mit vielen braunen Stellen und eine mit gelb-grüner Schale, eine sehr reife und eine harte Pflaume, eine ganz rote und eine noch grün-weiße Erdbeere) merken die Kinder, wie sich Obst beim Reifen verändert. Auch **braun gewordene Apfelstücke** schmecken kaum anders als helle – das zeigt ein einfacher Versuch. [[mlr 5]]
 
+Das Aussehen sagt nichts über die Güte eines Apfels oder einer Tomate. Für 26 Obst- und Gemüsearten, darunter Gurken, wurden die gesetzlichen Handelsnormen 2009 abgeschafft; der Handel wendet jedoch eigene Normen an. [[ubaver 1]]
+
 ### Folgen der Verschwendung [[zgt 4]]
 Wer verschwendet, sorgt dafür, dass mehr erzeugt werden muss als nötig – mit mehr Wasser, Energie und Fläche. Die höhere Nachfrage kann die Preise am Weltmarkt steigen lassen; darunter leiden vor allem Menschen in ärmeren Ländern, die einen großen Teil ihres Geldes für Essen ausgeben.
+
+Weltweit verursachen Lebensmittelverluste und -abfälle 8 bis 10 % der Treibhausgasemissionen. [[ubaah 1]]
 
 ### Was können wir tun? [[zgt 4]] [[zgt 8]]
 - kleinere Portionen nehmen und lieber Nachschlag holen
@@ -65,6 +69,14 @@ Ob ein Lebensmittel noch essbar ist, lässt sich in drei Schritten prüfen:
 - **Schmecken:** Schmeckt es wie immer – oder sauer, ranzig, muffig, schal, untypisch bitter, verändert? Dann wegwerfen.
 
 „Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum! Viele Lebensmittel sind nach Ablauf des MHD noch genießbar.“ [[mlr 11]]
+
+### Warum Lebensmittel verderben und was sie haltbar macht
+- **Kälte:** Bakterien vermehren sich bei Kälte nicht oder nur langsam, deshalb hält sich Gefrorenes länger. [[lef 49]]
+- **Erhitzen:** Es tötet Keime ab, die zum Beispiel Milch schneller verderben lassen. [[lef 42]]
+- **Säuern:** Bei Sauerkraut wandeln Milchsäurebakterien unter Luftabschluss den Zucker des Kohls in Milchsäure um; das Kraut wird dadurch haltbar. [[laf 61]]
+- **Trocknen:** Beim Dörren wird dem Lebensmittel unter Wärmezufuhr Feuchtigkeit entzogen. [[dwdoerr 1]]
+- **Salzen:** Beim Pökeln wird vor allem Fleisch durch Einlegen in Salzlake haltbar. [[dwpoekel 1]]
+- **Konservieren in Dose und Glas:** Konserven sind luftdicht verschlossen und durch Sterilisieren, also Keimfreimachen durch Hitze, lange haltbar. [[dwkons 1]]
 
 ### Mindesthaltbarkeitsdatum und Verbrauchsdatum [[zgt 8]]
 - **„Mindestens haltbar bis“ (MHD):** Der Hersteller garantiert bis zu diesem Datum Farbe, Konsistenz und Geschmack – wenn das Lebensmittel ungeöffnet und richtig gelagert ist. Es ist **kein Wegwerfdatum**: Danach selbst prüfen – was gut aussieht, riecht und schmeckt, ist meist noch gut.
@@ -236,7 +248,7 @@ Einladung zur Mission [[mat mlr:1]].
 - die Lebensmittelverschwendung: In Lebensmitteln stecken Wasser, Energie, gesunder Boden und die Arbeit vieler Menschen; wer sie wegwirft, verschwendet all das [[zgt 4]]
 - der Lebensmittelabfall: Jede Verbraucherin und jeder Verbraucher wirft in Deutschland im Jahr viele Kilogramm Lebensmittel weg; der Hauptgrund ist der Verderb frischer und zubereiteter Lebensmittel [[laf 23]]
 - vermeidbar: Von den Abfällen im Haushalt gilt knapp die Hälfte als vermeidbar; nicht vermeidbar sind zum Beispiel Schalen oder Kaffeesatz [[zgt 1]]
-- die Außer-Haus-Verpflegung: verursacht 18 % der Lebensmittelabfälle [[zgt 1]]
+- die Außer-Haus-Verpflegung: Essen in Restaurants, Gemeinschaftsverpflegung und Catering; dort fielen 2024 rund 16 % der Lebensmittelabfälle an [[ubaah 1]]
 - die Ressource: Verarbeitete und tierische Lebensmittel brauchen noch mehr Ressourcen [[zgt 4]]
 - reif: Obst schmeckt am besten, wenn es reif ist; beim Reifen verändert es sich [[mlr 5]]
 - die enzymatische Bräunung: Beim Aufschneiden werden Zellen zerstört, die Enzyme verwandeln Pflanzenstoffe mit dem Sauerstoff der Luft in braune Verbindungen [[spebr 1]]
