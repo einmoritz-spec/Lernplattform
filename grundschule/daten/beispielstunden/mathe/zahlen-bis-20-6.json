@@ -1,0 +1,618 @@
+{
+ "thema": "mathe/zahlen-bis-20",
+ "titel": "Einmal tippen, ein Wort: Kommt beim Zählen immer 14 heraus?",
+ "kurz": "Die Kinder zählen verschiedene Dinge auf vier Wegen, prüfen, ob Auseinanderschieben etwas ändert, und wählen drei Zählregeln als Bildkarten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Anzahlen mit den Zählregeln bestimmen und mit Ziffern darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "unterschiedliche Zahldarstellungen erfassen und Zahlen auf verschiedene Weise darstellen, z. B. als strukturierte Menge, mit Ziffern, in der Stellenwerttabelle, als Zerlegung"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie ich richtig zähle.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Dingen aus dem Beutel",
+     "mass": "ohne ein Ding zu vergessen oder doppelt zu zählen",
+     "inhalt": "ihre Anzahl",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit 9 Dingen, die einzeln in eine Zehner-Eierschachtel wandern",
+     "erw": "mit 18 Dingen, einzeln und danach in Zweierschritten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zählen in vier verschiedenen Reihenfolgen",
+     "mass": "sorgfältig",
+     "inhalt": "das Ergebnis jedes Zählens",
+     "op": "notieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zahlen bis 10 und dem Zahlenband oben auf dem Blatt",
+     "erw": "mit einem fünften Feld für das Zählen in Zweierschritten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Auseinanderschieben der Dinge",
+     "mass": "durch Zählen geprüft",
+     "inhalt": "die eigene Vermutung zur Anzahl",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf „mehr“, „weniger“ oder „gleich viele“ mit den Armen",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus sechs Bildkarten",
+     "mass": "mit einem Beispiel",
+     "inhalt": "drei Zählregeln",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die Regel an drei Dingen vormacht",
+     "erw": "indem er zu einer falschen Karte erklärt, warum sie nicht stimmt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stimmt meine Zahl?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt 9 verschiedene große Dinge in eine Reihe auf ein Tuch.\nZählt laut und tippt an: „eins, zwei, drei, vier, fünf, sechs, sie-ben, acht.“ Dabei bekommen das siebte und das achte Ding je eine Silbe. Sagt: „Es sind acht.“\nWartet. Fragt: „Stimmt meine Zahl? Zeigt Daumen hoch oder runter.“\nLässt ein Kind nachzählen und fragt: „Was ist mir passiert?“\nSagt: „Heute seid ihr Zählforscher. Wie zählt man, damit die Zahl stimmt?“",
+    "kinder": "Schauen genau zu und zählen still mit.\nZeigen den Daumen.\nEin Kind zählt nach und kommt auf 9.\nErklären: „Du hast bei sieben zwei Sachen genommen.“ oder „sie und ben sind nur eine Zahl.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "9 große, verschiedene Dinge und 1 Tuch"
+     }
+    ],
+    "kommentar": "Der Fehler mit „sie-ben“ passiert Kindern selbst. Bei der Lehrkraft dürfen sie ihn ohne Scham entdecken und haben sofort einen Grund, genau hinzuschauen."
+   },
+   {
+    "phase": "Zählpaare: Wie viele sind in eurem Beutel?",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht einmal vor: Ding nehmen, über den Bleistift in der Tischmitte schieben, ein Wort sagen. Das andere Kind hört zu und hält erst am Ende den Daumen.\nVerteilt je Paar einen Beutel und ein Zählprotokoll.\nSagt: „Erst zählt ein Kind, dann das andere. Schreibt die Zahl in das erste Feld.“\nGeht herum und fragt: „Welches Ding hast du schon gezählt? Woran siehst du das?“",
+    "kinder": "Kippen den Beutel aus.\nEin Kind zählt und schiebt jedes Ding über den Bleistift, das andere hört zu.\nTauschen und vergleichen beide Zahlen. Sind sie verschieden, zählen sie gemeinsam noch einmal.\nSchreiben die Zahl in das erste Feld, das Zahlenband oben hilft beim Schreiben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Beutel mit 14, 2 Beutel mit 9 und 2 Beutel mit 18 Dingen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Bleistift als Zählstrich"
+     },
+     {
+      "typ": "frei",
+      "name": "2 neue Zehner-Eierschachteln"
+     }
+    ],
+    "kommentar": "Das Wegschieben trennt Gezähltes sichtbar vom Ungezählten. Die ganz verschiedenen Dinge zeigen, dass auch Löffel und Knopf zusammen gezählt werden dürfen.",
+    "auftrag": [
+     "10 Minuten",
+     "Zählt die Dinge aus dem Beutel und schreibt die Zahl auf.",
+     "Zu zweit: eins zählt, eins hört zu, dann tauschen",
+     "Bleistift als Zählstrich, Zahlenband auf dem Blatt",
+     "Fertig, wenn beide gezählt haben und eine Zahl im ersten Feld steht.",
+     "Das zuhörende Kind zeigt den Daumen, bei Unterschied zählen beide zusammen.",
+     "Beutel mit Dingen und Zählprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beutel mit 9 Dingen. Jedes gezählte Ding kommt in eine Mulde der Zehner-Eierschachtel, dann die Zahl vom Zahlenband abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beutel mit 18 Dingen und Blatt „mit Zweierschritten“. Beim Zählen überlegt es schon, wie man Paare legen kann."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Wege durch die Sammlung",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die drei Bilder auf dem Blatt: „Zählt noch einmal: vom anderen Ende, dann aus der Mitte, dann im Kreis.“ Macht den Kreis vor: „Legt einen Stein an den Start.“\nFragt vorher: „Wie viele werden es sein?“\nBei Unterschieden: „Zählt langsam zusammen und schiebt weg.“",
+    "kinder": "Legen die Dinge in eine Reihe und zählen vom anderen Ende, dann aus der Mitte, dann als Kreis mit Startstein.\nWechseln sich beim Zählen ab.\nSchreiben jedes Ergebnis in das passende Feld.\nRufen leise: „Wieder 14!“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Startstein"
+     }
+    ],
+    "kommentar": "Vier Ergebnisse nebeneinander auf einem Blatt machen den Vergleich möglich. Beim Kreis wird sichtbar, warum man sich den Anfang merken muss.",
+    "auftrag": [
+     "10 Minuten",
+     "Zählt eure Dinge noch dreimal auf anderen Wegen.",
+     "Zu zweit, immer abwechselnd",
+     "Startstein für den Kreis, die Bilder auf dem Blatt",
+     "Fertig, wenn alle Felder eine Zahl haben.",
+     "Vergleicht die Felder: Sind die Zahlen gleich?",
+     "Dinge aus dem Beutel und Zählprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt die 9 Dinge aus der Eierschachtel heraus, auch von der anderen Seite her. Die Lehrkraft hilft beim Legen des Kreises."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt 18 Dinge auf vier Wegen, legt danach Paare und zählt „2, 4, 6“ für das fünfte Feld."
+     }
+    ]
+   },
+   {
+    "phase": "Sind es jetzt mehr?",
+    "min": 6,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt 10 Dinge dicht zusammen, zählt mit den Kindern und schiebt sie dann weit auseinander.\nFragt: „Sind es jetzt mehr, weniger oder gleich viele?“ Alle antworten gleichzeitig: Arme weit, Hände zusammen oder Hände flach.\nLässt nachzählen.\nBittet: „Schiebt eure Dinge auch weit auseinander. Sagt erst eure Vermutung.“",
+    "kinder": "Vermuten gleichzeitig mit den Armen.\nEin Kind zählt: 10.\nErklären: „Es ist nichts dazugekommen.“\nPaare schieben am Platz auseinander, vermuten und zählen die eigene Sammlung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "10 Dinge für die Kreismitte"
+     }
+    ],
+    "kommentar": "Die längere Reihe sieht nach mehr aus. Erst die eigene Vermutung und dann das Nachzählen machen diesen Eindruck prüfbar."
+   },
+   {
+    "phase": "Sicherung: Unsere drei Zählregeln",
+    "min": 6,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Paar sechs Bildkarten und liest jede vor: „Legt die drei Karten nach oben, die beim Zählen helfen.“\nHängt dann die großen Karten an, die die Paare nennen, und fragt bei jeder: „Wann haben wir das gesehen?“\nZur Karte „Nur in einer Reihe“: „Was war beim Kreis?“",
+    "kinder": "Sortieren die Karten in zwei Haufen und begründen leise.\nNennen: „Ein Ding, ein Wort“, „Wörter der Reihe nach“, „Das letzte Wort zählt“.\nVerweisen zum Beispiel auf den Kreis: „Da war keine Reihe, und es kamen trotzdem 14 heraus.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten für die Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Regelkarten für die Tafel"
+     }
+    ],
+    "kommentar": "Die falschen Karten zwingen zum Vergleich mit dem eigenen Tun. Eine Regel, die man nur nachspricht, würde ungeprüft bleiben.",
+    "auftrag": [
+     "6 Minuten",
+     "Sucht die drei Karten, die beim Zählen helfen.",
+     "Zu zweit, dann alle zusammen",
+     "Die Lehrkraft liest jede Karte vor",
+     "Fertig, wenn drei Karten oben liegen.",
+     "Gemeinsam an der Tafel",
+     "Sechs Bildkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Macht zur Karte „Ein Ding, ein Wort“ das Zählen an drei Dingen vor und legt die drei Karten mit Hilfe der Lehrkraft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt zu einer aussortierten Karte, warum sie nicht stimmen muss."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Jetzt prüft ihr mich",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt die 9 Dinge vom Anfang wieder hin und tippt beim Zählen ein Ding zweimal an.\nSagt: „Zeigt die Karte zu der Regel, gegen die ich verstoßen habe.“\nFragt: „Wie muss ich es machen?“ und zählt nach dem Vorschlag der Kinder.\nDaumenprobe: „Ich weiß, wie ich zähle, damit die Zahl stimmt.“\nSagt zum Schluss: „Ihr habt gleich viele herausbekommen, egal wo ihr angefangen habt.“",
+    "kinder": "Rufen „Stopp“ beim doppelten Tippen und zeigen auf „Ein Ding, ein Wort“.\nSchlagen vor: „Schieb die Sachen weg.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "9 große Dinge vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Regelkarten für die Tafel"
+     }
+    ],
+    "kommentar": "Derselbe Anfang, nun prüfen die Kinder mit ihren Regeln. So sieht man, wer sie anwenden kann."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klatschen zählen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt zählt etwas, das man nicht anfassen kann. Ein Kind klopft leise auf den Tisch, das andere zählt mit den Fingern und sagt die Zahl. Höchstens 10 Mal.“\nFragt: „Welche Regel gilt auch beim Klopfen?“",
+   "kinder": "Klopfen langsam, zählen mit und tauschen.\nSagen: „Ein Klopfer, ein Wort.“",
+   "medien": [],
+   "kommentar": "Die Regeln gelten auch für Dinge, die man nicht wegschieben kann. Lohnt sich, wenn die Paare früh fertig sind, und bereitet das Zählen von Ereignissen vor."
+  },
+  "material": "Für die Lehrkraft: 9 große verschiedene Dinge, 10 weitere Dinge, 1 Tuch\n12 beschriftete Beutel: 8 mit je 14, 2 mit je 9, 2 mit je 18 Dingen (Knöpfe, Korken, Kastanien, Löffel, Wäscheklammern, Bausteine, große Büroklammern, flache Steine)\n2 neue, saubere Zehner-Eierschachteln\nJe Paar 1 Bleistift und 1 Startstein\nZählprotokoll: 10-mal Blatt b1, 2-mal Blatt b2\nRegelkarten: 12 Sätze klein, 1 Satz groß, Magnete",
+  "notizen": "Plan B\n– Zeit knapp: Weg „aus der Mitte“ weglassen, der Kreis bleibt.\n– Ein Paar streitet über die Zahl: beide zählen gemeinsam mit einem Finger und schieben jedes Ding weg.\n– Zahlen noch nicht schreibbar: Feld mit Strichen füllen oder die Zahl auf dem Band einkreisen.\nErwartetes Ergebnis\n– Bei 14 Dingen auf allen vier Wegen 14, bei 9 Dingen 9, bei 18 Dingen 18, in Zweierschritten auch 18.\n– Regeln: ein Ding, ein Wort; Wörter der Reihe nach; das letzte Wort zählt.\nSicherheit und Organisation\n– Keine spitzen oder sehr kleinen Dinge, keine Nüsse. Nichts in den Mund.\n– Die Beutel nummerieren, Inhalt nach der Stunde prüfen.",
+  "sachanalyse": "Was Zählen verlangt\n– Zur Zählkompetenz gehören zwei Dinge: die Zahlwortreihe beherrschen und Mengen abzählen [[pkazlh 1]]\n– Beim Abzählen darf kein Ding doppelt gezählt und keines ausgelassen werden [[pkazlh 1]]\n– Das zuletzt genannte Zahlwort gibt die Anzahl an, gleich in welcher Reihenfolge gezählt wurde [[pkazlh 1]]\nZählprinzipien\n– Jedem Zählding wird genau ein Zahlwort zugeordnet [[rothzahl]]\n– Die Zahlwörter haben eine feste Reihenfolge, keines darf ausgelassen werden [[rothzahl]]\n– Eine gezählte Menge kann aus Dingen mit sehr verschiedenen Merkmalen bestehen [[rothzahl]]\n– Das Zählergebnis hängt nicht von der Anordnung der Dinge ab [[rothzahl]]\nBeobachten\n– Manche Kinder ordnen beim zweisilbigen Wort „sie-ben“ zwei Objekten je eine Silbe zu [[pkazdh 3]]\n– Nach sichtbarem Verschieben lässt sich beobachten, ob ein Kind neu zählt oder schon weiß, dass die Anzahl gleich bleibt [[pkazlh 2]]\n– Ein Unterrichtsziel ist, Anzahlen unter Berücksichtigung der Zählprinzipien zu erfassen [[pkaw20zl]]",
+  "lernvoraussetzungen": "Die Kinder können die Zahlwortreihe mindestens bis 10 aufsagen und Zahlen bis 10 lesen. Kleine Mengen haben sie schon gezählt. Lesen müssen sie in der Stunde nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Zahlwörter bis mindestens 10 der Reihe nach sprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Ziffern bis 10 lesen und mit Vorlage schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd handeln und zuhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Wort „sieben“ werden zwei Dinge angetippt.",
+     "b": [
+      "pkazdh",
+      "3"
+     ]
+    },
+    {
+     "t": "Eine weit auseinandergelegte Reihe hat mehr Dinge."
+    },
+    {
+     "t": "Man muss immer links anfangen, sonst kommt eine andere Zahl heraus."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Beutel mit 9 Dingen und Eierschachtel für unsichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "18 Dinge und Zweierschritte für sichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Zählstrich und Wegschieben helfen, Gezähltes zu trennen",
+     "art": "methode"
+    },
+    {
+     "t": "Die Wörter „gleich viele“, „mehr“, „weniger“ mit Gesten sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Beutel vorher packen und Inhalt zweimal nachzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zählzeug sammeln: große Knöpfe, Korken, Kastanien, Löffel, Klammern, Bausteine, flache Steine",
+    "tage": 7
+   },
+   {
+    "t": "12 Beutel packen und beschriften (8 mal 14, 2 mal 9, 2 mal 18 Dinge) und jeden zweimal nachzählen",
+    "tage": 1
+   },
+   {
+    "t": "10 Zählprotokolle b1 und 2 Blätter b2 drucken, Regelkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Das Zählen mit „sie-ben“ an 9 Dingen einmal üben",
+    "tage": 1
+   },
+   {
+    "t": "Sitzkreis mit Tuch und Beutel am Platz verteilen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarten für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ein Ding, ein Wort.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='46' r='10'/><path d='M20 34V18'/><path d='M14 26l6 8 6-8'/><rect x='34' y='6' width='24' height='22' rx='6'/><path d='M44 11l4-2v14'/></g></svg>"
+     },
+     {
+      "v": "Wörter der Reihe nach.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 58V44h18V30h18V16h20v42z'/><path d='M11 50l3-2v8M27 37q6-4 6 1 0 3-7 8h8M46 22h7l-4 5q5 0 4 4-1 4-7 3'/></g></svg>"
+     },
+     {
+      "v": "Das letzte Wort zählt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='10' cy='48' r='7'/><circle cx='28' cy='48' r='7'/><circle cx='47' cy='48' r='7' fill='black'/><path d='M47 38v-8'/><rect x='30' y='4' width='30' height='26' rx='7'/><path d='M41 10h8q-2 5-5 7 6-1 5 4-1 5-9 3'/></g></svg>"
+     },
+     {
+      "v": "Große Dinge zuerst.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='36' r='18'/><path d='M16 31l6-4v18'/><circle cx='50' cy='46' r='11'/><path d='M46 43q4-5 8-1 1 3-8 11h9'/></g></svg>"
+     },
+     {
+      "v": "Nur in einer Reihe.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='10' cy='20' r='6'/><circle cx='26' cy='20' r='6'/><circle cx='42' cy='20' r='6'/><circle cx='56' cy='20' r='6'/><rect x='2' y='9' width='60' height='22' rx='4'/><circle cx='20' cy='48' r='5'/><circle cx='32' cy='55' r='5'/><circle cx='44' cy='48' r='5'/><path d='M14 40l36 22M50 40L14 62'/></g></svg>"
+     },
+     {
+      "v": "Ganz schnell zählen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='46' cy='32' r='11'/><path d='M4 20h22M2 32h26M6 44h20'/><path d='M46 26v7l5 3'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Große Regelkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ein Ding, ein Wort.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='46' r='10'/><path d='M20 34V18'/><path d='M14 26l6 8 6-8'/><rect x='34' y='6' width='24' height='22' rx='6'/><path d='M44 11l4-2v14'/></g></svg>"
+     },
+     {
+      "v": "Wörter der Reihe nach.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 58V44h18V30h18V16h20v42z'/><path d='M11 50l3-2v8M27 37q6-4 6 1 0 3-7 8h8M46 22h7l-4 5q5 0 4 4-1 4-7 3'/></g></svg>"
+     },
+     {
+      "v": "Das letzte Wort zählt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='10' cy='48' r='7'/><circle cx='28' cy='48' r='7'/><circle cx='47' cy='48' r='7' fill='black'/><path d='M47 38v-8'/><rect x='30' y='4' width='30' height='26' rx='7'/><path d='M41 10h8q-2 5-5 7 6-1 5 4-1 5-9 3'/></g></svg>"
+     },
+     {
+      "v": "Große Dinge zuerst.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='36' r='18'/><path d='M16 31l6-4v18'/><circle cx='50' cy='46' r='11'/><path d='M46 43q4-5 8-1 1 3-8 11h9'/></g></svg>"
+     },
+     {
+      "v": "Nur in einer Reihe.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='10' cy='20' r='6'/><circle cx='26' cy='20' r='6'/><circle cx='42' cy='20' r='6'/><circle cx='56' cy='20' r='6'/><rect x='2' y='9' width='60' height='22' rx='4'/><circle cx='20' cy='48' r='5'/><circle cx='32' cy='55' r='5'/><circle cx='44' cy='48' r='5'/><path d='M14 40l36 22M50 40L14 62'/></g></svg>"
+     },
+     {
+      "v": "Ganz schnell zählen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' ><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='46' cy='32' r='11'/><path d='M4 20h22M2 32h26M6 44h20'/><path d='M46 26v7l5 3'/></g></svg>"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Zählen der 14 Dinge steht für jede Bestimmung einer Anzahl. Was bei Knopf und Löffel gilt, gilt auch bei Stühlen, Kindern oder Klopfern. An den vier Wegen wird sichtbar, dass die Anzahl zur Menge gehört und nicht zum Zählweg.",
+   "gegenwart": "Kinder der ersten Klasse zählen ständig: Kinder in der Reihe, Karten beim Spiel, Stifte im Mäppchen. Dass zwei beim Zählen verschiedene Zahlen nennen und dann streiten, kennen sie aus genau solchen Situationen.",
+   "zukunft": "Sicheres Abzählen ist die Grundlage für Vergleichen, Zerlegen und erstes Rechnen. Wer weiß, dass Verschieben die Anzahl nicht ändert, kann später Plättchen zu Fünfern ordnen, ohne neu zu zählen.",
+   "struktur": "Jedes Ding gehört zu genau einem Zahlwort, die Wörter haben eine feste Folge, und das letzte Wort beschreibt die ganze Menge. Reihenfolge und Lage der Dinge spielen dafür keine Rolle. Aus diesen Beziehungen folgen die drei Regeln.",
+   "zugang": "Die Lehrkraft macht selbst den Fehler mit „sie-ben“. Das ist fragwürdig und lustig zugleich. Danach handeln alle an eigenen Dingen, und das Blatt zeigt die vier Zahlen nebeneinander.",
+   "reduktion": "Von den fünf Zählprinzipien werden drei als Regelbild gesichert. Die beiden anderen, dass man alles Mögliche zählen darf und in beliebiger Reihenfolge, werden durch das Tun erlebt und im Gespräch benannt, nicht als Begriff. Fachwörter wie „Kardinalzahl“ bleiben weg, „Das letzte Wort zählt“ ist fachlich richtig und kindgemäß.",
+   "methodik": "Erst zählt jedes Paar auf seine Weise, dann werden die Wege verändert, erst zuletzt kommen Regeln. So entstehen die Regeln aus Erfahrung. Ein vorgegebenes Regelplakat am Anfang hätte die Kinder nur zum Nachsprechen gebracht. Die Partnerarbeit gibt jedem Kind eine Kontrolle durch Zuhören.",
+   "diff": "Alle zählen eine Sammlung auf mehreren Wegen und wählen Regeln. Basis hat 9 Dinge und eine Zehner-Eierschachtel. Erweitert hat 18 Dinge, ein Blatt mit fünftem Feld und erklärt eine falsche Karte. Entschieden wird nach dem Einstieg: Wer beim Mitzählen der 9 Dinge ins Stocken gerät, bekommt den Basisbeutel.",
+   "schwierig": "Doppeltes Antippen: Die Lehrkraft lässt jedes Ding über den Bleistift schieben. Im Kreis wird der Anfang vergessen: Startstein davorlegen. Das Kind zählt nach dem Verschieben neu: Das ist erlaubt, danach fragen, ob etwas dazugekommen ist."
+  },
+  "ziele": [
+   "Der Schüler kann mit den Dingen aus dem Beutel ohne ein Ding zu vergessen oder doppelt zu zählen ihre Anzahl bestimmen.",
+   "Der Schüler kann beim Zählen in vier verschiedenen Reihenfolgen sorgfältig das Ergebnis jedes Zählens notieren.",
+   "Der Schüler kann nach dem Auseinanderschieben der Dinge durch Zählen geprüft die eigene Vermutung zur Anzahl überprüfen.",
+   "Der Schüler kann aus sechs Bildkarten mit einem Beispiel drei Zählregeln auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Zählprotokoll",
+   "s": {
+    "titel": "Unser Zählprotokoll",
+    "groesse": 18,
+    "klasse": "1",
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1148' width='1000' height='1148'><g font-family='Nunito,sans-serif' font-size='34' text-anchor='middle'><rect x='10' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='35' y='46'>1</text><rect x='59' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='84' y='46'>2</text><rect x='108' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='133' y='46'>3</text><rect x='157' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='182' y='46'>4</text><rect x='206' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='231' y='46'>5</text><rect x='255' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='280' y='46'>6</text><rect x='304' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='329' y='46'>7</text><rect x='353' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='378' y='46'>8</text><rect x='402' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='427' y='46'>9</text><rect x='451' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='476' y='46'>10</text><rect x='500' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='525' y='46'>11</text><rect x='549' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='574' y='46'>12</text><rect x='598' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='623' y='46'>13</text><rect x='647' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='672' y='46'>14</text><rect x='696' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='721' y='46'>15</text><rect x='745' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='770' y='46'>16</text><rect x='794' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='819' y='46'>17</text><rect x='843' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='868' y='46'>18</text><rect x='892' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='917' y='46'>19</text><rect x='941' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='966' y='46'>20</text></g><rect x='8' y='100' width='984' height='232' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='120' width='190' height='192' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='80' cy='245' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='177' y='217' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M330 215l32 56h-64z' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='455' cy='245' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='552' y='217' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M70 155H600M565 131l40 24-40 24' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='8' y='362' width='984' height='232' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='382' width='190' height='192' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='80' cy='507' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='177' y='479' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M330 477l32 56h-64z' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='455' cy='507' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='552' y='479' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M600 417H70M105 393l-40 24 40 24' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='8' y='624' width='984' height='232' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='644' width='190' height='192' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='80' cy='769' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='177' y='741' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M330 739l32 56h-64z' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='455' cy='769' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='552' y='741' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='330' cy='664' r='14' fill='black'/><path d='M330 670v30M306 680l24 22 24-22' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='8' y='886' width='984' height='232' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='906' width='190' height='192' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='330' cy='918' r='18' fill='black' stroke='black' stroke-width='5'/><circle cx='447' cy='943' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='476' cy='1001' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='395' cy='1047' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='264' cy='1047' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='183' cy='1001' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='212' cy='943' r='18' fill='white' stroke='black' stroke-width='5'/><path d='M510 986a190 80 0 0 1 -60 75M450 1061l-2 -26M450 1061l26 3' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+     "ratio": 1.148,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Zählprotokoll mit Zweierschritten",
+   "s": {
+    "titel": "Unser Zählprotokoll mit Zweierschritten",
+    "groesse": 18,
+    "klasse": "1",
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1200' width='1000' height='1200'><g font-family='Nunito,sans-serif' font-size='34' text-anchor='middle'><rect x='10' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='35' y='46'>1</text><rect x='59' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='84' y='46'>2</text><rect x='108' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='133' y='46'>3</text><rect x='157' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='182' y='46'>4</text><rect x='206' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='231' y='46'>5</text><rect x='255' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='280' y='46'>6</text><rect x='304' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='329' y='46'>7</text><rect x='353' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='378' y='46'>8</text><rect x='402' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='427' y='46'>9</text><rect x='451' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='476' y='46'>10</text><rect x='500' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='525' y='46'>11</text><rect x='549' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='574' y='46'>12</text><rect x='598' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='623' y='46'>13</text><rect x='647' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='672' y='46'>14</text><rect x='696' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='721' y='46'>15</text><rect x='745' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='770' y='46'>16</text><rect x='794' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='819' y='46'>17</text><rect x='843' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='868' y='46'>18</text><rect x='892' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='917' y='46'>19</text><rect x='941' y='6' width='50' height='56' fill='none' stroke='gray' stroke-width='2'/><text x='966' y='46'>20</text></g><rect x='8' y='100' width='984' height='200' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='120' width='190' height='160' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='80' cy='225' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='177' y='197' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M330 195l32 56h-64z' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='455' cy='225' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='552' y='197' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M70 155H600M565 131l40 24-40 24' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='8' y='320' width='984' height='200' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='340' width='190' height='160' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='80' cy='445' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='177' y='417' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M330 415l32 56h-64z' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='455' cy='445' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='552' y='417' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M600 375H70M105 351l-40 24 40 24' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='8' y='540' width='984' height='200' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='560' width='190' height='160' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='80' cy='665' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='177' y='637' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M330 635l32 56h-64z' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='455' cy='665' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='552' y='637' width='56' height='56' rx='8' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='330' cy='580' r='14' fill='black'/><path d='M330 586v30M306 596l24 22 24-22' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='8' y='760' width='984' height='200' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='780' width='190' height='160' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='330' cy='792' r='18' fill='black' stroke='black' stroke-width='5'/><circle cx='447' cy='817' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='476' cy='875' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='395' cy='921' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='264' cy='921' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='183' cy='875' r='18' fill='white' stroke='black' stroke-width='5'/><circle cx='212' cy='817' r='18' fill='white' stroke='black' stroke-width='5'/><path d='M510 860a190 80 0 0 1 -60 75M450 935l-2 -26M450 935l26 3' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><rect x='8' y='980' width='984' height='200' rx='18' fill='none' stroke='silver' stroke-width='3'/><rect x='780' y='1000' width='190' height='160' rx='10' fill='none' stroke='black' stroke-width='6'/><circle cx='90' cy='1095' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='156' cy='1095' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='123' cy='1095' rx='72' ry='48' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='250' cy='1095' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='316' cy='1095' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='283' cy='1095' rx='72' ry='48' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='410' cy='1095' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='476' cy='1095' r='30' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='443' cy='1095' rx='72' ry='48' stroke='black' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><text x='580' y='1115' font-size='56' font-family='Nunito,sans-serif'>2, 4 …</text></svg>",
+     "ratio": 1.2,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": ""
+    }
+   ]
+  }
+ ]
+}

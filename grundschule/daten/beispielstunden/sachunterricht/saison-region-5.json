@@ -134,7 +134,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hält einen Globus. Lässt ein Kind einen Faden von Deutschland nach Neuseeland, ein anderes nach Costa Rica (dort wachsen zum Beispiel Ananas) und eines nach Spanien spannen.\nSagt: „Legt die Fäden nebeneinander. Welcher ist am längsten?“\nNennt die Luftlinie auf den Schildern: Neuseeland etwa 18 000 km, Costa Rica etwa 9 000 km, Südspanien etwa 2 000 km, Region weniger als 100 km. Sagt: „Mit dem Schiff ist der Weg noch länger.“",
+    "lehrer": "Hält einen Globus. Lässt ein Kind einen Faden von Deutschland nach Neuseeland, ein anderes nach Costa Rica (dort wachsen zum Beispiel Ananas) und eines nach Spanien spannen.\nSagt: „Legt die Fäden nebeneinander. Welcher ist am längsten?“\nNennt die Luftlinie auf den Schildern: Neuseeland etwa 18 000 km, Costa Rica etwa 9 000 km, Südspanien etwa 2 000 km, Region weniger als 100 km. Sagt: „Das ist der kürzeste Weg durch die Luft. Schiffe müssen um Länder herumfahren, ihr Weg ist oft noch länger.“",
     "kinder": "Spannen die Fäden, ordnen sie nach Länge und ordnen die Schilder zu.\nStellen fest: „Neuseeland ist ungefähr doppelt so weit wie Costa Rica.“",
     "medien": [
      {
@@ -249,7 +249,7 @@
      2,
      3
     ],
-    "lehrer": "Legt zwei Schilder hin: „Tomate aus Deutschland, im beheizten Gewächshaus“ und „Tomate aus Südeuropa, im Freiland“.\nFragt: „Welche hat den längeren Streifen? Vermutet erst.“\nZeigt dann 29 cm und 4 cm.\nFragt: „Was war hier wichtiger als der Weg?“",
+    "lehrer": "Legt zwei Schilder hin: „Tomate aus Deutschland, im beheizten Gewächshaus“ und „Tomate aus Südeuropa, im Freiland“.\nFragt: „Welche hat den längeren Streifen? Vermutet erst.“\nZeigt dann die Streifen mit 29 cm und 4 cm und schreibt 2 900 g und 400 g dazu.\nFragt: „Was war hier wichtiger als der Weg?“",
     "kinder": "Vermuten zu zweit und zeigen auf ein Schild.\nSehen die Streifen: „Die deutsche Tomate aus der Heizung ist viel schlimmer.“\nSagen: „Auch wie sie wächst, zählt.“",
     "medien": [
      {
@@ -445,7 +445,7 @@
       "bild": ""
      },
      {
-      "v": "Apfel aus Neuseeland",
+      "v": "Apfel aus Neuseeland (mit dem Schiff)",
       "r": "800 g Treibhausgase je kg = 8 cm",
       "bild": ""
      },
@@ -475,12 +475,12 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Tomate aus Deutschland, beheiztes Gewächshaus: 2 900 g",
+      "v": "Tomate aus Deutschland, aus dem beheizten Gewächshaus",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Tomate aus Südeuropa, Freiland: 400 g",
+      "v": "Tomate aus Südeuropa, aus dem Freiland",
       "r": "",
       "bild": ""
      }
@@ -608,7 +608,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Der Apfel aus Neuseeland reist viel weiter als die Flugananas. Warum ist sein Streifen trotzdem kurz?",
+     "anw": "Der Apfel aus Neuseeland reist viel weiter als eine Ananas aus Costa Rica. Warum ist sein Streifen trotzdem viel kürzer als der Streifen der Flugananas?",
      "loesung": "Er kommt mit dem Schiff. Ein Flugzeug stößt viel mehr Treibhausgase aus.",
      "niveau": 2,
      "z": 3,

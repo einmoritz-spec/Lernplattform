@@ -1,0 +1,810 @@
+{
+ "thema": "schulgarten/bienenfreundlich",
+ "quellenThemen": [
+  "schulgarten/nuetzlinge"
+ ],
+ "titel": "Ein Bienenvolk für unsere Schule? Erst rechnen, dann entscheiden",
+ "kurz": "Als Klassenrat prüfen die Kinder an Expertentischen und einem Plan den Antrag auf ein Bienenvolk und geben eine begründete Empfehlung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Entscheidung über Bienenhaltung an der Schule begründet und mit Bedingungen treffen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "über menschliche Eingriffe im Kulturökosystem Garten, insbesondere zur Förderung der Nützlinge, Schädlingsbekämpfung und Nutztierhaltung (z. B. Honigbiene) reflektieren"
+   }
+  },
+  "kinderziel": "Ich kann begründen, ob unsere Schule ein Bienenvolk bekommen soll und was dafür nötig wäre.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Expertentisch",
+     "mass": "in eigenen Worten",
+     "inhalt": "zwei Aussagen der Infokarte",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen und Bildsymbol",
+     "erw": "ohne Karte und mit einer Rückfrage an die eigene Aussage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Umgebungsplan",
+     "mass": "mit dem Zirkel",
+     "inhalt": "die Flugkreise von Honig- und Wildbienen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgezeichnetem Mittelpunkt und Hilfe beim Zirkel",
+     "erw": "mit einer Aussage, was bei gemeinsamen Futterstellen passieren kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Ratssitzung",
+     "mass": "mit mindestens einem Grund und einer Bedingung",
+     "inhalt": "eine Empfehlung zum Bienenvolk",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen der Aussagekarten in Dafür und Dagegen",
+     "erw": "mit Antwort auf einen Einwand der anderen Seite"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der zweiten Abstimmung",
+     "mass": "anhand der Karten",
+     "inhalt": "belegte Aussagen von umstrittenen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Zweiteilung am Tafelbild",
+     "erw": "mit einem Grund, warum Fachleute noch streiten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Antrag",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Daumenprobe",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest den Antrag feierlich vor: „Wir kaufen ein Bienenvolk und retten die Bienen.“\nLässt geheim abstimmen: Zettel mit Ja, Nein oder Noch nicht sicher. Zählt und schreibt das Ergebnis an die Tafel.\nFragt: „Was müssten wir wissen, bevor wir entscheiden?“\nSammelt Fragen und erklärt: „Heute seid ihr der Klassenrat. Erst informieren, dann entscheiden.“",
+    "kinder": "Schreiben ihre erste Stimme auf einen Zettel.\nNennen Fragen: Was frisst es? Wer pflegt es? Stechen die?",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Antrag an den Klassenrat"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Stimmzettel, Tafel"
+     }
+    ],
+    "kommentar": "Die erste Stimme hält die Ausgangsmeinung fest. Die Fragen der Kinder geben den Tischen einen Auftrag."
+   },
+   {
+    "phase": "Expertentische: Vier Fragen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Richtet vier Tische A bis D mit je einer Infokarte ein und teilt sechs Kinder je Tisch ein, jedes mit einem Gruppenbuchstaben für später.\nSagt: „Lest, klärt Wörter, und übt euren Bericht in zwei Sätzen.“\nHilft an Tisch B beim Wort Allergie, ohne nach Allergien in der Klasse zu fragen.\nGibt Schnellen die Aussagekarten: „Spricht das für oder gegen ein Volk?“",
+    "kinder": "Lesen die Karte, erklären sich die Sätze und üben den Bericht.\nJedes Kind notiert zwei Stichwörter auf einen Zettel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Infokarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Aussagekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel, Stifte"
+     }
+    ],
+    "kommentar": "Jedes Kind trägt später nur seine Frage weiter, ohne die anderen drei lesen zu müssen. Die Aussagekarten geben eine Zugangshilfe.",
+    "auftrag": [
+     "22 Minuten",
+     "Lest eure Karte, klärt sie und übt einen Bericht in zwei Sätzen.",
+     "Zu sechst am Tisch",
+     "Infokarte, Zettel",
+     "Fertig, wenn jedes Kind den Bericht ohne Karte sagen kann.",
+     "Die Lehrkraft hört zwei Kindern je Tisch zu.",
+     "Stichwortzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt zwei Sätze mit den Stichwörtern und zeigt das Symbol."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Berichtet frei und stellt selbst eine Frage, die die Karte offen lässt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Nah oder weit?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Honigbiene!“ Alle schwingen weit die Arme. „Wildbiene!“ Alle schwingen klein. Dann zurück in neue Vierergruppen.",
+    "kinder": "Bewegen sich mit und setzen sich in die Ratsgruppen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gruppenbuchstaben"
+     }
+    ],
+    "kommentar": "Die Pause nimmt die Flugweiten vorweg und ordnet den Wechsel."
+   },
+   {
+    "phase": "Ratsgruppen: Plan und Argumente",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 6 Ratsgruppen, in jeder ein Kind von Tisch A, B, C und D.\nLässt zuerst reihum berichten, dann auf dem Plan die Kreise ziehen.\nZeigt das Einstellen des Zirkels am Maßstab.\nFragt: „Wer sucht an derselben Stelle? Was folgt für euren Beschluss?“\nVerteilt Aussagekarten an Gruppen, die beim Sammeln stocken.",
+    "kinder": "Berichten reihum, zeichnen die Kreise und suchen gemeinsame Futterstellen.\nSammeln Dafür, Dagegen und eine Bedingung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Ratsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Aussagekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Zirkel, Lineal"
+     }
+    ],
+    "kommentar": "Der Plan macht die Flugweiten anschaulich und zeigt, wo sich die Futtersuche überschneidet. Daraus entsteht ein Argument statt einer Behauptung.",
+    "auftrag": [
+     "18 Minuten",
+     "Berichtet, zieht die Kreise und sammelt Dafür, Dagegen, Bedingung.",
+     "Zu viert",
+     "Ratsblatt, Zirkel",
+     "Fertig, wenn Aufgabe 1 bis 3 ausgefüllt sind.",
+     "Die Gruppe liest ihre Bedingung vor.",
+     "Ratsblatt Seite 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht den Kreis mit Hilfe und ordnet Aussagekarten in Dafür und Dagegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, wann ein Volk Wildbienen schaden kann und warum das umstritten ist."
+     }
+    ]
+   },
+   {
+    "phase": "Ratssitzung: Dafür, dagegen, Bedingung",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Eröffnet die Sitzung mit einem Gegenstand als Redestab.\nLässt jede Gruppe Dafür, Dagegen und Bedingung nennen, je Gruppe höchstens zwei Minuten.\nSchreibt Bedingungen an die Tafel.\nFragt: „Widerspricht sich etwas? Was brauchen wir noch zu wissen?“\nAchtet darauf, dass die Meinung angegriffen werden darf, die Person nicht.",
+    "kinder": "Sprechen für ihre Gruppe, hören zu und antworten auf Einwände.\nErgänzen Bedingungen wie: mit Imker, Eltern fragen, erst Blüten säen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Redestab"
+     }
+    ],
+    "kommentar": "Die Sitzung zwingt dazu, Gründe auszusprechen und Gegengründe auszuhalten."
+   },
+   {
+    "phase": "Zweite Stimme: Was ist sicher?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zuerst allein die zweite Stimme mit Grund schreiben.\nZählt und vergleicht mit der ersten.\nFragt: „Wer hat gewechselt? Warum?“\nOrdnet gemeinsam am Tafelbild: Was ist belegt, worüber wird gestritten?",
+    "kinder": "Schreiben ihre Stimme und begründen sie.\nSagen, was die Meinung geändert hat, und ordnen Aussagen zu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Ratsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wechsel der Meinung werden als Lernen gewürdigt. Die Zweiteilung verhindert, dass Strittiges als Tatsache mitgenommen wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Stimme mit Grund ab und schreibe je einen belegten und einen strittigen Satz.",
+     "Jedes Kind für sich, dann alle",
+     "Ratsblatt, Tafelbild",
+     "Fertig, wenn Stimme, Grund und beide Sätze dastehen.",
+     "Vergleich am Tafelbild",
+     "Ratsblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine Möglichkeit und ergänzt den Satz mit dem Tafelbild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet mit zwei Argumenten und nennt, was noch erforscht werden müsste."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie haben wir entschieden?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was hat euch beim Entscheiden geholfen? Was war schwierig?“\nDaumenprobe: „Ich kann meinen Beschluss jemandem zu Hause erklären.“\nSagt: „Den Beschluss geben wir der Schulleitung. Ein Volk kommt nur, wenn Fachleute mitmachen.“",
+    "kinder": "Nennen, was überzeugt hat: Plan, Zahlen, Argumente.\nZeigen den Daumen und nennen offene Fragen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder betrachten ihr Vorgehen: erst wissen, dann abwägen, dann entscheiden."
+   }
+  ],
+  "material": "4 Infokarten (je 2 Sätze), 6 Sätze Aussagekarten, Antrag, Tafelbild\nJe Kind: Ratsblatt, Vertiefungsblatt für die Reserve, Lineal; je Paar ein Zirkel\n24 Stimmzettel, 1 Redestab",
+  "notizen": "Plan B\n– Zeit knapp: Sitzung auf drei Gruppen beschränken, die anderen ergänzen nur Neues.\n– Keine Zirkel: Kreise mit Faden und Stift oder vorgezeichnete Kreisschablonen.\nErwartetes Ergebnis\n– Gemeinsame Futterstellen im Plan: Obstwiese und Blumenwiese. Kleingärten und Park erreichen nur die Honigbienen, Raps und Acker liegen außerhalb der Wildbienenreichweite.\n– Mögliche Beschlüsse: erst Blüten und Nistplätze, Volk nur mit Imker, beides mit Bedingungen. Alle sind begründbar.\nSicherheit\n– Kein Umgang mit lebenden Bienen. Allergien klärt die Lehrkraft vorab vertraulich.\nOrganisation\n– Ein Besuch eines Imkers kann sich anschließen.",
+  "sachanalyse": "Die Honigbiene als Nutztier\n– Honigbienen sind für die Imkerei Nutztiere, die Honig erzeugen und Kulturen bestäuben [[bfp 4]]\n– Die Honigbiene ist nach Schwein und Rind das drittwichtigste Nutztier, in Deutschland gibt es etwa eine Million Völker und 150.000 Imkerinnen und Imker [[bfp 11]]\n– Die Honigbiene ist domestiziert und wird von Imkern in Stöcken gehalten, Hummeln zählen zu den Wildbienen [[ubabiene]]\nFutter und Flugweite\n– Honigbienen sammeln meist etwa ein bis zwei Kilometer vom Stock, Wildbienen höchstens etwa einen Kilometer um ihr Nest, oft deutlich weniger [[nabukonk]]\n– Ein Honigbienenvolk sammelt im Durchschnitt zehn bis 30 kg Pollen im Jahr [[nabukonk]]\n– Viele Wildbienen sind auf wenige oder einzelne Pflanzenarten spezialisiert [[ubabiene]]\nKonkurrenz\n– Wildbienen sind vor allem durch fehlenden natürlichen Lebensraum bedroht, die Konkurrenz mit Honigbienen kommt als Belastung hinzu und wird viel diskutiert [[nabukonk]]\nBienenhaltung an der Schule\n– Ohne Vorkenntnisse ist die Arbeit mit Honigbienen nicht möglich, am Anfang steht meist der Kontakt zu Imker oder Imkerverein [[lkb 124]]\n– Nach Allergien gegen Bienengift muss vorher gefragt werden, allergische Kinder arbeiten nicht unmittelbar an den Bienen [[lkb 126]]",
+  "lernvoraussetzungen": "Die Kinder kennen Honigbiene und Wildbiene als verschiedene Tiere, können kurze Sachtexte lesen, einen Kreis mit dem Zirkel zeichnen und ihre Meinung mit „weil“ äußern. Erfahrungen mit einer Abstimmung im Klassenrat helfen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext lesen und mündlich wiedergeben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit Zirkel und Maßstabsstrecke arbeiten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Honig- und Wildbienen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Gesprächsregeln im Klassenrat einhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer Honigbienen hält, rettet alle Bienen."
+    },
+    {
+     "t": "Alle Bienen leben in einem Stock und machen Honig."
+    },
+    {
+     "t": "Bienen fliegen so weit, wie sie wollen, deshalb gibt es immer genug Futter."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Aussagekarten als Sortierhilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Offene Zusatzfragen für sichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Nutztier, Volk, Konkurrenz und Bedingung an der Tafel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppenbuchstaben vorab festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern informieren und vertraulich nach Allergien gegen Insektenstiche fragen",
+    "tage": 14
+   },
+   {
+    "t": "Imkerverein in der Nähe suchen und fragen, ob jemand später für Fragen zur Verfügung steht",
+    "tage": 14
+   },
+   {
+    "t": "Vier Infokarten, sechs Sätze Aussagekarten und die Blätter drucken, Zirkel prüfen",
+    "tage": 2
+   },
+   {
+    "t": "Vier Tische und Gruppenbuchstaben vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Infokarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Tisch A: Was bringt ein Volk? Honigbienen sind Nutztiere. Imkerinnen und Imker halten sie. Sie erzeugen Honig und bestäuben Pflanzen. Die Honigbiene gilt als drittwichtigstes Nutztier nach Schwein und Rind.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M18 22h28v32q0 4-4 4H22q-4 0-4-4zM16 14h32v8H16z'/><path d='M24 36h16M24 44h16' stroke='#d9a400'/></g></svg>"
+     },
+     {
+      "v": "Tisch B: Was braucht ein Volk? Ohne Vorkenntnisse geht es nicht. Am Anfang steht meist ein Imker oder Imkerverein. Bienen können schmerzhaft stechen. Nach Allergien muss vorher gefragt werden. Allergische Kinder arbeiten nicht direkt an den Bienen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6l22 8v16q0 18-22 28Q10 48 10 30V14z'/><path d='M32 20v16M32 44v1' stroke-width='4'/></g></svg>"
+     },
+     {
+      "v": "Tisch C: Wie weit fliegen Bienen? Honigbienen sammeln meistens etwa 1 bis 2 km vom Stock entfernt. Wildbienen bleiben höchstens etwa 1 km um ihr Nest, meist deutlich näher.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26' stroke-dasharray='5 4'/><circle cx='32' cy='32' r='13'/><circle cx='32' cy='32' r='3' fill='#111'/></g></svg>"
+     },
+     {
+      "v": "Tisch D: Wer braucht welches Futter? Ein Volk sammelt etwa 10 bis 30 kg Pollen im Jahr. Viele Wildbienen brauchen bestimmte Pflanzen. Vor allem fehlt ihnen Lebensraum. Ob Honigbienen ihnen zusätzlich schaden, wird viel diskutiert.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='6' fill='#d9a400'/><circle cx='32' cy='9' r='7'/><circle cx='45' cy='22' r='7'/><circle cx='19' cy='22' r='7'/><circle cx='32' cy='35' r='7'/><path d='M32 42v18M32 54q10-2 14-10'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Aussagekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wir bekommen Honig aus der eigenen Schule.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Wir sehen, wie ein Bienenstaat lebt.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Ein Imker kann uns vieles zeigen.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Die Honigbienen bestäuben Blüten.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Jemand muss sich das ganze Jahr kümmern.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Eine Biene kann stechen.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Die Honigbienen holen Pollen, den auch Wildbienen brauchen.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Ohne Fachleute geht es nicht.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Antrag an den Klassenrat",
+    "art": "text",
+    "text": "ANTRAG\n\nWir kaufen ein Bienenvolk und retten die Bienen.\n\nStimmt ab: Ja, Nein oder Noch nicht sicher."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Beschluss\n\nFür ein Volk: ____________\nDagegen: ____________\nBedingung: ____________\n\nBelegt:\nHonigbienen sind Nutztiere.\nWildbienen fehlt Lebensraum.\n\nUmstritten:\nWie stark schadet ein Volk den Wildbienen?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer erreicht die Blumenwiese?",
+   "min": 10,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt schnellen Paaren das Blatt „Wer erreicht die Blumenwiese?“.\nSagt: „Messt und prüft die Behauptung der Klasse.“",
+   "kinder": "Messen die Wege, füllen die Tabelle aus und begründen, ob mehr Honigbienen den Wildbienen helfen.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2",
+     "name": "Wer erreicht die Blumenwiese?"
+    },
+    {
+     "typ": "frei",
+     "name": "Lineal"
+    }
+   ],
+   "kommentar": "Die Aufgabe überträgt die Flugweiten auf eine neue Karte mit anderem Maßstab."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder hören oft, man müsse die Bienen retten, und denken dabei an die Honigbiene. An der eigenen Schule wird daraus eine echte Entscheidungsfrage, über die sie mitreden wollen.",
+   "zukunft": "Gut gemeinte Eingriffe in die Natur haben oft Nebenwirkungen. Die Kinder üben, vor einer Entscheidung Informationen zu sammeln, Gegenargumente zu prüfen und Bedingungen zu nennen. Das brauchen sie auch in Gemeinderat und Alltag.",
+   "struktur": "Im Kern stehen Nutzen, Aufwand und Wirkung auf andere. Das Volk ist ein Nutztier, braucht Fachleute und teilt sich mit Wildbienen die Blüten. Daraus folgt: Die Frage nach dem Volk ist von der Frage nach dem Schutz der Wildbienen zu trennen.",
+   "exemplar": "Am Bienenvolk lernen die Kinder, wie man einen Eingriff im Kulturökosystem prüft. Die Fragen Was bringt es, was braucht es, wen betrifft es passen auch auf Teich, Hühner oder Spritzmittel.",
+   "zugang": "Ein Antrag, der sofort gut klingt, lädt zur Zustimmung ein. Dass diese Zustimmung später bedacht oder geändert werden darf, macht die Stunde spannend.",
+   "bildung": "Die Kinder erfahren, dass verantwortliches Handeln Wissen, Abwägen und das Aushalten unterschiedlicher Meinungen braucht. Streitpunkte dürfen offen bleiben.",
+   "reduktion": "Honigproduktion, Bienensprache, Krankheiten und Recht der Bienenhaltung entfallen. Die Flugweiten werden als Kreise vereinfacht, obwohl Bienen nicht gleichmäßig in alle Richtungen suchen.",
+   "lernaufgabe": "„Soll unsere Schule ein Bienenvolk bekommen? Gebt als Klassenrat eine Empfehlung mit Bedingungen.“ Die Aufgabe braucht alle vier Informationen und lässt mehrere gute Antworten zu.",
+   "methodik": "Expertentische und Ratsgruppen verteilen das Lesen und machen jedes Kind zum Informanten. Die Kreise auf dem Plan führen die Flugweiten von der Zahl zur Vorstellung. Eine Diskussion ohne Informationen bliebe bei Meinungen stehen.",
+   "diff": "Alle lesen eine Karte, berichten, zeichnen und stimmen ab. Basis: Bericht mit Stichwörtern, Aussagekarten ordnen, Zirkelhilfe. Erweitert: Konkurrenz erklären, Einwände beantworten, Offenes benennen. Die Lehrkraft gibt die Vertiefung an schnelle Paare.",
+   "schwierig": "Ängste vor Stichen ernst nehmen und nicht kleinreden. Die Klasse könnte nur nach Honig entscheiden: auf den Plan und Tisch D verweisen. Bei Streit: Wer etwas behauptet, nennt die Karte dazu.",
+   "momente": "Beim Bericht zeigt sich, ob die Karte verstanden ist. Auf dem Plan, ob Kinder gemeinsame Futterstellen als Problem sehen. Beim Meinungswechsel, ob Gründe statt Mehrheiten überzeugen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Expertentisch in eigenen Worten zwei Aussagen der Infokarte wiedergeben.",
+   "Die Schülerinnen und Schüler können auf dem Umgebungsplan mit dem Zirkel die Flugkreise von Honig- und Wildbienen vergleichen.",
+   "Die Schülerinnen und Schüler können in der Ratssitzung mit mindestens einem Grund und einer Bedingung eine Empfehlung zum Bienenvolk begründen.",
+   "Die Schülerinnen und Schüler können nach der zweiten Abstimmung anhand der Karten belegte Aussagen von umstrittenen unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Ratsblatt",
+   "s": {
+    "titel": "Ein Bienenvolk für die Schule?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Stelle den Zirkel auf 1 km ein. Zeichne um die Schule einen Kreis mit 2 km (Honigbienen) und um N einen mit 1 km (Wildbienen).",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc3MjAnIGhlaWdodD0nNjAwJyB2aWV3Qm94PScwIDAgMTgwIDE1MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PScxJyB5PScxJyB3aWR0aD0nMTc4JyBoZWlnaHQ9JzE0OCcgcng9JzQnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzg4OCcvPjxyZWN0IHg9JzE1MCcgeT0nOCcgd2lkdGg9JzI0JyBoZWlnaHQ9JzMwJyBmaWxsPScjZWZlM2I4JyBzdHJva2U9JyM5YThhNTAnLz48dGV4dCB4PScxNjInIHk9JzQ2JyBmb250LXNpemU9JzcnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkFja2VyPC90ZXh0PjxyZWN0IHg9Jzg0JyB5PScxMTAnIHdpZHRoPScyNicgaGVpZ2h0PScxNicgZmlsbD0nI2RkZCcgc3Ryb2tlPScjNzc3Jy8+PHRleHQgeD0nOTcnIHk9JzEzNCcgZm9udC1zaXplPSc3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5QYXJrcGxhdHo8L3RleHQ+PGVsbGlwc2UgY3g9JzU1JyBjeT0nNDUnIHJ4PScxMScgcnk9JzgnIGZpbGw9JyNjZmU4YTknIHN0cm9rZT0nIzRkN2EyYScvPjxjaXJjbGUgY3g9JzQ5JyBjeT0nNDMnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzU1JyBjeT0nNDgnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzYwJyBjeT0nNDInIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzU4JyBjeT0nNDUnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzUzJyBjeT0nNDEnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjx0ZXh0IHg9JzU1JyB5PSc2MicgZm9udC1zaXplPSc3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5LbGVpbmfDpHJ0ZW48L3RleHQ+PGVsbGlwc2UgY3g9JzYyJyBjeT0nMTA1JyByeD0nMTEnIHJ5PSc4JyBmaWxsPScjY2ZlOGE5JyBzdHJva2U9JyM0ZDdhMmEnLz48Y2lyY2xlIGN4PSc1NicgY3k9JzEwMycgcj0nMS42JyBmaWxsPScjZTA1NjhjJy8+PGNpcmNsZSBjeD0nNjInIGN5PScxMDgnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzY3JyBjeT0nMTAyJyByPScxLjYnIGZpbGw9JyNlMDU2OGMnLz48Y2lyY2xlIGN4PSc2NScgY3k9JzEwNScgcj0nMS42JyBmaWxsPScjZTA1NjhjJy8+PGNpcmNsZSBjeD0nNjAnIGN5PScxMDEnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjx0ZXh0IHg9JzYyJyB5PScxMjInIGZvbnQtc2l6ZT0nNycgdGV4dC1hbmNob3I9J21pZGRsZSc+UGFyazwvdGV4dD48ZWxsaXBzZSBjeD0nMTE1JyBjeT0nNTInIHJ4PScxMScgcnk9JzgnIGZpbGw9JyNjZmU4YTknIHN0cm9rZT0nIzRkN2EyYScvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzUwJyByPScxLjYnIGZpbGw9JyNlMDU2OGMnLz48Y2lyY2xlIGN4PScxMTUnIGN5PSc1NScgcj0nMS42JyBmaWxsPScjZTA1NjhjJy8+PGNpcmNsZSBjeD0nMTIwJyBjeT0nNDknIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzExOCcgY3k9JzUyJyByPScxLjYnIGZpbGw9JyNlMDU2OGMnLz48Y2lyY2xlIGN4PScxMTMnIGN5PSc0OCcgcj0nMS42JyBmaWxsPScjZTA1NjhjJy8+PHRleHQgeD0nMTE1JyB5PSc0MCcgZm9udC1zaXplPSc3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5PYnN0d2llc2U8L3RleHQ+PGVsbGlwc2UgY3g9JzE0MScgY3k9JzkzJyByeD0nMTEnIHJ5PSc4JyBmaWxsPScjY2ZlOGE5JyBzdHJva2U9JyM0ZDdhMmEnLz48Y2lyY2xlIGN4PScxMzUnIGN5PSc5MScgcj0nMS42JyBmaWxsPScjZTA1NjhjJy8+PGNpcmNsZSBjeD0nMTQxJyBjeT0nOTYnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzE0NicgY3k9JzkwJyByPScxLjYnIGZpbGw9JyNlMDU2OGMnLz48Y2lyY2xlIGN4PScxNDQnIGN5PSc5Mycgcj0nMS42JyBmaWxsPScjZTA1NjhjJy8+PGNpcmNsZSBjeD0nMTM5JyBjeT0nODknIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjx0ZXh0IHg9JzE0MScgeT0nMTEwJyBmb250LXNpemU9JzcnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkJsdW1lbndpZXNlPC90ZXh0PjxlbGxpcHNlIGN4PScxNjYnIGN5PSc3MCcgcng9JzExJyByeT0nOCcgZmlsbD0nI2Y3ZTQ2Mycgc3Ryb2tlPScjNGQ3YTJhJy8+PGNpcmNsZSBjeD0nMTYwJyBjeT0nNjgnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzE2NicgY3k9JzczJyByPScxLjYnIGZpbGw9JyNlMDU2OGMnLz48Y2lyY2xlIGN4PScxNzEnIGN5PSc2Nycgcj0nMS42JyBmaWxsPScjZTA1NjhjJy8+PGNpcmNsZSBjeD0nMTY5JyBjeT0nNzAnIHI9JzEuNicgZmlsbD0nI2UwNTY4YycvPjxjaXJjbGUgY3g9JzE2NCcgY3k9JzY2JyByPScxLjYnIGZpbGw9JyNlMDU2OGMnLz48dGV4dCB4PScxNjYnIHk9Jzg3JyBmb250LXNpemU9JzcnIHRleHQtYW5jaG9yPSdtaWRkbGUnPlJhcHM8L3RleHQ+PHJlY3QgeD0nODMnIHk9JzY0JyB3aWR0aD0nMTQnIGhlaWdodD0nMTEnIGZpbGw9JyNjMDM5MmInLz48dGV4dCB4PSc5MCcgeT0nODUnIGZvbnQtc2l6ZT0nOCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPlNjaHVsZTwvdGV4dD48cGF0aCBkPSdNMTIxIDc2aDEwbC01IC04eicgZmlsbD0nIzExMScvPjx0ZXh0IHg9JzEyNicgeT0nODUnIGZvbnQtc2l6ZT0nOCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPk48L3RleHQ+PHBhdGggZD0nTTEwIDEzOGgzME0xMCAxMzR2OE00MCAxMzR2OCcgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzI1JyB5PScxMzInIGZvbnQtc2l6ZT0nOCcgdGV4dC1hbmNob3I9J21pZGRsZSc+MSBrbTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.8333,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Erfundener Plan. N: Nistplatz von Wildbienen. Raps blüht nur kurz.",
+     "bmm": 165,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Welche Futterstellen erreichen beide? Schreibe sie auf.",
+     "loesung": "Obstwiese und Blumenwiese.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Ratsgruppe: Sammelt für den Antrag.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Dafür",
+       ""
+      ],
+      [
+       "Dagegen",
+       ""
+      ],
+      [
+       "Unsere Bedingung",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "kopfSp": true,
+     "zh": 18,
+     "breiten": "eigen",
+     "spB": "40,0",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Meine zweite Stimme: Volk mit Imker, erst mehr Blüten oder beides? Begründe.",
+     "loesung": "Eigene Wahl mit Grund.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was ist belegt? Worüber wird noch gestritten? Schreibe je einen Satz.",
+     "loesung": "Belegt: Lebensraum fehlt. Streit: Schaden durch Völker.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "belegt",
+       "umstritten"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 22,
+     "kh": 7,
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Helfen mehr Honigbienen den Wildbienen?",
+   "s": {
+    "titel": "Wer erreicht die Blumenwiese?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Wie weit fliegen Bienen?",
+     "text": "Honigbienen fliegen meist 1 bis 2 km, Wildbienen höchstens etwa 1 km. Beide holen Pollen, zum Teil an denselben Blüten. Ein Honigbienenvolk holt 10 bis 30 kg im Jahr.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjgwIiB2aWV3Qm94PSIwIDAgMTYwIDcwIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjE1OSIgaGVpZ2h0PSI2OSIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48ZWxsaXBzZSBjeD0iNjMiIGN5PSIyMiIgcng9IjkiIHJ5PSI3IiBmaWxsPSIjZTNlZmQwIiBzdHJva2U9IiM1ZDdhM2EiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iNTgiIGN5PSIyMCIgcj0iMS4xIiBmaWxsPSIjZDlhNDAwIi8+PGNpcmNsZSBjeD0iNjciIGN5PSIxOSIgcj0iMS4xIiBmaWxsPSIjZDlhNDAwIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSIyNSIgcj0iMS4xIiBmaWxsPSIjZDlhNDAwIi8+PGNpcmNsZSBjeD0iNjgiIGN5PSIyNCIgcj0iMS4xIiBmaWxsPSIjZDlhNDAwIi8+PGVsbGlwc2UgY3g9IjQ4IiBjeT0iNTIiIHJ4PSI5IiByeT0iNyIgZmlsbD0iI2UzZWZkMCIgc3Ryb2tlPSIjNWQ3YTNhIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxjaXJjbGUgY3g9IjQzIiBjeT0iNTAiIHI9IjEuMSIgZmlsbD0iI2Q5YTQwMCIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iNDkiIHI9IjEuMSIgZmlsbD0iI2Q5YTQwMCIvPjxjaXJjbGUgY3g9IjQ1IiBjeT0iNTUiIHI9IjEuMSIgZmlsbD0iI2Q5YTQwMCIvPjxjaXJjbGUgY3g9IjUzIiBjeT0iNTQiIHI9IjEuMSIgZmlsbD0iI2Q5YTQwMCIvPjxlbGxpcHNlIGN4PSI3OCIgY3k9IjYyIiByeD0iOSIgcnk9IjciIGZpbGw9IiNlM2VmZDAiIHN0cm9rZT0iIzVkN2EzYSIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48Y2lyY2xlIGN4PSI3MyIgY3k9IjYwIiByPSIxLjEiIGZpbGw9IiNkOWE0MDAiLz48Y2lyY2xlIGN4PSI4MiIgY3k9IjU5IiByPSIxLjEiIGZpbGw9IiNkOWE0MDAiLz48Y2lyY2xlIGN4PSI3NSIgY3k9IjY1IiByPSIxLjEiIGZpbGw9IiNkOWE0MDAiLz48Y2lyY2xlIGN4PSI4MyIgY3k9IjY0IiByPSIxLjEiIGZpbGw9IiNkOWE0MDAiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjIyIiByPSIxLjIiIGZpbGw9IiMxMTEiLz48Y2lyY2xlIGN4PSI2MyIgY3k9IjIyIiByPSIxLjIiIGZpbGw9IiMxMTEiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjUyIiByPSIxLjIiIGZpbGw9IiMxMTEiLz48Y2lyY2xlIGN4PSI3OCIgY3k9IjYyIiByPSIxLjIiIGZpbGw9IiMxMTEiLz48Y2lyY2xlIGN4PSI5OCIgY3k9IjEyIiByPSIxLjIiIGZpbGw9IiMxMTEiLz48dGV4dCB4PSI2MyIgeT0iMTEiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+V2llc2UgQTwvdGV4dD48dGV4dCB4PSIzNyIgeT0iNTQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0iZW5kIiA+V2llc2UgQjwvdGV4dD48dGV4dCB4PSI4OSIgeT0iNjQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiID5XaWVzZSBDPC90ZXh0Pjx0ZXh0IHg9IjQ0IiB5PSIxNyIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJlbmQiID5OOiBXaWxkYmllbmVubmVzdDwvdGV4dD48dGV4dCB4PSIxMDMiIHk9IjExIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9InN0YXJ0IiA+STogSW1rZXIgbWl0PC90ZXh0Pjx0ZXh0IHg9IjEwMyIgeT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiID5Ib25pZ2JpZW5lbjwvdGV4dD48cGF0aCBkPSJNMTI0LDYwIGgyMCBNMTI0LDU4IHY0IE0xMzQsNTggdjQgTTE0NCw1OCB2NCIgc3Ryb2tlPSIjMTExIiBzdHJva2Utd2lkdGg9IjAuNiIgZmlsbD0ibm9uZSIvPjx0ZXh0IHg9IjEzNCIgeT0iNTUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+MiBjbSA9IDEga208L3RleHQ+PC9zdmc+",
+     "ratio": 0.4375,
+     "breite": 89,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 160,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjgwIiB2aWV3Qm94PSIwIDAgMTYwIDcwIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjE1OSIgaGVpZ2h0PSI2OSIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48ZWxsaXBzZSBjeD0iNjMiIGN5PSIyMiIgcng9IjkiIHJ5PSI3IiBmaWxsPSIjZTNlZmQwIiBzdHJva2U9IiM1ZDdhM2EiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iNTgiIGN5PSIyMCIgcj0iMS4xIiBmaWxsPSIjZDlhNDAwIi8+PGNpcmNsZSBjeD0iNjciIGN5PSIxOSIgcj0iMS4xIiBmaWxsPSIjZDlhNDAwIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSIyNSIgcj0iMS4xIiBmaWxsPSIjZDlhNDAwIi8+PGNpcmNsZSBjeD0iNjgiIGN5PSIyNCIgcj0iMS4xIiBmaWxsPSIjZDlhNDAwIi8+PGVsbGlwc2UgY3g9IjQ4IiBjeT0iNTIiIHJ4PSI5IiByeT0iNyIgZmlsbD0iI2UzZWZkMCIgc3Ryb2tlPSIjNWQ3YTNhIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxjaXJjbGUgY3g9IjQzIiBjeT0iNTAiIHI9IjEuMSIgZmlsbD0iI2Q5YTQwMCIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iNDkiIHI9IjEuMSIgZmlsbD0iI2Q5YTQwMCIvPjxjaXJjbGUgY3g9IjQ1IiBjeT0iNTUiIHI9IjEuMSIgZmlsbD0iI2Q5YTQwMCIvPjxjaXJjbGUgY3g9IjUzIiBjeT0iNTQiIHI9IjEuMSIgZmlsbD0iI2Q5YTQwMCIvPjxlbGxpcHNlIGN4PSI3OCIgY3k9IjYyIiByeD0iOSIgcnk9IjciIGZpbGw9IiNlM2VmZDAiIHN0cm9rZT0iIzVkN2EzYSIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48Y2lyY2xlIGN4PSI3MyIgY3k9IjYwIiByPSIxLjEiIGZpbGw9IiNkOWE0MDAiLz48Y2lyY2xlIGN4PSI4MiIgY3k9IjU5IiByPSIxLjEiIGZpbGw9IiNkOWE0MDAiLz48Y2lyY2xlIGN4PSI3NSIgY3k9IjY1IiByPSIxLjEiIGZpbGw9IiNkOWE0MDAiLz48Y2lyY2xlIGN4PSI4MyIgY3k9IjY0IiByPSIxLjEiIGZpbGw9IiNkOWE0MDAiLz48ZWxsaXBzZSBjeD0iNjMiIGN5PSIyMiIgcng9IjEyIiByeT0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGNpcmNsZSBjeD0iNDgiIGN5PSIyMiIgcj0iMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMS41Ii8+PGNpcmNsZSBjeD0iNDgiIGN5PSIyMiIgcj0iMS4yIiBmaWxsPSIjMTExIi8+PGNpcmNsZSBjeD0iNjMiIGN5PSIyMiIgcj0iMS4yIiBmaWxsPSIjMTExIi8+PGNpcmNsZSBjeD0iNDgiIGN5PSI1MiIgcj0iMS4yIiBmaWxsPSIjMTExIi8+PGNpcmNsZSBjeD0iNzgiIGN5PSI2MiIgcj0iMS4yIiBmaWxsPSIjMTExIi8+PGNpcmNsZSBjeD0iOTgiIGN5PSIxMiIgcj0iMS4yIiBmaWxsPSIjMTExIi8+PHRleHQgeD0iNjMiIHk9IjExIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPldpZXNlIEE8L3RleHQ+PHRleHQgeD0iMzciIHk9IjU0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9ImVuZCIgPldpZXNlIEI8L3RleHQ+PHRleHQgeD0iODkiIHk9IjY0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9InN0YXJ0IiA+V2llc2UgQzwvdGV4dD48dGV4dCB4PSI0NCIgeT0iMTciIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0iZW5kIiA+TjogV2lsZGJpZW5lbm5lc3Q8L3RleHQ+PHRleHQgeD0iMTAzIiB5PSIxMSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJzdGFydCIgPkk6IElta2VyIG1pdDwvdGV4dD48dGV4dCB4PSIxMDMiIHk9IjE4IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9InN0YXJ0IiA+SG9uaWdiaWVuZW48L3RleHQ+PHBhdGggZD0iTTEyNCw2MCBoMjAgTTEyNCw1OCB2NCBNMTM0LDU4IHY0IE0xNDQsNTggdjQiIHN0cm9rZT0iIzExMSIgc3Ryb2tlLXdpZHRoPSIwLjYiIGZpbGw9Im5vbmUiLz48dGV4dCB4PSIxMzQiIHk9IjU1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPjIgY20gPSAxIGttPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.4375
+      }
+     ]
+    },
+    {
+     "anw": "Miss vom Nest N bis zum Punkt in jeder Wiese. 1 cm auf der Karte sind 500 m.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wiese",
+       "auf der Karte",
+       "in Wirklichkeit",
+       "erreichbar?"
+      ],
+      [
+       "A",
+       "1,5 cm",
+       "750 m",
+       "ja"
+      ],
+      [
+       "B",
+       "[3] cm",
+       "[1500] m",
+       "[nein]"
+      ],
+      [
+       "C",
+       "[5] cm",
+       "[2500] m",
+       "[nein]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Welche Wiese erreichen die Wildbiene und auch die Honigbienen? Miss von I aus und kreise sie ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Klasse sagt: „Mehr Honigbienen helfen den Wildbienen!“ Stimmt das? Begründe und mache einen Vorschlag.",
+     "loesung": "Nein. Honigbienen holen Pollen, der dann Wildbienen fehlen kann. Besser: Blumen säen und Nistplätze schaffen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:schulgarten/bienenfreundlich#k4"
+  }
+ ]
+}

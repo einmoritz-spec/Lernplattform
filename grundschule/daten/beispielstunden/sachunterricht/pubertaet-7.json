@@ -270,7 +270,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Packt die Binde aus und zeigt Klebestreifen und saugende Seite. Gießt teelöffelweise rot gefärbtes Wasser darauf: „Das ist Wasser, kein Blut.“\nFragt: „Was kann ein Kind tun, wenn die Regel in der Schule beginnt?“\nSammelt: Toilettenpapier als erste Hilfe, eine Vertrauensperson ansprechen, Binde holen (Ort nennen), ohne dass jemand fragen muss.",
+    "lehrer": "Packt die Binde aus und zeigt Klebestreifen und saugende Seite. Gießt teelöffelweise rot gefärbtes Wasser darauf: „Das ist Wasser, kein Blut.“\nSagt: „Eine Binde wird alle paar Stunden gewechselt. Die benutzte wickelt man ein und wirft sie in den Abfalleimer, nicht ins Klo.“\nFragt: „Was kann ein Kind tun, wenn die Regel in der Schule beginnt?“\nSammelt: Toilettenpapier als erste Hilfe, eine Vertrauensperson ansprechen, Binde holen (Ort nennen), ohne dass jemand fragen muss.",
     "kinder": "Zählen mit: „Ein Löffel, zwei Löffel.“ Beobachten, ob Wasser an der Seite austritt.\nNennen Schritte und schreiben den Tipp auf das Blatt (Aufgabe 5).",
     "medien": [
      {
@@ -300,7 +300,7 @@
      1,
      4
     ],
-    "lehrer": "Gibt 3 Minuten für Aufgabe 6 auf dem Blatt.\nBeantwortet zwei Zettel aus der Box.\nLässt ein oder zwei Kinder ihre Erklärung für das Kind aus Klasse 3 (Aufgabe 6) vorlesen oder sagen.\nLetzte Runde: „Ein Satz zum Kreis im Körper.“ Wer mag, sagt ihn.\nNennt die Vertrauensperson und die Nummer gegen Kummer 116 111.",
+    "lehrer": "Gibt 3 Minuten für Aufgabe 6 auf dem Blatt.\nBeantwortet ein oder zwei Zettel aus der Box.\nLässt ein oder zwei Kinder ihre Erklärung für das Kind aus Klasse 3 (Aufgabe 6) vorlesen oder sagen.\nWenn noch Zeit ist: „Ein Satz zum Kreis im Körper.“ Wer mag, sagt ihn.\nNennt die Vertrauensperson und die Nummer gegen Kummer 116 111.",
     "kinder": "Schreiben ihre Erklärung.\nErklären: „Die Gebärmutter baut ein neues Nest auf und das alte geht raus.“\nSagen einen Satz oder passen.",
     "medien": [
      {
@@ -321,7 +321,7 @@
     "kommentar": "Die eigene Erklärung zeigt, ob die Kinder Ursache und Folge verbunden haben. Freiwillig bleibt, was persönlich ist."
    }
   ],
-  "material": "Fragenbox, 24 Zettel\n2 Binden, 1 Teller, 1 Glas rot gefärbtes Wasser, 1 Teelöffel\nKalender März und April, Organbild groß",
+  "material": "Fragenbox, 24 Zettel\n2 Binden, 1 Teller, 1 Glas rot gefärbtes Wasser, 1 Teelöffel\nKalender Januar bis April (für Nele März und April, für die Prüfaufgabe Januar bis März), Organbild groß",
   "notizen": "Plan B\n– Zeit knapp: Kalenderaufgabe nur an der Tafel rechnen.\n– Ohne Binde: Die Hilfewege besprechen und auf der Tafel festhalten.\nErwartete Ergebnisse\n– Blatt: Eierstock, Eileiter, Gebärmutter, Scheide. Nele: 28. März bis 4. April. Jule 28 und 28 Tage, Amira 28, 31 und 25 Tage.\n– Kreis wie auf der Lösungskarte; 2 und 3 dürfen vertauscht sein.\nSicherheit und Schutz\n– Niemand wird nach der eigenen Regel gefragt. Gefärbtes Wasser nicht trinken, Teller wischen.\n– Sorgen aus der Box vertraulich behandeln, nach dem Schutzkonzept der Schule.",
   "sachanalyse": "Was im Körper geschieht\n– Die Eierstöcke bereiten sich darauf vor, jeden Monat eine befruchtungsfähige Eizelle abzugeben (Eisprung) [[iqpu]]\n– Die Gebärmutter bereitet sich jeden Monat neu auf eine mögliche Schwangerschaft vor [[iqpu]]\n– Durch Hormone wächst die Schleimhaut in jedem Zyklus zu einer stark durchbluteten, dicken Schicht heran [[gifrau]]\n– Im Eileiter kann die Eizelle ungefähr einen Tag lang befruchtet werden [[fplmz]]\n– Mit der nächsten Monatsblutung wird der größte Teil der Gebärmutterschleimhaut ausgeschieden [[fplmz]]\n– Kommt es zu keiner Befruchtung, wird die Schleimhaut mit der Regelblutung abgestoßen [[gifrau]]\n– Ein Zyklus dauert meist zwischen 25 und 32 Tage [[fplmz]]\nWann es beginnt\n– Meist kommt die erste Regelblutung um das 13. Lebensjahr, manchmal früher oder später [[iqpu]]\n– Die erste Regel kommt bei den meisten Mädchen zwischen 11 und 15 Jahren [[fplmz]]\n– Anfangs kann die Regel in unregelmäßigen Abständen kommen [[iqpu]]\nRahmen für das Gespräch\n– Regeln wie zuhören und niemanden auslachen werden vorher vereinbart [[bzgm29 11]]\n– Fragen ohne Namen kommen in eine Fragenbox [[bzgm29 12]]",
   "lernvoraussetzungen": "Die Kinder kennen den Begriff Pubertät und die Gesprächsregeln. Sie können mit dem Kalender Tage zählen und eine Reihenfolge begründen.",
@@ -401,7 +401,7 @@
     "tage": 2
    },
    {
-    "t": "Zykluskarten, Antworthilfen und Blatt drucken und schneiden, Kalender März und April bereitlegen",
+    "t": "Zykluskarten, Antworthilfen und Blatt drucken und schneiden, Kalender Januar bis April bereitlegen",
     "tage": 1
    },
    {
@@ -454,7 +454,7 @@
     "id": "k3",
     "name": "Antworthilfen",
     "art": "text",
-    "text": "Tut die Regel weh? Manche haben Bauchweh, andere nicht. Wärme und Bewegung helfen manchmal. Bei starken Schmerzen mit den Eltern zum Arzt.\nWie viel Blut ist das? Nicht so viel, wie man denkt. Eine Binde nimmt es auf.\nWann ist die erste Regel? Meist zwischen 11 und 15 Jahren, auch früher oder später.\nKann man baden oder Sport machen? Ja, wenn man sich wohlfühlt, mit passendem Schutz.\nHaben auch Jungen eine Regel? Nein. Sie haben keine Gebärmutter. Verstehen sollen sie es trotzdem.\nPersönliche Fragen: „Darüber sprechen wir zu zweit.“"
+    "text": "Tut die Regel weh? Manche haben Bauchweh, andere nicht. Wärme und Bewegung helfen manchmal. Bei starken Schmerzen mit den Eltern zum Arzt.\nWie viel Blut ist das? Nicht so viel, wie man denkt. Die Binde wird alle paar Stunden gewechselt.\nWann ist die erste Regel? Meist zwischen 11 und 15 Jahren, auch früher oder später.\nKann man baden oder Sport machen? Ja, wenn man sich wohlfühlt, mit passendem Schutz.\nHaben auch Jungen eine Regel? Nein. Sie haben keine Gebärmutter. Verstehen sollen sie es trotzdem.\nPersönliche Fragen: „Darüber sprechen wir zu zweit.“"
    },
    {
     "id": "k4",
@@ -540,8 +540,11 @@
      "lin": "4"
     },
     {
+     "typ": "umbruch"
+    },
+    {
      "typ": "aufgabe",
-     "anw": "Stimmt das: „Jeder Zyklus dauert genau 28 Tage“? Rechne die Abstände in der Tabelle aus und begründe.",
+     "anw": "Stimmt das: „Jeder Zyklus dauert genau 28 Tage“? Rechne die Abstände in der Tabelle aus und begründe. Der Februar hat hier 28 Tage.",
      "loesung": "Nein. Jule: 28 und 28 Tage. Amira: 28, 31 und 25 Tage. Die Abstände sind verschieden.",
      "niveau": 3,
      "z": 0,

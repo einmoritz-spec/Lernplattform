@@ -1,0 +1,632 @@
+{
+ "thema": "werken/filzen",
+ "titel": "Filzt auch Kunstwolle? Drei Kugeln im fairen Vergleich",
+ "kurz": "Die Kinder rollen Schafwolle, Kunstwolle und Watte mit Seifenwasser nach gleichen Regeln und entdecken, welche Faser zu Filz wird.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Welche Wolle wird zu Filz?",
+   "s": {
+    "titel": "Welche Wolle wird Filz?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Schafwolle, Baumwollwatte, Acrylwolle, warmes Wasser, Seife.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Vermute. Reibe dann jedes mit Seifenwasser und zupfe daran.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Ich vermute",
+       "Wurde es Filz?"
+      ],
+      [
+       "Schafwolle",
+       "",
+       "[ja]"
+      ],
+      [
+       "Baumwollwatte",
+       "",
+       "[nein]"
+      ],
+      [
+       "Acrylwolle",
+       "",
+       "[nein]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "56, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Kreise das Knäuel für ein Filzherz ein. Sage, warum.",
+     "loesung": "Nur Wollhaare haben Schuppen.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjYwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzI2MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxjaXJjbGUgY3g9JzE4MCcgY3k9Jzc1JyByPSc2NicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTEyMCA0NSBxNjAgLTM0IDExOCA2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMTI0IDcxIHE1NiAtMzQgMTA4IDYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00xMjggOTcgcTUyIC0zNCA5OCA2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMTMwIDExNSBxNTUgMzAgMTA1IC0xNScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTIzNSAxMTAgcTMwIDQ1IDcwIDMwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cmVjdCB4PSc1NScgeT0nMTY1JyB3aWR0aD0nMjUwJyBoZWlnaHQ9JzgyJyByeD0nNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PScxODAnIHk9JzIxNScgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snID4xMDAgJSBTY2hhZndvbGxlPC90ZXh0PjxjaXJjbGUgY3g9JzU0MCcgY3k9Jzc1JyByPSc2NicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTQ4MCA0NSBxNjAgLTM0IDExOCA2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNNDg0IDcxIHE1NiAtMzQgMTA4IDYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J000ODggOTcgcTUyIC0zNCA5OCA2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNNDkwIDExNSBxNTUgMzAgMTA1IC0xNScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTU5NSAxMTAgcTMwIDQ1IDcwIDMwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cmVjdCB4PSc0MTUnIHk9JzE2NScgd2lkdGg9JzI1MCcgaGVpZ2h0PSc4Micgcng9JzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHRleHQgeD0nNTQwJyB5PScyMDAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyA+MTAwICUgUG9seWFjcnlsPC90ZXh0Pjx0ZXh0IHg9JzU0MCcgeT0nMjM0JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgPihLdW5zdGZhc2VyKTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.3611,
+     "breite": 52,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjYwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzI2MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxjaXJjbGUgY3g9JzE4MCcgY3k9Jzc1JyByPSc2NicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTEyMCA0NSBxNjAgLTM0IDExOCA2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMTI0IDcxIHE1NiAtMzQgMTA4IDYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00xMjggOTcgcTUyIC0zNCA5OCA2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMTMwIDExNSBxNTUgMzAgMTA1IC0xNScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTIzNSAxMTAgcTMwIDQ1IDcwIDMwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cmVjdCB4PSc1NScgeT0nMTY1JyB3aWR0aD0nMjUwJyBoZWlnaHQ9JzgyJyByeD0nNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PScxODAnIHk9JzIxNScgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snID4xMDAgJSBTY2hhZndvbGxlPC90ZXh0PjxyZWN0IHg9JzIwJyB5PSc0JyB3aWR0aD0nMzIwJyBoZWlnaHQ9JzI1Micgcng9JzQwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnIC8+PGNpcmNsZSBjeD0nNTQwJyBjeT0nNzUnIHI9JzY2JyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNDgwIDQ1IHE2MCAtMzQgMTE4IDYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J000ODQgNzEgcTU2IC0zNCAxMDggNicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTQ4OCA5NyBxNTIgLTM0IDk4IDYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J000OTAgMTE1IHE1NSAzMCAxMDUgLTE1JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNNTk1IDExMCBxMzAgNDUgNzAgMzAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxyZWN0IHg9JzQxNScgeT0nMTY1JyB3aWR0aD0nMjUwJyBoZWlnaHQ9JzgyJyByeD0nNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc1NDAnIHk9JzIwMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snID4xMDAgJSBQb2x5YWNyeWw8L3RleHQ+PHRleHQgeD0nNTQwJyB5PScyMzQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyA+KEt1bnN0ZmFzZXIpPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.3611
+      }
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTQ4JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzE0OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00zMCAyNCBMODAgMTIgTDgwIDI0IEwxMzAgMTIgTDEzMCAyNCBMMTgwIDEyIEwxODAgMjQgTDIzMCAxMiBMMjMwIDI0IEwyODAgMTIgTDI4MCAyNCBMMzMwIDEyIEwzMzAgMjQgTDM4MCAxMiBMMzgwIDI0IEw0MzAgMTIgTDQzMCAyNCBMNDMwIDU2IEwzODAgNTYgTDM4MCA2OCBMMzMwIDU2IEwzMzAgNjggTDI4MCA1NiBMMjgwIDY4IEwyMzAgNTYgTDIzMCA2OCBMMTgwIDU2IEwxODAgNjggTDEzMCA1NiBMMTMwIDY4IEw4MCA1NiBMODAgNjggTDMwIDU2IEwzMCA2OHonIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00zOCAyNCBxMjYgMTYgMCAzMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTg4IDI0IHEyNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMTM4IDI0IHEyNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMTg4IDI0IHEyNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMjM4IDI0IHEyNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMjg4IDI0IHEyNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMzM4IDI0IHEyNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMzg4IDI0IHEyNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMzAgOTIgTDgwIDkyIEw4MCA4MCBMMTMwIDkyIEwxMzAgODAgTDE4MCA5MiBMMTgwIDgwIEwyMzAgOTIgTDIzMCA4MCBMMjgwIDkyIEwyODAgODAgTDMzMCA5MiBMMzMwIDgwIEwzODAgOTIgTDM4MCA4MCBMNDMwIDkyIEw0MzAgODAgTDQzMCAxMjQgTDM4MCAxMzYgTDM4MCAxMjQgTDMzMCAxMzYgTDMzMCAxMjQgTDI4MCAxMzYgTDI4MCAxMjQgTDIzMCAxMzYgTDIzMCAxMjQgTDE4MCAxMzYgTDE4MCAxMjQgTDEzMCAxMzYgTDEzMCAxMjQgTDgwIDEzNiBMODAgMTI0IEwzMCAxMzYgTDMwIDEyNHonIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J003MiA5MiBxLTI2IDE2IDAgMzInIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00xMjIgOTIgcS0yNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMTcyIDkyIHEtMjYgMTYgMCAzMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTIyMiA5MiBxLTI2IDE2IDAgMzInIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00yNzIgOTIgcS0yNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMzIyIDkyIHEtMjYgMTYgMCAzMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTM3MiA5MiBxLTI2IDE2IDAgMzInIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J000MjIgOTIgcS0yNiAxNiAwIDMyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48dGV4dCB4PSc0NzAnIHk9JzU1JyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyA+V29sbGhhYXJlIGhhYmVuPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nOTEnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdzdGFydCcgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snID53aW56aWdlIFNjaHVwcGVuLjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2056,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Tom reibt seinen Schafwollpulli lange in heißem Seifenwasser. Was passiert? Erkläre mit den Schuppen.",
+     "loesung": "Der Pulli verfilzt und wird kleiner. Die Schuppen haken sich ein.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:werken/filzen#k2"
+  }
+ ],
+ "plan": {
+  "grobziel": "Schafwolle, Kunstwolle und Watte beim Nassfilzen erproben und erklären, warum nur Wolle verfilzt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "das Trocken- oder Nassfilzen einer bildhaften Fläche oder eines einfachen Grundkörpers"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Faser zu Filz wird und warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Versuch",
+     "mass": "mit einem Grund oder durch Zeigen",
+     "inhalt": "das passende Büschel für einen Filzball",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen eines Steins",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Seifenwasser nach gemeinsamen Regeln",
+     "mass": "sanft und dann fest",
+     "inhalt": "aus einem Büschel eine Kugel",
+     "op": "rollen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Schafwolle und kleinem Büschel",
+     "erw": "mit Acryl oder Watte und Prüfen nach jeder Runde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den drei Kugeln mit Zupf- und Fallprobe",
+     "mass": "mit den Wörtern hält und zerfällt",
+     "inhalt": "den Unterschied",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und ein Wort",
+     "erw": "mit allen drei Fasern im Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Haarbild und den verschränkten Fingern",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass sich die Schuppen der Wolle verhaken"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wolle hat …“",
+     "erw": "mit der Folgerung für das Waschen eines Wollpullis"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gleich weich, gleich gut?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt drei helle Büschel auf ein Tuch, mit den Schildern A, B und C.\nGibt sie herum: „Fühlt vorsichtig. Sagt ein Wort.“\nLiest die Schilder vor: A Schafwolle, B Kunstwolle aus Acryl, C Watte aus Baumwolle.\nFragt: „Ich will einen Filzball. Welches Büschel nehme ich? Legt euren Stein dorthin.“",
+    "kinder": "Fühlen und sagen: „Weich.“ „Kratzt ein bisschen.“ „Fluffig.“\nLegen ihren Stein auf A, B oder C und sagen: „Ich nehme die Schafwolle, weil Wolle vom Schaf ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Büschel, Schilder A B C, 24 Steine"
+     }
+    ],
+    "kommentar": "Die drei Büschel fühlen sich ähnlich an. Erst dadurch wird die Frage spannend, und jede Vermutung bekommt ihren Platz."
+   },
+   {
+    "phase": "Fair testen: Vermuten und Regeln",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Wie testen wir gerecht?“\nSchreibt die Antworten mit Zeichen an: gleich viel, gleiches Seifenwasser, gleich oft rollen.\nMacht vor: ein paar Tropfen Seifenwasser auf das Büschel, zwischen den Händen ganz sanft rollen.\nSagt: „Erst sanft, dann fest. Zählt in Gruppen bis 20.“\nVerteilt das Blatt und liest Aufgabe 1: „Schreibt nur in die Spalte Ich vermute ja oder nein.“",
+    "kinder": "Nennen: „Alle gleich groß.“ „Alle mit Wasser.“ „Alle gleich lang.“\nMachen die Rollbewegung mit leeren Händen mit.\nSchreiben für alle drei Fasern ja oder nein in die Spalte „Ich vermute“ und legen das Blatt trocken zur Seite.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Gemeinsam vereinbarte Regeln machen den Unterschied später eindeutig. Die Vermutung steht schon vor dem Versuch auf dem Blatt und kann nachher nicht umgedeutet werden."
+   },
+   {
+    "phase": "Rollen: Drei Kugeln im Vergleich",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt Dreiergruppen ein: jedes Kind ein Büschel A, B oder C.\nGießt selbst handwarmes Seifenwasser in die Schalen.\nSchlägt nach jeweils 20 mal Rollen den Gong. Erst fünf Runden sanft, dann fünf Runden fester.\nFragt an den Tischen: „Was passiert gerade mit den Haaren?“",
+    "kinder": "Tropfen Seifenwasser auf das Büschel und rollen es zwischen den Händen.\nZählen die Runden.\nSagen: „Meine hält schon zusammen.“ „Meine geht immer wieder auseinander.“\nVergleichen die Kugeln in der Gruppe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Büschel, je Gruppe 1 Schale Seifenwasser, 1 Handtuch, 1 Gong"
+     }
+    ],
+    "kommentar": "Alle rollen gleichzeitig nach demselben Takt. So können die Kinder in der Gruppe direkt nebeneinander sehen, was mit drei Fasern geschieht.",
+    "auftrag": [
+     "13 Minuten",
+     "Rolle dein Büschel erst sanft, dann fest.",
+     "Gruppe zu 3, jedes Kind ein Büschel",
+     "Regelkarten, Gong",
+     "Fertig, wenn alle zehn Runden gerollt sind.",
+     "Vergleicht eure drei Kugeln.",
+     "Kugeln rollen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rollt die Schafwolle, mit Vormachen und halb so großem Büschel als Hilfe am Tisch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rollt Acryl oder Watte, prüft nach jeder Runde und überlegt, was diesen Fasern zum Zusammenhalten fehlt."
+     }
+    ]
+   },
+   {
+    "phase": "Zupfen und fallen lassen",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt beide Prüfungen: vorsichtig an der Kugel zupfen und sie aus Tischhöhe fallen lassen.\nSagt: „Jede Kugel bekommt dieselbe Prüfung.“\nFragt: „Welche bleibt heil? Legt sie auf euren Teller ins Feld A, B oder C.“",
+    "kinder": "Zupfen und lassen fallen.\nLegen die Kugeln auf den Pappteller ins richtige Feld.\nBeschreiben: „A bleibt rund, B und C zerfallen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Pappteller mit Feldern A, B, C"
+     }
+    ],
+    "kommentar": "Zwei gleiche Prüfungen machen aus dem Gefühl ein Ergebnis, das alle sehen. Auf dem Teller bleibt es für das Gespräch sichtbar.",
+    "auftrag": [
+     "6 Minuten",
+     "Prüft alle drei Kugeln gleich.",
+     "Gruppe zu 3",
+     "Prüfkarten",
+     "Fertig, wenn drei Kugeln auf dem Teller liegen.",
+     "Zeigt eure Ergebnisse der Nachbargruppe.",
+     "Kugeln prüfen"
+    ]
+   },
+   {
+    "phase": "Warum hält nur eine? Schuppen verhaken sich",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Haarbild: „Wollhaare haben winzige Schuppen. Warmes Wasser und Seife helfen, dass sie aufklappen. Beim Rollen haken sie ineinander.“\nLässt zwei Kinder die Hände mit gespreizten Fingern ineinanderschieben.\nLässt die Blätter wieder nehmen und liest die übrigen Aufgaben vor.",
+    "kinder": "Verschränken die Finger und ziehen vorsichtig: „Die halten sich fest.“\nTragen ein, welche Wolle zu Filz wurde, und kreisen das Knäuel für ein Filzherz ein.\nSagen mit „weil“, warum.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Haarbild"
+     }
+    ],
+    "kommentar": "Die verschränkten Finger machen das Verhaken spürbar. Erst danach wird die Erklärung aufgeschrieben, damit die Erklärung nicht nur nachgesprochen ist.",
+    "auftrag": [
+     "8 Minuten",
+     "Trage deine Ergebnisse ein und erkläre.",
+     "Allein, dann mit der Gruppe",
+     "Haarbild, deine Kugeln",
+     "Fertig, wenn die Tabelle und die Aufgabe mit dem Knäuel erledigt sind.",
+     "Vergleicht in der Gruppe.",
+     "Protokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt ja oder nein in die Spalte „Wurde es Filz?“ und zeigt auf die passende Kugel. Die Gruppe hilft beim Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beantwortet zusätzlich, was mit Toms Pulli in heißem Seifenwasser passiert."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer hat richtig vermutet?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt die Steine vom Anfang: „Welches Büschel wurde zum Ball?“\nFragt: „Warum hat die Kunstwolle nicht gehalten?“\nFragt: „Warum wäscht man einen Wollpulli nicht heiß?“\nDaumenprobe: „Ich weiß, warum nur Schafwolle gefilzt ist.“",
+    "kinder": "Vergleichen mit ihrem Stein: „Ich hatte recht.“ oder „Ich habe mich geirrt, jetzt weiß ich mehr.“\nSagen: „Die Schafwolle hat Schuppen.“\nVermuten: „Er würde einlaufen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Steine und die Teller"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Haarbild"
+     }
+    ],
+    "kommentar": "Der Rückblick auf die Vermutung zeigt, dass sich Irren lohnt. Die Pullifrage überträgt den Befund in den Alltag."
+   }
+  ],
+  "material": "Je Dreiergruppe (8 Gruppen): je 1 Büschel Schafwolle (gewaschen, ungesponnen), Acrylfüllwatte und Baumwollwatte, etwa 2 g, jeweils gleich groß, 1 Schale handwarmes Seifenwasser, 1 Handtuch, 1 Pappteller mit Feldern A B C\nJe Kind: 1 Blatt, 1 Stein, Malkittel\nLehrkraft: Schmierseife, Wischlappen, Gong",
+  "notizen": "Plan B\n– Die Wolle filzt zu langsam: ein bisschen mehr Seife, wärmeres Wasser (nicht heiß) und länger rollen.\n– Kein Acryl zu bekommen: nur Wolle und Watte vergleichen.\nErwartetes Ergebnis\n– Die Schafwolle hält zusammen und wird fester, Acryl und Watte zerfallen oder lösen sich beim Zupfen wieder auf.\nSicherheit und Ordnung\n– Wasser nur handwarm, keine Seife an die Augen.\n– Bei Wollunverträglichkeit Handschuhe oder die Büschel B und C.\n– Spritzer sofort aufwischen.",
+  "sachanalyse": "Warum Wolle filzt\n– Wolle besteht aus einzelnen Haaren mit winzigen Schuppen und Widerhaken [[pwfilz]]\n– Durch Wärme und Feuchtigkeit klappen die Schuppen auf und werden durch Bewegung verzahnt [[pwfilz]]\n– Seife beschleunigt das Filzen [[pwfilz]]\n– Das Volumen kann um ein Drittel oder sogar die Hälfte schrumpfen [[pwfilz]]\n– Filzen lässt sich nicht rückgängig machen [[pwfilz]]\nFasern zum Vergleichen\n– Acryl ist eine Chemiefaser, die oft als synthetischer Wollersatz gilt, und bildet beim Waschen keine Verfilzungen [[ubaklh]]\n– Wollfasern sind von Natur aus gekräuselt [[spkraus]]\n– Baumwolle ist sehr saugfähig und hautfreundlich [[ubaklh]]\nFilz\n– Filz ist ein Stoff aus nicht gesponnenem, ungeordnet liegendem und verhaktem, meist tierischem Haar, der durch Walken oder Zusammenpressen entsteht [[dwfilz]]\n– Walken kann auch ein fertiges Gewebe verfilzen [[dwwalk]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wolle und Watte aus dem Alltag und können zu dritt nacheinander arbeiten. Bis 20 zählen und zehn Runden mitzählen gelingt. Lesen kurzer Sätze ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 20 zählen und Runden verfolgen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung durch Legen eines Steins zeigen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter weich, fest, zerfällt benutzen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sanft mit Material und Wasser umgehen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was weich und flauschig ist, lässt sich filzen."
+    },
+    {
+     "t": "Kunstwolle ist dasselbe wie Schafwolle."
+    },
+    {
+     "t": "Wasser allein genügt zum Filzen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleineres Büschel, Vormachen und Partnerhilfe für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zum Wollpulli für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Faser, Schuppen, verhaken am Bild und mit den Fingern einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Büschel vorher gleich abwiegen, Probelauf mit genau diesen Fasern",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Schafwolle (ungefärbt, ungesponnen), Acrylfüllwatte und Baumwollwatte besorgen",
+    "tage": 14
+   },
+   {
+    "t": "Probelauf: Die Wollkugel muss nach zehn Runden beim vorsichtigen Zupfen halten, Acryl und Watte nicht. Sonst mehr Seife oder mehr Runden planen",
+    "tage": 3
+   },
+   {
+    "t": "Allergien und Wollunverträglichkeit erfragen",
+    "tage": 3
+   },
+   {
+    "t": "Je 8 gleich große Büschel A, B, C abwiegen, Blätter kopieren, Karten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "gleich viel",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Seifenwasser",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "20 mal rollen",
+      "r": "",
+      "bild": "zeichen:kreis"
+     },
+     {
+      "v": "sanft, dann fest",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zupfprobe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 32h12M42 32h12'/><path d='M14 26l-6 6 6 6M50 26l6 6-6 6'/><circle cx='32' cy='32' r='9'/></svg>"
+     },
+     {
+      "v": "Fallprobe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='14' r='9'/><path d='M32 28v22M24 42l8 8 8-8M10 58h44'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Haarbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wollhaare haben Schuppen. Sie haken ineinander.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g stroke-width='2'><path d='M8 8H120V20H112L120 38L96 20H80L88 38L64 20H48L56 38L32 20H8Z'/><path d='M8 72H120V60H96L88 42L72 60H64L56 42L40 60H32L24 42L8 60Z'/></g></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Rätselfaden",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar eine vierte Probe D, ein aufgezupftes Stück Wollrest, das Etikett bleibt verdeckt: „Vermutet: Filzt auch dieser Faden? Testet ihn wie vorher.“\nDeckt danach das Etikett auf und fragt: „Passt es zu eurem Test?“",
+   "kinder": "Rollen den aufgezupften Wollrest mit Seifenwasser.\nSagen: „Er hält ein bisschen. Darum ist es wohl Wolle.“ oder „Er zerfällt, vielleicht Kunstwolle.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 aufgezupfter Wollrest mit bekanntem Etikett, 1 Schale Seifenwasser"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh fertig sind. Die Kinder wenden den Test auf eine unbekannte Probe an. Vorher ausprobieren, denn manche Wollgarne sind behandelt und filzen nicht. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Vergleich der drei Büschel steht dafür, dass man den Werkstoff nach seiner Eigenschaft und nicht nach seinem Aussehen wählt. Diese Überlegung gilt auch für Papier, Holz und Stoff.",
+   "gegenwart": "Wollmützen, Kuschelpullover und Filzpantoffeln gehören zum Winter der Kinder. Manche haben erlebt, dass ein Pulli nach der Wäsche kleiner war, ohne zu wissen warum.",
+   "zukunft": "Aus dem Verhalten der Wolle ergeben sich später das Filzen eigener Werkstücke und die Pflege von Kleidung. Das faire Vergleichen mit gleichen Bedingungen wird in weiteren Versuchen wieder gebraucht.",
+   "struktur": "Die Faser entscheidet, ob beim Rollen mit Seifenwasser ein festes Gebilde entsteht. Schuppen verhaken sich, Kunst- und Baumwollfasern tun das nicht. Ursache und Wirkung lassen sich nur erkennen, wenn die Bedingungen gleich bleiben.",
+   "zugang": "Die drei Büschel sehen ähnlich aus und fühlen sich weich an. Erst das Rollen zeigt den Unterschied, den jedes Kind in der eigenen Hand erlebt und am Teller vergleichen kann.",
+   "reduktion": "Ausgewählt sind drei Fasern und der Grund Schuppen. Kräuselung, Aufquellen und Schrumpfmaße bleiben weg, weil sie für die Entscheidung der Kinder nichts hinzufügen. „Kunstwolle“ steht vereinfacht für Acryl.",
+   "methodik": "Zuerst vermuten, dann gleiche Regeln, dann handeln: So ist der Test ernst gemeint. In Dreiergruppen hat jedes Kind eine Faser, und die drei Ergebnisse liegen nebeneinander. Das Blatt hält zuerst nur die Vermutung fest. Ergebnis und Erklärung kommen nach dem Erlebnis, damit die Kinder aus eigener Beobachtung schreiben.",
+   "diff": "Alle vermuten, rollen und prüfen. Basis rollt die Schafwolle, die sicher gelingt, und zeigt Ergebnisse, Erweitert rollt eine nicht filzende Faser, sucht nach dem Grund und überträgt ihn auf den Wollpulli. Entschieden wird beim Rollen: Wer nach zwei Runden aufgibt, bekommt ein kleineres Büschel und einen Partner.",
+   "schwierig": "Die Kinder pressen am Anfang zu fest, dann entsteht nur ein flacher Klumpen: sanftes Rollen vormachen. Sie verwechseln die Büschel: Buchstaben beim Austeilen auf den Teller legen. „Watte ist auch Wolle“: auf das Schild zeigen und sagen, dass Baumwolle von einer Pflanze kommt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Versuch mit einem Grund oder durch Zeigen das passende Büschel für einen Filzball vermuten.",
+   "Die Schülerinnen und Schüler können mit Seifenwasser nach gemeinsamen Regeln sanft und dann fest aus einem Büschel eine Kugel rollen.",
+   "Die Schülerinnen und Schüler können an den drei Kugeln mit Zupf- und Fallprobe mit den Wörtern hält und zerfällt den Unterschied beschreiben.",
+   "Die Schülerinnen und Schüler können mit dem Haarbild und den verschränkten Fingern mit eigenen Worten erklären, dass sich die Schuppen der Wolle verhaken."
+  ]
+ }
+}

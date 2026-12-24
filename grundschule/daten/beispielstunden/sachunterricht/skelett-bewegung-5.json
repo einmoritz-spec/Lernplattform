@@ -291,7 +291,7 @@
      "Unterrichtsgespräch"
     ],
     "tz": [
-     3
+     2
     ],
     "lehrer": "Gibt je Gruppe ein Tablett mit zwei glatten Kunststoffdeckeln und einem Küchentuch: „Reibt die Deckel trocken aufeinander. Dabei fest drücken. Dann kommen zwei Tropfen Öl dazwischen.“\nTropft selbst, die Kinder reiben nur.\nFragt: „Was ändert sich? Was übernimmt das Öl im Gelenk?“\nErklärt: Glatter Knorpel liegt auf den Knochenenden, die Gelenkschmiere lässt sie leicht gleiten.",
     "kinder": "Reiben trocken und mit Öl und beschreiben: „Mit Öl rutscht es leiser und leichter.“\nÜbertragen: „Im Gelenk ist der Knorpel die glatte Fläche und die Schmiere wie das Öl.“\nWischen die Deckel ab.",
@@ -730,7 +730,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Stern: Was ginge nicht mehr, wenn oben ein Scharniergelenk wäre?",
+     "anw": "Was ginge nicht mehr, wenn oben ein Scharniergelenk wäre?",
      "loesung": "Zum Beispiel: Der Arm könnte den Becher nicht zur Seite holen.",
      "niveau": 3,
      "z": 2,

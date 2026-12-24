@@ -137,7 +137,7 @@
     "soz": [
      "kl"
     ],
-    "ort": "im Schulhaus",
+    "ort": "an Stationen",
     "methoden": [
      "Lernspiel",
      "Rollenspiel"
@@ -145,7 +145,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Hängt drei Schilder in drei Ecken: 110, 112 und „Erst einem Großen sagen“. Legt in die Ecken 110 und 112 je ein Spielzeugtelefon.\nErklärt: „Notruf heißt: Jemand ist jetzt in Gefahr. Echte Nummern wählen wir nie zum Spielen.“\nLiest einen Fall vor, zeigt das Bild: „Finger auf den Mund und überlegen.“ Nach dem Klatschen gehen alle zu einem Platz.\nLässt ein Kind am Telefon sagen: „Wo ist es? Was ist passiert?“ Fragt danach: „Warum hier?“\nNennt die Lösung und sagt beim Unfall: „Die Polizei kommt oft dazu.“",
+    "lehrer": "Hängt drei Schilder in drei Ecken: 110, 112 und „Erst einem Großen sagen“. Legt in die Ecken 110 und 112 je ein Spielzeugtelefon.\nErklärt: „Notruf heißt: Jemand ist jetzt in Gefahr. Ist ein Großer da, hol ihn sofort. Zum Spielen wählen wir nie echte Nummern.“\nLiest einen Fall vor, zeigt das Bild: „Finger auf den Mund und überlegen.“ Nach dem Klatschen gehen alle zu einem Platz.\nLässt ein Kind am Telefon sagen: „Wo ist es? Was ist passiert?“ Fragt danach: „Warum hier?“\nNennt die Lösung und sagt beim Unfall: „Die Polizei kommt oft dazu.“",
     "kinder": "Überlegen still und gehen dann ohne Rennen zum Platz.\nSpielen kurz den Anruf: „In der Schulstraße brennt es!“\nBegründen: „Da ist Rauch, das ist Feuer.“ oder „Der Roller ist schon lange weg, das hat Zeit.“\nWer falsch steht, geht ohne Kommentar zum neuen Platz.",
     "medien": [
      {
@@ -203,7 +203,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Erzählt von Lea und Tim und zeigt das Streitbild: „Tim nimmt Lea den Ball weg.“\nFragt: „Darf Lea ihn hauen, bis die Polizei kommt?“ Stimmt: aufstehen, stimmt nicht: sitzen bleiben.\nFragt: „Was kann Lea stattdessen tun?“\nErzählt: „Ein Polizist hat Hunger und nimmt sich ein Eis, ohne zu bezahlen. Darf er das?“\nFasst zusammen: „Mit Gewalt durchsetzen darf sich niemand selbst. Die Polizei darf Leute festhalten, wenn ein Gesetz es erlaubt. Auch sie muss sich an Gesetze halten.“",
+    "lehrer": "Erzählt von Lea und Tim und zeigt das Streitbild: „Tim nimmt Lea den Ball weg.“\nSagt: „Lea ist im Recht, also darf sie Tim hauen.“ Stimmt: aufstehen, stimmt nicht: sitzen bleiben.\nFragt: „Was kann Lea stattdessen tun?“\nErzählt: „Ein Polizist hat Hunger und nimmt sich ein Eis, ohne zu bezahlen. Darf er das?“\nFasst zusammen: „Wer im Recht ist, darf trotzdem nicht einfach zuhauen. Die Polizei darf Leute festhalten, wenn ein Gesetz es erlaubt. Auch sie muss sich an Gesetze halten.“",
     "kinder": "Stehen auf oder bleiben sitzen.\nSchlagen vor: „Stopp sagen“, „Eine Lehrerin holen“, „Mit Tim reden“.\nSagen: „Nein, der Polizist muss auch bezahlen.“\nWiederholen den Satz: „Nicht hauen, sondern Hilfe holen.“",
     "medien": [
      {
@@ -283,8 +283,8 @@
      2,
      3
     ],
-    "lehrer": "Liest vor: „Kim ist allein zu Hause. Draußen hört sie Krach. Jemand bricht die Haustür nebenan auf.“\nFragt: „Was soll Kim tun? Erklärt es mit zwei Sätzen.“\nFragt: „Und wenn Kims Puppe kaputt ist?“\nDaumenprobe: „Ich weiß, wann ich die 110 wähle und wann die 112.“\nLegt die Karte in die Mitte: „Nehmt eure Merkkarte mit nach Hause.“",
-    "kinder": "Raten: „110. Sie sagt, wo sie ist und was sie sieht.“\nSagen: „Das ist kein Notruf, das sagt sie einem Großen.“\nZeigen mit dem Daumen und nennen offene Fragen.",
+    "lehrer": "Liest vor: „Kim ist allein zu Hause. Draußen hört sie Krach. Jemand bricht die Haustür nebenan auf.“\nFragt: „Was soll Kim tun? Erklärt es mit zwei Sätzen.“\nSichert: „Kim bleibt drinnen und geht nicht nachsehen. Sie ruft an.“\nFragt: „Und wenn Kims Puppe kaputt ist?“\nDaumenprobe: „Ich weiß, wann ich die 110 wähle und wann die 112.“\nLegt die Karte in die Mitte: „Nehmt eure Merkkarte mit nach Hause.“",
+    "kinder": "Raten: „110. Sie sagt, wo sie ist und was sie hört.“\nSagen: „Das ist kein Notruf, das sagt sie einem Großen.“\nZeigen mit dem Daumen und nennen offene Fragen.",
     "medien": [
      {
       "typ": "karten",
@@ -336,7 +336,7 @@
      "t": "Die Polizei darf alles."
     },
     {
-     "t": "Wer im Recht ist, darf sich selbst mit Gewalt wehren."
+     "t": "Wer im Recht ist, darf dafür hauen."
     }
    ],
    "kons": [
@@ -448,7 +448,7 @@
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='42' width='56' height='34' rx='0' fill='%23bbb'/><path d='M62 50H82L94 62V76H62Z'/><rect x='68' y='54' width='12' height='9' rx='0' fill='white'/><path d='M8 30H70M8 38H70M16 30V38M28 30V38M40 30V38M52 30V38M64 30V38'/><rect x='74' y='42' width='10' height='7' rx='0' fill='black'/><circle cx='22' cy='78' r='9' fill='black'/><circle cx='22' cy='78' r='3' fill='white'/><circle cx='78' cy='78' r='9' fill='black'/><circle cx='78' cy='78' r='3' fill='white'/></svg>"
      },
      {
-      "v": "Erst einem Großen",
+      "v": "Großen sagen",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(38 28) scale(1.35)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-13 22L0 7L16 24'/></g><g transform='translate(70 52) scale(0.85)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-12 22L0 8L10 18'/></g></svg>"
      }
@@ -498,7 +498,7 @@
     "id": "k4",
     "name": "Fälle und Geschichten",
     "art": "text",
-    "text": "1 Frau Adler sieht: Bei den Nachbarn brennt die Küche. Aus dem Fenster kommt dicker Rauch. (112)\n2 Auf dem Marktplatz schlagen sich zwei Männer und hören nicht auf. (110)\n3 Ben ruft: Mein Roller ist seit gestern weg! (Großen)\n4 Ali ist vom Baum gefallen. Er liegt da und kann nicht aufstehen. (112)\n5 Jemand schlägt gerade das Fenster nebenan ein und klettert ins Haus. (110)\n6 Mia ist hingefallen. Ihr Knie ist ein bisschen aufgeschürft. (Großen)\n7 An der Kreuzung ist ein Auto gegen ein Fahrrad gefahren. Die Frau liegt am Boden und blutet. (112)\n8 Jule hat ihren Haustürschlüssel verloren. (Großen)\nRegel: Ist ein Großer in der Nähe, hol ihn sofort.\n\nLea und Tim: Tim nimmt Lea den Ball weg. Lea wird wütend. Darf sie ihn hauen, bis die Polizei kommt?\n\nDas Eis: Ein Polizist hat Hunger. Er nimmt sich ein Eis und bezahlt nicht. Darf er das?\n\nKim: Kim ist allein zu Hause. Draußen hört sie Krach. Jemand bricht die Haustür nebenan auf. Was soll Kim tun?"
+    "text": "1 Frau Adler sieht: Bei den Nachbarn brennt die Küche. Aus dem Fenster kommt dicker Rauch. (112)\n2 Auf dem Marktplatz schlagen sich zwei Männer und hören nicht auf. (110)\n3 Ben ruft: Mein Roller ist seit gestern weg! (Großen)\n4 Ali ist vom Baum gefallen. Er liegt da und kann nicht aufstehen. (112)\n5 Jemand schlägt gerade das Fenster nebenan ein und klettert ins Haus. (110)\n6 Mia ist hingefallen. Ihr Knie ist ein bisschen aufgeschürft. (Großen)\n7 An der Kreuzung ist ein Auto gegen ein Fahrrad gefahren. Die Frau liegt am Boden und blutet. (112)\n8 Jule hat ihren Haustürschlüssel verloren. (Großen)\nRegel: Ist ein Großer in der Nähe, hol ihn sofort.\n\nLea und Tim: Tim nimmt Lea den Ball weg. Lea wird wütend. Stimmt das: Lea ist im Recht, also darf sie Tim hauen?\n\nDas Eis: Ein Polizist hat Hunger. Er nimmt sich ein Eis und bezahlt nicht. Darf er das?\n\nKim: Kim ist allein zu Hause. Draußen hört sie Krach. Jemand bricht die Haustür nebenan auf. Was soll Kim tun?"
    },
    {
     "id": "k5",
@@ -560,7 +560,7 @@
    "exemplar": "Die Polizei steht für Einrichtungen, die für alle da sind und dabei selbst an Regeln gebunden sind. An ihr lässt sich früh zeigen, dass Helfen und Macht zusammengehören und dass Macht Grenzen braucht.",
    "gegenwart": "Die Kinder sehen Polizeiautos auf dem Schulweg und hören Sirenen. Streit um Dinge auf dem Pausenhof kennen alle, und viele haben zu Hause gehört, dass man bei Gefahr eine Nummer wählt.",
    "zukunft": "Aus der Unterscheidung Notfall oder nicht wächst später das Absetzen eines vollständigen Notrufs. Die Frage, was die Polizei darf, führt in Klasse 3 und 4 zu Regeln, Gesetzen und Rechten.",
-   "struktur": "Die Wahl der Hilfe hängt davon ab, ob jemand jetzt in Gefahr ist und was für eine Gefahr es ist. Die Polizei schützt und verfolgt Straftaten, darf das aber nur nach Gesetz. Selbsthilfe mit Gewalt ersetzt sie nicht.",
+   "struktur": "Die Wahl der Hilfe hängt davon ab, ob jemand jetzt in Gefahr ist und was für eine Gefahr es ist. Die Polizei schützt und verfolgt Straftaten, darf das aber nur nach Gesetz. Wer im Recht ist, holt Hilfe, statt selbst zuzuschlagen.",
    "zugang": "Mütze, Kelle und Blaulichtauto sind sofort erkennbar. Die acht Fälle mit Bild lassen sich ohne Lesen entscheiden, weil das Laufen zum Schild die Antwort ist. Die Geschichte vom Ball holt den eigenen Streit herein.",
    "reduktion": "Gewählt sind zwei Nummern und eine dritte Antwort für alles, was Zeit hat. Gewaltmonopol, Verhältnismäßigkeit und Zuständigkeiten bleiben weg. Der Satz „auch die Polizei muss sich an Gesetze halten“ vereinfacht den Rechtsstaat, bleibt aber richtig.",
    "methodik": "Erst wird geklärt, wer die Polizei ist, dann entschieden, wann man sie ruft. Die Frage nach den Grenzen kommt danach, weil die Kinder dafür schon wissen müssen, was Polizei tut. Die Merkkarte sichert die Zuordnung zum Mitnehmen.",
@@ -593,7 +593,7 @@
     {
      "typ": "aufgabe",
      "anw": "Male oder klebe zu jeder Nummer einen Fall.",
-     "loesung": "",
+     "loesung": "110: Einbruch. 112: Rauch.",
      "niveau": 0,
      "z": 0,
      "lin": ""
@@ -609,7 +609,7 @@
     {
      "typ": "zeichnen",
      "n": 2,
-     "h": 160,
+     "h": 145,
      "fb": 0,
      "rahmen": "voll",
      "grund": "",

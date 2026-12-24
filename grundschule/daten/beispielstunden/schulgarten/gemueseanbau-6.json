@@ -1,0 +1,808 @@
+{
+ "thema": "schulgarten/gemueseanbau",
+ "quellenThemen": [
+  "schulgarten/gaertnern-ohne-garten",
+  "schulgarten/aussaat-keimung"
+ ],
+ "titel": "Weg damit, damit mehr wächst? Ausgeizen, anhäufeln, vereinzeln",
+ "kurz": "In Expertenteams greifen die Kinder in Tomaten-, Kartoffel- und Radieschenbeet ein und erfahren, dass jeder Eingriff einen anderen Grund hat.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sonderpflegemaßnahmen im Gemüsebeet begründet ableiten und umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Pflegemaßnahmen ableiten und umsetzen (organisches Düngen v.a. mit Kompost, Pflanzenschutz bzgl. Krankheiten, Schädlingen und extremen Wetterphänomenen sowie Sonderpflegemaßnahmen: Ausgeizen, Anhäufeln, Vereinzeln)"
+   }
+  },
+  "kinderziel": "Ich kann einen Pflegegriff richtig machen und erklären, warum er der Pflanze hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Stationskarte an der eigenen Kultur",
+     "mass": "sorgsam, ohne die Pflanze zu verletzen,",
+     "inhalt": "den Handgriff Ausgeizen, Anhäufeln oder Vereinzeln",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarte und vorgemachtem Handgriff an einer einzigen Stelle",
+     "erw": "an einer zweiten Stelle ohne Vorlage und mit Prüfung, ob noch etwas nachzubessern ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Pflegeauftrag",
+     "mass": "in einem vollständigen Weil-Satz",
+     "inhalt": "den Zweck des eigenen Handgriffs",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir machen das, weil …“ und Wortkarten",
+     "erw": "mit zwei Gründen aus Stationskarte und Beobachtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Einweisen am Beet",
+     "mass": "verständlich und in der richtigen Reihenfolge",
+     "inhalt": "einem anderen Team den eigenen Handgriff",
+     "op": "erklären"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen mit den Worten „weg“ oder „dazu“",
+     "erw": "durch Vormachen und eine Rückfrage, die das andere Team zum Begründen bringt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Vergleich der drei Kulturen",
+     "mass": "treffend",
+     "inhalt": "die Gründe Luft, Dunkelheit und Platz für die drei Sonderpflegemaßnahmen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zuordnen der drei Gründekarten zu den drei Pflanzen",
+     "erw": "mit dem Urteil, welche Maßnahme vor allem Krankheit vorbeugt und welche den Ertrag erhöht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was hätte der Gärtner tun sollen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt drei Dinge an das Beet: einen verwilderten Tomatentopf voller Triebe, eine grün gewordene Kartoffel in einem verschlossenen Beutel und eine Schale mit dicht gedrängten Radieschenkeimlingen.\nWartet. Fragt: „Allen dreien fehlt etwas. Was hätte der Gärtner tun sollen?“ Gibt eine Minute für ein Gespräch zu zweit.\nSammelt Vermutungen an der Tafel, ohne zu bewerten.\nSagt: „Heute greifen wir in drei Beete ein. Am Ende wisst ihr, warum jeder Eingriff aus einem anderen Grund passiert.“\nErklärt: Die Kartoffel bleibt im Beutel, niemand fasst sie an.",
+    "kinder": "Sehen sich die drei Dinge an, besprechen sich zu zweit und vermuten: „Die Tomate ist zu dicht“, „Die Kartoffel ist grün“, „Die Radieschen haben keinen Platz“.\nHören das Ziel und wiederholen es in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "verwilderte Tomatenpflanze im Topf"
+     },
+     {
+      "typ": "frei",
+      "name": "grüne Kartoffel im verschlossenen Klarsichtbeutel"
+     },
+     {
+      "typ": "frei",
+      "name": "Schale mit dichten Radieschenkeimlingen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel oder Plakat"
+     }
+    ],
+    "kommentar": "Drei sichtbare Missstände machen aus den Fachwörtern Antworten auf ein Problem. Die Vermutungen zeigen, was die Kinder über Licht und Platz schon mitbringen."
+   },
+   {
+    "phase": "Expertenstationen: ein Handgriff, ein Grund",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt 6 Teams zu 4 ein: A1 und A2 Tomate, B1 und B2 Kartoffel, C1 und C2 Radieschen. Jedes Team bekommt seine Stationskarte.\nMacht an jeder Station den Handgriff einmal langsam vor, auch den Fehler: „So wäre es falsch.“\nGeht reihum und prüft: Ist wirklich ein Seitentrieb ausgebrochen und nicht der Haupttrieb? Liegt genug Erde am Stängel? Steht nach dem Ziehen noch eine kräftige Pflanze an jeder Marke?\nFragt jedes Team: „Was passiert, wenn ihr das nicht macht?“",
+    "kinder": "Lesen die Karte laut in der Gruppe.\nJedes Kind führt den Handgriff an seiner eigenen Stelle aus: einen Seitentrieb in der Blattachsel abbrechen, Erde an eine Pflanze häufeln oder ein Stück Radieschenreihe auf 3 cm vereinzeln.\nBesprechen im Team, was der Handgriff bewirkt, und suchen den Grund auf der Karte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Stabtomaten mit Seitentrieben"
+     },
+     {
+      "typ": "frei",
+      "name": "Kartoffelreihe mit etwa 15 cm hohen Trieben und 6 Handschaufeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Radieschenreihen mit Markierstäbchen und 3-cm-Messstäben"
+     }
+    ],
+    "kommentar": "Alle vier Kinder handeln an einer eigenen Stelle. Wer nur zuschaut, lernt den Handgriff nicht. Die Stationen teilen die Arbeit so, dass jedes Team zu einer Sache Experte wird.",
+    "auftrag": [
+     "22 Minuten",
+     "Führt euren Handgriff aus und findet heraus, wozu er gut ist.",
+     "In eurem Viererteam, jedes Kind an seiner eigenen Stelle",
+     "Stationskarte, Vormachen, Lehrkraft",
+     "Fertig, wenn jedes Kind den Handgriff einmal ausgeführt hat und ihr den Grund nennen könnt.",
+     "Die Lehrkraft prüft jede Stelle mit euch.",
+     "Stationskarte Tomate, Kartoffel oder Radieschen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Führt den Handgriff mit Bildkarte an einer Stelle aus und sagt „weg“ oder „dazu“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führt ihn an zwei Stellen aus, prüft die Stellen der anderen im Team und überlegt, wann man ihn zum falschen Zeitpunkt machen würde."
+     }
+    ]
+   },
+   {
+    "phase": "Pflegeauftrag schreiben",
+    "min": 15,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt das Blatt „Unser Pflegeauftrag“ und zeigt Aufgabe 2: Handgriff, Zeitpunkt und Weil-Satz.\nSagt: „Schreibt so, dass jemand, der nie im Garten war, es nachmachen kann.“\nGeht zu den Teams und liest mit: „Steht da, wann man es tut? Was sagt euer Weil?“\nHilft schwächeren Schreibern mit den Wortkarten.",
+    "kinder": "Schreiben den Pflegeauftrag ihrer Kultur: Was tue ich, wann, und warum.\nEinigen sich im Team auf den Weil-Satz und prüfen, ob der Auftrag ohne Vorwissen zu verstehen ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Pflegeauftrag"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten zum Schreiben"
+     }
+    ],
+    "kommentar": "Beim Aufschreiben muss das Handeln in Worte gefasst werden. Der Zeitpunkt verlangt, die Entwicklung der Pflanze mitzudenken.",
+    "auftrag": [
+     "15 Minuten",
+     "Schreibt den Pflegeauftrag für eure Kultur.",
+     "Erst im Team besprechen, dann jedes Kind auf sein Blatt",
+     "Stationskarte, Wortkarten",
+     "Fertig, wenn Handgriff, Zeitpunkt und ein Weil-Satz dastehen.",
+     "Ein Kind liest vor, die anderen prüfen, ob man es nachmachen könnte.",
+     "Arbeitsblatt Unser Pflegeauftrag, Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt Handgriff und Zeitpunkt in Stichworten und vollendet den Satz „Wir machen das, weil …“ mit einer Wortkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zwei Gründe auf und ergänzt, was passiert, wenn man den Eingriff weglässt."
+     }
+    ]
+   },
+   {
+    "phase": "Einweisen: die Experten lehren am Beet",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Erklärt die Regel: „Der Experte erklärt, das Lernteam macht. Die Hände des Experten bleiben auf dem Rücken.“\nStartet Runde 1 mit den Paaren: A1 und B1, B2 und C1, C2 und A2. Erst 6 Minuten am Beet des einen Teams, dann 6 Minuten am Beet des anderen.\nRunde 2: A1 und C1, B1 und C2, A2 und B2. So hat am Ende jedes Team alle drei Handgriffe gesehen.\nHört zu und fragt nach: „Hat das Lernteam den Grund verstanden? Lasst es selbst sagen.“",
+    "kinder": "Die Experten erklären mit ihrem Auftrag und zeigen mit dem Finger.\nDas Lernteam führt den Handgriff an einer noch unbearbeiteten Stelle aus und wiederholt den Grund in eigenen Worten.\nDann wechseln die Rollen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Pflegeauftrag"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer 6 Minuten"
+     },
+     {
+      "typ": "frei",
+      "name": "Gründekarten an den Stationen"
+     },
+     {
+      "typ": "frei",
+      "name": "Beete mit unbearbeiteten Stellen"
+     }
+    ],
+    "kommentar": "Wer erklärt, muss den Handgriff und seinen Grund sortieren. Wer lernt, handelt selbst, damit das Wissen nicht beim Zuhören bleibt. Die Hände auf dem Rücken verhindern, dass der Experte es schnell selbst macht.",
+    "auftrag": [
+     "25 Minuten, zwei Runden",
+     "Erklärt eurem Partnerteam euren Handgriff und lernt seinen.",
+     "Zwei Teams zusammen, erst das eine, dann das andere",
+     "Euer Pflegeauftrag, Gründekarten",
+     "Fertig, wenn jedes Kind alle drei Handgriffe gesehen und selbst ausprobiert hat.",
+     "Das Lernteam sagt den Grund in eigenen Worten.",
+     "Einweisung am Beet, Aufgabe 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt als Experte den Handgriff vor und sagt, was weg oder dazu kommt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stellt dem Lernteam eine Rückfrage wie „Was wäre, wenn die Knolle ans Licht kommt?“"
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Drei Gründe, drei Eingriffe",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die drei Dinge vom Anfang wieder hin und dazu die Gründekarten Luft, Dunkelheit, Platz.\nFragt: „Welcher Grund gehört zu welcher Pflanze? Wer hat eine andere Idee?“\nHält am Tafelbild fest: Tomate ausgeizen, Luft, weniger Braunfäule. Kartoffel anhäufeln, Dunkelheit, mehr Knollen und keine grünen. Radieschen vereinzeln, Platz.\nLässt Aufgabe 4 ausfüllen und sagt: „In drei Wochen vergleichen wir die Radieschenreihen. Wir tragen unsere Beobachtung in Aufgabe 6 ein.“",
+    "kinder": "Legen die Gründekarten zu den Pflanzen und begründen die Zuordnung.\nSchreiben in Aufgabe 4 zu jeder Pflanze den Grund.\nPrüfen die Vermutungen vom Anfang: Was stimmte?",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gründekarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Pflegeauftrag"
+     },
+     {
+      "typ": "frei",
+      "name": "die drei Dinge vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst der Vergleich zeigt, dass gleiches Ziel, mehr und gesunde Ernte, verschiedene Mittel braucht. Die spätere Beobachtung macht aus der Behauptung eine Prüfung.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet Pflanzen und Gründe zu.",
+     "Alle zusammen, dann jedes Kind für sich",
+     "Gründekarten, Tafelbild",
+     "Fertig, wenn Aufgabe 4 ausgefüllt ist.",
+     "Vergleich mit dem Tafelbild",
+     "Arbeitsblatt, Aufgabe 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verbindet die drei Pflanzen mit den Wörtern Luft, Dunkelheit, Platz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt, welche Maßnahme vor allem Krankheit vorbeugt und welche den Ertrag erhöht."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Weg damit, damit mehr wächst. Stimmt das für alle drei Handgriffe?“\nFragt: „Bei welchem Eingriff kommt sogar etwas dazu?“\nLässt mit dem Daumen einschätzen: „Ich konnte den Handgriff so erklären, dass es die anderen verstanden haben.“\nFragt: „Wer schaut in drei Wochen nach den Radieschen, und woran erkennen wir, ob es sich gelohnt hat?“",
+    "kinder": "Antworten: „Beim Anhäufeln kommt Erde dazu.“\nZeigen mit dem Daumen und nennen, was beim Erklären schwer war.\nVereinbaren, wer die Reihen beobachtet, und woran sie den Unterschied sehen wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Radieschenreihen"
+     }
+    ],
+    "kommentar": "Die Titelfrage wird geprüft und eingeschränkt: Beim Häufeln kommt etwas dazu. Die Kinder übernehmen die Beobachtung selbst und damit Verantwortung."
+   }
+  ],
+  "material": "Beete im Mai oder Juni: 8 Stabtomaten mit Seitentrieben, 12 Kartoffelpflanzen mit etwa 15 cm hohen Trieben (je Kind eine Seite einer Pflanze), 4 Radieschenreihen zu je 1,20 m (3 zum Vereinzeln, 1 zum Vergleich)\n6 Handschaufeln, 24 Markierstäbchen, 6 Messstäbe, 15 cm lang, mit Marken alle 3 cm (je Kind ein Reihenstück von 15 cm)\n1 verwilderte Tomate im Topf, 1 grüne Kartoffel im Beutel, 1 Schale dichte Radieschenkeimlinge\nGartenhandschuhe, Wasser und Seife zum Händewaschen, Schreibunterlagen",
+  "notizen": "Plan B\n– Keine Kartoffeln im Beet: Kartoffeln im Eimer oder Sack häufeln (Erde nachfüllen).\n– Kaum Seitentriebe: je Tomate nur ein Kind ausgeizen, die übrigen suchen und zeigen die Blattachseln.\n– Regen: Expertenphase mit Topfpflanzen im Raum, Einweisen am nächsten Tag am Beet.\nErwartetes Ergebnis\n– Ausgeizen: Seitentrieb weg, Haupttrieb bleibt. Anhäufeln: Erdwall um den Stängel. Vereinzeln: eine kräftige Pflanze je Marke.\nSicherheit\n– Niemand isst Pflanzenteile. Unreife Tomaten und grüne Kartoffeln sind giftig, die grüne Kartoffel bleibt im Beutel.\n– Nach der Arbeit gründlich Hände waschen. Offene Wunden abdecken, Handschuhe anbieten.\nOrganisation\n– Stationen mit Schildern A, B, C, die Teams A1 bis C2 vorher aufschreiben. Jedes Kind bekommt ein eigenes Stäbchen als Marke für seine Stelle.",
+  "sachanalyse": "Ausgeizen: Luft für die Tomate\n– Bei Tomaten am Stab oder an der Spirale werden möglichst alle Seitentriebe aus den Achseln über den Fiederblättern ausgebrochen oder ausgeschnitten, das heißt ausgeizen [[lkb 45–46]]\n– Die Pflanze bleibt so gut durchlüftet, was die Bildung von Braunfäule vermindert, außerdem steht sie fester und ist leichter zu ernten [[lkb 46]]\n– Unreife grüne Tomaten enthalten ein Nervengift, das erst mit der Reife abgebaut wird [[dguvpfl]]\nAnhäufeln: Dunkelheit für die Kartoffel\n– Beim Häufeln wird Erde von der Seite über die Kartoffelpflanzen gehäuft, damit sich unterirdisch mehr Knollen bilden und kein Licht an sie kommt [[lkb 74]]\n– Licht macht die Knollen grün und damit giftig [[lkb 74]]\n– Der Verzehr grüner, keimender oder beschädigter Kartoffeln kann zu Vergiftungen führen [[bfrsol 1]]\nVereinzeln: Platz für das Radieschen\n– Werden Samen zu dicht gesät, behindern sich die Keimlinge gegenseitig im Wachstum [[lkb 33]]\n– Gemüsepflanzen brauchen genug Platz, sonst konkurrieren sie um Nährstoffe und Wasser [[gaf 19]]\n– Richtwerte für den Abstand in der Reihe sind 3 cm bei Radieschen und 4 cm bei Möhren [[lkb 44]]",
+  "lernvoraussetzungen": "Die Kinder kennen Tomate, Kartoffel und Radieschen als Gemüse und haben schon gejätet oder gegossen. Sie können in kleinen Gruppen eine Aufgabe nach einer Karte ausführen und kurze Sätze mit „weil“ bilden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer Stationskarte selbstständig Schritte entnehmen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit den Fingern vorsichtig an Pflanzen arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einem anderen Kind eine Handlung vormachen und benennen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Blatt, Stängel, Wurzel unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je mehr Triebe eine Tomate hat, desto mehr Früchte bekommt man."
+    },
+    {
+     "t": "Kartoffeln wachsen an den Blättern oder an den Wurzeln, Erde darüber ist egal."
+    },
+    {
+     "t": "Wer mehr sät, erntet auch mehr, weil jeder Keimling eine Pflanze wird."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten, Wortkarten und Satzanfang für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Rückfragen und zweite Arbeitsstelle für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter ausgeizen, anhäufeln, vereinzeln beim Tun sprechen und auf Wortkarten zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Beete eine Woche vorher kontrollieren, Messstäbe vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Kartoffeln setzen (etwa 70 cm Reihenabstand, 30 cm Abstand in der Reihe, 10 cm tief) und Triebe etwa 15 cm hoch wachsen lassen",
+    "tage": 60
+   },
+   {
+    "t": "Radieschen in 4 Reihen zu je 1,20 m dicht säen, damit die Keimlinge sich drängeln",
+    "tage": 18
+   },
+   {
+    "t": "Tomatenpflanzen am Stab nicht mehr ausgeizen, damit für jedes Team Seitentriebe da sind",
+    "tage": 10
+   },
+   {
+    "t": "Probelauf: An jeder Station einen Handgriff selbst ausführen und prüfen, ob die Stellen reichen",
+    "tage": 2
+   },
+   {
+    "t": "Eine Kartoffel ans helle Fenster legen, bis sie grün wird, und im verschlossenen Beutel aufbewahren",
+    "tage": 14
+   },
+   {
+    "t": "Messstäbe: 6 Holzstäbe auf 15 cm kürzen und alle 3 cm eine Kerbe oder einen Strich anbringen",
+    "tage": 1
+   },
+   {
+    "t": "Stationskarten, Wort- und Gründekarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tomate am Stab: Ausgeizen. Suche den kleinen Trieb in der Blattachsel und brich ihn ab, immer wieder im Sommer. Der Haupttrieb bleibt! Grund: Die Pflanze bleibt luftig, das beugt Braunfäule vor. Danach Hände waschen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M22 62V4' stroke='#9a7a4a' stroke-width='3' fill='none'/><path d='M28 62C28 45 27 25 29 5' stroke='#3f7d28' stroke-width='3' fill='none'/><path d='M28 38C38 38 48 40 58 44' stroke='#3f7d28' stroke-width='2' fill='none'/><ellipse cx='40' cy='35' rx='5' ry='2.6' transform='rotate(-35 40 35)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='41' cy='43' rx='5' ry='2.6' transform='rotate(35 41 43)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='50' cy='37' rx='5' ry='2.6' transform='rotate(-35 50 37)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='51' cy='46' rx='5' ry='2.6' transform='rotate(35 51 46)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='60' cy='45' rx='5' ry='2.6' transform='rotate(15 60 45)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><path d='M28.5 36C31 31 33 27 35 23' stroke='#3f7d28' stroke-width='2' fill='none'/><ellipse cx='33' cy='22' rx='3.5' ry='1.8199999999999998' transform='rotate(-70 33 22)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='38' cy='22' rx='3.5' ry='1.8199999999999998' transform='rotate(-25 38 22)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><circle cx='33' cy='27' r='11' fill='none' stroke='#c0392b' stroke-width='1.8' stroke-dasharray='3 2'/><path d='M52 12L43 21M43 21l1-6M43 21l6-1' stroke='#c0392b' stroke-width='1.8' fill='none'/></svg>"
+     },
+     {
+      "v": "Kartoffel: Anhäufeln. Wenn die Triebe etwa 15 cm hoch sind, schiebe Erde von der Seite an die Pflanze. Grund: Mehr Knollen entstehen, und kein Licht kommt an sie. Licht macht Knollen grün und giftig.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M2 40H20C24 40 26 24 32 24C38 24 40 40 44 40H62V62H2Z' fill='#c9a474' stroke='#6b4a22' stroke-width='1'/><path d='M32 46V8M32 20l-9-6M32 14l9-6M32 26l10-5' stroke='#3f7d28' stroke-width='2' fill='none'/><ellipse cx='22' cy='13' rx='4.5' ry='2.3400000000000003' transform='rotate(35 22 13)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='42' cy='7' rx='4.5' ry='2.3400000000000003' transform='rotate(-35 42 7)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='44' cy='20' rx='4.5' ry='2.3400000000000003' transform='rotate(-20 44 20)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='32' cy='6' rx='4.5' ry='2.3400000000000003' transform='rotate(-90 32 6)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='20' cy='52' rx='7' ry='4.5' fill='#f2d68a' stroke='#6b4a22'/><ellipse cx='33' cy='55' rx='7' ry='4.5' fill='#f2d68a' stroke='#6b4a22'/><ellipse cx='46' cy='50' rx='7' ry='4.5' fill='#f2d68a' stroke='#6b4a22'/><path d='M32 46L23 51M32 46l1 6M32 46l11 3' stroke='#6b4a22' stroke-width='1' fill='none'/><ellipse cx='10' cy='38' rx='7' ry='4.5' fill='#7fae4f' stroke='#2f5d1e'/><path d='M5 27l10 9M15 27L5 36' stroke='#c0392b' stroke-width='1.8' fill='none'/></svg>"
+     },
+     {
+      "v": "Radieschen: Vereinzeln. Wenn die Keimlinge dicht stehen: Lege den Messstab an. Lass an jeder Marke (alle 3 cm) die kräftigste Pflanze stehen und zieh die anderen vorsichtig heraus. Grund: Jede Pflanze braucht genug Platz.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M1 40H63' stroke='#6b4a22' stroke-width='1.5'/><path d='M5 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='2.5999999999999996' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='7.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='5' cy='43' r='2.08' fill='#d6455d'/><path d='M7.5 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='5.1' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='9.9' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='7.5' cy='43' r='2.08' fill='#d6455d'/><path d='M10 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='7.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='12.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='10' cy='43' r='2.08' fill='#d6455d'/><path d='M13 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='10.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='15.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='13' cy='43' r='2.08' fill='#d6455d'/><path d='M15 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='12.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='17.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='15' cy='43' r='2.08' fill='#d6455d'/><path d='M18 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='15.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='20.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='18' cy='43' r='2.08' fill='#d6455d'/><path d='M20 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='17.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='22.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='20' cy='43' r='2.08' fill='#d6455d'/><path d='M23 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='20.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='25.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='23' cy='43' r='2.08' fill='#d6455d'/><path d='M36 40v-10' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='33' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='39' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='36' cy='43' r='2.6' fill='#d6455d'/><path d='M47 40v-10' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='44' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='50' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='47' cy='43' r='2.6' fill='#d6455d'/><path d='M58 40v-10' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='55' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='61' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='58' cy='43' r='2.6' fill='#d6455d'/><path d='M36 52H58M36 49v6M47 49v6M58 49v6' stroke='#111' stroke-width='1' fill='none'/><text x='47' y='62' font-size='6.5' text-anchor='middle'>je 3 cm</text><path d='M30 8v40' stroke='#888' stroke-dasharray='2 2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten zum Schreiben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "der Seitentrieb",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Blattachsel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Braunfäule",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "anhäufeln",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Knolle",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "vereinzeln",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Abstand",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Luft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Licht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Platz",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gründekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Luft",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M22 62V4' stroke='#9a7a4a' stroke-width='3' fill='none'/><path d='M28 62C28 45 27 25 29 5' stroke='#3f7d28' stroke-width='3' fill='none'/><path d='M28 38C38 38 48 40 58 44' stroke='#3f7d28' stroke-width='2' fill='none'/><ellipse cx='40' cy='35' rx='5' ry='2.6' transform='rotate(-35 40 35)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='41' cy='43' rx='5' ry='2.6' transform='rotate(35 41 43)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='50' cy='37' rx='5' ry='2.6' transform='rotate(-35 50 37)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='51' cy='46' rx='5' ry='2.6' transform='rotate(35 51 46)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='60' cy='45' rx='5' ry='2.6' transform='rotate(15 60 45)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><path d='M28.5 36C31 31 33 27 35 23' stroke='#3f7d28' stroke-width='2' fill='none'/><ellipse cx='33' cy='22' rx='3.5' ry='1.8199999999999998' transform='rotate(-70 33 22)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='38' cy='22' rx='3.5' ry='1.8199999999999998' transform='rotate(-25 38 22)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><circle cx='33' cy='27' r='11' fill='none' stroke='#c0392b' stroke-width='1.8' stroke-dasharray='3 2'/><path d='M52 12L43 21M43 21l1-6M43 21l6-1' stroke='#c0392b' stroke-width='1.8' fill='none'/></svg>"
+     },
+     {
+      "v": "Dunkelheit",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M2 40H20C24 40 26 24 32 24C38 24 40 40 44 40H62V62H2Z' fill='#c9a474' stroke='#6b4a22' stroke-width='1'/><path d='M32 46V8M32 20l-9-6M32 14l9-6M32 26l10-5' stroke='#3f7d28' stroke-width='2' fill='none'/><ellipse cx='22' cy='13' rx='4.5' ry='2.3400000000000003' transform='rotate(35 22 13)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='42' cy='7' rx='4.5' ry='2.3400000000000003' transform='rotate(-35 42 7)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='44' cy='20' rx='4.5' ry='2.3400000000000003' transform='rotate(-20 44 20)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='32' cy='6' rx='4.5' ry='2.3400000000000003' transform='rotate(-90 32 6)' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.8'/><ellipse cx='20' cy='52' rx='7' ry='4.5' fill='#f2d68a' stroke='#6b4a22'/><ellipse cx='33' cy='55' rx='7' ry='4.5' fill='#f2d68a' stroke='#6b4a22'/><ellipse cx='46' cy='50' rx='7' ry='4.5' fill='#f2d68a' stroke='#6b4a22'/><path d='M32 46L23 51M32 46l1 6M32 46l11 3' stroke='#6b4a22' stroke-width='1' fill='none'/><ellipse cx='10' cy='38' rx='7' ry='4.5' fill='#7fae4f' stroke='#2f5d1e'/><path d='M5 27l10 9M15 27L5 36' stroke='#c0392b' stroke-width='1.8' fill='none'/></svg>"
+     },
+     {
+      "v": "Platz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M1 40H63' stroke='#6b4a22' stroke-width='1.5'/><path d='M5 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='2.5999999999999996' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='7.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='5' cy='43' r='2.08' fill='#d6455d'/><path d='M7.5 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='5.1' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='9.9' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='7.5' cy='43' r='2.08' fill='#d6455d'/><path d='M10 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='7.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='12.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='10' cy='43' r='2.08' fill='#d6455d'/><path d='M13 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='10.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='15.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='13' cy='43' r='2.08' fill='#d6455d'/><path d='M15 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='12.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='17.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='15' cy='43' r='2.08' fill='#d6455d'/><path d='M18 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='15.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='20.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='18' cy='43' r='2.08' fill='#d6455d'/><path d='M20 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='17.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='22.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='20' cy='43' r='2.08' fill='#d6455d'/><path d='M23 40v-8.0' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='20.6' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='25.4' cy='31.2' rx='2.72' ry='1.6' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='23' cy='43' r='2.08' fill='#d6455d'/><path d='M36 40v-10' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='33' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='39' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='36' cy='43' r='2.6' fill='#d6455d'/><path d='M47 40v-10' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='44' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='50' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='47' cy='43' r='2.6' fill='#d6455d'/><path d='M58 40v-10' stroke='#3f7d28' stroke-width='1.2'/><ellipse cx='55' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><ellipse cx='61' cy='29' rx='3.4' ry='2' fill='#8cbf6a' stroke='#2f5d1e' stroke-width='0.6'/><circle cx='58' cy='43' r='2.6' fill='#d6455d'/><path d='M36 52H58M36 49v6M47 49v6M58 49v6' stroke='#111' stroke-width='1' fill='none'/><text x='47' y='62' font-size='6.5' text-anchor='middle'>je 3 cm</text><path d='M30 8v40' stroke='#888' stroke-dasharray='2 2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Weg damit, damit mehr wächst?\n\nTomate          ausgeizen          Luft          weniger Braunfäule\nKartoffel          anhäufeln          Dunkelheit          mehr Knollen, keine grünen\nRadieschen          vereinzeln          Platz          jede Pflanze hat Raum"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gärtner-Rat",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Stellt Fälle: „Herr Kranz bricht seiner Buschtomate alle Triebe ab. Die Kartoffelknollen schauen aus der Erde. In Fenjas Radieschenreihe stehen die Pflanzen dicht an dicht. Was ratet ihr?“\nErgänzt beim ersten Fall: „Ausgeizen gehört zu Tomaten am Stab oder an der Spirale.“\nLässt zu zweit beraten.",
+   "kinder": "Raten paarweise: Buschtomate nicht alle Triebe nehmen, Erde an die Kartoffeln häufeln und grüne Knollen nicht essen, Radieschen vereinzeln. Sie nennen den Grund.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Gründekarten"
+    }
+   ],
+   "kommentar": "Die Fälle prüfen, ob die Kinder den Grund übertragen und nicht nur den Handgriff nachahmen. Sie lohnen sich, wenn die Einweisungen schnell liefen."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder kennen Tomaten, Kartoffeln und Radieschen vom Teller und manche aus dem Garten der Familie oder vom Balkon. Dass Gärtner dort Triebe abbrechen, Erde anschieben oder Pflänzchen wegziehen, wirkt zunächst wie Zerstören. Im Schulbeet erleben sie, dass genau diese Eingriffe zur Ernte beitragen.",
+   "zukunft": "Wer versteht, dass ein Eingriff einer Ursache antwortet, kann später Kompost, Mulch oder Pflanzenschutz ebenso begründen. Das Lesen von Pflegeplänen und das Planen eines Beetes mit Abständen bauen darauf auf. Auch in neuen Kulturen kann man fragen: Fehlt Luft, Dunkelheit oder Platz?",
+   "struktur": "Drei Mangellagen stehen nebeneinander: zu dichtes Laub, Licht an Knollen und zu dichter Stand. Jede hat ihre Maßnahme, und jede Maßnahme wirkt auf Ertrag oder Gesundheit der Pflanze. Entscheidend ist der Zusammenhang von Problem, Eingriff und Wirkung, nicht der Handgriff allein.",
+   "exemplar": "Die drei Kulturen stehen für drei Arten von Sonderpflege, die der Lehrplan nennt. Am Vergleich wird sichtbar, dass es kein allgemeines Pflegerezept gibt. Wer die Frage nach dem Grund stellt, kann sie auf Gurken, Möhren oder Lauch übertragen.",
+   "zugang": "Drei Dinge mit sichtbarem Problem stehen am Beet: ein Wust von Trieben, eine grüne Kartoffel, ein Büschel Keimlinge. Die Frage, was der Gärtner versäumt hat, macht neugierig, ohne Fachwissen vorauszusetzen. Die Antwort findet man nur, wenn man selbst Hand anlegt.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass Pflege Ursache und Wirkung verbindet: Man greift ein, weil man die Bedürfnisse der Pflanze kennt. Die Kinder erfahren sich als Gärtner, die Verantwortung tragen und anderen erklären können, warum sie etwas tun.",
+   "reduktion": "Ausgewählt sind je ein Handgriff und ein Hauptgrund. Krankheiten außer Braunfäule, Stärkeeinlagerung und Wurzelbildung bleiben weg. Beim Ausgeizen heißt es nur Tomaten am Stab, denn für Buschtomaten gilt es nicht in gleicher Weise. Dass Vereinzeln auch Nährstoffe und Wasser betrifft, wird mit dem Wort Platz zusammengefasst.",
+   "lernaufgabe": "„Ihr seid Experten für einen Handgriff. Findet heraus, wann man ihn macht und warum, und lehrt ihn einem anderen Team.“ Die Aufgabe verlangt eigenes Handeln, eine Begründung und das Weitergeben. Wer erklären muss, fragt sich selbst, ob er den Grund wirklich verstanden hat.",
+   "methodik": "Erst handeln, dann schreiben, dann lehren: Der Handgriff liegt in den Händen, bevor er in Worte muss. Die Experten bleiben an ihrem Beet, weil dort die Stellen und Werkzeuge liegen. Ein Gruppenpuzzle im Klassenraum wäre kürzer, aber der Grund ließe sich nicht am Objekt zeigen. Die Paarungen sind so gewählt, dass jedes Team beide anderen Handgriffe lernt.",
+   "diff": "Alle führen einen Handgriff aus, nennen den Grund und lehren ihn. Basis: Bildkarte, eine Stelle, Satzanfang und Wortkarten. Erweitert: zweite Stelle, Rückfragen an das Lernteam und das Urteil Krankheit oder Ertrag. Die Lehrkraft entscheidet beim ersten Handgriff: Wer unsicher greift, bekommt das Vormachen ein zweites Mal.",
+   "schwierig": "Ein Kind bricht den Haupttrieb ab: ruhig sagen, dass Seitentriebe weiterwachsen können, und an der nächsten Pflanze mit dem Finger die Achsel zeigen. Radieschen werden alle gezogen: an jeder Marke das kräftigste Pflänzchen zuerst mit einem Stäbchen kennzeichnen. „Grün ist doch gesund“: an die grüne Kartoffel im Beutel erinnern.",
+   "momente": "Beim Handgriff zeigt sich, ob das Kind den Seitentrieb vom Blatt unterscheidet. Beim Weil-Satz, ob es Folge und Zweck trennt. Beim Einweisen, ob es den Grund in eigenen Worten sagen kann und ob das Lernteam ihn wiederholt. Die Tabelle mit den drei Gründen zeigt, was übertragen wurde."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Stationskarte an der eigenen Kultur sorgsam, ohne die Pflanze zu verletzen, den Handgriff Ausgeizen, Anhäufeln oder Vereinzeln ausführen.",
+   "Die Schülerinnen und Schüler können auf dem Pflegeauftrag in einem vollständigen Weil-Satz den Zweck des eigenen Handgriffs begründen.",
+   "Die Schülerinnen und Schüler können beim Einweisen am Beet verständlich und in der richtigen Reihenfolge einem anderen Team den eigenen Handgriff erklären.",
+   "Die Schülerinnen und Schüler können am Vergleich der drei Kulturen treffend die Gründe Luft, Dunkelheit und Platz für die drei Sonderpflegemaßnahmen unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Pflegeauftrag",
+   "s": {
+    "titel": "Unser Pflegeauftrag",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Pflege mit Grund",
+     "text": "Manche Kulturen brauchen eine besondere Pflege. Jeder Eingriff hat einen eigenen Grund.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Unsere Kultur: Kreise ein.",
+     "loesung": "Zum Beispiel: Radieschen.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Tomate: ausgeizen",
+       "Kartoffel: anhäufeln",
+       "Radieschen: vereinzeln"
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": false,
+     "zh": 10,
+     "align": "mitte",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe unseren Pflegeauftrag.",
+     "loesung": "Radieschen: alle 3 cm eine Pflanze, wenn es eng wird, weil jede Platz braucht.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das tue ich:",
+       ""
+      ],
+      [
+       "So oft und wann:",
+       ""
+      ],
+      [
+       "Wir machen das, weil …",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "kopfSp": true,
+     "zh": 22,
+     "breiten": "eigen",
+     "spB": "45,0",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Das habe ich bei einem anderen Team gelernt.",
+     "loesung": "Zum Beispiel: Erde an die Kartoffel, damit kein Licht an die Knollen kommt.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe zu jeder Pflanze den Grund: Luft, Dunkelheit oder Platz.",
+     "loesung": "Tomate: Luft. Kartoffel: Dunkelheit. Radieschen: Platz.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Tomate",
+       "Kartoffel",
+       "Radieschen"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Welche Maßnahme beugt vor allem Krankheit vor, welche erhöht den Ertrag?",
+     "loesung": "Ausgeizen: gegen Braunfäule. Anhäufeln, Vereinzeln: mehr Ernte.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nach drei Wochen: Vergleiche die Radieschenreihen. Schreibe oder zeichne.",
+     "loesung": "Eigene Beobachtung aus dem Beet.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 75,
+     "rahmen": "voll",
+     "titel": "vereinzelt\nnicht vereinzelt",
+     "z": 1,
+     "lin": "4",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Was war anders? Warum ist das so?",
+     "loesung": "Zum Beispiel: dicker, weil mehr Platz.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was willst du auf einem Beet selbst so machen? Schreibe mit Grund.",
+     "loesung": "Eigene Antwort.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

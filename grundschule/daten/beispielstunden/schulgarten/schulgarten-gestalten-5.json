@@ -1,0 +1,729 @@
+{
+ "thema": "schulgarten/schulgarten-gestalten",
+ "titel": "Arm ausstrecken! Wie breit darf unser Beet sein?",
+ "kurz": "Kinder messen mit dem eigenen Arm, stecken draußen ein schmales Beet mit Weg ab und erleben, warum niemand hineintreten soll.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Beet mit Weg so breit abstecken, dass alle Kinder von beiden Seiten die Mitte erreichen, ohne hineinzutreten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Beete anlegen und zur Bestellung vorbereiten (eben, stein- und unkrautfrei)"
+   }
+  },
+  "kinderziel": "Ich lege ein Beet so, dass ich die Mitte erreiche.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "kniend am Rand",
+     "mass": "ohne sich nach vorn abzustützen",
+     "inhalt": "mit einem Stein die eigene Armweite",
+     "op": "zeigen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe des Partnerkindes, das den Stein hinlegt",
+     "erw": "und vorher vermuten, wessen Stein am weitesten liegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Gruppenbeet",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Beet nur so breit sein darf, dass alle von beiden Seiten die Mitte erreichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen: „Hier komme ich hin, da nicht.“",
+     "erw": "mit dem Grund, warum der kürzeste Arm der Gruppe zählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe mit Schnur und Steinen",
+     "mass": "gemeinsam",
+     "inhalt": "ein Beet mit einem Weg",
+     "op": "abstecken"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer festen Rolle und den Bildkarten",
+     "erw": "und prüfen, ob auf den Weg auch ein Rollstuhl passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Töpfen mit Erde",
+     "mass": "genau",
+     "inhalt": "den Unterschied zwischen lockerer und festgetretener Erde",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen, wo das Wasser schneller versickert",
+     "erw": "mit dem Satz, warum der Fuß draußen bleibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Radieschen in der Mitte",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Breitet ein großes Tuch als Beet aus und legt ein rotes Bällchen als Radieschen in die Mitte.\nLiest den Satz vom Radieschen vor und wartet.\nLässt drei Kinder es versuchen: kniend vom Rand, ohne das Tuch zu betreten.\nFragt: „Was ist das Problem?“\nSagt: „Heute bauen wir ein Beet, bei dem jeder von uns das Radieschen erreicht.“",
+    "kinder": "Strecken die Arme aus und merken: „Ich komme nicht hin.“\nSchlagen vor: „Reingehen“, „Ein Stock“, „Das Beet kleiner machen“.\nVerstehen: Das Beet muss zum Arm passen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großes Tuch (etwa 2 m × 1,60 m), 1 rotes Bällchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vorlesetext"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     }
+    ],
+    "kommentar": "Das Kind erlebt das Problem am eigenen Arm, bevor jemand von Breite spricht. So wird die Regel zu einer Antwort."
+   },
+   {
+    "phase": "Wie weit reicht mein Arm?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht vor: hinter einer Schnur knien, die Knie bleiben dahinter. Eine Hand stützt nicht vorn auf. Die andere streckt sich, das Partnerkind legt einen Stein an die Fingerspitzen.\nVerteilt je Gruppe eine lange Schnur, vier Steine und die Rollenkarten.\nLässt die vier Steine vergleichen: „Welcher ist am nächsten an der Schnur?“",
+    "kinder": "Knien nebeneinander hinter der Schnur und strecken den Arm aus.\nDas Partnerkind legt den Stein an die Fingerspitzen, dann wird gewechselt.\nSchauen, welcher Stein am nächsten liegt, und sagen: „Der kürzeste Arm.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Schnur (1,50 m), 4 Steine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Jedes Kind misst sich selbst, ohne Zahlen. Der kürzeste Stein wird später die Mitte festlegen, damit niemand draußen bleibt.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt einen Stein so weit, wie euer Arm reicht.",
+     "In der Vierergruppe, zwei Kinder messen, dann wechseln",
+     "Rollenkarten und Regelkarten",
+     "Fertig, wenn vier Steine liegen.",
+     "Alle zeigen auf den nächsten Stein.",
+     "Schnur und Steine"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nur den Arm ausstrecken und still halten, bis das Partnerkind den Stein gelegt hat."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vor dem Messen vermuten, wessen Stein am weitesten liegen wird, und danach vergleichen."
+     }
+    ]
+   },
+   {
+    "phase": "Die Mitte und die andere Seite",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Legt eine zweite Schnur durch den nächsten Stein. Das ist die Mitte.“\nLässt das Kind mit dem kürzesten Arm gegenüber knien, Fingerspitzen an der Mitte, und eine dritte Schnur vor seine Knie legen.\nLässt ein Radieschen-Bild auf die Mitte legen: alle vier probieren von beiden Seiten.\nFragt: „Kommt jeder hin? Wenn nicht: was ändern wir?“\nMarkiert auf einer Breitenschnur mit zwei Klammern die Breite.",
+    "kinder": "Legen die Mittelschnur und die Gegenschnur.\nStrecken von beiden Seiten die Hand zum Radieschen und rufen „erreicht“ oder „noch nicht“.\nRücken die Schnur, bis alle hinkommen.\nSagen: „So breit ist unser Beet.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 weitere Schnüre, 1 Breitenschnur mit 2 Klammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Radieschen"
+     }
+    ],
+    "kommentar": "Die Breite entsteht aus zweimal dem Arm, ohne dass man rechnet. Die Probe von beiden Seiten prüft, ob die Schnüre richtig liegen.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt Mitte und Rand, bis alle das Radieschen erreichen.",
+     "In der Vierergruppe",
+     "Regelkarten",
+     "Fertig, wenn alle von beiden Seiten hinkommen.",
+     "Lehrkraft schaut zu, wie jede Gruppe probiert.",
+     "Schnüre und Radieschen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Von beiden Seiten probieren und „ja“ oder „nein“ zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären, warum die Schnur nicht beim längsten Arm liegen darf."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Gärtnergang",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Geht mit allen nach draußen: „Wir gehen wie Gärtner auf dem Weg. Kein Fuß ins Beet.“\nZeigt auf Boden und Wege und lässt auf Zuruf stehen bleiben, gehen, knien.\nSammelt die Kinder an der Rasenfläche.",
+    "kinder": "Gehen auf dem Weg, bleiben bei „Stopp“ stehen, knien bei „Gärtner“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schnüre, Klammern, Breitenschnüre mitnehmen"
+     }
+    ],
+    "kommentar": "Kurze Bewegung beim Ortswechsel. Die Wege werden nebenbei am Körper geübt."
+   },
+   {
+    "phase": "Draußen ein Beet abstecken",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt auf der Wiese, wie zwei lange Schnüre im Abstand der Breitenschnur gelegt werden.\nLässt an jede Ecke einen Stein legen.\nSetzt mit der zweiten erwachsenen Person die Pflöcke an die Steine und spannt die Schnur.\nPrüft jede Gruppe: „Nimm deine Breitenschnur. Passt sie noch?“",
+    "kinder": "Legen die Schnüre, prüfen den Abstand mit der Breitenschnur und legen die Ecksteine.\nHelfen beim Spannen der Schnur, fassen keine Hämmer an.\nSagen: „Unser Beet hat eine Breite und eine Länge.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Schnüre (1,50 m), 4 Ecksteine, 4 Holzpflöcke, Gummihammer (nur Erwachsene)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Die im Haus gefundene Breite wird zum echten Umriss auf dem Boden. Erwachsene setzen die Pflöcke, die Kinder behalten das Denken.",
+    "auftrag": [
+     "12 Minuten",
+     "Steckt mit Schnur und Steinen euer Beet ab.",
+     "In der Vierergruppe mit Rollen",
+     "Breitenschnur, Rollenkarten",
+     "Fertig, wenn vier Ecksteine liegen und die Schnur gespannt ist.",
+     "Breitenschnur noch einmal anlegen",
+     "Schnüre, Steine, Pflöcke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Breitenschnur an beide Enden des Beetes halten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bei allen vier Ecken prüfen, ob die Breite stimmt, und Fehler zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Weg und Kannenprobe",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Neben eurem Beet braucht es einen Weg.“\nLässt eine Schnur daneben legen und ein Kind mit der leeren Gießkanne durchgehen.\nDann an jedem Beet: von beiden Seiten die Hand zum Radieschen in der Mitte.\nZeigt den Erweiterungskindern die rote Schnur, 90 cm: „So breit braucht ein Rollstuhl mindestens.“",
+    "kinder": "Probieren die Kanne: „Sie passt“ oder „Der Weg ist zu eng“.\nRücken die Schnur.\nProbieren am Radieschen von beiden Seiten.\nVergleichen den Weg mit der roten Schnur.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 leere Gießkannen, je Gruppe eine Schnur für den Weg, 1 rote Schnur (90 cm)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Radieschen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Ein Garten braucht Beet und Weg zusammen. Die Probe mit Kanne und Hand zeigt, ob der Entwurf taugt.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt einen Weg und probiert Kanne und Radieschen.",
+     "In der Vierergruppe",
+     "Rollenkarten, Lehrkraft",
+     "Fertig, wenn die Kanne durchpasst und alle die Mitte erreichen.",
+     "Ein Kind zeigt die Probe der Lehrkraft.",
+     "Schnur, Kanne, Radieschen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Kanne durch den Weg gehen und „passt“ oder „zu eng“ sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mit der roten Schnur messen, ob auch ein Rollstuhl durchkäme, und den Weg verbreitern."
+     }
+    ]
+   },
+   {
+    "phase": "Warum bleibt der Fuß draußen?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt zwei Töpfe mit gleicher Gartenerde. Drückt die eine Erde mit einem Stempel fest, so wie es ein Fuß tut.\nGießt in beide gleich viel Wasser. Alle schauen: „Wo ist das Wasser zuerst weg?“\nLässt beide Erden befühlen.\nSagt: „Im festen Boden kommen Wasser und Wurzeln schwer durch. Darum treten wir nicht ins Beet.“",
+    "kinder": "Zeigen auf den Topf, in dem das Wasser schneller versickert.\nFühlen: „Die lockere ist weich, die andere hart.“\nErklären: „Wenn ich reintrete, wird es wie im harten Topf.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 gleiche Töpfe mit Untersetzer, Gartenerde, 2 Becher Wasser, 1 Holzstempel"
+     }
+    ],
+    "kommentar": "Der Versuch gibt der Regel einen Grund, den man sieht. Ohne ihn bliebe „nicht hineintreten“ nur ein Verbot.",
+    "auftrag": [
+     "10 Minuten",
+     "Schaut, wo das Wasser schneller versickert.",
+     "In der Vierergruppe",
+     "Zwei Töpfe, Becher",
+     "Fertig, wenn jedes Kind auf einen Topf gezeigt hat.",
+     "Daumen hoch für den schnelleren Topf",
+     "Töpfe und Becher"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf den schnelleren Topf zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen, was die Wurzeln im festen Topf erwartet."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Beet malen",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Geht zurück, lässt Hände waschen und verteilt die Blätter.\nLiest Auftrag 1 vor: „Kreist das gute Beet ein.“ Liest Auftrag 2 vor: „Malt euer Beet mit Weg und euch davor.“\nFragt einzelne Kinder: „Wie erreichst du die Mitte?“",
+    "kinder": "Kreisen ein, malen Beet, Weg und sich selbst mit ausgestrecktem Arm.\nErzählen dem Nachbarkind, warum das Beet so schmal ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Beet"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Das eigene Bild hält Erlebtes fest, ohne Lesen und Schreiben. Die Zeichnung zeigt, ob das Kind die Breite auf beiden Seiten bedenkt.",
+    "auftrag": [
+     "10 Minuten",
+     "Kreist ein und malt euer Beet mit Weg.",
+     "Jedes Kind für sich",
+     "Nachbarkind, Bild an der Tafel",
+     "Fertig, wenn das Beet gemalt ist.",
+     "Dem Nachbarkind erklären",
+     "Blatt „Mein Beet“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Erreicht jeder die Mitte?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Geht zurück zum großen Tuch vom Anfang: „Warum ging es hier nicht?“\nLässt ein Kind das Tuch so falten, dass alle das Radieschen erreichen.\nFragt: „Warum darf der Fuß nicht ins Beet?“\nDaumenprobe: „Ich weiß, wie breit unser Beet sein darf.“\nSagt: „Morgen säen wir in die Mitte.“",
+    "kinder": "Falten das Tuch schmaler und probieren von beiden Seiten.\nAntworten: „Die Erde wird fest.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "das Tuch vom Einstieg, das rote Bällchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Merksatz"
+     }
+    ],
+    "kommentar": "Am selben Tuch wie am Anfang wird sichtbar, was die Kinder jetzt anders machen. Der Ausblick auf das Säen gibt dem Beet einen Zweck."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Beete für Große",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Kniet selbst an die Schnur und streckt den Arm: „Wie weit komme ich? Müssen Erwachsenenbeete auch so schmal sein?“\nLegt die Schnur dorthin, wo die eigene Hand hinkommt.",
+   "kinder": "Vergleichen die eigene Weite mit der der Lehrkraft. Sagen: „Du kommst weiter, dein Beet darf breiter sein. Unser Beet muss für uns passen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Schnur, 1 Stein"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle früh fertig sind. Die Kinder verstehen, dass die Breite vom Körper der Gärtner abhängt. Ohne die Reserve fehlt für das Ziel nichts."
+  },
+  "material": "1 großes Tuch (etwa 2 m × 1,60 m), 1 rotes Bällchen, 1 rote Schnur (90 cm)\nJe Gruppe (6 Gruppen): 4 Schnüre (1,50 m), 1 Breitenschnur (1,50 m) mit 2 Klammern, 4 kleine Steine, 4 Ecksteine, 4 Holzpflöcke, 1 leere Gießkanne, 2 gleiche Töpfe mit Untersetzer, 1 Holzstempel, 2 Becher Wasser\nGummihammer (nur Erwachsene), Gartenerde, je Kind 1 Sitzkissen für die Knie, Blätter b1, Buntstifte",
+  "notizen": "Plan B\n– Regen: Beete in der Turnhalle abstecken, Pflöcke entfallen; der Versuch mit den Töpfen läuft am Tisch.\n– Keine zweite erwachsene Person: Steine statt Pflöcke als Ecken lassen.\nErwartetes Ergebnis\n– Die Beete sind etwa 70 bis 90 cm breit. Das Wasser versickert in lockerer Erde schneller als in festgedrückter.\nSicherheit\n– Pflöcke und Hammer setzen nur Erwachsene. Schnüre flach führen und vor dem Gehen ansagen, Stolpergefahr.\n– Feste Schuhe, Knie auf Kissen. Nach der Erde Händewaschen.\nOrganisation\n– Schnüre und Pflöcke nach der Stunde gleich einsammeln oder mit Fähnchen kennzeichnen.",
+  "sachanalyse": "Beete anlegen\n– Beete sollten nicht breiter sein als die doppelte Armlänge der Kinder, damit man sie von allen Seiten bearbeiten kann [[lkb 37]]\n– Für Grundschulkinder reicht im Allgemeinen eine Nutzfläche von je einem Quadratmeter [[lkb 37]]\n– Kinder pflegen ihre Beete gern zu zweit oder in kleinen Gruppen [[lkb 37]]\n– An Schulen hat sich bei Hochbeeten eine Breite von 80 Zentimetern bewährt [[koelnhb]]\nDer Boden unter den Füßen\n– Bodenverdichtungen sind ungünstig für das Pflanzenwachstum, sie entstehen auch durch das Betreten von Beeten [[lkb 25]]\n– Ein gut durchlüfteter Boden mit stabiler Krümelstruktur erleichtert das Wachsen der Wurzeln [[lkb 25]]\nWege und Sicherheit\n– Klare Grenzen zwischen Wegen und Beeten sind wichtig, besonders für Kinder mit dem Förderschwerpunkt Geistige Entwicklung [[fuchs22 10]]\n– Durchgänge und Nebenwege sollten mindestens 90 cm breit sein, damit man sie mit dem Rollstuhl befahren kann [[fuchs22 11]]\n– Werkzeuge werden so benutzt und abgelegt, dass sie niemanden verletzen können [[lkb 22]]",
+  "lernvoraussetzungen": "Die Kinder können knien, eine Schnur halten und kurzen Aufträgen folgen. Lesen ist nicht nötig. Sie kennen Beet und Weg aus dem Alltag.",
+  "lv": {
+   "vw": [
+    {
+     "t": "vorsichtig knien und zu zweit etwas legen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter nah, weit, Mitte und Rand verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "genau hinsehen und vergleichen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ins Beet darf man einfach hineingehen, wenn man etwas holen will."
+    },
+    {
+     "t": "Je größer das Beet, desto besser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen statt Erklären und feste Rolle für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Breite prüfen und Rollstuhlweg für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Mitte, Rand, Weg am Ort zeigen und mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wiese, Helfer und Material vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eine ebene Rasen- oder Erdfläche für sechs Umrisse mit der Schulleitung oder dem Hausmeister absprechen",
+    "tage": 14
+   },
+   {
+    "t": "Eine zweite erwachsene Person für die Pflöcke anfragen",
+    "tage": 7
+   },
+   {
+    "t": "Vorher ausprobieren: zwei Töpfe mit eurer Gartenerde, eine festgedrückt. Sickert das Wasser gleich schnell, fester drücken oder etwas lehmigere Erde nehmen.",
+    "tage": 3
+   },
+   {
+    "t": "Schnüre auf 1,50 m schneiden, die rote auf 90 cm, Klammern bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nicht hineintreten",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Von beiden Seiten",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Arm ausstrecken",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Schnur legen",
+      "r": "",
+      "bild": "zeichen:messen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schnur",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Stein",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "Prüfen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Kanne",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Radieschen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Radieschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='40' r='15' fill='#c33'/><path d='M32 55v7M32 25q-14-4-12-20q12 2 12 20q0-18 12-20q2 16-12 20'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorlesen und Merksatz",
+    "art": "text",
+    "text": "Einstieg: „Hier ist ein großes Beet. In der Mitte wächst ein Radieschen. Wer holt es, ohne in das Beet zu treten?“\nMerksatz: „Von beiden Seiten kommt meine Hand bis zur Mitte. Dann muss ich nicht ins Beet treten.“"
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Beet steht für alles, was zum Körper passen muss: Arbeitsfläche, Weg, Hochbeet, Regal. Wer die Breite am eigenen Arm findet, begreift, dass Gestalten immer Menschen und ihre Maße mitdenkt.",
+   "gegenwart": "Kinder knien beim Spielen und strecken sich nach Dingen, die zu weit weg sind. Viele treten in Beete, ohne zu merken, dass sie etwas zerstören.",
+   "zukunft": "Darauf bauen später das Messen mit dem Maßband, das Zeichnen von Plänen und das Anlegen und Pflegen eigener Beete auf. Auch Barrierefreiheit beginnt mit der Frage, wer wohin kommt.",
+   "struktur": "Die Breite hängt vom Arm ab, der Arm vom Gärtner, und zwei Seiten verdoppeln die Reichweite. Die Mitte ist der Punkt, den beide Seiten erreichen müssen. Wer diese Grenze missachtet, tritt ins Beet und verdichtet den Boden.",
+   "zugang": "Das Radieschen mitten im großen Tuch stellt ein Problem, das jedes Kind mit dem Körper spürt. Alle weiteren Schritte lösen genau dieses Problem und brauchen kein Lesen.",
+   "reduktion": "Auf Zentimeterangaben, Maßstab und Fläche wird verzichtet. Die Breite wird als Schnur festgehalten. Der Grund für das Betretverbot wird nur an Wasser gezeigt, nicht an Wurzelatmung. Wege werden mit Kanne und roter Schnur geprüft, ohne Vorschriften zu lernen.",
+   "bildung": "Die Kinder erfahren, dass ihr Körper ein Maß ist und dass Gärten so gestaltet werden, dass alle mitarbeiten können. Sie erleben, dass die Kleinsten in der Gruppe mit ihrem Maß zählen.",
+   "lernaufgabe": "„Legt ein Beet, bei dem ihr alle von beiden Seiten das Radieschen in der Mitte erreicht, und einen Weg daneben.“ Die Aufgabe hat eine klare Prüfung, die die Kinder selbst durchführen, und lässt Irrtümer zu.",
+   "methodik": "Zuerst scheitern die Kinder am zu großen Tuch, dann messen sie ihre Arme und erst zum Schluss stecken sie draußen ab. So steht vor jedem Schritt der Grund. Die Breitenschnur trägt das Maß nach draußen, ohne Zahlen zu brauchen. Der Erdversuch kommt nach dem Bauen, weil die Frage nach dem Betreten dann eigene Beete betrifft.",
+   "diff": "Alle messen, legen und prüfen. Basis: Arm strecken und still halten, „ja“ oder „nein“ zeigen, Kannenprobe. Erweitert: Vermutung zum weitesten Stein, Begründung zum kürzesten Arm, Breite an allen Ecken prüfen, Rollstuhlweg mit der roten Schnur. Die Lehrkraft gibt die Erweiterungsaufgaben Kindern, die beim Messen schon nach einmal Vormachen loslegen.",
+   "schwierig": "Ein Kind lehnt sich weit vor und misst zu viel: die Knie bleiben hinter der Schnur, keine Hand vorn. Die Gruppe nimmt den längsten Arm: das kleinste Kind probieren lassen. Schnüre verheddern sich: eine Schnur nach der anderen, jedes Kind hält ein Ende.",
+   "momente": "Beim Messen: Achtet das Kind auf seine Knie und den Stein? Bei der Probe: Sagt es, wer nicht hinkommt, und ändert dann die Schnur? Beim Malen: Zeichnet es zwei Menschen von zwei Seiten und einen Weg?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können kniend am Rand ohne sich nach vorn abzustützen mit einem Stein die eigene Armweite zeigen.",
+   "Die Schülerinnen und Schüler können am Gruppenbeet mit eigenen Worten erklären, warum ein Beet nur so breit sein darf, dass alle von beiden Seiten die Mitte erreichen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit Schnur und Steinen gemeinsam ein Beet mit einem Weg abstecken.",
+   "Die Schülerinnen und Schüler können an zwei Töpfen mit Erde genau den Unterschied zwischen lockerer und festgetretener Erde beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Beet",
+   "s": {
+    "titel": "Mein Beet",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Kreise das gute Beet ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMzkwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nOTAnIHk9JzE1MCcgd2lkdGg9JzQyMCcgaGVpZ2h0PScyNCcgZmlsbD0nI2RkZCcvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTM4IDE1MEg4NEw1NiAxMjBMODIgODInLz48cGF0aCBkPSdNODAgOTBMMTgwIDE0MCcvPjwvZz48Y2lyY2xlIGN4PSc5MCcgY3k9JzU4JyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc5OCcgY3k9JzU0JyByPSczJyBmaWxsPSdibGFjaycvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTU2MiAxNTBINTE2TDU0NCAxMjBMNTE4IDgyJy8+PHBhdGggZD0nTTUyMCA5MEw0MjAgMTQwJy8+PC9nPjxjaXJjbGUgY3g9JzUxMCcgY3k9JzU4JyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc1MDInIGN5PSc1NCcgcj0nMycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMDAnIGN5PScxNTgnIHI9JzEwJyBmaWxsPScjOTk5Jy8+PHBhdGggZD0nTTMwMCAxNDhxLTE0LTgtMTAtMjJNMzAwIDE0OHExNC04IDEwLTIyJy8+PHJlY3QgeD0nMjAwJyB5PSczNDUnIHdpZHRoPScyMDAnIGhlaWdodD0nMjQnIGZpbGw9JyNkZGQnLz48ZyBzdHJva2Utd2lkdGg9JzYnPjxwYXRoIGQ9J00xNDggMzQ1SDE5NEwxNjYgMzE1TDE5MiAyNzcnLz48cGF0aCBkPSdNMTkwIDI4NUwyOTAgMzM1Jy8+PC9nPjxjaXJjbGUgY3g9JzIwMCcgY3k9JzI1Mycgcj0nMjAnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMjA4JyBjeT0nMjQ5JyByPSczJyBmaWxsPSdibGFjaycvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTQ1MiAzNDVINDA2TDQzNCAzMTVMNDA4IDI3NycvPjxwYXRoIGQ9J000MTAgMjg1TDMxMCAzMzUnLz48L2c+PGNpcmNsZSBjeD0nNDAwJyBjeT0nMjUzJyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSczOTInIGN5PScyNDknIHI9JzMnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzAwJyBjeT0nMzUzJyByPScxMCcgZmlsbD0nIzk5OScvPjxwYXRoIGQ9J00zMDAgMzQzcS0xNC04LTEwLTIyTTMwMCAzNDNxMTQtOCAxMC0yMicvPjxwYXRoIGQ9J00xMCAyMDBINTkwJyBzdHJva2U9JyM5OTknIHN0cm9rZS1kYXNoYXJyYXk9JzggMTAnLz48L3N2Zz4=",
+     "ratio": 0.65,
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMzkwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nOTAnIHk9JzE1MCcgd2lkdGg9JzQyMCcgaGVpZ2h0PScyNCcgZmlsbD0nI2RkZCcvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTM4IDE1MEg4NEw1NiAxMjBMODIgODInLz48cGF0aCBkPSdNODAgOTBMMTgwIDE0MCcvPjwvZz48Y2lyY2xlIGN4PSc5MCcgY3k9JzU4JyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc5OCcgY3k9JzU0JyByPSczJyBmaWxsPSdibGFjaycvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTU2MiAxNTBINTE2TDU0NCAxMjBMNTE4IDgyJy8+PHBhdGggZD0nTTUyMCA5MEw0MjAgMTQwJy8+PC9nPjxjaXJjbGUgY3g9JzUxMCcgY3k9JzU4JyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc1MDInIGN5PSc1NCcgcj0nMycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMDAnIGN5PScxNTgnIHI9JzEwJyBmaWxsPScjOTk5Jy8+PHBhdGggZD0nTTMwMCAxNDhxLTE0LTgtMTAtMjJNMzAwIDE0OHExNC04IDEwLTIyJy8+PHJlY3QgeD0nMjAwJyB5PSczNDUnIHdpZHRoPScyMDAnIGhlaWdodD0nMjQnIGZpbGw9JyNkZGQnLz48ZyBzdHJva2Utd2lkdGg9JzYnPjxwYXRoIGQ9J00xNDggMzQ1SDE5NEwxNjYgMzE1TDE5MiAyNzcnLz48cGF0aCBkPSdNMTkwIDI4NUwyOTAgMzM1Jy8+PC9nPjxjaXJjbGUgY3g9JzIwMCcgY3k9JzI1Mycgcj0nMjAnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMjA4JyBjeT0nMjQ5JyByPSczJyBmaWxsPSdibGFjaycvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTQ1MiAzNDVINDA2TDQzNCAzMTVMNDA4IDI3NycvPjxwYXRoIGQ9J000MTAgMjg1TDMxMCAzMzUnLz48L2c+PGNpcmNsZSBjeD0nNDAwJyBjeT0nMjUzJyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSczOTInIGN5PScyNDknIHI9JzMnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzAwJyBjeT0nMzUzJyByPScxMCcgZmlsbD0nIzk5OScvPjxwYXRoIGQ9J00zMDAgMzQzcS0xNC04LTEwLTIyTTMwMCAzNDNxMTQtOCAxMC0yMicvPjxwYXRoIGQ9J00xMCAyMDBINTkwJyBzdHJva2U9JyM5OTknIHN0cm9rZS1kYXNoYXJyYXk9JzggMTAnLz48cmVjdCB4PScxMTAnIHk9JzIxMicgd2lkdGg9JzM4MCcgaGVpZ2h0PScxNzAnIHJ4PSc1MCcgc3Ryb2tlPScjYzAwJyBzdHJva2Utd2lkdGg9JzYnLz48L3N2Zz4=",
+       "ratio": 0.65
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male dein Beet mit Weg.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "titel": "",
+     "n": 1,
+     "h": 85,
+     "rahmen": "voll",
+     "z": 0,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

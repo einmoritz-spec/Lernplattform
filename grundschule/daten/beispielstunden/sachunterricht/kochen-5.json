@@ -180,7 +180,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Die Kinder sitzen hinter dem Klebeband, zwei Meter vom Herd.\nZeigt das rohe Ei: „Wie sieht das Eiweiß aus?“\nBrät das Ei selbst auf kleiner Stufe in wenig Öl und zeigt die fertige Pfanne auf einem Brett.\nFragt: „Was ist mit dem Eiweiß passiert?“ und nennt das Wort: Es gerinnt.\nDie zweite erwachsene Person gibt die Scheiben B für 5 Minuten in den Topf.",
+    "lehrer": "Die Kinder sitzen hinter dem Klebeband, zwei Meter vom Herd.\nZeigt das rohe Ei: „Wie sieht das Eiweiß aus?“\nBrät das Ei selbst auf kleiner Stufe in wenig Öl und zeigt die fertige Pfanne auf einem Brett.\nFragt: „Was ist mit dem Eiweiß passiert?“ und nennt das Wort: Es gerinnt.\nDie zweite erwachsene Person gibt gleich zu Beginn die Scheiben B für 5 Minuten in den Topf, gießt danach B und C ab, schreckt beide mit kaltem Wasser ab und stellt sie auf getrennten Tellern bereit.",
     "kinder": "Schreiben aufs Blatt: „vorher flüssig“, „nachher weiß und fest“.\nSagen: „Es wird nie wieder flüssig.“",
     "medien": [
      {
@@ -190,7 +190,7 @@
      },
      {
       "typ": "frei",
-      "name": "Kochplatte, Pfanne, 1 Ei, wenig Öl, Klebeband"
+      "name": "Zweite Kochplatte, Pfanne, 1 Ei, wenig Öl, Klebeband"
      }
     ],
     "kommentar": "Das Ei verändert sich in Sekunden sichtbar und zeigt, dass Hitze Stoffe im Essen umbaut. Die Kinder bleiben dabei Zuschauende.",
@@ -271,12 +271,12 @@
     "tz": [
      3
     ],
-    "lehrer": "Zieht an der Tafel eine Leiste „roh“ bis „25 Minuten“ und klebt je eine Scheibe jeder Probe darauf.\nFragt: „Was passiert, wenn man länger kocht?“ und sammelt die Sätze.\nNennt dazu: Gekochtes Essen lässt sich meist leichter verdauen. Sehr langes Kochen macht matschig und zerstört manche Vitamine.\nKlärt: „Warum kocht man dann Bohnen und Kartoffeln?“",
+    "lehrer": "Zeichnet an die Tafel eine Leiste von „roh“ bis „25 Minuten“ und stellt darunter drei Teller mit je einer Scheibe jeder Probe.\nFragt: „Was passiert, wenn man länger kocht?“ und sammelt die Sätze.\nNennt dazu: Gekochtes Essen lässt sich meist leichter verdauen. Sehr langes Kochen macht matschig und zerstört manche Vitamine.\nKlärt: „Warum kocht man dann Bohnen und Kartoffeln?“",
     "kinder": "Stellen die Regel auf: „Je länger die Möhre kocht, desto weicher wird sie.“\nErgänzen: „Zu lange ist auch nicht gut.“\nSagen: „Bohnen und Kartoffeln kann man nur gekocht essen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel, 3 Scheiben, Klebestreifen"
+      "name": "Tafel, 3 Teller mit je einer Scheibe A, B und C"
      },
      {
       "typ": "blatt",
@@ -371,7 +371,7 @@
     "kommentar": "Die beiden Scheiben nebeneinander holen die Ausgangsfrage zurück. Besser und schlechter verlangt ein Urteil, nicht nur eine Beschreibung."
    }
   ],
-  "material": "Je Gruppe (6): 3 Möhren, 4 Kindermesser, 4 Bretter, 4 feuchte Tücher, 2 Sparschäler, 3 Teller, 4 Gabeln\nLehrkraft: 1 Kochplatte, 1 Topf mit 2 kleinen Metallsieben (Proben B und C getrennt), 1 Pfanne, etwas Öl, 1 Ei, 1 Glas trockene Bohnen (verschlossen), Klebeband für die Sicherheitslinie, Topflappen\nInsgesamt: 18 Möhren und 4 für die Probe C",
+  "material": "Je Gruppe (6): 3 Möhren, 4 Kindermesser, 4 Bretter, 4 feuchte Tücher, 2 Sparschäler, 3 Teller, 4 Gabeln\nLehrkraft: 2 Kochplatten (der Topf steht noch, während die Pfanne gebraucht wird), 1 Topf mit 2 kleinen Metallsieben (Proben B und C getrennt), 1 Pfanne, etwas Öl, 1 Ei, 1 Glas trockene Bohnen (verschlossen), Klebeband für die Sicherheitslinie, Topflappen\nInsgesamt: 18 Möhren und 4 für die Probe C",
   "notizen": "Plan B\n– Kein Herd im Raum: Proben B und C am Morgen kochen und kühlen. Das Ei auf einem Foto oder am nächsten Tag zeigen.\n– Zeit knapp: Garverfahren nur mit drei Paaren.\nErwartetes Ergebnis\n– A hart und knackig, B bissfest, C weich bis matschig. Ei: flüssig, dann weiß und fest.\nSicherheit\n– Nur Erwachsene am Herd, Stiele nach hinten, Kinder hinter der Linie.\n– Proben erst lauwarm oder kalt verteilen. Bohnen nur im Glas zeigen.\n– Vorher Allergien klären (Möhre, Ei). Niemand muss kosten.",
   "sachanalyse": "Warum wir garen\n– Manche Lebensmittel, wie Kartoffeln oder Bohnen, kann man nur gekocht essen [[lef 25]]\n– Gekochtes Essen lässt sich meist leichter verdauen als rohes [[lef 25]]\n– Sehr langes Kochen macht Gemüse matschig und zerstört manche gesunde Stoffe, zum Beispiel Vitamine [[lef 25]]\n– Rohe Bohnen enthalten den Giftstoff Phasin, der beim Kochen zerstört wird [[lef 19]]\nWas in der Hitze passiert\n– Denaturieren: Eiweißstoffe werden zum Beispiel durch Erhitzen verändert und gerinnen [[dwdenat]]\nGarverfahren\n– Kochen: mit Flüssigkeit bedeckt auf Siedetemperatur erhitzen und dadurch garen [[dwkoch]]\n– Dämpfen: Nahrungsmittel im Dampf gar machen [[dwdaempf]]\n– Braten: in zerlassenem Fett in der erhitzten Pfanne gar werden lassen [[dwbrat]]\n– Schmoren: in Fett anbraten und im verdeckten Topf mit wenig Flüssigkeit gar werden lassen [[dwschmor]]\n– Backen: bei großer Hitze im Ofen oder in schwimmendem Fett gar werden lassen [[dwback]]",
   "lernvoraussetzungen": "Die Kinder haben schon Obst oder Gemüse geschnitten, kennen Grundregeln der Hygiene und können kurze Tabellen ausfüllen.",
@@ -446,7 +446,7 @@
     "tage": 1
    },
    {
-    "t": "Topf mit Wasser aufsetzen, Klebeband für die Linie kleben, Möhren halbieren",
+    "t": "Topf mit Wasser aufsetzen, Klebeband für die Linie kleben",
     "tage": 0
    }
   ],
@@ -556,7 +556,7 @@
     "id": "k4",
     "name": "Lösungen",
     "art": "text",
-    "text": "Garleiste: A hart, B bissfest, C weich bis matschig (nach Probelauf anpassen).\nEi: vorher flüssig und durchsichtig, nachher weiß und fest.\nPaare: Kochen Spaghetti; Dämpfen Brokkoli; Dünsten Apfelstücke; Braten Spiegelei; Schmoren Gulasch; Backen Brötchen.\nBohnen: roh enthalten sie einen Giftstoff, Kochen zerstört ihn."
+    "text": "Garleiste: A hart, B bissfest, C weich bis matschig.\nEi: vorher flüssig und durchsichtig, nachher weiß und fest.\nPaare: Kochen Spaghetti; Dämpfen Brokkoli; Dünsten Apfelstücke; Braten Spiegelei; Schmoren Gulasch; Backen Brötchen.\nBohnen: roh enthalten sie einen Giftstoff, Kochen zerstört ihn."
    }
   ],
   "reserve": {
@@ -594,7 +594,7 @@
    "lernaufgabe": "„Schneidet gleiche Scheiben, kocht sie verschieden lang und findet heraus, was Hitze macht. Wählt dann, wie ihr Brokkoli garen würdet.“ Die Aufgabe führt vom eigenen Handeln zur begründeten Entscheidung.",
    "methodik": "Die lange Probe wird gleich am Anfang angesetzt, damit niemand wartet. Das Ei füllt die Zeit, in der die kurze Probe kocht. Erst danach wird gekostet, weil dann alle drei Proben abgekühlt nebeneinander liegen. Die Garverfahren kommen am Ende, weil die Kinder jetzt wissen, worauf es ankommt.",
    "diff": "Alle schneiden, prüfen und schreiben. Basis arbeitet mit halbierter Möhre und Begleitung, ordnet die Proben nur nach Härte und legt drei Paare. Erweitert misst die Dicke, beschreibt Farbe und Geschmack und begründet die Brokkoliwahl mit Vitaminen. Entschieden wird beim Schneiden nach der Sicherheit mit dem Messer.",
-   "schwierig": "Ein Kind hält die Finger flach: Stopp, Kralle zeigen, neu beginnen. Die B-Probe ist noch hart: Proben länger garen oder als Ergebnis gelten lassen und nach dem Probelauf fragen. Kinder sagen „Kochen macht alles gesünder“: auf die Zeile mit 25 Minuten zeigen und an die Vitamine erinnern.",
+   "schwierig": "Ein Kind hält die Finger flach: Stopp, Kralle zeigen, neu beginnen. Die B-Probe ist noch hart: als Ergebnis gelten lassen und B mit A vergleichen: Was haben 5 Minuten schon verändert? Kinder sagen „Kochen macht alles gesünder“: auf die Zeile mit 25 Minuten zeigen und an die Vitamine erinnern.",
    "momente": "Beim Schneiden: Sind die Scheiben gleich dick und die Finger geschützt? Beim Prüfen: Vergleicht das Kind A, B und C oder nur eine Probe? Beim Brokkoli: Begründet es mit dem Versuch?"
   },
   "ziele": [

@@ -1,0 +1,756 @@
+{
+ "thema": "deutsch/erzaehlung-schreiben",
+ "titel": "Vier Bilder, eine Geschichte: Was passiert dazwischen?",
+ "kurz": "Die Kinder ordnen vier Bilder, spielen, was dazwischen geschieht, und schreiben daraus eine eigene Geschichte, in der die Figuren sprechen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu einer Bildfolge planvoll erzählen und eine eigene Geschichte schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "offene und an Vorgaben gebundene Schreibanlässe aufgreifen (z. B. zu Bildern, Erlebnissen, Erdachtem, Gehörtem, etc. schreiben)"
+   }
+  },
+  "grobziel2": "Mit Bildern als Erzählhilfe zusammenhängend erzählen und Figuren sprechen lassen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "visuelle Erzählhilfen nutzen"
+   }
+  },
+  "kinderziel": "Heute erzähle ich auch, was zwischen den Bildern passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vier einzelnen Bildern",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Reihenfolge einer Bildergeschichte",
+     "op": "begründen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit „Zuerst … dann …“ und Zeigen",
+     "erw": "mit „weil“ und einem Hinweis aus den Bildern, zum Beispiel dem Baum oder dem Fenster"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Spielen einer Lücke zwischen zwei Bildern",
+     "mass": "mit mindestens einem gesprochenen Satz",
+     "inhalt": "was geschieht und was eine Figur sagt",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Dann sagt …“",
+     "erw": "mit zwei Figuren, die einander antworten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Schreibblatt",
+     "mass": "der Reihe nach und in ganzen Sätzen",
+     "inhalt": "eine Geschichte zu den vier Bildern",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satz je Bild und dem Wortspeicher",
+     "erw": "mit zwei bis drei Sätzen je Bild und eigenen Satzanfängen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der eigenen Geschichte",
+     "mass": "an mindestens einer Stelle",
+     "inhalt": "was eine Figur sagt oder fühlt",
+     "op": "einfügen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satz aus dem Wortspeicher wie „Er freute sich.“",
+     "erw": "mit wörtlicher Rede und einem passenden Gefühl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören im Paar",
+     "mass": "freundlich und mit dem Finger auf den Bildern",
+     "inhalt": "ob in der Geschichte jedes Bild vorkommt",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Kommt jedes Bild vor?“",
+     "erw": "zusätzlich mit der Frage „Weiß ich, wie sich eine Figur fühlt?“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Bild wird groß",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt nur das dritte Bild, groß ausgedruckt, in die Mitte und wartet.\nFragt: „Wer ist da? Wo sind sie? Wann ist das?“\nFragt: „Was ist wohl vorher passiert?“\nZeigt auf das Fenster: „Und wer schaut da herein?“\nNennt das Ziel: „Zu dieser Geschichte gibt es vier Bilder. Heute erzählt ihr auch, was dazwischen passiert.“",
+    "kinder": "Beschreiben: „Ein Mann und ein Kind schmücken einen Baum.“, „Es ist Abend, es schneit.“\nVermuten: „Vorher haben sie den Baum geholt.“\nEntdecken die Figur mit der roten Mütze am Fenster und raten, wer sie ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild 3 auf A3 vergrößert"
+     }
+    ],
+    "kommentar": "Ein Bild allein lässt Fragen offen. So wollen die Kinder die übrigen Bilder sehen.",
+    "kommentarAp": "Jede Vermutung darf stehen bleiben. Niemand muss von seinem eigenen Fest erzählen."
+   },
+   {
+    "phase": "Bilder ordnen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar einen Umschlag mit den vier zerschnittenen Bildern.\nSagt: „Legt sie so, dass eine Geschichte entsteht. Sagt euch bei jedem Bild: Warum kommt es hier?“\nGeht herum und fragt: „Woran seht ihr das?“\nBittet zwei Paare, ihre Reihe zu zeigen, und klärt gemeinsam: „Wie heißen die Figuren?“",
+    "kinder": "Legen die Bilder in eine Reihe und nennen Gründe: „Erst suchen sie den Baum, weil er noch nicht im Haus ist.“\nVergleichen mit anderen Paaren.\nGeben den Figuren Namen und sagen Ort und Zeit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Bilder zum Legen"
+     }
+    ],
+    "kommentar": "Wer die Reihenfolge begründet, muss Einzelheiten ansehen. Das liefert Stoff für die Sätze.",
+    "kommentarAp": "Die Paare entscheiden gemeinsam über die Namen. So wird die Geschichte zu ihrer eigenen.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet die Bilder und sagt bei jedem, warum es dort liegt.",
+     "Zu zweit",
+     "Fragekarte „Woran seht ihr das?“",
+     "Fertig, wenn alle vier Bilder liegen und die Figuren Namen haben.",
+     "Zweites Paar vergleicht die Reihe",
+     "Vier Bilder"
+    ]
+   },
+   {
+    "phase": "Die Lücken spielen",
+    "min": 14,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt an zwei Bildern: „Zwischen diesem und dem nächsten passiert etwas, das man nicht sieht.“\nGibt jedem Paar eine Lückenkarte: „Legt sie zwischen die beiden Bilder. Spielt, was passiert. Was sagt ihr dabei?“\nRuft nach 6 Minuten drei Paare auf, für jede Lücke eines.\nSchreibt gute Sätze und Wörter der Kinder an die Tafel.",
+    "kinder": "Legen die Karte zwischen die Bilder.\nSpielen zum Beispiel, wie sie den Baum absägen oder ins Haus tragen.\nSprechen: „Der ist genau richtig!“, „Pass auf, er ist schwer!“\nSchauen den anderen Paaren zu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lückenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter für die Tafel"
+     }
+    ],
+    "kommentar": "Die Bilder zeigen Handlungen, aber keine Worte und kaum Gefühle. Beim Spielen entsteht beides von selbst.",
+    "kommentarAp": "Kurzes Spiel am Platz mit leiser Stimme. Wer nicht vorspielen möchte, darf nur zusehen.",
+    "auftrag": [
+     "6 Minuten",
+     "Spielt, was zwischen euren beiden Bildern passiert, und sagt, was die Figuren rufen.",
+     "Zu zweit",
+     "Lückenkarte und Satzanfang an der Tafel",
+     "Fertig, wenn jedes Kind einen Satz gesprochen hat.",
+     "Ein anderes Paar errät die Lücke",
+     "Lückenkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt eine Figur und sagt einen Satz, zum Beispiel „Der Baum ist schwer!“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt beide Figuren mit Frage und Antwort und sagt dazu, wie sie sich fühlen."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Sätze im Vergleich",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Schreibt an: „Sie holten den Baum.“\nSchreibt darunter: Endlich! „Der ist genau richtig“, rief Papa.\nLiest beide vor und fragt: „Was hört ihr im zweiten Satz, das im ersten fehlt?“\nUnterstreicht „Endlich“ und „rief“.\nSagt: „Wir erzählen, als wäre es schon vorbei. Darum steht da „rief“ und nicht „ruft“.“",
+    "kinder": "Antworten: „Jemand spricht.“, „Er freut sich.“, „Es klingt aufgeregt.“\nFinden eigene Beispiele, etwa: „Ist der schwer!“, stöhnte Tim.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vergleichssätze"
+     }
+    ],
+    "kommentar": "Der Vergleich zeigt das Mittel, ohne eine lange Regel zu verlangen. Die Kinder hören den Unterschied.",
+    "kommentarAp": "Eigene Sätze der Kinder werden an der Tafel mit ihrem Namen notiert."
+   },
+   {
+    "phase": "Bewegungspause: Durch den Schnee",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt die Bilder als Mitmachgeschichte: „Wir stapfen durch den Schnee. Wir sägen. Wir ziehen den Schlitten. Wir hängen Kugeln auf.“",
+    "kinder": "Stapfen, sägen, ziehen und hängen am Platz mit.",
+    "medien": [],
+    "kommentar": "Die Bewegungen wiederholen die Reihenfolge der Handlung.",
+    "kommentarAp": "Alle machen am Platz mit. Wer lieber sitzen möchte, macht die Arme."
+   },
+   {
+    "phase": "Unsere Geschichte schreiben",
+    "min": 24,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Legt eure Bilder in der richtigen Reihenfolge zwischen euch. Zu jedem Bild gehört mindestens ein Satz. Irgendwo spricht oder fühlt eine Figur.“\nLiest den Wortspeicher vor.\nLiest mit, hilft beim Anfangen und fragt: „Was war davor?“\nSagt nach 18 Minuten: „Findet jetzt eine Überschrift, die noch nicht verrät, wie es endet.“",
+    "kinder": "Schreiben zu jedem Bild, zum Beispiel: „Papa und Lea gingen in den Wald.“\nFügen ein, was jemand sagt oder fühlt.\nFinden eine Überschrift.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Schreibblatt Basis"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Schreibblatt Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter für die Tafel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder schreiben erst, nachdem sie die Handlung gesehen, gespielt und besprochen haben. So bleibt Kraft für Wörter und Sätze.",
+    "kommentarAp": "Wer länger braucht, darf den Satz zuerst einem Kind sagen und dann schreiben.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibe zu jedem Bild, was passiert, und lass eine Figur sprechen oder fühlen.",
+     "Jedes Kind für sich",
+     "Wortspeicher an der Tafel, bei Basis auch auf dem Blatt",
+     "Fertig, wenn zu jedem Bild ein Satz und eine Überschrift dastehen.",
+     "Nachbarkind liest mit dem Finger auf den Bildern mit",
+     "Schreibblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibblatt Basis: eigene Zeilen für jedes Bild und der Wörterkasten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibblatt Erweitert: freie Zeilen für die ganze Geschichte mit dem Dazwischen, eine Figur spricht, die Überschrift verrät das Ende nicht."
+     }
+    ]
+   },
+   {
+    "phase": "Zuhören und eine Stelle ergänzen",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Textarbeit"
+    ],
+    "tz": [
+     5,
+     4
+    ],
+    "lehrer": "Zeigt die zwei Prüffragen als Karten und macht an einer Geschichte vor: lesen, auf die Bilder zeigen, eine Frage beantworten.\nSagt: „Ein Kind liest, das andere zeigt auf das Bild. Dann tauschen.“\nBittet: „Ergänzt danach genau eine Stelle.“",
+    "kinder": "Lesen vor, das Partnerkind zeigt auf die Bilder.\nSagen: „Bei Bild 3 weiß ich nicht, wie sich Lea fühlt.“\nSchreiben einen Satz dazu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüfkarten"
+     }
+    ],
+    "kommentar": "Das Zeigen auf die Bilder macht Lücken sofort sichtbar. Eine einzige Ergänzung ist für Klasse 2 zu schaffen.",
+    "kommentarAp": "Zuerst wird gesagt, was gefällt. Dann erst kommt eine Frage.",
+    "auftrag": [
+     "11 Minuten",
+     "Lies vor, hör zu und ergänze eine Stelle.",
+     "Zu zweit",
+     "Prüfkarten",
+     "Fertig, wenn beide gelesen und eine Stelle ergänzt haben.",
+     "Prüfkarte abhaken mit dem Finger",
+     "Prüfkarten"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2,
+     5
+    ],
+    "lehrer": "Lässt zwei Kinder ihre Geschichte vorlesen.\nFragt: „Was habt ihr gehört, was man auf den Bildern nicht sieht?“\nFragt: „Gibt es bei Bild 2 und 3 in beiden Geschichten dasselbe dazwischen?“\nDaumenprobe: „Ich habe erzählt, was zwischen den Bildern passiert.“",
+    "kinder": "Nennen Stellen: „Papa hat etwas gerufen.“, „Sie haben den Baum reingetragen.“\nMerken: Jede Geschichte darf anders dazwischen erzählen.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild 3 auf A3"
+     }
+    ],
+    "kommentar": "Die Frage nach dem, was man nicht sieht, führt zurück zum Stundenziel.",
+    "kommentarAp": "Alle Geschichten sind richtig, wenn sie zu den Bildern passen."
+   }
+  ],
+  "material": "Je Paar 1 Umschlag mit den 4 zerschnittenen Bildern (12 Umschläge) und 1 Lückenkarte\nBild 3 auf A3 vergrößert (einmal)\nSchreibblatt Basis oder Erweitert je Kind, 24 Blätter und 4 Ersatz, Bleistifte. Die Bilder bleiben beim Paar liegen.",
+  "notizen": "Plan B\n– Zeit knapp: nur Lücke 1 und 3 spielen, Prüfen mit nur der ersten Frage.\n– Spiel zu laut: Die Paare flüstern sich die Sätze zu.\nErwartete Ergebnisse\n– Reihenfolge: Baum holen, heimziehen, schmücken, Geschenke unter dem Baum.\n– Lücken: Baum absägen und aufladen, Baum ins Haus tragen und aufstellen, Kind geht schlafen und Geschenke kommen.\nOrganisation\n– Nicht alle Kinder feiern Weihnachten. Die Figuren sind erfunden, niemand erzählt vom eigenen Fest.\n– Als Ausweichbildfolge geht im Baustein „Bildergeschichte“ die Folge „Der große Stein“.",
+  "lernvoraussetzungen": "Die Kinder schreiben einfache Sätze mit Satzanfang und Punkt. Sie können zu einem Bild erzählen und zu zweit ein kurzes Spiel ausdenken.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einfache Sätze aufschreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Bildeinzelheiten benennen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit zuhören und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Bildergeschichte ist fertig, wenn zu jedem Bild ein Satz steht, der nur das Sichtbare nennt."
+    },
+    {
+     "t": "Was auf keinem Bild zu sehen ist, darf man nicht erzählen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Schreibblätter mit unterschiedlich viel Platz und Wortspeicher",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze vor dem Schreiben mündlich sagen lassen, für Kinder mit Schreibhemmung oder wenig Deutsch",
+     "art": "diff"
+    },
+    {
+     "t": "Vergangenheitsformen wie ging, rief, trug an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Bilder vorher zerschneiden und in Umschläge stecken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Bilder zum Legen“ 12-mal kopieren, Bilder zerschneiden und je Paar in einen Umschlag stecken",
+    "tage": 2
+   },
+   {
+    "t": "Bild 3 auf A3 vergrößern, Schreibblätter kopieren, Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, ob die Bildfolge vom Tannenbaum zur Klasse passt, sonst eine Ausweichfolge wählen",
+    "tage": 7
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lückenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "zwischen Bild 1 und 2",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "zwischen Bild 2 und 3",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "zwischen Bild 3 und 4",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wörter für die Tafel",
+    "art": "text",
+    "text": "Wörter für unsere Geschichte\n\nging      suchte      sägte      zog\ntrug      schmückte      hängte      sprang\nrief      sagte      fragte      freute sich\n\nEndlich!   Plötzlich!   Zuerst   Dann   Danach   Zum Schluss"
+   },
+   {
+    "id": "k3",
+    "name": "Vergleichssätze",
+    "art": "text",
+    "text": "Sie holten den Baum.\n\nEndlich! „Der ist genau richtig“, rief Papa."
+   },
+   {
+    "id": "k4",
+    "name": "Prüfkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Kommt jedes Bild vor?",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Weiß ich, wie jemand sich fühlt?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was denkt der Mann am Fenster?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Schreiben"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Zeigt Bild 3 und sagt: „Jemand schaut herein. Was denkt er? Schreibt einen Satz in eine Denkblase.“",
+   "kinder": "Überlegen zu zweit und schreiben, zum Beispiel: „Hoffentlich sehen sie mich nicht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar ein Zettel mit aufgemalter Denkblase"
+    }
+   ],
+   "kommentar": "Die Kinder versetzen sich in eine Figur, die nicht handelt, und erfinden ihre Gedanken. Das lohnt sich bei schnellen Schreibern. Das Stundenziel ist auch ohne sie erreicht.",
+   "kommentarAp": "Wer nicht schreiben mag, flüstert den Gedanken dem Partnerkind zu."
+  },
+  "dida": {
+   "exemplar": "Die vier Bilder stehen für jede Bildfolge, aus der eine Geschichte werden soll. Gelernt wird der Schritt vom Aufzählen dessen, was man sieht, zum Erzählen, wie es dazu kam und wie sich jemand fühlt. Dieser Schritt trägt auch bei eigenen Erlebnissen.",
+   "gegenwart": "Kinder sehen täglich Bildfolgen in Comics, Bilderbüchern und Anleitungen und füllen die Lücken dabei unbemerkt. Beim Nacherzählen eines Ausflugs springen sie oft, ohne es zu merken.",
+   "zukunft": "Später planen die Kinder Geschichten ohne Bilder und bauen Höhepunkt und Schluss. Wörtliche Rede und Gefühle, die sie hier zum ersten Mal gezielt einsetzen, werden dann weiter ausgebaut.",
+   "struktur": "Die Bilder halten vier Zeitpunkte fest, die Geschichte verbindet sie. Zwischen zwei Bildern liegen Handlungen, Worte und Gefühle, die erzählt werden können. Reihenfolge und Zusammenhang hängen davon ab, dass jedes Ereignis das nächste erklärt.",
+   "zugang": "Ein einzelnes Bild mit einer unerwarteten Figur am Fenster weckt die Frage nach dem Davor und Danach. Das Ordnen mit den Händen und das Spielen der Lücke geben jedem Kind Stoff, bevor es schreiben muss.",
+   "reduktion": "Ausgewählt sind Reihenfolge, Lücke, Rede und Gefühl. Die Vergangenheitsform wird an fertigen Wörtern gebraucht und nicht als Zeitform geübt. Ein Spannungsbogen wird nicht verlangt. Dass man Gefühle erzählt, ist eine Vereinfachung dafür, die Figuren erlebbar zu machen.",
+   "methodik": "Erst sehen, dann ordnen, dann spielen, dann vergleichen, dann schreiben. Das Spielen vor dem Schreiben verschiebt die schwere Aufgabe, etwas Neues zu erfinden, ins Mündliche. Das Ergänzen am Ende ist eng gefasst, damit Überarbeiten in Klasse 2 gelingt.",
+   "diff": "Alle ordnen, spielen und schreiben. Basis hat für jedes Bild eigene Zeilen und einen Wörterkasten. Erweitert hat freie Zeilen, erzählt auch das Dazwischen, lässt eine Figur sprechen und wählt eine Überschrift, die das Ende offen lässt. Entschieden wird beim Ordnen, wer noch mündlich sichert, was er schreiben will.",
+   "schwierig": "Kinder zählen nur auf, was sie sehen: fragen „Und was sagt er dabei?“ und das Gespielte aufgreifen. Sie erzählen Präsens: den Satz freundlich in der Vergangenheit wiederholen. Ein Kind findet keinen Anfang: erst mündlich erzählen lassen und den ersten Satz gemeinsam notieren."
+  },
+  "sachanalyse": "Die Bildergeschichte als Erzählform\n– Die Bildergeschichte gilt im Vergleich zu anderen Erzählformen als die für Kinder am schwersten zu bewältigende [[dehn15 20]]\n– Ein Grund ist, dass sie zugleich erfunden und wie tatsächlich erscheint, weil die Kinder sich auf die Bilder beziehen müssen [[dehn15 20]]\n– Forschende beschreiben Stufen vom einzelnen Aufzählen über die Reihenfolge und den Bruch bis zum Erzählen, das Zuhörende einbezieht [[dehn15 16]]\nErzählen und Schreiben anleiten\n– Zum Erschließen gehört, den Personen und Tieren Namen zu geben [[zbt 4]]\n– Die Fragen, was jetzt im Bild, davor und danach passiert, führen durch die Handlung [[zbt 9]]\n– Gefragt wird, was die Figuren sagen und wie sie sich fühlen [[zbt 14]]\n– Am Ende wird gefragt, was die Figuren denken und fühlen [[zbt 17]]\n– Eine passende Überschrift soll neugierig machen [[zbt 18]]\n– Das Präteritum wird vor allem in Märchen, Geschichten und Erzählungen verwendet [[gsg 43]]\n– Bilder können zu den Schreibanlässen gehören, die Kinder aufgreifen [[lpdth26 21]]\n– Kinder überprüfen Texte mit Rückmeldungen nach Aufbau, Inhalt und Formulierungen [[kmkdp22 15]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit vier einzelnen Bildern nachvollziehbar die Reihenfolge einer Bildergeschichte begründen.",
+   "Die Schülerinnen und Schüler können beim Spielen einer Lücke zwischen zwei Bildern mit mindestens einem gesprochenen Satz was geschieht und was eine Figur sagt darstellen.",
+   "Die Schülerinnen und Schüler können auf dem Schreibblatt der Reihe nach und in ganzen Sätzen eine Geschichte zu den vier Bildern schreiben.",
+   "Die Schülerinnen und Schüler können in der eigenen Geschichte an mindestens einer Stelle was eine Figur sagt oder fühlt einfügen.",
+   "Die Schülerinnen und Schüler können beim Zuhören im Paar freundlich und mit dem Finger auf den Bildern ob in der Geschichte jedes Bild vorkommt prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bilder zum Legen",
+   "s": {
+    "titel": "Ein Baum für uns: Bilder zum Legen",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schneide die Bilder aus. Lege sie in die richtige Reihenfolge.",
+     "sym": [
+      "schneiden"
+     ],
+     "loesung": "Holen, heimziehen, schmücken, Geschenke",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "anw": "",
+     "modus": "ordnen",
+     "anzahl": 4,
+     "sp": 2,
+     "zl": 0,
+     "ueber": false,
+     "bilder": [
+      {
+       "src": "bilder/deutsch/bildergeschichten/tannenbaum-1.webp",
+       "ratio": 0.93
+      },
+      {
+       "src": "bilder/deutsch/bildergeschichten/tannenbaum-2.webp",
+       "ratio": 0.93
+      },
+      {
+       "src": "bilder/deutsch/bildergeschichten/tannenbaum-3.webp",
+       "ratio": 0.93
+      },
+      {
+       "src": "bilder/deutsch/bildergeschichten/tannenbaum-4.webp",
+       "ratio": 0.93
+      }
+     ],
+     "wortspeicher": "",
+     "typ": "bildergeschichte",
+     "vorlage": "tannenbaum",
+     "_vl": "tannenbaum",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Abbildungen: Christian Junklewitz, Zebrafanclub (Klett 2025)",
+     "align": "links",
+     "gr": "klein",
+     "zeilenNr": false
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Schreibblatt Basis",
+   "s": {
+    "titel": "Meine Geschichte: Basis",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Lege die Bilder vor dich. Finde zuletzt eine Überschrift.",
+     "loesung": "z. B. Ein Baum für uns",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Wörter",
+     "text": "Schlitten, Baum, Kugeln, Geschenke, ging, zog, trug, freute sich, rief",
+     "stil": "rahmen"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bild 1: Schreibe einen Satz oder mehr.",
+     "loesung": "z. B. Papa und Lea gingen in den Wald.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bild 2:",
+     "loesung": "z. B. Sie zogen den Baum heim.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bild 3:",
+     "loesung": "z. B. Sie schmückten den Baum.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bild 4:",
+     "loesung": "z. B. „Geschenke!“, rief Lea.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "selbst",
+     "text": "So gut habe ich erzählt:",
+     "art": "smileys"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Schreibblatt Erweitert",
+   "s": {
+    "titel": "Meine Geschichte: Erweitert",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Finde zuletzt eine Überschrift. Sie darf das Ende nicht verraten.",
+     "loesung": "z. B. Wer war am Fenster?",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe deine Geschichte zu den vier Bildern. Erzähle auch, was dazwischen passiert. Lass eine Figur sprechen.",
+     "loesung": "Eigene Geschichte mit wörtlicher Rede",
+     "niveau": 3,
+     "z": 8,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

@@ -191,7 +191,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Stellt jeder Gruppe Würfelzucker, einen blauen Papierstreifen und die vier Becherkarten hin.\nSagt: „Schätzt zuerst: Wie viele Würfel stecken im Fruchtjoghurt? Legt so viele neben die Karte. Dann dreht die Karte um, lest die Zahl und baut den Turm.“\nErklärt am ersten Turm: „2 Würfel wohnen von selbst in der Milch. Die stehen unten auf dem blauen Streifen. Alles darüber hat jemand dazugegeben, meistens Zucker, manchmal mit Obst.“\nStellt nach den Türmen die neue Frage: „Du mischst halb Fruchtjoghurt und halb Naturjoghurt in einen Becher. Wie hoch wird der Turm?“\nLässt die Gruppen kurz an den Nachbartischen schauen.",
+    "lehrer": "Stellt jeder Gruppe Würfelzucker, einen blauen Papierstreifen und die vier Becherkarten hin.\nSagt: „Schätzt zuerst: Wie viele Würfel stecken im Fruchtjoghurt? Legt so viele neben die Karte. Dann dreht die Karte um, lest die Zahl und baut den Turm.“\nErklärt am ersten Turm: „Ungefähr 2 Würfel Zucker bringt die Milch selbst mit. Die stehen unten auf dem blauen Streifen. Alles darüber hat jemand dazugegeben, als Zucker oder mit Obst.“\nStellt nach den Türmen die neue Frage: „Du mischst halb Fruchtjoghurt und halb Naturjoghurt in einen Becher. Wie hoch wird der Turm?“\nLässt die Gruppen kurz an den Nachbartischen schauen.",
     "kinder": "Schätzen, legen die geschätzten Würfel hin, drehen die Karte um und vergleichen mit der Zahl auf der Rückseite.\nBauen vier Türme: 2, 6, 5 und 7 Würfel. Stellen die unteren 2 Würfel auf den blauen Streifen.\nStaunen zum Beispiel: „Der Kakao ist am höchsten.“\nHalbieren für halb und halb: 3 Würfel vom Fruchtturm, 1 vom Naturturm, zusammen 4.\nSchauen an einem anderen Tisch und vergleichen.",
     "medien": [
      {
@@ -269,7 +269,7 @@
      3,
      5
     ],
-    "lehrer": "Stellt je Gruppe Naturjoghurt, weiches Obst, einen kleinen Becher Fruchtjoghurt, ein Schälchen Zucker und Löffel hin. Sagt: „Schneidet das Obst klein, mischt es in euren Becher und kostet. Erst danach darf wer will ein bisschen süßen.“\nZeigt die Chefkochprobe: mit dem Rührlöffel auf den eigenen Probierlöffel geben.\nNach dem ersten Kosten: „Jetzt halb und halb: 1 Löffel aus deinem Becher, 1 Löffel Fruchtjoghurt. Was schmeckst du?“\nVerteilt das Blatt. Lässt danach gemeinsam abräumen und die Tische abwischen.",
+    "lehrer": "Stellt je Gruppe Naturjoghurt, weiches Obst, einen kleinen Becher Fruchtjoghurt, ein Schälchen Zucker und Löffel hin. Sagt: „Schneidet das Obst klein, mischt es in euren Becher und kostet. Erst danach darf wer will ein bisschen süßen.“\nZeigt die Chefkochprobe: mit dem Rührlöffel etwas auf den Probierlöffel geben, der Rührlöffel kommt nie in den Mund. In die gemeinsamen Becher und Schälchen kommen nur die Gruppenlöffel.\nNach dem ersten Kosten: „Jetzt halb und halb: Gib zu einem Löffel Fruchtjoghurt einen Löffel aus deinem Becher. Was schmeckst du?“\nVerteilt das Blatt. Lässt danach gemeinsam abräumen und die Tische abwischen.",
     "kinder": "Schneiden Banane mit dem Tafelmesser im Krallengriff, die Birnenstücke sind vorbereitet.\nMischen 3 Löffel Naturjoghurt mit Obst im eigenen Becher und kosten.\nEntscheiden selbst, ob sie eine Messerspitze Zucker brauchen, und kosten noch einmal.\nMischen halb und halb und vergleichen: „Mir schmeckt meiner“, „Der gekaufte ist süßer.“\nMalen und schreiben ihr Becherrezept, räumen ab und wischen den Tisch.",
     "medien": [
      {
@@ -300,11 +300,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Malt die Zutaten in den Becher und malt die Würfel in die Tabelle. Den Namen schreibt das Kind mit Hilfe."
+      "t": "Malt ihren Becher und die Würfel in die Tabelle. Den Namen schreiben sie mit Hilfe, Aufgabe 4 erzählen sie dem Nachbarkind."
      },
      {
       "n": "Erweitert",
-      "t": "Schreibt zum Rezept zwei Sätze mit „Ich nehme … weil …“."
+      "t": "Schreibt bei Aufgabe 4 zwei Sätze mit „Ich nehme … weil …“."
      }
     ]
    },
@@ -373,7 +373,7 @@
     "kommentar": "Die Wahl vom Anfang wird mit neuem Wissen wiederholt. Auch beim alten Becher zu bleiben ist erlaubt, wenn das Kind weiß, was darin ist."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 30 Würfelzucker in einer Schale, 1 blauer Papierstreifen, 1 bis 2 Verpackungen, 8 Klebepunkte, 500 g Naturjoghurt, 1 Becher Fruchtjoghurt, 2 Bananen, 2 Birnen, 1 Schälchen Zucker, 1 Rührlöffel\nJe Kind: 1 Becher, 2 Löffel, 1 Brettchen, 1 Tafelmesser, Buntstifte\nLehrkraft: 2 Becher für den Einstieg, 24 Steine, Wortstreifen, Lappen, Müllbeutel",
+  "material": "Je Gruppe (6 Gruppen): 30 Würfelzucker in einer Schale, 1 blauer Papierstreifen, 1 bis 2 Verpackungen, 8 Klebepunkte, 500 g Naturjoghurt, 1 Becher Fruchtjoghurt, 2 Bananen, 2 Birnen, 1 Schälchen Zucker mit eigenem Löffel, 2 Gruppenlöffel (für Naturjoghurt und Fruchtjoghurt)\nJe Kind: 1 Becher, 2 Löffel (Rührlöffel und Probierlöffel), 1 Brettchen, 1 Tafelmesser, Buntstifte\nLehrkraft: 2 Becher für den Einstieg, 24 Steine, Wortstreifen, Lappen, Müllbeutel",
   "notizen": "Plan B\n– Keine Lebensmittel möglich: Türme und Sortieren wie geplant, statt Mischen ein Becherrezept malen und zu Hause probieren.\n– Zeit knapp: Halb-halb nur als Turm, ohne zweites Kosten.\nErwartete Ergebnisse\n– Türme 2, 6, 5, 7 Würfel; halb und halb 4; Ersparnis 5 mal 2 = 10 Würfel.\n– Milch: Milch, Naturjoghurt, Käse, Kräuterquark. Süße Milch: Kakao, Milchreis, Pudding. Süßigkeit: Eis, Milchsnack, Schokowaffel, Milchschokolade.\nSicherheit und Hygiene\n– Kinder mit Allergie oder Unverträglichkeit haben eigenes Geschirr und den geklärten Ersatz; im Zweifel kosten sie nicht.\n– Keine frische Kiwi, Ananas oder Papaya. Nur Tafelmesser.\n– Turmzucker wird nicht gegessen. Joghurtreste nicht aufheben.",
   "sachanalyse": "Zucker im Becher\n– Süße Milchprodukte wie Fruchtjoghurt, Pudding, Obstquark und Milchmischgetränke enthalten 9 bis 18 % Zucker [[mfj 29]]\n– Pro Becher oder Glas ergibt das etwa 5 bis 7 Zuckerwürfel [[mfj 29]]\n– In 100 ml Milch stecken von Natur aus rund 4,8 g Milchzucker [[mfj 29]]\n– Auf der Verpackung stehen verschiedene Zuckerarten, etwa Milchzucker, Traubenzucker, Fruchtzucker und Kristallzucker [[mfj 29]]\n– Fertige Fruchtjoghurts enthalten in der Regel wenig Frucht, dafür viel Zucker und Aromen [[mfj 20]]\n– Zucker sparen kann man, indem man fertigen Fruchtjoghurt mit Naturjoghurt mischt oder Milchspeisen mit viel Frucht und wenig Zucker selbst macht [[mfj 28]]\n– Beim Zuckern lotet jedes Kind seine eigene Süßschwelle aus: erst probieren, dann höchstens sparsam süßen [[mfj 29]]\nLocken und einordnen\n– Ein blasser Naturjoghurt neben einem bunten Kinderprodukt zeigt schnell, was das Kinderprodukt anziehend macht [[mfj 32]]\n– Kindermilchsnacks wirken wie Milchmahlzeiten; für 200 ml Milch müsste man je nach Produkt etwa 20 Stück essen [[mfj 29]]\n– Kakao, Milchmischgetränke, Milchreis und Pudding liefern viel Milch, aber auch Zucker: nur eine süße Milchportion am Tag [[mfj 19]]\n– Speiseeis, Schokowaffeln, Milchsnacks und Milchschokolade zählen als Süßigkeiten [[mfj 19]]\nVorsorge\n– Allergien und Unverträglichkeiten werden vorher geklärt, etwa mit einem Elternbrief [[mfj 5]]\n– Vor der Arbeit Hände waschen, sauber arbeiten und Milchprodukte kühlen [[mfj 35]]",
   "lernvoraussetzungen": "Die Kinder kennen Joghurt und Pudding und zählen sicher bis 20. Halbieren kleiner gerader Zahlen ist mit Material möglich. Sie können kurze Sätze lesen und schreiben.",
@@ -644,8 +644,17 @@
    {
     "id": "k6",
     "name": "Rezept für den Gruppentisch",
-    "art": "text",
-    "text": "Mein Obstjoghurt\n1. Hände waschen.\n2. 3 Löffel Naturjoghurt in meinen Becher.\n3. Obst klein schneiden und dazugeben.\n4. Umrühren. Mit der Chefkochprobe kosten.\n5. Wenn nötig: 1 Messerspitze Zucker. Wieder kosten.\n6. Halb und halb: 1 Löffel von meinem, 1 Löffel Fruchtjoghurt."
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mein Obstjoghurt\n1. Hände waschen.\n2. 3 Löffel Naturjoghurt in meinen Becher.\n3. Obst schneiden und dazugeben.\n4. Umrühren und kosten.\n5. Wenn nötig: 1 Messerspitze Zucker. Wieder kosten.\n6. Halb und halb: 1 Löffel von meinem und 1 Löffel Fruchtjoghurt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
   ],
   "reserve": {
@@ -679,7 +688,7 @@
    "exemplar": "Der Kinderjoghurt steht für viele Lebensmittel, die bunt und nach Gesundheit aussehen und doch viel Zucker enthalten, etwa Getränke oder Frühstücksflocken. Die Kinder lernen, dass Aussehen und Inhalt zwei Fragen sind.",
    "zugang": "Die Wahl zwischen zwei Bechern macht die Sache persönlich. Was unsichtbar ist, wird mit Würfelzucker zum Turm, den man anfassen, zählen und vergleichen kann. Das Kosten am Ende prüft die Vermutung, dass ohne viel Zucker nichts schmeckt.",
    "bildung": "Bildungsinhalt ist, dass man bei Essen mitentscheiden kann, wenn man weiß, was darin steckt und was nur locken soll. Die Kinder erleben ihren eigenen Geschmack als veränderbar und ihr Urteil als etwas, das zählt, ohne dass ein Lebensmittel verboten wird.",
-   "reduktion": "Betrachtet wird nur der Zucker. Fett, Eiweiß und Kalzium bleiben weg, damit eine Vergleichsgröße klar ist. Die Würfelzahlen sind gerundete Beispielwerte für die gezeigten Becher. Dass auch Obst eigene Süße mitbringt, wird gesagt, aber nicht in Würfel umgerechnet, weil das für Klasse 2 zu viel wäre.",
+   "reduktion": "Betrachtet wird nur der Zucker. Fett, Eiweiß und Kalzium bleiben weg, damit eine Vergleichsgröße klar ist. Die Würfelzahlen sind gerundete Beispielwerte für die gezeigten Becher, auch die 2 Würfel aus der Milch selbst, die bei größeren Portionen etwas mehr wären. Dass auch Obst eigene Süße mitbringt, wird gesagt, aber nicht in Würfel umgerechnet, weil das für Klasse 2 zu viel wäre.",
    "lernaufgabe": "„Mische deinen eigenen Becher so, dass er dir schmeckt und du weißt, wie viel Zucker du dazugegeben hast.“ Die Aufgabe verlangt eine eigene Entscheidung, ein Probieren und ein Festhalten. Die Türme davor liefern den Maßstab, mit dem die Kinder ihre Mischung mit dem gekauften Becher vergleichen.",
    "methodik": "Zuerst die Verpackung, dann der Inhalt: Die Kinder durchschauen die Locke, bevor sie die Zahlen sehen. Gebaut wird in Gruppen, gemischt jedes Kind für sich, weil Geschmack eine eigene Sache ist. Ein Arbeitsblatt kommt erst nach dem Kosten, damit es eine Erfahrung festhält und nicht ersetzt. Ein Vortrag über gesunde Ernährung würde Kinder mit anderem Essen zu Hause beschämen.",
    "diff": "Alle schätzen, bauen, mischen und sortieren. Basis: Türme nach Zahlen abzählen und ordnen, Zutaten in den Becher malen, Name mit Hilfe. Erweitert: die Sparfrage für fünf Schultage auf dem Streifen und zwei Sätze mit „weil“. Die Lehrkraft gibt die Sparfrage an Gruppen, deren vier Türme stehen, bevor die Hälfte der Zeit um ist.",
@@ -700,7 +709,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Male in den Becher, was du hineingegeben hast.",
+     "anw": "Male deinen Becher. Male hinein, was du genommen hast.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -756,8 +765,8 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Zucker dazu? Schreibe und sage warum.",
-     "loesung": "Nein, Obst.",
+     "anw": "Zucker dazu? Schreibe oder erzähle, warum.",
+     "loesung": "Zum Beispiel: Nein, das Obst ist süß.",
      "niveau": 0,
      "z": 2,
      "lin": "2"

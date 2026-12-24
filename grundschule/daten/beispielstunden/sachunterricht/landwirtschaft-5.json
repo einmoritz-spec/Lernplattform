@@ -327,7 +327,7 @@
   ],
   "material": "Je Gruppe (6): 12 Problemkarten, 9 Waagekarten\nJe Kind: Vergleichstafel, Blatt Feldanteil, grüner Buntstift\nLehrkraft: 2 Packungen desselben Lebensmittels (eine mit Bio-Zeichen), 1 Seil (etwa 5 m), 6 Kreislaufkarten, Tafelbild",
   "notizen": "Plan B\n– Zeit knapp: je Gruppe nur zwei Probleme, der Rest wird vorgestellt.\n– Kein Seil: Kreislauf als Kreis am Boden.\nErwartete Ergebnisse\n– Hof Birke: weniger Dünger-Überschuss und chemische Mittel, mehr Arbeit, oft weniger Ernte.\n– Hunderterfeld: 19 Kästchen bis 30.\n– Sack-Beispiel: je Sack 1 Wolke bei beiden.\nOrganisation und Sensibilität\n– Die Höfe sind erfunden; herkömmliche Höfe nicht als schlecht darstellen.\n– Kinder aus Höfen dürfen berichten, müssen aber nichts.\n– Keine Frage, wer zu Hause Bio kauft.",
-  "sachanalyse": "Wie der Ökolandbau arbeitet\n– Er wirtschaftet in Kreisläufen: Pflanzen vom Hof sind oft Futter, der Mist kommt als Dünger auf die Felder [[laf 88]]\n– Er verzichtet auf synthetisch hergestellten Mineraldünger, chemisch-synthetische Pflanzenschutzmittel und Gentechnik [[laf 88]]\n– Er setzt auf Vorbeugung: meist widerstandsfähiges Saatgut, hilfreiche Nachbarpflanzen und Nützlinge wie Marienkäfer [[laf 90]]\n– Zur Regulierung von Beikraut werden auch mechanische Geräte eingesetzt [[laf 90]]\n– Er ist oft viel aufwendiger, Bio-Lebensmittel können etwas teurer sein [[laf 90]]\nBoden und Umwelt\n– Hülsenfrüchte wie Erbsen und Bohnen binden Stickstoff aus der Luft und machen den Boden fruchtbarer [[laf 91]]\n– Auf ökologisch bewirtschafteten Flächen wurde im Durchschnitt eine höhere Artenvielfalt festgestellt [[laf 91]]\n– Stickstoffdünger ermöglicht hohe Erträge; wird mehr gedüngt, als die Pflanzen aufnehmen, entsteht ein Überschuss, der Gewässern und Arten schaden kann [[ubastick]]\nAbwägen\n– Je Hektar schneidet der Ökolandbau beim Klima besser ab, bezogen auf den Ertrag sind die Leistungen wegen des niedrigeren Ertrags vermutlich vergleichbar [[thoeko]]\n– 2025 wurden 11,4 % der landwirtschaftlich genutzten Fläche ökologisch bewirtschaftet, Ziel für 2030 sind 30 % [[ubaoeko]]",
+  "sachanalyse": "Wie der Ökolandbau arbeitet\n– Er wirtschaftet in Kreisläufen: Pflanzen vom Hof sind oft Futter, der Mist kommt als Dünger auf die Felder [[laf 88]]\n– Er verzichtet auf synthetisch hergestellten Mineraldünger, chemisch-synthetische Pflanzenschutzmittel und Gentechnik [[laf 88]]\n– Er setzt auf Vorbeugung: meist widerstandsfähiges Saatgut, hilfreiche Nachbarpflanzen und Nützlinge wie Marienkäfer [[laf 90]]\n– Zur Regulierung von Beikraut werden auch mechanische Geräte eingesetzt [[laf 90]]\n– Er ist oft viel aufwendiger, Bio-Lebensmittel können etwas teurer sein [[laf 90]]\n– Auf einem Bio-Hof haben die Tiere viel Licht, Luft und Platz und Auslauf ins Freie [[laf 89]]\nBoden und Umwelt\n– Hülsenfrüchte wie Erbsen und Bohnen binden Stickstoff aus der Luft und machen den Boden fruchtbarer [[laf 91]]\n– Auf ökologisch bewirtschafteten Flächen wurde im Durchschnitt eine höhere Artenvielfalt festgestellt [[laf 91]]\n– Stickstoffdünger ermöglicht hohe Erträge; wird mehr gedüngt, als die Pflanzen aufnehmen, entsteht ein Überschuss, der Gewässern und Arten schaden kann [[ubastick]]\n– Eine Auswertung vieler Studien fand im Ökolandbau im Mittel 28 % geringere Stickstoffausträge [[thoeko]]\nAbwägen\n– Je Hektar schneidet der Ökolandbau beim Klima besser ab, bezogen auf den Ertrag sind die Leistungen wegen des niedrigeren Ertrags vermutlich vergleichbar [[thoeko]]\n– 2025 wurden 11,4 % der landwirtschaftlich genutzten Fläche ökologisch bewirtschaftet, Ziel für 2030 sind 30 % [[ubaoeko]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Getreide und Tiere auf Höfen erzeugt werden und dass Pflanzen Nährstoffe brauchen. Sie können kurze Texte lesen, in Gruppen mit Rollen arbeiten und Anteile von 100 darstellen.",
   "lv": {
    "vw": [
@@ -566,7 +566,7 @@
     "id": "k4",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Zwei Höfe, vier Probleme\n\nProblem        Hof Ahorn                  Hof Birke\nBoden            Fabrikdünger           Mist, Erbsen, Klee\nBeikraut        Spritze                        Hacke\nLäuse              Spritze                        Marienkäfer, Sorten\nFutter            zugekauft                  vom eigenen Hof\n\nHof Birke arbeitet wie ein Bio-Hof:\nKreislauf und Vorbeugen.\nBio: etwa 11 von 100 (2025), Ziel 30 (2030)"
+    "text": "Zwei Höfe, vier Probleme\n\nBoden: Ahorn Fabrikdünger | Birke Mist, Erbsen, Klee\nBeikraut: Ahorn Spritze | Birke Hacke\nLäuse: Ahorn Spritze | Birke Marienkäfer, Sorten\nFutter: Ahorn zugekauft | Birke vom eigenen Hof\n\nHof Birke arbeitet wie ein Bio-Hof:\nKreislauf und Vorbeugen.\nBio: etwa 11 von 100 (2025), Ziel 30 (2030)"
    }
   ],
   "reserve": {
@@ -698,7 +698,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Welche Probleme lösen beide Höfe gut? Wo zahlt ein Hof dafür einen Preis? Schreibe einen Satz mit „dafür“.",
+     "anw": "Was ist bei einem Hof gut? Welchen Preis hat das? Schreibe einen Satz mit „dafür“.",
      "loesung": "Zum Beispiel: Hof Birke schont Wasser und Käfer, dafür hat er mehr Arbeit und oft weniger Ernte.",
      "niveau": 2,
      "z": 3,

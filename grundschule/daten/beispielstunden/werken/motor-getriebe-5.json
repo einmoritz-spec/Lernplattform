@@ -1,0 +1,659 @@
+{
+ "thema": "werken/motor-getriebe",
+ "titel": "Pustet oder saugt er? Wir bauen einen Ventilator mit Schutz",
+ "kurz": "Die Kinder untersuchen am Motor, wie getauschte Kabel die Richtung ändern, und bauen einen standfesten Ventilator mit Fingerschutz.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Ventilator mit direktem Antrieb bauen, die Drehrichtung richtig einstellen und drehende Teile schützen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-14",
+    "t": "ein funktionstüchtiges Modell einer einfachen Arbeitsmaschine mit direktem Antrieb arbeitsteilig bauen, auch unter Verwendung eines Motors."
+   }
+  },
+  "kinderziel": "Heute baue ich einen Ventilator, der mich anpustet und an dem sich niemand die Finger klemmt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Versuch mit Motor, Batterie und Papierstreifen",
+     "mass": "sorgfältig und mit Notiz in der Tabelle",
+     "inhalt": "die Wirkung getauschter Anschlüsse auf Drehrichtung und Wind",
+     "op": "untersuchen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "durch Beschreiben, ob der Streifen weg- oder heranfliegt",
+     "erw": "mit einer Vermutung vor dem Versuch und einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die drehenden Flügel",
+     "mass": "so, dass der Fingerstab nicht hineinkommt und der Wind durchgeht,",
+     "inhalt": "einen Schutz",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bild auf der Bildfolge und vorbereiteten Streifen",
+     "erw": "mit eigener Skizze, Maßen und Begründung der Lückenbreite"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Dreiergruppe mit festen Rollen",
+     "mass": "stabil und mit fest sitzendem Flügelrad",
+     "inhalt": "ein Ventilator-Modell mit direktem Antrieb",
+     "op": "bauen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "nach der Bildfolge und mit Ausprobieren der Drehrichtung",
+     "erw": "mit zwei verglichenen Flügelbiegungen und begründeter Wahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Prüfkarte",
+     "mass": "nach vereinbarten Kriterien und mit einer begründeten Änderung",
+     "inhalt": "das eigene Modell",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen der fünf Prüfpunkte und Zeigen am Modell",
+     "erw": "mit der Begründung, warum der Propeller direkt auf der Welle mit dem Motor mitdreht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der verkehrte Ventilator",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt den fertigen Vorführventilator mit Schutz auf den Tisch, ein Papierstreifen hängt 10 cm davor an einem Stab.\nSchaltet wortlos ein. Der Streifen wird zum Ventilator gezogen statt weggeblasen.\nFragt: „Ich wollte Wind ins Gesicht. Was ist passiert?“ Sammelt Vermutungen an der Tafel.\nNennt den Auftrag: „Jede Gruppe baut einen Ventilator, der nach vorn bläst, fest steht und keine Finger erwischt.“",
+    "kinder": "Beschreiben: „Der Streifen fliegt nach hinten“, „Er saugt“.\nVermuten: „Der Motor dreht falsch herum“, „Die Flügel sind verkehrt“, „Die Batterie ist leer“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vorführventilator mit Schutz, Flachbatterie, Papierstreifen an einem Stab"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Fehler am fertigen Gerät schafft ein echtes Problem und zeigt das Ziel am Modell, bevor gebaut wird."
+   },
+   {
+    "phase": "Versuch: Kabel tauschen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt die Regeln: „Nur Batterie, nie Steckdose. Die beiden Klemmen berühren sich nie. Erst wenn das Flügelrad fest sitzt, wird Strom angetippt.“\nTeilt Motor, Batterie und Flügelrad aus. Zeigt: Flügel alle gleich schräg biegen, Korken fest auf die Welle schieben.\nGeht herum: „Wohin dreht die Scheibe beim Auslaufen? Was macht der Streifen?“ Fragt vor dem Tauschen: „Was vermutet ihr?“\nSammelt am Ende zwei Gruppenergebnisse: „Was ändert sich beim Tauschen?“",
+    "kinder": "Schieben den Korken auf die Welle, biegen die Flügel schräg.\nTippen kurz an, halten den Papierstreifen davor, notieren Drehrichtung und Wind.\nTauschen die Kabel und vergleichen: „Jetzt dreht es andersherum und der Streifen fliegt weg.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Motor, Flachbatterie 4,5 V, 2 Kabel mit Krokodilklemmen, Flügelrad auf Korkenscheibe, Papierstreifen"
+     }
+    ],
+    "kommentar": "Drehrichtung und Luftrichtung werden gemeinsam gemessen. So hat jede Gruppe das Werkzeug, um ihren Fehler am Ende selbst zu beheben.",
+    "auftrag": [
+     "14 Minuten",
+     "Untersucht: Was ändert sich, wenn ihr die Kabel tauscht?",
+     "Zu dritt mit den Rollen Motor, Streifen, Schreiben",
+     "Prüfkarte, Lehrkraft",
+     "Fertig, wenn beide Zeilen der Tabelle ausgefüllt sind.",
+     "Zwei Gruppen nennen ihr Ergebnis.",
+     "Versuch „Kabel tauschen“"
+    ]
+   },
+   {
+    "phase": "Planung: Wie schützen wir die Finger?",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt am Vorführventilator die Fingerprobe: ein Rundstab, so dick wie ein Kinderfinger, stößt überall an den Schutz.\nFragt: „Was muss der Schutz können? Warum darf er den Wind nicht aufhalten?“ Hält die Kriterien an der Tafel fest.\nErklärt: „Unser Ventilator hat einen direkten Antrieb: Das Flügelrad sitzt gleich auf der Motorwelle.“\nLässt jede Gruppe Schutz und Gestell zeichnen und die Rollen für den Bau verteilen.",
+    "kinder": "Nennen: „Finger darf nicht rein“, „Wind muss durch“, „nichts darf die Flügel berühren“.\nZeichnen ihren Schutz von der Seite, sprechen Material ab.\nVerteilen: Motor und Gestell, Schutz, Prüfen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Rundstab 1 cm als Fingerstab, Materialtisch ansehen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kriterien stehen vor dem Bau fest. Sonst wird der Schutz zur Verzierung und nicht zur Lösung.",
+    "auftrag": [
+     "10 Minuten",
+     "Zeichnet euren Schutz und verteilt die Aufgaben.",
+     "In der Dreiergruppe",
+     "Prüfkarte, Materialtisch",
+     "Fertig, wenn die Skizze die Stelle für den Stab zeigt.",
+     "Lehrkraft fragt je Gruppe nach dem Fingerschutz.",
+     "Skizze auf der Prüfkarte"
+    ]
+   },
+   {
+    "phase": "Bauen: Motor, Flügel, Gestell, Schutz",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt Brettchen, Klotz und Material aus. Die Batterien bleiben bis zur Prüfung beim Schreibkind.\nSagt: „Erst den Motor fest auf den Klotz, dann den Klotz aufs Brettchen. Dann den Schutz.“\nGeht herum und fragt: „Dreht sich das Rad mit der Hand frei? Wackelt der Motor?“\nHilft beim Festkleben, macht Schlitze in Karton mit dem Cutter nur selbst.",
+    "kinder": "Befestigen den Motor auf dem Klotz mit Gewebeband, setzen das Flügelrad auf.\nSchneiden Streifen, kleben Gitter oder spannen ein Obstnetz, befestigen den Schutz am Brettchen.\nDrehen das Rad vorsichtig mit dem Finger, bevor der Strom kommt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Brettchen 15 x 10 cm, Holzklotz, Gewebeband, Fotokarton- und Pappstreifen, Obstnetz, Klebstoff, Schere"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildfolge Montage"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die feste Reihenfolge Motor, Gestell, Schutz verhindert, dass ein fertiger Schutz wieder abgerissen wird. Die Handprobe vor dem Strom schützt Finger und Flügel.",
+    "auftrag": [
+     "30 Minuten",
+     "Baut euren Ventilator mit Schutz.",
+     "In der Dreiergruppe, jeder hat eine Aufgabe",
+     "Bildfolge, Skizze, Lehrkraft",
+     "Fertig, wenn sich das Rad frei dreht und der Schutz hält.",
+     "Handprobe: Rad drehen, Stab an den Schutz halten",
+     "Ventilator-Modell mit Schutz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe baut Schritt für Schritt nach der Bildfolge mit fertig zugeschnittenen Streifen. Die Drehrichtung wird durch Ausprobieren eingestellt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe entwirft den Schutz selbst. Sie vergleicht flach und stark gebogene Flügel mit dem Streifen in 20 cm Abstand und begründet die Wahl."
+     }
+    ]
+   },
+   {
+    "phase": "Prüfen und verbessern",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Selbstkontrolle",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt die Batterien aus: „Erst die Flügel mit der Hand, dann Strom. Keine Finger in die Nähe des Rades.“\nStellt nach 8 Minuten je zwei Gruppen zusammen: Jede prüft das Modell der anderen mit dem Stab.\nFragt bei Fehlern: „Woran liegt es? Was ändert ihr?“ Schnelle Gruppen bearbeiten Aufgabe 5.",
+    "kinder": "Prüfen nach der Prüfkarte: bläst er nach vorn, steht er fest, streift etwas, kommt der Stab hinein, kommt Wind durch.\nTauschen bei Bedarf die Kabel, kleben Streifen enger, befestigen neu.\nPrüfen das Modell der Nachbargruppe und geben eine Rückmeldung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Fingerstäbe, Papierstreifen an Stäben, Batterien"
+     }
+    ],
+    "kommentar": "Prüfen nach festen Punkten macht Fehler sichtbar und benennbar. Die Fremdprüfung deckt auf, was die eigene Gruppe übersieht.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft und verbessert, bis alle Punkte stimmen.",
+     "Erst in der Gruppe, dann mit einer Nachbargruppe",
+     "Prüfkarte, Stab, Streifen",
+     "Fertig, wenn alle fünf Punkte angekreuzt sind oder ihr eine Änderung notiert habt.",
+     "Nachbargruppe prüft mit dem Stab.",
+     "Prüfkarte und Änderungssatz"
+    ]
+   },
+   {
+    "phase": "Reflexion: Direkt auf der Welle",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt zwei Ventilatoren vorführen und die Gruppen erklären, was sie geändert haben.\nFragt: „Was passiert mit dem Rad, wenn die Motorwelle sich dreht?“ und „Wie könnt ihr die Windrichtung umkehren?“\nTrägt an der Tafel ein: Kabel tauschen kehrt die Drehrichtung um. Flügel andersherum biegen kehrt den Wind um.\nDaumenprobe: „Ich kann sagen, warum drehende Teile einen Schutz brauchen.“",
+    "kinder": "Stellen ihr Modell vor.\nAntworten: „Das Rad sitzt auf der Welle und dreht mit“, „Kabel tauschen“, „Flügel andersherum“.\nNennen Geräte mit Motor: Ventilator, Mixer, Schleifmaschine, Kreissäge, Karussell.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei fertige Modelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf den Anfangsventilator zeigt, dass die Kinder den Fehler jetzt erklären und beheben können."
+   }
+  ],
+  "material": "Je Dreiergruppe (8 Gruppen): 1 kleiner Gleichstrommotor (für 4,5 V, Welle 2 mm), 1 Flachbatterie 4,5 V, 2 Kabel mit Krokodilklemmen, 2 Flügelräder aus Fotokarton (8 cm) auf Korkenscheiben mit vorgestochenem Loch, Brettchen 15 x 10 cm, Holzklotz etwa 4 x 4 x 6 cm, Gewebeband, Pappstreifen 1 x 30 cm, Fotokartonstreifen 6 x 40 cm, Obstnetz, Klebstoff, Schere, Rundstab 1 cm, Papierstreifen an einem Stab\nLehrkraft: fertiger Vorführventilator mit Schutz, Cutter für Schlitze, Ersatzbatterien, Ersatzmotor",
+  "notizen": "Plan B\n– Motor dreht nicht: Kabelklemmen prüfen, Batterie wechseln, Ersatzmotor.\n– Rad dreht sich nicht mit: Korkenscheibe sitzt zu locker. Ein Stück Klebeband um die Welle wickeln.\n– Zeit knapp: Schutz als U-Bogen mit Obstnetz statt Gitter.\nErwartetes Ergebnis\n– Beim Tauschen der Kabel kehrt die Drehrichtung um und damit die Richtung des Windes.\nSicherheit\n– Nur Batterie bis 4,5 V. Klemmen dürfen sich nicht berühren (Kurzschluss, Batterie wird heiß).\n– Motor nie festhalten, während Strom fließt. Lange Haare zurückbinden.\n– Cutter nur in der Hand der Lehrkraft.",
+  "sachanalyse": "Motor und Drehrichtung\n– Ein einfacher Elektromotor besteht aus einer drehbar gelagerten, stromdurchflossenen Spule und einem Magneten [[moelmg 21]]\n– Vertauscht man die Anschlüsse an der Batterie, schlägt eine Kompassnadel neben dem Draht in die andere Richtung aus [[moelmg 55]]\n– Wie sich die Drehrichtung eines Gleichstrommotors ändert, wird in einem Versuch untersucht [[lpwe10 26]]\nDirekter Antrieb\n– Beim direkten Antrieb gehen Kraft und Bewegung vom Motor unmittelbar auf das Werkzeug [[lpwe10 25]]\n– Beim Propeller als Arbeitsorgan wird die Antriebswelle des Motors sachgerecht genutzt [[lpwe10 25]]\n– Mixer, Ventilator, Schleifmaschine, Kreissäge und Karussell sind typische Geräte mit Motor [[lpwe10 24]]\nDas Modell einer Arbeitsmaschine\n– Dazu gehören ein stabiles Gestell und ein funktionsgerecht befestigter Motor [[lpwe10 25]]\n– Die Drehrichtung wird funktionsgerecht eingestellt [[lpwe10 25]]\n– Rotierende Teile bekommen eine Abdeckung, auch aus Verpackungsmaterial [[lpwe10 25]]\n– Am Schluss folgen Funktionsprobe und Korrekturen [[lpwe10 26]]\nVorstellungen der Kinder\n– Zeichnungen und Gesten helfen, weil Namen der Bauteile oft fehlen [[moeller18 159]]",
+  "lernvoraussetzungen": "Die Kinder haben einen einfachen Stromkreis mit Batterie und Motor oder Lämpchen schon geschlossen. Sie können in Dreiergruppen Aufgaben verteilen und mit Schere und Klebstoff arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Stromkreis mit Batterie und Motor schließen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Ergebnisse in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine einfache Skizze zeichnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe absprechen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Motor dreht sich immer in dieselbe Richtung, egal wie man ihn anschließt."
+    },
+    {
+     "t": "Ein Schutz macht den Wind schwächer, darum lässt man ihn besser weg."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildfolge Montage und fertig zugeschnittene Streifen für Gruppen mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "eigener Entwurf und Flügelvergleich für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Welle, Antrieb, Drehrichtung am Modell zeigen und nachsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Materialkisten je Gruppe packen, Batterien zentral ausgeben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Einen Vorführventilator bauen und ausprobieren: Er soll in einer Anschlussrichtung deutlich saugen, in der anderen deutlich blasen (Papierstreifen in 10 cm).",
+    "tage": 7
+   },
+   {
+    "t": "16 Korkenscheiben (1 cm dick) mit einem 2-mm-Loch in der Mitte vorstechen und prüfen, dass sie fest auf der Welle sitzen",
+    "tage": 3
+   },
+   {
+    "t": "16 Scheiben Fotokarton (8 cm) mit vier Schnitten bis 1,5 cm vor die Mitte vorbereiten und auf die Korkenscheiben kleben",
+    "tage": 2
+   },
+   {
+    "t": "8 Materialkisten mit Motor, Kabeln, Brettchen, Klotz, Streifen, Netz und Rundstab packen, Batterien prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Am Vorführventilator die Kabel so anschließen, dass er beim Einstieg saugt",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildfolge Montage",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "1 Flügel alle gleich schräg biegen. Korkenscheibe fest auf die Welle schieben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Motor mit Gewebeband auf den Klotz kleben. Die Welle zeigt nach vorn.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Klotz auf das Brettchen kleben. Er darf nicht wackeln.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Schutz am Brettchen befestigen. Er berührt die Flügel nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Rad mit dem Finger drehen. Erst dann die Batterie anschließen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Ventilator\n\nSo soll er sein:\n– bläst nach vorn\n– steht fest\n– Finger kommen nicht an die Flügel\n– Wind kommt durch\n\nDirekter Antrieb: Flügelrad sitzt auf der Motorwelle.\nKabel tauschen = Drehrichtung umkehren\nFlügel andersherum = Wind umkehren"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Schalter für den Ventilator",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe zwei Musterklammern, eine Büroklammer und ein kurzes Kabel.\nSagt: „Baut einen Schalter in eine Leitung. Zeigt, wann der Ventilator läuft und wann nicht.“\nFragt: „Wo ist der Stromkreis unterbrochen?“",
+   "kinder": "Stecken die Klammern in ein Stück Karton, legen die Büroklammer als Brücke dazwischen und schließen den Schalter an.\nZeigen: offen = steht, zu = läuft.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 2 Musterklammern, 1 Büroklammer, 1 Kabel, 1 Stück Karton"
+    }
+   ],
+   "kommentar": "Die Kinder verbinden ihr Modell mit dem bekannten Stromkreis. Lohnt sich für schnelle Gruppen nach bestandener Prüfung."
+  },
+  "dida": {
+   "exemplar": "Der Ventilator steht für alle einfachen Arbeitsmaschinen, bei denen ein Motor das Werkzeug direkt antreibt. An ihm lässt sich zeigen, dass zur Maschine mehr gehört als der Motor: Gestell, richtige Drehrichtung und Schutz.",
+   "gegenwart": "Ventilatoren, Haartrockner und Lüfter kennen die Kinder, sie stecken die Finger aber nicht hinein, weil ein Gitter davor ist. Dieses Gitter fällt ihnen kaum auf, bis sie es selbst bauen müssen.",
+   "zukunft": "Die Erfahrung mit dem direkten Antrieb ist der Gegenpol zum Getriebe mit Riemen oder Zahnrädern. Das Prüfen nach festen Punkten und das Absichern drehender Teile braucht jeder spätere Modellbau.",
+   "struktur": "Die Batterie liefert Strom, der Motor dreht die Welle, das Rad auf der Welle dreht mit und die schrägen Flügel schieben Luft. Wird die Stromrichtung umgekehrt, dreht die Welle andersherum und die Luft strömt entgegengesetzt. Der Schutz ändert daran nichts, solange er die Flügel nicht berührt und Luft durchlässt.",
+   "zugang": "Ein Gerät, das saugt statt bläst, widerspricht der Erwartung. Der Papierstreifen macht die unsichtbare Luftbewegung sichtbar und lässt sich von jedem Kind prüfen.",
+   "reduktion": "Wie die Spule im Magnetfeld Kräfte erfährt, bleibt weg. Es genügt: Tauscht man die Kabel, dreht sich die Welle andersherum. Die Kompassbeobachtung steht dafür, dass die Stromrichtung zählt, ohne den Motor innen zu erklären.",
+   "methodik": "Erst Versuch, dann Bau: So wissen die Gruppen beim Bauen schon, wie sie die Richtung beheben. Die Kriterien werden vor dem Bau am Fingerstab gewonnen und nicht am Ende als Note. Die Gruppe zu dritt hat für Motor, Schutz und Prüfung je eine verantwortliche Rolle.",
+   "diff": "Alle bauen einen geschützten Ventilator mit direktem Antrieb. Basis hat die Bildfolge und vorbereitete Streifen. Erweitert entwirft den Schutz selbst und vergleicht zwei Flügelbiegungen. Die Lehrkraft entscheidet nach dem Versuch: Gruppen, die den Stromkreis unsicher schließen, bekommen die Bildfolge.",
+   "schwierig": "Das Rad rutscht auf der Welle und dreht nicht mit: Welle mit Klebeband umwickeln. Die Kinder sehen die Drehrichtung bei laufendem Motor nicht: nur antippen und beim Auslaufen auf einen Punkt am Rad schauen. Der Schutz streift die Flügel: vor dem Strom mit dem Finger drehen und Abstand vergrößern."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Versuch mit Motor, Batterie und Papierstreifen sorgfältig und mit Notiz in der Tabelle die Wirkung getauschter Anschlüsse auf Drehrichtung und Wind untersuchen.",
+   "Die Schülerinnen und Schüler können für die drehenden Flügel so, dass der Fingerstab nicht hineinkommt und der Wind durchgeht, einen Schutz planen.",
+   "Die Schülerinnen und Schüler können in der Dreiergruppe mit festen Rollen stabil und mit fest sitzendem Flügelrad ein Ventilator-Modell mit direktem Antrieb bauen.",
+   "Die Schülerinnen und Schüler können mit der Prüfkarte nach vereinbarten Kriterien und mit einer begründeten Änderung das eigene Modell beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfkarte Ventilator",
+   "s": {
+    "titel": "Unser Ventilator: Versuch, Plan, Prüfung",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Tippt kurz an die Batterie und schaut beim Auslaufen. Notiert, wie die Scheibe dreht und was der Streifen macht.",
+     "loesung": "Beim Tauschen der Kabel dreht die Scheibe andersherum. Der Wind kommt jetzt aus der anderen Richtung: Wurde der Streifen vorher weggeblasen, wird er nun angesaugt (oder umgekehrt).",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Anschlüsse",
+       "Die Scheibe dreht (von vorn: links oder rechts)",
+       "Der Streifen (weg oder heran)"
+      ],
+      [
+       "wie zuerst",
+       "",
+       ""
+      ],
+      [
+       "Kabel getauscht",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "breiten": "eigen",
+     "spB": "36,62,0"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Plant euren Schutz: Zeichnet Motor, Flügel und Schutz von der Seite. Markiert, wo der Stab nicht hineinkommen darf.",
+     "loesung": "Schutz vorn und an den Seiten, Lücken schmaler als der Stab, Abstand zu den Flügeln.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "n": 1,
+     "h": 110,
+     "rahmen": "voll",
+     "grund": "punkte"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Prüft euren Ventilator. Kreuzt an.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Prüfpunkt",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Er bläst nach vorn.",
+       "",
+       ""
+      ],
+      [
+       "Er steht fest und wackelt nicht.",
+       "",
+       ""
+      ],
+      [
+       "Die Flügel streifen nirgends.",
+       "",
+       ""
+      ],
+      [
+       "Der Stab kommt nicht an die Flügel.",
+       "",
+       ""
+      ],
+      [
+       "Der Wind kommt durch den Schutz.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "breiten": "eigen",
+     "spB": "110,28,0"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das haben wir geändert und warum:",
+     "loesung": "Zum Beispiel: Drähte getauscht, weil er angesaugt hat. Streifen enger geklebt, weil der Stab durchpasste.",
+     "niveau": 0,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Biegt die Flügel andersherum, die Kabel bleiben. Vermutet zuerst, wohin er bläst, und begründet.",
+     "loesung": "Der Wind kommt nun aus der anderen Richtung, weil die schrägen Flügel die Luft andersherum schieben.",
+     "niveau": 3,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichnet euren fertigen Ventilator und beschriftet Motor, Welle, Flügelrad und Schutz.",
+     "loesung": "Flügelrad sitzt direkt auf der Welle des Motors, der Schutz umgibt die Flügel.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "n": 1,
+     "h": 50,
+     "rahmen": "voll"
+    }
+   ]
+  }
+ ]
+}

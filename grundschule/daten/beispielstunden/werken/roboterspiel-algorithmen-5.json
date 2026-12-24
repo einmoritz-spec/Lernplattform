@@ -1,0 +1,528 @@
+{
+ "thema": "werken/roboterspiel-algorithmen",
+ "titel": "Er merkt sich alles! Der Bienenroboter und die vergessene X-Taste",
+ "kurz": "Die Kinder erkunden einen Bodenroboter, planen Wege mit Karten und finden heraus, warum man vor jedem Programm löschen muss.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Bodenroboter nutzen und erkennen, dass er jeden Befehl speichert, bis der Speicher gelöscht wird",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-17",
+    "t": "eine Programmierumgebung erschließen und nutzen,"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was unser Bienenroboter sich merkt und wie er es vergisst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Bienenroboter",
+     "mass": "durch Ausprobieren jeder Taste",
+     "inhalt": "die Wirkung der Befehle",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Pfeilkarten vor, rechts und links",
+     "erw": "mit der Pausentaste als „Nektar sammeln“ dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Feld mit 15-cm-Kästchen",
+     "mass": "erst als Kartenfolge und dann als Tastendruck",
+     "inhalt": "ein Programm vom Start zum Ziel",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit einer geraden Strecke und einer Drehung und der Spielfigur zum Mitdrehen",
+     "erw": "mit Hindernis, zwei Zielen und einer Pause"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am falschen Weg des Roboters",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum er ohne X auch die alten Befehle abfährt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die X-Taste und den Satz „Er hat sich das gemerkt.“",
+     "erw": "mit den Befehlen, die noch gespeichert waren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe mit festen Rollen",
+     "mass": "nacheinander und abwechselnd",
+     "inhalt": "das Programm",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "durch Ablesen der Karten beim Fahren",
+     "erw": "durch Finden des ersten falschen Befehls"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Roboter fährt zu weit",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Stellt den Bienenroboter auf das Feld im Kreis, auf die Startkarte.\nDrückt sichtbar „vor, vor, GO“: Die Biene fährt zwei Kästchen. Stellt sie zurück auf den Start.\nDrückt jetzt nur einmal „vor, GO“ und fragt vorher: „Wie weit fährt sie?“\nLässt fahren: Sie fährt drei Kästchen. Wartet.\nSammelt Ideen: „Woher weiß sie das?“ Hält sie an der Tafel fest.",
+    "kinder": "Schauen und vermuten: „Ein Kästchen“.\nStaunen: „Drei! Du hast nur einmal gedrückt.“\nVermuten: „Sie hat die alten noch“, „Sie ist kaputt“, „Du hast geschummelt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Bienenroboter, Feld 3 x 5 auf dem Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlskarten groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das unerwartete Ergebnis ist die Frage der Stunde. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Die Tasten erkunden",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Vierergruppe einen Roboter auf dem Boden neben dem Tisch und die Befehlskarten.\nSagt: „Drückt eine Taste, drückt GO, schaut genau. Vor jeder neuen Taste drückt ihr das Kreuz.“\nFragt an den Gruppen: „Wie weit ist er gefahren? Ist er beim Drehen auf seinem Platz geblieben?“",
+    "kinder": "Probieren vor, rechts, links, Pause und das Kreuz aus.\nLegen zu jeder Taste eine Karte und zeigen mit der Hand, was passiert.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Bienenroboter, 1 Feld 3 x 5"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlskarten für die Gruppen"
+     }
+    ],
+    "kommentar": "Die Kinder lernen die Tasten am Gerät und nicht aus einer Erklärung. Die Kreuzregel wird dabei schon benutzt, aber noch nicht erklärt.",
+    "auftrag": [
+     "9 Minuten",
+     "Findet heraus, was jede Taste macht.",
+     "In der Vierergruppe, ihr wechselt euch beim Drücken ab",
+     "Befehlskarten, Lehrkraft",
+     "Fertig, wenn jede Taste einmal ausprobiert ist.",
+     "Zeigt an einer Karte, was die Taste macht.",
+     "Bienenroboter"
+    ]
+   },
+   {
+    "phase": "Zur Blume: erst legen, dann tippen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt an jedem Feld die Startkarte und die Blume (siehe Lösungsblatt).\nErklärt die Rollen: Karten legen, Tasten drücken, Roboter hinstellen, mitlesen. Nach jeder Fahrt wird getauscht.\nSagt: „Erst die Karten in die Reihe. Dann vor dem Tippen das Kreuz. Dann GO.“\nFragt: „Lest die Karten laut mit, während er fährt. Stimmt alles?“",
+    "kinder": "Legen die Karten „vor, vor“, stellen den Roboter auf den Start, drücken Kreuz, Tasten, GO.\nLesen beim Fahren mit und vergleichen Karte und Fahrt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Feld mit Start- und Blumenkarte, Spielfigur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlskarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zielkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die gelegte Karte bleibt sichtbar, während der Roboter fährt. So lässt sich jeder Befehl mit dem Weg vergleichen.",
+    "auftrag": [
+     "10 Minuten",
+     "Bringt den Roboter vom Start zur Blume.",
+     "In der Vierergruppe mit Rollen",
+     "Befehlskarten, Spielfigur, Lehrkraft",
+     "Fertig, wenn er auf der Blume steht und die Karten dazu passen.",
+     "Vergleicht Karten und Fahrt.",
+     "Feld und Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Blume liegt zwei Kästchen vor dem Start, der Stock eine Drehung weiter. Die Kinder drehen eine Spielfigur auf den Karten mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe hängt an das Programm zur Blume eine Pause an, die Biene sammelt dort Nektar. Danach legt sie schon das Hindernis zwischen Blume und Stock und plant den Umweg mit Karten."
+     }
+    ]
+   },
+   {
+    "phase": "Weiter zum Stock: ohne und mit Kreuz",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Der Roboter bleibt auf der Blume stehen. Legt die Karten für den Weg zum Stock.“\nFahrt 1: „Drückt heute einmal nicht das Kreuz. Schaut genau, wo er landet.“\nFahrt 2: „Stellt ihn wieder auf die Blume, die Biene schaut nach oben, drückt zuerst das Kreuz. Gleiches Programm.“\nFragt: „Was war anders? Welche Befehle hat er beim ersten Mal noch gehabt?“",
+    "kinder": "Fahren ohne Kreuz: Der Roboter fährt zu weit und kommt nicht am Stock an.\nFahren mit Kreuz: Er landet am Stock.\nSagen: „Er hat die alten Befehle noch gemacht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Feld mit Blume und Stock, 1 Hindernis für Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlskarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Zwei Fahrten, die sich nur im Kreuz unterscheiden, machen den Speicher sichtbar. Die Kinder ziehen den Schluss selbst.",
+    "auftrag": [
+     "11 Minuten",
+     "Fahrt zum Stock einmal ohne und einmal mit Kreuz.",
+     "In der Vierergruppe mit Rollen",
+     "Befehlskarten, Lehrkraft",
+     "Fertig, wenn ihr sagen könnt, was beim ersten Mal anders war.",
+     "Ein Kind erklärt der Lehrkraft den Unterschied.",
+     "Feld und Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gerader Weg nach rechts: rechts, vor, vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mit dem Hindernis: vor, rechts, vor, vor, rechts, vor. Die Gruppe sagt vor der ersten Fahrt, wohin die Biene ohne Kreuz fahren wird."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kreuz, tippen, GO",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die Karten in die Mitte und lässt sie ordnen: Kreuz, Befehle, GO.\nKommt auf den Anfang zurück: „Warum fuhr die Biene drei Kästchen?“\nFragt: „Wo merkt sich ein anderes Gerät etwas, das man wieder löschen kann?“\nDaumenprobe: „Ich drücke zuerst das Kreuz, weil …“",
+    "kinder": "Ordnen die drei Karten.\nAntworten: „Sie hatte vor und vor und noch eins im Kopf.“\nNennen: „Ein Taschenrechner“, „Ein Handy mit Nummern“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlskarten groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder erklären das Rätsel vom Anfang selbst. Der Merkspruch ist kurz genug, um ihn beim nächsten Mal zu benutzen."
+   }
+  ],
+  "material": "6 Bienenroboter (Bee-Bot oder Blue-Bot), geladen, ggf. beim Medienzentrum leihen\n6 Felder 3 x 5 mit 15-cm-Kästchen (45 x 75 cm, Plane oder Klebeband auf dem Boden) und 1 Feld für den Sitzkreis\nJe Gruppe 1 Spielfigur zum Mitdrehen, für Erweitert 1 Hindernis (Klebestift oder Bauklotz)\nBefehls- und Zielkarten, Lösungen",
+  "notizen": "Plan B\n– Nur 4 Roboter: Zwei Gruppen planen mit Karten und spielen die Biene mit einem Kind, dann wird getauscht.\n– Ein Roboter fährt nicht: Schalter und Akku prüfen, sonst Gruppe aufteilen.\n– Zeit knapp: nur die erste Stockfahrt ohne Kreuz und dann mit Kreuz an einem Feld gemeinsam zeigen.\nErwartetes Ergebnis\n– Ohne Kreuz landet die Biene in der Basisfahrt zwei Kästchen zu weit oben, mit dem Umweg fährt sie über das Feld hinaus.\nSicherheit und Organisation\n– Roboter auf dem Boden fahren lassen, nicht am Tischrand. Niemand hebt ihn beim Fahren hoch.\n– Rollen nach jeder Fahrt weitergeben, damit jedes Kind tippt.",
+  "sachanalyse": "Der Bienenroboter\n– Jede Taste legt einen Befehl im Speicher ab und mit GO werden alle der Reihe nach ausgeführt [[ttsbee]]\n– Vorwärts und rückwärts fährt er 15 cm je Befehl [[ttsbee]]\n– Die Drehtaste dreht ihn um 90 Grad, die Pausentaste hält ihn eine Sekunde an [[ttsbee]]\n– Die Löschtaste entfernt alle Schritte, damit ein neues Programm eingegeben werden kann [[ttsbee]]\n– Wird das Löschen vergessen, führt er alle gespeicherten Befehle mit aus [[ttsbee]]\nPlanen und Prüfen\n– Zuerst wird der Weg mit Anweisungskarten geplant [[wwubee]]\n– Um richtig zu programmieren, muss man die Sicht des fahrenden Roboters einnehmen [[wwumuell]]\n– Schon eingegebene Befehle kann man dem Roboter nicht ansehen [[wwumuell]]\nDas Prinzip dahinter\n– Das Prinzip von Eingabe, Verarbeitung und Ausgabe soll in spielerischer Form erlebbar werden [[lpwe26 20]]\n– Am Blue-Bot nehmen die Tasten die Befehle auf, sie werden verarbeitet und in Bewegungen umgesetzt [[wwumuell]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Roboterspiel mit Befehlen oder Pfeilen noch nicht unbedingt. Sie können Pfeile lesen, kurz zusammen arbeiten und sich abwechseln. Lesen ist kaum nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Pfeile als Richtung deuten",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Karten in eine Reihenfolge legen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe warten und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Roboter macht immer nur das, was ich zuletzt gedrückt habe."
+    },
+    {
+     "t": "Rechts heißt ein Schritt nach rechts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Spielfigur zum Mitdrehen und kurze Strecke für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Hindernis, zwei Ziele und Pause für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter vor, rechts, links, Speicher, Kreuz bei jeder Fahrt sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Felder vor der Stunde auslegen, Roboter laden",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Bienenroboter beim Medienzentrum oder in der Schule reservieren",
+    "tage": 14
+   },
+   {
+    "t": "Mit genau diesen Geräten und Untergrund prüfen: ein Befehl fährt 15 cm, die Löschtaste leert alles, alle Wege in den Lösungen enden richtig.",
+    "tage": 3
+   },
+   {
+    "t": "6 Felder 3 x 5 mit 15-cm-Kästchen kleben oder drucken und Befehlskarten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Roboter laden",
+    "tage": 1
+   },
+   {
+    "t": "Felder mit Start, Blume und Stock auslegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Befehlskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "vor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 54V12M18 26l14-14 14 14' stroke-width='6'/></svg>",
+      "n": 4
+     },
+     {
+      "v": "rechts",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 50V32c0-10 6-16 18-16h14' stroke-width='6'/><path d='M38 6l12 10-12 12' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "links",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M50 50V32c0-10-6-16-18-16H18' stroke-width='6'/><path d='M26 6L14 16l12 12' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Pause",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M24 14v36M40 14v36' stroke-width='9'/></svg>"
+     },
+     {
+      "v": "Kreuz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M16 16l32 32M48 16L16 48' stroke-width='8'/></svg>"
+     },
+     {
+      "v": "GO",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26' stroke-width='4'/><path d='M26 20l18 12-18 12z' stroke-width='4' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Start, Blume, Stock, Hindernis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Start",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 58V8h34l-8 10 8 10H14' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "Blume",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='6' fill='black'/><circle cx='32' cy='9' r='7'/><circle cx='45' cy='18' r='7'/><circle cx='40' cy='34' r='7'/><circle cx='24' cy='34' r='7'/><circle cx='19' cy='18' r='7'/><path d='M32 41v18M32 52q10-8 14-4q-4 8-14 4'/></svg>"
+     },
+     {
+      "v": "Stock",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 56h44M14 56q-4-44 18-48q22 4 18 48'/><path d='M14 44h36M16 32h32M22 20h20'/><circle cx='32' cy='50' r='5' fill='black'/></svg>"
+     },
+     {
+      "v": "Hindernis",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 52L24 14h16l14 38z'/><path d='M18 40h28'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was merkt sich die Biene?\n\nKreuz  dann  Befehle  dann  GO\nalles weg    tippen       los\n\nOhne Kreuz fährt sie auch die alten Befehle."
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Feld: 3 Spalten, 5 Reihen. Reihe 1 liegt unten.\nStart: Spalte 1, Reihe 1, Biene schaut nach oben.\nBlume: Spalte 1, Reihe 3. Stock: Spalte 3, Reihe 3.\nZur Blume: Kreuz, vor, vor, GO.\nZum Stock ab der Blume: rechts, vor, vor, GO.\n\nOhne Kreuz (Befehle von vorher noch da):\nvor, vor, rechts, vor, vor. Sie landet in Spalte 3, Reihe 5.\n\nErweitert: Blume mit vor, vor, Pause.\nHindernis in Spalte 2, Reihe 3. Ab der Blume:\nvor, rechts, vor, vor, rechts, vor, GO.\nOhne Kreuz fährt sie über das Feld hinaus.\n\nEinstieg: vor, vor, GO, zurückstellen, vor, GO.\nSie fährt 3 Kästchen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ich packe meinen Koffer",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Spielt mit jeder Gruppe das Merkspiel mit Befehlen: „Ich packe in die Biene: vor.“ Das nächste Kind wiederholt und hängt einen Befehl an.\nRuft nach einigen Runden: „Kreuz!“ und fragt: „Womit beginnt ihr jetzt?“",
+   "kinder": "Wiederholen alle Befehle in der richtigen Reihenfolge und hängen einen an.\nBeginnen nach „Kreuz“ wieder von vorn.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Befehlskarten zum Zeigen"
+    }
+   ],
+   "kommentar": "Das Spiel wiederholt den Speicher mit dem eigenen Kopf. Lohnt sich, wenn Zeit bleibt oder ein Roboter ausfällt."
+  },
+  "dida": {
+   "exemplar": "Der Bienenroboter steht für alle Geräte, die Eingaben sammeln und erst auf ein Startzeichen ausführen. An ihm lässt sich begreifen, dass ein Gerät nicht errät, was man meint, sondern nur ausführt, was gespeichert ist.",
+   "gegenwart": "Kinder kennen Fernbedienungen, Spielzeug und Haushaltsgeräte, die auf Tasten reagieren. Dass ein Gerät alte Eingaben aufbewahrt und wieder benutzt, haben die meisten noch nicht bewusst erlebt.",
+   "zukunft": "Wer das Löschen und Speichern versteht, kann später Programme kürzen, Fehler suchen und am Bildschirm Befehlsblöcke neu starten. Auch die Perspektive des Roboters zu übernehmen wird dort gebraucht.",
+   "struktur": "Tasten füllen einen Speicher, GO liest ihn der Reihe nach ab, das Kreuz leert ihn. Solange er nicht geleert wird, hängt jeder neue Befehl an die alten an. Darum ändert sich die Fahrt, obwohl die neue Eingabe dieselbe ist.",
+   "zugang": "Drei Kästchen statt eines: Die Überraschung im Kreis macht ein Problem, das man sehen kann. Die Karten in der Reihe halten den Plan fest, sodass Kinder Soll und Ist vergleichen.",
+   "reduktion": "Es geht nur um Speichern, Ausführen und Löschen. Rückwärtsfahren, Schleifen und Bedingungen bleiben weg. Statt Speicher sagen die Kinder auch „merken“, weil das Wort zu ihrer Erfahrung passt und fachlich trägt.",
+   "methodik": "Erkunden vor Erklären: Die Kinder lernen die Tasten am Gerät. Der Versuch ohne und mit Kreuz ändert nur eine Sache. Karten vor Tasten verhindern bloßes Probieren. Die Vierergruppe mit Rollen gibt jedem eine Aufgabe, auch wenn nur ein Kind tippt.",
+   "diff": "Alle erkunden, legen, tippen und prüfen. Basis hat eine kurze Strecke mit einer Drehung und eine Spielfigur zum Mitdrehen. Erweitert hat ein Hindernis, zwei Ziele und die Pause zum Nektarsammeln. Die Lehrkraft entscheidet nach dem Erkunden: Gruppen, die rechts und links verwechseln, nehmen die Figur.",
+   "schwierig": "Rechts und links werden verwechselt: die Figur auf das Feld stellen und mitdrehen. Die Kinder tippen ohne Karten: Roboter erst hinstellen, wenn die Karten liegen. Die Biene fährt schief: Untergrund prüfen und sie gerade an die Linie setzen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Bienenroboter durch Ausprobieren jeder Taste die Wirkung der Befehle beschreiben.",
+   "Die Schülerinnen und Schüler können auf dem Feld mit 15-cm-Kästchen erst als Kartenfolge und dann als Tastendruck ein Programm vom Start zum Ziel planen.",
+   "Die Schülerinnen und Schüler können am falschen Weg des Roboters mit eigenen Worten erklären, warum er ohne X auch die alten Befehle abfährt.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit festen Rollen nacheinander und abwechselnd das Programm prüfen."
+  ]
+ },
+ "blaetter": []
+}

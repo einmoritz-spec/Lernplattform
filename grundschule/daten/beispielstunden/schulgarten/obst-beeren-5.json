@@ -1,0 +1,733 @@
+{
+ "thema": "schulgarten/obst-beeren",
+ "titel": "Ein Baum für die nächsten Kinder: Loch, Pfahl, Acht und Wasser",
+ "kurz": "Die Klasse pflanzt einen Apfelbaum in Ämtern, prüft jede Bedingung für das Anwachsen und verabredet die Pflege.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen jungen Obstbaum gemeinsam so pflanzen und pflegen, dass er anwachsen kann",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "gemeinsam geplante Gartenelemente bauen und pflegen"
+   }
+  },
+  "kinderziel": "Ich weiß, was unser Baum zum Anwachsen braucht, und helfe, ihn richtig zu pflanzen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Schrittstreifen in der Gruppe",
+     "mass": "in einer sinnvollen Reihenfolge",
+     "inhalt": "die sieben Schritte des Pflanzens",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern auf den Karten",
+     "erw": "mit einer Begründung, welcher Schritt nicht vor einem anderen kommen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im eigenen Amt",
+     "mass": "sachgerecht und am Maß geprüft",
+     "inhalt": "eine Bedingung für das Anwachsen",
+     "op": "umsetzen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Amtskarte Schritt für Schritt",
+     "erw": "als Bauleitung, die das Maß nachprüft und erklärt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Pflanzkarte",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "zwei Bedingungen, die dem Baum beim Anwachsen helfen,",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Wortkarten aus dem Bild",
+     "erw": "mit dem Vergleich von Spindel und Hochstamm"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gruppengespräch",
+     "mass": "verbindlich",
+     "inhalt": "die Pflege des Baums",
+     "op": "planen"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgegebenen Pflegearbeiten",
+     "erw": "mit einem eigenen Vorschlag für die Ferien und den Winter"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Baum ohne Topf",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt den wurzelnackten Baum auf eine Plane, die Wurzeln unter einem nassen Sack, und wartet.\nFragt: „Was fällt euch auf?“ Deckt die Wurzeln kurz auf.\nFragt: „Was braucht er, damit er im Frühling austreibt?“ Sammelt Ideen und schreibt Stichwörter auf ein Plakat.\nFragt: „Warum pflanzen wir jetzt im Herbst und nicht im Sommer?“\nErklärt kurz: Im Herbst kann der Baum schon feine Wurzeln bilden, bevor im Frühling die Blätter kommen.\nSagt das Ziel: „Wir pflanzen ihn so, dass er anwächst. Äpfel trägt er in zwei bis drei Jahren.“",
+    "kinder": "Schauen, beschreiben: keine Erde, viele Wurzeln, keine Blätter.\nVermuten: Wasser, Erde, Sonne, etwas zum Halten.\nÜberlegen, warum jetzt Herbst ist, und hören die Erklärung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wurzelnackter Spindelbaum"
+     },
+     {
+      "typ": "frei",
+      "name": "Plane, nasser Sack, Plakat und Stift"
+     }
+    ],
+    "kommentar": "Ein Baum ohne Erde macht sofort sichtbar, was ihm fehlt. Die gesammelten Vermutungen werden später an jeder Bedingung geprüft."
+   },
+   {
+    "phase": "Pflanzplan: Was kommt zuerst?",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder der sechs Vierergruppen die Schrittkarten in einem Umschlag.\nSagt: „Legt die Schritte in eine Reihe, die ihr begründen könnt.“\nLässt zwei Gruppen vorlesen. Fragt: „Warum lockern wir erst nach dem Graben? Wann muss der Pfahl rein?“\nKlärt: Den Pfahl schlage ich ein, während der Baum kurz draußen ist, damit ihn niemand trifft.",
+    "kinder": "Ordnen die Karten auf dem Boden oder auf dem Tisch.\nBegründen: Ohne Loch kein Lockern, ohne Erde kein Antreten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten"
+     }
+    ],
+    "kommentar": "Wer den Plan selbst legt, weiß im Amt, wozu sein Handgriff gehört.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt die sieben Schritte in eine sinnvolle Reihe.",
+     "Zu viert",
+     "Schrittkarten",
+     "Fertig, wenn alle sieben liegen und ihr einen Schritt begründen könnt.",
+     "Zwei Gruppen lesen ihre Reihe vor.",
+     "Unser Pflanzplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt nach den Bildern und sagt zu jeder Karte, was man sieht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet zwei Schritte, die man nicht tauschen kann, und sagt warum."
+     }
+    ]
+   },
+   {
+    "phase": "Ämter: Alles bereit für den Baum",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt die sechs Ämterkarten. Steckt die Spatenzone mit Seil ab: Darin steht nur das grabende Kind.\nZeigt vorher das Graben: Fuß auf den Spaten, Erde auf die Plane.\nZeigt am Besenstiel und Stock die Achterschlinge.\nGeht reihum: Loch (messen), Wurzeln (feucht halten), Wasser (nur halb tragbar voll, wenn zu schwer).\nGibt fertigen Gruppen den Vergleich Spindel und Hochstamm.",
+    "kinder": "Jede Gruppe liest ihre Karte, führt ihr Amt aus und prüft mit der Prüffrage.\nIm Amt Loch wechseln sich die Kinder beim Graben ab.\nIm Amt Halt üben alle vier die Acht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ämterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vergleich Spindel und Hochstamm"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Spaten, Grabegabel, Wanne, 4 Kannen, Maßband, Schnur, Besenstiel, Stock, Kokosschnur, Handschuhe, Schild"
+     }
+    ],
+    "kommentar": "Sechs echte Vorbereitungen laufen gleichzeitig. Jedes Amt entspricht einer Bedingung, die beim Pflanzen gebraucht wird.",
+    "auftrag": [
+     "20 Minuten",
+     "Führt euer Amt aus und prüft mit der Frage auf der Karte.",
+     "Zu viert",
+     "Ämterkarte und Werkzeug",
+     "Fertig, wenn die Prüffrage mit Ja beantwortet ist.",
+     "Die Lehrkraft prüft mit euch.",
+     "Vorbereiteter Pflanzplatz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Führt den Handgriff auf der Karte aus und zeigt das Ergebnis."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ist Bauleitung: misst nach, sagt das Maß und erklärt, wozu es gebraucht wird."
+     }
+    ]
+   },
+   {
+    "phase": "Der Baum kommt in die Erde",
+    "min": 22,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Gruppen im Halbkreis stehen. Jede Gruppe hat eine Bedingung, die sie beobachtet.\nSetzt den Baum ins Loch und lässt Amt Loch prüfen: Passen die Wurzeln? Liegt die Veredelungsstelle eine Handbreit über dem Boden?\nSchneidet selbst geknickte Wurzeln, Schnittfläche nach unten.\nNimmt den Baum kurz heraus und schlägt den Pfahl 15 cm westlich vom Stamm ein.\nStellt den Baum zurück. Ein Kind hält ihn, Amt Erde füllt ein, Zweierwechsel, leicht rütteln.\nLässt antreten, Gießrand formen und mit 20 Litern angießen.\nBindet mit Amt Halt etwa eine Handbreit unter den Ästen die Acht und sichert sie mit einer Krampe.",
+    "kinder": "Prüfen nacheinander ihre Bedingung und melden: passt oder passt noch nicht.\nAlle vier Kinder jeder Gruppe kommen einmal an die Reihe: halten, schaufeln, treten, gießen.\nDie anderen erklären, warum der Schritt gemacht wird.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Pfahl, Hammer, scharfe Schere, Krampe, vorbereitete Erde, Wasser"
+     }
+    ],
+    "kommentar": "Gemeinsames Pflanzen macht die Bedingungen am lebenden Baum prüfbar. Gefährliche Arbeiten bleiben bei der Lehrkraft.",
+    "auftrag": [
+     "22 Minuten",
+     "Beobachtet eure Bedingung und meldet, ob sie passt.",
+     "Alle zusammen, Gruppen nacheinander",
+     "Pflanzplan an der Tafel",
+     "Fertig, wenn alle Gruppen dran waren.",
+     "Die Gruppe sagt: Passt, weil …",
+     "Der gepflanzte Baum"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält, schaufelt oder gießt und sagt den Namen des Schritts."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ruft die Prüffragen auf und erklärt, was ohne den Schritt passieren könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Pflanzkarte und Pflegeplan",
+    "min": 22,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Kind die Pflanzkarte. Zeigt am Bild: Zahl zuordnen, dann Weil-Satz.\nFragt beim Herumgehen: „Was passiert ohne Acht? Was ohne Wasser?“\nLässt die Gruppen beim Pflegeplan Namen und Tage verabreden und ein Ferienkind benennen.",
+    "kinder": "Beschriften das Schnittbild, begründen zwei Bedingungen und tragen in der Gruppe den Pflegeplan ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Pflanzkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vergleich Spindel und Hochstamm"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte, Klemmbretter"
+     }
+    ],
+    "kommentar": "Die Begründungen halten fest, was am Baum geschehen ist. Der Pflegeplan macht aus der Aktion eine Verantwortung.",
+    "auftrag": [
+     "22 Minuten",
+     "Beschriftet das Bild, begründet zwei Dinge und plant die Pflege.",
+     "Erst jedes Kind für sich, dann zu viert",
+     "Pflanzkarte",
+     "Fertig, wenn Bild, Weil-Satz und Plan ausgefüllt sind.",
+     "Ein Kind liest einen Weil-Satz vor.",
+     "Arbeitsblatt Unsere Pflanzkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Wörter zu und spricht den Weil-Satz mit Hilfe des Tafelbilds."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht Spindel und Hochstamm und begründet den Pfahl."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Hat er alles?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Klasse im Halbkreis um den Baum und zeigt das Plakat vom Anfang.\nFragt: „Welche Vermutung hat sich bestätigt? Was haben wir zusätzlich gebraucht?“\nDaumenprobe: „Ich weiß, was ich beim nächsten Nachschauen prüfe.“\nSagt: „Vielleicht essen Kinder, die heute noch im Kindergarten sind, seine Äpfel.“",
+    "kinder": "Vergleichen die Vermutungen mit dem Baum: Halt, Wasser, Loch, Tiefe, Jahreszeit.\nNennen eine Sache, die sie prüfen werden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Vermutungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf die Vermutungen zeigt den Lernzuwachs. Der Blick auf spätere Kinder gibt der Pflege einen Sinn."
+   }
+  ],
+  "material": "1 wurzelnackte Apfelspindel aus der Baumschule, 1 Baumpfahl, etwa 2 m Kokosschnur, 1 Krampe\n2 Spaten, 1 Grabegabel, 1 Wanne, 1 Plane, 1 Jutesack, 4 Kannen zu 5 Litern, Maßband, Schnur, Hammer, scharfe Schere, Besenstiel und Stock zum Üben\nJe Gruppe: Schrittkarten, Ämterkarte; je Kind: Pflanzkarte, Stift, Arbeitshandschuhe",
+  "notizen": "Plan B\n– Bei Frost oder sehr nassem Boden nicht pflanzen: Wurzeln im Sand oder in feuchter Erde einschlagen und die Stunde verschieben.\n– Baumschule liefert nur Containerbaum: Wurzelschnitt entfällt, alles andere gilt.\nErwartetes Ergebnis\n– Reihenfolge: Loch, lockern, Wurzeln ansehen, Pfahl, Baum und Erde, antreten und gießen, anbinden.\n– Bild: 1 Pfahl, 2 Acht, 3 Veredelungsstelle, 4 Gießrand, 5 Pflanzloch.\nSicherheit\n– Nur ein Kind je Spaten in der abgesteckten Zone. Hammer und Schere nur bei der Lehrkraft. Stehleiter nur für Erwachsene.\n– Handschuhe tragen, nach der Arbeit Hände waschen.\nOrganisation\n– Zweite erwachsene Person am Pflanzplatz ist sehr hilfreich.",
+  "sachanalyse": "Wann und wie man pflanzt\n– Obstbäume pflanzt man meist im Herbst: Sie können schon vor dem Blattaustrieb im Frühling feine Wurzeln bilden und wachsen schneller an [[lkb 99]]\n– Wurzelnackte Bäume kommen aus der Baumschule oder per Versand, Bäume im Container gibt es das ganze Jahr [[lkb 99]]\n– Das Loch muss so groß sein, dass die Wurzeln nicht anstoßen oder knicken, sein Boden wird mit der Grabegabel gelockert [[lkb 99]]\n– Der Baum sitzt etwa so tief wie in der Baumschule, die Veredelungsstelle etwa eine Handbreit über dem Boden [[lkb 99]]\n– Geknickte oder verletzte Wurzeln schneidet man mit scharfer Schere so ab, dass die Schnittfläche nach unten zeigt [[lkb 99]]\nHalt und Wasser\n– Der Pfahl steht etwa 15 cm neben dem Stamm, am besten im Westen, woher der Wind meist kommt, und wird bei herausgenommenem Baum eingeschlagen [[lkb 99]]\n– Beim Einfüllen der Erde wird der Baum gehalten und leicht gerüttelt [[lkb 99]]\n– Die Erde wird angetreten, damit die Wurzeln Bodenschluss haben, dann formt man einen Gießrand und gießt mit etwa 20 l an [[lkb 100]]\n– Angebunden wird etwa eine Handbreit unter den Verzweigungen mit rund 2 m Kokosschnur, mehrfach in einer Acht [[lkb 100]]\n– Zuletzt folgt der Pflanzschnitt [[lkb 100]]\nBaumform\n– Eine Spindel trägt zwei bis drei Jahre nach der Pflanzung erstmals [[lkb 98]]\n– Apfelbäume brauchen fremden Pollen, meist steht im Umkreis von 300 m ein weiterer Apfelbaum [[lkb 98]]",
+  "lernvoraussetzungen": "Die Kinder können mit Gartengeräten unter Anleitung arbeiten, in Vierergruppen ein Amt teilen, ein Maßband ablesen und kurze Sätze lesen und schreiben. Erfahrungen mit dem Pflanzen eines Baumes haben die wenigsten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Spaten und Kanne sicher benutzen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Längen mit dem Maßband messen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Pflanzen Wasser und Wurzeln Erde brauchen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe verabreden",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bäume pflanzt man im Frühling, wenn sie Blätter haben."
+    },
+    {
+     "t": "Ein Baum hält sich selbst, ein Pfahl ist überflüssig."
+    },
+    {
+     "t": "Je tiefer der Baum sitzt, desto besser hält er."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ämter mit Bildkarten und Aufgaben in Stufen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Bauleitung mit Vergleichskarte für Kinder, die schon sicher messen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Wurzel, Pfahl, Veredelungsstelle und Gießrand am Baum zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Spaten nur in der abgesteckten Zone",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Pflanzplatz mit Schulleitung und Schulträger klären, besonders Leitungen im Boden und spätere Pflege",
+    "tage": 30
+   },
+   {
+    "t": "Apfelspindel bei einer Baumschule bestellen, Sorte mit Ernte im September oder Oktober wählen, nach dem Befruchter im Umkreis fragen und erfragen, wie der Pflanzschnitt bei dieser Spindel geht",
+    "tage": 21
+   },
+   {
+    "t": "Grasnarbe abstechen und das Loch etwa zur Hälfte vorgraben, Boden vorher ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Wurzeln bis zur Stunde feucht und abgedeckt lagern, Achterschlinge einmal selbst üben",
+    "tage": 1
+   },
+   {
+    "t": "Den Pflanzschnitt nach der Stunde selbst oder mit Fachleuten ausführen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Loch ausheben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v32M25 6h14M22 38h20l-3 16q-7 8-14 0z'/></g></svg>"
+     },
+     {
+      "v": "Boden unten lockern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v24M25 6h14M20 30h24M20 30v24M28 30v24M36 30v24M44 30v24'/></g></svg>"
+     },
+     {
+      "v": "Wurzeln ansehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v26M32 32q-4 12-18 16M32 32q0 14-4 26M32 32q6 12 20 18M24 44l-8 12M40 44l2 14'/></g></svg>"
+     },
+     {
+      "v": "Pfahl einschlagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 22v36l-5 0V22zM18 8h28v12H18zM32 20v2' /><path d='M14 58h40'/></g></svg>"
+     },
+     {
+      "v": "Baum hinein, Erde dazu, rütteln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v26M32 32q-4 12-18 16M32 32q0 14-4 26M32 32q6 12 20 18M24 44l-8 12M40 44l2 14'/></g></svg>"
+     },
+     {
+      "v": "Antreten, Gießrand, 20 Liter Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M16 24h26v30H16zM42 32l14-12M52 16l8 8M22 24q7-14 16 0'/></g></svg>"
+     },
+     {
+      "v": "Anbinden mit der Acht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 32C22 16 6 16 6 32S22 48 32 32 58 16 58 32 42 48 32 32z' stroke='#a0522d' stroke-width='3.5'/><circle cx='18' cy='32' r='6' fill='#c8a06a'/><circle cx='46' cy='32' r='6' fill='#c8a06a'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ämterkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Amt Loch: Schnur 50 cm spannen. Loch rund und 50 cm tief ausheben. Nur ein Kind gräbt, die anderen messen und wechseln. Prüfen: Passen alle Wurzeln hinein?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v32M25 6h14M22 38h20l-3 16q-7 8-14 0z'/></g></svg>"
+     },
+     {
+      "v": "Amt Erde: Ausgehobene Erde in die Wanne. Klumpen zerkleinern, große Steine heraus. Prüfen: Ist die Erde locker und krümelig?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v24M25 6h14M20 30h24M20 30v24M28 30v24M36 30v24M44 30v24'/></g></svg>"
+     },
+     {
+      "v": "Amt Wurzeln: Wurzeln unter dem nassen Sack ansehen. Geknickte Stellen mit einem Band markieren. Nicht schneiden. Prüfen: Bleiben die Wurzeln feucht?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v26M32 32q-4 12-18 16M32 32q0 14-4 26M32 32q6 12 20 18M24 44l-8 12M40 44l2 14'/></g></svg>"
+     },
+     {
+      "v": "Amt Wasser: 4 Kannen mit je 5 Litern füllen. Zu zweit tragen. Prüfen: Sind es zusammen 20 Liter?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M16 24h26v30H16zM42 32l14-12M52 16l8 8M22 24q7-14 16 0'/></g></svg>"
+     },
+     {
+      "v": "Amt Halt: An Besenstiel und Stock die Acht üben. Erst mehrmals in der Acht, dann die Mitte umwickeln, knoten. Prüfen: Scheuert der Stiel am Stock?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 32C22 16 6 16 6 32S22 48 32 32 58 16 58 32 42 48 32 32z' stroke='#a0522d' stroke-width='3.5'/><circle cx='18' cy='32' r='6' fill='#c8a06a'/><circle cx='46' cy='32' r='6' fill='#c8a06a'/></g></svg>"
+     },
+     {
+      "v": "Amt Pflanzkarte: Sorte, Datum und Klasse auf das Schild schreiben. Abstand 15 cm zum Pfahl am Maßband zeigen. Prüfen: Kann jeder das Schild lesen?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M12 52l4-14L44 10l10 10-28 28zM38 16l10 10M10 58h44'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vergleich Spindel und Hochstamm",
+    "art": "text",
+    "text": "Die Spindel\nWuchshöhe: bis 3 m\nPlatz: etwa 4 m²\nErste Äpfel: nach 2 bis 3 Jahren\nAlter: etwa 25 Jahre\nHalt: braucht immer einen Pfahl\n\nDer Hochstamm\nWuchshöhe: über 10 m\nPlatz: etwa 50 m²\nErste Äpfel: nach 10 Jahren\nAlter: über 80 Jahre\nHalt: nach 5 Jahren standfest"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So wächst unser Baum an:\n\nZeit:  Herbst\nLoch:  groß genug, Boden unten locker\nTiefe: Veredelungsstelle eine Handbreit über dem Boden\nHalt:  Pfahl und Acht\nWasser: 20 Liter"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fehlersuche",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Beschreibt drei Fehler: „Der Baum sitzt so tief, dass die Veredelungsstelle unter der Erde ist. Der Pfahl fehlt. Die Wurzeln sind nach oben geknickt.“\nFragt: „Was würdest du ändern?“",
+   "kinder": "Überlegen allein, besprechen zu zweit und nennen für jeden Fehler die Abhilfe.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Fehlerfälle prüfen, ob die Bedingungen verstanden sind. Geeignet, wenn die Pflanzkarte früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder sehen Obstbäume in Gärten und essen Äpfel, haben aber selten gesehen, wie ein Baum in die Erde kommt. Das eigene Pflanzen gibt ihnen eine Aufgabe, deren Ergebnis noch in Jahren auf dem Schulhof steht.",
+   "zukunft": "Wer weiß, dass Pflanzen Standort, Platz, Halt und Wasser brauchen, kann später Sträucher und Bäume richtig setzen und pflegen. Zudem üben die Kinder, eine längere Verantwortung zu übernehmen.",
+   "struktur": "Fünf Bedingungen greifen ineinander: Zeitpunkt, Loch, Pflanztiefe, Halt, Wasser. Jede wird an einem Handgriff sichtbar. Fehlt eine, kann der ganze Aufwand vergeblich sein.",
+   "exemplar": "Am einen Apfelbaum lernen die Kinder das Muster jeder Gehölzpflanzung: Wurzeln brauchen Platz und Erdkontakt, der Stamm braucht zunächst Halt, und die ersten Wochen brauchen Wasser.",
+   "zugang": "Der Baum mit nackten Wurzeln auf der Plane ist ungewohnt und wirkt verletzlich. Die Frage, was er zum Austreiben braucht, ergibt sich von selbst und bleibt bis zur Reflexion am Plakat stehen.",
+   "bildung": "Die Stunde verbindet Sachwissen mit Verantwortung: Gärtnern wirkt in die Zukunft, und man pflanzt auch für andere. Die Kinder erleben, dass ihr sorgfältiges Tun ein Ergebnis hat, das länger dauert als eine Unterrichtsstunde.",
+   "reduktion": "Unterlagen, Veredelung und Kronenschnitt werden nicht vertieft. Die Veredelungsstelle ist nur als Merkstelle am Stamm wichtig. Verglichen werden nur die Spindel und der Hochstamm, und das nur in der erweiterten Aufgabe.",
+   "lernaufgabe": "„Pflanzt den Baum so, dass er anwachsen kann, und begründet zwei eurer Handgriffe.“ Die Aufgabe ist echt, hat ein sichtbares Produkt und verlangt, Wissen anzuwenden und zu erklären.",
+   "methodik": "Die Ämter verteilen die Vorarbeit, damit niemand nur zuschaut. Beim gemeinsamen Pflanzen sind die Gruppen Prüfende für ihre Bedingung. Ein Vorführen allein durch die Lehrkraft wäre sicherer, ließe die Kinder aber ohne eigene Erfahrung.",
+   "diff": "Alle planen, übernehmen ein Amt, sehen das Pflanzen und füllen die Pflanzkarte. Basis: Handgriff mit Karte ausführen, Wörter zuordnen. Erweitert: Bauleitung mit Maßprüfung, Prüffragen aufrufen, Baumformen vergleichen. Die Lehrkraft vergibt die Bauleitung an Kinder, die messen und erklären können.",
+   "schwierig": "Das Graben dauert: daher vorgraben und das Kind am Spaten oft wechseln. Kinder drängen an das Loch: Halbkreis und Seil helfen. Der Vorschlag, Wurzeln zurechtzubiegen, ist ein Anlass, das Loch zu vergrößern.",
+   "momente": "Beim Legen der Schritte zeigt sich, ob die Kinder Abhängigkeiten sehen. Beim Prüfen der Veredelungsstelle wird sichtbar, ob Tiefe als Bedingung verstanden ist. Die Weil-Sätze zeigen, ob sie die Handgriffe begründen können."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Schrittstreifen in der Gruppe in einer sinnvollen Reihenfolge die sieben Schritte des Pflanzens ordnen.",
+   "Die Schülerinnen und Schüler können im eigenen Amt sachgerecht und am Maß geprüft eine Bedingung für das Anwachsen umsetzen.",
+   "Die Schülerinnen und Schüler können auf der Pflanzkarte mit einem Weil-Satz zwei Bedingungen, die dem Baum beim Anwachsen helfen, begründen.",
+   "Die Schülerinnen und Schüler können im Gruppengespräch verbindlich die Pflege des Baums planen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Pflanzkarte",
+   "s": {
+    "titel": "Unsere Pflanzkarte",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die Wörter zu den Zahlen: Pfahl, Acht, Veredelungsstelle, Gießrand, Pflanzloch.",
+     "loesung": "1 Pfahl, 2 Acht, 3 Veredelung, 4 Gießrand, 5 Loch",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc3MjAnIGhlaWdodD0nNTgwJyB2aWV3Qm94PScwIDAgMTgwIDE0NScgZm9udC1mYW1pbHk9J0FyaWFsJz48cGF0aCBkPSdNOCA5MkgxNzInIHN0cm9rZT0nIzRhM2EyMCcgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTQ1IDkybDggNDhoNzRsOCAtNDgnIHN0cm9rZT0nIzRhM2EyMCcgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtZGFzaGFycmF5PSc0IDMnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNTIgOTJxNiAtMTAgMTQgME0xMTQgOTJxNiAtMTAgMTQgMCcgc3Ryb2tlPScjNGEzYTIwJyBzdHJva2Utd2lkdGg9JzInIGZpbGw9JyNjOWIxOGEnLz48cGF0aCBkPSdNNzAgMTM1VjM4JyBzdHJva2U9JyNiNThhNGMnIHN0cm9rZS13aWR0aD0nNycvPjxwYXRoIGQ9J005MiAxMDBWMzgnIHN0cm9rZT0nIzZiNGEyMicgc3Ryb2tlLXdpZHRoPSc1Jy8+PHBhdGggZD0nTTkyIDM4bC0yMiAtMTZNOTIgNDRsMjQgLTE0TTkyIDM4di0yMk05MiAzMGwxNCAtMTZNOTIgMzJsLTEyIC0xOCcgc3Ryb2tlPScjNmI0YTIyJyBzdHJva2Utd2lkdGg9JzIuNScgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J005MiAxMDBxLTYgMTYgLTI4IDI0TTkyIDEwMHEyIDE4IC00IDMyTTkyIDEwMHExMCAxNiAzMCAyMk04MCAxMTRsLTYgMTRNMTA2IDExNWwyIDE0JyBzdHJva2U9JyM2YjRhMjInIHN0cm9rZS13aWR0aD0nMicgZmlsbD0nbm9uZScvPjxjaXJjbGUgY3g9JzkyJyBjeT0nODYnIHI9JzUnIGZpbGw9JyM4YTZhM2EnIHN0cm9rZT0nIzNjMmExMCcvPjxwYXRoIGQ9J003MCA0NGMwIC04IDEyIC00IDE3IDBzMTEgOCAxMSAwLTYgLTQtMTEgMC0xNyA4LTE3IDB6JyBzdHJva2U9JyNhMDUyMmQnIHN0cm9rZS13aWR0aD0nMicgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzEwJyB5PScxMDUnIGZvbnQtc2l6ZT0nOSc+V2VzdDwvdGV4dD48dGV4dCB4PScxNzAnIHk9JzEwNScgZm9udC1zaXplPSc5JyB0ZXh0LWFuY2hvcj0nZW5kJz5Pc3Q8L3RleHQ+PHBhdGggZD0nTTQwIDYyTDY2IDY2JyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nNDAnIGN5PSc2Micgcj0nNycgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEuMicvPjx0ZXh0IHg9JzQwJyB5PSc2NS41JyBmb250LXNpemU9JzEwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4xPC90ZXh0PjxwYXRoIGQ9J00xMzIgNDRMMTAwIDQ0JyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nMTMyJyBjeT0nNDQnIHI9JzcnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxLjInLz48dGV4dCB4PScxMzInIHk9JzQ3LjUnIGZvbnQtc2l6ZT0nMTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjI8L3RleHQ+PHBhdGggZD0nTTE0MCA3Nkw5NyA4Nicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzAuOCcvPjxjaXJjbGUgY3g9JzE0MCcgY3k9Jzc2JyByPSc3JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHRleHQgeD0nMTQwJyB5PSc3OS41JyBmb250LXNpemU9JzEwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4zPC90ZXh0PjxwYXRoIGQ9J000MCA4Mkw1OCA4Nycgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzAuOCcvPjxjaXJjbGUgY3g9JzQwJyBjeT0nODInIHI9JzcnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxLjInLz48dGV4dCB4PSc0MCcgeT0nODUuNScgZm9udC1zaXplPScxMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+NDwvdGV4dD48cGF0aCBkPSdNMTQ2IDEyMEwxMTYgMTIwJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nMTQ2JyBjeT0nMTIwJyByPSc3JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHRleHQgeD0nMTQ2JyB5PScxMjMuNScgZm9udC1zaXplPScxMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+NTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.8056,
+     "breite": 64,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Ein junger Baum, gerade gepflanzt (vereinfacht)",
+     "bmm": 115,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 14,
+     "kh": 7,
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wähle zwei Dinge aus dem Bild. Warum helfen sie dem Baum beim Anwachsen?",
+     "loesung": "Z. B.: Die Acht hält den Stamm ruhig.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Unser Pflegeplan: Wer schaut wann nach dem Baum?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das ist zu tun",
+       "Wer?",
+       "Wann?"
+      ],
+      [
+       "Baumscheibe frei von Kräutern halten",
+       "",
+       ""
+      ],
+      [
+       "Gießen, wenn die Erde trocken ist",
+       "",
+       ""
+      ],
+      [
+       "Schauen, ob die Schnur drückt",
+       "",
+       ""
+      ],
+      [
+       "Schauen, ob der Pfahl fest steht",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "kh": 7,
+     "breiten": "eigen",
+     "spB": "48,0,0",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Lies die Karte zum Vergleich. Warum braucht eine Spindel immer einen Pfahl, ein Hochstamm nicht immer?",
+     "loesung": "Spindel: nie ganz standfest.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zeichne, wie unser Baum in drei Jahren aussehen könnte.",
+     "sym": [
+      "malen"
+     ],
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 55,
+     "rahmen": "voll",
+     "titel": "",
+     "z": 0,
+     "lin": "3",
+     "typ": "zeichnen"
+    }
+   ]
+  }
+ ]
+}

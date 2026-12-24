@@ -109,13 +109,13 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt die Karte mit Tier 1 groß in die Mitte und wartet.\nFragt: „Ist das eine Eidechse?“ Lässt mit Daumen abstimmen und zählt an die Tafel.\nSagt: „Wir sammeln, woran man es sehen kann. Am Ende stimmen wir noch einmal ab.“\nNennt das Ziel: „Heute baut ihr einen Weg, mit dem ihr Tiere am Teich bestimmen könnt.“",
+    "lehrer": "Legt das große Bild von Tier 1 in die Mitte und wartet.\nFragt: „Ist das eine Eidechse?“ Lässt mit Daumen abstimmen und zählt an die Tafel.\nSagt: „Wir sammeln, woran man es sehen kann. Am Ende stimmen wir noch einmal ab.“\nNennt das Ziel: „Heute baut ihr einen Weg, mit dem ihr Tiere am Teich bestimmen könnt.“",
     "kinder": "Stimmen ab und begründen erste Ideen: „Es hat einen Schwanz“, „Es sieht glatt aus“.",
     "medien": [
      {
       "typ": "karten",
-      "ref": "k1",
-      "name": "Tierkarten"
+      "ref": "k8",
+      "name": "Großes Bild Tier 1"
      }
     ],
     "kommentar": "Die Abstimmung legt eine Vermutung offen, die das Ende der Stunde prüft."
@@ -183,8 +183,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt auf die Fragen an der Tafel: „Welche Frage teilt die acht Tiere in zwei große Haufen?“\nKlebt die erste Gabel mit Kreppband auf den Boden und legt „Hat es einen Schwanz?“ dazu.\nLegt mit den Kindern die zweite und dritte Gabel, am Ende die vier Gruppennamen.\nVerteilt je Paar zwei verschiedene Tiere. Jedes Kind geht mit seinem Tier den Weg. Ruft die Paare dicht nacheinander auf, damit niemand lange wartet.\nFragt am Ziel: „Seid ihr richtig? Woran habt ihr das gesehen?“",
-    "kinder": "Schlagen Fragen vor und prüfen sie: „Schwanz: drei Tiere nach links, fünf nach rechts.“\nGehen mit ihrer Karte den Weg und sagen an jeder Gabel „Ja“ oder „Nein“.\nDas Partnerkind geht in Gedanken mit und prüft.\nWarten am Gruppenschild.",
+    "lehrer": "Zeigt auf die Fragen an der Tafel: „Welche Frage teilt die acht Tiere in zwei große Haufen?“\nKlebt die erste Gabel mit Kreppband auf den Boden und legt „Hat es einen Schwanz?“ dazu.\nLegt mit den Kindern die zweite und dritte Gabel, am Ende die vier Gruppennamen. Sagt: „Alle diese Tiere heißen zusammen Amphibien.“\nVerteilt je Paar zwei verschiedene Tiere. Jedes Kind geht mit seinem Tier den Weg. Ruft die Paare dicht nacheinander auf, damit niemand lange wartet.\nFragt am Ziel: „Seid ihr richtig? Woran habt ihr das gesehen?“\nLässt die Tierkarten an den Schildern liegen.",
+    "kinder": "Schlagen Fragen vor und prüfen sie: „Schwanz: drei Tiere nach links, fünf nach rechts.“\nGehen mit ihrer Karte den Weg und sagen an jeder Gabel „Ja“ oder „Nein“.\nDas Partnerkind geht in Gedanken mit und prüft.\nLegen ihre Karte am Gruppenschild ab und setzen sich zurück in den Halbkreis.",
     "medien": [
      {
       "typ": "karten",
@@ -217,7 +217,7 @@
      "Geh mit deinem Tier den Weg und finde die Gruppe.",
      "Zu zweit, Aufruf der Lehrkraft",
      "Fragen an den Gabeln, Partnerkind",
-     "Fertig, wenn dein Tier bei seinem Namen steht.",
+     "Fertig, wenn deine Karte bei ihrem Namen liegt.",
      "Vergleich mit den anderen Tieren am selben Schild",
      "Tierkarte und Bodenweg"
     ],
@@ -309,11 +309,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt Tierkarten auf die vier Kästen und schreibt dann die Namen ab, die an den Schildern stehen."
+      "t": "Sieht am Bodenweg nach, an dessen Zielen die Tiere noch liegen, und schreibt die Namen von den Schildern ab."
      },
      {
       "n": "Erweitert",
-      "t": "Zeichnet unter den Kasten „Kröte“ die neue Gabel für die Unke und beantwortet Ben."
+      "t": "Zeichnet auf die Rückseite die neue Gabel für die Unke und beantwortet Ben mit zwei Merkmalen."
      }
     ]
    },
@@ -331,13 +331,13 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt Tier 1 wieder in die Mitte und liest: „Eidechsen haben trockene Haut mit Schuppen.“\nLässt erneut abstimmen und vergleicht mit den Zahlen vom Anfang.\nFragt: „Was sagst du Ben? Welche Frage am Weg hat dir heute am meisten geholfen?“\nErinnert: „Draußen schauen wir nur und lassen die Tiere in Ruhe.“",
+    "lehrer": "Legt das Bild von Tier 1 wieder in die Mitte und liest: „Eidechsen haben trockene Haut mit Schuppen.“\nLässt erneut abstimmen und vergleicht mit den Zahlen vom Anfang.\nFragt: „Was sagst du Ben? Welche Frage am Weg hat dir heute am meisten geholfen?“\nErinnert: „Draußen schauen wir nur und lassen die Tiere in Ruhe.“",
     "kinder": "Stimmen neu ab: „Nein, ein Molch ist ein Amphibium.“\nAntworten: „Seine Haut ist feucht und hat keine Schuppen“, „Er braucht Wasser für seine Eier.“\nNennen ihre beste Frage.",
     "medien": [
      {
       "typ": "karten",
-      "ref": "k1",
-      "name": "Tierkarten"
+      "ref": "k8",
+      "name": "Großes Bild Tier 1"
      }
     ],
     "kommentar": "Die zweite Abstimmung macht den Lernzuwachs sichtbar. Der Satz über Ben verlangt eine Begründung mit einem Merkmal."
@@ -485,7 +485,7 @@
       "bild": ""
      },
      {
-      "v": "Ist es schwarz mit gelben Flecken?",
+      "v": "Hat es große gelbe Flecken am Rücken?",
       "r": "",
       "bild": ""
      },
@@ -612,7 +612,7 @@
       "bild": ""
      },
      {
-      "v": "Hast du gelbe Flecken?",
+      "v": "Hast du große gelbe Flecken am Rücken?",
       "r": "",
       "bild": ""
      },
@@ -628,6 +628,21 @@
     "name": "Lösungen und Namen",
     "art": "text",
     "text": "Tier 1 Bergmolch: Molch\nTier 2 Laubfrosch: Frosch\nTier 3 Kreuzkröte: Kröte\nTier 4 Feuersalamander: Salamander\nTier 5 Moorfrosch: Frosch\nTier 6 Kammmolch: Molch\nTier 7 Wechselkröte: Kröte\nTier 8 Kleiner Wasserfrosch: Frosch\nTier X Gelbbauchunke: Unke\n\nBlatt: Kästen von links Salamander, Molch, Kröte, Frosch. Tabelle: Frosch, Salamander, Kröte, Molch"
+   },
+   {
+    "id": "k8",
+    "name": "Großes Bild Tier 1",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tier 1",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/bergmolch-b.webp"
+     }
+    ]
    }
   ],
   "reserve": {
@@ -701,13 +716,19 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMzcwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzM3MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PScyMDAnIHk9JzQnIHdpZHRoPSczMjAnIGhlaWdodD0nNjInIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMzYwJyB5PSc0NCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+SGF0IGVzIGVpbmVuIFNjaHdhbno/PC90ZXh0PjxwYXRoIGQ9J00yODAgNjZMMTgwIDEyMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PScxOTUnIHk9JzkwJyBmb250LXNpemU9JzI0Jz5qYTwvdGV4dD48cGF0aCBkPSdNNDQwIDY2TDU0MCAxMjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNTA1JyB5PSc5MCcgZm9udC1zaXplPScyNCc+bmVpbjwvdGV4dD48cmVjdCB4PSc0MCcgeT0nMTIwJyB3aWR0aD0nMjgwJyBoZWlnaHQ9Jzg2JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzE4MCcgeT0nMTU4JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5TY2h3YXJ6IG1pdDwvdGV4dD48dGV4dCB4PScxODAnIHk9JzE4NicgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+Z2VsYmVuIEZsZWNrZW4/PC90ZXh0PjxyZWN0IHg9JzQwMCcgeT0nMTIwJyB3aWR0aD0nMjgwJyBoZWlnaHQ9Jzg2JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzU0MCcgeT0nMTU4JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5IYXQgZGllIEhhdXQ8L3RleHQ+PHRleHQgeD0nNTQwJyB5PScxODYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnPnZpZWxlIFdhcnplbj88L3RleHQ+PHBhdGggZD0nTTExMCAyMDZMOTAgMjgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzYyJyB5PScyNDQnIGZvbnQtc2l6ZT0nMjQnPmphPC90ZXh0PjxwYXRoIGQ9J00yNTAgMjA2TDI3MCAyODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjcwJyB5PScyNDQnIGZvbnQtc2l6ZT0nMjQnPm5laW48L3RleHQ+PHBhdGggZD0nTTQ3MCAyMDZMNDUwIDI4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0MjInIHk9JzI0NCcgZm9udC1zaXplPScyNCc+amE8L3RleHQ+PHBhdGggZD0nTTYxMCAyMDZMNjMwIDI4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc2MzAnIHk9JzI0NCcgZm9udC1zaXplPScyNCc+bmVpbjwvdGV4dD48cmVjdCB4PSc2JyB5PScyODAnIHdpZHRoPScxNjgnIGhlaWdodD0nODAnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnLz48cmVjdCB4PScxODYnIHk9JzI4MCcgd2lkdGg9JzE2OCcgaGVpZ2h0PSc4MCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1kYXNoYXJyYXk9JzggNicvPjxyZWN0IHg9JzM2NicgeT0nMjgwJyB3aWR0aD0nMTY4JyBoZWlnaHQ9JzgwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWRhc2hhcnJheT0nOCA2Jy8+PHJlY3QgeD0nNTQ2JyB5PScyODAnIHdpZHRoPScxNjgnIGhlaWdodD0nODAnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnLz48L3N2Zz4=",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMzcwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzM3MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PScyMDAnIHk9JzQnIHdpZHRoPSczMjAnIGhlaWdodD0nNjInIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMzYwJyB5PSc0NCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+SGF0IGVzIGVpbmVuIFNjaHdhbno/PC90ZXh0PjxwYXRoIGQ9J00yODAgNjZMMTgwIDEyMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PScxOTUnIHk9JzkwJyBmb250LXNpemU9JzI0Jz5qYTwvdGV4dD48cGF0aCBkPSdNNDQwIDY2TDU0MCAxMjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNTA1JyB5PSc5MCcgZm9udC1zaXplPScyNCc+bmVpbjwvdGV4dD48cmVjdCB4PSc0MCcgeT0nMTIwJyB3aWR0aD0nMjgwJyBoZWlnaHQ9Jzg2JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzE4MCcgeT0nMTU4JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5HZWxiZSBGbGVja2VuPC90ZXh0Pjx0ZXh0IHg9JzE4MCcgeT0nMTg2JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5hbSBSw7xja2VuPzwvdGV4dD48cmVjdCB4PSc0MDAnIHk9JzEyMCcgd2lkdGg9JzI4MCcgaGVpZ2h0PSc4Nicgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc1NDAnIHk9JzE1OCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+SGF0IGRpZSBIYXV0PC90ZXh0Pjx0ZXh0IHg9JzU0MCcgeT0nMTg2JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz52aWVsZSBXYXJ6ZW4/PC90ZXh0PjxwYXRoIGQ9J00xMTAgMjA2TDkwIDI4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc2MicgeT0nMjQ0JyBmb250LXNpemU9JzI0Jz5qYTwvdGV4dD48cGF0aCBkPSdNMjUwIDIwNkwyNzAgMjgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzI3MCcgeT0nMjQ0JyBmb250LXNpemU9JzI0Jz5uZWluPC90ZXh0PjxwYXRoIGQ9J000NzAgMjA2TDQ1MCAyODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDIyJyB5PScyNDQnIGZvbnQtc2l6ZT0nMjQnPmphPC90ZXh0PjxwYXRoIGQ9J002MTAgMjA2TDYzMCAyODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNjMwJyB5PScyNDQnIGZvbnQtc2l6ZT0nMjQnPm5laW48L3RleHQ+PHJlY3QgeD0nNicgeT0nMjgwJyB3aWR0aD0nMTY4JyBoZWlnaHQ9JzgwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWRhc2hhcnJheT0nOCA2Jy8+PHJlY3QgeD0nMTg2JyB5PScyODAnIHdpZHRoPScxNjgnIGhlaWdodD0nODAnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnLz48cmVjdCB4PSczNjYnIHk9JzI4MCcgd2lkdGg9JzE2OCcgaGVpZ2h0PSc4MCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1kYXNoYXJyYXk9JzggNicvPjxyZWN0IHg9JzU0NicgeT0nMjgwJyB3aWR0aD0nMTY4JyBoZWlnaHQ9JzgwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWRhc2hhcnJheT0nOCA2Jy8+PC9zdmc+",
      "ratio": 0.5138888888888888,
      "breite": 92,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
-     "typ": "bild"
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMzcwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzM3MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PScyMDAnIHk9JzQnIHdpZHRoPSczMjAnIGhlaWdodD0nNjInIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMzYwJyB5PSc0NCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+SGF0IGVzIGVpbmVuIFNjaHdhbno/PC90ZXh0PjxwYXRoIGQ9J00yODAgNjZMMTgwIDEyMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PScxOTUnIHk9JzkwJyBmb250LXNpemU9JzI0Jz5qYTwvdGV4dD48cGF0aCBkPSdNNDQwIDY2TDU0MCAxMjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNTA1JyB5PSc5MCcgZm9udC1zaXplPScyNCc+bmVpbjwvdGV4dD48cmVjdCB4PSc0MCcgeT0nMTIwJyB3aWR0aD0nMjgwJyBoZWlnaHQ9Jzg2JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzE4MCcgeT0nMTU4JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5HZWxiZSBGbGVja2VuPC90ZXh0Pjx0ZXh0IHg9JzE4MCcgeT0nMTg2JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5hbSBSw7xja2VuPzwvdGV4dD48cmVjdCB4PSc0MDAnIHk9JzEyMCcgd2lkdGg9JzI4MCcgaGVpZ2h0PSc4Nicgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc1NDAnIHk9JzE1OCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+SGF0IGRpZSBIYXV0PC90ZXh0Pjx0ZXh0IHg9JzU0MCcgeT0nMTg2JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz52aWVsZSBXYXJ6ZW4/PC90ZXh0PjxwYXRoIGQ9J00xMTAgMjA2TDkwIDI4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc2MicgeT0nMjQ0JyBmb250LXNpemU9JzI0Jz5qYTwvdGV4dD48cGF0aCBkPSdNMjUwIDIwNkwyNzAgMjgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzI3MCcgeT0nMjQ0JyBmb250LXNpemU9JzI0Jz5uZWluPC90ZXh0PjxwYXRoIGQ9J000NzAgMjA2TDQ1MCAyODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDIyJyB5PScyNDQnIGZvbnQtc2l6ZT0nMjQnPmphPC90ZXh0PjxwYXRoIGQ9J002MTAgMjA2TDYzMCAyODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNjMwJyB5PScyNDQnIGZvbnQtc2l6ZT0nMjQnPm5laW48L3RleHQ+PHJlY3QgeD0nNicgeT0nMjgwJyB3aWR0aD0nMTY4JyBoZWlnaHQ9JzgwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWRhc2hhcnJheT0nOCA2Jy8+PHJlY3QgeD0nMTg2JyB5PScyODAnIHdpZHRoPScxNjgnIGhlaWdodD0nODAnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnLz48cmVjdCB4PSczNjYnIHk9JzI4MCcgd2lkdGg9JzE2OCcgaGVpZ2h0PSc4MCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1kYXNoYXJyYXk9JzggNicvPjxyZWN0IHg9JzU0NicgeT0nMjgwJyB3aWR0aD0nMTY4JyBoZWlnaHQ9JzgwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWRhc2hhcnJheT0nOCA2Jy8+PHRleHQgeD0nOTAnIHk9JzMzMCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMjYyYyc+U2FsYW1hbmRlcjwvdGV4dD48dGV4dCB4PScyNzAnIHk9JzMzMCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMjYyYyc+TW9sY2g8L3RleHQ+PHRleHQgeD0nNDUwJyB5PSczMzAnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDI2MmMnPktyw7Z0ZTwvdGV4dD48dGV4dCB4PSc2MzAnIHk9JzMzMCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMjYyYyc+RnJvc2NoPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.5138888888888888
+      }
+     ]
     },
     {
      "anw": "Gehe den Weg. Wer ist das?",
@@ -724,7 +745,7 @@
        "[Frosch]"
       ],
       [
-       "Schwanz, schwarz mit gelben Flecken",
+       "Schwanz, gelbe Flecken am Rücken",
        "[Salamander]"
       ],
       [
@@ -751,7 +772,7 @@
     },
     {
      "anw": "Ben sagt: „Ein Molch ist eine Eidechse.“ Eidechsen haben Schuppen. Hat Ben recht? Erkläre.",
-     "loesung": "Nein. Er hat keine Schuppen.",
+     "loesung": "Nein. Ein Molch hat keine Schuppen. Seine Haut ist feucht.",
      "niveau": 3,
      "z": 2,
      "lin": "2",

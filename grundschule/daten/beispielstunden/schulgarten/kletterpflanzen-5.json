@@ -1,0 +1,649 @@
+{
+ "thema": "schulgarten/kletterpflanzen",
+ "titel": "Die Pflanze sucht! Links herum um die Bohnenstange",
+ "kurz": "Kinder streichen an Ranken, schauen Bohnen von oben an und wickeln Wolle wie die Bohne: Pflanzen bewegen sich, ganz langsam.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/forschen-im-garten"
+ ],
+ "plan": {
+  "grobziel": "Die Bewegung von Kletterpflanzen beobachten, zeichnen und beschreiben, wie sie eine Stütze finden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "die Pflanzenentwicklung beobachten und zeichnen"
+   }
+  },
+  "kinderziel": "Ich finde heraus, wie sich Bohnen und Ranken bewegen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer Bohne von oben",
+     "mass": "genau",
+     "inhalt": "die Richtung, in die sie sich windet,",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachfahren mit dem Finger auf der Pfeilkarte",
+     "erw": "und dazu beim Hopfen die andere Richtung zeigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer Ranke vor und nach dem sanften Streichen",
+     "mass": "sorgfältig",
+     "inhalt": "die Form der Ranke",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Bild vorher und einem nachher",
+     "erw": "und mit zwei Wörtern beschreiben, was anders ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem Wollfaden an einem Stab",
+     "mass": "in der richtigen Richtung",
+     "inhalt": "das Winden der Bohne",
+     "op": "nachbauen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Hand des Partnerkindes und der Wickelkarte",
+     "erw": "und erklären, was beim falschen Wickeln geschehen könnte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass Pflanzen sich bewegen, auch wenn man es kaum sieht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Pflanze bewegt sich …“",
+     "erw": "mit zwei Beispielen, Ranke und Bohne"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kann eine Pflanze etwas suchen?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt eine Bohne in die Mitte, die noch keine Stange erreicht hat, und eine Stange daneben. Wartet.\nFragt: „Kann eine Pflanze etwas suchen? Zeigt mit dem Daumen.“\nZeigt die Fotos von gestern, liest dazu den Vorlesetext.\nSagt: „Wenn sie sich bewegt, dann ganz langsam. Heute passen wir genau auf.“",
+    "kinder": "Zeigen mit dem Daumen, was sie glauben.\nVergleichen die Fotos: „Die Spitze war erst hier, dann dort.“\nVermuten: „Sie sucht den Stab.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Topf mit Stangenbohne, 1 Stab, 3 bis 5 ausgedruckte Fotos von gestern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Vorlesetext"
+     }
+    ],
+    "kommentar": "Die Fotos machen sichtbar, was im Klassenraum nicht zu sehen ist. So bekommt die Frage einen echten Anlass statt einer Behauptung."
+   },
+   {
+    "phase": "Die Ranke wird gestreichelt",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt jeder der 6 Gruppen einen Topf mit Ranke (Erbse oder Kürbis) hin.\nMacht vor: eine Ranke wird mit einem roten Faden am Stängel markiert, eine zweite bleibt ohne.\nSagt: „Streicht ganz sanft nur an der Ranke mit dem roten Faden, auf einer Seite, zehnmal. Danach fasst niemand mehr an.“\nNotiert die Uhrzeit an der Tafel.\nStellt nebenbei die Bohnen mit einem Pappteller darunter auf und malt die Stelle der Spitze an.",
+    "kinder": "Zeichnen beide Ranken „vorher“.\nEin Kind streicht sanft an der markierten Ranke, die anderen schauen.\nStellen den Topf an seinen Platz und merken sich die Uhr.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Töpfe mit rankender Erbse oder Kürbis, 6 rote Fäden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 1"
+     }
+    ],
+    "kommentar": "Eine gestreichelte und eine ungestreichelte Ranke machen den Vergleich fair. Gestrichen wird gleich am Anfang, damit die Pflanze bis zur zweiten Zeichnung Zeit hat.",
+    "auftrag": [
+     "9 Minuten",
+     "Streicht sanft an einer Ranke und zeichnet beide Ranken.",
+     "In der Vierergruppe, ein Kind streicht",
+     "Auftragskarten",
+     "Fertig, wenn das Bild „vorher“ gemalt ist.",
+     "Die Lehrkraft schaut die Zeichnungen an.",
+     "Ranke und Blatt, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Ranke mit rotem Faden zeichnen und das Wort „gestrichen“ dazu sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beide Ranken zeichnen und vermuten, welche sich verändern wird."
+     }
+    ]
+   },
+   {
+    "phase": "Von oben schauen: Wohin dreht die Bohne?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt jeder Gruppe eine Bohne hin, die sich schon um ihren Stab gewunden hat, möglichst niedrig.\nSagt: „Schaut von ganz oben. Fahrt mit dem Finger in der Luft die Windung von unten nach oben nach.“\nFragt: „Drehen alle gleich? Schaut zum Nachbartisch.“\nZeigt die Pfeilkarte und sagt: „Die Bohne dreht links herum.“\nZeigt das Hopfenfoto und erzählt: „Er dreht anders herum.“",
+    "kinder": "Beugen sich nacheinander über den Topf und fahren mit dem Finger nach.\nStellen fest: „Alle Bohnen drehen gleich.“\nLegen die Pfeilkarte neben den Topf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Töpfe mit gewundener Bohne am Stab, Korken auf jedem Stabende"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wickelkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fotos Bohne und Hopfen"
+     }
+    ],
+    "kommentar": "Von oben ist die Richtung eindeutig, von der Seite nicht. Weil alle Gruppen dieselbe Richtung finden, wird aus einer Beobachtung eine Regel.",
+    "auftrag": [
+     "10 Minuten",
+     "Findet heraus, in welche Richtung sich die Bohne dreht.",
+     "In der Vierergruppe, nacheinander von oben",
+     "Pfeilkarte",
+     "Fertig, wenn jedes Kind die Richtung in der Luft gezeigt hat.",
+     "Alle zeigen gleichzeitig.",
+     "Bohne von oben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den Finger auf der Pfeilkarte nachfahren und dann an der Bohne zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Richtung am Nachbartisch prüfen und die Merkkarte zum Hopfen lesen."
+     }
+    ]
+   },
+   {
+    "phase": "Wir wickeln wie die Bohne",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht vor: Die Stange steht in einer Knetkugel. Der Faden geht vorn nach rechts, hinten herum, links zurück und dabei nach oben.\nVerteilt je Paar einen Stab, Knete und einen Wollfaden.\nProbiert: ein Kind hält, eines wickelt, dann Tausch.\nFragt die schnellen Paare: „Was passiert, wenn man es falsch herum macht? Ihr beobachtet es an einer Testpflanze.“ Markiert eine Testbohne und wickelt nur deren Spitze vorsichtig falsch herum.",
+    "kinder": "Wickeln mit dem Faden um den Stab und sagen: „Vorn nach rechts, hinten herum.“\nVergleichen mit der Pfeilkarte von oben.\nVermuten, was die Testpflanze macht: „Sie dreht sich wieder zurück.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Holzstäbe mit Korken, 12 Knetkugeln, 12 Wollfäden, 1 Testbohne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wickelkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Merkkarte"
+     }
+    ],
+    "kommentar": "Das Wickeln übersetzt die Beobachtung in eine eigene Handlung. Die Testpflanze lässt eine Vermutung offen, die sich in den nächsten Tagen prüfen lässt.",
+    "auftrag": [
+     "8 Minuten",
+     "Wickelt den Faden wie die Bohne um die Stange.",
+     "Zu zweit, halten und wickeln, dann tauschen",
+     "Wickelkarte mit Pfeil",
+     "Fertig, wenn der Faden dreimal in die richtige Richtung herumgeht.",
+     "Von oben mit der Pfeilkarte prüfen",
+     "Wollfaden und Stab"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Partnerkind führt die Hand einmal mit, dann wickelt das Kind selbst nach der Karte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die Merkkarte lesen und vermuten, was bei falscher Richtung passiert."
+     }
+    ]
+   },
+   {
+    "phase": "Die Ranke noch einmal",
+    "min": 5,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Wie spät ist es? Wie lange ist das Streichen her?“\nSagt: „Schaut nur, fasst nichts an, und zeichnet nachher.“\nFragt: „Was ist anders? Was ist gleich geblieben?“\nZeigt an einer Bohne, ob die Spitze noch über dem gemalten Punkt steht.",
+    "kinder": "Zeichnen die Ranke „nachher“.\nVergleichen mit der Ranke ohne Faden: „Unsere ist gebogen, die andere nicht“ oder „Noch nicht zu sehen.“\nSehen, wohin die Bohnenspitze gewandert ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 1 und 2"
+     },
+     {
+      "typ": "frei",
+      "name": "die Töpfe und Pappteller vom Anfang"
+     }
+    ],
+    "kommentar": "Vorher und nachher liegen nebeneinander auf einem Blatt. Der Vergleich mit der ungestrichenen Ranke schützt vor Einbildung.",
+    "auftrag": [
+     "5 Minuten",
+     "Zeichnet die Ranke noch einmal und kreist bei Aufgabe 2 ein.",
+     "Jedes Kind für sich, Gruppe als Helfer",
+     "Pfeilkarte",
+     "Fertig, wenn beide Bilder gemalt sind.",
+     "Vergleich in der Gruppe",
+     "Blatt „Die Pflanze sucht“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Hat die Pflanze gesucht?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Testbohne und zwei Blätter: „Wessen Ranke hat sich verändert? Wessen nicht?“\nFragt: „Kann eine Pflanze etwas suchen? Zeigt noch einmal mit dem Daumen.“\nLässt Kinder den Satz sagen: „Die Pflanze bewegt sich …“\nVerabredet: „Wir schauen die Ranken morgen wieder an und die Testbohne jeden Tag.“",
+    "kinder": "Vergleichen ehrlich: „Bei uns hat man noch nichts gesehen.“\nErklären: „Die Bohne dreht, um die Stange zu finden.“\nNennen, was sie morgen nachsehen wollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Testbohne, Blätter der Kinder"
+     }
+    ],
+    "kommentar": "Auch „noch nichts zu sehen“ ist ein Ergebnis, das Geduld begründet. Der Termin morgen hält die Frage offen und ehrlich."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wir sind die Bohne",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Lässt in jeder Gruppe ein Kind als Stange stehen. Ein zweites geht als Bohne herum: „Die Stange bleibt an deiner linken Hand.“ Die anderen prüfen. Dann Tausch.\nDreht danach um: „Geht wie der Hopfen.“",
+   "kinder": "Gehen langsam um das Stangenkind und halten die Regel ein. Die anderen rufen „Stopp“, wenn die Richtung falsch ist. Sie gehen dann wie der Hopfen mit der Stange rechts.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Wickelkarte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Wickeln schnell ging. Die Kinder übertragen die Richtung von der Hand auf den ganzen Körper. Für das Stundenziel ist sie nicht nötig."
+  },
+  "material": "6 Töpfe mit rankender Zuckererbse oder kleinem Kürbis, 6 rote Fäden\n7 Töpfe mit Stangenbohne, schon um einen Stab gewunden (6 Gruppen, 1 Testbohne), dazu 1 junge Bohne ohne Stütze\n12 Stäbe mit Korken, 12 Knetkugeln, 12 Wollfäden, Pappteller, Stift\nFotos der Bohnenspitze von gestern, Blätter b1, Bleistifte",
+  "notizen": "Plan B\n– Keine Ranken-Töpfe: Ranken im Schulgarten oder an der Hecke streichen und nach der Stunde oder am nächsten Tag ansehen.\n– Bohnen noch zu klein: nur die Wollmodelle und Fotos nutzen, die Richtung an einer Zeichnung zeigen.\nErwartetes Ergebnis\n– Kürbisranken krümmen sich oft nach etwa 10 Minuten, andere Ranken brauchen länger. Bleibt nichts zu sehen, wird am nächsten Morgen nachgeschaut. Alle Stangenbohnen winden gleich herum.\nSicherheit\n– Bohnen und Hülsen kommen nicht in den Mund, rohe Gartenbohnen sind giftig.\n– Stäbe mit Korken sichern, Töpfe stehen auf dem Tisch, niemand läuft mit Stäben.\nOrganisation\n– Danach Händewaschen.",
+  "sachanalyse": "Die Bewegung der Windepflanzen\n– Die Spitze von Windepflanzen beschreibt kreisende Bewegungen, bis sie eine Stütze findet, an der sie sich nach oben windet [[uniulm]]\n– Die meisten Windepflanzen sind Linkswinder, zum Beispiel Stangenbohne und Ackerwinde [[uniulm]]\n– Von oben gesehen bewegen sich Linkswinder gegen den Uhrzeigersinn um ihre Stütze [[uniulm]]\n– Hopfen und windende Geißblätter winden dagegen anders herum, sie sind Rechtswinder [[uniulm]]\n– Schlingpflanzen wie Bohne, Hopfen und Winde suchen durch Windebewegungen Halt an benachbarten Stützen [[kill09 102]]\nDie Ranke\n– Eine Ranke sucht meist mit kreisenden Bewegungen [[sprankb]]\n– Auf der berührten Seite der Ranke sinkt der Zellinnendruck [[sprankb]]\n– Rankenpflanzen wandeln Sprossachsen oder Blätter zu Ranken um, bei Erbse und Wicke sind es Blätter [[kill09 102]]\nBeobachten\n– Eine Kürbisranke rollt sich schon etwa 10 Minuten nach einem streichenden Berühren mit dem Finger ein [[lkb 108]]\n– Berührte Ranken krümmen sich sichtbar in ungefähr 30 Minuten [[lkb 149]]\n– Bei Windepflanzen wie Bohne und Hopfen kann man beobachten, wie die Spitzen kreisen und eine Stütze finden [[lkb 149]]",
+  "lernvoraussetzungen": "Die Kinder kennen rechts und links noch nicht immer sicher. Sie haben schon Pflanzen gesät oder gegossen. Vorher und nachher zeichnen können sie mit Anleitung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge genau ansehen und in einer Zeichnung festhalten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vorsichtig mit Pflanzen umgehen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter Ranke, Stange und herum verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Pflanzen können sich nicht bewegen."
+    },
+    {
+     "t": "Die Bohne klettert, weil jemand sie anbindet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Pfeilkarte zum Nachfahren und Hand des Partnerkindes",
+     "art": "diff"
+    },
+    {
+     "t": "Hopfen und falsch herum als Zusatzfrage",
+     "art": "diff"
+    },
+    {
+     "t": "links herum am Körper zeigen und mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Töpfe und Fotos Wochen vorher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Stangenbohnen in 8 Töpfen säen, je ein Stab; sie sollen sich am Stundentag mindestens einmal herumgewunden haben",
+    "tage": 35
+   },
+   {
+    "t": "Zuckererbsen (oder Kürbis) in 6 Töpfen säen, mit Ranken zur Stunde",
+    "tage": 45
+   },
+   {
+    "t": "Vorher ausprobieren: an einer Ranke zehnmal sanft streichen und nach 10 und 30 Minuten nachsehen. Tut sich nichts, eine andere Pflanze oder junge Ranke nehmen.",
+    "tage": 7
+   },
+   {
+    "t": "Fotos der Bohnenspitze im Abstand von 10 Minuten über eine Stunde machen, genau von oben, und ausdrucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Kletterer zum Anschauen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stangenbohne",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/gartenbohne.webp"
+     },
+     {
+      "v": "Hopfen",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/hopfen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten: Ranke",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nur eine Ranke, ganz sanft",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Ranke mit Faden markieren",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Jetzt zeichnen",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Warten und nicht anfassen",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wickelkarte: so dreht die Bohne (von oben)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "vorn nach rechts, hinten herum, links zurück",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' font-family='sans-serif' font-size='18' fill='none' stroke='black' stroke-width='5' stroke-linecap='round'><circle cx='120' cy='120' r='16' fill='black'/><path d='M120 40A80 80 0 1 0 200 120'/><path d='M185 138L200 118L215 138'/></svg>"
+     },
+     {
+      "v": "Die Stange bleibt an der linken Hand",
+      "r": "",
+      "bild": "zeichen:links"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Merkkarte für die Erweiterung",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Der Hopfen dreht anders herum als die Bohne.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was passiert, wenn man die Bohne falsch herum wickelt?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Vorlesen zu den Fotos von gestern",
+    "art": "text",
+    "text": "Gestern habe ich die Spitze dieser Bohne fotografiert, alle zehn Minuten.\nSchaut die Fotos der Reihe nach an.\nWo ist die Spitze auf dem ersten Foto? Wo auf dem letzten?\nHat jemand die Pflanze angefasst? Nein."
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Kann eine Pflanze etwas suchen?\n\nDie Bohne kreist, bis sie eine Stange findet.\nSie dreht sich von oben gesehen links herum.\n\nDie Ranke krümmt sich nach dem Berühren.\n\nPflanzen bewegen sich. Ganz langsam."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Bohne und die Ranke stehen für alle Pflanzenbewegungen, die man nur mit Geduld sieht: Blüten, die sich öffnen, Blätter, die sich zum Licht drehen. An ihnen lässt sich lernen, dass Ruhe im Garten nicht Stillstand heißt.",
+   "gegenwart": "Die Kinder sehen Pflanzen als Dinge, die einfach dastehen. Viele haben Bohnenstangen oder Ranken am Zaun schon gesehen, ohne die Windungen zu beachten.",
+   "zukunft": "Darauf bauen später das Zuordnen von Kletterstrategien, das Bauen von Rankhilfen und das Verstehen, wie Pflanzen auf ihre Umwelt reagieren. Im Garten hilft die Richtung beim Anleiten der Bohnentriebe.",
+   "struktur": "Die Pflanze wächst und bewegt sich, weil sie Halt braucht. Die Bohne kreist, bis sie eine Stange findet, und windet dann in eine feste Richtung. Die Ranke reagiert auf Berührung. Beide Bewegungen verbinden Reiz oder Suche mit der Stütze.",
+   "zugang": "Die Frage „Kann eine Pflanze suchen?“ widerspricht dem Alltagsbild. Die Fotos vom Vortag, das sanfte Streichen und der Blick von oben machen die Antwort sichtbar und fühlbar.",
+   "reduktion": "Gezeigt werden nur Winden und Ranken, keine Haftwurzeln oder Haken. Warum sich die Zellen verändern, bleibt weg; „auf Berührung krümmt sich die Ranke“ genügt. Die Richtung „links herum“ ist für Klasse 2 an den Pfeil und an die Regel „Stange links“ gebunden, ohne Uhrzeigersinn.",
+   "bildung": "Die Kinder erfahren, dass Lebendiges auf seine Umgebung antwortet, auch wenn man es nicht gleich sieht. Sie erleben, dass Geduld und genaues Hinschauen Entdeckungen ermöglichen.",
+   "lernaufgabe": "„Finde heraus, ob die Bohne und die Ranke etwas suchen. Wohin dreht die Bohne, und was macht die Ranke nach dem Streichen?“ Die Aufgabe verlangt Hinschauen, Vergleichen und Warten statt Nachsprechen.",
+   "methodik": "Das Streichen kommt vor dem Gespräch über die Richtung, damit die Ranke während der Stunde reagieren kann. Die Richtung wird zuerst an echten Bohnen entdeckt und dann erst am Faden nachgebaut. Fotos vom Vortag ersetzen das Kreisen, das in einer Stunde schwer zu sehen ist.",
+   "diff": "Alle streichen, schauen und zeichnen. Basis: Pfeilkarte nachfahren, mit Partnerhand wickeln, Satzanfang. Erweitert: beide Ranken vergleichen, Hopfen und falsche Richtung bedenken. Die Lehrkraft gibt die Partnerhand den Kindern, die beim Nachfahren die Richtung noch verwechseln.",
+   "schwierig": "Die Ranke bewegt sich nicht sichtbar: Kinder zeichnen, was sie sehen, und schauen am nächsten Tag. Ein Kind drückt zu fest: Finger der Lehrkraft vormachen, eine neue Ranke nehmen. Rechts und links werden verwechselt: „Die Stange bleibt an der linken Hand“ am Körper zeigen.",
+   "momente": "Beim Zeichnen: Ist die Ranke nachher anders als vorher, und steht das auch bei der ungestrichenen Ranke? Beim Wickeln: Dreht das Kind von oben gesehen richtig? Beim Schlusssatz: Sagt es, dass die Pflanze sich bewegt, um Halt zu finden?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einer Bohne von oben genau die Richtung, in die sie sich windet, zeigen.",
+   "Die Schülerinnen und Schüler können an einer Ranke vor und nach dem sanften Streichen sorgfältig die Form der Ranke zeichnen.",
+   "Die Schülerinnen und Schüler können mit einem Wollfaden an einem Stab in der richtigen Richtung das Winden der Bohne nachbauen.",
+   "Die Schülerinnen und Schüler können am Ende der Stunde mit einem Beispiel erklären, dass Pflanzen sich bewegen, auch wenn man es kaum sieht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Ranke und die Bohne",
+   "s": {
+    "titel": "Die Pflanze sucht",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne die Ranke vorher und nachher.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "titel": "vorher\nnachher",
+     "n": 2,
+     "h": 68,
+     "rahmen": "voll",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "So sieht man die Bohne von oben. Kreise A oder B ein.",
+     "loesung": "A ist richtig. Die Bohne dreht sich links herum.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1ODAgMjUwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxOCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDAsMCknPjxjaXJjbGUgY3g9JzEyMCcgY3k9JzEyMCcgcj0nMTYnIGZpbGw9J2JsYWNrJy8+PHBhdGggZD0nTTEyMCA0MEE4MCA4MCAwIDEgMCAyMDAgMTIwJy8+PHBhdGggZD0nTTE4NSAxMzhMMjAwIDExOEwyMTUgMTM4Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDM0MCwwKSc+PGNpcmNsZSBjeD0nMTIwJyBjeT0nMTIwJyByPScxNicgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNMTIwIDQwQTgwIDgwIDAgMSAxIDQwIDEyMCcvPjxwYXRoIGQ9J00yNSAxMzhMNDAgMTE4TDU1IDEzOCcvPjwvZz48ZyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz48dGV4dCB4PScxMjAnIHk9JzIzNicgdGV4dC1hbmNob3I9J21pZGRsZSc+QTwvdGV4dD48dGV4dCB4PSc0NjAnIHk9JzIzNicgdGV4dC1hbmNob3I9J21pZGRsZSc+QjwvdGV4dD48L2c+PC9zdmc+",
+     "ratio": 0.43103448275862066,
+     "breite": 74,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1ODAgMjUwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxOCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDAsMCknPjxjaXJjbGUgY3g9JzEyMCcgY3k9JzEyMCcgcj0nMTYnIGZpbGw9J2JsYWNrJy8+PHBhdGggZD0nTTEyMCA0MEE4MCA4MCAwIDEgMCAyMDAgMTIwJy8+PHBhdGggZD0nTTE4NSAxMzhMMjAwIDExOEwyMTUgMTM4Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDM0MCwwKSc+PGNpcmNsZSBjeD0nMTIwJyBjeT0nMTIwJyByPScxNicgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNMTIwIDQwQTgwIDgwIDAgMSAxIDQwIDEyMCcvPjxwYXRoIGQ9J00yNSAxMzhMNDAgMTE4TDU1IDEzOCcvPjwvZz48ZyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz48dGV4dCB4PScxMjAnIHk9JzIzNicgdGV4dC1hbmNob3I9J21pZGRsZSc+QTwvdGV4dD48dGV4dCB4PSc0NjAnIHk9JzIzNicgdGV4dC1hbmNob3I9J21pZGRsZSc+QjwvdGV4dD48L2c+PGNpcmNsZSBjeD0nMTIwJyBjeT0nMTIwJyByPScxMDAnIHN0cm9rZT0nI2MwMCcgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9zdmc+",
+       "ratio": 0.43103448275862066
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe den Satz zu Ende: Die Pflanze bewegt sich …",
+     "loesung": "… langsam, um Halt zu finden.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

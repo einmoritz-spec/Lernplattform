@@ -220,7 +220,7 @@
      1,
      4
     ],
-    "lehrer": "Sammelt drei Fundstellen an der Tafel.\nVerteilt das Blatt „Barrierefrei? Unsere Schule prüfen“.\nLiest Toms Satz vor: „Wir tragen Kim einfach die Treppe hoch.“\nFragt: „Ist der Eingang dann barrierefrei?“ und lässt erst allein, dann zu zweit antworten.",
+    "lehrer": "Sammelt drei Fundstellen an der Tafel.\nVerteilt das Blatt „Kommt jedes Kind zurecht?“.\nLiest Toms Satz vor: „Wir tragen Kim einfach die Treppe hoch.“\nFragt: „Ist der Eingang dann barrierefrei?“ und lässt erst allein, dann zu zweit antworten.",
     "kinder": "Bearbeiten die Aufgaben, vergleichen mit dem Nachbarkind.\nSagen: „Nein, Kim braucht dann immer jemanden.“ „Eine Rampe wäre besser.“",
     "medien": [
      {
@@ -236,7 +236,7 @@
      "Kasten auf dem Blatt",
      "Fertig, wenn alle Aufgaben bearbeitet sind.",
      "Partnerkind prüft deine Begründung",
-     "Blatt Barrierefrei"
+     "Blatt „Kommt jedes Kind zurecht?“"
     ],
     "teile": [
      {
@@ -312,7 +312,7 @@
      3,
      4
     ],
-    "lehrer": "Lässt drei Gruppen ihre Modelle zeigen, die anderen stellen sie an die Fensterbank.\nFragt jedes Mal: „Geht es jetzt ohne fremde Hilfe?“ und „Für wen noch nicht?“\nSammelt Vorschläge, die man der Schulleitung geben kann, auf einem Blatt.",
+    "lehrer": "Lässt jede Gruppe ihr Modell in einer Minute zeigen. Danach kommt es an die Fensterbank.\nFragt jedes Mal: „Geht es jetzt ohne fremde Hilfe?“ und „Für wen noch nicht?“\nSammelt Vorschläge, die man der Schulleitung geben kann, auf einem Blatt.",
     "kinder": "Zeigen, erklären: „Die Lampe blinkt, wenn die Pause beginnt.“\nFragen nach: „Und jemand, der nicht gut sieht?“",
     "medien": [
      {
@@ -352,7 +352,7 @@
     "kommentar": "Die Frage am Ende greift den Einstieg auf und lenkt den Blick auf veränderbare Räume. Die ehrliche Auskunft verhindert falsche Erwartungen."
    }
   ],
-  "material": "Bild Eingang, Karte „barrierefrei“, 6 Auftragskarten (jede Gruppenkarte zweimal drucken), 6 Prüfblätter auf Klemmbrettern, Bleistifte\n2 Rollwagen mit je 2 Ranzen\nJe Gruppe (6): Karton, Schere, Klebeband, Stifte, Ideenkarten\n1 bis 2 Spielzeugautos, Vorschlagsblatt\nJe Kind: Blatt „Barrierefrei? Unsere Schule prüfen“",
+  "material": "Bild Eingang, Karte „barrierefrei“, 6 Auftragskarten (den Kartensatz zweimal drucken), 6 Prüfblätter auf Klemmbrettern, Bleistifte\n2 Rollwagen mit je 2 Ranzen\nJe Gruppe (6): Karton, Schere, Klebeband, Stifte, Ideenkarten\n1 bis 2 Spielzeugautos, Vorschlagsblatt\nJe Kind: Blatt „Kommt jedes Kind zurecht?“",
   "notizen": "Plan B\n– Kein Rollwagen: ein Stuhl mit Rollen oder ein Spielzeugwagen auf Höhe der Stufe zeigen, Prüfblatt wie geplant.\n– Schulhaus belegt: Weg auf Eingang, Klassentür und Flur kürzen.\nErwartete Ergebnisse\n– Typische Funde: Stufen am Eingang, schwere Türen, Schalter hoch, Gong nur als Ton, Aushänge nur als Schrift. Hängt vom Haus ab.\nSicherheit\n– Weg vorher selbst abgehen. Wagen nie auf Treppen. Türen nicht auf Personen schwingen lassen. Leise, Unterricht nicht stören.\nSensibel\n– Kinder mit Behinderung nicht als Beispiel vorführen und nicht befragen. Freiwillig dürfen sie erzählen.",
   "sachanalyse": "Barrierefreiheit\n– Barrierefrei heißt, dass Menschen mit Behinderung Gebäude, Verkehrsmittel, Geräte und Informationen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe finden, erreichen und nutzen können [[bgg4]]\n– Hilfsmittel dürfen sie dabei benutzen [[bgg4]]\n– Laut einem Beitrag von 2012 genügt die Mehrheit der Schulgebäude nicht den Standards der Barrierefreiheit [[gebsim12 2]]\nDazugehören\n– Inklusion heißt: Alle sind willkommen, verschieden und haben die gleichen Rechte [[gebsim12 1]]\n– Bei der Inklusion richtet die Schule ihre Bedingungen an den Bedürfnissen der Kinder aus, nicht umgekehrt [[gebsim12 2]]\n– In der Schule lernen dann Kinder mit und ohne Behinderung in einer Klasse [[bpbau]]\nRecht\n– Niemand darf wegen seiner Behinderung benachteiligt werden [[gg3]]\n– Die UN-Behindertenrechtskonvention hat Deutschland 2009 rechtsverbindlich anerkannt [[gebsim12 2]]",
   "lernvoraussetzungen": "Die Kinder kennen ihr Schulhaus, können in Gruppen Aufträge übernehmen und kurze Sätze notieren. Rücksicht beim Gehen im Haus ist verabredet.",
@@ -454,7 +454,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 2,
     "liste": [
      {
       "v": "Barrierefrei: allein finden, hinkommen und nutzen, ohne fremde Hilfe.",
@@ -493,6 +493,10 @@
      {
       "v": "Ein Licht, das beim Gong blinkt",
       "r": ""
+     },
+     {
+      "v": "Ein Griff oder Haken weiter unten",
+      "r": ""
      }
     ]
    }
@@ -522,7 +526,7 @@
    "zukunft": "Aus dem Prüfen wächst die Frage, wie Städte, Verkehr und Medien für alle gestaltet werden. Die Kinder üben, Missstände zu benennen und Vorschläge an Zuständige zu richten.",
    "struktur": "Eine Behinderung wird erst in Verbindung mit dem Raum zum Hindernis. Hilfe durch andere ersetzt die bauliche Lösung nicht. Jede Lösung kann für jemand anderen neue Probleme erzeugen.",
    "zugang": "Der beladene Rollwagen scheitert an denselben Stufen, an denen Räder scheitern, und zeigt das Problem ohne Rollenspiel. Der Fall Kim macht die Frage nach Hilfe oder Selbstständigkeit konkret.",
-   "reduktion": "Ausgewählt sind Stufen, Türen, Höhen, Töne und Schrift. Normen und Maße, Rechtsfolgen und weitere Behinderungsarten bleiben weg. Der Satz, oft sei das Gebäude das Problem, vereinfacht, weil auch Haltungen und Regeln zählen.",
+   "reduktion": "Ausgewählt sind Stufen, Türen, Höhen, Töne und Schrift. Normen und Maße, Rechtsfolgen und weitere Behinderungsarten bleiben weg. Die Stunde zeigt vor allem das Gebäude als Problem. Das vereinfacht, weil auch Haltungen und Regeln Menschen ausschließen können.",
    "methodik": "Der Gang geht als ganze Klasse, weil Aufsicht und Rücksicht gesichert sind und alle dasselbe sehen. Die Lösung entsteht erst nach dem Fall Kim, damit sie auf Selbstständigkeit zielt. Gebaut wird statt nur geredet, weil am Modell neue Fragen auftauchen.",
    "diff": "Alle prüfen, urteilen und bauen. Basis kreuzt Funde an, arbeitet mit Ideenkarten und begründet mit Satzanfang. Erweitert beschreibt Probleme beim Hören und Sehen, erfindet Lösungen und prüft Nebenwirkungen. Wer beim Gang nur mitläuft, bekommt den Stift für das Prüfblatt.",
    "schwierig": "Kinder wollen Rollstuhl spielen: freundlich auf den Wagen verweisen. Die Gruppe findet nichts: an einer Stelle gemeinsam fragen, ob ein kleines Kind den Griff erreicht. Kinder sagen „Kim kann ja getragen werden“: fragen, ob das jeden Tag angenehm wäre und wer gerade keine Zeit hat.",
@@ -541,7 +545,7 @@
   {
    "id": "b1",
    "klasse": "3",
-   "name": "Barrierefrei? Unsere Schule prüfen",
+   "name": "Kommt jedes Kind zurecht?",
    "kurz": "Hindernisse für Kinder mit Behinderung finden, Lösungen entwickeln und den Begriff barrierefrei begründet anwenden.",
    "von": "ab:sachunterricht/vielfalt#k3",
    "s": {

@@ -1,0 +1,841 @@
+{
+ "thema": "schulgarten/lebensraeume-biotope",
+ "titel": "Heiß, trocken, steinig: Wer will denn hier wohnen?",
+ "kurz": "Kinder messen an Stein, Erde und Polster, vergleichen Blätter, bauen ein Mini-Steinbeet und unterscheiden es vom grauen Kies.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/forschen-im-garten"
+ ],
+ "plan": {
+  "grobziel": "Trockene, sonnige Lebensräume im Garten untersuchen, ein Steinbeet bauen und seinen Wert für Tiere und Pflanzen erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "vielseitige Gartenelemente (Wiese, Hecke, Totholzhaufen, Trockensteinmauer etc.) und deren Funktion benennen"
+   }
+  },
+  "kinderziel": "Ich finde heraus, welche Pflanzen und Tiere auf heißen Steinen leben können und warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Stein, Erde und Pflanzenpolster",
+     "mass": "zur gleichen Zeit und auf gleiche Weise",
+     "inhalt": "die Temperatur",
+     "op": "messen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind am digitalen Thermometer und den Wörtern „wärmer“ und „kühler“",
+     "erw": "und die Unterschiede in Grad ausrechnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Thymian, Mauerpfeffer und Hauswurz im Vergleich zum Salat",
+     "mass": "genau",
+     "inhalt": "Merkmale, mit denen die Pflanzen an heiße, trockene Stellen angepasst sind,",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Merkmalkarten",
+     "erw": "und an einem Merkmal erklären, wie es beim Wassersparen hilft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe mit Schotter, Steinen und wenig Kompost",
+     "mass": "nach dem Bauplan",
+     "inhalt": "ein kleines Steinbeet",
+     "op": "bauen"
+    },
+    "th": [
+     "selbst",
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildschritten und festen Aufgaben",
+     "erw": "und die Plätze der Pflanzen mit der Sonne begründen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Gartenbildern",
+     "mass": "mit zwei Gründen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein blühendes Schotterbeet Tieren mehr bietet als eine graue Kiesfläche"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „In B findet man Nahrung, weil …“",
+     "erw": "und einen Vorschlag für den Schulgarten machen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist es am wärmsten?",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Führt an einem sonnigen Vormittag zu den drei Messstellen: eine sonnige Steinplatte, nackte Erde, ein dichtes Thymianpolster.\nFragt: „Wer würde hier wohnen wollen? Wo ist es am wärmsten?“ Lässt kurz die Hand über die Stellen halten, ohne zu berühren.\nLässt die Vermutung mit 1, 2, 3 auf dem Bogen ordnen.\nLegt die drei Thermometer auf und sagt: „Sie warten jetzt.“\nLegt ein Salatblatt und ein Hauswurzblatt nebeneinander auf den sonnigen Stein: „Die schauen wir später an.“",
+    "kinder": "Vermuten: „Der Stein“, „Die Erde, weil sie dunkel ist“.\nOrdnen mit Zahlen und sagen einem Nachbarkind den Grund.\nMerken sich, wo Salat und Hauswurz liegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 digitale Thermometer, 1 Salatblatt, 1 Blatt einer Hauswurz"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen, Aufgabe 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Messung beginnt sofort, damit die Geräte Zeit haben. Das Salatblatt läuft als stiller Versuch mit und bringt später den Vergleich, der alle überzeugt."
+   },
+   {
+    "phase": "Blätter unter der Lupe",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Gruppe Töpfe mit Thymian, Mauerpfeffer und Hauswurz, ein Salatblatt, Lupen und Handschuhe.\nSagt: „Fühlt nur mit Handschuhen am Mauerpfeffer, nichts in den Mund.“\nFragt an den Tischen: „Was ist anders als beim Salat?“\nSchreibt die Merkmalwörter an: klein, dick, behaart, Wachsschicht, flach im Polster.",
+    "kinder": "Fühlen und schauen mit der Lupe: „Die Hauswurz ist dick und fest.“ „Thymian hat winzige Blätter.“\nTragen die Merkmale in die Tabelle ein.\nVergleichen mit dem Salatblatt: groß und dünn.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Töpfe, 1 Salatblatt, 2 Lupen, Handschuhe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Pflanzenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Merkmalkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen, Aufgabe 2 und 3"
+     }
+    ],
+    "kommentar": "Der Salat ist der Gegenpol. Erst am Vergleich wird aus „dick“ ein Merkmal, das etwas bedeutet.",
+    "auftrag": [
+     "16 Minuten",
+     "Vergleicht die Blätter und schreibt ihre Merkmale auf.",
+     "In der Vierergruppe: zwei schauen, eines liest vor, eines schreibt",
+     "Merkmalkarten, Pflanzenkarten",
+     "Fertig, wenn alle vier Zeilen und eine Erklärung stehen.",
+     "Ein Kind je Gruppe nennt ein Merkmal.",
+     "Töpfe und Bogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Merkmalkarten zu den Töpfen legen und dann die Wörter abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich aufschreiben, welches Merkmal beim Wassersparen hilft und warum."
+     }
+    ]
+   },
+   {
+    "phase": "Ablesen: Stein, Erde, Polster",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Führt die Klasse zurück: Je zwei Gruppen lesen ein Thermometer ab, ohne es zu verschieben.\nSchreibt die drei Zahlen an und fragt: „Stimmt eure Vermutung?“\nFragt: „Warum ist es im Polster anders als auf dem Stein?“\nPrüft: Stein nur anfassen, wenn die Lehrkraft ihn gefühlt hat.",
+    "kinder": "Lesen ab und tragen die Zahlen ein.\nVergleichen mit der Rangfolge vom Anfang.\nVermuten: „Die Pflanzen machen Schatten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 3 Thermometer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen, Aufgabe 1"
+     }
+    ],
+    "kommentar": "Die eigenen Zahlen prüfen die eigene Vermutung. Die Frage nach dem Polster führt von der Wärme zum Beitrag der Pflanzen selbst.",
+    "auftrag": [
+     "10 Minuten",
+     "Lest die Thermometer ab und tragt die Grad ein.",
+     "Je zwei Gruppen an einem Thermometer",
+     "Vermutungszahlen auf dem Bogen",
+     "Fertig, wenn drei Zahlen notiert sind.",
+     "Vergleich an der Tafel",
+     "Forscherbogen, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ablesen und zeigen: „wärmer“ oder „kühler“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den Unterschied zwischen Stein und Polster ausrechnen."
+     }
+    ]
+   },
+   {
+    "phase": "Wir bauen ein Mini-Steinbeet",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht die fünf Schritte an einer Schale vor und zeigt: Nur das Pflanzloch bekommt etwas Kompost, sonst bleibt der Schotter mager.\nVerteilt Rollen: Schotterwart, Steinsetzer, Pflanzerin oder Pflanzer, Prüferin oder Prüfer.\nSchneidet die Pflanzballen bei Bedarf selbst klein.\nFragt während des Bauens: „Wohin soll die Hauswurz? Warum?“\nHält die Gießkanne und lässt nur ein wenig angießen.",
+    "kinder": "Bauen Schritt für Schritt: Scherbe, Schotter, Steine, Pflanzloch, Pflanzen.\nTreten nicht auf die Schalen und heben schwere Steine nicht allein.\nPrüfen: Ist das Loch frei, sind die Fugen erkennbar, steht die Schale gerade?",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schale mit Abzugsloch (30 cm), 1 Tonscherbe, etwa 4 Liter Kalkschotter 0–16, 3 faustgroße Steine, 1 Handvoll Kompost, je 1 Hauswurz, Mauerpfeffer, Thymian, Handschuhe, 1 Handschaufel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Pflanzenkarten"
+     }
+    ],
+    "kommentar": "Die Kinder handeln selbst, was sie vorher untersucht haben. Weniger Erde ist hier Absicht und wird dabei begründet.",
+    "auftrag": [
+     "28 Minuten",
+     "Baut nach den fünf Schritten ein kleines Steinbeet.",
+     "In der Vierergruppe mit festen Rollen",
+     "Bauplan mit Bildzeichen",
+     "Fertig, wenn drei Pflanzen in Löchern sitzen und Steine halb im Schotter sind.",
+     "Eine andere Gruppe prüft mit dem Bauplan.",
+     "Schale, Schotter, Steine, Pflanzen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schotterwart oder Pflanzkind: mit dem Bildschritt arbeiten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Steinsetzer oder Prüfkind: Plätze begründen: sonnigste Seite für welche Pflanze und warum."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Gärten: Wer findet hier etwas?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt die Bilder A und B auf.\nSagt: „Beides hat viel Stein. Wo würde eine Biene etwas finden, wo eine Eidechse ein Versteck?“\nSammelt Gründe an der Tafel.\nErzählt: „In Trockenmauern leben Eidechsen, manche Wildbienen nisten in den Ritzen. Grauer Kies mit wenigen Zierpflanzen bietet dagegen wenig.“",
+    "kinder": "Vergleichen zu zweit: „In B blüht viel.“ „In A gibt es nur Steine und einen Baum.“\nBegründen mit Nahrung und Versteck.\nSchreiben ihre Gründe auf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Gärten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen, Aufgabe 5"
+     }
+    ],
+    "kommentar": "Die beiden Bilder sehen auf den ersten Blick ähnlich aus, weil beide steinig sind. Der Unterschied liegt in den Lebewesen, nicht im Stein.",
+    "auftrag": [
+     "10 Minuten",
+     "Nennt zwei Gründe, warum B Tieren mehr bietet als A.",
+     "Zu zweit, dann in der Klasse",
+     "Bilder A und B, Satzanfang",
+     "Fertig, wenn zwei Gründe auf dem Bogen stehen.",
+     "Gründe an der Tafel vergleichen",
+     "Bilder und Bogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit dem Satzanfang „In B findet man Nahrung, weil …“ einen Grund sagen oder schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Gründe schreiben und einen Vorschlag für eine heiße Ecke der Schule machen."
+     }
+    ]
+   },
+   {
+    "phase": "Schild und Salatprobe",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Schreiben",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Holt die Klasse zum Stein mit den Blättern: „Was ist mit Salat und Hauswurz passiert?“\nLässt die Beobachtung aufschreiben.\nGibt jeder Gruppe ein Schildstäbchen: „Wo soll eure Schale stehen, und warum?“\nBegleitet beim Aufstellen an einem sonnigen Platz.",
+    "kinder": "Halten beide Blätter hoch: „Der Salat ist schlapp, die Hauswurz noch fest.“\nSchreiben den Schildsatz und stellen die Schale in die Sonne.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die beiden Blätter, 6 Schildstäbchen, 6 wasserfeste Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Schild zum Abschreiben"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen, Aufgabe 4"
+     }
+    ],
+    "kommentar": "Jetzt wird die Vermutung vom Wassersparen sichtbar. Das Schild zwingt zur Begründung und verbindet Forschung mit dem Ort im Garten.",
+    "auftrag": [
+     "9 Minuten",
+     "Vergleicht die Blätter und schreibt euer Schild.",
+     "In der Vierergruppe",
+     "Satzanfänge auf der Karte",
+     "Fertig, wenn das Schild steht und die Schale in der Sonne ist.",
+     "Eine Gruppe liest ihr Schild vor.",
+     "Blätter, Schild, Schale"
+    ]
+   },
+   {
+    "phase": "Reflexion: Karg und doch bewohnt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt die sechs Schalen in einen Kreis.\nFragt: „Wer will denn hier wohnen? Nennt ein Tier oder eine Pflanze und sagt, warum sie es kann.“\nFragt: „Jemand sagt: Wir schütten einfach grauen Kies vor die Schule. Was antwortest du?“\nDaumenprobe: „Ich kann erklären, warum ein kleines dickes Blatt hier hilft.“\nVerabredet das Nachschauen in zwei Wochen.",
+    "kinder": "Antworten: „Die Hauswurz, weil sie dicke Blätter hat.“ „Die Eidechse, weil sie Verstecke findet.“\nWidersprechen dem grauen Kies mit Gründen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 6 Schalen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Schalen stehen als Ergebnis vor den Kindern. Der Widerspruch gegen den grauen Kies prüft, ob sie die Sache übertragen können."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wohin mit welcher Pflanze?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt die vier Pflanzenkarten hin und nennt drei Orte: eine Mauerritze in voller Sonne, ein schattiges feuchtes Beet, ein Kalkschotterbeet.\nSagt: „Legt jede Pflanze an einen Ort und begründet.“",
+   "kinder": "Legen Thymian und Hauswurz in Ritze und Schotter, den Salat ins feuchte Beet. Begründen mit den Merkmalen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Pflanzenkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn eine Gruppe früh fertig ist. Die Merkmale werden auf neue Orte angewendet. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "material": "6 Schalen mit Abzugsloch (etwa 30 cm), 6 Tonscherben, etwa 25 Liter Kalkschotter 0–16, 18 faustgroße Steine, etwas reifer Kompost\n6 Hauswurz, 6 Mauerpfeffer, 6 Thymian in kleinen Töpfen (sie werden erst untersucht und danach eingepflanzt)\n3 digitale Thermometer, Salatblätter (8), 12 Lupen, Handschuhe für alle, 6 Handschaufeln, Gießkanne\n6 Schildstäbchen, wasserfeste Stifte, Blätter b1, Klemmbretter",
+  "notizen": "Plan B\n– Bedeckt oder kühl: Messen trotzdem, die Unterschiede sind dann kleiner; die Kinder notieren das Wetter. Das Salatblatt braucht dann länger, notfalls am Ende des Tages ansehen.\n– Kein Kalkschotter: Splitt oder Sand mit Steinen, im Schild als Modell benennen.\nErwartetes Ergebnis\n– Meist ist der sonnige Stein am wärmsten, das Polster am kühlsten. Der Salat welkt deutlich, die Hauswurz kaum.\nSicherheit\n– Mauerpfeffer nur mit Handschuhen, nichts in den Mund.\n– Heiße Steine prüft die Lehrkraft vor dem Anfassen. Schwere Steine nur mit zwei Händen, niemand wirft.\n– Händewaschen am Ende.\nOrganisation\n– Schalen nach zwei Wochen ansehen, nur bei längerer Trockenheit sparsam gießen.",
+  "sachanalyse": "Extreme Standorte\n– An extremen Standorten, etwa extrem trockenen oder heißen, brauchen Pflanzen und Tiere besondere Merkmale, um dort zu leben [[lkb 85–86]]\n– Besonders geeignet für solche Biotope sind südlich ausgerichtete, stark besonnte Bereiche wie Trockenmauern und Schotterbeete [[lkb 85–86]]\n– In die Fugen einer Trockenmauer passen zum Beispiel Thymian und Hauswurzarten [[lkb 86–87]]\nLeben zwischen Steinen\n– An heißen Tagen kann man die Temperaturen an Steinen, am Boden und in Pflanzenpolstern messen [[lkb 89]]\n– Die Pflanzen beeinflussen ihre Bedingungen auch selbst, zum Beispiel durch Beschattung [[lkb 89]]\n– Trockenmauern bieten Eidechsen Lebensraum, manche Wildbienen nisten in den Ritzen [[lkb 89]]\nSchotter ist nicht gleich Schotter\n– Wo wenig Erde und Wasser sind, können konkurrenzschwache, oft gefährdete Magerarten siedeln [[lkb 89]]\n– Pflanzen auf solchen Böden haben Anpassungen wie besondere Wuchsformen, starke Behaarung oder Wachsschichten [[lkb 90]]\n– Ein artenreiches Kalkschotterbeet ist etwas anderes als artenarme Flächen aus Kieseln oder gefärbtem Schotter mit wenigen Zierpflanzen [[lkb 90]]\n– Behaarte oder verkleinerte Blätter mit dicker Außenhaut schützen vor UV-Licht [[lkb 141]]",
+  "lernvoraussetzungen": "Die Kinder können Zahlen bis 100 lesen und vergleichen und in Gruppen mit Rollen arbeiten. Thermometer ablesen wird kurz vorgemacht. Pflanzennamen müssen sie nicht kennen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Ziffern am Thermometer ablesen und Unterschiede ausrechnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Pflanzen vorsichtig untersuchen und Regeln beachten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Sätze mit „weil“ bilden",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zwischen Steinen kann nichts leben."
+    },
+    {
+     "t": "Ein Schottergarten und ein Schotterbeet sind dasselbe."
+    },
+    {
+     "t": "Alle Pflanzen brauchen viel Erde und viel Wasser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Merkmalkarten und feste Bildschritte für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Differenz in Grad, Begründung und Stern-Aufgabe für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Polster, Mauerritze, mager, angepasst am Gegenstand klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Messstellen, Schotter und Pflanzen am Vortag prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Kalkschotter, Schalen mit Abzugsloch, Steine und die Stauden besorgen",
+    "tage": 14
+   },
+   {
+    "t": "Vorher ausprobieren: an einem sonnigen Vormittag die drei Stellen 25 Minuten messen. Ist kein Unterschied zu sehen, andere Stellen wählen (dunkler Stein, dichtes Polster).",
+    "tage": 3
+   },
+   {
+    "t": "Schotter auf sechs Eimer verteilen, Pflanzen wässern, Scherben und Handschuhe bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Salatblätter frisch besorgen und kühl lagern",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zwei Gärten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Garten A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260' font-family='sans-serif' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 150H395V255H5Z' fill='#ddd'/><ellipse cx='20' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='50' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='80' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='110' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='140' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='170' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='200' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='230' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='260' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='290' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='320' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='350' cy='165' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='35' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='65' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='95' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='125' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='155' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='185' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='215' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='245' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='275' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='305' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='335' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='365' cy='187' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='20' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='50' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='80' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='110' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='140' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='170' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='200' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='230' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='260' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='290' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='320' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='350' cy='209' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='35' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='65' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='95' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='125' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='155' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='185' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='215' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='245' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='275' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='305' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='335' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='365' cy='231' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='20' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='50' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='80' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='110' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='140' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='170' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='200' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='230' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='260' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='290' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='320' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><ellipse cx='350' cy='253' rx='11' ry='8' fill='#bbb' stroke-width='2'/><path d='M200 20L170 100h18l-30 60h84l-30-60h18z' fill='#777'/><path d='M200 160v22'/><text x='200' y='14' font-size='1'></text></svg>"
+     },
+     {
+      "v": "Garten B",
+      "r": "",
+      "bild": "bilder/schulgarten/lebensraeume/kalkschotterbeet.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bauplan Steinbeet",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Scherbe über das Loch",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "2 Schotter bis drei Finger unter den Rand",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "3 Große Steine halb eingraben",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "4 Pflanzlöcher mit etwas Kompost",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "5 Pflanzen, andrücken, einmal angießen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Merkmalkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "kleine Blätter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "dicke Blätter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "behaarte Blätter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "matte Wachsschicht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "flache Polster",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "dünne, große Blätter",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Drei Pflanzen und der Salat",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Thymian",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/thymian.webp"
+     },
+     {
+      "v": "Mauerpfeffer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5'><path d='M14 60L20 20M34 60L32 10M50 60L44 24'/><ellipse cx='14' cy='46' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='23' cy='40' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='14' cy='32' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='24' cy='27' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='18' cy='17' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='27' cy='46' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='39' cy='38' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='26' cy='30' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='38' cy='22' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='27' cy='16' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='33' cy='8' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='42' cy='48' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='54' cy='42' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='42' cy='32' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='52' cy='28' rx='5' ry='3.5' fill='#ccc'/><ellipse cx='44' cy='20' rx='5' ry='3.5' fill='#ccc'/></svg>"
+     },
+     {
+      "v": "Hauswurz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='#ddd' stroke='black' stroke-width='2'><path d='M32 32L42 25Q56 26 60 32Q56 38 42 39Z'/><path d='M32 32L45 32Q55 41 55 48Q48 51 36 44Z'/><path d='M32 32L42 40Q45 53 41 59Q34 57 28 44Z'/><path d='M32 32L36 44Q30 57 23 59Q19 53 22 40Z'/><path d='M32 32L28 44Q16 51 9 48Q9 41 19 32Z'/><path d='M32 32L22 39Q8 38 4 32Q8 26 22 25Z'/><path d='M32 32L19 32Q9 23 9 16Q16 13 28 20Z'/><path d='M32 32L22 24Q19 11 23 5Q30 7 36 20Z'/><path d='M32 32L28 20Q34 7 41 5Q45 11 42 24Z'/><path d='M32 32L36 20Q48 13 55 16Q55 23 45 32Z'/><path d='M32 32L40 30Q49 34 50 38Q46 42 37 39Z'/><path d='M32 32L39 36Q43 45 40 49Q35 49 31 40Z'/><path d='M32 32L34 40Q30 49 26 50Q22 46 25 37Z'/><path d='M32 32L28 39Q19 43 15 40Q15 35 24 31Z'/><path d='M32 32L24 34Q15 30 14 26Q18 22 27 25Z'/><path d='M32 32L25 28Q21 19 24 15Q29 15 33 24Z'/><path d='M32 32L30 24Q34 15 38 14Q42 18 39 27Z'/><path d='M32 32L36 25Q45 21 49 24Q49 29 40 33Z'/><path d='M32 32L36 29Q41 30 42 32Q41 34 36 35Z'/><path d='M32 32L36 35Q37 40 35 42Q33 41 31 36Z'/><path d='M32 32L30 36Q26 39 24 38Q24 35 28 32Z'/><path d='M32 32L28 32Q24 29 24 26Q26 25 30 28Z'/><path d='M32 32L31 28Q33 23 35 22Q37 24 36 29Z'/></svg>"
+     },
+     {
+      "v": "Salatblatt",
+      "r": "",
+      "bild": "zeichen:essen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Schild zum Abschreiben",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stell mich in die Sonne, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hier wohnen Pflanzen, die wenig Wasser brauchen: …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Heiß, trocken, steinig: Wer will denn hier wohnen?\n\nWärme                Stein      Erde      Polster\nVermutung            ___        ___        ___\ngemessen             ___        ___        ___\n\nAnpassungen: klein, dick, behaart, Wachsschicht\n\nBlühender Schotter: Nahrung und Versteck für viele.\nGrauer Kies mit wenigen Zierpflanzen: wenig zu finden."
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Steinbeet steht für alle Orte, die zuerst unwirtlich wirken und doch Spezialisten beherbergen: Mauerritzen, Kieswege, Dachränder. Wer hier nach Merkmalen und Bewohnern sucht, lernt, Lebensräume nicht nach ihrem Aussehen zu beurteilen.",
+   "gegenwart": "Viele Kinder kennen graue Kiesgärten vor Häusern und halten sie vielleicht für ordentlich oder pflegeleicht. Auf Wegen und Mauern haben manche schon Pflanzen aus Ritzen wachsen sehen.",
+   "zukunft": "Später werden Anpassungen an Wüste, Gebirge oder Wasser nach demselben Muster gelesen: Bedingung, Merkmal, Nutzen. Bei der Gestaltung von Gärten hilft die Unterscheidung von lebendigem und leerem Schotter.",
+   "struktur": "Sonne und wenig Wasser schaffen eine Bedingung. Manche Pflanzen haben Merkmale, die darauf antworten: kleine, dicke oder behaarte Blätter. Wo solche Pflanzen blühen und Fugen Verstecke bieten, finden auch Tiere etwas. Nackter Kies ohne Vielfalt bietet diese Kette nicht.",
+   "zugang": "Die Frage, wer auf heißen Steinen wohnen will, steht im Widerspruch zum Bild vom gemütlichen Zuhause. Messen, Fühlen und das welkende Salatblatt machen die Härte des Ortes erfahrbar.",
+   "reduktion": "Die Schale ist ein Modell; ein echtes Kalkschotterbeet braucht eine dicke Schicht und Fachbau, die hier nur erzählt werden. Ausgewählt sind drei Pflanzen. Fachwörter wie Kutikula und Verdunstung bleiben weg; „weniger Wasser geht verloren“ ist eine zulässige Vereinfachung für Klasse 3.",
+   "bildung": "Die Kinder erfahren, dass Vielfalt auch in kargen Ecken möglich ist und dass Menschen mit ihren Entscheidungen Leben fördern oder verdrängen. Sie erleben sich als Gärtnerinnen und Gärtner, die einen Lebensraum bauen können.",
+   "lernaufgabe": "„Finde heraus, was Pflanzen an einem heißen, trockenen Platz können, und baue ein Beet, in dem sie wachsen.“ Die Aufgabe verlangt Messen, Vergleichen, Begründen und Handeln und endet in einem Ding, das bleibt.",
+   "methodik": "Die Messung wird zuerst gestartet, damit sie während der Untersuchung läuft. Die Blätter werden vor dem Bauen untersucht, damit die Kinder beim Pflanzen wissen, warum diese drei. Die Bilder zweier Gärten kommen nach dem Bauen, weil sie dann an eigenen Schalen gemessen werden können.",
+   "diff": "Alle messen, vergleichen, bauen und begründen. Basis: Merkmalkarten, Bildschritte, Satzanfang, die Rollen Schotterwart oder Pflanzkind. Erweitert: Differenz in Grad, Erklärung zum Wassersparen, Steinsetzer oder Prüfkind, Sternaufgabe. Die Lehrkraft gibt die Basiskarten Gruppen, die nach drei Minuten noch kein Merkmalwort gesagt haben.",
+   "schwierig": "Die Messung zeigt wenig Unterschied: die Zahlen ehrlich notieren und die Hände über die Stellen halten. Kinder mischen Kompost in den ganzen Schotter: Pflanzlöcher zeigen und fragen, warum hier wenig Erde sein soll. Jemand meint, alles Steinige sei gut: beide Bilder nebeneinander und nach Blüten zählen lassen.",
+   "momente": "Beim Merkmalvergleich: Sagt das Kind nur „anders“ oder nennt es klein, dick, behaart? Beim Bauen: Lässt es den Schotter mager? Beim Zweigärtenbild: Begründet es mit Nahrung und Versteck oder nur mit „schöner“?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Stein, Erde und Pflanzenpolster zur gleichen Zeit und auf gleiche Weise die Temperatur messen.",
+   "Die Schülerinnen und Schüler können an Thymian, Mauerpfeffer und Hauswurz im Vergleich zum Salat genau Merkmale, mit denen die Pflanzen an heiße, trockene Stellen angepasst sind, beschreiben.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit Schotter, Steinen und wenig Kompost nach dem Bauplan ein kleines Steinbeet bauen.",
+   "Die Schülerinnen und Schüler können an zwei Gartenbildern mit zwei Gründen begründen, warum ein blühendes Schotterbeet Tieren mehr bietet als eine graue Kiesfläche."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen Steinbeet",
+   "s": {
+    "titel": "Wer wohnt auf heißen Steinen?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Vermute: 1 ist die wärmste Stelle. Miss dann und schreibe die Grad auf.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Messstelle",
+       "Vermutung",
+       "gemessen in °C"
+      ],
+      [
+       "Stein in der Sonne",
+       "",
+       "[z. B. 34]"
+      ],
+      [
+       "nackte Erde",
+       "",
+       "[z. B. 29]"
+      ],
+      [
+       "im Pflanzenpolster",
+       "",
+       "[z. B. 23]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "62,0,0",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Fühle und schaue genau. Schreibe auf, wie die Blätter sind.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Pflanze",
+       "So sind die Blätter"
+      ],
+      [
+       "Thymian",
+       "[klein, etwas behaart]"
+      ],
+      [
+       "Mauerpfeffer",
+       "[klein und dick]"
+      ],
+      [
+       "Hauswurz",
+       "[dick, glatt, als Rosette]"
+      ],
+      [
+       "Salat",
+       "[groß und dünn]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45,0",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welches Merkmal hilft beim Wassersparen? Erkläre an einer Pflanze.",
+     "loesung": "Der Mauerpfeffer hat kleine, dicke Blätter. Darin bleibt Wasser länger, und weniger Fläche gibt Wasser ab.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist nach einer Stunde in der Sonne mit dem Salatblatt passiert? Und mit dem Blatt der Hauswurz?",
+     "loesung": "Das Salatblatt ist schlapp und welk. Das Hauswurzblatt ist noch fest.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleiche Garten A und Garten B. Warum bietet B den Tieren mehr? Nenne zwei Gründe.",
+     "loesung": "In B gibt es viele verschiedene Blüten als Nahrung. Zwischen den Pflanzen und Steinen findet man Verstecke. In A sind fast nur Kiesel.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "3"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stern: Was würdest du an unserer Schule an einer heißen, sonnigen Stelle anlegen? Begründe.",
+     "loesung": "Zum Beispiel: ein Schotterbeet mit heimischen Pflanzen, weil dort Spezialisten wohnen können.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3"
+    }
+   ]
+  }
+ ]
+}

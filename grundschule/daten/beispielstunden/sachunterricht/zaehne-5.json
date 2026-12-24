@@ -190,8 +190,8 @@
      2,
      4
     ],
-    "lehrer": "Stellt vier Gläser mit den Bildkarten Wasser, Spucke, H-Milch und Zahnbox auf. In das Milchglas kommt kalte H-Milch, in das Wasserglas Wasser.\nSagt: „Wo soll Toms Zahn warten, bis die Zahnärztin ihn sieht? Zeigt eurem Partner ein Bild.“\nLässt die Kinder mit den Fingern 1 bis 4 wählen und fragt zwei Kinder nach dem Grund.\nLöst auf: „Zahnbox sehr gut. Kalte H-Milch geht auch, aber nur kurz. Wasser und Spucke machen die lebenden Teile schnell kaputt.“\nZeigt die Rettungsbox der Schule, ungeöffnet, und sagt, wo sie steht.",
-    "kinder": "Besprechen zu zweit und zeigen die Zahl ihres Glases.\nBegründen zum Beispiel: „Wasser ist sauber.“ Hören dann, warum das nicht reicht.\nMerken sich den Ort der Box.",
+    "lehrer": "Stellt vier Gläser mit den nummerierten Bildkarten auf: 1 Wasser, 2 Spucke, 3 H-Milch, 4 Zahnbox. In das Milchglas kommt kalte H-Milch, in das Wasserglas Wasser.\nSagt: „Wo soll Toms Zahn warten, bis die Zahnärztin ihn sieht? Zeigt eurem Partner ein Bild.“\nLässt die Kinder mit den Fingern 1 bis 4 wählen und fragt zwei Kinder nach dem Grund.\nLöst auf: „Zahnbox sehr gut. Kalte H-Milch geht auch, aber nur kurz. Wasser und Spucke machen die lebenden Teile schnell kaputt.“\nGreift die Idee vom Anfang auf: „Und vorher abwaschen? Nein! Nicht waschen, nicht abwischen. Auch dabei gehen die lebenden Teile kaputt.“ Hängt die Karte „Nicht waschen“ aus dem großen Plan an die Tafel.\nZeigt die Rettungsbox der Schule, ungeöffnet, und sagt, wo sie steht.",
+    "kinder": "Besprechen zu zweit und zeigen die Zahl ihres Glases.\nBegründen zum Beispiel: „Wasser ist sauber.“ Hören dann, warum das nicht reicht.\nSprechen nach: „Nicht waschen, in die Milch.“\nMerken sich den Ort der Box.",
     "medien": [
      {
       "typ": "karten",
@@ -201,6 +201,11 @@
      {
       "typ": "frei",
       "name": "4 Gläser, Wasser, etwas kalte H-Milch, Zahnrettungsbox der Schule"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Karte „Nicht waschen“"
      }
     ],
     "kommentar": "Die Entscheidung vor der Auflösung macht die verbreitete Idee „erst waschen“ sichtbar und ersetzt sie durch einen Grund.",
@@ -238,13 +243,18 @@
     "tz": [
      3
     ],
-    "lehrer": "Spielt mit zwei Kindern einmal vor: Tom sitzt, das zweite Kind holt „die Erwachsene“ (Stuhl mit Bild), das dritte rettet den Zahn an der Krone in den Milchbecher.\nBildet 8 Dreiergruppen und teilt Rollenkarten, Modellzahn auf einem Tuch und Becher mit kalter H-Milch aus.\nLässt dreimal spielen, nach jeder Runde Rollen wechseln: „Jeder ist einmal Zahnretter.“\nGeht herum und achtet auf den Griff, fragt: „Warum wäschst du ihn nicht?“",
-    "kinder": "Spielen dreimal mit getauschten Rollen.\nRufen: „Bitte komm, Tom hat einen Zahn verloren!“\nFassen den Zahn oben an und legen ihn in den Becher. Antworten: „Sonst gehen die lebenden Teile kaputt.“",
+    "lehrer": "Spielt mit zwei Kindern einmal vor: Tom sitzt, das zweite Kind holt „die Erwachsene“ (Stuhl mit Bild), das dritte fasst den Zahn an der Krone und legt ihn in den Milchbecher. Dann stehen alle auf: „Jetzt zum Zahnarzt!“\nBildet 8 Dreiergruppen und teilt Rollenkarten, Modellzahn auf einem Tuch und Becher mit kalter H-Milch aus.\nLässt dreimal spielen, nach jeder Runde Rollen wechseln: „Jeder ist einmal Zahnretter.“\nGeht herum und achtet auf den Griff, fragt: „Warum wäschst du ihn nicht?“",
+    "kinder": "Spielen dreimal mit getauschten Rollen.\nRufen: „Bitte komm, Tom hat einen Zahn verloren!“\nFassen den Zahn oben an und legen ihn in den Becher. Stehen auf und sagen: „Jetzt zum Zahnarzt!“\nAntworten: „Sonst gehen die lebenden Teile kaputt.“",
     "medien": [
      {
       "typ": "karten",
       "ref": "k4",
       "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten in Reihenfolge (nur Basis)"
      },
      {
       "typ": "frei",
@@ -258,13 +268,13 @@
      "Zu dritt",
      "Rollenkarten mit Bildzeichen, die Lehrkraft",
      "Fertig, wenn jedes Kind einmal Zahnretter war.",
-     "Die Gruppe prüft: oben angefasst, in die Milch, Hilfe geholt",
+     "Die Gruppe prüft: Hilfe geholt, oben angefasst, in die Milch, zum Zahnarzt",
      "Rollenspiel mit Modellzahn"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Spielt mit den Bildkarten aus dem Vorspiel: ein Kind zeigt die Karte, die jetzt dran ist, und die anderen spielen sie."
+      "t": "Bekommt die vier Bildkarten in der richtigen Reihenfolge auf den Tisch und tippt vor jedem Schritt auf die passende Karte."
      },
      {
       "n": "Erweitert",
@@ -286,13 +296,18 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt jeder Gruppe die vier Bildkarten gemischt: „Legt sie in die richtige Reihenfolge.“\nGeht herum und lässt ein Kind den Plan von links nach rechts „vorlesen“.",
-    "kinder": "Ordnen die Karten: Hilfe holen, oben anfassen, in Milch oder Box, zum Zahnarzt.\nSprechen die vier Schritte.",
+    "lehrer": "Gibt jeder Gruppe die vier Schrittkarten gemischt: „Legt sie in die richtige Reihenfolge.“ Wer fertig ist, bekommt „Nicht waschen“ dazu.\nGeht herum und lässt ein Kind den Plan von links nach rechts „vorlesen“.\nHängt danach den großen Bildplan auf. Die Gruppen vergleichen.",
+    "kinder": "Ordnen die Karten: Hilfe holen, oben anfassen, in Milch oder Box, zum Zahnarzt.\nSprechen die vier Schritte.\nVergleichen mit dem großen Plan.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k2",
       "name": "Bildkarten zum Ordnen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Großer Bildplan zum Vergleichen"
      }
     ],
     "kommentar": "Aus dem Spiel wird eine Reihenfolge, die man ansehen kann. Sie ist die Vorlage für den Plan an der Wand.",
@@ -322,7 +337,7 @@
     "soz": [
      "kl"
     ],
-    "ort": "Sitzkreis",
+    "ort": "am Platz",
     "methoden": [
      "Kreisgespräch",
      "Aufgaben bearbeiten",
@@ -333,7 +348,7 @@
      2,
      4
     ],
-    "lehrer": "Hängt die großen Bildkarten auf und lässt vier Kinder je einen Schritt sagen.\nFragt: „Mira sagt: Ich wasche den Zahn erst, er ist schmutzig. Was sagst du ihr?“\nTeilt das Zahnretter-Blatt aus und liest die zwei Aufträge vor.\nDaumenprobe: „Ich weiß, was ich tun kann, wenn ein Zahn ausgeschlagen ist.“\nGibt die Elterninfo mit.",
+    "lehrer": "Zeigt auf den großen Bildplan und lässt vier Kinder je einen Schritt sagen.\nFragt: „Mira sagt: Ich wasche den Zahn erst, er ist schmutzig. Was sagst du ihr?“\nTeilt das Zahnretter-Blatt aus und liest die zwei Aufträge vor.\nDaumenprobe: „Ich weiß, was ich tun kann, wenn ein Zahn ausgeschlagen ist.“\nGibt die Elterninfo mit.",
     "kinder": "Sprechen die Schritte am Plan.\nErklären: „Nicht waschen. Er muss in die Milch.“\nMalen die Krone an und kreisen Box und Milch ein.\nZeigen mit dem Daumen.",
     "medien": [
      {
@@ -355,8 +370,8 @@
     "kommentar": "Die Antwort an Mira prüft, ob der Grund verstanden ist. Der Plan bleibt im Klassenzimmer, das Blatt geht mit nach Hause."
    }
   ],
-  "material": "Lehrkraft: 1 großer Modellzahn mit Wurzel, 4 Gläser, Wasser, 1 Packung kalte H-Milch, Zahnrettungsbox der Schule (ungeöffnet), weißes Tuch, 1 Stuhl mit Bild „Erwachsene“\nJe Paar: 1 Modellzahn (12 Stück) für die Erkundung\nJe Gruppe (8): 1 Modellzahn, 1 Tuch, 1 kleiner Becher mit Deckel und H-Milch, Rollenkarten, 4 Bildkarten\nJe Kind: Zahnretter-Blatt, Stifte",
-  "notizen": "Plan B\n– Kein Modellzahn: weißen Stein, unten mit Stift als „Wurzel“ markiert.\n– Zeit knapp: nur zwei Spielrunden, das dritte Kind spielt beim Bildplan mit.\nErwartetes Ergebnis\n– Reihenfolge: Hilfe holen, oben anfassen, in Milch oder Box, zum Zahnarzt.\nSicherheit und Ernstfall\n– Milch wird nicht getrunken. Kind mit Milcheiweißallergie nimmt den Becher mit Wasser nur zum Zeigen der Bewegung.\n– Kinder fassen kein Blut an. Im Ernstfall versorgen Erwachsene zuerst das Kind und heben den Zahn mit einer Kompresse auf.\n– Die Box der Schule nicht für die Übung öffnen, Haltbarkeit prüfen.\n– Auch ein ausgeschlagener Milchzahn geht mit zur Praxis, dort wird entschieden.",
+  "material": "Lehrkraft: 1 großer Modellzahn mit Wurzel, 4 Gläser, Wasser, 1 Packung kalte H-Milch, Zahnrettungsbox der Schule (ungeöffnet), weißes Tuch, 1 Stuhl mit Bild „Erwachsene“\nJe Paar: 1 Modellzahn (12 Stück) für die Erkundung\nJe Gruppe (8): 1 Modellzahn, 1 Tuch, 1 kleiner Becher mit Deckel und H-Milch, Rollenkarten, 5 Bildkarten (4 Schritte und „Nicht waschen“)\nJe Kind: Zahnretter-Blatt, Stifte",
+  "notizen": "Plan B\n– Kein Modellzahn: weißen Stein, unten mit Stift als „Wurzel“ markiert.\n– Zeit knapp: nur zwei Spielrunden, das dritte Kind spielt beim Bildplan mit.\nErwartetes Ergebnis\n– Reihenfolge: Hilfe holen, oben anfassen, in Milch oder Box, zum Zahnarzt.\nSicherheit und Ernstfall\n– Milch wird nicht getrunken. Ein Kind mit Milcheiweißallergie fasst keine Milch an und spielt mit einem leeren Becher, auf den eine Milchtüte gemalt ist. Kein Wasser nehmen, das wäre das falsche Vorbild.\n– Modellzähne danach abspülen, die Milch wegschütten.\n– Kinder fassen kein Blut an. Im Ernstfall versorgen Erwachsene zuerst das Kind und heben den Zahn mit einer Kompresse auf.\n– Die Box der Schule nicht für die Übung öffnen, Haltbarkeit prüfen.\n– Auch ein ausgeschlagener Milchzahn geht mit zur Praxis, dort wird entschieden.",
   "sachanalyse": "Ein ausgeschlagener Zahn\n– Ein ausgeschlagener Zahn lässt sich nur dann erfolgreich wieder einsetzen, wenn die Zellen auf der Wurzeloberfläche überleben [[dguvzahn]]\n– Nur die Zahnrettungsbox enthält die Nährstoffe, die die Zellen außerhalb des Mundes länger überleben lassen, etwa 24 Stunden [[dguvzahn]]\n– Kalte H-Milch ist eine Ersatzlösung für deutlich kürzere Zeit: Darin können die Zellen etwa zwei Stunden überleben [[dguvzahn]]\n– Speichel und Wasser führen rasch zum Zelltod und eignen sich nicht zum Aufbewahren [[dguvzahn]]\n– Die Zahnwurzel wird nicht berührt, der Zahn wird weder gereinigt noch desinfiziert [[dguvzahn]]\n– Spätestens nach zwei Stunden soll die zahnärztliche Behandlung beginnen oder der Zahn in eine Rettungsbox umgelagert werden [[dguvzahn]]\nErste Hilfe in der Schule\n– Vorrang hat immer die sofortige Versorgung der verletzten Person, erst danach werden Zähne gesucht und gelagert [[dguvzahn]]\n– Wo Zahnunfälle zu erwarten sind, etwa in Schulen, sollten Zahnrettungsboxen vorgehalten werden [[dguvzahn]]\n– Zahnunfälle sind häufig: Über die Hälfte aller Kinder und Jugendlichen hat bis zum 17. Lebensjahr eine Zahnverletzung durch Unfall [[dguvzahn]]\nKrone und Wurzel\n– Die Zahnkrone ist der im Mund sichtbare Teil, die Zahnwurzel steckt im Kieferknochen [[iqzah]]\n– Schneide- und Eckzähne haben meist nur eine Wurzel, Backenzähne bis zu vier [[iqzah]]",
   "lernvoraussetzungen": "Die Kinder kennen Wackelzähne und Zahnlücken aus eigener Erfahrung. Lesen ist nicht nötig, die Bildkarten tragen die Schritte. Kurze Rollenspiele mit klaren Aufgaben sind möglich.",
   "lv": {
@@ -452,12 +467,12 @@
      {
       "v": "Oben anfassen",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 10c6-4 10 0 14 0s8-4 14 0c6 4 5 14 2 20c-2 6-2 24-7 24c-4 0-3-16-9-16s-5 16-9 16c-5 0-5-18-7-24c-3-6-4-16 2-20z'/><path d='M14 30h36' stroke-dasharray='3 4'/><path d='M4 14l12 6M16 20l-7 0M16 20l-2-7'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 10c6-4 10 0 14 0s8-4 14 0c6 4 5 14 2 20c-2 6-2 24-7 24c-4 0-3-16-9-16s-5 16-9 16c-5 0-5-18-7-24c-3-6-4-16 2-20z'/><path d='M14 30h36' stroke-dasharray='3 4'/><path d='M1 13h9a6 6 0 0 1 0 12H1M63 13h-9a6 6 0 0 0 0 12h9'/></svg>"
      },
      {
       "v": "In Milch oder Box",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 22l6-12h12l6 12v36H20z'/><path d='M20 22h24'/><path d='M32 32c-4 6-7 9-7 13a7 7 0 0 0 14 0c0-4-3-7-7-13z'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 24l5-10h11l5 10v34H5z'/><path d='M5 24h21'/><path d='M15.5 33c-3 5-5 7-5 10a5 5 0 0 0 10 0c0-3-2-5-5-10z'/><rect x='36' y='27' width='24' height='31' rx='3'/><rect x='40' y='19' width='16' height='8' rx='2'/><path d='M48 34v16M40 42h16'/></svg>"
      },
      {
       "v": "Zum Zahnarzt",
@@ -467,7 +482,7 @@
      {
       "v": "Nicht waschen",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 14l4 42h20l4-42z'/><path d='M20 26q6-4 12 0t12 0'/><path d='M8 8l48 48' stroke-width='5'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 8h24q10 0 10 10v4M14 8V3M9 3h10M34 22h12'/><path d='M36 27v3M44 27v3M40 32v3'/><path d='M30 40c3-2 6 0 10 0s7-2 10 0c3 2 3 7 1 10c-1 3-1 11-4 11c-2 0-2-7-7-7s-5 7-7 7c-3 0-3-8-4-11c-2-3-2-8 1-10z'/><path d='M6 58L58 8' stroke-width='5'/></svg>"
      }
     ]
    },
@@ -487,17 +502,22 @@
      {
       "v": "Oben anfassen",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 10c6-4 10 0 14 0s8-4 14 0c6 4 5 14 2 20c-2 6-2 24-7 24c-4 0-3-16-9-16s-5 16-9 16c-5 0-5-18-7-24c-3-6-4-16 2-20z'/><path d='M14 30h36' stroke-dasharray='3 4'/><path d='M4 14l12 6M16 20l-7 0M16 20l-2-7'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 10c6-4 10 0 14 0s8-4 14 0c6 4 5 14 2 20c-2 6-2 24-7 24c-4 0-3-16-9-16s-5 16-9 16c-5 0-5-18-7-24c-3-6-4-16 2-20z'/><path d='M14 30h36' stroke-dasharray='3 4'/><path d='M1 13h9a6 6 0 0 1 0 12H1M63 13h-9a6 6 0 0 0 0 12h9'/></svg>"
      },
      {
       "v": "In Milch oder Box",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 22l6-12h12l6 12v36H20z'/><path d='M20 22h24'/><path d='M32 32c-4 6-7 9-7 13a7 7 0 0 0 14 0c0-4-3-7-7-13z'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 24l5-10h11l5 10v34H5z'/><path d='M5 24h21'/><path d='M15.5 33c-3 5-5 7-5 10a5 5 0 0 0 10 0c0-3-2-5-5-10z'/><rect x='36' y='27' width='24' height='31' rx='3'/><rect x='40' y='19' width='16' height='8' rx='2'/><path d='M48 34v16M40 42h16'/></svg>"
      },
      {
       "v": "Zum Zahnarzt",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14c5-3 8 0 11 0s6-3 11 0c5 3 4 11 2 16c-2 5-1 18-5 18c-3 0-3-12-8-12s-5 12-8 12c-4 0-3-13-5-18c-2-5-3-13 2-16z'/><circle cx='48' cy='20' r='9'/><path d='M48 29v28'/></svg>"
+     },
+     {
+      "v": "Nicht waschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 8h24q10 0 10 10v4M14 8V3M9 3h10M34 22h12'/><path d='M36 27v3M44 27v3M40 32v3'/><path d='M30 40c3-2 6 0 10 0s7-2 10 0c3 2 3 7 1 10c-1 3-1 11-4 11c-2 0-2-7-7-7s-5 7-7 7c-3 0-3-8-4-11c-2-3-2-8 1-10z'/><path d='M6 58L58 8' stroke-width='5'/></svg>"
      }
     ]
    },
@@ -510,22 +530,22 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Wasser",
+      "v": "1 Wasser",
       "r": "",
       "bild": "zeichen:wasser"
      },
      {
-      "v": "Spucke",
+      "v": "2 Spucke",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 26q22-18 44 0q-22 30-44 0z'/><path d='M10 26h44'/><path d='M24 46q-4 7 0 9t4-3zM40 46q-4 7 0 9t4-3z'/></svg>"
      },
      {
-      "v": "H-Milch",
+      "v": "3 H-Milch",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 22l6-12h12l6 12v36H20z'/><path d='M20 22h24'/><path d='M32 32c-4 6-7 9-7 13a7 7 0 0 0 14 0c0-4-3-7-7-13z'/></svg>"
      },
      {
-      "v": "Zahnbox",
+      "v": "4 Zahnbox",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='14' y='20' width='36' height='36' rx='4'/><rect x='18' y='9' width='28' height='11' rx='2'/><path d='M32 29v18M23 38h18'/></svg>"
      }
@@ -552,7 +572,7 @@
      {
       "v": "Zahnretter: Fass den Zahn oben an. In die Milch.",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 10c6-4 10 0 14 0s8-4 14 0c6 4 5 14 2 20c-2 6-2 24-7 24c-4 0-3-16-9-16s-5 16-9 16c-5 0-5-18-7-24c-3-6-4-16 2-20z'/><path d='M14 30h36' stroke-dasharray='3 4'/><path d='M4 14l12 6M16 20l-7 0M16 20l-2-7'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 10c6-4 10 0 14 0s8-4 14 0c6 4 5 14 2 20c-2 6-2 24-7 24c-4 0-3-16-9-16s-5 16-9 16c-5 0-5-18-7-24c-3-6-4-16 2-20z'/><path d='M14 30h36' stroke-dasharray='3 4'/><path d='M1 13h9a6 6 0 0 1 0 12H1M63 13h-9a6 6 0 0 0 0 12h9'/></svg>"
      }
     ]
    },
@@ -570,7 +590,7 @@
    }
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Anruf bei der Zahnärztin",
+   "phase": "Didaktische Reserve: Was sage ich der Erwachsenen?",
    "min": 5,
    "soz": [
     "pa"
@@ -582,19 +602,14 @@
    "tz": [
     3
    ],
-   "lehrer": "Spielt am Spielzeugtelefon die Praxis: „Praxis Dr. Sommer, was ist passiert?“\nLässt Paare üben: Ein Kind meldet Tom, das andere fragt nach Name und Ort.",
-   "kinder": "Sagen: „Tom ist gefallen. Ein Zahn ist raus. Er liegt in Milch. Wir sind an der Schule.“\nWechseln die Rollen.",
-   "medien": [
-    {
-     "typ": "frei",
-     "name": "je Paar 1 Bauklotz als Telefon"
-    }
-   ],
-   "kommentar": "Überträgt den Ablauf auf das Berichten, was zum Holen von Hilfe gehört. Lohnt sich, wenn das Spiel schnell lief."
+   "lehrer": "Spielt eine Lehrkraft auf dem Schulhof: „Was ist denn passiert?“\nLässt Paare üben: Ein Kind holt Hilfe und berichtet, das andere fragt: „Wer? Was? Wo ist der Zahn?“",
+   "kinder": "Sagen: „Tom ist gefallen. Ein Zahn ist raus. Er liegt in der Milch.“\nWechseln die Rollen.",
+   "medien": [],
+   "kommentar": "Beim Holen von Hilfe muss das Kind sagen können, was passiert ist und wo der Zahn ist. Lohnt sich, wenn das Spiel schnell lief."
   },
   "dida": {
    "exemplar": "Am ausgeschlagenen Zahn lernen die Kinder ein Muster für Notfälle: ruhig bleiben, Hilfe holen, wenige Handgriffe richtig tun, nichts verschlimmern. Dasselbe Muster gilt später bei Verbrennungen oder Stürzen.",
-   "gegenwart": "Sechs- und Siebenjährige rennen, klettern und fallen auf dem Schulhof. Viele haben gerade Wackelzähne und Lücken und reden gern darüber. Dass ein herausgeschlagener Zahn gerettet werden kann, wissen die wenigsten.",
+   "gegenwart": "Sechs- und Siebenjährige rennen, klettern und fallen auf dem Schulhof. Viele haben gerade Wackelzähne und Lücken. Darum muss vorab geklärt werden: Der Wackelzahn fällt von selbst aus, der ausgeschlagene Zahn ist ein Notfall.",
    "zukunft": "In höheren Klassen folgen der Notruf, die Versorgung von Wunden und die stabile Seitenlage. Die hier geübte Haltung, erst Hilfe zu holen und dann überlegt zu handeln, ist dafür die Grundlage.",
    "struktur": "Die Rettung hängt an den lebenden Teilen auf der Wurzel. Darum darf man die Wurzel nicht berühren, den Zahn nicht waschen und ihn nicht trocken liegen lassen. Die Zeit ist knapp, deshalb gehört der schnelle Weg zur Praxis dazu.",
    "zugang": "Die Geschichte von Tom wirft eine Frage auf, die die Kinder sofort beantworten wollen. Der Modellzahn lässt sich anfassen, die vier Gläser fordern eine Wahl, das Rollenspiel macht den Ablauf körperlich.",

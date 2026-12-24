@@ -1,0 +1,709 @@
+{
+ "thema": "mathe/sachaufgaben",
+ "titel": "24 : 4 sucht eine Geschichte: Unser Buch zum Knobeln",
+ "kurz": "Die Kinder schreiben zu gezogenen Rechnungen eigene Geschichten, lassen sie von Testlesern nachlegen und sammeln sie im Klassenbuch.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Zu Rechenaufgaben passende Sachsituationen erfinden, mit Material prüfen und begründet überarbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-4",
+    "t": "zu Rechenaufgaben passende Sachsituationen zuordnen und begründen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute schreibe ich eine Geschichte, die genau zu meiner Rechnung passt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Geschichten zur selben Rechnung",
+     "mass": "richtig",
+     "inhalt": "mit Material",
+     "op": "prüfen",
+     "nach": "welche Geschichte zur Rechnung 12 minus 5 passt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nachlegen mit Murmeln",
+     "erw": "und in einem Weil-Satz begründen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den drei Zeichen für gute Geschichten",
+     "mass": "vollständig",
+     "inhalt": "eine eigene Geschichte zu einer Rechenkarte",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Bild und Satzanfängen",
+     "erw": "mit zwei Rechenschritten oder einer Zahl zu viel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Testleser mit Plättchen",
+     "mass": "genau",
+     "inhalt": "die Geschichte eines anderen Kindes nachlegen und die passende Rechnung",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nachlegen Schritt für Schritt",
+     "erw": "auch ohne die Zahl auf der Rechenkarte zu kennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Rat des Testlesers",
+     "mass": "gezielt",
+     "inhalt": "die eigene Geschichte",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an einer Stelle, auf die das Partnerkind zeigt",
+     "erw": "an mehreren Stellen und mit Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Geschichten zu 12 − 5",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „12 − 5“ an die Tafel.\nLiest Geschichte 1 vor (Tafelkarte): „Lena hat 12 Murmeln. Tom hat 5 Murmeln. Wie viele haben beide?“\nLiest Geschichte 2 vor: „Lena hat 12 Murmeln. Sie verschenkt 5. Wie viele bleiben ihr?“\nLässt zwei Kinder beide Geschichten mit Murmeln nachspielen und fragt: „Welche passt zu 12 − 5? Woher wisst ihr das?“\nSagt das Ziel: „Heute schreibt jeder eine Geschichte, die wirklich zu seiner Rechnung passt.“",
+    "kinder": "Lesen die Rechnung.\nHören beide Geschichten.\nSpielen nach: Bei Geschichte 1 werden Murmeln dazugelegt, bei Geschichte 2 weggenommen.\nErklären: „Bei der ersten rechnet man plus. Die zweite passt, weil Lena etwas weggibt.“\nWiederholen: „Die Geschichte muss zur Rechnung passen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Murmeln oder Plättchen, 2 Schalen"
+     }
+    ],
+    "kommentar": "Zwei Geschichten mit denselben Zahlen zeigen, dass die Zahlen allein nicht reichen. Die gespielte Handlung entscheidet, welche Rechnung passt."
+   },
+   {
+    "phase": "Unsere drei Zeichen für gute Geschichten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Was braucht eine Rechengeschichte, damit ein anderes Kind sie rechnen kann?“\nSammelt Antworten und ordnet sie zu drei Zeichen: Überschrift und Anfang (Buch), Frage (Fragezeichen), Handlung passt zur Rechnung (zwei Pfeile).\nLässt die drei Zeichen als große Karten an die Tafel heften und von je einem Kind vorlesen.",
+    "kinder": "Nennen: „Einen Anfang!“ „Eine Frage!“ „Man muss rechnen können.“\nOrdnen mit: „Die Frage gehört ans Ende.“\nSprechen die drei Zeichen nach und zeigen mit den Fingern 1, 2, 3.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Magnete"
+     }
+    ],
+    "kommentar": "Die Kinder wissen vor dem Schreiben, woran ihre Geschichte gemessen wird. Die Zeichen bleiben an der Tafel und helfen beim Prüfen."
+   },
+   {
+    "phase": "Ideen sammeln mit der Rechenkarte",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt jedes Kind eine Rechenkarte ziehen. Sagt: „Lies deine Rechnung. Was könnte passieren? Male es in eine Ecke.“\nGibt Satzanfänge an der Tafel: „Im Garten …“ „Auf dem Markt …“ „Am Geburtstag …“\nFragt Kinder ohne Idee: „Wo sammelst du gerne etwas? Was gibst du oft weg?“\nLässt kurz dem Partnerkind erzählen.",
+    "kinder": "Ziehen eine Karte, zum Beispiel 4 · 5.\nMalen eine Idee: „4 Teller, auf jedem 5 Kekse.“\nErzählen die Idee dem Partnerkind in einem Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rechenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Kladde-Blatt, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wer die Idee erst malt und erzählt, muss beim Schreiben nicht alles auf einmal erfinden. Das Ziehen der Karte sichert, dass alle vier Rechenarten vorkommen.",
+    "auftrag": [
+     "10 Minuten",
+     "Male und erzähle, was zu deiner Rechnung passieren kann.",
+     "Allein, dann zu zweit",
+     "Satzanfänge an der Tafel",
+     "Fertig, wenn du eine Idee erzählt hast.",
+     "Partnerkind fragt: „Was passiert dann?“",
+     "Ideenbild"
+    ]
+   },
+   {
+    "phase": "Schreibwerkstatt: Meine Rechengeschichte",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt das Schreibblatt und zeigt: Überschrift, dann die Geschichte, dann die Frage. Die Rechnung steht auf der Rückseite.\nGeht herum: „Lies mir deinen Satz. Was passiert mit den Dingen?“\nSetzt sich zu den Basiskindern, die diktieren oder Satzanfänge brauchen.\nSchreibt Wörter auf Zuruf an die Tafel und liest sie vor.",
+    "kinder": "Schreiben die Geschichte in kurzen Sätzen.\nDrehen das Blatt und schreiben die Rechnung mit Ergebnis.\nLesen ihre Geschichte leise noch einmal und vergleichen mit den drei Zeichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte"
+     }
+    ],
+    "kommentar": "Schreiben mit Frage und Rückseitenlösung zwingt, die Handlung selbst zu gestalten. Die Lehrkraft unterstützt genau dort, wo das Verschriften den Gedanken bremst.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibe deine Rechengeschichte mit Überschrift, Anfang und Frage.",
+     "Allein",
+     "Zeichenkarten an der Tafel, Wörter-Ecke, Bild aus der Ideenzeit",
+     "Fertig, wenn die Rechnung auf der Rückseite steht.",
+     "Vergleich mit den drei Zeichen, dann Testleser",
+     "Geschichtenblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt die Handlung in das Bildfeld und diktiert die Sätze der Lehrkraft oder ergänzt Satzanfänge."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eine Geschichte mit zwei Rechenschritten oder mit einer Zahl, die man nicht braucht."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Rechnung spielen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft: „Plus 3!“ (drei Schritte vor), „Minus 2!“ (zwei zurück), „Mal 2!“ (zweimal hüpfen).",
+    "kinder": "Bewegen sich im Stehen passend mit und zählen laut.",
+    "medien": [],
+    "kommentar": "Die Rechenzeichen werden mit Bewegungen verbunden und der Körper ruht nach langem Sitzen aus."
+   },
+   {
+    "phase": "Testlesen und überarbeiten",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Lerntempoduett"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt sich fertige Kinder an die Testertische setzen: Dort liegen Plättchen und Testzettel.\nSagt: „Lies die Geschichte, lege sie nach und nenne die Rechnung. Schau erst dann auf die Rückseite.“\nErinnert: „Passt es nicht, ändert ihr zusammen die Geschichte, nicht nur die Zahl.“",
+    "kinder": "Tauschen Blätter mit einem anderen fertigen Kind.\nLesen, legen mit Plättchen nach und nennen die Rechnung.\nVergleichen mit der Rückseite und sagen: „Passt, weil …“ oder „Hier fehlt …“\nÄndern ihre Geschichte mit Bleistift.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Testzettel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Testpaar 30 Plättchen oder 2 Schalen"
+     }
+    ],
+    "kommentar": "Die Probe durch Nachlegen macht Fehler sichtbar, die das eigene Lesen übersieht. Weil gemeinsam überarbeitet wird, bleibt die Rückmeldung freundlich und nützlich.",
+    "auftrag": [
+     "18 Minuten",
+     "Teste die Geschichte eines anderen Kindes und verbessere deine.",
+     "Mit dem nächsten fertigen Kind",
+     "Testzettel, Plättchen, drei Zeichen",
+     "Fertig, wenn Tester und Autor „passt“ sagen.",
+     "Testzettel liegt beim Blatt",
+     "Testzettel und verbesserte Geschichte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Schritt für Schritt nach und zeigt auf dem Testzettel, ob es passt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Testet ohne die Rechenkarte zu sehen und erklärt dem Autorenkind, welches Wort die Rechnung verrät oder verwirrt."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Buch zum Knobeln",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest zwei Geschichten vor (freiwillig gemeldete Kinder) und lässt die Klasse leise die Rechnung mit Fingern zeigen.\nHeftet alle Blätter nacheinander in einen Schnellhefter, die Rückseite nach innen, und gibt ihm den Titel: „Unser Buch zum Knobeln“.",
+    "kinder": "Hören zu und zeigen die Rechnung.\nZeigen das Ergebnis mit den Fingern oder nennen die Zahl.\nGeben ihre Seite ins Buch und wählen einen Titel für das Deckblatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Schnellhefter, Locher"
+     }
+    ],
+    "kommentar": "Das Buch gibt dem Schreiben einen Zweck. Die Geschichten werden gelesen und gerechnet, das Verfassen ist keine Übung für die Schublade."
+   },
+   {
+    "phase": "Reflexion: Wann passt eine Geschichte?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt Karte 4: „Ben hat 3 Äpfel. Er hat 4 Kekse.“ Fragt: „Ist das eine Rechengeschichte zu 3 · 4?“\nFragt: „Was fehlt? Was muss sich ändern?“\nFragt zum Schluss: „Was willst du beim nächsten Schreiben gleich beachten?“",
+    "kinder": "Zeigen Daumen runter.\nErklären: „Es fehlt die Frage. Und nichts passiert dreimal.“ Verbessern: „Ben hat 3 Tüten mit je 4 Keksen. Wie viele sind es?“\nNennen ein Zeichen, zum Beispiel „die Frage“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Die kaputte Geschichte prüft, ob die Kinder die Zeichen auf ein neues Beispiel anwenden können."
+   }
+  ],
+  "material": "12 Murmeln oder Plättchen und 2 Schalen zum Vorspielen; je Testpaar 30 Plättchen und 2 Schalen\nJe Kind: Schreibblatt, ein Schmierblatt, Bleistift\n1 Schnellhefter, 1 Locher, Magnete\nFür die Reserve: das Geschichtenbuch",
+  "notizen": "Plan B\n– Schreiben dauert zu lange: Die Geschichte nur erzählen, die Lehrkraft schreibt die Frage an, das Kind malt die Handlung.\n– Keine Testpartner frei: Die Lehrkraft testet selbst oder zwei Testtische zu Vierergruppen.\nErwartete Ergebnisse\n– 17 + 8 = 25, 30 − 12 = 18, 4 · 5 = 20, 24 : 4 = 6, 45 + 20 = 65, 60 − 25 = 35, 3 · 6 = 18, 18 : 3 = 6, 26 + 9 = 35, 50 − 8 = 42, 5 · 5 = 25, 20 : 5 = 4.\nOrganisation\n– Mal- und Geteiltkarten nur an Kinder geben, die Malnehmen schon kennen; sonst Plus und Minus doppelt drucken.\n– Vor dem Heften das Blatt kurz mit dem Kind lesen; Rechtschreibung nur dort verbessern, wo man die Geschichte sonst nicht versteht.",
+  "sachanalyse": "Rechengeschichten\n– Rechengeschichten erzählen in kindgerechter Sprache Ereignisse mit mathematischem Gehalt aus der Lebenswelt der Kinder [[pkdsach 3]]\n– Zu vorgegebenen Rechenaufgaben lassen sich Rechengeschichten erstellen [[pkdwschreiben]]\n– Sachtexte lassen sich gemeinsam anhand von Kriterien überarbeiten [[pkdwschreiben]]\nKriterien\n– Kriterien zu Beginn gemeinsam zu sammeln, gibt den Kindern Klarheit, was erwartet wird [[pkdrechg 1]]\n– Eine gelungene Geschichte hat im Beispiel Überschrift, Anfang und Ende, und man kann mit ihr rechnen [[pkdrechg 1]]\nÜberarbeiten\n– Die Rechnung soll sich aus der Handlung ergeben [[pkdrechg 2]]\n– Eine Geschichte, aus der die Rechnung nicht hervorging, wurde nach Rückmeldung umgeschrieben [[pkdrechg 2]]\n– Kinder lesen sich Geschichten vor und geben Hinweise zum Überarbeiten [[pkdrechg 2]]\nZugänge\n– Wem das Schreiben schwerfällt, darf malen oder diktieren [[pkdrechg 2]]\n– Bilder und offene Situationen helfen Kindern ohne Schreibidee [[pkdrechg 2]]",
+  "lernvoraussetzungen": "Die Kinder rechnen Plus und Minus im Zahlenraum bis 100 und kennen erste Mal- und Geteiltaufgaben. Sie schreiben kurze Sätze und haben Rechengeschichten gehört oder gespielt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Plus und Minus als Dazutun und Wegnehmen in einer Handlung beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze schreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "einem anderen Kind zuhören und eine Rückmeldung annehmen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Geschichte mit den richtigen Zahlen passt zur Rechnung."
+    },
+    {
+     "t": "Die Zahlen werden in der Reihenfolge verrechnet, wie sie vorkommen.",
+     "b": [
+      "pkdbearb",
+      "1"
+     ]
+    },
+    {
+     "t": "Eine Geschichte braucht keine Frage, man weiß ja, was gerechnet wird."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Diktieren, malen und Satzanfänge für Kinder mit Schreibschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Rechenschritte oder eine überzählige Zahl für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter verschenkt, bekommt, verteilt, je an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen und Schalen an den Testertischen",
+     "art": "material"
+    },
+    {
+     "t": "Testtische und Reihenfolge der fertigen Kinder festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Rechen-, Zeichen- und Testkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, welche Kinder schon Mal und Geteilt kennen, und Karten passend auswählen",
+    "tage": 1
+   },
+   {
+    "t": "Schreibblatt kopieren, Murmeln, Plättchen und Schnellhefter bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Tafelbild mit 12 − 5 anschreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "12 − 5\n\n1) Lena hat 12 Murmeln. Tom hat 5 Murmeln. Wie viele haben beide? (passt nicht: 12 + 5)\n2) Lena hat 12 Murmeln. Sie verschenkt 5. Wie viele bleiben ihr? (passt: 12 − 5 = 7)\n\nUnsere Satzanfänge: Im Garten … / Auf dem Markt … / Am Geburtstag …"
+   },
+   {
+    "id": "k2",
+    "name": "Rechenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "17 + 8",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "30 − 12",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 · 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "24 : 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "45 + 20",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "60 − 25",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 · 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "18 : 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "26 + 9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "50 − 8",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 · 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "20 : 5",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Testzettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Gelegt: _______\n\nRechnung:\n_______________\n\nPasst? ja / nein",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Überschrift und Anfang",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "2. Frage am Ende",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "3. Handlung passt zur Rechnung",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "Ben hat 3 Äpfel. Er hat 4 Kekse.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Noch eine Frage zur selben Geschichte",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lerntempoduett"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Lies eine fertige Geschichte. Denk dir eine zweite Frage dazu aus, die man rechnen kann.“",
+   "kinder": "Lesen die Geschichte noch einmal und erfinden eine Frage, zum Beispiel: „Wie viele Kekse bleiben, wenn jeder 2 isst?“\nDas Autorenkind rechnet sie.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "das Geschichtenbuch"
+    }
+   ],
+   "kommentar": "Die Sache einer Geschichte trägt mehrere Fragen. Lohnt sich für Paare, die nach dem Testen Zeit haben."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler erzählen jeden Tag von Dingen, die dazukommen, weggehen oder verteilt werden: Sammelkarten, Stifte, Kekse beim Geburtstag. Selten sollen sie daraus aber selbst eine Aufgabe bauen, die ein anderes Kind lösen kann.",
+   "zukunft": "Wer eine Geschichte zu einer Rechnung schreibt, liest später Textaufgaben mit Blick auf die Handlung und nicht nur auf die Zahlen. Die Kriterien und das Überarbeiten begleiten auch das Schreiben in Deutsch.",
+   "struktur": "Zu jeder Rechnung gehört eine Handlung, die die Zahlen verbindet: etwas kommt dazu, geht weg, wiederholt sich oder wird verteilt. Die Frage sagt, was gesucht ist. Die Rechnung folgt aus der Handlung, nicht aus den Zahlen allein.",
+   "exemplar": "Die vier Rechenarten auf den Karten zeigen jeweils eine eigene Handlungsart. An 12 − 5 lernen alle, warum dieselben Zahlen zwei verschiedene Rechnungen ergeben können, und übertragen das auf ihre Karte.",
+   "zugang": "Zwei fast gleiche Geschichten, von denen eine nur scheinbar passt, machen neugierig. Die eigene Geschichte bekommt Gewicht, weil sie getestet wird und ins Buch kommt.",
+   "reduktion": "Die Zahlen bleiben bei höchstens 100, Geteilt und Mal nur im kleinen Einmaleins. Verzichtet wird auf Rechtschreibbewertung und auf überbestimmte Aufgaben für alle. Die Frage am Ende genügt als Aufgabenform.",
+   "methodik": "Zuerst spielt die Klasse die Geschichten mit Murmeln nach, dann entstehen die Zeichen, und erst danach wird geschrieben. Das Testen durch ein Partnerkind ersetzt die Kontrolle durch die Lehrkraft und gibt sofort einen Anlass zum Ändern. Das Buch am Ende sichert die Ergebnisse, ohne eine Präsentation aller Geschichten zu erzwingen.",
+   "diff": "Alle schreiben eine Geschichte zu einer gezogenen Rechnung und testen. Basis malt, nutzt Satzanfänge oder diktiert. Erweitert baut zwei Rechenschritte oder eine überzählige Zahl ein und testet ohne die Karte. Wer in der Ideenzeit keinen Satz sagen kann, bekommt eine leichtere Karte und Hilfe.",
+   "schwierig": "Die Geschichte passt zu einer anderen Rechnung: mit Plättchen nachlegen und das Verb suchen. Die Frage fehlt oder nennt die Antwort: an das zweite Zeichen erinnern. Ein Kind will nicht vorlesen: Es liest zu zweit leise und gibt sein Blatt ins Buch."
+  },
+  "ziele": [
+   "Der Schüler kann an zwei Geschichten zur selben Rechnung richtig mit Material prüfen, welche Geschichte zur Rechnung 12 minus 5 passt.",
+   "Der Schüler kann mit den drei Zeichen für gute Geschichten vollständig eine eigene Geschichte zu einer Rechenkarte schreiben.",
+   "Der Schüler kann als Testleser mit Plättchen genau die Geschichte eines anderen Kindes nachlegen und die passende Rechnung nennen.",
+   "Der Schüler kann nach dem Rat des Testlesers gezielt die eigene Geschichte überarbeiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Rechengeschichte",
+   "s": {
+    "titel": "Meine Rechengeschichte",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe eine Überschrift.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 1,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male, was passiert.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "n": 1,
+     "h": 32,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe deine Geschichte.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 4,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe deine Frage. Die Rechnung kommt auf die Rückseite.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 1,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

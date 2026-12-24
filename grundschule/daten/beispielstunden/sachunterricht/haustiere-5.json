@@ -225,7 +225,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Erklärt am Beispiel einer Zeile: „Jede Zahl ist ein Tier. Je größer, desto zahmer. Zwei Tiere werden Eltern.“\nGruppen 1 bis 4 wählen immer die zwei zahmsten Tiere. Gruppen 5 und 6 würfeln, welche Tiere Eltern werden (bei gleicher Augenzahl noch einmal).\nSagt an: drei Generationen. Schreibt am Ende alle Summen der Generation 3 nebeneinander an.",
+    "lehrer": "Erklärt am Beispiel einer Zeile: „Jede Zahl ist ein Tier. Je größer, desto zahmer. Zwei Tiere werden Eltern.“\nGruppen 1 bis 4 wählen immer die zwei zahmsten Tiere. Gruppen 5 und 6 würfeln, welche Tiere Eltern werden (bei gleicher Augenzahl noch einmal).\nMacht eine Generation an der Tafel vor: zwei Elterntiere einkreisen, A und B, dann für jedes Junge würfeln. Bei Gleichstand sucht die Gruppe eines aus.\nSagt an: drei Generationen. Jedes Paar führt ein Blatt mit und prüft so das andere. Schreibt am Ende alle Summen der Generation 3 nebeneinander an.",
     "kinder": "Wählen Eltern, würfeln abwechselnd für die Jungen, schreiben Zahlen und Summe.\nVergleichen die Summen: Die wählenden Gruppen liegen meist deutlich über 15, die würfelnden unterschiedlich.",
     "medien": [
      {
@@ -243,9 +243,9 @@
      "12 Minuten",
      "Züchtet drei Generationen und schreibt jede Zahl und Summe auf.",
      "In Vierergruppen: würfeln, rechnen, schreiben, prüfen im Wechsel",
-     "Blatt mit der Regel, Lehrkraft",
+     "Regel auf dem Blatt, Vormachen an der Tafel",
      "Fertig, wenn Generation 3 eine Summe hat.",
-     "Ein Kind rechnet jede Summe nach",
+     "Die zwei Paare vergleichen jede Summe",
      "Summen an der Tafel"
     ],
     "teile": [
@@ -272,8 +272,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Gibt jedem Paar die Fälle 1 und 2, schnellen Paaren Fall 3.\nSammelt Antworten und fragt nach: „Was wäre mit den Jungen des Rehs?“\nSagt dazu: „Ein Rehkitz draußen nie anfassen. Sagt einem Erwachsenen Bescheid.“",
-    "kinder": "Entscheiden zu zweit und begründen mit dem Spiel.\nSagen: „Nur dieses Reh ist zahm, seine Jungen wären wieder scheu.“ „Der Hund wurde zum Hüten gezüchtet.“",
+    "lehrer": "Gibt jedem Paar die Fälle 1 und 2, schnellen Paaren Fall 3.\nSagt: „Eure Antwort zu Fall 1 schreibt ihr auf dem Blatt bei Aufgabe 3 auf.“\nSammelt Antworten und fragt nach: „Was wäre mit den Jungen des Rehs?“\nSagt dazu: „Ein Rehkitz draußen nie anfassen. Sagt einem Erwachsenen Bescheid.“",
+    "kinder": "Entscheiden zu zweit, begründen mit dem Spiel und schreiben Aufgabe 3.\nSagen: „Nur dieses Reh ist zahm, seine Jungen wären wieder scheu.“ „Der Hund wurde zum Hüten gezüchtet.“",
     "medien": [
      {
       "typ": "karten",
@@ -284,17 +284,21 @@
       "typ": "karten",
       "ref": "k4",
       "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Erst die Anwendung zeigt, ob zahm und Haustier unterschieden werden. Fall 2 verbindet Zucht mit dem, was Halter heute beachten müssen.",
     "auftrag": [
      "5 Minuten",
-     "Entscheidet: Haustier oder nicht, und warum so?",
+     "Beantwortet Fall 1 und 2 und schreibt Fall 1 auf.",
      "Zu zweit",
      "Tafelbild und das Zuchtspiel",
-     "Fertig, wenn ihr zu Fall 1 und 2 einen Satz mit weil habt.",
+     "Fertig, wenn Aufgabe 3 steht und ihr zu Fall 2 einen Satz mit weil habt.",
      "Vergleich im Gespräch",
-     "Prüffallkarten"
+     "Prüffallkarten und Aufgabe 3 auf dem Blatt"
     ],
     "teile": [
      {
@@ -338,7 +342,7 @@
     "kommentar": "Der Rückblick schließt die Frage. Der Satz zeigt, ob das Kind aus der Geschichte eine Verantwortung ableitet."
    }
   ],
-  "material": "Lehrkraft: Foto Wolf und Foto Dackel, Seil 15 m, 5 Wäscheklammern, 1 Satz Zeitmarken\nJe Gruppe (6): 1 Satz Paarkarten (12), 1 Blatt „Zuchtspiel“, 1 Würfel\nJe Paar (12): Prüffälle\nJe Kind: 1 Zettel",
+  "material": "Lehrkraft: Foto Wolf und Foto Dackel, Seil 15 m, 5 Wäscheklammern, 1 Satz Zeitmarken\nJe Gruppe (6): 1 Satz Paarkarten (12), 1 Würfel\nJe Paar (12): 1 Blatt „Zuchtspiel“, 1 Satz Prüffälle\nJe Kind: 1 Zettel",
   "notizen": "Plan B\n– Kein langer Flur: Seil im Zickzack durch den Klassenraum oder 1,5 m (1 mm = 10 Jahre).\n– Spiel dauert: nur zwei Generationen.\n– Eine wählende Gruppe steigt kaum: Würfelpech benennen und alle Gruppen nebeneinander ansehen.\nErwartete Ergebnisse\n– Wählende Gruppen erreichen nach drei Generationen meist Summen weit über 15.\n– Fall 1: kein Haustier. Fall 2: zum Hüten gezüchtet. Fall 3: Katzen kamen selbst und wurden weniger auf Gehorchen gezüchtet (Vermutung der Kinder zulassen).\nHinweise\n– Niemand muss erzählen, ob es zu Hause ein Tier gibt.",
   "sachanalyse": "Vom Wildtier zum Haustier\n– Haustiere sind Tierarten, die durch den Einfluss des Menschen aus Wildtierarten hervorgegangen sind. Er züchtet sie wegen ihres Nutzens oder zum Vergnügen [[bpbwasg]]\n– Von Domestikation spricht man erst, wenn ein Wildtier über Generationen getrennt von der Wildform gehalten wurde und sich dabei verändert hat [[bpbtier]]\n– Domestikation ist eine genetische Veränderung durch jahrhundertelange Haltung und Zuchtauswahl [[dwdsdomz]]\nHund\n– Menschen zogen Wolfsjunge auf und ließen die zahmsten Wölfe Junge bekommen. Durch diese Züchtung wurden mit der Zeit Hunde daraus [[htf 19]]\n– Das begann vor mindestens 15.000, vielleicht sogar 100.000 Jahren [[htf 19]]\n– Rassen wurden für Aufgaben gezüchtet und behalten ihre Eigenschaften auch als bloßes Haustier. Dann brauchen sie andere Beschäftigungen [[htf 19]]\n– Werden Tiere so gezüchtet, dass sie leiden, heißt das Qualzucht. Sie ist nach dem Tierschutzgesetz verboten [[htf 29]]\nKatze, Rind und Schwein\n– Die Hauskatze stammt von der Falbkatze ab, die in den Vorratslagern der Menschen Mäuse fing [[htf 43]]\n– Katzen kamen selbst zum Menschen und lassen sich bis heute nur begrenzt erziehen [[htf 43]]\n– Alle Rinderrassen gehen auf den Auerochsen zurück [[laf 36]]\n– Das Hausschwein stammt vom Wildschwein ab [[laf 39]]",
   "lernvoraussetzungen": "Die Kinder kennen gängige Haustiere, können bis 40 addieren und haben in Gruppen mit Würfeln gearbeitet.",
@@ -405,7 +409,7 @@
     "tage": 2
    },
    {
-    "t": "Paarkarten und Prüffälle schneiden, Blatt kopieren, 6 Würfel bereitlegen",
+    "t": "Paarkarten und Prüffälle schneiden, Blatt 12 Mal kopieren, 6 Würfel bereitlegen",
     "tage": 1
    }
   ],
@@ -519,9 +523,9 @@
     "id": "k3",
     "name": "Prüffälle",
     "art": "karten",
-    "gr": "gross",
+    "gr": "mittel",
     "stufe": "",
-    "saetze": 6,
+    "saetze": 12,
     "liste": [
      {
       "v": "Fall 1: Ein Rehkitz wird mit der Flasche aufgezogen. Es folgt dem Menschen überallhin. Ist es ein Haustier?",
@@ -606,7 +610,7 @@
    },
    "bs": [
     {
-     "anw": "Würfelt sechsmal für jede Generation. Tier 1 bis 3 sind Junge von Elterntier A, Tier 4 bis 6 von Elterntier B. Rechnet: 1 oder 2 heißt eins weniger (nie unter 0), 3 oder 4 heißt gleich, 5 oder 6 heißt eins mehr. Die Zahl zeigt, wie zahm ein Tier ist. Kreist die zwei Elterntiere ein.",
+     "anw": "Kreist zwei Eltern ein, A und B: die zwei zahmsten (Gruppe 1 bis 4) oder zwei erwürfelte (Gruppe 5 und 6). Würfelt für jedes Junge. Tier 1 bis 3 sind Junge von A, Tier 4 bis 6 von B.\n1 oder 2: eins weniger als beim Elterntier (nie unter 0). 3 oder 4: gleich. 5 oder 6: eins mehr.\nJe größer die Zahl, desto zahmer das Tier.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -669,7 +673,7 @@
      "zl": 5,
      "sp": 8,
      "kopf": true,
-     "zh": 12,
+     "zh": 10,
      "kh": 0,
      "align": "mitte",
      "breiten": "gleich",
@@ -680,18 +684,18 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Vergleicht die Summe von Generation 0 und Generation 3. Was ist passiert? Warum?",
-     "loesung": "Beim Wählen der Zahmsten steigt die Summe meist deutlich, weil die Jungen ihren Eltern ähneln. Beim Würfeln der Eltern steigt oder sinkt sie ohne klare Richtung.",
+     "anw": "Vergleicht Generation 0 und Generation 3. Was ist passiert? Warum?",
+     "loesung": "Wählt man die Zahmsten, steigt die Summe meist deutlich: Junge ähneln ihren Eltern. Beim Würfeln gibt es keine klare Richtung.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Ein Rehkitz wird mit der Flasche aufgezogen und ist ganz zahm. Ist es jetzt ein Haustier? Begründe.",
-     "loesung": "Nein. Nur dieses eine Tier ist zahm. Ein Haustier entsteht erst, wenn Menschen über viele Generationen auswählen, welche Tiere Junge bekommen.",
+     "loesung": "Nein. Nur dieses eine Tier ist zahm. Haustiere entstehen, wenn Menschen über viele Generationen auswählen.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

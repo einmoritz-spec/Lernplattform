@@ -225,7 +225,7 @@
    },
    {
     "phase": "Echte Netze: Wer gerät wo hinein?",
-    "min": 9,
+    "min": 10,
     "soz": [
      "ga",
      "kl"
@@ -269,20 +269,21 @@
     ]
    },
    {
-    "phase": "Siegelsuche auf der Packung",
-    "min": 4,
+    "phase": "Reflexion: Kann ein Netz alles?",
+    "min": 8,
     "soz": [
      "kl"
     ],
     "ort": "Sitzkreis",
     "methoden": [
-     "Präsentation"
+     "Präsentation",
+     "Blitzlicht"
     ],
     "tz": [
      3
     ],
-    "lehrer": "Zeigt 2 bis 3 leere, saubere Fischpackungen: „Von außen sieht man nicht, wie der Fisch gefangen wurde. Sucht das blaue Zeichen.“\nErklärt: Das MSC-Siegel steht für Fisch aus überprüfter Fischerei. Die Bestände sollen dabei nicht überfischt werden.",
-    "kinder": "Suchen das Siegel und vergleichen die Packungen.\nFragen: „Gilt das für jeden Fisch?“",
+    "lehrer": "Fragt: „Kann ein Netz alle Tiere retten, die niemand will? Zeigt mit dem Daumen und sagt warum.“\nRuft zwei Kinder mit verschiedenen Antworten auf.\nZeigt 2 bis 3 leere, saubere Fischpackungen: „Von außen sieht man nicht, wie der Fisch gefangen wurde. Sucht das blaue Zeichen.“\nErklärt: „Das MSC-Siegel steht für Fisch aus überprüfter Fischerei. Die Bestände sollen dabei nicht überfischt werden.“\nSchließt: „Ein Netz kann nicht alles. Darum braucht es auch Regeln. Welche würdest du erfinden?“",
+    "kinder": "Zeigen Daumen, begründen mit ihrem Versuch: „Für den Wal hilft die Masche nicht.“\nSuchen das Siegel und vergleichen die Packungen.\nFragen: „Gilt das für jeden Fisch?“\nNennen eine Regel.",
     "medien": [
      {
       "typ": "frei",
@@ -294,34 +295,10 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Kinder lernen ein Zeichen kennen, ohne dass über Einkäufe zu Hause gesprochen wird."
-   },
-   {
-    "phase": "Reflexion: Kann ein Netz alles?",
-    "min": 5,
-    "soz": [
-     "kl"
-    ],
-    "ort": "Sitzkreis",
-    "methoden": [
-     "Blitzlicht"
-    ],
-    "tz": [
-     3
-    ],
-    "lehrer": "Fragt: „Kann ein Netz alle Tiere retten, die niemand will? Zeigt mit dem Daumen und sagt warum.“\nRuft zwei Kinder mit verschiedenen Antworten auf.\nSchließt: „Darum braucht es auch Regeln. Welche würdest du erfinden?“",
-    "kinder": "Zeigen Daumen, begründen mit ihrem Versuch: „Für den Wal hilft die Masche nicht.“",
-    "medien": [
-     {
-      "typ": "karten",
-      "ref": "k4",
-      "name": "Tafelbild"
-     }
-    ],
-    "kommentar": "Die Antwort wird am eigenen Protokoll belegt und bleibt für Regeln offen."
+    "kommentar": "Die Antwort wird am eigenen Protokoll belegt. Das Siegel zeigt, wo Regeln im Alltag sichtbar werden, ohne dass über Einkäufe zu Hause gesprochen wird."
    }
   ],
-  "material": "Je Gruppe (6): 2 Kisten (Schuhkarton oder Wanne), 20 Farfalle, 20 Linsen, 3 Tierkarten (einmal gefaltet), 1 Stück Feinstrumpf (Netz 1), 2 Obstnetze (Netz 2 und 3), 2 Wäscheklammern, 1 runde Schere, 4 Netzkarten\nJe Kind: Fangprotokoll\nLehrkraft: Teller, 3 Fotos, 2 bis 3 leere Fischpackungen (mindestens eine mit MSC-Siegel), Tafelbild",
+  "material": "Je Gruppe (6): 2 Kisten (Schuhkarton oder Wanne), 20 Farfalle, 20 Linsen, 3 Tierkarten, 1 Stück Feinstrumpf (Netz 1), 2 Obstnetze (Netz 2 und 3), 2 Wäscheklammern, 1 runde Schere, 4 Netzkarten\nJe Kind: Fangprotokoll\nLehrkraft: Teller, 3 Fotos, 2 bis 3 leere Fischpackungen (mindestens eine mit MSC-Siegel), Tafelbild",
   "notizen": "Plan B\n– Keine Obstnetze: Nudeln und Linsen in Küchensieben mit verschieden großen Löchern trennen.\n– Zeit knapp: Siegelsuche auf den nächsten Tag legen.\nErwartete Ergebnisse\n– Netz 1: 20, 20, 3.\n– Netz 2: Linsen fallen durch, Farfalle und Tierkarten bleiben.\n– Netz 3: je nach Fenster entkommen Tiere und auch Speisefische.\nOrganisation und Sicherheit\n– Nichts in den Mund nehmen; Linsen vom Boden kehren (Rutschgefahr).\n– Allergien gegen Weizen oder Hülsenfrüchte vorher klären.\n– Fisch essen nicht bewerten.",
   "sachanalyse": "Wie gefischt wird\n– Schwarmfische wie Makrelen und Heringe werden zum Beispiel mit Schleppnetzen ohne Bodenberührung gefangen; die Maschenweite ist an die Zielfische angepasst, so bleibt der Beifang gering [[gwf 27]]\n– Ringwaden umkreisen den Schwarm und werden unten zugezogen, der Meeresgrund wird in der Regel nicht berührt [[gwf 27]]\n– Die Nordseegarnele wird mit Schleppnetzen von Kuttern aus gefangen [[tpw 206]]\n– Seezungen werden mit schweren, den Meeresboden schädigenden Schleppnetzen gefangen [[tpw 150]]\nBeifang\n– Grundschleppnetze erfassen oft Kleintiere am Boden wie Krebse und Weichtiere; je nach Fangmethode auch zu kleine Fische [[gwf 23]]\n– In Stellnetzen kann es zu Beifängen von Schweinswalen und Seevögeln kommen [[gwf 23]]\n– Der Schweinswal bleibt nur bis zu zehn Minuten unter Wasser und muss zum Luftholen an die Oberfläche [[gwf 33]]\nWas dagegen getan wird\n– Fluchtfenster in selektiven Netzen verringern den Beifang bestimmter Arten oder zu kleiner Tiere [[gwf 23]]\n– Für Arten mit Fangbeschränkungen gilt in der EU die Pflicht zur Anlandung [[gwf 23]]\n– Die EU legt nach Untersuchungen der Bestände gesetzliche Höchstfangmengen fest [[gwf 15]]\n– Das blaue MSC-Siegel kennzeichnet Fisch aus überprüfter Fischerei, die die Bestände nicht überfischt [[gwf 25]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Fische und Garnelen im Meer leben und gegessen werden. Sie können bis 20 sicher zählen, in Vierergruppen mit Rollen arbeiten und eine einfache Tabelle ausfüllen.",
@@ -384,7 +361,7 @@
     "tage": 7
    },
    {
-    "t": "Vorher ausprobieren: Linsen müssen durch das Obstnetz fallen, Farfalle und die gefalteten Tierkarten müssen liegen bleiben",
+    "t": "Vorher ausprobieren: Linsen müssen durch das Obstnetz fallen, Farfalle und die Tierkarten müssen liegen bleiben",
     "tage": 2
    },
    {

@@ -1,0 +1,639 @@
+{
+ "thema": "werken/holz-baum-brett",
+ "titel": "Brett, Latte oder Kantholz? Wir kaufen im Klassen-Holzhandel ein",
+ "kurz": "Die Kinder messen sechs Holzmuster, benennen sie nach ihrem Querschnitt und bestellen mit Name und Maßen, was der Partner holt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Handelsformen von Holz am Querschnitt unterscheiden und benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "Holz in der Lebenswelt wahrnehmen und Verwendungsmöglichkeiten beispielhaft nennen,"
+   }
+  },
+  "kinderziel": "Ich kann Holz mit seinem Namen und seinen Maßen bestellen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an sechs echten Mustern",
+     "mass": "mit den Namen der Namenkarte",
+     "inhalt": "Schnitthölzer",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "Brett, Latte, Kantholz und Rundstab",
+     "erw": "auch Leiste, Vierkantstab und Profi-Fälle"
+    },
+    "quelle": {
+     "id": "th10-we-10",
+     "t": "in Form der Schnitthölzer Leiste, Vierkantstab und Rundstab bezeichnen."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Lineal",
+     "mass": "auf Millimeter genau",
+     "inhalt": "Dicke und Breite der Stirnseite",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Partnerkontrolle beim Anlegen",
+     "erw": "mit selbst erfundenem Grenzfall"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Bestellspiel",
+     "mass": "eindeutig",
+     "inhalt": "Holz mit Name und Maßen",
+     "op": "bestellen"
+    },
+    "th": [
+     "sach",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit Maßen von der Karte",
+     "erw": "mit Begründung, warum diese Form zum Auftrag passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die falsche Lieferung",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bittet ein Kind: „Bestell bei mir ein Stück Holz.“ Das Kind sagt etwa: „So lang“, und zeigt mit den Armen.\nLiefert absichtlich eine dünne Leiste: „Bitte sehr, so lang!“\nFragt: „Passt das für einen Zaunpfosten? Was fehlte in der Bestellung?“\nZeigt das Ziel: „Heute bestellt ihr Holz so, dass das Richtige kommt.“",
+    "kinder": "Lachen, sagen: „Das ist viel zu dünn!“\nNennen Fehlendes: „Wie dick es ist, wie breit, was es werden soll.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Leiste, 1 Kantholz"
+     }
+    ],
+    "kommentar": "Die falsche Lieferung zeigt, dass die Länge allein nicht reicht. Daraus entsteht die Frage nach Namen und Maßen."
+   },
+   {
+    "phase": "Muster prüfen: Messen und benennen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt jeder Vierergruppe die Musterkiste mit sechs Hölzern A bis F, Lineale, die Namenkarte und das Blatt hin.\nZeigt an einem Muster: Stirnseite auf die Rückseite des Blattes umfahren, dann dick und breit messen.\nSagt: „Erst messen, dann die Fragen der Karte der Reihe nach stellen.“\nGeht herum und fragt: „Warum ist das keine Latte?“",
+    "kinder": "Umfahren die Stirnseiten, messen in Millimetern und gehen die Fragen der Namenkarte durch.\nTragen Zahlen und Namen ein.\nVergleichen Abdrücke: rund, quadratisch, flach, dick.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Musterkiste, 4 Lineale"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Holzhandel: Muster prüfen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Namenkarte"
+     }
+    ],
+    "kommentar": "Messen und Regel anwenden verbinden das Anfassen mit dem Namen. Die Abdrücke zeigen den Querschnitt, nach dem benannt wird.",
+    "auftrag": [
+     "15 Minuten",
+     "Umfahrt, messt und benennt die sechs Muster.",
+     "Vierergruppe, Messen und Aufschreiben im Wechsel",
+     "Namenkarte, Lineal, Lehrkraft",
+     "Fertig, wenn alle sechs Zeilen gefüllt sind",
+     "Zwei Kinder messen nach",
+     "Muster A bis F"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleicht zuerst die Abdrücke nach der Form, liest die Regeln mit dem Partnerkind und ordnet Brett, Latte, Kantholz und Rundstab zu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt zusätzlich die Profi-Fälle aus und erfindet selbst einen Grenzfall mit Maßen."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Der Name kommt vom Querschnitt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hält Brett, Latte und Kantholz hintereinander mit der Stirnseite nach vorn: „Woran erkennt ihr den Unterschied?“\nZeichnet die drei Querschnitte an die Tafel und schreibt die Namen dazu.\nSagt: „Die Länge gibt den Namen nicht. Der Schnitt durch das Holz tut es.“\nFragt: „Was muss also in die Bestellung?“",
+    "kinder": "Antworten: „Wie dick und wie breit es von vorn aussieht.“\nNennen die vier Angaben: Name, dick, breit, lang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Brett, Latte, Kantholz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Blick auf die Stirnseite macht sichtbar, was alle drei Hölzer unterscheidet. Die vier Angaben werden zur Vorlage für das Spiel."
+   },
+   {
+    "phase": "Bestellspiel im Klassen-Holzhandel",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt Auftragskarten und Bestellzettel aus. Sagt: „Kunde zieht eine Karte und bestellt. Händler holt nur nach dem Zettel. Danach prüft ihr: Passt das Holz zum Auftrag?“\nHilft bei Unklarheiten nur mit einer Frage: „Steht alles im Zettel?“\nTauscht nach jeder Bestellung die Rollen.",
+    "kinder": "Ziehen einen Auftrag, wählen die Form und schreiben Name, dick, breit und lang.\nDer Händler holt das Muster, prüft mit dem Lineal und fragt nach, wenn Angaben fehlen.\nWechseln die Rollen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Bestellzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Musterkiste je Gruppe"
+     }
+    ],
+    "kommentar": "Im Spiel zeigt sich sofort, ob eine Bestellung eindeutig ist. Der Händler prüft die Sprache des Kunden.",
+    "auftrag": [
+     "10 Minuten",
+     "Bestellt drei Hölzer. Der Händler holt nur nach Zettel.",
+     "Zu zweit, Rollen wechseln",
+     "Namenkarte, Abdrücke",
+     "Fertig, wenn drei Zettel ausgefüllt sind",
+     "Händler prüft jede Lieferung mit dem Lineal",
+     "Bestellspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt aus zwei vorgegebenen Namen und nimmt die Maße von der Namenkarte oder dem Muster."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet jede Bestellung: warum gerade diese Form, und wählt selbst einen Auftrag."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wo steckt welches Holz?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „Wo seht ihr hier im Raum ein Brett, eine Latte oder ein Kantholz?“\nFragt: „Was fehlte bei der Lieferung vom Anfang?“\nDaumenprobe: „Ich kann Holz so bestellen, dass das Richtige kommt.“",
+    "kinder": "Zeigen Regalbretter, Stuhlbeine oder Leisten am Rahmen und nennen den Namen.\nSagen: „Es fehlten Name und Querschnitt.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gegenstände im Raum, Musterkiste"
+     }
+    ],
+    "kommentar": "Die Namen werden an echten Dingen im Raum geprüft und damit vom Muster gelöst."
+   }
+  ],
+  "material": "Je Gruppe (6): Musterkiste mit 6 Stücken von etwa 15 cm Länge: A Brett 20 x 120 mm, B Latte 30 x 50 mm, C Kantholz 60 x 80 mm, D Leiste 5 x 20 mm, E Vierkantstab 15 x 15 mm, F Rundstab Ø 12 mm; 4 Lineale\nLehrkraft: 1 Leiste, 1 Kantholz, je 1 Brett und Latte zum Zeigen\nJe Paar: Bleistifte; Blätter und Auftragskarten",
+  "notizen": "Plan B\n– Keine sechs Muster: eine Kiste pro Gruppe mit drei Stücken, die anderen Querschnitte als Papierschablonen in echter Größe.\n– Zeit knapp: nur zwei Bestellungen.\nErwartete Ergebnisse\n– A Brett, B Latte, C Kantholz, D Leiste, E Vierkantstab, F Rundstab. Profi-Fälle: Bohle, Kantholz, Latte.\n– Aufträge: Zaunpfosten: Kantholz. Regalboden: Brett. Rahmen um ein Bild: Leiste. Stange im Vogelhaus: Rundstab. Lattenzaun: Latte.\nSicherheit und Organisation\n– Stirnseiten vorher glatt schleifen, keine Splitter. Die Kisten werden nicht geworfen, Kantholz liegt auf dem Tisch.",
+  "sachanalyse": "Schnittholz und seine Formen\n– Aus den Stämmen wird Holzware in verschiedenen Formaten geschnitten, das Schnittholz [[urwfho]]\n– Ein Brett ist 8 bis 40 mm stark und 80 bis 300 mm breit [[urwfho]]\n– Eine Latte ist höchstens 40 mm breit und 80 mm hoch [[urwfho]]\n– Ein Kantholz ist mindestens 60 mm breit, die Höhe mindestens so groß wie die Breite [[urwfho]]\n– Eine Bohle ist mindestens 40 mm stark und breiter als doppelt so stark [[urwfho]]\nVom Stamm zum Bauholz\n– Im Sägewerk wird das Holz vermessen und je nach Kundenwunsch eingeschnitten [[wb 38]]\n– Fichtenholz ist Bauholz, etwa als Balken, Bohle, Brett, Kantholz oder Latte [[wb 38]]\n– Holz dient für Häuser, Brücken, Werkzeuge, Möbel und Musikinstrumente [[wf 78]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Lineal in Millimetern messen, kurze Texte lesen und Zahlen bis 300 vergleichen. Holz kennen sie aus ihrem Alltag.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal in Millimetern messen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zahlen vergleichen wie höchstens und mindestens",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich in der Gruppe die Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Lange Hölzer heißen alle Latte."
+    },
+    {
+     "t": "Die Länge gehört zum Namen eines Holzes."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vergleich der Abdrücke und zwei Namen zur Wahl für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Profi-Fälle und eigener Grenzfall für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Höchstens und mindestens an Zahlenbeispielen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Sechs Muster in sechs Kisten zuschneiden und beschriften",
+     "art": "material"
+    },
+    {
+     "t": "Auftragskarten sortiert bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "reserve": {
+   "phase": "Didaktische Reserve: Was passt durch?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Nennt einen Auftrag: „Eine Kiste braucht ein Stück als Boden, 15 cm breit. Nehmt ihr ein Brett oder viele Leisten?“\nFragt: „Was spricht für das eine, was für das andere?“",
+   "kinder": "Vergleichen: „Ein Brett ist ein Stück, Leisten muss man leimen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Brett, mehrere Leisten"
+    }
+   ],
+   "kommentar": "Die Wahl der Form wird an einem neuen Fall geprüft. Sie lohnt sich, wenn alle Zettel früh ausgefüllt sind."
+  },
+  "vorher": [
+   {
+    "t": "Bei Schreinerei oder Baumarkt um Reststücke bitten: je Kiste ein Brett, eine Latte, ein Kantholz, eine Leiste, einen Vierkantstab und einen Rundstab",
+    "tage": 14
+   },
+   {
+    "t": "Alle 36 Stücke auf etwa 15 cm schneiden, Stirnseiten schleifen, mit A bis F beschriften und jedes einmal nachmessen",
+    "tage": 3
+   },
+   {
+    "t": "Blätter drucken, Namen- und Auftragskarten ausschneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Namenkarte",
+    "art": "text",
+    "text": "Frag der Reihe nach. Dick ist die kleinere Seite, breit die größere.\n\n1.  Rund?                                           Rundstab\n2.  Quadrat, höchstens 20 mm?           Vierkantstab\n3.  Höchstens 10 mm dick, schmaler als 80?   Leiste\n4.  Höchstens 40 dick und 80 breit?        Latte\n5.  Mindestens 60 dick?                          Kantholz\n6.  Dick 8 bis 40, breit 80 bis 300?        Brett\n7.  Mindestens 40 dick, breiter als doppelt so dick?  Bohle"
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ein Zaunpfosten soll den Zaun tragen. Er steht fest.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Boden im Regal. Darauf stehen Bücher.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Rahmen um ein Bild. Er soll schmal sein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine Stange im Vogelhaus. Sie soll rund sein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Zaun aus schmalen Hölzern nebeneinander.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Stirnseite gibt den Namen.\n\nBrett  (Zeichnung: flach und breit)\nLatte  (Zeichnung: klein und rechteckig)\nKantholz  (Zeichnung: dick)\n\nBestellung:  Name  +  dick  +  breit  +  lang"
+   }
+  ],
+  "dida": {
+   "exemplar": "Die sechs Muster stehen für die Handelsformen, nach denen Holz verkauft wird. Die Kinder lernen die Denkweise, eine Form am Querschnitt zu erkennen und sie mit Maßen zu beschreiben, sodass ein anderer Mensch genau das Richtige holen kann.",
+   "gegenwart": "Regalbretter, Zaunlatten, Balken im Dachboden und Holzstäbe zum Basteln kennen die Kinder. Wenn Eltern im Baumarkt Holz kaufen, hören sie oft Namen und Zahlen, ohne zu wissen, was sie bedeuten.",
+   "zukunft": "Beim Lesen einer Stückliste müssen die Kinder Teile am Namen und Maß unterscheiden. Sägen und Fügen planen sie erst sicher, wenn sie die Form richtig wählen. Auch die Lehre vom Sperrholz setzt das Vollholz als Gegenstück voraus.",
+   "struktur": "Die Länge bestimmt nicht, wie ein Holz heißt, sondern Dicke und Breite der Stirnseite. Aus dem Namen folgen die erlaubten Maße. Eine Bestellung ist erst eindeutig, wenn Name, dick, breit und lang genannt sind.",
+   "zugang": "Ein absichtlich falsches Stück Holz macht die Lücke der Bestellung hörbar. Danach fühlen, umfahren und messen die Kinder die Muster und prüfen ihre Namen am eigenen Auftrag.",
+   "reduktion": "Ausgewählt sind sechs Formen mit kleinen Maßen in Millimetern. Bohle erscheint nur als Profi-Fall. Die Regeln zu Leiste, Vierkantstab und Rundstab sind eine vereinfachte Klassenregel, denn für die kleinen Stäbe liegt hier keine Norm zugrunde; die großen Formen folgen den Maßen aus der Fachquelle. Holzart, Preise und Holzfeuchte bleiben weg.",
+   "methodik": "Die Kinder messen an echten Stücken, statt Bilder zu sortieren, weil der Querschnitt angefasst werden kann. Die Namenkarte führt in fester Reihenfolge durch die Fragen, damit kleine Stäbe nicht als Latten gezählt werden. Das Bestellspiel kommt erst nach der Sicherung, weil es die Namen schon braucht.",
+   "diff": "Alle prüfen Muster und bestellen. Basis vergleicht zuerst die Abdrücke nach der Form, nimmt Maße von der Karte und wählt aus zwei Namen. Erweitert löst die Profi-Fälle, erfindet einen Grenzfall und begründet jede Bestellung. Entschieden wird beim Messen: Wer die ersten zwei Muster sicher misst, erhält die Profi-Fälle.",
+   "schwierig": "Kinder verwechseln dick und breit: an die Regel erinnern, dick ist die kleinere Seite. Ein Kind nennt jede lange Leiste Latte: Frage drei der Namenkarte stellen. Beim Messen wird nicht bei Null angelegt: das Lineal gemeinsam anlegen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an sechs echten Mustern mit den Namen der Namenkarte Schnitthölzer benennen.",
+   "Die Schülerinnen und Schüler können mit dem Lineal auf Millimeter genau Dicke und Breite der Stirnseite messen.",
+   "Die Schülerinnen und Schüler können im Bestellspiel eindeutig Holz mit Name und Maßen bestellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Holzhandel: Muster prüfen",
+   "s": {
+    "titel": "Welches Holz ist das?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Miss jedes Muster an der Stirnseite in Millimetern. Trage die Zahlen und den Namen ein.",
+     "loesung": "A Brett, B Latte, C Kantholz, D Leiste, E Vierkantstab, F Rundstab.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Muster",
+       "dick",
+       "breit",
+       "Name"
+      ],
+      [
+       "A",
+       "[20]",
+       "[120]",
+       "[Brett]"
+      ],
+      [
+       "B",
+       "[30]",
+       "[50]",
+       "[Latte]"
+      ],
+      [
+       "C",
+       "[60]",
+       "[80]",
+       "[Kantholz]"
+      ],
+      [
+       "D",
+       "[5]",
+       "[20]",
+       "[Leiste]"
+      ],
+      [
+       "E",
+       "[15]",
+       "[15]",
+       "[Vierkantstab]"
+      ],
+      [
+       "F",
+       "[Ø 12]",
+       "[Ø 12]",
+       "[Rundstab]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "28, 30, 30, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Profi-Fälle: Ordne ein. Nimm die Namenkarte.",
+     "loesung": "50 mal 150 ist eine Bohle, 60 mal 60 ein Kantholz, 35 mal 75 eine Latte.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "dick",
+       "breit",
+       "Name"
+      ],
+      [
+       "50",
+       "150",
+       "[Bohle]"
+      ],
+      [
+       "60",
+       "60",
+       "[Kantholz]"
+      ],
+      [
+       "35",
+       "75",
+       "[Latte]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bestellzettel",
+   "s": {
+    "titel": "Bestellzettel",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Fülle den Zettel aus. Dein Partner darf nur nach dem Zettel holen.",
+     "loesung": "Zum Beispiel: Zaunpfosten, Kantholz, 60 mm dick, 80 mm breit, 100 cm lang.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wofür?",
+       "Name",
+       "dick (mm)",
+       "breit (mm)",
+       "lang (cm)"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 14,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "zeichnen",
+     "n": 3,
+     "h": 35,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Stirnseite 1\nStirnseite 2\nStirnseite 3",
+     "z": 0,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

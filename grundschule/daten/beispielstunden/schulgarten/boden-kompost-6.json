@@ -1,0 +1,742 @@
+{
+ "thema": "schulgarten/boden-kompost",
+ "titel": "Das Beet hat Schulden: Wer zahlt die Ernte zurück?",
+ "kurz": "Mit Steinchen führen die Kinder ein Beetkonto: Die Ernte nimmt Mineralstoffe mit, Kompost bringt einen Teil zurück. Daraus wird ein Düngeplan.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aus dem Entzug von Mineralstoffen durch die Ernte die organische Düngung mit Kompost für verschiedene Beete ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Pflegemaßnahmen ableiten und umsetzen (organisches Düngen v.a. mit Kompost, Pflanzenschutz bzgl. Krankheiten, Schädlingen und extremen Wetterphänomenen sowie Sonderpflegemaßnahmen: Ausgeizen, Anhäufeln, Vereinzeln)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was die Ernte aus dem Beet mitnimmt und wie wir es zurückgeben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Sortierkarten",
+     "mass": "richtig",
+     "inhalt": "Stoffe aus dem Boden und selbst hergestellte Stoffe",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Beispielkarten „Wasser“ und „Zucker“ als Startpunkt",
+     "erw": "mit dem Satz, warum Dünger nicht das Essen der Pflanze ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beetkonto mit Steinchen",
+     "mass": "nachvollziehbar",
+     "inhalt": "den Weg der Mineralstoffe durch Ernte und Kompost",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Konto-Regeln Schritt für Schritt für das Tomatenbeet",
+     "erw": "über ein zweites Jahr ohne Kompost mit einer Vorhersage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Regel „ein Eimer Kompost je Quadratmeter“",
+     "mass": "richtig",
+     "inhalt": "die Kompostmenge für mehrere Beete",
+     "op": "berechnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem ausgemessenen Quadratmeter auf der Plane",
+     "erw": "mit einer eigenen Rechnung für die Beete im Schulgarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Düngeplan für drei Beete",
+     "mass": "mit einem Grund aus der Stunde",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Tomaten, Bohnen und Kräuter verschieden versorgt werden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen für die Gründe",
+     "erw": "mit dem Vergleich von Hornspänen und Mineraldünger"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der volle Korb",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt einen Korb mit Kartoffeln, Möhren und Kohlrabi neben eine Schale Erde. Wartet.\nFragt: „Woraus ist das gewachsen? Und was fehlt jetzt im Beet?“\nSchreibt die Antworten an.\nNennt das Ziel: „Wir führen ein Konto für das Beet und finden heraus, wer die Schulden bezahlt.“",
+    "kinder": "Schauen in den Korb und in die Schale.\nVermuten: „Aus Erde“, „Aus Wasser und Sonne“, „Im Beet fehlt Dünger“.\nHören das Ziel und fragen, was ein Konto für ein Beet sein soll.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Korb mit Gemüse, 1 Schale Erde"
+     }
+    ],
+    "kommentar": "Der volle Korb macht sichtbar, dass etwas das Beet verlassen hat. Die verschiedenen Antworten werden mit dem Sortieren geprüft."
+   },
+   {
+    "phase": "Holen oder selber machen?",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt je Paar die Sortierkarten. Sagt: „Was holt die Pflanze mit den Wurzeln aus dem Boden? Was stellt sie selbst her?“\nLöst nach drei Minuten auf und sagt: „Zucker, Stärke, Eiweiß und Fett macht sie selbst. Mit dem Wasser holt sie Mineralstoffe wie Stickstoff, Phosphor und Kalium.“\nFragt: „Ist Dünger also das Essen der Pflanze?“",
+    "kinder": "Sortieren die acht Karten auf zwei Seiten.\nVergleichen mit der Auflösung und tauschen falsch gelegte Karten um.\nAntworten: „Nein, Dünger liefert Mineralstoffe, das Essen macht sie selbst.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sortierkarten"
+     }
+    ],
+    "kommentar": "Ohne diese Unterscheidung bleibt Kompost für die Kinder „Futter“. Das Konto rechnet dann nur mit dem, was wirklich aus dem Boden kommt.",
+    "auftrag": [
+     "4 Minuten",
+     "Sortiere die Karten: aus dem Boden oder selbst gemacht.",
+     "Zu zweit",
+     "zwei Beispielkarten an der Tafel",
+     "Fertig, wenn alle acht Karten liegen.",
+     "Auflösung an der Tafel",
+     "Sortierkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "„Wasser“ und „Zucker“ liegen schon richtig. Die Kinder sortieren die anderen Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Vorgaben sortieren und einen Satz schreiben, warum Dünger nicht das Essen der Pflanze ist."
+     }
+    ]
+   },
+   {
+    "phase": "Das Beetkonto",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt an einer Gruppe das Spiel vor: Jedes Beet bekommt 12 Steine. Erklärt: „Die Steine stehen für Mineralstoffe. Die Zahlen sind Spielzahlen.“\nErnte nimmt Steine: Tomaten 6, Salat 4, Bohnen 2. Dann bringt der Kompost jedem Beet 3 Steine zurück.\nFragt nach dem ersten Jahr: „Welches Beet hat wieder 12? Wer zahlt den Rest?“\nBittet um eine Vorhersage für ein zweites Jahr ohne Kompost.",
+    "kinder": "Legen auf drei Beetkarten je 12 Steine.\nNehmen Erntesteine weg, legen Kompoststeine zurück und zählen: Tomaten 9, Salat 11, Bohnen 13.\nStellen fest: „Die Tomaten haben Schulden“ und überlegen „Dünger dazu“.\nSpielen das zweite Jahr ohne Kompost: Tomaten 3, Salat 7, Bohnen 11.\nTragen die Zahlen ins Blatt ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Beetkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erntekarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Beetkonto, Aufgabe 1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 50 Steinchen in einer Schale"
+     }
+    ],
+    "kommentar": "Das Legen macht den Entzug und die Rückgabe zählbar. Ein Jahr ohne Kompost zeigt, dass sich die Schulden summieren.",
+    "auftrag": [
+     "12 Minuten",
+     "Führt das Konto für drei Beete ein Jahr lang und dann ohne Kompost.",
+     "In der Vierergruppe: nimmt, legt, zählt, notiert",
+     "Erntekarten, Konto-Tafel",
+     "Fertig, wenn alle Zahlen im Blatt stehen.",
+     "Zwei Gruppen vergleichen ihre Zahlen.",
+     "Beetkonto"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind zählt die Tomaten-Steine laut vor, das Partnerkind legt und nimmt. Zuerst nur das Tomatenbeet, dann die anderen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vorhersagen, in welchem Jahr die Tomaten nichts mehr finden, wenn niemand etwas zurückgibt."
+     }
+    ]
+   },
+   {
+    "phase": "Wie viel ist ein Eimer?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Spannt mit Schnur ein Quadrat von 1 m mal 1 m auf der Plane. Zwei Kinder tragen mit der Lehrkraft den 10-Liter-Eimer Kompost heran.\nLässt zwei Kinder den Kompost auf dem Quadrat verteilen und mit dem Lineal die Höhe messen.\nSagt: „So viel empfiehlt man je Quadratmeter und Jahr.“\nFragt: „Wir haben 6 Beete mit je 2 m². Wie viele Eimer?“",
+    "kinder": "Schätzen vorher die Höhe und messen dann etwa 1 cm.\nRechnen: „6 mal 2 sind 12 Quadratmeter, also 12 Eimer, 120 Liter.“\nSchreiben die Rechnung ins Blatt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plane, Schnur, Metermaß, 10-l-Eimer mit reifem, gesiebtem Kompost, Lineal"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Beetkonto, Aufgabe 2"
+     }
+    ],
+    "kommentar": "Die Menge wird mit den Augen erfasst, bevor sie gerechnet wird. So wird „10 Liter je Quadratmeter“ zu einer dünnen Decke, nicht zu einer Zahl."
+   },
+   {
+    "phase": "Unser Düngeplan",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Recherche"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Verteilt die Infokarten zu Kompost, Hornspänen und Mineraldünger und zu den drei Beeten.\nSagt: „Tomaten, Bohnen, Kräuter, jedes Beet ist 2 m² groß. Wie viele Eimer, und braucht es etwas dazu? Begründet jede Zahl.“\nGeht herum und fragt: „Woher kommt bei den Bohnen der Stickstoff?“",
+    "kinder": "Lesen die Karten und füllen den Plan aus.\nEntscheiden zum Beispiel: Tomaten 2 Eimer und Hornspäne, weil sie viel brauchen; Bohnen ohne Stickstoffdünger; Kräuter nichts oder nur wenig, weil sie ihr Aroma verlieren.\nSchreiben zu jedem Beet einen Grund.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Infokarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Beetkonto, Aufgaben 3 und 4"
+     }
+    ],
+    "kommentar": "Der Plan verlangt eine eigene Entscheidung mit Gründen. Die Karten liefern die Fakten, die Gruppe muss sie auf die Beete anwenden.",
+    "auftrag": [
+     "8 Minuten",
+     "Plant für drei Beete Kompost und Dünger und begründet.",
+     "In der Vierergruppe",
+     "Infokarten, Konto-Ergebnisse",
+     "Fertig, wenn jedes Beet eine Menge und einen Grund hat.",
+     "Tauschen und ein Weil prüfen",
+     "Düngeplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit den Satzanfängen „Die Tomaten brauchen …, weil …“ die Gründe ergänzen. Ein Kind liest die Karten vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich begründen, warum Hornspäne das Bodenleben füttern und Mineraldünger nicht."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer zahlt die Ernte zurück?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt den Korb vom Anfang: „Was fehlt jetzt im Beet, und wer gibt es zurück?“\nLässt eine Gruppe ihren Plan vorstellen und eine zweite nachfragen.\nFragt: „Reicht Kompost allein für die Tomaten?“\nZielscheibe: „Ich kann begründen, was ein Beet zurückbekommen soll.“",
+    "kinder": "Antworten: „Mineralstoffe fehlen. Kompost gibt sie zurück, aber nicht alle.“, „Tomaten brauchen mehr.“\nVergleichen die Pläne und stellen Rückfragen.\nSetzen ihren Punkt auf der Zielscheibe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Beetkonto"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Rückfragen zwingen, Gründe zu nennen. Die offene Frage zum Dünger hält den Unterschied zwischen zurückgeben und auffüllen fest."
+   }
+  ],
+  "material": "Für 24 Kinder (6 Gruppen): 1 Korb Gemüse, 1 Schale Erde, 300 Steinchen oder trockene Bohnen in 6 Schalen\n1 Plane, 4 m Schnur, 1 Metermaß, 10-l-Eimer mit reifem, gesiebtem Kompost, Lineale\nGeschlossene Gläser mit Hornspänen und Mineraldünger zum Ansehen, Stifte, Zielscheibe",
+  "notizen": "Plan B\n– Zeit knapp: das zweite Jahr ohne Kompost nur für das Tomatenbeet spielen.\n– Kein reifer Kompost: die Höhe mit trockener Blumenerde ohne Torf zeigen und so benennen.\nErwartetes Ergebnis\n– Konto nach Jahr 1: Tomaten 9, Salat 11, Bohnen 13. Nach Jahr 2 ohne Kompost: 3, 7, 11.\n– Eimer: 6 Beete zu 2 m² brauchen 12 Eimer, drei Beete 6 Eimer.\nSicherheit\n– Dünger nur im geschlossenen Glas zeigen, Kompost nur leicht feucht verteilen.\n– Wunden abdecken, danach Hände waschen.\nHinweis\n– Die Steinzahlen sind erfunden. Sie zeigen nur, dass Ernte und Rückgabe nicht gleich groß sein müssen.",
+  "sachanalyse": "Was die Pflanze aus dem Boden holt\n– Pflanzen nehmen Mineralstoffe in Wasser gelöst aus dem Boden auf [[lkb 61]]\n– Am wichtigsten sind Verbindungen von Stickstoff, Phosphor und Kalium [[lkb 61]]\n– Kohlenhydrate, Eiweiße und Fette stellen Pflanzen mit der Fotosynthese selbst her [[lkb 61]]\n– Die Bezeichnung Nährstoffe kann verwirren, weil es nicht die Stoffe sind, die Mensch und Tier zum Essen brauchen [[lkb 61]]\nDie Ernte und der Kompost\n– Reifkompost bringt die mit der Ernte entnommenen Mineralstoffe teilweise zurück, den Rest gleicht eine gezielte Düngung aus [[lkb 59]]\n– Etwa 10 Liter Kompost, ein Eimer, je Quadratmeter und Jahr sind günstig [[lkb 60]]\n– Damit sind beste Voraussetzungen für die meisten Gartenpflanzen geschaffen [[lkb 62]]\nOrganisch oder mineralisch\n– Auch Mittelzehrer bringen höhere Erträge mit zusätzlichem Dünger, etwa Hornspänen; Starkzehrer sind besonders nährstoffhungrig [[lkb 62]]\n– Organische Dünger füttern zuerst die Bodenlebewesen, die dabei Mineralstoffe freisetzen [[lkb 62]]\n– Mineralische Dünger ernähren die Mikroorganismen nicht; es drohen humusarme Böden, Überdüngung und Anreicherung im Grundwasser [[lkb 63]]\nVerschiedene Beete\n– Pflanzen werden grob in Stark-, Mittel- und Schwachzehrer eingeteilt, die Übergänge fließen [[lkb 39]]\n– Bohnen und Erbsen brauchen keinen Stickstoffdünger, weil sie mit Knöllchenbakterien Stickstoff aus der Luft binden [[lkb 39]]\n– Kräuter verlieren im gedüngten Boden ihr Aroma [[lkb 39]]",
+  "lernvoraussetzungen": "Die Kinder haben gesät oder gepflanzt und wissen, dass Pflanzen Wasser und Licht brauchen. Sie können Malaufgaben und Zehnerschritte rechnen und in der Gruppe eine Entscheidung aushandeln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben mit kleinen Zahlen lösen und Liter als Maß kennen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe reihum handeln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Kompost als Gartenabfall zu Erde kennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Dünger ist das Essen der Pflanze.",
+     "b": [
+      "lkb",
+      "61"
+     ]
+    },
+    {
+     "t": "Pflanzen machen sich aus Erde, deshalb wird das Beet immer weniger."
+    },
+    {
+     "t": "Viel Dünger ist immer gut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sortierstart und Satzanfänge für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites Jahr ohne Kompost und Düngervergleich für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Mineralstoffe und Kompost an der Tafel sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Steine vorher in Schalen abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Reifen Kompost sieben, 10 Liter bereitstellen, leicht feucht halten",
+    "tage": 1
+   },
+   {
+    "t": "Gemüse für den Korb besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Sortier-, Beet-, Ernte- und Infokarten drucken und schneiden, je Gruppe 50 Steinchen abzählen",
+    "tage": 2
+   },
+   {
+    "t": "Hornspäne und etwas Mineraldünger in geschlossene Gläser füllen",
+    "tage": 1
+   },
+   {
+    "t": "Einmal selbst den Eimer auf 1 m² verteilen und die Höhe messen (etwa 1 cm)",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sortierkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Aus dem Boden",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Selbst gemacht",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stickstoff",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Phosphor",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kalium",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zucker",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stärke",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eiweiß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fett",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Beetkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tomatenbeet (Starkzehrer)",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Salatbeet (Mittelzehrer)",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Bohnenbeet (Schwachzehrer)",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Erntekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ernte Tomaten:\nnimm 6 Steine",
+      "r": "",
+      "bild": "zeichen:minus"
+     },
+     {
+      "v": "Ernte Salat:\nnimm 4 Steine",
+      "r": "",
+      "bild": "zeichen:minus"
+     },
+     {
+      "v": "Ernte Bohnen:\nnimm 2 Steine",
+      "r": "",
+      "bild": "zeichen:minus"
+     },
+     {
+      "v": "Kompost:\nlege jedem Beet 3 Steine zurück",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18h36l-5 40H19Z'/><path d='M14 18q18-20 36 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Infokarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kompost: 1 Eimer (10 l) je m² und Jahr. Er bringt Mineralstoffe teilweise zurück.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18h36l-5 40H19Z'/><path d='M14 18q18-20 36 0'/></svg>"
+     },
+     {
+      "v": "Tomaten sind Starkzehrer. Sie bekommen zusätzlich Dünger, zum Beispiel Hornspäne.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bohnen holen Stickstoff mit Knöllchenbakterien aus der Luft. Sie brauchen keinen Stickstoffdünger.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kräuter verlieren im gedüngten Boden ihr Aroma.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hornspäne: Bodenlebewesen bauen sie ab. Dabei werden Mineralstoffe frei.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mineraldünger füttert das Bodenleben nicht. Zu viel davon kann ins Grundwasser gelangen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Das Beetkonto\n\nErnte         nimmt Mineralstoffe\nKompost    gibt einen Teil zurück\nDünger       füllt den Rest auf\n\nStarkzehrer    mehr\nBohnen           kein Stickstoffdünger\nKräuter            sparsam\n\nZucker, Stärke, Eiweiß, Fett macht die Pflanze selbst."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer sagt was?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4,
+    1
+   ],
+   "lehrer": "Liest vor: „Mia sagt: Ich streue ganz viel Dünger, dann wird alles riesig. Ben sagt: Ich tue gar nichts, im Boden ist genug.“\nFragt: „Wem gebt ihr recht? Was antwortet ihr?“",
+   "kinder": "Nehmen Stellung mit den Zahlen aus dem Konto, etwa: „Ben hat im zweiten Jahr zu wenig“, „Mia kann das Grundwasser belasten.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Sätze an der Tafel"
+    }
+   ],
+   "kommentar": "Die Kinder wenden das Konto auf zwei einseitige Meinungen an. Mia und Ben sind erfunden. Lohnt sich, wenn der Düngeplan früh steht. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Beetkonto steht für jeden Kreislauf, aus dem man etwas herausnimmt: Was entnommen wird, muss in irgendeiner Form zurückkommen. An Tomaten, Salat und Bohnen zeigt sich, dass dieselbe Regel je nach Pflanze verschieden angewendet wird.",
+   "gegenwart": "Viertklässler ernten im Schulgarten und kennen Dünger aus dem Baumarkt als „Pflanzennahrung“. Sie haben Kompost gesehen, ohne ihn mit ihrer Ernte zu verbinden. Die Frage, wie viel man zurückgeben muss, stellt sich im eigenen Beet jedes Frühjahr neu.",
+   "zukunft": "Fruchtfolge, Mischkultur und die Auswahl von Düngern bauen auf der Vorstellung eines Kontos auf. Auch in Sachunterricht und später in Biologie taucht der Stoffkreislauf wieder auf, mit Fotosynthese und Zersetzern.",
+   "struktur": "Die Ernte entzieht dem Boden Mineralstoffe. Kompost ersetzt einen Teil, gezielter Dünger den Rest. Wie viel fehlt, hängt von der Kultur ab. Zucker und Stärke gehören nicht ins Konto, weil die Pflanze sie selbst herstellt.",
+   "zugang": "Der volle Korb zeigt, dass etwas fortgetragen wurde. Die Steine machen das Unsichtbare zählbar, und der Eimer auf einem Quadratmeter macht aus der Zahl eine Decke, die man sehen und messen kann.",
+   "bildung": "Die Kinder erfahren, dass Gärtnern Verantwortung für den Boden einschließt und dass man nicht nur nehmen kann. Sie erleben sich als Entscheider, die ihre Wahl mit Zahlen und Gründen vertreten.",
+   "reduktion": "Ausgewählt sind Ernte, Kompost und Zusatzdünger. Humus, Ionen, pH-Wert und Bodenarten bleiben weg. Die Steinzahlen sind Spielzahlen, die nur die Richtung zeigen. Dass alle Mineralstoffe in einem Stein zusammengefasst sind, vereinfacht das Konto, ohne es falsch zu machen.",
+   "lernaufgabe": "„Legt für drei Beete fest, was ihr zurückgebt, und begründet jede Zahl.“ Die Kinder müssen rechnen, die Eigenart der Pflanze berücksichtigen und eine Position vertreten, die andere anzweifeln dürfen.",
+   "methodik": "Zuerst wird geklärt, was aus dem Boden kommt, sonst zählen die Kinder Zucker mit. Dann spielt die Gruppe das Konto, bevor die Eimer-Regel kommt, weil die Zahl erst so einen Sinn hat. Der Düngeplan folgt als Anwendung. Eine bloße Liste der Regeln wäre schnell vergessen.",
+   "diff": "Alle sortieren, führen das Konto, rechnen und planen. Basis beginnt mit zwei gelegten Karten und hat Satzanfänge, Erweitert spielt ein zweites Jahr ohne Kompost voraus und vergleicht die Dünger. Wer beim Konto nach zwei Minuten nur Steine schiebt, bekommt die Aufgabe, laut zu zählen.",
+   "schwierig": "Kinder halten Kompost für das Essen der Pflanze: Die Sortierkarten „Zucker“ und „Stärke“ zurückholen. Die Spielzahlen werden für echte Mengen gehalten: auf den Hinweis „erfunden“ zeigen. Bei den Kräutern streiten die Gruppen: beide Entscheidungen gelten, wenn der Grund stimmt.",
+   "momente": "Beim Sortieren: Legt das Kind Zucker zur Pflanze selbst? Beim Konto: Sagt es von sich aus, dass der Kompost nicht reicht? Beim Plan: Nennt es für Bohnen den Stickstoff aus der Luft oder wiederholt es nur die Karte?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Sortierkarten richtig Stoffe aus dem Boden und selbst hergestellte Stoffe zuordnen.",
+   "Die Schülerinnen und Schüler können am Beetkonto mit Steinchen nachvollziehbar den Weg der Mineralstoffe durch Ernte und Kompost darstellen.",
+   "Die Schülerinnen und Schüler können mit der Regel „ein Eimer Kompost je Quadratmeter“ richtig die Kompostmenge für mehrere Beete berechnen.",
+   "Die Schülerinnen und Schüler können im Düngeplan für drei Beete mit einem Grund aus der Stunde begründen, warum Tomaten, Bohnen und Kräuter verschieden versorgt werden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Beetkonto",
+   "s": {
+    "titel": "Mein Beetkonto",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "anw": "Trage die Steine aus dem Spiel ein.",
+     "zellen": [
+      [
+       "Beet",
+       "Start",
+       "nach der Ernte",
+       "mit Kompost",
+       "zweites Jahr ohne Kompost"
+      ],
+      [
+       "Tomaten",
+       "12",
+       "[6]",
+       "[9]",
+       "[3]"
+      ],
+      [
+       "Salat",
+       "12",
+       "[8]",
+       "[11]",
+       "[7]"
+      ],
+      [
+       "Bohnen",
+       "12",
+       "[10]",
+       "[13]",
+       "[11]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 10,
+     "kh": 11,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Eimer (10 l) Kompost je m². 6 Beete sind je 2 m² groß. Rechne die Eimer und Liter aus.",
+     "loesung": "6 · 2 = 12 Eimer, 12 · 10 = 120 Liter",
+     "z": 2,
+     "lin": "k5"
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Unser Düngeplan. Jedes Beet ist 2 m² groß.",
+     "zellen": [
+      [
+       "Beet",
+       "Eimer Kompost",
+       "Zusatzdünger?",
+       "Unser Grund"
+      ],
+      [
+       "Tomaten",
+       "[2]",
+       "[Hornspäne]",
+       "[Starkzehrer]"
+      ],
+      [
+       "Bohnen",
+       "[2]",
+       "[kein Stickstoff]",
+       "[Stickstoff aus Luft]"
+      ],
+      [
+       "Kräuter",
+       "[0 bis wenig]",
+       "[keiner]",
+       "[Aroma]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "eigen",
+     "spB": "26,30,42,0",
+     "zh": 15,
+     "kh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist Mineraldünger für das Bodenleben nicht so gut wie Kompost?",
+     "loesung": "Er füttert die Bodenlebewesen nicht. Zu viel kann ins Grundwasser gelangen.",
+     "z": 2,
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

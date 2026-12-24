@@ -1,0 +1,850 @@
+{
+ "thema": "deutsch/medien",
+ "titel": "Riese oder Zwerg? Was die Kamera mit uns macht",
+ "kurz": "Die Kinder probieren Kamerahöhe und Ausschnitt an einem Stofftier aus und erzählen damit einen Mini-Film in drei Bildern.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Wirkung von Kamerahöhe und Bildausschnitt mit anderen an eigenen Bildern wahrnehmen, deuten und mit Fachbegriffen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "sich mit anderen über Wahrnehmung, Deutung und Bewertung austauschen und dabei Fachbegriffe nutzen (z. B. Handlung, Figur, Erzähler/Erzählerin)"
+   }
+  },
+  "grobziel2": "Einen kurzen Film aus drei Bildern planen und mit passenden Mitteln aufnehmen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele, Interviews, Tonaufnahmen, Podcasts, Erklärvideos) planen und funktionsangemessen vortragen bzw. aufnehmen (erzählend, erklärend, informierend, argumentierend, präsentierend)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie die Kamera Gefühle macht, und drehe damit einen Mini-Film.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei Fotos desselben Stofftiers",
+     "mass": "mit je einem passenden Wort",
+     "inhalt": "die Wirkung der Kamerahöhe",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit Wörtern von den Wortkarten",
+     "erw": "mit eigenen Wörtern und einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei eigenen Fotos",
+     "mass": "richtig",
+     "inhalt": "Totale, Halbtotale und Detail",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Ausschnittkarten",
+     "erw": "mit einer Angabe, wozu der Ausschnitt dient"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Drehplan",
+     "mass": "begründet",
+     "inhalt": "drei Bilder zu einer kurzen Geschichte",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer von zwei Auswahlkarten je Bild",
+     "erw": "mit zwei Tonfassungen zu denselben Bildern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe mit Rollen",
+     "mass": "nach dem Plan",
+     "inhalt": "drei kurze Clips",
+     "op": "aufnehmen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "als Kamera- oder Geräuschkind mit Hilfe der Gruppe",
+     "erw": "mit Geräusch und Sprache genau zur richtigen Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Film einer anderen Gruppe",
+     "mass": "mit einem Grund",
+     "inhalt": "das Gefühl und die erzeugende Einstellung",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Gefühlswort und Zeigen auf die Karte",
+     "erw": "mit dem Vergleich zum Drehplan der anderen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer hat hier das Sagen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt nebeneinander zwei Fotos desselben Stofftiers, eines von unten, eines von oben. Wartet.\nFragt: „Wer von den beiden hat hier das Sagen?“ Sammelt Meinungen und Gründe.\nDeckt auf: Es ist dasselbe Tier in derselben Haltung. „Was hat sich geändert?“\nSagt: „Heute findet ihr heraus, was die Kamera mit uns macht, und baut damit einen Mini-Film.“",
+    "kinder": "Schauen und vergleichen.\nSagen: „Das linke ist stärker“, „Das rechte ist ganz klein.“\nEntdecken: „Die Kamera stand woanders.“\nNennen das Ziel mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 vorbereitete Fotos am Beamer"
+     }
+    ],
+    "kommentar": "Die zwei Bilder desselben Tiers trennen die Wirkung der Kamera von dem, was die Figur tut. Das macht neugierig auf den Versuch.",
+    "kommentarAp": "Jede Meinung zählt. Erst danach wird aufgelöst, dass es kein Richtig gab."
+   },
+   {
+    "phase": "Versuch 1: Drei Höhen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Vierergruppe ein Tablet, ein Stofftier und das Blatt. Erklärt die Rollen: Kamera, Figur, Protokoll, Sprecher.\nMacht vor: Tablet quer mit beiden Händen halten, Stofftier nicht bewegen, pro Höhe ein Foto. Zum Fotografieren von oben stehen, nicht auf den Stuhl steigen.\nSagt: „Ein Wirkungswort je Höhe. Die Wortkarten helfen.“\nFragt beim Rundgang: „Was ist gleich geblieben? Was ist anders?“",
+    "kinder": "Verteilen die Rollen und wechseln nach jeder Höhe die Kamera.\nFotografieren von unten, auf Augenhöhe und von oben.\nVergleichen die drei Bilder auf dem Tablet und suchen ein Wort.\nTragen die Wörter in die Tabelle ein: „von unten: mächtig“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Versuchsprotokoll, Seite 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Höhenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wirkungswörter"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Tablets, 6 Stofftiere, etwa 25 cm groß"
+     }
+    ],
+    "kommentar": "Figur und Haltung bleiben gleich, nur die Höhe ändert sich. So wird der Versuch fair und die Ursache eindeutig.",
+    "kommentarAp": "Jede Rolle hat eine Aufgabe, auch wer nicht fotografiert. Wirkungswörter sind erlaubt, auch wenn sie anders sind als bei anderen.",
+    "auftrag": [
+     "15 Minuten",
+     "Fotografiert die Figur von unten, auf Augenhöhe und von oben. Sucht je ein Wirkungswort.",
+     "In Vierergruppen",
+     "Höhenkarten, Wortkarten, Lehrkraft",
+     "Fertig, wenn drei Fotos gemacht und drei Wörter eingetragen sind.",
+     "Die Sprecherin oder der Sprecher zeigt ein Foto und sagt das Wort.",
+     "Versuch 1, Tabelle „Höhe“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählen das Wirkungswort aus den Wortkarten und zeigen am Foto, woran man es sieht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Finden ein eigenes Wort und erklären, warum die Höhe die Wirkung macht."
+     }
+    ]
+   },
+   {
+    "phase": "Versuch 2: Nah und fern",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die drei Karten: Totale, Halbtotale, Detail. „Jetzt bleibt die Höhe gleich. Die Kamera geht nah oder weit.“\nErklärt: Nicht mit den Fingern zoomen, sondern selbst näher gehen. Für das Detail darf ein Kind, das möchte, seine zitternde Hand zeigen.\nFragt: „Was erfährt man nur im Detail? Was nur in der Totalen?“",
+    "kinder": "Ordnen die Karten den Bildern zu.\nMachen drei Fotos: ganzer Tisch, ganze Figur, nur ein Teil.\nSagen: „Bei der Hand merkt man, dass jemand Angst hat.“\nTragen „Man sieht“ und „Man fühlt“ ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Versuch 2, Seite 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ausschnittkarten"
+     }
+    ],
+    "kommentar": "Totale und Detail beantworten verschiedene Fragen: Wo spielt es, was fühlt jemand. Beides braucht der Film später.",
+    "kommentarAp": "Die Hand zeigt nur, wer will. So bleibt kein Kind mit dem Gesicht im Bild.",
+    "auftrag": [
+     "12 Minuten",
+     "Fotografiert einmal weit, einmal die ganze Figur und einmal nur ein Teil.",
+     "In der Vierergruppe, Rollen wechseln",
+     "Karten Totale, Halbtotale, Detail",
+     "Fertig, wenn die zweite Tabelle gefüllt ist.",
+     "Ein Kind erklärt, was im Detail zu sehen ist.",
+     "Versuch 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnen jedem Foto die Karte Totale, Halbtotale oder Detail zu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen dazu, an welcher Stelle eines Films man welchen Ausschnitt braucht."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Sei die Kamera",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft „Totale!“, „Detail!“, „von unten!“, „von oben!“ in Zufallsfolge und macht es mit.\nSteigert das Tempo und ruft am Ende „Halbtotale auf Augenhöhe!“.",
+    "kinder": "Strecken die Arme weit (Totale), zeigen auf den Finger (Detail), ducken sich und schauen hoch (unten), stellen sich auf die Zehen und schauen hinunter (oben).\nRaten mit, was zusammen passt.",
+    "medien": [],
+    "kommentar": "Der Körper speichert die Begriffe, bevor sie im Drehplan geschrieben werden. Nach zwei Versuchen braucht es Bewegung.",
+    "kommentarAp": "Alle bewegen sich gleichzeitig, wer nicht hocken kann, zeigt mit den Händen."
+   },
+   {
+    "phase": "Planen: Etwas fehlt im Ranzen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest die Geschichte vor: „Lino will nach Hause. Im Ranzen fehlt sein Glücksstein.“ Oder ein anderes Ding, das die Gruppe wählt.\nSagt: „Genau drei Bilder. Jedes braucht Ausschnitt, Höhe und ein Geräusch.“\nKlärt: Wer will, spielt Lino. Sonst spielt das Stofftier.\nFragt an den Tischen: „Warum nehmt ihr hier Detail?“",
+    "kinder": "Überlegen zuerst allein eine Idee für Bild 1.\nEinigen sich in der Gruppe auf drei Bilder.\nFüllen Tabelle und Skizzen aus, zum Beispiel Detail der Hand im Ranzen.\nVerteilen die Rollen: Kamera, Lino, Regie, Geräusch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Drehplan, Seite 2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auswahlkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Geplant wird vor dem Drehen: So wird jede Entscheidung aus den Versuchen begründet und nicht zufällig getroffen.",
+    "kommentarAp": "Jede Gruppe entscheidet selbst, wer spielt. Das Stofftier ist gleichwertig.",
+    "auftrag": [
+     "12 Minuten",
+     "Plant drei Bilder zu „Etwas fehlt im Ranzen“.",
+     "In der Vierergruppe",
+     "Höhen- und Ausschnittkarten, Auswahlkarten für Basis, Ergebnisse der Versuche",
+     "Fertig, wenn die Tabelle drei volle Spalten und drei Skizzen hat.",
+     "Ein Kind liest Bild 1 bis 3 vor, die Gruppe prüft.",
+     "Drehplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählen für jedes Bild mit den zwei Auswahlkarten: von oben oder von unten, nah oder fern, und erzählen dazu einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Planen zu denselben drei Bildern zwei Tonfassungen, einmal unheimlich und einmal lustig."
+     }
+    ]
+   },
+   {
+    "phase": "Drehen: Drei Clips nacheinander",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Erkunden",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt die Gruppen auf Klassenraum und Flurplätze in Sichtweite.\nSagt: „Aufnahme starten, leise zählen, spielen, stoppen. Jeder Clip etwa 5 Sekunden. Nur nacheinander filmen, nicht schneiden.“\nErinnert: Gefilmt wird nur, wer einverstanden ist. Nichts verlässt die Geräte.\nHilft beim Geräusch: Regie zählt an, ein Kind raschelt oder spricht dazu.",
+    "kinder": "Stellen Kamera und Spielplatz nach Plan auf.\nDrehen Bild 1, 2 und 3 nacheinander, jedes mit dem geplanten Geräusch.\nSchauen die drei Clips in der Galerie hintereinander an.\nDrehen höchstens einen Clip neu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Drehplan"
+     },
+     {
+      "typ": "frei",
+      "name": "Ranzen, ein kleiner Stein, 6 Tablets mit Stofftieren"
+     }
+    ],
+    "kommentar": "Drei Clips in der Reihenfolge der Kamera sind schon ein Film. Ohne Schnittprogramm bleibt die Aufmerksamkeit bei den Entscheidungen.",
+    "kommentarAp": "Wer nicht vor die Kamera will, führt Kamera oder macht Geräusche. Jeder ist nötig.",
+    "auftrag": [
+     "15 Minuten",
+     "Dreht eure drei Bilder nach dem Plan.",
+     "In der Vierergruppe mit Rollen",
+     "Drehplan, Lehrkraft, Karten",
+     "Fertig, wenn drei Clips da sind.",
+     "Ihr spielt die Clips hintereinander ab und prüft mit dem Plan.",
+     "Drehplan und Clips"
+    ]
+   },
+   {
+    "phase": "Raten: Was fühlt ihr? Welche Einstellung?",
+    "min": 13,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Setzt je zwei Gruppen zusammen: Die eine zeigt ihren Film zweimal ohne Erklärung.\nSagt: „Die anderen nennen ein Gefühl und die Einstellung, die es macht.“\nHolt nach 8 Minuten zwei Gruppen vor die Klasse und fragt: „Stimmt euer Gefühl mit dem Plan überein?“",
+    "kinder": "Zeigen den Film.\nSagen: „Er wirkt hilflos, weil von oben.“\nVergleichen mit dem Plan und erklären, was sie anders sehen.\nErweiterte spielen beide Tonfassungen und die anderen nennen den Unterschied.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Tablets"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wirkungswörter"
+     }
+    ],
+    "kommentar": "Die fremde Gruppe ist der echte Test: Erst wenn sie das Gefühl ohne Erklärung findet, hat die Kamera erzählt.",
+    "kommentarAp": "Lob zuerst, dann eine Vermutung zur Wirkung. Es wird die Einstellung bewertet, nicht die Spielweise.",
+    "auftrag": [
+     "13 Minuten",
+     "Zeigt euren Film einer anderen Gruppe und ratet deren Film.",
+     "Zwei Gruppen gemeinsam",
+     "Wirkungswörter, Höhen- und Ausschnittkarten",
+     "Fertig, wenn beide Gruppen ein Gefühl und eine Einstellung genannt haben.",
+     "Die filmende Gruppe vergleicht mit ihrem Drehplan.",
+     "Clips"
+    ]
+   },
+   {
+    "phase": "Reflexion: Die Kamera erzählt mit",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     2,
+     5
+    ],
+    "lehrer": "Zeigt noch einmal die zwei Fotos vom Anfang: „Was wisst ihr jetzt über den Unterschied?“\nFragt: „Wann würdet ihr eine Figur von unten filmen? Wann nah?“\nFragt: „Wo seht ihr das in Filmen oder Fotos?“ und hält fest, dass eine Wirkung oft, aber nicht immer eintritt.\nLässt die Gruppen die Clips löschen, bevor die Tablets zurückgehen.",
+    "kinder": "Antworten: „Von unten sieht er mächtig aus, weil man hochschaut.“\nNennen Beispiele, etwa einen Helden in einem Film.\nSagen, dass ein Kind beim Versuch auch anders empfunden hat.\nLöschen die Aufnahmen und geben die Tablets ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Fotos vom Anfang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Rückkehr zu den zwei Fotos zeigt den Lernweg. Das „oft“ verhindert, dass aus der Entdeckung eine starre Regel wird.",
+    "kommentarAp": "Jedes Kind darf sagen, was es anders empfunden hat."
+   }
+  ],
+  "material": "6 Tablets mit Kamera (Speicher frei, Ton an)\n6 Stofftiere oder Figuren, etwa 25 cm\nBeamer, 2 vorbereitete Fotos\n1 Schultasche, 1 kleiner Stein, Blatt „Versuch und Drehplan“ 12-mal (je Gruppe 2)",
+  "notizen": "Plan B\n– Zu wenige Tablets: Versuch 1 gemeinsam am Beamer, gedreht wird nacheinander.\n– Kein Einverständnis zum Filmen: nur Stofftiere und Hände.\n– Zeit knapp: nur Bild 1 und 2 drehen.\n\nErwartete Ergebnisse\n– Von unten oft mächtig oder bedrohlich, von oben oft klein oder hilflos, auf Augenhöhe normal. Abweichende Eindrücke sind erlaubt.\n\nSicherheit und Datenschutz\n– Nicht auf Stühle oder Tische steigen.\n– Gefilmt werden nur Kinder, die selbst zustimmen und deren Eltern zugestimmt haben. Nichts wird veröffentlicht, Aufnahmen am Ende löschen.\n– Flurplätze bleiben in Sicht.",
+  "lernvoraussetzungen": "Die Kinder kennen Fotos und kurze Filme und können ein Tablet zum Fotografieren benutzen. Sie können in der Gruppe Rollen übernehmen und kurze Wörter in eine Tabelle schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Tablet fotografieren und aufnehmen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "ein Gefühl mit einem Wort beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Film zeigt einfach, was passiert ist."
+    },
+    {
+     "t": "Die Figur wirkt stark, weil sie so gemacht ist, nicht wegen der Kamera."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Auswahlkarten und Wortkarten für Basisgruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Tonfassung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Totale, Halbtotale, Detail mit Bildkarten und Körperbewegung einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tablets laden und Speicher prüfen",
+     "art": "material"
+    },
+    {
+     "t": "Einverständnis zum Filmen und Flurplätze vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Einverständnis der Eltern zum Filmen in der Schule prüfen, sonst nur Stofftiere und Hände filmen",
+    "tage": 7
+   },
+   {
+    "t": "Von einem Stofftier je ein Foto von unten und von oben aufnehmen, Haltung gleich",
+    "tage": 3
+   },
+   {
+    "t": "Die drei Höhen mit dem Stofftier und den Tablets selbst ausprobieren",
+    "tage": 2
+   },
+   {
+    "t": "Tablets laden und Speicher leeren",
+    "tage": 1
+   },
+   {
+    "t": "Blätter und Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Einstellungen: Höhe und Ausschnitt",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "von unten",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='47' cy='30' r='5'/><path d='M47 35v12M42 39h10M43 56l4-9 4 9'/><g transform='translate(13 54) rotate(-30)'><rect x='-9' y='-6' width='14' height='12' rx='2'/><path d='M5 -3l6-4v14l-6-4z'/></g><path d='M22 49l14-10M30 39h7v7'/></svg>"
+     },
+     {
+      "v": "auf Augenhöhe",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='47' cy='30' r='5'/><path d='M47 35v12M42 39h10M43 56l4-9 4 9'/><g transform='translate(13 30) rotate(0)'><rect x='-9' y='-6' width='14' height='12' rx='2'/><path d='M5 -3l6-4v14l-6-4z'/></g><path d='M25 30h11M32 26l5 4-5 4'/></svg>"
+     },
+     {
+      "v": "von oben",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='47' cy='30' r='5'/><path d='M47 35v12M42 39h10M43 56l4-9 4 9'/><g transform='translate(13 9) rotate(30)'><rect x='-9' y='-6' width='14' height='12' rx='2'/><path d='M5 -3l6-4v14l-6-4z'/></g><path d='M22 14l14 10M30 26h7v-7'/></svg>"
+     },
+     {
+      "v": "Totale",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='8' width='58' height='48' rx='3'/><path d='M8 46h48M10 46V30l8-8 8 8v16M42 46V34h10v12'/><circle cx='32' cy='36' r='2.5'/><path d='M32 39v5M29 46l3-3 3 3M29 41h6'/></svg>"
+     },
+     {
+      "v": "Halbtotale",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='8' width='58' height='48' rx='3'/><circle cx='32' cy='20' r='6'/><path d='M32 26v16M24 32l8-3 8 3M26 54l6-12 6 12'/></svg>"
+     },
+     {
+      "v": "Detail",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='8' width='58' height='48' rx='3'/><path d='M20 56V38l-6-10q-2-4 2-5t6 4l3 5V14q0-4 4-4t4 4v14-17q0-4 4-4t4 4v19-13q0-4 4-4t4 4v22q0 10-8 17'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wirkungswörter",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "mächtig"
+     },
+     {
+      "v": "bedrohlich"
+     },
+     {
+      "v": "klein"
+     },
+     {
+      "v": "hilflos"
+     },
+     {
+      "v": "freundlich"
+     },
+     {
+      "v": "allein"
+     },
+     {
+      "v": "spannend"
+     },
+     {
+      "v": "ruhig"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auswahlkarten für das Planen (Basis)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "von oben oder von unten?",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='47' cy='30' r='5'/><path d='M47 35v12M42 39h10M43 56l4-9 4 9'/><g transform='translate(13 9) rotate(30)'><rect x='-9' y='-6' width='14' height='12' rx='2'/><path d='M5 -3l6-4v14l-6-4z'/></g><path d='M22 14l14 10M30 26h7v-7'/></svg>"
+     },
+     {
+      "v": "nah oder fern?",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='8' width='58' height='48' rx='3'/><path d='M20 56V38l-6-10q-2-4 2-5t6 4l3 5V14q0-4 4-4t4 4v14-17q0-4 4-4t4 4v19-13q0-4 4-4t4 4v22q0 10-8 17'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Kamera erzählt mit.\n\nHöhe:        von unten      auf Augenhöhe      von oben\n              wirkt oft mächtig    wirkt normal       wirkt oft klein\n\nAusschnitt:   Totale          Halbtotale            Detail\n              der ganze Ort     die ganze Figur       nur ein Teil\n\nUnser Auftrag: „Etwas fehlt im Ranzen“ in drei Bildern."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vom Helden zum Zwerg",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Ein Foto zeigt euer Stofftier als Chef. Macht es mit nur einer Änderung zum Ängstlichen.“\nLässt die Paare die Änderung nennen, bevor sie fotografieren.",
+   "kinder": "Ändern nur die Höhe oder nur den Ausschnitt.\nZeigen Vorher und Nachher und nennen die eine Änderung.",
+   "medien": [],
+   "kommentar": "Lohnt sich für Gruppen, die früh fertig sind. Eine gezielte Änderung prüft, ob die Ursache verstanden ist. Ohne die Reserve bleibt das Ziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Höhe und Ausschnitt stehen für alle Mittel, mit denen Medien eine Sicht anbieten. Wer an einem Stofftier erlebt, dass dieselbe Figur mächtig oder klein wirken kann, kann später auch Werbefotos, Nachrichtenbilder oder Spiele danach fragen.",
+   "gegenwart": "Die Kinder sehen täglich Videos und Fotos und nehmen selbst welche auf. Selten bemerken sie, dass jemand entschieden hat, wo die Kamera steht. Sie kennen bereits Superhelden von unten und kleine Figuren von oben, ohne die Mittel zu nennen.",
+   "zukunft": "Die Begriffe tragen weiter zum Filme Deuten, zum Vergleich mit Büchern und Hörspielen und zum Gestalten eigener Präsentationen. Wer die Wahl der Kamera sieht, fragt später eher, was ein Bild weglässt und wozu es wirken soll.",
+   "struktur": "Eine Figur, eine Kameraposition, eine Wirkung: Die Figur bleibt gleich, die Position ändert sich, mit ihr der Eindruck. Der Ausschnitt entscheidet, was man erfährt, Ort oder Gefühl. Drei Bilder hintereinander ergeben zusammen eine Geschichte.",
+   "zugang": "Zwei Fotos desselben Tiers stellen die Frage, wer das Sagen hat, und werfen Widerspruch auf: Es ist doch dasselbe. Im Versuch ändert jedes Kind selbst nur eine Sache. Der Mini-Film macht aus der Entdeckung eine Entscheidung.",
+   "reduktion": "Ausgewählt sind drei Höhen und drei Ausschnitte, nicht alle Einstellungen, keine Kamerafahrt und keine Montage am Gerät. Gesagt wird „wirkt oft“, denn Wirkung hängt auch vom Zusammenhang ab. Die Reihenfolge der Clips ersetzt den Schnitt, das ist eine Vereinfachung, die für den Einstieg trägt.",
+   "methodik": "Zuerst zwei Versuche mit einer Figur, dann der Film: Ohne die Versuche würde gedreht und erst danach gefragt, warum. Das Stofftier statt eines Kindes hält die Haltung gleich und vermeidet Fragen nach Erlaubnis. Eine Filmvorführung allein ließe nur zusehen.",
+   "diff": "Alle führen beide Versuche aus, planen drei Bilder und drehen sie. Basis: Wortkarten, Ausschnittkarten und je Bild eine Auswahl zwischen oben oder unten, nah oder fern. Erweitert: eigene Wörter mit Begründung und zwei Tonfassungen zu denselben Bildern. Entschieden wird beim Planen: Wer nach vier Minuten keine Spalte hat, bekommt die Auswahlkarten.",
+   "schwierig": "Kinder zoomen statt näher zu gehen: das Tablet in beide Hände und Schritte zählen. Die Haltung der Figur ändert sich beim Fotografieren: Figur auf einen Klebepunkt stellen. Eine Gruppe streitet über die Rollen: nach jedem Clip weiterdrehen, jeder einmal Kamera."
+  },
+  "sachanalyse": "Was die Kamera macht\n– Die Normalsicht fängt das Geschehen auf Augenhöhe der Figuren ein [[bpbfilm 11]]\n– Von unten aufgenommene Figuren wirken oft mächtig oder bedrohlich [[bpbfilm 11]]\n– Von oben gesehen erscheinen Personen oft unbedeutend, klein oder hilflos [[bpbfilm 11]]\n– Die Halbtotale zeigt eine Person ganz in ihrer Umgebung, die Totale den ganzen Schauplatz mit allen Handelnden [[bpbfilm 11]]\n– Eine Detailaufnahme umfasst nur bestimmte Körperteile, zum Beispiel Augen oder Hände [[bpbfilm 11]]\nTon und Reihenfolge\n– Ist die Tonquelle im Bild zu sehen, spricht man von On-Ton, sonst von Off-Ton [[bpbfilm 11]]\n– Die Montage, also die Anordnung der Einstellungen, entscheidet maßgeblich über die Wirkung eines Films [[bpbfilm 11]]\nMedien in der Schule\n– Kinder gestalten mit digitalen Werkzeugen eigene Produkte, zum Beispiel Filme [[lpdlsa26 30]]\n– Sie beschreiben ihre Erfahrungen mit digitalen Formaten und setzen sich kritisch damit auseinander [[kmkdp22 19]]\n– Wer eigene Texte im Netz veröffentlicht, beachtet Datenschutz und Urheberrecht [[lpdth26 22]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei Fotos desselben Stofftiers mit je einem passenden Wort die Wirkung der Kamerahöhe vergleichen.",
+   "Die Schülerinnen und Schüler können mit drei eigenen Fotos richtig Totale, Halbtotale und Detail unterscheiden.",
+   "Die Schülerinnen und Schüler können mit dem Drehplan begründet drei Bilder zu einer kurzen Geschichte planen.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit Rollen nach dem Plan drei kurze Clips aufnehmen.",
+   "Die Schülerinnen und Schüler können beim Film einer anderen Gruppe mit einem Grund das Gefühl und die erzeugende Einstellung nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Versuch und Drehplan",
+   "s": {
+    "titel": "Riese oder Zwerg?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "ueberschrift",
+     "text": "Versuch 1: Die Höhe",
+     "stufe": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Fotografiert die Figur dreimal. Sucht für jede Höhe ein Wirkungswort.",
+     "loesung": "Zum Beispiel: von unten mächtig, auf Augenhöhe normal, von oben klein.",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Höhe",
+       "Die Figur wirkt …"
+      ],
+      [
+       "von unten",
+       ""
+      ],
+      [
+       "auf Augenhöhe",
+       ""
+      ],
+      [
+       "von oben",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "links",
+     "breiten": "eigen",
+     "farbe": "grau",
+     "spB": "55,0",
+     "zh": 19
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Versuch 2: Der Ausschnitt",
+     "stufe": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Fotografiert Totale, Halbtotale und Detail. Was erfährt man?",
+     "loesung": "Totale: wo es spielt. Halbtotale: was die Figur macht. Detail: ein Gefühl, zum Beispiel an der zitternden Hand.",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Ausschnitt",
+       "Man sieht …",
+       "Man fühlt …"
+      ],
+      [
+       "Totale",
+       "",
+       ""
+      ],
+      [
+       "Halbtotale",
+       "",
+       ""
+      ],
+      [
+       "Detail",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "links",
+     "breiten": "eigen",
+     "farbe": "grau",
+     "spB": "38,0,45",
+     "zh": 19
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Drehplan: Etwas fehlt im Ranzen",
+     "stufe": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Plant genau drei Bilder. Entscheidet für jedes Ausschnitt, Höhe und Geräusch.",
+     "loesung": "Zum Beispiel: 1. Totale, Augenhöhe, Reißverschluss. 2. Detail der Hand im Ranzen, von oben, Rascheln. 3. Halbtotale von oben, „Oh nein!“",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "Bild 1",
+       "Bild 2",
+       "Bild 3"
+      ],
+      [
+       "Was passiert?",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ausschnitt",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Höhe",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Geräusch",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "links",
+     "breiten": "eigen",
+     "farbe": "grau",
+     "spB": "34,0,0,0",
+     "zh": 18
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichnet jedes Bild so, wie man es in der Kamera sieht.",
+     "loesung": "Die drei Skizzen passen zu den Angaben in der Tabelle.",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "n": 3,
+     "h": 68,
+     "rahmen": "voll",
+     "titel": "Bild 1\nBild 2\nBild 3"
+    }
+   ]
+  }
+ ]
+}

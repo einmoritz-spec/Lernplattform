@@ -1,0 +1,691 @@
+{
+ "thema": "schulgarten/gemueseanbau",
+ "titel": "Krümelfein und brettflach: Wir machen ein Bett für die Saat",
+ "kurz": "Die Kinder machen in Vierergruppen ein Beet von 1 m² saatfertig: Weg treten, lockern, säubern, krümeln, glätten und selbst abnehmen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/boden-kompost"
+ ],
+ "plan": {
+  "grobziel": "Ein Beet in fester Reihenfolge eben, stein- und unkrautfrei zur Bestellung vorbereiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Beete anlegen und zur Bestellung vorbereiten (eben, stein- und unkrautfrei)"
+   }
+  },
+  "kinderziel": "Heute machen wir ein Beet fertig, in dem Samen gut liegen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den zwei Kisten mit grober und feiner Erde",
+     "mass": "in einem Satz",
+     "inhalt": "den Unterschied für die Samen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und mit dem Satzanfang „Hier liegen die Erbsen …“",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Handgrubber, Harke und Rechen",
+     "mass": "sorgsam",
+     "inhalt": "ein Beet von 1 m² in der richtigen Reihenfolge",
+     "op": "vorbereiten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten, Schritt für Schritt",
+     "erw": "und nach einer Fingerprobe sagen, warum hier gelockert und nicht umgegraben wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Arbeiten am Beet",
+     "mass": "zuverlässig",
+     "inhalt": "die Regeln, nur auf dem Weg zu stehen und das Gerät sicher abzulegen",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Erinnern durch das Partnerkind",
+     "erw": "und als Wege-Wächter auch die anderen erinnern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Abnahme des Nachbarbeets",
+     "mass": "genau",
+     "inhalt": "Unebenheiten, Steine, Kräuter und Fußspuren",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Prüfzeichen als Bildkarten",
+     "erw": "und zu jedem Fund einen Verbesserungsvorschlag sagen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Kisten, zehn Erbsen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei flache Kisten nebeneinander: eine mit groben Brocken und Steinen, eine mit feiner, glatter Erde. Wartet.\nLässt zwei Kinder je 10 Erbsen aus Handhöhe in eine Kiste fallen.\nFragt: „Wo liegen die Erbsen gut? Wo würden sie gleich gut Wasser bekommen?“\nSagt: „Unser Beet sieht noch aus wie die erste Kiste. Heute machen wir es zur zweiten.“",
+    "kinder": "Schauen und zählen nach dem Wurf die sichtbaren Erbsen.\nBeschreiben: „Manche sind in Löchern“, „Die sind weg“, „In der feinen Erde liegen alle gleich“.\nSagen, was sie ändern müssten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Kisten: grobe Brocken mit Steinen, feine Erde, 20 trockene Erbsen"
+     }
+    ],
+    "kommentar": "Die verschwundenen Erbsen geben jedem der folgenden Schritte einen Grund. So ist „eben und krümelig“ keine bloße Vorschrift."
+   },
+   {
+    "phase": "Fünf Schritte und drei Regeln",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Zeigt an einem Musterbeet die fünf Schritte in klein vor und legt die Bildkarten in eine Reihe.\nMacht Gerätehandgriffe vor: Zinken nach unten, nicht höher als die Hüfte, beim Ablegen mit den Zinken in die Erde oder flach nach unten.\nNennt die Regeln: nicht ins Beet treten, eine Armlänge Abstand, Stein und Wurzel in getrennte Eimer.\nTeilt 6 Beetteams ein und benennt je Team eine Wege-Wächterin oder einen Wege-Wächter.",
+    "kinder": "Zählen die Schritte mit und sprechen die Karten nach.\nMachen die Griffe mit leeren Händen nach und zeigen die Armlänge.\nFragen: „Darf ich knien?“, „Was mache ich mit Glas?“\nSuchen ihr Beet und ihr Viertel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fünf Schritte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Musterbeet, je 1 Handgrubber, Harke, Rechen"
+     }
+    ],
+    "kommentar": "Vor dem Werkzeug steht das sichtbare Vorbild. Die Reihenfolge an Karten entlastet das Gedächtnis."
+   },
+   {
+    "phase": "Erst der Weg",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hat rings um jedes Beet die Schnur als Wegmitte gespannt. Macht den Charlie-Chaplin-Schritt vor: Fußspitzen nach außen.\nSagt: „Links und rechts von der Schnur festtreten, mit kleinen Schritten.“\nKontrolliert, dass keiner ins Beet tritt.",
+    "kinder": "Watscheln wie Charlie Chaplin rechts und links der Schnur und treten den Weg fest.\nPrüfen mit der Hand, ob der Weg hart ist.\nStellen fest: „Ab jetzt ist das Beet tabu.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schnüre mit Stöcken, je Beet 1"
+     }
+    ],
+    "kommentar": "Der feste Weg zeigt, wo man stehen darf, bevor gelockert wird. Die Bewegung macht die Regel zum Erlebnis."
+   },
+   {
+    "phase": "Lockern und sammeln",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht vor, wie man den Grubber in den Boden drückt und zu sich zieht, ohne die Erde umzudrehen.\nSagt: „Zwei lockern, zwei sammeln. Nach 9 Minuten tauscht ihr.“\nZeigt: Steine in den ersten Eimer, Wurzeln und Kräuter in den zweiten. Scherben nur mir.\nGeht herum und lässt Erweitert die Fingerprobe machen.",
+    "kinder": "Zwei Kinder lockern vom Weg aus, von hinten nach vorn, jedes sein Viertel.\nZwei Kinder sammeln und sortieren in die Eimer.\nTauschen auf das Zeichen.\nRufen die Lehrkraft, wenn etwas Scharfes auftaucht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fünf Schritte, Bilder 2 und 3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Beet 2 Handgrubber, 2 Eimer"
+     }
+    ],
+    "kommentar": "Lockern ist schwer, darum wird gewechselt. Zwei getrennte Eimer lassen die Kinder prüfen, was wirklich aus dem Beet heraus muss.",
+    "auftrag": [
+     "18 Minuten, Tausch nach 9",
+     "Lockert euer Beet und sammelt Steine und Wurzeln.",
+     "In Vierergruppen: zwei lockern, zwei sammeln",
+     "Bildkarten, Wege-Wächter, Lehrkraft",
+     "Fertig, wenn alle Viertel locker sind und keine großen Steine liegen.",
+     "Das Partnerpaar fühlt mit den Fingern.",
+     "Beet lockern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nach der Bildkarte lockern oder Steine und Wurzeln in die Eimer sortieren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich eine leicht feuchte Krume zwischen den Fingern reiben: Fühlt sie sich glatt und klebrig oder körnig an? Dann erklären, warum man hier nicht umgräbt."
+     }
+    ]
+   },
+   {
+    "phase": "Krümeln, füttern, glätten",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht vor: mit der Harke die Klumpen schlagen und ziehen, bis Krümel entstehen.\nVerteilt je Beet 10 Liter Kompost in kleinen Häufchen.\nSagt: „Erst verteilen, dann mit den obersten paar Zentimetern mischen. Zum Schluss mit dem Rechen glatt ziehen.“\nErinnert an den Tausch.",
+    "kinder": "Zwei Kinder krümeln und verteilen den Kompost, dann zieht das andere Paar mit dem Rechen glatt.\nRufen „Stopp, da ist noch ein Klumpen!“\nStehen nur auf dem Weg und reichen die Geräte mit den Zinken nach unten weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fünf Schritte, Bilder 4 und 5"
+     },
+     {
+      "typ": "frei",
+      "name": "je Beet 2 Harken, 1 Rechen, 10 l gesiebter Kompost"
+     }
+    ],
+    "kommentar": "Mit Harke und Rechen entsteht die feine, ebene Oberfläche, die man am Anfang gesehen hat. Der Kompost bringt dabei Mineralstoffe ins Beet.",
+    "auftrag": [
+     "20 Minuten",
+     "Zerkrümelt die Erde, mischt Kompost ein und zieht glatt.",
+     "In Vierergruppen: ein Paar krümelt, ein Paar zieht glatt, dann Tausch",
+     "Bildkarten, Lehrkraft",
+     "Fertig, wenn keine Klumpen über Daumengröße liegen.",
+     "Mit der flachen Hand über das Beet schauen",
+     "Saatbett herstellen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Harke in kleinen Zügen krümeln und mit dem Rechen in eine Richtung glatt ziehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Selbst entscheiden, wo noch Klumpen sind, und vorschlagen, wie der Kompost gleichmäßig verteilt wird."
+     }
+    ]
+   },
+   {
+    "phase": "Abnahme und Geräte pflegen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Beobachten"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Gibt jedem Kind das Abnahmeblatt: „Ihr prüft das Beet des Nachbarteams. Legt die Latte auf, sucht eine Minute Steine und Kräuter, zählt Fußspuren.“\nLässt die Teams zurückmelden, freundlich und mit einem Tipp.\nZeigt, wie man die Geräte von Erde befreit und aufhängt. Schickt nacheinander zum Händewaschen.",
+    "kinder": "Halten die Latte quer über das Nachbarbeet und zeigen Lücken.\nSuchen Steine, zählen Spuren und kreuzen auf dem Blatt an.\nSagen: „Gut glatt, aber in der Ecke ist noch ein Stein.“\nVerbessern die Stelle, putzen die Geräte und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Beet-Abnahme, Aufgabe 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Beet 1 gerade Latte, Bürsten, Lappen, Seife"
+     }
+    ],
+    "kommentar": "Wer prüft, muss wissen, was ein fertiges Beet ausmacht. Die Rückmeldung mit einem Tipp lässt das Nachbarteam sofort handeln.",
+    "auftrag": [
+     "14 Minuten, davon 6 prüfen",
+     "Prüft das Nachbarbeet und putzt dann euer Werkzeug.",
+     "In Vierergruppen",
+     "Prüfkarten, Blatt, Latte",
+     "Fertig, wenn die vier Prüfungen angekreuzt und die Geräte sauber sind.",
+     "Rückmeldung ans Nachbarteam",
+     "Beet-Abnahme"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit den Prüfbildern Latte, Stein und Fuß je eine Sache prüfen und ankreuzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zu jedem Fund sagen, welcher Schritt und welches Gerät ihn beheben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Ein Bett für die Saat",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt Aufgabe 2 und 3 auf dem Blatt lösen.\nMischt die fünf Bildkarten und bittet Kinder, sie zu ordnen.\nZeigt wieder die zwei Kisten: „Wo liegt unser Beet jetzt?“\nDaumenprobe: „Ich weiß, warum ein Saatbett eben und krümelig sein soll.“",
+    "kinder": "Nummerieren die Schritte und schreiben einen Satz.\nLegen die Karten in Reihenfolge und erklären: „Erst der Weg, sonst treten wir alles fest.“\nVergleichen: „Jetzt ist unser Beet wie die zweite Kiste.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Beet-Abnahme, Aufgaben 2 und 3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fünf Schritte"
+     }
+    ],
+    "kommentar": "Die eigenen Schritte werden als Reihenfolge gefestigt und mit dem Anfangsbild verbunden."
+   }
+  ],
+  "material": "Für 24 Kinder (6 Beetteams): 6 Beete zu je 1 m², 6 Schnüre mit Stöcken, 12 Handgrubber, 12 Handharken, 6 kleine Rechen, 12 Eimer (Steine, Wurzeln), 6 gerade Latten (etwa 1,2 m)\n60 l gesiebter Kompost (10 l je Beet), 2 Kisten mit grober und feiner Erde, 20 trockene Erbsen, 1 Musterbeet\nArbeitshandschuhe, Bürsten und Lappen, Seife, Wasser, Erste-Hilfe-Kasten",
+  "notizen": "Plan B\n– Weniger Beete: je zwei Teams teilen ein Beet in zwei Hälften.\n– Regen oder nasser Boden: nur Weg und Einstieg, Kistenversuch drinnen, Beet ein andermal.\nErwartetes Ergebnis\n– Ein ebenes, krümeliges Beet ohne sichtbare Steine und Wurzeln, ringsum ein fester Weg. Ein paar kleine Steine dürfen bleiben.\nSicherheit\n– Geschlossene Schuhe und Handschuhe. Geräte nie höher als die Hüfte, Zinken nach unten, Abstand zu den anderen.\n– Scherben, Drähte und unbekannte Pflanzen nur die Lehrkraft. Wunden versorgen, Tetanusschutz mit den Eltern klären.\n– Danach Hände gründlich waschen.\nDanach\n– Das Beet bald bestellen oder mit Mulch bedecken, damit es nicht wieder verkrustet.",
+  "sachanalyse": "Beet und Weg\n– Für Grundschulkinder reicht eine Fläche von 1 m² je Beet, sie soll nicht breiter als die doppelte Armlänge sein [[lkb 37]]\n– Zwischen den Beeten sind 40 cm Weg sinnvoll, damit niemand ins Beet tritt [[lkb 38]]\n– Eine Schnur markiert die Wegmitte, die Kinder stampfen rechts und links fest; der Charlie-Chaplin-Schritt ergibt gleich einen breiten Weg [[lkb 38]]\n– Betreten verdichtet Beetflächen, das ist ungünstig für die Pflanzen [[lkb 25]]\nLockern\n– Vor dem Bepflanzen wird der Boden gut gelockert, die Handhabung der Geräte muss mit den Kindern geübt werden [[lkb 38]]\n– Ein lehmiger Boden wird mit Gabelspaten oder Sauzahn tiefgründig gelockert, aber nicht umgegraben [[lkb 38]]\n– Ein lockerer, sandiger Boden kann auch umgegraben werden [[lkb 39]]\nSaatfertig machen\n– Nach dem Lockern werden Wildkräuter mit dem Rechen entfernt, die Erde fein zerkrümelt und glatt gezogen [[lkb 39]]\n– Ohne Gründüngung im Vorjahr kommen vor der Bepflanzung etwa 10 Liter gesiebter Kompost je Quadratmeter dazu, vermischt mit den obersten 5 cm [[lkb 39]]\n– Man arbeitet vom Weg aus, um die gelockerte Erde nicht wieder festzutreten [[lkb 39]]\n– Ein gut durchlüfteter Boden mit stabilen Krümeln erleichtert das Wurzelwachstum [[lkb 25]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Pflanzen in Erde wachsen, und haben Gartengeräte schon gesehen. Sie können in Vierergruppen abwechselnd arbeiten, kurze Sätze lesen und Zahlen bis 5 ordnen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Harke und Rechen sicher halten und ablegen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich abwechseln und auf ein Zeichen reagieren",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter Stein, Wurzel, Krümel, glatt verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man muss die Erde tief umgraben, damit sie gut wird."
+    },
+    {
+     "t": "Auf dem Beet darf man ruhig laufen, die Erde ist ja weich."
+    },
+    {
+     "t": "Große Klumpen und Steine stören die Samen nicht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten mit den Schritten und Prüfzeichen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Fingerprobe und Verbesserungsvorschläge für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter lockern, krümeln, glätten beim Tun sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kurzstielige, leichte Geräte bereitstellen",
+     "art": "material"
+    },
+    {
+     "t": "Wegschnüre und Beete vorher abstecken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Beete von 1 m² abstecken, auf Scherben, Draht und giftige Pflanzen absuchen",
+    "tage": 7
+   },
+   {
+    "t": "Boden prüfen: Er soll feucht, aber nicht nass und schmierig sein. Sonst Termin verschieben.",
+    "tage": 2
+   },
+   {
+    "t": "Eltern über Arbeit im Garten informieren: alte Kleidung, feste Schuhe, Tetanusschutz",
+    "tage": 7
+   },
+   {
+    "t": "60 l Kompost sieben, Geräte, Eimer, Latten, Schnüre zählen und prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Kisten mit grober und feiner Erde füllen, Karten und Abnahmeblätter drucken",
+    "tage": 1
+   },
+   {
+    "t": "Die Schnüre als Wegmitte rund um die Beete spannen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fünf Schritte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Weg treten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52h56M4 20h56' stroke-dasharray='4 4'/><path d='M22 30q-8-2-9 6q-1 9 6 10q7 1 7-7q0-8-4-9ZM42 28q8-2 9 6q1 9-6 10q-7 1-7-7q0-8 4-9Z'/></svg>"
+     },
+     {
+      "v": "2 Lockern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 6L24 34M18 30l14 10M18 30q-8 8-6 18M25 35q-6 8-4 18M32 40q-4 6-2 14M4 58h56'/></svg>"
+     },
+     {
+      "v": "3 Steine und Wurzeln raus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 26h30l-4 32H14Z'/><path d='M12 26q13-18 26 0'/><circle cx='50' cy='52' r='7'/><circle cx='54' cy='34' r='4'/><path d='M46 14q6 4 4 10q-3-6-8-6'/></svg>"
+     },
+     {
+      "v": "4 Krümeln und Kompost",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 4L28 34M12 34h32M14 34v10M22 34v10M30 34v10M38 34v10'/><circle cx='12' cy='54' r='3'/><circle cx='26' cy='56' r='4'/><circle cx='42' cy='54' r='2'/><circle cx='52' cy='56' r='3'/></svg>"
+     },
+     {
+      "v": "5 Glatt ziehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M44 4L32 36M8 36h48M12 36v9M22 36v9M32 36v9M42 36v9M52 36v9'/><path d='M4 56h56'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Latte: Ist es eben?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 22h56v10H4ZM8 22v5M18 22v5M28 22v5M38 22v5M48 22v5M4 48h56'/></svg>"
+     },
+     {
+      "v": "Steine und Kräuter: Liegt noch etwas?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='26' cy='28' r='16'/><path d='M38 40l16 16'/><ellipse cx='22' cy='30' rx='6' ry='4'/></svg>"
+     },
+     {
+      "v": "Fuß: Ist jemand hineingetreten?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='24' cy='28' rx='10' ry='16'/><circle cx='15' cy='8' r='3'/><circle cx='24' cy='6' r='3'/><circle cx='33' cy='8' r='3'/><path d='M46 34l12 20M58 34L46 54'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nur auf dem Weg stehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52h56M4 20h56' stroke-dasharray='4 4'/><path d='M22 30q-8-2-9 6q-1 9 6 10q7 1 7-7q0-8-4-9ZM42 28q8-2 9 6q1 9-6 10q-7 1-7-7q0-8 4-9Z'/></svg>"
+     },
+     {
+      "v": "Zinken nach unten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 6l14 34M24 40h28M26 40v10M34 40v10M42 40v10M50 40v10M4 56h56M10 14v24M4 30l6 8 6-8'/></svg>"
+     },
+     {
+      "v": "Eine Armlänge Abstand",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='14' r='7'/><circle cx='52' cy='14' r='7'/><path d='M12 22v22M52 22v22M12 30h40M14 29l6-5M14 31l6 5M50 29l-6-5M50 31l-6 5'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unser Beet für den Garten-Plan",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Fragt: „Was soll in diesem Beet wachsen?“ Gibt jedem Team 3 Stöckchen und bittet, mit dem Finger drei gerade Rillen zu ziehen, eine Handbreit auseinander, ohne hineinzutreten.",
+   "kinder": "Ziehen vom Weg aus Rillen und legen Stöckchen an die Enden.\nPrüfen, ob die Rillen gerade sind.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Team 3 Stöckchen, die Latte als Lineal"
+    }
+   ],
+   "kommentar": "Die Kinder sehen, dass man in ein ebenes Beet saubere Rillen ziehen kann, und wenden das Arbeiten vom Weg aus an. Lohnt sich bei schnellen Teams. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Saatbett von 1 m² steht für jede Vorbereitung eines Beetes: Erst Platz und Weg, dann den Boden öffnen, Störendes entfernen, fein machen und ebnen. Die Reihenfolge gilt auch für ein Kräuterbeet oder die Schulgartenfläche der ganzen Klasse.",
+   "gegenwart": "Zweitklässler graben gern, treten dabei mitten hinein und legen Steine zur Seite, ohne sie zu entfernen. Die Arbeit am eigenen Stück Boden gibt ihnen eine Fläche, die ihnen gehört und deren Zustand sie direkt sehen.",
+   "zukunft": "Beete nach Plan bestellen, säen und pflanzen setzt ein vorbereitetes Beet voraus. Die Regel, vom Weg aus zu arbeiten, und der sichere Umgang mit Geräten begleiten alle weiteren Gartenstunden bis Klasse 4.",
+   "struktur": "Ein Samen braucht Kontakt zur Erde, gleiche Tiefe, Wasser und Luft. Steine und Klumpen stören den Kontakt, Fußtritte drücken die Luft heraus. Deshalb folgt auf den Weg das Lockern, dann das Säubern, Krümeln und Glätten.",
+   "zugang": "Zwei Kisten zeigen den Unterschied, den später das Beet ausmacht, und die verschwundenen Erbsen stellen die Frage von selbst. Die Kinder gestalten ein echtes Stück Land, das am Ende vom Nachbarteam beurteilt wird.",
+   "bildung": "Die Kinder erfahren, dass gute Arbeit im Garten eine Reihenfolge und Rücksicht auf den Boden braucht. Sie erleben, dass sie gemeinsam etwas Sichtbares schaffen, auf das sie stolz sein können und das andere prüfen.",
+   "reduktion": "Ausgewählt sind fünf Arbeitsschritte an einem lehmigen bis normalen Beet. Umgraben bei Sand, Bodenarten, pH-Wert und Düngerarten bleiben weg. „Luft im Boden“ vereinfacht die Poren. Der Kompost wird als Nahrung für das Beet eingeführt, ohne Mengenlehre.",
+   "lernaufgabe": "„Macht euer Beet so, dass Samen überall gleich gut liegen, und lasst es vom Nachbarteam prüfen.“ Die Aufgabe hat ein klares Ziel, fordert Geräte, Absprachen und Rücksicht und endet mit einer Prüfung, die ihr eigenes Kriterium erklärt.",
+   "methodik": "Die Kinder sehen zuerst das Ziel in der Kiste, dann die Schritte am Musterbeet, erst danach nehmen sie die Geräte. Der Weg kommt vor dem Lockern, damit niemand die Erde wieder festtritt. Jedes Kind arbeitet an seinem Viertel, das Team teilt sich Geräte.",
+   "diff": "Alle lockern, sammeln, glätten und prüfen. Basis hat Bildkarten und Prüfbilder, Erweitert prüft die Bodenart mit den Fingern, sagt Verbesserungen und achtet als Wege-Wächter auf die anderen. Wer die Geräte zu wild führt, arbeitet eine Runde als Sammler.",
+   "schwierig": "Kinder heben die Geräte hoch oder gehen ins Beet: Stopp-Zeichen und Weg zeigen, das Wege-Wächterkind erinnert. Der Boden ist zu nass und klebt: dann nur lockern, nicht glätten. Beim Glätten wird Erde auf den Weg gezogen: mit dem Rechen zurückschieben.",
+   "momente": "Beim Einstieg: Nennt das Kind gleiche Tiefe oder verschwundene Erbsen? Beim Lockern: Bleibt es von selbst auf dem Weg? Bei der Abnahme: Sagt es, welcher Schritt fehlt, oder nur „nicht gut“?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den zwei Kisten mit grober und feiner Erde in einem Satz den Unterschied für die Samen beschreiben.",
+   "Die Schülerinnen und Schüler können mit Handgrubber, Harke und Rechen sorgsam ein Beet von 1 m² in der richtigen Reihenfolge vorbereiten.",
+   "Die Schülerinnen und Schüler können beim Arbeiten am Beet zuverlässig die Regeln, nur auf dem Weg zu stehen und das Gerät sicher abzulegen einhalten.",
+   "Die Schülerinnen und Schüler können bei der Abnahme des Nachbarbeets genau Unebenheiten, Steine, Kräuter und Fußspuren prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Beet-Abnahme",
+   "s": {
+    "titel": "Unsere Beet-Abnahme",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "anw": "Prüfe das Nachbarbeet. Kreuze an.",
+     "zellen": [
+      [
+       "Das prüfen wir",
+       "ja",
+       "nein"
+      ],
+      [
+       "Die Latte liegt eben auf.",
+       "",
+       ""
+      ],
+      [
+       "Es liegen keine Steine da.",
+       "",
+       ""
+      ],
+      [
+       "Keine Wurzeln und Kräuter.",
+       "",
+       ""
+      ],
+      [
+       "Keine Fußspuren im Beet.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "eigen",
+     "spB": "0,20,20",
+     "zh": 12,
+     "kh": 9
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Nummeriere die Schritte von 1 bis 5.",
+     "zellen": [
+      [
+       "Nr.",
+       "Schritt"
+      ],
+      [
+       "[3]",
+       "Steine und Wurzeln sammeln."
+      ],
+      [
+       "[1]",
+       "Den Weg festtreten."
+      ],
+      [
+       "[5]",
+       "Glatt ziehen."
+      ],
+      [
+       "[2]",
+       "Die Erde lockern."
+      ],
+      [
+       "[4]",
+       "Krümeln und Kompost mischen."
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "breiten": "eigen",
+     "spB": "18,0",
+     "zh": 10,
+     "kh": 9
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum treten wir nicht ins Beet?",
+     "loesung": "Dann wird die Erde fest. Das ist schlecht für die Pflanzen.",
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

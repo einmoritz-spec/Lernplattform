@@ -34,7 +34,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "von 18 bis 8 Uhr und in der Unterrichtszeit mit dem Finger der Partnerin oder des Partners mitgezählt",
+     "basis": "zuerst nur für die Nacht und die Schulzeit, Feld für Feld mit dem Finger mitgezählt",
      "erw": "mit der zusätzlichen Grenze von 2 Stunden in der erlaubten Zeit"
     }
    },
@@ -53,7 +53,7 @@
     "diff": {
      "an": true,
      "basis": "bei den Fällen A bis C mit Ja oder Nein und Regelnummer",
-     "erw": "bei allen fünf Fällen und beim Grenzfall mit dem Rasenmähen"
+     "erw": "bei allen fünf Fällen und beim Grenzfall mit dem Laubharken"
     }
    },
    {
@@ -135,8 +135,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt das Blatt und hängt die fünf Regelkarten an die Tafel.\nLässt Paare eine Regel vorlesen und mit eigenen Worten sagen.\nKlärt „grundsätzlich“: „Es gibt wenige Ausnahmen, sonst gilt das Verbot.“\nKlärt „Einverständnis“: „Die Eltern müssen Ja sagen.“\nSagt: „Diese Regeln stehen in Gesetzen. Sie gelten für Arbeit für Geld, nicht für das Helfen zu Hause.“\nZeigt am Ende eine Uhr mit 24 Stunden.",
-    "kinder": "Lesen zu zweit und erklären: „Ab 13 ist leichte Arbeit erlaubt, aber nicht länger als 2 Stunden.“\nFragen nach: „Was ist leichte Arbeit?“ und nennen Beispiele wie Zeitungen austragen oder Nachhilfe.\nSuchen auf der Uhr 18 Uhr und 8 Uhr.",
+    "lehrer": "Verteilt das Blatt und hängt die fünf Regelkarten an die Tafel.\nLässt Paare eine Regel vorlesen und mit eigenen Worten sagen.\nKlärt „grundsätzlich“: „Es gibt wenige Ausnahmen, sonst gilt das Verbot.“\nKlärt „Erlaubnis“: „Die Eltern müssen Ja sagen.“\nNennt Beispiele für leichte Arbeit: „Zeitungen austragen, Nachhilfe geben, Botengänge machen.“\nSagt: „Diese Regeln stehen in Gesetzen. Sie gelten für Arbeit für Geld, nicht für das Helfen zu Hause.“\nZeigt am Ende eine Uhr mit 24 Stunden.",
+    "kinder": "Lesen zu zweit und erklären: „Ab 13 ist leichte Arbeit erlaubt, aber nicht länger als 2 Stunden.“\nFragen nach: „Was ist leichte Arbeit?“ und hören die Beispiele.\nSuchen auf der Uhr 18 Uhr und 8 Uhr.",
     "medien": [
      {
       "typ": "blatt",
@@ -154,7 +154,7 @@
      "9 Minuten",
      "Lest eure Regel und sagt sie mit eigenen Worten.",
      "Zu zweit",
-     "Wörterkasten an der Tafel, Lehrkraft",
+     "Regelkarten an der Tafel, Lehrkraft",
      "Fertig, wenn ihr die Regel ohne Ablesen sagen könnt.",
      "Jedes Paar sagt eine Regel vor.",
      "Arbeitsblatt Seite 1, Regelkasten"
@@ -229,8 +229,8 @@
      2,
      3
     ],
-    "lehrer": "Liest die fünf Fälle vor und lässt Paare entscheiden.\nSagt: „Schreibt die Regelnummer dazu. Passt keine Regel, sagt, warum.“\nBespricht Fall D: „Ist Tischdecken Arbeit für Geld?“\nSammelt zu Fall C zwei Gründe: Alter und Unterricht.\nFragt: „Warum gibt es diese Regeln?“ und notiert die Wörter Gesundheit, Schlaf, Schule.\nLässt Schnelle den Grenzfall mit dem Rasenmähen beraten.",
-    "kinder": "Entscheiden, kreuzen an und nennen die Regel.\nSagen zum Beispiel: „B nicht, weil es nach 18 Uhr ist.“ „D ist erlaubt, das ist Helfen.“\nBegründen die Regeln: „Damit die Kinder schlafen und lernen können.“\nStreiten über Toms Rasenmähen.",
+    "lehrer": "Liest die fünf Fälle vor und lässt Paare entscheiden.\nSagt: „Schreibt die Regelnummer dazu. Passt keine Regel, sagt, warum.“\nBespricht Fall D: „Ist Tischdecken Arbeit für Geld?“\nSammelt zu Fall C zwei Gründe: Alter und Unterricht.\nFragt: „Warum gibt es diese Regeln?“ und notiert die Wörter Gesundheit, Schlaf, Schule.\nLässt Schnelle den Grenzfall mit dem Laubharken beraten.",
+    "kinder": "Entscheiden, kreuzen an und nennen die Regel.\nSagen zum Beispiel: „B nicht, weil es nach 18 Uhr ist.“ „D ist erlaubt, das ist Helfen.“\nBegründen die Regeln: „Damit die Kinder schlafen und lernen können.“\nStreiten über Toms Laubharken.",
     "medien": [
      {
       "typ": "blatt",
@@ -280,7 +280,7 @@
      4
     ],
     "lehrer": "Zeigt Mias Plan vom Anfang: „Was antwortet ihr Mia jetzt? Sie will ja ein Fahrrad.“\nSagt: „Die Kinderrechte sagen: Kinder haben ein Recht auf Schutz vor Ausbeutung. Sie dürfen auch lernen, spielen und sich erholen.“\nFragt: „Was ist Ausbeutung?“ und erklärt: „Jemand nutzt ein Kind für seine Arbeit aus und achtet nicht auf sein Wohl.“\nDaumenprobe: „Ich kann an einem Fall begründen, ob Arbeit erlaubt ist.“",
-    "kinder": "Antworten: „Du darfst, aber erst nach der Schule und nur 2 Stunden.“\nNennen Gründe und vergleichen mit ihrem Daumen vom Anfang.\nZeigen mit dem Daumen.",
+    "kinder": "Antworten: „Du darfst, wenn deine Eltern Ja sagen. Aber erst nach der Schule, vor 18 Uhr und höchstens 2 Stunden.“\nNennen Gründe und vergleichen mit ihrem Daumen vom Anfang.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "karten",
@@ -317,7 +317,7 @@
   },
   "material": "Je Kind: Arbeitsblatt (2 Seiten), Rot- und Grünstift\nKarten: Mias Plan, 5 Regelkarten für die Tafel, Lösung der Tagesuhr und der Fälle für die Lehrkraft\nTafel, Dokumentenkamera\nFür die Reserve: je Paar 1 Zettel",
   "notizen": "Plan B\n– Zeit knapp: Fall E nur besprechen.\n– Die Uhr ist zu schwer: an der Tafel gemeinsam färben, die Kinder färben nur die Felder von 18 bis 8 Uhr.\nErwartetes Ergebnis\n– Rot von 18 bis 13 Uhr, grün von 13 bis 18 Uhr, höchstens 2 Stunden davon.\n– Die Regeln werden hier vereinfacht. Es gibt Ausnahmen, die in der Stunde nicht gebraucht werden.\nSensibel\n– Niemand muss erzählen, ob er zu Hause mithilft oder Geld bekommt. Fälle mit erfundenen Kindern besprechen.\n– Wer im Familienbetrieb mithilft, wird nicht bewertet.",
-  "sachanalyse": "Wer ist ein Kind im Gesetz?\n– Nach dem Jugendarbeitsschutzgesetz ist die Beschäftigung von Kindern, also von unter 15-Jährigen, grundsätzlich verboten [[bpbjarb]]\n– Ab 13 Jahren sind mit Einwilligung der Sorgeberechtigten leichte, für Kinder geeignete Tätigkeiten erlaubt, etwa Zeitungen austragen, Nachhilfe oder Botengänge [[bpbkinarb]]\n– Diese Tätigkeiten sind auf bis zu zwei Stunden täglich begrenzt, nicht zwischen 18 und 8 Uhr und nicht vor oder während des Unterrichts [[bpbkinarb]]\nSchutz für Jugendliche\n– Das Gesetz schützt Jugendliche unter 18 in Ausbildung oder Arbeit, ihre Gesundheit und Entwicklung sollen nicht gefährdet werden [[bpbjarb]]\n– Es regelt unter anderem höchstens 40 Stunden in der Woche und acht am Tag, Ruhepausen und ein Verbot von Akkord- und Fließbandarbeit [[bpbjarb]]\n– Arbeitgeber müssen die Vorschriften einhalten, und das Gewerbeaufsichtsamt kontrolliert [[bpbjarb]]\nRechte\n– Niemand darf zu einer bestimmten Arbeit gezwungen werden, außer im Rahmen weniger Ausnahmen [[bpbart12]]\n– Kinder haben das Recht auf Schutz vor Gewalt, Missbrauch und Ausbeutung [[mkr 2]]\n– Kinder haben das Recht, zu spielen, sich zu erholen und künstlerisch tätig zu sein [[mkr 2]]\n– Kinder haben das Recht, zu lernen und eine Ausbildung zu machen, die ihren Fähigkeiten entspricht [[mkr 2]]",
+  "sachanalyse": "Wer ist ein Kind im Gesetz?\n– Nach dem Jugendarbeitsschutzgesetz ist die Beschäftigung von Kindern, also von unter 15-Jährigen, grundsätzlich verboten [[bpbjarb]]\n– Ab 13 Jahren sind mit Einwilligung der Sorgeberechtigten leichte, für Kinder geeignete Tätigkeiten erlaubt, etwa Zeitungen austragen, Nachhilfe oder Botengänge [[bpbkinarb]]\n– Diese Tätigkeiten sind auf bis zu zwei Stunden täglich begrenzt, nicht zwischen 18 und 8 Uhr und nicht vor oder während des Unterrichts [[bpbkinarb]]\nSchutz für Jugendliche\n– Das Gesetz schützt Jugendliche unter 18 in Ausbildung oder Arbeit, ihre Gesundheit und Entwicklung sollen nicht gefährdet werden [[bpbjarb]]\n– Es regelt unter anderem höchstens 40 Stunden in der Woche und acht am Tag, Ruhepausen und ein Verbot von Akkord- und Fließbandarbeit [[bpbjarb]]\n– Arbeitgeber müssen die Vorschriften einhalten, und das Gewerbeaufsichtsamt kontrolliert [[bpbjarb]]\nRechte\n– Niemand darf zu einer bestimmten Arbeit gezwungen werden, außer im Rahmen weniger Ausnahmen [[bpbart12]]\n– Kinder haben das Recht auf Schutz vor Gewalt, Missbrauch und Ausbeutung [[mkr 2]]\n– Kinder haben das Recht, zu spielen, sich zu erholen und künstlerisch tätig zu sein [[mkr 2]]\n– Kinder haben das Recht, zu lernen und eine Ausbildung zu machen, die ihren Bedürfnissen und Fähigkeiten entspricht [[mkr 2]]",
   "lernvoraussetzungen": "Die Kinder können kurze Regeltexte lesen, kennen die Uhr mit vollen Stunden und wissen, dass Erwachsene für ihre Arbeit Geld bekommen.",
   "lv": {
    "vw": [
@@ -432,7 +432,7 @@
       "bild": ""
      },
      {
-      "v": "Azubis unter 18: höchstens 8 Stunden, kein Fließband.",
+      "v": "Azubis unter 18: meist höchstens 8 Stunden, kein Fließband.",
       "r": "",
       "bild": ""
      }
@@ -458,7 +458,7 @@
    "struktur": "Die Regeln hängen vom Alter ab und schützen Zeit für Schlaf, Schule und Erholung. Drei Merkmale entscheiden: wie alt, wann am Tag und welche Arbeit. Helfen zu Hause liegt außerhalb dieser Arbeit für Geld.",
    "zugang": "Ein erfundenes Kind mit einem sehr verständlichen Wunsch macht die Regel fragwürdig. Die Tagesuhr übersetzt Sätze in eine sichtbare Fläche, die man vergleichen kann.",
    "bildung": "Die Kinder erfahren, dass Schutzregeln nicht gegen sie gerichtet sind, sondern Raum für Lernen und Erholung sichern. Sie erleben sich als Menschen mit Rechten, die man begründen kann.",
-   "reduktion": "Ausgewählt sind die Grundregeln für Kinder und je eine für Jugendliche. Ausnahmen, etwa für Filme oder landwirtschaftliche Familienbetriebe, bleiben weg. Das Verbot wird mit dem Wort „grundsätzlich“ so erklärt, dass die Vereinfachung ehrlich bleibt.",
+   "reduktion": "Ausgewählt sind die Grundregeln für Kinder und eine Regel für Jugendliche. Ausnahmen, etwa für Filme oder landwirtschaftliche Familienbetriebe, bleiben weg. Das Verbot wird mit dem Wort „grundsätzlich“ so erklärt, dass die Vereinfachung ehrlich bleibt.",
    "lernaufgabe": "„Darf Mia das? Prüft es mit den Regeln und gebt ihr eine Antwort, die ihren Wunsch ernst nimmt.“ Die Aufgabe verlangt, mehrere Merkmale zugleich zu beachten und eine eigene Antwort zu formulieren.",
    "methodik": "Die Vermutung kommt vor den Regeln, damit die Kinder sie prüfen können. Die Tagesuhr steht vor den Fällen, weil sie das Zeitfenster anschaulich macht. Die Fälle wechseln Alter, Zeit und Art, damit niemand nur das erste Merkmal abliest.",
    "diff": "Alle färben die Uhr und prüfen Fälle. Basis hat Fälle A bis C und zählt mit dem Finger der Partnerin oder des Partners. Erweitert plant die zwei Stunden und berät den Grenzfall. Die Lehrkraft entscheidet bei der Uhr: Wer nach drei Minuten kein Feld gefärbt hat, beginnt mit der Nacht.",
@@ -484,8 +484,8 @@
    },
    "bs": [
     {
-     "titel": "Regeln für Arbeit bei Kindern und Jugendlichen",
-     "text": "**1** Wer unter 15 Jahre alt ist, darf grundsätzlich nicht arbeiten.\n**2** Ab 13 Jahren sind mit Erlaubnis der Eltern leichte Arbeiten erlaubt, höchstens 2 Stunden am Tag.\n**3** Dabei nicht zwischen 18 Uhr und 8 Uhr.\n**4** Nicht vor und nicht während des Unterrichts.\n**5** Jugendliche in der Ausbildung: meist höchstens 8 Stunden am Tag, kein Fließband.",
+     "titel": "Regeln für Arbeit für Geld",
+     "text": "**1** Wer unter 15 Jahre alt ist, darf grundsätzlich nicht arbeiten.\n**2** Ab 13 Jahren sind mit Erlaubnis der Eltern leichte Arbeiten erlaubt, höchstens 2 Stunden am Tag.\n**3** Dabei nicht zwischen 18 Uhr und 8 Uhr.\n**4** Nicht vor und nicht während des Unterrichts.\n**5** Jugendliche unter 18 in der Ausbildung: meist höchstens 8 Stunden am Tag, kein Fließband.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -543,7 +543,7 @@
        "Regel oder Grund"
       ],
       [
-       "A  Ben, 13, gibt um 16 Uhr Nachhilfe. Die Eltern sagen Ja.",
+       "A  Ben, 13, gibt eine Stunde Nachhilfe, ab 16 Uhr. Die Eltern sagen Ja.",
        "[x]",
        "",
        "[2, 3]"
@@ -586,7 +586,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Für Schnelle: Tom, 12, mäht einmal den Rasen der Nachbarin und bekommt 5 Euro. Warum ist das schwer zu entscheiden?",
+     "anw": "Für Schnelle: Tom, 12, harkt einmal Laub bei der Nachbarin und bekommt 5 Euro. Warum ist das schwer zu entscheiden?",
      "loesung": "Er hilft nur einmal. Das ist keine regelmäßige Arbeit.",
      "niveau": 3,
      "z": 3,

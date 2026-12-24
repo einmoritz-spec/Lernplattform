@@ -479,12 +479,12 @@
     "id": "k1",
     "name": "Wunschkarten mit Wissen",
     "art": "karten",
-    "gr": "gross",
+    "gr": "mittel",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 4,
     "liste": [
      {
-      "v": "Badegäste: Wir wollen baden und im Sand liegen. Wissen: Man badet nur an Plätzen, die dafür ausgewiesen sind.",
+      "v": "Badegäste: Wir wollen baden und im Sand liegen. Wissen: Baden soll man nur an Plätzen, die dafür ausgewiesen sind.",
       "r": "",
       "bild": ""
      },

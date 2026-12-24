@@ -1,0 +1,607 @@
+{
+ "thema": "werken/bohren-nageln-leimen",
+ "titel": "Deckel auf für immer? Nagel, Schraube oder Leim entscheiden",
+ "kurz": "Die Kinder nageln, schrauben und prüfen drei Proben auf Halten und Öffnen und wählen dann für drei Aufträge die passende Verbindung.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Holzteile durch Nageln und Schrauben verbinden und Verbindungen begründet auswählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "das Nageln und/oder Schrauben,"
+   }
+  },
+  "kinderziel": "Ich weiß, wann ich nagle, schraube oder leime, und kann es begründen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den drei Proben",
+     "mass": "mit eigenen Worten",
+     "inhalt": "Nagel-, Schraub- und Leimverbindung nach Halten, Öffnen und Aussehen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Einkreisen in der Tabelle",
+     "erw": "mit einer vorher aufgeschriebenen Vermutung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am fest eingespannten Probestück",
+     "mass": "sicher und sachgerecht",
+     "inhalt": "eine Nagel- oder Schraubverbindung",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Nagelhalter oder vorgebohrtem Loch",
+     "erw": "ohne Hilfe, mit bündig sitzendem Kopf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Zwinge und mit passendem Werkzeug",
+     "mass": "behutsam",
+     "inhalt": "die Proben auf Festigkeit und Lösbarkeit",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "zusammen mit dem Partnerkind nach Ansage",
+     "erw": "mit Vergleich zum Nachbarpaar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für drei Aufträge",
+     "mass": "mit „weil“",
+     "inhalt": "die passende Verbindung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "für zwei Aufträge schriftlich",
+     "erw": "mit zwei Verfahren für einen schwierigen Auftrag"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Deckel muss wieder auf",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Gestern blieb mein Spielzeug still.“ Legt das Spielzeug mit verschraubtem Batteriefach und ein geleimtes Holzkästchen in die Mitte.\nZeigt das Batteriefach: „Die Batterie ist leer. Was passiert jetzt?“\nFragt: „Warum ist dieser Deckel nicht angeleimt?“\nSammelt Vermutungen und legt drei Wortkarten aus: Nagel, Schraube, Leim.\nNennt das Ziel: „Heute findet ihr heraus, welche Verbindung wann passt.“",
+    "kinder": "Vermuten: „Man muss die Batterie wechseln.“ „Geleimt geht es nicht auf.“\nSortieren eigene Beispiele zu den Karten, etwa Stuhlbein, Vogelhaus, Bilderrahmen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Spielzeug mit verschraubtem Batteriefach, geleimtes Kästchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Das Batteriefach stellt eine Forderung, die eine Verbindung erfüllen muss: wieder aufgehen. So wird aus drei Werkzeugen eine Wahl."
+   },
+   {
+    "phase": "So machen wir die Proben",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an zwei über Kreuz liegenden Leisten: erst Leiste und Latte mit der Zwinge festspannen.\nSetzt den Nagel in die Mitte, hält ihn nah am Kopf, schlägt erst leicht, dann kräftiger, bis der Kopf bündig ist.\nDreht an einer zweiten Probe die Schraube in das vorgebohrte Loch: Schraubendreher passend zum Kreuz wählen, drücken und drehen.\nZeigt die fertige Leimprobe vom Vortag und sagt: „Die wartet schon seit gestern.“",
+    "kinder": "Beschreiben die Handgriffe.\nZeigen, wo die Finger beim ersten Schlag sind.\nVermuten, welche der drei Proben am besten hält.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Proben zum Vormachen, Hammer, Schraubendreher, Zwinge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Arbeitsschritte"
+     }
+    ],
+    "kommentar": "Wer die Handgriffe einmal gesehen hat, kann beim Bauen auf die Probe achten statt auf das Werkzeug."
+   },
+   {
+    "phase": "Proben herstellen: nageln und schrauben",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar 2 Latten, 2 Leisten, 1 Nagel, 1 Schraube, Hammer, Schraubendreher, Zwinge und Schutzbrillen.\nSagt: „Kind 1 nagelt, Kind 2 schraubt. Die Zwinge hält das Holz. Keine Hand kommt neben den Nagel des Partners.“\nGeht von Paar zu Paar, prüft die Zwinge und hilft beim ersten Schlag.\nLässt fertige Paare die Proben beschriften: N und S.",
+    "kinder": "Spannen die Latte mit der Leiste quer darüber in die Zwinge.\nSetzen die Brille auf und nageln oder schrauben mitten auf die Kreuzung.\nBeschriften und legen die Proben in die Tischmitte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Latten, 2 Leisten, 1 Nagel, 1 vorgebohrtes Loch mit 1 Schraube, Hammer, Schraubendreher, Zwinge, 2 Brillen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Arbeitsschritte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind stellt selbst eine Verbindung her. Die Teile sind bei beiden gleich, so lässt sich später fair vergleichen.",
+    "auftrag": [
+     "22 Minuten",
+     "Stellt eine genagelte und eine geschraubte Probe her.",
+     "Zu zweit, jedes Kind eine Probe",
+     "Arbeitsschritte-Karten, Partnerkind, Lehrkraft",
+     "Fertig, wenn beide Köpfe bündig sitzen und die Proben beschriftet sind",
+     "Partnerkind schaut von der Seite",
+     "Probe mit Nagel und Schraube"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nageln mit Nagelhalter aus Pappe; Schrauben in das vorgebohrte Loch, das Partnerkind hält die Zwinge im Blick."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die eigene Vermutung vorher als Rangfolge aufschreiben: Was hält am besten?"
+     }
+    ]
+   },
+   {
+    "phase": "Ziehen und wieder öffnen",
+    "min": 20,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt Blatt und je Paar eine Leimprobe vom Vortag.\nRegel: „Probe liegt in der Zwinge. Brille auf. Ihr zieht langsam an der oberen Leiste, nie mit Ruck. Kopf weg.“\nLässt nach dem Ziehen die Schraube herausdrehen und den Nagel mit der Zange lösen; hilft beim Nagel.\nSpannt am Lehrertisch eine Leimprobe in den Schraubstock und hebelt sie vor den Augen auf, alle mit Abstand: „Was bleibt danach?“",
+    "kinder": "Ziehen, drehen an der Leiste und kreisen auf dem Blatt ein.\nSchrauben die Schraube heraus und prüfen: Kann man sie wieder eindrehen?\nZiehen den Nagel mit Zange und Klötzchen heraus.\nBeobachten die Leimprobe des Lehrertisches: „Am Holz hängen Fasern vom anderen Teil.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Leimprobe, Zwinge, Schraubendreher, Kneifzange, 1 Abrollklötzchen; Lehrertisch: Schraubstock, Leimprobe"
+     }
+    ],
+    "kommentar": "Ziehen und Öffnen sind zwei verschiedene Prüfungen. Erst beides zusammen zeigt, dass die festeste Verbindung nicht immer die passende ist.",
+    "auftrag": [
+     "20 Minuten",
+     "Prüft jede Probe: erst ziehen, dann öffnen.",
+     "Zu zweit mit den eigenen Proben",
+     "Tabelle auf dem Blatt, Lehrkraft",
+     "Fertig, wenn alle drei Zeilen eingekreist sind",
+     "Vergleich mit dem Nachbarpaar",
+     "Zieh- und Öffnungsprobe"
+    ]
+   },
+   {
+    "phase": "Drei Aufträge entscheiden",
+    "min": 22,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt seid ihr die Fachleute. Lest die Aufträge A, B, C. Entscheidet allein, dann erklärt ihr eure Wahl in der Vierergruppe.“\nLegt Satzanfang an die Tafel: „Ich nehme …, weil …“\nFragt an den Tischen: „Was muss die Verbindung bei diesem Auftrag können?“\nHält die Entscheidungen der Klasse als Tafel fest: hält, geht auf, sieht man.",
+    "kinder": "Schreiben zu jedem Auftrag eine Entscheidung mit „weil“.\nVergleichen in der Gruppe, streiten fair über Auftrag C.\nErgänzen die Tafel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst allein entscheiden, dann vergleichen: Jedes Kind muss eine Begründung bilden, und bei Auftrag C zeigen sich mehrere richtige Wege.",
+    "auftrag": [
+     "22 Minuten",
+     "Wähle für A, B und C eine Verbindung und begründe.",
+     "Erst allein, dann in der Vierergruppe",
+     "Deine Tabelle, die Proben, der Satzanfang",
+     "Fertig, wenn drei Sätze mit „weil“ stehen",
+     "Gruppenvergleich",
+     "Entscheidungen auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufträge A und B schriftlich, C mündlich; die Tabelle darf offen daneben liegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei schriftlich. Dazu Auftrag D selbst erfinden und eine Verbindung aus zwei Verfahren begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Passt oder passt nicht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt drei Gegenstände: Batteriefach, Kästchen mit Zierleiste, Holzkiste.\nSagt: „Ein Kind will den Batteriefachdeckel anleimen. Was sagt ihr ihm?“\nFragt: „Kann die stärkste Verbindung auch die falsche sein? Warum?“\nDaumenprobe: „Ich kann erklären, was ich beim Aussuchen beachte.“",
+    "kinder": "Antworten mit „weil“.\nSagen: „Leim hält stark, aber dann kommt man nicht mehr an die Batterie.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Gegenstände vom Einstieg, 1 kleine Holzkiste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Batteriefach prüft, ob die Kinder die Forderung vor das Werkzeug stellen."
+   }
+  ],
+  "material": "Je Paar (12): 2 Latten 24 x 48 x 150 mm, 2 Leisten 10 x 40 x 150 mm, 1 Nagel 30 mm, 1 Senkkopfschraube 3 x 30 mm, 1 Hammer (200 g), 1 passender Schraubendreher, 1 Zwinge, 1 Kneifzange, 1 Abrollklötzchen, 2 Schutzbrillen\nAm Vortag je Paar 1 Leimprobe (Latte und Leiste über Kreuz), dazu 1 Probe für den Lehrertisch; Schraubstock\nEinstieg: 1 Spielzeug mit verschraubtem Batteriefach, 1 geleimtes Kästchen; Nagelhalter aus Pappe (Streifen mit Einschnitt) für Basispaare",
+  "notizen": "Plan B\n– Zeit knapp: Jedes Paar stellt nur eine Probe her und tauscht sie mit dem Nachbarpaar.\n– Nagel sitzt nicht gerade: Probe trotzdem prüfen, das Ergebnis besprechen.\n– Leimprobe hält beim Ziehen nicht: Leim noch nicht fest oder zu wenig; Ersatzprobe nutzen und darüber sprechen.\nErwartetes Ergebnis\n– Nagel: dreht sich, lässt sich mit Zange lösen. Schraube: hält gut, lässt sich herausdrehen. Leim: bewegt sich nicht, geht nur mit Schaden auf.\nSicherheit\n– Hammer nur am Platz benutzen und nie über Kopfhöhe schwingen. Hammerkopf vorher auf festen Sitz prüfen. Zange und Ziehen nur mit Brille. Die Leimprobe auseinanderbrechen darf nur die Lehrkraft.\n– Wer empfindliche Haut hat, wäscht nach dem Leimkontakt die Hände.",
+  "sachanalyse": "Fügen und Lösen\n– Nageln, Schrauben und Leimen verbinden Teile, sie sind Verfahren des Fügens [[dg202038]]\n– Nur der zur Schraube passende Schraubendreher stellt eine wieder lösbare Verbindung her, ohne Schraube und Bauteile zu beschädigen [[dg209001]]\n– Einen Nagel kann man mit Zange oder Nagelzieher am Kopf fassen und mit Abrollbewegung herausziehen [[urwfha]]\nSo gelingt die Probe\n– Ein Nagel sollte nah am Kopf gehalten werden, damit man die Finger noch zurückziehen kann [[dg209001]]\n– Etwa ein Drittel des Nagels sitzt im oberen, zwei Drittel im unteren Werkstück, der Kopf schließt bündig ab [[urwfha]]\n– Zum Rand des Werkstücks hält man etwa fünfmal den Nageldurchmesser Abstand [[urwfha]]\nLeim\n– Leim ist ein wasserlöslicher Klebstoff, der besonders Holzteile oder Papier verbindet [[dwleim]]\n– Adhäsion ist das Haften zweier Stoffe aneinander, Kohäsion der innere Zusammenhalt eines Stoffes [[dwadhae]] [[dwkohae]]\n– Von Weißleim gehen im Regelfall keine Gesundheitsgefahren aus, empfindliche Personen können aber gereizt oder allergisch reagieren [[dg209042]]",
+  "lernvoraussetzungen": "Die Kinder haben Hammer und Schraubzwinge schon kennengelernt und kennen die Werkraumregeln. Sie können zu zweit arbeiten und eine kurze Begründung schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den Hammer am Stielende fassen und Werkstücke einspannen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Schraube im Uhrzeigersinn eindrehen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen Satz mit „weil“ formulieren",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Leim ist immer am besten, weil er nicht wackelt."
+    },
+    {
+     "t": "Eine Schraube und ein Nagel sind eigentlich dasselbe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nagelhalter und vorgebohrte Löcher für Kinder mit feinmotorischem Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzauftrag mit zwei Verfahren für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter lösbar, unsichtbar, fest mit den Proben verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Leimproben am Vortag herstellen und Schraubenlöcher vorbohren",
+     "art": "material"
+    },
+    {
+     "t": "Zwingen und Hämmer vorher prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "reserve": {
+   "phase": "Didaktische Reserve: Reparatur gesucht",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt ein Bild oder ein Stück mit abgebrochener Stuhlsprosse hin und fragt: „Die Sprosse soll wieder halten. Nehmt ihr Leim, Nagel oder Schraube? Was spricht dagegen?“",
+   "kinder": "Wägen ab: „Leim hält gut und man sieht nichts, aber es muss trocknen.“ „Ein Nagel kann das Holz spalten.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 defektes Holzteil oder Zeichnung an der Tafel"
+    }
+   ],
+   "kommentar": "Überträgt die Forderungen auf das Reparieren. Lohnt sich, wenn die Entscheidungen früh stehen; ohne sie ist das Ziel erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Probe mit genau diesen Hölzern, Nägeln und Schrauben: Lässt sich die Nagelprobe von Hand drehen und nach dem Ziehen mit der Zange lösen, und hält die Leimprobe nach einem Tag fest? Eine Leimprobe im Schraubstock aufhebeln und ansehen, was an den Bruchflächen bleibt",
+    "tage": 7
+   },
+   {
+    "t": "24 Latten und 24 Leisten auf 150 mm schneiden; in 12 Leisten mittig ein 3-mm-Loch bohren und in den Latten darunter vorstechen",
+    "tage": 3
+   },
+   {
+    "t": "13 Leimproben über Kreuz leimen, mit Zwingen spannen und bis zur Stunde ruhen lassen",
+    "tage": 1
+   },
+   {
+    "t": "Blatt drucken, Wortkarten und Arbeitsschritte ausschneiden, Spielzeug mit Batteriefach und Kästchen bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Hammerköpfe auf festen Sitz prüfen, Werkzeuge je Tisch bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nagel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M20 8h24v5H20zM29 13v36l3 9 3-9V13'/></svg>"
+     },
+     {
+      "v": "Schraube",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M18 8h28l-9 10H27zM32 8v7M27 18v30l5 10 5-10V18M24 24l16 6M24 33l16 6M24 42l16 6'/></svg>"
+     },
+     {
+      "v": "Leim",
+      "r": "",
+      "bild": "zeichen:kleben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Arbeitsschritte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Zwinge fest. Latte und Leiste liegen über Kreuz.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Brille auf. Nagel nah am Kopf halten, leicht schlagen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Schraube ins Loch. Passenden Dreher wählen, drücken, drehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4. Prüfen: Sitzt der Kopf bündig?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Auftrag → Forderung → Wahl\n\n          hält fest?    geht auf?    sieht man?\nNagel\nSchraube\nLeim\n\nIch nehme …, weil …"
+   }
+  ],
+  "dida": {
+   "exemplar": "Drei Verbindungen stehen für die Frage, die jedes Bauen begleitet: Wie soll das Teil später halten? Wer sie am Batteriefach, an der Zierleiste und an der Kiste durchspielt, kann sie auf Stuhl, Regal und Vogelhaus übertragen.",
+   "gegenwart": "Kinder kennen Verbindungen aus dem Alltag: Der Spielzeugdeckel wird geschraubt, das Bastelstück geklebt, das Vogelhaus genagelt. Meist merken sie erst beim Kaputtgehen, ob sich etwas öffnen lässt.",
+   "zukunft": "Beim Planen eigener Werkstücke, etwa Untersetzer oder Kiste, wählen die Kinder Verbindungen künftig selbst. Später kommen Zweilochverschraubung und bewegliche Gelenke im Modellbau dazu. Auch Reparieren statt Wegwerfen setzt voraus, dass etwas wieder aufgeht.",
+   "struktur": "Drei Forderungen beschreiben eine Verbindung: Wie fest hält sie, lässt sie sich wieder öffnen, sieht man etwas. Nagel und Schraube sind sichtbar und lösbar, der Leim ist unsichtbar und bleibt. Aus den Forderungen des Auftrags folgt die Wahl, nicht aus der Lieblingsart.",
+   "zugang": "Das Batteriefach gibt eine Forderung, die alle Kinder verstehen. Danach fühlen sie die Unterschiede an eigenen Proben mit den Händen: ziehen, drehen, öffnen.",
+   "reduktion": "Ausgewählt sind drei Verbindungsarten und drei Forderungen. Zahlen zur Haltekraft, Klebstoffarten und Wetterfestigkeit bleiben weg. Dass die Zugprobe nur ein Handvergleich ist, sagt die Lehrkraft offen; er zeigt Wackeln und Halten, keine Messwerte.",
+   "methodik": "Die Kinder stellen Nagel- und Schraubprobe selbst her, damit die Eigenschaften mit eigener Erfahrung verbunden sind. Die Leimprobe wird am Vortag gefertigt, weil Leim sonst noch nicht fest wäre. Erst allein, dann in der Gruppe entschieden: So hat jedes Kind eine Begründung, bevor die lautesten reden.",
+   "diff": "Alle prüfen die drei Proben und entscheiden mindestens zwei Aufträge. Basis nutzt Nagelhalter und Tabelle zum Einkreisen und begründet Auftrag C mündlich. Erweitert vermutet vorher eine Rangfolge, schreibt alle drei Sätze und erfindet einen vierten Auftrag. Entschieden wird an den Tischen: Wer nach dem Nageln schnell und sicher ist, bekommt die Erweiterung.",
+   "schwierig": "Kinder meinen, das Festeste sei immer das Beste: auf das Batteriefach zurückzeigen. Der Nagel wird schief geschlagen: Probe behalten und als Vergleich nutzen, nicht neu beginnen lassen. Ein Kind zieht ruckartig: Probe zurück in die Zwinge, langsam ziehen, Kopf zur Seite."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den drei Proben mit eigenen Worten Nagel-, Schraub- und Leimverbindung nach Halten, Öffnen und Aussehen vergleichen.",
+   "Die Schülerinnen und Schüler können am fest eingespannten Probestück sicher und sachgerecht eine Nagel- oder Schraubverbindung herstellen.",
+   "Die Schülerinnen und Schüler können in der Zwinge und mit passendem Werkzeug behutsam die Proben auf Festigkeit und Lösbarkeit prüfen.",
+   "Die Schülerinnen und Schüler können für drei Aufträge mit „weil“ die passende Verbindung begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Welche Verbindung?",
+   "s": {
+    "titel": "Nagel, Schraube oder Leim?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Probiert jede Probe aus. Kreist in jeder Zeile das passende Wort ein.",
+     "loesung": "Nagel: wackelt, geht auf, sieht man. Schraube: fest, geht auf, sieht man. Leim: fest, geht nicht auf, sieht man nicht.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Verbindung",
+       "Beim Ziehen",
+       "Wieder auf?",
+       "Sieht man etwas?"
+      ],
+      [
+       "Nagel",
+       "wackelt / fest",
+       "ja / nein",
+       "ja / nein"
+      ],
+      [
+       "Schraube",
+       "wackelt / fest",
+       "ja / nein",
+       "ja / nein"
+      ],
+      [
+       "Leim",
+       "wackelt / fest",
+       "ja / nein",
+       "ja / nein"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "A: Der Deckel vom Batteriefach muss wieder auf und zu gehen. Was nimmst du? Begründe.",
+     "loesung": "Schraube: lässt sich wieder lösen.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "B: Auf ein Kästchen kommt eine Zierleiste. Man soll nichts davon sehen. Was nimmst du? Begründe.",
+     "loesung": "Leim: man sieht nichts.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "C: Der Boden einer Bausteinkiste muss viel Gewicht tragen. Er soll für immer bleiben. Was nimmst du? Begründe.",
+     "loesung": "Leim und Nagel. Auch Schraube ist mit Begründung richtig.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -52,7 +52,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "durch Legen der Karten nach „hält“ und „wackelt“",
+     "basis": "durch Legen der Karten zu den Schildern „hält“, „wackelt“ oder „bricht“",
      "erw": "mit einem zweiten Urteil aus der Sicht des anderen Kindes"
     }
    },
@@ -136,8 +136,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jeder Gruppe das Blatt mit der Brücke und vier Streifen.\nSagt: „Jedes Kind schreibt auf seinen Streifen: Ein Freund … Dann wählt ihr drei Pfeiler, ohne die eure Brücke einstürzt.“\nFragt beim Rundgang: „Warum gerade dieser Pfeiler? Was würde ohne ihn passieren?“",
-    "kinder": "Schreiben je einen Satz, zum Beispiel „Ein Freund hört zu.“\nEinigen sich auf drei Pfeiler und schreiben sie in die Kästen.\nBegründen: „Ohne Ehrlichkeit kann man nichts glauben.“",
+    "lehrer": "Gibt jeder Gruppe das Blatt mit der Brücke und vier Streifen.\nSagt: „Jedes Kind schreibt auf seinen Streifen: Ein Freund … Dann wählt ihr drei Pfeiler, ohne die eure Brücke einstürzt. In jeden Kasten kommen nur ein oder zwei Wörter.“\nFragt beim Rundgang: „Warum gerade dieser Pfeiler? Was würde ohne ihn passieren?“",
+    "kinder": "Schreiben je einen Satz, zum Beispiel „Ein Freund hört zu.“\nEinigen sich auf drei Pfeiler und schreiben je ein Stichwort in die Kästen, etwa „zuhören“.\nBegründen: „Ohne Ehrlichkeit kann man nichts glauben.“",
     "medien": [
      {
       "typ": "blatt",
@@ -199,6 +199,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Schilder: hält, wackelt, bricht"
      }
     ],
     "kommentar": "Verschiedene Urteile zur selben Karte sind erwünscht. Sie zeigen, dass es darauf ankommt, wie beide Seiten die Sache erleben.",
@@ -214,7 +219,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt die Karten erst auf „hält“ oder „wackelt“ und begründet eine davon mündlich."
+      "t": "Legt jede gezogene Karte erst zu einem der Schilder „hält“, „wackelt“ oder „bricht“ und begründet eine davon mündlich. Danach wird eingetragen."
      },
      {
       "n": "Erweitert",
@@ -282,7 +287,7 @@
     "kommentar": "Der Zettel bleibt privat und bindet den Gedanken an das eigene Handeln. Der Rückgriff auf die erste Wahl macht einen Lernweg sichtbar."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Blatt „Unsere Freundschaftsbrücke“, 4 Papierstreifen, 1 Satz Wortkarten, 6 Belastungskarten im Umschlag\nJe Kind: 1 Wäscheklammer, 1 Zettel, Stift\nDrei große Satzkarten, Redestein, Satzanfänge",
+  "material": "Je Gruppe (6 Gruppen): 1 Blatt „Unsere Freundschaftsbrücke“, 4 Papierstreifen, 1 Satz Wortkarten, 6 Belastungskarten im Umschlag, 3 Schilder „hält“, „wackelt“, „bricht“\nJe Kind: 1 Wäscheklammer, 1 Zettel, Stift\nDrei große Satzkarten, Redestein, Satzanfänge",
   "notizen": "Plan B\n– Zeit knapp: nur zwei Belastungskarten je Gruppe, Gesprächskreis auf eine Frage kürzen.\n– Gruppe einigt sich nicht: je zwei Pfeiler wählen und den dritten auslosen.\nErwartete Ergebnisse\n– Pfeiler wie zuhören, helfen, ehrlich sein, Zeit haben, ein Nein annehmen.\n– Urteile zu den Karten dürfen verschieden sein, wenn sie begründet sind.\nSensibel\n– Niemand nennt wirkliche Freunde oder Streit aus der Klasse. Bei Geheimnissen, die Angst machen: Ansprechperson nennen, Schutzkonzept beachten.\n– Kinder ohne feste Freundschaft im Blick behalten, Gruppen vorab selbst einteilen.",
   "sachanalyse": "Was Kinder unter Freundschaft verstehen\n– Das Verständnis hängt davon ab, wie gut Kinder eigene und fremde Sicht auseinanderhalten und aufeinander beziehen [[valtin20]]\n– Auf der einfachsten Stufe nach Selman ist Freund, wer gerade mitspielt, auf Stufe 1, wer sich den eigenen Wünschen fügt [[valtin20]]\n– Auf Stufe 2 zählen beide Seiten, die Freundschaft ist aber eine Gut-Wetter-Beziehung [[valtin20]]\n– Erst Stufe 3 ist eine stabile Beziehung mit Vertrauen und Verlässlichkeit, die auch Stürme übersteht [[valtin20]]\nWas Achtjährige schon wissen\n– In Valtins Befragung erwarteten Achtjährige, dass Freunde einander in Notlagen helfen [[valtin20]]\n– Sie wussten, dass jemand nicht von selbst zum Freund wird, sondern zustimmen muss [[valtin20]]\n– Freundschaften geben Anerkennung, bringen aber auch Kritik und Zurückweisung [[valtin20]]\nWarum es Kinder bewegt\n– In einer Befragung gehörte zum Glück der Kinder auch Integration, also dazuzugehören [[biethand18 273]]\n– Traurig sind sie zum Beispiel bei Streit mit anderen Kindern oder wenn sie allein sind [[biethand18 277]]",
   "lernvoraussetzungen": "Die Kinder können kurze Fälle lesen, in der Gruppe nacheinander sprechen und Sätze mit „weil“ bilden. Gesprächsregeln mit einem Redezeichen sind bekannt.",
@@ -349,7 +354,7 @@
   },
   "vorher": [
    {
-    "t": "Blätter, Satzkarten und Belastungskarten drucken und schneiden, Umschläge packen",
+    "t": "Blätter, Satzkarten, Schilder und Belastungskarten drucken und schneiden, Umschläge packen",
     "tage": 2
    },
    {
@@ -473,6 +478,28 @@
       "r": ""
      }
     ]
+   },
+   {
+    "id": "k5",
+    "name": "Schilder: hält, wackelt, bricht",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "hält",
+      "r": ""
+     },
+     {
+      "v": "wackelt",
+      "r": ""
+     },
+     {
+      "v": "bricht",
+      "r": ""
+     }
+    ]
    }
   ],
   "reserve": {
@@ -507,7 +534,7 @@
    "zugang": "Die Brücke macht das Unsichtbare anfassbar: Pfeiler tragen, Gewicht drückt, Reparatur stützt. Die erfundenen Kinder Jule und Nuri lassen Gefühle zu, ohne dass jemand von sich erzählen muss.",
    "reduktion": "Ausgewählt sind drei Pfeiler und wenige Streitfälle. Die Stufen des Freundschaftsverständnisses bleiben Hintergrund der Lehrkraft. Das Brückenbild vereinfacht, denn Freundschaften sind nicht nur stabil oder kaputt, deshalb darf sie auch wackeln.",
    "methodik": "Die Wahl mit der Klammer zeigt das Vorverständnis. Erst danach bauen die Gruppen, damit die eigenen Ideen nicht von der Lehrkraft kommen. Das Gespräch folgt auf die Fälle, weil die Kinder dann Beispiele haben, auf die sie sich berufen können.",
-   "diff": "Alle bauen, prüfen und sprechen. Basis nutzt Wortkarten, ordnet Karten nach „hält“ und „wackelt“ und antwortet mit Satzanfang. Erweitert nimmt die Sicht des anderen ein und erfindet Belastungen. Wer in der Gruppe schweigt, liest die nächste Karte vor.",
+   "diff": "Alle bauen, prüfen und sprechen. Basis nutzt Wortkarten, legt die Belastungskarten erst zu den Schildern „hält“, „wackelt“ oder „bricht“ und antwortet mit Satzanfang. Erweitert nimmt die Sicht des anderen ein und erfindet Belastungen. Wer in der Gruppe schweigt, liest die nächste Karte vor.",
    "schwierig": "Kinder nennen wirkliche Namen: freundlich an Jule und Nuri erinnern. Die Gruppe sagt sofort „bricht“: fragen, was Jule und Nuri noch sagen könnten. Ein Kind sagt „Ich habe keine Freunde“: nicht vor der Klasse vertiefen, später allein zuhören.",
    "bildung": "Die Kinder erfahren, dass Freundschaft etwas ist, das man gestalten kann und bei dem das Gegenüber mitentscheidet. Sie erleben, dass andere über dieselbe Sache anders denken dürfen.",
    "lernaufgabe": "„Welche drei Pfeiler braucht eine Brücke, damit sie diese Belastung aushält?“ Die Aufgabe verlangt eine Auswahl und ein Urteil, für das es keine fertige Lösung gibt, und führt so zum Gespräch.",

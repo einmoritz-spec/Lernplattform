@@ -1,0 +1,712 @@
+{
+ "thema": "schulgarten/aussaat-keimung",
+ "titel": "Umzug am Blatt: Wie retten wir die Keimlinge aus dem Gedränge?",
+ "kurz": "Die Kinder pikieren Tomatenkeimlinge, fassen sie nur am Keimblatt an und setzen einen Vergleich an: Einzeltopf gegen Gedrängetopf.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/gemueseanbau"
+ ],
+ "plan": {
+  "grobziel": "Tomatenjungpflanzen durch Pikieren vorziehen und das Vorgehen aus den Bedürfnissen der Pflanze begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Jungpflanzen vorziehen"
+   }
+  },
+  "kinderziel": "Heute gebe ich zwei Keimlingen einen eigenen Topf, ohne sie zu verletzen, und ich weiß, warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der dicht gesäten Schale",
+     "mass": "richtig",
+     "inhalt": "Keimblätter und Laubblätter",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Zeichnung an der Tafel als Vergleich",
+     "erw": "und am Stadium begründen, welche Pflänzchen schon umziehen können"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Pikierholz und Gießkännchen",
+     "mass": "behutsam und nur am Keimblatt",
+     "inhalt": "zwei Tomatenkeimlinge in eigene Töpfe",
+     "op": "umsetzen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Schritt für Schritt nach den Bildkarten, die das Partnerkind zeigt",
+     "erw": "ohne Karten und als Prüfkind mit einem genauen Hinweis zu jedem Schritt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Umsetzen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum zu dicht stehende Keimlinge einzeln in neue Erde umziehen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Im eigenen Topf hat die Pflanze …“",
+     "erw": "mit dem Unterschied zwischen magerer Aussaaterde und Komposterde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Tabelle des Pikierprotokolls",
+     "mass": "genau",
+     "inhalt": "eine Vermutung und die Startwerte zum Vergleich von Einzeltopf und Gedrängetopf",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Höhe und Blattzahl und einem Kreuz beim vermuteten Sieger",
+     "erw": "mit einer Begründung und allem, was an beiden Töpfen gleich bleiben muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alle auf einem Fleck",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt auf jeden Gruppentisch eine dicht gesäte Tomatenschale. Wartet, ohne etwas zu sagen.\nFragt: „Stellt euch vor, alle bleiben so bis zum Sommer. Was passiert?“\nLässt erst zu zweit sprechen, dann sammeln. Schreibt die Vermutungen knapp an die Tafel.\nNennt das Ziel: „Heute bekommen Keimlinge eigene Töpfe. Ihr lernt, wie das geht, ohne sie zu verletzen.“",
+    "kinder": "Schauen genau hin und zählen grob, wie viele Pflänzchen auf einer Fingerbreite stehen.\nBesprechen sich zu zweit und vermuten, zum Beispiel: „Sie nehmen sich das Wasser weg“, „Kein Platz für die Wurzeln“, „Manche werden klein“.\nHören das Ziel und fragen nach, was mit den übrigen Pflanzen geschieht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tischgruppe 1 Schale mit dicht gesäten Tomatenkeimlingen (6 Schalen)"
+     }
+    ],
+    "kommentar": "Die volle Schale macht das Problem ohne Erklärung sichtbar. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Genau hinsehen: Welches Blatt ist welches?",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Paar eine Lupe und das Protokollblatt. Sagt: „Nur schauen, noch nicht anfassen. Ein Pflänzchen hat zwei Sorten Blätter. Sucht den Unterschied.“\nZeichnet nach den Antworten an die Tafel: unten zwei glatte, schmale Blätter, darüber die gezackten. Gibt die Wörter „Keimblatt“ und „Laubblatt“.\nSagt: „Sind beide Sorten da, heißt das Vier-Blatt-Stadium. Jetzt wird umgezogen.“",
+    "kinder": "Betrachten ein Pflänzchen durch die Lupe und beschreiben: „Die unteren sind glatt und lang“, „Die oberen haben Zacken“, „Die oberen sehen nach Tomate aus“.\nZeichnen einen Keimling groß ab und beschriften Keimblatt, Laubblatt und Stängel.\nZeigen in der Schale ein Pflänzchen, das schon vier Blätter hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Pikier-Protokoll, Aufgabe 1"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Lupen"
+     }
+    ],
+    "kommentar": "Ohne den Unterschied der Blätter lässt sich die Griffregel nicht befolgen. Das eigene Zeichnen zwingt zum genauen Schauen."
+   },
+   {
+    "phase": "Wo darf man anfassen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Holt zwei übrige Pflänzchen heran. Drückt beim ersten den Stängel zwischen zwei Fingern fest zusammen, zupft beim zweiten ein Keimblatt ab. Setzt beide in den Topf „Krankenstation“ mit Schild A und B.\nFragt: „Welches schafft es eher? Zeigt A oder B mit den Fingern.“\nLöst noch nicht auf, sagt aber: „Gärtnerinnen sagen: Ein fehlendes Keimblatt kann die Pflanze ausgleichen. Ein geknickter Stängel bedeutet ihren Tod. Wir schauen in einer Woche nach.“\nSchreibt die Regel an: „Nur am Keimblatt!“",
+    "kinder": "Schauen aus der Nähe zu und zeigen ihre Vermutung.\nBegründen, zum Beispiel: „Durch den Stängel kommt das Wasser nach oben“, „Sie hat noch andere Blätter“.\nSprechen die Regel nach und zeigen mit Daumen und Zeigefinger den Griff am eigenen Zeigefinger.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 übrige Keimlinge, 1 Topf mit Schildern A und B"
+     }
+    ],
+    "kommentar": "Die Regel bekommt einen Grund, den die Kinder in den nächsten Tagen selbst nachprüfen. Das Opfern zweier überzähliger Pflänzchen erspart viele Verluste beim Üben."
+   },
+   {
+    "phase": "Vormachen: Der Umzug in sechs Schritten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht den Umzug langsam vor und spricht mit: Topf mit Komposterde leicht andrücken, mit dem Pikierholz ein Loch bohren, von der Seite unter die Wurzeln stechen und lockern, am Keimblatt halten und einzeln herausheben, ins Loch senken und Erde andrücken, direkt am Stängel angießen. Dann Schild.\nLegt nach jedem Schritt die passende Bildkarte an die Tafel.\nMacht den Umzug ein zweites Mal und lässt die Klasse vorsagen. Baut absichtlich einen Fehler ein: greift nach dem Stängel.",
+    "kinder": "Schauen zu und zählen die Schritte mit.\nSagen beim zweiten Durchgang jeden Schritt vor und rufen beim Fehler „Stopp!“: „Nicht am Stängel!“\nTragen auf dem Protokollblatt die Nummern der Schritte ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Pikier-Protokoll, Aufgabe 2"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Vorführtopf, Pikierholz, Kännchen, Schild"
+     }
+    ],
+    "kommentar": "Die Handgriffe sind fein und lassen sich nicht aus Text lernen. Der eingebaute Fehler prüft, ob alle die wichtigste Regel beachten."
+   },
+   {
+    "phase": "Umzug: Zwei Töpfe für jedes Kind",
+    "min": 25,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt Töpfe, Komposterde, Pikierhölzer, Kännchen und Schilder. Sagt: „Ein Kind zieht um, das andere prüft mit der Prüfkarte. Nach zwei Pflanzen wird getauscht.“\nMahnt zum Tausch nach 12 Minuten.\nGeht herum und fragt: „Woran erkennst du, dass du am Keimblatt hältst?“, „Wo sind die Wurzeln jetzt?“",
+    "kinder": "Das erste Kind bohrt, lockert, hebt am Keimblatt, setzt ein, drückt an und gießt. Es steckt ein Schild mit Tomate, Datum und Name.\nDas Prüfkind schaut auf die Karte und gibt sofort Hinweise: „Du drückst den Stängel“, „Die Wurzel ist noch oben“.\nTauschen die Rollen und stellen die fertigen Töpfe auf das Tablett der Gruppe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten für die Tische"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 2 Töpfe (8 cm) und 2 Schilder, je Tisch Komposterde, je Paar 1 Pikierholz und 1 Kännchen"
+     }
+    ],
+    "kommentar": "Jedes Kind übt den Ablauf zweimal und hat danach eigene Pflanzen, für die es zuständig ist. Die Prüfrolle hält das wartende Kind beim Kern.",
+    "auftrag": [
+     "25 Minuten, Tausch nach 12",
+     "Ziehe zwei Keimlinge um, ohne den Stängel zu berühren.",
+     "Zu zweit: eins arbeitet, eins prüft",
+     "Bildkarten, Prüfkarte, Lehrkraft",
+     "Fertig, wenn jedes Kind zwei beschilderte Töpfe hat.",
+     "Das Prüfkind geht die Prüfkarte durch.",
+     "Pikieren von zwei Tomatenkeimlingen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Prüfkind hält die Schrittkarten in Reihenfolge hin und nennt den nächsten Schritt. Gearbeitet wird Karte für Karte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gearbeitet wird ohne Karten. Das Prüfkind notiert auf der Rückseite der Prüfkarte den schwierigsten Schritt und einen Tipp dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Der Vergleich: Allein oder im Gedränge?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Sagt: „Ist ein eigener Topf wirklich besser? Das prüfen wir.“ Gibt jeder Gruppe einen Topf in gleicher Größe mit derselben Erde. Hinein kommen acht Pflänzchen als Büschel.\nFragt: „Was muss gleich sein, damit nur das Gedränge der Unterschied ist?“\nLässt an einem Einzeltopf und am Gedrängetopf Höhe und Zahl der Laubblätter messen. Schickt die Gruppen nacheinander zum Händewaschen.",
+    "kinder": "Setzen gemeinsam den Gedrängetopf an und gießen ihn so wie die Einzeltöpfe.\nNennen, was gleich bleiben muss: Topf, Erde, Wasser, Fensterplatz, Alter der Pflanzen.\nMessen mit dem Lineal von der Erde bis zur Spitze, tragen die Werte ein und vermuten, welche Pflanze kräftiger wird.\nWaschen die Hände gründlich.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Pikier-Protokoll, Aufgabe 5"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Gedrängetopf, 1 Lineal"
+     }
+    ],
+    "kommentar": "Erst der Vergleich unter gleichen Bedingungen zeigt, ob der Umzug etwas bringt. Sechs Gruppen ergeben sechs Ergebnisse, ein einzelner Ausreißer fällt so auf.",
+    "auftrag": [
+     "14 Minuten",
+     "Setzt den Gedrängetopf an und messt zwei Pflanzen.",
+     "In der Tischgruppe: umsetzen, messen, schreiben",
+     "Lineal, Tabelle, Tafelzeichnung",
+     "Fertig, wenn Startwerte und Vermutung eingetragen sind.",
+     "Zwei Kinder messen nach, die Werte werden verglichen.",
+     "Vergleichstöpfe und Protokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Höhe in ganzen Zentimetern ablesen, Laubblätter zählen und ankreuzen, welcher Topf die kräftigere Pflanze hervorbringt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auf Millimeter messen, die Vermutung begründen und eine Liste schreiben, was an beiden Töpfen gleich bleiben muss."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Warum der Umzug?",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Lässt Aufgabe 3 und 4 bearbeiten: warum nur am Keimblatt, warum in eigene Töpfe.\nRuft drei Kinder auf und sammelt an der Tafel zwei Gründe: mehr Platz, mehr Mineralstoffe.\nFragt: „Warum war die erste Erde mager und die neue nicht?“",
+    "kinder": "Schreiben ihre Begründungen, zuerst allein.\nLesen vor, zum Beispiel: „Am Stängel kann ich die Pflanze knicken“, „Im eigenen Topf hat jede Platz und bekommt Mineralstoffe aus dem Kompost“.\nSchnelle erklären: „In magerer Erde hat der Keimling viele Wurzeln gebildet.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Pikier-Protokoll, Aufgaben 3 und 4"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Schreiben hält bei jedem Kind den Grund fest, nicht nur den Handgriff."
+   },
+   {
+    "phase": "Reflexion: Gedrängt oder gerettet?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf die Vermutungen vom Anfang: „Welche glaubt ihr noch? Was wissen wir erst in zwei Wochen?“\nErklärt kurz den Weg bis Mai: hell stellen, feucht halten, vor dem Auspflanzen abhärten, Tomaten erst ab dem 15. Mai ins Beet, dann tiefer als im Topf.\nDaumenprobe: „Ich kann einem Kind erklären, warum wir am Keimblatt anfassen.“\nLegt fest, wer in dieser Woche gießt.",
+    "kinder": "Vergleichen mit ihren Vermutungen und trennen: „Platz, das war richtig. Ob die Einzelpflanze wirklich kräftiger wird, sehen wir noch.“\nFragen nach: „Warum erst nach dem 15. Mai?“\nZeigen mit dem Daumen und tragen sich in den Gießplan ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Gießplan für zwei Wochen"
+     }
+    ],
+    "kommentar": "Offen bleibt bewusst das Versuchsergebnis. Die Kinder unterscheiden, was sie schon wissen und was sie noch prüfen müssen."
+   }
+  ],
+  "material": "Für die Klasse (24 Kinder, 6 Tischgruppen): 6 Schalen mit je etwa 25 Tomatenkeimlingen, 60 Töpfe (8 cm Durchmesser, 48 Einzel, 6 Gedränge, 6 Ersatz), 25 l torffreie Komposterde, 1 Topf für die Krankenstation\n12 Pikierhölzer oder angespitzte Stäbchen, 12 kleine Kännchen ohne Brause, 60 Steckschilder, 12 Bleistifte, 12 Lupen, 6 Lineale, 6 Tabletts oder Kisten\nZeitungspapier für die Tische, Eimer mit Wasser, Seife, Handtücher, heller Fensterplatz",
+  "notizen": "Plan B\n– Keimlinge noch ohne Laubblätter: Umzug um eine Woche verschieben, heute nur Blätter zeichnen und Griff an Kresse üben.\n– Zeit knapp: Der Gedrängetopf wird nur einmal für die Klasse angesetzt.\nErwartetes Ergebnis\n– Nach zwei Wochen haben Einzelpflanzen meist dickere Stängel und größere Blätter. Gedrängte Pflanzen sind manchmal sogar höher, aber dünn. Höhe allein zeigt also nicht, wer kräftig ist.\n– Krankenstation: Ausgang offen lassen und ehrlich besprechen.\nSicherheit\n– Tomatenblätter und Stängel sind giftig: nichts in den Mund, danach Hände waschen.\n– Kleine Wunden an den Händen abkleben oder Handschuhe tragen. Erde leicht feucht halten, damit sie nicht staubt.\n– Pikierholz bleibt unter Brusthöhe.",
+  "sachanalyse": "Pikieren\n– Sind neben den Keimblättern die ersten Laubblätter zu sehen (Vier-Blatt-Stadium), werden die Pflänzchen vereinzelt [[lkb 34]]\n– Die Pflanzen brauchen dann mehr Platz und zusätzliche Mineralstoffe und kommen einzeln in größere Gefäße, zum Beispiel in Komposterde [[lkb 34]]\n– Mit Pikierholz oder Finger wird ein Pflanzloch vorbereitet, die Keimlinge werden durch seitliches Einstechen gelockert und einzeln herausgenommen [[lkb 34]]\n– Angefasst wird am Keimblatt, niemals am Stängel [[lkb 34]]\n– Ein abgerissenes Keimblatt kann die Pflanze ausgleichen, ein gedrückter oder geknickter Stängel bedeutet ihren Tod [[lkb 34]]\n– Nach dem Einsetzen wird mit einer kleinen Gießkanne direkt am Stängel angegossen, damit die Wurzeln sofort Wasser finden [[lkb 35]]\n– Jeder Topf bekommt wieder ein Schild mit denselben Angaben wie bei der Aussaat [[lkb 35]]\n– Mit kleinen Versuchen können Kinder den Nutzen des Pikierens für das Wachstum prüfen [[lkb 34]]\nErde, Platz und Licht\n– Zu dicht gesäte Keimlinge behindern sich im Wachstum und lassen sich schlecht pikieren [[lkb 33]]\n– Mineralstoffarme Aussaaterde regt die Keimlinge an, mehr Wurzeln zu bilden [[lkb 33]]\n– Wegen der Zimmerwärme werden die Stängel auch bei gutem Licht oft lang und instabil [[lkb 34]]\nBis ins Beet\n– Frostempfindliche Pflanzen kommen erst ab dem 15. Mai ins Freiland [[lkb 35]]\n– Vor dem Auspflanzen werden die Pflanzen an einem frostfreien Ort ohne direkte Sonne abgehärtet [[lkb 35]]\n– Tomaten sollte man tiefer setzen als in der Vorkultur [[lkb 36]]\n– Richtwert für Tomaten: 50 cm Abstand in der Reihe [[lkb 44]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass aus Samen Pflanzen wachsen und dass Pflanzen Wasser und Licht brauchen. Sie können mit dem Lineal messen, Werte in eine Tabelle eintragen und zu zweit nach Schritten arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen mit dem Lineal messen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "zu zweit in festen Rollen arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wurzel, Stängel und Blatt benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Viele Pflanzen in einem Topf bringen auch viel Ernte."
+    },
+    {
+     "t": "Die höchste Pflanze ist die gesündeste."
+    },
+    {
+     "t": "Erde ist das Essen der Pflanze."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten mit Schritten für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Messen auf Millimeter und Begründungen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Keimblatt, Laubblatt und pikieren an der Tafel mit Zeichnung sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Kinder mit zittrigen Händen dürfen den Topf abstützen und bekommen kräftigere Pflänzchen",
+     "art": "material"
+    },
+    {
+     "t": "Saatschalen drei bis vier Wochen vorher ansetzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Schalen mit torffreier Aussaaterde und je etwa 30 Tomatensamen ansäen, warm und hell stellen, feucht halten (Saatgut für etwa 180 Korn)",
+    "tage": 28
+   },
+   {
+    "t": "Stand prüfen: Sind die ersten Laubblätter da? Sonst den Termin um einige Tage verschieben.",
+    "tage": 4
+   },
+   {
+    "t": "Einmal selbst fünf Keimlinge pikieren, auch zwei mit gedrücktem Stängel, um die Wirkung zu kennen",
+    "tage": 7
+   },
+   {
+    "t": "60 Töpfe, 25 l Komposterde, Pikierhölzer, Kännchen und Schilder bereitstellen, Fensterplatz räumen",
+    "tage": 1
+   },
+   {
+    "t": "Schritt- und Prüfkarten drucken und schneiden, Protokollblatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Nach einer Woche die Krankenstation ansehen und nach zwei Wochen mit der Klasse die Vergleichstöpfe messen (Termin eintragen)",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarten Pikieren",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "1 Loch bohren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 42h36l-5 20H19Z'/><path d='M44 6L32 44'/><path d='M27 44q5 8 10 0'/></svg>"
+     },
+     {
+      "v": "2 Von der Seite lockern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46h52'/><path d='M26 46V22'/><ellipse cx='17' cy='30' rx='9' ry='3'/><ellipse cx='35' cy='30' rx='9' ry='3'/><path d='M26 22q-12 -2 -11 -12q10 0 11 12M26 22q12 -2 11 -12q-10 0 -11 12'/><path d='M54 20L32 58'/></svg>"
+     },
+     {
+      "v": "3 Am Keimblatt halten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 58V34'/><ellipse cx='23' cy='42' rx='9' ry='3'/><ellipse cx='41' cy='42' rx='9' ry='3'/><path d='M32 34q-12 -2 -11 -12q10 0 11 12M32 34q12 -2 11 -12q-10 0 -11 12'/><path d='M4 30q8 2 15 9M4 50q8-2 14-8'/><circle cx='21' cy='41' r='3'/></svg>"
+     },
+     {
+      "v": "4 Ins Loch senken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 42h36l-5 20H19Z'/><path d='M32 50V26'/><ellipse cx='23' cy='34' rx='9' ry='3'/><ellipse cx='41' cy='34' rx='9' ry='3'/><path d='M32 26q-12 -2 -11 -12q10 0 11 12M32 26q12 -2 11 -12q-10 0 -11 12'/><path d='M54 8v18m-5-6l5 7 5-7'/></svg>"
+     },
+     {
+      "v": "5 Erde sanft andrücken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 42h36l-5 20H19Z'/><path d='M32 46V22'/><ellipse cx='23' cy='30' rx='9' ry='3'/><ellipse cx='41' cy='30' rx='9' ry='3'/><path d='M32 22q-12 -2 -11 -12q10 0 11 12M32 22q12 -2 11 -12q-10 0 -11 12'/><path d='M6 22q6 8 16 18M58 22q-6 8-16 18M22 34v7h-7M42 34v7h7'/></svg>"
+     },
+     {
+      "v": "6 Angießen, Schild dazu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 42h36l-5 20H19Z'/><path d='M24 46V22'/><ellipse cx='15' cy='30' rx='9' ry='3'/><ellipse cx='33' cy='30' rx='9' ry='3'/><path d='M24 22q-12 -2 -11 -12q10 0 11 12M24 22q12 -2 11 -12q-10 0 -11 12'/><path d='M42 16h18v14H42ZM42 18L32 36'/><path d='M31 38v4M35 37v4'/><path d='M46 42h12v10H46ZM52 52v10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Am Keimblatt?\nWurzel heil?\nAngegossen?\nSchild dran?",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Umzug für die Keimlinge\n\nKeimblatt: glatt, unten        Laubblatt: gezackt, darüber\n\nNur am Keimblatt anfassen!\n\nWarum umziehen?\n  mehr Platz\n  mehr Mineralstoffe (Komposterde)\n\nVergleich: allein oder im Gedränge?\n  gleich: Topf, Erde, Wasser, Fenster"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wohin mit 48 Tomaten?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Schreibt an: „Im Beet braucht jede Tomate 50 cm Abstand in der Reihe. Wie viele Meter Reihe brauchen unsere 48 Pflanzen ungefähr?“\nFragt danach: „Was machen wir mit den übrigen?“",
+   "kinder": "Rechnen: 48 mal 50 cm sind 2400 cm, also 24 m.\nVergleichen mit der Länge des Schulbeets und schlagen vor: verschenken, in Kübel setzen, tauschen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel, Maßband"
+    }
+   ],
+   "kommentar": "Der Platzbedarf, der im Topf galt, gilt im Beet noch stärker. Lohnt sich, wenn der Umzug schneller ging. Für das Stundenziel fehlt ohne die Reserve nichts."
+  },
+  "dida": {
+   "exemplar": "Das Pikieren von Tomaten steht für jeden Eingriff, mit dem Gärtnerinnen Jungpflanzen Platz und Nahrung verschaffen. Dieselben Fragen stellen sich beim Vereinzeln im Beet und beim Auspflanzen: Wie viel Raum braucht die Pflanze, wo ist sie empfindlich, was braucht sie neu?",
+   "gegenwart": "Viertklässler kennen Tomaten vom Teller und kaufen Jungpflanzen fertig im Topf, ohne zu wissen, woher die kommen. Im Schulgarten tragen sie jetzt selbst Verantwortung für zwei Pflanzen, deren Weg sie bis zur Ernte verfolgen können.",
+   "zukunft": "Vorziehen, Abhärten und Auspflanzen gehören zum selbst geplanten Beet. Der faire Vergleich mit nur einem Unterschied kehrt in allen Wachstumsversuchen wieder, ebenso die Einsicht, dass Messen mehr sagt als ein Eindruck.",
+   "struktur": "Jede Pflanze braucht Licht, Wasser, Mineralstoffe und Raum. Stehen viele auf kleinem Raum, teilen sie sich alles. Der Umzug verändert Platz und Erde, verlangt aber, dass Wurzel und Stängel heil bleiben, weil über sie das Wasser zur Pflanze kommt.",
+   "zugang": "Die Schale, in der sich die Pflänzchen drängen, stellt die Frage ohne Worte. Das Opfern zweier überzähliger Keimlinge macht die Regel zum Anfassen prüfbar. Die eigene Pflanze mit Namensschild gibt der genauen Arbeit einen Grund.",
+   "bildung": "Die Kinder erfahren, dass Sorgfalt über das Leben eines Lebewesens entscheidet und dass man helfen kann, wenn man weiß, was es braucht. Sie erleben sich als Menschen, die fein und geduldig arbeiten können und eine Vermutung offen lassen, bis die Beobachtung sie klärt.",
+   "reduktion": "Ausgewählt sind Platz, Mineralstoffe und die Griffregel. Licht, Wärme und Wurzelwachstum werden nur erwähnt. Dass Pflanzen „Mineralstoffe aus der Erde holen“, ohne auf Ionen oder Fotosynthese einzugehen, ist vereinfacht und richtig. Beim Vergleich ändert sich nur die Zahl der Pflanzen je Topf.",
+   "lernaufgabe": "„Gib zwei Keimlingen einen eigenen Topf, ohne den Stängel zu berühren, und finde heraus, ob der Umzug ihnen nützt.“ Die erste Hälfte verlangt eine genaue Handlung, die zweite eine Frage, die erst die Töpfe selbst in zwei Wochen beantworten.",
+   "methodik": "Die Kinder schauen und zeichnen vor dem ersten Griff, damit sie wissen, wo das Keimblatt sitzt. Die Regel wird vorgeführt und als Vermutung offen gehalten, dann erst geübt. Partnerprüfung ersetzt die Aufsicht an zwölf Stellen zugleich. Ein Film würde die Feinheit des Griffs nicht in die Hand bringen.",
+   "diff": "Alle schauen, pikieren zwei Pflanzen, messen und begründen. Basis arbeitet mit Bildkarten, die das Partnerkind zeigt, und kreuzt die Vermutung an. Erweitert arbeitet ohne Karten, misst auf Millimeter und benennt die gleich zu haltenden Bedingungen. Wer beim ersten Keimling am Stängel zugreift, bekommt ein kräftigeres Pflänzchen und die Karte zum Griff.",
+   "schwierig": "Kinder greifen den Stängel, weil er sich leichter fassen lässt: Hand stoppen, Griff am eigenen Finger wiederholen. Die Wurzel reißt beim Herausziehen: erst tief von der Seite lockern. Beim Vergleich wird nur die Höhe beachtet: nach Stängel und Blattgröße fragen.",
+   "momente": "Beim Zeichnen: Unterscheidet das Kind die glatten Keimblätter von den gezackten Blättern? Beim Umzug: Hält es von selbst am Blatt, auch wenn niemand schaut? Bei der Begründung: Nennt es Platz und Mineralstoffe oder sagt es nur, dass es so Vorschrift sei?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der dicht gesäten Schale richtig Keimblätter und Laubblätter unterscheiden.",
+   "Die Schülerinnen und Schüler können mit Pikierholz und Gießkännchen behutsam und nur am Keimblatt zwei Tomatenkeimlinge in eigene Töpfe umsetzen.",
+   "Die Schülerinnen und Schüler können nach dem Umsetzen mit eigenen Worten begründen, warum zu dicht stehende Keimlinge einzeln in neue Erde umziehen.",
+   "Die Schülerinnen und Schüler können in der Tabelle des Pikierprotokolls genau eine Vermutung und die Startwerte zum Vergleich von Einzeltopf und Gedrängetopf festhalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Pikier-Protokoll",
+   "s": {
+    "titel": "Mein Pikier-Protokoll",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne einen Keimling. Beschrifte Keimblatt, Laubblatt und Stängel.",
+     "z": 0
+    },
+    {
+     "typ": "zeichnen",
+     "n": 1,
+     "h": 55
+    },
+    {
+     "typ": "tabelle",
+     "anw": "In welcher Reihenfolge geht der Umzug? Schreibe 1 bis 6 in die erste Spalte.",
+     "zellen": [
+      [
+       "Nr.",
+       "Schritt"
+      ],
+      [
+       "[3]",
+       "Die Pflanze am Keimblatt halten und herausheben."
+      ],
+      [
+       "[6]",
+       "Am Stängel angießen und das Schild stecken."
+      ],
+      [
+       "[1]",
+       "Im neuen Topf ein Loch bohren."
+      ],
+      [
+       "[5]",
+       "Die Erde sanft andrücken."
+      ],
+      [
+       "[2]",
+       "Von der Seite unter die Wurzeln stechen und lockern."
+      ],
+      [
+       "[4]",
+       "Die Wurzeln ins Loch senken."
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "breiten": "eigen",
+     "spB": "18,0",
+     "zh": 9,
+     "kh": 9
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum fasst du am Keimblatt an und nicht am Stängel?",
+     "loesung": "Die Pflanze hat noch andere Blätter. Ein geknickter Stängel bedeutet ihren Tod.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum bekommen die Keimlinge eigene Töpfe?",
+     "loesung": "Sie haben mehr Platz und bekommen mit der neuen Erde mehr Mineralstoffe.",
+     "z": 2
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Vergleiche. Trage heute die Startwerte ein und in 14 Tagen die neuen.",
+     "zellen": [
+      [
+       "",
+       "Einzeltopf",
+       "Gedrängetopf"
+      ],
+      [
+       "Höhe heute (cm)",
+       "",
+       ""
+      ],
+      [
+       "Laubblätter heute",
+       "",
+       ""
+      ],
+      [
+       "Höhe nach 14 Tagen (cm)",
+       "",
+       ""
+      ],
+      [
+       "Laubblätter nach 14 Tagen",
+       "",
+       ""
+      ],
+      [
+       "Stängel: dick oder dünn?",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 10,
+     "kh": 9,
+     "ganz": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vermute: Welche Pflanze wird kräftiger? Was muss bei beiden Töpfen gleich sein?",
+     "loesung": "Die einzelne, weil sie mehr Platz hat. Gleich sein müssen Topf, Erde, Wasser, Fensterplatz und Alter.",
+     "z": 3,
+     "niveau": 3
+    },
+    {
+     "typ": "kasten",
+     "titel": "So geht es bis ins Beet",
+     "stil": "tipp",
+     "text": "Hell stellen und feucht halten.\nVor dem Auspflanzen draußen an einem geschützten Ort abhärten, ohne Frost.\nTomaten erst ab dem 15. Mai ins Beet, etwas tiefer als im Topf."
+    }
+   ]
+  }
+ ]
+}

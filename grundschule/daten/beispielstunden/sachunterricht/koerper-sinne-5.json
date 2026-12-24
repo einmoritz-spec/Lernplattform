@@ -1,6 +1,6 @@
 {
  "thema": "sachunterricht/koerper-sinne",
- "titel": "Sonne, die man nicht spürt: So schützt du Augen, Haut und Ohren",
+ "titel": "UV-Strahlen spürst du nicht: So schützt du Augen, Haut und Ohren",
  "kurz": "Die Kinder beobachten die Pupille, suchen auf dem Schulhof Schattenplätze, hängen eine Schutzampel auf und planen Schutz.",
  "klasse": "2",
  "dauer": 45,
@@ -108,7 +108,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt ein Bild der Sonne und eine Sonnencreme in die Mitte.\nFragt: „Könnt ihr UV-Strahlen sehen oder spüren?“ Lässt mit dem Daumen abstimmen und zählt an die Tafel.\nSagt: „Heute prüfen wir, was unsere Augen merken und was nicht.“\nNennt das Ziel und die Regel: Nie in die Sonne schauen.",
+    "lehrer": "Legt ein Bild der Sonne und eine Sonnencreme in die Mitte.\nSagt: „Die Sonne schickt auch Strahlen, die UV-Strahlen heißen.“ Fragt: „Könnt ihr UV-Strahlen sehen oder spüren?“ Lässt mit dem Daumen abstimmen und zählt an die Tafel.\nSagt: „Heute prüfen wir, was unsere Augen merken und was nicht.“\nNennt das Ziel und die Regel: Nie in die Sonne schauen.",
     "kinder": "Stimmen ab: „Ich spüre die Wärme.“ „Man sieht nichts.“\nWiederholen die Regel.",
     "medien": [
      {
@@ -125,7 +125,7 @@
    },
    {
     "phase": "Die Pupille verrät etwas",
-    "min": 7,
+    "min": 6,
     "soz": [
      "pa"
     ],
@@ -147,7 +147,7 @@
     ],
     "kommentar": "Die Kinder sehen selbst, dass das Auge auf Helligkeit reagiert. Gerade dann überrascht, dass es vor UV nicht warnt.",
     "auftrag": [
-     "7 Minuten",
+     "6 Minuten",
      "Schaut auf die Pupille des Partnerkindes, vor und nach dem Abdecken.",
      "Zu zweit, abwechselnd",
      "Vormachen, Zeigen mit den Fingern",
@@ -158,7 +158,7 @@
    },
    {
     "phase": "Schatten suchen und Ampel setzen",
-    "min": 13,
+    "min": 15,
     "soz": [
      "ga"
     ],
@@ -170,8 +170,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Geht mit der Klasse auf den Hof und zeigt die sechs Gruppenbereiche.\nSagt: „Malt den Rand eines Schattens mit Kreide und legt die passende Ampelkarte dazu. Ein Stein hält sie fest.“\nStellt je Gruppe die Frage: „Wie viele von euch passen in den Schatten?“\nRuft nach 8 Minuten alle zu einem grünen und einem roten Platz und lässt zwei Gruppen erklären.",
-    "kinder": "Suchen in ihrem Bereich, umranden den Schatten.\nLegen rote, gelbe oder grüne Karten.\nErklären: „Hier ist grün, weil der Baum Schatten macht.“",
+    "lehrer": "Geht mit der Klasse auf den Hof und zeigt die sechs Gruppenbereiche.\nSagt: „Malt den Rand eines Schattens mit Kreide und legt die passende Ampelkarte dazu. Ein Stein hält sie fest.“\nStellt je Gruppe die Frage: „Wie viele von euch passen in den Schatten?“\nRuft nach 8 Minuten alle zu einem grünen und einem roten Platz und lässt zwei Gruppen erklären.\nGeht mit allen gemeinsam zurück in den Klassenraum.",
+    "kinder": "Suchen in ihrem Bereich, umranden den Schatten.\nLegen rote, gelbe oder grüne Karten.\nErklären: „Hier ist grün, weil der Baum Schatten macht.“\nGehen mit der Klasse zurück.",
     "medien": [
      {
       "typ": "karten",
@@ -185,7 +185,7 @@
     ],
     "kommentar": "Schatten lässt sich draußen mit Kreide festhalten und zeigen. Die Ampel zwingt, sich für eine Stufe zu entscheiden und sie zu begründen.",
     "auftrag": [
-     "13 Minuten",
+     "15 Minuten",
      "Findet Plätze für Grün, Gelb und Rot und markiert einen Schatten.",
      "In Vierergruppen, jede Gruppe ein Bereich",
      "Kreide, Ampelkarten, Lehrkraft",
@@ -220,8 +220,8 @@
      3,
      4
     ],
-    "lehrer": "Zieht zuerst gemeinsam die Stoffpuppe für das Freibad an: Brille mit UV-Schutz, Hut mit Nackenschutz, luftige lange Kleidung; Creme nur zeigen.\nTeilt das Blatt aus und erklärt die Reihenfolge: erst Aufgabe 1, dann Toms Frage ganz unten, dann Mia.\nFragt beim Kopfhörer-Beispiel: „Wie laut ist gut? Nicht volle Lautstärke.“\nHilft lesen, wer stockt.",
-    "kinder": "Legen oder ziehen der Puppe die Sachen an.\nVerbinden, antworten Tom und planen für Mia.",
+    "lehrer": "Zieht zuerst gemeinsam die Stoffpuppe für das Freibad an: Brille mit UV-Schutz, Hut mit Nackenschutz, luftige lange Kleidung; Creme nur zeigen.\nTeilt das Blatt aus und erklärt die Reihenfolge: Aufgabe 1, dann den blauen Kasten und Toms Satz, zuletzt Mia.\nFragt beim Kopfhörer-Beispiel: „Wie laut ist gut? Nicht volle Lautstärke.“\nHilft lesen, wer stockt.",
+    "kinder": "Helfen, der Puppe die Sachen anzuziehen.\nVerbinden, antworten Tom und planen für Mia.",
     "medien": [
      {
       "typ": "blatt",
@@ -244,7 +244,7 @@
      "Verbinde, antworte Tom und hilf dann Mia.",
      "Zu zweit sprechen, dann allein schreiben",
      "Schutzdinge auf dem Tisch, Kasten UV-Strahlen",
-     "Fertig, wenn Aufgabe 1 und 3 bearbeitet sind.",
+     "Fertig, wenn Aufgabe 1 und 2 bearbeitet sind.",
      "Partnervergleich und Lösungskarte",
      "Blatt „Schütze deine Sinne“"
     ],
@@ -261,7 +261,7 @@
    },
    {
     "phase": "Reflexion: Merkt man alles?",
-    "min": 8,
+    "min": 7,
     "soz": [
      "kl"
     ],
@@ -385,7 +385,7 @@
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='3' width='28' height='58' rx='8'/><circle cx='32' cy='14' r='8'/><circle cx='32' cy='32' r='8' fill='#f4c20d'/><circle cx='32' cy='50' r='8'/></svg>"
      },
      {
-      "v": "GRÜN\nSchatten. Guter Platz zum Spielen.",
+      "v": "GRÜN\nSchatten. Guter Platz. Trotzdem Hut.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='3' width='28' height='58' rx='8'/><circle cx='32' cy='14' r='8'/><circle cx='32' cy='32' r='8'/><circle cx='32' cy='50' r='8' fill='#2b9348'/></svg>"
      }
@@ -401,7 +401,7 @@
     "id": "k3",
     "name": "Lösungen zum Blatt",
     "art": "text",
-    "text": "Verbinden: Augen in heller Sonne: Sonnenbrille. Ohren bei lauter Musik: leiser stellen. Haut in der Mittagshitze: Schatten.\nMia: Augen: Kappe mit Schirm. Ohren: weg von der Box. Haut: Sonnencreme, lange luftige Kleidung.\nTom: Die Strahlen schaden trotzdem. Du kannst sie nur nicht spüren."
+    "text": "Verbinden: Augen in heller Sonne: Sonnenbrille. Ohren bei lauter Musik: leiser stellen. Haut in der Mittagshitze: Schatten.\nTom: Die Strahlen schaden trotzdem. Du kannst sie nur nicht spüren.\nMia: Augen: Kappe mit Schirm. Ohren: weg von der Box. Haut: Sonnencreme, lange luftige Kleidung."
    }
   ],
   "reserve": {
@@ -418,7 +418,7 @@
    "tz": [
     3
    ],
-   "lehrer": "Spielt leise Musik ab, sagt: „Schließt die Augen. Hebt die Hand, wenn ihr meine Stimme nicht mehr versteht.“ Macht die Musik etwas lauter, nie sehr laut.\nFragt: „Was tut ihr, damit die Ohren geschützt bleiben?“",
+   "lehrer": "Spielt leise Musik ab, sagt: „Schließt die Augen. Ich erzähle leise weiter. Hebt die Hand, wenn ihr mich nicht mehr versteht.“ Macht die Musik etwas lauter, nie sehr laut.\nFragt: „Was tut ihr, damit die Ohren geschützt bleiben?“",
    "kinder": "Hören, heben die Hand, sagen: „Leiser stellen“, „weggehen“, „Ohren zuhalten“.",
    "medien": [
     {
@@ -472,9 +472,24 @@
      "niveau": 1
     },
     {
+     "titel": "UV-Strahlen",
+     "text": "Die Sonne sendet UV-Strahlen. Sie können Haut und Augen schaden. Wir haben keinen Sinn für sie.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Tom sagt: „Ich spüre keine UV-Strahlen. Also brauche ich keinen Schutz.“ Was antwortest du ihm?",
+     "loesung": "Die Strahlen schaden trotzdem. Du kannst sie nur nicht spüren.",
+     "niveau": "2",
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Mia feiert draußen. Die Sonne brennt, die Musik ist laut. Sie hat keine Sonnenbrille. Sie findet keinen Schatten und kann die Musik nicht leiser stellen. Wie schützt sie sich trotzdem?",
      "loesung": "",
-     "niveau": 2,
+     "niveau": "3",
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
@@ -511,21 +526,6 @@
      "farbe": "grau",
      "typ": "tabelle",
      "kopfSp": true
-    },
-    {
-     "titel": "UV-Strahlen",
-     "text": "Die Sonne sendet UV-Strahlen. Sie können Haut und Augen schaden. Wir haben keinen Sinn für sie.",
-     "stil": "info",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "anw": "Tom sagt: „Ich spüre keine UV-Strahlen. Also brauche ich keinen Schutz.“ Was antwortest du ihm?",
-     "loesung": "Die Strahlen schaden trotzdem. Du kannst sie nur nicht spüren.",
-     "niveau": 3,
-     "z": 2,
-     "lin": "",
-     "typ": "aufgabe"
     }
    ],
    "von": "ab:sachunterricht/koerper-sinne#k2"

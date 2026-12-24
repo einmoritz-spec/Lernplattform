@@ -1,0 +1,756 @@
+{
+ "thema": "deutsch/vortragen",
+ "titel": "Eine Minute für unsere Sache: Eine Rede in fünf Schritten",
+ "kurz": "Die Kinder sammeln, ordnen und formulieren Gründe und halten eine Ein-Minuten-Rede vor einer Jury aus Mitschülern.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Ein eigenes Anliegen mit geordneten Gründen und gezielt gestalteter Sprechweise argumentierend vortragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "eigene Anliegen und Auffassungen argumentativ vertreten"
+   }
+  },
+  "grobziel2": "Eine Rede mit Stichwörtern logisch aufbauen: Anfang, Gründe in Reihenfolge, Schluss",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte logisch strukturieren"
+   }
+  },
+  "kinderziel": "Heute halte ich eine kurze Rede, deren Gründe im Kopf bleiben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich von zwei Reden",
+     "mass": "mit Begründung",
+     "inhalt": "die Wirkung von Ordnung und Sprechweise",
+     "op": "erklären"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die bessere Rede mit einem Grund",
+     "erw": "mit dem Hinweis, dass die Gründe gleich sind, die Ordnung aber nicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den W-Fragen",
+     "mass": "zum eigenen Anliegen passend",
+     "inhalt": "Gründe",
+     "op": "sammeln"
+    },
+    "kb": "Schreiben",
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "einen starken Grund mit Beispiel",
+     "erw": "auch einen Einwand und eine Antwort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Redekarte",
+     "mass": "in sinnvoller Reihenfolge",
+     "inhalt": "Anfang, Gründe und Bitte mit Stichwörtern",
+     "op": "ordnen"
+    },
+    "kb": "Schreiben",
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Anrede, ein Grund und Bitte",
+     "erw": "drei Gründe mit dem stärksten zuletzt und einem Einwand"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Redezeit",
+     "mass": "mit Stichwörtern, Betonung und einer Pause",
+     "inhalt": "die eigene Rede",
+     "op": "vortragen"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die Karte, auf Wunsch sitzend",
+     "erw": "frei, mit Blick in die Runde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Jury",
+     "mass": "freundlich und auf den Inhalt bezogen",
+     "inhalt": "dem sprechenden Kind den im Kopf gebliebenen Grund",
+     "op": "nennen"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch das Fingerzeichen",
+     "erw": "mit dem Satz „Mir ist … geblieben, weil …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Reden, gleiche Gründe",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Kündigt an: „Zwei Reden, beide wollen eine zweite Obstpause. Hört, welche euch überzeugt.“\nLiest Rede A vor, dann Rede B.\nSagt: „Besprecht zu zweit: Was war bei Rede B anders? Waren die Gründe andere?“\nSammelt Antworten und hält fest: „Gleiche Gründe. Aber geordnet.“\nStellt die Frage der Stunde: „Wie baut man eine Rede, die im Kopf bleibt?“",
+    "kinder": "Hören zu und zeigen nach beiden Reden mit dem Daumen.\nFlüstern zu zweit: „Bei B wusste man, wo sie hinwill.“\nNennen: „Anrede, erstens, zweitens, das Wichtigste, Bitte.“\nStellen fest: „Die Gründe sind fast die gleichen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Reden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Weil beide Reden dieselben Gründe enthalten, ist der Unterschied allein der Aufbau und das Sprechen. So wird sichtbar, was eine Rede stark macht.",
+    "kommentarAp": "Eine Alltagsfrage, die alle betrifft, lädt zur Meinung ein, ohne Privates zu fordern."
+   },
+   {
+    "phase": "Schritt 1: Ein Anliegen wählen und Gründe sammeln",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Anliegenkarten und sagt: „Wählt ein Anliegen oder ein eigenes für die Schule. Es muss nichts über euch zu Hause erzählt werden.“\nErklärt das Blatt: „Die W-Fragen helfen euch, Gründe zu finden. Nur Stichwörter.“\nFragt beim Rundgang: „Wer hat etwas davon? Was wäre ohne?“\nSagt nach 10 Minuten: „Schreibt eure drei besten Gründe auf Streifen.“",
+    "kinder": "Wählen ein Anliegen.\nBeantworten die W-Fragen, fragen das Partnerkind: „Was spricht noch dafür?“\nSchreiben drei Gründe auf je einen Streifen.\nProfis überlegen einen Einwand.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Stoff sammeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Anliegen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 3 Papierstreifen"
+     }
+    ],
+    "kommentar": "Sammeln kommt vor dem Ordnen. Die W-Fragen verhindern, dass nach dem ersten Einfall Schluss ist.",
+    "kommentarAp": "Das Partnerkind gibt Ideen, die Entscheidung bleibt beim Kind.",
+    "auftrag": [
+     "15 Minuten",
+     "Wähle ein Anliegen und sammle Gründe.",
+     "Allein, ein Partnerkind zum Nachfragen",
+     "W-Fragen, Anliegenkarten",
+     "Fertig, wenn drei Gründe auf Streifen stehen.",
+     "Partnerkind liest die drei Gründe",
+     "Stoff sammeln"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht einen starken Grund mit einem Beispiel, schreibt ihn auf einen Streifen und darf die anderen zwei mit dem Partnerkind ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich einen Einwand und eine Antwort auf (Aufgabe 3)."
+     }
+    ]
+   },
+   {
+    "phase": "Schritte 2 und 3: Ordnen und formulieren",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht mit den drei Obstpausen-Gründen vor: „Ich lege den stärksten ans Ende. Warum?“\nSagt: „Legt eure Streifen in eine Reihenfolge und sagt dem Partnerkind, warum.“\nZeigt die Redekarte: „Nur Stichwörter. Anfang mit Anrede, Schluss mit einer Bitte.“\nHilft beim ersten Satz: „Liebe Klasse, ich möchte …“",
+    "kinder": "Legen und vertauschen die Streifen, begründen: „Der Streit ist für mich am wichtigsten, der kommt zuletzt.“\nFüllen die Redekarte aus, sprechen Anfang und Schluss halblaut.\nStreichen, was zu lang ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Redekarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Streifen lassen sich umlegen, ohne zu radieren. Stichwörter statt ganzer Sätze zwingen dazu, die Rede frei zu sprechen und nicht abzulesen.",
+    "kommentarAp": "Die Reihenfolge ist eine eigene Entscheidung und wird nur begründet, nicht bewertet.",
+    "auftrag": [
+     "17 Minuten",
+     "Ordne deine Gründe und fülle die Redekarte aus.",
+     "Allein, dann dem Partnerkind erklären",
+     "Satzanfang „Liebe Klasse, ich möchte …“",
+     "Fertig, wenn alle Felder deiner Aufgabe gefüllt sind.",
+     "Partnerkind fragt: Warum steht das zuletzt?",
+     "Redekarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt Anfang, einen Grund mit Beispiel (Feld 4) und die Bitte aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt alle Felder und plant in Aufgabe 2 nach Grund 3 den Einwand mit Antwort."
+     }
+    ]
+   },
+   {
+    "phase": "Schritt 4: Einprägen im Gehen",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Karte umdrehen. Jetzt prägt ihr die fünf Teile ein.“\nMacht vor: an den Fingern abzählen und dabei langsam gehen, bei jedem Teil einen Finger.\nSagt: „Geht leise durch den Raum. Bleibt stehen, wenn ein Teil fehlt, und schaut kurz auf die Karte.“",
+    "kinder": "Gehen durch den Raum, zählen an den Fingern: „Anrede, Grund, Grund, Grund, Bitte.“\nSehen nach, wenn sie stocken.\nSprechen die Rede einmal flüsternd.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Redekarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Gehen entsteht eine feste Reihenfolge im Kopf. Die kurze Bewegung entlastet nach der Schreibphase.",
+    "kommentarAp": "Jedes Kind geht in seinem Tempo, keines wird abgehört."
+   },
+   {
+    "phase": "Schritt 5: Betonen, Pause, proben",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Spricht den Satz „Mit leerem Magen rechnet es sich schlecht“ zweimal: ohne und mit Pause davor.\nFragt: „Wann habt ihr mehr hingehört?“\nSagt: „Unterstreicht euer wichtigstes Wort und setzt vor den stärksten Grund einen Strich.“\nPaare proben: „Ein Kind spricht, das andere sagt, welchen Grund es noch weiß.“",
+    "kinder": "Vergleichen: „Bei der Pause habe ich gewartet.“\nMarkieren Wort und Pause auf der Karte.\nSprechen dem Partnerkind die Rede vor.\nSagen: „Mir ist der Streit geblieben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Redekarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Pause vor dem wichtigsten Grund zeigt den Zuhörenden, worauf es ankommt. Die Probe vor nur einem Kind senkt die Hemmschwelle vor dem größeren Kreis.",
+    "kommentarAp": "Rückmeldung wird als Erinnerung gegeben, nicht als Note.",
+    "auftrag": [
+     "12 Minuten",
+     "Markiere Betonung und Pause, probe deine Rede.",
+     "Zu zweit, abwechselnd",
+     "Redekarte, Partnerkind",
+     "Fertig, wenn jedes Kind einmal ganz gesprochen hat.",
+     "Partnerkind nennt den Grund, der blieb",
+     "Probe mit Partnerkind"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spricht Anrede, Grund mit Beispiel und Bitte, darf dabei auf die Karte schauen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht ohne Karte und verändert nach dem Probelauf eine Stelle."
+     }
+    ]
+   },
+   {
+    "phase": "Die Redezeit: Reden in zwei Halbkreisen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Stellt zwei Halbkreise in entgegengesetzte Ecken, je 12 Kinder mit Rednerstuhl, Sanduhr und Zeitwächter.\nSagt: „Alle, die zuhören, sind Jury. Nach jeder Rede zeigt ihr den Grund, der geblieben ist, mit 1, 2 oder 3 Fingern.“\nErinnert: „Wer noch nicht allein möchte, darf sitzend sprechen oder dem Zeitwächter zuerst vorlesen.“\nWechselt zwischen den Gruppen, hört zu und notiert zwei gelungene Stellen.",
+    "kinder": "Kommen nacheinander nach vorn und halten ihre Rede.\nZeigen als Jury Finger.\nEin Kind sagt: „Mir ist die Kiste für alle geblieben, weil du davor gewartet hast.“\nDer Zeitwächter dreht die Sanduhr.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Sanduhren oder Timer (1 Minute), 2 Stühle"
+     }
+    ],
+    "kommentar": "In zwei Gruppen kommt jedes Kind zu Wort, ohne dass 23 andere warten. Die Fingerzeichen zeigen sofort, ob die Ordnung gewirkt hat.",
+    "kommentarAp": "Feste Regeln und kurze Sätze schützen die Redenden. Die Jury lobt, was geblieben ist.",
+    "auftrag": [
+     "20 Minuten",
+     "Halte deine Rede. Zeige als Jury den Grund.",
+     "In Halbkreisen zu 12 Kindern",
+     "Redekarte, Satzanfang „Mir ist … geblieben, weil …“",
+     "Fertig, wenn alle einmal gesprochen haben.",
+     "Fingerzeichen nach jeder Rede",
+     "Rede halten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Trägt die kurze Rede vor. Jeder Halbkreis beginnt mit Kindern, die sich melden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Trägt mit Einwand und Antwort vor, frei und mit Blick in die Runde."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was bleibt im Kopf?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Legt das Tafelbild mit den fünf Schritten in die Mitte.\nFragt: „Welcher Schritt hat eurer Rede am meisten geholfen?“\nFragt: „Was hat bei Rede B anders gewirkt als bei Rede A? Und was habt ihr übernommen?“\nSagt: „Wer möchte, trägt sein Anliegen dem Klassenrat vor.“\nLässt auf Smileys zeigen: „Ich konnte meinen Standpunkt vertreten.“",
+    "kinder": "Zeigen auf einen Schritt: „Das Ordnen, weil ich nicht mehr gesprungen bin.“\nAntworten: „Die Pause.“\nMelden Anliegen für den Klassenrat.\nZeigen auf einen Smiley.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "3 große Smileys an der Tafel"
+     }
+    ],
+    "kommentar": "Die Rückschau auf die fünf Schritte macht den Weg übertragbar: Auch eine Bitte oder ein Vortrag lässt sich so bauen.",
+    "kommentarAp": "Die echte Möglichkeit Klassenrat gibt der Rede einen Zweck."
+   }
+  ],
+  "material": "24 Exemplare „Stoff sammeln“ und „Meine Redekarte“\n72 Papierstreifen für die Gründe\n2 Sanduhren oder Timer (1 Minute)\n2 Stühle für die Rednerplätze\n3 große Smileys an der Tafel",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Gründe, Einprägen im Gehen auf 5 Minuten kürzen.\n– Redezeit reicht nicht: Ein Teil der Kinder redet am nächsten Tag, jedes Kind behält seine Karte.\n\nErwartete Ergebnisse\n– Gründe wie „mehr Bewegung“, „weniger Streit“, „gemütlich“. Ungeordnete Reden sind normal.\n\nOrganisation\n– Halbkreise weit auseinander, leise Stimmen in beiden Gruppen.\n– Anliegen zur Schule, keine Wünsche von zu Hause. Versprechen, ob etwas angeschafft wird, gibt niemand; Ideen für den Klassenrat sammeln.\n– Kinder mit Stottern oder Sprechangst sprechen in der Kleingruppe oder nehmen die Rede vorher in Ruhe auf.",
+  "sachanalyse": "Die Rede entsteht in Schritten\n– Die Redelehre unterscheidet fünf Arbeitsschritte, die der Reihe nach angegangen werden [[rhetred]]\n– Am Anfang steht die möglichst vollständige, noch ungeordnete Sammlung der Argumente, W-Fragen können dabei helfen [[rhetred]]\n– Dann werden die ungeordneten Stichwörter in eine zum Redeanlass passende Reihenfolge gebracht [[rhetred]]\n– Es folgen Formulieren, Einprägen und Vortragen [[bpbbazil]]\n– Die Rede ist das mächtigste Instrument der politischen Sprache [[bpbbazil]]\nMit Stimme und Pause\n– Eine Pause kann das Folgende als besonders wichtig oder schwer verständlich kennzeichnen [[grampse]]\n– Weil man mit Pausen das Wort verlieren kann, nutzt man sie vor allem, wo jemand länger das Wort hat, etwa beim Vortrag [[grampse]]\nVor anderen sprechen\n– Informationen sollen in zusammenhängenden Sätzen vor einer Gruppe wiedergegeben werden [[sks 38–39]]\n– Lautstärke und Blickkontakt gehören zum Sprechen vor einer Gruppe [[sks 38–39]]\n– Texte werden in Einleitung, Hauptteil und Schlussteil gegliedert [[sks 38–39]]\n– Auch konstruktive Kritik soll geäußert werden [[sks 76]]",
+  "lernvoraussetzungen": "Die Kinder können eine Meinung äußern und mit einem „weil“ begründen. Sie schreiben Stichwörter und haben schon einmal vor einer Gruppe gesprochen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Stichwörter statt ganzer Sätze schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Kleingruppe zuhören und freundlich Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine gute Rede ist möglichst lang."
+    },
+    {
+     "t": "Ich muss jeden Satz aufschreiben und ablesen."
+    },
+    {
+     "t": "Wer laut ist, überzeugt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Rede mit einem Grund und Beispiel für Kinder, die mehr Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Einwand und Antwort als zusätzliche Aufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für Anrede und Bitte an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei Ecken für die Halbkreise vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Beide Blätter je 24-mal kopieren, Streifen schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Anliegenkarten drucken",
+    "tage": 2
+   },
+   {
+    "t": "Die beiden Reden einmal laut üben, damit A wirr und B geordnet klingt",
+    "tage": 1
+   },
+   {
+    "t": "Mit der Schulleitung klären, ob ein Anliegen im Klassenrat weiterverfolgt werden kann",
+    "tage": 7
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zwei Reden zum Vorlesen",
+    "art": "text",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "text": "REDE A\nÄh, also, Obstpause. Man hat ja Hunger. Oder Durst. Äpfel sind auch gut. Ach ja, mit leerem Magen rechnet es sich schlecht. Manche haben ihr Frühstück schon um neun gegessen. Bananen gibt es auch. Obst ist schnell gegessen. Und dann dauert es noch bis zum Mittag. Ja. Also, ich finde, irgendwie.\n\nREDE B\nLiebe Klasse, ich möchte eine zweite kleine Obstpause.\nErstens: Obst ist schnell gegessen.\nZweitens: Manche haben ihr Frühstück schon um neun aufgegessen.\nUnd das Wichtigste: Bis zum Mittag ist es noch lang. Mit leerem Magen rechnet es sich schlecht.\nDarum bitte ich euch: Stimmt für eine zweite Obstpause!"
+   },
+   {
+    "id": "k2",
+    "name": "Anliegen zur Auswahl",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Eine Ausleihkiste mit Spielen für die Pause",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Ein Lesesofa in der Klasse",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Eine Bank mit Dach auf dem Schulhof",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Ein Blumenbeet vor dem Eingang",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Mein eigenes Anliegen für die Schule",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild: Fünf Schritte zur Rede",
+    "art": "text",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "text": "Fünf Schritte zur Rede\n\n1. Sammeln: Was spricht dafür? (W-Fragen)\n2. Ordnen: Was kommt zuerst, was zuletzt?\n3. Formulieren: Anfang und Schlusssatz\n4. Einprägen: fünf Stichwörter im Kopf\n5. Vortragen: betonen, Pause, anschauen\n\nTipp: Der stärkste Grund kommt zuletzt.\nDavor eine kleine Pause |"
+   },
+   {
+    "id": "k4",
+    "name": "Regeln für die Halbkreise",
+    "art": "text",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "text": "In jedem Halbkreis: 12 Kinder, ein Stuhl als Rednerplatz, eine Sanduhr oder ein Timer (1 Minute).\n\n1. Das nächste Kind kommt nach vorn, legt seine Karte in die Hand und wartet, bis alle schauen.\n2. Es spricht höchstens eine Minute.\n3. Alle zeigen mit Fingern, welcher Grund im Kopf blieb: 1, 2 oder 3 Finger.\n4. Ein Kind sagt: „Mir ist … geblieben, weil …“\n5. Das nächste Kind beginnt.\n\nWer möchte, spricht sitzend oder liest seine Stichwörter nebenbei ab."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich von zwei Reden mit Begründung die Wirkung von Ordnung und Sprechweise erklären.",
+   "Die Schülerinnen und Schüler können mit den W-Fragen zum eigenen Anliegen passend Gründe sammeln.",
+   "Die Schülerinnen und Schüler können auf der Redekarte in sinnvoller Reihenfolge Anfang, Gründe und Bitte mit Stichwörtern ordnen.",
+   "Die Schülerinnen und Schüler können in der Redezeit mit Stichwörtern, Betonung und einer Pause die eigene Rede vortragen.",
+   "Die Schülerinnen und Schüler können als Jury freundlich und auf den Inhalt bezogen dem sprechenden Kind den im Kopf gebliebenen Grund nennen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Gegenrede",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Nehmt das Anliegen eures Partners und haltet eine kurze Gegenrede: eine Anrede, ein Grund dagegen, eine Bitte.“\nMacht vor: „Liebe Klasse, keine Ausleihkiste. Wer räumt sie weg? Sucht lieber eine Aufräumregel.“\nFragt: „Was musstet ihr zuerst wissen, um gegen etwas zu reden?“",
+   "kinder": "Halten dem Partnerkind eine kurze Gegenrede und wechseln.\nStellen fest: „Man muss die Gründe der anderen kennen.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle schnell gesprochen haben. Der Wechsel der Seite zeigt, dass ein Standpunkt gegen Gründe bestehen muss.",
+   "kommentarAp": "Spielerisch: Niemand muss die Gegenmeinung wirklich teilen."
+  },
+  "dida": {
+   "exemplar": "Die Rede für eine Ausleihkiste oder eine Bank steht für jede Situation, in der ein Kind andere von etwas überzeugen will. Der Weg vom ersten Einfall über Ordnen und Formulieren zum Sprechen ist derselbe bei einer Bitte im Klassenrat und bei einem Vorschlag an die Schulleitung.",
+   "gegenwart": "Viertklässler wollen im Klassenrat ihre Ideen durchsetzen: eine neue Pausenregel, andere Spiele. Oft reden sie alle durcheinander oder sagen nur „weil es cool ist“. Die Rede gibt ihnen ein Werkzeug.",
+   "zukunft": "Referate, Buchvorstellungen, Debatten in der weiterführenden Schule und später jede Bewerbung brauchen Aufbau und Stimme. Dort kommen Gegenargumente und Quellen hinzu.",
+   "struktur": "Die Wirkung einer Rede hängt von Stoff, Ordnung, Formulierung, Einprägen und Vortrag ab. Jeder Schritt braucht den vorigen: Ohne gesammelte Gründe ist nichts zu ordnen, ohne Ordnung lässt sich nichts einprägen.",
+   "zugang": "Zwei Reden mit gleichen Gründen lassen die Kinder den Unterschied selbst hören. Streifen machen das Ordnen zu einer Handlung, die man sehen und ändern kann.",
+   "reduktion": "Die fünf Schritte werden in Kinderworten behandelt, ohne die lateinischen Namen. Drei Gründe genügen. „Der stärkste Grund zuletzt“ ist ein Tipp und kein Gesetz. Redefiguren, Einwandbehandlung in der Tiefe und Quellen bleiben weg.",
+   "methodik": "Erst hören, dann bauen: So kennen die Kinder das Ziel. Jeder Schritt hat ein eigenes Material, damit Sammeln und Ordnen nicht vermischt werden. Zwei Halbkreise statt Vorträgen vor der Klasse halten die Wartezeit kurz.",
+   "diff": "Alle halten eine Rede und hören als Jury zu. Basis hat Anrede, einen Grund mit Beispiel und eine Bitte. Erweitert hat drei Gründe und den Einwand mit Antwort. Wer beim Probelauf stockt, erhält den Satzanfang an der Tafel und darf sitzend sprechen.",
+   "schwierig": "Kinder schreiben ganze Sätze auf die Karte: Die Lehrkraft streicht gemeinsam bis auf zwei Wörter. Ein Anliegen ist ein Wunsch von zu Hause: Sie lenkt auf die Schule um. Die Jury bewertet das Kind statt den Grund: Die Lehrkraft lässt nur den Satz „Mir ist … geblieben, weil …“ zu."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Schritt 1: Stoff sammeln",
+   "s": {
+    "titel": "Schritt 1: Ich sammle meine Gründe",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Anliegen: Ich möchte … Schreibe einen Satz.",
+     "z": 2,
+     "niveau": 0,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Ich möchte eine Ausleihkiste für die Pause."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Frage",
+       "Meine Stichwörter"
+      ],
+      [
+       "**Was** genau soll es sein?",
+       "[Kiste mit Seilen, Bällen]"
+      ],
+      [
+       "**Wer** hat etwas davon?",
+       "[alle Kinder]"
+      ],
+      [
+       "**Wann** und **wo** nutzt man es?",
+       "[Hofpause, neben der Tür]"
+      ],
+      [
+       "**Warum** ist es wichtig?",
+       "[mehr Bewegung, weniger Streit]"
+      ],
+      [
+       "**Wozu** führt es?",
+       "[Spiele für alle]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 15,
+     "kh": 0,
+     "breiten": "eigen",
+     "spB": "68, 0",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe deine drei besten Gründe auf drei Streifen. Lege den stärksten zuletzt.",
+     "z": 0,
+     "niveau": 1,
+     "loesung": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Profis: Was könnte jemand dagegen sagen? Schreibe einen Einwand und deine Antwort.",
+     "z": 3,
+     "niveau": 3,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Einwand: Die Bälle gehen verloren. Antwort: Zwei Kinder zählen sie nach jeder Pause."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Redekarte",
+   "s": {
+    "titel": "Meine Redekarte",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So geht es",
+     "text": "Schreibe in jedes Feld nur **Stichwörter**. Unterstreiche ein Wort, das du betonst. Setze **|** für eine Pause.",
+     "stil": "tipp",
+     "align": "links"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Teil der Rede",
+       "Meine Stichwörter"
+      ],
+      [
+       "1. Anfang: Anrede und Anliegen",
+       "[Liebe Klasse, Ausleihkiste]"
+      ],
+      [
+       "2. Grund",
+       "[mehr Bewegung]"
+      ],
+      [
+       "3. Grund",
+       "[weniger Streit]"
+      ],
+      [
+       "4. Stärkster Grund mit Beispiel",
+       "[Spiele für alle | Seile für drei]"
+      ],
+      [
+       "5. Schluss: meine Bitte",
+       "[Stimmt dafür!]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 25,
+     "kh": 0,
+     "breiten": "eigen",
+     "spB": "56, 0",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Profis: Nenne nach Grund 3 den Einwand und antworte darauf.",
+     "z": 2,
+     "niveau": 3,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Vielleicht sagt ihr: Bälle gehen verloren. Dann zählen zwei Kinder sie nach."
+    }
+   ]
+  }
+ ]
+}

@@ -213,7 +213,7 @@
      3
     ],
     "lehrer": "Lässt aufstehen: „Ihr seid etwa 21 Tage alt und dürft hinaus. Wer eine Blüte findet, muss es den Schwestern sagen, aber ohne Worte.“\nVerabredet: kein Sprechen, keine Geräusche, nicht auf die Karte zeigen. Jedes Kind ist einmal Sammlerin.\nNach vier Runden: „Welche Zeichen habt ihr erfunden? Würde eine Gruppe die Zeichen der anderen verstehen?“\nMacht den Schwänzeltanz vor: eine gerade Strecke wackelnd laufen, im Bogen zurück. „Die Richtung der Strecke sagt, wohin, ihre Länge, wie weit. Die Richtung hat mit der Sonne zu tun. Alle Bienen im Volk verstehen das.“\nLässt die vierte Zeile ausfüllen.",
-    "kinder": "Zeigen den Weg mit Armen, Schritten, Fingern oder einem Tanz.\nDie Gruppe nennt danach Richtung und Schrittzahl, die Sammlerin nickt oder schüttelt den Kopf.\nVergleichen: „Wir hatten die Finger für die Schritte, die anderen sind gehüpft.“\nProbieren den Schwänzeltanz und tragen „Nektar und Pollen sammeln“ ein.",
+    "kinder": "Zeigen den Weg mit Armen, Schritten, Fingern oder einem Tanz.\nDie Gruppe nennt danach Richtung und Schrittzahl, die Sammlerin nickt oder schüttelt den Kopf. Die Karte kommt wieder unter den Stapel.\nVergleichen: „Wir hatten die Finger für die Schritte, die anderen sind gehüpft.“\nProbieren den Schwänzeltanz und tragen „Nektar und Pollen sammeln“ ein.",
     "medien": [
      {
       "typ": "karten",
@@ -297,7 +297,7 @@
      2,
      4
     ],
-    "lehrer": "Liest den Fall vor und hängt Larvenkarte B und C an die Tafel.\nGibt 1 Minute allein, 3 Minuten zu zweit: „Schreibt: Das Volk kann … Das klappt, weil …“\nSammelt und fragt nach: „Wann wäre es zu spät? Was, wenn nur unbefruchtete Eier da sind?“\nHält die Lösung im Tafelbild fest: „Arbeiterinnen füttern eine ganz junge Larve aus einem befruchteten Ei nur noch mit Futtersaft. Sie kann Königin werden.“",
+    "lehrer": "Liest den Fall vor und hängt Larvenkarte B und C an die Tafel.\nGibt 1 Minute allein, 3 Minuten zu zweit: „Schreibt: Das Volk kann … Das klappt, weil …“\nSammelt und fragt nach: „Wann wäre es zu spät? Was, wenn nur unbefruchtete Eier da sind?“ Erwartet: zu spät, wenn die Larve schon anderes Futter bekommen hat.\nHält die Lösung im Tafelbild fest: „Arbeiterinnen füttern eine ganz junge Larve aus einem befruchteten Ei nur noch mit Futtersaft. Sie kann Königin werden.“",
     "kinder": "Überlegen mit der Regelkarte, besprechen sich und schreiben zwei Sätze unter die Leiste oder ins Heft.\nSagen: „Sie geben einer jungen Larve nur Futtersaft.“\nErkennen: „Aus unbefruchteten Eiern kommen nur Drohnen, dann gibt es keine neue Königin.“",
     "medien": [
      {
@@ -316,7 +316,7 @@
      "4 Minuten",
      "Rettet das Volk und begründet.",
      "Zuerst allein, dann zu zweit",
-     "Regelkarte; Satzanfang „Das Volk kann …“",
+     "Regelkarte; Satzanfang „Das Volk kann …“, für die Basis „Sie füttern eine Larve …“",
      "Fertig, wenn zwei Sätze dastehen.",
      "Vergleich im Plenum",
      "Fall „Die Königin ist fort“"
@@ -324,7 +324,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt die Karte „Die ganze Zeit nur Futtersaft“ auf eine Larve und spricht den Satz dazu."
+      "t": "Legt die Karte „Königin“ neben die Karte „Larve B“ und spricht den Satz „Sie füttern eine Larve …“ zu Ende."
      },
      {
       "n": "Erweitert",
@@ -366,7 +366,7 @@
   ],
   "material": "Je Gruppe (6): 4 Umschläge mit den Umschlagkarten; Umschlag 1: 8 Muffinförmchen mit Papierkrümeln, 4 Pinsel, 8 Reiskörner; Umschlag 2: Larven- und Regelkarten; Umschlag 3: 16 runde Wendeplättchen, 20 Sechsecke; Umschlag 4: 4 Blütenkarten\nJe Kind: Lebensleiste, Stift, Kleber (Basis: 4 Bildkarten)\nLehrkraft: 60 Punkteblätter, 1 roter Klebepunkt, Teelöffel, Königinnenschild, Tafelbild",
   "notizen": "Plan B\n– Zeit knapp: Umschlag 3 nur vormachen, jede Gruppe legt 6 Sechsecke.\n– Kein Platz für 60 Blätter: an die Wand im Flur heften oder 20 legen und dreimal denken.\nErwartete Ergebnisse\n– Larve A Drohne, B Königin, C Arbeiterin.\n– Sechsecke liegen ohne Lücken, runde Plättchen nicht.\n– Notfall: eine sehr junge Larve aus befruchtetem Ei nur mit Futtersaft füttern.\nSicherheit\n– Keine lebenden Bienen und kein Kosten von Honig in der Stunde.\n– Reiskörner nicht in Mund oder Nase.\n– Traube ohne Drängeln, Teilnahme freiwillig.",
-  "sachanalyse": "Das Bienenvolk\n– Die Königin legt bis zu 2000 Eier am Tag [[nabhb]]\n– Im Sommer steigt die Zahl der Arbeiterinnen auf bis zu 60 000, die die Larven bis zur Verpuppung pflegen und füttern [[nabhb]]\n– Die Tiere eines Volkes teilen sich die Aufgaben, etwa Waben bauen, Nektar sammeln und den Stock verteidigen [[laf 49]]\nAlter und Aufgabe\n– Zellen putzen an Tag 1 und 2, Larven füttern ab Tag 3, sammeln ab etwa Tag 21; die Tage sind Richtwerte [[lavesbb]]\n– Arbeiterinnen und Königinnen entstehen aus befruchteten, Drohnen aus unbefruchteten Eiern [[lavesbb]]\n– Die Königinnenlarve bekommt während der ganzen Versorgung nur Futtersaft [[lavesbb]]\n– Die Waben bestehen aus sechseckigen Zellen [[lavesbb]]\n– Die Tanzsprache teilt die Lage von Nahrungsquellen und neuen Behausungen mit [[lavesbb]]\nDer Winter\n– Im Winter sind es nur etwa 20 000 Bienen, die sich in der Wintertraube gegenseitig wärmen, die Königin sitzt in der Mitte [[nabbw]]\n– Bienen aus der wärmeren Mitte lösen die äußeren ab und füttern sie [[nabbw]]\n– Das Volk lebt vom im Sommer angelegten Honig oder vom Zuckerwasser, das der Imker statt des entnommenen Honigs füttert [[nabhb]]\n– Eine Honigbiene erzeugt in ihrem kurzen Leben etwa einen Teelöffel Honig [[laf 48]]",
+  "sachanalyse": "Das Bienenvolk\n– Die Königin legt bis zu 2000 Eier am Tag [[nabhb]]\n– Im Sommer steigt die Zahl der Arbeiterinnen auf bis zu 60 000, die die Larven bis zur Verpuppung pflegen und füttern [[nabhb]]\n– Die Tiere eines Volkes teilen sich die Aufgaben, etwa Waben bauen, Nektar sammeln und den Stock verteidigen [[laf 49]]\nAlter und Aufgabe\n– Zellen putzen an Tag 1 und 2, Larven füttern ab Tag 3, sammeln ab etwa Tag 21; die Tage sind Richtwerte [[lavesbb]]\n– Arbeiterinnen und Königinnen entstehen aus befruchteten, Drohnen aus unbefruchteten Eiern [[lavesbb]]\n– Die Königinnenlarve bekommt während der ganzen Versorgung nur Futtersaft [[lavesbb]]\n– Die Waben bestehen aus sechseckigen Zellen [[lavesbb]]\n– Die Tanzsprache teilt die Lage von Nahrungsquellen und neuen Behausungen mit [[lavesbb]]\n– Ein Volk vermehrt sich durch Schwärmen: Die Hälfte zieht mit der alten Königin aus [[lavesbb]]\nDer Winter\n– Im Winter sind es nur etwa 20 000 Bienen, die sich in der Wintertraube gegenseitig wärmen, die Königin sitzt in der Mitte [[nabbw]]\n– Bienen aus der wärmeren Mitte lösen die äußeren ab und füttern sie [[nabbw]]\n– Das Volk lebt vom im Sommer angelegten Honig oder vom Zuckerwasser, das der Imker statt des entnommenen Honigs füttert [[nabhb]]\n– Eine Honigbiene erzeugt in ihrem kurzen Leben etwa einen Teelöffel Honig [[laf 48]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Bienen Insekten sind und an Blüten sammeln. Sie können kurze Aufgabenkarten lesen, in der Vierergruppe arbeiten und Zahlen bis 1000 erfassen; größere Zahlen werden nur veranschaulicht.",
   "lv": {
    "vw": [
@@ -437,7 +437,7 @@
     "tage": 1
    },
    {
-    "t": "Allergien erfragen und Raum prüfen: Gibt es Tür, Fenster, Tafel und Rückwand als vier Richtungen? Sonst Blütenkarten anpassen.",
+    "t": "Raum prüfen: Gibt es Tür, Fenster, Tafel und Rückwand als vier Richtungen? Sonst Blütenkarten anpassen.",
     "tage": 1
    },
    {
@@ -575,7 +575,7 @@
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 10h14l7 12-7 12H14L7 22z'/><path d='M36 22h14l7 12-7 12H36l-7-12z'/><path d='M14 34h14l7 12-7 12H14L7 46z'/></svg>"
      },
      {
-      "v": "Nektar sammeln",
+      "v": "Nektar und Pollen sammeln",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='44' r='6'/><circle cx='20' cy='31' r='7'/><circle cx='32' cy='41' r='7'/><circle cx='28' cy='55' r='7'/><circle cx='12' cy='55' r='7'/><circle cx='8' cy='41' r='7'/><ellipse cx='46' cy='18' rx='12' ry='8'/><path d='M42 11v14M49 11v14'/><ellipse cx='42' cy='7' rx='6' ry='4'/><ellipse cx='53' cy='7' rx='6' ry='4'/></svg>"
      }
@@ -622,7 +622,7 @@
    "lernaufgabe": "„Heute Morgen ist die Königin verschwunden. In den Waben liegen ganz junge Larven aus befruchteten Eiern. Was kann das Volk tun?“ Die Aufgabe ist offen genug für eigene Ideen, lässt sich aber nur mit der Regel begründen, die die Kinder beim Füttern selbst angewendet haben.",
    "methodik": "Die Umschläge kommen in Lebensreihenfolge an den Tisch statt als Stationen zum Wandern, damit die Reihenfolge nicht durcheinandergerät. Jedes Kind führt eine eigene Leiste. Der Tanz steht nach den Sitzaufgaben, die Traube danach als gemeinsames Bild für den Winter. Der Fall kommt zuletzt, weil er alles vorher braucht.",
    "diff": "Alle erledigen die vier Aufgaben und lösen den Fall. Basis: Bildkarten zum Aufkleben, Regel vorlesen, Satzanfang. Erweitert: eigene weil-Sätze, Sternaufgabe, Tanzzeichen ohne Fingerzählen, Sonderfall. Entschieden wird nach dem ersten Umschlag: Wer beim Eintragen noch kein Wort hat, erhält die Bildkarten.",
-   "schwierig": "Kinder halten die Tage für feste Termine: auf „ungefähr“ an der Leiste zeigen. „Befruchtet“ wird mit „gefüttert“ verwechselt: erst nach dem Ei fragen, dann nach dem Futter. Bei den Waben fällt jemandem ein, dass auch Quadrate passen: bestätigen und sagen, dass das Sechseck dem Rund näher ist und wenig Wachs braucht.",
+   "schwierig": "Kinder halten die Tage für feste Termine: auf „ungefähr“ an der Leiste zeigen. „Befruchtet“ wird mit „gefüttert“ verwechselt: erst nach dem Ei fragen, dann nach dem Futter. Bei den Waben fällt jemandem ein, dass auch Quadrate passen: bestätigen und sagen, dass das Sechseck fast so rund ist wie die Plättchen und trotzdem keine Lücke lässt.",
    "momente": "Beim Füttern: Nennt das Kind Ei und Futter oder nur eines davon? Beim Tanz: Ändert es sein Zeichen, wenn die Gruppe es nicht versteht? Beim Fall: Greift es von selbst zur Futterregel? Daran zeigt sich, ob aus dem Zuordnen ein Verwenden geworden ist."
   },
   "ziele": [

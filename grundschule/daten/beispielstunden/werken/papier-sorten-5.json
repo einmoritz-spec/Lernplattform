@@ -1,0 +1,667 @@
+{
+ "thema": "werken/papier-sorten",
+ "titel": "Küchenpapier gegen Kopierpapier: Wessen Wasser klettert höher?",
+ "kurz": "Die Kinder messen, wie hoch Wasser in vier Papieren steigt, prüfen die Lichtdurchlässigkeit und wählen Papier nach dem Zweck.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Steckbrief: Saugen und Durchscheinen",
+   "s": {
+    "titel": "Wessen Wasser klettert höher?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Fair testen: gleich breite Streifen, gleiche Wassertiefe, genau 1 Minute.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Papier",
+       "Probe zum Aufkleben",
+       "Wasser steigt (mm)",
+       "Schrift dahinter lesbar?"
+      ],
+      [
+       "A Küchenpapier",
+       "",
+       "",
+       ""
+      ],
+      [
+       "B Zeitungspapier",
+       "",
+       "",
+       ""
+      ],
+      [
+       "C Kopierpapier",
+       "",
+       "",
+       ""
+      ],
+      [
+       "D Transparentpapier",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 22,
+     "kh": 12,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "50, 34, 0, 0",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du willst Saft aufwischen. Welches Papier nimmst du? Warum?",
+     "loesung": "Küchenpapier, weil es viel Wasser aufsaugt.",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du schreibst einen Brief mit Füller. Welches Papier passt? Warum?",
+     "loesung": "Kopierpapier, weil die Tinte nicht so stark verläuft.",
+     "niveau": 2,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für eine Laterne soll Licht durchscheinen. Welches Papier passt? Ist es auch saugfähig?",
+     "loesung": "Zum Beispiel Transparentpapier. Es lässt viel Licht durch und saugt nur wenig.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "grobziel": "Die Saugfähigkeit und die Lichtdurchlässigkeit von Papieren mit einem fairen Versuch untersuchen und Papier nach dem Zweck auswählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "Werkstoffeigenschaften von Papierwerkstoffen erkunden (Oberflächenbeschaffenheit, Reiß- und Saugfähigkeit, Härte sowie Lichtdurchlässigkeit)"
+   }
+  },
+  "kinderziel": "Ich messe, wie gut Papier saugt und ob Licht durchkommt, und wähle das passende Papier.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Versuch",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Reihenfolge für vier Papiere",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Streifen in eine Reihenfolge",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an vier Papierstreifen",
+     "mass": "unter gleichen Bedingungen",
+     "inhalt": "die Steighöhe des Wassers",
+     "op": "messen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Streifen und dickem Strich",
+     "erw": "mit vier Werten in Millimetern und dem Unterschied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den trockenen Proben am Fenster",
+     "mass": "übereinstimmend zu zweit",
+     "inhalt": "die Lichtdurchlässigkeit",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit ja oder nein",
+     "erw": "mit der Zahl der Lagen bis zum Unlesbarwerden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den eigenen Messwerten",
+     "mass": "mit „weil“",
+     "inhalt": "die Wahl eines Papiers für einen Zweck",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "für das Aufwischen und den Brief",
+     "erw": "auch für die Laterne und den Gegensatz von Saugen und Durchscheinen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Tinte läuft davon",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt mit Füller dasselbe Wort auf ein Blatt Küchenpapier und ein Blatt Kopierpapier und zeigt beide.\nWartet. Fragt: „Was passiert mit den Buchstaben? Warum nur bei einem Blatt?“\nHält beide Blätter gegen das Fenster: „Und was fällt euch am Licht auf?“\nSagt das Ziel: „Heute messt ihr, wie gut Papier saugt und wie viel Licht durchkommt.“",
+    "kinder": "Schauen zu und beschreiben: „Oben läuft die Tinte auseinander, unten bleibt sie scharf.“\nVermuten: „Das eine Papier trinkt mehr.“ „Das andere ist glatter.“\nHalten sich beim Licht zurück und zeigen, durch welches Blatt man mehr sieht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Füller, je 1 Blatt Küchen- und Kopierpapier, Fensterplatz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherfrage"
+     }
+    ],
+    "kommentar": "Die verlaufende Tinte ist ein sichtbarer Widerspruch: Beide Blätter sehen weiß aus und verhalten sich verschieden. Daraus entsteht die Frage nach dem Messen."
+   },
+   {
+    "phase": "Fair testen: Unsere Regeln",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt vier Streifen A bis D und eine flache Schale auf den Tisch. Fragt: „Wie bekommen wir ein gerechtes Ergebnis?“\nSchreibt die Regeln an die Tafel: gleich breit, gleiches Wasser, gleich lange, gleich tief.\nZeigt den Bleistiftstrich 1 cm über dem unteren Rand: „Bis hier steht das Wasser.“\nFragt: „Wer schlägt vor, welches Papier am höchsten klettern lässt?“",
+    "kinder": "Nennen Regeln: „Alle Streifen gleich lang.“ „Die Zeit muss gleich sein.“\nPrüfen: „Sonst weiß man nicht, woran es liegt.“\nLegen die vier Streifen in eine vermutete Reihenfolge.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Regeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Namensschilder A bis D"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Streifen, 1 Schale, Lineal"
+     }
+    ],
+    "kommentar": "Die Kinder bauen den Versuch selbst fair auf. So wird klar, dass der Unterschied am Ende vom Papier kommen muss."
+   },
+   {
+    "phase": "Saug-Test in der Vierergruppe",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt jeder Gruppe die Schale mit 2 Zentimeter Wasser, vier Streifen und Lineale hin und verteilt die Steckbriefe.\nSagt: „Jedes Kind hält einen Streifen. Er taucht bis zum Bleistiftstrich ein. Start und Stopp gebe ich.“\nStartet die Stoppuhr für alle gemeinsam und zählt die letzten zehn Sekunden.\nFragt an den Tischen: „Bis wohin ist es geklettert? Von wo misst du?“",
+    "kinder": "Halten je einen Streifen senkrecht bis zum Strich ins Wasser.\nZiehen ihn bei „Stopp“ heraus und machen sofort einen Strich an die nasse Kante.\nMessen vom unteren Strich bis zum oberen in Millimetern und tragen ein.\nKleben ein trockenes Probestück derselben Sorte in die Zeile.\nVergleichen mit ihrer Vermutung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Gruppenkarte Saug-Test"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Stoppuhr 1 Minute"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schale mit 2 cm Wasser, 4 Streifen 2 x 12 cm, 2 Lineale, Lappen, Klebestift, 4 trockene Proben 2 x 2 cm"
+     }
+    ],
+    "kommentar": "Gleichzeitiges Starten hält die Zeit für alle gleich. Der Strich an der nassen Kante macht den Stand fest, bevor das Wasser weiterklettert.",
+    "auftrag": [
+     "13 Minuten",
+     "Taucht die Streifen ein und messt, wie hoch das Wasser steigt.",
+     "Vierergruppe, jedes Kind ein Papier",
+     "Regeln an der Tafel, Lineal, Lehrkraft",
+     "Fertig, wenn vier Werte im Steckbrief stehen.",
+     "Ein Gruppenkind liest nach, die anderen vergleichen mit dem Streifen.",
+     "Saug-Test"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält Küchenpapier oder Zeitungspapier, markiert die Kante mit einem dicken Strich und vergleicht die beiden Höhen mit dem Finger."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Hält Kopier- oder Transparentpapier, liest auf den Millimeter ab und berechnet, um wie viel Küchenpapier höher klettert."
+     }
+    ]
+   },
+   {
+    "phase": "Licht-Test am Fenster",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe eine Karte mit dem Wort HAUS: „Legt jede Probe darauf und schaut am Fenster. Kann man das Wort noch lesen?“\nMacht vor: Karte, Probe darüber, gegen das Fensterlicht.\nSagt: „Nicht in die Sonne schauen.“\nFragt: „Saugt das Papier gut, das viel Licht durchlässt?“",
+    "kinder": "Legen die Proben nacheinander auf die Karte und schauen am Fenster.\nTragen „ja“, „ein wenig“ oder „nein“ ein.\nStellen fest: „Durch das Transparentpapier sieht man fast alles, aber es saugt kaum.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortkarte HAUS"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Proben 10 x 10 cm, Fensterplatz"
+     }
+    ],
+    "kommentar": "Das zweite Merkmal zeigt, dass Saugen und Durchscheinen verschiedene Dinge sind. Kinder neigen dazu, „dünn“ mit beidem gleichzusetzen.",
+    "auftrag": [
+     "7 Minuten",
+     "Prüft, durch welches Papier man die Schrift noch lesen kann.",
+     "Vierergruppe, am Fenster",
+     "Wortkarte, Vormachen",
+     "Fertig, wenn vier Antworten im Steckbrief stehen.",
+     "Zwei Kinder müssen dasselbe sehen, sonst noch einmal.",
+     "Licht-Test"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Entscheidet ja oder nein und legt die Probe mit dem meisten Licht vorn ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt Lagen derselben Sorte übereinander und zählt, bei wie vielen das Wort nicht mehr lesbar ist."
+     }
+    ]
+   },
+   {
+    "phase": "Wofür taugt welches Papier?",
+    "min": 5,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt drei Bildwörter an der Tafel: Saft aufwischen, Brief schreiben, Laterne.\nSagt: „Wählt mit euren Messwerten. Erst zu zweit, dann in den Steckbrief.“\nLässt zwei Paare eine Wahl mit Grund vorstellen und fragt: „Welcher Messwert hilft euch dabei?“",
+    "kinder": "Sprechen zu zweit und entscheiden.\nSchreiben ihre Wahl mit „weil“ in die Aufgaben.\nStellen vor: „Zum Aufwischen Küchenpapier, weil das Wasser hoch geklettert ist.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zweckkarten"
+     }
+    ],
+    "kommentar": "Die Wahl verlangt, den Messwert mit dem Zweck zu verbinden. Ohne diesen Schritt bliebe es beim Messen.",
+    "auftrag": [
+     "5 Minuten",
+     "Wählt für jeden Zweck ein Papier und begründet.",
+     "Zu zweit",
+     "Messwerte im Steckbrief",
+     "Fertig, wenn zwei Aufgaben beantwortet sind.",
+     "Vorlesen für das Nachbarpaar",
+     "Steckbrief Aufgaben"
+    ]
+   },
+   {
+    "phase": "Reflexion: Stimmte unsere Vermutung?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal die beiden Tintenblätter: „Könnt ihr jetzt erklären, warum die Tinte nur beim einen Blatt verlaufen ist?“\nErklärt kurz: „Viele Schreibpapiere sind geleimt. Dann nimmt das Papier Wasser nur langsam auf.“\nFragt: „Was würdet ihr am Test anders machen?“\nDaumenprobe: „Ich kann erklären, warum wir gleiche Zeit brauchen.“",
+    "kinder": "Erklären: „Das Küchenpapier saugt, darum läuft die Tinte.“\nVergleichen ihre Vermutung mit den Werten.\nSagen zum Beispiel: „Noch mal messen, dann ist es sicherer.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherfrage"
+     },
+     {
+      "typ": "frei",
+      "name": "die beiden Tintenblätter"
+     }
+    ],
+    "kommentar": "Die Erklärung mit der Leimung kommt nach der eigenen Messung. Die Frage nach Verbesserungen übt das Nachdenken über den Test."
+   }
+  ],
+  "material": "Je Vierergruppe (6 Gruppen): 1 flache Schale mit 2 cm Wasser, je 4 Streifen 2 x 12 cm aus Küchen-, Zeitungs-, Kopier- und Transparentpapier mit Strich 1 cm über dem unteren Rand, 2 Ersatzstreifen je Sorte, je 4 trockene Proben 2 x 2 cm zum Kleben und 10 x 10 cm zum Prüfen, 2 Lineale, Klebestift, Lappen\nJe Kind: Steckbrief, Bleistift\nLehrkraft: Füller mit Tinte, 1 Blatt Küchenpapier, 1 Blatt Kopierpapier, Stoppuhr",
+  "notizen": "Plan B\n– Zeit knapp: nur Küchen- und Kopierpapier messen.\n– Transparentpapier rollt sich: an beiden Seiten mit den Fingern halten oder unten eine Büroklammer anklemmen.\nErwartetes Ergebnis\n– Küchenpapier klettert meist deutlich am höchsten, Kopier- und Transparentpapier wenig. Die Werte schwanken von Gruppe zu Gruppe.\n– Transparentpapier ist am durchsichtigsten.\nSicherheit und Ordnung\n– Verschüttetes Wasser sofort aufwischen, Schalen auf der Tischmitte.\n– Nicht in die Sonne schauen.",
+  "sachanalyse": "Wasser und Papier\n– Leimungsmittel machen Papier widerstandsfähig gegen Flüssigkeiten wie Wasser, Tinte und Druckfarben [[ubaanh]]\n– Die Festigkeit von Papier entsteht beim Trocknen, kommt Wasser hinzu, verliert Papier seine Festigkeit [[ubaanh]]\n– Nassfestmittel bewirken, dass Haushaltstücher auch durchnässt fest genug bleiben [[ubaanh]]\nWoraus Papier besteht\n– Papier besteht aus Fasern, vor allem pflanzlichen, und Hilfsstoffen [[ubaanh]]\n– Auf Sieben entsteht aus der Suspension ein Faservlies, das gepresst und getrocknet wird [[ubaanh]]\n– Füllstoffe und Pigmente sorgen vor allem für Weiße, Glanz und Glätte [[ubaanh]]\nPapiere nach Zweck\n– Hygienepapiere dienen der Körperpflege und der Reinigung [[ubaanh]]\n– Grafische Papiere werden für Zeitungen, Bücher, Briefe und andere Drucksachen verwendet [[ubaanh]]\nErkunden\n– Kinder reißen, knüllen und schneiden Papierarten wie Zeitungs-, Kopier- und Transparentpapier und beschreiben ihre Eigenschaften [[oot 30–31]]\n– Zu den Werkstoffeigenschaften, die Kinder feststellen sollen, gehören Saugfähigkeit und Lichtdurchlässigkeit [[lpwe10 10]]",
+  "lernvoraussetzungen": "Die Kinder kennen Küchen- und Kopierpapier und haben mit Lineal gemessen. Vermuten und Eintragen in eine Tabelle ist ihnen bekannt. Die Wörter saugfähig und durchscheinend sind neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal eine Länge in Millimetern ablesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Vermutungen aussprechen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe verteilen und still warten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle weißen Papiere saugen gleich."
+    },
+    {
+     "t": "Dünnes Papier saugt immer am besten."
+    },
+    {
+     "t": "Was Licht durchlässt, saugt auch Wasser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Dicke Markierungsstriche und zwei statt vier Streifen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Lagenzählen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Saugen, Steighöhe und durchscheinend am Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Streifen und Proben vorher schneiden und beschriften, Probeversuch mit den eigenen Sorten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Probeversuch mit genau diesen Sorten: In 1 Minute muss sich Küchenpapier deutlich vom Kopierpapier unterscheiden; Transparentpapier ansehen",
+    "tage": 2
+   },
+   {
+    "t": "Streifen und Proben schneiden, unten einen Strich 1 cm über dem Rand ziehen, Sorte mit A bis D beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Steckbriefe kopieren, Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherfrage",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Warum verläuft die Tinte nur auf einem Blatt?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Regeln",
+    "art": "text",
+    "text": "So testen wir fair:\n1. gleich breit\n2. gleiches Wasser\n3. 1 Minute\n4. bis zum Strich\n\nsaugfähig: nimmt Wasser auf\ndurchscheinend: Licht kommt durch"
+   },
+   {
+    "id": "k3",
+    "name": "Namensschilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A Küchenpapier",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Zeitungspapier",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Kopierpapier",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Transparentpapier",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ablauf Saug-Test",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Streifen bis zum Strich eintauchen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "2 Eine Minute warten",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "3 Nasse Kante anstreichen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "4 Messen",
+      "r": "",
+      "bild": "zeichen:messen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Wortkarte für den Licht-Test",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "HAUS",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Zweckkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Saft aufwischen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Brief schreiben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Laterne bauen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Toms unfairer Test",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Liest vor: „Tom hält Karton 1 Minute ins Wasser und Seidenpapier nur 5 Sekunden. Er sagt: Karton saugt besser.“\nFragt: „Was ist falsch? Wie testet er richtig?“",
+   "kinder": "Erkennen die verschiedenen Zeiten: „Er muss beide gleich lange halten.“\nSchlagen einen neuen Test vor.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Steckbriefe früh fertig sind. Die Kinder wenden die eigenen Fairness-Regeln auf einen fremden Test an. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Saugen und Durchscheinen an vier Papieren zeigen, dass man eine Eigenschaft nicht am Aussehen erkennt, sondern prüfen muss. Die gleiche Prüfidee passt für Stoffe, Holz oder Verpackungen.",
+   "gegenwart": "Küchenpapier beim verschütteten Saft, Kopierpapier im Heft und Transparentpapier für Laternen liegen in Schule und Küche bereit. Warum welches Blatt wofür genommen wird, haben die Kinder selten begründet.",
+   "zukunft": "Faires Testen mit gleichen Bedingungen wird bei jedem weiteren Versuch gebraucht. Die Wahl eines Werkstoffs nach Zweck gehört zur Planung eigener Werkstücke, etwa bei Laterne, Buch oder Verpackung.",
+   "struktur": "Eine Eigenschaft bestimmt, wofür ein Papier taugt. Wie viel Wasser hochsteigt, hängt vom Papier ab, wenn Breite, Tauchtiefe und Zeit gleich bleiben. Saugen und Lichtdurchlässigkeit sind voneinander unabhängige Merkmale.",
+   "zugang": "Die verlaufende Tinte macht den Unterschied sichtbar, ehe gemessen wird. Der Streifen ins Wasser ist ein Vorgang, den alle selbst ausführen und in Millimetern festhalten können.",
+   "reduktion": "Ausgewählt sind zwei Merkmale an vier Sorten. Reißfestigkeit, Härte und Laufrichtung bleiben weg, ebenso die Frage, wie Wasser in den Fasern aufsteigt. „Geleimt“ wird nur als Eigenschaft benannt, die das Aufnehmen bremst.",
+   "methodik": "Erst vermuten, dann Regeln festlegen, damit die Messung eine echte Antwort liefert. Jedes Kind hält selbst einen Streifen, das sichert Beteiligung und vier Werte zugleich. Ein Lehrerversuch zeigte nur das Ergebnis, nicht das faire Messen.",
+   "diff": "Alle messen und prüfen. Basis hat die saugstarken Sorten mit deutlichem Unterschied und entscheidet beim Licht mit ja oder nein, Erweitert misst die schwach saugenden auf den Millimeter und zählt Lagen. Entschieden wird beim Messen: Wer vom falschen Strich misst, bekommt den unteren Strich farbig nachgezogen.",
+   "schwierig": "Streifen tauchen verschieden tief: Auf den Strich zeigen und bei Bedarf wiederholen. Kinder messen vom unteren Rand: nur vom Wasserstrich aus messen lassen. Werte zweier Gruppen weichen ab: nicht angleichen, sondern nach dem Grund fragen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Versuch mit einem Grund eine Reihenfolge für vier Papiere vermuten.",
+   "Die Schülerinnen und Schüler können an vier Papierstreifen unter gleichen Bedingungen die Steighöhe des Wassers messen.",
+   "Die Schülerinnen und Schüler können an den trockenen Proben am Fenster übereinstimmend zu zweit die Lichtdurchlässigkeit prüfen.",
+   "Die Schülerinnen und Schüler können mit den eigenen Messwerten mit „weil“ die Wahl eines Papiers für einen Zweck begründen."
+  ]
+ }
+}

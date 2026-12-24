@@ -1,0 +1,575 @@
+{
+ "thema": "deutsch/satzglieder",
+ "titel": "Das Verb in der Zange: Wo ist der Rest von „aufstehen“?",
+ "kurz": "Die Kinder stellen Sätze mit einem Seil, entdecken die Satzklammer und dehnen einen Satz auf einem Faltstreifen, bis man den Schluss vergisst.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mehrteilige Prädikate im Satz finden und als Satzklammer beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "die Satzglieder begründet benennen"
+   }
+  },
+  "grobziel2": "Den Aufbau langer Sätze beim Lesen auf einen Blick nutzen",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Satzstrukturen auf einen Blick erkennen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, dass ein Prädikat aus zwei Teilen bestehen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am lebenden Satz mit dem Seil",
+     "mass": "richtig",
+     "inhalt": "die beiden Teile des Prädikats",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "bei trennbaren Verben wie „aufstehen“",
+     "erw": "auch bei Perfekt und Modalverb"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Umstellen der Satzglieder",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "welche Teile an ihrem Platz bleiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „An seinem Platz bleibt …“",
+     "erw": "und erklärt, was zwischen den beiden Teilen steht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an sechs Sätzen auf dem Blatt",
+     "mass": "sicher",
+     "inhalt": "den ersten und den zweiten Teil des Prädikats",
+     "op": "markieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Seilbild als Hilfe an den ersten vier Sätzen",
+     "erw": "zusätzlich an einem Satz ohne Klammer, den man begründen muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Faltstreifen",
+     "mass": "sinnvoll",
+     "inhalt": "zwischen die beiden Teile Satzglieder",
+     "op": "einfügen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "zwei Satzglieder zum Satzanfang „Ben räumt … auf“",
+     "erw": "mindestens vier Satzglieder und den Satz in Perfekt, Futur und mit „muss“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorlesen eines gedehnten Satzes",
+     "mass": "mit hörbarer Betonung",
+     "inhalt": "die beiden Teile der Klammer",
+     "op": "betonen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "bei einem kurzen Satz mit zwei Satzgliedern dazwischen",
+     "erw": "bei einem langen Satz und erklärt, wann der Sinn schwer zu halten ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was tut Lea?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt an: „Lea steht um sieben Uhr auf.“ und wartet.\nFragt: „Was tut Lea? Zeigt das Wort.“\nDeckt „auf“ mit der Hand ab: „Sagt „Lea steht um sieben Uhr“ jetzt noch dasselbe?“\nFragt: „Wohin ist der Rest vom Verb gegangen?“\nNennt das Ziel: „Heute findet ihr heraus, wann ein Prädikat aus zwei Teilen besteht.“",
+    "kinder": "Zeigen zuerst auf „steht“.\nMerken: „Lea steht nur, sie ist noch im Bett.“, „Das Verb heißt aufstehen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen an die Tafel"
+     }
+    ],
+    "kommentar": "Das Abdecken zeigt, dass „steht“ allein einen anderen Sinn hat. So entsteht die Frage nach dem Rest.",
+    "kommentarAp": "Jede Vermutung wird gehört. Wer noch unsicher ist, darf zeigen statt sprechen."
+   },
+   {
+    "phase": "Lebende Sätze: Das Seil schließt ein",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt sechs Kindern die Karten „Lea“, „steht“, „um sieben Uhr“, „auf“, „leise“, „in ihrem Zimmer“. Beginnt mit den ersten vier.\nGibt „steht“ und „auf“ das Seil: „Ihr zwei haltet fest.“\nLässt die anderen die Satzglieder umstellen: „Stellt „um sieben Uhr“ nach vorn. Was bleibt an seinem Platz?“\nHolt „leise“ und „in ihrem Zimmer“ dazu. Zeichnet an der Tafel die Klammer.\nNennt: „Die zwei Verbteile heißen zusammen das Prädikat. Sie bilden eine Satzklammer.“",
+    "kinder": "Stellen sich in Satzreihenfolge auf und lesen den Satz.\nBeobachten: „Steht bleibt an zweiter Stelle, auf bleibt am Ende.“\nZeigen mit den Armen die Klammer und nennen die beiden Teile.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten lebender Satz"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Seil von etwa 3 Metern"
+     }
+    ],
+    "kommentar": "Das Seil macht die Klammer körperlich sichtbar. Beim Umstellen sieht man, welche Teile sich nicht bewegen.",
+    "kommentarAp": "Die anderen Kinder sind Prüfer und rufen „Stopp“, wenn ein Kind falsch steht."
+   },
+   {
+    "phase": "Paarforschen: Wo ist die Klammer?",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Verteilt das Blatt und macht mit dem ersten Satz vor, wie man beide Teile einkreist und eine Klammer darunter zieht.\nWarnt: „Ein Satz hat keine Klammer. Findet ihn und sagt, warum.“\nGeht herum und fragt: „Was tut hier jemand? Welche zwei Wörter brauchst du dafür?“\nStellt den Timer auf 9 Minuten, dann Vergleich an der Tafel.",
+    "kinder": "Kreisen die Teile ein, ziehen die Klammer und tragen sie in die Tabelle ein.\nFinden bei „Die Katze schläft auf dem Sofa“ nur ein Verb.\nVergleichen mit dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt „Die Klammer“"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder übertragen die Entdeckung auf Perfekt, Modalverb, Futur und trennbares Verb. Der Satz ohne Klammer verlangt eine Entscheidung.",
+    "kommentarAp": "Zu zweit wird abwechselnd vorgelesen und gesucht.",
+    "auftrag": [
+     "9 Minuten",
+     "Kreist beide Prädikatteile ein, zeichnet die Klammer und füllt die Tabelle.",
+     "Zu zweit",
+     "Seilbild an der Tafel",
+     "Fertig, wenn alle sechs Sätze bearbeitet sind.",
+     "Nachbarpaar vergleicht",
+     "Blatt „Die Klammer“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet die ersten vier Sätze mit dem Seilbild als Hilfe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alle sechs Sätze und erklärt, warum im Satz mit „schläft“ keine Klammer ist."
+     }
+    ]
+   },
+   {
+    "phase": "Dehnsatz: Wie weit geht die Zange?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Vorlesen"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Zeigt einen Faltstreifen: links „Ben räumt“, rechts „auf“.\nSagt: „Schreibt so viele Satzglieder dazwischen, wie sinnvoll sind. Faltet den Streifen dann so, dass nur noch „Ben räumt auf.“ zu lesen ist.“\nLässt nach 7 Minuten zwei Streifen aufklappen und vorlesen: „Ab wann habt ihr den Schluss vergessen?“",
+    "kinder": "Schreiben zum Beispiel: „am Samstag / nach dem Frühstück / mit seiner Schwester / sein Zimmer“.\nFalten und entfalten den Streifen.\nLesen vor und lachen, wenn das „auf“ spät kommt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papierstreifen 42 cm × 7 cm"
+     }
+    ],
+    "kommentar": "Das Entfalten zeigt, dass alles Eingeschobene zur selben Klammer gehört. Beim Vorlesen erleben die Kinder, warum lange Klammern schwer zu verstehen sind.",
+    "kommentarAp": "Kurze und lange Sätze sind gleich viel wert, wenn die Klammer stimmt.",
+    "auftrag": [
+     "10 Minuten",
+     "Dehne den Satz zwischen „Ben räumt“ und „auf“ auf dem Streifen.",
+     "Jedes Kind für sich",
+     "Satzglieder-Fragen an der Tafel: Wann? Wo? Mit wem? Was?",
+     "Fertig, wenn mindestens zwei Satzglieder dazwischen stehen.",
+     "Partnerkind liest und faltet mit",
+     "Faltstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt „Ben räumt … auf“ oder „Lea zieht … an“ und fügt zwei Satzglieder ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fügt mindestens vier Satzglieder ein und schreibt den Satz im Perfekt, im Futur und mit „muss“ auf die Rückseite."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wo bleibt der Schluss?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2,
+     5
+    ],
+    "lehrer": "Zeigt „Lea hat gestern ihr Zimmer aufgeräumt.“ und fragt: „Wo sind die Klammerteile?“\nFragt: „Was tut der zweite Teil, wenn man umstellt?“\nDaumenprobe: „Ich finde beide Teile eines Prädikats.“\nSagt: „Beim Lesen lohnt es sich, bis zum Ende zu schauen.“",
+    "kinder": "Zeigen „hat“ und „aufgeräumt“.\nSagen: „Der bleibt ganz hinten.“, „Erst am Ende weiß man, was passiert ist.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Frage „wo ist der Rest“ wird mit einem neuen Satz im Perfekt beantwortet. Das prüft die Übertragung.",
+    "kommentarAp": "Jedes Kind kann über den Daumen antworten."
+   }
+  ],
+  "material": "1 Seil von etwa 3 Metern\n6 große Wortkarten für den lebenden Satz\nJe Kind 1 Blatt „Die Klammer“ und 1 Papierstreifen 42 cm × 7 cm (A3 längs in vier Teile)\nTafelkreide in zwei Farben",
+  "notizen": "Plan B\n– Kein Platz für das Seil: Sechs Stühle in einer Reihe, das Seil über die Lehnen.\n– Zeit knapp: Dehnsatz mündlich in der Kette, jedes Kind fügt ein Satzglied an.\nErwartete Ergebnisse\n– hat … gesucht, will … kaufen, geht … unter, schläft (ohne Klammer), laden … ein, wird … besuchen.\n– Umstellprobe: Der erste Teil bleibt an zweiter Stelle, der zweite am Ende.\n– Perfekt: Ben hat aufgeräumt. Futur: Ben wird aufräumen. Mit muss: Ben muss aufräumen.\nSicherheit\n– Seil locker halten, niemand wickelt es um Hals oder Hand.",
+  "lernvoraussetzungen": "Die Kinder kennen Satzglieder und die Umstellprobe, finden Verben in einem Satz und bilden Sätze im Perfekt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Satzglieder durch Umstellen abgrenzen",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Verben in Sätzen finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "im Rollenspiel aufeinander achten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Prädikat ist immer genau ein Wort."
+    },
+    {
+     "t": "Ein abgetrennter Teil wie „auf“ ist ein eigenes kleines Wort und gehört nicht zum Verb."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit vier Sätzen und trennbaren Verben, Erweitert mit allen sechs und den Zeitformen",
+     "art": "diff"
+    },
+    {
+     "t": "Verben mit Grundform an der Tafel (aufstehen, anziehen), Kinder mit Deutsch als Zweitsprache sprechen den Satz nach",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Prädikat und Satzklammer beim Zeigen am Seil sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Seil und Karten bereitlegen, Platz schaffen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "A3-Bogen in Streifen schneiden, Seil besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Wortkarten drucken und Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Platz im Klassenraum für sechs stehende Kinder schaffen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten lebender Satz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lea",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "steht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "um sieben Uhr",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "auf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "in ihrem Zimmer",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen an die Tafel",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lea steht um sieben Uhr auf.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Lea   [steht   um sieben Uhr   auf].\nUm sieben Uhr   [steht   Lea   auf].\n\nDas Prädikat kann aus zwei Teilen bestehen.\nDie beiden Teile bilden die Satzklammer.\nDer erste steht an zweiter Stelle, der zweite am Ende."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klammer-Staffel",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Ruft ein Verb wie „anrufen“, „einschlafen“, „mitbringen“.\nLässt die Paare je einen Satz mit dem Verb bilden und die zwei Teile mit den Händen an den Tisch legen.",
+   "kinder": "Sagen zum Beispiel: „Oma ruft mich an.“, „Ich bringe Kuchen mit.“\nZeigen mit der linken und der rechten Hand die beiden Teile.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die drei Verben an der Tafel"
+    }
+   ],
+   "kommentar": "Die Kinder bilden selbst Klammersätze und zeigen die Teile. Das lohnt sich, wenn die Faltstreifen früh fertig sind. Das Stundenziel ist auch ohne die Reserve erreicht.",
+   "kommentarAp": "Wer mag, darf ein eigenes Verb vorschlagen."
+  },
+  "dida": {
+   "exemplar": "Die trennbaren Verben und die Zeitformen zeigen eine Eigenart der deutschen Sprache: Das Verb kann den Satz von zwei Seiten halten. Wer diese Klammer sieht, versteht auch lange Sätze in Sachtexten und baut sie beim Schreiben bewusst.",
+   "gegenwart": "Kinder sagen täglich „Ich räume auf“ oder „Ich habe gespielt“, ohne die zwei Teile zu bemerken. Beim Lesen verlieren sie bei langen Sätzen oft den Anfang.",
+   "zukunft": "Die Klammer wird später beim Nebensatz, bei Kommas und beim Lernen von Fremdsprachen wichtig, wo die Verbteile anders stehen. Auch das Überarbeiten eigener Texte braucht sie.",
+   "struktur": "Der gebeugte Teil steht im Aussagesatz an zweiter Stelle, der andere am Ende. Dazwischen liegen Satzglieder, die sich umstellen lassen. Die Teile gehören zusammen, auch wenn viel dazwischen steht.",
+   "zugang": "Ein alltäglicher Satz wird plötzlich falsch, wenn man ein kleines Wort abdeckt. Das Seil zwischen zwei Kindern macht sichtbar, was im geschriebenen Satz nur zu ahnen ist.",
+   "reduktion": "Ausgewählt sind Aussagesätze mit Perfekt, Futur, Modalverb und trennbarem Verb. Fragesätze, Nebensätze und das Nachfeld bleiben weg. Dass „ein Teil an zweiter Stelle“ steht, ist für diese Sätze richtig.",
+   "methodik": "Erst der Körper, dann das Papier, dann das eigene Experiment. Das Rollenspiel zeigt die Klammer allen zugleich, das Paarforschen sichert sie an verschiedenen Zeitformen. Der Streifen ersetzt eine weitere Übungsseite durch etwas, das sich falten lässt.",
+   "diff": "Alle stellen, kreisen und dehnen. Basis arbeitet an trennbaren Verben mit vier Sätzen und zwei Satzgliedern. Erweitert hat sechs Sätze, mindestens vier Satzglieder und bildet Perfekt, Futur und den Satz mit „muss“. Entschieden wird beim Paarforschen nach dem zweiten Satz.",
+   "schwierig": "Kinder halten „auf“ für eine eigene Angabe: fragen, ob man es weglassen kann, ohne den Sinn zu ändern. Sie kreisen nur das gebeugte Verb ein: fragen „Was tut Tim?“ und auf den Infinitiv zeigen. Beim Perfekt wird „hat“ als Vollverb gedeutet: auf „suchen“ zurückführen."
+  },
+  "sachanalyse": "Das Prädikat\n– Das Prädikat ist der wichtigste Teil eines Satzes, mit ihm fragt man nach den anderen Satzgliedern [[gsg 86]]\n– Es wird immer mit einem Verb gebildet und antwortet auf Was tut jemand? oder Was geschieht? [[gsg 87]]\n– Im Aussagesatz steht es an zweiter Stelle, auch wenn man Satzglieder umstellt [[gsg 88]]\n– Ein mehrteiliges Prädikat: ein Teil bleibt an zweiter Stelle, der andere rückt ans Satzende, das ist die Satzklammer [[gsg 89]]\n– Mehrteilige Prädikate gibt es im Perfekt, im Futur, im Passiv, bei Modalverben und bei trennbaren Verben [[gsg 89]]\nDie Satzklammer\n– Die Satzklammer teilt einen Satz in Stellungsfelder und hilft, den Satzbau zu erklären [[gramklam]]\n– In Verbzweitsätzen steht links genau eine gebeugte Verbform [[gramklam]]\n– Rechts stehen verbale Teile, auch trennbare Vorsilben wie ab oder auf [[gramklam]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können am lebenden Satz mit dem Seil richtig die beiden Teile des Prädikats zeigen.",
+   "Die Schülerinnen und Schüler können beim Umstellen der Satzglieder mit eigenen Worten beschreiben, welche Teile an ihrem Platz bleiben.",
+   "Die Schülerinnen und Schüler können an sechs Sätzen auf dem Blatt sicher den ersten und den zweiten Teil des Prädikats markieren.",
+   "Die Schülerinnen und Schüler können auf dem Faltstreifen sinnvoll zwischen die beiden Teile Satzglieder einfügen.",
+   "Die Schülerinnen und Schüler können beim Vorlesen eines gedehnten Satzes mit hörbarer Betonung die beiden Teile der Klammer betonen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Klammer",
+   "s": {
+    "titel": "Wo ist die Klammer?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Kreise in jedem Satz die Teile des Prädikats ein. Zeichne die Klammer. Trage die Teile in die Tabelle ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Satz",
+       "erster Teil",
+       "zweiter Teil"
+      ],
+      [
+       "Zoe hat ihre Katze gesucht.",
+       "[hat]",
+       "[gesucht]"
+      ],
+      [
+       "Tim will ein Eis kaufen.",
+       "[will]",
+       "[kaufen]"
+      ],
+      [
+       "Am Abend geht die Sonne unter.",
+       "[geht]",
+       "[unter]"
+      ],
+      [
+       "Wir laden alle Kinder zum Fest ein.",
+       "[laden]",
+       "[ein]"
+      ],
+      [
+       "Die Katze schläft auf dem Sofa.",
+       "[schläft]",
+       "[keiner]"
+      ],
+      [
+       "Morgen wird Oma uns besuchen.",
+       "[wird]",
+       "[besuchen]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "breiten": "eigen",
+     "spB": "100,35,0",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Satz hat keine Klammer. Erkläre, warum.",
+     "loesung": "„schläft“ ist das ganze Prädikat, es braucht keinen zweiten Teil.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

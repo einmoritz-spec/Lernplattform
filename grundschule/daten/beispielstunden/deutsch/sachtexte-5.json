@@ -1,0 +1,890 @@
+{
+ "thema": "deutsch/sachtexte",
+ "titel": "200 Seiten, eine Frage: So findest du die Antwort ohne Blättern",
+ "kurz": "Die Kinder nutzen Inhaltsverzeichnis und Register, suchen in Sachbüchern eine eigene Antwort und schreiben eine Karte fürs Klassenlexikon.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "In Sachbüchern mit Inhaltsverzeichnis und Register Informationen finden und die Fundstelle angeben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-15",
+    "t": "Informationen finden und diese mit Textstellen belegen"
+   }
+  },
+  "grobziel2": "Das Alphabet als Ordnung nutzen, um Wörter zu sortieren und nachzuschlagen",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "das Alphabet als Ordnungsprinzip nutzen sowie Wörter analog und digital nachschlagen, überprüfen und berichtigen"
+   }
+  },
+  "kinderziel": "Heute finde ich im Buch die Antwort, ohne alles zu lesen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Inhaltsverzeichnis",
+     "mass": "richtig",
+     "inhalt": "zu Fragen das Kapitel und die Seite",
+     "op": "finden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "bei Kapiteltiteln, die im Wortlaut vorkommen",
+     "erw": "auch beim Ende eines Kapitels"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Stichwortkarten",
+     "mass": "nach dem Abc",
+     "inhalt": "Wörter zu einem Register",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit sechs Wörtern mit verschiedenen Anfangsbuchstaben",
+     "erw": "mit elf Wörtern und gleichen Anfangsbuchstaben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einem echten Sachbuch",
+     "mass": "selbstständig",
+     "inhalt": "zu einer eigenen Frage ein Stichwort und die Seite",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "über das Inhaltsverzeichnis und die Bilder",
+     "erw": "über das Register und in einem zweiten Buch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Schließen des Buches",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Lexikonkarte mit Fundstelle",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satz",
+     "erw": "mit zwei Sätzen und einem Vergleich zum zweiten Buch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "mit einem Beispiel",
+     "inhalt": "wann man im Inhalt und wann im Register sucht",
+     "op": "erklären"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ein Tier finde ich im Inhalt.“",
+     "erw": "mit einem eigenen Beispiel zu einem kleinen Wort"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Blättern oder Wegweiser?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält ein dickes Tierbuch hoch: „Ich will wissen, was der Igel frisst. Wie finde ich das?“ Ein Kind blättert, die Klasse zählt leise bis 30.\nSucht dann selbst: „Wo schläft der Fuchs?“ Schlägt vorne das Inhaltsverzeichnis auf, liest die Zeile und blättert direkt zur Seite. Zählt mit.\nFragt: „Warum ging das so schnell? Was habe ich vorne gelesen?“\nSagt: „Heute lernt ihr, wie ihr in einem Buch eine Antwort findet, ohne alles zu lesen.“",
+    "kinder": "Schauen zu und zählen mit.\nRufen: „Vorne steht eine Liste mit Zahlen.“\nVermuten: „Die Zahl ist die Seite.“\nNennen das Ziel: „Ich finde die Seite.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 dickes Tierbuch mit Inhaltsverzeichnis, 2 passende Fragen vorbereitet"
+     }
+    ],
+    "kommentar": "Der Unterschied zwischen Blättern und Nachschlagen wird in Sekunden sichtbar. Daraus entsteht die Frage, was die Liste vorne kann.",
+    "kommentarAp": "Ein Kind darf mitmachen, ohne richtig sein zu müssen. Zählen bringt alle in Bewegung."
+   },
+   {
+    "phase": "Verstehen: Der Inhalt vorne",
+    "min": 16,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt Blatt „Wo steht das im Buch?“ aus und liest die Überschrift „Mein Tierbuch: Inhalt“ mit allen.\nMacht die erste Spalte vor: „Ich suche das Kapitel Der Hund und lese die Zahl rechts.“\nSagt: „Zuerst allein, dann vergleicht ihr zu zweit.“\nFragt nach Aufgabe 3: „Woher weißt du, wo ein Kapitel aufhört?“",
+    "kinder": "Lesen die Titel der Kapitel und die Seitenzahlen.\nTragen die Seiten ein und wählen zur Frage das Kapitel.\nVergleichen mit dem Nachbarkind.\nSagen: „Bei Katze hört es vor dem Meerschweinchen auf, auf Seite 15.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Wo steht das im Buch?"
+     }
+    ],
+    "kommentar": "Am selbst gebauten, kurzen Verzeichnis üben alle das Lesen von Zeile und Zahl, bevor echte Bücher ablenken. Die dritte Aufgabe verlangt Schließen.",
+    "kommentarAp": "Erst allein, dann zu zweit: Niemand wird beim ersten Versuch vorgeführt.",
+    "auftrag": [
+     "16 Minuten, davon 10 allein",
+     "Finde im Inhaltsverzeichnis Seiten und Kapitel.",
+     "Erst allein, dann zu zweit",
+     "Lineal zum Zeile halten, Nachbarkind",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Wo steht das im Buch?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeiten Aufgabe 1 und 2 und halten mit dem Lineal die Zeile fest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeiten zusätzlich Aufgabe 3 und erklären, wo ein Kapitel aufhört."
+     }
+    ]
+   },
+   {
+    "phase": "Das Register entdecken: Wörter nach Abc",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Im Inhalt stehen Kapitel. Aber wo steht Stachel? Das Wort ist zu klein für ein Kapitel.“\nZeigt in einem Buch hinten das Register: „Hier stehen Wörter nach dem Abc.“\nGibt jedem Paar Stichwortkarten: „Ordnet sie nach dem Abc. Das ist das Register von unserem Tierbuch.“\nFragt danach: „Wo steht etwas über Stachel? Wo über die Biene?“",
+    "kinder": "Legen die Karten nach Anfangsbuchstaben, bei gleichem Buchstaben nach dem zweiten.\nLesen die Seitenzahlen auf ihren Karten.\nSuchen das Wort: „Stachel, Seite 23.“\nEntdecken: „Ein Wort kann auf mehreren Seiten stehen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stichwortkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stichwortkarten Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Buch mit Register"
+     }
+    ],
+    "kommentar": "Die Kinder bauen ein Register selbst. So verstehen sie, warum es hinten Wörter nach Abc gibt und warum das beim Suchen hilft.",
+    "kommentarAp": "Zu zweit legen und sprechen ist leichter als allein suchen.",
+    "auftrag": [
+     "14 Minuten",
+     "Ordnet die Stichwörter nach dem Abc und findet die Seite.",
+     "Zu zweit",
+     "Abc-Streifen an der Tafel, Stichwortkarten",
+     "Fertig, wenn alle Karten in der Abc-Reihe liegen.",
+     "Zeig mit dem Finger auf ein Wort und nenne die Seite.",
+     "Stichwortkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnen sechs Stichwörter, die mit verschiedenen Buchstaben anfangen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnen elf Stichwörter, auch mit gleichem Anfang wie Fell und Futter, und erklären, welche Seite zum Igel passt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Abc-Schlange",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt zwölf große Karten an zwölf Kinder, die anderen dirigieren.\nSagt: „Stellt euch nach dem Abc auf, ohne zu sprechen.“ Danach tauschen die Gruppen.",
+    "kinder": "Zeigen ihre Karte und stellen sich still in die Reihe.\nPrüfen mit dem Abc an der Tafel und helfen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Abc-Karten"
+     }
+    ],
+    "kommentar": "Die Kinder stellen das Ordnungsprinzip mit dem Körper dar. Das stärkt die Abc-Reihe und bringt Bewegung.",
+    "kommentarAp": "Stilles Ordnen macht alle gleich, niemand ruft die Lösung."
+   },
+   {
+    "phase": "Suchwerkstatt mit echten Büchern",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Recherche",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die Sachbücher auf die Tische, je Paar eines.\nSagt: „Wählt eine Suchfrage, ein Tier und ein Stichwort. Dann schlagt im Inhalt oder im Register nach.“\nMacht an der Frage „Was frisst der Fuchs?“ vor: Stichwort „Fuchs“, dann Kapitel oder Register.\nHilft mit: „Welches Wort würdest du suchen?“ Sammelt Bücher ohne Register nur für die Basis.",
+    "kinder": "Wählen eine Frage, zum Beispiel „Was frisst das Eichhörnchen?“\nBestimmen das Stichwort und suchen in Inhalt oder Register.\nLesen die Stelle zu zweit und merken sich die Antwort.\nErweiterte tauschen das Buch und prüfen die Antwort.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Suchfragen"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Sachbücher über Tiere, mit Inhaltsverzeichnis, die meisten mit Register"
+     }
+    ],
+    "kommentar": "Echte Bücher sehen anders aus als das Übungsblatt. Erst hier zeigt sich, ob die Kinder das Stichwort selbst wählen und den Wegweiser anwenden.",
+    "kommentarAp": "Die eigene Frage macht neugierig. Paare helfen sich beim Lesen.",
+    "auftrag": [
+     "18 Minuten",
+     "Sucht in einem Buch eine Antwort auf eure Frage.",
+     "Zu zweit",
+     "Suchfragen, Tafelbild, Lehrkraft",
+     "Fertig, wenn ihr die Seite gefunden und die Antwort gelesen habt.",
+     "Ein Kind zeigt Stichwort, Weg und Seite.",
+     "Sachbuch und Suchfrage"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Suchen über Inhaltsverzeichnis und Bilder und zeigen die Stelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Suchen über das Register und prüfen in einem zweiten Buch, ob dort dasselbe steht."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Lexikonkarte",
+    "min": 17,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt wird aus eurer Antwort eine Karte für unser Klassenlexikon.“\nZeigt: erst Buch zu, der Partnerin oder dem Partner erzählen, dann schreiben.\nTeilt die Lexikonkarten aus: Stichwort, zwei Sätze, Buch, Seite.\nHilft mit Wörtern, ohne ganze Sätze vorzusagen.",
+    "kinder": "Schließen das Buch und erzählen sich die Antwort.\nSchreiben ein Stichwort, zwei eigene Sätze und Buch und Seite.\nMalen ein kleines Bild dazu.\nSchlagen nur zum Nachsehen der Seitenzahl auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Lexikonkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Karteikasten mit Abc-Reitern"
+     }
+    ],
+    "kommentar": "Das Zuklappen verhindert bloßes Abschreiben. Die Fundstelle gehört dazu, damit andere nachlesen und prüfen können.",
+    "kommentarAp": "Jedes Kind hat eine eigene Karte. Der Austausch mit dem Partner trägt die ersten Sätze.",
+    "auftrag": [
+     "17 Minuten",
+     "Schreibe eine Lexikonkarte mit zwei eigenen Sätzen und der Fundstelle.",
+     "Allein, vorher mit dem Partnerkind erzählen",
+     "Buch für die Seitenzahl, Wortspeicher an der Tafel",
+     "Fertig, wenn Stichwort, zwei Sätze, Buch und Seite da sind.",
+     "Das Partnerkind liest und prüft die Seite im Buch.",
+     "Blatt „Lexikonkarte“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben ein Stichwort und einen Satz, Buch und Seite, und malen ein Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zwei Sätze und vergleichen, ob das zweite Buch etwas Anderes sagt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Der Lexikonkasten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Sagt: „Legt eure Karten nach dem Abc in den Kasten.“ Ein Kind bringt nach dem anderen die Karte zum passenden Buchstaben.\nBittet ein Kind, eine fremde Karte zu finden und die Seite zu nennen.\nFragt: „Wann nimmst du den Inhalt, wann das Register?“\nDaumenprobe: „Ich kann in einem Buch eine Antwort finden, ohne alles zu lesen.“",
+    "kinder": "Ordnen ihre Karte im Kasten ein.\nSuchen eine fremde Karte, zum Beispiel unter I.\nAntworten: „Den Inhalt für ein ganzes Tier, das Register für ein kleines Wort.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karteikasten mit Abc-Reitern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Einsortieren wendet das Abc noch einmal an. Die Frage nach Inhalt oder Register fasst die Entscheidung in Worte.",
+    "kommentarAp": "Die eigene Karte steht im Kasten der Klasse: Jedes Kind hat etwas beigetragen."
+   }
+  ],
+  "material": "1 dickes Tierbuch mit Inhaltsverzeichnis\n12 Sachbücher über Tiere (Bücherei oder Bücherkiste), die meisten mit Register\nKarteikasten mit Abc-Reitern\n24 Lineale",
+  "notizen": "Plan B\n– Kaum Bücher mit Register: Die Klasse sucht über Inhalt und Bilder, das Register wird mit den Karten geübt.\n– Zeit knapp: Lexikonkarte mit nur einem Satz, Einsortieren am nächsten Tag.\n\nErwartete Ergebnisse\n– Blatt: Seiten 4 und 16, dann Die Biene 28, Der Igel 22, Die Katze 10, Aufgabe 3 Seite 15.\n– Register: Stachel 23, Futter 6, 12, 18, 24, Futter vom Igel steht auf Seite 24.\n\nOrganisation\n– Bücher vorher durchsehen: Seiten fehlen nicht, Fragen sind lösbar.\n– Abc-Streifen an der Tafel lassen.",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und Wörter, kennen das Abc und können Zahlen bis 100 lesen. Manche brauchen Lineal oder Partner, um die Zeile zu halten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 als Seitenzahlen lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "das Abc aufsagen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit dem Partner abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Buch muss man von vorne lesen, um etwas zu finden."
+    },
+    {
+     "t": "Im Inhaltsverzeichnis steht jedes Wort aus dem Buch."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sechs Stichwörter und Lineal für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites Buch zum Prüfen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Inhalt, Register, Stichwort, Seite am Buch zeigen und wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Sachbücher vorher auswählen und prüfen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "12 Tierbücher mit Inhaltsverzeichnis, die meisten mit Register, aus der Bücherei leihen",
+    "tage": 7
+   },
+   {
+    "t": "Im Vorführbuch zwei Fragen prüfen, die man über Inhalt oder Blättern findet",
+    "tage": 2
+   },
+   {
+    "t": "Blätter und Lexikonkarten kopieren, Stichwortkarten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Karteikasten mit Abc-Reitern bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stichwörter Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Biene 28"
+     },
+     {
+      "v": "Hund 4"
+     },
+     {
+      "v": "Katze 10"
+     },
+     {
+      "v": "Nest 25"
+     },
+     {
+      "v": "Stachel 23"
+     },
+     {
+      "v": "Wabe 30"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stichwörter Erweitert",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Biene 28"
+     },
+     {
+      "v": "Fell 5, 11, 17"
+     },
+     {
+      "v": "Futter 6, 12, 18, 24"
+     },
+     {
+      "v": "Honig 31"
+     },
+     {
+      "v": "Hund 4"
+     },
+     {
+      "v": "Igel 22"
+     },
+     {
+      "v": "Katze 10"
+     },
+     {
+      "v": "Meerschweinchen 16"
+     },
+     {
+      "v": "Nest 25"
+     },
+     {
+      "v": "Stachel 23"
+     },
+     {
+      "v": "Wabe 30"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Suchfragen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Was frisst dein Tier?"
+     },
+     {
+      "v": "Wo schläft dein Tier?"
+     },
+     {
+      "v": "Wie heißt das Junge?"
+     },
+     {
+      "v": "Wie groß wird es?"
+     },
+     {
+      "v": "Wo lebt dein Tier?"
+     },
+     {
+      "v": "Was kann es gut?"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Abc-Karten für die Bewegung",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Adler"
+     },
+     {
+      "v": "Biene"
+     },
+     {
+      "v": "Dachs"
+     },
+     {
+      "v": "Eule"
+     },
+     {
+      "v": "Fuchs"
+     },
+     {
+      "v": "Gans"
+     },
+     {
+      "v": "Hase"
+     },
+     {
+      "v": "Igel"
+     },
+     {
+      "v": "Katze"
+     },
+     {
+      "v": "Maus"
+     },
+     {
+      "v": "Nest"
+     },
+     {
+      "v": "Otter"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So findest du die Seite\n\nInhalt   (vorne)     Kapitel: Der Igel …… 22\nRegister (hinten)   Wörter nach Abc: Stachel …… 23\n\n1. Frage stellen\n2. Stichwort wählen\n3. Wegweiser benutzen\n4. Seite lesen\n5. In eigenen Worten aufschreiben, Buch und Seite dazu"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fehlersuche im Register",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Legt drei Stichwortkarten falsch geordnet hin, zum Beispiel Nest, Hund, Katze.\nSagt: „In diesem Register ist ein Wort falsch. Findet es und erklärt.“",
+   "kinder": "Prüfen die Reihenfolge nach dem Abc.\nSagen: „Nest muss nach Katze.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Stichwortkarten Basis"
+    }
+   ],
+   "kommentar": "Lohnt sich bei Paaren, die früh fertig sind. Die Kinder wenden das Abc als Prüfregel an. Das Ziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Weg zur Seite im Tierbuch steht für jedes Nachschlagen: im Lexikon, im Wörterbuch, im Glossar oder in einer Suchmaschine mit Stichwort. Wer das Stichwort wählt und den Wegweiser nutzt, muss nicht alles lesen.",
+   "gegenwart": "Die Kinder haben Sachbücher über Tiere und blättern darin nach Bildern. Fragen wie „Was frisst der Igel?“ kommen beim Spielen draußen und in Sachunterricht vor. Das Inhaltsverzeichnis sehen sie oft, nutzen es aber selten.",
+   "zukunft": "Aus dem Suchen im Buch wird später das Recherchieren in Bibliothek und Netz. Wer Stichwörter bildet und Fundstellen notiert, kann Informationen prüfen und eigene Texte belegen. Die Lexikonkarte bereitet den Sachtext vor.",
+   "struktur": "Eine Frage führt zum Stichwort, das Stichwort zum Wegweiser, der Wegweiser zur Seite. Der Inhalt ordnet nach der Reihenfolge des Buches, das Register nach dem Abc. Je kleiner das Gesuchte, desto eher hilft das Register.",
+   "zugang": "Der Wettlauf zwischen Blättern und Inhalt macht den Nutzen sofort erfahrbar. Die Kinder bauen das Register selbst und erleben, wozu die Abc-Ordnung dient. Die eigene Suchfrage gibt dem Nachschlagen einen Grund.",
+   "reduktion": "Ausgewählt sind Inhaltsverzeichnis und Register, Glossar und digitale Suche bleiben weg. Das Register ist eigentlich Stoff der Klassen 3 und 4, hier kommt es als kurze, handelnde Begegnung vor. Die Abc-Ordnung reicht bis zum zweiten Buchstaben nur für die Erweiterten.",
+   "methodik": "Zuerst das kurze Übungsverzeichnis, dann die echten Bücher: So stört die Fülle der Seiten nicht beim ersten Lernen. Das Register wird gelegt statt erklärt. Lexikonkarten mit zugeklapptem Buch verhindern Abschreiben, was ein Lückentext nicht leisten würde.",
+   "diff": "Alle suchen eine Antwort und schreiben eine Karte. Basis: sechs Stichwörter, Inhalt und Bilder, ein Satz. Erweitert: elf Stichwörter, Register, zwei Sätze und Vergleich in einem zweiten Buch. Entschieden wird beim ersten Blatt: Wer beim Zeilenlesen verrutscht, bekommt das Lineal und bleibt beim Inhalt.",
+   "schwierig": "Ein Kind sucht das ganze Wort „Was frisst der Igel“ im Register: nach dem wichtigsten Wort fragen, Igel oder Futter. Seitenzahlen werden mit Kapitelnummern verwechselt: Zahl rechts am Rand zeigen. Beim Schreiben wird abgeschrieben: Buch zu und dem Partner erzählen lassen."
+  },
+  "sachanalyse": "Wegweiser im Buch\n– Sachbücher, Wörterbücher und Tabellen gehören zu den Sach- und Gebrauchstexten, mit denen Kinder sich informieren [[lpdlsa26 20]]\n– Zum Buchwissen gehören Autorin und Autor, Titel, Überschrift und Inhaltsverzeichnis [[lpdlsa26 20]]\n– Glossar und Register gehören in Klassenstufe 3 und 4 zum Grundwissen über Texte [[lpdlsa26 29]]\n– Gezielt nach Informationen suchen heißt kursorisches Lesen [[lpdlsa26 28]]\n– Überschriften, Zwischenüberschriften, Absätze und Abbildungen helfen beim Orientieren [[lpdlsa26 28]]\nSuchen und Verstehen\n– Vor dem Lesen erfassen Kinder Überschrift und Tabellen und stellen Fragen an den Text [[lpdth26 25]]\n– Beim Lesen finden sie Informationen und belegen sie mit Textstellen [[lpdth26 25]]\n– Kinder recherchieren mit Schlagwörtern [[lpdth26 28]]\n– Lesende verbinden die Inhalte eines Textes aktiv mit ihrem Vor- und Weltwissen [[bmbflese]]\nEigene Einträge\n– Lexikonartikel gehören zu den informierenden Texten [[kmkdp22 18]]\n– Kinder schreiben selbst Lexikoneinträge [[kmkdp22 15]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Inhaltsverzeichnis richtig zu Fragen das Kapitel und die Seite finden.",
+   "Die Schülerinnen und Schüler können mit Stichwortkarten nach dem Abc Wörter zu einem Register ordnen.",
+   "Die Schülerinnen und Schüler können in einem echten Sachbuch selbstständig zu einer eigenen Frage ein Stichwort und die Seite bestimmen.",
+   "Die Schülerinnen und Schüler können nach dem Schließen des Buches mit eigenen Worten eine Lexikonkarte mit Fundstelle schreiben.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch mit einem Beispiel wann man im Inhalt und wann im Register sucht erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wo steht das? Nachschlagen im Inhaltsverzeichnis",
+   "s": {
+    "titel": "Wo steht das im Buch?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Mein Tierbuch: Inhalt",
+       "Seite"
+      ],
+      [
+       "Der Hund",
+       "4"
+      ],
+      [
+       "Die Katze",
+       "10"
+      ],
+      [
+       "Das Meerschweinchen",
+       "16"
+      ],
+      [
+       "Der Igel",
+       "22"
+      ],
+      [
+       "Die Biene",
+       "28"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 6,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "90, 30",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": ""
+    },
+    {
+     "zellen": [
+      [
+       "Kapitel",
+       "Der Hund",
+       "Das Meerschweinchen"
+      ],
+      [
+       "Seite",
+       "[4]",
+       "[16]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Auf welcher Seite fängt das Kapitel an? Trage ein.",
+     "niveau": 1
+    },
+    {
+     "zellen": [
+      [
+       "Das will ich wissen",
+       "Kapitel",
+       "Seite"
+      ],
+      [
+       "Welches Tier macht Honig?",
+       "[Die Biene]",
+       "[28]"
+      ],
+      [
+       "Welches Tier hat Stacheln?",
+       "[Der Igel]",
+       "[22]"
+      ],
+      [
+       "Welches Tier miaut?",
+       "[Die Katze]",
+       "[10]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "82, 0, 22",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Wo liest du nach? Schreibe Kapitel und Seite auf.",
+     "niveau": 2
+    },
+    {
+     "anw": "Lea liest das ganze Katzen-Kapitel. Auf welcher Seite hört sie auf? Woher weißt du das?",
+     "loesung": "Auf Seite 15.\nAuf Seite 16 beginnt das neue Kapitel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:deutsch/sachtexte#k2"
+  },
+  {
+   "id": "b2",
+   "name": "Lexikonkarte",
+   "s": {
+    "titel": "Unsere Lexikonkarte",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe deine Lexikonkarte. Nimm eigene Wörter.",
+     "loesung": "Zum Beispiel: Der Igel. Er frisst Käfer. Er schläft im Winter. Mein Tierbuch, Seite 24.",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Stichwort",
+       ""
+      ],
+      [
+       "Satz 1",
+       ""
+      ],
+      [
+       "Satz 2",
+       ""
+      ],
+      [
+       "Buch",
+       ""
+      ],
+      [
+       "Seite",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "kopfSp": true,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "40,0",
+     "farbe": "grau",
+     "zh": 20,
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male dazu ein kleines Bild.",
+     "loesung": "Ein eigenes Bild zum Stichwort.",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "n": 1,
+     "h": 62,
+     "rahmen": "voll",
+     "titel": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "thema": "werken/bohren-nageln-leimen",
+ "titel": "Sternbild im Brett: Wir bohren, ohne dass es ausreißt",
+ "kurz": "Die Kinder vergleichen Löcher mit und ohne Abfallholz darunter und bohren dann ein Sternbild in Sperrholz, das vor dem Fenster leuchtet.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sperrholz mit dem Drillbohrer sachgerecht durchbohren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "das Bohren mit dem Drillbohrer oder mit der Tischbohrmaschine."
+   }
+  },
+  "kinderziel": "Ich bohre Löcher, die auch unten heil sind, und kann erklären, wie ich das mache.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vergleich der beiden Probelöcher",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Abfallholz unter dem Werkstück das Ausreißen verringert"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Unten ist es heil, weil …“",
+     "erw": "mit den Wörtern Schneide, Späne und Unterlage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Probe und am eigenen Sternenbrett",
+     "mass": "zuverlässig",
+     "inhalt": "das Werkstück mit Zwinge und Abfallholz zum Bohren",
+     "op": "einrichten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit fertig aufgebautem Muster als Vorbild",
+     "erw": "selbstständig auch nach dem Versetzen der Zwinge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Drillbohrer",
+     "mass": "senkrecht und sicher",
+     "inhalt": "die angezeichneten Löcher des eigenen Sternbilds",
+     "op": "bohren"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "fünf Löcher mit 3 mm, mit Stoppruf des Partnerkindes",
+     "erw": "sieben Löcher in zwei Größen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am fertigen Brett",
+     "mass": "ehrlich",
+     "inhalt": "die Unterseiten der Löcher",
+     "op": "prüfen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "durch Fühlen mit dem Finger",
+     "erw": "mit einem Verbesserungsvorschlag für das nächste Loch"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Löcher, ein Unterschied",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt zwei Sperrholzstücke mit je einem Loch, zuerst die Oberseiten: beide sehen gut aus.\nDreht beide um: Eine Unterseite ist heil, die andere ausgefranst. Wartet.\nFragt: „Gleiches Holz, gleicher Bohrer. Was war anders?“\nSchreibt die Vermutungen an die Tafel.\nLegt ein gebohrtes Sternenbrett ans Fenster und nennt das Ziel: „Heute bohrt jedes Kind sein eigenes Sternbild, und unten reißt nichts aus.“",
+    "kinder": "Befühlen die Unterseiten und beschreiben: „Da stehen Splitter ab.“\nVermuten: „Zu fest gedrückt“, „schief gebohrt“, „es lag nichts darunter“.\nSehen die Lichtpunkte im Sternenbrett.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 vorbereitete Lochproben, 1 fertiges Sternenbrett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Fehler liegt auf der Unterseite, die beim Bohren niemand sieht. Das macht die Frage echt und gibt der Probe ein Ziel."
+   },
+   {
+    "phase": "So bohren wir sicher",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt sich so, dass alle die Hände sehen, und bohrt ein Loch vor: Holz auf das Abfallholz legen, beides mit der Zwinge am Tisch festspannen.\nZeigt den Vorstecher: flach ansetzen, aufstellen, drücken. „Nie mit dem Hammer. Vorgestochen wird nur bei mir.“\nZeigt den Drillbohrer: Knauf mit einer Hand halten, die Hülse auf und ab schieben, nur wenig drücken, senkrecht bleiben.\nLässt das Partnerkind von der Seite schauen: „Wann sagst du Stopp?“\nKlärt: Schutzbrille auf, lange Haare zusammen, Späne nicht wegpusten, sondern abkehren.",
+    "kinder": "Schauen zu und sprechen die Schritte mit.\nZeigen in der Luft die Auf-und-ab-Bewegung.\nAntworten: „Stopp sage ich, wenn der Bohrer schief steht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Drillbohrer, Vorstecher, Zwinge, Abfallholz, Probeholz"
+     }
+    ],
+    "kommentar": "Die Bewegung des Drillbohrers ist neu. Ein langsames Vorbild verhindert Drücken und Kippen, bevor es sich einschleift."
+   },
+   {
+    "phase": "Die Probe: mit und ohne Holz darunter",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar (Basispaaren schon aufgebaut) ein Probeholz mit den vorgestochenen Kreuzen A und B, 1 Abfallbrettchen, 1 Stützleiste, 1 Zwinge, 1 Drillbohrer, 1 Lupe.\nZeigt am Muster den Aufbau: Unter B liegt das Abfallholz, unter A ist Luft.\nSagt: „Erst vermutet ihr: Welche Unterseite wird heiler? Dann bohrt ein Kind A, das andere B.“\nGeht herum, prüft jede Zwinge vor dem ersten Loch.\nFragt nach dem Bohren: „Was liegt rund um das Loch? Was steckt im Bohrer?“",
+    "kinder": "Vermuten und zeigen auf das Kreuz, unter dem sie die heilere Unterseite erwarten.\nSpannen fest, setzen die Brillen auf und bohren nacheinander A und B; das Partnerkind prüft von der Seite, ob der Bohrer senkrecht steht.\nDrehen das Holz um, fühlen mit dem Finger und vergleichen mit der Lupe.\nSehen die Späne und die Rille am Bohrer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Probeholz, Abfallbrettchen, Stützleiste, Zwinge, Drillbohrer, 2 Brillen, Lupe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beide Löcher entstehen auf demselben Holz mit demselben Bohrer. So bleibt als Unterschied nur, was darunter liegt, und die Kinder sehen die Ursache selbst.",
+    "auftrag": [
+     "15 Minuten",
+     "Bohrt A ohne Holz darunter und B mit Abfallholz. Vergleicht die Unterseiten.",
+     "Zu zweit, jedes Kind bohrt ein Loch",
+     "Aufbaumuster auf dem Lehrertisch",
+     "Fertig, wenn beide Löcher durch sind und ihr die Unterseiten verglichen habt",
+     "Zeigt euer Holz dem Nachbarpaar",
+     "Probe mit zwei Löchern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bohrt mit dem fertig aufgebauten und festgespannten Probeholz und beschreibt die Unterseiten mit „glatt“ oder „ausgefranst“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut selbst auf, spannt selbst ein und erklärt dem Partner, warum unter A Luft sein muss, damit der Vergleich fair ist."
+     }
+    ]
+   },
+   {
+    "phase": "Regel und Arbeitsplan",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sammelt: „Was war bei B anders?“ Hält zwei Proben hoch und schreibt die Regel an: „Festspannen. Abfallholz darunter.“\nSagt: „Der Bohrer schneidet Späne heraus. Er trennt Holz ab.“\nVerteilt das Blatt „Ein Loch bohren“: Werkzeuge zuordnen, Schritte nummerieren, Toms Fehler erklären.\nRichtet an einem zweiten Tisch den Vorstechplatz ein und ruft die Paare nacheinander: Vorlage auf das Brettchen kleben, jedes Kind sticht seine Kreuze selbst unter Aufsicht.",
+    "kinder": "Erklären: „Das Holz darunter hält die Unterseite fest.“\nFüllen das Blatt aus und vergleichen mit dem Partnerkind.\nGehen paarweise zum Vorstechplatz, kleben ihre Vorlage auf und stechen die Punkte vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Ein Loch bohren"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Stechvorlage Himmels-W"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Stechvorlage Großer Wagen"
+     },
+     {
+      "typ": "frei",
+      "name": "Vorstechplatz mit 2 Vorstechern, 2 Unterlagen, Kreppband"
+     }
+    ],
+    "kommentar": "Die Regel wird direkt nach der Beobachtung auf den Plan übertragen. Der Vorstechplatz nebenbei sorgt dafür, dass der Vorstecher nur unter Aufsicht benutzt wird und niemand beim Bohren warten muss.",
+    "auftrag": [
+     "14 Minuten",
+     "Ordnet Werkzeuge und Schritte zu. Erklärt Toms Fehler.",
+     "Zu zweit, jedes Kind sein Blatt",
+     "Die Regel an der Tafel",
+     "Fertig, wenn das Blatt ausgefüllt ist und deine Punkte vorgestochen sind",
+     "Vergleich mit dem Partnerkind",
+     "Blatt „Ein Loch bohren“ und Vorstechen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 und 2 auf dem Blatt; Aufgabe 3 mündlich. Stechvorlage Himmels-W mit 5 Sternen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben schriftlich. Stechvorlage Großer Wagen mit 7 Sternen und zwei Bohrerstärken."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Sternbild entsteht",
+    "min": 36,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar wieder Drillbohrer, Zwinge und Abfallbrettchen; jedes Kind hat sein eigenes Brettchen.\nSagt: „Ein Kind bohrt, eins prüft von der Seite. Nach zwei Löchern tauscht ihr. Versetzt das Brettchen, bis unter jedem Loch Holz liegt.“\nStellt für den 5-mm-Bohrer vier fertig bestückte Drillbohrer an einen eigenen Tisch.\nGeht herum, prüft Zwinge und Brille, fragt: „Liegt unter diesem Loch Holz?“\nKündigt nach 26 Minuten an: „Noch 10 Minuten.“ Lässt dann die Ränder der Löcher und Kanten schleifen und den Platz kehren.",
+    "kinder": "Spannen ein, bohren senkrecht und wechseln die Rollen.\nVersetzen Zwinge und Abfallholz, wenn ein Kreuz nicht mehr unterlegt ist.\nZiehen die Vorlage ab, glätten die Löcher mit Schleifpapier.\nBringen Werkzeug zurück, zählen die Bohrer und kehren die Späne auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Sperrholzbrettchen 10 x 10 cm, 4 mm; je Paar Drillbohrer, Zwinge, Abfallbrettchen; 4 Drillbohrer mit 5 mm; Schleifpapier, Handfeger"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die gelernte Regel wird an fünf oder sieben Löchern immer wieder angewendet. Der Rollenwechsel gibt dem prüfenden Kind eine Aufgabe, die das Senkrechtbohren von außen sichtbar macht.",
+    "auftrag": [
+     "36 Minuten",
+     "Bohre alle Punkte deines Sternbilds, senkrecht und mit Holz darunter.",
+     "Zu zweit: bohren und prüfen im Wechsel nach zwei Löchern",
+     "Regel an der Tafel, Partnerkind, Lehrkraft",
+     "Fertig, wenn alle Löcher durch und geschliffen sind und dein Platz sauber ist",
+     "Partnerkind prüft die Unterseite mit dem Finger",
+     "Sternenbrett mit dem Drillbohrer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Himmels-W: fünf Löcher mit dem 3-mm-Bohrer. Das Partnerkind sagt „Stopp“, sobald der Bohrer kippt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Großer Wagen: sechs Löcher mit 5 mm und eines mit 3 mm. Wer fertig ist, erklärt an einem Brett, warum ein Stern kleiner ist."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Leuchtet euer Sternbild?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt die Kinder ihr Brett gegen das Fenster halten und an drei Bretter die Unterseite zeigen.\nStellt die Prüffragen: „Sind alle Löcher durch? Ist die Unterseite heil? Und wenn nicht: Was lag darunter?“\nZeigt wieder die ausgefranste Probe vom Anfang: „Welchen Rat gibt ihr?“\nErzählt: „In der Steinzeit bohrten Menschen mit einem Stein als Schneide. Was ist heute gleich, was anders?“",
+    "kinder": "Halten die Bretter ans Fenster und prüfen.\nSagen: „Spann es fest und leg ein Abfallholz darunter, weil es die Unterseite stützt.“\nVergleichen: „Gleich ist: Man dreht eine Schneide ins Material. Anders ist: Unsere ist schärfer und hat eine Rille.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die eigenen Sternenbretter, Lochproben vom Anfang"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen ihr eigenes Ergebnis am selben Merkmal wie am Anfang. Der Blick in die Steinzeit zeigt, dass Werkzeuge weiterentwickelt wurden."
+   }
+  ],
+  "material": "Je Kind: 1 Brettchen Pappelsperrholz 10 x 10 cm, 4 mm (24 Stück und 6 Reserve), 1 Schutzbrille, Schleifpapier\nJe Paar (12): 1 Probeholz 12 x 8 cm mit Kreuzen A und B, 1 Abfallbrettchen 10 mm, 1 Stützleiste 10 mm, 1 Zwinge, 1 Drillbohrer mit 3-mm-Bohrer, 1 Lupe\nZusätzlich: 4 Drillbohrer mit 5-mm-Bohrer, Ersatzbohrer, 2 Vorstecher und Unterlagen, Kreppband, Scheren, Handfeger und Kehrblech\nLehrkraft: 2 Lochproben (eine mit, eine ohne Unterlage gebohrt), 1 fertiges Sternenbrett",
+  "notizen": "Plan B\n– Zeit knapp: Blatt nur Aufgaben 1 und 2; Sternbild auf die ersten drei Löcher und den Rest in der nächsten Stunde.\n– Ausreißen in der Probe kaum sichtbar: mit der Lupe und dem Fingernagel vergleichen, vorbereitete Lochproben danebenlegen. Die Unterlage schützt auch den Tisch.\nErwartetes Ergebnis\n– Unter A stehen Fasern ab oder die unterste Schicht ist aufgeplatzt, unter B ist der Rand glatter.\nSicherheit\n– Vorstechen nur am Vorstechplatz. Schutzbrille beim Bohren, lange Haare zusammen, Werkstück nie in der Hand halten.\n– Bohrer mit der Spitze nach unten tragen, abgelegt liegt er mitten auf dem Tisch. Bohrer am Ende zählen.",
+  "sachanalyse": "Bohren als Trennen\n– Beim Bohren wird vom Werkstück etwas abgetrennt, es entstehen Späne; das gehört zum Trennen [[dg202038]]\n– Die Schneide an der Bohrerspitze trennt die Späne heraus, eine Rille befördert sie aus dem Loch [[prsu13 122]]\n– Ein Drillbohrer dreht sich durch eine schraubenförmige Triebstange schnell [[dwdrill]]\nSo gelingt das Loch\n– Durchbohrungen reißen unten weniger aus, wenn auf einer Unterlage gebohrt wird [[lihhwz]]\n– Das Werkstück wird eingespannt oder mit einer Zwinge am Tisch fixiert [[lihhwz]]\n– Auf den Vorstecher wird nie mit dem Hammer geschlagen [[lihhwz]]\n– Der Vorstecher verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]\nWerkzeug früher und heute\n– Schon in der Steinzeit gab es Handbohrer mit abgeschlagenem Stein; heutige Schneiden sind schärfer und haltbarer [[prsu13 122]]\n– Die Tischbohrmaschine ist in der Handreichung ein Arbeitsmittel für Lehrende [[swk 28]]",
+  "lernvoraussetzungen": "Die Kinder haben Zwinge und Schleifpapier schon benutzt und kennen die Werkraumregeln. Sie können nach einer Vorlage arbeiten und sich die Arbeit zu zweit teilen. Den Drillbohrer kennen viele noch nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Schraubzwinge öffnen, ansetzen und fest drehen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Werkraumregeln einhalten und Werkzeug zurücklegen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zwei Ergebnisse vergleichen und den Unterschied beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn man fest genug drückt, geht es schneller und sauberer."
+    },
+    {
+     "t": "Die Unterlage ist nur dazu da, den Tisch zu schonen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorlage Himmels-W mit fünf Löchern und fertiges Aufbaumuster für Kinder mit feinmotorischem Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Großer Wagen mit zwei Bohrerstärken für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Schneide, Späne, Unterlage am Werkzeug zeigen und sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Probehölzer vorstechen und Lochproben vorbohren",
+     "art": "material"
+    },
+    {
+     "t": "Vorstechplatz als feste Station mit Aufsicht",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "reserve": {
+   "phase": "Didaktische Reserve: Späne und Schneide unter der Lupe",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Legt je Tisch eine Lupe, einen Drillbohrer mit eingesetztem Bohrer (liegt, wird nicht gedreht) und die Späne aus der Probe auf Papier.\nSagt: „Sucht die Schneide. Wo sind die Späne hergekommen, und wie kommen sie nach oben?“",
+   "kinder": "Zeigen an der Spitze die Schneidkante und an der Seite die Rille.\nSagen: „Die Schneide kratzt das Holz ab, die Rille schiebt es hoch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tisch Lupe, Drillbohrer, Späne auf Papier"
+    }
+   ],
+   "kommentar": "Die Reserve vertieft, was beim Bohren mit dem Holz geschieht. Sie lohnt sich, wenn die Fertigung früh fertig ist. Ohne sie ist das Stundenziel auch erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Probelauf mit genau diesem Sperrholz und Drillbohrer: ein Loch über einer 4 cm breiten Lücke, eines auf Abfallholz, beide mit gleichem, mäßigem Druck. Unten muss der Unterschied mit dem Finger fühlbar sein, sonst einen 5-mm-Bohrer für die Probe nehmen",
+    "tage": 7
+   },
+   {
+    "t": "24 Brettchen 10 x 10 cm (und 6 Reserve), 12 Probehölzer 12 x 8 cm, 12 Abfallbrettchen und 12 Stützleisten (beide 10 mm dick) zuschneiden",
+    "tage": 3
+   },
+   {
+    "t": "Auf den Probehölzern die Kreuze A (3 cm vom linken Rand) und B (3 cm vom rechten Rand) auf halber Höhe anzeichnen und vorstechen",
+    "tage": 1
+   },
+   {
+    "t": "2 Lochproben (mit und ohne Unterlage) und 1 Sternenbrett herstellen",
+    "tage": 1
+   },
+   {
+    "t": "Blatt für alle, Vorlage Himmels-W (4 Stück je Blatt) und Vorlage Großer Wagen nach Bedarf drucken (Vorlagen in 100 %, Quadrat 9 x 9 cm prüfen)",
+    "tage": 1
+   },
+   {
+    "t": "Vorstechplatz mit Unterlagen aufbauen, Bohrer und Zwingen auf festen Sitz prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Gleiches Holz, gleicher Bohrer. Was war anders?\n\nA   ohne Holz darunter        Unterseite: __________\nB   mit Abfallholz            Unterseite: __________\n\nRegel:  1. Festspannen.\n        2. Abfallholz darunter.\n        3. Senkrecht, leicht drücken."
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Bohren durch dünnes Sperrholz steht für alle Arbeiten, bei denen ein Werkzeug ein Material durchstößt. Die Kinder lernen daran, ein Werkstück so zu lagern, dass nicht nur die sichtbare Seite gelingt. Die Frage „Was liegt darunter?“ begegnet ihnen beim Sägen, Lochen und Nageln wieder.",
+   "gegenwart": "Gebohrte Löcher kennen die Kinder von Regalen, Spielzeug und Vogelhäusern. Viele haben gesehen, wie Erwachsene mit dem Akkuschrauber bohren, aber wenige durften selbst ein Loch machen. Das Sternenbrett nehmen sie mit nach Hause.",
+   "zukunft": "Das Festspannen und Unterlegen ist Voraussetzung für das Bohren an der Tischbohrmaschine, die vorerst die Lehrkraft bedient. Auch das Laubsägen von Innenformen beginnt mit einem sauber gebohrten Loch. Wer senkrecht bohren kann, kann später passgenau fügen.",
+   "struktur": "Die Schneide trennt, die Rille fördert die Späne nach oben. Am Ende des Lochs drückt der Bohrer die unterste Holzschicht nach außen. Liegt Holz darunter, stützt es diese Schicht; ohne Unterlage kann sie abreißen. Die Zwinge verhindert, dass sich das Werkstück mitdreht oder hüpft.",
+   "zugang": "Zwei Löcher, die oben gleich und unten verschieden aussehen, werfen die Frage auf. Die Kinder beantworten sie mit den eigenen Händen an zwei Löchern auf demselben Holz. Das Sternbild gibt dem Bohren danach ein Ziel, das man vor dem Fenster leuchten sieht.",
+   "reduktion": "Ausgewählt sind Einspannen, Unterlegen, Senkrechtbohren und das Trennen von Spänen. Bohrerarten, Schnittwinkel und die Tischbohrmaschine bleiben weg. Dass das Ausreißen weniger wird, aber nicht immer ganz verschwindet, sagt die Lehrkraft offen; die Unterlage verringert es. Die Sternbilder sind vereinfacht gezeichnet.",
+   "methodik": "Erst kommt der Vergleich, dann die Regel, danach das Werkstück. Ein bloßes Vormachen mit Regelansage ließe die Unterlage wie eine Vorschrift wirken; so hat jedes Paar den Grund selbst gesehen. Das Vorstechen läuft an einem eigenen Platz, weil der Vorstecher Aufsicht braucht. Jedes Kind bekommt ein eigenes Brett, das Werkzeug teilt sich das Paar.",
+   "diff": "Alle spannen ein, unterlegen und bohren senkrecht. Basis bohrt fünf gleich große Löcher nach der Vorlage Himmels-W. Erweitert bohrt sieben Löcher in zwei Größen nach der Vorlage Großer Wagen. Entschieden wird nach der Probe: Wer dort ruhig und senkrecht gebohrt hat, bekommt den Wagen.",
+   "schwierig": "Der Bohrer wandert beim Ansetzen: noch einmal tiefer vorstechen. Die Hülse wird zu fest gedrückt und der Bohrer kippt: Hände kurz zeigen lassen, leichter drücken, Partnerkind sagt Stopp. Nach dem Versetzen liegt kein Holz unter dem nächsten Kreuz: vor jedem Loch von der Seite unter das Brett schauen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Vergleich der beiden Probelöcher mit eigenen Worten erklären, warum ein Abfallholz unter dem Werkstück das Ausreißen verringert.",
+   "Die Schülerinnen und Schüler können an der Probe und am eigenen Sternenbrett zuverlässig das Werkstück mit Zwinge und Abfallholz zum Bohren einrichten.",
+   "Die Schülerinnen und Schüler können mit dem Drillbohrer senkrecht und sicher die angezeichneten Löcher des eigenen Sternbilds bohren.",
+   "Die Schülerinnen und Schüler können am fertigen Brett ehrlich die Unterseiten der Löcher prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Ein Loch bohren: Werkzeug und Plan",
+   "von": "ab:werken/bohren-nageln-leimen#k4",
+   "s": {
+    "titel": "Ein Loch bohren",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Auftrag:** Ein Brettchen bekommt ein Loch zum Aufhängen. Den Vorstecher benutzt du nur unter Aufsicht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzYgNDkiIHdpZHRoPSIxNzYwIiBoZWlnaHQ9IjQ5MCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgc2Fucy1zZXJpZiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIwLjAiIHk9IjAiIHdpZHRoPSIzMyIgaGVpZ2h0PSI0MCIgcng9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4wLDApIj48cGF0aCBkPSJNNiA0IEgzMCBWMzcgSDExIFYzMyBIMjYgVjggSDYgWiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjYiIHk9IjE5IiB3aWR0aD0iMTciIGhlaWdodD0iNSIgcng9IjAiIGZpbGw9IiNlM2M5YTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSI2IiB5PSIyNCIgd2lkdGg9IjE3IiBoZWlnaHQ9IjUiIHJ4PSIwIiBmaWxsPSIjYzlhNTc0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iMTIiIHk9IjgiIHdpZHRoPSIzIiBoZWlnaHQ9IjkiIHJ4PSIwIiBmaWxsPSIjODg4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iOSIgeT0iMTciIHdpZHRoPSI5IiBoZWlnaHQ9IjIiIHJ4PSIwIiBmaWxsPSIjNzc3IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iMTIiIHk9IjI5IiB3aWR0aD0iMyIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iIzc3NyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjwvZz48dGV4dCB4PSIxNi41IiB5PSI0NyIgZm9udC1zaXplPSI0LjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkE8L3RleHQ+PHJlY3QgeD0iMzUuNzUiIHk9IjAiIHdpZHRoPSIzMyIgaGVpZ2h0PSI0MCIgcng9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzUuNzUsMCkiPjxyZWN0IHg9IjEyIiB5PSIzIiB3aWR0aD0iOSIgaGVpZ2h0PSIxNSIgcng9IjQiIGZpbGw9IiNjOWE1NzQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cmVjdCB4PSIxMy41IiB5PSIxOCIgd2lkdGg9IjYiIGhlaWdodD0iMyIgcng9IjAiIGZpbGw9IiM5OTkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cGF0aCBkPSJNMTUgMjEgSDE4IFYzMSBMMTYuNSAzNyBMMTUgMzEgWiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjwvZz48dGV4dCB4PSI1Mi4yNSIgeT0iNDciIGZvbnQtc2l6ZT0iNC45IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5CPC90ZXh0PjxyZWN0IHg9IjcxLjUiIHk9IjAiIHdpZHRoPSIzMyIgaGVpZ2h0PSI0MCIgcng9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzEuNSwwKSI+PHJlY3QgeD0iNSIgeT0iMyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjM0IiByeD0iMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI1IiB5MT0iNiIgeDI9IjkiIHkyPSI2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxsaW5lIHgxPSI1IiB5MT0iOSIgeDI9IjcuNSIgeTI9IjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGxpbmUgeDE9IjUiIHkxPSIxMiIgeDI9IjcuNSIgeTI9IjEyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxsaW5lIHgxPSI1IiB5MT0iMTUiIHgyPSI3LjUiIHkyPSIxNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48bGluZSB4MT0iNSIgeTE9IjE4IiB4Mj0iNy41IiB5Mj0iMTgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGxpbmUgeDE9IjUiIHkxPSIyMSIgeDI9IjkiIHkyPSIyMSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48bGluZSB4MT0iNSIgeTE9IjI0IiB4Mj0iNy41IiB5Mj0iMjQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGxpbmUgeDE9IjUiIHkxPSIyNyIgeDI9IjcuNSIgeTI9IjI3IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxsaW5lIHgxPSI1IiB5MT0iMzAiIHgyPSI3LjUiIHkyPSIzMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48bGluZSB4MT0iNSIgeTE9IjMzIiB4Mj0iNy41IiB5Mj0iMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGxpbmUgeDE9IjUiIHkxPSIzNiIgeDI9IjkiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48cGF0aCBkPSJNMjAgNSBIMjYgVjI4IEwyMyAzNyBMMjAgMjggWiIgZmlsbD0iI2U4ZDI3YSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxwYXRoIGQ9Ik0yMS42IDMyLjggTDIzIDM3IEwyNC40IDMyLjggWiIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSIyMCIgeTE9IjkiIHgyPSIyNiIgeTI9IjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48L2c+PHRleHQgeD0iODguMCIgeT0iNDciIGZvbnQtc2l6ZT0iNC45IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5DPC90ZXh0PjxyZWN0IHg9IjEwNy4yNSIgeT0iMCIgd2lkdGg9IjMzIiBoZWlnaHQ9IjQwIiByeD0iMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDcuMjUsMCkiPjxjaXJjbGUgY3g9IjE2LjUiIGN5PSI1IiByPSIzLjUiIGZpbGw9IiNjOWE1NzQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTYuNSIgeTE9IjguNSIgeDI9IjE2LjUiIHkyPSIzMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxsaW5lIHgxPSIxNCIgeTE9IjEyLjAiIHgyPSIxOSIgeTI9IjEzLjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTQiIHkxPSIxNC42IiB4Mj0iMTkiIHkyPSIxNi4yIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE0IiB5MT0iMTcuMiIgeDI9IjE5IiB5Mj0iMTguOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxNCIgeTE9IjE5LjgiIHgyPSIxOSIgeTI9IjIxLjQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTQiIHkxPSIyMi40IiB4Mj0iMTkiIHkyPSIyNC4wIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE0IiB5MT0iMjUuMCIgeDI9IjE5IiB5Mj0iMjYuNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxyZWN0IHg9IjExLjUiIHk9IjE5IiB3aWR0aD0iMTAiIGhlaWdodD0iNCIgcng9IjEuNSIgZmlsbD0iI2M5YTU3NCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxyZWN0IHg9IjE0LjUiIHk9IjI5IiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSIxNi41IiB5MT0iMzMiIHgyPSIxNi41IiB5Mj0iMzgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48L2c+PHRleHQgeD0iMTIzLjc1IiB5PSI0NyIgZm9udC1zaXplPSI0LjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkQ8L3RleHQ+PHJlY3QgeD0iMTQzLjAiIHk9IjAiIHdpZHRoPSIzMyIgaGVpZ2h0PSI0MCIgcng9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQzLjAsMCkiPjxyZWN0IHg9IjUiIHk9IjE0IiB3aWR0aD0iMjMiIGhlaWdodD0iMTEiIHJ4PSIyIiBmaWxsPSIjYzlhNTc0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHJlY3QgeD0iNCIgeT0iMjUiIHdpZHRoPSIyNSIgaGVpZ2h0PSI1IiByeD0iMCIgZmlsbD0iIzk5OSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxjaXJjbGUgY3g9IjYuMCIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSI4LjMiIGN5PSIyNy41IiByPSIwLjQiIGZpbGw9IiMzMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwIi8+PGNpcmNsZSBjeD0iMTAuNiIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSIxMi44OTk5OTk5OTk5OTk5OTkiIGN5PSIyNy41IiByPSIwLjQiIGZpbGw9IiMzMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwIi8+PGNpcmNsZSBjeD0iMTUuMiIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSIxNy41IiBjeT0iMjcuNSIgcj0iMC40IiBmaWxsPSIjMzMzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMCIvPjxjaXJjbGUgY3g9IjE5Ljc5OTk5OTk5OTk5OTk5NyIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSIyMi4wOTk5OTk5OTk5OTk5OTgiIGN5PSIyNy41IiByPSIwLjQiIGZpbGw9IiMzMzMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwIi8+PGNpcmNsZSBjeD0iMjQuNCIgY3k9IjI3LjUiIHI9IjAuNCIgZmlsbD0iIzMzMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSIyNi43IiBjeT0iMjcuNSIgcj0iMC40IiBmaWxsPSIjMzMzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMCIvPjwvZz48dGV4dCB4PSIxNTkuNSIgeT0iNDciIGZvbnQtc2l6ZT0iNC45IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5FPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2784,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 168,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Welches Werkzeug passt? Schreibe den Buchstaben in die Spalte „Werkzeug“.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Arbeitsschritt",
+       "Werkzeug",
+       "Reihenfolge"
+      ],
+      [
+       "Das Loch bohren",
+       "[D]",
+       "[4]"
+      ],
+      [
+       "Die Kanten am Loch glätten",
+       "[E]",
+       "[5]"
+      ],
+      [
+       "Die Stelle für das Loch anzeichnen",
+       "[C]",
+       "[1]"
+      ],
+      [
+       "Brettchen mit Abfallholz darunter festspannen",
+       "[A]",
+       "[3]"
+      ],
+      [
+       "Ein kleines Loch als Führung einstechen",
+       "[B]",
+       "[2]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 26, 32",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Plane die Arbeit: Nummeriere in der Spalte „Reihenfolge“ von 1 bis 5.",
+     "loesung": "2 und 3 darf man auch tauschen.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Tom bohrt ohne Abfallholz und hält das Brettchen mit der Hand. Nenne zwei Dinge, die schiefgehen können. Was rätst du ihm? Begründe.",
+     "loesung": "Die Unterseite reißt aus, der Tisch bekommt ein Loch, das Brettchen dreht sich mit, die Hand kann verletzt werden. Rat: Abfallholz unterlegen, das stützt die Unterseite, und alles festspannen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Stechvorlage Himmels-W (4 Stück je Blatt)",
+   "s": {
+    "titel": "Sternbild Kassiopeia",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneide dein Quadrat an der gestrichelten Linie aus. Lege es mittig auf dein Brettchen. Klebe es an zwei Ecken fest. Stich genau in jedes Kreuz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 182 182' width='1820' height='1820'><defs><g id='q'><rect width='90' height='90' fill='none' stroke='black' stroke-width='.6' stroke-dasharray='3 2'/><path d='M13 32a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M11 32h8M15 28v8' stroke='black' stroke-width='.4' fill='none'/><path d='M28 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M26 58h8M30 54v8' stroke='black' stroke-width='.4' fill='none'/><path d='M43 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M41 40h8M45 36v8' stroke='black' stroke-width='.4' fill='none'/><path d='M59 61a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M57 61h8M61 57v8' stroke='black' stroke-width='.4' fill='none'/><path d='M73 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M71 28h8M75 24v8' stroke='black' stroke-width='.4' fill='none'/><text x='45' y='85' font-size='5' text-anchor='middle' font-family='sans-serif'>Himmels-W (Kassiopeia)</text></g></defs><use href='%23q' x='0' y='0'/><use href='%23q' x='90' y='0'/><use href='%23q' x='0' y='90'/><use href='%23q' x='90' y='90'/></svg>",
+     "ratio": 1,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Stechvorlage Großer Wagen (4 Stück je Blatt)",
+   "s": {
+    "titel": "Sternbild Großer Wagen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Große Kreise bohrst du mit dem 5-mm-Bohrer. Der kleine Kreis ist der schwächste Stern: Nimm den 3-mm-Bohrer. Schneide aus, klebe fest, stich ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 182 182' width='1820' height='1820'><defs><g id='q'><rect width='90' height='90' fill='none' stroke='black' stroke-width='.6' stroke-dasharray='3 2'/><path d='M8.5 48a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M6.5 48h9.0M11 43.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M22.5 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M20.5 34h9.0M25 29.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M37.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M35.5 36h9.0M40 31.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M52.5 43a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0M50.5 43h7.0M54 39.5v7.0' stroke='black' stroke-width='.4' fill='none'/><path d='M54.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M52.5 60h9.0M57 55.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M74.5 62a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M72.5 62h9.0M77 57.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M77.5 37a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M75.5 37h9.0M80 32.5v9.0' stroke='black' stroke-width='.4' fill='none'/><text x='45' y='85' font-size='5' text-anchor='middle' font-family='sans-serif'>Großer Wagen</text></g></defs><use href='%23q' x='0' y='0'/><use href='%23q' x='90' y='0'/><use href='%23q' x='0' y='90'/><use href='%23q' x='90' y='90'/></svg>",
+     "ratio": 1,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  }
+ ]
+}

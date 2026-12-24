@@ -1,0 +1,507 @@
+{
+ "thema": "werken/konstruktionen",
+ "quellenThemen": [
+  "werken/papier-sorten"
+ ],
+ "titel": "Ein Blatt Papier trägt Bauklötze? Falte es zur Brücke!",
+ "kurz": "Die Kinder tüfteln mit einem Blatt, falten Ränder und Ziehharmonika und zählen, wie viele Klötze jede Papierbrücke trägt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Erfahren, dass Papier durch Falten und Ränder mehr trägt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "einfache Experimente zum Feststellen der Materialeigenschaften von ausgewählten Papierwerkstoffen unter Anleitung durchführen,"
+   }
+  },
+  "kinderziel": "Heute baue ich aus einem Blatt eine starke Brücke.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Spielzeugauto und am Blatt",
+     "mass": "durch Zeigen oder mit eigenen Worten",
+     "inhalt": "das Durchsacken der glatten Brücke",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „schwach“ oder „fällt“",
+     "erw": "mit einer Vermutung, was helfen könnte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Blättern",
+     "mass": "mit fest gestrichenen Falten",
+     "inhalt": "eine Brücke mit Rändern und eine Ziehharmonika",
+     "op": "falten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "an den gestrichelten Linien des Faltblattes",
+     "erw": "mit schmalen und breiten Falten"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "(mit dem Falzbein) falten und falzen,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit gleichen Klötzen und Steckwürfel-Türmen",
+     "mass": "zählend",
+     "inhalt": "die Tragkraft der drei Brücken",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den höchsten Turm",
+     "erw": "mit den Wörtern „mehr“ und „weniger“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende mit den gebauten Brücken",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass die Form das Blatt stark macht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf Falten und Ränder",
+     "erw": "mit dem Satz „Die Form hilft, weil …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Auto will hinüber",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt schweigend zwei Bücher mit Abstand nebeneinander und ein glattes Blatt darüber.\nSetzt ohne Worte ein kleines Spielzeugauto darauf: Das Blatt sackt durch.\nFragt: „Was ist passiert? Was könnten wir tun?“\nSagt: „Ihr dürft nur dieses Blatt nehmen. Kein Kleber, kein zweites Blatt.“\nZeigt fünf Bauklötze: „Schafft eure Brücke am Ende auch die?“",
+    "kinder": "Schauen zu und staunen: „Die Brücke geht kaputt!“\nRufen ohne Bewertung Ideen:\n„Dickeres Papier.“ „Falten.“ „Zusammenrollen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 gleiche Bücher, 1 Blatt, 1 Spielzeugauto"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     }
+    ],
+    "kommentar": "Das Durchsacken ist ein sichtbares Problem. Die Regel „nur dieses Blatt“ lenkt alle Ideen auf die Form."
+   },
+   {
+    "phase": "Tüfteln zu zweit",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar 2 Bücher, den Abstandsstreifen und 2 Blätter.\nSagt: „Probiert, wie euer Blatt das Auto trägt. Ihr dürft knicken, rollen, biegen.“\nGeht herum und fragt: „Was hast du verändert? Was passiert?“",
+    "kinder": "Stellen die Bücher an den Streifen und probieren.\nFalten, rollen oder biegen und setzen das Auto darauf.\nZeigen sich, was hält und was nicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Bücher, 1 Abstandsstreifen 15 cm, 2 Blätter A4, 1 Spielzeugauto oder Klotz"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst selbst probieren: Die Kinder merken, dass sich das Blatt durch Formen verändert, bevor jemand es vorgibt.",
+    "auftrag": [
+     "9 Minuten",
+     "Baut mit einem Blatt eine Brücke, die das Auto trägt.",
+     "Zu zweit",
+     "Das Partnerkind, die Lehrkraft",
+     "Fertig, wenn euer Auto nicht mehr durchfällt",
+     "Zeigt die Brücke dem Nachbarpaar",
+     "Tüftelbrücke"
+    ]
+   },
+   {
+    "phase": "Zwei Tricks: Rand und Ziehharmonika",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt langsam den Rand: Beide Längsseiten eine Fingerbreite hochknicken.\nZeigt die Ziehharmonika: Kante auf Kante, mit dem Finger fest streichen, umdrehen, wieder falten.\nLässt jedes Kind mitmachen, ein Falt nach dem anderen.\nHilft Kindern mit Faltblatt: „Knicke auf der gestrichelten Linie.“",
+    "kinder": "Falten mit: erst die Ränder, dann die Ziehharmonika.\nStreichen jede Falte mit dem Finger oder dem Fingernagel fest.\nVergleichen mit dem Partnerkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Faltblatt (Hilfe)"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Blätter A4, 1 Muster Ziehharmonika"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Brückenbilder"
+     }
+    ],
+    "kommentar": "Beide Tricks brauchen saubere Falten. Gemeinsames, langsames Falten macht sie für alle möglich.",
+    "auftrag": [
+     "10 Minuten",
+     "Faltet eine Brücke mit Rand und eine Ziehharmonika.",
+     "Zu zweit, jedes Kind eine",
+     "Muster auf dem Tisch, Faltblatt, Lehrkraft",
+     "Fertig, wenn zwei Brücken gefaltet sind",
+     "Kinder prüfen: Sind die Falten fest?",
+     "Zwei Brücken"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Falten am Faltblatt entlang der gestrichelten Linien, mit dem Finger streichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Falten auf leerem Blatt: nach dem Rand eine Ziehharmonika mit schmalen und eine mit breiten Falten."
+     }
+    ]
+   },
+   {
+    "phase": "Wie viele Klötze trägt sie?",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt jeder Vierergruppe 20 gleiche Bauklötze, eine flache Schachtel und Steckwürfel hin.\nZeigt: Schachtel vorsichtig mitten auf die Brücke, einen Klotz nach dem anderen hineinlegen und laut zählen.\nSagt: „Fällt die Brücke oder berührt sie den Tisch, hört ihr auf. Für jeden Klotz steckt ihr einen Würfel auf euren Turm.“\nGeht herum und lässt die Zahlen vorhersagen: „Mehr oder weniger als die glatte?“",
+    "kinder": "Testen zuerst das glatte Blatt, dann den Rand, dann die Ziehharmonika.\nZählen laut: „Eins, zwei, drei …“\nStecken Würfel zu Türmen und stellen sie neben die Brücken.\nVergleichen die Türme: „Der hier ist höher.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 glattes Blatt, 20 gleiche Bauklötze, 1 flache Schachtel, 60 Steckwürfel, 2 Bücher, Abstandsstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Brückenbilder"
+     }
+    ],
+    "kommentar": "Gleiche Klötze und gleicher Abstand machen den Vergleich fair. Die Türme zeigen das Ergebnis ohne Schreiben.",
+    "auftrag": [
+     "11 Minuten",
+     "Legt Klötze auf drei Brücken und zählt. Baut Türme.",
+     "Zwei Paare, die sich abwechseln",
+     "Zähl mit, Lehrkraft",
+     "Fertig, wenn drei Türme stehen",
+     "Türme vergleichen",
+     "Zählversuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die Klötze auf und stecken Würfel dazu, zählen mit dem Partnerkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Testen zusätzlich die schmalen und breiten Falten und sagen, welche mehr tragen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wo steckt der Trick noch?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die höchsten Türme in die Mitte und fragt: „Welche Brücke trug die meisten Klötze? Wie sah sie aus?“\nFragt: „War das Papier dicker?“\nGibt ein aufgeschnittenes Stück Wellpappe und einen Grashalm herum: „Was seht ihr darin?“\nDaumenprobe: „Ich weiß, wie ein Blatt mehr tragen kann.“",
+    "kinder": "Antworten: „Die Ziehharmonika.“ „Das Papier war gleich.“\nFahren mit dem Finger über die Wellen und über die Rippen im Grashalm.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Türme, Wellpappe, Grashalm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder begreifen, dass nicht mehr Material, sondern die Form trägt. Wellpappe und Gras zeigen denselben Trick."
+   }
+  ],
+  "material": "Je Paar (12): 2 gleiche Bücher, 1 Abstandsstreifen aus Pappe (15 cm), 1 Spielzeugauto (oder kleiner Klotz), 8 Blätter A4 (80 g)\nJe Vierergruppe (6): 20 gleiche Bauklötze, 1 flache Schachtel, 60 Steckwürfel\nLehrkraft: 2 Bücher, 1 Spielzeugauto, 1 aufgeschnittenes Stück Wellpappe, 1 Grashalm, Muster Ziehharmonika",
+  "notizen": "Plan B\n– Zeit knapp: nur glatt und Ziehharmonika testen.\n– Wenig Bauklötze: jede Gruppe teilt sich 10 Klötze, gezählt wird bis 10.\nErwartete Ergebnisse\n– Glatt: trägt kaum etwas. Rand: einige Klötze mehr. Ziehharmonika: meist die meisten. Ein anderes Ergebnis ist möglich, wenn Falten locker oder die Bücher zu nah stehen; dann gemeinsam neu prüfen.\nSicherheit und Organisation\n– Schachtel nie über Kopfhöhe, Klötze bleiben auf dem Tisch. Blätter vorher auf die Tische verteilen. Falten mit dem Finger streichen.",
+  "sachanalyse": "Stabil sein\n– Ein Gegenstand ist stabil, wenn er trotz Kräften in Ruhe bleibt oder danach wieder dorthin zurückkehrt [[moelkg 36]]\n– Auf ihn wirken sein Gewicht und weitere Lasten, etwa auf einer Brücke [[moelkg 36]]\n– Eine dickere Fahrbahn ist belastbarer, wird aber auch schwerer und bei Brücken unwirtschaftlich [[prsu13 128]]\nStärke durch die Form\n– Kinder können ein A4-Blatt so bearbeiten, dass es 25 cm überbrückt und möglichst viele Bauklötze trägt [[prsu13 128]]\n– Zickzackbrücken erweisen sich dabei als am stabilsten [[prsu13 129]]\n– Höhere hochgebogene Ränder machen eine Papierbrücke stabiler [[prsu13 129]]\n– Profile findet man etwa bei Grashalm, Knochen, Wellblech, Wellpappe und Fahrradrahmen [[prsu13 129]]\nWellpappe\n– Wellpappe ist wellenförmig gepresste Pappe, die meist auf einer Seite mit glattem Papier beklebt ist [[dwwellpa]]\nBrücken\n– Bei einer Balkenbrücke liegt ein Träger an beiden Enden auf und biegt sich unter Last leicht durch [[dmbrueck]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Partnerkind arbeiten, Papier knicken und bis 20 zählen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Blatt Kante auf Kante knicken",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "bis 20 zählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich mit dem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur dickeres Material ist stärker."
+    },
+    {
+     "t": "Ein Blatt Papier kann gar nichts tragen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Faltblatt mit Linien und Muster für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Schmale und breite Falten vergleichen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter glatt, Rand, Falte, stark an Brücken zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gleiche Blätter und Klötze bereitlegen",
+     "art": "material"
+    },
+    {
+     "t": "Abstandsstreifen zuschneiden und Bücher paarweise sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "reserve": {
+   "phase": "Didaktische Reserve: Rolle als Stütze",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Zeigt ein Blatt, zur Röhre gerollt und mit einem Gummiband gehalten: „Kann die Röhre stehen und ein Buch tragen?“\nFragt: „Was ist hier die Form?“",
+   "kinder": "Rollen ein Blatt, stellen es auf und legen vorsichtig ein dünnes Buch darauf.\nSagen: „Rund hält auch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Blatt, 1 Gummiband, 1 dünnes Buch"
+    }
+   ],
+   "kommentar": "Die Idee, dass die Form trägt, wird an der Röhre geprüft. Sie lohnt sich, wenn alle Türme früh stehen."
+  },
+  "vorher": [
+   {
+    "t": "Probelauf mit genau diesem Papier, Abstand 15 cm und den Bauklötzen: Die glatte Brücke muss deutlich weniger tragen als die Ziehharmonika. Trägt die Ziehharmonika mehr als 20 Klötze, kleinere Klötze wählen oder den Abstand auf 18 cm vergrößern",
+    "tage": 7
+   },
+   {
+    "t": "Faltblätter für die Basisgruppe drucken (in 100 %), Muster falten, 12 Abstandsstreifen schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Wellpappe aufschneiden, Grashalm holen, Bücher, Autos und Klötze je Tisch bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nur ein Blatt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'><path d='M16 6h24l10 10v42H16zM40 6v10h10'/></svg>"
+     },
+     {
+      "v": "Kein Kleber",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Brückenbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Glatt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M4 58V40h20v18M76 58V40h20v18'/><path d='M10 40Q50 62 90 40'/></svg>"
+     },
+     {
+      "v": "Rand",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M4 58V40h20v18M76 58V40h20v18'/><path d='M10 40h80M10 28h80M10 40V28M90 40V28'/></svg>"
+     },
+     {
+      "v": "Ziehharmonika",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M4 58V40h20v18M76 58V40h20v18'/><path d='M10 40l8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was trägt mehr?\n\n(Brückenbilder aufhängen)\nGlatt          Turm __\nRand          Turm __\nZiehharmonika          Turm __\n\nDie Form macht das Blatt stark."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Papierbrücke steht für alle Dinge, die durch ihre Form stabil werden: Wellpappe, Wellblech, Grashalm und Fahrradrahmen. Die Kinder erfahren, dass man Stabilität nicht nur mit mehr oder dickerem Material bekommt.",
+   "gegenwart": "Kinder kennen Kartons mit Wellen, Fächer aus gefaltetem Papier und die Erfahrung, dass ein einzelnes Blatt schlaff hängt. Beim Bauen mit Bauklötzen erleben sie täglich, was fällt und was hält.",
+   "zukunft": "Falten mit fester Kante braucht man bei allen Papierarbeiten. Die Frage, wie eine Form die Last trägt, führt später zu Profilen und Brücken und zur Wahl des Werkstoffs.",
+   "struktur": "Dasselbe Blatt trägt verschieden viel, je nach Form. Flach biegt es sich leicht; mit hochgebogenen Rändern oder vielen Falten steht Papier hochkant und biegt sich weniger. Die Last auf der Brücke und die Form des Blattes hängen zusammen.",
+   "zugang": "Das Auto, das durch die Brücke fällt, ist ein Problem zum Anfassen. Die Kinder tüfteln zuerst selbst und zählen dann mit Türmen aus Würfeln, ohne zu lesen oder zu schreiben.",
+   "reduktion": "Ausgewählt sind zwei Formen, der Rand und die Ziehharmonika. Zugkraft, Druck und das Wort Profil bleiben weg. Statt Gewichten zählen die Kinder gleiche Klötze bis höchstens 20, das genügt für den Vergleich und passt zum Zahlenraum.",
+   "methodik": "Freies Tüfteln kommt vor dem Zeigen, damit die Kinder ein eigenes Problem haben, für das der Trick eine Antwort ist. Die Ziehharmonika wird gemeinsam Schritt für Schritt gefaltet, weil Falten auf Ansage in Klasse 1 nicht sicher gelingt. Getestet wird in der Gruppe, weil vier Kinder Halten, Legen, Zählen und Stecken teilen können.",
+   "diff": "Alle tüfteln, falten und zählen. Basis faltet am Faltblatt entlang der Linien. Erweitert faltet auf leerem Blatt schmale und breite Falten und vergleicht beide. Entschieden wird beim ersten Falten: Wer Kante auf Kante sicher legt, bekommt das leere Blatt.",
+   "schwierig": "Die Falten werden locker und das Blatt federt auf: mit dem Fingernagel nachstreichen lassen. Ein Kind legt die Klötze schief und die Schachtel kippt: in die Mitte setzen lassen. Kinder meinen, die Brücke sei nur stärker, weil das Blatt dicker ist: gleiche Blätter vergleichen und nachfühlen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Spielzeugauto und am Blatt durch Zeigen oder mit eigenen Worten das Durchsacken der glatten Brücke beschreiben.",
+   "Die Schülerinnen und Schüler können an zwei Blättern mit fest gestrichenen Falten eine Brücke mit Rändern und eine Ziehharmonika falten.",
+   "Die Schülerinnen und Schüler können mit gleichen Klötzen und Steckwürfel-Türmen zählend die Tragkraft der drei Brücken vergleichen.",
+   "Die Schülerinnen und Schüler können am Ende mit den gebauten Brücken mit eigenen Worten erklären, dass die Form das Blatt stark macht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Faltblatt für die Ziehharmonika (Hilfe)",
+   "s": {
+    "titel": "Falte hier",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 230' width='1800' height='2300' stroke='black' stroke-width='.6' stroke-dasharray='4 3'><path d='M15 2V228'/><path d='M45 2V228'/><path d='M75 2V228'/><path d='M105 2V228'/><path d='M135 2V228'/><path d='M165 2V228'/></svg>",
+     "ratio": 1.2778,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  }
+ ]
+}

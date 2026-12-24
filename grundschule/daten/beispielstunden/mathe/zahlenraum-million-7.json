@@ -1,0 +1,842 @@
+{
+ "thema": "mathe/zahlenraum-million",
+ "titel": "305 040 oder 35 004? Zahlendiktat mit lauter Nullen",
+ "kurz": "Ein Diktat liefert verschiedene Schreibweisen, die Kinder klären sie in der Stellenwerttafel, diktieren sich Zahlen und formulieren einen Lesetipp.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Große Zahlen mit der Stellenwerttafel lesen, schreiben und die Null für unbesetzte Stellen nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute lerne ich, große Zahlen mit vielen Nullen richtig zu schreiben und zu lesen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Stellenwerttafel",
+     "mass": "richtig",
+     "inhalt": "die leeren Stellen einer gehörten Zahl",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zahlen bis 10 000",
+     "erw": "mit Zahlen bis 999 999"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Partnerdiktat hinter dem Sichtschutz",
+     "mass": "stellengerecht",
+     "inhalt": "gehörte Zahlen",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Stellenwerttafel T H Z E",
+     "erw": "mit der Stellenwerttafel bis HT und Zahlen bis 999 999"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Ziffernkarten mit 4, 2 und Nullen",
+     "mass": "möglichst vollständig",
+     "inhalt": "alle möglichen Zahlen",
+     "op": "bilden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "vierstellige Zahlen aus 4, 2, 0, 0 mit Vorlesen",
+     "erw": "alle zehn sechsstelligen Zahlen aus 4, 2 und vier Nullen, nach der Größe geordnet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einem kurzen Lesetipp",
+     "mass": "verständlich für ein anderes Kind",
+     "inhalt": "die Regel zum Sprechen der Tausender",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Nach tausend kommen …“",
+     "erw": "mit einem eigenen Beispiel und dem Wort unbesetzt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zahlendiktat mit Überraschung",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Ich sage jetzt eine Zahl, jedes Kind schreibt sie verdeckt auf: dreihundertfünftausendvierzig.“ Wiederholt einmal.\nSchreibt die verschiedenen Ergebnisse nebeneinander an die Tafel, ohne Namen.\nFragt: „Welche Zahl habe ich gemeint? Wie können wir das entscheiden?“",
+    "kinder": "Schreiben verdeckt.\nZeigen die Zettel, sehen zum Beispiel 305 040, 35 040, 3 005 040 und 300 500 040.\nVermuten: „Da fehlt eine Null.“ „Das sind zu viele Stellen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Notizzettel"
+     }
+    ],
+    "kommentar": "Die Unterschiede an der Tafel entstehen aus den eigenen Zetteln. Ohne Namen ist es eine Sache des Problems und keine Bloßstellung."
+   },
+   {
+    "phase": "In der Stellenwerttafel klären",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeichnet die Stellenwerttafel HT ZT T H Z E an.\n„Welches Wort höre ich vor ‚tausend‘, welches danach?“\nLässt Paare die Zahl eintragen und fragt: „Welche Stelle sagt niemand? Was steht dort?“\nTeilt die Zahl mit einem Strich: 305 | 040 und vergleicht mit den Zetteln.",
+    "kinder": "Sagen: „Vor tausend ist dreihundertfünf, danach vierzig.“\nTragen ein: 3, 0, 5 bei den Tausendern und 0, 4, 0 bei H, Z, E.\nErklären: „Die Hunderter und die Einer spricht man nicht, da kommt eine 0 hin.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Zweiteilung an „tausend“ macht den Aufbau des Zahlworts sichtbar. So wird aus vielen Regeln eine einzige Einteilung.",
+    "auftrag": [
+     "9 Minuten",
+     "Trage die Zahl in die Tafel ein und finde die leeren Stellen.",
+     "Mit dem Nachbarkind",
+     "Das Wort „tausend“ als Trennstelle",
+     "Fertig, wenn alle sechs Stellen gefüllt sind.",
+     "Gemeinsam an der Tafel",
+     "Stellenwerttafel im Heft oder auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Partnerdiktat hinter dem Sichtschutz",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht eine Runde vor: Ein Kind liest die Karte, das andere schreibt hinter der Mappe.\n„Danach dreht ihr die Karte um und vergleicht. Bei einem Fehler schreibt beide die Zahl noch einmal in die Tafel.“\nTeilt Karten A und B aus, geht herum und hört beim Vorlesen mit.",
+    "kinder": "Ein Kind liest drei Zahlen vor, das andere schreibt, dann tauschen.\nPrüfen mit der Rückseite, in der das Zahlwort steht.\nTragen falsche Zahlen noch einmal in die Tafel ein und erklären, welche Stelle fehlte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Diktatkarten Kind A"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Diktatkarten Kind B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Diktatkarten Basis A"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Diktatkarten Basis B"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Mappe als Sichtschutz"
+     }
+    ],
+    "kommentar": "Lesen und Schreiben derselben Zahl wird verlangt. Die Kontrolle ist selbst möglich, sodass Fehler sofort sichtbar werden.",
+    "auftrag": [
+     "13 Minuten",
+     "Diktiert euch drei Zahlen abwechselnd und kontrolliert.",
+     "Zu zweit mit Sichtschutz",
+     "Stellenwerttafel, Zahlwort auf der Rückseite",
+     "Fertig, wenn beide drei Zahlen geschrieben und geprüft haben.",
+     "Karte umdrehen und vergleichen",
+     "Diktatkarten und Blatt „Zahlendiktat“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karten „Basis“ und Blatt mit T H Z E. Zahlen bis 10 000."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karten A und B, Blatt mit HT bis E. Wer fertig ist, nimmt die Forscherkarte."
+     }
+    ]
+   },
+   {
+    "phase": "Ziffernkarten: Wie viele Zahlen?",
+    "min": 9,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "„Legt mit den Karten 4, 2, 0, 0, 0, 0 sechsstellige Zahlen. Jede Karte genau einmal. Die 0 darf nicht vorn liegen.“ Sagt leise zu den Basispaaren: „Ihr nehmt zwei Nullen weg.“\nFragt nach drei Minuten: „Habt ihr eine Reihenfolge, damit ihr keine vergesst?“",
+    "kinder": "Legen Zahlen, lesen sie laut, schreiben sie ins Blatt.\nEntdecken: „Die 4 bleibt vorn, die 2 wandert.“\nOrdnen die gefundenen Zahlen nach der Größe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Ziffernkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Forscherauftrag"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die vielen Nullen zwingen, jede Stelle zu benennen. Die Suche nach allen Zahlen verlangt ein System.",
+    "auftrag": [
+     "9 Minuten",
+     "Findet Zahlen mit den sechs Karten und lest sie vor.",
+     "Zu zweit",
+     "Vorn liegt immer die 4 oder die 2",
+     "Fertig, wenn ihr keine neue Zahl mehr findet.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Ziffernkarten und Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt mit 4, 2, 0, 0 vierstellige Zahlen (sechs sind möglich) und liest sie dem Partnerkind vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet alle zehn und ordnet sie von groß nach klein."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Lesetipp",
+    "min": 7,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Hefteintrag"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "„Schreibt zu zweit einen Tipp auf, den ein Drittklässler versteht.“\nLässt drei Tipps vorlesen und prüft sie an 305 040: „Funktioniert euer Tipp auch bei 70 007?“\nSchreibt die beste Formulierung an die Tafel.",
+    "kinder": "Formulieren zum Beispiel: „Nach tausend kommen immer drei Stellen.“\nLesen vor und prüfen an 70 007: 70 | 007.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Tipp fasst den Kern in eigenen Worten. Das Prüfen an einem zweiten Beispiel zeigt, ob die Regel trägt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hörfehler-Detektive",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Schreibt an: „Ich habe zweihundertsechstausenddreißig gehört und 260 030 geschrieben.“ Fragt: „Was ist falsch? Schreibt richtig.“\nZweites Beispiel: „vierzigtausendacht“ als 40 800.",
+   "kinder": "Vergleichen mit der Tafel.\nSagen: „206 030: die Tausender sind 206.“ „40 008: nach tausend sind es drei Stellen, 008.“",
+   "medien": [],
+   "kommentar": "Die Kinder suchen Fehler anderer, statt selbst zu schreiben. Lohnt sich für schnelle Paare und festigt die Drei-Stellen-Regel."
+  },
+  "material": "Je Kind 1 Notizzettel und das Blatt b1 oder b2\nJe Paar 1 Mappe als Sichtschutz, Diktatkarten k1 und k2 (10 Sätze) oder k3 und k4 (2 Sätze für Basispaare)\nZiffernkarten k5 (12 Sätze), Forscherkarten k6 (4 Sätze), Tafelbild k7",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Diktatzahlen je Kind, der Lesetipp bleibt.\n– Kein Sichtschutz: die Partner sitzen Rücken an Rücken.\n– Ein Paar kommt nicht voran: mit der Stellentafel zuerst nur die Tausender lesen.\nErwartete Ergebnisse\n– Einstieg: 305 040. Ziffernkarten: 420 000, 402 000, 400 200, 400 020, 400 002, 240 000, 204 000, 200 400, 200 040, 200 004. Basis: 4 200, 4 020, 4 002, 2 400, 2 040, 2 004.\n– Reserve: 206 030 und 40 008.\nOrganisation\n– Ziffernkarten in Umschläge, Karten A und B unterschiedlich farbig drucken.",
+  "sachanalyse": "Die Stellenwerttafel\n– Sie kann helfen, Zahlwörter bis in den Millionenraum zu sprechen [[pkbkzs 2]]\n– Sie trennt die einzelnen Stellenwerte und verdeutlicht die Beziehung zwischen ihnen [[pkbormio 1]]\n– Die Verknüpfung der Stellenwerttafel mit dem Zahlsymbol ist für das Verständnis wichtig [[pkbormio 1]]\nTypische Fehler\n– Beim Übersetzen ins Zahlsymbol werden manchmal keine Nullen notiert [[pkbor1000 3]]\n– Dahinter kann ein unzureichendes Verständnis der Rolle der Null stehen [[pkbor1000 3]]\n– Manche Kinder zerlegen Zahlen in einzelne Ziffern statt in Stellenwerte [[pkbor1000 4]]\n– Manche ordnen nur nach dem Wert der Ziffern und beachten den Stellenwert nicht [[pkbor1000 6]]\nVergleichen und Sprechen\n– Zuerst wird auf die Anzahl der Stellen geschaut, dann stellenweise von links [[pkbkzs 2]]\n– Bei Schwierigkeiten kann ein kleinerer Zahlenraum sinnvoll sein [[pkbkzs 2]]\n– Lange Zahlwörter und die Inversion sind schwierig [[padbenz21 86]]",
+  "lernvoraussetzungen": "Die Kinder lesen und schreiben Zahlen bis 10 000 und kennen die Stellenwerte bis Hunderttausender. Die Stellenwerttafel haben sie genutzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 1000 sicher lesen und schreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Stellenwerte T, ZT und HT benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit mit Sichtschutz arbeiten und leise sprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jedes Zahlwort wird als eigene Ziffernfolge geschrieben, etwa 300 5 40."
+    },
+    {
+     "t": "Stellen, die man nicht spricht, braucht man nicht aufzuschreiben.",
+     "b": [
+      "pkbor1000",
+      "3"
+     ]
+    },
+    {
+     "t": "Je mehr Ziffern vorn stehen, desto größer, auch wenn Nullen fehlen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zahlen bis 10 000 und Tafel mit T H Z E für unsichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherkarten für sichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Zahlwort auf die Kartenrückseite als Selbstkontrolle",
+     "art": "material"
+    },
+    {
+     "t": "Satzanfang „Nach tausend kommen …“ anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher nach A und B sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Diktatkarten beidseitig drucken und schneiden, nach A, B und Basis sortieren",
+    "tage": 1
+   },
+   {
+    "t": "Ziffernkarten in 12 Umschläge packen",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren: etwa 20-mal b1, 4-mal b2",
+    "tage": 1
+   },
+   {
+    "t": "Stellenwerttafel mit HT bis E an die Tafel zeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Diktatkarten Kind A",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 10,
+    "liste": [
+     {
+      "v": "70 007",
+      "r": "siebzigtausendsieben",
+      "bild": ""
+     },
+     {
+      "v": "700 700",
+      "r": "siebenhunderttausendsiebenhundert",
+      "bild": ""
+     },
+     {
+      "v": "40 400",
+      "r": "vierzigtausendvierhundert",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Diktatkarten Kind B",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 10,
+    "liste": [
+     {
+      "v": "120 012",
+      "r": "einhundertzwanzigtausendzwölf",
+      "bild": ""
+     },
+     {
+      "v": "909 090",
+      "r": "neunhundertneuntausendneunzig",
+      "bild": ""
+     },
+     {
+      "v": "305 005",
+      "r": "dreihundertfünftausendfünf",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Diktatkarten Basis A",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "7 007",
+      "r": "siebentausendsieben",
+      "bild": ""
+     },
+     {
+      "v": "4 040",
+      "r": "viertausendvierzig",
+      "bild": ""
+     },
+     {
+      "v": "9 900",
+      "r": "neuntausendneunhundert",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Diktatkarten Basis B",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "3 030",
+      "r": "dreitausenddreißig",
+      "bild": ""
+     },
+     {
+      "v": "6 006",
+      "r": "sechstausendsechs",
+      "bild": ""
+     },
+     {
+      "v": "8 080",
+      "r": "achttausendachtzig",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Ziffernkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "0",
+      "r": "",
+      "bild": "",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Forscherauftrag (Erweitert)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Schreibe eine Zahl bis 1 000 000 als Zahlwort. Finde eine, die beim Lesen ganz kurz ist, und eine, die ganz lang ist.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schreibe 5 eigene Zahlen mit zwei Nullen für dein Partnerkind zum Diktieren.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "dreihundertfünftausendvierzig\n\nHT 3 | ZT 0 | T 5 | H 0 | Z 4 | E 0\n\n  305     |     040\nTausender   dann immer 3 Stellen\n\nUnbesetzte Stelle: 0"
+   }
+  ],
+  "dida": {
+   "exemplar": "Zahlen wie 305 040 stehen für alle Zahlen mit unbesetzten Stellen. Wer weiß, dass jede Stelle besetzt sein muss und die Tausender eine eigene Gruppe bilden, liest auch Millionen und Milliarden nach demselben Muster.",
+   "gegenwart": "Viertklässlern begegnen große Zahlen in Einwohnerzahlen, Preisen und Nachrichten. Dabei hören sie Zahlwörter, ohne sie aufschreiben zu müssen, und erleben erst beim Diktieren, wo sie unsicher sind.",
+   "zukunft": "Das Dreiergruppenlesen gilt für Millionen und Milliarden weiter. Es wird beim schriftlichen Rechnen, beim Runden und beim Umrechnen von Größen gebraucht, wo eine fehlende Null den Wert um das Zehnfache verändern kann.",
+   "struktur": "Die Stelle bestimmt den Wert, die Ziffer die Anzahl. Die drei Stellen rechts vom Wort tausend bilden eine Gruppe, die links davon eine zweite. Unbesetzte Stellen werden mit 0 belegt, sonst rücken die anderen nach.",
+   "zugang": "Die Zettel des Einstiegsdiktats zeigen verschiedene Schreibweisen derselben gehörten Zahl. Dieser Widerspruch weckt den Wunsch nach einer Entscheidung. Danach prüfen die Kinder an der Tafel und im Partnerdiktat.",
+   "reduktion": "Ausgewählt sind Zahlen bis 999 999 mit Nullen. Das Vergleichen und Ordnen kommt nur bei den Ziffernkarten vor, Zehnerpotenzen und Zahlen über die Million bleiben weg. Der Tipp mit den drei Stellen gilt in diesem Zahlenraum und setzt sich nach oben fort.",
+   "methodik": "Erst hört und schreibt jeder für sich, dann wird gemeinsam in der Tafel geklärt, erst dann diktiert man sich. Die Reihenfolge führt vom Fehler zur Ordnung und zur Anwendung. Arbeitsblätter zum Abschreiben von Zahlen würden das Hören und Sprechen nicht verlangen.",
+   "diff": "Alle diktieren, schreiben und bilden Zahlen. Basis arbeitet mit Zahlen bis 10 000 und der Tafel T H Z E. Erweitert nimmt die Forscherkarten zu Zahlwörtern und eigenen Zahlen und sucht alle zehn Kartenzahlen. Die Lehrkraft entscheidet nach dem Einstiegsdiktat, wer die Basiskarten bekommt.",
+   "schwierig": "Die Nullen fehlen: Die Zahl in die Tafel eintragen und auf die leere Stelle zeigen. Die Zahlwörter werden als Teilstücke aneinandergereiht: an „tausend“ teilen und nur links und rechts davon lesen. Die Ziffern werden vertauscht: mit dem Finger auf HT bis E zeigen und mitsprechen."
+  },
+  "ziele": [
+   "Der Schüler kann mit der Stellenwerttafel richtig die leeren Stellen einer gehörten Zahl bestimmen.",
+   "Der Schüler kann beim Partnerdiktat hinter dem Sichtschutz stellengerecht gehörte Zahlen aufschreiben.",
+   "Der Schüler kann mit Ziffernkarten mit 4, 2 und Nullen möglichst vollständig alle möglichen Zahlen bilden.",
+   "Der Schüler kann in einem kurzen Lesetipp verständlich für ein anderes Kind die Regel zum Sprechen der Tausender formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zahlendiktat",
+   "s": {
+    "titel": "Zahlendiktat",
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe jede Zahl, die du hörst, in die Stellenwerttafel. Trage in leere Stellen eine 0 ein. Schreibe sie dann noch einmal als Zahl.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Gehört",
+       "HT",
+       "ZT",
+       "T",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "1.",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2.",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3.",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 7,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "22,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "1.",
+       "2.",
+       "3."
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nimm die Karten 4, 2, 0, 0, 0, 0. Schreibe möglichst viele verschiedene sechsstellige Zahlen auf. Lies sie deinem Partnerkind vor.",
+     "loesung": "420 000, 402 000, 400 200, 400 020, 400 002, 240 000, 204 000, 200 400, 200 040, 200 004",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Lesetipp für große Zahlen:",
+     "loesung": "Zum Beispiel: Höre auf das Wort tausend. Links davon stehen die Tausender, rechts davon immer genau drei Stellen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Zahlendiktat mit T H Z E",
+   "s": {
+    "titel": "Zahlendiktat (bis 10 000)",
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe jede Zahl, die du hörst, in die Stellenwerttafel. Trage in leere Stellen eine 0 ein. Schreibe sie dann noch einmal als Zahl.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Gehört",
+       "T",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "1.",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2.",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3.",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "22,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "1.",
+       "2.",
+       "3."
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nimm die Karten 4, 2, 0, 0. Schreibe möglichst viele verschiedene vierstellige Zahlen auf. Lies sie deinem Partnerkind vor.",
+     "loesung": "4 200, 4 020, 4 002, 2 400, 2 040, 2 004",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Lesetipp für große Zahlen:",
+     "loesung": "Zum Beispiel: Höre auf das Wort tausend. Links davon stehen die Tausender, rechts davon immer genau drei Stellen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "mathe/zahlenraum-1000"
+ ]
+}

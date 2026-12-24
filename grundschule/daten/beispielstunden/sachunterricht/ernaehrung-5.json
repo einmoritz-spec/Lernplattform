@@ -144,7 +144,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Verteilt je Gruppe: 2 Zwiebäcke, 1 Teelöffel Leinsamen, 1 kräftigen Gefrierbeutel, Wasser.\nMacht vor: „Die Zähne zerbrechen, die Spucke macht feucht.“ Zwieback in den Beutel brechen, 3 Esslöffel Wasser.\nSagt: „Luft heraus, fest verschließen. Dann knetet 3 Minuten. Das ist der Magen.“\nStellt den Timer.\nFragt: „Wie sah es vorher aus, wie jetzt?“",
+    "lehrer": "Lässt die Blätter zur Seite legen.\nVerteilt je Gruppe: 2 Zwiebäcke, 1 Teelöffel Leinsamen, 1 kräftigen Gefrierbeutel, Wasser.\nMacht vor: „Die Zähne zerbrechen, die Spucke macht feucht.“ Zwieback in den Beutel brechen, 3 Esslöffel Wasser.\nSagt: „Luft heraus, fest verschließen. Dann knetet 3 Minuten. Das ist der Magen.“\nStellt den Timer.\nFragt: „Wie sah es vorher aus, wie jetzt?“",
     "kinder": "Brechen den Zwieback, geben Wasser und Leinsamen dazu und verschließen den Beutel.\nKneten nacheinander.\nBeschreiben: „Es ist ein Brei. Die kleinen Körner sieht man noch.“",
     "medien": [
      {
@@ -198,7 +198,7 @@
      2,
      4
     ],
-    "lehrer": "Sagt: „Jetzt geht der Brei in den Dünndarm. Dort gelangt Nützliches durch die Wand ins Blut.“\nZeigt, wie das Stück Feinstrumpf über den Becher gespannt und am Rand festgehalten wird, und hilft beim Einfüllen. Die Kinder gießen 100 Milliliter Wasser dazu.\nSagt: „Drückt vorsichtig. Was tropft in den Becher? Was bleibt im Strumpf?“\nFragt: „Was hätte der Körper mit dem Rest gemacht?“",
+    "lehrer": "Sagt: „Jetzt geht der Brei in den Dünndarm. Dort gelangt Nützliches durch die Wand ins Blut.“\nZeigt, wie das Stück Feinstrumpf über den Becher im Tablett gespannt und am Rand festgehalten wird, und hilft beim Einfüllen. Die Kinder gießen 100 Milliliter Wasser dazu.\nSagt: „Drückt vorsichtig. Was tropft in den Becher? Was bleibt im Strumpf?“\nFragt: „Was hätte der Körper mit dem Rest gemacht?“",
     "kinder": "Halten den Strumpf, drücken vorsichtig und beobachten.\nBeschreiben: „Trübes Wasser läuft durch.“ „Die Körner bleiben drin.“\nVermuten: „Der Rest wird zu Stuhl.“",
     "medien": [
      {
@@ -271,8 +271,8 @@
      1,
      3
     ],
-    "lehrer": "Gibt jeder Gruppe Wolle: „Der Dünndarm eines Erwachsenen ist 3 bis 5 Meter lang. Messt 4 Meter ab. Der Dickdarm ist 1 bis 1,5 Meter lang. Messt 1 Meter 50.“\nLässt die Fäden neben ein liegendes Kind legen.\nFragt: „Wie passt das in den Bauch? Probiert, alles in einen Kreis aus Papier zu legen.“\nVerteilt dann die fünf Stationskarten: „Wo gehört jede hin? Eine passt nicht auf die Schnur.“",
-    "kinder": "Messen mit dem Maßband, schneiden und legen die Fäden neben ein Kind.\nStaunen: „Viel länger als ich!“\nWickeln und falten den Faden in den Kreis.\nLegen die Karten an und klären, warum die Leber daneben liegt.",
+    "lehrer": "Gibt jeder Gruppe Wolle: „Der Dünndarm eines Erwachsenen ist 3 bis 5 Meter lang. Messt 4 Meter ab. Der Dickdarm ist 1 bis 1,5 Meter lang. Messt 1 Meter 50.“\nLässt Dünndarm- und Dickdarmfaden hintereinander in Schlangenlinien auf den Boden neben ein liegendes Kind legen.\nFragt: „Wie passt das in den Bauch? Probiert, alles in einen Kreis aus Papier zu legen.“\nVerteilt dann die fünf Stationskarten: „Eure Fäden sind jetzt die Schnur. Davor kommen die Stationen, die die Nahrung vorher durchläuft. Wo gehört jede Karte hin? Eine passt nicht auf die Schnur.“",
+    "kinder": "Messen mit dem Maßband, schneiden und legen die Fäden neben ein Kind.\nStaunen: „Viel länger als ich!“\nWickeln und falten den Faden in den Kreis.\nLegen die Karten an und klären, warum die Leber daneben liegt: Durch sie wandert kein Essen.",
     "medien": [
      {
       "typ": "karten",
@@ -301,7 +301,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Vergleicht einen glatten Streifen und einen gefalteten Streifen auf gleicher Länge und erklärt, warum Falten mehr aufnehmen können."
+      "t": "Faltet den langen Papierstreifen als Ziehharmonika, bis er so kurz ist wie der kleine, vergleicht beide und erklärt, warum eine gefaltete Wand mehr aufnehmen kann."
      }
     ]
    },
@@ -321,7 +321,7 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Was war wie im Körper, was nicht?“\nNotiert: Säure, Enzyme, Falten, Blut.\nErklärt: „Enzyme zerlegen die Nahrung in Zucker, Aminosäuren und Fettsäuren. Erst so kleine Teile gelangen ins Blut.“\nZeigt, dass der Strumpf nichts zerlegt.\nSagt: „Verbessert euren Umriss mit Rot und füllt die Tabelle.“",
+    "lehrer": "Fragt: „Was war wie im Körper, was nicht?“\nNotiert: Säure, Enzyme, Falten, Blut.\nErklärt: „Enzyme zerlegen die Nahrung in Zucker, Aminosäuren und Fettsäuren. Erst so kleine Teile gelangen ins Blut.“\nZeigt, dass der Strumpf nichts zerlegt.\nSagt nach etwa 6 Minuten Gespräch: „Verbessert euren Umriss mit Rot und füllt die Tabelle.“",
     "kinder": "Nennen: „Im Beutel war keine Säure.“ „Der Strumpf hat keine Falten.“\nHören das Wort Enzym und ordnen zu.\nVerbessern den Umriss und schreiben in die Tabelle.",
     "medien": [
      {
@@ -405,7 +405,7 @@
    ],
    "kommentar": "Die Kinder wenden die Aufgabe des Dickdarms an und schlagen den Bogen zum Trinken. Lohnt sich bei früh fertigen Gruppen; das Stundenziel steht ohne sie."
   },
-  "material": "Je Gruppe (6 Gruppen): 2 Zwiebäcke, 1 Teelöffel ganze Leinsamen, 2 kräftige Gefrierbeutel (1 als Ersatz), 1 Löffel, 1 Kanne Wasser, 1 Stück neue Feinstrumpfhose (etwa 30 cm), 1 großer Becher, 1 Tablett, 1 Handtuch\nJe Gruppe: Wolle 6 m, Maßband, Schere, 1 A3-Blatt, 2 Papierstreifen (10 cm und 30 cm, etwa 2 cm breit), 5 Stationskarten\nJe Kind: Forscherblatt, Bleistift, Rotstift\n1 Scheibe Brot, Seife, Lappen",
+  "material": "Je Gruppe (6 Gruppen): 2 Zwiebäcke, 1 Teelöffel ganze Leinsamen, 2 kräftige Gefrierbeutel (1 als Ersatz), 1 Löffel, 1 Kanne Wasser, 1 Messbecher, 1 Stück neue Feinstrumpfhose (etwa 30 cm), 1 großer Becher, 1 Tablett, 1 Handtuch\nJe Gruppe: Wolle 6 m, Maßband, Schere, 1 A3-Blatt, 2 Papierstreifen (10 cm und 30 cm, etwa 2 cm breit), 5 Stationskarten\nJe Kind: Forscherblatt, Bleistift, Rotstift\n1 Scheibe Brot, Seife, Lappen",
   "notizen": "Plan B\n– Der Strumpf reißt: Brei durch ein Sieb mit Küchenpapier drücken.\n– Zeit knapp: Die Wolle vorab zuschneiden.\nErwartetes Ergebnis\n– Trübes Wasser läuft durch den Strumpf, die Leinsamen und gröbere Stücke bleiben zurück. Manche Krümel laufen mit durch.\nSicherheit und Hygiene\n– Nichts essen, Brei ist kein Essen. Vorher und nachher Hände waschen.\n– Kinder mit Zöliakie oder Allergie: glutenfreien Zwieback nehmen, Leinsamen prüfen oder das Kind bedient die Uhr.\n– Brei und Strumpf in den Müll, Beutel nicht wiederverwenden.",
   "sachanalyse": "Der Weg\n– Beim Essen wird die Nahrung im Mund zerkleinert und gelangt über den Magen in den Dünndarm [[iqzoel2]]\n– Verdauungsenzyme werden in den Speicheldrüsen im Mund, im Magen und in der Bauchspeicheldrüse gebildet [[iqdarm]]\n– Die Magenmuskeln kneten die Nahrung zu Brei, Salzsäure zersetzt sie und tötet Bakterien, Enzyme spalten Eiweiße [[iqmagen]]\n– Der Dünndarm ist 3 bis 5 Meter lang [[iqdarm]]\nZerlegen und aufnehmen\n– Im Dünndarm zerlegen Enzyme Kohlenhydrate, Eiweiße und Fette in Zucker, Aminosäuren und Fettsäuren [[iqdarm]]\n– Die gefaltete Innenwand hat eine sehr große Oberfläche, von dort gelangen Nährstoffe ins Blut und in alle Organe [[iqdarm]]\n– Gallensalze zerlegen große Fettkügelchen in kleine, an denen Enzyme besser wirken [[iqgalle]]\n– Über die Pfortader gelangen die Nährstoffe in die Leber, die sie verarbeitet, speichert und umbaut [[iqleber]]\nDas Ende\n– Im etwa 1 bis 1,5 Meter langen Dickdarm werden Wasser und Salze entzogen, der Rest wird zu Stuhl eingedickt [[iqdarm]]\n– Ballaststoffe sind nicht oder nur teilweise verwertbare Bestandteile der Nahrung [[dwball]]",
   "lernvoraussetzungen": "Die Kinder kennen Mund, Bauch und Toilette aus eigener Erfahrung, können mit dem Maßband messen und in der Gruppe Aufgaben teilen.",
@@ -477,7 +477,7 @@
     "tage": 2
    },
    {
-    "t": "Stationskarten drucken und schneiden, Papierstreifen zuschneiden",
+    "t": "Stationskarten und je 6 mal die Forscheraufträge drucken und schneiden, Papierstreifen zuschneiden",
     "tage": 1
    },
    {
@@ -553,7 +553,7 @@
    "struktur": "Zähne und Muskeln zerkleinern, Säure und Enzyme zerlegen chemisch, die gefaltete Darmwand nimmt auf, die Leber verarbeitet, der Dickdarm holt Wasser zurück. Ohne Zerlegen gibt es keine Aufnahme, ohne große Fläche zu wenig davon.",
    "zugang": "Die Frage, was wieder herauskommt, ist den Kindern vertraut und zugleich ungeklärt. Kneten und Drücken machen die Vorgänge handgreiflich, die wahre Länge verblüfft und stellt die Frage nach dem Platz im Bauch.",
    "bildung": "Die Kinder erfahren den eigenen Körper als etwas, das arbeitet und nicht einfach ein Behälter ist. Sie erleben, dass man ein Modell braucht und prüfen muss, was es zeigt und was nicht.",
-   "reduktion": "Ausgewählt sind Mund, Magen, Dünndarm, Leber und Dickdarm. Speiseröhre, Bauchspeicheldrüse und Gallenblase bleiben im Gespräch knapp. Dass Brei mechanisch durch den Strumpf geht, ist eine starke Vereinfachung: Die Stunde nennt selbst, dass im Körper erst Enzyme zerlegen.",
+   "reduktion": "Ausgewählt sind Mund, Magen, Dünndarm, Leber und Dickdarm. Speiseröhre, Bauchspeicheldrüse und Gallenblase bleiben im Gespräch knapp, ebenso dass Fette zuerst über die Lymphe ins Blut kommen. Dass Brei mechanisch durch den Strumpf geht, ist eine starke Vereinfachung: Die Stunde nennt selbst, dass im Körper erst Enzyme zerlegen.",
    "lernaufgabe": "„Baut Mund, Magen und Darmwand nach, legt den Weg in wahrer Länge aus und erklärt, wie Essen ins Blut kommt.“ Die Kinder müssen Beobachtungen, Längen und Karten zu einer Erklärung verbinden.",
    "methodik": "Die Vermutung steht zuerst, dann die Handlung, dann die Länge, dann der Text. So haben die Kinder etwas erlebt, bevor die Karten die Fachwörter bringen. Der Modellvergleich kommt nach den Versuchen, weil man Grenzen erst nennen kann, wenn man das Modell kennt. Ein Film hätte das Fühlen und Messen ersetzt.",
    "diff": "Alle bauen, messen und verbessern den Umriss. Basis ordnet die Bildkarten und antwortet mit Wörtern. Erweitert vergleicht die Faltstreifen, erklärt die Oberfläche und benennt Modellgrenzen mit „weil“. Die Lehrkraft entscheidet beim Legen: Wer noch unsicher ist, bekommt nur vier Karten ohne die Leber.",

@@ -1,0 +1,705 @@
+{
+ "thema": "deutsch/nomen",
+ "titel": "Eine Maus, zwei Mausen? Wie die Mehrzahl wirklich geht",
+ "kurz": "Die Kinder raten die Mehrzahl eines Fantasiewesens, sortieren Wortpaare nach dem, was sich ändert, und knacken Wörter ohne Mehrzahl.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Nomen nach der Art ihrer Mehrzahlbildung untersuchen und ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "Wörter nach vorgegebenen Kriterien sammeln und ordnen"
+   }
+  },
+  "grobziel2": "Sich mit eigenen Vermutungen an einem Gespräch über Sprache beteiligen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "sich aktiv an Gesprächen beteiligen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie aus einem Ding viele werden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Wortkarten",
+     "mass": "passend",
+     "inhalt": "die Einzahl und die Mehrzahl eines Nomens",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarte und vorgesprochenem Wort",
+     "erw": "auch bei Kaktus, Pizza und Museum"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "nach dem, was sich ändert,",
+     "inhalt": "die Wortpaare",
+     "op": "sortieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Ordnungsschildern Endung, Umlaut, beides und nichts",
+     "erw": "zusätzlich mit eigenen Wörtern für jede Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Wörtern Milch, Obst, Eltern und Ferien",
+     "mass": "mit einem Beispielsatz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum nicht jedes Nomen beide Formen hat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Man sagt nicht zwei …, sondern …“",
+     "erw": "mit einem eigenen weiteren Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an „der Koffer“ und „die Koffer“",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "woran man die Mehrzahl erkennt, wenn sich am Nomen nichts ändert"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Begleiter",
+     "erw": "und bildet dazu eigene Sätze mit beiden Formen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Wug, zwei …?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Karte mit einem Fantasietier: „Das ist ein Wug.“\nZeigt zwei Karten: „Jetzt sind es zwei. Das sind zwei …?“\nSchreibt alle Vorschläge an: Wugs, Wugen, Wüge, Wug.\nFragt: „Und bei der Maus? Woher wisst ihr, dass es Mäuse heißt und nicht Mausen?“\nNennt das Ziel: „Heute findet ihr heraus, wie die Mehrzahl geht.“",
+    "kinder": "Lachen und rufen: „Wugs!“, „Wugen!“, „Zwei Wüge!“\nStaunen: Keines ist falsch, denn niemand kennt den Wug.\nSagen: „Mäuse habe ich schon oft gehört.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wug-Karten"
+     }
+    ],
+    "kommentar": "Beim Fantasiewort gibt es keine richtige Antwort. So merken die Kinder, dass sie Muster anwenden und echte Wörter lernen müssen.",
+    "kommentarAp": "Alle Vorschläge sind willkommen und werden mit Freude angeschrieben."
+   },
+   {
+    "phase": "Sortieren: Was ändert sich?",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht am Paar „die Feder, die Federn“ vor: „Hinten kommt ein n dazu, das ist eine Endung.“\nLegt die vier Schilder hin: Endung, Umlaut, beides, nichts.\nVerteilt je Gruppe die Karten: „Sucht zu jeder Bildkarte die Mehrzahl. Dann legt das Paar unter das richtige Schild.“\nGeht herum und fragt: „Zeig mir, was sich ändert.“\nZeigt bei Bedarf mit dem Finger auf die Buchstaben, die sich ändern.",
+    "kinder": "Legen die Paare zusammen und lesen sie laut.\nVergleichen Buchstaben: „Bei Apfel wird aus A ein Ä.“\nOrdnen unter die Schilder und streiten freundlich.\nKleben zuletzt ihre Paare auf den Gruppenbogen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Einzahl-Karten mit Bild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Mehrzahl-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ordnungsschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Bögen A3, Klebestifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Sortieren zwingt zum genauen Vergleichen der Buchstaben. Die vier Schilder geben Halt, ohne die Regel vorzusagen.",
+    "kommentarAp": "In der Vierergruppe legt jedes Kind mindestens ein Paar und sagt, was es sieht.",
+    "auftrag": [
+     "14 Minuten",
+     "Sucht zu jeder Einzahl die Mehrzahl und legt das Paar unter das passende Schild.",
+     "In der Vierergruppe",
+     "Vormachen mit der Feder, Schilder mit Beispiel",
+     "Fertig, wenn alle Paare unter einem Schild liegen.",
+     "Nachbargruppe vergleicht die Schilder",
+     "Wortkarten und Bogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Paare Brief, Feder, Apfel, Buch, Koffer und Schlüssel und spricht sie zweimal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet alle neun Paare und zusätzlich die Fremdwörter Kaktus, Pizza und Museum mit eigenen Karten."
+     }
+    ]
+   },
+   {
+    "phase": "Knacknüsse: Geht das auch mit Milch?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt nacheinander die Karten Milch, Obst, Eltern, Ferien: „Sagt leise zu zweit: eins davon, zwei davon.“\nFragt: „Geht „zwei Milche“? Was sagt ihr stattdessen?“\nSchreibt an: nur eine Form. Ordnet: „ohne Mehrzahl“ und „nur Mehrzahl“.\nFragt: „Gibt es eine „Eltern“?“",
+    "kinder": "Probieren zu zweit: „zwei Gläser Milch“, „eine Schale Obst“.\nEntdecken: „Eltern sind immer zwei oder mehr.“, „Ferien gibt es nicht einzeln.“\nOrdnen die Karten zu den zwei Überschriften.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Knacknuss-Karten"
+     }
+    ],
+    "kommentar": "Beim Ausprobieren zeigt sich, dass die Sprache manchmal keine zweite Form hat. Die Kinder finden passende Umschreibungen.",
+    "kommentarAp": "Jede Idee zählt. Komische Formen dürfen ausgesprochen und geprüft werden."
+   },
+   {
+    "phase": "Sicherung: Der Begleiter verrät es",
+    "min": 5,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Hefteintrag"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt an: ein Koffer, viele Koffer. der Koffer, die Koffer.\nFragt: „Am Wort sieht man nichts. Woran merkt ihr, dass es viele sind?“\nVerteilt das Blatt und liest die Aufgaben vor.",
+    "kinder": "Antworten: „Am die.“, „Am viele.“\nSchreiben ins Blatt die Mehrzahl zu vier Wörtern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mehrzahl-Forscher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Begleiter wird als Hinweis sichtbar gemacht. Das Blatt hält die vier Muster fest.",
+    "kommentarAp": "Kinder mit anderer Erstsprache dürfen auf die Begleiter zeigen.",
+    "auftrag": [
+     "4 Minuten",
+     "Schreibe zu vier Wörtern die Mehrzahl.",
+     "Jedes Kind für sich",
+     "Gruppenbogen und Tafel",
+     "Fertig, wenn vier Zeilen voll sind.",
+     "Nachbarkind vergleicht",
+     "Blatt Mehrzahl-Forscher"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was weiß der Wug?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt nochmals den Wug: „Könnt ihr jetzt sicher sagen, wie zwei Wugs heißen?“\nFragt: „Und woher kommt Mäuse?“\nDaumenprobe: „Ich kann vier Arten der Mehrzahl zeigen.“",
+    "kinder": "Antworten: „Beim Wug weiß das keiner.“, „Bei Maus habe ich es gehört und gelernt.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wug-Karten"
+     }
+    ],
+    "kommentar": "Der Rückbezug zeigt, dass Muster helfen, aber echte Wörter gehört und gemerkt werden müssen.",
+    "kommentarAp": "Niemand muss allein antworten, der Daumen genügt."
+   }
+  ],
+  "material": "Je Gruppe (6 Vierergruppen): 12 Kartenpaare, 4 Schilder, 1 Bogen A3, 2 Klebestifte (bei Basisgruppen nur die sechs Paare verteilen)\nTafel: 2 Wug-Karten und die Knacknüsse\nJe Kind 1 Blatt, Bleistift",
+  "notizen": "Plan B\n– Zeit knapp: nur die sechs Basis-Paare sortieren.\n– Ohne Klebestift: Die Paare bleiben auf den Schildern liegen und werden fotografiert.\nErwartete Ergebnisse\n– Endung: Brief, Feder, Bonbon. Umlaut: Apfel, Vogel. Beides: Buch, Maus. Nichts: Koffer, Schlüssel.\n– Fremdwörter: Kakteen, Pizzen, Museen. Auch „die Pizzas“ ist richtig.\n– Ohne Mehrzahl im Alltag: Milch, Obst. Nur Mehrzahl: Eltern, Ferien. Fachleute kennen bei Stoffen manchmal Sorten („Öle“).\nOrganisation\n– Karten je Gruppe im Umschlag.",
+  "lernvoraussetzungen": "Die Kinder kennen Nomen mit Artikel und lesen kurze Wörter. Sie kennen die Selbstlaute a, o, u und die Umlaute.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Nomen mit dem passenden Artikel nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "kurze Wörter lesen und vergleichen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Karten abwechselnd legen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zu jedem Nomen gibt es eine Mehrzahl auf -en oder -e, etwa „die Mausen“."
+    },
+    {
+     "t": "Wenn sich am Wort nichts ändert, ist es nur eines."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit sechs Paaren und Bild, Erweitert zusätzlich Fremdwörter",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter gemeinsam vorsprechen für Kinder mit Deutsch als Zweitsprache",
+     "art": "diff"
+    },
+    {
+     "t": "Einzahl und Mehrzahl immer im Satz oder mit Begleiter sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher schneiden und bündeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken, schneiden und je Gruppe in Umschläge stecken",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, A3-Bögen beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Wug-Karten und Knacknüsse an der Tafel bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wug-Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "ein Wug",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='38' rx='16' ry='18'/><circle cx='32' cy='18' r='10'/><circle cx='28' cy='16' r='1.5' fill='black'/><circle cx='36' cy='16' r='1.5' fill='black'/><path d='M27 22q5 4 10 0M24 10l-5-7M40 10l5-7M16 34L6 28M48 34l10-6M26 55l-2 7M38 55l2 7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Einzahl-Karten mit Bild",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "der Brief",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='16' width='52' height='34' rx='2'/><path d='M6 18l26 20 26-20M6 50l19-19M58 50L39 31'/></svg>"
+     },
+     {
+      "v": "die Feder",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/feder.webp"
+     },
+     {
+      "v": "das Bonbon",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='32' rx='14' ry='11'/><path d='M18 32L6 22v20zM46 32l12-10v20zM28 24q8 8 0 16M36 24q8 8 0 16'/></svg>"
+     },
+     {
+      "v": "der Apfel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/apfel.webp"
+     },
+     {
+      "v": "der Vogel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/vogel.webp"
+     },
+     {
+      "v": "das Buch",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/buch.webp"
+     },
+     {
+      "v": "die Maus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 44q2-22 26-20 16 2 22 18-6 6-24 6-16 0-24-4z'/><circle cx='42' cy='22' r='7'/><circle cx='49' cy='36' r='1.8' fill='black'/><path d='M10 42Q0 40 4 26M54 43l8 1M54 40l8-3M22 48v4M40 48v4'/></svg>"
+     },
+     {
+      "v": "der Koffer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='20' width='48' height='34' rx='4'/><path d='M22 20v-6q0-4 4-4h12q4 0 4 4v6M20 20v34M44 20v34'/></svg>"
+     },
+     {
+      "v": "der Schlüssel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/schluessel.webp"
+     },
+     {
+      "v": "der Kaktus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Pizza",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Museum",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Mehrzahl-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "die Briefe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Federn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Bonbons",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Äpfel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Vögel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Bücher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Mäuse",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Koffer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Schlüssel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Kakteen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Pizzen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Museen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ordnungsschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Endung",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Umlaut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "beides",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nichts",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Knacknuss-Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "die Milch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Obst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Eltern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Ferien",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Einzahl und Mehrzahl\n\nEndung      der Brief     die Briefe\nUmlaut       der Apfel    die Äpfel\nbeides        das Buch     die Bücher\nnichts          der Koffer   die Koffer\n\nViele Dinge: die, viele, zwei.\nNur eine Form: Milch, Obst, Eltern, Ferien."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein oder viele?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4,
+    1
+   ],
+   "lehrer": "Liest Sätze vor: „Die Koffer stehen im Flur.“, „Der Koffer steht im Flur.“, „Die Mäuse schlafen.“\nLässt die Paare mit einem Finger oder vielen Fingern zeigen, wie viele gemeint sind.",
+   "kinder": "Zeigen und sagen das Wort, das es verrät: „stehen“, „die“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die drei Sätze an der Tafel"
+    }
+   ],
+   "kommentar": "Die Kinder achten auf Begleiter und Verbform. Das lohnt sich, wenn die Gruppen früh fertig sind. Das Stundenziel ist auch ohne die Reserve erreicht.",
+   "kommentarAp": "Wer mag, darf selbst einen Satz vorsprechen."
+  },
+  "dida": {
+   "exemplar": "Neun Wortpaare und vier Wörter ohne zweite Form zeigen, dass die Sprache mehrere Muster nutzt und Ausnahmen hat. Wer einmal genau hingeschaut hat, achtet auch bei neuen Wörtern auf Endung, Umlaut und Begleiter.",
+   "gegenwart": "Kinder zählen täglich Dinge und sagen Fehler wie „die Mausen“ oder „die Bällen“, oft ohne es zu merken. Beim Einkaufen und im Kinderzimmer begegnen ihnen Einzahl und Mehrzahl ständig.",
+   "zukunft": "Die Mehrzahl hilft beim Verlängern für die Rechtschreibung, etwa Hund und Hunde. Auch das Beugen und das Lernen einer Fremdsprache bauen auf dem Vergleichen von Formen auf.",
+   "struktur": "Aus der Einzahl wird die Mehrzahl durch eine Endung, einen Umlaut, beides oder durch nichts. Ändert sich nichts, übernimmt der Begleiter die Auskunft. Manche Wörter haben nur eine der beiden Formen.",
+   "zugang": "Ein Fantasietier, dessen Mehrzahl keiner kennt, macht die Regel fragwürdig und zum Spiel. Die Bildkarten geben allen Kindern ein Ding zum Anfassen, das Legen ersetzt langes Schreiben.",
+   "reduktion": "Ausgewählt sind häufige Wörter mit deutlicher Änderung. Die Feinheiten der Endungen und seltene Sorten-Mehrzahlen bleiben weg. Die vier Schilder ordnen nur nach dem, was sich sichtbar ändert, und sind damit für diese Wörter richtig.",
+   "methodik": "Erst raten, dann sortieren, dann Grenzfälle prüfen. Die Gruppen sortieren selbst, statt ein fertiges Schema abzuschreiben. Das Blatt kommt spät, damit es das Entdeckte festhält und nicht das Entdecken ersetzt.",
+   "diff": "Alle ordnen Paare. Basis hat sechs Paare mit Bild, je Schild mindestens eines, Erweitert alle neun und zusätzlich Kaktus, Pizza und Museum. Entschieden wird bei den ersten zwei Paaren, ob eine Gruppe schon liest oder die Lehrkraft vorliest.",
+   "schwierig": "Kinder sagen „die Mausen“: die richtige Form freundlich vorsprechen und nachsprechen lassen. Bei Vögel und Apfel übersehen sie den Umlaut: beide Wörter untereinanderlegen. Bei Koffer glauben sie, es sei nur einer: den Begleiter „die“ zeigen."
+  },
+  "sachanalyse": "Einzahl und Mehrzahl\n– Der Numerus gibt an, ob etwas nur einmal oder mehrmals vorkommt [[gsg 14]]\n– Die Mehrzahl kann mit den Endungen -e, -n, -en, -er oder -s gebildet werden [[gsg 16]]\n– Sie kann auch nur mit Umlaut oder mit Endung und Umlaut gebildet werden [[gsg 16]]\n– Bei manchen Nomen erkennt man nur am Artikel, ob es Einzahl oder Mehrzahl ist: der Koffer, die Koffer [[gsg 17]]\n– Einige Fremdwörter haben besondere Formen: der Kaktus, die Kakteen, die Pizza, die Pizzen [[gsg 17]]\nNur eine Form\n– Sammelnamen wie Obst, Stoffnamen wie Milch und Abstrakta haben keine Mehrzahlform [[gsg 15]]\n– Manche Nomen werden nur in der Mehrzahl verwendet: die Eltern, die Ferien [[gsg 15]]\n– Stoffnamen können im Plural verschiedene Sorten bezeichnen, etwa Hölzer und Öle [[grnomen]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Wortkarten passend die Einzahl und die Mehrzahl eines Nomens zuordnen.",
+   "Die Schülerinnen und Schüler können in der Gruppe nach dem, was sich ändert, die Wortpaare sortieren.",
+   "Die Schülerinnen und Schüler können an den Wörtern Milch, Obst, Eltern und Ferien mit einem Beispielsatz erklären, warum nicht jedes Nomen beide Formen hat.",
+   "Die Schülerinnen und Schüler können an „der Koffer“ und „die Koffer“ mit eigenen Worten erklären, woran man die Mehrzahl erkennt, wenn sich am Nomen nichts ändert."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mehrzahl-Forscher",
+   "s": {
+    "titel": "Mehrzahl-Forscher",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe die Mehrzahl. Was ändert sich?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Einzahl",
+       "Mehrzahl"
+      ],
+      [
+       "der Brief",
+       "[die Briefe]"
+      ],
+      [
+       "der Vogel",
+       "[die Vögel]"
+      ],
+      [
+       "die Maus",
+       "[die Mäuse]"
+      ],
+      [
+       "der Koffer",
+       "[die Koffer]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 15,
+     "breiten": "gleich",
+     "spB": "",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe die Mehrzahl von Kaktus und Pizza.",
+     "loesung": "die Kakteen, die Pizzen",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

@@ -122,7 +122,7 @@
    },
    {
     "phase": "Hausrätsel: Wer wohnt hier?",
-    "min": 12,
+    "min": 10,
     "soz": [
      "pa"
     ],
@@ -134,8 +134,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt an jedes Paar ein Haus, die passende Hinweiskarte und einen Umschlag mit Figuren.\nMacht am Beispiel vor: „Lest einen Satz. Legt eine Figur. Unten steht, wie viele hier wohnen. Zählt nach.“\nGeht herum und fragt: „Welcher Satz sagt dir, dass diese Figur dazugehört?“\nLässt nach 9 Minuten die zwei Paare mit demselben Haus vergleichen.",
-    "kinder": "Lesen abwechselnd einen Satz und legen dazu eine Figur ins Haus.\nZählen nach und prüfen mit der Zahl und den Punkten.\nVergleichen mit dem zweiten Paar: „Bei uns ist es genauso“ oder „Du hast eine Frau, ich eine Oma. Wir lesen noch einmal.“",
+    "lehrer": "Setzt je zwei Paare an einen Tisch und gibt ihnen verschiedene Häuser.\nVerteilt an jedes Paar ein Haus, die passende Hinweiskarte und einen Umschlag mit Figuren.\nMacht an einem Haus vor: „Lest einen Satz. Legt eine Figur. Unten steht, wie viele hier wohnen. Zählt nach.“\nGeht herum und fragt: „Welcher Satz sagt dir, dass diese Figur dazugehört?“\nSagt nach 6 Minuten: „Jetzt besucht ihr euer Nachbarpaar. Lest seine Karte und prüft jede Figur.“",
+    "kinder": "Lesen abwechselnd einen Satz und legen dazu eine Figur ins Haus.\nZählen nach und prüfen mit der Zahl und den Punkten.\nBesuchen das Nachbarpaar, lesen dessen Karte vor und prüfen: „Die Frau ist die Oma, weil hier Oma Ruth steht.“\nSind sie uneinig, lesen sie den Satz noch einmal gemeinsam.",
     "medien": [
      {
       "typ": "karten",
@@ -153,30 +153,30 @@
       "name": "Figuren"
      }
     ],
-    "kommentar": "Wer die Figuren selbst legt, muss jeden Satz genau lesen. Dieselbe Figur Frau kann Mama, Papas Freundin oder eine zweite Mama sein, das erzählt erst der Text.",
+    "kommentar": "Wer die Figuren selbst legt, muss jeden Satz genau lesen. Beim Besuch liest jedes Paar ein zweites Haus und erlebt, dass dieselbe Figur Frau Mama, Freundin oder zweite Mama sein kann.",
     "auftrag": [
-     "9 Minuten und 3 Minuten Vergleich",
-     "Lest die Hinweise und legt die Figuren in euer Haus.",
+     "6 Minuten legen, 4 Minuten Besuch",
+     "Lest die Hinweise, legt die Figuren in euer Haus und prüft dann das Haus der Nachbarn.",
      "Zu zweit, abwechselnd lesen",
-     "Zahl und Punkte auf der Karte, Partnerpaar mit demselben Haus",
-     "Fertig, wenn so viele Figuren liegen, wie die Karte sagt.",
-     "Vergleich mit dem zweiten Paar",
+     "Zahl und Punkte auf der Karte",
+     "Fertig, wenn beide Häuser am Tisch stimmen.",
+     "Besuch beim Nachbarpaar",
      "Hinweiskarte, Haus, Figuren"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Bekommt Toms, Idas oder Jonas' Haus mit zwei oder drei Personen. Liest gemeinsam, zeigt jedes Wort mit dem Finger."
+      "t": "Bekommt Toms, Idas oder Jonas' Haus mit zwei oder drei Personen. Liest gemeinsam und zeigt jedes Wort mit dem Finger."
      },
      {
       "n": "Erweitert",
-      "t": "Bekommt Aylins, Maries oder Felix' Haus. Wer fertig ist, schreibt auf einen Zettel ein eigenes Haus mit drei Sätzen und gibt es dem Nachbarpaar zum Legen."
+      "t": "Bekommt Aylins, Maries oder Felix' Haus. Schreibt, wenn das eigene Haus früh fertig ist, auf einen Zettel ein eigenes Haus mit drei Sätzen für die Nachbarn."
      }
     ]
    },
    {
     "phase": "Unsere Straße",
-    "min": 8,
+    "min": 10,
     "soz": [
      "kl"
     ],
@@ -219,7 +219,7 @@
      3,
      4
     ],
-    "lehrer": "Teilt das Blatt aus und erklärt die Reihenfolge an der Tafel: zuerst Aufgabe 1, dann die Frage zu Paul (ganz unten), dann malen.\nLiest Pauls Satz einmal laut vor.\nZeigt auf die Straße: „Ihr dürft ein Haus als Beispiel nehmen.“\nSetzt sich zu Kindern, die nicht anfangen, und lässt sie auf ein Haus zeigen.",
+    "lehrer": "Teilt das Blatt aus und zeigt die drei Aufgaben der Reihe nach.\nLiest Pauls Satz aus Aufgabe 2 einmal laut vor.\nZeigt auf die Straße: „Ihr dürft ein Haus als Beispiel nehmen.“\nSetzt sich zu Kindern, die nicht anfangen, und lässt sie auf ein Haus zeigen.",
     "kinder": "Ordnen die vier Sätze den Bildern zu.\nSchreiben zu Paul zum Beispiel: „Nein. Ida hat eine Oma. Das ist auch eine Familie.“\nMalen eine ausgedachte Familie und schreiben dazu, wer dazugehört.",
     "medien": [
      {
@@ -236,7 +236,7 @@
     "kommentar": "Die Straße liegt als Belegsammlung vor den Kindern. Deshalb wird aus der Meinung eine Begründung mit Beispiel.",
     "auftrag": [
      "12 Minuten",
-     "Ordne die Bilder zu, antworte Paul und male eine ausgedachte Familie.",
+     "Ordne die Bilder zu, antworte Paul und male dann eine ausgedachte Familie.",
      "Allein, leises Fragen beim Nachbarkind erlaubt",
      "Die Häuserstraße, Satzanfang „Nein, denn bei …“",
      "Fertig, wenn Aufgabe 1 und die Antwort an Paul stehen.",
@@ -285,8 +285,8 @@
    }
   ],
   "material": "12 Umschläge: je 1 gedrucktes Haus, 1 passende Hinweiskarte und 1 Figurensatz\n12 Zettel für eigene Rätsel, Bleistifte, Buntstifte\nTafel, Kreide",
-  "notizen": "Plan B\n– Lesen fällt schwer: Die Lehrkraft liest die Hinweise der Basispaare einmal vor.\n– Zeit knapp: Aufgabe 2 (Malen) in eine freie Zeit verschieben.\nErwartetes Ergebnis\n– Häuser siehe Lösungskarte. Blatt: Mira D, Ben B, Emil A, Lina C. Paul: Nein, Familien sind verschieden; wichtig sind Liebe, Hilfe, Kümmern.\nSensibel\n– Kein Kind wird nach seiner Familie gefragt. Erzählt ein Kind von Trennung oder Tod, ruhig zuhören, nicht nachfragen, später unter vier Augen.\n– Spott über eine Familie sofort freundlich und klar stoppen.",
-  "sachanalyse": "Was alles Familie ist\n– Zu einer Familie gehören mindestens zwei Generationen, es können auch drei oder vier sein [[steinbach]]\n– Neben der Kernfamilie aus Mutter, Vater und Kind, verheiratet oder nicht, gelten auch Einelternfamilien, Stieffamilien, gleichgeschlechtliche, Adoptiv- und Pflegefamilien als Familien [[steinbach]]\n– In Deutschland sind etwa 70 Prozent der Familien mit minderjährigen Kindern Kernfamilien, etwa 15 Prozent Einelternfamilien, etwa 14 Prozent Stieffamilien [[steinbach]]\n– Einelternfamilien, Stieffamilien und Pflegefamilien kamen auch im 18. und 19. Jahrhundert häufig vor, vor allem wegen der geringen Lebenserwartung [[steinbach]]\nWas für Kinder zählt\n– Nach neueren Einschätzungen aus der Kinderpsychologie sind Geborgenheit, soziale Akzeptanz und Entwicklung für eine gesunde Kindheit bedeutsamer als die Familienform [[bietenhard18 68]]\n– Nachhaltig wichtig sind Anerkennung und Zuwendung, die Kinder in der Familie erhalten, unabhängig von ihrer Form [[bietenhard18 68]]\n– In einer ZDF-Studie schätzten sich Kinder, die bei beiden Eltern aufwachsen, häufiger als glücklich ein; auch mehr als die Hälfte der Kinder Alleinerziehender beurteilte ihr Leben als grundsätzlich glücklich [[bietenhard18 68]]\nWerte\n– Menschen unterscheiden sich in Dimensionen wie Alter, Religion und sozialer Herkunft, damit setzen sich Kinder auseinander [[lpslsa26 8]]",
+  "notizen": "Plan B\n– Lesen fällt schwer: Die Lehrkraft liest die Hinweise der Basispaare einmal vor.\n– Zeit knapp: Aufgabe 3 (Malen) in eine freie Zeit verschieben.\nErwartetes Ergebnis\n– Häuser siehe Lösungskarte. Blatt: Mira D, Ben B, Emil A, Lina C. Paul: Nein, Familien sind verschieden; wichtig sind Liebe, Hilfe, Kümmern.\nSensibel\n– Kein Kind wird nach seiner Familie gefragt. Erzählt ein Kind von Trennung oder Tod, ruhig zuhören, nicht nachfragen, später unter vier Augen.\n– Spott über eine Familie sofort freundlich und klar stoppen.",
+  "sachanalyse": "Was alles Familie ist\n– Zu einer Familie gehören mindestens zwei Generationen, es können auch drei oder vier sein [[steinbach]]\n– Neben der Kernfamilie aus Mutter, Vater und Kind, verheiratet oder nicht, gelten auch Einelternfamilien, Stieffamilien, gleichgeschlechtliche, Adoptiv- und Pflegefamilien als Familien [[steinbach]]\n– In Deutschland sind etwa 70 Prozent der Familien mit minderjährigen Kindern Kernfamilien, etwa 15 Prozent Einelternfamilien, etwa 14 Prozent Stieffamilien (Beitrag von 2017) [[steinbach]]\n– Einelternfamilien, Stieffamilien und Pflegefamilien kamen auch im 18. und 19. Jahrhundert häufig vor, vor allem wegen der geringen Lebenserwartung [[steinbach]]\nWas für Kinder zählt\n– Nach neueren Einschätzungen aus der Kinderpsychologie sind Geborgenheit, soziale Akzeptanz und Entwicklung für eine gesunde Kindheit bedeutsamer als die Familienform [[bietenhard18 68]]\n– Nachhaltig wichtig sind Anerkennung und Zuwendung, die Kinder in der Familie erhalten, unabhängig von ihrer Form [[bietenhard18 68]]\n– In einer ZDF-Studie schätzten sich Kinder, die bei beiden Eltern aufwachsen, häufiger als glücklich ein; auch mehr als die Hälfte der Kinder Alleinerziehender beurteilte ihr Leben als grundsätzlich glücklich [[bietenhard18 68]]\nWerte\n– Menschen unterscheiden sich in Dimensionen wie Alter, Religion und sozialer Herkunft, damit setzen sich Kinder auseinander [[lpslsa26 8]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze mit bekannten Wörtern und arbeiten zu zweit nach Schritten. Die Wörter für Verwandte kennen sie aus dem Alltag.",
   "lv": {
    "vw": [
@@ -535,10 +535,10 @@
    "exemplar": "Die sechs Häuser stehen für die vielen Formen des Zusammenlebens. An ihnen lässt sich üben, was auch für andere Unterschiede gilt: genau hinschauen, beschreiben, das Gemeinsame suchen.",
    "zugang": "Jedes Haus ist ein kleines Rätsel. Die Kinder wollen wissen, wer darin wohnt, und lesen deshalb genau. Die Straße macht den Vergleich sichtbar.",
    "bildung": "Bildungsinhalt ist die Einsicht, dass Familien verschieden zusammengesetzt sind und Geborgenheit in vielen Formen möglich ist. Die Kinder erleben, dass auch ihre eigene Familie ohne Erklärung dazugehören darf.",
-   "reduktion": "Ausgewählt sind sechs Formen, darunter Kernfamilie, Einelternfamilie, Stieffamilie, zwei Mütter, Großmutter und Kind sowie drei Generationen. Zahlen, Fachbegriffe wie Regenbogenfamilie und die Gründe für Trennungen bleiben weg. Das Wohnen in einem Haus steht vereinfacht für Zusammengehören, obwohl Familie auch über mehrere Wohnungen reichen kann.",
+   "reduktion": "Ausgewählt sind sechs Formen, Kernfamilie, Einelternfamilie, Stieffamilie, zwei Mütter, Großmutter und Kind sowie drei Generationen. Zahlen, Fachbegriffe wie Regenbogenfamilie und die Gründe für Trennungen bleiben weg. Das Wohnen in einem Haus steht vereinfacht für Zusammengehören, obwohl Familie auch über mehrere Wohnungen reichen kann.",
    "lernaufgabe": "„Lest die Hinweise und legt die richtigen Menschen in euer Haus. Was tut dort jemand für das Kind?“ Die Aufgabe verlangt genaues Lesen und führt ohne Belehrung zum Vergleich der Familien.",
-   "methodik": "Rätsel und Figuren kommen vor dem Gespräch, weil die Kinder sonst nur die eigene Familie als Maßstab hätten. Zu zweit wird abwechselnd gelesen, der Vergleich mit dem zweiten Paar sichert die Lösung ohne die Lehrkraft. Erst die Straße zeigt alle Häuser zusammen. Das Blatt prüft zuletzt jedes Kind einzeln.",
-   "diff": "Alle lesen, legen und vergleichen. Basis bekommt kleine Häuser mit zwei oder drei Personen und liest mit dem Finger mit. Erweitert bekommt Häuser mit vier Personen und erfindet ein eigenes Rätsel. Entschieden wird beim Verteilen nach der Lesesicherheit.",
+   "methodik": "Rätsel und Figuren kommen vor dem Gespräch, weil die Kinder sonst nur die eigene Familie als Maßstab hätten. Zu zweit wird abwechselnd gelesen, der Besuch beim Nachbarpaar sichert die Lösung ohne die Lehrkraft. Erst die Straße zeigt alle Häuser zusammen. Das Blatt prüft zuletzt jedes Kind einzeln.",
+   "diff": "Alle lesen, legen und prüfen ein zweites Haus. Basis bekommt Häuser mit zwei oder drei Personen und liest mit dem Finger mit. Erweitert bekommt Häuser mit vier Personen und erfindet ein eigenes Rätsel. Entschieden wird beim Verteilen nach der Lesesicherheit; am Tisch sitzen je ein Basispaar und ein erweitertes Paar.",
    "schwierig": "Ein Kind sagt „Zwei Mamas gibt es nicht“: ruhig auf Aylins Karte zeigen und sagen, dass es solche Familien gibt. Ein Kind legt für Sara eine Mama: Die Figur Frau bleibt richtig, nach dem Wort im Text fragen. Ein Kind erzählt Belastendes: zuhören, nicht vertiefen, später nachgehen.",
    "momente": "Beim Legen: Begründet das Kind eine Figur mit einem Satz der Karte? Beim Straßengespräch: Sucht es das Gemeinsame oder zählt es nur? Bei Paul: Nennt es ein Haus als Beispiel, und klingt die Antwort wertschätzend?"
   },
@@ -612,9 +612,17 @@
      "typ": "tabelle"
     },
     {
+     "anw": "Paul sagt: „Eine richtige Familie hat Mama, Papa und Kinder.“ Stimmt das? Was ist in jeder Familie wichtig?",
+     "loesung": "Nein, Familien sind verschieden. Wichtig ist, dass man sich lieb hat und sich kümmert.",
+     "niveau": "3",
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Male eine Familie, die oben nicht vorkommt. Sie darf ausgedacht sein. Schreibe darunter, wer dazugehört.",
      "loesung": "Zum Beispiel: Oma, Opa und ein Kind.",
-     "niveau": 2,
+     "niveau": "2",
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
@@ -629,14 +637,6 @@
      "z": 0,
      "lin": "",
      "typ": "zeichnen"
-    },
-    {
-     "anw": "Paul sagt: „Eine richtige Familie hat Mama, Papa und Kinder.“ Stimmt das? Was ist in jeder Familie wichtig?",
-     "loesung": "Nein, Familien sind verschieden. Wichtig ist, dass man sich lieb hat und sich kümmert.",
-     "niveau": 3,
-     "z": 2,
-     "lin": "2",
-     "typ": "aufgabe"
     }
    ],
    "von": "ab:sachunterricht/vielfalt#k2"

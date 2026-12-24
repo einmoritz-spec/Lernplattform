@@ -196,8 +196,8 @@
      3,
      4
     ],
-    "lehrer": "Lässt alle die Hände waschen und Haare zurückbinden.\nVerteilt je Gruppe Mehl, Wasser, zwei Schüsseln und die Rezeptkarte: ein Teig mit Hefe, einer ohne.\nMacht am eigenen Teig vor, wie man ein Stück langsam dünn zieht: „Wie fühlt er sich an? Reißt er sofort?“\nNennt den Namen: Im Weizenteig steckt Kleber, ein Eiweißstoff.\nLässt abdecken, Teig mit Hefe an die warme Stelle.",
-    "kinder": "Wiegen oder schütten die vorbereiteten Mengen, kneten abwechselnd.\nZiehen ein Stück dünn: „Er ist zäh, er dehnt sich wie Gummi.“\nDecken die Schüsseln ab und räumen auf, wischen den Tisch.",
+    "lehrer": "Lässt alle die Hände waschen und Haare zurückbinden.\nVerteilt je Gruppe Mehl, Wasser, zwei Schüsseln und die Rezeptkarte: ein Teig mit Hefe, einer ohne.\nMacht am eigenen Teig vor, wie man ein Stück langsam dünn zieht: „Wie fühlt er sich an? Reißt er sofort?“\nNennt den Namen: Im Weizenteig steckt Kleber, ein Eiweißstoff.\nLässt abdecken, Teig mit Hefe an die warme Stelle.\nGibt Kindern mit Zöliakie oder Weizenallergie eine Aufgabe ohne Mehl: Sie stellen die Uhr, lesen die Rezeptkarte vor und prüfen, dass nur die Hefe anders ist.",
+    "kinder": "Wiegen oder schütten die vorbereiteten Mengen, kneten abwechselnd.\nZiehen ein Stück dünn: „Er ist zäh, er dehnt sich wie Gummi.“\nDecken die Schüsseln ab und räumen auf, wischen den Tisch.\nWer nicht an das Mehl darf, liest vor und prüft.",
     "medien": [
      {
       "typ": "karten",
@@ -328,7 +328,7 @@
    },
    {
     "phase": "Gedankenkette: Von der Hefe zum Loch",
-    "min": 16,
+    "min": 13,
     "soz": [
      "ga"
     ],
@@ -360,7 +360,7 @@
     ],
     "kommentar": "Die Karten zwingen, Ursache und Wirkung zu ordnen. Der Beleg aus dem Versuch bindet jede Aussage an eine Beobachtung.",
     "auftrag": [
-     "16 Minuten",
+     "13 Minuten",
      "Legt die Kette und nennt einen Beweis aus dem Versuch.",
      "In Vierergruppen",
      "Anfang und Ende gezeigt, Ballontabelle",
@@ -381,7 +381,7 @@
    },
    {
     "phase": "Aufschneiden und erklären",
-    "min": 8,
+    "min": 11,
     "soz": [
      "ga",
      "ea"
@@ -410,7 +410,7 @@
     ],
     "kommentar": "Das Schnittbild ist der Beweis, auf den alles zielt. Erst jetzt schreibt jedes Kind die Erklärung allein.",
     "auftrag": [
-     "8 Minuten",
+     "11 Minuten",
      "Zeichne beide Fladen von innen und erkläre die Löcher.",
      "Allein, Gespräch in der Gruppe erlaubt",
      "Wörter an der Tafel, Kettenkarten",
@@ -460,7 +460,7 @@
     "kommentar": "Die alten Vermutungen dürfen sich ändern, das wird sichtbar gewürdigt. Die Frage nach der Fairness sichert die Methode."
    }
   ],
-  "material": "Je Gruppe (6): 3 PET-Flaschen 0,5 l, 3 latexfreie Ballons, Trichter, Messbecher, Teelöffel, 1 Schüssel kaltes Wasser, 60 cm Schnur, Lineal, Tablett\nJe Gruppe: 200 g Weizenmehl (2 x 100 g), 2 Prisen Salz, 120 ml lauwarmes Wasser, 2 Schüsseln, 2 Tücher\nInsgesamt: etwa 24 Teelöffel Trockenhefe (14 Päckchen), 36 Teelöffel Zucker, 2 Thermoskannen lauwarmes Wasser (etwa 35 °C), kaltes Wasser aus dem Kühlschrank\nBackofen, 2 Bleche, Backpapier, 1 Brotmesser, 1 Hefebrot und 1 Mehl-Wasser-Fladen als Einstieg, Reinigungstücher",
+  "material": "Je Gruppe (6): 3 PET-Flaschen 0,5 l, 3 latexfreie Ballons, Trichter, Messbecher, Teelöffel, 1 Schüssel kaltes Wasser, 60 cm Schnur, Lineal, Tablett\nJe Gruppe: 200 g Weizenmehl (2 x 100 g), 2 Prisen Salz, 120 ml lauwarmes Wasser, 2 Schüsseln, 2 Tücher\nInsgesamt: etwa 24 Teelöffel Trockenhefe (14 Päckchen), 36 Teelöffel Zucker, 2 Thermoskannen lauwarmes Wasser (etwa 35 °C), kaltes Wasser aus dem Kühlschrank\nFür die Reserve: 100 g Maismehl und etwas Weizenteig\nBackofen, 2 Bleche, Backpapier, 1 Brotmesser, 1 Hefebrot und 1 Mehl-Wasser-Fladen als Einstieg, Reinigungstücher",
   "notizen": "Plan B\n– Kein Ofen: Fladen nach der Stunde backen oder vorgebackene zeigen.\n– Ballon bleibt klein: Flaschen länger stehen lassen, am Fenster oder auf der Heizung.\nErwartetes Ergebnis\n– A bläht sich am stärksten, B und C deutlich weniger. Der Hefefladen ist höher und hat Löcher.\nSicherheit\n– Flaschen nie zuschrauben. Ballons nicht mit dem Mund aufblasen.\n– Kein heißes Wasser, nur Erwachsene am Ofen und am Messer.\n– Vorher Unverträglichkeiten klären: Kinder mit Zöliakie oder Weizenallergie fassen kein Mehl an und kosten nicht.\n– Keinen rohen Teig essen.",
   "sachanalyse": "Aus Mehl wird Teig\n– Gluten, ein Eiweißstoff vieler Getreidearten, sorgt zusammen mit Flüssigkeit für die klebrige Konsistenz des Teiges [[dwgluten]]\n– Der hohe Gehalt an Klebereiweiß macht Weizenmehl zur idealen Basis von Brot und Backwaren [[laf 9]]\n– Gerste mangelt es an Klebereiweiß, sie ist zum Backen wenig geeignet [[laf 10]]\n– Bei Weizenmehl quellen vor allem Klebereiweiß und Stärke und bilden ein netzartiges Teiggerüst [[spbrot]]\nLockerung\n– Ein Treibmittel wie Hefe oder Backpulver wird dem Teig beigemengt, damit er locker wird [[dwtreib]]\n– Der Hefepilz ist ein einzelliger Schlauchpilz, der Zucker in Alkohol und Kohlensäure aufspaltet [[dwhefpi]]\n– Sauerteig lockert das Brot und gibt ihm einen säuerlichen Geschmack [[dwsauert]]\nIm Ofen\n– Beim Backen entsteht zunächst verstärkt Gas [[spbrot]]\n– Die Stärke verkleistert und der Kleber denaturiert [[spbrot]]\n– Denaturieren heißt: Eiweißstoffe werden zum Beispiel durch Erhitzen verändert und gerinnen [[dwdenat]]\nVerträglichkeit\n– Bei Zöliakie wird Gluten nicht vertragen, schon kleinste Mengen können die Dünndarmschleimhaut entzünden [[iqzoel]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Anleitungen, messen in Zentimetern und arbeiten in Gruppen mit Aufgaben. Hefe haben viele schon beim Backen gesehen.",
@@ -532,11 +532,11 @@
     "tage": 14
    },
    {
-    "t": "Probelauf: Flaschen mit 4 g Hefe, 10 g Zucker und 150 ml Wasser bei 35 °C und aus dem Kühlschrank ansetzen, nach 30 und 45 Minuten messen. B und C müssen klar kleiner sein",
+    "t": "Probelauf: Flaschen mit 4 g Hefe, 10 g Zucker und 150 ml Wasser bei 35 °C und aus dem Kühlschrank ansetzen, nach 20 und 30 Minuten messen. B und C müssen klar kleiner sein",
     "tage": 3
    },
    {
-    "t": "Probeteig aus 100 g Mehl 25 Minuten gehen lassen, 1 cm flach drücken, bei etwa 220 °C backen. Die Backzeit soll höchstens 12 Minuten sein",
+    "t": "Probeteig aus 100 g Mehl 15 Minuten gehen lassen, 1 cm flach drücken, bei etwa 220 °C backen. Die Backzeit soll höchstens 12 Minuten sein",
     "tage": 3
    },
    {
@@ -557,7 +557,7 @@
     "id": "k1",
     "name": "Anleitung Flaschenversuch",
     "art": "text",
-    "text": "1. Beschriftet die drei Flaschen mit A, B und C.\n2. In jede Flasche: 1 Teelöffel Trockenhefe (Trichter).\n3. In A und C: 2 Teelöffel Zucker.\n4. In A und B: 150 ml lauwarmes Wasser. In C: 150 ml kaltes Wasser.\n5. Ballon sofort über den Hals ziehen. Nie zuschrauben!\n6. Flasche sanft schwenken. A und B auf das warme Brett, C in die Schüssel mit kaltem Wasser.\n\nNur eine Sache ist anders: Das macht den Versuch fair."
+    "text": "1. Beschriftet die drei Flaschen mit A, B und C.\n2. In jede Flasche: 1 Teelöffel Trockenhefe (Trichter).\n3. In A und C: 2 Teelöffel Zucker.\n4. In A und B: 150 ml lauwarmes Wasser. In C: 150 ml kaltes Wasser.\n5. Ballon sofort über den Hals ziehen. Nie zuschrauben!\n6. Flasche sanft schwenken. A und B an einen warmen Platz, C in die Schüssel mit kaltem Wasser.\n\nNur eine Sache ist anders: Das macht den Versuch fair."
    },
    {
     "id": "k2",
@@ -629,7 +629,7 @@
     "id": "k5",
     "name": "Lösungen",
     "art": "text",
-    "text": "Ballons: A am größten, B und C klein oder schlaff (nach Probelauf ergänzen).\nZucker prüfen: A und B. Wärme prüfen: A und C.\nKette: 1 Hefe bekommt Zucker, Wasser, Wärme. 2 Gas. 3 Teig hält es fest. 4 Teig wird groß. 5 Ofen: fest. 6 Löcher. Die Bäckerkarte passt nicht.\nKalte Flasche: Hefe ist nicht tot, sie arbeitet in der Kälte langsam. Probe: Flasche in lauwarmes Wasser stellen. Wächst der Ballon, lebt die Hefe."
+    "text": "Ballons: A am größten, B und C deutlich kleiner oder schlaff.\nZucker prüfen: A und B. Wärme prüfen: A und C.\nKette: 1 Hefe bekommt Zucker, Wasser, Wärme. 2 Gas. 3 Teig hält es fest. 4 Teig wird groß. 5 Ofen: fest. 6 Löcher. Die Bäckerkarte passt nicht.\nKalte Flasche: Hefe ist nicht tot, sie arbeitet in der Kälte langsam. Probe: Flasche in lauwarmes Wasser stellen. Wächst der Ballon, lebt die Hefe."
    }
   ],
   "reserve": {
@@ -646,8 +646,8 @@
    "tz": [
     3
    ],
-   "lehrer": "Knetet selbst einen kleinen Teig aus Maismehl und Wasser und daneben Weizenteig.\nFragt: „Zieht euer Teig und dieser. Warum braucht man für lockeres Brot Weizen oder Roggen mit Hefe oder Sauerteig?“",
-   "kinder": "Ziehen beide vorsichtig und vergleichen: Der Maisteig reißt, der Weizenteig dehnt sich.\nVermuten: „Ohne Kleber bleibt das Gas nicht drin.“",
+   "lehrer": "Knetet selbst einen kleinen Teig aus Maismehl und Wasser und legt daneben ein Stück Weizenteig.\nZieht langsam an beiden Teigen und fragt: „Was ist anders? Welcher Teig kann das Gas besser festhalten?“\nFragt: „Womit würdet ihr ein Brot mit vielen Löchern backen?“",
+   "kinder": "Ziehen beide Teige vorsichtig und vergleichen: Der Maisteig reißt, der Weizenteig dehnt sich.\nVermuten: „Ohne Kleber bleibt das Gas nicht gut drin.“\nSagen: „Mit Weizenmehl, weil sein Teig sich dehnt.“",
    "medien": [
     {
      "typ": "frei",
@@ -665,7 +665,7 @@
    "bildung": "Bildungsinhalt ist die Einsicht, dass Dinge im Alltag von winzigen Lebewesen und von Wärme verändert werden und man Ursachen prüfen kann. Die Kinder erleben sich als Forschende, deren Vermutung durch Messen bestätigt oder widerlegt wird.",
    "reduktion": "Aus dem Stoffwechsel der Hefe bleibt nur: Sie braucht Zucker und bildet ein Gas. Der Alkohol, Enzyme und die Stärkeverwandlung bleiben weg. „Kleber“ steht für das Klebereiweiß. Sauerteig wird nur genannt. Die Vereinfachung ist richtig, weil sie die sichtbaren Wirkungen erklärt.",
    "lernaufgabe": "„Findet heraus, wer die Löcher ins Brot macht. Prüft es an drei Flaschen und zwei Teigen.“ Die Aufgabe verbindet Vermuten, Handeln und Erklären, und jedes Teilergebnis gehört zur Kette.",
-   "methodik": "Die Flaschen werden zuerst angesetzt, damit die Wartezeit mit dem Teig gefüllt ist. Gemessen wird nach etwa einer halben Stunde, dann ist der Unterschied deutlich. Die Kette kommt während des Backens, das Schnittbild danach. So liegt die Erklärung vor dem Beweis und wird an ihm geprüft.",
+   "methodik": "Die Flaschen werden zuerst angesetzt, damit die Wartezeit mit dem Teig gefüllt ist. Gemessen wird nach gut zwanzig Minuten, wenn der Probelauf dann schon einen deutlichen Unterschied gezeigt hat. Die Kette kommt während des Backens, das Schnittbild danach. So liegt die Erklärung vor dem Beweis und wird an ihm geprüft.",
    "diff": "Alle bauen den Versuch, kneten, messen und zeichnen. Basis arbeitet mit Anleitungskarte, vergleicht zuerst mit den Augen und legt die Kette mit gezeigtem Anfang und Ende. Erweitert prüft die Fairness und die kalte Flasche und begründet jeden Schritt der Kette mit „deshalb“. Entschieden wird beim Ansetzen: Wer die Karte sicher liest, bekommt die Zusatzfrage.",
    "schwierig": "Der Ballon auf B wächst auch etwas: Vergleichen statt „gar nichts“, es zählt der Unterschied. Die Gruppe öffnet oder schüttelt die Flasche heftig: Ballon festhalten, neu aufziehen. Ein Kind sagt „Luft macht die Löcher“: auf Flasche A und B zeigen und fragen, warum dieselbe Luft verschieden wirkt.",
    "momente": "Beim Ansetzen: Nennt das Kind, was gleich bleibt? Beim Messen: Vergleicht es zwei Flaschen, um eine Frage zu beantworten? Beim Schreiben: Kommt das Gas und das Festhalten im Teig in einem Satz vor?"

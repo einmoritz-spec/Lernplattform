@@ -46,7 +46,7 @@
      "subj": "Der Schüler",
      "bed": "mit den Ursachenkarten in der Vierergruppe",
      "mass": "mit einem „weil“-Satz",
-     "inhalt": "neun Ursachen den Spalten „eigenes Tun“, „Start oder Pech“ und „Regeln“",
+     "inhalt": "neun Ursachen den Spalten „eigenes Tun“, „Start, Pech oder Glück“ und „Regeln“",
      "op": "zuordnen"
     },
     "th": [
@@ -177,7 +177,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Fragt: „Lina und Bo haben gleich viel gewürfelt. Woran lag es?“\nVerteilt je Gruppe drei Spaltenschilder und neun Ursachenkarten.\nErklärt: „Legt jede Karte in eine Spalte. Passt eine in zwei, legt sie dazwischen.“\nGeht herum und fragt: „Kann ein Kind das selbst ändern? Wer könnte es ändern?“\nBespricht zwei strittige Karten und fragt nach den Regeln: „Wer macht Regeln und Gesetze?“",
+    "lehrer": "Fragt: „Lina und Bo haben gleich viel gewürfelt. Woran lag es?“\nVerteilt je Gruppe drei Spaltenschilder und neun Ursachenkarten.\nErklärt: „Legt jede Karte in eine Spalte. Passt eine in zwei, legt sie dazwischen.“\nGeht herum und fragt: „Kann ein Kind das selbst ändern? Wer könnte es ändern?“\nFragt zur Karte „Behinderung“: „Was macht es schwer, und wer kann Hindernisse wegräumen?“\nBespricht zwei strittige Karten und fragt nach den Regeln: „Wer macht Regeln und Gesetze?“",
     "kinder": "Lesen die Karten reihum und legen sie mit Begründung: „Krank werden ist Pech.“\nStreiten etwa über „Ausbildung zu Ende machen“: eigenes Tun, aber auch Start.\nSagen: „Regeln machen Erwachsene, zum Beispiel im Bundestag.“",
     "medien": [
      {
@@ -260,8 +260,8 @@
      2,
      3
     ],
-    "lehrer": "Fragt: „Was davon kann ein Kind selbst? Was nur Erwachsene oder der Staat?“\nStellt vor: Seit Juli 2026 gibt es in Deutschland die Grundsicherung für Arbeitsuchende, eine Hilfe vom Staat.\nFragt: „Ist es gerecht, dass Lina weiter vorn ist? Warum?“\nBittet um ein Schlusswort: „Heute habe ich mich gefragt …“",
-    "kinder": "Nennen: „Ich kann üben.“ „Eine Hilfe vom Staat macht der Staat.“\nUrteilen unterschiedlich, etwa: „Ungerecht, weil Bo nichts dafür kann.“\nSagen ihr Schlusswort.",
+    "lehrer": "Fragt: „Was davon kann ein Kind selbst? Was nur Erwachsene oder der Staat?“\nErklärt: „Für Menschen, die Arbeit suchen, gibt es eine Hilfe vom Staat. Seit Juli 2026 heißt sie Grundsicherung und nicht mehr Bürgergeld.“\nFragt: „Ist es gerecht, dass Lina weiter vorn ist? Warum?“\nWiederholt die Daumenprobe zum Satz vom Anfang und fragt: „Wer hält den Daumen jetzt anders? Warum?“\nBittet um ein Schlusswort: „Heute habe ich mich gefragt …“",
+    "kinder": "Nennen: „Ich kann üben.“ „Für eine Hilfe vom Staat sorgt der Staat.“\nUrteilen unterschiedlich, etwa: „Ungerecht, weil Bo nichts dafür kann.“\nZeigen noch einmal den Daumen und nennen, was sich geändert hat.\nSagen ihr Schlusswort.",
     "medien": [
      {
       "typ": "karten",
@@ -273,7 +273,7 @@
    }
   ],
   "material": "Je Gruppe (6 Gruppen): 1 Blatt Spielplan und Protokoll, 1 Würfel, 2 Spielfiguren oder Plättchen in zwei Farben, 2 Startkarten, 10 Rundenkarten, 9 Ursachenkarten, 3 Spaltenschilder\nJe Kind: Blatt „Mein Satz“\nTafel mit dem Satz „Wer sich anstrengt, verdient viel.“",
-  "notizen": "Plan B\n– Zeit knapp: nur vier Runden spielen (Runde 4 weglassen). Dann beträgt der Vorsprung 11 statt 9.\n– Gruppe streitet ums Würfeln: reihum würfeln.\nErwartetes Ergebnis\n– Nach fünf Runden liegt Lina in jeder Gruppe genau 9 Felder vorn: Start 3 Felder, Karten Lina +3, Bo −3.\n– Spalten: eigenes Tun: Üben, Ausbildung. Start oder Pech: Behinderung, wenig Geld, krank, Betrieb. Regeln: Mindestlohn, Grundsicherung. Die Nachbarin ist Hilfe durch Menschen und darf zwischen den Spalten liegen.\nSensibel\n– Niemand berichtet über Geld zu Hause. Keine Figur wird einem Kind zugeteilt. Aussagen wie „faul“ sachlich prüfen: „Wird Anstrengung immer belohnt?“ Nach der Stunde Kinder in belasteter Lage im Blick behalten.",
+  "notizen": "Plan B\n– Zeit knapp: nur vier Runden spielen (Runde 4 weglassen). Dann beträgt der Vorsprung 11 statt 9.\n– Gruppe streitet ums Würfeln: reihum würfeln.\nErwartetes Ergebnis\n– Nach fünf Runden liegt Lina in jeder Gruppe genau 9 Felder vorn: Start 3 Felder, Karten Lina +3, Bo −3.\n– Spalten: eigenes Tun: Üben, Ausbildung. Start, Pech oder Glück: Behinderung, wenig Geld, krank, Betrieb. Regeln: Mindestlohn, Grundsicherung. Die Nachbarin ist Glück für Bo. Wer sie mit Begründung zu „eigenes Tun“ oder zwischen die Spalten legt, erklärt warum.\nSensibel\n– Niemand berichtet über Geld zu Hause. Keine Figur wird einem Kind zugeteilt. Aussagen wie „faul“ sachlich prüfen: „Wird Anstrengung immer belohnt?“ Nach der Stunde Kinder in belasteter Lage im Blick behalten.",
   "sachanalyse": "Ungleichheit\n– Soziale Ungleichheit entsteht, wenn wichtige Dinge wie Einkommen oder Bildung dauerhaft ungleich verteilt sind und daraus Vor- und Nachteile folgen [[kleepar20 161–162]]\n– Manche Merkmale kann man kaum beeinflussen, etwa Herkunft oder Behinderung, andere sind prinzipiell veränderbar, etwa Bildung oder Beruf [[kleepar20 162]]\n– Wichtige Bereiche der Ungleichheit sind auch Wohnen, Arbeit und Gesundheit [[kleepar20 162]]\nWas Kinder denken\n– In einer Erhebung erklärten Kinder Armut vor allem mit Arbeit und Anstrengung, manche nannten Faulheit [[kleepar20 168]]\n– Die politische Seite scheint für Kinder besonders abstrakt zu sein, obwohl dort viel Mitwirkung möglich ist [[kleepar20 169]]\n– Unterricht soll keine Erklärung als die richtige vorgeben, sondern mehrere Ursachen zeigen [[kleepar20 167]]\n– Nur ein Drittel befragter Kinder fand es gerecht, dass Familien wenig oder viel Geld haben, Kinder aus benachteiligten Schichten urteilten deutlich als ungerecht [[biethand18 285]]\nRechte und Hilfen\n– Kinder haben das Recht, gesund zu leben, Geborgenheit zu finden und keine Not zu leiden [[mkr 2]]\n– Die Grundsicherung für Arbeitsuchende gilt seit dem 1. Juli 2026 und löst das Bürgergeld ab [[bmasg]]",
   "lernvoraussetzungen": "Die Kinder können kurze Ereignissätze lesen, bis 50 vorwärts und rückwärts zählen und in der Gruppe Rollen übernehmen. Begründungen mit „weil“ sind bekannt.",
   "lv": {
@@ -481,7 +481,7 @@
       "r": ""
      },
      {
-      "v": "Start oder Pech",
+      "v": "Start, Pech oder Glück",
       "r": ""
      },
      {
@@ -532,7 +532,7 @@
   },
   "ziele": [
    "Der Schüler kann am Spielplan mit gleichen Würfen für beide Figuren durch Ablesen und Vergleichen der Endfelder den Vorsprung einer Figur bestimmen.",
-   "Der Schüler kann mit den Ursachenkarten in der Vierergruppe mit einem „weil“-Satz neun Ursachen den Spalten „eigenes Tun“, „Start oder Pech“ und „Regeln“ zuordnen.",
+   "Der Schüler kann mit den Ursachenkarten in der Vierergruppe mit einem „weil“-Satz neun Ursachen den Spalten „eigenes Tun“, „Start, Pech oder Glück“ und „Regeln“ zuordnen.",
    "Der Schüler kann am Satz „Wer sich anstrengt, verdient viel.“ mit mindestens zwei Gründen beurteilen, ob Anstrengung allein über den Verdienst entscheidet."
   ]
  },

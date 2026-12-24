@@ -136,7 +136,7 @@
    },
    {
     "phase": "Zuchtbetrieb in der Gruppe",
-    "min": 15,
+    "min": 14,
     "soz": [
      "ga"
     ],
@@ -163,7 +163,7 @@
     ],
     "kommentar": "Die Kinder entscheiden selbst und erleben: Die Würfel sind Zufall, die Auswahl nicht.",
     "auftrag": [
-     "14 Minuten",
+     "13 Minuten",
      "Züchtet über vier Generationen und zeichnet eure Sorte.",
      "Vierergruppe mit Rollen",
      "Würfelplan im Kasten",
@@ -184,7 +184,7 @@
    },
    {
     "phase": "Ohne Auswahl: die Zufallsreihe",
-    "min": 8,
+    "min": 7,
     "soz": [
      "kl"
     ],
@@ -196,7 +196,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Schreibt die besten Zahlen aller Gruppen an.\nStartet eine Vergleichsreihe: Zwei Kinder ziehen blind je einen Zufallszettel als Eltern, vier Kinder würfeln. Die vier Zahlen kommen auf neue Zettel, wieder werden blind zwei gezogen. Vier Runden.\nFragt: „Was ist anders? Kann auch Zufall einmal hoch kommen?“\nSchreibt das Ergebnis daneben.",
+    "lehrer": "Schreibt die besten Zahlen aller Gruppen an.\nStartet eine Vergleichsreihe: Zwei Kinder ziehen blind je einen Zufallszettel als Eltern, vier Kinder würfeln. Die vier Zahlen kommen auf neue Zettel. Die alten kommen weg, aus den neuen werden wieder blind zwei gezogen. Vier Runden.\nFragt: „Was ist anders? Kann auch Zufall einmal hoch kommen?“\nSchreibt das Ergebnis daneben.",
     "kinder": "Ziehen, würfeln, vergleichen.\nStellen fest: „Ohne Auswählen bleibt es meist kleiner.“ Manchmal steigt die Zahl trotzdem, das ist Glück.",
     "medien": [
      {
@@ -262,7 +262,7 @@
    },
    {
     "phase": "Reflexion: Weil ich ausgewählt habe",
-    "min": 5,
+    "min": 7,
     "soz": [
      "kl",
      "ea"
@@ -291,7 +291,7 @@
     "kommentar": "Der Satz verbindet Spiel und echte Pflanze."
    }
   ],
-  "material": "Je Gruppe (6): 1 Würfel, je Kind 1 Zuchtprotokoll\nLehrkraft: 1 Kohlrabi, 1 Brokkoli, 1 Weißkohl, Kohlfamilien-Karten, 1 großer Würfel, 8 Zufallszettel, 2 Saatgutkarten je Paar, Tafelbild",
+  "material": "Je Gruppe (6): 1 Würfel, je Kind 1 Zuchtprotokoll\nLehrkraft: 1 Kohlrabi, 1 Brokkoli, 1 Weißkohl, Kohlfamilien-Karten, 1 großer Würfel, 4 Startzettel, 16 leere Zettel, 2 Saatgutkarten je Paar, Tafelbild",
   "notizen": "Plan B\n– Kein Gemüse: Bilder der Kohlfamilie nutzen.\n– Zeit knapp: nur drei Generationen.\nErwartete Ergebnisse\n– Mit Auswahl liegt die beste Zahl nach vier Generationen meist bei 4 bis 6, höher geht es nicht.\n– Die Zufallsreihe liegt meist bei 2 bis 4. Etwa in jedem fünften Fall erreicht sie das Ergebnis einer Zuchtgruppe.\nOrganisation\n– Gemüse nur anschauen, nicht kosten. Würfel im Becher rollen.\n– Das Spiel vereinfacht: In Wirklichkeit erben Pflanzen von beiden Eltern viele Merkmale zugleich.",
   "sachanalyse": "Vom Wildkohl zur Sorte\n– Der Klippenkohl gilt als Urform aller Kohlsorten; Kohlrabi, Brokkoli und Rosenkohl wurden aus dieser Wildpflanze gezüchtet [[lkb 51]]\n– Wahrscheinlich wählten schon die ersten sesshaften Bauern gezielt Pflanzen mit erwünschten Eigenschaften aus [[lkb 51]]\n– Sie säten deren Samen wieder aus und ließen erneut nur die passenden Pflanzen blühen; durch mehrfache Auslese entstand eine neue Sorte [[lkb 51]]\n– Die ersten Bauern wurden vor etwa 10 000 Jahren sesshaft [[lkb 183]]\nSaatgut\n– Pflanzen einer samenfesten Sorte haben bei Fortpflanzung untereinander wieder die Sorteneigenschaften [[lkb 51]]\n– F1-Saatgut muss immer wieder neu vom Züchter gekauft werden [[lkb 50]]\n– Aus Früchten von F1-Sorten lässt sich kein brauchbares Saatgut selbst gewinnen [[lkb 52]]\n– Saatgut vieler alter Sorten darf ohne Zulassung nicht mehr gehandelt werden, sie verschwinden weitgehend aus dem Anbau [[lkb 52]]\n– Vereine und Initiativen tragen zur Erhaltung der Sortenvielfalt bei [[lkb 52]]\nWelcher Teil wird genutzt\n– Beim Brokkoli essen wir die Blütenstände, beim Kohlrabi die verdickte Sprossachse [[laf 62]]",
   "lernvoraussetzungen": "Die Kinder kennen die Pflanzenteile Stängel, Blatt und Blüte und wissen, dass aus Samen neue Pflanzen wachsen. Sie können mit Zahlen bis 6 plus und minus 1 rechnen und in Gruppen mit Rollen arbeiten.",
@@ -358,7 +358,7 @@
     "tage": 2
    },
    {
-    "t": "Zufallszettel in einen Becher legen",
+    "t": "Startzettel in einen Becher legen, 16 leere Zettel bereitlegen",
     "tage": 0
    }
   ],
@@ -395,7 +395,7 @@
    },
    {
     "id": "k2",
-    "name": "Zufallszettel für die Vergleichsreihe",
+    "name": "Startzettel für die Vergleichsreihe",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
@@ -418,26 +418,6 @@
      },
      {
       "v": "1",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "1",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "2",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "1",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "2",
       "r": "",
       "bild": ""
      }
@@ -590,8 +570,8 @@
      "zl": 6,
      "sp": 5,
      "kopf": true,
-     "zh": 7,
-     "kh": 8,
+     "zh": 6.5,
+     "kh": 7,
      "align": "mitte",
      "breiten": "eigen",
      "spB": "38, 34, 34, 34, 34",
@@ -604,11 +584,11 @@
      "titel": "Würfeln",
      "stil": "tipp",
      "align": "links",
-     "text": "Pflanze 1, 2 starten mit der Zahl des 1. Kreises, 3, 4 mit der des 2.\nWürfel: 1, 2 minus 1. 3, 4 gleich. 5, 6 plus 1. Nie unter 1."
+     "text": "Pflanze 1, 2: Kinder des 1. Kreises. Pflanze 3, 4: Kinder des 2.\nJe Kind würfeln: 1, 2: Elternzahl minus 1. 3, 4: gleich. 5, 6: plus 1. Nie unter 1."
     },
     {
      "typ": "aufgabe",
-     "anw": "Zeichnet eure Sorte nach Generation 4.",
+     "anw": "Zeichne eure Sorte nach Generation 4.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -616,9 +596,9 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 70' width='700' height='70' font-family='sans-serif'%3E%3Crect x='4' y='4' width='692' height='62' fill='white' stroke='black' stroke-width='3'/%3E%3C/svg%3E",
-     "ratio": 0.1,
-     "breite": 70,
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 56' width='700' height='56' font-family='sans-serif'%3E%3Crect x='4' y='4' width='692' height='48' fill='white' stroke='black' stroke-width='3'/%3E%3C/svg%3E",
+     "ratio": 0.08,
+     "breite": 60,
      "align": "mitte",
      "rahmen": false,
      "unter": "",

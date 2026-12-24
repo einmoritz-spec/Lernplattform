@@ -1,0 +1,567 @@
+{
+ "thema": "mathe/koerper",
+ "titel": "Blind geknetet: Fühlst du, ob es ein Würfel wird?",
+ "kurz": "Die Kinder ertasten Körper unter einem Tuch, formen sie mit Knete nach und spüren dabei, was flach, gebogen und spitz ist.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Körper aus Knete formen und dabei flache und gebogene Flächen, Ecken und Kanten unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "Körper formen (z. B. mit Knete)"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute forme ich Körper und merke mit den Händen, was flach, rund und spitz ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Tasten im Fühlbeutel",
+     "mass": "durch Zeigen oder mit den Wörtern flach, rund und spitz",
+     "inhalt": "die Flächen und Ecken eines Körpers",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten zum Zeigen",
+     "erw": "mit einem ganzen Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Knete nach dem Ertasten",
+     "mass": "erkennbar",
+     "inhalt": "einen Würfel mit flachen Flächen und Ecken",
+     "op": "formen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Holzwürfel unter dem Tuch zum Nachfühlen",
+     "erw": "auch einen Quader oder eine Pyramide nach mündlicher Beschreibung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Holzwürfel und am eigenen Knetkörper",
+     "mass": "mit Knetpunkten richtig",
+     "inhalt": "Ecken und Flächen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "Ecke für Ecke mit dem Finger",
+     "erw": "mit der Anzahl 8 Ecken und 6 Flächen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Umformen der Knetkugel",
+     "mass": "durch Zeigen oder Sprechen",
+     "inhalt": "den Unterschied zwischen Kugel, Walze und Würfel",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen der Handbewegung",
+     "erw": "mit den Wörtern flach und gebogen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was steckt im Beutel?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt ein Kind in den Fühlbeutel greifen, die anderen sehen nichts.\n„Sag nur, was deine Hand fühlt: flach, rund oder spitz. Zeig dazu die Karte.“\nDie Klasse zeigt auf eines der großen Körperbilder. Erst dann kommt der Körper heraus.\nWiederholt mit Würfel, Kugel und Walze. Nimmt jedes Mal ein anderes Kind.",
+    "kinder": "Tasten und sagen: „Flach. Spitz.“\nZeigen auf ein Körperbild und begründen: „Weil es Ecken hat.“\nFreuen sich, wenn der Körper passt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Fühlbeutel, je 1 Würfel, Kugel, Walze (Dose oder Kerze ohne Docht)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Körperbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fühlkarten"
+     }
+    ],
+    "kommentar": "Die drei Wörter flach, rund und spitz sind Wortschatz zum Anfassen. Weil nichts zu sehen ist, muss die Hand genau prüfen."
+   },
+   {
+    "phase": "Unter dem Tuch: Fühlen und nachkneten",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Legt jedem Paar einen Holzwürfel unter ein Tuch: „Nur die Hände dürfen ihn sehen.“\nEin Kind fühlt, dann das andere. „Zählt leise mit den Fingern die Ecken.“\nGibt jedem Kind eine Knetkugel: „Knete, was du gefühlt hast. Du darfst noch einmal unters Tuch.“\nFragt leise: „Was muss die Hand tun, damit es flach wird?“",
+    "kinder": "Fühlen abwechselnd unter dem Tuch.\nDrücken, klopfen die Knete auf den Tisch und streichen die Seiten glatt.\nFühlen noch einmal und bessern nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Holzwürfel, 1 Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Kugel Knete (etwa tischtennisballgroß), Unterlage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Körperschild fürs Paar"
+     }
+    ],
+    "kommentar": "Das Kneten ohne zu sehen verlangt eine innere Vorstellung. Das Nachfühlen ist erlaubt, damit niemand aufgibt.",
+    "auftrag": [
+     "10 Minuten",
+     "Fühle den Würfel unter dem Tuch und knete ihn nach.",
+     "Zu zweit, jedes Kind knetet selbst",
+     "Unter das Tuch greifen ist erlaubt",
+     "Fertig, wenn dein Würfel sechs flache Seiten hat.",
+     "Später unter dem Tuch hervor vergleichen",
+     "Knete und Holzwürfel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fühlen den Würfel mit beiden Händen und kneten ihn. Sie dürfen so oft nachfühlen, wie sie möchten, und bekommen die drei Karten mit den Körperbildern daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fühlen zuerst nur einmal. Wer fertig ist, knetet nach einer Beschreibung der Lehrkraft, zum Beispiel: „Er hat sechs flache Seiten, vier sind lang und zwei klein.“"
+     }
+    ]
+   },
+   {
+    "phase": "Nachschauen: Stimmt es?",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Lässt das Tuch wegnehmen: „Vergleicht. Sind alle Seiten gleich? Wo sind die Ecken?“\nZeigt Knetpunkte in anderer Farbe: „Klebt auf jede Ecke einen Punkt. Zählt laut.“\nZählt am großen Würfel mit: „1, 2, 3, 4 oben und 5, 6, 7, 8 unten.“\nFragt: „Wo ist eine Kante?“ und lässt mit dem Finger darüberfahren.",
+    "kinder": "Vergleichen und sagen: „Meiner ist schief. Ich drücke hier noch.“\nSetzen 8 Punkte und zählen gemeinsam bis 8.\nFahren mit dem Finger an einer Kante entlang und sagen „Kante“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Holzwürfel, Knetwürfel, kleine Knetpunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten Ecke, Kante, Fläche"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem echten Würfel zeigt, was noch fehlt. Acht Punkte machen die Anzahl zählbar, ohne dass ein Kind lesen muss.",
+    "auftrag": [
+     "8 Minuten",
+     "Vergleicht und setzt Punkte auf die Ecken.",
+     "Zu zweit, erst eins zählt, dann das andere",
+     "Großer Würfel zum Zählen",
+     "Fertig, wenn auf jeder Ecke ein Punkt sitzt.",
+     "Das Partnerkind zählt nach",
+     "Knetwürfel und Punkte"
+    ]
+   },
+   {
+    "phase": "Aus der Kugel wird eine Walze",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt eine Kugel: „Wie bekommt die Kugel flache Stellen? Und wie wird daraus eine lange Walze?“\nMacht vor: rollen, an beiden Enden klopfen. Gibt jedem Paar eine dritte Knetkugel: Ein Kind nimmt sie für die Kugel, das andere rollt seinen Würfel rund und formt daraus die Walze.\n„Legt auf eure drei Karten: die Kugel, die Walze und den Würfel.“\nFragt: „Welche Stellen sind gebogen? Welche flach?“",
+    "kinder": "Rollen mit beiden Händen und klopfen die Enden auf den Tisch.\nLegen die drei Körper auf die Bilder.\nSagen: „Die Walze hat zwei flache Enden und in der Mitte eine gebogene Seite.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 weitere Kugel Knete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Körperschild fürs Paar"
+     }
+    ],
+    "kommentar": "Die Kinder sehen dieselbe Knete als drei Körper. So wird klar, dass die Form die Eigenschaften macht und nicht das Material.",
+    "auftrag": [
+     "9 Minuten",
+     "Formt Kugel und Walze und legt alle drei Körper auf das Schild.",
+     "Zu zweit: eins formt die Kugel, eins die Walze",
+     "Körperbilder, Vormachen der Lehrkraft",
+     "Fertig, wenn drei Körper auf dem Schild liegen.",
+     "Das Nachbarpaar prüft mit dem Finger",
+     "Knete und Schild"
+    ]
+   },
+   {
+    "phase": "Reflexion: Der blinde Rat",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt die Knetkörper aus, daneben Dose, Ball und Spielwürfel: „Welches Ding sieht wie dein Körper aus?“\nSpricht ein Rätsel: „Ich habe acht Ecken, alles ist flach. Wer bin ich?“ Die Kinder zeigen eine Körperkarte.\nZweites Rätsel: „Ich habe keine Ecken und bin überall gebogen.“\nFragt: „Was war beim Kneten schwer?“ Lässt die Hände zeigen: Daumen hoch oder zur Seite.\nSammelt die Knete in Dosen ein, alle waschen die Hände.",
+    "kinder": "Ordnen die Dinge: „Ball wie Kugel, Dose wie Walze.“\nZeigen die richtige Karte.\nErzählen: „Die Ecken waren schwer.“\nRäumen auf und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Körperbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Dose, Ball, Spielwürfel, Knetdosen"
+     }
+    ],
+    "kommentar": "Im Rätsel müssen die Kinder von den Eigenschaften auf den Körper schließen, das ist der umgekehrte Weg zum Kneten."
+   }
+  ],
+  "material": "Fühlbeutel, je 1 Würfel, Kugel und Walze\nJe Paar: 1 Holzwürfel, 1 Tuch, 2 Unterlagen, 3 Kugeln Knete (je Kind eine und eine zusätzliche), Knetreste in zweiter Farbe für die Punkte\nWandbild: 1 großer Würfel\nAlltagsdinge: Dose, Ball, Spielwürfel\nReserve: die Knetkörper und das Tuch",
+  "notizen": "Plan B\n– Knete hart: in den Händen vorwärmen oder Stücke am Vortag an die Heizung legen.\n– Unruhe beim Tuch: Würfel unter der Bank ertasten.\nErwartete Ergebnisse\n– Würfel: 6 flache Flächen, 8 Ecken. Walze: 2 flache Kreise, 1 gebogene Seite. Kugel: nur gebogen.\nSicherheit und Organisation\n– Kein Kind verbindet die Augen. Knete nicht in den Mund, Glutengehalt selbstgemachter Knete bei Allergien prüfen. Hände vor und nach dem Kneten waschen.",
+  "sachanalyse": "Körper mit den Händen erkunden\n– Um Eigenschaften von Körpern zu erschließen, sollen Kinder sie selbst herstellen und vergleichen, die Handlungserfahrungen sind dabei zentral [[pkcwko]]\n– Das Ertasten von Körpern und das Verbalisieren der Vorstellungen hilft, charakteristische Eigenschaften herauszustellen [[pkkoerp]]\n– Knete eignet sich zum Herstellen von Körpermodellen, weil sie sich gut umformen und teilen lässt [[pkkoerp]]\n– Kinder tasten mit geschlossenen Augen einen Holzwürfel ab, formen ihn mit Knete nach und besprechen die Eigenschaften [[pkcwg1 2]]\n– Ein Körper wird in einem Beutel ertastet und so beschrieben, dass die anderen ihn erraten [[mrdk 231]]\nEigenschaften der Körper\n– Ein Würfel hat 8 Ecken, 12 Kanten und 6 gleich große quadratische Flächen [[pkcwgws 2]]\n– Eine Kugel hat keine Ecken und eine gleichmäßig gekrümmte Oberfläche [[pkkoerp]]\n– Ein gerader Zylinder hat zwei gekrümmte Kanten, keine Ecken und zwei deckungsgleiche Kreise als Grund- und Deckfläche [[pkkoerp]]",
+  "lernvoraussetzungen": "Die Kinder kennen Ball, Würfel und Dose aus dem Alltag und haben schon mit Knete gearbeitet. Lesen ist nicht nötig, die Körpernamen werden beim Handeln gehört.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Knete rollen und drücken",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "bis 8 zählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "abwarten, bis das Partnerkind gefühlt hat",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Kugel ist dasselbe wie ein Kreis."
+    },
+    {
+     "t": "Ein Würfel ist jede Schachtel."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Körperbilder daneben und freies Nachfühlen für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Quader oder Pyramide nach Beschreibung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ecke, Kante, Fläche beim Berühren sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Knete vorher in Portionen teilen, Unterlagen auflegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Knete portionieren (36 Kugeln, etwa tischtennisballgroß) und Holzwürfel besorgen",
+    "tage": 1
+   },
+   {
+    "t": "Körperbilder, Wort- und Fühlkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Allergien bei Knete prüfen (Weizen in mancher Knete)",
+    "tage": 3
+   },
+   {
+    "t": "Tücher und Unterlagen bereitlegen, Fühlbeutel füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Körperbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kugel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><circle cx='32' cy='32' r='24'/><ellipse cx='32' cy='32' rx='24' ry='8'/><path d='M20 20q5-6 12-6'/></svg>"
+     },
+     {
+      "v": "Walze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='32' cy='14' rx='18' ry='7'/><path d='M14 14v36c0 4 8 7 18 7s18-3 18-7V14'/></svg>"
+     },
+     {
+      "v": "Würfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M12 22h30v30H12zM12 22l10-10h30v30l-10 10M42 22l10-10'/></svg>"
+     },
+     {
+      "v": "Quader",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M6 26h36v24H6zM6 26l12-10h40v24l-16 10M42 26l16-10'/></svg>"
+     },
+     {
+      "v": "Pyramide",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M32 8L8 46h34zM32 8l24 30-14 8M8 46l14-8h34M32 8L22 38'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Körperschild fürs Paar",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Kugel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><circle cx='32' cy='32' r='24'/><ellipse cx='32' cy='32' rx='24' ry='8'/><path d='M20 20q5-6 12-6'/></svg>"
+     },
+     {
+      "v": "Walze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='32' cy='14' rx='18' ry='7'/><path d='M14 14v36c0 4 8 7 18 7s18-3 18-7V14'/></svg>"
+     },
+     {
+      "v": "Würfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M12 22h30v30H12zM12 22l10-10h30v30l-10 10M42 22l10-10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fühlkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "flach",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M8 44h48M14 44l8-20h28l-8 20'/></svg>"
+     },
+     {
+      "v": "rund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M8 46C12 14 52 14 56 46'/></svg>"
+     },
+     {
+      "v": "spitz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M32 10L12 52h40z'/><circle cx='32' cy='10' r='7' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Was tut die Hand?",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Was ist flach?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M8 44h48M14 44l8-20h28l-8 20'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten Ecke, Kante, Fläche",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ecke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M12 22h30v30H12zM12 22l10-10h30v30l-10 10M42 22l10-10'/><circle cx='42' cy='22' r='7' fill='black'/></svg>"
+     },
+     {
+      "v": "Kante",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M12 22h30v30H12zM12 22l10-10h30v30l-10 10M42 22l10-10'/><path d='M42 22v30' stroke-width='8'/></svg>"
+     },
+     {
+      "v": "Fläche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M8 44h48M14 44l8-20h28l-8 20'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rücken an Rücken",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "„Ein Kind hält die Hände hinter den Rücken. Das andere legt einen Knetkörper hinein. Fühlen und sagen: flach, rund oder spitz? Dann nennen.“",
+   "kinder": "Fühlen hinter dem Rücken und beschreiben, bevor sie sich umdrehen.\nTauschen nach jedem Körper.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die geformten Körper"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Körper früh fertig sind. Die Kinder üben die Wörter an eigenen Modellen. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Würfel steht für Körper mit ebenen Flächen, Kanten und Ecken, die Kugel für gebogene ohne Ecken, die Walze für die Mischung. Wer an diesen drei die Eigenschaften spürt, kann auch Schachteln, Dosen und Bälle ordnen.",
+   "gegenwart": "Kinder in Klasse 1 bauen mit Klötzen, kneten im Hort und packen Dinge in Schachteln. Dass ein Klotz liegt und ein Ball rollt, wissen sie, aber selten sprechen sie darüber, woran das liegt.",
+   "zukunft": "Später werden Körper benannt, an Netzen und Kantenmodellen untersucht und berechnet. Die Wörter Ecke, Kante und Fläche brauchen die Kinder dort wieder, und auch die Vorstellung, die man sich ohne Sehen macht.",
+   "struktur": "Jeder Körper wird durch seine Flächen begrenzt. Wo zwei ebene Flächen zusammenstoßen, liegt eine Kante, wo Kanten zusammentreffen, eine Ecke. Beim Kneten hängt die Form davon ab, ob man rollt, drückt oder klopft.",
+   "zugang": "Die Hand sieht, was die Augen nicht sehen dürfen. Das Nachkneten zeigt sofort, was die Hand gefühlt hat, und der Vergleich mit dem Original zeigt, was fehlt.",
+   "reduktion": "Betrachtet werden nur Würfel, Kugel, Walze, für schnelle Kinder Quader und Pyramide. Die Walze heißt in dieser Klasse Walze und nicht Zylinder. Zählen der Kanten und Flächen bleibt zweitrangig, nur Ecken werden gezählt.",
+   "methodik": "Erst fühlen alle im Kreis, dann formt jedes Kind selbst, erst danach wird mit dem Original verglichen. Das Tuch verhindert Abgucken, ohne die Augen zu verbinden. Das Umformen der Kugel kommt nach dem Würfel, weil erst der Würfel die flachen Stellen fragwürdig macht.",
+   "diff": "Alle fühlen und formen. Die Basis darf so oft nachfühlen, wie sie will, und hat die Körperbilder daneben. Die Erweiterten formen nach einer Beschreibung Quader oder Pyramide und begründen die Flächen. Die Lehrkraft entscheidet beim ersten Würfel: Wer die Flächen nicht glatt bekommt, bleibt beim Würfel und übt das Klopfen.",
+   "schwierig": "Kinder formen eine Kugel mit Dellen und nennen sie Würfel: mit dem Holzwürfel vergleichen und auf die Ecken tippen. Alles wird gleich platt gedrückt: die Knete immer um eine Fläche drehen und wieder klopfen. Kugel und Kreis werden verwechselt: Kugel von allen Seiten rollen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann beim Tasten im Fühlbeutel durch Zeigen oder mit den Wörtern flach, rund und spitz die Flächen und Ecken eines Körpers beschreiben.",
+   "Der Schüler kann mit Knete nach dem Ertasten erkennbar einen Würfel mit flachen Flächen und Ecken formen.",
+   "Der Schüler kann am Holzwürfel und am eigenen Knetkörper mit Knetpunkten richtig Ecken und Flächen vergleichen.",
+   "Der Schüler kann beim Umformen der Knetkugel durch Zeigen oder Sprechen den Unterschied zwischen Kugel, Walze und Würfel erklären."
+  ]
+ },
+ "blaetter": []
+}

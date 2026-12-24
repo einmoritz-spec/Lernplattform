@@ -1,0 +1,532 @@
+{
+ "thema": "schulgarten/boden-kompost",
+ "titel": "Wer rührt hier um? Eine Woche im Regenwurmglas",
+ "kurz": "Die Kinder besuchen behutsam Regenwürmer, füllen ein gestreiftes Wurmglas und entdecken, was Würmer in einer Woche verändern.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "An Regenwürmern beobachten, dass Tiere im Boden die Erde umgraben und lockern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "die Bedeutung des Bodens als wichtige Ressource des Gartens verstehen"
+   }
+  },
+  "kinderziel": "Heute besuche ich den Regenwurm und finde heraus, was er in der Erde macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Besuch des Regenwurms",
+     "mass": "behutsam und leise",
+     "inhalt": "die vereinbarten Wurmregeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Löffel oder nassem Papier statt mit den Fingern",
+     "erw": "mit Erinnern an die Regeln für die ganze Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Beobachten mit dem eigenen Körper",
+     "mass": "deutlich",
+     "inhalt": "das Kriechen des Regenwurms",
+     "op": "nachmachen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit der Lehrkraft, lang und kurz",
+     "erw": "mit dem Zeigen, welches Ende vorn ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Löffel, Erde und Sand in einer Kleingruppe",
+     "mass": "sorgsam",
+     "inhalt": "ein Wurmglas in Streifen",
+     "op": "befüllen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Einfüllen der dunklen Erde, die immer zuerst und zuletzt kommt",
+     "erw": "mit dem Ansagen, welcher Streifen als nächster kommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den zwei Gläsern nach einer Woche",
+     "mass": "durch Zeigen oder in einem Satz",
+     "inhalt": "die Arbeit der Regenwürmer",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Stelle, die anders aussieht",
+     "erw": "mit einem Satz mit „weil“, warum die Gänge den Wurzeln helfen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das gestreifte Glas",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt ein frisch gefülltes Glas mit dunklen und hellen Streifen und Blättern oben in die Mitte. Wartet.\nSagt: „Schaut genau. Was seht ihr?“\nErzählt: „So ordentlich soll das nicht bleiben. Jemand Kleines rührt um. Wer kann das sein?“\nSammelt Ideen und zeigt dann eine Schale mit einem Tuch: „Unter dem Tuch ist der Gast.“",
+    "kinder": "Beschreiben: „Streifen“, „Sand“, „Erde“, „Blätter“.\nRaten: „Ein Maulwurf“, „Ameisen“, „Ein Wurm“.\nSchauen gespannt auf die Schale.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 frisch gefülltes Streifenglas, 1 Schale mit Tuch und Regenwurm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzählsätze"
+     }
+    ],
+    "kommentar": "Die ordentlichen Streifen sind eine Behauptung, die man später prüfen kann. Der verdeckte Gast hält die Spannung."
+   },
+   {
+    "phase": "Besuch beim Regenwurm",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die Regelkarten und spricht jede mit einer Bewegung vor.\nGibt jeder Gruppe einen Teller mit feuchtem Papier und einen Wurm.\nSagt: „Schaut zu, ohne zu ziehen. Wo ist vorn? Wie kriecht er?“\nGeht herum und lässt ein Kind das Ohr nah ans Papier halten, wenn der Wurm sich bewegt.\nSammelt die Würmer nach 8 Minuten wieder ein.",
+    "kinder": "Sprechen die Regeln mit Zeichen nach.\nSchauen, wie der Wurm lang und kurz wird, zeigen Vorder- und Hinterende.\nHorchen leise am Papier.\nSagen zum Beispiel: „Er streckt sich!“, „Vorn ist er spitzer.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wurmregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Teller, feuchtes Küchenpapier, 1 Regenwurm, 1 Löffel"
+     }
+    ],
+    "kommentar": "Kinder beobachten aus der Nähe und üben zugleich die Rücksicht. Die wenigen Regeln mit Zeichen brauchen kein Lesen.",
+    "auftrag": [
+     "8 Minuten",
+     "Schau dem Wurm zu. Zieh nie an ihm.",
+     "In der Vierergruppe, ein Teller",
+     "Regelkarten, Lehrkraft",
+     "Fertig, wenn alle einmal vorn und hinten gezeigt haben.",
+     "Die Lehrkraft fragt am Tisch nach vorn und hinten.",
+     "Wurm-Besuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigen auf Vorder- und Hinterende und nutzen den Löffel, wenn sie den Wurm nicht anfassen mögen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Achten darauf, dass das Papier feucht bleibt, und sagen den anderen, welches Ende vorn ist."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wir kriechen wie Würmer",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: ganz lang und dünn strecken, dann kurz und dick zusammenziehen.\nRuft abwechselnd „lang!“ und „kurz!“ und geht einen Schritt, wie der Wurm vorankommt.",
+    "kinder": "Strecken die Arme nach vorn und werden lang, ziehen die Füße nach und werden kurz.\nLachen und machen leise mit.",
+    "medien": [],
+    "kommentar": "Der Körper merkt sich das Strecken und Zusammenziehen leichter als ein Wort."
+   },
+   {
+    "phase": "Unser Wurmglas",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht vor: einen Löffel dunkle Erde, einen Löffel heller Sand, wieder Erde, oben zwei welke Blätter, etwas Wasser sprühen.\nZeigt die Bildfolge an der Tafel.\nSetzt selbst je Gruppe zwei bis drei Würmer obenauf und umwickelt jedes Glas mit dunklem Papier.\nSagt: „Der Wurm mag es dunkel und kühl.“",
+    "kinder": "Füllen reihum mit dem Löffel Schicht für Schicht.\nNennen dabei den nächsten Streifen: „Jetzt Sand.“\nSchauen zu, wie die Würmer sich in die Erde bohren.\nMalen auf dem Blatt das Glas von heute.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schichtbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Wurmglas, Bild links"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Glas, 1 Schale Erde, 1 Schale Sand, 2 Blätter, Sprühflasche, dunkles Papier"
+     }
+    ],
+    "kommentar": "Jedes Kind füllt selbst und sieht so, was später verändert sein kann. Das gemalte Ausgangsbild ist die Erinnerung für nach einer Woche.",
+    "auftrag": [
+     "10 Minuten",
+     "Füllt das Glas in Streifen und malt es.",
+     "In der Vierergruppe, ein Glas",
+     "Bildfolge, Lehrkraft",
+     "Fertig, wenn oben Blätter liegen und jedes Kind gemalt hat.",
+     "Die Lehrkraft vergleicht Glas und Bild.",
+     "Unser Wurmglas"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllen nur die dunkle Erde ein und malen die Streifen mit Braun und Gelb in das Glasbild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen der Gruppe, welcher Streifen folgt, und malen auch die Blätter und die Würmer."
+     }
+    ]
+   },
+   {
+    "phase": "Das Glas von letzter Woche",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Enthüllt zwei Gläser, die eine Woche alt sind: eines mit Würmern, eines ohne. Sagt: „Beide waren genauso gestreift.“\nFragt: „Was ist im einen anders? Wer hat das getan?“\nZeigt Gänge und verschobene Streifen mit dem Finger.",
+    "kinder": "Vergleichen und zeigen: „Da ist Sand in der Erde“, „Hier ist ein Gang“, „Die Blätter sind weg“.\nBegründen: „Nur im Glas mit Würmern ist alles durcheinander.“\nMalen auf dem Blatt, was sie für ihr Glas vermuten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Gläser, eine Woche vorher gefüllt, eines mit 5 Würmern, eines ohne"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Wurmglas, Bild rechts"
+     }
+    ],
+    "kommentar": "Das Glas ohne Würmer zeigt, dass die Streifen nicht von selbst verschwinden. So können die Kinder die Ursache dem Wurm zuordnen."
+   },
+   {
+    "phase": "Reflexion: Was macht der Wurm?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Legt einen Blumentopf mit fester Erde und eine lockere Schale nebeneinander. Fragt: „Wo kann eine Wurzel besser wachsen?“\nFragt: „Warum ist der Wurm für unseren Garten wichtig?“\nErzählt, was mit den Würmern geschieht: „Nach einer Woche dürfen sie zurück ins Beet.“\nDaumenprobe: „Ich weiß, was der Wurm in der Erde macht.“",
+    "kinder": "Fühlen und vergleichen beide Erden.\nAntworten: „Er macht Löcher“, „Er mischt“, „Dann kommt Luft rein und die Wurzel kann rein.“\nDecken vorsichtig die Gläser wieder zu.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Topf mit festgedrückter Erde, 1 Schale mit lockerer Erde"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzählsätze"
+     }
+    ],
+    "kommentar": "Die beiden Erden machen aus dem Gang im Glas eine Folge für die Pflanze."
+   }
+  ],
+  "material": "Für 24 Kinder: 6 Gläser (etwa 1 l), 3 große Gläser für Einstieg und Vergleich (etwa 2 l), Gartenerde (dunkel, etwa 8 l), heller Sand (etwa 3 l), welke Blätter, 2 Sprühflaschen, 18 bis 24 Regenwürmer aus Garten oder Kompost\nDunkles Papier oder Tücher für alle Gläser, 6 Teller, Küchenpapier, 12 Löffel, 6 Zeitungen als Unterlage, Buntstifte, Seife und Handtücher\n1 Topf mit festgedrückter Erde, 1 Schale mit lockerer Erde",
+  "notizen": "Plan B\n– Keine Würmer da: nur das alte Glaspaar und das Turnen, das Befüllen ein andermal.\n– Im alten Glas ist wenig zu sehen: die Blätter oben vergleichen und die Gänge an der Glaswand mit dem Finger suchen.\nErwartetes Ergebnis\n– Im Glas mit Würmern sind Gänge sichtbar, Streifen etwas vermischt, Blätter in die Erde gezogen. Wie deutlich, hängt von Wurmart und Erde ab.\nSicherheit und Tierschutz\n– Würmer nie ziehen, nicht in die Sonne, immer feucht halten.\n– Kein Kind muss anfassen. Saubere Hände ohne Creme, danach gründlich waschen.\nNach einer Woche\n– Würmer an den Fundort zurücksetzen, Bild „Bald“ mit dem Glas vergleichen.",
+  "sachanalyse": "Was der Regenwurm im Boden tut\n– Regenwürmer sorgen dafür, dass die Gartenerde locker und nährstoffreich ist [[gaf 56–57]]\n– Regenwürmer und Asseln graben, schichten um und durchmischen so den Boden [[lkb 27]]\n– In einer Nacht zieht der Regenwurm bis zu 20 Blätter in seine Wohnröhre und klebt sie mit Schleim fest [[nabrw]]\n– Durch sein Graben belüftet er den Boden, Pflanzenwurzeln haben es in lockerem Boden leichter [[nabrw]]\n– Er ernährt sich von Blättern, abgestorbenen Pflanzenresten und Mikroorganismen [[nabrw]]\nDer Körper\n– Regenwürmer sind taub und blind und atmen durch die Haut [[gaf 56–57]]\n– Zieht er die Ringmuskeln zusammen, wird er dünn und lang, bei den Längsmuskeln dick und kurz [[nabrw]]\n– Vier kurze Borstenpaare an jedem Segment verhindern, dass er zurückrutscht [[nabrw]]\nVorsicht mit einem Irrtum\n– Aus einem in der Mitte getrennten Wurm werden nicht zwei: Nur das Vorderende mit den lebenswichtigen Organen lebt weiter [[nabrw]]\n– Verletzte Würmer ziehen sich leicht eine tödliche Infektion zu [[nabrw]]\nDer Boden für Pflanzen\n– Der Boden gibt den Pflanzen Wurzelraum, Wasser, Mineralstoffe und Luft [[lkb 23]]",
+  "lernvoraussetzungen": "Die Kinder haben Regenwürmer schon gesehen und wissen, dass Pflanzen in Erde wachsen. Lesen und Schreiben sind nicht nötig. Malen und kurzes Sprechen gelingen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Farben nennen und mit Buntstiften malen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "leise sein und warten, wenn ein Tier beobachtet wird",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Wurzeln in der Erde wachsen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Regenwürmer sind eklig oder gefährlich."
+    },
+    {
+     "t": "Aus einem zerteilten Wurm werden zwei Würmer.",
+     "b": [
+      "nabrw"
+     ]
+    },
+    {
+     "t": "Erde bleibt immer so liegen, wie sie ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kinder, die nicht anfassen möchten, arbeiten mit Löffel oder schauen mit",
+     "art": "diff"
+    },
+    {
+     "t": "Schnelle Kinder sagen den nächsten Streifen an und erklären die Gänge",
+     "art": "diff"
+    },
+    {
+     "t": "Regeln als Bildkarten mit Bewegungen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Würmer und zwei Vergleichsgläser vorher besorgen und ansetzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zwei große Gläser gleich mit Streifen füllen und Blätter drauflegen, in eines 5 Regenwürmer setzen, beide dunkel umwickeln und kühl stellen, ansehen und feucht halten",
+    "tage": 8
+   },
+   {
+    "t": "Nach vier Tagen nachsehen, ob Gänge sichtbar werden, sonst Würmer aus feuchtem Kompost dazugeben",
+    "tage": 4
+   },
+   {
+    "t": "Probeweise am Ohr horchen, ob man einen Wurm auf feuchtem Packpapier kratzen hört. Hört man nichts, weglassen.",
+    "tage": 2
+   },
+   {
+    "t": "Regenwürmer (18 bis 24) aus Garten oder Kompost holen, in feuchter Erde dunkel und kühl aufbewahren",
+    "tage": 0
+   },
+   {
+    "t": "Erde und Sand in Schalen verteilen, Regelkarten und Blätter drucken",
+    "tage": 1
+   },
+   {
+    "t": "Eine Woche später die Würmer zurücksetzen und die Gläser mit der Klasse ansehen (Termin eintragen)",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wurmregeln",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nass",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8q18 22 18 32a18 18 0 0 1-36 0q0-10 18-32Z'/></svg>"
+     },
+     {
+      "v": "Leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Löffel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='18' cy='20' rx='12' ry='9' transform='rotate(35 18 20)'/><path d='M27 27L54 54'/><path d='M8 16q4-6 10-4t8 8' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "Nicht ziehen",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Hände waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schichtbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Erde",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 42h48v14H8Z' fill='black'/></svg>"
+     },
+     {
+      "v": "2 Sand",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 42h48v14H8Z'/><path d='M14 47h2M24 51h2M34 46h2M44 52h2'/></svg>"
+     },
+     {
+      "v": "3 Blätter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46q14-30 48-22q-14 30-48 22ZM8 46l30-14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Erzählsätze",
+    "art": "text",
+    "text": "Einstieg:\nIn diesem Glas liegen Erde und Sand in Streifen. Oben liegen Blätter.\nSo ordentlich soll es nicht bleiben. Jemand Kleines rührt hier um.\n\nSchluss:\nDer Wurm ist kein Spielzeug. Er ist unser Helfer im Garten.\nNach einer Woche bringen wir ihn zurück nach Hause."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Aus eins mach zwei?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Kreisgespräch"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Fragt: „Ein Kind sagt: Wenn man einen Wurm teilt, werden zwei daraus. Stimmt das?“ Lässt kurz raten.\nErklärt: „Meistens nicht. Nur das Ende mit dem Kopf kann weiterleben, und oft stirbt der Wurm. Darum passen wir so gut auf.“",
+   "kinder": "Raten mit Daumen hoch oder runter.\nSagen: „Dann darf man ihn nicht durchschneiden.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "kein Material"
+    }
+   ],
+   "kommentar": "Die verbreitete Vorstellung wird angesprochen und mit der Regel des Tages verbunden. Lohnt sich, wenn ein Kind sie nennt oder die Zeit reicht. Für das Stundenziel fehlt ohne die Reserve nichts."
+  },
+  "dida": {
+   "exemplar": "Der Regenwurm steht für die vielen kleinen Tiere, die unter den Füßen arbeiten, ohne dass man sie sieht. An ihm wird greifbar, dass ein Boden lebt und dass Lebewesen die Erde verändern. Später lässt sich dasselbe bei Asseln und im Kompost wiederfinden.",
+   "gegenwart": "Erstklässler finden Würmer nach dem Regen auf dem Schulweg und heben sie oft ungeschickt auf oder ekeln sich. Sie buddeln in der Erde, ohne an die Bewohner zu denken. Die Stunde gibt dem Tier eine Aufgabe und den Kindern eine Art, mit ihm umzugehen.",
+   "zukunft": "Bodentiere, Kompost und Bodenpflege bauen auf der Erfahrung auf, dass Lebewesen Erde verändern. Das Vergleichen von zwei Gläsern, mit und ohne Tier, ist die erste Form eines fairen Versuchs.",
+   "struktur": "Der Wurm gräbt, zieht Blätter hinein und mischt die Schichten. Dabei entstehen Gänge, durch die Luft kommt. Ursache ist der Wurm, Wirkung sind Gänge und vermischte Streifen. Ohne ihn bleibt das Glas, wie es war.",
+   "zugang": "Die glatten Streifen im Glas sind eine klare Ausgangslage, die die Kinder selbst beschreiben können. Das lebende Tier zieht alle an. Der Vergleich mit dem Glas ohne Wurm macht die Veränderung ohne Schrift sichtbar.",
+   "bildung": "Die Kinder erfahren, dass ein unscheinbares Tier für den Garten arbeitet und Rücksicht verdient. Sie erleben sich als Menschen, die geduldig hinschauen und vorsichtig mit Leben umgehen können.",
+   "reduktion": "Ausgewählt sind Graben, Mischen und Gänge. Atmung, Fortpflanzung, Arten und Humus bleiben weg. „Er macht die Erde locker“ vereinfacht die Bodenbildung und ist für diese Stufe richtig. Die Muskeln werden nur im Spiel nachgeahmt, nicht benannt.",
+   "lernaufgabe": "„Füllt ein Glas in Streifen für den Wurm und findet heraus, was er mit den Streifen macht.“ Die Kinder stellen die Ausgangslage selbst her und haben damit einen Grund, in einer Woche genau hinzusehen.",
+   "methodik": "Erst das Problem am Glas, dann die Begegnung mit dem Tier, dann der eigene Aufbau. Das vorbereitete Glaspaar liefert noch in der Stunde eine Beobachtung, sonst läge eine Woche zwischen Frage und Antwort. Ein Film würde die Rücksicht am lebenden Tier nicht üben.",
+   "diff": "Alle beobachten, turnen, füllen und vergleichen. Basis nutzt den Löffel und zeigt statt zu sprechen. Erweitert sagt die Streifen an und begründet mit „weil“. Wer beim Besuch zögert, darf erst nur zuschauen und bekommt beim Befüllen den ersten Löffel.",
+   "schwierig": "Kinder ekeln sich: Wurm ansehen, nicht anfassen müssen, Löffel nutzen. Zu große Freude führt zum Ziehen: Regelkarte „Nicht ziehen“ hochhalten. Im Glas ist nach einer Woche wenig zu sehen: an der Glaswand suchen und die verschwundenen Blätter zählen.",
+   "momente": "Beim Besuch: Hält das Kind den Teller ruhig und lässt den Wurm kriechen? Beim Befüllen: Legt es die Schichten in der Reihenfolge? Am Vergleich: Zeigt es auf eine Veränderung und verbindet sie mit dem Wurm?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Besuch des Regenwurms behutsam und leise die vereinbarten Wurmregeln einhalten.",
+   "Die Schülerinnen und Schüler können nach dem Beobachten mit dem eigenen Körper deutlich das Kriechen des Regenwurms nachmachen.",
+   "Die Schülerinnen und Schüler können mit Löffel, Erde und Sand in einer Kleingruppe sorgsam ein Wurmglas in Streifen befüllen.",
+   "Die Schülerinnen und Schüler können an den zwei Gläsern nach einer Woche durch Zeigen oder in einem Satz die Arbeit der Regenwürmer erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Wurmglas",
+   "s": {
+    "titel": "Mein Wurmglas",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "anw": "Male.",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 294' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M26 14h84v10l10 14v212q0 8-8 8h-88q-8 0-8-8V38l10-14Z' stroke-width='3'/><path d='M26 24h84'/><path d='M186 14h84v10l10 14v212q0 8-8 8h-88q-8 0-8-8V38l10-14Z' stroke-width='3'/><path d='M186 24h84'/><g stroke='none' fill='black' font-family='sans-serif' font-size='16' text-anchor='middle'><text x='68' y='286'>Heute</text><text x='228' y='286'>Bald</text></g></svg>",
+     "ratio": 0.98,
+     "breite": 100,
+     "align": "mitte"
+    }
+   ]
+  }
+ ]
+}

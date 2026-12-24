@@ -1,7 +1,7 @@
 {
  "thema": "sachunterricht/demokratie",
  "titel": "19 gegen 2: Darf die Mehrheit wirklich alles beschließen?",
- "kurz": "Die Kinder beraten sechs Vorschläge, halten bei den heiklen das Stoppschild hoch und formulieren Klassengrundrechte, die keine Mehrheit aufheben darf.",
+ "kurz": "Die Kinder beraten sechs Vorschläge, legen die heiklen unter das Stoppschild und formulieren Klassengrundrechte, die keine Mehrheit aufheben darf.",
  "klasse": "4",
  "dauer": 45,
  "funktion": "Erarbeitung",
@@ -186,7 +186,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Sammelt die Stopp-Karten an der Tafel.\nFragt bei jeder: „Was würde jemandem genommen?“ Notiert: Dazugehören, die eigene Meinung sagen, über das eigene Essen bestimmen.\nHängt die zwei Sätze aus dem Grundgesetz daneben und lässt sie vorlesen.\nErklärt „unantastbar“: „Niemand darf sie verletzen.“ Erklärt: „Diese Sätze gelten für den Staat. Wir nehmen sie als Maßstab auch für unsere Klasse.“\nErgänzt: „Daran darf auch eine sehr große Mehrheit nichts ändern.“\nLässt Aufgabe 1 und 2 auf dem Blatt schreiben.",
+    "lehrer": "Sammelt die Stopp-Karten an der Tafel.\nFragt bei jeder: „Was würde jemandem genommen?“ Notiert: dazugehören, die eigene Meinung sagen, über das eigene Essen bestimmen.\nErklärt am Paul-Fall: „Wer ein Kind für immer ausschließt, behandelt es, als wäre es weniger wert. Das verletzt seine Würde.“\nHängt die zwei Sätze aus dem Grundgesetz daneben und lässt sie vorlesen.\nErklärt „unantastbar“: „Niemand darf sie verletzen.“ Erklärt: „Diese Sätze gelten für den Staat. Wir nehmen sie als Maßstab auch für unsere Klasse.“\nErgänzt: „Den ersten Satz darf keine Mehrheit streichen, auch keine sehr große. Und eure Meinung darf euch niemand einfach wegstimmen.“\nLässt Aufgabe 1 und 2 auf dem Blatt schreiben.",
     "kinder": "Antworten: „Paul darf nicht mehr dazugehören.“ „Man darf nichts Schlechtes mehr sagen.“\nLesen die Sätze vor und ordnen zu: „Kritik verbieten geht gegen die Meinungsfreiheit.“\nSchreiben ihren Stopp-Fall mit Grund und Artikel auf.",
     "medien": [
      {
@@ -235,7 +235,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Eine Mehrheit darf morgen neu abstimmen. Welche drei Sätze sollen davon nie betroffen sein?“\nLässt jede Gruppe drei Sätze beraten, jedes Kind schreibt sie bei Aufgabe 3 auf.\nDann: „Die Nachbargruppe sucht ein Gegenbeispiel, bei dem euer Satz nicht gut passt.“\nHilft, Wünsche wie „jeden Tag Eis“ von Rechten zu unterscheiden.",
+    "lehrer": "Sagt: „Eine Mehrheit darf morgen neu abstimmen. Welche drei Sätze sollen davon nie betroffen sein?“\nLässt jede Gruppe drei Sätze beraten. Jedes Kind schreibt mindestens einen bei Aufgabe 3 auf, ein Blatt der Gruppe bekommt alle drei.\nDann: „Die Nachbargruppe sucht ein Gegenbeispiel, bei dem euer Satz nicht gut passt.“\nHilft, Wünsche wie „jeden Tag Eis“ von Rechten zu unterscheiden.",
     "kinder": "Formulieren: „Niemand darf ausgeschlossen werden.“ „Jedes Kind darf seine Meinung sagen, ohne andere zu beleidigen.“\nTauschen und prüfen: „Und wenn ein Kind andere stört?“\nVerbessern ihren Satz.",
     "medien": [
      {
@@ -250,7 +250,7 @@
      "Schreibt drei Sätze und lasst sie von der Nachbargruppe prüfen.",
      "In der Vierergruppe",
      "Satzanfänge, Merksatz",
-     "Fertig, wenn drei Sätze dastehen und geprüft sind.",
+     "Fertig, wenn drei Sätze auf dem Gruppenblatt stehen und geprüft sind.",
      "Die Nachbargruppe nennt ein Gegenbeispiel.",
      "Forscherblatt Aufgabe 3"
     ],
@@ -280,7 +280,7 @@
      1,
      3
     ],
-    "lehrer": "Zeigt wieder „19 gegen 2“: „Zeigt noch einmal mit dem Daumen.“\nFragt: „Wer zeigt jetzt anders? Welches Argument hat dich umgestimmt?“\nFragt: „Was wäre, wenn 21 von 21 dafür wären? Wäre es dann in Ordnung?“\nHört zwei Klassengrundrechte an und hängt die Blätter als Plakat auf.",
+    "lehrer": "Zeigt wieder „19 gegen 2“: „Zeigt noch einmal mit dem Daumen.“\nFragt: „Wer zeigt jetzt anders? Welches Argument hat dich umgestimmt?“\nFragt: „Was wäre, wenn 21 von 21 dafür wären? Wäre es dann in Ordnung?“\nHört zwei Klassengrundrechte an und hängt die Gruppenblätter als Plakat auf.",
     "kinder": "Vergleichen und begründen: „Auch wenn alle dafür sind, darf man niemanden ausschließen.“\nDiskutieren den Fall 21 von 21.\nLesen ein Grundrecht vor und zeigen mit dem Daumen.",
     "medien": [
      {
@@ -393,7 +393,7 @@
     "tage": 1
    },
    {
-    "t": "Prüfen, ob ein Kind Paul heißt oder ein grüner Rucksack nur einmal vorkommt, sonst Namen und Farbe ändern",
+    "t": "Prüfen, ob ein Kind Paul heißt oder einen grünen Rucksack hat, sonst Namen und Farbe ändern",
     "tage": 1
    }
   ],
@@ -502,7 +502,7 @@
     "id": "k5",
     "name": "Erzählzettel",
     "art": "text",
-    "text": "Vor dem Grundgesetz gab es in Deutschland eine Verfassung, bei der eine Zweidrittelmehrheit sogar die Grundrechte außer Kraft setzen konnte.\nFeinde der Demokratie nutzten das.\nWarum ist es wohl heute anders?"
+    "text": "Vor dem Grundgesetz gab es in Deutschland eine Verfassung, bei der eine Zweidrittelmehrheit sogar die Grundrechte außer Kraft setzen konnte.\nFeinde der Demokratie nutzten das.\nWarum ist es wohl heute anders?\n\nDanach auflösen: Heute steht im Grundgesetz, dass die Würde des Menschen nicht angetastet werden darf, und an diesem Satz darf auch die größte Mehrheit nichts ändern."
    }
   ],
   "dida": {
@@ -513,7 +513,7 @@
    "zugang": "Ein erfundener Beschluss mit großer Mehrheit erzeugt Widerspruch. Die Karten mit Schildern machen aus dem Widerspruch eine Handlung, bei der man sich festlegt und begründet.",
    "bildung": "Die Kinder erfahren, dass Demokratie nicht nur Zählen ist, sondern auch Schutz für die, die verlieren. Sie erleben sich als Menschen, die für andere eintreten dürfen, auch wenn viele dagegen sind.",
    "reduktion": "Ausgewählt sind zwei Grundrechte und ein Schutz vor Änderung. Gewaltenteilung und Gerichte bleiben weg. Dass Grundrechte den Staat binden, wird offen gesagt; in der Klasse gelten sie als Maßstab. Diese Vereinfachung bleibt richtig, weil der Unterschied genannt wird.",
-   "lernaufgabe": "„Haltet das Stoppschild hoch, wo eine Abstimmung nicht reicht, und begründet, was jemandem genommen würde.“ Die Aufgabe hat Fälle mit verschiedenen Antworten und verlangt, ein Recht zu benennen.",
+   "lernaufgabe": "„Legt unter das Stoppschild, was keine Abstimmung entscheiden darf,, und begründet, was jemandem genommen würde.“ Die Aufgabe hat Fälle mit verschiedenen Antworten und verlangt, ein Recht zu benennen.",
    "methodik": "Zuerst urteilen die Kinder, dann begegnen sie dem Grundgesetz. So dient der Text der Klärung und wird nicht zur Belehrung. Die Klassengrundrechte kommen zuletzt, weil man sie erst nach den Fällen begründet formulieren kann. Das Gegenbeispiel aus der Nachbargruppe ersetzt eine Lösung der Lehrkraft.",
    "diff": "Alle beraten die sechs Vorschläge. Basis legt nur darf und Stopp und wählt einen klaren Fall für das Grundrecht. Erweitert arbeitet mit unsicher, den Grenzfall Pausenbrot und einen selbst erfundenen Rechtekonflikt. Die Lehrkraft entscheidet in der Beratung: Wer nach drei Minuten keine Karte gelegt hat, beginnt mit Tierpark und Paul.",
    "schwierig": "Kinder halten Mehrheit für Recht: nach 21 von 21 fragen. „Unsicher“ wird zum Ausweichen: fragen, was noch geklärt werden müsste. Ein Kind erzählt, selbst ausgeschlossen worden zu sein: ernst nehmen, nicht vor der Klasse vertiefen.",
@@ -539,7 +539,7 @@
    "bs": [
     {
      "anw": "Nimm einen Stopp-Vorschlag. Was würde jemandem genommen? Schreibe einen Satz mit „weil“.",
-     "loesung": "Zum Beispiel: Paul würde die Würde genommen, weil er nicht mehr dazugehören dürfte.",
+     "loesung": "Zum Beispiel: Paul würde das Dazugehören genommen, weil er nie mehr mitspielen dürfte.",
      "niveau": 1,
      "z": 2,
      "lin": "4",
@@ -569,19 +569,19 @@
      "typ": "aufgabe"
     },
     {
-     "titel": "Merke",
-     "text": "Die Mehrheit entscheidet vieles. Aber nicht alles: Die Würde und die Grundrechte der anderen darf sie nicht wegstimmen.",
-     "stil": "merk",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
      "anw": "Für Schnelle: Erfinde einen Fall, in dem zwei Rechte gegeneinanderstehen. Wie würdest du entscheiden?",
      "loesung": "Zum Beispiel: Tim will laut seine Meinung rufen, Ayla will in Ruhe arbeiten. Er darf seine Meinung sagen, aber nicht so, dass andere nicht lernen können.",
      "niveau": 3,
      "z": 2,
      "lin": "4",
      "typ": "aufgabe"
+    },
+    {
+     "titel": "Merke",
+     "text": "Die Mehrheit entscheidet vieles. Aber nicht alles: Die Würde und die Grundrechte der anderen darf sie nicht einfach wegstimmen.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }
