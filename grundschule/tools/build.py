@@ -1350,6 +1350,8 @@ def main():
                                "lr": a["lr"], "quelle": werke.get(werk, {}).get("kurz", werk) + " S. " + a["seiten"]})
     (ROOT / "js" / "blatt" / "steckbrief-daten.js").write_text(
         "/* erzeugt von tools/build.py – nicht von Hand ändern */\nAB.STECKBRIEFE = " + json.dumps(STECK_ALLE, ensure_ascii=False) + ";\n", encoding="utf-8")
+    # Suchtexte getrennt: Die App braucht sie erst, wenn die Suche aufgeht (index.json lädt bei jedem Start)
+    (daten / "index-suche.json").write_text(json.dumps({t["fach"] + "/" + t["id"]: t.pop("text") for t in index}, ensure_ascii=False), encoding="utf-8")
     (daten / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
     (daten / "buecherregal.json").write_text(json.dumps(baue_buecherregal({t["id"] for t in index}), ensure_ascii=False), encoding="utf-8")
     themen_ids = {t["id"] for t in index}

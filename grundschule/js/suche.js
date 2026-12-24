@@ -145,6 +145,16 @@ window.Suche = (() => {
   });
   const arten = () => Q.arten ||= !Z.arten?.length ? null : Z.arten.map(x => feld({ x }, [x.a.name, ...x.a.alias].join(" "), x.a.latein));
   const hefte = () => Q.hefte ||= !Z.hefte?.length ? null : Z.hefte.flatMap(h => h.artikel.map(a => feld({ a }, a.titel, a.text + " " + a.material + " " + h.titel)));
+  /* Texte der Themen liegen getrennt vom Verzeichnis, damit die App schneller startet (ältere index.json enthält sie noch) */
+  let texteLaufen = false;
+  async function themenTexte() {
+    if (texteLaufen || Z.index.every(t => t.text != null)) return; texteLaufen = true;
+    try {
+      const d = await fetch("daten/index-suche.json").then(r => r.json());
+      for (const t of Z.index) t.text ??= d[themaKey(t)] || "";
+      Q.themen = null; nachladen();
+    } catch { } texteLaufen = false;
+  }
   /* Volltext der Hefte (groß): in kleinen Portionen vorbereiten, damit beim Tippen nichts hakt */
   async function volltext() {
     if (Z.vsuche || volltextLaeuft) return; volltextLaeuft = true;
@@ -238,7 +248,7 @@ window.Suche = (() => {
   const fund = (x, w, titel) => !titel && x.roh ? auszug(x.roh, w) : "";
   const einfach = ({ x, titel }, w) => zeile(x.zettel ? `href="#" data-zettel="${esc(x.zettel)}"` : `href="${esc(x.href)}"${x.knopf ? ` data-knopf="${esc(x.knopf)}"` : ""}${x.buch ? ` data-buch="${esc(x.buch)}"` : ""}${x.lade ? " download" : ""}`, x.zettel ? `<span class="su-k zettel" style="--f:${x.f}"></span>` : kachel(x.ic, x.f), markiere(x.b, w), [esc(x.k), fund(x, w, titel)].filter(Boolean).join(" · "));
   const ZEILE = {
-    themen: ({ x: { t }, titel }, w) => zeile(`href="#/thema/${t.fach}/${t.id}"`, `<span class="su-k bild"><img src="${esc(t.bild)}" alt="" loading="lazy"></span>`, markiere(t.titel, w), !titel && auszug(t.text, w) || esc(t.kurz)),
+    themen: ({ x: { t }, titel }, w) => zeile(`href="#/thema/${t.fach}/${t.id}"`, `<span class="su-k bild"><img src="${esc(t.bild)}" alt="" loading="lazy"></span>`, markiere(t.titel, w), !titel && auszug(t.text || "", w) || esc(t.kurz)),
     bausteine: ({ x, titel }, w) => { const v = titel ? null : x.v.find(([, g]) => w.some(y => g.includes(y))); return zeile(`href="${esc(x.href)}"`, kachel(x.ic, x.f), markiere(x.b, w), esc(x.k) + (v ? " · " + markiere(ohneHtml(v[0]), w) : "")); },
     stunden: ({ x: { s, t }, titel }, w) => zeile(`href="#/gestalten/planung/beispiele/${s.id}"`, kachel(IC.tafel, fachFarbe(s.thema.split("/")[0])), markiere(s.titel, w), `${esc(t?.titel || "")} · Kl. ${esc(s.klasse)} · ${s.dauer} Min. · ${!titel && auszug(s.kurz, w) || esc(s.kurz)}`),
     klassenleben: ({ x: { e, roh }, titel }, w) => { const k = Z.kl.kategorien.find(y => y.id === e.kategorie); return zeile(`href="${e.sammlung ? `#/thema/${e.sammlung}?abschnitt=exkursion` : `#/gestalten/klassenleben/${e.kategorie}/${e.id}`}"`, `<span class="su-k bild"><img src="bilder/gestalten/${e.kategorie}.svg" alt="" loading="lazy"></span>`, markiere(e.titel, w), `${esc(k?.name || "")} · ${esc(e.unter)} · ${!titel && !w.some(x => glatt(e.kurz).includes(x)) && auszug(roh, w) || esc(e.kurz)}`); },
@@ -284,6 +294,7 @@ window.Suche = (() => {
     eigenes(); if (window.ABEditor || bs) bausteine();
     suchen(""); i.focus();
     setTimeout(() => { themen(); lehrplan(); }, 30);   // Thementexte schon vor dem ersten Buchstaben vorbereiten
+    themenTexte();
     if (!bs) fetch("daten/bausteine-suche.json").then(r => r.json()).then(d => { bs = d; bausteine(); eigenes(); nachladen(); }).catch(() => { });
     if (!Z.kl) klassenleben().then(nachladen).catch(() => { });
     /* Beispielstunden und Referendariat erst jetzt laden */
