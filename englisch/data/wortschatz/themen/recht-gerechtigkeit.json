@@ -8,14 +8,14 @@
    "example": "They are fighting for [justice]."
   },
   {
-   "en": "fair",
+   "en": "just",
    "de": "gerecht",
-   "example": "That's not [fair]!"
+   "example": "A [just] society treats rich and poor in the same way."
   },
   {
-   "en": "unfair",
+   "en": "unjust",
    "de": "ungerecht",
-   "example": "The punishment was [unfair]."
+   "example": "He spent ten years in prison because of an [unjust] conviction."
   },
   {
    "en": "right",
@@ -39,13 +39,13 @@
   },
   {
    "en": "legal",
-   "de": "legal",
-   "example": "Is it [legal] to ride an e-scooter on the pavement?"
+   "de": "rechtlich erlaubt",
+   "example": "Is it [legal] to film people without their permission?"
   },
   {
    "en": "illegal",
-   "de": "illegal",
-   "example": "Downloading films is often [illegal]."
+   "de": "verboten, gesetzwidrig",
+   "example": "It is [illegal] to sell alcohol to young children."
   },
   {
    "en": "punishment",
@@ -73,34 +73,34 @@
    "example": "He was [sentenced] to five years in prison."
   },
   {
-   "en": "to accuse",
-   "de": "beschuldigen",
-   "example": "She was [accused] of lying."
+   "en": "to allege",
+   "de": "(ohne Beweis) behaupten",
+   "example": "The newspaper reports [allege] that the firm hid the truth."
   },
   {
-   "en": "to discriminate against",
-   "de": "diskriminieren",
-   "example": "Employers must not [discriminate against] women."
+   "en": "to violate",
+   "de": "(ein Recht) verletzen",
+   "example": "Secretly reading other people's letters would [violate] their right to privacy."
   },
   {
-   "en": "prejudice",
-   "de": "Vorurteil",
-   "example": "We must fight [prejudice]."
+   "en": "verdict",
+   "de": "Urteil (der Geschworenen)",
+   "example": "After two days, the jury reached a [verdict]."
   },
   {
-   "en": "racism",
-   "de": "Rassismus",
-   "example": "[Racism] has no place in our school."
+   "en": "lawsuit",
+   "de": "Klage (vor Gericht)",
+   "example": "The family filed a [lawsuit] against the company."
   },
   {
-   "en": "equal opportunities",
-   "de": "Chancengleichheit",
-   "example": "Everyone should have [equal opportunities]."
+   "en": "impartial",
+   "de": "unparteiisch",
+   "example": "A judge must be [impartial] and not favour either side."
   },
   {
-   "en": "to protest",
-   "de": "protestieren",
-   "example": "Students [protested] against the new law."
+   "en": "to prosecute",
+   "de": "strafrechtlich verfolgen",
+   "example": "Shoplifters will be [prosecuted]."
   },
   {
    "en": "to demand",
@@ -108,9 +108,9 @@
    "example": "They [demand] higher wages."
   },
   {
-   "en": "minority",
-   "de": "Minderheit",
-   "example": "The law protects [minorities]."
+   "en": "to acquit",
+   "de": "freisprechen",
+   "example": "The evidence was so weak that the court had to [acquit] him."
   },
   {
    "en": "to treat",
@@ -118,14 +118,90 @@
    "example": "Everyone should be [treated] equally."
   },
   {
-   "en": "civil rights",
-   "de": "Bürgerrechte",
-   "example": "The [civil rights] movement changed America."
+   "en": "human dignity",
+   "de": "Menschenwürde",
+   "example": "The first article of the German constitution protects [human dignity]."
   },
   {
    "en": "to abolish",
    "de": "abschaffen",
-   "example": "The death penalty was [abolished] in the UK in 1965."
+   "example": "West Germany [abolished] the death penalty in 1949."
+  },
+  {
+   "en": "law-abiding",
+   "de": "gesetzestreu",
+   "example": "She is a [law-abiding] citizen who has never even had a parking ticket."
+  },
+  {
+   "en": "offence",
+   "de": "Straftat, Vergehen",
+   "example": "Driving without a licence is a serious [offence]."
+  },
+  {
+   "en": "offender",
+   "de": "Straftäter(in)",
+   "example": "Young [offenders] are often given community service instead of prison."
+  },
+  {
+   "en": "to uphold",
+   "de": "wahren, aufrechterhalten",
+   "example": "Judges must [uphold] the constitution, even when that is unpopular."
+  },
+  {
+   "en": "to convict",
+   "de": "schuldig sprechen",
+   "example": "The court may only [convict] someone if there is no reasonable doubt."
+  },
+  {
+   "en": "out-of-court settlement",
+   "de": "außergerichtlicher Vergleich",
+   "example": "The two firms reached an [out-of-court settlement] before the case came to trial."
+  },
+  {
+   "en": "to enforce",
+   "de": "durchsetzen",
+   "example": "It is the job of the police to [enforce] the law."
+  },
+  {
+   "en": "defendant",
+   "de": "Angeklagte(r)",
+   "example": "The [defendant] denied all the charges."
+  },
+  {
+   "en": "prosecutor",
+   "de": "Staatsanwalt, Staatsanwältin",
+   "example": "The [prosecutor] asked the court for a prison sentence."
+  },
+  {
+   "en": "community service",
+   "de": "gemeinnützige Arbeit",
+   "example": "Instead of paying money, he had to do forty hours of [community service]."
+  },
+  {
+   "en": "death penalty",
+   "de": "Todesstrafe",
+   "example": "The [death penalty] still exists in some US states."
+  },
+  {
+   "en": "to seek compensation",
+   "de": "Schadenersatz verlangen",
+   "example": "Passengers can [seek compensation] if their flight is badly delayed.",
+   "hint": "nicht: claim, demand"
+  },
+  {
+   "en": "juvenile",
+   "de": "jugendlich (im Rechtssinn)",
+   "example": "The case was heard in a [juvenile] court because the boy was only fifteen."
+  },
+  {
+   "en": "to plead not guilty",
+   "de": "sich nicht schuldig bekennen",
+   "example": "The accused man decided to [plead not guilty]."
+  },
+  {
+   "en": "to be entitled to",
+   "de": "Anspruch haben auf",
+   "example": "Employees [are entitled to] paid holiday."
   }
  ]
 }

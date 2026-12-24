@@ -63,6 +63,26 @@
     "60 pounds"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Who can go on a river boat?",
+   "options": [
+    "Only small children",
+    "Everybody",
+    "Only adults",
+    "Only people with a helmet"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "\"Children under 4 are free.\" What does \"free\" mean here?",
+   "options": [
+    "They can go wherever they like",
+    "They do not have to follow the rules",
+    "They have no school today",
+    "They do not have to pay"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -127,22 +147,18 @@
    "sample": "I like the Rope Forest best because I love climbing and the zip wire looks exciting. I also like being high up in the trees."
   },
   {
-   "question": "You go to the park with your mum, your dad and your little sister (6). Which ticket do you buy? Why?",
-   "sample": "We buy the family ticket for 45 pounds. It is cheaper than three tickets and one child ticket, and it is for two adults and two children."
+   "question": "You are eleven. You go to the park with your mum, your dad and your little sister (6). Which tickets do you buy? Why?",
+   "sample": "We buy the family ticket for 45 pounds. Two adult tickets and two child tickets cost 60 pounds, so we save 15 pounds."
   }
  ],
  "keywords": [
   {
-   "en": "leaflet",
-   "de": "Prospekt"
+   "en": "open",
+   "de": "geöffnet"
   },
   {
-   "en": "opening times",
-   "de": "Öffnungszeiten"
-  },
-  {
-   "en": "ticket",
-   "de": "Eintrittskarte"
+   "en": "adult",
+   "de": "Erwachsene/r"
   },
   {
    "en": "free",
@@ -153,20 +169,28 @@
    "de": "Rutsche"
   },
   {
-   "en": "zip wire",
-   "de": "Seilrutsche"
+   "en": "climb",
+   "de": "klettern"
   },
   {
    "en": "rules",
    "de": "Regeln"
   },
   {
+   "en": "helmet",
+   "de": "Helm"
+  },
+  {
    "en": "rubbish",
    "de": "Müll"
   },
   {
-   "en": "helmet",
-   "de": "Helm"
+   "en": "zip wire",
+   "de": "Seilrutsche"
+  },
+  {
+   "en": "attractions",
+   "de": "Attraktionen"
   }
  ]
 }

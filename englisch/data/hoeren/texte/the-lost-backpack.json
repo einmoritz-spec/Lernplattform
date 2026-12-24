@@ -2,62 +2,92 @@
  "title": "The Lost Backpack",
  "grade": 6,
  "listening": true,
- "text": "This morning, something strange happened at school. When Ben arrived in the classroom, he could not find his backpack anywhere. He always puts it under his chair, but this time it was gone.\n\nBen asked his classmates if they had seen it, but nobody knew where it was. He started to feel really worried because his homework and his lunch were inside the bag. The teacher helped him look around the classroom and the corridor.\n\nAfter ten minutes, they found the backpack in the school library. Ben remembered that he had gone there yesterday afternoon to return a book, and he had forgotten his bag on a chair. He was very relieved and promised to be more careful next time.",
+ "text": "Mum: You're very quiet, Ellie. Did something happen at school today?\n\nEllie: Yes, something really strange. You know Ben, the boy in my class? When he arrived this morning, he couldn't find his backpack anywhere!\n\nMum: Oh no! Where did he leave it?\n\nEllie: That was the problem. He always puts it under his chair, but it wasn't there. He asked everyone, but nobody knew where it was.\n\nMum: Was there anything important in it?\n\nEllie: His homework and his lunch. And his dad's old calculator. Ben was really worried. His face was completely red.\n\nMum: Did your teacher help him?\n\nEllie: Yes. Mr Thomas looked around the classroom with him, and then they checked the corridor. Jake even thought that someone had stolen it!\n\nMum: And had they?\n\nEllie: No! After ten minutes, the librarian came in with a blue backpack. It was in the library. Ben had gone there yesterday afternoon to return a book, and he had left his bag on a chair.\n\nMum: So he took it home without it and didn't notice?\n\nEllie: Exactly! He was so relieved. But his lunch was a day old, so I gave him half of my sandwich.\n\nMum: That was kind of you. Now, where is your jacket?\n\nEllie: My jacket? Oh no …",
  "questions": [
   {
-   "question": "Where did Ben usually keep his backpack?",
+   "question": "When does Ellie tell her mum the story?",
    "options": [
-    "In his locker",
-    "Under his chair",
+    "In the morning before school",
+    "Later on the same day",
+    "A week later",
+    "During a lesson"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where does Ben normally keep his bag?",
+   "options": [
+    "In a locker",
+    "Below his seat",
     "In the corridor",
-    "At the library"
+    "In the library"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What was inside the backpack?",
+   "question": "Which things were in the backpack?",
    "options": [
-    "His phone and keys",
-    "His homework and lunch",
-    "Sports clothes",
-    "Nothing important"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "Who helped Ben look for the backpack?",
-   "options": [
-    "His classmates only",
-    "The teacher",
-    "The school principal",
-    "Nobody helped him"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "Where was the backpack found?",
-   "options": [
-    "In the classroom",
-    "In the corridor",
-    "In the library",
-    "At home"
+    "A phone and keys",
+    "Sports clothes and money",
+    "Schoolwork, food and a calculator",
+    "A library book and a jacket"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What can you conclude about Ben's character from this story?",
+   "question": "How could you see that Ben was worried?",
    "options": [
-    "He is careless and never learns from his mistakes",
-    "He was forgetful but learned from it",
-    "He never returns his library books on time",
-    "He doesn't care about his belongings at all"
+    "He started to cry",
+    "His cheeks changed colour",
+    "He shouted at Jake",
+    "He could not speak"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What did Jake think had happened?",
+   "options": [
+    "A thief had taken the bag",
+    "The teacher had the bag",
+    "Ben had lost it on the bus",
+    "It was a joke"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Why had Ben gone to the library the day before?",
+   "options": [
+    "To do his homework",
+    "To meet Ellie",
+    "To take back a book",
+    "To eat his lunch"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What did Ellie do for Ben?",
+   "options": [
+    "Lent him a book",
+    "Shared her food",
+    "Looked in the corridor",
+    "Carried his bag"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is funny about the end?",
+   "options": [
+    "Mum has lost her own jacket",
+    "Ben has Ellie's jacket",
+    "Ellie has forgotten something too",
+    "Ellie is wearing the wrong jacket"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "Ben usually puts his backpack under his chair.",
+   "question": "Ben's homework was in his bag.",
    "options": [
     "richtig",
     "falsch",
@@ -66,25 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Ben's money was in the bag.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 2
-  },
-  {
-   "question": "They found the backpack after ten minutes.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
-  },
-  {
-   "question": "The backpack was in the canteen.",
+   "question": "Mr Thomas found the backpack in the corridor.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +105,34 @@
    "correctIndex": 1
   },
   {
-   "question": "Ben had been to the library the day before.",
+   "question": "The librarian brought the backpack to the classroom.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The backpack was a birthday present.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Ben noticed yesterday evening that his bag was missing.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Ben's backpack spent the night in the library.",
    "options": [
     "richtig",
     "falsch",
@@ -110,6 +149,48 @@
   {
    "question": "What advice would you give Ben to avoid losing his backpack again?",
    "sample": "I would suggest that Ben always check he has his backpack before leaving any room, or maybe use a specific hook or spot for it, so he builds a habit of putting it in the same place every time."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "backpack",
+   "de": "Rucksack"
+  },
+  {
+   "en": "strange",
+   "de": "seltsam"
+  },
+  {
+   "en": "calculator",
+   "de": "Taschenrechner"
+  },
+  {
+   "en": "worried",
+   "de": "besorgt"
+  },
+  {
+   "en": "corridor",
+   "de": "Flur"
+  },
+  {
+   "en": "to steal",
+   "de": "stehlen"
+  },
+  {
+   "en": "librarian",
+   "de": "Bibliothekar(in)"
+  },
+  {
+   "en": "to return",
+   "de": "zurückgeben"
+  },
+  {
+   "en": "to notice",
+   "de": "bemerken"
+  },
+  {
+   "en": "relieved",
+   "de": "erleichtert"
   }
  ]
 }

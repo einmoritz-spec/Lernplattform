@@ -1,0 +1,1692 @@
+{
+ "id": "be-have-got",
+ "title": "be und have got",
+ "grade": 5,
+ "explanation": "be-have-got.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "My Family",
+    "text": "Hello! I ___ (be) Mia and I ___ (be) ten years old. My brother Leo ___ (be) seven. We ___ (have got) a big family. My mum ___ (have got) two sisters, so I ___ (have got) two aunts. They ___ (be) really funny!",
+    "blanks": [
+     [
+      "am",
+      "'m"
+     ],
+     [
+      "am",
+      "'m"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "have got",
+      "'ve got"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "have got",
+      "'ve got"
+     ],
+     [
+      "are",
+      "'re"
+     ]
+    ]
+   },
+   {
+    "title": "Our Pets",
+    "text": "We ___ (have got) three pets at home. Our dog ___ (be) called Biscuit. He ___ (have got) very long ears. The two rabbits ___ (be) black and white. My sister ___ (have got) a fish, too. It ___ (be) orange and very small.",
+    "blanks": [
+     [
+      "have got",
+      "'ve got"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "are",
+      "'re"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "is",
+      "'s"
+     ]
+    ]
+   },
+   {
+    "title": "In My Classroom",
+    "text": "There ___ (be) 25 pupils in my class. Our teacher ___ (be) Mr Brown. He ___ (have got) a red bike. We ___ (have got) a new board in our room. The windows ___ (be) very big and the walls ___ (be) yellow. I ___ (be) happy here.",
+    "blanks": [
+     [
+      "are"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "have got",
+      "'ve got"
+     ],
+     [
+      "are"
+     ],
+     [
+      "are"
+     ],
+     [
+      "am",
+      "'m"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A New Friend",
+    "text": "There ___ (be) a new girl in our class. Her name ___ (be) Amira and she ___ (be) from Cairo. She ___ (not / have got) any brothers, but she ___ (have got) a little sister. Her parents ___ (be) both doctors. Amira ___ (not / be) shy at all!",
+    "blanks": [
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "hasn't got",
+      "has not got"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "are"
+     ],
+     [
+      "isn't",
+      "is not",
+      "'s not"
+     ]
+    ]
+   },
+   {
+    "title": "At the Sports Day",
+    "text": "It ___ (be) sports day today, but Ben and Finn ___ (not / be) ready. Ben ___ (not / have got) his trainers and Finn ___ (be) very tired. “___ you ___ (have got) a bottle of water?” the teacher asks. “No, I ___,” says Finn. “But Ben ___.”",
+    "blanks": [
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "aren't",
+      "are not"
+     ],
+     [
+      "hasn't got",
+      "has not got"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "Have"
+     ],
+     [
+      "got"
+     ],
+     [
+      "haven't",
+      "have not"
+     ],
+     [
+      "has"
+     ]
+    ]
+   },
+   {
+    "title": "The Phone Call",
+    "text": "Hi Grandpa! How ___ you? I ___ (be) fine, thanks. We ___ (not / be) at home, we ___ (be) at the zoo. The penguins ___ (be) my favourite animals. They ___ (have got) wings, but they can't fly. ___ (be) Grandma with you?",
+    "blanks": [
+     [
+      "are"
+     ],
+     [
+      "am",
+      "'m"
+     ],
+     [
+      "aren't",
+      "are not",
+      "'re not"
+     ],
+     [
+      "are",
+      "'re"
+     ],
+     [
+      "are"
+     ],
+     [
+      "have got",
+      "'ve got"
+     ],
+     [
+      "Is"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "The Lost Cat",
+    "text": "“___ you ___ (have got) a minute? Our cat ___ (be) missing!” “Oh no. What ___ she like?” “She ___ (be) small and grey, and she ___ (have got) green eyes. She ___ (not / have got) a collar.” “___ she friendly?” “Yes, she ___. But she ___ (be) afraid of dogs.”",
+    "blanks": [
+     [
+      "Have"
+     ],
+     [
+      "got"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "is"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "hasn't got",
+      "has not got"
+     ],
+     [
+      "Is"
+     ],
+     [
+      "is"
+     ],
+     [
+      "is",
+      "'s"
+     ]
+    ]
+   },
+   {
+    "title": "Twins",
+    "text": "Ella and Sophie ___ (be) twins, but they ___ (not / be) the same. Ella ___ (have got) short hair and Sophie ___ (have got) long hair. Ella ___ (be) good at maths. Sophie ___ (not / be), but she ___ (be) great at art. They ___ (not / have got) their own rooms yet.",
+    "blanks": [
+     [
+      "are"
+     ],
+     [
+      "aren't",
+      "are not",
+      "'re not"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "isn't",
+      "is not",
+      "'s not"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "haven't got",
+      "have not got"
+     ]
+    ]
+   },
+   {
+    "title": "A School Exchange",
+    "text": "Dear Jamal, I ___ (be) your exchange partner. I ___ (be) twelve years old and I ___ (be) interested in space. We ___ (have got) a spare room for you. It ___ (not / be) very big, but it ___ (have got) a nice desk. ___ you ___ (have got) any allergies? We ___ (have got) two cats.",
+    "blanks": [
+     [
+      "am",
+      "'m"
+     ],
+     [
+      "am",
+      "'m"
+     ],
+     [
+      "am",
+      "'m"
+     ],
+     [
+      "have got",
+      "'ve got"
+     ],
+     [
+      "isn't",
+      "is not",
+      "'s not"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "Have"
+     ],
+     [
+      "got"
+     ],
+     [
+      "have got",
+      "'ve got"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Before the Party",
+    "text": "Mum: ___ everybody here? Ben: No, Leo ___ (not / be). He ___ (have got) a cold. Mum: What a pity. ___ we ___ (have got) enough chairs? Ben: Yes, we ___. But there ___ (not / be) any lemonade. Mum: ___ your sister ___ (have got) any money? Ben: No, she ___. She never ___!",
+    "blanks": [
+     [
+      "Is"
+     ],
+     [
+      "isn't",
+      "is not",
+      "'s not"
+     ],
+     [
+      "has got",
+      "'s got"
+     ],
+     [
+      "Have"
+     ],
+     [
+      "got"
+     ],
+     [
+      "have"
+     ],
+     [
+      "isn't",
+      "is not",
+      "'s not"
+     ],
+     [
+      "Has"
+     ],
+     [
+      "got"
+     ],
+     [
+      "hasn't",
+      "has not"
+     ],
+     [
+      "has"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I ___ (be) eleven years old.",
+     "answers": [
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "sentence": "My dog ___ (be) very big.",
+     "answers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "sentence": "We ___ (be) in the garden.",
+     "answers": [
+      "are",
+      "'re"
+     ]
+    },
+    {
+     "sentence": "You ___ (be) my best friend.",
+     "answers": [
+      "are",
+      "'re"
+     ]
+    },
+    {
+     "sentence": "The books ___ (be) on the desk.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Sophie ___ (be) from Leipzig.",
+     "answers": [
+      "is",
+      "'s"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (have got) a new bike.",
+     "answers": [
+      "have got",
+      "'ve got"
+     ]
+    },
+    {
+     "sentence": "Finn ___ (have got) two sisters.",
+     "answers": [
+      "has got",
+      "'s got"
+     ]
+    },
+    {
+     "sentence": "We ___ (have got) a big garden.",
+     "answers": [
+      "have got",
+      "'ve got"
+     ]
+    },
+    {
+     "sentence": "My grandma ___ (have got) a parrot.",
+     "answers": [
+      "has got",
+      "'s got"
+     ]
+    },
+    {
+     "sentence": "They ___ (have got) a lot of homework.",
+     "answers": [
+      "have got",
+      "'ve got"
+     ]
+    },
+    {
+     "sentence": "The house ___ (have got) a red door.",
+     "answers": [
+      "has got",
+      "'s got"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / be) hungry.",
+     "answers": [
+      "am not",
+      "'m not"
+     ]
+    },
+    {
+     "sentence": "Noah ___ (not / be) at school today.",
+     "answers": [
+      "isn't",
+      "is not",
+      "'s not"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / be) late.",
+     "answers": [
+      "aren't",
+      "are not",
+      "'re not"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / have got) a pet.",
+     "answers": [
+      "haven't got",
+      "have not got"
+     ]
+    },
+    {
+     "sentence": "My sister ___ (not / have got) a phone.",
+     "answers": [
+      "hasn't got",
+      "has not got"
+     ]
+    },
+    {
+     "sentence": "These shoes ___ (not / be) mine.",
+     "answers": [
+      "aren't",
+      "are not",
+      "'re not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ you ten? – Yes, I am.",
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "___ your mum a teacher? – No, she isn't.",
+     "answers": [
+      "Is"
+     ]
+    },
+    {
+     "sentence": "___ you got a hamster? – Yes, I have.",
+     "answers": [
+      "Have"
+     ]
+    },
+    {
+     "sentence": "___ Leo got a brother? – No, he hasn't.",
+     "answers": [
+      "Has"
+     ]
+    },
+    {
+     "sentence": "Are they in the park? – Yes, they ___.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Have we got milk? – No, we ___.",
+     "answers": [
+      "haven't",
+      "have not"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "My cousin ___ nine years old.",
+     "answers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "sentence": "My cousin ___ curly hair.",
+     "answers": [
+      "has got",
+      "'s got",
+      "has"
+     ]
+    },
+    {
+     "sentence": "I ___ very thirsty. Can I have some water?",
+     "answers": [
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "sentence": "Our school ___ a swimming pool.",
+     "answers": [
+      "has got",
+      "'s got",
+      "has"
+     ]
+    },
+    {
+     "sentence": "The twins ___ afraid of spiders.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "You ___ a nice smile!",
+     "answers": [
+      "have got",
+      "'ve got",
+      "have"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Is your dad at work? – Yes, ___.",
+     "answers": [
+      "he is"
+     ]
+    },
+    {
+     "sentence": "Are you and Ella in the same class? – No, ___.",
+     "answers": [
+      "we aren't",
+      "we are not",
+      "we're not"
+     ]
+    },
+    {
+     "sentence": "Has your flat got a balcony? – Yes, ___.",
+     "answers": [
+      "it has"
+     ]
+    },
+    {
+     "sentence": "Have your parents got a car? – No, ___.",
+     "answers": [
+      "they haven't",
+      "they have not"
+     ]
+    },
+    {
+     "sentence": "Are you cold? – No, ___.",
+     "answers": [
+      "I'm not",
+      "I am not"
+     ]
+    },
+    {
+     "sentence": "Has Sophie got your ruler? – Yes, ___.",
+     "answers": [
+      "she has"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (you / be) ready?",
+     "answers": [
+      "Are you"
+     ]
+    },
+    {
+     "sentence": "___ (your brother / have got) a skateboard?",
+     "answers": [
+      "Has your brother got"
+     ]
+    },
+    {
+     "sentence": "Where ___ (be) my glasses?",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "___ (the children / be) upstairs?",
+     "answers": [
+      "Are the children"
+     ]
+    },
+    {
+     "sentence": "How many cousins ___ (you / have got)?",
+     "answers": [
+      "have you got"
+     ]
+    },
+    {
+     "sentence": "What colour ___ (be) your new schoolbag?",
+     "answers": [
+      "is"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I haven't ___ any felt tips.",
+     "answers": [
+      "got"
+     ]
+    },
+    {
+     "sentence": "Do you ___ a pencil? – Yes, I do.",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "Does Mia ___ a tablet?",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "We don't ___ a dog, but we'd like one.",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "Has Ben ___ a new haircut?",
+     "answers": [
+      "got",
+      "had"
+     ]
+    },
+    {
+     "sentence": "My uncle ___ (have) breakfast at six every day.",
+     "answers": [
+      "has"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "How old ___ your sister?",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "My sister ___ (= ist … alt) fourteen.",
+     "answers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "sentence": "I ___ (= habe Hunger) hungry. Is there a banana?",
+     "answers": [
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "sentence": "___ you (= Hast du Durst) thirsty?",
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "Don't worry. You ___ (= hast recht) right.",
+     "answers": [
+      "are",
+      "'re"
+     ]
+    },
+    {
+     "sentence": "We ___ (= haben Glück) lucky: no test today!",
+     "answers": [
+      "are",
+      "'re"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Why ___ (you / not / be) in bed?",
+     "answers": [
+      "aren't you",
+      "are you not"
+     ]
+    },
+    {
+     "sentence": "Why ___ (Noah / not / have got) his PE kit?",
+     "answers": [
+      "hasn't Noah got",
+      "has Noah not got"
+     ]
+    },
+    {
+     "sentence": "Who ___ (have got) my scissors?",
+     "answers": [
+      "has got",
+      "'s got"
+     ]
+    },
+    {
+     "sentence": "What ___ (be) your favourite subjects?",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Where ___ (be) your parents from?",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "What kind of pet ___ (your aunt / have got)?",
+     "answers": [
+      "has your aunt got"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ a big tree in our garden.",
+     "answers": [
+      "There is",
+      "There's"
+     ]
+    },
+    {
+     "sentence": "___ two beds in my room.",
+     "answers": [
+      "There are"
+     ]
+    },
+    {
+     "sentence": "Our town ___ (have got) two cinemas.",
+     "answers": [
+      "has got",
+      "'s got",
+      "has"
+     ]
+    },
+    {
+     "sentence": "___ a shop near your house?",
+     "answers": [
+      "Is there"
+     ]
+    },
+    {
+     "sentence": "My room ___ (have got) a big window.",
+     "answers": [
+      "has got",
+      "'s got",
+      "has"
+     ]
+    },
+    {
+     "sentence": "How many pupils ___ in your class?",
+     "answers": [
+      "are there"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Ella and I ___ (not / be) sisters.",
+     "answers": [
+      "aren't",
+      "are not",
+      "'re not"
+     ]
+    },
+    {
+     "sentence": "Each child ___ (have got) a locker.",
+     "answers": [
+      "has got",
+      "has",
+      "'s got"
+     ]
+    },
+    {
+     "sentence": "Nobody ___ (be) at home.",
+     "answers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "sentence": "My trousers ___ (be) too long.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "The news ___ (be) very good today.",
+     "answers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "sentence": "Everyone ___ (be) here now.",
+     "answers": [
+      "is",
+      "'s"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "___ your sister got a pet? – Yes, she ___: a tortoise.",
+     "blanks": [
+      [
+       "Has"
+      ],
+      [
+       "has"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (not / be) tall, but I ___ (have got) long legs.",
+     "blanks": [
+      [
+       "am not",
+       "'m not"
+      ],
+      [
+       "have got",
+       "'ve got"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you got a sister? – No, I ___.",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "haven't",
+       "have not"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ Mr Khan your maths teacher? – No, he ___. He teaches art.",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "isn't",
+       "is not"
+      ]
+     ]
+    },
+    {
+     "sentence": "My parents ___ (not / have got) a car, so we ___ (be) often on the bus.",
+     "blanks": [
+      [
+       "haven't got",
+       "have not got"
+      ],
+      [
+       "are",
+       "'re"
+      ]
+     ]
+    },
+    {
+     "sentence": "How old ___ your dog and what colour ___ his eyes?",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "are"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ your family got a garden? – Yes, we ___.",
+     "blanks": [
+      [
+       "Has",
+       "Have"
+      ],
+      [
+       "have"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ there any eggs? – No, there ___.",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "aren't",
+       "are not"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ either of your parents got a brother? – Yes, my mum ___.",
+     "blanks": [
+      [
+       "Has",
+       "Have"
+      ],
+      [
+       "has"
+      ]
+     ]
+    },
+    {
+     "sentence": "The police ___ (be) outside. ___ they got a dog with them?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "Have"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ your new shoes comfortable? – Yes, they ___.",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "are"
+      ]
+     ]
+    },
+    {
+     "sentence": "One of my friends ___ (have got) a snake, but his parents ___ (be) not very happy about it.",
+     "blanks": [
+      [
+       "has got",
+       "'s got",
+       "has"
+      ],
+      [
+       "are"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "am, is oder are?",
+   "have got oder has got?",
+   "Verneinung",
+   "Fragen und Kurzantworten"
+  ],
+  "mittel": [
+   "be oder have got?",
+   "Kurzantworten",
+   "Fragen bilden",
+   "have got und have"
+  ],
+  "schwer": [
+   "Deutsch „haben“, Englisch be",
+   "Verneinte Fragen und W-Fragen",
+   "there is, there are, have got",
+   "Alles gemischt"
+  ],
+  "profi": [
+   "Zwei Lücken",
+   "Kniffliges"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Formen von be",
+   "items": [
+    {
+     "question": "I ___ a big fan of horses.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "My friends ___ very nice.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It ___ cold in here.",
+     "options": [
+      "are",
+      "am",
+      "is"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Mum and Dad ___ in the kitchen.",
+     "options": [
+      "are",
+      "is",
+      "be"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "You ___ very good at drawing.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "That ___ my pencil case.",
+     "options": [
+      "are",
+      "am",
+      "is"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "have got: Formen und Fragen",
+   "items": [
+    {
+     "question": "Our cat ___ white paws.",
+     "options": [
+      "has got",
+      "have got",
+      "is got"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ your grandparents got a farm?",
+     "options": [
+      "Has",
+      "Have",
+      "Are"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Ella ___ got a ticket, so she can't come in.",
+     "options": [
+      "haven't",
+      "isn't",
+      "hasn't"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ your teacher got a dog?",
+     "options": [
+      "Has",
+      "Have",
+      "Does"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We ___ got any glue.",
+     "options": [
+      "don't",
+      "haven't",
+      "aren't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Have got you a pen?",
+      "Do you have got a pen?",
+      "Have you got a pen?"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Kurzantworten",
+   "items": [
+    {
+     "question": "Are you from Germany?",
+     "options": [
+      "Yes, I am.",
+      "Yes, I'm.",
+      "Yes, I are."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Has your brother got a guitar?",
+     "options": [
+      "No, he isn't.",
+      "No, he hasn't.",
+      "No, he doesn't got."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Is Amira your neighbour?",
+     "options": [
+      "Yes, she's.",
+      "Yes, she has.",
+      "Yes, she is."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Have you got a minute?",
+     "options": [
+      "Yes, I have.",
+      "Yes, I've.",
+      "Yes, I am."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Are your shoes new?",
+     "options": [
+      "No, they haven't.",
+      "No, they aren't.",
+      "No, it isn't."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Do you have a library card?",
+     "options": [
+      "Yes, I have got.",
+      "Yes, I am.",
+      "Yes, I do."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Typische Fehler",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I am twelve years old.",
+      "I have twelve years.",
+      "I have twelve years old."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I have hunger.",
+      "I'm hungry.",
+      "I've got hungry."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "My brother has right.",
+      "My brother has got right.",
+      "My brother is right."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "There are two cats on the roof.",
+      "It gives two cats on the roof.",
+      "There is two cats on the roof."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "Have you fear of dogs?",
+      "Are you afraid of dogs?",
+      "Do you be afraid of dogs?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She hasn't got no sister.",
+      "She doesn't has a sister.",
+      "She hasn't got a sister."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit be und have got",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My little brother is six years old.",
+    "We have got a small black rabbit.",
+    "Are your friends in the playground?",
+    "Has your sister got a new bike?",
+    "I haven't got my English book.",
+    "Why are you so tired?"
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen mit Fragewort",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "How old is your best friend?",
+    "What colour are your new shoes?",
+    "How many pets have you got?",
+    "Where is my school bag?",
+    "Who has got the remote control?",
+    "What kind of dog has Leo got?"
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Fragen und Antworten",
+   "instruction": "Verbinde jede Frage mit der passenden Antwort.",
+   "pairs": [
+    {
+     "left": "How are you?",
+     "right": "I'm fine, thanks."
+    },
+    {
+     "left": "How old are you?",
+     "right": "I'm eleven."
+    },
+    {
+     "left": "Have you got a pet?",
+     "right": "Yes, I have. A budgie."
+    },
+    {
+     "left": "Is your dad a baker?",
+     "right": "No, he isn't. He's a nurse."
+    },
+    {
+     "left": "Where are your keys?",
+     "right": "They're in my jacket."
+    },
+    {
+     "left": "Has your sister got glasses?",
+     "right": "No, she hasn't."
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Verneinen und fragen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Verneine: I am tired.",
+     "answers": [
+      "I am not tired."
+     ]
+    },
+    {
+     "task": "Verneine: She has got a brother.",
+     "answers": [
+      "She hasn't got a brother."
+     ]
+    },
+    {
+     "task": "Frage: They are from Poland.",
+     "answers": [
+      "Are they from Poland?"
+     ]
+    },
+    {
+     "task": "Frage: Ben has got a kite.",
+     "answers": [
+      "Has Ben got a kite?"
+     ]
+    },
+    {
+     "task": "Verneine: We are in the same team.",
+     "answers": [
+      "We aren't in the same team.",
+      "We are not in the same team."
+     ]
+    },
+    {
+     "task": "Frage nach dem Alter: My cat is three.",
+     "answers": [
+      "How old is your cat?",
+      "How old is the cat?"
+     ]
+    },
+    {
+     "task": "Mit do bilden: Have you got a ruler?",
+     "answers": [
+      "Do you have a ruler?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have 12 years.",
+     "answers": [
+      "I am 12.",
+      "I am 12 years old.",
+      "I'm twelve years old."
+     ]
+    },
+    {
+     "task": "She have got a hamster.",
+     "answers": [
+      "She has got a hamster.",
+      "She has a hamster."
+     ]
+    },
+    {
+     "task": "Has Ben got a bike? – Yes, he is.",
+     "answers": [
+      "Yes, he has.",
+      "Has Ben got a bike? Yes, he has."
+     ]
+    },
+    {
+     "task": "Do you have got a sister?",
+     "answers": [
+      "Have you got a sister?",
+      "Do you have a sister?"
+     ]
+    },
+    {
+     "task": "He isn't got a phone.",
+     "answers": [
+      "He hasn't got a phone.",
+      "He doesn't have a phone."
+     ]
+    },
+    {
+     "task": "My friends is very funny.",
+     "answers": [
+      "My friends are very funny."
+     ]
+    },
+    {
+     "task": "Are you hunger?",
+     "answers": [
+      "Are you hungry?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Ins Englische",
+   "instruction": "Übersetze die Sätze ins Englische. Benutze be oder have got.",
+   "items": [
+    {
+     "task": "Ich bin elf Jahre alt.",
+     "answers": [
+      "I am eleven.",
+      "I am eleven years old."
+     ]
+    },
+    {
+     "task": "Hast du Geschwister?",
+     "answers": [
+      "Have you got any brothers or sisters?",
+      "Do you have any brothers or sisters?",
+      "Have you got brothers or sisters?",
+      "Do you have brothers or sisters?",
+      "Have you got any brothers and sisters?",
+      "Do you have any brothers and sisters?",
+      "Have you got any siblings?",
+      "Do you have any siblings?",
+      "Have you got siblings?",
+      "Do you have siblings?"
+     ]
+    },
+    {
+     "task": "Wir haben keinen Hund.",
+     "answers": [
+      "We haven't got a dog.",
+      "We don't have a dog."
+     ]
+    },
+    {
+     "task": "Meine Schwester hat Angst vor Spinnen.",
+     "answers": [
+      "My sister is afraid of spiders.",
+      "My sister is scared of spiders.",
+      "My sister is frightened of spiders."
+     ]
+    },
+    {
+     "task": "Er hat blaue Augen.",
+     "answers": [
+      "He has got blue eyes.",
+      "He has blue eyes.",
+      "He's got blue eyes."
+     ]
+    },
+    {
+     "task": "Mir ist kalt.",
+     "answers": [
+      "I am cold.",
+      "I'm feeling cold.",
+      "I feel cold."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "be und have got",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I have ten years old.",
+     "wrong": 1,
+     "answers": [
+      "am"
+     ]
+    },
+    {
+     "sentence": "Our car have got four doors.",
+     "wrong": 2,
+     "answers": [
+      "has"
+     ]
+    },
+    {
+     "sentence": "My parents is at work.",
+     "wrong": 2,
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Has you got a rubber?",
+     "wrong": 0,
+     "answers": [
+      "Have"
+     ]
+    },
+    {
+     "sentence": "We aren't got a garden.",
+     "wrong": 1,
+     "answers": [
+      "haven't"
+     ]
+    },
+    {
+     "sentence": "Yes, I've.",
+     "wrong": 1,
+     "answers": [
+      "I have"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "am, is oder are?",
+   "instruction": "Welche Form von be passt zu diesem Subjekt?",
+   "categories": [
+    "am",
+    "is",
+    "are"
+   ],
+   "items": [
+    {
+     "text": "I",
+     "cat": 0
+    },
+    {
+     "text": "my sister",
+     "cat": 1
+    },
+    {
+     "text": "the dog",
+     "cat": 1
+    },
+    {
+     "text": "you",
+     "cat": 2
+    },
+    {
+     "text": "we",
+     "cat": 2
+    },
+    {
+     "text": "Ben and Leo",
+     "cat": 2
+    },
+    {
+     "text": "it",
+     "cat": 1
+    },
+    {
+     "text": "these books",
+     "cat": 2
+    },
+    {
+     "text": "my teacher",
+     "cat": 1
+    },
+    {
+     "text": "the children",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "be oder have got?",
+   "instruction": "Womit drückst du das auf Englisch aus?",
+   "categories": [
+    "be",
+    "have got"
+   ],
+   "items": [
+    {
+     "text": "12 Jahre alt sein",
+     "cat": 0
+    },
+    {
+     "text": "Hunger haben",
+     "cat": 0
+    },
+    {
+     "text": "Angst haben",
+     "cat": 0
+    },
+    {
+     "text": "recht haben",
+     "cat": 0
+    },
+    {
+     "text": "ein Haustier haben",
+     "cat": 1
+    },
+    {
+     "text": "blonde Haare haben",
+     "cat": 1
+    },
+    {
+     "text": "zwei Brüder haben",
+     "cat": 1
+    },
+    {
+     "text": "Durst haben",
+     "cat": 0
+    },
+    {
+     "text": "ein neues Fahrrad haben",
+     "cat": 1
+    },
+    {
+     "text": "Glück haben",
+     "cat": 0
+    }
+   ]
+  }
+ ]
+}

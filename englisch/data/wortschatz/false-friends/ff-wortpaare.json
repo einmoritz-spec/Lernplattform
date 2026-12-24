@@ -23,9 +23,64 @@
      "finally",
      "currently",
      "sensible",
-     "eventually",
+     "economic",
      "actually",
      "sensitive"
+    ]
+   },
+   {
+    "title": "Moving House",
+    "text": "We are ___ (zurzeit) packing boxes because we're moving. My little brother is very ___ (empfindlich) and cries when he sees his empty room. Mum says it's ___ (vernünftig) to label every box. After three long days, everything is ___ (endlich) in the van.",
+    "blanks": [
+     [
+      "currently",
+      "presently"
+     ],
+     [
+      "sensitive"
+     ],
+     [
+      "sensible"
+     ],
+     [
+      "finally",
+      "at last"
+     ]
+    ],
+    "words": [
+     "currently",
+     "sensitive",
+     "sensible",
+     "finally",
+     "actually",
+     "economic"
+    ]
+   },
+   {
+    "title": "My Bike",
+    "text": "My old bike is ___ (eigentlich) my sister's. She didn't want it any more, so ___ (schließlich) I got it. It is very ___ (sparsam): it needs no petrol at all! ___ (zurzeit) I'm painting it green.",
+    "blanks": [
+     [
+      "actually"
+     ],
+     [
+      "eventually",
+      "finally"
+     ],
+     [
+      "economical"
+     ],
+     [
+      "Currently"
+     ]
+    ],
+    "words": [
+     "actually",
+     "eventually",
+     "economical",
+     "Currently",
+     "economic",
+     "sensible"
     ]
    }
   ],
@@ -41,10 +96,54 @@
       "sensible"
      ],
      [
-      "Actually"
+      "Actually",
+      "In fact"
      ],
      [
-      "eventually"
+      "eventually",
+      "finally"
+     ]
+    ]
+   },
+   {
+    "title": "A Weekend at the Castle",
+    "text": "Last weekend we visited a ___ (historisch) castle. Our guide told us that a very ___ (geschichtsträchtig) meeting had taken place there. ___ (eigentlich), I had expected a boring tour, but I was wrong. When we had seen all forty rooms, we ___ (schließlich) sat down in the café.",
+    "blanks": [
+     [
+      "historical",
+      "historic"
+     ],
+     [
+      "historic"
+     ],
+     [
+      "Actually",
+      "In fact"
+     ],
+     [
+      "eventually",
+      "finally"
+     ]
+    ]
+   },
+   {
+    "title": "The New Car",
+    "text": "Dad has been looking for an ___ (sparsam) car for months. Mum thinks an electric one would be the most ___ (vernünftig) choice. Dad is rather ___ (empfindlich) about his old car and doesn't like jokes about it. ___ (zurzeit) it is standing in the garage with a flat tyre.",
+    "blanks": [
+     [
+      "economical"
+     ],
+     [
+      "sensible"
+     ],
+     [
+      "sensitive",
+      "touchy"
+     ],
+     [
+      "Currently",
+      "At the moment",
+      "At present"
      ]
     ]
    }
@@ -52,7 +151,7 @@
   "schwer": [
    {
     "title": "A Historic Day",
-    "text": "The fall of the Berlin Wall was a ___ (geschichtsträchtig) moment. My grandpa, who is interested in ___ (historisch, neutral) documents, collected newspapers from that time. The ___ (wirtschaftlich) situation changed a lot afterwards. Today he drives a very ___ (sparsam) car and ___ (zurzeit) writes a book about his life.",
+    "text": "The fall of the Berlin Wall was a ___ (geschichtsträchtig) moment. My grandpa, who is interested in ___ (historisch, neutral) documents, collected newspapers from that time. The ___ (wirtschaftlich) situation changed a lot afterwards. Today he drives a very ___ (sparsam) car and is ___ (zurzeit) writing a book about his life.",
     "blanks": [
      [
       "historic"
@@ -67,7 +166,92 @@
       "economical"
      ],
      [
-      "currently"
+      "currently",
+      "presently"
+     ]
+    ]
+   },
+   {
+    "title": "News from the Harbour",
+    "text": "The closure of the shipyard will have serious ___ (wirtschaftlich) effects. The mayor, who is ___ (zurzeit) abroad, called it a sad day. The yard is a ___ (historisch) site where ships have been built since 1840. Some residents believe that a ___ (vernünftig) solution can still be found. Others say that the owners ___ (eigentlich) never wanted to save it.",
+    "blanks": [
+     [
+      "economic"
+     ],
+     [
+      "currently",
+      "presently"
+     ],
+     [
+      "historic",
+      "historical"
+     ],
+     [
+      "sensible",
+      "reasonable"
+     ],
+     [
+      "actually",
+      "really"
+     ]
+    ]
+   },
+   {
+    "title": "The Archive",
+    "text": "Working in an archive requires patience. The ___ (historisch) letters are extremely ___ (empfindlich) to light and damp, so visitors have to wear gloves. To be ___ (sparsam) with electricity, the lamps switch off automatically. After weeks of reading, a young researcher ___ (schließlich) discovered a note that changed our view of a ___ (geschichtsträchtig) event.",
+    "blanks": [
+     [
+      "historical"
+     ],
+     [
+      "sensitive"
+     ],
+     [
+      "economical"
+     ],
+     [
+      "eventually",
+      "finally"
+     ],
+     [
+      "historic"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Speech at the School Ceremony",
+    "text": "Dear leavers, today is not exactly a ___ (geschichtsträchtig) occasion for the world, but it is one for you. Some of you are ___ (zurzeit) wondering what to do next. A ___ (vernünftig) person would tell you to study something with good job prospects, especially in difficult ___ (wirtschaftlich) times. I ___ (eigentlich) disagree. Stay curious and ___ (empfindsam) to what goes on around you, and you will ___ (schließlich) find your way. And now that I have ___ (endlich) finished, let's celebrate!",
+    "blanks": [
+     [
+      "historic"
+     ],
+     [
+      "currently",
+      "presently"
+     ],
+     [
+      "sensible",
+      "reasonable"
+     ],
+     [
+      "economic"
+     ],
+     [
+      "actually"
+     ],
+     [
+      "sensitive"
+     ],
+     [
+      "eventually",
+      "in the end",
+      "finally"
+     ],
+     [
+      "finally",
+      "at last"
      ]
     ]
    }
@@ -86,92 +270,166 @@
     {
      "sentence": "She is ___ (zurzeit) working on a new project.",
      "answers": [
-      "currently"
+      "currently",
+      "presently",
+      "at present",
+      "at the moment"
      ]
     },
     {
      "sentence": "Be ___ (vernünftig) and don't spend all your money at once.",
      "answers": [
-      "sensible"
+      "sensible",
+      "reasonable"
      ]
     },
     {
-     "sentence": "___ (endlich), we found a parking space.",
+     "sentence": "Please put on a coat. Be ___ (vernünftig)!",
      "answers": [
-      "finally",
-      "at last"
+      "sensible",
+      "reasonable"
      ]
     },
     {
-     "sentence": "She works ___ (zurzeit) as a nurse.",
+     "sentence": "My tooth is very ___ (empfindlich) to cold drinks.",
      "answers": [
-      "currently"
+      "sensitive"
      ]
     }
    ],
    [
     {
-     "sentence": "___ (schließlich/nach langer Zeit), she got the job.",
-     "answers": [
-      "eventually"
-     ]
-    },
-    {
-     "sentence": "He is working ___ (zurzeit) on a new book.",
-     "answers": [
-      "currently"
-     ]
-    },
-    {
-     "sentence": "Try to be more ___ (vernünftig) about money.",
-     "answers": [
-      "sensible"
-     ]
-    },
-    {
-     "sentence": "___ (endlich), the rain stopped.",
+     "sentence": "The film was long, but ___ (endlich) it's over!",
      "answers": [
       "finally",
       "at last"
      ]
     },
     {
-     "sentence": "He is ___ (zurzeit) travelling abroad.",
+     "sentence": "The kitten was shy at first, but ___ (schließlich) it sat on my lap.",
      "answers": [
-      "currently"
+      "eventually",
+      "finally",
+      "in the end"
+     ]
+    },
+    {
+     "sentence": "Which book are you reading ___ (zurzeit)?",
+     "answers": [
+      "currently",
+      "presently",
+      "at present",
+      "at the moment"
+     ]
+    },
+    {
+     "sentence": "Wearing a helmet is very ___ (vernünftig).",
+     "answers": [
+      "sensible",
+      "reasonable",
+      "wise"
+     ]
+    },
+    {
+     "sentence": "I thought the test was on Monday, but it's ___ (eigentlich) on Friday.",
+     "answers": [
+      "actually",
+      "in fact",
+      "really"
      ]
     }
    ],
    [
     {
-     "sentence": "___ (schließlich), they reached an agreement.",
+     "sentence": "___ (endlich)! I've been waiting for your message all day.",
      "answers": [
-      "eventually"
+      "Finally",
+      "At last"
      ]
     },
     {
-     "sentence": "She is ___ (zurzeit) studying in France.",
+     "sentence": "Our school library is ___ (zurzeit) closed for repairs.",
      "answers": [
-      "currently"
+      "currently",
+      "presently",
+      "at present",
+      "at the moment"
      ]
     },
     {
-     "sentence": "Be ___ (vernünftig) and think before you act.",
+     "sentence": "Don't laugh at him. He's very ___ (empfindlich) about his glasses.",
      "answers": [
-      "sensible"
+      "sensitive"
      ]
     },
     {
-     "sentence": "___ (endlich), we arrived home.",
+     "sentence": "The museum shows ___ (historisch) toys from 1900.",
+     "answers": [
+      "historical",
+      "historic",
+      "old"
+     ]
+    },
+    {
+     "sentence": "A small car is usually more ___ (sparsam) than a big one.",
+     "answers": [
+      "economical"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We walked for hours and ___ (endlich) reached the top of the hill.",
      "answers": [
       "finally",
       "at last"
      ]
     },
     {
-     "sentence": "He is ___ (zurzeit) unemployed.",
+     "sentence": "My sister is ___ (zurzeit) learning to drive.",
      "answers": [
-      "currently"
+      "currently",
+      "presently",
+      "at present",
+      "at the moment"
+     ]
+    },
+    {
+     "sentence": "Buying a warm jacket in winter is a ___ (vernünftig) idea.",
+     "answers": [
+      "sensible",
+      "good",
+      "reasonable"
+     ]
+    },
+    {
+     "sentence": "My eyes are very ___ (empfindlich) to bright light.",
+     "answers": [
+      "sensitive"
+     ]
+    },
+    {
+     "sentence": "It looks like a toy, but it's ___ (eigentlich) a real camera.",
+     "answers": [
+      "actually",
+      "in fact",
+      "really"
+     ]
+    },
+    {
+     "sentence": "Grandpa saves water and electricity. He's very ___ (sparsam).",
+     "answers": [
+      "economical",
+      "thrifty",
+      "careful"
+     ]
+    },
+    {
+     "sentence": "___ (schließlich), after many tries, the puppy learned to sit.",
+     "answers": [
+      "Eventually",
+      "Finally",
+      "In the end"
      ]
     }
    ]
@@ -185,7 +443,7 @@
      ]
     },
     {
-     "sentence": "He is very ___ (empfindsam) about comments on his artwork.",
+     "sentence": "She is very ___ (empfindsam) and notices at once when a friend is sad.",
      "answers": [
       "sensitive"
      ]
@@ -197,65 +455,146 @@
      ]
     },
     {
-     "sentence": "That was a very ___ (vernünftig) decision.",
+     "sentence": "It wasn't very ___ (vernünftig) to go swimming alone.",
      "answers": [
-      "sensible"
+      "sensible",
+      "wise",
+      "clever"
      ]
     },
     {
-     "sentence": "He is quite ___ (empfindlich) about his height.",
+     "sentence": "Use sun cream if you have ___ (empfindlich) skin.",
      "answers": [
       "sensitive"
      ]
     },
     {
-     "sentence": "___ (eigentlich), I don't agree with you.",
+     "sentence": "___ (eigentlich), I wanted to stay at home, but the party was great.",
      "answers": [
-      "actually"
+      "Actually",
+      "In fact",
+      "Originally"
      ]
     },
     {
-     "sentence": "He is very ___ (empfindlich) to criticism.",
+     "sentence": "___ (schließlich), after five attempts, he passed his driving test.",
      "answers": [
-      "sensitive"
+      "Eventually",
+      "Finally"
      ]
     }
    ],
    [
     {
-     "sentence": "This washing machine is very ___ (sparsam).",
+     "sentence": "Our new heating system is very ___ (sparsam).",
      "answers": [
       "economical"
      ]
     },
     {
-     "sentence": "That was a ___ (vernünftig) choice.",
+     "sentence": "___ (zurzeit), more than 900 students attend our school.",
      "answers": [
-      "sensible"
+      "Currently",
+      "At present",
+      "At the moment",
+      "Presently"
      ]
     },
     {
-     "sentence": "She felt ___ (empfindsam) about the topic.",
+     "sentence": "The documentary deals with a very ___ (sensibel, heikel) topic.",
+     "answers": [
+      "sensitive",
+      "delicate"
+     ]
+    },
+    {
+     "sentence": "The teacher asked us to look for a ___ (vernünftig) solution to the problem.",
+     "answers": [
+      "sensible",
+      "reasonable"
+     ]
+    },
+    {
+     "sentence": "We waited for over an hour before the doctor ___ (schließlich) called us in.",
+     "answers": [
+      "eventually",
+      "finally"
+     ]
+    },
+    {
+     "sentence": "He looks strict, but he's ___ (eigentlich) very friendly.",
+     "answers": [
+      "actually",
+      "really",
+      "in fact"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "A ___ (vernünftig) person would not believe every post online.",
+     "answers": [
+      "sensible",
+      "reasonable"
+     ]
+    },
+    {
+     "sentence": "The camera has a very ___ (empfindlich) sensor.",
      "answers": [
       "sensitive"
      ]
     },
     {
-     "sentence": "___ (eigentlich), the plan changed.",
+     "sentence": "She was too ___ (empfindlich) to take even friendly advice.",
      "answers": [
-      "actually"
+      "sensitive",
+      "touchy"
      ]
     },
     {
-     "sentence": "This fridge is very ___ (sparsam).",
+     "sentence": "Take ___ (vernünftig, zweckmäßig) shoes; we'll be walking all day.",
+     "answers": [
+      "sensible",
+      "suitable"
+     ]
+    },
+    {
+     "sentence": "Please be discreet: this is highly ___ (sensibel, vertraulich) information.",
+     "answers": [
+      "sensitive",
+      "confidential"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "China's ___ (wirtschaftlich) power has grown enormously.",
+     "answers": [
+      "economic"
+     ]
+    },
+    {
+     "sentence": "It is more ___ (sparsam, preiswert) to cook at home than to eat out.",
      "answers": [
       "economical"
      ]
     },
     {
-     "sentence": "She is ___ (empfindsam) about noise.",
+     "sentence": "Unemployment rose during the ___ (wirtschaftlich) crisis.",
      "answers": [
-      "sensitive"
+      "economic"
+     ]
+    },
+    {
+     "sentence": "Her writing style is very ___ (sparsam, knapp): not a word too many.",
+     "answers": [
+      "economical"
+     ]
+    },
+    {
+     "sentence": "The two countries signed an agreement on ___ (wirtschaftlich) cooperation.",
+     "answers": [
+      "economic"
      ]
     }
    ]
@@ -294,13 +633,13 @@
      ]
     },
     {
-     "sentence": "The election was a ___ (geschichtsträchtig) event.",
+     "sentence": "The first moon landing was a ___ (geschichtsträchtig) achievement.",
      "answers": [
       "historic"
      ]
     },
     {
-     "sentence": "We studied the ___ (historisch) causes of the war.",
+     "sentence": "The novel is full of ___ (historisch) details about daily life in Rome.",
      "answers": [
       "historical"
      ]
@@ -308,42 +647,125 @@
    ],
    [
     {
-     "sentence": "___ (tatsächlich), the results were surprising.",
+     "sentence": "You may think the story is invented, but it ___ (tatsächlich) happened.",
      "answers": [
       "actually",
+      "really",
       "in fact"
      ]
     },
     {
-     "sentence": "The nation's ___ (wirtschaftlich) situation improved.",
+     "sentence": "The minister is worried about the ___ (wirtschaftlich) consequences of the strike.",
      "answers": [
       "economic"
      ]
     },
     {
-     "sentence": "Cycling is more ___ (sparsam) than driving.",
+     "sentence": "LED lamps are expensive to buy but very ___ (sparsam) to run.",
      "answers": [
-      "economical"
+      "economical",
+      "cheap"
      ]
     },
     {
-     "sentence": "This is a ___ (historisch) building from the 1800s.",
+     "sentence": "The town protects its ___ (historisch) old centre.",
      "answers": [
-      "historical",
+      "historic",
+      "historical"
+     ]
+    },
+    {
+     "sentence": "Historians compared several ___ (historisch) sources about the battle.",
+     "answers": [
+      "historical"
+     ]
+    },
+    {
+     "sentence": "The government's ___ (wirtschaftlich) policy was criticised by experts.",
+     "answers": [
+      "economic"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Historians call the vote a ___ (geschichtsträchtig) turning point.",
+     "answers": [
       "historic"
      ]
     },
     {
-     "sentence": "___ (tatsächlich), I disagree.",
+     "sentence": "Is King Arthur a ___ (historisch, wirklich existierend) figure or just a legend?",
      "answers": [
-      "actually",
-      "in fact"
+      "historical"
      ]
     },
     {
-     "sentence": "The country faced a difficult ___ (wirtschaftlich) period.",
+     "sentence": "The team celebrated a ___ (geschichtsträchtig) victory: their first title in 80 years.",
+     "answers": [
+      "historic"
+     ]
+    },
+    {
+     "sentence": "For her ___ (historisch) research she spends weeks in archives.",
+     "answers": [
+      "historical"
+     ]
+    },
+    {
+     "sentence": "The two presidents shook hands in a ___ (geschichtsträchtig) gesture.",
+     "answers": [
+      "historic"
+     ]
+    },
+    {
+     "sentence": "There is no ___ (historisch) evidence that the event ever took place.",
+     "answers": [
+      "historical"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The plan sounded ___ (vernünftig), but it failed.",
+     "answers": [
+      "sensible",
+      "reasonable"
+     ]
+    },
+    {
+     "sentence": "The reform had little ___ (wirtschaftlich) effect.",
      "answers": [
       "economic"
+     ]
+    },
+    {
+     "sentence": "___ (schließlich), even the harshest critics had to admit that she was right.",
+     "answers": [
+      "Eventually",
+      "Finally",
+      "In the end"
+     ]
+    },
+    {
+     "sentence": "The author ___ (zurzeit) lives in Edinburgh, where she is working on a sequel.",
+     "answers": [
+      "currently",
+      "presently"
+     ]
+    },
+    {
+     "sentence": "Many people think koalas are bears; ___ (tatsächlich), they are marsupials.",
+     "answers": [
+      "actually",
+      "in fact",
+      "in reality"
+     ]
+    },
+    {
+     "sentence": "Poets are often said to be particularly ___ (empfindsam).",
+     "answers": [
+      "sensitive"
      ]
     }
    ]
@@ -351,9 +773,11 @@
   "profi": [
    [
     {
-     "sentence": "___ (schließlich), after three years of hard work, she became a doctor.",
+     "sentence": "___ (schließlich), after three years of hard work, she became a surgeon.",
      "answers": [
-      "eventually"
+      "Eventually",
+      "Finally",
+      "In the end"
      ]
     },
     {
@@ -386,7 +810,103 @@
       "currently"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "A ___ (vernünftig) teacher knows that teenagers can be very ___ (empfindlich).",
+     "blanks": [
+      [
+       "sensible"
+      ],
+      [
+       "sensitive"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (wirtschaftlich) crisis forced families to be more ___ (sparsam).",
+     "blanks": [
+      [
+       "economic"
+      ],
+      [
+       "economical"
+      ]
+     ]
+    },
+    {
+     "sentence": "The film is based on ___ (historisch) facts, but it shows only one truly ___ (geschichtsträchtig) day.",
+     "blanks": [
+      [
+       "historical"
+      ],
+      [
+       "historic"
+      ]
+     ]
+    },
+    {
+     "sentence": "He says he is ___ (zurzeit) out of work, but he ___ (eigentlich) has a part-time job.",
+     "blanks": [
+      [
+       "currently"
+      ],
+      [
+       "actually",
+       "in fact"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (schließlich) sold the old car, which was anything but ___ (sparsam).",
+     "blanks": [
+      [
+       "eventually",
+       "finally"
+      ],
+      [
+       "economical"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (endlich)! The museum's ___ (historisch) collection is open again.",
+     "blanks": [
+      [
+       "Finally",
+       "At last"
+      ],
+      [
+       "historical",
+       "historic"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "Alltag: welches Wort?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "sensible oder sensitive?",
+   "economic oder economical?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "historic oder historical?",
+   "Alles gemischt"
+  ],
+  "profi": [
+   "",
+   "Beide Wörter in einem Satz"
   ]
  },
  "multipleChoice": [
@@ -394,58 +914,65 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "___ (endlich), the bus arrived.",
+     "question": "We've been waiting for an hour. ___! Here's our bus.",
      "options": [
-      "Finally",
-      "Eventually"
+      "Eventually",
+      "At last",
+      "Lastly"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
-     "question": "He is very ___ (empfindsam) about criticism.",
+     "question": "He is very ___ about criticism and gets upset quickly.",
      "options": [
       "sensible",
+      "sensational",
       "sensitive"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "This car is very ___ (sparsam im Verbrauch).",
+     "question": "This car is very ___: it needs very little petrol.",
      "options": [
+      "economical",
       "economic",
-      "economical"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "The signing of the treaty was a truly ___ (geschichtsträchtig) moment.",
-     "options": [
-      "historic",
-      "historical"
+      "economy"
      ],
      "correctIndex": 0
     },
     {
-     "question": "She is ___ (zurzeit) living in Berlin.",
+     "question": "Winning the cup for the first time in fifty years was a ___ moment.",
+     "options": [
+      "historical",
+      "historic",
+      "history"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She is ___ living in Berlin, but next year she'll move.",
      "options": [
       "actually",
+      "recently",
       "currently"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "___ (endlich), we finished!",
+     "question": "___! I've finished my last piece of homework.",
      "options": [
       "Finally",
-      "Eventually"
+      "Eventual",
+      "Lately"
      ],
      "correctIndex": 0
     },
     {
-     "question": "She is ___ (empfindlich) about criticism.",
+     "question": "Don't be silly. Be ___ and take your key with you.",
      "options": [
+      "sensitive",
       "sensible",
-      "sensitive"
+      "sensual"
      ],
      "correctIndex": 1
     }
@@ -455,58 +982,165 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "That was a truly ___ (geschichtsträchtig) day.",
+     "question": "Our football club won the cup – a ___ day for the town!",
      "options": [
-      "historic",
-      "historical"
+      "historical",
+      "history",
+      "historic"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "He is ___ abroad and won't be back until June.",
+     "options": [
+      "currently",
+      "actually",
+      "lately"
      ],
      "correctIndex": 0
     },
     {
-     "question": "He is ___ (zurzeit) abroad.",
+     "question": "I practised for months, and ___ I was able to play the whole song.",
+     "options": [
+      "eventual",
+      "eventually",
+      "lately"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Lena is a ___ girl who always thinks before she spends money.",
+     "options": [
+      "sensitive",
+      "sensational",
+      "sensible"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "This bulb is much more ___ than the old one.",
+     "options": [
+      "economical",
+      "economic",
+      "economist"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We are reading a ___ novel set in medieval England.",
+     "options": [
+      "historic",
+      "historical",
+      "history's"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You think he's shy? ___, he loves being on stage.",
+     "options": [
+      "Currently",
+      "Lately",
+      "Actually"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Runde 3",
+   "items": [
+    {
+     "question": "'She eventually agreed.' — Was bedeutet das?",
+     "options": [
+      "Am Ende stimmte sie zu.",
+      "Vielleicht stimmte sie zu.",
+      "Sie stimmte sofort zu."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is about the economy?",
+     "options": [
+      "This is an economical engine.",
+      "There is an economic crisis.",
+      "She is economical with paint."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'What a sensible answer!' — Wie ist die Antwort?",
+     "options": [
+      "gefühlvoll",
+      "empfindlich",
+      "vernünftig"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Babies have very ___ skin.",
+     "options": [
+      "sensitive",
+      "sensible",
+      "senseless"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The city's ___ buildings attract many tourists.",
+     "options": [
+      "history",
+      "historic",
+      "historian"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 4",
+   "items": [
+    {
+     "question": "Interest rates are an important ___ factor.",
+     "options": [
+      "economical",
+      "economics'",
+      "economic"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "'Are you actually coming?' — Was bedeutet 'actually' hier?",
+     "options": [
+      "wirklich",
+      "zurzeit",
+      "bald"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which word means 'at the present time'?",
      "options": [
       "actually",
-      "currently"
+      "currently",
+      "eventually"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ (schließlich), she agreed.",
-     "options": [
-      "Finally",
-      "Eventually"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "He is very ___ (vernünftig).",
-     "options": [
-      "sensible",
-      "sensitive"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "This bulb is more ___ (sparsam).",
-     "options": [
-      "economic",
-      "economical"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "This is a ___ (historisch) site.",
+     "question": "The professor specialises in ___ research on the Vikings.",
      "options": [
       "historic",
+      "history's",
       "historical"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "___ (tatsächlich), I agree.",
+     "question": "It was raining all morning, but ___ the sun came out.",
      "options": [
-      "Actually",
-      "Currently"
+      "eventually",
+      "eventual",
+      "possibly not"
      ],
      "correctIndex": 0
     }
@@ -561,8 +1195,8 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "After three hours, the bus eventually came – at last!",
-     "wrong": 5,
+     "sentence": "You're eventually here! We've been waiting for ages.",
+     "wrong": 1,
      "answers": [
       "finally"
      ]
@@ -589,11 +1223,11 @@
      ]
     },
     {
-     "sentence": "Actually she lives in Hamburg, but she might move.",
-     "wrong": 0,
+     "sentence": "The actual mayor, Ms Cole, will retire next year.",
+     "wrong": 1,
      "answers": [
-      "Currently",
-      "At the moment"
+      "current",
+      "present"
      ]
     },
     {
@@ -655,11 +1289,253 @@
    "subtitle": "Sätze mit Wortpaaren",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "Finally, the holidays have started.",
+    "The bus has finally arrived at Victoria Station.",
     "She is a very sensitive person.",
     "It was a sensible decision.",
     "This is a very economical car.",
-    "Eventually, they found a solution."
+    "Nobody actually believed his strange story."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze den Satz ins Englische.",
+   "items": [
+    {
+     "task": "Sei bitte vernünftig!",
+     "answers": [
+      "Please be sensible!",
+      "Be sensible, please!",
+      "Please be reasonable!",
+      "Be reasonable, please!"
+     ]
+    },
+    {
+     "task": "Meine Haut ist sehr empfindlich.",
+     "answers": [
+      "My skin is very sensitive.",
+      "I have very sensitive skin."
+     ]
+    },
+    {
+     "task": "Wir wohnen zurzeit bei meiner Oma.",
+     "answers": [
+      "We are currently living with my grandma.",
+      "We're living with my grandma at the moment.",
+      "We are staying with my grandma at the moment.",
+      "We are currently staying with my grandma.",
+      "At the moment we are living with my grandma.",
+      "We are living with my grandma at present.",
+      "We are currently living at my grandma's.",
+      "We're staying at my grandma's at the moment."
+     ]
+    },
+    {
+     "task": "Endlich sind Ferien!",
+     "answers": [
+      "At last it's the holidays!",
+      "The holidays are here at last!",
+      "Finally it's the holidays!",
+      "The holidays have finally started!",
+      "The holidays have started at last!",
+      "It's finally the holidays!"
+     ]
+    },
+    {
+     "task": "Dieses Auto ist sehr sparsam.",
+     "answers": [
+      "This car is very economical.",
+      "This car is really economical."
+     ]
+    },
+    {
+     "task": "Das war ein historischer Tag für unser Land.",
+     "answers": [
+      "That was a historic day for our country.",
+      "It was a historic day for our country.",
+      "This was a historic day for our country."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Ein Wort ist falsch",
+   "instruction": "Schreibe den Satz richtig auf.",
+   "items": [
+    {
+     "task": "My mum is very sensible to loud noises.",
+     "answers": [
+      "My mum is very sensitive to loud noises."
+     ]
+    },
+    {
+     "task": "The country is in a serious economical crisis.",
+     "answers": [
+      "The country is in a serious economic crisis."
+     ]
+    },
+    {
+     "task": "The actual price of petrol is higher than it was a year ago.",
+     "answers": [
+      "The current price of petrol is higher than it was a year ago.",
+      "The present price of petrol is higher than it was a year ago."
+     ]
+    },
+    {
+     "task": "The fall of the Wall was a historical event that changed the world.",
+     "answers": [
+      "The fall of the Wall was a historic event that changed the world."
+     ]
+    },
+    {
+     "task": "It would be sensitive to check the weather first.",
+     "answers": [
+      "It would be sensible to check the weather first.",
+      "It would be wise to check the weather first."
+     ]
+    },
+    {
+     "task": "First we packed, then we drove, and eventually we unpacked.",
+     "answers": [
+      "First we packed, then we drove, and finally we unpacked.",
+      "First we packed, then we drove, and lastly we unpacked."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Was gehört zusammen?",
+   "instruction": "Verbinde die passenden Satzhälften.",
+   "pairs": [
+    {
+     "left": "Because she is so sensitive,",
+     "right": "sad films always make her cry."
+    },
+    {
+     "left": "Because he is so sensible,",
+     "right": "he never takes silly risks."
+    },
+    {
+     "left": "The new engine is so economical that",
+     "right": "one tank lasts for weeks."
+    },
+    {
+     "left": "The government's economic plans",
+     "right": "are meant to create jobs."
+    },
+    {
+     "left": "It was a historic day,",
+     "right": "and millions watched it on TV."
+    },
+    {
+     "left": "After searching the whole house,",
+     "right": "I eventually found my keys."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "sensible oder sensitive?",
+   "instruction": "Welches Wort passt in die Lücke?",
+   "categories": [
+    "sensible",
+    "sensitive"
+   ],
+   "items": [
+    {
+     "text": "a ___ decision",
+     "cat": 0
+    },
+    {
+     "text": "___ teeth",
+     "cat": 1
+    },
+    {
+     "text": "___ shoes for hiking",
+     "cat": 0
+    },
+    {
+     "text": "a ___ child who cries easily",
+     "cat": 1
+    },
+    {
+     "text": "___ advice",
+     "cat": 0
+    },
+    {
+     "text": "a highly ___ topic",
+     "cat": 1
+    },
+    {
+     "text": "Be ___ and go to bed.",
+     "cat": 0
+    },
+    {
+     "text": "___ to sunlight",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Noch eine Runde",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "We visited the history town of York.",
+     "wrong": 3,
+     "answers": [
+      "historic",
+      "historical"
+     ]
+    },
+    {
+     "sentence": "It was a very sensitive idea to book the tickets early.",
+     "wrong": 4,
+     "answers": [
+      "sensible",
+      "good",
+      "clever"
+     ]
+    },
+    {
+     "sentence": "Electric cars are becoming more economic to run.",
+     "wrong": 5,
+     "answers": [
+      "economical"
+     ]
+    },
+    {
+     "sentence": "She isn't at school today. Eventually she's ill.",
+     "wrong": 4,
+     "answers": [
+      "Perhaps",
+      "Maybe",
+      "Possibly"
+     ]
+    },
+    {
+     "sentence": "The strike has had serious economical effects.",
+     "wrong": 5,
+     "answers": [
+      "economic"
+     ]
+    },
+    {
+     "sentence": "At first he refused, but currently he agreed to help.",
+     "wrong": 5,
+     "answers": [
+      "eventually",
+      "finally"
+     ]
+    }
    ]
   }
  ]

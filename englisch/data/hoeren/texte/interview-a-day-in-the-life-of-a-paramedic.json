@@ -5,59 +5,89 @@
  "text": "Interviewer: Welcome to \"Career Corner\". Today I'm talking to Amara, who works as a paramedic in London. Amara, what exactly does a paramedic do?\n\nAmara: We're the people who come in the ambulance when you call 999. We treat patients at the scene – after accidents, heart attacks, falls, all kinds of emergencies – and decide whether they need to go to hospital. Basically, we bring the emergency department to the patient.\n\nInterviewer: What does a typical shift look like?\n\nAmara: There's no such thing as a typical shift! We work twelve-hour shifts, day or night. Some days I have eight or nine calls; on a busy night it can be more. One call might be an elderly lady who has fallen at home, the next a teenager who has had an allergic reaction, and the next a serious car crash on the motorway.\n\nInterviewer: That sounds stressful.\n\nAmara: It can be. You have to stay calm when everyone around you is panicking. And some situations stay with you. But we talk about difficult jobs as a team, and that really helps. The best moments are when you know that what you did made a real difference – like when a patient whose heart had stopped comes to the station months later to say thank you.\n\nInterviewer: How did you become a paramedic?\n\nAmara: I did A levels in biology and chemistry and then a three-year university degree in paramedic science. A lot of the training is practical – you spend months working on ambulances with experienced paramedics. You also need a driving licence, of course.\n\nInterviewer: What skills do you need?\n\nAmara: Good communication is probably the most important thing. You have to explain things to frightened patients and their families and work closely with doctors, nurses and the police. You need to be physically fit – you carry heavy equipment and sometimes patients down narrow stairs. And you need to be able to make quick decisions.\n\nInterviewer: Any advice for young people who are interested?\n\nAmara: Do a first aid course – it's useful anyway. Try to get some work experience in care or with an ambulance service. And ask yourself honestly if you can cope with stress and long hours. If you can, it's the best job in the world.",
  "questions": [
   {
-   "question": "What is the main job of a paramedic?",
+   "question": "How does Amara sum up her job?",
    "options": [
-    "To work in an office at the hospital",
-    "To treat patients at an emergency",
-    "To drive taxis for sick people",
-    "To teach first aid at schools"
+    "Driving patients to hospital quickly",
+    "Taking emergency medicine to people",
+    "Helping doctors in a hospital",
+    "Teaching people first aid"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How long are Amara's shifts?",
+   "question": "Which patient does Amara give as an example?",
    "options": [
-    "Six hours",
+    "A child with a broken arm",
+    "An older woman who has had a fall",
+    "A man with a high temperature",
+    "A baby who can't sleep"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How long does one of her shifts last?",
+   "options": [
     "Eight hours",
+    "Nine hours",
     "Twelve hours",
     "Twenty-four hours"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What helps Amara deal with difficult experiences?",
+   "question": "What helps her to deal with difficult cases?",
    "options": [
-    "Talking about them as a team",
-    "Going on a long holiday after a hard week",
-    "Ignoring them and not thinking about them",
-    "Changing jobs every few years"
+    "Discussing them with colleagues",
+    "Taking a long holiday",
+    "Trying to forget them",
+    "Writing them down at home"
    ],
    "correctIndex": 0
   },
   {
-   "question": "What did Amara study?",
+   "question": "Which moments does Amara like best?",
    "options": [
-    "Medicine for six years",
-    "Paramedic science at university",
-    "Nursing at night school",
-    "Nothing – she learned on the job"
+    "Driving fast with the siren switched on",
+    "Finishing a night shift",
+    "Knowing that her work really mattered",
+    "Meeting police officers"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How did Amara learn her profession?",
+   "options": [
+    "Six years of medical school",
+    "A university course with lots of practice",
+    "Only by learning on the job",
+    "A short first aid course"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Which skill does she call the most important?",
+   "question": "Why does she mention narrow stairs?",
    "options": [
-    "Driving fast",
-    "Good communication",
-    "Speaking languages",
-    "Computer skills"
+    "To explain why calls often take so much time",
+    "To show that you have to be strong and fit",
+    "Patients often fall there",
+    "To complain about old buildings"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What should interested young people do first, according to Amara?",
+   "options": [
+    "Get a driving licence for lorries",
+    "Study police work",
+    "Learn how to give first aid",
+    "Apply to a hospital as a cleaner"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "In Britain, the emergency number is 999.",
+   "question": "People in Britain ring 999 to get an ambulance.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +105,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Some patients come back to say thank you.",
+   "question": "A former patient whose heart had stopped may visit to thank the team.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +114,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Amara studied biology and chemistry at A level.",
+   "question": "Amara took A levels in science subjects.",
    "options": [
     "richtig",
     "falsch",
@@ -93,22 +123,22 @@
    "correctIndex": 0
   },
   {
-   "question": "Paramedics never have to carry heavy things.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "Amara has worked as a paramedic for ten years.",
+   "question": "Amara has been a paramedic for ten years.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Amara thinks the job is right for everybody.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
@@ -119,6 +149,48 @@
   {
    "question": "Could you imagine doing this job? Give reasons.",
    "sample": "I could imagine it because I am interested in medicine and like helping people. I also like that every day is different. However, I am not sure if I could cope with the stress and with seeing people who are badly hurt, so I would first do a first aid course and some work experience."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "paramedic",
+   "de": "Rettungssanitäter(in)"
+  },
+  {
+   "en": "ambulance",
+   "de": "Krankenwagen"
+  },
+  {
+   "en": "heart attack",
+   "de": "Herzinfarkt"
+  },
+  {
+   "en": "shift",
+   "de": "Schicht"
+  },
+  {
+   "en": "allergic reaction",
+   "de": "allergische Reaktion"
+  },
+  {
+   "en": "to stay calm",
+   "de": "ruhig bleiben"
+  },
+  {
+   "en": "university degree",
+   "de": "Hochschulabschluss"
+  },
+  {
+   "en": "equipment",
+   "de": "Ausrüstung"
+  },
+  {
+   "en": "to cope with",
+   "de": "zurechtkommen mit"
+  },
+  {
+   "en": "work experience",
+   "de": "Praktikum"
   }
  ]
 }

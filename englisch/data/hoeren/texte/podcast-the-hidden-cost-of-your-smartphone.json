@@ -2,62 +2,92 @@
  "title": "Podcast: The Hidden Cost of Your Smartphone",
  "grade": 12,
  "listening": true,
- "text": "Host: Hi and welcome to \"Planet Check\", the podcast about the stuff we use every day. I'm Laura, and today we're looking at something you're probably holding in your hand right now – your phone. My guest is Sam, who researches supply chains for a human rights organisation. Sam, what's actually inside a smartphone?\n\nSam: More than you'd think. A typical phone contains around thirty different metals – copper, gold, tin, rare earths, and lithium and cobalt in the battery. Many of these come from countries of the Global South, and that's where things get difficult.\n\nHost: Let's talk about cobalt.\n\nSam: Okay. Around seventy per cent of the world's cobalt comes from one country, the Democratic Republic of Congo. Most of it is mined by large industrial companies, but a significant part comes from so-called artisanal mines – people digging by hand, sometimes in tunnels without any safety equipment. Human rights organisations have documented children working there. And the miners earn a few dollars a day, while the finished phone sells for hundreds or even a thousand dollars.\n\nHost: Who's responsible for that?\n\nSam: Everyone along the chain, really. Mining companies, traders, the companies that make batteries, the brands that sell the phones – and governments that don't enforce the law. The problem is that a cobalt atom doesn't come with a label. By the time it's in your battery, it's been through so many hands that it's very hard to trace.\n\nHost: The EU has passed a new law on this, hasn't it?\n\nSam: Yes, a supply chain law. Large companies have to check whether human rights are violated or the environment is damaged in their supply chains – and fix it. Germany had its own law even before that. Critics in business say it's too much bureaucracy. Human rights groups say it doesn't go far enough. But it's a step.\n\nHost: What can listeners do?\n\nSam: Honestly, the most important thing is simple: keep your phone longer. Most of a phone's environmental damage happens before you even switch it on – during mining and production. If you use it for four years instead of two, you basically halve that impact. Repair it if you can, buy refurbished, and when you really don't need your old phone any more, recycle it. There are probably millions of old phones lying in drawers right now, full of valuable metals.\n\nHost: So my old phone in the kitchen drawer is a little gold mine?\n\nSam: Exactly. A very small one. But multiply it by a few million…\n\nHost: Sam, thanks so much. And to everyone listening: check your drawers! See you next week on \"Planet Check\".",
+ "text": "Host: Hi and welcome to \"Planet Check\", the podcast about the stuff we use every day. I'm Laura, and today we're looking at something you're probably holding in your hand right now – your phone. My guest is Sam, who researches supply chains for a human rights organisation. Sam, what's actually inside a smartphone?\n\nSam: More than you'd think. A typical phone contains around thirty different metals – copper, gold, tin, rare earths, and lithium and cobalt in the battery. Many of these come from countries of the Global South, and that's where things get difficult.\n\nHost: Let's talk about cobalt.\n\nSam: Okay. Around seventy per cent of the world's cobalt comes from one country, the Democratic Republic of Congo. Most of it is mined by large industrial companies, but a significant part comes from so-called artisanal mines – people digging by hand, sometimes in tunnels without any safety equipment. Human rights organisations have documented children working there. And the miners earn a few dollars a day, while the finished phone sells for hundreds or even a thousand dollars.\n\nHost: Who's responsible for that?\n\nSam: Everyone along the chain, really. Mining companies, traders, the companies that make batteries, the brands that sell the phones – and governments that don't enforce the law. The problem is that a cobalt atom doesn't come with a label. By the time it's in your battery, it's been through so many hands that it's very hard to trace.\n\nHost: The EU has passed a new law on this, hasn't it?\n\nSam: Yes, a supply chain law. It means that very large companies will have to check whether human rights are violated or the environment is damaged in their supply chains – and fix it. Germany had its own law even before that. Critics in business say it's too much bureaucracy. Human rights groups say it doesn't go far enough. But it's a step.\n\nHost: What can listeners do?\n\nSam: Honestly, the most important thing is simple: keep your phone longer. Most of a phone's environmental damage happens before you even switch it on – during mining and production. If you use it for four years instead of two, you basically halve that impact. Repair it if you can, buy refurbished, and when you really don't need your old phone any more, recycle it. There are probably millions of old phones lying in drawers right now, full of valuable metals.\n\nHost: So my old phone in the kitchen drawer is a little gold mine?\n\nSam: Exactly. A very small one. But multiply it by a few million…\n\nHost: Sam, thanks so much. And to everyone listening: check your drawers! See you next week on \"Planet Check\".",
  "questions": [
   {
-   "question": "How many different metals does a typical phone contain?",
+   "question": "What does Sam do?",
    "options": [
-    "About three",
-    "Around thirty",
-    "Over three hundred",
-    "Only gold and copper"
+    "He repairs broken phones and sells them again",
+    "He investigates where companies get their materials",
+    "He works as an engineer in a large cobalt mine",
+    "He develops new batteries for mobile phones"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Where does around seventy per cent of the world's cobalt come from?",
+   "question": "Which materials are named as part of a phone's battery?",
    "options": [
-    "China and other Asian countries",
-    "The Democratic Republic of Congo",
-    "Germany and other EU countries",
-    "Brazil and Argentina"
+    "Gold and tin",
+    "Lithium and cobalt",
+    "Copper and rare earths",
+    "Tin and copper"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why is it hard to trace cobalt?",
+   "question": "How do many people in artisanal mines work?",
    "options": [
-    "It is invisible to the human eye",
-    "It passes through many hands first",
-    "It is only mined at night",
-    "It is recycled immediately after mining"
+    "With large modern machines",
+    "By hand, sometimes without protection",
+    "Only above ground",
+    "In factories with strict safety rules"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How do critics in business see the supply chain law?",
+   "question": "What contrast does Sam draw about money?",
    "options": [
-    "As too much bureaucracy",
-    "As too weak to change anything",
-    "As perfect",
-    "They do not know it"
+    "Miners earn more than the people who trade cobalt",
+    "Miners earn very little although phones are expensive",
+    "Phones are now cheaper than the batteries inside them",
+    "Governments earn nothing from the sale of cobalt"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
-   "question": "What is Sam's most important tip?",
+   "question": "Why is it difficult to find out where cobalt came from?",
    "options": [
-    "Buy a new phone every year",
-    "Keep your phone longer",
-    "Never use a phone",
-    "Only buy expensive phones"
+    "The mines keep their location secret",
+    "It changes hands many times and carries no mark",
+    "It looks different in every phone",
+    "Companies are not allowed to ask their suppliers"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do human rights groups think of the law?",
+   "options": [
+    "It is perfect",
+    "It should be stricter",
+    "It is too much paperwork",
+    "It should be abolished"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "When does most of a phone's harm to the environment happen?",
+   "options": [
+    "While its owner is charging it every night",
+    "Before its owner uses it for the first time",
+    "When it is repaired",
+    "After it is thrown away"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the host call the old phone in the drawer?",
+   "options": [
+    "A useless piece of rubbish",
+    "A little treasure of gold",
+    "A museum object",
+    "A spare phone"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Sam works for a phone company.",
+   "question": "Sam works for a company that makes phones.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +96,7 @@
    "correctIndex": 1
   },
   {
-   "question": "All cobalt comes from artisanal mines.",
+   "question": "All of the world's cobalt is dug by hand.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +105,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Children have been documented working in some mines.",
+   "question": "Human rights organisations have reported child labour in some mines.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +114,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Germany had a supply chain law before the EU.",
+   "question": "Germany passed a supply chain law before the European one.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +123,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Most of a phone's environmental damage happens during use.",
+   "question": "Sam says using a phone longer makes little difference.",
    "options": [
     "richtig",
     "falsch",
@@ -102,13 +132,13 @@
    "correctIndex": 1
   },
   {
-   "question": "Laura has an old phone in her kitchen drawer.",
+   "question": "Sam has kept his own phone for four years.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 0
+   "correctIndex": 2
   }
  ],
  "openQuestions": [
@@ -119,6 +149,48 @@
   {
    "question": "Discuss who should be responsible for fair supply chains – companies, governments or consumers.",
    "sample": "Companies are responsible because they decide where they buy their materials and make large profits. Governments have to set and enforce rules, as the supply chain laws show. Consumers can contribute by keeping their phones longer and recycling them. In my opinion, the main responsibility lies with companies and governments, because individual consumers cannot check complex supply chains themselves."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "supply chain",
+   "de": "Lieferkette"
+  },
+  {
+   "en": "human rights",
+   "de": "Menschenrechte"
+  },
+  {
+   "en": "rare earths",
+   "de": "seltene Erden"
+  },
+  {
+   "en": "artisanal mine",
+   "de": "Kleinstmine (Abbau von Hand)"
+  },
+  {
+   "en": "safety equipment",
+   "de": "Schutzausrüstung"
+  },
+  {
+   "en": "to trace",
+   "de": "zurückverfolgen"
+  },
+  {
+   "en": "law",
+   "de": "Gesetz"
+  },
+  {
+   "en": "bureaucracy",
+   "de": "Bürokratie"
+  },
+  {
+   "en": "refurbished",
+   "de": "generalüberholt"
+  },
+  {
+   "en": "drawer",
+   "de": "Schublade"
   }
  ]
 }

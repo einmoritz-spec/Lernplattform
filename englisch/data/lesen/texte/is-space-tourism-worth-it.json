@@ -1,7 +1,7 @@
 {
  "title": "Is Space Tourism Worth It?",
  "grade": 10,
- "text": "A few years ago, travelling into space was only possible for highly trained astronauts. Today, private companies sell tickets to anyone who can afford them. A short flight to the edge of space, lasting about ten minutes, can cost several hundred thousand dollars. Supporters call it the beginning of a new age of exploration. Critics call it an expensive hobby for billionaires.\n\nThose in favour argue that space tourism drives innovation. Reusable rockets, developed partly for tourist flights, have already made launching satellites much cheaper. In addition, they believe that seeing Earth from space – the so-called \"overview effect\" – changes people's attitudes: many astronauts report that they came back with a stronger sense of responsibility for the planet.\n\nOpponents, however, point to the environmental cost. Rocket launches release soot and other particles high into the atmosphere, where they may stay for years and contribute to warming. While there are still relatively few launches, scientists warn that a fast-growing tourism industry could cause real damage. Moreover, critics ask whether it is fair that a handful of very rich people spend fortunes on a few minutes of weightlessness while many problems on Earth remain unsolved.\n\nThere is no simple answer. Perhaps the question is not whether space tourism should exist, but under which conditions. Stricter environmental rules, cleaner fuels and a tax on flights that funds climate projects are some of the ideas currently being discussed. What is clear is that the decisions taken now will shape how humans use space in the decades to come.",
+ "text": "A few years ago, travelling into space was only possible for highly trained astronauts. Today, private companies sell tickets to anyone who can afford them. A short flight to the edge of space, lasting about ten minutes, can cost several hundred thousand dollars. Supporters call it the beginning of a new age of exploration. Critics call it an expensive hobby for billionaires.\n\nThose in favour argue that space tourism drives innovation. The money paid by rich passengers can help companies to improve reusable rockets, which have already made launching satellites much cheaper. In addition, they believe that seeing Earth from space – the so-called \"overview effect\" – changes people's attitudes: many astronauts report that they came back with a stronger sense of responsibility for the planet.\n\nOpponents, however, point to the environmental cost. Rocket launches release soot and other particles high into the atmosphere, where they may stay for years and contribute to warming. While there are still relatively few launches, scientists warn that a fast-growing tourism industry could cause real damage. Moreover, critics ask whether it is fair that a handful of very rich people spend fortunes on a few minutes of weightlessness while many problems on Earth remain unsolved.\n\nThere is no simple answer. Perhaps the question is not whether space tourism should exist, but under which conditions. Stricter environmental rules, cleaner fuels and a tax on flights that funds climate projects are some of the ideas currently being discussed. What is clear is that the decisions taken now will shape how humans use space in the decades to come.",
  "questions": [
   {
    "question": "What is the \"overview effect\"?",
@@ -17,7 +17,7 @@
    "question": "According to supporters, what is one benefit of space tourism?",
    "options": [
     "It is good for the climate and the planet",
-    "It has made satellite launches cheaper",
+    "It can help to fund better reusable rockets",
     "It creates millions of jobs around the world",
     "It is cheap enough for everyone"
    ],
@@ -52,6 +52,36 @@
     "Everybody should be able to fly into space"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "What does “a handful of very rich people” mean here?",
+   "options": [
+    "Only very few wealthy people",
+    "People who carry money in their hands",
+    "Most people with a good job",
+    "A group of generous sponsors"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Why is the current number of launches important to the argument?",
+   "options": [
+    "The damage is still limited but could grow quickly",
+    "So few launches show that there will never be a problem",
+    "More launches would be needed to clean the air",
+    "It proves that nobody wants to fly into space"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Why does the writer mention a tax on flights?",
+   "options": [
+    "As a reason why tickets are so cheap",
+    "As one possible condition for space tourism",
+    "As proof that governments support tourism",
+    "As an argument for banning all rockets"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -65,7 +95,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Reusable rockets were developed only for tourists.",
+   "question": "Reusable rockets are only useful for tourist flights.",
    "options": [
     "richtig",
     "falsch",
@@ -113,11 +143,81 @@
  "openQuestions": [
   {
    "question": "Outline the arguments for and against space tourism mentioned in the text.",
-   "sample": "Supporters say it drives innovation, for example cheaper reusable rockets, and that the overview effect makes people care more about Earth. Critics point to the soot released into the atmosphere and argue that it is unfair to spend so much money on short flights while problems on Earth remain unsolved."
+   "sample": "Supporters say it drives innovation, because the money from passengers can help to improve reusable rockets, and that the overview effect makes people care more about Earth. Critics point to the soot released into the atmosphere and argue that it is unfair to spend so much money on short flights while problems on Earth remain unsolved."
   },
   {
    "question": "Should governments limit space tourism? Write a short comment.",
    "sample": "In my view, governments should not ban space tourism, but they should set strict environmental rules and tax the flights. The money could be used for climate projects, so that the industry pays for the damage it causes."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "astronauts",
+   "de": "Astronauten"
+  },
+  {
+   "en": "afford",
+   "de": "sich leisten"
+  },
+  {
+   "en": "exploration",
+   "de": "Erforschung"
+  },
+  {
+   "en": "hobby",
+   "de": "Hobby"
+  },
+  {
+   "en": "innovation",
+   "de": "Innovation, Neuerung"
+  },
+  {
+   "en": "attitudes",
+   "de": "Einstellungen"
+  },
+  {
+   "en": "responsibility",
+   "de": "Verantwortung"
+  },
+  {
+   "en": "particles",
+   "de": "Teilchen"
+  },
+  {
+   "en": "damage",
+   "de": "Schaden"
+  },
+  {
+   "en": "weightlessness",
+   "de": "Schwerelosigkeit"
+  },
+  {
+   "en": "conditions",
+   "de": "Bedingungen"
+  },
+  {
+   "en": "decades",
+   "de": "Jahrzehnte"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise the measures mentioned in the text that could make space tourism more acceptable.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer argues that the real question is under which conditions space tourism should be allowed. The text names several ideas which are being discussed at the moment.<br><br>One proposal is to introduce stricter rules to protect the environment. Another is to develop cleaner fuels, so that rocket launches release fewer harmful substances. A third idea is a tax on tourist flights, and the money would be used to pay for climate projects. According to the writer, the decisions made now will influence the use of space for a long time."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the writer creates a balanced picture of the debate.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer introduces both camps in parallel sentences: 'Supporters call it the beginning of a new age of exploration. Critics call it an expensive hobby for billionaires.' The contrast between the positive words and 'expensive hobby' shows how far apart they are.<br><br>Each side then gets one paragraph with its arguments. Verbs such as 'argue', 'believe' and 'point to' make clear that these are other people's opinions. The conclusion, 'There is no simple answer', avoids a clear judgement. Instead, the writer suggests conditions and lets readers make up their own minds."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the claim that money spent on space travel should be used to solve problems on Earth.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "This claim is understandable. It seems unfair that some people pay a fortune for a few minutes in space while others lack food, homes or medicine. In the case of tourism, I largely agree.<br><br>However, space travel is more than a luxury. Satellites help us to forecast the weather, observe climate change and communicate. Research in space can therefore help to solve problems on Earth. In my opinion, we should not stop space travel, but public money should go to useful research, and private pleasure flights should be taxed heavily."
   }
  ]
 }

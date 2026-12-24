@@ -5,68 +5,89 @@
  "text": "Good morning, everyone, and welcome to School Radio! I'm Daniel, and here is the news about next week's Sports Day.\n\nSports Day will take place next Thursday on the school field. It starts at half past nine and should finish at about three o'clock. All students should come to school in their PE kit, and please don't forget to bring sun cream, a hat and a big bottle of water – the weather forecast says it's going to be very hot.\n\nThis year there are some new events. As well as the usual running races, the long jump and the egg-and-spoon race, there will be a tug-of-war competition between the year groups, and the teachers will take part in a relay race against the Year 10 students. Mr Patel told me yesterday that the teachers have been training for weeks. We'll see!\n\nAt lunchtime, the Parents' Association is running a barbecue. Burgers and veggie burgers cost two pounds each, and all the money will go to the new library.\n\nIf it rains, Sports Day will be moved to the following Monday. Check the school website on Wednesday evening for the final decision.\n\nFinally, we still need volunteers to help with the results table. If you're interested, please see Mrs Green in the sports office before Friday. That's all for today – have a great week!",
  "questions": [
   {
-   "question": "When is Sports Day?",
+   "question": "What is Daniel's report about?",
    "options": [
-    "Next Monday",
-    "Next Thursday",
-    "This Friday",
-    "Next Wednesday"
+    "The results of last year",
+    "An event in the coming week",
+    "A new sports teacher",
+    "The school library"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What should students bring?",
+   "question": "When does Sports Day start?",
    "options": [
-    "Their own lunch and a football",
-    "Sun cream, a hat and water",
-    "An umbrella",
-    "Money for the bus"
+    "At nine o'clock",
+    "At half past nine",
+    "At half past ten",
+    "At three o'clock"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Which event is new this year?",
+   "question": "Why should students bring a big bottle of water?",
+   "options": [
+    "There is no tap on the field",
+    "A very warm day is expected",
+    "The races are very long",
+    "Drinks cost too much"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which event has not been part of Sports Day before?",
    "options": [
     "The long jump",
-    "The egg-and-spoon race for younger pupils",
-    "Tug-of-war between year groups",
+    "The egg-and-spoon race for pupils",
+    "A pulling contest between year groups",
     "The running races"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What will the barbecue money be used for?",
+   "question": "What does Daniel's “We'll see!” suggest about the teachers?",
    "options": [
-    "A new sports hall",
-    "The new library",
-    "A school trip",
-    "New PE kits"
+    "He is sure they will win",
+    "He has doubts about how good they are",
+    "He thinks they will not turn up",
+    "He is angry with them"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Where can students find out if Sports Day is moved?",
+   "question": "How much would two veggie burgers cost?",
    "options": [
-    "On School Radio on Thursday morning",
-    "On the website on Wednesday evening",
-    "From Mrs Green in the PE lesson on Friday",
-    "In a letter that is sent to all parents"
+    "£2",
+    "£3",
+    "£4",
+    "£6"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Where can students find the final decision if the weather is bad?",
+   "options": [
+    "In the next radio news",
+    "On the school's internet page",
+    "In the sports office",
+    "In a letter to parents"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What can volunteers help with?",
+   "options": [
+    "Cooking the burgers",
+    "Carrying the water",
+    "Writing down the scores",
+    "Selling library books"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "Sports Day finishes at about three o'clock.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
-  },
-  {
-   "question": "It is going to be cold and rainy.",
+   "question": "Sports Day will take place in the sports hall.",
    "options": [
     "richtig",
     "falsch",
@@ -75,22 +96,22 @@
    "correctIndex": 1
   },
   {
-   "question": "The teachers will race against Year 10.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
-  },
-  {
-   "question": "Burgers cost three pounds.",
+   "question": "The weather is expected to be cold and wet.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "The teachers have a race against Year 10 students.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
   },
   {
    "question": "Mr Patel is the head teacher.",
@@ -102,7 +123,16 @@
    "correctIndex": 2
   },
   {
-   "question": "Volunteers should see Mrs Green before Friday.",
+   "question": "The barbecue money is for the library.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "If Sports Day is moved, it will be on a Monday.",
    "options": [
     "richtig",
     "falsch",
@@ -119,6 +149,44 @@
   {
    "question": "Which Sports Day event would you take part in? Why?",
    "sample": "I would take part in the tug-of-war because it is a team event and it is a lot of fun to win together with my class."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "to take place",
+   "de": "stattfinden"
+  },
+  {
+   "en": "PE kit",
+   "de": "Sportzeug"
+  },
+  {
+   "en": "sun cream",
+   "de": "Sonnencreme"
+  },
+  {
+   "en": "weather forecast",
+   "de": "Wettervorhersage"
+  },
+  {
+   "en": "long jump",
+   "de": "Weitsprung"
+  },
+  {
+   "en": "tug-of-war",
+   "de": "Tauziehen"
+  },
+  {
+   "en": "relay race",
+   "de": "Staffellauf"
+  },
+  {
+   "en": "volunteer",
+   "de": "Freiwillige(r)"
+  },
+  {
+   "en": "decision",
+   "de": "Entscheidung"
   }
  ]
 }

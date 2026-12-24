@@ -1,0 +1,1590 @@
+{
+ "id": "would-rather-had-better",
+ "title": "would rather, had better, it's time",
+ "grade": 10,
+ "explanation": "would-rather-had-better.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "A Quiet Saturday",
+    "text": "Jonas wants to go to the water park, but Mira would rather ___ (stay) at home. \"I'd rather ___ (read) my new book,\" she says. \"And you had better ___ (take) your phone with you. You'd better not ___ (be) late for dinner, either!\" Jonas looks at the clock. \"It's time ___ go,\" he says.",
+    "blanks": [
+     [
+      "stay"
+     ],
+     [
+      "read"
+     ],
+     [
+      "take"
+     ],
+     [
+      "be"
+     ],
+     [
+      "to"
+     ]
+    ]
+   },
+   {
+    "title": "Bedtime",
+    "text": "It is eleven o'clock. \"It's time you ___ (go) to bed,\" says Dad. Lea would rather ___ (watch) the end of the film. \"You'd better ___ (switch) it off now,\" says Dad, \"or you will be tired at school.\" Lea sighs. \"I'd rather not ___ (get) up at six tomorrow.\"",
+    "blanks": [
+     [
+      "went"
+     ],
+     [
+      "watch"
+     ],
+     [
+      "switch"
+     ],
+     [
+      "get"
+     ]
+    ]
+   },
+   {
+    "title": "At the Animal Shelter",
+    "text": "\"Would you rather ___ (walk) the dogs or clean the cages?\" asks Mrs Khan. \"I'd rather ___ (walk) the dogs,\" says Ole. \"Fine, but you had better ___ (wear) your boots, because it's muddy. And you'd better ___ let Bruno off the lead. He would rather ___ (chase) rabbits than come back!\"",
+    "blanks": [
+     [
+      "walk"
+     ],
+     [
+      "walk"
+     ],
+     [
+      "wear"
+     ],
+     [
+      "not"
+     ],
+     [
+      "chase"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Planning the Class Trip",
+    "text": "\"I'd rather we ___ (go) by train,\" says our teacher. \"The bus is cheaper, but I'd prefer not ___ spend eight hours on the motorway.\" Our class representative thinks it's time we ___ (vote). \"Would you rather we ___ (do) it now or after the break?\" she asks. \"Now,\" says the teacher. \"And you had better ___ (count) carefully!\"",
+    "blanks": [
+     [
+      "went"
+     ],
+     [
+      "to"
+     ],
+     [
+      "voted"
+     ],
+     [
+      "did"
+     ],
+     [
+      "count"
+     ]
+    ]
+   },
+   {
+    "title": "A New Flatmate",
+    "text": "Dear Sam, I'm glad you're moving in, but there are a few things. I'd rather you ___ (not / smoke) in the kitchen. I'd also prefer ___ share the cleaning fairly. And it's high time somebody ___ (repair) the shower, so you'd better ___ (bring) your toolbox. Would you rather ___ (have) the small room or the noisy one?",
+    "blanks": [
+     [
+      "didn't smoke",
+      "did not smoke"
+     ],
+     [
+      "to"
+     ],
+     [
+      "repaired"
+     ],
+     [
+      "bring"
+     ],
+     [
+      "have"
+     ]
+    ]
+   },
+   {
+    "title": "Before the Match",
+    "text": "The coach was blunt. \"It's high time you ___ (start) listening. I'd rather you ___ (lose) a fair game than won by cheating. You had better ___ (not / argue) with the referee. And if anyone would prefer ___ watch from the bench, just tell me.\"",
+    "blanks": [
+     [
+      "started"
+     ],
+     [
+      "lost"
+     ],
+     [
+      "not argue"
+     ],
+     [
+      "to"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "The Leak",
+    "text": "\"I'd rather you ___ (not / tell) anyone about the report,\" the minister said quietly. Her adviser shrugged. \"It's time the public ___ (know) the truth.\" \"Perhaps. But I would rather they ___ (hear) it from me than from a newspaper.\" \"Then you had better ___ (hold) a press conference today, rather than ___ (wait) until Monday.\"",
+    "blanks": [
+     [
+      "hadn't told",
+      "had not told",
+      "didn't tell",
+      "did not tell"
+     ],
+     [
+      "knew"
+     ],
+     [
+      "had heard",
+      "heard"
+     ],
+     [
+      "hold"
+     ],
+     [
+      "wait"
+     ]
+    ]
+   },
+   {
+    "title": "Letter to My Younger Self",
+    "text": "You think it's high time adults ___ (take) you seriously. Fair enough. But you'd better ___ (not / expect) it to happen overnight. You would rather ___ (die) than ask for help, and I wish you ___ be like that. Today I'd rather you ___ (ask) one silly question than ___ (stay) confused for a whole term.",
+    "blanks": [
+     [
+      "took"
+     ],
+     [
+      "not expect"
+     ],
+     [
+      "die"
+     ],
+     [
+      "wouldn't",
+      "would not"
+     ],
+     [
+      "asked"
+     ],
+     [
+      "stayed"
+     ]
+    ]
+   },
+   {
+    "title": "A Reluctant Speaker",
+    "text": "Nadia would sooner ___ (eat) a raw onion than give a speech. \"Couldn't Paul do it?\" she asked. \"I'd rather ___ (er nicht),\" said Ms Ortiz. \"He talks for hours. It's time you ___ (show) people what you can do. But you'd better ___ (start) preparing soon.\" Nadia would have preferred ___ (stay) in the audience.",
+    "blanks": [
+     [
+      "eat"
+     ],
+     [
+      "he didn't",
+      "he did not",
+      "he didn't do it"
+     ],
+     [
+      "showed"
+     ],
+     [
+      "start"
+     ],
+     [
+      "to stay"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Editorial: The Night Bus",
+    "text": "It is high time the council ___ (stop) treating public transport as an afterthought. Young people would rather ___ (travel) safely at night than ___ (walk) home along unlit roads. Parents would prefer their children ___ (have) a reliable bus. The mayor, it seems, would rather we ___ (not / mention) the subject at all. He had better ___ (think) again. Many voters would rather he ___ (act) last year.",
+    "blanks": [
+     [
+      "stopped"
+     ],
+     [
+      "travel"
+     ],
+     [
+      "walk"
+     ],
+     [
+      "to have"
+     ],
+     [
+      "didn't mention",
+      "did not mention"
+     ],
+     [
+      "think"
+     ],
+     [
+      "had acted"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I'd rather ___ (stay) at home tonight.",
+     "answers": [
+      "stay"
+     ]
+    },
+    {
+     "sentence": "Would you rather ___ (have) tea or cocoa?",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "She would rather ___ (walk) than take the bus.",
+     "answers": [
+      "walk"
+     ]
+    },
+    {
+     "sentence": "We'd rather ___ (eat) outside today.",
+     "answers": [
+      "eat"
+     ]
+    },
+    {
+     "sentence": "He would rather ___ (play) chess than watch TV.",
+     "answers": [
+      "play"
+     ]
+    },
+    {
+     "sentence": "My cat would rather ___ (sleep) than go out.",
+     "answers": [
+      "sleep"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "You had better ___ (take) an umbrella.",
+     "answers": [
+      "take"
+     ]
+    },
+    {
+     "sentence": "We had better ___ (hurry), or we'll miss the train.",
+     "answers": [
+      "hurry"
+     ]
+    },
+    {
+     "sentence": "You'd better ___ (ask) your parents first.",
+     "answers": [
+      "ask"
+     ]
+    },
+    {
+     "sentence": "I had better ___ (finish) this before dinner.",
+     "answers": [
+      "finish"
+     ]
+    },
+    {
+     "sentence": "He'd better ___ (apologise) to her.",
+     "answers": [
+      "apologise"
+     ]
+    },
+    {
+     "sentence": "They had better ___ (check) the tickets again.",
+     "answers": [
+      "check"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'd rather ___ go swimming today. It's too cold. (nicht)",
+     "answers": [
+      "not"
+     ]
+    },
+    {
+     "sentence": "You'd better ___ touch that. It's hot! (nicht)",
+     "answers": [
+      "not"
+     ]
+    },
+    {
+     "sentence": "She would rather ___ (not / sit) next to Kevin.",
+     "answers": [
+      "not sit"
+     ]
+    },
+    {
+     "sentence": "We had better ___ (not / wake) the baby.",
+     "answers": [
+      "not wake"
+     ]
+    },
+    {
+     "sentence": "I would ___ not talk about it. (lieber)",
+     "answers": [
+      "rather"
+     ]
+    },
+    {
+     "sentence": "You ___ better not forget your key again. (Du solltest besser)",
+     "answers": [
+      "had",
+      "'d"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It's time ___ go home. (nach Hause zu gehen)",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "It's time ___ (get) up, Ben!",
+     "answers": [
+      "to get"
+     ]
+    },
+    {
+     "sentence": "It's time ___ us to say goodbye.",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "I'd prefer ___ (wait) here.",
+     "answers": [
+      "to wait"
+     ]
+    },
+    {
+     "sentence": "It's time you ___ (go) to bed.",
+     "answers": [
+      "went",
+      "were going"
+     ]
+    },
+    {
+     "sentence": "It's time we ___ (leave). The shop closes in five minutes.",
+     "answers": [
+      "left",
+      "were leaving"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "I'd rather you ___ (stay) here with me tonight.",
+     "answers": [
+      "stayed"
+     ]
+    },
+    {
+     "sentence": "I'd rather you ___ (not / use) my laptop.",
+     "answers": [
+      "didn't use",
+      "did not use"
+     ]
+    },
+    {
+     "sentence": "Dad would rather we ___ (be) home by ten.",
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "Would you rather I ___ (open) the window?",
+     "answers": [
+      "opened"
+     ]
+    },
+    {
+     "sentence": "She'd rather her brother ___ (not / read) her messages.",
+     "answers": [
+      "didn't read",
+      "did not read"
+     ]
+    },
+    {
+     "sentence": "I'd rather you ___ (not / tell) anyone about this. It's a secret.",
+     "answers": [
+      "didn't tell",
+      "did not tell"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It's time we ___ (do) something about the noise.",
+     "answers": [
+      "did",
+      "were doing"
+     ]
+    },
+    {
+     "sentence": "It's high time you ___ (tidy) your room!",
+     "answers": [
+      "tidied"
+     ]
+    },
+    {
+     "sentence": "It's high time the school ___ (buy) new computers.",
+     "answers": [
+      "bought"
+     ]
+    },
+    {
+     "sentence": "It's about time he ___ (learn) to cook. He is thirty!",
+     "answers": [
+      "learnt",
+      "learned"
+     ]
+    },
+    {
+     "sentence": "It is high time I ___ (see) a dentist.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "It's time they ___ (give) us an answer.",
+     "answers": [
+      "gave"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'd prefer ___ by card, if that's all right. (pay)",
+     "answers": [
+      "to pay"
+     ]
+    },
+    {
+     "sentence": "She would prefer ___ (not / work) on Sundays.",
+     "answers": [
+      "not to work"
+     ]
+    },
+    {
+     "sentence": "I'd prefer tea ___ coffee, please.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "I'd rather cycle ___ go by car.",
+     "answers": [
+      "than"
+     ]
+    },
+    {
+     "sentence": "Would you prefer me ___ (come) later?",
+     "answers": [
+      "to come"
+     ]
+    },
+    {
+     "sentence": "I'd prefer to stay in rather than ___ (go) out in this storm.",
+     "answers": [
+      "go"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "You'd better ___ (not / be) late for the interview.",
+     "answers": [
+      "not be"
+     ]
+    },
+    {
+     "sentence": "It's getting dark. We had better ___ (turn) back.",
+     "answers": [
+      "turn"
+     ]
+    },
+    {
+     "sentence": "I'd rather ___ (not / answer) that question.",
+     "answers": [
+      "not answer"
+     ]
+    },
+    {
+     "sentence": "It's time ___ the class to choose a new speaker.",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "If you ask me, you had better ___ (see) a doctor about that cough.",
+     "answers": [
+      "see"
+     ]
+    },
+    {
+     "sentence": "Lucy says she would ___ learn Spanish than French. (lieber)",
+     "answers": [
+      "rather",
+      "sooner"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "I'd rather you ___ (not / post) that photo yesterday.",
+     "answers": [
+      "hadn't posted",
+      "had not posted"
+     ]
+    },
+    {
+     "sentence": "She would rather I ___ (not / mention) her exam result at last night's party.",
+     "answers": [
+      "hadn't mentioned",
+      "had not mentioned"
+     ]
+    },
+    {
+     "sentence": "I'd rather you ___ (ask) me before you lent him my bike last week.",
+     "answers": [
+      "had asked"
+     ]
+    },
+    {
+     "sentence": "He'd rather ___ (grow) up by the sea than in a big city, but he had no choice.",
+     "answers": [
+      "have grown"
+     ]
+    },
+    {
+     "sentence": "We'd rather they ___ (tell) us the truth at the time.",
+     "answers": [
+      "had told"
+     ]
+    },
+    {
+     "sentence": "I'd rather not ___ (know) what was in that soup we had.",
+     "answers": [
+      "know",
+      "have known"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It's high time the government ___ (take) climate change seriously.",
+     "answers": [
+      "took"
+     ]
+    },
+    {
+     "sentence": "I'd rather you ___ (drive) more slowly. You're scaring me.",
+     "answers": [
+      "drove"
+     ]
+    },
+    {
+     "sentence": "Would you rather we ___ (meet) on another day?",
+     "answers": [
+      "met"
+     ]
+    },
+    {
+     "sentence": "It's time she ___ (stop) blaming others for her mistakes.",
+     "answers": [
+      "stopped"
+     ]
+    },
+    {
+     "sentence": "I'd rather my parents ___ (not / treat) me like a child, but they do.",
+     "answers": [
+      "didn't treat",
+      "did not treat"
+     ]
+    },
+    {
+     "sentence": "Isn't it about time you ___ (get) a haircut?",
+     "answers": [
+      "got",
+      "had"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "You'd better ___ (leave) now if you want to catch the last bus.",
+     "answers": [
+      "leave"
+     ]
+    },
+    {
+     "sentence": "___ we better call the police? (Sollten wir nicht besser …?)",
+     "answers": [
+      "Hadn't"
+     ]
+    },
+    {
+     "sentence": "I'd better not ___ (stay) long, had I?",
+     "answers": [
+      "stay"
+     ]
+    },
+    {
+     "sentence": "We'd better go now, ___ we? (question tag)",
+     "answers": [
+      "hadn't"
+     ]
+    },
+    {
+     "sentence": "You'd rather stay, ___ you? (question tag)",
+     "answers": [
+      "wouldn't"
+     ]
+    },
+    {
+     "sentence": "I ___ rather you didn't smoke in here. (would)",
+     "answers": [
+      "would"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I would sooner ___ (resign) than sign that document.",
+     "answers": [
+      "resign"
+     ]
+    },
+    {
+     "sentence": "She would rather die than ___ (admit) she was wrong.",
+     "answers": [
+      "admit"
+     ]
+    },
+    {
+     "sentence": "Rather than ___ (complain), why don't you help?",
+     "answers": [
+      "complaining",
+      "complain"
+     ]
+    },
+    {
+     "sentence": "I would prefer you ___ (not / call) me at work.",
+     "answers": [
+      "not to call"
+     ]
+    },
+    {
+     "sentence": "The committee would prefer the matter ___ (discuss) in private.",
+     "answers": [
+      "to be discussed",
+      "discussed"
+     ]
+    },
+    {
+     "sentence": "Would you have preferred ___ (stay) at home?",
+     "answers": [
+      "to stay",
+      "to have stayed"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "I'd rather you ___ (not / say) anything to the press last week; now it's too late.",
+     "answers": [
+      "hadn't said",
+      "had not said"
+     ]
+    },
+    {
+     "sentence": "It's high time somebody ___ (stand) up to him, and I'd rather it ___ (be) you than me.",
+     "blanks": [
+      [
+       "stood"
+      ],
+      [
+       "were",
+       "was"
+      ]
+     ]
+    },
+    {
+     "sentence": "You'd better ___ (not / count) on his help; he would rather ___ (watch) than act.",
+     "blanks": [
+      [
+       "not count"
+      ],
+      [
+       "watch"
+      ]
+     ]
+    },
+    {
+     "sentence": "\"Shall I ring her tonight?\" – \"I'd rather you ___.\" (lieber nicht)",
+     "answers": [
+      "didn't",
+      "did not",
+      "didn't ring her",
+      "didn't ring"
+     ]
+    },
+    {
+     "sentence": "\"Did you tell him?\" – \"No, but I'd better ___.\" (es tun)",
+     "answers": [
+      "do",
+      "tell him",
+      "do so",
+      "do it"
+     ]
+    },
+    {
+     "sentence": "I'd rather ___ (be) born a hundred years later, but nobody asked me.",
+     "answers": [
+      "have been"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It's time we ___ (face) the fact that we would rather ___ (not / change) our habits.",
+     "blanks": [
+      [
+       "faced"
+      ],
+      [
+       "not change"
+      ]
+     ]
+    },
+    {
+     "sentence": "She'd prefer ___ (work) from home rather than ___ (spend) two hours a day on trains.",
+     "blanks": [
+      [
+       "to work"
+      ],
+      [
+       "spend",
+       "spending"
+      ]
+     ]
+    },
+    {
+     "sentence": "He speaks as if he ___ (run) the company, and it's about time someone ___ (tell) him he doesn't.",
+     "blanks": [
+      [
+       "ran"
+      ],
+      [
+       "told"
+      ]
+     ]
+    },
+    {
+     "sentence": "Would you rather I ___ (not / come) at all than ___ (come) late?",
+     "blanks": [
+      [
+       "didn't come",
+       "did not come"
+      ],
+      [
+       "came"
+      ]
+     ]
+    },
+    {
+     "sentence": "I'd sooner he ___ (pay) me back now than ___ (promise) to do it next month.",
+     "blanks": [
+      [
+       "paid"
+      ],
+      [
+       "promised"
+      ]
+     ]
+    },
+    {
+     "sentence": "You had better ___ (hand) it in today, ___ you? (question tag)",
+     "blanks": [
+      [
+       "hand"
+      ],
+      [
+       "hadn't"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "would rather + Grundform",
+   "had better + Grundform",
+   "Die Verneinung",
+   "It's time …"
+  ],
+  "mittel": [
+   "would rather + Person",
+   "It's (high) time + Past",
+   "would prefer",
+   "Bunt gemischt"
+  ],
+  "schwer": [
+   "Rückblick auf Vergangenes",
+   "Höflich und deutlich",
+   "Kurzantworten und Question Tags",
+   "sooner, rather than, prefer"
+  ],
+  "profi": [
+   "Ohne Netz",
+   "Mehrere Lücken"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Die richtige Form",
+   "items": [
+    {
+     "question": "I'd rather ___ at home.",
+     "options": [
+      "stay",
+      "to stay",
+      "staying"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "You'd better ___ now.",
+     "options": [
+      "to go",
+      "go",
+      "going",
+      "went"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's time you ___ your homework.",
+     "options": [
+      "to do",
+      "have done",
+      "did"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "She'd prefer ___ by train.",
+     "options": [
+      "travel",
+      "to travel",
+      "travelled"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'd rather you ___ here.",
+     "options": [
+      "don't park",
+      "didn't park",
+      "not to park",
+      "won't park"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We had better ___ him.",
+     "options": [
+      "not disturb",
+      "not to disturb",
+      "don't disturb"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Was bedeutet der Satz?",
+   "items": [
+    {
+     "question": "„You'd better see a doctor.“",
+     "options": [
+      "Du gehst lieber zum Arzt als früher.",
+      "Du solltest lieber zum Arzt gehen.",
+      "Du hast einen besseren Arzt besucht."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„I'd rather you didn't come.“",
+     "options": [
+      "Ich bin lieber nicht gekommen.",
+      "Du wolltest lieber nicht kommen.",
+      "Mir wäre es lieber, du kämst nicht."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„It's high time we left.“",
+     "options": [
+      "Wir müssten längst los.",
+      "Wir sind gerade gegangen.",
+      "Wir haben noch viel Zeit."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„I'd rather have stayed.“",
+     "options": [
+      "Ich würde jetzt lieber bleiben.",
+      "Ich bin lieber geblieben.",
+      "Ich wäre lieber geblieben."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„She'd sooner walk than ask for a lift.“",
+     "options": [
+      "Sie läuft lieber, als um eine Mitfahrt zu bitten.",
+      "Sie läuft schneller, wenn man sie mitnimmt.",
+      "Sie geht früher los, um eine Mitfahrt zu bekommen."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„Would you rather I left?“",
+     "options": [
+      "Wärst du lieber gegangen?",
+      "Wäre es dir lieber, wenn ich ginge?",
+      "Bin ich lieber gegangen?"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Welcher Satz stimmt?",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "You had better to hurry.",
+      "You have better hurry.",
+      "You had better hurry."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I'd rather not go.",
+      "I'd not rather to go.",
+      "I'd rather don't go."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "It's time she will find a job.",
+      "It's time she found a job.",
+      "It's time she to find a job."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I'd prefer to eat later.",
+      "I'd prefer eat later.",
+      "I'd rather to eat later."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I'd rather you wouldn't have done that.",
+      "I'd rather you hadn't done that.",
+      "I'd rather you not have done that."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She'd rather read as watch TV.",
+      "She'd rather read then watch TV.",
+      "She'd rather read than watch TV."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Im Gespräch",
+   "items": [
+    {
+     "question": "\"Shall I turn the music up?\" – \"___\"",
+     "options": [
+      "I'd rather you don't.",
+      "You'd better not to.",
+      "I'd prefer not you.",
+      "I'd rather you didn't."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "\"Are you coming to the party?\" – \"___\"",
+     "options": [
+      "I'd rather not.",
+      "I'd better rather.",
+      "I'd not prefer.",
+      "I rather don't to."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The film starts in two minutes. ___",
+     "options": [
+      "We'd rather running.",
+      "It's time we will run.",
+      "We'd better run."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"Why are you whispering?\" – \"The baby is asleep, so you'd better ___.\"",
+     "options": [
+      "to be quiet too",
+      "be quiet too",
+      "being quiet too"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"Do you want to drive?\" – \"___\"",
+     "options": [
+      "I'd rather you did.",
+      "I'd rather you do.",
+      "I'd rather you will.",
+      "I'd rather you to."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"It's midnight!\" – \"Yes, it's about time we ___.\"",
+     "options": [
+      "went home",
+      "go to home",
+      "going home"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Lieber und besser",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I would rather have a sandwich.",
+    "You had better not tell your sister.",
+    "It is high time we cleaned the garage.",
+    "I'd rather you didn't wear my jacket.",
+    "Would you prefer to sit by the window?",
+    "She would rather starve than eat mushrooms.",
+    "Hadn't we better ask someone for directions?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Mit would rather",
+   "instruction": "Schreibe den Satz neu mit der Struktur, die vorne steht.",
+   "items": [
+    {
+     "task": "would rather: I prefer to stay in tonight",
+     "answers": [
+      "I'd rather stay in tonight."
+     ]
+    },
+    {
+     "task": "would rather: She doesn't want to talk about it",
+     "answers": [
+      "She would rather not talk about it.",
+      "She'd rather not talk about it."
+     ]
+    },
+    {
+     "task": "would rather you: Please don't call after ten",
+     "answers": [
+      "I'd rather you didn't call after ten.",
+      "I would rather you didn't call after ten."
+     ]
+    },
+    {
+     "task": "had better: It would be wise to book early (we)",
+     "answers": [
+      "We had better book early."
+     ]
+    },
+    {
+     "task": "had better not: It would be a mistake to be late (you)",
+     "answers": [
+      "You had better not be late."
+     ]
+    },
+    {
+     "task": "It's time: We really should go now (high)",
+     "answers": [
+      "It's high time we went now.",
+      "It's high time we went.",
+      "It is high time that we went now."
+     ]
+    },
+    {
+     "task": "would prefer to: I don't want to sit at the front",
+     "answers": [
+      "I would prefer not to sit at the front.",
+      "I'd prefer not to sit at the front."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Aus der Vergangenheit",
+   "instruction": "Forme um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "I'd rather: I'm sorry you told him",
+     "answers": [
+      "I'd rather you hadn't told him."
+     ]
+    },
+    {
+     "task": "I'd rather: It's a pity he sold the house",
+     "answers": [
+      "I'd rather he hadn't sold the house."
+     ]
+    },
+    {
+     "task": "It's time: She has not yet apologised",
+     "answers": [
+      "It's time she apologised.",
+      "It is time that she apologised.",
+      "It's high time she apologised.",
+      "It's about time she apologised."
+     ]
+    },
+    {
+     "task": "would rather: I regret that we didn't stay (we)",
+     "answers": [
+      "I would rather we had stayed.",
+      "I'd rather we had stayed.",
+      "We would rather have stayed.",
+      "We'd rather have stayed."
+     ]
+    },
+    {
+     "task": "than: He prefers swimming to running",
+     "answers": [
+      "He would rather swim than run.",
+      "He'd rather swim than run.",
+      "He would sooner swim than run."
+     ]
+    },
+    {
+     "task": "would prefer: I want you to wait outside",
+     "answers": [
+      "I would prefer you to wait outside.",
+      "I'd prefer you to wait outside.",
+      "I would prefer it if you waited outside.",
+      "I'd prefer it if you waited outside."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "You had better to lock the door.",
+     "answers": [
+      "You had better lock the door."
+     ]
+    },
+    {
+     "task": "I'd rather to take the stairs.",
+     "answers": [
+      "I'd rather take the stairs."
+     ]
+    },
+    {
+     "task": "It's time you go to the hairdresser.",
+     "answers": [
+      "It's time you went to the hairdresser.",
+      "It's time you were going to the hairdresser."
+     ]
+    },
+    {
+     "task": "We had not better swim here.",
+     "answers": [
+      "We had better not swim here."
+     ]
+    },
+    {
+     "task": "I'd rather you don't touch my things.",
+     "answers": [
+      "I'd rather you didn't touch my things."
+     ]
+    },
+    {
+     "task": "She'd prefer stay with her aunt.",
+     "answers": [
+      "She'd prefer to stay with her aunt."
+     ]
+    },
+    {
+     "task": "I'd rather play outside as sit here.",
+     "answers": [
+      "I'd rather play outside than sit here."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Lieber, besser, höchste Zeit",
+   "instruction": "Übersetze ins Englische. Benutze would rather, had better oder It's time.",
+   "items": [
+    {
+     "task": "Ich würde lieber zu Fuß gehen.",
+     "answers": [
+      "I'd rather walk.",
+      "I would rather walk.",
+      "I would rather go on foot.",
+      "I'd prefer to walk."
+     ]
+    },
+    {
+     "task": "Du solltest besser deine Jacke mitnehmen.",
+     "answers": [
+      "You had better take your jacket.",
+      "You'd better take your jacket with you.",
+      "You had better take your jacket with you."
+     ]
+    },
+    {
+     "task": "Es ist höchste Zeit, dass wir etwas essen.",
+     "answers": [
+      "It's high time we ate something.",
+      "It's high time that we ate something.",
+      "It's high time we had something to eat."
+     ]
+    },
+    {
+     "task": "Mir wäre es lieber, du würdest nicht rauchen.",
+     "answers": [
+      "I'd rather you didn't smoke.",
+      "I would prefer you not to smoke."
+     ]
+    },
+    {
+     "task": "Wir sollten besser nicht zu spät kommen.",
+     "answers": [
+      "We had better not be late.",
+      "We'd better not be late.",
+      "We had better not arrive late.",
+      "We had better not arrive too late."
+     ]
+    },
+    {
+     "task": "Möchtest du lieber hierbleiben?",
+     "answers": [
+      "Would you rather stay here?",
+      "Would you prefer to stay here?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "would rather und had better",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "You had better to phone your grandma.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "phone"
+     ]
+    },
+    {
+     "sentence": "I'd rather stayed in bed today, but I have an exam.",
+     "wrong": 2,
+     "answers": [
+      "stay"
+     ]
+    },
+    {
+     "sentence": "It's high time you buy new shoes.",
+     "wrong": 4,
+     "answers": [
+      "bought"
+     ]
+    },
+    {
+     "sentence": "We'd better don't open that box.",
+     "wrong": 2,
+     "answers": [
+      "not"
+     ]
+    },
+    {
+     "sentence": "She would rather to sing than dance.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "sing"
+     ]
+    },
+    {
+     "sentence": "I'd prefer go by bike.",
+     "wrong": 2,
+     "answers": [
+      "to go"
+     ]
+    },
+    {
+     "sentence": "I'd rather you don't bring the dog.",
+     "wrong": 3,
+     "answers": [
+      "didn't",
+      "did not"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Feinheiten",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "He would rather swim as play tennis.",
+     "wrong": 4,
+     "answers": [
+      "than"
+     ]
+    },
+    {
+     "sentence": "It's about time somebody does the washing-up.",
+     "wrong": 4,
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "I'd rather you hadn't opened my letter, but you have better explain why.",
+     "wrong": 9,
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "We'd better leave now, wouldn't we?",
+     "wrong": 4,
+     "answers": [
+      "hadn't"
+     ]
+    },
+    {
+     "sentence": "I'd prefer a quiet evening than a party.",
+     "wrong": 5,
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "It's time to us to order.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "for us"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Was passt zusammen?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "It's raining, so you had better",
+     "right": "take a coat."
+    },
+    {
+     "left": "It's nearly midnight. It's time",
+     "right": "we were in bed."
+    },
+    {
+     "left": "I'm not hungry. I'd rather",
+     "right": "not have any cake."
+    },
+    {
+     "left": "My bike is private. I'd rather you",
+     "right": "didn't borrow it."
+    },
+    {
+     "left": "She'd prefer",
+     "right": "to live in the countryside."
+    },
+    {
+     "left": "He would rather walk",
+     "right": "than pay for a taxi."
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Frage und Antwort",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Are you going to tell my parents?",
+     "right": "No, I'd rather you told them yourself."
+    },
+    {
+     "left": "Would you like to join us?",
+     "right": "Thanks, but I'd rather not."
+    },
+    {
+     "left": "Why are we leaving already?",
+     "right": "We'd better, or we'll miss the ferry."
+    },
+    {
+     "left": "Should I wait in the car?",
+     "right": "I'd prefer you to come inside."
+    },
+    {
+     "left": "Do I really have to apologise?",
+     "right": "Yes, and it's high time you did."
+    },
+    {
+     "left": "Do you want to cook or wash up?",
+     "right": "I'd rather cook."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welche Form folgt?",
+   "instruction": "Ordne jeden Satzanfang der Form zu, die danach folgt.",
+   "categories": [
+    "Grundform",
+    "to + Grundform",
+    "Past Tense"
+   ],
+   "items": [
+    {
+     "text": "I'd rather …",
+     "cat": 0
+    },
+    {
+     "text": "You had better …",
+     "cat": 0
+    },
+    {
+     "text": "We'd sooner …",
+     "cat": 0
+    },
+    {
+     "text": "She would rather not …",
+     "cat": 0
+    },
+    {
+     "text": "I'd prefer …",
+     "cat": 1
+    },
+    {
+     "text": "It's time … (ohne Subjekt)",
+     "cat": 1
+    },
+    {
+     "text": "Would you prefer …",
+     "cat": 1
+    },
+    {
+     "text": "It's time for us …",
+     "cat": 1
+    },
+    {
+     "text": "It's high time we …",
+     "cat": 2
+    },
+    {
+     "text": "I'd rather you …",
+     "cat": 2
+    },
+    {
+     "text": "It's about time she …",
+     "cat": 2
+    },
+    {
+     "text": "Would you rather I …",
+     "cat": 2
+    }
+   ]
+  }
+ ]
+}

@@ -14,14 +14,67 @@
       "had gotten up"
      ],
      [
-      "would have caught"
+      "would have caught",
+      "'d have caught",
+      "could have caught",
+      "might have caught"
      ],
      [
       "had caught"
      ],
      [
       "wouldn't have been",
-      "would not have been"
+      "would not have been",
+      "might not have been",
+      "'d not have been"
+     ]
+    ]
+   },
+   {
+    "title": "The Surprise Party",
+    "text": "Our surprise party for Grandpa almost went wrong. If Lucy ___ (not / hide) the cake in the shed, he would have seen it. Then he came home early. If he had arrived five minutes earlier, he ___ (catch) us with the balloons. Luckily, Dad sent him out to buy some milk. If Dad ___ (not / think) of that, the surprise ___ (be) ruined.",
+    "blanks": [
+     [
+      "hadn't hidden"
+     ],
+     [
+      "would have caught",
+      "'d have caught",
+      "could have caught",
+      "might have caught"
+     ],
+     [
+      "hadn't thought"
+     ],
+     [
+      "would have been",
+      "'d have been",
+      "could have been",
+      "might have been"
+     ]
+    ]
+   },
+   {
+    "title": "A Rainy Walk",
+    "text": "We got completely soaked on Saturday. If we ___ (check) the forecast, we ___ (take) our raincoats. Our dog Milo loved it, though. If it ___ (not / rain), he ___ (not / find) so many puddles to jump in.",
+    "blanks": [
+     [
+      "had checked"
+     ],
+     [
+      "would have taken",
+      "'d have taken",
+      "could have taken",
+      "might have taken"
+     ],
+     [
+      "hadn't rained"
+     ],
+     [
+      "wouldn't have found",
+      "would not have found",
+      "might not have found",
+      "'d not have found"
      ]
     ]
    }
@@ -29,23 +82,85 @@
   "mittel": [
    {
     "title": "The Football Final",
-    "text": "We lost the final 1:2. If our goalkeeper ___ (not / be) injured, we ___ (win). If the referee ___ (see) the foul, he ___ (give) us a penalty. What ___ (you / do)?",
+    "text": "We lost the final 2–1. If our goalkeeper ___ (not / be) injured, we ___ (win). If the referee ___ (see) the foul, he ___ (give) us a penalty. What ___ (you / do)?",
     "blanks": [
      [
       "hadn't been",
       "had not been"
      ],
      [
-      "would have won"
+      "would have won",
+      "'d have won",
+      "could have won",
+      "might have won"
      ],
      [
       "had seen"
      ],
      [
-      "would have given"
+      "would have given",
+      "'d have given",
+      "could have given",
+      "might have given"
      ],
      [
       "would you have done"
+     ]
+    ]
+   },
+   {
+    "title": "The Job Interview",
+    "text": "My sister nearly missed her first job interview. She would have been late if a neighbour ___ (not / give) her a lift. The manager asked her a question in Spanish. If she ___ (not / spend) a summer in Valencia, she ___ (not / be able to) answer it. Later he told her, \"If you ___ (not / mention) your volunteer work, we ___ (might / choose) someone else.\"",
+    "blanks": [
+     [
+      "hadn't given"
+     ],
+     [
+      "hadn't spent"
+     ],
+     [
+      "wouldn't have been able to",
+      "would not have been able to",
+      "might not have been able to",
+      "'d not have been able to"
+     ],
+     [
+      "hadn't mentioned"
+     ],
+     [
+      "might have chosen"
+     ]
+    ]
+   },
+   {
+    "title": "The Lost Hikers",
+    "text": "Two hikers were found safe last night. \"If we ___ (not / leave) the path, we ___ (not / get) lost,\" one of them admitted. Luckily, her phone still had some battery. \"If it ___ (die), nobody ___ (know) where we were.\" The rescue team said they ___ (find) the pair much sooner if the two had stayed in one place.",
+    "blanks": [
+     [
+      "hadn't left"
+     ],
+     [
+      "wouldn't have got",
+      "would not have got",
+      "might not have got",
+      "'d not have got",
+      "wouldn't have gotten",
+      "would not have gotten"
+     ],
+     [
+      "had died"
+     ],
+     [
+      "would have known",
+      "'d have known",
+      "could have known",
+      "might have known"
+     ],
+     [
+      "would have found",
+      "'d have found",
+      "could have found",
+      "might have found"
      ]
     ]
    }
@@ -59,20 +174,109 @@
       "had cleaned"
      ],
      [
-      "would never have discovered"
+      "would never have discovered",
+      "'d never have discovered",
+      "might never have discovered",
+      "could never have discovered"
      ],
      [
       "hadn't grown",
       "had not grown"
      ],
      [
-      "might have died"
+      "might have died",
+      "might not have survived"
      ],
      [
       "had been"
      ],
      [
-      "would have been"
+      "would have been",
+      "'d have been",
+      "might have been",
+      "would be",
+      "might be"
+     ]
+    ]
+   },
+   {
+    "title": "The Cave at Lascaux",
+    "text": "In 1940, four teenagers discovered the cave paintings of Lascaux in France. If they ___ (not / be) so curious about a hole in the ground, the paintings ___ (might / remain) hidden for years. After the war, so many visitors came that their breath began to damage the walls. If the cave ___ (not / be / close) to the public in 1963, much of the art ___ (be / destroy).",
+    "blanks": [
+     [
+      "hadn't been"
+     ],
+     [
+      "might have remained"
+     ],
+     [
+      "hadn't been closed"
+     ],
+     [
+      "would have been destroyed",
+      "'d have been destroyed",
+      "could have been destroyed",
+      "might have been destroyed"
+     ]
+    ]
+   },
+   {
+    "title": "The Twelfth Letter",
+    "text": "Nina's first novel was rejected eleven times. \"If I ___ (give up) after the eleventh letter, I ___ (never / see) it in a bookshop,\" she says. An editor finally read it on a delayed train. Had the train ___ (be) on time, the manuscript ___ (might / end up) in the bin. Nina admits that she ___ (not / rewrite) the ending if the others ___ (not / turn) her down.",
+    "blanks": [
+     [
+      "had given up"
+     ],
+     [
+      "would never have seen",
+      "'d never have seen",
+      "might never have seen",
+      "could never have seen"
+     ],
+     [
+      "been"
+     ],
+     [
+      "might have ended up"
+     ],
+     [
+      "wouldn't have rewritten",
+      "would not have rewritten",
+      "might not have rewritten",
+      "'d not have rewritten"
+     ],
+     [
+      "hadn't turned"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "After the Blackout",
+    "text": "The report on last month's blackout makes uncomfortable reading. Had the engineers ___ (act) on the first alarm, the failure ___ (can / be / contain). Instead, the warning was dismissed as a software fault. But for a nurse who ___ (notice) the flickering lights and started the emergency generator by hand, several patients ___ (might / die). The company now admits that if it ___ (not / cut) its maintenance budget, none of this ___ (happen).",
+    "blanks": [
+     [
+      "acted"
+     ],
+     [
+      "could have been contained"
+     ],
+     [
+      "noticed",
+      "had noticed"
+     ],
+     [
+      "might have died"
+     ],
+     [
+      "hadn't cut"
+     ],
+     [
+      "would have happened",
+      "'d have happened",
+      "could have happened",
+      "might have happened"
      ]
     ]
    }
@@ -112,17 +316,17 @@
      ]
     },
     {
-     "sentence": "If I ___ (know), I would have told you.",
+     "sentence": "If it ___ (be) sunny, we would have had a picnic.",
      "answers": [
-      "had known"
+      "had been"
      ]
     }
    ],
    [
     {
-     "sentence": "She would have come if she ___ (have) time.",
+     "sentence": "He would have scored if he ___ (shoot) a bit harder.",
      "answers": [
-      "had had"
+      "had shot"
      ]
     },
     {
@@ -150,9 +354,103 @@
      ]
     },
     {
-     "sentence": "They would have joined us if they ___ (know) about the party.",
+     "sentence": "They would have adopted the puppy if their landlord ___ (agree).",
      "answers": [
-      "had known"
+      "had agreed"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If she ___ (take) an umbrella, she wouldn't have got wet.",
+     "answers": [
+      "had taken"
+     ]
+    },
+    {
+     "sentence": "The dog wouldn't have escaped if Ben ___ (close) the gate.",
+     "answers": [
+      "had closed"
+     ]
+    },
+    {
+     "sentence": "If we ___ (book) earlier, we would have got better seats.",
+     "answers": [
+      "had booked"
+     ]
+    },
+    {
+     "sentence": "If you ___ (read) the instructions, you would have known what to do.",
+     "answers": [
+      "had read"
+     ]
+    },
+    {
+     "sentence": "I would have fed your cat if you ___ (ask) me.",
+     "answers": [
+      "had asked"
+     ]
+    },
+    {
+     "sentence": "If Mum ___ (wake) me, I wouldn't have overslept.",
+     "answers": [
+      "had woken"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If the water had been warmer, we ___ (swim) in the lake.",
+     "answers": [
+      "would have swum",
+      "'d have swum",
+      "could have swum",
+      "might have swum"
+     ]
+    },
+    {
+     "sentence": "If you had invited Grandma, she ___ (bake) a cake.",
+     "answers": [
+      "would have baked",
+      "'d have baked",
+      "could have baked",
+      "might have baked"
+     ]
+    },
+    {
+     "sentence": "If I had seen the sign, I ___ (stop).",
+     "answers": [
+      "would have stopped",
+      "'d have stopped",
+      "could have stopped",
+      "might have stopped"
+     ]
+    },
+    {
+     "sentence": "If he had set an alarm, he ___ (not / oversleep).",
+     "answers": [
+      "wouldn't have overslept",
+      "would not have overslept",
+      "might not have overslept",
+      "'d not have overslept"
+     ]
+    },
+    {
+     "sentence": "If they had trained every day, they ___ (win) the cup.",
+     "answers": [
+      "would have won",
+      "'d have won",
+      "could have won",
+      "might have won"
+     ]
+    },
+    {
+     "sentence": "If we had had a bigger tent, everyone ___ (sleep) inside.",
+     "answers": [
+      "would have slept",
+      "'d have slept",
+      "could have slept",
+      "might have slept"
      ]
     }
    ]
@@ -168,13 +466,19 @@
     {
      "sentence": "I ___ (help) you if you had asked me.",
      "answers": [
-      "would have helped"
+      "would have helped",
+      "'d have helped",
+      "could have helped",
+      "might have helped"
      ]
     },
     {
      "sentence": "If she had known, she ___ (not / say) that.",
      "answers": [
-      "wouldn't have said"
+      "wouldn't have said",
+      "would not have said",
+      "might not have said",
+      "'d not have said"
      ]
     },
     {
@@ -200,7 +504,10 @@
     {
      "sentence": "I ___ (call) you if I had had your number.",
      "answers": [
-      "would have called"
+      "would have called",
+      "'d have called",
+      "could have called",
+      "might have called"
      ]
     },
     {
@@ -212,13 +519,101 @@
     {
      "sentence": "I ___ (help) you if I had known.",
      "answers": [
-      "would have helped"
+      "would have helped",
+      "'d have helped",
+      "could have helped",
+      "might have helped"
      ]
     },
     {
      "sentence": "They would have finished on time if they ___ (not / stop) for a break.",
      "answers": [
       "hadn't stopped"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If the bakery ___ (not / be) closed, we would have bought fresh bread.",
+     "answers": [
+      "hadn't been"
+     ]
+    },
+    {
+     "sentence": "If I had kept the receipt, the shop ___ (give) me my money back.",
+     "answers": [
+      "would have given",
+      "'d have given",
+      "could have given",
+      "might have given"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / cut) her finger if she had been more careful.",
+     "answers": [
+      "wouldn't have cut",
+      "would not have cut",
+      "might not have cut",
+      "'d not have cut"
+     ]
+    },
+    {
+     "sentence": "The plants wouldn't have died if someone ___ (water) them.",
+     "answers": [
+      "had watered"
+     ]
+    },
+    {
+     "sentence": "If you had told me it was fancy dress, I ___ (not / wear) my school uniform.",
+     "answers": [
+      "wouldn't have worn",
+      "would not have worn",
+      "might not have worn",
+      "'d not have worn"
+     ]
+    },
+    {
+     "sentence": "If the wind ___ (not / change), the fire would have reached the village.",
+     "answers": [
+      "hadn't changed"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "What ___ (you / say) if the head teacher had asked you?",
+     "answers": [
+      "would you have said"
+     ]
+    },
+    {
+     "sentence": "Would you have gone to the concert if the tickets ___ (be) cheaper?",
+     "answers": [
+      "had been"
+     ]
+    },
+    {
+     "sentence": "Where ___ (they / stay) if the hotel had been full?",
+     "answers": [
+      "would they have stayed"
+     ]
+    },
+    {
+     "sentence": "___ (she / help) us if we had phoned her?",
+     "answers": [
+      "would she have helped"
+     ]
+    },
+    {
+     "sentence": "What would have happened if nobody ___ (call) the fire brigade?",
+     "answers": [
+      "had called"
+     ]
+    },
+    {
+     "sentence": "How ___ (you / feel) if your best friend had forgotten your birthday?",
+     "answers": [
+      "would you have felt"
      ]
     }
    ]
@@ -280,7 +675,9 @@
      "sentence": "She ___ (not / be) so tired if she had gone to bed earlier.",
      "answers": [
       "wouldn't have been",
-      "would not have been"
+      "would not have been",
+      "might not have been",
+      "'d not have been"
      ]
     },
     {
@@ -295,6 +692,97 @@
       "had gone off"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "If we had had one more player, we ___ (can / win) the match.",
+     "answers": [
+      "could have won",
+      "would have been able to win",
+      "'d have been able to win"
+     ]
+    },
+    {
+     "sentence": "If you had asked at the desk, they ___ (might / give) you a discount.",
+     "answers": [
+      "might have given"
+     ]
+    },
+    {
+     "sentence": "She ___ (can / become) a professional dancer if she hadn't injured her knee.",
+     "answers": [
+      "could have become",
+      "would have been able to become"
+     ]
+    },
+    {
+     "sentence": "If the ambulance had arrived later, the man ___ (might / not / survive).",
+     "answers": [
+      "might not have survived"
+     ]
+    },
+    {
+     "sentence": "I ___ (can / not / carry) all that if you hadn't helped me.",
+     "answers": [
+      "couldn't have carried",
+      "could not have carried",
+      "wouldn't have been able to carry"
+     ]
+    },
+    {
+     "sentence": "If you had saved the file, we ___ (can / print) it before the lesson.",
+     "answers": [
+      "could have printed",
+      "would have been able to print"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If the guards ___ (not / be / warn), the painting would have been stolen.",
+     "answers": [
+      "hadn't been warned"
+     ]
+    },
+    {
+     "sentence": "If the parcel had been sent on time, it ___ (arrive) before the weekend.",
+     "answers": [
+      "would have arrived",
+      "'d have arrived",
+      "could have arrived",
+      "might have arrived"
+     ]
+    },
+    {
+     "sentence": "The bridge wouldn't have collapsed if it ___ (be / repair) properly.",
+     "answers": [
+      "had been repaired"
+     ]
+    },
+    {
+     "sentence": "If she hadn't missed the audition, she ___ (be / offer) the part.",
+     "answers": [
+      "would have been offered",
+      "'d have been offered",
+      "could have been offered",
+      "might have been offered"
+     ]
+    },
+    {
+     "sentence": "If the match ___ (not / be / cancel), thousands of fans would have travelled to Manchester.",
+     "answers": [
+      "hadn't been cancelled"
+     ]
+    },
+    {
+     "sentence": "Nobody ___ (notice) the mistake if you hadn't pointed it out.",
+     "answers": [
+      "would have noticed",
+      "'d have noticed",
+      "could have noticed",
+      "might have noticed"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -306,7 +794,10 @@
        "had told"
       ],
       [
-       "would have helped"
+       "would have helped",
+       "'d have helped",
+       "could have helped",
+       "might have helped"
       ]
      ]
     },
@@ -316,6 +807,7 @@
       [
        "wouldn't have got",
        "would not have got",
+       "might not have got",
        "wouldn't have gotten",
        "would not have gotten"
       ],
@@ -338,14 +830,25 @@
        "had not fallen"
       ],
       [
-       "would have seen"
+       "would have seen",
+       "'d have seen",
+       "could have seen",
+       "might have seen"
       ]
      ]
     },
     {
-     "sentence": "I wish I ___ (study) harder for the test.",
-     "answers": [
-      "had studied"
+     "sentence": "She ___ (not / buy) the old house if she ___ (know) about the leaking roof.",
+     "blanks": [
+      [
+       "wouldn't have bought",
+       "would not have bought",
+       "might not have bought",
+       "'d not have bought"
+      ],
+      [
+       "had known"
+      ]
      ]
     },
     {
@@ -355,8 +858,74 @@
        "had left"
       ],
       [
-       "would have caught"
+       "would have caught",
+       "'d have caught",
+       "could have caught",
+       "might have caught"
       ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (ein Wort statt „if“) I known you were in town, I would have invited you.",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "Had the driver ___ (see) the cyclist, he would have braked in time.",
+     "answers": [
+      "seen"
+     ]
+    },
+    {
+     "sentence": "___ (ein Wort) it not been for the lifeguard, the boy would have drowned.",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "If the engineers ___ (not / ignore) the warning, the disaster ___ (can / be / prevent).",
+     "blanks": [
+      [
+       "hadn't ignored"
+      ],
+      [
+       "could have been prevented"
+      ]
+     ]
+    },
+    {
+     "sentence": "But for your advice, I ___ (make) a huge mistake.",
+     "answers": [
+      "would have made",
+      "'d have made",
+      "could have made",
+      "might have made"
+     ]
+    },
+    {
+     "sentence": "If he ___ (not / be) so stubborn that evening, he ___ (apologise) before she left.",
+     "blanks": [
+      [
+       "hadn't been"
+      ],
+      [
+       "would have apologised",
+       "'d have apologised",
+       "could have apologised",
+       "might have apologised"
+      ]
+     ]
+    },
+    {
+     "sentence": "Without the old map, we ___ (never / find) the cave.",
+     "answers": [
+      "would never have found",
+      "'d never have found",
+      "could never have found",
+      "might never have found"
      ]
     }
    ]
@@ -367,52 +936,64 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "If I ___ harder, I would have passed.",
+     "question": "If I ___ the number 42 bus, I would have arrived before nine.",
      "options": [
-      "studied",
-      "had studied"
+      "would have taken",
+      "took",
+      "have taken",
+      "had taken"
      ],
-     "correctIndex": 1
+     "correctIndex": 3
     },
     {
-     "question": "She would have caught the train if she ___ earlier.",
+     "question": "The baby wouldn't have woken up if you ___ the door.",
      "options": [
-      "left",
-      "had left"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "If it ___ rained, we would have gone.",
-     "options": [
-      "hadn't",
-      "wouldn't"
+      "hadn't slammed",
+      "didn't slam",
+      "wouldn't have slammed",
+      "haven't slammed"
      ],
      "correctIndex": 0
     },
     {
-     "question": "We wouldn't have been late if the bus ___ broken down.",
+     "question": "If the lift had been working, we ___ the stairs.",
      "options": [
-      "didn't",
-      "hadn't"
+      "hadn't used",
+      "wouldn't have used",
+      "didn't use",
+      "won't have used"
      ],
      "correctIndex": 1
     },
     {
-     "question": "If they ___ me, I would have come.",
+     "question": "She ___ the race if she hadn't fallen at the last bend.",
      "options": [
-      "invited",
-      "had invited"
+      "had won",
+      "would have won",
+      "would won",
+      "will have won"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She would have come if she ___ time.",
+     "question": "If you had charged your phone, it ___ during the call.",
      "options": [
-      "had",
-      "had had"
+      "hadn't died",
+      "didn't die",
+      "wouldn't have died",
+      "won't die"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
+    },
+    {
+     "question": "What would you have done if the driver ___ at your stop?",
+     "options": [
+      "hadn't stopped",
+      "wouldn't have stopped",
+      "doesn't stop",
+      "hasn't stopped"
+     ],
+     "correctIndex": 0
     }
    ]
   },
@@ -420,44 +1001,186 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "If it ___ rained, we'd have stayed in.",
+     "question": "If my parents ___ to Canada, I would have grown up speaking English every day.",
      "options": [
-      "hadn't",
-      "wouldn't"
+      "moved",
+      "would move",
+      "have moved",
+      "had moved"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "We ___ so hungry if we had had breakfast.",
+     "options": [
+      "hadn't been",
+      "weren't",
+      "wouldn't have been",
+      "haven't been"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "If he ___ the truth, she might have forgiven him.",
+     "options": [
+      "would have told",
+      "has told",
+      "had told",
+      "would tell"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "If I would have seen her, I would have waved.",
+      "If I had seen her, I would have waved.",
+      "If I had seen her, I had waved.",
+      "If I have seen her, I would have waved."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The fire ___ if the alarm hadn't gone off.",
+     "options": [
+      "had spread",
+      "would have spread",
+      "will spread",
+      "has spread"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Kurzformen und Fragen",
+   "items": [
+    {
+     "question": "„I’d have come.“ – Wofür steht ’d?",
+     "options": [
+      "would",
+      "had",
+      "did"
      ],
      "correctIndex": 0
     },
     {
-     "question": "We wouldn't have been late if we ___ earlier.",
+     "question": "„If we’d left earlier, …“ – Wofür steht ’d?",
      "options": [
-      "left",
-      "had left"
+      "would",
+      "had",
+      "did"
      ],
      "correctIndex": 1
     },
     {
-     "question": "He would have passed if he ___ harder.",
+     "question": "If you'd ___ me, I'd have picked you up.",
      "options": [
-      "tried",
-      "had tried"
+      "phone",
+      "phoning",
+      "phoned",
+      "to phone"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "If it ___ snowed, we'd have gone skiing.",
+     "question": "I ___ if I'd known you were in hospital.",
      "options": [
-      "hadn't",
-      "wouldn't"
+      "had visited",
+      "would've visit",
+      "would visited",
+      "would've visited"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "If it ___ for my coach, I would never have joined the team.",
+     "options": [
+      "wasn't",
+      "wouldn't be",
+      "hasn't been",
+      "hadn't been"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "___ you have recognised him if he hadn't said his name?",
+     "options": [
+      "Had",
+      "Did",
+      "Would",
+      "Were"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "How ___ the play have ended if Romeo had received the letter?",
+     "options": [
+      "had",
+      "did",
+      "was",
+      "would"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Was ist wirklich passiert?",
+   "items": [
+    {
+     "question": "„If we had left at six, we would have caught the ferry.“",
+     "options": [
+      "They left too late and missed the ferry.",
+      "They left at six and caught the ferry.",
+      "They are planning to leave at six."
      ],
      "correctIndex": 0
     },
     {
-     "question": "We wouldn't have missed it if we ___ on time.",
+     "question": "„If Jo hadn't revised, she would have failed.“",
      "options": [
-      "arrived",
-      "had arrived"
+      "Jo didn't revise and failed.",
+      "Jo revised and passed.",
+      "Jo revised but still failed."
      ],
      "correctIndex": 1
+    },
+    {
+     "question": "„I wouldn't have bought the jacket if it hadn't been on sale.“",
+     "options": [
+      "The jacket was reduced, so I bought it.",
+      "The jacket was expensive, so I left it.",
+      "I didn't buy it, although it was reduced."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„If the referee had seen it, he would have sent the player off.“",
+     "options": [
+      "The player had to leave the pitch.",
+      "The player stayed on the pitch.",
+      "The referee saw exactly what happened."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„She might have won if she had entered.“",
+     "options": [
+      "She took part and lost.",
+      "She won the competition.",
+      "She didn't take part."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„If he hadn't missed the train, he wouldn't have met his wife.“",
+     "options": [
+      "He caught the train and met her on board.",
+      "He missed the train and never met her.",
+      "He missed the train and met her."
+     ],
+     "correctIndex": 2
     }
    ]
   }
@@ -469,20 +1192,22 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "If I studied harder, I would have passed.",
+     "sentence": "If I studied harder last term, I would have passed.",
      "wrong": 2,
      "answers": [
       "had studied"
      ]
     },
     {
-     "sentence": "If she had left earlier, she would catch the train.",
+     "sentence": "If she had left earlier, she would catch the train yesterday.",
      "wrong": [
       6,
       7
      ],
      "answers": [
-      "would have caught"
+      "would have caught",
+      "could have caught",
+      "might have caught"
      ]
     },
     {
@@ -492,7 +1217,9 @@
       2
      ],
      "answers": [
-      "would have won"
+      "would have won",
+      "could have won",
+      "might have won"
      ]
     },
     {
@@ -516,10 +1243,10 @@
      ]
     },
     {
-     "sentence": "I wish I studied harder for the test.",
+     "sentence": "If he had knew the answer, he would have told us.",
      "wrong": 3,
      "answers": [
-      "had studied"
+      "known"
      ]
     }
    ]
@@ -530,30 +1257,498 @@
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
-     "left": "If I had known about the party,",
-     "right": "I would have come."
+     "left": "If I had saved the document,",
+     "right": "I wouldn't have lost my essay."
     },
     {
-     "left": "If we had left earlier,",
-     "right": "we wouldn't have missed the train."
+     "left": "If we had followed the map,",
+     "right": "we wouldn't have got lost."
     },
     {
-     "left": "She would have called you",
-     "right": "if she had had your number."
+     "left": "She would have rung you",
+     "right": "if her battery hadn't been flat."
     },
     {
      "left": "What would you have done",
-     "right": "if you had lost your passport?"
+     "right": "if all the lights had gone out?"
     },
     {
-     "left": "If it hadn't rained,",
-     "right": "we would have gone to the beach."
+     "left": "If the ice had been thicker,",
+     "right": "we could have gone skating."
     },
     {
-     "left": "I wish",
-     "right": "I had listened to you."
+     "left": "The cake would have tasted better",
+     "right": "if we hadn't forgotten the sugar."
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Blick zurück",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "If you had asked me, I would have lent you my bike.",
+    "If we had booked online, we would have saved ten pounds.",
+    "If the sun had come out, we could have eaten outside.",
+    "If I had known your address, I would have sent you a postcard.",
+    "What would you have done in my place?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Aus Tatsachen wird Typ III",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Typ III: I didn't set the alarm, so I overslept.",
+     "answers": [
+      "If I had set the alarm, I wouldn't have overslept.",
+      "If I'd set the alarm, I wouldn't have overslept.",
+      "I wouldn't have overslept if I had set the alarm.",
+      "I wouldn't have overslept if I'd set the alarm.",
+      "If I had set the alarm, I might not have overslept.",
+      "If I'd set the alarm, I might not have overslept.",
+      "I might not have overslept if I had set the alarm.",
+      "I might not have overslept if I'd set the alarm.",
+      "If I had set my alarm, I wouldn't have overslept.",
+      "If I'd set my alarm, I wouldn't have overslept.",
+      "I wouldn't have overslept if I had set my alarm.",
+      "I wouldn't have overslept if I'd set my alarm."
+     ]
+    },
+    {
+     "task": "Typ III: She didn't wear a helmet, so she hurt her head.",
+     "answers": [
+      "If she had worn a helmet, she wouldn't have hurt her head.",
+      "If she'd worn a helmet, she wouldn't have hurt her head.",
+      "She wouldn't have hurt her head if she had worn a helmet.",
+      "She wouldn't have hurt her head if she'd worn a helmet.",
+      "If she had worn a helmet, she might not have hurt her head.",
+      "If she'd worn a helmet, she might not have hurt her head.",
+      "She might not have hurt her head if she had worn a helmet.",
+      "She might not have hurt her head if she'd worn a helmet."
+     ]
+    },
+    {
+     "task": "Typ III: We didn't know about the sale, so we didn't go.",
+     "answers": [
+      "If we had known about the sale, we would have gone.",
+      "If we had known about the sale, we'd have gone.",
+      "If we'd known about the sale, we would have gone.",
+      "If we'd known about the sale, we'd have gone.",
+      "We would have gone if we had known about the sale.",
+      "We would have gone if we'd known about the sale.",
+      "We'd have gone if we had known about the sale.",
+      "We'd have gone if we'd known about the sale.",
+      "If we had known about the sale, we could have gone.",
+      "If we'd known about the sale, we could have gone.",
+      "We could have gone if we had known about the sale.",
+      "We could have gone if we'd known about the sale.",
+      "If we had known about the sale, we might have gone.",
+      "If we'd known about the sale, we might have gone.",
+      "We might have gone if we had known about the sale.",
+      "We might have gone if we'd known about the sale."
+     ]
+    },
+    {
+     "task": "Typ III: He ate too many sweets, so he felt sick.",
+     "answers": [
+      "If he hadn't eaten so many sweets, he wouldn't have felt sick.",
+      "He wouldn't have felt sick if he hadn't eaten so many sweets.",
+      "If he hadn't eaten too many sweets, he wouldn't have felt sick.",
+      "He wouldn't have felt sick if he hadn't eaten too many sweets.",
+      "If he had eaten fewer sweets, he wouldn't have felt sick.",
+      "If he'd eaten fewer sweets, he wouldn't have felt sick.",
+      "He wouldn't have felt sick if he had eaten fewer sweets.",
+      "He wouldn't have felt sick if he'd eaten fewer sweets.",
+      "If he hadn't eaten so many sweets, he might not have felt sick.",
+      "He might not have felt sick if he hadn't eaten so many sweets."
+     ]
+    },
+    {
+     "task": "Typ III: I had no money, so I didn't buy the game.",
+     "answers": [
+      "If I had had money, I would have bought the game.",
+      "If I had had money, I'd have bought the game.",
+      "If I'd had money, I would have bought the game.",
+      "If I'd had money, I'd have bought the game.",
+      "I would have bought the game if I had had money.",
+      "I would have bought the game if I'd had money.",
+      "I'd have bought the game if I had had money.",
+      "I'd have bought the game if I'd had money.",
+      "If I had had some money, I would have bought the game.",
+      "If I had had some money, I'd have bought the game.",
+      "If I'd had some money, I would have bought the game.",
+      "If I'd had some money, I'd have bought the game.",
+      "I would have bought the game if I had had some money.",
+      "I would have bought the game if I'd had some money.",
+      "I'd have bought the game if I had had some money.",
+      "I'd have bought the game if I'd had some money.",
+      "If I had had enough money, I would have bought the game.",
+      "If I had had enough money, I'd have bought the game.",
+      "If I'd had enough money, I would have bought the game.",
+      "If I'd had enough money, I'd have bought the game.",
+      "I would have bought the game if I had had enough money.",
+      "I would have bought the game if I'd had enough money.",
+      "I'd have bought the game if I had had enough money.",
+      "I'd have bought the game if I'd had enough money.",
+      "If I had had money, I could have bought the game.",
+      "If I'd had money, I could have bought the game.",
+      "I could have bought the game if I had had money.",
+      "I could have bought the game if I'd had money."
+     ]
+    },
+    {
+     "task": "Typ III: The goalkeeper slipped, so we lost.",
+     "answers": [
+      "If the goalkeeper hadn't slipped, we wouldn't have lost.",
+      "We wouldn't have lost if the goalkeeper hadn't slipped.",
+      "If the goalkeeper hadn't slipped, we would have won.",
+      "If the goalkeeper hadn't slipped, we'd have won.",
+      "We would have won if the goalkeeper hadn't slipped.",
+      "We'd have won if the goalkeeper hadn't slipped.",
+      "If the goalkeeper hadn't slipped, we might not have lost.",
+      "We might not have lost if the goalkeeper hadn't slipped.",
+      "If the goalkeeper hadn't slipped, we might have won.",
+      "We might have won if the goalkeeper hadn't slipped."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "If you would have called me, I would have come.",
+     "answers": [
+      "If you had called me, I would have come.",
+      "If you had called me, I'd have come.",
+      "If you'd called me, I would have come.",
+      "If you'd called me, I'd have come.",
+      "I would have come if you had called me.",
+      "I would have come if you'd called me.",
+      "I'd have come if you had called me.",
+      "I'd have come if you'd called me."
+     ]
+    },
+    {
+     "task": "If we had left earlier, we would arrived on time.",
+     "answers": [
+      "If we had left earlier, we would have arrived on time.",
+      "If we had left earlier, we'd have arrived on time.",
+      "If we'd left earlier, we would have arrived on time.",
+      "If we'd left earlier, we'd have arrived on time.",
+      "We would have arrived on time if we had left earlier.",
+      "We would have arrived on time if we'd left earlier.",
+      "We'd have arrived on time if we had left earlier.",
+      "We'd have arrived on time if we'd left earlier.",
+      "If we had left earlier, we could have arrived on time.",
+      "If we'd left earlier, we could have arrived on time.",
+      "We could have arrived on time if we had left earlier.",
+      "We could have arrived on time if we'd left earlier."
+     ]
+    },
+    {
+     "task": "She would have passed if she would have revised.",
+     "answers": [
+      "She would have passed if she had revised.",
+      "She would have passed if she'd revised.",
+      "She'd have passed if she had revised.",
+      "She'd have passed if she'd revised.",
+      "If she had revised, she would have passed.",
+      "If she had revised, she'd have passed.",
+      "If she'd revised, she would have passed.",
+      "If she'd revised, she'd have passed."
+     ]
+    },
+    {
+     "task": "If I had seen your message, I had answered.",
+     "answers": [
+      "If I had seen your message, I would have answered.",
+      "If I had seen your message, I'd have answered.",
+      "If I'd seen your message, I would have answered.",
+      "If I'd seen your message, I'd have answered.",
+      "I would have answered if I had seen your message.",
+      "I would have answered if I'd seen your message.",
+      "I'd have answered if I had seen your message.",
+      "I'd have answered if I'd seen your message.",
+      "If I had seen your message, I could have answered.",
+      "If I'd seen your message, I could have answered.",
+      "I could have answered if I had seen your message.",
+      "I could have answered if I'd seen your message."
+     ]
+    },
+    {
+     "task": "If he didn't forget his key yesterday, he wouldn't have been locked out.",
+     "answers": [
+      "If he hadn't forgotten his key yesterday, he wouldn't have been locked out.",
+      "He wouldn't have been locked out if he hadn't forgotten his key yesterday."
+     ]
+    },
+    {
+     "task": "We could have won if we have played as a team.",
+     "answers": [
+      "We could have won if we had played as a team.",
+      "We could have won if we'd played as a team.",
+      "If we had played as a team, we could have won.",
+      "If we'd played as a team, we could have won."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Hätte, wäre, könnte",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+     "answers": [
+      "If I had known that, I would have come.",
+      "If I had known that, I'd have come.",
+      "If I'd known that, I would have come.",
+      "If I'd known that, I'd have come.",
+      "I would have come if I had known that.",
+      "I would have come if I'd known that.",
+      "I'd have come if I had known that.",
+      "I'd have come if I'd known that.",
+      "If I had known, I would have come.",
+      "If I had known, I'd have come.",
+      "If I'd known, I would have come.",
+      "If I'd known, I'd have come.",
+      "I would have come if I had known.",
+      "I would have come if I'd known.",
+      "I'd have come if I had known.",
+      "I'd have come if I'd known.",
+      "If I had known this, I would have come.",
+      "If I had known this, I'd have come.",
+      "If I'd known this, I would have come.",
+      "If I'd known this, I'd have come.",
+      "I would have come if I had known this.",
+      "I would have come if I'd known this.",
+      "I'd have come if I had known this.",
+      "I'd have come if I'd known this."
+     ]
+    },
+    {
+     "task": "Wenn du mich gefragt hättest, hätte ich dir geholfen.",
+     "answers": [
+      "If you had asked me, I would have helped you.",
+      "If you had asked me, I'd have helped you.",
+      "If you'd asked me, I would have helped you.",
+      "If you'd asked me, I'd have helped you.",
+      "I would have helped you if you had asked me.",
+      "I would have helped you if you'd asked me.",
+      "I'd have helped you if you had asked me.",
+      "I'd have helped you if you'd asked me."
+     ]
+    },
+    {
+     "task": "Wir hätten den Bus nicht verpasst, wenn wir früher aufgestanden wären.",
+     "answers": [
+      "We wouldn't have missed the bus if we had got up earlier.",
+      "We wouldn't have missed the bus if we'd got up earlier.",
+      "If we had got up earlier, we wouldn't have missed the bus.",
+      "If we'd got up earlier, we wouldn't have missed the bus."
+     ]
+    },
+    {
+     "task": "Was hättest du an meiner Stelle getan?",
+     "answers": [
+      "What would you have done in my place?",
+      "What would you have done in my position?",
+      "What would you have done in my shoes?",
+      "What would you have done if you had been me?",
+      "What would you have done if you'd been me?",
+      "What would you have done if you were me?"
+     ]
+    },
+    {
+     "task": "Wenn es nicht geregnet hätte, hätten wir draußen gefeiert.",
+     "answers": [
+      "If it hadn't rained, we would have celebrated outside.",
+      "If it hadn't rained, we'd have celebrated outside.",
+      "We would have celebrated outside if it hadn't rained.",
+      "We'd have celebrated outside if it hadn't rained.",
+      "If it hadn't rained, we would have celebrated outdoors.",
+      "If it hadn't rained, we'd have celebrated outdoors.",
+      "We would have celebrated outdoors if it hadn't rained.",
+      "We'd have celebrated outdoors if it hadn't rained.",
+      "If it hadn't rained, we would have had a party outside.",
+      "If it hadn't rained, we'd have had a party outside.",
+      "We would have had a party outside if it hadn't rained.",
+      "We'd have had a party outside if it hadn't rained."
+     ]
+    },
+    {
+     "task": "Sie hätte gewinnen können, wenn sie mehr geübt hätte.",
+     "answers": [
+      "She could have won if she had practised more.",
+      "She could have won if she'd practised more.",
+      "If she had practised more, she could have won.",
+      "If she'd practised more, she could have won.",
+      "She could have won if she had trained more.",
+      "She could have won if she'd trained more.",
+      "If she had trained more, she could have won.",
+      "If she'd trained more, she could have won.",
+      "She might have won if she had practised more.",
+      "She might have won if she'd practised more.",
+      "If she had practised more, she might have won.",
+      "If she'd practised more, she might have won.",
+      "She might have won if she had trained more.",
+      "She might have won if she'd trained more.",
+      "If she had trained more, she might have won.",
+      "If she'd trained more, she might have won."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welcher if-Satz-Typ?",
+   "instruction": "Ordne jeden Satz dem passenden Typ zu.",
+   "categories": [
+    "Typ I",
+    "Typ II",
+    "Typ III"
+   ],
+   "items": [
+    {
+     "text": "If it rains, we'll stay in.",
+     "cat": 0
+    },
+    {
+     "text": "If I had wings, I'd fly to school.",
+     "cat": 1
+    },
+    {
+     "text": "If you'd asked, I'd have helped.",
+     "cat": 2
+    },
+    {
+     "text": "If she finds your key, she'll text you.",
+     "cat": 0
+    },
+    {
+     "text": "If I were the mayor, I'd build a skate park.",
+     "cat": 1
+    },
+    {
+     "text": "If they'd hurried, they'd have caught it.",
+     "cat": 2
+    },
+    {
+     "text": "If you're hungry later, I'll make toast.",
+     "cat": 0
+    },
+    {
+     "text": "If he knew the answer, he'd tell us.",
+     "cat": 1
+    },
+    {
+     "text": "If we'd known, we'd have brought a present.",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Noch mehr verpasste Chancen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "If the shop had been open, we would buy some ice cream then.",
+     "wrong": [
+      7,
+      8
+     ],
+     "answers": [
+      "would have bought",
+      "could have bought",
+      "might have bought"
+     ]
+    },
+    {
+     "sentence": "If she has seen the sign, she would have stopped.",
+     "wrong": 2,
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "We wouldn't have been late if we didn't miss the bus.",
+     "wrong": [
+      7,
+      8
+     ],
+     "answers": [
+      "hadn't missed",
+      "had not missed"
+     ]
+    },
+    {
+     "sentence": "If I had knew your number, I would have texted you.",
+     "wrong": 3,
+     "answers": [
+      "known"
+     ]
+    },
+    {
+     "sentence": "Sam would have enjoyed the trip if he would have come.",
+     "wrong": [
+      8,
+      10
+     ],
+     "answers": [
+      "had come"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen und längere Sätze",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "If you had been there, what would you have said?",
+    "If the wind had changed, the flames might have reached our shed.",
+    "If they had listened to the weather report, they would have stayed in the harbour.",
+    "What would have happened to the hamster without you?",
+    "If I had caught my usual train, I might have missed Aisha completely."
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Past Perfect im if-Satz",
+   "would have im Hauptsatz"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Beide Hälften, auch verneint",
+   "Fragen zur Vergangenheit"
+  ],
+  "schwer": [
+   "",
+   "",
+   "could und might",
+   "Mit Passiv"
+  ],
+  "profi": [
+   "",
+   "Ohne if: Had, but for, without"
+  ]
+ }
 }

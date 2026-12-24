@@ -14,11 +14,11 @@
    "correctIndex": 1
   },
   {
-   "question": "What is special about the red pandas?",
+   "question": "What does Tom say about the red pandas?",
    "options": [
     "They eat meat and fish every day",
-    "They only eat fresh bamboo",
-    "They are very large",
+    "They are very picky about their food",
+    "They are the largest animals in the park",
     "They sleep all day"
    ],
    "correctIndex": 1
@@ -50,6 +50,26 @@
     "Feeding giraffes",
     "Working on Christmas Day",
     "Talking to visitors"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why is it important for Tom to watch how the animals move in the morning?",
+   "options": [
+    "He wants to teach them new tricks",
+    "Visitors pay to watch this",
+    "He can see if an animal might be ill",
+    "He has to count how much they weigh"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Red pandas are \"very fussy\". What does \"fussy\" mean?",
+   "options": [
+    "Very hungry all the time",
+    "Very friendly to people",
+    "Difficult to please",
+    "Extremely fast"
    ],
    "correctIndex": 2
   }
@@ -118,6 +138,48 @@
   {
    "question": "Tom says zoos are not only about entertainment. Explain what he means.",
    "sample": "He means that zoos also protect endangered animals, for example by breeding them, so that they do not die out."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "zookeeper",
+   "de": "Tierpfleger/in"
+  },
+  {
+   "en": "wildlife",
+   "de": "Tierwelt (wildlife park = Wildpark)"
+  },
+  {
+   "en": "healthy",
+   "de": "gesund"
+  },
+  {
+   "en": "responsible",
+   "de": "verantwortlich"
+  },
+  {
+   "en": "fussy",
+   "de": "wählerisch"
+  },
+  {
+   "en": "enclosures",
+   "de": "Gehege"
+  },
+  {
+   "en": "containers",
+   "de": "Behälter"
+  },
+  {
+   "en": "endangered",
+   "de": "vom Aussterben bedroht"
+  },
+  {
+   "en": "breeding",
+   "de": "Zucht"
+  },
+  {
+   "en": "visitors",
+   "de": "Besucher"
   }
  ]
 }

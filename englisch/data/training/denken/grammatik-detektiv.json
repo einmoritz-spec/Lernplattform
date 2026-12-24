@@ -8,29 +8,47 @@
     {
      "question": "Satz A: 'I have lost my keys.' Satz B: 'I lost my keys yesterday.' Was ist der Unterschied?",
      "options": [
-      "Satz A betont die gegenwärtige Auswirkung, Satz B nennt nur den vergangenen Zeitpunkt.",
-      "Satz A und Satz B bedeuten genau dasselbe.",
-      "Satz B ist grammatisch falsch."
+      "A: Die Schlüssel fehlen jetzt noch. B: Nur das Ereignis von gestern zählt.",
+      "A: Der Verlust ist länger her als bei B. B: Er ist gerade erst passiert.",
+      "A: Die Schlüssel sind wieder da. B: Sie sind noch immer weg."
      ],
      "correctIndex": 0
     },
     {
      "question": "Satz A: 'She has lived here for ten years.' Satz B: 'She lived here for ten years.' Was ist der Unterschied?",
      "options": [
-      "Kein Unterschied, beide sind austauschbar.",
-      "Satz A: Sie wohnt noch heute hier. Satz B: Sie wohnt nicht mehr hier.",
-      "Satz B ist die höflichere Form."
+      "A: Sie ist schon ausgezogen. B: Sie wohnt noch immer hier.",
+      "A: Sie wohnt noch hier. B: Sie wohnt nicht mehr hier.",
+      "A: Sie will zehn Jahre bleiben. B: Sie ist zehn Jahre geblieben."
      ],
      "correctIndex": 1
     },
     {
      "question": "Satz A: 'Have you ever been to Paris?' Satz B: 'Did you go to Paris last year?' Was ist der Unterschied?",
      "options": [
-      "Satz A fragt nach Lebenserfahrung ohne festen Zeitpunkt, Satz B fragt nach einem konkreten Ereignis.",
-      "Satz B ist die formellere Frage.",
-      "Es gibt keinen Bedeutungsunterschied."
+      "A fragt nach einer Reise, die noch läuft, B nach einer geplanten.",
+      "A fragt nach dem letzten Besuch, B nach allen Besuchen bisher.",
+      "A fragt nach der Lebenserfahrung, B nach einem bestimmten Zeitraum."
      ],
-     "correctIndex": 0
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'Sam has gone to Rome.' Satz B: 'Sam has been to Rome.' Was ist der Unterschied?",
+     "options": [
+      "A: Sam war dort und ist zurück. B: Er ist noch dort.",
+      "A: Sam ist noch unterwegs oder dort. B: Er war dort und ist zurück.",
+      "A: Sam plant die Reise. B: Er hat sie abgesagt."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'It has rained a lot this week.' Satz B: 'It rained a lot last week.' Was ist der Unterschied?",
+     "options": [
+      "A: Es regnet gerade jetzt. B: Es regnet jede Woche.",
+      "A: Es regnete nur an einem Tag. B: Es regnete an allen Tagen.",
+      "A: Die Woche läuft noch. B: Die Woche ist vorbei."
+     ],
+     "correctIndex": 2
     }
    ]
   },
@@ -40,29 +58,47 @@
     {
      "question": "Satz A: 'I play football every Saturday.' Satz B: 'I am playing football right now.' Was ist der Unterschied?",
      "options": [
-      "Satz A beschreibt eine Gewohnheit, Satz B eine Handlung im Moment des Sprechens.",
-      "Beide Sätze beschreiben dieselbe Zeit.",
-      "Satz A ist unhöflich formuliert."
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "Satz A: 'If I have time, I will help you.' (Typ I) Satz B: 'If I had time, I would help you.' (Typ II) Was ist der Unterschied?",
-     "options": [
-      "Kein Unterschied — beide sind realistisch gemeint.",
-      "Satz A beschreibt eine realistische Bedingung, Satz B eine unwahrscheinliche/hypothetische.",
-      "Satz B bezieht sich auf die Vergangenheit."
+      "A beschreibt etwas, das gerade passiert, B eine Gewohnheit.",
+      "A beschreibt eine Gewohnheit, B etwas, das gerade passiert.",
+      "A beschreibt die Vergangenheit, B einen Plan für die Zukunft."
      ],
      "correctIndex": 1
     },
     {
+     "question": "Satz A: 'If I have time, I will help you.' (Typ I) Satz B: 'If I had time, I would help you.' (Typ II) Was ist der Unterschied?",
+     "options": [
+      "A stellt sich Zeit nur vor, B hält sie für gut möglich.",
+      "A meint die Zukunft, B eine verpasste Chance in der Vergangenheit.",
+      "A hält Zeit für gut möglich, B stellt sie sich nur vor."
+     ],
+     "correctIndex": 2
+    },
+    {
      "question": "Satz A: 'She is working in London this year.' Satz B: 'She works in London.' Was ist der Unterschied?",
      "options": [
-      "Satz A betont, dass es vorübergehend ist, Satz B klingt nach einer dauerhaften Tatsache.",
-      "Satz B ist grammatisch falsch.",
-      "Es gibt keinen Bedeutungsunterschied."
+      "A klingt vorübergehend, B nach einem dauerhaften Zustand.",
+      "A klingt dauerhaft, B nach einer kurzen Ausnahme.",
+      "A meint nächstes Jahr, B meint nur den heutigen Tag."
      ],
      "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'He always leaves his shoes in the hall.' Satz B: 'He's always leaving his shoes in the hall.' Was ist der Unterschied?",
+     "options": [
+      "A stellt nur fest, B klingt genervt.",
+      "A klingt genervt, B stellt nur fest.",
+      "A meint früher, B meint nur heute."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'I think you're right.' Satz B: 'I'm thinking about your idea.' Was ist der Unterschied?",
+     "options": [
+      "A: Es ist eine Vermutung. B: Es ist ein fester Entschluss.",
+      "A: think heißt „meinen“. B: think heißt „nachdenken“.",
+      "A: Die Meinung ist vorbei. B: Sie beginnt erst morgen."
+     ],
+     "correctIndex": 1
     }
    ]
   },
@@ -72,11 +108,11 @@
     {
      "question": "Satz A: 'I have a few friends.' Satz B: 'I have few friends.' Was ist der Unterschied?",
      "options": [
-      "Satz A klingt positiv („ein paar“), Satz B klingt negativ („kaum welche“).",
-      "Satz A und B bedeuten genau dasselbe.",
-      "Satz B ist grammatisch falsch."
+      "A: kaum welche (negativ). B: ein paar (positiv).",
+      "A: sehr viele. B: nur ein paar.",
+      "A: ein paar (positiv). B: kaum welche (negativ)."
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
      "question": "Satz A: 'The police are here.' Satz B: 'The police is here.' Welcher Satz ist richtig?",
@@ -120,22 +156,22 @@
    "title": "Fragen, Passiv und Modalverben",
    "items": [
     {
-     "question": "Satz A: 'She must be at home.' Satz B: 'She has to be at home.' Was ist der Unterschied?",
+     "question": "Satz A: 'She must be at home – her light is on.' Satz B: 'She has to be at home by ten.' Was drücken die beiden Sätze aus?",
      "options": [
-      "A: Ich vermute es. B: Sie ist dazu verpflichtet.",
-      "A und B bedeuten dasselbe.",
-      "A ist ein Verbot, B eine Bitte."
+      "A ist eine Vermutung, B eine Pflicht.",
+      "A ist eine Pflicht, B eine Vermutung.",
+      "A ist eine Bitte, B ein Verbot."
      ],
      "correctIndex": 0
     },
     {
      "question": "Satz A: 'The window was broken by Tom.' Satz B: 'Tom broke the window.' Was ist der Unterschied?",
      "options": [
-      "Bedeutung gleich, aber A betont das Fenster (Passiv), B betont Tom (Aktiv).",
-      "A ist in der Zukunft, B in der Vergangenheit.",
-      "A ist falsch."
+      "A sagt, dass Tom es war, B lässt offen, wer es war.",
+      "Inhalt gleich; A rückt das Fenster in den Blick, B Tom.",
+      "A beschreibt einen Zustand heute, B ein früheres Ereignis."
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
      "question": "Satz A: 'Who did call you?' Satz B: 'Who called you?' Welcher Satz ist die normale Frage nach dem Subjekt?",
@@ -149,18 +185,245 @@
     {
      "question": "Satz A: 'You should see a doctor.' Satz B: 'You must see a doctor.' Was ist der Unterschied?",
      "options": [
-      "A ist ein Rat, B ist dringender / eine Pflicht.",
-      "A ist ein Verbot, B ein Rat.",
-      "Kein Unterschied."
+      "A ist ein Rat, B klingt dringend und fast verpflichtend.",
+      "A ist ein strenger Befehl, B ein vorsichtiger Vorschlag.",
+      "A meint die Zukunft, B die Vergangenheit."
      ],
      "correctIndex": 0
     },
     {
      "question": "Satz A: 'I used to smoke.' Satz B: 'I am used to smoking.' Was ist der Unterschied?",
      "options": [
-      "A: früher tat ich es regelmäßig. B: ich bin daran gewöhnt.",
-      "A und B bedeuten dasselbe.",
-      "A ist Zukunft, B Vergangenheit."
+      "A: Ich bin daran gewöhnt. B: eine frühere Gewohnheit.",
+      "A: eine frühere Gewohnheit. B: Ich bin daran gewöhnt.",
+      "A: Ich habe es einmal versucht. B: Ich tue es gerade jetzt."
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Zukunftsformen",
+   "items": [
+    {
+     "question": "Satz A: 'I'm going to study medicine.' Satz B: 'I'll help you with that bag.' Was ist der Unterschied?",
+     "options": [
+      "A ist eine spontane Entscheidung, B ein alter Plan.",
+      "A ist ein Versprechen an andere, B eine Vorhersage.",
+      "A ist ein vorher gefasster Plan, B eine spontane Entscheidung."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'The train leaves at 6.45.' Satz B: 'I'm meeting Lea at 6.45.' Was ist der Unterschied?",
+     "options": [
+      "A folgt einem Fahrplan, B ist eine private Verabredung.",
+      "A ist eine private Verabredung, B folgt einem Fahrplan.",
+      "A passiert gerade jetzt, B ist schon vorbei."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'Look at those clouds! It's going to pour.' Satz B: 'I expect it will rain next month.' Was ist der Unterschied?",
+     "options": [
+      "A ist eine vage Vermutung, B stützt sich auf sichtbare Zeichen.",
+      "A stützt sich auf sichtbare Zeichen, B ist eine Vermutung.",
+      "A ist ein Wunsch, B ein Befehl."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'This time tomorrow I'll be flying to Oslo.' Satz B: 'By this time tomorrow I'll have landed in Oslo.' Was ist der Unterschied?",
+     "options": [
+      "A: Der Flug ist beendet. B: mitten im Flug.",
+      "A: Der Flug ist geplant. B: Der Flug fällt aus.",
+      "A: mitten im Flug. B: Der Flug ist dann schon beendet."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'I'll have finished at five.' Satz B: 'I'll be finishing at five.' Was ist der Unterschied?",
+     "options": [
+      "A: Um fünf bin ich fertig. B: Um fünf bin ich gerade am Abschließen.",
+      "A: Um fünf fange ich an. B: Um fünf bin ich längst fertig.",
+      "Beide bedeuten: Ich fange um fünf an."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Passiv, Kausativ und indirekte Rede (Klasse 9–10)",
+   "items": [
+    {
+     "question": "Satz A: 'I cut my hair yesterday.' Satz B: 'I had my hair cut yesterday.' Was ist der Unterschied?",
+     "options": [
+      "A: Jemand hat es für mich getan. B: Ich habe selbst geschnitten.",
+      "A: Ich habe selbst geschnitten. B: Jemand hat es für mich getan.",
+      "A: nur ein Plan. B: Es ist wirklich passiert."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'He said, 'I'm tired.'' Satz B: 'He said he had been tired.' Was ist der Unterschied?",
+     "options": [
+      "B ist die wörtlich gleiche Wiedergabe von A.",
+      "B meint, dass er erst später müde wurde.",
+      "B meint eine Müdigkeit, die schon vor dem Sagen bestand."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'She told me to wait.' Satz B: 'She told me she would wait.' Was ist der Unterschied?",
+     "options": [
+      "A: Ich sollte warten. B: Sie selbst wollte warten.",
+      "A: Sie selbst wollte warten. B: Ich sollte warten.",
+      "A: eine Bitte um Geduld. B: eine Absage an mich."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'The bridge is being repaired.' Satz B: 'The bridge has been repaired.' Was ist der Unterschied?",
+     "options": [
+      "A: Die Arbeiten sind fertig. B: Sie laufen noch.",
+      "A: Die Arbeiten laufen noch. B: Sie sind abgeschlossen.",
+      "A: nur geplant. B: abgesagt."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'The road was closed when we arrived.' Satz B: 'The road was being closed when we arrived.' Was ist der Unterschied?",
+     "options": [
+      "A: Man sperrte sie gerade. B: Sie war schon zu.",
+      "A: Sie wurde erst später gesperrt. B: Sie war wieder offen.",
+      "A: Sie war schon zu. B: Man sperrte sie gerade."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'He was made to apologise.' Satz B: 'He was allowed to apologise.' Was ist der Unterschied?",
+     "options": [
+      "A: Er wurde gezwungen. B: Er durfte es.",
+      "A: Er durfte es. B: Er wurde gezwungen.",
+      "A: Er tat es freiwillig. B: Er weigerte sich."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Feine Unterschiede bei Modalverben",
+   "items": [
+    {
+     "question": "Satz A: 'You needn't have bought milk.' Satz B: 'You didn't need to buy milk.' Was ist der Unterschied?",
+     "options": [
+      "A: Du hast nicht gekauft. B: Du hast unnötig gekauft.",
+      "A: Du hast unnötig gekauft. B: Ob du gekauft hast, bleibt offen.",
+      "A: Du durftest nicht kaufen. B: Du solltest kaufen."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'He can't have seen us.' Satz B: 'He may not have seen us.' Was ist der Unterschied?",
+     "options": [
+      "A: vielleicht nicht. B: ausgeschlossen.",
+      "A: Er durfte nicht. B: Er wollte nicht.",
+      "A: ausgeschlossen. B: vielleicht nicht."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'I could swim when I was five.' Satz B: 'I was able to swim to the shore in spite of the storm.' Was ist der Unterschied?",
+     "options": [
+      "A: allgemeine Fähigkeit. B: in einer bestimmten Lage geschafft.",
+      "A: einmalige Leistung. B: allgemeine Fähigkeit.",
+      "A: eine Erlaubnis. B: eine Pflicht."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'You may leave now.' Satz B: 'You might leave now.' Was ist der Unterschied?",
+     "options": [
+      "A vermutet nur, B erteilt eine strenge Anweisung.",
+      "A erlaubt es, B klingt wie ein vorsichtiger Vorschlag.",
+      "A verbietet es, B erlaubt es ausdrücklich."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'I would rather you didn't smoke.' Satz B: 'I would rather not smoke.' Was ist der Unterschied?",
+     "options": [
+      "A: Ich selbst möchte nicht. B: Ich bitte dich darum.",
+      "A: Du hast früher nicht geraucht. B: Ich habe aufgehört.",
+      "A: Ich bitte dich, nicht zu rauchen. B: Ich selbst möchte nicht."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'It's time we left.' Satz B: 'It's time for us to leave.' Was ist der Unterschied?",
+     "options": [
+      "A klingt, als wären wir schon zu spät dran; B ist neutraler.",
+      "A redet über die Vergangenheit, B über die Zukunft.",
+      "A ist eine Frage, B eine Weigerung."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Kleine Wörter, große Wirkung",
+   "items": [
+    {
+     "question": "Satz A: 'The students who had revised passed.' Satz B: 'The students, who had revised, passed.' Was ist der Unterschied?",
+     "options": [
+      "A: Alle hatten gelernt. B: Nur ein Teil hatte gelernt.",
+      "A: Nur ein Teil hatte gelernt. B: Alle hatten gelernt.",
+      "A: Niemand hatte gelernt. B: Alle sind durchgefallen."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'Only Anna invited Ben.' Satz B: 'Anna invited only Ben.' Was ist der Unterschied?",
+     "options": [
+      "A: Anna lud niemand anderen ein. B: Niemand außer Anna lud ihn ein.",
+      "A: Anna lud ihn einmal ein. B: Ben kam als Einziger.",
+      "A: Niemand außer Anna lud ihn ein. B: Anna lud niemand anderen ein."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'I didn't go because I was tired. I went to bed early.' Satz B: 'I didn't go because I was tired. I went because Mia asked me.' Was bedeutet das jeweils?",
+     "options": [
+      "A: Müdigkeit ist der Grund fürs Wegbleiben. B: Ich ging doch, aber aus anderem Grund.",
+      "A: Ich ging trotzdem. B: Ich blieb wegen Mia zu Hause.",
+      "In beiden Fällen bin ich zu Hause geblieben."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'Hardly anyone came.' Satz B: 'Not everyone came.' Was ist der Unterschied?",
+     "options": [
+      "A: fast alle. B: überhaupt niemand.",
+      "A: fast niemand. B: die meisten vielleicht schon, aber nicht alle.",
+      "A: Es kam eine Person. B: Es kam keine."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'He is a little more careful now.' Satz B: 'He is little more than a child.' Was ist der Unterschied?",
+     "options": [
+      "A: kaum vorsichtiger. B: ein bisschen älter als ein Kind.",
+      "A: viel vorsichtiger. B: schon lange erwachsen.",
+      "A: etwas vorsichtiger. B: kaum mehr als ein Kind."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Satz A: 'The talk was quite good.' Satz B: 'The talk was absolutely brilliant.' Was ist der Unterschied?",
+     "options": [
+      "Britisch: A lobt nur mäßig, B lobt begeistert.",
+      "A ist das stärkere Lob, B klingt zurückhaltend.",
+      "A ist Tadel, B ist ironisch gemeint und negativ."
      ],
      "correctIndex": 0
     }

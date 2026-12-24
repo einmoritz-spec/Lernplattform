@@ -2,62 +2,82 @@
  "title": "Volunteering at the Animal Shelter",
  "grade": 7,
  "listening": true,
- "text": "Every Saturday morning, I volunteer at the local animal shelter with my older sister. We usually arrive at nine o'clock and start by cleaning the dogs' cages and giving them fresh water.\n\nAfter that, our favourite job is walking the dogs in the small park behind the shelter. Some of the dogs have been there for months because nobody has adopted them yet, so we try to give them extra attention and love.\n\nLast Saturday, a young couple came to the shelter and finally adopted an old dog called Rusty, who had been waiting the longest. Everyone at the shelter was so happy for him. My sister and I both cried a little bit, but this time because we were so happy, not sad.",
+ "text": "Oliver: Good afternoon, this is School Radio, and today I'm talking to Ava from Year 7. Ava, what do you do on Saturday mornings while the rest of us are still in bed?\n\nAva: I volunteer at the animal shelter in Mill Lane with my big sister, Chloe. We usually arrive at nine o'clock.\n\nOliver: What's the first job?\n\nAva: Cleaning! We clean the dogs' cages and give them fresh water. It doesn't smell very nice, to be honest.\n\nOliver: Yuck. So why do you go?\n\nAva: Because after that, we get the best job: walking the dogs in the little park behind the shelter. I'm not allowed to take the big ones, because I'm only twelve, so Chloe takes those and I take the small ones.\n\nOliver: Do the dogs stay there for a long time?\n\nAva: Some find a new home after a week. Others wait for months, so we try to give them extra attention. There was an old dog called Rusty. He had been there for almost a year. People always walked past him because he had only one ear and he slept a lot.\n\nOliver: What happened to him?\n\nAva: Last Saturday, a young couple came in. They wanted a puppy. But Rusty woke up, walked over and put his head on the woman's shoe. And that was it! They took him home the same day.\n\nOliver: Wow! How did you feel?\n\nAva: Chloe and I both cried. But this time it was because we were happy. I miss him a bit, though.\n\nOliver: Can our listeners help?\n\nAva: Yes! You can't walk dogs until you're twelve, but the shelter always needs old towels and blankets. Just bring them on a Saturday.",
  "questions": [
   {
-   "question": "What time do they usually arrive at the shelter?",
+   "question": "Who is Ava talking to?",
    "options": [
-    "Eight o'clock",
-    "Nine o'clock",
-    "Ten o'clock",
-    "Noon"
+    "A vet who works at the animal shelter",
+    "A presenter on a school programme",
+    "Her big sister",
+    "A young couple"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What is their favourite job at the shelter?",
+   "question": "What does Ava say about the first job?",
    "options": [
-    "Cleaning cages",
-    "Walking the dogs",
-    "Feeding cats",
-    "Answering phones"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "What happened to Rusty last Saturday?",
-   "options": [
-    "He ran away from the shelter",
-    "He got sick",
-    "He was finally adopted",
-    "He had puppies"
+    "It is her favourite one",
+    "It is very quick",
+    "It is not very pleasant",
+    "It is only for adults"
    ],
    "correctIndex": 2
   },
   {
-   "question": "Why did the sisters cry at the end?",
+   "question": "Why does Chloe walk the big dogs?",
    "options": [
-    "Because they were sad",
-    "Because they were happy",
-    "Because Rusty was sick",
-    "Because they had to leave"
+    "She likes them more",
+    "Ava is too young to do it",
+    "The big dogs don't like Ava",
+    "Ava is afraid of them"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why does the text specifically mention that the sisters cried 'because they were happy, not sad'?",
+   "question": "Why did people not choose Rusty?",
    "options": [
-    "To show that the adoption was a joyful moment",
-    "To show that they actually disliked Rusty",
-    "To show that volunteering usually makes them upset",
-    "To show that the shelter was going to close down"
+    "He barked loudly at all the visitors",
+    "He was not very attractive or lively",
+    "He was too expensive",
+    "He bit other dogs"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
+  },
+  {
+   "question": "What had the couple planned to get?",
+   "options": [
+    "An old dog",
+    "A cat",
+    "A very young dog",
+    "Two small dogs"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How does Ava feel about Rusty now?",
+   "options": [
+    "She is worried that he is ill",
+    "She is glad, but misses him a little",
+    "She is glad that she will not see him",
+    "She is angry that he has gone away"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the shelter need from listeners?",
+   "options": [
+    "Money for dog food",
+    "New dog baskets",
+    "Used things to keep the animals warm and dry",
+    "Adults who can train the dogs"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "The narrator volunteers with an older brother.",
+   "question": "Ava goes to the shelter with her older brother.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +86,7 @@
    "correctIndex": 1
   },
   {
-   "question": "They start at nine o'clock.",
+   "question": "Ava and Chloe usually get there at nine.",
    "options": [
     "richtig",
     "falsch",
@@ -75,16 +95,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Their favourite job is walking the dogs.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
-  },
-  {
-   "question": "Rusty was a young dog.",
+   "question": "All the dogs find a home within a week.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +104,25 @@
    "correctIndex": 1
   },
   {
-   "question": "The shelter also has cats.",
+   "question": "Rusty had one ear.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The couple took Rusty home a week later.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The shelter also looks after rabbits.",
    "options": [
     "richtig",
     "falsch",
@@ -105,11 +134,49 @@
  "openQuestions": [
   {
    "question": "Why do you think volunteering, like the sisters do, can be a rewarding experience?",
-   "sample": "Volunteering can be rewarding because you see the direct results of your effort, like Rusty finally being adopted, which must feel very satisfying after weeks of caring for the dogs."
+   "sample": "It is rewarding because you can see that your help makes a difference, for example when a dog like Rusty finds a new home."
   },
   {
    "question": "Would you like to volunteer at an animal shelter? Why or why not?",
    "sample": "Yes, I think I would enjoy it because I like animals and it sounds meaningful to help dogs that don't have a home yet, even though tasks like cleaning cages might not always be fun."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "to volunteer",
+   "de": "ehrenamtlich helfen"
+  },
+  {
+   "en": "animal shelter",
+   "de": "Tierheim"
+  },
+  {
+   "en": "cage",
+   "de": "Käfig, Zwinger"
+  },
+  {
+   "en": "to be allowed to",
+   "de": "dürfen"
+  },
+  {
+   "en": "attention",
+   "de": "Aufmerksamkeit"
+  },
+  {
+   "en": "couple",
+   "de": "Paar"
+  },
+  {
+   "en": "puppy",
+   "de": "Welpe"
+  },
+  {
+   "en": "towel",
+   "de": "Handtuch"
+  },
+  {
+   "en": "blanket",
+   "de": "Decke"
   }
  ]
 }

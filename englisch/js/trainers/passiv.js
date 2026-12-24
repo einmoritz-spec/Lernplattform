@@ -15,6 +15,10 @@ const ACTS = [
   ['catch', 'the thief', 0, 'the police', 1], ['find', 'the keys', 1, 'my brother', 0], ['eat', 'the biscuits', 1, 'the dog', 0],
   ['take', 'the photos', 1, 'a professional photographer', 0], ['cut', 'the grass', 0, 'the gardener', 0], ['break', 'the window', 0, 'a football', 0]
 ];
+// Nicht jede Handlung passt zu jeder Zeit: Einmaliges nicht „every day“, ein Dieb „muss“ nichts stehlen
+const ONCE = ['build', 'write', 'translate', 'design', 'paint'];
+const ONLY_PAST = ['steal', 'break'];
+const fits = (v, tk) => ONLY_PAST.includes(v) ? /past|perfect/.test(tk) : tk === 'present' ? !ONCE.includes(v) && v !== 'find' && v !== 'catch' : tk === 'progressive' ? v !== 'find' : true;
 // Zeitformen: Zeitangabe, Passiv-Form, Aktiv-Form
 const T = {
   present: { name: 'Simple Present', time: ['every day', 'every week', 'every morning', 'regularly'],
@@ -23,7 +27,7 @@ const T = {
     pas: pl => [pl ? 'were' : 'was'], act: v => past(v) },
   perfect: { name: 'Present Perfect', time: ['already', 'just', 'recently'],
     pas: pl => [pl ? 'have been' : 'has been'], act: (v, pl) => `${pl ? 'have' : 'has'} ${pp(v)}` },
-  future: { name: 'will-Future', time: ['tomorrow', 'next week', 'next year'],
+  future: { name: 'will-Future', time: ['tomorrow', 'next week', 'soon'],
     pas: () => ['will be'], act: v => `will ${v}` },
   modal: { name: 'mit Modalverb', time: ['today', 'soon', 'before Friday'], modal: ['must', 'can', 'should'],
     pas: () => ['must be'], act: v => `must ${v}` },
@@ -32,6 +36,10 @@ const T = {
   pastperfect: { name: 'Past Perfect', time: ['before we arrived', 'by the time we got there'],
     pas: () => ['had been'], act: v => `had ${pp(v)}` }
 };
+// Zeitangabe muss zur Handlung passen (eine Brücke baut niemand „gestern“, ein Abendessen kocht niemand „2019“)
+const timeOk = (v, time) => !(/^(build|translate)$/.test(v) && /yesterday|two days ago|tomorrow|^today$/.test(time))
+  && !(v === 'grow' && /tomorrow|^today$|before Friday/.test(time))
+  && !(time === 'in 2019' && !/^(build|translate|write|design|paint|plant|steal)$/.test(v));
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 const pre = time => /^(already|just|recently)$/.test(time);   // steht zwischen Hilfsverb und Partizip
@@ -54,16 +62,16 @@ function active(a, tk, time, modal){
 
 function make(f, recent){
   for(let i = 0; i < 40; i++){
-    const task = pick(f.aufgaben), tk = pick(f.zeiten), a = pick(ACTS), time = pick(T[tk].time), modal = pick(T.modal.modal);
+    const task = pick(f.aufgaben), tk = pick(f.zeiten), a = pick(ACTS.filter(x => fits(x[0], tk))), time = pick(T[tk].time.filter(z => timeOk(a[0], z))), modal = pick(T.modal.modal);
     const P = passive(a, tk, time, modal);
-    const info = `Passiv im ${T[tk].name}: ${tk === 'modal' ? 'Modalverb + be' : T[tk].pas(0)[0]} + 3. Form (${pp(a[0])})`;
+    const info = `Passiv ${tk === 'modal' ? 'mit Modalverb: Modalverb + be' : `im ${T[tk].name}: ${T[tk].pas(0)[0]}`} + 3. Form (${pp(a[0])})`;
     let t;
     if(task === 'luecke') t = { type: 'blanks', sentence: P.gap, blanks: P.blanks };
     if(task === 'umformen'){
       if(!a[3]) continue;
       const right = P.s;
       const wrongs = new Set();
-      const other = Object.keys(T).filter(x => x !== tk && x !== 'perfect');
+      const other = Object.keys(T).filter(x => x !== tk && x !== 'perfect' && !(tk === 'pastperfect' && x === 'past'));
       wrongs.add(passive(a, pick(other), time, modal).s.replace(/ (yesterday|last week|in 2019|two days ago|every day|every week|every morning|regularly|tomorrow|next week|next year|at the moment|right now|today|soon|before Friday|already|just|recently|before we arrived|by the time we got there)(\.)$/, ` ${time}.`));
       wrongs.add(right.replace(` ${pp(a[0])}`, ` ${a[0]}`));
       wrongs.add(`${cap(a[3])} ${T[tk].pas(a[4])[0]} ${pp(a[0])} by ${a[1]} ${time}.`);

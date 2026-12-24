@@ -1,7 +1,7 @@
 {
  "title": "Designer Babies – Should We Edit Our Genes?",
  "grade": 12,
- "text": "In November 2018, the Chinese scientist He Jiankui announced to a shocked world that the first gene-edited babies had been born: twin girls whose DNA he had changed as embryos to make them resistant to HIV. Instead of praise, he received a storm of criticism. Scientists called the experiment reckless and unethical, and a court in China sentenced him to three years in prison. But the question his experiment raised has not gone away: should humans change the genes of future generations?\n\nThe technology that made the experiment possible is called CRISPR-Cas9. Developed in 2012 by the biochemists Jennifer Doudna and Emmanuelle Charpentier, who received the Nobel Prize in Chemistry for it in 2020, it works like a pair of molecular scissors. Scientists can cut DNA at a precise point and remove, repair or replace a section of a gene. Compared with older methods, CRISPR is cheap, fast and relatively easy to use – which is exactly what makes it so promising and so worrying.\n\nThe promises are enormous. Thousands of diseases, such as cystic fibrosis or sickle cell anaemia, are caused by a single faulty gene. In 2023, the UK became the first country to approve a CRISPR-based treatment for sickle cell disease, in which a patient's own blood cells are edited outside the body and then returned. Such changes affect only the patient and are not passed on to their children. Few people object to them.\n\nEditing embryos is a different matter. Changes made at this early stage would be passed on to all future generations. Supporters argue that it could free families from hereditary diseases for ever: if we can prevent a child from suffering, isn't it our duty to do so? Critics warn that the technology is not yet safe; \"off-target\" cuts could cause new, unknown diseases. And they fear a slippery slope: from preventing illness to choosing eye colour, height or intelligence. Would rich parents be able to buy their children advantages, creating a new genetic class divide? And what would it mean for people with disabilities if society came to see their lives as \"mistakes\" that could have been edited away?\n\nMany countries, including Germany, currently forbid editing the genes of embryos that are meant to grow into babies. But laws differ, and science moves fast. As Jennifer Doudna herself has said, the question is no longer whether we can change the human genome, but how – and whether – we should.",
+ "text": "In November 2018, the Chinese scientist He Jiankui announced to a shocked world that the first gene-edited babies had been born: twin girls whose DNA he had changed when they were embryos in an attempt to make them resistant to HIV. Instead of praise, he received a storm of criticism. Scientists called the experiment reckless and unethical, and a court in China sentenced him to three years in prison. But the question his experiment raised has not gone away: should humans change the genes of future generations?\n\nThe technology that made the experiment possible is called CRISPR-Cas9. Developed in 2012 by the biochemists Jennifer Doudna and Emmanuelle Charpentier, who received the Nobel Prize in Chemistry for it in 2020, it works like a pair of molecular scissors. Scientists can cut DNA at a precise point and remove, repair or replace a section of a gene. Compared with older methods, CRISPR is cheap, fast and relatively easy to use – which is exactly what makes it so promising and so worrying.\n\nThe promises are enormous. Thousands of diseases, such as cystic fibrosis or sickle cell anaemia, are caused by a single faulty gene. In 2023, the UK became the first country to approve a CRISPR-based treatment for sickle cell disease, in which a patient's own blood cells are edited outside the body and then returned. Such changes affect only the patient and are not passed on to their children. Few people object to them.\n\nEditing embryos is a different matter. Changes made at this early stage would be passed on to all future generations. Supporters argue that it could free families from hereditary diseases for ever: if we can prevent a child from suffering, isn't it our duty to do so? Critics warn that the technology is not yet safe; \"off-target\" cuts could cause new, unknown diseases. And they fear a slippery slope: from preventing illness to choosing eye colour, height or intelligence. Would rich parents be able to buy their children advantages, creating a new genetic class divide? And what would it mean for people with disabilities if society came to see their lives as \"mistakes\" that could have been edited away?\n\nMany countries, including Germany, currently forbid editing the genes of embryos that are meant to grow into babies. But laws differ, and science moves fast. Jennifer Doudna herself has repeatedly called for a broad public debate: the question is no longer whether we can change the human genome, but whether we should.",
  "questions": [
   {
    "question": "Why was He Jiankui sentenced to prison?",
@@ -47,9 +47,39 @@
    "question": "What is Doudna's point at the end?",
    "options": [
     "Gene editing will never be possible",
-    "The real question is how and whether to use it",
+    "The real question is whether we should do it",
     "Germany should allow every kind of experiment",
     "Science should stop all research on genes"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the author compare CRISPR to 'a pair of molecular scissors'?",
+   "options": [
+    "To make a complicated technique easy to imagine",
+    "To show that the method is dangerous and primitive",
+    "To suggest that surgeons use metal tools to cut genes",
+    "To prove that the technique was invented by accident"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Which word best describes the tone of the fourth paragraph?",
+   "options": [
+    "Mocking",
+    "Enthusiastic",
+    "Balanced",
+    "Indifferent"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What can be concluded about treating a patient's own blood cells?",
+   "options": [
+    "It is illegal in the UK because it changes human genes",
+    "It is less controversial because the changes are not inherited",
+    "It protects the patient's future children from the disease",
+    "It is only used for healthy people who want to be stronger"
    ],
    "correctIndex": 1
   }
@@ -118,6 +148,76 @@
   {
    "question": "\"If we can prevent a child from suffering, isn't it our duty to do so?\" Discuss.",
    "sample": "This argument is strong because it is hard to justify letting a child suffer from a serious disease if it could be prevented. However, the technology is not yet safe, and once we accept editing for health, it may become difficult to draw a line before \"designer babies\". In addition, there are already alternatives such as embryo screening. In my opinion, editing embryos should remain forbidden until it is safe and clear international rules exist."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "criticism",
+   "de": "Kritik"
+  },
+  {
+   "en": "reckless",
+   "de": "leichtsinnig, verantwortungslos"
+  },
+  {
+   "en": "unethical",
+   "de": "unethisch, moralisch verwerflich"
+  },
+  {
+   "en": "sentenced",
+   "de": "verurteilt"
+  },
+  {
+   "en": "scissors",
+   "de": "Schere"
+  },
+  {
+   "en": "precise",
+   "de": "genau, präzise"
+  },
+  {
+   "en": "promising",
+   "de": "vielversprechend"
+  },
+  {
+   "en": "diseases",
+   "de": "Krankheiten"
+  },
+  {
+   "en": "hereditary",
+   "de": "erblich"
+  },
+  {
+   "en": "suffering",
+   "de": "Leiden"
+  },
+  {
+   "en": "generations",
+   "de": "Generationen"
+  },
+  {
+   "en": "disabilities",
+   "de": "Behinderungen"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline what the text says about the CRISPR technology and its possible uses.",
+   "words": "ca. 150 Wörter",
+   "sample": "CRISPR-Cas9 is a method of gene editing that was developed in 2012 by Jennifer Doudna and Emmanuelle Charpentier, who later received the Nobel Prize in Chemistry. It acts like tiny scissors that can cut DNA at an exact point, so that scientists can remove, repair or replace parts of a gene. Compared with earlier techniques, it is cheap, quick and fairly simple.<br><br>The text describes two main uses. First, CRISPR can treat patients who are already ill. For example, the UK has approved a therapy for sickle cell disease in which blood cells are changed outside the body. These changes are not inherited. Second, embryos could be edited. This might free families from hereditary illnesses, but all later generations would carry the changes. Germany and many other countries currently forbid this for embryos intended to develop into babies."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author presents the arguments for and against editing embryos and tries to involve the reader.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author treats the controversy carefully and lets both sides speak. The paragraph begins with the clear statement that editing embryos 'is a different matter', which separates it from the accepted treatment of patients and signals that the difficult part is about to start.<br><br>Supporters are presented first. Their claim that the method could end hereditary diseases 'for ever' is hopeful, and the question 'isn't it our duty to do so?' appeals to the reader's sense of responsibility. It is difficult to answer no to a suffering child.<br><br>The critics then receive more space. Technical terms such as 'off-target' cuts make their safety concerns sound well founded. The metaphor of a 'slippery slope' and the list 'eye colour, height or intelligence' show how one step could lead to the next. Two further rhetorical questions ask about a 'genetic class divide' and about people with disabilities. Putting 'mistakes' in inverted commas shows that the author distances himself or herself from such a judgement.<br><br>The author never states a final opinion. Nevertheless, the order and number of the warnings suggest a cautious attitude, while the questions encourage readers to form their own view."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Write a letter to the editor of a newspaper in which you take a position on whether scientists alone should decide about the limits of genetic engineering.",
+   "words": "ca. 200 Wörter",
+   "sample": "Dear Editor,<br><br>Your recent article on gene editing raises a question that concerns all of us: who should draw the line? In my view, it must not be scientists alone.<br><br>Of course, we need their expertise. Only researchers can tell us what a method can do, how often it goes wrong and which promises are unrealistic. A law made without this knowledge could block treatments that would help seriously ill people.<br><br>However, science can explain what is possible, not what is right. Whether society accepts children whose genes have been designed is a question of values. It affects parents, doctors, people with disabilities and generations not yet born. Furthermore, researchers may be under pressure to be first, as the case of He Jiankui shows, and companies hope to earn money.<br><br>I therefore suggest that parliament should make the rules after consulting experts, ethics committees and ordinary citizens. Such a debate takes time, but it is time well spent. Schools could help by discussing these issues in biology and ethics lessons. Since genes do not stop at national borders, international agreements are needed as well.<br><br>Yours faithfully,\nA concerned student"
   }
  ]
 }

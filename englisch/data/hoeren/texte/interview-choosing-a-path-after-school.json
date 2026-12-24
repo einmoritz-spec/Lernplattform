@@ -5,59 +5,89 @@
  "text": "Interviewer: Today I'm speaking to two young people who made very different choices after school. Jamie, you went straight to university. Priya, you started an apprenticeship. Jamie, why university?\n\nJamie: To be honest, it was almost automatic. Everyone at my school expected the \"good students\" to go to university, and my parents had both studied. I chose economics because it sounded useful. In my first year I realised I wasn't really interested in it, but I didn't want to give up.\n\nInterviewer: Did you give up?\n\nJamie: No, I switched to sociology in my second year, which I love. But I've got a lot of student debt now – around forty thousand pounds – and I sometimes wish I had taken a gap year first to find out what I really wanted.\n\nInterviewer: Priya, you decided against university, although your grades were excellent.\n\nPriya: Yes, and some of my teachers were really disappointed. They kept saying, \"You're wasting your potential.\" But I've always loved working with my hands and solving practical problems. Now I'm in the third year of an engineering apprenticeship at a company that builds wind turbines. I earn a salary, I have no debt, and the company will pay for a part-time degree if I want one later.\n\nInterviewer: Do you ever feel you've missed out?\n\nPriya: Sometimes, when my friends talk about student parties. But I've learned things you can't learn from books, and I already have three years of work experience. I think schools should present apprenticeships as an equal option, not as a plan B.\n\nInterviewer: What advice would you both give to students who are deciding now?\n\nJamie: Don't just do what everyone expects. Find out what you're curious about.\n\nPriya: And talk to people who actually do the job you're interested in. That tells you more than any brochure.",
  "questions": [
   {
-   "question": "Why did Jamie go to university?",
+   "question": "How does Jamie describe his decision to go to university?",
    "options": [
-    "He had always wanted to study sociology",
-    "It was what everyone expected",
-    "He got a scholarship",
-    "His company paid for it"
+    "A long-held dream",
+    "Something that happened almost without thinking",
+    "A protest against his parents",
+    "His teachers' idea alone"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What did Jamie do in his second year?",
+   "question": "Why did he choose economics at first?",
+   "options": [
+    "He was good at maths",
+    "It seemed to be practical",
+    "His friends studied it",
+    "It was the shortest course"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did Jamie do when he lost interest?",
    "options": [
     "He left university",
-    "He switched to sociology",
-    "He started an apprenticeship",
-    "He took a gap year"
+    "He changed to a different subject",
+    "He took a year off",
+    "He started an apprenticeship"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How did Priya's teachers react to her decision?",
+   "question": "What does Jamie regret a little?",
    "options": [
-    "They were proud",
-    "Some were disappointed",
-    "They didn't care",
-    "They recommended it"
+    "Studying sociology",
+    "Not taking time to think before starting",
+    "Not studying economics for longer",
+    "Leaving home"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What are advantages of Priya's apprenticeship?",
+   "question": "How did some of Priya's teachers react?",
    "options": [
-    "She has student debt",
-    "She earns money and has no debt",
-    "She can go to more parties",
-    "She works only part-time"
+    "They congratulated her on her brave choice",
+    "They thought she was throwing away her talent",
+    "They did not even notice what she was doing",
+    "They helped her to find the right company"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What advice does Priya give?",
+   "question": "Which benefit of her apprenticeship does Priya NOT mention?",
    "options": [
-    "Always go to university after school",
-    "Talk to people who do the job",
-    "Read as many brochures as you possibly can",
-    "Choose the job with the best pay"
+    "A salary",
+    "No debts",
+    "Long holidays",
+    "A possible part-time degree"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What change would Priya like to see in schools?",
+   "options": [
+    "A compulsory gap year for every school-leaver",
+    "Apprenticeships treated as just as good as university",
+    "More lessons in engineering for all pupils",
+    "Better brochures about university courses and jobs"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do Jamie and Priya's final tips have in common?",
+   "options": [
+    "Both say money is most important",
+    "Both encourage people to find out things for themselves",
+    "Both recommend university",
+    "Both tell students to listen mainly to their parents"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Jamie's parents had both studied.",
+   "question": "Jamie changed his subject in his second year.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Jamie has no student debt.",
+   "question": "Jamie has no debts.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +105,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Priya's grades were excellent.",
+   "question": "Priya works for a firm that makes wind turbines.",
    "options": [
     "richtig",
     "falsch",
@@ -84,16 +114,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Priya works for a company that builds wind turbines.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
-  },
-  {
-   "question": "Priya will definitely do a degree later.",
+   "question": "Priya has only just started her apprenticeship.",
    "options": [
     "richtig",
     "falsch",
@@ -102,13 +123,22 @@
    "correctIndex": 1
   },
   {
-   "question": "Jamie wants to become a teacher.",
+   "question": "Priya's parents did not go to university.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Priya has decided that she will definitely study later.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
@@ -119,6 +149,48 @@
   {
    "question": "Should schools give more information about apprenticeships? Give reasons.",
    "sample": "Yes. Many good students are pushed towards university without knowing the alternatives. Apprenticeships offer practical experience, a salary and good careers, so schools should present them as an equal option."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "apprenticeship",
+   "de": "Ausbildung, Lehre"
+  },
+  {
+   "en": "economics",
+   "de": "Wirtschaftswissenschaften"
+  },
+  {
+   "en": "to switch",
+   "de": "wechseln"
+  },
+  {
+   "en": "student debt",
+   "de": "Studienschulden"
+  },
+  {
+   "en": "grades",
+   "de": "Noten"
+  },
+  {
+   "en": "potential",
+   "de": "Potenzial"
+  },
+  {
+   "en": "to solve",
+   "de": "lösen"
+  },
+  {
+   "en": "salary",
+   "de": "Gehalt"
+  },
+  {
+   "en": "degree",
+   "de": "Studienabschluss"
+  },
+  {
+   "en": "curious",
+   "de": "neugierig"
   }
  ]
 }

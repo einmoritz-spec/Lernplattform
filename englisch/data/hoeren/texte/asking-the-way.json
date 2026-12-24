@@ -5,12 +5,12 @@
  "text": "Ben: Excuse me, can you help me? I'm looking for the train station.\n\nWoman: The train station? Sure. Are you walking?\n\nBen: Yes, I am.\n\nWoman: OK. Go straight on along this street until you get to the traffic lights. At the traffic lights, turn left into Park Road.\n\nBen: Turn left at the traffic lights … OK.\n\nWoman: Then walk past the big supermarket on your right. After the supermarket, take the second street on the right – that's Queen Street.\n\nBen: The second street on the right. Got it.\n\nWoman: Walk down Queen Street. The station is at the end of the street, opposite the post office. You can't miss it – there's a big clock on the front.\n\nBen: How long does it take?\n\nWoman: About ten minutes. But if you're in a hurry, you can take the number 12 bus. The bus stop is just over there, next to the bank.\n\nBen: I think I'll walk – my train leaves in twenty-five minutes. Thank you very much!\n\nWoman: You're welcome. Have a good trip!",
  "questions": [
   {
-   "question": "Where does Ben want to go?",
+   "question": "What is Ben looking for?",
    "options": [
-    "To the post office",
-    "To the train station",
-    "To the supermarket",
-    "To the bus stop"
+    "A place to send a parcel",
+    "A place to catch a train",
+    "A supermarket",
+    "A bus stop"
    ],
    "correctIndex": 1
   },
@@ -20,9 +20,19 @@
     "Turn right",
     "Go straight on",
     "Turn left",
-    "Cross the road and stop"
+    "Cross the road"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "What will Ben walk past in Park Road?",
+   "options": [
+    "A bank",
+    "A post office",
+    "A school",
+    "A large shop"
+   ],
+   "correctIndex": 3
   },
   {
    "question": "Which street is the station in?",
@@ -35,12 +45,22 @@
    "correctIndex": 1
   },
   {
-   "question": "What is opposite the station?",
+   "question": "How can Ben recognise the station?",
    "options": [
-    "The bank",
-    "The supermarket",
-    "The post office",
-    "A café"
+    "It has a red door",
+    "It has a large clock",
+    "It has a blue sign",
+    "It is next to a bank"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where can Ben get the bus?",
+   "options": [
+    "Opposite the post office",
+    "Behind the supermarket",
+    "Beside the bank",
+    "At the traffic lights"
    ],
    "correctIndex": 2
   },
@@ -49,7 +69,7 @@
    "options": [
     "The bus is too expensive",
     "He has enough time",
-    "He doesn't like buses",
+    "He has no ticket",
     "The bus doesn't go there"
    ],
    "correctIndex": 1
@@ -57,7 +77,25 @@
  ],
  "trueFalse": [
   {
-   "question": "The station has a big clock on the front.",
+   "question": "Ben asks a man for help.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Ben has to take the first street on the right after the supermarket.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The station is across the road from the post office.",
    "options": [
     "richtig",
     "falsch",
@@ -75,16 +113,7 @@
    "correctIndex": 1
   },
   {
-   "question": "The supermarket is on the left.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "The number 12 bus goes to the station.",
+   "question": "There is a bus that is quicker than walking.",
    "options": [
     "richtig",
     "falsch",
@@ -100,15 +129,6 @@
     "nicht im Text"
    ],
    "correctIndex": 2
-  },
-  {
-   "question": "The bus stop is next to the bank.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
   }
  ],
  "openQuestions": [
@@ -119,6 +139,44 @@
   {
    "question": "Write down three phrases you can use to ask for directions politely.",
    "sample": "Excuse me, can you tell me the way to …? / Excuse me, where is the nearest …? / Could you help me, please? I'm looking for …"
+  }
+ ],
+ "keywords": [
+  {
+   "en": "to look for",
+   "de": "suchen"
+  },
+  {
+   "en": "straight on",
+   "de": "geradeaus"
+  },
+  {
+   "en": "traffic lights",
+   "de": "Ampel"
+  },
+  {
+   "en": "past",
+   "de": "vorbei an"
+  },
+  {
+   "en": "opposite",
+   "de": "gegenüber"
+  },
+  {
+   "en": "you can't miss it",
+   "de": "du kannst es nicht verfehlen"
+  },
+  {
+   "en": "to be in a hurry",
+   "de": "es eilig haben"
+  },
+  {
+   "en": "bus stop",
+   "de": "Bushaltestelle"
+  },
+  {
+   "en": "next to",
+   "de": "neben"
   }
  ]
 }

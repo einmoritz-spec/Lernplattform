@@ -5,7 +5,7 @@
   {
    "en": "cousin",
    "de": "Cousin / Cousine",
-   "example": "My [cousin] Lea is the daughter of my uncle."
+   "example": "My [cousin] Mia is my uncle's daughter."
   },
   {
    "en": "aunt",
@@ -149,7 +149,7 @@
   },
   {
    "en": "short",
-   "de": "klein, kurz",
+   "de": "kurz; klein (Person)",
    "example": "She has [short] hair."
   },
   {
@@ -190,7 +190,7 @@
   {
    "en": "to be born",
    "de": "geboren werden",
-   "example": "I [was born] in 2014."
+   "example": "I [was born] on the third of June."
   },
   {
    "en": "to get married",

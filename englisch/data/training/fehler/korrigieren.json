@@ -39,7 +39,10 @@
     {
      "task": "Like I very much chocolate.",
      "answers": [
-      "I like chocolate very much"
+      "I like chocolate very much",
+      "I very much like chocolate",
+      "I really like chocolate",
+      "I like chocolate a lot"
      ]
     },
     {
@@ -55,10 +58,9 @@
      ]
     },
     {
-     "task": "Not do you like spinach.",
+     "task": "You like not spinach.",
      "answers": [
       "You don't like spinach",
-      "you do not like spinach",
       "Don't you like spinach?",
       "Do you not like spinach?"
      ]
@@ -77,7 +79,9 @@
     {
      "task": "There is many book on the table.",
      "answers": [
-      "There are many books on the table"
+      "There are many books on the table",
+      "There are lots of books on the table",
+      "There are a lot of books on the table"
      ]
     },
     {
@@ -119,18 +123,24 @@
     {
      "task": "He suggested to go to the park.",
      "answers": [
-      "He suggested going to the park"
+      "He suggested going to the park",
+      "He suggested that we go to the park",
+      "He suggested we go to the park",
+      "He suggested that we should go to the park",
+      "He suggested we should go to the park"
      ]
     },
     {
      "task": "I look forward to see you.",
      "answers": [
-      "I look forward to seeing you"
+      "I look forward to seeing you",
+      "I am looking forward to seeing you"
      ]
     },
     {
-     "task": "She asked me to not make noise.",
+     "task": "She asked me to don't make noise.",
      "answers": [
+      "She asked me not to make any noise",
       "She asked me not to make noise",
       "She asked me not to make a noise"
      ]
@@ -170,7 +180,8 @@
      "task": "She has less friends than I.",
      "answers": [
       "She has fewer friends than I",
-      "She has fewer friends than me"
+      "She has fewer friends than me",
+      "She has fewer friends than I do"
      ]
     },
     {
@@ -178,7 +189,141 @@
      "answers": [
       "This is the book that I told you about",
       "This is the book which I told you about",
-      "This is the book I told you about"
+      "This is the book I told you about",
+      "This is the book about which I told you"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: Klasse 5–6",
+   "items": [
+    {
+     "task": "My brother have a red bike.",
+     "answers": [
+      "My brother has a red bike",
+      "My brother has got a red bike"
+     ]
+    },
+    {
+     "task": "Where is you from?",
+     "answers": [
+      "Where are you from?"
+     ]
+    },
+    {
+     "task": "She don't can swim.",
+     "answers": [
+      "She can't swim"
+     ]
+    },
+    {
+     "task": "There is two cats in the garden.",
+     "answers": [
+      "There are two cats in the garden"
+     ]
+    },
+    {
+     "task": "I am ten years.",
+     "answers": [
+      "I am ten years old",
+      "I am ten"
+     ]
+    },
+    {
+     "task": "Does he plays tennis?",
+     "answers": [
+      "Does he play tennis?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Klasse 7–8",
+   "items": [
+    {
+     "task": "If I will see him, I will tell him.",
+     "answers": [
+      "If I see him, I will tell him",
+      "If I see him, I'll tell him"
+     ]
+    },
+    {
+     "task": "I didn't saw the accident.",
+     "answers": [
+      "I didn't see the accident"
+     ]
+    },
+    {
+     "task": "She is the girl which sits next to me.",
+     "answers": [
+      "She is the girl who sits next to me",
+      "She is the girl that sits next to me"
+     ]
+    },
+    {
+     "task": "We have known us for years.",
+     "answers": [
+      "We have known each other for years"
+     ]
+    },
+    {
+     "task": "He is good in maths.",
+     "answers": [
+      "He is good at maths"
+     ]
+    },
+    {
+     "task": "I live here since 2020.",
+     "answers": [
+      "I have lived here since 2020",
+      "I've been living here since 2020"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Stil und Grammatik",
+   "items": [
+    {
+     "task": "The number of tourists have increased.",
+     "answers": [
+      "The number of tourists has increased"
+     ]
+    },
+    {
+     "task": "Despite of the rain, we went hiking.",
+     "answers": [
+      "Despite the rain, we went hiking",
+      "In spite of the rain, we went hiking"
+     ]
+    },
+    {
+     "task": "Not only he is clever, but also kind.",
+     "answers": [
+      "Not only is he clever, but he is also kind",
+      "Not only is he clever, but also kind",
+      "He is not only clever but also kind"
+     ]
+    },
+    {
+     "task": "Everybody have to bring their own lunch.",
+     "answers": [
+      "Everybody has to bring their own lunch",
+      "Everybody has to bring their lunch",
+      "Everybody has to bring his or her own lunch"
+     ]
+    },
+    {
+     "task": "I wish I would have more time.",
+     "answers": [
+      "I wish I had more time"
+     ]
+    },
+    {
+     "task": "This is one of the best film I've ever seen.",
+     "answers": [
+      "This is one of the best films I've ever seen"
      ]
     }
    ]

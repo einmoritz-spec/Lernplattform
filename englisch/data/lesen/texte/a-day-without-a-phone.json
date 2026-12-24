@@ -1,7 +1,7 @@
 {
  "title": "A Day Without a Phone",
  "grade": 7,
- "text": "Last Sunday, my parents suggested that our whole family should spend one day without phones or the internet. At first, I thought it would be extremely boring, and I almost said no.\n\nIn the morning, we went for a long bike ride in the countryside instead of watching videos. Later, we played board games together, something we hadn't done in a long time. My little brother and I even built a tower out of old wooden blocks from the attic.\n\nIn the evening, we cooked dinner together as a family and talked for hours without anyone checking a screen. To my surprise, I didn't miss my phone as much as I expected. My parents want to repeat this \"no-phone day\" once a month, and honestly, I think that's a great idea.",
+ "text": "Last Sunday, my parents suggested that our whole family should spend one day without phones or the internet. At first, I thought it would be extremely boring, and I almost said no. My little brother, Finn, was not impressed either. But Mum put a big shoebox on the kitchen table, and one by one we had to drop our devices into it. Dad's phone went in last, and he looked even more unhappy than me.\n\nThe first hour was strange. Again and again, I reached into my pocket, although there was nothing there. When I wanted to check the weather, I actually had to look out of the window.\n\nIn the morning, we went for a long bike ride in the countryside instead of watching videos. Dad couldn't use the map app, so we got lost and discovered a little farm shop that sold the best strawberry ice cream I have ever tasted. Later, we played board games together, something we hadn't done in ages. Finn and I even built a tower out of old wooden blocks that we had found in the attic.\n\nIn the evening, we cooked dinner as a family and talked for hours without anyone glancing at a screen. To my surprise, I didn't miss my phone as much as I had expected. My parents want to repeat this \"no-phone day\" once a month, and honestly, I think that's a great idea. Next time, though, I'm going to take a paper map.",
  "questions": [
   {
    "question": "Who suggested the day without phones?",
@@ -52,6 +52,36 @@
     "They were forced to repeat it by their parents"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why did the narrator keep reaching into the empty pocket?",
+   "options": [
+    "To find some money for ice cream",
+    "To look for the house keys",
+    "Out of habit, to get the phone",
+    "Because the pocket had a hole"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What happened because Dad could not use the map app?",
+   "options": [
+    "They had to stay at home",
+    "They missed dinner",
+    "They got lost and found a farm shop",
+    "They lost one of the bikes"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "\"Without anyone glancing at a screen.\" What does \"glancing\" mean?",
+   "options": [
+    "Looking quickly",
+    "Shouting angrily",
+    "Cleaning carefully",
+    "Typing slowly"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -99,6 +129,15 @@
     "nicht im Text"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Dad was happy to give up his phone.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
@@ -109,6 +148,48 @@
   {
    "question": "What are some advantages and disadvantages of taking breaks from technology?",
    "sample": "An advantage is that you can focus more on people around you and feel less stressed. A disadvantage is that you might miss messages from friends or feel disconnected from what's happening online."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "suggested",
+   "de": "schlug vor"
+  },
+  {
+   "en": "devices",
+   "de": "Geräte"
+  },
+  {
+   "en": "pocket",
+   "de": "Hosentasche, Tasche"
+  },
+  {
+   "en": "countryside",
+   "de": "Land, ländliche Gegend"
+  },
+  {
+   "en": "discovered",
+   "de": "entdeckten"
+  },
+  {
+   "en": "wooden",
+   "de": "hölzern, aus Holz"
+  },
+  {
+   "en": "attic",
+   "de": "Dachboden"
+  },
+  {
+   "en": "glancing",
+   "de": "kurz blickend"
+  },
+  {
+   "en": "miss",
+   "de": "vermissen"
+  },
+  {
+   "en": "repeat",
+   "de": "wiederholen"
   }
  ]
 }

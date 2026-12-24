@@ -34,12 +34,58 @@
      "who",
      "which"
     ]
+   },
+   {
+    "title": "My Favourite Person",
+    "text": "My favourite person is my uncle, ___ is a firefighter. He drives a big red engine ___ makes a lot of noise. He has a colleague ___ can climb any ladder in seconds. Their dog, ___ name is Sparky, waits for them at the fire station. It's the place ___ I want to work one day.",
+    "blanks": [
+     [
+      "who"
+     ],
+     [
+      "which",
+      "that"
+     ],
+     [
+      "who",
+      "that"
+     ],
+     [
+      "whose"
+     ],
+     [
+      "where"
+     ]
+    ]
+   },
+   {
+    "title": "The Flea Market",
+    "text": "On Saturdays there is a flea market ___ you can find amazing things. I met a woman ___ sells old cameras. The one ___ I bought still works! Her husband, ___ repairs clocks, has a stall next to hers. There is also a boy ___ parrot says \"Good morning\" to everybody.",
+    "blanks": [
+     [
+      "where"
+     ],
+     [
+      "who",
+      "that"
+     ],
+     [
+      "which",
+      "that"
+     ],
+     [
+      "who"
+     ],
+     [
+      "whose"
+     ]
+    ]
    }
   ],
   "mittel": [
    {
     "title": "A Famous Writer",
-    "text": "J. K. Rowling, ___ wrote the Harry Potter books, was born in 1965. The first book, ___ was published in 1997, was rejected by many publishers. The publisher ___ finally accepted it was a small company in London. Rowling, ___ life had been very difficult before, became one of the richest women in Britain, ___ shows that you should never give up.",
+    "text": "J. K. Rowling, ___ wrote the Harry Potter books, was born in 1965. The first book, ___ came out in 1997, had been rejected by several publishers before. The publisher ___ finally accepted it was a small company in London. Rowling, ___ life had been very difficult before, became one of the richest women in Britain, ___ shows that you should never give up.",
     "blanks": [
      [
       "who"
@@ -58,20 +104,156 @@
       "which"
      ]
     ]
-   }
-  ],
-  "schwer": [
+   },
    {
-    "title": "Contact Clause or Not?",
-    "text": "The film (–) we watched last night was boring. The actor ___ played the hero was terrible. The popcorn (–) I bought was cold. The friend ___ came with me fell asleep. In the end, the only thing (–) I liked was the music. (Setze nur dort ein Pronomen ein, wo es nötig ist.)",
+    "title": "A Trip to Iceland",
+    "text": "Last summer we flew to Iceland, ___ is famous for its volcanoes. The guide ___ showed us around had grown up on a farm. We saw a geyser ___ shoots water high into the air every few minutes. We stayed in a village ___ there were more sheep than people. My sister, ___ usually hates walking, did not complain once, ___ amazed my parents.",
+    "blanks": [
+     [
+      "which"
+     ],
+     [
+      "who",
+      "that"
+     ],
+     [
+      "which",
+      "that"
+     ],
+     [
+      "where"
+     ],
+     [
+      "who"
+     ],
+     [
+      "which"
+     ]
+    ]
+   },
+   {
+    "title": "The Time Capsule",
+    "text": "Builders ___ were repairing our school found a metal box. Inside were letters ___ pupils had written fifty years ago. One girl, ___ letter was very funny, predicted that robots would teach us. The head teacher managed to find her, ___ was not easy. She is now a woman of sixty-two ___ grandchildren go to our school.",
     "blanks": [
      [
       "who",
       "that"
      ],
      [
+      "which",
+      "that"
+     ],
+     [
+      "whose"
+     ],
+     [
+      "which"
+     ],
+     [
+      "whose"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "At the Cinema",
+    "text": "The film we watched last night was far too long. The actor ___ played the hero was terrible, and the woman ___ voice you hear at the beginning never appears. The popcorn I bought was cold. The friend ___ came with me fell asleep. The only thing I liked was the music, ___ was written by a young composer. We left before the end, ___ we had never done before.",
+    "blanks": [
+     [
       "who",
       "that"
+     ],
+     [
+      "whose"
+     ],
+     [
+      "who",
+      "that"
+     ],
+     [
+      "which"
+     ],
+     [
+      "which"
+     ]
+    ]
+   },
+   {
+    "title": "The Community Garden",
+    "text": "The piece of land behind the station, ___ nobody had cared about for years, is now a garden. The volunteers, many of ___ are pensioners, meet there twice a week. Mr Okafor, ___ idea it was, says the thing ___ surprised him most was how quickly strangers became friends. There is even a shed ___ tools can be borrowed, and a bench on ___ someone has painted a sunflower.",
+    "blanks": [
+     [
+      "which"
+     ],
+     [
+      "whom"
+     ],
+     [
+      "whose"
+     ],
+     [
+      "that",
+      "which"
+     ],
+     [
+      "where",
+      "from which"
+     ],
+     [
+      "which"
+     ]
+    ]
+   },
+   {
+    "title": "A Forgotten Inventor",
+    "text": "Hedy Lamarr, ___ most people knew as a film star, was also an inventor. During the Second World War she and the composer George Antheil developed a system ___ changed radio frequencies, ___ made signals harder to block. The navy, to ___ they offered the idea, did not use it at first. Today she is remembered as someone ___ work pointed the way to modern wireless technology.",
+    "blanks": [
+     [
+      "who",
+      "whom"
+     ],
+     [
+      "which",
+      "that"
+     ],
+     [
+      "which"
+     ],
+     [
+      "whom",
+      "which"
+     ],
+     [
+      "whose"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Reading in a Digital Age",
+    "text": "The smartphone, ___ few people could imagine living without, has changed the way ___ we read. Studies ___ compare screens and paper often find that readers understand long texts slightly better in print, ___ may be because notifications interrupt them. Teachers, many of ___ welcome digital tools, therefore face a question to ___ there is no simple answer: in which situations does a screen help, and in which does it distract?",
+    "blanks": [
+     [
+      "which"
+     ],
+     [
+      "that",
+      "in which"
+     ],
+     [
+      "which",
+      "that"
+     ],
+     [
+      "which"
+     ],
+     [
+      "whom"
+     ],
+     [
+      "which"
      ]
     ]
    }
@@ -158,6 +340,89 @@
       "which"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "A giraffe is an animal ___ has a very long neck. (who/which)",
+     "answers": [
+      "which",
+      "that"
+     ]
+    },
+    {
+     "sentence": "We have a neighbour ___ keeps bees. (who/which)",
+     "answers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "sentence": "The puppy ___ ears are black is called Domino. (who/whose)",
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "Our cat, ___ is called Pepper, sleeps all day. (which/that)",
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "A vet is a person ___ looks after sick animals. (who/which)",
+     "answers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "sentence": "The fish ___ we bought yesterday are very small. (who/which)",
+     "answers": [
+      "which",
+      "that"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My cousin, ___ lives in Austria, can ski very well. (who/which)",
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "I know a boy ___ can walk on his hands. (who/which)",
+     "answers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "sentence": "The present ___ my aunt sent me is a kite. (who/which)",
+     "answers": [
+      "which",
+      "that"
+     ]
+    },
+    {
+     "sentence": "That's the man ___ son is in my class. (whose/who)",
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "Uncle Fred, ___ hates cooking, always orders pizza. (who/that)",
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "We live in a street ___ has no traffic. (who/which)",
+     "answers": [
+      "which",
+      "that"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -242,6 +507,89 @@
      "sentence": "Verbinde: She won the competition. Nobody had expected that. → She won the competition, ___ nobody had expected.",
      "answers": [
       "which"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "This is the bakery ___ my mum works.",
+     "answers": [
+      "where"
+     ]
+    },
+    {
+     "sentence": "Marie Curie, ___ discovered radium, won two Nobel Prizes.",
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "Do you know anyone ___ can repair a drone?",
+     "answers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "sentence": "The park ___ we usually play football is closed this week.",
+     "answers": [
+      "where",
+      "in which"
+     ]
+    },
+    {
+     "sentence": "The author, ___ latest novel is set in Kenya, will visit our school.",
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "Our coach gave us a whole week off, ___ surprised everybody.",
+     "answers": [
+      "which"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The chair I'm sitting ___ is broken.",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "Is that the girl you were talking ___?",
+     "answers": [
+      "about",
+      "to",
+      "with",
+      "of"
+     ]
+    },
+    {
+     "sentence": "The song we were listening ___ is from the sixties.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "The team I play ___ has won every match this season.",
+     "answers": [
+      "for",
+      "in",
+      "against"
+     ]
+    },
+    {
+     "sentence": "The people we stayed ___ in Cork were very kind.",
+     "answers": [
+      "with"
+     ]
+    },
+    {
+     "sentence": "That's the exam I've been worrying ___ all week.",
+     "answers": [
+      "about"
      ]
     }
    ]
@@ -332,20 +680,121 @@
       "which annoyed"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Die Stadt, in der ich geboren wurde, ist klein. → The town ___ born is small.",
+     "answers": [
+      "where I was",
+      "I was",
+      "in which I was",
+      "which I was",
+      "that I was"
+     ]
+    },
+    {
+     "sentence": "Er ist der einzige Mensch, dem ich vertraue. → He is the only person ___.",
+     "answers": [
+      "I trust",
+      "that I trust",
+      "who I trust",
+      "whom I trust"
+     ]
+    },
+    {
+     "sentence": "Wir haben zwei Stunden gewartet, was ärgerlich war. → We waited for two hours, ___ annoying.",
+     "answers": [
+      "which was"
+     ]
+    },
+    {
+     "sentence": "Kennst du jemanden, dessen Eltern in Japan arbeiten? → Do you know anyone ___ work in Japan?",
+     "answers": [
+      "whose parents"
+     ]
+    },
+    {
+     "sentence": "Das ist alles, was ich weiß. → That's all ___.",
+     "answers": [
+      "I know",
+      "that I know"
+     ]
+    },
+    {
+     "sentence": "Mein Vater, den du gestern gesehen hast, ist Koch. → My father, ___ yesterday, is a chef.",
+     "answers": [
+      "who you saw",
+      "whom you saw"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The Nile, ___ flows through eleven countries, is one of the longest rivers in the world.",
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "My brother, ___ I share a room with, snores.",
+     "answers": [
+      "who",
+      "whom"
+     ]
+    },
+    {
+     "sentence": "The reason ___ I'm late is that my bike had a flat tyre.",
+     "answers": [
+      "why",
+      "that"
+     ]
+    },
+    {
+     "sentence": "I still remember the day ___ we moved into this house.",
+     "answers": [
+      "when",
+      "that",
+      "on which"
+     ]
+    },
+    {
+     "sentence": "The scientists, ___ of whom were very young, won a prize.",
+     "answers": [
+      "all",
+      "most",
+      "some",
+      "many",
+      "several",
+      "both",
+      "two",
+      "three",
+      "none",
+      "each"
+     ]
+    },
+    {
+     "sentence": "He has two sisters, neither of ___ likes football.",
+     "answers": [
+      "whom"
+     ]
+    }
    ]
   ],
   "profi": [
    [
     {
-     "sentence": "defining oder non-defining? My father, who is a pilot, travels a lot. → ___",
+     "sentence": "Verbinde in einem Satz: We visited a castle. Its tower is 800 years old. → We visited a castle ___ 800 years old.",
      "answers": [
-      "non-defining"
+      "whose tower is"
      ]
     },
     {
-     "sentence": "defining oder non-defining? Students who cheat will fail. → ___",
+     "sentence": "Verbinde in einem Satz: Ms Lee has retired. I learnt a lot from her. → Ms Lee, from ___ a lot, has retired.",
      "answers": [
-      "defining"
+      "whom I learnt",
+      "whom I learned",
+      "whom I have learnt",
+      "whom I had learnt"
      ]
     },
     {
@@ -373,7 +822,145 @@
       "My sister, whose husband is Italian, lives in Rome."
      ]
     }
+   ],
+   [
+    {
+     "sentence": "She showed me her photos. Most of them were taken in Peru. → She showed me her photos, most of ___ in Peru.",
+     "answers": [
+      "which were taken"
+     ]
+    },
+    {
+     "sentence": "The committee has ten members. Six of them are women. → The committee has ten members, six of ___ women.",
+     "answers": [
+      "whom are"
+     ]
+    },
+    {
+     "sentence": "This is the lab. The vaccine was developed there. → This is the lab ___ developed.",
+     "answers": [
+      "where the vaccine was",
+      "in which the vaccine was"
+     ]
+    },
+    {
+     "sentence": "He refused to help. I found that very strange. → He refused to help, ___ very strange.",
+     "answers": [
+      "which I found",
+      "which I thought"
+     ]
+    },
+    {
+     "sentence": "I wrote to a firm. I had bought my bike from it. → I wrote to the firm from ___ bought my bike.",
+     "answers": [
+      "which I had",
+      "which I'd",
+      "which I"
+     ]
+    },
+    {
+     "sentence": "We interviewed a woman. Her house had been flooded. → We interviewed a woman ___ been flooded.",
+     "answers": [
+      "whose house had"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The man ___ car was parked outside is the one ___ reported the fire.",
+     "blanks": [
+      [
+       "whose"
+      ],
+      [
+       "who",
+       "that"
+      ]
+     ]
+    },
+    {
+     "sentence": "Cambridge, ___ my sister studies, is a city ___ is famous for its university.",
+     "blanks": [
+      [
+       "where"
+      ],
+      [
+       "which",
+       "that"
+      ]
+     ]
+    },
+    {
+     "sentence": "The documentary, ___ I had expected to be dull, was the best thing ___ I saw all year.",
+     "blanks": [
+      [
+       "which"
+      ],
+      [
+       "that"
+      ]
+     ]
+    },
+    {
+     "sentence": "Anyone ___ wishes to take part should hand in the form, ___ can be found online.",
+     "blanks": [
+      [
+       "who",
+       "that"
+      ],
+      [
+       "which"
+      ]
+     ]
+    },
+    {
+     "sentence": "The candidate for ___ I voted did not win, ___ disappointed me.",
+     "blanks": [
+      [
+       "whom"
+      ],
+      [
+       "which"
+      ]
+     ]
+    },
+    {
+     "sentence": "Our flight was cancelled, ___ meant missing the wedding to ___ we had been invited.",
+     "blanks": [
+      [
+       "which"
+      ],
+      [
+       "which"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Tiere",
+   "Familie und Freunde"
+  ],
+  "mittel": [
+   "",
+   "",
+   "who, which, whose oder where?",
+   "Präposition am Ende"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Übersetzen mit Lücke",
+   "Komma-Fälle"
+  ],
+  "profi": [
+   "",
+   "Sätze verbinden",
+   "Zwei Lücken"
   ]
  },
  "multipleChoice": [
@@ -494,6 +1081,156 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Welches Pronomen?",
+   "items": [
+    {
+     "question": "The astronaut ___ spoke at our school had spent six months in space.",
+     "options": [
+      "which",
+      "whose",
+      "who",
+      "whom"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Honey is a food ___ can last for years.",
+     "options": [
+      "which",
+      "who",
+      "whose",
+      "where"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'd love to visit a country ___ it never gets dark in summer.",
+     "options": [
+      "which",
+      "that",
+      "who",
+      "where"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The painter, ___ works are now worth millions, died poor.",
+     "options": [
+      "who's",
+      "whose",
+      "which",
+      "whom"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "To ___ should I address the letter?",
+     "options": [
+      "whom",
+      "who",
+      "which",
+      "whose"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Nobody clapped, ___ upset the young pianist.",
+     "options": [
+      "what",
+      "that",
+      "which",
+      "who"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Is there anything ___ I can do for you?",
+     "options": [
+      "who",
+      "that",
+      "what",
+      "whose"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Komma, that und Kontaktsätze",
+   "items": [
+    {
+     "question": "In which sentence is \"that\" NOT possible?",
+     "options": [
+      "Mount Etna, ___ is in Sicily, is still active.",
+      "The museum ___ we visited was free.",
+      "I've lost the pen ___ you gave me.",
+      "Where's the bus ___ goes to the zoo?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct without a relative pronoun?",
+     "options": [
+      "The man lives opposite is a pilot.",
+      "My aunt, I love, is a vet.",
+      "The pizza Dad made was great.",
+      "The girl sister sings is shy."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"The pupils who had revised passed.\" Was bedeutet der Satz ohne Kommas?",
+     "options": [
+      "Alle haben gelernt und alle haben bestanden.",
+      "Nur die, die gelernt hatten, haben bestanden.",
+      "Niemand hatte gelernt, aber alle bestanden.",
+      "Die Lehrer hatten mit allen gelernt."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence has the correct commas?",
+     "options": [
+      "Oslo which is in Norway, is expensive.",
+      "Oslo, which is in Norway is expensive.",
+      "Oslo which, is in Norway, is expensive.",
+      "Oslo, which is in Norway, is expensive."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "She has three brothers, all of ___ play rugby.",
+     "options": [
+      "who",
+      "whom",
+      "which",
+      "them"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The box in ___ I keep my letters is made of wood.",
+     "options": [
+      "that",
+      "where",
+      "what",
+      "which"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Which word means the same as \"where\" in: \"the house where I grew up\"?",
+     "options": [
+      "in which",
+      "of which",
+      "to which",
+      "by which"
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ],
  "more": [
@@ -544,7 +1281,8 @@
      "sentence": "The town which I grew up is very small.",
      "wrong": 2,
      "answers": [
-      "where"
+      "where",
+      "in which"
      ]
     }
    ]
@@ -557,7 +1295,7 @@
    "pairs": [
     {
      "left": "The boy who sits next to me",
-     "right": "is from Poland."
+     "right": "has just moved here from Poland."
     },
     {
      "left": "Paris, which I visited last year,",
@@ -569,7 +1307,7 @@
     },
     {
      "left": "My dad, who is a pilot,",
-     "right": "travels a lot."
+     "right": "spends many nights in hotels abroad."
     },
     {
      "left": "That's the café where",
@@ -693,14 +1431,16 @@
      "sentence": "The girl which lives next door is a pilot.",
      "wrong": 2,
      "answers": [
-      "who"
+      "who",
+      "that"
      ]
     },
     {
      "sentence": "The film who we saw was boring.",
      "wrong": 2,
      "answers": [
-      "which"
+      "which",
+      "that"
      ]
     },
     {
@@ -714,14 +1454,16 @@
      "sentence": "I know a shop who sells old records.",
      "wrong": 4,
      "answers": [
-      "which"
+      "which",
+      "that"
      ]
     },
     {
      "sentence": "The woman whose helped me was kind.",
      "wrong": 2,
      "answers": [
-      "who"
+      "who",
+      "that"
      ]
     },
     {
@@ -740,11 +1482,161 @@
    "subtitle": "Relativsätze bauen",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "the book that i borrowed was very funny",
-    "this is the girl whose bike was stolen",
-    "the man who lives upstairs plays the drums",
-    "the restaurant where we had dinner was closed",
-    "that is the film i told you about"
+    "The book that I borrowed was very funny.",
+    "This is the girl whose bike was stolen.",
+    "The man who lives upstairs plays the drums.",
+    "The restaurant where we had dinner was closed.",
+    "That is the film I told you about."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Zwei Sätze, ein Satz",
+   "instruction": "Verbinde die beiden Sätze mit einem Relativsatz. Beginne mit dem ersten Satz und achte auf die Kommas.",
+   "items": [
+    {
+     "task": "I have a friend. She collects fossils.",
+     "answers": [
+      "I have a friend who collects fossils.",
+      "I have a friend that collects fossils."
+     ]
+    },
+    {
+     "task": "That is the shop. I bought my skates there.",
+     "answers": [
+      "That is the shop where I bought my skates.",
+      "That is the shop in which I bought my skates.",
+      "That's the shop where I bought my skates."
+     ]
+    },
+    {
+     "task": "The man was very polite. He found my wallet.",
+     "answers": [
+      "The man who found my wallet was very polite.",
+      "The man that found my wallet was very polite."
+     ]
+    },
+    {
+     "task": "Mrs Bell is moving to Spain. She is our neighbour.",
+     "answers": [
+      "Mrs Bell, who is our neighbour, is moving to Spain."
+     ]
+    },
+    {
+     "task": "The girl is crying. Her balloon has burst.",
+     "answers": [
+      "The girl whose balloon has burst is crying."
+     ]
+    },
+    {
+     "task": "We climbed Snowdon. It is in Wales.",
+     "answers": [
+      "We climbed Snowdon, which is in Wales."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Relativsätze auf Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Das ist der Hund, der mich gebissen hat.",
+     "answers": [
+      "That is the dog that bit me.",
+      "That is the dog which bit me.",
+      "This is the dog that bit me.",
+      "This is the dog which bit me.",
+      "That's the dog that bit me.",
+      "That's the dog which bit me."
+     ]
+    },
+    {
+     "task": "Ich habe einen Freund, dessen Mutter Pilotin ist.",
+     "answers": [
+      "I have a friend whose mother is a pilot.",
+      "I've got a friend whose mother is a pilot.",
+      "I have got a friend whose mother is a pilot."
+     ]
+    },
+    {
+     "task": "Das Lied, das du singst, gefällt mir.",
+     "answers": [
+      "I like the song you're singing.",
+      "I like the song that you're singing.",
+      "I like the song which you're singing.",
+      "I like the song you sing.",
+      "I like the song that you sing.",
+      "I like the song which you sing."
+     ]
+    },
+    {
+     "task": "Der Ort, wo wir zelten, ist sehr ruhig.",
+     "answers": [
+      "The place where we camp is very quiet.",
+      "The place where we are camping is very quiet.",
+      "The place where we camp is very calm.",
+      "The place where we are camping is very calm."
+     ]
+    },
+    {
+     "task": "Sie hat die Prüfung bestanden, was alle freut.",
+     "answers": [
+      "She passed the exam, which makes everyone happy.",
+      "She passed the exam, which makes everybody happy.",
+      "She has passed the exam, which makes everyone happy.",
+      "She has passed the exam, which makes everybody happy.",
+      "She passed the test, which makes everyone happy.",
+      "She passed the test, which makes everybody happy.",
+      "She passed the exam, which pleases everyone.",
+      "She passed the exam, which pleases everybody.",
+      "She has passed the exam, which pleases everyone."
+     ]
+    },
+    {
+     "task": "London, wo mein Onkel arbeitet, ist riesig.",
+     "answers": [
+      "London, where my uncle works, is huge.",
+      "London, where my uncle works, is enormous.",
+      "London, where my uncle works, is very big.",
+      "London, where my uncle works, is gigantic."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Wörter erklären",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "A lighthouse is a tower",
+     "right": "that warns ships of danger."
+    },
+    {
+     "left": "A widow is a woman",
+     "right": "whose husband has died."
+    },
+    {
+     "left": "A greenhouse is a building",
+     "right": "where plants are grown under glass."
+    },
+    {
+     "left": "A librarian is a person",
+     "right": "who helps you find books."
+    },
+    {
+     "left": "A fortnight is a period",
+     "right": "which lasts two weeks."
+    },
+    {
+     "left": "An orphan is a child",
+     "right": "whose parents are dead."
+    }
    ]
   }
  ]

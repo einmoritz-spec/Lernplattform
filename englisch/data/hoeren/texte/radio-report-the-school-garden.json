@@ -1,124 +1,186 @@
 {
-  "title": "Radio Report: The School Garden",
-  "grade": 8,
-  "listening": true,
-  "text": "Good morning and welcome to \"Green City\", your weekly programme about nature in our town. Today we're visiting Hillside School, where students have turned an old car park into a school garden.\n\nIt all started two years ago, when a group of Year 8 students complained that the car park behind the gym was ugly and nobody used it. Their biology teacher, Mrs Patel, suggested making it into a garden. The students wrote to the town council, collected money at a charity run and, with help from parents, removed most of the concrete during the summer holidays.\n\nToday the garden has twelve raised beds, a small greenhouse and even a pond with frogs. Every class is responsible for one bed. \"We grow tomatoes, beans and pumpkins,\" says thirteen-year-old Lily. \"In September we cook soup with our own vegetables and sell it to parents. The money goes back into the garden.\"\n\nThe project has also changed the way students learn. Maths classes measure the beds and calculate how much soil they need, and art students designed the colourful signs. Mrs Patel says some students who find classroom lessons difficult are the most enthusiastic gardeners. Next spring, the school wants to add beehives — but first, the students have to convince the head teacher that nobody will get stung.",
-  "questions": [
-    {
-      "question": "What was there before the school garden?",
-      "options": [
-        "A football pitch",
-        "A car park",
-        "A forest",
-        "A playground"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "How did the students get money for the project?",
-      "options": [
-        "From a charity run",
-        "From the head teacher",
-        "By selling vegetables",
-        "From a TV show"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "What happens to the money from the soup?",
-      "options": [
-        "It goes to a charity",
-        "It is used for the garden",
-        "It pays for a school trip",
-        "The students keep it"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "How do maths classes use the garden?",
-      "options": [
-        "They count the frogs in the pond",
-        "They measure the beds and calculate soil",
-        "They design signs for the vegetable beds",
-        "They sell the vegetables at the school fair"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What does the school want to add next spring?",
-      "options": [
-        "A second greenhouse",
-        "Beehives",
-        "Chickens",
-        "A café"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "trueFalse": [
-    {
-      "question": "The garden project began two years ago.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "Mrs Patel is an art teacher.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "There are frogs in the school garden.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "Each student has their own bed.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "The head teacher has already agreed to the beehives.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "The soup is made from pumpkins only.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 2
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "What could students learn in a school garden that they can't learn in a classroom?",
-      "sample": "They could learn how vegetables grow, how to work as a team over a long time and how to take responsibility for living things. They also see the results of their work, which can be very motivating."
-    },
-    {
-      "question": "Imagine you have to convince your head teacher to start a school garden. Write three arguments.",
-      "sample": "First, a garden would make our school more beautiful and greener. Second, many subjects such as biology, maths and art could use it for practical lessons. Third, students would learn about healthy food and sustainability."
-    }
-  ]
+ "title": "Radio Report: The School Garden",
+ "grade": 8,
+ "listening": true,
+ "text": "Good morning and welcome to \"Green City\", your weekly programme about nature in our town. Today we're visiting Hillside School, where students have turned an old car park into a school garden.\n\nIt all started two years ago, when a group of Year 8 students complained that the car park behind the gym was ugly and nobody used it. Their biology teacher, Mrs Patel, suggested making it into a garden. The students wrote to the town council, collected money at a charity run and, with help from parents, removed most of the concrete during the summer holidays.\n\nToday the garden has twelve raised beds, a small greenhouse and even a pond with frogs. Every class is responsible for one bed. \"We grow tomatoes, beans and pumpkins,\" says thirteen-year-old Lily. \"In September we cook soup with our own vegetables and sell it to parents. The money goes back into the garden.\"\n\nThe project has also changed the way students learn. Maths classes measure the beds and calculate how much soil they need, and art students designed the colourful signs. Mrs Patel says some students who find classroom lessons difficult are the most enthusiastic gardeners. Next spring, the school wants to add beehives — but first, the students have to convince the head teacher that nobody will get stung.",
+ "questions": [
+  {
+   "question": "What annoyed the Year 8 students two years ago?",
+   "options": [
+    "Their biology lessons",
+    "An ugly, unused area",
+    "The food in the canteen",
+    "Rubbish behind the school"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Who had the idea of creating a garden there?",
+   "options": [
+    "The head teacher",
+    "Some parents",
+    "A science teacher",
+    "The town council"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How did the parents help?",
+   "options": [
+    "They paid for a large new greenhouse",
+    "They helped to take out the hard ground",
+    "They wrote to the council",
+    "They planted beehives"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do the students do with their vegetables in September?",
+   "options": [
+    "They give them to the canteen",
+    "They sell them at a market",
+    "They turn them into a meal for sale",
+    "They take them home to their parents"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How do art classes take part in the project?",
+   "options": [
+    "They paint pictures of frogs",
+    "They made the colourful signs",
+    "They build the raised beds",
+    "They write the radio report"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What has Mrs Patel noticed about some students?",
+   "options": [
+    "They would rather do extra maths",
+    "Weak classroom learners love the garden",
+    "They don't like getting their hands dirty",
+    "They are afraid of the bees"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What has to happen before bees can come?",
+   "options": [
+    "The parents must build a fence",
+    "The person in charge of the school must agree",
+    "The students must first build a second pond",
+    "The council must pay for them"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The garden is on the site of an old car park.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mrs Patel is an art teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Each class looks after one of the beds.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The money from the soup is given to a charity.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The school has won a prize for its garden.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The head teacher has already agreed to the beehives.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "What could students learn in a school garden that they can't learn in a classroom?",
+   "sample": "They could learn how vegetables grow, how to work as a team over a long time and how to take responsibility for living things. They also see the results of their work, which can be very motivating."
+  },
+  {
+   "question": "Imagine you have to convince your head teacher to start a school garden. Write three arguments.",
+   "sample": "First, a garden would make our school more beautiful and greener. Second, many subjects such as biology, maths and art could use it for practical lessons. Third, students would learn about healthy food and sustainability."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "car park",
+   "de": "Parkplatz"
+  },
+  {
+   "en": "council",
+   "de": "Gemeinderat, Stadtverwaltung"
+  },
+  {
+   "en": "charity run",
+   "de": "Spendenlauf"
+  },
+  {
+   "en": "concrete",
+   "de": "Beton"
+  },
+  {
+   "en": "raised bed",
+   "de": "Hochbeet"
+  },
+  {
+   "en": "greenhouse",
+   "de": "Gewächshaus"
+  },
+  {
+   "en": "pond",
+   "de": "Teich"
+  },
+  {
+   "en": "soil",
+   "de": "Erde"
+  },
+  {
+   "en": "enthusiastic",
+   "de": "begeistert"
+  },
+  {
+   "en": "beehive",
+   "de": "Bienenstock"
+  }
+ ]
 }

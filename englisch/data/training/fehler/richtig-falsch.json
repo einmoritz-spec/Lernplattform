@@ -150,6 +150,80 @@
      "true": false
     }
    ]
+  },
+  {
+   "title": "Grammatikregeln (Mittelstufe)",
+   "items": [
+    {
+     "statement": "Im if-Satz Typ II kann man statt \"was\" auch \"were\" sagen: \"If I were you …\"",
+     "true": true
+    },
+    {
+     "statement": "\"Mustn't\" bedeutet „nicht müssen“.",
+     "true": false
+    },
+    {
+     "statement": "Nach \"since\" steht ein Zeitpunkt, nach \"for\" eine Zeitspanne.",
+     "true": true
+    },
+    {
+     "statement": "\"Information\" hat im Englischen keinen Plural mit -s.",
+     "true": true
+    },
+    {
+     "statement": "Fragen nach dem Subjekt wie \"Who called you?\" brauchen kein \"did\".",
+     "true": true
+    },
+    {
+     "statement": "Das Passiv bildet man mit \"have\" und der Grundform.",
+     "true": false
+    },
+    {
+     "statement": "\"Who's\" und \"whose\" bedeuten dasselbe.",
+     "true": false
+    },
+    {
+     "statement": "Nach Präpositionen steht das Verb in der -ing-Form.",
+     "true": true
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Sprache und Text",
+   "items": [
+    {
+     "statement": "Ein \"comment\" gibt den Inhalt eines Textes ohne eigene Meinung wieder.",
+     "true": false
+    },
+    {
+     "statement": "Eine \"summary\" steht normalerweise im Simple Present.",
+     "true": true
+    },
+    {
+     "statement": "In einem \"formal letter\" sind Kurzformen wie \"I'm\" üblich.",
+     "true": false
+    },
+    {
+     "statement": "\"Eventually\" bedeutet „schließlich“, nicht „eventuell“.",
+     "true": true
+    },
+    {
+     "statement": "Beginnt ein Satz mit \"Rarely\", folgt oft die Wortstellung einer Frage: \"Rarely have I …\"",
+     "true": true
+    },
+    {
+     "statement": "Ein nicht notwendiger Relativsatz wird durch Kommas abgetrennt und kann mit \"that\" beginnen.",
+     "true": false
+    },
+    {
+     "statement": "\"Fewer\" steht bei zählbaren, \"less\" bei unzählbaren Nomen.",
+     "true": true
+    },
+    {
+     "statement": "Eine \"metaphor\" vergleicht zwei Dinge immer mit \"like\" oder \"as\".",
+     "true": false
+    }
+   ]
   }
  ]
 }

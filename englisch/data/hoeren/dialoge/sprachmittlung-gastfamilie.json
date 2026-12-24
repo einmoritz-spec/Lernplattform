@@ -15,8 +15,8 @@
      "who": "you",
      "options": [
       "He says you should take the tablets three times a day after meals and drink plenty of water.",
-      "He says you must eat three tablets a day.",
-      "He says you should drink after the tablets three times."
+      "He says you should take three tablets after the food every day and drink much water.",
+      "He says you should take the tablets three times a day before meals and drink plenty of water."
      ],
      "correctIndex": 0
     },
@@ -28,8 +28,8 @@
      "who": "you",
      "options": [
       "If your temperature hasn't gone down in three days, you should come back.",
-      "If the fever doesn't sink, come again in three days.",
-      "Then you are very ill."
+      "If your temperature doesn't sink in three days, you should come again back.",
+      "If your temperature has gone down in three days, you should come back."
      ],
      "correctIndex": 0
     },
@@ -40,9 +40,9 @@
     {
      "who": "you",
      "options": [
-      "Let me ask the receptionist for you.",
-      "Yes, sure, everything is free.",
-      "I don't know, it's not my problem."
+      "Let me ask at reception for you.",
+      "Let me ask by the reception for you.",
+      "I ask at the recipe for you."
      ],
      "correctIndex": 0
     }
@@ -59,9 +59,9 @@
     {
      "who": "you",
      "options": [
-      "She said the parcel costs 18 euros and takes about five working days.",
-      "She said the parcel costs eighteen euro and takes five days of work.",
-      "She says the parcel is costing 18 euros and needs five days working."
+      "She says the parcel costs 18 euros and takes about five working days.",
+      "She says the parcel costs 18 euros and takes about five weeks.",
+      "She says the packet costs 18 euros and needs about five work days."
      ],
      "correctIndex": 0
     },
@@ -73,8 +73,8 @@
      "who": "you",
      "options": [
       "Yes, for two euros more it arrives in three days.",
-      "Yes, for two euros more it will be there in three days.",
-      "Yes, for two euros more it arrives after three days."
+      "Yes, for two euros it arrives in three days.",
+      "Yes, for two euros more it arrives until three days."
      ],
      "correctIndex": 0
     },
@@ -86,8 +86,8 @@
      "who": "you",
      "options": [
       "It's a number that lets you check online where the parcel is.",
-      "It's a number that you can check online where the parcel is.",
-      "It is a number for check the parcel online."
+      "It's a number with that you can check online where the parcel is.",
+      "It's a number for to check online where the parcel is."
      ],
      "correctIndex": 0
     },
@@ -99,8 +99,66 @@
      "who": "you",
      "options": [
       "I'll tell her. (zur Angestellten) Wir nehmen die schnelle Variante mit Sendungsnummer, bitte.",
-      "I tell her. (zur Angestellten) Wir nehmen die schnelle Variante mit Sendungsnummer, bitte.",
-      "I'll tell her. (zur Angestellten) Wir nehmen das billige Paket ohne Nummer, bitte."
+      "I'll tell her. (zur Angestellten) Wir nehmen die schnelle Variante ohne Sendungsnummer, bitte.",
+      "I'll tell her. (zur Angestellten) Wir nehmen die normale Variante mit Sendungsnummer, bitte."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Am Fahrradverleih",
+   "situation": "Dein Gastvater aus Manchester will in Deutschland ein Fahrrad leihen. Der Verleiher sagt: „Ein Tag kostet 12 Euro, drei Tage kosten 30 Euro. Als Pfand brauche ich den Ausweis oder 50 Euro. Die Räder müssen bis 18 Uhr zurück sein, sonst wird ein weiterer Tag berechnet.“",
+   "lines": [
+    {
+     "who": "Host dad",
+     "text": "So, what's the price?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It's 12 euros for one day, or 30 euros for three days.",
+      "It's 12 euros for one day, or 30 euros for every of three days.",
+      "It costs 12 euro on a day, or 30 euros in three days."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host dad",
+     "text": "Do I have to leave anything as security?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, either your ID or a deposit of 50 euros.",
+      "Yes, either your ID or a fee of 50 euros.",
+      "Yes, your ID and a pawn of 50 euros."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host dad",
+     "text": "And when do the bikes need to be back?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "By 6 p.m. Otherwise you'll be charged for another day.",
+      "Until 6 p.m. Otherwise you'll have to pay for one more day already now.",
+      "At the latest to 6 p.m. Else they calculate you a further day."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host dad",
+     "text": "Right. Tell him we'll take two bikes for three days."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Sure. (zum Verleiher) Wir nehmen zwei Räder für drei Tage, bitte.",
+      "Sure. (zum Verleiher) Wir nehmen drei Räder für zwei Tage, bitte.",
+      "Sure. (zum Verleiher) Er nimmt ein Rad für drei Tage, bitte."
      ],
      "correctIndex": 0
     }

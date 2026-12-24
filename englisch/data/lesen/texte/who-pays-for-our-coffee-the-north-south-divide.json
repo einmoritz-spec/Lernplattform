@@ -52,6 +52,36 @@
     "It only sells tea and chocolate"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why does the text begin with the price of a cappuccino?",
+   "options": [
+    "To recommend a particular café in London or Berlin",
+    "To show that coffee is cheaper in the Global South",
+    "To link a global problem to the reader's everyday life",
+    "To complain that customers leave too little as a tip"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "In the sentence about countries being 'caught in a trap', the word 'trap' suggests that …",
+   "options": [
+    "they have deliberately deceived their trading partners",
+    "they are protected from changes in world prices",
+    "they are unwilling to sell their goods to anyone",
+    "they find it very hard to escape from the situation"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Which statement best reflects the author's view?",
+   "options": [
+    "The divide is real, but the picture is complex and change is possible",
+    "There is no real difference between rich and poor countries today",
+    "Consumers are powerless, so they need not think about prices",
+    "Aid has solved almost all the problems of the Global South"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -101,7 +131,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Most coffee is grown in Germany.",
+   "question": "Willy Brandt was still German Chancellor when the report came out in 1980.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +148,76 @@
   {
    "question": "Discuss whether buying fair-trade products is an effective way to fight global inequality.",
    "sample": "Buying fair-trade products helps individual farmers by guaranteeing minimum prices and funding schools and clean water. It also raises awareness among consumers. However, fair trade reaches only a small share of farmers and cannot change the structures of world trade on its own. In my opinion, it is a useful first step, but fair trade rules, investment and political decisions are needed to close the gap."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "beans",
+   "de": "Bohnen"
+  },
+  {
+   "en": "equator",
+   "de": "Äquator"
+  },
+  {
+   "en": "colonies",
+   "de": "Kolonien"
+  },
+  {
+   "en": "profits",
+   "de": "Gewinne"
+  },
+  {
+   "en": "processing",
+   "de": "Verarbeitung"
+  },
+  {
+   "en": "income",
+   "de": "Einkommen"
+  },
+  {
+   "en": "debts",
+   "de": "Schulden"
+  },
+  {
+   "en": "droughts",
+   "de": "Dürren"
+  },
+  {
+   "en": "harvests",
+   "de": "Ernten"
+  },
+  {
+   "en": "poverty",
+   "de": "Armut"
+  },
+  {
+   "en": "investment",
+   "de": "Investitionen"
+  },
+  {
+   "en": "premium",
+   "de": "Aufschlag, Prämie"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline why many countries of the Global South are at a disadvantage in world trade, according to the text.",
+   "words": "ca. 150 Wörter",
+   "sample": "The text explains that many poorer countries mainly sell raw materials, for example coffee, cocoa, cotton or metals. The prices they receive for these goods on the world market are low, whereas most of the money is earned later, when the products are processed, advertised and sold in other parts of the world.<br><br>This dependence makes them vulnerable. If prices suddenly drop, millions of farmers can lose their living. Countries may also have borrowed money to build important things like roads and hospitals and then be unable to pay it back.<br><br>Climate change makes the situation worse. Although these countries are the least responsible for it, they often suffer the most. Dry periods ruin crops, and coffee has to be grown at ever greater heights. Many of these states were once colonies, which is part of the background to the divide."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author uses the example of coffee to make a complex economic issue understandable.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author uses coffee as a thread that runs from the first line to the last. The title asks 'Who Pays for Our Coffee?'. The possessive 'Our' includes the reader, and the verb 'Pays' refers not only to the price at the counter but also to the costs borne by others.<br><br>The introduction contrasts large and small figures: more than 'two billion cups' a day, three or four euros for a cappuccino, but 'only a few cents' for the farmer. This difference is immediately clear and seems unjust. Named places such as London and Ethiopia turn abstract regions into real locations.<br><br>Only then are the terms 'Global North' and 'Global South' introduced and explained. The metaphor of a 'trap' simplifies the economic dependence, and verbs like 'roasting, processing, branding and selling' follow the path of the bean, showing where value is added.<br><br>The final sentence returns to the café. The invitation to ask 'who earned what along the way?' addresses the reader as a customer. This circular structure makes a worldwide problem personal and suggests that everyone has a small share of responsibility."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Assess how much influence consumers in rich countries really have on global inequality.",
+   "words": "ca. 200 Wörter",
+   "sample": "'Vote with your wallet' is a popular slogan. But can our shopping really change the world?<br><br>Consumers do have some power. Companies watch carefully what sells. If many customers buy fair-trade or directly traded coffee, more farmers receive higher and more reliable prices, and firms that ignore working conditions risk their reputation. Public interest can also encourage politicians to act.<br><br>However, this influence should not be overestimated. Fair products are often more expensive, so not everyone can afford them. Labels are confusing, and some promises are mainly advertising. Above all, one person's choice cannot change trade rules, cancel debts or stop climate change. Most of us also buy hundreds of other products whose origin we never check. There is also a danger that buying the 'right' coffee simply gives us a good conscience.<br><br>In my view, consumers matter, but mainly if they are also citizens. Buying responsibly is a sensible start. It shows producers and companies that fairness is wanted. It becomes far more effective when people inform themselves, support political reforms and ask their schools, companies and town halls to buy fairly, too."
   }
  ]
 }

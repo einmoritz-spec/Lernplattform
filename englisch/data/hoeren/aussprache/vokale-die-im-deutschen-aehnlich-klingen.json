@@ -96,6 +96,53 @@
      "bde": "Nuss"
     }
    ]
+  },
+  {
+   "title": "Noch mehr Vokale",
+   "pairs": [
+    {
+     "a": "bat",
+     "ade": "Fledermaus",
+     "b": "but",
+     "bde": "aber"
+    },
+    {
+     "a": "ankle",
+     "ade": "Knöchel",
+     "b": "uncle",
+     "bde": "Onkel"
+    },
+    {
+     "a": "track",
+     "ade": "Gleis, Spur",
+     "b": "truck",
+     "bde": "Lastwagen"
+    },
+    {
+     "a": "pepper",
+     "ade": "Pfeffer",
+     "b": "paper",
+     "bde": "Papier"
+    },
+    {
+     "a": "test",
+     "ade": "Test",
+     "b": "taste",
+     "bde": "Geschmack"
+    },
+    {
+     "a": "shirt",
+     "ade": "Hemd",
+     "b": "short",
+     "bde": "kurz"
+    },
+    {
+     "a": "bird",
+     "ade": "Vogel",
+     "b": "board",
+     "bde": "Brett, Tafel"
+    }
+   ]
   }
  ]
 }

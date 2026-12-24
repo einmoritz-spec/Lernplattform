@@ -1,50 +1,550 @@
 {
-  "title": "Grammatik-Test",
-  "type": "mc",
-  "sets": [
+ "title": "Grammatik-Test",
+ "type": "mc",
+ "sets": [
+  {
+   "title": "Zeiten im Test",
+   "items": [
     {
-      "title": "Zeiten im Test",
-      "items": [
-        {"question": "By the time we arrived, the film ___.", "options": ["had already started", "has already started", "already started"], "correctIndex": 0},
-        {"question": "Listen! Somebody ___ at the door.", "options": ["knocks", "is knocking", "knocked"], "correctIndex": 1},
-        {"question": "She ___ to Paris three times.", "options": ["went", "has gone", "has been"], "correctIndex": 2},
-        {"question": "I ___ my homework yet.", "options": ["didn't finish", "haven't finished", "don't finish"], "correctIndex": 1},
-        {"question": "This time tomorrow, we ___ on the beach.", "options": ["will lie", "will be lying", "lie"], "correctIndex": 1},
-        {"question": "He ___ football since he was seven.", "options": ["plays", "has been playing", "played"], "correctIndex": 1}
-      ]
+     "question": "By the time we arrived, the film ___.",
+     "options": [
+      "has already started",
+      "had already started",
+      "would already start"
+     ],
+     "correctIndex": 1
     },
     {
-      "title": "Grammatik-Mix",
-      "items": [
-        {"question": "You ___ finish your homework before you can go out.", "options": ["must", "can", "might"], "correctIndex": 0},
-        {"question": "This is the ___ film I have ever seen.", "options": ["more good", "best", "goodest"], "correctIndex": 1},
-        {"question": "She is interested ___ art.", "options": ["on", "in", "at"], "correctIndex": 1},
-        {"question": "He drives very ___.", "options": ["careful", "carefully", "care"], "correctIndex": 1},
-        {"question": "You ___ smoke here — it's forbidden.", "options": ["don't have to", "mustn't", "shouldn't"], "correctIndex": 1},
-        {"question": "___ many people at the party.", "options": ["There was", "There were", "There is"], "correctIndex": 1}
-      ]
+     "question": "Listen! Somebody ___ at the door.",
+     "options": [
+      "knocks",
+      "is knocking",
+      "knocked"
+     ],
+     "correctIndex": 1
     },
     {
-      "title": "Present Perfect oder Simple Past?",
-      "items": [
-        {"question": "I ___ him yesterday.", "options": ["have seen", "saw", "had seen"], "correctIndex": 1},
-        {"question": "Have you ever ___ to Australia?", "options": ["went", "been", "go"], "correctIndex": 1},
-        {"question": "She ___ here since 2015.", "options": ["lived", "has lived", "lives"], "correctIndex": 1},
-        {"question": "They ___ the museum last week.", "options": ["visited", "have visited", "visit"], "correctIndex": 0},
-        {"question": "I ___ my homework already.", "options": ["did", "have done", "do"], "correctIndex": 1},
-        {"question": "Shakespeare ___ many plays.", "options": ["wrote", "has written", "writes"], "correctIndex": 0}
-      ]
+     "question": "She ___ to Paris three times, so she knows the city well.",
+     "options": [
+      "goes",
+      "was being",
+      "has been"
+     ],
+     "correctIndex": 2
     },
     {
-      "title": "Passiv erkennen",
-      "items": [
-        {"question": "The letter ___ by Tom.", "options": ["writes", "was written", "wrote"], "correctIndex": 1},
-        {"question": "English ___ in many countries.", "options": ["speaks", "is spoken", "spoke"], "correctIndex": 1},
-        {"question": "The Eiffel Tower ___ in 1889.", "options": ["built", "was built", "builds"], "correctIndex": 1},
-        {"question": "This song ___ on the radio every day.", "options": ["plays", "is played", "played"], "correctIndex": 1},
-        {"question": "The homework must ___ by Friday.", "options": ["finish", "be finished", "finished"], "correctIndex": 1},
-        {"question": "The window ___ during the storm last night.", "options": ["broke", "was broken", "breaks"], "correctIndex": 1}
-      ]
+     "question": "I ___ my homework yet.",
+     "options": [
+      "didn't finish",
+      "haven't finished",
+      "don't finish"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This time tomorrow, we ___ on the beach.",
+     "options": [
+      "will lie",
+      "will be lying",
+      "lie"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He ___ football since he was seven.",
+     "options": [
+      "plays",
+      "has been playing",
+      "played"
+     ],
+     "correctIndex": 1
     }
-  ]
+   ]
+  },
+  {
+   "title": "Grammatik-Mix",
+   "items": [
+    {
+     "question": "You ___ finish your homework before you can go out.",
+     "options": [
+      "must",
+      "can",
+      "might"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "This is the ___ film I have ever seen.",
+     "options": [
+      "more good",
+      "best",
+      "goodest"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She is interested ___ art.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He drives very ___.",
+     "options": [
+      "careful",
+      "carefully",
+      "care"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You ___ smoke here — it's forbidden.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "shouldn't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ many people at the party.",
+     "options": [
+      "There was",
+      "There were",
+      "There is"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Present Perfect oder Simple Past?",
+   "items": [
+    {
+     "question": "I ___ him yesterday.",
+     "options": [
+      "have seen",
+      "saw",
+      "had seen"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Have you ever ___ to Australia?",
+     "options": [
+      "went",
+      "been",
+      "go"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ here since 2015.",
+     "options": [
+      "lived",
+      "has lived",
+      "lives"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ the museum last week.",
+     "options": [
+      "visited",
+      "have visited",
+      "visit"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I ___ my homework already.",
+     "options": [
+      "did",
+      "have done",
+      "do"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Shakespeare ___ many plays.",
+     "options": [
+      "wrote",
+      "has written",
+      "writes"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Passiv erkennen",
+   "items": [
+    {
+     "question": "The letter ___ by Tom.",
+     "options": [
+      "writes",
+      "was written",
+      "wrote"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "English ___ in many countries.",
+     "options": [
+      "speaks",
+      "is spoken",
+      "spoke"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The Eiffel Tower ___ in 1889.",
+     "options": [
+      "built",
+      "was built",
+      "builds"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This song ___ by almost every radio station these days.",
+     "options": [
+      "is played",
+      "plays",
+      "is playing"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The homework must ___ by Friday.",
+     "options": [
+      "finish",
+      "be finished",
+      "finished"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The window ___ by a falling branch last night.",
+     "options": [
+      "broke",
+      "was broken",
+      "has broken"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: Klasse 5–6",
+   "items": [
+    {
+     "question": "My sister ___ TV after school.",
+     "options": [
+      "watch",
+      "watching",
+      "watches"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ you like bananas?",
+     "options": [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Look! The cat ___ on the piano.",
+     "options": [
+      "sleeps",
+      "is sleeping",
+      "sleep"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "There ___ two windows in my room.",
+     "options": [
+      "is",
+      "be",
+      "are"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "We ___ at the beach yesterday.",
+     "options": [
+      "were",
+      "was",
+      "are"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Can Lily ___ the guitar?",
+     "options": [
+      "plays",
+      "play",
+      "to play"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "These are my parents. This is ___ car.",
+     "options": [
+      "there",
+      "they",
+      "their"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I get up ___ seven o'clock.",
+     "options": [
+      "at",
+      "on",
+      "in"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Mittelstufe: Klasse 7–8",
+   "items": [
+    {
+     "question": "If it's sunny on Sunday, we ___ a picnic.",
+     "options": [
+      "would have",
+      "will have",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You ___ eat so fast. It's bad for you.",
+     "options": [
+      "needn't",
+      "couldn't",
+      "shouldn't"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Is this the shop ___ sells vintage records?",
+     "options": [
+      "that",
+      "what",
+      "who"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "While I ___ home, I saw a fox.",
+     "options": [
+      "walk",
+      "was walking",
+      "have walked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She speaks English ___ than her brother.",
+     "options": [
+      "more fluent",
+      "most fluently",
+      "more fluently"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I haven't got ___ money left.",
+     "options": [
+      "any",
+      "some",
+      "no"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The match ___ because of the storm yesterday.",
+     "options": [
+      "has cancelled",
+      "was cancelled",
+      "cancelled"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We enjoyed ___ at the party.",
+     "options": [
+      "us",
+      "ourself",
+      "ourselves"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Klasse 9–10",
+   "items": [
+    {
+     "question": "If I ___ you, I'd apologise.",
+     "options": [
+      "were",
+      "am",
+      "would be"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He asked me where I ___.",
+     "options": [
+      "have I been",
+      "had been",
+      "did I be"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'm not used to ___ on the left.",
+     "options": [
+      "drive",
+      "have driven",
+      "driving"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The woman ___ bag was stolen called the police.",
+     "options": [
+      "whose",
+      "who's",
+      "which"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She has been learning Japanese ___ three years.",
+     "options": [
+      "since",
+      "for",
+      "during"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You ___ have locked the door. I found it wide open.",
+     "options": [
+      "mustn't",
+      "needn't",
+      "can't"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The museum is said ___ over a million objects.",
+     "options": [
+      "to hold",
+      "holding",
+      "that it holds"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I wish it ___ raining.",
+     "options": [
+      "stops",
+      "would stop",
+      "will stop"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe",
+   "items": [
+    {
+     "question": "Not only ___ late, but he also forgot the tickets.",
+     "options": [
+      "he was",
+      "did he be",
+      "was he"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Had I known about the delay, I ___ a later train.",
+     "options": [
+      "would have taken",
+      "would take",
+      "had taken"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The proposal, the details of ___ are still secret, was approved.",
+     "options": [
+      "whom",
+      "which",
+      "that"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It is essential that every member ___ informed.",
+     "options": [
+      "will be",
+      "being",
+      "be"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "No sooner had we sat down ___ the fire alarm went off.",
+     "options": [
+      "than",
+      "when",
+      "then"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ all the evidence, the jury found him not guilty.",
+     "options": [
+      "Considered",
+      "Having considered",
+      "Being considered"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Were the government to raise taxes, many firms ___ abroad.",
+     "options": [
+      "will move",
+      "had moved",
+      "would move"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "So ___ was the noise that nobody could sleep.",
+     "options": [
+      "great",
+      "much",
+      "many"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
 }

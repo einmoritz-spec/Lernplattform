@@ -330,7 +330,7 @@
    ],
    [
     {
-     "sentence": "An elephant is ___ (big) than a horse.",
+     "sentence": "A lion is ___ (big) than a fox.",
      "answers": [
       "bigger"
      ]
@@ -634,9 +634,9 @@
      ]
     },
     {
-     "sentence": "He is the ___ (funny) person in our class.",
+     "sentence": "Nobody in our class is ___ (funny) than Karim.",
      "answers": [
-      "funniest"
+      "funnier"
      ]
     },
     {
@@ -658,11 +658,10 @@
      ]
     },
     {
-     "sentence": "The faster you run, the ___ (quickly) you finish.",
+     "sentence": "The harder it rains, the ___ (slowly) we drive.",
      "answers": [
-      "more quickly",
-      "quicker",
-      "sooner"
+      "more slowly",
+      "slower"
      ]
     },
     {
@@ -1397,10 +1396,10 @@
    "subtitle": "Vergleiche bauen",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "My brother is taller than my dad.",
+    "My brother is the tallest boy in his class.",
     "This is the most beautiful lake in Germany.",
-    "Her bike is not as fast as mine.",
-    "The film was much better than the book.",
+    "The test was not as difficult as I had expected.",
+    "The film was much better than I had expected.",
     "Who is the best player in your team?",
     "The more you practise, the better you get.",
     "Today is a bit warmer than yesterday.",
@@ -1417,7 +1416,8 @@
      "task": "not as … as: Tom is taller than Ben.",
      "answers": [
       "Ben is not as tall as Tom.",
-      "Ben isn't as tall as Tom."
+      "Ben isn't as tall as Tom.",
+      "Ben is not so tall as Tom."
      ]
     },
     {
@@ -1436,26 +1436,35 @@
     {
      "task": "Superlativ: No mountain in Germany is higher than the Zugspitze.",
      "answers": [
-      "The Zugspitze is the highest mountain in Germany."
+      "The Zugspitze is the highest mountain in Germany.",
+      "The highest mountain in Germany is the Zugspitze."
      ]
     },
     {
      "task": "Superlativ: No subject is more interesting than history for me.",
      "answers": [
-      "History is the most interesting subject for me."
+      "History is the most interesting subject for me.",
+      "For me, history is the most interesting subject.",
+      "The most interesting subject for me is history.",
+      "For me, the most interesting subject is history."
      ]
     },
     {
-     "task": "as … as: Both boxes weigh 5 kg. (heavy)",
+     "task": "as … as: Max is 14 years old, and Ben is 14, too. (old)",
      "answers": [
-      "This box is as heavy as that one.",
-      "One box is as heavy as the other."
+      "Max is as old as Ben.",
+      "Ben is as old as Max.",
+      "Max is just as old as Ben.",
+      "Ben is just as old as Max."
      ]
     },
     {
      "task": "je … desto: If you train more, you get fitter.",
      "answers": [
-      "The more you train, the fitter you get."
+      "The more you train, the fitter you get.",
+      "The more you train, the fitter you will get.",
+      "The more you train, the fitter you'll become.",
+      "The more you train, the fitter you become."
      ]
     },
     {
@@ -1476,7 +1485,8 @@
      "task": "My brother is more taller than me.",
      "answers": [
       "My brother is taller than me.",
-      "My brother is taller than I am."
+      "My brother is taller than I am.",
+      "My brother is taller than I."
      ]
     },
     {

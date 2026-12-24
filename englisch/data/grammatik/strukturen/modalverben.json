@@ -15,14 +15,72 @@
      ],
      [
       "mustn't",
-      "must not"
+      "can't",
+      "may not"
      ],
      [
       "can",
       "may"
      ],
      [
-      "should"
+      "should",
+      "ought to"
+     ]
+    ]
+   },
+   {
+    "title": "My Little Sister",
+    "text": "My sister Ida is only four. She ___ (können) count to twenty, but she ___ (nicht können) read yet. In the evening she ___ (müssen) go to bed at seven. She ___ (dürfen) choose one story, and she ___ (nicht dürfen) watch TV after dinner.",
+    "blanks": [
+     [
+      "can"
+     ],
+     [
+      "can't"
+     ],
+     [
+      "has to",
+      "must"
+     ],
+     [
+      "can",
+      "may",
+      "is allowed to"
+     ],
+     [
+      "mustn't",
+      "can't",
+      "may not"
+     ]
+    ]
+   },
+   {
+    "title": "At the Zoo",
+    "text": "Welcome to the zoo! You ___ (dürfen) take photos of all the animals. You ___ (nicht dürfen) feed them because it makes them ill. Children under six ___ (nicht müssen) pay. You ___ (sollte) start with the penguins: they are very funny. ___ (können) I show you the map?",
+    "blanks": [
+     [
+      "can",
+      "may"
+     ],
+     [
+      "mustn't",
+      "must not",
+      "can't",
+      "may not"
+     ],
+     [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ],
+     [
+      "should",
+      "ought to"
+     ],
+     [
+      "Can",
+      "May",
+      "Shall"
      ]
     ]
    }
@@ -33,7 +91,8 @@
     "text": "You look ill. You ___ (sollte) go to bed. You ___ (nicht müssen) come to school tomorrow. You ___ (nicht dürfen) go swimming with a fever. ___ (können) I bring you some tea? It ___ (könnte) help.",
     "blanks": [
      [
-      "should"
+      "should",
+      "ought to"
      ],
      [
       "don't have to",
@@ -42,11 +101,13 @@
      ],
      [
       "mustn't",
-      "must not"
+      "can't"
      ],
      [
       "Can",
-      "Could"
+      "Could",
+      "Shall",
+      "May"
      ],
      [
       "might",
@@ -54,19 +115,82 @@
       "could"
      ]
     ]
+   },
+   {
+    "title": "A New Phone",
+    "text": "Lena wants a new phone, but her dad says she ___ (müssen) pay for half of it. \"You ___ (könnte) do a paper round,\" he says. Lena ___ (nicht müssen) buy the latest model. Her friend thinks she ___ (sollte) look for a used one. \"But you ___ (nicht dürfen) send money to strangers online,\" the friend warns. When she was ten, Lena ___ (können, Vergangenheit) not save a cent; now she is much better at it.",
+    "blanks": [
+     [
+      "has to",
+      "must"
+     ],
+     [
+      "could",
+      "might",
+      "can"
+     ],
+     [
+      "doesn't have to",
+      "needn't",
+      "doesn't need to"
+     ],
+     [
+      "should",
+      "ought to"
+     ],
+     [
+      "mustn't",
+      "shouldn't"
+     ],
+     [
+      "could"
+     ]
+    ]
+   },
+   {
+    "title": "A Trip to the Mountains",
+    "text": "We ___ (vielleicht) go hiking tomorrow, but it depends on the weather. You ___ (sollte) wear strong shoes. You ___ (nicht müssen) bring a tent because we are staying in a hut. In the national park you ___ (nicht dürfen) light a fire. ___ (dürfen) my brother come with us, please? He ___ (können) walk for hours without getting tired.",
+    "blanks": [
+     [
+      "might",
+      "may",
+      "could"
+     ],
+     [
+      "should",
+      "ought to"
+     ],
+     [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ],
+     [
+      "mustn't",
+      "can't",
+      "may not"
+     ],
+     [
+      "May",
+      "Can",
+      "Could"
+     ],
+     [
+      "can"
+     ]
+    ]
    }
   ],
   "schwer": [
    {
     "title": "Where Is Tom?",
-    "text": "Tom isn't here yet. He ___ (Vermutung: muss) be stuck in traffic — he's never late. He ___ (Vermutung: kann nicht) be ill; I saw him an hour ago. He ___ (vielleicht) have forgotten the time. We ___ (nicht müssen) wait for him, though. ___ (sollen wir) we start without him?",
+    "text": "Tom isn't here yet. He ___ (Vermutung: muss) be stuck in traffic — he's never late. He ___ (Vermutung: kann nicht) be ill; I saw him an hour ago. His bus ___ (vielleicht) be late today. We ___ (nicht müssen) wait for him, though. ___ (sollen) we start without him?",
     "blanks": [
      [
       "must"
      ],
      [
-      "can't",
-      "cannot"
+      "can't"
      ],
      [
       "might",
@@ -75,10 +199,119 @@
      ],
      [
       "don't have to",
-      "needn't"
+      "needn't",
+      "don't need to"
      ],
      [
-      "Shall"
+      "Shall",
+      "Should"
+     ]
+    ]
+   },
+   {
+    "title": "The Empty House",
+    "text": "The curtains are closed and the post is piling up, so the Millers ___ (Vermutung: müssen) be on holiday. They ___ (Vermutung: können nicht) be far away, though, because their car is still here. They ___ (vielleicht) be visiting relatives by train. ___ (sollen) we water their plants? We ___ (nicht müssen) do it today, but we ___ (sollte) not forget.",
+    "blanks": [
+     [
+      "must"
+     ],
+     [
+      "can't"
+     ],
+     [
+      "might",
+      "may",
+      "could"
+     ],
+     [
+      "Shall",
+      "Should"
+     ],
+     [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ],
+     [
+      "should",
+      "ought to",
+      "must"
+     ]
+    ]
+   },
+   {
+    "title": "Rules at the Climbing Hall",
+    "text": "Beginners ___ (müssen) do a safety course first. You ___ (nicht dürfen) climb without a partner. You ___ (nicht müssen) buy your own shoes: you ___ (können) borrow them at the desk. If you feel dizzy, you ___ (sollte) tell the instructor at once. A small mistake ___ (vielleicht) cause a serious accident.",
+    "blanks": [
+     [
+      "must",
+      "have to"
+     ],
+     [
+      "mustn't",
+      "can't",
+      "may not"
+     ],
+     [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ],
+     [
+      "can",
+      "may"
+     ],
+     [
+      "should",
+      "must",
+      "ought to"
+     ],
+     [
+      "might",
+      "may",
+      "could",
+      "can"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Who Ate the Cake?",
+    "text": "\"The cake has gone! Someone in this house ___ (Vermutung: muss) be very full,\" said Gran. \"It ___ (Vermutung: kann nicht) be Grandpa, because he doesn't like chocolate.\" – \"It ___ (vielleicht) be the dog,\" said Max, \"but dogs ___ (nicht dürfen) eat chocolate, so we ___ (sollte) call the vet if it was him.\" – \"You ___ (nicht müssen) worry,\" said Mum with a smile. \"I ___ (Vergangenheit: nicht können) resist. ___ (sollen) I bake another one?\"",
+    "blanks": [
+     [
+      "must"
+     ],
+     [
+      "can't"
+     ],
+     [
+      "might",
+      "may",
+      "could"
+     ],
+     [
+      "mustn't",
+      "shouldn't",
+      "can't"
+     ],
+     [
+      "should",
+      "ought to",
+      "must"
+     ],
+     [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ],
+     [
+      "couldn't"
+     ],
+     [
+      "Shall",
+      "Should"
      ]
     ]
    }
@@ -88,101 +321,180 @@
   "leicht": [
    [
     {
-     "sentence": "I ___ swim very well.",
+     "sentence": "My brother is six, and he ___ (können) swim very well.",
      "answers": [
       "can"
      ]
     },
     {
-     "sentence": "You ___ do your homework before dinner.",
-     "answers": [
-      "must",
-      "have to",
-      "should"
-     ]
-    },
-    {
-     "sentence": "She ___ speak French and German.",
-     "answers": [
-      "can"
-     ]
-    },
-    {
-     "sentence": "We ___ wear a seatbelt in the car.",
+     "sentence": "You ___ (müssen) do your homework before dinner.",
      "answers": [
       "must",
       "have to"
      ]
     },
     {
-     "sentence": "He ___ ride a bike when he was five.",
+     "sentence": "Aisha ___ (können) speak French and Arabic.",
+     "answers": [
+      "can"
+     ]
+    },
+    {
+     "sentence": "We ___ (müssen) wear a seatbelt in the car.",
+     "answers": [
+      "must",
+      "have to"
+     ]
+    },
+    {
+     "sentence": "Grandpa ___ (können, Vergangenheit) ride a bike when he was five.",
      "answers": [
       "could",
       "was able to"
      ]
     },
     {
-     "sentence": "You ___ be quiet in the library.",
+     "sentence": "You ___ (nicht dürfen) shout in the library.",
      "answers": [
-      "must",
-      "have to",
-      "should"
+      "mustn't",
+      "can't",
+      "may not"
      ]
     },
     {
-     "sentence": "I ___ ride a bike very well.",
+     "sentence": "Penguins are birds, but they ___ (nicht können) fly.",
      "answers": [
-      "can"
+      "can't"
      ]
     }
    ],
    [
     {
-     "sentence": "She ___ play the violin beautifully.",
+     "sentence": "___ (können) you play a musical instrument? – Yes, the drums.",
+     "answers": [
+      "Can"
+     ]
+    },
+    {
+     "sentence": "___ (dürfen) I go to Mia's house, Mum?",
+     "answers": [
+      "Can",
+      "May",
+      "Could"
+     ]
+    },
+    {
+     "sentence": "It's late. I ___ (müssen) go home now.",
+     "answers": [
+      "must",
+      "have to",
+      "have got to"
+     ]
+    },
+    {
+     "sentence": "My little cousin ___ (nicht können) tie his shoes yet.",
+     "answers": [
+      "can't"
+     ]
+    },
+    {
+     "sentence": "You ___ (sollte) brush your teeth after breakfast.",
+     "answers": [
+      "should",
+      "ought to"
+     ]
+    },
+    {
+     "sentence": "Tomorrow is Saturday, so we ___ (nicht müssen) get up early.",
+     "answers": [
+      "don't have to",
+      "needn't",
+      "don't need to",
+      "won't have to",
+      "won't need to"
+     ]
+    },
+    {
+     "sentence": "Dogs ___ (nicht dürfen) come into this shop.",
+     "answers": [
+      "mustn't",
+      "can't",
+      "may not",
+      "are not allowed to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Owls ___ (können) see very well at night.",
      "answers": [
       "can"
      ]
     },
     {
-     "sentence": "We ___ wear helmets when cycling.",
+     "sentence": "A baby ___ (nicht können) walk when it is born.",
      "answers": [
-      "must",
-      "have to",
-      "should"
+      "can't"
      ]
     },
     {
-     "sentence": "He ___ swim when he was six.",
+     "sentence": "I ___ (Vergangenheit: können) read when I was five.",
      "answers": [
-      "could"
+      "could",
+      "was able to"
      ]
     },
     {
-     "sentence": "I ___ speak a little Spanish.",
+     "sentence": "___ (können) your parrot talk? – Only two words.",
      "answers": [
-      "can"
+      "Can"
      ]
     },
     {
-     "sentence": "You ___ brush your teeth every day.",
+     "sentence": "We were so tired that we ___ (Vergangenheit: nicht können) stay awake.",
      "answers": [
-      "must",
-      "have to",
-      "should"
+      "couldn't",
+      "were not able to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "In our family everybody ___ (müssen) help with the washing-up.",
+     "answers": [
+      "has to",
+      "must"
      ]
     },
     {
-     "sentence": "She ___ sing very well.",
+     "sentence": "You ___ (nicht dürfen) leave your bike in the hall.",
      "answers": [
-      "can"
+      "mustn't",
+      "can't",
+      "may not"
      ]
     },
     {
-     "sentence": "We ___ listen to the teacher.",
+     "sentence": "It's the holidays, so I ___ (nicht müssen) set my alarm.",
      "answers": [
-      "must",
-      "have to",
-      "should"
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ]
+    },
+    {
+     "sentence": "You ___ (dürfen) stay up until ten tonight.",
+     "answers": [
+      "can",
+      "may"
+     ]
+    },
+    {
+     "sentence": "You ___ (sollte) feed the hamster before you go out.",
+     "answers": [
+      "should",
+      "ought to",
+      "must"
      ]
     }
    ]
@@ -190,124 +502,177 @@
   "mittel": [
    [
     {
-     "sentence": "You ___ smoke in this building.",
+     "sentence": "You ___ (nicht dürfen) park in front of the fire station.",
      "answers": [
       "mustn't",
-      "must not",
       "can't",
-      "cannot"
+      "may not"
      ]
     },
     {
-     "sentence": "You look tired. You ___ rest a bit.",
+     "sentence": "You've been reading for hours. You ___ (sollte) rest your eyes.",
      "answers": [
       "should",
       "ought to"
      ]
     },
     {
-     "sentence": "When I was little, I ___ climb trees very fast.",
+     "sentence": "When my mum was little, she ___ (können, Vergangenheit) walk on her hands.",
      "answers": [
       "could",
       "was able to"
      ]
     },
     {
-     "sentence": "You ___ eat more vegetables — it's healthier.",
+     "sentence": "This juice is full of sugar. You ___ (sollte nicht) drink so much of it.",
      "answers": [
-      "should",
-      "ought to"
+      "shouldn't",
+      "ought not to"
      ]
     },
     {
-     "sentence": "___ you help me carry these bags, please?",
+     "sentence": "___ (könnten) you help me carry these boxes, please?",
      "answers": [
-      "could",
-      "can",
-      "would",
-      "will"
+      "Could",
+      "Would"
      ]
     }
    ],
    [
     {
-     "sentence": "Students ___ not use their phones during the exam.",
-     "answers": [
-      "must",
-      "may",
-      "should",
-      "can"
-     ]
-    },
-    {
-     "sentence": "You look ill. You ___ see a doctor.",
-     "answers": [
-      "should",
-      "ought to"
-     ]
-    },
-    {
-     "sentence": "When I was young, I ___ climb any tree.",
-     "answers": [
-      "could",
-      "was able to"
-     ]
-    },
-    {
-     "sentence": "You ___ drink more water — it's good for you.",
-     "answers": [
-      "should",
-      "ought to"
-     ]
-    },
-    {
-     "sentence": "___ you pass me the salt, please?",
-     "answers": [
-      "could",
-      "can",
-      "would",
-      "will"
-     ]
-    }
-   ],
-   [
-    {
-     "sentence": "You ___ run near the pool.",
+     "sentence": "Candidates ___ (nicht dürfen) talk during the exam.",
      "answers": [
       "mustn't",
-      "must not",
+      "may not",
+      "can't"
+     ]
+    },
+    {
+     "sentence": "That cough sounds bad. You ___ (sollte) see a doctor.",
+     "answers": [
+      "should",
+      "ought to"
+     ]
+    },
+    {
+     "sentence": "I looked everywhere, but I ___ (Vergangenheit: nicht können) find my key.",
+     "answers": [
+      "couldn't",
+      "was not able to"
+     ]
+    },
+    {
+     "sentence": "The museum is free on Sundays, so you ___ (nicht müssen) pay.",
+     "answers": [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ]
+    },
+    {
+     "sentence": "___ (dürfen, sehr höflich) I leave a little earlier today, Ms Carter?",
+     "answers": [
+      "May",
+      "Might",
+      "Could"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The floor is wet. You ___ (nicht dürfen) run here.",
+     "answers": [
+      "mustn't",
       "can't",
-      "cannot"
+      "may not"
      ]
     },
     {
-     "sentence": "You look upset. You ___ talk to someone.",
+     "sentence": "You two look upset. You ___ (sollte) talk to each other.",
      "answers": [
       "should",
       "ought to"
      ]
     },
     {
-     "sentence": "As a child, I ___ stay up late on weekends.",
+     "sentence": "We were too far away, so we ___ (Vergangenheit: nicht können) hear the singer.",
      "answers": [
-      "could",
-      "was allowed to"
+      "couldn't",
+      "were not able to"
      ]
     },
     {
-     "sentence": "You ___ apologise — it would help.",
+     "sentence": "___ (sollen) I close the window? – Yes, please.",
      "answers": [
-      "should",
-      "ought to"
+      "Shall",
+      "Should"
      ]
     },
     {
-     "sentence": "___ you lend me a pen, please?",
+     "sentence": "___ (könnten) you lend me your ruler for a moment?",
      "answers": [
-      "could",
-      "can",
-      "would",
-      "will"
+      "Could",
+      "Can",
+      "Would"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The water isn't safe. You ___ (nicht dürfen) drink it.",
+     "answers": [
+      "mustn't",
+      "can't",
+      "may not",
+      "shouldn't"
+     ]
+    },
+    {
+     "sentence": "I've already washed the car, so you ___ (nicht müssen) do it.",
+     "answers": [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ]
+    },
+    {
+     "sentence": "Visitors ___ (nicht dürfen) enter the lab without a teacher.",
+     "answers": [
+      "mustn't",
+      "can't",
+      "may not"
+     ]
+    },
+    {
+     "sentence": "It's only a short walk. We ___ (nicht müssen) take the bus.",
+     "answers": [
+      "don't have to",
+      "needn't",
+      "don't need to"
+     ]
+    },
+    {
+     "sentence": "Tom ___ (nicht müssen) wear glasses any more since his operation.",
+     "answers": [
+      "doesn't have to",
+      "needn't",
+      "doesn't need to"
+     ]
+    },
+    {
+     "sentence": "You ___ (nicht dürfen) copy from your neighbour in a test.",
+     "answers": [
+      "mustn't",
+      "can't",
+      "may not"
+     ]
+    },
+    {
+     "sentence": "You ___ (nicht müssen) answer all the questions: just choose five.",
+     "answers": [
+      "don't have to",
+      "needn't",
+      "don't need to"
      ]
     }
    ]
@@ -315,7 +680,7 @@
   "schwer": [
    [
     {
-     "sentence": "It ___ rain later, the sky looks dark.",
+     "sentence": "Look at those black clouds! It ___ (vielleicht) rain before we get home.",
      "answers": [
       "might",
       "may",
@@ -323,94 +688,39 @@
      ]
     },
     {
-     "sentence": "___ I open the window, please?",
+     "sentence": "You've walked twenty kilometres. You ___ (Vermutung: muss) be exhausted.",
      "answers": [
-      "may",
-      "could",
-      "can"
+      "must"
      ]
     },
     {
-     "sentence": "He ___ be at home — his car isn't there.",
+     "sentence": "That ___ (Vermutung: kann nicht) be Ryan over there. He's in Spain this week.",
      "answers": [
       "can't",
-      "cannot",
-      "might not",
-      "may not",
-      "isn't likely to"
+      "couldn't"
      ]
     },
     {
-     "sentence": "You ___ run in the corridor, it's dangerous.",
+     "sentence": "The lift is broken, so we ___ (müssen) use the stairs.",
      "answers": [
-      "mustn't",
-      "must not",
-      "shouldn't",
-      "should not",
-      "can't",
-      "cannot"
-     ]
-    },
-    {
-     "sentence": "You ___ come to the party — it's totally up to you.",
-     "answers": [
-      "don't have to",
-      "needn't",
-      "don't need to",
-      "do not have to",
-      "do not need to"
-     ]
-    }
-   ],
-   [
-    {
-     "sentence": "It ___ snow tonight, look at the sky.",
-     "answers": [
-      "might",
-      "may",
-      "could"
-     ]
-    },
-    {
-     "sentence": "___ I ask you something?",
-     "answers": [
-      "may",
-      "could",
-      "can"
-     ]
-    },
-    {
-     "sentence": "She ___ be busy — she's not answering.",
-     "answers": [
-      "might",
-      "may",
+      "have to",
       "must",
-      "could"
+      "will have to",
+      "have got to"
      ]
     },
     {
-     "sentence": "You ___ park here, it's not allowed.",
+     "sentence": "It's a surprise party, so you ___ (nicht dürfen) tell Jess about it.",
      "answers": [
       "mustn't",
-      "must not",
       "can't",
-      "cannot"
-     ]
-    },
-    {
-     "sentence": "You ___ stay if you don't want to.",
-     "answers": [
-      "don't have to",
-      "needn't",
-      "don't need to",
-      "do not have to",
-      "do not need to"
+      "may not"
      ]
     }
    ],
    [
     {
-     "sentence": "It ___ rain tomorrow, the forecast isn't sure.",
+     "sentence": "Take a jacket. It ___ (vielleicht) get cold this evening.",
      "answers": [
       "might",
       "may",
@@ -418,15 +728,14 @@
      ]
     },
     {
-     "sentence": "___ I use your phone for a moment?",
+     "sentence": "___ (sollen) we meet outside the cinema or inside?",
      "answers": [
-      "may",
-      "could",
-      "can"
+      "Shall",
+      "Should"
      ]
     },
     {
-     "sentence": "He ___ still be at work — I'm not sure.",
+     "sentence": "Lucy isn't answering. She ___ (vielleicht) be in the shower.",
      "answers": [
       "might",
       "may",
@@ -434,24 +743,107 @@
      ]
     },
     {
-     "sentence": "You ___ touch that, it's very hot.",
+     "sentence": "Our teacher says we ___ (brauchen nicht) learn the whole poem, just the first verse.",
+     "answers": [
+      "needn't",
+      "don't have to",
+      "don't need to"
+     ]
+    },
+    {
+     "sentence": "The Kaya family have three cars and a boat. They ___ (Vermutung: muss) have a lot of money.",
+     "answers": [
+      "must"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'm not sure where Dad is. He ___ (vielleicht) be in the garage.",
+     "answers": [
+      "might",
+      "may",
+      "could"
+     ]
+    },
+    {
+     "sentence": "___ (dürfen) I use your phone for a moment? Mine is dead.",
+     "answers": [
+      "May",
+      "Can",
+      "Could"
+     ]
+    },
+    {
+     "sentence": "You've just had lunch. You ___ (Vermutung: kann nicht) be hungry again!",
+     "answers": [
+      "can't"
+     ]
+    },
+    {
+     "sentence": "Careful! That pan is very hot. You ___ (nicht dürfen) touch it.",
      "answers": [
       "mustn't",
-      "must not",
-      "shouldn't",
-      "should not",
       "can't",
-      "cannot"
+      "shouldn't"
      ]
     },
     {
-     "sentence": "You ___ bring a gift, it's optional.",
+     "sentence": "Presents are welcome, but you ___ (nicht müssen) bring one.",
      "answers": [
       "don't have to",
       "needn't",
-      "don't need to",
-      "do not have to",
-      "do not need to"
+      "don't need to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Kemal has won every race this year. He ___ (Vermutung: muss) train very hard.",
+     "answers": [
+      "must"
+     ]
+    },
+    {
+     "sentence": "The shop is dark and the door is locked. It ___ (Vermutung: kann nicht) be open.",
+     "answers": [
+      "can't",
+      "couldn't"
+     ]
+    },
+    {
+     "sentence": "I can't find my scarf. I ___ (vielleicht) have it in my other bag.",
+     "answers": [
+      "might",
+      "may",
+      "could"
+     ]
+    },
+    {
+     "sentence": "Sara knows all the answers. She ___ (Vermutung: muss) be a genius!",
+     "answers": [
+      "must"
+     ]
+    },
+    {
+     "sentence": "Don't wait for me. I ___ (vielleicht nicht) be back before eight.",
+     "answers": [
+      "might not",
+      "may not"
+     ]
+    },
+    {
+     "sentence": "This ___ (Vermutung: kann nicht) be the right street: there's no bakery anywhere.",
+     "answers": [
+      "can't",
+      "couldn't"
+     ]
+    },
+    {
+     "sentence": "Ask Mrs Ahmed. She ___ (vielleicht) know the answer.",
+     "answers": [
+      "might",
+      "may"
      ]
     }
    ]
@@ -502,6 +894,89 @@
       "ought to"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "You ___ (nicht müssen) cook tonight, but you ___ (sollte) at least lay the table.",
+     "blanks": [
+      [
+       "don't have to",
+       "needn't",
+       "don't need to"
+      ],
+      [
+       "should",
+       "ought to"
+      ]
+     ]
+    },
+    {
+     "sentence": "Nobody ___ (können) be certain, but there ___ (vielleicht) be life on other planets.",
+     "blanks": [
+      [
+       "can"
+      ],
+      [
+       "might",
+       "may",
+       "could"
+      ]
+     ]
+    },
+    {
+     "sentence": "You ___ (nicht dürfen) swim here: the current ___ (vielleicht) pull you out to sea.",
+     "blanks": [
+      [
+       "mustn't",
+       "can't",
+       "may not"
+      ],
+      [
+       "might",
+       "may",
+       "could",
+       "can"
+      ]
+     ]
+    },
+    {
+     "sentence": "As a child I ___ (Vergangenheit: nicht können) swim, but now I ___ (können) dive too.",
+     "blanks": [
+      [
+       "couldn't"
+      ],
+      [
+       "can"
+      ]
+     ]
+    },
+    {
+     "sentence": "You ___ (Vermutung: muss) be Nina's brother! ___ (sollen) I call her for you?",
+     "blanks": [
+      [
+       "must"
+      ],
+      [
+       "Shall",
+       "Should"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (könnten) you wait a moment? I ___ (müssen) just finish this message.",
+     "blanks": [
+      [
+       "Could",
+       "Can",
+       "Would"
+      ],
+      [
+       "have to",
+       "must",
+       "need to"
+      ]
+     ]
+    }
    ]
   ]
  },
@@ -519,7 +994,7 @@
      "correctIndex": 0
     },
     {
-     "question": "She ___ speak three languages.",
+     "question": "She's very good at languages: she ___ speak three of them.",
      "options": [
       "mustn't",
       "can",
@@ -528,11 +1003,11 @@
      "correctIndex": 1
     },
     {
-     "question": "You ___ smoke here.",
+     "question": "It's strictly forbidden: you ___ smoke here.",
      "options": [
       "mustn't",
       "don't have to",
-      "should"
+      "needn't"
      ],
      "correctIndex": 0
     },
@@ -560,49 +1035,185 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "She ___ play chess very well.",
+     "question": "My uncle ___ juggle five balls. It's amazing!",
      "options": [
-      "mustn't",
       "can",
-      "needn't"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "You look pale, you ___ sit down.",
-     "options": [
-      "mustn't",
-      "should",
-      "needn't"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "You ___ lock the door at night – that's the house rule.",
-     "options": [
-      "must",
-      "needn't",
-      "might"
+      "cans",
+      "can to"
      ],
      "correctIndex": 0
     },
     {
-     "question": "You ___ touch that wire.",
+     "question": "It's Sunday. We ___ go to school today.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "needn't to"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'm cold. ___ I close the window?",
+     "options": [
+      "Shall",
+      "Am",
+      "Do"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He is snoring loudly. He ___ be asleep.",
+     "options": [
+      "can't",
+      "must",
+      "needn't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You've only just eaten! You ___ be hungry.",
+     "options": [
+      "can't",
+      "mustn't",
+      "needn't"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ I borrow your dictionary for a minute, please?",
+     "options": [
+      "Must",
+      "Could",
+      "Should"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Verbot, Pflicht oder freiwillig?",
+   "items": [
+    {
+     "question": "\"You needn't wait\" means:",
+     "options": [
+      "Du darfst nicht warten.",
+      "Du sollst nicht warten.",
+      "Du brauchst nicht zu warten."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"You mustn't laugh\" means:",
+     "options": [
+      "Du musst nicht lachen.",
+      "Du kannst nicht lachen.",
+      "Du darfst nicht lachen."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Du musst nicht mitkommen.",
+     "options": [
+      "You mustn't come with us.",
+      "You don't have to come with us.",
+      "You can't come with us."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The sign says \"No mobiles\": you ___ use your phone here.",
      "options": [
       "mustn't",
-      "don't have to",
+      "needn't",
+      "don't have to"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Entry is free, so you ___ buy a ticket.",
+     "options": [
+      "mustn't",
+      "can't",
+      "needn't"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Du darfst hier nicht fotografieren.",
+     "options": [
+      "You mustn't take photos here.",
+      "You needn't take photos here.",
+      "You don't have to take photos here."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The doctor says Grandpa ___ eat less salt.",
+     "options": [
+      "should to",
+      "should",
+      "shoulds"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Form und Satzbau",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She musts tidy her room.",
+      "She must tidy her room.",
+      "She must to tidy her room."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Can he play chess?",
+      "Does he can play chess?",
+      "Can he plays chess?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I didn't could sleep last night.",
+      "I couldn't sleep last night.",
+      "I couldn't slept last night."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ to wear a uniform.",
+     "options": [
+      "must",
+      "have",
       "should"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
-     "question": "It ___ snow tomorrow – maybe, maybe not.",
+     "question": "He might ___ late.",
      "options": [
-      "must",
-      "might",
-      "has to"
+      "is",
+      "be",
+      "to be"
      ],
      "correctIndex": 1
+    },
+    {
+     "question": "Which negative form is correct?",
+     "options": [
+      "You shouldn't worry.",
+      "You don't should worry.",
+      "You shouldn't to worry."
+     ],
+     "correctIndex": 0
     }
    ]
   }
@@ -636,7 +1247,10 @@
      "wrong": 1,
      "answers": [
       "don't have to",
-      "needn't"
+      "needn't",
+      "don't need to",
+      "can",
+      "may"
      ]
     },
     {
@@ -663,7 +1277,10 @@
      "wrong": 1,
      "answers": [
       "can't",
-      "cannot"
+      "cannot",
+      "might not",
+      "may not",
+      "couldn't"
      ]
     }
    ]
@@ -698,6 +1315,349 @@
      "right": "pass me the salt, please?"
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen und Bitten",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Could you open the window, please?",
+    "Shall we play a game of cards?",
+    "May I ask you a question?",
+    "Do I have to wear a tie?",
+    "What can we do about it?",
+    "Can your sister ride a horse?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Mit Modalverb",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "can: Emma is able to whistle.",
+     "answers": [
+      "Emma can whistle."
+     ]
+    },
+    {
+     "task": "mustn't: It is forbidden for you to swim here.",
+     "answers": [
+      "You mustn't swim here."
+     ]
+    },
+    {
+     "task": "needn't: It isn't necessary for you to hurry.",
+     "answers": [
+      "You needn't hurry."
+     ]
+    },
+    {
+     "task": "should: It would be a good idea for him to sleep.",
+     "answers": [
+      "He should sleep."
+     ]
+    },
+    {
+     "task": "might: Perhaps they are at home.",
+     "answers": [
+      "They might be at home."
+     ]
+    },
+    {
+     "task": "could: He was able to read at the age of four.",
+     "answers": [
+      "He could read at the age of four."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Modalverb-Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Do you can help me?",
+     "answers": [
+      "Can you help me?"
+     ]
+    },
+    {
+     "task": "She can to play the flute.",
+     "answers": [
+      "She can play the flute."
+     ]
+    },
+    {
+     "task": "He musts leave now.",
+     "answers": [
+      "He must leave now.",
+      "He has to leave now."
+     ]
+    },
+    {
+     "task": "I didn't can come to your party.",
+     "answers": [
+      "I couldn't come to your party.",
+      "I was not able to come to your party."
+     ]
+    },
+    {
+     "task": "You should to drink more water.",
+     "answers": [
+      "You should drink more water.",
+      "You ought to drink more water."
+     ]
+    },
+    {
+     "task": "It might rains this afternoon.",
+     "answers": [
+      "It might rain this afternoon."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Modalverben auf Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Du darfst hier nicht rauchen.",
+     "answers": [
+      "You mustn't smoke here.",
+      "You can't smoke here.",
+      "You may not smoke here.",
+      "You are not allowed to smoke here.",
+      "You're not allowed to smoke here."
+     ]
+    },
+    {
+     "task": "Du musst nicht kommen.",
+     "answers": [
+      "You don't have to come.",
+      "You needn't come.",
+      "You don't need to come."
+     ]
+    },
+    {
+     "task": "Kannst du mir bitte helfen?",
+     "answers": [
+      "Can you help me, please?",
+      "Could you help me, please?",
+      "Can you please help me?",
+      "Could you please help me?",
+      "Would you help me, please?",
+      "Will you help me, please?"
+     ]
+    },
+    {
+     "task": "Sie sollten mehr schlafen. (Sie = they)",
+     "answers": [
+      "They should sleep more.",
+      "They ought to sleep more.",
+      "They should get more sleep.",
+      "They ought to get more sleep."
+     ]
+    },
+    {
+     "task": "Es könnte morgen schneien.",
+     "answers": [
+      "It might snow tomorrow.",
+      "It could snow tomorrow.",
+      "It may snow tomorrow."
+     ]
+    },
+    {
+     "task": "Als ich klein war, konnte ich nicht schwimmen.",
+     "answers": [
+      "When I was little, I couldn't swim.",
+      "When I was small, I couldn't swim.",
+      "When I was young, I couldn't swim.",
+      "When I was a child, I couldn't swim.",
+      "I couldn't swim when I was little.",
+      "I couldn't swim when I was small."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Wozu dient der Satz?",
+   "instruction": "Ordne jeden Satz zu: Worum geht es?",
+   "categories": [
+    "Fähigkeit",
+    "Erlaubnis oder Bitte",
+    "Pflicht oder Verbot",
+    "Ratschlag",
+    "Vermutung"
+   ],
+   "items": [
+    {
+     "text": "Eagles can see very far.",
+     "cat": 0
+    },
+    {
+     "text": "I could count to ten at two.",
+     "cat": 0
+    },
+    {
+     "text": "May I sit here?",
+     "cat": 1
+    },
+    {
+     "text": "Could you pass the bread?",
+     "cat": 1
+    },
+    {
+     "text": "You mustn't cross here.",
+     "cat": 2
+    },
+    {
+     "text": "All pupils must be on time.",
+     "cat": 2
+    },
+    {
+     "text": "You should see that film.",
+     "cat": 3
+    },
+    {
+     "text": "You ought to apologise.",
+     "cat": 3
+    },
+    {
+     "text": "It might be a fox.",
+     "cat": 4
+    },
+    {
+     "text": "That must be the postman.",
+     "cat": 4
+    },
+    {
+     "text": "It can't be true.",
+     "cat": 4
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Bedeutung prüfen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "You mustn't wash that cup – I've already done it.",
+     "wrong": 1,
+     "answers": [
+      "needn't",
+      "don't have to",
+      "don't need to"
+     ]
+    },
+    {
+     "sentence": "Sam has just run a marathon, so he can't be tired.",
+     "wrong": 8,
+     "answers": [
+      "must"
+     ]
+    },
+    {
+     "sentence": "We needn't be late, or the train will leave without us.",
+     "wrong": 1,
+     "answers": [
+      "mustn't",
+      "must not",
+      "can't",
+      "shouldn't"
+     ]
+    },
+    {
+     "sentence": "When I was three, I can already swim.",
+     "wrong": 5,
+     "answers": [
+      "could"
+     ]
+    },
+    {
+     "sentence": "She musts wear a helmet on her horse.",
+     "wrong": 1,
+     "answers": [
+      "must",
+      "has to"
+     ]
+    },
+    {
+     "sentence": "I'm not sure, but Ben must be in the park.",
+     "wrong": 5,
+     "answers": [
+      "might",
+      "may",
+      "could"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Situation und Reaktion",
+   "instruction": "Verbinde jede Situation mit der passenden Reaktion.",
+   "pairs": [
+    {
+     "left": "I've got a terrible toothache.",
+     "right": "You should go to the dentist."
+    },
+    {
+     "left": "These bags are very heavy.",
+     "right": "Shall I carry one for you?"
+    },
+    {
+     "left": "The baby has just fallen asleep.",
+     "right": "We mustn't make any noise."
+    },
+    {
+     "left": "Tomorrow is a holiday.",
+     "right": "Great, we needn't get up early."
+    },
+    {
+     "left": "Someone is ringing the bell.",
+     "right": "That might be the pizza."
+    },
+    {
+     "left": "You've been travelling all night.",
+     "right": "You must be exhausted."
+    }
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "can, can't, could",
+   "Regeln zu Hause"
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "mustn't oder needn't?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "Vermutungen: must, might, can't"
+  ],
+  "profi": [
+   "",
+   "Gemischt, zwei Lücken"
+  ]
+ }
 }

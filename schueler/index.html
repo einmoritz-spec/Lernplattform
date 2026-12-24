@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://lernplattform-schueler.einmoritz.workers.dev; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Meine Schüler</title>
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="css/schueler.css">
+<script src="../grundschule/js/blatt/qrcode-lib.js" defer></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="kopf">
+  <a class="marke" href="#/"><span class="zeichen" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4"/><path d="M2.8 19.5c.4-3.6 2.9-5.6 6.2-5.6s5.8 2 6.2 5.6M15.6 4.9a3.4 3.4 0 0 1 0 6.2M17.8 14.3c2 .7 3.2 2.5 3.4 5.2"/></svg></span>Meine Schüler</a>
+  <nav id="kopfnav" hidden><button data-a="einstellungen">Einstellungen</button><button data-a="sperren">Sperren</button></nav>
+</header>
+<main id="haupt" tabindex="-1"><noscript>Diese Seite braucht JavaScript.</noscript></main>
+<dialog id="dialog" aria-labelledby="dtitel"></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
