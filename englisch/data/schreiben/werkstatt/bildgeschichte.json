@@ -3,10 +3,20 @@
  "grade": 6,
  "sourceTitle": "Pictures",
  "sourceHtml": "<div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px\">\n  <div style=\"border:1px solid var(--line);border-radius:10px;padding:14px 10px;text-align:center;background:#fff\"><div style=\"font-size:34px;line-height:1.2;white-space:nowrap;overflow:hidden\">🏞️ 👦 🐕</div><div style=\"font-size:13.5px;color:var(--muted);margin-top:6px\">1 · Sam und sein Hund Max gehen im Park spazieren</div></div>\n  <div style=\"border:1px solid var(--line);border-radius:10px;padding:14px 10px;text-align:center;background:#fff\"><div style=\"font-size:34px;line-height:1.2;white-space:nowrap;overflow:hidden\">🐿️ 🐕💨</div><div style=\"font-size:13.5px;color:var(--muted);margin-top:6px\">2 · Max sieht ein Eichhörnchen und rennt weg</div></div>\n  <div style=\"border:1px solid var(--line);border-radius:10px;padding:14px 10px;text-align:center;background:#fff\"><div style=\"font-size:34px;line-height:1.2;white-space:nowrap;overflow:hidden\">👦❓ 🌳🌳</div><div style=\"font-size:13.5px;color:var(--muted);margin-top:6px\">3 · Sam sucht überall und ruft „Max!“</div></div>\n  <div style=\"border:1px solid var(--line);border-radius:10px;padding:14px 10px;text-align:center;background:#fff\"><div style=\"font-size:34px;line-height:1.2;white-space:nowrap;overflow:hidden\">🏠 🐕 👵🍪</div><div style=\"font-size:13.5px;color:var(--muted);margin-top:6px\">4 · Max sitzt bei einer alten Dame vor der Tür und bekommt einen Keks</div></div>\n</div>",
- "prompt": "Tell the story in the pictures. Give it a title. Use the simple past and include some direct speech.",
- "wordCount": "100–130 Wörter",
+ "tasks": [
+  {
+   "prompt": "Tell the story in the pictures. Give it a title. Use the simple past and include some direct speech.",
+   "sample": "<b>Max and the Cookie</b><br><br>One sunny afternoon, Sam went for a walk in the park with his dog Max. Max was very happy and ran around on the grass.<br><br>Suddenly, Max saw a squirrel. He barked and ran after it as fast as he could. \"Max! Come back!\" Sam shouted, but Max was gone.<br><br>Sam looked everywhere – behind the trees, next to the pond and in the playground. He was very worried. \"Where are you, Max?\" he called again and again.<br><br>After half an hour, Sam walked home sadly. But then he couldn't believe his eyes: Max was sitting in front of a house next to the park, and an old lady was giving him a cookie! \"Is this your dog?\" she asked with a smile. \"He's very hungry!\" Sam laughed. He was so happy.",
+   "words": "100–140 Wörter"
+  },
+  {
+   "prompt": "Now tell the same story from Max's point of view. Write in the first person and use the simple past.",
+   "sample": "<b>The Day I Nearly Caught a Squirrel</b><br><br>It was a sunny afternoon, and I was in the park with my friend Sam. The grass smelled wonderful. Then I saw it: a fat squirrel with a very silly tail!<br><br>\"Catch me if you can!\" it seemed to say. So I ran. I ran past the pond, under the trees and across the road. When the squirrel climbed up a tree, I stopped. Where was I? And where was Sam?<br><br>Suddenly, I smelled something sweet. An old lady was standing at her front door. \"You poor thing,\" she said, and she gave me a cookie. I was just enjoying it when I heard a voice: \"Max!\" It was Sam. What a great day!",
+   "words": "100–130 Wörter"
+  }
+ ],
+ "wordCount": "je 100–140 Wörter",
  "timeLimit": "ca. 25 Minuten",
- "sampleSolution": "<b>Max and the Cookie</b><br><br>One sunny afternoon, Sam went for a walk in the park with his dog Max. Max was very happy and ran around on the grass.<br><br>Suddenly, Max saw a squirrel. He barked and ran after it as fast as he could. \"Max! Come back!\" Sam shouted, but Max was gone.<br><br>Sam looked everywhere – behind the trees, next to the pond and in the playground. He was very worried. \"Where are you, Max?\" he called again and again.<br><br>After half an hour, Sam walked home sadly. But then he couldn't believe his eyes: Max was sitting in front of a house next to the park, and an old lady was giving him a cookie! \"Is this your dog?\" she asked with a smile. \"He's very hungry!\" Sam laughed. He was so happy.",
  "checklist": [
   "Titel?",
   "Alle vier Bilder erzählt?",

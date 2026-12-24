@@ -71,7 +71,7 @@
   "mittel": [
    {
     "title": "A Busy Traveller",
-    "text": "My uncle ___ (travel) to more than twenty countries. He ___ (not / visit) Japan yet, but he ___ (already / see) most of Europe.",
+    "text": "My uncle ___ (travel) to more than twenty countries. He ___ (not / visit) Japan yet, but he ___ (already / see) most of Europe. He ___ (write) two books about his trips.",
     "blanks": [
      [
       "has travelled"
@@ -81,6 +81,9 @@
      ],
      [
       "has already seen"
+     ],
+     [
+      "has written"
      ]
     ]
    },
@@ -219,6 +222,58 @@
      ]
     ]
    }
+  ],
+  "profi": [
+   {
+    "title": "A report from the reef",
+    "text": "For the past six years our team ___ (monitor) a small coral reef off the coast of Queensland, and what we ___ (see) there ___ (change) the way many of us think about the ocean. Since we ___ (begin), the water ___ (become) noticeably warmer. Twice the reef ___ (suffer) severe bleaching. Yet it ___ (not / die). Some species that we ___ (give) up for lost ___ (return), and we ___ (recently / discover) young corals on rocks that ___ (be) bare only two years ago. It is too early to celebrate: nobody ___ (so far / prove) that the recovery will last. Still, this is the first time in years that I ___ (feel) hopeful.",
+    "blanks": [
+     [
+      "has been monitoring",
+      "has monitored"
+     ],
+     [
+      "have seen"
+     ],
+     [
+      "has changed"
+     ],
+     [
+      "began"
+     ],
+     [
+      "has become"
+     ],
+     [
+      "has suffered"
+     ],
+     [
+      "has not died",
+      "hasn't died"
+     ],
+     [
+      "had given"
+     ],
+     [
+      "have returned"
+     ],
+     [
+      "have recently discovered"
+     ],
+     [
+      "were"
+     ],
+     [
+      "has so far proved",
+      "has so far proven",
+      "has proved so far",
+      "has proven so far"
+     ],
+     [
+      "have felt"
+     ]
+    ]
+   }
   ]
  },
  "exercises": {
@@ -270,9 +325,9 @@
    ],
    [
     {
-     "sentence": "He ___ (forget) his keys again.",
+     "sentence": "Lena ___ (leave) her PE kit on the bus again.",
      "answers": [
-      "has forgotten"
+      "has left"
      ]
     },
     {
@@ -288,9 +343,9 @@
      ]
     },
     {
-     "sentence": "I ___ (never / eat) sushi.",
+     "sentence": "We ___ (never / build) an igloo.",
      "answers": [
-      "have never eaten"
+      "have never built"
      ]
     },
     {
@@ -300,9 +355,9 @@
      ]
     },
     {
-     "sentence": "We ___ (already / clean) the car.",
+     "sentence": "The gardener ___ (already / water) the roses.",
      "answers": [
-      "have already cleaned"
+      "has already watered"
      ]
     },
     {
@@ -314,17 +369,15 @@
    ],
    [
     {
-     "sentence": "I ___ (finish) my homework.",
+     "sentence": "I ___ (make) a birthday card for Gran.",
      "answers": [
-      "have finished",
-      "'ve finished"
+      "have made"
      ]
     },
     {
-     "sentence": "She ___ (clean) her room.",
+     "sentence": "Our cat ___ (catch) a mouse.",
      "answers": [
-      "has cleaned",
-      "'s cleaned"
+      "has caught"
      ]
     },
     {
@@ -335,10 +388,9 @@
      ]
     },
     {
-     "sentence": "He ___ (lose) his phone.",
+     "sentence": "The twins ___ (grow) a lot this year.",
      "answers": [
-      "has lost",
-      "'s lost"
+      "have grown"
      ]
     },
     {
@@ -378,17 +430,15 @@
      ]
     },
     {
-     "sentence": "She ___ (break) her glasses.",
+     "sentence": "Somebody ___ (leave) the gate open.",
      "answers": [
-      "has broken",
-      "'s broken"
+      "has left"
      ]
     },
     {
-     "sentence": "You ___ (forget) your bag!",
+     "sentence": "I ___ (hear) this song a hundred times.",
      "answers": [
-      "have forgotten",
-      "'ve forgotten"
+      "have heard"
      ]
     },
     {
@@ -400,10 +450,10 @@
    ],
    [
     {
-     "sentence": "I ___ (not / read) the book.",
+     "sentence": "I ___ (not / feed) the fish.",
      "answers": [
-      "haven't read",
-      "have not read"
+      "haven't fed",
+      "have not fed"
      ]
     },
     {
@@ -452,7 +502,7 @@
      ]
     },
     {
-     "sentence": "___ you ever tried sushi?",
+     "sentence": "___ you ever tried Ethiopian food?",
      "answers": [
       "have"
      ]
@@ -465,9 +515,9 @@
      ]
     },
     {
-     "sentence": "He ___ (just / arrive) at the airport.",
+     "sentence": "The plumber ___ (just / ring) the doorbell.",
      "answers": [
-      "has just arrived"
+      "has just rung"
      ]
     },
     {
@@ -483,10 +533,10 @@
      ]
     },
     {
-     "sentence": "He ___ (not / call) me back yet.",
+     "sentence": "My pen pal ___ (not / write) to me yet.",
      "answers": [
-      "hasn't called",
-      "has not called"
+      "hasn't written",
+      "has not written"
      ]
     }
    ],
@@ -498,9 +548,10 @@
      ]
     },
     {
-     "sentence": "We ___ (already / see) that exhibition.",
+     "sentence": "Our class ___ (already / choose) a destination for the trip.",
      "answers": [
-      "have already seen"
+      "has already chosen",
+      "have already chosen"
      ]
     },
     {
@@ -510,10 +561,10 @@
      ]
     },
     {
-     "sentence": "I ___ (not / read) the last chapter yet.",
+     "sentence": "We ___ (not / decide) what to give him yet.",
      "answers": [
-      "haven't read",
-      "have not read"
+      "haven't decided",
+      "have not decided"
      ]
     },
     {
@@ -531,13 +582,13 @@
    ],
    [
     {
-     "sentence": "___ you ever ___ (be) to London?",
+     "sentence": "___ you ever ___ (sleep) in a tent?",
      "blanks": [
       [
        "Have"
       ],
       [
-       "been"
+       "slept"
       ]
      ]
     },
@@ -639,13 +690,13 @@
      ]
     },
     {
-     "sentence": "We ___ just ___ (arrive).",
+     "sentence": "I ___ just ___ (hear) the good news.",
      "blanks": [
       [
        "have"
       ],
       [
-       "arrived"
+       "heard"
       ]
      ]
     },
@@ -756,10 +807,10 @@
      ]
     },
     {
-     "sentence": "They ___ (not / speak) to each other for months.",
+     "sentence": "The two neighbouring countries ___ (not / sign) a treaty yet.",
      "answers": [
-      "haven't spoken",
-      "have not spoken"
+      "haven't signed",
+      "have not signed"
      ]
     },
     {
@@ -769,10 +820,9 @@
      ]
     },
     {
-     "sentence": "He ___ (play) the piano for ten years.",
+     "sentence": "Scientists ___ (discover) thousands of planets outside our solar system so far.",
      "answers": [
-      "has played",
-      "has been playing"
+      "have discovered"
      ]
     },
     {
@@ -819,17 +869,16 @@
      ]
     },
     {
-     "sentence": "I ___ (live) in this town since I was born.",
+     "sentence": "Since the new law came into force, air quality ___ (improve) noticeably.",
      "answers": [
-      "have lived",
-      "'ve lived"
+      "has improved",
+      "has been improving"
      ]
     },
     {
-     "sentence": "We ___ (not / see) each other for ages.",
+     "sentence": "Nobody ___ (manage) to solve the puzzle so far.",
      "answers": [
-      "haven't seen",
-      "have not seen"
+      "has managed"
      ]
     },
     {
@@ -844,10 +893,9 @@
      ]
     },
     {
-     "sentence": "My uncle ___ (work) at the bank for twenty years.",
+     "sentence": "This is the third time the printer ___ (jam) today.",
      "answers": [
-      "has worked",
-      "'s worked"
+      "has jammed"
      ]
     }
    ],
@@ -860,10 +908,9 @@
      ]
     },
     {
-     "sentence": "I ___ to Paris twice.",
+     "sentence": "Grandpa ___ to Iceland twice and he still talks about it.",
      "answers": [
-      "have been",
-      "'ve been"
+      "has been"
      ]
     },
     {
@@ -962,10 +1009,9 @@
      ]
     },
     {
-     "sentence": "This is the first time I ___ (ever / eat) sushi.",
+     "sentence": "It's the most moving speech I ___ (ever / hear).",
      "answers": [
-      "have ever eaten",
-      "'ve ever eaten"
+      "have ever heard"
      ]
     },
     {
@@ -1100,14 +1146,13 @@
      ]
     },
     {
-     "sentence": "We ___ (not / hear) from them since they ___ (move) away.",
+     "sentence": "Not a single expert ___ so far ___ (offer) a convincing explanation.",
      "blanks": [
       [
-       "haven't heard",
-       "have not heard"
+       "has"
       ],
       [
-       "moved"
+       "offered"
       ]
      ]
     },
@@ -1158,20 +1203,20 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "I have ___ been to Japan.",
+     "question": "I have ___ been to Japan. It's still on my list.",
      "options": [
       "never",
       "ever",
-      "already"
+      "yet"
      ],
      "correctIndex": 0
     },
     {
-     "question": "She ___ already finished.",
+     "question": "She ___ already packed her bag.",
      "options": [
       "has",
       "have",
-      "is"
+      "did"
      ],
      "correctIndex": 0
     },
@@ -1185,20 +1230,20 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ lived here since 2015.",
+     "question": "My aunt and uncle ___ run a bakery since 2015.",
      "options": [
       "have",
       "has",
-      "had"
+      "are"
      ],
      "correctIndex": 0
     },
     {
-     "question": "He ___ just arrived.",
+     "question": "The ice cream van ___ just turned the corner.",
      "options": [
       "has",
       "have",
-      "is"
+      "was"
      ],
      "correctIndex": 0
     },
@@ -1212,7 +1257,7 @@
      "correctIndex": 0
     },
     {
-     "question": "She ___ never eaten sushi.",
+     "question": "Our rabbit ___ never bitten anyone.",
      "options": [
       "has",
       "have",
@@ -1226,16 +1271,16 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "We ___ lived here for ten years.",
+     "question": "We ___ had this sofa for ten years.",
      "options": [
       "have",
       "has",
-      "had"
+      "are"
      ],
      "correctIndex": 0
     },
     {
-     "question": "I haven't finished my homework ___.",
+     "question": "The parcel hasn't arrived ___.",
      "options": [
       "yet",
       "already",
@@ -1244,29 +1289,29 @@
      "correctIndex": 0
     },
     {
-     "question": "She ___ broken her arm.",
+     "question": "Ouch! I ___ cut my finger.",
      "options": [
       "has",
       "have",
-      "is"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "___ they arrived yet?",
-     "options": [
-      "Do",
-      "Have",
-      "Are"
+      "am"
      ],
      "correctIndex": 1
     },
     {
-     "question": "We ___ known each other since school.",
+     "question": "___ the boys tidied their room?",
      "options": [
-      "have",
+      "Did",
+      "Have",
+      "Has"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Mr Novak ___ taught three generations of this family.",
+     "options": [
       "has",
-      "had"
+      "have",
+      "is"
      ],
      "correctIndex": 0
     },
@@ -1362,13 +1407,13 @@
      "correctIndex": 1
     },
     {
-     "question": "Have you ___ been to Rome?",
+     "question": "Have you ___ seen snow?",
      "options": [
-      "yet",
       "ever",
-      "already"
+      "yet",
+      "ago"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
      "question": "He hasn't called ___.",
@@ -1465,7 +1510,7 @@
    "title": "Sätze bauen",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "Have you ever been to London?",
+    "Has your sister ever broken a bone?",
     "I have just finished my homework.",
     "She hasn't seen the new film yet.",
     "We have known each other for years.",
@@ -1478,10 +1523,9 @@
    "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
    "items": [
     {
-     "task": "Present Perfect: I lose my key.",
+     "task": "Present Perfect: I break my glasses.",
      "answers": [
-      "I have lost my key.",
-      "I've lost my key."
+      "I have broken my glasses."
      ]
     },
     {
@@ -1497,10 +1541,10 @@
      ]
     },
     {
-     "task": "Mit already: We have seen this film.",
+     "task": "Mit already: We have booked the hotel.",
      "answers": [
-      "We have already seen this film.",
-      "We've already seen this film."
+      "We have already booked the hotel.",
+      "We have booked the hotel already."
      ]
     },
     {
@@ -1510,10 +1554,9 @@
      ]
     },
     {
-     "task": "Mit just: He has arrived.",
+     "task": "Mit just: The guests have left.",
      "answers": [
-      "He has just arrived.",
-      "He's just arrived."
+      "The guests have just left."
      ]
     }
    ]
@@ -1524,9 +1567,9 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "I have saw this film.",
+     "task": "We have maked a cake for you.",
      "answers": [
-      "I have seen this film."
+      "We have made a cake for you."
      ]
     },
     {
@@ -1536,15 +1579,16 @@
      ]
     },
     {
-     "task": "Have you ever eat sushi?",
+     "task": "Has you finished your breakfast?",
      "answers": [
-      "Have you ever eaten sushi?"
+      "Have you finished your breakfast?"
      ]
     },
     {
      "task": "He has finished already his work.",
      "answers": [
-      "He has already finished his work."
+      "He has already finished his work.",
+      "He has finished his work already."
      ]
     },
     {
@@ -1630,10 +1674,9 @@
      ]
     },
     {
-     "task": "he statt I: I have lost my key.",
+     "task": "she statt I: I have packed my suitcase.",
      "answers": [
-      "He has lost his key.",
-      "He's lost his key."
+      "She has packed her suitcase."
      ]
     }
    ]
@@ -1659,10 +1702,9 @@
      ]
     },
     {
-     "task": "We have lived here for 2010.",
+     "task": "Did you ever have been to a circus?",
      "answers": [
-      "We have lived here since 2010.",
-      "We've lived here since 2010."
+      "Have you ever been to a circus?"
      ]
     },
     {
@@ -1678,17 +1720,15 @@
      ]
     },
     {
-     "task": "He hasn't finished already.",
+     "task": "I didn't see him yet.",
      "answers": [
-      "He hasn't finished yet.",
-      "He has not finished yet."
+      "I haven't seen him yet."
      ]
     },
     {
-     "task": "They has gone home.",
+     "task": "Where is Mum? – She has been to the baker's. She'll be back soon.",
      "answers": [
-      "They have gone home.",
-      "They've gone home."
+      "Where is Mum? – She has gone to the baker's. She'll be back soon."
      ]
     },
     {
@@ -1706,11 +1746,11 @@
    "subtitle": "Erfahrungen im Leben",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "I have never ridden a horse.",
-    "Have you ever eaten sushi?",
+    "I have never seen the northern lights.",
+    "Have you ever slept under the stars?",
     "My grandparents have been to Australia twice.",
     "She has never failed a test.",
-    "How many countries have you visited?"
+    "How many times have you moved house?"
    ]
   },
   {

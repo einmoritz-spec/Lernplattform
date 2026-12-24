@@ -2,8 +2,7 @@
 
 import { Bruch } from '../../core/bruch.js';
 import { Polynom } from '../../core/polynom.js';
-import { loesePolynom } from '../../core/loesen.js';
-import { lies, dezTex, schritteHtml, ergebnisHtml, grafikSvg } from '../gemeinsam.js';
+import { lies, dezTex, schritteHtml, ergebnisHtml, grafikSvg, reelleNullstellen, ohneKopf, esc } from '../gemeinsam.js';
 import { poly } from '../terme/index.js';
 import { formel } from '../../ui/formel.js';
 import { icon } from '../../ui/icons.js';
@@ -19,10 +18,8 @@ function potenzregel(p) {
     const c = p.k[i];
     if (c.null && p.k.length > 1) continue;
     const alt = i === 0 ? c.tex() : `${c.eq(1) ? '' : c.eq(-1) ? '-' : c.tex()}x${i === 1 ? '' : `^{${i}}`}`;
-    const neu = c.div(i + 1);
-    const nt = new Polynom([...Array(i + 1).fill(0).map((_, j) => (j === i + 1 ? 0 : 0)), 0]);
-    const f = new Polynom([...Array(i + 1).fill(0), neu]);
-    teile.push(`\\int ${alt}\\,dx = ${c.ganz && i + 1 === 1 ? '' : ''}${f.tex()}`);
+    const f = new Polynom([...Array(i + 1).fill(0), c.div(i + 1)]);
+    teile.push(`\\int ${alt}\\,dx = ${f.tex()}`);
   }
   return teile;
 }
@@ -30,7 +27,7 @@ function potenzregel(p) {
 const bruchGl = (x) => (Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : dezTex(x, 3));
 
 export function rechne(modus, rohF, rohG, rohA, rohB) {
-  const { p: f } = poly(rohF);
+  const { p: f } = poly(ohneKopf(rohF));
   if (f.grad > 8) throw new Error('Der Grad ist zu groß (höchstens 8).');
   const F = stammfunktion(f);
   const schritte = [];
@@ -45,12 +42,15 @@ export function rechne(modus, rohF, rohG, rohA, rohB) {
     schritte.push({ titel: 'Stammfunktion', tex: FC });
     return { schritte, art: 'eindeutig', text: 'Stammfunktion', tex: `\\int \\left(${f.tex()}\\right)dx = ${F.tex()} + C`, f, F };
   }
-  const a = lies(rohA), b = lies(rohB);
-  if (!a || !b) throw new Error('Bitte die Grenzen als Zahlen eingeben.');
-  if (a.eq(b)) throw new Error('Die Grenzen müssen verschieden sein.');
+  const grenze = (t) => (String(t).trim() ? lies(t) : null);
+  const a = grenze(rohA), b = grenze(rohB);
+  const fehler = (text, feld) => Object.assign(new Error(text), { feld });
+  if (!a) throw fehler('Bitte die untere Grenze als Zahl eingeben.', 'a');
+  if (!b) throw fehler('Bitte die obere Grenze als Zahl eingeben.', 'b');
+  if (a.eq(b)) throw fehler('Die Grenzen müssen verschieden sein.', 'b');
   let h = f, G = null;
   if (modus === 'flaeche' && String(rohG).trim()) {
-    G = poly(rohG).p;
+    try { G = poly(ohneKopf(rohG)).p; } catch (e) { throw Object.assign(e, { feld: 'g' }); }
     h = f.sub(G);
     schritte.push({ titel: 'Differenzfunktion', text: 'Fläche zwischen den Graphen: $d(x) = f(x) - g(x)$', tex: `d(x) = \\left(${f.tex()}\\right) - \\left(${G.tex()}\\right) = ${h.tex()}` });
     schritte.push({ titel: 'Stammfunktion von d', tex: `D(x) = ${stammfunktion(h).tex()}` });
@@ -69,7 +69,7 @@ export function rechne(modus, rohF, rohG, rohA, rohB) {
     return { schritte, art: 'eindeutig', text: 'Bestimmtes Integral', tex: `\\int_{${a.tex()}}^{${b.tex()}} \\left(${f.tex()}\\right)dx = ${erg.tex()}${erg.ganz ? '' : ` \\approx ${dezTex(erg.wert, 3)}`}`, f, F, a, b, wert: erg, lo, hi };
   }
   // Fläche: an Nullstellen von h im Intervall teilen
-  const nst = loesePolynom(h).loesungen.map((x) => x.wert).filter((x) => x > lo.wert + 1e-9 && x < hi.wert - 1e-9).sort((u, v) => u - v);
+  const nst = reelleNullstellen(h).map((x) => x.wert).filter((x) => x > lo.wert + 1e-9 && x < hi.wert - 1e-9).sort((u, v) => u - v);
   const alsBruch = (x) => { for (let n = 1; n <= 360; n++) if (Math.abs(x * n - Math.round(x * n)) < 1e-7) return new Bruch(Math.round(x * n), n); return null; };
   const grenzen = [lo.wert, ...nst, hi.wert];
   const exaktGr = grenzen.map(alsBruch);
@@ -138,6 +138,7 @@ export function integralWerkzeug(huelle, { speicher, sichern }) {
     q('#iGw').style.display = z.modus === 'flaeche' ? '' : 'none';
     q('#iGr').style.display = z.modus === 'stamm' ? 'none' : '';
     Object.values(el).forEach((e) => e.classList.remove('fehler'));
+    sichern();
     try {
       const r = rechne(z.modus, z.f, z.g, z.a, z.b);
       let bild = '';
@@ -150,10 +151,9 @@ export function integralWerkzeug(huelle, { speicher, sichern }) {
       }
       weg.innerHTML = `${bild}${schritteHtml(r.schritte)}${ergebnisHtml(r.art, r.text, r.tex)}`;
     } catch (e) {
-      el.f.classList.add('fehler');
-      weg.innerHTML = `<p class="rw-leer">${e.message}</p>`;
+      el[e.feld || 'f'].classList.add('fehler');
+      weg.innerHTML = `<p class="rw-leer">${esc(e.message)}</p>`;
     }
-    sichern();
   };
   const fuelle = () => { for (const k of ['f', 'g', 'a', 'b']) el[k].value = z[k]; rechneNeu(); };
   for (const k of ['f', 'g', 'a', 'b']) el[k].addEventListener('input', () => { z[k] = el[k].value; rechneNeu(); });

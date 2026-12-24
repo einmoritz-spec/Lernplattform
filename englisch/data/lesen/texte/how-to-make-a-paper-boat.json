@@ -1,8 +1,8 @@
 {
  "title": "How to Make a Paper Boat",
  "grade": 6,
- "text": "How to Make a Paper Boat. You need: a piece of paper (A4), a table and some water for the test. Follow these steps. 1. Take a piece of paper (A4) and put it on the table. 2. Fold the paper in half from top to bottom. Then open it again. 3. Fold the top corners down to the middle line. 4. Fold the bottom edge up on both sides. You have a hat now. 5. Open the hat in the middle and fold the two bottom corners together. 6. Fold the bottom corners up to the top. 7. Open the new shape again and pull the sides apart. 8. Press the boat flat at the bottom and pull the top corners a little. Now your boat is ready! Put your boat in a bowl of water. Does it swim? You can colour your boat with pens or paint.",
- "html": "<div class='box'><p><b>You need:</b></p><ul><li>a piece of paper (A4)</li><li>a table</li><li>a bowl of water for the test</li><li>pens (if you want to colour your boat)</li></ul></div><p><b>Follow these steps:</b></p><ol><li>Take a piece of paper (A4) and put it on the table.</li><li>Fold the paper in half from top to bottom. Then open it again.</li><li>Fold the top corners down to the middle line.</li><li>Fold the bottom edge up on both sides. You have a hat now.</li><li>Open the hat in the middle and fold the two bottom corners together.</li><li>Fold the bottom corners up to the top.</li><li>Open the new shape again and pull the sides apart.</li><li>Press the boat flat at the bottom and pull the top corners a little. Now your boat is ready!</li></ol><p>Put your boat in a bowl of water. Does it swim? You can colour your boat with pens or paint.</p>",
+ "text": "How to Make a Paper Boat\n\nYou need: a piece of paper (A4), a table and a bowl of water for the test.\n\nFollow these steps.\n\n1. Take a piece of paper (A4) and put it on the table. The short sides are at the top and the bottom.\n\n2. Fold the paper in half from top to bottom. Do not open it again.\n\n3. Now fold it in half from left to right and then open it. You can see a middle line.\n\n4. Fold the two top corners down to the middle line. There is a strip of paper left at the bottom.\n\n5. Fold the top layer of this strip up. Turn the paper over and do the same on the other side. You have a hat now.\n\n6. Open the hat at the bottom and press it flat so that it looks like a square.\n\n7. Fold the bottom corner of the square up to the top. Turn it over and do the same. You have a triangle.\n\n8. Open the triangle at the bottom and press it flat into a square again.\n\n9. Hold the two loose tips at the top and pull them gently apart. Now your boat is ready!\n\nPut your boat in a bowl of water. Does it float? If it falls over, open the bottom a little more. You can colour your boat with pens before you put it in the water.",
+ "html": "<div class='box'><p><b>You need:</b></p><ul><li>a piece of paper (A4)</li><li>a table</li><li>a bowl of water for the test</li><li>pens (if you want to colour your boat)</li></ul></div><p><b>Follow these steps:</b></p><ol><li>Take a piece of paper (A4) and put it on the table. The short sides are at the top and the bottom.</li><li>Fold the paper in half from top to bottom. Do not open it again.</li><li>Now fold it in half from left to right and then open it. You can see a middle line.</li><li>Fold the two top corners down to the middle line. There is a strip of paper left at the bottom.</li><li>Fold the top layer of this strip up. Turn the paper over and do the same on the other side. You have a hat now.</li><li>Open the hat at the bottom and press it flat so that it looks like a square.</li><li>Fold the bottom corner of the square up to the top. Turn it over and do the same. You have a triangle.</li><li>Open the triangle at the bottom and press it flat into a square again.</li><li>Hold the two loose tips at the top and pull them gently apart. Now your boat is ready!</li></ol><p>Put your boat in a bowl of water. Does it float? If it falls over, open the bottom a little more. You can colour your boat with pens before you put it in the water.</p>",
  "questions": [
   {
    "question": "What do you do first?",
@@ -15,17 +15,17 @@
    "correctIndex": 1
   },
   {
-   "question": "What do you do after you fold the top corners down?",
+   "question": "What do you do after you have folded the top corners down?",
    "options": [
-    "Open the hat and look inside it",
     "Fold the paper in half again",
-    "Fold the bottom edge up on both sides",
-    "Pull the sides apart very slowly"
+    "Pull the two top corners apart",
+    "Fold the strip at the bottom up",
+    "Put the boat in the water"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What do you have after step 4?",
+   "question": "What do you have after step 5?",
    "options": [
     "A hat",
     "A boat",
@@ -37,10 +37,10 @@
   {
    "question": "What is the last step?",
    "options": [
-    "Fold the corners up on both sides",
-    "Press it flat and pull the top corners",
+    "Fold the paper from left to right",
+    "Pull the two loose tips apart",
     "Open the hat at the bottom",
-    "Colour the boat with felt pens"
+    "Fold the top corners down"
    ],
    "correctIndex": 1
   },
@@ -53,6 +53,26 @@
     "Any size under A6"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why do you fold the paper from left to right and then open it?",
+   "options": [
+    "To make the paper smaller",
+    "To make the boat stronger",
+    "To get a second piece of paper",
+    "To get a middle line"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "\"Does it float?\" When does a boat float?",
+   "options": [
+    "When it goes down to the bottom",
+    "When it gets completely wet and soft",
+    "When it stays on top of the water",
+    "When you hold it in your hand"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -84,7 +104,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The boat has eight steps.",
+   "question": "The instructions have nine steps.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +113,7 @@
    "correctIndex": 0
   },
   {
-   "question": "You must use blue paper.",
+   "question": "You need two pieces of paper for one boat.",
    "options": [
     "richtig",
     "falsch",
@@ -127,36 +147,40 @@
    "de": "falten"
   },
   {
-   "en": "corner",
-   "de": "Ecke"
-  },
-  {
-   "en": "edge",
-   "de": "Kante"
-  },
-  {
    "en": "half",
    "de": "Hälfte"
   },
   {
-   "en": "pull",
-   "de": "ziehen"
+   "en": "middle",
+   "de": "Mitte, mittlere"
   },
   {
-   "en": "press",
-   "de": "drücken"
+   "en": "corners",
+   "de": "Ecken"
   },
   {
-   "en": "open",
-   "de": "öffnen"
+   "en": "strip",
+   "de": "Streifen"
   },
   {
-   "en": "follow",
-   "de": "befolgen"
+   "en": "layer",
+   "de": "Schicht, Lage"
   },
   {
-   "en": "steps",
-   "de": "Schritte"
+   "en": "flat",
+   "de": "flach"
+  },
+  {
+   "en": "gently",
+   "de": "vorsichtig, sanft"
+  },
+  {
+   "en": "float",
+   "de": "schwimmen (auf dem Wasser treiben)"
+  },
+  {
+   "en": "square",
+   "de": "Quadrat"
   }
  ]
 }

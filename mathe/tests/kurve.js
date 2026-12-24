@@ -23,5 +23,22 @@ ok(q.normale(1).tex === 'y = -\\frac{1}{2}x - \\frac{1}{2}', 'normale ' + q.norm
 ok(q.integral(0, 3).tex === '3', 'integral ' + q.integral(0, 3).tex);
 ok(Math.abs(w.integral(0, Math.PI).wert - 4) < 1e-6, 'integral sin');
 ok(P(schnittpunkte(q, new Kurve(einlesen('x')), ber)) === '(-1|-1) (2|2)', 'schnitt ' + P(schnittpunkte(q, new Kurve(einlesen('x')), ber)));
+// Pole, Knicke, Ränder des Definitionsbereichs
+const K = (t) => new Kurve(einlesen(t));
+const X = (l) => l.map((p) => (Math.round(p.x * 1000) / 1000) + 0).join();
+ok(X(K('1/x^2').extrema(ber)) === '', 'kein Extrempunkt an der Polstelle');
+ok(X(K('abs(x^2-4)').wendepunkte(ber)) === '', 'kein Wendepunkt am Knick');
+ok(X(K('x^9').nullstellen(ber)) === '0', 'flache Nullstelle nur einmal');
+ok(X(K('(x+1)^60').nullstellen(ber)) === '-1', 'sehr flache Nullstelle');
+ok(X(K('sqrt(4-x^2)').nullstellen(ber)) === '-2,2', 'Nullstellen am Rand');
+ok(X(K('sqrt(x-1)').nullstellen(ber)) === '1', 'Wurzel Rand');
+ok(X(K('abs(x-0,333)').nullstellen(ber)) === '0.333', 'Berührstelle Betrag');
+ok(X(K('sin(x)-1').nullstellen(ber)) === '-4.712,1.571,7.854', 'Berührstellen Sinus');
+ok(X(K('x ln(x)').nullstellen(ber)) === '1', 'x ln x ohne Stelle 0');
+for (const [t, a, b] of [['1/x', -1, 1], ['ln(x)', -1, 2], ['tan(x)', 0, 3], ['1/(x-0,5)^2', 0, 1]]) ok(K(t).integral(a, b).fehlt, `kein Integral ${t}`);
+ok(Math.abs(K('x ln(x)').integral(0, 1).wert + 0.25) < 1e-3, 'behebbarer Rand');
+ok(K('abs(x)').tangente(0).fehlt && K('ln(x)').tangente(-1).fehlt && K('sqrt(x)').normale(0).fehlt, 'keine Tangente');
+ok(K('ln(x)').tangente(1).tex === 'y \\approx x - 1', 'Tangente ohne 1x ' + K('ln(x)').tangente(1).tex);
+ok(K('x^2').tangente(2.37).tex === 'y = 4{,}74x - 5{,}62', 'krumme Werte als Dezimalzahl ' + K('x^2').tangente(2.37).tex);
 console.log(fehler ? `Kurve: ${fehler} Fehler` : 'Kurve: alles richtig');
 process.exitCode = fehler ? 1 : process.exitCode;

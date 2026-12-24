@@ -1,10 +1,12 @@
 // Werkzeug: Prozent- und Zinsrechner – Prozentwert, Grundwert, Prozentsatz, Veränderung, Zinsen, Zinseszins
 
 import { icon } from '../../ui/icons.js';
-import { lies, dezTex, schritteHtml, ergebnisHtml } from '../gemeinsam.js';
+import { lies, esc, dezTex, schritteHtml, ergebnisHtml } from '../gemeinsam.js';
 
 const Z = (x) => dezTex(x, 4);
-const GELD = (x) => `${dezTex(x, 2)}\\,€`;
+// Geld immer mit zwei Stellen, wenn es Cent gibt
+const geldZahl = (x) => dezTex(x, 2).replace(/(\{,\}\d)$/, '$10');
+const GELD = (x) => `${geldZahl(x)}\\,€`;
 
 export const MODI = {
   wert: { titel: 'Prozentwert W gesucht', felder: [['g', 'Grundwert G', ''], ['p', 'Prozentsatz p', '%']] },
@@ -55,7 +57,7 @@ export function rechne(modus, v, opt = {}) {
     const zins = v.k * (v.p / 100) * tJahre;
     frage('Formel', `Z = K \\cdot \\frac{p}{100} \\cdot t`);
     if (einh !== 'jahre') sc.push({ titel: 'Zeit in Jahren', text: einh === 'monate' ? 'Ein Jahr hat 12 Monate.' : 'Im Bankwesen rechnet man das Jahr mit 360 Tagen.', tex: `t = \\frac{${Z(v.t)}}{${teiler}}\\text{ Jahre}` });
-    frage('Einsetzen', `Z = ${GELD(v.k).replace('\\,€', '')} \\cdot \\frac{${Z(v.p)}}{100} \\cdot ${einh === 'jahre' ? Z(v.t) : `\\frac{${Z(v.t)}}{${teiler}}`} = ${GELD(zins)}`);
+    frage('Einsetzen', `Z = ${geldZahl(v.k)} \\cdot \\frac{${Z(v.p)}}{100} \\cdot ${einh === 'jahre' ? Z(v.t) : `\\frac{${Z(v.t)}}{${teiler}}`} = ${GELD(zins)}`);
     return { schritte: sc, tex: `Z = ${GELD(zins)}`, wert: zins };
   }
   // Zinseszins
@@ -66,12 +68,12 @@ export function rechne(modus, v, opt = {}) {
   frage('Einsetzen', `K_{${n}} = ${Z(v.k)} \\cdot \\left(1 + \\frac{${Z(v.p)}}{100}\\right)^{${n}} = ${Z(v.k)} \\cdot ${Z(q)}^{${n}} = ${GELD(Kn)}`);
   const zeilen = [];
   let k = v.k;
-  for (let j = 1; j <= Math.min(n, 30); j++) { const z = k * (v.p / 100); zeilen.push([j, k, z, k + z]); k += z; }
+  for (let j = 1; j <= n; j++) { const z = k * (v.p / 100); zeilen.push([j, k, z, k + z]); k += z; }
   return { schritte: sc, tex: `K_{${n}} = ${GELD(Kn)}`, wert: Kn, tabelle: zeilen, zinsen: Kn - v.k };
 }
 
 export function prozentWerkzeug(huelle, { speicher, sichern }) {
-  const zu = speicher.prozentZustand || (speicher.prozentZustand = { modus: 'wert', werte: {}, richtung: 'auf', einheit: 'jahre' });
+  const zu = speicher.prozentZustand || (speicher.prozentZustand = { modus: 'wert', werte: { g: '80', p: '15' }, richtung: 'auf', einheit: 'jahre' });
   huelle.innerHTML = `<section class="rw">
     <div class="rw-eingabe">
       <div class="rw-kopf"><h1>Prozent und Zinsen</h1>
@@ -88,29 +90,31 @@ export function prozentWerkzeug(huelle, { speicher, sichern }) {
   const baue = () => {
     const m = MODI[zu.modus];
     q('#pModus').value = zu.modus;
-    felder.innerHTML = m.felder.map(([k, name, einheit]) => `<label class="rw-feld"><span>${name}</span><div><input data-k="${k}" inputmode="decimal" autocomplete="off" value="${zu.werte[k] ?? ''}">${einheit ? `<i>${einheit}</i>` : ''}</div></label>`).join('');
+    felder.innerHTML = m.felder.map(([k, name, einheit]) => `<label class="rw-feld"><span>${name}</span><div><input data-k="${k}" inputmode="decimal" autocomplete="off" value="${esc(zu.werte[k] ?? '')}">${einheit ? `<i>${einheit}</i>` : ''}</div></label>`).join('');
     opt.innerHTML = m.extra === 'richtung'
       ? `<div class="segment" data-s="richtung"><button data-v="auf">Erhöhen</button><button data-v="ab">Vermindern</button></div>`
       : m.extra === 'einheit' ? `<div class="segment" data-s="einheit"><button data-v="jahre">Jahre</button><button data-v="monate">Monate</button><button data-v="tage">Tage</button></div>` : '';
     rechneAus();
   };
   const rechneAus = () => {
+    sichern();
     const m = MODI[zu.modus], v = {};
     let ok = true;
     for (const [k] of m.felder) {
-      const b = lies(zu.werte[k] ?? ''), el = felder.querySelector(`[data-k="${k}"]`);
+      // „15 %“ im Prozentfeld heißt 15, „1.000 €“ heißt tausend
+      const roh = String(zu.werte[k] ?? '').replace(/€/g, '');
+      const b = lies(k === 'p' ? roh.replace(/%/g, '') : roh, { tausender: k !== 'p' }), el = felder.querySelector(`[data-k="${k}"]`);
       const leer = !(zu.werte[k] ?? '').trim();
       v[k] = b && !leer ? b.wert : null;
       el.classList.toggle('fehler', !leer && !b);
       if (v[k] == null) ok = false;
     }
     opt.querySelectorAll('[data-v]').forEach((b) => b.classList.toggle('aktiv', b.dataset.v === zu[b.parentElement.dataset.s]));
-    if (!ok) { weg.innerHTML = '<p class="rw-leer">Gib alle Werte ein.</p>'; return; }
+    if (!ok) { weg.innerHTML = `<p class="rw-leer">${felder.querySelector('.fehler') ? 'Bitte nur Zahlen eingeben.' : 'Gib alle Werte ein.'}</p>`; return; }
     const r = rechne(zu.modus, v, { richtung: zu.richtung, einheit: zu.einheit });
     if (r.fehler) { weg.innerHTML = `<p class="rw-leer">${r.fehler}</p>`; return; }
     const tab = r.tabelle ? `<h2 class="rw-h2">Jahr für Jahr</h2><div class="rw-tabelle"><table><thead><tr><th>Jahr</th><td>Kapital</td><td>Zinsen</td><td>Neues Kapital</td></tr></thead><tbody>${r.tabelle.map(([j, a, z, e]) => `<tr><th>${j}</th><td>${a.toFixed(2).replace('.', ',')} €</td><td>${z.toFixed(2).replace('.', ',')} €</td><td>${e.toFixed(2).replace('.', ',')} €</td></tr>`).join('')}</tbody></table></div>` : '';
     weg.innerHTML = `${schritteHtml(r.schritte)}${ergebnisHtml('eindeutig', 'Ergebnis', r.tex)}${tab}`;
-    sichern();
   };
   q('#pModus').addEventListener('change', (e) => { zu.modus = e.target.value; baue(); });
   felder.addEventListener('input', (e) => { const k = e.target.dataset.k; if (k) { zu.werte[k] = e.target.value; rechneAus(); } });

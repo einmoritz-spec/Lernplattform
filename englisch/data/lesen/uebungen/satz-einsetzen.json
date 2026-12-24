@@ -1,0 +1,333 @@
+{
+ "title": "Welcher Satz passt?",
+ "type": "mc",
+ "instruction": "Welcher Satz passt in die Lücke […]? Achte darauf, was davor und danach steht.",
+ "grade": 9,
+ "sets": [
+  {
+   "title": "Alltag und Freizeit",
+   "items": [
+    {
+     "question": "Skateboarding looks easy when others do it. […] Most beginners fall dozens of times before they can ride even a few metres.",
+     "options": [
+      "That is why nobody ever falls off.",
+      "In fact, it takes a lot of practice.",
+      "Skateboards were cheaper in the past.",
+      "For example, my cousin prefers swimming."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Our class planted a small vegetable garden behind the gym. […] By June we were eating our own lettuce.",
+     "options": [
+      "The gym has a new floor this year.",
+      "So we decided to sell the garden.",
+      "At first, nothing seemed to happen.",
+      "Lettuce is not really a vegetable."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I wanted to bake bread for the first time. I followed the recipe carefully, with one exception. […] As a result, the loaf stayed as flat as a plate.",
+     "options": [
+      "I washed my hands twice.",
+      "The bread smelled wonderful.",
+      "My family asked for more.",
+      "I forgot to add the yeast."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Many people think cats only care about food. […] Ours waits by the door every afternoon, even when her bowl is full.",
+     "options": [
+      "My own experience says otherwise.",
+      "That explains why they sleep so much.",
+      "For this reason, dogs are louder.",
+      "Cat food has become expensive."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The bus to the village only runs twice a day. […] If you miss the second one, you have to walk.",
+     "options": [
+      "Buses are usually painted red.",
+      "So it pays to check the timetable.",
+      "Luckily, there is one every five minutes.",
+      "The village has a pretty church."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Lukas is very shy with new people. […] Once the music starts, he forgets that anyone is watching.",
+     "options": [
+      "That is why he never plays in public.",
+      "His sister is even taller than he is.",
+      "On stage, however, he is a different person.",
+      "He bought his guitar second-hand."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Natur und Wissen",
+   "items": [
+    {
+     "question": "Octopuses are remarkably clever. […] Some have even learned to unscrew the lid of a jar to reach the food inside.",
+     "options": [
+      "They usually live for centuries.",
+      "The sea covers much of the Earth.",
+      "Jars were invented long ago.",
+      "They can solve simple problems."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "In deserts, days can be extremely hot. […] Without clouds to hold it in, the heat escapes quickly after sunset.",
+     "options": [
+      "The nights, by contrast, are often cold.",
+      "The nights are just as warm, therefore.",
+      "Camels are well known for their humps.",
+      "It rains there almost every afternoon."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Trees do more for a city than look pretty. […] A shady street can be several degrees cooler than one in full sun.",
+     "options": [
+      "They make the roads more slippery.",
+      "They also help to keep it cool.",
+      "However, few people can name them.",
+      "Parks are often closed at night."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The first computers filled whole rooms. […] Today a phone that fits in your pocket is far more powerful.",
+     "options": [
+      "Since then, they have grown even larger.",
+      "Nobody knows what they were used for.",
+      "Since then, they have shrunk dramatically.",
+      "Rooms were also smaller in those days."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Bats hunt in complete darkness. They do not rely mainly on their eyes. […] The echoes tell them where insects are.",
+     "options": [
+      "Instead, they wait until the sun comes up.",
+      "Some people are rather afraid of them.",
+      "Insects, too, can be active by day.",
+      "Instead, they send out high calls and listen."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Sleep is not wasted time. […] This is one reason why revising all night before a test rarely works.",
+     "options": [
+      "While we rest, the brain sorts and stores memories.",
+      "Most tests take place early in the morning.",
+      "Some people like to study with loud music.",
+      "A bed should be neither too hard nor too soft."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Menschen und Medien",
+   "items": [
+    {
+     "question": "The photo seemed to show a shark swimming down a flooded motorway. Thousands shared it. […] It had been put together from two older pictures.",
+     "options": [
+      "Soon afterwards, the shark was caught.",
+      "Only later did it turn out to be a fake.",
+      "Motorways are often busy on Fridays.",
+      "Many sharks prefer warmer water."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "When the small bookshop announced it would close, something unexpected happened. […] Within a month, the owner had enough orders to stay open.",
+     "options": [
+      "The owner sold the last shelf and moved away.",
+      "Online shops lowered their prices once again.",
+      "Customers from all over town rushed to support it.",
+      "The books were arranged by colour and size."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Volunteering is usually seen as giving. […] Many helpers say they have gained confidence, skills and friends.",
+     "options": [
+      "For this reason, it is always paid work.",
+      "Few organisations still need any help.",
+      "Giving presents can be surprisingly hard.",
+      "Yet those who do it also receive a lot."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Influencers often present adverts as personal tips. […] That is why many countries require paid posts to be labelled.",
+     "options": [
+      "Followers may not realise that money is involved.",
+      "Followers never look at the pictures closely.",
+      "Labels on food are usually printed very small.",
+      "Most tips are about cooking and gardening."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "At first, the new pupil hardly said a word. […] By the summer, she was correcting our spelling.",
+     "options": [
+      "She had spoken perfect German from day one.",
+      "It took her a few months to feel at home.",
+      "The school was built about fifty years ago.",
+      "None of us had ever seen a dictionary."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The council asked residents what they wanted on the empty site. […] In the end, a playground with a small café won.",
+     "options": [
+      "Not a single person replied.",
+      "The site had been sold already.",
+      "Hundreds of ideas came in.",
+      "Councils meet once a month."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Argumentieren (Klasse 10)",
+   "items": [
+    {
+     "question": "Supporters of school uniforms say they reduce pressure to wear expensive brands. […] Pupils simply compare shoes, bags and phones instead.",
+     "options": [
+      "Critics agree that uniforms end all competition.",
+      "Uniforms have been worn in Britain for many years.",
+      "Parents usually buy them shortly before term starts.",
+      "Critics argue that the pressure just moves elsewhere."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Working from home saves commuting time. […] Many employees miss the quick chats that solve problems in an office.",
+     "options": [
+      "It is not without drawbacks, however.",
+      "It is therefore better in every respect.",
+      "Commuting can also be done by bicycle.",
+      "Offices are often found in city centres."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "A plastic bag seems harmless enough. […] Multiply it by billions, and you have a serious environmental problem.",
+     "options": [
+      "Each one disappears within a few days.",
+      "One on its own makes little difference.",
+      "Paper was invented thousands of years ago.",
+      "Shops used to give them different colours."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The new rule was meant to make cycling safer. […] Fewer people now ride at all, which leaves those who do more exposed.",
+     "options": [
+      "Not surprisingly, it has been a complete success.",
+      "Bicycles have changed very little over the years.",
+      "In practice, it may have had the opposite effect.",
+      "Safety is a word with several different meanings."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "It is tempting to blame technology for our short attention spans. […] People complained about distraction long before the smartphone.",
+     "options": [
+      "The evidence is therefore overwhelming.",
+      "Smartphones are made in many countries.",
+      "Attention is measured in kilometres.",
+      "The picture is not quite so simple."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Tourists bring money to the island. […] Fresh water, for instance, is running short in August.",
+     "options": [
+      "They also put a strain on its resources.",
+      "They rarely stay for more than an hour.",
+      "The island is shaped a little like a boot.",
+      "August is the eighth month of the year."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Gedankenführung",
+   "items": [
+    {
+     "question": "Economic growth has lifted millions out of poverty. […] The question is therefore not whether to grow, but how.",
+     "options": [
+      "Consequently, there is nothing left to discuss.",
+      "Yet it has often come at a heavy cost to the environment.",
+      "Poverty has many definitions in different dictionaries.",
+      "Growth is also a term used by gardeners."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Novels cannot change laws. […] A reader who has spent three hundred pages inside another life may find it harder to dismiss that life afterwards.",
+     "options": [
+      "They are, moreover, a waste of the reader's time.",
+      "Most laws are considerably shorter than novels.",
+      "They can, however, change the people who make them.",
+      "Three hundred pages is an average length."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The study found that people who own dogs are healthier. […] It may simply be that healthier people are more likely to get a dog.",
+     "options": [
+      "This proves beyond doubt that dogs heal us.",
+      "The dogs in the study were of many breeds.",
+      "Health insurance differs from country to country.",
+      "This does not prove that dogs make us healthy."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Every generation believes that the next one reads less and behaves worse. […] Such complaints can be found in texts many centuries old.",
+     "options": [
+      "There is nothing new about this anxiety.",
+      "This worry first appeared with television.",
+      "Old texts are often kept in libraries.",
+      "The next generation will be larger."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "A right that exists only on paper is of limited value. […] Without affordable courts and independent judges, it cannot be enforced.",
+     "options": [
+      "What matters is how elegantly it has been phrased.",
+      "What matters is whether people can actually claim it.",
+      "Paper has long been used for legal documents.",
+      "Judges in some countries wear special robes."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Translation is often imagined as swapping one word for another. […] A joke, a proverb or a polite request may have to be rebuilt from scratch.",
+     "options": [
+      "In reality, a good dictionary makes every decision unnecessary.",
+      "Some words are very much longer than others.",
+      "In reality, it involves constant decisions about meaning and tone.",
+      "Proverbs are usually learnt at primary school."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ]
+}

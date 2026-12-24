@@ -1,6 +1,6 @@
 {
  "title": "Eine Geschichte nach Stichpunkten",
- "words": "ca. 90–120 Wörter",
+ "words": "ca. 90–140 Wörter",
  "grammar": "Simple Past, Past Progressive",
  "task": "Schreib eine Geschichte mit dem Titel „The Wrong Bag“. Nutze diese Stichpunkte: train station – two identical bags – wrong bag at home – strange things inside – find the owner – happy ending.",
  "ideas": [
@@ -94,8 +94,9 @@
   },
   {
    "t": "Wörtliche Rede in Anführungszeichen",
-   "any": [
-    "\""
+   "count": [
+    "\"",
+    2
    ]
   },
   {
@@ -112,6 +113,6 @@
    "min": 90
   }
  ],
- "model": "Last Friday Mia was waiting for the train to her grandma's. It was a cold, rainy morning. Next to her a man with exactly the same red bag was reading a newspaper.\nWhen the train came, everybody rushed to the doors. In the evening Mia opened her bag – and screamed. Inside there was a magic hat, a wand and a white rabbit made of fabric!\nLuckily there was a card in the bag: \"The Great Marvello – Magic Shows\". Mia called the number. An hour later the man was at her door with her bag.\n\"Thank you so much!\" he said. \"I have a show tonight!\" In the end Mia and her grandma got free tickets – and it was the best show ever.",
+ "model": "Last Friday Mia was waiting for the train to her grandma's. It was a cold, rainy morning. Next to her a man with exactly the same red bag was reading a newspaper.\nWhen the train came, everybody rushed to the doors, and in the crowd Mia took the wrong bag. In the evening Mia opened her bag – and screamed. Inside there was a magic hat, a wand and a white rabbit made of fabric!\nLuckily there was a card in the bag: \"The Great Marvello – Magic Shows\". Mia called the number. An hour later the man was at her door with her bag.\n\"Thank you so much!\" he said. \"I have a show tonight!\" In the end Mia and her grandma got free tickets – and it was the best show ever.",
  "kind": "steps"
 }

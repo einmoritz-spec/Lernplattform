@@ -1,15 +1,18 @@
 {
   "title": "Elternbrief zusammenfassen",
   "grade": 7,
-  "germanText": "Liebe Eltern, am 14. Juni findet unser diesjähriger Wandertag statt. Wir treffen uns um 8 Uhr auf dem Schulhof und fahren gemeinsam mit dem Bus zum Waldsee. Dort erwarten die Klasse ein Picknick, verschiedene Spiele und eine kleine Wanderung um den See. Bitte geben Sie Ihrem Kind wetterfeste Kleidung, feste Schuhe und ausreichend Verpflegung mit. Die Kosten für den Bustransport betragen 6 Euro pro Kind und werden bis zum 5. Juni eingesammelt. Bei schlechtem Wetter verschiebt sich der Ausflug auf den 21. Juni.",
-  "prompt": "Fasse den Brief auf Englisch für deinen amerikanischen Austauschpartner zusammen, der wissen möchte, was an diesem Tag passiert.",
-  "sampleSolution": "On June 14th, our class is going on a school trip. We're meeting at school at 8 am and taking the bus to a lake in the forest. We'll have a picnic, play games and go for a short walk around the lake. Everyone needs to bring weatherproof clothes, sturdy shoes and enough food and drink. The bus costs 6 euros per student, and we have to pay by June 5th. If the weather is bad, the trip will be moved to June 21st.",
+  "germanText": "Liebe Eltern, vom 7. bis zum 9. Mai findet an unserer Schule die Projektwoche zum Thema „Unsere Stadt“ statt. Der Unterricht nach Stundenplan entfällt an diesen Tagen. Die Gruppen arbeiten täglich von 8:30 bis 13 Uhr. Ihr Kind kann zwischen Stadtrallye, Filmwerkstatt und Kochkurs wählen; die Wahl muss bis zum 24. April bei der Klassenleitung abgegeben werden. Für den Kochkurs bitten wir um einen Beitrag von 4 Euro für die Zutaten. Wer an der Stadtrallye teilnimmt, braucht bequeme Schuhe und eine Trinkflasche. Am 9. Mai ab 15 Uhr stellen die Gruppen ihre Ergebnisse in der Aula vor. Dazu sind alle Familien herzlich eingeladen.",
+  "prompt": "Dein Austauschpartner aus den USA ist während der Projektwoche bei dir. Fasse den Brief auf Englisch für ihn zusammen: Was passiert, was könnt ihr wählen und was muss man beachten?",
+  "sampleSolution": "From May 7th to 9th our school is having a project week about our town. There are no normal lessons. We work in groups from 8.30 am to 1 pm. We can choose between a town rally, a film workshop and a cooking class, and we have to tell our class teacher which one we want by April 24th. The cooking class costs 4 euros for the ingredients. For the rally you need comfortable shoes and a water bottle. On May 9th at 3 pm all the groups will show their results in the school hall, and families can come, too.",
   "checklist": [
-    "Datum und Uhrzeit genannt?",
-    "Treffpunkt und Transportmittel genannt?",
-    "Was an diesem Tag passiert (Aktivitäten) erwähnt?",
-    "Mitzubringende Dinge genannt?",
-    "Kosten und Zahlungsfrist genannt?",
-    "Alternative bei schlechtem Wetter erwähnt?"
-  ]
+    "Zeitraum und Thema genannt?",
+    "Die drei Angebote zur Wahl?",
+    "Frist für die Wahl erwähnt?",
+    "Kosten und Mitbringsel passend zum Angebot?",
+    "Präsentation am letzten Tag?",
+    "Aus deiner Sicht erzählt, ohne die Anrede an die Eltern?"
+  ],
+  "guide": "<p>Du fasst den Brief für deinen Austauschpartner zusammen. Er ist nicht deine Mutter oder dein Vater: Schreib aus deiner Sicht, was er wissen will.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anfang</strong></td><td>Was findet wann statt?</td></tr><tr><td><strong>Mitte</strong></td><td>Ablauf, was man mitbringen oder bezahlen muss.</td></tr><tr><td><strong>Schluss</strong></td><td>Sonderfälle und ein persönlicher Satz.</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Ankündigen</strong></p><ul class=\"phrases\"><li><em>Our class is going to …</em></li><li><em>It takes place on …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Ablauf</strong></p><ul class=\"phrases\"><li><em>First we will …</em></li><li><em>After that …</em></li><li><em>In the evening …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Pflichten</strong></p><ul class=\"phrases\"><li><em>Everyone has to …</em></li><li><em>We need to pay … by …</em></li><li><em>If …, you can …</em></li></ul>\n<h4>Tipps</h4><ul><li>Bitten an die Eltern („Bitte geben Sie …“) werden zu <em>We need to bring …</em></li><li>Datum auf Englisch: <em>on 7 May</em>.</li><li>Lass Höflichkeitsfloskeln weg.</li></ul>",
+  "wordCount": "ca. 80–110 Wörter",
+  "timeLimit": "ca. 20 Minuten"
 }

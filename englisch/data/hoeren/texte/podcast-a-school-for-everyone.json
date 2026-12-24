@@ -5,59 +5,89 @@
  "text": "Host: Hello and welcome to \"Teen Talk\", the podcast about school life. I'm Nina, and today's topic is inclusive education. My guest is Daniel, a teacher at Oakfield Secondary School. Daniel, what does \"inclusive\" mean?\n\nDaniel: Hi, Nina. It means that every child learns together in the same school and the same classroom, whether they have a disability or not. Nobody is sent to a separate school just because they need extra help.\n\nHost: What does that look like in your school?\n\nDaniel: First of all, the building. We built a ramp at the main entrance and put in a lift, so students in wheelchairs can reach every classroom. Last year, a deaf girl called Maya joined Year 8. A sign language interpreter now works with her during lessons, and her classmates have started a sign language club. About thirty students go every week!\n\nHost: That's great. Does it ever make lessons more difficult for the others?\n\nDaniel: Many parents asked that before we started. But we found that the opposite is true. Students learn to listen, to help each other and to be patient. And often the support is useful for everybody. For example, we now put important instructions on the board and say them aloud, which helps all students.\n\nHost: Who gives the extra help?\n\nDaniel: Some students have a learning assistant, an adult who sits with them and explains tasks in a different way. There are also two special-needs teachers who plan lessons together with the class teachers. It takes time and it costs money, and honestly, we don't have enough staff yet. That is the biggest problem.\n\nHost: Some people say that special schools are better because they have more experience.\n\nDaniel: That's a fair point. Special schools do excellent work. But the idea of inclusion is about equal opportunities. If children grow up together, they have friends from different backgrounds, and later at work, nobody is surprised to meet a colleague with a disability.\n\nHost: What would you like to change?\n\nDaniel: More staff, smaller classes, and better training for teachers. And the attitude, that's the most important thing: we shouldn't ask \"What is wrong with this student?\" but \"What does this student need so that they can learn?\"\n\nHost: Daniel, thank you for talking to us. And to our listeners: what could your school do to be more inclusive? Tell us online. Bye for now!",
  "questions": [
   {
-   "question": "What does \"inclusive education\" mean, according to Daniel?",
+   "question": "What is inclusive education, according to Daniel?",
    "options": [
-    "Children with a disability go to a special school.",
-    "All children learn together in the same classroom.",
-    "Only some children get extra help.",
-    "Students choose their own lessons."
+    "Special schools for children who need help",
+    "All children learning together",
+    "Extra lessons after school for some",
+    "Students choosing their own classes"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What did the school build so that students in wheelchairs can reach every classroom?",
+   "question": "Why did the school put in a lift?",
    "options": [
-    "A ramp and a lift",
-    "A new playground",
-    "A sign language club",
-    "A second building"
+    "So that heavy books can be moved more easily",
+    "So that wheelchair users can get everywhere",
+    "So that teachers can carry heavy boxes upstairs",
+    "Because many parents had asked the school for it"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
-   "question": "How does Maya get help in lessons?",
+   "question": "What have Maya's classmates done?",
    "options": [
-    "A sign language interpreter works with her.",
-    "She has private lessons at home every afternoon.",
-    "She sits in a different room with a teacher.",
-    "She listens to a podcast of the lesson later."
+    "Collected money for her",
+    "Started to learn her kind of language",
+    "Moved her to a quieter classroom",
+    "Built a ramp"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
-   "question": "What is the biggest problem at Oakfield Secondary School?",
+   "question": "What did Daniel's school find out after parents' worries?",
    "options": [
-    "The building is too old.",
-    "Parents are against inclusion.",
-    "There is not enough staff.",
-    "Students do not like each other."
+    "Lessons got much harder",
+    "Other pupils benefit too",
+    "Parents were right",
+    "Maya preferred a special school"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What example of support that helps everyone does Daniel give?",
+   "options": [
+    "Shorter lessons with two extra breaks",
+    "Instructions that are both written and spoken",
+    "A personal tablet for every single student",
+    "Smaller groups for the best students"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Daniel call the biggest problem?",
+   "options": [
+    "The old building",
+    "Angry parents",
+    "Too few people to do the work",
+    "Students' behaviour"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What question should teachers ask, in Daniel's opinion?",
+   "question": "How does Daniel react to the argument about special schools?",
    "options": [
-    "\"What is wrong with this student?\"",
-    "\"What does this student need to learn?\"",
-    "\"Who can leave the class early today?\"",
-    "\"How much does this cost?\""
+    "He says it is completely wrong",
+    "He partly agrees but defends inclusion",
+    "He avoids giving an answer",
+    "He agrees completely"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does Daniel say is most important to change?",
+   "options": [
+    "The timetable and the length of lessons",
+    "The school building",
+    "The way people think about students",
+    "The school uniform"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "About thirty students go to the sign language club every week.",
+   "question": "Daniel is a teacher at Oakfield Secondary School.",
    "options": [
     "richtig",
     "falsch",
@@ -66,16 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Daniel thinks that special schools do bad work.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "Maya joined Year 8 last year.",
+   "question": "About thirty students go to the sign language club each week.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +105,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Inclusion is cheap and needs no extra time.",
+   "question": "Special-needs teachers never work with the class teachers.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +114,25 @@
    "correctIndex": 1
   },
   {
-   "question": "Daniel works at Oakfield Secondary School.",
+   "question": "Daniel thinks special schools do a bad job.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Maya wants to become a teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The host invites listeners to share ideas on the internet.",
    "options": [
     "richtig",
     "falsch",
@@ -110,6 +149,48 @@
   {
    "question": "What could your school do to become more inclusive?",
    "sample": "My school could build more ramps and put a lift in the old building. We could also start a club where students learn sign language, and teachers could get more training so that they can help students who learn in different ways."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "inclusive education",
+   "de": "inklusiver Unterricht"
+  },
+  {
+   "en": "disability",
+   "de": "Behinderung"
+  },
+  {
+   "en": "ramp",
+   "de": "Rampe"
+  },
+  {
+   "en": "wheelchair",
+   "de": "Rollstuhl"
+  },
+  {
+   "en": "deaf",
+   "de": "gehörlos"
+  },
+  {
+   "en": "sign language",
+   "de": "Gebärdensprache"
+  },
+  {
+   "en": "interpreter",
+   "de": "Dolmetscher(in)"
+  },
+  {
+   "en": "learning assistant",
+   "de": "Schulbegleiter(in)"
+  },
+  {
+   "en": "equal opportunities",
+   "de": "Chancengleichheit"
+  },
+  {
+   "en": "attitude",
+   "de": "Einstellung"
   }
  ]
 }

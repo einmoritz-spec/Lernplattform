@@ -43,10 +43,28 @@ export function ausLink(hash) {
   } catch { return null; }
 }
 
+// Fehlendes ergänzen. Links kommen von anderen: nur Werte übernehmen, die ungefährlich sind.
 export function ergaenzen(z) {
-  const l = leer();
-  for (const k of ['funktionen', 'punkte', 'tangenten', 'flaechen', 'schnitte', 'striche']) z[k] ||= [];
-  z.parameter ||= {};
-  if (!z.funktionen.length && z === l) z.funktionen = l.funktionen;
+  for (const k of ['funktionen', 'punkte', 'tangenten', 'flaechen', 'schnitte', 'striche']) z[k] = Array.isArray(z[k]) ? z[k].filter((o) => o && typeof o === 'object') : [];
+  const id = (v) => String(v ?? '').replace(/[^\w-]/g, '');
+  const ref = (v) => (v ? id(v) : null);
+  z.funktionen.forEach((f, i) => {
+    f.id = id(f.id) || neueId();
+    f.term = String(f.term ?? '').slice(0, 300);
+    if (!/^[a-z]$/.test(f.name)) f.name = NAMEN_F[i % NAMEN_F.length];
+    if (!/^#[0-9a-f]{6}$/i.test(f.farbe)) f.farbe = FARBEN[i % FARBEN.length];
+  });
+  for (const p of z.punkte) { p.id = id(p.id); p.auf = ref(p.auf); if (!/^[A-Z][0-9]{0,3}$/.test(p.name)) p.name = 'P'; p.x = +p.x || 0; p.y = +p.y || 0; }
+  for (const t of z.tangenten) { t.id = id(t.id); t.f = id(t.f); t.x0 = +t.x0 || 0; t.art = t.art === 'normale' ? 'normale' : 'tangente'; }
+  for (const f of z.flaechen) { f.id = id(f.id); f.f = id(f.f); f.a = +f.a || 0; f.b = +f.b || 0; }
+  for (const s of z.schnitte) { s.f = id(s.f); s.g = id(s.g); }
+  const par = z.parameter && typeof z.parameter === 'object' ? z.parameter : {};
+  z.parameter = {};
+  for (const [k, v] of Object.entries(par)) {
+    if (!/^[a-z]$/.test(k) || !Number.isFinite(+v?.wert)) continue;
+    z.parameter[k] = { wert: +v.wert, min: Number.isFinite(+v.min) ? +v.min : -5, max: Number.isFinite(+v.max) ? +v.max : 5, schritt: +v.schritt > 0 ? +v.schritt : 0.1 };
+  }
+  const s = z.sicht;
+  if (!(s && [s.cx, s.cy, s.zoom].every(Number.isFinite) && s.zoom > 0)) delete z.sicht;
   return z;
 }

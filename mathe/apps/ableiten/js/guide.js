@@ -50,18 +50,19 @@ export function buildSteps({ fp, features, view, segments }) {
   const infl = features.inflections;
   const samples = [-3, -1, 0, 1, 3].map(fp).filter(Number.isFinite);
   const constant = samples.length > 2 && Math.max(...samples) - Math.min(...samples) < 1e-4;
+  const waagerecht = constant && Math.abs(samples[0]) < 1e-4;
   const steps = [];
 
   // 1. Waagerechte Tangenten → Nullstellen von f′
   {
-    const targets = features.extrema.map((e) => e.x);
+    const targets = waagerecht ? [] : features.extrema.map((e) => e.x);
     let task, solution;
     if (constant) {
-      task = `<p>Suche die Hoch- und Tiefpunkte von f – dort ist die Tangente waagerecht.</p>`;
-      solution = `<p>f ist eine <b>Gerade</b>: keine Hoch- oder Tiefpunkte, die Steigung ist überall gleich.</p>
-        <p class="go">f′ hat deshalb keine Nullstellen${Math.abs(samples[0]) < 1e-4 ? '' : ' – die Kurve schneidet die x-Achse nie'}.</p>`;
+      task = `<p>Suche die Hoch- und Tiefpunkte von f. Dort ist die Tangente waagerecht.</p>`;
+      solution = `<p>f ist eine <b>Gerade</b>. Sie hat keine Hoch- oder Tiefpunkte und ist überall gleich steil.</p>
+        <p class="go">${waagerecht ? 'f ist waagerecht. Darum ist f′ überall <b>0</b> und liegt auf der x-Achse.' : 'f′ hat deshalb keine Nullstellen. Die Kurve schneidet die x-Achse nie.'}</p>`;
     } else if (!targets.length) {
-      task = `<p>Suche die Hoch- und Tiefpunkte von f – dort ist die Tangente waagerecht, die Steigung also <b>0</b>.</p>`;
+      task = `<p>Suche die Hoch- und Tiefpunkte von f. Dort ist die Tangente waagerecht, die Steigung also <b>0</b>.</p>`;
       solution = `<p>f hat im Ausschnitt <b>keine</b> Hoch- oder Tiefpunkte.</p>
         <p class="go">f′ hat deshalb keine Nullstellen: Die Kurve von f′ schneidet die x-Achse nicht.</p>`;
     } else {
@@ -84,13 +85,16 @@ export function buildSteps({ fp, features, view, segments }) {
   }
 
   // 2. Monotonie → Vorzeichen von f′
-  {
+  if (waagerecht) {
+    steps.push({ title: 'Steigt oder fällt f?', task: '', type: 'info', show: {},
+      solution: '<p>f steigt nicht und fällt nicht.</p><p class="go">Die Steigung ist überall <b>0</b>.</p>' });
+  } else {
     const segs = segments.slice(0, 6);
     const where = (s, i) => (segments.length <= 1 ? 'im ganzen Ausschnitt'
       : i === 0 ? `links von ${num(s.b)}` : i === segments.length - 1 ? `rechts von ${num(s.a)}` : `zwischen ${num(s.a)} und ${num(s.b)}`);
-    const task = `<p>Schau${segments.length > 1 ? ' zwischen den ✕' : ''}, ob f von links nach rechts <b>steigt</b> oder <b>fällt</b>. Liegt f′ dort über oder unter der x-Achse?</p>`;
+    const task = `<p>Schau${segments.length > 1 ? ' in jedem Abschnitt' : ''}, ob f von links nach rechts <b>steigt</b> oder <b>fällt</b>. Liegt f′ dort über oder unter der x-Achse?</p>`;
     const rows = segs.map((s, i) => ({ label: where(s, i), answer: s.rising ? 'up' : 'down' }));
-    let solution = `<p class="go">Wo f steigt, ist die Steigung positiv – f′ liegt <b>über</b> der x-Achse. Wo f fällt, liegt f′ <b>darunter</b>.`;
+    let solution = `<p class="go">Wo f steigt, ist die Steigung positiv. f′ liegt <b>über</b> der x-Achse. Wo f fällt, liegt f′ <b>darunter</b>.`;
     if (saddles.length && segments.length <= 1) solution += ' Nur beim Sattelpunkt berührt f′ die Achse.';
     solution += '</p>';
     if (segments.length > 6) solution = '<p class="muted">… und so weiter im Wechsel.</p>' + solution;
@@ -103,18 +107,21 @@ export function buildSteps({ fp, features, view, segments }) {
     if (constant) {
       const m = samples[0];
       task = `<p>Eine Gerade ist überall gleich steil. Lies mit dem <b>Steigungsdreieck</b> die Steigung m ab (oben die Tangente ziehen).</p>
-        <p class="todo">Setze unten einen Punkt in der Höhe m – an einer beliebigen Stelle.</p>`;
+        <p class="todo">Setze unten an einer beliebigen Stelle einen Punkt in der Höhe m.${m > view.yMax || m < view.yMin ? ' Zoome dafür erst mit dem Minus heraus.' : ''}</p>`;
       solution = `<p>Die Steigung ist überall <b>m = ${num(m)}</b>.</p>
         <p class="go">f′ ist deshalb eine <b>waagerechte Gerade</b> bei y = ${num(m)}.</p>`;
       targets = [{ x: null, y: m }];
     } else if (!infl.length) {
       type = 'info';
-      task = `<p>Suche die Stellen, an denen f am <b>steilsten</b> ist – das sind die Wendepunkte.</p>`;
+      task = `<p>Suche die Stellen, an denen f am <b>steilsten</b> ist. Das sind die Wendepunkte.</p>`;
+      // Parabel: f′ ändert sich überall gleich schnell
+      const d = [-2, -1, 0, 1, 2].map((x) => fp(x + 0.5) - fp(x - 0.5));
+      const parabel = d.every((v) => Math.abs(v - d[0]) < 1e-3) && Math.abs(d[0]) > 1e-3;
       solution = `<p>f hat im Ausschnitt <b>keine</b> Wendepunkte.</p>
-        <p class="go">f′ hat deshalb keine Hoch- oder Tiefpunkte.${ext.length === 1 ? ' Bei einer Parabel ist f′ eine <b>schräge Gerade</b>.' : ''}</p>`;
+        <p class="go">f′ hat deshalb keine Hoch- oder Tiefpunkte.${parabel ? ' f ist eine Parabel. Darum ist f′ eine <b>schräge Gerade</b>.' : ''}</p>`;
     } else {
       targets = central(infl, 4, view).map((p) => ({ x: p.x, y: p.slope }));
-      task = `<p>Suche die <b>Wendepunkte</b> von f – dort ist f am steilsten (oder am wenigsten steil). Lies dort mit dem Steigungsdreieck die Steigung m ab.</p>
+      task = `<p>Suche die <b>Wendepunkte</b> von f. Dort ist f am steilsten (oder am wenigsten steil). Lies dort mit dem Steigungsdreieck die Steigung m ab.</p>
         <p class="todo">Setze unten jeweils einen Punkt bei (x | m).</p>`;
       const rows = infl.map((p) => {
         const d = 0.05;
@@ -134,12 +141,12 @@ export function buildSteps({ fp, features, view, segments }) {
   {
     const pts = slopePoints(fp, features, view, 4);
     const task = pts.length
-      ? `<p>Ziehe oben die <b>Tangente</b> an diese Stellen und lies die Steigung <b>m</b> ab: 1 nach rechts – wie viel nach oben oder unten?</p>
+      ? `<p>Ziehe oben die <b>Tangente</b> an diese Stellen und lies die Steigung <b>m</b> ab. Gehe 1 nach rechts: Wie viel geht es nach oben oder unten?</p>
         <p class="todo">Setze unten die Punkte (x | m) bei ${list(pts.map((p) => `x = ${num(p.x)}`), 6)}.</p>`
       : '<p>Lies an einigen Stellen mit der Tangente die Steigung ab.</p>';
     const solution = pts.length
       ? `<div class="chip-vals">${pts.map((p) => `<span class="chip-val">x = ${num(p.x)} <i>→</i> m = ${num(p.m)}</span>`).join('')}</div>`
-      : '<p class="muted">Keine weiteren Punkte im Ausschnitt.</p>';
+      : '<p class="muted">Hier liegt f′ außerhalb des Feldes. Zoome mit dem Minus heraus.</p>';
     steps.push({
       title: 'Steigungen ablesen', task, solution,
       type: pts.length ? 'points' : 'info',
@@ -150,7 +157,7 @@ export function buildSteps({ fp, features, view, segments }) {
 
   // 5. Verbinden
   {
-    const task = `<p>Verbinde die <span class="mk-x">✕</span> und Punkte mit dem Stift zu einer <b>glatten Kurve</b> – ohne Knicke. Dann prüfen.</p>
+    const task = `<p>Verbinde die <span class="mk-x">✕</span> und Punkte mit dem Stift zu einer <b>glatten Kurve</b> ohne Knicke. Dann prüfen.</p>
       <ul class="checks">
         <li>Wo f steigt, liegt f′ <b>oben</b>, wo f fällt, <b>unten</b>.</li>
         <li>Je steiler f, desto weiter ist f′ von der x-Achse entfernt.</li>

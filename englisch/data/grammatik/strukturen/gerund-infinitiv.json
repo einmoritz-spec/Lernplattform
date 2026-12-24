@@ -23,6 +23,52 @@
       "to get"
      ]
     ]
+   },
+   {
+    "title": "Our New Puppy",
+    "text": "We have a new puppy called Biscuit. He loves ___ (chase) leaves, and he is learning ___ (sit). My brother wants ___ (teach) him tricks, but Biscuit keeps ___ (run) away. I don't mind ___ (take) him for walks, even in the rain.",
+    "blanks": [
+     [
+      "chasing",
+      "to chase"
+     ],
+     [
+      "to sit"
+     ],
+     [
+      "to teach"
+     ],
+     [
+      "running"
+     ],
+     [
+      "taking"
+     ]
+    ]
+   },
+   {
+    "title": "The School Play",
+    "text": "Our class decided ___ (put on) a play. I enjoy ___ (act), so I offered ___ (play) the wizard. Mia is good at ___ (sew) and promised ___ (make) the costumes. When the bell rang, nobody wanted to stop ___ (rehearse)!",
+    "blanks": [
+     [
+      "to put on"
+     ],
+     [
+      "acting"
+     ],
+     [
+      "to play"
+     ],
+     [
+      "sewing"
+     ],
+     [
+      "to make"
+     ],
+     [
+      "rehearsing"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -45,6 +91,58 @@
      ],
      [
       "feeling"
+     ]
+    ]
+   },
+   {
+    "title": "Learning to Cook",
+    "text": "I used to avoid ___ (cook) because I was afraid of ___ (burn) everything. Last winter my aunt offered ___ (teach) me. She made me ___ (chop) onions until my eyes streamed. Now I can't imagine ___ (not / cook). I've even started ___ (invent) my own recipes, and my family pretend ___ (like) them.",
+    "blanks": [
+     [
+      "cooking"
+     ],
+     [
+      "burning"
+     ],
+     [
+      "to teach"
+     ],
+     [
+      "chop"
+     ],
+     [
+      "not cooking"
+     ],
+     [
+      "inventing",
+      "to invent"
+     ],
+     [
+      "to like"
+     ]
+    ]
+   },
+   {
+    "title": "A Weekend Without Screens",
+    "text": "My parents suggested ___ (spend) a weekend without screens. At first I refused ___ (take) part. How was I supposed to survive without ___ (check) my messages? In the end I agreed ___ (try). We went canoeing, and instead of ___ (scroll), I watched herons. I wouldn't mind ___ (do) it again.",
+    "blanks": [
+     [
+      "spending"
+     ],
+     [
+      "to take"
+     ],
+     [
+      "checking"
+     ],
+     [
+      "to try"
+     ],
+     [
+      "scrolling"
+     ],
+     [
+      "doing"
      ]
     ]
    }
@@ -72,6 +170,94 @@
      ],
      [
       "starting"
+     ]
+    ]
+   },
+   {
+    "title": "The Marathon",
+    "text": "When Priya decided ___ (run) a marathon, she had never managed ___ (jog) further than the bus stop. Her doctor advised her ___ (start) slowly. She remembers ___ (feel) ridiculous in her new trainers. At kilometre thirty she nearly stopped ___ (run) altogether, but her friends kept ___ (cheer), and giving up no longer seemed ___ (be) an option.",
+    "blanks": [
+     [
+      "to run"
+     ],
+     [
+      "to jog"
+     ],
+     [
+      "to start"
+     ],
+     [
+      "feeling",
+      "having felt"
+     ],
+     [
+      "running"
+     ],
+     [
+      "cheering"
+     ],
+     [
+      "to be"
+     ]
+    ]
+   },
+   {
+    "title": "Should Homework Be Banned?",
+    "text": "Debates about ___ (ban) homework never seem ___ (end). Some parents claim it stops children from ___ (relax). Teachers are used to ___ (hear) this argument and point out that pupils need ___ (practise) on their own. Personally, I'd rather ___ (have) less homework than none at all, as I don't fancy ___ (revise) for exams without any practice.",
+    "blanks": [
+     [
+      "banning"
+     ],
+     [
+      "to end"
+     ],
+     [
+      "relaxing"
+     ],
+     [
+      "hearing"
+     ],
+     [
+      "to practise"
+     ],
+     [
+      "have"
+     ],
+     [
+      "revising"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A Letter of Apology",
+    "text": "Dear Sir or Madam, I am writing ___ (apologise) for ___ (miss) our appointment on Tuesday. I had been looking forward to ___ (meet) you, and I deeply regret not ___ (let) you know in time. My train was cancelled, and despite ___ (try) several times ___ (reach) your office, I could not get through. Would you consider ___ (arrange) another date? I would be happy ___ (travel) to you.",
+    "blanks": [
+     [
+      "to apologise"
+     ],
+     [
+      "missing"
+     ],
+     [
+      "meeting"
+     ],
+     [
+      "letting",
+      "having let"
+     ],
+     [
+      "trying"
+     ],
+     [
+      "to reach"
+     ],
+     [
+      "arranging"
+     ],
+     [
+      "to travel"
      ]
     ]
    }
@@ -132,7 +318,7 @@
      ]
     },
     {
-     "sentence": "She loves ___ (paint).",
+     "sentence": "My uncle loves ___ (paint) old boats.",
      "answers": [
       "painting",
       "to paint"
@@ -157,16 +343,94 @@
      ]
     },
     {
-     "sentence": "He avoids ___ (eat) sugar.",
+     "sentence": "My grandparents enjoy ___ (work) in the garden.",
      "answers": [
-      "eating"
+      "working"
      ]
     },
     {
-     "sentence": "She loves ___ (sing).",
+     "sentence": "Our choir loves ___ (sing) at weddings.",
      "answers": [
       "singing",
       "to sing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I don't mind ___ (wash) the dishes.",
+     "answers": [
+      "washing"
+     ]
+    },
+    {
+     "sentence": "Have you finished ___ (feed) the rabbits?",
+     "answers": [
+      "feeding"
+     ]
+    },
+    {
+     "sentence": "___ (swim) is my favourite sport.",
+     "answers": [
+      "swimming"
+     ]
+    },
+    {
+     "sentence": "My dad likes ___ (tell) silly jokes.",
+     "answers": [
+      "telling",
+      "to tell"
+     ]
+    },
+    {
+     "sentence": "Can you imagine ___ (live) on a boat?",
+     "answers": [
+      "living"
+     ]
+    },
+    {
+     "sentence": "Our cat hates ___ (have) a bath.",
+     "answers": [
+      "having",
+      "to have"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I hope ___ (see) dolphins on holiday.",
+     "answers": [
+      "to see"
+     ]
+    },
+    {
+     "sentence": "We're planning ___ (build) a tree house.",
+     "answers": [
+      "to build"
+     ]
+    },
+    {
+     "sentence": "Sam would like ___ (keep) a hamster.",
+     "answers": [
+      "to keep"
+     ]
+    },
+    {
+     "sentence": "My sister is learning ___ (ride) a horse.",
+     "answers": [
+      "to ride"
+     ]
+    },
+    {
+     "sentence": "Don't forget ___ (pack) your swimming things!",
+     "answers": [
+      "to pack"
+     ]
+    },
+    {
+     "sentence": "Grandpa offered ___ (drive) us to the match.",
+     "answers": [
+      "to drive"
      ]
     }
    ]
@@ -230,21 +494,98 @@
      ]
     },
     {
-     "sentence": "She promised ___ (help) with the project.",
+     "sentence": "We agreed ___ (meet) outside the station.",
      "answers": [
-      "to help"
+      "to meet"
      ]
     },
     {
-     "sentence": "We managed ___ (finish) on time.",
+     "sentence": "Have you finished ___ (tidy) your room?",
      "answers": [
-      "to finish"
+      "tidying"
      ]
     },
     {
      "sentence": "He offered ___ (carry) my bags.",
      "answers": [
       "to carry"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She's interested in ___ (learn) sign language.",
+     "answers": [
+      "learning"
+     ]
+    },
+    {
+     "sentence": "Thank you for ___ (invite) me.",
+     "answers": [
+      "inviting"
+     ]
+    },
+    {
+     "sentence": "He left without ___ (say) goodbye.",
+     "answers": [
+      "saying"
+     ]
+    },
+    {
+     "sentence": "I'm afraid of ___ (make) mistakes.",
+     "answers": [
+      "making"
+     ]
+    },
+    {
+     "sentence": "How about ___ (order) a pizza?",
+     "answers": [
+      "ordering"
+     ]
+    },
+    {
+     "sentence": "Are you any good at ___ (remember) names?",
+     "answers": [
+      "remembering"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The dentist advised me ___ (eat) fewer sweets.",
+     "answers": [
+      "to eat"
+     ]
+    },
+    {
+     "sentence": "The boy admitted ___ (break) the window.",
+     "answers": [
+      "breaking",
+      "having broken"
+     ]
+    },
+    {
+     "sentence": "We can't afford ___ (replace) the car.",
+     "answers": [
+      "to replace"
+     ]
+    },
+    {
+     "sentence": "You should practise ___ (speak) English every day.",
+     "answers": [
+      "speaking"
+     ]
+    },
+    {
+     "sentence": "The train seems ___ (be) late again.",
+     "answers": [
+      "to be"
+     ]
+    },
+    {
+     "sentence": "It's no use ___ (cry) about it now.",
+     "answers": [
+      "crying"
      ]
     }
    ]
@@ -278,19 +619,20 @@
     {
      "sentence": "I regret ___ (not / study) harder at school.",
      "answers": [
-      "not studying"
+      "not studying",
+      "not having studied"
      ]
     },
     {
-     "sentence": "I'm looking forward ___ (meet) you.",
+     "sentence": "My brother is very good at ___ (fix) bikes.",
      "answers": [
-      "to meeting"
+      "fixing"
      ]
     },
     {
-     "sentence": "She refused ___ (apologise).",
+     "sentence": "Instead of ___ (complain), why don't you help?",
      "answers": [
-      "to apologise"
+      "complaining"
      ]
     }
    ],
@@ -304,11 +646,12 @@
     {
      "sentence": "I regret ___ (not / listen) to my parents.",
      "answers": [
-      "not listening"
+      "not listening",
+      "not having listened"
      ]
     },
     {
-     "sentence": "He stopped ___ (drink) soda last year.",
+     "sentence": "He stopped ___ (drink) lemonade with every meal last year.",
      "answers": [
       "drinking"
      ]
@@ -328,7 +671,85 @@
     {
      "sentence": "I regret ___ (not / save) more money.",
      "answers": [
-      "not saving"
+      "not saving",
+      "not having saved"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My parents don't let me ___ (stay) up late on school nights.",
+     "answers": [
+      "stay"
+     ]
+    },
+    {
+     "sentence": "The end of the film made us all ___ (cry).",
+     "answers": [
+      "cry"
+     ]
+    },
+    {
+     "sentence": "We were made ___ (wait) outside for an hour.",
+     "answers": [
+      "to wait"
+     ]
+    },
+    {
+     "sentence": "I'd rather ___ (walk) than take the bus.",
+     "answers": [
+      "walk"
+     ]
+    },
+    {
+     "sentence": "You'd better ___ (not / be) late again.",
+     "answers": [
+      "not be"
+     ]
+    },
+    {
+     "sentence": "Our coach expects us ___ (train) three times a week.",
+     "answers": [
+      "to train"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Please remember ___ (post) this letter on your way.",
+     "answers": [
+      "to post"
+     ]
+    },
+    {
+     "sentence": "I clearly remember ___ (lock) the door, so why is it open?",
+     "answers": [
+      "locking",
+      "having locked"
+     ]
+    },
+    {
+     "sentence": "We regret ___ (inform) you that the concert has been cancelled.",
+     "answers": [
+      "to inform"
+     ]
+    },
+    {
+     "sentence": "The phone wouldn't turn on, so I tried ___ (hold) both buttons at once.",
+     "answers": [
+      "holding"
+     ]
+    },
+    {
+     "sentence": "She tried ___ (lift) the suitcase, but it was far too heavy.",
+     "answers": [
+      "to lift"
+     ]
+    },
+    {
+     "sentence": "After the introduction, the speaker went on ___ (explain) her first graph.",
+     "answers": [
+      "to explain"
      ]
     }
    ]
@@ -344,7 +765,8 @@
     {
      "sentence": "Do you remember ___ (meet) her at the party last year?",
      "answers": [
-      "meeting"
+      "meeting",
+      "having met"
      ]
     },
     {
@@ -371,6 +793,82 @@
       "seeing"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I'll never forget ___ (stand) on that stage, unable ___ (remember) a single line.",
+     "blanks": [
+      [
+       "standing"
+      ],
+      [
+       "to remember"
+      ]
+     ]
+    },
+    {
+     "sentence": "The witness denied ___ (see) anyone, but later agreed ___ (make) a new statement.",
+     "blanks": [
+      [
+       "seeing",
+       "having seen"
+      ],
+      [
+       "to make"
+      ]
+     ]
+    },
+    {
+     "sentence": "She is said to be considering ___ (move) abroad rather than ___ (accept) the new post.",
+     "blanks": [
+      [
+       "moving"
+      ],
+      [
+       "accepting",
+       "accept"
+      ]
+     ]
+    },
+    {
+     "sentence": "We look forward to ___ (hear) from you and hope ___ (welcome) you soon.",
+     "blanks": [
+      [
+       "hearing"
+      ],
+      [
+       "to welcome"
+      ]
+     ]
+    },
+    {
+     "sentence": "It isn't worth ___ (argue) with him; he simply refuses ___ (listen).",
+     "blanks": [
+      [
+       "arguing"
+      ],
+      [
+       "to listen"
+      ]
+     ]
+    },
+    {
+     "sentence": "At fifteen, she objected to ___ (be / treat) like a child.",
+     "answers": [
+      "being treated"
+     ]
+    },
+    {
+     "sentence": "I meant ___ (text) you, but I ended up ___ (watch) videos all evening.",
+     "blanks": [
+      [
+       "to text"
+      ],
+      [
+       "watching"
+      ]
+     ]
+    }
    ]
   ]
  },
@@ -379,58 +877,59 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "I enjoy ___ books.",
+     "question": "My grandad has given up ___ sugar in his tea.",
      "options": [
-      "read",
-      "reading",
-      "to read"
+      "to take",
+      "take",
+      "taken",
+      "taking"
      ],
-     "correctIndex": 1
+     "correctIndex": 3
     },
     {
-     "question": "She wants ___ a doctor.",
+     "question": "We hope ___ our cousins in Ireland next year.",
      "options": [
-      "be",
-      "being",
-      "to be"
+      "visiting",
+      "visit",
+      "to visit"
      ],
      "correctIndex": 2
     },
     {
-     "question": "They suggested ___ to the cinema.",
+     "question": "___ your own vegetables can save money.",
      "options": [
-      "go",
-      "going",
-      "to go"
+      "Grow",
+      "Growing",
+      "Grown"
      ],
      "correctIndex": 1
     },
     {
-     "question": "He promised ___ me later.",
+     "question": "Would you like ___ with us?",
      "options": [
-      "call",
-      "calling",
-      "to call"
+      "coming",
+      "come",
+      "to come"
      ],
      "correctIndex": 2
     },
     {
-     "question": "I can't help ___ at that joke.",
+     "question": "The twins keep ___ each other's clothes.",
      "options": [
-      "laugh",
-      "laughing",
-      "to laugh"
+      "to borrow",
+      "borrow",
+      "borrowing"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "They suggested ___ early.",
+     "question": "She didn't learn ___ until she was twelve.",
      "options": [
-      "leave",
-      "leaving",
-      "to leave"
+      "to swim",
+      "swimming",
+      "swim"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     }
    ]
   },
@@ -438,49 +937,179 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "They suggested ___ a game.",
+     "question": "The doctor suggested ___ more water.",
      "options": [
-      "play",
-      "playing",
-      "to play"
+      "drinking",
+      "to drink",
+      "drink"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He went out without ___ his coat.",
+     "options": [
+      "to take",
+      "taking",
+      "take",
+      "taken"
      ],
      "correctIndex": 1
     },
     {
-     "question": "He promised ___ soon.",
+     "question": "They agreed ___ the money between them.",
      "options": [
-      "visit",
-      "visiting",
-      "to visit"
+      "sharing",
+      "to share",
+      "share"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Would you mind ___ the volume a little?",
+     "options": [
+      "to turn down",
+      "turning down",
+      "turn down"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Our teacher won't let us ___ our phones.",
+     "options": [
+      "to use",
+      "using",
+      "use"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Bedeutung",
+   "items": [
+    {
+     "question": "I'll never forget ___ that concert last summer.",
+     "options": [
+      "to see",
+      "see",
+      "seeing"
      ],
      "correctIndex": 2
     },
     {
-     "question": "I can't help ___ about it.",
+     "question": "Don't forget ___ your grandmother on Sunday.",
      "options": [
-      "worry",
-      "worrying",
-      "to worry"
+      "ringing",
+      "to ring",
+      "ring"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She decided ___ a new job.",
+     "question": "He was hungry, so he stopped ___ a sandwich.",
      "options": [
-      "finding",
-      "to find",
-      "find"
+      "to buy",
+      "buying",
+      "buy"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„She stopped to take photos.“ – What did she do?",
+     "options": [
+      "She stopped walking so that she could take photos.",
+      "She gave up photography.",
+      "She stopped while she was taking photos."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„I remembered to feed the fish.“ – What is true?",
+     "options": [
+      "I can still picture myself feeding them.",
+      "I didn't forget: I fed them.",
+      "I forgot to feed them."
      ],
      "correctIndex": 1
     },
     {
-     "question": "Stop ___! I can't concentrate.",
+     "question": "„Try adding some salt.“ – What does this mean?",
      "options": [
-      "to talk",
-      "talking",
-      "talk"
+      "Add salt as an experiment and see if it helps.",
+      "Make a great effort to add salt.",
+      "Remember that you added salt."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Knifflig",
+   "items": [
+    {
+     "question": "I'm not used to ___ up so early.",
+     "options": [
+      "getting",
+      "get",
+      "got"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We used to ___ next door to a bakery.",
+     "options": [
+      "living",
+      "live",
+      "lived"
      ],
      "correctIndex": 1
+    },
+    {
+     "question": "I'd rather ___ at home tonight.",
+     "options": [
+      "to stay",
+      "stay",
+      "staying"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He was made ___ for the broken vase.",
+     "options": [
+      "to pay",
+      "pay",
+      "paying"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Is this museum worth ___?",
+     "options": [
+      "visiting",
+      "to visit",
+      "visit",
+      "visited"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She denied ___ the last biscuit.",
+     "options": [
+      "having eaten",
+      "to have eaten",
+      "eat",
+      "to eat"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I can't stand ___ in long queues.",
+     "options": [
+      "wait",
+      "waited",
+      "waiting"
+     ],
+     "correctIndex": 2
     }
    ]
   }
@@ -553,30 +1182,367 @@
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
-     "left": "I stopped smoking",
-     "right": "two years ago. (aufgehört)"
+     "left": "He gave up playing the drums",
+     "right": "because the neighbours complained."
     },
     {
-     "left": "I stopped to buy",
-     "right": "some bread on the way. (um zu)"
+     "left": "She stopped to take",
+     "right": "a photo of the rainbow."
     },
     {
-     "left": "Remember to lock",
-     "right": "the door when you leave!"
+     "left": "Don't forget to switch off",
+     "right": "the heater before you go out."
     },
     {
-     "left": "I remember meeting",
-     "right": "her at the party last year."
+     "left": "I remember sitting",
+     "right": "on my grandma's knee as a toddler."
     },
     {
-     "left": "He can't afford",
-     "right": "to buy a new car."
+     "left": "They can't afford",
+     "right": "to heat the whole house."
     },
     {
      "left": "Would you mind",
-     "right": "opening the window?"
+     "right": "not whistling while I'm reading?"
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Verben und ihre Ergänzung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My sister enjoys reading ghost stories.",
+    "We have decided to repaint the kitchen.",
+    "Would you mind looking after our cat?",
+    "He left the room without saying a word.",
+    "I am looking forward to meeting your parents.",
+    "Our neighbours let us use their swimming pool."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Längere Sätze",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Learning to play chess takes a lot of patience.",
+    "The teacher made us write the whole text again.",
+    "She is not used to speaking in front of large groups.",
+    "Do you remember falling into the village pond?",
+    "Instead of taking the bus, we walked along the river."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Mit Gerund oder Infinitiv",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit Gerund: It is fun to build sandcastles.",
+     "answers": [
+      "Building sandcastles is fun."
+     ]
+    },
+    {
+     "task": "Mit enjoy: I like it when I cook for my friends.",
+     "answers": [
+      "I enjoy cooking for my friends."
+     ]
+    },
+    {
+     "task": "Mit let: My parents allow me to have parties.",
+     "answers": [
+      "My parents let me have parties."
+     ]
+    },
+    {
+     "task": "Mit without: She left and didn't lock the door.",
+     "answers": [
+      "She left without locking the door."
+     ]
+    },
+    {
+     "task": "Mit suggest: \"Let's watch a film,\" said Omar.",
+     "answers": [
+      "Omar suggested watching a film.",
+      "Omar suggested that we watch a film.",
+      "Omar suggested that we should watch a film.",
+      "Omar suggested we watch a film.",
+      "Omar suggested we should watch a film."
+     ]
+    },
+    {
+     "task": "Mit remember: Don't forget to water the plants.",
+     "answers": [
+      "Remember to water the plants."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I'm interested in to join the club.",
+     "answers": [
+      "I'm interested in joining the club."
+     ]
+    },
+    {
+     "task": "My mum made me to apologise.",
+     "answers": [
+      "My mum made me apologise."
+     ]
+    },
+    {
+     "task": "He wants that I help him.",
+     "answers": [
+      "He wants me to help him."
+     ]
+    },
+    {
+     "task": "Swim in the sea is wonderful.",
+     "answers": [
+      "Swimming in the sea is wonderful.",
+      "To swim in the sea is wonderful."
+     ]
+    },
+    {
+     "task": "She is used to get up at six.",
+     "answers": [
+      "She is used to getting up at six.",
+      "She used to get up at six."
+     ]
+    },
+    {
+     "task": "Thank you for help me.",
+     "answers": [
+      "Thank you for helping me.",
+      "Thank you for your help."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Sätze aus dem Alltag",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Ich freue mich darauf, dich wiederzusehen.",
+     "answers": [
+      "I am looking forward to seeing you again.",
+      "I look forward to seeing you again.",
+      "I'm really looking forward to seeing you again."
+     ]
+    },
+    {
+     "task": "Er hat aufgehört, Fleisch zu essen.",
+     "answers": [
+      "He has stopped eating meat.",
+      "He stopped eating meat.",
+      "He's stopped eating meat.",
+      "He has given up eating meat.",
+      "He gave up eating meat.",
+      "He has quit eating meat.",
+      "He quit eating meat.",
+      "He has given up meat."
+     ]
+    },
+    {
+     "task": "Meine Eltern lassen mich nicht allein verreisen.",
+     "answers": [
+      "My parents don't let me travel alone.",
+      "My parents don't let me travel on my own.",
+      "My parents won't let me travel alone.",
+      "My parents won't let me travel on my own.",
+      "My parents don't let me go on holiday alone.",
+      "My parents don't let me go on holiday on my own."
+     ]
+    },
+    {
+     "task": "Vergiss nicht, die Tür abzuschließen!",
+     "answers": [
+      "Don't forget to lock the door.",
+      "Remember to lock the door."
+     ]
+    },
+    {
+     "task": "Es lohnt sich, das Museum zu besuchen.",
+     "answers": [
+      "It is worth visiting the museum.",
+      "The museum is worth visiting.",
+      "The museum is worth a visit.",
+      "It's worth visiting the museum."
+     ]
+    },
+    {
+     "task": "Ich möchte nicht, dass du gehst.",
+     "answers": [
+      "I don't want you to go.",
+      "I don't want you to leave.",
+      "I wouldn't like you to go.",
+      "I wouldn't like you to leave."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Was folgt auf das Verb?",
+   "instruction": "Ordne jeden Ausdruck der Form zu, die danach steht.",
+   "categories": [
+    "+ -ing-Form",
+    "+ to-Infinitiv",
+    "+ Infinitiv ohne to"
+   ],
+   "items": [
+    {
+     "text": "enjoy",
+     "cat": 0
+    },
+    {
+     "text": "avoid",
+     "cat": 0
+    },
+    {
+     "text": "suggest",
+     "cat": 0
+    },
+    {
+     "text": "can't help",
+     "cat": 0
+    },
+    {
+     "text": "decide",
+     "cat": 1
+    },
+    {
+     "text": "hope",
+     "cat": 1
+    },
+    {
+     "text": "refuse",
+     "cat": 1
+    },
+    {
+     "text": "afford",
+     "cat": 1
+    },
+    {
+     "text": "let somebody",
+     "cat": 2
+    },
+    {
+     "text": "make somebody",
+     "cat": 2
+    },
+    {
+     "text": "would rather",
+     "cat": 2
+    },
+    {
+     "text": "had better",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Typische Stolperfallen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "My brother is good at to draw animals.",
+     "wrong": [
+      5,
+      6
+     ],
+     "answers": [
+      "drawing"
+     ]
+    },
+    {
+     "sentence": "The film was so sad that it made me to cry.",
+     "wrong": [
+      9,
+      10
+     ],
+     "answers": [
+      "cry"
+     ]
+    },
+    {
+     "sentence": "We can't afford going on holiday this summer.",
+     "wrong": 3,
+     "answers": [
+      "to go"
+     ]
+    },
+    {
+     "sentence": "Have you finished to write your postcards?",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "writing"
+     ]
+    },
+    {
+     "sentence": "She left without to say a word.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "saying"
+     ]
+    },
+    {
+     "sentence": "I would rather to stay at home.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "stay"
+     ]
     }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "-ing nach Verben und am Satzanfang",
+   "to-Infinitiv: Pläne und Wünsche"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Nach Präpositionen",
+   "Gerund oder Infinitiv?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "make, let, would rather & Co.",
+   "Gleiches Verb, andere Bedeutung"
+  ],
+  "profi": [
+   "",
+   "Zwei Lücken und Passiv"
+  ]
+ }
 }

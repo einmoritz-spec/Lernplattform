@@ -1,18 +1,18 @@
 // Werkzeug: Gleichungen & Terme – ein Löser für alles, Schritt für Schritt
 
 import { Polynom } from '../../core/polynom.js';
-import { einlesen, normalisieren, tex, alsPoly, variablenVon, echteVariablen, nennerMitVariable, setzeDezimal, enthaelt, EingabeFehler } from '../../core/symbolik.js';
+import { einlesen, normalisieren, tex, polyTex, alsPoly, variablenVon, echteVariablen, nennerMitVariable, setzeDezimal, enthaelt, wertZahl, EingabeFehler } from '../../core/symbolik.js';
 import { vereinfache } from './vereinfachen.js';
-import { loeseGleichung, GRUNDMENGEN, standardZiel } from './gleichung.js';
+import { loeseGleichung, GRUNDMENGEN, standardZiel, konstantenAusrechnen } from './gleichung.js';
 import { vereinfacheBruchterm } from './bruchterm.js';
-import { vereinfachePotenzterm, brauchtPotenzterm } from './potenzterm.js';
+import { vereinfachePotenzterm, brauchtPotenzterm, wertErgebnis } from './potenzterm.js';
 import { QUAD } from './polygleichung.js';
 import { istTranszendent } from './transzendent.js';
 import { faktorisiere, polynomdivision, horner } from '../terme/index.js';
 import { MERK } from './merk.js';
 import { BEISPIELE } from './beispiele.js';
 import { graphHtml } from './graph.js';
-import { pruefe, naechsterSchritt, umformung, endePruefen, endeEingabe } from './versuch.js';
+import { pruefe, naechsterSchritt, umformung, endePruefen, endeEingabe, teile } from './versuch.js';
 import { neueAufgabe, TYPEN as UEB_TYPEN } from './aufgaben.js';
 import { pqInfo, pqFrage, pqTipp, pqPruefe, pqZeile, pqLoesungWerte, PQ_STUFEN } from './pqversuch.js';
 import { symbolleisteFuer, GLEICHUNG_SYMBOLE } from '../../ui/eingabe.js';
@@ -24,21 +24,22 @@ const TERM_METHODEN = [['vereinfachen', 'Vereinfachen'], ['faktorisieren', 'Fakt
 const TYPEN = { linear: 'Lineare Gleichung', quadratisch: 'Quadratische Gleichung', nullprodukt: 'Produkt gleich null', bruchgleichung: 'Bruchgleichung', formel: 'Formel umstellen', aussage: 'Aussage', wurzelgleichung: 'Wurzelgleichung', potenzgleichung: 'Potenzgleichung', betragsgleichung: 'Betragsgleichung', exponentialgleichung: 'Exponentialgleichung', logarithmusgleichung: 'Logarithmusgleichung', naeherung: 'Näherungslösung', trigonometrisch: 'Trigonometrische Gleichung', ungleichung: 'Ungleichung' };
 
 // ---------- Analyse ----------
-export function analysiere(text) {
-  const baum = einlesen(text);
+export function analysiere(text, grad = false) {
+  const roh = einlesen(text);
+  const baum = roh.t === 'gl' ? konstantenAusrechnen(roh, grad) : roh;
   const vars = echteVariablen(baum);
   const bruch = nennerMitVariable(baum).length > 0;
   if (baum.t === 'gl') {
-    if (baum.rel) return { art: 'gleichung', baum, ungleichung: true, transzendent: true, trig: enthaelt(baum, (k) => k.t === 'fn' && ['sin', 'cos', 'tan'].includes(k.n)), vars, grad: null };
-    if (istTranszendent(baum)) return { art: 'gleichung', baum, transzendent: true, trig: enthaelt(baum, (k) => k.t === 'fn' && ['sin', 'cos', 'tan'].includes(k.n)), vars, grad: null };
-    if (vars.length >= 2 || (variablenVon(baum).has('π') && vars.length)) return { art: 'gleichung', baum, formel: true, vars, nach: standardZiel(baum) };
-    if (bruch) return { art: 'gleichung', baum, bruch: true, vars, grad: null };
+    if (baum.rel) return { art: 'gleichung', baum: roh, ungleichung: true, transzendent: true, trig: enthaelt(baum, (k) => k.t === 'fn' && ['sin', 'cos', 'tan'].includes(k.n)), vars, grad: null };
+    if (istTranszendent(baum)) return { art: 'gleichung', baum: roh, transzendent: true, trig: enthaelt(baum, (k) => k.t === 'fn' && ['sin', 'cos', 'tan'].includes(k.n)), vars, grad: null };
+    if (vars.length >= 2 || (variablenVon(baum).has('π') && vars.length)) return { art: 'gleichung', baum: roh, formel: true, vars, nach: standardZiel(baum) };
+    if (bruch) return { art: 'gleichung', baum: roh, bruch: true, vars, grad: null };
     const pl = alsPoly(baum.l), pr = alsPoly(baum.r);
-    if (!pl || !pr) return { art: 'gleichung', baum, grad: null, vars };
+    if (!pl || !pr) return { art: 'gleichung', baum: roh, grad: null, vars };
     const d = pl.sub(pr), vs = d.variablen();
-    return { art: 'gleichung', baum, grad: vs.length === 1 ? d.grad(vs[0]) : vs.length ? null : 0, vars };
+    return { art: 'gleichung', baum: roh, grad: vs.length === 1 ? d.grad(vs[0]) : vs.length ? null : 0, vars };
   }
-  return { art: 'term', baum, bruch, vars };
+  return { art: 'term', baum: roh, bruch, vars };
 }
 
 // Einzelvariable für die Polynom-Werkzeuge (die mit x rechnen)
@@ -56,19 +57,58 @@ const ausTerme = (r, zurueck) => ({
   art: r.art, text: r.text, tex: zurueck(r.tex),
 });
 
+// Die Grundmenge gilt nur dort, wo sie auch zur Auswahl steht (nicht bei Ungleichungen und Winkeln)
+const grundVon = (z, a) => (a.ungleichung || a.trig || a.formel ? 'R' : z.grund);
+
+// Termwert ohne Variable, z. B. |−5| + 3, ln(e³), sin(π/6)
+function zahlenTerm(a, grad) {
+  if (a.vars.length || !enthaelt(a.baum, (k) => k.t === 'fn' && k.n !== 'sqrt')) return null;
+  const neu = konstantenAusrechnen(a.baum, grad);
+  const p = enthaelt(neu, (k) => k.t === 'fn' || k.t === 'pow' && k.wurzel) ? null : alsPoly(neu);
+  let ende;
+  if (p && p.konstant) ende = tex({ t: 'z', b: p.wert });
+  else {
+    const w = wertZahl(a.baum, { __grad: grad });
+    if (!Number.isFinite(w)) throw new EingabeFehler('Dieser Term hat keinen Wert. Prüfe Wurzeln und Logarithmen.');
+    ende = `\\approx ${String(Number(w.toFixed(4))).replace('.', '{,}')}`;
+  }
+  return {
+    typ: 'Term', merk: 'vereinfachen', analyse: a,
+    schritte: [{ titel: 'Term', tex: tex(a.baum) }, { titel: 'Wert ausrechnen', zeilen: ['Der Term enthält keine Variable. Man kann seinen Wert direkt ausrechnen.'], tex: ende.startsWith('\\approx') ? `${tex(a.baum)} ${ende}` : `${tex(a.baum)} = ${ende}` }],
+    art: 'eindeutig', text: 'Wert', tex: ende,
+  };
+}
+
+// √(x²) ist |x|: Stimmt das Ergebnis für negative Zahlen nur bis auf das Vorzeichen, gehört ein Betrag dazu
+function betragBeachten(a, r) {
+  if (!r.rechner.annahme || a.vars.length !== 1) return r;
+  let ende = r.ergebnis, fn;
+  try { fn = (x) => wertErgebnis(ende, { [a.vars[0]]: x }); fn(-1); } catch { return r; }
+  const paare = [-0.6, -1.7, -3.2].map((x) => [wertZahl(a.baum, { [a.vars[0]]: x }), fn(x)]).filter(([o]) => Number.isFinite(o));
+  const gleich = (p, q) => Math.abs(p - q) < 1e-9 * Math.max(1, Math.abs(p));
+  if (!paare.length || paare.every(([o, e]) => gleich(o, e))) return r;
+  if (paare.every(([o, e]) => gleich(o, Math.abs(e)))) {
+    const t = `\\left|${r.ergebnisTex}\\right|`;
+    return { ...r, ergebnisTex: t, geaendert: true, schritte: [...r.schritte, { titel: 'Betrag beachten', zeilen: ['Eine Wurzel ist nie negativ. Deshalb gilt \\(\\sqrt{a^2} = |a|\\).'], tex: t }] };
+  }
+  return { ...r, ergebnisTex: `${r.ergebnisTex}\\quad (${a.vars[0]} \\ge 0)` };
+}
+
 export function loese(z) {
   setzeDezimal(/\d[.,]\d/.test(z.eingabe));
-  const a = analysiere(z.eingabe);
+  const a = analysiere(z.eingabe, z.winkel === 'grad');
   if (a.art === 'gleichung') {
-    const r = loeseGleichung(a.baum, { grund: z.grund, methode: z.methodeG, nach: z.nach, winkel: z.winkel, bereich: z.bereich });
+    const r = loeseGleichung(a.baum, { grund: grundVon(z, a), methode: z.methodeG, nach: z.nach, winkel: z.winkel, bereich: z.bereich });
     const typ = r.parameter ? 'Gleichung mit Parameter' : r.typ === 'hoeher' ? `Gleichung ${a.grad}. Grades` : TYPEN[r.typ] || 'Gleichung';
     if (r.parameter) r.merk = 'parameter';
     return { ...r, typ, merk: r.merk, analyse: a };
   }
+  const wertT = zahlenTerm(a, z.winkel === 'grad');
+  if (wertT) return wertT;
   const pot = brauchtPotenzterm(a.baum);
   const m = a.bruch || pot ? 'vereinfachen' : z.methodeT;
   if (pot) {
-    const r = vereinfachePotenzterm(a.baum);
+    const r = betragBeachten(a, vereinfachePotenzterm(a.baum));
     const wurzel = r.rechner.stil.wurzel;
     return {
       typ: wurzel ? 'Wurzelterm' : 'Potenzterm', merk: wurzel ? 'wurzelterm' : 'potenzterm', analyse: a, schritte: r.schritte,
@@ -198,7 +238,7 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
     try {
       if (!z.eingabe.trim()) throw new EingabeFehler('');
       setzeDezimal(/\d[.,]\d/.test(z.eingabe));
-      a = analysiere(z.eingabe);
+      a = analysiere(z.eingabe, z.winkel === 'grad');
       vorschau.innerHTML = formel(tex(a.baum), { block: true });
     } catch (e) {
       vorschau.innerHTML = e.message ? `<span class="lo-fehler">${e.message}</span>` : '';
@@ -220,7 +260,7 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
         o += `<div class="lo-grund"><span>Winkel</span>${segment('loW', [['bogen', 'Bogenmaß'], ['grad', 'Gradmaß']], z.winkel)}</div>`;
         if (!a.ungleichung) o += `<div class="lo-grund"><span>Lösungen</span>${segment('loB', [['intervall', z.winkel === 'grad' ? '0° bis 360°' : formel('[0;\\,2\\pi[')], ['alle', 'alle (mit k)']], z.bereich)}</div>`;
       }
-      if (!a.transzendent && (a.vars?.length || a.grad === null)) o += `<div class="lo-grund"><span>Grundmenge</span>${segment('loG', Object.keys(GRUNDMENGEN).map((k) => [k, formel(GRUNDMENGEN[k])]), z.grund, MENGEN_TIP)}</div>`;
+      if (!a.trig && !a.ungleichung && (a.vars?.length || a.grad === null)) o += `<div class="lo-grund"><span>Grundmenge</span>${segment('loG', Object.keys(GRUNDMENGEN).map((k) => [k, formel(GRUNDMENGEN[k])]), z.grund, MENGEN_TIP)}</div>`;
     }
     opt.innerHTML = o;
     const zw = a.art === 'term' && !a.bruch && (z.methodeT === 'division' || z.methodeT === 'horner');
@@ -232,6 +272,8 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
     }
     q('#loModus').querySelectorAll('button').forEach((b) => b.classList.toggle('aktiv', b.dataset.m === z.modus));
     q('#loTiefe').hidden = z.modus === 'versuch';
+    // Der Rechenweg wird beim eigenen Versuch nicht vorgegeben
+    const methoden = q('#loMG'); if (methoden) methoden.hidden = z.modus === 'versuch';
     if (z.modus === 'versuch') { versuchZeichnen(a); sichern(); return; }
     try {
       const r = loese(z);
@@ -253,7 +295,9 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
   const vopt = () => {
     let nach;
     try { const a = analysiere(z.eingabe); if (a.formel) nach = a.vars.includes(z.nach) ? z.nach : a.nach; } catch { /* egal */ }
-    return { grund: z.grund, winkel: z.winkel, bereich: 'intervall', nach, subst: z.versuch?.subst };
+    let ohne = false;
+    try { const a = analysiere(z.eingabe); ohne = a.ungleichung || a.trig || a.formel; } catch { /* egal */ }
+    return { grund: ohne ? 'R' : z.grund, winkel: z.winkel, bereich: 'intervall', nach, subst: z.versuch?.subst };
   };
   const versuchZeichnen = (a, fokus = false) => {
     if (!z.versuch || z.versuch.aufgabe !== z.eingabe) z.versuch = { aufgabe: z.eingabe, schritte: [], fertig: false, hilfe: 0 };
@@ -262,10 +306,15 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
     if (pq && !vs.art) vs.art = 'pq';
     const artSchalter = pq ? `<div class="segment lo-v-art" id="loVArt"><button data-vart="pq" class="${vs.art === 'pq' ? 'aktiv' : ''}">Geführt (pq-Formel)</button><button data-vart="frei" class="${vs.art === 'frei' ? 'aktiv' : ''}">Frei umformen</button></div>` : '';
     if (pq && vs.art === 'pq') { pqZeichnen(pq, artSchalter, fokus); return; }
+    const poly = a.art === 'term' && !a.bruch && !brauchtPotenzterm(a.baum) ? alsPoly(a.baum) : null;
+    if (poly && !vs.schritte.length && tex(a.baum).replace(/\s/g, '') === polyTex(poly).replace(/\s/g, '')) {
+      weg.innerHTML = '<p class="rw-leer">Dieser Term ist schon vereinfacht. Zum Üben gib eine Gleichung oder einen Term mit Klammern ein, oder wähle oben „Neue Aufgabe“.</p>';
+      return;
+    }
     const alle = [z.eingabe, ...vs.schritte];
     const opHtml = (o) => (o ? formel(`\\mid\\ ${o.op}`) : '');
     const zeilen = alle.map((t, i) => {
-      let f = t; try { f = formel(t.split(/;|\boder\b/).map((s) => tex(einlesen(s))).join('\\quad\\text{oder}\\quad ')); } catch { /* roh */ }
+      let f = t; try { f = formel(teile(t).map((s) => tex(einlesen(s))).join('\\quad\\text{oder}\\quad ')); } catch { /* roh */ }
       const letzte = i === alle.length - 1;
       const o = letzte ? null : umformung(t, alle[i + 1]);
       return `<li class="${i ? 'ok' : 'start'}"><span class="lo-v-nr">${i ? '✓' : ''}</span><span class="lo-v-f">${f}</span><span class="lo-v-op${letzte ? ' entwurf' : ''}"${letzte ? ' id="loVOp"' : ''}>${opHtml(o)}</span></li>`;
@@ -289,7 +338,7 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
         vs.entwurf = vin.value;
         const opEl = q('#loVOp');
         if (opEl) { let o = null; try { if (vin.value.trim()) o = umformung(alle.at(-1), vin.value); } catch { o = null; } opEl.innerHTML = opHtml(o); }
-        let h = ''; try { if (vin.value.trim()) h = formel(vin.value.split(/;|\boder\b/).filter((s) => s.trim()).map((s) => tex(einlesen(s))).join('\\quad\\text{oder}\\quad ')); } catch { h = ''; } q('#loVVor').innerHTML = h; };
+        let h = ''; try { if (vin.value.trim()) h = formel(teile(vin.value).map((s) => tex(einlesen(s))).join('\\quad\\text{oder}\\quad ')); } catch { h = ''; } q('#loVVor').innerHTML = h; };
       symbolleisteFuer(vin, GLEICHUNG_SYMBOLE);
       vin.addEventListener('input', () => { vor(); sichern(); });
       vin.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); versuchAktion('pruefen'); } });
@@ -338,7 +387,7 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
       const v = q('#loPqVor');
       if (!v) return;
       let h = '';
-      if (sel && el.value.trim()) { try { h = formel(el.value.split(/;|\boder\b/).filter((x) => x.trim()).map((x) => tex(einlesen(x))).join('\\quad\\text{oder}\\quad ')); } catch { h = ''; } }
+      if (sel && el.value.trim()) { try { h = formel(teile(el.value).map((x) => tex(einlesen(x))).join('\\quad\\text{oder}\\quad ')); } catch { h = ''; } }
       v.innerHTML = h;
     };
     felderEl.forEach((el) => {

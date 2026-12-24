@@ -85,7 +85,7 @@
   {
    "en": "to found",
    "de": "gründen",
-   "example": "The city was [founded] by the Romans."
+   "example": "London was [founded] by the Romans."
   },
   {
    "en": "invention",
@@ -100,7 +100,7 @@
   {
    "en": "colony",
    "de": "Kolonie",
-   "example": "America was once a British [colony]."
+   "example": "Hong Kong was a British [colony] until 1997."
   },
   {
    "en": "independence",
@@ -126,6 +126,66 @@
    "en": "remains",
    "de": "Überreste",
    "example": "They found the [remains] of a Roman villa."
+  },
+  {
+   "en": "emperor",
+   "de": "Kaiser",
+   "example": "Augustus was the first Roman [emperor]."
+  },
+  {
+   "en": "army",
+   "de": "Armee, Heer",
+   "example": "The king led his [army] into battle."
+  },
+  {
+   "en": "enemy",
+   "de": "Feind(in)",
+   "example": "The soldiers waited for the [enemy] to attack."
+  },
+  {
+   "en": "to defend",
+   "de": "verteidigen",
+   "example": "The knights had to [defend] the castle against the attackers."
+  },
+  {
+   "en": "to defeat",
+   "de": "besiegen",
+   "example": "Nelson's ships [defeated] the French and Spanish at Trafalgar."
+  },
+  {
+   "en": "sword",
+   "de": "Schwert",
+   "example": "The knight fought with a [sword] and a shield."
+  },
+  {
+   "en": "revolution",
+   "de": "Revolution",
+   "example": "The French [Revolution] began in 1789."
+  },
+  {
+   "en": "peasant",
+   "de": "(armer) Bauer, Bäuerin (früher)",
+   "example": "In the Middle Ages, most [peasants] worked on the land of a rich lord."
+  },
+  {
+   "en": "monk",
+   "de": "Mönch",
+   "example": "The [monks] in the monastery got up before dawn to pray together."
+  },
+  {
+   "en": "archaeologist",
+   "de": "Archäologe, Archäologin",
+   "example": "The [archaeologist] dug up an old Roman coin."
+  },
+  {
+   "en": "tomb",
+   "de": "Grab, Grabmal",
+   "example": "The explorers found the [tomb] of an Egyptian king."
+  },
+  {
+   "en": "BC",
+   "de": "v. Chr.",
+   "example": "Julius Caesar was killed in 44 [BC]."
   }
  ]
 }

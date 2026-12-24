@@ -63,9 +63,9 @@
    "example": "The [price] is on the label."
   },
   {
-   "en": "cheap",
-   "de": "billig, günstig",
-   "example": "This T-shirt was really [cheap] – only five euros."
+   "en": "tie",
+   "de": "Krawatte",
+   "example": "Some British pupils have to wear a [tie] with their uniform."
   },
   {
    "en": "expensive",
@@ -170,12 +170,12 @@
   {
    "en": "to put on",
    "de": "anziehen",
-   "example": "[Put on] your jacket."
+   "example": "[Put on] your shoes – we're leaving."
   },
   {
    "en": "to take off",
    "de": "ausziehen",
-   "example": "[Take off] your shoes, please."
+   "example": "It's warm in here. [Take off] your coat."
   },
   {
    "en": "fashion",

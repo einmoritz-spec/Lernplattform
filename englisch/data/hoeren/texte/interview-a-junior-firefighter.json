@@ -5,59 +5,79 @@
  "text": "Reporter: Today I'm talking to Jonas, who is fifteen and a member of the youth fire brigade in his village. Jonas, how did you become interested in firefighting?\n\nJonas: My dad has been a volunteer firefighter for twenty years, so I grew up with it. When I was twelve, I joined the youth group. I've been going there every Wednesday evening since then.\n\nReporter: What do you actually do there? You don't fight real fires, do you?\n\nJonas: No, that's only allowed from eighteen. But we learn almost everything else: how to use the hoses and pumps, how to tie special knots, and of course first aid. We also practise with the adults sometimes, for example when they simulate an accident.\n\nReporter: Isn't that dangerous?\n\nJonas: Not really. Safety is the most important thing. We always wear helmets and protective clothing, and the trainers watch us very carefully.\n\nReporter: What do you like most about it?\n\nJonas: The team spirit. Everyone helps each other, no matter how old you are. And it's a good feeling to know that you can do something useful in an emergency. Last year I helped a woman who had fallen off her bike – I knew exactly what to do because of my first-aid training.\n\nReporter: Many fire brigades say they can't find enough volunteers. Why do you think that is?\n\nJonas: I think a lot of people don't know about it, or they think it takes too much time. But it's only a few hours a week, and you learn so much. I'd tell everyone: just come and try it!",
  "questions": [
   {
-   "question": "Why did Jonas become interested in firefighting?",
+   "question": "Who got Jonas interested in firefighting?",
    "options": [
-    "He saw a big fire",
-    "His dad is a volunteer firefighter",
-    "His teacher told him about it at school",
-    "He watched a TV series"
+    "A friend at school",
+    "His father",
+    "A teacher",
+    "A neighbour"
    ],
    "correctIndex": 1
   },
   {
-   "question": "When does the youth group meet?",
+   "question": "How long has Jonas been in the youth group, roughly?",
    "options": [
-    "Every Monday after school",
-    "Every Wednesday evening",
-    "At weekends in the fire station",
-    "Once a month on a Saturday"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "What are young members NOT allowed to do?",
-   "options": [
-    "Learn first aid in a course",
-    "Use hoses",
-    "Fight real fires",
-    "Tie knots"
+    "One year",
+    "Two years",
+    "Three years",
+    "Twenty years"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What does Jonas like most?",
+   "question": "What do the young members have to wait for until they are adults?",
    "options": [
-    "The uniform",
-    "The team spirit",
-    "The fire engines",
-    "The trips"
+    "Learning first aid",
+    "Using pumps and hoses",
+    "Putting out real fires",
+    "Practising with grown-ups"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How does Jonas react to the question about danger?",
+   "options": [
+    "He admits he is often scared",
+    "He says they are well protected",
+    "He says it is the best part",
+    "He doesn't want to talk about it"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why, according to Jonas, are there not enough volunteers?",
+   "question": "What does Jonas value most about the group?",
    "options": [
-    "It is too dangerous for young people",
-    "People don't know about it or lack time",
-    "It costs too much money to join",
-    "You have to be very fit and strong"
+    "The uniform he can wear",
+    "The way people support one another",
+    "The chance to drive fire engines",
+    "The trips they go on"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How was Jonas useful last year?",
+   "options": [
+    "He put out a fire in his village",
+    "He knew how to help someone who was hurt",
+    "He showed a new member some knots",
+    "He called the fire brigade to an accident"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Jonas's aim at the end of the interview?",
+   "options": [
+    "To complain about adults",
+    "To encourage others to join",
+    "To ask for more money",
+    "To explain why he will stop"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Jonas joined the youth group at the age of twelve.",
+   "question": "Jonas was twelve when he joined the youth group.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +86,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Young members can fight fires from sixteen.",
+   "question": "Young members are allowed to fight fires from the age of sixteen.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +95,7 @@
    "correctIndex": 1
   },
   {
-   "question": "They always wear helmets.",
+   "question": "The group sometimes trains together with adult firefighters.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +113,7 @@
    "correctIndex": 2
   },
   {
-   "question": "Jonas helped a woman who had fallen off her bike.",
+   "question": "Jonas used his first-aid skills after a cycling accident.",
    "options": [
     "richtig",
     "falsch",
@@ -102,7 +122,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Volunteering takes about twenty hours a week.",
+   "question": "According to Jonas, being a member takes about twenty hours a week.",
    "options": [
     "richtig",
     "falsch",
@@ -119,6 +139,44 @@
   {
    "question": "Would you join a youth fire brigade or a similar group? Why (not)?",
    "sample": "I would join because I like working in a team and learning practical skills. Also, it feels good to be able to help other people in an emergency."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "youth fire brigade",
+   "de": "Jugendfeuerwehr"
+  },
+  {
+   "en": "volunteer",
+   "de": "freiwillig"
+  },
+  {
+   "en": "hose",
+   "de": "Schlauch"
+  },
+  {
+   "en": "knot",
+   "de": "Knoten"
+  },
+  {
+   "en": "first aid",
+   "de": "Erste Hilfe"
+  },
+  {
+   "en": "protective clothing",
+   "de": "Schutzkleidung"
+  },
+  {
+   "en": "emergency",
+   "de": "Notfall"
+  },
+  {
+   "en": "team spirit",
+   "de": "Teamgeist"
+  },
+  {
+   "en": "to simulate",
+   "de": "simulieren, nachstellen"
   }
  ]
 }

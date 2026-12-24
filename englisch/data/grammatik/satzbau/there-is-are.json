@@ -7,7 +7,7 @@
   "leicht": [
    {
     "title": "My Bedroom",
-    "text": "___ a big bed in my room. ___ two windows, and ___ a desk under one of them. ___ lots of books on the shelf, but ___ a TV.",
+    "text": "___ a big bed in my room. ___ two windows, and ___ a desk under one of them. ___ lots of books on the shelf, but ___ (verneint) a TV.",
     "blanks": [
      [
       "There is",
@@ -28,12 +28,63 @@
       "there is not"
      ]
     ]
+   },
+   {
+    "title": "On the Farm",
+    "text": "___ twenty cows on my uncle's farm. ___ also a very old horse. ___ any pigs? No, ___. But ___ lots of hens, and ___ one very noisy cockerel!",
+    "blanks": [
+     [
+      "There are",
+      "There're"
+     ],
+     [
+      "There is",
+      "There's"
+     ],
+     [
+      "Are there"
+     ],
+     [
+      "there aren't",
+      "there are not"
+     ],
+     [
+      "there are"
+     ],
+     [
+      "there is",
+      "there's"
+     ]
+    ]
+   },
+   {
+    "title": "In My School Bag",
+    "text": "Let's see. ___ two exercise books, and ___ a ruler in the front pocket. ___ an apple? Yes, but it's very old. ___ any pens? No, ___ (verneint) a single one. That's why I always borrow yours!",
+    "blanks": [
+     [
+      "There are"
+     ],
+     [
+      "there is",
+      "there's"
+     ],
+     [
+      "Is there"
+     ],
+     [
+      "Are there"
+     ],
+     [
+      "there isn't",
+      "there is not"
+     ]
+    ]
    }
   ],
   "mittel": [
    {
     "title": "Our Town",
-    "text": "___ a small cinema in our town, but ___ a swimming pool. ___ any good cafés? Yes, ___ three. Last year ___ a big market in the square, and next summer ___ a music festival.",
+    "text": "___ a small cinema in our town, but ___ (verneint) a swimming pool. ___ any good cafés? Yes, ___ three. Last year ___ a big market in the square, and next summer ___ a music festival.",
     "blanks": [
      [
       "There is",
@@ -59,6 +110,59 @@
       "there's going to be"
      ]
     ]
+   },
+   {
+    "title": "A Day at the Museum",
+    "text": "Yesterday we visited a museum. ___ so many things to see! In the first room ___ a huge dinosaur skeleton. ___ any mummies upstairs? Yes, ___ two. Unfortunately, ___ (verneint) a café, so we had our lunch outside.",
+    "blanks": [
+     [
+      "There were"
+     ],
+     [
+      "there was"
+     ],
+     [
+      "Were there"
+     ],
+     [
+      "there were"
+     ],
+     [
+      "there wasn't",
+      "there was not"
+     ]
+    ]
+   },
+   {
+    "title": "Our New Flat",
+    "text": "We're moving next week. In the new flat ___ four rooms, and ___ a small balcony too. ___ (verneint) a garden, but ___ a park just across the road. ___ enough space for my drum kit? I really hope so!",
+    "blanks": [
+     [
+      "there are",
+      "there will be",
+      "there'll be"
+     ],
+     [
+      "there is",
+      "there's",
+      "there will be",
+      "there'll be"
+     ],
+     [
+      "There isn't",
+      "There is not",
+      "There won't be",
+      "There will not be"
+     ],
+     [
+      "there is",
+      "there's"
+     ],
+     [
+      "Is there",
+      "Will there be"
+     ]
+    ]
    }
   ],
   "schwer": [
@@ -78,16 +182,110 @@
       "There's been"
      ],
      [
-      "Is there"
+      "Is there",
+      "Has there been"
      ],
      [
       "there won't be",
       "there will not be",
       "there aren't",
+      "there are not",
+      "there aren't going to be",
+      "there are not going to be"
+     ],
+     [
+      "There must be",
+      "There must have been"
+     ]
+    ]
+   },
+   {
+    "title": "Life at a Polar Station",
+    "text": "___ no trees in Antarctica, and many people are surprised that ___ (verneint) any polar bears either. However, ___ millions of penguins. ___ any towns? No, but ___ a number of research stations. For several weeks in winter ___ no sunlight at all at some of them.",
+    "blanks": [
+     [
+      "There are"
+     ],
+     [
+      "there aren't",
       "there are not"
      ],
      [
-      "There must be"
+      "there are"
+     ],
+     [
+      "Are there"
+     ],
+     [
+      "there are",
+      "there is",
+      "there's"
+     ],
+     [
+      "there is",
+      "there's"
+     ]
+    ]
+   },
+   {
+    "title": "A Changing Neighbourhood",
+    "text": "Since we moved here, ___ a lot of changes. Ten years ago ___ only fields behind our house. Now ___ a big supermarket, and next year ___ a new school too. Some people say ___ too much traffic already. In my opinion ___ (sollte) a cycle path.",
+    "blanks": [
+     [
+      "there have been",
+      "there've been",
+      "there has been",
+      "there's been"
+     ],
+     [
+      "there were"
+     ],
+     [
+      "there is",
+      "there's"
+     ],
+     [
+      "there will be",
+      "there'll be",
+      "there is going to be",
+      "there's going to be"
+     ],
+     [
+      "there is",
+      "there's"
+     ],
+     [
+      "there should be",
+      "there ought to be"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The Empty Lighthouse",
+    "text": "When our boat arrived, ___ no one to meet us. Inside the lighthouse ___ (verneint) any sign of a struggle. On the table ___ two cups of cold tea, so ___ (muss gewesen sein) at least two people in the room. ___ any footprints on the beach? Only a few. My uncle says ___ (muss) a simple explanation, but I'm not so sure.",
+    "blanks": [
+     [
+      "there was"
+     ],
+     [
+      "there wasn't",
+      "there was not"
+     ],
+     [
+      "there were",
+      "there stood",
+      "stood"
+     ],
+     [
+      "there must have been"
+     ],
+     [
+      "Were there"
+     ],
+     [
+      "there must be"
      ]
     ]
    }
@@ -187,6 +385,100 @@
       "there are"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ a lift in our building, so we take the stairs.",
+     "answers": [
+      "there isn't",
+      "there is not",
+      "there wasn't"
+     ]
+    },
+    {
+     "sentence": "___ any bananas in the fruit bowl.",
+     "answers": [
+      "there aren't",
+      "there are not",
+      "there weren't"
+     ]
+    },
+    {
+     "sentence": "___ any homework today. Hooray!",
+     "answers": [
+      "there isn't",
+      "there is not",
+      "there wasn't"
+     ]
+    },
+    {
+     "sentence": "___ any clouds in the sky.",
+     "answers": [
+      "there aren't",
+      "there are not",
+      "there weren't"
+     ]
+    },
+    {
+     "sentence": "___ any juice in my glass.",
+     "answers": [
+      "there isn't",
+      "there is not",
+      "there wasn't"
+     ]
+    },
+    {
+     "sentence": "___ any girls in our chess club.",
+     "answers": [
+      "there aren't",
+      "there are not",
+      "there weren't"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ a toilet on this floor?",
+     "answers": [
+      "is there",
+      "was there"
+     ]
+    },
+    {
+     "sentence": "___ any crayons in your pencil case?",
+     "answers": [
+      "are there",
+      "were there"
+     ]
+    },
+    {
+     "sentence": "___ a postbox near here?",
+     "answers": [
+      "is there",
+      "was there"
+     ]
+    },
+    {
+     "sentence": "___ many children in your street?",
+     "answers": [
+      "are there",
+      "were there"
+     ]
+    },
+    {
+     "sentence": "___ any butter on the table?",
+     "answers": [
+      "is there",
+      "was there"
+     ]
+    },
+    {
+     "sentence": "___ any spiders in the cellar?",
+     "answers": [
+      "are there",
+      "were there"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -210,25 +502,33 @@
     {
      "sentence": "___ a good restaurant around here? (Frage)",
      "answers": [
-      "is there"
+      "is there",
+      "was there"
      ]
     },
     {
      "sentence": "___ a lot of traffic this morning.",
      "answers": [
-      "there was"
+      "there was",
+      "there is",
+      "there's",
+      "there has been",
+      "there's been"
      ]
     },
     {
      "sentence": "___ enough chairs for everyone? (Frage)",
      "answers": [
-      "are there"
+      "are there",
+      "were there",
+      "will there be"
      ]
     },
     {
      "sentence": "___ any tickets left? (Frage)",
      "answers": [
-      "are there"
+      "are there",
+      "were there"
      ]
     }
    ],
@@ -251,13 +551,16 @@
     {
      "sentence": "___ enough time to finish? (Frage)",
      "answers": [
-      "is there"
+      "is there",
+      "was there",
+      "will there be"
      ]
     },
     {
-     "sentence": "___ any seats free? (Frage)",
+     "sentence": "___ any pictures on your bedroom walls? (Frage)",
      "answers": [
-      "are there"
+      "are there",
+      "were there"
      ]
     },
     {
@@ -269,7 +572,102 @@
     {
      "sentence": "___ a problem with the printer? (Frage)",
      "answers": [
-      "is there"
+      "is there",
+      "was there"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ a castle on this hill 500 years ago.",
+     "answers": [
+      "there was"
+     ]
+    },
+    {
+     "sentence": "___ no mobile phones when Grandma was young.",
+     "answers": [
+      "there were"
+     ]
+    },
+    {
+     "sentence": "___ a spelling test last Monday.",
+     "answers": [
+      "there was"
+     ]
+    },
+    {
+     "sentence": "___ lots of ducks on the lake yesterday.",
+     "answers": [
+      "there were"
+     ]
+    },
+    {
+     "sentence": "___ any mistakes in your last test? (Frage)",
+     "answers": [
+      "were there"
+     ]
+    },
+    {
+     "sentence": "___ anyone at home when you rang? (Frage)",
+     "answers": [
+      "was there"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "How many days ___ in February this year?",
+     "answers": [
+      "are there"
+     ]
+    },
+    {
+     "sentence": "___ a swimming lesson today? — No, ___.",
+     "blanks": [
+      [
+       "is there"
+      ],
+      [
+       "there isn't",
+       "there is not"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ any questions? — Yes, ___ one.",
+     "blanks": [
+      [
+       "are there"
+      ],
+      [
+       "there is"
+      ]
+     ]
+    },
+    {
+     "sentence": "How many sandwiches ___ in the box?",
+     "answers": [
+      "are there",
+      "were there"
+     ]
+    },
+    {
+     "sentence": "___ any wolves in Germany? — Yes, ___.",
+     "blanks": [
+      [
+       "are there"
+      ],
+      [
+       "there are"
+      ]
+     ]
+    },
+    {
+     "sentence": "How much money ___ in your piggy bank?",
+     "answers": [
+      "is there",
+      "was there"
      ]
     }
    ]
@@ -277,15 +675,17 @@
   "schwer": [
    [
     {
-     "sentence": "___ two windows in my bedroom.",
+     "sentence": "___ something I'd like to tell you.",
      "answers": [
-      "there are"
+      "there is",
+      "there's"
      ]
     },
     {
-     "sentence": "___ any tickets left for the concert?",
+     "sentence": "___ anything interesting on TV tonight?",
      "answers": [
-      "are there"
+      "is there",
+      "will there be"
      ]
     },
     {
@@ -310,15 +710,20 @@
      ]
     },
     {
-     "sentence": "___ three bedrooms in this flat.",
+     "sentence": "___ hardly any snow this winter.",
      "answers": [
-      "there are"
+      "there is",
+      "there's",
+      "there was",
+      "there has been",
+      "there's been"
      ]
     },
     {
-     "sentence": "___ any parking spaces left?",
+     "sentence": "___ only a few biscuits left in the tin.",
      "answers": [
-      "are there"
+      "there are",
+      "there were"
      ]
     }
    ],
@@ -333,8 +738,8 @@
     {
      "sentence": "___ going to be fireworks tonight.",
      "answers": [
-      "there is",
-      "there's"
+      "there are",
+      "there're"
      ]
     },
     {
@@ -345,9 +750,10 @@
      ]
     },
     {
-     "sentence": "___ two bathrooms in this house.",
+     "sentence": "___ more than thirty people in the queue.",
      "answers": [
-      "there are"
+      "there are",
+      "there were"
      ]
     },
     {
@@ -371,6 +777,112 @@
       "there's"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ two power cuts since Sunday.",
+     "answers": [
+      "there have been",
+      "there've been"
+     ]
+    },
+    {
+     "sentence": "___ a lot of snow since this morning.",
+     "answers": [
+      "there has been",
+      "there's been"
+     ]
+    },
+    {
+     "sentence": "___ a school trip next month, so save your money.",
+     "answers": [
+      "there will be",
+      "there'll be",
+      "there is going to be",
+      "there's going to be",
+      "there is",
+      "there's"
+     ]
+    },
+    {
+     "sentence": "I hope ___ enough cake for everyone later.",
+     "answers": [
+      "there will be",
+      "there'll be",
+      "there is",
+      "there's",
+      "there is going to be",
+      "there's going to be"
+     ]
+    },
+    {
+     "sentence": "___ ever ___ a flood in your village?",
+     "blanks": [
+      [
+       "has there"
+      ],
+      [
+       "been"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ three fire drills so far this term.",
+     "answers": [
+      "there have been",
+      "there've been"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (vielleicht) a mouse in the shed. I can hear something.",
+     "answers": [
+      "there might be",
+      "there may be",
+      "there could be"
+     ]
+    },
+    {
+     "sentence": "___ (es sollte) more bins in the park.",
+     "answers": [
+      "there should be",
+      "there ought to be"
+     ]
+    },
+    {
+     "sentence": "___ (es kann nicht) two winners.",
+     "answers": [
+      "there can't be",
+      "there cannot be"
+     ]
+    },
+    {
+     "sentence": "Ninety pounds for one pizza? ___ (es muss) a mistake!",
+     "answers": [
+      "there must be",
+      "there has to be",
+      "there's got to be"
+     ]
+    },
+    {
+     "sentence": "___ (es darf nicht) any talking during the test.",
+     "answers": [
+      "there mustn't be",
+      "there must not be",
+      "there can't be",
+      "there may not be"
+     ]
+    },
+    {
+     "sentence": "___ (es wird wahrscheinlich geben) a storm later.",
+     "answers": [
+      "there will probably be",
+      "there'll probably be",
+      "there is probably going to be",
+      "there's probably going to be"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -384,13 +896,17 @@
     {
      "sentence": "___ enough chairs for everyone at the party tomorrow?",
      "answers": [
-      "will there be"
+      "will there be",
+      "are there going to be",
+      "are there"
      ]
     },
     {
      "sentence": "___ any messages for me while I was out?",
      "answers": [
-      "were there"
+      "were there",
+      "have there been",
+      "are there"
      ]
     },
     {
@@ -404,7 +920,8 @@
      "sentence": "I'm sure ___ a lot of people at the concert tonight.",
      "answers": [
       "there will be",
-      "there'll be"
+      "there'll be",
+      "there are going to be"
      ]
     },
     {
@@ -415,6 +932,77 @@
       "there wasn't"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ (früher gab es) a cinema here, but now ___ only a car park.",
+     "blanks": [
+      [
+       "there used to be"
+      ],
+      [
+       "there is",
+       "there's"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (es muss gegeben haben) a party next door last night: ___ paper cups all over the grass this morning.",
+     "blanks": [
+      [
+       "there must have been"
+      ],
+      [
+       "there are",
+       "there were"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (scheinen) to be a problem with the heating.",
+     "answers": [
+      "there seems",
+      "there seemed",
+      "there appears"
+     ]
+    },
+    {
+     "sentence": "___ no point in waiting: ___ any more buses tonight.",
+     "blanks": [
+      [
+       "there is",
+       "there's"
+      ],
+      [
+       "there aren't",
+       "there are not",
+       "there won't be",
+       "there will not be"
+      ]
+     ]
+    },
+    {
+     "sentence": "If it weren't for the volunteers, ___ no summer festival.",
+     "answers": [
+      "there would be",
+      "there'd be"
+     ]
+    },
+    {
+     "sentence": "How long ___ a bakery on this corner?",
+     "answers": [
+      "has there been"
+     ]
+    },
+    {
+     "sentence": "___ (angeblich) to be a secret passage under the castle.",
+     "answers": [
+      "there is supposed",
+      "there's supposed",
+      "there is said",
+      "there's said"
+     ]
+    }
    ]
   ]
  },
@@ -423,50 +1011,61 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "___ a cat in the garden.",
+     "question": "___ a hole in my sock.",
      "options": [
       "There is",
-      "There are"
+      "There are",
+      "It is",
+      "They are"
      ],
      "correctIndex": 0
     },
     {
-     "question": "___ many books on the shelf.",
+     "question": "___ so many stars tonight!",
      "options": [
       "There is",
-      "There are"
+      "There are",
+      "They are",
+      "It is"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ any milk in the fridge?",
+     "question": "___ any ketchup in the cupboard?",
      "options": [
+      "Are there",
+      "Is it",
       "Is there",
-      "Are there"
+      "Are they"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
-     "question": "___ two windows in my room.",
+     "question": "___ two hamsters in this cage.",
      "options": [
       "There is",
+      "They are",
+      "It has",
       "There are"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "___ nothing in the box.",
+     "options": [
+      "There are",
+      "There is",
+      "It has"
      ],
      "correctIndex": 1
-    },
-    {
-     "question": "___ nothing we can do.",
-     "options": [
-      "There is",
-      "There are"
-     ],
-     "correctIndex": 0
     },
     {
      "question": "___ some apples in the bowl.",
      "options": [
       "There is",
-      "There are"
+      "There are",
+      "They are",
+      "It is"
      ],
      "correctIndex": 1
     }
@@ -476,42 +1075,186 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "___ any juice left?",
+     "question": "___ any crisps left?",
      "options": [
       "Is there",
-      "Are there"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "___ five rooms in the house.",
-     "options": [
-      "There is",
-      "There are"
+      "Are there",
+      "Are they",
+      "Is it"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ nothing to worry about.",
+     "question": "___ thirty-one days in May.",
      "options": [
       "There is",
-      "There are"
+      "It has",
+      "There are",
+      "They are"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ someone at the door.",
+     "options": [
+      "There is",
+      "There are",
+      "It has"
      ],
      "correctIndex": 0
     },
     {
-     "question": "___ six students absent today.",
+     "question": "___ six pupils absent today.",
      "options": [
+      "There are",
       "There is",
-      "There are"
+      "It is",
+      "They have"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
      "question": "___ no time to lose.",
      "options": [
+      "There are",
+      "It has",
+      "There is"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Alle Zeitformen",
+   "items": [
+    {
+     "question": "___ a fire drill at school yesterday.",
+     "options": [
+      "There were",
+      "There has been",
+      "There was",
+      "There is"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ any dinosaurs a hundred million years ago?",
+     "options": [
+      "Were there",
+      "Was there",
+      "Are there",
+      "Will there be"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Next week ___ a talent show.",
+     "options": [
+      "there was",
+      "there has been",
+      "there will be",
+      "there were"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ been a lot of accidents on this road lately.",
+     "options": [
+      "There has",
+      "There have",
+      "There are",
+      "It has"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I think ___ rain tomorrow.",
+     "options": [
+      "there was",
+      "it will have",
+      "there has been",
+      "there will be"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "___ several phone calls for you this morning.",
+     "options": [
+      "There was",
+      "There were",
+      "It was",
+      "There is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ ever been snow here in May?",
+     "options": [
+      "Has there",
+      "Have there",
+      "Is there",
+      "Was there"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "there is oder it / they?",
+   "items": [
+    {
+     "question": "___ three eggs in the fridge.",
+     "options": [
+      "They are",
+      "There are",
+      "It is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I love your trainers. ___ really cool.",
+     "options": [
+      "They are",
+      "There are",
+      "It is"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ a lot to do before the party.",
+     "options": [
+      "There are",
       "There is",
-      "There are"
+      "It is",
+      "It has"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Don't go out without a coat. ___ very cold outside.",
+     "options": [
+      "There is",
+      "There has",
+      "It is"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ any shops in your village?",
+     "options": [
+      "Are they",
+      "Is there",
+      "Are there",
+      "Have they"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Who's that girl? — ___ my cousin Zoe.",
+     "options": [
+      "It is",
+      "There is",
+      "There has"
      ],
      "correctIndex": 0
     }
@@ -566,7 +1309,8 @@
       "has"
      ]
     }
-   ]
+   ],
+   "subtitle": "Ein oder viele?"
   },
   {
    "format": "match",
@@ -597,7 +1341,398 @@
      "left": "There will be",
      "right": "a test next Friday."
     }
+   ],
+   "subtitle": "Sätze mit there"
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Was gibt es?",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "There is a spider in the bath.",
+    "Are there any lions in this zoo?",
+    "Is there a post office on this street?",
+    "How many eggs are there in the box?",
+    "There was a big storm last night.",
+    "There are thirty chairs in this room.",
+    "There has been an accident near our house.",
+    "Is there anything good on television?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Singular, Plural, Zeit",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Plural mit two: There is a dog in the park.",
+     "answers": [
+      "There are two dogs in the park."
+     ]
+    },
+    {
+     "task": "Verneinung mit any: There are some sweets.",
+     "answers": [
+      "There aren't any sweets."
+     ]
+    },
+    {
+     "task": "Frage: There is a lift.",
+     "answers": [
+      "Is there a lift?"
+     ]
+    },
+    {
+     "task": "Vergangenheit: There are lots of cars.",
+     "answers": [
+      "There were lots of cars."
+     ]
+    },
+    {
+     "task": "Zukunft mit will: There is a test.",
+     "answers": [
+      "There will be a test."
+     ]
+    },
+    {
+     "task": "Present Perfect: There is an accident.",
+     "answers": [
+      "There has been an accident."
+     ]
+    },
+    {
+     "task": "Frage mit How many: There are six chairs.",
+     "answers": [
+      "How many chairs are there?"
+     ]
+    },
+    {
+     "task": "Verneinung: There is a piano in the hall.",
+     "answers": [
+      "There isn't a piano in the hall.",
+      "There is no piano in the hall."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "It gives a new shop in our street.",
+     "answers": [
+      "There is a new shop in our street."
+     ]
+    },
+    {
+     "task": "There are a big tree in our garden.",
+     "answers": [
+      "There is a big tree in our garden.",
+      "There are big trees in our garden."
+     ]
+    },
+    {
+     "task": "Are there a swimming pool here?",
+     "answers": [
+      "Is there a swimming pool here?"
+     ]
+    },
+    {
+     "task": "There isn't some bread.",
+     "answers": [
+      "There isn't any bread.",
+      "There is no bread."
+     ]
+    },
+    {
+     "task": "There have been a lot of rain.",
+     "answers": [
+      "There has been a lot of rain."
+     ]
+    },
+    {
+     "task": "How many pages has it in this book?",
+     "answers": [
+      "How many pages are there in this book?",
+      "How many pages are in this book?",
+      "How many pages does this book have?",
+      "How many pages has this book got?",
+      "How many pages has this book?"
+     ]
+    },
+    {
+     "task": "In our class are thirty pupils.",
+     "answers": [
+      "There are thirty pupils in our class.",
+      "In our class there are thirty pupils.",
+      "We have thirty pupils in our class.",
+      "We've got thirty pupils in our class."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "„Es gibt“ auf Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "In meinem Zimmer stehen zwei Betten.",
+     "answers": [
+      "There are two beds in my room.",
+      "In my room there are two beds.",
+      "There are two beds in my bedroom.",
+      "In my bedroom there are two beds."
+     ]
+    },
+    {
+     "task": "Gibt es hier in der Nähe eine Apotheke?",
+     "answers": [
+      "Is there a chemist's near here?",
+      "Is there a chemist's nearby?",
+      "Is there a chemist's around here?",
+      "Is there a chemist's close by?",
+      "Is there a chemist near here?",
+      "Is there a chemist nearby?",
+      "Is there a chemist around here?",
+      "Is there a chemist close by?",
+      "Is there a pharmacy near here?",
+      "Is there a pharmacy nearby?",
+      "Is there a pharmacy around here?",
+      "Is there a pharmacy close by?"
+     ]
+    },
+    {
+     "task": "Es gibt keine Milch mehr.",
+     "answers": [
+      "There isn't any milk left.",
+      "There is no milk left.",
+      "There is no more milk.",
+      "There isn't any more milk."
+     ]
+    },
+    {
+     "task": "Gestern gab es ein Gewitter.",
+     "answers": [
+      "There was a thunderstorm yesterday.",
+      "There was a storm yesterday."
+     ]
+    },
+    {
+     "task": "Wie viele Kinder sind in deiner Klasse?",
+     "answers": [
+      "How many children are there in your class?",
+      "How many children are in your class?",
+      "How many children are there in your form?",
+      "How many children are in your form?",
+      "How many pupils are there in your class?",
+      "How many pupils are in your class?",
+      "How many pupils are there in your form?",
+      "How many pupils are in your form?",
+      "How many students are there in your class?",
+      "How many students are in your class?",
+      "How many students are there in your form?",
+      "How many students are in your form?"
+     ]
+    },
+    {
+     "task": "Am Freitag wird es eine Party geben.",
+     "answers": [
+      "There will be a party on Friday.",
+      "There is going to be a party on Friday."
+     ]
+    },
+    {
+     "task": "Es hat viele Probleme gegeben.",
+     "answers": [
+      "There have been a lot of problems.",
+      "There have been many problems.",
+      "There have been lots of problems."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Zeitformen und Mengen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Is there any eggs left?",
+     "wrong": 0,
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "There is a lot of people here.",
+     "wrong": 1,
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "How many pupils is there in your class?",
+     "wrong": 3,
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Yesterday there is a fire drill.",
+     "wrong": 2,
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "It has many nice shops in my town.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "There are"
+     ]
+    },
+    {
+     "sentence": "There aren't no biscuits.",
+     "wrong": 2,
+     "answers": [
+      "any"
+     ]
+    },
+    {
+     "sentence": "There will is a party on Friday.",
+     "wrong": 2,
+     "answers": [
+      "be"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Kurzantworten",
+   "instruction": "Verbinde jede Frage mit der passenden Kurzantwort.",
+   "pairs": [
+    {
+     "left": "Is there a piano?",
+     "right": "Yes, there is."
+    },
+    {
+     "left": "Are there any parrots?",
+     "right": "No, there aren't."
+    },
+    {
+     "left": "Was there a test?",
+     "right": "No, there wasn't."
+    },
+    {
+     "left": "Were there many guests?",
+     "right": "Yes, there were."
+    },
+    {
+     "left": "Will there be snow?",
+     "right": "Yes, there will."
+    },
+    {
+     "left": "Has there been a fire?",
+     "right": "No, there hasn't."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "there is oder there are?",
+   "instruction": "Womit beginnt der Satz? Ordne zu.",
+   "categories": [
+    "There is …",
+    "There are …"
+   ],
+   "items": [
+    {
+     "text": "… a mouse under the bed.",
+     "cat": 0
+    },
+    {
+     "text": "… two mice in the kitchen.",
+     "cat": 1
+    },
+    {
+     "text": "… some cheese on the plate.",
+     "cat": 0
+    },
+    {
+     "text": "… some crackers, too.",
+     "cat": 1
+    },
+    {
+     "text": "… a pair of scissors here.",
+     "cat": 0
+    },
+    {
+     "text": "… lots of water in the bath.",
+     "cat": 0
+    },
+    {
+     "text": "… many people outside.",
+     "cat": 1
+    },
+    {
+     "text": "… a lot of homework.",
+     "cat": 0
+    },
+    {
+     "text": "… five children in my family.",
+     "cat": 1
+    },
+    {
+     "text": "… an umbrella by the door.",
+     "cat": 0
+    },
+    {
+     "text": "… no information.",
+     "cat": 0
+    },
+    {
+     "text": "… three women at the bus stop.",
+     "cat": 1
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "there is oder there are?",
+   "there is oder there are?",
+   "Verneint: there isn't oder there aren't?",
+   "Fragen: Is there oder Are there?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Vergangenheit: there was oder there were?",
+   "Fragen mit How many und Kurzantworten"
+  ],
+  "schwer": [
+   "",
+   "",
+   "there has been und there will be",
+   "Mit Modalverben: there must be, there might be …"
+  ],
+  "profi": [
+   "",
+   "Knifflige Formen"
+  ]
+ }
 }

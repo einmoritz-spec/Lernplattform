@@ -143,6 +143,53 @@
      "bde": "nein"
     }
    ]
+  },
+  {
+   "title": "Noch mehr kurz und lang",
+   "pairs": [
+    {
+     "a": "slip",
+     "ade": "ausrutschen",
+     "b": "sleep",
+     "bde": "schlafen"
+    },
+    {
+     "a": "rich",
+     "ade": "reich",
+     "b": "reach",
+     "bde": "erreichen"
+    },
+    {
+     "a": "pitch",
+     "ade": "Spielfeld",
+     "b": "peach",
+     "bde": "Pfirsich"
+    },
+    {
+     "a": "spot",
+     "ade": "Fleck",
+     "b": "sport",
+     "bde": "Sport"
+    },
+    {
+     "a": "shot",
+     "ade": "Schuss",
+     "b": "short",
+     "bde": "kurz"
+    },
+    {
+     "a": "had",
+     "ade": "hatte",
+     "b": "hard",
+     "bde": "hart, schwer"
+    },
+    {
+     "a": "pack",
+     "ade": "packen",
+     "b": "park",
+     "bde": "Park"
+    }
+   ]
   }
  ]
 }

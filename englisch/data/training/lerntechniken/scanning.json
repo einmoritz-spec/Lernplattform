@@ -193,14 +193,14 @@
      "correctIndex": 0
     },
     {
-     "text": "The Great Barrier Reef lies off the coast of Australia and is about 2,300 kilometres long. It is home to more than 1,500 species of fish. Rising sea temperatures have damaged large parts of it since 2016.",
-     "question": "How many species of fish live there?",
+     "text": "Blue whales are the largest animals known to have lived on Earth. They can grow to about 30 metres, and their main food is tiny shrimp-like animals called krill.",
+     "question": "What do blue whales mainly eat?",
      "options": [
-      "More than 1,500",
-      "About 2,300",
-      "Exactly 2016"
+      "squid",
+      "krill",
+      "seals"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
      "text": "The school trip to Wales costs £120. Parents must pay half by 15 March and the rest by 15 April. The coach leaves at 7.30 am from the school car park and returns around 6 pm.",
@@ -221,6 +221,200 @@
       "George Mallory"
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Fahrpläne und Aushänge",
+   "mode": "choice",
+   "seconds": 90,
+   "items": [
+    {
+     "text": "Bus 27 to the Harbour\nMon–Fri: every 10 minutes · Sat: every 15 minutes · Sun: every 30 minutes\nLast bus: 23.45",
+     "question": "How often does the bus run on Saturdays?",
+     "options": [
+      "every 10 minutes",
+      "every 30 minutes",
+      "every 15 minutes"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Swimming pool – timetable\nLanes: 6.30–8.00 · School groups: 9.00–12.00 · Family swim: 14.00–17.00 · Adults only: 19.00–21.00",
+     "question": "When can a family swim together?",
+     "options": [
+      "14.00–17.00",
+      "9.00–12.00",
+      "19.00–21.00"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "School clubs\nChess: Mon, Room 3 · Drama: Tue, Hall · Coding: Wed, Room 17 · Choir: Thu, Music Room · Gardening: Fri, yard",
+     "question": "Which club meets on Wednesday?",
+     "options": [
+      "Drama",
+      "Coding",
+      "Choir"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "For sale: girl's bike, 24-inch wheels, red, two years old. New tyres. £45 or nearest offer. Phone 0191 496 0321 after 6 pm.",
+     "question": "How old is the bike?",
+     "options": [
+      "24 years",
+      "six years",
+      "two years"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Library notice: From 3 May the library will open at 8.15 instead of 8.45. It will still close at 4 pm, except on Fridays, when it closes at 2 pm.",
+     "question": "When does the library close on Fridays?",
+     "options": [
+      "2 pm",
+      "4 pm",
+      "8.15"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Flight information\nBA 214 Rome – delayed – new time 16.40 – gate B7\nLH 903 Vienna – on time – 15.55 – gate A2\nAF 118 Lyon – cancelled",
+     "question": "Which flight is cancelled?",
+     "options": [
+      "the flight to Rome",
+      "the flight to Lyon",
+      "the flight to Vienna"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Youth hostel prices per night: bed in a six-bed room £19 · twin room £52 · breakfast £6.50 · towel hire £2",
+     "question": "What does it cost to borrow a towel?",
+     "options": [
+      "£6.50",
+      "£19",
+      "£2"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Recipe: Banana pancakes (serves 4). You need 2 bananas, 3 eggs, 120 g flour, 200 ml milk and a pinch of salt. Ready in 20 minutes.",
+     "question": "How many eggs do you need?",
+     "options": [
+      "3",
+      "2",
+      "4"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Sports day, 12 June\n9.30 opening · 10.00 running · 11.15 long jump · 12.30 lunch · 13.30 relay race · 15.00 prizes",
+     "question": "What starts at 11.15?",
+     "options": [
+      "the relay race",
+      "the long jump",
+      "lunch"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Cinema tickets: Monday to Thursday £5.50 · Friday to Sunday £8 · Students with ID: £1 off any day",
+     "question": "What does a student pay on Saturday?",
+     "options": [
+      "£8",
+      "£4.50",
+      "£7"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Berichte und Statistiken",
+   "mode": "choice",
+   "seconds": 120,
+   "items": [
+    {
+     "text": "The survey of 2,400 households found that 61 per cent recycle paper every week, while only 34 per cent separate food waste. A year earlier, the figure for food waste had been 27 per cent.",
+     "question": "What percentage separated food waste a year earlier?",
+     "options": [
+      "27 per cent",
+      "34 per cent",
+      "61 per cent"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Founded in 1945, the United Nations began with 51 member states. Today it has 193. Its headquarters are in New York, while the International Court of Justice sits in The Hague.",
+     "question": "Where is the International Court of Justice?",
+     "options": [
+      "New York",
+      "The Hague",
+      "Geneva"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "The Universal Declaration of Human Rights was adopted in Paris on 10 December 1948. It consists of a preamble and 30 articles and has been translated into more than 500 languages.",
+     "question": "How many articles does the Declaration have?",
+     "options": [
+      "48",
+      "500",
+      "30"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Applications for the exchange year close on 15 January. Interviews take place in February, offers are sent out in early March, and successful students fly to Canada in late August.",
+     "question": "When do the interviews take place?",
+     "options": [
+      "in February",
+      "in early March",
+      "in late August"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "In 1969 Neil Armstrong and Buzz Aldrin walked on the Moon while Michael Collins remained in orbit. Twelve people in total walked on the Moon between 1969 and 1972.",
+     "question": "Who stayed in orbit in 1969?",
+     "options": [
+      "Buzz Aldrin",
+      "Michael Collins",
+      "Neil Armstrong"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "The company reported sales of £18 million in the first quarter, £21 million in the second and £17 million in the third. The fourth quarter, with £26 million, was by far the strongest.",
+     "question": "In which quarter were sales lowest?",
+     "options": [
+      "the first",
+      "the fourth",
+      "the third"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "The Channel Tunnel, opened in 1994, is about 50 kilometres long, of which roughly 38 kilometres lie under the sea. A journey through it takes around 35 minutes.",
+     "question": "How much of the tunnel is under the sea?",
+     "options": [
+      "about 38 km",
+      "about 50 km",
+      "about 35 km"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "The museum's entry fee of £14 will be dropped from 1 April for visitors under 26. Guided tours will still cost £6, and the special exhibition £9.",
+     "question": "What will a 20-year-old pay for a guided tour after 1 April?",
+     "options": [
+      "nothing",
+      "£6",
+      "£14"
+     ],
+     "correctIndex": 1
     }
    ]
   }

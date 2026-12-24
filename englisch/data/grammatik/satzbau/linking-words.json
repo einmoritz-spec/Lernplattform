@@ -35,35 +35,192 @@
      "because of",
      "unless"
     ]
+   },
+   {
+    "title": "Our Dog Biscuit",
+    "text": "Biscuit is small, ___ he is very loud. He barks ___ somebody rings the bell. I take him to the park ___ school ___ again in the afternoon. He loves water, ___ he always jumps into the pond. Mum gets angry ___ he shakes himself in the kitchen.",
+    "blanks": [
+     [
+      "but"
+     ],
+     [
+      "when",
+      "because"
+     ],
+     [
+      "before"
+     ],
+     [
+      "and"
+     ],
+     [
+      "so"
+     ],
+     [
+      "because",
+      "when"
+     ]
+    ],
+    "words": [
+     "but",
+     "when",
+     "before",
+     "and",
+     "so",
+     "because",
+     "or",
+     "until"
+    ]
+   },
+   {
+    "title": "The School Garden",
+    "text": "Our class has a small garden ___ we all help there. We water the plants ___ it is dry. Last week we couldn't work outside ___ there was a storm. The storm broke a fence, ___ the tomatoes were fine. We can pick them now ___ wait ___ they are really red.",
+    "blanks": [
+     [
+      "and"
+     ],
+     [
+      "when",
+      "because"
+     ],
+     [
+      "because",
+      "when"
+     ],
+     [
+      "but"
+     ],
+     [
+      "or"
+     ],
+     [
+      "until"
+     ]
+    ],
+    "words": [
+     "and",
+     "when",
+     "because",
+     "but",
+     "or",
+     "until",
+     "so",
+     "before"
+    ]
    }
   ],
   "mittel": [
    {
     "title": "My Exchange Year",
-    "text": "___ (obwohl) I was nervous at first, my exchange year was great. My host family was friendly. ___ (jedoch), the food was very different. I didn't go out much at first ___ (weil) I didn't know anybody. ___ (außerdem), the school was huge. ___ (nachdem) a few weeks, I had lots of friends. ___ (schließlich), I didn't want to go home!",
+    "text": "___ (obwohl) I was nervous at first, my exchange year was great. My host family was friendly. ___ (jedoch), the food was very different. I didn't go out much at first ___ (weil) I didn't know anybody. ___ (außerdem), the school was huge. ___ (nachdem) a few weeks, I had lots of friends. ___ (am Ende), I didn't want to go home!",
     "blanks": [
      [
       "Although",
-      "Even though"
+      "Even though",
+      "Though"
      ],
      [
       "However",
-      "Nevertheless"
+      "Nevertheless",
+      "Nonetheless"
      ],
      [
-      "because"
+      "because",
+      "as",
+      "since"
      ],
      [
       "In addition",
       "Moreover",
-      "Furthermore"
+      "Furthermore",
+      "Also",
+      "Besides",
+      "What is more"
      ],
      [
       "After"
      ],
      [
-      "Finally",
-      "In the end"
+      "In the end",
+      "Eventually"
+     ]
+    ]
+   },
+   {
+    "title": "Moving House",
+    "text": "We moved to Kiel in August ___ my mum got a new job there. ___ I missed my old friends, I soon liked the town. Our flat is near the sea. ___, my school is only five minutes away. My brother, ___, is not so happy, ___ there is no skate park. He says he will stay sad ___ somebody builds one.",
+    "blanks": [
+     [
+      "because"
+     ],
+     [
+      "Although",
+      "Even though",
+      "Though"
+     ],
+     [
+      "In addition",
+      "Moreover",
+      "Furthermore",
+      "Also",
+      "Besides",
+      "What is more"
+     ],
+     [
+      "however"
+     ],
+     [
+      "as",
+      "because",
+      "since"
+     ],
+     [
+      "until",
+      "unless"
+     ]
+    ],
+    "words": [
+     "because",
+     "Although",
+     "Moreover",
+     "however",
+     "as",
+     "until",
+     "unless",
+     "despite"
+    ]
+   },
+   {
+    "title": "Screen-Free Week",
+    "text": "Our school held a screen-free week. ___ (zuerst), most of us hated the idea. We couldn't watch videos ___ (oder) play games. ___ (jedoch), something strange happened ___ (nach) a few days. People started talking at lunch ___ (anstatt) staring at their phones. I slept better, ___ (auch). ___ (deshalb), our class wants to do it again.",
+    "blanks": [
+     [
+      "At first",
+      "First",
+      "To begin with"
+     ],
+     [
+      "or"
+     ],
+     [
+      "However",
+      "Nevertheless",
+      "Nonetheless"
+     ],
+     [
+      "after"
+     ],
+     [
+      "instead of"
+     ],
+     [
+      "too",
+      "as well"
+     ],
+     [
+      "As a result",
+      "Therefore",
+      "Consequently"
      ]
     ]
    }
@@ -75,7 +232,9 @@
     "blanks": [
      [
       "because of",
-      "due to"
+      "due to",
+      "owing to",
+      "on account of"
      ],
      [
       "On the other hand",
@@ -88,14 +247,147 @@
      [
       "As a result",
       "Therefore",
-      "Consequently"
+      "Consequently",
+      "As a consequence",
+      "Thus",
+      "Hence"
      ],
      [
       "unless"
      ],
      [
       "whereas",
-      "while"
+      "while",
+      "whilst",
+      "but"
+     ]
+    ]
+   },
+   {
+    "title": "Four-Day Week",
+    "text": "Should schools move to a four-day week? Supporters argue that pupils would be more rested ___ (weil) they would have a longer weekend. ___ (außerdem), teachers would have more time to prepare. Critics, ___ (andererseits), point out that the remaining days would be extremely long. ___ (neben) that, many parents work on Fridays and ___ (folglich) need childcare. ___ (selbst wenn) the idea sounds attractive, it should be tested carefully ___ (bevor) it is introduced everywhere.",
+    "blanks": [
+     [
+      "because",
+      "since",
+      "as"
+     ],
+     [
+      "Moreover",
+      "Furthermore",
+      "In addition",
+      "What is more",
+      "Besides"
+     ],
+     [
+      "on the other hand",
+      "however"
+     ],
+     [
+      "In addition to",
+      "As well as",
+      "Besides",
+      "Apart from"
+     ],
+     [
+      "therefore",
+      "consequently",
+      "thus",
+      "hence"
+     ],
+     [
+      "Even if"
+     ],
+     [
+      "before"
+     ]
+    ]
+   },
+   {
+    "title": "Bees in the City",
+    "text": "Bees are doing surprisingly well in some cities. This is partly ___ (wegen) the variety of flowers in parks and gardens. In parts of the countryside, ___ (im Gegensatz dazu), huge fields offer food for only a few weeks a year. ___ (trotzdem), city beekeeping is not a perfect solution, ___ (da) too many hives can leave wild bees with less to eat. ___ (anstatt) buying a hive, it is often better to plant wild flowers ___ (damit) all insects benefit.",
+    "blanks": [
+     [
+      "due to",
+      "because of",
+      "owing to"
+     ],
+     [
+      "by contrast",
+      "in contrast",
+      "on the other hand",
+      "however"
+     ],
+     [
+      "Nevertheless",
+      "Nonetheless",
+      "However",
+      "Still",
+      "Even so"
+     ],
+     [
+      "since",
+      "as",
+      "because"
+     ],
+     [
+      "Instead of",
+      "Rather than"
+     ],
+     [
+      "so that",
+      "in order that"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "An Essay on Homework",
+    "text": "Homework has been debated for decades. ___ (einerseits), it helps pupils to practise what they have learnt. ___ (andererseits), it takes up time that could be spent on sport or sleep. ___ (außerdem), it can increase inequality, ___ (da) not everyone has a quiet place to work. ___ (zugegebenermaßen), some tasks, ___ (wie zum Beispiel) learning vocabulary, are hard to do in class. ___ (dennoch), I believe that less would often be more, ___ (vorausgesetzt) the tasks are well chosen. ___ (zusammenfassend), quality matters far more than quantity.",
+    "blanks": [
+     [
+      "On the one hand"
+     ],
+     [
+      "On the other hand",
+      "On the other"
+     ],
+     [
+      "Furthermore",
+      "Moreover",
+      "In addition"
+     ],
+     [
+      "since",
+      "as",
+      "because"
+     ],
+     [
+      "Admittedly"
+     ],
+     [
+      "such as",
+      "like"
+     ],
+     [
+      "Nevertheless",
+      "Nonetheless",
+      "However",
+      "Still"
+     ],
+     [
+      "provided that",
+      "providing that",
+      "provided",
+      "as long as",
+      "so long as"
+     ],
+     [
+      "In conclusion",
+      "To conclude",
+      "To sum up",
+      "All in all"
      ]
     ]
    }
@@ -113,7 +405,9 @@
     {
      "sentence": "She stayed at home ___ she was ill. (weil)",
      "answers": [
-      "because"
+      "because",
+      "as",
+      "since"
      ]
     },
     {
@@ -125,7 +419,9 @@
     {
      "sentence": "I'll call you ___ I get home. (wenn, sobald)",
      "answers": [
-      "when"
+      "when",
+      "as soon as",
+      "once"
      ]
     },
     {
@@ -164,7 +460,8 @@
     {
      "sentence": "He was tired, ___ he finished his homework. (aber)",
      "answers": [
-      "but"
+      "but",
+      "yet"
      ]
     },
     {
@@ -178,6 +475,90 @@
      "sentence": "___ I was ten, we moved to Hamburg. (als)",
      "answers": [
       "When"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My hamster is small ___ very fast. (und)",
+     "answers": [
+      "and"
+     ]
+    },
+    {
+     "sentence": "You can have a cat ___ a rabbit, but not both. (oder)",
+     "answers": [
+      "or"
+     ]
+    },
+    {
+     "sentence": "I wanted to phone you, ___ my battery was empty. (aber)",
+     "answers": [
+      "but"
+     ]
+    },
+    {
+     "sentence": "Our car broke down, ___ we took the train. (also)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "Dad cooks ___ Mum washes up. (und)",
+     "answers": [
+      "and"
+     ]
+    },
+    {
+     "sentence": "Is your school big ___ small? (oder)",
+     "answers": [
+      "or"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'm happy ___ it's Friday. (weil)",
+     "answers": [
+      "because",
+      "as",
+      "since"
+     ]
+    },
+    {
+     "sentence": "The cat hides ___ it hears thunder. (wenn)",
+     "answers": [
+      "when",
+      "whenever"
+     ]
+    },
+    {
+     "sentence": "Brush your teeth ___ you go to bed. (bevor)",
+     "answers": [
+      "before"
+     ]
+    },
+    {
+     "sentence": "We can watch a film ___ we've done the washing-up. (nachdem)",
+     "answers": [
+      "after",
+      "when",
+      "once"
+     ]
+    },
+    {
+     "sentence": "Wait here ___ I come back. (bis)",
+     "answers": [
+      "until",
+      "till"
+     ]
+    },
+    {
+     "sentence": "___ my gran visits, she brings a cake. (immer wenn)",
+     "answers": [
+      "Whenever",
+      "When",
+      "Every time"
      ]
     }
    ]
@@ -197,7 +578,11 @@
      "answers": [
       "As a result",
       "Therefore",
-      "Consequently"
+      "Consequently",
+      "As a consequence",
+      "Thus",
+      "Hence",
+      "So"
      ]
     },
     {
@@ -210,21 +595,25 @@
      "sentence": "The trip was cancelled ___ the storm. (wegen)",
      "answers": [
       "because of",
-      "due to"
+      "due to",
+      "owing to",
+      "on account of"
      ]
     },
     {
      "sentence": "I love cats, ___ my sister loves dogs. (während, Gegensatz)",
      "answers": [
       "while",
-      "whereas"
+      "whereas",
+      "whilst"
      ]
     },
     {
      "sentence": "The film was long. ___, it was really exciting. (jedoch)",
      "answers": [
       "However",
-      "Nevertheless"
+      "Nevertheless",
+      "Nonetheless"
      ]
     }
    ],
@@ -240,7 +629,9 @@
      "sentence": "___ you're here, can you help me? (da)",
      "answers": [
       "Since",
-      "As"
+      "As",
+      "Seeing as",
+      "Now that"
      ]
     },
     {
@@ -248,7 +639,8 @@
      "answers": [
       "Then",
       "Next",
-      "After that"
+      "After that",
+      "Afterwards"
      ]
     },
     {
@@ -257,7 +649,9 @@
       "In addition",
       "Moreover",
       "Furthermore",
-      "Also"
+      "Also",
+      "Besides",
+      "What is more"
      ]
     },
     {
@@ -279,6 +673,107 @@
       "though"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ he's only twelve, he can cook a whole meal. (obwohl)",
+     "answers": [
+      "Although",
+      "Even though",
+      "Though"
+     ]
+    },
+    {
+     "sentence": "___ his age, he plays in the adult team. (trotz)",
+     "answers": [
+      "Despite",
+      "In spite of"
+     ]
+    },
+    {
+     "sentence": "We had a picnic ___ the cold wind. (trotz)",
+     "answers": [
+      "despite",
+      "in spite of"
+     ]
+    },
+    {
+     "sentence": "She didn't complain, ___ her leg hurt. (obwohl)",
+     "answers": [
+      "although",
+      "even though",
+      "though"
+     ]
+    },
+    {
+     "sentence": "___ being tired, they carried on walking. (trotz)",
+     "answers": [
+      "Despite",
+      "In spite of"
+     ]
+    },
+    {
+     "sentence": "___ the shop was closed, the lights were on. (obwohl)",
+     "answers": [
+      "Although",
+      "Even though",
+      "Though"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The road was icy. ___, the school bus was late. (deshalb)",
+     "answers": [
+      "Therefore",
+      "As a result",
+      "Consequently",
+      "Thus",
+      "Hence",
+      "So"
+     ]
+    },
+    {
+     "sentence": "The museum is free. ___, it's open every day. (außerdem)",
+     "answers": [
+      "In addition",
+      "Moreover",
+      "Furthermore",
+      "Also",
+      "Besides",
+      "What is more"
+     ]
+    },
+    {
+     "sentence": "It was ___ loud that we couldn't talk. (so)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "She plays the flute ___ the piano. (sowie)",
+     "answers": [
+      "as well as",
+      "and"
+     ]
+    },
+    {
+     "sentence": "He was ___ a good speaker that everyone listened. (so ein)",
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "I missed the lesson; ___, I don't understand the task. (deshalb)",
+     "answers": [
+      "therefore",
+      "consequently",
+      "as a result",
+      "so",
+      "thus",
+      "hence"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -294,14 +789,17 @@
      "sentence": "The game was stopped ___ heavy rain. (aufgrund)",
      "answers": [
       "due to",
-      "because of"
+      "because of",
+      "owing to",
+      "on account of"
      ]
     },
     {
      "sentence": "Some people love city life, ___ others prefer the countryside. (wohingegen)",
      "answers": [
       "whereas",
-      "while"
+      "while",
+      "whilst"
      ]
     },
     {
@@ -310,7 +808,11 @@
       "Nevertheless",
       "Nonetheless",
       "However",
-      "Even so"
+      "Even so",
+      "Still",
+      "All the same",
+      "Yet",
+      "Even then"
      ]
     },
     {
@@ -319,7 +821,10 @@
       "as long as",
       "provided that",
       "providing that",
-      "if"
+      "if",
+      "provided",
+      "on condition that",
+      "so long as"
      ]
     },
     {
@@ -327,7 +832,11 @@
      "answers": [
       "Moreover",
       "Furthermore",
-      "In addition"
+      "In addition",
+      "What is more",
+      "Besides",
+      "Also",
+      "Additionally"
      ]
     }
    ],
@@ -344,7 +853,8 @@
      "sentence": "We left early ___ we wouldn't miss the train. (damit)",
      "answers": [
       "so that",
-      "so"
+      "so",
+      "in order that"
      ]
     },
     {
@@ -360,20 +870,114 @@
      "answers": [
       "Consequently",
       "As a result",
-      "Therefore"
+      "Therefore",
+      "Thus",
+      "Hence",
+      "As a consequence",
+      "So"
      ]
     },
     {
-     "sentence": "___ studying hard, she didn't get the job. (trotz)",
+     "sentence": "___ her excellent marks, she wasn't offered a place. (trotz)",
      "answers": [
       "Despite",
-      "In spite of"
+      "In spite of",
+      "Notwithstanding"
      ]
     },
     {
      "sentence": "I'll stay ___ you need me. (solange)",
      "answers": [
-      "as long as"
+      "as long as",
+      "so long as",
+      "for as long as"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The tickets were expensive; ___, the concert sold out. (dennoch)",
+     "answers": [
+      "nevertheless",
+      "nonetheless",
+      "however",
+      "still",
+      "even so"
+     ]
+    },
+    {
+     "sentence": "___ to official figures, cycling has become more popular. (laut)",
+     "answers": [
+      "According"
+     ]
+    },
+    {
+     "sentence": "The new law protects nature. ___, it creates jobs. (darüber hinaus)",
+     "answers": [
+      "Moreover",
+      "Furthermore",
+      "In addition",
+      "What is more",
+      "Besides",
+      "Also"
+     ]
+    },
+    {
+     "sentence": "___ a result of the strike, no trains are running. (infolge)",
+     "answers": [
+      "As"
+     ]
+    },
+    {
+     "sentence": "Young people, ___ contrast, get most of their news online. (im Gegensatz)",
+     "answers": [
+      "by",
+      "in"
+     ]
+    },
+    {
+     "sentence": "___ sum up, the advantages outweigh the disadvantages. (zusammenfassend)",
+     "answers": [
+      "To"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He saved all year ___ that he could visit Canada. (damit)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "She took notes in order ___ forget anything. (um nicht)",
+     "answers": [
+      "not to"
+     ]
+    },
+    {
+     "sentence": "___ if you disagree, please listen to the end. (selbst wenn)",
+     "answers": [
+      "Even"
+     ]
+    },
+    {
+     "sentence": "You may use a dictionary ___ long as it isn't on your phone. (solange)",
+     "answers": [
+      "as",
+      "so"
+     ]
+    },
+    {
+     "sentence": "Take a map in ___ your phone stops working. (für den Fall)",
+     "answers": [
+      "case"
+     ]
+    },
+    {
+     "sentence": "___ soon as the bell rang, the pupils rushed out. (sobald)",
+     "answers": [
+      "As"
      ]
     }
    ]
@@ -400,11 +1004,15 @@
      "blanks": [
       [
        "because of",
-       "due to"
+       "due to",
+       "owing to",
+       "on account of"
       ],
       [
        "However",
-       "Fortunately"
+       "Nevertheless",
+       "Nonetheless",
+       "Still"
       ]
      ]
     },
@@ -429,6 +1037,7 @@
       [
        "whereas",
        "while",
+       "whilst",
        "but"
       ]
      ]
@@ -438,13 +1047,20 @@
      "blanks": [
       [
        "On the other hand",
-       "However"
+       "However",
+       "Yet",
+       "Nevertheless",
+       "Then again"
       ],
       [
        "Therefore",
        "As a result",
        "Consequently",
-       "That's why"
+       "That's why",
+       "That is why",
+       "For this reason",
+       "Thus",
+       "Hence"
       ]
      ]
     },
@@ -460,6 +1076,75 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ only is the plan expensive, ___ it is also risky. (nicht nur … sondern)",
+     "blanks": [
+      [
+       "Not"
+      ],
+      [
+       "but"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ the one hand, I'd love to travel; ___ the other, I can't afford it. (einerseits … andererseits)",
+     "blanks": [
+      [
+       "On"
+      ],
+      [
+       "on"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ the fact ___ it was snowing, the race went ahead. (trotz der Tatsache, dass)",
+     "blanks": [
+      [
+       "Despite",
+       "In spite of"
+      ],
+      [
+       "that"
+      ]
+     ]
+    },
+    {
+     "sentence": "You can ___ take the bus ___ walk. (entweder … oder)",
+     "blanks": [
+      [
+       "either"
+      ],
+      [
+       "or"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ sooner had we sat down ___ the fire alarm went off. (kaum … als)",
+     "blanks": [
+      [
+       "No"
+      ],
+      [
+       "than"
+      ]
+     ]
+    },
+    {
+     "sentence": "The film was praised ___ for its acting ___ for its music. (sowohl … als auch)",
+     "blanks": [
+      [
+       "both"
+      ],
+      [
+       "and"
+      ]
+     ]
+    }
    ]
   ]
  },
@@ -468,58 +1153,64 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "___ it was raining, we played outside.",
+     "question": "___ it was her birthday, she had to go to school.",
      "options": [
       "Despite",
       "Although",
-      "Because of"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "The match was cancelled ___ the snow.",
-     "options": [
-      "because",
-      "because of",
-      "although"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "I was tired. ___, I went to the party.",
-     "options": [
-      "But",
-      "However",
-      "Although"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "You'll be late ___ you hurry.",
-     "options": [
-      "if",
-      "unless",
-      "because"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "___ the bad weather, the trip was fun.",
-     "options": [
-      "Although",
-      "Despite",
+      "Because",
       "However"
      ],
      "correctIndex": 1
     },
     {
-     "question": "Which linking word introduces a result?",
+     "question": "The flight was delayed ___ fog.",
+     "options": [
+      "because",
+      "although",
+      "because of",
+      "so that"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The hotel was lovely. ___, it was far from the beach.",
+     "options": [
+      "But also",
+      "Although",
+      "Whereas",
+      "However"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The dough won't rise ___ the room is warm enough.",
+     "options": [
+      "if",
+      "because",
+      "unless",
+      "so"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ the long queue, we got in quickly.",
+     "options": [
+      "Although",
+      "Even though",
+      "Despite",
+      "However"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which word introduces a result?",
      "options": [
       "although",
+      "whereas",
       "therefore",
-      "whereas"
+      "unless"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     }
    ]
   },
@@ -527,58 +1218,194 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "My brother is tall, ___ I am short.",
+     "question": "Seals can dive for a long time, ___ humans can't.",
      "options": [
-      "whereas",
       "so",
-      "because of"
+      "whereas",
+      "because of",
+      "therefore"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
-     "question": "Which linking word adds a point?",
+     "question": "Which word adds another point?",
      "options": [
-      "Moreover",
-      "Nevertheless",
-      "Unless"
+      "nevertheless",
+      "moreover",
+      "unless",
+      "whereas"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
-     "question": "She studied hard, ___ she passed the exam.",
+     "question": "I had forgotten my key, ___ I climbed in through the window.",
      "options": [
       "although",
+      "because",
       "so",
       "despite"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
      "question": "Which sentence is correct?",
      "options": [
-      "Despite it was cold, we swam.",
-      "Despite the cold, we swam.",
-      "Although the cold, we swam."
+      "In spite the noise, I fell asleep.",
+      "Despite of the noise, I fell asleep.",
+      "Despite it was noisy, I fell asleep.",
+      "In spite of the noise, I fell asleep."
      ],
-     "correctIndex": 1
+     "correctIndex": 3
     },
     {
-     "question": "We left early ___ we could get good seats.",
+     "question": "He whispered ___ the baby wouldn't wake up.",
      "options": [
-      "so that",
       "because of",
+      "unless",
+      "in case of",
+      "so that"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "In a formal essay, which is best at the start of a paragraph?",
+     "options": [
+      "Furthermore,",
+      "And also,",
+      "Plus,",
+      "But,"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Gegensatz und Grund",
+   "items": [
+    {
+     "question": "I'll have the soup, ___ my friend wants a salad.",
+     "options": [
+      "while",
+      "because",
+      "so that",
       "unless"
      ],
      "correctIndex": 0
     },
     {
-     "question": "In a formal essay, which is best to start a new paragraph?",
+     "question": "___ the heavy traffic, we arrived on time.",
      "options": [
-      "But",
-      "And",
-      "On the other hand,"
+      "Although",
+      "In spite of",
+      "Even though",
+      "Whereas"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We stayed indoors ___ the wind was so strong.",
+     "options": [
+      "despite",
+      "because of",
+      "therefore",
+      "since"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "It's a small village. ___, it has three bakeries.",
+     "options": [
+      "Therefore",
+      "Because",
+      "Nevertheless",
+      "Although"
      ],
      "correctIndex": 2
+    },
+    {
+     "question": "The match was called off ___ a waterlogged pitch.",
+     "options": [
+      "because",
+      "due to",
+      "since",
+      "as"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you've finished, you may leave.",
+     "options": [
+      "Despite",
+      "Due to",
+      "As",
+      "However"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Aufsatz-Wörter",
+   "items": [
+    {
+     "question": "Which phrase gives an example?",
+     "options": [
+      "in contrast",
+      "as a result",
+      "for instance",
+      "all the same"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which phrase sums up your argument?",
+     "options": [
+      "for one thing",
+      "what is more",
+      "all in all",
+      "on the contrary"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which phrase means 'zum Beispiel'?",
+     "options": [
+      "such as",
+      "as well",
+      "so far",
+      "at last"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which phrase means 'schließlich' (last point in a list)?",
+     "options": [
+      "at the end",
+      "finally",
+      "to the end",
+      "in end"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which phrase means 'meiner Meinung nach'?",
+     "options": [
+      "after my opinion",
+      "in my opinion",
+      "to my meaning",
+      "by my opinion"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Plastic is cheap. ___, it pollutes the oceans for centuries.",
+     "options": [
+      "For example",
+      "Similarly",
+      "In other words",
+      "On the other hand"
+     ],
+     "correctIndex": 3
     }
    ]
   }
@@ -593,45 +1420,61 @@
      "sentence": "Despite it was raining, we went out.",
      "wrong": 0,
      "answers": [
-      "Although"
+      "Although",
+      "Though",
+      "Even though"
      ]
     },
     {
-     "sentence": "He was tired. But, he finished his work.",
+     "sentence": "He was tired. Although, he finished his work.",
      "wrong": 3,
      "answers": [
-      "However"
+      "However",
+      "Nevertheless",
+      "Nonetheless",
+      "Still",
+      "Yet",
+      "But"
      ]
     },
     {
      "sentence": "We stayed at home because the rain.",
      "wrong": 4,
      "answers": [
-      "because of"
+      "because of",
+      "due to",
+      "owing to"
      ]
     },
     {
-     "sentence": "You won't pass if you study.",
-     "wrong": 3,
+     "sentence": "He couldn't sleep because of it was so hot.",
+     "wrong": [
+      3,
+      4
+     ],
      "answers": [
-      "unless"
+      "because",
+      "as",
+      "since"
      ]
     },
     {
      "sentence": "Although the bad weather, we had fun.",
      "wrong": 0,
      "answers": [
-      "Despite"
+      "Despite",
+      "In spite of"
      ]
     },
     {
-     "sentence": "She was ill, because she stayed in bed.",
+     "sentence": "She was ill, although she stayed in bed.",
      "wrong": 3,
      "answers": [
       "so"
      ]
     }
-   ]
+   ],
+   "subtitle": "Falsches Verbindungswort"
   },
   {
    "format": "match",
@@ -662,7 +1505,347 @@
      "left": "Speak louder",
      "right": "so that everyone can hear you."
     }
+   ],
+   "subtitle": "Sätze verbinden"
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Satz, zwei Teile",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I was hungry, so I made a sandwich.",
+    "Because the court is wet, we can't play tennis.",
+    "Although she hadn't revised, she passed the test.",
+    "Before you leave the room, close all the windows.",
+    "He saved his money so that he could buy a skateboard."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Satzanfänge mit Komma",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "However, the weather soon changed.",
+    "Despite the rain, the children played outside.",
+    "As a result, many shops had to close.",
+    "On the other hand, a car is very expensive.",
+    "In spite of his injury, he finished the race."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Mit anderem Wort",
+   "instruction": "Verbinde die Sätze mit dem Wort in Klammern und schreibe alles neu.",
+   "items": [
+    {
+     "task": "It was raining. We went for a walk. (although)",
+     "answers": [
+      "Although it was raining, we went for a walk.",
+      "We went for a walk although it was raining."
+     ]
+    },
+    {
+     "task": "I was tired. I went to bed early. (so)",
+     "answers": [
+      "I was tired, so I went to bed early."
+     ]
+    },
+    {
+     "task": "He couldn't come. He was ill. (because)",
+     "answers": [
+      "He couldn't come because he was ill.",
+      "Because he was ill, he couldn't come."
+     ]
+    },
+    {
+     "task": "The traffic was heavy. We arrived on time. (despite)",
+     "answers": [
+      "Despite the heavy traffic, we arrived on time.",
+      "We arrived on time despite the heavy traffic.",
+      "Despite the traffic being heavy, we arrived on time.",
+      "We arrived on time despite the traffic being heavy."
+     ]
+    },
+    {
+     "task": "Hurry up. You'll miss the bus. (or)",
+     "answers": [
+      "Hurry up, or you'll miss the bus.",
+      "Hurry up or you will miss the bus."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Ich mag Hunde, aber ich habe Angst vor Pferden.",
+     "answers": [
+      "I like dogs, but I'm afraid of horses.",
+      "I like dogs, but I'm scared of horses.",
+      "I like dogs but I am frightened of horses."
+     ]
+    },
+    {
+     "task": "Obwohl es spät war, war er nicht müde.",
+     "answers": [
+      "Although it was late, he wasn't tired.",
+      "Even though it was late, he wasn't tired.",
+      "Though it was late, he wasn't tired.",
+      "He wasn't tired although it was late.",
+      "He wasn't tired even though it was late."
+     ]
+    },
+    {
+     "task": "Wir blieben wegen des Schnees zu Hause.",
+     "answers": [
+      "We stayed at home because of the snow.",
+      "We stayed home because of the snow.",
+      "Because of the snow, we stayed at home.",
+      "Because of the snow, we stayed home.",
+      "We stayed at home due to the snow.",
+      "We stayed home due to the snow."
+     ]
+    },
+    {
+     "task": "Sie lernt Spanisch, damit sie mit ihrer Oma sprechen kann.",
+     "answers": [
+      "She's learning Spanish so that she can talk to her grandma.",
+      "She is learning Spanish so that she can speak to her grandma.",
+      "She learns Spanish so that she can talk to her grandma.",
+      "She learns Spanish so that she can speak to her grandma.",
+      "She's learning Spanish so she can talk to her grandma.",
+      "She's learning Spanish so she can speak to her grandma.",
+      "She is learning Spanish so that she can speak with her grandma.",
+      "She is learning Spanish so that she can talk with her grandma."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Konjunktion oder Präposition?",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "We couldn't sleep because the noise.",
+     "wrong": 3,
+     "answers": [
+      "because of",
+      "due to",
+      "owing to",
+      "on account of"
+     ]
+    },
+    {
+     "sentence": "Despite he had a cold, he sang in the concert.",
+     "wrong": 0,
+     "answers": [
+      "Although",
+      "Though",
+      "Even though"
+     ]
+    },
+    {
+     "sentence": "They went swimming in spite the cold water.",
+     "wrong": 5,
+     "answers": [
+      "of the"
+     ]
+    },
+    {
+     "sentence": "Despite of the heat, they went running.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Despite",
+      "In spite of"
+     ]
+    },
+    {
+     "sentence": "She speaks French as well than Italian.",
+     "wrong": 5,
+     "answers": [
+      "as"
+     ]
+    },
+    {
+     "sentence": "You can't vote if you are 18.",
+     "wrong": 3,
+     "answers": [
+      "unless",
+      "until",
+      "before"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Wie geht es weiter?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "I set two alarms",
+     "right": "so that I wouldn't oversleep."
+    },
+    {
+     "left": "The path was blocked;",
+     "right": "therefore, we took another route."
+    },
+    {
+     "left": "He is very shy,",
+     "right": "whereas his sister loves talking."
+    },
+    {
+     "left": "You can stay up",
+     "right": "as long as you're quiet."
+    },
+    {
+     "left": "She went to work",
+     "right": "in spite of her cold."
+    },
+    {
+     "left": "Not only did it rain,",
+     "right": "but it also hailed."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Was drückt das Wort aus?",
+   "instruction": "Sortiere die Verbindungswörter nach ihrer Bedeutung.",
+   "categories": [
+    "Gegensatz",
+    "Grund",
+    "Folge",
+    "Ergänzung"
+   ],
+   "items": [
+    {
+     "text": "however",
+     "cat": 0
+    },
+    {
+     "text": "whereas",
+     "cat": 0
+    },
+    {
+     "text": "nevertheless",
+     "cat": 0
+    },
+    {
+     "text": "because",
+     "cat": 1
+    },
+    {
+     "text": "due to",
+     "cat": 1
+    },
+    {
+     "text": "therefore",
+     "cat": 2
+    },
+    {
+     "text": "as a result",
+     "cat": 2
+    },
+    {
+     "text": "consequently",
+     "cat": 2
+    },
+    {
+     "text": "moreover",
+     "cat": 3
+    },
+    {
+     "text": "furthermore",
+     "cat": 3
+    },
+    {
+     "text": "what is more",
+     "cat": 3
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Satz oder Nomen danach?",
+   "instruction": "Folgt ein ganzer Satz oder ein Nomen?",
+   "categories": [
+    "+ ganzer Satz",
+    "+ Nomen"
+   ],
+   "items": [
+    {
+     "text": "although",
+     "cat": 0
+    },
+    {
+     "text": "despite",
+     "cat": 1
+    },
+    {
+     "text": "because",
+     "cat": 0
+    },
+    {
+     "text": "because of",
+     "cat": 1
+    },
+    {
+     "text": "even though",
+     "cat": 0
+    },
+    {
+     "text": "in spite of",
+     "cat": 1
+    },
+    {
+     "text": "unless",
+     "cat": 0
+    },
+    {
+     "text": "due to",
+     "cat": 1
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "and, but, or, so",
+   "because, when, before, after"
+  ],
+  "mittel": [
+   "",
+   "",
+   "although oder despite?",
+   "Folge und Ergänzung"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Formelle Verbindungen",
+   "Bedingung, Zweck, Zeit"
+  ],
+  "profi": [
+   "",
+   "Mehr als ein Wort"
+  ]
+ }
 }

@@ -8,56 +8,86 @@
    "question": "What is the motion of the debate?",
    "options": [
     "Teenagers should be allowed to leave school at sixteen",
-    "Parents should have the final say on education and career",
-    "University should be free for everybody",
+    "Parents should have the last word on education and careers",
+    "University should be completely free for everybody",
     "Parents should not give their children any advice"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Which argument does Daniel use?",
+   "question": "Why does Daniel say he has changed his mind about five times?",
    "options": [
-    "Teenagers always know exactly what they want",
-    "Parents have experience and responsibility",
-    "Parents never pay for their children's education",
-    "Careers are not important for happiness"
+    "To show that he knows a lot about jobs",
+    "To show that teenagers are often unsure",
+    "To show that his parents are very strict",
+    "To show that most careers are boring"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What example does Priya give?",
+   "question": "Which of these is one of Daniel's reasons?",
    "options": [
-    "Her brother who became a doctor",
-    "Her cousin who studied law against his wishes",
-    "Her mother who changed jobs when she was forty",
-    "Her teacher who left the school"
+    "Parents are always right",
+    "Parents carry the responsibility",
+    "Parents have more free time",
+    "Schools give bad advice"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What point does Hannah make?",
+   "question": "What happened to Priya's cousin?",
    "options": [
-    "Only rich teenagers could really choose",
-    "Parents should always decide in the end",
-    "University is much too easy nowadays",
-    "Teachers should decide about careers"
+    "He became a famous lawyer",
+    "He was unhappy in law and is now starting again",
+    "He refused to study",
+    "He left school early"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
-   "question": "What is the difference between the speakers' final sentences?",
+   "question": "What does Priya say parents should do?",
    "options": [
-    "There is no difference between them",
-    "Daniel: listen to parents; Priya: decide yourself",
-    "Both want teenagers to ignore their parents completely",
-    "Priya agrees with Daniel's final sentence completely"
+    "Stay out of the matter completely",
+    "Offer advice without making the decision",
+    "Choose the university for their children",
+    "Only pay if they agree with the choice"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What problem does Hannah see in Daniel's argument?",
+   "options": [
+    "It is too long",
+    "Freedom of choice would depend on family money",
+    "It ignores teachers",
+    "It would make studying much more expensive"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Daniel react to Hannah's question?",
+   "options": [
+    "He ignores it",
+    "He hesitates and then defends his view",
+    "He says that the question is unfair to him",
+    "He asks Priya to answer"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does Priya mention app developers?",
+   "options": [
+    "She wants to become one",
+    "To show that new jobs appear which parents could not foresee",
+    "To show that jobs with computers are always the ones that pay best",
+    "Her cousin is one"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Daniel has changed his career plans several times.",
+   "question": "Daniel argues in favour of the motion.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Priya's cousin is now a lawyer.",
+   "question": "Priya's cousin was happy working in the law firm.",
    "options": [
     "richtig",
     "falsch",
@@ -75,25 +105,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Priya thinks parents should not give any advice.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "Hannah asks Priya a question.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "Priya says jobs change faster than ever.",
+   "question": "Priya's cousin is now training to teach young children.",
    "options": [
     "richtig",
     "falsch",
@@ -102,7 +114,25 @@
    "correctIndex": 0
   },
   {
-   "question": "The audience at home can vote until midnight.",
+   "question": "Priya believes parents should not comment on career choices at all.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Hannah is Priya's sister.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Priya thinks that parents' ideas of the job market may be out of date.",
    "options": [
     "richtig",
     "falsch",
@@ -119,6 +149,48 @@
   {
    "question": "Whose arguments convince you more? Give reasons.",
    "sample": "I find Priya's arguments more convincing, because a career is something you have to live with every day, and only the person concerned can know what motivates them. Daniel is right that parents have experience and that teenagers often change their minds, but this is an argument for good advice, not for parents having the final say. The best solution is an open conversation in which both sides listen."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "to have the final say",
+   "de": "das letzte Wort haben"
+  },
+  {
+   "en": "career",
+   "de": "Laufbahn, Beruf"
+  },
+  {
+   "en": "to argue",
+   "de": "argumentieren"
+  },
+  {
+   "en": "responsibility",
+   "de": "Verantwortung"
+  },
+  {
+   "en": "to disagree",
+   "de": "anderer Meinung sein"
+  },
+  {
+   "en": "miserable",
+   "de": "todunglücklich"
+  },
+  {
+   "en": "to retrain",
+   "de": "umschulen"
+  },
+  {
+   "en": "to drop out",
+   "de": "(die Schule) abbrechen"
+  },
+  {
+   "en": "advice",
+   "de": "Rat"
+  },
+  {
+   "en": "fairness",
+   "de": "Fairness"
   }
  ]
 }

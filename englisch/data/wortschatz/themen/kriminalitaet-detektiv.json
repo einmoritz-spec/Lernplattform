@@ -5,12 +5,12 @@
   {
    "en": "crime",
    "de": "Verbrechen",
-   "example": "[Crime] has fallen in our town."
+   "example": "There is very little [crime] in our quiet village."
   },
   {
    "en": "criminal",
    "de": "Verbrecher(in)",
-   "example": "The [criminal] was caught."
+   "example": "The police finally caught the dangerous [criminal]."
   },
   {
    "en": "thief",
@@ -119,13 +119,93 @@
   },
   {
    "en": "mystery",
-   "de": "Rätsel, Krimi",
+   "de": "Rätsel, Geheimnis",
    "example": "The disappearance remains a [mystery]."
   },
   {
    "en": "to solve",
    "de": "lösen",
    "example": "She [solved] the case."
+  },
+  {
+   "en": "to commit a crime",
+   "de": "eine Straftat begehen",
+   "example": "People who [commit a crime] can be sent to prison."
+  },
+  {
+   "en": "theft",
+   "de": "Diebstahl",
+   "example": "Bike [theft] is a big problem in many cities."
+  },
+  {
+   "en": "burglary",
+   "de": "Einbruch",
+   "example": "There was a [burglary] next door while they were on holiday."
+  },
+  {
+   "en": "robbery",
+   "de": "Raubüberfall",
+   "example": "The bank [robbery] only took three minutes."
+  },
+  {
+   "en": "shoplifting",
+   "de": "Ladendiebstahl",
+   "example": "[Shoplifting] means taking things from a shop without paying."
+  },
+  {
+   "en": "murder",
+   "de": "Mord",
+   "example": "The detective is trying to solve a [murder]."
+  },
+  {
+   "en": "to escape",
+   "de": "entkommen, fliehen",
+   "example": "The thief managed to [escape] through a back window."
+  },
+  {
+   "en": "to chase",
+   "de": "verfolgen, jagen",
+   "example": "The dog started to [chase] the man down the street."
+  },
+  {
+   "en": "to question",
+   "de": "befragen, verhören",
+   "example": "The police want to [question] everyone who was in the building."
+  },
+  {
+   "en": "to confess",
+   "de": "gestehen",
+   "example": "In the end he had to [confess] that he had taken the money."
+  },
+  {
+   "en": "to accuse",
+   "de": "beschuldigen",
+   "example": "You can't [accuse] someone of stealing without any proof."
+  },
+  {
+   "en": "to get caught",
+   "de": "erwischt werden",
+   "example": "Shoplifters often [get caught] because of the cameras."
+  },
+  {
+   "en": "footprint",
+   "de": "Fußabdruck",
+   "example": "There was a muddy [footprint] under the window."
+  },
+  {
+   "en": "security camera",
+   "de": "Überwachungskamera",
+   "example": "The [security camera] filmed the man leaving the shop."
+  },
+  {
+   "en": "prisoner",
+   "de": "Häftling, Gefangene(r)",
+   "example": "The [prisoner] was allowed one visitor a week."
+  },
+  {
+   "en": "handcuffs",
+   "de": "Handschellen",
+   "example": "The police officer put the man in [handcuffs] and led him to the car."
   }
  ]
 }

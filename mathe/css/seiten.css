@@ -901,3 +901,13 @@ body[data-seite="start"] .bereich-karte { background: rgba(255, 255, 255, .85); 
 .fit-ende h1, .fit-ende p { margin: 0; }
 .lo-weg { gap: 6px; text-decoration: none; color: var(--akzent, #4338ca); border-color: currentColor; } .lo-weg svg { width: 15px; height: 15px; }
 .lo-grund .segment [data-tip]::after { right: auto; left: 50%; transform: translateX(-50%); }
+
+/* Werkzeuge auf der Themenseite stehen mit Namen unter dem Titel */
+.wz-knoepfe.mit-text { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.wz-knoepfe.mit-text .wz-knopf { display: inline-flex; align-items: center; gap: 7px; width: auto; height: 36px; padding: 0 13px; font-size: 13.5px; font-weight: 650; color: var(--text); }
+.wz-knoepfe.mit-text .wz-knopf .ic { color: var(--farbe); }
+@media (pointer: coarse) { .wz-knoepfe.mit-text .wz-knopf { height: 42px; } }
+.tb-werkzeuge { flex-wrap: wrap; }
+.tb-werkzeuge .wz-knoepfe.mit-text { margin: 0; gap: 6px; flex: 0 1 auto; }
+.tb-werkzeuge .wz-knoepfe.mit-text .wz-knopf { width: auto; height: 32px; padding: 0 11px; gap: 6px; font-size: 13px; color: #475569; border-radius: 999px; }
+@media (pointer: coarse) { .tb-werkzeuge .wz-knoepfe.mit-text .wz-knopf { height: 38px; } }

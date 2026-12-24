@@ -3,12 +3,71 @@
 
 import { texZuEingabe } from '../core/texzueingabe.js';
 
+// Inhalt der Klammer ab s[i] === '{' und die Stelle danach
+function gruppe(s, i) {
+  for (let j = i, tiefe = 0; j < s.length; j++) {
+    if (s[j] === '{') tiefe++;
+    else if (s[j] === '}' && --tiefe === 0) return [s.slice(i + 1, j), j + 1];
+  }
+  return [s.slice(i + 1), s.length];
+}
+// Befehl mit 1 oder 2 Klammern ersetzen, z. B. \frac{a}{b}
+function ersetze(s, muster, anzahl, bauen) {
+  for (let m, runde = 0; runde < 200 && (m = muster.exec(s)); runde++) {
+    const teile = [];
+    let i = m.index + m[0].length;
+    for (let k = 0; k < anzahl; k++) {
+      while (s[i] === ' ') i++;
+      const [inhalt, weiter] = s[i] === '{' ? gruppe(s, i) : [s[i] || '', i + 1];
+      teile.push(inhalt); i = weiter;
+    }
+    s = s.slice(0, m.index) + bauen(...teile) + s.slice(i);
+  }
+  return s;
+}
+const ZEICHEN = {
+  approx: '≈', le: '≤', leq: '≤', ge: '≥', geq: '≥', ne: '≠', neq: '≠', cdot: '·', times: '×', div: ':', pm: '±', mp: '∓', mid: '|', vert: '|', lvert: '|', rvert: '|',
+  to: '→', Rightarrow: '⇒', Leftrightarrow: '⇔', leftrightarrow: '↔', infty: '∞', in: '∈', notin: '∉', sim: '~', dots: '…', cdots: '…', ldots: '…', circ: '°',
+  alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', mu: 'μ', sigma: 'σ', varphi: 'φ', pi: 'π', sum: 'Σ', int: '∫', Delta: 'Δ',
+};
+const einfach = (t) => /^-?([\d,.]+|[a-zA-Zπ])$/.test(t.trim());
+const huelle = (t) => (einfach(t) ? t.trim() : `(${t.trim()})`);
+
+// Lesbarer Text für alles, was sich nicht als Eingabe schreiben lässt (Matrizen, ≈, Text in Formeln …)
+function lesbar(tex) {
+  let s = String(tex)
+    .replace(/\\\\/g, '⏎') // Zeilenwechsel zuerst merken
+    .replace(/\\(left|right|displaystyle|textstyle|scriptstyle)(?![a-zA-Z])/g, '')
+    .replace(/\{,\}/g, ',')
+    .replace(/\\mathbb\{L\}/g, 'L').replace(/\\mathbb\{R\}/g, 'ℝ')
+    .replace(/\\\{/g, '⦃').replace(/\\\}/g, '⦄')
+    .replace(/\\hat\{=\}/g, '≙')
+    .replace(/\\begin\{array\}\{[^}]*\}/g, '\\begin{array}')
+    .replace(/\\%/g, '%').replace(/\\[,;:! ]/g, ' ').replace(/\\q?quad(?![a-zA-Z])/g, '  ');
+  // Matrizen und untereinander stehende Zeilen
+  s = s.replace(/\\begin\{([a-zA-Z]+)\}([\s\S]*?)\\end\{\1\}/g, (_, art, innen) => {
+    const zeilen = innen.split('⏎').map((z) => z.trim()).filter(Boolean);
+    if (art === 'pmatrix' || art === 'bmatrix') return `(${zeilen.map((z) => z.split('&').map((x) => x.trim()).join(' ')).join('; ')})`;
+    return zeilen.map((z) => z.replace(/&/g, ' ')).join('; ');
+  });
+  s = ersetze(s, /\\[dt]?frac(?![a-zA-Z])/, 2, (a, b) => `${huelle(a)}/${huelle(b)}`);
+  s = ersetze(s, /\\binom(?![a-zA-Z])/, 2, (a, b) => `(${a} über ${b})`);
+  s = ersetze(s, /\\sqrt(?![a-zA-Z])/, 1, (a) => `√${huelle(a)}`);
+  s = ersetze(s, /\\(text|mathrm|vec|overrightarrow|operatorname)(?![a-zA-Z])/, 1, (a) => a);
+  s = ersetze(s, /\\overline(?![a-zA-Z])/, 1, (a) => (/^\d+$/.test(a) ? [...a].map((z) => `${z}\u0305`).join('') : `nicht ${a}`));
+  return s
+    .replace(/\^\s*\{?\\circ\}?/g, '°')
+    .replace(/\\([a-zA-Z]+)/g, (_, w) => ZEICHEN[w] ?? w)
+    .replace(/\^\{([^{}]*)\}/g, (_, e) => (einfach(e) ? `^${e}` : `^(${e})`))
+    .replace(/[{}]/g, '').replace(/⦃/g, '{').replace(/⦄/g, '}')
+    .replace(/⏎/g, '; ').replace(/\\/g, '').replace(/\s+/g, ' ').trim();
+}
+
 // LaTeX → Eingabetext; Brüche vor einer Variablen in Klammern, damit 1/4x nicht als 1/(4x) gelesen wird
 export function formelText(tex) {
-  let s = texZuEingabe(tex);
-  if (!s) {
-    s = String(tex).replace(/\\(left|right|displaystyle|mathrm|,|;|!|quad)/g, ' ').replace(/\\cdot/g, '·').replace(/[{}]/g, '').replace(/\\/g, '').replace(/\s+/g, ' ').trim();
-  }
+  // gemischte Zahl 1 7/12 als 19/12, sonst würde 17/12 oder 1 · 7/12 daraus
+  const ganz = String(tex).replace(/(^|[^\d\w{}^,.])(\d+)\s*\\[dt]?frac\{(\d+)\}\{(\d+)\}/g, (_, v, g, z, n) => `${v}\\frac{${+g * +n + +z}}{${n}}`);
+  const s = texZuEingabe(ganz) || lesbar(ganz);
   return s
     .replace(/(^|[^\w.,)])(\d+(?:[.,]\d+)?)\/(\d+(?:[.,]\d+)?)(?=\s*[a-zA-Zπ(√])/g, '$1($2/$3)')
     .replace(/\s*\*\s*/g, '·')

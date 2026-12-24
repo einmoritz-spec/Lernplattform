@@ -13,7 +13,9 @@
       "Never have I seen such a sunset",
       "Never have I seen a sunset like this",
       "Never before have I seen such a sunset",
-      "Never have I seen a sunset like that"
+      "Never have I seen a sunset like that",
+      "Never before have I seen a sunset like this",
+      "Never before have I seen a sunset like that"
      ]
     },
     {
@@ -26,7 +28,8 @@
     {
      "task": "Was ich wirklich brauche, ist mehr Zeit.",
      "answers": [
-      "What I really need is more time"
+      "What I really need is more time",
+      "The thing I really need is more time"
      ]
     },
     {
@@ -35,7 +38,21 @@
       "Not only did he win the match, but he also set a record",
       "Not only did he win the game, but he also set a record",
       "Not only did he win the match but he also set a record",
-      "He not only won the match but also set a record"
+      "He not only won the match but also set a record",
+      "Not only did he win the match, he also set a record",
+      "Not only did he win the match, he also set a new record",
+      "Not only did he win the match, but he also set a new record",
+      "Not only did he win the game, he also set a record",
+      "Not only did he win the game, he also set a new record",
+      "Not only did he win the game, but he also set a new record",
+      "He didn't only win the match, but he also set a record",
+      "He didn't only win the match, but he also set a new record",
+      "He didn't only win the match, he also set a record",
+      "He didn't only win the match, he also set a new record",
+      "He didn't only win the game, but he also set a record",
+      "He didn't only win the game, but he also set a new record",
+      "He didn't only win the game, he also set a record",
+      "He didn't only win the game, he also set a new record"
      ]
     },
     {
@@ -43,7 +60,11 @@
      "answers": [
       "I did call you",
       "I really did call you",
-      "I did really call you"
+      "I did really call you",
+      "I really did ring you",
+      "I really did phone you",
+      "I did ring you",
+      "I did phone you"
      ]
     },
     {
@@ -61,7 +82,19 @@
       "Hardly had we arrived when it started to rain",
       "Hardly had we arrived when it began to rain",
       "No sooner had we arrived than it started to rain",
-      "No sooner had we arrived than it began to rain"
+      "No sooner had we arrived than it began to rain",
+      "Scarcely had we arrived when it started to rain",
+      "Scarcely had we arrived when it started raining",
+      "Scarcely had we arrived when it began to rain",
+      "Scarcely had we arrived when it began raining",
+      "Barely had we arrived when it started to rain",
+      "Barely had we arrived when it started raining",
+      "Barely had we arrived when it began to rain",
+      "Barely had we arrived when it began raining",
+      "Hardly had we arrived when it started raining",
+      "Hardly had we arrived when it began raining",
+      "No sooner had we arrived than it started raining",
+      "No sooner had we arrived than it began raining"
      ]
     },
     {
@@ -71,7 +104,26 @@
       "All I want is some peace and quiet",
       "All I want is a little peace",
       "All I want is some peace",
-      "All I want is a bit of peace and quiet"
+      "All I want is a bit of peace and quiet",
+      "All that I want is a bit of peace",
+      "All that I want is a bit of peace and quiet",
+      "All that I want is a bit of rest",
+      "All that I want is a bit of quiet",
+      "All that I want is a little peace",
+      "All that I want is a little peace and quiet",
+      "All that I want is a little rest",
+      "All that I want is a little quiet",
+      "All that I want is some peace",
+      "All that I want is some peace and quiet",
+      "All that I want is some rest",
+      "All that I want is some quiet",
+      "All I want is a bit of rest",
+      "All I want is a bit of quiet",
+      "All I want is a little peace and quiet",
+      "All I want is a little rest",
+      "All I want is a little quiet",
+      "All I want is some rest",
+      "All I want is some quiet"
      ]
     }
    ]
@@ -85,7 +137,13 @@
       "Rarely have I seen anything so beautiful",
       "Seldom have I seen anything so beautiful",
       "Rarely have I seen something so beautiful",
-      "Seldom have I seen something so beautiful"
+      "Seldom have I seen something so beautiful",
+      "Rarely have I seen anything as beautiful as this",
+      "Rarely have I seen something as beautiful as this",
+      "Seldom have I seen anything as beautiful as this",
+      "Seldom have I seen something as beautiful as this",
+      "Rarely have I seen such a beautiful thing",
+      "Seldom have I seen such a beautiful thing"
      ]
     },
     {
@@ -94,7 +152,39 @@
       "Only when I got home did I notice the mistake",
       "Only when I came home did I notice the mistake",
       "Only when I got home did I realise the mistake",
-      "Not until I got home did I notice the mistake"
+      "Not until I got home did I notice the mistake",
+      "Only when I got home did I notice my mistake",
+      "Only when I got home did I realise my mistake",
+      "Only when I got home did I spot the mistake",
+      "Only when I got home did I spot my mistake",
+      "Only when I came home did I notice my mistake",
+      "Only when I came home did I realise the mistake",
+      "Only when I came home did I realise my mistake",
+      "Only when I came home did I spot the mistake",
+      "Only when I came home did I spot my mistake",
+      "Only when I arrived home did I notice the mistake",
+      "Only when I arrived home did I notice my mistake",
+      "Only when I arrived home did I realise the mistake",
+      "Only when I arrived home did I realise my mistake",
+      "Only when I arrived home did I spot the mistake",
+      "Only when I arrived home did I spot my mistake",
+      "Not until I got home did I notice my mistake",
+      "Not until I got home did I realise the mistake",
+      "Not until I got home did I realise my mistake",
+      "Not until I got home did I spot the mistake",
+      "Not until I got home did I spot my mistake",
+      "Not until I came home did I notice the mistake",
+      "Not until I came home did I notice my mistake",
+      "Not until I came home did I realise the mistake",
+      "Not until I came home did I realise my mistake",
+      "Not until I came home did I spot the mistake",
+      "Not until I came home did I spot my mistake",
+      "Not until I arrived home did I notice the mistake",
+      "Not until I arrived home did I notice my mistake",
+      "Not until I arrived home did I realise the mistake",
+      "Not until I arrived home did I realise my mistake",
+      "Not until I arrived home did I spot the mistake",
+      "Not until I arrived home did I spot my mistake"
      ]
     },
     {
@@ -103,7 +193,9 @@
       "On no account will I give up",
       "Under no circumstances will I give up",
       "In no way will I give up",
-      "No way will I give up"
+      "No way will I give up",
+      "On no account am I going to give up",
+      "Under no circumstances am I going to give up"
      ]
     },
     {
@@ -123,7 +215,18 @@
       "Scarcely had the match started when the first goal was scored",
       "No sooner had the match started than the first goal was scored",
       "Hardly had the game started when the first goal was scored",
-      "No sooner had the game started than the first goal was scored"
+      "No sooner had the game started than the first goal was scored",
+      "Hardly had the match begun when the first goal was scored",
+      "Hardly had the match kicked off when the first goal was scored",
+      "Hardly had the game begun when the first goal was scored",
+      "Hardly had the game kicked off when the first goal was scored",
+      "Scarcely had the match begun when the first goal was scored",
+      "Scarcely had the match kicked off when the first goal was scored",
+      "Scarcely had the game started when the first goal was scored",
+      "Scarcely had the game begun when the first goal was scored",
+      "Scarcely had the game kicked off when the first goal was scored",
+      "No sooner had the match begun than the first goal was scored",
+      "No sooner had the game begun than the first goal was scored"
      ]
     }
    ]
@@ -141,7 +244,9 @@
     {
      "task": "Was mich überrascht hat, war ihre Reaktion.",
      "answers": [
-      "What surprised me was her reaction"
+      "What surprised me was her reaction",
+      "What surprised me was how she reacted",
+      "What surprised me was her response"
      ]
     },
     {
@@ -151,13 +256,19 @@
       "It is not money that makes me happy",
       "It's not money that makes me happy",
       "It isn't the money that makes me happy",
-      "It's not the money that makes me happy"
+      "It's not the money that makes me happy",
+      "It is not money which makes me happy",
+      "It is not the money that makes me happy",
+      "It is not the money which makes me happy",
+      "It's not money which makes me happy",
+      "It's not the money which makes me happy"
      ]
     },
     {
      "task": "Was wir jetzt brauchen, ist ein guter Plan.",
      "answers": [
-      "What we need now is a good plan"
+      "What we need now is a good plan",
+      "A good plan is what we need now"
      ]
     },
     {
@@ -176,7 +287,131 @@
       "It wasn't until yesterday that I found out about it",
       "It was only yesterday that I heard about it",
       "It was only yesterday that I learned about it",
-      "It was only yesterday that I learnt about it"
+      "It was only yesterday that I learnt about it",
+      "It was only yesterday that I found out of it",
+      "It was only yesterday that I heard of it",
+      "It was only yesterday that I learnt of it",
+      "It was just yesterday that I found out about it",
+      "It was just yesterday that I found out of it",
+      "It was just yesterday that I heard about it",
+      "It was just yesterday that I heard of it",
+      "It was just yesterday that I learnt about it",
+      "It was just yesterday that I learnt of it"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hervorheben mit allen Mitteln",
+   "items": [
+    {
+     "task": "Niemals zuvor hatte er eine solche Angst verspürt.",
+     "answers": [
+      "Never before had he felt such fear",
+      "Never before had he experienced such fear",
+      "Never before had he been so afraid",
+      "Never before had he been so scared",
+      "Never before had he been so frightened"
+     ]
+    },
+    {
+     "task": "Erst nach der Prüfung konnte sie wieder ruhig schlafen.",
+     "answers": [
+      "Only after the exam was she able to sleep peacefully again",
+      "Only after the exam was she able to sleep soundly again",
+      "Only after the exam was she able to sleep well again",
+      "Only after the exam could she sleep peacefully again",
+      "Only after the exam could she sleep soundly again",
+      "Only after the exam could she sleep well again",
+      "Not until after the exam was she able to sleep peacefully again",
+      "Not until after the exam was she able to sleep soundly again",
+      "Not until after the exam was she able to sleep well again",
+      "Not until after the exam could she sleep peacefully again",
+      "Not until after the exam could she sleep soundly again",
+      "Not until after the exam could she sleep well again",
+      "Not until the exam was over was she able to sleep peacefully again",
+      "Not until the exam was over was she able to sleep soundly again",
+      "Not until the exam was over was she able to sleep well again",
+      "Not until the exam was over could she sleep peacefully again",
+      "Not until the exam was over could she sleep soundly again",
+      "Not until the exam was over could she sleep well again"
+     ]
+    },
+    {
+     "task": "Es ist die Ungewissheit, die mir am meisten Sorgen macht.",
+     "answers": [
+      "It is the uncertainty that worries me most",
+      "It is the uncertainty that worries me the most",
+      "It is the uncertainty which worries me most",
+      "It is the uncertainty which worries me the most"
+     ]
+    },
+    {
+     "task": "Was die Stadt wirklich braucht, sind bezahlbare Wohnungen.",
+     "answers": [
+      "What the town really needs is affordable housing",
+      "What the town really needs is affordable flats",
+      "What the town really needs is affordable homes",
+      "What the town really needs are affordable housing",
+      "What the town really needs are affordable flats",
+      "What the town really needs are affordable homes",
+      "What the city really needs is affordable housing",
+      "What the city really needs is affordable flats",
+      "What the city really needs is affordable homes",
+      "What the city really needs are affordable housing",
+      "What the city really needs are affordable flats",
+      "What the city really needs are affordable homes"
+     ]
+    },
+    {
+     "task": "Er sieht wirklich müde aus. (betont, ohne „really“)",
+     "answers": [
+      "He does look tired"
+     ]
+    },
+    {
+     "task": "So schnell lief er, dass niemand ihn einholen konnte. (Beginne mit So fast.)",
+     "answers": [
+      "So fast did he run that nobody could catch him",
+      "So fast did he run that nobody could catch up with him",
+      "So fast did he run that nobody was able to catch him",
+      "So fast did he run that nobody was able to catch up with him",
+      "So fast did he run that no one could catch him",
+      "So fast did he run that no one could catch up with him",
+      "So fast did he run that no one was able to catch him",
+      "So fast did he run that no one was able to catch up with him"
+     ]
+    },
+    {
+     "task": "Wenig wussten sie, was sie erwartete.",
+     "answers": [
+      "Little did they know what was waiting for them",
+      "Little did they know what awaited them",
+      "Little did they know what was in store for them",
+      "Little did they know what to expect",
+      "Little did they know what lay ahead"
+     ]
+    },
+    {
+     "task": "Nicht ein einziges Mal hat sie sich entschuldigt.",
+     "answers": [
+      "Not once has she apologised",
+      "Not once has she apologise",
+      "Not once did she apologised",
+      "Not once did she apologise",
+      "Not a single time has she apologised",
+      "Not a single time did she apologise"
+     ]
+    },
+    {
+     "task": "Erst gestern Abend rief sie zurück. (Beginne mit It was not until.)",
+     "answers": [
+      "It was not until yesterday evening that she called back",
+      "It was not until yesterday evening that she rang back",
+      "It was not until yesterday evening that she phoned back",
+      "It was not until last night that she called back",
+      "It was not until last night that she rang back",
+      "It was not until last night that she phoned back"
      ]
     }
    ]

@@ -49522,5 +49522,143 @@
       "verlag": "Ernst Reinhardt Verlag",
       "auflage": "3., überarb. Aufl."
     }
+  },
+  {
+    "id": "sstinte",
+    "kurz": "SimplyScience: Tintenblumen",
+    "titel": "Tintenblumen – aus weiss wird farbig",
+    "autoren": "",
+    "verlag": "SimplyScience Stiftung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.simplyscience.ch/fileadmin/user_upload/files/content/Bilder_Import/Experimente/Tintenblumen/Tintenblumen.pdf",
+    "apa": {
+      "org": "SimplyScience Stiftung",
+      "url": "https://www.simplyscience.ch/fileadmin/user_upload/files/content/Bilder_Import/Experimente/Tintenblumen/Tintenblumen.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "sskeim",
+    "kurz": "SimplyScience: Kartoffelkeimling",
+    "titel": "Kartoffelkeimling auf Irrwegen – findet er zum Licht?",
+    "autoren": "",
+    "verlag": "SimplyScience Stiftung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.simplyscience.ch/fileadmin/user_upload/files/content/Kids/Experimente/Kartoffelkeimling/Kartoffelkeimling_auf_Irrwegen_Anleitung.pdf",
+    "apa": {
+      "org": "SimplyScience Stiftung",
+      "url": "https://www.simplyscience.ch/fileadmin/user_upload/files/content/Kids/Experimente/Kartoffelkeimling/Kartoffelkeimling_auf_Irrwegen_Anleitung.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "ssfarben",
+    "kurz": "SimplyScience: Wandernde Farben",
+    "titel": "Wandernde Farben",
+    "autoren": "",
+    "verlag": "SimplyScience Stiftung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.simplyscience.ch/fileadmin/user_upload/files/content/Kids/Experimente/Wandernde_Farben/Wandernde_Farben_Regenbogen_Anleitung.pdf",
+    "apa": {
+      "org": "SimplyScience Stiftung",
+      "url": "https://www.simplyscience.ch/fileadmin/user_upload/files/content/Kids/Experimente/Wandernde_Farben/Wandernde_Farben_Regenbogen_Anleitung.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "vcifilz",
+    "kurz": "VCI Nord: Schwarzer Filzstift",
+    "titel": "Das Geheimnis des schwarzen Filzstifts",
+    "autoren": "",
+    "verlag": "Verband der Chemischen Industrie, Landesverband Nord",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.vci-nord.de/fileadmin/vci-nord/Bilder/bildung/Das_Geheimnis_des_schwarzen_Filzstifts.pdf",
+    "apa": {
+      "org": "Verband der Chemischen Industrie, Landesverband Nord",
+      "url": "https://www.vci-nord.de/fileadmin/vci-nord/Bilder/bildung/Das_Geheimnis_des_schwarzen_Filzstifts.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "ubtchrom",
+    "kurz": "Uni Bayreuth: Chromatographie",
+    "titel": "Experimente für Kinder: Chromatographie von Alltagsgegenständen",
+    "autoren": "",
+    "verlag": "Universität Bayreuth, Didaktik der Chemie",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://daten.didaktikchemie.uni-bayreuth.de/experimente/Kinder/PDF/Chromatographie.pdf",
+    "apa": {
+      "org": "Universität Bayreuth, Didaktik der Chemie",
+      "url": "https://daten.didaktikchemie.uni-bayreuth.de/experimente/Kinder/PDF/Chromatographie.pdf"
+    },
+    "leser": true
+  },
+  {
+    "id": "hwballon",
+    "kurz": "Hilfswerk: Luftballonrakete",
+    "titel": "Luftballonrakete",
+    "autoren": "",
+    "verlag": "Hilfswerk Österreich",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hilfswerk.at/fileadmin/storage/global/Bilder/Brosch%C3%BCren_Hand-in-Hand/MINT/Experimente/Luft_mittel_Luftballonrakete.pdf",
+    "apa": {
+      "org": "Hilfswerk Österreich",
+      "url": "https://www.hilfswerk.at/fileadmin/storage/global/Bilder/Brosch%C3%BCren_Hand-in-Hand/MINT/Experimente/Luft_mittel_Luftballonrakete.pdf"
+    },
+    "leser": true
+  },
+  {
+    "id": "dlrrueck",
+    "kurz": "DLR: Zwei Mini-Experimente",
+    "titel": "Zwei Mini-Experimente. Lernmodul Rückstoßprinzip",
+    "autoren": "",
+    "verlag": "DLR",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/rueckstossprinzip/zwei-mini-experimente",
+    "apa": {
+      "org": "DLR",
+      "url": "https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/rueckstossprinzip/zwei-mini-experimente",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

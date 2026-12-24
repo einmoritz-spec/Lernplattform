@@ -52,11 +52,41 @@
     "More subjects should be added"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "What does the saying 'throwing out the baby with the bathwater' mean here?",
+   "options": [
+    "Starting school reforms with very young children first",
+    "Changing everything because nothing is worth keeping",
+    "Losing something valuable while getting rid of what is bad",
+    "Waiting so long that a reform comes far too late"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why does the first paragraph contrast exam topics with questions about money or stress?",
+   "options": [
+    "To show that poems are more important than money matters",
+    "To highlight a gap between school content and everyday needs",
+    "To prove that teenagers do not revise enough for their exams",
+    "To explain how examiners decide which topics to test"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What can be inferred about the author's view of simply adding a new subject?",
+   "options": [
+    "It is clearly the best and cheapest solution",
+    "It would make all other subjects unnecessary",
+    "It is something that only Finland could manage",
+    "It may not be enough to prepare students for life"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
   {
-   "question": "The author thinks exams test only creativity.",
+   "question": "Critics say that creativity and teamwork are easy to measure in written exams.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +148,76 @@
   {
    "question": "Which life skill should be taught at your school? Justify your choice.",
    "sample": "I think personal finance should be taught, because many young people do not know how to plan a budget, understand a contract or avoid debt. These skills are essential for an independent life and cannot be taken for granted at home."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "exams",
+   "de": "Prüfungen"
+  },
+  {
+   "en": "equations",
+   "de": "Gleichungen"
+  },
+  {
+   "en": "unprepared",
+   "de": "unvorbereitet"
+  },
+  {
+   "en": "reliable",
+   "de": "zuverlässig"
+  },
+  {
+   "en": "obedient",
+   "de": "gehorsam"
+  },
+  {
+   "en": "timetables",
+   "de": "Stundenpläne"
+  },
+  {
+   "en": "creativity",
+   "de": "Kreativität"
+  },
+  {
+   "en": "finance",
+   "de": "Finanzen"
+  },
+  {
+   "en": "foundation",
+   "de": "Grundlage"
+  },
+  {
+   "en": "patience",
+   "de": "Geduld"
+  },
+  {
+   "en": "concentration",
+   "de": "Konzentration"
+  },
+  {
+   "en": "knowledge",
+   "de": "Wissen"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Point out the criticisms of the traditional school system and the ways in which some countries have responded.",
+   "words": "ca. 150 Wörter",
+   "sample": "The text reports that many school leavers do not feel ready for everyday challenges such as handling money, coping with pressure, finding work or recognising false information.<br><br>Critics believe that the reason lies in the history of schooling. In their opinion, the system was created in the nineteenth century to produce obedient employees, with fixed timetables and strict routines. Modern society, however, requires people who are creative, can cooperate and keep learning. Written exams cannot easily test these abilities.<br><br>Some countries have started to make changes. In Finland, students examine broad topics, for instance climate change, from the angle of several subjects. Many schools in Britain offer lessons about personal finance and mental health. In Germany, there is also a recurring discussion about introducing a subject that teaches practical skills for everyday life."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author structures the argument and leads the reader to the conclusion.",
+   "words": "ca. 200 Wörter",
+   "sample": "The article follows the pattern of a balanced argument that ends with a compromise. It begins with a general observation about 'millions of teenagers'. The list of school tasks, remembering facts, solving equations and analysing poems, is then contrasted by means of 'Yet' with a second list of real-life problems. The repeated 'how to' makes these needs sound urgent.<br><br>The next section presents the critical side. The phrase 'designed for a different age' sums up the accusation, and the image of pupils sitting in rows and reacting to a bell compares schools with factories. International examples then show that change is possible.<br><br>After that, the defenders of tradition answer. Their use of the idiom about the baby and the bathwater makes the warning memorable. They also turn the critics' aim against them by claiming that critical thinking depends on knowledge.<br><br>The final paragraph begins with 'Perhaps' and rejects the choice 'knowledge or skills?' as too simple. By suggesting a combination, the author takes up the strongest points of both sides. The careful wording, especially 'may prepare them', invites agreement without claiming to have a certain answer."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Write a speech to your school council in which you argue for or against a weekly lesson in everyday life skills.",
+   "words": "ca. 200 Wörter",
+   "sample": "Dear members of the school council,<br><br>how many of you know what to check before signing a phone contract? I can solve a quadratic equation, but until recently I could not have told you that. This is why I am asking you to support one weekly lesson in everyday life skills.<br><br>Some of you may say that parents should teach these things. Many do, and very well. But some families have little time or struggle with money themselves. School is the one place that reaches all of us.<br><br>Others worry that another lesson will push out knowledge. I agree that knowledge matters. However, a life skills lesson can use it: we can calculate interest in maths terms and check online news with what we have learnt in history.<br><br>Imagine leaving school able to plan a budget, write a job application and recognise when stress is getting dangerous. Would that not be worth one hour a week?<br><br>The lesson does not need to end in an exam. Let us try it for a year and then ask the students whether it has helped. Thank you for listening."
   }
  ]
 }

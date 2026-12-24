@@ -1,46 +1,481 @@
 {
-  "title": "Odd One Out",
-  "type": "mc",
-  "sets": [
+ "title": "Odd One Out",
+ "type": "mc",
+ "sets": [
+  {
+   "title": "Present-Perfect-Signalwörter",
+   "items": [
     {
-      "title": "Present-Perfect-Signalwörter",
-      "items": [
-        {"question": "Welches Wort gehört NICHT zu 'already · yet · since · yesterday'?", "options": ["already", "yet", "since", "yesterday"], "correctIndex": 3},
-        {"question": "Welches Wort gehört NICHT zu 'ever · never · just · ago'?", "options": ["ever", "never", "just", "ago"], "correctIndex": 3},
-        {"question": "Welches Wort gehört NICHT zu 'for · since · last week · already'?", "options": ["for", "since", "last week", "already"], "correctIndex": 2},
-        {
-          "question": "Welches Wort gehört NICHT zu 'now · at the moment · right now · every day'?",
-          "options": ["now", "at the moment", "right now", "every day"],
-          "correctIndex": 3
-        },
-        {"question": "Welches Wort gehört NICHT zu 'usually · often · yesterday · never'?", "options": ["usually", "often", "yesterday", "never"], "correctIndex": 2},
-        {
-          "question": "Welches Wort gehört NICHT zu 'tomorrow · next week · in 2030 · last year'?",
-          "options": ["tomorrow", "next week", "in 2030", "last year"],
-          "correctIndex": 3
-        }
-      ]
+     "question": "Welches Wort gehört NICHT zu 'already · yet · since · yesterday'?",
+     "options": [
+      "already",
+      "yet",
+      "since",
+      "yesterday"
+     ],
+     "correctIndex": 3
     },
     {
-      "title": "Wortfamilien & Themenfelder",
-      "items": [
-        {"question": "Welches Wort passt NICHT dazu?", "options": ["classroom", "homework", "exam", "suitcase"], "correctIndex": 3},
-        {"question": "Welches Wort passt NICHT dazu?", "options": ["airport", "journey", "souvenir", "recipe"], "correctIndex": 3},
-        {"question": "Welches Wort passt NICHT dazu?", "options": ["hungry", "thirsty", "meal", "neighbour"], "correctIndex": 3},
-        {"question": "Welches Wort passt NICHT dazu?", "options": ["happy", "happiness", "happily", "hungry"], "correctIndex": 3},
-        {"question": "Welches Wort passt NICHT dazu?", "options": ["decide", "decision", "decisive", "distance"], "correctIndex": 3},
-        {"question": "Welches Wort passt NICHT dazu?", "options": ["actor", "actress", "action", "apple"], "correctIndex": 3}
-      ]
+     "question": "Welches Wort gehört NICHT zu 'ever · never · just · ago'?",
+     "options": [
+      "ever",
+      "never",
+      "just",
+      "ago"
+     ],
+     "correctIndex": 3
     },
     {
-      "title": "unregelmäßige Verben nach Muster",
-      "items": [
-        {"question": "Bei welchem Verb sind Simple Past und Past Participle NICHT gleich?", "options": ["buy", "think", "catch", "speak"], "correctIndex": 3},
-        {"question": "Bei welchem Verb sind Simple Past und Past Participle NICHT gleich?", "options": ["find", "have", "break", "make"], "correctIndex": 2},
-        {"question": "Welches Verb ist NICHT unregelmäßig?", "options": ["go", "see", "play", "take"], "correctIndex": 2},
-        {"question": "Welches Verb ist NICHT unregelmäßig?", "options": ["watch", "eat", "write", "speak"], "correctIndex": 0},
-        {"question": "Welches Verb folgt NICHT dem Muster sing – sang – sung?", "options": ["sing", "begin", "swim", "walk"], "correctIndex": 3}
-      ]
+     "question": "Welches Wort gehört NICHT zu 'for · since · last week · already'?",
+     "options": [
+      "for",
+      "since",
+      "last week",
+      "already"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Wort gehört NICHT zu 'now · at the moment · right now · every day'?",
+     "options": [
+      "now",
+      "at the moment",
+      "right now",
+      "every day"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort gehört NICHT zu 'usually · often · yesterday · never'?",
+     "options": [
+      "usually",
+      "often",
+      "yesterday",
+      "never"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Wort gehört NICHT zu 'tomorrow · next week · in 2030 · last year'?",
+     "options": [
+      "tomorrow",
+      "next week",
+      "in 2030",
+      "last year"
+     ],
+     "correctIndex": 3
     }
-  ]
+   ]
+  },
+  {
+   "title": "Wortfamilien & Themenfelder",
+   "items": [
+    {
+     "question": "Welches Wort passt NICHT dazu?",
+     "options": [
+      "classroom",
+      "homework",
+      "exam",
+      "suitcase"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu?",
+     "options": [
+      "airport",
+      "journey",
+      "souvenir",
+      "recipe"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu?",
+     "options": [
+      "hungry",
+      "thirsty",
+      "tired",
+      "neighbour"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu?",
+     "options": [
+      "happy",
+      "happiness",
+      "happily",
+      "hungry"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu?",
+     "options": [
+      "decide",
+      "decision",
+      "decisive",
+      "distance"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu?",
+     "options": [
+      "actor",
+      "actress",
+      "action",
+      "apple"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "unregelmäßige Verben nach Muster",
+   "items": [
+    {
+     "question": "Bei welchem Verb sind Simple Past und Past Participle NICHT gleich?",
+     "options": [
+      "buy",
+      "think",
+      "catch",
+      "speak"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Bei welchem Verb sind Simple Past und Past Participle NICHT gleich?",
+     "options": [
+      "find",
+      "have",
+      "break",
+      "make"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Verb ist NICHT unregelmäßig?",
+     "options": [
+      "go",
+      "see",
+      "play",
+      "take"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Verb ist NICHT unregelmäßig?",
+     "options": [
+      "watch",
+      "eat",
+      "write",
+      "speak"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Welches Verb folgt NICHT dem Muster sing – sang – sung?",
+     "options": [
+      "sing",
+      "begin",
+      "swim",
+      "walk"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: Wortgruppen (Klasse 5)",
+   "items": [
+    {
+     "question": "Welches Wort passt NICHT dazu? (Tiere)",
+     "options": [
+      "horse",
+      "table",
+      "rabbit",
+      "duck"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Essen)",
+     "options": [
+      "bread",
+      "cheese",
+      "shoe",
+      "apple"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Familie)",
+     "options": [
+      "uncle",
+      "aunt",
+      "cousin",
+      "teacher"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Farben)",
+     "options": [
+      "cloud",
+      "yellow",
+      "purple",
+      "brown"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Schulsachen)",
+     "options": [
+      "ruler",
+      "spoon",
+      "pencil",
+      "rubber"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Körper)",
+     "options": [
+      "elbow",
+      "knee",
+      "sock",
+      "shoulder"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Wochentage)",
+     "options": [
+      "Monday",
+      "Friday",
+      "Sunday",
+      "July"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Grammatik und Form (Klasse 7–8)",
+   "items": [
+    {
+     "question": "Welches Wort passt NICHT dazu? (unregelmäßiger Plural)",
+     "options": [
+      "books",
+      "children",
+      "feet",
+      "mice"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Simple Past)",
+     "options": [
+      "went",
+      "taken",
+      "saw",
+      "ate"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Komparativ)",
+     "options": [
+      "faster",
+      "more",
+      "most",
+      "worse"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Modalverben)",
+     "options": [
+      "must",
+      "might",
+      "should",
+      "want"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Pronomen)",
+     "options": [
+      "the",
+      "she",
+      "them",
+      "ours"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (nicht zählbar)",
+     "options": [
+      "furniture",
+      "chair",
+      "luggage",
+      "information"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Adverbien)",
+     "options": [
+      "quickly",
+      "slowly",
+      "friendly",
+      "badly"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Bedeutung (Klasse 9–10)",
+   "items": [
+    {
+     "question": "Welches Wort passt NICHT dazu? (sehr gut)",
+     "options": [
+      "superb",
+      "excellent",
+      "brilliant",
+      "dreadful"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (sagen oder sprechen)",
+     "options": [
+      "stare",
+      "whisper",
+      "mutter",
+      "shout"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (gehen)",
+     "options": [
+      "stroll",
+      "glance",
+      "march",
+      "wander"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (wütend)",
+     "options": [
+      "furious",
+      "annoyed",
+      "delighted",
+      "irritated"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Klima)",
+     "options": [
+      "drought",
+      "emission",
+      "flooding",
+      "mortgage"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Politik)",
+     "options": [
+      "recipe",
+      "ballot",
+      "candidate",
+      "parliament"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Stil und Textarbeit",
+   "items": [
+    {
+     "question": "Welches Wort passt NICHT dazu? (Stilmittel)",
+     "options": [
+      "metaphor",
+      "paragraph",
+      "simile",
+      "alliteration"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Ton: positiv)",
+     "options": [
+      "hopeful",
+      "enthusiastic",
+      "scornful",
+      "optimistic"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Gegensatz ausdrücken)",
+     "options": [
+      "however",
+      "nevertheless",
+      "whereas",
+      "moreover"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Begründung)",
+     "options": [
+      "meanwhile",
+      "because",
+      "since",
+      "as"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Textsorten)",
+     "options": [
+      "editorial",
+      "stanza",
+      "review",
+      "obituary"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (Gedicht)",
+     "options": [
+      "rhyme",
+      "rhythm",
+      "chapter",
+      "stanza"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Welches Wort passt NICHT dazu? (zeigen, belegen)",
+     "options": [
+      "illustrate",
+      "demonstrate",
+      "reveal",
+      "conceal"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  }
+ ]
 }

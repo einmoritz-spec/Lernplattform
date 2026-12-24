@@ -17,6 +17,8 @@
   "ort": {"title": "Wo?", "items": ["next to …", "in front of …", "behind …", "between … and …", "on the left", "on the right", "in the corner", "above …", "under …"]},
   "brief": {"title": "Brief & E-Mail", "items": ["Dear …,", "Hi …,", "Thanks for your email.", "How are you?", "I hope you are fine.", "Write back soon!", "Best wishes,", "Love,"]},
   "einladung": {"title": "Einladen", "items": ["I'd like to invite you to …", "The party is on … at …", "It starts at …", "Please bring …", "Can you come?", "Please let me know by …"]},
-  "geschichte": {"title": "Spannend erzählen", "items": ["Suddenly …", "All of a sudden …", "Luckily …", "Unfortunately …", "At first …", "I couldn't believe it!", "In the end …"]}
+  "geschichte": {"title": "Spannend erzählen", "items": ["Suddenly …", "All of a sudden …", "Luckily …", "Unfortunately …", "At first …", "I couldn't believe it!", "In the end …"]},
+  "argumentieren": {"title": "Argumentieren", "items": ["One reason is that …", "This is because …", "For instance, …", "As a result, …", "Therefore, …", "What is more, …", "It is true that …", "However, …"]},
+  "formell": {"title": "Formell formulieren", "items": ["Dear Sir or Madam,", "Dear Mr …,", "I am writing to …", "I would be grateful if you could …", "Could you please …", "I look forward to hearing from you.", "Yours sincerely,", "Yours faithfully,"]}
  }
 }

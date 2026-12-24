@@ -52,6 +52,26 @@
     "Hannah becomes Zara's best friend"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "\"Hannah rolled her eyes.\" What does this show?",
+   "options": [
+    "She was very tired",
+    "She had something in her eye",
+    "She was happy about the idea",
+    "She thought the idea was silly"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why is the last sentence, \"Ten minutes later, Priya came over too\", important?",
+   "options": [
+    "It shows that one friend follows Ellie's example",
+    "It shows that Priya has finished eating",
+    "It shows that Hannah has changed her mind",
+    "It shows that Zara is leaving the canteen"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -83,7 +103,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Mr Ahmed is a maths teacher.",
+   "question": "Zara has a younger brother.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +138,48 @@
   {
    "question": "\"Maybe she doesn't talk because nobody talks to her.\" Explain what Ellie means and say what you think about it.",
    "sample": "Ellie means that Zara is not weird but shy and lonely, because nobody has given her a chance. I agree: people who are new often seem quiet because they feel unwelcome. If you talk to them, you often find out that they are interesting."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "accent",
+   "de": "Akzent"
+  },
+  {
+   "en": "whispered",
+   "de": "flüsterte"
+  },
+  {
+   "en": "weird",
+   "de": "seltsam, komisch"
+  },
+  {
+   "en": "shrugged",
+   "de": "zuckte mit den Schultern"
+  },
+  {
+   "en": "pairs",
+   "de": "Paare (in pairs = zu zweit)"
+  },
+  {
+   "en": "giggled",
+   "de": "kicherten"
+  },
+  {
+   "en": "admitted",
+   "de": "gab zu"
+  },
+  {
+   "en": "geologist",
+   "de": "Geologe, Geologin"
+  },
+  {
+   "en": "terribly",
+   "de": "schrecklich, furchtbar"
+  },
+  {
+   "en": "breath",
+   "de": "Atemzug"
   }
  ]
 }

@@ -35,6 +35,69 @@
      "Whose",
      "Which"
     ]
+   },
+   {
+    "title": "A Phone Call from Grandma",
+    "text": "\"___ are you, darling?\" – \"Fine, thanks.\" – \"___ are you doing?\" – \"I'm feeding the rabbits.\" – \"___ rabbits have you got now?\" – \"Three.\" – \"___ are they?\" – \"In the garden.\" – \"And ___ does your dad come home?\" – \"At six.\"",
+    "blanks": [
+     [
+      "How"
+     ],
+     [
+      "What"
+     ],
+     [
+      "How many"
+     ],
+     [
+      "Where"
+     ],
+     [
+      "When",
+      "What time"
+     ]
+    ],
+    "words": [
+     "How",
+     "What",
+     "How many",
+     "Where",
+     "When",
+     "Why",
+     "Whose",
+     "Who"
+    ]
+   },
+   {
+    "title": "Lost Property",
+    "text": "\"Excuse me, ___ scarf is this?\" – \"I think it's Emma's.\" – \"___ is Emma?\" – \"The girl with the red hair.\" – \"___ classroom is she in, 6A or 6B?\" – \"6B.\" – \"___ is she not here now?\" – \"Because she has got PE.\" – \"___ long is the lesson?\" – \"Ninety minutes.\"",
+    "blanks": [
+     [
+      "whose"
+     ],
+     [
+      "Who"
+     ],
+     [
+      "Which"
+     ],
+     [
+      "Why"
+     ],
+     [
+      "How"
+     ]
+    ],
+    "words": [
+     "whose",
+     "Who",
+     "Which",
+     "Why",
+     "How",
+     "Where",
+     "What",
+     "When"
+    ]
    }
   ],
   "mittel": [
@@ -43,14 +106,14 @@
     "text": "___ brothers and sisters have you got? – Two. ___ do you play football? – Three times a week. ___ team do you support, Liverpool or Chelsea? – Liverpool! ___ are you interested ___? – Music and films. ___ do you live ___? – With my mum.",
     "blanks": [
      [
-      "How many",
-      "How much"
+      "How many"
      ],
      [
       "How often"
      ],
      [
-      "Which"
+      "Which",
+      "What"
      ],
      [
       "What"
@@ -59,10 +122,69 @@
       "in"
      ],
      [
-      "Who"
+      "Who",
+      "Whom"
      ],
      [
       "with"
+     ]
+    ]
+   },
+   {
+    "title": "Planning a Class Trip",
+    "text": "\"___ are we going?\" – \"To Hamburg.\" – \"___ are we going to travel?\" – \"By train.\" – \"___ does the journey take?\" – \"Three hours.\" – \"___ is the youth hostel from the station?\" – \"Only 500 metres.\" – \"___ does it cost?\" – \"Ninety euros.\" – \"___ can I share a room ___?\" – \"Anyone you like!\"",
+    "blanks": [
+     [
+      "Where"
+     ],
+     [
+      "How"
+     ],
+     [
+      "How long"
+     ],
+     [
+      "How far"
+     ],
+     [
+      "How much",
+      "What"
+     ],
+     [
+      "Who",
+      "Whom"
+     ],
+     [
+      "with"
+     ]
+    ]
+   },
+   {
+    "title": "A New Hobby",
+    "text": "\"___ are you looking ___?\" – \"My compass. I've started geocaching.\" – \"Geo-what? ___ is it ___?\" – \"It's a kind of treasure hunt.\" – \"___ do you go ___?\" – \"With my uncle.\" – \"___ kind of things do you find?\" – \"Little boxes with notes in them.\"",
+    "blanks": [
+     [
+      "What"
+     ],
+     [
+      "for"
+     ],
+     [
+      "What"
+     ],
+     [
+      "about",
+      "like"
+     ],
+     [
+      "Who",
+      "Whom"
+     ],
+     [
+      "with"
+     ],
+     [
+      "What"
      ]
     ]
    }
@@ -70,16 +192,18 @@
   "schwer": [
    {
     "title": "Who Did It?",
-    "text": "___ broke the window? – Nobody knows. ___ did the police talk ___? – To the caretaker. ___ was the noise ___? – A football. ___ ball was it? – Jamie's. ___ did it come ___? – From the playground. ___ didn't anybody say anything? – They were scared!",
+    "text": "___ broke the window? – Nobody knows. ___ did the police talk ___? – To the caretaker. ___ were the neighbours complaining ___? – The noise. ___ ball was it? – Jamie's. ___ did it come ___? – From the playground. ___ didn't anybody say anything? – They were scared!",
     "blanks": [
      [
       "Who"
      ],
      [
-      "Who"
+      "Who",
+      "Whom"
      ],
      [
-      "to"
+      "to",
+      "with"
      ],
      [
       "What"
@@ -98,6 +222,101 @@
      ],
      [
       "Why"
+     ]
+    ]
+   },
+   {
+    "title": "Questions for an Astronaut",
+    "text": "The pupils had lots of questions. \"___ made you want to be an astronaut?\" – \"A book about the Moon.\" – \"___ helped you most on your way?\" – \"My physics teacher.\" – \"___ did you have to train ___?\" – \"Nearly three years.\" – \"___ do you miss most up there?\" – \"Fresh bread!\" – \"___ is it ___ to sleep without gravity?\" – \"Like floating in warm water.\" – \"___ photo is on your jacket?\" – \"My daughter's.\"",
+    "blanks": [
+     [
+      "What"
+     ],
+     [
+      "Who"
+     ],
+     [
+      "How long"
+     ],
+     [
+      "for"
+     ],
+     [
+      "What"
+     ],
+     [
+      "What"
+     ],
+     [
+      "like"
+     ],
+     [
+      "Whose"
+     ]
+    ]
+   },
+   {
+    "title": "A Strange Message",
+    "text": "Ella found a note in her bag. Who had written it? And ___ was it meant ___? \"Meet me at the old mill,\" it said, but it didn't say ___ time. ___ mill did the writer mean – the one by the river or the one on the hill? Ella asked her brother: \"___ does this handwriting belong ___?\" He just laughed. \"___ are you so worried ___? I wrote it. It's for our treasure hunt!\"",
+    "blanks": [
+     [
+      "who",
+      "whom"
+     ],
+     [
+      "for"
+     ],
+     [
+      "what"
+     ],
+     [
+      "Which"
+     ],
+     [
+      "Who",
+      "Whom"
+     ],
+     [
+      "to"
+     ],
+     [
+      "What"
+     ],
+     [
+      "about"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Interview with a Young Inventor",
+    "text": "What first gave you the idea? My neighbour, who is blind. ___ did you want to help her ___? Crossing busy streets. ___ does your device actually do? It vibrates when a car is coming. ___ did you work ___ on the project? Mostly with a retired engineer. ___ of your prototypes worked best? The fourth one. ___ times did you want to give up? Once or twice. And what are you most proud ___? The fact that she really uses it.",
+    "blanks": [
+     [
+      "What"
+     ],
+     [
+      "with"
+     ],
+     [
+      "What"
+     ],
+     [
+      "Who",
+      "Whom"
+     ],
+     [
+      "with"
+     ],
+     [
+      "Which"
+     ],
+     [
+      "How many"
+     ],
+     [
+      "of"
      ]
     ]
    }
@@ -181,6 +400,82 @@
       "How"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ is the museum? – Next to the town hall.",
+     "answers": [
+      "Where"
+     ]
+    },
+    {
+     "sentence": "___ is your maths teacher? – Mr Hahn.",
+     "answers": [
+      "Who"
+     ]
+    },
+    {
+     "sentence": "___ is the next bus? – In ten minutes.",
+     "answers": [
+      "When"
+     ]
+    },
+    {
+     "sentence": "___ are these trainers? – 40 euros.",
+     "answers": [
+      "How much"
+     ]
+    },
+    {
+     "sentence": "___ is your dog so dirty? – Because he's been in the pond.",
+     "answers": [
+      "Why"
+     ]
+    },
+    {
+     "sentence": "___ kind of music do you like? – Hip-hop.",
+     "answers": [
+      "What"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "How ___ is your grandpa? – He's sixty-five.",
+     "answers": [
+      "old"
+     ]
+    },
+    {
+     "sentence": "How ___ is it to the airport? – About 20 kilometres.",
+     "answers": [
+      "far"
+     ]
+    },
+    {
+     "sentence": "How ___ does the film last? – Two hours.",
+     "answers": [
+      "long"
+     ]
+    },
+    {
+     "sentence": "How ___ do you clean your room? – Once a week.",
+     "answers": [
+      "often"
+     ]
+    },
+    {
+     "sentence": "How ___ is your brother? – One metre seventy.",
+     "answers": [
+      "tall"
+     ]
+    },
+    {
+     "sentence": "How ___ eggs do we need for the cake? – Four.",
+     "answers": [
+      "many"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -261,6 +556,82 @@
       "for"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Mit wem wohnst du zusammen? → Who do you live ___?",
+     "answers": [
+      "with"
+     ]
+    },
+    {
+     "sentence": "Worauf freust du dich? → What are you looking forward ___?",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "Worüber redet ihr? → What are you talking ___?",
+     "answers": [
+      "about"
+     ]
+    },
+    {
+     "sentence": "Von wem ist diese E-Mail? → Who is this e-mail ___?",
+     "answers": [
+      "from"
+     ]
+    },
+    {
+     "sentence": "Wofür hast du dein Geld ausgegeben? → What did you spend your money ___?",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "Nach wem hast du gesucht? → Who were you looking ___?",
+     "answers": [
+      "for"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ shoes are these? – I think they're Ben's.",
+     "answers": [
+      "Whose"
+     ]
+    },
+    {
+     "sentence": "___ is your new teacher like? – She's really nice.",
+     "answers": [
+      "What"
+     ]
+    },
+    {
+     "sentence": "___ of your two sisters plays the drums? – The older one.",
+     "answers": [
+      "Which"
+     ]
+    },
+    {
+     "sentence": "___ don't we go swimming? – Good idea!",
+     "answers": [
+      "Why"
+     ]
+    },
+    {
+     "sentence": "___ did you get that scar? – I fell off a wall.",
+     "answers": [
+      "How"
+     ]
+    },
+    {
+     "sentence": "___ time do you usually get up? – At half past six.",
+     "answers": [
+      "What"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -268,13 +639,17 @@
     {
      "sentence": "Frage nach dem Subjekt: Tom called me. → Who ___ ?",
      "answers": [
-      "called you"
+      "called you",
+      "phoned you",
+      "rang you"
      ]
     },
     {
      "sentence": "Frage nach dem Objekt: Tom called me. → Who ___ ?",
      "answers": [
-      "did Tom call"
+      "did Tom call",
+      "did Tom phone",
+      "did Tom ring"
      ]
     },
     {
@@ -336,7 +711,86 @@
     {
      "sentence": "Frage: This is Anna's jacket. → Whose ___ ?",
      "answers": [
-      "jacket is this"
+      "jacket is this",
+      "jacket is it"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (wer / write) this poem? – A girl in my class.",
+     "answers": [
+      "Who wrote"
+     ]
+    },
+    {
+     "sentence": "Which team ___ (win) last night? – Bayern.",
+     "answers": [
+      "won"
+     ]
+    },
+    {
+     "sentence": "Which film ___ (you / see) yesterday? – We saw the new cartoon.",
+     "answers": [
+      "did you see"
+     ]
+    },
+    {
+     "sentence": "Who ___ (your sister / invite) to her party? – The whole class.",
+     "answers": [
+      "did your sister invite"
+     ]
+    },
+    {
+     "sentence": "What ___ (make) that strange noise? – The fridge did.",
+     "answers": [
+      "made",
+      "makes"
+     ]
+    },
+    {
+     "sentence": "What ___ (your parents / say) about your marks? – They were happy.",
+     "answers": [
+      "did your parents say"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Frage nach den Großbuchstaben: She is going to Spain IN JULY. → When ___?",
+     "answers": [
+      "is she going to Spain"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: They met AT A SUMMER CAMP. → Where ___?",
+     "answers": [
+      "did they meet"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: MY UNCLE gave me this watch. → Who ___ this watch?",
+     "answers": [
+      "gave you"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: He is angry BECAUSE HE LOST. → Why ___?",
+     "answers": [
+      "is he angry"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: We waited FOR AN HOUR. → How long ___?",
+     "answers": [
+      "did you wait"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: Nina is afraid OF SPIDERS. → What ___?",
+     "answers": [
+      "is Nina afraid of",
+      "is she afraid of"
      ]
     }
    ]
@@ -358,7 +812,8 @@
     {
      "sentence": "Korrigiere: How much books have you got? → ___",
      "answers": [
-      "How many books have you got?"
+      "How many books have you got?",
+      "How many books do you have?"
      ]
     },
     {
@@ -370,13 +825,58 @@
     {
      "sentence": "Korrigiere: Who are you talking? (mit wem) → ___",
      "answers": [
-      "Who are you talking to?"
+      "Who are you talking to?",
+      "Who are you talking with?",
+      "To whom are you talking?"
      ]
     },
     {
-     "sentence": "Korrigiere: Whose is this bag? → ___",
+     "sentence": "Korrigiere: What means this word? → ___",
      "answers": [
-      "Whose bag is this?"
+      "What does this word mean?"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Frage nach den Großbuchstaben: SOMETHING FUNNY happened at school. → ___",
+     "answers": [
+      "What happened at school?",
+      "What happened?"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: Jana borrowed MY BROTHER'S bike. → ___",
+     "answers": [
+      "Whose bike did Jana borrow?"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: The lesson starts AT A QUARTER TO EIGHT. → ___",
+     "answers": [
+      "When does the lesson start?",
+      "What time does the lesson start?",
+      "At what time does the lesson start?"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: FIVE pupils missed the bus. → ___",
+     "answers": [
+      "How many pupils missed the bus?"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: Paul wrote to HIS PEN FRIEND. → ___",
+     "answers": [
+      "Who did Paul write to?",
+      "To whom did Paul write?"
+     ]
+    },
+    {
+     "sentence": "Frage nach den Großbuchstaben: THE BLUE ONE is mine. → ___",
+     "answers": [
+      "Which one is yours?",
+      "Which is yours?"
      ]
     }
    ]
@@ -423,11 +923,11 @@
      "correctIndex": 0
     },
     {
-     "question": "What are you looking ___ ?",
+     "question": "What are you looking ___? – My keys. I can't find them.",
      "options": [
-      "after of",
+      "after",
       "for",
-      "to for"
+      "to"
      ],
      "correctIndex": 1
     },
@@ -455,7 +955,7 @@
      "correctIndex": 1
     },
     {
-     "question": "___ do you prefer – tea or coffee?",
+     "question": "___ of these jackets is yours? – The black one.",
      "options": [
       "What",
       "Which",
@@ -464,11 +964,11 @@
      "correctIndex": 1
     },
     {
-     "question": "Who is she talking ___ ?",
+     "question": "Who is she talking ___? – To her coach.",
      "options": [
-      "with to",
+      "at",
       "to",
-      "at to"
+      "on"
      ],
      "correctIndex": 1
     },
@@ -498,6 +998,124 @@
       "What does"
      ],
      "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Subjekt oder Objekt?",
+   "items": [
+    {
+     "question": "Who ___ the last biscuit? – It was me.",
+     "options": [
+      "did eat",
+      "did ate",
+      "ate"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Who ___ at the weekend? – My cousins. I stayed at their house.",
+     "options": [
+      "visited you",
+      "did you visit",
+      "you visited"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "How many people ___ in this house? – Only two.",
+     "options": [
+      "live",
+      "do live",
+      "does live"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "What ___ after the film? – We went for a pizza.",
+     "options": [
+      "did you",
+      "did you do",
+      "you did"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which girl ___ the piano at the concert? – Laura.",
+     "options": [
+      "played",
+      "did play",
+      "did played"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Who ___ this song? I love it. – A young singer from Ireland.",
+     "options": [
+      "sings",
+      "does sing",
+      "do sing"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Fragen mit Präposition",
+   "items": [
+    {
+     "question": "___ – My aunt. She lives in Canada.",
+     "options": [
+      "Who is from the parcel?",
+      "From who is the parcel to?",
+      "Who is the parcel from?"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "What are you worried about?",
+      "About what you are worried?",
+      "What about are you worried?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Who did you go to the cinema ___?",
+     "options": [
+      "with",
+      "by",
+      "at"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "What is your project ___? – Sharks.",
+     "options": [
+      "over",
+      "from",
+      "about"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ are you waiting for? – My sister. She's still inside.",
+     "options": [
+      "Whose",
+      "Why",
+      "Who"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "What did you do that ___? – Just for fun.",
+     "options": [
+      "for",
+      "to",
+      "of"
+     ],
+     "correctIndex": 0
     }
    ]
   }
@@ -532,7 +1150,7 @@
     },
     {
      "sentence": "How many money do you have?",
-     "wrong": 0,
+     "wrong": 1,
      "answers": [
       "much"
      ]
@@ -705,7 +1323,7 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "Who bag is this on the chair?",
+     "sentence": "Who's trainers are these?",
      "wrong": 0,
      "answers": [
       "Whose"
@@ -719,10 +1337,10 @@
      ]
     },
     {
-     "sentence": "When do you live?",
-     "wrong": 0,
+     "sentence": "How often does the lesson last? – 45 minutes.",
+     "wrong": 1,
      "answers": [
-      "Where"
+      "long"
      ]
     },
     {
@@ -733,10 +1351,10 @@
      ]
     },
     {
-     "sentence": "Which time does the film start?",
-     "wrong": 0,
+     "sentence": "How much is it from your house to school? – Two kilometres.",
+     "wrong": 1,
      "answers": [
-      "What"
+      "far"
      ]
     },
     {
@@ -754,12 +1372,193 @@
    "subtitle": "Fragen bilden",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "how long have you been learning english",
-    "whose jacket is lying on the floor",
-    "what time does the last train leave",
-    "where did you buy those shoes",
-    "how often do you go swimming"
+    "How long does your journey to school take?",
+    "Whose jacket is lying on the floor?",
+    "What time does the last train leave?",
+    "Where did you buy those shoes?",
+    "How often do you go swimming?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Frage bilden",
+   "instruction": "Stelle die Frage, die zu dem Satz passt. Schreibe die ganze Frage.",
+   "items": [
+    {
+     "task": "Frage mit Where: Mia's parents work in a hospital.",
+     "answers": [
+      "Where do Mia's parents work?",
+      "Where do her parents work?"
+     ]
+    },
+    {
+     "task": "Frage mit Who: Lucas phoned the police.",
+     "answers": [
+      "Who phoned the police?",
+      "Who called the police?",
+      "Who rang the police?"
+     ]
+    },
+    {
+     "task": "Frage mit What: The children found an old coin.",
+     "answers": [
+      "What did the children find?",
+      "What did they find?"
+     ]
+    },
+    {
+     "task": "Frage mit How often: Tim has piano lessons twice a week.",
+     "answers": [
+      "How often does Tim have piano lessons?",
+      "How often does he have piano lessons?"
+     ]
+    },
+    {
+     "task": "Frage mit Who: She sent the postcard to her grandma.",
+     "answers": [
+      "Who did she send the postcard to?",
+      "To whom did she send the postcard?"
+     ]
+    },
+    {
+     "task": "Frage mit Why: We were late because the tram broke down.",
+     "answers": [
+      "Why were you late?",
+      "Why were we late?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Fragen reparieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Where does she lives?",
+     "answers": [
+      "Where does she live?"
+     ]
+    },
+    {
+     "task": "What did you bought?",
+     "answers": [
+      "What did you buy?"
+     ]
+    },
+    {
+     "task": "Who did break the cup?",
+     "answers": [
+      "Who broke the cup?"
+     ]
+    },
+    {
+     "task": "Why you are laughing?",
+     "answers": [
+      "Why are you laughing?"
+     ]
+    },
+    {
+     "task": "How old have you?",
+     "answers": [
+      "How old are you?"
+     ]
+    },
+    {
+     "task": "From where do you come from?",
+     "answers": [
+      "Where do you come from?",
+      "Where are you from?",
+      "From where do you come?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Fragen auf Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Wem gehört der Rucksack?",
+     "answers": [
+      "Who does the rucksack belong to?",
+      "Who does the backpack belong to?",
+      "Whose rucksack is this?",
+      "Whose rucksack is it?",
+      "Whose backpack is this?",
+      "Whose backpack is it?",
+      "To whom does the rucksack belong?"
+     ]
+    },
+    {
+     "task": "Worauf wartet ihr?",
+     "answers": [
+      "What are you waiting for?"
+     ]
+    },
+    {
+     "task": "Wie lange bleibst du?",
+     "answers": [
+      "How long are you staying?",
+      "How long will you stay?",
+      "How long are you going to stay?",
+      "How long do you stay?"
+     ]
+    },
+    {
+     "task": "Wer hat dir geholfen?",
+     "answers": [
+      "Who helped you?",
+      "Who has helped you?"
+     ]
+    },
+    {
+     "task": "Mit wem spielst du Tennis?",
+     "answers": [
+      "Who do you play tennis with?",
+      "Who are you playing tennis with?",
+      "With whom do you play tennis?"
+     ]
+    },
+    {
+     "task": "Was für ein Haustier hast du?",
+     "answers": [
+      "What kind of pet have you got?",
+      "What kind of pet do you have?",
+      "What sort of pet have you got?",
+      "What sort of pet do you have?",
+      "What type of pet do you have?"
+     ]
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Frag passend zur Antwort",
+   "How …?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Präposition am Ende",
+   "Welches Fragewort?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Subjekt- oder Objektfrage?",
+   "Frage nach den Großbuchstaben"
+  ],
+  "profi": [
+   "",
+   "Schreibe die Frage"
+  ]
+ }
 }

@@ -13,9 +13,16 @@ import { diagnose } from './fehler.js';
 const fast = (a, b) => Math.abs(a - b) < 1e-7 * Math.max(1, Math.abs(a), Math.abs(b));
 const ohneKl = (k) => (k.t === 'kl' ? ohneKl(k.a) : k);
 
-// Eingabe in Teile zerlegen: „x = 2; x = 3“ oder „x = 2 oder x = 3“
-export function teile(text) {
-  return String(text).split(/;|\boder\b|∨|\|\|/).map((t) => t.trim()).filter(Boolean);
+// Eingabe in Teile zerlegen: „x = 2; x = 3“, „x = 2 oder x = 3“, auch „x1 = 2, x2 = 3“, „x = ±3“ und „L = {2; 3}“
+export function teile(text, v = 'x') {
+  let t = String(text).trim();
+  // Umformung hinter dem Strich („2x + 4 = 10 | −4“) weglassen; Betragsstriche stehen immer paarweise
+  if ((t.match(/\|/g) || []).length % 2 === 1 && /[=<>≤≥].*\|/.test(t)) t = t.slice(0, t.lastIndexOf('|')).trim();
+  const menge = /^(?:L|𝕃)\s*=\s*\{(.+)\}$/.exec(t);
+  if (menge) t = menge[1].split(/;|,\s+/).map((x) => `${v} = ${x}`).join('; ');
+  t = t.replace(/([a-zA-Z])\s*(?:_\s*\{?[1-4]\}?|[1-4₁₂₃₄]|_?\{?1[,/]2\}?)\s*=/g, '$1 =').replace(/,\s*(?=[a-zA-Z]\s*[=<>≤≥])/g, '; ').replace(/\+\/-|\+-/g, '±');
+  return t.split(/;|\boder\b|\bund\b(?=\s*[a-zA-Z]\s*=)|∨|\|\|/).map((x) => x.trim()).filter(Boolean)
+    .flatMap((x) => (x.split('±').length === 2 ? [x.replace('±', '+'), x.replace('±', '-')].map((y) => y.replace(/=\s*\+/, '= ')) : [x]));
 }
 
 // Art der Aufgabe
@@ -68,9 +75,15 @@ export function pruefe(aufgabe, vorher, eingabe, opt = {}) {
   const A = einlesen(aufgabe);
   const art = aufgabenArt(A);
   const grad = opt.winkel === 'grad';
-  let stuecke = teile(eingabe);
+  let stuecke = teile(eingabe, echteVariablen(A)[0]);
   if (!stuecke.length) return { ok: false, meldung: 'Bitte etwas eingeben.' };
-  const LEER = /^(keine(\s+lösung(en)?)?|l\s*=\s*\{\s*\}|\{\s*\}|∅|l\s*=\s*∅)$/i;
+  const LEER = /^(keine(\s+(lösung(en)?|loesung(en)?|lsg\.?))?|nicht\s+lösbar|l\s*=\s*\{\s*\}|\{\s*\}|∅|l\s*=\s*∅)$/i;
+  const ALLE = /^(alle(\s+(zahlen|x))?|unendlich(\s+viele)?(\s+(lösungen|loesungen))?|l\s*=\s*(r|ℝ|q|z|n))$/i;
+  if (art !== 'term' && stuecke.length === 1 && ALLE.test(stuecke[0])) {
+    const r = loeseGleichung(A, { ...opt, bereich: 'intervall' });
+    const immer = r.art === 'unendlich' && (art !== 'ungleichung' || r.tex.endsWith('\\mathbb{R}'));
+    return immer ? { ok: true, fertig: true, meldung: 'Geschafft! Jede Zahl ist eine Lösung.' } : { ok: false, meldung: 'Nicht jede Zahl ist eine Lösung. Rechne weiter.' };
+  }
   if (stuecke.some((t) => LEER.test(t))) {
     if (art === 'term') return { ok: false, meldung: 'Hier ist ein Term gesucht.' };
     if (stuecke.length > 1) return { ok: false, meldung: '„Keine Lösung“ steht allein.' };
@@ -84,7 +97,7 @@ export function pruefe(aufgabe, vorher, eingabe, opt = {}) {
     baeume = stuecke.map((t, i) => { const k = art === 'ungleichung' ? kette(t) : null; if (k) { ketten[i] = k; return k[0]; } return einlesen(t); });
   } catch (e) { return { ok: false, meldung: e.message }; }
   const fremd = [...new Set(baeume.flatMap((b) => echteVariablen(b)).filter((x) => !echteVariablen(A).includes(x)))];
-  if (fremd.length) {
+  if (fremd.length && echteVariablen(A).length === 1) {
     const r = substitution(A, baeume, fremd, opt, art, eingabe);
     if (r) return r;
     return { ok: false, meldung: `Bleib bei \\(${echteVariablen(A).join(', ')}\\) – eine neue Variable \\(${fremd[0]}\\) kann ich hier nur als Substitution prüfen, z. B. \\(z = ${echteVariablen(A)[0]}^2\\).` };
@@ -144,7 +157,7 @@ export function pruefe(aufgabe, vorher, eingabe, opt = {}) {
       const umgedreht = pts.filter((x) => !(ref.intervalle || []).some((iv) => fast(iv.lo, x) || fast(iv.hi, x))).every((x) => istWahr(x) !== sollWahr(x));
       return { ok: false, meldung: umgedreht ? 'Genau verkehrt herum: Hast du beim Teilen oder Malnehmen mit einer negativen Zahl vergessen, das Zeichen umzudrehen?' : `Die Lösungsmenge stimmt nicht mehr, z. B. bei \\(${v} = ${fmt(falsch[0])}\\).` };
     }
-    const fertig = baeume.every((b, i) => (ketten[i] ? ketten[i].every((k) => !echteVariablen(k.l).length || !echteVariablen(k.r).length) : (() => { const l = ohneKl(b.l); return l.t === 'v' && l.n === v && !echteVariablen(b.r).length; })()));
+    const fertig = baeume.every((b, i) => (ketten[i] ? ketten[i].every((k) => !echteVariablen(k.l).length || !echteVariablen(k.r).length) : (() => { const l = ohneKl(b.l), r = ohneKl(b.r); return (l.t === 'v' && l.n === v && !echteVariablen(b.r).length) || (r.t === 'v' && r.n === v && !echteVariablen(b.l).length); })()));
     return { ok: true, fertig, meldung: fertig ? 'Geschafft – die Lösungsmenge ist richtig!' : 'Richtig umgeformt.' };
   }
   // Gleichung: Lösungsmengen vergleichen
@@ -156,7 +169,10 @@ export function pruefe(aufgabe, vorher, eingabe, opt = {}) {
     const werte = [...new Set(ms.flatMap((m) => m.werte))].sort((a, b) => a - b).filter((x, i, l) => i === 0 || !fast(x, l[i - 1]));
     ist = { art: ms.some((m) => m.art === 'unendlich') ? 'unendlich' : werte.length ? 'eindeutig' : 'keine', werte };
   } catch (e) { return { ok: false, meldung: `Das kann ich nicht prüfen: ${e.message}` }; }
-  const gerundet = !gleicheMenge(soll, ist) && soll.art === 'eindeutig' && ist.art === 'eindeutig' && soll.werte.length === ist.werte.length && soll.werte.every((x, i) => Math.abs(x - ist.werte[i]) <= 1e-3 * Math.max(1, Math.abs(x))) && baeume.every((b) => istLoesungsform(b, v));
+  // auf zwei oder mehr Nachkommastellen gerundet gilt auch
+  const kommazahl = /\d[.,]\d\d/.test(eingabe);
+  const nah = (x, y) => Math.abs(x - y) <= Math.max(1e-3 * Math.max(1, Math.abs(x)), kommazahl ? 0.00501 : 0);
+  const gerundet = !gleicheMenge(soll, ist) && soll.art === 'eindeutig' && ist.art === 'eindeutig' && soll.werte.length === ist.werte.length && soll.werte.every((x, i) => nah(x, ist.werte[i])) && baeume.every((b) => istLoesungsform(b, v));
   if (gerundet) return { ok: true, fertig: true, meldung: 'Geschafft – die Lösungen stimmen (gerundet)!' };
   const loesungsform = baeume.every((b) => istLoesungsform(b, v));
   const obermenge = soll.art !== 'unendlich' && ist.art === 'eindeutig' && ist.werte.length > soll.werte.length && soll.werte.every((x) => ist.werte.some((y) => fast(x, y)));
@@ -366,6 +382,10 @@ export function naechsterSchritt(text, opt = {}, aufgabe = null) {
   } else return null;
   const v = echteVariablen(einlesen(teileT[0]))[0] || 'x';
   mitWarum(schritte, v);
+  // Die Definitionsmenge ist kein Umformungsschritt, den man eingeben kann
+  const umformbar = schritte.filter((x) => x.titel !== 'Definitionsmenge' && x.titel !== 'Hauptnenner bestimmen');
+  if (umformbar.length) schritte = umformbar;
+  else if (aufgabe && !r) return endLoesung(aufgabe, text, opt, null);
   const erster = schritte.find((x) => x.tex && x.tex !== aktuellTex) || schritte[0];
   if (!erster) return aufgabe ? endLoesung(aufgabe, text, opt, null) : null;
   const ergebnis = { titel: erster.titel, zeilen: erster.zeilen || [], tex: erster.tex, op: erster.op, warum: erster.warum || warumVon(erster, v), eingabe: null };
@@ -396,7 +416,13 @@ function endLoesung(aufgabe, text, opt, basis) {
   try {
     const A = einlesen(aufgabe);
     const r = A.t === 'gl' ? loeseGleichung(A, { ...opt, bereich: 'intervall' }) : null;
-    if (!r) return basis;
+    if (!r) {
+      // Term: das fertige Ergebnis vorschlagen
+      const ziel = nennerMitVariable(A).length ? vereinfacheBruchterm(A).tex.split('=')[0].trim() : null;
+      const e = ziel && texZuEingabe(ziel);
+      if (e && pruefe(aufgabe, text, e, opt).ok) return { titel: 'Zähler zusammenfassen und kürzen', zeilen: [], tex: ziel, warum: 'Jetzt steht alles auf einem Bruchstrich. Fasse den Zähler zusammen und kürze, wenn es geht.', eingabe: e };
+      return basis;
+    }
     let k = null;
     if (r.intervalle) k = intervallEingabe(r.variable, r.intervalle);
     else if (r.art === 'keine') k = 'keine Lösung';

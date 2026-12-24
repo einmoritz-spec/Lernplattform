@@ -36,6 +36,10 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 
 Auf einem gesperrten Gerät brauchen „Ganze Lernplattform“ und das Ausschalten von „Dieses Gerät nur für …“ den Code (steht nirgends in der App, `CODE` in `teilen.js`). Die Sperre wird nicht mitgesichert und beim Laden einer Sicherung nicht aufgehoben. In der Windows-App zeigt der Link auf GitHub Pages.
 
+## Meine Schüler
+
+`schueler/` zeigt der Lehrkraft, was ihre Nachhilfeschüler in Mathe und Englisch geübt haben. `gemeinsam/fortschritt.js` verbindet das Schülergerät und meldet verschlüsselt an den Worker in `schueler-sync/` (Aufbau, Schlüssel, Löschfristen und Betrieb: `schueler-sync/README.md`). Neue Übungsarten melden über `window.LPMelden.eintrag(…)`, ohne Verbindung wird nichts mitgeschrieben.
+
 ## Bildschirmtastatur
 
 `gemeinsam/tastatur.js` + `tastatur-belegung.js` + `tastatur.css` (bisher in Englisch eingebunden): eigene Tastatur für Handy und Tablet statt der Gerätetastatur – kleiner, ohne Wortvorschläge und Autokorrektur. Am PC (Maus als Hauptzeiger) standardmäßig aus.

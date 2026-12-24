@@ -47,6 +47,7 @@ button {
   user-select: none;
 }
 button:disabled { cursor: default; opacity: .35; }
+button { touch-action: manipulation; }
 button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 
 .ic { width: 20px; height: 20px; flex: none; display: block; }
@@ -163,7 +164,10 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
   border-radius: 16px;
   box-shadow: var(--shadow-lg);
   animation: pop .16s ease-out;
+  max-height: calc(100dvh - 68px);
+  overflow-y: auto;
 }
+.popover[hidden] { display: none; }
 @keyframes pop { from { opacity: 0; transform: translateY(-6px) scale(.98); } }
 
 .fn-form { display: flex; align-items: center; gap: 8px; }
@@ -206,8 +210,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
 .random-row { display: flex; align-items: center; gap: 10px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; }
 .chip {
-  height: 32px;
-  padding: 0 12px;
+  height: 40px;
+  padding: 0 13px;
   border-radius: 999px;
   border: 1px solid var(--line-strong);
   font-size: 13px;
@@ -238,7 +242,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
 @keyframes slideIn { from { opacity: 0; transform: translateX(16px); } }
 .guide-head { display: flex; align-items: center; justify-content: space-between; }
 .guide-count { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.guide-x { width: 30px; height: 30px; margin-right: -6px; border-radius: 8px; display: grid; place-items: center; color: var(--muted); }
+.guide-x { width: 40px; height: 40px; margin: -8px -10px -8px 0; border-radius: 8px; display: grid; place-items: center; color: var(--muted); }
 .guide-x:hover { background: var(--soft); color: var(--text); }
 .guide-x .ic { width: 17px; height: 17px; }
 .guide-bar { display: flex; gap: 4px; margin: 10px 0 14px; }
@@ -289,6 +293,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
 .chip-val i { font-style: normal; color: #a78bfa; margin: 0 2px; }
 .muted { color: var(--muted); font-size: 13px; }
 .guide-nav { display: flex; gap: 8px; margin-top: 16px; }
+/* Zurück und Weiter bleiben beim Scrollen sichtbar */
+.guide-nav { position: sticky; bottom: -16px; padding: 8px 0; background: var(--panel); margin-bottom: -8px; }
 .guide-btn { flex: 1; height: 42px; border-radius: 11px; font-weight: 650; transition: background .15s; }
 .guide-btn.ghost { background: var(--soft); border: 1px solid var(--line); }
 .guide-btn.ghost:hover:not(:disabled) { background: #eaeef4; }
@@ -359,6 +365,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
   color: #334155;
   pointer-events: none;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .tangent-badge b { color: var(--violet); font-weight: 700; display: inline-block; min-width: 3.2em; }
 .dotsep { width: 4px; height: 4px; border-radius: 50%; background: #c4b5fd; }
@@ -442,7 +449,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
 }
 .toast[hidden] { display: none; }
 .toast #toastText { flex: 1; min-width: 0; }
-.toast > button { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: #94a3b8; flex: none; }
+.toast > button { width: 40px; height: 40px; margin: -6px -2px 0 0; border-radius: 8px; display: grid; place-items: center; color: #94a3b8; flex: none; }
 .toast > button:hover { background: var(--soft); color: var(--muted); }
 .toast > button .ic { width: 14px; height: 14px; }
 .toast.warn { width: auto; padding-left: 14px; color: #92400e; border-color: #fcd34d; }
@@ -582,7 +589,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
 .status .ic { width: 17px; height: 17px; }
 .solution { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line-strong); animation: pop .2s ease-out; }
 .guide-reveal {
-  margin-top: 12px;
+  margin-top: 4px;
+  min-height: 40px;
   padding: 0;
   font-size: 13px;
   font-weight: 600;
@@ -611,7 +619,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
 .sign-row > span { font-size: 12.5px; color: var(--muted); font-weight: 600; }
 .sign-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .sign-btns button {
-  height: 36px;
+  height: 40px;
   border-radius: 9px;
   border: 1px solid var(--line-strong);
   background: #fff;
@@ -649,7 +657,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
   .seg button, .helps button { width: 38px; height: 38px; }
   .edit .icon-btn, .btn-check { width: 40px; height: 40px; }
   .zoom { right: 6px; top: 6px; }
-  .zoom button { width: 32px; height: 32px; }
+  .zoom button { width: 36px; height: 36px; }
   .badge { top: 6px; left: 8px; font-size: 13px; }
   .tangent-badge { top: 6px; font-size: 12px; padding: 4px 9px; }
 
@@ -657,8 +665,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
   .stage { flex-direction: column; }
   .guide {
     width: auto;
-    max-height: 38dvh;
-    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    max-height: 34dvh;
+    padding: 10px 14px 0;
     border-left: 0;
     border-top: 1px solid var(--line);
     box-shadow: 0 -6px 20px rgba(15, 23, 42, .08);
@@ -672,11 +680,13 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
   .guide-bar { margin: 8px 0 10px; }
   .guide-title { font-size: 17px; margin-bottom: 6px; }
   .guide-body { font-size: 13.5px; }
-  .guide-nav { margin-top: 10px; }
+  .guide-nav { margin: 4px 0 0; bottom: 0; padding: 6px 0 calc(8px + env(safe-area-inset-bottom)); }
+  /* Die Hilfen blendet der Lösungsweg selbst ein. So bleibt mehr Platz für die Graphen. */
+  .stage:has(.guide:not([hidden]):not(.min)) .helps { display: none; }
   .guide-btn { height: 40px; }
 }
 @media (max-width: 400px) {
-  .seg button, .helps button { width: 35px; }
+  .seg button, .helps button { width: 35px; height: 40px; }
   .vsep { margin: 0 2px; }
 }
 @media (max-height: 500px) and (orientation: landscape) {
@@ -693,7 +703,7 @@ html.eingebettet .topbar { box-shadow: none; }
 
 /* ---------- Werkzeugleiste seitlich (ab Tablet-Breite) ---------- */
 .rail-griff { display: none; }
-@media (min-width: 761px) {
+@media (min-width: 761px), (min-width: 560px) and (max-height: 500px) {
   .workspace { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); }
   .workspace > .pane:first-child { grid-column: 2; grid-row: 1; }
   .workspace > .pane:last-child { grid-column: 2; grid-row: 2; border-top: 1px solid var(--line); }
@@ -713,17 +723,17 @@ html.eingebettet .topbar { box-shadow: none; }
   .rail-griff:hover span { background: var(--muted); }
   .rail-griff:active { cursor: grabbing; }
 }
-@media (min-width: 761px) and (max-height: 720px) {
+@media (min-width: 761px) and (max-height: 780px), (min-width: 560px) and (max-height: 500px) {
   .seg button, .helps button { width: 38px; height: 34px; }
   .toolbar { gap: 6px; }
   .edit .icon-btn, .btn-check { height: 38px; }
 }
-@media (min-width: 761px) and (max-height: 590px) {
+@media (min-width: 761px) and (max-height: 650px), (min-width: 560px) and (max-height: 500px) {
   .seg, .helps { display: grid; grid-template-columns: repeat(2, auto); }
   .seg .vsep, .helps .vsep { display: none; }
   .edit { flex-direction: row; flex-wrap: wrap; justify-content: center; max-width: 84px; }
 }
-@media (min-width: 761px) and (max-height: 480px) {
+@media (min-width: 560px) and (max-height: 480px) {
   .seg, .helps { grid-template-columns: repeat(3, auto); }
   .seg button, .helps button { width: 36px; height: 32px; }
   .edit { max-width: none; flex-wrap: nowrap; }
@@ -735,3 +745,11 @@ html.eingebettet .topbar { box-shadow: none; }
   .workspace > .pane:last-child { border-top: 2px solid #b4bfcd; }
 }
 @media (max-width: 520px) { .toast { top: auto; bottom: 10px; left: 10px; right: 10px; width: auto; } }
+
+/* Handy im Querformat: Lösungsweg neben den Graphen */
+@media (min-width: 560px) and (max-width: 760px) and (max-height: 500px) {
+  .stage { flex-direction: row; }
+  .guide { width: 250px; max-height: none; border-top: 0; border-left: 1px solid var(--line); animation: slideIn .2s ease-out; }
+  .guide-min { display: none; }
+  .tangent-badge { top: auto; bottom: 6px; }
+}

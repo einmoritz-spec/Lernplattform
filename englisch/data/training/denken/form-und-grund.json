@@ -6,15 +6,15 @@
    "title": "Modalverben & Passiv",
    "items": [
     {
-     "question": "You ___ smoke here.",
+     "question": "You ___ smoke in here. It's strictly forbidden.",
      "options": [
       "mustn't",
       "don't have to"
      ],
      "correctIndex": 0,
      "reasons": [
-      "Verbot — es ist verboten",
-      "keine Notwendigkeit — man muss es nicht, darf es aber"
+      "Verbot: Es ist nicht erlaubt.",
+      "Keine Pflicht: Man darf, muss aber nicht."
      ],
      "correctReasonIndex": 0
     },
@@ -26,8 +26,8 @@
      ],
      "correctIndex": 1,
      "reasons": [
-      "Verbot — es ist verboten",
-      "keine Notwendigkeit — man muss es nicht, darf es aber"
+      "Verbot: Es ist nicht erlaubt.",
+      "Keine Pflicht: Man darf, muss aber nicht."
      ],
      "correctReasonIndex": 1
     },
@@ -122,8 +122,8 @@
      ],
      "correctIndex": 1,
      "reasons": [
-      "Present Progressive, weil es genau jetzt in diesem Moment passiert",
-      "Simple Present, weil es eine Gewohnheit beschreibt"
+      "Present Progressive: Es passiert genau in diesem Moment.",
+      "Simple Present: Es ist eine regelmäßige Gewohnheit."
      ],
      "correctReasonIndex": 0
     }
@@ -203,41 +203,420 @@
      "correctReasonIndex": 0
     },
     {
-     "question": "I will call you ___ I arrive.",
+     "question": "I'll text you when I ___ home.",
      "options": [
-      "when",
-      "will arrive"
-     ],
-     "correctIndex": 0,
-     "reasons": [
-      "Nach when steht im Nebensatz Präsens, kein will",
-      "Nach when steht immer will"
-     ],
-     "correctReasonIndex": 0
-    },
-    {
-     "question": "She ___ here since 2020.",
-     "options": [
-      "lives",
-      "has lived"
+      "will get",
+      "get",
+      "got"
      ],
      "correctIndex": 1,
      "reasons": [
-      "since + Zeitpunkt, andauernd → Present Perfect",
-      "since verlangt Simple Past"
+      "Nach when (Zukunft) steht im Nebensatz Präsens.",
+      "Nach when steht für Zukünftiges immer will.",
+      "Nach when steht immer die Vergangenheit."
      ],
      "correctReasonIndex": 0
     },
     {
-     "question": "By the time we arrived, the film ___.",
+     "question": "I ___ my bike since Monday, and I still can't find it.",
      "options": [
-      "had started",
-      "started"
+      "am missing",
+      "have been missing",
+      "was missing"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "since: seit Montag bis jetzt, also Present Perfect (Progressive).",
+      "since verlangt das Simple Past bzw. Past Progressive.",
+      "still verlangt immer das Present Progressive."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "___ the heavy rain, the match went ahead.",
+     "options": [
+      "Despite",
+      "Although"
      ],
      "correctIndex": 0,
      "reasons": [
-      "Past Perfect – es war schon vor unserer Ankunft passiert",
-      "Simple Past reicht immer aus"
+      "Vor einem Nomen steht despite, nicht although.",
+      "Vor einem Nomen steht although, nicht despite."
+     ],
+     "correctReasonIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "If-Sätze (Mittelstufe)",
+   "items": [
+    {
+     "question": "If it ___ tomorrow, we'll stay at home.",
+     "options": [
+      "will rain",
+      "rains",
+      "rained"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Zukunft verlangt im if-Satz immer will.",
+      "Typ II: unwahrscheinlich, deshalb Simple Past.",
+      "Typ I: mögliche Bedingung, im if-Satz Simple Present."
+     ],
+     "correctReasonIndex": 2
+    },
+    {
+     "question": "If I ___ a dog, I would take it for long walks.",
+     "options": [
+      "have",
+      "would have",
+      "had"
+     ],
+     "correctIndex": 2,
+     "reasons": [
+      "Typ II: nur vorgestellt, im if-Satz Simple Past.",
+      "Typ I: sehr wahrscheinlich, deshalb Präsens.",
+      "would gehört in beide Satzteile."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "If she ___ earlier, she wouldn't have missed the train.",
+     "options": [
+      "had left",
+      "would leave",
+      "left"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Typ II: Es kann noch passieren.",
+      "Zustand, der bis heute andauert.",
+      "Typ III: Vergangenheit, die nicht mehr zu ändern ist."
+     ],
+     "correctReasonIndex": 2
+    },
+    {
+     "question": "Water boils if you ___ it to 100 degrees.",
+     "options": [
+      "will heat",
+      "heat",
+      "heated"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Typ 0: allgemeine Tatsache, beide Teile im Präsens.",
+      "Einmalige Vorhersage, deshalb will.",
+      "Gedankenspiel, deshalb Simple Past."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "I ___ you if I had your number.",
+     "options": [
+      "will call",
+      "called",
+      "would call"
+     ],
+     "correctIndex": 2,
+     "reasons": [
+      "Typ I: Im Hauptsatz steht will.",
+      "Typ II: Im Hauptsatz steht would + Grundform.",
+      "Im Hauptsatz und im if-Satz steht dieselbe Zeit."
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "We'll miss the film unless we ___ now.",
+     "options": [
+      "leave",
+      "don't leave",
+      "will leave"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "unless heißt „wenn nicht“, also keine zweite Verneinung.",
+      "unless heißt „falls“, also muss man verneinen.",
+      "Nach unless steht für Zukünftiges immer will."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "If he hadn't eaten so much, he ___ sick now.",
+     "options": [
+      "won't feel",
+      "wouldn't feel",
+      "hadn't felt"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Typ III: Die Folge liegt in der Vergangenheit.",
+      "Mischtyp: frühere Ursache, Folge in der Gegenwart.",
+      "Typ I: Die Folge ist sehr wahrscheinlich."
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "I wish I ___ the answer right now.",
+     "options": [
+      "know",
+      "would know",
+      "knew"
+     ],
+     "correctIndex": 2,
+     "reasons": [
+      "wish + Präsens: Wunsch für jetzt.",
+      "wish + would: eigene Kenntnisse in der Gegenwart.",
+      "wish + Simple Past: Wunsch für die Gegenwart."
+     ],
+     "correctReasonIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Gerund, Infinitiv und Wortstellung (Klasse 8–10)",
+   "items": [
+    {
+     "question": "She enjoys ___ in the sea.",
+     "options": [
+      "swimming",
+      "to swim",
+      "swim"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Nach enjoy steht der Infinitiv mit to.",
+      "Nach enjoy steht die -ing-Form.",
+      "Nach Verben des Mögens steht die Grundform."
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "He stopped ___ his phone because it rang.",
+     "options": [
+      "answering",
+      "to answer",
+      "answered"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "stop + -ing: Er hörte mit dieser Tätigkeit auf.",
+      "Nach stop steht immer das Partizip.",
+      "stop + to: Er hielt an, um etwas zu tun."
+     ],
+     "correctReasonIndex": 2
+    },
+    {
+     "question": "I remember ___ the door, so it must be locked.",
+     "options": [
+      "to lock",
+      "lock",
+      "locking"
+     ],
+     "correctIndex": 2,
+     "reasons": [
+      "remember + -ing: Erinnerung an etwas, das schon getan ist.",
+      "remember + to: daran denken, etwas noch zu tun.",
+      "Nach remember steht die Grundform."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "Who ___ the window?",
+     "options": [
+      "broke",
+      "did break",
+      "did broke"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Jede Frage im Simple Past braucht did.",
+      "did steht zusammen mit der Past-Form.",
+      "Frage nach dem Subjekt: ohne did."
+     ],
+     "correctReasonIndex": 2
+    },
+    {
+     "question": "Can you tell me where ___?",
+     "options": [
+      "is the station",
+      "the station is",
+      "does the station"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Indirekte Frage: Wortstellung wie im Aussagesatz.",
+      "Nach Fragewörtern steht immer das Verb vor dem Subjekt.",
+      "Höfliche Fragen brauchen do oder does."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "My parents let me ___ up late on Fridays.",
+     "options": [
+      "to stay",
+      "staying",
+      "stay"
+     ],
+     "correctIndex": 2,
+     "reasons": [
+      "let + Objekt + Infinitiv mit to.",
+      "let + Objekt + Grundform ohne to.",
+      "Nach let steht die -ing-Form."
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "I'm looking forward to ___ you.",
+     "options": [
+      "seeing",
+      "see",
+      "have seen"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "to ist hier Präposition, darum folgt -ing.",
+      "to gehört zum Infinitiv, darum folgt die Grundform.",
+      "Zukünftiges steht nach to im Perfekt."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "Never ___ such a noisy crowd.",
+     "options": [
+      "I have seen",
+      "have I seen",
+      "I did see"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Nach Never bleibt die normale Wortstellung.",
+      "Nach Never am Satzanfang: Inversion.",
+      "Nach Never steht immer did."
+     ],
+     "correctReasonIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Modalverben, Partizipien, Konjunktiv",
+   "items": [
+    {
+     "question": "The lights are off. They ___ have gone to bed.",
+     "options": [
+      "can't",
+      "should",
+      "must"
+     ],
+     "correctIndex": 2,
+     "reasons": [
+      "Ausgeschlossen: Es kann nicht so gewesen sein.",
+      "Vorwurf: Es wäre ihre Pflicht gewesen.",
+      "Sichere Schlussfolgerung über die Vergangenheit."
+     ],
+     "correctReasonIndex": 2
+    },
+    {
+     "question": "You ___ have told me! I waited for an hour.",
+     "options": [
+      "should",
+      "must",
+      "might not"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Sichere Vermutung über die Vergangenheit.",
+      "Vorwurf: Es wäre richtig gewesen, ist aber nicht geschehen.",
+      "Verbot in der Vergangenheit."
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "___ from the hill, the town looks tiny.",
+     "options": [
+      "Seeing",
+      "Seen",
+      "Having seen"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Present Participle: Die Stadt sieht selbst.",
+      "Perfektpartizip: Die Stadt hat vorher gesehen.",
+      "Past Participle: Die Stadt wird gesehen (passivisch)."
+     ],
+     "correctReasonIndex": 2
+    },
+    {
+     "question": "___ finished her essay, she went for a run.",
+     "options": [
+      "Being",
+      "Had",
+      "Having"
+     ],
+     "correctIndex": 2,
+     "reasons": [
+      "Having + Partizip: Diese Handlung war zuerst fertig.",
+      "Being + Partizip: Beides geschieht gleichzeitig.",
+      "Had leitet hier einen Nebensatz ohne Subjekt ein."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "The committee insisted that he ___ present.",
+     "options": [
+      "be",
+      "is being",
+      "will be"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Indirekte Rede verlangt die Zukunft.",
+      "Eine laufende Handlung verlangt die Verlaufsform.",
+      "Subjunctive: Nach insist that steht bei Forderungen die Grundform."
+     ],
+     "correctReasonIndex": 2
+    },
+    {
+     "question": "My brother, ___ lives in Leeds, is a nurse.",
+     "options": [
+      "that",
+      "who",
+      "which"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Nicht notwendiger Relativsatz mit Komma: kein that.",
+      "Bei Personen steht immer that, auch nach Komma.",
+      "which steht für Personen, wenn ein Komma davor ist."
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "By next June, she ___ here for ten years.",
+     "options": [
+      "will work",
+      "has worked",
+      "will have worked"
+     ],
+     "correctIndex": 2,
+     "reasons": [
+      "Spontane Entscheidung für die Zukunft.",
+      "Bis zu einem Zeitpunkt in der Zukunft abgeschlossen.",
+      "Seit einem Zeitpunkt bis heute."
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "He is said ___ a fortune in the 1990s.",
+     "options": [
+      "to have made",
+      "to make",
+      "that he made"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Passiv mit Infinitiv; das Frühere braucht to have + Partizip.",
+      "Der einfache Infinitiv drückt Vorzeitigkeit aus.",
+      "Nach is said folgt ein that-Satz ohne Subjektwechsel."
      ],
      "correctReasonIndex": 0
     }

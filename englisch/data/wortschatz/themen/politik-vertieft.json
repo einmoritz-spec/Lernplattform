@@ -49,7 +49,7 @@
   },
   {
    "en": "checks and balances",
-   "de": "Gewaltenteilung, gegenseitige Kontrolle",
+   "de": "gegenseitige Kontrolle der Staatsgewalten",
    "example": "The US system is based on [checks and balances]."
   },
   {
@@ -65,7 +65,7 @@
   {
    "en": "to veto",
    "de": "ein Veto einlegen",
-   "example": "The president can [veto] a law."
+   "example": "The President can [veto] a bill passed by Congress."
   },
   {
    "en": "campaign",
@@ -126,6 +126,96 @@
    "en": "manifesto",
    "de": "Wahlprogramm",
    "example": "The party published its [manifesto]."
+  },
+  {
+   "en": "separation of powers",
+   "de": "Gewaltenteilung",
+   "example": "The [separation of powers] divides the state into three independent branches."
+  },
+  {
+   "en": "judiciary",
+   "de": "Judikative, Richterschaft",
+   "example": "An independent [judiciary] can stop the government from breaking the law."
+  },
+  {
+   "en": "executive",
+   "de": "Exekutive, ausführende Gewalt",
+   "example": "The [executive] puts the laws into practice."
+  },
+  {
+   "en": "legislature",
+   "de": "Legislative, gesetzgebende Gewalt",
+   "example": "In Germany, the Bundestag is part of the [legislature]."
+  },
+  {
+   "en": "bill",
+   "de": "Gesetzentwurf",
+   "example": "The [bill] must pass both chambers before it becomes law."
+  },
+  {
+   "en": "ballot",
+   "de": "geheime Abstimmung",
+   "example": "The workers held a [ballot] on whether to strike.",
+   "hint": "ein Wort"
+  },
+  {
+   "en": "polling station",
+   "de": "Wahllokal",
+   "example": "The [polling station] closes at ten in the evening."
+  },
+  {
+   "en": "to run for office",
+   "de": "für ein Amt kandidieren",
+   "example": "She decided to [run for office] in her home town.",
+   "hint": "nicht: stand for"
+  },
+  {
+   "en": "incumbent",
+   "de": "Amtsinhaber(in)",
+   "example": "The [incumbent] lost the election to a newcomer."
+  },
+  {
+   "en": "landslide victory",
+   "de": "Erdrutschsieg",
+   "example": "The party won a [landslide victory] with a majority of over 150 seats.",
+   "hint": "zwei Wörter"
+  },
+  {
+   "en": "to hold to account",
+   "de": "zur Rechenschaft ziehen",
+   "example": "Those in power must be [held to account] by a free press.",
+   "hint": "mit „account“"
+  },
+  {
+   "en": "to implement",
+   "de": "umsetzen",
+   "example": "The government failed to [implement] the reforms it had announced.",
+   "hint": "nicht: carry out"
+  },
+  {
+   "en": "to ratify",
+   "de": "ratifizieren, förmlich bestätigen",
+   "example": "Every member state must [ratify] the treaty."
+  },
+  {
+   "en": "to undermine",
+   "de": "untergraben",
+   "example": "Fake news can [undermine] trust in elections."
+  },
+  {
+   "en": "accountability",
+   "de": "Rechenschaftspflicht",
+   "example": "Regular elections ensure the [accountability] of politicians."
+  },
+  {
+   "en": "authoritarian",
+   "de": "autoritär",
+   "example": "In an [authoritarian] state, critics of the government are silenced."
+  },
+  {
+   "en": "rule of law",
+   "de": "Rechtsstaatlichkeit",
+   "example": "The [rule of law] means that even ministers must obey the law."
   }
  ]
 }

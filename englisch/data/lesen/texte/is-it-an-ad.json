@@ -62,6 +62,26 @@
     "She wrote to AquaGo"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What is the difference between an honest tip and an advert, according to the text?",
+   "options": [
+    "For an advert, the person gets something",
+    "An advert is always much longer",
+    "An honest tip never mentions a product",
+    "An advert only appears on television"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What can a discount code in a post tell you?",
+   "options": [
+    "The product is certainly the best one",
+    "The video is not an advert at all",
+    "The bottle is completely free for everyone",
+    "The person may earn something if you buy"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -140,16 +160,36 @@
    "de": "Influencer(in)"
   },
   {
+   "en": "followers",
+   "de": "Follower, Abonnenten"
+  },
+  {
+   "en": "brand",
+   "de": "Marke"
+  },
+  {
+   "en": "company",
+   "de": "Firma, Unternehmen"
+  },
+  {
+   "en": "label",
+   "de": "Kennzeichnung"
+  },
+  {
+   "en": "discount",
+   "de": "Rabatt"
+  },
+  {
+   "en": "compare",
+   "de": "vergleichen"
+  },
+  {
+   "en": "reviews",
+   "de": "Bewertungen, Testberichte"
+  },
+  {
    "en": "hidden advertising",
    "de": "Schleichwerbung"
-  },
-  {
-   "en": "product placement",
-   "de": "Produktplatzierung"
-  },
-  {
-   "en": "sponsored",
-   "de": "gesponsert"
   }
  ]
 }

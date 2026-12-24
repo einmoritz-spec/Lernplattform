@@ -52,6 +52,36 @@
     "Crime has nothing to do with inequality"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does the phrase 'social glue' refer to?",
+   "options": [
+    "The money that the state spends on cheap housing",
+    "The laws that stop people from moving to richer areas",
+    "The trust and connections that hold people together",
+    "The school rules that all pupils have to follow"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why does the author write that the two places 'seem to belong to different countries'?",
+   "options": [
+    "To dramatise how different living conditions are within one city",
+    "To explain that Canary Wharf is not officially part of London",
+    "To show that people there need a passport to travel east",
+    "To point out that different languages are spoken at each station"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Which of these best describes how the author deals with the debate?",
+   "options": [
+    "Only the free-market position is explained and strongly supported",
+    "The author refuses to mention any possible solution to the problem",
+    "The author mocks the critics and praises the richest households",
+    "Both positions are reported, but the ending leans towards reducing gaps"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -92,7 +122,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Wilkinson and Pickett are economists from the USA.",
+   "question": "Wilkinson and Pickett teach at the University of York.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +148,76 @@
   {
    "question": "\"The place where a child is born should not decide how long they will live.\" Discuss.",
    "sample": "Most people would agree with this statement in principle, because it is unfair that a child's health and future depend on its parents' income or neighbourhood. However, opinions differ on how far the state should go. Higher taxes and more support for poorer areas could reduce the gap, but they cost money and may discourage some people. In my view, equal chances in education and health care are the minimum a rich society owes its children."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "overcrowded",
+   "de": "überfüllt, überbelegt"
+  },
+  {
+   "en": "unequal",
+   "de": "ungleich"
+  },
+  {
+   "en": "households",
+   "de": "Haushalte"
+  },
+  {
+   "en": "wealth",
+   "de": "Vermögen, Reichtum"
+  },
+  {
+   "en": "deprived",
+   "de": "sozial benachteiligt"
+  },
+  {
+   "en": "income",
+   "de": "Einkommen"
+  },
+  {
+   "en": "vocabulary",
+   "de": "Wortschatz"
+  },
+  {
+   "en": "tutoring",
+   "de": "Nachhilfe"
+  },
+  {
+   "en": "motivates",
+   "de": "motiviert, spornt an"
+  },
+  {
+   "en": "poorest",
+   "de": "die Ärmsten"
+  },
+  {
+   "en": "crime",
+   "de": "Kriminalität"
+  },
+  {
+   "en": "taxes",
+   "de": "Steuern"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise how inequality affects children and young people, according to the text.",
+   "words": "ca. 150 Wörter",
+   "sample": "The text explains that inequality starts to shape people's lives even before they are born. In the first place, children from families with little money often know fewer words when they begin school. At home, many of them live in crowded flats where it is hard to find a quiet place to study. Their parents may also be unable to pay for extra lessons, music or school outings.<br><br>These disadvantages add up over the years, so that by the end of secondary school poorer pupils have, on average, clearly weaker results than others. The differences continue after school: although few young people attend private schools, former private pupils are strongly represented in important jobs in law, the media and government. Where a child grows up can even influence how long he or she will live."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the introduction draws the reader into the topic of inequality.",
+   "words": "ca. 200 Wörter",
+   "sample": "The introduction turns an abstract subject into a journey that the reader can imagine making. It starts with the imperative 'Take the Elizabeth line', which addresses readers directly and seems to invite them on board. The use of 'you' continues in the next sentence, so that we experience the change of scenery ourselves.<br><br>The two destinations are described in sharp contrast. Canary Wharf is 'glittering' and full of 'glass towers' and bankers with 'six-figure salaries'. These images suggest brightness, height and success. Further east, the key words are 'overcrowded flats' and 'free school meals', which stand for lack of space and money. The details are concrete and concern children, so they appeal to the reader's sympathy.<br><br>The short time span of 'less than ten minutes' makes the contrast even more shocking: distance cannot explain such differences.<br><br>Finally, the author writes that the places can see each other and 'yet they seem to belong to different countries'. This paradox sums up the problem and raises the question of how such a divide is possible within one city. The reader is therefore curious to find the explanation in the following paragraphs."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the view that private schools should be abolished in order to create equal opportunities.",
+   "words": "ca. 200 Wörter",
+   "sample": "Former private-school pupils hold many influential jobs in Britain. Would closing private schools solve the problem?<br><br>Supporters of this idea argue that money should not buy a better start in life. Small classes, excellent facilities and useful contacts give some children an advantage that others can never make up. If wealthy parents had to use state schools, they might also fight harder for their quality.<br><br>However, I am not convinced. Parents would still find ways to help their children, for example by hiring tutors or moving to expensive areas with popular schools. A ban would also limit the freedom to choose an education, and some private schools support pupils with special needs or give scholarships. Above all, closing good schools does not automatically improve weak ones.<br><br>In my opinion, it would be wiser to invest heavily in schools in deprived neighbourhoods, pay for free tutoring and trips, and ask universities and employers to consider where applicants come from. This would help far more children than a ban. Private schools could remain, but they should not receive special advantages from the state."
   }
  ]
 }

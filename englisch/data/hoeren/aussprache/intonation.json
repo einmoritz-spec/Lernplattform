@@ -196,6 +196,183 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Befehle, Ausrufe, Nachfragen",
+   "items": [
+    {
+     "question": "Sit down and be quiet! (strenge Aufforderung)",
+     "options": [
+      "Die Stimme fällt am Ende ↘",
+      "Die Stimme steigt am Ende ↗",
+      "Die Stimme bleibt durchgehend gleich hoch →"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "What a brilliant idea! (begeisterter Ausruf)",
+     "options": [
+      "Die Stimme steigt am Ende ↗",
+      "Die Stimme fällt am Ende ↘",
+      "Die Stimme bleibt durchgehend gleich hoch →"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Who left the door open? (Fragewort-Frage)",
+     "options": [
+      "Die Stimme steigt am Ende ↗",
+      "Die Stimme bleibt durchgehend gleich hoch →",
+      "Die Stimme fällt am Ende ↘"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Do you take milk in your tea? (höfliche Ja/Nein-Frage)",
+     "options": [
+      "Die Stimme fällt am Ende ↘",
+      "Die Stimme steigt am Ende ↗",
+      "Die Stimme bleibt durchgehend gleich hoch →"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„You're leaving already?“ ↗ Was bewirkt die steigende Melodie?",
+     "options": [
+      "Aus dem Aussagesatz wird eine überraschte Frage.",
+      "Der Satz wird zu einem Befehl.",
+      "Der Sprecher stellt nur nüchtern etwas fest."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Jemand ruft deinen Namen und du antwortest „Yes?“ Wie klingt das?",
+     "options": [
+      "Die Stimme fällt am Ende ↘ („Ja, stimmt.“)",
+      "Die Stimme steigt am Ende ↗ („Ja, was gibt's?“)",
+      "Die Stimme bleibt durchgehend gleich hoch →"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Welches Wort trägt die Botschaft?",
+   "items": [
+    {
+     "question": "„MARY is coming on Friday.“ Was wird betont?",
+     "options": [
+      "Sie kommt am Freitag, nicht an einem anderen Tag.",
+      "Man ist nicht sicher, ob sie kommt.",
+      "Mary kommt, nicht jemand anderes."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„Mary is coming on FRIDAY.“ Was wird betont?",
+     "options": [
+      "Mary kommt, nicht jemand anderes.",
+      "Sie kommt am Freitag, nicht an einem anderen Tag.",
+      "Sie kommt wirklich, auch wenn du es nicht glaubst."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„Mary IS coming on Friday.“ Wann sagt man das so?",
+     "options": [
+      "Wenn jemand bezweifelt hat, dass sie kommt.",
+      "Wenn jemand fragt, wer kommt.",
+      "Wenn jemand fragt, an welchem Tag sie kommt."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„I THOUGHT it was your birthday.“ (Betonung auf thought) Was schwingt mit?",
+     "options": [
+      "Ich weiß sicher, dass du Geburtstag hast.",
+      "Nicht ich, sondern jemand anderes hat das geglaubt.",
+      "Ich habe es geglaubt, aber anscheinend stimmt es nicht."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„She gave HIM the tickets.“ Was ist gemeint?",
+     "options": [
+      "Sie hat die Karten verschenkt, nicht verkauft.",
+      "Er hat die Karten bekommen, nicht jemand anderes.",
+      "Er bekam die Karten, nicht das Geld."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Die Verkäuferin reicht dir den blauen Pullover. Wie sagst du, dass du den roten wolltest?",
+     "options": [
+      "No, I wanted the RED one.",
+      "No, I WANTED the red one.",
+      "No, I wanted the red ONE."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Schwache Formen und Untertöne",
+   "items": [
+    {
+     "question": "Wie klingt „from“ in „I'm from London.“?",
+     "options": [
+      "stark: /frɒm/",
+      "schwach: /frəm/",
+      "wie /frʌʊm/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie klingt „from“ in „Where are you from?“",
+     "options": [
+      "schwach: /frəm/, wie immer",
+      "Es wird verschluckt.",
+      "stark: /frɒm/, weil es am Satzende steht"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Wie klingt „and“ in „fish and chips“?",
+     "options": [
+      "kurz und schwach: /ən/",
+      "immer deutlich: /ænd/",
+      "wie /ʌnt/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Wie klingt „was“ in „He was at home.“?",
+     "options": [
+      "stark: /wɒz/",
+      "wie /vas/",
+      "schwach: /wəz/"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Wie klingt „to“ in „I want to go home.“?",
+     "options": [
+      "lang: /tuː/",
+      "schwach: /tə/",
+      "wie /toʊ/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„I liked the FILM …“ Die Stimme fällt und steigt dann wieder (↘↗). Was erwartet man?",
+     "options": [
+      "Gleich folgt eine Einschränkung, etwa „… but not the ending.“",
+      "Der Sprecher ist restlos begeistert und fertig.",
+      "Der Sprecher fragt, ob du den Film kennst."
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ]
 }

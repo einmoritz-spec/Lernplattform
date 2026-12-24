@@ -51,7 +51,10 @@
     },
     {
      "prompt": "bet (last year)",
-     "answer": "bet",
+     "answer": [
+      "bet",
+      "betted"
+     ],
      "plain": "bet"
     },
     {
@@ -293,7 +296,10 @@
     },
     {
      "prompt": "hang (on Monday)",
-     "answer": "hung",
+     "answer": [
+      "hung",
+      "hanged"
+     ],
      "plain": "hang"
     },
     {
@@ -395,7 +401,10 @@
     },
     {
      "prompt": "lie (yesterday)",
-     "answer": "lay",
+     "answer": [
+      "lay",
+      "lied"
+     ],
      "plain": "lie"
     },
     {
@@ -448,7 +457,10 @@
     },
     {
      "prompt": "quit (three weeks ago)",
-     "answer": "quit",
+     "answer": [
+      "quit",
+      "quitted"
+     ],
      "plain": "quit"
     },
     {
@@ -538,7 +550,10 @@
     },
     {
      "prompt": "shrink (in 2020)",
-     "answer": "shrank",
+     "answer": [
+      "shrank",
+      "shrunk"
+     ],
      "plain": "shrink"
     },
     {
@@ -553,7 +568,10 @@
     },
     {
      "prompt": "sink (an hour ago)",
-     "answer": "sank",
+     "answer": [
+      "sank",
+      "sunk"
+     ],
      "plain": "sink"
     },
     {
@@ -640,7 +658,10 @@
     },
     {
      "prompt": "spring (three weeks ago)",
-     "answer": "sprang",
+     "answer": [
+      "sprang",
+      "sprung"
+     ],
      "plain": "spring"
     },
     {
@@ -855,7 +876,10 @@
    "items": [
     {
      "prompt": "she (already / finish) her homework",
-     "answer": "has already finished"
+     "answer": [
+      "has already finished",
+      "has finished already"
+     ]
     },
     {
      "prompt": "I (never / be) to Australia",
@@ -871,7 +895,10 @@
     },
     {
      "prompt": "we (live) here for ten years",
-     "answer": "have lived"
+     "answer": [
+      "have lived",
+      "have been living"
+     ]
     },
     {
      "prompt": "she (know) him since 2019",
@@ -884,7 +911,143 @@
     },
     {
      "prompt": "he (already / eat)",
-     "answer": "has already eaten"
+     "answer": [
+      "has already eaten",
+      "has eaten already"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Present Progressive",
+   "mode": "type",
+   "items": [
+    {
+     "prompt": "Look! It (snow)",
+     "answer": "is snowing",
+     "plain": "it (snow)"
+    },
+    {
+     "prompt": "Listen! Someone (sing)",
+     "answer": "is singing",
+     "plain": "someone (sing)"
+    },
+    {
+     "prompt": "I (write) an email right now",
+     "answer": "am writing",
+     "plain": "I (write) an email"
+    },
+    {
+     "prompt": "The kids (swim) at the moment",
+     "answer": "are swimming",
+     "plain": "the kids (swim)"
+    },
+    {
+     "prompt": "She (sit) on the stairs now",
+     "answer": "is sitting",
+     "plain": "she (sit) on the stairs"
+    },
+    {
+     "prompt": "We (have) dinner at the moment",
+     "answer": "are having",
+     "plain": "we (have) dinner"
+    },
+    {
+     "prompt": "Dad (lie) on the sofa now",
+     "answer": "is lying",
+     "plain": "Dad (lie) on the sofa"
+    },
+    {
+     "prompt": "They (run) to the bus stop. Look!",
+     "answer": "are running",
+     "plain": "they (run) to the bus stop"
+    },
+    {
+     "prompt": "He (not / listen) right now",
+     "answer": [
+      "is not listening",
+      "isn't listening"
+     ],
+     "plain": "he (not / listen)"
+    },
+    {
+     "prompt": "Why (you / cry)?",
+     "answer": "are you crying",
+     "plain": "why (you / cry)?"
+    },
+    {
+     "prompt": "I (not / wear) a coat today",
+     "answer": [
+      "am not wearing",
+      "'m not wearing"
+     ],
+     "plain": "I (not / wear) a coat"
+    },
+    {
+     "prompt": "Shh! The baby (sleep)",
+     "answer": "is sleeping",
+     "plain": "the baby (sleep)"
+    }
+   ]
+  },
+  {
+   "title": "Future: will oder going to?",
+   "mode": "type",
+   "items": [
+    {
+     "prompt": "The phone is ringing. – I (get) it!",
+     "answer": [
+      "will get",
+      "'ll get"
+     ]
+    },
+    {
+     "prompt": "Look at that wall! It (fall) down",
+     "answer": "is going to fall"
+    },
+    {
+     "prompt": "I've decided: I (learn) the drums",
+     "answer": [
+      "am going to learn",
+      "'m going to learn"
+     ]
+    },
+    {
+     "prompt": "I think Spain (win) the match",
+     "answer": "will win"
+    },
+    {
+     "prompt": "We've bought the paint. We (paint) my room",
+     "answer": [
+      "are going to paint",
+      "'re going to paint"
+     ]
+    },
+    {
+     "prompt": "I promise I (not / tell) anyone",
+     "answer": [
+      "will not tell",
+      "won't tell"
+     ]
+    },
+    {
+     "prompt": "She feels sick. She (be) sick!",
+     "answer": "is going to be"
+    },
+    {
+     "prompt": "This bag is heavy. – I (carry) it for you",
+     "answer": [
+      "will carry",
+      "'ll carry"
+     ]
+    },
+    {
+     "prompt": "Perhaps they (come) later",
+     "answer": "will come"
+    },
+    {
+     "prompt": "He's saved all year because he (buy) a scooter",
+     "answer": "is going to buy"
     }
    ]
   }

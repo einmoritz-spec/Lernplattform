@@ -11,5 +11,6 @@
   "Handlungsschritte in der richtigen Reihenfolge?",
   "Imperativ für die Anleitung?",
   "Zeitangabe (15 Minuten) enthalten?"
- ]
+ ],
+ "guide": "<p>Ein Rezept hat zwei Teile: die Zutaten und die Anleitung. Die Anleitung steht im Imperativ.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Überschrift</strong></td><td>Was wird gekocht und für wie viele Personen?</td></tr><tr><td><strong>Zutaten</strong></td><td>Liste mit Mengen.</td></tr><tr><td><strong>Anleitung</strong></td><td>Schritt für Schritt, ein Schritt pro Satz.</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Mengen</strong></p><ul class=\"phrases\"><li><em>250 g of flour</em></li><li><em>half a litre of …</em></li><li><em>a pinch of …</em></li><li><em>two tablespoons of …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Schritte</strong></p><ul class=\"phrases\"><li><em>Mix … in a bowl.</em></li><li><em>Add …</em></li><li><em>Heat … in a pan.</em></li><li><em>When …, turn … over.</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Reihenfolge</strong></p><ul class=\"phrases\"><li><em>First …</em></li><li><em>Then …</em></li><li><em>After that …</em></li><li><em>Finally …</em></li></ul>\n<h4>Tipps</h4><ul><li>„Teig“ heißt bei Pfannkuchen <em>batter</em>.</li><li>Imperativ: <em>Mix</em>, nicht <em>You are mixing</em>.</li><li>Vergiss die Ruhezeit nicht.</li></ul>"
 }

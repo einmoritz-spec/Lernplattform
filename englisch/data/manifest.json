@@ -24,11 +24,11 @@
        "file": "grammatik/zeiten/simple-present.json",
        "parts": {
         "uebungen": 21,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 47
+       "n": 48
       },
       {
        "id": "present-progressive",
@@ -38,11 +38,11 @@
        "file": "grammatik/zeiten/present-progressive.json",
        "parts": {
         "uebungen": 20,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 46
+       "n": 47
       },
       {
        "id": "present-contrast",
@@ -52,11 +52,11 @@
        "file": "grammatik/zeiten/present-contrast.json",
        "parts": {
         "uebungen": 19,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 16
        },
-       "n": 49
+       "n": 50
       },
       {
        "id": "simple-past",
@@ -66,11 +66,11 @@
        "file": "grammatik/zeiten/simple-past.json",
        "parts": {
         "uebungen": 21,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 6,
         "mehr": 12
        },
-       "n": 48
+       "n": 49
       },
       {
        "id": "past-progressive",
@@ -80,11 +80,11 @@
        "file": "grammatik/zeiten/past-progressive.json",
        "parts": {
         "uebungen": 20,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 46
+       "n": 47
       },
       {
        "id": "past-contrast",
@@ -94,11 +94,11 @@
        "file": "grammatik/zeiten/past-contrast.json",
        "parts": {
         "uebungen": 18,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 16
        },
-       "n": 48
+       "n": 49
       },
       {
        "id": "present-perfect",
@@ -108,11 +108,11 @@
        "file": "grammatik/zeiten/present-perfect.json",
        "parts": {
         "uebungen": 18,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 44
+       "n": 45
       },
       {
        "id": "going-to-future",
@@ -122,11 +122,11 @@
        "file": "grammatik/zeiten/going-to-future.json",
        "parts": {
         "uebungen": 19,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 45
+       "n": 46
       },
       {
        "id": "will-future",
@@ -136,11 +136,11 @@
        "file": "grammatik/zeiten/will-future.json",
        "parts": {
         "uebungen": 18,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 44
+       "n": 45
       },
       {
        "id": "perfect-past-contrast",
@@ -150,11 +150,11 @@
        "file": "grammatik/zeiten/perfect-past-contrast.json",
        "parts": {
         "uebungen": 18,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 16
        },
-       "n": 48
+       "n": 49
       },
       {
        "id": "zeiten-mix",
@@ -164,11 +164,11 @@
        "file": "grammatik/zeiten/zeiten-mix.json",
        "parts": {
         "uebungen": 21,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 16
        },
-       "n": 51
+       "n": 52
       },
       {
        "id": "present-perfect-progressive",
@@ -178,11 +178,11 @@
        "file": "grammatik/zeiten/present-perfect-progressive.json",
        "parts": {
         "uebungen": 18,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 44
+       "n": 45
       },
       {
        "id": "past-perfect",
@@ -192,11 +192,25 @@
        "file": "grammatik/zeiten/past-perfect.json",
        "parts": {
         "uebungen": 18,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 44
+       "n": 45
+      },
+      {
+       "id": "zeitsaetze-zukunft",
+       "title": "when, before, until – Zukunft in Zeitsätzen",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/zeiten/zeitsaetze-zukunft.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
+       },
+       "n": 37
       },
       {
        "id": "used-to",
@@ -206,11 +220,11 @@
        "file": "grammatik/zeiten/used-to.json",
        "parts": {
         "uebungen": 18,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 44
+       "n": 45
       },
       {
        "id": "future-advanced",
@@ -220,11 +234,11 @@
        "file": "grammatik/zeiten/future-advanced.json",
        "parts": {
         "uebungen": 19,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 45
+       "n": 46
       },
       {
        "id": "zukunft-vergleich",
@@ -234,11 +248,11 @@
        "file": "grammatik/zeiten/zukunft-vergleich.json",
        "parts": {
         "uebungen": 18,
-        "lueckentexte": 9,
+        "lueckentexte": 10,
         "multiple-choice": 5,
         "mehr": 12
        },
-       "n": 44
+       "n": 45
       }
      ]
     },
@@ -247,18 +261,46 @@
      "title": "Satzbau & Wortarten",
      "entries": [
       {
+       "id": "be-have-got",
+       "title": "be und have got",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/be-have-got.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
+       },
+       "n": 37
+      },
+      {
        "id": "satzbau",
        "title": "Satzbau & Fragen",
        "grade": 5,
        "type": "topic",
        "file": "grammatik/satzbau/satzbau.json",
        "parts": {
-        "uebungen": 10,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 17,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 17
+       "n": 40
+      },
+      {
+       "id": "fragen-kurzantworten",
+       "title": "Fragen und Kurzantworten",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/fragen-kurzantworten.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
+       },
+       "n": 37
       },
       {
        "id": "there-is-are",
@@ -267,12 +309,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/there-is-are.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "pronomen",
@@ -281,12 +323,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/pronomen.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "praepositionen",
@@ -295,12 +337,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/praepositionen.json",
        "parts": {
-        "uebungen": 9,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 16,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 16
+       "n": 39
       },
       {
        "id": "praepositionen-trainer",
@@ -317,12 +359,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/mengenwoerter.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "s-genitiv",
@@ -331,12 +373,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/s-genitiv.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "artikel-plural",
@@ -345,12 +387,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/artikel-plural.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 7
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 19
+       "n": 37
       },
       {
        "id": "adjektive",
@@ -382,12 +424,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/reflexivpronomen.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 6
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 18
+       "n": 37
       },
       {
        "id": "fragewoerter",
@@ -396,12 +438,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/fragewoerter.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 7
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
        },
-       "n": 19
+       "n": 38
       },
       {
        "id": "adverbien",
@@ -410,12 +452,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/adverbien.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 15
+       "n": 37
       },
       {
        "id": "question-tags",
@@ -424,12 +466,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/question-tags.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "question-tags-trainer",
@@ -446,12 +488,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/linking-words.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
        },
-       "n": 14
+       "n": 38
       },
       {
        "id": "too-enough-so-such",
@@ -460,12 +502,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/too-enough-so-such.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 7
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 19
+       "n": 37
       },
       {
        "id": "adjektive-ed-ing",
@@ -474,12 +516,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/adjektive-ed-ing.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 15
+       "n": 37
       },
       {
        "id": "relativsaetze",
@@ -488,12 +530,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/relativsaetze.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "praepositionalverben",
@@ -502,12 +544,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/praepositionalverben.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "both-either-neither",
@@ -516,12 +558,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/both-either-neither.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 6
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 18
+       "n": 37
       },
       {
        "id": "adjektiv-reihenfolge",
@@ -530,12 +572,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/adjektiv-reihenfolge.json",
        "parts": {
-        "uebungen": 6,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "relativsaetze-defining",
@@ -544,12 +586,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/relativsaetze-defining.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 7
+        "uebungen": 15,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
        },
-       "n": 19
+       "n": 39
       },
       {
        "id": "although-despite",
@@ -558,12 +600,12 @@
        "type": "topic",
        "file": "grammatik/satzbau/although-despite.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 7
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 19
+       "n": 37
       },
       {
        "id": "emphasis-inversion",
@@ -572,12 +614,40 @@
        "type": "topic",
        "file": "grammatik/satzbau/emphasis-inversion.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
+      },
+      {
+       "id": "artikel-fortgeschritten",
+       "title": "the oder kein Artikel? – Fortgeschritten",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/satzbau/artikel-fortgeschritten.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
+       },
+       "n": 37
+      },
+      {
+       "id": "konnektoren-essay",
+       "title": "Konnektoren im Essay – however, whereas, thus",
+       "grade": 11,
+       "type": "topic",
+       "file": "grammatik/satzbau/konnektoren-essay.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
+       },
+       "n": 37
       }
      ]
     },
@@ -600,12 +670,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/imperativ.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 6
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 18
+       "n": 37
       },
       {
        "id": "modalverben",
@@ -614,12 +684,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/modalverben.json",
        "parts": {
-        "uebungen": 9,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 16
+       "n": 37
       },
       {
        "id": "modalverben-trainer",
@@ -636,12 +706,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/modal-ersatzformen.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 15,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 15
+       "n": 38
       },
       {
        "id": "conditional-1",
@@ -650,12 +720,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/conditional-1.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 3,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 5,
+        "mehr": 10
        },
-       "n": 16
+       "n": 39
       },
       {
        "id": "conditional-2",
@@ -664,12 +734,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/conditional-2.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 16,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 15
+       "n": 39
       },
       {
        "id": "passiv",
@@ -678,12 +748,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/passiv.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 15,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 38
       },
       {
        "id": "passiv-trainer",
@@ -700,12 +770,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/make-let-have.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 7
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
        },
-       "n": 19
+       "n": 38
       },
       {
        "id": "conditional-3",
@@ -714,12 +784,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/conditional-3.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "conditional-mix",
@@ -728,12 +798,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/conditional-mix.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "gerund-infinitiv",
@@ -742,12 +812,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/gerund-infinitiv.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "indirekte-rede",
@@ -756,12 +826,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/indirekte-rede.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 15,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 38
       },
       {
        "id": "indirekte-rede-trainer",
@@ -778,12 +848,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/verbs-of-perception.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "wish-if-only",
@@ -792,12 +862,26 @@
        "type": "topic",
        "file": "grammatik/strukturen/wish-if-only.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 7
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 19
+       "n": 37
+      },
+      {
+       "id": "would-rather-had-better",
+       "title": "would rather, had better, it's time",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/strukturen/would-rather-had-better.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
+       },
+       "n": 38
       },
       {
        "id": "partizipien",
@@ -806,12 +890,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/partizipien.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "have-something-done",
@@ -820,12 +904,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/have-something-done.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "modal-perfect",
@@ -834,12 +918,12 @@
        "type": "topic",
        "file": "grammatik/strukturen/modal-perfect.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
       },
       {
        "id": "passiv-berichtsverben",
@@ -848,12 +932,54 @@
        "type": "topic",
        "file": "grammatik/strukturen/passiv-berichtsverben.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 14
+       "n": 37
+      },
+      {
+       "id": "formeller-stil",
+       "title": "Formeller Stil und Nominalstil",
+       "grade": 12,
+       "type": "topic",
+       "file": "grammatik/strukturen/formeller-stil.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
+       },
+       "n": 37
+      },
+      {
+       "id": "subjunctive",
+       "title": "Subjunctive: It is vital that he be informed",
+       "grade": 12,
+       "type": "topic",
+       "file": "grammatik/strukturen/subjunctive.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
+       },
+       "n": 37
+      },
+      {
+       "id": "grammatik-mix-abitur",
+       "title": "Grammatik-Mix fürs Abitur",
+       "grade": 12,
+       "type": "topic",
+       "file": "grammatik/strukturen/grammatik-mix-abitur.json",
+       "parts": {
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
+       },
+       "n": 37
       }
      ]
     }
@@ -1448,12 +1574,12 @@
        "type": "topic",
        "file": "wortschatz/wortarbeit/wortpaare.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 7
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
        },
-       "n": 19
+       "n": 38
       },
       {
        "id": "britisch-amerikanisch",
@@ -1462,7 +1588,7 @@
        "type": "exercise",
        "format": "match",
        "file": "wortschatz/wortarbeit/britisch-amerikanisch.json",
-       "n": 2
+       "n": 5
       },
       {
        "id": "britisch-amerikanisch-schreibung",
@@ -1471,7 +1597,7 @@
        "type": "exercise",
        "format": "sort",
        "file": "wortschatz/wortarbeit/britisch-amerikanisch-schreibung.json",
-       "n": 1
+       "n": 5
       },
       {
        "id": "signalwoerter",
@@ -1479,7 +1605,7 @@
        "type": "exercise",
        "format": "match",
        "file": "wortschatz/wortarbeit/signalwoerter.json",
-       "n": 3
+       "n": 5
       },
       {
        "id": "wortfamilien",
@@ -1487,7 +1613,7 @@
        "type": "exercise",
        "format": "free",
        "file": "wortschatz/wortarbeit/wortfamilien.json",
-       "n": 4
+       "n": 7
       },
       {
        "id": "wortarten",
@@ -1495,7 +1621,7 @@
        "type": "exercise",
        "format": "sort",
        "file": "wortschatz/wortarbeit/wortarten.json",
-       "n": 2
+       "n": 5
       },
       {
        "id": "anagramme",
@@ -1503,7 +1629,7 @@
        "type": "exercise",
        "format": "anagram",
        "file": "wortschatz/wortarbeit/anagramme.json",
-       "n": 3
+       "n": 7
       },
       {
        "id": "odd-one-out",
@@ -1511,7 +1637,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "wortschatz/wortarbeit/odd-one-out.json",
-       "n": 3
+       "n": 7
       },
       {
        "id": "kollokationen",
@@ -1548,12 +1674,12 @@
        "type": "topic",
        "file": "wortschatz/false-friends/ff-uebersicht.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 3,
-        "mehr": 4
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
        },
-       "n": 18
+       "n": 38
       },
       {
        "id": "ff-fortgeschritten",
@@ -1562,12 +1688,12 @@
        "type": "topic",
        "file": "wortschatz/false-friends/ff-fortgeschritten.json",
        "parts": {
-        "uebungen": 10,
-        "lueckentexte": 3,
-        "multiple-choice": 3,
-        "mehr": 4
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
        },
-       "n": 20
+       "n": 38
       },
       {
        "id": "ff-wortpaare",
@@ -1576,12 +1702,12 @@
        "type": "topic",
        "file": "wortschatz/false-friends/ff-wortpaare.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 4
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 9
        },
-       "n": 17
+       "n": 37
       },
       {
        "id": "zuordnen",
@@ -1642,12 +1768,12 @@
        "type": "topic",
        "file": "wortschatz/verben/unregelmaessige-verben.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 4
+        "uebungen": 14,
+        "lueckentexte": 10,
+        "multiple-choice": 4,
+        "mehr": 10
        },
-       "n": 17
+       "n": 38
       },
       {
        "id": "formen",
@@ -2340,7 +2466,7 @@
        "type": "exercise",
        "format": "match",
        "file": "lesen/uebungen/ueberschriften.json",
-       "n": 4
+       "n": 8
       },
       {
        "id": "werbung-erkennen",
@@ -2349,7 +2475,43 @@
        "type": "exercise",
        "format": "sort",
        "file": "lesen/uebungen/werbung-erkennen.json",
-       "n": 2
+       "n": 5
+      },
+      {
+       "id": "bezugswoerter",
+       "title": "Bezugswörter: it, they, this …",
+       "grade": 8,
+       "type": "exercise",
+       "format": "mc",
+       "file": "lesen/uebungen/bezugswoerter.json",
+       "n": 6
+      },
+      {
+       "id": "satz-einsetzen",
+       "title": "Welcher Satz passt?",
+       "grade": 9,
+       "type": "exercise",
+       "format": "mc",
+       "file": "lesen/uebungen/satz-einsetzen.json",
+       "n": 5
+      },
+      {
+       "id": "absicht-und-ton",
+       "title": "Absicht und Ton",
+       "grade": 10,
+       "type": "exercise",
+       "format": "mc",
+       "file": "lesen/uebungen/absicht-und-ton.json",
+       "n": 5
+      },
+      {
+       "id": "cloze-oberstufe",
+       "title": "Cloze-Tests Oberstufe",
+       "grade": 11,
+       "type": "exercise",
+       "format": "gaptext",
+       "file": "lesen/uebungen/cloze-oberstufe.json",
+       "n": 4
       }
      ]
     }
@@ -2672,7 +2834,7 @@
        "format": "dialog",
        "grade": 6,
        "file": "hoeren/dialoge/im-restaurant.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "am-bahnhof",
@@ -2681,7 +2843,7 @@
        "format": "dialog",
        "grade": 6,
        "file": "hoeren/dialoge/am-bahnhof.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "gastfamilie-ankunft",
@@ -2690,7 +2852,7 @@
        "format": "dialog",
        "grade": 9,
        "file": "hoeren/dialoge/gastfamilie-ankunft.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "muendliche-pruefung-bild",
@@ -2699,7 +2861,7 @@
        "format": "dialog",
        "grade": 11,
        "file": "hoeren/dialoge/muendliche-pruefung-bild.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "redemittel-muendlich",
@@ -2714,7 +2876,7 @@
        "format": "dialog",
        "grade": 5,
        "file": "hoeren/dialoge/im-klassenzimmer.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "beim-baecker",
@@ -2723,7 +2885,7 @@
        "format": "dialog",
        "grade": 5,
        "file": "hoeren/dialoge/beim-baecker.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "nach-dem-weg-fragen",
@@ -2732,7 +2894,7 @@
        "format": "dialog",
        "grade": 6,
        "file": "hoeren/dialoge/nach-dem-weg-fragen.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "arzttermin-am-telefon",
@@ -2741,7 +2903,7 @@
        "format": "dialog",
        "grade": 7,
        "file": "hoeren/dialoge/arzttermin-am-telefon.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "reklamation",
@@ -2750,7 +2912,7 @@
        "format": "dialog",
        "grade": 8,
        "file": "hoeren/dialoge/reklamation.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "meinung-in-der-diskussion",
@@ -2759,7 +2921,7 @@
        "format": "dialog",
        "grade": 9,
        "file": "hoeren/dialoge/meinung-in-der-diskussion.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "vorstellungsgespraech",
@@ -2768,7 +2930,7 @@
        "format": "dialog",
        "grade": 10,
        "file": "hoeren/dialoge/vorstellungsgespraech.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "podiumsdiskussion",
@@ -2777,7 +2939,7 @@
        "format": "dialog",
        "grade": 11,
        "file": "hoeren/dialoge/podiumsdiskussion.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "sprachmittlung-gastfamilie",
@@ -2786,7 +2948,7 @@
        "format": "dialog",
        "grade": 12,
        "file": "hoeren/dialoge/sprachmittlung-gastfamilie.json",
-       "n": 2
+       "n": 3
       }
      ]
     },
@@ -2904,7 +3066,7 @@
       },
       {
        "id": "nachrichten-diktat",
-       "title": "Nachrichten – Passiv und Zahlen",
+       "title": "Nachrichten – Passiv",
        "type": "exercise",
        "format": "dictation",
        "file": "hoeren/diktat/nachrichten-diktat.json",
@@ -2957,7 +3119,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "hoeren/aussprache/stumme-buchstaben.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "wortbetonung",
@@ -2966,7 +3128,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "hoeren/aussprache/wortbetonung.json",
-       "n": 2
+       "n": 5
       },
       {
        "id": "intonation",
@@ -2975,7 +3137,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "hoeren/aussprache/intonation.json",
-       "n": 4
+       "n": 7
       },
       {
        "id": "kurzer-vs-langer-vokal",
@@ -2983,7 +3145,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/kurzer-vs-langer-vokal.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "typische-deutsche-aussprachefallen",
@@ -2991,7 +3153,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/typische-deutsche-aussprachefallen.json",
-       "n": 4
+       "n": 5
       },
       {
        "id": "vokale-die-im-deutschen-aehnlich-klingen",
@@ -2999,7 +3161,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/vokale-die-im-deutschen-aehnlich-klingen.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "aussprache-be-ae",
@@ -3173,6 +3335,22 @@
        "grade": 7,
        "format": "steps",
        "n": 1
+      },
+      {
+       "id": "argumente-ausbauen",
+       "title": "Argumente ausbauen",
+       "grade": 8,
+       "type": "writing",
+       "file": "schreiben/schreibtraining/argumente-ausbauen.json",
+       "n": 6
+      },
+      {
+       "id": "formeller-ton",
+       "title": "Formeller Ton: aus locker wird sachlich",
+       "grade": 9,
+       "type": "writing",
+       "file": "schreiben/schreibtraining/formeller-ton.json",
+       "n": 6
       }
      ]
     },
@@ -3383,6 +3561,14 @@
        "n": 1
       },
       {
+       "id": "pro-contra-absatz",
+       "title": "Argumente schreiben – Pro und Contra in PEE-Absätzen",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/pro-contra-absatz.json",
+       "n": 1
+      },
+      {
        "id": "bildbeschreibung",
        "title": "Describing a picture – ein Bild beschreiben",
        "grade": 9,
@@ -3503,6 +3689,22 @@
        "n": 1
       },
       {
+       "id": "zeitungsartikel-analysieren",
+       "title": "Analysis – einen Zeitungskommentar untersuchen",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/werkstatt/zeitungsartikel-analysieren.json",
+       "n": 1
+      },
+      {
+       "id": "erzaehltechnik-analysieren",
+       "title": "Analysis – Erzähltechnik an einem Prosaauszug",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/werkstatt/erzaehltechnik-analysieren.json",
+       "n": 1
+      },
+      {
        "id": "speech-writing",
        "title": "Speech – eine Rede schreiben",
        "grade": 10,
@@ -3519,11 +3721,35 @@
        "n": 1
       },
       {
+       "id": "zitat-diskutieren",
+       "title": "Discussion – eine Aussage erörtern",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/werkstatt/zitat-diskutieren.json",
+       "n": 1
+      },
+      {
+       "id": "texte-vergleichen",
+       "title": "Comparing texts – zwei Texte vergleichen",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/werkstatt/texte-vergleichen.json",
+       "n": 1
+      },
+      {
        "id": "abitur-komplettaufgabe",
        "title": "Abitur-Training – Comprehension, Analysis, Evaluation",
        "grade": 12,
        "type": "open",
        "file": "schreiben/werkstatt/abitur-komplettaufgabe.json",
+       "n": 1
+      },
+      {
+       "id": "abitur-komplettaufgabe-2",
+       "title": "Abitur-Training 2 – ein fiktionaler Text",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/werkstatt/abitur-komplettaufgabe-2.json",
        "n": 1
       }
      ]
@@ -3578,6 +3804,14 @@
        "grade": 7,
        "type": "open",
        "file": "schreiben/mediation/veranstaltungsplakat-uebertragen.json",
+       "n": 1
+      },
+      {
+       "id": "tierheim-gassigehen",
+       "title": "Gassigehen für das Tierheim",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/mediation/tierheim-gassigehen.json",
        "n": 1
       },
       {
@@ -3645,6 +3879,14 @@
        "n": 1
       },
       {
+       "id": "repair-cafe",
+       "title": "Sprachmittlung – Repair-Cafés",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/mediation/repair-cafe.json",
+       "n": 1
+      },
+      {
        "id": "mediation-ehrenamt",
        "title": "Sprachmittlung – Freiwilliges Engagement",
        "grade": 12,
@@ -3673,7 +3915,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/alltag-einfache-saetze.json",
        "grade": 5,
-       "n": 3
+       "n": 5
       },
       {
        "id": "fragen-stellen",
@@ -3682,7 +3924,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/fragen-stellen.json",
        "grade": 5,
-       "n": 3
+       "n": 5
       },
       {
        "id": "freizeit-hobbys",
@@ -3691,7 +3933,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/freizeit-hobbys.json",
        "grade": 5,
-       "n": 3
+       "n": 5
       },
       {
        "id": "vergangenheit",
@@ -3700,7 +3942,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/vergangenheit.json",
        "grade": 6,
-       "n": 3
+       "n": 5
       },
       {
        "id": "zukunft-going-to",
@@ -3709,7 +3951,16 @@
        "format": "free",
        "file": "schreiben/uebersetzen/zukunft-going-to.json",
        "grade": 6,
-       "n": 3
+       "n": 5
+      },
+      {
+       "id": "steigerung-und-adverbien",
+       "title": "Steigerung und Adverbien",
+       "grade": 6,
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/steigerung-und-adverbien.json",
+       "n": 4
       },
       {
        "id": "vergleiche",
@@ -3718,7 +3969,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/vergleiche.json",
        "grade": 7,
-       "n": 3
+       "n": 5
       },
       {
        "id": "modalverben",
@@ -3727,7 +3978,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/modalverben.json",
        "grade": 7,
-       "n": 3
+       "n": 5
       },
       {
        "id": "present-perfect-since-for",
@@ -3736,7 +3987,16 @@
        "format": "free",
        "file": "schreiben/uebersetzen/present-perfect-since-for.json",
        "grade": 8,
-       "n": 3
+       "n": 4
+      },
+      {
+       "id": "relativsaetze",
+       "title": "Relativsätze",
+       "grade": 8,
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/relativsaetze.json",
+       "n": 4
       },
       {
        "id": "if-saetze",
@@ -3745,7 +4005,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/if-saetze.json",
        "grade": 9,
-       "n": 3
+       "n": 4
       },
       {
        "id": "passiv",
@@ -3754,7 +4014,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/passiv.json",
        "grade": 9,
-       "n": 3
+       "n": 4
       },
       {
        "id": "indirekte-rede",
@@ -3763,7 +4023,25 @@
        "format": "free",
        "file": "schreiben/uebersetzen/indirekte-rede.json",
        "grade": 8,
-       "n": 3
+       "n": 4
+      },
+      {
+       "id": "wuensche-und-partizipien",
+       "title": "Wünsche und Partizipialsätze",
+       "grade": 10,
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/wuensche-und-partizipien.json",
+       "n": 4
+      },
+      {
+       "id": "redewendungen-alltag",
+       "title": "Redewendungen im Alltag",
+       "grade": 10,
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/redewendungen-alltag.json",
+       "n": 4
       },
       {
        "id": "oberstufe-betonung",
@@ -3772,7 +4050,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/oberstufe-betonung.json",
        "grade": 11,
-       "n": 3
+       "n": 4
       },
       {
        "id": "oberstufe-vermutungen",
@@ -3781,7 +4059,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/oberstufe-vermutungen.json",
        "grade": 11,
-       "n": 3
+       "n": 4
       },
       {
        "id": "oberstufe-sachtexte",
@@ -3790,7 +4068,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/oberstufe-sachtexte.json",
        "grade": 12,
-       "n": 3
+       "n": 4
       }
      ]
     },
@@ -3804,7 +4082,7 @@
        "type": "exercise",
        "format": "deen",
        "file": "schreiben/sprachvergleich/fallen.json",
-       "n": 4
+       "n": 8
       }
      ]
     }
@@ -3848,7 +4126,7 @@
        "type": "exercise",
        "format": "order",
        "file": "training/saetze/satzstellung.json",
-       "n": 7
+       "n": 10
       },
       {
        "id": "saetze-verbinden",
@@ -3856,7 +4134,7 @@
        "type": "exercise",
        "format": "free",
        "file": "training/saetze/saetze-verbinden.json",
-       "n": 3
+       "n": 6
       },
       {
        "id": "umformen",
@@ -3864,7 +4142,7 @@
        "type": "exercise",
        "format": "free",
        "file": "training/saetze/umformen.json",
-       "n": 5
+       "n": 8
       }
      ]
     },
@@ -3878,7 +4156,7 @@
        "type": "exercise",
        "format": "free",
        "file": "training/fehler/korrigieren.json",
-       "n": 5
+       "n": 8
       },
       {
        "id": "fehlertypen",
@@ -3886,7 +4164,7 @@
        "type": "exercise",
        "format": "sort",
        "file": "training/fehler/fehlertypen.json",
-       "n": 3
+       "n": 6
       },
       {
        "id": "richtig-falsch",
@@ -3894,7 +4172,7 @@
        "type": "exercise",
        "format": "truefalse",
        "file": "training/fehler/richtig-falsch.json",
-       "n": 5
+       "n": 7
       }
      ]
     },
@@ -3908,7 +4186,7 @@
        "type": "exercise",
        "format": "sort",
        "file": "training/sortieren/register.json",
-       "n": 2
+       "n": 5
       },
       {
        "id": "gerund-infinitiv",
@@ -3916,7 +4194,7 @@
        "type": "exercise",
        "format": "sort",
        "file": "training/sortieren/gerund-infinitiv.json",
-       "n": 2
+       "n": 5
       },
       {
        "id": "regel-ausnahme",
@@ -3924,7 +4202,7 @@
        "type": "exercise",
        "format": "sort",
        "file": "training/sortieren/regel-ausnahme.json",
-       "n": 2
+       "n": 5
       }
      ]
     },
@@ -3938,7 +4216,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "training/denken/grammatik-detektiv.json",
-       "n": 4
+       "n": 8
       },
       {
        "id": "form-und-grund",
@@ -3946,7 +4224,7 @@
        "type": "exercise",
        "format": "mcreason",
        "file": "training/denken/form-und-grund.json",
-       "n": 4
+       "n": 7
       },
       {
        "id": "grammatik-test",
@@ -3954,7 +4232,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "training/denken/grammatik-test.json",
-       "n": 4
+       "n": 8
       }
      ]
     },
@@ -4035,7 +4313,7 @@
        "type": "exercise",
        "format": "match",
        "file": "training/lerntechniken/abkuerzungen.json",
-       "n": 2
+       "n": 6
       },
       {
        "id": "skimming",
@@ -4062,7 +4340,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "training/lerntechniken/umschreiben-ueben.json",
-       "n": 4
+       "n": 7
       }
      ]
     }

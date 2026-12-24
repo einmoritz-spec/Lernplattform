@@ -1,7 +1,7 @@
 {
  "title": "The Class Trip to the Museum",
  "grade": 6,
- "text": "On Wednesday, our class visited the Natural History Museum in the city. We travelled there by train, which took about forty minutes. When we arrived, a museum guide showed us around and explained many interesting facts about dinosaurs.\n\nOur favourite part was the huge dinosaur skeleton in the main hall. It was almost twenty metres long! After that, we watched a short film about volcanoes and did a quiz worksheet in small groups. My group answered all the questions correctly and won a small prize.\n\nBefore we left, we visited the museum shop, where some students bought postcards or small toys. Everyone agreed that it was one of the most exciting school trips of the year.",
+ "text": "On Wednesday, our class visited the Natural History Museum in the city. We travelled there by train, which took about forty minutes. On the way, our teacher, Mr Evans, gave each of us a worksheet and reminded us not to touch anything in the museum.\n\nWhen we arrived, a guide called Sofia showed us around and told us many interesting facts about dinosaurs. Our favourite part was the huge dinosaur skeleton in the main hall. It was almost twenty metres long! Sofia explained that its bones had been in the ground for millions of years before scientists dug them up. My friend Kofi counted the bones in the tail but gave up after thirty.\n\nAfter lunch, we watched a short film about volcanoes. When the volcano on the screen erupted, the whole room shook because of the loud speakers, and somebody screamed. Then we did a quiz in small groups. My group answered all the questions correctly and won a small prize: a shiny black stone from a real volcano.\n\nBefore we left, we visited the museum shop, where some pupils bought postcards or small toys. On the train home, it was very quiet because half of the class had fallen asleep. Still, everyone agreed that it had been one of the most exciting school trips of the year.",
  "questions": [
   {
    "question": "How did the class travel to the museum?",
@@ -52,6 +52,36 @@
     "They learned nothing new during the visit"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why did the room shake during the film?",
+   "options": [
+    "The loud speakers made it shake",
+    "A real volcano erupted near the city",
+    "A train went past the museum",
+    "Pupils were jumping on the floor"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The bones had been in the ground until scientists \"dug them up\". What does this mean?",
+   "options": [
+    "Scientists put them back into the earth",
+    "Scientists painted them",
+    "Scientists made copies of them from plastic",
+    "Scientists took them out of the earth"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why was it very quiet on the train home?",
+   "options": [
+    "The teacher was angry",
+    "The pupils were doing a test",
+    "Most pupils had stayed at the museum",
+    "Many pupils were sleeping"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -99,6 +129,15 @@
     "nicht im Text"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Kofi counted all the bones in the tail.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
@@ -109,6 +148,48 @@
   {
    "question": "Why do you think teachers organise trips like this instead of just teaching from books?",
    "sample": "Trips like this let students see real objects, like the dinosaur skeleton, and experience things directly, which can make the topic more memorable than just reading about it in a book."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "guide",
+   "de": "Museumsführer/in"
+  },
+  {
+   "en": "huge",
+   "de": "riesig"
+  },
+  {
+   "en": "skeleton",
+   "de": "Skelett"
+  },
+  {
+   "en": "bones",
+   "de": "Knochen"
+  },
+  {
+   "en": "tail",
+   "de": "Schwanz"
+  },
+  {
+   "en": "volcanoes",
+   "de": "Vulkane"
+  },
+  {
+   "en": "erupted",
+   "de": "brach aus"
+  },
+  {
+   "en": "prize",
+   "de": "Preis, Gewinn"
+  },
+  {
+   "en": "stone",
+   "de": "Stein"
+  },
+  {
+   "en": "asleep",
+   "de": "eingeschlafen"
   }
  ]
 }

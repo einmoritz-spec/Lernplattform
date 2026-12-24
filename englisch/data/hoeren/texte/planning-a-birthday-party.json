@@ -2,62 +2,82 @@
  "title": "Planning a Birthday Party",
  "grade": 6,
  "listening": true,
- "text": "Hi, it's me again! I just wanted to tell you about my birthday party next Saturday. My mum and I are planning everything together. First, we are going to decorate the garden with balloons and colourful lights.\n\nI invited about twelve friends from school, and most of them can come. For food, we are going to make pizza and a big fruit salad. My dad is going to bake a chocolate birthday cake with candles on top.\n\nIn the afternoon, we are going to play games in the garden, like football and a treasure hunt. If it rains, we will move everything inside the house. I can't wait for Saturday — it's going to be an amazing day!",
+ "text": "Olivia: Hi, Grandpa! It's Olivia. I know you're coming to my birthday party next Saturday, so I want to tell you what we're planning.\n\nOlivia: Mum and I are organising everything together. In the morning, we're going to decorate the garden with balloons and colourful lights. Please don't tell my little brother, but he's going to get a balloon shaped like a dinosaur.\n\nOlivia: I've invited twelve friends from school. Ten of them can come. Sadly, Ella and Josh are going to be on holiday.\n\nOlivia: For food, we're going to make our own pizzas. Everybody can choose what goes on top. We'll have a big fruit salad, too. Dad is going to bake a chocolate cake. He practised last weekend, but that one was black! I hope the next one is better.\n\nOlivia: The party starts at three o'clock. We're going to play football and have a treasure hunt. I've already hidden the clues in a box in my room. If it rains, we won't cancel the party. We'll just move everything inside and play games in the living room.\n\nOlivia: Can you bring your old camera, please? You take the best photos. Oh, and come at two o'clock, because Mum needs help with the tables. See you on Saturday!",
  "questions": [
   {
-   "question": "When is the birthday party?",
+   "question": "Who is Olivia's message for?",
    "options": [
-    "This Saturday",
-    "Next Saturday",
-    "On Sunday",
-    "Next month"
+    "Her mum",
+    "Her grandfather",
+    "Her brother",
+    "Her friend Ella"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Who is baking the cake?",
+   "question": "What will Olivia and her mum do in the morning?",
    "options": [
-    "The speaker",
-    "Their mum",
-    "Their dad",
-    "A friend"
+    "Bake a chocolate cake",
+    "Go shopping",
+    "Make the garden look nice",
+    "Hide the presents"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What will they do if it rains?",
+   "question": "How many of Olivia's school friends will be at the party?",
    "options": [
-    "Cancel the party",
-    "Move everything inside",
-    "Go to a restaurant",
-    "Play in the garden anyway"
+    "Eight",
+    "Ten",
+    "Twelve",
+    "Fourteen"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How many friends were invited?",
+   "question": "What was wrong with Dad's first cake?",
    "options": [
-    "About five",
-    "About eight",
-    "About twelve",
-    "About twenty"
+    "It was too small",
+    "It was burnt",
+    "It had no chocolate",
+    "It fell on the floor"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What has Olivia already done for the treasure hunt?",
+   "options": [
+    "Bought a prize",
+    "Drawn a big map",
+    "Put the hints away",
+    "Invited a helper"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What does the backup plan for rain show about how the family is organising the party?",
+   "question": "What will happen if the weather is bad?",
    "options": [
-    "They didn't think about the weather at all",
-    "They have prepared carefully",
-    "They don't really want to have the party outside",
-    "They will cancel the whole party if it rains"
+    "The party will be on Sunday",
+    "They will play indoors",
+    "They will go to a restaurant",
+    "Ella will not come"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "When should Grandpa arrive?",
+   "options": [
+    "At two o'clock",
+    "At three o'clock",
+    "In the morning",
+    "At four o'clock"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
   {
-   "question": "The party is next Saturday.",
+   "question": "Olivia's brother does not know about his dinosaur balloon yet.",
    "options": [
     "richtig",
     "falsch",
@@ -66,22 +86,22 @@
    "correctIndex": 0
   },
   {
-   "question": "About twenty friends are invited.",
+   "question": "Two friends cannot come because they will be away.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Olivia's mum is going to bake the cake.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
    "correctIndex": 1
-  },
-  {
-   "question": "Dad is going to bake the cake.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
   },
   {
    "question": "If it rains, the party will be cancelled.",
@@ -93,7 +113,16 @@
    "correctIndex": 1
   },
   {
-   "question": "There will be a treasure hunt.",
+   "question": "Grandpa is going to bring Olivia a present.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Grandpa is asked to arrive before the party begins.",
    "options": [
     "richtig",
     "falsch",
@@ -105,11 +134,53 @@
  "openQuestions": [
   {
    "question": "How would you plan your own birthday party? Describe your ideas.",
-   "sample": "I would want to have my party outside if the weather is nice, with games and music, and I would ask my friends to help decorate, similar to how the speaker and their mum are planning together."
+   "sample": "I would want to have my party outside if the weather is nice, with games and music, and I would ask my friends to help decorate, similar to how Olivia and her mum are planning together."
   },
   {
    "question": "Why do you think games like a treasure hunt are popular at birthday parties?",
-   "sample": "Treasure hunts get everyone involved and add excitement, since guests have to work together or compete to find something, which can be more fun than just standing around talking."
+   "sample": "Treasure hunts are popular because everybody can join in. The guests have to work together and it is exciting to find something."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "to organise",
+   "de": "organisieren"
+  },
+  {
+   "en": "to decorate",
+   "de": "schmücken"
+  },
+  {
+   "en": "shaped like",
+   "de": "in Form von"
+  },
+  {
+   "en": "to invite",
+   "de": "einladen"
+  },
+  {
+   "en": "to choose",
+   "de": "aussuchen"
+  },
+  {
+   "en": "to practise",
+   "de": "üben"
+  },
+  {
+   "en": "treasure hunt",
+   "de": "Schatzsuche"
+  },
+  {
+   "en": "clue",
+   "de": "Hinweis"
+  },
+  {
+   "en": "to cancel",
+   "de": "absagen"
+  },
+  {
+   "en": "living room",
+   "de": "Wohnzimmer"
   }
  ]
 }

@@ -11,18 +11,31 @@
      "wrong": "I live since three years here.",
      "correctAnswers": [
       "I have lived here for three years.",
-      "I've lived here for three years."
+      "I've lived here for three years.",
+      "I have been living here for three years.",
+      "I have been living here for 3 years.",
+      "I've been living here for three years.",
+      "I've been living here for 3 years.",
+      "For three years I have lived here.",
+      "For three years I've lived here.",
+      "For three years I have been living here.",
+      "For three years I've been living here.",
+      "For 3 years I have lived here.",
+      "For 3 years I've lived here.",
+      "For 3 years I have been living here.",
+      "For 3 years I've been living here."
      ],
-     "explanation": "'seit' + Zeitdauer wird mit 'for' übersetzt, 'seit' + Zeitpunkt mit 'since'. Außerdem braucht ein bis heute andauernder Zustand das Present Perfect statt des Simple Present."
+     "explanation": "„seit“ + Zeitraum (three years) heißt for, „seit“ + Zeitpunkt (2022) heißt since. Weil du immer noch hier wohnst, brauchst du das Present Perfect: I have lived, nicht I live."
     },
     {
      "german": "Ich kenne ihn seit 2018.",
      "wrong": "I know him since 2018.",
      "correctAnswers": [
       "I have known him since 2018.",
-      "I've known him since 2018."
+      "I've known him since 2018.",
+      "Since 2018 I have known him."
      ],
-     "explanation": "Ein Zustand, der in der Vergangenheit begann und bis heute andauert, steht im Present Perfect — nicht im Simple Present wie im deutschen Satzbau."
+     "explanation": "Du kennst ihn seit 2018 und immer noch. Was bis heute andauert, steht im Present Perfect (I have known), nicht im Präsens. know hat keine -ing-Form."
     }
    ]
   },
@@ -34,18 +47,37 @@
      "wrong": "I interest me for music.",
      "correctAnswers": [
       "I am interested in music.",
-      "I'm interested in music."
+      "I'm interested in music.",
+      "I have an interest in music.",
+      "I have got an interest in music."
      ],
-     "explanation": "Im Englischen gibt es kein reflexives 'sich interessieren' — man ist 'interested IN' etwas (Passiv-Konstruktion mit 'in', nicht 'for')."
+     "explanation": "„sich interessieren für“ ist im Englischen nicht reflexiv. Du sagst be interested in: in, nicht for."
     },
     {
      "german": "Gestern bin ich ins Kino gegangen und habe einen tollen Film gesehen.",
      "wrong": "Yesterday, I go to the cinema and I have seen a great film.",
      "correctAnswers": [
       "Yesterday, I went to the cinema and I saw a great film.",
-      "Yesterday I went to the cinema and saw a great film."
+      "Yesterday I went to the cinema and saw a great film.",
+      "Yesterday I went to the cinema and saw a brilliant film.",
+      "Yesterday I went to the cinema and saw a fantastic film.",
+      "Yesterday I went to the cinema and watched a great film.",
+      "Yesterday I went to the cinema and watched a brilliant film.",
+      "Yesterday I went to the cinema and watched a fantastic film.",
+      "Yesterday I went to the movies and saw a great film.",
+      "Yesterday I went to the movies and saw a brilliant film.",
+      "Yesterday I went to the movies and saw a fantastic film.",
+      "Yesterday I went to the movies and watched a great film.",
+      "Yesterday I went to the movies and watched a brilliant film.",
+      "Yesterday I went to the movies and watched a fantastic film.",
+      "I went to the cinema yesterday and saw a great film.",
+      "I went to the cinema yesterday and saw a brilliant film.",
+      "I went to the cinema yesterday and saw a fantastic film.",
+      "I went to the cinema yesterday and watched a great film.",
+      "I went to the cinema yesterday and watched a brilliant film.",
+      "I went to the cinema yesterday and watched a fantastic film."
      ],
-     "explanation": "'yesterday' ist ein klares Simple-Past-Signalwort — beide Handlungen liegen abgeschlossen in der Vergangenheit, daher 'went' und 'saw', nicht Present-Perfect oder Simple Present."
+     "explanation": "yesterday nennt eine abgeschlossene Zeit. Deshalb stehen beide Verben im Simple Past: went und saw, nicht go und have seen."
     }
    ]
   },
@@ -58,9 +90,11 @@
      "correctAnswers": [
       "You don't have to come.",
       "You needn't come.",
-      "You don't need to come."
+      "You don't need to come.",
+      "You haven't got to come.",
+      "You have not got to come."
      ],
-     "explanation": "'must not' heißt „nicht dürfen“. Für „nicht müssen“ braucht man 'don't have to' oder 'needn't'."
+     "explanation": "must not (mustn't) heißt „nicht dürfen“. „nicht müssen“ heißt don't have to, don't need to oder needn't."
     },
     {
      "german": "Man darf hier nicht parken.",
@@ -70,9 +104,12 @@
       "You can't park here.",
       "You are not allowed to park here.",
       "Parking is not allowed here.",
-      "You may not park here."
+      "You may not park here.",
+      "Parking is not permitted here.",
+      "Parking is forbidden here.",
+      "Parking is prohibited here."
      ],
-     "explanation": "„man“ wird im Englischen meist mit 'you' oder dem Passiv übersetzt, nie mit 'man'."
+     "explanation": "Das deutsche „man“ ist nicht the man. Nimm you oder das Passiv: You mustn't park here. / Parking is not allowed here."
     },
     {
      "german": "Ich würde gern wissen, wie spät es ist.",
@@ -80,9 +117,13 @@
      "correctAnswers": [
       "I'd like to know what time it is.",
       "I would like to know what time it is.",
-      "Could you tell me what time it is?"
+      "Could you tell me what time it is?",
+      "I would like to know the time.",
+      "I'd like to know the time.",
+      "Can you tell me what time it is?",
+      "Can you tell me the time?"
      ],
-     "explanation": "„Wie spät ist es?“ heißt 'What time is it?'. 'How late' bedeutet nur „wie spät (im Sinne von verspätet)“."
+     "explanation": "Nach der Uhrzeit fragst du mit What time is it? how late fragt danach, wie sehr jemand oder etwas verspätet ist. In der indirekten Frage steht am Ende it is, nicht is it."
     },
     {
      "german": "Er kann gut Klavier spielen.",
@@ -90,9 +131,17 @@
      "correctAnswers": [
       "He can play the piano well.",
       "He is good at playing the piano.",
-      "He plays the piano well."
+      "He plays the piano well.",
+      "He can play piano well.",
+      "He is a good pianist.",
+      "He is very good at playing the piano.",
+      "He is really good at playing the piano.",
+      "He can play the piano very well.",
+      "He can play the piano really well.",
+      "He plays the piano very well.",
+      "He plays the piano really well."
      ],
-     "explanation": "Das Adverb 'well' steht hinter dem Objekt, und Instrumente haben im Englischen den Artikel 'the'."
+     "explanation": "Das Adverb well gehört nicht zwischen can und das Verb, sondern hinter das Objekt: play the piano well. Bei Instrumenten steht meist the."
     }
    ]
   },
@@ -106,9 +155,13 @@
       "I'm getting a bike for my birthday.",
       "I'm going to get a bike for my birthday.",
       "I get a bike for my birthday.",
-      "I will get a bike for my birthday."
+      "I will get a bike for my birthday.",
+      "I am going to receive a bike for my birthday.",
+      "I'm going to receive a bike for my birthday.",
+      "I am getting a bicycle for my birthday.",
+      "I'm getting a bicycle for my birthday."
      ],
-     "explanation": "'become' heißt „werden“, nicht „bekommen“. „bekommen“ ist 'get' oder 'receive'."
+     "explanation": "become ist ein falscher Freund und heißt „werden“. „bekommen“ heißt get oder receive."
     },
     {
      "german": "Meine Eltern sind sehr sympathisch.",
@@ -116,18 +169,25 @@
      "correctAnswers": [
       "My parents are very nice.",
       "My parents are very likeable.",
-      "My parents are really nice."
+      "My parents are really nice.",
+      "My parents are very friendly.",
+      "My parents are very pleasant.",
+      "My parents are really friendly.",
+      "My parents are really likeable.",
+      "My parents are really pleasant."
      ],
-     "explanation": "'sympathetic' bedeutet „mitfühlend“. „sympathisch“ ist 'nice' oder 'likeable'."
+     "explanation": "sympathetic heißt „mitfühlend, verständnisvoll“. Wenn du „sympathisch“ meinst, sag nice oder likeable."
     },
     {
      "german": "Sie hat eine Allergie gegen Nüsse.",
      "wrong": "She has an allergy against nuts.",
      "correctAnswers": [
       "She is allergic to nuts.",
-      "She has an allergy to nuts."
+      "She has an allergy to nuts.",
+      "She has a nut allergy.",
+      "She has got a nut allergy."
      ],
-     "explanation": "Nach 'allergic' und 'allergy' steht die Präposition 'to', nicht 'against'."
+     "explanation": "Nach allergic und allergy steht to, nicht against."
     },
     {
      "german": "Ich habe das Konzert sehr genossen und werde es nicht vergessen.",
@@ -135,9 +195,468 @@
      "correctAnswers": [
       "I enjoyed the concert a lot and I won't forget it.",
       "I really enjoyed the concert and won't forget it.",
-      "I enjoyed the concert very much and will not forget it."
+      "I enjoyed the concert very much and will not forget it.",
+      "I really enjoyed the concert and I will not forget it.",
+      "I really enjoyed the concert and I won't forget it.",
+      "I really enjoyed the concert and will not forget it.",
+      "I enjoyed the concert a lot and I will not forget it.",
+      "I enjoyed the concert a lot and will not forget it.",
+      "I enjoyed the concert a lot and won't forget it.",
+      "I enjoyed the concert very much and I will not forget it.",
+      "I enjoyed the concert very much and I won't forget it.",
+      "I enjoyed the concert very much and won't forget it."
      ],
-     "explanation": "'very' steht nur vor Adjektiven und Adverbien. Bei Verben nimmt man 'a lot', 'very much' oder 'really'."
+     "explanation": "very steht vor Adjektiven und Adverbien (very good), aber nicht allein beim Verb. Sag enjoy something a lot, very much oder really enjoy."
+    }
+   ]
+  },
+  {
+   "title": "Noch mehr falsche Freunde",
+   "items": [
+    {
+     "german": "Ich will eine Pizza, bitte.",
+     "wrong": "I will a pizza, please.",
+     "correctAnswers": [
+      "I would like a pizza, please.",
+      "I'd like a pizza, please.",
+      "Can I have a pizza, please?",
+      "Could I have a pizza, please?",
+      "May I have a pizza, please?",
+      "I want a pizza, please."
+     ],
+     "explanation": "will bildet die Zukunft und heißt nicht „wollen“. Höflich bestellst du mit I'd like … oder Can I have …?"
+    },
+    {
+     "german": "Mein Handy ist neu.",
+     "wrong": "My handy is new.",
+     "correctAnswers": [
+      "My phone is new.",
+      "My mobile is new.",
+      "My mobile phone is new.",
+      "My cellphone is new.",
+      "My smartphone is new."
+     ],
+     "explanation": "handy ist im Englischen ein Adjektiv und heißt „praktisch“. Das Telefon heißt mobile (phone) oder phone."
+    },
+    {
+     "german": "Wo ist der Chef?",
+     "wrong": "Where is the chef?",
+     "correctAnswers": [
+      "Where is the boss?",
+      "Where is the manager?",
+      "Where's the boss?",
+      "Where's the manager?"
+     ],
+     "explanation": "Ein chef ist ein Küchenchef. Der Vorgesetzte ist the boss oder the manager."
+    },
+    {
+     "german": "Er ist sehr sensibel.",
+     "wrong": "He is very sensible.",
+     "correctAnswers": [
+      "He is very sensitive.",
+      "He is really sensitive.",
+      "He's very sensitive.",
+      "He's really sensitive."
+     ],
+     "explanation": "sensible heißt „vernünftig“. „sensibel, empfindsam“ heißt sensitive."
+    },
+    {
+     "german": "Der Arzt gab mir ein Rezept.",
+     "wrong": "The doctor gave me a recipe.",
+     "correctAnswers": [
+      "The doctor gave me a prescription.",
+      "The doctor wrote me a prescription."
+     ],
+     "explanation": "recipe ist ein Kochrezept. Das Rezept vom Arzt heißt prescription."
+    },
+    {
+     "german": "Ich gehe aufs Gymnasium.",
+     "wrong": "I go to the gymnasium.",
+     "correctAnswers": [
+      "I go to a grammar school.",
+      "I go to a secondary school.",
+      "I go to grammar school.",
+      "I go to secondary school.",
+      "I attend a grammar school.",
+      "I attend a secondary school.",
+      "I attend grammar school.",
+      "I attend secondary school.",
+      "I am at grammar school.",
+      "I am at a grammar school.",
+      "I 'm at grammar school.",
+      "I 'm at a grammar school."
+     ],
+     "explanation": "A gymnasium (kurz gym) ist eine Turnhalle. Die Schulform Gymnasium beschreibst du mit grammar school oder secondary school."
+    },
+    {
+     "german": "Er ist Student an der Universität und jobbt als Kellner.",
+     "wrong": "He is a student at the university and jobs as a waiter.",
+     "correctAnswers": [
+      "He is a student at university and works as a waiter.",
+      "He is a student at university and has a job as a waiter.",
+      "He is a student at university and has a part-time job as a waiter.",
+      "He is a student at university and works part-time as a waiter.",
+      "He is a student at the university and works as a waiter.",
+      "He is a student at the university and has a job as a waiter.",
+      "He is a student at the university and has a part-time job as a waiter.",
+      "He is a student at the university and works part-time as a waiter.",
+      "He's a student at university and works as a waiter.",
+      "He's a student at university and works part-time as a waiter.",
+      "He's a student at the university and works as a waiter.",
+      "He's a student at the university and works part-time as a waiter."
+     ],
+     "explanation": "Das Verb „jobben“ gibt es so nicht. Sag work (part-time) as … oder have a part-time job."
+    }
+   ]
+  },
+  {
+   "title": "Verben, die man falsch übernimmt",
+   "items": [
+    {
+     "german": "Reich mir bitte das Salz.",
+     "wrong": "Reach me the salt, please.",
+     "correctAnswers": [
+      "Pass me the salt, please.",
+      "Please pass me the salt.",
+      "Can you pass me the salt, please?",
+      "Could you pass me the salt, please?",
+      "Would you pass me the salt, please?",
+      "Will you pass me the salt, please?",
+      "Can you pass the salt, please?",
+      "Could you pass the salt, please?",
+      "Pass the salt, please."
+     ],
+     "explanation": "Bei Tisch heißt „reichen“ pass. reach heißt „erreichen“ oder „nach etwas greifen“."
+    },
+    {
+     "german": "Ich habe gestern ein Foto gemacht.",
+     "wrong": "I made a photo yesterday.",
+     "correctAnswers": [
+      "I took a photo yesterday.",
+      "I took a picture yesterday.",
+      "I took a photograph yesterday.",
+      "Yesterday I took a photo.",
+      "Yesterday I took a picture.",
+      "Yesterday I took a photograph."
+     ],
+     "explanation": "Fotos „nimmt“ man: take a photo. make a photo ist falsch."
+    },
+    {
+     "german": "Ich muss noch meine Hausaufgaben machen.",
+     "wrong": "I still have to make my homework.",
+     "correctAnswers": [
+      "I still have to do my homework.",
+      "I still need to do my homework.",
+      "I still have got to do my homework.",
+      "I still must do my homework.",
+      "I've still got to do my homework."
+     ],
+     "explanation": "Arbeiten erledigt man mit do: do your homework, do the housework. make benutzt man, wenn etwas entsteht (make a cake)."
+    },
+    {
+     "german": "Sie hat eine Party gemacht.",
+     "wrong": "She made a party.",
+     "correctAnswers": [
+      "She had a party.",
+      "She threw a party.",
+      "She gave a party.",
+      "She organised a party.",
+      "She has had a party.",
+      "She has thrown a party.",
+      "She has given a party.",
+      "She has organised a party."
+     ],
+     "explanation": "Eine Party „macht“ man nicht: have, throw oder give a party."
+    },
+    {
+     "german": "Ich lerne für die Prüfung, die ich nächste Woche schreibe.",
+     "wrong": "I learn for the exam which I write next week.",
+     "correctAnswers": [
+      "I am revising for the exam I am taking next week.",
+      "I am revising for the exam I am sitting next week.",
+      "I am revising for the exam I am doing next week.",
+      "I am revising for the exam I am having next week.",
+      "I am revising for the exam that I am taking next week.",
+      "I am revising for the exam that I am sitting next week.",
+      "I am revising for the exam that I am doing next week.",
+      "I am revising for the exam that I am having next week.",
+      "I am revising for the exam which I am taking next week.",
+      "I am revising for the exam which I am sitting next week.",
+      "I am revising for the exam which I am doing next week.",
+      "I am revising for the exam which I am having next week.",
+      "I am studying for the exam I am taking next week.",
+      "I am studying for the exam I am sitting next week.",
+      "I am studying for the exam I am doing next week.",
+      "I am studying for the exam I am having next week.",
+      "I am studying for the exam that I am taking next week.",
+      "I am studying for the exam that I am sitting next week.",
+      "I am studying for the exam that I am doing next week.",
+      "I am studying for the exam that I am having next week.",
+      "I am studying for the exam which I am taking next week.",
+      "I am studying for the exam which I am sitting next week.",
+      "I am studying for the exam which I am doing next week.",
+      "I am studying for the exam which I am having next week.",
+      "I'm revising for the exam I'm taking next week.",
+      "I'm revising for the exam I'm sitting next week.",
+      "I'm revising for the exam I'm doing next week.",
+      "I'm revising for the exam I'm having next week.",
+      "I'm revising for the exam that I'm taking next week.",
+      "I'm revising for the exam that I'm sitting next week.",
+      "I'm revising for the exam that I'm doing next week.",
+      "I'm revising for the exam that I'm having next week.",
+      "I'm revising for the exam which I'm taking next week.",
+      "I'm revising for the exam which I'm sitting next week.",
+      "I'm revising for the exam which I'm doing next week.",
+      "I'm revising for the exam which I'm having next week.",
+      "I'm studying for the exam I'm taking next week.",
+      "I'm studying for the exam I'm sitting next week.",
+      "I'm studying for the exam I'm doing next week.",
+      "I'm studying for the exam I'm having next week.",
+      "I'm studying for the exam that I'm taking next week.",
+      "I'm studying for the exam that I'm sitting next week.",
+      "I'm studying for the exam that I'm doing next week.",
+      "I'm studying for the exam that I'm having next week.",
+      "I'm studying for the exam which I'm taking next week.",
+      "I'm studying for the exam which I'm sitting next week.",
+      "I'm studying for the exam which I'm doing next week.",
+      "I'm studying for the exam which I'm having next week."
+     ],
+     "explanation": "Eine Prüfung „schreibt“ man nicht mit write, sondern mit take oder sit. Für eine Prüfung lernen heißt revise oder study. Außerdem: Was gerade läuft, steht im Present Progressive."
+    },
+    {
+     "german": "Leih mir bitte deinen Stift.",
+     "wrong": "Borrow me your pen, please.",
+     "correctAnswers": [
+      "Lend me your pen, please.",
+      "Lend me your pencil, please.",
+      "Lend me your crayon, please.",
+      "Please lend me your pen.",
+      "Please lend me your pencil.",
+      "Please lend me your crayon.",
+      "Can I borrow your pen, please?",
+      "Can I borrow your pencil, please?",
+      "Can I borrow your crayon, please?",
+      "Could I borrow your pen, please?",
+      "Could I borrow your pencil, please?",
+      "Could I borrow your crayon, please?",
+      "May I borrow your pen, please?",
+      "May I borrow your pencil, please?",
+      "May I borrow your crayon, please?"
+     ],
+     "explanation": "lend heißt „jemandem etwas leihen“, borrow heißt „sich etwas leihen“. Du bittest also: Lend me … oder Can I borrow …?"
+    },
+    {
+     "german": "Er erzählte einen Witz.",
+     "wrong": "He said a joke.",
+     "correctAnswers": [
+      "He told a joke."
+     ],
+     "explanation": "Witze, Geschichten und die Wahrheit werden erzählt: tell a joke, tell a story, tell the truth. say passt hier nicht."
+    }
+   ]
+  },
+  {
+   "title": "Wortstellung und Grammatik",
+   "items": [
+    {
+     "german": "Ich mag sehr gern Schokolade.",
+     "wrong": "I like very much chocolate.",
+     "correctAnswers": [
+      "I like chocolate very much.",
+      "I really like chocolate.",
+      "I love chocolate.",
+      "I like chocolate a lot."
+     ],
+     "explanation": "Verb und Objekt gehören zusammen: like chocolate. very much steht dahinter, really davor."
+    },
+    {
+     "german": "Gestern habe ich meine Oma besucht.",
+     "wrong": "Yesterday have I visited my grandma.",
+     "correctAnswers": [
+      "Yesterday I visited my grandma.",
+      "Yesterday I visited my grandmother.",
+      "I visited my grandma yesterday.",
+      "I visited my grandmother yesterday."
+     ],
+     "explanation": "Im Englischen bleibt die Reihenfolge Subjekt – Verb, auch wenn ein Zeitwort vorne steht. Und bei yesterday steht Simple Past."
+    },
+    {
+     "german": "Wenn ich Zeit habe, rufe ich dich an.",
+     "wrong": "When I will have time, I call you.",
+     "correctAnswers": [
+      "When I have time, I will call you.",
+      "When I have time, I will phone you.",
+      "When I have time, I will ring you.",
+      "When I have time, I'll call you.",
+      "When I have time, I'll phone you.",
+      "When I have time, I'll ring you.",
+      "If I have time, I will call you.",
+      "If I have time, I will phone you.",
+      "If I have time, I will ring you.",
+      "If I have time, I'll call you.",
+      "If I have time, I'll phone you.",
+      "If I have time, I'll ring you.",
+      "I will call you when I have time.",
+      "I will call you if I have time.",
+      "I will phone you when I have time.",
+      "I will phone you if I have time.",
+      "I will ring you when I have time.",
+      "I will ring you if I have time.",
+      "I'll call you when I have time.",
+      "I'll call you if I have time.",
+      "I'll phone you when I have time.",
+      "I'll phone you if I have time.",
+      "I'll ring you when I have time.",
+      "I'll ring you if I have time."
+     ],
+     "explanation": "Nach when und if steht für die Zukunft das Simple Present, will kommt nur in den Hauptsatz."
+    },
+    {
+     "german": "Sie ist Ärztin.",
+     "wrong": "She is doctor.",
+     "correctAnswers": [
+      "She is a doctor.",
+      "She's a doctor."
+     ],
+     "explanation": "Berufe brauchen im Singular den Artikel: a doctor, an engineer."
+    },
+    {
+     "german": "Ich gehe nach Hause.",
+     "wrong": "I go to home.",
+     "correctAnswers": [
+      "I am going home.",
+      "I'm going home."
+     ],
+     "explanation": "home steht ohne to: go home, come home. Was du gerade tust, steht im Present Progressive."
+    },
+    {
+     "german": "Die Informationen sind sehr nützlich.",
+     "wrong": "The informations are very useful.",
+     "correctAnswers": [
+      "The information is very useful.",
+      "The information is really useful."
+     ],
+     "explanation": "information ist nicht zählbar: kein -s, Verb im Singular. Genauso advice, homework, furniture."
+    },
+    {
+     "german": "Weißt du, wo er wohnt?",
+     "wrong": "Do you know where does he live?",
+     "correctAnswers": [
+      "Do you know where he lives?"
+     ],
+     "explanation": "In indirekten Fragen steht die normale Satzstellung (where he lives) ohne do oder does."
+    }
+   ]
+  },
+  {
+   "title": "Wendungen und Präpositionen",
+   "items": [
+    {
+     "german": "Ich warte auf den Bus.",
+     "wrong": "I am waiting on the bus.",
+     "correctAnswers": [
+      "I am waiting for the bus.",
+      "I'm waiting for the bus."
+     ],
+     "explanation": "„warten auf“ heißt wait for. wait on bedeutet im britischen Englisch „bedienen“."
+    },
+    {
+     "german": "Er ist gut in Mathe.",
+     "wrong": "He is good in maths.",
+     "correctAnswers": [
+      "He is good at maths.",
+      "He is good at math.",
+      "He is good at mathematics.",
+      "He's good at maths.",
+      "He's good at math.",
+      "He's good at mathematics."
+     ],
+     "explanation": "good, bad und brilliant stehen mit at: good at maths."
+    },
+    {
+     "german": "Das hängt vom Wetter ab.",
+     "wrong": "That depends from the weather.",
+     "correctAnswers": [
+      "That depends on the weather.",
+      "It depends on the weather.",
+      "This depends on the weather."
+     ],
+     "explanation": "depend steht mit on, nicht mit from."
+    },
+    {
+     "german": "Sie hat Angst vor Spinnen.",
+     "wrong": "She has fear before spiders.",
+     "correctAnswers": [
+      "She is afraid of spiders.",
+      "She is scared of spiders.",
+      "She is frightened of spiders.",
+      "She's afraid of spiders.",
+      "She's scared of spiders.",
+      "She's frightened of spiders."
+     ],
+     "explanation": "„Angst haben vor“ heißt be afraid of oder be scared of."
+    },
+    {
+     "german": "Ich habe Hunger.",
+     "wrong": "I have hunger.",
+     "correctAnswers": [
+      "I am hungry.",
+      "I'm hungry."
+     ],
+     "explanation": "Gefühle und Bedürfnisse beschreibt man mit be + Adjektiv: be hungry, be thirsty, be cold."
+    },
+    {
+     "german": "Am Ende des Jahres ziehen wir um.",
+     "wrong": "In the end of the year we move.",
+     "correctAnswers": [
+      "At the end of the year we are moving.",
+      "At the end of the year we are moving house.",
+      "At the end of the year we're moving.",
+      "At the end of the year we're moving house.",
+      "At the end of the year we will move.",
+      "At the end of the year we will move house.",
+      "At the end of the year we'll move.",
+      "At the end of the year we'll move house.",
+      "At the end of the year we are going to move.",
+      "At the end of the year we are going to move house.",
+      "At the end of the year we're going to move.",
+      "At the end of the year we're going to move house.",
+      "Towards the end of the year we are moving.",
+      "Towards the end of the year we are moving house.",
+      "Towards the end of the year we're moving.",
+      "Towards the end of the year we're moving house.",
+      "Towards the end of the year we will move.",
+      "Towards the end of the year we will move house.",
+      "Towards the end of the year we'll move.",
+      "Towards the end of the year we'll move house.",
+      "Towards the end of the year we are going to move.",
+      "Towards the end of the year we are going to move house.",
+      "Towards the end of the year we're going to move.",
+      "Towards the end of the year we're going to move house.",
+      "We are moving at the end of the year.",
+      "We are moving house at the end of the year.",
+      "We're moving at the end of the year.",
+      "We're moving house at the end of the year.",
+      "We will move at the end of the year.",
+      "We will move house at the end of the year.",
+      "We'll move at the end of the year.",
+      "We'll move house at the end of the year.",
+      "We are going to move at the end of the year.",
+      "We are going to move house at the end of the year.",
+      "We're going to move at the end of the year.",
+      "We're going to move house at the end of the year."
+     ],
+     "explanation": "at the end of … meint den Schluss eines Zeitraums. in the end heißt „schließlich, letztendlich“."
+    },
+    {
+     "german": "Was bedeutet dieses Wort?",
+     "wrong": "What means this word?",
+     "correctAnswers": [
+      "What does this word mean?",
+      "What's the meaning of this word?",
+      "What is the meaning of this word?"
+     ],
+     "explanation": "Vollverben brauchen in Fragen do oder does: What does … mean?"
     }
    ]
   }

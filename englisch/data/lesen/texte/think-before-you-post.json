@@ -52,11 +52,31 @@
     "Delete your account immediately"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why is it easy to write something mean online?",
+   "options": [
+    "Nobody ever reads it",
+    "It is always deleted after an hour",
+    "Teachers write the same things",
+    "You cannot see the other person's face"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "\"Don't just scroll on.\" What does the writer want you to do?",
+   "options": [
+    "Read the comments more slowly",
+    "Switch off your screen for good",
+    "Not ignore it but help",
+    "Share the post with friends"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "Chloe and Mia are in the same class.",
+   "question": "Mia was sleeping when the photo was taken.",
    "options": [
     "richtig",
     "falsch",
@@ -150,8 +170,8 @@
    "de": "Passwörter"
   },
   {
-   "en": "comment",
-   "de": "Kommentar"
+   "en": "meme",
+   "de": "Meme (lustiges Bild im Netz)"
   },
   {
    "en": "deleted",

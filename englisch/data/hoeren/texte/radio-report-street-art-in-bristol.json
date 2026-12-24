@@ -2,62 +2,92 @@
  "title": "Radio Report: Street Art in Bristol",
  "grade": 10,
  "listening": true,
- "text": "Reporter: I'm standing in Stokes Croft, a lively street in the city of Bristol in south-west England. Wherever I look, there's colour: giant faces on the side of houses, animals climbing up walls, political messages painted on shop shutters. Bristol is one of the street-art capitals of the world – partly because of its most famous son, Banksy.\n\nReporter: Banksy is an anonymous artist who is believed to have grown up here. Nobody officially knows who he is. His stencilled pictures – often funny, often political – have appeared on walls from London to New York and the West Bank. Some of them have been sold for millions of pounds. One of his early works in Bristol, a man hanging from a window, is still on a wall in the city centre. I asked Kofi, who runs street-art walking tours, why Banksy is so popular.\n\nKofi: I think it's because his work makes people stop and think. He criticises war, consumerism, the police, the way we treat refugees – but with humour. And it's free. You don't need to go to a gallery or buy a ticket. Art comes to you.\n\nReporter: Every summer, Bristol hosts a street-art festival called Upfest, where hundreds of artists from all over the world paint walls across the city. Local businesses even ask artists to decorate their buildings. But not everyone is a fan. I spoke to a shop owner who didn't want to give his name.\n\nShop Owner: Some of it is beautiful, I agree. But when people spray their names on my shutters at night without asking, that's not art – that's vandalism. And I have to pay to clean it.\n\nReporter: This is the big question: where does art end and vandalism begin? Kofi believes the answer is permission.\n\nKofi: Most of the pieces you see on the tour were painted with permission. The illegal tags – quick signatures – are a different thing. But you have to remember that a lot of famous street artists started illegally. Without that rebellion, street art wouldn't exist.\n\nReporter: Meanwhile, some councils now protect certain street-art pieces – something that would have been unthinkable twenty years ago. From Bristol, this is Hannah Wood for \"Culture Now\".",
+ "text": "Reporter: I'm standing in Stokes Croft, a lively street in the city of Bristol in south-west England. Wherever I look, there's colour: giant faces on the side of houses, animals climbing up walls, political messages painted on shop shutters. Bristol is one of the street-art capitals of the world – partly because of its most famous son, Banksy.\n\nReporter: Banksy is an anonymous artist who is believed to have grown up here. He has never officially said who he is. His stencilled pictures – often funny, often political – have appeared on walls from London to New York and the West Bank. Some of them have been sold for millions of pounds. One of his early works in Bristol, a man hanging from a window, is still on a wall in the city centre. I asked Kofi, who runs street-art walking tours, why Banksy is so popular.\n\nKofi: I think it's because his work makes people stop and think. He criticises war, consumerism, the police, the way we treat refugees – but with humour. And it's free. You don't need to go to a gallery or buy a ticket. Art comes to you.\n\nReporter: Bristol also hosts a big street-art festival called Upfest, where hundreds of artists from all over the world paint walls across the city. Local businesses even ask artists to decorate their buildings. But not everyone is a fan. I spoke to a shop owner who didn't want to give his name.\n\nShop Owner: Some of it is beautiful, I agree. But when people spray their names on my shutters at night without asking, that's not art – that's vandalism. And I have to pay to clean it.\n\nReporter: This is the big question: where does art end and vandalism begin? Kofi believes the answer is permission.\n\nKofi: Most of the pieces you see on the tour were painted with permission. The illegal tags – quick signatures – are a different thing. But you have to remember that a lot of famous street artists started illegally. Without that rebellion, street art wouldn't exist.\n\nReporter: Meanwhile, some councils now protect certain street-art pieces – something that would have been unthinkable twenty years ago. From Bristol, this is Hannah Wood for \"Culture Now\".",
  "questions": [
   {
-   "question": "Where is Stokes Croft?",
+   "question": "Where is the reporter at the beginning?",
    "options": [
-    "In London",
-    "In Bristol",
-    "In New York",
-    "In Manchester"
+    "In a London gallery",
+    "In a busy Bristol street",
+    "At a festival in New York",
+    "In a shop in Stokes Croft"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What do we know about Banksy?",
+   "question": "What is true about Banksy's identity?",
    "options": [
-    "His real name is famous all over the world",
-    "He is anonymous and probably from Bristol",
-    "He only paints in galleries and museums",
-    "He is a woman from London"
+    "He revealed it long ago",
+    "He has never officially revealed it",
+    "He is Kofi's brother",
+    "Everyone in Bristol knows him"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why is Banksy so popular, according to Kofi?",
+   "question": "How does the reporter describe Banksy's pictures?",
    "options": [
-    "His work is very expensive and hard to buy",
-    "His work makes people think and is free",
-    "He is on TV almost every day",
-    "He paints only animals on walls"
+    "Very large and always full of bright colours",
+    "Often humorous and often about politics",
+    "Simple drawings of animals only",
+    "Painted with permission only"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What is the shop owner's problem?",
+   "question": "Why, according to Kofi, is Banksy so popular?",
    "options": [
-    "He doesn't like bright colours on walls",
-    "People spray on his shutters without asking",
-    "Tourists don't visit his shop any more",
-    "He can't find artists to paint his shop"
+    "His pictures are expensive and hard to get",
+    "He makes people think, and anyone can see his art",
+    "He often appears on television programmes",
+    "He paints adverts for well-known businesses"
    ],
    "correctIndex": 1
   },
   {
-   "question": "According to Kofi, what separates art from vandalism?",
+   "question": "What shows that some businesses like street art?",
    "options": [
-    "The price",
-    "Permission",
-    "The size",
-    "The colour"
+    "They sell Banksy's works",
+    "They ask painters to decorate their walls",
+    "They pay for Kofi's tours",
+    "They clean the walls for free"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does the shop owner feel about tags on his shutters?",
+   "options": [
+    "Uninterested",
+    "Amused",
+    "Annoyed, because it costs him money",
+    "Proud, because they attract tourists"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does Kofi say about illegal street art in the past?",
+   "options": [
+    "Nobody famous ever did anything like that",
+    "Many well-known artists began that way",
+    "It was better than today's",
+    "Banksy never did it"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What would have surprised people twenty years ago?",
+   "options": [
+    "Walking tours in Bristol",
+    "Local authorities protecting street art",
+    "Artists coming from abroad",
+    "Paint being sold to teenagers"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Upfest is a street-art festival in Bristol.",
+   "question": "Banksy's pictures can be found in several countries.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Banksy's works have never been sold.",
+   "question": "Banksy's works have never been sold for large sums.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +105,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Kofi runs walking tours.",
+   "question": "Kofi shows visitors around Bristol's street art on foot.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +114,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The shop owner gave his name.",
+   "question": "The shop owner thinks that all street art is ugly.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +123,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Some councils now protect street-art pieces.",
+   "question": "Kofi says most works on his tour were allowed.",
    "options": [
     "richtig",
     "falsch",
@@ -119,6 +149,48 @@
   {
    "question": "Is street art art or vandalism? Give your opinion.",
    "sample": "In my opinion, street art can be real art when it is creative and painted with permission, because it makes cities more colourful and brings art to everyone. However, spraying on other people's property without asking is vandalism, because it damages things that do not belong to you. Cities should offer legal walls where artists can paint."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "lively",
+   "de": "lebhaft"
+  },
+  {
+   "en": "shutter",
+   "de": "Rollladen"
+  },
+  {
+   "en": "anonymous",
+   "de": "anonym"
+  },
+  {
+   "en": "stencil",
+   "de": "Schablone"
+  },
+  {
+   "en": "consumerism",
+   "de": "Konsumdenken"
+  },
+  {
+   "en": "refugee",
+   "de": "Flüchtling"
+  },
+  {
+   "en": "gallery",
+   "de": "Galerie"
+  },
+  {
+   "en": "vandalism",
+   "de": "Vandalismus"
+  },
+  {
+   "en": "permission",
+   "de": "Erlaubnis"
+  },
+  {
+   "en": "council",
+   "de": "Stadtrat, Gemeindeverwaltung"
   }
  ]
 }

@@ -30,7 +30,7 @@
   {
    "en": "river",
    "de": "Fluss",
-   "example": "The Thames is the longest [river] in England."
+   "example": "London is on the [River] Thames."
   },
   {
    "en": "mountain",
@@ -90,7 +90,7 @@
   {
    "en": "pig",
    "de": "Schwein",
-   "example": "The [pig] is very dirty."
+   "example": "The [pig] is rolling in the mud."
   },
   {
    "en": "sheep",
@@ -105,12 +105,12 @@
   {
    "en": "monkey",
    "de": "Affe",
-   "example": "The [monkeys] are climbing."
+   "example": "The [monkeys] are swinging from branch to branch."
   },
   {
    "en": "giraffe",
    "de": "Giraffe",
-   "example": "A [giraffe] has a long neck."
+   "example": "A [giraffe] can eat leaves from the tops of trees."
   },
   {
    "en": "bear",

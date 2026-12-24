@@ -21,7 +21,9 @@
      "task": "Du musst deine Hausaufgaben machen.",
      "answers": [
       "You must do your homework",
-      "you have to do your homework"
+      "you have to do your homework",
+      "You have got to do your homework",
+      "You need to do your homework"
      ]
     },
     {
@@ -38,7 +40,13 @@
       "you must not smoke here",
       "you are not allowed to smoke here",
       "you can not smoke here",
-      "smoking is not allowed here"
+      "smoking is not allowed here",
+      "You can't smoke here",
+      "You may not smoke here",
+      "You aren't allowed to smoke here",
+      "Smoking isn't allowed here",
+      "Smoking isn't permitted here",
+      "Smoking is not permitted here"
      ]
     }
    ]
@@ -51,7 +59,8 @@
      "answers": [
       "Can I open the window?",
       "May I open the window?",
-      "Could I open the window?"
+      "Could I open the window?",
+      "Am I allowed to open the window?"
      ]
     },
     {
@@ -62,7 +71,159 @@
       "We aren't allowed to use our phones in class",
       "We are not allowed to use phones in class",
       "We mustn't use phones in class",
-      "We can't use phones in class"
+      "We can't use phones in class",
+      "We mustn't use our phones during lessons",
+      "We mustn't use our phones in lessons",
+      "We mustn't use our phones during class",
+      "We mustn't use phones during lessons",
+      "We mustn't use phones in lessons",
+      "We mustn't use phones during class",
+      "We mustn't use a phone in class",
+      "We mustn't use a phone during lessons",
+      "We mustn't use a phone in lessons",
+      "We mustn't use a phone during class",
+      "We mustn't use our phone in class",
+      "We mustn't use our phone during lessons",
+      "We mustn't use our phone in lessons",
+      "We mustn't use our phone during class",
+      "We can't use our phones during lessons",
+      "We can't use our phones in lessons",
+      "We can't use our phones during class",
+      "We can't use phones during lessons",
+      "We can't use phones in lessons",
+      "We can't use phones during class",
+      "We can't use a phone in class",
+      "We can't use a phone during lessons",
+      "We can't use a phone in lessons",
+      "We can't use a phone during class",
+      "We can't use our phone in class",
+      "We can't use our phone during lessons",
+      "We can't use our phone in lessons",
+      "We can't use our phone during class",
+      "We may not use our phones in class",
+      "We may not use our phones during lessons",
+      "We may not use our phones in lessons",
+      "We may not use our phones during class",
+      "We may not use phones in class",
+      "We may not use phones during lessons",
+      "We may not use phones in lessons",
+      "We may not use phones during class",
+      "We may not use a phone in class",
+      "We may not use a phone during lessons",
+      "We may not use a phone in lessons",
+      "We may not use a phone during class",
+      "We may not use our phone in class",
+      "We may not use our phone during lessons",
+      "We may not use our phone in lessons",
+      "We may not use our phone during class",
+      "We aren't allowed to use our phones during lessons",
+      "We aren't allowed to use our phones in lessons",
+      "We aren't allowed to use our phones during class",
+      "We aren't allowed to use phones in class",
+      "We aren't allowed to use phones during lessons",
+      "We aren't allowed to use phones in lessons",
+      "We aren't allowed to use phones during class",
+      "We aren't allowed to use a phone in class",
+      "We aren't allowed to use a phone during lessons",
+      "We aren't allowed to use a phone in lessons",
+      "We aren't allowed to use a phone during class",
+      "We aren't allowed to use our phone in class",
+      "We aren't allowed to use our phone during lessons",
+      "We aren't allowed to use our phone in lessons",
+      "We aren't allowed to use our phone during class",
+      "In class we mustn't use our phones",
+      "In class we mustn't use phones",
+      "In class we mustn't use a phone",
+      "In class we can't use our phones",
+      "In class we can't use phones",
+      "In class we can't use a phone",
+      "In class we may not use our phones",
+      "In class we may not use phones",
+      "In class we may not use a phone",
+      "In class we aren't allowed to use our phones",
+      "In class we aren't allowed to use phones",
+      "In class we aren't allowed to use a phone",
+      "During lessons we mustn't use our phones",
+      "During lessons we mustn't use phones",
+      "During lessons we mustn't use a phone",
+      "During lessons we can't use our phones",
+      "During lessons we can't use phones",
+      "During lessons we can't use a phone",
+      "During lessons we may not use our phones",
+      "During lessons we may not use phones",
+      "During lessons we may not use a phone",
+      "During lessons we aren't allowed to use our phones",
+      "During lessons we aren't allowed to use phones",
+      "During lessons we aren't allowed to use a phone",
+      "In lessons we mustn't use our phones",
+      "In lessons we mustn't use phones",
+      "In lessons we mustn't use a phone",
+      "In lessons we can't use our phones",
+      "In lessons we can't use phones",
+      "In lessons we can't use a phone",
+      "In lessons we may not use our phones",
+      "In lessons we may not use phones",
+      "In lessons we may not use a phone",
+      "In lessons we aren't allowed to use our phones",
+      "In lessons we aren't allowed to use phones",
+      "In lessons we aren't allowed to use a phone",
+      "We mustn't use our mobile phones in class",
+      "We can't use our mobile phones in class",
+      "We aren't allowed to use our mobile phones in class",
+      "We are not allowed to use mobile phones in class",
+      "We mustn't use mobile phones in class",
+      "We can't use mobile phones in class",
+      "We mustn't use our mobile phones during lessons",
+      "We mustn't use our mobile phones in lessons",
+      "We mustn't use our mobile phones during class",
+      "We mustn't use mobile phones during lessons",
+      "We mustn't use mobile phones in lessons",
+      "We mustn't use mobile phones during class",
+      "We can't use our mobile phones during lessons",
+      "We can't use our mobile phones in lessons",
+      "We can't use our mobile phones during class",
+      "We can't use mobile phones during lessons",
+      "We can't use mobile phones in lessons",
+      "We can't use mobile phones during class",
+      "We may not use our mobile phones in class",
+      "We may not use our mobile phones during lessons",
+      "We may not use our mobile phones in lessons",
+      "We may not use our mobile phones during class",
+      "We may not use mobile phones in class",
+      "We may not use mobile phones during lessons",
+      "We may not use mobile phones in lessons",
+      "We may not use mobile phones during class",
+      "We aren't allowed to use our mobile phones during lessons",
+      "We aren't allowed to use our mobile phones in lessons",
+      "We aren't allowed to use our mobile phones during class",
+      "We aren't allowed to use mobile phones in class",
+      "We aren't allowed to use mobile phones during lessons",
+      "We aren't allowed to use mobile phones in lessons",
+      "We aren't allowed to use mobile phones during class",
+      "In class we mustn't use our mobile phones",
+      "In class we mustn't use mobile phones",
+      "In class we can't use our mobile phones",
+      "In class we can't use mobile phones",
+      "In class we may not use our mobile phones",
+      "In class we may not use mobile phones",
+      "In class we aren't allowed to use our mobile phones",
+      "In class we aren't allowed to use mobile phones",
+      "During lessons we mustn't use our mobile phones",
+      "During lessons we mustn't use mobile phones",
+      "During lessons we can't use our mobile phones",
+      "During lessons we can't use mobile phones",
+      "During lessons we may not use our mobile phones",
+      "During lessons we may not use mobile phones",
+      "During lessons we aren't allowed to use our mobile phones",
+      "During lessons we aren't allowed to use mobile phones",
+      "In lessons we mustn't use our mobile phones",
+      "In lessons we mustn't use mobile phones",
+      "In lessons we can't use our mobile phones",
+      "In lessons we can't use mobile phones",
+      "In lessons we may not use our mobile phones",
+      "In lessons we may not use mobile phones",
+      "In lessons we aren't allowed to use our mobile phones",
+      "In lessons we aren't allowed to use mobile phones"
      ]
     },
     {
@@ -70,7 +231,14 @@
      "answers": [
       "You don't have to come if you don't want to",
       "You needn't come if you don't want to",
-      "You don't need to come if you don't want to"
+      "You don't need to come if you don't want to",
+      "You haven't got to come if you don't want to",
+      "If you don't want to, you don't have to come",
+      "If you don't want to, you needn't come",
+      "If you don't want to, you don't need to come",
+      "If you don't want to come, you don't have to come",
+      "If you don't want to come, you needn't come",
+      "If you don't want to come, you don't need to come"
      ]
     },
     {
@@ -79,7 +247,36 @@
       "I have to get up at six every day",
       "I must get up at six every day",
       "Every day I have to get up at six",
-      "I've got to get up at six every day"
+      "I've got to get up at six every day",
+      "I have to get up at six o'clock every day",
+      "I have to get up at six am every day",
+      "I have to get up at 6 every day",
+      "I have to get up at 6 o'clock every day",
+      "I have to get up at 6 am every day",
+      "I must get up at six o'clock every day",
+      "I must get up at six am every day",
+      "I must get up at 6 every day",
+      "I must get up at 6 o'clock every day",
+      "I must get up at 6 am every day",
+      "I have got to get up at six every day",
+      "I have got to get up at six o'clock every day",
+      "I have got to get up at six am every day",
+      "I have got to get up at 6 every day",
+      "I have got to get up at 6 o'clock every day",
+      "I have got to get up at 6 am every day",
+      "I need to get up at six every day",
+      "I need to get up at six o'clock every day",
+      "I need to get up at six am every day",
+      "I need to get up at 6 every day",
+      "I need to get up at 6 o'clock every day",
+      "I need to get up at 6 am every day",
+      "Every day I have to get up at 6",
+      "Every day I must get up at six",
+      "Every day I must get up at 6",
+      "Every day I have got to get up at six",
+      "Every day I have got to get up at 6",
+      "Every day I need to get up at six",
+      "Every day I need to get up at 6"
      ]
     },
     {
@@ -88,7 +285,15 @@
       "Can you help me, please?",
       "Could you help me, please?",
       "Can you please help me?",
-      "Could you please help me?"
+      "Could you please help me?",
+      "Can you please help me, please",
+      "Could you please help me, please",
+      "Will you help me, please",
+      "Will you please help me, please",
+      "Would you help me, please",
+      "Would you please help me, please",
+      "Will you please help me",
+      "Would you please help me"
      ]
     }
    ]
@@ -108,7 +313,11 @@
      "answers": [
       "We shouldn't eat so much sugar",
       "We should not eat so much sugar",
-      "We shouldn't eat that much sugar"
+      "We shouldn't eat that much sugar",
+      "We shouldn't eat so much of sugar",
+      "We ought not to eat so much sugar",
+      "We ought not to eat that much sugar",
+      "We ought not to eat so much of sugar"
      ]
     },
     {
@@ -117,7 +326,12 @@
       "Shouldn't you be studying?",
       "Shouldn't you study?",
       "Shouldn't you be learning?",
-      "Should you not study?"
+      "Should you not study?",
+      "Shouldn't you be revising",
+      "Shouldn't you learn",
+      "Shouldn't you revise",
+      "Ought you not to study",
+      "Ought you not to be studying"
      ]
     },
     {
@@ -125,7 +339,13 @@
      "answers": [
       "He might come later today",
       "He could come later today",
-      "He may come later today"
+      "He may come later today",
+      "He might arrive later today",
+      "He might be coming later today",
+      "He could arrive later today",
+      "He could be coming later today",
+      "He may arrive later today",
+      "He may be coming later today"
      ]
     },
     {
@@ -135,7 +355,173 @@
       "You must watch this film!",
       "You have to see this film!",
       "You really must see this film!",
-      "You have to watch this film!"
+      "You have to watch this film!",
+      "You really must watch this film",
+      "You really have to see this film",
+      "You really have to watch this film",
+      "You absolutely must see this film",
+      "You absolutely must watch this film",
+      "You have got to see this film",
+      "You have got to watch this film"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Können und dürfen",
+   "items": [
+    {
+     "task": "Meine Schwester kann schon lesen.",
+     "answers": [
+      "My sister can already read",
+      "My sister is already able to read"
+     ]
+    },
+    {
+     "task": "Ich konnte gestern nicht schlafen.",
+     "answers": [
+      "I couldn't sleep yesterday",
+      "I couldn't sleep last night",
+      "I was not able to sleep yesterday",
+      "I was not able to sleep last night"
+     ]
+    },
+    {
+     "task": "Wir durften lange aufbleiben.",
+     "answers": [
+      "We were allowed to stay up late",
+      "We could stay up late",
+      "We were allowed to stay up long"
+     ]
+    },
+    {
+     "task": "Morgen kann ich dir helfen.",
+     "answers": [
+      "I can help you tomorrow",
+      "I will be able to help you tomorrow",
+      "Tomorrow I can help you",
+      "Tomorrow I will be able to help you"
+     ]
+    },
+    {
+     "task": "Kann ich mir deinen Stift leihen?",
+     "answers": [
+      "Can I borrow your pen?",
+      "Can I borrow your pencil?",
+      "Can I borrow your crayon?",
+      "May I borrow your pen?",
+      "May I borrow your pencil?",
+      "May I borrow your crayon?",
+      "Could I borrow your pen?",
+      "Could I borrow your pencil?",
+      "Could I borrow your crayon?"
+     ]
+    },
+    {
+     "task": "Es könnte später regnen.",
+     "answers": [
+      "It might rain later",
+      "It may rain later",
+      "It could rain later"
+     ]
+    },
+    {
+     "task": "Du darfst jetzt nach Hause gehen.",
+     "answers": [
+      "You can go home now",
+      "You may go home now",
+      "You are allowed to go home now"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Müssen und nicht müssen",
+   "items": [
+    {
+     "task": "Wir mussten eine Stunde warten.",
+     "answers": [
+      "We had to wait for an hour",
+      "We had to wait an hour",
+      "We had to wait for one hour",
+      "We had to wait one hour"
+     ]
+    },
+    {
+     "task": "Ihr dürft die Tiere nicht füttern.",
+     "answers": [
+      "You mustn't feed the animals",
+      "You can't feed the animals",
+      "You may not feed the animals",
+      "You aren't allowed to feed the animals"
+     ]
+    },
+    {
+     "task": "Morgen muss ich nicht früh aufstehen.",
+     "answers": [
+      "I don't have to get up early tomorrow",
+      "I needn't get up early tomorrow",
+      "I don't need to get up early tomorrow",
+      "I haven't got to get up early tomorrow",
+      "Tomorrow I don't have to get up early",
+      "Tomorrow I needn't get up early",
+      "Tomorrow I don't need to get up early"
+     ]
+    },
+    {
+     "task": "Musst du wirklich schon gehen?",
+     "answers": [
+      "Do you really have to go already?",
+      "Do you really have to go now?",
+      "Do you really have to leave already?",
+      "Do you really have to leave now?",
+      "Do you really need to go already?",
+      "Do you really need to go now?",
+      "Do you really need to leave already?",
+      "Do you really need to leave now?",
+      "Must you really go already?",
+      "Must you really go now?",
+      "Must you really leave already?",
+      "Must you really leave now?",
+      "Have you really got to go already?",
+      "Have you really got to go now?",
+      "Have you really got to leave already?",
+      "Have you really got to leave now?"
+     ]
+    },
+    {
+     "task": "Er sollte nicht so viel fernsehen.",
+     "answers": [
+      "He shouldn't watch so much TV",
+      "He shouldn't watch so much television",
+      "He shouldn't watch so much telly",
+      "He ought not to watch so much TV",
+      "He ought not to watch so much television",
+      "He ought not to watch so much telly",
+      "He shouldn't watch that much TV",
+      "He shouldn't watch that much television",
+      "He shouldn't watch that much telly"
+     ]
+    },
+    {
+     "task": "Du musst einen Helm tragen.",
+     "answers": [
+      "You must wear a helmet",
+      "You have to wear a helmet",
+      "You have got to wear a helmet",
+      "You need to wear a helmet"
+     ]
+    },
+    {
+     "task": "Sie muss heute nicht kochen.",
+     "answers": [
+      "She doesn't have to cook today",
+      "She needn't cook today",
+      "She doesn't need to cook today",
+      "She hasn't got to cook today",
+      "Today she doesn't have to cook",
+      "Today she needn't cook",
+      "Today she doesn't need to cook"
      ]
     }
    ]

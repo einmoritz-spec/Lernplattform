@@ -2,62 +2,82 @@
  "title": "Cooking with Grandpa",
  "grade": 7,
  "listening": true,
- "text": "Every Sunday, I visit my grandpa, and we usually cook lunch together. Yesterday, we decided to make a traditional pasta dish that used to be his mother's recipe. First, we chopped tomatoes, onions, and garlic for the sauce.\n\nWhile the sauce was cooking slowly on the stove, grandpa told me funny stories about when he was young and learned to cook from his own mother. I love listening to his stories almost as much as I love the food.\n\nAfter about an hour, the kitchen smelled amazing, and we finally sat down to eat together. Grandpa said that cooking is a wonderful way to remember people we love. I promised him that one day, I will teach this recipe to my own children.",
+ "text": "Zoe: Noah, you smell of garlic! What have you been doing?\n\nNoah: Sorry! I was at my grandpa's yesterday. I go there every Sunday, and we usually cook lunch together.\n\nZoe: You can cook?\n\nNoah: I'm learning. Yesterday we made a pasta dish that his mother used to make. Her name was Maria, and she came to England from Italy when she was nineteen.\n\nZoe: Is there a recipe book?\n\nNoah: That's the funny thing. There is no book. The recipe is all in Grandpa's head. He never weighs anything. He just says, “a bit of this and a lot of that”.\n\nZoe: So how do you learn it?\n\nNoah: I watch him, and this time I wrote everything down. First, we chopped tomatoes, onions and garlic for the sauce. I cried because of the onions, and Grandpa laughed at me. Then the sauce had to cook slowly for about an hour.\n\nZoe: An hour? Weren't you bored?\n\nNoah: Not at all. While we were waiting, Grandpa told me stories about when he was young. Once, when he was eight, he put sugar in the sauce instead of salt. His mother didn't shout. She made him eat a whole plate of it!\n\nZoe: Oh no! And how was your sauce?\n\nNoah: Fantastic. The whole kitchen smelled amazing. Grandpa said that when we cook her food, his mum is with us at the table again. He was a bit quiet after that.\n\nZoe: That's lovely.\n\nNoah: I promised him that one day, I'll teach the recipe to my own children. Do you want to try it? There's some left in our fridge.\n\nZoe: Yes, please! I'm starving.",
  "questions": [
   {
-   "question": "What did they cook?",
+   "question": "Why does Zoe start the conversation?",
    "options": [
-    "Pizza",
-    "A pasta dish",
-    "Soup",
-    "A chocolate cake"
+    "She is hungry",
+    "She notices a strong smell",
+    "She wants a recipe",
+    "She saw Noah cooking"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Who originally created the recipe?",
+   "question": "Where did Noah's great-grandmother come from?",
    "options": [
-    "Grandpa",
-    "Grandpa's mother",
-    "The narrator",
-    "A famous chef from Italy"
+    "France",
+    "Spain",
+    "Italy",
+    "England"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why did Noah write things down?",
+   "options": [
+    "His teacher asked him to",
+    "There was no written recipe",
+    "Grandpa forgets the steps",
+    "He wanted to sell the recipe"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What did grandpa talk about while cooking?",
+   "question": "What made Noah cry?",
    "options": [
-    "The news from the newspaper",
-    "Funny stories from his youth",
-    "His old school and his teachers",
-    "Football and other sports"
+    "A story about Maria",
+    "A cut on his finger",
+    "Cutting a vegetable",
+    "Grandpa's laughter"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What did Grandpa do wrong as a child?",
+   "options": [
+    "He let the pasta burn",
+    "He mixed up two ingredients",
+    "He dropped a plate",
+    "He used too much garlic"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What does grandpa say cooking helps us do?",
+   "question": "How did Grandpa feel after talking about his mother?",
    "options": [
-    "Save money on food",
-    "Remember people we love",
-    "Stay healthy and fit",
-    "Learn maths in a fun way"
+    "Angry",
+    "Excited",
+    "Thoughtful",
+    "Bored"
    ],
-   "correctIndex": 1
+   "correctIndex": 2
   },
   {
-   "question": "What does grandpa most likely mean when he says cooking helps us 'remember people we love'?",
+   "question": "What does Noah offer Zoe?",
    "options": [
-    "Cooking is only about following instructions exactly",
-    "Family recipes keep memories alive",
-    "He doesn't actually enjoy cooking very much",
-    "Cooking is simply faster than most other hobbies"
+    "A cooking lesson on Sunday",
+    "The food that was not eaten",
+    "A copy of the recipe",
+    "A visit to his grandpa"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "The narrator visits grandpa every Sunday.",
+   "question": "Noah visits his grandfather once a week.",
    "options": [
     "richtig",
     "falsch",
@@ -66,16 +86,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The recipe was grandpa's mother's.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
-  },
-  {
-   "question": "They made a pizza.",
+   "question": "Grandpa carefully measures everything.",
    "options": [
     "richtig",
     "falsch",
@@ -84,13 +95,22 @@
    "correctIndex": 1
   },
   {
-   "question": "The sauce cooked for about an hour.",
+   "question": "The sauce needed about an hour on the cooker.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "Maria shouted at her son because of the sugar.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
   },
   {
    "question": "Grandpa used to work as a chef.",
@@ -100,16 +120,63 @@
     "nicht im Text"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Zoe would like to taste the pasta.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
   }
  ],
  "openQuestions": [
   {
    "question": "Is there a recipe or dish that is special to your family? Describe it.",
-   "sample": "My grandmother makes a special soup that has been in our family for generations. Whenever I eat it, it reminds me of visiting her house as a child, similar to how the pasta dish connects the narrator to family memories."
+   "sample": "My grandmother makes a special soup that nobody else can make. When I eat it, I think of holidays at her house."
   },
   {
-   "question": "Why do you think spending time with grandparents, like the narrator does, is valuable?",
-   "sample": "Grandparents often share stories and traditions from the past that you can't learn any other way, and spending time with them, like cooking together, helps keep family history and memories alive."
+   "question": "Why do you think it can be valuable to spend time with grandparents?",
+   "sample": "Grandparents can tell stories about the past and teach you things like old recipes. This way the family's memories are not lost."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "garlic",
+   "de": "Knoblauch"
+  },
+  {
+   "en": "recipe",
+   "de": "Rezept"
+  },
+  {
+   "en": "dish",
+   "de": "Gericht"
+  },
+  {
+   "en": "to weigh",
+   "de": "wiegen"
+  },
+  {
+   "en": "to chop",
+   "de": "(klein) hacken"
+  },
+  {
+   "en": "onion",
+   "de": "Zwiebel"
+  },
+  {
+   "en": "instead of",
+   "de": "anstelle von"
+  },
+  {
+   "en": "left",
+   "de": "übrig"
+  },
+  {
+   "en": "starving",
+   "de": "am Verhungern"
   }
  ]
 }
