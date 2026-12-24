@@ -116,7 +116,7 @@
      "Brainstorming"
     ],
     "tz": [],
-    "lehrer": "Legt eine Kreuzung aus Klebeband, stellt ein Spielzeugrad und ein Spielzeugauto von zwei Seiten an die Linie und schweigt.\nFragt: „Beide wollen geradeaus. Wer darf zuerst?“\nSammelt die Antworten und Begründungen ungeprüft an der Tafel und stellt die Stundenfrage: Wie finden wir das sicher heraus?",
+    "lehrer": "Legt eine Kreuzung aus Klebeband, stellt ein Spielzeugrad unten und ein Spielzeugauto rechts an die Linie und schweigt.\nFragt: „Beide wollen geradeaus. Wer darf zuerst?“\nSammelt Antworten und Begründungen ungeprüft an der Tafel und stellt die Stundenfrage: „Wie finden wir das sicher heraus?“",
     "kinder": "Schauen auf die Kreuzung und entscheiden sich.\nNennen Begründungen, zum Beispiel „Das Auto ist größer“ oder „Wer von rechts kommt“.\nVermuten, woran man sich halten kann.",
     "medien": [
      {
@@ -136,7 +136,7 @@
       "name": "Tafel"
      }
     ],
-    "kommentar": "Die offene Situation zeigt, welche Regeln die Kinder schon kennen und wo Vorfahrtregeln verwechselt werden."
+    "kommentar": "Die offene Lage zeigt, was die Kinder schon anwenden und wo Größe, Tempo oder die eigene Blickrichtung mit einer Regel verwechselt werden."
    },
    {
     "phase": "Erarbeitung",
@@ -153,23 +153,25 @@
      1,
      3
     ],
-    "lehrer": "Zeigt das Plakat mit der Prüfleiter und deckt Stufe für Stufe auf: Polizei, Ampel, Verkehrszeichen, rechts vor links.\nPrüft die Kreuzung vom Anfang laut durch: „Ist da eine Polizistin? Nein. Eine Ampel? Nein. Ein Schild? Nein. Dann: Wer kommt von rechts?“\nDreht das Auto auf die andere Seite und lässt neu prüfen.\nStellt die Schilder Stopp, Vorfahrt gewähren und Vorfahrtstraße auf und erklärt jeweils, was sie bedeuten.",
-    "kinder": "Lesen die Stufen vor und erklären sie.\nPrüfen die Kreuzung mit, immer Stufe für Stufe.\nZeigen mit der rechten Hand, wo rechts ist, und entscheiden neu.\nOrdnen die Schilder zu: Anhalten, andere zuerst, selbst zuerst.",
+    "lehrer": "Heftet die Karten der Prüfleiter nacheinander untereinander an die Tafel und schreibt sie groß daneben: Polizei, Ampel, Verkehrszeichen, rechts vor links.\nPrüft die Kreuzung vom Anfang laut: „Zeigt die Polizei etwas? Nein. Gibt es eine Ampel? Nein. Ein Schild? Nein. Dann: Wer kommt von rechts?“\nStellt das Auto auf die linke Seite und lässt neu prüfen.\nStellt die Schilder Stopp, Vorfahrt gewähren und Vorfahrtstraße auf und klärt, was sie bedeuten.\nDreht sich selbst mit dem Rücken zur Klasse an die Kreuzung: „Rechts ist, was vom Fahrer aus rechts ist.“",
+    "kinder": "Lesen die Stufen vor und erklären sie.\nPrüfen die Kreuzung mit, immer Stufe für Stufe.\nStellen sich hinter das Spielzeugrad, zeigen rechts und entscheiden neu.\nOrdnen die Schilder zu: anhalten, andere zuerst, selbst zuerst.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Prüfleiter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Verkehrsschilder"
      },
      {
       "typ": "frei",
-      "name": "Schilderkarten Stopp, Vorfahrt gewähren, Vorfahrtstraße"
-     },
-     {
-      "typ": "frei",
-      "name": "Spielzeugrad und Spielzeugauto"
+      "name": "Spielzeugrad, Spielzeugauto, Klebeband-Kreuzung"
      }
     ],
-    "kommentar": "Eine feste Prüfreihenfolge [[stvo13]] ersetzt das Raten. Das laute Denken der Lehrkraft macht sichtbar, wie man bei jeder Kreuzung vorgeht."
+    "kommentar": "Die feste Reihenfolge ersetzt das Raten. Das laute Prüfen macht vor, wie man an jeder neuen Kreuzung vorgeht."
    },
    {
     "phase": "Übung",
@@ -188,30 +190,31 @@
      3,
      4
     ],
-    "lehrer": "Verteilt je Gruppe eine kleine Kreuzung, Spielzeugrad und Auto und das Blatt. Regel: Erst nachstellen, dann entscheiden, dann aufschreiben.\nGeht herum und fragt: „Welche Stufe entscheidet hier?“\nGibt schnellen Gruppen die Kreuzung E mit der Polizei und die Aufgabe, eine eigene Kreuzung zu erfinden.",
-    "kinder": "Stellen Kreuzung A bis D mit den Spielzeugen nach.\nEine Schiedsperson prüft mit der Regelkarte und bestätigt oder ändert.\nSchreiben in die Tabelle, wer zuerst fährt und warum.\nBearbeiten E und erfinden eine eigene Kreuzung.",
+    "lehrer": "Gibt jeder Gruppe Tischkreuzung, Fahrzeuge, Schilder und jedem Kind das Blatt: „Erst nachstellen, dann entscheiden, dann aufschreiben.“\nZeigt: Wer das Rad führt, sitzt hinter dem Rad. Das Auto führt ein Kind von der Seite, von der es kommt.\nGeht herum und fragt: „Welche Stufe entscheidet hier?“\nLässt nach jeder Kreuzung die Rollen weiterrücken.",
+    "kinder": "Stellen die Kreuzungen A bis D mit Fahrzeugen und Schildern nach.\nDie Schiedsperson geht mit dem Finger die Prüfleiter durch und bestätigt oder ändert die Entscheidung.\nJedes Kind schreibt in seine Tabelle, wer zuerst fährt und warum.\nSchnelle Gruppen lösen E mit der Polizei und erfinden eine eigene Kreuzung.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Verkehrsschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Prüfleiter"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: kleine Kreuzung aus Papier, Spielzeugrad, Spielzeugauto"
-     },
-     {
-      "typ": "thema",
-      "ref": "sachunterricht/fahrrad?abschnitt=spiele",
-      "name": "Quiz „Wer hat Vorfahrt?“ aus dem Thema als Zusatz"
+      "name": "je Gruppe: Kreuzung auf A3-Papier, Spielzeugrad, Spielzeugauto"
      },
      {
       "typ": "werkz",
       "ref": "gruppen",
-      "name": "Gruppen einteilen"
+      "name": "Gruppen"
      },
      {
       "typ": "werkz",
@@ -219,15 +222,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Beim Nachstellen wird rechts und links aus der Fahrtrichtung erlebbar. Die Kinder begründen jede Entscheidung mit der Stufe und kontrollieren sich gegenseitig.",
+    "kommentar": "Beim Nachstellen wird rechts und links aus der Fahrtrichtung erlebt, nicht vom Blatt aus geraten. Die Schiedsrolle zwingt dazu, die Stufe zu nennen.",
     "auftrag": [
      "15 Minuten",
      "Stellt die Kreuzungen nach und entscheidet mit der Prüfleiter.",
-     "In Vierergruppen mit Fahrer, Autofahrer, Schiedsperson und Schreiber",
-     "Prüfleiter auf dem Tisch, Spielzeuge",
+     "In Vierergruppen: Rad, Auto, Schiedsperson, Vorleser",
+     "Prüfleiter auf dem Tisch, Fahrzeuge, Schilder",
      "Fertig, wenn A und B mit Begründung ausgefüllt sind, schnelle Gruppen auch C und D.",
      "Die Schiedsperson prüft, danach Vergleich mit der Nachbargruppe.",
      "Blatt „Wer darf zuerst?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet A und B, stellt jede nach und begründet mit „Ich darf zuerst, weil …“ oder „Das Auto darf zuerst, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet auch C, D und E und erfindet mit den Schildern eine eigene Kreuzung für die Nachbargruppe."
+     }
     ]
    },
    {
@@ -246,24 +259,24 @@
      1,
      2
     ],
-    "lehrer": "Stellt die Kreuzung vom Anfang noch einmal auf und lässt entscheiden.\nTeilt das Ticket aus und fragt: „Welche Stufe prüfst du zuerst, wenn keine Ampel da ist?“\nSagt an: „Mit dem Daumen: Ich kann eine Kreuzung Schritt für Schritt prüfen.“ Kündigt das Üben in der Jugendverkehrsschule an.",
-    "kinder": "Entscheiden mit der Prüfleiter und begründen.\nSchreiben ihre Antwort auf das Ticket.\nSchätzen sich ein und nennen offene Fragen.",
+    "lehrer": "Stellt die Kreuzung vom Anfang noch einmal auf und lässt entscheiden.\nTeilt das Ticket aus: „Lies genau. Welche Stufe entscheidet?“\nLöst auf und fragt: „Wer hätte mit rechts vor links falsch entschieden?“\nSagt an: „Mit dem Daumen: Ich kann eine Kreuzung Schritt für Schritt prüfen.“ Kündigt das Üben in der Jugendverkehrsschule an.",
+    "kinder": "Entscheiden mit der Prüfleiter und begründen.\nSchreiben ihre Antwort allein auf das Ticket.\nErklären, warum das Schild vor rechts vor links kommt.\nSchätzen sich ein und nennen offene Fragen.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b3"
+      "ref": "b2"
      },
      {
       "typ": "frei",
       "name": "Kreuzung aus Klebeband"
      }
     ],
-    "kommentar": "Das Ticket zeigt, ob die Reihenfolge angekommen ist. In der Jugendverkehrsschule wird anschließend in sicherer Umgebung geübt [[vmsel]]; der Unterricht ersetzt das Fahren nicht."
+    "kommentar": "Auf dem Ticket kommt das Auto von links, doch ein Schild dreht das Ergebnis um. So zeigt sich, ob ein Kind die Leiter von oben prüft oder nur „rechts vor links“ aufsagt."
    }
   ],
-  "material": "Klebeband für eine große Kreuzung, Spielzeugrad und Spielzeugauto für das Plenum, Schilderkarten Stopp, Vorfahrt gewähren und Vorfahrtstraße\nJe Gruppe: Papierkreuzung, Spielzeugrad, Spielzeugauto\nBlatt „Wer darf zuerst?“ für jedes Kind, Blatt „Die Prüfleiter“ als Plakat und je Gruppe in Kopie, Blatt „Mein Ticket“ zum Ausschneiden\nVorher klären: Die Kinder sitzen beim Nachstellen so, dass sie in Fahrtrichtung schauen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Verfahren: Polizei, Ampel, Verkehrszeichen, rechts vor links, immer in dieser Reihenfolge. Linksabbiegen und Fahrradcheck folgen in eigenen Stunden.\n– Im Unterricht wird entschieden und begründet, gefahren wird in der Jugendverkehrsschule.\n– Wer Vorfahrt hat, schaut trotzdem: Vorfahrt schützt nicht vor Fehlern anderer.\n\nDifferenzierung\n– Basis: Kreuzungen A und B, Nachstellen mit den Spielzeugen, Satzanfang „Ich darf zuerst, weil …“.\n– Erweitert: C, D und Polizei-Kreuzung E, eigene Kreuzung erfinden, Rolle als Schiedsperson.\n– Sprache: Die Wörter Vorfahrt, Vorfahrtstraße, Kreuzung, Stufe mit Bild an der Tafel.\n\nSicherheit\n– Kein Fahren im Klassenzimmer; Üben mit dem Rad nur mit Helm und in sicherer Umgebung.\n\nWenn die Zeit knapp wird\n– Kreuzung E entfällt, das Ticket wird zur ersten Aufgabe der nächsten Stunde.",
-  "sachanalyse": "Die Prüfreihenfolge\n– Zeichen der Polizei gehen allen anderen Regeln vor, dann kommt die Ampel, danach die Verkehrszeichen [[stvo13]]\n– Regelt nichts davon die Kreuzung, gilt rechts vor links [[stvo13]]\n– Rechts vor links gilt an Kreuzungen und Einmündungen, wenn keine Verkehrszeichen etwas anderes regeln [[stvo13]]\n\nWichtige Verkehrszeichen\n– Beim Stoppschild hält man an und gewährt Vorfahrt, beim Zeichen Vorfahrt gewähren lässt man andere zuerst fahren [[stvoan2]]\n– Die Straßenverkehrsordnung unterscheidet Gefahrzeichen, Vorschriftzeichen und Richtzeichen [[stvo13]]\n– Ein ausgeschilderter Radweg muss benutzt werden [[stvoan2]]\n\nRadfahren in Klasse 4\n– Kinder sollten beim Radfahren immer einen Helm tragen, er schützt den Kopf am besten [[vmsra]]\n– Die schulische Radfahrausbildung unterstützt die Kinder, in Jugendverkehrsschulen üben sie in sicherer Umgebung [[vmsel]]\n– Beim Linksabbiegen kommen Schulterblick, Handzeichen, Einordnen und das Durchlassen des Gegenverkehrs dazu [[stvo13]]",
+  "material": "Klebeband für 1 große Kreuzung; 1 Spielzeugrad und 1 Spielzeugauto für das Plenum\nJe Gruppe (6): 1 Kreuzung auf A3-Papier, 1 Spielzeugrad, 1 Spielzeugauto\nJe Kind: Blatt „Wer darf zuerst?“, 1 Ticket",
+  "notizen": "Plan B\n– Zeit knapp: Kreuzung E entfällt.\n– Keine Spielzeuge: Ein Kind geht als Rad, eines als Auto auf der großen Kreuzung.\nErwartete Ergebnisse\n– A: Auto, es kommt von rechts. B: ich, das Auto kommt von links. C: Auto, ich habe das Stoppschild. D: ich, Vorfahrtstraße. E: anhalten, die Polizei geht vor.\n– Ticket: Das Auto fährt zuerst, denn ich habe „Vorfahrt gewähren“ (Stufe 3).\nSicherheit\n– Im Klassenraum wird nicht gefahren. Entschieden wird hier, geübt in der Jugendverkehrsschule.\n– Wer Vorfahrt hat, schaut trotzdem: Andere machen Fehler.",
+  "sachanalyse": "Die Prüfreihenfolge\n– Zeichen der Polizei gehen allen anderen Regeln vor, dann kommt die Ampel, danach die Verkehrszeichen [[stvo13]]\n– Regelt nichts davon die Kreuzung, gilt rechts vor links [[stvo13]]\nWichtige Verkehrszeichen\n– Beim Stoppschild hält man an und gewährt Vorfahrt, beim Zeichen Vorfahrt gewähren lässt man andere zuerst fahren [[stvoan2]]\n– Die Straßenverkehrsordnung unterscheidet Gefahrzeichen, Vorschriftzeichen und Richtzeichen [[stvo13]]\n– Ein ausgeschilderter Radweg muss benutzt werden [[stvoan2]]\nRadfahren in Klasse 4\n– Kinder sollten beim Radfahren immer einen Helm tragen, er schützt den Kopf am besten [[vmsra]]\n– Die schulische Radfahrausbildung unterstützt die Kinder, in Jugendverkehrsschulen üben sie in sicherer Umgebung [[vmsel]]\n– Beim Linksabbiegen kommen Schulterblick, Handzeichen, Einordnen und das Durchlassen des Gegenverkehrs dazu [[stvo13]]\n– Kinder dürfen bis zum 10. Geburtstag auf dem Gehweg fahren [[stvo13]]",
   "lernvoraussetzungen": "Viele Kinder fahren Rad und kennen Ampel und Stoppschild aus dem Alltag. Rechts und links sicher aus der Fahrtrichtung zu bestimmen, gelingt nicht allen. Regeln mehrerer Stufen nacheinander zu prüfen, ist in dieser Stunde neu.",
   "lv": {
    "vw": [
@@ -322,7 +335,7 @@
      "art": "sprache"
     },
     {
-     "t": "Papierkreuzungen und Spielzeuge vorher je Gruppe bereitlegen",
+     "t": "Tischkreuzungen, Fahrzeuge und Schilder je Gruppe vorher bereitlegen",
      "art": "orga"
     }
    ],
@@ -334,7 +347,126 @@
    "Der Schüler kann an Kreuzungsbildern richtig die Vorfahrt zwischen Fahrrad und Auto bestimmen.",
    "Der Schüler kann am Beispiel einer Kreuzung mit Schild nachvollziehbar begründen, warum das Schild hier vor rechts vor links gilt.",
    "Der Schüler kann im Kreuzungsspiel aufmerksam die Entscheidungen der Gruppe mit Regelwissen prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Ampel ist aus",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „An der Kreuzung steht eine Ampel, aber sie ist ausgefallen. Du hast das Zeichen Vorfahrtstraße. Wonach richtest du dich?“\nFragt nach: „Und was tust du trotzdem, bevor du losfährst?“",
+   "kinder": "Gehen die Prüfleiter zu zweit durch: „Die Ampel leuchtet nicht, also gilt das Schild.“\nAntworten: „Langsam fahren und schauen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Prüfleiter"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Leiter auf einen Fall an, in dem eine Stufe sichtbar, aber unwirksam ist. Lohnt sich, wenn alle Gruppen A bis D geschafft haben."
+  },
+  "vorher": [
+   {
+    "t": "Spielzeugräder und Spielzeugautos für 6 Gruppen und das Plenum sammeln (notfalls Papierfiguren)",
+    "tage": 7
+   },
+   {
+    "t": "6 Kreuzungen auf A3-Papier zeichnen und die große Kreuzung aus Klebeband kleben",
+    "tage": 1
+   },
+   {
+    "t": "Prüfleiter und Schilder drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tickets schneiden",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Prüfleiter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "r": "",
+      "bild": "",
+      "v": "1. Zeigt die Polizei etwas?"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "2. Gibt es eine Ampel?"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "3. Gibt es ein Verkehrszeichen?"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "4. Sonst gilt: rechts vor links."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Verkehrsschilder und Polizei",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke-linejoin='round'><path d='M22 4h20l18 18v20L42 60H22L4 42V22z' fill='#c81e1e' stroke='black' stroke-width='2'/><text x='32' y='39' font-family='Arial' font-size='18' font-weight='bold' fill='white' text-anchor='middle'>STOP</text></svg>",
+      "v": "Stopp"
+     },
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke-linejoin='round'><path d='M4 8h56L32 58z' fill='white' stroke='#c81e1e' stroke-width='8'/></svg>",
+      "v": "Vorfahrt gewähren"
+     },
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke-linejoin='round'><path d='M32 3l29 29-29 29L3 32z' fill='white' stroke='black' stroke-width='2'/><path d='M32 14l18 18-18 18-18-18z' fill='#f4c20d' stroke='black' stroke-width='2'/></svg>",
+      "v": "Vorfahrtstraße"
+     },
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke-linejoin='round'><circle cx='32' cy='17' r='8' fill='white' stroke='black' stroke-width='3'/><path d='M22 9h20v-4H22z' fill='black'/><path d='M4 29h56M32 27v18M32 45l-9 16M32 45l9 16' stroke='black' stroke-width='5' fill='none'/></svg>",
+      "v": "Polizei"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die vier Stufen zeigen, wie Verkehrsregeln aufgebaut sind: Eine höhere setzt eine niedrigere außer Kraft. Wer das an der Vorfahrt durchschaut, kann auch den Fußgängerüberweg mit Ampel oder die Baustelle mit Einweiser als Fall derselben Ordnung lesen.",
+   "gegenwart": "Viele Viertklässler fahren allein zu Freunden oder zum Sport und stehen dabei an Einmündungen ohne Ampel. Dort entscheiden sie oft nach Gefühl oder warten, bis ein Auto winkt. Kurz vor der Radfahrausbildung wird die Frage dringend.",
+   "zukunft": "Die Prüfreihenfolge gilt unverändert beim Mofa- und Autoführerschein. In der Jugendverkehrsschule kommt das Linksabbiegen dazu, bei dem zusätzlich der Gegenverkehr geprüft werden muss. Auch der Umgang mit Regeln, die sich gegenseitig überordnen, wird weiter gebraucht.",
+   "struktur": "Die Stufen sind eine Rangfolge: Polizei vor Ampel vor Verkehrszeichen vor rechts vor links. Rechts und links hängen von der Fahrtrichtung ab, nicht vom Betrachter. Größe und Tempo der Fahrzeuge spielen für die Vorfahrt keine Rolle.",
+   "zugang": "Ein kleines Rad und ein Auto stehen sich an einer Klebeband-Kreuzung gegenüber, und die Klasse ist sich nicht einig. Spielzeuge erlauben, dieselbe Kreuzung aus jeder Sicht zu betrachten und eine falsche Entscheidung ohne Folgen auszuprobieren.",
+   "bildung": "Die Kinder erfahren, dass im Verkehr nicht der Stärkere gewinnt, sondern eine Ordnung gilt, die auch Schwächere schützt. Bildungsziel ist, Entscheidungen begründen zu können und sich trotz eigener Vorfahrt umsichtig zu verhalten.",
+   "reduktion": "Ausgewählt sind gerade Fahrten zweier Fahrzeuge. Abbiegen, drei Beteiligte, grüner Pfeil und abknickende Vorfahrt bleiben weg. „Die Polizei sagt Halt“ fasst ihre Armzeichen zusammen; das genügt, weil es um den Rang geht und nicht um das Lesen der Zeichen.",
+   "lernaufgabe": "„Stellt die Kreuzung nach und entscheidet: Wer darf zuerst? Nennt die Stufe, die entscheidet.“ Die Kinder müssen die Lage erst untersuchen und dann die passende Regel wählen. Die selbst erfundene Kreuzung verlangt, die Rangfolge bewusst einzusetzen.",
+   "methodik": "Die Leiter wird einmal gemeinsam vorgedacht, bevor die Gruppen arbeiten, weil sich eine falsche Reihenfolge sonst festsetzt. Nachstellen kommt vor dem Aufschreiben, damit die Blickrichtung stimmt. Gefahren wird nicht: Im Raum lässt sich die Entscheidung in Ruhe prüfen.",
+   "diff": "Alle prüfen mit derselben Leiter. Basis hat zwei Kreuzungen ohne Schild, den Satzanfang und das Nachstellen. Erweitert nimmt Schilder und Polizei dazu und erfindet eine Kreuzung. Wer A ohne Nachstellen richtig begründet, geht gleich zu C weiter.",
+   "schwierig": "Rechts wird vom eigenen Stuhl aus bestimmt: das Kind hinter das Fahrzeug setzen lassen. „Das Auto ist stärker“: auf die Leiter zeigen, dort kommt Größe nicht vor. Nach dem Stoppschild gilt scheinbar trotzdem rechts vor links: die Leiter nur bis zur ersten zutreffenden Stufe lesen.",
+   "momente": "Beim ersten Nachstellen: Setzt sich das Kind in Fahrtrichtung? Als Schiedsperson: Beginnt es oben bei der Polizei oder springt es zu rechts vor links? Beim Ticket: Schreibt es, dass das Schild entscheidet, obwohl das Auto von links kommt?"
+  }
  },
  "blaetter": [
   {
@@ -355,16 +487,13 @@
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22700%22%20height%3D%22700%22%20viewBox%3D%220%200%20700%20700%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cg%20transform%3D%22translate%282%202%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22340%22%20rx%3D%2212%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22110%22%20y%3D%221%22%20width%3D%22120%22%20height%3D%22338%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%221%22%20y%3D%22110%22%20width%3D%22338%22%20height%3D%22120%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%228%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22240%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%228%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22240%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2242%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22274%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2242%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22274%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2276%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22308%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2276%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22308%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cg%20transform%3D%22translate%28200%20285%29%20rotate%280%29%22%3E%3Crect%20x%3D%22-9%22%20y%3D%22-48%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-9%22%20y%3D%2218%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-14%22%20y%3D%22-18%22%20width%3D%2228%22%20height%3D%2238%22%20rx%3D%2210%22%20fill%3D%22%232f6fd0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-4%22%20r%3D%2212%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22-20%22%20y1%3D%22-22%22%20x2%3D%2220%22%20y2%3D%22-22%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3C/g%3E%3Ctext%20x%3D%22280%22%20y%3D%22322%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EDu%3C/text%3E%3Cpath%20d%3D%22M200%20222%20V188%20M190%20200%20L200%20186%20L210%20200%22%20fill%3D%22none%22%20stroke%3D%22%232f6fd0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22translate%28285%20140%29%20rotate%28-90%29%22%3E%3Crect%20x%3D%22-27%22%20y%3D%22-48%22%20width%3D%2254%22%20height%3D%2296%22%20rx%3D%2218%22%20fill%3D%22%23d9453b%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%22-28%22%20width%3D%2242%22%20height%3D%2226%22%20rx%3D%228%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%2214%22%20width%3D%2242%22%20height%3D%2216%22%20rx%3D%226%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3C/g%3E%3Cpath%20d%3D%22M228%20140%20H206%20M216%20130%20L204%20140%20L216%20150%22%20fill%3D%22none%22%20stroke%3D%22%23d9453b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2232%22%20y%3D%2240%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28358%202%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22340%22%20rx%3D%2212%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22110%22%20y%3D%221%22%20width%3D%22120%22%20height%3D%22338%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%221%22%20y%3D%22110%22%20width%3D%22338%22%20height%3D%22120%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%228%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22240%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%228%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22240%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2242%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22274%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2242%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22274%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2276%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22308%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2276%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22308%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cg%20transform%3D%22translate%28200%20285%29%20rotate%280%29%22%3E%3Crect%20x%3D%22-9%22%20y%3D%22-48%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-9%22%20y%3D%2218%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-14%22%20y%3D%22-18%22%20width%3D%2228%22%20height%3D%2238%22%20rx%3D%2210%22%20fill%3D%22%232f6fd0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-4%22%20r%3D%2212%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22-20%22%20y1%3D%22-22%22%20x2%3D%2220%22%20y2%3D%22-22%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3C/g%3E%3Ctext%20x%3D%22280%22%20y%3D%22322%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EDu%3C/text%3E%3Cpath%20d%3D%22M200%20222%20V188%20M190%20200%20L200%20186%20L210%20200%22%20fill%3D%22none%22%20stroke%3D%22%232f6fd0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22translate%2855%20200%29%20rotate%2890%29%22%3E%3Crect%20x%3D%22-27%22%20y%3D%22-48%22%20width%3D%2254%22%20height%3D%2296%22%20rx%3D%2218%22%20fill%3D%22%23d9453b%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%22-28%22%20width%3D%2242%22%20height%3D%2226%22%20rx%3D%228%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%2214%22%20width%3D%2242%22%20height%3D%2216%22%20rx%3D%226%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3C/g%3E%3Cpath%20d%3D%22M112%20200%20H136%20M126%20190%20L138%20200%20L126%20210%22%20fill%3D%22none%22%20stroke%3D%22%23d9453b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2232%22%20y%3D%2240%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%282%20358%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22340%22%20rx%3D%2212%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22110%22%20y%3D%221%22%20width%3D%22120%22%20height%3D%22338%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%221%22%20y%3D%22110%22%20width%3D%22338%22%20height%3D%22120%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%228%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22240%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%228%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22240%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2242%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22274%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2242%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22274%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2276%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22308%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2276%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22308%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cg%20transform%3D%22translate%28200%20285%29%20rotate%280%29%22%3E%3Crect%20x%3D%22-9%22%20y%3D%22-48%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-9%22%20y%3D%2218%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-14%22%20y%3D%22-18%22%20width%3D%2228%22%20height%3D%2238%22%20rx%3D%2210%22%20fill%3D%22%232f6fd0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-4%22%20r%3D%2212%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22-20%22%20y1%3D%22-22%22%20x2%3D%2220%22%20y2%3D%22-22%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3C/g%3E%3Ctext%20x%3D%22280%22%20y%3D%22322%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EDu%3C/text%3E%3Cpath%20d%3D%22M200%20222%20V188%20M190%20200%20L200%20186%20L210%20200%22%20fill%3D%22none%22%20stroke%3D%22%232f6fd0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22translate%2855%20200%29%20rotate%2890%29%22%3E%3Crect%20x%3D%22-27%22%20y%3D%22-48%22%20width%3D%2254%22%20height%3D%2296%22%20rx%3D%2218%22%20fill%3D%22%23d9453b%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%22-28%22%20width%3D%2242%22%20height%3D%2226%22%20rx%3D%228%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%2214%22%20width%3D%2242%22%20height%3D%2216%22%20rx%3D%226%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3C/g%3E%3Cpath%20d%3D%22M112%20200%20H136%20M126%20190%20L138%20200%20L126%20210%22%20fill%3D%22none%22%20stroke%3D%22%23d9453b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpolygon%20points%3D%22251%2C236%20273%2C236%20288%2C251%20288%2C273%20273%2C288%20251%2C288%20236%2C273%20236%2C251%22%20fill%3D%22%23c4221a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22262%22%20y%3D%22268%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ESTOP%3C/text%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2232%22%20y%3D%2240%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EC%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28358%20358%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22340%22%20rx%3D%2212%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22110%22%20y%3D%221%22%20width%3D%22120%22%20height%3D%22338%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%221%22%20y%3D%22110%22%20width%3D%22338%22%20height%3D%22120%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%228%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22240%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%228%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22240%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2242%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22274%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2242%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22274%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2276%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22308%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2276%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22308%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cg%20transform%3D%22translate%28200%20285%29%20rotate%280%29%22%3E%3Crect%20x%3D%22-9%22%20y%3D%22-48%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-9%22%20y%3D%2218%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-14%22%20y%3D%22-18%22%20width%3D%2228%22%20height%3D%2238%22%20rx%3D%2210%22%20fill%3D%22%232f6fd0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-4%22%20r%3D%2212%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22-20%22%20y1%3D%22-22%22%20x2%3D%2220%22%20y2%3D%22-22%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3C/g%3E%3Ctext%20x%3D%22280%22%20y%3D%22322%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EDu%3C/text%3E%3Cpath%20d%3D%22M200%20222%20V188%20M190%20200%20L200%20186%20L210%20200%22%20fill%3D%22none%22%20stroke%3D%22%232f6fd0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22translate%28285%20140%29%20rotate%28-90%29%22%3E%3Crect%20x%3D%22-27%22%20y%3D%22-48%22%20width%3D%2254%22%20height%3D%2296%22%20rx%3D%2218%22%20fill%3D%22%23d9453b%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%22-28%22%20width%3D%2242%22%20height%3D%2226%22%20rx%3D%228%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%2214%22%20width%3D%2242%22%20height%3D%2216%22%20rx%3D%226%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3C/g%3E%3Cpath%20d%3D%22M228%20140%20H206%20M216%20130%20L204%20140%20L216%20150%22%20fill%3D%22none%22%20stroke%3D%22%23d9453b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M262%20234%20L290%20262%20L262%20290%20L234%20262%20Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M262%20244%20L280%20262%20L262%20280%20L244%20262%20Z%22%20fill%3D%22%23f6c324%22%20stroke%3D%22%23f6c324%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M234%2050%20H290%20L262%2099%20Z%22%20fill%3D%22%23c4221a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M247%2058%20H277%20L262%2084%20Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2232%22%20y%3D%2240%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3ED%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' width='700' height='700' viewBox='0 0 700 700' font-family='Arial, sans-serif' fill='%231d2733'><g transform='translate(2 2)'><rect x='0' y='0' width='340' height='340' rx='12' fill='%23d9d4cb' stroke='%237a838d' stroke-width='2' /><rect x='110' y='1' width='120' height='338' fill='%23b9bec5' /><rect x='1' y='110' width='338' height='120' fill='%23b9bec5' /><rect x='167' y='8' width='6' height='20' fill='%23fff' /><rect x='167' y='240' width='6' height='20' fill='%23fff' /><rect x='8' y='167' width='20' height='6' fill='%23fff' /><rect x='240' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='42' width='6' height='20' fill='%23fff' /><rect x='167' y='274' width='6' height='20' fill='%23fff' /><rect x='42' y='167' width='20' height='6' fill='%23fff' /><rect x='274' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='76' width='6' height='20' fill='%23fff' /><rect x='167' y='308' width='6' height='20' fill='%23fff' /><rect x='76' y='167' width='20' height='6' fill='%23fff' /><rect x='308' y='167' width='20' height='6' fill='%23fff' /><g transform='translate(200 285) rotate(0)'><rect x='-9' y='-48' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-9' y='18' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-14' y='-18' width='28' height='38' rx='10' fill='%232f6fd0' stroke='%231d2733' stroke-width='2.5' /><circle cx='0' cy='-4' r='12' fill='%23f2b33d' stroke='%231d2733' stroke-width='2.5'/><line x1='-20' y1='-22' x2='20' y2='-22' stroke='%231d2733' stroke-width='5' stroke-linecap='round' /></g><text x='280' y='322' font-size='26' text-anchor='middle' font-weight='bold'>Du</text><path d='M200 222 V188 M190 200 L200 186 L210 200' fill='none' stroke='%232f6fd0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><g transform='translate(285 140) rotate(-90)'><rect x='-27' y='-48' width='54' height='96' rx='18' fill='%23d9453b' stroke='%231d2733' stroke-width='2.5' /><rect x='-21' y='-28' width='42' height='26' rx='8' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /><rect x='-21' y='14' width='42' height='16' rx='6' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /></g><path d='M228 140 H206 M216 130 L204 140 L216 150' fill='none' stroke='%23d9453b' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><rect x='10' y='10' width='44' height='40' rx='8' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='32' y='40' font-size='28' text-anchor='middle' font-weight='bold'>A</text></g><g transform='translate(358 2)'><rect x='0' y='0' width='340' height='340' rx='12' fill='%23d9d4cb' stroke='%237a838d' stroke-width='2' /><rect x='110' y='1' width='120' height='338' fill='%23b9bec5' /><rect x='1' y='110' width='338' height='120' fill='%23b9bec5' /><rect x='167' y='8' width='6' height='20' fill='%23fff' /><rect x='167' y='240' width='6' height='20' fill='%23fff' /><rect x='8' y='167' width='20' height='6' fill='%23fff' /><rect x='240' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='42' width='6' height='20' fill='%23fff' /><rect x='167' y='274' width='6' height='20' fill='%23fff' /><rect x='42' y='167' width='20' height='6' fill='%23fff' /><rect x='274' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='76' width='6' height='20' fill='%23fff' /><rect x='167' y='308' width='6' height='20' fill='%23fff' /><rect x='76' y='167' width='20' height='6' fill='%23fff' /><rect x='308' y='167' width='20' height='6' fill='%23fff' /><g transform='translate(200 285) rotate(0)'><rect x='-9' y='-48' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-9' y='18' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-14' y='-18' width='28' height='38' rx='10' fill='%232f6fd0' stroke='%231d2733' stroke-width='2.5' /><circle cx='0' cy='-4' r='12' fill='%23f2b33d' stroke='%231d2733' stroke-width='2.5'/><line x1='-20' y1='-22' x2='20' y2='-22' stroke='%231d2733' stroke-width='5' stroke-linecap='round' /></g><text x='280' y='322' font-size='26' text-anchor='middle' font-weight='bold'>Du</text><path d='M200 222 V188 M190 200 L200 186 L210 200' fill='none' stroke='%232f6fd0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><g transform='translate(55 200) rotate(90)'><rect x='-27' y='-48' width='54' height='96' rx='18' fill='%23d9453b' stroke='%231d2733' stroke-width='2.5' /><rect x='-21' y='-28' width='42' height='26' rx='8' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /><rect x='-21' y='14' width='42' height='16' rx='6' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /></g><path d='M112 200 H136 M126 190 L138 200 L126 210' fill='none' stroke='%23d9453b' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><rect x='10' y='10' width='44' height='40' rx='8' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='32' y='40' font-size='28' text-anchor='middle' font-weight='bold'>B</text></g><g transform='translate(2 358)'><rect x='0' y='0' width='340' height='340' rx='12' fill='%23d9d4cb' stroke='%237a838d' stroke-width='2' /><rect x='110' y='1' width='120' height='338' fill='%23b9bec5' /><rect x='1' y='110' width='338' height='120' fill='%23b9bec5' /><rect x='167' y='8' width='6' height='20' fill='%23fff' /><rect x='167' y='240' width='6' height='20' fill='%23fff' /><rect x='8' y='167' width='20' height='6' fill='%23fff' /><rect x='240' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='42' width='6' height='20' fill='%23fff' /><rect x='167' y='274' width='6' height='20' fill='%23fff' /><rect x='42' y='167' width='20' height='6' fill='%23fff' /><rect x='274' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='76' width='6' height='20' fill='%23fff' /><rect x='167' y='308' width='6' height='20' fill='%23fff' /><rect x='76' y='167' width='20' height='6' fill='%23fff' /><rect x='308' y='167' width='20' height='6' fill='%23fff' /><g transform='translate(200 285) rotate(0)'><rect x='-9' y='-48' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-9' y='18' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-14' y='-18' width='28' height='38' rx='10' fill='%232f6fd0' stroke='%231d2733' stroke-width='2.5' /><circle cx='0' cy='-4' r='12' fill='%23f2b33d' stroke='%231d2733' stroke-width='2.5'/><line x1='-20' y1='-22' x2='20' y2='-22' stroke='%231d2733' stroke-width='5' stroke-linecap='round' /></g><text x='280' y='322' font-size='26' text-anchor='middle' font-weight='bold'>Du</text><path d='M200 222 V188 M190 200 L200 186 L210 200' fill='none' stroke='%232f6fd0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><g transform='translate(55 200) rotate(90)'><rect x='-27' y='-48' width='54' height='96' rx='18' fill='%23d9453b' stroke='%231d2733' stroke-width='2.5' /><rect x='-21' y='-28' width='42' height='26' rx='8' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /><rect x='-21' y='14' width='42' height='16' rx='6' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /></g><path d='M112 200 H136 M126 190 L138 200 L126 210' fill='none' stroke='%23d9453b' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><polygon points='251,236 273,236 288,251 288,273 273,288 251,288 236,273 236,251' fill='%23c4221a' stroke='%231d2733' stroke-width='2'/><text x='262' y='268' font-size='16' text-anchor='middle' fill='%23fff' font-weight='bold'>STOP</text><rect x='10' y='10' width='44' height='40' rx='8' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='32' y='40' font-size='28' text-anchor='middle' font-weight='bold'>C</text></g><g transform='translate(358 358)'><rect x='0' y='0' width='340' height='340' rx='12' fill='%23d9d4cb' stroke='%237a838d' stroke-width='2' /><rect x='110' y='1' width='120' height='338' fill='%23b9bec5' /><rect x='1' y='110' width='338' height='120' fill='%23b9bec5' /><rect x='167' y='8' width='6' height='20' fill='%23fff' /><rect x='167' y='240' width='6' height='20' fill='%23fff' /><rect x='8' y='167' width='20' height='6' fill='%23fff' /><rect x='240' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='42' width='6' height='20' fill='%23fff' /><rect x='167' y='274' width='6' height='20' fill='%23fff' /><rect x='42' y='167' width='20' height='6' fill='%23fff' /><rect x='274' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='76' width='6' height='20' fill='%23fff' /><rect x='167' y='308' width='6' height='20' fill='%23fff' /><rect x='76' y='167' width='20' height='6' fill='%23fff' /><rect x='308' y='167' width='20' height='6' fill='%23fff' /><g transform='translate(200 285) rotate(0)'><rect x='-9' y='-48' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-9' y='18' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-14' y='-18' width='28' height='38' rx='10' fill='%232f6fd0' stroke='%231d2733' stroke-width='2.5' /><circle cx='0' cy='-4' r='12' fill='%23f2b33d' stroke='%231d2733' stroke-width='2.5'/><line x1='-20' y1='-22' x2='20' y2='-22' stroke='%231d2733' stroke-width='5' stroke-linecap='round' /></g><text x='280' y='322' font-size='26' text-anchor='middle' font-weight='bold'>Du</text><path d='M200 222 V188 M190 200 L200 186 L210 200' fill='none' stroke='%232f6fd0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><g transform='translate(285 140) rotate(-90)'><rect x='-27' y='-48' width='54' height='96' rx='18' fill='%23d9453b' stroke='%231d2733' stroke-width='2.5' /><rect x='-21' y='-28' width='42' height='26' rx='8' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /><rect x='-21' y='14' width='42' height='16' rx='6' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /></g><path d='M228 140 H206 M216 130 L204 140 L216 150' fill='none' stroke='%23d9453b' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><path d='M262 234 L290 262 L262 290 L234 262 Z' fill='%23fff' stroke='%231d2733' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' /><path d='M262 244 L280 262 L262 280 L244 262 Z' fill='%23f6c324' stroke='%23f6c324' stroke-linecap='round' stroke-linejoin='round' /><path d='M234 50 H290 L262 99 Z' fill='%23c4221a' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M247 58 H277 L262 84 Z' fill='%23fff' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' /><rect x='10' y='10' width='44' height='40' rx='8' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='32' y='40' font-size='28' text-anchor='middle' font-weight='bold'>D</text></g></svg>",
      "ratio": 1,
-     "breite": 88,
+     "breite": 70,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
-    },
-    {
-     "typ": "umbruch"
     },
     {
      "anw": "Stellt jede Kreuzung nach. Füllt die Tabelle aus. A und B sind für alle.",
@@ -421,7 +550,7 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22340%22%20height%3D%22340%22%20viewBox%3D%220%200%20340%20340%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cg%20transform%3D%22translate%280%200%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22340%22%20rx%3D%2212%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22110%22%20y%3D%221%22%20width%3D%22120%22%20height%3D%22338%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%221%22%20y%3D%22110%22%20width%3D%22338%22%20height%3D%22120%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%228%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22240%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%228%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22240%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2242%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22274%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2242%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22274%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%2276%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22167%22%20y%3D%22308%22%20width%3D%226%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2276%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22308%22%20y%3D%22167%22%20width%3D%2220%22%20height%3D%226%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cg%20transform%3D%22translate%28200%20285%29%20rotate%280%29%22%3E%3Crect%20x%3D%22-9%22%20y%3D%22-48%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-9%22%20y%3D%2218%22%20width%3D%2218%22%20height%3D%2234%22%20rx%3D%228%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22-14%22%20y%3D%22-18%22%20width%3D%2228%22%20height%3D%2238%22%20rx%3D%2210%22%20fill%3D%22%232f6fd0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-4%22%20r%3D%2212%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22-20%22%20y1%3D%22-22%22%20x2%3D%2220%22%20y2%3D%22-22%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3C/g%3E%3Ctext%20x%3D%22280%22%20y%3D%22322%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EDu%3C/text%3E%3Cpath%20d%3D%22M200%20222%20V188%20M190%20200%20L200%20186%20L210%20200%22%20fill%3D%22none%22%20stroke%3D%22%232f6fd0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22translate%28285%20140%29%20rotate%28-90%29%22%3E%3Crect%20x%3D%22-27%22%20y%3D%22-48%22%20width%3D%2254%22%20height%3D%2296%22%20rx%3D%2218%22%20fill%3D%22%23d9453b%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%22-28%22%20width%3D%2242%22%20height%3D%2226%22%20rx%3D%228%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22-21%22%20y%3D%2214%22%20width%3D%2242%22%20height%3D%2216%22%20rx%3D%226%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3C/g%3E%3Cpath%20d%3D%22M228%20140%20H206%20M216%20130%20L204%20140%20L216%20150%22%20fill%3D%22none%22%20stroke%3D%22%23d9453b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%22251%22%20y%3D%22226%22%20width%3D%2228%22%20height%3D%2272%22%20rx%3D%226%22%20fill%3D%22%231d2733%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22240%22%20r%3D%228%22%20fill%3D%22%23555%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220%22/%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22262%22%20r%3D%228%22%20fill%3D%22%23555%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220%22/%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22284%22%20r%3D%228%22%20fill%3D%22%232fbf4a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2232%22%20y%3D%2240%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EE%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28170%20165%29%22%3E%3Crect%20x%3D%22-16%22%20y%3D%22-8%22%20width%3D%2232%22%20height%3D%2246%22%20rx%3D%228%22%20fill%3D%22%2323407a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-24%22%20r%3D%2215%22%20fill%3D%22%23f4c9a0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22-17%22%20y%3D%22-44%22%20width%3D%2234%22%20height%3D%2212%22%20rx%3D%225%22%20fill%3D%22%2323407a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Cline%20x1%3D%22-16%22%20y1%3D%220%22%20x2%3D%22-48%22%20y2%3D%220%22%20stroke%3D%22%2323407a%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2216%22%20y1%3D%220%22%20x2%3D%2248%22%20y2%3D%220%22%20stroke%3D%22%2323407a%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22-8%22%20y1%3D%2238%22%20x2%3D%22-8%22%20y2%3D%2262%22%20stroke%3D%22%2323407a%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%228%22%20y1%3D%2238%22%20x2%3D%228%22%20y2%3D%2262%22%20stroke%3D%22%2323407a%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3C/g%3E%3Ctext%20x%3D%2280%22%20y%3D%22270%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20%3EPolizei%3A%3C/text%3E%3Ctext%20x%3D%2280%22%20y%3D%22297%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3E%E2%80%9EHalt%21%E2%80%9C%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' width='340' height='340' viewBox='0 0 340 340' font-family='Arial, sans-serif' fill='%231d2733'><g transform='translate(0 0)'><rect x='0' y='0' width='340' height='340' rx='12' fill='%23d9d4cb' stroke='%237a838d' stroke-width='2' /><rect x='110' y='1' width='120' height='338' fill='%23b9bec5' /><rect x='1' y='110' width='338' height='120' fill='%23b9bec5' /><rect x='167' y='8' width='6' height='20' fill='%23fff' /><rect x='167' y='240' width='6' height='20' fill='%23fff' /><rect x='8' y='167' width='20' height='6' fill='%23fff' /><rect x='240' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='42' width='6' height='20' fill='%23fff' /><rect x='167' y='274' width='6' height='20' fill='%23fff' /><rect x='42' y='167' width='20' height='6' fill='%23fff' /><rect x='274' y='167' width='20' height='6' fill='%23fff' /><rect x='167' y='76' width='6' height='20' fill='%23fff' /><rect x='167' y='308' width='6' height='20' fill='%23fff' /><rect x='76' y='167' width='20' height='6' fill='%23fff' /><rect x='308' y='167' width='20' height='6' fill='%23fff' /><g transform='translate(200 285) rotate(0)'><rect x='-9' y='-48' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-9' y='18' width='18' height='34' rx='8' fill='%231d2733' /><rect x='-14' y='-18' width='28' height='38' rx='10' fill='%232f6fd0' stroke='%231d2733' stroke-width='2.5' /><circle cx='0' cy='-4' r='12' fill='%23f2b33d' stroke='%231d2733' stroke-width='2.5'/><line x1='-20' y1='-22' x2='20' y2='-22' stroke='%231d2733' stroke-width='5' stroke-linecap='round' /></g><text x='280' y='322' font-size='26' text-anchor='middle' font-weight='bold'>Du</text><path d='M200 222 V188 M190 200 L200 186 L210 200' fill='none' stroke='%232f6fd0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><g transform='translate(285 140) rotate(-90)'><rect x='-27' y='-48' width='54' height='96' rx='18' fill='%23d9453b' stroke='%231d2733' stroke-width='2.5' /><rect x='-21' y='-28' width='42' height='26' rx='8' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /><rect x='-21' y='14' width='42' height='16' rx='6' fill='%23cfe3f7' stroke='%231d2733' stroke-width='2' /></g><path d='M228 140 H206 M216 130 L204 140 L216 150' fill='none' stroke='%23d9453b' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /><rect x='251' y='226' width='28' height='72' rx='6' fill='%231d2733' stroke='%231d2733' stroke-width='2.5' /><circle cx='265' cy='240' r='8' fill='%23555' stroke='%231d2733'/><circle cx='265' cy='262' r='8' fill='%23555' stroke='%231d2733'/><circle cx='265' cy='284' r='8' fill='%232fbf4a' stroke='%231d2733'/><rect x='10' y='10' width='44' height='40' rx='8' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='32' y='40' font-size='28' text-anchor='middle' font-weight='bold'>E</text></g><g transform='translate(170 165)'><rect x='-16' y='-8' width='32' height='46' rx='8' fill='%2323407a' stroke='%231d2733' stroke-width='2.5' /><circle cx='0' cy='-24' r='15' fill='%23f4c9a0' stroke='%231d2733' stroke-width='2.5'/><rect x='-17' y='-44' width='34' height='12' rx='5' fill='%2323407a' stroke='%231d2733' stroke-width='2.5' /><line x1='-16' y1='0' x2='-48' y2='0' stroke='%2323407a' stroke-width='9' stroke-linecap='round' /><line x1='16' y1='0' x2='48' y2='0' stroke='%2323407a' stroke-width='9' stroke-linecap='round' /><line x1='-8' y1='38' x2='-8' y2='62' stroke='%2323407a' stroke-width='9' stroke-linecap='round' /><line x1='8' y1='38' x2='8' y2='62' stroke='%2323407a' stroke-width='9' stroke-linecap='round' /></g><text x='80' y='270' font-size='22' text-anchor='middle' >Polizei:</text><text x='80' y='297' font-size='24' text-anchor='middle' font-weight='bold'>„Halt!“</text></svg>",
      "ratio": 1,
      "breite": 45,
      "align": "mitte",
@@ -441,34 +570,6 @@
   },
   {
    "id": "b2",
-   "name": "Prüfleiter für die Kreuzung",
-   "s": {
-    "titel": "Die Prüfleiter",
-    "groesse": 14,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "seitenzahl": false,
-    "klasse": "4",
-    "lin": "4"
-   },
-   "bs": [
-    {
-     "titel": "Wer darf zuerst?",
-     "text": "Prüfe immer von oben nach unten.",
-     "beispiel": "1. Zeigt die Polizei etwas?\n2. Gibt es eine Ampel?\n3. Gibt es ein Verkehrszeichen?\n4. Sonst gilt: rechts vor links.",
-     "symbol": "denken",
-     "farbe": "gelb",
-     "hoehe": "seite",
-     "typ": "merkplakat"
-    }
-   ]
-  },
-  {
-   "id": "b3",
    "name": "Exit-Ticket Vorfahrt",
    "s": {
     "titel": "Mein Ticket",
@@ -487,7 +588,7 @@
     {
      "art": "frage",
      "woerter": "",
-     "frage": "Keine Polizei, keine Ampel, kein Schild: Das Auto kommt von rechts. Wer fährt zuerst? Warum?",
+     "frage": "Keine Polizei, keine Ampel. Du hast „Vorfahrt gewähren“. Das Auto kommt von links. Wer fährt zuerst? Warum?",
      "sp": 2,
      "n": 8,
      "name": true,

@@ -162,7 +162,7 @@
       "name": "Teeschachtel, Schere, drei Filzstifte, Magnete"
      }
     ],
-    "kommentar": "Der Auftrag gibt dem Netz einen Zweck. Die Farben werden vor dem Schneiden vergeben, damit die Kinder die Paare vom Körper in die Fläche verfolgen können [[pkcwnu4 1]]."
+    "kommentar": "Der Auftrag gibt dem Netz einen Zweck. Die Farben werden vor dem Schneiden vergeben, damit die Kinder die Paare vom Körper in die Fläche verfolgen können."
    },
    {
     "phase": "Schachteln zerlegen",
@@ -216,7 +216,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Netze der Gruppen, Skizze B"
+      "name": "Netze der Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Netzskizze B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Das Gegenbeispiel zeigt, dass die richtigen sechs Flächen noch kein Netz ergeben. Die Regeln stehen als Prüfhilfe für die Werkstatt an der Tafel."
@@ -238,11 +248,21 @@
      5
     ],
     "lehrer": "Verteilt Waren, Rasterpapier und Werkstattkarten: „Jedes Paar entwirft eine eigene Schachtel für seine Ware. Die Schere kommt erst, wenn ihr im Kopf gefaltet habt.“\nFragt beim Zeichnen: „Welche Fläche wird der Deckel? Welche Kante trifft auf diese hier?“\nLässt sich vor jedem Schnitt die Farben zeigen, gibt aber keine Lösung vor.\nErinnert nach 20 Minuten an das Ausschneiden.",
-    "kinder": "Teilen ab: ein Kind zeichnet eine Fläche, das andere prüft die Maße, dann wird gewechselt.\nBasis kippt und umfährt die Ware, Erweitert misst und zeichnet nach Maßen.\nFärben die Paare und erklären dem Partnerkind: „Wenn das der Boden ist, kommt diese Fläche nach oben.“\nSchneiden den Umriss aus. Erweitert entwirft ein zweites Netz und zählt die Zuschnitte.",
+    "kinder": "Teilen ab: Ein Kind zeichnet eine Fläche, das andere prüft, dann wird gewechselt.\nFärben die Paare und erklären dem Partnerkind: „Wenn das der Boden ist, kommt diese Fläche nach oben.“\nSchneiden den Umriss aus.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Werkstattkarte Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Werkstattkarte Erweitert"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar: Ware, 1-cm-Raster auf festem Papier, Lineal, Schere, Werkstattkarte"
+      "name": "je Paar Ware, 1-cm-Raster, Lineal, Schere"
      },
      {
       "typ": "werkz",
@@ -250,7 +270,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Färben vor dem Schneiden zwingt zum Falten in Gedanken [[pkcinz 250]]. Erwartete Schwierigkeiten: Seitenflächen hängen auf derselben Seite oder liegen quer.",
+    "kommentar": "Das Färben vor dem Schneiden zwingt zum Falten in Gedanken. Erwartete Schwierigkeiten: Seitenflächen hängen auf derselben Seite oder liegen quer.",
     "auftrag": [
      "30 Minuten",
      "Entwerft ein Netz, prüft es im Kopf und schneidet es aus.",
@@ -259,6 +279,16 @@
      "Fertig, wenn das Netz gefärbt, geprüft und ausgeschnitten ist.",
      "Kein Schnitt, bevor beide die drei Paare erklärt haben.",
      "Schachtelnetz nach Maß"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gruppen 1 bis 3 kippen und umfahren die Ware mit 4 cm, 3 cm, 2 cm nach der Basiskarte. Ein Klebepunkt markiert jede umfahrene Fläche."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gruppen 4 bis 6 messen die Ware mit 5 cm, 4 cm, 2 cm, zeichnen nach Maßen, entwerfen ein zweites Netz und vergleichen den Zuschnitt."
+     }
     ]
    },
    {
@@ -282,7 +312,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Klebeband, Ersatzblätter"
+      "name": "Klebeband, 6 Ersatzblätter, Reparaturtisch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      },
      {
       "typ": "werkz",
@@ -321,15 +356,20 @@
     "kinder": "Begründen: „Die Seiten liegen quer, die Kanten sind nicht gleich lang.“\nBerichten in je einem Satz und halten ihre Schachtel hoch.\nSchreiben zum Beispiel: „Die gegenüberliegenden Flächen sind gleich groß und hängen im Netz nicht direkt aneinander.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Netzskizze C"
+     },
+     {
       "typ": "frei",
-      "name": "Skizze C, fertige Schachteln, Heft"
+      "name": "fertige Schachteln, Heft"
      }
     ],
     "kommentar": "Ein neues fehlerhaftes Netz zeigt, ob die Regeln ohne eigenes Material angewendet werden. Der Satz im Heft sichert, was über die gebaute Schachtel hinaus gilt."
    }
   ],
-  "material": "Vorführung: 1 leere Teeschachtel (Quader), Schere, 3 dicke Filzstifte (rot, blau, gelb), Magnete, 1 Schachtel als Ersatz\n6 Vierergruppen aus je 2 Paaren\nJe Gruppe: 1 leere Faltschachtel (Tee, Zahnpasta, Backpulver), 3 Buntstifte (rot, blau, gelb), 2 Waren (je Paar eine)\nWaren: Gruppen 1 bis 3 (Basis) ein Quader 4 cm lang, 3 cm breit, 2 cm hoch (je 24 Einerwürfel, mit Klebeband umwickelt); Gruppen 4 bis 6 (Erweitert) ein Quader 5 cm, 4 cm, 2 cm (je 40 Einerwürfel; zusammen für alle Waren 384 Einerwürfel)\nJe Paar: 2 Blätter festeres Papier (A4, etwa 160 g) mit kopiertem 1-cm-Raster, Lineal, Bleistift, Schere, Klebeband, 1 Werkstattkarte (Basis oder Erweitert, Text in den Notizen)\nReparaturtisch: 6 Ersatzblätter, Klebeband\nFür die Tafel: 3 Netzskizzen (in den Notizen), Timer; für jedes Kind Heft",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Quadernetz hat drei Paare gleich großer Rechtecke. Die beiden Flächen eines Paares liegen sich gegenüber und hängen im Netz nie Kante an Kante.\n– Sechs passende Rechtecke allein genügen nicht. Sie müssen auch an der richtigen Stelle und mit gleich langen Kanten aneinander hängen.\n– Die Waren haben ganze Zentimeter und keine quadratische Fläche, so sind die drei Paare gut zu unterscheiden.\nWerkstattkarte Basis (Gruppen 1 bis 3)\n– „1. Stellt die Ware aufs Raster und umfahrt sie. 2. Kippt sie über eine Kante und umfahrt sie wieder. 3. Macht weiter, bis alle sechs Flächen gezeichnet sind. 4. Gleiche Flächen bekommen die gleiche Farbe. 5. Stoßen gleiche Farben aneinander? Dann ändert das Netz.“\n– Tipp auf der Rückseite: Jede Fläche darf nur einmal unten liegen. Zum Merken ein Klebepunkt auf jede umfahrene Fläche.\nWerkstattkarte Erweitert (Gruppen 4 bis 6)\n– „1. Messt die Ware. 2. Zeichnet das Netz mit dem Lineal, ohne die Ware zu umfahren. 3. Faltet im Kopf und färbt gleiche Paare. 4. Entwerft ein zweites, anderes Netz. 5. In welches Rechteck passt jedes Netz? Zählt seine Kästchen und wählt den sparsameren Zuschnitt.“\nEin passendes Netz (Breite mal Höhe in cm)\n– Ware 4, 3, 2: ein Streifen von oben nach unten mit 4 mal 2, 4 mal 3, 4 mal 2, 4 mal 3. Links und rechts am ersten 4 mal 3 je ein Rechteck 2 mal 3. Zuschnitt 8 mal 10.\n– Ware 5, 4, 2: Streifen 5 mal 2, 5 mal 4, 5 mal 2, 5 mal 4, dazu links und rechts am ersten 5 mal 4 je 2 mal 4. Zuschnitt 9 mal 12, also 108 Kästchen.\n– Zweites Netz zu 5, 4, 2: Streifen 4 mal 2, 4 mal 5, 4 mal 2, 4 mal 5, Seiten je 2 mal 5. Zuschnitt 8 mal 14, also 112 Kästchen.\n– Alle Netze derselben Schachtel haben gleich viel Fläche (hier 76 Kästchen). Verschieden ist nur, wie viel vom Rechteck drumherum übrig bleibt.\nTafelbild\n– Überschrift: Das Quadernetz\n– „6 Rechtecke, 3 Paare. Gleiche Paare liegen sich gegenüber.“\n– „Kanten, die beim Falten zusammentreffen, sind gleich lang.“\n– Daneben die aufgeklappte Teeschachtel mit den drei Farben.\nDrei Netzskizzen für Fabrikregeln und Reflexion (Ware 4, 3, 2)\n– Skizze A: das passende Netz von oben.\n– Skizze B: wie A, aber ein Seitenteil hängt links am ersten 4 mal 3, das andere links am zweiten 4 mal 3. Fehler: links liegen zwei Flächen übereinander, rechts bleibt ein Loch.\n– Skizze C: wie A, aber beide Seitenteile sind 3 mal 2 (quer gelegt). Fehler: Die Kanten sind nicht gleich lang, die Seiten passen nicht.\nDifferenzierung\n– Basis: Netz durch Kippen und Umfahren der Ware finden.\n– Erweitert: nach Maßen konstruieren, zwei Netze vergleichen.\n– Alle färben die Paare, falten, prüfen und reparieren.\nSicherheit\n– Nur saubere Schachteln ohne Arzneimittel und ohne Lebensmittelreste mit Nüssen verwenden.\n– Scheren nur am Platz. Dicken Karton schneidet die Lehrkraft an.\n– Vorher ausprobieren: Jede Gruppenschachtel muss sich so an den Kanten aufschneiden lassen, dass die sechs Flächen zusammenhängen. Klebelaschen dürfen ab.\nWenn die Zeit knapp wird\n– Erweitert entwirft nur ein Netz und vergleicht mit dem des Nachbarpaars.\n– In der Passprobe zeigt jede Gruppe nur eine Schachtel.",
+  "material": "Vorführung: 1 Teeschachtel, 1 Ersatzschachtel, 1 viel zu große Schachtel, Schere, 3 dicke Filzstifte, Magnete\nJe Gruppe (6 zu 4 Kindern): 1 leere Faltschachtel, 3 Buntstifte, 2 Waren\nWaren: 6 Quader 4 cm × 3 cm × 2 cm (je 24 Einerwürfel), 6 Quader 5 cm × 4 cm × 2 cm (je 40), zusammen 384\nJe Paar: 2 Blätter festes Papier mit 1-cm-Raster, Lineal, Bleistift, Schere, Klebeband, Klebepunkte\nReparaturtisch: 6 Ersatzblätter, Klebeband\nJe Kind: Heft, Timer für die Klasse",
+  "notizen": "Plan B\n– Zeit knapp: Erweitert zeichnet nur ein Netz und vergleicht mit dem Nachbarpaar. In der Passprobe zeigt jede Gruppe eine Schachtel.\n– Keine passenden Faltschachteln: Papierwürfelboxen oder Kartons aus der Werkstatt, vorher probeweise aufschneiden.\nErwartete Ergebnisse\n– Immer 6 Flächen, immer 2 gleiche, die sich im Netz nicht berühren.\n– Netze sehen verschieden aus und passen trotzdem.\nOrganisation\n– Je Gruppe ein Körbchen mit Material.\n– Gruppen 1 bis 3 sind Basis, 4 bis 6 Erweitert.\nSicherheit\n– Nur saubere, leere Schachteln, keine Arzneimittelschachteln.\n– Scheren nur am Platz. Dicken Karton schneidet die Lehrkraft an.",
   "sachanalyse": "Vom Körper zur Fläche und zurück\n– Aufgaben sollen die Geometrie der Ebene mit der des Raums verbinden und in beide Richtungen übersetzen lassen [[pkcinz 250]]\n– Netze lassen sich durch Aufschneiden und Auseinanderklappen oder durch Abrollen und Umfahren finden [[pkcinz 249]]\n– Zum Abschluss einer Reihe entwerfen Gruppen Netze zu neuen Körpern wie dem Quader, möglichst ohne Material [[pkcwnu4 3]]\nGegenüberliegende Flächen und Falten im Kopf\n– Gleiche Farben für gegenüberliegende Flächen regen an, zwischen Netz und Körper in der Vorstellung zu wechseln [[pkcwnu4 1]]\n– Aufgaben sollen sichern, dass Kinder überhaupt und langfristig im Kopf falten und dazu motiviert bleiben [[pkcinz 250]]\n– Kinder entscheiden von Netz zu Netz, ob sie sich erinnern, am Material prüfen oder in der Vorstellung falten [[pkcwnu2 5]]\nZiele und Sprache\n– Kinder sollen Körpernetze beschreiben und Ausdrücke wie Netzfläche, hochklappen und drehen fachgerecht verwenden [[pkcwkn]]\n– Sie sollen selbst Netze finden und richtige von falschen unterscheiden [[pkcwkn]]\n– Mentale Vorgänge zu beschreiben fällt manchen schwer, Material und Forschermittel helfen dabei [[pkcwnu2 3]]",
   "lernvoraussetzungen": "Die Kinder kennen Würfel und Quader und die Wörter Fläche, Kante und Ecke. Sie können mit dem Lineal in ganzen Zentimetern messen und zeichnen. Ein Körpernetz haben sie schon gesehen, ein Netz nach Maß ist neu.",
   "lv": {
@@ -400,7 +440,129 @@
    "Der Schüler kann vor dem Ausschneiden in der Vorstellung die gegenüberliegenden Flächen des eigenen Netzes bestimmen.",
    "Der Schüler kann nach der Passprobe begründet einen Fehler im Netz berichtigen.",
    "Der Schüler kann im Paar verlässlich Absprachen zum Zeichnen, Prüfen und Schneiden einhalten."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Leere, saubere Faltschachteln sammeln (keine von Arzneimitteln)",
+    "tage": 10
+   },
+   {
+    "t": "Jede Gruppenschachtel probeweise an den Kanten aufschneiden: Die sechs Flächen müssen zusammenhängen",
+    "tage": 3
+   },
+   {
+    "t": "Waren aus Einerwürfeln bauen und mit Klebeband umwickeln: 6 mal 4 cm × 3 cm × 2 cm, 6 mal 5 cm × 4 cm × 2 cm",
+    "tage": 2
+   },
+   {
+    "t": "1-cm-Raster auf festes Papier kopieren, Werkstattkarten und Netzskizzen drucken",
+    "tage": 1
+   },
+   {
+    "t": "Teeschachtel für die Vorführung und drei Filzstifte bereitlegen",
+    "tage": 0
+   },
+   {
+    "t": "Netzskizzen A, B und C groß auf drei Bögen abzeichnen, die Karten dienen als Vorlage",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Werkstattkarte Basis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Stellt die Ware aufs Raster und umfahrt sie.\n2 Kippt sie über eine Kante und umfahrt wieder.\n3 Bis alle 6 Flächen gezeichnet sind. Jede liegt nur einmal unten.\n4 Gleiche Flächen, gleiche Farbe.\n5 Stoßen gleiche Farben aneinander? Dann ändert das Netz."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Werkstattkarte Erweitert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Messt die Ware.\n2 Zeichnet das Netz mit dem Lineal, ohne zu umfahren.\n3 Faltet im Kopf und färbt die Paare.\n4 Zeichnet ein zweites, anderes Netz.\n5 Um jedes Netz ein Rechteck: Welches braucht weniger Kästchen?"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Netzskizzen für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -2 120 104' width='600' height='520' fill='none' stroke='black' stroke-width='1.5'><path d='M40 0h40v20h-40z'/><path d='M40 20h40v30h-40z'/><path d='M40 50h40v20h-40z'/><path d='M40 70h40v30h-40z'/><path d='M20 20h20v30h-20z'/><path d='M80 20h20v30h-20z'/></svg>"
+     },
+     {
+      "v": "B",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -2 120 104' width='600' height='520' fill='none' stroke='black' stroke-width='1.5'><path d='M40 0h40v20h-40z'/><path d='M40 20h40v30h-40z'/><path d='M40 50h40v20h-40z'/><path d='M40 70h40v30h-40z'/><path d='M20 20h20v30h-20z'/><path d='M20 70h20v30h-20z'/></svg>"
+     },
+     {
+      "v": "C",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -2 120 104' width='600' height='520' fill='none' stroke='black' stroke-width='1.5'><path d='M40 0h40v20h-40z'/><path d='M40 20h40v30h-40z'/><path d='M40 50h40v20h-40z'/><path d='M40 70h40v30h-40z'/><path d='M10 20h30v20h-30z'/><path d='M80 20h30v20h-30z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Tafelbild: Das Quadernetz\n6 Rechtecke, 3 Paare.\nGleiche Paare liegen sich gegenüber.\nKanten, die beim Falten zusammentreffen, sind gleich lang.\n\nNetzskizzen zur Ware 4 cm, 3 cm, 2 cm\nA passt.\nB: Beide Seitenteile hängen links. Links liegen zwei Flächen übereinander, rechts bleibt ein Loch.\nC: Die Seitenteile liegen quer. Die Kanten sind nicht gleich lang.\n\nEin passendes Netz (Breite mal Höhe in cm)\nWare 4, 3, 2: Streifen von oben nach unten 4×2, 4×3, 4×2, 4×3. Links und rechts am ersten 4×3 je 2×3. Zuschnitt 8×10.\nWare 5, 4, 2: Streifen 5×2, 5×4, 5×2, 5×4, links und rechts am ersten 5×4 je 2×4. Zuschnitt 9×12 = 108 Kästchen.\nZweites Netz: Streifen 4×2, 4×5, 4×2, 4×5, Seiten je 2×5. Zuschnitt 8×14 = 112 Kästchen.\nAlle Netze der Ware 5, 4, 2 bedecken 76 Kästchen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wohin kann das Seitenteil?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt Netzskizze A: „Schneidet das linke Seitenteil in Gedanken ab. An wie vielen Stellen kann man es wieder ankleben, sodass die Schachtel noch schließt? Ihr dürft es drehen.“\nLässt am eigenen Netz mit Klebeband prüfen.",
+   "kinder": "Vermuten, versetzen das Seitenteil und falten.\nFinden vier Stellen: links an jedem der vier Streifenteile, an den schmalen Teilen quer gedreht.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Netzskizze A"
+    },
+    {
+     "typ": "frei",
+     "name": "eigene Schachtelnetze, Schere, Klebeband"
+    }
+   ],
+   "kommentar": "Die Kinder verschieben eine Fläche und halten dabei die Kantenlängen im Blick. So entstehen viele Netze aus einem, ohne neu zu zeichnen. Lohnt sich für Paare, deren Schachtel früh schließt."
+  },
+  "dida": {
+   "exemplar": "Die Schachtel nach Maß steht für die Frage, wie man aus einer ebenen Fläche einen passenden Körper herstellt. Am Quader kommt zur Anordnung die Länge der Kanten hinzu. Wer beides beachtet, kann Netze auch für andere Körper mit ebenen Flächen planen.",
+   "gegenwart": "Die Kinder halten täglich Schachteln in der Hand, vom Tee bis zur Zahnpasta. Sie wissen, dass man sie flach drücken oder auftrennen kann, achten aber selten darauf, welche Flächen gleich sind. Beim Verpacken von Geschenken stellt sich die Frage, wie viel Papier man braucht.",
+   "zukunft": "Zeichnen nach Maß bereitet auf Körpermodelle, Oberflächeninhalt und technisches Zeichnen vor. Das Vergleichen zweier Zuschnitte führt zur Frage, wie man Material sparsam nutzt. Flächeninhalt als Zahl von Kästchen wird später berechnet statt gezählt.",
+   "struktur": "Ein Quader hat drei Paare gleich großer Rechtecke, die Flächen eines Paares liegen sich gegenüber. Im Netz treffen beim Falten nur Kanten gleicher Länge aufeinander. Die Summe der sechs Flächen ist bei jedem Netz derselben Schachtel gleich, der Verschnitt nicht.",
+   "zugang": "Die viel zu große Schachtel macht deutlich, dass Maße eine Rolle spielen. Die aufgeschnittene Teeschachtel zeigt, was gesucht ist, ohne die Lösung für die eigene Ware zu liefern. Ob das eigene Netz taugt, zeigt die Ware selbst.",
+   "reduktion": "Gebaut wird mit ganzen Zentimetern und ohne Klebelaschen. Die Waren haben keine quadratische Fläche, damit die drei Paare unterscheidbar bleiben. Die Oberfläche wird nur als Kästchenzahl erwähnt, eine Formel kommt nicht vor.",
+   "methodik": "Zerlegen kommt vor Konstruieren, weil die Kinder die Paare erst an einer fertigen Schachtel sehen müssen. Das Gegenbeispiel zwischen beiden Teilen verhindert, dass sechs passende Rechtecke wahllos aneinandergesetzt werden. Geschnitten wird erst nach dem Färben, sonst entscheidet das Ausprobieren statt der Vorstellung.",
+   "diff": "Alle färben Paare, bauen ein Netz, prüfen und reparieren. Die Basis kippt und umfährt eine kleinere Ware. Die Erweiterung zeichnet nach Maßen und vergleicht zwei Zuschnitte. Beim Zerlegen der Schachtel sieht die Lehrkraft, wer die Paare sicher zuordnet, und teilt danach die Werkstattkarten zu.",
+   "schwierig": "Beide Seitenteile hängen auf derselben Seite: die Schachtel halb falten und die doppelte Fläche zeigen lassen. Ein Rechteck liegt quer: die beiden Kanten, die sich treffen sollen, mit dem Finger verfolgen und messen. Beim Umfahren rutscht die Ware: die Fläche mit dem Klebepunkt markieren und über die Zeichenkante kippen."
+  }
  },
  "blaetter": []
 }

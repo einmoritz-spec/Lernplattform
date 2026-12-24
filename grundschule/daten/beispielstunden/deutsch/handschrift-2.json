@@ -18,7 +18,7 @@
     "t": "Buchstaben und Buchstabenverbindungen im korrekten Bewegungsablauf schreiben"
    }
   },
-  "grobziel2": "Über eigene Schreibbewegungen mit anderen sprechen",
+  "grobziel2": "Sich mit eigenen Beobachtungen zur Schreibbewegung an Gesprächen beteiligen",
   "grobMeta2": {
    "th": [
     "selbst",
@@ -26,8 +26,8 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "th26-d-9",
-    "t": "ihre individuelle Handschrift und graphomotorischen Fähigkeiten reflektieren (z. B. in Schriftgesprächen)"
+    "id": "th26-d-3",
+    "t": "sich aktiv an Gesprächen beteiligen"
    }
   },
   "kinderziel": "Heute finden wir heraus, wo ein Buchstabe anfängt und welche Buchstaben zusammen eine Familie sind.",
@@ -132,11 +132,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Straßenkreide"
+      "name": "Straßenkreide, Karte o"
      },
      {
-      "typ": "frei",
-      "name": "12 Buchstabenkarten A5"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Buchstabenkarten A5"
      }
     ],
     "kommentar": "Am fertigen Buchstaben sieht man den Weg nicht. Erst das Ablaufen macht Startpunkt und Richtung sichtbar, um die es in der Stunde geht.",
@@ -157,16 +158,27 @@
      1,
      4
     ],
-    "lehrer": "Gibt jedem Paar eine Buchstabenkarte und Kreide. Weist jedem Paar ein Feld von etwa 2 mal 2 Metern zu.\nSagt: „Ein Kind malt groß, mit grünem Punkt und Pfeil. Das andere geht den Weg und sagt, was die Füße tun.“\nRuft nach 5 Minuten: „Tauschen! Jetzt geht das Malkind.“\nGeht zu jedem Paar, lässt zeigen: „Wo fängst du an? Stimmt das mit eurer Karte?“\nSchickt fertige Paare zu einem Nachbarbuchstaben.",
-    "kinder": "Malen den Buchstaben so groß wie möglich und setzen Punkt und Pfeil nach der Karte.\nGehen den Weg und sprechen mit: „runter, hoch, Bogen, runter“.\nDas zweite Kind schaut auf den Start und sagt: „Start richtig“ oder „Schau noch mal auf die Karte“.\nGehen danach den Buchstaben eines Nachbarpaars.",
+    "lehrer": "Gibt jedem Paar eine Buchstabenkarte und Kreide und zeigt die vier Auftragszeichen: malen, gehen, prüfen, tauschen.\nWeist jedem Paar ein Feld von etwa 2 mal 2 Metern zu.\nSagt: „Ein Kind malt groß, mit grünem Punkt und Pfeil. Das andere geht den Weg und sagt, was die Füße tun.“\nRuft nach 5 Minuten: „Tauschen! Jetzt malt das andere Kind denselben Buchstaben daneben.“\nGeht zu jedem Paar: „Wo fängst du an? Stimmt das mit eurer Karte?“\nSchickt fertige Paare zu einem Nachbarbuchstaben.",
+    "kinder": "Ein Kind malt den Buchstaben so groß wie möglich und setzt Punkt und Pfeil nach der Karte.\nDas andere geht den Weg und spricht mit: „runter, hoch, Bogen, runter“.\nSie tauschen: Jetzt malt das zweite Kind, das erste geht.\nBeim Gehen schaut das Malkind auf den Start und sagt: „Start richtig“ oder „Schau noch mal auf die Karte“.\nSchnelle Paare gehen den Buchstaben der Nachbarn.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Kreide"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "je Paar eine Buchstabenkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragszeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Gehspruch"
      },
      {
       "typ": "frei",
-      "name": "je Paar eine Buchstabenkarte A5"
+      "name": "Kreide"
      },
      {
       "typ": "werkz",
@@ -174,16 +186,26 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Zwölf verschiedene Buchstaben liefern den Stoff für das Sortieren. Das Mitsprechen verbindet die Bewegung mit Wörtern, die später am Platz helfen.",
+    "kommentar": "Zwölf verschiedene Buchstaben liefern den Stoff zum Sortieren. Weil jedes Kind malt und geht, erlebt es den Weg mit der Hand und mit dem ganzen Körper.",
     "kommentarAp": "Zwei feste Rollen mit Tausch halten beide Kinder in Bewegung. Wer schnell ist, besucht Nachbarn statt zu warten.",
     "auftrag": [
      "11 Minuten",
      "Malt euren Buchstaben groß und geht ihn ab.",
      "Zu zweit, dann tauschen.",
      "Buchstabenkarte mit Punkt und Pfeil",
-     "Fertig, wenn beide den Buchstaben einmal gegangen sind.",
+     "Fertig, wenn jedes Kind einmal gemalt und einmal gegangen ist.",
      "Das andere Kind prüft den Start.",
      "Buchstabe, grüner Punkt, Pfeil"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Paare mit o, a, c oder d. Die Lehrkraft malt den grünen Startpunkt schon auf den Boden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Paare mit u, n, m, h oder r setzen den Startpunkt selbst und gehen danach einen zweiten Buchstaben ohne Karte auf dem Boden."
+     }
     ]
    },
    {
@@ -202,16 +224,22 @@
      2,
      3
     ],
-    "lehrer": "Malt drei große Kreise mit je einem Zeichen: Rundbogen nach links, gerader Strich nach unten, Strich mit Bogen.\nMacht jede erste Bewegung groß vor: „In welches Haus passt euer Buchstabe? Schaut, wie er anfängt.“\nRuft die Paare nacheinander: „Geht euren Anfang vor und zieht ein.“\nFragt beim u: „Es fängt mit einem Strich an. Ist der Bogen oben wie beim n oder unten?“\nFragt an jedem Haus: „Was machen alle in diesem Haus gleich?“",
-    "kinder": "Gehen an ihrem Buchstaben noch einmal nur den Anfang.\nBringen ihre Karte ins passende Haus und zeigen die Bewegung.\nVergleichen u und n: „Beim u geht es unten herum, beim n oben herum.“\nAntworten: „Alle im Rundhaus fangen oben an und drehen nach links.“",
+    "lehrer": "Malt drei große Kreise und beschwert in jedem ein Häuserschild: Rund, Strich, Bogen.\nMacht jede erste Bewegung groß vor: „In welches Haus passt euer Buchstabe? Schaut, wie er anfängt.“\nRuft die Paare nacheinander: „Geht euren Anfang vor und zieht ein.“\nFragt beim u: „Es fängt mit einem Strich an. Ist der Bogen oben wie beim n oder unten?“\nFragt an jedem Haus: „Was machen alle in diesem Haus gleich?“\nSichert: In jedem Haus gehen alle Bewohner den Anfang gleichzeitig.",
+    "kinder": "Gehen an ihrem Buchstaben noch einmal nur den Anfang.\nBringen ihre Karte ins passende Haus und zeigen die Bewegung.\nVergleichen u und n: „Beim u geht es unten herum, beim n oben herum.“\nAntworten: „Alle im Rundhaus fangen oben an und drehen nach links.“\nGehen in jedem Haus gemeinsam den Anfang.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Kreide"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Häuserschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "die 12 Buchstabenkarten"
      },
      {
       "typ": "frei",
-      "name": "die 12 Buchstabenkarten"
+      "name": "Kreide, 3 Steine zum Beschweren"
      }
     ],
     "kommentar": "Geordnet wird nach der Bewegung am Anfang, nicht nach dem Aussehen. Wer eine Familie kann, hat für jeden neuen Buchstaben darin schon den Start.",
@@ -252,13 +280,23 @@
     "kommentar": "Die große Bewegung wird klein. Der Punkt im Heft zeigt, ob der Start mit in die kleine Schrift gewandert ist.",
     "kommentarAp": "Die Berührung auf dem Rücken ist freiwillig, wer nicht mag, schreibt auf den Handrücken oder die Tischplatte.",
     "auftrag": [
-     "7 Minuten",
+     "8 Minuten",
      "Schreibt o, l und n in die Luft, auf den Rücken und ins Heft.",
      "Zu zweit, im Heft allein.",
      "Tafel mit grünen Punkten",
      "Fertig, wenn drei Buchstaben mit Startpunkt im Heft stehen.",
      "Vergleicht euren Startpunkt mit der Tafel.",
      "drei Buchstaben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben o, l und n je zweimal ins Heft. Die Lehrkraft setzt bei Bedarf den grünen Punkt vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zusätzlich ein Rückenrätsel: Das Partnerkind nennt das Haus, ohne den Buchstaben zu sehen."
+     }
     ]
    },
    {
@@ -277,29 +315,31 @@
      2,
      3
     ],
-    "lehrer": "Legt die 12 Karten durcheinander in die Mitte und drei Reifen als Häuser daneben.\nHält eine Karte hoch: „Wo fängt er an? In welchem Haus wohnt er?“\nFragt: „Wann hilft dir die Familie beim Schreiben?“\nLässt den Daumen zeigen: „Ich weiß beim o, beim l und beim n, wo ich anfange.“ Schaut danach selbst in die Hefte.",
-    "kinder": "Legen Karten in die Reifen und zeigen die Anfangsbewegung in der Luft.\nErzählen: „Beim a fange ich wie beim o an.“\nZeigen mit dem Daumen nach oben, zur Seite oder nach unten.",
+    "lehrer": "Legt die 12 Karten durcheinander in die Mitte und drei Reifen mit den Häuserschildern daneben.\nGibt 12 Kindern je eine Karte: „Wo fängt er an? In welches Haus gehört er?“ Die anderen zeigen mit dem Daumen, ob sie einverstanden sind.\nFragt: „Wann hilft dir die Familie beim Schreiben?“\nLässt den Daumen zeigen: „Ich weiß beim o, beim l und beim n, wo ich anfange.“ Schaut nach der Stunde selbst in die Hefte.",
+    "kinder": "12 Kinder legen ihre Karte in einen Reifen und zeigen die Anfangsbewegung in der Luft. Die anderen zeigen Daumen.\nErzählen: „Beim a fange ich wie beim o an.“\nZeigen mit dem Daumen nach oben, zur Seite oder nach unten.",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "12 Buchstabenkarten"
      },
      {
-      "typ": "frei",
-      "name": "3 Reifen oder Seile"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Häuserschilder"
      },
      {
       "typ": "frei",
-      "name": "Hefte"
+      "name": "3 Reifen oder Seile, Hefte"
      }
     ],
     "kommentar": "Die Karten werden ohne den Bodenbuchstaben erneut sortiert. So zeigt sich, ob die Familie im Kopf angekommen ist.",
     "kommentarAp": "Der Kreis bringt Ruhe nach der Bewegung. Die Daumenprobe bleibt ohne Bewertung."
    }
   ],
-  "material": "Straßenkreide: je Paar 1 beliebiges und 1 grünes Stück, dazu 3 grüne Stücke für die Lehrkraft\n12 Buchstabenkarten A5 mit o, a, d, c, l, i, t, u, n, m, h, r, je mit grünem Startpunkt und Pfeilen (Ablauf in den Notizen)\n3 Reifen oder Seile als Häuser für die Reflexion\nJe Kind Heft, Bleistift und grüner Buntstift; Lappen für die Kreidehände\nErsatz bei Nässe: 24 Springseile, 12 Sandsäckchen, 12 Papppfeile, 3 Reifen (Turnhalle)\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Jeder Buchstabe hat einen günstigen Start und eine Richtung, und mehrere fangen mit derselben Bewegung an.\n– Gilt an eurer Schule ein anderer Bewegungsablauf, zählt dieser. Karten vorher danach zeichnen.\n\nBuchstabenkarten (je groß mit grünem Punkt und Pfeilen)\n– o: oben rechts beginnen, links herum bis zum Start.\n– a: oben rechts beginnen, links herum, dann gerade hoch und hinunter.\n– d: wie a beginnen, dann ganz nach oben und hinunter.\n– c: oben rechts beginnen, links herum, unten offen lassen.\n– l: oben beginnen, gerade hinunter.\n– i: gerade hinunter, dann Punkt.\n– t: gerade hinunter, dann Querstrich.\n– u: hinunter, unten rund nach rechts hoch, wieder hinunter.\n– n: hinunter, ein Stück hoch, Bogen nach rechts, hinunter.\n– m: wie n, mit zwei Bögen.\n– h: lang hinunter, ein Stück hoch, Bogen nach rechts, hinunter.\n– r: hinunter, ein Stück hoch, kurzer Bogen nach rechts.\n\nLösung Familienhäuser\n– Rundhaus (links herum): o, a, d, c\n– Strichhaus (gerade hinunter): l, i, t, u\n– Bogenhaus (hinunter, hoch, Bogen nach rechts): n, m, h, r\n\nDifferenzierung\n– Basis: Paare bekommen Karten aus dem Rundhaus; die Lehrkraft malt den grünen Startpunkt schon auf den Boden.\n– Erweitert: Paare bekommen Buchstaben aus dem Bogenhaus oder das u und erklären den Unterschied; im Rückenrätsel erraten sie Buchstaben blind und nennen das Haus.\n– Alle sortieren gemeinsam alle drei Familien.\n– Linkshändige Kinder: beim Malen neben dem Buchstaben knien, sodass die Hand nichts verwischt; im Heft Platz links und Heft nach rechts drehen.\n– Ungerade Kinderzahl: eine Dreiergruppe, das dritte Kind prüft den Start.\n\nWenn die Zeit knapp wird\n– Das Rückenschreiben weglassen, nur Luft und Heft.\n– Das Sortieren mündlich beginnen und in der Reflexion mit den Karten beenden.\n\nBei Regen oder Glätte\n– Turnhalle: Buchstaben mit Springseilen legen, Start mit einem Sandsäckchen, Richtung mit einem Papppfeil. Die Häuser sind drei Reifen.\n– Je Paar zwei Seile; i-Punkt und t-Strich als kurzes Seil.\n\nSicherheit\n– Hoffläche ohne Verkehr, ohne Eis und ohne Stolperstellen. Gehen, nicht rennen.\n– Warm anziehen, Kreidehände vor dem Heft waschen oder abwischen.\n\nText für die Kinder beim Gehen\n– „Punkt ist Start. Pfeil ist Weg. Sag, was deine Füße tun.“",
-  "sachanalyse": "Bewegungsfamilien\n– Buchstaben lassen sich nach ihrer Bewegung ordnen und zusammen üben [[bartn16 32–33]]\n– Zum Linksoval gegen den Uhrzeigersinn zählen unter anderem o, a, d und c [[bartn16 32–33]]\n– Mit einem Abstrich gehören l, i, u zusammen, auch t mit Querstrich [[bartn16 32–33]]\n– Abstrich mit Bogen im Uhrzeigersinn haben h, m, n und r [[bartn16 32–33]]\nRichtung beim Schreiben\n– Günstig ist eine Bewegung von links nach rechts und von oben nach unten [[bartn16 29]]\n– Bleibt ein Kind nach dem Ausprobieren bei seinem Weg und sind die Buchstaben klar erkennbar, kann das so bleiben [[bartn16 29]]\n– Ohne feste Bewegungsrichtung abgemalte Druckbuchstaben geraten in Form, Größe und Abstand ungleich [[siegen19 2–3]]\nEin Anfang, kein Endpunkt\n– Die Schrift verändert sich von den ersten Großbuchstaben über Druckschrift und verbundene Schrift bis zur eigenen Handschrift [[topsch05 114–115]]\n– Schwierigkeiten im Ablauf sollte man früh bemerken, weil sich Bewegungen schnell verfestigen [[ossner15 17]]",
+  "material": "Straßenkreide: je Paar 1 grünes und 1 andersfarbiges Stück, für die Lehrkraft 3 Stücke\n3 Reifen oder Seile, 3 Steine\nJe Kind Heft, Bleistift, grüner Buntstift\nBei Nässe: 24 Springseile, 12 Sandsäckchen, 12 Papppfeile, 3 Reifen (Turnhalle)\nLappen für die Kreidehände",
+  "notizen": "Plan B\n– Regen oder Glätte: In der Turnhalle Buchstaben mit zwei Seilen legen, Start mit Sandsäckchen, Richtung mit Papppfeil. Die Häuser sind Reifen.\n– Zeit knapp: Rückenschreiben weglassen, nur Luft und Heft.\nErwartete Ergebnisse\n– Jeder Buchstabe hat grünen Punkt und Pfeil. Beim u gibt es oft Streit zwischen Strichhaus und Bogenhaus: Es wohnt im Strichhaus, weil es mit dem Strich beginnt und der Bogen unten liegt.\nOrganisation\n– Linkshändige Kinder knien beim Malen so, dass die Hand nichts verwischt. Im Heft Platz links, Heft nach rechts gedreht.\n– Ungerade Zahl: eine Dreiergruppe, das dritte Kind prüft den Start.\nSicherheit\n– Hof ohne Verkehr, Eis und Stolperstellen. Gehen, nicht rennen.\n– Warm anziehen, Kreidehände vor dem Heft säubern.",
+  "sachanalyse": "Bewegungsfamilien\n– Buchstaben lassen sich nach ihrer Bewegung ordnen und zusammen üben [[bartn16 32–33]]\n– Zum Linksoval gegen den Uhrzeigersinn zählen unter anderem o, a, d und c [[bartn16 32–33]]\n– Mit einem Abstrich gehören l, i, u zusammen, auch t mit Querstrich [[bartn16 32–33]]\n– Abstrich mit Bogen im Uhrzeigersinn haben h, m, n, r, b und p [[bartn16 32–33]]\nRichtung beim Schreiben\n– Günstig ist eine Bewegung von links nach rechts und von oben nach unten [[bartn16 29]]\n– Bleibt ein Kind nach dem Ausprobieren bei seinem Weg und sind die Buchstaben klar erkennbar, kann das so bleiben [[bartn16 29]]\n– Ohne feste Bewegungsrichtung abgemalte Druckbuchstaben geraten in Form, Größe und Abstand ungleich [[siegen19 2–3]]\nEin Anfang, kein Endpunkt\n– Die Schrift verändert sich von den ersten Großbuchstaben über Druckschrift und verbundene Schrift bis zur eigenen Handschrift [[topsch05 114–115]]\n– Schwierigkeiten im Ablauf sollte man früh bemerken, weil sich Bewegungen schnell verfestigen [[ossner15 17]]",
   "lernvoraussetzungen": "Die Kinder halten Stift und Kreide sicher genug für große Formen. Die verwendeten Buchstaben sind ihnen schon begegnet. Sie können zu zweit arbeiten und sich abwechseln.",
   "lv": {
    "vw": [
@@ -361,7 +401,216 @@
    "Die Schülerinnen und Schüler können an den Riesenbuchstaben nach der ersten Bewegung Buchstaben drei Familien zuordnen.",
    "Die Schülerinnen und Schüler können im Gespräch an den Familienhäusern mit eigenen Worten beschreiben, welche Bewegung die Buchstaben einer Familie gemeinsam haben.",
    "Die Schülerinnen und Schüler können bei der Partnerarbeit freundlich und genau dem Partnerkind eine Rückmeldung zum Startpunkt geben."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Buchstabenkarten A5",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M70 72 A28 28 0 1 0 71 73' stroke-width='7'/><polyline points='56,57 46,64 56,71' stroke='green' stroke-width='5'/><circle cx='70' cy='72' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M65 72 A28 28 0 1 0 66 73 M73 64 V120' stroke-width='7'/><polyline points='56,57 46,64 56,71' stroke='green' stroke-width='5'/><circle cx='65' cy='72' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M65 72 A28 28 0 1 0 66 73 M73 15 V120' stroke-width='7'/><polyline points='56,57 46,64 56,71' stroke='green' stroke-width='5'/><circle cx='65' cy='72' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M70 72 A28 28 0 1 0 70 112' stroke-width='7'/><polyline points='56,57 46,64 56,71' stroke='green' stroke-width='5'/><circle cx='70' cy='72' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M50 15 V120' stroke-width='7'/><polyline points='42,69 50,81 58,69' stroke='green' stroke-width='5'/><circle cx='50' cy='15' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M50 65 V120' stroke-width='7'/><circle cx='50' cy='40' r='5' fill='black'/><polyline points='42,92 50,104 58,92' stroke='green' stroke-width='5'/><circle cx='50' cy='65' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M50 30 V120 M30 65 H72' stroke-width='7'/><polyline points='42,94 50,106 58,94' stroke='green' stroke-width='5'/><circle cx='50' cy='30' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M28 65 V98 A22 22 0 0 0 72 98 V65 V120' stroke-width='7'/><polyline points='20,82 28,94 36,82' stroke='green' stroke-width='5'/><circle cx='28' cy='65' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M28 65 V120 V90 C28 56 72 56 72 90 V120' stroke-width='7'/><polyline points='48,56 58,65 46,71' stroke='green' stroke-width='4'/><polyline points='20,99 28,111 36,99' stroke='green' stroke-width='5'/><circle cx='28' cy='65' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M16 65 V120 V90 C16 58 50 58 50 90 V120 V90 C50 58 84 58 84 90 V120' stroke-width='7'/><polyline points='8,99 16,111 24,99' stroke='green' stroke-width='5'/><circle cx='16' cy='65' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M28 15 V120 V90 C28 56 72 56 72 90 V120' stroke-width='7'/><polyline points='48,56 58,65 46,71' stroke='green' stroke-width='4'/><polyline points='20,39 28,51 36,39' stroke='green' stroke-width='5'/><circle cx='28' cy='15' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M35 65 V120 V90 C38 68 56 60 74 70' stroke-width='7'/><polyline points='27,99 35,111 43,99' stroke='green' stroke-width='5'/><circle cx='35' cy='65' r='9' fill='green' stroke='green'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Häuserschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44 L50 8 L94 44 V132 H6 Z' stroke-width='3'/><path d='M68 70 A26 26 0 1 0 69 71'/><polyline points='56,58 47,63 56,70' stroke='green' stroke-width='4'/><circle cx='68' cy='70' r='7' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44 L50 8 L94 44 V132 H6 Z' stroke-width='3'/><path d='M50 55 V118'/><polyline points='42,95 50,106 58,95' stroke='green' stroke-width='4'/><circle cx='50' cy='55' r='7' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44 L50 8 L94 44 V132 H6 Z' stroke-width='3'/><path d='M32 55 V118 V82 C32 52 70 52 70 82 V118'/><polyline points='50,52 59,60 48,66' stroke='green' stroke-width='4'/><circle cx='32' cy='55' r='7' fill='green' stroke='green'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragszeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "gehen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "prüfen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Reserve: neue Buchstaben",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M32 15 V120 V92 C34 56 78 60 78 92 C78 122 48 126 32 112' stroke-width='7'/><polyline points='24,39 32,51 40,39' stroke='green' stroke-width='5'/><circle cx='32' cy='15' r='9' fill='green' stroke='green'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 148' width='500' height='740' fill='none' stroke='black' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M32 65 V136 V92 C34 56 78 60 78 92 C78 122 48 126 32 112' stroke-width='7'/><polyline points='24,79 32,91 40,79' stroke='green' stroke-width='5'/><circle cx='32' cy='65' r='9' fill='green' stroke='green'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Gehspruch und Lösung",
+    "art": "text",
+    "text": "Gehspruch für alle:\n„Punkt ist Start. Pfeil ist Weg. Sag, was deine Füße tun.“\n\nStart und Weg\no: oben rechts beginnen, links herum bis zum Start\na: wie o, dann gerade hoch und hinunter\nd: wie o, dann ganz hoch und hinunter\nc: oben rechts beginnen, links herum, offen lassen\nl: oben beginnen, gerade hinunter\ni: gerade hinunter, dann der Punkt\nt: gerade hinunter, dann der Querstrich\nu: hinunter, unten rund nach rechts hoch, wieder hinunter\nn: hinunter, ein Stück hoch, Bogen nach rechts, hinunter\nm: wie n, mit zwei Bögen\nh: lang hinunter, ein Stück hoch, Bogen, hinunter\nr: hinunter, ein Stück hoch, kurzer Bogen\n\nHäuser\nRund: o, a, d, c\nStrich: l, i, t, u\nBogen: n, m, h, r\nReserve b und p: Bogen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei neue Buchstaben suchen ihr Haus",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Zeigt die Karten b und p: „Diese zwei waren noch nicht da. Malt sie mit dem Finger in die Luft. In welches Haus gehören sie? Zeigt euch gegenseitig den Anfang.“\nLegt nach den Antworten beide Karten ins Bogenhaus und fragt: „Woran habt ihr das gemerkt?“",
+   "kinder": "Schreiben b und p in die Luft, besprechen sich zu zweit und zeigen auf ein Haus.\nSagen zum Beispiel: „Er geht erst runter, dann hoch und macht einen Bogen. Wie beim n.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Karten b und p"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Familien schnell sitzen. Die Kinder ordnen Buchstaben ein, die sie nicht gemalt haben, und übertragen damit das Merkmal.",
+   "kommentarAp": "Raten ist erlaubt, die Karte zeigt am Ende den Weg."
+  },
+  "vorher": [
+   {
+    "t": "Abklären, welche Bewegungsabläufe an der Schule gelten, und Karten sonst passend nachzeichnen",
+    "tage": 7
+   },
+   {
+    "t": "Karten farbig drucken (Startpunkt muss grün sein)",
+    "tage": 2
+   },
+   {
+    "t": "Hof ansehen und 12 Felder einplanen, Turnhalle für Regen oder Glätte klären",
+    "tage": 1
+   },
+   {
+    "t": "Grüne und andersfarbige Kreide abzählen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Zwölf Buchstaben und drei erste Bewegungen stehen für den ganzen Bestand an Buchstaben. Wer beim o erfahren hat, dass Start und Richtung zum Buchstaben gehören, kann bei jedem neuen Zeichen dieselbe Frage stellen.",
+   "gegenwart": "Die Kinder malen derzeit Buchstaben, die sie irgendwo gesehen haben, oft von unten nach oben. Auf dem Hof dürfen sie das Gewohnte mit dem ganzen Körper ausprobieren, ohne dass eine Heftseite zählt.",
+   "zukunft": "Vertraute Bewegungen sind die Grundlage für flüssiges Schreiben und später für Verbindungen zwischen Buchstaben. Ein ungünstiger Ablauf festigt sich schnell, darum lohnt die Klärung am Anfang.",
+   "struktur": "Ein Buchstabe besteht aus Form, Startpunkt und Richtung. Mehrere Buchstaben teilen dieselbe erste Bewegung. Die Familie ordnet also nach dem Weg der Hand und nicht danach, wie ähnlich zwei Zeichen am Ende aussehen.",
+   "zugang": "Ein Kind läuft ein o, die Lehrkraft läuft es danach andersherum. Beide Male liegt am Ende derselbe Buchstabe da. Diese Irritation macht fraglich, was Kinder für selbstverständlich halten, und braucht kein Lesen.",
+   "reduktion": "Gezeigt werden zwölf Kleinbuchstaben in drei Gruppen. Buchstaben mit schwierigen oder wechselnden Drehungen wie s, e oder g bleiben weg. Die Häuser ordnen nur nach dem Anfang. Das ist eine Vereinfachung, doch für den Start beim Schreiben stimmt sie.",
+   "methodik": "Groß vor klein: erst laufen, dann malen, dann Luft, Rücken und Heft. Ein Arbeitsblatt zum Nachspuren würde den Start nicht sichtbar machen, weil das fertige Zeichen ihn verschweigt. Sortiert wird zuerst am Boden mit dem eigenen Buchstaben, am Ende mit Karten ohne Vorlage.",
+   "diff": "Alle malen, gehen, ziehen in ein Haus ein und schreiben ins Heft. Basis: runde Buchstaben mit vorgemaltem Startpunkt. Erweitert: Bogenbuchstaben oder u, ein zweiter Buchstabe ohne Karte und das Rückenrätsel. Die Lehrkraft gibt die runden Karten den Kindern, die beim Einstieg den Start nicht zeigen konnten.",
+   "schwierig": "Kinder beginnen unten, weil sie dort gewohnt anfangen: mit dem Finger auf den grünen Punkt tippen und erneut gehen lassen. Das u wird ins Bogenhaus gestellt: den Weg neben dem n laufen und oben und unten vergleichen lassen. Kinder rennen über die Felder: Spruch anhalten und nur gehen, solange gesprochen wird."
+  }
  },
  "blaetter": []
 }

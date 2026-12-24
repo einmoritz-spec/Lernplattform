@@ -6,15 +6,15 @@
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "ausgewählte Eigenschaften von Stoffen untersuchen und Materialien benennen",
+  "grobziel": "Unter Anleitung Dinge durch Fühlen und Klopfen beobachten und ihr Material benennen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-12",
-    "t": "ausgewählte Eigenschaften von Stoffen mit Hilfe von Experimenten untersuchen und nennen in Bezug auf"
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
    }
   },
   "kinderziel": "Heute finden wir heraus, woraus unsere Dinge sind.",
@@ -100,6 +100,7 @@
     "phase": "Einstieg: Fühlsack",
     "min": 9,
     "soz": [
+     "ga",
      "kl"
     ],
     "ort": "Sitzkreis",
@@ -110,19 +111,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Lässt ein Kind in einen Sack greifen, in dem ein Löffel liegt: „Sag, was du fühlst, aber nicht, wie das Ding heißt.“\nSammelt die Wörter hart, weich, glatt, rau, kalt und warm mit Bild an der Tafel.\nLässt zwei weitere Kinder greifen und fragt dann: „Woraus ist das Ding?“",
-    "kinder": "Greifen in den Sack und sagen, was sie fühlen, zum Beispiel „hart, glatt und kalt“.\nRaten das Ding und nennen das Material, zum Beispiel „aus Metall“.",
+    "lehrer": "Gibt jeder Gruppe im Kreis ein Fühlsäckchen.\nMacht vor: Hineingreifen, nicht hineinschauen, ein Wort sagen: „Mein Ding ist glatt.“\nLässt das Säckchen reihum gehen und hängt danach die gehörten Wörter mit Bildzeichen an die Tafel.\nFragt: „Wer hat etwas Kaltes gefühlt? Woraus könnte es sein?“",
+    "kinder": "Greifen reihum in ihr Säckchen und sagen, was sie fühlen, zum Beispiel „hart, glatt und kalt“.\nZeigen auf das passende Wortbild.\nVermuten das Material: „Aus Metall.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Fühlsack mit Löffel, Holzklotz und Wollschal"
+      "name": "je Gruppe 1 Fühlsäckchen mit 4 Dingen (Löffel, Holzklotz, Wollrest, Plastikdeckel)"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten mit Bild: hart, weich, glatt, rau, kalt, warm"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fühlwörter"
      }
     ],
-    "kommentar": "Die Kinder achten beim Fühlen auf das Material statt auf den Namen. Die Wortkarten geben die Sprache für die nächsten Phasen."
+    "kommentar": "Jedes Kind greift selbst und muss das Gefühlte sagen, ohne den Namen des Dings zu nennen. So rückt das Material in den Blick, und die Wortbilder geben die Sprache für das Sortieren."
    },
    {
     "phase": "Erarbeitung: Materialwürfel",
@@ -140,12 +142,17 @@
      2,
      3
     ],
-    "lehrer": "Stellt in die Mitte jeder Gruppe Würfel aus Holz, Metall, Glas, Papier, Kunststoff und ein Wollknäuel und legt viele Dinge dazu.\nSagt: „Legt jedes Ding zu dem Würfel, aus dem es ist. Es zählt das Material, nicht, was es kann.“\nFragt: „Der Löffel ist zum Essen und der Schlüssel zum Aufschließen. Warum liegen sie zusammen?“",
-    "kinder": "Befühlen und klopfen an Würfel und Dinge und legen die Dinge dazu.\nBegründen: „Das ist auch aus Metall.“\nProbieren bei Dingen aus zwei Materialien aus, wo sie hingehören.",
+    "lehrer": "Stellt in die Mitte jeder Gruppe die sechs Materialproben mit ihren Schildern und legt die Dinge dazu.\nSagt: „Legt jedes Ding zu der Probe, aus der es ist. Es zählt das Material, nicht, was es kann.“\nMacht vor: „Klopfe an Ding und Probe. Drücke. Klingt und fühlt es sich gleich an?“\nFragt: „Der Löffel ist zum Essen und der Schlüssel zum Aufschließen. Warum liegen sie zusammen?“",
+    "kinder": "Befühlen, klopfen und drücken an Probe und Ding und legen die Dinge dazu.\nBegründen: „Das ist auch aus Metall. Es ist kalt und klingt.“\nBesprechen Dinge aus zwei Materialien.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe: Materialwürfel oder Materialproben (Holz, Metall, Glas, Papier, Kunststoff, Wolle) und Dinge dazu, zum Beispiel Löffel, Schlüssel, Dose, Schal, Buch, Holzklotz, Plastikbecher"
+      "name": "je Gruppe: Materialproben (Holz, Metall, Glas, Papier, Plastik, Wolle) und 8 Dinge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Materialschilder"
      },
      {
       "typ": "werkz",
@@ -153,7 +160,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Materialproben trennen das Material vom Gegenstand. Jüngere Kinder sortieren sonst leicht nach Form oder Zweck [[hadenfeldt18 106]].",
+    "kommentar": "Die Probe ist ein Ding ohne Zweck. An ihr kann das Kind vergleichen, ohne nach Form oder Gebrauch zu sortieren, was in diesem Alter naheliegt.",
     "auftrag": [
      "12 Minuten",
      "Legt jedes Ding zum Würfel aus demselben Material.",
@@ -162,6 +169,16 @@
      "Fertig, wenn jedes Ding bei einem Würfel liegt.",
      "Prüft gemeinsam: Ist jedes Ding aus demselben Material wie der Würfel?",
      "Sortierspiel mit Materialproben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert die Dinge aus Holz, Metall und Wolle und vergleicht jedes mit der Probe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert auch Plastik, Glas und Papier und sagt bei der Schere, dass sie aus zwei Materialien ist."
+     }
     ]
    },
    {
@@ -179,7 +196,7 @@
      2,
      3
     ],
-    "lehrer": "Liest die Farben vor und hängt sie mit Materialproben an die Tafel: Holz braun, Metall grau, Glas blau, Papier gelb, Wolle rot.\nZeigt ein Beispiel am Schlüssel.\nFragt danach: „Welche Dinge haben die gleiche Farbe?“",
+    "lehrer": "Zeigt auf die Materialschilder an der Tafel und liest sie vor: Holz braun, Metall grau, Glas blau, Papier gelb, Wolle rot.\nMacht am Schlüssel ein Beispiel.\nFragt danach: „Zeig deinem Nachbarkind: Welche Dinge haben die gleiche Farbe?“",
     "kinder": "Kreisen jedes Ding in der Farbe seines Materials ein.\nVergleichen mit den Materialproben an der Tafel und nennen Dinge mit gleicher Farbe.",
     "medien": [
      {
@@ -187,8 +204,13 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Materialschilder"
+     },
+     {
       "typ": "frei",
-      "name": "Farbstifte braun, grau, blau, gelb und rot, Materialproben an der Tafel"
+      "name": "Farbstifte braun, grau, blau, gelb, rot"
      }
     ],
     "kommentar": "Die Bilder halten das Sortieren fest, ohne dass die Kinder viel lesen müssen. Gleiche Farbe zeigt: Verschiedene Dinge, ein Material.",
@@ -196,9 +218,9 @@
      "6 Minuten",
      "Kreise jedes Ding in der Farbe seines Materials ein.",
      "Allein, Fragen an das Nachbarkind",
-     "Farbtafel mit Materialproben",
+     "Materialschilder an der Tafel",
      "Fertig, wenn jedes Bild einen Kreis hat.",
-     "Vergleiche mit der Farbtafel.",
+     "Vergleiche mit den Schildern und Proben.",
      "Blatt „Woraus ist das?“"
     ]
    },
@@ -217,12 +239,17 @@
      2,
      4
     ],
-    "lehrer": "Schickt die Paare mit dem Suchblatt durch den Raum: „Findet zu jedem Material ein Ding und malt es.“\nBietet den starken Paaren die zweite Spalte und die Frage zum Fenster an.\nErinnert: Nichts aus Schränken holen, nur ansehen und anfassen.",
-    "kinder": "Suchen im Klassenzimmer, befühlen und malen je ein Ding in die Tabelle.\nDie starken Paare malen ein zweites Ding und beantworten die Frage zum Fenster.",
+    "lehrer": "Liest die Wörter in der Tabelle vor und zeigt dabei auf die Schilder.\nSchickt die Paare durch den Raum: „Findet zu jedem Material ein Ding und malt es.“\nErinnert: „Nichts aus Schränken holen, Fenster und Glas nur ansehen.“\nFragt starke Paare: „Warum ist ein Fenster aus Glas?“",
+    "kinder": "Suchen im Klassenzimmer, befühlen und malen je ein Ding in die Tabelle.\nStarke Paare malen ein zweites Ding und erklären mündlich das Fenster.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Materialschilder"
      }
     ],
     "kommentar": "Das Suchen überträgt das Sortieren auf die eigene Umgebung. Die Frage zum Fenster verbindet Material und Zweck [[lpslsa26 18]].",
@@ -230,7 +257,7 @@
      "9 Minuten",
      "Sucht und malt zu jedem Material ein Ding.",
      "Zu zweit, abwechselnd suchen und malen",
-     "Materialproben an der Tafel",
+     "Materialschilder an der Tafel",
      "Fertig, wenn in jeder Zeile ein Bild ist.",
      "Zeigt einem anderen Paar eure Dinge.",
      "Suchblatt „Material-Detektive“"
@@ -255,14 +282,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Löffel, Schlüssel, Dose, Glasbecher, Kunststoffbecher"
+      "name": "Löffel, Schlüssel, Dose, Glasbecher, Plastikbecher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen und Tafelbild"
      }
     ],
-    "kommentar": "Die beiden Becher zeigen die Gegenrichtung: gleicher Name, verschiedenes Material. So wird die Trennung von Ding und Material gefestigt [[hadenfeldt18 106]]."
+    "kommentar": "Die beiden Becher zeigen die Gegenrichtung: gleicher Name, verschiedenes Material. Erst damit wird sichtbar, dass Ding und Material zwei Fragen sind."
    }
   ],
-  "material": "Für den Sitzkreis: Fühlsack, Löffel, Holzklotz, Wollschal, Wortkarten mit Bild (hart, weich, glatt, rau, kalt, warm)\nFür jede Tischgruppe: Materialwürfel oder Materialproben (Holz, Metall, Glas, Papier, Kunststoff, Wolle) und Dinge dazu (Löffel, Schlüssel, Dose, Schal, Buch, Holzklotz, Plastikbecher)\nFür die Reflexion: Löffel, Schlüssel, Dose, Glasbecher, Kunststoffbecher\nFarbstifte, Materialproben für die Tafel\nBlätter: „Woraus ist das?“ und „Material-Detektive“ je Kind",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Unterscheidung: das Ding und das Material, aus dem es ist. Eigenschaftstests wie Löslichkeit und das Trennen von Gemischen folgen später.\n– Die Materialproben bleiben die ganze Stunde sichtbar und dienen als Vergleich.\n– Die Kinder lesen nur einzelne Wörter; Aufträge werden vorgelesen und an der Tafel gezeigt.\n\nDifferenzierung\n– Basis: drei Materialien (Holz, Metall, Wolle), Wortkarten mit Bild, ein Ding je Material.\n– Erweitert: Kunststoff, Dinge aus zwei Materialien, zweite Spalte und Frage zum Fenster.\n– Sprache: Die Materialwörter hängen mit Probe an der Tafel.\n\nSicherheit\n– Keine scharfen Kanten; Glas nur dickwandig und nur in Aufsicht.\n– Keine Dinge in den Mund.\n\nWenn die Zeit knapp wird\n– Das Suchblatt wird zur Hausaufgabe, die Reflexion bleibt.",
+  "material": "6 Fühlsäckchen mit je Löffel, Holzklotz, Wollrest, Plastikdeckel\nJe Gruppe (6): je 1 Probe aus Holz, Metall, Glas, Papier, Plastik, Wolle und 8 Dinge (Löffel, Schlüssel, Keksdose, Wollschal, Heft, Holzklotz, Plastikbecher, Kinderschere)\nReflexion: 1 Glasbecher, 1 Plastikbecher\nJe Kind: Farbstifte in 5 Farben",
+  "notizen": "Plan B\n– Zeit knapp: Das Suchblatt wird Hausaufgabe, die Reflexion bleibt.\n– Ein Material fehlt: Gruppe mit fünf Proben sortieren lassen.\nErwartete Ergebnisse\n– Die Zuordnung steht auf der Lösungskarte. Schere, Heft mit Klammern und Kiste mit Nägeln bestehen aus mehr als einem Material, das ist eine gute Entdeckung.\nSicherheit\n– Glas nur dickwandig und unter Aufsicht, zerbrochenes Glas sammelt nur die Lehrkraft ein.\n– Keine scharfen Kanten, nichts in den Mund. Latex- oder Wollallergien vorher erfragen.\nOrganisation\n– Die Materialschilder hängen die ganze Stunde sichtbar. Aufträge werden vorgelesen.",
   "sachanalyse": "Material und Eigenschaft\n– Gegenstände bestehen aus Materialien wie Holz, Metall, Glas, Kunststoff, Wolle oder Papier [[lpslsa26 18]]\n– Materialien unterscheidet man nach Eigenschaften wie Formbarkeit, Festigkeit, Elastizität, Löslichkeit und Abbaubarkeit [[lpslsa26 18]]\n– Die Eigenschaften machen ein Material für einen Zweck geeignet [[lpslsa26 18]]\n– Wolle wärmt und ist elastisch [[woolm]]\n– Elastisch heißt: Ein Stoff nimmt nach dem Verformen wieder seine alte Form an; plastisch bleibt er in der neuen Form [[dmwerk]]\nKunststoffe\n– Kunststoffe gibt es in der Natur nicht, heute werden fast alle aus Erdöl hergestellt [[klxkunst]]\n– In der Natur zersetzen sich Kunststoffe kaum [[klxkunst]]\nWas Kinder mitbringen\n– Jüngere Kinder ordnen Gegenstände eher nach Form oder Funktion als nach dem Material [[hadenfeldt18 106]]\n– Den Gegenstand vom Material zu trennen, gelingt auch in der Grundschule noch nicht allen [[hadenfeldt18 106]]\n– Kunststoffe sind schwerer zu erkennen als Holz oder Metall, weil sie in Farbe und Härte stark verschieden sind [[hadenfeldt18 106]]\n– Bei den Metallen fällt Aluminium aus der Reihe, weil es nicht besonders hart ist [[hadenfeldt18 106]]",
   "lernvoraussetzungen": "Die Kinder kennen viele Dinge aus dem Alltag beim Namen. Wörter wie Holz oder Metall sind manchen geläufig, das Material vom Ding zu unterscheiden, ist meist neu. Sortieren in Gruppen haben sie geübt. Lesen ist zum Teil erst im Aufbau.",
   "lv": {
@@ -336,7 +368,155 @@
    "Der Schüler kann an den Materialwürfeln richtig Gegenstände nach ihrem Material sortieren.",
    "Der Schüler kann am Beispiel von Löffel, Schlüssel und Dose mit einem eigenen Satz erklären, dass verschiedene Dinge aus demselben Material sein können.",
    "Der Schüler kann im Klassenzimmer mit einem Partner selbstständig zu jedem Material ein passendes Ding finden."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fühlwörter mit Bildzeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hart",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M15 70 28 35 55 22 85 45 80 75Z' fill='%23999999'/></svg>"
+     },
+     {
+      "v": "weich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M18 30q32 14 64 0q-12 22 0 44q-32-14-64 0q12-22 0-44Z'/></svg>"
+     },
+     {
+      "v": "glatt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 55H90'/></svg>"
+     },
+     {
+      "v": "rau",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 62 20 40 32 62 44 40 56 62 68 40 80 62 92 40'/></svg>"
+     },
+     {
+      "v": "kalt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M50 10v80M15 30l70 40M15 70l70-40M40 16l10 9 10-9M40 84l10-9 10 9'/></svg>"
+     },
+     {
+      "v": "warm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='18' fill='%23f2c230'/><path d='M50 8v14M50 78v14M8 50h14M78 50h14M20 20l10 10M70 70l10 10M20 80l10-10M70 30l10-10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Materialschilder mit Farbe",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Holz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40' fill='%23885522'/></svg>"
+     },
+     {
+      "v": "Metall",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40' fill='%23999999'/></svg>"
+     },
+     {
+      "v": "Glas",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40' fill='%233377dd'/></svg>"
+     },
+     {
+      "v": "Papier",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40' fill='%23f2d230'/></svg>"
+     },
+     {
+      "v": "Wolle",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40' fill='%23dd3333'/></svg>"
+     },
+     {
+      "v": "Plastik",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40' fill='white'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Quatsch-Dinge für die Reserve",
+    "art": "text",
+    "text": "Lies jedes Ding vor. Die Paare zeigen ja oder nein und sagen leise, warum.\n1. Ein Fenster aus Holz\n2. Ein Löffel aus Wolle\n3. Ein Schal aus Glas\n4. Ein Buch mit Seiten aus Metall\n5. Ein Becher aus Papier\n\nMögliche Gründe: Durch Holz kann man nicht sehen. Wolle bleibt nicht steif. Glas lässt sich nicht um den Hals wickeln und zerbricht. Metallseiten wären schwer und hart. Den Papierbecher gibt es, er wird aber bald weich."
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen und Tafelbild",
+    "art": "text",
+    "text": "Ein Ding und das, woraus es ist\nLöffel, Schlüssel, Dose: Metall (grau)\nKiste, Holzklotz: Holz (braun)\nGlas: Glas (blau)\nBuch, Papier: Papier (gelb)\nSchal, Wollknäuel: Wolle (rot)\nPlastikbecher: Plastik (weiß)\nGleiches Material, verschiedene Dinge. Gleiches Ding, verschiedenes Material."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Quatsch-Dinge",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Daumenprobe"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Liest Quatsch-Dinge vor: „Ein Fenster aus Holz. Geht das?“\nLässt die Paare kurz flüstern und dann mit dem Daumen zeigen.\nFragt nach: „Warum nicht? Aus welchem Material wäre es besser?“",
+   "kinder": "Flüstern zu zweit und zeigen Daumen hoch oder runter.\nBegründen: „Durch Holz kann man nicht rausschauen. Glas ist besser.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Quatsch-Dinge"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Suchblätter früh fertig sind. Die Kinder verbinden zum ersten Mal Material und Zweck, ohne neues Material zu brauchen."
+  },
+  "vorher": [
+   {
+    "t": "Materialproben und Dinge für 6 Gruppen sammeln, Glas nur dickwandig, Dose ohne scharfen Rand",
+    "tage": 7
+   },
+   {
+    "t": "6 Fühlsäckchen füllen, Proben und Dinge in 6 Kisten packen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren",
+    "tage": 2
+   }
+  ],
+  "dida": {
+   "exemplar": "Löffel, Schlüssel und Dose stehen dafür, dass hinter sehr verschiedenen Dingen dasselbe Material stecken kann, die beiden Becher für das Umgekehrte. Wer diese zwei Fälle verstanden hat, kann jedes neue Ding im Haus nach seinem Material befragen.",
+   "gegenwart": "Schulanfänger sagen Tasse, Schal und Schlüssel, selten Porzellan, Wolle oder Metall. Sie begegnen dem Material aber ständig, beim Mülltrennen, beim Anziehen und an der kalten Heizung. Die Stunde gibt diesen Erfahrungen Wörter.",
+   "zukunft": "Die Trennung von Ding und Material ist die Voraussetzung, um später Eigenschaften zu prüfen, Materialien für einen Zweck zu wählen und Abfall zu sortieren. Ohne sie bliebe ein Test immer ein Test des Gegenstands.",
+   "struktur": "Ein Ding hat einen Namen und einen Zweck, sein Material hat Eigenschaften. Die Eigenschaften lassen sich an verschiedenen Dingen wiederfinden. Ein Material kann viele Dinge ergeben, und eine Art von Ding kann aus verschiedenen Materialien sein.",
+   "zugang": "Im Säckchen ist der Name des Dings verborgen, übrig bleibt, was die Hand spürt. Die Proben ohne Form und Zweck machen das Material selbst anschaulich. Fragwürdig wird die gewohnte Ordnung, wenn Löffel und Schlüssel plötzlich zusammenliegen.",
+   "bildung": "Die Kinder erfahren, dass die Dinge um sie herum gemacht sind und dass man ihnen mit Hand, Ohr und Auge ansehen kann, woraus. Sie erleben, dass genaues Hinfühlen zu einem Urteil führt, das andere nachprüfen können.",
+   "reduktion": "Ausgewählt sind sechs gut unterscheidbare Materialien. Stoffnamen wie Stahl oder Polyethylen, Gemische und das Trennen bleiben weg. „Metall“ und „Plastik“ fassen viele Stoffe zusammen, was richtig bleibt, weil es um die Gruppe geht und nicht um die Sorte.",
+   "lernaufgabe": "„Legt jedes Ding zu der Probe, aus der es ist. Es zählt das Material, nicht, was es kann.“ Die Aufgabe zwingt dazu, am Ding etwas zu suchen, das es mit einem ganz anderen Gegenstand teilt. Dabei entstehen Streitfälle, die man nur durch Fühlen und Klopfen klärt.",
+   "methodik": "Zuerst wird gefühlt, dann sortiert, erst danach auf dem Blatt festgehalten: Ein Bild auf Papier fühlt sich nach nichts an und kann das Original nicht ersetzen. Die Farbschilder erlauben das Sichern ohne Lesen. Die Suche im Raum überträgt, bevor die Becher die Gegenrichtung zeigen.",
+   "diff": "Alle fühlen, sortieren, kreisen ein und suchen. Basis arbeitet mit Holz, Metall und Wolle und vergleicht jedes Ding an der Probe, Erweitert nimmt Plastik, Glas, Papier und Dinge aus zwei Materialien dazu. Die Lehrkraft entscheidet beim ersten Säckchen: Wer nur den Namen nennt, beginnt mit drei Materialien.",
+   "schwierig": "Kinder sortieren nach Zweck, etwa Becher zu Glas: an beide Gegenstände klopfen lassen. Ein Ding hat zwei Materialien: beide Proben zeigen lassen und das Ding dazwischenlegen. Plastik wird verkannt, weil es sehr verschieden aussieht: mehrere Plastikdinge nebeneinander befühlen.",
+   "momente": "Beim Fühlen: Sagt das Kind eine Eigenschaft oder den Namen des Dings? Beim Sortieren: Vergleicht es mit der Probe oder mit der Form? Bei den Bechern: Antwortet es mit dem Material, obwohl der Name gleich ist?"
+  }
  },
  "blaetter": [
   {
@@ -435,14 +615,6 @@
      "unter": "",
      "typ": "bild",
      "bf": 0.499
-    },
-    {
-     "anw": "Zeige: Welche Dinge haben die gleiche Farbe?",
-     "loesung": "Schlüssel, Dose: grau. Buch, Papier: gelb. Schal, Wolle: rot. Glas: blau. Kiste: braun.",
-     "niveau": 0,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
     }
    ]
   },
@@ -506,10 +678,10 @@
      "anw": "Suche und male."
     },
     {
-     "anw": "Warum ist ein Fenster aus Glas?",
+     "anw": "Warum ist ein Fenster aus Glas? Erzähle.",
      "loesung": "Man kann durchsehen.",
      "niveau": 3,
-     "z": 1,
+     "z": 0,
      "lin": "",
      "typ": "aufgabe"
     }

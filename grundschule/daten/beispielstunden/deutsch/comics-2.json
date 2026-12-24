@@ -19,7 +19,7 @@
     "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
    }
   },
-  "grobziel2": "Einen Comic sinnverstehend lesen und seine Geschichte szenisch darstellen",
+  "grobziel2": "Die Geschichte eines Comics hörbar und szenisch umsetzen",
   "grobMeta2": {
    "th": [
     "methode",
@@ -27,8 +27,8 @@
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Texte szenisch darstellen"
+    "id": "th26-d-15",
+    "t": "Texte szenisch umsetzen"
    }
   },
   "kinderziel": "Heute machen wir aus einem Comic ein Hörspiel, bei dem man alles Wichtige hören kann.",
@@ -128,7 +128,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Sagt: „Augen zu. Was passiert hier?“ und spielt hinter dem Tuch die Szene „Der Wecker“ nur mit Geräuschen und Stimme (Text in den Notizen).\nSammelt: „Was habt ihr vor euch gesehen?“\nHängt das Plakat mit den drei Bildern auf und wartet.\nFragt: „Was war nur zu hören? Was ist nur zu sehen? Was ist beides?“ und schreibt in drei Spalten mit.\nKündigt an: „Heute macht ihr aus einem Comic ein Hörspiel. Die anderen sehen den Comic nicht.“",
+    "lehrer": "Sagt: „Augen zu. Was passiert hier?“ und spielt hinter dem Tuch die Szene „Der Wecker“ nur mit Geräuschen und Stimme.\nSammelt: „Was habt ihr vor euch gesehen?“\nKlappt die Tafel mit den drei Wecker-Bildern auf und wartet.\nFragt: „Was war nur zu hören? Was ist nur zu sehen? Was ist beides?“ und schreibt in drei Spalten mit.\nKündigt an: „Heute macht ihr aus einem Comic ein Hörspiel. Die anderen kennen euren Comic nicht.“",
     "kinder": "Hören mit geschlossenen Augen.\nVermuten: „Jemand schläft, dann klingelt der Wecker.“\nEntdecken die Katze auf der Decke und die Denkblase mit den Pfannkuchen.\nOrdnen: Klingeln ist beides, die müde Stimme nur zu hören, die Katze nur zu sehen.\nVermuten, wie man eine Katze hörbar machen könnte, die nichts sagt.",
     "medien": [
      {
@@ -137,19 +137,24 @@
      },
      {
       "typ": "frei",
-      "name": "Topfdeckel und Löffel"
+      "name": "1 Topfdeckel und 1 Löffel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorspieltext und Tafelbilder „Der Wecker“"
      },
      {
       "typ": "frei",
-      "name": "Plakat „Der Wecker“ mit drei Bildern"
+      "name": "Tafel mit drei Wecker-Bildern"
      },
      {
       "typ": "frei",
-      "name": "Tafel mit den drei Spalten"
+      "name": "Tafel mit den Spalten hören, sehen, beides"
      }
     ],
-    "kommentar": "Die Kinder erleben den Unterschied, bevor er benannt wird: Ein Teil der Geschichte fehlt beim Hören, ein anderer kommt durch die Stimme dazu. Die Katze ist das Beispiel, an dem das Problem der Stunde sichtbar wird.",
-    "kommentarAp": "Ein kleines Rätsel mit geschlossenen Augen sammelt die Klasse und macht neugierig auf das Bild. Jede Vermutung darf stehen bleiben, bis das Plakat sie prüft."
+    "kommentar": "Die Kinder erleben den Unterschied, bevor er benannt wird: Beim Hören fehlt ein Teil, ein anderer kommt durch die Stimme dazu. Die stumme Katze macht das Problem der Stunde sichtbar.",
+    "kommentarAp": "Ein kleines Rätsel mit geschlossenen Augen sammelt die Klasse und macht neugierig auf das Bild. Jede Vermutung darf stehen bleiben, bis das Tafelbild sie prüft."
    },
    {
     "phase": "Spurensuche: Blaue und rote Punkte",
@@ -165,33 +170,57 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt sechs Vierergruppen ein: A1 bis A3 bekommen den Comic „Der Kuchen“, B1 bis B3 den Comic „Der Drachen“. Sagt: „Zeigt euren Comic den anderen Buchstaben nicht.“\nErklärt an der Wecker-Szene: „Blauer Punkt: Das steht schon zum Hören da, ein gesprochener Satz, ein Geräuschwort oder der Erzählkasten. Roter Punkt: Das sieht man nur.“\nFragt an den Tischen: „Wie klingt eine gestrichelte Blase? Und eine gezackte?“\nFragt: „Welchen roten Punkt braucht man, um die Geschichte zu verstehen?“",
+    "lehrer": "Teilt sechs Vierergruppen ein: A1 bis A3 bekommen Comic A „Der Kuchen“, B1 bis B3 Comic B „Der Drachen“. Sagt: „Zeigt euren Comic den anderen Buchstaben nicht.“\nErklärt an der Wecker-Szene: „Blauer Punkt: Das steht schon zum Hören da, ein gesprochener Satz, ein Geräuschwort oder der Erzählkasten. Roter Punkt: Das sieht man nur.“\nFragt an den Tischen: „Wie klingt eine gestrichelte Blase? Und eine gezackte?“\nFragt: „Welchen roten Punkt braucht man, um die Geschichte zu verstehen?“\nPrüft vor der Pause bei jeder Gruppe: Hat jedes Bild Punkte? Ist mindestens ein roter Punkt umkreist?",
     "kinder": "Lesen den Comic zuerst still, Bild für Bild.\nKleben gemeinsam blaue und rote Punkte und sagen bei jedem, was sie meinen.\nErklären: „Gestrichelt heißt flüstern, gezackt heißt laut oder erschrocken.“\nUmkreisen die roten Punkte, ohne die niemand die Geschichte versteht.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe eine Kopie des Comics A oder B"
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe etwa 8 blaue und 12 rote Klebepunkte"
+      "name": "je Gruppe 8 blaue und 12 rote Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stimmenkarte"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Erwartete Punkte"
      }
     ],
-    "kommentar": "Die Punkte zwingen dazu, jedes Bild zu lesen und nicht nur den Text. Die umkreisten Punkte sind die Aufgabenliste für die Werkstatt.",
+    "kommentar": "Die Punkte zwingen dazu, jedes Bild zu lesen und nicht nur den Text. Die umkreisten Punkte werden zur Aufgabenliste für die Werkstatt.",
     "kommentarAp": "Kleben gibt jedem Kind etwas zu tun. Die Geheimhaltung zwischen A und B schafft später echte Zuhörer.",
     "auftrag": [
      "13 Minuten",
      "Lest den Comic und klebt blaue und rote Punkte.",
      "In der Vierergruppe, ihr seid reihum mit einem Bild dran.",
-     "Spalten an der Tafel",
+     "Stimmenkarte, Spalten an der Tafel",
      "Fertig, wenn jedes der vier Bilder Punkte hat und die wichtigen roten umkreist sind.",
      "Deckt den Text mit der Hand zu: Was bleibt zu sehen?",
-     "Comic und Punkte"
+     "Comicblatt und Punkte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kleben bei Sprechblasen und Geräuschwörtern blaue Punkte und bei deutlich Sichtbarem rote. Die Stimmenkarte hilft bei den Blasenformen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüfen, welche roten Punkte man wirklich zum Verstehen braucht, und begründen das der Gruppe."
+     }
     ]
    },
    {
@@ -233,20 +262,35 @@
      2,
      3
     ],
-    "lehrer": "Verteilt die Rollen (Notizen), die Regiekarte, die Stimmenkarte, ein leeres Blatt für den Hörplan und die Geräuschekiste.\nSagt: „Faltet das Blatt in vier Felder, ein Feld je Bild. Schreibt Stichwörter: Wer spricht? Welches Geräusch? Was sagt die Erzählstimme?“\nNach 8 Minuten: „Zeigt mir einen roten Punkt, den man jetzt hören kann.“\nGibt nach 18 Minuten das Zeichen zur Probe: „Leise proben, zweimal ganz durch.“\nHört bei jeder Gruppe einmal zu, mit geschlossenen Augen, und fragt: „Ich höre … Wolltet ihr das?“",
+    "lehrer": "Verteilt die Rollen, die Stimmenkarte, die Regiekarte und die Geräuschekiste.\nSagt: „Füllt den Hörplan unter eurem Comic aus. Stichwörter reichen: Wer spricht? Welches Geräusch? Was sagt die Erzählstimme?“\nNach 8 Minuten: „Zeigt mir einen roten Punkt, den man jetzt hören kann.“\nGibt nach 18 Minuten das Zeichen zur Probe: „Leise proben, zweimal ganz durch.“\nHört bei jeder Gruppe einmal mit geschlossenen Augen zu und sagt: „Ich höre … Wolltet ihr das?“",
     "kinder": "Verteilen die Rollen: drei Kinder für Stimmen oder Geräusche, eins für die Erzählstimme mit Regie.\nErfinden Hörlösungen, zum Beispiel eine Denkstimme durch eine Papierrolle oder Schritte mit den Fingern.\nFüllen den Hörplan aus. Die Regie entscheidet, was gesagt werden muss und was ein Geräusch allein verrät.\nProben mit geschlossenen Augen der Regie: Versteht man es?\nÄndern eine Stelle. Schnelle Gruppen proben eine zweite Fassung mit nur zwei Sätzen der Erzählstimme.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe Regiekarte und Stimmenkarte"
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stimmenkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regiekarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollen"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe 1 Blatt A4 für den Hörplan"
-     },
-     {
-      "typ": "frei",
-      "name": "Geräuschekiste je Gruppe"
+      "name": "je Gruppe eine Geräuschekiste"
      },
      {
       "typ": "werkz",
@@ -265,10 +309,20 @@
      "30 Minuten",
      "Macht aus eurem Comic ein Hörstück von etwa einer Minute.",
      "In der Vierergruppe, jedes Kind hat eine Rolle.",
-     "Stimmenkarte, Regiekarte",
+     "Stimmenkarte, Regiekarte, Rollenkarten",
      "Fertig, wenn ihr zweimal ohne Stocken geprobt habt.",
      "Die Regie hört mit geschlossenen Augen zu.",
      "Hörplan in vier Feldern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übernehmen eine Sprechrolle mit passender Stimme zur Blasenform oder die Geräusche nach dem Hörplan. Die Stimmenkarte liegt in der Hand."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führen die Regie und sprechen die Erzählstimme. Mit der Regiekarte entscheiden sie, was gesagt werden muss und was ein Geräusch allein verrät."
+     }
     ]
    },
    {
@@ -287,7 +341,7 @@
      3,
      4
     ],
-    "lehrer": "Runde A: Die B-Kinder bekommen ein Zeichenpapier. A1 spielt hinter dem Tuch.\nSagt: „Zeichnet ein einziges Bild, das ihr beim Hören am deutlichsten gesehen habt.“ Gibt 3 Minuten.\nA2 und A3 spielen. Höraufgabe für alle: „Welche Stelle klingt anders gelöst als vorher?“\nZeigt den Comic A groß und lässt drei Zeichnungen danebenhalten: „Was habt ihr getroffen? Was konntet ihr nicht hören?“\nRunde B: Tauscht die Seiten und geht genauso vor.",
+    "lehrer": "Runde A: Die B-Kinder bekommen ein Zeichenpapier. A1 spielt hinter dem Tuch.\nSagt: „Zeichnet ein einziges Bild, das ihr beim Hören am deutlichsten gesehen habt.“ Gibt 3 Minuten.\nA2 und A3 spielen. Höraufgabe für alle: „Welche Stelle klingt anders gelöst als vorher?“\nZeigt Comic A groß und lässt drei Zeichnungen danebenhalten: „Was habt ihr getroffen? Was konntet ihr nicht hören?“\nRunde B: Tauscht die Seiten und geht genauso vor.",
     "kinder": "Die A-Gruppen spielen nacheinander und bleiben unsichtbar.\nDie B-Kinder zeichnen nach dem ersten Stück schnell ein Bild.\nNennen Unterschiede: „Bei der dritten Gruppe hat die Tür länger geknarrt.“\nVergleichen: „Ich habe die Tür gezeichnet, aber nicht gewusst, dass Tom die Hände hinter dem Rücken hat.“\nDie B-Gruppen spielen, die A-Kinder zeichnen und vergleichen.",
     "medien": [
      {
@@ -295,8 +349,12 @@
       "name": "Tuch"
      },
      {
-      "typ": "frei",
-      "name": "Comic A und Comic B groß (A3 oder Dokumentenkamera)"
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
      },
      {
       "typ": "frei",
@@ -352,9 +410,9 @@
     "kommentarAp": "Die Frage nach dem Schwersten würdigt die Arbeit und lässt auch nicht geglückte Lösungen gelten."
    }
   ],
-  "material": "Tuch oder Decke als Sichtschutz; Topfdeckel und Löffel\nPlakat „Der Wecker“ mit drei Bildern (Beschreibung in den Notizen)\nComic A „Der Kuchen“ und Comic B „Der Drachen“: je 3 Kopien und 1 große Fassung auf A3\nKlebepunkte: je Gruppe 8 blaue und 12 rote\nJe Gruppe 1 Stimmenkarte und 1 Regiekarte (Text in den Notizen), 1 Blatt A4 für den Hörplan\nJe Gruppe eine Geräuschekiste: Butterbrotpapier, 2 Löffel, 2 Plastikbecher, Schlüsselbund, Plastiktüte, Papprolle; für die Klasse 1 Stuhl mit Holzlehne zum Klopfen\nJe Kind 1 Zeichenpapier A5 und Stifte\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Was der Comic zeigt, muss das Hörspiel mit eigenen Mitteln ausdrücken, mit Stimme, Geräusch, Pause oder Erzählsatz.\n– Die Erzählstimme ist das letzte Mittel: erst ein Geräusch oder eine Stimme versuchen.\n\nText zum Vorlesen: Einstieg „Der Wecker“ (hinter dem Tuch)\n– Dreimal schnarchen. Lange mit dem Löffel auf den Topfdeckel schlagen. Verschlafen sagen: „Nur noch fünf Minuten …“\n– Plakat, Bild 1: Mia schläft, Mond im Fenster, „Chrrr“. Bild 2: Wecker hüpft, gezackt „RRRING!“. Bild 3: Mia mit geschlossenen Augen, Sprechblase „Nur noch fünf Minuten …“, Denkblase mit Pfannkuchen, auf der Decke eine Katze mit genervtem Blick.\n\nComicvorlagen (Strichfiguren, je vier Bilder auf A4)\n– A1: Kasten „Omas Geburtstag“. Tom vor einem Kuchen, gestrichelte Blase: „Nur einmal probieren …“\n– A2: Toms Finger im Kuchen, „SCHLUPP!“, Denkblase mit Omas strengem Gesicht.\n– A3: Tür geht auf, „KNARR!“, Tom mit großen Augen, Hände hinter dem Rücken, Schweißtropfen.\n– A4: Oma lächelt, zwei Gabeln in der Hand: „Erwischt! Komm, wir probieren zusammen.“\n– B1: Wiese, Windlinien, Lina mit Drachen: „Heute fliegst du!“\n– B2: Drachen hoch oben, „HUIII!“, Lina lacht.\n– B3: „KRACH!“, Drachen hängt im Baum, gezackte Blase: „Oh nein!“\n– B4: Ein Eichhörnchen zieht an der Schnur, Lina flüstert gestrichelt: „Was machst du da?“, Denkblase: Der Drachen fliegt wieder.\n\nErwartete Punkte\n– Blau: alle Sprechblasen mit Text, alle Geräuschwörter und der Kasten „Omas Geburtstag“.\n– Rot: Kuchen, Finger, Omas Gesicht in der Denkblase, Schreckaugen, Hände, Gabeln, Lächeln; Wiese, Drachen im Baum, lachende Lina, Eichhörnchen, Denkblase.\n– Die Blasenform ist beides: Der Text ist hörbar, die Form verrät, wie die Stimme klingen soll.\n\nKarten\n– Stimmenkarte: gestrichelte Blase = flüstern; gezackte Blase = laut oder erschrocken; Denkblase = leise Denkstimme, zum Beispiel durch eine Papierrolle.\n– Regiekarte: „1. Versteht man, wo wir sind? 2. Was verrät ein Geräusch allein? 3. Was muss die Erzählstimme sagen? Höchstens ein Satz je Bild.“\n\nRollen\n– Comic A: Tom, Oma (macht in Bild 1 bis 3 Geräusche), Geräusche, Regie mit Erzählstimme.\n– Comic B: Lina, Geräusche 1 (Wind, Drachen), Geräusche 2 (Baum, Eichhörnchen), Regie mit Erzählstimme.\n– Bei fünf Kindern teilen sich zwei die Geräusche, bei drei liest die Regie auch eine Stimme.\n\nDifferenzierung\n– Basis: eine Sprechrolle mit passender Stimme zur Blasenform oder die Geräusche; die Stimmenkarte liegt in der Hand.\n– Erweitert: Regie und Erzählstimme mit der Regiekarte; entscheidet, was gesagt werden muss.\n– Alle kleben Punkte und erfinden mindestens eine Hörlösung mit.\n– Sprache: Geräuschwörter vorher vormachen; Stichwörter im Hörplan dürfen gezeichnet werden.\n\nWenn die Zeit knapp wird\n– Bewegungspause auf 2 Minuten kürzen.\n– In jeder Runde nur ein zweites Stück spielen, die dritten Gruppen in der nächsten Stunde.\n\nRechte und Vorbereitung\n– Die drei Comics sind für diese Stunde erfunden. Vorzeichnen dauert etwa 20 Minuten.",
-  "sachanalyse": "Bild und Text in zwei Medien\n– Dieselbe Geschichte lässt sich in verschiedenen Medien vergleichen, etwa als Buch und als Film [[kmkdp22 19]]\n– Kinder werten aus, wie Text und Bild zusammenwirken, um eine Geschichte zu verstehen und zu deuten [[kmkdp22 18]]\nDie Ausgangsform\n– Comics erzählen wie Bilderbücher mit Bild und Text und heißen deshalb auch visuell-erzählende Texte [[lpdlsa26 20]]",
+  "material": "1 Tuch oder Decke als Sichtschutz, 1 Topfdeckel, 1 Löffel\nBlätter „Comic A“ und „Comic B“: je 3 Gruppenkopien und je 1 Fassung A3\nKlebepunkte: je Gruppe 8 blaue und 12 rote\n6 Geräuschekisten mit Butterbrotpapier, 2 Löffeln, 2 Plastikbechern, Schlüsselbund, Plastiktüte, Papprolle\n1 Stuhl mit Holzlehne zum Klopfen\n24 Zeichenpapiere A5, 12 weitere für die Reserve, Stifte",
+  "notizen": "Organisation\n– Bei fünf Kindern teilen sich zwei die Geräusche, bei drei liest die Regie auch eine Stimme.\n– Geräuschwörter in der Pause vormachen. Stichwörter im Hörplan dürfen gezeichnet werden.\nErwartete Ergebnisse\n– Jede Gruppe spielt etwa eine Minute. Die drei Fassungen derselben Seite klingen verschieden, das ist erwünscht.\nPlan B\n– Bewegungspause auf 2 Minuten kürzen.\n– Je Runde nur zwei Gruppen spielen lassen, die dritte in der nächsten Stunde.\n– Kein Tuch: hinter einer aufgestellten Tafel oder mit dem Rücken zur Klasse spielen.\nSicherheit\n– Plastiktüten bleiben in der Hand und kommen nie über den Kopf. Am Tuch nicht ziehen lassen.",
+  "sachanalyse": "Bild und Text in zwei Medien\n– Dieselbe Geschichte lässt sich in verschiedenen Medien vergleichen, etwa als Buch und als Film [[kmkdp22 19]]\n– Kinder werten aus, wie Text und Bild zusammenwirken, um eine Geschichte zu verstehen und zu deuten [[kmkdp22 18]]\n– Sprache eignet sich für Zeitverläufe und Gedanken, Bilder zeigen Räumliches und Konkretes [[staiger22 16–17]]\n– Auch in Bilderbüchern ohne Erzähltext können im Bild Geräuschwörter stehen [[eder17 9–10]]\nDie Ausgangsform\n– Comics erzählen wie Bilderbücher mit Bild und Text [[lpdlsa26 20]]\n– Sie heißen auch visuell-erzählende Texte [[lpdlsa26 20]]\n– Sprechblasen und Panels sind Mittel des Comics, die auch Bilderbücher übernehmen [[staiger22 3–4]]\n– Szenen lassen sich auch szenisch nachspielen, etwa als Pantomime, Standbild oder Dialog [[eder17 26]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Bildfolgen in der richtigen Reihenfolge und kennen Sprechblasen aus Comics. Sie haben schon mit verteilten Rollen gelesen oder gespielt. Sie können in einer Vierergruppe Aufgaben absprechen und leise proben.",
   "lv": {
    "vw": [
@@ -416,7 +474,283 @@
    "Die Schülerinnen und Schüler können in der Hörspielgruppe passend für nur sichtbare Bildinformationen eine Lösung zum Hören erfinden.",
    "Die Schülerinnen und Schüler können bei der Aufführung hinter dem Tuch in verabredeter Reihenfolge ihr Hörstück aufführen.",
    "Die Schülerinnen und Schüler können beim Vergleich von Zeichnung, Hörstück und Comic an einem Beispiel begründen, was Comic und Hörspiel auf ihre eigene Weise erzählen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vom Ohr zurück zum Auge",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Präsentation"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Spielt hinter dem Tuch eine neue Szene ohne Titel: Tropfen mit der Zunge nachmachen, erst langsam, dann schnell, ein erschrockenes „Huch!“, Stuhlrücken.\nSagt: „Zeichnet zu zweit ein Comicbild, in dem man das alles sieht. Welche Blase, welches Geräuschwort, welche Bewegungsstriche braucht ihr?“\nHält drei Bilder hoch: „Womit zeigt dieses Bild, was ihr gehört habt?“",
+   "kinder": "Hören mit geschlossenen Augen.\nZeichnen zu zweit ein Bild, zum Beispiel ein umgekipptes Glas mit „TROPF“, gezackter Blase und springendem Stuhl.\nNennen an fremden Bildern die Zeichen, mit denen der Klang sichtbar wird.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tuch"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Blatt Papier A5"
+    }
+   ],
+   "kommentar": "Jetzt läuft die Übertragung rückwärts: Klang muss zu Bild, Form und Schrift werden. Lohnt sich, wenn die Aufführungen zügig liefen, und zeigt, ob die Mittel beider Medien wirklich unterschieden werden."
+  },
+  "dida": {
+   "exemplar": "Eine Comicseite zum Hörstück zu machen, steht für jeden Wechsel des Mediums: vom Buch zum Film, vom Text zum Theater. Nichts lässt sich einfach abschreiben. Für jedes sichtbare Detail muss entschieden werden, ob es wichtig ist und mit welchem Mittel es im neuen Medium ankommt.",
+   "gegenwart": "Viertklässler kennen Figuren oft doppelt, als Heft oder Buch und als Hörspiel oder Serie. Dass die Fassungen verschieden sind, fällt ihnen auf. Warum etwas in der einen gesagt und in der anderen nur gezeigt wird, haben sie selten selbst entschieden.",
+   "zukunft": "Die Frage, was ein Medium kann und was nicht, trägt spätere Vergleiche von Buch und Film und eigene Hörstücke oder Erklärvideos. Auch das Lesen wird genauer, weil Blasenformen und Mimik als Angaben zum Ton behandelt werden.",
+   "struktur": "Der Comic erzählt mit Bild, Schrift und Blasenform, das Hörstück mit Stimme, Geräusch, Pause und Erzählsatz. Sprechtext geht fast unverändert hinüber, Geräuschwörter werden zu Klängen, nur Sichtbares braucht eine Erfindung. Je mehr die Erzählstimme erklärt, desto weniger müssen Geräusche leisten.",
+   "zugang": "Das Tuch erzeugt eine echte Grenze: Wer zuhört, sieht nichts. Die stumme Katze im Einstieg wirft die Frage auf, wie man etwas hörbar macht, das keinen Laut gibt. Die Zeichnungen der Zuhörenden antworten darauf ehrlicher als jedes Lob.",
+   "reduktion": "Zwei Seiten mit je vier Bildern und Strichfiguren genügen, weil es auf die Entscheidungen ankommt und nicht auf Länge. Aufnahmegeräte, Musik und Schnitt bleiben weg. Die Einteilung in Hörbares und nur Sichtbares ist vereinfacht: Die Blasenform ist beides, und das wird an der Stimmenkarte ausdrücklich geklärt.",
+   "methodik": "Erst hören, dann sehen, damit der Verlust spürbar wird. Die Punkte vor dem Proben verhindern, dass Gruppen nur die Sprechblasen vorlesen. Zwei verschiedene Comics sorgen dafür, dass jede Hälfte für echte Unwissende spielt. Ein Vorlesen mit verteilten Rollen läge näher, würde die Bilder aber nicht zum Problem machen.",
+   "diff": "Alle kleben Punkte, erfinden mindestens eine Hörlösung und zeichnen zu einem fremden Stück. Basis übernimmt eine Stimme oder die Geräusche mit der Stimmenkarte. Erweitert führt Regie und entscheidet über die Erzählstimme. Die Lehrkraft verteilt Regie an Kinder, die bei den Punkten schon zwischen wichtigen und unwichtigen Details unterschieden haben.",
+   "schwierig": "Die Erzählstimme beschreibt jedes Bild: auf die Regel „höchstens ein Satz je Bild“ zeigen und fragen, was ein Geräusch allein verrät. Gruppen verraten beim Proben ihren Comic: Proben leise, eine Gruppe in den Flur oder Nebenraum. Lachen beim Spielen: kurz warten, neu anfangen lassen."
+  },
+  "vorher": [
+   {
+    "t": "Blätter „Comic A“ und „Comic B“ je 3-mal für die Gruppen und je 1-mal groß (A3) kopieren; drei Wecker-Bilder verdeckt an die Tafel zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Stimmenkarten, Regiekarten und Rollenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Geräuschekisten packen",
+    "tage": 1
+   },
+   {
+    "t": "Den Wecker hinter dem Tuch einmal proben",
+    "tage": 1
+   },
+   {
+    "t": "Tuch spannen und klären, ob der Flur oder ein Nebenraum zum Proben frei ist",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorspieltext „Der Wecker“",
+    "art": "text",
+    "text": "Hinter dem Tuch:\n1. Dreimal schnarchen.\n2. Lange mit dem Löffel auf den Topfdeckel schlagen.\n3. Verschlafen sagen: „Nur noch fünf Minuten …“\n\nDrei Tafelbilder (Strichfiguren):\n1. Mia schläft, Mond im Fenster, „Chrrr“.\n2. Der Wecker hüpft, gezackte Blase „RRRING!“.\n3. Mia mit geschlossenen Augen, Sprechblase „Nur noch fünf Minuten …“, Denkblase mit Pfannkuchen, auf der Decke eine Katze mit genervtem Blick."
+   },
+   {
+    "id": "k2",
+    "name": "Stimmenkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "gestrichelte Blase: flüstern"
+     },
+     {
+      "v": "gezackte Blase: laut oder erschrocken"
+     },
+     {
+      "v": "Denkblase: leise Denkstimme durch eine Papprolle"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regiekarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Versteht man, wo wir sind?"
+     },
+     {
+      "v": "Was verrät ein Geräusch allein?"
+     },
+     {
+      "v": "Erzählstimme: höchstens ein Satz je Bild."
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "A: Tom"
+     },
+     {
+      "v": "A: Oma, in Bild 1 bis 3 Geräusche"
+     },
+     {
+      "v": "A: Geräusche"
+     },
+     {
+      "v": "B: Lina"
+     },
+     {
+      "v": "B: Geräusche Wind und Drachen"
+     },
+     {
+      "v": "B: Geräusche Baum und Eichhörnchen"
+     },
+     {
+      "v": "Regie und Erzählstimme",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Erwartete Punkte",
+    "art": "text",
+    "text": "Blau: alle Sprechblasen mit Text, alle Geräuschwörter und der Kasten „Omas Geburtstag“.\nRot bei A: Kuchen, Finger, Omas Gesicht in der Denkblase, Tür, Schreckaugen, Hände, Schweiß, Gabeln, Lächeln.\nRot bei B: Wiese, Wind, Drachen, lachende Lina, Baum, Eichhörnchen, Drachen in der Denkblase.\nDie Blasenform ist beides: Der Text ist hörbar, die Form verrät, wie die Stimme klingt."
+   }
   ]
  },
- "blaetter": []
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Comic A: Der Kuchen",
+   "s": {
+    "titel": "Comic A: Der Kuchen",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Blauer Punkt:** Das hört man schon. **Roter Punkt:** Das sieht man nur. Unten steht euer Hörplan."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 560' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><g transform='translate(0 0)'><rect x='4' y='4' width='392' height='272' fill='white'/><rect x='10' y='10' width='210' height='34' fill='white'/><text x='115' y='34' font-size='20' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>Omas Geburtstag</text><circle cx='90' cy='125' r='22'/><circle cx='82' cy='120' r='2' fill='black'/><circle cx='98' cy='120' r='2' fill='black'/><path d='M81 132q9 9 18 0'/><path d='M90 147v45l-18 40M90 192l18 40'/><path d='M68 187l22-30 22 30'/><rect x='200' y='160' width='90' height='36' fill='white'/><path d='M200 172q11 12 22 0t22 0t23 0t23 0M225 160v-18M245 160v-18M265 160v-18'/><path d='M190 196h110M200 196v50M290 196v50'/><rect x='160' y='56' width='225' height='40' rx='14' fill='white' stroke-dasharray='8 6'/><path d='M262 96L118 118L282 96' stroke-dasharray='8 6' fill='white'/><text x='272.5' y='81' font-size='18' text-anchor='middle' fill='black' stroke='none'>Nur einmal probieren …</text><text x='22' y='266' font-size='18' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>1</text></g><g transform='translate(400 0)'><rect x='4' y='4' width='392' height='272' fill='white'/><circle cx='90' cy='125' r='22'/><circle cx='82' cy='120' r='2' fill='black'/><circle cx='98' cy='120' r='2' fill='black'/><path d='M84 135h12'/><path d='M90 147v45l-18 40M90 192l18 40'/><path d='M90 157l25 18 25 2'/><rect x='138' y='177' width='90' height='36' fill='white'/><path d='M138 189q11 12 22 0t22 0t23 0t23 0M163 177v-18M183 177v-18M203 177v-18'/><path d='M128 213h110M138 213v50M228 213v50'/><text x='310' y='150' font-size='30' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>SCHLUPP!</text><path d='M380 67A17 17 0 0 1 365 93A17 17 0 0 1 326 110A17 17 0 0 1 279 110A17 17 0 0 1 240 93A17 17 0 0 1 225 67A17 17 0 0 1 240 41A17 17 0 0 1 279 24A17 17 0 0 1 326 24A17 17 0 0 1 365 41A17 17 0 0 1 380 67Z' fill='white'/><circle cx='216' cy='108' r='8'/><circle cx='130' cy='105' r='4'/><text x='302.5' y='49' font-size='20' text-anchor='middle' fill='black' stroke='none'> </text><text x='302.5' y='73' font-size='20' text-anchor='middle' fill='black' stroke='none'> </text><text x='302.5' y='97' font-size='20' text-anchor='middle' fill='black' stroke='none'> </text><circle cx='302' cy='62' r='28'/><path d='M280 48l16 8M324 48l-16 8M290 78q12-10 24 0'/><circle cx='292' cy='62' r='2' fill='black'/><circle cx='312' cy='62' r='2' fill='black'/><circle cx='302' cy='30' r='7'/><text x='22' y='266' font-size='18' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>2</text></g><g transform='translate(0 280)'><rect x='4' y='4' width='392' height='272' fill='white'/><path d='M290 260v-200h90v200M290 60l-40 20v185l40-20'/><text x='230' y='45' font-size='30' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>KNARR!</text><circle cx='110' cy='125' r='22'/><circle cx='102' cy='120' r='4.5' fill='black'/><circle cx='118' cy='120' r='4.5' fill='black'/><circle cx='110' cy='135' r='5'/><path d='M110 147v45l-18 40M110 192l18 40'/><path d='M110 157l-18 22 14 10M110 157l18 22-14 10'/><path d='M145 100q-9 14 0 18q9-4 0-18M155 130q-7 11 0 14q7-3 0-14'/><text x='22' y='266' font-size='18' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>3</text></g><g transform='translate(400 280)'><rect x='4' y='4' width='392' height='272' fill='white'/><circle cx='280' cy='125' r='22'/><circle cx='272' cy='120' r='2' fill='black'/><circle cx='288' cy='120' r='2' fill='black'/><path d='M271 132q9 9 18 0'/><path d='M280 147v45l-18 40M280 192l18 40'/><path d='M258 187l22-30 22 30'/><circle cx='272' cy='120' r='8'/><circle cx='288' cy='120' r='8'/><circle cx='280' cy='98' r='9'/><path d='M322 149l12-40M326 101v12M334 103v12M342 105v12M330 149l28-34M354 107l10 8M350 112l10 8'/><circle cx='90' cy='135' r='22'/><circle cx='82' cy='130' r='2' fill='black'/><circle cx='98' cy='130' r='2' fill='black'/><path d='M81 142q9 9 18 0'/><path d='M90 157v45l-18 40M90 202l18 40'/><path d='M68 197l22-30 22 30'/><rect x='60' y='16' width='250' height='66' rx='14' fill='white'/><path d='M175 82L262 100L195 82' fill='white'/><text x='185.0' y='43' font-size='20' text-anchor='middle' fill='black' stroke='none'>Erwischt! Komm,</text><text x='185.0' y='67' font-size='20' text-anchor='middle' fill='black' stroke='none'>wir probieren zusammen.</text><text x='22' y='266' font-size='18' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>4</text></g></svg>",
+     "ratio": 0.7,
+     "breite": 88
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Bild",
+       "Wer spricht und wie?",
+       "Welches Geräusch?",
+       "Sagt die Erzählstimme etwas?"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 15,
+     "breiten": "inhalt",
+     "linien": "alle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Comic B: Der Drachen",
+   "s": {
+    "titel": "Comic B: Der Drachen",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Blauer Punkt:** Das hört man schon. **Roter Punkt:** Das sieht man nur. Unten steht euer Hörplan."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 560' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><g transform='translate(0 0)'><rect x='4' y='4' width='392' height='272' fill='white'/><path d='M10 245q100-20 190 0t190 0M20 90q40-12 80 0M40 120q40-12 80 0'/><circle cx='150' cy='135' r='22'/><circle cx='142' cy='130' r='2' fill='black'/><circle cx='158' cy='130' r='2' fill='black'/><path d='M141 142q9 9 18 0'/><path d='M150 157v45l-18 40M150 202l18 40'/><path d='M150 167l24 10 18-18'/><path d='M132 122q-18 6-14 28M168 122q18 6 14 28'/><path d='M265 100l28 35-28 45-28-45ZM237 135h56M265 100v80'/><path d='M192 146q40 40 73 34'/><rect x='150' y='14' width='185' height='42' rx='14' fill='white'/><path d='M232 56L170 110L252 56' fill='white'/><text x='242.5' y='41' font-size='20' text-anchor='middle' fill='black' stroke='none'>Heute fliegst du!</text><text x='22' y='266' font-size='18' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>1</text></g><g transform='translate(400 0)'><rect x='4' y='4' width='392' height='272' fill='white'/><path d='M300 40l28 35-28 45-28-45ZM272 75h56M300 40v80'/><path d='M300 120q-20 30 10 50M290 140l20 6M298 162l18-6M300 120q-90 60-148 62'/><circle cx='110' cy='140' r='22'/><circle cx='102' cy='135' r='2' fill='black'/><circle cx='118' cy='135' r='2' fill='black'/><path d='M101 147q9 9 18 0'/><path d='M110 162v45l-18 40M110 207l18 40'/><path d='M110 172l24 10 18-18'/><path d='M92 127q-18 6-14 28M128 127q18 6 14 28'/><text x='140' y='60' font-size='32' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>HUIII!</text><path d='M80 165q9 10 0 16'/><text x='22' y='266' font-size='18' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>2</text></g><g transform='translate(0 280)'><rect x='4' y='4' width='392' height='272' fill='white'/><path d='M273 270v-110M297 270v-110'/><path d='M215 130q-20-50 30-60q10-45 55-25q55-10 50 40q35 30-10 60q-20 30-60 15q-50 15-65-30Z' fill='white'/><path d='M285 60l28 35-28 45-28-45ZM257 95h56M285 60v80'/><text x='90' y='60' font-size='32' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>KRACH!</text><circle cx='80' cy='155' r='22'/><circle cx='72' cy='150' r='4.5' fill='black'/><circle cx='88' cy='150' r='4.5' fill='black'/><circle cx='80' cy='165' r='5'/><path d='M80 177v45l-18 40M80 222l18 40'/><path d='M50 165l30 25 30-25'/><path d='M62 142q-18 6-14 28M98 142q18 6 14 28'/><path d='M130 120L144 110L159 120L173 110L188 120L202 110L216 120L231 110L245 120L245 162L231 172L216 162L202 172L188 162L173 172L159 162L144 172L130 162Z' fill='white'/><path d='M180 168L106 160L198 166'/><text x='187.5' y='147' font-size='20' text-anchor='middle' fill='black' stroke='none'>Oh nein!</text><text x='22' y='266' font-size='18' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>3</text></g><g transform='translate(400 280)'><rect x='4' y='4' width='392' height='272' fill='white'/><path d='M308 270v-110M332 270v-110'/><path d='M250 130q-20-50 30-60q10-45 55-25q55-10 50 40q35 30-10 60q-20 30-60 15q-50 15-65-30Z' fill='white'/><path d='M320 45l28 35-28 45-28-45ZM292 80h56M320 45v80'/><circle cx='250' cy='190' r='11'/><path d='M244 180l-2-10 8 8M254 180l8-8 0 12'/><circle cx='250' cy='216' r='14'/><path d='M262 224q40 0 24-32q-6-12-18-4'/><circle cx='246' cy='188' r='1.5' fill='black'/><path d='M236 210q50-60 84-85'/><circle cx='70' cy='155' r='22'/><circle cx='62' cy='150' r='2' fill='black'/><circle cx='78' cy='150' r='2' fill='black'/><path d='M64 165h12'/><path d='M70 177v45l-18 40M70 222l18 40'/><path d='M48 217l22-30 22 30'/><path d='M52 142q-18 6-14 28M88 142q18 6 14 28'/><rect x='10' y='80' width='118' height='58' rx='14' fill='white' stroke-dasharray='8 6'/><path d='M59 138L66 134L79 138' stroke-dasharray='8 6' fill='white'/><text x='69.0' y='103' font-size='16' text-anchor='middle' fill='black' stroke='none'>Was machst</text><text x='69.0' y='123' font-size='16' text-anchor='middle' fill='black' stroke='none'>du da?</text><path d='M270 49A13 13 0 0 1 259 68A13 13 0 0 1 229 80A13 13 0 0 1 191 80A13 13 0 0 1 161 68A13 13 0 0 1 150 49A13 13 0 0 1 161 30A13 13 0 0 1 191 18A13 13 0 0 1 229 18A13 13 0 0 1 259 30A13 13 0 0 1 270 49Z' fill='white'/><circle cx='151' cy='111' r='8'/><circle cx='92' cy='140' r='4'/><text x='210.0' y='43' font-size='20' text-anchor='middle' fill='black' stroke='none'> </text><text x='210.0' y='67' font-size='20' text-anchor='middle' fill='black' stroke='none'> </text><path d='M207 13l28 35-28 45-28-45ZM179 48h56M207 13v80'/><path d='M234 30q10-6 20 0M236 48q10-6 20 0'/><text x='22' y='266' font-size='18' text-anchor='middle' font-weight='bold' fill='black' stroke='none'>4</text></g></svg>",
+     "ratio": 0.7,
+     "breite": 88
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Bild",
+       "Wer spricht und wie?",
+       "Welches Geräusch?",
+       "Sagt die Erzählstimme etwas?"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 15,
+     "breiten": "inhalt",
+     "linien": "alle"
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "deutsch/bilderbuch"
+ ]
 }

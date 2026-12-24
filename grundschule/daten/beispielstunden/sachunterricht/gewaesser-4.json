@@ -287,7 +287,7 @@
      2,
      3
     ],
-    "lehrer": "Gibt Zeichen für die vier Schritte: erst waschen und sortieren, dann Kies hinein, dann Steine, dann Pflanzen.\nBeobachtet die Gruppen und fragt am Material: „Wo kann sich hier ein Käfer verstecken? Wo ist es flach?“\nLässt zum Schluss alle Kinder nacheinander zu zweit eine Gießkanne Regenwasser langsam auf einen großen Stein gießen.\nLässt prüfen: „Kommt man von unten bis zum Rand und außen wieder hinunter?“ Ein Holzstück dient als Probetier.",
+    "lehrer": "Gibt Zeichen für die vier Schritte: erst waschen und sortieren, dann Kies hinein, dann Steine, dann Pflanzen.\nBeobachtet die Gruppen und fragt am Material: „Wo kann sich hier ein Käfer verstecken? Wo ist es flach?“\nLässt zum Schluss die Kinder zu zweit reihum Regenwasser langsam auf einen großen Stein gießen, bis die Wanne etwa handbreit unter dem Rand gefüllt ist.\nLässt prüfen: „Kommt man von unten bis zum Rand und außen wieder hinunter?“ Ein Holzstück dient als Probetier.",
     "kinder": "Arbeiten am eigenen Auftrag: Kies im Eimer spülen, Steine bürsten und stapeln, Pflanzen auspacken und ansehen, Schild und Messstab gestalten.\nSetzen Kies, Steine und Pflanzen in der Reihenfolge ein.\nGießen vorsichtig und sehen, wie sich das Wasser füllt.\nFühren das Holzstück über die Rampe und bessern Lücken aus.",
     "medien": [
      {
@@ -357,12 +357,12 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt, wohin Eimer, Bürsten, Handschuhe und Töpfe kommen.\nLegt mit den Kindern das Gitter auf oder stellt die Absperrung auf.\nBegleitet das Händewaschen.",
+    "lehrer": "Zeigt, wohin Eimer, Bürsten, Handschuhe und Töpfe kommen.\nLegt mit einer zweiten erwachsenen Person ein weitmaschiges Gitter auf oder stellt die Absperrung auf. Libellen und Frösche müssen noch durchkommen.\nBegleitet das Händewaschen.",
     "kinder": "Bringen Werkzeug zurück und waschen die Hände gründlich mit Seife.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Seife, Handtücher, stabiles Gitter oder Absperrung für 2 Wannen"
+      "name": "Seife, Handtücher, weitmaschiges Gitter oder Absperrung für 2 Wannen"
      }
     ],
     "kommentar": "Zum Bauen gehört der sichere Abschluss. Die Kinder sehen, dass der Teich nur betreut offen steht."
@@ -383,7 +383,7 @@
      4,
      5
     ],
-    "lehrer": "Lässt jedes Kind seinen Teich von der Seite zeichnen und zeigt am Bauplan, was dazugehört.\nSchreibt Wörter an: der Kies, die Treppe, die Pflanze, das Wasser.\nFragt nach etwa zwölf Minuten: „Sollen wir Frösche aus dem Park holen, damit es schneller geht?“\nStellt die Dienstkarten vor und verteilt die Dienste für die nächsten vier Wochen.",
+    "lehrer": "Lässt jedes Kind seinen Teich von der Seite zeichnen und zeigt am Bauplan, was dazugehört.\nSchreibt Wörter an: der Kies, die Treppe, die Pflanze, das Wasser.\nFragt nach etwa zwölf Minuten: „Sollen wir Frösche aus dem Park holen, damit es schneller geht?“\nStellt die Dienstkarten vor und verteilt die Dienste für vier Wochen: je Woche und Dienst zwei Kinder, so kommt jedes Kind einmal dran.",
     "kinder": "Zeichnen Wanne, Stufen, Pflanzen und Wasserlinie und schreiben Wörter dazu.\nÜberlegen: „Nein, der Frosch soll selbst kommen.“ „Vielleicht geht er kaputt oder will gar nicht.“\nMelden sich für einen Dienst und wiederholen die Regel.",
     "medien": [
      {
@@ -623,8 +623,8 @@
     "text": "So bauen wir (Wanne von der Seite):\n1. Kies auf den Boden\n2. Steintreppe innen, eine Seite flach, eine Seite tief\n3. Steintreppe und Ast außen bis zum Rand\n4. Pflanzen: Hornblatt ins tiefe Wasser, Froschbiss obenauf, Vergissmeinnicht auf eine flache Stufe (knapp unter Wasser)\n5. Regenwasser langsam auf einen Stein gießen"
    }
   ],
-  "material": "2 Mörtelwannen (90 l), 2 Säcke Kies zu je 25 kg, etwa 40 Steine, 4 Äste, etwa 120 l Regenwasser\nPflanzen: 2 Hornblatt, 2 Froschbiss, 4 Sumpf-Vergissmeinnicht\n4 Eimer, 4 Gießkannen, 2 Bürsten, Arbeitshandschuhe, 2 Holzstäbe, 2 Brettchen, wasserfeste Stifte\n2 Blätter A3 mit Wannenumriss, je Kind Forscherheft oder Blatt, etwa 8 Blätter mit vorgezeichnetem Umriss, Seife, Handtücher, Gitter oder Absperrung",
-  "notizen": "Plan B\n– Regen oder Frost: Bauplan und Pflanzenkunde drinnen, gebaut wird an einem anderen Tag.\n– Keine Außenfläche: eine Wanne auf dem Hofplatz an der Hauswand im Halbschatten.\nErwartetes Ergebnis\n– Zwei Teiche mit flacher und tiefer Seite, Treppe innen und außen, drei Pflanzenarten. Tiere kommen vielleicht erst nach Wochen.\nSicherheit\n– Nur unter Aufsicht am Wasser, danach sichern. Steine knien heben, nicht werfen. Handschuhe, danach Hände waschen. Kein Wasser in den Mund.\n– Wer offene Wunden an den Händen hat, arbeitet im Schildteam.\nOrganisation\n– Volle Wannen nicht mehr verschieben. Vor den Sommerferien Wasserdienst klären.",
+  "material": "2 Mörtelwannen (90 l), 2 Säcke Kies zu je 25 kg, etwa 40 Steine, 4 Äste, etwa 120 l Regenwasser\nPflanzen: 2 Hornblatt, 2 Froschbiss, 4 Sumpf-Vergissmeinnicht\n4 Eimer, 4 Gießkannen, 2 Bürsten, Arbeitshandschuhe, 2 Holzstäbe, 2 Brettchen, wasserfeste Stifte\n2 Blätter A3 mit Wannenumriss, je Kind Forscherheft oder Blatt, etwa 8 Blätter mit vorgezeichnetem Umriss, Seife, Handtücher, weitmaschiges Gitter oder Absperrung",
+  "notizen": "Plan B\n– Regen oder Frost: Bauplan und Pflanzenkunde drinnen, gebaut wird an einem anderen Tag.\n– Keine Außenfläche: eine Wanne auf dem Hofplatz an der Hauswand im Halbschatten.\nErwartetes Ergebnis\n– Zwei Teiche mit flacher und tiefer Seite, Treppe innen und außen, drei Pflanzenarten. Tiere kommen vielleicht erst nach Wochen.\nSicherheit\n– Nur unter Aufsicht am Wasser, danach sichern. Steine knien heben, nicht werfen. Handschuhe, danach Hände waschen. Kein Wasser in den Mund.\n– Wer offene Wunden an den Händen hat, arbeitet im Schildteam.\nOrganisation\n– Volle Wannen nicht mehr verschieben. Vor Ferien und dem ersten Frost mit dem Hausmeister Wasserdienst und Winter klären.",
   "dida": {
    "exemplar": "Die Wanne steht für jedes kleine stehende Gewässer. An ihr zeigt sich die allgemeine Regel, dass ein Ort erst dann Lebensraum wird, wenn er das bietet, was seine Bewohner brauchen. Dieselbe Frage lässt sich später an Hecke, Wiese oder Nistkasten stellen.",
    "gegenwart": "Kinder im zweiten Schuljahr füllen Eimer, bauen mit Steinen und sorgen gern für ein Tier. Viele sehen Teiche nur als Fläche, auf der Enten schwimmen. Mit dem eigenen Mini-Teich bekommen sie einen Ort auf dem Schulgelände, an dem sie Woche für Woche selbst nachsehen können.",

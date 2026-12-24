@@ -95,7 +95,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Gießt Wasser in eine flache Schale und stellt daneben eine schräg gelegte Rinne mit einem Eimer darunter. Gießt in die Rinne.\nFragt: „Beides ist Wasser. Was ist hier anders?“\nSchreibt die Forscherfrage an: Macht es für Tiere einen Unterschied, ob Wasser steht oder fließt?",
+    "lehrer": "Gießt Wasser in eine flache Schale und stellt daneben eine schräg gelegte Rinne mit einem Eimer darunter. Gießt in die Rinne.\nFragt: „Beides ist Wasser. Was ist hier anders?“\nSchreibt die Forscherfrage an: Macht es für Tiere einen Unterschied, ob Wasser steht oder fließt?\nSagt: „Am Ende könnt ihr erklären, was ein Tier im fließenden Wasser können muss.“",
     "kinder": "Vergleichen: „Das eine bleibt, das andere läuft weg.“\nNennen Gewässer, die sie kennen, und sagen, ob dort das Wasser fließt.",
     "medien": [
      {
@@ -123,21 +123,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Spielt kurz „Steht oder fließt?“: nennt Gewässer, die Kinder stehen auf bei „fließt“ und setzen sich bei „steht“.\nVerteilt je Gruppe sechs Karten (Teich, See, Tümpel, Weiher, Bach, Fluss) und zwei Ringe.\nFragt: „Woran habt ihr das entschieden?“",
-    "kinder": "Spielen mit und begründen kurz.\nOrdnen die Karten in die Ringe und schreiben die Namen auf den Forscherbogen.",
+    "lehrer": "Spielt kurz „Steht oder fließt?“: zeigt auf Fotos, die Kinder stehen auf bei „fließt“ und setzen sich bei „steht“.\nVerteilt je Gruppe die sechs Gewässerkarten und zwei Ringe.\nHilft mit der Frage: „Strömt das Wasser dort die ganze Zeit in eine Richtung?“\nFragt: „Woran habt ihr das entschieden?“",
+    "kinder": "Spielen mit und begründen kurz.\nOrdnen die Karten in die Ringe und schreiben die Namen auf den Forscherbogen.\nSagen zum Beispiel: „Der See bleibt in seiner Mulde. Der Bach läuft immer weiter.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "thema",
-      "ref": "sachunterricht/gewaesser?abschnitt=spiele",
-      "name": "Steht oder fließt? Bewegungsspiel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gewässerkarten"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: sechs Gewässerkarten, zwei Ringe aus Schnur"
+      "name": "je Gruppe 2 Ringe aus Schnur"
      }
     ],
     "kommentar": "Das Sortieren legt die zwei Gruppen fest, bevor der Versuch nach ihren Folgen fragt. Die Bewegung beteiligt alle.",
@@ -174,13 +174,13 @@
       "ref": "b1"
      },
      {
-      "typ": "thema",
-      "ref": "sachunterricht/gewaesser?abschnitt=ideen",
-      "name": "Ideen zum Bachlauf nachbauen"
+      "typ": "frei",
+      "name": "Schale, Rinne, Eimer, Kanne, je 3 Korkstücke und Kiesel, Kräuter"
      },
      {
-      "typ": "frei",
-      "name": "Schale und Rinne mit Wasser, Eimer, je 3 Korkstücke, 3 Kiesel, Kräuter"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge und Merksatz"
      },
      {
       "typ": "werkz",
@@ -197,6 +197,16 @@
      "Fertig, wenn alle drei Zeilen der Tabelle ausgefüllt sind.",
      "Lest euch eine Zeile vor und prüft sie am Modell.",
      "Forscherbogen „Steht es oder fließt es?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Trägt je Gegenstand „bleibt“ oder „wird weggetragen“ ein und spricht mit den Satzanfängen „In der Schale …“ und „In der Rinne …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Trägt ganze Beobachtungen ein, löst Aufgabe 3 zur steileren Rinne und begründet die Vermutung."
+     }
     ]
    },
    {
@@ -223,8 +233,9 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild „stehend speichert, fließend transportiert“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Erst nach der Beobachtung werden Folgen für Tiere formuliert. Kurze Sätze mit Wortkasten sichern die Fachsprache, die Sternaufgaben verlangen eine Begründung.",
@@ -236,6 +247,16 @@
      "Fertig, wenn der Text voll und eine Sternaufgabe gelöst ist.",
      "Vergleicht eure Begründungen.",
      "Blatt „Leben in stehendem und fließendem Wasser“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt den Lückentext mit dem Wortkasten und löst die Aufgabe mit einem Stern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt den Lückentext und löst die Aufgaben mit zwei und drei Sternen, auch die zum Stausee."
+     }
     ]
    },
    {
@@ -252,19 +273,19 @@
     "tz": [
      3
     ],
-    "lehrer": "Fragt: „Antworte auf unsere Forscherfrage mit einem Satz.“\nLässt auf einem Zettel schreiben: „Am Wasser gehe ich nie …“ und klärt die Regeln für das nächste Erkunden.\nGibt einen Ausblick: „Als Nächstes schauen wir uns einen Bach genauer an.“",
-    "kinder": "Antworten: „Ja, weil im fließenden Wasser nicht alle bleiben können.“\nNennen eine Regel, zum Beispiel „allein“ oder „ins tiefe Wasser“.\nSagen, welches Gewässer sie erkunden möchten.",
+    "lehrer": "Fragt: „Antworte auf unsere Forscherfrage mit einem Satz mit weil.“\nLässt den Satz auf einen Zettel schreiben und liest zwei ohne Namen vor.\nFragt danach: „Was gilt, wenn wir selbst an einen Bach gehen?“ und klärt die Regeln.\nGibt einen Ausblick: „Als Nächstes schauen wir uns einen Bach genauer an.“",
+    "kinder": "Schreiben, zum Beispiel: „Ja, weil im fließenden Wasser nicht alle bleiben können.“\nNennen Regeln: „Nie allein“, „Nur an flachen Stellen“, „Nur mit Stiefeln hinein“.",
     "medien": [
      {
       "typ": "frei",
       "name": "Zettel für das Exit-Ticket"
      }
     ],
-    "kommentar": "Die Antwort auf die Forscherfrage zeigt den Lernstand. Die Regeln bereiten ein Erkunden vor, bei dem nur an flachen Stellen und nur mit Aufsicht gearbeitet wird [[tpw 46–48]]."
+    "kommentar": "Der geschriebene Satz zeigt bei jedem Kind, ob es Strömung und Lebewesen verbindet. Die Regeln bereiten ein Erkunden draußen vor, bei dem die erlebte Kraft des Wassers ernst genommen wird."
    }
   ],
-  "material": "Für die Lehrkraft: flache Schale, Rinne (etwa 1 Meter), Eimer, Kanne mit Wasser, Lappen, Satzstreifen, Zettel\nFür den Versuch: 3 Korkstücke, 3 flache Kiesel, etwas getrocknete Petersilie\nFür jede Tischgruppe: sechs Gewässerkarten mit Bild (Teich, See, Tümpel, Weiher, Bach, Fluss), zwei Ringe aus Schnur\nFür die Tafel: Wortkarten stehend, fließend, Strömung, speichern mit Bild, Satzanfänge „In der Schale …“ und „In der Rinne …“\nFür jedes Kind: Forscherbogen „Steht es oder fließt es?“ und Blatt „Leben in stehendem und fließendem Wasser“\nVorher ausprobieren: Gefälle so wählen, dass Korken mitschwimmen und die Kiesel liegen bleiben.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Unterscheidung mit Folge: Fließgewässer transportieren Wasser, stehende speichern es. Daraus folgt, was Tiere dort können müssen.\n– Zonen des Sees, Lebensräume am Bach und Gewässergüte folgen in den Stunden der Unterthemen.\n– Das Modell ist vereinfacht: Gewicht und Form entscheiden, was liegen bleibt. Echte Tiere halten sich auch mit Körperbau und Verhalten.\n\nDifferenzierung\n– Basis: Bildkarten, Satzanfänge, Wortkasten, Partnerarbeit.\n– Erweitert: stärkeres Gefälle vorhersagen, Stausee einordnen, zwei Tiere und ihre Lösung nennen.\n– Sprache: Die Wörter stehend, fließend, Strömung und speichern hängen mit Bild an der Tafel.\n\nSicherheit\n– Wasser auf dem Boden sofort aufwischen.\n– Für spätere Erkundungen: nie allein, ins Wasser nur mit Stiefeln an seichten Stellen ohne starke Strömung [[tpw 46–48]].\n\nWenn die Zeit knapp wird\n– Das Sortieren an der Tafel erledigen und nur die Aufgabe mit einem Stern lösen.",
+  "material": "1 flache Schale, 1 Rinne (etwa 1 m), 1 Eimer, 1 Kanne, Bücher zum Unterlegen, Lappen\n3 Korkstücke, 3 flache Kiesel, etwas getrocknete Petersilie\nJe Tischgruppe (6): 2 Ringe aus Schnur\n24 kleine Zettel",
+  "notizen": "Plan B\n– Zeit knapp: das Sortieren gemeinsam an der Tafel, nur die Aufgabe mit einem Stern.\n– Die Kräuter bleiben in der Rinne kleben: mehr Wasser gießen oder die Rinne steiler legen.\nErwartete Ergebnisse\n– Stehend: Teich, See, Tümpel, Weiher. Fließend: Bach, Fluss. Der Stausee zählt zu den stehenden Gewässern.\n– Schale: alles bleibt. Rinne: Korken und Kräuter treiben weg, der Kiesel bleibt liegen.\nSicherheit\n– Wasser auf dem Boden sofort aufwischen.\n– Draußen: nie allein ans Wasser, hinein nur mit Stiefeln an seichten Stellen ohne starke Strömung.\nOrganisation\n– Die Kinder sitzen so, dass alle in die Rinne sehen; drei Gießkinder wechseln sich ab.",
   "sachanalyse": "Speichern oder transportieren\n– Fließgewässer transportieren Wasser, stehende Gewässer speichern es [[tpw 10]] [[tpw 24]]\n– Im Fließgewässer wird das Wasser ständig durchmischt; Tiere und Pflanzen brauchen Anpassungen gegen die Strömung, sonst werden sie fortgespült [[tpw 10]] [[tpw 24]]\n– Viele wirbellose Kleintiere leben deshalb am Gewässergrund, im freien Wasser kommen nur gute Schwimmer zurecht [[tpw 10]] [[tpw 24]]\n– Ohne Strömung können auch schwebende Kleinstlebewesen, das Plankton, im freien Wasser leben [[tpw 10]] [[tpw 24]]\nArten von Gewässern\n– Ein See ist ein stehendes Gewässer mit einer Tiefen- oder Freiwasserzone; Weiher und Teich sind stehende Gewässer ohne Tiefenzone [[tpw 10]] [[tpw 12]] [[tpw 16]] [[tpw 21]] [[gwf 70]] [[gwf 72]]\n– Weiher sind natürlich entstanden, Teiche vom Menschen angelegt; Tümpel trocknen zeitweise aus, Stauseen sind vom Menschen angelegt [[tpw 10]] [[tpw 12]] [[tpw 16]] [[tpw 21]] [[gwf 70]] [[gwf 72]]\nBedingungen im Wasser\n– Kaltes Wasser enthält mehr Sauerstoff als warmes; ein Gebirgsbach ist kälter und sauerstoffreicher als ein Weiher [[tpw 6]] [[tpw 8]]\n– Bachforellen brauchen viel Sauerstoff und leben nur in kalten Gewässern, Karpfen kommen mit weniger zurecht [[tpw 9]]\n– Wasserläufer und Wasserlinsen werden von der Oberflächenspannung getragen [[tpw 7–8]]\nSicherheit\n– Ins Wasser nur mit Stiefeln oder wasserfesten Sandalen und nur an seichten Stellen ohne starke Strömung; Kinder nie unbeaufsichtigt lassen [[tpw 46–48]]",
   "lernvoraussetzungen": "Die Kinder kennen Gewässer aus ihrer Umgebung und haben Wörter wie Bach, Teich und See schon benutzt, ordnen sie aber nicht sicher nach stehend und fließend. Vermuten, Beobachten und Eintragen in eine Tabelle sind aus früheren Versuchen bekannt.",
   "lv": {
@@ -337,7 +358,108 @@
    "Der Schüler kann mit den Gewässerkarten richtig Teich, See, Tümpel, Weiher, Bach und Fluss den Gruppen stehend und fließend zuordnen.",
    "Der Schüler kann am Modell mit Rinne und Schale genau das Verhalten von Korken, Kiesel und getrockneten Kräutern im stehenden und im fließenden Wasser beschreiben.",
    "Der Schüler kann am Beispiel der Modellbeobachtung mit eigenen Worten begründen, warum Tiere im fließenden Wasser gut schwimmen oder sich am Grund halten müssen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die steile Rinne",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Lässt alle zuerst Aufgabe 3 vom Forscherbogen vorlesen: „Was vermutet ihr?“\nLegt die Rinne höher und lässt noch einmal gleichmäßig gießen.\nFragt: „Was bedeutet das für ein Tier in einem Gebirgsbach?“",
+   "kinder": "Vermuten, beobachten und vergleichen: „Jetzt geht alles schneller.“\nFolgern: „Dort muss man sich noch besser festhalten oder stärker schwimmen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rinne, Eimer, Kanne, Bücher zum Unterlegen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen schnell eingetragen haben. Die Kinder prüfen ihre eigene Vermutung und übertragen sie auf schnellere Bäche. Ob sich auch der Kiesel bewegt, ist offen und wird nur beobachtet."
+  },
+  "vorher": [
+   {
+    "t": "Im Probelauf das Gefälle so wählen, dass Korken und Kräuter fortschwimmen und die Kiesel liegen bleiben",
+    "tage": 2
+   },
+   {
+    "t": "Gewässerkarten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Kannen füllen, Lappen bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gewässerkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Teich: von Menschen angelegt",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/gewaesser-erkunden/dorfteich.webp"
+     },
+     {
+      "v": "See: tief, in einer Mulde",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/teich-see/bodensee-abend.webp"
+     },
+     {
+      "v": "Tümpel: trocknet manchmal aus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 46c4-12 52-14 60-2s-12 20-32 20-32-6-28-18z'/><path d='M46 50q6 4 12 0M64 46q5 3 10 0'/><path d='M6 62l14-6 6 10M98 64l8-10 10 6M14 32l8 10-4 8M104 34l-6 10 8 8'/></svg>"
+     },
+     {
+      "v": "Weiher: flach, natürlich",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/teich-see/weiher-wasserpflanzen.webp"
+     },
+     {
+      "v": "Bach: schmal, mit Gefälle",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/gewaesser/bachkaskade.webp"
+     },
+     {
+      "v": "Fluss: breit, mit Gefälle",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/bach-fluss/donau-riedlingen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge und Tafelbild",
+    "art": "text",
+    "text": "Macht es für Tiere einen Unterschied, ob Wasser steht oder fließt?\nIn der Schale …        In der Rinne …\n\nstehend: speichert Wasser\nfließend: transportiert Wasser, Strömung\nIm Bach: gut schwimmen oder am Grund bleiben"
+   }
+  ],
+  "dida": {
+   "exemplar": "Bach und Teich stehen für die zwei Grundformen oberirdischer Gewässer. An der Strömung lässt sich zeigen, wie eine Eigenschaft des Lebensraums bestimmt, was seine Bewohner können müssen. Diese Art zu fragen gilt später auch für Temperatur, Salz oder Licht.",
+   "gegenwart": "Die Kinder kennen den Bach am Weg, den Teich im Park oder einen Stausee vom Ausflug. Sie werfen Stöckchen ins Wasser und wissen, dass sie manchmal wegtreiben. Dass daran hängt, welche Tiere wo leben, ist den meisten neu.",
+   "zukunft": "Die Unterscheidung trägt die folgenden Themen zu Teich, See, Bach und Fluss. Wer die Strömung als Bedingung verstanden hat, kann später Körperbau und Verhalten von Wassertieren erklären. Auch die Frage, warum Stauwerke einen Fluss verändern, setzt hier an.",
+   "struktur": "Gefälle bringt Wasser in Bewegung, die Bewegung trägt mit, was sich nicht halten oder dagegen anschwimmen kann. Ohne Strömung können auch Schwebende bleiben. Stehende Gewässer speichern Wasser, fließende transportieren es; daraus folgen verschiedene Anforderungen an die Tiere.",
+   "zugang": "Schale und Rinne stehen nebeneinander und zeigen mit demselben Wasser zwei verschiedene Verhalten. Die Dinge darin werden als Stellvertreter für Tiere gedeutet. So wird aus dem bekannten Stöckchentreiben eine Frage nach dem Leben im Wasser.",
+   "bildung": "Die Kinder erfahren, dass ein Gewässer nicht einfach Wasser ist, sondern ein Ort mit eigenen Bedingungen, denen Lebewesen entsprechen müssen. Sie erleben, dass man das an einem kleinen Aufbau untersuchen kann, ohne Tiere zu stören. Die Kraft des Wassers lehrt zugleich Vorsicht.",
+   "reduktion": "Ausgewählt ist allein der Unterschied stehend und fließend. Zonen, Nährstoffe, Sauerstoff und Übergänge wie Moore bleiben weg. Der Kiesel bleibt liegen, weil er schwer ist, während Tiere sich festhalten oder verstecken. Diese Grenze des Modells wird benannt, die Folgerung über den Gewässergrund stimmt trotzdem.",
+   "lernaufgabe": "„Finde heraus, was in stehendem und in fließendem Wasser an seinem Platz bleibt, und sag, was ein Tier dort können muss.“ Die Kinder vermuten, beobachten und müssen dann vom Korken auf ein Lebewesen schließen. Dieser Schritt verlangt eigenes Denken und lässt sich am Aufbau überprüfen.",
+   "methodik": "Erst werden die Gewässer geordnet, damit die Wörter stehend und fließend im Versuch zur Verfügung stehen. Ein gemeinsamer Aufbau genügt, weil alle gleichzeitig dasselbe sehen sollen und die Deutung im Gespräch entsteht. Die Tiere kommen erst nach der Beobachtung, sonst würde nur Vorwissen aufgesagt.",
+   "diff": "Alle ordnen, vermuten, beobachten und füllen den Lückentext. Basis hat Fotokarten, Satzanfänge und die Ein-Stern-Aufgabe. Erweitert begründet die steilere Rinne, das Plankton und den Stausee. Die Lehrkraft entscheidet nach dem Sortieren: Wer seine Wahl schon mit der Bewegung des Wassers begründet, beginnt bei den Sternaufgaben höher.",
+   "schwierig": "Beim See denken Kinder an Zuflüsse und nennen ihn fließend: fragen, ob das Wasser dort spürbar in eine Richtung zieht. Kinder halten den Korken für einen Fisch: betonen, dass ein Fisch selbst schwimmt, der Korken nur treibt. Alle wollen gießen: nur die drei Gießkinder, die anderen haben die Tabelle.",
+   "momente": "Beim Sortieren: Begründet das Kind mit der Bewegung oder mit der Größe? Beim Vermuten: Sagt es etwas, das sich am Aufbau prüfen lässt? Beim Lückentext und der Stern-Aufgabe: Verbindet es Strömung mit Fortspülen? Der Schlusszettel zeigt, ob das „weil“ eine Bedingung des Wassers nennt."
+  }
  },
  "blaetter": [
   {
@@ -430,7 +552,7 @@
     },
     {
      "anw": "Wie verändert sich das Ergebnis, wenn die Rinne steiler liegt? Begründe.",
-     "loesung": "Die Strömung wird stärker. Dann werden mehr Dinge fortgetragen.",
+     "loesung": "Das Wasser fließt schneller. Korken und Kräuter treiben schneller weg, vielleicht bewegt sich auch der Kiesel.",
      "niveau": 3,
      "z": 2,
      "lin": "",

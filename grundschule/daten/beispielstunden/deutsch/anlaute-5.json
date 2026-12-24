@@ -138,6 +138,11 @@
      {
       "typ": "frei",
       "name": "Tafel, je Paar 6 Plättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die fünf Wörter zeigen alle Fälle: mehr Buchstaben als Laute, mehr Laute als Buchstaben, gleich viele mit anderem Klang. Die Plättchen machen die Zahl der Laute greifbar.",
@@ -189,6 +194,26 @@
      {
       "typ": "frei",
       "name": "je Gruppe: Nachrichtenkarte, A3-Blatt, Laute-Zettel, Bleistifte; Starterkarten; Richterkarte x, z, qu"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Nachrichtenkarten (verdeckt austeilen)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Laute-Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Starterkarte: zehn Zeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Richterkarte x, z, qu"
      }
     ],
     "kommentar": "Beim Erfinden muss jede Gruppe entscheiden, was ein Laut ist. Die verdeckte Nachricht sorgt dafür, dass das Entschlüsseln später eine echte Prüfung ist.",
@@ -201,6 +226,16 @@
      "Fertig, wenn jeder Laut genau ein Zeichen hat.",
      "Lest den Schlüssel: Kommt ein Zeichen doppelt vor?",
      "Schlüssel erfinden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gruppen 4 und 5 bekommen die Starterkarte mit zehn festen Zeichen und erfinden nur die Zeichen für die übrigen Laute."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gruppen 2 und 6 erfinden alle Zeichen selbst und bekommen zusätzlich die Richterkarte zu x, z und qu. Gruppen 1 und 3 erfinden alle Zeichen."
+     }
     ]
    },
    {
@@ -276,6 +311,11 @@
      {
       "typ": "frei",
       "name": "getauschte Nachrichten und Schlüssel, Klebezettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die fremde Gruppe ist der Test für das Gesetz. Jede Stolperstelle zeigt einen Laut ohne Zeichen oder ein Zeichen für zwei Laute.",
@@ -343,8 +383,8 @@
     "kommentarAp": "Jedes Kind kommt mit einem Satz zu Wort, ohne bewertet zu werden."
    }
   ],
-  "material": "Für die Klasse: je Paar 6 Plättchen, Tafel, Klebezettel\nJe Gruppe (6 Gruppen): 1 Nachrichtenkarte, 2 A3-Blätter (Schlüssel und Placemat), 2 A4-Blätter, Bleistifte, 1 Laute-Zettel mit dem Gesetz und den Zeichen-Fragen\nNachrichtenkarten: 1 „Die Hexe kocht Fischsuppe.“ · 2 „Acht Eulen schauen ins Licht.“ · 3 „Mein Fuchs lacht nicht.“ · 4 „Die Maus sucht ein Buch.“ · 5 „Ich tauche im Teich.“ · 6 „Sechs Frösche quaken leise.“\nLaute-Zettel: „1. Nachricht gedehnt sprechen. 2. Laute abtrennen. 3. Für jeden Laut ein Zeichen. 4. Kein Zeichen zweimal.“\nBasis: Starterkarte für Gruppe 4 und 5 mit zehn Zeichen: a Kreis, e Dreieck, i Strich, o Kreis mit Punkt, u Bogen, m zwei Berge, n ein Berg, l Winkel, s Schlange, t Kreuz\nErweitert: Richterkarte: „Bekommen x, z und qu eigene Zeichen? Sprecht Hexe, Zahn, Quark und begründet.“",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Geheimschrift ist nur das Werkzeug. Gelernt wird: Ein Laut kann aus mehreren Buchstaben bestehen, ein Buchstabe kann für zwei Laute stehen.\n– Immer fragen „Welcher Laut?“, nicht „Welcher Buchstabe?“.\n– Unsere Schreibung nicht als falsch darstellen. Sie zeigt auch Verwandtschaft, wie bei Hund und Hunde.\nZählrätsel (Buchstaben / Laute)\n– Schuh 5 / 2 (sch, u) · Hexe 4 / 5 (h, e, k, s, e) · Eule 4 / 3 (eu, l, e) · Fuchs 5 / 4 (f, u, k, s)\n– Vase 4 / 4, V klingt wie w. Zum Vergleich Vogel: V klingt wie f.\nLaute der Nachrichten\n– 1: d i · h e k s e · k o ch(ach) t · f i sch s u p e\n– 2: a ch(ach) t · eu l e n · sch au e n · i n s · l i ch(ich) t\n– 3: m ei n · f u k s · l a ch(ach) t · n i ch(ich) t\n– 4: d i · m au s · s u ch(ach) t · ei n · b u ch(ach)\n– 5: i ch(ich) · t au ch(ach) e · i m · t ei ch(ich)\n– 6: s e k s · f r ö sch e · k w a k e n · l ei s e\n– Die beiden e in Hexe klingen verschieden. Ob sie zwei Zeichen bekommen, darf die Gruppe entscheiden und begründen.\n– Auch das s klingt in Sechs anders als in Maus. Fällt das auf, loben und die Gruppe entscheiden lassen.\nx, z und qu\n– Sie stehen jeweils für zwei Laute (k s, t s, k w). In einer ehrlichen Lautschrift brauchen sie kein eigenes Zeichen.\nDifferenzierung\n– Basis: Gruppen 4 und 5 bekommen die Starterkarte und kurze Nachrichten. Sie erfinden nur die Zeichen für die übrigen Laute.\n– Erweitert: Gruppen 2 und 6 bekommen die Richterkarte und begründen ihre Entscheidung im Gespräch.\n– Jede Gruppe erfindet, verschlüsselt und entschlüsselt.\nWenn die Zeit knapp wird\n– Verschlüsseln auf den ersten Teil der Nachricht kürzen, Placemat weglassen und gleich im Kreis sprechen.",
+  "material": "Für die Klasse: je Paar 6 Plättchen, Tafel, Klebezettel\nJe Gruppe (6 Gruppen): 2 A3-Blätter (Schlüssel und Placemat), 2 A4-Blätter, Bleistifte",
+  "notizen": "Plan B\n– Zeit knapp: Nur den ersten Teil der Nachricht verschlüsseln, Placemat weglassen und gleich im Kreis sprechen.\n– Eine Gruppe wird mit dem Schlüssel nicht fertig: Sie bekommt die Starterkarte dazu.\nErwartete Ergebnisse\n– Zählrätsel und Lautfolgen stehen auf der Lösungskarte.\n– Immer fragen „Welcher Laut?“, nicht „Welcher Buchstabe?“.\n– Unsere Schreibung nicht als falsch darstellen. Sie zeigt auch Verwandtschaft, wie bei Hund und Hunde.\nOrganisation\n– Tausch: Gruppe 1 mit 2, 3 mit 6, 4 mit 5. Weitergegeben werden Nachricht in Geheimschrift und Schlüssel, nicht die Karte.\n– Nachrichtenkarten bleiben bis zum Schluss verdeckt.",
   "sachanalyse": "Schrift bildet Laute nicht eins zu eins ab\n– Manche Laute werden mit mehreren Buchstaben geschrieben, etwa sch und au [[senbjs05 15]]\n– Ein x steht für die beiden Laute k und s [[senbjs05 26]]\n– Bei v, sp, st und qu verrät der Klang nicht, wie man schreibt [[senbjs05 26]]\n– Es zählt, was man hört: Wer am Ende von Ofen nur Ofn hört, also drei Laute, hat recht [[forster 62]]\n– Die Schrift gibt Laute wieder, und Kinder entdecken das leichter, wenn sie Sprache in Silben und Laute zerlegen können [[scheer06 514–515]]\n– Das Hören einzelner Laute bildet sich meist erst im Umgang mit der Schrift ganz aus [[forster 8]]\nSprachen untersuchen\n– Kinder untersuchen Laute und Silben und lernen Begriffe wie Selbstlaut, Zwielaut und Mitlaut [[lpdlsa26 23]]\n– Wörter und Satzbau verschiedener Sprachen lassen sich vergleichen, auch wenn die Lehrkraft die Sprachen nicht spricht [[bredth21 1–3]]\n– Jede Sprache hat eigene Laute, deshalb schreibt man Tierrufe je nach Sprache verschieden [[duotier]]",
   "lernvoraussetzungen": "Die Kinder lesen und schreiben sicher, kennen Selbstlaute, Mitlaute und Zwielaute und haben schon Wörter in Laute zerlegt. In Vierergruppen können sie Aufgaben verteilen und Einigungen finden.",
   "lv": {
@@ -417,7 +457,146 @@
    "Die Schülerinnen und Schüler können mit selbst erfundenen Zeichen in der Gruppe lautgetreu eine Nachricht verschlüsseln.",
    "Die Schülerinnen und Schüler können beim Entschlüsseln einer fremden Nachricht genau fehlende oder doppelte Zeichen im Schlüssel ermitteln.",
    "Die Schülerinnen und Schüler können im Gespräch über die ehrlichste Schrift mit je einem Beispiel Vorteile und Nachteile einer Schrift mit einem Zeichen je Laut abwägen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Nachrichtenkarten (verdeckt austeilen)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gruppe 1: Die Hexe kocht Fischsuppe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 2: Acht Eulen schauen ins Licht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 3: Mein Fuchs lacht nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 4: Die Maus sucht ein Buch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 5: Ich tauche im Teich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 6: Sechs Frösche quaken leise.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Laute-Zettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Nachricht gedehnt sprechen.\n2. Laute abtrennen.\n3. Für jeden Laut ein Zeichen.\n4. Kein Zeichen zweimal.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Starterkarte: zehn Zeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "a  ○     e  △\ni  |     o  ⊙\nu  ∪     m  ∧∧\nn  ∧     l  ∟\ns  ~     t  +",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Richterkarte x, z, qu",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Bekommen x, z und qu eigene Zeichen?\nSprecht Hexe, Zahn, Quark.\nBegründet.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Gesetz der ehrlichsten Schrift: Für jeden Laut genau ein Zeichen.\n\nZählrätsel (Buchstaben / Laute)\nSchuh 5 / 2 (sch, u)\nHexe 4 / 5 (h, e, k, s, e)\nEule 4 / 3 (eu, l, e)\nFuchs 5 / 4 (f, u, k, s)\nVase 4 / 4, V klingt wie w. Bei Vogel klingt V wie f.\n\nLaute der Nachrichten\n1: d i · h e k s e · k o ch(ach) t · f i sch s u p e\n2: a ch(ach) t · eu l e n · sch au e n · i n s · l i ch(ich) t\n3: m ei n · f u k s · l a ch(ach) t · n i ch(ich) t\n4: d i · m au s · s u ch(ach) t · ei n · b u ch(ach)\n5: i ch(ich) · t au ch(ach) e · i m · t ei ch(ich)\n6: s e k s · f r ö sch e · k w a k e n · l ei s e\n\nDie beiden e in Hexe und das s in Sechs und Maus klingen verschieden. Die Gruppe darf zwei Zeichen vergeben und begründet das.\nx, z und qu stehen jeweils für zwei Laute und brauchen in dieser Schrift kein eigenes Zeichen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Nachrichtenkarten, Laute-Zettel, Starter- und Richterkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Sechs Vierergruppen festlegen und A3- und A4-Blätter je Gruppe zusammenlegen",
+    "tage": 1
+   },
+   {
+    "t": "Selbst einmal alle sechs Nachrichten Laut für Laut sprechen (Lösungskarte)",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zauberei mit einem Zeichen",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernwerkstatt",
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Schreibt in eurer Schrift ‚Maus‘. Ändert jetzt genau ein Zeichen, sodass ein neues Wort entsteht. Die Nachbargruppe liest beide.“\nFragt: „Wie viele neue Wörter schafft ihr mit je einem Zeichen? Ginge das mit unseren Buchstaben genauso?“",
+   "kinder": "Schreiben „Maus“ mit drei Zeichen und tauschen eines: Haus, Laus, raus.\nDie Nachbargruppe liest mit dem Schlüssel.\nVergleichen: „Bei uns sind es vier Buchstaben, aber drei Laute.“",
+   "medien": [],
+   "kommentar": "Am Austausch eines Zeichens wird sichtbar, dass jeder Laut die Bedeutung tragen kann. Lohnt sich für Gruppen, die ihre Nachricht früh entschlüsselt haben.",
+   "kommentarAp": "Kurze Aufgaben mit schnellem Erfolg geben nach dem Gespräch noch einmal Schwung."
+  },
+  "dida": {
+   "exemplar": "Die erfundene Schrift steht für jede Lautschrift und Alphabetschrift: Man muss festlegen, welche Laute man unterscheidet und welches Zeichen wofür gilt. An den Schwierigkeiten dabei wird sichtbar, welche Entscheidungen auch in unserer Schreibung stecken.",
+   "gegenwart": "Geheimschriften aus Rätseln und Spielen sind vielen Kindern vertraut. Beim Schreiben begegnen ihnen täglich Wörter, die anders geschrieben als gesprochen werden. Heute dürfen sie prüfen, ob es anders besser ginge.",
+   "zukunft": "Laute von Buchstaben zu trennen hilft beim Erlernen der englischen Aussprache und beim Nachschlagen in der Lautschrift eines Wörterbuchs. Der Blick auf Hund und Hunde bereitet das Ableiten als Rechtschreibstrategie vor.",
+   "struktur": "Ein Laut, ein Zeichen: Verletzt man die erste Hälfte, fehlt beim Lesen etwas, verletzt man die zweite, wird die Nachricht mehrdeutig. Unsere Schrift weicht in beide Richtungen ab, gewinnt dafür aber, dass verwandte Wörter ähnlich aussehen.",
+   "zugang": "Das Zählrätsel stellt eine Frage, bei der die Antworten in der Klasse auseinandergehen. Die Geheimschrift macht aus der Lautanalyse ein Bauproblem mit Gegenprobe: Versteht die andere Gruppe die Nachricht oder nicht?",
+   "reduktion": "Vereinbart wird, lang und kurz gleich zu schreiben und auf Großschreibung zu verzichten. Feine Klangunterschiede wie beim e dürfen, müssen aber nicht beachtet werden. So bleibt die Aufgabe in einer Doppelstunde lösbar und behauptet trotzdem keine vollständige Lautschrift.",
+   "methodik": "Erst wird gezählt, dann ein Gesetz vereinbart und dann gebaut, damit jede Gruppe dieselbe Messlatte hat. Die Probe übernimmt eine fremde Gruppe, weil die Erfinder ihre Nachricht auch mit Lücken lesen könnten. Das Urteil über unsere Schrift kommt erst nach der eigenen Erfahrung.",
+   "diff": "Alle erfinden, verschlüsseln und entschlüsseln. Basis: Starterkarte mit zehn Zeichen. Erweitert: eigener Schlüssel und Richterkarte. Die Lehrkraft gibt die Starterkarte auch jeder anderen Gruppe, die nach acht Minuten weniger als fünf Zeichen hat.",
+   "schwierig": "Die Gruppe ersetzt Buchstabe für Buchstabe: das Wort Schuh sprechen und die Laute an Fingern zählen lassen. Zeichen werden zu aufwendig oder ähneln sich: nebeneinander an die Tafel zeichnen und prüfen. Der Streit um ein Zeichen kostet Zeit: Jedes Kind entscheidet über seine eigenen Laute."
+  }
  },
  "blaetter": []
 }

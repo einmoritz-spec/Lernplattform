@@ -227,7 +227,7 @@
      2,
      3
     ],
-    "lehrer": "Zeigt: Die Schere bleibt ruhig, das Papier dreht sich. Geschnitten wird auf dem Strich.\nMacht nach dem ersten Fisch vor: Schablone auflegen. „Wo schaut Papier heraus? Wo fehlt etwas?“\nSagt: „Verbessere einen Fisch. Du darfst nachschneiden oder neu anreißen.“\nSammelt nach elf Minuten die Schnipsel in einer Kiste.",
+    "lehrer": "Zeigt: Die Schere bleibt ruhig, das Papier dreht sich. Geschnitten wird auf dem Strich.\nMacht nach dem ersten Fisch vor: Schablone auflegen. „Wo schaut Papier heraus? Wo fehlt etwas?“\nSagt: „Verbessere einen Fisch. Du darfst nachschneiden oder neu anreißen.“\nLässt nach elf Minuten Schnipsel in die Restekiste und Scheren zurücklegen.",
     "kinder": "Schneiden auf dem Strich und drehen das Papier.\nLegen die Schablone auf jeden Fisch und zeigen dem Partnerkind eine Stelle.\nSchneiden nach oder reißen einen neuen Fisch an.\nWerfen große Reste in die Restekiste.",
     "medien": [
      {
@@ -277,8 +277,8 @@
      3,
      4
     ],
-    "lehrer": "Legt ein großes blaues Papier in die Mitte: „Jeder Fisch bekommt seinen Platz. Alle schwimmen nach links.“\nLässt die Tischgruppen nacheinander kleben und ihre Fische zählen.\nZeigt zwei Fische nebeneinander: „Warum sehen so viele gleich aus? Was haben eure Hände gemacht?“\nDaumenprobe: „Ich kann eine Schablone festhalten und dicht umfahren.“\nHängt den Schwarm ans Fenster.",
-    "kinder": "Kleben ihre Fische mit einem Klebepunkt auf und zählen je Tisch, zum Beispiel „zwölf“.\nSagen: „Meine Hand muss fest drücken“, „Der Stift muss ganz nah bleiben“.\nZeigen mit dem Daumen.",
+    "lehrer": "Legt ein großes blaues Papier in die Mitte: „Jeder Fisch bekommt seinen Platz. Alle schwimmen nach links.“\nSagt: „Jedes Kind schickt seinen besten Fisch in den Schwarm.“ Lässt je vier Kinder gleichzeitig kleben und zählt mit der Klasse bis 24. Die anderen Fische gehen mit nach Hause.\nZeigt zwei Fische nebeneinander: „Warum sehen so viele gleich aus? Was haben eure Hände gemacht?“\nDaumenprobe: „Ich kann eine Schablone festhalten und dicht umfahren.“\nHängt den Schwarm ans Fenster.",
+    "kinder": "Suchen ihren besten Fisch aus, kleben ihn mit einem Klebepunkt auf und zählen mit.\nSagen: „Meine Hand muss fest drücken“, „Der Stift muss ganz nah bleiben“.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
@@ -288,9 +288,9 @@
     "kommentar": "Im Schwarm zählt jeder Fisch, auch ein schiefer. Die Frage nach den Händen holt den Kern zurück."
    }
   ],
-  "material": "Schablonen aus dicker Pappe (Graupappe): je Kind 1; etwa 8 große (10 × 6 cm) mit Flaschendeckel als Griff und kleinem Knetpunkt unten, 20 kleine (8 × 4,5 cm); 1 sehr große für die Tafel\nJe Kind: 1 Tonpapier A5 in einer Fischfarbe, 1 weicher Bleistift, 1 Kinderschere\n6 Restekisten, Klebestifte, 1 blaues Plakat, 1 Plakat und 1 dicker Stift für den Einstieg, Magnete",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Gleiche Formen entstehen nur, wenn eine Hand die Schablone festhält und der Stift dicht am Rand bleibt.\n– Gemessen wird nicht. Zahlen in Zentimetern kommen nicht vor.\nDifferenzierung\n– Basis: große Schablone mit Griff und Knetpunkt, drei Fische.\n– Erweitert: kleine Schablone, sechs Fische auf einem Blatt durch geschicktes Anlegen.\n– Beide prüfen durch Auflegen und kleben ihre Fische in den Schwarm.\nRechnung zum Platz\n– Auf A5 passen vier große oder sechs kleine Fische auch dann, wenn jeder ein ganzes Rechteck braucht.\nSicherheit\n– Schere nur am Platz, Spitze weg vom Körper, beim Weitergeben geschlossen am Griff anbieten.\nWenn die Zeit knapp wird\n– Jedes Kind schneidet nur zwei Fische aus. Den Rest nimmt es mit nach Hause oder schneidet später.\nWer früher fertig ist\n– Malt Schuppen oder reißt aus den Resten kleine Fische an.",
-  "sachanalyse": "Anreißen mit Schablone\n– Eine Handreichung schlägt Schablonen für Lernende mit feinmotorischen Schwierigkeiten vor [[swk 13]]\n– Die Schablonen werden dort vorab angefertigt und den Lernenden bereitgestellt [[swk 13]]\n– Zum Anzeichnen von Linien im Inneren wird der Schablonenrand in diesem Beispiel eingeschnitten [[swk 13]]\n– Wer Anreißen und Schneiden schon beherrscht, kann nach derselben Handreichung auch ohne Schablone arbeiten [[swk 13]]\nPrüfen gehört dazu\n– Bei einer Arbeit nach Anleitung sollen Lernende regelmäßig nachsehen, ob sie richtig gearbeitet haben [[swk 12]]\n– Beim Wasserrad der Handreichung wird der Anriss vor dem Sägen mit einer Schablone geprüft [[swk 22]]\n– Beim Labyrinth der Handreichung dienen je nach Werkstück Filzstift oder Bleistift zum Anreißen [[swk 22, 31, 33]]\nAm Anfang jeder Fertigung\n– In den Arbeitsabläufen der Handreichung stehen Messen und Anreißen vor den anderen Schritten [[swk 22, 31, 33]]",
+  "material": "Schablonen aus Graupappe: je Kind 1; etwa 8 große (10 × 6 cm) mit Flaschendeckel als Griff und Knetpunkt, etwa 20 kleine (8 × 4,5 cm), 1 sehr große für die Tafel\nJe Kind: 1 Tonpapier A5 in einer Fischfarbe, 1 weicher Bleistift, 1 Kinderschere\n6 Restekisten, Klebestifte, 1 blaues Plakat, 1 weißes Plakat, 1 dicker Stift, Magnete",
+  "notizen": "Erwartete Ergebnisse\n– Jedes Kind hat drei Fische angerissen, ausgeschnitten und geprüft. Kleine Abweichungen sind in Ordnung.\n– Auf A5 passen vier große oder sechs kleine Fische.\n\nSicherheit\n– Schere nur am Platz. Beim Weitergeben ist sie geschlossen, der Griff zeigt zum anderen.\n\nOrganisation\n– Die große Schablone mit Griff bekommt, wer beim Fingerfahren rutscht.\n– Wer früher fertig ist, malt Schuppen oder reißt aus Resten kleine Fische an.\n\nPlan B\n– Wird die Zeit knapp, schneidet jedes Kind nur zwei Fische aus.\n– Ist kein Platz am Fenster, hängt der Schwarm an der Tafel oder Tür.",
+  "sachanalyse": "Anreißen mit Schablone\n– Für Lernende mit feinmotorischen Schwierigkeiten bietet eine Handreichung Schablonen an [[swk 13]]\n– Die kreisförmige Schablone wird dort vorab angefertigt [[swk 13]]\n– Ihr Rand wird zum Anzeichnen der Spielfeldlinien eingeschnitten [[swk 13]]\n– Wer Messen, Anreißen und Schneiden beherrscht, reißt in diesem Beispiel die quadratische Grundform an [[swk 13]]\nPrüfen gehört dazu\n– Bei einer Arbeit nach Anleitung sollen Lernende regelmäßig nachsehen, ob sie richtig gearbeitet haben [[swk 12]]\n– Beim Wasserrad der Handreichung wird der Anriss vor dem Sägen mit einer Schablone geprüft [[swk 22]]\n– Beim Labyrinth der Handreichung dienen je nach Werkstück Filzstift oder Bleistift zum Anreißen [[swk 22, 31, 33]]\nAm Anfang jeder Fertigung\n– In den Arbeitsabläufen der Handreichung stehen Messen und Anreißen vor den anderen Schritten [[swk 22, 31, 33]]",
   "lernvoraussetzungen": "Die Kinder halten Stift und Schere sicher genug, um einer Linie zu folgen. Lesen ist nicht nötig. Sie können Formen vergleichen und „gleich“ und „nicht gleich“ unterscheiden.",
   "lv": {
    "vw": [
@@ -375,12 +375,12 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Haltehand: fest drücken",
+      "v": "Haltehand",
       "r": "",
       "bild": "zeichen:fuehlen"
      },
      {
-      "v": "Stifthand: dicht am Rand",
+      "v": "Stifthand",
       "r": "",
       "bild": "zeichen:schreiben"
      }
@@ -395,12 +395,12 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Auflegen: Schaut etwas heraus?",
+      "v": "Auflegen",
       "r": "",
       "bild": "zeichen:lupe"
      },
      {
-      "v": "Nachschneiden oder neu anreißen",
+      "v": "Schneiden",
       "r": "",
       "bild": "zeichen:schneiden"
      }
@@ -412,7 +412,42 @@
    "Die Schülerinnen und Schüler können mit der Schablone auf Tonpapier mit ruhiger Haltehand und dem Stift dicht am Rand drei Fische anreißen.",
    "Die Schülerinnen und Schüler können durch Auflegen der Schablone ehrlich den eigenen Fisch prüfen.",
    "Die Schülerinnen und Schüler können am Fischschwarm mit einem eigenen Satz erklären, warum die Fische nur mit einer festen Haltehand gleich werden."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Spiegelfische",
+   "min": 6,
+   "soz": [
+    "ea"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Zeigt einen Fisch an der Tafel und dreht die Schablone um: „Schaffst du einen Fisch, der zur anderen Seite schwimmt?“\nSagt: „Erst umdrehen, dann Haltehand, dann Stift. Lege danach die Schablone auf.“",
+   "kinder": "Drehen die Schablone um, reißen auf einem Rest einen Fisch an und prüfen durch Auflegen.\nZeigen dem Nachbarkind zwei Fische, die sich anschauen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tonpapierreste, Schablone, Bleistift"
+    }
+   ],
+   "kommentar": "Für Kinder, die vor der Reflexion fertig sind. Die umgedrehte Schablone zeigt, dass sie die Form auf beiden Seiten weitergibt, und verlangt noch einmal den festen Halt."
+  },
+  "dida": {
+   "exemplar": "Der Fisch steht für jede Form, die mehrfach gleich gebraucht wird. Schablone festhalten, dicht umfahren und durch Auflegen prüfen trägt auch beim Anreißen von Baumschmuck, Spielfiguren oder Stoffteilen.",
+   "gegenwart": "Erstklässler umfahren gern ihre Hand, ein Glas oder eine Ausstechform und wundern sich über Zacken. Sie erleben dabei selbst, dass die Form wegrutscht. Die Fische greifen genau dieses Erlebnis auf.",
+   "zukunft": "In Klasse 2 messen und reißen die Kinder mit dem Stahlmaßstab an, später mit dem Anschlagwinkel. Dabei hält wieder eine Hand das Werkzeug fest, während die andere zeichnet. Auch das Nachprüfen nach dem Anzeichnen begleitet jede spätere Fertigung.",
+   "struktur": "Gleich werden die Fische nur, wenn Schablone und Papier sich nicht gegeneinander bewegen und die Stiftspitze überall am Rand bleibt. Die Schablone gibt die Form, die Haltehand sichert die Lage, die Stifthand überträgt. Beim Auflegen wird dieselbe Schablone zur Prüfung.",
+   "zugang": "Die Lehrkraft macht zwei Umrisse, einen fest und einen wackelnd. Der schiefe Fisch bringt die Kinder zum Lachen und zur Frage, was die andere Hand getan hat. Haltehand und Stifthand geben der Antwort Namen, die man zeigen kann.",
+   "reduktion": "Gemessen wird nicht, und das sparsame Anordnen bleibt ein Angebot für schnelle Kinder. Nur eine Form wird verwendet. Fast gleich genügt als Ziel, denn eine Bleistiftlinie um eine Pappschablone wird nie genau deckungsgleich.",
+   "methodik": "Vor dem Stift fährt der Finger um die Schablone, so üben die Kinder den Weg ohne Fehlerspur. Jedes Kind arbeitet allein, weil beide eigenen Hände zusammenwirken sollen und ein haltendes Partnerkind genau das abnehmen würde. Die mündlichen Aufträge mit zwei Bildkarten ersetzen ein Arbeitsblatt, das die Kinder nicht lesen könnten.",
+   "diff": "Alle reißen an, schneiden, legen auf und geben einen Fisch in den Schwarm. Die Basis hat die große Schablone mit Griff und Knetpunkt, Erweitert die kleine und soll sechs Fische unterbringen. Rutscht beim Fingerfahren die Schablone, tauscht die Lehrkraft sofort gegen die große.",
+   "schwierig": "Die Stiftspitze wandert unter oder weg vom Rand: Den Stift fast senkrecht halten und an die Pappe lehnen. An den Schwanzspitzen setzen Kinder ab: Die Haltehand bleibt liegen, das Papier darf sich nicht drehen. Beim Schneiden wird nach innen abgekürzt: Das Papier drehen und auf dem Strich bleiben."
+  }
  },
  "blaetter": []
 }

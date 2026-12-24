@@ -133,8 +133,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Erzählt: „Fünf Kinder wollen zum Tanz. Zum Tanzen braucht man immer zwei. Kann jedes mittanzen?“\nLässt fünf Kinder in die Mitte kommen und Paare bilden.\nFragt: „Was ist passiert?“ Zeigt auf das Kind ohne Partner: „Eins bleibt allein. Wie fühlt sich das an, und was können wir tun?“\nSagt: „Heute prüfen wir viele Zahlen: Finden alle einen Partner?“\nZeigt die Zeichenkarten: Beide Arme hoch heißt „alle haben Partner“. Ein Arm zeigt auf das Kind heißt „eins allein“.",
-    "kinder": "Vermuten: „Nein, einer fehlt.“\nStellen sich zu zweit nebeneinander, ein Kind bleibt übrig.\nSchlagen vor: „Noch ein Kind dazuholen“ oder „Zu dritt tanzen“.\nProben die beiden Zeichen.",
+    "lehrer": "Erzählt: „Fünf Kinder wollen zum Tanz. Zum Tanzen braucht man immer zwei. Kann jedes mittanzen?“\nLässt vier Kinder in die Mitte kommen und stellt sich als Fünfte dazu. Die vier bilden Paare, sie selbst bleibt allein.\nFragt: „Was ist passiert? Bei fünf bleibt immer einer übrig. Liegt das an mir oder an der Fünf?“\nSagt: „Heute prüfen wir viele Zahlen: Finden alle einen Partner?“\nZeigt die Zeichenkarten: Beide Arme hoch heißt „alle haben Partner“. Ein Arm zeigt auf das Kind heißt „eins allein“.",
+    "kinder": "Vermuten: „Nein, einer fehlt.“\nVier Kinder stellen sich zu zweit nebeneinander, die Lehrkraft bleibt ohne Partner.\nSagen: „An der Fünf. Noch ein Kind dazu, dann geht es.“\nProben die beiden Zeichen.",
     "medien": [
      {
       "typ": "karten",
@@ -142,7 +142,7 @@
       "name": "Zeichenkarten"
      }
     ],
-    "kommentar": "Die Zahl 5 steht als Kinder im Raum. Das übrig gebliebene Kind macht das Ungerade für alle sichtbar, bevor das Wort fällt."
+    "kommentar": "Die Zahl 5 steht als Personen im Raum. Weil die Lehrkraft übrig bleibt, wird kein Kind als übrig vorgeführt, und die Frage richtet sich auf die Zahl."
    },
    {
     "phase": "Stopp und Paare",
@@ -206,7 +206,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt am Stuhlkreis: „Immer zwei Würfel nebeneinander, Stockwerk auf Stockwerk. Ein einzelner kommt oben drauf.“ Baut die 5.\nTeilt in zwei Halbklassen mit je sechs Paaren. Jedes Paar bekommt zwei Punktkarten: in jeder Halbklasse 1 und 8, 2 und 7, 3 und 6, 4 und 5, 9 und 11, 10 und 12.\nGeht herum: „Hat jeder Würfel einen Nachbarn?“\nStellt für schnelle Paare die Frage: „Was passiert, wenn man zwei Türme mit einem einzelnen Würfel zusammenschiebt?“",
+    "lehrer": "Zeigt am Stuhlkreis: „Immer zwei Würfel nebeneinander, Stockwerk auf Stockwerk. Ein einzelner kommt oben drauf.“ Baut die 5.\nTeilt in zwei Halbklassen mit je sechs Paaren. Jedes Paar bekommt zwei Punktkarten: in jeder Halbklasse 1 und 8, 2 und 7, 3 und 6, 4 und 5, 9 und 11, 10 und 12.\nGeht herum: „Hat jeder Würfel einen Nachbarn?“\nBittet die Paare mit 11 und 12, diese Türme unter den Tisch zu stellen: „Die kommen am Schluss.“\nStellt für schnelle Paare die Frage: „Was passiert, wenn man zwei Türme mit einem einzelnen Würfel zusammenschiebt?“",
     "kinder": "Zählen die Punkte, bauen den Turm Stockwerk für Stockwerk.\nEin Kind reicht die Würfel, das andere steckt, beim zweiten Turm tauschen sie.\nZählen in Zweierschritten: „2, 4, 6“.\nSchnelle Paare bauen 3 und 5 und schieben sie zusammen: „Jetzt haben die zwei Einzelnen sich gefunden!“",
     "medien": [
      {
@@ -255,7 +255,7 @@
      3
     ],
     "lehrer": "Legt zwei Seile auf den Boden, eines je Halbklasse. Lässt die Türme in der Reihenfolge 1 bis 10 dahinter stellen, die Karte davor.\nSchweigt kurz und zeigt abwechselnd auf 1, 2, 3, 4.\nFragt: „Was fällt euch auf?“\nLegt auf jeden Turm mit Einzelwürfel einen roten Punkt. Fragt: „Wie heißen die Zahlen ohne Punkt?“",
-    "kinder": "Stellen die Türme an ihre Stelle.\nEntdecken: „Immer abwechselnd: rot, nichts, rot, nichts.“\nNennen: „2, 4, 6, 8, 10 sind gerade. 1, 3, 5, 7, 9 sind ungerade.“",
+    "kinder": "Stellen die Türme von 1 bis 10 an ihre Stelle.\nEntdecken: „Immer abwechselnd: rot, nichts, rot, nichts.“\nNennen: „2, 4, 6, 8, 10 sind gerade. 1, 3, 5, 7, 9 sind ungerade.“",
     "medien": [
      {
       "typ": "frei",
@@ -280,7 +280,7 @@
      4
     ],
     "lehrer": "Zeigt auf das Ende der Leine: „Die 11 fehlt noch. Allein denken: Bleibt jemand allein?“\nLässt zu zweit erzählen und zeigen.\nHolt den 11er-Turm der schnellen Paare: „Schaut hin. Wer hat recht?“\nFragt: „Und die 12?“\nDaumenprobe: „Ich weiß, was gerade und ungerade heißt.“",
-    "kinder": "Denken, flüstern mit dem Nachbarkind: „Ungerade, weil nach 10 wieder rot kommt.“\nZeigen den einzelnen Würfel: „Der hat keinen Partner.“\nSagen bei 12: „Gerade, alle haben Partner.“\nZeigen den Daumen.",
+    "kinder": "Denken, flüstern mit dem Nachbarkind: „Ungerade, weil nach 10 wieder rot kommt.“\nPrüfen am versteckten Turm, zeigen den einzelnen Würfel: „Der hat keinen Partner.“\nSagen bei 12: „Gerade, alle haben Partner.“\nZeigen den Daumen.",
     "medien": [
      {
       "typ": "frei",
@@ -316,7 +316,7 @@
    "kommentar": "Die Kinder wenden die Frage auf die eigene Klasse an und erleben, dass eins dazu aus gerade ungerade macht. Lohnt sich vor dem Gang in die Pause."
   },
   "material": "1 Trommel oder Tamburin, freie Fläche\nSteckwürfel: 200 Stück (je Halbklasse 100)\n2 Seile von etwa 3 m Länge\n10 rote Klebepunkte je Halbklasse\nTafel für die zwei Seiten „alle haben Partner“ und „eins allein“",
-  "notizen": "Plan B\n– Kein Platz: Das Spiel im Stuhlkreis mit Aufstehen und Nebeneinanderstellen durchführen.\n– Zeit knapp: Runden 8 und 10 weglassen, 9 behalten.\n– Weniger als 24 Kinder: Prüferzahl ändert sich, die Ergebnisse gerade und ungerade bleiben gleich.\nErwartetes Ergebnis\n– Gerade: 2, 4, 6, 8, 10, 12. Ungerade: 1, 3, 5, 7, 9, 11. Zwei ungerade Türme zusammen ergeben einen geraden (3 + 5 = 8).\nSicherheit\n– Gehen statt rennen. Niemand wird als „übrig“ bezeichnet, das Kind ohne Partner ist Prüfer oder Zeigekind.",
+  "notizen": "Plan B\n– Kein Platz: Das Spiel im Stuhlkreis mit Aufstehen und Nebeneinanderstellen durchführen.\n– Zeit knapp: Runden 8 und 10 weglassen, 9 behalten.\n– Andere Kinderzahl: Die Zahl der Prüfer ändert sich, gerade und ungerade bleiben gleich.\nErwartete Ergebnisse\n– Gerade: 2, 4, 6, 8, 10, 12. Ungerade: 1, 3, 5, 7, 9, 11. Zwei ungerade Türme zusammen ergeben einen geraden (3 + 5 = 8).\nSicherheit\n– Gehen statt rennen. Niemand wird als „übrig“ bezeichnet, wer keine Gruppe findet, ist Prüfer.",
   "sachanalyse": "Teilen ohne Rest\n– Eine Menge in Päckchen zu verteilen gelingt nur manchmal vollständig: Fünfernetze lassen bei 18 Walnüssen 3 übrig [[padbue15 16–17]]\n– Ob eine Zahl aufgeht, lässt sich als Frage nach dem Rest oder nach einer Malaufgabe stellen [[padbue15 17]]\n– Aus Sicht der Vielfachen ist 3 Teiler von 12, weil 12 ein Vielfaches von 3 ist [[padbue15 41]]\n– Später hilft die letzte Ziffer: Sie zeigt die Teilbarkeit durch 2, weil 10 durch 2 teilbar ist [[padbue15 109–113, 116]]\nAnzahlen sehen und zählen\n– Beim Abzählen bekommt jedes Ding genau ein Zahlwort, das letzte nennt die Anzahl [[pkazlh 1]]\n– Zählen in Zweierschritten gehört zu den wichtigen Zählfertigkeiten [[pkazlh 1]]\n– Strukturen helfen, größere Anzahlen ohne Abzählen zu erfassen [[pkarsv 22]]\n– Handeln am Material kann allmählich durch Vorstellen abgelöst werden [[pkarsv 50–51]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 12 und können eine Zahl als Anzahl darstellen. Lesen ist nicht nötig. Sich zu zweit aufstellen und im Raum auf ein Signal hin stehen bleiben ist eingeübt.",
   "lv": {
@@ -518,7 +518,7 @@
    "gegenwart": "Erstklässler stellen sich in Zweierreihen an, teilen Spielkarten zu zweit auf und merken sofort, wenn einer übrig bleibt. Gerade und ungerade sind für sie bisher ein Ärgernis, noch keine Eigenschaft von Zahlen.",
    "zukunft": "Aus dem Wechsel an der Leine wird die Zweierreihe des Einmaleins. In Klasse 4 lernen die Kinder, warum die letzte Ziffer bei der Teilbarkeit durch 2 entscheidet, und dafür brauchen sie die hier gewonnene Vorstellung von Zweiern und dem einen, der übrig ist.",
    "struktur": "Jede Anzahl lässt sich in Zweier legen und hat entweder keinen oder genau einen Würfel übrig. Von Zahl zu Zahl wechselt dieser Zustand, weil ein Würfel dazukommt. Zwei Einzelne zusammen bilden ein neues Paar.",
-   "zugang": "Der Tanz mit fünf Kindern macht das Problem körperlich und emotional spürbar. Die Kinder sind selbst die Zählobjekte. Erst danach liegt dieselbe Beobachtung in Würfeln vor, die man ansehen und nebeneinanderstellen kann.",
+   "zugang": "Beim Tanz mit fünf Personen bleibt eine übrig, auch wenn getauscht wird. So richtet sich die Frage auf die Zahl. Die Kinder sind zuerst selbst die Zählobjekte, danach liegt dieselbe Beobachtung in Würfeln vor, die man ansehen und nebeneinanderstellen kann.",
    "reduktion": "Nur der Teiler 2 und Anzahlen bis 12. Die Null, die Teilbarkeit größerer Zahlen und die Regel zur letzten Ziffer fehlen. Die Wörter gerade und ungerade werden an der Handlung eingeführt, nicht definiert.",
    "methodik": "Erst der Körper, dann der Würfel, dann die Leine. Die Reihenfolge führt von einzelnen Spielrunden zu einer geordneten Darstellung, an der erst das Muster entsteht. Ein Arbeitsblatt mit Ankreuzen wäre zu früh, weil die Kinder noch nicht sicher lesen und die Paare selbst bilden sollen.",
    "diff": "Alle spielen, bauen und entdecken. Basis baut bis 8 und zählt in Zweierschritten. Erweitert baut 9 bis 12, verbindet zwei ungerade Türme und sagt vorher, was passiert. Die Lehrkraft gibt die Karten beim Verteilen, nachdem sie im Spiel die sicheren Zähler gesehen hat.",

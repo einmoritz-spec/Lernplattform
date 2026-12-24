@@ -140,11 +140,12 @@
       "name": "freie Fläche für zwei Gruppen"
      },
      {
-      "typ": "frei",
-      "name": "Tafel für die Rechtecke der 12"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Kinder sind selbst die Plättchen und erleben, was „ohne Rest“ heißt: Niemand steht allein. Aus Quadraten oder Plättchen Rechtecke zu legen ist ein Weg, Primzahlen einzuführen [[padbue15 39–43]]. Zwei Gruppen halten die Wartezeit klein. Der Begriff Teiler kommt erst, wenn die Seitenlängen schon zu sehen sind."
+    "kommentar": "Als lebende Plättchen erleben die Kinder, was „ohne Rest“ heißt: Niemand steht allein. Der Begriff Teiler kommt erst, wenn die Seitenlängen zu sehen sind."
    },
    {
     "phase": "Hinführung",
@@ -170,7 +171,7 @@
       "name": "Tafelspalte „Nur eine Reihe?“"
      }
     ],
-    "kommentar": "Ein einziges Kind mehr oder weniger ändert alles. Dieser Widerspruch zur 12 erzeugt die Forscherfrage. Die erwartete Vermutung „alle ungeraden Zahlen“ bleibt stehen, weil die Kinder sie später selbst an der 9 und der 15 widerlegen können."
+    "kommentar": "Ein Kind mehr oder weniger ändert alles, dieser Widerspruch zur 12 erzeugt die Forscherfrage. Die Vermutung „alle ungeraden Zahlen“ bleibt stehen, weil die Kinder sie später selbst an der 9 widerlegen können."
    },
    {
     "phase": "Bearbeitungsphase",
@@ -193,23 +194,26 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "12 Umschläge mit 24 Zahlenblättern"
+      "name": "12 Umschläge mit Zahlenblättern, Plättchen, Lineal, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielkarten"
      },
      {
       "typ": "frei",
-      "name": "je Paar 24 Plättchen, Lineal, zwei Stifte"
+      "name": "6 Hundertertafeln mit Folienstift"
      },
      {
-      "typ": "frei",
-      "name": "Tippkarte „Alle Rechtecke“"
-     },
-     {
-      "typ": "frei",
-      "name": "6 Spielkarten „Teiler nennen“"
-     },
-     {
-      "typ": "frei",
-      "name": "6 Hundertertafeln in Klarsichthüllen mit Folienstift"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Streichkarten"
      },
      {
       "typ": "werkz",
@@ -217,7 +221,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "24 Kinder und 24 Zahlen: Jedes Kind verantwortet am Ende ein Blatt. Außer Blau 5 und 6 hat jedes Paar eine Zahl mit nur einem und eine mit mehreren Rechtecken und sieht den Unterschied schon am eigenen Tisch. Das feste Vorgehen mit 1 bis 4 Reihen hilft gegen vergessene Teiler. Die Hundertertafel fängt das unterschiedliche Tempo auf und führt zum Sieb des Eratosthenes [[padbue15 51–53]].",
+    "kommentar": "Jedes Kind verantwortet ein Blatt für die gemeinsame Wand. Das feste Vorgehen mit 1 bis 4 Reihen beugt vergessenen Teilern vor, die Zusatzaufgaben fangen das unterschiedliche Tempo auf.",
     "auftrag": [
      "15 Minuten",
      "Legt zu jeder eurer zwei Zahlen alle Rechtecke, umrandet sie und schreibt Malaufgaben und Teiler dazu.",
@@ -226,6 +230,16 @@
      "Fertig, wenn auf beiden Zahlenblättern alle Rechtecke, Teiler und die Anzahl der Teiler stehen.",
      "Prüft jeden Teiler: Geht die Zahl ohne Rest auf?",
      "Zahlenblätter, danach Spielkarte (rot) oder Hundertertafel (blau)"
+    ],
+    "teile": [
+     {
+      "n": "Basis (rot)",
+      "t": "Zahlen 1 bis 12. Die Plättchen bleiben beim Zeichnen liegen, die Tippkarte hilft. Wer fertig ist, spielt „Teiler nennen“."
+     },
+     {
+      "n": "Erweitert (blau)",
+      "t": "Zahlen 13 bis 24, begründen, warum kein Rechteck fehlt. Danach auf der Hundertertafel streichen und die Frage zur 11 klären."
+     }
     ]
    },
    {
@@ -248,18 +262,25 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei Seilkreise mit zwei Schildern"
+      "name": "2 Seile, 24 Zahlenblätter, 9 rote Klebepunkte"
      },
      {
-      "typ": "frei",
-      "name": "die 24 fertigen Zahlenblätter"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schilder"
      },
      {
-      "typ": "frei",
-      "name": "9 rote Klebepunkte"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzanfang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Erst das Sortieren macht die beiden Sorten sichtbar, dann bekommt die eine ihren Namen. An der 1 zeigt sich, warum „nur eine Reihe“ nicht genügt und erst „genau zwei Teiler“ genau ist. Dass die 1 ausgeschlossen wird, ist eine zweckmäßige Festlegung [[padbue15 44]]. Deshalb darf der Streit offen geführt werden, bevor die Lehrkraft entscheidet."
+    "kommentar": "Erst das Sortieren macht zwei Sorten sichtbar, dann bekommt eine ihren Namen. An der 1 zeigt sich, dass „nur eine Reihe“ nicht genügt und erst „genau zwei Teiler“ trennt."
    },
    {
     "phase": "Reflexion",
@@ -282,22 +303,24 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Wand oder Tafelseite, etwa 2 m breit, mit Magneten"
+      "name": "Magnete, freie Tafelseite, 24 Zettel"
      },
      {
-      "typ": "frei",
-      "name": "Merksatz auf einem Streifen"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Merksatz"
      },
      {
-      "typ": "frei",
-      "name": "24 Zettel für das Exit-Ticket"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Die Wand hält das Ergebnis für die nächsten Stunden fest. Die beiden neuen Zahlen stehen nicht auf der Wand, die Kinder müssen die Eigenschaft also anwenden. Die 27 prüft, ob die Vermutung „ungerade heißt Primzahl“ wirklich überwunden ist."
+    "kommentar": "Die 29 und die 27 stehen nicht auf der Wand, die Eigenschaft muss also angewendet werden. Die 27 prüft, ob die Vermutung „ungerade heißt Primzahl“ überwunden ist."
    }
   ],
-  "material": "Klassenraum mit freier Mitte (Tische an den Rand) oder Aula mit Tischen, eine Reihe mit 13 Kindern ist etwa 6 m lang\n24 Zahlenblätter: A4 quer, Kästchen 1 cm, je eine große Zahl von 1 bis 24 oben links, unten „Teiler:“ und „Anzahl:“\n6 rote Umschläge (Basis) mit den Blättern: R1: 4 und 5, R2: 6 und 7, R3: 8 und 3, R4: 9 und 2, R5: 10 und 11, R6: 12 und 1\n6 blaue Umschläge (Erweitert) mit den Blättern: B1: 24 und 13, B2: 18 und 17, B3: 20 und 19, B4: 16 und 23, B5: 14 und 15, B6: 21 und 22\nJe Paar: 24 Plättchen (zusammen 288), Lineal, dunkler Filzstift, Bleistift\nJe Umschlag eine Tippkarte „Alle Rechtecke“ (12 Stück)\nBasis zusätzlich: 6 Spielkarten „Teiler nennen“\nErweitert zusätzlich: 6 Hundertertafeln (1 bis 100) in Klarsichthüllen, 6 Folienstifte, 6 Streichkarten\n2 lange Seile für zwei große Kreise am Boden, 2 Schilder: „genau ein Rechteck“, „mehrere Rechtecke“\n9 rote Klebepunkte, 24 Magnete, Merksatzstreifen, Satzstreifen „Eine Primzahl hat …“, 24 kleine Zettel, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Aus manchen Zahlen lässt sich nur ein Rechteck legen, eine Reihe. Mit Ausnahme der 1 haben sie genau zwei Teiler und heißen Primzahlen.\n– Jede Seitenlänge eines Rechtecks ist ein Teiler. Gedrehte Rechtecke zählen einmal, ein Quadrat ist auch ein Rechteck.\n– Teilbarkeitsregeln werden hier nicht behandelt.\n\nDifferenzierung\n– Basis (rot): Zahlen 1 bis 12, Plättchen bleiben beim Zeichnen liegen, Tippkarte, danach Spielkarte „Teiler nennen“.\n– Erweitert (blau): Zahlen 13 bis 24, danach Hundertertafel mit Streichkarte und der Frage zur 11.\n– Beide Gruppen liefern Blätter für dieselbe Wand, alle sprechen beim Sortieren mit.\n– Sprache: An der Tafel stehen Teiler, Reihe, Rechteck, Rest und Primzahl, jeweils mit einer Zeichnung.\n– Schnelle: rot spielt, blau streicht. Niemand wartet.\n\nKarten\n– Tippkarte „Alle Rechtecke“: „Lege 1 Reihe. Dann probiere 2, 3 und 4 Reihen. In jeder Reihe liegen gleich viele. Bleibt ein Plättchen übrig, ist es kein Rechteck. Gedreht ist es dasselbe Rechteck.“\n– Spielkarte „Teiler nennen“: „Ein Kind nennt eine Zahl von 2 bis 12. Das andere nennt alle Teiler. Prüft zusammen mit Plättchen. Dann wird getauscht. Sucht danach: Welche Zahl bis 12 hat die meisten Teiler? Aus welchen Zahlen könnt ihr ein Quadrat legen?“\n– Streichkarte: „1. Streiche die 1. 2. Kreise die 2 ein und streiche alle anderen Zahlen der 2er-Reihe. 3. Mache das genauso mit 3, 5 und 7. 4. Kreise alles ein, was übrig ist. Frage: Warum musst du die 11er-Reihe nicht streichen?“\n– Merksatz: „Eine Primzahl hat genau zwei Teiler. Aus ihr kann man nur ein Rechteck legen, eine Reihe. Die 1 hat nur einen Teiler und ist keine Primzahl.“\n– Tafel zum Schluss: Teiler von 12: 1, 2, 3, 4, 6, 12. Primzahlen bis 24: 2, 3, 5, 7, 11, 13, 17, 19, 23.\n\nLösungen der Zahlenblätter (Rechtecke, Teiler)\n– 1: 1 · 1, Teiler 1\n– 2, 3, 5, 7, 11, 13, 17, 19, 23: nur die Reihe 1 · Zahl, Teiler 1 und die Zahl\n– 4: 1 · 4, 2 · 2; Teiler 1, 2, 4\n– 6: 1 · 6, 2 · 3; Teiler 1, 2, 3, 6\n– 8: 1 · 8, 2 · 4; Teiler 1, 2, 4, 8\n– 9: 1 · 9, 3 · 3; Teiler 1, 3, 9\n– 10: 1 · 10, 2 · 5; Teiler 1, 2, 5, 10\n– 12: 1 · 12, 2 · 6, 3 · 4; Teiler 1, 2, 3, 4, 6, 12\n– 14: 1 · 14, 2 · 7; Teiler 1, 2, 7, 14\n– 15: 1 · 15, 3 · 5; Teiler 1, 3, 5, 15\n– 16: 1 · 16, 2 · 8, 4 · 4; Teiler 1, 2, 4, 8, 16\n– 18: 1 · 18, 2 · 9, 3 · 6; Teiler 1, 2, 3, 6, 9, 18\n– 20: 1 · 20, 2 · 10, 4 · 5; Teiler 1, 2, 4, 5, 10, 20\n– 21: 1 · 21, 3 · 7; Teiler 1, 3, 7, 21\n– 22: 1 · 22, 2 · 11; Teiler 1, 2, 11, 22\n– 24: 1 · 24, 2 · 12, 3 · 8, 4 · 6; Teiler 1, 2, 3, 4, 6, 8, 12, 24\n\nLösungen für Schnelle und zum Schluss\n– Spielkarte: Die 12 hat die meisten Teiler, nämlich 6. Quadrate gibt es bei 1, 4 und 9.\n– Zu den 5 Reihen: 5 Reihen mit je 5 wären schon 25. Mit weniger als 5 je Reihe ist es ein gedrehtes Rechteck, das man schon hat.\n– Primzahlen bis 100: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.\n– Zur 11: Alle Zahlen der 11er-Reihe bis 99 außer der 11 stehen auch in der Reihe von 2, 3, 5 oder 7 und sind schon gestrichen.\n– Exit-Ticket: 29 ist eine Primzahl, nur 1 · 29. 27 ist keine, denn 3 · 9; Teiler 1, 3, 9, 27.\n– Ausblick: Bis 100 haben 60, 72, 84, 90 und 96 die meisten Teiler, nämlich 12.\n\nAndere Kinderzahl\n– Mehr als 24: Die übrigen prüfen beim Aufstellen die Rechtecke. Zusätzliche Paare bekommen einen roten Umschlag doppelt und vergleichen mit dem ersten Paar.\n– Weniger als 24: Eine Gruppe stellt 12 und 13, die anderen zeichnen mit. Übrige Zahlenblätter gehen an schnelle Paare.\n\nSicherheit\n– Vor dem Aufstellen Taschen und Stühle aus der Fläche räumen. Beim Umstellen wird gegangen, nicht gerannt.\n– Seile und Blätter liegen so, dass niemand darauf ausrutscht.\n\nWenn die Zeit knapp wird\n– Die Hundertertafel entfällt.\n– Die Wand wird in der Pause fertig gehängt. Sortieren, Streit um die 1 und Exit-Ticket bleiben.",
+  "material": "12 Umschläge mit den Zahlenblättern, je Paar 24 Plättchen, Lineal, Filzstift\n6 Hundertertafeln in Klarsichthüllen mit 6 Folienstiften\n2 lange Seile, 9 rote Klebepunkte, 24 Magnete, 24 kleine Zettel, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Die Hundertertafel entfällt. Die Wand wird in der Pause fertig gehängt. Sortieren, Streit um die 1 und Exit-Ticket bleiben.\n– Kein Platz zum Aufstellen: Im Kreis mit 12 und 13 Plättchen je Paar beginnen.\nErwartete Ergebnisse\n– Siehe Lösungen. 9 Primzahlen bis 24.\nSicherheit\n– Taschen und Stühle aus der Fläche räumen, beim Umstellen gehen. Seile und Blätter so legen, dass niemand ausrutscht.\nOrganisation\n– Mehr als 24 Kinder: Die übrigen prüfen beim Aufstellen, zusätzliche Paare erhalten einen roten Umschlag doppelt.\n– Weniger als 24: Übrige Zahlenblätter gehen an schnelle Paare.",
   "sachanalyse": "Was eine Primzahl ist\n– Primzahlen sind Zahlen mit genau zwei Teilern, zum Beispiel 2, 3, 5, 7, 11 und 13 [[padbue15 44]]\n– Die Kurzform „nur durch 1 und sich selbst teilbar“ ist ungünstig, denn danach wäre auch die 1 eine Primzahl [[padbue15 44]]\n– Die 1 wird aus Zweckmäßigkeit ausgeschlossen, sonst hätte jede Zahl viele verschiedene Primfaktorzerlegungen [[padbue15 44]]\n– Primzahlen haben drei „Gesichter“: unzerlegbar, Bausteine der natürlichen Zahlen und Zahlen mit genau zwei Teilern [[padbue15 44]]\nWege zur Einführung\n– Aus 8 oder 12 Quadraten entstehen mehrere Rechtecke, aus 7 oder 13 nur eines, nämlich eine Reihe [[padbue15 39–43]]\n– Malaufgaben ohne den Faktor 1 zerlegen die 63 in 7 · 9, für 11, 17 und 23 gibt es keine [[padbue15 39–43]]\n– Auf dem Zahlenstrahl erreicht man 12 auf viele Arten mit gleich langen Sprüngen, 11 und 13 nur in Einerschritten oder mit einem großen Sprung [[padbue15 39–43]]\nTeiler und Vielfache\n– Bei 18 Walnüssen gelingen Netze zu 9, 6, 3, 2, 1 oder 18 Stück, mit 5 Stück je Netz bleiben 3 übrig [[padbue15 16–17]]\n– Wer nach einem Teiler fragt, kann die Division ohne Rest prüfen oder eine passende Malaufgabe suchen [[padbue15 17]]\n– Teiler und Vielfaches sind zwei Blickrichtungen: 3 teilt 12, und 12 ist ein Vielfaches von 3 [[padbue15 41]]\nDas Sieb des Eratosthenes\n– Man streicht die 1 und dann von jeder Primzahl alle Vielfachen außer ihr selbst, die nächste freie Zahl ist wieder eine Primzahl [[padbue15 51–53]]\n– Bis 100 reichen die Vielfachen von 2, 3, 5 und 7, die der 11 und größerer Primzahlen sind dann schon gestrichen [[padbue15 51–53]]",
   "lernvoraussetzungen": "Die Kinder kennen die Malaufgaben des kleinen Einmaleins, deuten sie als Rechteck aus Reihen und wissen, was beim Teilen ein Rest ist. Das Arbeiten mit Plättchen und Lineal ist vertraut. Die Wörter Teiler und Primzahl werden in dieser Stunde aufgebaut.",
   "lv": {
@@ -373,7 +396,139 @@
    "Der Schüler kann auf Kästchenpapier übersichtlich alle Rechtecke einer Zahl mit Malaufgaben und Teilern darstellen.",
    "Der Schüler kann am Vergleich der Zahlenblätter mit dem Wort Teiler Primzahlen beschreiben.",
    "Der Schüler kann anhand der Zahlenblätter mit der Anzahl der Teiler begründen, warum die 1 keine Primzahl ist."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tippkarte Alle Rechtecke",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Lege 1 Reihe. Probiere dann 2, 3 und 4 Reihen. In jeder Reihe liegen gleich viele. Bleibt ein Plättchen übrig, ist es kein Rechteck. Gedreht ist es dasselbe.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Spielkarte Teiler nennen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ein Kind nennt eine Zahl bis 12, das andere alle Teiler. Prüft mit Plättchen. Tauscht. Welche Zahl bis 12 hat die meisten Teiler? Welche Zahlen geben ein Quadrat?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Streichkarte Hundertertafel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Streiche die 1. Kreise die 2 ein, streiche die übrige 2er-Reihe. Genauso mit 3, 5 und 7. Kreise den Rest ein. Warum musst du die 11er-Reihe nicht streichen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schilder für die Seilkreise",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "genau ein Rechteck",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mehrere Rechtecke",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafel und Merksatz",
+    "art": "text",
+    "text": "Nur eine Reihe?\n\nTeiler von 12: 1, 2, 3, 4, 6, 12\n\nMerksatz: Eine Primzahl hat genau zwei Teiler. Aus ihr kann man nur ein Rechteck legen, eine Reihe. Die 1 hat nur einen Teiler und ist keine Primzahl.\n\nSatzanfang: Eine Primzahl hat …\nWörter (mit Zeichnung): Teiler, Reihe, Rechteck, Rest, Primzahl\nPrimzahlen bis 24: 2, 3, 5, 7, 11, 13, 17, 19, 23"
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Zahlenblätter (Rechtecke; Teiler)\n1: 1 · 1; 1\n2, 3, 5, 7, 11, 13, 17, 19, 23: nur 1 · Zahl; 1 und die Zahl\n4: 1 · 4, 2 · 2; 1, 2, 4\n6: 1 · 6, 2 · 3; 1, 2, 3, 6\n8: 1 · 8, 2 · 4; 1, 2, 4, 8\n9: 1 · 9, 3 · 3; 1, 3, 9\n10: 1 · 10, 2 · 5; 1, 2, 5, 10\n12: 1 · 12, 2 · 6, 3 · 4; 1, 2, 3, 4, 6, 12\n14: 1 · 14, 2 · 7; 1, 2, 7, 14\n15: 1 · 15, 3 · 5; 1, 3, 5, 15\n16: 1 · 16, 2 · 8, 4 · 4; 1, 2, 4, 8, 16\n18: 1 · 18, 2 · 9, 3 · 6; 1, 2, 3, 6, 9, 18\n20: 1 · 20, 2 · 10, 4 · 5; 1, 2, 4, 5, 10, 20\n21: 1 · 21, 3 · 7; 1, 3, 7, 21\n22: 1 · 22, 2 · 11; 1, 2, 11, 22\n24: 1 · 24, 2 · 12, 3 · 8, 4 · 6; 1, 2, 3, 4, 6, 8, 12, 24\n\nSpielkarte: Die 12 hat die meisten Teiler (6). Quadrate: 1, 4, 9.\n5 Reihen mit je 5 wären schon 25. Mit weniger je Reihe ist es ein gedrehtes Rechteck.\n11er-Reihe: 22, 33, 44, 55, 66, 77, 88, 99 sind schon gestrichen.\nPrimzahlen bis 100: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.\nExit-Ticket: 29 ja (nur 1 · 29). 27 nein (3 · 9; Teiler 1, 3, 9, 27).\nAusblick: Bis 100 haben 60, 72, 84, 90 und 96 die meisten Teiler (12)."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "24 Blätter A4 quer mit 1-cm-Kästchen beschriften: oben links groß je eine Zahl von 1 bis 24, unten „Teiler:“ und „Anzahl:“",
+    "tage": 2
+   },
+   {
+    "t": "Zahlenblätter in 6 rote Umschläge (4 und 5, 6 und 7, 8 und 3, 9 und 2, 10 und 11, 12 und 1) und 6 blaue (24 und 13, 18 und 17, 20 und 19, 16 und 23, 14 und 15, 21 und 22) sortieren",
+    "tage": 1
+   },
+   {
+    "t": "Karten und Schilder drucken, 6 Hundertertafeln in Klarsichthüllen stecken",
+    "tage": 1
+   },
+   {
+    "t": "Freie Fläche räumen, eine Reihe mit 13 Kindern braucht etwa 6 m",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwillinge an der Zahlenwand",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Manche Primzahlen stehen fast nebeneinander, mit nur einer Zahl dazwischen. Sucht diese Zwillinge auf unserer Wand.“\nFragt dann: „Schaut euch die Zahl in der Mitte an, ab dem Paar 5 und 7. In welchen Reihen steht sie?“",
+   "kinder": "Finden 3 und 5, 5 und 7, 11 und 13, 17 und 19.\nPrüfen die Mittelzahlen 6, 12, 18: „Alle stehen in der 6er-Reihe.“\nBegründen mit den Nachbarn: Die Mitte muss gerade sein, sonst wären beide Zwillinge gerade.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zahlenwand"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Wand früh hängt. Die Kinder durchsuchen die Primzahlen auf ein Muster und begründen einen Teil davon mit Teilern."
+  },
+  "dida": {
+   "exemplar": "Die Primzahlen zeigen, dass Zahlen nicht nur eine Größe haben, sondern einen Bau. Wer alle Rechtecke einer Zahl sucht, untersucht ihre Teiler, und die Zahlen mit nur einer Reihe sind die, die sich nicht weiter zerlegen lassen. Aus ihnen lassen sich alle größeren Zahlen durch Malnehmen bauen.",
+   "gegenwart": "Viertklässler erleben beim Aufstellen in Sport und Pause, dass sich 24 Kinder auf viele Arten in gleiche Reihen stellen lassen und 23 nicht. Sie haben dafür bisher keinen Namen. Die Stunde beginnt mit genau dieser Lage, in der sie selbst die Zählobjekte sind.",
+   "zukunft": "Teiler vollständig zu finden wird beim Kürzen und Erweitern von Brüchen gebraucht. In der weiterführenden Schule zerlegen die Kinder Zahlen in Primfaktoren; dass die 1 kein Baustein sein soll, verstehen sie leichter, wenn sie heute darüber gestritten haben.",
+   "struktur": "Jedes Rechteck liefert zwei Teiler als Seitenlängen, ein Quadrat nur einen. Jede Zahl ab 2 hat die Teiler 1 und sich selbst. Primzahl ist, wer keine weiteren hat. Die 1 hat nur einen Teiler und fällt darum unter keine der beiden Sorten.",
+   "zugang": "Die Gruppe von 12 Kindern findet drei Rechtecke, die Gruppe mit 13 findet nur eine lange Reihe. Ein einziges Kind macht den Unterschied, und die Kinder spüren ihn, weil jemand übrig bleibt. Danach legen sie dasselbe mit Plättchen und halten es zeichnend fest.",
+   "reduktion": "Nur Zahlen bis 24 an Rechtecken, die Hundertertafel als Zusatz. Gedrehte Rechtecke gelten als gleich. Die Zerlegung in Primfaktoren wird nur an der 12 angedeutet. Dass die 1 keine Primzahl ist, wird als Festlegung mit gutem Grund dargestellt, denn beweisen lässt sie sich nicht.",
+   "methodik": "Aufstellen, Legen, Sortieren und Benennen folgen aufeinander, sodass der Fachbegriff am Ende einer Erfahrung steht. Jedes Paar bearbeitet nur zwei Zahlen, die ganze Übersicht entsteht erst gemeinsam. Alle 24 Zahlen allein zu bearbeiten wäre zu lang und machte das Vergleichen überflüssig.",
+   "diff": "Alle legen, zeichnen, sortieren und schreiben das Exit-Ticket. Basis hat Zahlen bis 12, die Tippkarte und später die Spielkarte. Erweitert hat Zahlen bis 24, begründet die Vollständigkeit und streicht auf der Hundertertafel. Die Lehrkraft gibt die roten Umschläge an Paare, die Malaufgaben noch nicht sicher als Rechteck lesen.",
+   "schwierig": "Die 1 und die Zahl selbst werden als Teiler vergessen: auf beide Seiten der langen Reihe zeigen lassen. 3 mal 4 und 4 mal 3 gelten als zwei Rechtecke: das Blatt drehen. Die 1 wird für eine Primzahl gehalten: ihre Teiler neben die der 2 schreiben und zählen."
+  }
  },
  "blaetter": []
 }

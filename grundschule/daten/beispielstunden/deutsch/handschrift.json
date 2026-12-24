@@ -18,16 +18,16 @@
     "t": "automatisiert und in einem angemessenen Tempo mit einer gut lesbaren individuellen Handschrift schreiben"
    }
   },
-  "grobziel2": "Über die eigene Schrift und ihre Buchstabenverbindungen genau nachdenken",
+  "grobziel2": "Sich mit Beobachtungen zur eigenen Schrift am Schriftgespräch beteiligen",
   "grobMeta2": {
    "th": [
-    "sach",
-    "methode"
+    "sozial",
+    "selbst"
    ],
-   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "kb": "Sprechen",
    "quelle": {
-    "id": "th10-d-8",
-    "t": "über Schrift reflektieren"
+    "id": "th26-d-3",
+    "t": "sich mit konstruktiven Beiträgen in vertrauten Gesprächssituationen beteiligen"
    }
   },
   "kinderziel": "Heute findest du heraus, wo du beim Schreiben den Stift hebst und was deine Schrift leichter macht.",
@@ -35,8 +35,8 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "beim dreimaligen zügigen Schreiben eines Wortes",
-     "mass": "genau",
+     "bed": "beim zügigen Schreiben eines Wortes mit Hilfe eines zuschauenden Partnerkindes",
+     "mass": "möglichst genau",
      "inhalt": "die Stellen, an denen sie den Stift heben,",
      "op": "markieren"
     },
@@ -45,7 +45,7 @@
      "selbst"
     ],
     "ab": "I",
-    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "kb": "Schreiben",
     "diff": {
      "an": true,
      "basis": "mit einem kurzen Wort wie Nest, bei Bedarf mit gemeinsamem Ansehen",
@@ -65,7 +65,7 @@
      "methode"
     ],
     "ab": "II",
-    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "kb": "Schreiben",
     "diff": {
      "an": true,
      "basis": "mit den Paaren ch, el und ie und dem Partnerkind",
@@ -108,7 +108,7 @@
      "sozial"
     ],
     "ab": "III",
-    "kb": "Schreiben",
+    "kb": "Sprechen",
     "diff": {
      "an": true,
      "basis": "mit den Sternen und dem schönsten Wort",
@@ -135,7 +135,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Schreibt an die Tafel zügig „Eichhörnchen“ und dann noch einmal Buchstabe für Buchstabe, ganz langsam und abgemalt.\nFragt: „Was habt ihr gesehen? Wann habe ich den Stift gehoben?“\nSammelt Antworten und nennt das Ziel: „Heute forscht jeder an seiner Schrift: Wo hebe ich den Stift und was hilft mir beim Schreiben?“",
+    "lehrer": "Schreibt an die Tafel zügig „Eichhörnchen“ und dann noch einmal Buchstabe für Buchstabe, ganz langsam und abgemalt.\nFragt: „Was habt ihr gesehen? Wann habe ich den Stift gehoben?“\nSagt: „Selbst merkt man das Absetzen kaum. Darum schaut nachher jemand auf eure Stiftspitze.“\nSammelt Antworten und nennt das Ziel: „Heute forscht jeder an seiner Schrift: Wo hebe ich den Stift und was hilft mir beim Schreiben?“",
     "kinder": "Beschreiben die beiden Arten, zum Beispiel „Beim zweiten Mal hast du ganz oft angehalten“.\nVermuten, wo sie selbst absetzen.",
     "medien": [
      {
@@ -162,8 +162,8 @@
      1,
      2
     ],
-    "lehrer": "Teilt das Blatt „Wo hebst du den Stift?“ aus. Betont: „So schnell, wie es noch lesbar ist. Nicht abmalen.“\nWem „Eichhörnchen“ zu lang ist, der schreibt stattdessen dreimal „Nest“ auf die Linien.\nKontrolliert Sitzhaltung und Heftlage, bei Linkshändigen Platz links und das Blatt nach rechts gedreht.\nFragt beim Herumgehen: „Zeig mir, wo dein Stift in der Luft war.“",
-    "kinder": "Schreiben das Wort dreimal, zeichnen die Absetzstellen ein und vergleichen mit dem Partnerkind.\nProbieren die Buchstabenpaare verbunden aus und kreisen ein, was leicht geht.",
+    "lehrer": "Teilt das Blatt „Wo hebst du den Stift?“ aus. Erklärt Aufgabe 1: „So schnell es geht heißt heute: so schnell, dass man es noch lesen kann. Nicht abmalen.“\nGibt die Regel für das dritte Mal: „Jetzt schaut dein Partnerkind nur auf deine Stiftspitze und tippt bei jedem Abheben leise auf den Tisch. Du zeichnest danach die Striche ein.“ Dann wird getauscht.\nWem „Eichhörnchen“ zu lang ist, der schreibt dreimal „Nest“ auf die Linien.\nKontrolliert Sitzhaltung und Blattlage, bei Linkshändigen Platz links und das Blatt nach rechts gedreht.\nFragt beim Herumgehen: „Zeig mir, wo dein Stift in der Luft war.“",
+    "kinder": "Schreiben das Wort zweimal allein.\nBeim dritten Mal schreibt ein Kind, das andere schaut auf die Stiftspitze und tippt bei jedem Abheben. Dann tauschen sie.\nZeichnen die Absetzstellen als kurze Striche ein und vergleichen: „Du setzt nach Eich ab, ich erst nach dem h.“\nProbieren die Buchstabenpaare verbunden aus und kreisen ein, was leicht geht.",
     "medien": [
      {
       "typ": "blatt",
@@ -175,16 +175,26 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Forschen am eigenen Wort zeigt jedem Kind, wie es selbst schreibt. Der Vergleich macht deutlich, dass es verschiedene gute Wege gibt.",
+    "kommentar": "Beim schnellen Schreiben merkt man das Abheben selbst kaum. Das zuschauende Kind macht aus einer Vermutung eine Beobachtung am eigenen Wort.",
     "kommentarAp": "Kein Kind wird korrigiert. Die Ergebnisse sind persönliche Beobachtungen und dürfen verschieden sein.",
     "auftrag": [
      "14 Minuten",
-     "Schreibe das Wort dreimal, markiere die Absetzstellen und probiere die Buchstabenpaare aus.",
-     "Zuerst allein, dann mit dem Partnerkind",
+     "Schreibe das Wort dreimal. Beim dritten Mal schaut dein Partnerkind auf den Stift. Probiere dann die Buchstabenpaare aus.",
+     "Allein und zu zweit",
      "Blatt mit vier Schritten, Lehrkraft bei der Sitzhaltung",
-     "Fertig, wenn Striche eingezeichnet sind und die Paare ausprobiert wurden.",
-     "Sprecht darüber, was ihr gleich und was ihr verschieden macht.",
+     "Fertig, wenn Striche eingezeichnet und die Paare ausprobiert sind.",
+     "Vergleicht, wo ihr gleich und wo ihr verschieden absetzt.",
      "Blatt „Wo hebst du den Stift?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt dreimal „Nest“ und probiert nur ch, el und ie aus, gemeinsam mit dem Partnerkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt Eichhörnchen, probiert alle sechs Paare aus und schreibt im gelben Kasten ein weiteres Wort mit ch oder ie."
+     }
     ]
    },
    {
@@ -202,7 +212,7 @@
      1,
      2
     ],
-    "lehrer": "Lässt die Blätter auslegen und die Kinder kurz herumgehen: „Sucht eine Stelle, an der ein Kind anders abgesetzt hat.“\nSammelt an der Tafel unter „geht gut verbunden“ die genannten Paare.\nFragt: „Warum lässt sich ch leichter verbinden als nd?“\nHält fest: Verbinden, wo es die Bewegung leichter macht.",
+    "lehrer": "Lässt die Blätter auslegen und die Kinder kurz herumgehen: „Sucht eine Stelle, an der ein Kind anders abgesetzt hat.“\nSammelt an der Tafel unter „geht gut verbunden“ die genannten Paare.\nFragt: „Viele haben ch leichter gefunden als nd. Ging das bei euch auch so? Woran könnte das liegen?“\nSchreibt darunter den Merksatz: „Ich verbinde, wo es die Bewegung leichter macht. Ich hebe den Stift, wo es mir hilft.“",
     "kinder": "Sehen sich die Schriften an und berichten: „Lina hebt nach Eich ab, ich erst nach dem h.“\nNennen Paare und begründen, zum Beispiel „Bei ch geht der Stift gleich weiter“.",
     "medien": [
      {
@@ -210,8 +220,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild: Paare, die gut verbunden gehen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Kinder sehen, dass Absetzen normal ist. Die Regel entsteht aus ihren Beobachtungen und wird nicht vorgegeben.",
@@ -232,8 +243,8 @@
      3,
      4
     ],
-    "lehrer": "Teilt das Blatt „Schau auf deine Schrift“ aus und sagt: „Verbinde dort, wo es dir hilft. Schreibe zügig und lesbar.“\nErinnert an die drei Fragen und hilft bei der Einschätzung.",
-    "kinder": "Schreiben den Satz, unterstreichen ihr schönstes Wort und beantworten die drei Fragen mit Sternen. Das Partnerkind kreuzt daneben an.\nSchnelle Kinder schreiben ihn ein zweites Mal schneller und prüfen die Lesbarkeit.",
+    "lehrer": "Teilt das Blatt „Schau auf deine Schrift“ aus und sagt: „Verbinde dort, wo es dir hilft. Schreibe zügig und lesbar.“\nLiest die drei Fragen vor und zeigt an seinem Tafelwort, was mit Schwung geschrieben heißt.\nHilft bei der Einschätzung: „Zeig mir einen Buchstaben, der gut zu erkennen ist.“",
+    "kinder": "Schreiben den Satz, unterstreichen ihr schönstes Wort, verteilen Sterne zu den drei Fragen und notieren, was gelingt und was sie üben. Das Partnerkind kreuzt daneben seine Sterne an.\nSchnelle Kinder schreiben den Satz noch einmal so schnell wie möglich und prüfen die Lesbarkeit.",
     "medien": [
      {
       "typ": "blatt",
@@ -250,6 +261,16 @@
      "Fertig, wenn der Satz geschrieben und alle drei Fragen beantwortet sind.",
      "Das Partnerkind schaut auf dein Blatt und kreuzt Sterne an.",
      "Blatt „Schau auf deine Schrift“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt den Satz einmal in ruhigem Tempo auf die Linien, vergibt Sterne und zeigt auf das Wort, das am besten gelungen ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den Satz zusätzlich im höheren Tempo (Aufgabe mit drei Sternen) und notiert, welches Wort dabei zuerst leidet."
+     }
     ]
    },
    {
@@ -278,9 +299,9 @@
     "kommentarAp": "Die Kinder entscheiden selbst, woran sie arbeiten wollen. Das stärkt die Verantwortung für die eigene Schrift."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Wo hebst du den Stift?“ und Blatt „Schau auf deine Schrift“, sein gewohnter Stift\nFür die Lehrkraft: Tafel mit dem Wort „Eichhörnchen“ in zwei Schreibweisen, Timer\nWer mag: Heft im Querformat A5, Stift mit dickem Griff oder Stifthalter\nVorher: Plätze für linkshändige Kinder links frei halten",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Wann ich absetze und was ich verbinde, darf ich so wählen, dass es lesbar und flüssig bleibt.\n– Die Stunde bewertet keine Schrift, sie untersucht sie.\n\nDifferenzierung\n– Basis: kurzes Wort und gemeinsames Ansehen, drei Paare (ch, el, ie), vertraute Lineatur, Sterne zur Einschätzung.\n– Erweitert: zweites Wort vergleichen, alle sechs Paare begründen, schneller schreiben und die Lesbarkeit prüfen, Vorsatz mit Beleg.\n– Linkshändige Kinder sitzen links außen, Blatt nach rechts gedreht.\n– Kinder mit verkrampfter Stifthaltung schütteln zwischendurch die Hand aus.\n\nWenn die Zeit knapp wird\n– Die Austauschphase verkürzen: Nur drei Kinder berichten, der Rundgang entfällt.",
-  "sachanalyse": "Verbinden und absetzen\n– Ziel ist eine individuelle, gut leserliche und flüssige Handschrift [[lpdlsa26 26]]\n– Eine Verbindung ist dort sinnvoll, wo sie die Bewegung einfacher macht, zum Beispiel bei ch und el, eher nicht bei nd und la [[bruegelm16 65]]\n– Auch ie, ne und in lassen sich gut verbinden [[bartn16 33]]\n– Die meisten setzen nach zwei bis drei Buchstaben ab, die Bewegung läuft dabei über dem Papier weiter [[bartn16 22–23]]\n– Auch geübte Schreiber verbinden selten mehr als drei bis vier Buchstaben, bevor sie den Stift abheben [[barkow15 12–13]]\n\nSchriftgespräch und Tempo\n– Im Schriftgespräch helfen drei Fragen zu Formklarheit, Leserlichkeit und Flüssigkeit [[bartn16 30–31]]\n– Betont langsames Schreiben und viel Nachspuren in enger Lineatur bremsen den Weg zum automatischen Schreiben [[bruegelm16 65]]\n– Kinder probieren am besten aus, ob sie ohne Linie, auf einer Grundlinie oder mit Mittelband gut schreiben [[bartn16 30]]\n\nSchreibmotorik und Haltung\n– In Thüringen lernen die Kinder eine unverbundene oder teilverbundene Erstschrift, wichtiger als die Schriftform ist die Qualität des Handschreibunterrichts [[lpdth26 19]]\n– Linkshänder brauchen Platz links und ein nach rechts gedrehtes Heft, sie dürfen nicht umgewöhnt werden [[lpdth26 19]]\n– Lehrkräfte sollten Schwierigkeiten im Schreibablauf früh erkennen, weil sich motorische Abläufe schnell verfestigen [[ossner15 17]]",
+  "material": "Je Kind: 2 Blätter, sein gewohnter Stift\nTafel und Kreide, Timer\nNach Bedarf 2 bis 3 Stifte mit dickem Griff oder Stifthalter",
+  "notizen": "Plan B\n– Zeit knapp: In der Austauschphase berichten nur drei Kinder, der Rundgang entfällt.\n– Ein Paar kommt mit dem Zuschauen nicht zurecht: Das Kind zeichnet seine Striche aus der Erinnerung und prüft durch ein viertes, langsameres Schreiben.\nErwartete Ergebnisse\n– Die Absetzstellen sind von Kind zu Kind verschieden.\n– Häufig werden ch, el, ie und in als leicht genannt, nd und la eher nicht. Andere Ergebnisse bleiben stehen.\nOrganisation\n– Linkshändige Kinder sitzen links außen am Tisch.\n– Nach einer Woche den Satz noch einmal schreiben lassen und neben das heutige Blatt legen.\n– Wer verkrampft, schüttelt die Hand aus.",
+  "sachanalyse": "Verbinden und absetzen\n– Die meisten setzen nach zwei bis drei Buchstaben ab, die Bewegung läuft dabei über dem Papier weiter [[bartn16 22–23]]\n– Auch geübte Schreiber verbinden selten mehr als drei bis vier Buchstaben, bevor sie den Stift abheben [[barkow15 12–13]]\n– Eine Verbindung ist dort sinnvoll, wo sie die Bewegung einfacher macht, zum Beispiel bei ch und el, eher nicht bei nd und la [[bruegelm16 65]]\n– Auch ie, ne und in lassen sich gut verbinden [[bartn16 33]]\nSchriftgespräch und Tempo\n– Ziel ist eine individuelle, gut leserliche und flüssige Handschrift [[lpdlsa26 26]]\n– Im Schriftgespräch helfen drei Fragen zu Formklarheit, Leserlichkeit und Flüssigkeit [[bartn16 30–31]]\n– Betont langsames Schreiben und viel Nachspuren in enger Lineatur bremsen den Weg zum automatischen Schreiben [[bruegelm16 65]]\n– Kinder probieren am besten aus, ob sie ohne Linie, auf einer Grundlinie oder mit Mittelband gut schreiben [[bartn16 30]]\nSchreibmotorik und Haltung\n– In Thüringen lernen die Kinder eine unverbundene oder teilverbundene Erstschrift, wichtiger als die Schriftform ist die Qualität des Handschreibunterrichts [[lpdth26 19]]\n– Linkshänder brauchen Platz links und ein nach rechts gedrehtes Heft, sie dürfen nicht umgewöhnt werden [[lpdth26 19]]\n– Schwierigkeiten im Schreibablauf sollte man früh erkennen, weil sich motorische Abläufe schnell verfestigen [[ossner15 17]]",
   "lernvoraussetzungen": "Die Kinder schreiben Wörter und Sätze in ihrer bisher gelernten Schrift und kennen die Lineatur. Über die eigene Schrift genau zu sprechen ist für viele neu. Einige Kinder empfinden das Schreiben noch als anstrengend.",
   "lv": {
    "vw": [
@@ -346,11 +367,71 @@
    "erT": ""
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können beim dreimaligen zügigen Schreiben eines Wortes genau die Stellen, an denen sie den Stift heben, markieren.",
+   "Die Schülerinnen und Schüler können beim zügigen Schreiben eines Wortes mit Hilfe eines zuschauenden Partnerkindes möglichst genau die Stellen, an denen sie den Stift heben, markieren.",
    "Die Schülerinnen und Schüler können beim Ausprobieren von Buchstabenpaaren begründet die Verbindungen, die ihnen das Schreiben leichter machen, auswählen.",
    "Die Schülerinnen und Schüler können beim Abschreiben eines Satzes gut lesbar und ohne Stocken den Satz in ihrer eigenen Schrift schreiben.",
    "Die Schülerinnen und Schüler können mit drei Fragen zu Formklarheit, Lesbarkeit und Schwung an eigenen Beispielen die eigene Schrift einschätzen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Wort, zwei Wege",
+   "min": 5,
+   "soz": [
+    "ea",
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt „Kinder“ an die Tafel: „Schreib das Wort auf die Rückseite, einmal so verbunden wie möglich und einmal so, dass du dort absetzt, wo du willst. Welcher Weg war flüssiger? Welcher ist besser zu lesen?“\nLässt das Partnerkind beide lesen.",
+   "kinder": "Schreiben das Wort auf zwei Arten und vergleichen.\nSagen zum Beispiel: „Ganz verbunden musste ich beim d bremsen.“ oder „Verbunden ging es bei mir schneller.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Blattes"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die früh fertig sind. Sie prüfen am selben Wort, ob mehr Verbinden wirklich flüssiger ist. Beide Ergebnisse sind richtig.",
+   "kommentarAp": "Der Versuch ist kurz und hat kein Falsch."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wo hebst du den Stift?\n\ngeht gut verbunden (von euch genannt):\n______   ______   ______\n\nIch verbinde, wo es die Bewegung leichter macht.\nIch hebe den Stift, wo es mir hilft.\n\nKann man jeden Buchstaben erkennen?\nKann man jedes Wort gut lesen?\nIst es mit Schwung geschrieben?"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Beide Blätter je 24-mal kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Selbst einmal „Eichhörnchen“ zügig schreiben und die eigenen Absetzstellen ansehen",
+    "tage": 1
+   },
+   {
+    "t": "„Eichhörnchen“ als Probe an die Tafel schreiben üben, einmal zügig, einmal abgemalt",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Frage, wo man den Stift hebt, steht für jede Entscheidung beim Weg zur eigenen Schrift. Ein Wort und sechs Paare reichen, um zu erleben, dass eine Schreibweise sich daran messen lässt, ob sie lesbar ist und leicht von der Hand geht.",
+   "gegenwart": "In Klasse 3 schreiben die Kinder täglich mehr und schneller. Manche verbinden alles, weil sie es so geübt haben, andere schreiben in Druckschrift. Die Stunde nimmt beides ernst und fragt, was der eigenen Hand hilft.",
+   "zukunft": "Bis Klasse 4 soll die Schrift automatisiert und individuell sein. Wer jetzt lernt, am eigenen Wort eine Stelle zu beobachten und mit drei Fragen zu prüfen, kann später seine Schrift selbst verändern, wenn Texte länger werden.",
+   "struktur": "Drei Dinge hängen zusammen: die Bewegung der Hand, das Abheben des Stifts und das, was auf dem Papier lesbar bleibt. Eine Verbindung ist kein Wert für sich. Sie ist gut, wenn sie die Bewegung erleichtert, ohne die Form zu verwischen.",
+   "zugang": "Zwei Tafelwörter, eines flüssig und eines abgemalt, machen den Stiftlauf sichtbar. Fragwürdig wird die eigene Schrift dadurch, dass die Kinder ihr Abheben selbst kaum bemerken und erst das Partnerkind es zeigen kann.",
+   "reduktion": "Untersucht werden nur Absetzstellen, sechs Paare und drei Schriftfragen. Buchstabenformen, Tempo in Zahlen und der Streit um die richtige Ausgangsschrift bleiben weg. „Verbinde, wo es hilft“ vereinfacht, trifft aber den Kern, weil auch geübte Schreiber nur wenige Buchstaben am Stück verbinden.",
+   "methodik": "Erst wird geschrieben, dann beobachtet, erst danach gesammelt. Eine vorgegebene Regel würde bestimmen, was die Kinder bei sich sehen. Das Zuschauen zu zweit ersetzt die unsichere Selbstbeobachtung. Der Satz mit den drei Fragen folgt nach dem Austausch, damit die neue Entscheidung sofort gebraucht wird.",
+   "diff": "Alle schreiben, lassen beobachten und schätzen ihre Schrift ein. Basis: das Wort Nest, die Paare ch, el und ie, ruhiges Tempo. Erweitert: Eichhörnchen, alle sechs Paare, ein weiteres Wort und der Tempoversuch. Wer nach dem ersten Wort noch Buchstabe für Buchstabe malt, bekommt Nest.",
+   "schwierig": "Kinder schreiben beim Zuschauen plötzlich langsam und schön: an das Ziel erinnern, so zu schreiben wie immer. Ein Kind hält die verbundene Schrift für die einzig richtige: auf die beiden Ergebnisse im Paar zeigen und fragen, ob beide Wörter lesbar sind. Ein Kind findet seine Schrift insgesamt schlecht: nach einem gelungenen Buchstaben fragen."
+  }
  },
  "blaetter": [
   {
@@ -379,13 +460,6 @@
      "stil": "idee",
      "align": "links",
      "typ": "kasten"
-    },
-    {
-     "z": 1,
-     "lin": "",
-     "modus": "leer",
-     "text": "",
-     "typ": "linien"
     }
    ]
   },
@@ -414,7 +488,7 @@
      "loesung": "Zum Beispiel: Ja, nur das k ist undeutlich.",
      "niveau": 3,
      "z": 2,
-     "lin": "",
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]

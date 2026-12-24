@@ -135,8 +135,8 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Legt einen Fühlsack mit einem Eichenblatt und einer Eichel in die Mitte. Ein Kind fühlt, ohne hineinzusehen.\nFragt: „Was fühlst du? Zu welcher Pflanze könnte das gehören?“\nZieht beides heraus und stellt die Detektivfrage: Von welchem Baum ist dieses Blatt?",
-    "kinder": "Beschreiben, was sie fühlen, zum Beispiel „Der Rand hat Beulen“ oder „Da ist etwas Hartes mit einem Hütchen“.\nÄußern Vermutungen zum Baum und sagen, woran man ihn erkennen könnte.",
+    "lehrer": "Legt einen Fühlsack mit einem Eichenblatt und einer Eichel in die Mitte. Drei Kinder fühlen nacheinander, ohne hineinzusehen, und sagen nur, was sie spüren.\nFragt: „Was könnte das sein? Zu welcher Pflanze gehört es?“\nZieht beides heraus und stellt die Detektivfrage: „Von welchem Baum ist dieses Blatt?“\nSagt das Ziel: „Heute findet ihr heraus, woran man Bäume erkennt.“",
+    "kinder": "Fühlen und beschreiben, zum Beispiel „Der Rand hat Beulen“ oder „Da ist etwas Hartes mit einem Hütchen“.\nVermuten den Baum und sagen, woran man ihn erkennen könnte.\nWiederholen die Detektivfrage.",
     "medien": [
      {
       "typ": "frei",
@@ -147,7 +147,7 @@
       "name": "Eichenblatt und Eichel"
      }
     ],
-    "kommentar": "Das Fühlen lenkt den Blick ohne Vorwissen auf Merkmale. Blatt und Frucht zusammen zeigen gleich, dass ein Baum mehrere Erkennungszeichen hat."
+    "kommentar": "Wer nur fühlt, muss Rand und Form in Worte fassen, bevor ein Name fällt. Blatt und Frucht zusammen zeigen gleich, dass ein Baum mehr als ein Erkennungszeichen hat."
    },
    {
     "phase": "Erarbeitung 1: Sammeln und Ordnen",
@@ -164,16 +164,17 @@
      1,
      2
     ],
-    "lehrer": "Nennt die Regeln: nur sammeln, was am Boden liegt, keine Äste abreißen, keine Früchte in den Mund.\nSchickt Zweierteams in einen abgesteckten Bereich und gibt dann den Sortierauftrag.\nFragt: „Woran erkennt ihr, dass diese zwei zusammengehören?“",
-    "kinder": "Sammeln in Zweierteams Blätter, Nadelzweige und Früchte vom Boden.\nLegen die Fundstücke auf ein Tuch, bilden Gruppen und erklären ihr Sortiermerkmal.",
+    "lehrer": "Nennt am Sammelplatz die Regeln: nur vom Boden, keine Äste abreißen, nichts in den Mund, nichts von der Eibe aufheben.\nZeigt die drei Suchkarten und gibt jedem Zweierteam Beutel und Tuch.\nSammeln: 7 Minuten. Ruft zurück.\nSortierauftrag: „Legt zusammen, was zusammengehört. Sagt, warum.“\nFragt: „Woran habt ihr gesehen, dass diese zwei zusammengehören?“\nBeim Zurückgehen: Jedes Team behält zwei Blätter oder Zweige.",
+    "kinder": "Wiederholen die Regeln.\nSammeln zu zweit Blätter, Nadelzweige und Früchte.\nLegen die Funde auf das Tuch und bilden Gruppen.\nZeigen dem Nachbarteam ihre Gruppen und nennen das Merkmal.\nBringen zwei Blätter oder Zweige mit hinein.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Sammelbeutel"
+      "name": "Sammelbeutel und Sortiertuch je Zweierteam"
      },
      {
-      "typ": "frei",
-      "name": "ein Tuch je Zweierteam"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Suchauftrag"
      },
      {
       "typ": "frei",
@@ -185,15 +186,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Echte Blätter sind verschieden groß und manchmal beschädigt. Das eigene Ordnen macht die Kinder auf Form und Rand aufmerksam, bevor Namen dazukommen.",
+    "kommentar": "Echte Blätter sind verschieden groß und manchmal beschädigt. Beim Ordnen müssen die Kinder selbst entscheiden, was gleich ist, und schauen dabei auf Form und Rand.",
     "auftrag": [
      "15 Minuten",
-     "Sammelt vom Boden und ordnet eure Fundstücke in Gruppen.",
+     "Sammelt vom Boden und ordnet eure Funde in Gruppen.",
      "Im Zweierteam",
-     "Bildkarten und die Regeln vom Anfang",
-     "Fertig, wenn jedes Fundstück in einer Gruppe liegt und ihr das Merkmal nennen könnt.",
-     "Zeigt eure Gruppen einem anderen Team.",
+     "Suchkarten und die Regeln",
+     "Fertig, wenn jeder Fund in einer Gruppe liegt und ihr das Merkmal nennen könnt.",
+     "Zeigt eure Gruppen dem Nachbarteam.",
      "Sammelbeutel und Sortiertuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Funde auf zwei vorgegebene Haufen: Blätter und Nadeln."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert die Blätter danach noch einmal nach Rand oder Form und legt passende Früchte dazu."
+     }
     ]
    },
    {
@@ -212,16 +223,26 @@
      3,
      4
     ],
-    "lehrer": "Bespricht mit einer Lupe die Bestimmungskarte oben auf dem Blatt und zeigt ein Beispiel: „Das Blatt hat runde Buchten und am Zweig sitzen Eicheln. Das ist die Eiche.“\nGeht herum, lässt Kinder ihre Merkmale nennen und gibt Basishilfen.\nFragt: „Was hat dir bei diesem Blatt geholfen?“",
-    "kinder": "Bestimmen die sechs Blätter auf dem Bogen und schreiben die Namen.\nVergleichen mit dem Nachbarkind und suchen unter den eigenen Funden einen passenden Baum.",
+    "lehrer": "Bespricht oben auf dem Blatt die Bestimmungskarte und macht ein Beispiel vor: „Runde Buchten und eine Eichel: Das ist die Eiche.“\nLegt die Wortkarten mit den Zeichnungen an die Tafel.\nGeht herum und fragt: „Welches Merkmal hat dir geholfen?“\nSichert in den letzten 4 Minuten: nennt Bild 1 bis 6, je ein Kind sagt Name und Merkmal.",
+    "kinder": "Lesen die Karte mit.\nBestimmen die Bäume auf dem Blatt und schreiben die Namen.\nLösen die Aufgabe zu den Nadelbäumen.\nSuchen unter den eigenen Funden einen Baum, den die Karte nennt.\nVerbessern beim Vergleichen.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter zum Beschreiben"
+     },
+     {
       "typ": "frei",
       "name": "Lupen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      },
      {
       "typ": "werkz",
@@ -229,15 +250,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Karte nennt je Baum nur ein oder zwei deutliche Merkmale. So wird aus dem Raten ein Vergleichen, und die Kinder lernen ein Werkzeug, das sie draußen wieder nutzen können.",
+    "kommentar": "Die Karte nennt je Baum nur ein oder zwei deutliche Merkmale. So wird aus Raten ein Vergleichen. Die Nennrunde sorgt dafür, dass kein falscher Name stehen bleibt.",
     "auftrag": [
-     "20 Minuten",
-     "Schreibe zu jedem Bild den Namen und löse die Sternaufgaben.",
+     "14 Minuten",
+     "Schreib zu jedem Bild den Namen des Baumes.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Bestimmungskarte oben auf dem Blatt, Lupe",
-     "Fertig, wenn unter allen sechs Bildern ein Name steht.",
-     "Vergleicht eure Namen und zeigt euch das Merkmal.",
+     "Fertig, wenn unter allen Bildern ein Name steht.",
+     "Gemeinsame Nennrunde mit Merkmal",
      "Blatt „Blatt-Detektive“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit Eiche, Ahorn und Fichte. Die übrigen drei Namen kommen mit dem Nachbarkind dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bestimmt alle sechs, deckt dann die Karte ab und erklärt dem Nachbarkind zu zwei Bildern das Merkmal."
+     }
     ]
    },
    {
@@ -250,10 +281,8 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [
-     5
-    ],
-    "lehrer": "Ruft Bäume auf: „Fichte!“ Die Kinder lassen die Hände wie Zapfen hängen. „Tanne!“ Die Hände zeigen nach oben. „Eiche!“ Die Arme werden breit.",
+    "tz": [],
+    "lehrer": "Ruft Bäume auf: „Fichte!“ Die Kinder lassen die Arme wie Fichtenzapfen hängen. „Tanne!“ Die Arme zeigen nach oben wie Tannenzapfen. „Eiche!“ Die Arme werden breit.",
     "kinder": "Stellen den genannten Baum mit dem Körper dar.",
     "medien": [],
     "kommentar": "Die Bewegung bleibt beim Thema und festigt nebenbei die Namen. Sie bringt nach dem Schreiben wieder Schwung."
@@ -273,8 +302,8 @@
      4,
      5
     ],
-    "lehrer": "Macht das Durchrubbeln vor: Blatt mit der Unterseite nach oben unter das Papier, die Kreide flach halten.\nHilft beim Festhalten und lenkt den Blick auf Adern und Rand.\nFragt: „Ist dein Blatt von einem Laubbaum oder einem Nadelbaum? Woher weißt du das?“",
-    "kinder": "Wählen eines ihrer Blätter, rubbeln es durch und füllen den kleinen Steckbrief aus.\nVergleichen ihr Blatt mit dem Blatt eines Partnerkindes.",
+    "lehrer": "Macht das Durchrubbeln vor: Laubblatt mit der Unterseite nach oben unter den Rahmen, Papier festhalten, Kreide flach und in eine Richtung.\nSagt: „Nadeln lassen sich schlecht rubbeln. Wer einen Nadelzweig beschreiben will, legt ihn daneben und zeichnet ihn.“\nHilft beim Festhalten und lenkt den Blick auf Adern und Rand.\nFragt: „Laubbaum oder Nadelbaum? Woher weißt du das?“",
+    "kinder": "Wählen ein Blatt oder einen Zweig.\nRubbeln das Blatt durch oder zeichnen den Zweig.\nFüllen den Steckbrief aus.\nLösen die Sternaufgabe.",
     "medien": [
      {
       "typ": "blatt",
@@ -282,22 +311,37 @@
      },
      {
       "typ": "frei",
-      "name": "Wachsmalkreide ohne Papierhülle"
+      "name": "Wachsmalstifte ohne Papierhülle"
      },
      {
       "typ": "frei",
-      "name": "die gesammelten Blätter"
+      "name": "gesammelte und gepresste Blätter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter zum Beschreiben"
      }
     ],
-    "kommentar": "Beim Rubbeln werden Rand und Adern sichtbar, die beim bloßen Ansehen leicht untergehen. Die Tabelle führt zum genauen Wort.",
+    "kommentar": "Beim Rubbeln treten Rand und Adern hervor, die beim bloßen Ansehen untergehen. Die Tabelle verlangt für jedes Merkmal ein eigenes Wort.",
     "auftrag": [
      "20 Minuten",
-     "Rubbele dein Blatt durch und beschreibe es im Steckbrief.",
-     "Allein, die Sternaufgabe mit einem Partnerkind",
-     "Wörter an der Tafel, Bestimmungskarte",
+     "Rubbele dein Blatt durch und fülle den Steckbrief aus.",
+     "Allein, die letzte Aufgabe zu zweit",
+     "Wortkarten an der Tafel, Bestimmungskarte",
      "Fertig, wenn Bild, Name und Beschreibung da sind.",
      "Prüfe mit der Bestimmungskarte, ob der Name passt.",
      "Blatt „Mein Baumblatt“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rubbeln und in den Steckbrief Name, Rand und Laub oder Nadel schreiben. Die Wortkarten helfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich den Satz zur ersten Aufgabe schreiben und mit dem Partnerkind den Unterschied der beiden Blätter notieren."
+     }
     ]
    },
    {
@@ -315,19 +359,24 @@
      4,
      5
     ],
-    "lehrer": "Lässt die Rubbelbilder auslegen und die Namen verdecken.\nBittet die Kinder, zu einem fremden Bild den Baum zu nennen, und zeigt dann den Nadelzweig: „Laubbaum oder Nadelbaum?“\nErgänzt an der Tafel: Laubbaum hat Blätter, Nadelbaum hat Nadeln und Zapfen.\nFragt die Schnellen: „Die Lärche wirft im Herbst ihre Nadeln ab. Ist sie trotzdem ein Nadelbaum?“",
-    "kinder": "Gehen herum, raten die Bäume zu fremden Bildern und decken auf.\nBegründen ihre Antwort mit einem Merkmal.\nÜberlegen zur Lärche: „Sie hat Nadeln, also ist sie ein Nadelbaum.“",
+    "lehrer": "Lässt die Blätter auslegen. Die Namenszeile wird mit einem Zettel abgedeckt.\nSchickt die Kinder auf den Rundgang: „Such dir zwei fremde Bilder, nenne den Baum und das Merkmal, dann heb den Zettel.“\nHält einen Fichtenzweig hoch: „Laubbaum oder Nadelbaum?“ und ergänzt das Tafelbild.\nFragt die Klasse: „Die Lärche wirft im Herbst ihre Nadeln ab. Ist sie trotzdem ein Nadelbaum?“",
+    "kinder": "Gehen herum, nennen Bäume zu fremden Bildern und prüfen unter dem Zettel.\nBegründen mit einem Merkmal.\nOrdnen die Namen der Tafel den zwei Spalten zu.\nÜberlegen zur Lärche: „Sie hat Nadeln, also ist sie ein Nadelbaum.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel mit zwei Spalten „Laubbaum“ und „Nadelbaum“"
+      "name": "Klebezettel zum Abdecken"
      },
      {
       "typ": "frei",
       "name": "ein Fichtenzweig"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Raten an fremden Bildern prüft, ob die Merkmale übertragen werden. Die Tafel bündelt den Unterschied, der in der Bestimmungskarte angelegt ist."
+    "kommentar": "Fremde Bilder prüfen, ob das Merkmal auch an einem anderen Blatt gefunden wird. Die zwei Spalten ordnen die sechs Namen unter den Unterschied, den jedes Kind behalten soll."
    },
    {
     "phase": "Reflexion",
@@ -344,19 +393,19 @@
      3,
      5
     ],
-    "lehrer": "Zeigt noch einmal Eichenblatt und Eichel: „Wie haben wir den Baum herausgefunden?“\nLässt mit dem Daumen einschätzen: „Ich kann drei Bäume am Blatt erkennen.“\nGibt den Ausblick: „Im Winter sehen wir nach, ob unser Baum noch Blätter hat.“",
-    "kinder": "Nennen ein Merkmal, das ihnen geholfen hat, und schätzen sich ein.\nSagen, welchen Baum sie beim nächsten Spaziergang suchen wollen.",
+    "lehrer": "Zeigt noch einmal Eichenblatt und Eichel: „Wie habt ihr Bäume heute erkannt?“\nLässt mit dem Daumen einschätzen: „Ich kann drei Bäume am Blatt erkennen.“\nFragt: „Welcher Baum steht bei deinem Zuhause oder an deinem Weg? Woran willst du ihn prüfen?“\nGibt den Ausblick: „Im Winter sehen wir nach, welche Bäume noch Blätter tragen.“",
+    "kinder": "Nennen Merkmale, die geholfen haben.\nSchätzen sich ein.\nSagen, welches Merkmal sie beim nächsten Weg prüfen.",
     "medien": [
      {
       "typ": "frei",
       "name": "Eichenblatt und Eichel"
      }
     ],
-    "kommentar": "Die Rückkehr zur Detektivfrage zeigt den Weg von der Vermutung zum Merkmal. Der Ausblick verbindet mit dem Jahreslauf."
+    "kommentar": "Die Rückkehr zur Detektivfrage zeigt den Weg von der Vermutung zum Merkmal. Der Auftrag für den Weg nimmt das Erkennen mit aus der Schule."
    }
   ],
-  "material": "Für jedes Zweierteam: Sammelbeutel, Tuch zum Sortieren, Lupe, Bildkarten als Suchauftrag (Blatt, Nadelzweig, Frucht)\nFür jedes Kind: Blatt „Blatt-Detektive“, Blatt „Mein Baumblatt“, Wachsmalkreide ohne Papierhülle\nFür die Lehrkraft: Fühlsack, Eichenblatt und Eichel, Fichtenzweig, gepresste Blätter als Vorrat, Tafel, Timer\nVorher prüfen: Welche Bäume stehen auf dem Schulgelände? Fehlende Blätter vorher sammeln und pressen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder nehmen eine Fertigkeit mit: ein Baum lässt sich an sichtbaren Merkmalen bestimmen. Sechs Bäume genügen, weitere folgen über das Jahr.\n– Die Stunde passt in den Herbst. Zu anderen Zeiten ersetzen gepresste Blätter das Sammeln.\n\nDifferenzierung\n– Basis: drei Bäume (Eiche, Ahorn, Fichte), Sortiergruppen vorgegeben, Wörter an der Tafel.\n– Erweitert: alle sechs Bäume, Sortieren nach zwei Merkmalen, Sonderfall Lärche.\n– Sprache: Die Wörter Rand, Buchten, Zacken, Nadel, Zapfen hängen mit Zeichnung an der Tafel.\n\nSicherheit\n– Nichts in den Mund nehmen. Eibe, Goldregen und Rosskastanie sind giftig.\n– Nach dem Draußensein Hände waschen und auf Zecken achten.\n\nWenn die Zeit knapp wird\n– Statt Galeriegang zeigen zwei Kinder ihr Rubbelbild.\n– Die Sternaufgabe auf dem zweiten Blatt entfällt.",
+  "material": "Je Zweierteam: Sammelbeutel, Tuch zum Sortieren, 1 Lupe\nJe Kind: Wachsmalstift ohne Papierhülle, 1 Klebezettel\nLehrkraft: Fühlsack mit Eichenblatt und Eichel, Fichtenzweig, gepresste Blätter als Vorrat, Timer",
+  "notizen": "Plan B\n– Regen oder kein Baum in der Nähe: gepresste und vorher gesammelte Blätter auf den Tischen sortieren.\n– Zeit knapp: Beim Rundgang nur ein fremdes Bild, die letzte Aufgabe auf dem Steckbrief entfällt.\nErwartete Ergebnisse\n– Sortiert wird zuerst nach Farbe oder Größe. Nachfragen: „Bleibt das so, wenn das Blatt älter wird?“\n– Lärche: Nadelbaum, obwohl sie im Winter kahl ist.\nSicherheit\n– Nichts in den Mund. Eibe und Goldregen sind giftig, Rosskastanien nicht essen.\n– Eichen vorher auf Nester des Eichenprozessionsspinners prüfen.\n– Danach Hände waschen, Eltern an das Absuchen nach Zecken erinnern.\nOrganisation\n– Die Stunde passt in den Herbst. Sammelbereich sichtbar abstecken, Rückrufzeichen vereinbaren.",
   "sachanalyse": "Bäume bestimmen\n– Eichenblätter haben einen eingebuchteten Rand [[wb 23]]\n– Die Früchte der Eiche heißen Eicheln [[wb 30]]\n– Die Buche hat ovale Blätter und eine glatte silbergraue Rinde [[wf 17]]\n– Die Früchte der Buche heißen Bucheckern [[wf 16]]\n– Ahornblätter sehen aus wie eine gespreizte Hand, die Früchte wie kleine Propeller [[wf 13]]\n– Die Birke erkennt man an der weißen Rinde [[wf 15]]\n– Kiefernnadeln stehen paarweise am Zweig [[wf 35]]\n– Fichtenzapfen hängen, Tannenzapfen stehen [[wf 29]]\n\nLaubbäume und Nadelbäume\n– Laubbäume haben Blätter, die sie meist im Herbst abwerfen [[wb 12]]\n– Nadelbäume haben Nadeln und Zapfen [[wb 38]]\n– Nadelbäume sind meist immergrün, nur die Lärche wirft als einziger heimischer Nadelbaum im Winter ihre Nadeln ab [[wf 39]]\n\nSträucher\n– Haselnuss und Holunder gehören zur Strauchschicht des Waldes [[wf 8]]",
   "lernvoraussetzungen": "Die Kinder kennen Bäume aus ihrer Umgebung und wissen, dass sie Blätter oder Nadeln tragen. Namen einzelner Arten sind unterschiedlich geläufig. Sammeln und Sortieren sind vertraut, das Bestimmen mit einer Merkmalskarte wird in dieser Stunde angeleitet.",
   "lv": {
@@ -430,6 +479,165 @@
    "Der Schüler kann mit Hilfe der Bestimmungskarte richtig Eiche, Buche, Ahorn, Birke, Fichte und Kiefer benennen.",
    "Der Schüler kann am eigenen Blatt mit passenden Wörtern Form und Rand des Blattes beschreiben.",
    "Der Schüler kann an einem Zweig mit Nadeln und einem Laubblatt sachgerecht unterscheiden, ob es sich um einen Nadelbaum oder einen Laubbaum handelt."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Suchauftrag",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Blatt",
+      "r": "",
+      "bild": "bilder/sachunterricht/baeume/buche-blatt.webp"
+     },
+     {
+      "v": "Nadelzweig",
+      "r": "",
+      "bild": "bilder/sachunterricht/baeume/kiefer-blatt.webp"
+     },
+     {
+      "v": "Frucht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 30c0 18 8 28 14 28s14-10 14-28z'/><path d='M14 30c0-10 8-16 18-16s18 6 18 16z'/><path d='M32 14l3-8M20 24l24 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wörter zum Beschreiben",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "rund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='30' rx='22' ry='24'/><path d='M32 14v46'/></svg>"
+     },
+     {
+      "v": "spitz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 4c-6 14-20 22-14 36 4 9 10 12 14 14 4-2 10-5 14-14 6-14-8-22-14-36zM32 10v50'/></svg>"
+     },
+     {
+      "v": "glatt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 40q22-30 44 0'/></svg>"
+     },
+     {
+      "v": "gezackt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 42l8-10 2 6 8-12 2 7 8-12 6 13 4-6 4 10 6-2'/></svg>"
+     },
+     {
+      "v": "Buchten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6c8 0 4 10 10 12s12 2 8 9-8 5-5 11 8 9 0 11-9-2-9 4v7h-8v-7c0-6-1-6-9-4s-3-5 0-11-1-4-5-11 2-7 8-9-2-12 10-12z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fruchtkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Eichel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 30c0 18 8 28 14 28s14-10 14-28z'/><path d='M14 30c0-10 8-16 18-16s18 6 18 16z'/><path d='M32 14l3-8M20 24l24 0'/></svg>"
+     },
+     {
+      "v": "Buchecker",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8c-4 14-20 22-18 34 2 10 10 14 18 14s16-4 18-14c2-12-14-20-18-34z'/><path d='M32 10v46M22 34l-6 6M42 34l6 6'/></svg>"
+     },
+     {
+      "v": "Propeller",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='48' r='6'/><path d='M28 44C10 38 4 22 8 12c14 2 24 16 24 30M36 44c18-6 24-22 20-32-14 2-24 16-24 30'/></svg>"
+     },
+     {
+      "v": "Fichtenzapfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v6M32 12c-12 4-14 34 0 48 14-14 12-44 0-48z'/><path d='M23 24q9 8 18 0M21 36q11 9 22 0M25 47q7 7 14 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Welcher Baum war das?\n\nLaubbaum            Nadelbaum\nBlätter             Nadeln und Zapfen\nEiche, Buche        Fichte, Kiefer\nAhorn, Birke\n\nBlatt „Blatt-Detektive“, obere Reihe: Ahorn, Fichte, Eiche\nuntere Reihe: Birke, Kiefer, Buche\n\nFrüchte: Eiche = Eichel, Buche = Buchecker, Ahorn = Propeller, Fichte = Fichtenzapfen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche Frucht gehört dazu?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt jedem Paar vier Fruchtkarten: „Legt jede Frucht auf das passende Bild von eurem Blatt „Blatt-Detektive“.“\nFragt danach: „Du findest im Herbst nur diese Frucht. Was weißt du dann über den Baum?“",
+   "kinder": "Legen Eichel, Buchecker, Propeller und Fichtenzapfen zu den Blattbildern.\nSagen: „Unter der Eiche liegen Eicheln. Die Frucht verrät den Baum auch, wenn das Blatt fehlt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Fruchtkarten"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Die Frucht wird als zweites Merkmal mit dem Blatt verbunden. Das lohnt sich, wenn der Rundgang früh fertig ist oder im Winter Blätter fehlen."
+  },
+  "dida": {
+   "exemplar": "Sechs Bäume stehen für das Bestimmen überhaupt: Man sucht ein sichtbares Merkmal und vergleicht es mit einer Karte. Wer so Eiche und Kiefer unterscheidet, kann später mit demselben Vorgehen Sträucher, Blumen oder Vögel bestimmen.",
+   "gegenwart": "Kinder dieser Klasse treten auf dem Schulweg auf Eicheln, werfen Ahornpropeller in die Luft und sammeln Zapfen. Viele haben die Dinge in der Hand gehabt, ohne sie einem Baum zuzuordnen. Die Stunde verbindet diese Fundstücke mit Namen.",
+   "zukunft": "Ordnen nach Merkmalen ist die Grundlage für jeden späteren Bestimmungsschlüssel. Die Trennung von Laub- und Nadelbaum wird gebraucht, wenn es um den Jahreslauf und in Klasse 3 und 4 um den Wald als Lebensraum geht.",
+   "struktur": "Ein Baum trägt mehrere Merkmale zugleich: Blattform, Rand und Frucht. Laubbäume haben flache Blätter, Nadelbäume Nadeln und Zapfen. Ein Name ergibt sich erst, wenn das beobachtete Merkmal zu genau einem Baum der Auswahl passt.",
+   "zugang": "Der Fühlsack macht aus einem Eichenblatt ein Rätsel. Draußen liegt das Material unter den Füßen, und jedes Kind kann ohne Namenkenntnis sofort sortieren. Die Namen kommen erst, wenn die Unterschiede schon gesehen sind.",
+   "bildung": "Die Kinder erfahren, dass die Natur um die Schule nicht einfach aus „Bäumen“ besteht, sondern aus unterscheidbaren Arten. Sie erleben, dass genaues Hinsehen mehr verrät als der erste Blick und dass sie das ohne fremde Hilfe können.",
+   "reduktion": "Ausgewählt sind Eiche, Buche, Ahorn, Birke, Fichte und Kiefer, weil sich jeder an einem groben Merkmal erkennen lässt. Sträucher, Rinde, Blüten und Unterarten bleiben weg. „Nadelbäume haben Nadeln“ ist richtig. Dass Nadeln auch Blätter sind, wird hier nicht vertieft.",
+   "lernaufgabe": "„Findet heraus, von welchem Baum eure Blätter sind, und sagt, woran ihr es seht.“ Die Kinder bringen ihre eigenen Fragen aus dem Sammeln mit. Weil ein Name ohne Merkmal nicht zählt, müssen sie hinschauen, vergleichen und begründen.",
+   "methodik": "Erst wird gesammelt und frei geordnet, dann kommt die Bestimmungskarte. So hat die Karte etwas zu klären, was die Kinder schon beschäftigt. Sammeln läuft zu zweit, damit jeder Fund besprochen wird. Echte Funde gehen den Fotos voraus, weil man an ihnen Rand und Stiel fühlen kann.",
+   "diff": "Alle sammeln, ordnen, bestimmen und rubbeln. Basis: zwei vorgegebene Haufen, zuerst drei Bäume, Wortkarten mit Zeichnung. Erweitert: zweites Sortiermerkmal mit Früchten, sechs Bäume ohne Karte erklären, Vergleich im Steckbrief. Entschieden wird beim Sortieren: Wer Blatt und Nadel sofort trennt, bekommt das zweite Merkmal.",
+   "schwierig": "Jeder Nadelbaum heißt „Tanne“: den Zapfen ansehen, hängend oder stehend. Herbstblätter sind zerrissen oder stammen von anderen Bäumen: als „noch unbekannt“ auf einen eigenen Platz legen und später nachsehen. Ahorn und Birke werden beide „gezackt“ genannt: Größe und Handform vergleichen lassen.",
+   "momente": "Beim Sortieren: Nennt das Team ein Merkmal oder nur „die sehen gleich aus“? Beim Bestimmen: Zeigt das Kind auf Rand, Frucht oder Nadel? Beim Rundgang: Trägt das Merkmal auch bei einem fremden Bild? Daran zeigt sich, ob mehr als der Name gelernt wurde."
+  },
+  "vorher": [
+   {
+    "t": "Schulgelände abgehen: Welche der sechs Bäume stehen dort? Sammelbereich festlegen und auf Eiben, Hundekot, Scherben und Raupennester an Eichen prüfen",
+    "tage": 7
+   },
+   {
+    "t": "Für fehlende Bäume Blätter und Früchte sammeln und zwischen Zeitungspapier pressen",
+    "tage": 14
+   },
+   {
+    "t": "Suchkarten, Wortkarten und Fruchtkarten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Fühlsack mit Eichenblatt und Eichel packen, Eltern um feste Schuhe und wettergerechte Kleidung bitten",
+    "tage": 1
+   }
   ]
  },
  "blaetter": [
@@ -523,47 +731,7 @@
       0.584260167230008,
       0.07814783232315137,
       0.012287486598141162
-     ],
-     "abl": {
-      "sachunterricht/baeume/ahorn-blatt": [
-       "sachunterricht/baeume/douglasie-blatt",
-       "sachunterricht/baeume/kirsche-blatt",
-       "sachunterricht/baeume/tanne-blatt"
-      ],
-      "sachunterricht/baeume/fichte-blatt": [
-       "sachunterricht/baeume/douglasie-blatt",
-       "sachunterricht/baeume/tanne-blatt",
-       "sachunterricht/baeume/ahorn-blatt"
-      ],
-      "sachunterricht/baeume/eiche-blatt": [
-       "sachunterricht/baeume/laerche-blatt",
-       "sachunterricht/baeume/fichte-blatt",
-       "sachunterricht/baeume/eberesche-blatt"
-      ],
-      "sachunterricht/baeume/birke-blatt": [
-       "sachunterricht/baeume/linde-blatt",
-       "sachunterricht/baeume/tanne-blatt",
-       "sachunterricht/baeume/eberesche-blatt"
-      ],
-      "sachunterricht/baeume/kiefer-blatt": [
-       "sachunterricht/baeume/ahorn-blatt",
-       "sachunterricht/baeume/buche-blatt",
-       "sachunterricht/baeume/kirsche-blatt"
-      ],
-      "sachunterricht/baeume/buche-blatt": [
-       "sachunterricht/baeume/tanne-blatt",
-       "sachunterricht/baeume/kiefer-blatt",
-       "sachunterricht/baeume/birke-blatt"
-      ]
-     },
-     "pos": {
-      "sachunterricht/baeume/ahorn-blatt": 0.6101733538682942,
-      "sachunterricht/baeume/fichte-blatt": 0.5893965758057753,
-      "sachunterricht/baeume/eiche-blatt": 0.46189655287818665,
-      "sachunterricht/baeume/birke-blatt": 0.34455680621312323,
-      "sachunterricht/baeume/kiefer-blatt": 0.20127422743925538,
-      "sachunterricht/baeume/buche-blatt": 0.23637936138789084
-     }
+     ]
     },
     {
      "anw": "Welche zwei Bäume sind Nadelbäume?",

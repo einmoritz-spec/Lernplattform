@@ -117,16 +117,22 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Legt zwei Dinge auf ein Tuch: ein Büschel kurz geschnittenes Gras und einen kleinen Strauß von der Wiese. Wartet.\nFragt: „Beides wächst draußen auf dem Boden. Was fällt euch auf?“\nFragt weiter: „Wo würdest du lieber wohnen, wenn du ein Käfer wärst?“\nHängt die Forscherfrage an: Wo wächst und lebt mehr: auf der Wiese oder auf dem Rasen?",
+    "lehrer": "Legt zwei Dinge auf ein Tuch: ein Büschel kurz geschnittenes Gras und einen kleinen Strauß von der Wiese. Wartet.\nFragt: „Beides wächst draußen auf dem Boden. Was fällt euch auf?“\nFragt weiter: „Wo würdest du lieber wohnen, wenn du ein Käfer wärst?“\nHängt die Forscherfrage an: Wo wächst und lebt mehr: auf der Wiese oder auf dem Rasen?\nSagt das Ziel: „Heute findet ihr das draußen selbst heraus.“",
     "kinder": "Vergleichen die beiden Dinge: „Das eine hat Blüten“, „Das Gras ist ganz kurz“.\nÄußern, wo sie als Käfer wohnen würden, und nennen Gründe.\nLesen die Forscherfrage gemeinsam und zeigen mit den Armen, was sie vermuten: links Wiese, rechts Rasen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Büschel Rasenschnitt und kleiner Wiesenstrauß"
+      "name": "1 Büschel kurz geschnittenes Gras und 1 kleiner Wiesenstrauß auf einem Tuch"
      },
      {
-      "typ": "frei",
-      "name": "Satzstreifen mit der Forscherfrage"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherfrage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Die beiden echten Dinge machen den Unterschied sichtbar, bevor ein Fachwort fällt. Die Käferfrage lenkt den Blick früh auf das, worum es am Ende geht: den Platz zum Leben."
@@ -153,8 +159,13 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
       "typ": "frei",
-      "name": "Schnur (4 Meter), Becherlupe"
+      "name": "Schnur und Becherlupe zum Vormachen"
      }
     ],
     "kommentar": "Arbeitstechniken werden im Klassenzimmer eingeführt, damit draußen die Aufmerksamkeit bei der Wiese bleibt [[kill09 100]]. Feste Aufgaben sorgen dafür, dass jedes Kind handelt."
@@ -182,17 +193,23 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bestimmungskarten Pflanzen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bestimmungskarten Tiere"
+     },
+     {
       "typ": "thema",
       "ref": "sachunterricht/wiese?abschnitt=versuche",
-      "name": "Quadratmeter-Wiese und Kescher-Fang"
+      "name": "Quadratmeter-Wiese"
      },
      {
       "typ": "frei",
-      "name": "je Team: Schnur, 2 Becherlupen, Klemmbrett, Stift"
-     },
-     {
-      "typ": "frei",
-      "name": "Bestimmungskarten mit Bildern"
+      "name": "je Team Schnur, 4 Stöckchen, 2 Becherlupen, Klemmbrett"
      },
      {
       "typ": "werkz",
@@ -209,6 +226,16 @@
      "Fertig, wenn in beiden Spalten in jeder Zeile Striche oder eine Null stehen.",
      "Jedes Team zählt am Ende die Striche zusammen noch einmal laut nach.",
      "Forscherbogen „Wiese oder Rasen?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt verschiedene Formen mit Strichen. Je Form liegt ein Blatt auf dem Bogen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Benennt zusätzlich mit den Bildkarten mindestens zwei Pflanzen und zeichnet eine Blüte genau."
+     }
     ]
    },
    {
@@ -226,16 +253,22 @@
      3,
      4
     ],
-    "lehrer": "Legt die mitgebrachten Blätter eines Teams für Wiese und Rasen in zwei Reihen und trägt die Zahlen aller Teams in eine Tafeltabelle ein.\nFragt: „Was seht ihr, wenn ihr die zwei Spalten vergleicht?“\nFragt nach: „Der Rasen wird jede Woche gemäht. Was passiert dann mit den Blüten? Und mit den Tieren, die sie brauchen?“\nZeichnet mit den Kindern drei Stockwerke an die Tafel: oben Blüten, in der Mitte Halme und Blätter, unten Boden.",
-    "kinder": "Nennen ihre Zahlen und zeigen, welche Reihe länger ist.\nErklären: „Wenn man oft mäht, sind die Blüten weg. Dann findet die Biene nichts.“\nOrdnen ihre Tierfunde den drei Stockwerken zu.\nBeantworten die Forscherfrage in einem Satz.",
+    "lehrer": "Lässt jedes Team seine zwei Zahlen für Wiese und Rasen nennen: verschiedene Blätter und alle Tiere zusammen. Trägt sie in die Tafeltabelle ein.\nLegt die Blätter eines Teams in zwei Reihen auf die Tücher.\nFragt: „Was seht ihr, wenn ihr die Spalten vergleicht?“\nFragt: „Der Rasen wird oft gemäht. Was passiert dann mit den Blüten? Und mit den Tieren, die sie brauchen?“\nZeichnet mit den Kindern drei Stockwerke: oben Blüten, in der Mitte Halme und Blätter, unten Boden.\nHält den Kernsatz an der Tafel fest.",
+    "kinder": "Nennen ihre Zahlen und zeigen, wo mehr steht.\nVergleichen die Blattreihen.\nErklären: „Wenn oft gemäht wird, sind die Blüten weg. Dann findet die Biene nichts.“\nOrdnen ihre Tierfunde den Stockwerken zu.\nBeantworten die Forscherfrage in einem Satz.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die gesammelten Blätter, zwei Tücher"
+      "name": "gesammelte Blätter, 2 Tücher"
      },
      {
-      "typ": "frei",
-      "name": "Tafeltabelle „Wiese und Rasen“ mit Wiesenstockwerken"
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Die Zahlen aller Teams zeigen, dass der Unterschied nicht an einem zufälligen Feld liegt. Haben Wiese und Rasen einmal ähnliche Werte, wird gefragt, was an diesem Feld anders ist. Die Stockwerke ordnen die Funde, ohne neue Namen zu verlangen."
@@ -256,12 +289,22 @@
      3,
      4
     ],
-    "lehrer": "Stellt das Blatt „Die Wiese als Zuhause“ vor und liest die Aufgaben einmal vor. Erklärt: Ein Stern schaffen alle, bei zwei und drei Sternen darf man wählen.\nBietet am Lehrertisch den Satzanfang „Auf der Wiese leben mehr Tiere, weil …“ an.\nBittet schnelle Kinder, einem Partner ihren Vorschlag für den Rasen zu erklären.",
+    "lehrer": "Stellt das Blatt „Die Wiese als Zuhause“ vor und liest die Aufgaben einmal vor. Erklärt: Ein Stern schaffen alle, bei zwei und drei Sternen darf man wählen.\nBietet am Lehrertisch den Satzanfang „Auf der Wiese leben mehr Tiere, weil …“ an.\nBittet schnelle Kinder, einem Partner ihren Vorschlag für den Rasen zu erklären.\nVergleicht zum Schluss den Lückentext gemeinsam.",
     "kinder": "Setzen die Wörter zu den Stockwerken in den Text ein und begründen, warum die Wiese viele Tiere ernährt.\nWählen eine Sternaufgabe.\nLesen ihre Begründung einem Partner vor und bessern sie nach.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Satzanfang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Jedes Kind muss den Befund jetzt selbst in Worte fassen. Die Sternaufgaben überlassen die Wahl den Kindern und halten auch schnelle Forscher bei derselben Frage.",
@@ -273,6 +316,16 @@
      "Fertig, wenn alle Wörter eingesetzt sind und mindestens eine Begründung steht.",
      "Lies deinem Partner den Satz vor. Er fragt: Stimmt das mit unseren Funden überein?",
      "Blatt „Die Wiese als Zuhause“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Setzt die Wörter ein und beantwortet die Aufgabe mit einem Stern mit dem Satzstreifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Setzt die Wörter ein, wählt eine Aufgabe mit zwei oder drei Sternen und erklärt sie dem Nachbarkind."
+     }
     ]
    },
    {
@@ -294,14 +347,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Büschel Rasenschnitt und Wiesenstrauß"
+      "name": "Rasenbüschel und Wiesenstrauß"
      }
     ],
     "kommentar": "Die Frage vom Anfang wird mit den eigenen Funden beantwortet. Die Ideen öffnen den Weg zum Handeln, ohne schon etwas zu versprechen."
    }
   ],
-  "material": "Für jedes Dreierteam: Schnur (4 Meter, zum Quadrat knotet man sie vorher bei jedem Meter), 2 Becherlupen, Klemmbrett, Bleistift, Bestimmungskarten mit Bildern, Handschuhe, Forscherbogen „Wiese oder Rasen?“\nFür jedes Kind: Blatt „Die Wiese als Zuhause“\nFür die Lehrkraft: Büschel Rasenschnitt, kleiner Wiesenstrauß, zwei Tücher, Erste-Hilfe-Set, Zeckenzange, Satzstreifen mit der Forscherfrage, Tafeltabelle, Wortkarten mit Bild (Wiese, Rasen, mähen, Blüte, Halm, Boden)\nVorher: Wiese und Rasenfläche selbst abgehen und Felder festlegen, Einverständnis für das Verlassen des Raums und Allergien klären. Die Stunde gelingt von Mai bis Juli.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine einzige Einsicht: Wo selten gemäht wird, wachsen mehr verschiedene Pflanzen, und dort finden mehr Tiere einen Platz zum Leben. Artennamen sind Zugabe.\n– Gezählt werden verschiedene Formen, nicht einzelne Halme. So können auch Kinder ohne Artenkenntnis genau arbeiten.\n– Gräser zählen mit: Viele Kinder sehen sie nicht als Blütenpflanzen. Ein blühender Grashalm unter der Lupe klärt das.\n\nDifferenzierung\n– Basis: feste Aufgabe im Team, Striche statt Wörter, Bilder auf dem Bogen, Satzanfänge.\n– Erweitert: Pflanzen mit Bestimmungskarten benennen, eine Blüte genau zeichnen, Vorschlag für mehr Vielfalt begründen.\n– Sprache: Die Wörter Wiese, Rasen, mähen, Blüte, Halm und Boden hängen mit Bild an der Tafel.\n\nSicherheit\n– Zecken: lange Hose, festes Schuhwerk, danach Körper und Kleidung absuchen [[nlgazk]]. Einstiche dokumentieren und Eltern informieren.\n– Allergien gegen Insektenstiche und Pollen vorher erfragen, Notfallmedikamente mitnehmen. Brennnesseln nur mit Handschuhen.\n– Nach dem Gang Hände waschen.\n\nWenn die Zeit knapp wird\n– Jede Hälfte der Teams untersucht nur Wiese oder nur Rasen, verglichen wird an der Tafel. In der Übung reicht Aufgabe 1 und die Aufgabe mit einem Stern.",
+  "material": "Je Dreierteam: Schnur (4,5 m) mit 4 Stöckchen, 2 Becherlupen, Klemmbrett, Bleistift, 1 Paar Handschuhe\nLehrkraft: Rasenschnitt, Wiesenstrauß, 2 Tücher, Erste-Hilfe-Set, Zeckenzange, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Vier Teams untersuchen nur die Wiese, vier nur den Rasen. In der Übung reichen Lückentext und die Aufgabe mit einem Stern.\n– Regen: Feldergang verschieben, nasse Becherlupen taugen nicht.\nErwartete Ergebnisse\n– Auf der Wiese meist deutlich mehr Blattformen und Tiere. Zahlen der Teams streuen stark.\nSicherheit\n– Lange Hose, feste Schuhe, danach Körper und Kleidung nach Zecken absuchen. Zeckenstiche notieren und Eltern informieren.\n– Bienen und Hummeln nicht fangen. Notfallmedikamente allergischer Kinder mitnehmen.\n– Brennnesseln nur mit Handschuhen. Danach Hände waschen.\nOrganisation\n– Die Stunde gelingt von Mai bis Juli. Je Art nur ein Blatt abpflücken, seltene Pflanzen stehen lassen.",
   "sachanalyse": "Wiese und Rasen\n– Artenreiche Wiesen mit Flockenblume, Schafgarbe oder Wilder Möhre bieten Insekten fast das ganze Jahr Nahrung, wenn selten und nicht alles auf einmal gemäht wird [[bfp 15]]\n– Auch ein Rasen mit Gänseblümchen, Klee und Löwenzahn ernährt Bienen, eine artenreiche Wiese ist noch besser [[bfp 15]]\n– Artenreiche Wiesen entwickeln sich nur auf nährstoffarmen Böden; auf nährstoffreichem Boden herrschen Löwenzahn und Gräser vor [[lkb 78]]\n– Ohne Eingriffe des Menschen entstünde in Mitteleuropa am Ende ein Wald [[lkb 133]]\nStockwerke und Bewohner\n– Unten ist es in der Wiese eher feucht und dunkel, oben bei gutem Wetter sonnig und warm [[hewies 2–3]]\n– In der Blütenschicht leben Schmetterlinge, Wildbienen, Hummeln, Schwebfliegen und Käfer [[lnvbr 10–11]]\n– In der Blatt- und Streuschicht leben Heuschrecken, Käfer, Blattwanzen und Zikaden [[lnvbr 10–11]]\n– Im Boden zersetzen Bodentiere und Pilze totes Pflanzenmaterial zu Humus [[hewies 2–3]]\nPflege und Lernen vor Ort\n– Ein Rasen wird erst durch Ausmagern zur artenreichen Wiese: etwa zweimal im Jahr mähen und das Heu entfernen; das kann mehr als 10 Jahre dauern [[lkb 78]]\n– Beim Gang über Wiesen helle, lange Kleidung und feste Schuhe tragen und danach Körper und Kleidung nach Zecken absuchen [[nlgazk]]\n– Vor Ort wirkt gelenkt entdeckendes Lernen mit klaren Aufträgen in Gruppen bis drei oder vier Kinder am besten [[kill09 101–102]]\n– Gefangene Kleintiere werden am Fundort wieder freigelassen [[kill09 102]]",
   "lernvoraussetzungen": "Die Kinder kennen Wiese und Rasen vom Spielen und vom Schulweg, unterscheiden beide aber meist nur nach dem Aussehen. Einzelne Blumen wie Gänseblümchen oder Löwenzahn sind vielen bekannt. Zählen mit Strichen und das Arbeiten in festen Teamrollen sind geübt, die Becherlupe wird in der Stunde eingeführt.",
   "lv": {
@@ -376,6 +429,272 @@
    "Der Schüler kann anhand von Farbe und Form genau verschiedene Blüten und Blätter im abgesteckten Feld unterscheiden.",
    "Der Schüler kann mit Hilfe der Zähltabelle richtig die Funde auf der Wiese und auf dem Rasen vergleichen.",
    "Der Schüler kann am Beispiel der eigenen Funde mit eigenen Worten begründen, warum eine selten gemähte Wiese vielen Tieren mehr bietet als ein kurzer Rasen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherfrage",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wo wächst und lebt mehr: Wiese oder Rasen?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Zählen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Lupe",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Schreiben",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bestimmungskarten Pflanzen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Gänseblümchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='24' r='6'/><ellipse cx='32' cy='9' rx='3' ry='9' transform='rotate(0 32 24)'/><ellipse cx='32' cy='9' rx='3' ry='9' transform='rotate(45 32 24)'/><ellipse cx='32' cy='9' rx='3' ry='9' transform='rotate(90 32 24)'/><ellipse cx='32' cy='9' rx='3' ry='9' transform='rotate(135 32 24)'/><ellipse cx='32' cy='9' rx='3' ry='9' transform='rotate(180 32 24)'/><ellipse cx='32' cy='9' rx='3' ry='9' transform='rotate(225 32 24)'/><ellipse cx='32' cy='9' rx='3' ry='9' transform='rotate(270 32 24)'/><ellipse cx='32' cy='9' rx='3' ry='9' transform='rotate(315 32 24)'/><path d='M32 42v20M32 58c-8 0-14-4-16-8 8-2 14 2 16 8z'/></svg>"
+     },
+     {
+      "v": "Löwenzahn",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/loewenzahn.webp"
+     },
+     {
+      "v": "Klee",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/rotklee.webp"
+     },
+     {
+      "v": "Schafgarbe",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schafgarbe.webp"
+     },
+     {
+      "v": "Wilde Möhre",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/wilde-moehre.webp"
+     },
+     {
+      "v": "Spitzwegerich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M32 62V14M32 14c-4 0-5-10 0-12 5 2 4 12 0 12M32 62c-18-6-22-26-20-40 14 8 20 24 20 40zM32 62c18-6 22-26 20-40-14 8-20 24-20 40z'/></svg>"
+     },
+     {
+      "v": "Brennnessel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/brennnessel.webp"
+     },
+     {
+      "v": "Gras",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/weidelgras.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bestimmungskarten Tiere",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Ameise",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/ameise.webp"
+     },
+     {
+      "v": "Marienkäfer",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp"
+     },
+     {
+      "v": "Hummel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/erdhummel.webp"
+     },
+     {
+      "v": "Schmetterling",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/tagpfauenauge.webp"
+     },
+     {
+      "v": "Schwebfliege",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schwebfliege.webp"
+     },
+     {
+      "v": "Spinne",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/spinne.webp"
+     },
+     {
+      "v": "Schnecke",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schnecke.webp"
+     },
+     {
+      "v": "Regenwurm",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/regenwurm.webp"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wiese",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Rasen",
+      "r": "",
+      "bild": "zeichen:minus"
+     },
+     {
+      "v": "mähen",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Blüte",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/loewenzahn.webp"
+     },
+     {
+      "v": "Halm",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/weidelgras.webp"
+     },
+     {
+      "v": "Boden",
+      "r": "",
+      "bild": "zeichen:unten"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Auf der Wiese leben mehr Tiere, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Wo wächst und lebt mehr?\n\nTeam      Wiese: Blätter   Tiere      Rasen: Blätter   Tiere\n1 bis 8\n\nDrei Stockwerke\noben      Blüten           Hummel, Schmetterling\nMitte     Halme, Blätter   Heuschrecke, Käfer\nunten     Boden            Regenwurm, Ameise\n\nLückentext: Blüten, Blättern, Boden, gemäht\n\nKernsatz: Selten gemäht: mehr verschiedene Pflanzen, mehr Platz für Tiere."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was wird aus unserem Rasen?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Fragt: „Angenommen, ein Stück Rasen wird vier Wochen nicht gemäht. Was seht ihr dann? Malt es auf die Rückseite eures Blattes.“\nSammelt Vermutungen und hält fest, woran man sie prüfen kann.",
+   "kinder": "Malen ihre Vermutung und besprechen sie zu zweit.\nSagen: „Das Gras ist länger. Vielleicht blühen Gänseblümchen. Eine bunte Wiese ist es noch nicht.“\nNennen, was man nach vier Wochen zählen würde.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    },
+    {
+     "typ": "frei",
+     "name": "Stifte"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen den Vergleich auf die Zukunft und planen, wie man nachsehen könnte. Lässt der Hausmeister ein Stück stehen, wird daraus eine echte Beobachtung. Das lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Wiese und Rasen zeigen an zwei Flächen nebeneinander, dass die Art der Nutzung bestimmt, wer an einem Ort leben kann. Derselbe Zusammenhang gilt für Hecken, Wegränder und Gärten. Die Kinder lernen ihn an etwas, das sie selbst zählen.",
+   "gegenwart": "Rasen kennen die Kinder vom Spielen und vom Fußballplatz, hohe Wiesen oft nur als Fläche, die man nicht betreten soll. Beides wächst vor der Tür. Dass sich im hohen Gras so viel bewegt, haben viele noch nicht gezielt gesucht.",
+   "zukunft": "Das Abstecken gleich großer Flächen und das Zählen sind die Vorform eines fairen Vergleichs, den Versuche in allen Klassen brauchen. Der Zusammenhang von Pflege und Lebensraum führt später zu Fragen des Naturschutzes.",
+   "struktur": "Die Mahd bestimmt, ob Pflanzen blühen können. Blüten, Halme und Boden bieten Nahrung und Verstecke in verschiedenen Höhen. Mehr verschiedene Pflanzen bedeuten darum meist mehr Platz für verschiedene Tiere.",
+   "zugang": "Ein Strauß und ein Büschel Rasenschnitt stellen den Unterschied vor Augen. Die Käferfrage lässt die Kinder die Flächen als Wohnung betrachten. Draußen beantwortet jedes Team die Frage mit eigenen Strichen.",
+   "bildung": "Die Kinder erfahren, dass Menschen mit jedem Mähen mitentscheiden, was auf einer Fläche lebt. Sie erleben, dass man eine Behauptung über die Natur selbst nachprüfen kann und dass auch das Kleine am Boden dazugehört.",
+   "reduktion": "Verglichen werden verschiedene Formen und Tierfunde auf je einem Quadratmeter. Artnamen, Bodennährstoffe und Jahreszeiten bleiben weg. „Auf der Wiese lebt mehr“ gilt für diesen Vergleich und wird nicht als Gesetz für jede Fläche ausgegeben.",
+   "lernaufgabe": "„Findet heraus, ob auf der Wiese oder auf dem Rasen mehr wächst und lebt, und erklärt, warum.“ Die Kinder haben vorher gewettet und wollen das Ergebnis wissen. Um es zu erklären, müssen sie Zahlen mit dem Mähen und den Blüten verbinden.",
+   "methodik": "Erst wird drinnen das Zählen geübt, dann draußen gearbeitet, sonst geht die Zeit für Erklärungen auf der Wiese verloren. Dreierteams mit festen Rollen sorgen dafür, dass niemand nur zuschaut. Echte Flächen ersetzen Bilder, weil Tiere am Boden auf keinem Foto gesucht werden müssen.",
+   "diff": "Alle stecken ab, zählen und begründen. Basis: Striche statt Wörter, Blätter nebeneinanderlegen, Satzstreifen. Erweitert: Pflanzen benennen, Blüte zeichnen, Sternaufgabe zum eigenen Rasen. Die Lehrkraft entscheidet auf der Wiese: Wer Formen sicher trennt, bekommt die Bildkarten mit Namen.",
+   "schwierig": "Dasselbe Blatt wird mehrmals gezählt: die Probeblätter nebeneinanderlegen und vergleichen. Gras gilt nicht als Pflanze mit Blüte: einen blühenden Halm unter die Lupe nehmen. Auf dem Rasen leben an diesem Tag mehr Tiere als erwartet: offen festhalten und fragen, was an dieser Stelle anders ist.",
+   "momente": "Beim Zählen: Trennt das Team Formen oder zählt es Halme? Beim Suchen: Schaut es auch zwischen die Halme an den Boden? Am Tafelbild: Nennt ein Kind das Mähen als Grund? Im Text: Steht nach „weil“ etwas über Nahrung oder Verstecke?"
+  },
+  "vorher": [
+   {
+    "t": "Wiese und gemähten Rasen abgehen, je acht Felder festlegen, auf Scherben, Hundekot und viele Brennnesseln prüfen",
+    "tage": 7
+   },
+   {
+    "t": "Eltern nach Allergien gegen Insektenstiche und Pollen fragen und um lange Hosen und feste Schuhe bitten",
+    "tage": 7
+   },
+   {
+    "t": "8 Schnüre von 4,5 Metern bei jedem Meter markieren, je 4 Stöckchen dazu",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren, Tafeltabelle zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Strauß und Rasenbüschel holen, Erste-Hilfe-Set packen, Wetter prüfen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [

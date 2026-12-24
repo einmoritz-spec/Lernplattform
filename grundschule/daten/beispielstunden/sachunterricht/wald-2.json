@@ -34,7 +34,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit den farbigen Altersfeldern und dem Zählstreifen",
+     "basis": "mit den farbigen Altersfeldern und dem Nachzählen nach jeder Runde",
      "erw": "zusätzlich mit einer Vorhersage für die nächste Runde"
     }
    },
@@ -111,13 +111,19 @@
      "Erzählen",
      "Stummer Impuls"
     ],
-    "tz": [],
+    "tz": [
+     4
+    ],
     "lehrer": "Legt ein dickes Holzstück mit Jahresringen (oder ein Brett) und eine kleine Eichel in die Mitte.\nSagt: „Bis aus so einem Samen ein Baum wird, aus dem man Balken sägen kann, vergehen rund 100 Jahre. Wer pflanzt ihn, und wer sägt ihn?“\nErzählt: „Ihr seid ab heute Försterin und Förster eines kleinen Reviers. Menschen kommen und bestellen Holz.“\nSchreibt die Leitfrage an: Wie viele Bäume dürfen wir heute fällen?",
     "kinder": "Betrachten Holz und Eichel.\nVermuten: „Ich bin dann schon alt.“ „Jemand anderes erntet.“\nÜberlegen, was man aus Holz macht: „Tische, Häuser, Feuer.“\nSchätzen zur Leitfrage: „Alle!“ „Nur wenige.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Holzstück oder Brett, Eichel"
+      "name": "Holzstück mit Jahresringen, Eichel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Leitfrage"
      }
     ],
     "kommentar": "Die 100 Jahre machen die Kernschwierigkeit sofort sichtbar: Wer erntet, hat nicht selbst gepflanzt. Die Schätzungen werden am Ende wieder aufgegriffen."
@@ -135,8 +141,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt je Gruppe den Revierplan mit den Feldern „jung“, „mittel“, „alt“ aus und lässt auf jedes Feld 4 Steine legen.\nErklärt: „Eine Runde sind etwa 30 Jahre. Jede Runde liest ein Kind die Bestellung vor: Haus 3 Bäume, Tisch 1, Brennholz 2. Gefällt werden dürfen alte und mittlere Bäume. Danach rutschen alle Bäume ein Feld weiter.“\nSpielt Runde 1 langsam mit der ganzen Klasse vor, dann allein weiter bis Runde 3.\nFragt beim Herumgehen nur: „Wie viele Bäume stehen noch?“",
-    "kinder": "Legen die Steine.\nVerteilen Ämter, die jede Runde wechseln: Kunde liest vor, Försterin nimmt Steine ins Holzlager, Waldzeit schiebt die Steine weiter, Schreiber zählt.\nSpielen drei Runden und tragen die Zahl der Bäume ins Revierbuch ein.\nStellen fest: „Jetzt ist fast nichts mehr da!“ Gruppen, die fertig sind, zählen, wie viele Bestellungen offen blieben.",
+    "lehrer": "Legt je Gruppe den Revierplan aus und lässt auf jedes Feld 4 Steine legen.\nErklärt: „Eine Runde sind etwa 50 Jahre. Erst liest ein Kind die Bestellung: 6 Bäume. Gefällt werden dürfen alte und mittlere. Danach rutschen alle Bäume ein Feld weiter. Alte bleiben alt.“\nSpielt Runde 1 mit der ganzen Klasse vor, dann spielen die Gruppen bis Runde 3 weiter.\nFragt beim Herumgehen nur: „Wie viele Bäume stehen noch?“",
+    "kinder": "Legen die Steine.\nVerteilen Ämter, die jede Runde wechseln: Kunde liest vor, Försterin nimmt Steine ins Holzlager, Waldzeit schiebt die Steine weiter, Schreiber zählt.\nSpielen drei Runden und tragen ins Revierbuch ein.\nStellen fest: „Jetzt ist nichts mehr da!“ Schnelle Gruppen zählen, wie viele Bäume den Kunden gefehlt haben.",
     "medien": [
      {
       "typ": "blatt",
@@ -147,11 +153,16 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielregeln und Bestellung"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe 24 Steine"
+      "name": "je Gruppe 24 Steine und eine Schale als Holzlager"
      }
     ],
-    "kommentar": "Die Gruppen erleben den Kahlschlag, ohne dass jemand ihn vorhersagt. Die Bestellung ist absichtlich größer als der Vorrat an alten Bäumen, sodass das Weitermachen verlockt.",
+    "kommentar": "Die Gruppen erleben den Kahlschlag, ohne dass jemand ihn vorhersagt. Die Bestellung ist mit Absicht so groß, dass die alten Bäume allein nicht reichen und das Weiterfällen verlockt.",
     "auftrag": [
      "15 Minuten",
      "Spielt drei Runden und erfüllt die Bestellungen.",
@@ -178,19 +189,34 @@
      2,
      3
     ],
-    "lehrer": "Schreibt die Restbäume jeder Gruppe nach Runde 1, 2, 3 an die Tafel.\nFragt: „Warum sind die Wälder leer geworden?“ und „Was kam nie vor?“\nErzählt: „Vor rund 300 Jahren hat man in Sachsen aufgeschrieben: nicht mehr Holz schlagen, als nachwächst. Was bedeutet das für euer Spiel?“\nLässt jede Gruppe eine Regel für Spiel 2 beschließen und auf die Karte schreiben.",
-    "kinder": "Lesen die Zahlen.\nAntworten: „Wir haben mehr gefällt, als nachkam.“ „Niemand hat gepflanzt.“\nBesprechen zu zweit: „Nur alte fällen und neue pflanzen.“\nBasis wählt zwischen den zwei Regelkarten, Erweitert formuliert selbst und rechnet voraus. Die Gruppe stimmt ab.",
+    "lehrer": "Schreibt die Restbäume jeder Gruppe nach Runde 1, 2 und 3 an die Tafel.\nFragt: „Warum sind die Wälder leer geworden?“ und „Was hat im Spiel niemand getan?“\nErzählt: „Vor rund 300 Jahren hat in Sachsen ein Mann aufgeschrieben: Nicht mehr Holz schlagen, als nachwächst. Was heißt das für euer Spiel?“\nLässt jede Gruppe eine Regel für Spiel 2 beschließen.",
+    "kinder": "Lesen die Zahlen.\nAntworten: „Wir haben mehr gefällt, als nachkam.“ „Niemand hat gepflanzt.“\nBesprechen zu zweit und in der Gruppe: „Nur alte fällen und neue pflanzen.“\nStimmen ab und legen ihre Regel sichtbar neben den Plan.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     },
+     {
       "typ": "frei",
-      "name": "Tafel, Regelkarten"
+      "name": "Tafel mit den Zahlen aller Gruppen"
      }
     ],
-    "kommentar": "Die eigenen Zahlen sind der Anlass für die Regel. Erst danach kommt der alte Gedanke, der die Erfahrung in Worte fasst. Jede Gruppe trägt ihre Regel selbst, denn sie wird im zweiten Spiel geprüft."
+    "kommentar": "Die eigenen Zahlen sind der Anlass für die Regel. Erst danach kommt der alte Gedanke, der die Erfahrung in Worte fasst. Jede Gruppe trägt ihre Regel selbst, denn sie wird im zweiten Spiel geprüft.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt zwischen den zwei Regelkarten und sagt, warum."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eine eigene Regel auf die leere Karte und rechnet voraus, wie viele Bäume nach drei Runden stehen."
+     }
+    ]
    },
    {
     "phase": "Bewegungspause",
@@ -202,7 +228,9 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Ruft: „Sämling!“ in die Hocke. „Junger Baum!“ halb aufrichten. „Alter Baum!“ Arme weit. „Sturm!“ sanft schwanken.",
     "kinder": "Bewegen sich passend mit.",
     "medien": [],
@@ -223,8 +251,8 @@
      1,
      3
     ],
-    "lehrer": "Lässt neu aufbauen (4, 4, 4) und erklärt die neue Reihenfolge: ernten nach eurer Regel, alle rutschen weiter, dann pflanzen. Das Pflanzen übernimmt die Försterin.\nDeckt in Runde 2 die Ereigniskarte „Sturm“ und in Runde 3 die Karte „Spechtbaum“ auf und liest sie vor.\nFragt: „Habt ihr alle Bestellungen geschafft? Was sagt ihr den Kunden?“\nGibt schnellen Gruppen eine vierte Runde ohne neue Karte.",
-    "kinder": "Bauen auf.\nErnten, schieben, pflanzen, zählen und tragen ins Revierbuch ein.\nSturm: Ein alter Baum fällt um, kommt ohne Holz aus dem Spiel, dafür wird ein junger gepflanzt. Spechtbaum: Ein alter Stein bekommt einen Punkt und darf nie gefällt werden.\nErklären: „Die Kunden bekommen weniger, sonst ist der Wald bald weg.“\nErweitert-Kinder sagen vor jeder Runde, wie viele alte Bäume danach da sein werden.",
+    "lehrer": "Lässt neu aufbauen (4, 4, 4) und erklärt: erst ernten nach eurer Regel, dann rutschen, dann pflanzen.\nGibt vor Runde 2 die Ereigniskarte „Sturm“ und vor Runde 3 die Karte „Spechtbaum“ aus.\nFragt: „Habt ihr alle Bestellungen geschafft? Was sagt ihr den Kunden?“\nGibt schnellen Gruppen eine vierte Runde ohne neue Karte.",
+    "kinder": "Bauen auf.\nErnten, schieben, pflanzen, zählen und tragen ins Revierbuch ein.\nLesen die Ereigniskarten vor und führen sie aus.\nErklären: „Die Kunden bekommen weniger, sonst ist der Wald bald weg.“",
     "medien": [
      {
       "typ": "blatt",
@@ -235,8 +263,13 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ereigniskarten"
+     },
+     {
       "typ": "frei",
-      "name": "Ereigniskarten, Stift zum Markieren"
+      "name": "je Gruppe 1 Stift zum Markieren"
      }
     ],
     "kommentar": "Jetzt prüfen die Gruppen ihre Regel an sich selbst. Sturm und Spechtbaum zeigen, dass nicht jeder alte Baum geerntet werden kann: Der Wald hat auch andere Aufgaben.",
@@ -248,6 +281,16 @@
      "Fertig, wenn drei Runden mit Ernte und Pflanzung im Revierbuch stehen.",
      "Auf dem Plan stehen wieder 12 Steine (ohne den Sturmbaum gezählt).",
      "Revierbuch, Spiel 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt nach jeder Runde alle Steine auf dem Plan und trägt ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor jeder Runde voraus, wie viele alte Bäume danach dastehen, und prüft die Vorhersage."
+     }
     ]
    },
    {
@@ -266,7 +309,7 @@
      2,
      4
     ],
-    "lehrer": "Lässt jede Gruppe Plan 1 (Ende von Spiel 1, als Zahl) und Plan 2 nebeneinander zeigen.\nFragt: „Welche Regel hat funktioniert? Woran sieht man das?“\nEntwickelt das Tafelbild: alt fällen, neu pflanzen, nicht mehr als nachwächst.\nFragt: „Ein Baum im Spiel braucht zwei Runden bis alt. Wie lange dauert das in echt?“\nLässt jedes Kind die Försterregel mit Begründung ins Revierbuch schreiben.",
+    "lehrer": "Lässt jede Gruppe ihren Revierplan zeigen und die Endzahl aus Spiel 1 daneben nennen.\nFragt: „Welche Regel hat funktioniert? Woran sieht man das?“\nEntwickelt das Tafelbild: alt fällen, neu pflanzen, nicht mehr als nachwächst.\nFragt: „Ein Baum im Spiel braucht zwei Runden bis alt. Wie lange dauert das in echt?“\nLässt jedes Kind die Försterregel mit Begründung ins Revierbuch schreiben.",
     "kinder": "Zeigen und vergleichen.\nErklären: „Wir haben für jeden gefällten einen neuen gepflanzt, darum bleiben 12.“\nSagen die Regel mit.\nAntworten: „Sehr lange, vielleicht 100 Jahre.“\nSchreiben allein ihre Regel, Basis mit Satzanfang.",
     "medien": [
      {
@@ -275,7 +318,12 @@
      },
      {
       "typ": "frei",
-      "name": "die Revierpläne, Tafel"
+      "name": "die Revierpläne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Der Vergleich beider Spiele macht den Unterschied sichtbar. Das eigene Schreiben zeigt, ob jedes Kind die Regel begründen kann, nicht nur die Gruppe."
@@ -305,9 +353,9 @@
     "kommentar": "Die Modellkritik schützt davor, das Spiel für den ganzen Wald zu halten. Die Zielscheibe zeigt, wer noch Unterstützung braucht."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Revierplan (Blatt 1, möglichst auf A3), 24 Steine oder Würfel als Bäume (12 zum Start, 12 zum Pflanzen), 1 Schale „Holzlager“, 2 Regelkarten, 1 leere Karte, 1 Stift\nJe Kind: Revierbuch (Blatt 2)\nRegelkarten (Basis): „Wir fällen nur alte Bäume. Für jeden gefällten pflanzen wir einen neuen.“ und „Wir fällen, so viel bestellt wird, und pflanzen manchmal.“\nEreigniskarten, je Gruppe: „Sturm: Ein alter Baum fällt um. Er gibt kein Holz. Pflanzt dafür einen neuen.“ und „Spechtbaum: Im Stamm ist eine Höhle. Markiert einen alten Baum mit einem Punkt. Er bleibt stehen.“\nLehrkraft: Holzstück oder Brett, Eichel, Tafel, Zielscheibe, Klebepunkte\nVorher: ein Spiel 1 und ein Spiel 2 allein durchspielen. Die Steine müssen auf die Felder passen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Wer nicht mehr Holz schlägt, als nachwächst, hat auch später noch Wald, und muss dafür weit vorausdenken.\n– Der Kreislauf im Boden war Thema der anderen Beispielstunde und kommt hier nicht vor.\n– Das Spiel ist ein Modell: Zahlen, Bestellungen und 30 Jahre je Runde sind Spielwerte, keine Messungen.\nSpiel 1 nachgerechnet (Bestellung 6, alt und mittel erlaubt, nichts wird gepflanzt)\n– Start: 4 jung, 4 mittel, 4 alt.\n– Runde 1: 4 alte und 2 mittlere fällen. Danach 4 mittel, 2 alt.\n– Runde 2: 2 alte und 4 mittlere fällen. Danach 0 Bäume.\n– Runde 3: Nichts mehr da. Wer in Runde 1 weniger nimmt, ist etwas später leer.\nSpiel 2 (Regel: nur alte fällen, gleich viele pflanzen)\n– Reihenfolge je Runde: ernten, weiterrutschen (alte bleiben alt), pflanzen ins Feld jung.\n– In den Runden 1 bis 3 werden höchstens 4 alte Bäume geerntet, der Bestand bleibt 12. Die Bestellung von 6 kann nicht ganz erfüllt werden.\n– Sturm und Spechtbaum verringern die Ernte in der Runde, der Bestand bleibt 12. Der Sturmbaum kommt aus dem Spiel.\n– Bleibt die Gruppe bei „manchmal pflanzen“, zeigt das Spiel, was fehlt. Nicht vorher verbieten.\nLösungen Revierbuch\n– Spiel 1: Nach Runde 1 stehen 6 Bäume, nach Runde 2 und 3 keiner (bei voller Bestellung).\n– Försterregel zum Beispiel: „Wir fällen nur so viele Bäume, wie nachwachsen, und pflanzen neu, weil ein Baum sehr lange braucht.“\nDifferenzierung\n– Basis: farbige Altersfelder, Regelkarten zum Wählen, Satzanfang, Zählen und Schieben als Amt wie alle.\n– Erweitert: eigene Regel, Vorhersage vor jeder Runde, Sternaufgabe im Revierbuch.\n– Alle wechseln durch alle Ämter.\nSensibel umgehen\n– Fällen ist nicht „böse“: Holz wird gebraucht. Es geht um das Maß.\nWenn die Zeit knapp wird\n– In Spiel 2 nur zwei Runden mit „Sturm“, die Försterregel wird gemeinsam an die Tafel und ins Heft geschrieben.",
-  "sachanalyse": "Nachhaltig wirtschaften\n– Wälder wurden vom Mittelalter bis ins 18. Jahrhundert stark übernutzt, Holz war Bau-, Werk- und Brennstoff [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\n– Carlowitz beschrieb 1713 als Erster eine nachhaltige Waldbewirtschaftung: nicht mehr Holz schlagen, als nachwächst [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\n– Bis ein Baum Balken liefert, dauert es rund 100 Jahre, Förster planen für Enkel und Urenkel [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\n– Das Bundeswaldgesetz schützt vor Rodung, kahle Flächen müssen wieder aufgeforstet werden [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\n– Förster zeichnen aus, welche Bäume gefällt werden, sorgen für junge, stabile Wälder und achten auf Naturschutz [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\nWald mit vielen Aufgaben\n– Totholz bietet Nahrung und Wohnraum für Käfer, Pilze und Spechte [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]\n– Der Schwarzspecht zimmert große Höhlen, die später andere Tiere nutzen [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]\n– Mischwälder sind widerstandsfähiger gegen die Klimakrise als Monokulturen [[wf 29]] [[wf 80]]\n– Durch Sturm, Trockenheit und Borkenkäfer nahm die Fläche der Fichte um 17 % ab [[bmbwi]]\nWald und Menschen\n– Ein großer Teil des Waldes gehört Privatleuten, den Ländern und den Gemeinden, betreten darf ihn jeder zur Erholung [[tiw 29]] [[wb 28–29, 55]]",
+  "material": "Je Gruppe (6): 1 Revierplan auf A3, 24 Steine oder Würfel als Bäume, 1 Schale als Holzlager, 1 Stift\nJe Kind: Revierbuch\nLehrkraft: Holzstück oder Brett, Eichel, Zielscheibe, Klebepunkte",
+  "notizen": "Plan B\n– Zeit knapp: In Spiel 2 nur zwei Runden mit „Sturm“. Die Försterregel wird gemeinsam an die Tafel geschrieben.\n– Eine Gruppe bleibt bei „manchmal pflanzen“: spielen lassen, das Spiel zeigt, was fehlt.\nErwartete Ergebnisse\n– Die Zahlen beider Spiele stehen auf der Lösungskarte. Abweichungen entstehen, wenn weniger gefällt wird als bestellt.\nOrganisation\n– Fällen ist nicht böse: Holz wird gebraucht. Es geht um das Maß.\n– Die Steine nach Spiel 1 wieder auf 4, 4, 4 legen lassen, den Rest als Pflanzvorrat in die Schale.",
+  "sachanalyse": "Nachhaltig wirtschaften\n– Wälder wurden vom Mittelalter bis ins 18. Jahrhundert stark übernutzt, Holz war Bau-, Werk- und Brennstoff [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\n– Carlowitz beschrieb 1713 als Erster eine nachhaltige Waldbewirtschaftung: nicht mehr Holz schlagen, als nachwächst [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\n– Bis ein Baum Balken liefert, dauert es rund 100 Jahre, Förster planen für Enkel und Urenkel [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\n– Das Bundeswaldgesetz schützt vor Rodung, kahle Flächen müssen wieder aufgeforstet werden [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\n– Förster zeichnen aus, welche Bäume gefällt werden, sorgen für junge, stabile Wälder und achten auf Naturschutz [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]\nWald mit vielen Aufgaben\n– Der Wald reinigt Wasser und Luft, schützt den Boden, speichert Kohlenstoff, liefert Holz und dient der Erholung [[wf 3]] [[wb 89]] [[tiw 5]]\n– Der Schwarzspecht zimmert große Höhlen, die später andere Tiere nutzen [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]\n– Mischwälder sind widerstandsfähiger gegen die Klimakrise als Monokulturen [[wf 29]] [[wf 80]]\n– Durch Sturm, Trockenheit und Borkenkäfer nahm die Fläche der Fichte um 17 % ab [[bmbwi]]\nWald und Menschen\n– Der Wald gehört vor allem Privatleuten, Ländern, Städten und Gemeinden, betreten darf ihn jeder zur Erholung [[tiw 29]] [[wb 28–29, 55]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Holz von Bäumen stammt und Menschen es nutzen. Dass ein Baum sehr lange wächst und Ernte und Nachwuchs zusammenpassen müssen, haben viele noch nicht durchdacht. Arbeiten in Vierergruppen mit Ämtern ist bekannt.",
   "lv": {
    "vw": [
@@ -378,7 +426,144 @@
    "Der Schüler kann nach dem ersten Spiel mit dem Revierbuch mit Zahlen das Verschwinden der Bäume im Revier erklären.",
    "Der Schüler kann in der Gruppe vor dem zweiten Spiel gemeinsam eine Regel für Ernte und Pflanzung vereinbaren.",
    "Der Schüler kann am Ende an der eigenen Försterregel mit eigenen Worten begründen, warum Förster heute für Menschen in vielen Jahren mitdenken."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das ungleiche Revier",
+   "min": 10,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Lässt ein neues Revier legen: 8 alte, 2 mittlere, 2 junge Bäume, und liest die Karte vor.\nFragt: „Ihr fällt nur alte. Wie viele Bäume höchstens, wenn die Kunden dreimal gleich viel bekommen sollen?“\nLässt die Lösung am Plan durchspielen: „Alles auf einmal wäre möglich. Was passiert dann in der nächsten Runde?“",
+   "kinder": "Probieren mit den Steinen verschiedene Zahlen aus und pflanzen jedes Mal so viele, wie sie fällen.\nFinden: „Höchstens 4. Wenn wir jedes Mal 4 fällen, reicht es dreimal. Danach stehen 4, 4 und 4.“\nVergleichen: „Fällen wir 8, bekommen die Kunden in der nächsten Runde nur 2.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Aufgabe ungleiches Revier"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich für sichere Klassen: Viele alte Bäume sehen nach Überfluss aus. Die Kinder sehen, dass auch ein voller Wald über mehrere Runden eingeteilt werden muss."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spielregeln und Bestellung",
+    "art": "text",
+    "text": "So geht eine Runde (etwa 50 Jahre):\n1. Bestellung vorlesen: Für ein Haus 3 Bäume, für einen Tisch 1 Baum, für Brennholz 2 Bäume. Zusammen 6.\n2. Fällen: alte und mittlere Bäume ins Holzlager. Junge bleiben stehen.\n3. Alle rutschen ein Feld weiter: jung wird mittel, mittel wird alt, alt bleibt alt.\n4. Nur in Spiel 2: Die Försterin pflanzt neue Bäume in das Feld jung.\n5. Zählen und ins Revierbuch eintragen.\nÄmter wechseln nach jeder Runde: Kunde, Försterin, Waldzeit, Schreiber."
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Regel A: Wir fällen nur alte Bäume. Für jeden gefällten pflanzen wir einen neuen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Regel B: Wir fällen, so viel bestellt wird, und pflanzen manchmal einen Baum.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unsere Regel: ______________________________",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ereigniskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sturm: Ein alter Baum fällt um. Er kommt ohne Holz aus dem Spiel. Pflanzt dafür in dieser Runde einen Baum mehr.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spechtbaum: In einem alten Stamm ist eine Höhle. Markiert einen alten Baum mit einem Punkt. Er bleibt für immer stehen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Wie viele Bäume dürfen wir heute fällen?\nalte Bäume fällen, neue pflanzen\nnicht mehr fällen, als nachwächst\nvorausdenken: Ein Baum braucht rund 100 Jahre\n\nSpiel 1 bei voller Bestellung: nach Runde 1 stehen 6 Bäume, danach keiner.\nSpiel 2 mit Regel A: Runde 1 gefällt 4, gepflanzt 4, 12 Bäume. Runde 2 mit Sturm: gefällt 3, gepflanzt 4, 12 Bäume. Runde 3 mit Spechtbaum: gefällt 3, gepflanzt 3, 12 Bäume.\nRevierbuch 3: 10, dann 8, dann 6 Bäume. In Runde 4 gibt es nur noch 2 alte."
+   },
+   {
+    "id": "k5",
+    "name": "Aufgabe ungleiches Revier",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Neues Revier: 8 alte, 2 mittlere, 2 junge Bäume. Fällt nur alte und pflanzt so viele nach. Wie viele höchstens, wenn es dreimal gleich viele sein sollen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Ein Spiel 1 und ein Spiel 2 allein durchspielen, prüfen, ob die Steine auf die Felder passen",
+    "tage": 5
+   },
+   {
+    "t": "Holzstück mit Jahresringen und Eichel besorgen",
+    "tage": 5
+   },
+   {
+    "t": "Revierpläne auf A3 kopieren, Regel- und Ereigniskarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "6 Schalen mit je 24 Steinen und einer Holzlager-Schale packen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Revier steht für jeden Vorrat, der nachwächst, aber langsam: Fische im Teich, Kräuter am Weg, Holz im Wald. Die Regel „nicht mehr nehmen, als nachkommt“ lässt sich an 12 Steinen vollständig überblicken. Gerade weil das Spiel so klein ist, kann man die Regel prüfen.",
+   "gegenwart": "Drittklässler sitzen an Holztischen, schreiben auf Papier und sehen an Waldwegen gestapelte Stämme. Viele haben die Meinung gehört, Bäumefällen sei schlecht. Im Spiel erleben sie selbst, dass Menschen Holz bestellen und jemand über das Maß entscheiden muss.",
+   "zukunft": "Nachhaltigkeit begegnet den Kindern wieder bei Wasser, Energie und Konsum. Wer einmal erlebt hat, dass eine Entscheidung erst zwei Runden später Folgen zeigt, hat dafür ein konkretes Beispiel, an das sich spätere Begriffe hängen können.",
+   "struktur": "Bestand, Ernte und Nachwuchs hängen zusammen. Übersteigt die Ernte den Nachwuchs, schrumpft der Vorrat. Weil ein gepflanzter Baum erst nach zwei Runden alt ist, hilft Pflanzen nicht sofort, und wer pflanzt, erntet oft nicht selbst.",
+   "zugang": "Die Kinder sind Försterinnen und Förster und haben Kundschaft mit festen Wünschen. Der erste, ungeregelte Durchgang endet im leeren Revier. Dieses eigene Ergebnis wirft die Frage auf, die dann im zweiten Durchgang bearbeitet wird.",
+   "bildung": "Die Kinder erfahren, dass ein gerechter Umgang mit der Natur auch Menschen einschließt, die erst viel später leben. Sie erleben sich als Leute, die Regeln aushandeln, an den Folgen messen und manchmal einem Kunden etwas abschlagen müssen.",
+   "reduktion": "Drei Altersstufen ersetzen das stetige Wachsen, eine Runde steht für etwa 50 Jahre, die Zahlen sind Spielwerte. Baumarten, Boden, Klima und Holzpreise fehlen, Sturm und Spechtbaum deuten weitere Einflüsse nur an. Der Grundzusammenhang zwischen Ernte und Nachwuchs bleibt dabei richtig.",
+   "lernaufgabe": "„Menschen bestellen Holz. Wie viele Bäume dürft ihr fällen, damit auch die übernächste Kundschaft noch etwas bekommt?“ Die Kinder müssen dafür eine Regel erfinden oder wählen, sie über mehrere Runden durchhalten und am Bestand ablesen, ob sie trägt.",
+   "methodik": "Das freie Spiel kommt vor der Regel, denn eine vorgegebene Regel würde nur befolgt und nicht gebraucht. Gespielt wird in Gruppen mit Steinen statt an der Tafel, damit jedes Kind selbst etwas wegnimmt oder pflanzt. Carlowitz’ Satz kommt erst, wenn die Kinder das Problem erlebt haben.",
+   "diff": "Alle spielen beide Durchgänge, zählen und begründen die Försterregel. Basis wählt eine Regelkarte und schreibt mit Satzanfang, Erweitert formuliert eine eigene Regel und sagt den Bestand voraus. Wer beim Vorspielen die Runde nicht in der richtigen Reihenfolge nachlegen kann, bekommt das Amt Schreiber erst ab Runde 2.",
+   "schwierig": "Die Steine werden beim Rutschen doppelt verschoben: immer bei den mittleren beginnen, erst sie nach alt, dann die jungen nach mitte. „Wir pflanzen, also ist gleich wieder alles da“: am Feld jung zeigen, dass dort nicht gefällt werden darf. Gruppen streiten um die Regel: abstimmen und die andere Idee für eine vierte Runde notieren.",
+   "momente": "In Spiel 1: Schaut das Kind nur auf die Bestellung oder auch auf den Vorrat? Beim Regelfinden: Nennt es den Nachwuchs als Maß? In Spiel 2: Kann es vor dem Rutschen sagen, was nächste Runde alt sein wird? Am Ende: Kommt in der Begründung die lange Wachstumszeit vor?"
+  }
  },
  "blaetter": [
   {
@@ -430,7 +615,7 @@
     },
     {
      "titel": "Jede Runde",
-     "text": "1. Fällen   2. Alle rutschen ein Feld weiter   3. Pflanzen (nur Spiel 2)",
+     "text": "1. Fällen   2. Alle rutschen ein Feld weiter, alte bleiben alt   3. Pflanzen (nur Spiel 2)",
      "stil": "tipp",
      "align": "mitte",
      "typ": "kasten"

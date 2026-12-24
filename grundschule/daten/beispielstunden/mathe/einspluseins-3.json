@@ -150,13 +150,9 @@
     "kinder": "Sagen: „Beide sind 12.“\nVermuten eine Anzahl und einen Ort: „Die liegen nebeneinander“ oder „überall verteilt“.\nLegen mit dem Finger in der Luft, wo 6 + 7 und wo 7 + 6 neben 6 + 6 liegen müsste.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "5 große Karten: 6 + 6, 7 + 5, 6 + 7, 7 + 6, 6 + 5"
-     },
-     {
       "typ": "karten",
-      "ref": "k3",
-      "name": "Tafelbild und Lösungen"
+      "ref": "k5",
+      "name": "Fünf große Karten"
      }
     ],
     "kommentar": "Die Frage nach dem Ort gibt dem Ordnen ein Ziel. Das Anlegen an wenigen Karten klärt die Regel der Tafel, ohne sie fertig zu zeigen."
@@ -181,17 +177,37 @@
     "medien": [
      {
       "typ": "karten",
-      "ref": "k1",
-      "name": "Aufgabenkarten Reihe 1 bis 5"
+      "ref": "ua",
+      "name": "Umschlag A"
      },
      {
       "typ": "karten",
-      "ref": "k2",
-      "name": "Aufgabenkarten Reihe 6 bis 10"
+      "ref": "ub",
+      "name": "Umschlag B"
+     },
+     {
+      "typ": "karten",
+      "ref": "uc",
+      "name": "Umschlag C"
+     },
+     {
+      "typ": "karten",
+      "ref": "ud",
+      "name": "Umschlag D"
+     },
+     {
+      "typ": "karten",
+      "ref": "ue",
+      "name": "Umschlag E"
+     },
+     {
+      "typ": "karten",
+      "ref": "uf",
+      "name": "Umschlag F"
      },
      {
       "typ": "frei",
-      "name": "6 Umschläge und 6 Bögen Tonpapier"
+      "name": "6 Bögen Tonpapier, je Basisgruppe 1 Zwanzigerfeld"
      }
     ],
     "kommentar": "Jede Karte hat genau einen Platz, der sich aus beiden Zahlen ergibt. So entsteht die Ordnung, auf der alle Entdeckungen beruhen.",
@@ -293,13 +309,13 @@
       "name": "je Paar 1 Zwanzigerfeld und 12 Wendeplättchen"
      }
     ],
-    "kommentar": "Das Umdrehen macht gegensinniges Verändern zu einer einzigen Handlung. So kann die Begründung an etwas Sichtbarem hängen.",
+    "kommentar": "Das Umdrehen macht gegensinniges Verändern zu einer einzigen Handlung. Die Kinder können ihre Begründung an das Plättchen hängen, das die Farbe wechselt.",
     "auftrag": [
      "12 Minuten",
      "Lege, drehe ein Plättchen um und erkläre.",
      "Zu zweit, abwechselnd drehen",
      "Zwanzigerfeld, Satzanfang „Eins weniger …“",
-     "Fertig, wenn Aufgaben 1 und 2 gelöst sind ist.",
+     "Fertig, wenn Aufgaben 1 und 2 gelöst sind.",
      "Partnerkind hört zu und nickt oder fragt nach",
      "Blatt, Aufgaben 1 und 2"
     ],
@@ -377,12 +393,18 @@
     "tz": [
      4
     ],
-    "lehrer": "Schreibt 9 + 5 an: „Welche leichte Aufgabe hat dasselbe Ergebnis?“\nLässt die Aufgaben 3 und 4 bearbeiten.\nLegt die Lösungen zur Kontrolle vorn aus.",
+    "lehrer": "Schreibt 9 + 5 an: „Welche leichte Aufgabe hat dasselbe Ergebnis?“\nLässt die Aufgaben 3 und 4 bearbeiten.\nLegt die Lösungen verdeckt vorn aus, wer fertig ist, vergleicht dort.",
     "kinder": "Nennen 10 + 4 und begründen: „Eins wandert von der 5 zur 9.“\nWandeln die Aufgaben um. Schnelle suchen alle Aufgaben mit 14.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Immer 12"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Die Entdeckung wird zum Rechenvorteil. Die 14er-Aufgabe verlangt, die schräge Reihe im Kopf zu finden.",
@@ -392,7 +414,7 @@
      "Jedes Kind für sich",
      "Zwanzigerfeld",
      "Fertig, wenn Aufgabe 3 gelöst ist.",
-     "Lösungsblatt vorn",
+     "Vergleich mit dem Lösungsblatt vorn",
      "Blatt, Aufgaben 3 und 4"
     ],
     "teile": [
@@ -426,15 +448,24 @@
     "medien": [
      {
       "typ": "karten",
-      "ref": "k3",
-      "name": "Tafelbild und Lösungen"
+      "ref": "k5",
+      "name": "Karten 6 + 6 und 7 + 5"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto oder drei Karten mit gelbem Punkt"
      }
     ],
     "kommentar": "Die Übertragung auf 14 zeigt, ob die Kinder das Muster verstanden haben und nicht nur die gelbe Reihe wiedererkennen."
    }
   ],
-  "material": "Je Paar (12 Paare): 1 Zwanzigerfeld, 12 Wendeplättchen rot/blau\nLehrkraft: großes Zwanzigerfeld mit Wendeplättchen, 5 große Aufgabenkarten, 9 gelbe Klebepunkte, Kamera oder Tablet\nJe Gruppe (6 Gruppen): Tonpapier als Unterlage, 1 Umschlag, 1 dicker Stift\nJe Kind: Blatt „Immer 12“, Bleistift",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wird eine Zahl um 1 größer und die andere um 1 kleiner, bleibt die Summe gleich.\n– Die Tafel liefert die Entdeckung, das Umdrehen eines Plättchens die Begründung.\n– Erwartete Schwierigkeit: Kinder rechnen jede Karte einzeln. Dann nur nach den beiden Zahlen fragen, nicht nach dem Ergebnis.\nDifferenzierung\n– Basis: kleineres Tafelstück, Zwanzigerfeld, Satzanfänge.\n– Erweitert: Mittelstück mit Begründung, Aufgaben mit 14 aus dem Kopf.\n– Frühe Gruppen beim Puzzle üben die Ergebnisse reihum. Frühe Kinder beim Anwenden erfinden eine neue schräge Reihe.\nPlan B\n– Ist zu wenig Platz am Boden, die Stücke auf zusammengeschobenen Tischen auslegen.\nWenn die Zeit knapp wird\n– Beim Forschergang nur einen Besuchstisch. Aufgabe 4 wird Zusatz.",
+  "material": "Je Paar (12 Paare): 1 Zwanzigerfeld, 12 Wendeplättchen\nLehrkraft: großes Zwanzigerfeld mit Wendeplättchen, 9 gelbe Klebepunkte, Kamera oder Tablet, 10 Stifte (Reserve)\nJe Gruppe (6): 1 Bogen Tonpapier, 1 Umschlag, 1 dicker Stift\nJe Kind: Blatt „Immer 12“, Bleistift",
+  "notizen": "Plan B\n– Zu wenig Platz am Boden: die sechs Stücke auf zusammengeschobenen Tischen auslegen.\n– Wird die Zeit knapp, besucht jede Gruppe beim Forschergang nur einen Tisch und Aufgabe 4 wird Zusatz.\nErwartete Ergebnisse\n– Aufgaben mit 12: neun Karten von 2 + 10 bis 10 + 2.\n– Nach rechts und nach unten wird das Ergebnis um 1 größer, schräg nach rechts unten um 2.\n– Für 14 gibt es 7 Karten.\nOrganisation\n– Stücke beim Zusammenschieben: oben A, B, C, darunter D, E, F.\n– Frühe Puzzle-Gruppen nennen reihum die Ergebnisse ihrer Karten.\nSicherheit\n– Beim Galeriegang und an der Bodentafel gehen alle, niemand tritt auf Karten.",
   "sachanalyse": "Ausgleichen und Ableiten\n– Bei einer Ausgleichsaufgabe wird ein Summand um 1 verändert und der andere gegensinnig um 1, das Ergebnis bleibt gleich [[pkarsv 38]]\n– Aus 9 + 4 wird so 10 + 3, man spricht von der Konstanz der Summe [[pkarsv 38]]\n– Aufgaben mit einem Summanden 9 lassen sich über die Nachbaraufgaben mit 10 lösen [[pka11t 1]]\n– 20 von 32 Aufgaben mit Zehnerübergang können mithilfe von Nachbaraufgaben gelöst werden [[pka11t 1]]\nDie Einspluseinstafel\n– An der Tafel kann gefragt werden, welche Aufgabe neben, über oder unter einer anderen liegt [[pka11t 2]]\n– Ausschnitte der Tafel mit Aufgabenkärtchen werden zusammengesetzt [[pka11t 2]]\n– Bei Entdeckerpäckchen lenken Farben, Pfeile und Plättchen den Blick auf Beziehungen zwischen Aufgaben [[pkagas pkagas:1]]\nÜben mit Zusammenhang\n– Beim produktiven Üben arbeiten alle an denselben Zusammenhängen nach ihren Möglichkeiten, die Rückmeldung kommt oft aus der Sache [[wittm90 157, 159, 161]]\n– Lernschwache Kinder brauchen gerade größere Zusammenhänge [[wittm90 160]]",
   "lernvoraussetzungen": "Die Kinder können im Zahlenraum bis 20 mit Material addieren und kennen das Zwanzigerfeld. Sie lesen Plusaufgaben sicher und schreiben kurze Sätze mit Hilfe.",
   "lv": {
@@ -500,11 +531,11 @@
   ],
   "vorher": [
    {
-    "t": "Aufgabenkarten auf festes Papier drucken, schneiden und auf sechs Umschläge verteilen: A (Zeilen 1 bis 5, zweite Zahl 1 bis 3), B (4 bis 7), C (8 bis 10), D, E, F ebenso für die Zeilen 6 bis 10",
+    "t": "Aufgabenkarten auf festes Papier drucken und schneiden, jeden der sechs Sätze A bis F in einen eigenen Umschlag stecken",
     "tage": 3
    },
    {
-    "t": "Freien Platz für eine Tafel von etwa 10 mal 10 Karten am Boden planen",
+    "t": "Freien Platz am Boden für eine Tafel aus 10 mal 10 Karten planen",
     "tage": 1
    },
    {
@@ -514,522 +545,387 @@
   ],
   "karten": [
    {
-    "id": "k1",
-    "name": "Aufgabenkarten Reihe 1 bis 5",
+    "id": "ua",
+    "name": "Umschlag A",
     "art": "karten",
     "gr": "klein",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "1 + 1",
-      "r": "",
-      "bild": ""
+      "v": "1 + 1"
      },
      {
-      "v": "1 + 2",
-      "r": "",
-      "bild": ""
+      "v": "1 + 2"
      },
      {
-      "v": "1 + 3",
-      "r": "",
-      "bild": ""
+      "v": "1 + 3"
      },
      {
-      "v": "1 + 4",
-      "r": "",
-      "bild": ""
+      "v": "2 + 1"
      },
      {
-      "v": "1 + 5",
-      "r": "",
-      "bild": ""
+      "v": "2 + 2"
      },
      {
-      "v": "1 + 6",
-      "r": "",
-      "bild": ""
+      "v": "2 + 3"
      },
      {
-      "v": "1 + 7",
-      "r": "",
-      "bild": ""
+      "v": "3 + 1"
      },
      {
-      "v": "1 + 8",
-      "r": "",
-      "bild": ""
+      "v": "3 + 2"
      },
      {
-      "v": "1 + 9",
-      "r": "",
-      "bild": ""
+      "v": "3 + 3"
      },
      {
-      "v": "1 + 10",
-      "r": "",
-      "bild": ""
+      "v": "4 + 1"
      },
      {
-      "v": "2 + 1",
-      "r": "",
-      "bild": ""
+      "v": "4 + 2"
      },
      {
-      "v": "2 + 2",
-      "r": "",
-      "bild": ""
+      "v": "4 + 3"
      },
      {
-      "v": "2 + 3",
-      "r": "",
-      "bild": ""
+      "v": "5 + 1"
      },
      {
-      "v": "2 + 4",
-      "r": "",
-      "bild": ""
+      "v": "5 + 2"
      },
      {
-      "v": "2 + 5",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "2 + 6",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "2 + 7",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "2 + 8",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "2 + 9",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "2 + 10",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 1",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 2",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 3",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 4",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 5",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 6",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 7",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 8",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 9",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "3 + 10",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 1",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 2",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 3",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 4",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 5",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 6",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 7",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 8",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 9",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "4 + 10",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 1",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 2",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 3",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 4",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 5",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 6",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 7",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 8",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 9",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "5 + 10",
-      "r": "",
-      "bild": ""
+      "v": "5 + 3"
      }
     ]
    },
    {
-    "id": "k2",
-    "name": "Aufgabenkarten Reihe 6 bis 10",
+    "id": "ub",
+    "name": "Umschlag B",
     "art": "karten",
     "gr": "klein",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "6 + 1",
-      "r": "",
-      "bild": ""
+      "v": "1 + 4"
      },
      {
-      "v": "6 + 2",
-      "r": "",
-      "bild": ""
+      "v": "1 + 5"
      },
      {
-      "v": "6 + 3",
-      "r": "",
-      "bild": ""
+      "v": "1 + 6"
      },
      {
-      "v": "6 + 4",
-      "r": "",
-      "bild": ""
+      "v": "1 + 7"
      },
      {
-      "v": "6 + 5",
-      "r": "",
-      "bild": ""
+      "v": "2 + 4"
      },
      {
-      "v": "6 + 6",
-      "r": "",
-      "bild": ""
+      "v": "2 + 5"
      },
      {
-      "v": "6 + 7",
-      "r": "",
-      "bild": ""
+      "v": "2 + 6"
      },
      {
-      "v": "6 + 8",
-      "r": "",
-      "bild": ""
+      "v": "2 + 7"
      },
      {
-      "v": "6 + 9",
-      "r": "",
-      "bild": ""
+      "v": "3 + 4"
      },
      {
-      "v": "6 + 10",
-      "r": "",
-      "bild": ""
+      "v": "3 + 5"
      },
      {
-      "v": "7 + 1",
-      "r": "",
-      "bild": ""
+      "v": "3 + 6"
      },
      {
-      "v": "7 + 2",
-      "r": "",
-      "bild": ""
+      "v": "3 + 7"
      },
      {
-      "v": "7 + 3",
-      "r": "",
-      "bild": ""
+      "v": "4 + 4"
      },
      {
-      "v": "7 + 4",
-      "r": "",
-      "bild": ""
+      "v": "4 + 5"
      },
      {
-      "v": "7 + 5",
-      "r": "",
-      "bild": ""
+      "v": "4 + 6"
      },
      {
-      "v": "7 + 6",
-      "r": "",
-      "bild": ""
+      "v": "4 + 7"
      },
      {
-      "v": "7 + 7",
-      "r": "",
-      "bild": ""
+      "v": "5 + 4"
      },
      {
-      "v": "7 + 8",
-      "r": "",
-      "bild": ""
+      "v": "5 + 5"
      },
      {
-      "v": "7 + 9",
-      "r": "",
-      "bild": ""
+      "v": "5 + 6"
      },
      {
-      "v": "7 + 10",
-      "r": "",
-      "bild": ""
+      "v": "5 + 7"
+     }
+    ]
+   },
+   {
+    "id": "uc",
+    "name": "Umschlag C",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 + 8"
      },
      {
-      "v": "8 + 1",
-      "r": "",
-      "bild": ""
+      "v": "1 + 9"
      },
      {
-      "v": "8 + 2",
-      "r": "",
-      "bild": ""
+      "v": "1 + 10"
      },
      {
-      "v": "8 + 3",
-      "r": "",
-      "bild": ""
+      "v": "2 + 8"
      },
      {
-      "v": "8 + 4",
-      "r": "",
-      "bild": ""
+      "v": "2 + 9"
      },
      {
-      "v": "8 + 5",
-      "r": "",
-      "bild": ""
+      "v": "2 + 10"
      },
      {
-      "v": "8 + 6",
-      "r": "",
-      "bild": ""
+      "v": "3 + 8"
      },
      {
-      "v": "8 + 7",
-      "r": "",
-      "bild": ""
+      "v": "3 + 9"
      },
      {
-      "v": "8 + 8",
-      "r": "",
-      "bild": ""
+      "v": "3 + 10"
      },
      {
-      "v": "8 + 9",
-      "r": "",
-      "bild": ""
+      "v": "4 + 8"
      },
      {
-      "v": "8 + 10",
-      "r": "",
-      "bild": ""
+      "v": "4 + 9"
      },
      {
-      "v": "9 + 1",
-      "r": "",
-      "bild": ""
+      "v": "4 + 10"
      },
      {
-      "v": "9 + 2",
-      "r": "",
-      "bild": ""
+      "v": "5 + 8"
      },
      {
-      "v": "9 + 3",
-      "r": "",
-      "bild": ""
+      "v": "5 + 9"
      },
      {
-      "v": "9 + 4",
-      "r": "",
-      "bild": ""
+      "v": "5 + 10"
+     }
+    ]
+   },
+   {
+    "id": "ud",
+    "name": "Umschlag D",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "6 + 1"
      },
      {
-      "v": "9 + 5",
-      "r": "",
-      "bild": ""
+      "v": "6 + 2"
      },
      {
-      "v": "9 + 6",
-      "r": "",
-      "bild": ""
+      "v": "6 + 3"
      },
      {
-      "v": "9 + 7",
-      "r": "",
-      "bild": ""
+      "v": "7 + 1"
      },
      {
-      "v": "9 + 8",
-      "r": "",
-      "bild": ""
+      "v": "7 + 2"
      },
      {
-      "v": "9 + 9",
-      "r": "",
-      "bild": ""
+      "v": "7 + 3"
      },
      {
-      "v": "9 + 10",
-      "r": "",
-      "bild": ""
+      "v": "8 + 1"
      },
      {
-      "v": "10 + 1",
-      "r": "",
-      "bild": ""
+      "v": "8 + 2"
      },
      {
-      "v": "10 + 2",
-      "r": "",
-      "bild": ""
+      "v": "8 + 3"
      },
      {
-      "v": "10 + 3",
-      "r": "",
-      "bild": ""
+      "v": "9 + 1"
      },
      {
-      "v": "10 + 4",
-      "r": "",
-      "bild": ""
+      "v": "9 + 2"
      },
      {
-      "v": "10 + 5",
-      "r": "",
-      "bild": ""
+      "v": "9 + 3"
      },
      {
-      "v": "10 + 6",
-      "r": "",
-      "bild": ""
+      "v": "10 + 1"
      },
      {
-      "v": "10 + 7",
-      "r": "",
-      "bild": ""
+      "v": "10 + 2"
      },
      {
-      "v": "10 + 8",
-      "r": "",
-      "bild": ""
+      "v": "10 + 3"
+     }
+    ]
+   },
+   {
+    "id": "ue",
+    "name": "Umschlag E",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "6 + 4"
      },
      {
-      "v": "10 + 9",
-      "r": "",
-      "bild": ""
+      "v": "6 + 5"
      },
      {
-      "v": "10 + 10",
-      "r": "",
-      "bild": ""
+      "v": "6 + 6"
+     },
+     {
+      "v": "6 + 7"
+     },
+     {
+      "v": "7 + 4"
+     },
+     {
+      "v": "7 + 5"
+     },
+     {
+      "v": "7 + 6"
+     },
+     {
+      "v": "7 + 7"
+     },
+     {
+      "v": "8 + 4"
+     },
+     {
+      "v": "8 + 5"
+     },
+     {
+      "v": "8 + 6"
+     },
+     {
+      "v": "8 + 7"
+     },
+     {
+      "v": "9 + 4"
+     },
+     {
+      "v": "9 + 5"
+     },
+     {
+      "v": "9 + 6"
+     },
+     {
+      "v": "9 + 7"
+     },
+     {
+      "v": "10 + 4"
+     },
+     {
+      "v": "10 + 5"
+     },
+     {
+      "v": "10 + 6"
+     },
+     {
+      "v": "10 + 7"
+     }
+    ]
+   },
+   {
+    "id": "uf",
+    "name": "Umschlag F",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "6 + 8"
+     },
+     {
+      "v": "6 + 9"
+     },
+     {
+      "v": "6 + 10"
+     },
+     {
+      "v": "7 + 8"
+     },
+     {
+      "v": "7 + 9"
+     },
+     {
+      "v": "7 + 10"
+     },
+     {
+      "v": "8 + 8"
+     },
+     {
+      "v": "8 + 9"
+     },
+     {
+      "v": "8 + 10"
+     },
+     {
+      "v": "9 + 8"
+     },
+     {
+      "v": "9 + 9"
+     },
+     {
+      "v": "9 + 10"
+     },
+     {
+      "v": "10 + 8"
+     },
+     {
+      "v": "10 + 9"
+     },
+     {
+      "v": "10 + 10"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Fünf große Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "6 + 6"
+     },
+     {
+      "v": "7 + 5"
+     },
+     {
+      "v": "6 + 7"
+     },
+     {
+      "v": "7 + 6"
+     },
+     {
+      "v": "6 + 5"
      }
     ]
    },
@@ -1037,7 +933,7 @@
     "id": "k3",
     "name": "Tafelbild und Lösungen",
     "art": "text",
-    "text": "Die Plustafel: 10 Zeilen, 10 Spalten\nZeile: erste Zahl 1 bis 10, Spalte: zweite Zahl 1 bis 10\nStücke: oben A (Spalten 1 bis 3), B (4 bis 7), C (8 bis 10), Zeilen 1 bis 5\nunten D (Spalten 1 bis 3), E (4 bis 7), F (8 bis 10), Zeilen 6 bis 10\n\nAlle Aufgaben mit 12:\n2 + 10, 3 + 9, 4 + 8, 5 + 7, 6 + 6, 7 + 5, 8 + 4, 9 + 3, 10 + 2\n\nTafelbild:\n6 + 6 = 12\n7 + 5 = 12\nEine Zahl 1 größer, die andere 1 kleiner:\nDas Ergebnis bleibt gleich.\n\nNach rechts und nach unten: Ergebnis 1 größer.\nSchräg nach rechts unten: Ergebnis 2 größer."
+    "text": "Die Plustafel: 10 Zeilen, 10 Spalten\nZeile: erste Zahl 1 bis 10, Spalte: zweite Zahl 1 bis 10\nStücke: oben A (Spalten 1 bis 3), B (4 bis 7), C (8 bis 10), Zeilen 1 bis 5\nunten D (Spalten 1 bis 3), E (4 bis 7), F (8 bis 10), Zeilen 6 bis 10\n\nAlle Aufgaben mit 12:\n2 + 10, 3 + 9, 4 + 8, 5 + 7, 6 + 6, 7 + 5, 8 + 4, 9 + 3, 10 + 2\n\nTafelbild:\n6 + 6 = 12\n7 + 5 = 12\nEine Zahl 1 größer, die andere 1 kleiner:\nDas Ergebnis bleibt gleich.\n\nNach rechts und nach unten: Ergebnis 1 größer.\nSchräg nach rechts unten: Ergebnis 2 größer.\n\nBlatt\n1) immer 12\n2) Eine Zahl wird um 1 größer, die andere um 1 kleiner. Das Ergebnis bleibt gleich.\n3) 10 + 4 = 14, 10 + 4 = 14, 10 + 6 = 16, 10 + 3 = 13, 10 + 3 = 13, 10 + 6 = 16\n4) 4 + 10, 5 + 9, 6 + 8, 7 + 7, 8 + 6, 9 + 5, 10 + 4"
    },
    {
     "id": "k4",
@@ -1064,7 +960,42 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die längste schräge Reihe",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Zeigt auf die Riesentafel: „Jede schräge Reihe von links unten nach rechts oben hat ihre eigene Zahl. Welche Reihe ist die längste? Welche ist die kürzeste? Vermutet erst, dann legt Punkte oder Stifte daran.“\nFragt: „Warum ist gerade diese Reihe so lang?“",
+   "kinder": "Vermuten, zählen die Karten einer Reihe und vergleichen.\nFinden: Die Reihe der 11 hat 10 Karten, die Reihen der 2 und der 20 nur eine.\nBegründen: „Bei 11 kann die erste Zahl 1 bis 10 sein, immer gibt es eine passende zweite.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die ausgelegte Riesentafel, 10 Stifte zum Markieren"
+    }
+   ],
+   "kommentar": "Die Kinder wenden den Ausgleich auf alle Reihen an und stoßen an die Grenzen der Tafel. Das lohnt sich, wenn die Gruppen beim Forschergang früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Die schräge Reihe der 12 steht für alle Aufgaben, die sich durch gegensinniges Verändern ineinander überführen lassen. Wer hier sieht, warum ein Plättchen nur die Farbe wechselt, kann jede andere schräge Reihe erklären. Die Tafel zeigt zugleich, dass die Aufgaben des Einspluseins in einer Ordnung stehen.",
+   "gegenwart": "Kinder dieser Klasse rechnen viele Aufgaben schon sicher, erleben sie aber als einzelne Ergebnisse. Das Verschieben von einer Seite zur anderen kennen sie vom Teilen von Gummibärchen oder vom Wechseln zwischen zwei Mannschaften: Alle zusammen bleiben gleich viele.",
+   "zukunft": "Gegensinniges Verändern macht 9 + 5 zu 10 + 4 und später 39 + 25 zu 40 + 24. Bei Termen und Gleichungen wird gebraucht, dass verschiedene Ausdrücke denselben Wert haben. Die Tafel begegnet den Kindern beim Einmaleins in ähnlicher Form wieder.",
+   "struktur": "Die erste Zahl bestimmt die Zeile, die zweite die Spalte. Ein Schritt nach rechts oder unten erhöht die Summe um 1, ein Schritt schräg nach rechts unten um 2. Schräg nach links unten heben sich plus 1 und minus 1 auf, deshalb steht dort immer dieselbe Zahl.",
+   "zugang": "Die zerfallene Tafel macht aus dem Ordnen ein Puzzle mit Ziel. Die Frage, wo die Aufgaben mit 12 liegen, wird vorher vermutet und ist erst an der ganzen Tafel zu beantworten. Die Begründung liefert dann ein einziges Wendeplättchen.",
+   "reduktion": "Die Tafel enthält nur die Zahlen 1 bis 10; die 0 fehlt, damit es bei 100 Karten bleibt. Begründet wird nur der Ausgleich um 1. Der Name „Konstanz der Summe“ fällt nicht, der Satz „Eine Zahl wird größer, die andere genauso viel kleiner“ sagt dasselbe.",
+   "methodik": "Zuerst bauen die Kinder die Ordnung selbst, weil sie eine fertige Tafel nur ablesen würden. Die Entdeckung kommt am Boden, die Begründung am Zwanzigerfeld: An den Karten sieht man, dass etwas gleich bleibt, am Plättchen, warum. Der Forschergang stellt die anderen Richtungen daneben, erst dann ist die 12er-Reihe etwas Besonderes.",
+   "diff": "Alle bauen ein Stück, drehen Plättchen und schreiben einen Satz je Gruppe. Die Basis hat 15 Karten, das Zwanzigerfeld und Satzanfänge. Die Erweiterung baut ein Mittelstück mit 20 Karten, sagt voraus und untersucht eine zweite Richtung. Die Lehrkraft gibt Mittelstücke an Gruppen, die beim Probekärtchen im Kreis Zeile und Spalte richtig zeigen.",
+   "schwierig": "Manche verwechseln Zeile und Spalte: zwei Nachbarkarten zeigen lassen und fragen, welche Zahl gleich bleibt. Manche rechnen jede Karte einzeln und übersehen die Zahlen: das Ergebnis abdecken und nur erste und zweite Zahl vergleichen. Manche drehen ein Plättchen um und legen zusätzlich eines dazu: alle Plättchen vorher und nachher zählen lassen."
+  }
  },
  "blaetter": [
   {

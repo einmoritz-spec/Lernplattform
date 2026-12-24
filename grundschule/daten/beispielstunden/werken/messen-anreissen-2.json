@@ -116,7 +116,7 @@
      "Brainstorming"
     ],
     "tz": [],
-    "lehrer": "Hält zwei Pappstücke A und B hoch (Maße in den Notizen) und wartet.\nFragt: „Eines hat schiefe Ecken. Welches?“ Lässt mit den Fingern A oder B zeigen und zählt die Stimmen an der Tafel.\nFragt: „Seid ihr sicher? Woran würde ein Tischler das merken?“\nZeigt den Anschlagwinkel und nennt die Frage der Stunde: „Wie rechtwinklig ist unsere Schule?“",
+    "lehrer": "Hält zwei Pappstücke A und B hoch (rechte Seite von B leicht schräg) und wartet.\nFragt: „Eines hat schiefe Ecken. Welches?“ Lässt mit den Fingern A oder B zeigen und zählt die Stimmen an der Tafel.\nFragt: „Seid ihr sicher? Woran würde ein Tischler das merken?“\nZeigt den Anschlagwinkel und nennt die Frage der Stunde: „Wie rechtwinklig ist unsere Schule?“",
     "kinder": "Vergleichen die beiden Stücke nur mit den Augen und stimmen ab. Die Meinungen gehen auseinander.\nVermuten: „Man muss messen“, „Etwas Gerades dranhalten“, „Aufeinanderlegen“.\nBenennen am Anschlagwinkel den dicken und den dünnen Teil.",
     "medien": [
      {
@@ -166,8 +166,8 @@
      1,
      2
     ],
-    "lehrer": "Gibt jedem Paar einen Anschlagwinkel, einen Umschlag mit zwei Pappstücken, zwei Prüfprotokolle und Klebepunkte.\nErklärt die Reihenfolge bei jedem Ding: erst schätzen und ankreuzen, dann prüfen, dann Punkt aufs Blatt (grün: kein Spalt, rot: Spalt).\nLegt die Grenzen fest: Klassenraum und das Stück Flur, das man von der Tür aus sieht.\nBeobachtet das Anlegen und fragt: „Liegt der dicke Schenkel ganz an?“ „Wo ist bei dir das Helle?“\nFragt Paare mit knappem Ergebnis: „Prüft noch einmal mit getauschten Rollen. Seht ihr dasselbe?“",
-    "kinder": "Arbeiten zu zweit: Ein Kind legt an, das andere schaut durch den Spalt und bestätigt. Beim nächsten Ding wird getauscht.\nPrüfen zuerst die beiden Pappstücke aus dem Umschlag, dann Buch, Tisch, Regalbrett, Fensterbrett oder Tür und ein eigenes Ding.\nKreuzen Schätzung und Ergebnis an und kleben den Punkt ins Protokoll, nicht auf die Möbel.\nBasis: Die Pappstücke haben eine deutlich sichtbare Schräge. Erweitert: Die Abweichung ist knapp, und die Kinder erklären, an welcher Ecke sie den Spalt sehen.",
+    "lehrer": "Gibt jedem Paar einen Anschlagwinkel, einen Umschlag mit zwei Pappstücken, zwei Prüfprotokolle und Klebepunkte.\nErklärt die Reihenfolge bei jedem Ding: erst schätzen und ankreuzen, dann prüfen, dann Punkt aufs Blatt (grün: kein Spalt, rot: Spalt).\nSagt: „Wir prüfen nur Außenecken, an die der Winkel von zwei Seiten passt.“\nLegt die Grenzen fest: Klassenraum und das Stück Flur, das man von der Tür aus sieht.\nBeobachtet das Anlegen und fragt: „Liegt der dicke Schenkel ganz an?“ „Wo ist bei dir das Helle?“\nFragt Paare mit knappem Ergebnis: „Prüft noch einmal mit getauschten Rollen. Seht ihr dasselbe?“",
+    "kinder": "Arbeiten zu zweit: Ein Kind legt an, das andere schaut durch den Spalt und bestätigt. Beim nächsten Ding wird getauscht.\nPrüfen zuerst die beiden Pappstücke aus dem Umschlag, dann Buch, Tisch, Regalbrett, Fensterbrett oder Tür und ein eigenes Ding.\nKreuzen Schätzung und Ergebnis an und kleben den Punkt ins Protokoll, nicht auf die Möbel.",
     "medien": [
      {
       "typ": "blatt",
@@ -181,6 +181,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lösungen Pappstücke"
      }
     ],
     "kommentar": "Schätzen vor dem Prüfen macht jede Überraschung sichtbar. Die Pappstücke mit bekanntem Ergebnis sichern, dass jedes Paar mindestens einen Spalt sieht und sein Anlegen daran prüfen kann.",
@@ -192,6 +197,16 @@
      "Fertig, wenn beide Pappstücke und mindestens vier weitere Dinge geprüft sind.",
      "Partnerkind schaut durch den Spalt und bestätigt.",
      "Prüfprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Umschlag mit Pappstück 1 und 2. Die Schräge ist deutlich. Das Ergebnis wird angekreuzt, erklärt wird mündlich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Umschlag mit Pappstück 3 und 4. Die Schräge ist knapp. Die Kinder zeigen, an welcher Ecke der Spalt ist, und bearbeiten die Sternaufgaben."
+     }
     ]
    },
    {
@@ -261,9 +276,9 @@
     "kommentar": "Die Antwort auf die Stundenfrage kommt aus den eigenen Protokollen. Die Frage nach dem eigenen Fehler macht deutlich, dass ein Prüfergebnis nur so gut ist wie das Anlegen."
    }
   ],
-  "material": "Je Paar: 1 Anschlagwinkel (zusammen 12 und 1 für die Lehrkraft), 1 Umschlag mit 2 Pappstücken, für jedes Kind je 7 grüne und rote Klebepunkte\nJe Kind: Prüfprotokoll, Bleistift, 1 gehobelter Holzrest (etwa 15 mal 6 cm, etwa 1 cm dick)\nBasis-Umschlag: Stück 1 (gerade) und Stück 2 (deutlich schief) · Erweitert-Umschlag: Stück 3 (gerade) und Stück 4 (knapp schief), Herstellung in den Notizen\nLehrkraft: Pappstücke A und B, ein absichtlich schief angerissener Holzrest, Timer\nIm Raum: Bücher, Tische, Regalbretter; vom Flur aus sichtbar Fensterbrett oder Tür\nVorher prüfen: Jeden Anschlagwinkel an einer sicher rechtwinkligen Ecke testen. Die Dinge im Raum selbst einmal prüfen und bei den Holzresten darauf achten, dass mindestens eine lange Kante gerade ist.",
-  "notizen": "Didaktischer Schwerpunkt\n– Es geht um das Prüfen: Ob ein Winkel stimmt, entscheidet der angelegte Winkel und nicht das Auge. Längen werden in dieser Stunde nicht gemessen.\n\nPappstücke herstellen (mit Geodreieck auf fester Pappe zeichnen, mit Schneidemaschine oder Messer schneiden)\n– A: Quadrat 20 mal 20 cm, alle Ecken rechtwinklig.\n– B: wie A, aber die obere rechte Ecke 5 mm weiter nach rechts setzen und mit der unteren rechten Ecke verbinden.\n– 1 und 3: Quadrat 15 mal 15 cm, genau.\n– 2 (Basis): wie 1, obere rechte Ecke 15 mm nach rechts.\n– 4 (Erweitert): wie 1, obere rechte Ecke 3 mm nach rechts.\n– Bei B, 2 und 4 sind nur die beiden rechten Ecken schief. Die Nummer groß aufschreiben. Jedes Paar prüft alle vier Ecken; ein Spalt genügt für Rot.\n\nErwartete Ergebnisse\n– Pappstücke 1 und 3 grün, 2 und 4 rot.\n– Bücher und Möbel sind meist grün; die eigenen Vorprüfungen gelten.\n\nDifferenzierung\n– Basis: Umschlag mit deutlicher Schräge, Aufgabe mit einem Stern zum Einkreisen, weitere Antworten mündlich.\n– Erweitert: knappe Schräge, Sternaufgaben mit zwei und drei Sternen, Linie über zwei Kanten.\n– Alle legen selbst an und schauen selbst durch den Spalt.\n– Schnelle Paare: weiteres Ding prüfen und auf die Rückseite schreiben.\n– Sprache: Anschlagwinkel, dicker Schenkel, Spalt, rechtwinklig und Bezugskante mit Gegenstand zeigen.\n\nSicherheit\n– Den Anschlagwinkel tragen, ohne damit zu zeigen oder zu fuchteln, im Raum gehen.\n– Nichts auf Stühle oder Heizkörper klettern, um etwas zu prüfen. Geprüft wird nur, was man bequem erreicht.\n– Holzreste vorher auf Splitter abfühlen und schleifen.\n\nWenn die Zeit knapp wird\n– Im Prüfgang nur vier Dinge prüfen. Beim Holzrest die Partnerkontrolle mit der Reflexion verbinden.",
-  "sachanalyse": "Lichtspaltmethode\n– Zum Prüfen der Winkligkeit hält man den Anschlagwinkel an die Kante und schaut gegen das Licht [[lpwe10 10]]\n– Ein sichtbarer Lichtspalt zeigt: Die Kante ist nicht rechtwinklig [[lpwe10 10]]\n– Die beste Kante wird als Bezugskante gekennzeichnet [[lpwe10 10]]\n– Geprüft wird auch durch Betrachten: Oberfläche, Astlöcher, Risse und Verzug [[lpwe10 10]]\nWerkzeuge\n– Der Anschlagwinkel dient zum Prüfen und Anreißen der Winkel und der Bezugskante [[swk 39, 43]]\n– Zum Prüfen der Winkligkeit gibt es außerdem den Flachwinkel [[swk 39, 43]]\n– Der dicke Schenkel muss fest an der Holzkante sitzen [[lihhwz]]\nMessen und Anreißen im Werkraum\n– Beim Labyrinth der Handreichung werden Platten mit dem Filzstift, Leisten mit dem Bleistift angerissen [[swk 22, 31, 33]]\n– Beim Anreißen für ein Spielfeld nutzt die Handreichung Flachwinkel und Stahlmaßstab und lässt die Maße prüfen [[swk 12]]",
+  "material": "Je Paar: 1 Anschlagwinkel, 1 Umschlag mit 2 Pappstücken, 7 grüne und 7 rote Klebepunkte je Kind\nJe Kind: Prüfprotokoll, Bleistift, 1 gehobelter Holzrest (etwa 15 × 6 × 1 cm)\nLehrkraft: 1 Anschlagwinkel, Pappstücke A und B, 1 schief angerissener Holzrest, Timer",
+  "notizen": "Erwartete Ergebnisse\n– Pappstücke 1 und 3 grün, 2 und 4 rot. Ein Spalt an einer Ecke genügt für Rot.\n– Ein Lichtpunkt ganz in einer abgerundeten Spitze zählt nicht.\n\nSicherheit\n– Den Anschlagwinkel tragen, ohne damit zu zeigen oder zu fuchteln. Im Raum wird gegangen.\n– Niemand klettert auf Stühle oder Heizkörper. Geprüft wird nur, was man bequem erreicht.\n\nOrganisation\n– Umschläge nach Stufen vorher sortieren. Schnelle Paare prüfen ein weiteres Ding und notieren es auf der Rückseite.\n\nPlan B\n– Ist es draußen dunkel, hält ein Kind ein weißes Blatt hinter die Ecke und beleuchtet es mit einer Taschenlampe.\n– Wird die Zeit knapp: im Prüfgang nur vier Dinge prüfen.",
+  "sachanalyse": "Prüfen mit dem Winkel\n– Der Anschlagwinkel dient zum Prüfen und Anreißen der Winkel und der Bezugskante [[swk 39, 43]]\n– Zum Prüfen der Winkligkeit gibt es außerdem den Flachwinkel [[swk 39, 43]]\n– Der dicke Schenkel muss fest an der Holzkante sitzen [[lihhwz]]\n– Ein Maß prüft man dagegen durch Messen mit dem Stahlmaßstab [[lpwe10 10]]\nVom Prüfen zum Anreißen\n– In den Abläufen der Handreichung wird zuerst das Material geprüft, mit Stahlmaßstab und Anschlagwinkel [[swk 22, 31, 33]]\n– Zum Anreißen wird der dicke Schenkel an die Holzkante gesetzt, bis zum Markierungsstrich geschoben und eine durchgehende Linie gezogen [[lihhwz]]\n– Beim Ablängen wird an mindestens zwei Kanten angezeichnet, damit der Schnitt gerade wird [[lihhwz]]\n– Ein typischer Fehler ist, dass der Anschlagwinkel nicht anliegt [[lihhwz]]\nSelbst nachsehen\n– Bei einer Arbeit nach Anleitung sollen Lernende regelmäßig prüfen, ob sie richtig gearbeitet haben [[swk 12]]",
   "lernvoraussetzungen": "Die Kinder kennen rechte Winkel als Ecken von Heft oder Buch, haben aber Ecken meist noch nicht mit einem Werkzeug geprüft. Zu zweit mit einem gemeinsamen Gerät zu arbeiten und sich im Raum leise zu bewegen, ist eingeübt.",
   "lv": {
    "vw": [
@@ -334,7 +349,76 @@
    "Die Schülerinnen und Schüler können im Prüfprotokoll auch bei einem Irrtum ehrlich die eigene Schätzung mit dem Prüfergebnis vergleichen.",
    "Die Schülerinnen und Schüler können an einem Holzrest nach dem Prüfen der Kanten gut sichtbar eine Bezugskante kennzeichnen.",
    "Die Schülerinnen und Schüler können mit angelegtem Anschlagwinkel von der Bezugskante aus durchgehend eine rechtwinklige Linie anreißen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lösungen Pappstücke",
+    "art": "text",
+    "text": "Stück 1 und 3: alle vier Ecken rechtwinklig, grüner Punkt.\nStück 2 und 4: die beiden rechten Ecken sind schief, roter Punkt.\nPappstück B: schief, Pappstück A: rechtwinklig.\nBücher und Möbel sind meist rechtwinklig. Es gilt, was bei deiner eigenen Vorprüfung herauskam."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Pappstücke A und B aus fester Pappe: 20 × 20 cm, bei B die obere rechte Ecke 5 mm nach rechts setzen",
+    "tage": 3
+   },
+   {
+    "t": "Je Paar Pappstücke 15 × 15 cm nummerieren: 1 und 3 genau, bei 2 die obere rechte Ecke 15 mm und bei 4 nur 3 mm nach rechts",
+    "tage": 3
+   },
+   {
+    "t": "Jeden Anschlagwinkel an einer sicher rechtwinkligen Ecke testen",
+    "tage": 2
+   },
+   {
+    "t": "Holzreste auf Splitter abfühlen: Jeder braucht mindestens eine gerade lange Kante",
+    "tage": 2
+   },
+   {
+    "t": "Bücher, Tische und Regalbretter im Raum selbst einmal prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Einen Holzrest absichtlich schief anreißen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche Ecke ist schuld?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt jedem Paar zurück, was rot geworden ist, und fragt: „Ist das ganze Ding schief oder nur eine Ecke? Prüft alle Ecken und zeichnet die schiefe mit einem Kreis in eine Skizze.“\nBei den Pappstücken: „Ist die Ecke zu weit oder zu eng? Wo genau berührt der Winkel?“",
+   "kinder": "Prüfen jede erreichbare Ecke einzeln und zeichnen den Umriss.\nBeschreiben: „Oben ist der Spalt am Ende, unten in der Ecke.“\nSchließen: „Die eine Ecke ist zu weit, die andere zu eng.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Pappstücke aus dem Umschlag, Anschlagwinkel, Rückseite des Protokolls"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellen Paaren oder wenn der Holzrest früh angerissen ist. Aus dem Ja oder Nein wird eine Beschreibung, wo und wie eine Ecke abweicht."
+  },
+  "dida": {
+   "exemplar": "An Buch, Tisch und Pappe wird durchgespielt, was Prüfen heißt: Man hält ein Werkzeug an, dem man vertraut, und lässt den Lichtspalt entscheiden. So lässt sich später jede Kante an einem Werkstück beurteilen.",
+   "gegenwart": "Die Kinder sehen täglich Ecken an Heften, Möbeln und Türen und halten sie für gerade. Beim Basteln stehen Schachteln trotzdem schief. Das eigene Schulhaus liefert Prüflinge, über die man wirklich verschieden schätzen kann.",
+   "zukunft": "Die gekennzeichnete Bezugskante ist in Klasse 4 der Ausgangspunkt für das Messen und Anreißen der Länge. Auch beim Sägen und Schleifen wird wieder gegen das Licht geprüft, ob die neue Kante rechtwinklig geworden ist.",
+   "struktur": "Das Ergebnis hängt an zwei Dingen: an der Ecke selbst und am richtigen Anlegen. Liegt der dicke Schenkel nicht an, zeigt sich ein Spalt, den die Ecke gar nicht hat. Die Bezugskante verbindet Prüfen und Anreißen, weil nur eine gerade Kante dem Winkel eine verlässliche Führung gibt.",
+   "zugang": "Zwei Pappstücke, die gleich aussehen, spalten die Klasse bei der Abstimmung. Der Lichtkeil im Spalt ist dann ein Beleg, den jedes Kind mit eigenen Augen sieht. Die Frage, ob die ganze Schule rechtwinklig ist, macht aus dem Handgriff eine Untersuchung.",
+   "reduktion": "Winkel werden nicht in Grad gemessen. Es gibt nur rechtwinklig oder nicht, erkennbar am Spalt. Längen, Flachwinkel und das Prüfen ganzer Flächen bleiben weg. Bei dünner Pappe und runden Möbelecken ist das Urteil gröber als am gehobelten Holz, für die Frage nach dem Spalt reicht es.",
+   "methodik": "Geschätzt wird vor jedem Prüfen, damit ein Irrtum sichtbar bleibt und nicht nachträglich verschwindet. Die Pappstücke mit bekanntem Ergebnis stehen am Anfang des Prüfgangs: An ihnen merkt ein Paar, ob es richtig anlegt, bevor es Möbel beurteilt. Partnerarbeit passt, weil eines anlegt und das andere durch den Spalt schaut.",
+   "diff": "Alle legen selbst an, schauen selbst durch den Spalt und reißen eine Linie an. Die Basis bekommt deutlich schiefe Pappstücke, Erweitert knapp schiefe und eine Linie über zwei Kanten. Wer beim Pappstück 2 keinen Spalt findet, hat noch nicht richtig angelegt, dort führt die Lehrkraft einmal die Hand.",
+   "schwierig": "Kinder kippen den Winkel und sehen überall Licht: Den Winkel flach und den dicken Schenkel ganz an die Kante legen, dann erst schauen. Sie kleben nach dem Augenschein einen Punkt: Das Partnerkind muss vorher durchsehen. Eine abgerundete Ecke löst Streit aus: Nur die geraden Kanten zählen."
+  }
  },
  "blaetter": [
   {

@@ -110,24 +110,24 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Erzählt von einem Forscher, der zwei Schatzkisten hinterlassen hat, und öffnet sie nacheinander: In der alten liegen ein Kohlestück und ein Fläschchen als Öl, in der neuen eine Solarzelle mit kleinem Motor.\nFragt: „Warum nennt der Forscher das Schätze?“\nStellt die Leitfrage an die Tafel: Welche Energie reicht auch noch morgen?",
-    "kinder": "Befühlen Kohle und Solarzelle und beschreiben sie.\nVermuten, wozu man die Dinge braucht, zum Beispiel „Kohle zum Heizen“, „Die Platte macht Strom aus Licht“.",
+    "lehrer": "Erzählt die Geschichte von den zwei Schatzkisten und öffnet nacheinander: In der alten liegen ein Stück Kohle im Beutel und ein Fläschchen als „Öl“, in der neuen eine Solarzelle mit Propeller.\nFragt: „Warum nennt die Forscherin das alles Schätze?“\nLässt die alte Kiste links, die neue rechts im Kreis herumgeben.\nSchreibt die Leitfrage an die Tafel: „Welche Energie reicht auch noch morgen?“",
+    "kinder": "Hören die Geschichte.\nGeben die Kisten weiter, betrachten Kohle und Solarzelle durch den Beutel oder mit der Hand am Rahmen.\nVermuten: „Kohle ist zum Heizen.“ „Die Platte macht Strom aus Licht.“ „Die sind wertvoll, weil man sie braucht.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "alte Kiste mit Kohlestück und dunkel gefärbtem Wasser im verschlossenen Fläschchen als „Öl“, neue Kiste mit Solarzelle, Motor und Propeller"
+      "name": "2 Kisten mit Kohle, Öl-Fläschchen, Solarzelle mit Propeller"
      },
      {
-      "typ": "thema",
-      "ref": "sachunterricht/energie?abschnitt=ideen",
-      "name": "Idee „Zwei Schatzkisten“"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Geschichte zum Erzählen"
      }
     ],
-    "kommentar": "Die Geschichte gibt den Gegenständen Bedeutung und stellt zwei Arten von Quellen gegenüber, ohne die Einordnung vorwegzunehmen. Echtes Öl bleibt wegen Sicherheit und Geruch ersetzt."
+    "kommentar": "Die Geschichte stellt zwei Arten von Quellen gegenüber, ohne sie schon zu benennen. Die Frage nach dem Schatz lenkt auf den Wert: Ohne Energie läuft zu Hause fast nichts."
    },
    {
     "phase": "Erarbeitung",
-    "min": 17,
+    "min": 16,
     "soz": [
      "ga"
     ],
@@ -140,20 +140,22 @@
      1,
      2
     ],
-    "lehrer": "Teilt die Energiekarten aus: „Legt sie in die richtige Kiste und sucht für jede einen Grund.“\nFragt beim Herumgehen: „Kommt das wieder, wenn wir es genutzt haben?“\nLässt danach jedes Kind die Tabelle ankreuzen und den ersten Satz schreiben.",
-    "kinder": "Lesen die vorbereiteten Karten und legen sie auf zwei Blätter mit den Kistenschildern.\nBegründen reihum, warum eine Karte zu einer Kiste passt.\nKreuzen die Tabelle an und erklären, warum die Kohle weniger wird.",
+    "lehrer": "Verteilt Kistenschilder und Energiekarten: „Kommt das wieder, wenn wir es genutzt haben? Entscheidet und sagt euren Grund.“\nZeigt, wie es geht: Karte vorlesen, kurz allein überlegen, dann reihum einen Grund nennen.\nFragt beim Herumgehen: „Woran auf der Karte merkst du das?“ und bei Holz: „Auch dann, wenn niemand neue Bäume pflanzt?“\nLässt nach 10 Minuten jedes Kind die Tabelle ankreuzen und Aufgabe 2 schreiben.",
+    "kinder": "Lesen reihum eine Karte vor, überlegen kurz und legen sie auf eines der zwei Schilder.\nBegründen: „Kohle braucht Millionen Jahre. Die ist dann weg.“ „Wind weht immer wieder.“\nStreiten über schwierige Karten wie Holz oder Erdwärme und legen sie mit ihrem Grund.\nKreuzen die Tabelle an und erklären schriftlich, warum die Kohle weniger wird.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Energiekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kistenschilder"
+     },
      {
       "typ": "blatt",
       "ref": "b1"
-     },
-     {
-      "typ": "blatt",
-      "ref": "b2"
-     },
-     {
-      "typ": "frei",
-      "name": "je Gruppe: ein Satz ausgeschnittene Energiekarten, zwei Blätter als Kistenschilder"
      },
      {
       "typ": "werkz",
@@ -161,20 +163,30 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Sortieren zwingt zur Entscheidung mit einem Kriterium: Wächst nach oder kommt wieder gegen irgendwann weg. Die Karten sind nur gelegt und bleiben veränderbar.",
+    "kommentar": "Die Karten sagen nur, woher etwas kommt. Ob es wiederkommt, müssen die Kinder selbst schließen und vor der Gruppe begründen. Gelegte Karten lassen sich nach einem guten Argument umlegen.",
     "auftrag": [
-     "14 Minuten",
-     "Sortiert die Karten in die zwei Kisten und kreuzt dann an.",
-     "In der Tischgruppe, dann jeder auf seinem Blatt",
-     "Erklärungen auf den Karten, Kistenschilder",
-     "Fertig, wenn alle Karten liegen und die Tabelle angekreuzt ist.",
+     "16 Minuten",
+     "Sortiert die Karten in die zwei Kisten, dann kreuzt an und schreibt Aufgabe 2.",
+     "In der Tischgruppe, dann jedes Kind für sich",
+     "Text auf den Karten, Satzanfang „… wird weniger, weil …“",
+     "Fertig, wenn alle Karten liegen und Aufgabe 2 beantwortet ist.",
      "Vergleicht eure Kisten mit der Nachbargruppe.",
      "Energiekarten und Blatt „Zwei Schatzkisten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert sechs Karten: Sonne, Wind, Wasser, Kohle, Erdöl, Erdgas. Kreuzt in der Tabelle die ersten sechs Zeilen an und beginnt Aufgabe 2 mit „Die Kohle wird weniger, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert alle acht Karten, auch Biomasse und Erdwärme, und schreibt auf die Rückseite, unter welcher Bedingung Holz wirklich immer wiederkommt."
+     }
     ]
    },
    {
     "phase": "Sicherung",
-    "min": 12,
+    "min": 13,
     "soz": [
      "kl"
     ],
@@ -189,20 +201,39 @@
      3,
      4
     ],
-    "lehrer": "Sammelt die Kisten an der Tafel und ergänzt: Beim Verbrennen von Kohle, Öl und Gas entsteht Kohlenstoffdioxid, das das Klima verändert.\nHält die Solarzelle unter eine starke Lampe, verdeckt sie und fragt: „Woher kommt die Energie und wohin geht sie?“\nLegt die Karten Licht, Strom, Bewegung mit den Kindern in eine Reihe und erklärt: Auch Wind und Wasser können Räder antreiben, die Strom erzeugen.\nFragt: „Die Sonne scheint jeden Tag. Müssen wir dann noch sparen?“",
-    "kinder": "Stellen ihre Kisten vor.\nSehen, dass sich der Propeller nur bei Licht dreht, und ordnen die drei Karten.\nVermuten und erfahren: Solarzellen und Windräder brauchen Rohstoffe zum Bauen. Darum bleibt Sparen wichtig.",
+    "lehrer": "Sammelt die Kisten an der Tafel: Jede Gruppe nennt eine Karte und ihren Grund. Ergänzt: „Beim Verbrennen von Kohle, Öl und Gas entsteht Kohlenstoffdioxid. Das verändert das Klima.“\nHält die Solarzelle ins Lampenlicht, deckt sie ab, deckt sie auf: „Woher bekommt der Propeller seine Energie?“\nLegt mit den Kindern die Karten Licht, Strom, Bewegung in eine Reihe und sagt: „Auch Wind und Wasser treiben Räder an, die Strom erzeugen.“\nLässt Aufgabe 3 schreiben.\nFragt: „Die Sonne scheint jeden Tag. Müssen wir trotzdem sparen?“ Nimmt Solarzelle in die Hand: „Woraus ist sie gemacht?“",
+    "kinder": "Stellen ihre Kisten vor und prüfen die der anderen.\nSehen, dass der Propeller nur bei Licht läuft, und ordnen die drei Karten.\nSchreiben den Weg der Energie auf das Blatt.\nVermuten: „Die Platte muss man erst bauen.“ Erfahren: Solarzellen und Windräder brauchen Rohstoffe.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Solarzelle mit Propeller, Schreibtischlampe, Karten Licht, Strom, Bewegung"
+      "name": "Solarzelle mit Propeller, starke Lampe"
      },
      {
-      "typ": "thema",
-      "ref": "sachunterricht/energie?abschnitt=versuche",
-      "name": "Versuch „Solarpropeller“"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Karten zum Energieweg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild und Lösung"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
-    "kommentar": "Der Propeller macht sichtbar, dass Energie aus dem Licht kommt und umgewandelt wird. Die Schlussfrage verhindert den Kurzschluss „erneuerbar heißt grenzenlos“. Ängste vor dem Klimawandel werden aufgefangen, indem sofort etwas genannt wird, das Kinder selbst tun können."
+    "kommentar": "Am Abdecken sieht man, dass der Antrieb aus dem Licht kommt. Die Schlussfrage verhindert den Kurzschluss „erneuerbar heißt grenzenlos“, weil auch die Geräte aus etwas gebaut werden müssen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die drei Bildkarten Licht, Strom, Bewegung am Platz und schreibt Aufgabe 3 mit diesen Wörtern als Kette."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt Aufgabe 3 und vergleicht in einem Satz mit dem Windrad: Was treibt dort an?"
+     }
+    ]
    },
    {
     "phase": "Reflexion",
@@ -220,24 +251,29 @@
      2,
      4
     ],
-    "lehrer": "Stellt die zwei Kisten nebeneinander und fragt: „Welche Kiste möchtest du deinen Enkeln geben und warum?“\nLässt auf dem Blatt die Sternaufgabe zum Sparen schreiben und zwei Kinder vorlesen.\nGibt den Ausblick: Als Energiedetektive suchen wir nächstes Mal Verschwendung im Schulhaus.",
-    "kinder": "Antworten mit „Ich wähle …, weil …“.\nSchreiben einen Spar-Vorschlag mit Begründung.\nLesen vor und ergänzen sich.",
+    "lehrer": "Stellt die zwei Kisten nebeneinander: „Die Forscherin will, dass auch eure Enkel noch Energie haben. Was ratet ihr ihr?“\nLegt die Sparkarten dazu und lässt Aufgabe 4 schreiben.\nLässt drei Kinder vorlesen und fragt die anderen: „Spart dieser Vorschlag wirklich Energie?“\nKommt auf die Leitfrage zurück und lässt sie in einem Satz beantworten.",
+    "kinder": "Schreiben einen Spar-Vorschlag mit Begründung.\nLesen vor und prüfen die Vorschläge: „Ja, das Gerät ist dann ganz aus.“\nAntworten: „Sonne, Wind und Wasser kommen immer wieder. Kohle, Öl und Gas werden weniger. Sparen müssen wir trotzdem.“",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b2"
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Sparkarten"
      },
      {
       "typ": "frei",
-      "name": "die beiden Schatzkisten, Bildkarten zum Energiesparen"
+      "name": "die beiden Schatzkisten"
      }
     ],
-    "kommentar": "Die Entscheidung mit Begründung zeigt, ob der Unterschied zwischen den Quellen verstanden wurde. Der Sparvorschlag führt vom Wissen zum eigenen Handeln."
+    "kommentar": "Der Rat an die Forscherin verlangt, Wissen über die Quellen in eine eigene Handlung zu übersetzen. Die Antwort auf die Leitfrage schließt den Bogen."
    }
   ],
-  "material": "Zwei Kisten (eine alt, eine neu), Kohlestück, verschlossenes Fläschchen mit dunkel gefärbtem Wasser, Solarzelle mit Motor und Propeller, starke Schreibtischlampe, Karten Licht, Strom, Bewegung, Bildkarten zum Energiesparen\nJe Gruppe: ein vorher ausgeschnittener Satz Energiekarten (Blatt 1), zwei Blätter als Kistenschilder\nVorher prüfen: Der Propeller muss unter der Lampe sicher laufen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Manche Energiequellen kommen immer wieder, andere werden weniger; auch die erneuerbaren sind nicht umsonst zu haben, darum wird gespart.\n– „Energie verbrauchen“ aufgreifen und nach und nach ergänzen: Energie wird umgewandelt.\n– Kernenergie nur erwähnen, wenn Kinder fragen: Sie ist in keiner der beiden Kisten, der Abfall braucht ein Endlager.\n\nDifferenzierung\n– Basis: sechs Karten, Kistenschilder, Satzanfang, drei Bildkarten für den Energieweg und Bildkarten zum Sparen.\n– Erweitert: acht Karten mit Begründung, Folgen für das Klima, Vergleich mit Wind- und Wasserrad.\n– Sprache: erneuerbar, fossil, Solarzelle und umwandeln mit Bild an der Tafel.\n\nSicherheit\n– Kohle nur anfassen, danach Hände waschen. Kein echtes Öl oder Benzin in der Kiste.\n– Die Lampe wird heiß und wird nur von der Lehrkraft bedient; nie direkt in die Sonne schauen.\n\nWenn die Zeit knapp wird\n– Jede Gruppe legt nur sechs Karten, und die Sternaufgabe zum Sparen wird Hausaufgabe.",
-  "sachanalyse": "Energiequellen\n– Erneuerbar sind Sonne, Wind, Wasser, Biomasse und Erdwärme [[uiukw]]\n– Kohle, Erdöl und Erdgas sind nicht erneuerbar und nur begrenzt verfügbar; ihre Verbrennung setzt CO₂ frei [[uiugs]]\n– Bei der Verwandlung von Kohle, Erdgas oder Mineralöl in Strom und Wärme entstehen Treibhausgase, vor allem Kohlendioxid [[uiuhg]]\n– Bei der Energiewende sollen Wind und Sonne die fossilen Energieträger und die Atomenergie ablösen [[uiuew]]\n\nEnergie wird umgewandelt\n– Energie kann nicht entstehen oder verschwinden, sie wird nur übertragen oder umgewandelt [[leien]]\n– Wind treibt Anlagen an, die Strom erzeugen [[uiuerz]]\n– Lampen und Motoren wandeln elektrische Energie in Licht, Wärme oder Bewegung um [[leies]]\n– Ein Teil der Energie wird oft als Wärme an die Umgebung abgegeben und lässt sich dann nicht mehr nutzen [[hadenfeldt18 110]]\n\nVorstellungen und Sparen\n– Viele Kinder sehen Energie nur bei Lebewesen oder als Vorrat in Nahrung und Batterien [[hadenfeldt18 111]]\n– Sparen heißt zum Beispiel Licht aus, Geräte ganz ausschalten und LED-Lampen nutzen [[vzstrom]]\n– Kurz lüften, die Heizung herunterdrehen und kürzer duschen spart Energie [[uiukw]]",
+  "material": "Je 1 alte und 1 neue Kiste; 1 Stück Kohle im Beutel; 1 verschlossenes Fläschchen mit dunkel gefärbtem Wasser; 1 Solarzelle mit Motor und Propeller; 1 starke Lampe\nJe Kind: Blatt „Zwei Schatzkisten“, Stift",
+  "notizen": "Plan B\n– Propeller läuft nicht: Solarrechner zeigen und abdecken, oder den Weg nur mit den drei Karten legen.\n– Zeit knapp: nur sechs Karten legen, Aufgabe 4 wird Hausaufgabe.\nErwartete Ergebnisse\n– Kommt immer wieder: Sonne, Wind, Wasser, Erdwärme, Biomasse bei Nachpflanzen. Wird weniger: Kohle, Erdöl, Erdgas.\n– Kernenergie nur bei Nachfrage: Sie steht in keiner Kiste, ihr Abfall braucht ein Endlager.\nSicherheit\n– Kohle bleibt im Beutel. Kein echtes Öl oder Benzin.\n– Nur die Lehrkraft bedient die heiße Lampe. Nie in die Sonne schauen.\nSprache\n– „Energie verbrauchen“ stehen lassen und erweitern: Sie wird umgewandelt.",
+  "sachanalyse": "Energiequellen\n– Erneuerbar sind Sonne, Wind, Wasser, Biomasse und Erdwärme [[uiukw]]\n– Kohle, Erdöl und Erdgas sind nicht erneuerbar und nur begrenzt verfügbar; ihre Verbrennung setzt CO₂ frei [[uiugs]]\n– Auch Solarzellen und Windräder brauchen Rohstoffe, darum bleibt Sparen wichtig [[haase20 135–136]]\n– Bei der Energiewende sollen Wind und Sonne die fossilen Energieträger und die Atomenergie ablösen [[uiuew]]\nEnergie wird umgewandelt\n– Energie kann nicht entstehen oder verschwinden, sie wird nur übertragen oder umgewandelt [[leien]]\n– Wind treibt Anlagen an, die Strom erzeugen [[uiuerz]]\n– Ein Teil der Energie wird oft als Wärme an die Umgebung abgegeben und lässt sich dann nicht mehr nutzen [[hadenfeldt18 110]]\nVorstellungen und Sparen\n– Viele Kinder sehen Energie nur bei Lebewesen oder als Vorrat in Nahrung und Batterien [[hadenfeldt18 111]]\n– Sparen heißt zum Beispiel Licht aus, Geräte ganz ausschalten und LED-Lampen nutzen [[vzstrom]]",
   "lernvoraussetzungen": "Die Kinder kennen Wörter wie Strom, Heizung, Kohle und Sonne aus dem Alltag und haben vom Stromsparen gehört. Der Unterschied zwischen erneuerbaren und fossilen Quellen ist noch nicht sicher. Sie können Karten in Gruppen sortieren und eine Entscheidung mit „weil“ begründen.",
   "lv": {
    "vw": [
@@ -312,32 +348,202 @@
    "Der Schüler kann am Beispiel von Kohle und Sonne in eigenen Worten begründen, warum nur eine der beiden Quellen aufgebraucht werden kann.",
    "Der Schüler kann an der Solarzelle mit Propeller der Reihe nach den Weg der Energie vom Licht bis zur Bewegung beschreiben.",
    "Der Schüler kann im Gespräch über die beiden Schatzkisten begründet einen Vorschlag zum Energiesparen formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Wald ohne neue Bäume",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Erzählt ein erfundenes Beispiel: „Ein Dorf heizt mit Holz aus seinem Wald. Es fällt jedes Jahr mehr Bäume, als nachwachsen. In welche Kiste gehört dieses Holz?“\nFragt nach: „Was müsste das Dorf ändern?“",
+   "kinder": "Beraten zu zweit, zum Beispiel: „Dann wird das Holz auch weniger.“\nSchlagen vor: nachpflanzen, weniger fällen, weniger heizen, und begründen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Energiekarte Biomasse"
+    }
+   ],
+   "kommentar": "Am Holz zeigt sich, dass „kommt immer wieder“ eine Bedingung hat: Es darf nicht schneller genutzt werden, als es nachwächst. Lohnt sich, wenn die Kisten schnell einig waren."
+  },
+  "vorher": [
+   {
+    "t": "Ein Stück Braunkohle oder Steinkohle besorgen (keine Grillholzkohle, die ist aus Holz) und in einen durchsichtigen Beutel stecken",
+    "tage": 7
+   },
+   {
+    "t": "Solarzelle mit Motor und Propeller unter der vorgesehenen Lampe ausprobieren: Der Propeller muss sicher anlaufen und beim Abdecken stehen bleiben. Viele LED-Lampen sind dafür zu schwach.",
+    "tage": 5
+   },
+   {
+    "t": "Kisten füllen: Fläschchen mit dunkel gefärbtem Wasser fest verschließen und mit „Öl (nachgebaut)“ beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Energiekarten, Kistenschilder, Wegkarten und Sparkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Energiekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "r": "",
+      "bild": "",
+      "v": "Sonne: Ihr Licht fällt auf Solarzellen. So entsteht Strom."
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Wind: Bewegte Luft dreht die Flügel großer Windräder."
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Wasser: Es fließt, zum Beispiel an Talsperren, und treibt Kraftwerke an."
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Kohle: In Millionen Jahren aus Pflanzen entstanden. Wir holen sie aus der Erde."
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Erdöl: In Millionen Jahren aus winzigen Lebewesen im Meer entstanden."
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Erdgas: In Millionen Jahren tief in der Erde entstanden. Wir bohren danach."
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Biomasse: zum Beispiel Holz und Pflanzenreste. Bäume wachsen in Jahrzehnten."
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Erdwärme: Tief in der Erde ist es warm. Rohre holen die Wärme nach oben."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kistenschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:tauschen",
+      "v": "kommt immer wieder"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:minus",
+      "v": "wird weniger"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Karten zum Energieweg",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:sonne",
+      "v": "Licht"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:pfeil",
+      "v": "Strom"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:bewegen",
+      "v": "Bewegung"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Geschichte zum Erzählen (erfunden)",
+    "art": "text",
+    "text": "Eine Forscherin hat zwei Schatzkisten hinterlassen.\nAuf der ersten steht: „Damit haben wir lange geheizt und Strom gemacht.“\nAuf der zweiten steht: „Damit könnt ihr es anders versuchen.“\nSie bittet: „Findet heraus, welche Energie auch eure Enkel noch haben.“"
+   },
+   {
+    "id": "k5",
+    "name": "Sparkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:gut",
+      "v": "Licht aus beim Gehen"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:wind",
+      "v": "Kurz und weit lüften"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:nein",
+      "v": "Gerät ganz ausschalten"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild und Lösung",
+    "art": "text",
+    "text": "Welche Energie reicht auch noch morgen?\n\nkommt immer wieder          wird weniger\nSonne, Wind, Wasser          Kohle, Erdöl, Erdgas\nBiomasse (wenn nachwächst)\nErdwärme\n\nLicht, Solarzelle, Strom, Motor, Bewegung\n\nAuch Solarzellen und Windräder brauchen Rohstoffe. Darum sparen wir."
+   }
+  ],
+  "dida": {
+   "exemplar": "Kohle und Sonnenlicht stehen für zwei Arten von Rohstoffen: solche mit einem begrenzten Vorrat und solche, die nachkommen. An diesem Gegensatz lässt sich später auch über Wasser, Boden oder Wald urteilen. Die Schatzkisten machen ihn an zwei greifbaren Dingen fest.",
+   "gegenwart": "Die Kinder leben mit Heizung, Ladekabel und Licht und hören Wörter wie Kohleausstieg, Gas oder Solardach. Manche haben eine Solaranlage in der Nachbarschaft. Woher die Energie dafür kommt und ob sie ausgehen kann, bleibt ihnen meist verborgen.",
+   "zukunft": "Wer die Quellen nach ihrem Vorrat unterscheiden kann, hat eine Grundlage für Fragen zum Klima und zu neuen Kraftwerken, die in höheren Klassen und als Erwachsene wiederkehren. Geübt wird auch, ein Urteil mit einem Kriterium zu begründen statt mit „gut“ oder „schlecht“.",
+   "struktur": "Entscheidend ist das Verhältnis von Nutzen und Nachkommen: Kohle, Öl und Gas entstehen viel langsamer, als sie verbrannt werden. Sonne und Wind kommen nach, egal wie viel man nutzt. Holz liegt dazwischen. Zum Nutzen braucht jede Quelle Geräte, und die bestehen wieder aus Rohstoffen.",
+   "zugang": "Zwei Kisten mit echten Dingen und einer Bitte der erfundenen Forscherin stellen die Frage, bevor ein Fachwort fällt. Kohle und Solarzelle sehen beide dunkel aus und liefern doch auf ganz verschiedene Weise Energie. Die Frage nach den Enkeln macht die Zeit vorstellbar.",
+   "bildung": "Die Kinder erfahren, dass ihr Alltag an Vorräten der Erde hängt, die nicht alle nachkommen. Bildungsziel ist, mit diesem Wissen abzuwägen und sich selbst als jemand zu sehen, der etwas beitragen kann, ohne für das Ganze allein verantwortlich zu sein.",
+   "reduktion": "Ausgewählt ist die Frage, ob eine Quelle nachkommt. Wirkungsgrad, Kosten, Speicher und Kernenergie bleiben weg. „Kommt immer wieder“ vereinfacht „erneuert sich in Menschenzeit“; das ist richtig, weil auch Kohle neu entsteht, aber erst in Millionen Jahren. Bei Holz wird die Bedingung genannt.",
+   "lernaufgabe": "„Sortiert die Quellen in zwei Kisten: Kommt das wieder, wenn wir es genutzt haben? Sagt euren Grund.“ Die Karten verraten die Lösung nicht, sie geben nur die Herkunft an. So muss jede Gruppe selbst schließen und bei Holz und Erdwärme um eine Antwort ringen.",
+   "methodik": "Erst wird sortiert, dann angekreuzt: Die Karten lassen sich im Gespräch umlegen, das Kreuz auf dem Blatt hält danach die eigene Entscheidung fest. Den Solarpropeller führt die Lehrkraft vor, weil eine Lampe genügt und heiß wird. Das Sparen kommt zuletzt, weil es erst mit dem Blick auf die Rohstoffe der Geräte begründet werden kann.",
+   "diff": "Alle sortieren, begründen und schreiben. Basis hat sechs eindeutige Karten, den Satzanfang und die Bildkarten zum Energieweg. Erweitert hat alle acht, klärt die Bedingung beim Holz und vergleicht mit dem Windrad. Die Lehrkraft entscheidet beim Lesen der ersten Karte, wer mit sechs beginnt.",
+   "schwierig": "„Die Sonne geht abends weg, also wird sie weniger“: auf den nächsten Morgen verweisen, an dem neues Licht kommt. „Wasser ist doch auch mal alle“: Flüsse werden durch Regen wieder gefüllt, in trockenen Zeiten liefern sie weniger. Ein Kind sorgt sich ums Klima: ernst nehmen und sagen, was Erwachsene und Kinder tun können.",
+   "momente": "Beim Sortieren: Nennt das Kind einen Grund aus der Herkunft oder nur „ist gut für die Umwelt“? Bei Aufgabe 2: Steht dort, dass Kohle nicht schnell genug nachkommt? Beim Spar-Vorschlag: Verbindet es ihn mit Rohstoffen oder Klima? Daran sieht man, ob das Kriterium trägt."
+  }
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Energiekarten zum Ausschneiden",
-   "s": {
-    "titel": "Energiekarten",
-    "groesse": 14,
-    "klasse": "4",
-    "lin": "4"
-   },
-   "bs": [
-    {
-     "karten": "die Sonne | Solarzellen machen aus Sonnenlicht Strom.\nder Wind | Er dreht Windkraftanlagen, die Strom erzeugen.\ndas Wasser | Es treibt Wasserkraftwerke an, zum Beispiel an Talsperren.\ndie Biomasse | Nachwachsende Stoffe wie Holz liefern Wärme.\ndie Erdwärme | Wärme aus dem Inneren der Erde.\ndie Kohle | Sie wird in Kraftwerken verbrannt und wächst nicht nach.\ndas Erdöl | Es wird verbrannt und ist nicht unendlich da.\ndas Erdgas | Es wird verbrannt, zum Beispiel zum Heizen, und wächst nicht nach.",
-     "inhalt": "worterkl",
-     "proSeite": "8",
-     "artikel": false,
-     "schnitt": true,
-     "quelle": false,
-     "typ": "begriffskarten"
-    }
-   ]
-  },
-  {
-   "id": "b2",
    "name": "Zwei Schatzkisten",
    "s": {
     "titel": "Zwei Schatzkisten",
@@ -392,7 +598,7 @@
     },
     {
      "anw": "Warum wird die Kohle weniger, das Sonnenlicht aber nicht?",
-     "loesung": "Kohle wächst nicht nach. Die Sonne schickt uns jeden Tag neues Licht.",
+     "loesung": "Kohle entsteht erst in Millionen Jahren neu. Verbrannt ist sie weg. Die Sonne schickt jeden Tag neues Licht.",
      "niveau": 1,
      "z": 2,
      "lin": "",
@@ -402,7 +608,7 @@
      "anw": "Der Propeller dreht sich. Beschreibe den Weg der Energie mit den Wörtern Licht, Strom und Bewegung.",
      "loesung": "Das Licht trifft die Solarzelle. Dort entsteht Strom. Der Motor macht daraus Bewegung.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -410,7 +616,7 @@
      "anw": "Die Sonne scheint jeden Tag. Warum sparen wir trotzdem Energie? Mache einen Vorschlag.",
      "loesung": "Solarzellen und Windräder brauchen Rohstoffe. Ich mache zum Beispiel das Licht aus, wenn ich gehe.",
      "niveau": 3,
-     "z": 3,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

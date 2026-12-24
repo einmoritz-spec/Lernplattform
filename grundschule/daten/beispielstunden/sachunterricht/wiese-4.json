@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-2",
-    "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten,"
+    "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten"
    }
   },
   "kinderziel": "Heute plane ich, wie aus Rasen eine bunte Wiese werden kann.",
@@ -112,7 +112,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt zwei Sprechblasen nebeneinander und liest sie vor.\nFragt: „Was passiert mit der Fläche in fünf Jahren, wenn jeder Wunsch gewinnt?“\nSammelt Vermutungen an der Tafel unter „kurz“ und „nie mähen“.\nSagt: „Eine Fläche an unserer Schule soll bunt werden, und ihr macht den Plan.“",
+    "lehrer": "Legt zwei Sprechblasen nebeneinander und liest sie vor.\nFragt: „Was passiert mit der Fläche in fünf Jahren, wenn jeder Wunsch gewinnt?“\nSammelt Vermutungen an der Tafel unter „kurz“ und „nie mähen“.\nSagt: „Eine Fläche an unserer Schule soll bunt werden, und ihr macht den Plan.“\nSagt das Ziel: „Heute plant ihr, wie aus Rasen eine bunte Wiese werden kann.“",
     "kinder": "Lesen mit.\nVermuten: „Kurz gemäht bleibt es Rasen“, „Nie mähen: Blumen ohne Ende.“\nErgänzen ihre Gründe.\nFreuen sich auf den Planungsauftrag.",
     "medien": [
      {
@@ -186,8 +186,8 @@
      2,
      3
     ],
-    "lehrer": "Zeigt den Plan: 24 Kästchen, eines steht für 5 mal 5 Meter.\nNennt die Regeln: mindestens 8 Kästchen Spielrasen, die übrige Wiese in zwei gleich große Hälften, jede ein- oder zweimal im Jahr gemäht, nie beide im selben Monat, Heu immer weg.\nFragt am Tisch: „Wo finden Insekten Blüten, wenn die erste Hälfte gemäht ist?“ und „Wohin mit dem Heu?“\nGibt fertigen Gruppen die Zusatzfrage nach den Jahren.",
-    "kinder": "Sehen den Plan.\nZählen die Kästchen und rechnen.\nMalen Spielrasen und Hälften in zwei Farben.\nTragen ein: „M“ für Mähen, „H“ für Heu abräumen.\nAntworten: „In der anderen Hälfte.“ „Auf den Kompost.“",
+    "lehrer": "Zeigt den Plan: 24 Kästchen, eines steht für 5 mal 5 Meter.\nNennt die Regeln: mindestens 8 Kästchen Spielrasen, die übrige Wiese in zwei gleich große Hälften, jede ein- oder zweimal im Jahr gemäht, nie beide im selben Monat, Heu immer weg.\nFragt am Tisch: „Wo finden Insekten Blüten, wenn die erste Hälfte gemäht ist?“ und „Wohin mit dem Heu?“\nGibt fertigen Gruppen die Zusatzfrage nach den Jahren.\nLässt kurz vor Ende je zwei Gruppen ihre Pläne tauschen und die fünf Regeln prüfen.",
+    "kinder": "Sehen den Plan.\nZählen die Kästchen und rechnen.\nMalen Spielrasen und Hälften in zwei Farben.\nTragen ein: „M“ für Mähen, „H“ für Heu abräumen.\nAntworten: „In der anderen Hälfte.“ „Auf den Kompost.“\nPrüfen den Plan der Nachbargruppe mit den Planregeln.",
     "medien": [
      {
       "typ": "blatt",
@@ -205,7 +205,12 @@
      },
      {
       "typ": "frei",
-      "name": "Buntstifte"
+      "name": "Buntstifte in Grün, Gelb, Blau"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Beispielplan"
      }
     ],
     "kommentar": "Die Zahlen machen den Plan überprüfbar. Die beiden Regeln für die Hälften zwingen, an die Tiere während der Mahd zu denken.",
@@ -261,8 +266,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt sich als Schulleitung vor und lässt jede Gruppe in zwei Minuten ihren Plan zeigen.\nLässt eine andere Gruppe eine Nachfrage aus den Karten stellen.\nStellt bei Bedarf selbst Nachfragen: „Wohin mit dem Heu?“, „Wo blüht es im Juli?“, „Warum sehen wir im ersten Jahr so wenig?“\nSammelt die Gemeinsamkeiten und einigt sich mit der Klasse auf einen Plan.",
-    "kinder": "Stellen ihre Pläne vor.\nStellen die Nachfrage.\nAntworten mit den Karten.\nStimmen über den gemeinsamen Plan ab.",
+    "lehrer": "Spielt die Schulleitung und lässt jede Gruppe in zwei Minuten ihren Plan zeigen.\nGibt jeder zuhörenden Gruppe eine der Planregeln zum Prüfen.\nLässt eine Gruppe eine Nachfragekarte stellen oder stellt selbst: „Wohin mit dem Heu?“, „Wo blüht es im Juli?“, „Warum sehen wir im ersten Jahr so wenig?“\nSammelt die Gemeinsamkeiten und einigt sich mit der Klasse auf einen Plan.",
+    "kinder": "Stellen ihre Pläne vor.\nPrüfen beim Zuhören eine Regel und melden das Ergebnis.\nStellen Nachfragen und antworten mit den Forscherkarten.\nStimmen über den gemeinsamen Plan ab.",
     "medien": [
      {
       "typ": "blatt",
@@ -277,6 +282,11 @@
       "typ": "karten",
       "ref": "k6",
       "name": "Lösung und Beispielplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherkarten"
      }
     ],
     "kommentar": "Nachfragen fordern Begründungen. Die Einigung führt aus vielen Plänen einen, den die Klasse wirklich vertritt.",
@@ -346,8 +356,8 @@
     ]
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Geländeplan auf dem Blatt, Buntstifte in Grün, Gelb, Blau, Textmarker\n1 Foto der Schulfläche, Tafel",
-  "notizen": "Didaktischer Schwerpunkt\n– Pflege dauert Jahre: seltene Mahd in Teilen, Heu weg, Geduld.\n– Zwei Wünsche (Spielen und Blühen) lassen sich räumlich trennen.\nDifferenzierung\n– Basis: zwei bis drei Karten, Legekarten, ein fester Satz. Erweitert: Begründungen, Zeithorizont, Nachfragen.\nHinweis zur Praxis\n– Ob die Fläche wirklich so gepflegt wird, entscheidet die Schulleitung. Das den Kindern ehrlich sagen.\nFrühe Kinder\n– Prüfen den Plan einer anderen Gruppe mit den Planregeln.\nWenn die Zeit knapp wird\n– Nur drei Gruppen präsentieren, die anderen ergänzen. Brief als Hausaufgabe.",
+  "material": "Je Gruppe (6 Gruppen): 1 Blatt „Unser Pflegeplan“, Buntstifte in Grün, Gelb, Blau, 1 Textmarker\nJe Kind: 1 Blatt „Brief an die Schulleitung“\nLehrkraft: Foto der Schulfläche, Tafel",
+  "notizen": "Plan B\n– Zeit knapp: Nur drei Gruppen präsentieren, die anderen ergänzen. Der Brief wird Hausaufgabe.\n– Keine passende Fläche an der Schule: eine Fläche im Ort oder eine gedachte Fläche planen und das so sagen.\nErwartete Ergebnisse\n– Spielrasen 8 bis 12 Kästchen, zwei gleich große Hälften, Mahd in verschiedenen Monaten, Heu abräumen.\nOrganisation\n– Ob die Fläche wirklich so gepflegt wird, entscheidet die Schulleitung. Das den Kindern vorher sagen.\n– Frühe Gruppen prüfen den Plan einer anderen Gruppe mit den Planregeln.",
   "sachanalyse": "Wiese pflegen\n– Artenreiche Wiesen entwickeln sich nur auf nährstoffarmen Böden [[lkb 78]]\n– Auf nährstoffreichem Boden herrschen Löwenzahn und Gräser vor [[lkb 78]]\n– Zweimal im Jahr mähen und das Heu entfernen magert den Boden aus [[lkb 78]]\n– Bis die Artenvielfalt merklich wächst, können mehr als 10 Jahre vergehen [[lkb 78]]\n– Insekten finden fast das ganze Jahr Nahrung, wenn selten und nicht alles auf einmal gemäht wird [[bfp 15]]\n– Ohne Eingriffe des Menschen stünde in Mitteleuropa am Ende ein Wald [[lkb 133]]\nIm Schulgarten\n– Eine ein- bis zweischürige Blumenwiese gehört zu den Maßnahmen für mehr Vielfalt [[lkb 127]]\n– Anlage und Pflege von Biotopen sind ein langfristiger Prozess mit Geduld und Ausdauer [[lkb 78]]\nBewohner\n– Auf Wiesen, Weiden und Äckern leben auch Feldhase, Feldmaus und Feldlerche [[laf 30]]",
   "lernvoraussetzungen": "Die Kinder kennen die Wiese als Lebensraum, können eine Karte lesen und sicher rechnen. Sie arbeiten in Gruppen mit Arbeitsteilung.",
   "lv": {
@@ -655,9 +665,78 @@
     "id": "k6",
     "name": "Lösung und Beispielplan",
     "art": "text",
-    "text": "Beispiel: 24 Kästchen. Spielrasen 8 (an der Schulseite), Hälfte A 8, Hälfte B 8.\n1 Kästchen = 25 m², jede Fläche 200 m².\nHälfte A mähen im Juni und September, Hälfte B im Juli und Oktober, jeweils kurz danach Heu abräumen.\nHeu: Kompost oder Tierfutter, wenn jemand aus dem Ort es braucht.\nDie Monate sind ein Beispiel. Jede Gruppe darf anders planen, wenn die Regeln erfüllt sind."
+    "text": "Beispiel: 24 Kästchen. Spielrasen 8 (an der Schulseite), Hälfte A 8, Hälfte B 8.\n1 Kästchen = 25 m², jede Fläche 200 m².\nHälfte A im Juni und September mähen, Hälfte B im August und Oktober, jeweils kurz danach das Heu abräumen.\nWährend A gemäht ist, steht B noch. Im August ist A wieder nachgewachsen.\nHeu: Kompost oder Tierfutter, wenn jemand es braucht.\nDie Monate sind ein Beispiel. Jede Gruppe darf anders planen, wenn die Regeln erfüllt sind."
+   },
+   {
+    "id": "k7",
+    "name": "Störfälle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Im Juni ist Schulfest. Die ganze Fläche wird gebraucht.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Aus Versehen wird alles auf einmal gemäht.",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Niemand holt das Heu ab.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wenn etwas dazwischenkommt",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe eine Störfallkarte: „Euer Plan muss sich ändern. Was tut ihr, damit die Wiese trotzdem eine Chance hat?“\nLässt zwei Gruppen ihre Änderung nennen.",
+   "kinder": "Ändern den Jahresstreifen oder verteilen eine Aufgabe.\nSagen zum Beispiel: „Zum Schulfest nehmen wir den Spielrasen und die gerade gemähte Hälfte.“\nBegründen, was die Tiere dabei behalten.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Störfälle"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Ein Pflegeplan gilt über Jahre und trifft auf Störungen. Die Kinder müssen dabei sagen, welche Regel wichtig bleibt und warum. Das lohnt sich, wenn die Einigung schnell gelingt."
+  },
+  "dida": {
+   "exemplar": "Der Mähplan steht für Pflege als Eingriff mit Folgen über Jahre. Wer ein Stück Wiese plant, übt, was für Hecke, Teich oder Schulgarten ebenso gilt: Ziele, Bedingungen und Wünsche gegeneinander abwägen.",
+   "gegenwart": "Die Kinder wollen auf dem Gelände spielen und hören zugleich, dass Blumen und Insekten geschützt werden sollen. Das ist ein echter Widerspruch an ihrer Schule und kein Beispiel aus der Ferne.",
+   "zukunft": "Sie üben, einen Vorschlag an Erwachsene zu richten, der sich an Regeln messen lässt. In Sachunterricht und später in Biologie werden Nährstoffe, Sukzession und Artenschutz darauf aufbauen.",
+   "struktur": "Nährstoffe im Boden bestimmen, welche Pflanzen vorherrschen. Mähen und Heu abräumen nimmt Nährstoffe weg. Nie mähen führt am Ende zum Wald. Gestaffeltes Mähen lässt Nahrung stehen. Diese vier Beziehungen tragen jeden Plan.",
+   "zugang": "Zwei Sprechblasen mit einfachen Lösungen fordern zum Widerspruch heraus. Der Kästchenplan macht aus der Meinung eine Fläche, die man einteilen und rechnen kann.",
+   "bildung": "Die Kinder erfahren, dass eine bunte Wiese von Menschen gepflegt wird und Geduld über ihre Grundschulzeit hinaus verlangt. Sie erleben, dass verschiedene Wünsche Platz finden können, wenn man sie begründet verhandelt.",
+   "reduktion": "Die Fläche ist ein Raster aus 24 Kästchen, die Regeln sind festgesetzt. Bodenart, Wetter, Saatgut und die Frage, welche Arten kommen, bleiben weg. „Ausmagern lässt mit der Zeit mehr Arten zu“ wird mit dem Zusatz genannt, dass es lange dauern kann und nicht garantiert ist.",
+   "lernaufgabe": "„Plant unsere Fläche so, dass wir spielen können und eine bunte Wiese entstehen kann, und überzeugt die Schulleitung.“ Die Kinder müssen Karten lesen, weil sie ihre Regeln begründen und Nachfragen bestehen wollen.",
+   "methodik": "Erst liefern Karten die Fakten, dann wird geplant, sonst würde nach Geschmack eingeteilt. Fläche und Jahr werden getrennt dargestellt, weil Ort und Zeitpunkt zwei Entscheidungen sind. Die Konferenz verlangt Gründe, die ein Abgeben des Blattes nicht verlangen würde.",
+   "diff": "Alle lesen, planen und vertreten einen Plan. Basis: Karten 1, 2 und 5, Legekarten für die Monate, fester Satz. Erweitert: Karten 3, 4 und 6, Begründungen und Zeitraum von zehn Jahren. Die Lehrkraft gibt die Legekarten, wenn eine Gruppe nach fünf Minuten noch keine Mahd eingetragen hat.",
+   "schwierig": "Beide Hälften werden gleichzeitig gemäht: nach den Blüten in diesem Monat fragen. Das Heu bleibt liegen: auf Karte 2 verweisen. „Dann lassen wir es einfach wachsen“: Karte 4 lesen lassen. Enttäuschung über zehn Jahre: ehrlich sagen, dass spätere Klassen davon etwas haben.",
+   "momente": "Beim Lesen: Kann ein Kind sagen, warum das Heu wegmuss? Beim Planen: Verschiebt die Gruppe eine Mahd wegen der Insekten? In der Konferenz: Antwortet sie mit einer Karte oder mit „ist halt so“? Im Brief: Steht ein Grund nach „weil“?"
+  }
  },
  "blaetter": [
   {

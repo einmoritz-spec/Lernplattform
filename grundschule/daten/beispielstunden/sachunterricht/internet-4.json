@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Am Körpermodell erkunden, dass Bilder auf Servern liegen und durch ein Netz zu den Geräten gelangen",
+  "grobziel": "Am Körpermodell den digitalen Raum als Netz verbundener Computer erkunden, in dem Bilder auf Servern liegen",
   "grobMeta": {
    "th": [
     "sach",
@@ -109,7 +109,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt ein Bild einer Robbe auf dem Tablet oder als Karte.\nErzählt: „Die Robbe wurde am Meer fotografiert. Eine Minute später sehe ich sie hier.“\nFragt: „Wie ist das Bild zu mir gekommen?“\nLässt erst leise denken, dann zu zweit erzählen.\nSammelt Vermutungen als Skizzen an der Tafel.",
+    "lehrer": "Zeigt ein Bild einer Robbe auf dem Tablet oder als Karte.\nErzählt: „Die Robbe wurde am Meer fotografiert. Eine Minute später sehe ich sie hier.“\nFragt: „Wie ist das Bild zu mir gekommen?“\nLässt erst leise denken, dann zu zweit erzählen.\nSammelt Vermutungen als Skizzen an der Tafel.\nSagt: „Heute bauen wir das Netz selbst und finden den Weg heraus.“",
     "kinder": "Schauen die Robbe an.\nDenken eine halbe Minute.\nErzählen dem Nachbarn.\nVermuten: „Durch die Luft.“ „Durch ein Kabel.“ „Es ist schon im Tablet.“",
     "medien": [
      {
@@ -136,12 +136,12 @@
      1,
      2
     ],
-    "lehrer": "Räumt die Mitte frei. Verteilt Rollenkarten und stellt alle wie auf dem Tafelplan auf.\nSpannt mit den Kindern die Wollfäden: jedes Gerätepaar zu einem Verteiler, jeder Verteiler zu beiden Servern.\nGibt jedem Gerätepaar ein anderes Tier auf den Suchzettel. Macht vor: Zettel „Ich suche eine Robbe“ am Faden entlang zum Server. Der Server legt eine Kopie in zwei Teilen in den Umschlag.\nLässt dann alle Gerätepaare nacheinander suchen, zwei gleichzeitig an verschiedenen Fäden.\nFragt beim Zusammenlegen: „Ist das Original noch beim Server?“",
-    "kinder": "Nehmen ihre Rolle und halten den Faden.\nGeräte lesen ihr Tier vom Suchzettel und reichen ihn weiter.\nVerteiler rufen: „Zum Server 1!“ Die Server suchen das Bild in der Kiste und schicken eine Kopie in zwei Teilen zurück.\nFunk-Geräte rufen dem Funkmast ihren Wunsch zu.\nSetzen die Teile zusammen und prüfen: Das Original ist noch beim Server.",
+    "lehrer": "Räumt die Mitte frei. Verteilt Rollenkarten und stellt alle nach dem Plan auf.\nLegt mit den Kindern die Wollfäden als Wege auf den Boden: jedes Tablet zu seinem Verteiler, jeder Verteiler zu beiden Servern, der Funkmast zu Verteiler A. Wer am Ende steht, stellt einen Fuß auf den Faden.\nErklärt: „Ein Zettel darf nur an einem Faden entlanggehen. Die Handys haben keinen Faden, sie rufen dem Funkmast leise zu.“\nMacht vor: Suchzettel „Robbe“ bis zum Server, Kopie in zwei Teilen im Umschlag zurück.\nGibt jedem Gerätepaar ein anderes Tier und lässt je zwei Paare gleichzeitig suchen.\nFragt beim Zusammenlegen: „Ist das Original noch beim Server?“",
+    "kinder": "Nehmen ihre Rolle und halten ihr Fadenende mit dem Fuß fest.\nEin Kind des Gerätepaars trägt den Suchzettel am Faden zum Verteiler und geht zurück.\nVerteiler rufen: „Zum Server 1!“ und tragen den Zettel weiter. Die Server suchen das Bild und schicken eine Kopie in zwei Teilen denselben Weg zurück.\nHandy-Paare rufen ihren Wunsch zum Funkmast. Er nimmt den Umschlag an und reicht ihn ihnen, weil sie dicht bei ihm stehen.\nSetzen die Teile zusammen und prüfen: Das Original ist noch beim Server.",
     "medien": [
      {
       "typ": "frei",
-      "name": "5 Knäuel Wolle, 8 Suchzettel, 8 Umschläge, 2 Kisten"
+      "name": "5 Knäuel Wolle, 8 Umschläge, 2 Kisten"
      },
      {
       "typ": "karten",
@@ -155,11 +155,16 @@
      },
      {
       "typ": "karten",
+      "ref": "k7",
+      "name": "Suchzettel"
+     },
+     {
+      "typ": "karten",
       "ref": "k5",
-      "name": "Tafelplan"
+      "name": "Aufstellungsplan"
      }
     ],
-    "kommentar": "Jedes Kind trägt eine Station und spürt den Zug am Faden, wenn die Nachricht läuft. Die zwei Teile machen sichtbar, dass Bilder stückweise ankommen.",
+    "kommentar": "Jedes Kind ist eine Station, und der Zettel kann nur dort entlang, wo ein Faden liegt. So wird der Weg zu etwas, das man gehen und ansagen kann. Die zwei Teile machen sichtbar, dass ein Bild stückweise ankommen kann.",
     "auftrag": [
      "12 Minuten",
      "Schickt eure Suche durch das Netz und setzt das Bild zusammen.",
@@ -172,7 +177,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Als Gerät oder Verteiler den Zettel an das richtige Kind am Faden weitergeben."
+      "t": "Als Gerät oder Verteiler den Zettel am richtigen Faden zum nächsten Kind tragen."
      },
      {
       "n": "Erweitert",
@@ -195,20 +200,20 @@
      3,
      2
     ],
-    "lehrer": "Lässt den Faden zwischen Verteiler A und Server 1 auf den Boden legen: „Kaputt.“\nLässt ein Gerät an A suchen: „Wie kommt die Frage jetzt zum Bild?“\nNimmt einem Gerät das Bild weg: „Akku leer. Ist das Foto jetzt für immer verloren?“\nFragt: „Und wenn ich es auf meinem Tablet lösche?“",
-    "kinder": "Legen den Faden ab.\nProbieren: Über Server 2 gibt es das Bild auch, denn beide Server haben die Tierbilder.\nÜberlegen: „Beim Server liegt es noch.“\nAntworten: „Löschen geht nur bei mir. Beim Server ist es noch.“",
+    "lehrer": "Rollt den Faden zwischen Verteiler A und Server 1 ein Stück auf und legt einen Stuhl in die Lücke: „Kaputt.“\nLässt ein Gerät an A suchen: „Wie kommt die Frage jetzt zum Bild?“\nNimmt einem Gerät das Bild weg: „Akku leer. Ist das Foto jetzt für immer verloren?“\nFragt: „Und wenn ich es auf meinem Tablet lösche?“",
+    "kinder": "Sehen die Lücke im Netz.\nProbieren: Über Server 2 gibt es das Bild auch, denn beide Server haben die Tierbilder.\nÜberlegen: „Beim Server liegt es noch.“\nAntworten: „Löschen geht nur bei mir. Beim Server ist es noch.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Wollnetz aus der Phase davor"
+      "name": "das Wollnetz, 1 Stuhl"
      }
     ],
     "kommentar": "Die Kinder lösen das Problem selbst am Netz. So wird der zweite Weg erfahrbar, ohne Fachwörter.",
     "auftrag": [
-     "9 Minuten",
+     "8 Minuten",
      "Findet einen neuen Weg, wenn ein Faden kaputt ist.",
      "Alle im Netz",
-     "Fäden am Boden sehen",
+     "Die Lücke im Netz sehen und heile Fäden suchen",
      "Fertig, wenn das Bild trotzdem ankommt.",
      "Ein Kind geht den neuen Weg mit dem Finger ab",
      "Störungen"
@@ -238,13 +243,18 @@
     "tz": [
      4
     ],
-    "lehrer": "Lässt die Wolle aufwickeln. Legt je Tischgruppe einen Kartensatz und zwei Körbchenzettel aus.\nSagt: „Geräte kann man anfassen. Programme laufen auf den Geräten.“\nZeigt eine Karte als Beispiel: Maus.",
+    "lehrer": "Lässt die Wolle aufwickeln. Legt je Tischgruppe einen Kartensatz und die Zettel „anfassen“ und „Programm“ aus.\nSagt: „Geräte kann man anfassen. Programme laufen auf den Geräten.“\nZeigt eine Karte als Beispiel: Maus.",
     "kinder": "Wickeln auf und setzen sich.\nOrdnen: Maus, Bildschirm, Drucker zu „anfassen“, Browser, Suchmaschine, Spiele-App zu „Programm“.\nVergleichen mit der Nachbargruppe.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k4",
       "name": "Geräte und Programme"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Sortierzettel"
      }
     ],
     "kommentar": "Die Sortierung trennt, was man anfasst, von dem, was nur läuft. Der Browser ist das Fenster ins Netz.",
@@ -284,7 +294,7 @@
      1
     ],
     "lehrer": "Zeichnet mit den Kindern das Netz an die Tafel: Geräte, Verteiler, zwei Server.\nFragt: „Zeigt den Weg unserer Robbe.“\nLässt den Satz ergänzen: „Das Foto liegt …“\nGeht die Vermutungen vom Anfang durch: „Was stimmt?“\nSchließt: „Das Internet verbindet Computer auf der ganzen Welt, mit Kabeln und mit Funk.“",
-    "kinder": "Nennen die Stationen.\nZeigen mit dem Finger den Weg.\nSagen: „Das Foto liegt auf einem großen Computer, dem Server.“\nVergleichen: „Geflogen ist es nicht. Ein Stück ging durch Funk.“",
+    "kinder": "Nennen die Stationen.\nZeigen mit dem Finger den Weg.\nSagen: „Das Foto liegt auf einem großen Computer, dem Server.“\nVergleichen: „Ein Stück ging als Funk durch die Luft, aber vorher lag es auf dem Server.“",
     "medien": [
      {
       "typ": "frei",
@@ -293,14 +303,14 @@
      {
       "typ": "karten",
       "ref": "k5",
-      "name": "Tafelplan"
+      "name": "Aufstellungsplan"
      }
     ],
     "kommentar": "Das Bild hält die Erfahrung fest. Jedes Kind kann am Netz erklären, wo das Foto herkam."
    }
   ],
-  "material": "5 Knäuel Wolle in verschiedenen Farben, 2 Kisten für die Server, 8 Umschläge, 8 Suchzettel mit je einem anderen Tiernamen\nTafel und Kreide, ein Tablet zum Zeigen oder die Bildkarte Robbe\nJe Tischgruppe (6): 2 Zettel „anfassen“ und „Programm“",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Das Internet verbindet Computer über Kabel und Funk. Bilder liegen auf großen Computern und werden von dort als Kopie geschickt.\n– Das Modell vereinfacht: Echte Netze haben unzählige Stationen, und Bilder reisen in vielen kleinen Teilen.\n– Schutz im Netz ist heute nicht Thema.\nDifferenzierung\n– Basis: Zettel weitergeben, anfassen oder nicht, Lückensatz.\n– Erweitert: Stationen ansagen, zweiten Weg erklären, eigene Beispiele.\nSicherheit\n– Fäden in Hüfthöhe halten, niemand wickelt sie um Hals oder Finger. Beim Aufwickeln sitzen alle.\nWenn die Zeit knapp wird\n– Nur die Hälfte der Gerätepaare suchen lassen, die Sortierkarten gemeinsam an der Tafel ordnen.\nWer früher fertig ist\n– Sucht auf der Karte nach dem zweiten Weg oder legt eigene Beispiele zu den Zetteln.",
+  "material": "5 Knäuel Wolle in verschiedenen Farben (11 Fäden)\n2 Kisten für die Server, 8 Umschläge, 1 Stuhl\nTafel und Kreide, ein Tablet zum Zeigen oder die Bildkarte Robbe",
+  "notizen": "Plan B\n– Zeit knapp: nur vier Gerätepaare suchen lassen, die Sortierkarten gemeinsam an der Tafel ordnen.\n– Zu wenig Platz: Netz mit Schnüren auf einem großen Tisch, Spielfiguren tragen die Zettel.\nErwartete Ergebnisse\n– Jedes Gerätepaar hat sein Tier. Bei der Störung läuft die Anfrage von A über Server 2.\n– Anfassen: Maus, Bildschirm, Drucker. Programm: Browser, Suchmaschine, Spiele-App.\nSicherheit\n– Die Fäden liegen flach am Boden. Gehen, nicht rennen, nicht am Faden ziehen.\nOrganisation\n– Die Handy-Paare stehen auf Armlänge beim Funkmast.\n– Kinder ohne Aufgabe in einer Runde halten ihren Faden und verfolgen den Weg mit dem Finger.",
   "sachanalyse": "Das Netz\n– Das Internet verbindet große und kleine Computer auf der ganzen Welt über Kabel und Funk [[iabnet]]\n– Texte, Bilder und Videos liegen auf großen Computern, den Servern [[iabnet]]\n– Das World Wide Web ist nur ein Teil des Internets [[iabwww]]\n– Mit dem Browser bewegt man sich darin [[iabwww]]\nGeräte und Programme\n– Hardware sind Geräte zum Anfassen wie Bildschirm, Maus und Drucker [[iabhard]]\n– Software sind Programme und Apps [[iabsoft]]\n– Ein Browser ist ein Programm, mit dem man durch das Internet surft [[iabah]]\n– Eine Suchmaschine findet Internetseiten zu Suchbegriffen [[iabsuch]]",
   "lernvoraussetzungen": "Die Kinder haben Videos und Bilder an Geräten gesehen, vielleicht selbst gesucht. Kurze Sätze lesen sie. In Rollenspielen können sie eine Aufgabe übernehmen. Ein eigenes Gerät wird nicht vorausgesetzt.",
   "lv": {
@@ -368,16 +378,16 @@
   ],
   "vorher": [
    {
-    "t": "Tierbilder, Rollen- und Sortierkarten drucken, die Tierbilder für die Umschläge einmal halbieren",
+    "t": "Karten drucken und schneiden. Tierbilder viermal drucken: je Server ein ganzer Satz als Original und ein in Hälften geschnittener Satz für die Kopien",
     "tage": 2
    },
    {
-    "t": "Aufstellung mit den 24 Rollen als Skizze vorbereiten und Platz im Raum prüfen",
+    "t": "11 Wollfäden zuschneiden, je etwa 2 m",
     "tage": 1
    },
    {
-    "t": "8 Suchzettel mit je einem der acht Tiernamen schreiben",
-    "tage": 1
+    "t": "Aufstellung mit den 24 Rollen aufzeichnen und den Platz prüfen (etwa 6 mal 6 Meter, sonst Flur oder Turnhalle)",
+    "tage": 3
    }
   ],
   "karten": [
@@ -407,12 +417,14 @@
      {
       "v": "Server 1: Du suchst Bilder und schickst Kopien.",
       "r": "",
-      "bild": ""
+      "bild": "",
+      "n": 2
      },
      {
       "v": "Server 2: Du suchst Bilder und schickst Kopien.",
       "r": "",
-      "bild": ""
+      "bild": "",
+      "n": 2
      },
      {
       "v": "Verteiler A: Du gibst die Frage weiter.",
@@ -427,17 +439,20 @@
      {
       "v": "Funkmast: Du hörst Rufe und gibst sie weiter.",
       "r": "",
-      "bild": ""
+      "bild": "",
+      "n": 2
      },
      {
       "v": "Tablet mit Kabel",
       "r": "",
-      "bild": ""
+      "bild": "",
+      "n": 12
      },
      {
       "v": "Handy mit Funk",
       "r": "",
-      "bild": ""
+      "bild": "",
+      "n": 4
      }
     ]
    },
@@ -533,11 +548,120 @@
    },
    {
     "id": "k5",
-    "name": "Tafelplan",
+    "name": "Aufstellungsplan",
     "art": "text",
     "text": "Rollen für 24 Kinder:\nServer 1 (2 Kinder), Server 2 (2 Kinder)\nVerteiler A (1), Verteiler B (1), Funkmast (2)\n6 Tablet-Paare mit Kabel (12): je 3 an Verteiler A und B\n2 Handy-Paare mit Funk (4)\nSumme: 24 Kinder, 8 Gerätepaare\n\nFäden: A und B jeweils zu Server 1 und zu Server 2, jedes Tablet zu seinem Verteiler, Funkmast zu Verteiler A.\nNormal fragt A bei Server 1 und B bei Server 2.\nBeide Server haben alle Tierbilder. Das Original bleibt in der Kiste, verschickt wird eine Kopie."
+   },
+   {
+    "id": "k6",
+    "name": "Sortierzettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "anfassen",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Programm",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Suchzettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich suche: Robbe",
+      "r": "",
+      "bild": "bilder/sachunterricht/meer/kegelrobbe.webp"
+     },
+     {
+      "v": "Ich suche: Fuchs",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/rotfuchs.webp"
+     },
+     {
+      "v": "Ich suche: Dachs",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/dachs.webp"
+     },
+     {
+      "v": "Ich suche: Reh",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/reh.webp"
+     },
+     {
+      "v": "Ich suche: Eichhörnchen",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/eichhoernchen.webp"
+     },
+     {
+      "v": "Ich suche: Waldkauz",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/waldkauz.webp"
+     },
+     {
+      "v": "Ich suche: Luchs",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/luchs.webp"
+     },
+     {
+      "v": "Ich suche: Buntspecht",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/buntspecht.webp"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neues Tablet kommt dazu",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Tafelbild entwickeln"
+   ],
+   "tz": [
+    3,
+    2
+   ],
+   "lehrer": "Zeichnet neben das Netzbild ein neues Tablet: „Es soll alle Tierbilder holen können. Braucht es Fäden zu allen anderen Geräten?“\nLässt ein Kind den Faden einzeichnen.",
+   "kinder": "Überlegen zu zweit: „Nein, nur einen Faden zum Verteiler.“\nBegründen: „Der Verteiler hat schon Wege zu beiden Servern.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafelbild mit dem Netz"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Netzbild früh fertig ist. Die Kinder übertragen die Erfahrung auf einen neuen Fall und sehen, warum ein Netz mit wenigen Verbindungen auskommt. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Der Weg eines Robbenfotos steht für alles, was die Kinder auf einem Bildschirm abrufen, ob Lied, Film oder Nachricht. Immer liegt es irgendwo auf einem Computer und kommt als Kopie über Verbindungen an. Wer das an einem Bild nachvollzogen hat, kann es auf die anderen Fälle übertragen.",
+   "gegenwart": "Kinder in Klasse 2 tippen auf ein Bild, und es ist da. Viele haben erlebt, dass ein Video lädt oder ohne Empfang stehen bleibt. Woher die Bilder kommen, ist für sie unsichtbar, obwohl sie täglich damit umgehen.",
+   "zukunft": "Auf der Vorstellung vom Server baut später die Einsicht auf, dass Hochgeladenes nicht allein auf dem eigenen Gerät liegt. Suchen im Netz, Datenschutz und das Weiterleiten lassen sich dann begründen. Auch die Unterscheidung von Gerät und Programm wird dort gebraucht.",
+   "struktur": "Geräte, Verteiler und Server sind durch Kabel oder Funk verbunden. Das Gerät fragt, der Server hat das Bild und schickt eine Kopie, das Original bleibt. Weil es mehrere Wege gibt, kann eine Anfrage auch bei einer Störung ankommen, solange noch eine Verbindung besteht.",
+   "zugang": "Die Kinder vermuten zuerst, wie das Robbenbild auf das Tablet kam, und werden dann selbst zum Netz. Fäden am Boden machen unsichtbare Verbindungen begehbar. Die Störung stellt eine neue Frage, die man nur am Netz lösen kann.",
+   "bildung": "Die Kinder erfahren, dass hinter dem Bildschirm eine von Menschen gebaute Welt aus Computern und Leitungen steht. Sie erleben, dass man etwas scheinbar Zauberhaftes erklären kann, indem man es nachbaut. Und sie erfahren, dass das eigene Gerät nur ein Punkt in diesem Netz ist.",
+   "reduktion": "Gezeigt werden Geräte, zwei Verteiler, ein Funkmast und zwei Server. Adressen, Datenpakete in großer Zahl, Anbieter und Rechenzentren bleiben weg. Dass beide Server alle Bilder haben, ist eine Setzung des Modells, damit der zweite Weg sofort zum Ziel führt. Die zwei Bildhälften deuten das Verschicken in Teilen nur an.",
+   "lernaufgabe": "„Holt euer Tierbild durch das Netz. Und dann: Findet einen Weg, wenn ein Faden kaputt ist.“ Die Kinder müssen die Wege selbst lesen, Stationen in eine Reihenfolge bringen und bei der Störung umplanen. Danach vergleichen sie das Erlebte mit ihrer Vermutung vom Anfang.",
+   "methodik": "Das Körpermodell steht vor dem Tafelbild, weil eine Zeichnung allein keinen Weg erlebbar macht. Jedes Gerät wird mit zwei Kindern besetzt, damit eines gehen und eines den Faden halten kann. Sortiert wird erst nach dem Netz, wenn die Kinder wieder sitzen und Geräte und Programme am Erlebten unterscheiden können.",
+   "diff": "Alle haben eine Station, ordnen Karten und zeigen den Weg am Tafelbild. Basis trägt den Zettel zum nächsten Kind und nutzt den Lückensatz. Erweitert übernimmt Server oder Verteiler, sagt Stationen an und begründet den Nutzen mehrerer Wege. Die Lehrkraft verteilt diese Rollen beim Aufstellen nach ihrer Kenntnis der Kinder und wechselt sie bei der Störung.",
+   "schwierig": "Kinder meinen, das Bild sei nach dem Verschicken beim Server weg: die Kiste öffnen und das Original zeigen. Kinder wollen quer über den Kreis laufen: stoppen und fragen, ob dort ein Faden liegt. Beim Funk fehlt der Faden und wirkt wie Zauberei: betonen, dass auch der Funkmast am Netz hängt.",
+   "momente": "Beim Vermuten: Hat das Kind überhaupt einen Weg oder liegt das Bild für es schon im Tablet? Im Netz: Geht es nur an Fäden entlang? Bei der Störung: Sucht es von sich aus einen anderen Faden? Beim Lückensatz zeigt sich, ob es Server und Kopie richtig gebraucht."
+  }
  },
  "blaetter": []
 }

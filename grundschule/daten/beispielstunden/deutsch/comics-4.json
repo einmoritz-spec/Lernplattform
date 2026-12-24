@@ -18,15 +18,15 @@
     "t": "einfache stilistische Mittel erkennen und deren Wirkung beschreiben"
    }
   },
-  "grobziel2": "Sich über die Wahrnehmung von Bildern austauschen und das eigene Urteil begründen",
+  "grobziel2": "Die eigene Wahrnehmung von Bildern verständlich vortragen und begründen",
   "grobMeta2": {
    "kb": "Sprechen",
    "th": [
     "sozial"
    ],
    "quelle": {
-    "id": "th26-d-mediennutzen",
-    "t": "sich mit anderen über Wahrnehmung, Deutung und Bewertung austauschen"
+    "id": "th26-d-2",
+    "t": "eigene Gedanken und Meinungen verständlich vortragen"
    }
   },
   "kinderziel": "Heute finde ich heraus, welche Zeichen ein stilles Bild schnell machen.",
@@ -139,7 +139,7 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Der Vergleich zweier gleicher Figuren zeigt sofort, dass das Tempo nicht in der Figur steckt. Die Frage nach Fairness bereitet den Versuch vor.",
+    "kommentar": "Zwei gleiche Läufer zeigen sofort, dass das Tempo nicht in der Figur steckt. Die Frage nach Fairness bringt die Kinder selbst auf die Regel des Versuchs.",
     "kommentarAp": "Jede Vermutung wird angeschrieben, keine bewertet."
    },
    {
@@ -192,11 +192,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt die Beispielkarte neben das Feld und zeichnet das Zeichen ab."
+      "t": "Legen die Beispielkarte neben das Feld und übertragen das Zeichen in Feld 1, 2 und 4. In Feld 3 zeichnen sie die geneigte Figur nach der Karte."
      },
      {
       "n": "Erweitert",
-      "t": "Arbeitet ohne Karten. Wer fertig ist, erfindet auf der Rückseite ein fünftes Zeichen."
+      "t": "Arbeiten ohne Karten und entscheiden selbst, wie stark ein Zeichen wird. Wer fertig ist, erfindet in Feld 5 ein neues Zeichen."
      }
     ]
    },
@@ -214,7 +214,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Lässt die Vierergruppe die Blätter nebeneinanderlegen.\nErklärt: „Vergleicht die Felder mit derselben Nummer. Jedes Kind entscheidet still: 4 Punkte für das schnellste Zeichen, dann 3, 2, 1.“\nSagt: „Erst schreiben, dann sagen.“\nFragt: „Wo wart ihr euch einig, wo nicht?“",
+    "lehrer": "Lässt die Vierergruppe die Blätter nebeneinanderlegen. In einer Dreiergruppe ist die Kontrollzahl 30 statt 40.\nErklärt: „Vergleicht die Felder mit derselben Nummer. Jedes Kind entscheidet still: 4 Punkte für das schnellste Zeichen, dann 3, 2, 1.“\nSagt: „Erst schreiben, dann sagen.“\nFragt: „Wo wart ihr euch einig, wo nicht?“",
     "kinder": "Sehen sich die Felder an und schreiben still vier Punktzahlen.\nLesen ihre Zahlen vor, alle tragen sie ein und addieren.\nSagen: „Bei uns gewinnen die Linien mit 14 Punkten.“",
     "medien": [
      {
@@ -308,7 +308,7 @@
      4,
      2
     ],
-    "lehrer": "Gibt jeder Gruppe eine Lexikonkarte zu ihrem stärksten Zeichen: „Malt es groß und schreibt einen Satz mit weil.“ (3 Minuten)\nHängt die Karten als Plakat auf.\nFragt: „Haben alle Gruppen denselben Sieger? Warum wirkt ein stilles Bild schnell?“\nSchließt mit dem Satz: „Das Bild steht still, unser Kopf sieht Bewegung.“",
+    "lehrer": "Gibt jeder Gruppe eine Lexikonkarte. Alle vier Zeichen sollen vorkommen: Hat eine andere Gruppe denselben Sieger, nimmt die Gruppe ihr zweitstärkstes Zeichen oder ein neues.\nSagt: „Malt euer Zeichen groß und schreibt einen Satz mit weil.“ (3 Minuten)\nHängt die Karten als Plakat auf.\nFragt: „Hatten alle Gruppen denselben Sieger? Warum wirkt ein stilles Bild schnell?“\nSchließt mit dem Satz: „Das Bild steht still, unser Kopf sieht Bewegung.“",
     "kinder": "Ein Kind malt, eines schreibt, zwei diktieren und prüfen.\nLesen ihre Karte vor.\nAntworten: „Weil wir wissen, dass Staub beim Rennen entsteht.“",
     "medien": [
      {
@@ -331,8 +331,8 @@
    }
   ],
   "material": "Je Kind: Versuchsblatt (2 Seiten), Bleistift\nLehrkraft: dicke Stifte, Magnete oder Klebeband, Plakatpapier für das Lexikon",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bewegung entsteht im stillen Bild durch verabredete Zeichen. Das Versuchsprinzip „nur eine Sache ändern“ macht ihre Wirkung vergleichbar.\n– Bildfolgen und Vertonung sind heute nicht Thema.\nDifferenzierung\n– Basis: Zeichen von der Beispielkarte übertragen.\n– Erweitert: ohne Karte, Summen prüfen, neues Zeichen erfinden.\nErwartetes\n– Es gibt kein richtiges Siegerzeichen. Die Summen der Gruppen dürfen sich unterscheiden.\n– Manche zeichnen die Linien vor die Figur. Dann fragen: „Wohin läuft sie?“\nPlan B\n– Fehlt die Zeit für das Tauschen, zeigt jede Gruppe ein Bild der ganzen Klasse.\nFrühe Kinder\n– Fünftes Zeichen auf der Rückseite, eigenes Geräuschwort für Bremsen.\nWenn die Zeit knapp wird\n– Die Lexikonkarte nur zum Zeichen malen, der weil-Satz wird mündlich gesagt.",
-  "sachanalyse": "Zeichen im Bild\n– Bilderbücher übernehmen Mittel wie Sprechblasen und Panels aus dem Comic [[staiger22 3–4]]\n– Linie, Farbe, Perspektive und Bildausschnitt gehören zur bildlichen Dimension, auf die man beim Betrachten achtet [[staiger22 6–11]]\n– Beim Simultanbild zeigt ein Bild dieselbe Figur in mehreren Momenten [[eder17 11]]\n– Was nicht gezeigt wird, ergänzen Betrachtende aus Gesehenem und Weltwissen [[eder17 11–12]]\nComics lesen und deuten\n– Im Comic tragen Bilder und Sprache gemeinsam die Erzählung [[lpdlsa26 20]]\n– Solche Werke zählen zu den visuell-erzählenden Texten [[lpdlsa26 20]]\n– Kinder sollen Bezüge zwischen Schrift und Bild für ihre Deutung nutzen [[kmkdp22 18]]\n– Vergleiche zwischen verschiedenen medialen Fassungen schärfen den Blick für die Mittel [[kmkdp22 19]]",
+  "notizen": "Organisation\n– Vierergruppen und Tauschgruppen vorab festlegen. Kontrollzahl der Punkte: 40 je Vierergruppe.\nErwartete Ergebnisse\n– Kein Zeichen ist das richtige Siegerzeichen. Summen dürfen sich unterscheiden.\n– Sätze wie „Die Linien wirken schnell, weil sie zeigen, wo die Figur eben war.“\nPlan B\n– Fehlt die Zeit zum Tauschen, zeigt jede Gruppe ein Bild der ganzen Klasse.\n– Wird es knapp, wird der weil-Satz nur gesagt.\n– Schnelle Kinder erfinden in Feld 5 ein Zeichen oder ein Geräuschwort für das Bremsen.",
+  "sachanalyse": "Zeichen im Bild\n– Bilderbücher übernehmen Mittel wie Sprechblasen und Panels aus dem Comic [[staiger22 3–4]]\n– Linie, Farbe, Perspektive und Bildausschnitt gehören zur bildlichen Dimension, auf die man beim Betrachten achtet [[staiger22 6–11]]\n– Beim Simultanbild zeigt ein Bild dieselbe Figur in mehreren Momenten [[eder17 11]]\n– Was nicht gezeigt wird, ergänzen Betrachtende aus Gesehenem und Weltwissen [[eder17 11–12]]\nComics lesen und deuten\n– Im Comic tragen Bilder und Sprache gemeinsam die Erzählung [[lpdlsa26 20]]\n– Solche Werke zählen zu den visuell-erzählenden Texten [[lpdlsa26 20]]\n– Kinder sollen Bezüge zwischen Schrift und Bild für ihre Deutung nutzen [[kmkdp22 18]]\n– Dieselbe Geschichte lässt sich in verschiedenen Medien vergleichen, etwa als Buch und als Film [[kmkdp22 19]]",
   "lernvoraussetzungen": "Die Kinder haben Comics gelesen und kennen Bewegungen aus dem Sport. Strichfiguren zeichnen gelingt. Addieren bis 40 ist sicher.",
   "lv": {
    "vw": [
@@ -501,7 +501,48 @@
     "art": "text",
     "text": "Unser Tempo-Lexikon\n\nDas Bild steht still. Unser Kopf sieht Bewegung.\n\nZeichen          Was es zeigt\nLinien          Hier war die Figur gerade noch.\nStaubwolken          Die Füße wirbeln etwas auf.\nSchräger Körper          Der Körper drängt nach vorn.\nGeräuschwort          Man hört das Tempo mit.\n\nFairer Versuch: Nur eine Sache ändern."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Geht das auch ohne Beine?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt an der Tafel einen stehenden Ball und ein einfaches Auto aus zwei Kreisen und einem Kasten.\nSagt: „Macht den Ball oder das Auto schnell. Nehmt nur Zeichen aus unserem Lexikon.“\nFragt: „Welches Zeichen geht sofort, welches kaum? Woran liegt das?“",
+   "kinder": "Zeichnen zu zweit auf die Rückseite des Blattes.\nProbieren Linien, Staub, Neigung und Geräuschwort aus.\nStellen fest: Linien und Geräuschwort passen fast immer, Schräglage braucht einen Körper, der sich neigen kann.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tafelbild: Tempo-Lexikon"
+    }
+   ],
+   "kommentar": "Die Übertragung prüft, was die Kinder behalten haben: Manche Zeichen hängen an der Figur, andere nicht. Sie lohnt sich für die ganze Klasse, wenn die Lexikonkarten früh hängen."
+  },
+  "dida": {
+   "exemplar": "Am Rennen lässt sich zeigen, wie ein stilles Bild etwas darstellt, das man gar nicht sehen kann. Dasselbe Prinzip gilt für Lärm, Geruch, Wut oder eine Idee im Comic: Verabredete Zeichen stehen für Unsichtbares, und ihre Wirkung lässt sich untersuchen.",
+   "gegenwart": "Kinder der dritten Klasse lesen Tempostriche in Comics und Spielen mühelos und malen sie oft schon selbst. Selten haben sie geprüft, welches Zeichen wie stark wirkt. Beim Sport kennen sie Rennen und Bremsen aus dem eigenen Körper.",
+   "zukunft": "Ein Mittel einzeln verändern und die Wirkung vergleichen, ist das Grundmuster des fairen Tests in Sachunterricht und Naturwissenschaften. Im Deutschunterricht kehrt es wieder, wenn Kinder Wortwahl oder Satzbau gezielt ändern und auf die Wirkung achten.",
+   "struktur": "Die Figur bleibt gleich, nur das Zeichen wechselt. Linien zeigen, wo die Figur eben noch war, Staub, was die Füße aufwirbeln, die Neigung, wohin der Körper drängt, das Wort, was man hören würde. Ort und Richtung des Zeichens hängen von der Bewegungsrichtung ab.",
+   "zugang": "Zwei gleiche Läufer, einer wirkt schnell, einer nicht: Die Frage nach dem Unterschied stellt sich beim Hinsehen. Weil jedes Kind selbst zeichnet und Punkte vergibt, wird aus dem Eindruck ein Ergebnis, über das man streiten kann.",
+   "reduktion": "Vier Zeichen an einer Strichfigur genügen. Farbe, Bildausschnitt, Perspektive und Folgen mehrerer Bilder bleiben weg, weil sie den Vergleich unübersichtlich machen. Die Punktwertung ist kein Messen, sondern fasst Urteile zusammen. Das wird ausgesprochen: Ein anderes Gruppenergebnis ist kein Fehler.",
+   "methodik": "Allein zeichnen, still werten, dann reden: So entsteht zu jedem Zeichen ein eigenes Urteil, bevor die Gruppe eines bildet. Die Vollbremsung kommt nach dem Test, weil sie die Zeichen umbauen muss. Eine Sammlung von Comicbeispielen läge näher, ließe aber viele Mittel gleichzeitig wirken.",
+   "diff": "Alle ergänzen die Felder, werten und zeichnen eine Szene. Basis hat die Beispielkarte neben dem Feld und ergänzt den weil-Satz. Erweitert zeichnet ohne Karte, prüft die Summen und erfindet in Feld 5 ein Zeichen. Die Lehrkraft gibt die Karte, wenn ein Kind nach zwei Minuten im ersten Feld noch nichts Passendes gezeichnet hat.",
+   "schwierig": "Linien werden vor die Figur gemalt: fragen, wohin sie läuft und wo sie gerade war. In ein Feld kommen mehrere Zeichen: die Regel „nur eine Sache“ zeigen und das zweite abdecken lassen. Ein Kind erklärt sein Ergebnis zum richtigen: die Punkte der anderen vorlesen und nach deren Gründen fragen."
+  }
  },
  "blaetter": [
   {
@@ -516,12 +557,12 @@
    "bs": [
     {
      "typ": "text",
-     "text": "In jedem Feld änderst du **nur eine Sache**. Male in Feld 1, 2 und 4 nur das Zeichen dazu. In Feld 3 zeichnest du die Figur selbst, aber nach vorn geneigt."
+     "text": "In jedem Feld änderst du **nur eine Sache**. Male in Feld 1, 2 und 4 nur das Zeichen dazu. In Feld 3 zeichnest du die Figur selbst, aber nach vorn geneigt. Feld 5 ist für Schnelle."
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 520' width='720' height='520'><rect x='3' y='3' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='14' y='28' font-family='sans-serif' font-size='19'>1  Linien</text><g transform='translate(100,70) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M20 222 H340'/><rect x='363' y='3' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='374' y='28' font-family='sans-serif' font-size='19'>2  Staubwolken</text><g transform='translate(460,70) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M380 222 H700'/><rect x='3' y='263' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='14' y='288' font-family='sans-serif' font-size='19'>3  schr%C3%A4ger K%C3%B6rper</text><path stroke='%23222' stroke-width='3' d='M20 482 H340'/><rect x='363' y='263' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='374' y='288' font-family='sans-serif' font-size='19'>4  Ger%C3%A4uschwort</text><g transform='translate(460,330) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M380 482 H700'/></svg>",
-     "ratio": 0.7222,
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 780' width='720' height='780'><rect x='3' y='3' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='14' y='28' font-family='sans-serif' font-size='19'>1  Linien</text><g transform='translate(100,70) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M20 222 H340'/><rect x='363' y='3' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='374' y='28' font-family='sans-serif' font-size='19'>2  Staubwolken</text><g transform='translate(460,70) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M380 222 H700'/><rect x='3' y='263' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='14' y='288' font-family='sans-serif' font-size='19'>3  schr%C3%A4ger K%C3%B6rper</text><path stroke='%23222' stroke-width='3' d='M20 482 H340'/><rect x='363' y='263' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='374' y='288' font-family='sans-serif' font-size='19'>4  Ger%C3%A4uschwort</text><g transform='translate(460,330) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M380 482 H700'/><rect x='3' y='523' width='714' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='14' y='548' font-family='sans-serif' font-size='19'>5  Mein neues Zeichen (f%C3%BCr Schnelle)</text><g transform='translate(280,590) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M20 742 H700'/></svg>",
+     "ratio": 1.0833,
      "breite": 100
     },
     {
@@ -586,19 +627,19 @@
     {
      "typ": "aufgabe",
      "anw": "Am schnellsten wirkt bei uns …, weil …",
-     "loesung": "Beispiel: Am schnellsten wirken bei uns die Linien, weil sie zeigen, wo die Figur gerade noch war.",
+     "loesung": "Zum Beispiel: die Linien, weil sie zeigen, wo die Figur eben noch war.",
      "z": 3
     },
     {
      "typ": "aufgabe",
      "anw": "**Zeichne:** eine Vollbremsung oder einen Zusammenstoß. Nimm dafür eure zwei stärksten Zeichen. ★★★ Oder erfinde ein Zeichen für „ganz langsam“ oder „unsichtbar schnell“.",
-     "loesung": "Beispiel Vollbremsung: Figur nach hinten geneigt, Striche und Staubwolke vor den Füßen, Wort QUIETSCH.",
+     "loesung": "Zum Beispiel: Körper nach hinten, Staub vor den Füßen, QUIETSCH.",
      "z": 0
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 300' width='720' height='300'><rect x='3' y='3' width='714' height='294' fill='none' stroke='%23555' stroke-width='2'/><path stroke='%23222' stroke-width='3' d='M20 255 H700'/></svg>",
-     "ratio": 0.4167,
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 440' width='720' height='440'><rect x='3' y='3' width='714' height='434' fill='none' stroke='%23555' stroke-width='2'/><path stroke='%23222' stroke-width='3' d='M20 395 H700'/></svg>",
+     "ratio": 0.6111,
      "breite": 100
     }
    ]

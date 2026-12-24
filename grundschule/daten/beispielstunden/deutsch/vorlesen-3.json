@@ -18,16 +18,16 @@
     "t": "Lautleseverfahren nutzen und anwenden"
    }
   },
-  "grobziel2": "Einen geübten Text verständlich und mit der Stimme gestaltet vorlesen",
+  "grobziel2": "Die Wirkung der eigenen Stimme beim Vorlesen wahrnehmen",
   "grobMeta2": {
    "th": [
     "sach",
     "selbst"
    ],
-   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "kb": "Sprechen",
    "quelle": {
-    "id": "th26-d-praesentieren",
-    "t": "einen selbst gewählten, altersgerechten Text nach Vorbereitung verständlich, flüssig und sinngestaltend vorlesen"
+    "id": "th26-d-2",
+    "t": "Wirkungen der eigenen Redeweise (Lautstärke, Sprechtempo, Betonung, Körpersprache) auf andere wahrnehmen und reflektieren"
    }
   },
   "kinderziel": "Heute lese ich meine Zeilen so oft, bis ich sie im Radio vorlesen kann.",
@@ -48,8 +48,8 @@
     "kb": "Lesen",
     "diff": {
      "an": true,
-     "basis": "an drei Zeilen mit Silbenbögen",
-     "erw": "an vier längeren Zeilen"
+     "basis": "an den drei kurzen Zeilen mit dem Finger",
+     "erw": "und danach an den eigenen vier Zeilen ohne Vorsprechen weiterlesen"
     }
    },
    {
@@ -104,7 +104,7 @@
      "methode"
     ],
     "ab": "II",
-    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "kb": "Sprechen",
     "diff": {
      "an": true,
      "basis": "in einer Stimme (leise, müde oder fröhlich)",
@@ -148,7 +148,7 @@
       "name": "Spielzeugmikrofon"
      }
     ],
-    "kommentar": "Das Echo gibt ein Lesemodell vor, bevor die Kinder allein lesen. Der Finger hält Auge und Stimme zusammen.",
+    "kommentar": "Das Echo gibt jedem Kind den Klang der Zeile, bevor es sie allein entziffert. Der Finger hält Auge und Stimme zusammen.",
     "kommentarAp": "Das Mikrofon macht aus der Übung eine Sendung. Alle lesen im Chor, niemand steht allein."
    },
    {
@@ -180,9 +180,14 @@
       "typ": "karten",
       "ref": "k3",
       "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten"
      }
     ],
-    "kommentar": "Dreimaliges Lesen führt zum Wiedererkennen häufiger Wörter. Die hohle Hand hält den Raum ruhig und macht das eigene Hören möglich.",
+    "kommentar": "Dreimal dieselbe Zeile gibt Wörtern wie „Leo“ und „lacht“ die Chance, auf einen Blick erkannt zu werden. Die hohle Hand lässt jedes Kind sich selbst hören.",
     "kommentarAp": "Jedes Kind hat sein Tempo. Nach dem dritten Kreis ist ein Erfolg sichtbar.",
     "auftrag": [
      "8 Minuten",
@@ -200,7 +205,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Blatt 2 mit vier längeren Zeilen und eine fünfte aus Wortkarten selbst legen und aufkleben."
+      "t": "Blatt 2 mit vier längeren Zeilen. Wer fertig ist, legt aus den Wortkarten eine neue Zeile, liest sie und malt dazu."
      }
     ]
    },
@@ -229,9 +234,14 @@
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten"
      }
     ],
-    "kommentar": "Das gemeinsame Lesen gibt Sicherheit: Wer stockt, hört die Partnerstimme. Gemischte Paare helfen sich.",
+    "kommentar": "Im Gleichklang trägt die sicherere Stimme über die Stolperstelle. Danach liest jedes Kind allein und zeigt, was nun selbst gelingt.",
     "kommentarAp": "Zusammen klingt es mutiger. Das Lob nach dem Vorlesen stärkt das Selbstbild als Leserin und Leser.",
     "auftrag": [
      "9 Minuten",
@@ -258,7 +268,7 @@
      4
     ],
     "lehrer": "Lässt jedes Paar eine Stimmkarte ziehen und macht leise, müde und fröhlich vor.\nRichtet in einer ruhigen Ecke das „Radiostudio“ mit dem Tablet ein und ruft ein Paar nach dem anderen.\nStartet die Aufnahme nur bei Kindern, deren Eltern zugestimmt haben. Die anderen lesen ins Spielzeugmikrofon.",
-    "kinder": "Ziehen eine Karte, üben die Zeilen leise in dieser Stimme.\nGehen nacheinander ins Studio und lesen.\nWartende Paare üben noch eine zweite Stimme oder kleben die fünfte Zeile.",
+    "kinder": "Ziehen eine Karte, üben die Zeilen leise in dieser Stimme.\nGehen nacheinander ins Studio und lesen.\nWartende Paare üben eine zweite Stimme.",
     "medien": [
      {
       "typ": "karten",
@@ -270,7 +280,7 @@
       "name": "Tablet oder Aufnahmegerät, Spielzeugmikrofon"
      }
     ],
-    "kommentar": "Die Stimmkarte verbindet Üben und Ausdruck. Die Aufnahme gibt dem Lesen einen Zweck.",
+    "kommentar": "Die Stimmkarte gibt einen neuen Grund, dieselben Zeilen noch einmal zu lesen. Die Aufnahme macht daraus etwas, das andere hören.",
     "kommentarAp": "Die Studioecke erlaubt Kindern, fern von der ganzen Klasse zu lesen.",
     "auftrag": [
      "12 Minuten",
@@ -288,7 +298,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Liest die längeren Zeilen und eine selbst gelegte fünfte, auf Wunsch in zwei Stimmen."
+      "t": "Liest die längeren Zeilen und, wenn vorhanden, die selbst gelegte Zeile, auf Wunsch in zwei Stimmen."
      }
     ]
    },
@@ -320,13 +330,13 @@
       "name": "Stimmkarten"
      }
     ],
-    "kommentar": "Das Anhören zeigt den Fortschritt und lenkt auf die Wirkung der Stimme.",
+    "kommentar": "Beim Raten merken die Vorlesenden, ob ihre Stimmung angekommen ist. Die Frage nach dem dritten Mal lenkt auf den eigenen Fortschritt.",
     "kommentarAp": "Jede Sendung bekommt Applaus. Kein Kind wird mit anderen verglichen."
    }
   ],
-  "material": "24 Blätter Leo (Blatt 1 oder 2), Buntstifte, Klebstoff\n1 Spielzeugmikrofon (oder eine Papprolle), 1 Tablet oder Aufnahmegerät\nEine ruhige Ecke als Radiostudio",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wer kurze Zeilen mehrmals liest, liest sie sicherer und kann die Stimme nutzen.\n– Alle Buchstaben der Zeilen sollten im Unterricht schon eingeführt sein, vorher prüfen.\nDifferenzierung\n– Basis: drei kurze Zeilen mit Silbenbögen.\n– Erweitert: vier längere Zeilen und eine eigene fünfte.\nWenn die Zeit knapp wird\n– Jedes Paar sendet nur eine Zeile.\nFrühe Kinder\n– Üben eine zweite Stimme oder malen Leo fertig.\nAufnahme\n– Nur mit Einverständnis der Eltern. Ohne Zustimmung liest das Paar ins Spielzeugmikrofon.\nStimme\n– Es gibt keine falsche Stimme. Ziel ist, dass man die Stimmung hört.",
-  "sachanalyse": "Lautes Üben\n– Beim Mono- und Stereolesen liest jedes Kind erst allein halblaut und mehrmals, dann mit einem Partnerkind im Gleichklang [[lsb lsb:2]] [[lsb 23]]\n– Das Verfahren eignet sich ab Mitte der ersten Klasse, anfangs auch für einzelne Wörter oder kurze Sätze [[lsb lsb:2]] [[lsb 23]]\n– Beim Echolesen liest ein Kind zeitversetzt nach und ahmt Betonung und Tempo nach [[lsb 30]]\n– Zur Einführung des gemeinsamen Lesens eignen sich Reime, Gedichte oder Texte mit Refrain [[lsb lsb:5]] [[lsb 30]]\nFlüssig werden\n– Häufige Wörter werden mit Übung sofort erkannt, statt Buchstabe für Buchstabe erlesen [[lsb 7, 8]]\n– Ungeübte Kinder üben das laute Lesen am besten mit einem Partner als Vorbild [[lsb 9]]\n– Mit Einverständnis des Kindes kann der Vortrag aufgenommen und gemeinsam angehört werden [[lsb 14]]",
+  "material": "24 Blätter „Leo im Radio“ (Blatt 1 oder 2), Buntstifte\n1 Spielzeugmikrofon (oder eine Papprolle), 1 Tablet oder Aufnahmegerät\nEine ruhige Ecke als Radiostudio",
+  "notizen": "Plan B\n– Zeit knapp: Jedes Paar sendet nur eine Zeile.\n– Kein Gerät oder keine Zustimmung: Das Paar liest ins Spielzeugmikrofon, wer mag, liest in der Reflexion live.\nErwartete Ergebnisse\n– Die eigenen Zeilen gelingen ohne Stocken im Wort. Die Stimmung ist meist zu erraten.\nOrganisation\n– Gemischte Paare bilden: ein sichereres und ein unsicheres Kind.\n– Es gibt keine falsche Stimme.\n– Aufnahmen nur mit Einverständnis der Eltern und des Kindes, nach der Stunde löschen oder nur wie vereinbart nutzen.",
+  "sachanalyse": "Lautes Üben\n– Beim Mono- und Stereolesen liest jedes Kind erst allein halblaut und mehrmals, dann mit einem Partnerkind im Gleichklang [[lsb lsb:2]] [[lsb 23]]\n– Das Verfahren eignet sich ab Mitte der ersten Klasse, anfangs auch für einzelne Wörter oder kurze Sätze [[lsb lsb:2]] [[lsb 23]]\n– Beim Echolesen liest ein Kind zeitversetzt nach und ahmt Betonung und Tempo nach [[lsb 30]]\n– Zur Einführung des gemeinsamen Lesens eignen sich Reime, Gedichte oder Texte mit Refrain [[lsb lsb:5]] [[lsb 30]]\nFlüssig werden\n– Häufige Wörter werden mit Übung sofort erkannt, statt Buchstabe für Buchstabe erlesen [[lsb 7, 8]]\n– Ungeübte Kinder üben das laute Lesen sinnvollerweise mit einem sichereren Partner als Vorbild [[lsb 9]]\n– Mit Einverständnis des Kindes kann der Vortrag aufgenommen und gemeinsam angehört werden [[lsb 14]]",
   "lernvoraussetzungen": "Die Kinder kennen die Buchstaben der Zeilen und lesen erste Wörter, oft Silbe für Silbe. Vor anderen zu lesen, ist vielen noch ungewohnt. Zu zweit nebeneinander zu arbeiten, gelingt.",
   "lv": {
    "vw": [
@@ -449,12 +459,12 @@
      {
       "v": "müde",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><path d='M18 27h10M36 27h10'/><ellipse cx='32' cy='45' rx='6' ry='8'/></svg>"
      },
      {
       "v": "fröhlich",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><circle cx='23' cy='25' r='2'/><circle cx='41' cy='25' r='2'/><path d='M18 38q14 18 28 0z'/></svg>"
      }
     ]
    },
@@ -464,7 +474,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "erw",
-    "saetze": 4,
+    "saetze": 6,
     "liste": [
      {
       "v": "Leo",
@@ -502,8 +512,63 @@
       "bild": ""
      }
     ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "allein",
+      "r": "",
+      "bild": "zeichen:allein"
+     },
+     {
+      "v": "zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rate meine Stimme",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Wähle heimlich leise, müde oder fröhlich. Lies eine Zeile. Dein Partnerkind zeigt auf die richtige Karte.“\nFragt: „Woran hast du es gehört?“",
+   "kinder": "Lesen abwechselnd eine Zeile in einer gewählten Stimme, zeigen auf die Stimmkarte und sagen zum Beispiel „Du warst langsam.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Stimmkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Sendungen schnell fertig sind. Die Kinder hören genau hin und benennen, was die Stimme anders macht."
+  },
+  "dida": {
+   "exemplar": "An drei bis vier Zeilen erfahren die Kinder den Weg, den jeder Text nimmt: erst mühsam erlesen, beim Wiederholen sicherer, dann so frei, dass die Stimme etwas ausdrücken kann. Diese Erfahrung trägt für längere Texte. Leo ist nur der Anlass.",
+   "gegenwart": "Mitte der ersten Klasse lesen manche Kinder schon Wörter auf einen Blick, andere ziehen noch Laut an Laut. Alle kennen Stimmen aus Radio und Hörspiel und möchten so klingen. Eine Sendung mit eigenen Zeilen ist für sie erreichbar.",
+   "zukunft": "Häufige Wörter sofort zu erkennen, ist die Voraussetzung für das Lesen ganzer Sätze und Geschichten in Klasse 2. Das Üben allein, dann zu zweit, kennen die Kinder danach als Verfahren und können es mit neuen Texten selbst anwenden.",
+   "struktur": "Wiederholen macht die Wörter vertraut, vertraute Wörter machen den Kopf frei für die Stimme. Das Partnerkind stützt, solange eines der beiden noch stockt. Die Aufnahme setzt ein Ziel, für das sich das Wiederholen lohnt.",
+   "zugang": "Das Mikrofon und die Ankündigung einer Sendung stellen sofort die Frage, wie man so liest, dass andere gern zuhören. Die Zeilen beginnen fast alle gleich mit Leo, so gibt es schnell Bekanntes. Die Stimmkarten mit Gesicht und Zeichen lassen sich ohne Lesen verstehen.",
+   "reduktion": "Die Zeilen sind kurz und wiederholen Wörter. Von der Gestaltung zählt nur die Stimmung in der Stimme, Satzmelodie und Pausenregeln bleiben unbenannt. „Flüssig“ heißt hier: ohne Stocken in den Wörtern, nicht schnell.",
+   "methodik": "Das Echo steht am Anfang, weil allein Erlesen ohne Klangvorbild hier oft zum lauten Raten führt. Danach folgt allein, dann zu zweit, damit jedes Kind den Text kennt, bevor es sich nach einem anderen richten muss. Gesendet wird paarweise in einer Ecke, nicht reihum vor allen.",
+   "diff": "Alle lesen ihre Zeilen allein, im Gleichklang und in einer Stimme. Die Basis hat drei kurze Zeilen mit Silbenbögen, die Erweiterten vier längere Zeilen und die Wortkarten. Die Lehrkraft gibt Blatt 2 nur, wenn ein Kind die erste Zeile des Echos ohne Vorsprechen lesen kann.",
+   "schwierig": "Kinder sagen die Zeilen auswendig, ohne hinzusehen; die Lehrkraft zeigt auf ein Wort in der Mitte. Im Gleichklang wartet ein Kind immer ab; es führt beim zweiten Mal den Finger für beide. Bei „leise“ wird nur geflüstert; die Lehrkraft macht leise und trotzdem deutlich vor."
+  }
  },
  "blaetter": [
   {
@@ -538,7 +603,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40
+     "zh": 85
     }
    ]
   },
@@ -561,7 +626,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Lege aus den Karten eine Zeile. Klebe sie hier auf.",
+     "anw": "Lege aus den Karten eine neue Zeile. Lies sie. Male dazu.",
      "z": 0
     },
     {
@@ -574,7 +639,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 22
+     "zh": 60
     }
    ]
   }

@@ -15,7 +15,7 @@
    "kb": "Sprechen",
    "quelle": {
     "id": "th26-d-2",
-    "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele"
+    "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele, Interviews, Tonaufnahmen, Podcasts, Erklärvideos) planen und funktionsangemessen vortragen bzw. aufnehmen (erzählend, erklärend, informierend, argumentierend, präsentierend)"
    }
   },
   "grobziel2": "Eine Geschichte mit Gestik und Mimik szenisch umsetzen und die Sicht einer Figur übernehmen",
@@ -27,7 +27,7 @@
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
     "id": "th26-d-praesentieren",
-    "t": "Texte szenisch umsetzen und mit Hilfe von Gestik und Mimik wirksam gestalten"
+    "t": "Texte szenisch umsetzen und mit Hilfe von Gestik und Mimik wirksam gestalten (z. B. bei Lesungen und Aufführungen mitwirken)"
    }
   },
   "kinderziel": "Heute spiele ich Ben, Emil oder Jonas und überlege, was eine faire Entscheidung ist.",
@@ -340,7 +340,7 @@
    }
   ],
   "material": "1 Stuhl für die Mitte\n6 Klebezettel mit den Zahlen 1 bis 6, Filzstifte\nTafel oder Plakat für das Achsenkreuz",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wer die Gründe einer Figur ausspricht, versteht ihre Entscheidung besser und kann sie beurteilen.\n– Es geht um eine erfundene Lage. Niemand muss von eigenen Freundschaften erzählen.\n– Keine Auflösung vorgeben. Verschiedene Schlüsse sind richtig, wenn sie begründet sind.\nDifferenzierung\n– Basis: Gedankenkarte mit Satzanfang, eine Spielrolle. Erweitert: Spielleitung mit Folgefragen.\n– Alle dürfen Hilfs-Ich sein und bei der Abstimmung mitreden.\nSchnelle Gruppen\n– Sie proben ein zweites Ende, in dem Ben anders handelt, und vergleichen.\nSicherheit und Schutz\n– Jede Rolle endet mit einem Satz. Bei Spott sofort unterbrechen: „Wir befragen die Figur.“\nWenn die Zeit knapp wird\n– Nur zwei Figuren auf dem heißen Stuhl. Beim Vorspielen nur drei Gruppen, die anderen lesen ihren Satz vor.",
+  "notizen": "Plan B\n– Meldet sich niemand zum Spielen, spielt die Lehrkraft Emil und ein Kind liest Bens Sätze von Karten.\n– Wird die Zeit knapp: nur zwei Figuren auf dem heißen Stuhl, beim Vorspielen nur drei Gruppen, die anderen lesen ihren Satz vor.\nErwartete Ergebnisse\n– Schlüsse wie: Ben sagt Jonas ab. Ben fragt Jonas, ob er später kommen darf. Ben verlegt das Üben und sagt Emil ehrlich warum. Ben erfindet eine Ausrede, die herauskommt.\n– Keine Auflösung vorgeben. Verschiedene Schlüsse sind richtig, wenn sie begründet sind.\nSchnelle Gruppen\n– Sie proben ein zweites Ende und vergleichen.\nSchutz\n– Es geht um eine erfundene Lage, niemand erzählt von eigenen Freundschaften. Jede Rolle endet mit einem Satz. Bei Spott sofort unterbrechen: „Wir befragen die Figur.“",
   "sachanalyse": "Die szenische Interpretation\n– Sie dient dem tieferen Verstehen eines Textes und ist auf den Prozess gerichtet, nicht auf eine Aufführung [[spin10 230]]\n– Sie geht vor allem auf Ingo Scheller zurück, Dagmar Grenz hat den Ansatz für die Grundschule umgesetzt [[spin10 231]]\nVerfahren\n– Nach einem Stopp spricht die Figur aus, was sie denkt, oder andere treten hinter sie und sprechen ihre Argumente [[spin10 231–235]]\n– Beim Rolleninterview beantwortet eine Figur Fragen, etwa auf dem heißen Stuhl im Sitzkreis [[spin10 231–235]]\n– Für ein fiktives Interview werden vorher mögliche Fragen gesammelt [[sks 76]]\nLehrerrolle und Lernen\n– Die Lehrkraft leitet stark an, ohne eine fertige Spielidee vorzugeben, und sorgt für das Nachdenken danach [[spin10 236]]\n– Kinder sollen nach und nach selbst szenische Zugänge zu einem Text finden [[spin10 236]]\n– Mit passenden W-Fragen lassen sich in Rollenspielen auch Nebensätze hervorlocken [[sks 62–64, 73]]",
   "lernvoraussetzungen": "Die Kinder kennen das Spielen kurzer Szenen und Gesprächsregeln für das Zuhören. Sie begründen Meinungen mit „weil“.",
   "lv": {
@@ -430,12 +430,12 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "Geh zu Jonas, weil …",
+      "v": "Zu Jonas, weil …",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Bleib bei Emil, weil …",
+      "v": "Zu Emil, weil …",
       "r": "",
       "bild": ""
      }
@@ -543,7 +543,38 @@
    "Die Schülerinnen und Schüler können nach Stegreifspiel und Befragung mit Gründen für beide Seiten die Entscheidung der Figur beurteilen.",
    "Die Schülerinnen und Schüler können in ihrer Gruppe geplant und bewusst gestaltet einen Schluss mit einem Satz an Emil spielen.",
    "Die Schülerinnen und Schüler können beim Zuschauen mit einer Begründung einschätzen, ob ein Schluss fair und wahrscheinlich ist."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz, drei Klänge",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Nimm euren Satz an Emil. Sprich ihn dreimal: entschuldigend, fest entschlossen und ausweichend. Dein Partnerkind rät.“\nFragt: „Bei welchem Klang glaubt Emil dir?“",
+   "kinder": "Sprechen Bens Satz in drei Weisen mit passender Haltung.\nRaten und begründen: „Du hast auf den Boden geschaut, das klang ausweichend.“",
+   "medien": [],
+   "kommentar": "Die Kinder erfahren, dass derselbe Wortlaut je nach Stimme und Blick ehrlich oder ausweichend wirkt. Lohnt sich, wenn das Vorspielen früh endet. Die Ziele sind auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Bens Lage steht für Entscheidungen, bei denen auf beiden Seiten etwas Gutes liegt und jemand enttäuscht werden kann. Am Versprechen und an der Einladung üben die Kinder, eine Figur von innen zu befragen, bevor sie über sie urteilen.",
+   "gegenwart": "Viertklässler verabreden sich selbst und erleben, dass zwei Zusagen zusammenfallen oder eine Gruppe reizvoller ist als ein einzelnes Kind. Über eine erfundene Figur können sie darüber reden, ohne von sich zu erzählen.",
+   "zukunft": "Die Sicht einer Figur einzunehmen, brauchen die Kinder beim Deuten längerer Erzählungen und Dramen in den weiterführenden Schulen. Gründe für zwei Seiten abzuwägen, ist die Grundlage des Erörterns.",
+   "struktur": "Was Ben tut, hängt davon ab, was er befürchtet und erhofft und was er über die anderen weiß. Jonas weiß nichts von Emil, Emil nichts von der Einladung. Erst dieses ungleiche Wissen macht eine Ausrede möglich und ihre Folgen spannend.",
+   "zugang": "Die Geschichte bricht genau bei Emils Frage ab. Die Antwort steht noch aus, deshalb muss sie jemand geben. Die Stimmen hinter Ben machen das Hin und Her hörbar, das sonst niemand sieht.",
+   "reduktion": "Die Geschichte hat drei Figuren, einen Konflikt und ein offenes Ende. Vorgeschichte und Nebenfiguren fehlen, damit die Gründe überschaubar bleiben. Fair und wahrscheinlich sind als einzige Maßstäbe gewählt. Das vereinfacht ein moralisches Urteil, trennt aber zuverlässig Wunsch und Erwartung.",
+   "methodik": "Erst spielen wenige und viele leihen Gedanken, dann wird befragt, danach entwickeln alle in Gruppen einen Schluss. So wächst das Material, bevor jede Gruppe sich festlegt. Eine Diskussion im Stuhlkreis führte schnell zu dem, was man sagen sollte. Die Rolle erlaubt auch den unbequemen Gedanken.",
+   "diff": "Alle sammeln Gründe, spielen in der Gruppe und schreiben ein Urteil. Basis: Gedankenkarte mit Satzanfang und eine Spielrolle mit Stichwort. Erweitert: Spielleitung, die stoppt und nach Folgen fragt, und spontane Antworten auf dem heißen Stuhl. Entschieden wird im Stegreifspiel: Wer als Hilfs-Ich eigene Gründe nennt, kann die Leitung übernehmen.",
+   "schwierig": "Die Klasse ruft die brave Lösung und ist fertig: fragen, was Ben dabei verliert und ob er es wirklich täte. Ein Kind wird wegen seiner Rolle angegriffen: unterbrechen und die Rolle abstreifen lassen. Die Gruppe redet nur über den Schluss: nach zwei Minuten muss gespielt werden."
+  }
  },
  "blaetter": []
 }

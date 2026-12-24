@@ -25,8 +25,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "kmk-d-tm5",
-    "t": "gestalten Texte in unterschiedlicher medialer Form szenisch (auch kooperativ, z. B. im Rahmen von Theateraufführungen)."
+    "id": "th26-d-praesentieren",
+    "t": "Texte szenisch umsetzen und mit Hilfe von Gestik und Mimik wirksam gestalten (z. B. bei Lesungen und Aufführungen mitwirken)"
    }
   },
   "kinderziel": "Heute bringen wir Fabeltiere als Schatten zum Leben.",
@@ -131,14 +131,10 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Overheadprojektor oder starke Lampe mit Wand"
-     },
-     {
-      "typ": "frei",
-      "name": "Zeigefigur Hund"
+      "name": "Overheadprojektor, Zeigefigur Hund"
      }
     ],
-    "kommentar": "Der Vergleich von klarer und unruhiger Bewegung liefert das Kriterium, ohne es vorzugeben: Weniger ist deutlicher.",
+    "kommentar": "An derselben Figur sehen die Kinder eine klare und eine unruhige Bewegung nacheinander. So finden sie selbst, was das Publikum zum Verstehen braucht.",
     "kommentarAp": "Das dunkle Zimmer und der Schatten binden die Aufmerksamkeit aller sofort."
    },
    {
@@ -155,17 +151,23 @@
     "tz": [
      2
     ],
-    "lehrer": "Bildet sechs Vierergruppen und gibt jeder eine Szenenkarte (siehe Notizen).\nSagt: „Lest eure Szene laut mit verteilten Rollen. Zwei Kinder führen die Figuren, zwei sprechen.“\nSagt: „Wählt für jede Figur ein Gefühl und genau eine Bewegung dafür.“\nFragt beim Herumgehen: „Wie bewegt sich eine Figur, die Angst hat?“",
+    "lehrer": "Bildet sechs Vierergruppen und gibt jeder eine Szenenkarte.\nSagt: „Lest eure Szene laut mit verteilten Rollen. Zwei Kinder führen die Figuren, zwei sprechen.“\nSagt: „Wählt für jede Figur ein Gefühl und genau eine Bewegung dafür.“\nFragt beim Herumgehen: „Wie bewegt sich eine Figur, die Angst hat?“",
     "kinder": "Lesen die Karte.\nVerteilen die Rollen: zwei Führende, zwei Sprechende.\nLegen je Figur Gefühl und Bewegung fest und probieren sie mit der Hand vor.\nErklären ihre Wahl: „Die Maus zittert, weil sie Angst hat.“",
     "medien": [
-     {
-      "typ": "frei",
-      "name": "Sechs Szenenkarten"
-     },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Abkürzungen an der Tafel"
      }
     ],
     "kommentar": "Eine Bewegung je Figur und Gefühl zwingt zur Auswahl. Die Sprechenden kennen so den Takt der Führenden.",
@@ -201,7 +203,7 @@
       "name": "Karton, Scheren, Spieße ohne Spitze, Klebeband"
      }
     ],
-    "kommentar": "Die Umrissfigur verlangt, das Wesentliche einer Figur zu zeigen: lange Ohren, Schnabel, Mähne.",
+    "kommentar": "Von der Seite und als Umriss bleibt nur, was das Tier erkennbar macht. Die Entscheidung dafür ist ein Teil des Nachdenkens über die Figur.",
     "kommentarAp": "Das Basteln ist eine ruhige Zeit, in der auch zurückhaltende Kinder ins Gespräch kommen.",
     "auftrag": [
      "20 Minuten",
@@ -238,6 +240,11 @@
       "typ": "werkz",
       "ref": "laut",
       "name": "Lautstärke-Anzeige"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
      }
     ],
     "kommentar": "Ohne Licht kann die Gruppe zuerst den Takt von Bewegung und Stimme finden, bevor die Technik dazukommt.",
@@ -289,12 +296,22 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Drei Probebühnen"
+      "name": "3 Probebühnen: 1 Projektor und 2 Lampen"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ratefragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
      }
     ],
     "kommentar": "Die Rückmeldung nennt Sichtbares und Hörbares. So merkt die Gruppe, ob ihre Absicht beim Publikum ankommt.",
@@ -307,6 +324,16 @@
      "Fertig, wenn beide Gruppen gespielt und einen Tipp bekommen haben.",
      "Die Zuschauenden nennen Gefühl und Zeichen.",
      "Probe mit Licht"
+    ],
+    "teile": [
+     {
+      "n": "Spielgruppe",
+      "t": "Zwei Kinder führen, zwei sprechen. Wer sicher ist, spricht frei und fügt einen Gedankensatz hinzu, sonst gelten die Sätze der Karte."
+     },
+     {
+      "n": "Zuschauergruppe",
+      "t": "Schaut auf die Wand, beantwortet die Ratefragen und gibt einen Tipp. Nach 6 Minuten wird getauscht."
+     }
     ]
    },
    {
@@ -369,9 +396,9 @@
     "kommentarAp": "Ein ruhiger Abschluss mit freier Wortmeldung würdigt alle Rollen."
    }
   ],
-  "material": "Zeigefigur Hund aus Karton am Spieß; Overheadprojektor und 2 starke Lampen, weiße Wand oder Laken\n6 Szenenkarten (Texte in den Notizen), Gefühlswörter darauf unterstrichen\nJe Gruppe: 2 Bogen A4-Karton, 2 Scheren, 4 Holzspieße ohne Spitze, Klebeband, 1 weißes Blatt\nTafel, Klebepunkte (2 je Kind); Werkzeuge der App: Timer, Lautstärke-Anzeige\nVorher: Raum abdunkeln prüfen, Kabel festkleben, Bühne einmal ausprobieren: Schatten muss an der Wand scharf sein.",
-  "notizen": "Didaktischer Schwerpunkt\n– Weniges, aber Deutliches: je Figur und Gefühl eine Bewegung, abgestimmt auf die Stimme.\n– Das Schattenspiel entlastet, weil man nicht selbst gesehen wird.\n– Auf dem Projektor liegt die Figur flach auf der Glasplatte, vor der Lampe wird sie aufrecht nah an die Wand gehalten. Beides vorher ausprobieren.\n\nSzenenkarten (L = Löwe, M = Maus, F = Fuchs, S = Storch, G = Grille, A = Ameise)\n– 1 Der Löwe fängt die Maus (wütend, ängstlich). L: Wer kitzelt mich im Schlaf? M: Verzeih mir, ich habe mich verlaufen. L: Ich habe Hunger. M: Lass mich frei, ich helfe dir einmal.\n– 2 Die Maus hilft (verzweifelt, mutig). L: Hilfe, ich hänge im Netz! M: Halt still, ich nage. L: Du bist doch viel zu klein. M: Schau, das Seil reißt schon.\n– 3 Der flache Teller (schadenfroh, enttäuscht). F: Komm, die Suppe ist fertig. S: Mit meinem Schnabel erwische ich nichts. F: Schmeckt es dir nicht? S: Besuch mich morgen.\n– 4 Der hohe Krug (zufrieden, beschämt). S: Bitte, greif zu. F: Meine Schnauze passt nicht hinein. S: Gestern ging es mir genauso. F: Das war nicht nett von mir.\n– 5 Im Sommer (fröhlich, fleißig). G: Komm, tanz mit mir! A: Ich trage Körner heim. G: Der Winter ist noch weit. A: Er kommt schneller, als du denkst.\n– 6 Im Winter (frierend, nachdenklich). G: Mir ist kalt und ich habe Hunger. A: Was hast du im Sommer getan? G: Ich habe gesungen. A: Komm herein, aber nächstes Jahr hilfst du mit.\n\nRatefragen\n– Welches Gefühl? Woran habt ihr es erkannt?\n\nDifferenzierung\n– Basis: führt die Figur oder spricht die Sätze der Karte.\n– Erweitert: spricht frei, ergänzt einen Gedankensatz (hinter der Hand, zum Publikum), führt in der Probe Regie.\n– Sprache: Sätze vorher gemeinsam lesen, „Schnabel“, „Schnauze“, „nagen“ an der Figur zeigen.\n\nWenn die Zeit knapp wird\n– Figurenbau mit vorgezeichneten Umrissen. Die Aufführung zeigt nur die Szenen 1 bis 4, die anderen folgen später.\n\nSicherheit\n– Spieße ohne Spitze, nicht damit fechten. Nicht in die Lampe schauen. Projektor und Lampen werden heiß, nicht berühren. Kabel festkleben.",
-  "sachanalyse": "Das Schattenspiel\n– Spiel und Sprechtext lassen sich im Schattenspiel auf zwei Kinder aufteilen [[spin10 230–231]]\n– In unteren Klassen wird oft mit ausgeschnittenen Figuren an Schaschlikspießen auf dem Overheadprojektor gespielt [[spin10 230–231]]\n– Die Aufteilung entlastet, verlangt aber Abstimmung und zwingt, sich auf das Wesentliche einer Figur zu konzentrieren [[spin10 230–231]]\nFiguren statt eigener Körper\n– Puppenspiel entlastet Kinder davon, den eigenen Körper zur Schau zu stellen [[spin10 231]]\n– Stabpuppen aus Karton vor einem gespannten Tuch nehmen die Scheu, sich selbst zu zeigen [[spin10 231]]\nSpielen als Sprachgelegenheit\n– Das darstellende Spiel zielt auf eine Aufführung [[spin10 230]]\n– Für Klasse 1/2 wird szenisches Spiel als Kompetenz genannt, sich in eine Rolle hineinversetzen und sie gestalten [[sks 14]]\n– Kinder mit wenig sprachlichem Selbstvertrauen brauchen stützende Hilfen, die sie selbst wählen können [[sks 57]]",
+  "material": "1 Zeigefigur Hund am Spieß\n1 Overheadprojektor, 2 Lampen, weiße Wand oder Laken, Klebeband für die Kabel\nJe Gruppe: 2 Bogen A4-Karton, 2 Scheren, 4 Holzspieße ohne Spitze, Klebeband, 1 weißes Blatt\nKlebepunkte (2 je Kind)",
+  "notizen": "Plan B\n– Ohne Projektor spielen alle vor zwei Lampen oder am hellen Fenster hinter einem dünnen Laken.\n– Wird die Zeit knapp: vorgezeichnete Umrisse ausschneiden, die Aufführung zeigt nur die Szenen 1 bis 4, die anderen folgen später.\n– Eine Gruppe ist zu dritt: ein Kind führt eine Figur und spricht sie selbst.\nErwartete Ergebnisse\n– Zum Beispiel: die Maus zittert, der Löwe stellt sich auf, der Storch senkt langsam den Kopf.\nSicherheit\n– Spieße ohne Spitze, nicht damit fechten. Nicht in die Lampe schauen. Projektor und Lampen werden heiß, nur die Lehrkraft fasst sie an.\nOrganisation\n– Schwierige Wörter vorher an der Figur zeigen: Schnabel, Schnauze, nagen.",
+  "sachanalyse": "Das Schattenspiel\n– Spiel und Sprechtext lassen sich im Schattenspiel auf zwei Kinder aufteilen [[spin10 230–231]]\n– In unteren Klassen wird oft mit ausgeschnittenen Figuren an Schaschlikspießen auf dem Overheadprojektor gespielt [[spin10 230–231]]\n– Die Aufteilung entlastet, verlangt aber Abstimmung und zwingt, sich auf das Wesentliche einer Figur zu konzentrieren [[spin10 230–231]]\nFiguren statt eigener Körper\n– Puppenspiel entlastet Kinder davon, den eigenen Körper zur Schau zu stellen [[spin10 231]]\n– Stabpuppen aus Karton vor einem gespannten Tuch nehmen die Scheu, sich selbst zu zeigen [[spin10 231]]\nSpielen als Sprachgelegenheit\n– Das darstellende Spiel zielt auf eine Aufführung [[spin10 230]]\n– Erzählungen können zum szenischen Spiel erweitert werden [[sks 41]]\n– Kinder mit wenig sprachlichem Selbstvertrauen brauchen stützende Hilfen, die sie selbst wählen können [[sks 57]]",
   "lernvoraussetzungen": "Die Kinder kennen Gefühlswörter und einige Fabeln vom Hören. Sie können mit der Schere einfache Umrisse ausschneiden. Die Technik des Schattenspiels ist für die meisten neu.",
   "lv": {
    "vw": [
@@ -445,7 +472,133 @@
    "Die Schülerinnen und Schüler können zu ihrer Szene passend je Figur ein Gefühl und eine Bewegung festlegen.",
    "Die Schülerinnen und Schüler können beim Schattenspiel abgestimmt Bewegung und Stimme zusammenführen.",
    "Die Schülerinnen und Schüler können als Zuschauende mit einer Beobachtung das erkannte Gefühl begründen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Szenenkarten: sechs Fabelszenen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Der Löwe fängt die Maus\nwütend, ängstlich\nL: Wer kitzelt mich im Schlaf?\nM: Verzeih mir, ich habe mich verlaufen.\nL: Ich habe Hunger.\nM: Lass mich frei, ich helfe dir einmal.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Die Maus hilft\nverzweifelt, mutig\nL: Hilfe, ich hänge im Netz!\nM: Halt still, ich nage.\nL: Du bist doch viel zu klein.\nM: Schau, das Seil reißt schon.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Der flache Teller\nschadenfroh, enttäuscht\nF: Komm, die Suppe ist fertig.\nS: Mit meinem Schnabel erwische ich nichts.\nF: Schmeckt es dir nicht?\nS: Besuch mich morgen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Der hohe Krug\nzufrieden, beschämt\nS: Bitte, greif zu.\nF: Meine Schnauze passt nicht hinein.\nS: Gestern ging es mir genauso.\nF: Das war nicht nett von mir.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Im Sommer\nfröhlich, fleißig\nG: Komm, tanz mit mir!\nA: Ich trage Körner heim.\nG: Der Winter ist noch weit.\nA: Er kommt schneller, als du denkst.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Im Winter\nfrierend, nachdenklich\nG: Mir ist kalt und ich habe Hunger.\nA: Was hast du im Sommer getan?\nG: Ich habe gesungen.\nA: Komm herein, aber nächstes Jahr hilfst du mit.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ratefragen für das Publikum",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Welches Gefühl?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Woran hast du es erkannt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dein Tipp: …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Abkürzungen auf den Szenenkarten",
+    "art": "text",
+    "text": "L = Löwe, M = Maus\nF = Fuchs, S = Storch\nG = Grille, A = Ameise"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz, zwei Stimmen",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Sucht einen Satz eurer Szene. Sprecht ihn mit einem anderen Gefühl, die Figur bewegt sich passend dazu. Die Nachbargruppe rät.“\nFragt: „Was hat sich am Sinn geändert?“",
+   "kinder": "Sprechen zum Beispiel „Komm, die Suppe ist fertig“ einmal freundlich und einmal schadenfroh.\nRaten das Gefühl und sagen, woran sie es gehört und gesehen haben.",
+   "medien": [],
+   "kommentar": "Derselbe Wortlaut wirkt durch Stimme und Bewegung anders. Lohnt sich nach der Aufführung, wenn Zeit bleibt. Die Ziele sind auch ohne diese Probe erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Raum abdunkeln, Bühne ausprobieren: Schatten an der Wand scharf, auf dem Projektor liegt die Figur flach, vor der Lampe steht sie nah an der Wand",
+    "tage": 3
+   },
+   {
+    "t": "Projektor und zwei Lampen (möglichst LED) ausleihen",
+    "tage": 3
+   },
+   {
+    "t": "Zeigefigur Hund basteln, Spießspitzen abknipsen",
+    "tage": 1
+   },
+   {
+    "t": "Szenenkarten und Ratefragen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kabel festkleben",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Fabelszenen mit zwei Figuren stehen für jedes Spiel, in dem man eine Rolle über ein Ding und nicht über den eigenen Körper zeigt. Am Schatten wird besonders deutlich, dass wenige klare Zeichen mehr sagen als viele.",
+   "gegenwart": "Drittklässler kennen Figuren aus Trickfilmen und Spielen, bei denen Bewegung und Stimme von verschiedenen Leuten kommen, ohne darauf zu achten. Manche von ihnen sprechen vor der Klasse nur leise, hinter einer Figur aber deutlich.",
+   "zukunft": "Stimme passend zur Absicht einzusetzen, brauchen die Kinder beim Vorlesen, Vortragen und bei Hörspielen. Sich in der Gruppe auf einen gemeinsamen Takt zu einigen, kehrt bei jeder Aufführung wieder.",
+   "struktur": "Gefühl, Bewegung und Stimme müssen zusammenpassen, und zwar zur selben Zeit. Weil zwei Kinder sich eine Figur teilen, wird diese Abstimmung sichtbar: Bewegt sich die Figur, während die andere spricht, versteht das Publikum nicht, wer redet.",
+   "zugang": "Ein stummer Hund an der Wand, erst müde, dann wütend, erzählt ohne ein Wort. Die zappelige Fassung danach lässt die Kinder selbst merken, dass etwas fehlt. Die eigene Figur und das dunkle Zimmer machen das Spielen zu etwas, das man ausprobieren will.",
+   "reduktion": "Je Figur gibt es ein Gefühl und eine Bewegung, die Texte haben vier Sätze. Licht, Farbe, Bühnenbild und Geräusche bleiben weg. Die Fabeln werden nicht gedeutet, eine Lehre wird nicht gesucht. Für das Ziel, Bewegung und Stimme zu verbinden, reicht diese Auswahl.",
+   "methodik": "Geplant wird vor dem Basteln, damit die Figur zur gewählten Bewegung passt. Geübt wird erst ohne Licht, weil Schatten und Takt zugleich zu viel sind. Die Nachbargruppe als erstes Publikum liefert Rückmeldung, solange man noch ändern kann. Ein Stück mit der ganzen Klasse ließe die meisten warten.",
+   "diff": "Alle bauen an der Figur mit und haben in der Szene eine feste Aufgabe. Basis: eine Figur führen oder die Sätze der Karte sprechen. Erweitert: frei sprechen, einen Gedankensatz zum Publikum ergänzen, in der Probe Regie führen. Entschieden wird am Tisch beim Üben ohne Licht: Wer ohne Stocken durchkommt, bekommt den Zusatz.",
+   "schwierig": "Die Figuren wackeln dauernd: die Regel „nur wer spricht, bewegt sich“ mit einem Kind vormachen. Der Schatten ist unscharf oder zeigt Hände: Figur näher an Wand oder Glas, unten am Spieß greifen. Kinder bemalen die Figur und wundern sich über den schwarzen Schatten: am Projektor zeigen, dass nur der Umriss zählt."
+  }
  },
  "blaetter": []
 }

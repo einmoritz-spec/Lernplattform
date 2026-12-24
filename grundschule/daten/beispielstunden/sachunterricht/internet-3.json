@@ -111,7 +111,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Holt eine Kamera aus Pappe hervor und „knipst“ wortlos: sich selbst, die Decke, dann mehrmals einen Stoffhasen ganz nah.\nSpielt den Hasen: Er hält die Pfoten vor das Gesicht.\nFragt: „Was ist los mit Hoppel? Wie fühlt er sich?“\nFragt: „Und ihr? Wollt ihr immer fotografiert werden?“\nSagt: „Erzählen darf, wer mag. Niemand muss.“",
+    "lehrer": "Holt eine Kamera aus Pappe hervor und „knipst“ wortlos: sich selbst, die Decke, dann mehrmals einen Stoffhasen ganz nah.\nSpielt den Hasen: Er hält die Pfoten vor das Gesicht.\nFragt: „Was ist los mit Hoppel? Wie fühlt er sich?“\nFragt: „Und ihr? Wollt ihr immer fotografiert werden?“\nSagt: „Erzählen darf, wer mag. Niemand muss.“\nSagt: „Heute lernt ihr, was man vor einem Foto tut.“",
     "kinder": "Lachen und schauen.\nSehen, dass der Hase sich versteckt.\nSagen: „Er will das nicht.“ „Er ist genervt.“\nErzählen, wer möchte: „Beim Essen mag ich das nicht.“",
     "medien": [
      {
@@ -136,8 +136,8 @@
      1,
      2
     ],
-    "lehrer": "Macht mit einem Kind vor: fragen, leise bis drei zählen, auf die Karte schauen.\nSagt: „Grün: du darfst knipsen. Rot: du knipst das Gesicht nicht. Du darfst immer Rot zeigen, auch ohne Grund.“\nZeigt: Bei Grün wird das Gesicht gemalt, bei Rot nur die Hand.\nGibt nach vier Minuten das Tauschzeichen.",
-    "kinder": "Schauen zu und sprechen den Satz nach.\nDas Fotokind fragt: „Darf ich?“ Das andere zeigt Grün oder Rot.\nDas Fotokind „knipst“ und malt ein schnelles Bild: Gesicht oder Hand.\nTauschen die Rollen.",
+    "lehrer": "Macht mit einem Kind vor: fragen, leise bis drei zählen, auf die Karte schauen.\nSagt: „Grün: du darfst knipsen. Rot: du knipst das Gesicht nicht. Du darfst immer Rot zeigen, auch ohne Grund.“\nZeigt: Bei Grün malst du das Gesicht. Bei Rot knipst du das Kind gar nicht und malst ein Ding, zum Beispiel dein Mäppchen.\nGibt nach vier Minuten das Tauschzeichen.",
+    "kinder": "Schauen zu und sprechen den Satz nach.\nDas Fotokind fragt: „Darf ich?“ Das andere zeigt Grün oder Rot.\nDas Fotokind „knipst“ bei Grün das Gesicht und malt es schnell. Bei Rot lässt es das Kind in Ruhe und malt ein Ding.\nTauschen die Rollen.",
     "medien": [
      {
       "typ": "frei",
@@ -167,11 +167,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Mit „Darf ich?“ fragen und die Karte des anderen befolgen."
+      "t": "Fragt „Darf ich?“ und hält sich an die Karte des anderen."
      },
      {
       "n": "Erweitert",
-      "t": "Den ganzen Satz sagen und beim Nein zusätzlich die Stopp-Hand zeigen."
+      "t": "Sagt den ganzen Satz und zeigt beim Nein zusätzlich die Stopp-Hand."
      }
     ]
    },
@@ -189,8 +189,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt die Figur Pino vor und zeigt ein Bild: Pino mit Nudel an der Nase. „Pino hat dem Bild zugestimmt, nur für seine Freundin.“\nSpielt die Freundin und gibt drei Kopien an drei Kinder. Jedes zeigt seine Kopie zwei anderen.\nSteckt heimlich eine Kopie in die eigene Tasche.\nLiest: „Pino will sein Bild zurück.“ Sammelt die Kopien ein.\nFragt: „Sind alle da? Und was ist mit dem Bild in euren Köpfen?“",
-    "kinder": "Schauen Pinos Bild an.\nGeben die Kopien herum und zeigen sie.\nHelfen beim Einsammeln und zählen: nur zwei von drei.\nRufen: „Eins fehlt!“ „Ich weiß noch, wie es aussieht.“",
+    "lehrer": "Stellt die erfundene Figur Pino vor, zeigt ihr Bild (Pino mit Nudel an der Nase) und liest den Anfang: „Pino hat Ja gesagt, nur für seine Freundin Lu.“\nSpielt Lu und zählt drei Kopien laut ab. Gibt sie drei Kindern. Jedes zeigt seine Kopie zwei anderen.\nFlüstert einem der drei zu: „Behalte deine heimlich unter deinem Bein.“\nLiest den Schluss: „Pino will sein Bild zurück.“ Sammelt ein und zählt.\nFragt: „Sind alle da? Und was ist mit dem Bild in euren Köpfen?“\nLöst auf: „Ich hatte das Kind darum gebeten.“",
+    "kinder": "Schauen Pinos Bild an.\nGeben die Kopien herum und zeigen sie.\nZählen beim Einsammeln: nur zwei von drei.\nRufen: „Eins fehlt!“ „Ich weiß noch, wie es aussieht.“\nÜberlegen: „Lu hätte erst fragen müssen.“",
     "medien": [
      {
       "typ": "frei",
@@ -218,7 +218,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Hängt drei Zeichen an drei Wände: Grün (in Ordnung), Rot (nein), Gelb (erst fragen).\nLiest die Geschichtenkarten nacheinander vor.\nSagt: „Geht leise zu eurer Farbe.“\nFragt in jeder Ecke ein Kind: „Warum stehst du hier?“\nSagt bei Unsicherheit: „Im Zweifel: erst fragen.“",
+    "lehrer": "Hängt die drei Farbschilder an drei Wände: Grün (in Ordnung), Rot (nein), Gelb (erst fragen).\nLiest die Geschichtenkarten nacheinander vor.\nSagt: „Geht leise zu eurer Farbe.“\nFragt in jeder Ecke ein Kind: „Warum stehst du hier?“\nSagt bei Unsicherheit: „Im Zweifel: erst fragen.“",
     "kinder": "Hören zu.\nGehen zur Farbe.\nNennen einen Grund: „Er schläft, er kann nicht Ja sagen.“ „In der Badehose will man das vielleicht nicht.“\nÄndern den Platz, wenn sie anders denken.",
     "medien": [
      {
@@ -230,6 +230,11 @@
       "typ": "karten",
       "ref": "k4",
       "name": "Farbschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Bewegung nach dem Sitzen. Die gelbe Ecke zeigt, dass Fragen immer ein guter Weg ist.",
@@ -306,7 +311,7 @@
      2,
      3
     ],
-    "lehrer": "Legt die Regelbilder in drei Reihen in die Mitte.\nFragt: „Jemand knipst dich, obwohl du Nein gesagt hast. Was tust du?“\nÜbt mit allen laut: „Nein, ich will nicht!“ und „Ich sage es einem Erwachsenen.“\nLässt jedes Kind für sich überlegen, wem es das sagen würde. Niemand muss den Namen nennen.\nDaumenprobe: „Ich darf Nein sagen.“",
+    "lehrer": "Legt die Regelbilder in drei Reihen in die Mitte.\nFragt: „Jemand knipst dich, obwohl du Nein gesagt hast. Was tust du?“\nÜbt mit allen laut: „Nein, ich will nicht!“ und „Ich sage es einem Erwachsenen.“\nLässt jedes Kind für sich überlegen, wem es das sagen würde. Niemand muss den Namen nennen.\nDaumenprobe: „Ich darf Nein sagen.“\nSchließt: „Ihr wisst jetzt: erst fragen, warten, die Antwort achten.“",
     "kinder": "Schauen auf die Bilder.\nSchlagen vor: „Nein sagen“, „weggehen“, „Mama sagen“, „der Lehrerin sagen“.\nSprechen beide Sätze im Chor und allein.\nDenken an eine erwachsene Person.\nZeigen den Daumen.",
     "medien": [
      {
@@ -317,9 +322,9 @@
     "kommentar": "Die zwei Sätze geben eine Handlung für den Ernstfall. Hilfe holen ist kein Petzen."
    }
   ],
-  "material": "1 Kamera aus Pappe für die Lehrkraft, 12 Kameras aus Pappe für die Paare\n1 Stoffhase oder anderes Stofftier\nPinos Bild (gemalte Figur mit Nudel an der Nase) und 3 Kopien\nJe Paar 2 kleine Blätter, je Kind 1 Karte A6, Buntstifte, Klebeband für die Schilder",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bevor jemand ein Bild von mir macht oder weiterzeigt, fragt er. Ich darf Nein sagen.\n– Vorstufe ohne Gerät, Konto oder Chat. Es wird kein echtes Foto gemacht.\n– Die Regel gilt auch für Erwachsene und auch in der Schule.\nDifferenzierung\n– Basis: kurzer Fragesatz, Karte zeigen, Farbe wählen.\n– Erweitert: ganzer Satz, Stopp-Hand, Grund mit „weil“, Frage nach dem Weiterzeigen.\nSicherheit und Schutz\n– Kein Kind muss von eigenen Erlebnissen erzählen. Berichtet ein Kind von etwas Bedrängendem, nicht vor der Gruppe nachfragen, sondern in Ruhe allein und nach dem Schutzkonzept der Schule handeln.\n– Beim Laufen nicht rennen.\nWenn die Zeit knapp wird\n– Nur vier Geschichten lesen, die Regel gemeinsam an der Tafel ansehen statt malen.\nWer früher fertig ist\n– Malt ein zweites Regelbild oder übt leise den Nein-Satz mit dem Partner.",
-  "sachanalyse": "Das Recht am eigenen Bild\n– Bilder einer Person darf man nur mit ihrer Zustimmung veröffentlichen [[bsicy]]\n– Bloßstellende Fotos verbreiten sich in Chats schnell und bleiben gespeichert [[bsicy]]\nWenn etwas Unangenehmes passiert\n– Betroffene sollten ruhig bleiben und mit Erwachsenen sprechen [[ksmobb]]\n– Erwachsene oder Freunde einzubeziehen hilft [[bsicy]]\nBilder im Netz\n– Kinder unter 13 Jahren dürfen WhatsApp nicht nutzen, auch nicht mit Erlaubnis der Eltern [[iabwa]]\n– Cybermobbing hört zu Hause nicht auf, das Handy bringt es mit ins Kinderzimmer [[iabcy]]",
+  "material": "13 Kameras aus Pappe (12 für die Paare, 1 für die Lehrkraft)\n1 Stoffhase oder anderes Stofftier\nPinos Bild und 3 Kopien\nJe Paar 2 kleine Blätter, je Kind 1 Karte A6, Buntstifte, Klebeband",
+  "notizen": "Plan B\n– Zeit knapp: nur vier Geschichten lesen (Badehose, Opa, Seilspringen, Weiterschicken), die Regel an der Tafel ansehen statt malen.\n– Ein Kind behält die Kopie nicht heimlich: selbst eine Kopie in die Tasche stecken und am Ende zeigen.\nErwartete Ergebnisse\n– Die Kinder fragen vor dem Knipsen und lassen ein Kind mit Nein in Ruhe.\nSicherheit und Schutz\n– Es wird kein echtes Foto gemacht.\n– Kein Kind muss von Eigenem erzählen. Berichtet ein Kind von etwas Bedrängendem, nicht vor der Gruppe nachfragen, später allein in Ruhe zuhören und nach dem Schutzkonzept handeln.\n– Beim Laufen gehen, nicht rennen.\nOrganisation\n– Die Regel gilt sichtbar auch für die Lehrkraft.",
+  "sachanalyse": "Das Recht am eigenen Bild\n– Bilder einer Person darf man nur mit ihrer Zustimmung veröffentlichen [[bsicy]]\n– Bloßstellende Fotos verbreiten sich in Chats schnell und bleiben gespeichert [[bsicy]]\n– Privates und Öffentliches zu unterscheiden und auch auf die Daten anderer zu achten, gehört zum Umgang mit Datenspuren [[iabc25 25]]\n\nWenn etwas Unangenehmes passiert\n– Betroffene sollten ruhig bleiben und mit Erwachsenen sprechen [[ksmobb]]\n– Erwachsene oder Freunde einzubeziehen hilft [[bsicy]]\n\nBilder auf dem Handy\n– Cybermobbing hört zu Hause nicht auf, das Handy bringt es mit ins Kinderzimmer [[iabcy]]\n– Kinder unter 13 Jahren dürfen WhatsApp nicht nutzen, auch nicht mit Erlaubnis der Eltern [[iabwa]]\n– Beim Umgang mit anderen im Netz werden Fälle besprochen und Kinder versetzen sich in Betroffene hinein [[iabc25 24]]",
   "lernvoraussetzungen": "Die Kinder kennen das Fotografiertwerden aus ihrem Alltag. Einfache Gesprächsregeln im Kreis sind angebahnt. Lesen ist nicht nötig.",
   "lv": {
    "vw": [
@@ -384,20 +389,24 @@
   ],
   "vorher": [
    {
+    "t": "Mit dem Schutzkonzept der Schule vertraut machen, falls ein Kind etwas Bedrängendes erzählt",
+    "tage": 7
+   },
+   {
     "t": "13 Kameras aus kleinen Schachteln oder Pappe basteln",
     "tage": 3
    },
    {
-    "t": "Pinos Bild malen und dreimal kopieren",
+    "t": "Pino mit Nudel an der Nase malen und dreimal kopieren",
     "tage": 1
    },
    {
-    "t": "Ja- und Nein-Karten, Farbschilder und Geschichtenkarten drucken",
+    "t": "Ja- und Nein-Karten, Farbschilder, Geschichten- und Auftragskarten drucken",
     "tage": 1
    },
    {
-    "t": "Mit dem Schutzkonzept der Schule vertraut machen, falls ein Kind etwas Bedrängendes erzählt",
-    "tage": 3
+    "t": "Ja-Karten grün und Nein-Karten rot anmalen, ebenso die Farbschilder grün, rot und gelb",
+    "tage": 1
    }
   ],
   "karten": [
@@ -521,9 +530,54 @@
     "id": "k6",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Bild 1: Mund mit Sprechblase ? (Fragen)\nBild 2: Uhr (Warten)\nBild 3: grüne und rote Karte (Antwort achten)\n\nErwartet bei den Geschichten: Badehose Rot, Opa Rot (fragen geht erst, wenn er wach ist), Seilspringen Grün, Grimasse Grün, Weiterschicken Gelb, Turm Grün."
+    "text": "Unsere Foto-Regel\n1. Fragen (Mund mit Sprechblase)\n2. Warten (Uhr)\n3. Antwort achten (grüne und rote Karte)"
+   },
+   {
+    "id": "k7",
+    "name": "Lösungen zu den Geschichten",
+    "art": "text",
+    "text": "Badehose: Rot. So ein Bild zeigt man nicht herum.\nOpa schläft: Rot. Fragen geht erst, wenn er wach ist.\nSeilspringen: Grün. Tom hat Ja gesagt.\nGrimasse: Grün. Lea möchte das.\nWeiterschicken: Gelb. Jan muss Sam noch einmal fragen.\nTurm: Grün. Es ist Noras eigener Turm, kein Mensch ist zu sehen.\nAndere Antworten mit gutem Grund zulassen. Im Zweifel: erst fragen."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Darf man es sich anders überlegen?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Kreisgespräch",
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Spielt mit dem Hasen: „Gestern hat Hoppel Ja gesagt. Heute gefällt ihm das Bild nicht mehr. Darf er das?“\nÜbt den Satz: „Bitte lösch das Bild.“\nFragt: „Und wenn es schon weitergezeigt ist?“",
+   "kinder": "Sagen: „Ja, er darf.“\nSprechen den Satz freundlich und dann deutlich.\nErinnern sich an Pino: „Dann kriegt man vielleicht nicht alle zurück.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stoffhase"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Farbenspiel schnell geht. Die Kinder erfahren, dass ein Ja nicht für immer gilt, und verbinden das mit Pinos fehlender Kopie. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Frage vor dem Foto steht für alle Situationen, in denen etwas von einem anderen Menschen genommen oder weitergegeben wird. Am Bild lässt sich das besonders gut zeigen, weil man eine Zustimmung erfragen und ein Nein sofort befolgen kann. Dieselbe Folge aus Fragen, Warten und Achten gilt beim Umarmen oder beim Ausleihen.",
+   "gegenwart": "Erstklässler werden oft fotografiert, zu Hause, beim Geburtstag, beim Ausflug, und viele halten selbst schon ein Handy zum Knipsen in der Hand. Manche mögen das, manche nicht, und selten werden sie gefragt. Dass ihr Nein zählen soll, ist für sie unmittelbar bedeutsam.",
+   "zukunft": "Später teilen die Kinder selbst Bilder und Nachrichten. Dann entscheidet sich, ob sie vor dem Weiterschicken an die abgebildete Person denken. Auch für den Schutz eigener Grenzen ist das geübte „Nein, ich will nicht“ eine Grundlage.",
+   "struktur": "Zustimmung hat drei Teile: Jemand fragt, die andere Person entscheidet, der Fragende hält sich daran. Ein Ja gilt für diesen Zweck und nicht für jedes Weiterzeigen. Ist ein Bild aus der Hand gegeben, lässt es sich nicht sicher zurückholen, darum muss die Frage vorher kommen.",
+   "zugang": "Ein Stoffhase versteckt sich vor der Pappkamera und zeigt das unangenehme Gefühl, ohne dass ein Kind es von sich sagen muss. Die grüne und die rote Karte machen die Entscheidung sichtbar. Die fehlende Kopie von Pinos Bild bringt das Nachdenken in Gang.",
+   "bildung": "Die Kinder erfahren, dass sie über Bilder von sich mitbestimmen dürfen und dass andere dasselbe Recht haben. Sie erleben, dass ein Nein ohne Begründung gilt, auch gegenüber Freunden. Selbstbestimmung und Rücksicht werden an derselben Handlung erlebt.",
+   "reduktion": "Ausgewählt sind Fragen, Warten, Achten und die Einsicht zum Weiterzeigen. Gesetzliche Regeln, Ausnahmen bei Veranstaltungen, Apps und Speicherorte bleiben weg. Dass Eltern für kleine Kinder mitentscheiden, wird nicht vertieft. „Erst fragen“ als Regel ist vereinfacht, führt aber in keinem Fall in die Irre.",
+   "lernaufgabe": "„Frag, bevor du knipst, warte auf Grün oder Rot und tu dann, was die Karte sagt.“ Die Kinder müssen die eigene Neugier zurückhalten und auf die Antwort reagieren. Als Gefragte erleben sie, dass ihre Entscheidung eine Folge hat, und überlegen danach, wann diese Regel noch gilt.",
+   "methodik": "Gespielt wird mit Pappkameras, damit kein echtes Bild entsteht, das man schützen müsste. Erst handeln die Paare, dann sieht die Klasse an Pino, warum das Fragen vorher nötig ist, und überträgt die Regel zuletzt auf sechs Fälle. Laufen zu den Farben ersetzt ein Arbeitsblatt, das hier niemand lesen könnte.",
+   "diff": "Alle fragen, antworten, laufen und malen. Basis nutzt den kurzen Satz „Darf ich?“, die Karte und das Zeigen auf ein Farbschild. Erweitert spricht den ganzen Satz, begründet mit „weil“ und denkt das Weiterzeigen mit. Die Lehrkraft hört im Foto-Spiel zu und fragt später gezielt die Kinder nach Gründen, die schon frei sprechen.",
+   "schwierig": "Ein Kind knipst trotz Rot: freundlich anhalten, die Karte zeigen lassen und den Versuch neu beginnen. Paare zeigen nur Grün, weil Rot unfreundlich wirkt: selbst mit dem Kind Rot üben und sagen, dass niemand böse sein darf. Ein Kind sagt, man könne alles löschen: an die fehlende Kopie und das Bild im Kopf erinnern.",
+   "momente": "Im Foto-Spiel: Wartet das Kind die Karte ab, bevor es die Kamera hebt? Zeigt es selbst ohne Zögern Rot? Bei Pino: Spricht es von den anderen Kindern, die das Bild gesehen haben? Bei der Geschichte vom Weiterschicken zeigt sich, ob ein früheres Ja für neu gefragt gehalten wird."
+  }
  },
  "blaetter": []
 }

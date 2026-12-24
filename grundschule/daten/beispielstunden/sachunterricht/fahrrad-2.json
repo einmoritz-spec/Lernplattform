@@ -114,7 +114,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Vorführrad mit drei eingebauten Mängeln, Schild „Plakette?“"
+      "name": "Vorführrad mit drei eingebauten Mängeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schild „Plakette?“"
      }
     ],
     "kommentar": "Ein echtes Rad mit versteckten Mängeln zeigt, dass Ansehen allein nicht reicht. Die ausgehängte Bremse fällt erst beim Ausprobieren auf und begründet, warum jedes Teil eine eigene Probe braucht."
@@ -139,7 +144,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Vorführrad, Helm, Taschenlampe, Rollenkarten"
+      "name": "Vorführrad, Helm, Taschenlampe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Helmkarte"
      },
      {
       "typ": "blatt",
@@ -168,12 +183,27 @@
      1,
      2
     ],
-    "lehrer": "Startet den Timer: dreimal 8 Minuten, dazwischen je 2 Minuten zum Wechseln und Ordnen. Jede Gruppe rückt im Kreis einen Platz weiter und kommt so an zwei Räder und einen Helmplatz.\nAn den Rädern fragt sie: „Zeig mir, wie du das geprüft hast.“\nAm Helmplatz schaut sie jedem Paar kurz auf Stirn, Ohr und Kinn.\nErinnert beim Wechsel: Nach dem ersten Rad rücken alle Rollen eine Karte weiter.",
-    "kinder": "Am Rad: Ein Kind prüft die Bremsen, eines Klingel und Licht, eines die Rückstrahler, eines hält das Rad und schreibt den Prüfbericht. Jede Probe wird angesagt und gemeinsam angesehen.\nSie entscheiden „Plakette“ oder „Reparatur“, legen aber noch nichts auf das Rad.\nAm Helmplatz: Zu zweit setzt ein Kind den Helm auf, das andere prüft die drei Punkte und hilft beim Einstellen. Dann tauschen sie und kreuzen auf ihrem eigenen Bogen an.",
+    "lehrer": "Startet den Timer: dreimal 8 Minuten, dazwischen je 2 Minuten zum Wechseln und Ordnen. Jede Gruppe rückt im Kreis einen Platz weiter: A, B, Helm 1, C, D, Helm 2.\nAn den Rädern fragt sie: „Zeig mir, wie du das geprüft hast.“\nAm Helmplatz schaut sie jedem Paar auf Stirn, Ohr und Kinn.",
+    "kinder": "Am Rad: Sagen jede Probe an, sehen gemeinsam hin und tragen ja oder nein ein, mit dem Buchstaben des Rads.\nSie entscheiden „Plakette“ oder „Reparatur“, legen aber noch nichts auf das Rad.\nAm Helmplatz: Prüfen zu zweit und kreuzen auf dem eigenen Bogen an.",
     "medien": [
      {
       "typ": "frei",
       "name": "vier Räder A bis D, zwei Helmplätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Profikarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Helmkarte"
      },
      {
       "typ": "blatt",
@@ -198,6 +228,24 @@
      "Fertig, wenn beide Spalten im Prüfbericht ausgefüllt sind und jeder Helm geprüft ist.",
      "Unklare Proben macht ihr zusammen noch einmal.",
      "Prüfbericht und Helmprüfung"
+    ],
+    "teile": [
+     {
+      "n": "Räder A bis D",
+      "t": "Je eine Vierergruppe prüft: Bremsen, Klingel und Licht, Rückstrahler, Halten und Schreiben. Nach dem ersten Rad rücken alle eine Rolle weiter."
+     },
+     {
+      "n": "Helmplätze 1 und 2",
+      "t": "Zu zweit: Ein Kind setzt den Helm auf, das andere prüft die drei Punkte und hilft beim Einstellen, dann wird getauscht."
+     },
+     {
+      "n": "Basis",
+      "t": "Führt am Rad die Rollenkarte mit Bild aus und zeigt auf das Bauteil."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt am Rad zusätzlich die Profikarte."
+     }
     ]
    },
    {
@@ -220,7 +268,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Räder A bis D, grüne Klebepunkte, orangefarbene Reparaturzettel, Tafel"
+      "name": "Räder A bis D, grüne Klebepunkte, orangefarbene Zettel, Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Erst die Frage nach der Gefahr macht aus der Teileliste ein Verständnis von Verkehrssicherheit. Das Nachprüfen am Rad entscheidet Streitfälle durch Beobachtung und nicht durch die lautere Stimme."
@@ -241,7 +294,7 @@
      3,
      4
     ],
-    "lehrer": "Stellt die Aufgaben unter der Helmprüfung auf dem eigenen Bogen vor und lässt die Sterne wählen.\nLiest die Sätze an der Tafel vor und gibt Kindern, die schwer schreiben, die Wörter vom Plakat.\nFragt einzelne Kinder: „Warum gerade dieser Mangel zuerst?“",
+    "lehrer": "Stellt die Aufgaben unter der Helmprüfung vor: „Aufgabe 1 und 3 sind für alle, die Sterne für mehr.“\nLiest die Sätze an der Tafel vor und hilft Kindern, die schwer schreiben, mit den Wörtern vom Tafelbild.\nFragt einzelne Kinder: „Warum gerade dieser Mangel zuerst?“",
     "kinder": "Schreiben zu einem gefundenen Mangel die Gefahr auf und entscheiden, welcher zuerst repariert werden muss.\nLesen dem Nachbarkind ihren Satz vor. Es fragt einmal „Warum?“.\nWer fertig ist, zeichnet ein Rad und beschriftet die vier Bauteile.",
     "medien": [
      {
@@ -259,9 +312,19 @@
      "Schreibe Gefahr und Reparatur auf und begründe deine Entscheidung.",
      "Allein, dann mit dem Nachbarkind",
      "Tafel mit Mängeln und Gefahren, Satzanfänge",
-     "Fertig, wenn deine gewählten Sterne ausgefüllt sind.",
+     "Fertig, wenn Aufgabe 1 und 3 ausgefüllt sind.",
      "Das Nachbarkind fragt „Warum?“ und du antwortest.",
-     "Mein Prüfurteil"
+     "Blatt „Mein Prüfurteil“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt zu Aufgabe 1 einen Mangel mit „Am Rad fehlt …, darum …“ und wählt bei Aufgabe 3 zwischen Bremse und Klingel: „Zuerst …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet auch Aufgabe 2 und 4 und bringt drei Mängel in eine begründete Reihenfolge."
+     }
     ]
    },
    {
@@ -290,8 +353,8 @@
     "kommentar": "Die Rückkehr zum ersten Rad zeigt den Zuwachs: Jetzt können die Kinder jeden Mangel benennen und prüfen. Der Vorsatz verbindet die Prüfung mit dem eigenen Alltag."
    }
   ],
-  "material": "5 Fahrräder, von der Schule, von Eltern oder von der Polizei geliehen: 1 Vorführrad und 4 Prüfräder, mit Schildern A, B, C, D. Sie stehen sicher auf Ständern.\nEingebaute Mängel (vorher vorbereiten und notieren):\n– Vorführrad: Klingel abgeschraubt, Vorderlicht abgeklebt, eine Handbremse ausgehängt\n– Rad A: Klingel abgeschraubt, weißer Rückstrahler vorne abgeklebt\n– Rad B: eine Handbremse ausgehängt, alle Speichenstrahler an einem Rad entfernt (ein Rad ohne weiße Reflexstreifen wählen)\n– Rad C: Rücklicht abgeklebt, ein Pedalrückstrahler abgeklebt\n– Rad D: vollständig in Ordnung\n2 Helmplätze mit je 2 Helmen (eigene Helme der Kinder, dazu gereinigte Leihhelme) und je 1 Spiegel\n4 Taschenlampen, Schild „Plakette?“, grüne Klebepunkte als Plakette, 4 orangefarbene Reparaturzettel, schwarzes Klebeband, Timer\nJe Gruppe (6): 1 Prüfbericht (Blatt b1), 4 Rollenkarten, 1 Profikarte; je Kind: 1 Blatt b2\nRollenkarten (vorne Bild des Bauteils, darunter der Satz):\n– „Bremsen: Schiebe das Rad und ziehe einen Hebel. Dreht sich das Rad noch? Rücktritt: Hinterrad anheben, Pedal vorwärts drehen, dann zurücktreten.“\n– „Klingel und Licht: Klingle. Schalte das Licht ein oder drehe das angehobene Vorderrad.“\n– „Rückstrahler: Leuchte sie an. Welche Farbe leuchtet zurück?“\n– „Bericht und Halten: Halte das Rad und schreibe ja oder nein.“\nHelmkarte (an jedem Helmplatz): drei Zeichnungen „waagerecht“, „Dreieck am Ohr“, „Kinnriemen und Kopfring fest“\nBasis: Die Rollenkarte mit Bild führt, das Kind zeigt auf sein Bauteil. Erweitert: Profikarte „Darf das Rad wirklich eine Plakette bekommen? Welcher Mangel muss zuerst weg? Warum vorn weiß und hinten rot?“",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Rad ist erst dann verkehrssicher, wenn jedes vorgeschriebene Teil da ist und funktioniert. Prüfen heißt ausprobieren.\n– Zweiter Teil: Der Helm schützt nur gut, wenn er richtig sitzt.\n– Fahren und Vorfahrtsregeln sind nicht Thema dieser Stunde.\nVor der Stunde\n– Alle fünf Räder selbst prüfen und für jedes eine Lösungsliste schreiben. Geliehene Räder können weitere Mängel haben.\n– Kein Rad mit Felgenbremse vorhanden: Statt der ausgehängten Bremse einen anderen Mangel wählen. Am Bremssystem nur ändern, was du sicher zurückbauen kannst.\n– Prüfplätze in Aula, Flur oder auf dem Schulhof. Für die Rückstrahler hilft ein schattiger Platz.\nWechsel an den Stationen\n– Reihenfolge im Kreis: A, B, Helm 1, C, D, Helm 2. Gruppe 1 startet bei A, Gruppe 2 bei B und so weiter.\n– So bekommt jede Gruppe in drei Runden zwei Räder und einen Helmplatz, und nirgends stehen zwei Gruppen.\nErwartete Antworten\n– Gefahren: ohne Bremse nicht rechtzeitig halten; ohne Klingel andere nicht warnen; ohne Licht und Rückstrahler im Dunkeln übersehen werden.\n– Zuerst reparieren: Die Bremse, weil man sonst schon bei der ersten Fahrt nicht halten kann. Andere Begründungen gelten, wenn sie zum Mangel passen.\n– Weiß vorn und rot hinten: Andere sehen, ob das Rad auf sie zukommt oder wegfährt.\nTafelbild\n– Überschrift: Unsere Prüfstelle\n– Zwei Spalten „Mangel“ und „Gefahr“, darunter: Bremsen, Klingel, Licht, Rückstrahler. Dazu: Helm waagerecht, Dreieck, fest.\nDifferenzierung\n– Basis: Rollenkarte mit Bild, ein Bauteil je Rad, Satzanfang auf dem Blatt (ein Stern). Bei Aufgabe 3 nennt die Lehrkraft zwei Mängel zur Wahl, zum Beispiel Bremse und Klingel, und den Satz „Zuerst, weil …“.\n– Erweitert: Profikarte an den Rädern, Aufgabe mit drei Sternen.\n– Alle prüfen, schreiben im Wechsel und stellen einen Helm ein.\nSicherheit\n– Räder nur schieben, niemand steigt auf. Finger weg von Speichen, Kette und Zahnrädern, besonders beim Drehen der Räder.\n– Räder nur zu zweit anheben. Ständer vorher auf festen Stand prüfen.\n– Leihhelme reinigen. Gibt es Kopfläuse in der Klasse, nur eigene Helme verwenden. Kein Kind wird wegen eines fehlenden Helms oder Rads beschämt.\n– Nach der Stunde jede Bremse und jedes Teil wieder einbauen und prüfen, bevor ein Rad zurückgegeben wird.\n– Den Eltern mitteilen: Die Klassenplakette ist eine Übung und ersetzt keine Werkstatt.\nWenn die Zeit knapp wird\n– Im Werkstattgespräch nur Rad B und Rad D besprechen, die anderen Ergebnisse stehen in den Berichten.",
+  "material": "5 Fahrräder auf Ständern (1 Vorführrad, Räder A bis D mit Schildern); 4 Fahrradhelme an 2 Helmplätzen, 2 Spiegel; 4 Taschenlampen; grüne Klebepunkte; 4 orangefarbene Zettel; schwarzes Klebeband; Timer\nJe Gruppe (6): 1 Prüfbericht. Je Kind: 1 Blatt „Mein Prüfurteil“, Stift\nFür die Reserve: ein dunkler Raum oder Flur",
+  "notizen": "Plan B\n– Zeit knapp: im Werkstattgespräch nur Rad B und D besprechen.\n– Kein Rad mit Handbremse: statt der Bremse einen anderen Mangel einbauen und im Lösungstext ändern.\nErwartete Ergebnisse\n– Siehe Tafelbild und Lösungen. Geliehene Räder können weitere Mängel haben.\nWechsel\n– Kreis: A, B, Helm 1, C, D, Helm 2. Gruppe 1 startet bei A, Gruppe 2 bei B und so weiter. So stehen nie zwei Gruppen am selben Platz.\nSicherheit\n– Räder nur schieben, niemand steigt auf. Finger weg von Speichen, Kette und Zahnrädern. Zu zweit anheben.\n– Leihhelme reinigen, bei Kopfläusen nur eigene Helme. Helm vor Pause und Klettern absetzen.\n– Kein Kind wird wegen fehlenden Rads oder Helms beschämt.\n– Eltern mitteilen: Die Plakette ist eine Übung und ersetzt keine Werkstatt.",
   "sachanalyse": "Was an ein verkehrssicheres Fahrrad gehört\n– Zwei Bremsen, die unabhängig voneinander arbeiten [[stvzo65]]\n– Eine Klingel, also eine helltönende Glocke [[stvzo64a]]\n– Weißes Licht vorne und rotes Licht hinten [[stvzo67]]\n– Weißer Rückstrahler vorne und roter hinten, der hintere darf nicht dreieckig sein [[stvzo67]]\n– Gelbe Rückstrahler an den Pedalen [[stvzo67]]\n– An den Rädern gelbe Speichenrückstrahler oder weiß reflektierende Streifen oder Speichen [[stvzo67]]\nDer Helm\n– Richtig sitzt er waagerecht, mit Riemen im Dreieck um das Ohr und fest angezogenem Kinnriemen und Kopfring [[vmshe]]\n– Nach einem Sturz wird der Helm ausgetauscht [[vmshe]]\n– Auf dem Fahrrad ist ein Helm gesetzlich nicht vorgeschrieben, anders als auf dem Motorrad [[stvo13]]",
   "lernvoraussetzungen": "Viele Kinder fahren Rad und kennen Klingel, Bremse und Licht als einzelne Teile. Welche Teile vorgeschrieben sind, wie man sie prüft und wann ein Helm richtig sitzt, ist nicht allen klar. Nicht jedes Kind hat ein eigenes Rad oder einen eigenen Helm.",
   "lv": {
@@ -354,7 +417,168 @@
    "Der Schüler kann am Partnerkind mit den drei Prüfpunkten richtig den Sitz eines Fahrradhelms einstellen.",
    "Der Schüler kann mit Hilfe des ausgefüllten Prüfberichts mit den Fachwörtern zu einem gefundenen Mangel die mögliche Gefahr nennen.",
    "Der Schüler kann am Vergleich von zwei Mängeln nachvollziehbar begründen, welcher zuerst repariert werden muss."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sieht man das Rad?",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "im Schulhaus",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Stellt in einem abgedunkelten Raum oder Flurende ein Rad mit Rückstrahlern und eines mit abgeklebten Rückstrahlern auf. Leuchtet aus etwa 8 Metern, die Kinder stehen neben der Lampe.\nFragt: „Welches Rad seht ihr? Was bedeutet das für einen Autofahrer?“",
+   "kinder": "Vergleichen und beschreiben, wo es aufblitzt.\nSagen: „Das abgeklebte Rad sieht man fast nicht. Der Autofahrer merkt es zu spät.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Prüfräder, Taschenlampe, Klebeband"
+    }
+   ],
+   "kommentar": "Die Gefahr, die bisher nur genannt wurde, wird selbst gesehen. Lohnt sich, wenn das Werkstattgespräch schnell war und ein dunkler Platz in der Nähe ist."
+  },
+  "vorher": [
+   {
+    "t": "5 Fahrräder bei Schule, Eltern oder Polizei anfragen, dazu Leihhelme",
+    "tage": 28
+   },
+   {
+    "t": "Alle Räder selbst prüfen und für jedes die vorhandenen Mängel notieren",
+    "tage": 3
+   },
+   {
+    "t": "Ausprobieren, ob sich die Handbremse sicher aus- und wieder einhängen lässt. Sonst einen anderen Mangel wählen.",
+    "tage": 3
+   },
+   {
+    "t": "Für die Reserve prüfen, ob der Flur oder Raum dunkel genug ist, damit die Rückstrahler aus 8 Metern aufblitzen",
+    "tage": 3
+   },
+   {
+    "t": "Karten und Blätter drucken, Schilder A bis D basteln",
+    "tage": 1
+   },
+   {
+    "t": "Mängel einbauen, Prüfplätze mit festen Ständern aufstellen",
+    "tage": 0
+   },
+   {
+    "t": "Nach der Stunde jede Bremse und jedes Teil wieder einbauen und prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='34' r='24'/><circle cx='32' cy='34' r='3'/><path d='M22 8h20M24 8v8M40 8v8'/></svg>",
+      "v": "Bremsen: Schieben und Hebel ziehen. Rücktritt: Hinterrad anheben, treten, zurücktreten."
+     },
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 40a20 18 0 0 1 40 0zM32 22v-6M8 48h48M10 20l6 6M54 20l-6 6'/></svg>",
+      "v": "Klingel und Licht: Klingeln. Licht an oder das angehobene Vorderrad drehen."
+     },
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='20' width='24' height='24' rx='4'/><path d='M14 26l12 12M26 26L14 38M58 20L40 28M58 44L40 36M58 32H40'/></svg>",
+      "v": "Rückstrahler: Mit der Lampe anleuchten. Welche Farbe strahlt zurück?"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:schreiben",
+      "v": "Bericht: Das Rad halten und ja oder nein eintragen."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Profikarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:lupe",
+      "v": "Darf das Rad wirklich eine Plakette bekommen? Was muss zuerst weg? Warum vorn weiß und hinten rot?"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schild Plakette",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:fragen",
+      "v": "Plakette?"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Helmkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='68' r='32' fill='%23f3c9a0' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='50' cy='62' r='3'/%3E%3Ccircle cx='70' cy='62' r='3'/%3E%3Cpath d='M50 82q10 8 20 0' fill='none' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M22 52q3-38 38-38t38 38z' fill='%233a7bd5' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M8 52h104' stroke='%23d33' stroke-width='4' stroke-dasharray='8 6'/%3E%3C/svg%3E",
+      "v": "waagerecht"
+     },
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='68' r='32' fill='%23f3c9a0' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='50' cy='62' r='3'/%3E%3Ccircle cx='70' cy='62' r='3'/%3E%3Cpath d='M50 82q10 8 20 0' fill='none' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M22 52q3-38 38-38t38 38z' fill='%233a7bd5' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M28 52l8 22 8-22M36 74q8 34 24 34t24-34M92 52l-8 22-8-22' fill='none' stroke='%23d33' stroke-width='4'/%3E%3C/svg%3E",
+      "v": "Dreieck am Ohr"
+     },
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='68' r='32' fill='%23f3c9a0' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='50' cy='62' r='3'/%3E%3Ccircle cx='70' cy='62' r='3'/%3E%3Cpath d='M50 82q10 8 20 0' fill='none' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M22 52q3-38 38-38t38 38z' fill='%233a7bd5' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M32 54q0 48 28 48t28-48' fill='none' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='60' cy='102' r='9' fill='%23d33'/%3E%3C/svg%3E",
+      "v": "fest zu"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Unsere Prüfstelle\nMangel                          Gefahr\nBremse                          nicht rechtzeitig halten\nKlingel                          andere nicht warnen\nLicht, Rückstrahler          im Dunkeln übersehen werden\n\nHelm: waagerecht, Dreieck, fest\n\nEingebaute Mängel\nVorführrad: Klingel, Vorderlicht, eine Handbremse\nRad A: Klingel, weißer Rückstrahler vorn\nRad B: eine Handbremse, Speichenstrahler eines Rads\nRad C: Rücklicht, ein Pedalrückstrahler\nRad D: in Ordnung\n\nZuerst die Bremse, weil man sonst schon bei der ersten Fahrt nicht halten kann.\nWeiß vorn, rot hinten: Andere sehen, ob das Rad kommt oder wegfährt."
+   }
+  ],
+  "dida": {
+   "exemplar": "Am Fahrrad lässt sich zeigen, wie ein Gegenstand auf Sicherheit geprüft wird: jedes Teil einzeln, mit einer passenden Probe und einem klaren Ergebnis. Dasselbe Vorgehen passt zum Roller, zum Klettergerät oder zum Werkzeug im Werkraum.",
+   "gegenwart": "Viele Kinder fahren ein Rad, an dem die Klingel fehlt oder das Licht nicht geht, und bemerken es erst an einem dunklen Nachmittag. Den Helm tragen manche schief oder offen. Beides können sie mit wenigen Handgriffen selbst prüfen.",
+   "zukunft": "Vor der Radfahrprüfung in Klasse 4 gehört der Blick auf das eigene Rad dazu. Später warten die Kinder es selbst und entscheiden, was sie reparieren können und was in die Werkstatt muss. Das Begründen einer Dringlichkeit trägt auch in anderen Sachfragen.",
+   "struktur": "Die vorgeschriebenen Teile lassen sich nach ihrem Zweck ordnen: anhalten, warnen, gesehen werden und selbst sehen. Ein Mangel wird erst durch die mögliche Folge wichtig. Ob ein Teil da ist und ob es funktioniert, sind zwei verschiedene Fragen.",
+   "zugang": "Ein Vorführrad, das ordentlich aussieht und doch drei Mängel hat, macht misstrauisch. Die Kinder dürfen klingeln, leuchten und bremsen und erleben, dass Ansehen nicht genügt. Die Plakette gibt dem Prüfen ein Ziel.",
+   "bildung": "Die Kinder erfahren, dass Sicherheit nicht gegeben ist, sondern geprüft und erhalten werden muss, und dass sie dafür selbst etwas tun können. Bildungsziel ist ein begründetes Urteil, das auch dann gilt, wenn es das eigene Rad trifft.",
+   "reduktion": "Ausgewählt sind Bremsen, Klingel, Licht, Rückstrahler und der Helmsitz. Reifendruck, Kette, Schrauben und Sattelhöhe bleiben weg, obwohl sie zur Pflege gehören. „Verkehrssicher“ heißt hier: die geprüften Teile sind da und wirken; eine Werkstattprüfung ist das nicht.",
+   "lernaufgabe": "„Ihr seid die Prüfstelle: Bekommt dieses Rad eine Plakette? Beweist euer Urteil am Rad.“ Die Gruppen müssen selbst herausfinden, was nicht stimmt, und ihr Ergebnis vor anderen vertreten, die dasselbe Rad geprüft haben.",
+   "methodik": "Jede Probe wird zuerst vorgemacht, damit alle mit demselben Maßstab prüfen. Vier Räder und zwei Helmplätze im Umlauf vermeiden Schlangen. Die Plakette wird erst im Gespräch geklebt, so bleiben Widersprüche sichtbar. Geschrieben wird zum Schluss allein, damit jedes Kind selbst urteilt.",
+   "diff": "Alle prüfen zwei Räder, stellen einen Helm ein und entscheiden, was zuerst repariert wird. Basis führt die Bildkarte zu einem Bauteil und wählt aus zwei Mängeln. Erweitert bekommt die Profikarte und ordnet drei Mängel. Die Lehrkraft gibt die Profikarte beim zweiten Rad an Gruppen, die sicher prüfen.",
+   "schwierig": "Gruppen nicken ein Teil nur ab: nach der Probe fragen und sie vorführen lassen. Vorn und hinten werden beim Rückstrahler vertauscht: die Kinder das Rad in Fahrtrichtung beschreiben lassen. Ein Kind merkt, dass sein eigenes Rad Mängel hat: ruhig besprechen, wem es das sagen kann.",
+   "momente": "An der Station: Probiert das Kind das Teil aus oder schaut es nur? Im Gespräch: Verbindet es den Mangel mit einer Situation auf der Straße? Beim Schreiben: Nennt es für die Reihenfolge eine Folge, etwa nicht halten können, statt nur „das ist wichtig“?"
+  }
  },
  "blaetter": [
   {
@@ -379,8 +603,8 @@
       [
        "Bauteil",
        "So prüft ihr",
-       "1. Rad",
-       "2. Rad"
+       "Rad __",
+       "Rad __"
       ],
       [
        "Zwei Bremsen",
@@ -523,7 +747,7 @@
     {
      "anw": "Welcher Mangel muss zuerst repariert werden? Begründe.",
      "loesung": "Beispiel: Zuerst die Bremse, weil ich sonst nicht rechtzeitig anhalten kann.",
-     "niveau": 1,
+     "niveau": 0,
      "z": 3,
      "lin": "",
      "typ": "aufgabe"

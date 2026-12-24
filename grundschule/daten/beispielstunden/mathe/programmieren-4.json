@@ -153,7 +153,7 @@
      1
     ],
     "lehrer": "Teilt die Klasse in Team Becher und Team Hund zu je 6 Paaren. Ein Team sitzt an der Tafel, das andere mit dem Rücken dazu am anderen Ende.\nZeigt einem Team 10 Minuten die Figur Schritt für Schritt und fragt nach jedem Schritt: „Wie nennt ihr diese Stelle?“\nDann wechselt sie zum anderen Team.",
-    "kinder": "Das gelehrte Team faltet Schritt für Schritt mit und übt die Figur zweimal.\nDas andere Team malt Zeichen auf die Wortkarten und vereinbart: „So zeichnen wir eine Ecke.“\nNach 10 Minuten tauschen die Teams die Plätze.",
+    "kinder": "Das gelehrte Team faltet Schritt für Schritt mit, übt die Figur zweimal und behält je Paar eine fertige Figur als Muster.\nDas andere Team malt Zeichen auf die Wortkarten und vereinbart: „So zeichnen wir eine Ecke.“\nNach 10 Minuten tauschen die Teams die Plätze.",
     "medien": [
      {
       "typ": "karten",
@@ -196,7 +196,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Teilt jedem Paar einen Bogen aus: „Jede Zeile ist ein Schritt: Bild mit Pfeil und darunter ‚Falte …‘.“\nZeigt am Beispiel, wie ein Pfeil zeigt, wohin die Ecke wandert, ohne eine Figur vorzumachen.\nGeht herum und fragt: „Wohin genau? Woran erkennt das Testpaar die Stelle?“\nErinnert die Autoren, ihre eigene Figur vor dem Zeichnen noch einmal zu falten.",
+    "lehrer": "Teilt jedem Paar einen Bogen aus: „Jede Zeile ist ein Schritt: Bild mit Pfeil und darunter ‚Falte …‘.“\nZeigt am Beispiel, wie ein Pfeil zeigt, wohin die Ecke wandert, ohne eine Figur vorzumachen.\nGeht herum und fragt: „Wohin genau? Woran erkennt das Testpaar die Stelle?“\nErinnert die Autoren: „Faltet euer Muster vorsichtig auf, wenn ihr einen Schritt vergessen habt.“",
     "kinder": "Ein Kind faltet den Schritt langsam, das andere zeichnet ihn, dann wechseln sie.\nSchreiben „Falte die … auf die …“.\nPrüfen am Ende jedes Schrittes: „Steht die Ecke im Satz?“",
     "medien": [
      {
@@ -275,7 +275,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Schweigen zwingt das Blatt, allein zu sprechen. Die Punkte zeigen genau, wo der Schritt wackelt."
+    "kommentar": "Weil die Autoren schweigen, muss das Blatt allein verständlich sein. Die Punkte zeigen genau, welcher Schritt noch zwei Deutungen zulässt."
    },
    {
     "phase": "Verbessern, neu testen, Wasserprobe",
@@ -336,7 +336,7 @@
    }
   ],
   "material": "Quadrate 15 × 15 cm aus Kopierpapier: etwa 180 Stück\n12 Arbeitsbögen und 6 Ersatzbögen (für Basis-Paare auf A3 vergrößert), Klebestifte, Scheren, Stifte, 40 Klebepunkte\n1 Tablett, 1 Krug mit wenig Wasser, 1 Handtuch",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Anleitung ist erst gut, wenn andere damit ohne Nachfragen zum Ergebnis kommen. Ein Test zeigt die Lücke.\n– Zwei Figuren sorgen dafür, dass die Testpaare nicht aus der Erinnerung falten.\n– Gemeinsame Wörter für Ecke, Kante und Mitte sind die Sprache der Anleitung.\nDifferenzierung\n– Basis: Bilder ordnen und Pfeile einzeichnen. Erweitert: nur Zeichen.\n– Alle falten, testen und verbessern.\nSicherheit\n– Wasserprobe nur über dem Tablett. Scheren nur zum Ausschneiden der Schrittbilder.\nWenn die Zeit knapp wird\n– Kein zweiter Test, die Punkte werden nur verbessert und am Folgetag geprüft.\nFrüh fertig\n– Die Figur mit einem größeren Quadrat falten und vergleichen.",
+  "notizen": "Plan B\n– Zeit knapp: Kein zweiter Test, die Punkte werden verbessert und am Folgetag geprüft.\n– Früh fertig: die Figur mit einem größeren Quadrat falten und vergleichen.\nErwartete Ergebnisse\n– Je Paar ein Blatt mit fünf Schritten. Der Becher hält wenig Wasser kurz.\nSicherheit\n– Wasserprobe nur über dem Tablett, Nässe sofort wischen. Scheren nur zum Ausschneiden der Schrittbilder.\nOrganisation\n– Die Teams sitzen Rücken an Rücken an zwei Enden des Raums.",
   "sachanalyse": "Anleitung und Programm\n– Beim Beschreiben von Faltanleitungen mit einem Wortspeicher lassen sich Ähnlichkeiten zur Programmiersprache finden [[pkdinfstat 46]]\n– Faltanleitungen sind eine Station, an der präzises Beschreiben geübt wird [[pkdinfstat 41–54]]\n– Eine Programmiersprache hat einen begrenzten Wortschatz, mit dem Sachverhalte beschrieben werden [[pkedform 5]]\n– Die Schritte eines Algorithmus müssen eindeutig sein [[giprim]]\nLernen mit Anleitungen\n– Gefordert ist gewissenhaftes Testen statt einfachem Ausprobieren [[giprim]]\n– Ein Wortspeicher kann wichtige Begriffe sichern [[pkedform 8]]\n– Häufige Wechsel zwischen Bild, Zeichen und Sprache sind vor allem am Anfang eine Herausforderung [[pkedform 8]]",
   "lernvoraussetzungen": "Die Kinder können ein Blatt Kante auf Kante falten, kennen Wörter wie oben, unten, links und rechts und schreiben kurze Sätze mit vorgegebenem Satzanfang.",
   "lv": {
@@ -408,7 +408,7 @@
     "tage": 2
    },
    {
-    "t": "12 Bögen und 6 Ersatzbögen kopieren, Basis-Bögen auf A3, Karten drucken und schneiden",
+    "t": "12 Bögen und 6 Ersatzbögen kopieren, Bögen für Basis-Paare auf A3, Karten drucken und schneiden",
     "tage": 1
    },
    {
@@ -423,7 +423,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "basis",
-    "saetze": 2,
+    "saetze": 3,
     "liste": [
      {
       "v": "",
@@ -458,7 +458,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "basis",
-    "saetze": 2,
+    "saetze": 3,
     "liste": [
      {
       "v": "",
@@ -493,7 +493,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "",
-    "saetze": 6,
+    "saetze": 12,
     "liste": [
      {
       "v": "Ecke",
@@ -560,7 +560,43 @@
    "Der Schüler kann für ein anderes Paar in einer klaren Reihenfolge eine Faltanleitung mit Bild und Pfeil festhalten.",
    "Der Schüler kann als Testpaar genau nach dem Blatt eine fremde Anleitung ausführen.",
    "Der Schüler kann am eigenen Blatt gezielt den Schritt mit Punkt verbessern."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz, vier Faltungen",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Falte eine Ecke zur Mitte.“ Jedes Kind faltet ein neues Quadrat.\nFragt: „Legt eure Blätter zu zweit nebeneinander. Gleich oder verschieden? Macht den Satz so genau, dass nur eines herauskommt.“\nZeichnet ein Quadrat an die Tafel und markiert die gemeinte Ecke.",
+   "kinder": "Falten und vergleichen: Die Blätter sehen verschieden aus, je nachdem, welche Ecke gewählt wurde.\nVerbessern: „Falte die obere rechte Ecke zur Mitte.“\nPrüfen den neuen Satz am Nachbarkind.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "24 Quadrate 15 × 15 cm"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Teams früh getestet haben. Der Satz klingt genau und lässt doch vier Möglichkeiten, so schärft er den Blick für das eigene Blatt."
+  },
+  "dida": {
+   "exemplar": "Eine Faltanleitung ist ein Fall, in dem eine Beschreibung sofort an einem Gegenstand geprüft wird: Wer ungenau schreibt, bekommt eine andere Figur. Daran lässt sich für jede Anleitung lernen, dass Schritte eindeutig und geordnet sein müssen und dass erst fremde Leser die Lücken finden.",
+   "gegenwart": "Zweitklässler falten Hüte und Schiffchen und erklären Spiele, meist mit den Händen und Wörtern wie „so“ und „da“. Die Stunde nimmt ihnen die Hände weg, denn die Autoren dürfen beim Test nicht sprechen. So wird das genaue Wort nötig.",
+   "zukunft": "Das Wechseln zwischen Handlung, Bild und Satz brauchen die Kinder bei Bauplänen, Vorgangsbeschreibungen und Programmen. Die Wörter Ecke, Kante und Mitte werden in der Geometrie zu Bausteinen, mit denen sie Figuren beschreiben.",
+   "struktur": "Jeder Faltschritt setzt die Form voraus, die der vorige erzeugt hat. Eine Angabe braucht drei Dinge: welches Teil bewegt wird, wohin es kommt und in welcher Lage das Blatt liegt. Fehlt eines davon, sind mehrere Ergebnisse möglich.",
+   "zugang": "Der Satz „Falte die Ecke da hin“ führt bei 24 Kindern zu verschiedenen Blättern, die nebeneinander liegen. Die Frage nach dem Grund führt zum Auftrag. Zwei Teams mit verschiedenen Figuren machen den Test echt, weil niemand die fremde Figur kennt.",
+   "reduktion": "Zwei Figuren mit je fünf Schritten, ohne Fachzeichen für Berg und Tal. Die Kinder vereinbaren eigene Zeichen und Pfeile. Ein Programm für einen Computer verlangt noch strengere Regeln, die Forderung nach einer Handlung je Zeile und nach eindeutigen Wörtern ist aber dieselbe.",
+   "methodik": "Jedes Team lernt durch Vormachen nur seine Figur und wird dadurch zur Expertin für diese eine Anleitung. Danach folgen Schreiben, Testen mit Schweigegebot, Verbessern und ein neuer Test bei einem anderen Paar. Eine fertige Anleitung zum Nachfalten zeigte nicht, wo eigene Sätze versagen.",
+   "diff": "Alle lernen eine Figur, liefern eine Anleitung und testen eine fremde. Basis ordnet fertige Schrittbilder auf dem A3-Bogen, zeichnet Pfeile und ergänzt Wörter. Erweitert schreibt nur mit eigenen Zeichen. Die Lehrkraft entscheidet in der zweiten Phase: Wer die Figur beim zweiten Mal nicht allein falten kann, bekommt die Bilder.",
+   "schwierig": "Die Autoren zeichnen die fertige Figur statt den Schritt: ein Schritt je Zeile, vor dem Zeichnen nur diesen Schritt falten. Ein Team hat seine Figur vergessen: das Muster vorsichtig auffalten. Testpaare gelten als schuld, wenn die Figur misslingt: Die Testregel erinnern, dass der Punkt an den Schritt kommt und nicht an das Kind."
+  }
  },
  "blaetter": [
   {
@@ -576,7 +612,7 @@
     {
      "typ": "aufgabe",
      "anw": "Diese Anleitung ist für:",
-     "loesung": "den Becher",
+     "loesung": "den Becher oder den Hundekopf",
      "z": 1,
      "niveau": 0
     },
@@ -624,7 +660,7 @@
      "sp": 4,
      "kopf": true,
      "kopfSp": true,
-     "zh": 34,
+     "zh": 29,
      "breiten": "inhalt"
     }
    ]

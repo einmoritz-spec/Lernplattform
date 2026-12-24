@@ -167,7 +167,7 @@
       "name": "Große Karten"
      }
     ],
-    "kommentar": "Der Unterschied liegt in Mundöffnung und Spannung, nicht in der Dauer [[hgr 9]]. Der Spiegel macht sichtbar, was beim Hören allein flüchtig bleibt. Darum spricht niemand die Laute künstlich lang.",
+    "kommentar": "Der Unterschied liegt in Mundöffnung und Spannung, nicht in der Dauer. Der Spiegel macht sichtbar, was beim Hören allein flüchtig bleibt. Darum spricht niemand die Laute künstlich lang.",
     "kommentarAp": "Zu zweit mit einem Spiegel wird genau hingeschaut. Die zwei Figuren geben den schwierigen Begriffen ein Bild.",
     "auftrag": [
      "5 Minuten",
@@ -326,9 +326,9 @@
     "kommentarAp": "Alle Paare tragen zum Schluss etwas bei, mit Karte oder Satz."
    }
   ],
-  "material": "12 bruchsichere Handspiegel\n1 Plakat (A2) mit links Zinnsoldat, rechts Wackelpudding, Klebestift\nPlatz zum Stehen im Halbkreis",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Selbstlaut klingt gespannt oder locker, und das macht aus einem Wort ein anderes.\n– Keine Buchstaben, keine Verdopplung. Die Figurennamen sind nur Namen, ihre eigenen Laute werden nicht untersucht.\n– Paare mit o, e, i und ü, weil sich hier die Mundstellung deutlich ändert. Bei a ändert sich vor allem die Dauer, darum fehlt a.\n– „Lang“ und „kurz“ sagt man nicht. Wörter nie künstlich dehnen.\nMundart und Mehrsprachigkeit\n– Sprechen Kinder ein Wort anders aus, gilt: erst gemeinsam die Standardaussprache hören, niemanden verbessern lassen wie einen Fehler.\n– Wer mit den Ohren unsicher ist, bekommt den Spiegel und das Vorbild.\nDifferenzierung\n– Basis: vier Karten (o und e), Vorsprechen, Zeigen statt Beschreiben.\n– Erweitert: acht Karten plus Riese und Risse, Spielleitung, Quatschsatz.\nWenn die Zeit knapp wird\n– Im Bewegungsspiel nur die vier Paare der Reihe nach rufen.\n– Beim Plakat klebt die Lehrkraft, die Paare nennen nur das Wort.",
-  "sachanalyse": "Zwei Klänge für einen Buchstaben\n– Bei Paaren wie Ofen und offen oder Hüte und Hütte entscheidet, ob der Selbstlaut lang oder kurz klingt [[ssf 19]]\n– Gemeint ist nicht die Dauer: Den Vokalen in Ofen und Sonne entsprechen verschiedene Klangfarben [[hgr 9]]\n– Kinder achten besser auf Kieferöffnung, Zungenlage und gespannte oder ungespannte Lippen [[hgr 9]]\n– Gummibänder, die auf die Länge der Laute lenken, sind deshalb ungeeignet [[hgr 9]]\nHören und spätere Schrift\n– Das Ohr hört in Hütte nur ein t. Der zweite Buchstabe ist ein Zeichen für das Lesen [[betzdroll20 51]]\n– Übertrieben getrennte Silben helfen nur, wer die Schreibung schon kennt [[betzdroll20 52–53]]\n– Sprechsilben kann man hören und klatschen, für die Rechtschreibung nützen sie nur begrenzt [[hgr 57]]\n– Die Schrift markiert die Vokalqualität der betonten Silbe vor allem für die Lesenden [[hgr 9]]",
+  "material": "12 bruchsichere Handspiegel\n1 Plakat (A2), Klebestift\nPlatz zum Stehen im Halbkreis",
+  "notizen": "Plan B\n– Ohne Spiegel schauen sich die Partnerkinder gegenseitig auf den Mund.\n– Unruhe beim Bewegungsspiel: Haltungen nur mit den Schultern im Sitzen.\nErwartete Ergebnisse\n– Zinnsoldat: Ofen, Beet, schief, fühlen, Riese. Wackelpudding: offen, Bett, Schiff, füllen, Risse.\n– „Lang“ und „kurz“ muss niemand sagen. Wörter nie künstlich dehnen. Die Figurennamen sind nur Namen, ihre Laute werden nicht untersucht.\n– Paare mit a fehlen, weil sich dort vor allem die Dauer ändert.\nOrganisation\n– Sprechen Kinder ein Wort mundartlich oder durch eine andere Erstsprache anders, hören alle gemeinsam die Standardaussprache. Es wird nicht wie ein Fehler verbessert.\n– Wird die Zeit knapp, nur die vier Paare der Reihe nach rufen und beim Plakat selbst kleben.",
+  "sachanalyse": "Zwei Klänge für einen Buchstaben\n– Bei Paaren wie Ofen und offen oder Hüte und Hütte entscheidet, ob der Selbstlaut lang oder kurz klingt [[ssf 19]]\n– Gemeint ist nicht die Dauer: Den Vokalen in Ofen und Sonne entsprechen verschiedene Klangfarben [[hgr 9]]\n– Kinder sollten auf Kieferöffnung, Zungenlage und gespannte oder ungespannte Lippen achten [[hgr 9]]\n– Gummibänder, die auf die Länge der Laute lenken, sind deshalb ungeeignet [[hgr 9]]\nHören und spätere Schrift\n– Das Ohr hört in Hütte nur ein t. Der zweite Buchstabe ist ein Zeichen für das Lesen [[betzdroll20 51]]\n– Übertrieben getrennte Silben helfen nur denen, die die Schreibung schon kennen [[betzdroll20 52–53]]\n– Sprechsilben kann man hören und klatschen, für die Rechtschreibung nützen sie nur begrenzt [[hgr 57]]\n– Die Schrift markiert die Vokalqualität der betonten Silbe vor allem für die Lesenden [[hgr 9]]",
   "lernvoraussetzungen": "Die Kinder kennen einige Selbstlaute vom Hören und spielen gern mit Reimen und Wörtern. Lesen ist nicht nötig. Arbeit zu zweit wird mit klaren Schritten angeleitet.",
   "lv": {
    "vw": [
@@ -378,6 +378,10 @@
     {
      "t": "Bildwörter schiefer Turm, Beet und füllen vorab mit Gesten klären",
      "art": "sprache"
+    },
+    {
+     "t": "Spiegel ausleihen und Karten je Paar in Umschläge sortieren",
+     "art": "material"
     }
    ],
    "er": [],
@@ -472,7 +476,7 @@
     "id": "k2",
     "name": "Bildkarten für die Paare",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "",
     "saetze": 13,
     "liste": [
@@ -542,7 +546,7 @@
     "id": "k4",
     "name": "Zusatzkarten Riese und Risse",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "erw",
     "saetze": 7,
     "liste": [
@@ -564,7 +568,44 @@
     "art": "text",
     "text": "Erste Runde, paarweise:\nOfen (stramm), offen (wackeln)\nBeet (stramm), Bett (wackeln)\nschief (stramm), Schiff (wackeln)\nfühlen (stramm), füllen (wackeln)\n\nZweite Runde, gemischt:\nBett, schief, offen, fühlen, Schiff, Beet, füllen, Ofen\n\nSätze (gefragt ist das Wort mit „fühl“, „füll“, „schief“ oder „Schiff“):\nIch fühle den Sand. (stramm)\nIch fülle den Eimer. (wackeln)\nDer Turm ist schief. (stramm)\nDas Schiff ist groß. (wackeln)"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Flüsterpost mit dem Mund",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Macht vor: Ohne Stimme nur mit dem Mund „Ofen“ formen.\nSagt: „Ein Kind zieht eine Karte und formt das Wort stumm. Das andere schaut auf den Mund und zeigt das passende Bild.“\nLegt nur Paare aus, die sich am Mund gut unterscheiden: Ofen und offen, Beet und Bett.",
+   "kinder": "Formen abwechselnd stumm ein Wort.\nDas Partnerkind rät und spricht das Wort laut.\nSagen, woran sie es gesehen haben: „Der Mund war ganz rund und eng.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Bildkarten Ofen, offen, Beet, Bett"
+    }
+   ],
+   "kommentar": "Ohne Stimme bleibt nur die Mundstellung, also genau das Merkmal der Stunde. Lohnt sich, wenn das Sortieren früh fertig ist. Bleibt sie aus, fehlt für das Ziel nichts."
+  },
+  "dida": {
+   "exemplar": "Ofen und offen stehen für die Einsicht, dass derselbe Selbstlautbuchstabe zwei Klänge haben kann und dass dieser Klang allein ein anderes Wort macht. Vier Paare mit o, e, i und ü zeigen, dass es nicht um ein einzelnes Wort geht.",
+   "gegenwart": "Erstklässler verwechseln beim Zuhören Beet und Bett oder wundern sich beim ersten Schreiben, dass zwei Wörter gleich aussehen sollen. Beim Reimen und bei Quatschwörtern spielen sie schon mit Klängen, ohne den Mund dabei zu beachten.",
+   "zukunft": "Ab Klasse 2 hängt an diesem Unterschied, ob ein Mitlaut verdoppelt wird und wann ie steht. Wer dann in den Mund hineinspüren kann, braucht keine künstlich gedehnten Silben. Auch beim Lesen hilft es, ein Wort mit beiden Klängen auszuprobieren.",
+   "struktur": "Gespannter oder lockerer Mund führt zu einem anderen Klang, und der andere Klang führt zu einer anderen Bedeutung. Diese Kette ist der Gegenstand. Die Länge des Lauts läuft nur nebenher und wird deshalb nicht zum Merkmal gemacht.",
+   "zugang": "Der Satz vom Kuchen, der in den offen geschoben wird, ist falsch auf eine Art, die Kinder sofort hören und lustig finden. Spiegel, Zinnsoldat und Wackelpudding machen dann aus einem flüchtigen Klang etwas, das man sehen und mit dem ganzen Körper nachmachen kann.",
+   "reduktion": "Es kommen keine Buchstaben und keine Fachwörter vor. Statt gespannt und ungespannt heißt es fest und locker. Laute mit a fehlen, weil man den Unterschied dort kaum am Mund spürt. Die Vereinfachung bleibt richtig, denn bei den gewählten Paaren ändern sich tatsächlich Lippen oder Mundöffnung.",
+   "methodik": "Zuerst hören alle den Unterschied in einer Geschichte, dann spüren sie ihn, dann antworten alle gleichzeitig mit dem Körper und erst zuletzt entscheiden die Paare ohne Vorbild. Buchstaben wären der naheliegende Weg, würden aber den Blick vom Mund auf das Papier lenken, das viele noch nicht sicher lesen.",
+   "diff": "Alle sprechen, bewegen sich und sortieren. Basis: die vier Karten zu o und e, Vorsprechen beim Austeilen, Zeigen statt Beschreiben. Erweitert: alle acht Karten und Riese und Risse, Spielleitung, Quatschsatz. Entschieden wird im Bewegungsspiel: Wer erst nach den anderen die Haltung einnimmt, bekommt vier Karten.",
+   "schwierig": "Kinder halten laut für fest und leise für locker: dasselbe Wort einmal flüstern und einmal rufen, der Mund bleibt gleich geformt. Sie dehnen den Laut bei offen: das Wort im normalen Satz sprechen lassen. Ein Bild wird falsch benannt: das Wort sagen und erst dann sortieren."
+  }
  },
  "blaetter": []
 }

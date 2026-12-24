@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Beziehungen zwischen Absicht, Satzart und Wirkung an Bitten untersuchen",
+  "grobziel": "Dieselbe Bitte in verschiedenen Satzarten formulieren und die Wirkungen vergleichen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
    ],
    "kb": "Sprache und Sprachgebrauch untersuchen",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "Beziehungen zwischen Absicht, sprachlichen Merkmalen und Wirkungen"
+    "id": "th26-d-experimentieren",
+    "t": "Sätze umstellen und sprachliche Wirkungen entdecken"
    }
   },
   "grobziel2": "Beim Bitten die Wirkung der eigenen Redeweise auf andere wahrnehmen und reflektieren",
@@ -174,7 +174,7 @@
      1,
      2
     ],
-    "lehrer": "Teilt sechs Gruppen ein, gibt jeder die sechs Satzstreifen und das Forscherblatt.\nSagt: „Setzt das Zeichen, bestimmt die Satzart. Legt dann die Streifen von ‚sehr schroff‘ bis ‚sehr freundlich‘.“\nBetont: „Es gibt keine einzig richtige Reihenfolge. Begründet.“\nLässt eine Gruppe jeden Satz laut in zwei Tonlagen sprechen.\nPinnt mit zwei Gruppen ein gemeinsames Thermometer an die Wand.",
+    "lehrer": "Teilt sechs Vierergruppen ein, gibt jeder die sechs Satzstreifen und das Forscherblatt.\nSagt: „Setzt das Zeichen, bestimmt die Satzart. Legt dann die Streifen von ‚sehr schroff‘ bis ‚sehr freundlich‘.“\nBetont: „Es gibt keine einzig richtige Reihenfolge. Begründet.“\nLässt eine Gruppe jeden Satz laut in zwei Tonlagen sprechen.\nPinnt mit zwei Gruppen ein gemeinsames Thermometer an die Wand.",
     "kinder": "Sprechen die Sätze, setzen Punkt, Fragezeichen oder Ausrufezeichen und nennen die Satzart.\nOrdnen auf dem Tisch: „Fenster zu!“ eher schroff, „Könntest du bitte …?“ eher freundlich.\nStreiten: „‚Mir ist kalt‘ kann freundlich oder genervt klingen.“\nSprechen denselben Satz streng und freundlich.",
     "medien": [
      {
@@ -230,7 +230,7 @@
      "pa",
      "ga"
     ],
-    "ort": "im Schulhaus",
+    "ort": "am Platz",
     "methoden": [
      "Partnerinterview",
      "Recherche"
@@ -238,8 +238,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Erklärt: „Jedes Paar fragt drei Kinder der Klasse: ‚Wie bittest du um Ruhe?‘ und ‚Welche Bitte ärgert dich?‘“\nTeilt jedem Paar die zwei Antwortzettel der Erwachsenen mit, die vorher gesammelt wurden.\nRegel: „Wer nicht antworten mag, sagt ‚Weiter‘. Ihr notiert nur, was gesagt wird, ohne Namen.“\nStoppt nach 10 Minuten und lässt ergänzen.",
-    "kinder": "Befragen zu zweit andere Kinder. Eines fragt, eines schreibt, beim nächsten Kind wechseln sie.\nLesen die Zettel der Erwachsenen und notieren sie mit.\nTragen ein, welche Sätze oft kommen und welche ärgern.",
+    "lehrer": "Erklärt: „Jedes Paar fragt drei Kinder: ‚Wie bittest du um Ruhe?‘ und ‚Welche Bitte ärgert dich?‘“\nTeilt die Klasse: Sechs Paare sitzen und antworten, sechs gehen herum. Nach 6 Minuten wird getauscht.\nRegel: „Wer nicht antworten mag, sagt ‚Weiter‘. Ihr notiert nur, was gesagt wird, ohne Namen.“\nLegt danach jeder Gruppe die zwei Antwortzettel der Erwachsenen hin und lässt 4 Minuten eintragen.",
+    "kinder": "Gehen zu zweit herum oder bleiben als Antwortende sitzen. Eines fragt, eines schreibt, beim nächsten Kind wechseln sie.\nTauschen nach 6 Minuten die Rollen.\nLesen die Zettel der Erwachsenen und notieren sie mit.\nVergleichen: Welche Sätze kommen oft, welche ärgern?",
     "medien": [
      {
       "typ": "blatt",
@@ -247,7 +247,12 @@
      },
      {
       "typ": "frei",
-      "name": "2 Antwortzettel von Erwachsenen, als Kopie für jede Gruppe"
+      "name": "2 Antwortzettel von Erwachsenen, je Gruppe kopiert"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
      }
     ],
     "kommentar": "Die Kinder sammeln echte Sätze aus ihrem Alltag. So wird die Wirkung nicht behauptet, sondern erfragt.",
@@ -257,7 +262,7 @@
      "Befragt drei Kinder und schreibt ihre Sätze auf.",
      "Zu zweit",
      "Fragen auf dem Blatt",
-     "Fertig, wenn drei Befragungen und die Erwachsenenzettel notiert sind.",
+     "Fertig, wenn drei Befragungen und beide Erwachsenenzettel notiert sind.",
      "Vergleicht mit dem Nachbarpaar.",
      "Aufgabe 2"
     ],
@@ -319,7 +324,7 @@
      4,
      5
     ],
-    "lehrer": "Gibt jeder Gruppe eine Absichtskarte und zwei Adressatenkarten.\nSagt: „Spielt dieselbe Bitte zweimal. Die anderen raten: An wen ging sie? Ist sie angekommen?“\nSetzt sich zu den Basis-Kindern und übt mit ihnen die Sätze.\nLässt jede Gruppe eine Szene zeigen.",
+    "lehrer": "Gibt jeder Gruppe eine Absichtskarte und zwei Adressatenkarten mit Personen. Die Karte Gefahr bleibt vorn.\nSagt: „Spielt dieselbe Bitte zweimal. Die anderen raten: An wen ging sie? Ist sie angekommen?“\nSetzt sich zu den Basis-Kindern und übt mit ihnen die Sätze.\nLässt jede Gruppe eine Szene zeigen.",
     "kinder": "Planen die zwei Szenen mit den Rollen Sprecher, Gegenüber, Beobachter.\nSpielen und ändern die Satzart je nach Gegenüber.\nRaten bei den anderen und begründen.\nWer mag, erfindet ein Missverständnis: „Kannst du das Fenster zumachen?“ „Ja.“ (und bleibt sitzen)",
     "medien": [
      {
@@ -346,7 +351,7 @@
      "Adressaten- und Absichtskarten, Thermometer an der Wand",
      "Fertig, wenn beide Sätze auf dem Blatt stehen und einmal geübt sind.",
      "Die Klasse rät Adressat und ob die Bitte ankommt.",
-     "Aufgaben 3 und 4"
+     "Aufgaben 3 bis 5, Erweitert auch Aufgabe 6"
     ],
     "teile": [
      {
@@ -374,12 +379,12 @@
      1,
      5
     ],
-    "lehrer": "Fragt: „Was kann ‚Mir ist kalt‘ alles bedeuten?“\nTeilt Zettel aus: „Schreibe eine Aussage, die eigentlich eine Bitte ist.“\nSammelt drei Beispiele vor und fragt: „Woher weiß ich, was gemeint ist?“",
-    "kinder": "Nennen: Bericht, Bitte, Beschwerde.\nSchreiben ein Beispiel, etwa „Mein Stift ist leer.“\nAntworten: „An Stimme, Gesicht und an der Situation.“",
+    "lehrer": "Fragt: „Was kann ‚Mir ist kalt‘ alles bedeuten?“\nSagt: „Löst jetzt die letzte Aufgabe auf eurem Blatt.“\nSammelt drei Beispiele ein, liest sie ohne Namen vor und fragt: „Woher weiß ich, was gemeint ist?“",
+    "kinder": "Nennen: Bericht, Bitte, Beschwerde.\nSchreiben ein Beispiel auf das Blatt, etwa „Mein Stift ist leer.“\nAntworten: „An Stimme, Gesicht und an der Situation.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Zettel"
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Das eigene Beispiel zeigt, ob die Trennung von Satzart und Absicht verstanden ist.",
@@ -387,7 +392,7 @@
    }
   ],
   "material": "Je Kind: Blatt „Forscherprotokoll Bitten“, Bleistift\n2 kurze Zettel von Erwachsenen der Schule, je Gruppe kopiert\n1 Wandplakat mit senkrechtem Thermometer, Klebestreifen\nZettel für das Exit-Ticket, Tafel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Satzart und Absicht sind nicht dasselbe. Eine Bitte kann als Aufforderung, Frage, Aussage oder Ausruf kommen.\n– Es gibt keine einzig richtige Höflichkeitsordnung. Gewohnheiten in Familien sind verschieden, das wird nicht bewertet.\n– Stimme, Gesicht, Adressat und Situation gehören zur Wirkung dazu.\nDifferenzierung\n– Basis: drei Satzarten, drei Streifen auf dem Thermometer, Sätze vom Blatt lesen.\n– Erweitert: Ausruf und Doppeldeutigkeit, Nachfrage in der Befragung, Missverständnis mit besserer Form.\nWenn die Zeit knapp wird\n– Befragung nur zwei Kinder. Von den Szenen nur drei Gruppen zeigen lassen.\nSicherheit\n– Fenster nur kippen oder von der Lehrkraft öffnen lassen. Beim Befragen im Klassenraum oder auf dem Flur davor bleiben.",
+  "notizen": "Organisation\n– Sechs Vierergruppen aus je zwei Paaren. Befragt wird in zwei Hälften, damit immer jemand antworten kann.\n– Die Befragung bleibt im Klassenraum oder auf dem Flur direkt davor.\n– Gewohnheiten aus Familien werden nicht bewertet.\nErwartete Ergebnisse\n– „Fenster zu!“ liegt meist unten, „Könntest du bitte …?“ meist oben. „Mir ist kalt“ wird verschieden eingeordnet.\nPlan B\n– Befragung nur mit zwei Kindern, von den Szenen nur drei Gruppen zeigen.\n– Fällt das Fenster aus, die Lehrkraft sagt „Die Tafel ist voll.“\nSicherheit\n– Das Fenster öffnet und kippt nur die Lehrkraft.",
   "sachanalyse": "Satzarten und Absichten\n– Die Satzarten unterscheiden sich in Aufbau, Schlusszeichen und Absicht [[gsg 106]]\n– Am Ende einer Aufforderung steht ein Punkt, bei großem Nachdruck ein Ausrufezeichen [[gsg 112]]\n– Meist beginnt die Aufforderung mit der Befehlsform, ohne direkte Anrede steht die Grundform am Ende wie bei „Bei Rot anhalten!“ [[gsg 112]]\n– Mit dem Ausrufesatz zeigt man Verwunderung oder Bewunderung [[gsg 113]]\n– Kleine Wörter wie aber, so oder ja verstärken, so kann jede Satzart zum Ausruf werden [[gsg 113]]\nFragen und Aussagen\n– Bei Entscheidungsfragen steht die Verbform meist vorn, die Antwort ist zum Beispiel Ja, Nein oder vielleicht [[gsg 108]]\n– Feststellungen stehen im Aussagesatz, der in unserer Sprache am häufigsten ist [[gsg 107]]\n– Jeder Ausrufesatz endet mit einem Ausrufezeichen [[gsg 132–133]]",
   "lernvoraussetzungen": "Die Kinder kennen die vier Satzarten mit ihren Zeichen, arbeiten in Gruppen mit Rollen und haben schon andere befragt. Kurze Rollenspiele sind ihnen vertraut.",
   "lv": {
@@ -614,7 +619,44 @@
     "art": "text",
     "text": "Zeichen und Satzart:\nFenster zu! Aufforderung\nMach das Fenster zu. oder ! Aufforderung\nMachst du das Fenster zu? Frage\nKönntest du bitte das Fenster zumachen? Frage\nMir ist kalt. Aussage\nIst das kalt hier! oder ? Ausruf oder Frage\n\nIn allen sechs Fällen kann die Absicht sein: Das Fenster soll zu."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein kleines Wort dazu",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    5
+   ],
+   "lehrer": "Legt den Streifen „Mach das Fenster zu“ aus. Schreibt daneben: bitte, mal, doch, endlich.\nSagt: „Setzt je ein Wort in den Satz und sprecht ihn. Bei welchem wird er freundlicher, bei welchem schärfer? Ändert sich die Satzart?“\nFragt am Schluss: „Kann ‚bitte‘ auch unfreundlich klingen?“",
+   "kinder": "Probieren die vier Fassungen mit verschiedener Stimme aus.\nStellen fest: „Endlich“ klingt vorwurfsvoll, die Satzart bleibt Aufforderung.\nSprechen „Mach bitte das Fenster zu“ genervt und hören: Das Wort allein macht es nicht höflich.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Satzstreifen Fenster"
+    }
+   ],
+   "kommentar": "Ein einziges Wort wird verändert, alles andere bleibt gleich. So lässt sich die Wirkung sauber zuordnen. Die Reserve lohnt sich, wenn nur wenige Gruppen ihre Szene zeigen wollten."
+  },
+  "dida": {
+   "exemplar": "Die Bitte, das Fenster zu schließen, steht für alles, was man mit Sprache erreichen will. Dieselbe Absicht passt in jede Satzart, und die Wahl entscheidet mit, wie das Gegenüber reagiert. Das gilt für Entschuldigungen, Einladungen und Beschwerden genauso.",
+   "gegenwart": "Viertklässler bitten Mitschüler um Ruhe, leihen Stifte und verhandeln, wer mitspielen darf. Sie kennen den Ärger über ein schroffes „Weg da!“ und den Witz, auf „Kannst du …?“ nur „Ja“ zu sagen.",
+   "zukunft": "Die Trennung von Form und Absicht trägt das Schreiben von Briefen und Anfragen, das Verstehen von Ironie und das Gespräch mit Erwachsenen an weiterführenden Schulen.",
+   "struktur": "Vier Größen wirken zusammen: die Absicht, die Satzform, Stimme und Gesicht sowie die Beziehung zum Gegenüber in einer Situation. Ändert sich eine davon, kann derselbe Satz höflich, genervt oder dringend wirken.",
+   "zugang": "Ein geöffnetes Fenster und der Satz „Hier zieht es“ lösen eine Handlung aus, obwohl niemand um etwas gebeten wurde. Die Kinder haben den Widerspruch gerade selbst ausgeführt und können ihn untersuchen.",
+   "reduktion": "Untersucht wird nur das Bitten. Wörtliche Rede, Satzglieder und Zeichensetzung im Satzinnern bleiben weg. Eine feste Höflichkeitsordnung gibt es bewusst nicht, weil Gewohnheiten verschieden sind. Das Thermometer ist ein Bild zum Vergleichen und misst nichts.",
+   "methodik": "Erst ordnen die Gruppen feste Sätze, dann erfragen sie echte, dann formulieren sie selbst. So wächst die Freiheit schrittweise. Die Befragung liefert Sätze, die niemand im Buch erfunden hat. Ein Merkblatt mit höflichen Wendungen läge näher, ließe aber Situation und Stimme außen vor.",
+   "diff": "Alle setzen Zeichen, befragen, spielen und schreiben die Schlussaufgabe. Basis arbeitet mit drei Satzarten, drei Streifen und zwei bekannten Gegenübern. Erweitert spricht jeden Satz in zwei Stimmungen, fragt nach Gründen und baut ein Missverständnis. Die Lehrkraft wählt nach der Thermometerrunde, wer das Missverständnis übernimmt.",
+   "schwierig": "Gruppen streiten um die richtige Reihenfolge: beide Sprechweisen vorführen und beide Plätze mit Begründung stehen lassen. Befragte erzählen von Ärger mit bestimmten Personen: an die Regel ohne Namen erinnern. Jede Frage gilt als höflich: „Bist du endlich fertig?“ sprechen lassen."
+  }
  },
  "blaetter": [
   {
@@ -717,15 +759,20 @@
        ""
       ],
       [
-       "Erwachsene",
+       "Erwachsene Person 1",
+       "",
+       ""
+      ],
+      [
+       "Erwachsene Person 2",
        "",
        ""
       ]
      ],
-     "zl": 5,
+     "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 17,
+     "zh": 15,
      "breiten": "inhalt",
      "linien": "alle"
     },
@@ -760,6 +807,14 @@
      "lin": "4",
      "loesung": "„Kannst du mir den Stift geben?“ „Ja.“ Er gibt ihn nicht. Besser: „Gib mir bitte den Stift.“",
      "niveau": 3
+    },
+    {
+     "anw": "**Zum Schluss:** Schreibe eine Aussage, die eigentlich eine Bitte ist. Woran merkt man, was gemeint ist?",
+     "loesung": "Zum Beispiel: „Mein Stift ist leer.“ Man merkt es an der Lage, an der Stimme und am Blick.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

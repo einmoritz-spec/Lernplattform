@@ -141,17 +141,17 @@
      1,
      3
     ],
-    "lehrer": "Gibt jedem Paar 3 Zettel „nötig“ und 3 Zettel „unnötig“ mit Klebestreifen.\nLegt die Regeln fest: Wir bleiben zusammen, flüstern, schalten auf dem Gang nichts selbst.\nFührt die Klasse auf fester Route: Klassenraum, Flur, Waschraum mit Vorraum. Lässt an jeder Station 2 Minuten suchen.\nFragt an jeder Station zwei Paare: „Warum habt ihr so geklebt?“ und zeigt auf einen zweifelhaften Fall: „Braucht man das wirklich nie?“",
+    "lehrer": "Gibt jedem Paar 3 Zettel „nötig“ und 3 Zettel „unnötig“ mit Haftstreifen.\nLegt die Regeln fest: Wir bleiben zusammen, flüstern, schalten auf dem Gang nichts selbst. Zettel kleben an Wand oder Tür, nie an Lampen und Heizkörper.\nFührt die Klasse auf fester Route: Klassenraum, Flur, Vorraum mit den Waschbecken. Lässt an jeder Station 2 Minuten suchen.\nFragt an jeder Station zwei Paare: „Warum habt ihr so geklebt?“ und zeigt auf einen zweifelhaften Fall: „Braucht man das wirklich nie?“\nSammelt am Ende die Zettel wieder ein.",
     "kinder": "Gehen zu zweit mit ihren Zetteln.\nSuchen an jeder Station Lampen, Geräte, Fenster und Heizkörper.\nKleben „nötig“ oder „unnötig“ daneben und flüstern sich den Grund zu.\nAntworten: „Im Waschraum ist kein Fenster, da muss Licht an sein.“",
     "medien": [
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Detektivzettel nötig und unnötig"
+      "name": "Detektivzettel"
      },
      {
       "typ": "frei",
-      "name": "24 Klebestreifen-Röllchen oder ablösbare Haftnotizen"
+      "name": "72 Haftstreifen für die Zettel"
      }
     ],
     "kommentar": "Am echten Ort müssen die Kinder entscheiden statt Regeln aufzusagen. Der gemeinsame Gang sichert die Aufsicht, und die Zettel zeigen, wo sich Paare uneinig sind.",
@@ -288,7 +288,7 @@
    }
   ],
   "material": "Klassenraum mit Lampen, Beamer oder Computer, Kippfenster und Heizung\n12 Blatt A5-Karton, dicke Filzstifte, Klebeknete oder Malerkrepp\nAblösbare Haftstreifen für 72 Detektivzettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Strom und Wärme kann man sparen, ohne zu frieren oder im Dunkeln zu sitzen, wenn jemand darauf achtet.\n– Beurteilt wird immer die Lage: Wer braucht das gerade?\nDifferenzierung\n– Basis: klare Fälle, Schild mit Zeichen und zwei Wörtern.\n– Erweitert: knifflige Fälle mit Begründung, eigener Satz mit „weil“.\nSicherheit\n– Kinder betätigen nur Lichtschalter und Gerätetasten im Klassenraum. Keine Stecker ziehen, Fenster und Thermostat bedient die Lehrkraft.\n– Schilder nicht an Heizkörper, Lampen oder Fluchtzeichen hängen.\nDie Woche danach\n– Schilder aufhängen und am Freitag die Striche mit dem Zählteam vergleichen: An welchem Tag und wobei gab es die meisten? Kein Kind wird für Striche verantwortlich gemacht.\n– Nach außen nur ansagen, was beobachtet wurde. Wie viel Strom gespart ist, lässt sich so nicht messen.\nWenn die Zeit knapp wird\n– Den Waschraum beim Lerngang weglassen.",
+  "notizen": "Plan B\n– Zeit knapp: den Waschraum beim Lerngang weglassen.\n– Nachbarklassen dürfen nicht gestört werden: nur Klassenraum und eigenen Flur prüfen.\nErwartete Ergebnisse\n– Klar unnötig: Licht in leeren hellen Räumen, Beamer ohne Nutzung, offenes Fenster über voller Heizung. Strittige Fälle gelten mit passendem Grund.\nSicherheit\n– Kinder betätigen nur Lichtschalter und Gerätetasten im Klassenraum. Keine Stecker ziehen, Fenster und Thermostat bedient die Lehrkraft.\n– Schilder nicht an Heizkörper, Lampen oder Fluchtzeichen hängen.\nDie Woche danach\n– Schilder aufhängen und am Freitag die Striche vergleichen: Wann und wobei gab es die meisten? Kein Kind wird für Striche verantwortlich gemacht.\n– Wie viel Strom gespart ist, lässt sich so nicht messen. Nur Beobachtetes berichten.",
   "sachanalyse": "Im Schulalltag sparen\n– Licht ausschalten und Geräte ganz ausschalten statt sie im Stand-by zu lassen spart Energie [[vzstrom]]\n– Kurz lüften und die Heizung herunterdrehen spart ebenfalls Energie [[uiukw]]\n– LED-Lampen brauchen bis zu 90 Prozent weniger Strom als Glühlampen [[vzstrom]]\n– Wer Wäsche an der Luft trocknet, spart Energie [[vzgeld]]\nWoher Strom und Wärme kommen\n– Lampen wandeln elektrische Energie in Licht und Wärme um [[leies]]\n– Wird Kohle, Erdgas oder Mineralöl zu Strom und Wärme, entstehen Treibhausgase, vor allem Kohlendioxid [[uiuhg]]\n– Auch Solarzellen und Windräder brauchen Rohstoffe, darum bleibt Sparen wichtig [[haase20 135–136]]\nSparen als Gewohnheit\n– Als Energiedetektive suchen Kinder Stellen wie unnötiges Licht oder ein offenes Fenster bei laufender Heizung [[haase20 137]]\n– Ein wechselndes Energieteam achtet danach regelmäßig darauf und berichtet [[haase20 137]]\n– Gewohnte Sätze wie „Energie sparen“ dürfen die Kinder benutzen und nach und nach erweitern [[hadenfeldt18 113]]",
   "lernvoraussetzungen": "Die Kinder kennen Lichtschalter, Geräte und Heizung aus dem Alltag und haben schon gehört, dass man Strom sparen soll. Sie können zu zweit arbeiten und kurze Sätze schreiben. Ein Gang durchs Schulhaus braucht bekannte Gehregeln.",
   "lv": {
@@ -404,7 +404,7 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Letzter macht das Licht aus!",
+      "v": "Letzter macht Licht aus!",
       "r": "",
       "bild": "zeichen:gut"
      },
@@ -419,19 +419,19 @@
       "bild": "zeichen:wind"
      },
      {
-      "v": "Fenster auf? Sag es, damit die Heizung zugedreht wird.",
+      "v": "Erst Heizung zu, dann Fenster!",
       "r": "",
-      "bild": "zeichen:sprechen"
+      "bild": "zeichen:nein"
      },
      {
-      "v": "Ganz ausschalten, nicht nur schlafen schicken!",
+      "v": "Fertig? Ganz ausschalten!",
       "r": "",
-      "bild": "zeichen:gut"
+      "bild": "zeichen:ja"
      },
      {
-      "v": "Dunkel hier? Licht an. Beim Gehen aus!",
+      "v": "Beim Gehen Licht aus!",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": "zeichen:pfeil"
      }
     ]
    },
@@ -477,7 +477,41 @@
     "art": "text",
     "text": "Leseecke: Licht an ist in Ordnung, wenn man dort sonst schlecht sieht. Oder die Leseecke ans Fenster stellen.\nWaschraum ohne Fenster: Licht an, solange jemand drin ist. Beim Gehen aus.\nPause am grauen Tag: Licht aus, denn niemand braucht es.\nStickige Luft: Ja, lüften ist nötig. Heizung zudrehen, Fenster kurz und weit öffnen, dann wieder schließen."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ohne Worte erwischt",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Flüstert einem Paar eine Szene ins Ohr, zum Beispiel: „Ihr lüftet bei voller Heizung und geht weg.“ Oder: „Ihr lest im Hellen mit Lampe.“\nFragt danach: „Was war unnötig? Wie geht es, ohne zu frieren oder schlecht zu sehen?“",
+   "kinder": "Ein Paar spielt stumm, die anderen raten.\nSchlagen vor: „Heizung zu, kurz lüften.“ „Lampe aus, ans Fenster setzen.“",
+   "medien": [],
+   "kommentar": "Die Kinder beurteilen neue Fälle ohne den gewohnten Ort und müssen zu jedem eine Lösung nennen, die niemandem etwas wegnimmt. Lohnt sich, wenn die Schilder früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Licht im leeren Raum und Fenster über der heißen Heizung stehen für jede Nutzung, die gerade niemandem dient. An diesen Fällen lernen die Kinder eine Prüffrage, die auch beim Wasserhahn oder beim Ladekabel passt: Wer braucht das jetzt?",
+   "gegenwart": "Die Kinder sitzen täglich in Räumen, in denen Lampen, Beamer und Heizung laufen. Sie hören zu Hause „Mach das Licht aus“, oft ohne Grund. Im Schulhaus fühlt sich häufig niemand zuständig, und genau dort können sie selbst hinschauen.",
+   "zukunft": "Wer eine Lage prüft, bevor er schaltet, hat eine Grundlage für den späteren Umgang mit Rohstoffen und Klima. Der Dienstplan übt außerdem, eine Aufgabe für alle verlässlich zu übernehmen und das Ergebnis nach einer Woche anzuschauen.",
+   "struktur": "Unnötig ist etwas erst im Verhältnis zu einem Zweck: Dieselbe Lampe ist im Waschraum ohne Fenster nötig und im hellen Klassenraum nicht. Beim Lüften stehen frische Luft und Wärme gegeneinander. Gespart wird dort, wo der Zweck auch mit weniger erreicht wird.",
+   "zugang": "Eine übertriebene Pausenszene lässt jedes Kind etwas entdecken und „Stopp“ rufen. Danach geht es an die echten Orte, an denen die Antwort nicht mehr so eindeutig ist. Fälle wie die dunkle Leseecke machen aus der Regel eine Frage.",
+   "bildung": "Die Kinder erfahren, dass Strom und Wärme nicht einfach da sind und dass ihr Hinschauen etwas ändert. Bildungsziel ist, abzuwägen statt nur zu verbieten, und Verantwortung im Schulhaus zu übernehmen, ohne andere bloßzustellen.",
+   "reduktion": "Ausgewählt sind Licht, Geräte, Heizung und Fenster. Kilowattstunden, Kosten und Kraftwerke bleiben weg, weil Zweitklässler die Zahlen nicht deuten können. „Das braucht Energie“ genügt; wie viel gespart wird, behauptet die Stunde nicht, denn das wird nicht gemessen.",
+   "lernaufgabe": "„Seid Energiedetektive: Entscheidet an jedem Ort, ob das Licht, das Gerät oder das offene Fenster gerade nötig ist, und erklärt euren Zettel.“ Weil beide Zettel möglich sind, muss das Paar einen Grund finden. Uneinige Fälle tragen das Gespräch.",
+   "methodik": "Der Lerngang kommt vor den Schildern, damit jedes Schild eine wirklich gesehene Stelle meint. Die Klasse geht zusammen, weil die Aufsicht sonst nicht gesichert ist und an jeder Station verglichen werden kann. Ein Dienstplan folgt auf die Schilder, denn ein Schild allein schaltet nichts aus.",
+   "diff": "Alle prüfen, kleben, gestalten ein Schild und haben einen Platz im Energieteam. Basis sucht eindeutige Fälle und übernimmt zwei Wörter von der Ideenkarte. Erweitert entscheidet die kniffligen Fälle und schreibt den Grund dazu. Gewechselt wird, sobald ein Paar sicher mit „weil“ antwortet.",
+   "schwierig": "Kinder erklären alles für unnötig: fragen, wer das gerade braucht. Ein Paar verrät eine andere Klasse als „Verschwender“: Zettel gelten dem Ort, Namen werden nicht notiert. Das Energieteam vergisst seinen Dienst: den Plan neben die Tür hängen und die Frage in den Tagesschluss aufnehmen.",
+   "momente": "Beim Kleben: Nennt das Paar einen Grund, der zur Lage passt? Bei den kniffligen Fällen: Wägt das Kind ab, etwa Licht an, solange jemand drin ist? Beim Schild: Sagt es eine Handlung, die jemand ausführen kann? Die Schlussfrage zeigt, ob Sparen als Verzicht missverstanden wird."
+  }
  },
  "blaetter": []
 }

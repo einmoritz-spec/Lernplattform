@@ -157,8 +157,9 @@
     "kinder": "Raten die Gefühle und beschreiben, was sie sehen, zum Beispiel „Deine Schultern hängen“.\nProbieren alle gleichzeitig Haltungen aus und bleiben beim Klatschen stehen wie ein Foto.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Gefühlskarten: froh, stolz, aufgeregt, erschrocken, traurig, wütend, erleichtert"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gefühlskarten"
      }
     ],
     "kommentar": "Die Kinder erleben zuerst am eigenen Körper, dass man Gefühle ohne Worte zeigen kann. Die Frage „Woran siehst du das?“ lenkt den Blick auf Gesicht und Körper.",
@@ -180,19 +181,30 @@
      3,
      4
     ],
-    "lehrer": "Liest die Geschichte „Der rote Drachen“ vor:\n1. Tom bekommt von Oma einen roten Drachen. Er packt ihn aus.\n2. Auf der Wiese steigt der Drachen hoch in den Himmel. Seine Schwester Lea schaut zu.\n3. Ein Windstoß reißt an der Schnur. Der Drachen hängt oben im Baum.\n4. Oma holt den Drachen mit einem langen Besen herunter. Er ist heil.\nFragt: „Wie fühlt sich Tom am Anfang, wie bei dem Baum?“\nBaut mit zwei Kindern ein Foto vor: Ein Regiekind fragt „Darf ich dich formen?“ und stellt Arme und Gesicht ein. Tippt eine Figur an.\nErklärt die Regeln: stumm, still stehen, fragen vor dem Berühren.",
+    "lehrer": "Liest die Geschichte „Der rote Drachen“ langsam vor und zeigt nach jedem Teil auf die Gefühlskarten.\nFragt: „Wie fühlt sich Tom am Anfang, wie bei dem Baum?“\nBaut mit zwei Kindern ein Foto vor: Ein Regiekind fragt „Darf ich dich formen?“ und stellt Arme und Gesicht ein. Tippt eine Figur an.\nErklärt die Regeln: stumm, still stehen, fragen vor dem Berühren.",
     "kinder": "Hören zu und nennen Gefühle mit Begründung, zum Beispiel „Tom ist erschrocken, weil der Drachen weg ist“.\nBeobachten das Vormachen, sagen, was das Regiekind tun darf, und helfen, einen Gedankensatz zu finden: „Ich bin so stolz!“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Geschichte „Der rote Drachen“ zum Vorlesen"
+      "name": "2 Kinder zum Vormachen"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschichte zum Vorlesen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
       "name": "Gefühlskarten an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regeln und Rollen"
      }
     ],
-    "kommentar": "Das Vormachen zeigt den Ablauf genau, bevor die Gruppen allein arbeiten. Die Frage zur Begründung verbindet das Gefühl mit der Stelle im Text.",
+    "kommentar": "Am vorgemachten Foto sehen die Kinder den ganzen Ablauf, bevor sie allein arbeiten. Die Frage nach Tom beim Baum bindet jedes Gefühl an eine Stelle der Geschichte.",
     "kommentarAp": "Die Klasse gibt Anweisungen mit, so fühlen sich auch zurückhaltende Kinder beteiligt, ohne spielen zu müssen. Die Regel „erst fragen“ schützt jedes Kind."
    },
    {
@@ -212,8 +224,8 @@
      2,
      5
     ],
-    "lehrer": "Teilt die Gruppen ein, jede Gruppe zieht eine Szenenkarte. Verteilt Rollen und Rollenblatt.\nSagt: „Zuerst überlegt jedes Kind allein, dann baut ihr zusammen.“\nGeht herum und fragt: „Woran sieht man, dass du erschrocken bist?“ und „Was denkst du, wenn ich dich antippe?“\nGibt leise Gruppen einen Platz an der Seite.",
-    "kinder": "Lesen ihre Szenenkarte, besetzen die Figuren und das Regiekind.\nFüllen ihr Rollenblatt aus, bauen das Standbild, probieren zwei Haltungen und wählen die bessere.\nÜben das Antippen: Jede Figur sagt einen Satz in der Ich-Form.",
+    "lehrer": "Teilt sechs Vierergruppen ein, jede zieht eine Szenenkarte. Die Szenen 3 und 4 gibt es doppelt. Verteilt Rollen und Rollenblatt.\nSagt: „Lies deine Karte. Schreibe zuerst allein das Gefühl auf. Wer Regie führt, den Drachen oder den Baum spielt, schreibt über Tom.“\nNach 5 Minuten: „Jetzt baut ihr euer Foto. Probiert zwei Haltungen.“\nGeht herum und fragt: „Woran sieht man, dass du erschrocken bist?“ und „Was denkst du, wenn ich dich antippe?“\nNach 20 Minuten: „Schreibt nun Aufgabe 3 und 4, dann probt noch einmal.“",
+    "kinder": "Lesen ihre Szenenkarte und besetzen Figuren und Regiekind.\nFüllen Aufgabe 1 und 2 auf dem Rollenblatt aus.\nBauen das Standbild, probieren zwei Haltungen und wählen die bessere.\nÜben das Antippen: Jede Figur sagt einen Satz in der Ich-Form, Drachen und Baum dürfen einen Laut machen.\nSchreiben Gedankensatz und Begründung auf und proben noch einmal.",
     "medien": [
      {
       "typ": "blatt",
@@ -239,16 +251,26 @@
       "name": "Lautstärke"
      }
     ],
-    "kommentar": "Vier Szenen derselben Geschichte geben jeder Gruppe eine eigene Aufgabe und zeigen später den Gefühlsverlauf. Das Rollenblatt sorgt dafür, dass jedes Kind über seine Figur nachdenkt, bevor es spielt.",
+    "kommentar": "Erst allein über die Figur nachdenken, dann bauen: So bringt jedes Kind eine eigene Idee in die Gruppe mit. Zwei Haltungen zu probieren zwingt zum Auswählen.",
     "kommentarAp": "Die Rollen sind fest verteilt, so hat jedes Kind eine sichtbare Aufgabe. Wer nicht spielen möchte, wird Regiekind und gehört trotzdem dazu.",
     "auftrag": [
      "28 Minuten",
      "Baut zu eurer Szenenkarte ein Standbild und übt euren Gedankensatz.",
-     "In der Gruppe, ein Kind führt Regie.",
+     "In der Vierergruppe, ein Kind führt Regie.",
      "Gefühlswörter auf dem Rollenblatt, Gefühlskarten an der Tafel",
      "Fertig, wenn alle Figuren stillstehen und jede Figur einen Satz sagen kann.",
      "Das Regiekind tippt jede Figur an und prüft, ob Gesicht, Körper und Satz zusammenpassen.",
      "Szenenkarte und Rollenblatt „Meine Figur“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Figur mit Vormachen durch das Regiekind: Gefühlskarte aussuchen, nachmachen, Satz mit „Ich bin …“. Auf dem Blatt Aufgabe 1 bis 3."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Regiekind: lenkt nur durch Vormachen und Fragen und achtet darauf, wer zu wem schaut. Auf dem Blatt auch Aufgabe 4 mit „weil“."
+     }
     ]
    },
    {
@@ -284,19 +306,20 @@
      2,
      3
     ],
-    "lehrer": "Ruft die Gruppen in der Reihenfolge der Geschichte auf und zählt „drei, zwei, eins, Foto!“.\nFragt das Publikum: „Wie fühlt sich diese Figur? Woran siehst du das?“\nLässt danach jede Figur nach dem Antippen ihren Satz sagen.\nHängt die vier Szenenkarten nebeneinander: „Wie ändert sich Toms Gefühl?“",
-    "kinder": "Stellen ihr Standbild.\nDas Publikum vermutet Gefühle und nennt Hinweise, zum Beispiel „Die Augen sind weit offen“.\nDie Figuren sprechen ihren Gedankensatz. Die Kinder beschreiben den Weg von froh über erschrocken zu erleichtert.",
+    "lehrer": "Ruft die sechs Gruppen in der Reihenfolge der Geschichte auf und zählt „drei, zwei, eins, Foto!“.\nFragt das Publikum: „Wie fühlt sich diese Figur? Woran siehst du das?“\nLässt danach jede Figur nach dem Antippen ihren Satz sagen.\nVergleicht die beiden Gruppen mit derselben Szene: „Was zeigt das eine Foto anders?“\nHängt die vier Szenenkarten nebeneinander: „Wie ändert sich Toms Gefühl?“",
+    "kinder": "Stellen ihr Standbild.\nDas Publikum vermutet Gefühle und nennt Hinweise, zum Beispiel „Die Augen sind weit offen“.\nDie Figuren sprechen ihren Gedankensatz. Die Kinder beschreiben den Weg von froh über erschrocken zu erleichtert.\nVergleichen zwei Fotos derselben Szene, zum Beispiel „Bei euch schaut Lea zu Tom, bei uns zum Baum“.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "vier Szenenkarten an der Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gefühlskarten"
      }
     ],
-    "kommentar": "Erst raten die Zuschauer, dann sprechen die Figuren. So zeigt sich, ob Mimik und Haltung ohne Worte verständlich sind. Die Reihe der vier Bilder macht die Handlung und den Gefühlsverlauf sichtbar.",
+    "kommentar": "Erst raten die Zuschauer, dann sprechen die Figuren, so zeigt sich, ob das Bild allein verständlich war. Die doppelten Szenen zeigen, dass es mehrere passende Lösungen gibt.",
     "kommentarAp": "Jede Gruppe bekommt Applaus und nur beschreibende Rückmeldungen. Kinder mit wenig Selbstvertrauen zeigen gemeinsam mit anderen und sprechen nur einen kurzen Satz."
    },
    {
@@ -313,17 +336,17 @@
     "tz": [
      4
     ],
-    "lehrer": "Setzt sich neben den „heißen Stuhl“ und bittet ein freiwilliges Kind, Tom zu sein.\nSammelt Fragen: „Tom, was hast du gedacht, als der Drachen weg war? Was wünschst du dir jetzt?“\nHilft bei Bedarf als Hilfs-Ich mit einem leisen Satzanfang.",
+    "lehrer": "Setzt sich neben den „heißen Stuhl“ und bittet ein freiwilliges Kind, Tom zu sein.\nSammelt zuerst Fragen aus der Klasse, zum Beispiel: „Tom, was hast du gedacht, als der Drachen weg war? Was wünschst du dir jetzt?“\nHilft bei Bedarf als Hilfs-Ich mit einem leisen Satzanfang.",
     "kinder": "Ein Kind antwortet als Tom in der Ich-Form. Die anderen fragen und überlegen, ob die Antworten zur Geschichte passen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Stuhl in der Mitte"
+      "name": "1 Stuhl in der Mitte"
      },
      {
       "typ": "thema",
       "ref": "deutsch/szenisches-spiel?abschnitt=ideen",
-      "name": "Idee „Heißer Stuhl“ aus der App"
+      "name": "Ideen zum szenischen Spiel"
      }
     ],
     "kommentar": "Beim Antworten muss das Kind die Gefühle der Figur mit dem Geschehen begründen. Die Zuhörer prüfen, ob die Antwort zum Text passt.",
@@ -348,17 +371,22 @@
     "kinder": "Nennen ein Bild und das Zeichen dazu, zum Beispiel „Bei Szene 3 waren die Hände am Kopf“.\nBerichten aus der Gruppe und schätzen sich mit dem Daumen ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "vier Szenenkarten an der Tafel"
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gefühlskarten"
      }
     ],
     "kommentar": "Die Reflexion greift die Frage vom Anfang auf: Woran sieht man ein Gefühl? Die Daumenprobe zeigt, wer beim nächsten Mal noch Unterstützung braucht.",
     "kommentarAp": "Die Kinder loben etwas Konkretes. Das stärkt das Vertrauen, vor anderen zu spielen."
    }
   ],
-  "material": "Für jede Gruppe: eine Szenenkarte (Blatt „Szenenkarten“, zerschnitten), für jedes Kind ein Rollenblatt „Meine Figur“\nFür die Lehrkraft: Geschichte „Der rote Drachen“ (steht im Verlauf), Gefühlskarten froh, stolz, aufgeregt, erschrocken, traurig, wütend, erleichtert, ein Stuhl für das Rolleninterview, Timer\nOptional: ein roter Papierdrachen oder ein rotes Tuch als Requisite, ein Besen ohne spitze Teile\nVorher: freien Platz für die Gruppen schaffen und die Regeln an die Tafel schreiben",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: ein Gefühl mit Gesicht und Körper sichtbar machen und in der Rolle aussprechen.\n– Das Standbild braucht keinen auswendig gelernten Text und keine Aufführungserfahrung.\n\nDifferenzierung\n– Basis: Gefühlskarten, Satzanfang „Ich bin …“, feste Figurenrolle mit Vormachen, Gefühle durch Zeigen benennen.\n– Erweitert: Begründung mit „weil“, Regie führen, Antworten im Rolleninterview.\n– Sprache: Die Gefühlswörter hängen mit Gesichtsbild an der Tafel.\n– Kinder, die nicht vor der Klasse spielen möchten, führen Regie oder geben das Signal „Foto“.\n– Bei mehr als vier Gruppen spielen zwei Gruppen dieselbe Szene. Wer keine Figur hat, stellt den Drachen oder den Baum dar.\n\nWenn die Zeit knapp wird\n– Die Vertiefung mit dem heißen Stuhl entfällt. Die Frage nach Toms Wunsch wird in der Reflexion gestellt.\n\nSicherheit\n– Vor dem Berühren fragen, keine Stühle oder Tische besteigen, den Besen nicht über Köpfe schwingen.",
-  "sachanalyse": "Das Standbild\n– Beim Standbild hat ein unsichtbarer Fotograf an einer Textstelle ein Foto gemacht, das stumm nachgestellt wird [[spin10 231–235]]\n– Danach sagen die Figuren in einem Satz, was sie gerade denken [[spin10 231–235]]\n– Ein Weg zum Standbild: Ein Kind formt als Regisseur die anderen wortlos wie Schaufensterpuppen [[spin10 231–235]]\n– Standbilder eignen sich als Ratespiel zu Szenen und als Bildfolge der wichtigsten Stationen [[spin10 231–235]]\n\nSzenisches Spiel als Zugang zum Text\n– Darstellendes Spiel zielt auf eine Aufführung, die szenische Interpretation dient dem tieferen Verstehen eines Textes, die Grenze ist fließend [[spin10 230]]\n– Standbild und Improvisation, szenische Lesung, Hörspiel und Videoclip sind Formen szenischen Sprechens und Spielens [[kmkdp22 13]]\n– Beim Rolleninterview wird eine Figur befragt, zum Beispiel auf dem heißen Stuhl im Sitzkreis [[spin10 231–235]]\n– Beim Hilfs-Ich treten andere hinter die Figur und sprechen ihre Gedanken aus [[spin10 231–235]]\n– Sprechweisen im Chor auszuprobieren baut gerade in unteren Klassen Hemmungen ab [[spin10 231–235]]\n\nRolle der Lehrkraft und Unterstützung\n– Die Lehrkraft organisiert, stellt Aufgaben und sorgt für das Nachdenken danach, sie inszeniert nicht mit fertiger Idee [[spin10 236]]\n– Kinder mit wenig sprachlichem Selbstvertrauen erhalten angemessene Bewährungssituationen im Team, zum Beispiel beim Theaterspiel [[sks 57]]\n– Pantomime arbeitet ohne Worte mit Gestik und Mimik und trainiert auch den Blickkontakt [[sks 73]]",
+  "material": "Je Kind das Rollenblatt „Meine Figur“\n6 Szenenkarten\n1 Stuhl für das Rolleninterview\nWer mag: 1 rotes Tuch als Drachen",
+  "notizen": "Plan B\n– Eine Gruppe kommt nicht ins Bauen: die Lehrkraft fragt nur nach Tom („Wo sind seine Hände?“) und lässt nachmachen.\n– Wird die Zeit knapp, entfällt der heiße Stuhl. Die Frage nach Toms Wunsch kommt in die Reflexion.\nErwartete Ergebnisse\n– Szene 1 froh oder aufgeregt, Szene 2 stolz oder froh, Szene 3 erschrocken oder traurig, Szene 4 erleichtert oder froh. Andere Gefühle gelten, wenn sie begründet sind.\nSicherheit\n– Vor dem Berühren fragen. Niemand steigt auf Stühle oder Tische. Kein echter Besen, die Arme reichen.\nOrganisation\n– Wer nicht vor der Klasse spielen möchte, führt Regie oder gibt das Signal „Foto“.\n– Bei 25 oder mehr Kindern spielt ein Kind zusätzlich die Wolke oder den Wind.",
+  "sachanalyse": "Das Standbild\n– Beim Standbild hat ein unsichtbarer Fotograf an einer Textstelle ein Foto gemacht, das stumm nachgestellt wird [[spin10 231–235]]\n– Danach sagen die Figuren in einem Satz, was sie gerade denken [[spin10 231–235]]\n– Ein Weg zum Standbild: Ein Kind formt als Regisseur die anderen wortlos wie Schaufensterpuppen [[spin10 231–235]]\n– Standbilder eignen sich als Ratespiel zu Szenen und als Bildfolge der wichtigsten Stationen [[spin10 231–235]]\n\nSzenisches Spiel als Zugang zum Text\n– Darstellendes Spiel zielt auf eine Aufführung, die szenische Interpretation dient dem tieferen Verstehen eines Textes, die Grenze ist fließend [[spin10 230]]\n– Standbild und Improvisation, szenische Lesung, Hörspiel und Videoclip sind Formen szenischen Sprechens und Spielens [[kmkdp22 13]]\n– Beim Rolleninterview wird eine Figur befragt, zum Beispiel auf dem heißen Stuhl im Sitzkreis [[spin10 231–235]]\n– Beim Hilfs-Ich treten andere hinter die Figur und sprechen ihre Gedanken aus [[spin10 231–235]]\n– Sprechweisen im Chor auszuprobieren baut gerade in unteren Klassen Hemmungen ab [[spin10 231–235]]\n\nRolle der Lehrkraft und Unterstützung\n– Die Lehrkraft organisiert, stellt Aufgaben und sorgt für das Nachdenken danach, sie inszeniert nicht mit fertiger Idee [[spin10 236]]\n– Kinder mit wenig sprachlichem Selbstvertrauen erhalten angemessene Bewährungssituationen im Team, zum Beispiel beim Theaterspiel [[sks 57]]\n– Pantomime kommt ohne Worte aus und arbeitet mit Gestik und Mimik [[sks 73]]",
   "lernvoraussetzungen": "Die Kinder kennen Gefühlswörter wie froh, traurig und wütend aus dem Alltag und haben Erfahrung mit Vorlesegeschichten. Standbilder und das Sprechen in einer Rolle sind für viele neu. Vor anderen zu spielen kostet manche Kinder Überwindung.",
   "lv": {
    "vw": [
@@ -430,7 +458,115 @@
    "Die Schülerinnen und Schüler können beim Betrachten der Standbilder der anderen Gruppen mit Blick auf Gesicht und Körper das Gefühl der gezeigten Figuren benennen.",
    "Die Schülerinnen und Schüler können am Beispiel einer Szene der Geschichte nachvollziehbar begründen, warum sich eine Figur an dieser Stelle so fühlt.",
    "Die Schülerinnen und Schüler können in der Gruppe als Regiekind oder als Figur rücksichtsvoll die Haltungen im Standbild absprechen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gefühlskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "froh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='27' r='2.5'/><circle cx='41' cy='27' r='2.5'/><path d='M20 40q12 12 24 0'/></svg>"
+     },
+     {
+      "v": "stolz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M18 28q5-5 10 0M36 28q5-5 10 0'/><path d='M21 42q11 7 22 0'/><path d='M18 19h10M36 19h10'/></svg>"
+     },
+     {
+      "v": "aufgeregt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='26' r='4'/><circle cx='41' cy='26' r='4'/><path d='M20 40h24q-2 12-12 12t-12-12z'/></svg>"
+     },
+     {
+      "v": "erschrocken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='27' r='5'/><circle cx='41' cy='27' r='5'/><ellipse cx='32' cy='45' rx='6' ry='8'/><path d='M17 17q6-5 12 0M35 17q6-5 12 0'/></svg>"
+     },
+     {
+      "v": "traurig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='27' r='2.5'/><circle cx='41' cy='27' r='2.5'/><path d='M21 48q11-10 22 0'/><path d='M18 22l9-4M46 22l-9-4'/></svg>"
+     },
+     {
+      "v": "wütend",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='27' r='2.5'/><circle cx='41' cy='27' r='2.5'/><path d='M22 47q10-6 20 0'/><path d='M17 18l11 6M47 18l-11 6'/></svg>"
+     },
+     {
+      "v": "erleichtert",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M18 26q5 5 10 0M36 26q5 5 10 0'/><path d='M22 42q10 8 20 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Geschichte: Der rote Drachen",
+    "art": "text",
+    "text": "Der rote Drachen\n\n1. Tom bekommt von Oma einen roten Drachen. Er packt ihn aus.\n2. Auf der Wiese steigt der Drachen hoch in den Himmel. Seine Schwester Lea schaut zu.\n3. Ein Windstoß reißt an der Schnur. Der Drachen hängt oben im Baum.\n4. Oma holt den Drachen mit einem langen Besen herunter. Er ist heil."
+   },
+   {
+    "id": "k3",
+    "name": "Regeln und Rollen für die Tafel",
+    "art": "text",
+    "text": "Unsere Foto-Regeln\nStumm. Stillstehen.\nErst fragen, dann formen.\nAuf Stühlen und Tischen steht niemand.\n\nRollen in jeder Vierergruppe\nSzene 1: Tom, Oma, Drachen, Regiekind\nSzene 2: Tom, Lea, Drachen, Regiekind\nSzene 3: Tom, Lea, Baum mit Drachen, Regiekind\nSzene 4: Tom, Oma, Drachen, Regiekind"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das fünfte Foto",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Standbild",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Es ist Abend. Der Drachen liegt wieder bei Tom. Wie sitzt Tom jetzt da? Baut ein fünftes Foto. Ihr habt drei Minuten.“\nLässt zwei Gruppen zeigen und fragt: „Warum fühlt sich Tom so?“",
+   "kinder": "Erfinden den nächsten Augenblick und bauen ihn als Standbild.\nBegründen: „Tom ist froh, weil der Drachen heil ist“ oder „Er ist noch besorgt, weil morgen wieder Wind kommt.“",
+   "medien": [],
+   "kommentar": "Die Kinder leiten ein Gefühl aus der Geschichte ab, das im Text nicht steht. Lohnt sich, wenn nach dem Interview noch Zeit ist. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Szenenkarten“ zweimal drucken und zerschneiden: Szene 1 bis 4 und noch einmal Szene 3 und 4",
+    "tage": 1
+   },
+   {
+    "t": "Gefühlskarten drucken und schneiden, Rollenblatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Regeln und Rollen an die Tafel schreiben",
+    "tage": 0
+   },
+   {
+    "t": "Freien Platz für sechs Gruppen schaffen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die vier Augenblicke mit Tom und dem Drachen stehen für jede Geschichte, in der sich das Gefühl einer Figur durch ein Ereignis ändert. Wer ein Foto von Freude, Schreck und Erleichterung bauen kann, kann auch Figuren aus dem Lesebuch so befragen.",
+   "gegenwart": "Zweitklässler erleben Stolz auf ein Geschenk, Schreck, wenn etwas verloren scheint, und Erleichterung, wenn es wieder da ist. Gefühle an Gesicht und Haltung abzulesen, brauchen sie jeden Tag in der Pause, oft ohne darüber zu sprechen.",
+   "zukunft": "Auf dem Standbild bauen szenisches Lesen, Rollenspiele und Aufführungen auf. Die Frage, warum eine Figur sich so fühlt, wird später beim Verstehen längerer Texte zur Frage nach ihren Beweggründen.",
+   "struktur": "Ereignis, Gefühl und sichtbarer Ausdruck hängen aneinander: Der Windstoß führt zum Schreck, der Schreck zeigt sich in Augen, Mund und Händen. Der Gedankensatz sagt das Innere, das Foto zeigt das Äußere. Stimmen beide nicht überein, stimmt das Bild noch nicht.",
+   "zugang": "Die Lehrkraft zeigt stumm ein Gefühl, und die Kinder müssen raten: Damit ist die Frage da, woran man so etwas sieht. Die Geschichte vom Drachen liefert danach Anlässe mit klarem Wechsel. Stillstehen gibt Zeit, genau hinzuschauen.",
+   "reduktion": "Aus der szenischen Interpretation ist nur das Standbild mit Gedankensatz und eine kurze Befragung ausgewählt. Bewegung, Dialog und Requisiten bleiben weg. Sieben Gefühlswörter reichen für die Geschichte. Dass ein Foto nur einen Augenblick zeigt, wird nicht erklärt, sondern durch vier Fotos erlebbar.",
+   "methodik": "Alle zeigen zuerst gleichzeitig Gefühle, dann wird ein Foto vorgemacht, erst danach bauen die Gruppen. Vierergruppen statt vier großer Gruppen geben jedem Kind eine Aufgabe. Ein gespieltes Stück mit Text wäre naheliegend, würde aber die Aufmerksamkeit auf das Merken lenken statt auf Gesicht und Körper.",
+   "diff": "Alle haben eine Aufgabe im Foto und schreiben auf dem Rollenblatt. Basis: Figur mit Gefühlskarte und Vormachen, Satz mit „Ich bin …“, Aufgaben 1 bis 3. Erweitert: Regie durch Vormachen und Fragen, Begründung mit „weil“. Entschieden wird beim Ziehen der Rollen: Wer noch ungern vor anderen steht, wird nicht als Tom eingesetzt.",
+   "schwierig": "Die Figuren lachen oder wackeln: auf drei zählen, beim Wort Foto einfrieren, lieber kurz und noch einmal. Alle zeigen nur das Gesicht: nach Füßen, Händen und Rücken fragen. Ein Regiekind schiebt an den anderen herum: auf die Regel zeigen und vormachen lassen."
+  }
  },
  "blaetter": [
   {

@@ -155,7 +155,7 @@
      1
     ],
     "lehrer": "Legt die vier Strategiekarten hin: Verlängern, Ableiten, Zerlegen, Merken.\nLässt die Kinder Jonas Wörter zuordnen und jeweils den Beweis sagen.\nFragt: „Warum hilft Verlängern bei Vogel nicht?“\nHält fest: „Erst schauen, was die Stelle schwierig macht, dann das Werkzeug wählen.“",
-    "kinder": "Ordnen zu: Hund (die Hunde), Bäume (der Baum), entdecken (ent + decken), Vogel (merken).\nAntworten: „Vogel kann man nicht so verlängern, dass man das V hört.“\nSchreiben die vier Werkzeuge ins Heft.",
+    "kinder": "Ordnen zu: Hunt (die Hunde), Beume (der Baum), endecken (ent + decken), Fogel (merken).\nAntworten: „Vogel kann man nicht so verlängern, dass man das V hört.“\nSchreiben die vier Werkzeuge ins Heft.",
     "medien": [
      {
       "typ": "karten",
@@ -186,13 +186,12 @@
      1,
      2
     ],
-    "lehrer": "Teilt die Blätter und die eigenen, schon berichtigten Texte aus.\nSagt: „Suche bis zu zehn Wörter, die berichtigt wurden. Schreibe, wie du sie geschrieben hattest, und wie sie richtig sind. Das Blatt gehört nur dir.“\nWer keine zehn findet, nimmt Zweifelswörter oder Wörter aus der Reserveliste.\nGeht herum und fragt: „Wo genau ist die Stelle? Markiere sie.“",
-    "kinder": "Suchen in ihren Texten, übertragen die Wörter und markieren die schwierige Stelle.\nKreuzen in der Sortierhilfe an: V, A, Z oder M.",
+    "lehrer": "Teilt die Blätter und die eigenen, schon berichtigten Texte aus.\nSagt: „Suche bis zu zehn Wörter, die berichtigt wurden. Schreibe, wie du sie geschrieben hattest, und wie sie richtig sind. Das Blatt gehört nur dir.“\nErklärt: „Passt ein Wort zu keinem Werkzeug, etwa bei der Großschreibung, mach ein Fragezeichen.“\nWer zu wenige Wörter findet, nimmt Zweifelswörter oder Wörter aus der Reserveliste.\nGeht herum und fragt: „Wo genau ist die Stelle? Markiere sie.“",
+    "kinder": "Suchen in ihren Texten, übertragen die Wörter und markieren die schwierige Stelle.\nTragen in die dritte Spalte V, A, Z, M oder ein Fragezeichen ein.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Mein Fehlerprofil"
+      "ref": "b1"
      },
      {
       "typ": "frei",
@@ -211,7 +210,7 @@
      "Finde bis zu zehn eigene Stolperwörter und markiere die Stelle.",
      "Allein",
      "Sortierhilfe, Lehrkraft",
-     "Fertig, wenn zu jedem Wort ein Buchstabe V, A, Z oder M steht.",
+     "Fertig, wenn zu jedem Wort ein Zeichen steht.",
      "Vergleiche mit der Sortierhilfe.",
      "Fundstücke"
     ],
@@ -241,17 +240,25 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt an der Tafel, wie zu jedem Wort ein Kästchen von unten ausgemalt wird.\nFragt: „Welche Säule ist am höchsten? Was zeigt das Bild, was nicht?“\nBittet das Nachbarkind, zu zählen und zu prüfen.",
-    "kinder": "Malen für jedes Wort ein Kästchen in seiner Säule aus.\nKreisen die höchste Säule ein.\nPrüfen gemeinsam: „Sind alle Wörter gezählt?“\nWissen: Zehn Wörter zeigen eine Richtung, nicht alles.",
+    "lehrer": "Zeigt an der Tafel, wie zu jedem Wort ein Kästchen von unten ausgemalt wird.\nFragt: „Welche Säule ist am höchsten? Was zeigt das Bild, was nicht?“\nSetzt sich zu Kindern mit hoher Fragezeichen-Säule und bestimmt mit ihnen ein Werkzeug oder eine Übung mit dem Wörterbuch.\nBittet das Nachbarkind, zu zählen und zu prüfen.",
+    "kinder": "Malen für jedes Wort ein Kästchen in seiner Säule aus.\nKreisen die höchste Säule ein.\nPrüfen gemeinsam: „Sind alle Wörter gezählt?“\nSagen, dass zehn Wörter eine Richtung zeigen, aber nicht alles.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Mein Fehlerprofil"
+      "ref": "b1"
      }
     ],
     "kommentar": "Das Säulenbild macht aus vielen einzelnen Fehlern einen Schwerpunkt, mit dem man handeln kann.",
-    "kommentarAp": "Die höchste Säule wird als Übungsziel und nicht als Schwäche gesprochen."
+    "kommentarAp": "Die höchste Säule wird als Übungsziel und nicht als Schwäche gesprochen.",
+    "auftrag": [
+     "10 Minuten",
+     "Male für jedes Wort ein Kästchen in seiner Säule aus und kreise die höchste ein.",
+     "Allein, dann prüft das Nachbarkind",
+     "Sortierhilfe, Lehrkraft",
+     "Fertig, wenn alle Wörter gezählt sind.",
+     "Das Nachbarkind zählt nach.",
+     "Säulenbild"
+    ]
    },
    {
     "phase": "Bewegungspause",
@@ -325,7 +332,7 @@
      },
      {
       "n": "Zerlegen",
-      "t": "Die Bausteine mit einem Strich trennen und beide Buchstaben an der Naht prüfen."
+      "t": "Die Bausteine mit Strichen trennen, den Wortstamm einkreisen und beide Buchstaben an der Naht prüfen."
      },
      {
       "n": "Merken",
@@ -333,11 +340,11 @@
      },
      {
       "n": "Basis",
-      "t": "Nur die Karten des eigenen Werkzeugs, Lösung auf der Rückseite."
+      "t": "Bleibt bei den Karten der eigenen höchsten Säule, die Lösung steht auf der Rückseite."
      },
      {
       "n": "Erweitert",
-      "t": "Nach acht Karten mit dem eigenen Schwerpunkt als Lernpartner an einem anderen Tisch beraten."
+      "t": "Wechselt nach acht Karten zur zweithöchsten Säule und schreibt zu jeder Karte ein eigenes Beweiswort."
      }
     ]
    },
@@ -361,8 +368,7 @@
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Mein Fehlerprofil"
+      "ref": "b1"
      }
     ],
     "kommentar": "Ein kleiner Plan mit Prüfung macht aus der Diagnose eine Handlung, die nach der Stunde weitergeht.",
@@ -405,7 +411,7 @@
    }
   ],
   "material": "Eigene berichtigte Texte jedes Kindes\nArbeitsblatt für 24 Kinder (2 Seiten)\n4 Übungstische, Wörterbücher, Schmierzettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Art des Fehlers bestimmt die Übung. Kinder ordnen eigene Wörter und planen ihr Üben.\n– Keine Note, keine öffentliche Fehlerzahl.\nDifferenzierung\n– Basis: sechs Wörter, Sortierhilfe, nur ein Werkzeug.\n– Erweitert: zehn Wörter, zwei Werkzeuge, als Lernpartner begründet beraten.\nPlan B\n– Kinder ohne Fehlertexte schreiben vorher ein kurzes Zweifelsdiktat mit den Reservewörtern.\n– Ist eine Säule bei allen Merken, die Merkwörter gemeinsam als Laufdiktat üben.\nWenn die Zeit knapp wird\n– Die Übungszeit auf 15 Minuten kürzen, den Plan zu Hause beenden.",
+  "notizen": "Plan B\n– Kind ohne Fehlertexte: vorher ein kurzes Zweifelsdiktat mit den Reservewörtern.\n– Ist bei vielen „Merken“ am höchsten: die Merkwörter als Laufdiktat an einem zweiten Tisch üben.\n– Zeit knapp: Übungszeit auf 15 Minuten kürzen, den Plan zu Hause beenden.\nErwartete Ergebnisse\n– Hunt: Verlängern. Beume: Ableiten. endecken: Zerlegen. Fogel: Merken.\n– Großschreibung, ie oder doppelte Buchstaben landen oft beim Fragezeichen. Doppelte Buchstaben lassen sich manchmal verlängern (komt, kommen).\nOrganisation\n– Keine Noten, keine öffentlichen Fehlerzahlen. Jedes Kind behält sein Blatt.\n– Je Übungstisch höchstens 8 Kinder, sonst einen zweiten Tisch bilden.",
   "sachanalyse": "Fehler als Information\n– Eine genaue Fehleranalyse zeigt, welche Strategien ein Kind schon nutzt, und daraus folgt ein Förderplan [[neub21 39]]\n– Die Zahl der Fehler reicht nicht, man muss auch ihre Art kennen [[naumann08 139–140]] [[betzdroll20 155]]\n– Ein Muster wie ver- zu weit anzuwenden, etwa bei vertig, ist auch ein Zeichen des Lernens [[betzdroll20 15]]\nWelche Hilfe zu welchem Fehler\n– Bei Hunt hilft in der Regel Verlängern, bei Beume Ableiten [[betzdroll20 161–162]]\n– Endecken oder Waltweg entstehen, wenn man die Bausteine nicht trennt [[betzdroll20 161]]\nWirksam üben\n– Man prägt sich Schreibungen ein, etwa durch Ansehen, Abdecken, Schreiben und Vergleichen, oder man übt Entscheidungen wie d oder t [[funke21 61]]\n– Das Sortieren von Wörtern nach Merkmalen hilft, kann aber zum bloßen Abarbeiten werden [[funke21 66]]\n– Zwischen Lesen und Schreiben soll eine Pause liegen, etwa beim Laufdiktat [[kleinschm13 41–42]]",
   "lernvoraussetzungen": "Die Kinder kennen Verlängern und Ableiten und haben eigene berichtigte Texte. Sie können selbstständig an Tischen arbeiten.",
   "lv": {
@@ -577,8 +583,8 @@
       "bild": ""
      },
      {
-      "v": "Ra… : d oder t?",
-      "r": "die Räder, also d",
+      "v": "Fahrra… : d oder t?",
+      "r": "die Fahrräder, also d",
       "bild": ""
      },
      {
@@ -627,7 +633,7 @@
       "bild": ""
      },
      {
-      "v": "Z…ne: ä oder e?",
+      "v": "Z…hne: ä oder e?",
       "r": "der Zahn, also ä",
       "bild": ""
      },
@@ -737,9 +743,44 @@
     "id": "k7",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Erst schauen, was schwierig ist. Dann das Werkzeug wählen.\nV Verlängern   A Ableiten   Z Zerlegen   M Merken"
+    "text": "Erst schauen, was schwierig ist. Dann das Werkzeug wählen.\n\nV Verlängern     A Ableiten     Z Zerlegen     M Merken\n?  passt in keine Säule: nachfragen oder nachschlagen"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Probelauf fürs Eigendiktat",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Gib deinem Lernpartner drei Wörter aus deiner Liste. Er diktiert sie dir. Setze einen Punkt, wo du zweifelst, und beweise die Stelle.“\nFragt: „Passt deine Übung noch zu dem, was eben passiert ist?“",
+   "kinder": "Diktieren sich gegenseitig drei Wörter, markieren Zweifelsstellen, vergleichen und ändern bei Bedarf den Wochenplan.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Pläne früh stehen. Die Kinder erproben die Prüfung vom Freitag und sehen, ob die gewählte Übung zu den Stellen passt."
+  },
+  "dida": {
+   "exemplar": "Die eigenen Fehlerwörter stehen für eine Arbeitsweise: Vor dem Üben wird geklärt, was schwierig war. An vier Werkzeugen lässt sich zeigen, dass verschiedene Fehler verschiedene Übungen brauchen, ganz gleich welche Wörter ein Kind gesammelt hat.",
+   "gegenwart": "Viertklässler bekommen berichtigte Texte zurück und schreiben die Wörter oft nur ab. Sie halten sich dann für „schlecht in Rechtschreibung“. Ein Säulenbild zeigt ihnen, dass die Fehler sich häufen und darum bearbeitbar sind.",
+   "zukunft": "An weiterführenden Schulen wird erwartet, dass Kinder Berichtigungen selbst nutzen und ihr Üben planen. Fehler zu ordnen und eine passende Probe zu wählen, hilft auch beim Lernen von Fremdsprachen.",
+   "struktur": "Fehler, Ursache, Werkzeug und Übung bilden eine Kette. Die Zahl der Wörter in einer Säule bestimmt den Schwerpunkt, nicht die Zahl aller Fehler. Manche Stellen liegen außerhalb der vier Werkzeuge und brauchen einen anderen Weg.",
+   "zugang": "Jona soll jedes Wort zehnmal abschreiben. Ob das sinnvoll ist, können die Kinder beurteilen, ohne von sich sprechen zu müssen. Erst wenn das Sortieren an seinen Wörtern gelingt, wenden sie es auf das eigene Blatt an.",
+   "reduktion": "Vier Werkzeuge bündeln viele Fehlerarten. Mitsprechen, Großschreibung, Dehnung und Schärfung bekommen nur die Fragezeichensäule, damit das Sortieren in einer Stunde gelingt. Zehn Wörter sind eine kleine Stichprobe und keine Diagnose. Das wird den Kindern so gesagt.",
+   "methodik": "Die Folge führt vom fremden Fall zum eigenen Blatt, dann zum Bild, zur Übung und zum Plan, weil jeder Schritt das Ergebnis des vorigen braucht. Einzelarbeit schützt beim Sammeln die Fehler. An den Tischen treffen sich Kinder mit ähnlichem Schwerpunkt und können einander Beweise sagen. Ein gemeinsames Diktat hätte für alle dieselbe Übung erzeugt.",
+   "diff": "Alle sammeln, ordnen, üben und planen. Basis nimmt bis zu sechs Wörter, die Sortierhilfe und nur die Karten eines Werkzeugs. Erweitert nimmt zehn Wörter, begründet Zweifelsfälle und übt an zwei Säulen. Die Lehrkraft entscheidet beim Sammeln: Wer nach fünf Minuten kein Zeichen setzen kann, sortiert mit ihr die ersten drei Wörter.",
+   "schwierig": "Ein Kind schämt sich für viele Fehler: Es darf sechs Wörter auswählen, das Blatt bleibt bei ihm. Zuordnungen sind strittig, etwa zwischen Zerlegen und Verlängern: Beide gelten, wenn der Beweis zur Stelle passt. Eine Säule ist nur um ein Wort höher: Das Kind wählt selbst, womit es beginnt."
+  }
  },
  "blaetter": [
   {
@@ -756,7 +797,7 @@
      "typ": "kasten",
      "titel": "Sortierhilfe",
      "stil": "tipp",
-     "text": "V Verlängern: Hund, weil Hunde\nA Ableiten: Bäume, weil Baum\nZ Zerlegen: ent + decken, Fahr + rad\nM Merken: Vogel, Vater, Obst"
+     "text": "V Verlängern: Hund, weil Hunde\nA Ableiten: Bäume, weil Baum\nZ Zerlegen: ent + decken, Fahr + rad\nM Merken: Vogel, Vater, Obst\n? passt nirgends: nachfragen oder nachschlagen"
     },
     {
      "typ": "tabelle",
@@ -769,7 +810,7 @@
       [
        "So hatte ich es",
        "So ist es richtig",
-       "V, A, Z oder M"
+       "V, A, Z, M oder ?"
       ],
       [
        "",
@@ -833,7 +874,7 @@
     {
      "typ": "tabelle",
      "zl": 11,
-     "sp": 4,
+     "sp": 5,
      "kopf": false,
      "breiten": "gleich",
      "zh": 7,
@@ -842,21 +883,11 @@
        "",
        "",
        "",
-       ""
-      ],
-      [
-       "",
-       "",
        "",
        ""
       ],
       [
        "",
-       "",
-       "",
-       ""
-      ],
-      [
        "",
        "",
        "",
@@ -866,21 +897,11 @@
        "",
        "",
        "",
-       ""
-      ],
-      [
-       "",
-       "",
        "",
        ""
       ],
       [
        "",
-       "",
-       "",
-       ""
-      ],
-      [
        "",
        "",
        "",
@@ -890,9 +911,39 @@
        "",
        "",
        "",
+       "",
        ""
       ],
       [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
        "",
        "",
        "",
@@ -902,7 +953,8 @@
        "Verlängern",
        "Ableiten",
        "Zerlegen",
-       "Merken"
+       "Merken",
+       "?"
       ]
      ]
     },

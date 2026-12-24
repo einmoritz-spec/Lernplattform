@@ -127,12 +127,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Hält eine Banane hoch und sagt mit ernstem Gesicht: „Das ist eine Ba-ne.“\nWartet, bis jemand widerspricht, und fragt: „Was fehlt?“\nMacht es noch zweimal: „To-te“ (Tomate) und „Na“ (Nase).\nSagt: „Heute retten wir Wörter, damit nichts verloren geht.“",
+    "lehrer": "Hält eine Banane hoch und sagt mit ernstem Gesicht: „Das ist eine Ba-ne.“\nWartet, bis jemand widerspricht, und fragt: „Was fehlt?“\nHält die Tomate hoch und sagt: „To-te.“ Zeigt auf die Nase und sagt: „Na.“\nSagt: „Heute retten wir Wörter, damit nichts verloren geht.“",
     "kinder": "Lachen und rufen: „Das heißt Ba-na-ne!“\nSprechen die Wörter richtig in Silben und klatschen mit.\nSagen: „Da fehlt das na.“, „Und das se.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "eine Banane, eine Tomate"
+      "name": "1 Banane, 1 Tomate"
      }
     ],
     "kommentar": "Der falsche Satz macht auf Anhieb hörbar, dass ein Wort aus Teilen besteht und keiner fehlen darf.",
@@ -158,7 +158,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Kreidebahnen mit je 4 Halbkreisbögen auf trockenem Boden"
+      "name": "6 Kreidebahnen mit je 4 Bögen"
      },
      {
       "typ": "karten",
@@ -254,15 +254,11 @@
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Zweitkärtchen für doppelte Buchstaben"
+      "name": "Zweitkärtchen"
      },
      {
       "typ": "frei",
-      "name": "Anlauttabelle, je Paar 4 Wollfäden als Bögen, Klötze"
-     },
-     {
-      "typ": "frei",
-      "name": "Tablet oder Kamera zum Fotografieren"
+      "name": "Anlauttabelle, je Paar 4 Wollfäden als Bögen, Klötze, Tablet oder Kamera"
      }
     ],
     "kommentar": "Das Mitsprechen lenkt Silbe für Silbe durch das Wort. Die Kontrolle liest, was wirklich daliegt, und nicht, was gemeint ist.",
@@ -302,12 +298,12 @@
      3,
      4
     ],
-    "lehrer": "Legt in der Mitte die Karte „Banane“ und die Buchstaben „BA NE“.\nFragt: „Was ist hier passiert?“ und lässt ein Kind springen und nachlegen.\nFragt: „Was tust du beim Schreiben, damit nichts verloren geht?“\nDaumenprobe: „Ich spreche beim Schreiben mit.“\nZeigt zwei Fotos von gelegten Wörtern und lässt sie lesen.",
-    "kinder": "Sagen: „Da fehlt NA.“\nSpringen dreimal, ergänzen das NA.\nAntworten: „Langsam mitsprechen.“, „In Silben sprechen.“\nZeigen mit dem Daumen.",
+    "lehrer": "Legt die Banane in die Mitte und darunter die Buchstaben „BA NE“.\nFragt: „Was ist hier passiert?“ und lässt ein Kind springen und nachlegen.\nFragt: „Was tust du beim Schreiben, damit nichts verloren geht?“\nZeigt zwei Fotos von gelegten Wörtern und lässt sie lesen.\nDaumenprobe: „Ich spreche beim Schreiben mit.“",
+    "kinder": "Sagen: „Da fehlt NA.“\nSpringen dreimal und ergänzen das NA.\nAntworten: „Langsam mitsprechen.“ „In Silben sprechen.“\nLesen die Fotowörter mit dem Finger.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Banane, Buchstabenkärtchen B, A, N, E, A, N"
+      "name": "1 Banane, Buchstabenkärtchen B, A, N, E, A, N"
      },
      {
       "typ": "frei",
@@ -318,9 +314,9 @@
     "kommentarAp": "Ruhiger Abschluss im Kreis nach der Bewegung. Jeder Daumen zählt."
    }
   ],
-  "material": "6 Kreidebahnen mit je 4 Bögen (vorher gemalt)\n6 Körbe mit Bildkarten, 6 Eimer mit je 16 Bauklötzen\nJe Paar: 4 Wollfäden, Buchstabenkärtchen-Satz, Anlauttabelle\n1 Banane, 1 Tomate, Tablet zum Fotografieren\nBei Regen: Reifen in der Turnhalle statt Kreidebögen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Langsames Mitsprechen in Silben hilft, nichts auszulassen. Nur lautgetreue Wörter, keine Sonderstellen.\n– Verlängern und Ableiten kommen nicht vor.\nOrganisation\n– Natürlich sprechen. Keine übertriebene Aussprache, die Laute verfälscht.\n– Bahnen mit Abstand zeichnen, nur auf trockenem Boden.\nSicherheit\n– Springen ohne Schuhwerk mit Absatz, nicht auf nassem Boden, keine Klötze werfen.\nDifferenzierung\n– Basis: zwei Silben, Selbstlaute im Gerüst.\n– Erweitert: drei und vier Silben, alle Buchstaben, eigenes Wort.\nWenn die Zeit knapp wird\n– Draußen nur springen, das Ziehen und Legen am nächsten Tag.",
-  "sachanalyse": "Mitsprechen als erste Strategie\n– Beim Mitsprechen nutzen Kinder die alphabetische Strategie [[kmkdp22 13]]\n– Bei vielen Wörtern hört man die Schreibung, wenn man sie deutlich spricht [[gwb 202]]\n– Neben dem Mitsprechen gehört das Gliedern in Silben und Wortbausteine zu den Strategien [[lpdlsa26 17]]\nGrenzen\n– Schwierig sind meist nur einzelne Stellen: In fahren hört man fast alles, nur das h muss man sich merken [[naumann08 137]]\n– Doppelte Mitlaute macht das Silbenschwingen nicht hörbar [[betzdroll20 50–53]]\n– Auch übertrieben deutliches Sprechen führt nicht zur richtigen Schreibung [[mueller14 9]]\nWie geübt wird\n– Erst entdecken Kinder ein Muster an passenden Wörtern und üben dann, regelhafte Fälle kommen vor den Ausnahmen [[betzdroll20 17–18]]",
+  "material": "6 Kreidebahnen mit je 4 Bögen (bei Regen 24 Reifen)\n6 Körbe, 6 Eimer mit je 16 Bauklötzen\nJe Paar: 4 Wollfäden, Anlauttabelle\n1 Banane, 1 Tomate, Tablet oder Kamera",
+  "notizen": "Plan B\n– Zeit knapp: draußen nur springen, Karten ziehen und legen am nächsten Tag.\n– Draußen nicht möglich: Silben im Klassenraum mit Schritten auf Reifen oder Zeitungsblättern.\nSicherheit\n– Feste Schuhe, nicht auf nassem oder glattem Boden springen, Bahnen mit Abstand, Klötze nicht werfen.\nErwartete Ergebnisse\n– Nase, Hose, Sofa, Dose, Lama haben zwei Silben, Banane, Rosine, Tomate drei, Limonade vier.\nOrganisation\n– Zwei Paare je Bahn wechseln sich ab. An drei Bahnen liegen zweisilbige, an drei die längeren Karten.\n– Natürlich sprechen, Laute nicht verfälschen.",
+  "sachanalyse": "Mitsprechen als erste Strategie\n– Mitsprechwörter gehören zur alphabetischen Strategie [[lpdth26 21]]\n– Bei vielen Wörtern hört man die Schreibung, wenn man sie deutlich spricht [[gwb 202]]\n– Neben dem Mitsprechen gehört das Gliedern in Silben und Wortbausteine zu den Strategien [[lpdlsa26 17]]\nGrenzen\n– Schwierig sind meist nur einzelne Stellen: In fahren hört man fast alles, nur das h muss man sich merken [[naumann08 137]]\n– Doppelte Mitlaute macht das Silbenschwingen nicht hörbar [[betzdroll20 50–53]]\n– Auch übertrieben deutliches Sprechen führt nicht zur richtigen Schreibung [[mueller14 9]]\nWie geübt wird\n– Erst entdecken Kinder ein Muster an passenden Wörtern und üben dann, regelhafte Fälle kommen vor den Ausnahmen [[betzdroll20 17–18]]",
   "lernvoraussetzungen": "Die Kinder kennen einige Buchstaben und die Anlauttabelle. Sie klatschen oder springen Silben nach und arbeiten zu zweit.",
   "lv": {
    "vw": [
@@ -387,7 +383,7 @@
   ],
   "vorher": [
    {
-    "t": "Bildkarten drucken, auf die Rückseite oder neben das Wort das Ding malen",
+    "t": "Bildkarten drucken und schneiden",
     "tage": 2
    },
    {
@@ -395,7 +391,7 @@
     "tage": 1
    },
    {
-    "t": "6 Kreidebahnen auf den Schulhof malen, Körbe und Eimer bereitstellen, bei Regen Reifen auslegen",
+    "t": "6 Kreidebahnen mit je 4 Bögen auf den trockenen Schulhof malen oder Reifen in der Turnhalle auslegen, Körbe und Eimer bereitstellen",
     "tage": 0
    }
   ],
@@ -412,52 +408,52 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 3,
+    "saetze": 1,
     "liste": [
      {
       "v": "Nase",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M34 8c-2 18-14 30-16 38-1 6 6 9 10 7 2 6 10 6 12 0 5 2 11-1 9-7'/></svg>"
      },
      {
       "v": "Hose",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 8h32l4 50H38l-6-30-6 30H12z'/><path d='M16 16h32'/></svg>"
      },
      {
       "v": "Sofa",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 30v-8q0-8 8-8h24q8 0 8 8v8'/><path d='M6 30q6 0 6 6v6h40v-6q0-6 6-6v22H6z'/><path d='M12 52v6M52 52v6'/></svg>"
      },
      {
       "v": "Dose",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='14' rx='18' ry='6'/><path d='M14 14v36q0 6 18 6t18-6V14'/><path d='M14 24q18 7 36 0M14 42q18 7 36 0'/></svg>"
      },
      {
       "v": "Lama",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 58V36q0-6 8-6h18V12l4-8 2 8 4-6v10q8 0 8 6t-10 6v30M22 46v12M34 46v12M22 46h18'/><circle cx='47' cy='16' r='1'/></svg>"
      },
      {
       "v": "Banane",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 14q4 30 40 34 4 6-6 10Q8 60 6 18z'/><path d='M12 14l-2-8-5 2 1 10'/></svg>"
      },
      {
       "v": "Rosine",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 20q10-8 18 0 12 2 10 16 0 14-16 14-18 2-18-14-2-10 6-16z'/><path d='M22 28q8 4 4 12M34 24q-4 10 6 14M28 44q6-4 12 0'/></svg>"
      },
      {
       "v": "Tomate",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='38' r='20'/><path d='M32 18l-10-4 8 8-2-12 6 8 6-8-2 12 10-6-8 8M32 14V6'/></svg>"
      },
      {
       "v": "Limonade",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 18l5 42h22l5-42z'/><path d='M19 30h26'/><path d='M36 30l10-26h10'/><circle cx='28' cy='40' r='3'/><circle cx='36' cy='50' r='2'/><circle cx='34' cy='38' r='1.5'/></svg>"
      }
     ]
    },
@@ -571,7 +567,43 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer hat die Silbe geklaut?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Legt euer Wort. Ein Kind schließt die Augen, das andere nimmt die Buchstaben unter einem Klotz weg. Findet durch Mitsprechen heraus, welche Silbe fehlt.“",
+   "kinder": "Sprechen das Wort, fahren die Bögen nach und rufen: „Es fehlt die Silbe ma!“\nLegen die Silbe wieder hin und tauschen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die gelegten Wörter mit Klötzen und Buchstabenkärtchen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Paare früh fertig sind. Die Kinder prüfen Gelegtes gegen Gesprochenes, genau das hilft später beim Kontrollieren."
+  },
+  "dida": {
+   "exemplar": "Banane und Limonade stehen für alle Wörter, die man so schreiben kann, wie man sie deutlich spricht. Die Silbe ist dabei die Einheit, die Kinder hören, springen und zählen können. Wer Silbe für Silbe schreibt, hat einen Weg auch für lange Wörter.",
+   "gegenwart": "Erstklässler schreiben Einkaufszettel, Bildunterschriften und Wünsche nach Gehör. Lange Wörter geraten dabei oft kurz. Silben kennen sie vom Klatschen der Namen, nur noch nicht als Hilfe beim Schreiben.",
+   "zukunft": "Das Gliedern in Silben trägt später das Lesen längerer Wörter und die Trennung am Zeilenende. Auch das Kontrollieren des Geschriebenen beginnt hier: Gelesen wird, was wirklich dasteht.",
+   "struktur": "Ein Wort besteht aus Silben, eine Silbe aus Lauten. Jede Silbe bekommt einen Sprung, einen Klotz und eine Buchstabengruppe. Fehlt eine Gruppe, fehlt beim Lesen ein Teil des Wortes. So hängen Sprechen, Zählen und Schreiben zusammen.",
+   "zugang": "Die falsche „Ba-ne“ bringt die Kinder sofort zum Widerspruch. Die Silbe wird dann mit den Beinen erlebt, mit Klötzen festgehalten und erst danach mit Buchstaben gefüllt. Jede Stufe bleibt ohne Lesen verständlich, die Bildkarten zeigen das Wort als Ding.",
+   "reduktion": "Nur Wörter mit offenen, deutlich hörbaren Silben kommen vor. Doppelte Mitlaute, ie, Dehnungs-h und Endungen wie -er bleiben weg, weil Mitsprechen allein dort nicht zur richtigen Schreibung führt. Die Kinder lernen darum nur, dass Mitsprechen bei diesen Wörtern hilft, nicht bei allen.",
+   "methodik": "Springen kommt vor dem Legen, damit die Silbenzahl feststeht, bevor Buchstaben gesucht werden. Die Klötze wandern vom Schulhof ins Klassenzimmer und verbinden beide Teile. Gelegt wird mit Kärtchen statt mit dem Stift, weil Erstklässler so ohne Schreibmühe ergänzen und umlegen können. Das Partnerkind liest nach und prüft, was daliegt.",
+   "diff": "Alle springen, zählen und legen. Basis zieht zweisilbige Karten und ergänzt die Selbstlaute in ein Mitlautgerüst. Erweitert nimmt drei und vier Silben und legt alle Buchstaben. Entschieden wird beim Springen: Wer die Silben sicher trifft, bekommt an der Bahn die längeren Karten.",
+   "schwierig": "Kinder springen für jeden Laut statt für jede Silbe: Das Wort wird gemeinsam im Gehen gesprochen, ein Schritt je Silbe. Beim Legen fehlt das e am Ende, wie bei Nas: Das Partnerkind liest genau so vor, wie es liegt. Ein Kind springt wild: Es spricht zuerst und springt erst beim zweiten Mal."
+  }
  },
  "blaetter": []
 }

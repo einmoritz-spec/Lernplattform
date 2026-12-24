@@ -14,8 +14,8 @@
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Texte illustrieren,"
+    "id": "th26-d-15",
+    "t": "Texte bildnerisch umsetzen"
    }
   },
   "grobziel2": "Ein kurzes Gedicht gemeinsam auswendig vortragen und dabei mit Bildern präsentieren",
@@ -250,7 +250,7 @@
      1
     ],
     "lehrer": "Verteilt Materialkisten und lässt die Gruppen die fünf Rollen nehmen.\nErinnert: „Die Zeilen kommen erst später unter das Bild.“\nRuft nach 15 Minuten kurz Stopp: „Legt den Zettel neben die Seite: Ist alles von links da?“\nGeht herum und stellt Fragen: „Wie nah stehen eure Spatzen?“, „Sieht man, ob die Augen offen sind?“\nGibt schnellen Gruppen die Aufgabe für Titelseite und Rückseite.",
-    "kinder": "Verteilen die Rollen: Erich, Franz, Hans, Strauch, Himmel und Schnee.\nReißen, kleben und malen. Ein Kind hält den Zettel neben das Bild und hakt ab.\nPrüfen beim Stopp, was fehlt, und ergänzen.\nSchnelle Gruppen gestalten ein Titelbild mit den Wörtern „Die drei Spatzen“ und „Christian Morgenstern“.",
+    "kinder": "Verteilen die Rollen: Erich, Franz, Hans, Strauch, Himmel mit Schnee. In der Vierergruppe übernimmt ein Kind Strauch und Himmel.\nReißen, kleben und malen. Ein Kind hält den Zettel neben das Bild und hakt ab.\nPrüfen beim Stopp, was fehlt, und ergänzen.\nSchnelle Gruppen gestalten ein Titelbild mit den Wörtern „Die drei Spatzen“ und „Christian Morgenstern“.",
     "medien": [
      {
       "typ": "frei",
@@ -340,10 +340,11 @@
     ],
     "tz": [
      2,
-     3
+     3,
+     4
     ],
-    "lehrer": "Fragt: „Wurde eure Strophe erraten? Wenn nicht: Welches Ding im Bild hat gefehlt oder war zu viel?“\nGibt den Gruppen fünf Minuten zum Ändern.\nVerteilt die Strophenstreifen zum Aufkleben unter das Bild.\nÜbt mit jeder Gruppe kurz: „Wer spricht welche Zeile?“",
-    "kinder": "Vergleichen die Tipps der Gäste mit dem Zettel.\nÄndern zum Beispiel: Augen zukleben, Schnee ergänzen, Schnee von Seite eins abdecken.\nKleben die Zeilen auf und verabreden, wer spricht.\nRäumen Papierreste weg.",
+    "lehrer": "Fragt: „Wurde eure Strophe erraten? Wenn nicht: Welches Ding im Bild hat gefehlt oder war zu viel?“\nGibt den Gruppen fünf Minuten zum Ändern.\nVerteilt die Strophenstreifen zum Aufkleben unter das Bild.\nLässt die Zeilen verteilen: „Lies deine Zeile, sprich sie mit halb verdecktem Streifen, dann ohne.“",
+    "kinder": "Vergleichen die Tipps der Gäste mit dem Zettel.\nÄndern zum Beispiel: Augen zukleben, Schnee ergänzen, Schnee von Seite eins abdecken.\nKleben die Zeilen auf, verabreden, wer spricht, und lernen ihre Zeile in drei Schritten.\nRäumen Papierreste weg.",
     "medien": [
      {
       "typ": "frei",
@@ -362,8 +363,8 @@
      "Bessert nach und klebt die Zeilen auf.",
      "In der Gruppe",
      "Tipps der Gäste, Zettel",
-     "Fertig, wenn Zeilen kleben und Sprecher verteilt sind.",
-     "Kurze Sprechprobe mit der Lehrkraft",
+     "Fertig, wenn die Zeilen kleben und jedes Kind seine Zeile ohne Streifen sagen kann.",
+     "Die Gruppe hört sich die Zeilen an",
      "Überarbeitete Doppelseite"
     ]
    },

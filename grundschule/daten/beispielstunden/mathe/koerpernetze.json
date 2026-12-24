@@ -141,15 +141,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Würfel aus sechs Steckquadraten"
+      "name": "Würfel aus sechs Steckquadraten, sechs zum Rechteck verklebte Quadrate"
      },
      {
-      "typ": "frei",
-      "name": "sechs zum Rechteck verklebte Quadrate"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild: Forscherfrage"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit der Forscherfrage und dem Wort Würfelnetz"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Karte „Würfelnetz“"
      }
     ],
     "kommentar": "Ein richtiges und ein falsches Netz nebeneinander liefern sofort das Prüfkriterium: Ein Würfelnetz ist es nur, wenn beim Falten ein Würfel entsteht. Die Handlung geht vom Würfel zum Netz und wieder zurück."
@@ -168,16 +170,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Erklärt den Auftrag und zeigt, wie ein gefundenes Netz ins Karofeld gezeichnet wird: ein Quadrat ist ein Kästchen.\nSagt: „Findet möglichst viele verschiedene Würfelnetze. Jedes Netz wird zuerst gefaltet, dann gezeichnet und ausgeschnitten.“\nGeht herum und fragt: „Wo liegen bei diesem Netz zwei Flächen übereinander? Welches Quadrat könnte wandern?“\nGibt erst nach einigen eigenen Versuchen den Hinweis auf die Tippkarte unten auf dem Blatt.",
-    "kinder": "Legen die sechs Quadrate zu immer neuen Figuren, kleben die Kanten mit Klebestreifen und falten.\nZeichnen jedes gelungene Netz auf das Karofeld, schneiden ein Papiernetz aus und sammeln es im Umschlag.\nVerändern misslungene Figuren, indem sie ein Quadrat an eine andere Kante legen.",
+    "lehrer": "Erklärt den Auftrag und zeigt am 2-cm-Raster, wie ein gefundenes Netz gezeichnet wird.\nSagt: „Findet möglichst viele verschiedene Würfelnetze. Jedes Netz wird zuerst gefaltet, dann gezeichnet.“\nGeht herum und fragt: „Wo liegen bei diesem Netz zwei Flächen übereinander? Welches Quadrat könnte wandern?“\nWeist erst nach einigen eigenen Versuchen auf den Tippkasten unten auf dem Blatt.",
+    "kinder": "Legen die sechs Quadrate zu immer neuen Figuren, verbinden die Kanten mit Kreppband und falten.\nZeichnen jedes gelungene Netz ins Karofeld, dazu einmal auf das 2-cm-Raster, schneiden es aus und sammeln es im Umschlag.\nVerändern misslungene Figuren, indem sie ein Quadrat an eine andere Kante setzen.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Unsere Würfelnetze"
      },
      {
       "typ": "frei",
-      "name": "je Paar: sechs Pappquadrate mit 5 cm Kantenlänge, Klebestreifen, Schere, Karopapier zum Ausschneiden, Briefumschlag"
+      "name": "je Paar 6 Pappquadrate, Kreppband, Schere, 2-cm-Raster, Umschlag"
      },
      {
       "typ": "werkz",
@@ -185,13 +188,13 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Anzahl der Netze bleibt bewusst offen. So findet jedes Paar etwas, und wer schnell ist, sucht weiter. Die großen Pappquadrate machen das Falten sichtbar, das spätere Kopffalten knüpft daran an. Erwartete Schwierigkeit: gedrehte Netze gelten noch als neue Netze.",
+    "kommentar": "Die Anzahl der Netze bleibt offen, so findet jedes Paar etwas und schnelle suchen weiter. Am großen Quadrat sieht man, welche Fläche wohin klappt. Misslungene Figuren werden umgebaut statt verworfen.",
     "auftrag": [
      "25 Minuten",
      "Legt sechs Quadrate, faltet sie und zeichnet jedes Würfelnetz auf.",
      "Mit dem Nachbarkind, abwechselnd legen und zeichnen",
-     "Pappquadrate, Klebestreifen, Tippkarte unten auf dem Blatt",
-     "Fertig, wenn mindestens drei verschiedene Netze gezeichnet und im Umschlag sind.",
+     "Pappquadrate, Kreppband, Tippkasten auf dem Blatt",
+     "Fertig, wenn mindestens drei verschiedene Netze gezeichnet und im Umschlag sind. Dann sucht weiter.",
      "Faltet jedes Netz noch einmal zum Würfel.",
      "Forscherblatt „Unsere Würfelnetze“"
     ]
@@ -237,25 +240,25 @@
       "name": "Papiernetze aus den Umschlägen, Magnete"
      },
      {
-      "typ": "thema",
-      "ref": "mathe/koerpernetze?abschnitt=spiele",
-      "name": "Ablauf der Mathekonferenz (Thema Körpernetze, Spiele)"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortspeicher"
      }
     ],
     "kommentar": "Gleiche Netze werden durch das Aufeinanderlegen selbst gefunden. So lernen die Kinder das Kriterium verschieden durch eigenes Handeln und nicht durch eine Vorgabe.",
     "auftrag": [
-     "12 Minuten",
+     "15 Minuten",
      "Stapelt gleiche Netze und wählt ein neues Netz für die Tafel.",
      "Zwei Paare zusammen",
      "Netze drehen, umdrehen und aufeinanderlegen",
      "Fertig, wenn jeder Stapel nur gleiche Netze enthält.",
-     "Ein Kind der anderen Gruppe prüft einen Stapel.",
+     "Ein Kind des anderen Paares prüft einen Stapel.",
      "Mathekonferenz mit den Papiernetzen"
     ]
    },
    {
     "phase": "Übung",
-    "min": 27,
+    "min": 17,
     "soz": [
      "ea",
      "pa"
@@ -270,26 +273,76 @@
      4
     ],
     "lehrer": "Zeigt ein Netz vom Blatt und macht vor, wie man im Kopf faltet: „Ich lasse dieses Quadrat als Boden liegen und klappe die anderen hoch.“\nErklärt: „Kreuze an. Schreibe K unter das Netz, wenn du es nur im Kopf geprüft hast, und M, wenn du es gelegt hast.“\nLenkt schnelle Kinder zu den Sternaufgaben. Legt Pappquadrate für alle bereit, die ein Netz nachbauen wollen.",
-    "kinder": "Prüfen sechs Netze, zuerst im Kopf, bei Zweifeln mit Pappquadraten.\nBegründen bei einem falschen Netz: „Diese beiden Flächen liegen beim Falten übereinander.“\nFärben bei der Sternaufgabe die gegenüberliegende Fläche und vergleichen mit dem Nachbarkind.",
+    "kinder": "Prüfen sechs Netze, zuerst im Kopf, bei Zweifeln mit Pappquadraten.\nBegründen bei einem falschen Netz: „Beim Falten liegen zwei Flächen übereinander.“\nFärben bei der Sternaufgabe die gegenüberliegende Fläche und vergleichen mit dem Nachbarkind.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b2"
+      "ref": "b2",
+      "name": "Würfelnetz oder nicht?"
      },
      {
       "typ": "frei",
       "name": "Pappquadrate zum Nachlegen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Nach dem Legen folgt das Falten in der Vorstellung. Die Zeichen K und M machen sichtbar, wie jedes Kind prüft, und erlauben den Wechsel zum Material ohne Gesichtsverlust. So wird aus dem Wiedererkennen kein bloßes Auswendigwissen [[pkcinz 252–254]].",
+    "kommentar": "Nach dem Legen folgt das Falten in der Vorstellung. Die Zeichen K und M machen sichtbar, wie jedes Kind prüft, und erlauben den Wechsel zum Material ohne Gesichtsverlust. So wird aus dem Wiedererkennen kein bloßes Auswendigwissen.",
     "auftrag": [
-     "22 Minuten",
-     "Prüfe die Netze und begründe ein falsches Netz.",
+     "17 Minuten",
+     "Prüfe die Netze und begründe bei einem, warum es nicht geht.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Pappquadrate, Satzanfang auf dem Blatt",
      "Fertig, wenn alle sechs Netze angekreuzt sind und eine Begründung steht.",
      "Faltet bei Uneinigkeit das Netz mit Pappquadraten.",
      "Blatt „Würfelnetz oder nicht?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft die sechs Netze, legt jedes unsichere mit Pappquadraten nach und begründet mit dem Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft im Kopf, bearbeitet die Aufgabe mit den gegenüberliegenden Flächen und erklärt, welches Quadrat ein falsches Netz retten würde."
+     }
+    ]
+   },
+   {
+    "phase": "Netzrätsel für das Partnerkind",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Zeichne sechs Quadrate, die zusammenhängen. Entscheide selbst vorher, ob es ein Würfelnetz ist, und verrate es nicht.“\nErinnert: Geprüft wird zuerst im Kopf, dann am Material.\nSammelt zwei Rätsel ein, bei denen die Paare uneinig waren, und lässt sie vorn falten.",
+    "kinder": "Zeichnen je ein Netz auf das 2-cm-Raster und tauschen.\nDas Partnerkind tippt „Würfelnetz“ oder „kein Würfelnetz“ und begründet.\nBeide legen die Figur mit Pappquadraten und falten zur Kontrolle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2-cm-Raster, Pappquadrate, Kreppband"
+     }
+    ],
+    "kommentar": "Wer selbst ein falsches Netz baut, muss vorher wissen, woran es scheitern soll. Die Figuren liegen oft anders als auf dem Blatt und lassen sich nicht aus dem Gedächtnis beantworten.",
+    "auftrag": [
+     "10 Minuten",
+     "Erfinde ein Netzrätsel und löse das deines Partnerkindes.",
+     "Zu zweit",
+     "Pappquadrate zum Prüfen",
+     "Fertig, wenn jedes Kind ein Rätsel gelöst hat.",
+     "Falten mit den Pappquadraten",
+     "Netzrätsel"
     ]
    },
    {
@@ -314,15 +367,21 @@
       "name": "großes Netz aus Tonpapier mit beweglichem Quadrat"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit dem Merksatz"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merksatz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortspeicher"
      }
     ],
-    "kommentar": "Das neue Netz zeigt, ob die Kinder das Kriterium anwenden oder nur bekannte Bilder wiederfinden. Die Daumenprobe gibt ein Bild für die Folgestunde."
+    "kommentar": "Das gezeigte Netz hat die verlockende Viererreihe und ist trotzdem falsch. Wer das Kriterium anwendet statt Bilder wiederzuerkennen, sieht die doppelte Fläche."
    }
   ],
-  "material": "Für jedes Paar: sechs Pappquadrate mit 5 cm Kantenlänge, Klebestreifen, Schere, Karopapier mit großen Kästchen, Briefumschlag\nFür die Lehrkraft: Würfel aus Steckquadraten, sechs mit Klebestreifen zum Rechteck verbundene Quadrate, großes Netz aus Tonpapier mit beweglichem Quadrat, Magnete\nArbeitsblätter: „Unsere Würfelnetze“ und „Würfelnetz oder nicht?“\nVorher ausprobieren: Die Pappquadrate müssen sich mit Klebestreifen leicht falten lassen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Ob sechs Quadrate ein Würfelnetz sind, entscheidet das Falten. Es darf keine Fläche doppelt liegen und keine fehlen.\n– Alle elf Netze zu finden und zu begründen, dass es keine weiteren gibt, ist Stoff der Folgestunde.\n– Erst handeln, dann im Kopf falten.\n\nDifferenzierung\n– Basis: Tippkarte mit der Viererreihe, Pappquadrate zum Legen beim Prüfen, Satzanfänge.\n– Erweitert: alle Netze suchen und nach Ähnlichkeiten ordnen, gegenüberliegende Flächen finden, ein falsches Netz reparieren.\n– Sprache: Wörter Fläche, Kante, falten, gegenüber, doppelt mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– In der Mathekonferenz heftet jede Gruppe nur ein Netz an, die Sternaufgabe zu den gegenüberliegenden Flächen entfällt.\n\nSicherheit\n– Scheren mit runder Spitze, am Platz benutzen und nicht damit herumlaufen.",
+  "material": "Je Paar (12): 6 Pappquadrate mit 8 cm, Kreppband, Schere, 2 Blätter mit 2-cm-Raster, Briefumschlag\nJe Kind: die zwei Blätter, Bleistift, Buntstift\nLehrkraft: Würfel aus Steckquadraten, Rechteck aus 6 Quadraten, großes Netz mit beweglichem Quadrat, Magnete, Timer\nReserve: je Paar 1 Spielwürfel",
+  "notizen": "Plan B\n– Zeit knapp: In der Konferenz heftet jede Gruppe nur ein Netz an, die Sternaufgabe zu den Gegenflächen entfällt.\n– Kreppband hält nicht: Steckquadrate oder Bierdeckel mit Klebeband verwenden.\nErwartete Ergebnisse\n– Meist werden Kreuz, T-Form und Netze mit Viererreihe zuerst gefunden. Die Klasse kommt oft nicht auf alle 11.\nOrganisation\n– Gedrehte Netze an der Tafel zunächst hängen lassen und dann von der Klasse prüfen.\n– Umschläge mit Namen beschriften, die Netze werden wieder gebraucht.\nSicherheit\n– Scheren mit runder Spitze, nur am Platz benutzen.",
   "sachanalyse": "Was ein Würfelnetz ist\n– Würfelnetze gehören zu den Hexominos: Sechs Quadrate hängen zusammen und lassen sich zu einem Würfel falten [[pkcwnb 1–2]]\n– Zählt man durch Drehen oder Spiegeln ineinander überführbare Netze als gleich, gibt es elf Würfelnetze [[pkcwnb 1–2]]\n\nFinden und Prüfen\n– Netze entstehen durch Aufschneiden, durch Abrollen und Umfahren eines Würfels oder durch Zusammensetzen und Falten von Quadraten [[pkcinz 249]]\n– Handlungen in beide Richtungen, vom Würfel zum Netz und zurück, stützen den Begriff besonders [[pkcinz 249]]\n– Wer weiß, dass es sechs Flächen sind und nur bestimmte Anordnungen passen, kann Fehlversuche verringern [[pkcwnu1 2]]\n– Vier Quadrate in einer Reihe bilden beim Falten einen Mantel, an jeder Seite fehlt dann noch eine Fläche [[pkcinz 251]]\n\nVorstellung und Schwierigkeiten\n– Raumvorstellung heißt, in Gedanken mit geometrischen Objekten zu handeln, sie entwickelt sich zwischen sieben und dreizehn Jahren besonders stark [[pkcwnb 1]]\n– Netze werden oft auswendig gewusst statt im Kopf gefaltet und dann in ungewohnter Lage nicht erkannt [[pkcinz 252–254]]\n– Gedrehte und gespiegelte Netze halten Kinder für verschieden, das sollte zunächst gelten dürfen [[pkcwnu1 5–6]]\n– Material und zeichnerische Forschermittel helfen, Gedanken beim Falten zu beschreiben [[pkcwnu2 3]]",
   "lernvoraussetzungen": "Die Kinder kennen den Würfel und seine quadratischen Flächen. Sie können schneiden und kleben und zeichnen auf Kästchenpapier. Netze von Körpern sind für sie neu, der Begriff Würfelnetz wird in der Stunde eingeführt.",
   "lv": {
@@ -403,7 +462,96 @@
    "Der Schüler kann im Gespräch mit einem zweiten Paar durch Drehen und Umdrehen der Papiernetze gleiche Würfelnetze einander zuordnen.",
    "Der Schüler kann durch Falten im Kopf oder am Material richtig unter sechs Anordnungen die Würfelnetze bestimmen.",
    "Der Schüler kann an einem falschen Netz mit den Wörtern aus dem Wortspeicher begründen, warum es sich nicht zum Würfel falten lässt."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Probe: Sechs Pappquadrate mit Kreppband verbinden, falten, wieder lösen und neu kleben",
+    "tage": 3
+   },
+   {
+    "t": "Je Paar 6 Pappquadrate mit 8 cm schneiden und in eine Tüte legen",
+    "tage": 2
+   },
+   {
+    "t": "Netzpapier mit 2-cm-Raster und die beiden Blätter kopieren, je Paar einen Briefumschlag bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Wortspeicherkarten drucken, Würfel aus Steckquadraten, Rechteck und großes Tonpapiernetz vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortspeicher",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Würfelnetz"
+     },
+     {
+      "v": "Fläche"
+     },
+     {
+      "v": "Kante"
+     },
+     {
+      "v": "falten"
+     },
+     {
+      "v": "gegenüber"
+     },
+     {
+      "v": "übereinander"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Forscherfrage:\nWelche sechs Quadrate lassen sich zu einem Würfel falten?\n\nMerksatz:\nEin Würfelnetz hat sechs Quadrate.\nBeim Falten liegt keine Fläche doppelt und keine fehlt.\n\nBlatt „Würfelnetz oder nicht?“, Netze zeilenweise von links:\n1) ja, nein, nein, ja, ja, nein\nNein, weil beim 2 mal 3 großen Rechteck und bei den beiden anderen Netzen Flächen übereinander liegen.\n3) Gegenüber der gelben Fläche: beim Kreuz das zweite Quadrat unter der Mitte, beim zweiten Netz das dritte Quadrat der Viererreihe, bei der Treppe das vierte Quadrat."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Augen für das Netz",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Zeichnet ein kreuzförmiges Würfelnetz an und sagt: „Macht daraus einen Spielwürfel. Gegenüber müssen immer 7 Augen zusammenkommen. Zeichnet die Zahlen ein und prüft erst im Kopf.“\nDanach dasselbe mit einem Netz in Treppenform.",
+   "kinder": "Schreiben in jedes Quadrat eine Zahl von 1 bis 6, suchen zuerst die drei Gegenpaare 1 und 6, 2 und 5, 3 und 4.\nSchneiden das Netz aus, falten es und prüfen die Summen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2-cm-Raster, Schere, ein Spielwürfel je Paar"
+    }
+   ],
+   "kommentar": "Die Gegenflächen werden nun nicht nur gefunden, sondern für eine Regel gebraucht. Lohnt sich für die Zeit nach dem Netzrätsel oder für eine sehr schnelle Klasse."
+  },
+  "dida": {
+   "exemplar": "Am Würfelnetz lernen die Kinder, einen Körper und seine ausgebreitete Oberfläche aufeinander zu beziehen. Der Würfel ist dafür das klarste Beispiel: Alle Flächen sind gleich, deshalb entscheidet allein die Anordnung. Die Frage „Passt das zusammengefaltet?“ stellt sich später bei Quader, Pyramide und jeder Verpackung wieder.",
+   "gegenwart": "Die Kinder kennen den Spielwürfel und haben Pizzakartons oder Geschenkschachteln aufgefaltet. Dass dahinter ein flaches Stück mit fester Form steckt, haben die meisten noch nicht untersucht. Beim Basteln stoßen sie darauf, wenn ein Würfel aus einer Vorlage nicht schließt.",
+   "zukunft": "In Klasse 4 folgen Netze des Quaders und Körpermodelle, später die Berechnung von Oberflächen. Das Falten in Gedanken wird beim Lesen von Bauplänen und Zeichnungen gebraucht. Die gegenüberliegenden Flächen aus dieser Stunde helfen beim Spielwürfel und bei Musterwürfeln.",
+   "struktur": "Ein Netz braucht sechs Quadrate, die so an ganzen Kanten hängen, dass jede Würfelfläche genau einmal belegt wird. Wird eine doppelt belegt, fehlt an anderer Stelle eine. Drehen und Umdrehen ändern am Netz nichts Wesentliches, deshalb zählen solche Figuren als eines.",
+   "zugang": "Der aufklappende Würfel und daneben ein Rechteck aus sechs Quadraten, das sich nicht schließen lässt, werfen die Frage auf. Die Kinder dürfen erst vermuten und dann mit den Händen nachprüfen. Jede Antwort entscheidet sich am Material, nicht an der Lehrkraft.",
+   "reduktion": "Betrachtet werden nur Netze aus sechs gleich großen Quadraten ohne Klebelaschen. Dass es genau elf gibt, wird genannt, aber nicht bewiesen; die Begründung der Vollständigkeit bleibt für später. Kante an Kante heißt immer die ganze Kante.",
+   "methodik": "Zuerst wird gelegt und gefaltet, dann verglichen, erst zuletzt nur im Kopf geprüft. Ein fertiges Blatt mit elf Netzen am Anfang würde zum Auswendiglernen einladen. Die Konferenz zu viert liegt vor der Übung, damit gedrehte Netze geklärt sind, bevor jedes Kind allein urteilt.",
+   "diff": "Alle finden Netze, vergleichen sie und prüfen sechs Figuren. Die Basis startet mit der Viererreihe und hat Pappquadrate auch beim Prüfen. Die Erweiterung ordnet ihre Netze, bestimmt Gegenflächen und rettet ein falsches Netz. Hat ein Paar nach zehn Minuten noch kein Netz, zeigt die Lehrkraft auf den Tippkasten.",
+   "schwierig": "Gedrehte Netze gelten als neu: die Papiernetze aufeinanderlegen und eines wenden lassen. Beim Falten wechselt die Standfläche und der Überblick geht verloren: ein Quadrat als Boden markieren und liegen lassen. Die Vermutung „vier in einer Reihe reicht“ entsteht: ein Gegenbeispiel mit zwei Flächen auf derselben Seite falten."
+  }
  },
  "blaetter": [
   {
@@ -427,13 +575,11 @@
      "figurArt": "motiv",
      "motiv": "",
      "stufe": "mittel",
-     "typ": "punktfeld",
-     "motivName": "",
-     "figur": []
+     "typ": "punktfeld"
     },
     {
      "anw": "So viele verschiedene Würfelnetze haben wir gefunden:",
-     "loesung": "Es gibt höchstens elf verschiedene Würfelnetze.",
+     "loesung": "Höchstens 11 (gedrehte zählen nur einmal).",
      "niveau": 0,
      "z": 1,
      "lin": "",

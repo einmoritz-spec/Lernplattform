@@ -320,7 +320,7 @@
    }
   ],
   "material": "Je Paar (12 Paare): 3 Würfel mit Augen, 1 Zwanzigerfeld mit Plättchen in zwei Farben für Basispaare\nLehrkraft: 4 große Würfel\nJe Kind: Heft, Bleistift, 2 kleine Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Weil gegenüberliegende Seiten zusammen 7 ergeben, lässt sich die verdeckte Summe berechnen und begründen.\n– Addieren und Ergänzen bis 20 sind Werkzeug für die Begründung, nicht das Übungsziel.\n– Erwartete Schwierigkeit: Kinder zählen auch Seitenflächen mit oder vergessen die Unterseite des unteren Würfels. Beim Öffnen die drei Flächen einzeln antippen lassen.\nDifferenzierung\n– Basis: Zweiertürme, Ergänzen bis 14 am Zwanzigerfeld.\n– Erweitert: Türme mit vier und fünf Würfeln, Regel in Worten.\n– Beide zaubern oder erklären vor Publikum.\nPlan B\n– Findet die Klasse die Siebener-Paare nicht, einen großen Würfel reihum drehen lassen und jede Fläche mit ihrer Gegenfläche anschreiben.\nWenn die Zeit knapp wird\n– Den Dreierturm nur gemeinsam an der Tafel voraussagen, der Zauberzettel wird Hausaufgabe.",
+  "notizen": "Plan B\n– Findet die Klasse die Siebener-Paare nicht, einen großen Würfel reihum drehen und jede Fläche mit ihrer Gegenfläche anschreiben.\n– Wird die Zeit knapp, den Dreierturm nur gemeinsam an der Tafel voraussagen; der Zauberzettel wird Hausaufgabe.\nErwartete Ergebnisse\n– Zweierturm: verdeckt = 14 minus oben, also 8 bis 13.\n– Dreierturm: 21 minus oben; Viererturm mit oben 2: 26.\nOrganisation\n– Würfel erst auf ein Zeichen anfassen, beim Gespräch in die Tischmitte legen.\n– Beim Einstieg schaut die Lehrkraft während des Bauens weg und wirft nur einen Blick auf die obere Zahl.",
   "sachanalyse": "Würfel und Summen\n– Beim Würfelraten werden die Augen von drei Würfeln zuerst geschickt addiert [[wittm90 157, 159]]\n– Danach nennt die Lehrkraft nur die Summe verdeckter Würfel, die Kinder finden die Augenzahlen durch Fragen und Rechnen [[wittm90 157, 159]]\n– Bei drei Summanden ergeben zwei geschickt zuerst 10, dann wird daraus eine einprägsame Kernaufgabe [[pkagah 1]]\nErgänzen und Umkehren\n– Beim Ergänzen wird ein Unterschied dynamisch bestimmt [[pkarsv 24]]\n– Die Subtraktion ist die Umkehroperation der Addition, gezieltes Umkehren nutzt Zahlzusammenhänge [[pkagsh 1]]\nÜben mit Sinn\n– Ergebnisse lassen sich aus beherrschten Aufgaben ableiten [[pkarsv 38]]\n– Beim produktiven Üben arbeiten Kinder in größeren Sinnzusammenhängen nach ihren Möglichkeiten [[wittm90 157, 159, 161]]\n– Die Rückmeldung kommt dabei oft aus der Sache selbst [[wittm90 157, 159, 161]]",
   "lernvoraussetzungen": "Die Kinder rechnen bis 20 sicher, kennen die Würfelbilder und können eine Tabelle mit zwei Spalten führen.",
   "lv": {
@@ -417,11 +417,54 @@
     "stufe": "",
     "saetze": 6,
     "liste": [
-     {"v":"Ich zaubere","r":"","bild":"zeichen:schauen"},
-     {"v":"Ich erkläre","r":"","bild":"zeichen:sprechen"}
+     {
+      "v": "Ich zaubere",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Ich erkläre",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts gezaubert",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an: „Verdeckt sind zusammen 31. Wie viele Würfel hat der Turm, und was liegt oben? Höchstens 6 Würfel.“\nFragt: „Geht auch eine andere Höhe? Warum nicht?“\nDanach stellen sich die Paare eigene Rückwärtsrätsel.",
+   "kinder": "Suchen die nächste Siebenerzahl über 31: 35 sind 5 Würfel, 35 minus 31 ist 4, oben liegt die 4.\nBegründen, dass bei 6 Würfeln oben 11 liegen müsste und es keine 11 gibt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar Heft, große Würfel zum Nachbauen"
+    }
+   ],
+   "kommentar": "Die Regel wird umgekehrt: aus der Summe werden Turmhöhe und obere Zahl erschlossen. Das fordert Paare, die sicher vorhersagen, und zeigt, warum die Lösung eindeutig ist."
+  },
+  "dida": {
+   "exemplar": "Der Würfelturm zeigt, dass hinter einem verblüffenden Ergebnis eine Beziehung stehen kann, die man begründen kann. Die Kinder erleben den Weg vom Sammeln einzelner Fälle zu einem Grund, der für alle Fälle gilt. Die feste Summe der Gegenseiten ist dafür klein genug, um sie am Würfel selbst zu prüfen.",
+   "gegenwart": "Würfel kennen die Kinder aus Brettspielen, die Seiten gegenüber haben die wenigsten je verglichen. Zaubertricks reizen sie, weil sie selbst wissen wollen, wie es geht, und ihn zu Hause vorführen können.",
+   "zukunft": "Eine feste Größe zu finden und damit eine unbekannte zu berechnen, ist der Kern vieler späterer Aufgaben bis zur Gleichung. Die Regel „Anzahl mal 7 minus oben“ bereitet darauf vor, eine Rechnung für beliebige Fälle in Worte zu fassen. Am Würfelnetz taucht die Lage der Gegenseiten wieder auf.",
+   "struktur": "Jeder Würfel trägt oben und unten zusammen 7 Augen. Ein Turm hat so viele solcher Paare wie Würfel, sichtbar ist davon nur die oberste Fläche. Die Seitenflächen gehören nicht zu den verdeckten Augen und spielen für die Summe keine Rolle.",
+   "zugang": "Die Lehrkraft nennt eine Zahl, die sie scheinbar nicht wissen kann, und das Kind prüft selbst nach. So entsteht die Frage nach dem Grund, ohne dass jemand sie stellen muss. Antworten lassen sich jederzeit durch Öffnen des Turms überprüfen.",
+   "reduktion": "Gebaut wird mit gewöhnlichen Spielwürfeln, deren Gegenseiten zusammen 7 ergeben. Als verdeckt zählen nur die waagerechten Berührflächen und die Unterseite am Tisch. Der Term wird in Worten und mit Zahlen geschrieben, ein Buchstabe für die obere Zahl kommt nicht vor.",
+   "methodik": "Die Kinder sammeln erst Zahlenpaare, bevor sie den Würfel untersuchen, denn die immer gleiche 14 gibt der Untersuchung ein Ziel. Die Vorführung steht nach der Begründung, sonst würde der Trick nur nachgesprochen. Mit Rollen für Zaubern und Erklären muss die Regel angewendet und gesagt werden.",
+   "diff": "Alle bauen Türme, finden die Gegenseiten und treten in einer Rolle auf. Die Basis legt die verdeckten Augen mit Plättchen und ergänzt bis 14. Die Erweiterung begründet ohne Würfel in der Hand und überträgt auf vier und fünf Würfel. Die Lehrkraft schaut in die Tabellen: Wer beim dritten Turm noch jede Fläche einzeln zählt und sich vertut, bekommt das Zwanzigerfeld.",
+   "schwierig": "Seitenflächen werden mitgezählt: beim Öffnen nur die Flächen antippen lassen, die vorher aufeinander oder auf dem Tisch lagen. Die unterste Fläche wird vergessen: den unteren Würfel als Letztes kippen. Aus zwei Fällen wird sofort eine Regel: mit einem neuen Turm prüfen und nach dem Grund am Würfel fragen."
+  }
  },
  "blaetter": []
 }

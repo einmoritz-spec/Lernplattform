@@ -6,16 +6,16 @@
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Anweisungen in Befehlssprache und Alltagssprache ineinander übersetzen und als Programm testen",
+  "grobziel": "Wege auf einem Gitter mit den Befehlen „vor“, „links“ und „rechts“ beschreiben, nachvollziehen und als Programm testen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
-   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "leitidee": "Raum und Form",
    "quelle": {
-    "id": "kmk-m-p6",
-    "t": "übersetzen symbolische und formale Sprache in Alltagssprache und umgekehrt"
+    "id": "th26-m-16",
+    "t": "Wege beschreiben und Wegbeschreibungen nachvollziehen"
    }
   },
   "amk": [
@@ -27,7 +27,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit dem Papierroboter auf dem Gitter",
+     "bed": "mit dem Pappdreieck als Roboter auf dem Gitter",
      "mass": "Befehl für Befehl",
      "inhalt": "ein vorgegebenes Programm",
      "op": "ausführen"
@@ -127,19 +127,25 @@
     "tz": [
      1
     ],
-    "lehrer": "Spielt selbst den Roboter: „Sagt mir, wie ich zur Tafel komme. Ich tue genau, was ihr sagt.“ Führt ungenaue Ansagen wörtlich aus, zum Beispiel läuft sie bei „Geh los“ nur einen winzigen Schritt.\nLegt die Karten „vor“, „links“ und „rechts“ aus und klärt: Bei „links“ und „rechts“ dreht sich der Roboter nur, er geht nicht weiter.\nLässt ein Roboterkind auf einem aufgeklebten Gitter nach den Karten laufen.\nNennt das Ziel: „Eine Reihe von Befehlen heißt Programm.“",
+    "lehrer": "Spielt selbst den Roboter: „Sagt mir, wie ich zur Tafel komme. Ich tue genau, was ihr sagt.“ Führt ungenaue Ansagen wörtlich aus, zum Beispiel läuft sie bei „Geh los“ nur einen winzigen Schritt.\nLegt die Karten „vor“, „links“ und „rechts“ aus und klärt: Bei „links“ und „rechts“ dreht sich der Roboter nur, er geht nicht weiter.\nLässt ein Roboterkind auf einem aufgeklebten Gitter nach den Karten laufen.\nNennt das Wort und das Ziel: „Eine Reihe von Befehlen heißt Programm. Heute schreibt ihr Programme und findet Fehler darin.“",
     "kinder": "Geben Anweisungen und merken, dass „da rüber“ nicht reicht.\nProbieren die drei Befehle am eigenen Körper aus.\nLegen gemeinsam ein Programm mit den Karten, ein Kind läuft es ab. Die anderen prüfen, ob es nur das tut, was auf den Karten steht.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b2"
-     },
-     {
       "typ": "frei",
       "name": "Gitter aus Klebeband mit 4 mal 4 Feldern auf dem Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merkplakat"
      }
     ],
-    "kommentar": "Der Einstieg knüpft an das Wegbeschreiben aus dem Alltag an [[pkdinfsteck 1]]. Das wörtliche Ausführen zeigt, warum Anweisungen eindeutig sein müssen. Die Drehung ohne Schritt ist die häufigste Stolperstelle und wird deshalb am eigenen Körper geklärt."
+    "kommentar": "Das wörtliche Ausführen zeigt, warum eine Anweisung eindeutig sein muss. Dass „links“ und „rechts“ nur drehen, wird am eigenen Körper geklärt, bevor es auf dem kleinen Gitter zählt."
    },
    {
     "phase": "Bearbeitungsphase",
@@ -156,7 +162,7 @@
      1,
      2
     ],
-    "lehrer": "Zeigt am Blatt die Rollen: Ein Kind liest Befehl für Befehl, das andere zieht den Papierroboter. Bei jeder Aufgabe wird getauscht.\nGeht herum und fragt: „Wohin schaut dein Roboter jetzt? Was bedeutet dann links?“\nRät Paaren mit Drehproblemen, das Blatt nicht zu drehen, sondern nur den Roboter.",
+    "lehrer": "Zeigt am Blatt die Rollen: Ein Kind liest Befehl für Befehl, das andere zieht das Dreieck, seinen Roboter. Bei jeder Aufgabe wird getauscht.\nGeht herum und fragt: „Wohin schaut dein Roboter jetzt? Was bedeutet dann links?“\nRät Paaren mit Drehproblemen, das Blatt nicht zu drehen, sondern nur den Roboter.",
     "kinder": "Führen das erste Programm aus und prüfen, bei welchem Zeichen der Roboter ankommt.\nSchreiben in Aufgabe 2 ein eigenes Programm um die grauen Felder und lassen es vom Partnerkind testen.\nVerbessern es, wenn der Roboter woanders ankommt.",
     "medien": [
      {
@@ -164,24 +170,39 @@
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "frei",
+      "name": "je Paar ein Pappdreieck als Roboter"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Das Ausführen geht dem Schreiben voraus. Der Wechsel zwischen Befehlswort, Bewegung und Gitter fordert die Kinder, deshalb bleibt es bei drei Befehlen [[pkedform 8]]. Für Aufgabe 2 gibt es mehrere richtige Programme, der Test entscheidet.",
+    "kommentar": "Ausführen kommt vor dem Schreiben, weil man nur Befehle aufschreiben kann, deren Wirkung man kennt. Für Aufgabe 2 gibt es mehrere richtige Programme, darum entscheidet der Test und nicht die Lösung der Lehrkraft.",
     "auftrag": [
      "17 Minuten",
      "Führt Programm 1 aus, schreibt Programm 2 und testet es.",
      "Mit dem Nachbarkind, die Rollen wechseln",
-     "Papierroboter, Karten an der Tafel",
+     "Pappdreieck, Befehlskarten an der Tafel",
      "Fertig, wenn der Roboter im Test beim Herz ankommt.",
      "Das Partnerkind führt das Programm genau aus.",
      "Blatt „Roboter-Programme“, Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 und 2. Das Partnerkind liest jeden Befehl einzeln vor. In Aufgabe 2 erst den Roboter ziehen, dann den Befehl aufschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vor dem Ausführen von Aufgabe 1 das Zielfeld tippen. Bei Aufgabe 2 einen zweiten Weg ins Heft schreiben."
+     }
     ]
    },
    {
@@ -200,8 +221,8 @@
      3,
      4
     ],
-    "lehrer": "Stellt Aufgabe 3 vor: „In diesem Programm steckt genau ein Fehler. Ratet nicht. Testet Schritt für Schritt.“\nLässt zuerst allein suchen, dann zu zweit vergleichen.\nGibt schnellen Paaren Aufgabe 4 mit der Schleife: „Was bedeutet Wiederhole 4-mal?“",
-    "kinder": "Fahren das Programm nach und merken, dass der Roboter beim Kreis statt beim Herz landet.\nSuchen die Stelle, ab der der Weg falsch wird, und ersetzen beim 6. Befehl „rechts“ durch „links“.\nSchnelle Paare führen die Schleife aus und finden ein Quadrat.",
+    "lehrer": "Stellt Aufgabe 3 vor: „In diesem Programm steckt genau ein Fehler. Ratet nicht. Testet Schritt für Schritt.“\nLässt zuerst allein suchen, dann zu zweit vergleichen.\nHält nach 10 Minuten an und lässt ein Paar den falschen Befehl nennen.\nGibt schnellen Paaren vorher schon Aufgabe 4 mit der Schleife: „Was bedeutet Wiederhole 4-mal?“",
+    "kinder": "Fahren das Programm nach und merken, dass der Roboter beim Kreis statt beim Herz landet.\nSuchen die Stelle, ab der der Weg falsch wird, und ersetzen beim 6. Befehl „rechts“ durch „links“.\nEin Paar nennt die Stelle: „Beim 6. Befehl muss er sich nach links drehen.“\nSchnelle Paare führen die Schleife aus und finden ein Quadrat.",
     "medien": [
      {
       "typ": "blatt",
@@ -209,15 +230,15 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar ein Papierroboter"
+      "name": "je Paar ein Pappdreieck als Roboter"
      }
     ],
-    "kommentar": "Fehler im Code finden gehört zu den Aufgaben mit kleinen Robotern [[pkdinfstat 41–54]]. Gewissenhaftes Testen ist wichtiger als Ausprobieren [[giprim]]. Die Schleife ist eine Zugabe und wird nicht für alle erwartet.",
+    "kommentar": "Erst allein suchen heißt, dass jedes Kind selbst Befehl für Befehl prüfen muss. Das Ziel „Kreis statt Herz“ verrät nur, dass etwas falsch ist, nicht wo.",
     "auftrag": [
-     "10 Minuten",
+     "10 Minuten, dann 2 Minuten Vergleich",
      "Finde den falschen Befehl und verbessere ihn.",
      "Erst allein, dann mit dem Nachbarkind",
-     "Papierroboter, Tipp: Der Fehler kommt erst spät.",
+     "Pappdreieck, Tipp: Der Fehler kommt erst spät.",
      "Fertig, wenn das verbesserte Programm beim Herz endet.",
      "Testet das verbesserte Programm gemeinsam.",
      "Aufgabe 3, für Schnelle Aufgabe 4"
@@ -238,23 +259,29 @@
      3,
      4
     ],
-    "lehrer": "Lässt ein Roboterkind das falsche Programm aus Aufgabe 3 auf dem Boden laufen und stoppt an der Fehlerstelle.\nFragt: „Der Roboter hat alles richtig gemacht. Warum kommt er trotzdem falsch an?“\nSammelt Alltagsprogramme: „Wo macht ihr Schritt für Schritt immer dasselbe?“\nDaumenprobe: „Ich kann in einem Programm einen Fehler suchen.“",
+    "lehrer": "Legt das falsche Programm aus Aufgabe 3 mit Karten aus, legt das Herz auf das Zielfeld, lässt ein Roboterkind laufen und stoppt an der Fehlerstelle.\nFragt: „Der Roboter hat alles richtig gemacht. Warum kommt er trotzdem falsch an?“\nSammelt Alltagsprogramme: „Wo macht ihr Schritt für Schritt immer dasselbe?“\nDaumenprobe: „Ich kann in einem Programm einen Fehler suchen.“",
     "kinder": "Zeigen mit „Stopp“, wo der Weg falsch wird.\nErklären: „Er macht genau, was da steht. Der falsche Befehl dreht ihn in die falsche Richtung, und dann sind alle Schritte danach falsch.“\nNennen Beispiele wie Zähne putzen, Spielregeln oder eine Bauanleitung.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlskarten"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "frei",
+      "name": "Bodengitter, ein Gegenstand als Herz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merkplakat"
      }
     ],
-    "kommentar": "Das Ausführen im Großen macht die Folgen eines einzigen Befehls für alle sichtbar. Die Beispiele aus dem Alltag zeigen, dass Algorithmen nicht nur im Computer vorkommen [[giprim]]."
+    "kommentar": "Am großen Gitter sehen alle gleichzeitig, an welcher Stelle sich der richtige und der falsche Weg trennen. Die Alltagsbeispiele zeigen, dass Schritt-für-Schritt-Anweisungen nicht nur für Roboter gelten."
    }
   ],
-  "material": "Je Paar: Blatt „Roboter-Programme“ und ein Papierroboter aus dem Blatt „Karten und Roboter“\nFür die Lehrkraft: Befehlskarten und Merkplakat aus demselben Blatt, Klebeband für ein Gitter mit 4 mal 4 Feldern, Timer\nVorher vorbereiten: Gitter abkleben, Papierroboter ausschneiden. Ein Blatt ergibt acht Roboter, für mehr Paare zweimal drucken.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Programm wird genau so ausgeführt, wie es dasteht. Darum testet man Schritt für Schritt.\n– Die Stunde braucht kein Gerät. Ein Bodenroboter kann das Roboterkind ersetzen, seine Befehle müssen dann zu den Karten passen.\n\nDifferenzierung\n– Basis: Aufgaben 1 und 2 mit Vorlesen durch das Partnerkind, der Papierroboter zeigt die Blickrichtung.\n– Erweitert: zweiter Weg in Aufgabe 2, Schleife in Aufgabe 4, eigenes Fehlerprogramm.\n– Sprache: Befehlswörter liegen als Karten mit Bedeutung sichtbar aus.\n\nWenn die Zeit knapp wird\n– Aufgabe 4 entfällt, die Fehlersuche wird gemeinsam am Bodengitter gemacht.",
+  "material": "Je Paar 1 Blatt „Roboter-Programme“ und 1 Pappdreieck als Roboter\nKlebeband für das Bodengitter (4 mal 4 Felder), Timer",
+  "notizen": "Plan B\n– Zeit knapp: Aufgabe 4 entfällt. Die Fehlersuche wird gemeinsam am Bodengitter gemacht.\n– Ein Bodenroboter kann das Roboterkind ersetzen, wenn seine Befehle zu den Karten passen.\nErwartete Ergebnisse\n– Aufgabe 1: Stern. Aufgabe 3: 6. Befehl „links“ statt „rechts“. Aufgabe 4: Quadrat, Ende wie Anfang.\nOrganisation\n– Das Blatt bleibt liegen, nur der Roboter dreht sich.\n– Rollen nach jeder Aufgabe tauschen.",
   "sachanalyse": "Algorithmus und Programm\n– Ein Algorithmus ist eine ausführbare Vorschrift zur Lösung eines Problems: Die Schritte sind eindeutig und führen nach endlicher Zeit zu einem Ergebnis [[giprim]]\n– Eine Anweisung ist eine Vorschrift, die beim Abarbeiten eines Programms auszuführen ist [[pkedform 5]]\n– Ein Computerprogramm führt alle Anweisungen der Reihe nach aus, in der gewohnten Leserichtung [[pkedform 5]]\n– Eine Programmiersprache hat eine feste Syntax mit kleinem, verkürztem Wortschatz, was sprachlich schwache Kinder entlasten kann [[pkedform 5]]\n– Schleifen führen Anweisungen oder Blöcke mehrfach hintereinander aus [[pkedform 5]]\n\nTesten und Fehler finden\n– Grundbausteine sind Anweisung, Sequenz, Wiederholung und Verzweigung [[giprim]]\n– Bis Ende Klasse 4 sollen Kinder Algorithmen entwerfen, umsetzen und gewissenhaft testen, nicht nur ausprobieren [[giprim]]\n– Mit einem kleinen Bodenroboter lassen sich Wege programmieren, Codes nachvollziehen und Fehler finden [[pkdinfstat 41–54]]\n\nZugang im Unterricht\n– Algorithmen begegnen Kindern im Alltag etwa als Spielregeln oder Bauanleitungen [[giprim]]\n– Erste Erfahrungen mit Algorithmen, die an den Alltag anknüpfen, bereiten das Verständnis formalerer Algorithmen vor [[pkdinfsteck 1]]\n– Programmieren geht auch ganz ohne Software, etwa mit Formenmustern [[pkedform 1]]",
   "lernvoraussetzungen": "Die Kinder unterscheiden am eigenen Körper links und rechts und kennen Wegbeschreibungen aus dem Alltag. Sie lesen kurze Befehlswörter. Das Programmieren mit festen Befehlen und die Drehung aus der Sicht des Roboters sind neu.",
   "lv": {
@@ -303,7 +330,7 @@
    ],
    "kons": [
     {
-     "t": "Papierroboter mit Spitze zum Mitdrehen für jedes Paar bereitlegen",
+     "t": "Pappdreiecke mit Spitze zum Mitdrehen für jedes Paar bereitlegen",
      "art": "diff"
     },
     {
@@ -323,11 +350,102 @@
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann mit dem Papierroboter auf dem Gitter Befehl für Befehl ein vorgegebenes Programm ausführen.",
+   "Der Schüler kann mit dem Pappdreieck als Roboter auf dem Gitter Befehl für Befehl ein vorgegebenes Programm ausführen.",
    "Der Schüler kann mit den Befehlen „vor“, „links“ und „rechts“ vollständig für einen Weg mit Hindernissen ein Programm schreiben.",
    "Der Schüler kann durch schrittweises Testen mit dem Partnerkind genau den falschen Befehl in einem Programm finden.",
    "Der Schüler kann am eigenen Beispiel mit den Wörtern Befehl, Programm und testen erklären, warum ein einziger falscher Befehl den Roboter an ein anderes Ziel führt."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Befehlskarten für das Bodengitter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "vor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 54V12M18 26l14-14 14 14'/></g></svg>",
+      "n": 6
+     },
+     {
+      "v": "links",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M44 52V34c0-9-7-15-16-15H14M24 9L14 19l10 10'/></g></svg>",
+      "n": 2
+     },
+     {
+      "v": "rechts",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M20 52V34c0-9 7-15 16-15h14M40 9l10 10-10 10'/></g></svg>",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Merkplakat: So programmieren wir",
+    "art": "text",
+    "text": "So programmieren wir\n\nEin Befehl nach dem anderen.\nDer Roboter macht genau, was im Programm steht.\n\nvor: ein Feld nach vorn\nlinks: auf dem Feld nach links drehen\nrechts: auf dem Feld nach rechts drehen\n\nTesten: Befehl lesen, ausführen, nächster Befehl."
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Aufgabe 1: Der Roboter kommt beim Stern an.\nAufgabe 2 (ein Weg): vor, rechts, vor, vor, links, vor, rechts, vor.\nKürzer geht es auch: vor, rechts, vor, vor, vor, links, vor.\nAufgabe 3: Der 6. Befehl ist falsch. Statt „rechts“ muss „links“ stehen.\nAufgabe 4: Ein Quadrat. Am Ende steht der Roboter wieder am Start und schaut wie am Anfang.\nReserve (Rückweg nach dem ersten Weg): rechts, rechts, vor, rechts, vor, vor, vor, links, vor."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Befehlskarten drucken und schneiden, Merkplakat drucken",
+    "tage": 1
+   },
+   {
+    "t": "12 Pappdreiecke als Roboter schneiden, unten 1 cm breit und 1,5 cm hoch, die Spitze ist die Blickrichtung",
+    "tage": 1
+   },
+   {
+    "t": "Gitter mit 4 mal 4 Feldern mit Klebeband auf den Boden kleben",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Rückweg",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Euer Roboter steht beim Herz in Aufgabe 2. Programmiert ihn zurück zum Start. Er darf nicht rückwärts fahren.“\nFragt: „Was muss er zuerst tun?“",
+   "kinder": "Schreiben das Rückwegprogramm ins Heft und testen es.\nStellen fest: „Zum Umdrehen braucht er zweimal rechts oder zweimal links.“ Manche merken, dass „links“ und „rechts“ jetzt anders herum aussehen.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare oder die ganze Klasse, wenn Aufgabe 3 früh gelöst ist. Der Roboter schaut jetzt auf die Kinder zu, erst hier müssen sie die Drehung wirklich aus seiner Sicht denken."
+  },
+  "dida": {
+   "exemplar": "Das Gitter mit drei Befehlen steht für jedes Programm: Eine Folge eindeutiger Anweisungen wird der Reihe nach ausgeführt. Wer hier einen falschen Befehl durch schrittweises Prüfen findet, hat den Kern des Testens erlebt, ohne ein Gerät zu brauchen.",
+   "gegenwart": "Drittklässler beschreiben einander Wege und befolgen Spielregeln oder Bauanleitungen, bei denen ein ausgelassener Schritt das Ergebnis verdirbt. Die Stunde nimmt das Wegbeschreiben und verlangt, was im Alltag oft fehlt: Jede Angabe muss ohne Zeigen verständlich sein.",
+   "zukunft": "Aus Befehl, Programm und Test werden später Schleifen, Bedingungen und das Arbeiten mit Programmierumgebungen. Die Drehung aus der Sicht des Roboters ist außerdem eine Übung im Wechsel der Perspektive, die beim Lesen von Plänen gebraucht wird.",
+   "struktur": "Der Standort und die Blickrichtung bilden zusammen den Zustand des Roboters. „vor“ ändert nur den Standort, „links“ und „rechts“ ändern nur die Richtung. Jeder Befehl wirkt auf den Zustand, den alle früheren erzeugt haben, darum macht ein falscher Befehl alle folgenden Schritte falsch.",
+   "zugang": "Die Lehrkraft spielt einen Roboter, der ungenaue Ansagen wörtlich nimmt, und so entsteht die Frage, wie man eindeutig befiehlt. Danach wandert dieselbe Handlung vom Körper auf das Bodengitter und vom Bodengitter auf das Blatt, wo das Dreieck die Blickrichtung sichtbar hält.",
+   "reduktion": "Es gibt nur drei Befehle, die Drehung ist immer eine Vierteldrehung und das Feld ist klein. Verzweigungen und Rückwärtsfahren fehlen, die Schleife erscheint nur als Zugabe. Ein echter Roboter führt Befehle ebenso der Reihe nach aus, die Vereinfachung verfälscht also den Ablauf nicht.",
+   "methodik": "Ausführen, Schreiben und Fehlersuche folgen aufeinander, weil jede Stufe die vorige braucht. Zu zweit liest ein Kind und zieht das andere, so kann der Lesende nichts stillschweigend ergänzen. Ein Bodenroboter als Gerät wäre reizvoll, mit einem Dreieck je Paar fährt aber jedes Kind gleichzeitig.",
+   "diff": "Alle führen aus, schreiben und suchen den Fehler. Basis lässt sich jeden Befehl einzeln vorlesen und schreibt erst nach dem Ziehen auf. Erweitert tippt vorher das Ziel, sucht einen zweiten Weg und untersucht die Schleife. Die Lehrkraft entscheidet bei Aufgabe 1: Wer die Drehung mit einem Schritt verbindet, bekommt die Basishilfe.",
+   "schwierig": "Beim Befehl „links“ geht das Dreieck zusätzlich ein Feld weiter: Die Lehrkraft lässt den Befehl am Merkplakat lesen und nur drehen. Zeigt die Spitze nach unten, wird links und rechts vertauscht: Das Kind stellt sich selbst in dieselbe Richtung. Wer das ganze Programm streichen will, fährt bis zur ersten falschen Stelle und ändert nur diese."
+  }
  },
  "blaetter": [
   {
@@ -369,9 +487,9 @@
      "typ": "tabelle"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20204%20164%22%20width%3D%22204%22%20height%3D%22164%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22200%22%20height%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%22102.0%2C48.0%20105.5%2C57.1%20115.3%2C57.7%20107.7%2C63.9%20110.2%2C73.3%20102.0%2C68.0%2093.8%2C73.3%2096.3%2C63.9%2088.7%2C57.7%2098.5%2C57.1%22%20fill%3D%22%23f0b400%22%20stroke%3D%22%237a5a00%22/%3E%3Ccircle%20cx%3D%2222.0%22%20cy%3D%2262.0%22%20r%3D%2211%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%237a1f22%22/%3E%3Cpath%20d%3D%22M102.0%20129.0L115.0%20152.0L89.0%20152.0Z%22%20fill%3D%22%2322a35a%22%20stroke%3D%22%230f5a30%22/%3E%3Cpath%20d%3D%22M62.0%2034.0C42.0%2020.0%2053.0%205.0%2062.0%2016.0C71.0%205.0%2082.0%2020.0%2062.0%2034.0Z%22%20fill%3D%22%23e0567a%22%20stroke%3D%22%237a2440%22/%3E%3Cg%20transform%3D%22rotate%280%2022.0%20144.0%29%22%3E%3Crect%20x%3D%2210.75%22%20y%3D%22135.75%22%20width%3D%2222.5%22%20height%3D%2221.75%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M13.0%20135.75L22.0%20126.0L31.0%20135.75Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2226.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 204 164' width='204' height='164'%3E%3Crect x='2' y='2' width='200' height='160' fill='%23fff'/%3E%3Cpath d='M42 2V162M82 2V162M122 2V162M162 2V162M2 42H202M2 82H202M2 122H202' stroke='%235b6773' fill='none'/%3E%3Crect x='2' y='2' width='200' height='160' fill='none' stroke='%232f3a46' stroke-width='2'/%3E%3Cpolygon points='102.0,48.0 105.5,57.1 115.3,57.7 107.7,63.9 110.2,73.3 102.0,68.0 93.8,73.3 96.3,63.9 88.7,57.7 98.5,57.1' fill='%23f0b400' stroke='%237a5a00'/%3E%3Ccircle cx='22.0' cy='62.0' r='11' fill='%23e5484d' stroke='%237a1f22'/%3E%3Cpath d='M102.0 129.0L115.0 152.0L89.0 152.0Z' fill='%2322a35a' stroke='%230f5a30'/%3E%3Cpath d='M62.0 34.0C42.0 20.0 53.0 5.0 62.0 16.0C71.0 5.0 82.0 20.0 62.0 34.0Z' fill='%23e0567a' stroke='%237a2440'/%3E%3Cg transform='rotate(0 22.0 144.0)'%3E%3Crect x='10.75' y='135.75' width='22.5' height='21.75' rx='4' fill='%237aa7ee' stroke='%231f3f70' stroke-width='1.5'/%3E%3Cpath d='M13.0 135.75L22.0 126.0L31.0 135.75Z' fill='%231f3f70'/%3E%3Ccircle cx='17.5' cy='146.0' r='3' fill='%23fff'/%3E%3Ccircle cx='26.5' cy='146.0' r='3' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.8039,
-     "breite": 36,
+     "breite": 40,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -386,9 +504,9 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20204%20164%22%20width%3D%22204%22%20height%3D%22164%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%238a96a3%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%238a96a3%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%238a96a3%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22200%22%20height%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M142.0%2074.0C122.0%2060.0%20133.0%2045.0%20142.0%2056.0C151.0%2045.0%20162.0%2060.0%20142.0%2074.0Z%22%20fill%3D%22%23e0567a%22%20stroke%3D%22%237a2440%22/%3E%3Cg%20transform%3D%22rotate%280%2022.0%20144.0%29%22%3E%3Crect%20x%3D%2210.75%22%20y%3D%22135.75%22%20width%3D%2222.5%22%20height%3D%2221.75%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M13.0%20135.75L22.0%20126.0L31.0%20135.75Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2226.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 204 164' width='204' height='164'%3E%3Crect x='2' y='2' width='200' height='160' fill='%23fff'/%3E%3Crect x='2' y='42' width='40' height='40' fill='%238a96a3' stroke='%235b6773' stroke-width='1'/%3E%3Crect x='42' y='42' width='40' height='40' fill='%238a96a3' stroke='%235b6773' stroke-width='1'/%3E%3Crect x='42' y='122' width='40' height='40' fill='%238a96a3' stroke='%235b6773' stroke-width='1'/%3E%3Cpath d='M42 2V162M82 2V162M122 2V162M162 2V162M2 42H202M2 82H202M2 122H202' stroke='%235b6773' fill='none'/%3E%3Crect x='2' y='2' width='200' height='160' fill='none' stroke='%232f3a46' stroke-width='2'/%3E%3Cpath d='M142.0 74.0C122.0 60.0 133.0 45.0 142.0 56.0C151.0 45.0 162.0 60.0 142.0 74.0Z' fill='%23e0567a' stroke='%237a2440'/%3E%3Cg transform='rotate(0 22.0 144.0)'%3E%3Crect x='10.75' y='135.75' width='22.5' height='21.75' rx='4' fill='%237aa7ee' stroke='%231f3f70' stroke-width='1.5'/%3E%3Cpath d='M13.0 135.75L22.0 126.0L31.0 135.75Z' fill='%231f3f70'/%3E%3Ccircle cx='17.5' cy='146.0' r='3' fill='%23fff'/%3E%3Ccircle cx='26.5' cy='146.0' r='3' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.8039,
-     "breite": 36,
+     "breite": 40,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -453,9 +571,9 @@
      "typ": "tabelle"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20204%20164%22%20width%3D%22204%22%20height%3D%22164%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22200%22%20height%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M102.0%2034.0C82.0%2020.0%2093.0%205.0%20102.0%2016.0C111.0%205.0%20122.0%2020.0%20102.0%2034.0Z%22%20fill%3D%22%23e0567a%22%20stroke%3D%22%237a2440%22/%3E%3Ccircle%20cx%3D%22102.0%22%20cy%3D%22102.0%22%20r%3D%2211%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%237a1f22%22/%3E%3Cg%20transform%3D%22rotate%280%2022.0%20144.0%29%22%3E%3Crect%20x%3D%2210.75%22%20y%3D%22135.75%22%20width%3D%2222.5%22%20height%3D%2221.75%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M13.0%20135.75L22.0%20126.0L31.0%20135.75Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2226.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 204 164' width='204' height='164'%3E%3Crect x='2' y='2' width='200' height='160' fill='%23fff'/%3E%3Cpath d='M42 2V162M82 2V162M122 2V162M162 2V162M2 42H202M2 82H202M2 122H202' stroke='%235b6773' fill='none'/%3E%3Crect x='2' y='2' width='200' height='160' fill='none' stroke='%232f3a46' stroke-width='2'/%3E%3Cpath d='M102.0 34.0C82.0 20.0 93.0 5.0 102.0 16.0C111.0 5.0 122.0 20.0 102.0 34.0Z' fill='%23e0567a' stroke='%237a2440'/%3E%3Ccircle cx='102.0' cy='102.0' r='11' fill='%23e5484d' stroke='%237a1f22'/%3E%3Cg transform='rotate(0 22.0 144.0)'%3E%3Crect x='10.75' y='135.75' width='22.5' height='21.75' rx='4' fill='%237aa7ee' stroke='%231f3f70' stroke-width='1.5'/%3E%3Cpath d='M13.0 135.75L22.0 126.0L31.0 135.75Z' fill='%231f3f70'/%3E%3Ccircle cx='17.5' cy='146.0' r='3' fill='%23fff'/%3E%3Ccircle cx='26.5' cy='146.0' r='3' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.8039,
-     "breite": 36,
+     "breite": 40,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -470,65 +588,13 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20204%20164%22%20width%3D%22204%22%20height%3D%22164%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22200%22%20height%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22rotate%280%2062.0%20144.0%29%22%3E%3Crect%20x%3D%2250.75%22%20y%3D%22135.75%22%20width%3D%2222.5%22%20height%3D%2221.75%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M53.0%20135.75L62.0%20126.0L71.0%20135.75Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2257.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2266.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 204 164' width='204' height='164'%3E%3Crect x='2' y='2' width='200' height='160' fill='%23fff'/%3E%3Cpath d='M42 2V162M82 2V162M122 2V162M162 2V162M2 42H202M2 82H202M2 122H202' stroke='%235b6773' fill='none'/%3E%3Crect x='2' y='2' width='200' height='160' fill='none' stroke='%232f3a46' stroke-width='2'/%3E%3Cg transform='rotate(0 62.0 144.0)'%3E%3Crect x='50.75' y='135.75' width='22.5' height='21.75' rx='4' fill='%237aa7ee' stroke='%231f3f70' stroke-width='1.5'/%3E%3Cpath d='M53.0 135.75L62.0 126.0L71.0 135.75Z' fill='%231f3f70'/%3E%3Ccircle cx='57.5' cy='146.0' r='3' fill='%23fff'/%3E%3Ccircle cx='66.5' cy='146.0' r='3' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.8039,
-     "breite": 36,
+     "breite": 40,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "name": "Karten und Roboter",
-   "s": {
-    "titel": "Karten und Roboter",
-    "groesse": 14,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "seitenzahl": false,
-    "klasse": "3",
-    "lin": "3"
-   },
-   "bs": [
-    {
-     "text": "Die großen Karten liegen beim Spiel auf dem Boden. Die kleinen Roboter werden ausgeschnitten, jedes Paar bekommt einen. Die Spitze zeigt, wohin der Roboter schaut.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "woerter": "vor, vor, vor, vor, links, links, rechts, rechts",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 3,
-     "typ": "wortkarten"
-    },
-    {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20528%2066%22%20width%3D%22528%22%20height%3D%2266%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%2033%2035%29%22%3E%3Crect%20x%3D%2218.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M21.0%2024.0L33%2011.0L45.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2228.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2237.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%2269%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%2099%2035%29%22%3E%3Crect%20x%3D%2284.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M87.0%2024.0L99%2011.0L111.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2294.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22103.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22135%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20165%2035%29%22%3E%3Crect%20x%3D%22150.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M153.0%2024.0L165%2011.0L177.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22160.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22169.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22201%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20231%2035%29%22%3E%3Crect%20x%3D%22216.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M219.0%2024.0L231%2011.0L243.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22226.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22235.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22267%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20297%2035%29%22%3E%3Crect%20x%3D%22282.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M285.0%2024.0L297%2011.0L309.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22292.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22301.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22333%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20363%2035%29%22%3E%3Crect%20x%3D%22348.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M351.0%2024.0L363%2011.0L375.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22358.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22367.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22399%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20429%2035%29%22%3E%3Crect%20x%3D%22414.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M417.0%2024.0L429%2011.0L441.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22424.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22433.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22465%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20495%2035%29%22%3E%3Crect%20x%3D%22480.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M483.0%2024.0L495%2011.0L507.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22490.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22499.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
-     "ratio": 0.125,
-     "breite": 55,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    },
-    {
-     "titel": "So programmieren wir",
-     "text": "Ein Befehl nach dem anderen. Der Roboter macht **genau**, was im Programm steht.",
-     "beispiel": "vor: ein Feld nach vorn\nlinks: auf dem Feld nach links drehen\nrechts: auf dem Feld nach rechts drehen",
-     "symbol": "merken",
-     "farbe": "gelb",
-     "hoehe": "inhalt",
-     "typ": "merkplakat"
     }
    ]
   }

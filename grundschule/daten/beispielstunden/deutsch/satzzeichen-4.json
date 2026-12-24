@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Beim Schreiben das Satzende mit einem Punkt setzen und den nächsten Satz groß beginnen",
+  "grobziel": "Beim Schreiben das Satzende mit einem Punkt kennzeichnen und den nächsten Satzanfang groß schreiben",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
    ],
    "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-8",
-    "t": "Satzzeichen richtig setzen:"
+    "id": "th26-d-11",
+    "t": "die Großschreibung des Satzanfangs und des Anfangs von Überschriften beachten"
    }
   },
   "grobziel2": "Holzwegsätze erproben und untersuchen, wie ein Punkt die Bedeutung verändert",
@@ -149,7 +149,7 @@
       "name": "Einstiegsstreifen"
      }
     ],
-    "kommentar": "Das Langsame Herausziehen lässt jedes Kind den Holzweg selbst gehen. Der Ärger über den Unsinn macht das Zeichen nötig.",
+    "kommentar": "Das langsame Herausziehen lässt jedes Kind den Holzweg selbst gehen. Der Ärger über den Unsinn macht das Zeichen nötig.",
     "kommentarAp": "Die Überraschung sorgt für Lachen und für echte Aufmerksamkeit. Alle dürfen gemeinsam lesen."
    },
    {

@@ -13,11 +13,11 @@
    ],
    "kb": "Sprache und Sprachgebrauch untersuchen",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "den Satz als Sinneinheit erkennen und Satzarten unterscheiden"
+    "id": "th26-d-einsichten",
+    "t": "Satzarten unterscheiden"
    }
   },
-  "grobziel2": "Im Rollenspiel gezielt erzählen, fragen und bitten und passend darauf reagieren",
+  "grobziel2": "Im Rollenspiel eigene Anliegen verständlich vortragen und darauf reagieren",
   "grobMeta2": {
    "th": [
     "sach",
@@ -25,8 +25,8 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "über Sprache angeleitet nachdenken und in vorgegebenen Sprachhandlungssituationen anwenden"
+    "id": "th26-d-2",
+    "t": "eigene Anliegen verständlich vortragen"
    }
   },
   "kinderziel": "Heute höre ich, ob jemand mir erzählt, mich fragt oder mich um etwas bittet.",
@@ -131,7 +131,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Stirnband mit Antennen, 1 Stoffhund"
+      "name": "1 Stirnband mit Antennen, 1 Stoffhund"
      },
      {
       "typ": "karten",
@@ -139,7 +139,7 @@
       "name": "Sätze für Rudi"
      }
     ],
-    "kommentar": "Die Reaktion des Roboters zeigt, dass jeder Satz etwas vom Gegenüber will. So wird die Absicht ohne Fachwörter erlebbar.",
+    "kommentar": "Rudi tut bei jedem Satz etwas anderes. So wird die Absicht sichtbar, bevor es dafür ein Wort gibt.",
     "kommentarAp": "Die Lehrkraft macht sich selbst zum Roboter. Das nimmt die Scheu vor dem Vorspielen."
    },
    {
@@ -256,8 +256,8 @@
      2,
      3
     ],
-    "lehrer": "Bildet acht Dreiergruppen und legt je Gruppe die Bildkarten verdeckt hin.\nZeigt die Rollen mit zwei Kindern: Sprecher zieht eine Karte und sagt einen Satz, Drücker drückt die Taste, Rudi reagiert.\nRegel: „Rudi macht nur, was niemandem wehtut oder peinlich ist. Er darf immer ‚Stopp‘ sagen.“\nWechselt die Rollen nach jeder Karte im Uhrzeigersinn.\nGeht herum und fragt: „Was wolltest du mit dem Satz?“",
-    "kinder": "Ziehen eine Karte, zum Beispiel Ball, und sagen: „Gib mir bitte den Ball.“\nDrücken die Hand-Taste, Rudi reicht den gemalten Ball.\nTauschen die Rollen.\nSagen dem Drücker, ob er richtig lag.",
+    "lehrer": "Bildet acht Dreiergruppen und legt je Gruppe die Bildkarten verdeckt hin.\nZeigt die Rollen mit zwei Kindern: Sprecher zieht eine Karte und sagt einen Satz, Drücker drückt die Taste, Rudi reagiert.\nRegel: „Rudi macht nur, was niemandem wehtut oder peinlich ist. Er darf immer ‚Stopp‘ sagen.“\nWechselt die Rollen nach jeder Karte im Uhrzeigersinn.\nGeht herum und fragt: „Was wolltest du mit dem Satz?“\nStoppt nach dem Spiel kurz: „Ein Satz, bei dem Rudi richtig reagiert hat?“ Zwei Gruppen spielen ihn vor.",
+    "kinder": "Ziehen eine Karte, zum Beispiel Ball, und sagen: „Gib mir bitte den Ball.“\nDrücken die Hand-Taste, Rudi reicht den gemalten Ball.\nTauschen die Rollen.\nSagen dem Drücker, ob er richtig lag.\nZwei Gruppen spielen einen gelungenen Satz vor, die anderen zeigen die Taste.",
     "medien": [
      {
       "typ": "karten",
@@ -319,8 +319,8 @@
    }
   ],
   "material": "1 Stirnband mit Antennen für die Lehrkraft, 8 Papierstirnbänder für die Rudis, 1 Stoffhund\nJe Kind: 1 Pappstreifen (etwa 6 × 20 cm), Klebestift, Buntstifte\n1 fertiger Musterstreifen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Mit einem Satz will ich etwas: erzählen, fragen oder bitten. Der andere reagiert verschieden.\n– Fachwörter und Satzzeichen werden nicht gefordert.\n– Die Stimme ist eine Hilfe, aber nicht alles. Bei Fragen mit „Wer“ oder „Was“ geht sie oft nicht hoch.\nDifferenzierung\n– Basis: Satzanfänge, Taste nur zeigen.\n– Erweitert: alle drei Sätze zu einer Karte, Stimme erklären, Kniffelsatz mit „weil“.\nWenn die Zeit knapp wird\n– Tasten nur mit Bleistift anmalen. Im Spiel zwei Runden je Kind.\nSicherheit\n– Rudi führt nur harmlose Bitten aus. Keine Bitten zum Anfassen anderer Kinder, zum Klettern oder Rennen.",
-  "sachanalyse": "Was Sätze wollen\n– Mit Sätzen will man Verschiedenes, etwa erzählen, fragen, bitten, auffordern oder rufen [[gsg 106]]\n– Was man mitteilt oder feststellt, steht meist in einem Aussagesatz, er ist der häufigste [[gsg 107]]\n– Wer fragt, will etwas erfahren, was er noch nicht weiß [[gsg 108]]\n– Eine Aufforderung spricht jemanden direkt an und kann Bitte, Befehl oder Wunsch sein [[gsg 112]]\nHören und antworten\n– Am Ende eines Aussagesatzes geht die Stimme nach unten [[gsg 107]]\n– Am Ende einer Frage geht die Stimme nach oben [[gsg 109]]\n– Steht das Verb in der Frage vorn, antwortet man mit Ja, Nein oder auch vielleicht [[gsg 108]]\n– Auf eine Frage mit Fragewort reicht ein Wort, oder man antwortet mit einem Satz [[gsg 109]]\n– Laut Sätze bilden und ihre Art bestimmen lassen, Unsinnssätze machen dabei Spaß [[mmg 10]]",
+  "notizen": "Organisation\n– Acht Dreiergruppen. Die Rollen wechseln nach jeder Karte im Uhrzeigersinn.\n– Lesen ist nicht nötig, die Wörter auf den Karten helfen nur der Lehrkraft.\nErwartete Ergebnisse\n– Die meisten hören den Unterschied bei klaren Sätzen. Höfliche Bitten in Frageform dürfen strittig bleiben.\nPlan B\n– Wird die Zeit knapp, Tasten nur mit Bleistift anmalen und im Spiel nur zwei Runden je Kind spielen.\n– Ohne Stirnbänder hält Rudi die Hände als Antennen an den Kopf.\nSicherheit\n– Rudi führt nur harmlose Bitten aus. Keine Bitten zum Anfassen anderer Kinder, zum Klettern oder Rennen.",
+  "sachanalyse": "Was Sätze wollen\n– Mit Sätzen will man Verschiedenes, etwa erzählen, fragen, bitten, auffordern oder rufen [[gsg 106]]\n– Was man mitteilt oder feststellt, steht meist in einem Aussagesatz, er ist der häufigste [[gsg 107]]\n– Wer fragt, will etwas erfahren, was er noch nicht weiß [[gsg 108]]\n– Eine Aufforderung spricht jemanden direkt an und kann ein Befehl oder ein Wunsch sein [[gsg 112]]\nHören und antworten\n– Am Ende eines Aussagesatzes geht die Stimme nach unten [[gsg 107]]\n– Am Ende einer Frage geht die Stimme nach oben [[gsg 109]]\n– Steht das Verb in der Frage vorn, antwortet man mit Ja, Nein oder auch vielleicht [[gsg 108]]\n– Auf eine Frage mit Fragewort reicht ein Wort, oder man antwortet mit einem Satz [[gsg 109]]\n– Laut Sätze bilden und ihre Art bestimmen lassen, Unsinnssätze machen dabei Spaß [[mmg 10]]",
   "lernvoraussetzungen": "Die Kinder sprechen in kurzen Sätzen, hören im Kreis zu und haben schon mit Klebstoff gearbeitet. Lesen und Schreiben sind nicht nötig.",
   "lv": {
    "vw": [
@@ -467,7 +467,7 @@
      {
       "v": "Ball",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='55' r='35'/><path d='M15 55h70M50 20q-30 35 0 70M50 20q30 35 0 70'/></g></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='38'/><path fill='black' d='M50 36l13 10-5 16H42l-5-16z'/><path d='M50 36V12M63 46l23-8M58 62l14 20M42 62L28 82M37 46l-23-8'/></g></svg>"
      },
      {
       "v": "Buch",
@@ -497,7 +497,7 @@
      {
       "v": "Hund",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 46L12 40V26l14 6h16l8 14h26l12-14 2 16-8 10v36H72V68H44v20H34V54zM24 40h1'/></g></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='34' cy='36' r='20'/><path d='M18 24q-14 4-8 30q10 2 14-14M50 24q14 4 8 30q-10 2-14-14'/><circle cx='27' cy='33' r='2'/><circle cx='41' cy='33' r='2'/><path d='M29 45q5 6 10 0'/><ellipse cx='34' cy='42' rx='4' ry='3' fill='black'/><path d='M48 52q34-6 36 20v16H74V76H56v12H46V56M84 66q12-6 8-22'/></g></svg>"
      },
      {
       "v": "Mütze",
@@ -506,7 +506,47 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rudi ist kaputt",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Setzt das Stirnband wieder auf: „Rudi ist kaputt. Er macht oft das Falsche. Helft ihm.“\nAntwortet auf „Gib mir den Stift!“ nur mit „Ja“, nickt bei „Wie heißt du?“ und gibt bei „Ich habe einen Stift.“ den Stift her.\nFragt: „Was wollte der Satz? Was hätte Rudi tun müssen?“",
+   "kinder": "Rufen „Stopp, Rudi!“, halten die richtige Taste hoch und erklären: „Ich wollte den Stift haben, keine Antwort.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stirnband, 1 Stift"
+    },
+    {
+     "typ": "frei",
+     "name": "Fernbedienungen der Kinder"
+    }
+   ],
+   "kommentar": "Fehler zu verbessern verlangt mehr als Zuordnen: Die Kinder müssen sagen, was der Sprecher wollte. Das lohnt sich, wenn das Spiel früh endet, und kommt ohne neues Material aus."
+  },
+  "dida": {
+   "exemplar": "Erzählen, fragen und bitten sind drei Dinge, die Kinder jeden Tag mit Sätzen tun. An ihnen erfahren sie, dass ein Satz etwas vom Gegenüber will. Darauf beruht jede spätere Einteilung in Satzarten.",
+   "gegenwart": "Erstklässler bitten um den Kleber, fragen nach dem Weg zur Toilette und erzählen vom Wochenende. Sie erleben, dass andere falsch reagieren, wenn die Bitte wie eine Erzählung klingt, etwa bei „Ich habe keinen Stift.“",
+   "zukunft": "Aus den drei Absichten werden später Aussagesatz, Fragesatz und Aufforderungssatz mit Punkt, Fragezeichen und Ausrufezeichen. Wer die Absicht schon hört, muss dann nur das Zeichen dazulernen.",
+   "struktur": "Zu jedem Satz gehören ein Sprecher mit einer Absicht, die Wörter mit der Stimme und ein Hörer, der reagiert. Die Reaktion zeigt, ob die Absicht angekommen ist. Die Stimme hilft, entscheidet aber nicht allein.",
+   "zugang": "Ein Roboter, der genau tut, was ein Satz will, macht die Wirkung sichtbar und komisch. Die Kinder müssen weder lesen noch Fachwörter kennen. Ohr, Fragezeichen und Hand stehen als Tasten für die drei Reaktionen.",
+   "reduktion": "Ausgewählt sind drei Absichten. Ausrufe, Befehlston und Satzzeichen bleiben weg. Das Fragezeichen auf der Taste dient nur als Bildzeichen. Dass eine Frage eine Bitte meinen kann, erscheint erst am Ende als Kniffelsatz und wird nicht zur Regel gemacht.",
+   "methodik": "Erst zusehen, dann vorhersagen, dann mit der eigenen Fernbedienung antworten und zuletzt selbst sprechen: Das Verstehen geht dem Bilden voraus. In Dreiergruppen weiß der Sprecher, was er wollte, und kann sofort bestätigen. Kreisgespräche allein ließen die meisten nur zuhören.",
+   "diff": "Alle hören, drücken eine Taste und sprechen im Spiel. Basis bekommt klar betonte Sätze, Satzanfänge und darf auf die gedrückte Taste schauen. Erweitert bildet zu einem Bild alle drei Sätze und erklärt höfliche Bitten. Die Lehrkraft entscheidet beim Raten der sechs Sätze, wer ohne Vorbild zeigt.",
+   "schwierig": "Kinder halten jeden Satz mit „du“ für eine Frage: „Du gehst jetzt raus“ sagen lassen und fragen, ob jemand antworten soll. Alle drücken, was der Nachbar drückt: erst Augen zu, dann zeigen. Rudi will alles tun: Die Stopp-Regel vor dem Spiel vormachen."
+  }
  },
  "blaetter": []
 }

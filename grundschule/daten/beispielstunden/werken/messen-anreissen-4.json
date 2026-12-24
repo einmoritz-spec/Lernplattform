@@ -141,7 +141,7 @@
      1,
      2
     ],
-    "lehrer": "Legt einen Karton mit gerader Ecke unter die Dokumentenkamera oder ans große Lineal.\nFragt: „Wo ist die Null? Ist sie ganz am Ende?“ und markiert sie rot.\nLegt die Null genau an die untere Kante, setzt bei 8 cm links einen Punkt und rechts einen Punkt, verbindet sie.\nMacht absichtlich einen Fehler: Legt den Anfang des Maßstabs statt der Null an. „Wird es gleich lang?“\nReißt 12 cm von der linken Kante genauso an.",
+    "lehrer": "Legt einen Karton mit gerader Ecke unter die Dokumentenkamera oder ans große Lineal.\nFragt: „Wo ist die Null? Ist sie ganz am Ende?“ und markiert sie rot.\nLegt die Null genau an die untere Kante, setzt bei 8 cm links einen Punkt und rechts einen Punkt, verbindet sie.\nMacht absichtlich einen Fehler: Legt bei einem Lineal mit Rand den Anfang statt der Null an. „Wird es gleich lang?“\nReißt 12 cm von der linken Kante genauso an.",
     "kinder": "Zeigen die Null an ihrem eigenen Maßstab.\nSprechen mit: „Null an die Kante, Punkt, Punkt, Linie.“\nEntdecken den Fehler: „Die Null liegt nicht an.“\nErklären, warum zwei Punkte nötig sind: „Sonst wird die Linie schief.“",
     "medien": [
      {
@@ -248,6 +248,11 @@
       "typ": "karten",
       "ref": "k1",
       "name": "Schritte zum Anreißen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen Bestellzettel"
      }
     ],
     "kommentar": "Beide Paare sind gleichzeitig Kunde und Werkstatt, niemand wartet. Der Rückweg mit Zahl macht den Fehler zur Information.",
@@ -396,8 +401,8 @@
     "kommentar": "Die Ursachen werden benannt, ohne ein Paar bloßzustellen. Der Sprechsatz bleibt als Merkhilfe."
    }
   ],
-  "material": "Je Kind: 1 Stahlmaßstab (30 cm), 1 Bleistift, 1 Probekarton (etwa 15 × 10 cm, eine gerade Ecke)\nJe Gruppe (6 Gruppen): 2 Scheren, 6 dünne Kartonstücke (etwa 18 × 15 cm, mit gerader Ecke), 4 Korken, 1 Schuhkarton, 1 kleine Figur, Klebstoff\nBasisgruppen: Kartonstreifen in 8 cm, 5 cm, 6 cm und 4 cm Breite, je etwa 18 cm lang\nLehrkraft: Dokumentenkamera oder großes Tafellineal, 1 Meterstab, 1 viel zu großes Pappstück, roter Folienstift",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Von der Null aus messen, zweimal markieren, verbinden. So bekommt ein anderer genau das Bestellte.\n– Nur ganze Zentimeter. Kein Winkel: Die gerade Kartonecke ist die Bezugskante, vorher mit dem Anschlagwinkel geprüft.\nDifferenzierung\n– Basis: Streifen mit fester Breite, rote Null, nur die Länge.\n– Erweitert: beide Maße, Schätzen, Skizze mit Maßzahlen.\n– Die zwei Paare einer Gruppe haben dieselbe Stufe, damit jede Bestellung baubar ist.\nWann passt ein Teil?\n– Die Kante trifft den Zentimeterstrich, höchstens eine Bleistiftbreite daneben.\nSicherheit\n– Scheren mit Spitze nach unten weitergeben. Stahlmaßstäbe haben Kanten: Nicht damit fechten, flach ablegen.\nWenn die Zeit knapp wird\n– Runde 2 nur mit der Tischplatte, ein Paar bestellt, beide bauen mit.\nWer früher fertig ist\n– Bestellt beim anderen Paar einen Stuhlsitz oder malt ein Muster auf den Teppich.",
+  "material": "Je Kind: 1 Stahlmaßstab (30 cm), 1 Bleistift, 1 Probekarton (etwa 15 × 10 cm, eine gerade Ecke)\nJe Gruppe (6 Gruppen): 2 Scheren, 6 dünne Kartonstücke (etwa 18 × 15 cm, mit gerader Ecke), 4 Korken, 1 Schuhkarton, 1 kleine Figur, Klebstoff\nBasisgruppen: Kartonstreifen 8, 6, 5 und 4 cm breit, je etwa 18 cm lang\nLehrkraft: 1 Schuhkarton, 1 Figur, 1 viel zu großes Pappstück, Dokumentenkamera oder Tafellineal, 1 Lineal mit Rand vor der Null, 1 Meterstab, roter Folienstift",
+  "notizen": "Erwartete Ergebnisse\n– Die Striche sind 6, 9 und 12 cm lang.\n– Ein Teil passt, wenn die Kante den bestellten Zentimeterstrich trifft, höchstens eine Bleistiftbreite daneben.\n\nSicherheit\n– Scheren geschlossen und mit dem Griff voran weitergeben. Stahlmaßstäbe liegen flach, niemand ficht damit.\n\nOrganisation\n– Beide Paare einer Gruppe haben dieselbe Stufe, damit jede Bestellung baubar ist.\n– Wer früher fertig ist, bestellt beim anderen Paar einen Stuhlsitz.\n\nPlan B\n– Wird die Zeit knapp: In Runde 2 nur die Tischplatte bestellen und bauen.\n– Fehlen Schuhkartons, wird das Zimmer als Rechteck auf ein A3-Blatt gezeichnet.",
   "sachanalyse": "Messen mit dem Stahlmaßstab\n– In der Schuleingangsphase messen und reißen die Kinder unter Anleitung in ganzen Zentimetern an [[lpwe26 11]]\n– Angelegt wird das Lineal sorgfältig am Nullpunkt [[lihhwz]]\n– Der Stahlmaßstab ist ein Werkzeug zum Messen und zum Anreißen [[swk 39, 43]]\n– In den Arbeitsabläufen der Handreichung kommt das Messen und Anreißen gleich zu Beginn [[swk 22, 31, 33]]\n– Ein häufiger Fehler ist, von der Kante des Lineals statt vom Nullpunkt aus zu messen [[lihhwz]]\nPrüfen\n– Ob ein Maß stimmt, prüft man, indem man mit dem Stahlmaßstab nachmisst [[lpwe10 10]]\n– Bei einer Arbeit nach Anleitung soll regelmäßig überprüft werden, ob richtig gearbeitet wurde [[swk 12]]\n– Die Handreichung prüft beim Wasserrad den Anriss, bevor gesägt wird [[swk 22]]",
   "lernvoraussetzungen": "Die Kinder kennen den Zentimeter vom Messen mit dem Lineal und lesen Zahlen bis 20 sicher. Sie können mit der Schere auf einer geraden Linie schneiden und zu zweit eine Aufgabe teilen.",
   "lv": {
@@ -462,7 +467,7 @@
   },
   "vorher": [
    {
-    "t": "Eltern um Schuhkartons und dünnen Karton (Müslischachteln) bitten",
+    "t": "Eltern um Schuhkartons und dünnen Karton bitten",
     "tage": 14
    },
    {
@@ -470,11 +475,15 @@
     "tage": 2
    },
    {
+    "t": "Ein Lineal mit Rand vor der Null für das Vormachen heraussuchen",
+    "tage": 2
+   },
+   {
     "t": "Zettel in Originalgröße drucken und nachmessen: Die Striche müssen 6, 9 und 12 cm lang sein",
     "tage": 1
    },
    {
-    "t": "Karten schneiden und Gruppen nach Stufen einteilen",
+    "t": "Karten schneiden und Gruppen aus Paaren gleicher Stufe einteilen",
     "tage": 1
    }
   ],
@@ -525,7 +534,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "",
-    "saetze": 30,
+    "saetze": 12,
     "liste": [
      {
       "v": "passt",
@@ -538,6 +547,12 @@
       "bild": "zeichen:tauschen"
      }
     ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen Bestellzettel",
+    "art": "text",
+    "text": "Striche messen: a) 6 cm, b) 9 cm, c) 12 cm.\nRunde 1: Teppich 12 cm lang und 8 cm breit, Matratze 9 cm lang und 5 cm breit.\nRunde 2: Die Besteller wählen die Länge. Ein Teil passt, wenn die Kante den bestellten Zentimeterstrich trifft, höchstens eine Bleistiftbreite daneben."
    }
   ],
   "ziele": [
@@ -545,7 +560,42 @@
    "Die Schülerinnen und Schüler können auf dem Karton von der geraden Kante aus mit zwei Markierungen und einer Linie ein bestelltes Maß anreißen.",
    "Die Schülerinnen und Schüler können auf dem Bestellzettel so eindeutig mit Zahl und Einheit ein Teil für das Zimmer bestellen, dass ein anderes Paar es ohne Nachfragen bauen kann.",
    "Die Schülerinnen und Schüler können an den Teilen des anderen Paares durch Nachmessen ehrlich die bestellten Maße prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Lieferung ohne cm",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Liest einen Zettel vor: „Ich bestelle ein Regalbrett. Lang: 8. Breit: ein bisschen.“\nFragt: „Was kann die Werkstatt bauen, was nicht? Schreibt den Zettel so um, dass niemand fragen muss.“",
+   "kinder": "Sagen: „8 was?“, „Ein bisschen kann man nicht messen.“\nSchreiben zu zweit: „Regalbrett, 8 cm lang, 3 cm breit“, und zeichnen die Länge auf.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Kartonrest, Bleistift, Stahlmaßstab"
+    }
+   ],
+   "kommentar": "Passt, wenn Runde 2 früh fertig ist. Die Kinder begründen an einem fremden Zettel, warum Zahl und Einheit beide nötig sind."
+  },
+  "dida": {
+   "exemplar": "Die Wichtelmöbel stehen für jeden Auftrag, bei dem einer misst und ein anderer baut. Zahl, Einheit und ein Anfang an der Null machen aus einem Wunsch eine Angabe, nach der man arbeiten kann.",
+   "gegenwart": "Kinder der zweiten Klasse sagen oft, etwas sei so groß, und zeigen dazu mit den Händen. Beim Basteln für Puppen oder Figuren merken sie, dass ein Teil übersteht. Das Zimmer im Schuhkarton bietet dafür einen Ort, der ihnen vertraut ist.",
+   "zukunft": "Aus dem Anreißen in ganzen Zentimetern wird in Klasse 4 das Arbeiten in Millimetern nach technischer Skizze. Der Bestellzettel ist eine Vorform der Stückliste, aus der man abliest, welches Teil wie groß sein muss.",
+   "struktur": "Ein Maß gilt nur von der Null aus, und eine gerade Linie braucht zwei Punkte mit demselben Abstand zur Kante. Die gerade Kartonecke dient als Bezugskante. Stimmt eines davon nicht, merkt es das bestellende Paar beim Nachmessen.",
+   "zugang": "Der viel zu große Teppich, den die Lehrkraft so ungefähr bestellt hat, liegt geknickt im Karton. Die Kinder wollen sagen, was schiefging. Als Kunde und Werkstatt zugleich erleben sie, ob ihre eigene Angabe verstanden wird.",
+   "reduktion": "Es gibt nur ganze Zentimeter und Rechtecke. Der Anschlagwinkel fehlt, weil die Kartonstücke schon rechtwinklige Ecken haben. Die Linie durch zwei Punkte ist dann parallel zur Kante, sofern beide Punkte richtig gemessen sind.",
+   "methodik": "Vor der ersten Bestellung reißt jedes Kind allein ein Probestück an, damit Fehler beim Messen nicht erst im Teil des anderen Paares auftauchen. Die Vierergruppe aus zwei Paaren sorgt dafür, dass beide gleichzeitig bestellen und bauen. Eine Warteschlange an einer gemeinsamen Werkstatt entsteht so nicht.",
+   "diff": "Alle messen, reißen an, liefern und prüfen. Die Basis arbeitet auf Streifen fester Breite und misst nur die Länge, Erweitert misst Länge und Breite und zeichnet eine Skizze mit Maßzahlen. Die Einteilung ändert die Lehrkraft nach dem Probestück, wenn dort die Null noch nicht sicher angelegt wird.",
+   "schwierig": "Kinder legen den Anfang des Maßstabs statt der Null an: Die Null mit dem Finger suchen und rot markieren. Sie setzen nur einen Punkt und ziehen die Linie nach Augenmaß: Am Sprechsatz den zweiten Punkt einfordern. Beim Ausschneiden verschwindet der Strich im Verschnitt: Genau auf der Linie schneiden."
+  }
  },
  "blaetter": [
   {

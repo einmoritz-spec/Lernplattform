@@ -57,7 +57,7 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "mit dem eigenen Klappbuch",
+     "bed": "mit den eigenen Klapptier-Stapeln",
      "mass": "spielerisch",
      "inhalt": "aus zwei Tierhälften neue Namen",
      "op": "bilden"
@@ -130,7 +130,7 @@
      1,
      2
     ],
-    "lehrer": "Klatscht Tiernamen vor: E-le-fant, Kro-ko-dil, Pa-pa-gei, Spitz-maus, und lässt alle mitklatschen.\nLegt die Kopfkarte vom Elefanten in die Mitte, dann die Hinterteilkarte der Spitzmaus daneben. Wartet.\nFragt: „Wer ist das? Wie heißt er?“\nTauscht die Karten: „Und wenn die Maus den Kopf gibt?“\nSagt: „Heute baut ihr ein Buch, in dem ihr solche Tiere klappen könnt.“",
+    "lehrer": "Klatscht Tiernamen vor: E-le-fant, Kro-ko-dil, Pa-pa-gei, Spitz-maus, und lässt alle mitklatschen.\nLegt die Kopfkarte vom Elefanten in die Mitte, dann die Hinterteilkarte der Spitzmaus daneben. Wartet.\nFragt: „Wer ist das? Wie heißt er?“\nTauscht die Karten: „Und wenn jetzt die Spitzmaus den Kopf gibt und der Elefant das Hinterteil?“\nSagt: „Heute baut ihr ein Buch, in dem ihr solche Tiere klappen könnt.“",
     "kinder": "Klatschen und sprechen die Silben mit.\nStaunen und rufen: „Elefantenmaus!“, „Elemaus!“\nProbieren mit: „Spitzfant!“\nSagen: „Das gibt es gar nicht!“",
     "medien": [
      {
@@ -143,7 +143,7 @@
     "kommentarAp": "Die zusammengeschobenen Karten sind ein stiller Impuls, auf den jedes Kind antworten darf, auch mit nur einem Wort."
    },
    {
-    "phase": "Erarbeitungsphase: Das Klappbuch entsteht",
+    "phase": "Erarbeitungsphase: Die Klapptiere entstehen",
     "min": 12,
     "soz": [
      "ea"
@@ -155,8 +155,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt am Beispiel: „Erst in der Mitte durchschneiden. Dann jede Hälfte an den drei Linien. Dann ausmalen.“\nHält die Scherenregel fest: am Tisch sitzen, Schere nur zum Schneiden.\nHeftet zusammen mit den Kindern: alle Köpfe zu einem Stapel, links zweimal heften; alle Hinterteile rechts zweimal heften.\nWer fertig ist, malt aus und klappt zur Probe.",
-    "kinder": "Schneiden an den gestrichelten Linien.\nLegen die vier Köpfe übereinander und die vier Hinterteile übereinander, Reihenfolge egal.\nMalen aus und bitten beim Heften um Hilfe.\nLegen beide Büchlein nebeneinander auf den Tisch.",
+    "lehrer": "Zeigt an einem Beispiel: „Erst in der Mitte durchschneiden. Dann jede Hälfte an den drei Linien. Dann ausmalen.“\nHält die Scherenregel fest: am Tisch sitzen, die Schere ist nur zum Schneiden da.\nZeigt das Stapeln: alle Köpfe übereinander, daneben alle Hinterteile. Umblättern heißt: oberste Karte nach hinten.",
+    "kinder": "Schneiden an den gestrichelten Linien.\nLegen die vier Köpfe übereinander und die vier Hinterteile übereinander, Reihenfolge egal.\nMalen aus.\nLegen die beiden Stapel nebeneinander auf den Tisch und probieren das erste neue Tier.",
     "medien": [
      {
       "typ": "blatt",
@@ -164,28 +164,28 @@
      },
      {
       "typ": "frei",
-      "name": "Scheren, Buntstifte, 2 Hefter"
+      "name": "Scheren, Buntstifte, 48 Büroklammern"
      }
     ],
-    "kommentar": "Das Schneiden an der Mitte macht die Wortfuge sichtbar. Jedes Kind besitzt am Ende sein eigenes Sprachspiel.",
+    "kommentar": "Das Schneiden in der Mitte macht die Fuge zwischen den Wortteilen sichtbar. Lose Stapel statt Heften sparen die Wartezeit am Heftgerät, und jedes Kind hat sofort sein eigenes Sprachspiel.",
     "kommentarAp": "Feste Schrittfolge an der Tafel mit Bildzeichen gibt Sicherheit. Frühe Kinder dürfen helfen und zuerst probieren.",
     "auftrag": [
      "12 Minuten",
-     "Schneide, male und lass dein Buch heften.",
+     "Schneide, stapele und male.",
      "Jedes Kind für sich, mit Nachbarhilfe",
-     "Beispielbuch, Lehrkraft",
-     "Fertig, wenn beide kleinen Stapel nebeneinander liegen.",
+     "Beispielstapel, Lehrkraft",
+     "Fertig, wenn zwei Stapel nebeneinander liegen.",
      "Zeig dem Nachbarkind ein neues Tier.",
      "Blatt „Mein Klapptier“"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Die Lehrkraft schneidet bei Bedarf die Mittellinie vor. Das Kind schneidet die drei kurzen Linien und malt."
+      "t": "Die Mittellinie ist schon vorgeschnitten. Das Kind schneidet die drei kurzen Linien, stapelt und malt ein Tier aus."
      },
      {
       "n": "Erweitert",
-      "t": "Malt Muster auf die Tiere und hilft nach dem Heften einem Nachbarkind."
+      "t": "Schneidet alles selbst, malt Muster auf die Tiere und hilft danach einem Nachbarkind beim Stapeln."
      }
     ]
    },
@@ -204,12 +204,12 @@
      1,
      2
     ],
-    "lehrer": "Macht vor: Kopf klappen, Hinterteil klappen, Namen Silbe für Silbe sprechen und klatschen: „Pa-pa-fant“.\nSagt: „Abwechselnd klappt eins, das andere sagt den Namen.“\nGeht herum und lässt sich Namen vorsprechen.\nFragt: „Welcher Name klingt am lustigsten?“\nSchreibt auf Wunsch den Namen auf einen Zettel.",
-    "kinder": "Klappen und sprechen: Kroko-gei, Ele-dil, Papa-maus, Spitz-fant.\nKlatschen die Silben.\nWählen ihr Lieblingstier und merken sich die Stellung im Buch.\nWer mag, schreibt den Namen ab.",
+    "lehrer": "Macht vor: beim Kopf die oberste Karte nach hinten, beim Hinterteil auch, Namen Silbe für Silbe sprechen und klatschen: „Pa-pa-fant“.\nSagt: „Abwechselnd klappt eins, das andere sagt den Namen.“\nGeht herum und lässt sich Namen vorsprechen.\nFragt: „Welcher Name klingt am lustigsten?“\nSchreibt auf Wunsch den Namen auf einen Zettel.",
+    "kinder": "Klappen und sprechen: Kroko-gei, Ele-dil, Papa-maus, Spitz-fant.\nKlatschen die Silben.\nWählen ihr Lieblingstier und lassen es obenauf liegen.\nWer mag, schreibt den Namen ab.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Klappbücher der Kinder"
+      "name": "Klapptier-Stapel der Kinder"
      },
      {
       "typ": "frei",
@@ -255,16 +255,16 @@
      4
     ],
     "lehrer": "Legt die drei Bildzeichenkarten in die Mitte: essen, wohnen, bewegen.\nMacht vor: „Mein Krokofant frisst Bananen. Er wohnt im Planschbecken. Er kann rückwärts hüpfen.“\nLässt zuerst zu zweit erzählen, dann wer mag im Kreis.\nSchreibt genannte Tiernamen an die Tafel.\nFragt die Zuhörenden: „Was möchtet ihr noch wissen?“",
-    "kinder": "Erzählen ihrem Partnerkind und zeigen dabei auf die Zeichen.\nStellen im Kreis das Büchlein auf und sagen ihre Sätze.\nHören zu und fragen zum Beispiel: „Was trinkt dein Tier?“",
+    "kinder": "Erzählen ihrem Partnerkind und zeigen dabei auf die Zeichen.\nLegen im Kreis ihr Tier vor sich und sagen ihre Sätze.\nHören zu und fragen zum Beispiel: „Was trinkt dein Tier?“",
     "medien": [
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Bildzeichenkarten"
+      "name": "Bildzeichenkarten: Tier erzählen"
      },
      {
       "typ": "frei",
-      "name": "Klappbücher"
+      "name": "Klapptier-Stapel"
      }
     ],
     "kommentar": "Die Bildzeichen geben jedem Satz einen Anker. So wird aus dem neuen Wort eine kleine erfundene Welt.",
@@ -285,8 +285,8 @@
      2,
      3
     ],
-    "lehrer": "Liest die Namen an der Tafel vor, alle klatschen mit.\nFragt: „Woraus haben wir die neuen Namen gemacht?“\nFragt: „Gibt es das Tier wirklich? Wo gibt es es?“\nDaumenprobe: „Ich kann neue Wörter bauen.“\nLegt die Büchlein in die Lesekiste.",
-    "kinder": "Antworten: „Aus Stücken von zwei Tieren.“ „Nur im Kopf und in unserem Buch.“\nZeigen mit dem Daumen.",
+    "lehrer": "Liest die Namen an der Tafel vor, alle klatschen mit.\nFragt: „Woraus haben wir die neuen Namen gemacht?“\nFragt: „Gibt es dieses Tier wirklich? Wo lebt es dann?“\nDaumenprobe: „Ich kann neue Wörter bauen.“\nSammelt die Stapel mit zwei Büroklammern ein und kündigt an: „Ich hefte sie, dann sind es Bücher für die Leseecke.“",
+    "kinder": "Klatschen die Namen mit.\nAntworten: „Aus Stücken von zwei Tieren.“ „Nur in unserem Kopf und in unserem Buch.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
@@ -297,8 +297,8 @@
     "kommentarAp": "Jedes Kind findet seinen Namen an der Tafel wieder, das ist die Würdigung."
    }
   ],
-  "material": "Je Kind: Blatt „Mein Klapptier“, Schere, Buntstifte\n2 Heftgeräte, Klammern als Reserve\nZettelstreifen, Bleistifte, Tafel\n1 fertiges Beispielbuch",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Aus Teilen bekannter Wörter entstehen neue Wörter, zu denen man sich etwas ausdenkt.\n– Die Wortteile folgen der Silbe beim Klatschen. Rechtschreibung ist heute kein Thema.\n– Niemand muss vorlesen oder vorstellen. Die Büchlein selbst sind die Würdigung.\nHeften\n– Kopfstapel am linken Rand, Hinterteilstapel am rechten Rand, je zwei Klammern. Nebeneinandergelegt ergibt sich das Tier.\nDifferenzierung\n– Basis: zwei Tiere kombinieren, Namen nachsprechen, ein Satz mit Bildzeichen.\n– Erweitert: drei Namen, einen aufschreiben, drei Sätze mit „weil“.\nWenn die Zeit knapp wird\n– Ausmalen nur eines Tieres. Im Kreis stellen drei Kinder vor.\nSicherheit\n– Scheren mit runder Spitze. Nur im Sitzen schneiden, Schere mit geschlossenen Klingen weitergeben.",
+  "material": "Je Kind Schere, Buntstifte, 2 Büroklammern\nZettelstreifen, Bleistifte, Tafel\n1 fertiges Beispiel\nNach der Stunde: Heftgerät",
+  "notizen": "Plan B\n– Zeit knapp: nur ein Tier ausmalen, im Kreis stellen drei Kinder vor.\n– Ein Stapel gerät durcheinander: alle Köpfe links, alle Hinterteile rechts neu sortieren.\nErwartete Ergebnisse\n– Namen wie Elemaus, Krokofant, Papadil, Spitzgei. Jede Mischung ist richtig.\nSicherheit\n– Scheren mit runder Spitze. Nur im Sitzen schneiden, Schere mit geschlossenen Klingen weitergeben.\nOrganisation\n– Nach der Stunde heften: Kopfstapel am linken Rand, Hinterteilstapel am rechten Rand, je zwei Klammern.\n– Niemand muss vor der Klasse vorstellen.",
   "sachanalyse": "Spielen mit Sprache\n– Beim Schreiben dürfen Kinder Sprache kreativ formen und verändern [[kmkdp22 13]]\n– Auch Bilder können ein Anstoß für eigene Texte sein [[kmkdp22 15]]\n– Sprachspiele verfahren experimentell und doch nach einer Regel, wer sie durchschaut, spielt mit [[reger00 80–81]]\n– Kinder, die gerade in die Sprachnormen hineinwachsen, sind für solche Abweichungen besonders offen [[reger00 80–81]]\n– Das Spiel mit Klang schult die phonologische Bewusstheit und erweitert den Wortschatz [[ajum21 4]]\n– Unsinn und Tiergedichte prägen viele neuere Bände für Kinder [[ajum21 4–5]]\nUmgang mit den Ergebnissen\n– Regeln der Rechtschreibung spielen beim Erfinden zunächst keine Rolle [[wag14]]\n– Die Werke werden nicht zensiert, sondern passend gezeigt [[wag14]]\n– Wer nicht vortragen möchte, muss das nicht [[wag14]]",
   "lernvoraussetzungen": "Die Kinder kennen Tiernamen, klatschen Silben mit und haben schon mit der Schere an Linien geschnitten. Lesen ist nicht nötig.",
   "lv": {
@@ -356,25 +356,25 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können beim Klatschen der Tiernamen deutlich die Silben mitsprechen.",
-   "Die Schülerinnen und Schüler können mit dem eigenen Klappbuch spielerisch aus zwei Tierhälften neue Namen bilden.",
+   "Die Schülerinnen und Schüler können mit den eigenen Klapptier-Stapeln spielerisch aus zwei Tierhälften neue Namen bilden.",
    "Die Schülerinnen und Schüler können zu ihrem Klapptier verständlich in zwei oder drei Sätzen ihre Ideen mitteilen.",
    "Die Schülerinnen und Schüler können beim Vorstellen aufmerksam dem Partnerkind zuhören."
   ],
   "vorher": [
    {
+    "t": "Ein Klapptier als Beispiel basteln und das Stapeln ausprobieren",
+    "tage": 2
+   },
+   {
     "t": "Blatt für jedes Kind einmal kopieren, möglichst auf festem Papier",
     "tage": 1
    },
    {
-    "t": "Ein Klappbuch als Beispiel basteln und selbst das Heften ausprobieren",
-    "tage": 2
-   },
-   {
-    "t": "Große Tierhälften drucken und schneiden",
+    "t": "Große Tierhälften und Bildzeichenkarten drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "2 Heftgeräte und Scheren bereitlegen",
+    "t": "Für einige Kinder die Mittellinie vorschneiden",
     "tage": 0
    }
   ],
@@ -434,7 +434,37 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Finde mein Tier",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Beschreibe ein Tier, ohne seinen Namen zu sagen. Dein Partnerkind klappt, bis es passt.“\nMacht vor: „Vorn hat es einen Rüssel. Hinten hat es einen langen Mäuseschwanz.“",
+   "kinder": "Beschreiben Vorderteil und Hinterteil, zum Beispiel: „Vorn ein Schnabel, hinten ein Krokodilschwanz.“\nDas Partnerkind klappt und ruft mit Klatschen: „Pa-pa-dil!“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle schon erzählt haben. Die Kinder gehen den umgekehrten Weg, vom Aussehen zurück zum Wortteil. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "An den Klapptieren erfahren die Kinder, dass Wörter aus Teilen bestehen, die man lösen und neu zusammensetzen kann. Das neue Wort bekommt eine neue Bedeutung, die man sich ausdenkt. So spielen auch Unsinnsgedichte mit Sprache.",
+   "gegenwart": "Erstklässler verdrehen gern Namen und lachen über Wörter, die es nicht gibt. Fantasiewesen kennen sie aus Bilderbüchern und eigenen Zeichnungen. Hier dürfen sie das Verdrehen selbst steuern, ohne lesen zu müssen.",
+   "zukunft": "Das Hören von Wortteilen beim Klatschen brauchen die Kinder für das lautgetreue Schreiben. Später setzen sie Wörter aus Wörtern und Wortbausteinen zusammen. Das Erzählen zum erfundenen Tier ist eine Vorstufe der Fantasiegeschichte.",
+   "struktur": "Jeder Name hat zwei Teile, so wie das Bild zwei Hälften hat: Der vordere Teil gehört zum Kopf, der hintere zum Hinterteil. Tauscht man eine Hälfte, ändern sich Bild und Name gemeinsam. Vier Köpfe und vier Hinterteile ergeben weit mehr Tiere, als auf dem Blatt standen.",
+   "zugang": "Ein Elefantenkopf mit Mäuseschwanz liegt stumm in der Mitte und verlangt nach einem Namen. Die Kinder antworten lachend, bevor etwas erklärt wird. Schneiden und Umblättern machen das Zusammensetzen zu einer Handlung der Hände.",
+   "reduktion": "Die Teile werden so getrennt, wie sie zum Bild passen: Ele und fant, Kroko und dil, Papa und gei, Spitz und maus. Das sind Klatschteile und keine Wortbausteine im grammatischen Sinn, und Kroko hat sogar zwei Silben. Für das Spielen mit Klang reicht das, Fachwörter fallen nicht.",
+   "methodik": "Zuerst zeigt die Klasse im Kreis mit großen Karten, worum es geht, dann baut jedes Kind sein eigenes Spielzeug, dann wird zu zweit gespielt und erst danach erzählt. Die Namen sind so schon geläufig, wenn Sätze dazukommen. Lose Stapel ersetzen das geheftete Buch während der Stunde, weil 24 Kinder sonst beim Heften anstehen.",
+   "diff": "Alle schneiden, klappen, sprechen Namen und erzählen dem Partnerkind von ihrem Tier. Basis hat die vorgeschnittene Mitte und sagt einen Satz mit den Bildzeichen. Erweitert schreibt einen Namen auf und begründet etwas mit „weil“. Entschieden wird beim Schneiden: Wer die erste Linie nicht trifft, bekommt Hilfe und das vorgeschnittene Blatt.",
+   "schwierig": "Die Hälften werden beim Stapeln vertauscht: Köpfe schauen alle zur linken Seite, das am Elefanten zeigen. Ein Kind spricht nur den echten Tiernamen: Kopf abdecken lassen, hinten benennen, dann beide Teile zusammenklatschen. Beim Erzählen bleibt es bei einem Wort: die Essenskarte hinlegen und den Satz anfangen."
+  }
  },
  "blaetter": [
   {

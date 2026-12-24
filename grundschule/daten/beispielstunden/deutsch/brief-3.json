@@ -159,7 +159,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt die Auftragskarten: ziehen, malen, falten, Namen, einwerfen.\nLässt jedes Kind verdeckt eine Namenskarte mit Foto aus dem Korb ziehen. Wer sich selbst zieht, tauscht.\nLegt die vier Nachrichtenkarten in die Mitte und liest sie vor.\nSagt: „Deine Nachricht muss freundlich sein. Du darfst eine Karte abmalen oder etwas Eigenes malen.“\nFragt einzelne Kinder: „Was willst du deinem Kind sagen?“",
+    "lehrer": "Zeigt die Auftragskarten: ziehen, falten, malen, Namen schreiben, einwerfen und warten.\nLässt jedes Kind verdeckt eine Namenskarte mit Foto aus dem Korb ziehen. Wer sich selbst zieht, tauscht.\nLegt die vier Nachrichtenkarten in die Mitte und liest sie vor.\nSagt: „Deine Nachricht muss freundlich sein. Du darfst eine Karte abmalen oder etwas Eigenes malen.“\nFragt einzelne Kinder: „Was willst du deinem Kind sagen?“",
     "kinder": "Ziehen ihre Karte, zeigen sie niemandem und schauen sich das Foto an.\nWählen eine Nachricht oder überlegen eine eigene.\nSagen zum Beispiel: „Ich will mit ihr bauen.“",
     "medien": [
      {
@@ -195,7 +195,7 @@
      2,
      3
     ],
-    "lehrer": "Verteilt je Kind ein Blatt A5 und zeigt: einmal in der Mitte falten, innen malen.\nGeht herum und fragt: „Was passiert auf deinem Bild? Würde dein Kind das verstehen?“\nZeigt nach 7 Minuten an einem Musterbrief: oben links der eigene Name, unten rechts der Name des Kindes, das den Brief bekommt.\nHilft beim Falten und Aufkleben. Wer früh fertig ist, malt oben rechts eine eigene Briefmarke.",
+    "lehrer": "Verteilt je Kind ein Blatt A5 und zeigt: einmal in der Mitte falten, innen malen.\nMacht außen oben links mit dem Finger einen Punkt vor: „Hier kommst du hin. Unten rechts kommt dein Kind hin.“\nGeht herum und fragt: „Was passiert auf deinem Bild? Würde dein Kind das verstehen?“\nZeigt nach 7 Minuten an einem Musterbrief: oben links der eigene Name, unten rechts der Name des Kindes, das den Brief bekommt.\nHilft beim Falten und Aufkleben. Wer früh fertig ist, malt oben rechts eine eigene Briefmarke.",
     "kinder": "Falten das Blatt und malen innen ihre Nachricht.\nSchreiben oben links den eigenen Namen.\nBringen unten rechts den Namen des Empfängers an.\nFrühe Kinder gestalten eine Briefmarke.",
     "medien": [
      {
@@ -226,11 +226,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Malt eine der vier Nachrichten nach, klebt die gezogene Namenskarte unten rechts auf und schreibt oben links den eigenen Namen, wenn nötig mit dem Namensstreifen als Vorlage."
+      "t": "Malt eine der vier Nachrichten nach, klebt die gezogene Namenskarte unten rechts auf und schreibt oben links den eigenen Namen, wenn nötig nach dem Namensstreifen."
      },
      {
       "n": "Erweitert",
-      "t": "Malt eine eigene Idee, schreibt ein Wort oder einen kurzen Gruß dazu und schreibt beide Namen selbst ab."
+      "t": "Malt eine eigene Idee, schreibt ein Wort dazu und schreibt beide Namen selbst. Die Namenskarte dient als Vorlage."
      }
     ]
    },
@@ -250,8 +250,8 @@
      3,
      4
     ],
-    "lehrer": "Sammelt alle Briefe im Briefkasten und ernennt 6 Postboten, je vier Briefe.\nZeigt die Fotoliste an der Wand: „Hier findet ihr den Namen.“\nWartet, bis alle Briefe verteilt sind, dann: „Jetzt gehst du zu dem Kind, das dir geschrieben hat, und fragst: Meinst du …?“\nHilft, wenn ein Name nicht gelesen werden kann.\nErinnert: „Erst schauen, dann fragen. Wer nicht möchte, sagt freundlich Nein.“",
-    "kinder": "Postboten lesen die Namen unten rechts, vergleichen mit der Fotoliste und bringen die Briefe zu den Plätzen.\nDie anderen legen die Hände auf den Tisch und warten, bis ihr Brief kommt.\nÖffnen, schauen, suchen den Namen oben links und gehen zum Absender: „Meinst du, dass wir Seil springen?“\nAbsender antworten: „Ja, genau!“ oder „Nein, ich meine die Schaukel.“",
+    "lehrer": "Sammelt alle Briefe im Briefkasten und ernennt 6 Postboten, je vier Briefe. Sie bringen die Post zu den Plätzen, die Namen vergleichen sie mit der Fotoliste an der Wand.\nWartet, bis alle Briefe verteilt sind: „Jetzt schauen alle ihren Brief an. Erst rät jeder still.“\nSagt: „Die Tische am Fenster stehen auf und fragen ihren Absender: Meinst du …? Die anderen bleiben sitzen und antworten.“\nNach zwei Minuten: „Wechsel.“\nErinnert: „Wer nicht möchte, sagt freundlich Nein.“",
+    "kinder": "Postboten lesen die Namen unten rechts, vergleichen mit der Fotoliste und bringen die Briefe.\nDie anderen legen die Hände auf den Tisch und warten.\nSchauen ihren Brief an und suchen den Absender oben links.\nDie erste Hälfte geht und fragt: „Meinst du, dass wir Seil springen?“\nAbsender antworten: „Ja, genau!“ oder „Nein, ich meine die Schaukel.“\nDann tauschen die Hälften.",
     "medien": [
      {
       "typ": "frei",
@@ -263,14 +263,14 @@
       "name": "Zustellregel"
      }
     ],
-    "kommentar": "Die Rückfrage zeigt, ob das Bild verstanden wurde. Das ist die Probe auf die Mitteilung ohne gesprochene Worte.",
+    "kommentar": "Die Rückfrage zeigt, ob das Bild verstanden wurde. Weil immer nur eine Hälfte läuft, findet jedes fragende Kind seinen Absender am Platz.",
     "kommentarAp": "Mit 6 Postboten ist das Warten kurz. Ein Lob geht an jede gute Nachfrage.",
     "auftrag": [
      "9 Minuten",
      "Bringe die Post oder öffne deinen Brief und frage nach.",
      "Mit dem Kind, das dir geschrieben hat",
      "Fotoliste, Frage „Meinst du …?“",
-     "Fertig, wenn du weißt, was dein Brief sagt.",
+     "Fertig, wenn du weißt, was dein Brief sagt. Danach malst du eine Antwort auf die Rückseite.",
      "Der Absender sagt Ja oder erklärt.",
      "Zustellen und Nachfragen"
     ]
@@ -312,8 +312,8 @@
     "kommentarAp": "Jedes Kind kann etwas beitragen, das Irren beim Deuten wird als normal behandelt."
    }
   ],
-  "material": "1 Schuhkarton als Briefkasten\n1 Umschlag ohne Namen mit einem gemalten Ball darin\n24 Namenskarten mit Foto zum Ziehen und eine Fotoliste der Klasse an der Wand\n26 Blätter A5, Buntstifte, 12 Klebestifte\n6 Stoffbeutel als Postbotentaschen\n1 Musterbrief der Lehrkraft",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Nachricht wirkt ohne den Schreiber, wenn sie verständlich ist und Empfänger und Absender nennt.\n– Anrede, Datum und Gruß kommen bewusst noch nicht vor.\nOrganisation\n– Die Zahl der Namenskarten passt zur Zahl der anwesenden Kinder. Für fehlende Kinder schreibt die Lehrkraft, ihr Brief wird später übergeben.\n– Die Lehrkraft schaut alle Briefe vor dem Austeilen kurz an und bespricht Unfreundliches leise.\nDifferenzierung\n– Basis: Nachricht nach Bildkarte, Namenskarte aufkleben, eigener Name.\n– Erweitert: eigene Idee, ein Wort dazu, beide Namen selbst schreiben.\n– Alle malen, verschicken und fragen nach.\nWenn die Zeit knapp wird\n– Ein Postbote je Tischgruppe verteilt nur an seinen Tisch, die Rückfrage findet am Nachmittag statt.",
+  "material": "1 Schuhkarton als Briefkasten\n1 Umschlag ohne Namen mit einem gemalten Ball darin\n24 Namenskarten mit Foto und 1 Korb zum Ziehen, 1 Fotoliste der Klasse mit Namen für die Wand\n26 Blätter A5, Buntstifte, 12 Klebestifte, 48 Klebeetiketten\n6 Stoffbeutel als Postbotentaschen\n1 Musterbrief der Lehrkraft",
+  "notizen": "Plan B\n– Zeit knapp: Je Tisch ein Postbote, der nur an seinem Tisch verteilt. Die Rückfrage findet später am Tag statt.\n– Fotos nicht erlaubt: Jedes Kind malt vorher sein Gesicht auf die Namenskarte.\nErwartete Ergebnisse\n– Innen ein erkennbares Bild, außen zwei Namen. Viele Kinder setzen die Namen noch vertauscht, das zeigt sich beim Zustellen.\nSicherheit und Datenschutz\n– Fotos nur mit Einwilligung der Eltern, nach der Stunde einsammeln.\nOrganisation\n– Karten auf die Zahl der anwesenden Kinder abstimmen. Fehlt ein Kind, malt die Lehrkraft für dessen Empfänger.\n– Alle Briefe vor dem Austeilen kurz ansehen, Unfreundliches leise besprechen.",
   "sachanalyse": "Wozu man schreibt\n– Schon beim Schreiben denkt man an die Person, die etwas lesen soll, und an den Anlass [[kmkdp22 14]]\n– Ein Brief kann eine Bitte oder einen Wunsch überbringen [[kmkdp22 15]]\n– Persönliche Briefe haben eine wiederkehrende Form und lassen eigene Einfälle zu [[krollg19 49]]\nFür wen und von wem\n– Der Absender steht auf dem Umschlag oben links [[dpumschl]]\n– Unten rechts steht, wer den Brief bekommt [[dpumschl]]\n– Oben rechts ist der Platz für die Marke [[dpumschl]]\n– Eine von Hand geschriebene Unterschrift macht den Brief persönlich [[slbrief]]\n– Wie man jemanden anspricht und grüßt, hängt davon ab, wer die Post bekommt [[bbspr]]",
   "lernvoraussetzungen": "Die Kinder kennen ihren eigenen Namen in Schrift und malen erkennbare Bilder. Lesen ist nicht nötig, die Namen der anderen finden sie mit der Fotoliste.",
   "lv": {
@@ -419,36 +419,6 @@
     ]
    },
    {
-    "id": "k2",
-    "name": "Auftragskarten fürs Postamt",
-    "art": "karten",
-    "gr": "gross",
-    "stufe": "",
-    "saetze": 1,
-    "liste": [
-     {
-      "v": "Ziehen",
-      "r": "",
-      "bild": "zeichen:holen"
-     },
-     {
-      "v": "Malen",
-      "r": "",
-      "bild": "zeichen:malen"
-     },
-     {
-      "v": "Namen schreiben",
-      "r": "",
-      "bild": "zeichen:schreiben"
-     },
-     {
-      "v": "Einwerfen und warten",
-      "r": "",
-      "bild": "zeichen:warten"
-     }
-    ]
-   },
-   {
     "id": "k3",
     "name": "Nachrichtenkarten",
     "art": "karten",
@@ -479,24 +449,86 @@
     ]
    },
    {
-    "id": "k4",
-    "name": "Namensstreifen zum Aufkleben",
-    "art": "text",
-    "text": "Für jedes Kind zweimal den Vornamen groß in Druckschrift auf Klebeetiketten drucken oder schreiben.\nEinmal als Vorlage zum Abschreiben, einmal als Ersatz für die Namenskarte."
-   },
-   {
     "id": "k5",
     "name": "Zustellregel",
     "art": "text",
     "text": "Der Postbote legt den Brief auf den Platz und sagt: „Post für dich!“\nDie Frage beim Absender heißt: „Meinst du …?“\nWer nicht mitspielen möchte, sagt freundlich: „Heute nicht, danke.“"
    },
    {
+    "id": "k2",
+    "name": "Auftragskarten fürs Postamt",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ziehen",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Malen",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Falten",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60' fill='none' stroke='black' stroke-width='3'><path d='M10 10h40v40H10z'/><path d='M10 30h40' stroke-dasharray='5 4'/><path d='M30 46V34M24 40l6-7 6 7'/></svg>"
+     },
+     {
+      "v": "Namen",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Warten",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Namensstreifen vorbereiten",
+    "art": "text",
+    "text": "Für jedes Kind den Vornamen zweimal groß in Druckschrift auf Klebeetiketten schreiben oder drucken.\nEin Streifen liegt als Vorlage am Platz des Kindes, einer ist Ersatz für die Namenskarte."
+   },
+   {
     "id": "k6",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Ein Brief braucht\n\nVon: oben links\nDas, was du sagen willst: innen\nFür: unten rechts"
+    "text": "Ein Brief braucht:\n\nVon  (oben links)\ndeine Nachricht  (innen)\nFür  (unten rechts)\n\nAls Zeichnung: ein Umschlag, oben links ein Gesicht, unten rechts ein zweites Gesicht."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Antwortpost malen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerinterview"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Dein Kind hat dich etwas gefragt. Male deine Antwort auf die Rückseite, ganz ohne Sprechen.“\nLässt die Antwort zurückbringen: „Versteht dein Kind sie?“",
+   "kinder": "Malen eine Antwort, zum Beispiel ein lachendes Gesicht neben der Schaukel oder eine andere Idee.\nBringen den Brief zurück. Das andere Kind sagt, was es sieht.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Zustellung schnell ging. Die Kinder erleben, dass eine Nachricht eine Antwort auslösen kann, und prüfen ihr Bild ein zweites Mal.",
+   "kommentarAp": "Die Antwort macht aus zwei Briefen ein Gespräch zwischen Kindern, die sonst vielleicht wenig miteinander spielen."
+  },
+  "dida": {
+   "exemplar": "Der Bildbrief steht für jede Mitteilung auf Papier: Der Schreiber ist beim Lesen nicht dabei. Deshalb muss alles Nötige auf dem Blatt sein, die Nachricht innen und außen die Angabe, für wen und von wem.",
+   "gegenwart": "Kinder in Klasse 1 malen ohnehin Bilder, um sie zu verschenken, und sehen zu Hause Post im Briefkasten. Ihren Namen können sie schreiben. Hier merken sie, wozu er außen auf einem Brief gebraucht wird.",
+   "zukunft": "Später werden aus dem Namen oben links die Absenderadresse und die Unterschrift, aus dem Namen unten rechts die Anschrift und die Anrede. Die Rückfrage „Meinst du …?“ ist die erste Form, einen Text auf Verständlichkeit zu prüfen.",
+   "struktur": "Drei Dinge hängen zusammen: wer schreibt, wer bekommt und was er erfahren soll. Fehlt der Empfänger, kommt nichts an. Fehlt der Absender, kann niemand antworten. Ist das Bild unklar, hilft nur noch die Rückfrage.",
+   "zugang": "Ein Brief liegt im Kasten und niemand weiß, ob er ihm gehört. Dieses kleine Rätsel lässt die Kinder selbst verlangen, was fehlt. Die Namenskarte mit Foto sorgt dafür, dass auch ohne Lesen klar ist, an wen man denkt.",
+   "reduktion": "Ausgewählt sind Nachricht, Empfänger und Absender. Anrede, Datum, Gruß, Adresse und Briefmarke als Bezahlung bleiben weg. Das ist richtig, weil ein Zettel, der im Raum zugestellt wird, genau diese drei Angaben braucht. Die Plätze oben links und unten rechts werden schon wie beim Umschlag geübt.",
+   "methodik": "Gemalt wird, weil die Kinder so mehr mitteilen können, als sie schreiben können. Der Empfänger wird gezogen und nicht gewählt, damit jedes Kind genau einen Brief bekommt. Die Zustellung ist mehr als ein Verteilen: Erst die Rückfrage zeigt dem Absender, ob sein Bild allein gesprochen hat.",
+   "diff": "Alle malen eine Nachricht, bringen zwei Namen an und fragen nach. Basis hat die Nachrichtenkarten, die gezogene Namenskarte zum Aufkleben und den eigenen Namensstreifen. Erweitert malt eine eigene Idee und schreibt beide Namen. Die Lehrkraft entscheidet beim Malen: Wer seinen Namen ohne Vorlage schreibt, darf auch den zweiten selbst schreiben.",
+   "schwierig": "Die Namen stehen vertauscht: beim Zustellen gemeinsam schauen, wer den Brief jetzt bekäme, und die Plätze mit Pfeil zeigen. Das Bild zeigt nur den Schreiber selbst: fragen „Woran sieht dein Kind, was ihr tun sollt?“. Ein Kind will an jemand anderen schreiben: die Antwortpost oder ein zweites Blatt dafür anbieten, der gezogene Brief bleibt."
+  }
  },
  "blaetter": []
 }

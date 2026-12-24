@@ -135,8 +135,9 @@
       "name": "Kittel oder Tuch, Stuhl als Trage"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarte „Beume“ groß"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Patientenkarte Beume"
      }
     ],
     "kommentar": "Ein einziger Fall zeigt den Dreischritt Stelle, Hilfe, Beweis, bevor die Teams ihn selbst anwenden.",
@@ -158,8 +159,8 @@
      2,
      3
     ],
-    "lehrer": "Teilt jedem Kind ein Blatt „Befundzettel“ aus; Basis-Teams bekommen die fünf Hilfekarten dazu, Oberarzt-Teams Blatt 2 in Reserve.\nErklärt am ersten Patienten: „Ein Kind untersucht und spricht, das andere prüft. Dann schreiben beide. Beim nächsten tauscht ihr.“\nGeht herum und fragt: „Zeig mir die Stelle. Warum genau diese Hilfe?“\nSagt zu fertigen Teams: „Nehmt die Oberarzt-Fälle. Manchen hilft das Verlängern nicht.“",
-    "kinder": "Lesen den Patienten laut und kreisen die kranke Stelle ein.\nWählen die Hilfe und suchen ein Beweiswort, zum Beispiel: Diebe.\nWechseln die Rolle nach jedem Patienten.\nSchreiben das gesunde Wort; fertige Teams untersuchen Fahrad, Burktor, liept, Opst und Medchen.",
+    "lehrer": "Teilt jedem Kind das Blatt „Befundzettel“ aus, Basis-Teams bekommen die fünf Hilfekarten dazu.\nErklärt am ersten Patienten: „Ein Kind untersucht und spricht, das andere prüft. Dann schreiben beide. Beim nächsten tauscht ihr.“\nGeht herum und fragt: „Zeig mir die Stelle. Warum genau diese Hilfe?“\nGibt fertigen Teams die Oberarzt-Fälle: „Manchen hilft das Verlängern nicht.“",
+    "kinder": "Lesen den Patienten laut und kreisen die kranke Stelle ein.\nWählen die Hilfe und suchen ein Beweiswort, zum Beispiel: Diebe.\nWechseln die Rolle nach jedem Patienten.\nSchreiben das gesunde Wort.",
     "medien": [
      {
       "typ": "blatt",
@@ -170,8 +171,9 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "je Basis-Team 5 Hilfekarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hilfekarten für Basis-Teams"
      },
      {
       "typ": "frei",
@@ -193,6 +195,16 @@
      "Fertig, wenn fünf Patienten gesund sind.",
      "Sprecht den Beweis leise vor und vergleicht am Gruppentisch.",
      "Befundzettel, danach Oberarzt-Fälle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zu jedem Patienten erst eine Hilfekarte hin und füllt dann den Befundzettel aus. Wer die Stelle nicht findet, spricht das Wort dem Partnerkind langsam vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet ohne Hilfekarten und nimmt nach den fünf Patienten das Blatt „Oberarzt-Fälle“."
+     }
     ]
    },
    {
@@ -210,11 +222,12 @@
      3
     ],
     "lehrer": "Ruft die Teams mit „Ärztekonferenz“ zusammen. Fragt: „Welcher Patient hat euch Sorgen gemacht?“\nSchreibt „Fater“ an: „Hilft Verlängern?“ Lässt beide Meinungen gelten und prüft mit dem Wörterbuch.\nFragt bei „Waltweg“: „Warum erst schneiden?“\nSagt: „Zweifeln ist gut. Ärzte fragen auch nach.“",
-    "kinder": "Nennen ihren Sorgenpatienten und den Beweis.\nSagen: „Fater wird länger zu Väter, man hört trotzdem kein V. Das muss ich mir merken.“\nZeigen: „Wald und Weg, dann Wälder, jetzt hört man das d.“\nÄndern ihren Zettel, wenn der Beweis sie überzeugt.",
+    "kinder": "Nennen ihren Sorgenpatienten und den Beweis.\nSagen: „Väter klingt vorn genauso wie Fäter. Verlängern hilft hier nicht. Ich muss es mir merken oder nachschlagen.“\nZeigen: „Wald und Weg, dann Wälder, jetzt hört man das d.“\nÄndern ihren Zettel, wenn der Beweis sie überzeugt.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit den fünf Hilfen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hilfen an der Tafel"
      },
      {
       "typ": "frei",
@@ -243,10 +256,6 @@
      {
       "typ": "frei",
       "name": "eigene Hefte mit einem Text"
-     },
-     {
-      "typ": "frei",
-      "name": "Befundzettel Aufgabe 2"
      },
      {
       "typ": "blatt",
@@ -284,20 +293,21 @@
     "kinder": "Nennen eine Hilfe und ein Beispiel aus der Sprechstunde.\nAntworten: „Bei Beume, weil man es so hört wie Bäume.“\nSchreiben „Zweig, verlängern: Zweige“.\nGeben den Zettel ab.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "5 Hilfekarten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hilfen an der Tafel"
      },
      {
       "typ": "frei",
-      "name": "je Kind ein kleiner Zettel"
+      "name": "je Kind 1 kleiner Zettel"
      }
     ],
     "kommentar": "Das neue Wort zeigt, ob jedes Kind allein die passende Hilfe wählt.",
     "kommentarAp": "Der kurze Zettel gibt auch stillen Kindern eine Stimme und wird nicht benotet."
    }
   ],
-  "material": "Kittel oder Tuch, Stuhl als „Trage“, Wortkarte „Beume“\nJe Kind Blatt 1 „Befundzettel“; Blatt 2 „Oberarzt-Fälle“ für die erweiterten und schnellen Teams\nFür Basis-Teams je 5 Hilfekarten: „Mitsprechen“ (Mund), „Verlängern“ (langer Pfeil), „Ableiten“ (zwei Verwandte), „Zerlegen“ (Schere), „Merken oder Nachschlagen“ (Buch); dieselben 5 groß an der Tafel\n6 Wörterbücher, je Kind ein Heft mit eigenem Text und ein kleiner Zettel; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Nicht eine neue Strategie, sondern die Wahl: erst die Stelle, dann die Hilfe, dann der Beweis.\n– Manche Wörter lassen mehrere Wege zu. Zählt ein Weg mit richtigem Beweis, gilt er.\n\nLösungen\n– Beume: Ableiten, Baum, Bäume.\n– Diep: Verlängern, Diebe, Dieb. komt: Verlängern (Grundform), kommen, kommt.\n– Waltweg: Zerlegen in Wald und Weg, dann Wälder, Waldweg.\n– Fater: Merken oder Nachschlagen, Vater. Krokdil: Mitsprechen, Kro-ko-dil, Krokodil.\n– Fahrad: Zerlegen, fahr und Rad, zwei r: Fahrrad. Burktor: Zerlegen und Burgen, Burgtor.\n– liept: Grundform lieben, liebt. Opst und Medchen: Verlängern und Ableiten helfen Kindern nicht, merken oder nachschlagen: Obst, Mädchen.\n\nDifferenzierung\n– Basis: Befundzettel mit Hilfekarten zum Hinlegen und Vorsprechen im Team.\n– Erweitert: Blatt 2 mit Fällen, die zwei Schritte oder das Merken brauchen.\n– Sprache: Die Wörter Dieb, Krokodil, Burgtor mit Geste oder Bild klären.\n\nWenn die Zeit knapp wird\n– Nachsorge nur mündlich ankündigen und in die Wochenplanarbeit legen.\n– In der Konferenz nur Fater oder Waltweg besprechen.",
+  "material": "Kittel oder Tuch, 1 Stuhl als Trage\n6 Wörterbücher\nJe Kind: 1 Heft mit eigenem Text, 1 kleiner Zettel\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: in der Konferenz nur Fater oder Waltweg, die Nachsorge in die Wochenarbeit legen.\n– Kein eigener Text: das Kind wählt ein Wort aus dem Lesebuch, bei dem es zweifelt.\nErwartete Lösungen\n– Beume: Ableiten, Baum, Bäume. Diep: Diebe, Dieb. komt: kommen, kommt.\n– Waltweg: Wald und Weg, Wälder, Waldweg. Fater: merken oder nachschlagen, Vater. Krokdil: Kro-ko-dil.\n– Fahrad: fahr und Rad, Fahrrad. Burktor: Burg und Tor, Burgen, Burgtor. liept: lieben, liebt. Opst, Medchen: merken oder nachschlagen, Obst, Mädchen.\nOrganisation\n– Führen zwei Wege mit richtigem Beweis zum Ziel, gelten beide.\n– Die falschen Schreibungen nur als Patienten zeigen und sofort reparieren.",
   "sachanalyse": "Die passende Hilfe wählen\n– Bei jedem Wort entscheidet man, welche Strategie hilft: Mitsprechen, Nachdenken, Merken, Nachschlagen oder Kontrollieren [[gwb 202–205]]\n– Zum Nachdenken gehören Fragen wie b oder p, ein oder zwei Konsonanten, ä oder e, verschiedene Wortbausteine [[gwb 203]]\n– Wer unsicher ist, dem hilft das Nachschlagen im Wörterbuch [[gwb 204]]\n– Regelwissen allein genügt nicht; zu einer Begründung gehört die Folgerung, etwa Gefahr kommt von fahren, also mit a-h [[mann10 16]]\nAbleiten und Nahtstellen\n– Man schreibt ä oder äu, wenn es ein verwandtes Wort mit a oder au gibt, sonst e oder eu [[betzdroll20 76]]\n– Für manche Wörter wie Mädchen finden Kinder kein verwandtes Wort [[betzdroll20 75–76]]\n– Schreibungen wie Waltweg entstehen, wenn das Wort nicht in seine Bausteine zerlegt wird [[betzdroll20 161]]\n– An der Nahtstelle zweier Bausteine hört man oft nur einen Laut, geschrieben werden beide wie in Fahrrad [[betzdroll20 80–82, 161]]\nZweifel und Gespräch\n– Zweifel sind erwünscht: Die unsichere Stelle wird mit Bleistift markiert und dann geprüft [[kleinschm13 46–47]]\n– Im Rechtschreibgespräch zählt zunächst jede begründete Antwort, die Gruppe prüft sie, die Lehrkraft hält sich zurück [[kleinschm13 45]]",
   "lernvoraussetzungen": "Die Kinder haben Mitsprechen, Verlängern, Ableiten und Merken schon einzeln geübt. Sie schreiben eigene kurze Texte und schlagen mit Hilfe im Wörterbuch nach.",
   "lv": {
@@ -375,7 +385,151 @@
    "Die Schülerinnen und Schüler können zu zweit im Ärzteteam passend zu jedem Wort eine Rechtschreibhilfe auswählen.",
    "Die Schülerinnen und Schüler können in der Ärztekonferenz mit einem Beweiswort oder einer Begründung die gewählte Hilfe erklären.",
    "Die Schülerinnen und Schüler können in einem eigenen Text ehrlich eine unsichere Stelle prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Patient mit zwei Wunden",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2,
+    3
+   ],
+   "lehrer": "Schreibt „Fahradkorp“ an: „Dieser Patient hat mehr als eine kranke Stelle. Findet alle und sagt zu jeder die Hilfe.“\nFragt: „Warum reicht es nicht, nach der ersten Stelle aufzuhören?“",
+   "kinder": "Finden zwei Stellen: „Fahr und Rad, also zwei r.“ und „viele Körbe, also b.“\nSchreiben: Fahrradkorb.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Patientenkarte Fahradkorp"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Konferenz früh endet. Die Kinder lernen, ein langes Wort Stelle für Stelle zu prüfen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hilfekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mitsprechen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Verlängern",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Ableiten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='12' r='7'/><circle cx='16' cy='48' r='7'/><circle cx='48' cy='48' r='7'/><path d='M28 18L19 41M36 18l9 23'/></svg>"
+     },
+     {
+      "v": "Zerlegen",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Merken oder Nachschlagen",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Hilfen für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mitsprechen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Verlängern",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Ableiten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='12' r='7'/><circle cx='16' cy='48' r='7'/><circle cx='48' cy='48' r='7'/><path d='M28 18L19 41M36 18l9 23'/></svg>"
+     },
+     {
+      "v": "Zerlegen",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Merken oder Nachschlagen",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Patientenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Beume",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fahradkorp",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blätter „Befundzettel“ und „Oberarzt-Fälle“ kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Hilfekarten und Patientenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die Kinder an einen Text aus den letzten Tagen im Heft erinnern, 6 Wörterbücher bereitlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Sprechstunde steht für die Lage beim eigenen Schreiben: Ein Wort ist zweifelhaft, und niemand sagt, welche Regel dran ist. An wenigen Patienten lässt sich zeigen, dass erst die Stelle bestimmt, welche Hilfe taugt.",
+   "gegenwart": "Drittklässler kennen Mitsprechen, Verlängern und Ableiten aus einzelnen Übungen, in denen die Hilfe schon in der Überschrift stand. In eigenen Geschichten nutzen sie sie oft nicht. Die falschen Wörter der Patienten sehen aus wie Fehler, die ihnen selbst passieren.",
+   "zukunft": "Wer in Klasse 4 eigene Fehler sortiert und Texte überarbeitet, braucht genau diese Entscheidung. Auch das Nachschlagen als ehrlicher Ausweg bleibt über die Grundschule hinaus nötig.",
+   "struktur": "Jeder Befund hat vier Teile: Stelle, Hilfe, Beweis, richtiges Wort. Die Hilfe hängt von der Stelle ab: Am Wortende zählt die längere Form, bei äu das verwandte Wort, an der Nahtstelle das Zerlegen, ohne Regel nur das Merken. Ein Wort kann mehrere solche Stellen haben.",
+   "zugang": "Ein Wort liegt als Patient auf der Trage, und die Kinder dürfen untersuchen, ohne dass es ihr eigener Fehler ist. Das Bild von Befund und Hilfe macht den Ablauf anschaulich und gibt dem Begründen eine Rolle, in der man nachfragen darf.",
+   "reduktion": "Ausgewählt sind Fehlerarten, die die Kinder einzeln schon bearbeitet haben. Großschreibung, ie und Dehnungs-h fehlen, weil sie andere Überlegungen brauchen. Dass Mädchen und Obst als Merkwörter gelten, ist vereinfacht: Verwandte oder Gründe gibt es teilweise, Kinder finden sie aber nicht.",
+   "methodik": "Ein gemeinsamer Fall zeigt den Dreischritt, dann entscheiden Paare selbst, weil jede Wahl ausgesprochen werden muss, bevor sie notiert wird. Die Konferenz greift strittige Fälle auf, statt alle Lösungen vorzulesen. Erst danach wandert der Blick ins eigene Heft. Ein Stationenlauf nach Strategien hätte die Entscheidung vorweggenommen, um die es geht.",
+   "diff": "Alle untersuchen Patienten und prüfen ein eigenes Wort. Basis legt Hilfekarten hin und spricht das Wort vor. Erweitert arbeitet ohne Karten, nimmt die Oberarzt-Fälle und erfindet selbst einen Patienten. Die Karten gibt die Lehrkraft, wenn ein Team nach dem ersten Patienten keine Hilfe benennen kann.",
+   "schwierig": "Teams schreiben sofort das richtige Wort und lassen den Beweis weg: Die Lehrkraft verdeckt die letzte Spalte und fragt nach dem Beweis. „Verlängern“ wird für alles genannt: bei Fater am längeren Wort hören lassen, dass nichts klarer wird. Kinder finden im eigenen Text nichts: ein Satz wird rückwärts Wort für Wort gelesen."
+  }
  },
  "blaetter": [
   {

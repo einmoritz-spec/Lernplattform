@@ -122,12 +122,13 @@
     "tz": [
      1
     ],
-    "lehrer": "Sagt vorweg: „Alles ist erfunden. Wir benutzen keine Namen aus unserer Klasse. Wer nicht mitmachen möchte, darf zuschauen.“\nHeftet Nachricht 1 bis 7 (Notizen) einzeln unter die Überschrift „Klassenchat 4x“ und lässt nach jeder kurz Stille.\nFragt nach der letzten: „Zwölf haben gelesen. Was fällt euch auf?“\nHält fest: Die meisten haben nichts geschrieben. Leitfrage: „Was kann ich tun, wenn ich nur mitlese?“",
+    "lehrer": "Sagt vorweg: „Alles ist erfunden. Wir benutzen keine Namen aus unserer Klasse. Wer nicht mitmachen möchte, darf zuschauen.“\nHeftet die großen Nachrichtenkarten 1 bis 7 einzeln unter die Überschrift „Klassenchat 4x“ und lässt nach jeder kurz Stille.\nFragt nach der letzten: „Zwölf haben gelesen. Was fällt euch auf?“\nHält fest: Die meisten haben nichts geschrieben. Leitfrage: „Was kann ich tun, wenn ich nur mitlese?“",
     "kinder": "Hören die Abmachung.\nLesen still mit.\nÄußern etwa: „Alle lachen über Nuri“ oder „Keiner sagt etwas“.\nZeigen auf die stumme Nachricht und lesen die Leitfrage.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "7 Nachrichtenstreifen groß, Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Chatnachrichten groß"
      }
     ],
     "kommentar": "Der Verlauf Nachricht für Nachricht zeigt, wie sich ein Spott ausweitet, ohne dass ein Kind selbst etwas Verletzendes schreiben muss. Die stumme Mehrheit wird zum Thema."
@@ -153,8 +154,14 @@
       "name": "je Gruppe 1 Plakat A2 mit Chatausdruck, Filzstifte"
      },
      {
-      "typ": "frei",
-      "name": "Gefühlskarten: traurig, allein, wütend, ängstlich, beschämt, unsicher"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Chat für die Plakate"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gefühlskarten"
      },
      {
       "typ": "werkz",
@@ -188,15 +195,24 @@
     "tz": [
      1
     ],
-    "lehrer": "Sagt: „Das Handy bringt den Chat mit ins Kinderzimmer. Stellt ein Foto ohne Worte: Nuri am Abend.“\nGibt drei Minuten: Ein freiwilliges Kind stellt Nuri, die anderen formen die Haltung und stellen Dinge dazu (Stuhl, Jacke, Heft als Handy). Niemand spielt jemanden, der spottet.\nLässt je Gruppe das Bild zehn Sekunden halten und fragt nur: „Was seht ihr?“\nBeendet jedes Bild mit: „Danke, Nuri gibt die Rolle ab.“ Alle schütteln sich aus.",
-    "kinder": "Hören den Auftrag.\nVerabreden die Haltung und üben das Stillstehen.\nBeschreiben, ohne zu deuten: „Der Kopf hängt“, „Das Handy liegt weit weg“.\nLegen die Rolle ab.",
+    "lehrer": "Sagt: „Das Handy bringt den Chat mit ins Kinderzimmer. Stellt ein Foto ohne Worte: Nuri am Abend.“\nGibt drei Minuten: Ein freiwilliges Kind stellt Nuri, die anderen formen die Haltung und stellen Dinge dazu (Stuhl, Jacke, Heft als Handy). Niemand spielt jemanden, der spottet.\nLässt je Gruppe das Bild zehn Sekunden halten und fragt nur: „Was seht ihr?“\nBeendet jedes Bild mit: „Danke, Nuri gibt die Rolle ab.“ Alle schütteln sich aus.\nSagt vorher: „Wer Nuri nicht darstellen mag, muss nicht. Dann steht für Nuri ein Stuhl mit einer Jacke.“",
+    "kinder": "Hören den Auftrag.\nVerabreden die Haltung und üben das Stillstehen.\nBeschreiben, ohne zu deuten: „Der Kopf hängt“, „Das Handy liegt weit weg“.\nLegen die Rolle ab.\nVergleichen: „In fast jedem Bild ist Nuri allein.“",
     "medien": [
      {
       "typ": "frei",
       "name": "je Gruppe ein Stuhl und ein Heft als Handy"
      }
     ],
-    "kommentar": "Die Haltung macht das Gefühl sichtbar, Worte wie in der echten Situation sind nicht nötig. Das bewusste Ablegen schützt das Kind, das Nuri dargestellt hat."
+    "kommentar": "Die Haltung macht das Gefühl sichtbar, Worte wie in der echten Situation sind nicht nötig. Das bewusste Ablegen schützt das Kind, das Nuri dargestellt hat.",
+    "auftrag": [
+     "12 Minuten",
+     "Stellt ohne Worte ein Foto: Nuri am Abend.",
+     "In der Vierergruppe",
+     "Stuhl, Jacke und Heft als Handy",
+     "Fertig, wenn alle zehn Sekunden stillhalten können.",
+     "Die anderen Gruppen sagen, was sie sehen.",
+     "Standbild"
+    ]
    },
    {
     "phase": "Bewegungspause",
@@ -229,11 +245,26 @@
      2
     ],
     "lehrer": "Stellt vier Rollenkarten vor: Stopp, Beistand, Beweis, Hilfe holen. Jedes Kind nimmt eine.\nSagt: „Ihr seid Kinder, die bisher nur gelesen haben. Schreibt oder wählt, was ihr tut, und klebt es an die passende Stelle im Verlauf.“\nGibt Basiskindern zwei Antwortkarten zu ihrer Rolle, die anderen bekommen eine leere Schreibkarte.\nFragt beim Herumgehen: „Stell dir vor, Toni liest das. Wird es ruhiger oder lauter?“\nLässt zum Schluss festlegen, in welcher Reihenfolge die vier handeln.",
-    "kinder": "Verteilen die Rollen.\nLesen den Verlauf erneut.\nWählen oder schreiben, etwa „Ich leite das nicht weiter. Lösch es bitte, Kim.“\nPrüfen die eigene Karte und ändern sie, wenn sie angreift.\nKleben die Karten ein und nummerieren sie.",
+    "kinder": "Verteilen die Rollen: Stopp, Beistand, Beweis, Hilfe holen.\nLesen den Verlauf erneut.\nWählen oder schreiben, etwa „Ich leite das nicht weiter. Lösch es bitte, Kim.“\nPrüfen die eigene Karte und ändern sie, wenn sie angreift.\nKleben die Karten ein und nummerieren sie.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Chatstreifen auf langem Papier, 4 Rollenkarten, 8 Antwortkarten, Schreibkarten, Kleber"
+      "name": "je Gruppe 1 langer Papierstreifen, Kleber, 4 leere Schreibkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Nachrichten zum Aufkleben"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Antwortkarten"
      }
     ],
     "kommentar": "Vier verschiedene Handlungen zeigen, dass Helfen mehr ist als laut widersprechen. Jedes Kind verantwortet eine, die Gruppe entscheidet über die Reihenfolge.",
@@ -245,6 +276,16 @@
      "Fertig, wenn vier Karten eingeklebt und nummeriert sind.",
      "Jedes Kind liest seine Karte vor und die Gruppe fragt: Hilft das Nuri?",
      "Neuer Chatverlauf"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt zur eigenen Rolle zwei Antwortkarten, wählt eine, begründet sie der Gruppe mit „weil“ und klebt sie ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt eine leere Schreibkarte und schreibt selbst, zum Beispiel eine private Nachricht an Nuri oder die Worte an eine erwachsene Person."
+     }
     ]
    },
    {
@@ -261,22 +302,28 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt drei Gruppen ihren neuen Verlauf mit verteilten Stimmen vorlesen; die anderen drei hängen ihre Verläufe an die Tafel.\nGibt Zeigekarten „hilft“ und „schadet“ aus und fragt nach jedem Verlauf: „Hilft das Nuri? Woran merkt ihr das?“\nGreift eine Antwort mit Gegenangriff auf (Stopp-Karte B aus den Notizen) und fragt: „Was passiert als Nächstes im Chat?“\nFragt die hängenden Gruppen: „Welche Karte bei euch ist noch nicht vorgekommen?“",
+    "lehrer": "Lässt drei Gruppen ihren neuen Verlauf mit verteilten Stimmen vorlesen; die anderen drei hängen ihre Verläufe an die Tafel.\nGibt Zeigekarten „hilft“ und „schadet“ aus und fragt nach jedem Verlauf: „Hilft das Nuri? Woran merkt ihr das?“\nGreift eine Antwort mit Gegenangriff auf („Toni, du bist selber peinlich!“) und fragt: „Was passiert als Nächstes im Chat?“\nFragt die hängenden Gruppen: „Welche Karte bei euch ist noch nicht vorgekommen?“",
     "kinder": "Lesen und hören zu.\nZeigen eine Karte und begründen.\nErklären: „Dann streiten sie weiter und Nuri steht wieder in der Mitte.“\nErgänzen eine neue Idee aus ihrem Verlauf.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "12 Zeigekartenpaare (ein Paar je zwei Kinder)"
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Zeigekarten hilft und schadet"
      },
      {
       "typ": "frei",
-      "name": "die 6 Verläufe"
+      "name": "die 6 neuen Verläufe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Die Prüffrage richtet den Blick auf die betroffene Person und nicht darauf, wer die schlagfertigste Antwort hat. So wird der Unterschied zwischen Beistehen und Zurückschlagen geklärt."
    },
    {
-    "phase": "Notfallweg festhalten",
+    "phase": "Notfallweg und eine Chatregel",
     "min": 8,
     "soz": [
      "kl",
@@ -290,23 +337,38 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Was, wenn es trotz allem weitergeht?“\nEntwickelt an der Tafel vier Schritte und die Hilfen (Tafelbild in den Notizen).\nMalt zu jedem Schritt das Bildzeichen dazu. Kinder mit Basisaufgabe dürfen die vier Zeichen abmalen und je ein Wort dazuschreiben.\nLässt jedes Kind den Notfallzettel schreiben und in die Hausaufgabenmappe stecken.",
-    "kinder": "Nennen Ideen aus ihren Rollen.\nOrdnen die Schritte mit.\nSchreiben den Zettel; wer mag, nennt leise für sich eine erwachsene Person.",
+    "lehrer": "Fragt: „Was, wenn es trotz allem weitergeht?“\nEntwickelt aus den vier Rollen den Notfallweg an der Tafel und malt zu jedem Schritt ein Zeichen.\nErgänzt: „Trifft es dich selbst, gilt noch: nicht zurückbeleidigen, blockieren, melden.“\nFragt: „Welche eine Regel im Chat hätte Nuri schon bei Nachricht 3 geschützt?“ Schreibt eine Regel darunter.\nLässt jedes Kind den Notfallzettel schreiben und in die Hausaufgabenmappe stecken.",
+    "kinder": "Nennen die Schritte aus ihren Rollen und ordnen sie.\nSchlagen Regeln vor, etwa „Keine Fotos von anderen ohne Ja“.\nSchreiben vier Schritte, die Regel und die Nummer auf den Zettel; wer mag, denkt dabei an eine erwachsene Person.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "Tafel, 24 Notfallzettel (A6)"
+      "name": "24 Notfallzettel (A6)"
      }
     ],
-    "kommentar": "Der Zettel überträgt die Stunde in den Alltag. Er enthält feste Schritte, auf die ein Kind auch dann zurückgreifen kann, wenn es aufgeregt ist.",
+    "kommentar": "Der Zettel fasst die erprobten Rollen als feste Schritte, die man auch aufgeregt noch findet. Die eine Regel wendet den Blick vom Retten im Nachhinein auf das Verhindern.",
     "auftrag": [
-     "6 Minuten",
-     "Schreibe die vier Schritte und eine Person, der du vertraust, auf deinen Zettel.",
+     "5 Minuten",
+     "Schreibe die vier Schritte, unsere Chatregel und die Nummer auf deinen Zettel.",
      "Allein",
-     "Tafelbild",
-     "Fertig, wenn vier Schritte und die Nummer auf dem Zettel stehen.",
+     "Tafelbild mit Zeichen",
+     "Fertig, wenn vier Schritte, die Regel und die Nummer auf dem Zettel stehen.",
      "Vergleiche mit dem Tafelbild.",
      "Notfallzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt die vier Zeichen ab und schreibt je ein Wort dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Schritte in eigenen Sätzen und ergänzt, wozu der Screenshot dient und wem man ihn zeigt."
+     }
     ]
    },
    {
@@ -335,8 +397,8 @@
     "kommentar": "Sams Frage bringt alle Ergebnisse in eine Handlung. Der verdeckte Zettel zeigt, wer noch eine Ansprechperson braucht, ohne ein Kind vor anderen bloßzustellen."
    }
   ],
-  "material": "Lehrkraft: 7 große Nachrichtenstreifen, Überschrift „Klassenchat 4x“, Klebezettel „gelesen von 12“, Zettelbox\nJe Gruppe (6): Plakat A2 mit Chatausdruck in der Mitte, Chatstreifen auf langem Papier mit Lücken, 6 Gefühlskarten, 4 Rollenkarten, 8 Antwortkarten, 4 leere Schreibkarten, Kleber, Filzstifte, 1 Stuhl\nFür die Klasse: 12 Zeigekartenpaare „hilft“ und „schadet“, 24 Notfallzettel A6, 24 Zettelchen, Timer\nRollenkarten: „Stopp: Du zeigst im Chat, dass du nicht mitmachst.“ „Beistand: Du schreibst Nuri allein oder gehst morgen auf Nuri zu.“ „Beweis: Du sicherst, was geschrieben wurde.“ „Hilfe holen: Du sagst einem Erwachsenen Bescheid.“\nAlle Nachrichten und Antwortkarten stehen in den Notizen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Auch wer nur mitliest, kann etwas tun: nicht weiterleiten, beistehen, Beweise sichern, Erwachsene holen.\n– Passwörter und Datenschutz sind nicht Thema.\n– Der Chat ist erfunden. WhatsApp ist erst ab 13 erlaubt [[iabwa]], darum wird keine App genannt.\n\nChat zum Aushängen\n– 1 Toni: „Habt ihr gesehen, wie Nuri beim Vortrag alle Zettel fallen ließ?“\n– 2 Kim: „Ich hab ein Foto davon. Hier!“ (leeres Rechteck mit dem Wort Foto)\n– 3 Alex: „Ab heute heißt Nuri nur noch Zettelchaos.“\n– 4 Kim: „Haha. Zettelchaos!“\n– 5 Toni: „Schick das Foto an die 4a.“\n– 6 Alex: „Und Nuri kommt nicht in die neue Gruppe.“\n– 7 Sam: (liest, schreibt nichts)\n\nAntwortkarten (A passt, B schadet; die Buchstaben nicht auf die Karten schreiben)\n– Stopp A: „Hört auf. Ich mache da nicht mit.“ B: „Toni, du bist selber peinlich!“\n– Beistand A: „Nuri, das war gemein. Willst du morgen in der Pause mit mir zusammen sein?“ B: „Nimm es nicht so ernst, war nur Spaß.“\n– Beweis A: „Ich mache einen Screenshot und zeige ihn nur Erwachsenen.“ B: „Ich schicke den Screenshot meinen Freunden, damit sie es sehen.“\n– Hilfe A: „Frau Weber, im Chat wird Nuri ausgelacht. Ich habe es gesichert. Können Sie helfen?“ B: „Ich warte erst mal, vielleicht hört es von allein auf.“\n\nLösungen und Hinweise\n– Einfügestellen: Stopp nach 3 oder 5, Beistand, Beweis und Hilfe jederzeit, am besten sofort.\n– Zurückschimpfen (Stopp B) bleibt eine schlechte Antwort: Wer betroffen ist, soll nicht zurückbeleidigen [[ksmobb]], und auch als Helfer heizt man den Streit so an.\n– Frau Weber steht für die Person, der die Kinder wirklich vertrauen.\n\nTafelbild\n– Überschrift: Ich lese nur mit? Ich kann helfen!\n– 1 Ruhig bleiben, nicht zurückbeleidigen, nicht weiterleiten\n– 2 Screenshot als Beweis\n– 3 Blockieren und melden\n– 4 Mit einem Erwachsenen sprechen\n– Nummer gegen Kummer 116 111, juuuport.de\n– Bildzeichen neben den vier Schritten: 1 Hand, 2 Fotoapparat, 3 durchgestrichene Sprechblase, 4 zwei Figuren\n\nDifferenzierung\n– Basis: zwei Antwortkarten zur Rolle, eine wählen und mit „weil“ begründen; Gefühlskarten beim Schreibgespräch.\n– Erweitert: leere Schreibkarte, private Nachricht an Nuri und die Worte an eine erwachsene Person.\n– Jede der vier Rollen kann mit beiden Materialien gespielt werden. Bei 23 Kindern übernimmt ein Kind zwei Karten, bei 25 teilen sich zwei eine.\n\nSicherheit\n– Vorab prüfen: Gibt es in der Klasse gerade einen echten Fall? Dann zuerst mit Schulsozialarbeit und Betroffenen sprechen und die Stunde verschieben.\n– Keine echten Chats, Namen oder Fotos verwenden; kein Kind fotografieren.\n– Berichtet ein Kind von eigenen Erlebnissen, nicht vor der Klasse vertiefen, sondern danach in Ruhe sprechen.\n\nWenn die Zeit knapp wird\n– Standbild nur in drei Gruppen zeigen.\n– Beim Vorlesen zwei Verläufe, der Rest hängt an der Tafel.",
+  "material": "Überschrift „Klassenchat 4x“, Klebezettel „gelesen von 12“\nJe Gruppe (6): 1 Plakat A2, 1 langer Papierstreifen, 4 leere Schreibkarten, Kleber, Filzstifte, 1 Stuhl\nFür die Klasse: 24 Notfallzettel A6, 24 Zettelchen, Zettelbox, Magnete, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Standbild nur in drei Gruppen zeigen, nur zwei Verläufe vorlesen.\n– Die Stimmung kippt ins Lachen: unterbrechen, an die Abmachung erinnern, fragen, wie Nuri das Lachen hören würde.\nErwartete Ergebnisse\n– Vier eingefügte Handlungen je Verlauf, die Nuri nicht neu verletzen.\nSicherheit\n– Keine echten Chats, Namen oder Fotos; kein Kind fotografieren.\n– Berichtet ein Kind von Eigenem, nicht vor der Klasse vertiefen, danach in Ruhe sprechen und nach dem Schutzkonzept handeln.\n– Es wird keine App genannt.\nOrganisation\n– Bei 23 Kindern übernimmt ein Kind zwei Rollen, bei 25 teilen sich zwei eine.",
   "sachanalyse": "Was ist Cybermobbing?\n– Jemand wird über das Internet beleidigt, herabgesetzt oder ausgeschlossen, zum Beispiel über Messenger [[iabcy]]\n– Es hört zu Hause nicht auf, das Handy bringt es mit ins Kinderzimmer [[iabcy]]\n– Beleidigungen und bloßstellende Fotos verbreiten sich in Chats schnell und bleiben gespeichert [[bsicy]]\n– Bilder einer Person darf man nur mit ihrer Zustimmung veröffentlichen [[bsicy]]\n\nWas hilft?\n– Betroffene sollten ruhig bleiben, nicht zurückbeleidigen, Screenshots speichern, blockieren, melden und mit Erwachsenen sprechen [[ksmobb]]\n– Kostenlose Beratung gibt es bei der Nummer gegen Kummer (116 111) und bei juuuport.de [[ksmobb]]\n\nUnterricht\n– Beim Thema Cybermobbing werden Fälle besprochen, die Kinder versetzen sich in Betroffene hinein und üben passende Antworten [[iabc25 24]]\n– Zum Chatten gehören Chatregeln, Gruppendruck und der Stress durch ständige Erreichbarkeit [[iabc25 18]]",
   "lernvoraussetzungen": "Viele Kinder kennen Nachrichtengruppen selbst oder von älteren Geschwistern. Nicht alle haben ein Gerät, deshalb läuft die Stunde ganz auf Papier. Gesprächsregeln und Gruppenarbeit sind bekannt.",
   "lv": {
@@ -401,7 +463,314 @@
    "Der Schüler kann in der Vierergruppe mit einer Rollenkarte passend eine Handlung einer mitlesenden Person in den Chat einfügen.",
    "Der Schüler kann anhand der Frage „Hilft das Nuri?“ begründet fremde Lösungen für den Chat prüfen.",
    "Der Schüler kann am Ende der Stunde mit dem Notfallzettel vollständig die Schritte zur Hilfe bei Cybermobbing nennen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Und wenn Sam früher schreibt?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Legt eure Stopp-Karte direkt hinter Nachricht 1. Was schreiben Kim, Toni und Alex jetzt? Überlegt für jede der nächsten zwei Nachrichten.“\nSammelt: „Muss es so kommen? Was könnte auch geschehen?“",
+   "kinder": "Verschieben die Karte und spielen den Fortgang durch: „Vielleicht schickt Kim das Foto dann nicht.“ „Vielleicht lacht Alex trotzdem.“\nFolgern: „Früh ist es leichter, aber sicher ist nichts. Dann braucht es Hilfe.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Rollenkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Vergleichen zügig geht. Die Kinder prüfen, was der Zeitpunkt einer Handlung ändert, und erleben, dass Vorhersagen über andere unsicher bleiben. Das Stundenziel ist ohne sie erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Mit Klassenleitung und Schulsozialarbeit klären, ob es gerade einen echten Fall gibt. Dann die Stunde verschieben und zuerst mit den Betroffenen sprechen.",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "6 Plakate A2 mit dem Chat in der Mitte und vier Feldern vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "6 lange Papierstreifen mit den Nachrichten bekleben, nach jeder eine Handbreit Platz lassen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Chatnachrichten groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Toni: „Habt ihr gesehen, wie Nuri beim Vortrag alle Zettel fallen ließ?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Kim: „Ich hab ein Foto davon. Hier!“ [Foto]",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Alex: „Ab heute heißt Nuri nur noch Zettelchaos.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Kim: „Haha. Zettelchaos!“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Toni: „Schick das Foto an die 4a.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Alex: „Und Nuri kommt nicht in die neue Gruppe.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 Sam: liest, schreibt nichts",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Chat für die Plakate (6-mal drucken)",
+    "art": "text",
+    "text": "Klassenchat 4x (erfunden)\n1 Toni: „Habt ihr gesehen, wie Nuri beim Vortrag alle Zettel fallen ließ?“\n2 Kim: „Ich hab ein Foto davon. Hier!“ [Foto]\n3 Alex: „Ab heute heißt Nuri nur noch Zettelchaos.“\n4 Kim: „Haha. Zettelchaos!“\n5 Toni: „Schick das Foto an die 4a.“\n6 Alex: „Und Nuri kommt nicht in die neue Gruppe.“\n7 Sam: liest, schreibt nichts"
+   },
+   {
+    "id": "k3",
+    "name": "Gefühlskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "traurig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "allein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wütend",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ängstlich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "beschämt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unsicher",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Nachrichten zum Aufkleben",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Toni: „Habt ihr gesehen, wie Nuri beim Vortrag alle Zettel fallen ließ?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Kim: „Ich hab ein Foto davon. Hier!“ [Foto]",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Alex: „Ab heute heißt Nuri nur noch Zettelchaos.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Kim: „Haha. Zettelchaos!“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Toni: „Schick das Foto an die 4a.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Alex: „Und Nuri kommt nicht in die neue Gruppe.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 Sam: liest, schreibt nichts",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stopp: Du zeigst im Chat, dass du nicht mitmachst.",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Beistand: Du schreibst Nuri allein oder gehst morgen auf Nuri zu.",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Beweis: Du sicherst, was geschrieben wurde.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Hilfe holen: Du sagst einem Erwachsenen Bescheid.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Antwortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stopp: „Hört auf. Ich mache da nicht mit.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stopp: „Toni, du bist selber peinlich!“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beistand: „Nuri, das war gemein. Magst du morgen in der Pause mit mir zusammen sein?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beistand: „Nimm es nicht so ernst, Nuri, war nur Spaß.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beweis: Ich mache einen Screenshot und zeige ihn nur Erwachsenen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beweis: Ich schicke den Screenshot meinen Freunden, damit sie es sehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hilfe: „Frau Weber, im Chat wird Nuri ausgelacht. Ich habe es gesichert. Können Sie helfen?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hilfe: Ich warte erst mal ab, vielleicht hört es von allein auf.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Zeigekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "hilft",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "schadet",
+      "r": "",
+      "bild": "zeichen:schlecht"
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ich lese nur mit? Ich kann helfen!\n1 Nicht mitmachen, nichts weiterleiten\n2 Beistehen: die Person nicht allein lassen\n3 Beweis sichern: Screenshot, nur Erwachsenen zeigen\n4 Hilfe holen: mit einem Erwachsenen sprechen\nTrifft es dich selbst: nicht zurückbeleidigen, blockieren, melden.\nNummer gegen Kummer 116 111 und juuuport.de\nUnsere Chatregel: …"
+   },
+   {
+    "id": "k9",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Passend sind jeweils die ersten Antworten: nicht mitmachen, beistehen, nur Erwachsenen zeigen, Hilfe holen.\nSchädlich: zurückschimpfen (heizt den Streit an), „nur Spaß“ (redet das Gefühl klein), Screenshot an Freunde (verbreitet das Bild weiter), abwarten.\nEinfügestellen: Stopp nach Nachricht 3 oder 5. Beistand, Beweis und Hilfe sofort.\nZuerst den Screenshot sichern, dann kann Kim um das Löschen gebeten werden."
+   }
+  ],
+  "dida": {
+   "exemplar": "Der erfundene Klassenchat steht für jede Gruppe, in der über jemanden gespottet wird, während andere zusehen. Lehrreich ist gerade die Rolle der Mitlesenden, denn sie sind die meisten und in ihr findet sich fast jedes Kind irgendwann. Was sie tun oder lassen, lässt sich auf Pausenhof und Verein übertragen.",
+   "gegenwart": "Manche Kinder der vierten Klasse sind schon in Nachrichtengruppen, andere kennen sie von Geschwistern. Spott über ein Missgeschick beim Vortrag kennen sie auch ohne Gerät. Die Frage, ob Schweigen etwas bedeutet, betrifft sie deshalb schon jetzt.",
+   "zukunft": "In den weiterführenden Klassen kommen Gruppenchats mit vielen Mitgliedern hinzu, die niemand beaufsichtigt. Wer schon einmal durchgespielt hat, dass Sichern, Beistehen und Hilfeholen verschiedene Handlungen sind, hat eine Auswahl, wenn es ernst wird. Darauf bauen Gesprächs- und Klassenratsregeln weiter auf.",
+   "struktur": "Am Verlauf hängen drei Positionen zusammen: wer angreift, wer betroffen ist und wer mitliest. Jede weitere Nachricht und jedes Weiterleiten vergrößert den Kreis, Schweigen lässt ihn gewähren. Eine Handlung hilft, wenn sie der betroffenen Person nützt und den Spott nicht weiterträgt.",
+   "zugang": "Die Nachrichten erscheinen einzeln und mit Stille dazwischen, sodass das Anwachsen spürbar wird. Die letzte Karte zeigt ein Kind, das nichts schreibt. Diese Leerstelle wirft die Frage auf, die die Stunde trägt: Was kann Sam tun?",
+   "bildung": "Die Kinder erfahren, dass sie auch dann Verantwortung tragen, wenn sie nichts Böses geschrieben haben. Sie erleben, dass sie nicht zwischen Mitmachen und Heldentum wählen müssen, sondern kleine eigene Schritte haben. Und sie erfahren, dass Hilfe holen dazugehört und kein Petzen ist.",
+   "reduktion": "Gezeigt wird ein kurzer Verlauf mit eindeutigem Spott. Verdeckte Konten, Straf- und Altersregeln und die Motive der Spottenden bleiben weg. Dass vier Antworten den Chat anhalten, ist vereinfacht: In Wirklichkeit kann es weitergehen, deshalb endet die Stunde beim Notfallweg.",
+   "lernaufgabe": "„Ihr habt bisher nur gelesen. Fügt jetzt an der passenden Stelle etwas ein, das Nuri hilft und niemanden neu verletzt.“ Die Kinder müssen eine Rolle deuten, Wortlaut und Zeitpunkt wählen und sich in der Gruppe einigen. Prüfstein ist immer die Frage, was Nuri davon hat.",
+   "methodik": "Das stille Schreibgespräch liegt vor dem Umschreiben, damit die Vorschläge vom Erleben Nuris ausgehen und nicht vom schlagfertigsten Kind. Gespielt wird nur die Haltung am Abend, nie der Spott, weil gesprochene Beleidigungen im Klassenraum selbst verletzen würden. Papier statt Gerät lässt alle mitarbeiten und jede Nachricht anfassen und verschieben.",
+   "diff": "Alle schreiben im Schreibgespräch, übernehmen eine Rolle und nennen den Notfallweg. Basis wählt zwischen zwei Antwortkarten und hat Gefühlskarten und Satzanfang. Erweitert formuliert eigene Nachrichten und erklärt den Zweck des Screenshots. Die Lehrkraft entscheidet nach dem Schreibgespräch: Wer mehrere ganze Sätze geschrieben hat, bekommt die leere Karte.",
+   "schwierig": "Kinder wollen zurückschimpfen: fragen, was Toni darauf schreibt und wo Nuri dann steht. „Sagen ist Petzen“: unterscheiden, ob jemand in Schwierigkeiten gebracht oder jemandem geholfen werden soll. Ein Kind erzählt von einem echten Fall mit Namen: ruhig unterbrechen, danken und ein Gespräch nach der Stunde verabreden.",
+   "momente": "Im Schreibgespräch: Schreibt das Kind aus Nuris Sicht oder nur über die Tat? Beim Einfügen: Prüft die Gruppe von sich aus, ob eine Karte angreift? Beim Zeigen von „hilft“ und „schadet“: Nennt es eine Folge für Nuri? Beim verdeckten Zettel zeigt sich, wer noch keine Ansprechperson weiß."
+  }
  },
  "blaetter": []
 }

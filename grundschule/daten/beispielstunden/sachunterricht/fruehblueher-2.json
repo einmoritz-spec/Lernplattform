@@ -121,9 +121,14 @@
      {
       "typ": "frei",
       "name": "Ast in einer Vase, Blumenbild, Taschenlampe, grünes Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Tuch macht in Sekunden sichtbar, was draußen Wochen dauert. Die Kinder gehen mit der Frage nach dem Zeitpunkt hinaus und suchen nicht nur schöne Blumen."
+    "kommentar": "Das Tuch macht in Sekunden sichtbar, was draußen Wochen dauert. So gehen die Kinder mit der Frage nach dem Zeitpunkt hinaus und suchen nicht nur schöne Blumen."
    },
    {
     "phase": "Forscherauftrag und Regeln",
@@ -142,10 +147,6 @@
     "lehrer": "Zeigt die Fotokarten und spricht die Namen mit allen.\nKlärt drei Regeln: „Nur schauen, nichts anfassen. Nichts pflücken. Neben dem Beet bleiben.“\nZeigt am Fundblatt an der Tafel: Name, Zeichnung, ein Kreuz bei „nur Blätter“, „Knospe“ oder „Blüte“, ein Kreuz beim Standort.\nBildet 6 Vierergruppen und nennt Treffpunkt, Grenzen und Haltesignal.",
     "kinder": "Sprechen die Namen nach.\nWiederholen die Regeln mit eigenen Worten.\nMachen am Tafelbeispiel die Kreuze vor: Knospe ist noch zu, Blüte ist offen.\nNehmen Fundblatt, Unterlage und Bleistift und ziehen sich an.",
     "medien": [
-     {
-      "typ": "frei",
-      "name": "Fotokarten"
-     },
      {
       "typ": "blatt",
       "ref": "b1"
@@ -169,15 +170,20 @@
      2
     ],
     "lehrer": "Geht mit der Klasse zur Fundstelle und zeigt die Grenzen.\nLässt die Gruppen suchen und zeichnen. Bleibt so stehen, dass alle Gruppen zu sehen sind.\nFragt: „Ist das schon eine Blüte oder noch eine Knospe?“ und „Was ist über der Pflanze: Baum, Strauch oder Himmel?“\nRuft nach 20 Minuten alle zusammen: An zwei Stellen „Schaut nach oben. Wie viel Himmel seht ihr?“\nLässt drinnen die Hände waschen.",
-    "kinder": "Suchen mit der Fotokarte nach Pflanzen und bleiben neben dem Beet.\nJedes Kind zeichnet zwei Pflanzen ins Fundblatt und kreuzt Stand und Standort an.\nWer früher fertig ist, sucht eine dritte Pflanzenart und zeigt sie der Gruppe.\nSchauen nach oben und vergleichen: „Hier sehe ich viel Himmel.“\nWaschen die Hände.",
+    "kinder": "Suchen mit der Fotokarte nach Pflanzen und bleiben neben dem Beet.\nJedes Kind zeichnet zwei Pflanzen ins Fundblatt und kreuzt Stand und Standort an.\nSchauen nach oben und vergleichen: „Hier sehe ich viel Himmel.“\nWaschen die Hände.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Fotokarten, Unterlagen, Bleistifte, Buntstifte"
+      "name": "Unterlagen, Bleistifte, Buntstifte"
      },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fotokarten"
      }
     ],
     "kommentar": "Die Kinder halten fest, was heute wirklich da ist, auch Knospen und bloße Blätter. Diese Unterschiede sind der Anlass für den Kalender.",
@@ -189,6 +195,16 @@
      "Fertig, wenn zwei Felder mit Zeichnung und Kreuzen gefüllt sind.",
      "Ein Kind der Gruppe prüft bei jedem Kreuz die Pflanze.",
      "Fundblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Suchen mit der Fotokarte zwei Pflanzen, zeichnen sie und kreuzen Stand und Standort an. Den Namen schreiben sie von der Karte ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Suchen zwei Pflanzen an verschiedenen Standorten und eine dritte Art dazu. Sie vergleichen: unter dem Baum und im Freien (Sternaufgabe)."
+     }
     ]
    },
    {
@@ -206,7 +222,7 @@
      3
     ],
     "lehrer": "Gibt jeder Gruppe ein A4-Blatt als Kalenderkarte, die Nachschlagekarte ihrer Pflanze und eine Pflanze zum Malen, möglichst jede Art einmal.\nVerteilt die Aufgaben: malen, Namen schreiben, Stand von heute ankreuzen lassen, Nachschlagekarte vorlesen.\nHilft beim Lesen und fragt: „Passt die Karte zu dem, was ihr draußen gesehen habt?“",
-    "kinder": "Vergleichen ihre Fundblätter und einigen sich, was sie gesehen haben.\nMalen die Pflanze groß, schreiben Namen und „heute: Blüte“, „Knospe“ oder „nur Blätter“.\nLesen auf der Nachschlagekarte „früh“, „mittel“ oder „spät“ und kleben den passenden Farbpunkt auf.\nWer früher fertig ist, malt den Standort dazu oder löst die Sternfrage auf dem Fundblatt.",
+    "kinder": "Vergleichen ihre Fundblätter und einigen sich, was sie gesehen haben.\nMalen die Pflanze groß, schreiben Namen und „heute: Blüte“, „Knospe“ oder „nur Blätter“.\nLesen auf der Nachschlagekarte „früh“, „mittel“ oder „spät“ und kleben den passenden Farbpunkt auf.\nWer früher fertig ist, malt den Standort dazu.",
     "medien": [
      {
       "typ": "frei",
@@ -216,6 +232,16 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Nachschlagekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fotokarten"
      }
     ],
     "kommentar": "Die Gruppe muss vier Beobachtungen zu einer Aussage verbinden. Die Nachschlagekarte trennt den allgemeinen Richtwert vom eigenen Fund von heute.",
@@ -227,6 +253,16 @@
      "Fertig, wenn Bild, Name, Stand von heute und Farbpunkt da sind.",
      "Ein Kind liest die Karte vor, die anderen vergleichen.",
      "Kalenderkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen die Pflanze und kleben den Farbpunkt, der auf der Nachschlagekarte steht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lesen die Nachschlagekarte vor, schreiben die Monate dazu und vergleichen sie mit dem eigenen Fund von heute."
+     }
     ]
    },
    {
@@ -251,8 +287,18 @@
     "kinder": "Lesen die drei Felder mit.\nStellen vor und hängen die Karte ein.\nVermuten: „Sie ist erst später dran.“\nErklären: „Die Frühen bekommen viel Licht, bevor die Blätter da sind.“\nÜberlegen zu zweit: „Dann wird es eng, und die Bienen schaffen nicht alle.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Feldkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "Kalenderkarten, drei Felder an der Tafel, Magnete, Ast und Tuch"
+      "name": "Magnete, Ast und grünes Tuch"
      }
     ],
     "kommentar": "Im Kalender sehen die Kinder das Nacheinander auf einen Blick. Die Spätblüher stehen auch in Gärten in der Sonne; deshalb wird das Blätterdach ausdrücklich auf den Laubwald bezogen, wo viele Frühblüher daheim sind."
@@ -279,13 +325,18 @@
      {
       "typ": "frei",
       "name": "kleine Zettel, Klassenkalender"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die neue Vermutung gibt dem Nachsehen einen Zweck. So wird aus einem Ausflug eine Beobachtung über Wochen."
    }
   ],
-  "material": "Fundblatt „Mein Frühblüher-Fund“ für jedes Kind (24), Schreibunterlagen, Bleistifte, Buntstifte\nEinstieg: Vase mit kahlem Ast, Bild einer Blume, Taschenlampe, grünes Tuch\nFotokarten je Gruppe: Fotos der Pflanzen, die beim Vorbesuch wirklich da sind, mit Namen, zum Beispiel Schneeglöckchen, Winterling, Krokus, Narzisse, Tulpe (auch nur mit Blättern)\nNachschlagekarten, je Gruppe eine, mit diesem Text:\n– „Schneeglöckchen: früh. Es blüht etwa im Februar und März.“ (roter Punkt)\n– „Winterling: früh. Er blüht etwa im Februar und März.“ (roter Punkt)\n– „Krokus (Elfenkrokus): mittel. Er blüht etwa im März und April.“ (gelber Punkt)\n– „Gelbe Narzisse: mittel. Sie blüht etwa im März und April.“ (gelber Punkt)\n– „Tulpe: spät. Sie blüht etwa im April und Mai.“ (blauer Punkt)\n– Für die sechste Gruppe eine zweite Karte zur häufigsten Art\nFarbpunkte rot, gelb, blau; 6 A4-Blätter; Tafelfelder „früh: Februar und März“, „mittel: März und April“, „spät: April und Mai“; Magnete\n24 kleine Zettel, Klassenkalender",
-  "notizen": "Didaktischer Schwerpunkt\n– Nicht das Speicherorgan, sondern der Zeitpunkt: nacheinander blühen und das Licht vor dem Laub nutzen.\n– Die Monatsangaben sind Richtwerte. Weicht der Fund ab, ist das kein Fehler, sondern ein Gesprächsanlass: Das Wetter spielt mit.\nVorbereitung\n– Zeitpunkt: Ende Februar bis März, solange die Bäume kahl sind.\n– Fundstelle kurz vorher abgehen, fotografieren, Karten an die Funde anpassen. Für eine andere Art den Zeitraum nachschlagen.\n– Gibt es kaum Frühblüher: Park in der Nähe wählen oder Pflanzschalen an zwei Stellen aufstellen (unter einem Baum, im Freien).\n– Begleitperson anfragen.\nFundblatt\n– Name aus den Fotokarten abschreiben. Wer das noch nicht schafft, schreibt den ersten Buchstaben.\n– Sternaufgabe für Schnelle drinnen oder beim Kartenmalen: unter dem Baum und im Freien vergleichen. Finden die Kinder keinen Unterschied, schreiben sie genau das.\nTafelbild\n– Überschrift: Wer blüht wann?\n– Drei Felder früh, mittel, spät mit den Kalenderkarten\n– Satz darunter: Frühblüher blühen nacheinander. Viele nutzen das Licht, bevor die Bäume Laub haben.\nDifferenzierung\n– Basis: Fotokarte zum Abgleichen, Name mit Hilfe, Farbpunkt von der Nachschlagekarte, Satzanfang beim Erklären.\n– Erweitert: Pflanzen an zwei Standorten, Sternfrage auf dem Fundblatt, liest die Nachschlagekarte vor und nennt die Monate.\n– Alle zeichnen selbst und suchen mit.\nSicherheit\n– Manche Frühblüher sind giftig, zum Beispiel Narzisse und Maiglöckchen: nichts anfassen, nichts in den Mund, danach Hände waschen.\n– Wild wachsende Märzenbecher und Leberblümchen sind geschützt. Überhaupt wird nichts gepflückt oder ausgegraben.\n– Aufsicht: Alle Gruppen in Sichtweite, Treffpunkt und Haltesignal vorher üben.\nWenn die Zeit knapp wird\n– Draußen nur eine Pflanze zeichnen. Die Karte zum Nachsehen bleibt, die Zettel entfallen und die Vermutungen werden mündlich gesammelt.",
+  "material": "Je Kind (24): Blatt „Mein Frühblüher-Fund“, Schreibunterlage, Bleistift, Buntstifte\nEinstieg: Vase mit kahlem Ast, Blumenbild, Taschenlampe, grünes Tuch\nKalender: 6 A4-Blätter, Farbpunkte rot, gelb, blau, Magnete\nSchluss: 24 kleine Zettel, Klassenkalender",
+  "notizen": "Plan B\n– Regen: Pflanzschalen am Fenster untersuchen, Standort aus den Fotos ankreuzen.\n– Zeit knapp: draußen nur eine Pflanze zeichnen, die Zettel entfallen, Vermutungen mündlich.\nErwartetes\n– Schneeglöckchen und Winterling hängen bei früh, Krokus und Narzisse bei mittel, Tulpe (oft erst Blätter) bei spät.\n– Weicht der Fund ab, ist das kein Fehler: Die Monate sind Richtwerte, das Wetter spielt mit.\n– Kein Unterschied zwischen Baum und Freiland ist ein gültiges Ergebnis.\nOrganisation\n– Ende Februar bis März, solange die Bäume kahl sind. Alle Gruppen in Sichtweite, Treffpunkt und Haltesignal vorher üben.\nSicherheit\n– Manche Frühblüher sind giftig (Narzisse, Maiglöckchen): nicht anfassen, nichts in den Mund, Hände waschen.\n– Nichts pflücken oder ausgraben, wild wachsende Märzenbecher und Leberblümchen sind geschützt.",
   "sachanalyse": "Blütezeiten\n– Wann ein Frühblüher blüht, hängt von Witterung, Temperatur und Sonne ab; Monatsangaben sind nur grobe Richtwerte [[bgbm 1]]\n– Nach milden Wintern blühen die ersten schon im Januar, nach langen erst im April; erste und mittlere können gleichzeitig blühen [[bgbm 1]]\n– Zu den ersten (etwa Februar und März) zählen Schneeglöckchen, Winterling und Märzenbecher [[bgbm 2]]\n– Zu den mittleren (etwa März und April) zählen Buschwindröschen, Scharbockskraut, Gelbe Narzisse und Elfenkrokus [[bgbm 2]]\n– Zu den späten (etwa April und Mai) zählen Tulpe, Bärlauch und Maiglöckchen [[bgbm 2]]\nLicht und Nacheinander\n– Im Laubwald erreicht im frühen Frühjahr noch viel Sonnenlicht den Boden, weil Bäume und Sträucher ihr Laub später entfalten [[bgbm 6]]\n– Unter dem vollen Laubdach ist es zum Wachsen viel zu dunkel [[bgbm 6]]\n– Blühten alle gleichzeitig, stünden sie in starker Konkurrenz um Licht, Nährstoffe, Wasser und Bestäuber; deshalb gibt es frühe, mittlere und späte Arten [[bgbm 7]]\nUnterwegs mit der Klasse\n– Vorher besprechen: keine Pflanzenteile entnehmen, keine Giftpflanzen berühren, Beete und Wiesenflächen nicht betreten [[bgbm 4–5]]\n– Die Aufsichtspflicht bleibt bei der Lehrkraft, auch wenn Kleingruppen selbstständig unterwegs sind [[bgbm 4]]\n– Wild lebende Pflanzen besonders geschützter Arten darf man weder pflücken noch ausgraben [[bnatsg44]]",
   "lernvoraussetzungen": "Die Kinder können Bäume, Sträucher und Blumen unterscheiden und kennen die vier Jahreszeiten. Kurze Sätze lesen sie mit unterschiedlicher Sicherheit. Gruppenarbeit und Regeln für Wege außerhalb des Klassenraums sind bekannt.",
   "lv": {
@@ -350,7 +401,176 @@
    "Der Schüler kann beim Lerngang mit dem Fundblatt genau Stand und Standort von Frühblühern festhalten.",
    "Der Schüler kann mit den Nachschlagekarten richtig die gefundenen Frühblüher in „früh“, „mittel“ und „spät“ einordnen.",
    "Der Schüler kann am fertigen Kalender mit eigenen Worten erklären, warum es für Frühblüher gut ist, vor dem Laub der Bäume zu blühen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wald im März, Wald im Juni",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Stellt sechs Baumkinder mit hochgehaltenen Armen auf und hockt Blumenkinder darunter: „Jetzt ist März. Die Baumkinder halten die Fäuste geschlossen.“\nDann: „Jetzt ist Juni. Öffnet die Hände und haltet sie über die Blumen.“\nFragt die Blumenkinder: „Wann habt ihr die Lampe an der Decke gut gesehen? Was macht ihr als Frühblüher daraus?“",
+   "kinder": "Spielen Baum und Blume und tauschen einmal die Rollen.\nWachsen bei geschlossenen Fäusten hoch und ducken sich bei offenen Händen.\nSagen: „Im März sehe ich die Lampe. Ich muss früh wachsen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "freier Platz"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Kalender früh steht. Die Kinder erleben den Wechsel aus der Sicht der Pflanze und sagen den Grund in eigenen Worten."
+  },
+  "vorher": [
+   {
+    "t": "Begleitperson für den Lerngang anfragen",
+    "tage": 14
+   },
+   {
+    "t": "Fundstelle abgehen, die Pflanzen fotografieren und Fotos ausdrucken. Gibt es kaum Frühblüher, Pflanzschalen unter einem Baum und im Freien aufstellen",
+    "tage": 3
+   },
+   {
+    "t": "Fotokarten mit den Fotos bekleben, Nachschlagekarten, Feldkarten und Tafelbild an die Funde anpassen und drucken",
+    "tage": 2
+   },
+   {
+    "t": "Vase mit Ast, Tuch, Lampe und Farbpunkte bereitlegen, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Wettergerechte Kleidung ankündigen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fotokarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schneeglöckchen",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Winterling",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Krokus",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Narzisse",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Tulpe",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Nachschlagekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schneeglöckchen: früh. Es blüht etwa im Februar und März. Roter Punkt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Winterling: früh. Er blüht etwa im Februar und März. Roter Punkt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Elfenkrokus: mittel. Er blüht etwa im März und April. Gelber Punkt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gelbe Narzisse: mittel. Sie blüht etwa im März und April. Gelber Punkt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tulpe: spät. Sie blüht etwa im April und Mai. Blauer Punkt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Märzenbecher: früh. Er blüht etwa im Februar und März. Roter Punkt. Nicht pflücken!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Feldkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "früh: Februar und März",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mittel: März und April",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "spät: April und Mai",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer blüht wann?\n\nfrüh              mittel            spät\n(Kalenderkarten darunter hängen)\n\nFrühblüher blühen nacheinander.\nViele nutzen das Licht, bevor die Bäume Laub haben."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Frühblüher am Schulgelände zeigen, dass Pflanzen nicht irgendwann blühen, sondern in einer Reihenfolge, die zu ihrer Umgebung passt. Wer das hier sieht, kann später auch bei Laubaustrieb, Obstblüte oder Erntezeit nach dem Zeitpunkt und seinem Grund fragen.",
+   "gegenwart": "Zweitklässler laufen im März an Vorgärten und Parks vorbei und sehen Blüten, während andere Beete noch leer sind. Die Stunde holt diese Beobachtung aus dem Nebenbei und gibt ihr Namen, Ort und Datum.",
+   "zukunft": "Ein Fund mit Pflanze, Stand und Standort ist die Vorform eines Beobachtungsprotokolls. Der Klassenkalender bereitet Langzeitbeobachtungen über die Jahreszeiten vor, und der Gedanke der Konkurrenz um Licht trägt weiter zum Lebensraum Wald.",
+   "struktur": "Blütezeit, Licht und Standort hängen zusammen: Solange Bäume kahl sind, erreicht viel Licht den Boden. Arten beginnen zu verschiedenen Zeiten und machen sich so weniger Konkurrenz. Wetter verschiebt die Termine, die Reihenfolge ist ein Richtwert.",
+   "zugang": "Lampe, Ast und Tuch machen aus dem Jahreslauf einen Vorgang, der in Sekunden abläuft. Draußen wird die Frage an echten Pflanzen geprüft, die Knospen, Blüten oder nur Blätter zeigen. Gerade die Unterschiede machen sie fragwürdig.",
+   "reduktion": "Der Vorrat im Boden wird nicht behandelt, damit der Zeitpunkt im Mittelpunkt steht. Drei Stufen früh, mittel, spät ersetzen genaue Daten. Das Blätterdach erklärt das Licht für den Laubwald, für Gartenpflanzen gilt es nur eingeschränkt. Darum wird der Wald ausdrücklich genannt.",
+   "bildung": "Die Kinder erfahren, dass die Natur vor der Schultür eine Ordnung hat, die man selbst herausfinden kann. Sie erleben sich als verlässliche Beobachter, deren Fund in den gemeinsamen Kalender eingeht, und üben, Pflanzen anzuschauen, ohne sie zu nehmen.",
+   "lernaufgabe": "„Wer blüht wann? Sucht Frühblüher, haltet fest, wie weit sie heute sind, und hängt sie in unseren Kalender.“ Der Kalender braucht jeden Fund. Die Kinder müssen zwischen dem eigenen Befund und dem Richtwert der Karte unterscheiden.",
+   "methodik": "Die Frage und das Modell kommen vor dem Lerngang, damit draußen gezielt geschaut wird. Jedes Kind zeichnet selbst, die Gruppe verdichtet danach zu einer Karte. Ein Bestimmungsblatt mit fertigen Bildern wäre schneller ausgefüllt, sagte aber nichts darüber, was heute wirklich draußen steht.",
+   "diff": "Alle suchen, zeichnen, kreuzen an und arbeiten an einer Kalenderkarte. Basis vergleicht mit der Fotokarte und klebt den Farbpunkt. Erweitert beobachtet an zwei Standorten, liest vor und nennt Monate. Die Lehrkraft gibt die Sternaufgabe frei, wenn zwei Felder mit Zeichnung und Kreuzen gefüllt sind.",
+   "schwierig": "Kinder halten eine Pflanze ohne Blüte für falsch oder kaputt: „nur Blätter“ ausdrücklich als Fund loben. Sie verwechseln Knospe und Blüte: fragen, ob man in die Blüte hineinsehen kann. Sie laufen ins Beet: am Rand knien lassen und das Haltesignal nutzen.",
+   "momente": "Draußen zeigt sich, ob ein Kind zeichnet, was da ist, oder das Bild der Karte abmalt. Beim Gestalten wird hörbar, ob die Gruppe Fund und Richtwert auseinanderhält. Am Kalender zeigt sich, ob jemand das Licht vor dem Laub als Grund nennt."
+  }
  },
  "blaetter": [
   {

@@ -295,7 +295,7 @@
     "kommentar": "Störwörter zeigen, wo Fassung 2 nicht reicht: Wortstamm (kennt) und betonte Silbe (Banane, Salat). So entsteht der Bedarf nach genaueren Bedingungen.",
     "kommentarAp": "Irritation wird ausgehalten. Die Lehrkraft lobt das genaue Zweifeln, nicht die schnelle Antwort.",
     "auftrag": [
-     "12 Minuten",
+     "16 Minuten, davon 12 in der Gruppe",
      "Prüft, ob Fassung 2 die Störwörter erklärt.",
      "In der Vierergruppe",
      "Verlängern, Silben klopfen, Lehrkraft",
@@ -330,8 +330,8 @@
      2,
      3
     ],
-    "lehrer": "Gibt jeder Gruppe ein Störwort: kennt, Bett, Tische, Jacke und Katze, Banane, Salat.\nSagt: „Jede Gruppe erklärt ihr Wort in höchstens einer Minute. Die anderen fragen nach.“\nSchreibt die Antworten an die Tafel und formt mit der Klasse Fassung 3.\nKlärt, was die Klasse noch nicht wissen kann, etwa „Bus“, „Job“ und „Klub“: Das sind Wörter aus anderen Sprachen, die man sich merkt.\nLiest Fassung 3 vor und lässt sie ins Protokoll schreiben.",
-    "kinder": "Erklären: „Bett kommt von Betten.“ „Jacke hat ck statt kk.“\nFragen nach: „Und bei mit?“\nEinigen sich auf die drei Bedingungen: betonte Silbe, kurzer Selbstlaut, nur ein Mitlaut im Wortstamm.\nSchreiben Fassung 3 in Aufgabe 3.",
+    "lehrer": "Gibt jeder Gruppe ein Störwort: kennt, Bett, Tische, Jacke und Katze, Banane, Salat.\nSagt: „Jede Gruppe erklärt ihr Wort in höchstens einer Minute. Die anderen fragen nach.“\nSchreibt die Antworten an die Tafel und formt mit der Klasse Fassung 3.\nKlärt, was die Klasse noch nicht wissen kann, etwa „Bus“, „Job“ und „Klub“: Das sind Wörter aus anderen Sprachen, die man sich merkt.\nFragt: „Sind alle kleinen Wörter Ausnahmen? Denkt an dann und wenn.“\nLiest Fassung 3 vor und lässt sie ins Protokoll schreiben.",
+    "kinder": "Erklären: „Bett kommt von Betten.“ „Jacke hat ck statt kk.“\nFragen nach: „Und bei mit?“\nEinigen sich auf die drei Bedingungen: betonte Silbe, kurzer Selbstlaut, nur ein Mitlaut im Wortstamm.\nMerken: dann, wenn und kann haben zwei Mitlaute, die Ausnahmen sind nur einzelne kleine Wörter.\nSchreiben Fassung 3 in Aufgabe 3.",
     "medien": [
      {
       "typ": "blatt",
@@ -422,8 +422,8 @@
     "kommentarAp": "Alle schließen die Forschung mit einem eigenen Satz ab. Die zweite Abstimmung würdigt das Umdenken."
    }
   ],
-  "material": "Je Kind: Blatt „Forscherprotokoll“, Heft mit eigenen Texten, ein Lesebuch\n6 Vierergruppen: je 1 Satz Findekarten mit 2 Haufenschildern, 6 leere Zettel und 1 Stift\nTafel, 1 Plakat (A2) für Fassung 3, dicker Stift\nWörterbücher im Regal",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Verdoppelt wird nur in der betonten Silbe nach kurzem Selbstlaut, wenn im Wortstamm ein einzelner Mitlaut folgt.\n– Die Faustregel wird nicht verboten, sondern geprüft und verbessert. Fassung 2 bleibt absichtlich noch ungenau.\n– Sprich Wörter natürlich. Kein künstliches Silbensprechen wie „Sal-lat“.\nFachliches für Rückfragen\n– Kleine Wörter wie an, in, mit, man, bis, was, auch ab, um, ob, es: einfach.\n– Fremdwörter wie Bus, Job, Klub, Chef merkt man sich. Die Mehrzahl Busse zeigt dann doch zwei s.\n– „hat“ (von haben) ist ein Sonderfall. Nicht anstreben, bei Nachfrage als Merkwort sagen.\nDifferenzierung\n– Basis: Findekarten statt Lesebuch, vier Störwörter, Sprechsatz vorgegeben.\n– Erweitert: eigene Gegenbeispiele, alle Störwörter, Begründung zu sch, ch, pf, ck und tz, Regelwortlaut vorschlagen.\nWenn die Zeit knapp wird\n– Bewegungspause verkürzen, in der Konferenz nur kennt, Bett, Banane und Jacke besprechen.\n– Aufgabe 5 kann Hausaufgabe werden.",
+  "material": "Je Kind: Forscherprotokoll, Deutschheft, Lesebuch\nJe Vierergruppe 6 leere Zettel und 1 Stift\nTafel, 1 Plakat (A2), dicker Stift, Wörterbücher",
+  "notizen": "Plan B\n– Ohne Lesebücher arbeiten alle mit den Findekarten.\n– Wird die Zeit knapp: Bewegungspause verkürzen, in der Konferenz nur kennt, Bett, Banane und Jacke, Aufgabe 5 als Hausaufgabe.\nErwartete Ergebnisse\n– Lücken: Wolke, schwimmt, Puppe, Wecker, Hand.\n– Fremdwörter wie Bus, Job, Klub, Chef merkt man sich. Die Mehrzahl Busse zeigt dann doch zwei s.\n– „hat“ (von haben) ist ein Sonderfall. Nicht anstreben, bei Nachfrage als Merkwort nennen.\n– Weitere kleine Merkwörter: ab, um, ob, es.\nOrganisation\n– Feste Rollen in der Gruppe: Karten legen, Zettel schreiben, sprechen, Zeit.\n– Wörter natürlich sprechen, kein künstliches Silbensprechen wie „Sal-lat“.",
   "sachanalyse": "Die Regel und ihre Ausnahmen\n– Nach kurz gesprochenem Vokal in betonter Silbe folgen meist mindestens zwei Konsonanten [[rdrreg]]\n– Für kleine Wörter wie an, in, mit, man, bis und was gilt das nicht [[rdrreg]]\n– Die zwei Konsonanten können verschieden sein wie in Nest oder gleich wie in Ball [[hgr 9]]\n– Für kk steht ck, für zz steht tz, wie in Jacke und Katze [[hgr 9]]\n– sch, ch und pf werden nicht verdoppelt, so in Tische, Dächer und Apfel [[hgr 9]]\nStamm und Betonung\n– Verdoppelt wird nach der amtlichen Regel erst, wenn vier Dinge zusammenkommen: kurzer Vokal, nur ein Konsonant danach, Wortstamm, betonte Silbe [[riegler19 3–4]]\n– Weil der Stamm gleich bleibt, behält er kennt die zwei n aus kennen [[riegler19 4]]\n– Einsilbige Wörter klärt man über die längere Form, etwa Bett über Betten [[riegler19 4]]\nKinder und ihre Regeln\n– Manche Kinder glauben, nach kurzem Selbstlaut komme stets ein doppelter Mitlaut, das sollte die Lehrkraft aufgreifen [[mann10 17]]\n– Beim Forschen zählen auch unerwartete Eigenregeln, die Lehrkraft bündelt sie und zeigt Irrwege [[hgr 20]]",
   "lernvoraussetzungen": "Die Kinder unterscheiden kurze und lange Selbstlaute, kennen Wortstämme und das Verlängern und haben schon Wörter mit Doppelkonsonanten geschrieben. Gruppenarbeit mit Rollen ist vertraut.",
   "lv": {
@@ -638,9 +638,40 @@
     "id": "k3",
     "name": "Tafelbild und Lösungen",
     "art": "text",
-    "text": "Fassung 1: Nach kurzem Selbstlaut kommt immer ein doppelter Mitlaut.\n\nPasst nicht, weil:\n– zwei verschiedene Mitlaute: Wolke, Herz, Pilz, Nest\n– kleine Wörter: an, in, mit, man, bis, was\n– sch, ch, pf: Tisch, Dach, Apfel\n– ck und tz statt kk und zz: Jacke, Katze\n\nFassung 2: Verdoppelt wird, wenn nach dem kurzen Selbstlaut nur ein Mitlaut kommt.\n\nStörwörter:\n– kennt: nach e stehen n und t. Verlängern: kennen.\n– Bett: verlängern: Betten.\n– Banane, Salat: Die erste Silbe ist nicht betont.\n\nFassung 3: Wir verdoppeln, wenn\n1. der Selbstlaut in der betonten Silbe steht,\n2. er kurz klingt,\n3. im Wortstamm danach nur ein Mitlaut folgt.\nck steht für kk, tz für zz. sch, ch und pf werden nie verdoppelt. Kleine Wörter bleiben einfach."
+    "text": "Fassung 1: Nach kurzem Selbstlaut kommt immer ein doppelter Mitlaut.\n\nPasst nicht, weil:\n– zwei verschiedene Mitlaute: Wolke, Herz, Pilz, Nest\n– einige kleine Wörter: an, in, mit, man, bis, was\n– sch, ch, pf: Tisch, Dach, Apfel\n– ck und tz statt kk und zz: Jacke, Katze\n\nFassung 2: Verdoppelt wird, wenn nach dem kurzen Selbstlaut nur ein Mitlaut kommt.\n\nStörwörter:\n– kennt: nach e stehen n und t. Verlängern: kennen.\n– Bett: verlängern: Betten.\n– Banane, Salat: Die erste Silbe ist nicht betont.\n\nFassung 3: Wir verdoppeln, wenn\n1. der Selbstlaut in der betonten Silbe steht,\n2. er kurz klingt,\n3. im Wortstamm danach nur ein Mitlaut folgt.\nck steht für kk, tz für zz. sch, ch und pf werden nie verdoppelt.\nAusnahmen, die wir uns merken: an, in, mit, man, bis, was.\nAchtung: Andere kleine Wörter folgen der Regel: dann, wenn, denn, kann."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sind alle kleinen Wörter Ausnahmen?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an die Tafel: „Kleine Wörter werden nie verdoppelt.“ Darunter: dann, mit, wenn, bis, kann, man, denn, was.\nSagt: „Ein Kind aus einer anderen Klasse behauptet das. Prüft den Satz und schreibt ihn richtig.“\nSammelt die Fassungen.",
+   "kinder": "Sortieren die acht Wörter in zwei Spalten.\nBegründen: „kann kommt von können, mit hat keine Form mit tt.“\nSchreiben zum Beispiel: „Einige kleine Wörter wie mit, man, bis und was sind Merkwörter.“",
+   "medien": [],
+   "kommentar": "Die Kinder wenden das Vorgehen der Stunde auf eine zweite zu grobe Regel an. Lohnt sich, wenn die Anwendung früh fertig ist. Fassung 3 steht auch ohne sie."
+  },
+  "dida": {
+   "exemplar": "Die Faustregel vom doppelten Mitlaut steht für alle Merksätze, die in vielen Fällen stimmen und dann als immer gültig weitergegeben werden. An ihr lernen die Kinder, eine Regel mit Gegenbeispielen zu prüfen und um Bedingungen zu ergänzen.",
+   "gegenwart": "Viertklässler haben den Satz oft gehört und schreiben danach Wollke, Herrz oder er schwimt, je nachdem, welchen Teil sie behalten haben. Beim Überarbeiten eigener Texte brauchen sie eine Prüffrage, die sie selbst stellen können.",
+   "zukunft": "Wortstamm und betonte Silbe tragen in den weiterführenden Schulen die Schreibung langer Wörter und von Fremdwörtern. Das Vorgehen, eine Behauptung an Gegenbeispielen zu prüfen, begegnet in Sachunterricht und Mathematik wieder.",
+   "struktur": "Verdoppelt wird erst, wenn mehrere Bedingungen zugleich erfüllt sind: betonte Silbe, kurzer Selbstlaut und im Wortstamm nur ein Mitlaut dahinter. Fehlt eine, unterbleibt die Verdopplung. ck und tz ersetzen kk und zz, und der Stamm behält seine Schreibung auch in kennt.",
+   "zugang": "Ein Satz an der Tafel, dem viele zustimmen und der falsch sein könnte, fordert Widerspruch heraus. Die Abstimmung legt jedes Kind vorläufig fest. Karten, die man von „passt“ nach „passt nicht“ schieben kann, machen das Widerlegen zu einer Handlung.",
+   "reduktion": "Ausgewählt sind häufige Wörter, an denen je eine Bedingung sichtbar wird. Silbengelenk, Fremdwortschreibung und die Verdopplung in Endungen bleiben weg. Fassung 3 nennt kurze Ausnahmen als Merkwörter. Für den Wortschatz der Grundschule entscheidet sie damit richtig.",
+   "methodik": "Die Regel wird nicht vorgetragen, sondern in drei Fassungen verbessert, damit jede Bedingung als Antwort auf ein Wort entsteht. Die Einzelsuche liegt vor der Gruppenarbeit, sonst sortieren alle nur die Funde der Schnellsten. Ein Arbeitsblatt mit fertiger Regel und Lücken würde die Faustregel nicht angreifen.",
+   "diff": "Alle prüfen und wenden Fassung 3 an. Basis: Findekarten statt Buch, die Störwörter kennt, Bett, Jacke, Katze und ein Satzanfang. Erweitert: eigene Gegenbeispiele, Banane und Salat, Begründung zu sch, ch, pf und Vorschlag für den Wortlaut. Entschieden wird nach dem Einstieg: Wer keine Bedingung für „falsch“ nennen kann, beginnt mit den Karten.",
+   "schwierig": "Kinder halten nach einem Gegenbeispiel die ganze Regel für Unsinn: an Ball und Sonne zeigen, was bleibt. Bei kennt zählen sie zwei Mitlaute und wollen ein n: verlängern lassen. Bei Banane hören sie ein betontes erstes a, weil sie überdeutlich in Silben sprechen: das Wort im Satz sagen."
+  }
  },
  "blaetter": [
   {
@@ -732,7 +763,7 @@
      "anw": "Unsere Fassung 3: Wann wird ein Mitlaut verdoppelt?",
      "z": 7,
      "lin": "4",
-     "loesung": "Betonte Silbe, kurzer Selbstlaut, im Stamm nur ein Mitlaut. Statt kk ck, statt zz tz. sch, ch, pf nie doppelt. Kleine Wörter wie mit bleiben einfach."
+     "loesung": "Betonte Silbe, kurzer Selbstlaut, im Stamm nur ein Mitlaut. Statt kk ck, statt zz tz. sch, ch, pf nie doppelt. Merken: an, in, mit, man, bis, was."
     },
     {
      "typ": "aufgabe",

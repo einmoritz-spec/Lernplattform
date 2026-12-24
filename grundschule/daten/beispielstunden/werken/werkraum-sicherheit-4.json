@@ -115,12 +115,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest vor: „Beim Bohren schützen Handschuhe.“ Die Kinder stellen sich zu „stimmt“, „stimmt nicht“, „weiß nicht“, „kommt darauf an“.\nFragt je Ecke nach einem Grund.\nFührt dann vor: Handbohrer mit Rundholz eingespannt, ein Wollfaden ist mit Klebestreifen am Holz befestigt. Langsam kurbeln, der Faden wickelt sich auf.\nFragt: „Stellt euch vor, der Faden hängt an deinem Handschuh.“\nSagt: „An der Bohrmaschine sind Handschuhe verboten. Heute findet ihr heraus, warum Regeln so sind.“",
+    "lehrer": "Liest vor: „An der Bohrmaschine schützen Handschuhe die Hände.“ Die Kinder stellen sich zu „stimmt“, „stimmt nicht“, „weiß nicht“, „kommt darauf an“.\nFragt je Ecke nach einem Grund.\nFührt dann vor: Im Bohrfutter des Handbohrers steckt statt eines Bohrers ein Rundholz. Daran ist ein Wollfaden mit Klebeband befestigt. Langsam kurbeln, der Faden wickelt sich auf.\nFragt: „Stellt euch vor, der Faden hängt an deinem Handschuh.“\nSagt: „Die Bohrmaschine dreht viel schneller als meine Kurbel. Deshalb sind Handschuhe dort verboten. Heute findet ihr heraus, warum Regeln so sind.“",
     "kinder": "Gehen in eine Ecke und begründen.\nSehen, wie der Faden gezogen wird.\nSagen: „Dann zieht es die Hand mit.“\nSetzen sich in die Expertengruppen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Handbohrer, Rundholz, Schraubzwinge, Wollfaden"
+      "name": "Handbohrer, Rundholz, Wollfaden, Klebeband"
      },
      {
       "typ": "karten",
@@ -132,7 +132,7 @@
    },
    {
     "phase": "Expertengruppen: Warum gibt es die Regel?",
-    "min": 26,
+    "min": 22,
     "soz": [
      "ga"
     ],
@@ -150,22 +150,12 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Quellenkarte Bohrmaschine"
+      "name": "Quellenkarten kurz"
      },
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Quellenkarte Holzstaub"
-     },
-     {
-      "typ": "karten",
-      "ref": "k3",
-      "name": "Quellenkarte Einspannen"
-     },
-     {
-      "typ": "karten",
-      "ref": "k4",
-      "name": "Quellenkarte Klinge und Mängel"
+      "name": "Quellenkarten ganz"
      },
      {
       "typ": "blatt",
@@ -184,7 +174,7 @@
     ],
     "kommentar": "Die Gründe stecken in kurzen Quellen, die Kinder müssen sie selbst herausholen.",
     "auftrag": [
-     "26 Minuten",
+     "22 Minuten",
      "Findet heraus, wovor eure Regel schützt, und übt das Erklären.",
      "Sechsergruppe, in zwei Dreierteams",
      "Quellenkarte, Satzgerüst",
@@ -204,6 +194,24 @@
     ]
    },
    {
+    "phase": "Bewegungspause: Sicher oder nicht?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft kurze Lagen: „Ich sauge den Staub auf.“ „Ich puste die Späne weg.“ „Ich binde die Haare zusammen.“ „Ich lege die Säge mit lockerem Griff zurück.“\nBittet: Bei sicher hoch strecken, bei unsicher in die Hocke gehen.\nLässt dann die Experten ihr Zeige-Ding holen und in die Stammgruppen gehen.",
+    "kinder": "Strecken sich oder gehen in die Hocke und schauen, ob die anderen gleich entscheiden.\nHolen ihr Zeige-Ding und ihr Schild und wechseln ruhig den Platz.",
+    "medien": [],
+    "kommentar": "Nach langem Sitzen kommen die Kinder in Bewegung und wechseln ohne Gedränge. Die Lagen halten die Frage nach der Gefahr wach."
+   },
+   {
     "phase": "Stammgruppen: Jeder lehrt seine Regel",
     "min": 24,
     "soz": [
@@ -218,7 +226,7 @@
      2,
      4
     ],
-    "lehrer": "Bildet sechs Gruppen, in jeder sitzt genau ein Kind aus jeder Expertengruppe.\nRegel: „Jeder hat 5 Minuten: Regel sagen, Gefahr nennen, zeigen. Die anderen stellen eine Frage und schreiben die Regel in die Tabelle.“\nSignalisiert die Wechsel.\nFragt am Ende: „Was haben alle vier Regeln gemeinsam?“",
+    "lehrer": "Bildet sechs Gruppen, in jeder sitzt genau ein Kind aus jeder Expertengruppe.\nRegel: „Jeder hat 5 Minuten: Regel sagen, Gefahr nennen, zeigen. Die anderen stellen eine Frage und schreiben die Regel in die Tabelle.“\nSignalisiert die Wechsel. Die Gruppe Holzstaub zeigt ihr Saugen als Pantomime.\nFragt am Ende: „Was haben alle vier Regeln gemeinsam?“",
     "kinder": "Erklären nacheinander mit Schild, zeigen ohne Werkzeug unter Spannung.\nTragen die Regeln in die Tabelle ein.\nAntworten: „Alle schützen vor Verletzung, auch die anderen.“",
     "medien": [
      {
@@ -227,7 +235,7 @@
      },
      {
       "typ": "frei",
-      "name": "Haarband, Schraubzwinge, Brettchen, Pappmodell eines Cutters, Staubsauger"
+      "name": "je Kind sein Zeige-Ding: Haarband, Schraubzwinge mit Brettchen oder Cutter-Modell"
      },
      {
       "typ": "werkz",
@@ -336,8 +344,8 @@
     "kommentar": "Der Rückbezug zeigt, wie sich die Vermutung durch Gründe verändert hat."
    }
   ],
-  "material": "Lehrkraft: 1 Handbohrer (Kurbel), 1 Rundholz, 1 Schraubzwinge, Wollfaden, Klebestreifen, 4 Kopien der Werkraumordnung\nExpertengruppen zum Zeigen: Haarband, Schutzbrille, Tuch und Kordel, Staubsauger, Brettchen mit Zwinge, Cutter-Modell aus Pappe mit Schieber (kein echtes Messer)\nJe Kind: Expertenblatt, Stifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Jede Regel beantwortet die Frage: Vor welcher Gefahr schützt sie? Wer das weiß, kann neue Fälle entscheiden.\n– Die Kinder bedienen keine Bohrmaschine und keinen Cutter. Beides bleibt bei der Lehrkraft.\nDifferenzierung\n– Basis: kurze Karte, Satzgerüst, zwei Fälle.\n– Erweitert: ganze Karte, Aushang-Ordnung auswerten, drei Fälle.\n– Alle lehren eine Regel.\nSicherheit\n– Der Handbohrer wird nur von der Lehrkraft und nur langsam bewegt, die Kinder stehen mindestens einen Meter entfernt, niemand fasst den Faden an.\n– Das Cutter-Modell ist aus Pappe. Echte Klingen liegen nicht im Raum.\nWenn die Zeit knapp wird\n– Die neuen Fälle mündlich als Blitzlicht.",
+  "material": "Lehrkraft: 1 Handbohrer mit Kurbel, 1 Rundholz, Wollfaden, Klebeband, 4 Kopien der Werkraumordnung, 1 Staubsauger zum Zeigen\nZeige-Dinge: 6 Haarbänder, 6 Schraubzwingen mit Brettchen, 6 Cutter-Modelle aus Pappe (kein echtes Messer), 1 Schutzbrille, 1 Tuch und 1 Kordel\nJe Kind: Blatt „Warum-Schild und Regelwissen“, Stifte, 1 Zettel",
+  "notizen": "Erwartete Ergebnisse\n– Bohrmaschine: etwas verfängt sich. Staub: kommt in Augen und Nase. Einspannen: das Werkstück rutscht. Klinge und Mängel: jemand verletzt sich.\n– Der gemeinsame Sinn: Regeln schützen mich und andere.\n\nSicherheit\n– Den Handbohrer bedient nur die Lehrkraft, ohne Bohrer im Futter. Die Kinder stehen einen Meter entfernt.\n– Kein echtes Messer und keine Bohrmaschine in Kinderhand. Schraubzwingen nur am Brettchen schließen, nicht am Finger.\n\nOrganisation\n– Expertengruppen zu sechst, je Zweierpaar eine Karte. Stammgruppen zu viert.\n– Fehlt ein Kind, übernimmt ein zweites Kind der Stammgruppe die Karte mit.\n\nPlan B\n– Wickelt der Faden nicht auf, wird er mit den Fingern um das drehende Rundholz geführt oder das Aufwickeln an einer Garnrolle gezeigt.\n– Wird die Zeit knapp, werden die neuen Fälle mündlich besprochen.",
   "sachanalyse": "Belehrung und Gefahren\n– Kinder werden regelmäßig und aktenkundig belehrt, in jedem Werkraum hängt eine Werkraumordnung [[swk 35]]\n– Handschuhe und Accessoires haben an der Bohrmaschine nichts zu suchen, lange Haare werden zusammengebunden [[dguvbo]]\n– Holzstaub wird aufgesaugt, nur Späne und grobe Stücke werden gekehrt, Abblasen ist verboten [[risu]] [[kmbwte 2, 3]]\nSicher arbeiten\n– Material und Werkstücke werden sorgfältig eingespannt [[swk 36]]\n– Beschädigte Werkzeuge und Gefahren werden sofort gemeldet [[swk 36]]\n– Die sehr scharfe Cutterklinge muss nach Gebrauch eingezogen werden, Kinder brauchen dafür Aufsicht und Extrabelehrung [[swk 41–43]]\n– Bis Klasse 4 sind nur Tätigkeiten mit geringer Gefährdung erlaubt [[risu]]",
   "lernvoraussetzungen": "Die Kinder kennen die Werkraumregeln vom Hören, können kurze Sachtexte lesen und haben in Gruppen gearbeitet. Ein Gruppenpuzzle wird in Schritten erklärt.",
   "lv": {
@@ -402,46 +410,86 @@
   ],
   "vorher": [
    {
-    "t": "Den Versuch mit dem Faden ausprobieren: Der befestigte Faden muss sich beim langsamen Kurbeln sichtbar aufwickeln",
+    "t": "Den Versuch mit dem Faden ausprobieren: Rundholz ins Bohrfutter spannen, der befestigte Faden muss sich beim Kurbeln sichtbar aufwickeln",
     "tage": 3
    },
    {
-    "t": "Cutter-Modell aus Pappe basteln",
+    "t": "6 Cutter-Modelle aus Pappe basteln",
     "tage": 2
    },
    {
-    "t": "Quellenkarten drucken und Gruppen einteilen",
+    "t": "6 Haarbänder und 6 kleine Schraubzwingen mit Brettchen zusammenstellen",
+    "tage": 2
+   },
+   {
+    "t": "Quellenkarten drucken, Experten- und Stammgruppen mit Zahlen und Farben einteilen",
     "tage": 1
    },
    {
-    "t": "Handbohrer sicher einspannen",
+    "t": "Die vier Ecken mit den Schildern markieren",
     "tage": 0
    }
   ],
   "karten": [
    {
     "id": "k1",
-    "name": "Quellenkarte Bohrmaschine",
-    "art": "text",
-    "text": "KURZ: An der Bohrmaschine dreht sich der Bohrer sehr schnell. Lose Dinge können sich verfangen. Darum: keine Handschuhe, kein Schmuck, Haare zusammen.\n\nGANZ: Beim Bohren trägt man eine Schutzbrille und eng anliegende Kleidung. Lange Haare werden zusammengebunden. Handschuhe und Schmuck sind verboten. Das Bohrfutter hat eine Schutzklappe. Späne werden erst entfernt, wenn der Bohrer stillsteht."
+    "name": "Quellenkarten kurz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Bohrmaschine: Der Bohrer dreht sehr schnell. Lose Dinge verfangen sich. Darum keine Handschuhe, kein Schmuck, Haare zusammen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Holzstaub: Er ist sehr fein. Wer pustet, wirbelt ihn in Augen und Nase. Darum wird er aufgesaugt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einspannen: Ein festgespanntes Werkstück rutscht nicht weg. Beide Hände sind frei für das Werkzeug.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klinge und Mängel: Eine offene Klinge schneidet jeden, der hinfasst. Darum Klinge einziehen und Schäden melden.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    },
    {
     "id": "k2",
-    "name": "Quellenkarte Holzstaub",
-    "art": "text",
-    "text": "KURZ: Holzstaub ist fein. Wer pustet, wirbelt ihn in Augen und Nase. Darum: aufsaugen.\n\nGANZ: Beim Sägen und Schleifen entsteht Staub. Er darf nicht abgeblasen und nicht aufgekehrt werden. Man saugt ihn mit einem geeigneten Staubsauger auf. Nur Späne und grobe Stücke werden gekehrt."
-   },
-   {
-    "id": "k3",
-    "name": "Quellenkarte Einspannen",
-    "art": "text",
-    "text": "KURZ: Ein festgespanntes Werkstück rutscht nicht. Beide Hände sind frei.\n\nGANZ: Werkstücke werden in Schraubstock, Zwinge oder Sägelade eingespannt. Dann kann nichts wegrutschen oder sich drehen. Man sägt und feilt vom Körper weg, die Haltehand bleibt hinter dem Werkzeug."
-   },
-   {
-    "id": "k4",
-    "name": "Quellenkarte Klinge und Mängel",
-    "art": "text",
-    "text": "KURZ: Eine offene Klinge schneidet jeden, der hinfasst. Ein kaputtes Werkzeug auch. Darum: Klinge einziehen, Schaden melden.\n\nGANZ: Der Cutter hat eine sehr scharfe Klinge. Nach jedem Gebrauch wird sie eingezogen, nur mit Aufsicht und nach einer Belehrung. Werkzeug wird vor der Arbeit geprüft. Ist etwas kaputt, sagt man es sofort."
+    "name": "Quellenkarten ganz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Bohrmaschine: Schutzbrille und eng anliegende Kleidung tragen. Haare zusammenbinden. Keine Handschuhe, kein Schmuck. Das Bohrfutter hat eine Schutzklappe. Späne erst wegsaugen, wenn der Bohrer stillsteht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Holzstaub: Beim Sägen und Schleifen entsteht Staub. Er darf nicht abgeblasen und nicht aufgekehrt werden. Ein geeigneter Staubsauger saugt ihn auf. Nur Späne und grobe Stücke werden gekehrt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einspannen: Werkstücke kommen in Schraubstock, Zwinge oder Sägelade. So kann nichts wegrutschen. Man sägt und feilt vom Körper weg. Die Haltehand bleibt hinter dem Werkzeug.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klinge und Mängel: Der Cutter ist sehr scharf. Nach Gebrauch wird die Klinge eingezogen. Kinder brauchen Aufsicht und Belehrung. Werkzeug vor der Arbeit prüfen, Schäden sofort sagen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    },
    {
     "id": "k5",
@@ -481,11 +529,48 @@
    },
    {
     "id": "k7",
-    "name": "Lösungen Neue Fälle",
+    "name": "Lösungen und neue Fälle",
     "art": "text",
-    "text": "Schal: ablegen. Er kann in Klebstoff hängen oder etwas mitreißen, an Maschinen kann er sich verfangen.\nKette: ablegen und Abstand, Zuschauen nur mit Schutzbrille.\nSäge: nicht benutzen, sofort melden.\nStammgruppentabelle: Bohrmaschine: etwas verfängt sich. Staub: man atmet ihn ein oder bekommt ihn ins Auge. Einspannen: das Werkstück rutscht und die Hand wird getroffen. Klinge und Mängel: das nächste Kind verletzt sich."
+    "text": "Schal: ablegen. Er kann in Klebstoff hängen oder etwas mitreißen, an Maschinen kann er sich verfangen.\nKette: ablegen und Abstand, Zuschauen nur mit Schutzbrille.\nSäge: nicht benutzen, sofort melden.\nStammgruppentabelle: Bohrmaschine: etwas verfängt sich. Staub: man atmet ihn ein oder bekommt ihn ins Auge. Einspannen: das Werkstück rutscht und die Hand wird getroffen. Klinge und Mängel: das nächste Kind verletzt sich.\nSternaufgabe, zum Beispiel: Nicht rennen, weil jemand ein spitzes Werkzeug tragen kann.\nNach dem Schleifen Hände waschen, damit kein Staub in die Augen kommt."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Regel ohne Grund?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt die Regel „Getränke nur in gut verschließbaren Behältern“: „Kein Experte hat sie erklärt. Wen oder was schützt sie?“\nFragt weiter: „Erfindet eine Lage, in der die Regel wichtig wird.“",
+   "kinder": "Vermuten: „Die Flasche kippt um, der Boden wird rutschig oder das Werkstück nass.“\nErzählen eine kurze Lage und schlagen ein Warum-Schild dazu vor.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Aushang-Ordnung"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die neuen Fälle früh fertig sind. Die Kinder leiten einen Grund selbst her, statt ihn von einer Karte zu lesen."
+  },
+  "dida": {
+   "exemplar": "Die vier Regeln stehen für vier Arten von Gefahr: etwas dreht sich und zieht mit, etwas fliegt in die Luft, etwas rutscht weg, etwas schneidet. Wer nach der Gefahr fragt, kann auch eine unbekannte Regel an einem neuen Werkzeug deuten.",
+   "gegenwart": "Viertklässler kennen Verbote aus Werkraum, Sporthalle und Verkehr und halten manche für Schikane. Dass ein Handschuh schützt, gilt ihnen als sicher. An dieser Überzeugung lässt sich zeigen, dass ein Schutz am falschen Ort zur Gefahr wird.",
+   "zukunft": "In der weiterführenden Schule arbeiten die Kinder selbst an Maschinen und bekommen Belehrungen mit vielen Regeln. Wer den Grund kennt, behält sie und erkennt Lagen, die keine Regel nennt.",
+   "struktur": "Jede Regel verbindet eine Eigenschaft des Werkzeugs oder Werkstoffs mit einem Schaden und einer Gegenmaßnahme. Der drehende Bohrer verlangt anliegende Dinge, der feine Staub das Saugen, die Kraft beim Sägen das Einspannen, die Klinge das Einziehen.",
+   "zugang": "Die Behauptung mit den Handschuhen stellt die Klasse in vier Ecken. Der Faden, der sich um das drehende Rundholz wickelt, widerspricht der Erwartung vieler, ohne jemanden zu gefährden. Danach wollen die Kinder wissen, was hinter den anderen Regeln steckt.",
+   "reduktion": "Ausgewählt sind vier Regeln mit gut erklärbarem Grund. Strom, Kleber und Brandschutz fehlen. Die Kurbel dreht viel langsamer als eine Maschine: Sie zeigt das Aufwickeln richtig, nicht aber die Kraft und das Tempo, was die Lehrkraft ausspricht.",
+   "methodik": "Im Gruppenpuzzle muss jedes Kind eine Regel weitergeben, die in seiner Stammgruppe sonst niemand kennt. Die neuen Fälle kommen erst danach, weil sie mehrere Gründe zugleich verlangen. Ein Lehrervortrag über alle Regeln ließe offen, ob ein Kind den Grund selbst formulieren kann.",
+   "diff": "Alle lehren eine Regel und entscheiden neue Fälle. Die Basis liest die kurze Karte mit Satzgerüst und bearbeitet zwei Fälle, Erweitert liest die ganze Karte, prüft den Aushang und löst die Sternaufgabe. Wer vor dem Wechsel den Satz mit „damit“ nicht sagen kann, übt ihn mit seinem Zweierpartner und geht gemeinsam mit ihm in eine Gruppe.",
+   "schwierig": "Kinder geben die Regel wieder, aber nicht die Gefahr: Nachfragen, wer wie verletzt wird. Sie übertragen das Handschuhverbot auf jede Arbeit: Am Aushang und an den Fällen klären, dass es um drehende Maschinen geht. In der Stammgruppe liest ein Kind nur vom Blatt ab: Die Karte umdrehen und am Zeige-Ding erklären lassen."
+  }
  },
  "blaetter": [
   {

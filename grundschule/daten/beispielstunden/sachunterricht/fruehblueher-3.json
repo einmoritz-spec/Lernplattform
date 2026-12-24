@@ -268,7 +268,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Bekommt zwei fertige Fragekarten und legt sie in die richtige Reihenfolge, dann geht die Gruppe jede Probe damit durch."
+      "t": "Bekommen die zwei Fragekarten, legen sie in eine Reihenfolge, gehen jede Probe durch und schreiben die Fragen dann ins Blatt ab."
      },
      {
       "n": "Erweitert",
@@ -553,7 +553,7 @@
      },
      {
       "v": "Scharbockskraut",
-      "r": "Knolle (viele kleine)",
+      "r": "Knolle",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M50 24 C46 16 48 10 50 6'/><path d='M50 24 C36 40 24 62 24 78 C24 90 36 90 40 78 L50 24 Z'/><path d='M50 24 C50 44 44 70 48 86 C52 96 62 90 60 78 L50 24Z'/><path d='M50 24 C62 36 76 56 78 72 C80 86 68 86 64 72 L50 24Z'/></svg>"
      },
      {
@@ -616,7 +616,7 @@
    "s": {
     "titel": "Drei Vorratslager im Schnitt",
     "klasse": "3",
-    "lin": "3",
+    "lin": "4",
     "groesse": 13
    },
    "bs": [
@@ -683,24 +683,24 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Baut euren Schlüssel. Schreibt in jede Lücke den passenden Namen.",
+     "anw": "Baut euren Schlüssel. Schreibt eure zwei Fragen und die Namen auf.",
      "z": 0
     },
     {
      "typ": "tabelle",
      "zellen": [
       [
-       "Frage",
+       "Unsere Ja-Nein-Frage",
        "Antwort Ja",
        "Antwort Nein"
       ],
       [
-       "1. Siehst du Schichten ineinander?",
+       "1. [Siehst du Schichten ineinander?]",
        "[Zwiebel]",
        "weiter zu Frage 2"
       ],
       [
-       "2. Wächst es waagerecht und verzweigt?",
+       "2. [Wächst es waagerecht und verzweigt?]",
        "[Erdspross]",
        "[Knolle]"
       ]
@@ -708,7 +708,7 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 16,
      "breiten": "inhalt"
     },
     {
@@ -716,7 +716,7 @@
      "niveau": 1,
      "anw": "Schreibe für den Krokus den Weg durch den Schlüssel auf.",
      "z": 1,
-     "loesung": "Nein, nein: Knolle."
+     "loesung": "Zum Beispiel: Frage 1 nein, Frage 2 nein: Knolle."
     },
     {
      "typ": "aufgabe",

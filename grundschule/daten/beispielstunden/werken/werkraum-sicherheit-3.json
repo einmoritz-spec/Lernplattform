@@ -121,11 +121,6 @@
      {
       "typ": "frei",
       "name": "unordentliches Tablett"
-     },
-     {
-      "typ": "karten",
-      "ref": "k4",
-      "name": "Tablett-Inhalt"
      }
     ],
     "kommentar": "Die Wartezeit macht das Ordnungsproblem hörbar."
@@ -144,7 +139,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Macht vor: Werkzeug auf dunklen Tonkarton, mit hellem Stift rundherum fahren, Stift senkrecht halten, danach mit der eigenen Schere ausschneiden.\nGibt jeder Gruppe Schere, Bleistift, Lineal, Lochzange und einen hellen Bogen.\nGeht herum: „Wo liegen die Schatten, damit sie sich nicht berühren?“\nKlebt erst, wenn die Gruppe alle Schatten gelegt und einmal das Werkzeug daraufgelegt hat.",
+    "lehrer": "Macht vor: Werkzeug auf dunklen Tonkarton, mit hellem Stift rundherum fahren, Stift senkrecht halten, danach mit der eigenen Schere ausschneiden.\nGibt jeder Gruppe Schere, Bleistift, Lineal, Lochzange und einen hellen Bogen. Für das Lineal liegt ein langer Streifen Tonkarton bereit.\nGeht herum: „Wo liegen die Schatten, damit sie sich nicht berühren?“\nKlebt erst, wenn die Gruppe alle Schatten gelegt und einmal das Werkzeug daraufgelegt hat.",
     "kinder": "Jedes Kind umfährt ein Werkzeug, das Nachbarkind hält es fest.\nSchneiden den Schatten aus.\nOrdnen die vier Schatten auf dem Gruppenbogen, legen zur Probe das Werkzeug darauf und kleben.\nSchnelle Kinder schreiben Namensschilder.",
     "medien": [
      {
@@ -324,8 +319,8 @@
     "kommentar": "Der Vergleich mit dem Anfang zeigt den eigenen Fortschritt."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Schere, 1 Bleistift, 1 Lineal, 1 Lochzange, 1 heller Bogen A3, 4 Stücke dunkler Tonkarton, 2 helle Stifte, Klebstoff\nJe Kind: eigene Schere, Klebestift, Bleistift, 1 Unterlage A3, 1 Papierstreifen 5 × 18 cm, Papierreste, 1 Faden 20 cm\nLehrkraft: unordentliches Tablett, Falzbeine für schnelle Kinder, Klebeband für die Tafeln",
-  "notizen": "Didaktischer Schwerpunkt\n– Ordnung ist kein Selbstzweck: Ein fester Platz spart Suchen, zeigt Fehlendes und hält den Arbeitsplatz frei.\n– Ein Werkzeug, ein Schatten, ein Kind. Nur so merken die Kinder, was sie selbst zurücklegen.\nDifferenzierung\n– Basis: einfacher Umriss, Partnerhilfe, Platz nach Vorbild.\n– Erweitert: schwieriger Umriss, Namensschilder, Begründung, neue Ordnung.\nFrühe Kinder\n– Falzbein umfahren oder den zweiten Werkzeugsatz einer Nachbargruppe prüfen.\nSicherheit\n– Scheren nur geschlossen weitergeben und tragen. Lochzange nur im Papier schließen, keine Finger in die Öffnung.\n– Im Unordnungstablett liegen nur stumpfe und geschlossene Werkzeuge.\nWenn die Zeit knapp wird\n– Schatten am Vortag vorzeichnen, die Kinder schneiden und ordnen nur.",
+  "material": "Je Gruppe (6 Gruppen): 1 Schere, 1 Bleistift, 1 Lineal, 1 Lochzange, 1 heller Bogen A3, dunkler Tonkarton (3 Stücke 20 × 15 cm, 1 Streifen 35 × 8 cm), 2 helle Stifte, Klebstoff\nJe Kind: eigene Schere, Klebestift, Bleistift, 1 Unterlage A3, 1 Papierstreifen 5 × 18 cm, Papierreste, 1 Faden 20 cm\nLehrkraft: Unordnungstablett, Falzbeine für schnelle Kinder, Klebeband für die Tafeln",
+  "notizen": "Erwartete Ergebnisse\n– Je Gruppe ein Bogen mit vier Schatten, auf die die Werkzeuge passen.\n– Jedes Kind hat einen Tischplan und ein Lesezeichen.\n\nSicherheit\n– Scheren nur geschlossen tragen und mit dem Griff voran weitergeben. Die Lochzange nur am Papier schließen.\n– Im Unordnungstablett liegen nur geschlossene, stumpfe Werkzeuge.\n– Beschädigtes Werkzeug kommt sofort zur Lehrkraft.\n\nOrganisation\n– Die Werkzeugtafeln liegen nach der Stunde flach, bis der Klebstoff trocken ist.\n– Wer früher fertig ist, umfährt ein Falzbein oder prüft die Tafel einer Nachbargruppe.\n\nPlan B\n– Wird die Zeit knapp, sind die Schatten vorgezeichnet. Die Kinder schneiden und ordnen nur.\n– Ohne Tonkarton wird direkt auf den hellen Bogen umfahren und dunkel ausgemalt.",
   "sachanalyse": "Ordnung am Werkplatz\n– Vor Arbeitsbeginn wird am Werkplatz Platz zum Bewegen und Arbeiten geschaffen [[swk 36]]\n– Nach der Arbeit kommen Werkzeuge und Material an festgelegte Orte [[swk 36]]\n– Werkzeug wird nach Gebrauch gereinigt an seinen Platz zurückgelegt [[oot 33]]\n– Wer Verantwortung für Material und Werkstücke übernimmt, braucht dafür nahe Aufbewahrungsplätze [[oot 33]]\n– In Österreich sollen Kinder ab der 3. Schulstufe den Arbeitsplatz übersichtlich organisieren [[oot 17, 19, 21, 23]]\nUmgang mit Werkzeug\n– Spitzes und Scharfes wird mit der Spitze nach unten getragen und mit dem Griff voran übergeben [[kmbwte 3]]\n– Beschädigte Werkzeuge und Mängel werden gleich gemeldet [[swk 36]]",
   "lernvoraussetzungen": "Die Kinder können mit der Schere auf der Linie schneiden und kleben. Regeln zum Tragen der Schere sind eingeführt.",
   "lv": {
@@ -391,15 +386,19 @@
   ],
   "vorher": [
    {
-    "t": "Sechs Werkzeugsätze zusammenstellen und Scheren, Lochzangen prüfen",
+    "t": "Sechs Werkzeugsätze zusammenstellen und Scheren und Lochzangen prüfen",
     "tage": 2
    },
    {
-    "t": "Namensschilder drucken",
+    "t": "Tonkarton zuschneiden: je Gruppe 3 Stücke 20 × 15 cm und 1 Streifen 35 × 8 cm",
+    "tage": 2
+   },
+   {
+    "t": "Namensschilder drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "Unordnungstablett packen",
+    "t": "Unordnungstablett packen: Lochzange ganz unten, darauf Lineal, Scheren zu, Klebestifte, Bleistifte, Papierreste",
     "tage": 1
    },
    {
@@ -454,14 +453,44 @@
     "name": "Aufräumvers",
     "art": "text",
     "text": "Alles, was ich eben nahm,\ngeht zurück, wie es herkam.\nSchatten leer? Dann fehlt noch was.\nSchatten voll? Das macht uns Spaß."
-   },
-   {
-    "id": "k4",
-    "name": "Inhalt des Unordnungstabletts",
-    "art": "text",
-    "text": "Lochzange ganz unten, darauf Lineal, 2 zugeklappte Scheren, 3 Klebestifte, Bleistifte und eine Handvoll Papierreste."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neues Werkzeug zieht ein",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Legt jeder Gruppe einen Klebestift hin: „Er soll auch einen Platz auf eurer Tafel bekommen. Wo passt er hin, und warum?“\nFragt: „Was steht in der Nähe? Kommt man gut heran?“",
+   "kinder": "Beraten, legen den Klebestift probeweise auf die Tafel und begründen: „Neben der Schere, weil man beides beim Kleben braucht.“\nZeichnen den Umriss direkt auf den Bogen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Klebestift und 1 Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Schatten früh gefüllt sind. Die Gruppen entscheiden selbst nach einem Grund, wo etwas hingehört."
+  },
+  "dida": {
+   "exemplar": "Die Schattentafel zeigt, was ein geordneter Platz leistet: Jedes Ding hat eine Stelle, und eine leere Stelle meldet, was fehlt. Dasselbe Prinzip steckt im Federmäppchen, im Werkzeugschrank und im Regal der Klasse.",
+   "gegenwart": "Zweitklässler suchen auf vollen Tischen nach Schere oder Klebestift und räumen am Ende alles auf einen Haufen. Sie erleben die verlorene Zeit selbst. Das Tablett zu Beginn holt diese Erfahrung in die Mitte.",
+   "zukunft": "In den höheren Klassen richten die Kinder den Arbeitsplatz selbstständig nach Arbeitsschritten ein und prüfen den Zustand der Werkzeuge. Der feste Platz und das Zurücklegen nach Gebrauch sind dafür die Grundlage.",
+   "struktur": "Ordnung besteht hier aus zwei Plätzen: dem Ablageplatz für gemeinsames Werkzeug und dem Arbeitsplatz am eigenen Tisch. Der erste sorgt dafür, dass alle alles finden, der zweite, dass nichts herunterfällt und die Hand frei arbeitet. Verbunden sind beide durch den Weg zurück nach dem Gebrauch.",
+   "zugang": "Die Klasse zählt mit, während ein Kind die Lochzange sucht. Die Zahl macht das Suchen zum gemeinsamen Problem. Die Schatten sind dann eine Antwort, die die Kinder selbst herstellen.",
+   "reduktion": "Vier Werkzeuge je Gruppe genügen, um eine Ordnung zu bauen. Pflege, Lagerung nach Werkstoffen und Schutzausrüstung bleiben weg. Die Regel zur Arbeitshand ist eine Faustregel: Entscheidend ist, dass die Kinder ihren Platz an der Probearbeit prüfen und ändern dürfen.",
+   "methodik": "Die Kinder stellen die Tafel selbst her, weil sie dabei jedes Werkzeug seinem Umriss zuordnen. Eine fertige Tafel würden sie nur benutzen. Die Probearbeit mit dem Lesezeichen kommt vor dem Spiel, damit sich der Platz unter echtem Gebrauch bewähren muss.",
+   "diff": "Alle stellen einen Schatten her, planen den Tisch und räumen zurück. Die Basis umfährt Lineal oder Bleistift mit Haltepartner und legt den Tisch nach dem Vorbild, Erweitert übernimmt Schere oder Lochzange, begründet die Plätze und ordnet neu. Die Lehrkraft verteilt die schwierigen Umrisse nach dem Blick auf die ersten Striche.",
+   "schwierig": "Beim schrägen Stift wird der Schatten zu klein oder zu groß: Das Werkzeug vor dem Kleben auflegen und bei Bedarf neu umfahren. Werkzeuge bleiben nach dem Gebrauch auf dem Tisch liegen: Auf den leeren Schatten zeigen statt zu ermahnen. Beim Spiel öffnen Kinder die Augen: Ein Spielleiter je Gruppe achtet darauf, dass alle wegschauen."
+  }
  },
  "blaetter": []
 }

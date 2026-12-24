@@ -177,8 +177,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt Zahlenstreifen und Spielsteine aus.\nSagt: „Spielt mehrmals. Schreibt jede Kette auf und wechselt, wer anfängt. Kreist am Ende die Zahl ein, ab der ihr sicher wusstet, wer gewinnt.“\nFragt bei einzelnen Paaren: „Bei welcher Zahl hast du dich geärgert?“",
-    "kinder": "Spielen, rücken den Stein weiter und notieren: A 2, B 3, A 5 …\nMarken die Zahl, bei der die Partie entschieden war.\nSagen zum Beispiel: „Bei 17 war es schon vorbei.“",
+    "lehrer": "Teilt Zahlenstreifen und Spielsteine aus. Der Stein wartet vor der 1.\nSagt: „Spielt mehrmals. Schreibt jede Kette auf und wechselt, wer anfängt. Kreist am Ende die Zahl ein, ab der ihr sicher wusstet, wer gewinnt.“\nFragt bei einzelnen Paaren: „Bei welcher Zahl hast du dich geärgert?“",
+    "kinder": "Spielen, rücken den Stein weiter und notieren: A 2, B 3, A 5 …\nKreisen die Zahl ein, bei der die Partie entschieden war.\nSagen zum Beispiel: „Bei 17 war es schon vorbei.“",
     "medien": [
      {
       "typ": "karten",
@@ -308,7 +308,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Schreiben die Siegfelder bis 10 auf. Bei der neuen Regel spielen sie bis 12 und markieren 4, 8, 12."
+      "t": "Schreiben die Siegfelder bis 10 auf. Bei der neuen Regel spielen sie auf dem langen Streifen bis 12 und markieren 4, 8 und 12."
      },
      {
       "n": "Erweitert",
@@ -343,7 +343,7 @@
    }
   ],
   "material": "Je Paar (12 Paare): 1 Spielstein, 6 Plättchen (für die Basis), 1 leeres Blatt\nLehrkraft: Magnete für die Zahlenreihe an der Tafel\nJe Kind: Heft, Bleistift, 1 kleiner Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Vom Ziel rückwärts gedacht findet man die Gewinnzahlen 17, 14, 11, 8, 5, 2.\n– Plusrechnen bis 20 ist leicht, die Anforderung liegt im Vorausdenken und Begründen.\n– Die Lehrkraft verrät die Strategie auch auf Nachfrage nicht, sondern bietet Probepartien an.\n– Spielt ein Kind beim Einstieg zufällig auf eine Gewinnzahl, spielt die Lehrkraft weiter und nimmt die nächste.\nDifferenzierung\n– Basis: Ziel 10, Siegfelder mit Plättchen.\n– Erweitert: Regel für jedes Ziel und jeden größten Schritt.\n– Alle schreiben ein Geheimpapier und spielen gegen andere.\nPlan B\n– Kommt die Konferenz nicht auf 14, die Frage an kleineren Zahlen stellen: „Du hast 17 gesagt. Welche Zahl hattest du davor?“\nWenn die Zeit knapp wird\n– Die neue Regel nur voraussagen und in der Reflexion eine Partie gemeinsam spielen.",
+  "notizen": "Plan B\n– Kommt die Konferenz nicht auf 14, kleiner fragen: „Du willst 17 sagen. Bei welcher Zahl davor bist du sicher?“\n– Wird die Zeit knapp, die neue Regel nur voraussagen und in der Reflexion eine Partie gemeinsam spielen.\nErwartete Ergebnisse\n– 1 oder 2 bis 20: Gewinnzahlen 2, 5, 8, 11, 14, 17, 20.\n– 1, 2 oder 3 bis 20: 4, 8, 12, 16, 20, der andere soll anfangen.\nOrganisation\n– Die Lehrkraft verrät die Strategie nicht, sondern bietet Probepartien an.\n– Sagt ein Kind beim Einstieg zufällig eine Gewinnzahl, spielt die Lehrkraft weiter und nimmt die nächste.\n– Verlieren gehört zum Forschen; niemand führt eine Siegerliste.",
   "sachanalyse": "Üben, das mehr ist als Rechnen\n– Beim produktiven Üben wird in größeren Sinnzusammenhängen gelernt und geübt [[wittm90 157, 159, 161]]\n– Alle Kinder arbeiten dabei an Aufgaben unterschiedlicher Schwierigkeit nach ihren Möglichkeiten [[wittm90 157, 159, 161]]\n– Die Rückmeldung kommt oft aus der Sache selbst [[wittm90 157, 159, 161]]\n– Kleinschrittiges Üben liefert Serien beziehungsloser Aufgaben, die von außen kontrolliert werden müssen [[wittm90 154]]\n– Auch lernschwache Kinder brauchen größere Zusammenhänge, eine Zersplitterung des Stoffs behindert sie eher [[wittm90 160]]\nRechnen und Beziehungen\n– Ergebnisse lassen sich aus beherrschten Aufgaben ableiten [[pkarsv 38]]\n– Die Subtraktion ist die Umkehroperation der Addition [[pkagsh 1]]\n– Beobachtet wird, ob Kinder ihre Strategien benennen und mit Material zeigen können [[pkarsv 39]]",
   "lernvoraussetzungen": "Die Kinder rechnen bis 20 sicher und kennen einfache Regelspiele. Sie können eine Vermutung aufschreiben und in der Gruppe besprechen.",
   "lv": {
@@ -426,7 +426,9 @@
     "stufe": "",
     "saetze": 12,
     "liste": [
-     {"v":"1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20","r":"","bild":""}
+     {
+      "v": "1 2 3 4 5 6 7 8 9 10\n11 12 13 14 15 16 17 18 19 20"
+     }
     ]
    },
    {
@@ -437,7 +439,9 @@
     "stufe": "basis",
     "saetze": 6,
     "liste": [
-     {"v":"1     2     3     4     5     6     7     8     9     10","r":"","bild":""}
+     {
+      "v": "1 2 3 4 5 6 7 8 9 10"
+     }
     ]
    },
    {
@@ -446,7 +450,42 @@
     "art": "text",
     "text": "Start bei 0. Abwechselnd 1 oder 2 dazuzählen. Wer 20 sagt, gewinnt.\n\nGewinnzahlen: 2, 5, 8, 11, 14, 17, 20\nStrategie: anfangen mit 2, dann immer so ergänzen, dass beide Züge zusammen 3 sind.\n\nBis 10: Gewinnzahlen 1, 4, 7, 10\nNeue Regel 1, 2 oder 3 bis 20: Gewinnzahlen 4, 8, 12, 16, 20. Den anderen anfangen lassen.\nBis 12 mit dieser Regel: 4, 8, 12\nAllgemein: Rest von Ziel geteilt durch (größter Schritt + 1) ist die erste Gewinnzahl. Ist der Rest 0, lässt man den anderen anfangen.\nZiel 30, 1 oder 2: 3, 6, 9 … 30, der andere soll anfangen.\nZiel 13, 1 oder 2: 1, 4, 7, 10, 13"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer nimmt das letzte Plättchen?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt 15 Plättchen in eine Reihe: „Abwechselnd nimmt man 1 oder 2 weg. Wer das letzte nimmt, gewinnt. Wollt ihr anfangen? Sagt es vorher und begründet.“\nFragt danach: „Was hat das mit unserem Zählspiel zu tun?“",
+   "kinder": "Überlegen zuerst: „Ich lasse immer 3, 6, 9 oder 12 liegen.“\nMerken, dass bei 15 besser der andere anfängt, und prüfen es im Spiel.\nVergleichen: Wegnehmen ist das Zählen rückwärts.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 15 Plättchen"
+    }
+   ],
+   "kommentar": "Dieselbe Strategie steckt in einem Spiel, das anders aussieht. Die Reserve zeigt, ob die Kinder das Rückwärtsdenken übertragen oder nur die Zahlenliste behalten haben."
+  },
+  "dida": {
+   "exemplar": "Das Spiel „Wer sagt 20?“ steht für Probleme, die man vom Ziel her löst. Die Kinder erfahren, dass man eine Lage als gewonnen erkennen kann, bevor das Spiel zu Ende ist. Das Vorgehen aus Ausprobieren, Rückwärtsdenken und Prüfen an einer neuen Regel lässt sich auf andere Knobelaufgaben übertragen.",
+   "gegenwart": "Viertklässler spielen Brett-, Karten- und Zahlenspiele und ärgern sich, wenn sie verlieren. Oft halten sie den Ausgang für Glück oder für eine Frage des Anfangens. Hier können sie beides am eigenen Spiel widerlegen.",
+   "zukunft": "Rückwärtsarbeiten wird bei Sachaufgaben, beim Planen mit Zeitpunkten und später beim Umformen von Gleichungen gebraucht. Die Gewinnzahlen sind Zahlen mit gleichem Rest beim Teilen durch 3. Darauf baut die Arbeit mit Teilbarkeit auf.",
+   "struktur": "Zwei Züge lassen sich immer so ergänzen, dass zusammen 3 gezählt werden. Wer eine Zahl erreicht, die ein Vielfaches von 3 vor der 20 liegt, kann diesen Abstand halten. Ändert sich der größte Schritt auf 3, wird aus der 3 eine 4, und die Gewinnzahlen verschieben sich.",
+   "zugang": "Die Lehrkraft gewinnt zweimal mit einer Regel, die jeder sofort versteht. Das macht neugierig auf das Geheimnis, und jedes Paar kann es selbst untersuchen. Die Zahlenreihe macht sichtbar, von wo man nach wo kommen kann.",
+   "reduktion": "Gerechnet wird nur im Zahlenraum bis 30, damit die ganze Aufmerksamkeit dem Vorausdenken gilt. Die Bedeutung des Restes beim Teilen wird gesprochen und gezeigt, eine allgemeine Formel ist nur ein Angebot für die Erweiterung. Spiele mit Zufall bleiben weg, weil es dort keine sichere Strategie gibt.",
+   "methodik": "Gespielt wird zuerst ohne Hinweis, denn ohne verlorene Partien ist die Frage nach der 17 nicht verständlich. In der Konferenz treffen zwei Paare aufeinander, weil eine Vermutung nur gegen einen Gegner geprüft werden kann. Die neue Regel kommt erst nach dem Aufschreiben, damit die Vorhersage vor dem Spiel festliegt.",
+   "diff": "Alle spielen, notieren Ketten und schreiben eine Strategie. Die Basis arbeitet mit Ziel 10 und Plättchen auf den Siegfeldern. Die Erweiterung sucht eine Regel für jedes Ziel und jeden größten Schritt. Wer in der Konferenz beide Züge des Gegners bei 17 erklären kann, sucht allein weiter; sonst spielt die Lehrkraft die zwei Fälle mit dem Paar durch.",
+   "schwierig": "Kinder halten 10 für die wichtige Zahl, weil sie die Hälfte ist: eine Partie von dort spielen lassen und gemeinsam prüfen. Sie bedenken nur einen Zug des Gegners: beide Möglichkeiten nacheinander legen lassen. Bei der neuen Regel wird die Schrittfolge 3 beibehalten: fragen, was zusammen jetzt immer geht."
+  }
  },
  "blaetter": []
 }

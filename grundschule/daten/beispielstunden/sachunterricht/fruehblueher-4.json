@@ -227,7 +227,7 @@
      "Fragekarte „Woran erkennt ihr das?“",
      "Fertig, wenn alle drei Zeilen der Tabelle gefüllt sind.",
      "Vergleich in der Gruppe am Ende",
-     "Aufgabe 2 im Museumsführer"
+     "Aufgabe 1 im Museumsführer"
     ],
     "teile": [
      {
@@ -301,7 +301,7 @@
      "Regel an der Tafel",
      "Fertig, wenn ein Fall mit einem Grund beantwortet ist.",
      "Partnerkind fragt: Warum?",
-     "Aufgaben 4 bis 6"
+     "Aufgaben 3 bis 5"
     ],
     "teile": [
      {
@@ -530,7 +530,8 @@
      {
       "v": "Frost",
       "r": "",
-      "bild": "zeichen:wind"
+      "bild": "zeichen:wind",
+      "n": 2
      },
      {
       "v": "kurz frostfrei",
@@ -571,7 +572,7 @@
    "zukunft": "Beschreiben, was eine Zeit zum Wachsen begrenzt, ist der Anfang jeder ökologischen Erklärung. Später helfen dieselben Fragen bei Vogelzug, Winterschlaf oder Klimawandel, wenn sich Zeiten verschieben.",
    "struktur": "Drei Ursachen (Dunkelheit, Trockenheit, Kälte) begrenzen dieselbe Größe: die nutzbare Zeit. Der Vorrat verkürzt die Anlaufzeit. Daraus folgt die Regel. Ein Ort ohne Zeitmangel stellt die Regel auf die Probe.",
    "zugang": "Das Rätsel stellt Gegensätze nebeneinander: Waldschatten, Steppe, Berg. Die Kinder vermuten zuerst, dass etwas sie verbindet. Das Jahresband übersetzt drei Geschichten in dieselbe Form und macht sie vergleichbar.",
-   "reduktion": "Die Orte erscheinen ohne Monatsnamen, weil Angaben für Steppe und Berge fehlen und Wetter jedes Jahr anders verläuft. Weggelassen sind Bestäuber und Photosynthese im Einzelnen. Dass jede Art genau einen Ursprungsort habe, wird nicht behauptet: Die Karte sagt bei Tulpen „die meisten Arten“.",
+   "reduktion": "Die Orte erscheinen ohne Monatsnamen, weil sich für Steppe und Berge keine sicheren angeben lassen und das Wetter jedes Jahr anders verläuft. Weggelassen sind Bestäuber und Photosynthese im Einzelnen. Dass jede Art genau einen Ursprungsort habe, wird nicht behauptet: Die Karte sagt bei Tulpen „die meisten Arten“.",
    "lernaufgabe": "„Findet eine Regel, die für Wald, Steppe und Berge zugleich gilt.“ Die Aufgabe lässt sich nicht aus einer Quelle abschreiben. Die Kinder müssen Ursachen vergleichen, das Gemeinsame herausfinden und ihre Regel an jedem Ort prüfen.",
    "bildung": "Die Kinder erfahren, dass Pflanzen nicht zufällig so sind, wie sie sind, sondern dass ihre Lebensweise zu den Bedingungen passt. Sie erleben sich als Forscher, die aus Einzelfällen eine Regel gewinnen und deren Grenzen ausloten.",
    "methodik": "Jede Gruppe sieht zuerst nur ihren Ort und wird dort sicher. Erst beim Museumsgang kommen die anderen dazu, so hat jedes Kind etwas zu erklären. Die Regel wird zuletzt gesucht, denn ohne drei Fälle gäbe es nichts zu verallgemeinern. Ein Lehrervortrag über Anpassung gäbe die Regel vorweg.",
@@ -639,7 +640,7 @@
     {
      "typ": "aufgabe",
      "niveau": 1,
-     "anw": "Warum sind einjährige Pflanzen keine Frühstarter? Ein Satz.",
+     "anw": "Warum sind einjährige Pflanzen keine Frühblüher? Ein Satz.",
      "z": 2,
      "loesung": "Sie müssen erst aus Samen wachsen und brauchen dafür zu lange."
     },

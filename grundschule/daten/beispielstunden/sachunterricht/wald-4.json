@@ -132,19 +132,19 @@
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Gruppenpuzzle",
-     "Textarbeit"
+     "Textarbeit",
+     "Unterrichtsgespräch"
     ],
     "tz": [
      2
     ],
-    "lehrer": "Teilt fünf Gruppen ein (vier zu fünft, eine zu viert) und gibt jeder Infokarte, Bildkarten und Stockwerksschild.\n„Lest die Karte. Sucht eure Bewohner aus den Bildern.“\nHilft bei schwierigen Wörtern und fragt: „Woher wisst ihr, dass das hier wohnt?“",
+    "lehrer": "Teilt fünf Gruppen ein (vier mit 5, eine mit 4 Kindern) und gibt jeder ihre Infokarte und die Bildkarten.\nSagt: „Lest eure Karte. Sucht eure Bewohner aus den Bildern.“\nHilft bei schwierigen Wörtern und fragt: „Woher wisst ihr, dass das hier wohnt?“",
     "kinder": "Lesen abwechselnd die Sätze.\nLegen die passenden Bildkarten zur Infokarte.\nÜberlegen: „Der Igel ist im Moos.“",
     "medien": [
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Infokarten"
+      "name": "Infokarten Stockwerke"
      },
      {
       "typ": "karten",
@@ -188,8 +188,8 @@
      2,
      3
     ],
-    "lehrer": "Gibt jeder Gruppe ihren Schuhkarton und eine Kiste mit Material.\n„Richtet euer Stockwerk ein: Boden, Pflanzen, Tiere. Zum Schluss schreibt Klingelschilder.“\nGeht herum, erinnert an die Uhr nach 18 Minuten: Jetzt Klingelschilder.",
-    "kinder": "Füllen Erde, Moos und Zweige ein, formen Tiere aus Knete.\nSchreiben Namen auf die Schilder, zum Beispiel „Familie Regenwurm“, „Zaunkönig“, „Specht“.\nPrüfen mit der Infokarte, ob alles stimmt.",
+    "lehrer": "Gibt jeder Gruppe ihren Schuhkarton, der schon auf der langen Seite liegt, und ihre Materialkiste.\nSagt: „Richtet euer Stockwerk ein: Boden, Pflanzen, Tiere. Zum Schluss schreibt ihr Klingelschilder.“\nGeht herum und erinnert nach 18 Minuten: „Jetzt die Klingelschilder.“",
+    "kinder": "Legen Boden aus, stellen Zweige auf oder kleben sie an, formen Tiere aus Knete.\nSchreiben Namen auf die Schilder, zum Beispiel „Familie Regenwurm“, „Familie Zaunkönig“, „Familie Specht“.\nPrüfen mit der Infokarte, ob alles stimmt.",
     "medien": [
      {
       "typ": "karten",
@@ -198,7 +198,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe Karton, Erde, Moos, Zweige, Knete, Kleber, Schere"
+      "name": "je Gruppe 1 Karton und 1 Materialkiste"
      }
     ],
     "kommentar": "Das Bauen hält die Wissensarbeit handelnd. Die Schilder sichern Schreiben auf dem Niveau der Klasse.",
@@ -301,13 +301,13 @@
     "kinder": "Stellen ihren Karton an die richtige Stelle.\nSprechen die Namen: Keller, Moos, Kraut, Strauch, Krone.\nAntworten: „Der Specht oben, der Regenwurm im Keller.“",
     "medien": [
      {
+      "typ": "frei",
+      "name": "die fünf eingerichteten Kartons, Klebeband"
+     },
+     {
       "typ": "karten",
       "ref": "k6",
       "name": "Lösungen und Tafelbild"
-     },
-     {
-      "typ": "frei",
-      "name": "die fünf eingerichteten Kartons, Klebeband"
      }
     ],
     "kommentar": "Erst der Stapel macht den Aufbau räumlich. Die Reihenfolge wird laut mitgesprochen."
@@ -344,8 +344,8 @@
     "kommentar": "Die Postrunde prüft das Zuordnen an neuen Beispielen und gibt ein schnelles Bild, was sitzt."
    }
   ],
-  "material": "5 Schuhkartons (Deckel offen nach vorn), 5 Zettel als Klingel\nJe Gruppe eine Kiste: etwa 1 Becher Erde, Moosersatz oder gesammeltes Moos, 5 Zweige, Knete, Kleber, Schere, 1 Stift\nKlebeband, um den Stapel zu sichern",
-  "notizen": "Didaktischer Schwerpunkt\n– Der Wald hat fünf Stockwerke, in jedem leben andere Pflanzen und Tiere.\n– Nahrungsketten, Laubzersetzung und Waldpflege sind nicht Thema.\nHinweise zur Sache\n– Viele Tiere wechseln die Stockwerke, die Zuordnung zeigt ihren Schwerpunkt. Pilze sind keine Pflanzen.\nDifferenzierung\n– Basis: Bildkarten zuordnen, Schild abschreiben, „Hier wohnt …“.\n– Erweitert: begründen, Satz auf dem Schild, Nachbarstockwerk nennen.\nBauen\n– Die Kartons seitlich hinlegen, so dass die offene Seite nach vorn zeigt. Vor dem Stapeln leere Ecken mit Zeitung stützen, dann mit Klebeband verbinden.\nSicherheit\n– Kein echtes Totholz mit Tieren mitbringen. Hände waschen nach Erde und Moos. Keine Pilze sammeln.\nWenn die Zeit knapp wird\n– Nur drei Postkarten zustellen, Knettiere weglassen.\nWer früher fertig ist\n– Malt Blätter an die Außenseiten des Kartons.",
+  "material": "5 Schuhkartons (Deckel ab, auf der langen Seite liegend), 5 Zettel als Klingel\nMaterialkisten: Keller Erde und Wollfäden als Wurzeln, Moos Moos oder grünes Papier, Kraut Gräser, Strauch kleine Zweige, Krone belaubte Zweige oder Papierblätter\nJe Gruppe: Knete, Kleber, Schere, 1 Stift\nZeitungspapier, Klebeband, 1 Gong, 1 m Wollfaden",
+  "notizen": "Plan B\n– Zeit knapp: Knettiere weglassen, die Bildkarten werden in den Karton gestellt. Nur drei Postkarten zustellen.\n– Stapel wackelt: Kartons nebeneinander als Treppe auf Stühle und Tisch stellen.\nErwartete Ergebnisse\n– Zuordnung siehe Lösungskarte. Viele Tiere wechseln die Stockwerke, die Zuordnung zeigt ihren Schwerpunkt.\nSicherheit\n– Kein Totholz mit Tieren mitbringen, keine Pilze sammeln, der Fliegenpilz ist giftig und bleibt ein Bild.\n– Nach Erde und Moos Hände waschen.\nOrganisation\n– Vor dem Stapeln leere Ecken mit Zeitung stützen. Wer früh fertig ist, malt Blätter auf die Außenseiten.",
   "sachanalyse": "Fünf Stockwerke\n– Der Wald ist in Stockwerke gegliedert: Krone, Strauch, Kraut, Moos und Wurzel [[wf 8–9]]\n– In der Kronenschicht sind die Stämme Revier von Eichhörnchen, Baummarder, Uhu und Specht [[wf 8–9]]\n– In der Strauchschicht wachsen Holunder, Haselnuss und Himbeere, hier leben Reh, Wildschwein, Zaunkönig und Maus [[wf 8–9]]\n– Gräser, Farne und Kräuter bilden die Krautschicht mit Biene, Hummel und Schmetterling [[wf 8–9]]\n– Die Moosschicht ist das Erdgeschoss mit Pilzen, Ameisen, Igel und Kröten [[wf 8–9]]\n– Im Keller liegen die Wurzeln, hier leben Regenwürmer und Tausendfüßler und der Dachs hat seinen Bau [[wf 8–9]]\nLebewesen im Wald\n– Unter den Kronen ist es kühler, feuchter und windstiller als draußen [[wb 10]]\n– Totholz gibt Käfern, Pilzen und Spechten Nahrung und Wohnung [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und schreiben Namen ab. Einige Waldtiere kennen sie. Arbeit in Gruppen mit Material ist bekannt.",
   "lv": {
@@ -410,15 +410,19 @@
   ],
   "vorher": [
    {
-    "t": "5 Schuhkartons und Knete besorgen, Moos und Zweige sammeln oder Ersatz schneiden",
+    "t": "5 Schuhkartons und Knete besorgen, Moos und Zweige sammeln oder aus Papier schneiden",
     "tage": 7
    },
    {
-    "t": "Rätsel, Infokarten, Bildkarten und Postkarten drucken und schneiden",
+    "t": "Probeweise 5 Kartons auf der langen Seite stapeln und mit Klebeband verbinden",
+    "tage": 3
+   },
+   {
+    "t": "Rätsel, Infokarten, Bildkarten, Klingelschilder und Postkarten drucken und schneiden",
     "tage": 2
    },
    {
-    "t": "Kisten für die Gruppen packen",
+    "t": "5 Materialkisten passend zum Stockwerk packen",
     "tage": 1
    }
   ],
@@ -508,11 +512,6 @@
       "bild": "bilder/sachunterricht/wald/adlerfarn.webp"
      },
      {
-      "v": "Springkraut",
-      "r": "",
-      "bild": "bilder/sachunterricht/wald/springkraut.webp"
-     },
-     {
       "v": "Moos",
       "r": "",
       "bild": "bilder/sachunterricht/wald/weissmoos.webp"
@@ -540,27 +539,27 @@
      {
       "v": "Regenwurm",
       "r": "",
-      "bild": ""
+      "bild": "bilder/schulgarten/fibel/regenwurm.webp"
      },
      {
       "v": "Tausendfüßler",
       "r": "",
-      "bild": ""
+      "bild": "bilder/schulgarten/nuetzlinge/schnurfuesser.webp"
      },
      {
       "v": "Hummel",
       "r": "",
-      "bild": ""
+      "bild": "bilder/schulgarten/fibel/erdhummel.webp"
      },
      {
       "v": "Zaunkönig",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='52' cy='58' rx='26' ry='21' fill='%23b98a5a'/><circle cx='32' cy='38' r='14' fill='%23b98a5a'/><path d='M20 36 6 33 20 43'/><circle cx='30' cy='35' r='2.5' fill='black'/><path d='M70 46 80 14 90 18 80 58' fill='%23b98a5a'/><path d='M46 78v12M60 77v13'/><path d='M44 56q14 12 28 0'/></svg>"
      },
      {
       "v": "Igel",
       "r": "",
-      "bild": ""
+      "bild": "bilder/schulgarten/fibel/igel.webp"
      }
     ]
    },
@@ -618,9 +617,68 @@
     "id": "k6",
     "name": "Lösungen und Tafelbild",
     "art": "text",
-    "text": "Von oben nach unten:\nKronenschicht: Eichhörnchen, Baummarder, Uhu, Specht\nStrauchschicht: Holunder, Haselnuss, Himbeere, Reh, Wildschwein, Zaunkönig, Maus\nKrautschicht: Gräser, Farne, Kräuter, Biene, Hummel, Schmetterling\nMoosschicht: Moose, Pilze, Ameisen, Spinnen, Käfer, Eidechsen, Igel, Kröten\nWurzelschicht: Wurzeln, Regenwürmer, Tausendfüßler, Dachs im Bau\nBildkarten: Eichhörnchen und Specht zur Krone, Reh, Wildschwein, Himbeere, Holunder, Zaunkönig zum Strauch, Adlerfarn, Springkraut, Hummel zum Kraut, Moos, Fliegenpilz, Kröte, Ameise, Igel zum Moos, Dachs, Regenwurm, Tausendfüßler zum Keller.\nPostkarten: Ameise und Igel Moos, Reh Strauch, Hummel Kraut, Specht Krone."
+    "text": "Von oben nach unten:\nKronenschicht: Eichhörnchen, Baummarder, Uhu, Specht\nStrauchschicht: Holunder, Haselnuss, Himbeere, Reh, Wildschwein, Zaunkönig, Maus\nKrautschicht: Gräser, Farne, Kräuter, Biene, Hummel, Schmetterling\nMoosschicht: Moose, Pilze, Ameisen, Spinnen, Käfer, Eidechsen, Igel, Kröten\nWurzelschicht: Wurzeln, Regenwürmer, Tausendfüßler, Dachs im Bau\nBildkarten: Eichhörnchen und Specht zur Krone, Reh, Wildschwein, Himbeere, Holunder, Zaunkönig zum Strauch, Adlerfarn, Hummel zum Kraut, Moos, Fliegenpilz, Kröte, Ameise, Igel zum Moos, Dachs, Regenwurm, Tausendfüßler zum Keller.\nPostkarten: Ameise und Igel Moos, Reh Strauch, Hummel Kraut, Specht Krone."
+   },
+   {
+    "id": "k7",
+    "name": "Fragekarte Stockwerkwechsel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ein Eichhörnchen wohnt oben in der Krone. Im Herbst vergräbt es Nüsse. In welches Stockwerk muss es dafür?",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer wechselt das Stockwerk?",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Liest die Karte vor: „Ein Eichhörnchen wohnt oben in der Krone. Im Herbst vergräbt es Nüsse.“\nFragt: „In welches Stockwerk muss es dafür? Zieht den Faden.“\nGibt jedem Paar eine weitere Frage: „Wer aus eurem Karton geht vielleicht auch in ein anderes Stockwerk? Wozu?“",
+   "kinder": "Ein Kind hält den Wollfaden oben, ein anderes zieht ihn zum Boden.\nAntworten: „Es klettert herunter und vergräbt die Nüsse unten.“\nVermuten zu zweit, zum Beispiel: „Die Waldameise klettert auch den Stamm hoch.“ Die Vermutung wird als Vermutung stehen gelassen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Fragekarte Stockwerkwechsel"
+    },
+    {
+     "typ": "frei",
+     "name": "1 Wollfaden, 1 m"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Haus früh steht. Der Faden zeigt, dass Stockwerke keine abgeschlossenen Wohnungen sind."
+  },
+  "dida": {
+   "exemplar": "Die Stockwerke stehen für die Frage, warum in einem Lebensraum so viele verschiedene Lebewesen nebeneinander leben können: Sie nutzen verschiedene Orte. Dieselbe Frage lässt sich an Wiese, Hecke und Teich stellen. Der Wald zeigt sie besonders anschaulich, weil die Orte übereinander liegen.",
+   "gegenwart": "Zweitklässler kennen Häuser mit Stockwerken, Klingelschildern und Nachbarn. Im Wald schauen sie meist nur auf Augenhöhe und auf den Weg. Das Hausbild lenkt den Blick beim nächsten Waldgang nach oben und nach unten.",
+   "zukunft": "Wer weiß, wo Tiere und Pflanzen im Wald vorkommen, kann später fragen, was sie dort fressen, wovor sie sich schützen und was geschieht, wenn eine Schicht fehlt. Darauf bauen Nahrungsbeziehungen und Waldschutz auf.",
+   "struktur": "Die Höhe bestimmt, was ein Lebewesen dort findet: Äste, Sträucher, Halme, Moos oder Erde. Pflanzen bilden die Stockwerke, Tiere wohnen darin und nutzen oft mehr als eines. Alle Schichten zusammen machen den Wald aus.",
+   "zugang": "Fünf geschlossene Kartons mit Klingel und Rätsel wecken die Frage, wer darin wohnt. Das Haus kennen die Kinder, der Wald wird darauf abgebildet. Beim Bauen und Stapeln wird die unsichtbare Ordnung zu einem Gegenstand, den man anfassen kann.",
+   "bildung": "Die Kinder erfahren, dass viele Lebewesen denselben Wald bewohnen und jedes seinen Platz braucht, auch die kleinen am Boden. Sie erleben sich als Fachleute für ein Stockwerk, ohne die das gemeinsame Haus nicht vollständig wird.",
+   "reduktion": "Fünf Schichten mit wenigen Vertretern, keine Nahrungsbeziehungen und keine Jahreszeiten. „Familie“ auf dem Klingelschild ist eine Spielsprache und meint die Tierart. Dass Tiere die Stockwerke wechseln, wird gesagt und in der Reserve gezeigt, sodass das Modell nicht als feste Wohnung stehen bleibt.",
+   "lernaufgabe": "„Richtet euer Stockwerk so ein, dass Besuch erkennt, wer hier wohnt. Stellt eure Bewohner beim Klingeln vor.“ Die Gruppe muss dafür lesen, auswählen und gestalten. Weil andere fragen kommen, muss jedes Kind Auskunft geben können.",
+   "methodik": "Jede Gruppe liest nur eine Karte und wird dafür Fachgruppe, so reicht wenig Lesen für das ganze Haus. Die Hausbesuche in halben Gruppen lassen jedes Kind sprechen, ein Vortrag aller fünf Gruppen nacheinander ließe zwanzig Kinder warten. Gestapelt wird erst danach, als Sicherung der Reihenfolge.",
+   "diff": "Alle richten ein, schreiben ein Schild und stellen einen Bewohner vor. Basis ordnet Bilder den Namen auf der Karte zu und schreibt ab, Erweitert begründet, schreibt einen Satz und nennt das Nachbarstockwerk. Die Lehrkraft entscheidet beim Lesen der Infokarte, wer die Bildkarten zuerst zum Zuordnen bekommt.",
+   "schwierig": "Die Gruppe bastelt ein Tier sehr lange: nach 18 Minuten an die Schilder erinnern, die Bildkarte darf das Tier ersetzen. Kraut und Strauch werden verwechselt: an der Höhe zeigen, Kraut bis zum Knie, Strauch wie ein Kind oder höher. „Pilze sind Pflanzen“: sagen, dass Pilze eine eigene Gruppe sind.",
+   "momente": "Beim Zuordnen: Liest das Kind die Karte nach oder rät es nach dem Aussehen? Beim Klingeln: Nennt es Bewohner und Stockwerk im selben Satz? Beim Stapeln und bei der Post: Findet es das Stockwerk auch ohne Infokarte?"
+  }
  },
  "blaetter": []
 }

@@ -160,7 +160,7 @@
      3
     ],
     "lehrer": "Verteilt den Klangstreifen. Zeigt Streifen A: „Gelb um jede zweite Zahl, blau um jede dritte.“\nMacht bis 6 an der Tafel vor: eine Zahl hat beide Farben.\nFragt beim Herumgehen: „Zähl mir die gelben Zahlen vor. Wo kommt Blau dazu?“\nSchreibt die Doppelzahlen an und fragt: „Wann kommt nach 18 die nächste?“",
-    "kinder": "Kringeln einer zählt und zeigt, das andere malt; dann Wechsel.\nFinden 6, 12, 18, 24, 30 mit beiden Farben.\nSagen: „Immer in Sechserschritten.“\nSagen voraus: „Nach 30 kommt 36.“",
+    "kinder": "Ein Kind zählt laut und zeigt, das andere kringelt auf seinem Streifen, dann wird getauscht.\nFinden 6, 12, 18, 24, 30 mit beiden Farben.\nSagen: „Immer in Sechserschritten.“\nSagen voraus: „Nach 30 kommt 36.“",
     "medien": [
      {
       "typ": "blatt",
@@ -242,6 +242,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Der Tipp vor dem Kringeln zwingt, das Muster zu nutzen, statt es abzulesen.",
@@ -317,7 +322,7 @@
   },
   "material": "Je Kind 1 Klangstreifen, Buntstifte gelb und blau\nJe Paar 30 kleine Plättchen\nTafel mit Zahlen 1 bis 12\nFür die Reserve: freie Fläche im Halbkreis",
   "notizen": "Plan B\n– Zu laut: nur leise mit zwei Fingern tippen und mit der Fußspitze stampfen.\n– Zeit knapp: Aufführen nur bis 18, Streifen B beginnen.\nErwartete Ergebnisse\n– A: beide Farben bei 6, 12, 18, 24, 30; danach 36.\n– B: 2 und 5 bei 10, 20, 30. 3 und 4 bei 12, 24.\n– 20 als erster Treffpunkt: 4 und 5 (auch 4 und 10).\nOrganisation\n– Gruppe B stampft im Sitzen, damit die Zahlen hörbar bleiben. Lautstärke vorher verabreden.",
-  "sachanalyse": "Vielfache und Reihen\n– Teiler und Vielfaches hängen zusammen: a teilt b genau dann, wenn b ein Vielfaches von a ist [[padbue15 41]]\n– Ob die Division ohne Rest aufgeht, lässt sich mit einer passenden Malaufgabe prüfen [[padbue15 17]]\n– Auf dem Zahlenstrahl sind manche Zahlen mit vielen gleich langen Sprüngen erreichbar, 11 und 13 nur in Einerschritten [[padbue15 39–43]]\n– Für die Teilbarkeit durch 6 werden die Regeln für 2 und 3 verbunden [[padbue15 120]]\nReihen verstehen\n– Multiplikation heißt, mit gleich großen Gruppen zu handeln, sie ist mehr als wiederholtes Addieren [[pkarsv 26]]\n– Die Gruppensprache, etwa „3 Vierer“, hilft, mehr als nur eine Wortfolge zu lernen [[pkarsv 44]]\n– Vor dem Aufsagen der Reihen muss die Vorstellung gleicher Gruppen angelegt sein [[pka1x1 1]]",
+  "sachanalyse": "Vielfache und Reihen\n– Teiler und Vielfaches hängen zusammen: a teilt b genau dann, wenn b ein Vielfaches von a ist [[padbue15 41]]\n– Ob die Division ohne Rest aufgeht, lässt sich mit einer passenden Malaufgabe prüfen [[padbue15 17]]\n– Auf dem Zahlenstrahl sind manche Zahlen mit vielen gleich langen Sprüngen erreichbar, 11 und 13 nur in Einerschritten oder mit einem großen Sprung [[padbue15 39–43]]\n– Für die Teilbarkeit durch 6 werden die Regeln für 2 und 3 verbunden [[padbue15 120]]\nReihen verstehen\n– Multiplikation heißt, mit gleich großen Gruppen zu handeln, sie ist mehr als verkürztes Addieren [[pkarsv 44]]\n– Die Gruppensprache, etwa „3 Vierer“, hilft, mehr als nur eine Wortfolge zu lernen [[pkarsv 44]]\n– Vor dem Aufsagen der Reihen muss die Vorstellung gleicher Gruppen angelegt sein [[pka1x1 1]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 36 und kennen die ersten Malaufgaben der Zweier- und Dreierreihe. Sie können kurze Sätze lesen. Zu zweit abwechselnd arbeiten ist eingeübt.",
   "lv": {
    "vw": [
@@ -396,9 +401,9 @@
   "karten": [
    {
     "id": "k1",
-    "name": "Lösung Streifen A",
+    "name": "Lösungen Streifen A und B",
     "art": "text",
-    "text": "Gelb (jede 2. Zahl): 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30\nBlau (jede 3. Zahl): 3, 6, 9, 12, 15, 18, 21, 24, 27, 30\nBeide Farben: 6, 12, 18, 24, 30"
+    "text": "Gelb (jede 2. Zahl): 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30\nBlau (jede 3. Zahl): 3, 6, 9, 12, 15, 18, 21, 24, 27, 30\nBeide Farben: 6, 12, 18, 24, 30\n\nStreifen B\n2 und 5: beide bei 10, 20, 30\n3 und 4: beide bei 12, 24\nErster Treffer bei 20: 4 und 5, auch 4 und 10"
    }
   ],
   "dida": {
@@ -561,7 +566,7 @@
      "anw": "Finde zwei Reihen, die sich zum ersten Mal bei 20 treffen.",
      "z": 1,
      "lin": "2",
-     "loesung": "4 und 5"
+     "loesung": "4 und 5 (auch 4 und 10)"
     }
    ]
   }

@@ -14,19 +14,19 @@
    ],
    "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-8",
-    "t": "Gebrauchsformen und Texte schreiben, z. B. Einladung, Brief, Notizen, Wunsch, Bitte, Dank,"
+    "id": "th26-d-10",
+    "t": "Texte verständlich und strukturiert formulieren"
    }
   },
-  "grobziel2": "Anrede und Gruß nach dem Empfänger auswählen",
+  "grobziel2": "Merkmale eines Briefs beschreiben und Anrede und Gruß dem Empfänger zuordnen",
   "grobMeta2": {
    "th": [
     "sach"
    ],
-   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "th26-d-10",
-    "t": "eigene und fremde Perspektiven betrachten"
+    "id": "th26-d-textwissen",
+    "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
    }
   },
   "kinderziel": "Heute schreiben wir einen Brief, der wirklich bei jemandem ankommt.",
@@ -43,7 +43,7 @@
      "sach"
     ],
     "ab": "I",
-    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
      "basis": "mit der Wörterbank auf dem Blatt und dem Partnerkind",
@@ -66,8 +66,8 @@
     "kb": "Lesen",
     "diff": {
      "an": true,
-     "basis": "mit dem Tafelbild zum Briefaufbau und einem Partnerkind, das mitsucht",
-     "erw": "mit der Verbesserung des ganzen Briefs auf der Rückseite"
+     "basis": "mit den Spalten an der Tafel und einem Partnerkind, das mitsucht",
+     "erw": "mit der Verbesserung des ganzen Briefs auf den Linien darunter"
     }
    },
    {
@@ -136,6 +136,11 @@
      {
       "typ": "frei",
       "name": "Tafel mit den Fragen „An wen? Warum?“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Der Brief im Umschlag"
      }
     ],
     "kommentar": "Die Kinder erleben den Sinn von Anrede und Gruß: Der Ton richtet sich nach der Person. Damit beginnt die Stunde beim Empfänger und nicht bei einer Formvorschrift.",
@@ -157,7 +162,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt Blatt 1 aus und liest die Wörterbank gemeinsam vor.\nGeht herum und fragt: „Warum schreibst du zu Oma du und zur Schulleiterin Sie?“\nEntwickelt danach an der Tafel zwei Spalten: vertraut und förmlich. Erklärt, dass Sie, Ihnen, Ihr großgeschrieben werden.",
+    "lehrer": "Teilt Blatt 1 aus, liest die Wörterbank gemeinsam vor und sagt: „Manches darfst du zweimal benutzen. Unterschrieben wird immer mit Mia, denn Mia schreibt.“\nGeht herum und fragt: „Warum schreibst du zu Oma du und zur Schulleiterin Sie?“\nEntwickelt danach an der Tafel zwei Spalten: vertraut und förmlich. Heftet die Kartenstreifen dazu und erklärt, dass Sie, Ihnen, Ihr großgeschrieben werden.",
     "kinder": "Schreiben zu zweit zu jeder Person Anrede, Bitte, Gruß und Unterschrift.\nVergleichen und begründen: „Frau Roth kenne ich nicht so gut, darum Sehr geehrte.“\nTragen die Beispiele in die Tafelspalten ein.",
     "medien": [
      {
@@ -165,8 +170,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den Spalten vertraut und förmlich"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelkarten Anrede und Gruß"
      }
     ],
     "kommentar": "Die Zuordnung entsteht aus der Wörterbank und wird gleich an der Tafel als vertraut und förmlich geordnet. So wird aus einzelnen Beispielen eine Regel, die auch für neue Personen gilt.",
@@ -176,7 +182,7 @@
      "Schreibt zu jeder Person Anrede, Bitte, Gruß und Unterschrift.",
      "Zu zweit",
      "Wörterbank oben auf dem Blatt",
-     "Fertig, wenn alle zwölf Zeilen ausgefüllt sind.",
+     "Fertig, wenn alle zwölf Zeilen ausgefüllt sind. Wer fertig ist, denkt sich eine vierte Person aus und sagt Anrede und Gruß.",
      "Vergleicht mit dem Nachbarpaar.",
      "Blatt „Wer bekommt den Brief?“, Aufgabe 1"
     ]
@@ -205,7 +211,13 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
       "name": "Tafelbild Briefaufbau"
      }
     ],
@@ -251,7 +263,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt die Empfänger vor: Oma oder Opa, ein Kind aus der Klasse, die Schulleiterin, der Hausmeister. Sagt: „Wähle eine Person, der du wirklich etwas sagen möchtest.“\nZeigt die Satzanfänge: „Ich schreibe dir, weil …“, „Ich wünsche mir …“, „Kannst du …? / Können Sie …?“\nGeht herum und fragt: „An wen geht der Brief? Passt dein du oder Sie?“",
+    "lehrer": "Stellt die Empfänger vor: jemand aus der Familie oder dem Freundeskreis, ein Kind aus der Klasse, die Schulleiterin, der Hausmeister. Sagt: „Wähle eine Person, der du wirklich etwas sagen möchtest.“\nZeigt die Satzanfänge: „Ich schreibe dir, weil …“, „Ich wünsche mir …“, „Kannst du …? / Können Sie …?“\nSagt: „Schreibe nur, was die Person auch lesen darf. Ein Geheimnis muss niemand aufschreiben.“\nGeht herum und fragt: „An wen geht der Brief? Passt dein du oder Sie?“",
     "kinder": "Wählen die Person und den Anlass.\nSchreiben mit Ort, Datum, Anrede, Text, Gruß und Namen.\nMarkieren unsichere Wörter mit einem Punkt.",
     "medien": [
      {
@@ -267,6 +279,11 @@
       "typ": "werkz",
       "ref": "laut",
       "name": "Lautstärke-Anzeiger"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild Briefaufbau"
      }
     ],
     "kommentar": "Die freie Wahl eines echten Empfängers gibt dem Schreiben einen Zweck. Die förmliche Anrede bleibt für Kinder, die sie wählen, die anspruchsvollere Variante.",
@@ -279,6 +296,16 @@
      "Fertig, wenn Ort, Datum, Anrede, Text, Gruß und Name dastehen.",
      "Lies deinen Brief leise durch.",
      "Blatt „Mein Brief“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt auf Blatt „Mein Brief“ an eine vertraute Person drei Sätze mit den Satzanfängen und dem Wortspeicher."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt förmlich an eine Person aus der Schule mit einer Bitte und dem Grund dafür. Wer früher fertig ist, schreibt Mias Brief aus Aufgabe 2 auf Blatt 1 richtig auf die freien Linien."
+     }
     ]
    },
    {
@@ -295,8 +322,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Gibt die Prüfliste auf Blatt 2 frei und zeigt an einem großen Umschlag, wo Absender, Empfänger und Briefmarke hingehören.\nVerteilt Umschläge und zeigt den Klassenbriefkasten: „Briefe an Kinder werden vor dem Verteilen von mir gelesen.“",
-    "kinder": "Prüfen mit dem Partnerkind Punkt für Punkt und verbessern.\nBeschriften den Übungsumschlag, dann den echten Umschlag und malen eine Briefmarke.\nWerfen den Brief in den Klassenbriefkasten.",
+    "lehrer": "Gibt die Prüfliste auf Blatt 2 frei und zeigt an einem großen Umschlag, wo Absender, Empfänger und Briefmarke hingehören.\nVerteilt Umschläge und zeigt den Klassenbriefkasten: „Briefe an Kinder werden vor dem Verteilen von mir gelesen.“\nSagt: „Briefe nach Hause nimmst du mit. Die Adresse schreibst du dort mit einem Erwachsenen dazu. Als Absender gilt bei Briefen in der Schule dein Name und deine Klasse.“",
+    "kinder": "Prüfen mit dem Partnerkind Punkt für Punkt und verbessern.\nBeschriften den Übungsumschlag, dann den echten Umschlag und malen eine Briefmarke.\nWerfen Briefe an Kinder und Schulleute in den Klassenbriefkasten, Briefe nach Hause kommen in den Ranzen.",
     "medien": [
      {
       "typ": "blatt",
@@ -318,8 +345,8 @@
      "Prüft die Briefe und beschriftet den Umschlag.",
      "Zu zweit",
      "Prüfliste und Muster-Umschlag",
-     "Fertig, wenn der Umschlag beschriftet ist und der Brief im Briefkasten liegt.",
-     "Das Partnerkind prüft Absender und Empfänger.",
+     "Fertig, wenn der Umschlag beschriftet ist und der Brief im Briefkasten oder im Ranzen liegt.",
+     "Das Partnerkind vergleicht den Umschlag mit dem Muster.",
      "Blatt „Der Umschlag“ und Umschlag"
     ]
    },
@@ -338,7 +365,7 @@
      1,
      4
     ],
-    "lehrer": "Fragt: „An wen hast du geschrieben? Welche Anrede hast du gewählt und warum?“\nZeigt den Beispielbrief vom Anfang und fragt: „Wie würdet ihr ihn jetzt schreiben?“\nLässt mit dem Daumen einschätzen: „Ich weiß, wie mein Brief aufgebaut ist.“\nKündigt an: In der nächsten Stunde kommen die ersten Antworten an.",
+    "lehrer": "Fragt: „An wen hast du geschrieben? Welche Anrede hast du gewählt und warum?“\nZeigt den Beispielbrief vom Anfang und fragt: „Wie würdet ihr ihn jetzt schreiben?“\nLässt mit dem Daumen einschätzen: „Ich weiß, wie mein Brief aufgebaut ist.“\nKündigt an: In den nächsten Tagen kommen die ersten Antworten an.",
     "kinder": "Berichten und begründen ihre Anrede.\nSchlagen für den Anfangsbrief vor: „Sehr geehrte Frau Roth, … Mit freundlichen Grüßen, Ben“.\nSchätzen sich ein.",
     "medien": [
      {
@@ -350,8 +377,8 @@
     "kommentarAp": "Die Aussicht auf Antworten weckt Vorfreude und schafft einen Übergang zur nächsten Stunde."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Wer bekommt den Brief?“, Blatt „Mein Brief“, Blatt „Der Umschlag“, ein echter Briefumschlag\nFür die Klasse: Umschlag mit dem Beispielbrief, großer Muster-Umschlag, Klassenbriefkasten\nWerkzeuge der App: Timer und Lautstärke-Anzeiger\nVorher: Mit den Empfängern (Schulleitung, Hausmeister) absprechen, dass sie antworten. Adressen nur mit Einverständnis verwenden, sonst die Schuladresse.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Wer den Brief bekommt, bestimmt Anrede, Ton und Gruß. Der Aufbau ist das Gerüst dafür.\n– E-Mail, Einladung und förmliche Anliegen folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: Wörterbank, vertraute Anrede, Satzanfänge, drei Sätze im Brief, Umschlag zuerst am Muster üben.\n– Erweitert: förmlicher Brief mit Begründung oder Bitte, Höflichkeitspronomen groß, alle Fehler im Beispielbrief zusätzlich auf der Rückseite berichtigen.\n– Sprache: Anrede und Gruß hängen als Wortkarten sichtbar an der Tafel. Kinder dürfen den Brief auch in der Familiensprache beginnen und dann auf Deutsch weiterschreiben.\n\nWenn die Zeit knapp wird\n– Den Fehlerbrief gemeinsam am Bildschirm bearbeiten. Der Umschlag wird nur einmal am echten Umschlag beschriftet.",
+  "material": "Je Kind: Blatt „Wer bekommt den Brief?“, Blatt „Mein Brief“, Blatt „Der Umschlag“, 1 Briefumschlag\n1 Umschlag mit dem Beispielbrief, 1 großer Muster-Umschlag, 1 Klassenbriefkasten\nTimer und Lautstärke-Anzeige der App",
+  "notizen": "Plan B\n– Zeit knapp: Mias Brief gemeinsam an der Dokumentenkamera verbessern. Den Übungsumschlag weglassen und direkt am großen Muster zeigen.\n– Keine Antwort von Erwachsenen möglich: Die Kinder schreiben nur aneinander. Dann zieht jedes Kind einen Namen, damit alle Post bekommen.\nErwartete Ergebnisse\n– Zu jeder Person passen Anrede und Gruß. Im eigenen Brief stehen Ort, Datum, Anrede mit Komma, Text, Gruß ohne Komma und Name.\nSicherheit und Datenschutz\n– Keine privaten Adressen an die Tafel. Niemand muss erzählen, wem er schreibt und warum.\nOrganisation\n– Vor dem Verteilen liest die Lehrkraft jeden Brief an ein Kind.",
   "sachanalyse": "Wozu Briefe\n– Mit einem Brief kann man bitten, sich etwas wünschen oder seine Meinung begründen [[kmkdp22 15]]\n– Beim Schreiben zählt, an wen der Text geht und aus welchem Anlass [[kmkdp22 14]]\n– Der persönliche Brief hat einen festen Aufbau und lässt Raum für eigene Ideen [[krollg19 49]]\nDer Aufbau\n– Ort und Datum stehen oben rechts, dazwischen ein Komma [[dudkom]]\n– Nach der Anrede steht gewöhnlich ein Komma [[dudkom]]\n– Nach dem Komma geht der Brieftext klein weiter, außer das erste Wort ist ohnehin großgeschrieben [[dudkom]]\n– Am Ende steht ein Schlusssatz, etwa mit der Bitte um Antwort [[krollg19 56]]\n– Nach der Grußformel steht kein Komma und kein anderes Satzzeichen [[wfgruss]]\n– Eine handgeschriebene Unterschrift wirkt persönlicher [[slbrief]]\nAnrede, Pronomen und Umschlag\n– Liebe Oma mit Liebe Grüße, aber Sehr geehrte Frau Müller mit Mit freundlichen Grüßen [[bbspr]]\n– Die Höflichkeitsform Sie, Ihnen, Ihr wird großgeschrieben, die vertraute Anrede du darf klein oder im Brief auch groß geschrieben werden [[idsanr]]\n– Auf dem Umschlag steht der Absender oben links, der Empfänger unten rechts, die Marke oben rechts [[dpumschl]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sätze selbst schreiben und kennen Grußworte aus dem Alltag. Viele haben schon eine Karte geschrieben. Die förmliche Anrede und der feste Aufbau mit Komma sind für viele neu.",
   "lv": {
@@ -430,7 +457,104 @@
    "Die Schülerinnen und Schüler können in einem fehlerhaften Brief mit Hilfe des Briefaufbaus treffend die fünf Fehler markieren.",
    "Die Schülerinnen und Schüler können mit Hilfe des Schreibblatts vollständig einen eigenen Brief an eine selbst gewählte Person schreiben.",
    "Die Schülerinnen und Schüler können mit der Prüfliste selbstständig den eigenen Brief und den Umschlag überprüfen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Der Brief im Umschlag",
+    "art": "text",
+    "text": "Hi Frau Roth!\nKomm mal zu uns in die Klasse.\nTschüssi, Ben\n\nDanach an einen Freund gerichtet:\nHi Tom!\nKomm mal zu uns in die Klasse.\nTschüssi, Ben"
+   },
+   {
+    "id": "k2",
+    "name": "Tafelkarten Anrede und Gruß",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Liebe Oma,"
+     },
+     {
+      "v": "Hallo Ben,"
+     },
+     {
+      "v": "Sehr geehrte Frau Roth,"
+     },
+     {
+      "v": "Liebe Grüße"
+     },
+     {
+      "v": "Bis bald"
+     },
+     {
+      "v": "Mit freundlichen Grüßen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild Briefaufbau",
+    "art": "text",
+    "text": "                                   Ort, Datum\nAnrede,\nklein weiter: Das will ich dir sagen oder dich fragen.\nSchlusssatz\nGrußformel   (kein Komma)\nUnterschrift\n\nvertraut: du, dein          förmlich: Sie, Ihnen, Ihr (immer groß)"
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Aufgabe 1\nOma: Liebe Oma, · Kannst du mir helfen? · Liebe Grüße · Deine Mia\nBen: Hallo Ben, · Kannst du mir helfen? · Bis bald · Mia\nFrau Roth: Sehr geehrte Frau Roth, · Können Sie mir helfen? · Mit freundlichen Grüßen · Mia Berger\n\nAufgabe 2, fünf Fehler\n1. Ort und Datum fehlen.\n2. Nach „Liebe Oma“ fehlt das Komma.\n3. „danke“ wird klein geschrieben.\n4. Nach „Viele Grüße“ steht kein Komma.\n5. Der Name fehlt."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Mit Schulleitung und Hausmeister absprechen, dass sie Briefe beantworten",
+    "tage": 7
+   },
+   {
+    "t": "Klassenbriefkasten und einen großen Muster-Umschlag basteln",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, Kartenstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Beispielbrief aus „Der Brief im Umschlag“ abschreiben und in den Umschlag stecken",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Derselbe Wunsch, zwei Briefe",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerinterview"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Stellt die Aufgabe: „Du möchtest, dass jemand zu deinem Geburtstagsfest kommt. Sag den Satz einmal zu Ben und einmal zu Frau Roth.“\nFragt: „Welche Wörter musstet ihr austauschen? Was blieb gleich?“",
+   "kinder": "Sprechen abwechselnd beide Fassungen und zeigen auf die Kartenstreifen an der Tafel.\nNennen: „Anrede, du oder Sie und der Gruß ändern sich. Der Wunsch bleibt.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle Briefe verschickt sind. Am gleichen Inhalt wird sichtbar, welche Teile eines Briefs vom Empfänger abhängen.",
+   "kommentarAp": "Sprechen statt Schreiben gibt am Ende einer langen Stunde jedem Kind noch eine leichte Aufgabe."
+  },
+  "dida": {
+   "exemplar": "Der Brief an Oma, Ben und Frau Roth steht für jede Mitteilung, bei der jemand nicht gegenübersteht. An der Anrede und am Gruß lernen die Kinder, was für Einladung, E-Mail und Antrag genauso gilt: Der Empfänger bestimmt den Ton.",
+   "gegenwart": "Kinder dieser Klasse bekommen Geburtstagskarten, sehen Briefe im Briefkasten zu Hause und tippen oder sprechen kurze Nachrichten. Dort schreiben sie meist wie beim Reden. Dass die Schulleiterin ein anderes Wort braucht als der Freund, erleben sie in der Schule jeden Tag mit du und Sie.",
+   "zukunft": "Auf dem festen Gerüst aus Datum, Anrede, Text, Gruß und Unterschrift bauen später die begründete Bitte, die Beschwerde und die E-Mail auf. Die großgeschriebene Höflichkeitsform begegnet den Kindern ihr Leben lang in förmlichen Schreiben.",
+   "struktur": "Im Mittelpunkt steht eine Abhängigkeit: Wer liest, entscheidet über du oder Sie, Anrede und Gruß. Davon unabhängig bleibt das Gerüst mit Ort, Datum und Unterschrift. Der Umschlag trennt zwei Rollen, denn er sagt, wer schreibt und wer bekommt.",
+   "zugang": "Der unpassende Brief an die Schulleiterin ist komisch und wirft die Frage von selbst auf. Derselbe Satz an einen Freund klingt richtig, so wird der Empfänger als einzige Ursache sichtbar. Der echte Umschlag und der Briefkasten machen aus dem Üben ein Verschicken.",
+   "reduktion": "Ausgewählt sind der persönliche und ein einfacher förmlicher Brief. E-Mail, Einladung und das Begründen eines Anliegens bleiben weg. Die Regel „Nach dem Komma geht es klein weiter“ wird ohne die Variante mit Ausrufezeichen eingeführt, weil zwei Regeln zugleich verwirren. Sie ist richtig, solange nach der Anrede ein Komma steht.",
+   "methodik": "Vor dem eigenen Brief kommt Mias fehlerhafter Brief, weil die Kinder an fremden Fehlern genau hinsehen, ohne sich zu verteidigen. Die Zuordnung geschieht zu zweit, damit jede Entscheidung zwischen du und Sie einmal begründet wird. Der Aufbau steht erst nach der Fehlersuche an der Tafel und wird so zur Zusammenfassung des Gefundenen. Geschrieben wird allein, weil jeder Brief einen eigenen Empfänger hat.",
+   "diff": "Alle schreiben einen Brief an eine echte Person, prüfen ihn und beschriften einen Umschlag. Basis hat Wörterbank, Satzanfänge und Wortspeicher und schreibt drei Sätze an eine vertraute Person. Erweitert schreibt förmlich mit Bitte und Grund. Die Lehrkraft entscheidet bei der Zuordnung: Wer Sie und du sicher begründet, bekommt den förmlichen Auftrag angeboten.",
+   "schwierig": "Nach dem Komma wird groß weitergeschrieben: auf Mias „Danke“ zeigen und fragen, ob der Satz schon neu beginnt. „Sie“ steht klein: die Kinder fragen, wen das Wort meint. Ein Kind findet keinen Empfänger oder kennt keine Adresse: an ein Kind der Klasse oder den Hausmeister schreiben, dafür reicht der Name."
+  }
  },
  "blaetter": [
   {
@@ -461,6 +585,13 @@
      ],
      "brief": "privat",
      "typ": "brieffehler"
+    },
+    {
+     "typ": "linien",
+     "z": 8,
+     "lin": "3",
+     "modus": "leer",
+     "text": ""
     }
    ]
   },

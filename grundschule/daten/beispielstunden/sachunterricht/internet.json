@@ -90,12 +90,13 @@
      "Brainstorming"
     ],
     "tz": [],
-    "lehrer": "Stellt Max vor, ein erfundenes Kind, mit Steckbrief an der Tafel: Max, 9 Jahre, Hund Bello, geboren 2016.\nSagt: „Max hat ein Passwort für sein Spielekonto. Was könnte es sein?“\nDeckt nach einigen Versuchen auf: Bello2016.\nSchreibt die Forscherfrage an: Wann ist ein Passwort stark?",
-    "kinder": "Raten Passwörter aus dem Steckbrief, zum Beispiel „Bello“ oder „Max2016“.\nStaunen, wie schnell es erraten ist, und überlegen, warum.\nLesen die Forscherfrage.",
+    "lehrer": "Stellt Max vor, ein erfundenes Kind, mit der Steckbriefkarte an der Tafel: 9 Jahre, Hund Bello, geboren 2016.\nSagt: „Max hat ein Passwort für sein Spielekonto. Was könnte es sein?“\nSchreibt drei Vorschläge an und deckt dann auf: Bello2016.\nSchreibt die Forscherfrage an: Wann ist ein Passwort stark?\nSagt: „Am Ende könnt ihr ein Passwort bauen, das man nicht so leicht errät.“",
+    "kinder": "Raten Passwörter aus dem Steckbrief, zum Beispiel „Bello“ oder „Max2016“.\nStaunen, wie schnell es erraten ist.\nSagen zum Beispiel: „Das stand ja alles auf dem Steckbrief.“\nLesen die Forscherfrage.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Steckbrief „Max“ an der Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Steckbrief Max"
      }
     ],
     "kommentar": "Wer selbst rät, erlebt, warum Namen und Geburtsjahre schwach sind. Die erfundene Figur sorgt dafür, dass niemand sein eigenes Passwort verraten muss."
@@ -116,8 +117,8 @@
      1,
      3
     ],
-    "lehrer": "Erklärt die vier Regeln am Kasten und zählt bei „bello“ laut die Zeichen.\nVerteilt das Prüfblatt und fragt nach einigen Minuten: „Welches Passwort besteht alle Regeln und ist trotzdem schlecht?“",
-    "kinder": "Zählen die Zeichen, schreiben ja oder nein und vergleichen zu zweit.\nBemerken, dass „Passwort123!“ alle Regeln erfüllt und dennoch leicht zu raten ist.",
+    "lehrer": "Erklärt die vier Regeln am Kasten und zählt bei „bello“ laut die Zeichen.\nVerteilt das Prüfblatt und fragt am Platz: „Warum hast du hier Nein geschrieben?“\nSichert nach der Partnerkontrolle an der Tafel: „Welches Passwort besteht alle Regeln und ist trotzdem schlecht?“",
+    "kinder": "Zählen die Zeichen, schreiben ja oder nein und vergleichen zu zweit.\nNennen „Passwort123!“: Es hat alle Zeichenarten und 12 Zeichen.\nBegründen: „Passwort ist das erste Wort, das man probiert, und 123 kommt gleich danach.“",
     "medien": [
      {
       "typ": "blatt",
@@ -127,17 +128,32 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Prüfliste gibt eine klare Regel an die Hand. Das Fallen-Beispiel verhindert, dass die Kinder die Liste mechanisch für ausreichend halten.",
+    "kommentar": "Die Regeln geben einen Prüfmaßstab, den die Kinder selbst anwenden. „Passwort123!“ besteht diesen Maßstab und ist trotzdem schwach. So bleibt neben dem Abhaken die Frage wach, ob jemand das Passwort erraten könnte.",
     "auftrag": [
-     "10 Minuten",
-     "Prüft jedes Passwort mit den Regeln und schreibt ja oder nein.",
+     "9 Minuten",
+     "Prüft die Passwörter und schreibt ja oder nein.",
      "Erst allein, dann zu zweit",
      "Regelkasten auf dem Blatt",
-     "Fertig, wenn jede Zeile ausgefüllt ist.",
-     "Vergleicht mit dem Nachbarkind, unklare Zeilen klärt die Klasse.",
+     "Fertig, wenn deine Zeilen ausgefüllt sind und Aufgabe 3 beantwortet ist.",
+     "Vergleicht mit dem Nachbarkind, dann die Fallenfrage in der Klasse.",
      "Blatt „Ist das Passwort stark?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft die ersten drei Zeilen (1234, Bello2016, Passwort123!), zählt mit dem Finger ab und beantwortet Aufgabe 3 mit „Das ist leicht zu raten, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft alle fünf Zeilen, löst Aufgabe 2 und 3 und erklärt, warum die vier Regeln allein nicht reichen."
+     }
     ]
    },
    {
@@ -155,27 +171,38 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt die Merksatz-Methode an der Tafel: „Mein Hund Bello wurde 2019 geboren und liebt rote Bälle!“ und bildet Zeichen für Zeichen MHBw2019gulrB!.\nSagt deutlich: „Heute bilden wir nur Übungspasswörter. Niemand schreibt ein echtes Passwort auf.“\nGeht herum und lässt Sätze nachzählen.",
-    "kinder": "Nehmen den ersten Buchstaben jedes Wortes, Zahlen ganz und das Satzzeichen.\nErfinden einen eigenen Satz und prüfen das Passwort mit der Liste.\nTauschen den Satz mit dem Nachbarkind und prüfen gegenseitig.",
+    "lehrer": "Zeigt den Satzstreifen mit dem Beispielsatz und bildet an der Tafel Zeichen für Zeichen MHBw2019gulrB!.\nSagt deutlich: „Heute bilden wir nur Übungspasswörter. Niemand schreibt ein echtes Passwort auf, auch nicht einen echten Geburtstag.“\nGeht herum und lässt Zeichen für Zeichen am Satz nachweisen.",
+    "kinder": "Nehmen den ersten Buchstaben jedes Wortes, Zahlen ganz und das Satzzeichen.\nTragen das Passwort zum Igelsatz in die Kästchen ein: ASe3kIg2rsB!.\nTauschen mit dem Nachbarkind und zählen nach.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit dem Beispielsatz"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Beispielsatz"
      }
     ],
     "kommentar": "Die Methode aus der Sachinfo verbindet Merkbarkeit und Stärke. Der selbst erfundene Satz macht das Verfahren zum eigenen Werkzeug.",
     "auftrag": [
-     "10 Minuten",
+     "9 Minuten",
      "Bildet aus einem Satz ein Übungspasswort und prüft es mit der Liste.",
-     "Erst allein, dann tauschen mit dem Nachbarkind",
-     "Beispiel an der Tafel, Prüfliste vom ersten Blatt",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Beispiel an der Tafel, Regelkasten vom ersten Blatt",
      "Fertig, wenn das Passwort mindestens 12 Zeichen hat.",
-     "Das Nachbarkind zählt nach und kontrolliert die vier Regeln.",
+     "Das Nachbarkind zählt nach und prüft die vier Regeln.",
      "Blatt „Mein Merksatz-Passwort“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bildet das Passwort zum vorgegebenen Satz mit den 12 Kästchen (Aufgabe 1) und streicht dabei jedes erledigte Wort im Satz durch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst Aufgabe 1 und erfindet dann einen eigenen Satz mit Zahl und Satzzeichen. Das Nachbarkind bildet aus dem Satz selbst das Passwort, beide vergleichen."
+     }
     ]
    },
    {
@@ -193,20 +220,21 @@
      2,
      3
     ],
-    "lehrer": "Zeigt wieder den Steckbrief von Max und fragt: „Was rätst du ihm?“\nFragt weiter: „Wem sagst du dein Passwort?“ und hält fest: niemandem außer den Eltern, für jedes Konto ein eigenes.\nDaumenprobe: „Ich kann ein starkes Passwort bilden.“",
-    "kinder": "Raten Max zu einem Merksatz und zum Schweigen über das Passwort.\nAntworten, zum Beispiel „Nur Mama und Papa“, und schätzen sich mit dem Daumen ein.",
+    "lehrer": "Zeigt wieder den Steckbrief von Max und fragt: „Was rätst du ihm? Sag es mit dem Wort Merksatz.“\nLässt ein Kind erklären, warum „Passwort123!“ ihm nicht hilft.\nFragt: „Wem sagst du dein Passwort?“ und hält fest: höchstens den Eltern, und jedes Konto bekommt ein eigenes.\nDaumenprobe: „Ich kann aus einem Satz ein Passwort bauen.“",
+    "kinder": "Raten Max zu einem eigenen Merksatz, in dem nichts aus dem Steckbrief vorkommt.\nErklären die Schwäche von „Passwort123!“.\nAntworten: „Nur meinen Eltern.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Steckbrief „Max“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Steckbrief Max"
      }
     ],
     "kommentar": "Der Rückgriff auf Max schließt den Bogen. Die Daumenprobe zeigt, wer die Methode in der nächsten Stunde noch einmal üben sollte."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Ist das Passwort stark?“ und Blatt „Mein Merksatz-Passwort“\nFür die Lehrkraft: Steckbrief „Max“ (Name, Alter, Hund Bello, Jahr 2016) auf Plakat oder Tafel, Beispielsatz groß, Timer\nEin Gerät ist nicht nötig.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist eine Fertigkeit: ein starkes Passwort prüfen und mit einem Merksatz bilden.\n– Echte Passwörter werden in der Stunde weder genannt noch aufgeschrieben.\n\nDifferenzierung\n– Basis: drei Passwörter, Zeichen mit dem Finger abzählen, vorgegebener Satz mit Kästchen.\n– Erweitert: alle fünf Passwörter, eigener Satz, Begründung zu „Passwort123!“.\n– Sprache: Die Wörter Passwort, Zeichen, Sonderzeichen und Konto hängen mit Beispiel an der Tafel.\n\nSicherheit\n– Die Übungspasswörter werden nach der Stunde nicht für echte Konten benutzt, weil andere sie gesehen haben.\n\nWenn die Zeit knapp wird\n– Der Tausch mit dem Nachbarkind entfällt, die Lehrkraft prüft einige Sätze im Plenum.",
-  "sachanalyse": "Starke Passwörter\n– Ein starkes Passwort hat mindestens 12 Zeichen mit Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen [[iabda]]\n– Für jedes Konto braucht es ein eigenes Passwort [[iabda]]\n\nDaten im Internet\n– Das Internet verbindet Computer auf der ganzen Welt über Kabel und Funk [[iabnet]]\n– Die Daten, etwa Texte, Bilder und Videos, liegen auf großen Computern, den Servern [[iabnet]]\n– Bilder einer Person darf man nur mit ihrer Zustimmung veröffentlichen [[bsicy]]\n– Kinder unter 13 Jahren dürfen WhatsApp nicht nutzen, auch nicht mit Erlaubnis der Eltern [[iabwa]]\n\nSicher bleiben\n– Bei Beleidigungen im Netz hilft: nicht antworten, blockieren, Beweise sichern und Erwachsene einbeziehen [[bsicy]]\n– Kostenlose Beratung gibt es bei der Nummer gegen Kummer (116 111) und bei juuuport.de [[ksmobb]]",
+  "material": "Tafel, Kreide, 4 Magnete\nTimer\nEin Gerät ist nicht nötig.",
+  "notizen": "Plan B\n– Zeit knapp: Der Tausch mit dem Nachbarkind entfällt, die Lehrkraft prüft zwei eigene Sätze vor der Klasse.\n– Kein eigener Satz gelingt: Die Klasse erfindet einen Satz gemeinsam an der Tafel.\nErwartete Ergebnisse\n– Alle Regeln erfüllen MHBw2019gulrB! und Passwort123!. Passwort123! ist trotzdem leicht zu raten.\n– Igelsatz: ASe3kIg2rsB! (12 Zeichen). Großes I und kleines l nicht verwechseln.\nSicherheit\n– Keine echten Passwörter nennen oder aufschreiben. Die Übungspasswörter später nicht benutzen.\nOrganisation\n– Das zweite Blatt erst nach der Sicherung austeilen.",
+  "sachanalyse": "Starke Passwörter\n– Ein starkes Passwort hat mindestens 12 Zeichen mit Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen [[iabda]]\n– Für jedes Konto braucht es ein eigenes Passwort [[iabda]]\n\nZugänge und Daten schützen\n– Bei Datenspuren geht es darum, Privates und Öffentliches zu unterscheiden, Zugänge zu sichern und auch auf die Daten anderer zu achten [[iabc25 25]]\n– Betrugsmaschen und Kostenfallen in Spielen gilt es zu erkennen [[iabc25 21]]\n– Bei Anhängen, Downloads und Werbung heißt es genau hinschauen [[iabc25 22]]\n\nWo die Daten liegen\n– Das Internet verbindet Computer auf der ganzen Welt über Kabel und Funk [[iabnet]]\n– Die Daten, etwa Texte, Bilder und Videos, liegen auf großen Computern, den Servern [[iabnet]]\n– Bilder einer Person darf man nur mit ihrer Zustimmung veröffentlichen [[bsicy]]",
   "lernvoraussetzungen": "Die Kinder kennen Passwörter vom Tablet oder aus Spielen, nicht alle haben eigene Konten. Sie können Buchstaben, Ziffern und Satzzeichen unterscheiden und bis 20 zählen. Die Merksatz-Methode ist neu.",
   "lv": {
    "vw": [
@@ -270,7 +298,102 @@
    "Der Schüler kann mit Hilfe der Prüfliste richtig Beispielpasswörter prüfen.",
    "Der Schüler kann mit der Merksatz-Methode regelgerecht ein Übungspasswort aus einem Satz bilden.",
    "Der Schüler kann am Beispiel von „Passwort123!“ nachvollziehbar begründen, warum ein Passwort trotz aller Zeichenarten schwach sein kann."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Darf man das Beispiel behalten?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Zeigt MHBw2019gulrB! und fragt: „Dieses Passwort besteht alle Regeln. Nimmst du es für dein Konto?“\nFragt danach: „Und der Satz über Max: Mein Hund Bello wurde geboren? Was weiß ein Freund darüber?“",
+   "kinder": "Überlegen zu zweit: „Nein, das steht auf dem Blatt und alle kennen es.“\nFolgern: „Der Satz soll etwas sein, was nicht jeder über mich weiß.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Beispielsatz"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Übungspasswörter früh fertig sind. Die Kinder sehen, dass auch ein starkes Muster schwach wird, sobald andere es kennen. Für das Stundenziel ist das nicht nötig."
+  },
+  "vorher": [
+   {
+    "t": "Steckbriefkarte Max und Satzstreifen drucken",
+    "tage": 1
+   },
+   {
+    "t": "Beide Blätter für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Nachfragen, ob die Schule eigene Regeln zu Konten und Passwörtern hat",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Steckbrief Max",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Max, 9 Jahre. Sein Hund heißt Bello. Max ist 2016 geboren. (erfunden)",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Beispielsatz",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mein Hund Bello wurde 2019 geboren und liebt rote Bälle!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MHBw2019gulrB!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wann ist ein Passwort stark?\n1. mindestens 12 Zeichen\n2. große und kleine Buchstaben\n3. Zahlen und Sonderzeichen\n4. nicht leicht zu raten\nJedes Konto bekommt ein eigenes Passwort."
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Passwort steht für jede Sicherung, die nur so gut ist wie das Geheimnis dahinter. An ihm lässt sich zeigen, dass eine Regel erfüllt sein kann und der Schutz trotzdem versagt. Dieselbe Frage, was andere über mich erraten können, stellt sich beim Zahlenschloss und bei Antworten auf Sicherheitsfragen.",
+   "gegenwart": "Kinder in Klasse 3 melden sich an Lern-Apps, Spielen oder am Familientablet an und kennen dabei oft Namen oder Zahlenfolgen als Schlüssel. Nicht alle haben ein eigenes Konto. Alle haben aber schon erlebt, dass etwas nur ihnen gehören soll.",
+   "zukunft": "Spätestens mit eigenem Handy legen die Kinder viele Zugänge an. Die Merksatz-Methode und die Frage nach der Erratbarkeit tragen dann weiter. Später bauen Datenschutz und der Umgang mit persönlichen Angaben auf demselben Gedanken auf.",
+   "struktur": "Zwei Bedingungen wirken zusammen: Länge und Mischung der Zeichen erschweren das Durchprobieren, der fehlende Bezug zur Person erschwert das Raten. Die Merksatz-Methode verbindet beides mit Merkbarkeit. Geheim bleiben muss das Ergebnis trotzdem, sonst nützt keine Länge.",
+   "zugang": "Die Kinder werden selbst zu Ratenden und knacken das Passwort einer erfundenen Figur in wenigen Versuchen. Dass es so leicht geht, macht die Frage nach der Stärke dringlich. Niemand muss dafür etwas Eigenes preisgeben.",
+   "bildung": "Die Kinder erfahren, dass sie mit dem, was sie über sich erzählen, anderen Schlüssel in die Hand geben können. Sie erleben sich als Menschen, die ihre Daten selbst schützen, statt auf ein Verbot zu warten. Schutz wird zu etwas, das man begründen und herstellen kann.",
+   "reduktion": "Ausgewählt sind vier Merkmale und ein Bauverfahren. Verschlüsselung, Passwortmanager, zweite Anmeldestufen und Rechenzeiten beim Durchprobieren bleiben weg. „Stark“ heißt hier: die vier Regeln erfüllt und nicht leicht zu erraten. Das ist vereinfacht, denn völlige Sicherheit gibt es nicht.",
+   "lernaufgabe": "„Bau aus einem Satz ein Übungspasswort, das alle Regeln erfüllt und das man nicht so leicht errät. Zeig, dass es stimmt.“ Die Kinder müssen einen eigenen Satz finden, die Regel anwenden und das Ergebnis selbst prüfen. Daraus entsteht die Rückfrage, was andere über den Satz wissen.",
+   "methodik": "Das Raten kommt vor den Regeln, damit jede Regel eine Antwort auf ein erlebtes Problem ist. Geprüft wird zuerst an fremden Beispielen und erst dann selbst gebaut, weil beim Bauen beides zugleich zu viel wäre. Auf Geräte wird verzichtet, damit niemand in Versuchung kommt, echte Angaben einzutippen.",
+   "diff": "Alle prüfen die Falle „Passwort123!“ und bilden mindestens ein Passwort. Basis hat drei Prüfzeilen, den vorgegebenen Satz und die Kästchen. Erweitert prüft alle Zeilen und erfindet einen eigenen Satz, den das Nachbarkind nachbaut. Die Lehrkraft entscheidet beim Prüfblatt: Wer nach der zweiten Zeile sicher zählt, geht alle Zeilen durch.",
+   "schwierig": "Kinder halten die Prüfliste für den ganzen Schutz: auf die Spalte „leicht zu raten“ zeigen und fragen, was man zuerst ausprobieren würde. Kinder schreiben ganze Wörter statt Anfangsbuchstaben: das erste Wort gemeinsam abdecken bis auf den Anfang. Ein Kind will sein echtes Passwort prüfen: freundlich stoppen und erklären, dass es dann keines mehr wäre.",
+   "momente": "Beim Raten: Nutzt das Kind den Steckbrief gezielt? Beim Prüfen: Begründet es bei „Passwort123!“ mit der Erratbarkeit oder sucht es nur nach einer verletzten Regel? Beim Bauen: Übernimmt es Zahl und Satzzeichen richtig? Beim Rat an Max zeigt sich, ob ein Satz ohne Steckbriefangaben verlangt wird."
+  }
  },
  "blaetter": [
   {
@@ -278,7 +401,7 @@
    "name": "Ist das Passwort stark?",
    "s": {
     "titel": "Ist das Passwort stark?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },
@@ -317,18 +440,26 @@
        "[ja]"
       ],
       [
-       "bello",
-       "[nein]",
-       "[nein]",
-       "[nein]",
-       "[nein]",
-       "[ja]"
-      ],
-      [
        "Bello2016",
        "[nein]",
        "[ja]",
        "[ja]",
+       "[nein]",
+       "[ja]"
+      ],
+      [
+       "Passwort123!",
+       "[ja]",
+       "[ja]",
+       "[ja]",
+       "[ja]",
+       "[ja]"
+      ],
+      [
+       "bello",
+       "[nein]",
+       "[nein]",
+       "[nein]",
        "[nein]",
        "[ja]"
       ],
@@ -339,14 +470,6 @@
        "[ja]",
        "[ja]",
        "[nein]"
-      ],
-      [
-       "Passwort123!",
-       "[ja]",
-       "[ja]",
-       "[ja]",
-       "[ja]",
-       "[ja]"
       ]
      ],
      "zl": 6,

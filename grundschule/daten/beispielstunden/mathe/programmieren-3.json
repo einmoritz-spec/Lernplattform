@@ -126,22 +126,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt Waschschüssel, Wasserkrug, Seife und Handtuch in die Mitte und legt die großen Karten in falscher Reihenfolge in eine Reihe.\nLiest den Erzähltext und macht Karte für Karte nach, ohne zu lachen.\nWenn die Kinder rufen, bleibt sie mit Seifenhänden stehen: „Was habe ich falsch gemacht? Ich habe doch genau das gemacht, was da liegt.“",
+    "lehrer": "Versammelt die Kinder am Waschbecken (ohne Becken: Schüssel und Krug in der Mitte, der Krug ist der Hahn), legt Seife und Handtuch bereit und legt die großen Karten in falscher Reihenfolge in eine Reihe.\nLiest den Erzähltext und macht Karte für Karte nach, ohne zu lachen.\nWenn die Kinder rufen, bleibt sie mit Seifenhänden stehen: „Was habe ich falsch gemacht? Ich habe doch genau das gemacht, was da liegt.“",
     "kinder": "Schauen zu und lachen.\nRufen: „Erst muss Wasser!“ „Du kannst nicht abspülen, der Hahn ist zu!“\nZeigen auf die Karte, die an die falsche Stelle gekommen ist.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Waschkarten groß für den Kreis"
+      "name": "Waschkarten groß"
      },
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Erzähltext für den Einstieg"
+      "name": "Erzähltext"
      },
      {
       "typ": "frei",
-      "name": "Waschschüssel, Krug mit Wasser, Flüssigseife, Handtuch"
+      "name": "Waschbecken oder Schüssel und Krug, Flüssigseife, Handtuch"
      }
     ],
     "kommentar": "Der Fehler liegt sichtbar in der Reihenfolge, nicht in der Person. So wird klar, dass eine Anleitung genau befolgt wird."
@@ -161,17 +161,12 @@
      1
     ],
     "lehrer": "Gibt jedem Paar einen Umschlag mit den Karten ohne „Ärmel hoch“.\nSagt: „Legt von links nach rechts. Sprecht dabei: erst, dann, zuletzt.“\nGeht herum und lässt Paare mit dem Finger über die Reihe fahren.\nFragt: „Was kommt ganz am Anfang?“",
-    "kinder": "Legen die Bilder in eine Reihe und sprechen die Schritte.\nZeigen mit dem Finger und sagen: „Erst Hahn auf, dann nass.“\nPaare mit freier Zeit legen die Jackenkarten.",
+    "kinder": "Legen die Bilder in eine Reihe und sprechen die Schritte.\nZeigen mit dem Finger und sagen: „Erst Hahn auf, dann nass.“\nSchnelle Paare überlegen: „Welche zwei Bilder dürfen wir vertauschen?“",
     "medien": [
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Waschkarten für die Paare"
-     },
-     {
-      "typ": "karten",
-      "ref": "k3",
-      "name": "Jackenkarten zum Weiterdenken"
+      "name": "Waschkarten"
      },
      {
       "typ": "werkz",
@@ -196,7 +191,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Alle sieben Karten ohne „Ärmel hoch“. Wer fertig ist, legt die Jackenkarten."
+      "t": "Alle sieben Karten ohne „Ärmel hoch“. Wer fertig ist, probiert, welche zwei Bilder die Plätze tauschen dürfen."
      }
     ]
    },
@@ -266,22 +261,22 @@
      3,
      4
     ],
-    "lehrer": "Macht zwei Schritte mit Wasser vor: erst Seife, dann nass; danach erst nass, dann Seife. Fragt: „Geht beides?“\nLegt „abtrocknen“ vor „abspülen“: „Und das?“\nHält die leere Karte hoch: „Vor dem Waschen machen wir noch etwas. Zeigt es an euch.“\nGibt jedem Paar die Karte zum Malen und einen Papierstreifen zum Aufkleben.",
-    "kinder": "Beobachten und vergleichen den Schaum.\nSagen: „Vorher nass geht gut.“ „Abtrocknen kommt erst nachher.“\nSchieben die Ärmel hoch.\nMalen die Ärmelkarte, legen sie an den Anfang und kleben die Reihe auf den Streifen.",
+    "lehrer": "Macht zwei Schritte mit Wasser vor: erst Seife, dann nass; danach erst nass, dann Seife. Fragt: „Geht beides?“\nLegt „abtrocknen“ vor „abspülen“: „Und das?“ Spielt es kurz nach.\nHält die leere Karte hoch: „Vor dem Waschen machen wir noch etwas, damit unsere Pullis trocken bleiben. Zeigt es an euch.“\nGibt jedem Paar die Karte zum Malen und einen Papierstreifen zum Aufkleben.",
+    "kinder": "Beobachten und vergleichen den Schaum.\nSagen: „Vorher nass geht gut.“ „Abtrocknen kommt erst nachher.“\nSchieben die Ärmel hoch.\nMalen die Ärmelkarte, legen sie an den Anfang und sagen: „Ärmel hoch geht auch nach Hahn auf, aber vor Hände nass.“\nKleben die Reihe auf den Streifen.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Waschkarten für die Paare"
+      "name": "leere Karte „Ärmel hoch“"
      },
      {
       "typ": "frei",
-      "name": "12 Papierstreifen 15 × 90 cm, Klebestifte, Buntstifte"
+      "name": "Papierstreifen, Klebestifte, Buntstifte"
      },
      {
       "typ": "karten",
       "ref": "k5",
-      "name": "Tafelbild und Lösung"
+      "name": "Lösung"
      }
     ],
     "kommentar": "Nicht jeder Schritt ist fest. Der Vergleich zeigt, dass man manches tauschen darf und anderes nicht."
@@ -302,7 +297,7 @@
      3
     ],
     "lehrer": "Wählt mit den Kindern einen Streifen aus und hängt ihn ans Waschbecken.\nBittet zwei Kinder, einmal genau danach die Hände zu waschen, alle anderen lesen mit den Bildern mit.\nFragt: „Was passiert, wenn man die Reihenfolge ändert?“\nDaumenprobe: „Ich kann erklären, was zuerst kommt.“",
-    "kinder": "Wählen einen Streifen.\nSehen zu und sagen die Schritte mit.\nAntworten: „Dann klappt es nicht.“ „Seifenhände am Handtuch.“\nZeigen mit dem Daumen.",
+    "kinder": "Wählen einen Streifen.\nSehen zu und sagen die Schritte mit.\nAntworten: „Dann klappt es nicht.“ „Dann ist die Seife noch an den Händen.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
@@ -317,8 +312,8 @@
     "kommentar": "Die Anleitung bekommt einen echten Ort und wird später beim Waschen wieder gebraucht."
    }
   ],
-  "material": "1 Waschschüssel, 1 Krug mit lauwarmem Wasser, Flüssigseife, 2 Handtücher, 1 Waschbecken mit Platz für den Streifen\n12 Umschläge (je Paar) mit den Waschkarten, 12 Papierstreifen 15 × 90 cm, Klebestifte, Buntstifte, Klebeband",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Anleitung ist eine Folge von Schritten: Was zuerst kommt, ändert das Ergebnis, und es darf keiner fehlen.\n– Fachwörter wie Algorithmus sind hier nicht nötig. Die Kinder sagen Schritt, erst, dann, zuletzt.\nDifferenzierung\n– Basis: vier Karten und „erst, dann, zuletzt“ mit den Fingern. Erweitert: eine Karte weglassen lassen, Jackenkarten.\n– Alle spielen und sagen an.\nSicherheit\n– Nasse Stellen am Boden sofort wischen. Seife nicht in Augen oder Mund.\n– Kinder mit empfindlicher Haut spielen trocken oder waschen nur mit Wasser.\nWenn die Zeit knapp wird\n– Die Streifen erst am Folgetag kleben, heute nur eine Reihe an der Tafel legen.",
+  "material": "Waschbecken oder 1 Waschschüssel mit 1 Krug lauwarmem Wasser, Flüssigseife, 2 Handtücher\n12 Umschläge mit Waschkarten, 12 Papierstreifen 15 × 90 cm\nKlebestifte, Buntstifte, Klebeband\nFür die Reserve 1 Jacke mit Reißverschluss",
+  "notizen": "Plan B\n– Zeit knapp: Die Streifen am Folgetag kleben, heute eine Reihe an der Tafel legen.\n– Kein Becken: Schüssel und Krug, der Krug ist der Hahn.\nErwartete Ergebnisse\n– Hahn auf, Hände nass, Seife, reiben, abspülen, Hahn zu, abtrocknen; „Ärmel hoch“ vor „Hände nass“.\nSicherheit\n– Nasse Stellen am Boden sofort wischen. Seife nicht in Augen oder Mund.\n– Kinder mit empfindlicher Haut spielen trocken oder waschen nur mit Wasser.\nOrganisation\n– Wasser nur am Lehrerplatz, die Paare spielen trocken.",
   "sachanalyse": "Schritt für Schritt\n– Eine ausführbare Vorschrift aus eindeutigen Schritten führt nach endlicher Zeit zu einem Ergebnis, das ist ein Algorithmus [[giprim]]\n– Spielregeln und Bauanleitungen sind Algorithmen aus dem Alltag der Kinder [[giprim]]\n– Beim Abarbeiten werden Anweisungen nacheinander ausgeführt [[pkedform 5]]\nAnschluss an den Alltag\n– Wenn Kinder erste Erfahrungen mit Algorithmen mit dem Alltag verknüpfen, kann das eine Grundlage für formalere Algorithmen sein [[pkdinfsteck 1]]\n– Als Einstieg bietet sich ein Ablauf aus dem Alltag an [[pkdinfsteck 1]]\n– Auch tägliche Rituale in der Schule lassen sich als Folge von Anweisungen darstellen [[pkedform 7]]",
   "lernvoraussetzungen": "Die Kinder waschen sich im Schulalltag die Hände und folgen kurzen mündlichen Aufträgen. Lesen wird nicht vorausgesetzt, die Karten werden vorgelesen und haben Bilder.",
   "lv": {
@@ -360,7 +355,7 @@
      "art": "diff"
     },
     {
-     "t": "weggelassene Karte und zweiter Ablauf für schnelle Kinder",
+     "t": "weggelassene Karte und Suche nach vertauschbaren Schritten für schnelle Kinder",
      "art": "diff"
     },
     {
@@ -381,7 +376,7 @@
   },
   "vorher": [
    {
-    "t": "Waschkarten und Jackenkarten drucken, schneiden und in 12 Umschläge sortieren",
+    "t": "Waschkarten drucken, schneiden und in 12 Umschläge sortieren, die Karte „Ärmel hoch“ extra legen; große Karten und Jackenkarten drucken",
     "tage": 1
    },
    {
@@ -389,7 +384,7 @@
     "tage": 1
    },
    {
-    "t": "Waschschüssel, Krug und Handtuch bereitstellen, falsche Reihenfolge einmal durchspielen und ausprobieren, wie die Flüssigseife auf trockenen und auf nassen Händen schäumt",
+    "t": "Waschbecken, Seife und Handtuch bereitstellen (ohne Becken: Krug und Schüssel), die falsche Reihenfolge einmal durchspielen und das Schäumen auf trockenen und nassen Händen ausprobieren",
     "tage": 0
    }
   ],
@@ -453,11 +448,6 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Ärmel hoch",
-      "r": "",
-      "bild": "malen"
-     },
-     {
       "v": "Hahn auf",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h22c8 0 10 4 10 12h-8c0-4-2-5-6-5H10z'/><path d='M22 14V7M15 7h14'/><path d='M36 33c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M42 44c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M30 46c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/></g></svg>"
@@ -496,26 +486,26 @@
    },
    {
     "id": "k3",
-    "name": "Jackenkarten zum Weiterdenken",
+    "name": "Jackenkarten für die Reserve",
     "art": "karten",
-    "gr": "klein",
-    "stufe": "erw",
-    "saetze": 6,
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
     "liste": [
      {
       "v": "Jacke nehmen",
       "r": "",
-      "bild": "malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 10L8 20l6 12 6-3v27h24V29l6 3 6-12-14-10c-3 8-17 8-20 0z'/></g></svg>"
      },
      {
-      "v": "Arme in die Ärmel",
+      "v": "Arme rein",
       "r": "",
-      "bild": "malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 10L8 20l6 12 6-3v27h24V29l6 3 6-12-14-10c-3 8-17 8-20 0z'/><path d='M2 42l14-12M9 29l7 1-1 7M62 42L48 30M55 29l-7 1 1 7'/></g></svg>"
      },
      {
-      "v": "Reißverschluss zu",
+      "v": "Zipper zu",
       "r": "",
-      "bild": "malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 6L28 58M46 6L36 58M22 30h6M36 30h6M24 40h6M34 40h6M26 50h5M33 50h5M32 28V8M25 15l7-8 7 8'/></g></svg>"
      },
      {
       "v": "fertig",
@@ -528,13 +518,13 @@
     "id": "k4",
     "name": "Erzähltext für den Einstieg",
     "art": "text",
-    "text": "„Heute bin ich eine Waschmaschine für Hände. Ich mache genau das, was auf den Karten steht, und genau in dieser Reihenfolge.“\nFalsche Reihenfolge zum Vormachen: abtrocknen, Hahn auf, Seife, Hände nass, reiben, Hahn zu, abspülen.\nDie Lehrkraft macht jeden Schritt wirklich: Sie trocknet trockene Hände, gibt Seife auf die trockene Hand, will am Ende bei zugedrehtem Hahn abspülen und hält die Seifenhände ratlos hoch."
+    "text": "„Heute bin ich eine Waschmaschine für Hände. Ich mache genau das, was auf den Karten steht, und genau in dieser Reihenfolge.“\n\nFalsche Reihenfolge zum Vormachen: abtrocknen, Hahn auf, Seife, Hände nass, reiben, Hahn zu, abspülen.\nJeden Schritt wirklich tun: trockene Hände abtrocknen, Seife auf die trockene Hand geben, am Ende bei zugedrehtem Hahn abspülen wollen und die Seifenhände ratlos hochhalten."
    },
    {
     "id": "k5",
     "name": "Tafelbild und Lösung",
     "art": "text",
-    "text": "So waschen wir die Hände:\nÄrmel hoch, Hahn auf, Hände nass, (Hahn zu), Seife, reiben, (Hahn auf), abspülen, Hahn zu, abtrocknen.\n\nBasisfolge mit vier Karten: Hände nass, Seife, abspülen, abtrocknen.\nTauschen geht bei „Hahn zu“ und „Hahn auf“ rund um das Reiben. „abtrocknen“ darf nie vor „abspülen“ stehen."
+    "text": "So waschen wir die Hände:\nÄrmel hoch, Hahn auf, Hände nass, Seife, reiben, abspülen, Hahn zu, abtrocknen.\n\nWer beim Einseifen das Wasser zudreht: nach „Hände nass“ kommt „Hahn zu“, nach „reiben“ braucht es noch einmal „Hahn auf“. Die zweite Karte dazu malen.\n\nBasisfolge mit vier Karten: Hände nass, Seife, abspülen, abtrocknen.\nTauschen geht: „Ärmel hoch“ und „Hahn auf“.\nTauschen geht nicht: „abtrocknen“ vor „abspülen“."
    }
   ],
   "ziele": [
@@ -542,7 +532,48 @@
    "Der Schüler kann am Becken beim Trockenspiel genau nach den Karten eine Anleitung eines anderen Paares ausführen.",
    "Der Schüler kann an zwei Schritten der eigenen Folge mit den Wörtern „vorher“ oder „nachher“ das Tauschen begründen.",
    "Der Schüler kann auf der freien Karte mit einem Bild einen fehlenden Schritt ergänzen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Jacken-Maschine",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt die vier Jackenkarten falsch hin: Zipper zu, Jacke nehmen, Arme rein, fertig.\nZieht die Jacke genau danach an und fragt: „Was muss ich tauschen? Warum?“",
+   "kinder": "Rufen „Stopp!“ und legen die Karten um.\nSagen: „Erst die Arme rein, dann der Zipper.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Jackenkarten"
+    },
+    {
+     "typ": "frei",
+     "name": "1 Jacke mit Reißverschluss"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Streifen früh kleben. Die Kinder übertragen die Frage, was zuerst kommen muss, auf einen neuen Ablauf."
+  },
+  "dida": {
+   "exemplar": "Händewaschen ist ein Ablauf, den jedes Kind im Körper hat und doch selten in Schritten ausspricht. An ihm erleben die Kinder, was für jede Anleitung gilt: Sie wird Schritt für Schritt befolgt, die Reihenfolge ändert das Ergebnis und ein fehlender Schritt fällt erst beim Ausführen auf.",
+   "gegenwart": "Erstklässler waschen mehrmals am Schultag die Hände, vor dem Frühstück und nach der Toilette. Das Schild, das in der Stunde entsteht, hängt an dem Becken, das sie selbst benutzen, und wird dort gelesen, ohne dass sie schon lesen können müssen.",
+   "zukunft": "Aus Bildern in einer Reihe werden später aufgeschriebene Anleitungen, Rechenwege und Programme mit Befehlen. Wer früh gefragt hat, ob zwei Schritte tauschen dürfen, unterscheidet später zwischen festen und freien Reihenfolgen, etwa beim Rechnen.",
+   "struktur": "Die Schritte hängen voneinander ab: Ohne Wasser kein Abspülen, ohne Seife kein Schaum, abgetrocknet wird zuletzt. Andere Schritte sind voneinander unabhängig, etwa Ärmel hochschieben und Hahn aufdrehen. Die Anleitung ist eine Reihe, die diese Abhängigkeiten einhält.",
+   "zugang": "Die Lehrkraft befolgt eine falsche Reihenfolge ernsthaft und steht am Ende mit Seifenhänden da. Das ist komisch und zugleich ein Rätsel, denn sie hat ja alles richtig nach Karte gemacht. Daraus entsteht die Frage, ob die Karten richtig liegen.",
+   "reduktion": "Es gibt acht Schritte in einer einfachen Reihe, ohne Wiederholung und ohne „wenn“. Die gründliche Waschdauer und Zwischenräume der Finger stecken im Schritt „reiben“. Fachwörter wie Algorithmus fallen nicht, weil Schritt, erst, dann und zuletzt dieselbe Sache für diese Klasse treffen.",
+   "methodik": "Erst sehen die Kinder den Fehler, dann legen sie selbst, dann prüft ein anderes Paar durch Nachspielen. Trocken in der Luft zu waschen lässt alle gleichzeitig üben und braucht kein Wasser an zwölf Plätzen. Bildkarten sind verschiebbar, ein Malblatt mit Nummern wäre es nicht.",
+   "diff": "Alle legen, spielen und sagen an. Basis hat die vier Karten Hände nass, Seife, abspülen und abtrocknen und zählt die Schritte an den Fingern. Erweitert hat sieben Karten und lässt heimlich eine weg. Die Lehrkraft entscheidet beim Austeilen und gibt weitere Karten dazu, sobald vier sicher liegen.",
+   "schwierig": "Beim Nachspielen wird ein fehlender Schritt stillschweigend ergänzt: Das Paar zeigt auf jede Karte und spielt erst dann. Manche finden jede Reihenfolge richtig: zwei Karten tauschen und sofort nachspielen. Die Karten liegen von rechts nach links: Ein Punkt am linken Tischrand markiert den Anfang."
+  }
  },
  "blaetter": []
 }

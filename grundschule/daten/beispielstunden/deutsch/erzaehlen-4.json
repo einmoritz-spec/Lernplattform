@@ -115,21 +115,23 @@
   ],
   "phasen": [
    {
-    "phase": "Aktivierungsphase: Zweimal dieselbe Geschichte",
+    "phase": "Aktivierungsphase: Mitten im Satz angehalten",
     "min": 10,
     "soz": [
-     "kl"
+     "kl",
+     "pa"
     ],
     "ort": "Halbkreis",
     "methoden": [
+     "Erzählen",
      "Vormachen",
      "Think-Pair-Share"
     ],
     "tz": [
      2
     ],
-    "lehrer": "Erzählt die Begebenheit „Die Gans am Gartentor“ zuerst leiernd, mit Blick auf den Boden und ohne Pause.\nErzählt sie gleich noch einmal lebendig: Blick in die Runde, leise am Tor, Pause vor „Und dann“.\nFragt: „Es waren dieselben Wörter. Was war anders?“ Lässt erst still denken, dann zu zweit flüstern.\nHält an der Tafel fest: Stimme, Blick, Pause.\nKündigt an: „Am Ende erzählt ihr in unserem Erzählcafé.“",
-    "kinder": "Hören beide Fassungen.\nDenken nach, flüstern zu zweit und vergleichen: „Beim zweiten Mal hast du uns angeschaut.“, „Vor dem Schluss war es still, da wollte ich wissen, was kommt.“\nNennen Stimme, Blick und Pause.",
+    "lehrer": "Erzählt „Die Gans am Gartentor“ lebendig, bricht nach „Und dann“ ab und schweigt.\nFragt: „Was habt ihr gerade gemacht? Was habe ich gemacht, damit ihr so wartet?“ Lässt erst still denken, dann zu zweit flüstern.\nHält an der Tafel fest: Stimme, Blick, Pause.\nLässt jedes Paar den Höhepunktsatz auf seine Art sprechen: „Und dann riss sie die Augen auf!“\nErzählt zu Ende und kündigt an: „Am Ende erzählt ihr in unserem Erzählcafé.“",
+    "kinder": "Hören zu und warten auf den Schluss: „Weiter!“\nDenken nach und flüstern: „Du wurdest ganz leise.“, „Du hast uns angeschaut und nichts gesagt.“\nNennen Stimme, Blick und Pause.\nSprechen den Satz nacheinander zu zweit, einmal mit und einmal ohne Pause, und sagen, was spannender klang.",
     "medien": [
      {
       "typ": "karten",
@@ -142,8 +144,8 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Gleicher Wortlaut, andere Wirkung: So wird sichtbar, dass Gestaltung zum Erzählen gehört und lernbar ist.",
-    "kommentarAp": "Die Lehrkraft erzählt etwas Eigenes und macht sich selbst zum ersten Gast. Das lädt ein."
+    "kommentar": "Die abgebrochene Geschichte macht am eigenen Warten spürbar, was Pause und Stimme bewirken. Das sofortige Ausprobieren zeigt, dass jedes Kind das kann.",
+    "kommentarAp": "Eine Geschichte mit offenem Schluss lädt alle ein, auch Kinder, die sich selten melden. Den Satz probieren alle nur zu zweit aus."
    },
    {
     "phase": "Planungsphase: Meine drei Erzählbilder",
@@ -169,16 +171,16 @@
       "name": "Erzählbilder-Karten"
      },
      {
-      "typ": "frei",
-      "name": "Interviewzettel, Buntstifte, rote Klebepunkte"
-     },
-     {
       "typ": "karten",
       "ref": "k3",
-      "name": "Frag nach: Interviewkarte"
+      "name": "Interviewkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Interviewzettel, Buntstifte, rote Klebepunkte"
      }
     ],
-    "kommentar": "Bilder statt Text verhindern das Aufsagen. Das Kind muss die Sätze beim Erzählen selbst bilden und macht die Geschichte so zu seiner eigenen.",
+    "kommentar": "Bilder statt Text verhindern das Aufsagen. Das Kind bildet die Sätze beim Erzählen selbst und macht die Geschichte so zu seiner eigenen.",
     "kommentarAp": "Wer zu Hause nichts erfragen konnte, wählt eine Begebenheit eines Erwachsenen der Schule. Niemand steht ohne Stoff da.",
     "auftrag": [
      "15 Minuten",
@@ -228,13 +230,9 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
-     },
-     {
-      "typ": "frei",
-      "name": "Erzählbilder"
      }
     ],
-    "kommentar": "Ein Lob und ein Tipp zu nur zwei Dingen halten die Rückmeldung handhabbar. Die sofortige Wiederholung macht sie wirksam.",
+    "kommentar": "Die Rückmeldung betrifft nur Stimme oder Blick und wird sofort an der Höhepunktstelle ausprobiert. So bleibt sie nicht bei „gut“.",
     "kommentarAp": "Die kleine Gruppe ist der geschützte Übungsraum vor dem Auftritt.",
     "auftrag": [
      "20 Minuten",
@@ -275,7 +273,7 @@
       "name": "Tischschilder 1 bis 6, Wasser, Becher"
      }
     ],
-    "kommentar": "Kurze Bewegung vor dem Auftritt und ein echter Rahmen für echte Zuhörer.",
+    "kommentar": "Die kurze Bewegung liegt zwischen Probe und Auftritt. Der gedeckte Tisch zeigt, dass gleich echte Zuhörende kommen.",
     "kommentarAp": "Wer Gäste empfängt, gibt dem Anlass Gewicht."
    },
    {
@@ -312,7 +310,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Echte Zuhörer geben dem Erzählen einen Anlass. Die Gegenerinnerung zeigt, dass die Geschichte angekommen ist.",
+    "kommentar": "Am Café-Tisch erzählt die Hälfte der Kinder gleichzeitig und doch jedes vor echten Zuhörenden. Die Gegenerinnerung zeigt, dass die Geschichte angekommen ist.",
     "kommentarAp": "Alle erzählen am kleinen Tisch statt vor der ganzen Klasse. Die Gäste erleben die Kinder als Gastgeber.",
     "auftrag": [
      "30 Minuten",
@@ -363,12 +361,12 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Rückschau verbindet die Wirkung (Stille, Nachfragen) wieder mit Stimme, Blick und Pause.",
+    "kommentar": "Die Rückschau verbindet die Wirkung, die Gäste und Kinder erlebt haben, wieder mit Stimme, Blick und Pause.",
     "kommentarAp": "Der Dank und die Stimmen der Gäste schließen den Anlass wertschätzend ab."
    }
   ],
-  "material": "Je Kind: Interviewzettel (Hausaufgabe), Buntstifte, 1 roter Klebepunkt und 2 Punkte für die Zielscheibe\n6 Tische mit Tischschild 1 bis 6, Wasser, 40 Becher\nTimer, leiser Gong, Plakat mit Zielscheibe (zwei Felder)",
-  "notizen": "Didaktischer Schwerpunkt\n– Aus Gehörtem wird Eigenes, wenn das Kind auswählt, den Höhepunkt setzt und mit Stimme, Blick und Pause erzählt statt aufzusagen.\n– Die Geschichten werden nirgends ausgeschrieben. Die drei Bilder sind Gedächtnisstütze, kein Text.\nDifferenzierung\n– Basis: fest geübter Anfangs- und Schlusssatz, Bilder liegen beim Erzählen vor dem Kind.\n– Erweitert: Ich-Form, wörtliche Rede, Gastgeberamt mit Überleitungen.\n– Kinder mit wenig Deutsch dürfen die Begebenheit in der Familiensprache erfragen und auf Deutsch mit den Bildern kurz erzählen.\nBefragen und Weitererzählen\n– Weitererzählt wird nur, was die befragte Person erlaubt. Erfundenes ist in Ordnung, wenn es niemanden bloßstellt.\n– Die Lehrkraft sieht die Interviewzettel vorher durch und spricht heikle Themen mit dem Kind allein an.\nWenn die Zeit knapp wird\n– Probe nur zwei Runden je Gruppe und im Café nur eine Runde mit je einem Kind als Erzähler pro Tisch, die anderen erzählen in der nächsten Stunde.",
+  "material": "Je Kind: 1 Interviewzettel mit den Stichwörtern (Hausaufgabe), Buntstifte, 1 roter Klebepunkt, 2 Punkte für die Zielscheibe\n6 Tische mit Schild 1 bis 6, Wasser, 40 Becher\nTimer, leiser Gong\n1 Plakat mit Zielscheibe (zwei Felder: Pause, Blick)",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Proberunden; im Café erzählt je Tisch ein Kind, die anderen in der nächsten Stunde.\n– Weniger Gäste als Tische: Ein Tisch hat nur Kindergäste.\nErwartete Ergebnisse\n– Freies Erzählen von etwa 2 bis 3 Minuten mit hörbarer Pause vor dem Höhepunkt.\nOrganisation und Schutz\n– Weitererzählt wird nur, was die befragte Person erlaubt.\n– Die Interviewzettel vorher durchsehen und heikle Themen mit dem Kind allein besprechen.\n– Niemand muss Privates erzählen: Eine Begebenheit einer Person aus der Schule geht immer.\n– Die drei Bilder sind Gedächtnisstütze. Die Geschichten werden nicht ausgeschrieben.",
   "sachanalyse": "Nacherzählen und gestalten\n– Nacherzählen wurde kritisiert, wenn es nur Wiedergabe sein soll und die eigene Beteiligung ausschließt [[spin10 199]]\n– Wer von einer Geschichte berührt ist, hat oft das Bedürfnis, sie zu erzählen [[spin10 199]]\n– Eine lustige Geschichte klingt anders als eine unheimliche, Stimme, Blick und Pausen tragen die Wirkung [[spin10 200]]\n– Verkleidung kann helfen, in die Rolle des Erzählens zu finden [[spin10 200]]\nWorauf Erzählen beruht\n– Erfahrungshaftigkeit meint, in eine erzählte Welt einzutauchen, als wäre es die eigene [[dehn15 12–13]]\n– Beim Vergleichen „Das ist wie …, das ist anders als …“ wird der Vorrat an Geschichten bewusst [[dehn15 14–17]]\n– Die Höhepunkterzählung wird in der Schule oft in fünf Stufen beschrieben, von der Orientierung bis zur Coda [[dehn15 15–16]]\n– Erzählen braucht eine echte Situation statt eines bloßen Rituals [[dehn15 14]]\nDie Rolle der Erwachsenen\n– Die Fantasie braucht wie ein Muskel Training, innere Bilder werden zu Worten, Gestik und Mimik [[wardetzky09 322–323]]\n– Erzählen gehört als tägliche Erfahrung in die Grundschule, Lehrkräfte sollten gut erzählen können [[wardetzky09 320–321]]",
   "lernvoraussetzungen": "Die Kinder haben zu Hause oder bei einem Erwachsenen eine kurze Begebenheit erfragt und in Stichwörtern notiert. Sie kennen Lob und Tipp aus Gesprächen und können zu dritt mit Rollen arbeiten.",
   "lv": {
@@ -456,7 +454,7 @@
     "id": "k1",
     "name": "Die Gans am Gartentor",
     "art": "text",
-    "text": "Als ich sieben war, sollte ich bei Frau Krause nebenan Eier holen.\nHinter ihrem Tor stand ihre Gans. Ich dachte: Die schläft.\nIch drückte ganz langsam die Klinke herunter.\nUnd dann (Pause) riss sie die Augen auf und fauchte: „Chhhh!“\nIch bin auf die Mauer geklettert und habe gerufen, bis Frau Krause kam.\nSie hat gelacht. Die Eier habe ich trotzdem bekommen."
+    "text": "Als ich sieben war, sollte ich bei Frau Krause nebenan Eier holen.\nHinter ihrem Tor stand ihre Gans. Ich dachte: Die schläft.\nIch drückte ganz langsam die Klinke herunter.\nUnd dann (hier abbrechen und schweigen)\nriss sie die Augen auf und fauchte: „Chhhh!“\nIch bin auf die Mauer geklettert und habe gerufen, bis Frau Krause kam.\nSie hat gelacht. Die Eier habe ich trotzdem bekommen.\n\nErfundenes Beispiel. Wer mag, erzählt stattdessen ein eigenes Erlebnis mit einem klaren Höhepunkt."
    },
    {
     "id": "k2",
@@ -492,7 +490,7 @@
     "saetze": 24,
     "liste": [
      {
-      "v": "Frag nach: Wann und wo war das? Wer war dabei? Was ist passiert? Was war am spannendsten? Darf ich das weitererzählen?",
+      "v": "Wann und wo? Wer war dabei? Was geschah? Was war am spannendsten? Darf ich es weitererzählen?",
       "r": "",
       "bild": "zeichen:fragen"
      }
@@ -545,7 +543,43 @@
    "Die Schülerinnen und Schüler können an der selbst gewählten Höhepunktstelle deutlich hörbar die Stimme, eine Pause und den Blick einsetzen.",
    "Die Schülerinnen und Schüler können in der Probe zu dritt mit einem Lob und einem Tipp Rückmeldung zu Stimme und Blick geben.",
    "Die Schülerinnen und Schüler können im Erzählcafé höflich und zum Gehörten passend eine eigene Erinnerung oder einen Eindruck mitteilen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Pause wandert",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erzählen",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Erzähle nur deinen Höhepunkt zweimal. Setze die Pause jedes Mal vor einen anderen Satz. Dein Gegenüber sagt, wo es gespannter war und warum.“\nFragt zum Schluss: „Was passiert, wenn man überall Pausen macht?“",
+   "kinder": "Erzählen die Stelle zweimal, vergleichen und begründen, zum Beispiel „Vor dem Fauchen wusste ich noch nicht, was kommt. Danach war es zu spät.“\nBeantworten die Schlussfrage: „Dann merkt man die wichtige Pause nicht mehr.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Erzählbilder"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Café früher endet. Die Kinder prüfen, dass die Wirkung an der Stelle der Pause hängt und nicht am Pausemachen an sich."
+  },
+  "dida": {
+   "exemplar": "Eine Begebenheit, die in keinem Buch steht, lebt nur, solange jemand sie erzählt. Daran zeigt sich, was mündliches Erzählen vom Berichten unterscheidet: Die erzählende Person wählt aus, setzt einen Höhepunkt und führt die Zuhörenden mit Stimme, Blick und Pause. Das gilt für Familiengeschichten ebenso wie für Sagen aus dem Ort.",
+   "gegenwart": "Viertklässler sehen viele fertig geschnittene Geschichten und haben seltener Gelegenheit, selbst eine Runde zum Zuhören zu bringen. Dass Erwachsene in ihrem Umfeld Erlebtes haben, das sie noch nicht kennen, ist für manche eine Entdeckung. Bei Vorträgen in der Schule stehen sie vor derselben Frage, wie man Zuhörende hält.",
+   "zukunft": "Frei nach Bildern oder Stichpunkten zu sprechen, brauchen die Kinder ab Klasse 5 bei Referaten in vielen Fächern. Der bewusst gesetzte Höhepunkt kehrt beim Schreiben von Erzählungen wieder, Rückmeldung zu einem benannten Merkmal in jeder Überarbeitung.",
+   "struktur": "Aus dem Gehörten wird eine eigene Erzählung, weil das Kind drei Momente auswählt und gewichtet. Der Höhepunkt bestimmt, was vorher gesagt werden muss und wo die Pause liegt. Stimme und Blick wirken nur zusammen mit diesem Aufbau, und erst die Zuhörenden zeigen durch Stille oder Nachfragen, ob es gelungen ist.",
+   "zugang": "Die Gans-Geschichte bricht genau dort ab, wo alle den Schluss hören wollen. Aus diesem Ärger entsteht die Frage, womit man Zuhörende festhält. Die eigene Begebenheit ist selbst erfragt und damit etwas, das kein anderes Kind kennt, die angekündigten Gäste machen den Auftritt ernst.",
+   "reduktion": "Von den Gestaltungsmitteln bleiben drei: Stimme, Blick, Pause. Gestik und Mimik kommen nur für sichere Kinder hinzu. Die Höhepunktgeschichte ist eine Form unter mehreren; sie wird hier gewählt, weil sich an ihr die Pause begründen lässt, und nicht als einzig richtige Art zu erzählen ausgegeben.",
+   "methodik": "Geprobt wird in Dreiergruppen, damit eine Person auf die Stimme und eine auf den Blick achten kann. Das Café mit kleinen Tischen ersetzt den Vortrag vor der Klasse: Sechs Kinder erzählen zugleich, und niemand wartet zwanzig Auftritte ab. Ein ausgeschriebener Text wird nicht verlangt, er verführt zum Aufsagen.",
+   "diff": "Alle malen drei Bilder, proben und erzählen am Café-Tisch. Die Basis übt Anfangs- und Schlusssatz fest und lässt die Bilder liegen. Wer sicher ist, wechselt in die Ich-Form, baut wörtliche Rede ein und leitet als Gastgeber über. In der zweiten Proberunde entscheidet die Lehrkraft: Wer ohne Blick auf die Bilder erzählt, bekommt die Ich-Form angeboten.",
+   "schwierig": "Kinder lernen ihre Sätze auswendig und geraten aus dem Takt; sie schauen auf das nächste Bild und sagen es neu. Der Höhepunkt wird überhastet; der rote Punkt wird mit dem Finger berührt, und erst dann geht es weiter. In der Rückmeldung fällt nur „war gut“; die Karte verlangt den Satz mit der Stelle."
+  }
  },
  "blaetter": []
 }

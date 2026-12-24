@@ -9,15 +9,15 @@
   "schulgarten/gartenjahr-klima"
  ],
  "plan": {
-  "grobziel": "Einen fairen Versuch zur Wirkung von Bewuchs durchführen, protokollieren und eine gärtnerische Maßnahme ableiten",
+  "grobziel": "Die Funktion einer begrünten Wand mit einem fairen Vergleich untersuchen und benennen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th26-sg-4",
-    "t": "Experimente zur Pflanzenentwicklung (z. B. Wachstumsbedingungen) durchführen und protokollieren sowie aus ihren Erkenntnissen gärtnerische Maßnahmen ableiten und umsetzen"
+    "id": "th26-sg-2",
+    "t": "vielseitige Gartenelemente (Wiese, Hecke, Totholzhaufen, Trockensteinmauer etc.) und deren Funktion benennen"
    }
   },
   "kinderziel": "Heute messen wir, ob Blätter eine Wand kühler halten, und empfehlen eine Kletterpflanze.",
@@ -118,12 +118,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Foto Efeu an einer Wand"
+      "name": "Foto einer Wand mit Efeu"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Behauptung und Tafelbild"
+      "name": "Behauptung"
      }
     ],
     "kommentar": "Eine pointierte Behauptung verlangt eine Prüfung statt eine Meinung. Die Abstimmung wird am Ende neu gestellt."
@@ -324,7 +324,12 @@
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Lösungen für die Lehrkraft"
+      "name": "Lösungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fotos: Wurzeln und Scheiben"
      }
     ],
     "kommentar": "Aus Messwerten wird eine Entscheidung. Der Blick auf die Grenzen des Modells verhindert zu große Schlüsse.",
@@ -355,19 +360,23 @@
      4
     ],
     "lehrer": "Stellt die Behauptung erneut: „Efeu ist wie eine Klimaanlage.“\nFragt: „Was sagen unsere Werte? Waren alle Gruppen gleich?“\nVerbessert gemeinsam den Satz: „Bewuchs kann … ausgleichen.“\nFragt: „Was müssten wir noch messen, zum Beispiel an kalten Tagen?“",
-    "kinder": "Stimmen erneut ab und begründen mit Zahlen.\nVergleichen die größten Unterschiede der Gruppen.\nFormulieren den verbesserten Satz.\nSchlagen neue Messungen vor.",
+    "kinder": "Stimmen erneut ab und begründen mit Zahlen.\nVergleichen die größten Unterschiede der Gruppen.\nFormulieren den verbesserten Satz und schreiben ihn auf.\nSchlagen neue Messungen vor.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Behauptung und Tafelbild"
+      "name": "Behauptung"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Ein verbesserter Satz ist genauer als Ja oder Nein. Unterschiedliche Gruppenwerte zeigen, dass man Messungen wiederholt."
    }
   ],
-  "material": "Je Gruppe (6): 2 gleiche Milchkartons (oben geöffnet) mit dunklem Papier und Gummiband, 2 Thermometer (ohne Quecksilber), 1 Messbecher, 1 Uhr, große Blätter (z. B. Ahorn, Hasel), 2 Gummiringe\nWasser aus dem Hahn in einem Eimer (gleiche Wärme für alle)\nFoto von Efeu an einer Wand, Becherlupen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bewuchs gleicht Temperaturen aus. Zeigen lässt sich das nur mit einem fairen Vergleich.\n– Kletterarten und Pflanzen setzen stehen nicht im Mittelpunkt.\nWetter\n– Nur an einem sonnigen Tag. Ist es bewölkt, wird die Stunde verschoben. Werte werden nie erfunden.\nWandmessung\n– Gibt es eine bewachsene und eine kahle Wand gleicher Himmelsrichtung, messen zwei Gruppen dort, Thermometer gleich hoch.\nDifferenzierung\n– Basis: eine Messstelle, eine Linie, zwei Pflanzen zur Wahl.\n– Erweitert: Unterschiede berechnen, Fehlerquellen, vier Pflanzen, Grenzen des Modells.\nSicherheit\n– Efeu und Blauregen sind giftig: nur ansehen, nichts in den Mund, Hände waschen.\n– Sonnenschutz und Trinken, nicht in die Sonne schauen. Zerbrochene Thermometer meldet man sofort.\nWenn die Zeit knapp wird\n– Nur bis 20 Minuten messen, die Pflanzentabelle gemeinsam lesen.",
+  "material": "Je Gruppe (6): 2 gleiche Milchkartons (oben offen) mit dunklem Papier, 2 Gummiringe, 2 Thermometer ohne Quecksilber, 1 Messbecher, 1 Uhr, große Blätter (z. B. Ahorn, Hasel)\nEin Eimer Leitungswasser für alle\nFoto einer Wand mit Efeu, Becherlupen",
+  "notizen": "Plan B\n– Zeit knapp: nur bis 20 Minuten messen, Pflanzentabelle gemeinsam lesen.\n– Keine Sonne: Stunde verschieben. Werte nie erfinden.\nErwartetes Ergebnis\n– Der Karton mit Blättern erwärmt sich langsamer. Die Gruppen weichen voneinander ab. Zeigt eine Gruppe nichts, Aufbau prüfen und als Ergebnis stehen lassen.\nOrganisation\n– Gibt es eine bewachsene und eine kahle Wand gleicher Himmelsrichtung, messen zwei Gruppen zusätzlich dort in gleicher Höhe.\n– Vor echtem Pflanzen den Hausmeister oder Schulträger fragen, ob die Wand es verträgt.\nSicherheit\n– Efeu und Blauregen sind giftig: nur ansehen, Hände waschen.\n– Sonnenschutz und Trinken. Nicht in die Sonne schauen. Zerbrochene Thermometer sofort melden.",
   "sachanalyse": "Was Bewuchs bewirkt\n– Die Wirkung auf das Klima an der Wand lässt sich durch Messen an bewachsener und kahler Wand untersuchen, sie gleicht aus [[lkb 108]]\n– Begrünte Wände sind auch Lebensräume für Tiere [[lkb 108]]\n– Kletterpflanzen können kahle Wände lebendig machen [[lkb 107]]\n– Gegen heiße Sommer hilft im Garten auch Schatten durch Bäume und Sträucher [[nabkg]]\nPflanzen für die Wand\n– Efeu (bis 25 m) und Jungfernrebe (bis 10 m) klettern als Haftkletterer ohne Kletterhilfe [[lkb 110]]\n– Hopfen (bis 10 m) und Blauregen (bis 30 m) winden und brauchen ein Gerüst [[lkb 110]]\n– Efeu hält mit Haftwurzeln, die Jungfernrebe mit Haftscheiben [[lkb 108]]\n– Kletterpflanzen wachsen meist sehr schnell [[lkb 107]]",
   "lernvoraussetzungen": "Die Kinder können Thermometer ablesen, Werte in Tabellen eintragen und in einfachen Diagrammen lesen. Sie haben schon Versuche beschrieben.",
   "lv": {
@@ -431,11 +440,15 @@
   ],
   "vorher": [
    {
-    "t": "Ausprobieren: Zwei umwickelte Kartons mit 500 ml Wasser in voller Sonne. Nach 30 Minuten muss der Karton mit Blättern mindestens 2 Grad kühler sein. Sonst dichter umwickeln oder an einem sonnigeren Tag messen.",
+    "t": "Probelauf: zwei Kartons mit 500 ml Wasser in voller Sonne. Nach 30 Minuten sollte der Karton mit Blättern deutlich kühler sein (etwa 2 Grad). Sonst dichter umwickeln",
     "tage": 5
    },
    {
-    "t": "12 Kartons mit dunklem Papier bekleben, Thermometer zählen",
+    "t": "Ein Foto einer mit Efeu bewachsenen Wand groß ausdrucken",
+    "tage": 2
+   },
+   {
+    "t": "12 Kartons mit dunklem Papier bekleben, Thermometer prüfen: Zeigen alle im selben Wasser dasselbe?",
     "tage": 2
    },
    {
@@ -443,7 +456,7 @@
     "tage": 1
    },
    {
-    "t": "Frische große Blätter von ungiftigen Sträuchern schneiden",
+    "t": "Große Blätter von ungiftigen Sträuchern schneiden",
     "tage": 0
    }
   ],
@@ -510,8 +523,69 @@
     "name": "Lösungen für die Lehrkraft",
     "art": "text",
     "text": "Gleich sein müssen: Kartons, Papier, Wassermenge, Startwärme, Sonne, Thermometer, Messzeiten. Verschieden: nur die Blätter.\nErwartung: Der Karton mit Blättern erwärmt sich in der Sonne langsamer.\nPflanzen: Efeu (bis 25 m) und Jungfernrebe (bis 10 m) klettern ohne Gerüst. Hopfen und Blauregen brauchen ein Gerüst.\nMögliche Bedenken der Kinder (Meinungen, keine Fakten): sehr hoch, braucht Zeit, Pflege nötig, Efeu nicht in den Mund."
+   },
+   {
+    "id": "k5",
+    "name": "Fotos: Wurzeln und Scheiben",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Efeu: Haftwurzeln",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/efeu-haftwurzel-verholzt.webp"
+     },
+     {
+      "v": "Jungfernrebe: Haftscheiben",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/jungfernrebe-haftscheiben.webp"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der nächste Versuch",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Jemand sagt: Die grüne Wand hält auch im Winter wärmer. Wie würdet ihr das prüfen?“\nVerlangt: Was bleibt gleich, was ist verschieden, wann und wie oft wird gemessen?",
+   "kinder": "Planen zu zweit, zum Beispiel: beide Kartons mit gleich warmem Wasser nach draußen, alle zehn Minuten messen.\nPrüfen den Plan eines anderen Paares auf eine vergessene Bedingung.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Karten gleich oder verschieden"
+    }
+   ],
+   "kommentar": "Lohnt sich nach einer schnellen Empfehlung. Die Kinder übertragen den fairen Vergleich auf eine neue Frage, ohne dass schon eine Antwort feststeht."
+  },
+  "dida": {
+   "exemplar": "Zwei Kartons stehen für eine Hauswand mit und ohne Bewuchs. An ihnen lässt sich prüfen, was eine Pflanze außer Schmuck für ihre Umgebung tut, und zugleich, wie man eine Behauptung fair untersucht.",
+   "gegenwart": "Die Kinder kennen aufgeheizte Schulhöfe und Mauern im Sommer und suchen selbst den Schatten. Bewachsene Hauswände sehen sie in manchen Straßen. Ob das Grün wirklich etwas ändert, haben sie selten geprüft.",
+   "zukunft": "Der faire Vergleich mit nur einer veränderten Bedingung wird in jedem weiteren Experiment gebraucht. Die Frage, was Pflanzen für das Klima am Ort leisten, führt zu Begrünung und Gartenplanung weiter.",
+   "struktur": "Die Sonne erwärmt die Kartons, Blätter halten einen Teil der Strahlung ab. Ein Unterschied der Temperaturen darf nur dann den Blättern zugeschrieben werden, wenn alles andere gleich ist. Aus dem Ergebnis und den Merkmalen der Pflanzen folgt erst die Empfehlung.",
+   "zugang": "Der zugespitzte Satz von der Klimaanlage fordert Widerspruch heraus. Die Kinder stimmen ab und wollen wissen, wer recht hat. Wasser im Karton macht die Erwärmung mit dem Thermometer ablesbar.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen ihre Umgebung verändern und dass man das messen kann, statt es zu glauben. Sie erleben sich als Forschende, die einen Satz nach den Daten ändern und eine Empfehlung mit ihren Grenzen abgeben.",
+   "reduktion": "Untersucht wird nur die Erwärmung in der Sonne über eine halbe Stunde. Verdunstung der Blätter, Dämmung im Winter und Schäden am Mauerwerk bleiben weg. Der Karton mit Wasser ist ein Modell und keine Hauswand. Der Satz am Ende heißt darum „kann“ und nennt keine feste Gradzahl.",
+   "lernaufgabe": "„Prüft, ob Blätter eine Wand kühler halten, und empfehlt dann eine Pflanze für unsere Wand.“ Die Kinder müssen selbst bestimmen, was gleich bleibt. Die Empfehlung zwingt sie, Messwerte und Pflanzenmerkmale zusammenzubringen.",
+   "methodik": "Der Messplan entsteht vor dem Aufbau, damit niemand die Bedingungen nach dem Ergebnis zurechtlegt. Sechs Gruppen messen dasselbe, so fällt ein Ausreißer auf. Das Diagramm zeichnet jedes Kind selbst, weil man am Abstand der Linien den Unterschied sieht. Ein Film oder ein Vorführversuch ließe die Kinder nur zuschauen.",
+   "diff": "Alle planen, messen, zeichnen und empfehlen. Basis betreut eine Messstelle, zeichnet eine Linie und wählt zwischen zwei Pflanzen. Erweitert führt die Zeit, berechnet Unterschiede und wägt unter vier Pflanzen ab. Entschieden wird beim Ablesen des Startwerts: Wer den Strich sicher liest, führt das Protokoll.",
+   "schwierig": "Die Werte unterscheiden sich kaum: Sonne und Umwicklung prüfen und ehrlich aufschreiben, was gemessen wurde. Das Thermometer wird zum Ablesen herausgezogen: die Regel zeigen und neu ablesen. Im Diagramm werden die Achsen vertauscht: an der Uhr zeigen, dass die Zeit nach rechts läuft.",
+   "momente": "Beim Sortieren der Karten zeigt sich, ob ein Kind die eine gewollte Verschiedenheit erkennt. Beim Ablesen ist zu sehen, ob es genau und zur richtigen Zeit misst. Die Linien zeigen, ob Werte und Zeit zugeordnet werden. In der Empfehlung zählt, ob ein Grund aus Messung oder Tabelle kommt und ein Bedenken genannt wird."
+  }
  },
  "blaetter": [
   {
@@ -650,6 +724,13 @@
      "z": 2,
      "lin": "4",
      "loesung": "Zum Beispiel: ob eine echte Hauswand im Winter auch wärmer bleibt."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser verbesserter Satz: Bewuchs kann …",
+     "z": 2,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Bewuchs kann in der Sonne die Erwärmung bremsen."
     }
    ]
   }

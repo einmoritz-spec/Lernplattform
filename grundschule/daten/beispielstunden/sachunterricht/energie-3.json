@@ -217,7 +217,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Alle passenden Kreise ausmalen und mit der Schneller-Karte probieren: stärker oder sanfter pusten, mehr oder weniger gießen, näher ans Licht. Dazu „Je …, desto …“ sagen."
+      "t": "Alle passenden Kreise ausmalen. Die Lehrkraft liest die Schneller-Karte vor: stärker oder sanfter pusten, mehr oder weniger gießen, näher ans Licht. Dazu „Je …, desto …“ sagen."
      }
     ]
    },
@@ -238,7 +238,7 @@
      3,
      4
     ],
-    "lehrer": "Sammelt an der Tafel: „Was kann die Sonne? Was kann der Wind? Was kann das Wasser?“ Setzt Kreuze ins Tafelbild.\nStellt die Eckenschilder auf und liest die Draußen-Sätze vor: „Wer hat hier etwas getan? Geh in die Ecke.“\nFragt in jeder Runde ein Kind: „Woran merkst du das?“\nSetzt alle wieder: „Male in das große Feld, wo du Sonne, Wind oder Wasser schon einmal am Werk gesehen hast.“",
+    "lehrer": "Sammelt an der Tafel: „Was kann die Sonne? Was kann der Wind? Was kann das Wasser?“ Setzt Kreuze ins Tafelbild.\nStellt die drei Eckenschilder auf und liest fünf Draußen-Sätze vor: „Wer hat hier etwas getan? Geh in die Ecke.“\nFragt in jeder Runde ein Kind: „Woran merkst du das?“\nSetzt alle wieder: „Male in das große Feld, wo du Sonne, Wind oder Wasser draußen am Werk gesehen hast.“",
     "kinder": "Nennen ihre Beobachtungen: „Die Sonne macht warm“, „Der Wind schiebt den Ball“.\nGehen bei jedem Satz in eine Ecke und erklären mit einem Wort oder einem Satz.\nMalen im Feld unten auf dem Blatt ein eigenes Beispiel.",
     "medien": [
      {
@@ -265,7 +265,7 @@
       "name": "Buntstifte"
      }
     ],
-    "kommentar": "Die Übertragung auf bekannte Bilder zeigt, dass die Versuche etwas mit draußen zu tun haben. Das Gehen in die Ecken bringt nach dem Stehen an den Tischen Bewegung mit Entscheidung.",
+    "kommentar": "Die Sätze aus dem Alltag zeigen, dass die Versuche mit draußen zu tun haben. Der Gang in eine Ecke verlangt eine Entscheidung und bewegt nach dem Stehen an den Tischen.",
     "auftrag": [
      "5 Minuten",
      "Male, wo draußen Sonne, Wind oder Wasser etwas tut.",
@@ -310,9 +310,9 @@
     "kommentar": "Die Frage vom Anfang hat jetzt mehrere Antworten. Die Daumenprobe zeigt, wer das Beschreiben noch einmal braucht."
    }
   ],
-  "material": "Windstation, zweimal: je 4 Windrädchen, 1 Pappfächer, 1 Tischtennisball, Kreppband als Startlinie und Bande aus 2 Büchern\nWasserstation, zweimal: je 1 große Wanne, 1 Wasserrad (Korken, Holzspieß, 4 Flügel aus einem Joghurtbecher), 1 Korken zum Schieben, 2 kleine Kannen, 1 Liter Wasser, 2 Handtücher\nSonnenstation, zweimal: je 1 Solarzelle mit Motor und Propeller, 1 Stück Pappe zum Abdecken, 1 schwarzer und 1 weißer Tonkarton, bei Wolken 1 starke Lampe\nAußerdem 1 Windrädchen zum Zeigen, 24 Trinkhalme (jedes Kind behält seinen), Gong, Buntstifte, je Kind 1 Blatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Sonne, Wind und Wasser können etwas verändern. Sie wärmen, drehen und schieben.\n– Das Wort Energie muss nicht fallen. Gesammelt werden Erfahrungen, auf denen der Begriff später aufbaut.\n– Die Zeile Sonne ist die schwierigste: Der Propeller dreht sich erst über die Solarzelle. Das Wort „Strom“ reicht als Erklärung.\nDifferenzierung\n– Basis: zeigen, was sich bewegt, ein Kreis je Station, Satzanfang.\n– Erweitert: alle Kreise, Schneller-Karte mit „je … desto“.\nSicherheit\n– Lampen schaltet nur die Lehrkraft, niemand fasst sie an. Nicht in die Sonne schauen.\n– Verschüttetes Wasser sofort wischen. Kabel abkleben.\nWenn die Zeit knapp wird\n– Nur fünf Draußen-Sätze lesen, das Bild später malen.\nFrüh fertig\n– An der Station noch einmal ausprobieren, was das Rad zum Stehen bringt.",
-  "sachanalyse": "Wer etwas tun kann\n– Sonne, Wind und Wasser zählen zu den erneuerbaren Energiequellen, die sich nicht erschöpfen [[uiukw]]\n– Zu dieser Gruppe gehören auch Biomasse und Erdwärme [[uiukw]]\n– Die Sonne wird mit Solarzellen und mit Sonnenkollektoren genutzt [[uiukw]]\n– Der Wind bewegt große Anlagen, die Strom erzeugen [[uiuerz]]\n– Wasserkraftwerke stehen zum Beispiel an Talsperren [[uiukw]]\nWas hinter den Versuchen steht\n– Energie lässt sich als Fähigkeit beschreiben, etwas zu verändern, etwa ein Stück Knete zu verformen [[hadenfeldt18 109–110]]\n– Bei jeder Erscheinung hilft die Frage, wo sich gerade etwas verändert [[hadenfeldt18 113]]\nWas Kinder mitbringen\n– Manche Kinder verbinden Energie nur mit Lebewesen, etwa mit „ich bin voller Energie“ [[hadenfeldt18 111]]\n– Am Anfang der Grundschulzeit meint Energie für viele ein Aktivsein oder einen Vorrat in Batterien [[hadenfeldt18 111]]",
+  "material": "Windstation, zweimal: je 4 Windrädchen, 1 Pappfächer, 1 Tischtennisball, Kreppband als Startlinie und Bande aus 2 Büchern\nWasserstation, zweimal: je 1 große Wanne, 1 Wasserrad (Korken, Holzspieß, 4 Flügel aus einem Joghurtbecher), 1 Korken zum Schieben, 2 kleine Kannen, 1 Liter Wasser, 2 Handtücher\nSonnenstation, zweimal: je 1 Solarzelle mit Motor und Propeller, 1 Stück Pappe zum Abdecken, 1 schwarzer und 1 weißer Tonkarton, bei Wolken 1 starke Lampe\nAußerdem 1 Windrädchen zum Zeigen, 24 Trinkhalme (jedes Kind behält seinen), Gong, Buntstifte, je Kind 1 Blatt\nFür die Reserve: Schwamm, Wasser, 1 Pappfächer",
+  "notizen": "Plan B\n– Zeit knapp: nur vier Draußen-Sätze lesen, das Bild später malen.\n– Lampe oder Solarzelle fällt aus: an der Sonnenstation nur die beiden Papiere fühlen.\nErwartete Ergebnisse\n– Sonne: dreht (Propeller), wärmt. Wind und Wasser: drehen und schieben.\nSicherheit\n– Lampen schaltet nur die Lehrkraft, niemand fasst sie an. Nicht in die Sonne schauen.\n– Sonnenstation weit weg vom Wasser. Verschüttetes sofort wischen, Kabel abkleben.\n– Jedes Kind behält seinen eigenen Trinkhalm.\nOrganisation\n– Das Wort Energie muss nicht fallen.\n– Früh fertig: ausprobieren, was das Rad zum Stehen bringt.",
+  "sachanalyse": "Wer etwas tun kann\n– Sonne, Wind und Wasser zählen zu den erneuerbaren Energiequellen, die sich nicht erschöpfen [[uiukw]]\n– Die Sonne wird mit Solarzellen und mit Sonnenkollektoren genutzt [[uiukw]]\n– Der Wind bewegt große Anlagen, die Strom erzeugen [[uiuerz]]\n– Wasserkraftwerke stehen zum Beispiel an Talsperren [[uiukw]]\nWas hinter den Versuchen steht\n– Energie lässt sich als Fähigkeit beschreiben, etwas zu verändern, etwa ein Stück Knete zu verformen [[hadenfeldt18 109–110]]\n– Bei jeder Erscheinung hilft die Frage, wo sich gerade etwas verändert [[hadenfeldt18 113]]\nWas Kinder mitbringen\n– Manche Kinder verbinden Energie nur mit Lebewesen, etwa mit „ich bin voller Energie“ [[hadenfeldt18 111]]\n– Am Anfang der Grundschulzeit meint Energie für viele ein Aktivsein oder einen Vorrat in Batterien [[hadenfeldt18 111]]",
   "lernvoraussetzungen": "Die Kinder kennen Sonne, Wind und Wasser aus dem Alltag und wissen, wie man pustet und gießt. Lesen ist nicht nötig, die Zeichen auf dem Blatt werden gezeigt. Stationen mit Gong sind eingeübt oder werden vorher kurz erklärt.",
   "lv": {
    "vw": [
@@ -456,7 +456,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Schneller? Probiere! Je …, desto …",
+      "v": "Schneller?",
       "r": "",
       "bild": "zeichen:fragen"
      }
@@ -466,7 +466,7 @@
     "id": "k4",
     "name": "Draußen-Sätze zum Vorlesen",
     "art": "text",
-    "text": "1. Die Wäsche flattert auf der Leine und wird trocken. (Wind, auch Sonne)\n2. Ein Drachen steigt hoch in die Luft. (Wind)\n3. Ein Stein auf dem Schulhof ist ganz warm. (Sonne)\n4. Ein Blatt treibt den Bach hinunter. (Wasser)\n5. Ein großes Mühlrad dreht sich im Bach. (Wasser)\n6. Ein Segelboot fährt über den See. (Wind)\n7. Die Schokolade in der Tasche auf der Fensterbank wird weich. (Sonne)\n8. Ein großes Windrad auf dem Feld dreht sich. (Wind)"
+    "text": "Fünf Sätze auswählen.\n1. Die Wäsche flattert auf der Leine und wird trocken. (Wind, auch Sonne)\n2. Ein Drachen steigt hoch in die Luft. (Wind)\n3. Ein Stein auf dem Schulhof ist ganz warm. (Sonne)\n4. Ein Blatt treibt den Bach hinunter. (Wasser)\n5. Ein großes Mühlrad dreht sich im Bach. (Wasser)\n6. Ein Segelboot fährt über den See. (Wind)\n7. Die Schokolade in der Tasche auf der Fensterbank wird weich. (Sonne)\n8. Ein großes Windrad auf dem Feld dreht sich. (Wind)"
    },
    {
     "id": "k5",
@@ -474,7 +474,45 @@
     "art": "text",
     "text": "Wer kann was?\nSonne: dreht (Propeller), wärmt\nWind: dreht, schiebt\nWasser: dreht, schiebt\n\nDie Sonne dreht hier den Propeller, weil die Solarzelle aus ihrem Licht Strom macht.\n\nSatz zum Nachsprechen: Die Sonne kann wärmen. Der Wind kann drehen. Das Wasser kann schieben."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei nasse Hände an der Tafel",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Drückt zwei nasse Handabdrücke nebeneinander an die Tafel: „Vor einem macht gleich ein Kind Wind.“\nLässt ein Kind mit dem Pappfächer vor einem Abdruck wedeln. Fragt: „Welche Hand ist zuerst weg? Wer hat das gemacht?“",
+   "kinder": "Vermuten durch Zeigen.\nZwei Kinder wedeln nacheinander, alle schauen.\nSagen: „Der Wind macht trocken.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Schwamm mit Wasser, Pappfächer, Tafel"
+    }
+   ],
+   "kommentar": "Der Wind kann noch mehr als drehen und schieben. Der zweite Abdruck ohne Wind macht den Unterschied sichtbar. Lohnt sich, wenn die Bilder schnell fertig sind."
+  },
+  "dida": {
+   "exemplar": "Rad, Ball und Papier stehen für alles, was sich draußen verändert, weil Sonne, Wind oder Wasser darauf wirken. Die drei eignen sich, weil Kinder sie unmittelbar spüren und im Kleinen selbst einsetzen können. Am Solarpropeller sehen sie zudem, dass Licht auch etwas antreiben kann.",
+   "gegenwart": "Die Kinder halten Windräder in der Hand, spielen mit Wasser in Rinnen und merken, dass eine dunkle Rutsche in der Sonne heiß wird. Diese Erlebnisse stehen nebeneinander, ohne dass jemand sie verglichen hat. Die Stunde ordnet sie unter eine gemeinsame Frage.",
+   "zukunft": "Die Erfahrung, dass etwas nur dann in Bewegung kommt oder warm wird, wenn etwas darauf wirkt, trägt später den Begriff Energie und die Kraftwerke mit Wind, Wasser und Sonne. Auch das Festhalten eines Versuchs mit Zeichen wird weiter gebraucht.",
+   "struktur": "Jeder Versuch hat einen Verursacher, etwas, das verändert wird, und eine Wirkung: drehen, schieben oder wärmen. Wind und Wasser wirken durch ihre Bewegung. Die Sonne wirkt durch ihr Licht, das Papier erwärmt und über die Solarzelle den Motor antreibt.",
+   "zugang": "Ein stillstehendes Rad, das niemand anfassen darf, fordert ohne Worte zum Handeln auf. Jeder Vorschlag lässt sich sofort ausprobieren. Danach führen drei Stationen vom eigenen Pusten zu Wasser und Sonne, die die Kinder nicht selbst hervorbringen.",
+   "bildung": "Die Kinder erleben, dass man durch Ausprobieren und genaues Hinschauen herausfindet, was etwas bewirkt. Bildungsziel ist, sich auf die eigene Beobachtung zu verlassen: Angemalt wird nur, was man selbst gesehen oder gefühlt hat.",
+   "reduktion": "Ausgewählt sind drei Wirkungen. Das Wort Energie und jede Umwandlung bleiben ungenannt, Biomasse und Erdwärme ebenso. „Die Sonne dreht den Propeller“ verkürzt den Weg über Solarzelle und Strom; das Wort „Strom“ fällt beim Vormachen, mehr braucht es hier nicht.",
+   "lernaufgabe": "„Probiert an drei Tischen aus, was Wind, Wasser und Sonne tun können, und malt nur an, was ihr selbst bemerkt habt.“ Die Regel, nur Gesehenes zu malen, führt vom Spielen zum Beobachten. Die leeren Kreise laden ein, noch einmal nachzusehen.",
+   "methodik": "Jede Station wird vorgemacht, weil niemand eine Anleitung lesen kann. Sie steht doppelt, damit vier Kinder an einem Tisch bleiben und jedes handelt. Das Ausmalen folgt nach jeder Station und nicht am Ende, weil drei Versuche sonst durcheinandergeraten. Die Ecken folgen erst, wenn jede Wirkung erlebt wurde.",
+   "diff": "Alle probieren jede Station und malen. Basis zeigt, was sich bewegt, und malt je Station einen Kreis. Erweitert malt alle passenden Kreise und probiert mit der Schneller-Karte stärker und sanfter. Die Lehrkraft gibt die Karte, wenn ein Kind nach zwei Minuten schon gemalt hat.",
+   "schwierig": "Die Sonne scheint nicht oder die Lampe ist zu schwach: vorher geprüfte Lampe nehmen. Kinder malen alle Kreise aus: an der Zeile fragen, was das Kind selbst gesehen hat. Wasser läuft über: nur die kleine Kanne halb füllen und das Handtuch unter die Wanne legen.",
+   "momente": "Beim Einstieg: Schlägt das Kind etwas vor, das wirklich auf das Rad wirkt? An den Stationen: Kann es zeigen, was sich durch wen verändert? Bei den Ecken: Begründet es mit dem, was im Satz geschieht? Im Bild sieht man, ob Ursache und Wirkung zusammen erscheinen."
+  }
  },
  "blaetter": [
   {
