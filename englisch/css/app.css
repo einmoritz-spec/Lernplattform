@@ -21,7 +21,7 @@
   --line-strong:#cfc8b8;
   --ink:#1b1f27;
   --muted:#6a7080;
-  --faint:#9aa0ad;
+  --faint:#737988;
   --ok:#17905f;  --ok-bg:#e3f4ec;
   --bad:#d23f2c; --bad-bg:#fcebe7;
   --mark:#fff1c2;
@@ -853,7 +853,7 @@ body.side-rail .sidebar-open{display:none !important}
   transition:border-color .15s,transform .15s,box-shadow .15s}
 .ar-card:hover{border-color:var(--line-strong);transform:translateY(-2px);box-shadow:0 10px 22px -12px rgba(15,27,51,.3)}
 .ar-card.done{border-color:#b5dfcb;background:#f6fbf8}
-.ar-card.later{opacity:.62}
+.ar-card.later{opacity:.8}
 .ar-card.later:hover{opacity:1}
 .ar-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
 .ar-top b{font-family:var(--display);font-weight:700;font-size:16px;line-height:1.25}
@@ -2101,3 +2101,33 @@ button.chip.used{cursor:default}
   .stapel td[data-l]::before{content:attr(data-l);display:block;margin-top:4px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 }
 @media (max-width:700px){.stats .card{margin-bottom:0}}
+
+/* Nachprüfung am Handy und Tablet */
+.top-menu{max-height:calc(100dvh - var(--head) - 12px);overflow-y:auto}
+.toast{width:max-content;max-width:calc(100vw - 32px)}
+.setting select{min-width:0;flex:0 1 auto}
+.setting>label{flex:0 1 auto}
+.ord-ph + .ord-end{display:none}
+.free input.blank.wide{margin:0}
+.gen-fb.bad > span{display:block}
+.toolbar input[type=search]{min-width:min(260px,100%)}
+.wl-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+@media (hover:none){.ff-list .ff-act{opacity:.7}}
+@media (pointer:coarse){
+  .gf-chip,.gf-presets button,.gf-seg button,.chip-btn,.ka-item,.guide summary,.wt-help summary{min-height:36px;box-sizing:border-box}
+  .gf-chip,.gf-presets button,.gf-seg button,.chip-btn{display:inline-flex;align-items:center;justify-content:center}
+  .lp-stage li{padding-block:0}
+  .lp-stage li a{display:block;padding:9px 0}
+}
+@media (max-width:700px){
+  .match,.match.labelled{column-gap:4px}
+  .ord-line{min-height:108px;align-content:flex-start}
+}
+@media (max-width:560px){.rt-side .score.full{font-size:0}.rt-side .rt-prog{display:none}}
+@media (max-width:400px){.ff-list .ff-item header{flex-wrap:wrap}}
+@media (max-width:360px){
+  .tabs .tab{flex:1 1 auto;padding-inline:1px}
+  .tab span{letter-spacing:-.02em}
+  .hero-actions .continue{font-size:13px;padding-inline:2px}
+}
+.item>div{min-width:0}

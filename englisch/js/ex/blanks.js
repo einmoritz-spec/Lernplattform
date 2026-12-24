@@ -54,6 +54,9 @@ function vokAttr(it){
   return de ? ` data-vok-en="${esc(it._en)}" data-vok-de="${esc(de)}"` : '';
 }
 
+// ein ganzer Satz als Antwort (z. B. aus dem Satzbau-Trainer) braucht ein langes Feld
+const ganzerSatz = it => blanksOf(it).length === 1 && String(blanksOf(it)[0][0]).split(/\s+/).length > 3;
+
 // items: [{sentence, answers} | {sentence, blanks}]
 export function sentences(set, ctx){
   const items = set.items || set;
@@ -61,9 +64,9 @@ export function sentences(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check: () => handlers.check(), solve: () => handlers.solve(), reset: () => handlers.reset() });
   // gleiche Breite für alle Lücken eines Sets – die Feldlänge verrät sonst die Lösung
-  const width = inputWidth(items.flatMap(it => blanksOf(it).map(a => a[0])));
+  const width = inputWidth(items.filter(it => !ganzerSatz(it)).flatMap(it => blanksOf(it).map(a => a[0])));
   card.body.innerHTML = `<div class="items ${ctx.single ? 'single' : ''}">${items.map((it, i) =>
-    `<div class="item"${vokAttr(it)}><div>${sentenceHtml(it.sentence, width, i)}${themaTag(it, ctx)}</div></div>`).join('')}</div>`;
+    `<div class="item"${vokAttr(it)}><div>${sentenceHtml(it.sentence, ganzerSatz(it) ? '36ch' : width, i)}${themaTag(it, ctx)}</div></div>`).join('')}</div>`;
   Object.assign(handlers, checker(card, (i, b) => blanksOf(items[i])[b] || [], (i, ok) => { note(ctx, 's', items[i], ok); ctx.onItem?.(items[i], ok); }));
   return card.el;
 }

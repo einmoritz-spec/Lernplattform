@@ -87,17 +87,17 @@ async function render(){
   document.body.classList.remove('solo');
   try {
     if(!a){ setNav({}); return homeView(seite); }
-    if(a === 'wortliste'){ setNav({ page: a }); return wordListView(seite); }
-    if(a === 'karteikarten'){ setNav({ page: a }); return flashcardsView(seite, b && c ? `${b}/${c}` : null); }
+    if(a === 'wortliste'){ setNav({ page: a }); document.title = 'Meine Wortliste · Englisch'; return wordListView(seite); }
+    if(a === 'karteikarten'){ setNav({ page: a }); document.title = 'Karteikarten · Englisch'; return flashcardsView(seite, b && c ? `${b}/${c}` : null); }
     if(a === 'uebertragen' && b){ setNav({ page: a }); document.title = 'Lernstand übernehmen · Englisch'; return transferView(seite, parts.slice(1).join('/')); }
     if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(seite, b, c, d); }
-    if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); return vocabTestView(seite); }
+    if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); document.title = 'Vokabeltest · Englisch'; return vocabTestView(seite); }
     if(a === 'verbformen'){ setNav({ page: 'wortliste' }); document.title = 'Verbformen · Englisch'; return verbFormsView(seite); }
     if(a === 'trainer'){ setNav({ page: a }); document.title = 'Trainer · Englisch'; return trainerView(seite); }
-    if(a === 'schreibheft'){ setNav({ page: a }); return b ? notebookEntryView(seite, parts.slice(1).join('/')) : notebookView(seite); }
-    if(a === 'korrektur' && b){ setNav({ page: a }); return correctionView(seite, parts.slice(1).join('/')); }
-    if(a === 'rueckmeldung' && b){ setNav({ page: a }); return feedbackView(seite, parts.slice(1).join('/')); }
-    if(a === 'statistik'){ setNav({ page: a }); return statsView(seite); }
+    if(a === 'schreibheft'){ setNav({ page: a }); document.title = 'Schreibheft · Englisch'; return b ? notebookEntryView(seite, parts.slice(1).join('/')) : notebookView(seite); }
+    if(a === 'korrektur' && b){ setNav({ page: a }); document.title = 'Korrektur · Englisch'; return correctionView(seite, parts.slice(1).join('/')); }
+    if(a === 'rueckmeldung' && b){ setNav({ page: a }); document.title = 'Rückmeldung · Englisch'; return feedbackView(seite, parts.slice(1).join('/')); }
+    if(a === 'statistik'){ setNav({ page: a }); document.title = 'Mein Fortschritt · Englisch'; return statsView(seite); }
 
     const tab = tabById(a);
     if(!tab){ location.replace('#/'); return; }

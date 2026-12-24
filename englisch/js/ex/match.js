@@ -36,7 +36,7 @@ export function match(set, ctx){
   // „Neu mischen“: nur die laufende Runde von vorn (nach der letzten: alles von vorn)
   function neu(){
     if(runden.length < 2 || state.found === set.pairs.length) return start();
-    state.found -= state.done.length === state.left.length ? state.done.length : 0;
+    state.found -= state.done.length;
     state.misses = state.missStart; state.wrong = new Set(state.wrongStart);
     runde();
   }

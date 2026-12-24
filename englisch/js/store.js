@@ -16,6 +16,8 @@ const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'spe
 const zahl = (v, d = 0) => { const n = Number(v); return Number.isFinite(n) ? n : d; };
 const stand = () => { const o = obj('progress'); for(const k in o){ const r = o[k]; if(!r || typeof r !== 'object'){ delete o[k]; continue; }
   o[k] = { ...r, ...(r.best == null ? {} : { best: zahl(r.best) }), ...(r.total == null ? {} : { total: zahl(r.total) }) }; } return o; };
+// ok, all und streak der Trainer, auch in verschachtelten Ständen
+const bilanz = o => { if(o && typeof o === 'object') for(const k in o){ if(/^(ok|all|bad|streak)$/.test(k) && typeof o[k] !== 'object') o[k] = zahl(o[k]); else bilanz(o[k]); } };
 const runden = l => (Array.isArray(l) ? l : []).filter(x => x && typeof x === 'object').map(x => ({ ...x, t: zahl(x.t), ok: zahl(x.ok), bad: zahl(x.bad), streak: zahl(x.streak) }));
 
 let progress = stand();
@@ -104,11 +106,13 @@ export const store = {
 
   // ---------- Einstellungen
   settings(){ const s = read('settings', null); if(!s || typeof s !== 'object') return { rate: 1, voice: '', sideCollapsed: false, levels: {} };
-    if(s.rate != null) s.rate = zahl(s.rate, 1); if(s.klasse != null) s.klasse = zahl(s.klasse, 0) || undefined; return s; },
+    if(s.rate != null) s.rate = zahl(s.rate, 1); if(s.klasse != null) s.klasse = zahl(s.klasse, 0) || undefined;
+    for(const k in s) bilanz(s[k]);   // Bilanzen der Trainer
+    return s; },
   set(key, value){ const s = this.settings(); s[key] = value; write('settings', s); },
 
   // ---------- Zuletzt geöffnet
-  last: () => read('last', null),
+  last: () => { const l = read('last', null); return l && typeof l.title === 'string' && /^#\//.test(l.href) ? l : null; },
   setLast(v){ write('last', v); },
 
   // ---------- Sichern / Laden / Zurücksetzen
@@ -127,6 +131,8 @@ export const store = {
     progress = obj('progress', {}); manual = obj('manual', {});
     ['progress', 'manual', 'speed', 'blitz'].forEach(k => write(k, {}));
     write('mistakes', []);
+    // Häkchen der Checklisten gehören zum Lernstand, die Texte selbst nicht
+    const d = obj('drafts'); for(const k in d) if(k.endsWith('/check')) delete d[k]; write('drafts', d);
     try { localStorage.removeItem(P + 'tagesmix'); } catch {}
     emit();
   }

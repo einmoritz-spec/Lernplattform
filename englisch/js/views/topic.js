@@ -25,6 +25,7 @@ function roundNames(names){
 }
 export async function topicView(entry, mode, level, main){
   const data = await load(entry.file);
+  if(!main.isConnected) return;   // inzwischen woanders
   const has = {
     erklaerung: true,
     lueckentexte: !!data.gapTexts && Object.keys(data.gapTexts).length > 0,
@@ -83,6 +84,7 @@ export async function topicView(entry, mode, level, main){
   let R = null;
   if(mode === 'erklaerung'){
     const html = await load(entry.file.replace(/[^/]+$/, data.explanation));
+    if(!main.isConnected) return;
     main.append(el(`<article class="card explain">${html}</article>`));
     // nach der Erklärung: das nächste offene Format als große Karte
     const practice = fmts.filter(f => f.ids);

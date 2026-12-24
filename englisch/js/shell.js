@@ -273,7 +273,9 @@ export async function openSearch(){
   const input = box.querySelector('input'), body = box.querySelector('.dialog-body');
   let cur = 0, hits = [];
   input.focus();
-  if(!index){ body.innerHTML = '<p class="empty">Inhalte werden geladen …</p>'; index = await buildIndex(); body.innerHTML = '<p class="empty">Durchsucht alle Themen, Übungen und Texte.</p>'; }
+  if(!index){ body.innerHTML = '<p class="empty">Inhalte werden geladen …</p>'; 
+    try { index = await buildIndex(); } catch { body.innerHTML = '<p class="empty">Die Suche konnte nicht geladen werden. Prüfe deine Internetverbindung und öffne sie noch einmal.</p>'; return; }
+    body.innerHTML = '<p class="empty">Durchsucht alle Themen, Übungen und Texte.</p>'; }
   const run = () => {
     const q = input.value.trim().toLowerCase();
     if(q.length < 2){ hits = []; body.innerHTML = '<p class="empty">Durchsucht alle Themen, Übungen und Texte.</p>'; return; }
@@ -287,6 +289,7 @@ export async function openSearch(){
       : `<p class="empty">Nichts gefunden für „${esc(input.value)}“.</p>`;
   };
   input.addEventListener('input', run);
+  if(input.value) run();   // schon während des Ladens getippt
   input.addEventListener('keydown', e => {
     const items = $$('.result-item', body);
     if(e.key === 'ArrowDown' || e.key === 'ArrowUp'){
@@ -353,7 +356,7 @@ function openSettings(){
     if(e.target.closest('[data-transfer]')) openTransfer();
     if(e.target.closest('[data-teilen]')){ closeOverlay(); window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }); }
     if(e.target.closest('[data-reset]')) fragen('Fortschritt, Häkchen, Fehlerliste, Tagesmix und Blitzrunden wirklich löschen? Wortliste, Karteikarten und Texte bleiben.', 'Löschen', 'Abbrechen')
-      .then(ja => { if(ja){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); } });
+      .then(ja => { if(ja){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); window.dispatchEvent(new HashChangeEvent('hashchange')); } });
   });
   // Sprache wechseln: neu laden, damit Inhalte und Oberfläche einheitlich in der neuen Sprache kommen
   box.querySelector('[data-lang]').addEventListener('change', e => { store.set('lang', e.target.value); location.reload(); });

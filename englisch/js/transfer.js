@@ -2,6 +2,7 @@
 import qrcode from './vendor/qrcode.js';
 import { unpack, cleanTransfer } from './write/eingaben.js';
 import { splitDe } from './util.js';
+import { keyOf } from './mistakes.js';
 
 const P = 'lae.';
 const read = (k, d) => { try { const v = localStorage.getItem(P + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
@@ -77,7 +78,7 @@ export function merge(o){
     b[k] = [...runs.values()].sort((x, y) => x.t - y.t).slice(-200);
   }
   write('blitz', b);
-  if(o.m){ const m = read('mistakes', []), ks = new Set(m.map(x => x.k)); o.m.forEach(x => { if(!ks.has(x.k)){ m.push(x); ks.add(x.k); } }); write('mistakes', m.slice(0, 300)); }
+  if(o.m){ const m = read('mistakes', []), key = x => keyOf(x.f, x.it), ks = new Set(m.map(key)); o.m.forEach(x => { if(!ks.has(key(x))){ m.push(x); ks.add(key(x)); } }); write('mistakes', m.slice(0, 300)); }
   if(o.x){ const x = read('manual', {}); o.x.forEach(k => x[k] = true); write('manual', x); }
   const s = read('settings', {}); if(!s.klasse && o.k){ s.klasse = o.k; write('settings', s); }
 }

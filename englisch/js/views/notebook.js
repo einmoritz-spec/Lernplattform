@@ -197,6 +197,12 @@ export async function correctionView(main, code){
     edit.querySelector('[data-fix]').focus({ preventScroll: true });
   }
   const close = () => { sel = null; editing = -1; edit.hidden = true; draw(); };
+  const uebernehmen = () => {
+    const m = { c: edit.dataset.cat, fix: edit.querySelector('[data-fix]').value.trim(), note: edit.querySelector('[data-note]').value.trim() };
+    if(editing >= 0) Object.assign(st.marks[editing], m); else st.marks.push({ s: sel.s, e: sel.e, ...m });
+    st.marks.sort((a, b) => a.s - b.s); persist(); close();
+  };
+  edit.addEventListener('keydown', ev => { if(ev.key === 'Escape'){ ev.preventDefault(); ev.stopPropagation(); close(); } });
   wrap.addEventListener('click', ev => {
     const t = ev.target.closest('.kt');
     if(t){
@@ -207,11 +213,7 @@ export async function correctionView(main, code){
       draw(); openEditor(); return;
     }
     const c = ev.target.closest('[data-c]'); if(c){ edit.dataset.cat = c.dataset.c; edit.querySelectorAll('[data-c]').forEach(x => x.classList.toggle('on', x === c)); return; }
-    if(ev.target.closest('[data-save]')){
-      const m = { c: edit.dataset.cat, fix: edit.querySelector('[data-fix]').value.trim(), note: edit.querySelector('[data-note]').value.trim() };
-      if(editing >= 0) Object.assign(st.marks[editing], m); else st.marks.push({ s: sel.s, e: sel.e, ...m });
-      st.marks.sort((a, b) => a.s - b.s); persist(); close(); return;
-    }
+    if(ev.target.closest('[data-save]')){ uebernehmen(); return; }
     if(ev.target.closest('[data-rm]')){ st.marks.splice(editing, 1); persist(); close(); return; }
     if(ev.target.closest('[data-cancel]')){ close(); return; }
     const li = ev.target.closest('[data-m]'); if(li){ editing = +li.dataset.m; sel = null; draw(); openEditor(); edit.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
@@ -222,6 +224,8 @@ export async function correctionView(main, code){
       toast(n ? `${n} Stellen vormarkiert – bitte durchsehen` : 'Nichts Neues gefunden'); return;
     }
     if(ev.target.closest('[data-send]')){
+      // offene Anmerkung mit Inhalt nicht verlieren
+      if(!edit.hidden && (editing >= 0 || edit.querySelector('[data-fix]').value.trim() || edit.querySelector('[data-note]').value.trim())) uebernehmen();
       st.comment = wrap.querySelector('.w-side textarea').value; persist();
       feedbackLink({ id: o.id, title: o.ti, task: o.ta, text, marks: st.marks, comment: st.comment })
         .then(url => shareLink(url, 'Korrektur senden', 'Schick diesen Link zurück. Er wird auf dem Gerät geöffnet, auf dem der Text geschrieben wurde.'),

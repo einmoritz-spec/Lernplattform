@@ -97,7 +97,7 @@ export function minpairs(set, ctx){
     const p = set.pairs[+row.dataset.i];
     if(e.target.closest('[data-test]')){
       const pick = Math.random() < .5 ? 'a' : 'b';
-      row.dataset.pick = pick;
+      row.dataset.pick = pick; row.dataset.t = Date.now();
       tts.speak(p[pick], tempo(0.8));
       row.querySelector('.quiz').innerHTML = `<button class="opt" data-g="a">${esc(p.a)}</button><button class="opt" data-g="b">${esc(p.b)}</button><button class="icon-btn" data-again title="Nochmal">${icon('speaker')}</button>`;
       return;
@@ -105,6 +105,7 @@ export function minpairs(set, ctx){
     if(e.target.closest('[data-again]')){ tts.speak(p[row.dataset.pick], tempo(0.8)); return; }
     const g = e.target.closest('[data-g]');
     if(g){
+      if(Date.now() - row.dataset.t < 350) return;   // Doppeltipp auf „Hörtest“ ist noch keine Antwort
       const ok = g.dataset.g === row.dataset.pick;
       // nur der erste Tipp zählt – sonst wäre nach einem Fehlversuch die andere Antwort sicher richtig
       row.querySelectorAll('[data-g]').forEach(b => { b.disabled = true; });

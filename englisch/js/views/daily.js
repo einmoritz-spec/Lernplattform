@@ -92,6 +92,11 @@ export async function dailyView(entry, main){
   }
   const merke = () => { try { localStorage.setItem(KEY, JSON.stringify(mix)); } catch { /* voll */ } };
   merke();
+  // Mix in einem zweiten Tab weitergemacht oder zurückgesetzt: hier neu zeichnen, statt ihn später zu überschreiben
+  window.addEventListener('storage', function neu(e){
+    if(!main.isConnected) return window.removeEventListener('storage', neu);
+    if(e.key === KEY) window.dispatchEvent(new HashChangeEvent('hashchange'));
+  });
 
   const s = streak();
   main.innerHTML = pageHead({ title: 'Tagesmix', meta: `Klasse ${klasse} · ${new Date().toLocaleDateString(dateLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}` });

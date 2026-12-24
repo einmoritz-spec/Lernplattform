@@ -21,13 +21,13 @@ export function wordListView(main){
       <input type="text" data-en placeholder="Englisch"><input type="text" data-de data-tastatur="de" placeholder="Deutsch">
       <button class="btn" data-add>${icon('plus')} Hinzufügen</button>
       <span style="flex:1"></span>
-      <button class="btn ghost small" data-dir></button>
+      <span class="wl-tools"><button class="btn ghost small" data-dir></button>
       <button class="icon-btn plain" data-hide></button>
       <a class="btn small" href="#/karteikarten">${icon('cards')} Üben</a>
       <a class="btn ghost small" href="#/vokabeltest">${icon('check')} Test</a>
       <a class="btn ghost small" href="#/verbformen" data-forms hidden>Formen</a>
       <button class="icon-btn plain" data-csv data-tip="Als CSV herunterladen">${icon('down')}</button>
-      <button class="icon-btn plain" data-clear data-tip="Liste leeren">${icon('trash')}</button>
+      <button class="icon-btn plain" data-clear data-tip="Liste leeren">${icon('trash')}</button></span>
     </div><div data-list></div></section>`);
   main.append(card);
   let hide = true;   // Übersetzung standardmäßig verdeckt – antippen deckt einzeln auf
@@ -62,13 +62,17 @@ export function wordListView(main){
   };
   draw();
   const en = card.querySelector('[data-en]'), de = card.querySelector('[data-de]');
-  en.addEventListener('change', () => { if(!de.value){ const t = translate(en.value.trim()); if(t) de.value = t.de; } });
+  // Übersetzung nur vorschlagen (grau im Feld), damit eigenes Tippen sie nicht verdoppelt
+  const vorschlag = t => { de.dataset.vorschlag = t; de.placeholder = t || 'Deutsch'; };
+  en.addEventListener('change', () => { const w = en.value.trim(); vorschlag((w && translate(w)?.de) || ''); });
   card.addEventListener('click', e => {
     if(e.target.closest('[data-add]')){
-      if(!en.value.trim() || !de.value.trim()) return;
-      store.addDict(en.value.trim().toLowerCase(), de.value.trim());
-      if(!store.addWord(en.value.trim(), de.value.trim(), 'selbst eingetragen')) toast('Steht schon in der Liste');
-      en.value = de.value = ''; en.focus(); draw();
+      const deutsch = de.value.trim() || de.dataset.vorschlag;
+      if(!en.value.trim()) return en.focus();
+      if(!deutsch) return de.focus();
+      store.addDict(en.value.trim().toLowerCase(), deutsch);
+      if(!store.addWord(en.value.trim(), deutsch, 'selbst eingetragen')) toast('Steht schon in der Liste');
+      en.value = de.value = ''; vorschlag(''); en.focus(); draw();
     }
     const d = e.target.closest('[data-del]'); if(d){ store.removeWord(d.dataset.del); draw(); }
     const bx = e.target.closest('[data-box]');
@@ -324,7 +328,7 @@ export function mistakesView(entry, main){
   }
   const bar = el(`<div style="display:flex;gap:10px"><button class="btn" data-next>${icon('reset')} Neue Runde</button><button class="btn ghost" data-clear>${icon('trash')} Liste leeren</button></div>`);
   // über den Router neu zeichnen, damit Zurück-Knopf und Zähler stimmen
-  const neu = () => { window.dispatchEvent(new HashChangeEvent('hashchange')); window.scrollTo(0, 0); };
+  const neu = () => { history.replaceState(null, ''); window.dispatchEvent(new HashChangeEvent('hashchange')); window.scrollTo(0, 0); };
   bar.querySelector('[data-next]').onclick = neu;
   bar.querySelector('[data-clear]').onclick = () => { fragen('Alle gemerkten Fehler löschen?', 'Löschen').then(ja => { if(ja){ store.clearMistakes(); neu(); } }); };
   main.append(bar);
