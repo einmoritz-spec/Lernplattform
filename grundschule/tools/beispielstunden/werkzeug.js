@@ -19,7 +19,7 @@ async function seite() {
   g.on("pageerror", e => fehler.push(e.message));
   await g.goto(BASIS + "#/gestalten/planung/beispiele"); await g.waitForFunction(() => window.Beispielstunden && window.PL?.C?.Z);
   await g.evaluate(async () => { await Portal.blattKern(); await ZielWerkstatt.laden(); await LernVoraussetzungen.laden(); PL.C.Z.lit ||= await (await fetch("daten/literatur.json")).json(); });
-  await g.addScriptTag({ path: path.join(__dirname, "im_browser.js") });
+  await g.evaluate(fs.readFileSync(path.join(__dirname, "im_browser.js"), "utf8") + "\n;0");
   return { br, g, fehler };
 }
 

@@ -100,6 +100,7 @@
 
   /* ---------- Ablage eines Werkzeugs ---------- */
   const ablagen = new Map();
+  const geprueft = (key, t) => window.LPPruefen?.text(key, t) ?? t; // Daten von außen (gemeinsam/pruefen.js)
   const lies = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
   const schreibe = (key, t) => { try { localStorage.setItem(key, t); return true; } catch { return false; } }; // Fehler meldet die Speicherwache
   // holen(): das lebende Objekt; neu(): nach Änderungen von außen (anderes Fenster, Papierkorb);
@@ -107,7 +108,7 @@
   function ablage(key, holen, neu, setzen) {
     let mein = txt(holen()), roh = lies(key);
     const merken = () => { mein = txt(holen()); roh = lies(key); };
-    const uebernehmen = (t) => { try { const e = einarbeiten(holen(), JSON.parse(t)); setzen?.(e); } catch { return; } merken(); neu?.(); };
+    const uebernehmen = (t) => { try { const e = einarbeiten(holen(), JSON.parse(geprueft(key, t))); setzen?.(e); } catch { return; } merken(); neu?.(); };
     const a = {
       sichern() {
         const jetzt = txt(holen()), da = lies(key);
@@ -128,7 +129,7 @@
   function aendern(key, leer, fn) {
     ablagen.get(key)?.sichern();
     let d; try { d = JSON.parse(lies(key)); } catch { d = null; }
-    const ok = schreibe(key, txt(fn(d ?? leer)));
+    const ok = schreibe(key, geprueft(key, txt(fn(d ?? leer))));
     ablagen.get(key)?.abgleichen();
     return ok;
   }

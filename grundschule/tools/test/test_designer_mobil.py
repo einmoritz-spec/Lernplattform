@@ -24,7 +24,7 @@ def pw():
 
 
 def oeffne(pw, geraet, fmt=FORMAT):
-    ctx = pw.new_context(**GERAETE[geraet])
+    ctx = pw.new_context(bypass_csp=True, **GERAETE[geraet])
     pg = ctx.new_page()
     pg.fehler = []
     pg.on("pageerror", lambda e: pg.fehler.append(str(e)))
@@ -172,7 +172,7 @@ def test_vorschau_handy(pw):
 
 
 def test_start_handy(pw):
-    ctx = pw.new_context(**GERAETE["nord"])
+    ctx = pw.new_context(bypass_csp=True, **GERAETE["nord"])
     pg = ctx.new_page()
     pg.goto(URL)
     pg.wait_for_function("window.AB && AB.B && AB.B.eigen && window.ABEditor", timeout=30000)

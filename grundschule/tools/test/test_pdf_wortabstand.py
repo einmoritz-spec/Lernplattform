@@ -20,7 +20,7 @@ def breite_ohne_kerning(datei, wort, size_pt):
 def pg():
     with sync_playwright() as p:
         b = p.chromium.launch()
-        s = b.new_page()
+        s = b.new_page(bypass_csp=True)
         s.goto(URL)
         s.wait_for_function("window.AB && AB.ctxBasis && window.ABEditor", timeout=30000)
         s.evaluate("() => document.fonts.ready")

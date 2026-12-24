@@ -35,7 +35,7 @@ async def wechsle(p, ziel):
 
 
 async def neu(b, werkzeug, uhr=None, skript=None, w=1366, h=768):
-    c = await b.new_context(viewport={"width": w, "height": h})
+    c = await b.new_context(bypass_csp=True, viewport={"width": w, "height": h})
     if uhr:
         await c.clock.install(time=uhr)
     if skript:
@@ -300,10 +300,12 @@ DA = """async id => { await ABSpeicher.init(); const k = KL.klasse(), s = k.eins
 
 
 async def empfangen(b, url):
-    c = await b.new_context(viewport={"width": 1366, "height": 768})
+    c = await b.new_context(bypass_csp=True, viewport={"width": 1366, "height": 768})
     p = await c.new_page(); p.fehler = []
     p.on("pageerror", lambda e: p.fehler.append(str(e)))
-    await p.goto(url); await p.wait_for_function("window.KL&&KL.aktiv"); await p.wait_for_timeout(1500)
+    await p.goto(url); await p.wait_for_function("window.KL&&KL.aktiv")
+    if "?k=" in url and "?k=v" not in url: await p.click(".ab-frage .ja")
+    await p.wait_for_timeout(1500)
     return c, p
 
 

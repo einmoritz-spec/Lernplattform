@@ -44,7 +44,7 @@
           <button class="kw-rund" data-t="zurueck" data-tip="Voriges Bild (←)" ${i > 0 ? "" : "disabled"}>${ic("M15 5l-7 7 7 7")}</button>
           <span class="kw-bi-titel">${esc(e.titel || "Bild")}</span>
           <button class="kw-rund" data-t="vor" data-tip="Nächstes Bild (→)" ${i >= 0 && i < l.length - 1 ? "" : "disabled"}>${ic("M9 5l7 7-7 7")}</button>
-          ${e.quelle && !/^#\/klasse/.test(e.quelle) ? `<a class="kw-rund leise" href="${esc(e.quelle)}" data-tip="Zur Seite des Bildes">${ic("M14 4h6v6M20 4l-9 9M18 14v5H5V6h5")}</a>` : ""}
+          ${LPPruefen.adresse(e.quelle) && !/^#\/klasse/.test(e.quelle) ? `<a class="kw-rund leise" href="${esc(e.quelle)}" data-tip="Zur Seite des Bildes">${ic("M14 4h6v6M20 4l-9 9M18 14v5H5V6h5")}</a>` : ""}
           <button class="kw-rund leise" data-t="wahl" data-tip="Anderes Bild">${ic("M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4")}</button>
         </div></div>`;
       const img = $(".kw-bi-rahmen img", el);

@@ -710,6 +710,7 @@ baustein("wuerfelbau", {
     if (!d.anw || Object.values(WG_ANW).includes(d.anw)) d.anw = WG_ANW[d.modus] || WG_ANW.bauplan;
   },
   render(d, c) {
+    if (d.geb?.some(h => h.some(z => z.some(v => !(Number.isInteger(v) && v >= 0 && v <= 20))))) d.geb = d.geb.map(h => h.map(z => z.map(v => Math.max(0, Math.min(20, Math.round(+v) || 0)))));
     if (!d.geb || (!d.eigen && (d.geb.length !== d.n || d.geb[0].length !== (+d.feld || 3))) || !d.var || d.var.length !== d.geb.length) this.gen(d);
     const teile = d.geb.map((h, i) => wgTeil(d, c, h, d.var[i], i));
     const iw = Math.max(...teile.map(t => t.w)) + 6, sp = Math.max(1, Math.min(teile.length, Math.floor((c.w + 8) / (iw + 8)))), ab = sp > 1 ? (c.w - sp * iw) / (sp - 1) : 0;

@@ -70,7 +70,7 @@
     const a = ARTEN[e.art], v = vorlage(e); e.felder = belegung(e);
     aufraeumen(e.felder);
     if (e.felder[fokusI] !== fokus) { fokusI = Math.max(0, e.felder.indexOf(fokus)); fokus = e.felder[fokusI]; }
-    el.innerHTML = `<div class="kw-ra-raster art-${e.art}" style="grid-template-columns:${v.cols};grid-template-rows:${v.rows};grid-template-areas:${a.areas.join(" ")}">
+    el.innerHTML = `<div class="kw-ra-raster art-${esc(e.art)}" style="grid-template-columns:${v.cols};grid-template-rows:${v.rows};grid-template-areas:${a.areas.join(" ")}">
       ${e.felder.map((w, i) => `<section class="kw-feld ${i === fokusI ? "fokus" : ""}" data-w="${w}" data-i="${i}" data-k="${i}" style="grid-area:${FELD[i]}">
         <div class="kw-feld-kopf">
           <button class="kw-feld-wahl" data-i="${i}" id="kwFeld${i}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>
@@ -193,7 +193,7 @@
     if (KL.aktiv === "raster" && el) { zeichne(); dispatchEvent(new Event("resize")); } else KL.geh("#/klasse/raster");
   }
   const tbHtml = () => { const l = TB().liste; return `<div class="kw-pop-titel kw-tb-titel">Tafelbilder</div><div class="kw-tb-liste">
-    ${l.map(t => `<span class="kw-tb"><button data-tb="${t.id}" data-tip="${esc(ARTEN[t.art]?.name || "")}">${esc(t.name)}</button><button data-tbx="${t.id}" aria-label="Löschen" data-tip="Löschen">${ic("M6 6l12 12M18 6 6 18")}</button></span>`).join("")}
+    ${l.map(t => `<span class="kw-tb"><button data-tb="${esc(t.id)}" data-tip="${esc(ARTEN[t.art]?.name || "")}">${esc(t.name)}</button><button data-tbx="${esc(t.id)}" aria-label="Löschen" data-tip="Löschen">${ic("M6 6l12 12M18 6 6 18")}</button></span>`).join("")}
     <button class="kw-tb-neu" data-tbneu>${ic("M12 5v14M5 12h14")}${l.length ? "Sichern" : "Aktuelle Tafel sichern"}</button></div>`; };
 
   /* Auswahl der Anordnung (Knopf in der oberen Leiste) */

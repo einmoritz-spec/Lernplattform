@@ -79,7 +79,7 @@
         ${chips ? `<div class="th-auch"><span>Auch in</span>${chips}</div>` : ""}</div>`;
     }
     return `<li class="th-z ${offen ? "offen" : ""} ${h.nur ? "nur" : ""}" data-k="${esc(k)}" ${h.nur ? `data-zs="${esc(k)}"` : ""} style="--zs:var(--zs-${esc(h.reihe)})">
-      <span class="th-c" aria-hidden="true"><img src="${esc(window.kleinBild(`bilder/zeitschriften/cover/${h.id}.webp`))}" alt="" loading="lazy" decoding="async" onerror="this.remove()"></span>
+      <span class="th-c" aria-hidden="true"><img src="${esc(window.kleinBild(`bilder/zeitschriften/cover/${h.id}.webp`))}" alt="" loading="lazy" decoding="async" data-ohne-bild-weg></span>
       <div class="th-t"><button class="th-titel" ${h.nur ? "" : `aria-expanded="${offen}"`} lang="de">${esc(a.titel)}</button>${kurz && !offen ? `<p class="th-kurz">${kurz}</p>` : ""}${mehr}<div class="th-fuss">${fuss}</div></div>
       <div class="th-r">${dateien ? window.HeftMaterial.knopfHtml(h.id, a.seite, dateien) : ""}${h.nur ? "" : `<span class="th-pfeil">${PFEIL}</span>`}</div></li>`;
   }

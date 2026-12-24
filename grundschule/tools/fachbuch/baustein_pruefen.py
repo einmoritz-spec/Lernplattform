@@ -4,7 +4,7 @@ typ=sys.argv[1]; out=sys.argv[2]
 srv=subprocess.Popen(["python3","-m","http.server","8798","-d","/home/claude/Lernplattform/grundschule"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL); time.sleep(1)
 async def main():
     async with async_playwright() as p:
-        b=await p.chromium.launch(); pg=await b.new_page(viewport={"width":1400,"height":1900})
+        b=await p.chromium.launch(); pg=await b.new_page(bypass_csp=True, viewport={"width":1400,"height":1900})
         errs=[]; pg.on("pageerror", lambda e: errs.append(str(e)))
         await pg.goto("http://localhost:8798/#/arbeitsblatt"); await pg.wait_for_function(f"window.ABEditor && window.AB && AB.B['{typ}']", timeout=20000)
         modi=await pg.evaluate("""async (t) => { const B=AB.B[t]; const fm=B.f.find(x=>x.k==='modus'); const modi=fm?fm.o.map(o=>o[0]):[null];

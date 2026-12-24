@@ -28,6 +28,7 @@ async function init() {
   bereit = (async () => {
     try { db = await oeffnen(); docs = await tx("readonly", s => s.getAll()) || []; eigene = await tx("readonly", s => s.getAll(), EIG) || []; }
     catch { db = null; docs = lsGet("abNotfall", []); eigene = lsGet("abEigene", []); }
+    docs = docs.filter(d => { try { return !!LPPruefen.blattAufbau(d); } catch { return false; } });
     docs.forEach(d => stand.set(d.id, d.geaendert));
     eigene.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
     docs.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
@@ -103,6 +104,7 @@ return {
   /* gelöschtes Blatt zurückholen, mit altem Datum */
   async zurueck(d) {
     if (docs.some(x => x.id === d.id)) return;
+    d = LPPruefen.blattAufbau(d);
     docs.push(d); docs.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
     if (db) { if (await schreiben("blatt:" + d.id, ST, () => docs.find(x => x.id === d.id))) stand.set(d.id, d.geaendert); } else lsSet("abNotfall", docs);
   },

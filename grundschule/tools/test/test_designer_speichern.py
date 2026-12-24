@@ -10,7 +10,7 @@ from test_designer_eigenschaften import ALLE
 def pg():
     with sync_playwright() as p:
         br = p.chromium.launch()
-        seite = br.new_page(viewport={"width": 1440, "height": 1000})
+        seite = br.new_page(bypass_csp=True, viewport={"width": 1440, "height": 1000})
         seite.fehler = []
         seite.on("pageerror", lambda e: seite.fehler.append(str(e)))
         seite.goto(URL)

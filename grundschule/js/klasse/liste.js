@@ -117,11 +117,11 @@ thead th{font:800 9pt Nunito,sans-serif;height:9mm;white-space:normal;overflow-w
     const r = new FileReader();
     r.onload = () => {
       try {
-        const d = JSON.parse(r.result); const q = d.klasse || d;
+        const d = JSON.parse(r.result), q = LPPruefen.wert("gsp.klassenwerkzeuge", d.klasse || d);
         if (!Array.isArray(q.kinder)) throw 0;
         const k = klasseAnlegen(q.name ? `${q.name}` : "Geladene Klasse");
         if (D.klassen.some(x => x !== k && x.name === k.name)) k.name += " (geladen)";
-        Object.assign(k, { kinder: q.kinder, spalten: q.spalten?.length ? q.spalten : k.spalten, regeln: q.regeln || [], teams: q.teams || [], fest: q.fest && typeof q.fest === "object" ? q.fest : undefined });
+        Object.assign(k, { kinder: q.kinder, spalten: Array.isArray(q.spalten) && q.spalten.length ? q.spalten : k.spalten, regeln: Array.isArray(q.regeln) ? q.regeln : [], teams: Array.isArray(q.teams) ? q.teams : [], fest: q.fest && typeof q.fest === "object" ? q.fest : undefined });
         k.kinder.forEach(c => Schuljahr.bereinige(c));
         const sitz = KL.sitzPruefen(q.sitz); if (sitz) k.sitz = sitz;
         // ab Version 2 reisen Einstellungen (Ampel, Timer …) und Tagesplan mit
@@ -154,7 +154,7 @@ thead th{font:800 9pt Nunito,sans-serif;height:9mm;white-space:normal;overflow-w
     const grWahl = c => `<option value="">–</option>` + Array.from({ length: grMax }, (_, i) => `<option value="${i + 1}" ${fg[c.id] === i + 1 ? "selected" : ""}>${i + 1}</option>`).join("");
     el.innerHTML = `<div class="kw-liste">
       <div class="kw-li-kopf">
-        <div class="kw-li-klassen">${D.klassen.map(x => `<button class="kw-li-klasse ${x === k ? "an" : ""}" data-k="${x.id}">${esc(x.name)}<small>${x.kinder.length}</small></button>`).join("")}
+        <div class="kw-li-klassen">${D.klassen.map(x => `<button class="kw-li-klasse ${x === k ? "an" : ""}" data-k="${esc(x.id)}">${esc(x.name)}<small>${x.kinder.length}</small></button>`).join("")}
           <button class="kw-rund" id="kwLiNeuK" data-tip="Neue Klasse">${ic("M12 5v14M5 12h14")}</button></div>
         <div class="kw-li-werkz">
           <button class="kw-knopf ${auge ? "an" : ""}" id="kwLiAuge">${ic(auge ? KL.AUGE : KL.AUGE_ZU)}${auge ? "Niveaus und Gruppen ausblenden" : "Niveaus und Gruppen zeigen"}</button>
@@ -170,11 +170,11 @@ thead th{font:800 9pt Nunito,sans-serif;height:9mm;white-space:normal;overflow-w
       <div class="kw-li-raster">
         <section class="kw-li-kinder">
           <table class="${auge ? "" : "gitter"}"><thead><tr><th class="name">${k.kinder.length} Kinder${w.size ? ` · ${w.size} heute nicht da` : ""} <button class="kw-mini" id="kwLiSort" data-tip="Nach Namen sortieren">A–Z</button></th>
-            ${auge ? sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("") + `<th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button></th><th class="gr">Gruppe</th>${jgAn ? `<th class="jg">Jahrgang</th>` : ""}` : ""}
+            ${auge ? sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${esc(s.id)}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("") + `<th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button></th><th class="gr">Gruppe</th>${jgAn ? `<th class="jg">Jahrgang</th>` : ""}` : ""}
             <th class="da">Heute da</th><th></th></tr></thead>
-          <tbody>${k.kinder.map(c => `<tr data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}${jgAn && KL.jahrgang(c) === 5 ? " weiter" : ""}">
+          <tbody>${k.kinder.map(c => `<tr data-id="${esc(c.id)}" class="${w.has(c.id) ? "fehlt" : ""}${jgAn && KL.jahrgang(c) === 5 ? " weiter" : ""}">
             <td class="name"><span contenteditable="plaintext-only" spellcheck="false" data-name>${esc(c.name)}</span></td>
-            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte${c.n?.[s.id] == null ? " offen" : ""}" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + `<td></td><td class="gr"><select data-gr aria-label="Feste Gruppe">${grWahl(c)}</select></td>${jgAn ? `<td class="jg"><div class="kw-seg klein" data-jg>${jg.map(n => `<button data-j="${n}" class="${KL.jahrgang(c) === n ? "an" : ""}">${n}</button>`).join("")}</div>${jgHinweis(c, jg)}</td>` : ""}` : ""}
+            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte${c.n?.[s.id] == null ? " offen" : ""}" data-sp="${esc(s.id)}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + `<td></td><td class="gr"><select data-gr aria-label="Feste Gruppe">${grWahl(c)}</select></td>${jgAn ? `<td class="jg"><div class="kw-seg klein" data-jg>${jg.map(n => `<button data-j="${n}" class="${KL.jahrgang(c) === n ? "an" : ""}">${n}</button>`).join("")}</div>${jgHinweis(c, jg)}</td>` : ""}` : ""}
             <td class="da"><label class="kw-schalter" data-tip="Heute da"><input type="checkbox" ${w.has(c.id) ? "" : "checked"} data-da><span></span></label></td>
             <td><button class="kw-mini" data-weg data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></td></tr>`).join("")}</tbody></table>
           <div class="kw-li-hinzu">
@@ -184,11 +184,11 @@ thead th{font:800 9pt Nunito,sans-serif;height:9mm;white-space:normal;overflow-w
         </section>
         <section class="kw-li-regeln">
           <h3>Regeln für Gruppen</h3>
-          <div class="kw-li-regelliste">${k.regeln.map((r, i) => `<div class="kw-li-regel ${r.typ}"><span>${esc(nameV.get(r.a))}</span><i>${r.typ === "nein" ? "nicht mit" : "mit"}</i><span>${esc(nameV.get(r.b))}</span><button class="kw-mini" data-rweg="${i}" data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></div>`).join("") || `<div class="kw-li-leer">Noch keine</div>`}</div>
+          <div class="kw-li-regelliste">${k.regeln.map((r, i) => `<div class="kw-li-regel ${esc(r.typ)}"><span>${esc(nameV.get(r.a))}</span><i>${r.typ === "nein" ? "nicht mit" : "mit"}</i><span>${esc(nameV.get(r.b))}</span><button class="kw-mini" data-rweg="${i}" data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></div>`).join("") || `<div class="kw-li-leer">Noch keine</div>`}</div>
           ${k.kinder.length > 1 ? `<div class="kw-li-regelneu">
-            <select id="kwRA">${k.kinder.map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join("")}</select>
+            <select id="kwRA">${k.kinder.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("")}</select>
             <div class="kw-seg klein" id="kwRTyp"><button data-t="nein" class="${regelTyp === "nein" ? "an" : ""}">nicht mit</button><button data-t="ja" class="${regelTyp === "ja" ? "an" : ""}">mit</button></div>
-            <select id="kwRB">${k.kinder.map((c, i) => `<option value="${c.id}" ${i === 1 ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select>
+            <select id="kwRB">${k.kinder.map((c, i) => `<option value="${esc(c.id)}" ${i === 1 ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select>
             <button class="kw-knopf haupt" id="kwRNeu">${ic("M12 5v14M5 12h14")}Regel</button></div>` : ""}
           <h3 class="kw-li-fest-t">Feste Einteilung</h3>
           <label class="kw-pop-schalter"><input type="checkbox" id="kwFestAn" ${k.fest?.an ? "checked" : ""}><span></span>„Zufällig“ ergibt immer diese Gruppen</label>

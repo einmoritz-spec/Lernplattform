@@ -24,12 +24,23 @@
   const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } };
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
-  const liste_ = k => { const v = lsGet(k, []); return Array.isArray(v) ? v : []; };
+  /* Zettel aus Speicher, Abgleich oder Datei: Kennung, Farbe und Maße so, wie sie die Anzeige erwartet; der Text bleibt */
+  const zahl_ = (v, lo, hi) => Number.isFinite(+v) ? Math.max(lo, Math.min(hi, +v)) : undefined;
+  const pruefe_ = n => {
+    if (!n || typeof n !== "object" || Array.isArray(n)) return null;
+    if (!/^[\w-]{1,80}$/.test(n.id)) n.id = uid();
+    if (n.t != null) n.t = String(n.t);
+    if (n.c != null) n.c = Math.round(zahl_(n.c, 0, FARBEN.length - 1) ?? 0);
+    for (const [k, lo, hi] of [["rot", -45, 45], ["w", 40, 2000], ["h", 30, 2000]]) if (n[k] != null && (typeof n[k] !== "number" || n[k] < lo || n[k] > hi)) { n[k] = zahl_(n[k], lo, hi); if (n[k] === undefined) delete n[k]; }
+    if (n.h_ != null && !/^#[^"<>]*$/.test(n.h_)) n.h_ = "#/";
+    return n;
+  };
+  const liste_ = k => { const v = lsGet(k, []); return Array.isArray(v) ? v.map(pruefe_).filter(Boolean) : []; };
   let Z = [...liste_(LS).filter(n => !n.fest), ...liste_(LS_FEST)];
   let speicherT = 0;
   const speichern = (sofort) => { clearTimeout(speicherT); const f = () => { abl ? abl.sichern() : lsSet(LS, Z.filter(n => !n.fest)); lsSet(LS_FEST, Z.filter(n => n.fest)); zaehler(); window.dispatchEvent(new Event("zettel-neu")); }; sofort ? f() : (speicherT = setTimeout(f, 250)); };
   /* Grundschule: Änderungen aus anderen Fenstern mischen statt überschreiben (zusammen.js) */
-  const abl = window.Zusammen?.ablage(LS, () => Z.filter(n => !n.fest), () => { zeichne(); zaehler(); seiteNeu(); window.dispatchEvent(new Event("zettel-neu")); }, l => { Z = [...l, ...Z.filter(n => n.fest)]; });
+  const abl = window.Zusammen?.ablage(LS, () => Z.filter(n => !n.fest), () => { zeichne(); zaehler(); seiteNeu(); window.dispatchEvent(new Event("zettel-neu")); }, l => { Z = [...(Array.isArray(l) ? l : []).map(pruefe_).filter(Boolean), ...Z.filter(n => n.fest)]; });
   window.addEventListener("papierkorb-geholt", () => festNeu());
   /* angeheftete Zettel aus anderen Tabs/Fächern übernehmen */
   const festNeu = () => { Z = [...Z.filter(n => !n.fest), ...liste_(LS_FEST)]; zeichne(); zaehler(); seiteNeu(); };
@@ -724,7 +735,7 @@
     };
     $("input[type=file]", el).onchange = async e => {
       const f = e.target.files[0]; if (!f) return;
-      try { const j = JSON.parse(await f.text()); const neu = (j.zettel || j || []).filter(n => n && n.a); neu.forEach(n => Z.push({ ...n, id: uid() })); speichern(true); zeichne(); liste(); } catch { }
+      try { const j = JSON.parse(await f.text()); const neu = (j.zettel || j || []).filter(n => n && typeof n.a === "object" && n.a).map(n => pruefe_({ ...n, id: uid() })); Z.push(...neu); speichern(true); zeichne(); liste(); } catch { }
       e.target.value = "";
     };
     $(".zt-gruppen", el).onclick = e => {
@@ -751,7 +762,7 @@
     $(".zt-gruppen", el).innerHTML = !Z.length ? `<div class="leer">Noch keine Zettel. ${matchMedia("(hover: none)").matches ? "Über das Menü (Notizen › Anheften-Symbol)" : "Mit <kbd>n</kbd>"} klebst du überall einen an.</div>`
       : !ns.length ? `<div class="leer">Nichts gefunden.</div>`
         : [...gr].map(([g, l]) => `<section class="zt-gruppe ${zu.has(g) ? "zu" : ""}"><button class="zt-gk" data-g="${esc(g)}"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>${esc(g)}<span>${l.length}</span></button>
-          <div class="zt-raster">${l.map(n => `<div class="zt-karte" data-id="${n.id}" role="link" tabindex="0"><div class="zt-kb" style="--c:${FARBEN[n.c || 0]};--r:${n.rot || 0}deg">${(n.t || "").trim() ? ansichtHtml(n.t, false) : "<i>leer</i>"}<button class="zt-kweg" data-weg="${n.id}" aria-label="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
+          <div class="zt-raster">${l.map(n => `<div class="zt-karte" data-id="${esc(n.id)}" role="link" tabindex="0"><div class="zt-kb" style="--c:${FARBEN[n.c || 0]};--r:${+n.rot || 0}deg">${(n.t || "").trim() ? ansichtHtml(n.t, false) : "<i>leer</i>"}<button class="zt-kweg" data-weg="${esc(n.id)}" aria-label="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
             <div class="zt-herk">${n.fest ? "in allen Fächern sichtbar" : (n.weg ? '<b>Stelle nicht mehr gefunden · </b>' : "") + esc(n.wo?.d || "")}</div></div>`).join("")}</div></section>`).join("");
   }
   function springe(n) {

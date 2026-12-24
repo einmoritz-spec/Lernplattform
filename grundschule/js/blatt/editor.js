@@ -270,7 +270,7 @@ function einfuegen(b, index) {
   if (b.typ === "bild" && !b.frei && !pz?.neben && !(pz && pz.bf < .999)) zuFrei(b);
   kopfFuerBogen(b);
   geaendert(true);
-  requestAnimationFrame(() => requestAnimationFrame(() => $(`.ab-bs[data-id="${b.id}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" })));
+  requestAnimationFrame(() => requestAnimationFrame(() => $(`.ab-bs[data-id="${esc(b.id)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" })));
 }
 /* Zwei gleiche Bausteine zu einem: die Elemente des neuen kommen hinten an, der Baustein wird um den freien Platz breiter.
    Geht nur bei Bausteinen mit einer Liste von Elementen (items); sonst wird normal eingefügt. */
@@ -443,7 +443,7 @@ async function zeige(a, teil) {
   if (teil?.[0] === "bausteine") { browserNach = true; teil = [ABSpeicher.aktuell()?.id]; history.replaceState(null, "", "#/arbeitsblatt/" + teil[0]); }
   if (teil?.[0] === "alle") dateiSeite = "blaetter";
   else if (teil?.[0] === "neu") dateiSeite = "neu";
-  else if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
+  else if (teil?.[0] === "teilen" && teil[1]) { geteilt = await teilenOeffnen(teil[1]); if (weggegangen()) return; if (!geteilt) history.replaceState(null, "", "#/arbeitsblatt/" + ABSpeicher.aktuell().id); }
   else if (teil?.[0] && ABSpeicher.holen(teil[0])) { ABSpeicher.setze(teil[0]); if (teil[1] === "drucken") { dateiSeite = "drucken"; history.replaceState(null, "", "#/arbeitsblatt/" + teil[0]); } }
   /* Adresse zeigt auf ein Blatt, das es nicht (mehr) gibt: sagen, statt still ein anderes zu öffnen und dort weiterzuschreiben */
   if (teil?.[0] && !["alle", "neu", "teilen"].includes(teil[0]) && !ABSpeicher.holen(teil[0])) { blattFehlt(); return; }
@@ -703,7 +703,7 @@ function auswahlFelder() {
     vorne.unshift({ t: "wahl", k: "teileWahl", l: "Teilaufgaben", kompakt: true, reihe: true, o, akt: () => b.teile ? (b.teileArt || std) : "aus" });
   }
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
-  if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
+  if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${esc(b.id)}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
   if (b.typ === "bild" && b.frei) return { d: b, istB: true, titel: def.name, def, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "fw", l: "Breite (mm)", min: 8, max: 400 },
     { t: "wahl", k: "umfluss", l: "Text", o: [["oben", "Oben und unten"], ["vor", "Vor dem Text"], ["hinter", "Hinter dem Text"]], std: "oben" },
     { t: "text", k: "unter", l: "Bildunterschrift" }, { t: "an", k: "rahmen", l: "Rahmen" }, ...quellenFelder(b), { t: "knopf", a: "ablauf", l: "In den Textfluss setzen" }] };
@@ -733,12 +733,12 @@ function zahlFeld(f, id, wert, lab) {
     const st = []; for (let e = 0; e < 8; e++) for (const m of [1, 2, 5]) { const x = m * 10 ** e; if (x >= f.min && x <= f.max) st.push(x); }
     if (!st.includes(+v) && +v) { st.push(+v); st.sort((a, b) => a - b); }
     const i = Math.max(0, st.indexOf(+v)), p = st.length > 1 ? i / (st.length - 1) * 100 : 0, name = esc(f.l || "");
-    return `<div class="ab-f ab-schieber"><label for="${id}">${name}</label><input type="range" data-sl data-stops="${st.join(",")}" class="ab-range" min="0" max="${st.length - 1}" step="1" value="${i}" style="--p:${p}%" aria-label="${name}"><span class="ab-slw"><input type="number" class="breit" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="1" value="${v}"></span></div>`;
+    return `<div class="ab-f ab-schieber"><label for="${id}">${name}</label><input type="range" data-sl data-stops="${st.join(",")}" class="ab-range" min="0" max="${st.length - 1}" step="1" value="${i}" style="--p:${p}%" aria-label="${name}"><span class="ab-slw"><input type="number" class="breit" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="1" value="${esc(v)}"></span></div>`;
   }
   const sl = f.schieber ?? (f.max != null && f.min != null && f.max > f.min && (f.max - f.min) / (f.step || 1) <= 2000);
-  if (!sl) return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${v}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
+  if (!sl) return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${esc(v)}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
   const p = Math.max(0, Math.min(100, ((+v || 0) - f.min) / (f.max - f.min) * 100)), name = esc((f.l || "").replace(/\s*\(mm\)/, "")), mm = /\(mm\)/.test(f.l || "");
-  return `<div class="ab-f ab-schieber"><label for="${id}">${name}</label><input type="range" data-sl class="ab-range" min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}" style="--p:${p}%" aria-label="${name}"><span class="ab-slw"><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}">${mm ? "<small>mm</small>" : ""}</span></div>`;
+  return `<div class="ab-f ab-schieber"><label for="${id}">${name}</label><input type="range" data-sl class="ab-range" min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${esc(v)}" style="--p:${p}%" aria-label="${name}"><span class="ab-slw"><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${esc(v)}">${mm ? "<small>mm</small>" : ""}</span></div>`;
 }
 
 /* Obere Leiste: Schrift, Format, Lineatur, Klasse, Blatt, Lesehilfe, Fassung, Lösungen */
@@ -1022,7 +1022,7 @@ function zahlMenue(f, id, wert, d) {
   let stops = "";
   if (f.max != null && f.min > 0 && f.max / f.min >= 50) { const st = []; for (let e = 0; e < 8; e++) for (const m of [1, 2, 5]) { const x = m * 10 ** e; if (x >= f.min && x <= f.max) st.push(x); } if (!st.includes(f.min)) st.unshift(f.min); if (!st.includes(f.max)) st.push(f.max); stops = st.join(","); }
   const zeichen = Math.max(2, String(f.max ?? 99999).length + (String(f.step || 1).includes(".") || String(f.step || 1) === "0.5" ? 2 : 0));
-  return `<div class="ab-f am-zeile"><label for="${id}">${esc(lt)}${hinweisHtml(lh)}</label><div class="ab-zahl am-zahl"><button data-schritt="-1" data-k="${f.k}" aria-label="${esc(lt)}: weniger" ${f.min != null && +v <= f.min ? "disabled" : ""}>−</button><input type="number" inputmode="${(f.step || 1) % 1 ? "decimal" : "numeric"}" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""} ${stops ? `data-stops="${stops}"` : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${v}" style="width:${zeichen * .62 + 1}em">${einheit ? `<small>${einheit}</small>` : ""}<button data-schritt="1" data-k="${f.k}" aria-label="${esc(lt)}: mehr" ${f.max != null && +v >= f.max ? "disabled" : ""}>+</button></div></div>`;
+  return `<div class="ab-f am-zeile"><label for="${id}">${esc(lt)}${hinweisHtml(lh)}</label><div class="ab-zahl am-zahl"><button data-schritt="-1" data-k="${f.k}" aria-label="${esc(lt)}: weniger" ${f.min != null && +v <= f.min ? "disabled" : ""}>−</button><input type="number" inputmode="${(f.step || 1) % 1 ? "decimal" : "numeric"}" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""} ${stops ? `data-stops="${stops}"` : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${esc(v)}" style="width:${zeichen * .62 + 1}em">${einheit ? `<small>${einheit}</small>` : ""}<button data-schritt="1" data-k="${f.k}" aria-label="${esc(lt)}: mehr" ${f.max != null && +v >= f.max ? "disabled" : ""}>+</button></div></div>`;
 }
 /* Mehrfachauswahl (z. B. 22 Aussagen): kurze Listen als Knöpfe, lange als „8 von 22 gewählt“ mit eigener Ansicht */
 function listeAus(f, d) {
@@ -1485,7 +1485,7 @@ async function fassungen(stufen) {
 /* Blätter-Auswahl am Namen */
 function blaetterMenue(knopf) {
   const zuletzt = ABSpeicher.liste().filter(d => d.id !== doc.id).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 8);
-  bandPopup(knopf, "blaetter", () => (zuletzt.length ? `<div class="ab-pop-titel">Zuletzt geöffnet</div>` + zuletzt.map(d => `<button data-id="${d.id}">${esc(d.name || "Arbeitsblatt")}<small>${datum(d.geoeffnet || d.geaendert)}</small></button>`).join("") + `<hr>` : "")
+  bandPopup(knopf, "blaetter", () => (zuletzt.length ? `<div class="ab-pop-titel">Zuletzt geöffnet</div>` + zuletzt.map(d => `<button data-id="${esc(d.id)}">${esc(d.name || "Arbeitsblatt")}<small>${datum(d.geoeffnet || d.geaendert)}</small></button>`).join("") + `<hr>` : "")
     + `<button data-seite="blaetter">${IC.ordner}Alle Blätter</button><button data-seite="neu">${IC.plus}Neues Blatt</button><button data-seite="bausteine">${IC.kategorie}Baustein-Verzeichnis</button><button data-seite="info">${IC.info}Informationen</button>`
     + (beruehrung() || istSchmal() ? `<hr>${touchSchalterHtml()}` : ""),
     pop => pop.onclick = e => { const b = e.target.closest("button"); if (!b) return; bandPop?.zu(); if (b.dataset.id) location.hash = "#/arbeitsblatt/" + b.dataset.id; else if (b.dataset.akt === "laden") laden(); else if (b.dataset.akt === "sichern") sichern(); else if (b.dataset.akt === "touch") touchUmschalten(); else dateiZeigen(b.dataset.seite); }, "ab-blaetterpop");
@@ -1632,7 +1632,7 @@ function bausteineIn(h) {
   const alle = Object.values(B).filter(d => !d.versteckt && !d.gestrichen && d.name), q = (bbQ || "").toLowerCase();
   const stat = d => bbWeg(d.typ) ? "weg" : bbAus(d.typ) ? "aus" : "an", n = { an: 0, aus: 0, weg: 0 }; alle.forEach(d => n[stat(d)]++);
   const treffer = d => (bbF === "alle" ? stat(d) !== "weg" : stat(d) === bbF) && (!q || (d.name + " " + (d.such || "")).toLowerCase().includes(q));
-  const karte = d => { const st = stat(d), bq = AB.typBuchAus?.(d.typ) && AB.QUELLEN.find(x => x.id === AB.quelleVonTyp(d.typ)); return `<div class="ab-bbk ${st}${bq ? " buchaus" : ""}" data-typ="${d.typ}"${bq ? ` data-tip="Buch ausgeblendet: ${esc(bq.kurz)}"` : ""}><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
+  const karte = d => { const st = stat(d), bq = AB.typBuchAus?.(d.typ) && AB.QUELLEN.find(x => x.id === AB.quelleVonTyp(d.typ)); return `<div class="ab-bbk ${st}${bq ? " buchaus" : ""}" data-typ="${esc(d.typ)}"${bq ? ` data-tip="Buch ausgeblendet: ${esc(bq.kurz)}"` : ""}><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
       <span class="ab-bbk-wz">${st === "weg" ? `<button data-bb="an" class="ab-bbk-knopf">Wiederherstellen</button>` : `<button data-bb="${st === "an" ? "aus" : "an"}" class="ab-bbk-auge ${st === "an" ? "an" : ""}" data-tip="${st === "an" ? "Ausblenden" : "Einblenden"}">${st === "an" ? IC.auge : IC.augeZu}</button>${st === "aus" ? `<button data-bb="weg" class="ab-bbk-muell" data-tip="Endgültig löschen">${IC.muell}</button>` : ""}`}</span></div>`; };
   const gruppen = nachReihe(KAT, x => x[0], ordnung().f).map(([k, nm]) => [k, nm, alle.filter(d => d.kat === k && treffer(d))]).filter(g => g[2].length);
   h.innerHTML = `<div class="ab-bb-titel"><h2>Baustein-Verzeichnis</h2>${ansSeg()}</div>
@@ -1668,7 +1668,7 @@ function buecherIn(h) {
   const n = { an: alle.filter(q => !aus(q)).length, aus: alle.filter(aus).length };
   const treffer = q => (bbBF === "alle" || (bbBF === "aus") === aus(q)) && (!q0 || [q.titel, q.kurz, q.autoren, q.verlag, q.text, ...(q.steckbriefe || [])].join(" ").toLowerCase().includes(q0));
   const fachN = q => (BUCH_FACH.find(f => f[0] === q.fach) || [, ""])[1];
-  const karte = q => `<div class="ab-buch${aus(q) ? " aus" : ""}" data-qbuch="${q.id}">${buchCover(q)}<div class="ab-buch-text"><em>${esc(fachN(q))}</em><b>${esc(q.titel)}</b><small>${esc([q.autoren, q.verlag + (q.jahr ? " " + q.jahr : "")].filter(Boolean).join(" · "))}</small><span>${esc(AB.quelleUmfang(q))}</span></div>${buchAuge(q.id, !aus(q))}</div>`;
+  const karte = q => `<div class="ab-buch${aus(q) ? " aus" : ""}" data-qbuch="${esc(q.id)}">${buchCover(q)}<div class="ab-buch-text"><em>${esc(fachN(q))}</em><b>${esc(q.titel)}</b><small>${esc([q.autoren, q.verlag + (q.jahr ? " " + q.jahr : "")].filter(Boolean).join(" · "))}</small><span>${esc(AB.quelleUmfang(q))}</span></div>${buchAuge(q.id, !aus(q))}</div>`;
   const reihe = alle.filter(treffer).sort((a, b) => BUCH_FACH.findIndex(f => f[0] === a.fach) - BUCH_FACH.findIndex(f => f[0] === b.fach));
   h.innerHTML = `<div class="ab-bb-titel"><h2>Baustein-Verzeichnis</h2>${ansSeg()}</div>
     <div class="ab-alle-leiste"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBuchSuche" placeholder="Buch suchen" value="${esc(bbBQ)}"></div>
@@ -1982,7 +1982,7 @@ const klName = (name, kl) => {
   return esc(n) + (k ? ` <small class="ab-kl">(${esc(k)})</small>` : "");
 };
 const klSuch = kl => kl ? ` kl. ${kl} klasse ${kl}` : "";
-const bibElNur = d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d._name0 && d._name0 !== d.name ? d._name0 + " " : "") + (d.such || "") + klSuch(d.klasse)).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg><span class="ab-bib-name">${klName(d.name, d.klasse)}</span></button>`;
+const bibElNur = d => `<button class="ab-bib-el" data-typ="${esc(d.typ)}" data-such="${esc((d.name + " " + (d._name0 && d._name0 !== d.name ? d._name0 + " " : "") + (d.such || "") + klSuch(d.klasse)).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg><span class="ab-bib-name">${klName(d.name, d.klasse)}</span></button>`;
 /* Untermenü je Baustein: die Hauptauswahl (Aufgabe, Art, Vorlage …) direkt in der Liste, ohne erst einzufügen */
 const VAR_KEYS = ["thema", "vorlage", "versuch", "geschichte", "art", "modus", "aufbau", "kontext"];
 function varianten(d) {
@@ -1997,10 +1997,10 @@ function varianten(d) {
   return n >= 3 ? { k: f.k, gruppen, n } : null;
 }
 function bibEl(d) {
-  if (d.liste) return `<button class="ab-bib-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify(d.liste.vor))}" data-such="${esc((d.liste.name + " " + d.name + " " + (d.such || "")).toLowerCase())}">${svgP(d.ic)}<span class="ab-bib-name">${esc(d.liste.name)}</span></button>`;
+  if (d.liste) return `<button class="ab-bib-el" data-typ="${esc(d.typ)}" data-vor="${esc(JSON.stringify(d.liste.vor))}" data-such="${esc((d.liste.name + " " + d.name + " " + (d.such || "")).toLowerCase())}">${svgP(d.ic)}<span class="ab-bib-name">${esc(d.liste.name)}</span></button>`;
   const v = varianten(d); if (!v) return bibElNur(d);
   const id = "v:" + d.typ;
-  const el = ([wert, name]) => `<button class="ab-bib-el ab-var-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify({ [v.k]: wert }))}" data-such="${esc((String(name) + " " + (abNamen0.get(`v:${d.typ}:${v.k}:${wert}`) || "") + " " + d.name).toLowerCase())}"><span class="ab-bib-name">${klamHtml(String(name).replace(/<[^>]+>/g, ""))}</span></button>`;
+  const el = ([wert, name]) => `<button class="ab-bib-el ab-var-el" data-typ="${esc(d.typ)}" data-vor="${esc(JSON.stringify({ [v.k]: wert }))}" data-such="${esc((String(name) + " " + (abNamen0.get(`v:${d.typ}:${v.k}:${wert}`) || "") + " " + d.name).toLowerCase())}"><span class="ab-bib-name">${klamHtml(String(name).replace(/<[^>]+>/g, ""))}</span></button>`;
   // Untergruppen nie als weitere Klappmenüs: kleine Zwischentitel; bei Gruppen mit je nur einem Eintrag ganz flach
   const flach = v.gruppen.length === 1 || v.n < v.gruppen.length * 2;
   const inhalt = flach ? v.gruppen.flatMap(g => g[1]).map(el).join("")
@@ -2052,8 +2052,8 @@ const satzVon = r => r.satz || (r.typ === "material" && r.vor && !r.samml ? (() 
 function recKnopf(r, mitOrt) {
   { const nm = recNameAnz(r); if (nm !== r.name) r = { ...r, name: nm, such: (nm + " " + (r.such || r.name)).toLowerCase() }; }
   const kl = r.kl || B[r.typ]?.klasse, satz = satzVon(r);
-  if (r.samml) return `<button class="ab-bib-el ab-smg" data-typ="${r.typ}" data-samml="${esc(r.samml)}"${r.themen ? ` title="${esc(r.themen)}"` : ""} data-such="${esc((r.such || r.name) + klSuch(kl))}">${satzIc}<span class="ab-bib-name"><b>${klName(r.name, kl)}</b>${r.themen ? `<small class="ab-smg-th">${esc((mitOrt && r.unter ? r.unter + ": " : "") + r.themen)}</small>` : ""}</span><small class="ab-satz-n" data-n="${r.n}">${r.n}</small></button>`;
-  return `<button class="ab-bib-el${satz ? " ab-satz-el" : ""}${r.typ === "material" ? " ab-mat-el" : ""}" data-typ="${r.typ}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""}${r.eigenFmt ? ` data-fmt="${esc(r.eigenFmt)}"` : ""}${satz ? ` data-satz="${esc(satz)}"` : ""} data-such="${esc(((r.such || r.name) + klSuch(kl)).toLowerCase())}">${satz ? satzIc : svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, kl)}${r.eigenFmt ? FMT_STIFT : ""}</span>${satz && r.n ? `<small class="ab-satz-n">${r.n}</small>` : ""}</button>`;
+  if (r.samml) return `<button class="ab-bib-el ab-smg" data-typ="${esc(r.typ)}" data-samml="${esc(r.samml)}"${r.themen ? ` title="${esc(r.themen)}"` : ""} data-such="${esc((r.such || r.name) + klSuch(kl))}">${satzIc}<span class="ab-bib-name"><b>${klName(r.name, kl)}</b>${r.themen ? `<small class="ab-smg-th">${esc((mitOrt && r.unter ? r.unter + ": " : "") + r.themen)}</small>` : ""}</span><small class="ab-satz-n" data-n="${r.n}">${r.n}</small></button>`;
+  return `<button class="ab-bib-el${satz ? " ab-satz-el" : ""}${r.typ === "material" ? " ab-mat-el" : ""}" data-typ="${esc(r.typ)}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""}${r.eigenFmt ? ` data-fmt="${esc(r.eigenFmt)}"` : ""}${satz ? ` data-satz="${esc(satz)}"` : ""} data-such="${esc(((r.such || r.name) + klSuch(kl)).toLowerCase())}">${satz ? satzIc : svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, kl)}${r.eigenFmt ? FMT_STIFT : ""}</span>${satz && r.n ? `<small class="ab-satz-n">${r.n}</small>` : ""}</button>`;
 }
 const FMT_STIFT = `<svg class="ab-fmt-stift" viewBox="0 0 24 24" aria-label="eigenes Format"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></svg>`;
 const satzIc = `<svg viewBox="0 0 24 24"><path d="M8 3h11v14H8zM5 6v15h11"/></svg>`;
@@ -2226,7 +2226,7 @@ addEventListener("hashchange", lphZu);
 
 function fachHtml(f) {
   let inhalt;
-  if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
+  if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${esc(e.typ)}" data-eigen="${esc(e.id)}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${esc(e.id)}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
   else { let lb0 = null; inhalt = f.bereiche.map(b => { const lb = lbVon(f.key, b.name0 || b.name), lk = `l:${f.key}:${lb}`, tr = lb && lb !== lb0 ? `<div class="ab-lb" data-nk="${esc(lk)}"><em>${lphMit(nameVon(lk, lb), "lb:" + f.key + "|" + lb)}</em></div>` : ""; lb0 = lb || lb0; return tr + (b.name
     ? `<div class="ab-kat ab-unterkat ab-ber${b.items.some(it => it.gr) ? " mit-gr" : ""}${bibOffen.has(b.id) ? " offen" : ""}" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}" data-such-ber="${esc((b.name + " " + (b.name0 || "") + " " + (lb ? nameVon(lk, lb) + " " + lb : "")).toLowerCase())}"><button class="ab-kat-kopf" data-nk="${esc("b:" + b.id)}">${IC.pfeil}<em>${klName(b.name, b.kl)}${lphKnopf(f.key + "|" + (b.name0 || b.name))}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
     : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}${f.key === "text" ? `<button class="ab-bib-el" data-sympop="1" data-such="symbol">${svgP("M4 4h7v7H4zM17.5 4a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M7.5 13.5l4 7h-8zM14 14h7v7h-7z")}<span class="ab-bib-name">Symbol</span></button>` : ""}</div>`); }).join(""); }
@@ -2731,7 +2731,7 @@ function zeichne() {
     ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && !geteilt ? `<div class="ab-kopfrand" style="left:0;top:0;width:100%;height:${pct(Math.max(6, L.m + p.dy), L.H)}"></div>` : ""}${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt && beruehrung() ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${[...p.stuecke].sort((a, b) => (b.frei && b.b.umfluss === "hinter") - (a.frei && a.b.umfluss === "hinter")).map(st => {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
-      return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""} ${st.frei ? "frei" : ""}" data-id="${st.b.id}" data-typ="${st.b.typ}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
+      return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""} ${st.frei ? "frei" : ""}" data-id="${esc(st.b.id)}" data-typ="${esc(st.b.typ)}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
         ${!st.umbruch && !geteilt ? zonenHtml(st) : ""}
         ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
         ${st.b.id === wahl && !st.umbruch && !geteilt ? (st.frei ? (st.b.typ === "bild" ? ["ol", "or", "ul", "ur"].map(e => `<span class="ab-rand ab-reck ${e}" data-rand="${e[1]}"${e[0] === "o" ? " data-oben" : ""}></span>`).join("") : `<span class="ab-rand links" data-rand="l"></span><span class="ab-rand rechts" data-rand="r"></span>`) : griffe(st.b)) : ""}
@@ -2741,7 +2741,7 @@ function zeichne() {
     }).join("")}
     ${platzHtml(p)}${geteilt ? "" : quelleFehltHtml(p)}
     ${geteilt ? "" : symGriffe(p, L)}
-    ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.sym ? "sym" : ""} ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
+    ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.sym ? "sym" : ""} ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${esc(f.id)}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`; }).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${tn() && istHandy() ? "Unten auf „Baustein“ tippen, um Aufgaben hinzuzufügen." : istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
   $$("[data-bqfehlt]", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); const p = L.seiten.find(x => x.nr === +b.dataset.bqfehlt), da = new Set(); if (p) quellenErgaenzen(AB.bq.seite(doc, p).fehlt.filter(x => !da.has(x.src) && da.add(x.src))); }; });
   $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); if (b.dataset.seiteweg != null) seiteLoeschen(+b.dataset.seiteweg); else seiteFormat(+b.dataset.fmtseite); }; });
@@ -3367,18 +3367,18 @@ function symGriffe(p, Lp) {
     if (st.off === 0 && (b.sym || []).length) {
       const m = symMass(b), z = (st.r.zonen || []).find(z => z.t === "text" && z.k === "anw"); if (z) {
         const x0 = 0;
-        b.sym.forEach((k, j) => h += `<div class="ab-symgriff" data-id="${b.id}" data-art="nr" data-j="${j}" style="left:${pct(st.x + x0 + j * m.schritt, Lp.W)};top:${pct(st.y + m.d * .07, Lp.H)};width:${pct(m.g, Lp.W)};height:${pct(m.g, Lp.H)}"></div>`);
+        b.sym.forEach((k, j) => h += `<div class="ab-symgriff" data-id="${esc(b.id)}" data-art="nr" data-j="${j}" style="left:${pct(st.x + x0 + j * m.schritt, Lp.W)};top:${pct(st.y + m.d * .07, Lp.H)};width:${pct(m.g, Lp.W)};height:${pct(m.g, Lp.H)}"></div>`);
       }
     }
     // Platz neben dem QR-Code: Griff am Symbol bzw. leerer Platz zum Antippen
     for (const q of qrSlots(st)) {
       const st2 = `left:${pct(st.x + q.x, Lp.W)};top:${pct(st.y - st.off + q.y, Lp.H)};width:${pct(q.g, Lp.W)};height:${pct(q.g, Lp.H)}`;
-      h += b.qrSym ? `<div class="ab-symgriff" data-id="${b.id}" data-art="qr" data-j="0" style="${st2}"></div>`
-        : `<div class="ab-qrplatz${b.id === wahl ? " sicht" : ""}" data-id="${b.id}" style="${st2}" data-tip="Symbol in den Code"><svg viewBox="0 0 24 24"><path d="M12 7v10M7 12h10"/></svg></div>`;
+      h += b.qrSym ? `<div class="ab-symgriff" data-id="${esc(b.id)}" data-art="qr" data-j="0" style="${st2}"></div>`
+        : `<div class="ab-qrplatz${b.id === wahl ? " sicht" : ""}" data-id="${esc(b.id)}" style="${st2}" data-tip="Symbol in den Code"><svg viewBox="0 0 24 24"><path d="M12 7v10M7 12h10"/></svg></div>`;
     }
     if (AB.teilSymAn(b)) for (const mm of (st.r.bodySvg ?? st.r.svg ?? "").matchAll(/data-tslot="(\d+)" data-x="([\d.-]+)" data-y="([\d.-]+)"/g)) {
       const i = +mm[1], yy = +mm[3] + (st.r.kopfH || 0); if (!b.teilSym?.[i]) continue; const y = st.y - st.off + yy; if (yy < st.off - 1 || yy > st.off + st.h) continue;
-      h += `<div class="ab-symgriff" data-id="${b.id}" data-art="teil" data-j="${i}" style="left:${pct(st.x + +mm[2], Lp.W)};top:${pct(y, Lp.H)};width:${pct(AB.SYM_W, Lp.W)};height:${pct(AB.SYM_W, Lp.H)}"></div>`;
+      h += `<div class="ab-symgriff" data-id="${esc(b.id)}" data-art="teil" data-j="${i}" style="left:${pct(st.x + +mm[2], Lp.W)};top:${pct(y, Lp.H)};width:${pct(AB.SYM_W, Lp.W)};height:${pct(AB.SYM_W, Lp.H)}"></div>`;
     }
   }
   return h;
@@ -3394,7 +3394,7 @@ function symAnhaengen(pl, key) {
 function symBefestigen(pl, key, frei) {
   symAnhaengen(pl, key); wahlFrei = null; wahl = pl.b.id; zeigeEig(); geaendert(true); zeichne();
   const j = pl.art === "qr" ? 0 : pl.art === "nr" ? (pl.b.sym.length - 1) : pl.i;
-  if (document.querySelector(`.ab-symgriff[data-id="${pl.b.id}"][data-art="${pl.art}"][data-j="${j}"]`)) return;
+  if (document.querySelector(`.ab-symgriff[data-id="${esc(pl.b.id)}"][data-art="${esc(pl.art)}"][data-j="${j}"]`)) return;
   if (pl.art === "qr") delete pl.b.qrSym; else if (pl.art === "nr") pl.b.sym = pl.b.sym.slice(0, -1); else { const t = { ...pl.b.teilSym }; delete t[pl.i]; pl.b.teilSym = t; }
   const f = { id: uid(), sym: key, ratio: 1, w: freiSymW(), ...frei };
   doc.frei.push(f); wahl = null; wahlFrei = f.id; zeigeEig(); geaendert(true);
@@ -3432,7 +3432,7 @@ function symZiehen(ev, f, seite, o = {}) {
   // Plätze sichtbar machen
   const marken = plaetze.map(pl => { const d = document.createElement("div"); d.className = "ab-symplatz"; Object.assign(d.style, { left: pl.x / Lp.W * 100 + "%", top: pl.y / Lp.H * 100 + "%", width: pl.g / Lp.W * 100 + "%", height: pl.g / Lp.H * 100 + "%" }); seite.querySelector(".ab-treffer")?.appendChild(d); return d; });
   const setze = (x, y, g) => {
-    const el = seite.querySelector(`.ab-frei[data-frei="${f.id}"]`), gr = seite.querySelector(`svg [data-frei-sym="${f.id}"]`);
+    const el = seite.querySelector(`.ab-frei[data-frei="${esc(f.id)}"]`), gr = seite.querySelector(`svg [data-frei-sym="${esc(f.id)}"]`);
     if (el) Object.assign(el.style, { left: x / Lp.W * 100 + "%", top: y / Lp.H * 100 + "%", width: g / Lp.W * 100 + "%", height: g / Lp.H * 100 + "%" });
     if (gr) gr.setAttribute("transform", `translate(${x} ${y}) scale(${g / f.w})`);
   };
@@ -3919,7 +3919,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
         return `<div class="ab-f">${lab}<div class="ab-lin" data-k="${f.k}" style="--sp:${f.ohneBlatt ? 4 : 5}">${f.ohneBlatt ? "" : kachel("", "Blatt", "wie das Blatt", !wert, true)}${reihe.map(v => kachel(v, LIN_KURZ[v] || LINEATUR[v].kurz, LINEATUR[v].name, (wert || "") === v)).join("")}</div>${d?.typ && f.k ? `<button class="ab-link" data-a="linAbst" data-k="${f.k}">Abstände einstellen</button>` : ""}</div>`;
       }
       case "wuerfel": return `<div class="ab-f"><button class="knopf ab-wuerfel" data-a="wuerfel">${IC.wuerfel}${esc(f.l || "Neu würfeln")}</button></div>`;
-      case "knopf": return `<div class="ab-f"><button class="knopf ${f.gefahr ? "gefahr" : ""}" data-a="${f.a}">${esc(f.l)}</button></div>`;
+      case "knopf": return `<div class="ab-f"><button class="knopf ${f.gefahr ? "gefahr" : ""}" data-a="${esc(f.a)}">${esc(f.l)}</button></div>`;
       case "selbst": return selbstFeldHtml(d);
       case "bild": return `<div class="ab-f ab-bildwahl">${d.src ? `<img src="${esc(d.src)}" alt="">` : ""}<div class="reihe"><button class="knopf" data-a="hochladen">${IC.laden}Hochladen</button><button class="knopf" data-a="galerie">Aus der Galerie</button></div></div>`;
       case "breite": {
@@ -4105,7 +4105,7 @@ function inlineZu() {
 }
 function inlinePos() {
   if (!inline) return;
-  const f = stueckMitZone(inline.id, inline.zi), zEl = $(`.ab-bs[data-id="${inline.id}"] .ab-zone[data-zi="${inline.zi}"]`);
+  const f = stueckMitZone(inline.id, inline.zi), zEl = $(`.ab-bs[data-id="${esc(inline.id)}"] .ab-zone[data-zi="${inline.zi}"]`);
   if (!f || !zEl) { inlineZu(); return; }
   const mitte = $("#abMitte"), mr = mitte.getBoundingClientRect(), r = zEl.getBoundingClientRect(), z = f.z, el = inline.el;
   const st = f.st, P = seiteL(st.sp), grenze = st.frei ? (st.sp?.W || L.W) - 3 : P.m + (st.sp?.dx || 0) + P.cw;
@@ -4224,7 +4224,7 @@ function gruppeDirekt(id, g, tr) {
   box.className = "ab-elinline ab-grinline";
   const breite = Math.max(rr.width + 8, Math.min(bsR ? bsR.right - rr.left : rr.width, rr.width + 60));
   Object.assign(box.style, { left: p.left - 4 + "px", top: p.top - fs * .25 + "px", width: breite + "px" });
-  box.innerHTML = `<div contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;line-height:1.45;color:${info.farbe};white-space:pre-wrap">${esc(alt)}</div>`;
+  box.innerHTML = `<div contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;line-height:1.45;color:${esc(info.farbe)};white-space:pre-wrap">${esc(alt)}</div>`;
   $("#abMitte").appendChild(box);
   const ce = box.firstElementChild;
   elInline = { id, n: tr.n, info, box, ce, alt, rect: rr, gruppe: g };
@@ -4254,7 +4254,7 @@ function elementDirekt(id, tr) {
   box.className = "ab-elinline";
   const fs = info.size * AB.PT * k;
   Object.assign(box.style, { left: p.left - 3 + "px", top: p.top + p.height / 2 - fs * .72 + "px", minWidth: p.width + 6 + "px" });
-  box.innerHTML = `<span contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;color:${info.farbe};${info.b ? (AB.ECHT(info.fam) ? "font-weight:700;" : "-webkit-text-stroke:" + (fs * .045) + "px " + info.farbe + ";") : ""}${info.i ? "font-style:italic;" : ""}${info.u ? "text-decoration:underline;" : ""}${info.m ? "background:#fff0a0;" : ""}">${esc(alt.trim())}</span>`;
+  box.innerHTML = `<span contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;color:${esc(info.farbe)};${info.b ? (AB.ECHT(info.fam) ? "font-weight:700;" : "-webkit-text-stroke:" + (fs * .045) + "px " + info.farbe + ";") : ""}${info.i ? "font-style:italic;" : ""}${info.u ? "text-decoration:underline;" : ""}${info.m ? "background:#fff0a0;" : ""}">${esc(alt.trim())}</span>`;
   $("#abMitte").appendChild(box);
   const ce = box.firstElementChild;
   elInline = { id, n: tr.n, info, box, ce, alt: alt.trim(), rect: tr.rect, warVl: vlW != null, ziffern };
@@ -5242,7 +5242,7 @@ function themenPopup(knopf, auswahl, aenderung, passt) {
   $(".ab-pop")?.remove();
   let sel = new Set(auswahl);
   const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop ab-themenpop";
-  const zeile = t => `<button class="ab-thema ${sel.has(t.id) ? "an" : ""}" data-id="${t.id}" data-such="${esc((t.name + " " + t.gruppe + " " + t.paare.map(p => p.w).join(" ")).toLowerCase())}"><i></i><span>${esc(t.name)}</span><small>${t.paare.length}</small></button>`;
+  const zeile = t => `<button class="ab-thema ${sel.has(t.id) ? "an" : ""}" data-id="${esc(t.id)}" data-such="${esc((t.name + " " + t.gruppe + " " + t.paare.map(p => p.w).join(" ")).toLowerCase())}"><i></i><span>${esc(t.name)}</span><small>${t.paare.length}</small></button>`;
   const male = () => {
     pop.innerHTML = `<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Thema oder Wort suchen"></div><div class="ab-katliste">${AB.WORT.gruppen.map(g0 => ({ ...g0, themen: g0.themen.filter(t => (!t.q || !AB.quelleAus?.(t.q)) && (!passt || passt(t))) })).filter(g => g.themen.length).map(g => { const n = g.themen.filter(t => sel.has(t.id)).length; return `<div class="ab-kat ${n ? "offen" : ""}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g.name)}<span>${n ? `<b>${n}</b> / ` : ""}${g.themen.length}</span></button><div class="ab-kat-inhalt">${g.themen.map(zeile).join("")}</div></div>`; }).join("")}</div>${sel.size ? `<div class="ab-themen-fuss"><span>${sel.size} ${sel.size === 1 ? "Thema" : "Themen"} · ${new Set([...sel].flatMap(id => AB.WORT.themen[id]?.paare.map(p => p.w) || [])).size} Wörter</span><button data-leer>Leeren</button></div>` : ""}`;
     const inp = $("input", pop);
@@ -5377,9 +5377,11 @@ function teilen() {
 }
 async function teilenOeffnen(daten) {
   const schon = ABSpeicher.liste().find(d => d.quelle === daten.slice(0, 64) + daten.length);
-  if (schon) { ABSpeicher.setze(schon.id); return; }
-  try { const d = await entpacken(daten); d.quelle = daten.slice(0, 64) + daten.length; await ABSpeicher.neu(d); }
-  catch { meldung("Der Link ist leider beschädigt."); }
+  if (schon) { ABSpeicher.setze(schon.id); return true; }
+  let d; try { d = LPPruefen.blatt(await entpacken(daten)); } catch { meldung("Der Link ist leider beschädigt."); return false; }
+  /* Fremdes kommt nur nach Rückfrage dazu */
+  if (!await ABFrage.frage({ titel: "Geteiltes Blatt übernehmen?", text: `„${String(d.name || d.s.titel || "Arbeitsblatt").slice(0, 80)}“ kommt zu deinen Blättern dazu. Deine eigenen bleiben unverändert.`, ja: "Übernehmen" })) return false;
+  d.quelle = daten.slice(0, 64) + daten.length; await ABSpeicher.neu(d); return true;
 }
 function sichern() {
   const blob = new Blob([JSON.stringify({ arbeitsblatt: 1, ...doc }, null, 1)], { type: "application/json" });
@@ -5388,7 +5390,7 @@ function sichern() {
 function laden() {
   const inp = document.createElement("input"); inp.type = "file"; inp.accept = ".json,application/json";
   inp.onchange = async () => {
-    try { const d = JSON.parse(await inp.files[0].text()); if (!d.bs || !d.s) throw 0; delete d.arbeitsblatt; const neu = await ABSpeicher.neu(d); location.hash = "#/arbeitsblatt/" + neu.id; }
+    try { const d = JSON.parse(await inp.files[0].text()); delete d.arbeitsblatt; const neu = await ABSpeicher.neu(LPPruefen.blatt(d)); location.hash = "#/arbeitsblatt/" + neu.id; }
     catch { meldung("Diese Datei ist kein Arbeitsblatt."); }
   };
   inp.click();
@@ -6004,7 +6006,7 @@ let blaetterTaste = null; // Tasten in „Meine Blätter“ (Strg+A, Entf, Esc)
 let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
 function browserIn(h) {
   const docs = ABSpeicher.liste();
-  const seg = (k, o) => istSchmal() ? `<select data-filterwahl="${k}">${o.map(([v, n]) => `<option value="${v}" ${(bAnsicht[k] || "") === v ? "selected" : ""}>${/^\d$/.test(n) ? "Klasse " + n : n === "Alle Klassen" ? "Klasse" : n === "Alle Fächer" ? "Fach" : n}</option>`).join("")}</select>`
+  const seg = (k, o) => istSchmal() ? `<select data-filterwahl="${k}">${o.map(([v, n]) => `<option value="${esc(v)}" ${(bAnsicht[k] || "") === v ? "selected" : ""}>${/^\d$/.test(n) ? "Klasse " + n : n === "Alle Klassen" ? "Klasse" : n === "Alle Fächer" ? "Fach" : n}</option>`).join("")}</select>`
     : `<div class="ab-seg klein" data-filter="${k}">${o.map(([v, n]) => `<button data-v="${v}" class="${(bAnsicht[k] || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
   h.innerHTML = `<h2>Meine Blätter</h2><div class="ab-alle-leiste mit-korb">
       <div class="ab-bib-suche">${IC.suche}<input type="search" id="abAlleSuche" placeholder="Blätter suchen" value="${esc(bAnsicht.q || "")}"></div>
@@ -6025,7 +6027,7 @@ function browserIn(h) {
     const namen = [...gruppen.keys()].sort((a, b) => !a ? 1 : !b ? -1 : a.localeCompare(b, "de"));
     reihe = namen.flatMap(n => gruppen.get(n).map(d => d.id));
     for (const id of bAuswahl) if (!reihe.includes(id)) bAuswahl.delete(id); // Ausgefiltertes ist nicht mehr markiert
-    const karte = d => { const f = fachVon(d); return `<div class="ab-karte ${d.id === doc.id ? "offen" : ""} ${bAuswahl.has(d.id) ? "gewaehlt" : ""}" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
+    const karte = d => { const f = fachVon(d); return `<div class="ab-karte ${d.id === doc.id ? "offen" : ""} ${bAuswahl.has(d.id) ? "gewaehlt" : ""}" data-id="${esc(d.id)}"><div class="ab-karte-bild" data-vorschau="${esc(d.id)}"></div>
       <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[AB.planGruppeDoc?.(d)?.text || (d.s.klasse ? "Klasse " + (d.s.bereich || d.s.klasse) + (d.s.hj ? ", " + d.s.hj + ". Hj" : "") : ""), FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
       <div class="ab-karte-wz"><button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button></div></div>`; };
     $("#abAlleListe").innerHTML = ds.length ? namen.map(n => `${gruppen.size > 1 || n ? `<h3 class="ab-alle-ordner">${esc(n || "Ohne Ordner")}<small>${gruppen.get(n).length}</small></h3>` : ""}<div class="ab-alle-raster">${gruppen.get(n).map(karte).join("")}</div>`).join("")
@@ -6093,7 +6095,7 @@ function browserIn(h) {
 }
 function neuIn(h) {
   const vl = AB.VORLAGEN || [], mv = ABSpeicher.eigene("blatt");
-  h.innerHTML = `<h2>Neu</h2>${mv.length ? `<h3 class="ab-alle-ordner">Meine Vorlagen<small>${mv.length}</small></h3><div class="ab-alle-raster">${mv.map(v => `<div class="ab-karte" data-mv="${v.id}"><div class="ab-karte-bild" data-mvb="${v.id}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc([v.daten.s?.klasse ? "Klasse " + v.daten.s.klasse : "", datum(v.erstellt)].filter(Boolean).join(" · "))}</span></div><div class="ab-karte-wz"><button class="ab-ik klein" data-a="mvweg" data-tip="Vorlage löschen">${IC.muell}</button></div></div>`).join("")}</div><h3 class="ab-alle-ordner">Leeres Blatt</h3>` : ""}<div class="ab-alle-raster">
+  h.innerHTML = `<h2>Neu</h2>${mv.length ? `<h3 class="ab-alle-ordner">Meine Vorlagen<small>${mv.length}</small></h3><div class="ab-alle-raster">${mv.map(v => `<div class="ab-karte" data-mv="${esc(v.id)}"><div class="ab-karte-bild" data-mvb="${esc(v.id)}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc([v.daten.s?.klasse ? "Klasse " + v.daten.s.klasse : "", datum(v.erstellt)].filter(Boolean).join(" · "))}</span></div><div class="ab-karte-wz"><button class="ab-ik klein" data-a="mvweg" data-tip="Vorlage löschen">${IC.muell}</button></div></div>`).join("")}</div><h3 class="ab-alle-ordner">Leeres Blatt</h3>` : ""}<div class="ab-alle-raster">
     <div class="ab-karte ab-karte-neu" data-v="-1"><div class="ab-karte-bild">${IC.plus}</div><div class="ab-karte-text"><b>Leeres Blatt</b><span>${doc.s.klasse ? "Klasse " + doc.s.klasse : "Grundschrift · Lineatur 2"}</span></div></div>
     ${vl.map((v, i) => `<div class="ab-karte" data-v="${i}"><div class="ab-karte-bild" data-vl="${i}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc(v.kurz || "")}</span></div></div>`).join("")}</div>`;
   const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const i = +e.target.dataset.vl; try { e.target.innerHTML = vorschau(vorlageDoc(i), "vorlage" + i); } catch (err) { console.error(err); } }), { root: h, rootMargin: "200px" });

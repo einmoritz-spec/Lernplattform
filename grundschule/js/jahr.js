@@ -146,7 +146,7 @@
         const info = stundenInfo(k, x, sj), ges = info.plaetze.length, gepl = info.stunden.length;
         const meta = [`${x.wochen} Wo.`, ges ? `${ges} Std.` : "", info.ei ? "Einheit" : ""].filter(Boolean).join(" · ");
         const punkte = ges && ges <= 24 && h > 100 ? `<span class="jp-pk">${Array.from({ length: ges }, (_, i) => `<i class="${i < gepl ? "da" : ""}"></i>`).join("")}</span>` : ges && h > 100 ? `<span class="jp-pk-z">${gepl}/${ges} geplant</span>` : "";
-        return `<div class="jp-b ${h < 40 ? "eng" : ""} ${n > 1 ? "schmal" : ""}" data-id="${x.id}" style="top:${top}px;height:${h}px;left:calc(${bahn / n * 100}% + 4px);width:calc(${100 / n}% - 8px)" tabindex="0">
+        return `<div class="jp-b ${h < 40 ? "eng" : ""} ${n > 1 ? "schmal" : ""}" data-id="${esc(x.id)}" style="top:${top}px;height:${h}px;left:calc(${bahn / n * 100}% + 4px);width:calc(${100 / n}% - 8px)" tabindex="0">
           <span class="jp-bk"><b>${esc(titelVon(x, th))}</b><small>${meta}</small></span>${punkte}<span class="jp-griff" data-griff aria-label="Dauer ändern"></span></div>`;
       }).join("");
     };
@@ -176,7 +176,7 @@
     const geplant = new Set(p.eintraege.map(x => x.thema));
     const offen = C.Z.index.filter(t => t.fach === mf && !geplant.has(t.fach + "/" + t.id));
     const eigene = offen.filter(t => fuerStufe(t, k)), andere = offen.filter(t => !fuerStufe(t, k));
-    const themaZeile = t => `<div class="jp-ab-t" data-t="${t.fach}/${t.id}" data-such="${esc(t.titel.toLowerCase())}" style="--f:var(--${t.fach})">${IC.griff}<span>${esc(t.titel)}</span>${(t.lehrplan || []).length ? `<small data-tip="Lehrplanpunkte">${ab[mf] ? (t.lehrplan || []).filter(id => ab[mf].alle.some(([a]) => a === id)).length || "" : ""}</small>` : ""}</div>`;
+    const themaZeile = t => `<div class="jp-ab-t" data-t="${esc(t.fach)}/${esc(t.id)}" data-such="${esc(t.titel.toLowerCase())}" style="--f:var(--${esc(t.fach)})">${IC.griff}<span>${esc(t.titel)}</span>${(t.lehrplan || []).length ? `<small data-tip="Lehrplanpunkte">${ab[mf] ? (t.lehrplan || []).filter(id => ab[mf].alle.some(([a]) => a === id)).length || "" : ""}</small>` : ""}</div>`;
     const lu = ab[mf]?.fehlt || [];
     const ablage = `<aside class="jp-ablage karte" style="--f:var(--${mf})">
       <div class="jp-ab-kopf"><span class="label">Noch nicht eingeplant</span><button class="jp-ab-zu" data-ablagezu data-tip="Einklappen">${IC.links}</button></div>
@@ -185,7 +185,7 @@
       <div class="jp-ab-liste">${eigene.map(themaZeile).join("") || `<div class="jp-hinweis">Alle Themen der Klasse ${stufe(k)} sind eingeplant.</div>`}
         ${andere.length ? `<details class="jp-ab-andere"><summary>Andere Klassenstufen<small>${andere.length}</small></summary>${andere.map(themaZeile).join("")}</details>` : ""}</div>
       ${ab[mf] ? `<div class="jp-ab-gruppe"><span class="label">Lehrplan-Lücken</span><span class="jp-ab-n">${lu.length}</span></div>
-      <div class="jp-luecken">${lu.slice(0, 60).map(([id, r]) => { const pass = eigene.find(t => (t.lehrplan || []).includes(id)) || offen.find(t => (t.lehrplan || []).includes(id)); return `<a href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><i></i><span>${esc(r.k.titel)}<small>${esc(r.bereich || r.stufe || "")}${pass ? ` · passt: ${esc(pass.titel)}` : ""}</small></span></a>`; }).join("") || `<div class="jp-hinweis">Alles abgedeckt</div>`}</div>` : ""}
+      <div class="jp-luecken">${lu.slice(0, 60).map(([id, r]) => { const pass = eigene.find(t => (t.lehrplan || []).includes(id)) || offen.find(t => (t.lehrplan || []).includes(id)); return `<a href="#/lehrplan/${r.key}/${r.land}/${esc(r.k.id)}"><i></i><span>${esc(r.k.titel)}<small>${esc(r.bereich || r.stufe || "")}${pass ? ` · passt: ${esc(pass.titel)}` : ""}</small></span></a>`; }).join("") || `<div class="jp-hinweis">Alles abgedeckt</div>`}</div>` : ""}
     </aside>`;
 
     el.innerHTML = `<div class="seite jp">
@@ -386,14 +386,14 @@
     const naechste = PK().naechsteFrei(k, x.fach, PK().heute() > info.von ? PK().heute() : info.von, 0);
     const imPlan = !!knopf.closest(".jp");
     const z0 = sj.schul[info.a].w, z1 = sj.schul[info.b].w, gus = ["sachunterricht", "schulgarten"].includes(x.fach);
-    PL().pop(knopf, `<div class="jp-bp-kopf" style="--f:var(--${x.fach})"><i></i><b>${esc(titelVon(x, th))}</b></div>
+    PL().pop(knopf, `<div class="jp-bp-kopf" style="--f:var(--${esc(x.fach)})"><i></i><b>${esc(titelVon(x, th))}</b></div>
       <div class="jp-bp-meta">KW ${z0.kw}${z1 !== z0 ? " – " + z1.kw : ""} · ${x.wochen} ${x.wochen === 1 ? "Woche" : "Wochen"}${info.plaetze.length ? ` · ${info.plaetze.length} Std. (${info.proWoche} je Woche)` : ""}</div>
       ${imPlan ? `<div class="jp-dauer"><span>Dauer</span><button data-d="-1" aria-label="Kürzer">${IC.minus}</button><b>${x.wochen} ${x.wochen === 1 ? "Woche" : "Wochen"}</b><button data-d="1" aria-label="Länger">${IC.plus}</button></div>
       <div class="jp-dauer"><span>Beginn</span><button data-v="-1" aria-label="Eine Woche früher">${IC.hoch}</button><b>KW ${z0.kw}</b><button data-v="1" aria-label="Eine Woche später">${IC.runter}</button></div>` : ""}
       <div class="label jp-bp-l">${info.ei ? "Stunden der Einheit" : "Geplante Stunden"}</div>
-      <div class="jp-bp-st">${info.stunden.map(s => `<a href="#/gestalten/planung/${s.id}" class="${reflektiert(s) ? "ref" : ""}">${reflektiert(s) ? IC.haken : "<i></i>"}<span>${esc(s.titel || th.get(s.thema)?.titel || "Stunde")}</span><small>${s.datum ? esc(PK().WT[(datum(s.datum).getDay() + 6) % 7] + " " + kurz(s.datum)) : ""}</small></a>`).join("") || `<div class="jp-hinweis">Noch keine Stunde geplant</div>`}
+      <div class="jp-bp-st">${info.stunden.map(s => `<a href="#/gestalten/planung/${esc(s.id)}" class="${reflektiert(s) ? "ref" : ""}">${reflektiert(s) ? IC.haken : "<i></i>"}<span>${esc(s.titel || th.get(s.thema)?.titel || "Stunde")}</span><small>${s.datum ? esc(PK().WT[(datum(s.datum).getDay() + 6) % 7] + " " + kurz(s.datum)) : ""}</small></a>`).join("") || `<div class="jp-hinweis">Noch keine Stunde geplant</div>`}
         ${naechste ? `<button class="jp-bp-neu" data-neu><i></i><span>${PK().WT[(datum(naechste.datum).getDay() + 6) % 7]} ${kurz(naechste.datum)}, ${naechste.nr}. Std.</span><small>${IC.plus}planen</small></button>` : k && !PK().proWoche(k, x.fach) ? `<button class="jp-bp-neu" data-plan><i></i><span>Stundenplan eintragen</span><small>für freie Stunden</small></button>` : ""}</div>
-      <div class="jp-bp-kn">${gus ? `<button class="pl-knopf" data-einheit>${IC.einheit}${info.ei ? "Einheit öffnen" : "Einheit anlegen"}</button>` : ""}${t ? `<a class="pl-knopf" href="#/thema/${t.fach}/${t.id}">${IC.buch}Thema</a>` : ""}</div>
+      <div class="jp-bp-kn">${gus ? `<button class="pl-knopf" data-einheit>${IC.einheit}${info.ei ? "Einheit öffnen" : "Einheit anlegen"}</button>` : ""}${t ? `<a class="pl-knopf" href="#/thema/${esc(t.fach)}/${esc(t.id)}">${IC.buch}Thema</a>` : ""}</div>
       ${imPlan ? `<button class="pl-pop-eintrag leise jp-bp-weg" data-weg>${IC.weg}Aus dem Jahresplan entfernen</button>` : ""}`, pp => {
       pp.classList.add("jp-pop", "jp-bp");
       pp.onclick = ev => {
@@ -446,7 +446,7 @@
         const passt = t => !q || t.titel.toLowerCase().includes(q);
         const kl = t => fuerStufe(t, k);
         $("#jpListe", pp).innerHTML = [["__kl", `Klasse ${stufe(k)}`, liste.filter(t => kl(t) && passt(t))], ...bereiche.map(([b, n]) => [b, n, liste.filter(t => t.bereich === b && passt(t))])]
-          .filter(g => g[2].length).map(([b, n, l]) => `<details ${q || b === "__kl" ? "open" : ""}><summary>${esc(n)}<small>${l.length}</small></summary>${l.map(t => `<button class="pl-pop-eintrag" data-t="${t.fach}/${t.id}">${esc(t.titel)}<small>${[vorjahr.has(t.fach + "/" + t.id) ? "Vorjahr" : "", t.klassen?.length ? "Kl. " + t.klassen.join("/") : ""].filter(Boolean).join(" · ")}</small></button>`).join("")}</details>`).join("") || `<div class="jp-hinweis">Nichts gefunden</div>`;
+          .filter(g => g[2].length).map(([b, n, l]) => `<details ${q || b === "__kl" ? "open" : ""}><summary>${esc(n)}<small>${l.length}</small></summary>${l.map(t => `<button class="pl-pop-eintrag" data-t="${esc(t.fach)}/${esc(t.id)}">${esc(t.titel)}<small>${[vorjahr.has(t.fach + "/" + t.id) ? "Vorjahr" : "", t.klassen?.length ? "Kl. " + t.klassen.join("/") : ""].filter(Boolean).join(" · ")}</small></button>`).join("")}</details>`).join("") || `<div class="jp-hinweis">Nichts gefunden</div>`;
       };
       zeichneL(""); const i = $("#jpSuch", pp); i.oninput = () => zeichneL(i.value); if (matchMedia("(pointer:fine)").matches) i.focus();
       const frei = () => { const v = $("#jpFrei", pp).value.trim(); if (v) { pp.remove(); fertig("frei:" + v); } };

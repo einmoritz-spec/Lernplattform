@@ -198,9 +198,9 @@
     try { d = JSON.parse(await datei.text()); } catch { throw new Error('Die Datei ist keine gültige Sicherung.'); }
     d = alteEnglischSicherung(d) || d;
     if (d?.format !== FORMAT || typeof d.localStorage !== 'object') throw new Error('Die Datei ist keine Sicherung der Lernplattform.');
-    if (d.version > VERSION) throw new Error('Die Sicherung stammt aus einer neueren Fassung – bitte die App erst aktualisieren.');
+    if (+d.version > VERSION) throw new Error('Die Sicherung stammt aus einer neueren Fassung – bitte die App erst aktualisieren.');
     if (d.fach && !FAECHER[d.fach]) throw new Error('Die Sicherung gehört zu einem unbekannten Fach.');
-    return d;
+    try { return window.LPPruefen?.sicherung(d) ?? d; } catch { throw new Error('Die Datei ist keine gültige Sicherung.'); }
   }
 
   // Frühere Einzel-Sicherung aus den Englisch-Einstellungen (englisch-fortschritt-….json) in eine Fach-Sicherung umwandeln
@@ -260,7 +260,7 @@
   const zettelDazu = (neu, hier) => { try { const a = JSON.parse(neu || '[]'), b = JSON.parse(hier || '[]'); return JSON.stringify([...a, ...b.filter((z) => !a.some((x) => x.id === z.id))]); } catch { return hier ?? neu; } };
 
   async function einspielen(d, fach, sync) {
-    for (const x of d.indexedDB || []) if (!fach || inFach(fach, x.name)) await dbSchreiben(x);
+    for (const x of d.indexedDB || []) if (!NUR_GERAET.includes(x.name) && (!fach || inFach(fach, x.name))) await dbSchreiben(x);
     // Sync: den gemeinsamen Stand vergessen, der nächste Abgleich führt zusammen wie beim Verbinden
     if (sync) { localStorage.setItem(SYNC, JSON.stringify({ ...sync, rev: -1, beitritt: 1 })); localStorage.setItem(SYNC + '.basis', '{}'); localStorage.setItem(SYNC + '.offen', '1'); }
     const fest = fach === 'grundschule' ? zettelDazu(d.localStorage[ZETTEL_FEST], localStorage.getItem(ZETTEL_FEST)) : null;

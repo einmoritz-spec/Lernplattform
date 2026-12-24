@@ -78,9 +78,9 @@
       const docs = [...ABSpeicher.liste()].filter(d => inhalt(d).length).sort((a, b) => (b.geaendert || b.erstellt || 0) - (a.geaendert || a.erstellt || 0));
       el.innerHTML = `<div class="kla-wahl kw-bl-wahl"><h2>Arbeitsblatt wählen</h2>
         ${docs.length ? `<input class="kla-such" placeholder="Suchen …" autocomplete="off" spellcheck="false">
-        <div class="kla-liste">${docs.map(d => `<details data-d="${d.id}"${zuletzt === d.id ? " open" : ""}><summary>${esc(inhaltName(d))}<small>${[d.s?.klasse ? "Kl. " + d.s.klasse : "", datum(d.geaendert)].filter(Boolean).join(" · ")}</small></summary>
-          <div><button data-seite="${d.id}" data-s="${esc(norm(d.name + " ganze seite"))}" class="kw-bl-ganz"><b>Ganze Seite</b><small>wie gedruckt</small></button>
-          ${inhalt(d).map(b => { const [n, t] = name(b); return `<button data-d="${d.id}" data-b="${b.id}" data-s="${esc(norm(d.name + " " + n + " " + t))}"><b>${esc(n)}</b>${t ? `<small>${esc(t)}</small>` : ""}</button>`; }).join("")}</div></details>`).join("")}</div>`
+        <div class="kla-liste">${docs.map(d => `<details data-d="${esc(d.id)}"${zuletzt === d.id ? " open" : ""}><summary>${esc(inhaltName(d))}<small>${[d.s?.klasse ? "Kl. " + d.s.klasse : "", datum(d.geaendert)].filter(Boolean).join(" · ")}</small></summary>
+          <div><button data-seite="${esc(d.id)}" data-s="${esc(norm(d.name + " ganze seite"))}" class="kw-bl-ganz"><b>Ganze Seite</b><small>wie gedruckt</small></button>
+          ${inhalt(d).map(b => { const [n, t] = name(b); return `<button data-d="${esc(d.id)}" data-b="${esc(b.id)}" data-s="${esc(norm(d.name + " " + n + " " + t))}"><b>${esc(n)}</b>${t ? `<small>${esc(t)}</small>` : ""}</button>`; }).join("")}</div></details>`).join("")}</div>`
         : `<p class="kw-bl-nix">Noch keine gespeicherten Arbeitsblätter.</p><a class="kw-knopf haupt" href="#/arbeitsblatt">${ic("M12 5v14M5 12h14")}Arbeitsblatt anlegen</a>`}</div>`;
       const such = $(".kla-such", el);
       if (such) {

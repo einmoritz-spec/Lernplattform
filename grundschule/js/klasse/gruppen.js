@@ -222,13 +222,13 @@
     el.innerHTML = `<div class="kw-werk kw-gruppen">
       <div class="kw-buehne">
       ${warnungen.length ? `<div class="kw-g-warn">${ic("M12 3l10 18H2zM12 10v5M12 18v.1")}Nicht einzuhalten: ${warnungen.map(regelText).join(" · ")}</div>` : ""}
-      ${offen.length ? `<div class="kw-g-offen"><b>Noch ohne Gruppe</b>${offen.map(c => `<span data-id="${c.id}" data-tip="Antippen: in die kleinste Gruppe">${esc(c.name)}</span>`).join("")}</div>` : ""}
+      ${offen.length ? `<div class="kw-g-offen"><b>Noch ohne Gruppe</b>${offen.map(c => `<span data-id="${esc(c.id)}" data-tip="Antippen: in die kleinste Gruppe">${esc(c.name)}</span>`).join("")}</div>` : ""}
       <div class="kw-g-raster ${neu ? "neu" : ""} ${n ? "" : "leer"}" style="--n:${n};--max:${maxG}">${gruppen.map((g, gi) => {
         return `<div class="kw-g-karte" data-g="${gi}" style="--gf:${FARBEN[gi % FARBEN.length]};--gr:${FARB_RAND[gi % FARB_RAND.length]};--d:${gi * 60}ms">
           <div class="kw-g-kopf"><b>${esc(gruppenName(gi, e))}</b></div>
           <ul>${g.map(id => `<li data-id="${id}">${esc(name.get(id).name)}</li>`).join("")}</ul></div>`;
       }).join("") || `<div class="kw-g-pool"><div class="kw-z-stand">${da.size} Kinder<button class="kw-z-da" id="kwGDa" data-tip="Wer fehlt heute? (a)">${k.kinder.length - da.size ? `${k.kinder.length - da.size} fehlen` : "alle da"}</button></div>
-          <div class="kw-g-namen">${anwesend(k).map(c => `<span data-id="${c.id}">${esc(c.name)}</span>`).join("")}</div></div>`}</div>
+          <div class="kw-g-namen">${anwesend(k).map(c => `<span data-id="${esc(c.id)}">${esc(c.name)}</span>`).join("")}</div></div>`}</div>
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
@@ -283,7 +283,7 @@
       ${jgAktiv(k) ? `<div class="kw-pop-zeile"><span>Jahrgänge</span><div class="kw-seg klein" data-k="jg">${JG.map(([m, t]) => `<button data-v="${m}" class="${(E().jg || "egal") === m ? "an" : ""}">${t}</button>`).join("")}</div></div>` : ""}
       <div class="kw-pop-zeile"><span>Rest</span><div class="kw-seg klein" data-k="rest"><button data-v="gross" class="${e.rest === "gross" ? "an" : ""}">größere Gruppen</button><button data-v="klein" class="${e.rest === "klein" ? "an" : ""}">kleinere Gruppen</button></div></div>
       <div class="kw-pop-zeile"><span>Namen</span><div class="kw-seg klein" data-k="namen"><button data-v="nummer" class="${e.namen === "nummer" ? "an" : ""}">Nummern</button><button data-v="farbe" class="${e.namen === "farbe" ? "an" : ""}">Farben</button><button data-v="tier" class="${e.namen === "tier" ? "an" : ""}">Tiere</button></div></div>
-      ${spalten.length > 1 ? `<div class="kw-pop-zeile"><span>Niveau nach</span><div class="kw-seg klein" data-k="spalte">${spalten.map(s => `<button data-v="${s.id}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}
+      ${spalten.length > 1 ? `<div class="kw-pop-zeile"><span>Niveau nach</span><div class="kw-seg klein" data-k="spalte">${spalten.map(s => `<button data-v="${esc(s.id)}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}
       <label class="kw-pop-schalter"><input type="checkbox" ${e.nichtWieder ? "checked" : ""} data-k="nichtWieder"><span></span>Nicht wie letztes Mal</label>
       <button class="kw-pop-eintrag" data-tun="kopieren">${ic("M8 8h12v12H8zM4 16V4h12")}Gruppen kopieren</button>`, p => {
       p.onclick = ev2 => {
@@ -299,7 +299,7 @@
     });
     $("#kwGTeams", el).onclick = ev => KL.pop(ev.currentTarget, `
       <div class="kw-pop-titel">Feste Teams</div>
-      ${(k.teams || []).map(t => `<div class="kw-pop-team"><button class="kw-pop-eintrag" data-laden="${t.id}">${esc(t.name)}<small>${t.gruppen.length} Gruppen</small></button><button class="kw-mini" data-loeschen="${t.id}" data-tip="Löschen">${ic("M6 6l12 12M18 6L6 18")}</button></div>`).join("") || `<div class="kw-pop-leer">Noch keine</div>`}
+      ${(k.teams || []).map(t => `<div class="kw-pop-team"><button class="kw-pop-eintrag" data-laden="${esc(t.id)}">${esc(t.name)}<small>${t.gruppen.length} Gruppen</small></button><button class="kw-mini" data-loeschen="${esc(t.id)}" data-tip="Löschen">${ic("M6 6l12 12M18 6L6 18")}</button></div>`).join("") || `<div class="kw-pop-leer">Noch keine</div>`}
       ${gruppen.length ? `<div class="kw-pop-neu"><input placeholder="Name, z. B. Lesetandems" id="kwTeamName"><button class="kw-knopf haupt" data-sichern>Sichern</button></div>` : ""}`, p => {
       p.onclick = ev2 => {
         const l = ev2.target.closest("[data-laden]"), x = ev2.target.closest("[data-loeschen]");

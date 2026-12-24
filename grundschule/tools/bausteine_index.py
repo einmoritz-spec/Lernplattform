@@ -14,7 +14,7 @@ class Still(http.server.SimpleHTTPRequestHandler):
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Still, directory=str(WURZEL)))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path=os.environ.get("CHROME") or None, args=["--no-sandbox"]); g = b.new_context(service_workers="block", viewport={"width": 1440, "height": 900}).new_page()
+    b = p.chromium.launch(executable_path=os.environ.get("CHROME") or None, args=["--no-sandbox"]); g = b.new_context(bypass_csp=True, service_workers="block", viewport={"width": 1440, "height": 900}).new_page()
     g.goto(f"http://127.0.0.1:{srv.server_port}/grundschule/#/arbeitsblatt")
     g.wait_for_function("window.ABEditor && document.querySelector('#abBib .ab-bib-el')", timeout=120000)
     l = [e for e in g.evaluate("ABEditor.bausteinListe()") if e["f"] != "eigene"]

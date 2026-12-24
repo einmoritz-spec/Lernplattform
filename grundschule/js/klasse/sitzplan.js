@@ -145,10 +145,10 @@
       const key = t.id + ":" + i, id = p.wer[key], q = f.pl[i];
       return `<div class="kw-s-platz${id ? " voll" : ""}" data-platz="${key}" data-st="${g ? GEGEN[q.st] : q.st}">${id ? `<span class="kw-s-name${w.has(id) ? " fehlt" : ""}${!stellen && gew === id ? " gew" : ""}" data-kind="${id}">${esc(name.get(id))}${p.fest.includes(id) ? `<i class="kw-s-fest">${ic(IC.pin)}</i>` : ""}</span>` : ""}</div>`;
     }).join("");
-    return `<div class="kw-s-tisch a-${t.a}${stellen && gew === t.id ? " gew" : ""}" data-tisch="${t.id}" style="--x:${x};--y:${y};--b:${f.b};--h:${f.h};--sp:${f.sp};--z:${f.z}">${t.a === "p" ? "<span>Pult</span>" : pl}</div>`;
+    return `<div class="kw-s-tisch a-${esc(t.a)}${stellen && gew === t.id ? " gew" : ""}" data-tisch="${esc(t.id)}" style="--x:${+x};--y:${+y};--b:${f.b};--h:${f.h};--sp:${f.sp};--z:${f.z}">${t.a === "p" ? "<span>Pult</span>" : pl}</div>`;
   }
   function miniSvg(tische) {
-    return `<svg class="kw-s-mini" viewBox="0 0 ${RW} ${RH}" aria-hidden="true"><rect class="t" x="${RW / 2 - 24}" y="1" width="48" height="3.4" rx="1.7"/>${tische.map(t => { const f = form(t); return `<rect x="${t.x + .6}" y="${t.y + .6}" width="${f.b - 1.2}" height="${f.h - 1.2}" rx="${t.a === "k" ? 4 : 2}"/>`; }).join("")}</svg>`;
+    return `<svg class="kw-s-mini" viewBox="0 0 ${RW} ${RH}" aria-hidden="true"><rect class="t" x="${RW / 2 - 24}" y="1" width="48" height="3.4" rx="1.7"/>${tische.map(t => { const f = form(t); return `<rect x="${+t.x + .6}" y="${+t.y + .6}" width="${f.b - 1.2}" height="${f.h - 1.2}" rx="${t.a === "k" ? 4 : 2}"/>`; }).join("")}</svg>`;
   }
   const vorlagenHtml = n => `<div class="kw-s-vorlagen">${Object.entries(VORLAGEN).map(([id, [nm, f]]) => `<button data-vorlage="${id}">${miniSvg(f(Math.max(1, n)))}<b>${nm}</b></button>`).join("")}</div>`;
 
@@ -168,7 +168,7 @@
     el.innerHTML = `<div class="kw-werk kw-sitz${stellen ? " stellen" : ""}">
       <div class="kw-buehne"><div class="kw-s-flaeche" data-modus="${stellen}"><div class="kw-s-raum">
         <div class="kw-s-tafel" style="--x:${tx};--y:${ty}"><span>Tafel</span></div>${p.tische.map(t => tischHtml(t, p, name, w)).join("")}</div></div></div>
-      ${stellen ? "" : `<div class="kw-s-ablage" ${ohne.length ? "" : "hidden"}>${ohne.map(c => `<span class="kw-s-name${w.has(c.id) ? " fehlt" : ""}${gew === c.id ? " gew" : ""}" data-kind="${c.id}">${esc(c.name)}</span>`).join("")}</div>`}
+      ${stellen ? "" : `<div class="kw-s-ablage" ${ohne.length ? "" : "hidden"}>${ohne.map(c => `<span class="kw-s-name${w.has(c.id) ? " fehlt" : ""}${gew === c.id ? " gew" : ""}" data-kind="${esc(c.id)}">${esc(c.name)}</span>`).join("")}</div>`}
       ${warn && !stellen ? `<div class="kw-s-warn">${warn === 1 ? "1 Regel ließ sich" : warn + " Regeln ließen sich"} nicht einhalten</div>` : ""}
       <div class="kw-dock">${stellen ? `
         <button class="kw-knopf" id="kwSVorl">${ic(IC.vorlage)}Vorlage</button>
@@ -319,11 +319,11 @@
   /* ---------- Pläne ---------- */
   function planWahl(knopf, k) {
     const s = S(k), p = plan(k);
-    KL.pop(knopf, `<div class="kw-kw-liste">${s.plaene.map(q => `<button class="kw-kw-eintrag kw-s-pe ${q === p ? "an" : ""}" data-p="${q.id}">${miniSvg(q.tische)}<b>${esc(q.name)}</b>${q === p ? ic(IC.ok, ' class="ok"') : ""}</button>`).join("")}</div>
+    KL.pop(knopf, `<div class="kw-kw-liste">${s.plaene.map(q => `<button class="kw-kw-eintrag kw-s-pe ${q === p ? "an" : ""}" data-p="${esc(q.id)}">${miniSvg(q.tische)}<b>${esc(q.name)}</b>${q === p ? ic(IC.ok, ' class="ok"') : ""}</button>`).join("")}</div>
       <div class="kw-pop-neu"><input id="kwSName" value="${esc(p.name)}" maxlength="30" aria-label="Name des Plans"></div>
       <div class="kw-s-pk"><button class="kw-pop-eintrag" data-neu>${ic(IC.plus)}Neuer Plan</button><button class="kw-pop-eintrag" data-kopie>${ic(IC.kopie)}Kopie dieses Plans</button><button class="kw-pop-eintrag gefahr" data-weg>${ic(IC.muell)}<span>Plan löschen</span></button></div>`, q => {
       q.classList.add("kw-s-ppop");
-      const i = $("#kwSName", q); i.oninput = () => { p.name = i.value.trim() || "Sitzplan"; $("#kwSPlan span", el).textContent = p.name; $(`[data-p="${p.id}"] b`, q).textContent = p.name; speichern(); }; i.onkeydown = e => { e.stopPropagation(); if (e.key === "Enter" || e.key === "Escape") q.remove(); };
+      const i = $("#kwSName", q); i.oninput = () => { p.name = i.value.trim() || "Sitzplan"; $("#kwSPlan span", el).textContent = p.name; $(`[data-p="${esc(p.id)}"] b`, q).textContent = p.name; speichern(); }; i.onkeydown = e => { e.stopPropagation(); if (e.key === "Enter" || e.key === "Escape") q.remove(); };
       const wechsel = x => { s.aktiv = x.id; gew = null; warn = 0; speichern(); q.remove(); bewegt(zeichne); };
       const name = b => { let n = 2; while (s.plaene.some(x => x.name === b + " " + n)) n++; return b + " " + n; };
       q.onclick = e => {

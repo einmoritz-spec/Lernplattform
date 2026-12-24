@@ -2,7 +2,7 @@
    mit mehreren Seiten. Jede Seite hat ein festes Format (150 × 80 mm) und wird als Ganzes vergrößert: so bleiben die Striche am
    Beamer, am Pult und am Handy an derselben Stelle. Plan: plan/TAFELTOOL_PLAN.md, Abschnitt 9. */
 (() => {
-  const { $, $$, ic, einst, speichern, uid } = KL;
+  const { $, $$, ic, esc, einst, speichern, uid } = KL;
   const B = 150, H = 80;
   const GRUENDE = [["0", "Leer"], ["1", "Lineatur 1"], ["2", "2"], ["3", "3"], ["4", "4"], ["k7", "Karo"]];
 
@@ -54,7 +54,7 @@
     /* das Blatt trägt die Kennung der Seite – daran hängen die Stift-Striche */
     function blatt() {
       const e = daten(nr), s = e.seiten[e.i];
-      buehne.innerHTML = `<div class="kw-br-blatt kw-stift-ziel" data-stift-k="brett:${s.id}"><svg class="kw-br-grund" viewBox="0 0 ${B} ${H}" aria-hidden="true">${grund(s.g)}</svg></div>`;
+      buehne.innerHTML = `<div class="kw-br-blatt kw-stift-ziel" data-stift-k="brett:${esc(s.id)}"><svg class="kw-br-grund" viewBox="0 0 ${B} ${H}" aria-hidden="true">${grund(s.g)}</svg></div>`;
       leiste();
     }
 
