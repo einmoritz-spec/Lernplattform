@@ -1,5 +1,6 @@
 // Klassenarbeits-Bausteine aus vorhandenen Übungs-Trainern
 
+import { mitSamen } from '../../core/samen.js';
 import { TRAINER } from '../../daten.js';
 import { GENERISCH } from './generisch-liste.js';
 import { auswahl } from '../gemeinsam.js';
@@ -108,6 +109,10 @@ function mini(mod, tid) {
   }, { teil: tid });
 }
 
+// Liefert die Übung überhaupt Kurzaufgaben? Übungen, die immer ein Bild oder mehrere Schritte haben, gar nicht erst
+// aufnehmen: Sonst sucht jede Klassenarbeit tausendfach vergeblich danach. Feste Samen, also überall gleich.
+const taugt = (f) => [11, 222, 3333].some((sd) => { try { return mitSamen(sd, f); } catch { return false; } });
+
 export async function generischesThema(id) {
   const bausteine = [], kurz = [], trainer = [];
   for (const tid of GENERISCH[id]) {
@@ -120,7 +125,7 @@ export async function generischesThema(id) {
       const afb = text ? Math.min(3, 2 + (n > 1 ? Math.round((i * 1) / (n - 1)) : 0)) : 1 + Math.round((i * 2) / Math.max(1, n - 1));
       bausteine.push({ id: `${id}:${tid}:${stufe}`, typ: text ? 'text' : 'rechnen', afb, generisch: true, quelle: { trainer: tid, stufe }, trainer: tid, titel: mod.titel });
     });
-    if (!text) kurz.push(mini(mod, tid));
+    if (!text) { const f = mini(mod, tid); if (taugt(f)) kurz.push(f); }
   }
   if (EXTRA[id]) {
     const x = await EXTRA[id]();
