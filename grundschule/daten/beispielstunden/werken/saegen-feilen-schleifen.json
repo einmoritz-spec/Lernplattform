@@ -125,9 +125,11 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Gibt ein raues Leistenstück und einen fertigen Handschmeichler herum, die Kinder fühlen mit geschlossenen Augen.\nFragt: „Was ist gleich? Was ist anders? Wie kommt man von dem einen zum anderen?“\nSammelt Vermutungen und Werkzeugnamen an der Tafel.\nNennt das Ziel: „Heute formt jedes Kind seinen eigenen Handschmeichler.“",
-    "kinder": "Fühlen beide Stücke und beschreiben: „rau“, „kantig“, „glatt“, „rund“.\nVermuten: „Man muss sägen und dann schleifen.“\nNennen Werkzeuge, die sie von zu Hause kennen.",
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt ein raues Leistenstück und einen fertigen Handschmeichler herum, die Kinder fühlen mit geschlossenen Augen.\nFragt: „Was ist gleich? Was ist anders? Wie kommt man von dem einen zum anderen?“\nSammelt Vermutungen und Werkzeugnamen an der Tafel.\nNennt das Ziel: „Heute formt jedes Kind seinen eigenen Handschmeichler.“\nStellt die Frage der Stunde: „Womit fängt man an, und was kommt zuletzt?“",
+    "kinder": "Fühlen beide Stücke und beschreiben: „rau“, „kantig“, „glatt“, „rund“.\nVermuten: „Man muss sägen und dann schleifen.“\nNennen Werkzeuge, die sie von zu Hause kennen.\nÄußern eine erste Vermutung zur Reihenfolge.",
     "medien": [
      {
       "typ": "frei",
@@ -150,8 +152,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt je Gruppe vier Holzproben mit Spuren von Säge, Raspel, Feile und Schleifpapier aus, dazu eine Lupe und die Werkzeuge zum Ansehen.\nImpuls: „Ihr seid Spurendetektive: Welches Werkzeug war hier?“\nWeist darauf hin, dass die Werkzeuge nur angeschaut und nicht benutzt werden.",
-    "kinder": "Fühlen und betrachten die Proben mit der Lupe.\nOrdnen jeder Probe ein Werkzeug zu und begründen: „Hier sind tiefe Rillen, das war die Raspel.“\nVerbinden auf dem ersten Blatt Werkzeug und Wirkung.",
+    "lehrer": "Legt je Gruppe vier Holzproben mit Spuren von Säge, Raspel, Feile und Schleifpapier aus, dazu eine Lupe und die Werkzeuge zum Ansehen.\nImpuls: „Ihr seid Spurendetektive: Welches Werkzeug war hier?“\nWeist darauf hin, dass die Werkzeuge nur angeschaut und nicht benutzt werden.\nDeckt danach die Lösung auf: „Woran habt ihr die Raspel erkannt?“",
+    "kinder": "Fühlen und betrachten die Proben mit der Lupe.\nOrdnen jeder Probe ein Werkzeug zu und begründen: „Hier sind tiefe Rillen, das war die Raspel.“\nVerbinden auf dem ersten Blatt Werkzeug und Wirkung.\nDrehen die Proben um, vergleichen und nennen ein Merkmal.",
     "medien": [
      {
       "typ": "blatt",
@@ -159,7 +161,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe vier Holzproben mit Spuren, Lupe, Feinsäge, Raspel, Feile und Schleifpapier zum Ansehen"
+      "name": "je Gruppe 4 nummerierte Holzproben, 1 Lupe, die vier Werkzeuge zum Ansehen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösung zu den vier Holzproben"
      }
     ],
     "kommentar": "Die Spuren machen die Wirkung jedes Werkzeugs sichtbar. So finden die Kinder selbst heraus, dass es von grob bis fein verschiedene Werkzeuge gibt, bevor sie eines benutzen.",
@@ -188,7 +195,7 @@
      2,
      3
     ],
-    "lehrer": "Lässt die Schritte auf dem Blatt nummerieren und vergleichen.\nFragt: „Warum nicht gleich mit dem Schleifpapier anfangen?“\nMacht vor: Leiste in der Sägelade oder im Schraubstock festspannen, ansägen, mit leichtem Druck sägen; Raspel und Feile mit beiden Händen nur beim Vorschieben drücken; mit dem Schleifklotz in Faserrichtung schleifen.\nKlärt die Regeln zum Werkzeug.",
+    "lehrer": "Lässt die Schritte auf dem Blatt nummerieren und vergleichen.\nFragt: „Warum nicht gleich mit dem Schleifpapier anfangen?“\nMacht vor: Leiste in der Sägelade oder im Schraubstock festspannen, ansägen, mit leichtem Druck sägen; Raspel und Feile mit beiden Händen nur beim Vorschieben drücken; mit dem Schleifklotz in Faserrichtung schleifen.\nZeigt den Weg zu zweit: „Wenn dein Partnerkind raspelt, sägst du. Dann wandert die Raspel zu dir und die Feile zu ihm.“\nKlärt die Regeln zum Werkzeug.",
     "kinder": "Nummerieren die Arbeitsschritte.\nBegründen: „Mit Schleifpapier dauert es sonst zu lange und staubt sehr.“\nMachen die Handbewegung in der Luft nach: beim Zurückziehen nicht drücken.\nNennen die Regeln: festspannen, Werkzeug ablegen, nicht zum Nachbarn zeigen.",
     "medien": [
      {
@@ -200,9 +207,19 @@
       "name": "Werkbank mit Schraubstock und Sägelade, Leiste, alle Werkzeuge zum Vormachen"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Werkzeugkarten zur Reihenfolge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild von grob nach fein"
+     },
+     {
       "typ": "werkz",
       "ref": "ablauf",
-      "name": "Reihenfolge der Schritte"
+      "name": "Stundenablauf"
      }
     ],
     "kommentar": "Vormachen zeigt Handhaltung und Druck, die man nicht aus einem Text lernt. Die Warum-Frage verknüpft die Reihenfolge mit einem Grund, so lässt sie sich auf neue Werkstücke übertragen."
@@ -211,8 +228,8 @@
     "phase": "Arbeitsphase",
     "min": 40,
     "soz": [
-     "ea",
-     "pa"
+     "pa",
+     "ea"
     ],
     "ort": "an Stationen",
     "methoden": [
@@ -222,8 +239,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt Leisten und lässt zu zweit an den Werkbänken arbeiten: Ein Kind arbeitet, das andere prüft, ob das Holz fest sitzt und die Säge gerade läuft.\nGibt die Sägelade für den ersten Schnitt. Geht herum, hilft beim Einspannen und fragt: „Welche Spur siehst du noch? Welches Werkzeug hilft dagegen?“\nLässt nach dem Schleifen den Tisch mit dem Staubsauger reinigen.",
-    "kinder": "Spannen die Leiste ein und sägen ihr Stück ab, zum Schluss vorsichtig und mit festgehaltenem Ende.\nRaspeln die Kanten rund, wechseln zur Feile und schleifen erst mit Körnung 80, dann mit 120.\nWechseln mit dem Partnerkind die Rollen.\nSchleifen in Faserrichtung und pusten den Staub nicht weg.",
+    "lehrer": "Verteilt je Paar eine Leiste und zwei Spannplätze.\nGibt die Sägelade für den ersten Schnitt: Ein Kind sägt sein Stück (etwa 8 cm) ab, das andere prüft, ob das Holz fest sitzt. Dann umgekehrt.\nGeht herum, hilft beim Einspannen und fragt: „Welche Spur siehst du noch? Welches Werkzeug hilft dagegen?“\nHält nach 20 Minuten kurz an und lässt zwei Zwischenstände fühlen: „Was braucht dieses Stück als Nächstes?“\nReinigt am Ende mit dem Staubsauger die Tische.",
+    "kinder": "Spannen die Leiste ein und sägen nacheinander ihr Stück ab, zum Schluss vorsichtig und mit festgehaltenem Ende.\nSpannen ihr Stück ein. Das erste Kind raspelt, das zweite sägt noch und prüft. Dann wandern Raspel und Feile weiter.\nRaspeln die Kanten rund, feilen die Raspelspuren weg und schleifen erst mit Körnung 80, dann mit 120 in Faserrichtung.\nFühlen an den Zwischenständen und nennen das nächste Werkzeug.\nPusten den Staub nicht weg.",
     "medien": [
      {
       "typ": "blatt",
@@ -231,28 +248,43 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar Leiste (Kiefer oder Linde), Feinsäge, Sägelade, Schraubstock mit Schutzbacken, Raspel, Feile, Schleifklotz, Schleifpapier 80 und 120, Staubsauger Klasse M"
+      "name": "je Paar Leiste, Feinsäge, Sägelade, 2 Spannplätze, 1 Raspel, 1 Feile, 2 Schleifklötze, Papier 80 und 120"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Werkzeugkarten zur Reihenfolge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild von grob nach fein"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
-     },
-     {
-      "typ": "thema",
-      "ref": "werken/saegen-feilen-schleifen?abschnitt=spiele",
-      "name": "Partnerkontrolle beim Sägen"
      }
     ],
-    "kommentar": "Die lange Arbeitszeit ist nötig, weil Raspeln, Feilen und Schleifen Geduld brauchen. Partnerkontrolle macht Sicherheit zur Aufgabe beider Kinder. Die Erwartung, dass das Holz zunächst rau bleibt, hält die Ausdauer.",
+    "kommentar": "Jedes Kind durchläuft die ganze Werkzeugfolge an einem eigenen Stück. Weil Raspel und Feile wandern, wartet kaum jemand, und das prüfende Kind sieht den Arbeitsschritt, den es gleich selbst ausführt.",
     "auftrag": [
-     "36 Minuten",
-     "Sägt, raspelt, feilt und schleift euren Handschmeichler.",
-     "Zu zweit, abwechselnd arbeiten und prüfen",
-     "Arbeitsplan, Vormachen, Partnerkind",
+     "40 Minuten",
+     "Säge dein Stück ab und forme daraus einen Handschmeichler.",
+     "Jedes Kind sein Stück, Werkzeug im Tausch mit dem Partnerkind",
+     "Tafelbild, Werkzeugkarten, Partnerkind",
      "Fertig, wenn keine Kante mehr kratzt.",
-     "Streicht mit den Fingern und prüft die Spuren.",
+     "Streiche mit den Fingern darüber und suche Spuren.",
      "Handschmeichler aus einem Leistenstück"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sägen an der Sägelade mit Anschlag und vorgezeichneter Linie, legen die Werkzeugkarten in der Reihenfolge neben den Spannplatz und runden nur die Kanten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Reißen die Länge selbst mit Stahlmaßstab und Anschlagwinkel an und formen eine eigene Gestalt, zum Beispiel mit einer Daumenmulde an einer Kante."
+     }
     ]
    },
    {
@@ -307,8 +339,8 @@
      2,
      4
     ],
-    "lehrer": "Fragt: „Was passiert, wenn man mit dem feinsten Papier beginnt?“ und „Bei welchem Werkzeug musstest du besonders aufpassen?“\nDaumenprobe: „Ich weiß, warum man von grob nach fein arbeitet.“\nAusblick: „Beim nächsten Mal könnt ihr euren Handschmeichler ölen.“",
-    "kinder": "Antworten: „Dann dauert es viel zu lange, die tiefen Spuren bleiben.“\nNennen eine Sicherheitsregel.\nSchätzen sich mit dem Daumen ein und geben ihr Werkstück zum Aufbewahren ab.",
+    "lehrer": "Fragt: „Was passiert, wenn man mit dem feinsten Papier beginnt?“ und „Bei welchem Werkzeug musstest du besonders aufpassen?“\nDaumenprobe: „Ich weiß, warum man von grob nach fein arbeitet.“\nZeigt noch einmal das raue Stück vom Anfang: „Erzählt den Weg bis zum Handschmeichler.“\nAusblick: „Später könnt ihr euren Handschmeichler ölen.“",
+    "kinder": "Antworten: „Dann dauert es viel zu lange, die tiefen Spuren bleiben.“\nNennen eine Sicherheitsregel.\nSchätzen sich mit dem Daumen ein und geben ihr Werkstück zum Aufbewahren ab.\nNennen die vier Werkzeuge in der Reihenfolge.",
     "medien": [
      {
       "typ": "frei",
@@ -318,8 +350,8 @@
     "kommentar": "Die Gegenprobe im Kopf zeigt, ob die Reihenfolge verstanden ist. Die Sicherheitsfrage hält die Regeln für die nächste Werkstunde wach."
    }
   ],
-  "material": "Für jedes Paar: eine Kiefern- oder Lindenleiste (etwa 4 cm breit und 2 cm dick, lang genug für zwei Stücke), Feinsäge, Sägelade, Schraubstock mit Schutzbacken oder Schraubzwinge, Raspel, Flachfeile, Schleifklotz, Schleifpapier in Körnung 80 und 120, weiches Tuch\nFür jede Gruppe: vier Holzproben mit Spuren von Säge, Raspel, Feile und Schleifpapier, eine Lupe\nFür die Lehrkraft: fertiger Handschmeichler, raues Leistenstück, Werkbank zum Vormachen, Staubsauger der Klasse M, Feilenbürste\nFür die Basis: Leisten mit vorgezeichneter Sägelinie und Bildkarten der Werkzeuge\nJedes Kind: Blatt „Spurendetektive und Arbeitsplan“ und Prüfkarte\nVorher ausprobieren: Den Handschmeichler selbst herstellen und die Zeit prüfen. Leisten und Sägeladen so vorbereiten, dass keine Äste am Schnitt liegen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Reihenfolge von grob nach fein und der sichere Griff zu jedem Werkzeug.\n– Die Laubsäge und das Ölen folgen in eigenen Stunden. Anreißen mit Anschlagwinkel wird hier nur mit einer vorgezeichneten Linie genutzt.\n\nDifferenzierung\n– Basis: vorgezeichnete Sägelinie, Sägelade mit Anschlag, Hilfe beim Einspannen, Bildkarten zur Reihenfolge, Ankreuzen statt Schreiben.\n– Erweitert: eigene Form mit gleichmäßig gerundeten Kanten, schriftlicher Verbesserungstipp, Begründung mit Schleifstaub und Faserrichtung.\n– Sprache: Feinsäge, Raspel, Feile, Schleifpapier, Körnung und Faserrichtung am Gegenstand an die Tafel.\n– Motorik: Wer wenig Kraft hat, sägt zu zweit und bekommt Lindenholz.\n\nSicherheit\n– Das Werkstück ist immer fest eingespannt und ragt nur wenig über die Tischkante. Der Unterarm kann sich frei bewegen.\n– Zum Schluss vorsichtig sägen und das Werkstück festhalten.\n– Raspel, Feile und Säge werden nach der Arbeit flach abgelegt. Haare zusammenbinden, lange Ärmel hochschieben.\n– Schleifstaub nicht wegpusten, sondern mit dem Staubsauger der Klasse M entfernen. Vorher nach Allergien und Asthma fragen.\n– Die Lehrkraft prüft die Werkzeuge vorher auf lose Griffe und stumpfe Blätter.\n\nWenn die Zeit knapp wird\n– Die Leisten sind vorgesägt, die Kinder sägen nur an der Sägelade an und raspeln, feilen und schleifen.",
+  "material": "Je Paar (12): 1 Leiste Kiefer oder Linde (etwa 30 × 4 × 2 cm), 1 Feinsäge, 1 Sägelade, 2 Spannplätze (Schraubstock mit Schutzbacken oder Schraubzwinge mit Zulage), 1 Raspel, 1 Flachfeile, 2 Schleifklötze, Schleifpapier 80 und 120, 1 weiches Tuch\nJe Gruppe (6): 4 Holzproben, 1 Lupe\nErweitert: Stahlmaßstab, Anschlagwinkel\nReserve: je Paar 1 glattes Abfallholz mit zwei Feldern\nLehrkraft: fertiger Handschmeichler, raues Leistenstück, Staubsauger Klasse M, Feilenbürste, Timer",
+  "notizen": "Erwartete Ergebnisse\n– Jedes Kind hat ein etwa 8 cm langes Stück mit gerundeten Kanten. Nicht jedes Stück wird ganz spurenfrei.\n\nSicherheit\n– Das Werkstück ist fest eingespannt und ragt wenig über die Tischkante, der Unterarm bewegt sich frei.\n– Zum Schluss vorsichtig sägen und das Stück festhalten.\n– Werkzeug flach ablegen. Haare zusammenbinden, Ärmel hochschieben.\n– Staub nicht wegpusten, absaugen (Klasse M).\n\nOrganisation\n– Zwei Kinder teilen Säge, Raspel und Feile. Zum Schluss Werkzeuge bürsten, zählen, abgeben.\n\nPlan B\n– Wird die Zeit knapp, sind die Stücke vorgesägt und die Kinder raspeln, feilen und schleifen.\n– Reichen die Spannplätze nicht, fertigt jedes Paar ein Stück gemeinsam.",
   "sachanalyse": "Werkzeuge und ihre Aufgaben\n– Die Raspel trägt viel Material ab und lässt eine raue Fläche zurück, die man mit der Feile glättet [[swk 39]]\n– Die Feinsäge wird mit der Sägelade oder für freie Sägeschnitte genutzt, die Sägelade führt die Säge für gerade und schräge Schnitte [[swk 39–40, 42]]\n– Die Flachfeile dient zum Feilen von Rundungen und Schrägen, zum Entgraten und Glätten [[swk 39–40, 42]]\n– Der Schraubstock hält die Sägelade oder mit Schutzbacken das Werkstück, die Schutzbacken verhindern Druckstellen [[swk 39–40, 42]]\nRaspeln und Feilen\n– Das Werkstück wird fest eingespannt, man steht sicher und arbeitet auf Stoß, also beim Vorschieben [[isbholz]]\n– Eine Hand führt die Feile am Heft, die andere drückt vorn auf das Blatt, beim Zurückziehen wird nicht gedrückt [[isbfeil]]\nSchleifen\n– Schleifpapier dient zum Kantenbrechen und Glätten, die Form entsteht vorher mit Säge, Raspel und Feile, damit weniger Schleifstaub entsteht [[lihhwz]]\n– Erst grob mit Körnung 60 oder 80, dann fein zum Beispiel mit 120, mit Schleifklotz und nur in Faserrichtung [[lihhwz]]\n– Tische und Boden reinigt man danach mit einem Staubsauger der Klasse M [[lihhwz]]\nSicherheit\n– Beim Sägen, Raspeln und Feilen bleibt das Werkstück fest eingespannt, der Unterarm bewegt sich frei und das Holz ragt nur wenig über die Tischkante [[lihhwz]]\n– Zum Schluss sägt man vorsichtig und hält das Werkstück fest [[lihhwz]]",
   "lernvoraussetzungen": "Die Kinder kennen Holz und haben Schleifpapier oder eine Säge schon gesehen. Die Werkzeuge sicher zu halten und eine Reihenfolge zu planen, ist für viele neu. Regeln im Werkraum sind bekannt und werden wiederholt.",
   "lv": {
@@ -392,6 +424,112 @@
    "Die Schülerinnen und Schüler können am eigenen Arbeitsplan mit eigenen Worten begründen, warum man zuerst grob und dann fein arbeitet.",
    "Die Schülerinnen und Schüler können bei fest eingespanntem Holz sicher und sachgerecht ein Leistenstück mit Feinsäge, Raspel, Feile und Schleifpapier bearbeiten.",
    "Die Schülerinnen und Schüler können mit Hilfe der Prüfkarte nach festen Prüfpunkten den eigenen Handschmeichler einschätzen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Werkzeugkarten zur Reihenfolge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Feinsäge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 24h38v12l-4 6-4-6-4 6-4-6-4 6-4-6-4 6-4-6-4 6-2-4zM4 24V16h38v8M42 22h8q10 0 10 8t-10 8h-8'/></svg>"
+     },
+     {
+      "v": "2 Raspel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='24' width='40' height='16' rx='3'/><path d='M42 28h4l2-3h12q3 7 0 14H48l-2-3h-4'/><path d='M9 29h1M17 29h1M25 29h1M33 29h1M13 35h1M21 35h1M29 35h1M37 35h1' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "3 Feile",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='24' width='40' height='16' rx='3'/><path d='M42 28h4l2-3h12q3 7 0 14H48l-2-3h-4'/><path d='M8 25l8 14M17 25l8 14M26 25l8 14M35 25l6 11' stroke-width='1.5'/></svg>"
+     },
+     {
+      "v": "4 Schleifpapier",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 20h48v16H8zM4 36h56v10H4z'/><path d='M12 41h1M22 41h1M32 41h1M42 41h1M52 41h1' stroke-width='4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild von grob nach fein",
+    "art": "text",
+    "text": "Von grob nach fein\n\nFeinsäge      trennt ein Stück ab\nRaspel        nimmt viel weg, lässt tiefe Rillen\nFeile         glättet die Raspelspuren\nPapier 80     nimmt feine Spuren weg\nPapier 120    macht glatt, in Faserrichtung\n\nRaspel und Feile: Druck nur beim Vorschieben.\nHolz immer fest einspannen."
+   },
+   {
+    "id": "k3",
+    "name": "Lösung zu den vier Holzproben",
+    "art": "text",
+    "text": "Auf die Rückseite jeder Probe schreiben, erst nach der Erkundung zeigen:\n\nProbe 1: Feinsäge. Feine, gerade Striche, etwas faserig.\nProbe 2: Raspel. Tiefe, kurze Kerben, sehr rau.\nProbe 3: Feile. Flache, gleichmäßige Streifen.\nProbe 4: Schleifpapier. Kaum Spuren, fühlt sich glatt an."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mit der Faser oder quer?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar ein glattes Abfallholz mit zwei Feldern: „Schleift das eine Feld längs zur Faser, das andere quer, beide mit Körnung 80 und gleich oft.“\nLässt die Felder unter der Lupe und mit den Fingern vergleichen: „Welche Spuren bleiben? Was heißt das für euren Handschmeichler?“",
+   "kinder": "Schleifen je 15 Züge längs und quer.\nSehen quer deutliche Kratzer und sagen: „Längs zur Faser wird es glatter. Ich schaue beim nächsten Mal zuerst, wie die Streifen im Holz laufen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Abfallholz mit zwei Feldern, Schleifklotz, Papier 80, Lupe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Werkstücke früh fertig sind. Die Kinder erfahren den Grund für die Schleifrichtung, die sie bisher nur als Regel kennen."
+  },
+  "dida": {
+   "exemplar": "Der Handschmeichler steht für jede Holzarbeit, bei der aus einem rohen Stück eine gewollte Form mit guter Oberfläche entsteht. Die Folge Trennen, Formen, Glätten und Prüfen kehrt bei Brettchen, Spielzeug und Möbelgriffen wieder.",
+   "gegenwart": "Kinder der dritten Klasse fassen täglich Holz an, vom Stuhl bis zum Kochlöffel, und kennen den Splitter an einer rauen Stelle. Dass die Glätte Arbeit mit mehreren Werkzeugen ist, haben die wenigsten selbst erlebt.",
+   "zukunft": "Sägen mit der Sägelade, Raspeln, Feilen und Schleifen sind das Handwerkszeug für spätere Werkstücke aus Holz. Auch das Planen einer Reihenfolge mit Begründung wird bei mehrteiligen Arbeiten wieder verlangt.",
+   "struktur": "Jedes Werkzeug hinterlässt Spuren, die das nächstfeinere wegnimmt: Säge, Raspel, Feile, grobes und feines Papier. Überspringt man eine Stufe, muss das feinere Werkzeug viel zu viel abtragen. Sicher gelingt das nur am fest eingespannten Holz.",
+   "zugang": "Das blinde Fühlen von rauem Stück und fertigem Vorbild stellt die Frage nach dem Weg dazwischen. Die Holzproben mit Spuren machen aus Werkzeugnamen sichtbare Wirkungen, noch bevor ein Kind eines benutzt. Das eigene Stück gibt dem Üben ein Ziel, das man behalten will.",
+   "reduktion": "Gearbeitet wird nur mit Weichholzleiste, Feinsäge, Flachfeile, Raspel und zwei Körnungen. Laubsäge, Holzarten und Oberflächenschutz fehlen. „Grob nach fein“ fasst zusammen, dass jede Stufe kleinere Spuren lässt, und reicht für alle Entscheidungen der Stunde.",
+   "methodik": "Die Spuren kommen vor dem Vormachen, weil die Kinder dann wissen, worauf sie beim Werkzeug achten sollen. Handhaltung und Druck werden vorgemacht, nicht erlesen. In der Arbeitszeit wandert Raspel und Feile im Paar, so ist jedes Kind abwechselnd Handelnder und prüfender Blick.",
+   "diff": "Alle sägen, raspeln, feilen, schleifen und prüfen mit dem Tuch. Basis hat die Anschlaglade, die angezeichnete Linie und die Werkzeugkarten, Erweitert reißt selbst an und gestaltet eine eigene Form. Klemmt bei einem Kind die Säge zweimal, führt die Lehrkraft die ersten Züge mit.",
+   "schwierig": "Die Säge hüpft beim Ansägen: mit einem kurzen Rückzug eine Kerbe ziehen und ohne Druck weitersägen. Ein Kind will gleich schleifen: an den Raspelspuren zählen lassen, wie oft es mit dem Papier darüber muss. Das Werkstück wackelt: nachspannen, vorher geht es nicht weiter."
+  },
+  "vorher": [
+   {
+    "t": "Selbst einen Handschmeichler herstellen und die Zeit prüfen; 24 Spannplätze klären, sonst in halber Klasse arbeiten",
+    "tage": 14
+   },
+   {
+    "t": "Nach Allergien gegen Holzstaub und nach Asthma fragen",
+    "tage": 7
+   },
+   {
+    "t": "Werkzeuge auf lose Griffe und stumpfe Blätter prüfen",
+    "tage": 3
+   },
+   {
+    "t": "6 Sätze mit je 4 nummerierten Holzproben anfertigen: gesägt, geraspelt, gefeilt, geschliffen",
+    "tage": 3
+   },
+   {
+    "t": "12 Leisten zuschneiden, für die Basis die Sägelinie vorzeichnen; Werkzeugkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren, Spannplätze aufbauen, Werkzeug zählen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [

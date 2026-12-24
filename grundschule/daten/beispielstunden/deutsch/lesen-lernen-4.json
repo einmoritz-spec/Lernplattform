@@ -232,8 +232,8 @@
      2,
      4
     ],
-    "lehrer": "Verteilt die Spiegelschrift-Karten, Schrift zum lesenden Kind, Klartext zum Helfer.\nSagt: „Ein Kind liest, das andere hilft nach den Regeln. Nach einem Satz tauschen. Am Ende sagt ihr: Gut war, dass du …“\nBeobachtet: Wird zu schnell vorgesagt? Hält sich an die Wartezeit?\nRuft nach 8 Minuten zum Stopp.",
-    "kinder": "Lesen die gespiegelten Sätze mühsam und echt stockend.\nWarten, zeigen mit dem Finger, fragen nach.\nTauschen nach jedem Satz die Rollen.\nGeben eine kurze Rückmeldung.",
+    "lehrer": "Gibt jedem Paar vier Karten mit Spiegelschrift. Die Spiegelschrift zeigt zum lesenden Kind, der Klartext auf der Rückseite zum Helfer.\nSagt: „Spiegelschrift liest man von rechts nach links. Ein Kind liest, das andere hilft nach den Regeln. Nach jeder Karte tauscht ihr.“\nSagt: „Am Ende sagt ihr: Gut war, dass du …“\nBeobachtet: Wird zu schnell vorgesagt? Wird die Wartezeit eingehalten?\nRuft nach 8 Minuten zum Stopp für die Rückmeldung.",
+    "kinder": "Halten ihre Karte so, dass nur das Partnerkind den Klartext sieht.\nLesen die gespiegelten Sätze mühsam und echt stockend.\nWarten, zeigen mit dem Finger, fragen nach.\nTauschen nach jeder Karte die Rollen.\nGeben eine kurze Rückmeldung.",
     "medien": [
      {
       "typ": "karten",
@@ -251,7 +251,7 @@
       "name": "Rückmeldekarte"
      }
     ],
-    "kommentar": "Die Spiegelschrift erzeugt ein echtes Stocken. So wird Helfen geübt, ohne jemanden als schwach darzustellen.",
+    "kommentar": "Die Spiegelschrift lässt auch sichere Leser wirklich stocken. So wird Helfen geübt, ohne dass ein Kind als schwach dasteht, und der Helfer merkt, wie verlockend das Vorsagen ist.",
     "kommentarAp": "Die Paare arbeiten ohne Publikum. Fehler beim Helfen sind erlaubt, sie kommen in der Reflexion zur Sprache.",
     "auftrag": [
      "10 Minuten",
@@ -306,7 +306,7 @@
    }
   ],
   "material": "Je Kind 1 Schere, 3 Hefter zum Teilen, 1 Kiste für die Hefte\nJe Paar 1 Spiegelschrift-Karte zum Start, danach wird reihum getauscht",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Leseanfängern hilft, wer Zeit lässt, die Silben zeigt, nach dem Sinn fragt und nicht jeden Verleser verbessert.\n– Das Stocken im Probelauf ist nur gespielt schwer. Sagen, dass echte Erstklässler noch mehr Zeit brauchen.\nDifferenzierung\n– Basis: Helferregeln als Bildkarten, Leseheft 1. Erweitert: ohne Karten, beide Hefte und Zuordnung zu einem Kind.\n– Alle sind einmal Leser und einmal Helfer.\nSchnelle Paare\n– Sie lesen weitere Karten oder erfinden zu ihrem Heft eine vierte Seite.\nBesuch in Klasse 1\n– Kurz halten (etwa 15 Minuten), Kinder der Klasse 1 wählen, ob sie laut lesen. Nur das Üben zählt, keine Noten.\nWenn die Zeit knapp wird\n– Heften erst in der nächsten freien Lesezeit, Reflexion auf zwei Fragen beschränken.",
+  "notizen": "Plan B\n– Findet sich keine erste Klasse, lesen die Hefte später jüngere Geschwister oder eine Partnerklasse.\n– Wird die Zeit knapp, wird später geheftet und in der Reflexion nur eine Frage besprochen.\nErwartete Ergebnisse\n– Fragen wie „Was malt Tom?“, „Welche Farbe hat das Boot?“, „Was sucht Lina?“, „Wo liegt der Schal?“\n– Die Warte-Regel wird oft als schwerste genannt.\nOrganisation\n– Im Besuch liest das große Kind die Fragen vor. Die Kinder aus Klasse 1 lesen nur die Sätze.\n– Der Besuch bleibt kurz, etwa 15 Minuten. Niemand muss laut lesen.\n– Schnelle Paare erfinden zu ihrem Heft eine vierte Seite.\n– Das Stocken mit Spiegelschrift ist nur nachgeahmt. Echte Anfänger brauchen noch mehr Zeit.",
   "sachanalyse": "Was beim Erlesen passiert\n– Wörter werden entweder Buchstabe für Buchstabe erlesen oder als Sichtwort direkt erkannt [[scheer06 515]]\n– Beim Sprechen verschmelzen Laute, einzeln Gelautetes ergibt noch nicht von selbst das Wort [[schnitzler13 14]]\n– Vom ungewohnten Klang der Lautfolge muss das Kind zu einem bekannten Wort finden [[senbjs05 13]]\n– Ob ein Kind wirklich liest, zeigt sich an unbekannten Wörtern, geübte Wörter täuschen [[valt97 84]]\nWie man hilft\n– Silbenmarkierungen erleichtern das Lesen [[sks 35]]\n– Auch wenn ein Wort erlesen ist, lohnt die Frage nach dem Sinn [[schruender13 50]]\n– Ein Verleser, der den Sinn erhält, muss nicht sofort berichtigt werden [[schruender13 53]]\nWen Förderung erreicht\n– Schwache Leser behalten oft schon die ersten Buchstaben eines Wortes nicht [[schruender13 47]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze sicher, gliedern Wörter in Silben und arbeiten zu zweit. Sie haben erlebt, dass Lesen am Anfang Mühe macht.",
   "lv": {
@@ -386,37 +386,37 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 2,
+    "saetze": 8,
     "liste": [
      {
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EDer Hase%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Ehoppelt.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "v": "",
       "r": "Der Hase hoppelt.",
-      "v": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 76\"><g transform=\"translate(120,0) scale(-1,1)\" font-family=\"sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"60\" y=\"30\">Der Hase</text><text x=\"60\" y=\"62\">hoppelt.</text></g></svg>"
      },
      {
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EOma backt%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3EBrot.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "v": "",
       "r": "Oma backt Brot.",
-      "v": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 76\"><g transform=\"translate(120,0) scale(-1,1)\" font-family=\"sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"60\" y=\"30\">Oma backt</text><text x=\"60\" y=\"62\">Brot.</text></g></svg>"
      },
      {
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EIm Nest%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Esind Eier.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "v": "",
       "r": "Im Nest sind Eier.",
-      "v": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 76\"><g transform=\"translate(120,0) scale(-1,1)\" font-family=\"sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"60\" y=\"30\">Im Nest</text><text x=\"60\" y=\"62\">sind Eier.</text></g></svg>"
      },
      {
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EBen hat%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Eeinen Hut.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "v": "",
       "r": "Ben hat einen Hut.",
-      "v": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 76\"><g transform=\"translate(120,0) scale(-1,1)\" font-family=\"sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"60\" y=\"30\">Ben hat</text><text x=\"60\" y=\"62\">einen Hut.</text></g></svg>"
      },
      {
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EDie Ente%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Etaucht.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "v": "",
       "r": "Die Ente taucht.",
-      "v": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 76\"><g transform=\"translate(120,0) scale(-1,1)\" font-family=\"sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"60\" y=\"30\">Die Ente</text><text x=\"60\" y=\"62\">taucht.</text></g></svg>"
      },
      {
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EEin Igel%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Esucht Laub.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "v": "",
       "r": "Ein Igel sucht Laub.",
-      "v": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 76\"><g transform=\"translate(120,0) scale(-1,1)\" font-family=\"sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"60\" y=\"30\">Ein Igel</text><text x=\"60\" y=\"62\">sucht Laub.</text></g></svg>"
      }
     ]
    },
@@ -482,7 +482,47 @@
    "Die Schülerinnen und Schüler können mit der Helferkarte geduldig ein stockend lesendes Kind unterstützen.",
    "Die Schülerinnen und Schüler können zu den Sätzen eines Leseheftchens passend je eine Frage nach dem Sinn formulieren.",
    "Die Schülerinnen und Schüler können nach der Leseprobe mit einem konkreten Beispiel ihrem Partnerkind eine Rückmeldung geben."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Warum-Frage",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Schreibt an: „Er liegt unter dem Sofa. Warum liegt er dort?“\nFragt: „Steht die Antwort im Satz?“\nLässt die Paare zu einer Heftseite eine Warum-Frage schreiben und zwei mögliche Antworten finden.\nFragt: „Wann ist eine Antwort gut, obwohl sie nicht im Satz steht?“",
+   "kinder": "Antworten: „Nein, da muss man denken.“\nSchreiben zum Beispiel „Warum ruft Tom Ahoi?“ auf die Rückseite der Seite.\nFinden Antworten: „Weil er Kapitän spielt.“ „Weil er jemandem sein Boot zeigt.“\nBegründen: „Die Antwort muss zum Satz passen.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "Tafel, Bleistifte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Hefte fertig sind. Die Kinder unterscheiden Fragen, deren Antwort im Satz steht, von Fragen zum Weiterdenken und geben den Kleinen so eine zweite Art von Gespräch."
+  },
+  "dida": {
+   "exemplar": "Das Helfen beim Lesen eines kurzen Satzes steht für das Lesen zu zweit, das als Lautleseverfahren immer wieder gebraucht wird. Warten, zeigen, nachfragen und loben lassen sich auf jeden Text übertragen.",
+   "gegenwart": "Drittklässler lesen zu Hause mit jüngeren Geschwistern oder werden in der Schule Lesepaten. Viele haben selbst erlebt, wie unangenehm es ist, wenn jemand das Wort sofort vorsagt. Der Besuch in Klasse 1 gibt dem Üben einen nahen Ernstfall.",
+   "zukunft": "Lesetandems, Schreibkonferenzen und Partnerkontrollen verlangen später dieselbe Haltung: erst zuhören, dann gezielt und freundlich etwas sagen. Die Sinnfrage zum eigenen Heft bereitet darauf vor, Texten selbst Fragen zu stellen.",
+   "struktur": "Wer stockt, arbeitet noch am Wort, und jedes Vorsagen beendet diese Arbeit. Eine Hilfe ist umso besser, je mehr sie dem lesenden Kind selbst zu tun lässt. Ob ein Verleser verbessert werden muss, hängt davon ab, ob der Sinn noch stimmt.",
+   "zugang": "Zwei gespielte Helfer zeigen denselben Satz mit ganz verschiedenem Ausgang. Die Spiegelschrift versetzt geübte Leser in die Lage eines Anfängers. Die Hefte für wirkliche Kinder aus Klasse 1 machen die Frage „Was muss ich können?“ dringlich.",
+   "reduktion": "Geübt werden fünf Hilfen, mehr nicht. Die Sätze in den Heften sind kurz und lautgetreu genug für Anfänger und schon silbenweise gefärbt. Die Spiegelschrift ahmt nur die Mühe nach, nicht die Schwierigkeit, Buchstaben noch nicht zu kennen, darauf wird in der Stunde hingewiesen.",
+   "methodik": "Auf das Rollenspiel folgen die Regeln, weil sie so aus Beobachtetem entstehen und nicht vorgegeben werden. Das Heft kommt vor der Leseprobe, damit beim Besuch etwas in der Hand liegt. Geprobt wird zu zweit ohne Zuschauer, denn vor der Klasse würde das Stocken zur Vorführung.",
+   "diff": "Alle lesen, helfen und schreiben Fragen. Basis stellt Heft 1 her und hat bei der Probe die fünf Regelkarten vor sich, Erweitert stellt beide Hefte her, hilft ohne Karten und begründet seine Hilfe. Wer selbst noch langsam liest, übernimmt die Patenschaft ebenso und übt seinen Satz vorher.",
+   "schwierig": "Ein Helfer sagt nach zwei Sekunden vor: Er zählt beim nächsten Satz die Wartezeit mit den Fingern. Ein Kind schreibt eine Frage, die man ohne den Satz beantworten kann: Das Partnerkind deckt den Satz zu und probiert es. Ein Paar liest die Spiegelschrift von links: Ein Pfeil auf der Tafel zeigt die Richtung."
+  }
  },
  "blaetter": [
   {

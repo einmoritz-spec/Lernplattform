@@ -139,7 +139,7 @@
      2,
      3
     ],
-    "lehrer": "Legt die Schablone auf die flache Seite und ritzt langsam den Umriss ein.\nMacht zwei Regeln vor: „Seife liegt auf dem Tuch. Die Haltehand liegt hinter der Feile.“ und „Feile schiebt vom Körper weg. Zurück ohne Druck.“\nLässt jedes Kind die Bewegung dreimal in der Luft zeigen.\nTeilt Seife und Werkzeug aus und geht zuerst zur Basis.",
+    "lehrer": "Legt die Schablone auf die flache Seite und ritzt langsam den Umriss ein.\nMacht zwei Regeln vor: „Seife liegt auf dem Tuch. Die Haltehand liegt hinter der Feile.“ und „Die Feile schiebt vom Körper weg und drückt nur nach vorn.“\nLässt jedes Kind die Bewegung dreimal in der Luft zeigen.\nTeilt Seife und Werkzeug aus und geht zuerst zur Basis.",
     "kinder": "Wählen Fisch, Maus oder Schildkröte.\nRitzen den Umriss mit dem stumpfen Spieß nach.\nZeigen die Feilbewegung und sagen dabei: „Vor mit Druck, zurück ohne.“",
     "medien": [
      {
@@ -196,7 +196,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Holzspatel, Nagelfeilen, Flachfeilen mit Heft, Dreikantfeilen mit Heft, Becher für Späne"
+      "name": "Holzspatel, Nagelfeilen, Flachfeilen und Dreikantfeilen mit Heft, Becher für Späne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
      },
      {
       "typ": "werkz",
@@ -242,9 +247,13 @@
     "kinder": "Legen die Schablone auf und zeigen auf den Rand.\nSagen: „Hier noch, hier nicht mehr.“\nMerken sich eine Stelle.",
     "medien": [
      {
+      "typ": "frei",
+      "name": "Pappschablonen"
+     },
+     {
       "typ": "karten",
-      "ref": "k2",
-      "name": "Regelkarten"
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Pause schützt vor dem Überfeilen, denn weg bleibt weg.",
@@ -278,7 +287,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Werkzeuge wie vorher, 1 Schälchen Wasser je Tisch"
+      "name": "Werkzeuge wie vorher, je Tisch 1 Schälchen Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
      }
     ],
     "kommentar": "Das Glätten am Schluss belohnt genaues Arbeiten und trennt Formen und Verschönern.",
@@ -338,13 +352,17 @@
       "typ": "karten",
       "ref": "k3",
       "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "die fertigen Tiere, 1 Stück mit abgebrochener Flosse"
      }
     ],
     "kommentar": "Das Nachdenken über die Grenze sichert den Kern und zeigt, dass Sorgfalt wichtiger ist als Tempo."
    }
   ],
-  "material": "Je Kind: 1 Stück Kernseife etwa 9 mal 6 mal 3 cm, rutschfestes Tuch, stumpfer Holzspieß, Becher für Späne\nBasis: Holzspatel und Sandpapier-Nagelfeile\nErweitert: Flachfeile und Dreikantfeile, jeweils mit festem Heft\nJe Tisch: 1 Schälchen Wasser, Feilenbürste, Besen und Handfeger\nLehrkraft: 1 halb fertiger Fisch, Tafelwaage, Späne-Schälchen, Zettel für Namen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Form entsteht durch Wegnehmen. Erst Umriss, dann außen wenig für wenig abtragen.\n– Seife ist weich, darum lernen Kinder die Bewegung, ohne viel Kraft zu brauchen.\nDifferenzierung\n– Basis: Spatel und Nagelfeile, einfache Fischform.\n– Erweitert: Flachfeile und Dreikantfeile, Kerbe und Flossen.\n– Alle arbeiten an einem eigenen Tier.\nSicherheit\n– Feilen nur mit Heft. Beim Weg zum Platz zeigt die Spitze nach unten.\n– Seifenspäne nicht in Mund und Augen. Boden fegen, nichts Nasses liegen lassen.\n– Wer empfindliche Haut hat, trägt Handschuhe.\n– Seife lässt sich nicht einspannen. Darum führt nur eine Hand die Feile, die andere hält die Seife hinter der Feile fest.\nPlan B\n– Bröckelt die Seife stark, leichter drücken und erst am Ende glätten.\nFrühe Kinder\n– Schuppen oder Augen einritzen oder dem Nachbarkind die Schablone halten.\nWenn die Zeit knapp wird\n– Das Wiegen entfällt, die Späne nur ansehen.",
+  "material": "Je Kind: 1 Stück Kernseife etwa 9 × 6 × 3 cm, rutschfestes Tuch, stumpfer Holzspieß, Becher für Späne\nBasis (etwa 12): Holzspatel und Sandpapier-Nagelfeile\nErweitert: Flachfeile und Dreikantfeile mit festem Heft\nJe Tisch: 1 Schälchen Wasser, Feilenbürste, Handfeger\nLehrkraft: halb fertiger Fisch, 24 Pappschablonen, Tafelwaage, Späne-Schälchen, Stück mit abgebrochener Flosse, Besen, Namenszettel, Timer",
+  "notizen": "Erwartete Ergebnisse\n– Ein erkennbares Tier mit gerundeten Ecken. Nicht jede Form passt genau zur Schablone.\n\nSicherheit\n– Feilen nur mit Heft, beim Gehen zeigt die Spitze nach unten.\n– Seifenspäne nicht in Mund und Augen. Boden fegen, keine nassen Stellen.\n– Wer empfindliche Haut hat, trägt Handschuhe.\n– Seife wird nicht eingespannt: Die Haltehand bleibt hinter der Feile.\n\nOrganisation\n– Zum Schluss Feilen bürsten und zählen, Tücher ausschütteln, Hände waschen. Feilen danach auswaschen und trocknen.\n\nPlan B\n– Bröckelt die Seife stark, leichter drücken und erst am Ende glätten.\n– Wird die Zeit knapp, entfällt das Wiegen.",
   "sachanalyse": "Werkzeuge zum Abtragen\n– Die Flachfeile eignet sich zum Feilen von Rundungen und zum Abtragen von Überstehendem [[swk 39–40, 42]]\n– Mit der Dreikantfeile lassen sich Einkerbungen und Muster herstellen [[swk 39–40, 42]]\n– Die Raspel nimmt viel Material weg und hinterlässt eine raue Fläche, die man mit der Feile glättet [[swk 39]]\n– Mit der Feilenbürste säubert man Feilen entlang der Linien des Hiebs [[swk 39–40, 42]]\nSo führt man die Feile\n– Beim Raspeln und Feilen arbeitet man auf Stoß, also beim Vorschieben [[isbholz]]\n– Am eingespannten Werkstück führt eine Hand die Feile am Heft, die andere drückt vorn auf das Blatt [[isbfeil]]\nVon der Form zur Oberfläche\n– Erst die Form mit Säge, Raspel oder Feile herstellen, dann glätten [[lihhwz]]",
   "lernvoraussetzungen": "Die Kinder können mit einer Schablone nachfahren und einfache Formen erkennen. Sie haben schon einmal eine Nagelfeile oder ein Werkzeug unter Anleitung benutzt und kennen Regeln am Werktisch.",
   "lv": {
@@ -439,7 +457,7 @@
      {
       "v": "Maus",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M6 66C10 44 24 28 44 28C70 28 86 48 92 66Z M30 30a11 11 0 1 1 18-4' fill='none' stroke='%23222' stroke-width='4'/%3E%3Ccircle cx='22' cy='54' r='3' fill='%23222'/%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 44C8 24 26 18 40 24l20 16q-4 6-14 6H10q-4 0-6-2z'/><circle cx='34' cy='20' r='8'/><path d='M48 36h.5M4 44Q-1 54 14 56h24' /></svg>"
      },
      {
       "v": "Schildkröte",
@@ -457,22 +475,22 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Seife liegt auf dem Tuch",
+      "v": "Seife aufs Tuch",
       "r": "",
       "bild": "zeichen:pfeil"
      },
      {
-      "v": "Haltehand hinter die Feile",
+      "v": "Hand hinter die Feile",
       "r": "",
       "bild": "zeichen:fuehlen"
      },
      {
-      "v": "Vor mit Druck, zurück ohne",
+      "v": "Drück nur nach vorn",
       "r": "",
       "bild": "zeichen:pfeil"
      },
      {
-      "v": "Stopp-Zeichen: Feile ablegen",
+      "v": "Stopp: Feile hinlegen",
       "r": "",
       "bild": "zeichen:nein"
      }
@@ -490,7 +508,43 @@
    "Die Schülerinnen und Schüler können mit Schablone und Holzspieß sauber und vollständig den Umriss des Tieres einritzen.",
    "Die Schülerinnen und Schüler können auf dem rutschfesten Tuch vom Körper weg und mit der Hand hinter der Feile die Seife bis zum Umriss abfeilen.",
    "Die Schülerinnen und Schüler können beim Vergleichen mit der Schablone ehrlich die eigene Form überprüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rund auch von der Seite",
+   "min": 8,
+   "soz": [
+    "ea"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Hält ein fertiges Tier seitlich hoch: „Von oben ist es ein Fisch. Und von der Seite?“\nSagt: „Ritzt eine Bauchlinie auf die schmale Seite und nehmt weg, was darunter übersteht. Vorsicht an Flossen und Schwanz.“",
+   "kinder": "Drehen ihr Tier und entdecken: „Von der Seite ist es noch ein Kasten.“\nRitzen eine Linie auf die schmale Seite und schaben die Kanten behutsam ab.\nSagen: „Ich habe wieder nur weggenommen. Jetzt ist es von allen Seiten rund.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die fertigen Tiere, Holzspieße, Feilen"
+    }
+   ],
+   "kommentar": "Lohnt sich für Kinder, deren Umriss früh sitzt. Dasselbe Prinzip Wegnehmen wird auf eine zweite Ansicht übertragen und die Figur wird körperlich."
+  },
+  "dida": {
+   "exemplar": "Das Seifentier steht für jedes Gestalten durch Abtragen: Aus einem Block entsteht etwas, indem man nur wegnimmt, wie beim Schnitzen oder Bildhauen. Daran lernen die Kinder, dass eine solche Arbeit nur in eine Richtung läuft.",
+   "gegenwart": "Zweitklässler bauen oft durch Zusammensetzen, mit Bausteinen, Knete oder Papier. Dass man etwas auch herstellen kann, indem man Material wegnimmt, kennen sie vom Spitzen des Bleistifts oder vom Feilen der Fingernägel.",
+   "zukunft": "Die Feilbewegung mit Druck beim Vorschieben brauchen die Kinder später am eingespannten Holz. Auch das Anzeichnen eines Umrisses und das Vergleichen mit der Schablone kehren beim Sägen und Feilen wieder.",
+   "struktur": "Das Ziel ist eine Linie auf der Seife, alles außerhalb muss weg, alles innerhalb bleiben. Jeder Strich der Feile verkleinert das Stück und lässt sich nicht zurücknehmen. Deshalb hängt die Qualität davon ab, wie oft man vergleicht und wie behutsam man nahe der Linie arbeitet.",
+   "zugang": "Der halbe Fisch mit den Spänen daneben lässt die Kinder selbst sehen, dass weggenommen wurde. Seife ist weich und riecht vertraut, das senkt die Scheu vor dem Werkzeug. Jedes Kind wählt ein eigenes Tier und hat damit einen Grund zum Weiterarbeiten.",
+   "reduktion": "Gearbeitet wird an Seife statt Holz, nur mit Spatel und Feilen, ohne Einspannen und ohne Säge. Die Form bleibt fast flach und von oben gedacht. Am Holz gilt dieselbe Richtung des Feilens, nur mehr Kraft und ein fester Spannplatz sind nötig.",
+   "methodik": "Die zwei Regeln werden an der Luftbewegung geübt, bevor ein Werkzeug ausgeteilt ist. Zwei Feilrunden mit einer Vergleichspause dazwischen verhindern, dass zu viel verschwindet. Jedes Kind arbeitet an seinem Stück, die Partnerkontrolle holt den zweiten Blick ohne Lesen.",
+   "diff": "Alle ritzen, feilen, vergleichen und glätten. Basis hat die Fischform ohne Kerben, Holzspatel und Nagelfeile, Erweitert eigene Form mit Kerbe und zwei Feilen. Wer bei der Vergleichspause schon über die Linie gefeilt hat, bekommt eine kleinere Schablone und eine zweite Linie.",
+   "schwierig": "Die Seife bröckelt am Rand: leichter drücken und nahe der Linie nur noch schaben. Das Kind feilt zum Körper: Seife drehen, Bewegung vom Körper weg zeigen. Die Flosse bricht ab: nicht ankleben, sondern die Form darum neu ziehen und weiterarbeiten."
+  }
  },
  "blaetter": []
 }

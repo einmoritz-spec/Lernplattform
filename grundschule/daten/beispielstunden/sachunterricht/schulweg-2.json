@@ -116,7 +116,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Führerhaus aus Stuhl, zwei Stellwänden und zwei niedrigen Kartons, Frageschild"
+      "name": "Führerhaus aus Stuhl, zwei Stellwänden und zwei niedrigen Kartons"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Frageschild"
      }
     ],
     "kommentar": "Die Zahl macht den Irrtum greifbar. Viele Kinder konnten das Führerhaus gut sehen und wurden trotzdem nicht gesehen. Damit steht die Frage der Stunde."
@@ -137,12 +142,27 @@
      1,
      3
     ],
-    "lehrer": "Zeigt die drei Stationen: Lkw, parkende Autos, Dunkelhöhle. Fragt zu jeder: „Wo, glaubt ihr, sieht man euch nicht?“\nZeigt die Punktkarten: Grün heißt „ich werde gesehen“, Rot heißt „nicht gesehen“.\nMacht vor: Kinder stehen an einem Punkt, der Fahrer sagt ja oder nein, dann liegt die Karte dort.\nNennt Regeln: nichts umstoßen, Fahrer bleibt sitzen, Lampen nie ins Gesicht.\nTeilt drei Gruppen zu acht ein und vergibt die Erweitert-Karten.",
+    "lehrer": "Zeigt die drei Stationen: Lkw, parkende Autos, Dunkelhöhle. Fragt zu jeder: „Wo oder wann, glaubt ihr, sieht man euch nicht?“\nZeigt die Punktkarten: Grün heißt „ich werde gesehen“, Rot heißt „nicht gesehen“.\nMacht vor: Ein Kind stellt sich auf einen Punkt, das Kind am Steuer sagt ja oder nein, dann liegt die Karte dort.\nNennt Regeln: nichts umstoßen, am Steuer bleibt man sitzen, Lampen nie ins Gesicht.\nTeilt drei Gruppen zu acht ein.",
     "kinder": "Zeigen Stellen und vermuten, etwa „hinter dem Lkw“, „im Dunkeln mit schwarzer Jacke“.\nWiederholen die Bedeutung der Farben.\nSehen das Muster an.\nWiederholen die Regeln und gehen zur ersten Station.",
     "medien": [
      {
       "typ": "frei",
-      "name": "grüne und rote Punktkarten, Stationen, Gruppenkarten"
+      "name": "grüne und rote Punktkarten, Stationen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Punktkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Abbiege-Karte"
      }
     ],
     "kommentar": "Vermutungen vorher zu nennen schärft das Hinsehen. Farben halten das Ergebnis fest, ohne dass Kinder lange schreiben müssen."
@@ -163,12 +183,32 @@
      2,
      3
     ],
-    "lehrer": "Lässt die drei Gruppen je 9 Minuten an einer Station arbeiten und dann wechseln (1 Minute).\nBleibt am Lkw und hört bei den anderen mit.\nFragt am Lkw: „Wo wäre hier das Ende vom sicheren Platz?“\nFragt an den Autos: „Du siehst den Fahrer. Sieht er dich wirklich?“\nFragt an der Höhle: „Welchen Stoff findet das Licht zuerst?“",
-    "kinder": "Lkw: Ein Kind fährt, die anderen stehen nacheinander auf den acht Bodenpunkten, legen grün oder rot und umranden die roten Flächen mit Seilen.\nAutos: Zwei Fahrer schauen die Straße entlang, die anderen stehen an A, B, C, D und vergleichen „Ich sehe dich“ mit „Du siehst mich“.\nHöhle: Erst ordnen alle Paare die Bildkarten nach ihrer Vermutung, dann leuchtet ein Paar nach dem anderen vom Eingang aus, Lampe neben den Augen, und vergleicht.",
+    "lehrer": "Lässt die drei Gruppen je 9 Minuten an einer Station arbeiten und dann wechseln, der Wechsel dauert 1 Minute.\nBleibt vor allem am Lkw und hört bei den anderen mit.\nFragt am Lkw: „Wo hört der Bereich auf, in dem er euch nicht sieht?“\nFragt an den Autos: „Du siehst das Kind am Steuer. Sieht es dich wirklich?“\nFragt an der Höhle: „Welchen Stoff findet das Licht zuerst?“",
+    "kinder": "Probieren an jeder Station aus, ob sie gesehen werden.\nWechseln sich in den Rollen ab.\nSagen am Ende jeder Station einen Satz, was sie vermutet und was sie gesehen haben.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Station 1 Lkw, Station 2 parkende Autos, Station 3 Dunkelhöhle (Aufbau in den Notizen)"
+      "name": "Station 1 Lkw, Station 2 parkende Autos, Station 3 Dunkelhöhle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Punktkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bildkarten für die Höhle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Abbiege-Karte"
      },
      {
       "typ": "werkz",
@@ -185,6 +225,24 @@
      "Fertig, wenn jedes Kind an der Reihe war und die Gruppe ein Ergebnis nennen kann.",
      "Vergleicht: Was habt ihr vermutet, was habt ihr gesehen?",
      "Sehen und gesehen werden"
+    ],
+    "teile": [
+     {
+      "n": "Lkw",
+      "t": "Ein Kind sitzt am Steuer und wird jede Minute abgelöst, eines legt die Karten, die anderen stehen nacheinander auf den acht Bodenpunkten. Am Ende umranden sie die roten Flächen mit Seilen."
+     },
+     {
+      "n": "Parkende Autos",
+      "t": "Zwei Kinder am Steuer schauen die Straße entlang, die anderen stehen nacheinander an A, B, C und D und vergleichen „Ich sehe dich“ mit „Du siehst mich“. Dann wird getauscht."
+     },
+     {
+      "n": "Dunkelhöhle",
+      "t": "Alle Paare ordnen zuerst die Bildkarten nach ihrer Vermutung. Dann leuchtet ein Paar nach dem anderen vom Eingang aus, die Lampe dicht neben den Augen, und vergleicht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wer am Lkw fertig ist, nimmt die Abbiege-Karte und zeigt den Warteplatz."
+     }
     ]
    },
    {
@@ -203,12 +261,22 @@
      2,
      3
     ],
-    "lehrer": "Fragt nacheinander je Station: „Wo oder wann hat man euch nicht gesehen?“\nZeigt am Lkw auf die Seile: „Das heißt toter Winkel. Je größer das Fahrzeug, desto größer ist er.“\nFragt: „Du hast den Fahrer gesehen. Reicht das?“\nHängt drei Bildschilder auf und schreibt je einen Satz (Tafelbild in den Notizen).\nÜbt kurz: „Am Zebrastreifen: warten, bis das Auto steht, und dem Fahrer in die Augen schauen.“",
+    "lehrer": "Fragt nacheinander je Station: „Wo oder wann hat man euch nicht gesehen?“\nZeigt am Lkw auf die Seile: „Diese Stellen heißen toter Winkel. Je größer das Fahrzeug, desto größer ist er.“\nFragt: „Du hast das Kind am Steuer gesehen. Reicht das?“\nHängt drei Bildschilder auf und schreibt je einen Satz dazu.\nÜbt kurz: „Am Zebrastreifen warten, bis das Auto steht, und der Fahrerin oder dem Fahrer in die Augen schauen.“",
     "kinder": "Berichten aus jeder Station, etwa „rechts neben dem Lkw“, „zwischen den Autos“, „mit dunklem Stoff“.\nSprechen „toter Winkel“ nach.\nAntworten: „Nein, er muss mich auch sehen.“\nHelfen, die Sätze zu finden.\nSpielen zu zweit den Blickkontakt: eine Person ist das Auto und bleibt stehen, die andere geht.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel, drei Bildschilder Lkw, Auto, Mond"
+      "name": "Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Bildschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die Einzelbeobachtungen werden zu drei Sätzen. Der Blickkontakt zeigt, wie man prüfen kann, ob man bemerkt wurde."
@@ -245,6 +313,16 @@
      "Fertig, wenn die Karte geklebt ist und du deine Regel gezeigt hast.",
      "Dein Partnerkind prüft: Wirst du dort gesehen?",
      "Meine Regel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen die Stelle und ihre Regel und zeigen sie an der Station."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben einen Satz mit „weil“ dazu oder lösen die Abbiege-Karte mit Begründung."
+     }
     ]
    },
    {
@@ -267,14 +345,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "drei Seile als Ringe, Steine"
+      "name": "3 Seile als Ringe, 24 Steine"
      }
     ],
     "kommentar": "Der Satz gegen den Irrtum zeigt, ob die Kinder die Perspektive gewechselt haben. Der Auftrag trägt das Thema in den Alltag."
    }
   ],
-  "material": "Platz: Turnhalle, Aula oder großer Raum mit Flur. Nur Nachbauten, kein echtes Fahrzeug.\nStation 1 Lkw: 1 Stuhl, 2 Stellwände (etwa 1,40 m, hinten und rechts), 2 Kartons oder Bänke (etwa 80 cm, vorn und links), 8 nummerierte Bodenpunkte rundherum, 8 grüne und 8 rote Punktkarten, 2 Springseile\nStation 2 Autos: Klebeband als Straßenrand, 2 gestapelte Kartons als parkende Transporter (höher als ein Kind), 2 Stühle mit Decke als Busch, 2 Stühle für die Fahrer, Bodenschilder A, B, C, D, Punktkarten\nStation 3 Höhle: 2 Tische hintereinander mit dunklen Decken, vorn offen; hinten ein dunkler Stoff, ein weißer Stoff, ein Reflektorstreifen auf dunklem Stoff; 2 Taschenlampen, 4 Sätze mit je 3 Bildkarten zum Ordnen (ein Satz je Paar)\nBasis: grüne und rote Punktkarten zum Markieren, Bildkarten an jeder Station\nErweitert: 3 Karten „Abbiegen“ mit Kreuzung aus Klebeband am Lkw: „Der Lkw biegt rechts ab. Wo wartest du? Zeig es und sage warum.“\nPlakat „Sehen und gesehen werden“ mit Feldern Lkw, parkende Autos, Dunkelheit; je Kind 1 Karte A6, Stifte, Klebestifte\n3 Stationskarten mit Bild, 3 Gruppenkarten, 3 Bildschilder (Lkw, Auto, Mond), Frageschild, 3 Seile als Ringe, 24 Steine, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Sehen heißt nicht gesehen werden. Die Kinder nehmen die Sicht der Fahrenden ein.\n– Wie man die Straße überquert, ist hier nicht Thema.\n– Die Stationen ersetzen keine Übung mit Polizei oder Verkehrswacht am echten Lkw.\nAufbau und vorher ausprobieren\n– Lkw: Vom Stuhl aus dürfen 5 Kinder rechts und hinten sowie ein hockendes Kind dicht vorn nicht zu sehen sein, links und weiter vorn schon.\n– Autos: Von A (hinter dem Karton) und B (tief in der Lücke) sieht der Fahrer nichts, bei C (vorn an der Kante der Autos) nur wenig, bei D (freie Stelle) alles. Stuhlabstand so lange ändern, bis das klappt.\n– Höhle: Aus etwa 2 m, Lampe dicht neben den Augen: dunkler Stoff kaum, weißer gut, Reflektor am hellsten. Raum eher abdunkeln.\nRollen an den Stationen\n– Lkw: 1 Fahrer (wechselt jede Minute), 1 Kartenleger, 6 stehen nacheinander auf den Punkten.\n– Autos: 2 Fahrer, 6 Kinder an A bis D, dann Tausch.\n– Höhle: 4 Paare; erst ordnen alle, dann leuchtet je ein Paar mit beiden Lampen, die anderen warten dahinter und sagen, was sie erwarten.\nTafelbild\n– Überschrift: Ich sehe das Auto. Sieht der Fahrer auch mich?\n– Lkw: Im toten Winkel sieht er mich nicht. Ich halte Abstand und stehe nicht dicht am Bordstein.\n– Autos: Wer verdeckt ist, wird nicht gesehen. Ich quere nur, wo man gut sieht.\n– Dunkelheit: Helle Kleidung und Reflektoren helfen, dass man mich sieht.\nErwartung Abbiege-Karte\n– Weit hinter der Bordsteinkante warten, nicht neben dem Lkw, erst gehen, wenn er ganz vorbei ist.\nDifferenzierung\n– Basis: markiert mit grünen und roten Punkten und zeigt die Stellen.\n– Erweitert: erklärt am Abbiege-Beispiel, wo man wartet, und warum Sehen nicht reicht.\n– Alle schauen und stehen an jeder Station.\nSicherheit\n– Stellwände und Kartonstapel so sichern, dass sie nicht kippen. Niemand klettert auf Stühle oder Tische.\n– Nie mit der Lampe in die Augen leuchten.\n– Nie an echten Fahrzeugen ausprobieren.\nWenn die Zeit knapp wird\n– Jede Station 7 Minuten; die Regeln nur dem Partnerkind zeigen und später kleben.",
+  "material": "Station 1: 1 Stuhl, 2 Stellwände (etwa 1,40 m, hinten und rechts), 2 Kartons oder Bänke (etwa 80 cm, vorn und links), 8 nummerierte Bodenpunkte, 2 Springseile\nStation 2: Klebeband als Straßenrand, 2 Kartonstapel (höher als ein Kind), 2 Stühle mit Decke als Busch, 2 Stühle fürs Steuer, Bodenschilder A, B, C, D\nStation 3: 2 Tische mit dunklen Decken, vorn offen, ein dunkler Stoff, ein weißer Stoff, ein Reflektorstreifen auf dunklem Stoff, 2 Taschenlampen\nPlakat mit Feldern Lkw, parkende Autos, Dunkelheit, je Kind 1 Karte A6, Stifte, Klebestifte, 3 Seile als Ringe, 24 Steine\nKreuzung aus Klebeband am Lkw für die Abbiege-Karte",
+  "notizen": "Plan B\n– Nur ein Klassenraum: Stationen nacheinander vor der ganzen Klasse.\n– Höhle nicht dunkel genug: im fensterlosen Nebenraum mit Aufsicht.\n– Zeit knapp: je Station 7 Minuten, die Regeln nur dem Partnerkind zeigen.\nErwartete Ergebnisse\n– Am Lkw liegen rote Karten rechts, hinten und dicht vorn. Bei A und B wird man nicht gesehen. Der Reflektor leuchtet am hellsten.\nSicherheit\n– Stellwände und Kartons gegen Kippen sichern, niemand klettert. Nie mit der Lampe in die Augen leuchten. Nie an echten Fahrzeugen ausprobieren.\nOrganisation\n– Die Nachbauten ersetzen keine Übung am echten Lkw mit Polizei oder Verkehrswacht.",
   "sachanalyse": "Toter Winkel\n– Der tote Winkel ist der Bereich um ein Fahrzeug, den die Fahrenden nicht einsehen können [[dguvtw]]\n– Je größer das Fahrzeug, desto größer ist der tote Winkel [[dguvtw]]\n– Wer rechts neben einem Fahrzeug steht oder fährt, gerät in den toten Winkel und wird nicht gesehen [[vmsra]]\n– An Kreuzungen halten Kinder Abstand zu abbiegenden Fahrzeugen und stehen nicht dicht am Bordstein [[dguvtw]]\nGesehen werden\n– Helle, auffallende Kleidung sorgt dafür, dass Kinder rechtzeitig gesehen werden [[dguvsw]]\n– In der dunklen Jahreszeit helfen Reflektoren an Kleidung und Schultasche [[dguvsw]]\n– Am Zebrastreifen wartet man, bis das Auto angehalten hat, und nimmt Blickkontakt auf [[adamo]]\nVerdeckte Sicht und Ablenkung\n– Nie aus einer Parklücke, hinter Baustellen oder Bäumen direkt auf die Straße laufen [[vmssw]]\n– Ohne Ampel nur dort queren, wo die Straße gut einsehbar ist [[dvrsw]]\n– Handy und Musik lenken ab und bleiben auf dem Schulweg in der Tasche [[ssw22]]",
   "lernvoraussetzungen": "Die Kinder gehen oder fahren regelmäßig durch den Straßenverkehr und kennen Autos, Lkw und parkende Fahrzeuge. Dass Fahrende sie trotz freier eigener Sicht übersehen können, ist für viele neu. Stationenarbeit in Gruppen ist bekannt.",
   "lv": {
@@ -347,7 +425,202 @@
    "Der Schüler kann an den parkenden Autos mit eigenen Worten erklären, warum Sehen nicht Gesehenwerden bedeutet.",
    "Der Schüler kann in der Dunkelhöhle nach der Helligkeit dunklen Stoff, hellen Stoff und Reflektor vergleichen.",
    "Der Schüler kann an der passenden Station gut sichtbar eine eigene Regel für seinen Weg vormachen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Karton weniger",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Stellt an der Auto-Station ein Kind an A, wo man es nicht sieht: „Ich nehme einen Karton vom Stapel. Sieht das Kind am Steuer es jetzt? Vermutet erst.“\nNimmt dann den oberen Karton ab und lässt nachschauen. Stellt ihn zurück: „Und wenn nur eine Person in die Hocke geht?“",
+   "kinder": "Zeigen mit dem Daumen ihre Vermutung.\nDas Kind am Steuer sagt, was es sieht.\nErklären: „Jetzt ist nichts mehr davor.“ oder „Kleine Kinder sind länger versteckt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Aufbau Station 2"
+    }
+   ],
+   "kommentar": "Die Kinder verändern eine Bedingung und sagen die Folge voraus. Lohnt sich, wenn alle Regeln früh gezeigt sind."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Frageschild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Siehst du mich?",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Lkw",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='28' width='58' height='42'/><path d='M62 40H82L94 56V70H62Z'/><circle cx='22' cy='76' r='9'/><circle cx='78' cy='76' r='9'/></svg>"
+     },
+     {
+      "v": "2 Parkende Autos",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 66V50L22 34H60L74 50L92 54V66Z'/><circle cx='28' cy='68' r='9'/><circle cx='72' cy='68' r='9'/></svg>"
+     },
+     {
+      "v": "3 Dunkelhöhle",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 88V50C8 2 92 2 92 50V88Z' fill='black'/><circle cx='50' cy='60' r='9' fill='white' stroke='white'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Punktkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gesehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40' fill='%232e8b3d'/></svg>",
+      "n": 8
+     },
+     {
+      "v": "nicht gesehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40' fill='%23d93025'/></svg>",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Abbiege-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Der Lkw biegt rechts ab. Wo wartest du? Zeig es und sage warum.",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Bildkarten Dunkelhöhle",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "dunkler Stoff",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='12' width='64' height='76' fill='%23222222'/></svg>"
+     },
+     {
+      "v": "heller Stoff",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='12' width='64' height='76'/></svg>"
+     },
+     {
+      "v": "Reflektor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='38' width='40' height='24' fill='%23c9c9c9'/><path d='M50 6V24M50 76V94M12 22L24 34M88 22L76 34M12 78L24 66M88 78L76 66'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Bildschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lkw",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='28' width='58' height='42'/><path d='M62 40H82L94 56V70H62Z'/><circle cx='22' cy='76' r='9'/><circle cx='78' cy='76' r='9'/></svg>"
+     },
+     {
+      "v": "Auto",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 66V50L22 34H60L74 50L92 54V66Z'/><circle cx='28' cy='68' r='9'/><circle cx='72' cy='68' r='9'/></svg>"
+     },
+     {
+      "v": "Dunkelheit",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M62 10C28 14 14 46 28 70C42 94 76 94 90 72C56 80 36 46 62 10Z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Ich sehe das Auto. Sieht der Fahrer auch mich?\n\nLkw: Im toten Winkel sieht er mich nicht. Ich halte Abstand und stehe nicht dicht am Bordstein.\nAutos: Wer verdeckt ist, wird nicht gesehen. Ich quere nur, wo man gut sieht.\nDunkelheit: Helle Kleidung und Reflektoren helfen, dass man mich sieht.\n\nAbbiege-Karte: Weit hinter der Bordsteinkante warten, nicht neben dem Lkw. Erst gehen, wenn er ganz vorbei ist."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Turnhalle, Aula oder großen Raum mit Flur für die Stunde buchen",
+    "tage": 7
+   },
+   {
+    "t": "Lkw und Autos aufbauen und vom Stuhl aus prüfen: rechts, hinten und dicht vorn unsichtbar, links und weiter vorn sichtbar. Bei A und B sieht man nichts, bei C wenig, bei D alles",
+    "tage": 2
+   },
+   {
+    "t": "Höhle mit Lampen und Stoffen ausprobieren: Aus etwa 2 m ist dunkler Stoff kaum, heller gut und der Reflektor am hellsten zu sehen. Sonst Raum stärker abdunkeln",
+    "tage": 2
+   },
+   {
+    "t": "Karten und Schilder drucken, Punktkarten schneiden, Batterien prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Die drei Stationen aufbauen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Lkw, Parklücke und Dunkelheit stehen für die drei Gründe, aus denen man übersehen wird: die Bauweise des Fahrzeugs, ein Hindernis dazwischen und fehlendes Licht. Jede neue Stelle auf dem Weg lässt sich nach diesen Gründen befragen.",
+   "gegenwart": "Zweitklässler warten an Ausfahrten und Haltestellen neben Fahrzeugen, die viel größer sind als sie, und gehen im Winter im Halbdunkel zur Schule. Viele nehmen an: Wen ich sehe, der sieht auch mich.",
+   "zukunft": "Mit Roller und Fahrrad stehen die Kinder später neben abbiegenden Fahrzeugen und fahren in der Dämmerung. Den Blick aus dem Fahrzeug mitzudenken, braucht es dann bei jeder Kreuzung.",
+   "struktur": "Gesehen wird nur, wer im Blickfeld ist, nicht verdeckt wird und sich hell genug abhebt. Alle drei Bedingungen hängen vom Standort des anderen ab, nicht davon, was man selbst sieht. Größe des Fahrzeugs und eigene Kleinheit verschärfen die ersten beiden.",
+   "zugang": "Wer am Steuer nur 10 Kinder zählt und dann erfährt, dass 23 da sind, staunt und will eine Erklärung. Am Steuer, hinter dem Karton und in der Höhle erleben die Kinder abwechselnd, wer wen sieht.",
+   "reduktion": "Ausgewählt sind drei Ursachen an Nachbauten. Spiegel, Kamera und Abbiegeassistent bleiben weg, ebenso Bremswege. Der nachgebaute tote Winkel ist größer und schärfer begrenzt als am echten Lkw mit Spiegeln. Richtig bleibt, dass es Bereiche gibt, die niemand einsieht.",
+   "bildung": "Die Kinder erfahren, dass zwei Menschen am selben Ort Verschiedenes sehen. Daraus folgt Verantwortung für sich selbst: nicht darauf vertrauen, bemerkt worden zu sein, sondern Abstand halten, sich sichtbar machen und prüfen.",
+   "lernaufgabe": "„Findet heraus, wo und wann man euch vom Steuer aus nicht sieht, und macht daraus eine Regel für euren Weg.“ Die Frage lässt sich nur durch Rollentausch beantworten, und die Regel zwingt, vom Nachbau auf eine eigene Stelle zu schließen.",
+   "methodik": "Die gemeinsame Überraschung steht vor den Stationen, damit alle mit derselben Frage losgehen. Drei Stationen statt eines langen Vortrags, weil jede Ursache einen eigenen Aufbau braucht und jedes Kind selbst am Steuer oder an der Lampe sein soll. Die Regel wird erst danach gemalt und am Ort vorgeführt.",
+   "diff": "Alle erproben jede Station und zeigen eine Regel. Als Hilfe dienen Punktfarben und Bildkarten, dazu eine gemalte Karte statt eines Satzes. Erweitert lösen die Abbiege-Karte und begründen mit „weil“. Die Lehrkraft gibt sie am Lkw aus, wenn ein Kind eine rote Stelle richtig vorhersagt.",
+   "schwierig": "Das Kind am Steuer beugt sich vor, um alle zu sehen: sitzen bleiben und nur den Kopf drehen. In der Höhle reicht das Restlicht, alle Stoffe sind sichtbar: fragen, welchen man zuerst fand, und weiter abdunkeln. „Ich habe ihn doch gesehen“: Plätze tauschen lassen.",
+   "momente": "An den Stationen: Sagt das Kind vor dem Blick vom Steuer voraus, ob man es sehen wird? Beim Gespräch: Trennt es „ich sehe“ von „ich werde gesehen“? Bei der Regel: Passt sie zu der Stelle, an der es sie vorführt?"
+  }
  },
  "blaetter": []
 }

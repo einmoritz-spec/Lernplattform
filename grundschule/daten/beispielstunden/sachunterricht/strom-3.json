@@ -274,8 +274,8 @@
      4,
      3
     ],
-    "lehrer": "Zeigt zwei Karten: „Was macht das Gerät? Woher kommt der Strom?“\nLegt Toaster und Spielzeugauto nebeneinander und fragt: „Was dürft ihr anfassen?“\nSpricht vor: „Steckdose ist tabu. Ich frage immer einen Erwachsenen.“\nZeigt die Stopp-Hand, alle sprechen mit.\nZeigt noch einmal Schneebesen und Rührer: „Wer braucht Strom?“\nDaumenprobe zum Kinderziel.",
-    "kinder": "Antworten in ganzen Sätzen: „Der Toaster hat einen Stecker und macht warm.“\nSprechen das Versprechen mit Stopp-Hand.\nZeigen mit dem Daumen.",
+    "lehrer": "Zeigt zwei Karten: „Was macht das Gerät? Woher kommt der Strom?“\nLegt Toaster und Spielzeugauto nebeneinander und fragt: „Womit dürft ihr allein spielen? Wann holt ihr einen Erwachsenen?“\nSpricht vor: „Steckdose ist tabu. Ich frage immer einen Erwachsenen.“\nZeigt die Stopp-Hand, alle sprechen mit.\nZeigt noch einmal Schneebesen und Rührer: „Wer braucht Strom?“\nDaumenprobe zum Kinderziel.",
+    "kinder": "Antworten in ganzen Sätzen: „Der Toaster hat einen Stecker und macht warm.“\nSprechen das Versprechen mit Stopp-Hand.\nZeigen mit dem Daumen.\nSagen: „Mit dem Auto spiele ich. Beim Toaster frage ich.“",
     "medien": [
      {
       "typ": "karten",
@@ -291,7 +291,7 @@
     "kommentar": "Die Regel steht am Ende und wird mit einer Geste verankert, damit sie auch ohne Text behalten wird."
    }
   ],
-  "material": "1 Schneebesen, 1 Handrührer (Kabel mit Band hochgebunden), 1 Schüssel, 1 Klangschale\nJe Paar (12 Paare): 4 grüne, 4 rote, 2 gelbe Klebepunkte\n1 Gerät mit leerem Batteriefach, 2 Batterien\nJe Gruppe (6 Gruppen): 2 Bögen A4 als Ablagen, Kartensätze (Geräte, Wirkungen, Ablagebilder), für Erweitert Karten ohne Strom\nFür die Reserve: je Paar 1 Blatt und Stifte",
+  "material": "1 Schneebesen, 1 Handrührer (Kabel mit Band hochgebunden), 1 Schüssel, 1 Klangschale\nJe Paar (12 Paare): 4 grüne, 4 rote, 2 gelbe Klebepunkte\n1 Gerät mit leerem Batteriefach, 2 Batterien\nJe Gruppe (6 Gruppen): 2 Bögen A4 als Ablagen, Kartensätze (Geräte, Wirkungen, Ablagebilder), für Erweitert Karten ohne Strom",
   "notizen": "Plan B\n– Wenig Geräte im Raum: Vorher eine Station mit Wecker, Taschenlampe, Radio und Spielzeugauto aufbauen.\n– Flur nicht verfügbar: nur Klassenzimmer.\nErwartetes Ergebnis\n– Grün: Lampen, Bildschirm, Tablet. Rot: Buch, Stuhl, Schere. Gelb oft Wanduhr, Heizkörper, Tafel.\nSicherheit\n– Stecker, Kabel, Steckdosen und Verteilerleisten werden weder berührt noch beklebt. Den Raum vorher auf defekte Kabel prüfen.\n– Batterien nur zeigen. Keine Knopfzellen mitbringen.\nOrganisation\n– Punkte am Ende wieder abziehen, am besten gleich mit zwei Helfern.",
   "sachanalyse": "Geräte mit Strom erkennen\n– Kinder können Geräte kennzeichnen, woran man sie erkennt und was Strom bewirken kann: Wärme, Licht, Bewegung, Geräusche [[skfspur 1–2]]\n– Fragt man, was Strom kann, fehlt oft die Wärmewirkung [[moeller18 168]]\n– Im Verbraucher wird die übertragene Energie in andere Energieformen umgewandelt [[leies]]\n– Eine Batterie liefert Strom für kleine Geräte [[nawistrom]]\n– Nur etwa 5 % der Energie einer Glühlampe werden zu Licht, etwa 95 % zu Wärme [[nawistrom]]\nSicherheit\n– Nie etwas in die Steckdose stecken [[vdekind]]\n– Elektrogeräte nie mit nassen Händen anfassen und keine mit beschädigtem Kabel benutzen [[dshweb]]\n– Batterien nie öffnen oder erhitzen [[scilu 1]]\n– Auch scheinbar leere Knopfzellen gehören außer Reichweite von Kindern [[bfrknopf]]",
   "lernvoraussetzungen": "Die Kinder kennen Lampen, Spielzeug und Küchengeräte aus dem Alltag. Sie können Bildkarten sortieren und zu zweit gehen, ohne andere zu stören. Lesen ist nicht nötig.",

@@ -16,7 +16,7 @@
    ],
    "quelle": {
     "id": "th26-s-11",
-    "t": "kooperativ Lösungen für technische Problemstellungen entwickeln und Aufgaben sinnvoll verteilen (DB),"
+    "t": "kooperativ Lösungen für technische Problemstellungen entwickeln und Aufgaben sinnvoll verteilen (DB)"
    }
   },
   "kinderziel": "Heute bauen wir ein Quizbrett, das mit einem Lämpchen die richtige Antwort verrät.",
@@ -123,7 +123,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "fertiges Musterbrett, Prüfgerät"
+      "name": "1 fertiges Musterbrett, 1 Prüfgerät"
      }
     ],
     "kommentar": "Das Brett stellt eine echte technische Frage. Die Vermutung zur Rückseite ist der Bauplan im Kopf, den die Kinder am Ende überprüfen."
@@ -144,9 +144,29 @@
      1,
      2
     ],
-    "lehrer": "Zeichnet den Bauplan an (Notizen). Gibt je Paar Batterie, Lämpchen mit Fassung, drei Kabel.\nFragt: „Wie prüft ihr, ob euer Gerät in Ordnung ist?“\nGibt Büroklammer, Alustreifen, Holzstäbchen, Kunststofflöffel aus: „Erst vermuten, dann prüfen.“\nSichert an der Tafel in zwei Spalten: Leiter und Nichtleiter. Fragt: „Aus welchem Stoff sind die Leiter?“",
+    "lehrer": "Hängt den Bauplan auf. Gibt je Paar Batterie, Lämpchen mit Fassung und drei Kabel.\nFragt: „Wie prüft ihr, ob euer Gerät in Ordnung ist?“\nGibt Büroklammer, Alustreifen, Holzstäbchen, Kunststofflöffel und die Prüffelder aus: „Erst vermuten, dann prüfen.“\nSichert an der Tafel in zwei Spalten: Leiter und Nichtleiter. Fragt: „Aus welchem Stoff sind die Leiter?“",
     "kinder": "Ein Kind steckt die Kabel an Batterie und Fassung, das andere prüft mit dem Bauplan, dann wechseln sie beim Testen.\nHalten die beiden freien Kabelenden aneinander: Das Lämpchen muss leuchten.\nLegen jeden Gegenstand zwischen die Prüfspitzen und sortieren ihn auf „leuchtet“ oder „bleibt dunkel“. Schnelle Paare prüfen eigene Dinge aus dem Mäppchen.\nNennen: „Metall leitet. Holz und Kunststoff leiten nicht.“",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauplan Prüfgerät"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüffelder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bauplan an der Tafel"
+     },
      {
       "typ": "frei",
       "name": "je Paar: Batterie, Lämpchen in Fassung, 3 Kabel, 4 Prüfgegenstände"
@@ -166,6 +186,16 @@
      "Fertig, wenn alle vier Gegenstände sortiert sind.",
      "Prüfspitzen aneinanderhalten: Es muss leuchten.",
      "Prüfgerät und zwei Stapel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut nach dem Bauplan mit farbigen Punkten an den Anschlüssen und legt jeden Gegenstand auf ein Prüffeld."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut nach kurzem Blick auf den Bauplan, zeichnet ihn auf und prüft zusätzlich zwei eigene Dinge aus dem Mäppchen."
+     }
     ]
    },
    {
@@ -185,8 +215,18 @@
     "kinder": "Schlagen vor: „Mit Draht, der außen aus Kunststoff ist.“\nSchauen zu.\nKleben die Fragen links untereinander, die Antworten rechts in anderer Reihenfolge. Ein Kind sticht und steckt, das andere verbindet hinten, dann wechseln sie je Verbindung.\nZeigen den Weg. Fertige Paare zeichnen einen Schaltplan der Rückseite und kleben eine Papierklappe darüber.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Textstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bauschritte"
+     },
+     {
       "typ": "frei",
-      "name": "Pappen, Musterbeutelklammern, Drähte, Alustreifen, Papierstreifen, Textstreifen, Klebeband"
+      "name": "Pappen, Musterbeutelklammern, Drähte, Alustreifen, Papier, Kleber, Klebeband, Prickelnadeln"
      },
      {
       "typ": "werkz",
@@ -203,6 +243,16 @@
      "Fertig, wenn alle Paare verbunden und abgeklebt sind.",
      "Weiter mit der Fehlersuche",
      "Quizbrett"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut drei Paare: Streifen 1 bis 3, sechs Klammern, drei fertige Drähte, Löcher vorgestochen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut fünf Paare: Streifen 1 bis 5, zehn Klammern, drei Drähte und zwei Alustreifen, die sich kreuzen und isoliert werden. Danach Schaltplan der Rückseite."
+     }
     ]
    },
    {
@@ -222,6 +272,11 @@
     "lehrer": "Zeigt das Vorgehen: eine Prüfspitze auf Frage 1, die andere nacheinander auf alle Antworten. „Genau einmal darf es leuchten.“\nHilft mit Fragen statt selbst zu reparieren: „Leuchtet es gar nicht, wo ist der Kreis offen? Leuchtet es zweimal, was berührt sich?“",
     "kinder": "Prüfen jede Frage mit allen Antworten, ein Kind tippt, das andere macht Striche. Bei Frage 2 wird getauscht.\nSuchen Fehler: erst das Prüfgerät testen, dann Wackelstellen, dann vertauschte oder sich berührende Leitungen. Fertige Paare helfen mit Fragen.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fehlerfragen"
+     },
      {
       "typ": "frei",
       "name": "Quizbretter, Prüfgeräte"
@@ -257,7 +312,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Bretter auf den Tischen, Prüfgeräte"
+      "name": "Quizbretter auf den Tischen, Prüfgeräte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
      },
      {
       "typ": "werkz",
@@ -296,14 +356,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Musterbrett, Büroklammer, Holzstäbchen, Tafel"
+      "name": "Musterbrett, Büroklammer, Holzstäbchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Rückschau auf die Vermutung schließt den Bogen und überträgt das Verstandene auf Kabel im Alltag, ohne Geräte zu öffnen."
    }
   ],
-  "material": "Je Paar (12) für das Prüfgerät: 1 Flachbatterie 4,5 V, 1 dazu passendes Lämpchen mit Fassung, 3 kurze Kabel mit Krokodilklemmen\nJe Paar zum Testen: 1 blanke Büroklammer, 1 Alustreifen, 1 Holzstäbchen, 1 Kunststofflöffel, zwei Felder „leuchtet“ und „bleibt dunkel“ (A5)\nJe Paar für das Brett: 1 feste Pappe (A4), Textstreifen, Kleber, Klebeband, Papier für die Klappe\nBasis: 6 Musterbeutelklammern, 3 fertig abisolierte Drähte (25 cm), Löcher vorgestochen\nNormalfall: 8 Klammern, 4 Drähte\nErweitert: 10 Klammern, 3 Drähte, 2 Alustreifen (Haushaltsfolie, mehrfach gefaltet, 1 cm breit), 2 Papierstücke zum Isolieren, 1 Blatt für den Schaltplan\nFarbige Klebepunkte für die Anschlüsse (Basis)\nReserve: 3 Batterien, 3 Lämpchen, 3 Kabel; Prickelnadel mit Unterlage (je Tischgruppe 1)\nLehrkraft: 1 Musterbrett mit 4 Paaren, 1 Prüfgerät, Timer\nTextstreifen (Fragen links, Antworten rechts): 1 „Womit experimentieren wir?“ „Mit Batterien.“ · 2 „Welcher Stoff leitet Strom?“ „Metall.“ · 3 „Welcher Stoff leitet nicht?“ „Kunststoff.“ · 4 „Was darfst du nie mit der Steckdose tun?“ „Damit experimentieren.“ · 5 „Was ist ein offener Schalter?“ „Eine Lücke im Stromkreis.“\nBasis nutzt die Streifen 1 bis 3, Normalfall 1 bis 4, Erweitert 1 bis 5.",
-  "notizen": "Didaktischer Schwerpunkt\n– Anwenden statt neu entdecken: Der geschlossene Stromkreis steckt jetzt in einem Gerät, und die Verbindung ist verdeckt.\nBauplan Prüfgerät (Tafel)\n– Kabel 1 vom einen Batteriepol zur Fassung. Kabel 2 von der Fassung, das andere Ende bleibt frei. Kabel 3 vom anderen Batteriepol, das andere Ende bleibt frei.\n– Die freien Enden sind die Prüfspitzen. Das Lämpchen liegt immer im Weg, so entsteht beim Berühren der Spitzen kein Kurzschluss.\nBauschritte Brett (Tafel)\n– Streifen kleben, neben jeden ein Loch, Klammer von vorn durchstecken.\n– Hinten das blanke Drahtende um ein Beinchen wickeln, Beinchen flach biegen, abkleben.\n– Alustreifen (Erweitert): unter die Beinchen klemmen. Wo sich zwei Streifen kreuzen, Papier dazwischen kleben.\nVorher ausprobieren\n– Musterbrett bauen: Jede richtige Antwort muss leuchten, jede falsche dunkel bleiben. Auch ein Brett mit zwei gekreuzten Alustreifen testen.\n– Drahtenden etwa 3 cm abisolieren. Das übernimmt die Lehrkraft.\nFehlerfragen (Tafel)\n– Nie hell: Leuchtet das Prüfgerät, wenn sich die Spitzen berühren? Sitzt der Draht fest an der Klammer?\n– Falsch hell: Welche Drähte sitzen an welcher Klammer? Berührt blankes Metall etwas anderes?\nTafelbild\n– Leiter: Büroklammer, Alustreifen. Nichtleiter: Holzstäbchen, Kunststofflöffel.\n– Das Lämpchen leuchtet, wenn der Stromkreis geschlossen ist. Hinter der richtigen Antwort liegt der Leiter.\nDifferenzierung\n– Basis: 3 Paare, Löcher und Drähte vorbereitet, Punkte an den Anschlüssen, Satzanfang.\n– Erweitert: 5 Paare, gekreuzte Alustreifen mit Isolierung, Schaltplan, eigene Erklärung eines Fehlers.\n– Alle bauen Prüfgerät und Brett selbst und spielen mit.\nSicherheit\n– Nur Batterien, niemals die Steckdose. Nie beide Pole direkt mit Draht oder Folie verbinden.\n– Wird etwas warm, sofort eine Klemme lösen und melden. Beschädigte Teile aussortieren, Batterien nicht öffnen.\n– Prickeln nur auf der Unterlage, Nadel danach zurück. Keine Knopfzellen.\nWenn die Zeit knapp wird\n– Alle bauen nur 3 Paare, getauscht wird zweimal.",
+  "material": "Je Paar (12): 1 Flachbatterie 4,5 V, 1 passendes Lämpchen mit Fassung, 3 Kabel mit Krokodilklemmen, 1 blanke Büroklammer, 1 Alustreifen, 1 Holzstäbchen, 1 Kunststofflöffel, 1 feste Pappe A4, Papier für die Klappe\nKlammern und Drähte: Basis 6 und 3 (25 cm), Normal 8 und 4, Erweitert 10 und 3 mit 2 Alustreifen (1 cm breit) und 2 Papierstücken\nKleber, Klebeband, farbige Klebepunkte, je Tischgruppe 1 Prickelnadel mit Unterlage\nReserve: 3 Batterien, 3 Lämpchen, 3 Kabel\nLehrkraft: 1 Musterbrett, 1 Prüfgerät",
+  "notizen": "Plan B\n– Zeit knapp: alle bauen nur drei Paare, getauscht wird zweimal.\n– Die Mehrheit der Paare baut vier Paare mit den Streifen 1 bis 4.\nErwartete Ergebnisse\n– Leiter: Büroklammer, Alustreifen. Nichtleiter: Holzstäbchen, Kunststofflöffel.\n– Bei jeder Frage leuchtet genau eine Antwort.\nSicherheit\n– Nur Batterien, niemals die Steckdose. Nie beide Pole direkt mit Draht oder Folie verbinden.\n– Wird etwas warm, sofort eine Klemme lösen und melden.\n– Prickeln nur auf der Unterlage. Keine Knopfzellen, Batterien nicht öffnen.\nOrganisation\n– Alles in Paarschalen, Nadeln am Ende zählen.",
   "sachanalyse": "Leiter und Nichtleiter\n– Metalle und Graphit leiten den Strom [[scilu 4]]\n– Kunststoff, Holz und Glas sind Nichtleiter [[scilu 4]]\n– Auch Papier leitet nicht [[scilu 1]]\n– Kabel haben Adern aus Kupfer und eine Hülle aus Kunststoff [[leikabel]]\nSchalten und verbinden\n– Ein Schalter ist eine Lücke im Stromkreis, die sich schließen und wieder öffnen lässt [[skfschalt 2]]\n– Bei einem Kurzschluss kann sich die Batterie stark erhitzen [[leikurz]]\n– Dass Kabel dabei heiß werden können, sollen Kinder schon vor dem Ausprobieren wissen [[nawiein]] [[scilu 1]]\nSicher arbeiten\n– Batterien nie öffnen oder erhitzen, beschädigte Teile aussortieren [[scilu 1]]\n– Strom aus der Steckdose darf nie für Experimente genutzt werden [[bfstrom]]\n– Schon 230 Volt können tödlich sein [[suvast]]",
   "lernvoraussetzungen": "Die Kinder haben ein Lämpchen mit Batterie und Kabeln zum Leuchten gebracht und wissen, dass der Stromkreis geschlossen sein muss. Partnerarbeit mit wechselnden Aufgaben ist vertraut. Leiter und Nichtleiter gezielt zu prüfen ist für viele neu.",
   "lv": {
@@ -377,7 +442,187 @@
    "Der Schüler kann mit dem Prüfgerät nach eigener Vermutung und Probe vier Gegenstände in Leiter und Nichtleiter einteilen.",
    "Der Schüler kann in Partnerarbeit auf einer Pappe fehlerfrei verdrahtet ein Quizbrett mit verdeckten Leitungen bauen.",
    "Der Schüler kann am eigenen oder an einem fremden Brett mit den Wörtern „Stromkreis“, „geschlossen“ und „Leiter“ erklären, warum das Lämpchen nur bei der richtigen Antwort leuchtet."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Textstreifen für das Quizbrett",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Frage 1: Womit experimentieren wir?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Antwort: Mit Batterien.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frage 2: Welcher Stoff leitet Strom?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Antwort: Metall.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frage 3: Welcher Stoff leitet nicht?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Antwort: Kunststoff.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frage 4: Was passiert bei offenem Stromkreis?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Antwort: Die Lampe bleibt dunkel.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frage 5: Was passiert beim Kurzschluss?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Antwort: Draht und Batterie werden heiß.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bauplan Prüfgerät",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Drei Kabel, zwei freie Prüfspitzen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='38' width='20' height='22'/><path d='M9 38v-5M19 38v-5'/><circle cx='36' cy='12' r='7'/><path d='M31 7l10 10M41 7L31 17'/><path d='M9 33V12h20M43 12h15v32M19 33v-7h21v18'/><circle cx='40' cy='49' r='4' fill='black'/><circle cx='58' cy='49' r='4' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüffelder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "leuchtet: Leiter",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "bleibt dunkel: Nichtleiter",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bauplan, Bauschritte und Fehlerfragen (Tafel)",
+    "art": "text",
+    "text": "Bauplan Prüfgerät\nKabel 1: von einem Batteriepol zur Fassung.\nKabel 2: von der Fassung weg, das Ende bleibt frei.\nKabel 3: vom anderen Batteriepol weg, das Ende bleibt frei.\nDie freien Enden sind die Prüfspitzen.\n\nBauschritte\n1. Fragen links, Antworten rechts in anderer Reihenfolge kleben.\n2. Neben jeden Streifen ein Loch, Klammer von vorn durchstecken.\n3. Hinten das blanke Drahtende um ein Beinchen wickeln.\n4. Beinchen flach biegen und abkleben.\nAlustreifen: unter die Beinchen klemmen. Wo sie sich kreuzen, Papier dazwischen.\n\nFehlerfragen\nNie hell? Leuchtet das Prüfgerät, wenn sich die Spitzen berühren?\nSitzt der Draht fest an der Klammer?\nFalsch hell? Welche Drähte sitzen an welcher Klammer?\nBerührt blankes Metall noch etwas anderes?"
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen und Tafelbild",
+    "art": "text",
+    "text": "Richtige Paare: 1 Mit Batterien. 2 Metall. 3 Kunststoff. 4 Die Lampe bleibt dunkel. 5 Draht und Batterie werden heiß.\nDie Antworten liegen auf dem Brett in gemischter Reihenfolge.\n\nTafel nach dem Testen:\nLeiter: Büroklammer, Alustreifen\nNichtleiter: Holzstäbchen, Kunststofflöffel\n\nDas Lämpchen leuchtet, wenn der Stromkreis geschlossen ist.\nHinter der richtigen Antwort liegt ein Leiter."
+   },
+   {
+    "id": "k6",
+    "name": "Detektivauftrag (Reserve)",
+    "art": "text",
+    "text": "Dreht das Brett nicht um.\nPrüft die Klammerköpfe vorne immer zu zweit.\nWelche sind hinten verbunden?\nZeichnet den Schaltplan der Rückseite.\nDann erst dürft ihr nachsehen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückseiten-Detektive",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein fremdes Brett und den Auftrag: „Findet nur mit dem Prüfgerät heraus, welche Klammern hinten verbunden sind. Nicht umdrehen.“",
+   "kinder": "Halten die Prüfspitzen nacheinander an je zwei Klammerköpfe, notieren jede Verbindung als Strich und drehen das Brett erst zum Vergleichen um.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Detektivauftrag"
+    },
+    {
+     "typ": "frei",
+     "name": "Quizbretter, Prüfgeräte, Blätter"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Bretter gespielt sind. Die Kinder schließen aus Leuchten und Dunkel auf eine Verbindung, die sie nicht sehen."
+  },
+  "vorher": [
+   {
+    "t": "Flachbatterien, Lämpchen mit Fassung und Kabel testen und Ersatz bereitlegen",
+    "tage": 7
+   },
+   {
+    "t": "Musterbrett mit vier Paaren und eines mit zwei gekreuzten Alustreifen bauen und prüfen",
+    "tage": 5
+   },
+   {
+    "t": "Drähte zuschneiden und an beiden Enden etwa 3 cm abisolieren",
+    "tage": 2
+   },
+   {
+    "t": "Für die Basis Löcher in die Pappen vorstechen",
+    "tage": 1
+   },
+   {
+    "t": "Textstreifen, Bauplan und Prüffelder drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Quizbrett steht für Geräte, in denen ein verborgener Stromkreis eine Entscheidung anzeigt, wie beim Klingelknopf oder bei einer Kontrolllampe. An ihm lässt sich zeigen, dass hinter einer scheinbar klugen Antwort nur eine geschlossene Verbindung steckt.",
+   "gegenwart": "Die Kinder kennen Lernspielzeug und Spiele, die mit einem Licht oder Ton bestätigen, ob etwas stimmt. Meist halten sie das für eine Art Wissen des Geräts.",
+   "zukunft": "Planen einer Verdrahtung, Isolieren kreuzender Leitungen und systematisches Fehlersuchen sind Grundlagen für Schaltpläne und Technik. Die Arbeit in zwei Rollen übt das Aufteilen, das bei größeren Projekten nötig wird.",
+   "struktur": "Die Vorderseite trägt die Bedeutung, die Rückseite die Verbindung. Ein Lämpchen leuchtet, wenn die Prüfspitzen über den Leiter hinten den Kreis schließen. Was verbunden ist, entscheidet allein der Draht, nicht der Text.",
+   "zugang": "Das Musterbrett scheint die richtige Antwort zu kennen und verbirgt seine Rückseite. Die Vermutung darüber kann jedes Kind sofort äußern und am Ende am eigenen Brett überprüfen.",
+   "bildung": "Die Kinder erfahren, dass Technik von Menschen geplant ist und dass man ihre Wirkung mit Wissen erklären kann. Sie erleben sich als Konstrukteure, die Fehler nicht wegreden, sondern suchen.",
+   "reduktion": "Ausgewählt sind Leiter, Nichtleiter und der verdeckte Kreis. Reihen- und Parallelschaltung, Spannung und Schaltzeichen bleiben weg. Das Brett prüft nur, ob zwei Klammern verbunden sind, es „versteht“ die Frage nicht. Das wird im Gespräch ausgesprochen.",
+   "lernaufgabe": "„Baut ein Brett, bei dem das Lämpchen nur bei der richtigen Antwort leuchtet, ohne dass man die Verbindungen sieht.“ Die Aufgabe verlangt, den Kreis vorauszuplanen und jede falsche Verbindung auszuschließen.",
+   "methodik": "Zuerst entsteht das Prüfgerät, denn es ist das Werkzeug für die spätere Fehlersuche. Dann bauen Paare mit Rollenwechsel an einer Verbindung nach der anderen, so versteht jedes Kind die Rückseite. Die Probe durch andere Paare ersetzt die Abnahme durch die Lehrkraft. Das Musterbrett bleibt bis zum Ende verschlossen.",
+   "diff": "Alle bauen Prüfgerät und Brett und spielen mit. Basis hat drei Paare, vorgestochene Löcher und fertige Drähte. Erweitert baut fünf Paare mit kreuzenden Alustreifen und zeichnet den Schaltplan. Die Lehrkraft entscheidet nach dem Prüfgerät: Wer es ohne Hilfe aufgebaut hat, bekommt die Alustreifen.",
+   "schwierig": "Zwei blanke Stellen berühren sich und das Lämpchen leuchtet falsch: mit dem Finger jede Leitung verfolgen lassen. Ein Draht wackelt: an der Klammer neu wickeln und abkleben. Antworten stehen neben ihren Fragen: vor dem Stechen die Reihenfolge der Antworten prüfen lassen.",
+   "momente": "Beim Bauen: Sagt das Paar vor dem Verbinden, welche Klammern zusammengehören? Bei der Fehlersuche: Prüft es erst das Gerät und dann das Brett? Beim Erklären: Fällt das Wort geschlossen an der richtigen Stelle? Daran zeigt sich, ob der Kreis verstanden oder nur nachgebaut ist."
+  }
  },
  "blaetter": []
 }

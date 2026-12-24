@@ -33,14 +33,14 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit den Zeichenkarten Wellenlinie und gerade Linie",
+     "basis": "mit den Zeichen Wellenlinie und gerade Linie an der Tafel",
      "erw": "mit einer eigenen Erklärung, was nach jedem Ton zu tun ist"
     }
    },
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit Personenkarten und Warnweg-Karten in der Gruppe",
+     "bed": "mit Personenkarten, Warnweg-Karten und dem Warnnetz-Blatt in der Gruppe",
      "mass": "genau",
      "inhalt": "jeder Person die passenden Warnwege",
      "op": "zuordnen"
@@ -93,19 +93,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Kündigt an: „Gleich hört ihr zwei Töne aus der Aufnahme. Es ist nur eine Probe. Wer mag, hält sich die Ohren zu.“\nSpielt leise etwa 15 Sekunden den auf- und abschwellenden Ton, dann den gleichbleibenden. Lässt mit dem Arm mitzeichnen.\nFragt: „Welcher Ton sagt Gefahr, welcher sagt vorbei?“ Löst auf: auf und ab heißt Warnung, gleich heißt Entwarnung. In echt dauert jeder eine Minute.\nFragt: „Du weißt jetzt: Es ist etwas. Aber was?“\nStellt die Forscherfrage: „Wen erreicht welche Warnung?“",
-    "kinder": "Hören zu und machen sich bereit.\nZeichnen mit dem Arm eine Welle oder eine gerade Linie in die Luft.\nVermuten und ordnen die Zeichen zu.\nAntworten: „Man muss nachfragen“, „Radio an“, „aufs Handy schauen“.\nLesen die Frage an der Tafel.",
+    "lehrer": "Kündigt an: „Gleich hört ihr zwei Töne aus einer Aufnahme. Es ist nur eine Probe. Wer mag, hält sich die Ohren zu.“\nSpielt leise etwa 15 Sekunden den auf- und abschwellenden Ton, dann den gleichbleibenden, und lässt mit dem Arm mitzeichnen.\nFragt: „Welcher Ton sagt Gefahr, welcher sagt vorbei?“ Löst auf: „Auf und ab heißt Warnung, gleich heißt Entwarnung. In echt dauert jeder eine Minute.“\nFragt: „Du weißt jetzt, dass etwas los ist. Weißt du auch, was?“\nSchreibt die Forscherfrage an: „Wen erreicht welche Warnung?“",
+    "kinder": "Hören die Ankündigung.\nZeichnen mit dem Arm eine Welle oder eine gerade Linie in die Luft.\nVermuten und ordnen die Zeichen zu.\nAntworten: „Nein, man muss Radio hören oder aufs Handy schauen.“\nLesen die Frage.",
     "medien": [
      {
       "typ": "frei",
       "name": "Tonaufnahme der beiden Sirenensignale, Lautsprecher"
      },
      {
-      "typ": "frei",
-      "name": "Zeichen Wellenlinie und gerade Linie an der Tafel"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Kinder erleben den Unterschied mit Ohr und Arm. Die Ankündigung nimmt den Schrecken, und die Frage nach dem Was führt von selbst zum Informieren."
+    "kommentar": "Die Kinder unterscheiden die Signale mit Ohr und Arm, bevor sie Wörter dafür haben. Die Frage nach dem Was führt von selbst zum zweiten Schritt, dem Informieren."
    },
    {
     "phase": "Warnwege legen",
@@ -120,12 +121,27 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt jeder Gruppe fünf Warnweg-Karten, vier Personenkarten und 12 Plättchen.\nLiest die Warnweg-Karten gemeinsam vor und sagt: „Das sind unsere Spielregeln.“\nErklärt: „Jedes Kind vertritt eine Person. Legt auf jedes Zeichen, das sie erreicht, ein Plättchen.“\nFragt herumgehend: „Kann Frau Novak das Radio hören? Woran seht ihr das?“\nGibt schnellen Kindern Herrn Sommer und Mehmet dazu.",
-    "kinder": "Verteilen die Personen: jedes Kind eine.\nHören die Regeln und fragen nach.\nLesen ihre Karte vor und legen Plättchen, die anderen prüfen mit.\nAntworten: „Sie ist gehörlos, sie liest auf dem Handy und am Fernseher.“\nLegen die zweite Person und schreiben eine Durchsage auf.",
+    "lehrer": "Gibt jeder Gruppe fünf Warnweg-Karten, vier Personenkarten, das Warnnetz-Blatt und 12 Plättchen.\nLiest die Warnweg-Karten gemeinsam vor und sagt: „Das sind unsere Spielregeln.“\nErklärt: „Jedes Kind vertritt eine Person. Lege ein Plättchen in jedes Feld, dessen Warnweg deine Person erreicht.“\nFragt herumgehend: „Kann Frau Novak das Radio hören? Woran seht ihr das?“",
+    "kinder": "Verteilen die vier Personen.\nHören die Regeln und fragen nach.\nLesen ihre Karte vor und legen Plättchen in ihre Zeile, die anderen prüfen mit.\nBegründen mit der Karte, zum Beispiel: „Sie ist gehörlos, sie liest auf dem Handy und am Fernseher.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe Warnweg-Karten, Personenkarten, Plättchen"
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Warnweg-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Personenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zusatzpersonen"
      },
      {
       "typ": "werkz",
@@ -133,15 +149,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jede Person hat nur wenige, klar genannte Umstände. So wird aus der Liste von Warnwegen die Frage, für wen ein Weg taugt, und jedes Kind entscheidet selbst.",
+    "kommentar": "Jede Person hat nur wenige, klar genannte Umstände. So wird aus der Liste der Warnwege die Frage, für wen ein Weg taugt, und jedes Kind muss selbst entscheiden.",
     "auftrag": [
      "12 Minuten",
-     "Legt bei eurer Person Plättchen auf alle Warnwege, die sie erreichen.",
+     "Legt in die Zeile eurer Person Plättchen für alle Warnwege, die sie erreichen.",
      "In der Vierergruppe, jedes Kind hat eine Person",
      "Warnweg-Karten mit den Spielregeln",
      "Fertig, wenn jede Person mindestens ein Plättchen hat und die Gruppe zugestimmt hat.",
-     "Lest die Karte noch einmal und prüft jedes Plättchen.",
-     "Warnwege-Legebild"
+     "Lest jede Karte noch einmal und prüft jedes Plättchen.",
+     "Personenkarten und Warnnetz-Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vertritt eine der vier Personen und liest mit Hilfe der Gruppe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt zusätzlich die Zeile für Herrn Sommer oder Mehmet, die zwei Hindernisse haben."
+     }
     ]
    },
    {
@@ -160,15 +186,39 @@
      2,
      3
     ],
-    "lehrer": "Ruft Runde 1: „Alle Handys sind leer.“ Die Plättchen vom Handy kommen weg.\nFragt: „Wer erfährt jetzt nichts? Wer kann Bescheid sagen?“ Lässt die Antwort auf einen Zettel schreiben oder malen.\nLässt alle Plättchen zurücklegen. Runde 2: „Die Sirene ist kaputt.“\nLässt zurücklegen. Runde 3: „In den Häusern fällt der Strom aus. Geräte an der Steckdose gehen aus.“\nSammelt nach jeder Runde eine Gruppe: „Bei wem lag kein Plättchen mehr?“",
-    "kinder": "Nehmen die Plättchen vom Handy und zählen nach.\nNennen Jana im Bus. Vorschlag: „Jemand im Bus sagt es ihr.“\nLegen zurück und finden Herrn Aydin, mit Zusatzkarte auch Mehmet: „Die Nachbarin klingelt“, „Am Becken ruft jemand“.\nFinden in Runde 3 bei den vier Personen niemanden ohne Plättchen, mit Zusatzkarte Herrn Sommer.\nBerichten und vergleichen mit den anderen Gruppen.",
+    "lehrer": "Ruft Runde 1 aus: „Alle Handys sind leer.“ Die Plättchen beim Handy kommen weg.\nFragt: „Welche Zeile ist jetzt leer? Wer kann dieser Person Bescheid sagen?“\nLässt alle Plättchen zurücklegen. Runde 2: „Die Sirene ist kaputt.“\nLässt wieder zurücklegen. Runde 3: „In den Häusern fällt der Strom aus. Geräte an der Steckdose gehen aus.“\nSammelt nach jeder Runde bei einer Gruppe: „Bei wem lag kein Plättchen mehr?“",
+    "kinder": "Nehmen die Plättchen vom Handy und prüfen die Zeilen.\nNennen Jana und schlagen vor: „Jemand im Bus sagt es ihr.“\nFinden in Runde 2 Herrn Aydin und, wenn vorhanden, Mehmet ohne Weg: „Die Nachbarin klingelt.“\nFinden in Runde 3 bei den vier Personen keine leere Zeile, aber bei Herrn Sommer.\nVergleichen mit den anderen Gruppen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Legebilder, Zettel, Stifte"
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
-    "kommentar": "Der Ausfall macht sichtbar, was man beim bloßen Aufzählen nicht merkt. Runde 3 zeigt den Gegenfall: Wer mehrere Wege hat, bleibt erreichbar."
+    "kommentar": "Der Ausfall macht sichtbar, was beim bloßen Aufzählen verborgen bleibt. Runde 3 zeigt den Gegenfall: Wer mehrere Wege hat, bleibt erreichbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Nehmt die Plättchen des ausgefallenen Weges weg und findet, wer nichts erfährt.",
+     "In der Vierergruppe",
+     "Warnnetz-Blatt, Ansage der Lehrkraft",
+     "Fertig, wenn ihr für jede leere Zeile jemanden gefunden habt, der Bescheid sagt.",
+     "Eine Gruppe berichtet nach jeder Runde.",
+     "Ausfallrunden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt nach jeder Runde den Satz „Wenn … ausfällt, erfährt … nichts.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt unten auf dem Blatt eine Durchsage für den Lautsprecherwagen: Was ist los, was sollen die Leute tun?"
+     }
+    ]
    },
    {
     "phase": "Sicherung am Warnnetz",
@@ -185,15 +235,16 @@
      1,
      3
     ],
-    "lehrer": "Heftet die vier Personen groß an die Tafel, ringsum die fünf Warnwege.\nLässt je ein Kind für eine Person die Linien ziehen.\nFragt: „Welche Linie fehlt noch, die keine Technik braucht?“ Ergänzt in anderer Farbe: Menschen, die Bescheid sagen.\nSchreibt an: „Wenn die Sirene auf und ab heult, sage ich einem Erwachsenen Bescheid. Wir informieren uns und tun, was dort gesagt wird.“\nLässt den Satz dem Partnerkind vorsprechen.",
-    "kinder": "Sehen die Personen wieder.\nZiehen Linien und lesen sie vor.\nAntworten: „Die Nachbarin“, „die Familie“.\nLesen den Satz mit.\nSprechen ihn zu zweit.",
+    "lehrer": "Heftet die vier Personenkarten an die Tafel, ringsum die fünf Warnwege.\nLässt je ein Kind für eine Person die Linien ziehen.\nFragt: „Welcher Weg fehlt noch, der keine Technik braucht?“ und ergänzt in anderer Farbe „Menschen sagen Bescheid“.\nSchreibt den Merksatz an und lässt ihn dem Partnerkind vorsprechen.",
+    "kinder": "Sehen die Personen an der Tafel.\nZiehen Linien und begründen jede.\nAntworten: „Die Nachbarin“, „die Familie“.\nLesen den Satz mit.\nSprechen ihn zu zweit.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel, Personenbilder, zwei Kreidefarben"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Netz an der Tafel bündelt alle Gruppenergebnisse in einem Bild. Der gesprochene Satz verbindet das Wissen mit dem eigenen Handeln."
+    "kommentar": "Das Netz an der Tafel bündelt alle Gruppen in einem Bild. Der gesprochene Satz verbindet das Wissen mit dem eigenen Handeln."
    },
    {
     "phase": "Reflexion",
@@ -211,19 +262,19 @@
      1,
      3
     ],
-    "lehrer": "Summt oder zeichnet einen der Töne und fragt: „Gefahr? Daumen hoch. Vorbei? Daumen quer.“\nErzählt: „Am bundesweiten Warntag, meist am zweiten Donnerstag im September, wird die Warnung geprobt. Wozu?“\nVerteilt Zettel: „Zeichne eine ausgedachte Person aus deiner Straße, die Hilfe beim Erfahren braucht. Wer sagt ihr Bescheid?“\nLässt drei Kinder vorstellen.\nSagt zum Schluss: „Heute war alles Spiel. Wenn dich etwas beschäftigt, komm zu mir.“",
-    "kinder": "Zeigen mit dem Daumen.\nAntworten: „Damit die Geräte geprüft werden und alle wissen, was der Ton heißt.“\nZeichnen und schreiben einen Satz.\nLesen vor und begründen.\nHören zu.",
+    "lehrer": "Zeichnet eines der beiden Zeichen an die Tafel und fragt: „Gefahr? Daumen hoch. Vorbei? Daumen quer.“\nErzählt: „Am bundesweiten Warntag, meist am zweiten Donnerstag im September, wird die Warnung geprobt. Wozu?“\nVerteilt Zettel: „Zeichne eine ausgedachte Person, die eine Warnung schwer mitbekommt. Schreibe dazu, wie sie davon erfährt.“\nLässt drei Kinder vorstellen.\nSagt: „Heute war alles ein Spiel. Wenn dich etwas beschäftigt, komm zu mir.“",
+    "kinder": "Zeigen mit dem Daumen.\nAntworten: „Damit die Technik geprüft wird und alle wissen, was der Ton heißt.“\nZeichnen und schreiben einen Satz.\nStellen vor und begründen.\nHören zu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Zettel"
+      "name": "je Kind 1 Zettel"
      }
     ],
-    "kommentar": "Die Daumenprobe prüft die Töne, der Zettel das Weiterdenken. Die ausgedachte Person schützt davor, dass Kinder Familiensorgen offenlegen müssen."
+    "kommentar": "Die Daumenprobe prüft die Signale, der Zettel das Weiterdenken. Die ausgedachte Person schützt davor, dass Kinder Sorgen aus der Familie offenlegen müssen."
    }
   ],
-  "material": "Lehrkraft: Tonaufnahme von Warnton und Entwarnungston, Lautsprecher, Zeichen Wellenlinie und gerade Linie, 4 Personenbilder und 5 Warnweg-Schilder für die Tafel, 2 Kreidefarben, Timer\nJe Gruppe (6 Gruppen): 5 Warnweg-Karten, 4 Personenkarten (Basis), 2 Zeichenkarten Wellenlinie und gerade Linie (Basis), 2 Zusatzkarten Herr Sommer und Mehmet (Erweitert), 12 Plättchen, 4 kleine Zettel, 1 Blatt für die Durchsage\nJe Kind: 1 Zettel für die Reflexion\nPersonenkarten: unten fünf Zeichenfelder Sirene, Handy, Radio, Fernseher, Lautsprecherwagen. Texte auf allen Karten: siehe Notizen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Nicht jeder bekommt jede Warnung mit. Darum wird auf mehreren Wegen zugleich gewarnt, und nach dem Signal informiert man sich.\n– Die Regeln auf den Karten sind Spielregeln. Was im echten Fall ausfällt, kann anders sein.\n– Aufgaben der Helfenden und der Notruf gehören in andere Stunden.\nWarnweg-Karten\n– Sirene: „Ein lauter Ton draußen. Man muss ihn hören.“\n– Handy: „Warn-App oder Meldung direkt aufs Handy. Das Handy muss geladen und bei dir sein. Du musst den Ton hören oder die Meldung sehen oder spüren.“\n– Radio: „Es muss eingeschaltet sein. Man muss hören.“\n– Fernseher: „Er muss eingeschaltet sein. Man sieht oder hört die Meldung.“\n– Lautsprecherwagen: „Er fährt durch die Straße. Man muss in der Nähe sein und ihn hören.“\nPersonenkarten mit Lösung\n– Herr Aydin: „Er schläft nach der Nachtschicht. Von der lauten Sirene wacht er auf, vom Lautsprecherwagen nicht. Das Handy ist stumm, Radio und Fernseher sind aus.“ Lösung: Sirene.\n– Frau Novak: „Sie ist gehörlos. Ihr Handy vibriert in der Tasche. Der Fernseher an der Steckdose läuft mit Schrift.“ Lösung: Handy, Fernseher.\n– Opa Kurt: „Er hat kein Handy. Er kocht bei offenem Fenster und hört gut. Das Radio an der Steckdose läuft, der Fernseher ist aus.“ Lösung: Sirene, Radio, Lautsprecherwagen.\n– Jana: „Sie sitzt im Bus. Die Fenster sind zu, draußen hört sie nichts. Sie liest auf ihrem Handy.“ Lösung: Handy.\nZusatzkarten\n– Herr Sommer: „Er hört sehr schlecht: Sirene, Radio und Lautsprecherwagen hört er nicht. Er hat kein Handy. Sein Fernseher an der Steckdose läuft mit Schrift.“ Lösung: Fernseher.\n– Mehmet: „Er schwimmt im Hallenbad. Sein Handy liegt im Schrank. Die Sirene hört er auch in der Halle, den Lautsprecherwagen nicht. Radio und Fernseher gibt es dort nicht.“ Lösung: Sirene.\n– Auftrag dazu: „Stellt euch vor, der Bach im Ort steigt. Schreibt eine Durchsage für den Lautsprecherwagen: Was ist los? Was sollen die Leute tun?“ Beispiel: „Achtung! Der Bach tritt über die Ufer. Gehen Sie nach oben und hören Sie Radio.“\nErgebnisse der Runden\n– Runde 1 (Handys leer): Jana ohne Weg. Runde 2 (Sirene kaputt): Herr Aydin und Mehmet ohne Weg.\n– Runde 3 (Strom weg): von den vier niemand ohne Weg, Herr Sommer ohne Weg.\n– Andere Lösungen gelten, wenn die Kinder sie mit der Karte begründen.\nDifferenzierung\n– Basis: eine Person mit einem Hindernis, Zeichenkarten für die Töne, Satzanfang für die Begründung.\n– Erweitert: zusätzlich eine Person mit zwei Hindernissen und die Durchsage.\n– Alle legen, nehmen weg und entscheiden selbst, wer Bescheid sagt.\nSicherheit und Sensibles\n– Töne nur leise, kurz, bei geschlossenen Fenstern und nach Ankündigung. Nachbarklassen vorher informieren.\n– Vorher wissen, ob Kinder Krieg, Flucht oder Hochwasser erlebt haben. Ihnen die Aufnahme vorab erklären oder sie nur die Zeichen ansehen lassen.\n– Aufnahme vorher besorgen und anhören. Es gibt sie zum Beispiel beim Bundesamt für Bevölkerungsschutz. Ohne Aufnahme die Wellen- und Gerade-Linie zeigen und leise vorsummen.\nWenn die Zeit knapp wird\n– Runde 2 weglassen, das Tafelnetz selbst zeichnen und von den Kindern erklären lassen.",
+  "material": "Lehrkraft: Tonaufnahme beider Signale, Lautsprecher, 2 Kreidefarben, Magnete, Timer\nJe Gruppe (6 Gruppen): 1 Warnnetz-Blatt, 12 Plättchen, Stifte\nJe Kind: 1 Zettel für die Reflexion\nFür die Reserve: 12 Zettel",
+  "notizen": "Plan B\n– Keine Aufnahme: Wellenlinie und gerade Linie zeigen und die Töne leise vorsummen.\n– Zeit knapp: Runde 2 weglassen und das Tafelnetz selbst zeichnen lassen.\nErwartete Ergebnisse\n– Plättchen und Runden stehen bei den Lösungen für die Lehrkraft.\nSicherheit und Sensibles\n– Töne nur leise, kurz, bei geschlossenen Fenstern und nie draußen, damit niemand sie für echt hält.\n– Die Regeln auf den Karten sind Spielregeln. Im echten Fall kann anderes ausfallen.\n– Niemand muss von zu Hause erzählen.",
   "sachanalyse": "Die Signale\n– In Deutschland gelten einheitliche Signale: eine Minute auf- und abschwellender Heulton heißt Warnung, eine Minute gleichbleibender Heulton Entwarnung [[bbksir]]\n– Nach einer Warnung informiert man sich über Gefahr und richtiges Verhalten, etwa im Radio, in einer Warn-App oder auf Webseiten [[bbksir]]\n– Kommunen können zusätzlich eigene Signale verwenden, und Sirenen alarmieren auch die Feuerwehr [[bbksir]]\n– Kinder halten oft jeden Sirenenton für dasselbe, Warnung und Entwarnung klingen aber verschieden [[bbksir]]\nViele Wege zugleich\n– Gewarnt wird gleichzeitig unter anderem über Warn-Apps, Cell Broadcast, Sirenen, Radio, Fernsehen und Lautsprecherwagen [[bbkweg]]\n– Cell Broadcast schickt Warnungen über den Mobilfunk direkt auf das Handy [[bbkweg]]\n– Die Warn-App des Bundes heißt NINA und meldet zum Beispiel Großbrände, Gefahrstoffe, Wetterwarnungen und Hochwasserinformationen [[bbknina]]\nÜben\n– Der bundesweite Warntag findet in der Regel am zweiten Donnerstag im September statt, testet die Technik und informiert über Warnungen [[bbkwt]]",
   "lernvoraussetzungen": "Die Kinder haben Sirenen schon gehört und kennen Radio, Fernseher und Handy. Die Bedeutung der Signale ist vielen nicht sicher bekannt. Arbeit in Vierergruppen mit Legematerial ist vertraut.",
   "lv": {
@@ -268,16 +319,16 @@
    ],
    "kons": [
     {
-     "t": "Zeichenkarten für die Töne und Satzanfang für die Begründung",
-     "art": "diff"
-    },
-    {
      "t": "Zusatzkarten und Durchsage für schnelle Kinder",
      "art": "diff"
     },
     {
      "t": "Die Wörter Warnung, Entwarnung, gehörlos und Durchsage an der Tafel erklären",
      "art": "sprache"
+    },
+    {
+     "t": "Zeichen Wellenlinie und gerade Linie an der Tafel, Satzanfang für die Begründung",
+     "art": "diff"
     },
     {
      "t": "Karten und Plättchen in Umschlägen je Gruppe vorbereiten",
@@ -289,9 +340,255 @@
   },
   "ziele": [
    "Der Schüler kann beim Hören der Probetöne sicher den Heulton für Warnung und den Heulton für Entwarnung unterscheiden.",
-   "Der Schüler kann mit Personenkarten und Warnweg-Karten in der Gruppe genau jeder Person die passenden Warnwege zuordnen.",
+   "Der Schüler kann mit Personenkarten, Warnweg-Karten und dem Warnnetz-Blatt in der Gruppe genau jeder Person die passenden Warnwege zuordnen.",
    "Der Schüler kann am Ausfall eines Warnweges mit einem Beispiel begründen, warum man sich nicht auf einen einzigen Warnweg verlassen kann."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Einmal hören, dann handeln",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerkontrolle",
+    "Schreiben"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Eine Durchsage kommt nur einmal an deinem Fenster vorbei. Schreibt eine, die man beim ersten Hören versteht: höchstens drei kurze Sätze.“\nLässt ein Kind vorlesen, das andere nennt ohne Mitlesen: „Was ist los? Was soll ich tun?“",
+   "kinder": "Schreiben zum Beispiel: „Achtung, der Bach tritt über die Ufer. Gehen Sie nach oben. Hören Sie Radio.“\nHören mit geschlossenen Augen zu, wiederholen den Inhalt und kürzen, was nicht ankam.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Runden früh fertig sind. Die Kinder wechseln die Seite: Sie empfangen nicht nur eine Warnung, sondern müssen sie so bauen, dass andere handeln können."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Warnweg-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sirene: Ein lauter Ton draußen. Man muss ihn hören.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handy: Meldung aufs Handy. Es muss an und bei dir sein. Du musst sie hören, sehen oder spüren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Radio: Es muss eingeschaltet sein. Man muss hören.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fernseher: Er muss eingeschaltet sein. Man sieht oder hört die Meldung.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lautsprecherwagen: Er fährt durch die Straße. Man muss in der Nähe sein und ihn hören.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Personenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Herr Aydin schläft nach der Nachtschicht. Die laute Sirene weckt ihn, der Lautsprecherwagen nicht. Sein Handy ist ausgeschaltet. Radio und Fernseher sind aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frau Novak ist gehörlos. Ihr Handy vibriert in der Tasche. Der Fernseher an der Steckdose läuft mit Schrift. Radio ist aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Opa Kurt hat kein Handy. Er kocht bei offenem Fenster und hört gut. Das Radio an der Steckdose läuft. Der Fernseher ist aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jana sitzt im Bus. Die Fenster sind zu, draußen hört sie nichts. Sie liest auf ihrem Handy.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zusatzpersonen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Herr Sommer hört sehr schlecht: keine Sirene, kein Radio, kein Lautsprecherwagen. Er hat kein Handy. Sein Fernseher an der Steckdose läuft mit Schrift.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mehmet schwimmt im Hallenbad. Sein Handy liegt im Schrank. Die Sirene hört er auch in der Halle, den Lautsprecherwagen nicht. Radio und Fernseher gibt es dort nicht.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wen erreicht welche Warnung?\n\nTon auf und ab (Wellenlinie)      Warnung\nTon gleich (gerade Linie)         Entwarnung\n\nSirene   Handy   Radio   Fernseher   Lautsprecherwagen\nMenschen sagen Bescheid\n\nWenn die Sirene auf und ab heult, sage ich einem Erwachsenen Bescheid.\nWir informieren uns und tun, was dort gesagt wird."
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Plättchen je Person\nHerr Aydin: Sirene\nFrau Novak: Handy, Fernseher\nOpa Kurt: Sirene, Radio, Lautsprecherwagen\nJana: Handy\nHerr Sommer: Fernseher\nMehmet: Sirene\n\nRunde 1 (Handys leer): Jana ohne Weg.\nRunde 2 (Sirene kaputt): Herr Aydin und Mehmet ohne Weg.\nRunde 3 (Strom weg): von den ersten vier niemand, Herr Sommer ohne Weg.\n\nAndere Lösungen gelten, wenn die Kinder sie mit der Karte begründen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Aufnahme von Warnton und Entwarnungston besorgen und anhören, zum Beispiel beim Bundesamt für Bevölkerungsschutz",
+    "tage": 7
+   },
+   {
+    "t": "Klären, ob Kinder Krieg, Flucht oder Hochwasser erlebt haben, und ihnen die Aufnahme vorab erklären oder sie nur die Zeichen ansehen lassen",
+    "tage": 5
+   },
+   {
+    "t": "Nachbarklassen ankündigen, dass leise Probetöne abgespielt werden",
+    "tage": 1
+   },
+   {
+    "t": "Warnweg- und Personenkarten sechsmal drucken und schneiden, Warnnetz-Blatt je Gruppe drucken, 12 Plättchen je Gruppe abzählen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Warnung vor einer Gefahr steht für jede Nachricht, die alle erreichen muss, obwohl Menschen verschieden hören, sehen und leben. An sechs erfundenen Personen lässt sich zeigen, warum ein einziger Weg nie genügt. Dieselbe Überlegung gilt später für Meldeketten in der Schule oder im Verein.",
+   "gegenwart": "Die Kinder haben den Heulton vielleicht beim Probealarm gehört oder eine Meldung auf einem Handy gesehen. Was der Ton sagt und was danach zu tun ist, wissen viele nicht. Manche haben Großeltern, die kein Handy nutzen oder schlecht hören.",
+   "zukunft": "Wer weiß, dass eine Warnung zum Informieren auffordert, handelt später besonnener und glaubt nicht der ersten Vermutung. Das Prüfen, was bei einem Ausfall passiert, ist eine Denkweise, die in Technik und Verkehr wiederkehrt.",
+   "struktur": "Ein Warnweg erreicht einen Menschen nur, wenn das Gerät läuft, der Mensch in der Nähe ist und er das Signal wahrnehmen kann. Fällt eine Bedingung weg, hilft ein anderer Weg oder ein Mitmensch. Darum ergänzen sich Sirene, Handy, Radio, Fernseher und Lautsprecherwagen.",
+   "zugang": "Zwei Heultöne machen die Sache hörbar und lassen sich mit dem Arm nachzeichnen. Fragwürdig wird sie durch Personen, die einen Weg nicht nutzen können. Das Wegnehmen der Plättchen zeigt den Ausfall, ohne dass jemand eine Katastrophe ausmalen muss.",
+   "bildung": "Bildungsinhalt ist, dass Schutz in einer Gemeinschaft auch davon abhängt, dass Menschen einander Bescheid sagen. Die Kinder erfahren sich als jemand, der im Ernstfall einen Erwachsenen holen und an andere denken kann, ohne selbst verantwortlich für die Rettung zu sein.",
+   "reduktion": "Ausgewählt sind zwei Signale, fünf Wege und wenige Lebensumstände. Sondersignale einzelner Orte, Feuerwehralarm und die Technik dahinter bleiben weg. Die Regeln auf den Karten sind Spielregeln, die Wirklichkeit ist verwickelter, der Grundgedanke der mehreren Wege bleibt aber richtig.",
+   "lernaufgabe": "„Sorgt dafür, dass jede Person von der Gefahr erfährt, auch wenn ein Weg ausfällt.“ Die Aufgabe lässt sich nur lösen, wenn die Kinder Personenmerkmale mit den Bedingungen eines Warnweges vergleichen. Aus der Lücke in der Zeile entsteht die Frage, wer Bescheid sagt.",
+   "methodik": "Das Legen auf dem Warnnetz-Blatt macht jede Entscheidung sichtbar und in Sekunden änderbar. Ein Arbeitsblatt zum Ankreuzen ließe die Ausfallrunden nicht zu. Erst werden die Wege aufgebaut, dann gestört, denn eine Lücke fällt nur auf, wo vorher etwas lag. Die Sicherung an der Tafel führt alle zum selben Netz.",
+   "diff": "Alle hören, legen und prüfen die Runden. Basis vertritt eine Person mit einem Hindernis und nutzt den Satzanfang zur Begründung. Erweitert legt zusätzlich eine Person mit zwei Hindernissen und schreibt die Durchsage. Die Lehrkraft gibt die Zusatzkarten erst, wenn die Gruppe ihre vier Zeilen begründen kann.",
+   "schwierig": "Kinder legen nach eigener Erfahrung statt nach der Karte: den Satz auf der Karte mit dem Finger zeigen lassen. Ein Kind erschrickt beim Ton: sofort stoppen, mit den Zeichen weiterarbeiten. „Die Sirene reicht doch“: auf die Zeile von Frau Novak zeigen und fragen, was sie davon mitbekommt.",
+   "momente": "Beim Legen: Nennt das Kind eine Bedingung der Person als Grund? In Runde 3: Sagt es voraus, welche Zeile leer wird, bevor es abräumt? Auf dem Zettel: Passt der gewählte Weg zu dem, was die erfundene Person nicht kann?"
+  }
  },
- "blaetter": []
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Warnnetz",
+   "s": {
+    "titel": "Unser Warnnetz",
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Person",
+       "Sirene",
+       "Handy",
+       "Radio",
+       "Fern­seher",
+       "Laut­sprecher­wagen"
+      ],
+      [
+       "Herr Aydin",
+       "[●]",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Frau Novak",
+       "",
+       "[●]",
+       "",
+       "[●]",
+       ""
+      ],
+      [
+       "Opa Kurt",
+       "[●]",
+       "",
+       "[●]",
+       "",
+       "[●]"
+      ],
+      [
+       "Jana",
+       "",
+       "[●]",
+       "",
+       "",
+       ""
+      ],
+      [
+       "★ Herr Sommer",
+       "",
+       "",
+       "",
+       "[●]",
+       ""
+      ],
+      [
+       "★ Mehmet",
+       "[●]",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 6,
+     "kopf": true,
+     "zh": 24,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "★★ Durchsage für den Lautsprecherwagen: Der Bach steigt. Was ist los? Was sollen die Leute tun?",
+     "loesung": "Achtung! Der Bach tritt über die Ufer. Gehen Sie nach oben, nicht in den Keller. Hören Sie Radio.",
+     "niveau": 0,
+     "z": 4,
+     "lin": ""
+    }
+   ]
+  }
+ ]
 }

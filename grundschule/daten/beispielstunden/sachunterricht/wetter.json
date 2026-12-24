@@ -117,12 +117,22 @@
      "Stummer Impuls"
     ],
     "tz": [],
-    "lehrer": "Legt ein Thermometer in die Mitte und erzählt: „Mia sagt: Heute ist es warm. Ole sagt: Heute ist es kalt. Beide waren draußen.“\nFragt: „Wer hat recht? Wie können wir das prüfen?“\nSammelt die Vermutungen und schreibt die Forscherfrage an: Wie warm ist es wirklich?",
+    "lehrer": "Legt ein Thermometer in die Mitte und erzählt von Mia und Ole.\nFragt: „Wer hat recht? Wie können wir das prüfen?“\nSammelt die Vermutungen und schreibt die Forscherfrage an: Wie warm ist es wirklich?",
     "kinder": "Tauschen sich zu zweit aus und vermuten: „Jeder fühlt anders“ oder „Man muss messen“.\nNennen das Thermometer und erzählen, wo sie eines gesehen haben.",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein Thermometer, Tafel mit der Forscherfrage"
+      "name": "1 Thermometer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzählung: Mia und Ole"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Das Gefühl ist bei jedem anders. So entsteht das Bedürfnis nach einem Messgerät, bevor das Gerät erklärt wird."
@@ -192,6 +202,16 @@
      "Fertig, wenn alle Felder gefüllt sind.",
      "Vergleiche mit dem Partnerkind.",
      "Blatt „Wie warm ist es?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1: vier Werte ablesen, dabei das Papierthermometer daneben halten. Aufgabe 2 mit Hilfe des Partnerkinds."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben, den Wert 23 in Aufgabe 1 durch Zählen der kleinen Striche begründen."
+     }
     ]
    },
    {
@@ -209,16 +229,21 @@
      2,
      3
     ],
-    "lehrer": "Verteilt je Gruppe zwei Thermometer und das Messblatt. Lässt vor dem Messen vermuten: „Wo zeigt das Thermometer mehr an, in der Sonne oder im Schatten?“\nLegt feste Plätze fest und startet den Timer für 5 Minuten Wartezeit.\nOhne Sonne: Ein Thermometer kommt neben die Lampe, die nur die Lehrkraft bedient, eines bleibt fern davon.",
-    "kinder": "Schreiben die Vermutung auf, legen die Thermometer hin und warten.\nLesen ab, ohne die Kugel anzufassen, und tragen die Werte ein.\nSchnelle Gruppen messen noch an einem dritten Ort.",
+    "lehrer": "Verteilt je Gruppe zwei gleiche Thermometer, das Messblatt und die Rollenkarten.\nLässt vor dem Hinausgehen vermuten: „Wo zeigt das Thermometer mehr an, in der Sonne oder im Schatten?“\nZeigt die markierten Plätze: In der Sonne und im Schatten liegt das Thermometer gleich, auf einer Pappe auf einer Kiste oder einem Stuhl.\nStartet den Timer für 5 Minuten und fragt in der Wartezeit: „Wie fühlt sich eure Haut hier an, wie dort?“",
+    "kinder": "Schreiben die Vermutung auf und legen die Thermometer gleichzeitig hin.\nFühlen in der Wartezeit mit dem Handrücken Sonne und Schatten und vergleichen mit der Vermutung.\nLesen ab, ohne die Kugel anzufassen, und tragen die Werte ein.\nSchnelle Gruppen tragen ein Thermometer an einen dritten Ort und messen nach 3 Minuten.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten beim Messen"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe: zwei gleiche Thermometer, Klemmbrett"
+      "name": "je Gruppe zwei gleiche Thermometer, 2 Pappen, Klemmbrett"
      },
      {
       "typ": "werkz",
@@ -230,11 +255,21 @@
     "auftrag": [
      "20 Minuten",
      "Messt in der Sonne und im Schatten und tragt die Werte ein.",
-     "In der Gruppe mit den Rollen Halter, Ableser, Schreiber",
-     "Messblatt, Plätze mit Kreide markiert",
+     "In der Vierergruppe mit Halter, Ableser, Schreiber, Zeitwart",
+     "Rollenkarten, markierte Plätze",
      "Fertig, wenn beide Werte mit °C in der Tabelle stehen.",
      "Vergleicht eure Werte mit einer Nachbargruppe.",
      "Blatt „Sonne oder Schatten?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe misst an den beiden markierten Plätzen. Der Ableser darf das Papierthermometer zum Vergleichen mitnehmen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe wählt zusätzlich einen dritten Ort, vermutet den Wert vorher und prüft ihn."
+     }
     ]
    },
    {
@@ -251,7 +286,7 @@
     "lehrer": "Spielt Wetterpantomime: „Zeigt, wie ihr euch in der prallen Sonne bewegt. Wie bei Wind? Wie bei Regen?“",
     "kinder": "Stellen die Wetterlagen mit dem Körper dar und raten, was andere zeigen.",
     "medien": [],
-    "kommentar": "Die Pause lockert nach dem konzentrierten Messen und bleibt beim Wetter."
+    "kommentar": "Die Pause löst die Spannung nach dem genauen Ablesen und bleibt beim Wetter, sodass die Kinder danach leichter zu den Werten zurückfinden."
    },
    {
     "phase": "Sicherung",
@@ -277,8 +312,14 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Tafeltabelle mit allen Werten"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Werte aller Gruppen zeigen ein Muster, das eine Gruppe allein nicht sicher zeigen kann. Die kurze Erklärung folgt erst nach den eigenen Vermutungen."
@@ -297,19 +338,24 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Was würdest du Mia und Ole jetzt antworten?“\nLässt mit dem Daumen einschätzen: „Ich kann ein Thermometer ablesen.“\nGibt den Ausblick auf die Wettertabelle für die nächsten Tage.",
-    "kinder": "Antworten in einem Satz, zum Beispiel „Messt mit dem Thermometer, und zwar im Schatten“.\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Fragt: „Was würdet ihr Mia und Ole jetzt antworten?“\nZeigt auf die Werte an der Tafel: „Und wenn Mia in der Sonne stand und Ole im Schatten?“\nLässt mit dem Daumen einschätzen: „Ich kann ein Thermometer ablesen.“\nGibt den Ausblick auf die Wettertabelle der nächsten Tage.",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Messt mit dem Thermometer, und zwar im Schatten.“\nErklären: „Dann haben beide richtig gefühlt, aber die Luft misst man im Schatten.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Thermometer"
+      "name": "1 Thermometer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Antwort auf die Anfangsfrage macht den Lernzuwachs sichtbar. Die Daumenprobe zeigt, wer beim Ablesen noch Hilfe braucht."
    }
   ],
-  "material": "Je Paar: ein Thermometer zum Kennenlernen und ein kleines Papierthermometer\nJe Gruppe: zwei gleiche Thermometer ohne Quecksilber, Klemmbrett, Blatt „Sonne oder Schatten?“, Bleistift\nFür jedes Kind: Blatt „Wie warm ist es?“\nFür die Lehrkraft: großes Papierthermometer mit verschiebbarer roter Säule, Kreide für die Messplätze, Lampe als Ersatz für die Sonne\nVorher ausprobieren: Ob die gewählten Messplätze am Stundentermin wirklich in Sonne und Schatten liegen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder lernen eine Fertigkeit und eine Einsicht: richtig ablesen und Lufttemperatur im Schatten messen. Niederschlag, Wind und Wolken folgen in eigenen Stunden.\n– Ein häufiger Fehler ist das Thermometer in der Sonne, das zu hoch misst. Genau das wird hier selbst erlebt.\n\nDifferenzierung\n– Basis: Werte in Zehnerschritten, Papierthermometer am Platz, Rolle als Halter oder Schreiber.\n– Erweitert: Werte zwischen den Strichen, dritter Messort, Unterschied in Grad ausrechnen.\n– Kinder, die nicht rausgehen können, messen an einem Fensterplatz in der Sonne und an einem schattigen Platz im Raum.\n\nSicherheit\n– Nicht direkt in die Sonne schauen. Bei Gewitter wird nicht draußen gearbeitet.\n– Thermometer nur vorsichtig anfassen, Glasgeräte liegen auf einer Unterlage.\n– Die Lampe wird heiß und wird nur von der Lehrkraft bedient.\n\nWenn die Zeit knapp wird\n– Im Blatt reichen vier Ablesewerte, das Einzeichnen kann später folgen.",
+  "material": "12 gleiche Thermometer ohne Quecksilber (je Paar eines, draußen je Gruppe zwei)\n12 kleine Papierthermometer, 1 großes mit verschiebbarer roter Säule\nJe Gruppe: 2 Pappen, 2 Kisten oder Stühle, 1 Klemmbrett\nJe Kind: Blatt „Wie warm ist es?“, je Gruppe Blatt „Sonne oder Schatten?“\nKreide, 1 Lampe",
+  "notizen": "Plan B\n– Keine Sonne: Werte draußen trotzdem messen und vergleichen. Danach legt die Lehrkraft ein Thermometer unter die Lampe und eines daneben, alle lesen mit.\n– Zeit knapp: Das Einzeichnen im ersten Blatt folgt später.\nErwartetes Ergebnis\n– In der Sonne zeigt das Thermometer mehr an als im Schatten. Blatt 1: 10, 20, 15, 23 Grad; 13 Grad Unterschied.\nSicherheit\n– Nie in die Sonne schauen. Bei Gewitter drinnen bleiben.\n– Glasthermometer vorsichtig halten und nicht schütteln. Bei Bruch nicht anfassen, Lehrkraft holen.\n– Die Lampe wird heiß, nur die Lehrkraft bedient sie.\nOrganisation\n– Wer nicht hinaus kann, misst an einem sonnigen und einem schattigen Platz im Raum.",
   "sachanalyse": "Wetter und Temperatur\n– Wetter ist der Zustand der Luft zu einem bestimmten Zeitpunkt an einem Ort und wird durch Wetterelemente beschrieben [[dwdwe]]\n– Die Temperatur misst man mit dem Thermometer in Grad Celsius [[lpsth15 14]]\n– Zur Bewölkung gehören heiter, wolkig, stark bewölkt und bedeckt [[lpsth15 14]]\n\nWeitere Wetterelemente zur Einordnung\n– Niederschlag misst man mit dem Regenmesser in Millimetern, 1 mm entspricht 1 Liter pro Quadratmeter [[dwdnh]]\n– Die Windrichtung ist die Richtung, aus der der Wind weht [[dwdwr]]\n– Die Windstärke schätzt man mit der Beaufort-Skala von 0 bis 12 [[dwdbf]]\n\nWetter, Klima und Verhalten\n– Wetter ändert sich täglich, Klima ist das durchschnittliche Wetter über mindestens 30 Jahre [[uiukw]]\n– Sobald man Donner hört, sollen freie Felder und einzeln stehende Bäume verlassen werden [[vdebl]]",
   "lernvoraussetzungen": "Die Kinder kennen warm und kalt aus dem Alltag und haben Thermometer meist schon gesehen, zum Beispiel beim Fiebermessen. Zahlen bis 100 und das Zählen in Zehnerschritten sind vertraut. Messen im Freien mit Regeln ist angebahnt.",
   "lv": {
@@ -381,6 +427,152 @@
    "Der Schüler kann in der Forschergruppe sorgfältig die Temperatur in der Sonne und im Schatten messen.",
    "Der Schüler kann in der Messtabelle mit Einheit die gemessenen Werte notieren.",
    "Der Schüler kann anhand der eigenen Messwerte mit eigenen Worten begründen, warum man die Temperatur der Luft im Schatten misst."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzählung: Mia und Ole",
+    "art": "text",
+    "text": "Mia sagt: „Heute ist es warm.“\nOle sagt: „Heute ist es kalt.“\nBeide waren zur gleichen Zeit draußen."
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten beim Messen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Halter",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Ableser",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Schreiber",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Zeitwart",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Im Schatten messen wir, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie warm ist es wirklich?\n\nGruppe: Sonne | Schatten\n1:      °C |      °C\n2:      °C |      °C\n3:      °C |      °C\n4:      °C |      °C\n5:      °C |      °C\n6:      °C |      °C\n\nDie Lufttemperatur messen wir im Schatten.\nIn der Sonne wird das Thermometer selbst warm."
+   },
+   {
+    "id": "k5",
+    "name": "Wo soll das Thermometer hängen?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "An der Hauswand in der Sonne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unter einem Dach im Schatten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Direkt über der Heizung",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "In der Hosentasche",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo soll das Thermometer hängen?",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die vier Ortskarten: „Die Schule will draußen die Lufttemperatur messen. Welcher Ort ist gut, welche nicht? Warum?“",
+   "kinder": "Legen die Karten in „gut“ und „nicht gut“.\nBegründen: „In der Sonne wird das Thermometer selbst warm.“ „Über der Heizung und in der Tasche misst man die Wärme von dort.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Wo soll das Thermometer hängen?"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Sicherung schnell geht. Die Kinder übertragen die Regel auf neue Störquellen und merken, dass es nicht nur um die Sonne geht, sondern darum, was man wirklich messen will."
+  },
+  "dida": {
+   "exemplar": "Am Thermometer lernen die Kinder, was jedes Messen verlangt: ein Gerät richtig ablesen, eine Einheit nennen und die Bedingungen gleich halten. Die Frage „Wo messe ich?“ stellt sich später auch beim Regen und beim Wind.",
+   "gegenwart": "Die Kinder hören „Heute werden es 20 Grad“, ziehen sich nach dem eigenen Gefühl an und streiten auf dem Pausenhof darüber, ob es warm ist. Viele kennen ein Thermometer vom Fiebermessen, haben aber selten eines draußen selbst abgelesen.",
+   "zukunft": "Sicheres Ablesen ist die Grundlage für die Wettertabelle, für Diagramme in Klasse 3 und 4 und für Versuche mit Wärme. Der faire Vergleich zweier Orte kehrt in vielen späteren Versuchen wieder.",
+   "struktur": "Das Gefühl für warm und kalt hängt an der Person, die Anzeige des Thermometers an der Umgebung des Geräts. In der Sonne wird das Thermometer selbst aufgewärmt, deshalb zeigt es mehr an, als die Luft hat. Erst gleiche Geräte, gleiche Unterlage und gleiche Zeit machen zwei Werte vergleichbar.",
+   "zugang": "Der Streit zwischen Mia und Ole lässt sich nicht durch Lauterwerden entscheiden. Die rote Säule macht Wärme sichtbar, und am großen Papierthermometer kann die ganze Klasse auf denselben Strich schauen.",
+   "bildung": "Bildungsinhalt ist, dass ein Messwert mehr Verlässlichkeit gibt als ein Gefühl, aber nur, wenn man weiß, wie er entstanden ist. Die Kinder erfahren, dass sie selbst prüfen können, was andere behaupten, und dass beide Gefühle von Mia und Ole trotzdem gelten.",
+   "reduktion": "Gemessen wird nur die Temperatur, Niederschlag, Wind und Wolken bleiben weg. Die Skala wird mit Werten zwischen minus 10 und 30 Grad gezeigt, gerechnet wird kaum mit negativen Zahlen. Von den Regeln für eine genaue Messung bleibt „im Schatten“ als die wichtigste, gleiche Unterlage und gleiche Zeit sichern den Vergleich.",
+   "lernaufgabe": "„Mia friert nicht, Ole friert. Wie warm ist es wirklich? Messt an zwei Orten und entscheidet, welcher Wert für die Luft gilt.“ Die zwei verschiedenen Zahlen stellen eine neue Frage, die die Kinder mit ihrer eigenen Messung nicht einfach umgehen können.",
+   "methodik": "Erst wird gemeinsam am Modell gelesen, dann allein am Blatt und erst danach draußen. So scheitert die Messung nicht am Ablesen. Draußen bekommt jede Gruppe zwei gleiche Thermometer zur selben Zeit, weil ein nacheinander benutztes Gerät noch die Wärme vom ersten Ort anzeigen würde. Die Erklärung der Lehrkraft folgt erst, wenn die Werte aller Gruppen an der Tafel stehen.",
+   "diff": "Alle lesen ab, messen in der Gruppe und begründen. Basis hat das Papierthermometer daneben, Werte in Fünfer- und Zehnerschritten und den Satzanfang. Erweitert liest Zwischenwerte, wählt einen dritten Ort und rechnet den Unterschied. Die Lehrkraft gibt den Satzstreifen an Kinder, die nach dem ersten Versuch nur „weil es warm ist“ sagen.",
+   "schwierig": "Kinder fassen die Kugel an und lesen dann eine höhere Zahl: auf den Griff oben zeigen und neu messen. Die Striche werden als Einer und Zehner verwechselt: am großen Modell von 20 aus mitzählen. Ohne Sonne liegen die Werte gleich: das als Ergebnis festhalten und die Lampe vorführen.",
+   "momente": "Beim Ablesen: Bringt das Kind die Augen auf Höhe der Säule und zählt die kleinen Striche? Draußen: Achtet die Gruppe von selbst darauf, beide Thermometer gleichzeitig hinzulegen? In der Sicherung: Sagt das Kind, dass das Gerät in der Sonne warm wird, oder nur, dass es in der Sonne wärmer ist?"
+  },
+  "vorher": [
+   {
+    "t": "Ausprobieren: Liegen die Messplätze zur Stundenzeit in Sonne und Schatten? Zeigen die 12 Thermometer am selben Ort fast dasselbe an?",
+    "tage": 2
+   },
+   {
+    "t": "Rollenkarten, Satzanfänge und Ortskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Großes Papierthermometer und kleine Papierthermometer basteln",
+    "tage": 1
+   },
+   {
+    "t": "Messplätze mit Kreide markieren, Lampe als Ersatz bereitstellen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [

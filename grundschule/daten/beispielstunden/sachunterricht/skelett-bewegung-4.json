@@ -1,12 +1,12 @@
 {
  "thema": "sachunterricht/skelett-bewegung",
- "titel": "Was steckt in mir? Wir legen ein Skelett in Kindergröße",
+ "titel": "Was steckt in mir? Wir legen ein großes Skelett",
  "kurz": "Die Kinder zeichnen ihre Knochen aus dem Kopf, tasten sie am Körper und legen ein großes Skelett, bevor sie neu zeichnen.",
  "klasse": "2",
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Die Knochen des eigenen Körpers ertasten, an ihre Plätze legen und ihre Aufgabe als Stütze beschreiben",
+  "grobziel": "Die Knochen des eigenen Körpers ertasten, an ihre Plätze legen und mit anderen Kindern vergleichen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-1",
-    "t": "körperliche Gemeinsamkeiten und Unterschiede zwischen Menschen vergleichen in Bezug auf:"
+    "t": "körperliche Gemeinsamkeiten und Unterschiede zwischen Menschen vergleichen in Bezug auf: Körperteile"
    }
   },
   "kinderziel": "Heute erforsche ich, welche Knochen in mir stecken und wo sie liegen.",
@@ -111,7 +111,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt wortlos das Blatt mit zwei Körperumrissen und fragt: „Was steckt in dir drin, das hart ist?“\nSagt: „Male in den linken Umriss, wie du dir deine Knochen vorstellst. Raten ist richtig, niemand weiß alles.“\nGeht herum und fragt: „Wie viele Knochen hast du gemalt? Wo sind sie?“\nSammelt die Blätter ein oder legt sie umgedreht beiseite.",
+    "lehrer": "Zeigt wortlos das Blatt mit zwei Körperumrissen und fragt: „Was steckt in dir drin, das hart ist?“\nSagt: „Male in den linken Umriss, wie du dir deine Knochen vorstellst. Raten ist richtig, niemand weiß alles.“\nGeht herum und fragt: „Wie viele Knochen hast du gemalt? Wo sind sie?“\nSammelt die Blätter ein oder legt sie umgedreht beiseite.\nNennt das Ziel: „Heute erforscht ihr, welche Knochen in euch stecken.“",
     "kinder": "Zeichnen mit Bleistift in den linken Umriss.\nManche malen Striche oder Kreise, manche den Schädel.\nSagen: „Im Bauch ist kein Knochen, oder?“",
     "medien": [
      {
@@ -190,8 +190,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Hängt nacheinander die vier Suchkarten auf: Kopf, Rücken, Rippen, Oberschenkel, dann Finger.\nMacht jede Suche am eigenen Körper vor: sanft drücken, nicht kneifen. „Fühlst du Höcker am Rücken? Das ist die Wirbelsäule.“\nNennt die Namen nach dem Finden.\nFragt: „Wo findest du Knochen, die du nicht gemalt hast?“",
-    "kinder": "Ertasten Schädel, Höcker im Nacken und am Rücken, Rippenbögen, langen Knochen im Oberschenkel.\nDer Partner darf nur mit Erlaubnis den Rücken fühlen.\nSprechen die Namen nach.\nZählen am Zeigefinger die Glieder und sagen: „Da sind drei.“",
+    "lehrer": "Hängt nacheinander die fünf Suchkarten auf: Kopf, Rücken, Rippen, Oberschenkel, dann Finger.\nMacht jede Suche am eigenen Körper vor: sanft drücken, nicht kneifen. „Fühlst du Höcker am Rücken? Das ist die Wirbelsäule.“\nNennt die Namen nach dem Finden.\nFragt: „Spürt dein Partnerkind die Knochen an denselben Stellen? Wo findest du Knochen, die du nicht gemalt hast?“",
+    "kinder": "Ertasten Schädel, Höcker im Nacken und am Rücken, Rippenbögen, langen Knochen im Oberschenkel.\nDer Partner darf nur mit Erlaubnis den Rücken fühlen.\nSprechen die Namen nach und vergleichen: „Ich spüre die Rippen auch dort.“\nZählen am Zeigefinger die Glieder und sagen: „Da sind drei.“",
     "medien": [
      {
       "typ": "karten",
@@ -207,7 +207,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Sucht zusätzlich die zwei Knochen im Unterarm, zählt die Glieder an allen Fingern einer Hand und kommt auf 14."
+      "t": "Dreht zusätzlich den Unterarm, fühlt nahe am Handgelenk auf beiden Seiten einen Knochen, zählt die Glieder an allen Fingern einer Hand und kommt auf 14."
      }
     ]
    },
@@ -244,8 +244,8 @@
      3,
      4
     ],
-    "lehrer": "Legt je Gruppe den großen Umriss auf den Boden, dazu die Papierknochen verdeckt.\nSagt: „Ihr braucht alle Knochen. Jeder ist zuständig für seine. Legt erst, dann prüft ihr mit dem Skelettbild.“\nGibt das Skelettbild nach zehn Minuten an alle: „Was müsst ihr ändern?“\nFragt an den Gruppen: „Warum liegt der hier? Welcher Knochen ist am längsten?“\nSchickt nach der Hälfte aus jeder Gruppe ein Kind zum Schauen zur Nachbargruppe.",
-    "kinder": "Verteilen die Knochen und legen sie auf.\nStreiten: „Der große gehört ins Bein.“\nVergleichen mit dem Bild, drehen und verschieben.\nEin Kind schaut zu einer anderen Gruppe und bringt eine Beobachtung zurück.\nSagen: „Die Wirbelsäule hält alles zusammen.“",
+    "lehrer": "Legt je Gruppe den großen Umriss auf zusammengeschobene Tische, dazu die Papierknochen verdeckt.\nSagt: „Ihr braucht alle Knochen. Jeder ist zuständig für seine. Legt erst, dann prüft ihr mit dem Skelettbild.“\nGibt das Skelettbild nach zehn Minuten an alle und zeigt es groß: „Was müsst ihr ändern?“\nFragt an den Gruppen: „Warum liegt der hier? Welcher Knochen ist am längsten?“\nSchickt nach der Hälfte aus jeder Gruppe ein Kind zum Schauen zur Nachbargruppe.\nGibt Gruppen, die fertig sind, die Wortkarten zum Anlegen.",
+    "kinder": "Verteilen die Knochen und legen sie auf.\nStreiten: „Der große gehört ins Bein.“\nVergleichen mit dem Bild, drehen und verschieben.\nEin Kind schaut zu einer anderen Gruppe und bringt eine Beobachtung zurück.\nLegen Wortkarten an und sagen: „Die Wirbelsäule hält alles zusammen.“",
     "medien": [
      {
       "typ": "karten",
@@ -258,12 +258,18 @@
       "name": "Skelettbild"
      },
      {
-      "typ": "frei",
-      "name": "4 große Körperumrisse auf Packpapier"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten Knochen"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/skelett-bewegung?abschnitt=bilder",
+      "name": "Skelettbild groß zeigen"
      },
      {
       "typ": "frei",
-      "name": "4 Klebestifte"
+      "name": "4 große Körperumrisse, 4 Klebestifte"
      }
     ],
     "kommentar": "Beim gemeinsamen Legen wird Lage und Größe zum Gesprächsanlass. Das Bild kommt erst nach dem ersten Versuch, damit niemand nur abschaut.",
@@ -279,11 +285,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt Schädel, Wirbelsäule, Rippen, Ober- und Unterschenkel und hat die Bildvorlage von Anfang an."
+      "t": "Ist in der Gruppe für Schädel, Wirbelsäule, Rippen und Beinknochen zuständig und darf von Anfang an auf ein eigenes Skelettbild schauen."
      },
      {
       "n": "Erweitert",
-      "t": "Legt Becken, Ober- und Unterarm, Hände und Füße ohne Vorlage und prüft erst danach."
+      "t": "Legt Becken, Ober- und Unterarm, Hände und Füße ohne Vorlage, prüft nach zehn Minuten und legt die Wortkarten an."
      }
     ]
    },
@@ -361,8 +367,8 @@
     "kommentar": "Der Schluss verbindet die Stütze mit der Vorher-Nachher-Erfahrung."
    }
   ],
-  "material": "je Kind Blatt „Was steckt in mir?“, Bleistift\n1 Handschuh mit Watte, 5 Holzstäbchen, 3 kurze Stücke\n4 Körperumrisse auf Packpapier, etwa 100 cm hoch, mit dickem Stift gezeichnet\n4 Sätze Papierknochen, auf A3 vergrößert und ausgeschnitten, 4 Klebestifte\nSkelettbild je Gruppe",
-  "notizen": "Plan B\n– Zu wenig Platz am Boden: Umrisse auf zwei zusammengeschobene Tische.\n– Zeit knapp: Nur die linke und rechte Seite eines Arms und Beins legen, die andere folgt nachher.\nErwartetes Ergebnis\n– Schädel oben, Wirbelsäule in der Mitte des Rückens, Rippen außen um den Brustraum, Becken unten am Rumpf, Oberschenkel darunter. Elle und Speiche liegen nebeneinander.\n– Nachher-Bilder zeigen meist mehr und dickere Knochen an festen Plätzen.\nSicherheit\n– Nur sanft tasten, nicht drücken oder kneifen. Keine Stäbchen in Richtung Gesicht.\nVielfalt\n– Niemand wird angefasst, der nicht will. Der Umriss ist vorgezeichnet, kein Kind wird umrandet. Kinder mit Prothese oder Rollstuhl sind willkommen, ihre Körper sind nicht Thema.",
+  "material": "Je Kind: Blatt „Was steckt in mir?“, Bleistift\n1 latexfreier Handschuh mit Watte, 5 Holzstäbchen, 3 kurze Stücke\n4 Körperumrisse auf Packpapier, etwa 60 cm hoch\n4 Sätze Papierknochen auf A3, 4 Klebestifte\nJe Gruppe 1 Skelettbild, Bildschirm oder Beamer",
+  "notizen": "Plan B\n– Zu wenig Platz auf den Tischen: Umrisse auf den Boden legen.\n– Zeit knapp: Nur die linke und rechte Seite eines Arms und Beins legen, die andere folgt nachher.\nErwartetes Ergebnis\n– Schädel oben, Wirbelsäule in der Mitte des Rückens, Rippen außen um den Brustraum, Becken unten am Rumpf, Oberschenkel darunter. Elle und Speiche liegen nebeneinander.\n– Nachher-Bilder zeigen meist mehr und dickere Knochen an festen Plätzen.\nSicherheit\n– Nur sanft tasten, nicht drücken oder kneifen. Keine Stäbchen in Richtung Gesicht.\nVielfalt\n– Niemand wird angefasst, der nicht will. Der Umriss ist vorgezeichnet, kein Kind wird umrandet. Kinder mit Prothese oder Rollstuhl sind willkommen, ihre Körper sind nicht Thema.",
   "sachanalyse": "Knochen und Gerüst\n– Ein Erwachsener hat etwa 210 Knochen, die ihn tragen und trotzdem beweglich sind [[iqsk]]\n– Bei Kindern sind manche Teile noch getrennt, etwa die Wirbel im Kreuz- und Steißbein [[iqws]]\n– Die Wirbelsäule hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Arme und Beine [[iqws]]\n– Der größte Knochen liegt im Oberschenkel [[gvske]]\n– Die Hand besteht aus 27 Knochen [[iqha]], der Fuß aus 26 [[iqfu]]\nWas Kinder mitbringen\n– Bei freien Körperzeichnungen kam das Skelett nur in 12 Prozent vor [[bietenhard18 74]]\n– Viele 6- bis 8-Jährige zeichnen Knochen als Linien oder Kreise, nur wenige als feste Teile, meist am ehesten den Schädel [[bietenhard18 76–77]]",
   "lernvoraussetzungen": "Die Kinder benennen Kopf, Rücken, Arme und Beine, zeichnen Figuren und schreiben kurze Sätze mit Satzanfang. Sie arbeiten in Gruppen mit Aufgabenverteilung und tasten auf Ansage vorsichtig.",
   "lv": {
@@ -434,11 +440,11 @@
   ],
   "vorher": [
    {
-    "t": "4 Umrisse auf Packpapier zeichnen, etwa 100 cm hoch mit ausgestreckten Armen",
+    "t": "4 Umrisse auf Packpapier zeichnen, etwa 60 cm hoch mit leicht abstehenden Armen",
     "tage": 5
    },
    {
-    "t": "Papierknochen 4-mal drucken, auf A3 vergrößern und ausschneiden. Probelegen: Oberschenkel und Unterschenkel passen in die Beine des Umrisses",
+    "t": "Papierknochen 4-mal drucken, auf A3 vergrößern und ausschneiden. Probelegen: Oberschenkel und Unterschenkel passen in die Beine, sonst den Umriss anpassen",
     "tage": 4
    },
    {
@@ -446,7 +452,7 @@
     "tage": 2
    },
    {
-    "t": "Blätter kopieren, Such- und Wortkarten schneiden",
+    "t": "Blätter kopieren, Such- und Wortkarten schneiden, Skelettbild auf A3 kopieren",
     "tage": 1
    }
   ],
@@ -497,57 +503,57 @@
      {
       "v": "Schädel",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M60 50a40 38 0 0 1 80 0q0 18-15 24l-3 20h-44l-3-20q-15-6-15-24z'/%3E%3Ccircle cx='84' cy='56' r='10' fill='%23222'/%3E%3Ccircle cx='116' cy='56' r='10' fill='%23222'/%3E%3Cpath d='M100 66l-6 10h12z' fill='%23222'/%3E%3Cpath d='M86 84h28M93 78v14M100 78v14M107 78v14' fill='none'/%3E%3C/g%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cg transform='translate%2815 8.5%29 scale%280.85%29'%3E%3Cpath d='M58 46a42 40 0 0 1 84 0q0 20-16 26l-4 22h-44l-4-22q-16-6-16-26z'/%3E%3Ccircle cx='82' cy='55' r='11' fill='%23222'/%3E%3Ccircle cx='118' cy='55' r='11' fill='%23222'/%3E%3Cpath d='M100 66l-6 11h12z' fill='%23222'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"
      },
      {
       "v": "Wirbelsäule",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='10' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='15' cy='36' r='5'/%3E%3Crect x='24' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='29' cy='36' r='5'/%3E%3Crect x='38' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='43' cy='36' r='5'/%3E%3Crect x='52' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='57' cy='36' r='5'/%3E%3Crect x='66' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='71' cy='36' r='5'/%3E%3Crect x='80' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='85' cy='36' r='5'/%3E%3Crect x='94' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='99' cy='36' r='5'/%3E%3Crect x='108' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='113' cy='36' r='5'/%3E%3Crect x='122' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='127' cy='36' r='5'/%3E%3Crect x='136' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='141' cy='36' r='5'/%3E%3Crect x='150' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='155' cy='36' r='5'/%3E%3Crect x='164' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='169' cy='36' r='5'/%3E%3Crect x='178' y='40' width='11' height='30' rx='4'/%3E%3Ccircle cx='183' cy='36' r='5'/%3E%3C/g%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='5.0' y='48' width='6' height='18' rx='2'/%3E%3Crect x='12.9' y='48' width='6' height='18' rx='2'/%3E%3Crect x='20.8' y='48' width='6' height='18' rx='2'/%3E%3Crect x='28.7' y='48' width='6' height='18' rx='2'/%3E%3Crect x='36.6' y='48' width='6' height='18' rx='2'/%3E%3Crect x='44.5' y='48' width='6' height='18' rx='2'/%3E%3Crect x='52.4' y='48' width='6' height='18' rx='2'/%3E%3Crect x='60.3' y='48' width='6' height='18' rx='2'/%3E%3Crect x='68.2' y='48' width='6' height='18' rx='2'/%3E%3Crect x='76.1' y='48' width='6' height='18' rx='2'/%3E%3Crect x='84.0' y='48' width='6' height='18' rx='2'/%3E%3Crect x='91.9' y='48' width='6' height='18' rx='2'/%3E%3Crect x='99.8' y='48' width='6' height='18' rx='2'/%3E%3Crect x='107.7' y='48' width='6' height='18' rx='2'/%3E%3Crect x='115.6' y='48' width='6' height='18' rx='2'/%3E%3Crect x='123.5' y='48' width='6' height='18' rx='2'/%3E%3Crect x='131.4' y='48' width='6' height='18' rx='2'/%3E%3Crect x='139.3' y='48' width='6' height='18' rx='2'/%3E%3Crect x='147.2' y='48' width='6' height='18' rx='2'/%3E%3Crect x='155.1' y='48' width='6' height='18' rx='2'/%3E%3Crect x='163.0' y='48' width='6' height='18' rx='2'/%3E%3Crect x='170.9' y='48' width='6' height='18' rx='2'/%3E%3Crect x='178.8' y='48' width='6' height='18' rx='2'/%3E%3Crect x='186.7' y='48' width='6' height='18' rx='2'/%3E%3C/g%3E%3C/svg%3E"
      },
      {
       "v": "Rippen",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='94' y='8' width='12' height='94' rx='5'/%3E%3Cpath d='M94 16C50 6 30 26 52 36M106 16C150 6 170 26 148 36' fill='none' stroke-width='6'/%3E%3Cpath d='M94 30C49 20 32 40 55 49M106 30C151 20 168 40 145 49' fill='none' stroke-width='6'/%3E%3Cpath d='M94 44C48 34 34 54 58 62M106 44C152 34 166 54 142 62' fill='none' stroke-width='6'/%3E%3Cpath d='M94 58C47 48 36 68 61 75M106 58C153 48 164 68 139 75' fill='none' stroke-width='6'/%3E%3Cpath d='M94 72C46 62 38 82 64 88M106 72C154 62 162 82 136 88' fill='none' stroke-width='6'/%3E%3Cpath d='M94 86C45 76 40 96 67 101M106 86C155 76 160 96 133 101' fill='none' stroke-width='6'/%3E%3C/g%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='96' y='6' width='8' height='98' rx='4'/%3E%3Cpath d='M96 14C70 8 47 14 47 23M104 14C130 8 153 14 153 23' fill='none' stroke-width='5'/%3E%3Cpath d='M96 27C70 21 47 27 47 36M104 27C130 21 153 27 153 36' fill='none' stroke-width='5'/%3E%3Cpath d='M96 40C70 34 47 40 47 49M104 40C130 34 153 40 153 49' fill='none' stroke-width='5'/%3E%3Cpath d='M96 53C70 47 47 53 47 62M104 53C130 47 153 53 153 62' fill='none' stroke-width='5'/%3E%3Cpath d='M96 66C70 60 47 66 47 75M104 66C130 60 153 66 153 75' fill='none' stroke-width='5'/%3E%3Cpath d='M96 79C70 73 47 79 47 88M104 79C130 73 153 79 153 88' fill='none' stroke-width='5'/%3E%3Cpath d='M96 92C70 86 47 92 47 101M104 92C130 86 153 92 153 101' fill='none' stroke-width='5'/%3E%3C/g%3E%3C/svg%3E"
      },
      {
       "v": "Becken",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M30 20q30-14 52 14h36q22-28 52-14q6 40-30 56l-18 24q-22-14-44 0l-18-24q-36-16-30-56z'/%3E%3Ccircle cx='62' cy='72' r='9' fill='%23fff'/%3E%3Ccircle cx='138' cy='72' r='9' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M50 20q28-10 40 14h20q12-24 40-14q8 34-22 48l-10 24q-18-12-36 0l-10-24q-30-14-22-48z'/%3E%3Ccircle cx='68' cy='66' r='8' fill='%23fff'/%3E%3Ccircle cx='132' cy='66' r='8' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E"
      },
      {
       "v": "Oberschenkel",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='18' cy='46.6' r='14'/%3E%3Ccircle cx='18' cy='63.4' r='14'/%3E%3Ccircle cx='182' cy='46.6' r='14'/%3E%3Ccircle cx='182' cy='63.4' r='14'/%3E%3Crect x='18' y='47.0' width='164' height='16' stroke='none'/%3E%3Cpath d='M30 47.0H170M30 63.0H170' fill='none'/%3E%3C/g%3E%3C/svg%3E",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='43.0' y='49.5' width='114.0' height='11'/%3E%3Ccircle cx='43.0' cy='48.25' r='9'/%3E%3Ccircle cx='43.0' cy='61.75' r='9'/%3E%3Ccircle cx='157.0' cy='48.25' r='9'/%3E%3Ccircle cx='157.0' cy='61.75' r='9'/%3E%3C/g%3E%3C/svg%3E",
       "n": 2
      },
      {
       "v": "Unterschenkel",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='25' cy='36.6' r='9'/%3E%3Ccircle cx='25' cy='47.4' r='9'/%3E%3Ccircle cx='175' cy='36.6' r='9'/%3E%3Ccircle cx='175' cy='47.4' r='9'/%3E%3Crect x='25' y='37.0' width='150' height='10' stroke='none'/%3E%3Cpath d='M32 37.0H168M32 47.0H168' fill='none'/%3E%3Ccircle cx='30' cy='67.8' r='7'/%3E%3Ccircle cx='30' cy='76.2' r='7'/%3E%3Ccircle cx='170' cy='67.8' r='7'/%3E%3Ccircle cx='170' cy='76.2' r='7'/%3E%3Crect x='30' y='69.0' width='140' height='6' stroke='none'/%3E%3Cpath d='M35 69.0H165M35 75.0H165' fill='none'/%3E%3C/g%3E%3C/svg%3E",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='49.0' y='39.5' width='102.0' height='9'/%3E%3Ccircle cx='49.0' cy='38.75' r='7'/%3E%3Ccircle cx='49.0' cy='49.25' r='7'/%3E%3Ccircle cx='151.0' cy='38.75' r='7'/%3E%3Ccircle cx='151.0' cy='49.25' r='7'/%3E%3Crect x='48.5' y='67.5' width='103.0' height='5'/%3E%3Ccircle cx='48.5' cy='66.625' r='4.5'/%3E%3Ccircle cx='48.5' cy='73.375' r='4.5'/%3E%3Ccircle cx='151.5' cy='66.625' r='4.5'/%3E%3Ccircle cx='151.5' cy='73.375' r='4.5'/%3E%3C/g%3E%3C/svg%3E",
       "n": 2
      },
      {
       "v": "Oberarm",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='35' cy='48.4' r='11'/%3E%3Ccircle cx='35' cy='61.6' r='11'/%3E%3Ccircle cx='165' cy='48.4' r='11'/%3E%3Ccircle cx='165' cy='61.6' r='11'/%3E%3Crect x='35' y='49.0' width='130' height='12' stroke='none'/%3E%3Cpath d='M44 49.0H156M44 61.0H156' fill='none'/%3E%3C/g%3E%3C/svg%3E",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='57.0' y='50.5' width='86.0' height='9'/%3E%3Ccircle cx='57.0' cy='49.75' r='7'/%3E%3Ccircle cx='57.0' cy='60.25' r='7'/%3E%3Ccircle cx='143.0' cy='49.75' r='7'/%3E%3Ccircle cx='143.0' cy='60.25' r='7'/%3E%3C/g%3E%3C/svg%3E",
       "n": 2
      },
      {
       "v": "Unterarm",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='48' cy='37.8' r='7'/%3E%3Ccircle cx='48' cy='46.2' r='7'/%3E%3Ccircle cx='152' cy='37.8' r='7'/%3E%3Ccircle cx='152' cy='46.2' r='7'/%3E%3Crect x='48' y='38.5' width='104' height='7' stroke='none'/%3E%3Cpath d='M53 38.5H147M53 45.5H147' fill='none'/%3E%3Ccircle cx='48' cy='63.8' r='7'/%3E%3Ccircle cx='48' cy='72.2' r='7'/%3E%3Ccircle cx='152' cy='63.8' r='7'/%3E%3Ccircle cx='152' cy='72.2' r='7'/%3E%3Crect x='48' y='64.5' width='104' height='7' stroke='none'/%3E%3Cpath d='M53 64.5H147M53 71.5H147' fill='none'/%3E%3C/g%3E%3C/svg%3E",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='62.5' y='42.0' width='75.0' height='6'/%3E%3Ccircle cx='62.5' cy='41.25' r='5'/%3E%3Ccircle cx='62.5' cy='48.75' r='5'/%3E%3Ccircle cx='137.5' cy='41.25' r='5'/%3E%3Ccircle cx='137.5' cy='48.75' r='5'/%3E%3Crect x='62.5' y='65.0' width='75.0' height='6'/%3E%3Ccircle cx='62.5' cy='64.25' r='5'/%3E%3Ccircle cx='62.5' cy='71.75' r='5'/%3E%3Ccircle cx='137.5' cy='64.25' r='5'/%3E%3Ccircle cx='137.5' cy='71.75' r='5'/%3E%3C/g%3E%3C/svg%3E",
       "n": 2
      },
      {
       "v": "Hand",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='30' cy='44' r='9'/%3E%3Ccircle cx='30' cy='64' r='9'/%3E%3Ccircle cx='46' cy='54' r='9'/%3E%3Cpath d='M56 54L98 20' stroke-width='9' stroke='%23f6ecd4'/%3E%3Cpath d='M58 54L96 20' fill='none'/%3E%3Crect x='100' y='15' width='21' height='10' rx='5'/%3E%3Crect x='124' y='15' width='21' height='10' rx='5'/%3E%3Crect x='148' y='15' width='21' height='10' rx='5'/%3E%3Cpath d='M56 54L98 40' stroke-width='9' stroke='%23f6ecd4'/%3E%3Cpath d='M58 54L96 40' fill='none'/%3E%3Crect x='100' y='35' width='21' height='10' rx='5'/%3E%3Crect x='124' y='35' width='21' height='10' rx='5'/%3E%3Crect x='148' y='35' width='21' height='10' rx='5'/%3E%3Cpath d='M56 54L98 60' stroke-width='9' stroke='%23f6ecd4'/%3E%3Cpath d='M58 54L96 60' fill='none'/%3E%3Crect x='100' y='55' width='21' height='10' rx='5'/%3E%3Crect x='124' y='55' width='21' height='10' rx='5'/%3E%3Crect x='148' y='55' width='21' height='10' rx='5'/%3E%3Cpath d='M56 54L98 80' stroke-width='9' stroke='%23f6ecd4'/%3E%3Cpath d='M58 54L96 80' fill='none'/%3E%3Crect x='100' y='75' width='21' height='10' rx='5'/%3E%3Crect x='124' y='75' width='21' height='10' rx='5'/%3E%3Crect x='148' y='75' width='21' height='10' rx='5'/%3E%3Cpath d='M40 70L70 92' fill='none'/%3E%3Crect x='72' y='90' width='22' height='10' rx='5'/%3E%3Crect x='97' y='92' width='18' height='10' rx='5'/%3E%3C/g%3E%3C/svg%3E",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='76' cy='55' r='9'/%3E%3Crect x='88' y='37' width='11' height='6' rx='3'/%3E%3Crect x='101' y='37' width='11' height='6' rx='3'/%3E%3Crect x='114' y='37' width='11' height='6' rx='3'/%3E%3Crect x='88' y='47' width='11' height='6' rx='3'/%3E%3Crect x='101' y='47' width='11' height='6' rx='3'/%3E%3Crect x='114' y='47' width='11' height='6' rx='3'/%3E%3Crect x='88' y='57' width='11' height='6' rx='3'/%3E%3Crect x='101' y='57' width='11' height='6' rx='3'/%3E%3Crect x='114' y='57' width='11' height='6' rx='3'/%3E%3Crect x='88' y='67' width='11' height='6' rx='3'/%3E%3Crect x='101' y='67' width='11' height='6' rx='3'/%3E%3Crect x='114' y='67' width='11' height='6' rx='3'/%3E%3Crect x='86' y='78' width='10' height='6' rx='3'/%3E%3Crect x='97' y='81' width='10' height='6' rx='3'/%3E%3C/g%3E%3C/svg%3E",
       "n": 2
      },
      {
       "v": "Fuß",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M30 40q30-10 50 6l20 14q-10 26-44 22q-38-4-26-42z'/%3E%3Crect x='104' y='40' width='30' height='10' rx='5'/%3E%3Crect x='137' y='40' width='18' height='10' rx='5'/%3E%3Crect x='104' y='53' width='30' height='10' rx='5'/%3E%3Crect x='137' y='53' width='18' height='10' rx='5'/%3E%3Crect x='104' y='66' width='30' height='10' rx='5'/%3E%3Crect x='137' y='66' width='18' height='10' rx='5'/%3E%3Crect x='104' y='79' width='30' height='10' rx='5'/%3E%3Crect x='137' y='79' width='18' height='10' rx='5'/%3E%3Crect x='104' y='92' width='30' height='10' rx='5'/%3E%3Crect x='137' y='92' width='18' height='10' rx='5'/%3E%3C/g%3E%3C/svg%3E",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 110'%3E%3Cg fill='%23f6ecd4' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M60 46q34-12 44 8q-8 22-44 16q-10-12 0-24z'/%3E%3Crect x='108' y='38' width='9' height='6' rx='3'/%3E%3Crect x='119' y='38' width='9' height='6' rx='3'/%3E%3Crect x='108' y='46' width='9' height='6' rx='3'/%3E%3Crect x='119' y='46' width='9' height='6' rx='3'/%3E%3Crect x='130' y='46' width='9' height='6' rx='3'/%3E%3Crect x='108' y='54' width='9' height='6' rx='3'/%3E%3Crect x='119' y='54' width='9' height='6' rx='3'/%3E%3Crect x='130' y='54' width='9' height='6' rx='3'/%3E%3Crect x='108' y='62' width='9' height='6' rx='3'/%3E%3Crect x='119' y='62' width='9' height='6' rx='3'/%3E%3Crect x='130' y='62' width='9' height='6' rx='3'/%3E%3Crect x='108' y='70' width='9' height='6' rx='3'/%3E%3Crect x='119' y='70' width='9' height='6' rx='3'/%3E%3Crect x='130' y='70' width='9' height='6' rx='3'/%3E%3C/g%3E%3C/svg%3E",
       "n": 2
      }
     ]
@@ -573,7 +579,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 4,
     "liste": [
      {
       "v": "Schädel",
@@ -609,28 +615,28 @@
    }
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Knochen-Stopp",
+   "phase": "Didaktische Reserve: Stützen oder schützen?",
    "min": 5,
    "soz": [
     "pa"
    ],
    "ort": "Halbkreis",
    "methoden": [
-    "Lernspiel"
+    "Think-Pair-Share"
    ],
    "tz": [
-    2
+    2,
+    4
    ],
-   "lehrer": "Sagt Namen an: „Schädel“, „Rippen“, „Wirbelsäule“, „Oberschenkel“, „Becken“. Beim Wort „Stopp“ bleibt alles stehen. Paare spielen weiter: Eines nennt, eines zeigt.",
-   "kinder": "Zeigen die Stelle am eigenen Körper, wechseln nach fünf Namen und helfen einander.",
+   "lehrer": "Sagt: „Knochen halten uns. Manche passen auch auf etwas auf. Legt die Hand auf den Kopf und auf die Brust: Was liegt darunter?“\nLässt zu zweit überlegen und fragt dann nach Schädel, Rippen, Wirbelsäule und Oberschenkel.\nErgänzt: „Die Wirbelsäule schützt das Rückenmark. Das ist ein dicker Nervenstrang.“",
+   "kinder": "Zeigen die Stelle und vermuten: „Unter dem Schädel ist das Gehirn.“ „Hinter den Rippen schlägt das Herz.“\nSagen zum Oberschenkel: „Der trägt mich.“",
    "medien": [
     {
-     "typ": "karten",
-     "ref": "k4",
-     "name": "Wortkarten Knochen"
+     "typ": "frei",
+     "name": "keine Zusatzmittel, der eigene Körper"
     }
    ],
-   "kommentar": "Das Zuordnen von Namen und Stelle wird ohne Vorlage geübt. Lohnt sich, wenn alle Zeichnungen früh fertig sind."
+   "kommentar": "Neben das Stützen tritt als zweite Aufgabe das Schützen, und die Kinder begründen sie mit der Form der Knochen. Lohnt sich, wenn alle Zeichnungen früh fertig sind."
   },
   "dida": {
    "gegenwart": "Die Kinder haben sich an Knien und Ellenbogen gestoßen, vom Arm gehört, der im Gips ist, und vom Röntgenbild. Viele wissen, dass Knochen hart sind, aber kaum, dass es viele sind und dass sie feste Plätze haben.",
@@ -639,9 +645,9 @@
    "exemplar": "Am Skelett lernen die Kinder, dass Lebewesen ein inneres Gerüst haben und man das Innere durch Tasten, Vergleichen und Legen erschließen kann. Auch für Tiere gilt: Knochen geben Halt.",
    "zugang": "Zuerst zeichnet jedes Kind, was in ihm steckt. Der schlaffe Handschuh bringt dann die Frage, warum die eigene Hand steht. Danach sucht jedes Kind mit den Fingern selbst, ehe ein Bild erscheint.",
    "bildung": "Die Kinder erfahren, dass ihr Körper ein geordneter Bau ist, den sie ein Stück weit selbst ergründen können. Bildungsziel ist Staunen und Achtsamkeit für den eigenen und fremde Körper.",
-   "reduktion": "Gelegt werden große Knochen und vereinfachte Hände und Füße. Zahlen von 210 bleiben weg, ebenso Gelenkarten und Muskeln. Die Wirbelsäule erscheint als Reihe weniger Wirbel, was die Vielteiligkeit richtig zeigt, aber nicht die wahre Anzahl.",
-   "lernaufgabe": "„Welche Knochen stecken in dir, und wo liegen sie? Legt ein Skelett in Kindergröße.“ Die Aufgabe verbindet die eigene Zeichnung mit dem Tasten und dem Legen, sodass die Gruppe streiten, probieren und prüfen muss.",
-   "methodik": "Die Zeichnung kommt zuerst, weil jeder Blick auf ein Bild sie überschreiben würde. Die Skelettvorlage erscheint erst nach zehn Minuten. Das Legen auf dem Boden gibt allen Platz für Hände, die Aufgabenteilung verhindert, dass ein Kind alles macht.",
+   "reduktion": "Gelegt werden große Knochen und vereinfachte Hände und Füße. Die Zahl von etwa 210 Knochen bleibt weg, ebenso Gelenkarten und Muskeln. Die Wirbelsäule erscheint als Reihe weniger Wirbel, was die Vielteiligkeit richtig zeigt, aber nicht die wahre Anzahl.",
+   "lernaufgabe": "„Welche Knochen stecken in dir, und wo liegen sie? Legt ein großes Skelett.“ Die Aufgabe verbindet die eigene Zeichnung mit dem Tasten und dem Legen, sodass die Gruppe streiten, probieren und prüfen muss.",
+   "methodik": "Die Zeichnung kommt zuerst, weil jeder Blick auf ein Bild sie überschreiben würde. Die Skelettvorlage erscheint erst nach zehn Minuten. Gelegt wird an zusammengeschobenen Tischen, damit sechs Kinder von allen Seiten herankommen, und feste Zuständigkeiten verhindern, dass eines alles macht.",
    "diff": "Alle zeichnen, tasten und legen. Basis: vier große Knochenarten mit Bildvorlage und zwei Namen. Erweitert: Arme, Becken, Hände ohne Vorlage, Fingerglieder zählen und eine Aufgabe der Wirbelsäule erklären. Die Lehrkraft entscheidet an der Vorher-Zeichnung, wer die Vorlage braucht.",
    "schwierig": "Ein Kind legt Knochen nach Größe und nicht nach Ort: die Stelle am eigenen Körper ertasten lassen. Eine Gruppe streitet um Hände: Rollen zuweisen. Ein Kind zeichnet nichts: Es beginnt mit dem Schädel, den es spürt.",
    "momente": "Beim ersten Zeichnen: Welche Formen wählt das Kind? Beim Tasten: Sagt es, wo die Höcker liegen? Beim Legen: Begründet es eine Lage mit dem eigenen Körper? Im zweiten Bild: Sind Knochen an festen Plätzen und nicht mehr frei verstreut?"

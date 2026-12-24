@@ -139,7 +139,7 @@
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Spielregeln"
+      "name": "Spielregeln Stromschnellen"
      },
      {
       "typ": "frei",
@@ -184,11 +184,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Das Paar macht die Haltung nach, die auf der Karte steht, und sagt das Wort dazu."
+      "t": "Das Paar macht die Haltung nach, die auf der Karte steht, und sagt das Trickwort dazu."
      },
      {
       "n": "Erweitert",
-      "t": "Das Paar denkt zusätzlich eine zweite Bewegung aus, die zeigt, wo im Bach das Tier wohnt, und begründet sie."
+      "t": "Das Paar überlegt zusätzlich, wo im Bach sein Tier am besten sitzt, und begründet den Platz."
      }
     ]
    },
@@ -208,13 +208,13 @@
      2,
      4
     ],
-    "lehrer": "Legt Matten oder Teppichfliesen als Steine aus und teilt die Paare in zwei Hälften.\nHälfte A sind Tiere, Hälfte B ist Wasser und rät danach. Nach vier Minuten wird getauscht.\nNach jedem Durchlauf: „Wer ist noch da? Welcher Trick ist das?“\nLegt an die Regeln: Säckchen nur auf den Schoß, niemand legt sich in den Weg der anderen.",
+    "lehrer": "Legt Matten als flache Steine und Kisten als große Steine aus. Teilt sechs Paare als Tiere und sechs Paare als Wasser ein.\nStartet die Strömung. Nach jedem Durchgang: „Wer ist noch da? Welcher Trick ist das?“\nTauscht nach vier Minuten.\nErinnert an die Regeln: Säckchen nur auf den Schoß, niemand legt sich in den Weg der anderen.",
     "kinder": "Die Tiere suchen ihren Platz und zeigen ihren Trick.\nDie Wasserkinder ziehen vorbei und tippen sacht an.\nRaten: „Der klebt fest!“, „Das ist der Strudelwurm, er ist flach.“\nTauschen die Rollen.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Spielregeln"
+      "name": "Spielregeln Stromschnellen"
      },
      {
       "typ": "karten",
@@ -223,7 +223,7 @@
      },
      {
       "typ": "frei",
-      "name": "8 Matten oder Teppichfliesen, 6 Sandsäckchen, 2 blaue Tücher"
+      "name": "8 Matten oder Teppichfliesen, 3 Kisten, 6 Sandsäckchen, 2 blaue Tücher"
      }
     ],
     "kommentar": "Alle bleiben in Bewegung: Die eine Hälfte stellt dar, die andere beobachtet und benennt. Matten zeigen, dass auch der Ort hilft."
@@ -252,10 +252,15 @@
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Satzanfänge"
+      "name": "Satzanfänge für die Trickkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Bild hält die Körpererfahrung fest, der Satz macht aus dem Spiel eine Erklärung.",
+    "kommentar": "Das Bild hält fest, was der Körper gerade getan hat. Der Satz mit „weil“ verlangt, die Haltung mit der Strömung zu verbinden, und zeigt bei jedem Kind einzeln, ob das gelingt.",
     "auftrag": [
      "8 Minuten",
      "Male deinen Trick und schreib den Satz.",
@@ -272,7 +277,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Schreibt auch die Sternaufgabe: zwei Tricks vergleichen und erklären, warum es unten und am Rand ruhiger ist."
+      "t": "Schreibt auch die Sternaufgabe und vergleicht den eigenen Trick mit einem anderen."
      }
     ]
    },
@@ -291,7 +296,7 @@
      2,
      3
     ],
-    "lehrer": "Zeigt die Ideen vom Anfang: „Welche habt ihr im Spiel gesehen?“\nFragt: „Warum sitzen viele Tiere unten am Stein und nicht oben?“\nLässt mit Smileys zeigen: „Ich kann einen Trick erklären.“",
+    "lehrer": "Zeigt die Ideen vom Anfang: „Welche habt ihr im Spiel gesehen?“\nZeigt auf den Stein: „Warum sitzen viele Tiere unten oder dahinter und nicht oben?“\nLässt mit Smileys zeigen: „Ich kann einen Trick erklären.“",
     "kinder": "Haken Ideen ab und nennen neue.\nAntworten: „Unten ist das Wasser langsamer.“\nZeigen den passenden Smiley.",
     "medien": [
      {
@@ -307,8 +312,8 @@
     "kommentar": "Der Rückgriff auf die Vermutungen zeigt den Zuwachs und lenkt den Blick vom Körper des Tiers auf den Ort."
    }
   ],
-  "material": "Für das Spiel: 2 Seile, 2 blaue Tücher, 8 Matten oder Teppichfliesen, 6 Sandsäckchen\nEinstieg: 1 faustgroßer Stein in einer Schale mit Wasser\nJe Kind: Stifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Kleine Bachtiere bleiben, weil sie sich festkleben oder festhalten, schwer oder flach sind oder dort wohnen, wo das Wasser langsamer fließt.\n– Flussabschnitte und Fischregionen sind nicht Thema.\nWarum ein Spiel\n– Kinder spüren, dass Stehenbleiben nicht reicht, und müssen ihre Haltung begründen.\nDifferenzierung\n– Basis: Haltung nachmachen, ein Satz mit Satzanfang.\n– Erweitert: zusätzlicher Wohnort im Spiel, Sternaufgabe mit Vergleich.\nSicherheit\n– Vorher Regeln üben. Nur antippen, nie ziehen oder schieben. Fläche frei von Kanten, keine Matten zum Darüberspringen. Die Säckchen nicht werfen.\nSchlechtes Wetter\n– Im Klassenraum mit beiseitegeschobenen Tischen spielen, dann nur ein Drittel der Kinder je Durchgang als Tiere.\nWenn die Zeit knapp wird\n– Die erste Runde auf zwei Minuten kürzen. Die Sternaufgabe entfällt.\nWer früher fertig ist\n– Malt ein zweites Tier mit anderem Trick auf die Rückseite.",
+  "material": "2 Seile, 2 blaue Tücher, 8 Matten oder Teppichfliesen, 3 stabile Kisten, 6 Sandsäckchen\n1 faustgroßer Stein in einer Schale mit Wasser\nTrickkarte (Blatt) für jedes Kind, Stifte",
+  "notizen": "Plan B\n– Schlechtes Wetter: im Klassenraum ohne Tische spielen, je Durchgang nur ein Drittel der Kinder als Tiere.\n– Zeit knapp: erste Runde auf zwei Minuten kürzen, die Sternaufgabe entfällt.\nErwartetes Ergebnis\n– Tricks: festkleben, festhalten, schwer sein, flach sein, unter Steinen bleiben. Unten und am Rand fließt das Wasser langsamer.\nSicherheit\n– Regeln vorher üben. Nur antippen, nie ziehen oder schieben. Nicht über Matten springen, Säckchen nicht werfen, nicht auf die Kisten steigen.\nWer früher fertig ist\n– Malt ein zweites Tier mit anderem Trick auf die Rückseite.",
   "sachanalyse": "Gefahr Strömung\n– Tiere im Gebirgsbach laufen ständig Gefahr, von der Strömung mitgerissen zu werden [[tpw 29]]\n– Klebrige Schleimsohlen halten Strudelwürmer und die Flussnapfschnecke fest, Haftscheiben die Larven der Kriebelmücken [[tpw 29]]\n– Manche Köcherfliegenlarven bauen Steinchen als Beschwerung in ihren Köcher [[tpw 29]]\n– Ein flacher Körper wird an den Untergrund gedrückt und liegt in der ruhigeren Schicht am Boden [[tpw 29]]\nRuhige Plätze\n– Unter Steinen, zwischen Pflanzenpolstern und im Geröll ist die Strömung deutlich schwächer [[tpw 29]]\n– Reibung bremst das Wasser zum Grund und zu den Rändern hin [[tpw 29]]\n– Viele kleine Wassertiere bewegen sich gegen die Strömung und gleichen so das Abtreiben aus [[tpw 29]]\nDer Bach als Wohnort\n– Der Gebirgsbach ist kalt, klar, stark strömend und voller Sauerstoff [[tpw 27–28]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen und schreiben. Sie kennen Spiele mit Stoppzeichen. Tiere im Bach haben die meisten noch nicht beobachtet.",
   "lv": {
@@ -373,50 +378,50 @@
   ],
   "vorher": [
    {
-    "t": "Spielfläche prüfen: eben, ohne Kanten, groß genug für 24 Kinder. Turnhalle oder Klassenraum als Ersatz klären.",
+    "t": "Spielfläche prüfen: eben, ohne Kanten, Platz für 24 Kinder. Turnhalle oder leeren Klassenraum als Ersatz klären",
     "tage": 2
    },
    {
-    "t": "Tierkarten, Satzanfänge drucken und schneiden",
+    "t": "Tierkarten, Satzanfänge und Rätselkarten drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "Seile, Tücher, Matten und Säckchen in einen Korb packen",
+    "t": "Seile, Tücher, Matten, Kisten und Säckchen bereitstellen",
     "tage": 1
    }
   ],
   "karten": [
    {
     "id": "k1",
-    "name": "Tierkarten mit Trick",
+    "name": "Tierkarten",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
     "saetze": 3,
     "liste": [
      {
-      "v": "Flussnapfschnecke",
-      "r": "Ich klebe mit meiner schleimigen Sohle am Stein. Mach dich klein und drück die Hände fest auf den Boden.",
+      "v": "Flussnapfschnecke:\nIch klebe am Stein. Mach dich klein. Drück die Hände fest auf den Boden.",
+      "r": "",
       "bild": ""
      },
      {
-      "v": "Kriebelmückenlarve",
-      "r": "Ich halte mich mit einer Haftscheibe fest. Stell die Füße zusammen, sie bleiben am Boden kleben. Der Oberkörper darf schwanken.",
+      "v": "Kriebelmückenlarve:\nIch halte mich hinten fest. Stell die Füße zusammen. Oben darfst du wackeln.",
+      "r": "",
       "bild": ""
      },
      {
-      "v": "Köcherfliegenlarve",
-      "r": "Ich baue Steinchen in mein Haus. Sie machen mich schwer. Setz dich hin und halte ein Säckchen auf dem Schoß.",
+      "v": "Köcherfliegenlarve:\nSteinchen machen mich schwer. Setz dich hin. Nimm ein Säckchen auf den Schoß.",
+      "r": "",
       "bild": ""
      },
      {
-      "v": "Strudelwurm",
-      "r": "Ich bin ganz flach. Leg dich flach auf die Matte oder den Boden.",
+      "v": "Strudelwurm:\nIch bin ganz flach. Leg dich flach auf die Matte.",
+      "r": "",
       "bild": ""
      },
      {
-      "v": "Eintagsfliegenlarve unter dem Stein",
-      "r": "Ich wohne unter Steinen. Dort fließt das Wasser langsamer. Kauere dich hinter eine Matte.",
+      "v": "Eintagsfliegenlarve:\nIch bleibe unter Steinen. Dort fließt es langsam. Hock dich hinter eine Kiste.",
+      "r": "",
       "bild": ""
      }
     ]
@@ -425,15 +430,15 @@
     "id": "k2",
     "name": "Spielregeln Stromschnellen",
     "art": "text",
-    "text": "Das Spielfeld ist der Bach. Oben ist die Startlinie der Strömung, unten das Ziel.\nDie Wasserkinder gehen langsam von oben nach unten und halten ein blaues Tuch oder die Arme wie Wellen.\nBerührt das Wasser ein Tier, tippt es nur mit flacher Hand an die Schulter.\nWer einfach steht, geht drei Schritte mit der Strömung.\nWer seinen Trick zeigt, bleibt am Platz.\nNiemand zieht, schiebt oder rennt. Bei „Stopp“ stehen alle still."
+    "text": "Das Spielfeld ist der Bach. Oben beginnt die Strömung, unten ist das Ziel.\nDie Wasserkinder gehen langsam von oben nach unten.\nTrifft das Wasser ein Tier, tippt es nur mit flacher Hand an die Schulter.\nWer einfach steht, geht drei Schritte mit der Strömung.\nWer seinen Trick zeigt, bleibt am Platz.\nNiemand zieht, schiebt oder rennt. Bei „Stopp“ stehen alle still."
    },
    {
     "id": "k3",
     "name": "Satzanfänge für die Trickkarte",
     "art": "karten",
     "gr": "streifen",
-    "stufe": "basis",
-    "saetze": 2,
+    "stufe": "",
+    "saetze": 4,
     "liste": [
      {
       "v": "Ich bleibe im Bach, weil ich …",
@@ -446,7 +451,22 @@
       "bild": ""
      },
      {
-      "v": "Mein Trick ist anders als deiner, weil …",
+      "v": "Mein Trick ist anders, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rätselkarte: Der glatte Bach (erfunden)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Der Bach wird zu einer glatten Rinne ohne Steine. Welche Tricks helfen noch? Welche nicht?",
       "r": "",
       "bild": ""
      }
@@ -456,9 +476,48 @@
     "id": "k4",
     "name": "Tafelbild",
     "art": "text",
-    "text": "So bleiben Bachtiere im Bach\n\nfestkleben: Flussnapfschnecke\nfesthalten: Kriebelmückenlarve\nschwer machen: Köcherfliegenlarve\nflach machen: Strudelwurm\nverstecken: unter Steinen\n\nUnten und am Rand fließt das Wasser langsamer."
+    "text": "So bleiben Bachtiere im Bach\n\nfestkleben: Flussnapfschnecke\nfesthalten: Kriebelmückenlarve\nschwer sein: Köcherfliegenlarve\nflach sein: Strudelwurm\nverstecken: Eintagsfliegenlarve\n\nUnten und am Rand fließt das Wasser langsamer."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der glatte Bach",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar die Rätselkarte und liest sie vor.\nFragt danach: „Welches Tier hat jetzt das größte Problem? Warum?“",
+   "kinder": "Sprechen zu zweit über jeden Trick.\nSagen: „Kleben geht noch“, „Verstecken geht nicht, da sind keine Steine“, „Ein gerader Bach ohne Steine ist schlecht für die Tiere.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Rätselkarte: Der glatte Bach (erfunden)"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Trickkarten fertig sind. Die Kinder prüfen die Tricks an einem veränderten Bach und merken, dass manche am Körper des Tiers hängen und andere an den Steinen."
+  },
+  "dida": {
+   "exemplar": "Die fünf Bachtiere stehen dafür, dass Lebewesen mit ihrem Körper oder ihrem Verhalten zu den Bedingungen ihres Lebensraums passen. Dieselbe Frage, was einem Tier dort hilft, wo es lebt, lässt sich an Ente, Maulwurf oder Eichhörnchen stellen.",
+   "gegenwart": "Viele Kinder haben beim Waten gespürt, wie das Wasser an den Beinen zieht, und am Bach Steine umgedreht. Dass dort winzige Tiere sitzen, die nicht einfach davontreiben, überrascht sie.",
+   "zukunft": "Hier beginnt der Gedanke der Angepasstheit, der in Klasse 3 und 4 an Fischen und anderen Gewässertieren begründet wird. Er trägt auch die spätere Einsicht, dass ein veränderter Bach ohne Steine vielen Arten den Platz nimmt.",
+   "struktur": "Die Strömung drückt das Tier fort. Dagegen helfen Festkleben, Festhalten, Gewicht und ein flacher Körper oder ein Platz, an dem das Wasser langsamer ist, unter Steinen, am Boden und am Rand. Körper und Ort wirken zusammen.",
+   "zugang": "Im Spiel wird die unsichtbare Kraft des Wassers zu anderen Kindern, die vorbeiziehen und antippen. Wer ohne Trick dasteht, muss mitgehen und erlebt das Problem, bevor er eine Lösung bekommt.",
+   "bildung": "Bildungsinhalt ist, dass auch unscheinbare Tiere erstaunlich genau zu ihrem Lebensraum passen. Die Kinder erfahren, dass sie mit dem eigenen Körper etwas ausprobieren und danach erklären können, und dass man beim Spielen aufeinander achtet.",
+   "reduktion": "Aus den vielen Anpassungen sind fünf gewählt, die man mit dem Körper darstellen kann. Haken, Saugnäpfe, das Wandern gegen die Strömung und der Flug flussaufwärts bleiben weg. Das Antippen ersetzt den Wasserdruck nur als Zeichen, denn das echte Wasser drückt ständig.",
+   "lernaufgabe": "„Du bist ein winziges Tier im schnellen Bach. Was tust du, damit du nicht fortgespült wirst? Zeige deinen Trick und erkläre ihn.“ Die Frage lässt eigene Ideen zu, die Tierkarte bietet danach eine geprüfte Lösung an, und die Trickkarte verlangt die Erklärung in eigenen Worten.",
+   "methodik": "Die Runde ohne Trick steht vor dem Lesen, damit die Kinder wissen, wofür sie die Karte brauchen. Jedes Paar übt nur einen Trick heimlich, so haben die Zuschauenden in der zweiten Runde etwas zu erraten und zu benennen. Ein Arbeitsblatt allein könnte Bilder zuordnen lassen, aber nicht zeigen, warum ein flacher Körper am Boden bleibt.",
+   "diff": "Alle spielen beide Rollen und gestalten eine Trickkarte. Basis macht die Haltung nach der Karte nach und ergänzt einen Satz. Erweitert begründet den Wohnplatz und beantwortet die Sternaufgabe. Wer die Karte nicht erlesen kann, bekommt sie vorgelesen, die Haltung bleibt Aufgabe des Paares.",
+   "schwierig": "Das Spiel wird zum Fangen: bei „Stopp“ anhalten, Wasserkinder gehen nur und tippen sacht. Kinder meinen, die Tiere halten sich mit Händen fest: am Bild der Sohle oder Haftscheibe erklären, dass sie andere Körperteile haben. In der Reflexion heißt es „weil es stark ist“: nach dem Ort und der Körperform fragen.",
+   "momente": "In der zweiten Runde: Wählt ein Kind von sich aus den Platz hinter einer Kiste? Beim Raten: Nennt es den Trick oder nur das Tier? Auf der Trickkarte: Ist im Bild zu sehen, woran sich das Tier hält, und passt der „weil“-Satz dazu?"
+  }
  },
  "blaetter": [
   {
@@ -496,9 +555,9 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Vergleiche: Ein anderes Tier macht es so: …",
+     "anw": "Warum ist dein Platz im Bach gut? Denk an das Wasser.",
      "niveau": 3,
-     "loesung": "Die Schnecke klebt, der Wurm ist flach. Unten ist das Wasser langsam.",
+     "loesung": "Zum Beispiel: Unten am Stein fließt das Wasser langsamer. Darum drückt es dort weniger.",
      "z": 2,
      "lin": "2"
     }

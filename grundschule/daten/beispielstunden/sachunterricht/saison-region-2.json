@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "An der Wintertomate die Bedeutung eines nachhaltigen Lebensstils beschreiben und eine Entscheidung begründet abwägen",
+  "grobziel": "An der Wintertomate Zielkonflikte beim Einkaufen diskutieren und eine eigene Entscheidung begründet abwägen",
   "grobMeta": {
    "th": [
     "sach",
     "sozial"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "Bedeutung eines nachhaltigen Lebensstils beschreiben"
+    "id": "th26-s-26",
+    "t": "Zielkonflikte und Spannungen diskutieren"
    }
   },
   "kinderziel": "Heute findest du heraus, was eine Tomate im Winter außer Geld kostet.",
@@ -34,7 +34,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Zeigen der Menge oder des Zeichens",
-     "erw": "mit dem Vergleich von Gewächshaus und Freiland oder einer zweiten Perspektive vom Profistreifen"
+     "erw": "mit dem Vergleich oder Urteil vom Profistreifen"
     }
    },
    {
@@ -52,7 +52,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit dem Zeichen und den zwei unterstrichenen Sätzen",
+     "basis": "mit dem Zeichen und zwei unterstrichenen Sätzen",
      "erw": "frei und mit Antwort auf eine Rückfrage"
     }
    },
@@ -96,7 +96,7 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg",
+    "phase": "Einstieg: Fragen an eine Tomate",
     "min": 10,
     "soz": [
      "kl"
@@ -106,16 +106,18 @@
      "Stummer Impuls",
      "Brainstorming"
     ],
-    "tz": [],
-    "lehrer": "Legt eine frische Tomate und ein Kalenderblatt „Januar“ in die Mitte und wartet.\nSagt: „Du darfst der Tomate Fragen stellen.“ Schreibt jede Frage auf einen Zettel.\nOrdnet die Zettel mit den Kindern vier Haufen zu: Klima, Wasser, Ernte, Was kann ich tun. Was nicht passt, kommt auf den Parkplatz an der Tafel.\nNennt die Leitfrage: Was kostet eine Tomate im Winter wirklich, außer Geld?",
-    "kinder": "Betrachten Tomate und Januar.\nFragen etwa: „Wo bist du gewachsen?“ „War dir nicht kalt?“ „Wer hat dich gepflückt?“ „Sollen wir dich kaufen?“\nOrdnen die Zettel den Haufen zu.\nSagen die Leitfrage in eigenen Worten.",
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt eine frische Tomate, in einen Wollschal gewickelt, in die Mitte und wartet. Sagt dann nur: „Es ist Januar.“\nSagt: „Du darfst der Tomate Fragen stellen.“ Schreibt jede Frage auf einen Zettel.\nOrdnet die Zettel mit den Kindern unter vier Schilder: Klima, Wasser, Ernte, Was kann ich tun. Was nicht passt, kommt an den Parkplatz der Tafel.\nNennt das Ziel: „Ihr findet heraus, was eine Tomate im Winter außer Geld kostet, und entscheidet dann selbst.“",
+    "kinder": "Betrachten die Tomate im Schal.\nFragen etwa: „Wo bist du gewachsen?“ „War dir nicht kalt?“ „Wer hat dich gepflückt?“ „Sollen wir dich kaufen?“\nOrdnen die Zettel den Schildern zu.\nSagen die Leitfrage in eigenen Worten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Tomate, 1 Kalenderblatt Januar, Zettel, 4 Schilder"
+      "name": "1 Tomate, 1 Wollschal, Zettel, 4 Schilder"
      }
     ],
-    "kommentar": "Die Fragen der Kinder werden zu den vier Forschungsaufträgen. So weiß jede Gruppe, wessen Frage sie beantwortet."
+    "kommentar": "Die Kinder formulieren die vier Forschungsfragen mit. Jede Gruppe weiß dadurch, wessen Frage sie beantwortet, und hört später auf die anderen Antworten."
    },
    {
     "phase": "Expertenrunde",
@@ -131,16 +133,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet 8 Expertengruppen zu 3 Kindern, je zwei zu einer Frage, und teilt die Karten aus. Ein Kind jeder Gruppe nimmt die Rolle Zeiger (Basis), eines Vorleser, eines Prüfer.\nSagt: „Am Ende kann jedes Kind zwei Dinge erklären, ohne abzulesen.“\nZeigt den Gruppen mit Zahlen die Mengen: Mehlpackungen bei Klima, Eimerbild bei Wasser.\nFragt beim Herumgehen: „Was ist CO₂?“ „Woher kommt das Wasser in Almería?“ Gibt schnellen Gruppen den Streifen mit Stern.",
-    "kinder": "Lesen die Karte Satz für Satz, klären Wörter zu dritt.\nWählen zwei Sätze, die sie erzählen wollen, und unterstreichen sie.\nÜben reihum: Jedes Kind erklärt, die anderen haken ab.\nBearbeiten den Profistreifen oder malen ihr Zeichen auf einen Zettel.",
+    "lehrer": "Bildet 8 Expertengruppen zu 3 Kindern, je zwei zu einer Frage, und gibt jedem Kind seine Expertenkarte und seine Zeichenkarte.\nVerteilt in jeder Gruppe die Aufgaben Vorlesen, Zeigen und Prüfen.\nSagt: „Am Ende kann jedes Kind zwei Dinge erklären, ohne abzulesen.“\nStellt zu Klima die Mehlpackungen und das Glas, zu Wasser das Eimerbild auf den Tisch.\nFragt beim Herumgehen: „Was ist CO₂?“ „Was fehlt den Menschen in Almería?“",
+    "kinder": "Lesen die Karte Satz für Satz und klären Wörter zu dritt.\nWählen zwei Sätze, die sie erzählen wollen, und unterstreichen sie.\nÜben reihum: Ein Kind erklärt, die anderen prüfen an der Karte.\nWer fertig ist, bearbeitet den Profistreifen.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     },
+     {
       "typ": "frei",
-      "name": "Gegenstände: 9 Mehlpackungen (oder Bilder davon), 35 g Mehl im Glas"
+      "name": "9 Packungen Mehl (oder Bilder), 1 Glas mit 35 g Mehl, Bild von 9 Eimern"
      },
      {
       "typ": "werkz",
@@ -148,19 +155,29 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die vier Gesichtspunkte sind zu viel für ein Kind auf einmal. Jede Gruppe wird für einen zuständig und kann ihn danach weitergeben, was die Verantwortung für alle erhöht.",
+    "kommentar": "Vier Gesichtspunkte sind zu viel für ein Kind auf einmal. Die Zweitgruppe zur selben Frage und das Üben ohne Karte sichern, dass später in jeder Stammgruppe jemand wirklich erklären kann.",
     "auftrag": [
      "20 Minuten",
      "Lest eure Karte, sucht zwei wichtige Sätze und übt sie zu erklären.",
-     "Zu dritt",
-     "Mengen zum Zeigen, Wörterkasten an der Tafel",
+     "Zu dritt: Vorlesen, Zeigen, Prüfen",
+     "Mengen zum Zeigen, Wörter an der Tafel",
      "Fertig, wenn jedes Kind beide Sätze ohne Karte sagen kann.",
-     "Die Gruppe hört zu: verstanden oder noch einmal.",
+     "Die Gruppe prüft an der Karte: stimmt oder noch einmal.",
      "Expertenkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Karte mit der Gruppe, übt zwei unterstrichene Sätze und zeigt dazu Menge oder Zeichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht oder urteilt zusätzlich mit dem Profistreifen und bereitet eine Antwort auf Rückfragen vor."
+     }
     ]
    },
    {
-    "phase": "Bewegungspause",
+    "phase": "Bewegungspause: Tomate wächst",
     "min": 4,
     "soz": [
      "kl"
@@ -170,13 +187,13 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Spielt „Tomate wächst“: „Kälte: macht euch klein. Sonne: wachst. Gießen: schüttelt die Blätter. Ernte: pflückt.“",
+    "lehrer": "Spricht und macht vor: „Kälte: macht euch klein. Sonne: wachst. Gießen: schüttelt die Blätter. Ernte: pflückt.“",
     "kinder": "Kauern, strecken sich, schütteln die Hände, pflücken.",
     "medien": [],
     "kommentar": "Nach dem Lesen brauchen die Kinder Bewegung, bevor sie in neuen Gruppen reden."
    },
    {
-    "phase": "Stammgruppen",
+    "phase": "Stammgruppen: Vier Berichte",
     "min": 18,
     "soz": [
      "ga"
@@ -191,12 +208,17 @@
      2,
      4
     ],
-    "lehrer": "Bildet 6 Stammgruppen mit je einem Kind aus jeder Frage.\nLegt die Reihenfolge fest: Klima, Wasser, Ernte, Was kann ich tun. Je Kind 3 Minuten: 2 erklären, 1 Rückfrage.\nHört bei den Gruppen zu und hilft nur mit Fragen: „Kannst du es mit deinem Zeichen zeigen?“\nGibt danach 4 Minuten: Jedes Kind schreibt einen Grund auf einen Zettel.",
-    "kinder": "Zeigen ihr Zeichen (Wärmflasche, Wasserflasche, Handschuh, Einkaufszettel) und erzählen.\nStellen eine Rückfrage, zum Beispiel „Ist bio dann egal?“\nSchreiben etwa: „Das Heizen macht viel CO₂.“ „Erntehelfer bekommen oft wenig Geld.“\nWer fertig ist, schreibt einen zweiten Zettel.",
+    "lehrer": "Bildet 6 Stammgruppen mit je einem Kind aus jeder Frage.\nLegt die Reihenfolge fest: Klima, Wasser, Ernte, Was kann ich tun. Je Kind 3 Minuten: 2 erklären, 1 Rückfrage.\nHilft nur mit Fragen: „Kannst du es mit deinem Zeichen zeigen?“\nGibt danach 4 Minuten: „Schreibe einen Grund auf deinen Zettel. Er darf für Warten oder für die Tomate jetzt sprechen.“",
+    "kinder": "Zeigen ihr Zeichen und erzählen.\nStellen eine Rückfrage, zum Beispiel „Ist bio dann egal?“\nSchreiben etwa: „Das Heizen macht viel CO₂.“ „Mit Sonne geheizt ist es viel besser.“\nWer fertig ist, schreibt einen zweiten Zettel.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     },
+     {
       "typ": "frei",
-      "name": "je Stammgruppe 1 Satz Zeichenkarten (4), Zettel"
+      "name": "24 Zettel"
      },
      {
       "typ": "werkz",
@@ -204,20 +226,20 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Erzählen mit einem Zeichen in der Hand entlastet vom Ablesen. Durch die Rückfrage muss das Zuhören mehr sein als Warten.",
+    "kommentar": "Das Zeichen in der Hand zeigt, wer spricht, und ersetzt das Blatt zum Ablesen. Die Pflicht zur Rückfrage macht aus dem Zuhören eine eigene Aufgabe.",
     "auftrag": [
-     "12 Minuten erklären, 4 Minuten schreiben",
+     "16 Minuten",
      "Berichte zu deiner Frage und schreibe danach einen Grund auf.",
      "In der Vierergruppe, jede Frage einmal",
      "Zeichenkarte, Expertenkarte zum Nachsehen",
      "Fertig, wenn alle vier berichtet haben und dein Zettel fertig ist.",
-     "Lies deinen Zettel der Gruppe vor: Stimmt er zum Bericht?",
-     "Grundzettel"
+     "Lies deinen Zettel vor: Passt er zum Bericht?",
+     "Zettel mit einem Grund"
     ]
    },
    {
     "phase": "Tomatenwaage",
-    "min": 18,
+    "min": 16,
     "soz": [
      "kl"
     ],
@@ -230,21 +252,27 @@
      3,
      4
     ],
-    "lehrer": "Zeichnet eine Waage mit zwei Schalen: „spricht für jetzt kaufen“ und „spricht für Warten“.\nBittet Gruppe für Gruppe, ihre Zettel in eine Schale zu heften, und lässt sie begründen.\nFragt: „Wiegen alle Gründe gleich schwer?“ „Was spricht trotzdem für die Tomate jetzt?“\nLässt abstimmen: Wintertomate kaufen, auf den Sommer warten oder etwas anderes nehmen? Fragt nach dem Grund und nach Alternativen.",
-    "kinder": "Heften ihre Zettel und lesen sie vor.\nSagen etwa: „Die Heizung wiegt schwer.“ „Ich habe Lust auf Tomate, das zählt auch.“\nÜberlegen: „Lageräpfel oder Birnen wachsen bei uns und sind im Winter da.“\nStimmen mit Meldung ab und begründen mit zwei Gesichtspunkten.",
+    "lehrer": "Zeichnet eine Waage mit zwei Schalen: „spricht fürs Warten“ und „spricht für jetzt kaufen“.\nRuft Frage für Frage auf: Die Kinder kleben ihre Zettel in eine Schale, zwei lesen vor. Gleiche Gründe werden übereinander geklebt.\nFragt: „Wiegen alle Gründe gleich schwer?“ „Was spricht trotzdem für die Tomate jetzt?“ „Was könnte man stattdessen essen?“\nLässt offen, wie die Waage ausgeht.",
+    "kinder": "Kleben ihre Zettel und lesen sie vor.\nSagen etwa: „Die Heizung wiegt schwer.“ „Ich habe Lust auf Tomate, das zählt auch.“\nÜberlegen: „Lageräpfel oder Birnen wachsen bei uns und sind im Winter da.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Tomatenwaage"
+     },
+     {
       "typ": "frei",
-      "name": "Tafel mit Waage, Zettel, Magnete"
+      "name": "Tafel, Klebeband"
      }
     ],
-    "kommentar": "Die Waage hält Gründe nebeneinander, statt eine richtige Antwort vorzugeben. Dass ein Wunsch auch ein Gewicht ist, macht das Abwägen ehrlich."
+    "kommentar": "Die Waage hält Gründe aus verschiedenen Fragen nebeneinander, statt eine Antwort vorzugeben. Erst beim Gewichten wird sichtbar, dass Zählen der Zettel nicht genügt."
    },
    {
-    "phase": "Sicherung im Heft",
+    "phase": "Meine Entscheidung im Heft",
     "min": 12,
     "soz": [
-     "ea"
+     "ea",
+     "pa"
     ],
     "ort": "am Platz",
     "methoden": [
@@ -254,15 +282,20 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt an der Tafel das Muster: kleine Waage, darunter „Ich würde … , weil … und weil …“.\nSagt: „Nimm zwei Gründe aus verschiedenen Fragen.“\nGeht herum und fragt: „Ist das ein Grund zum Klima, zum Wasser, zu den Menschen?“",
-    "kinder": "Zeichnen die Waage und schreiben ihre Entscheidung.\nSchreiben zum Beispiel „Ich würde warten, weil das Heizen viel CO₂ macht und weil die Tomate viel Wasser braucht.“\nLesen dem Partnerkind vor, das die zwei verschiedenen Fragen benennt. Wer fertig ist, ergänzt, was man stattdessen essen kann.",
+    "lehrer": "Schreibt das Muster an: „Ich würde …, weil … und weil …“\nSagt: „Nimm zwei Gründe aus verschiedenen Fragen. Deine Entscheidung darf anders sein als die deines Nachbarn.“\nGeht herum und fragt: „Ist das ein Grund zum Klima, zum Wasser oder zu den Menschen?“",
+    "kinder": "Zeichnen eine kleine Waage und schreiben ihre Entscheidung.\nSchreiben zum Beispiel: „Ich würde warten, weil das Heizen viel CO₂ macht und weil die Tomate viel Wasser braucht.“\nLesen dem Partnerkind vor, das die zwei Fragen benennt. Wer fertig ist, schreibt dazu, was dagegen spricht.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Hefte, Tafelbild"
+      "name": "Hefte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Tomatenwaage"
      }
     ],
-    "kommentar": "Jedes Kind entscheidet noch einmal allein, damit die Abstimmung nicht die eigene Überlegung ersetzt.",
+    "kommentar": "Jedes Kind entscheidet allein, bevor die Klasse abstimmt. So übernimmt niemand die Mehrheit, ohne selbst abgewogen zu haben.",
     "auftrag": [
      "12 Minuten",
      "Schreibe, wie du dich entscheidest, mit zwei Gründen.",
@@ -271,36 +304,46 @@
      "Fertig, wenn zwei Gründe mit „weil“ dastehen.",
      "Das Partnerkind nennt die zwei Fragen, aus denen die Gründe stammen.",
      "Hefteintrag „Tomate im Winter“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt das Satzmuster mit zwei Zetteln, die schon an der Waage kleben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich einen Gegengrund und was man im Winter stattdessen essen kann."
+     }
     ]
    },
    {
-    "phase": "Reflexion",
-    "min": 8,
+    "phase": "Reflexion: Abstimmen und zurückschauen",
+    "min": 10,
     "soz": [
      "kl"
     ],
     "ort": "Sitzkreis",
     "methoden": [
-     "Kreisgespräch",
+     "Blitzlicht",
      "Zielscheibe"
     ],
     "tz": [
      2,
      3
     ],
-    "lehrer": "Legt die Tomate wieder in die Mitte: „Was weißt du jetzt über sie, das du am Anfang nicht wusstest?“\nFragt: „Wessen Bericht hat deine Meinung verändert oder bestärkt?“\nLässt auf der Zielscheibe punkten: „Ich konnte meine Frage erklären“ und „Ich habe den anderen gut zugehört“.\nSagt: „Was zu Hause gekauft wird, entscheiden eure Familien. Ihr könnt nach der Herkunft fragen.“",
-    "kinder": "Nennen eine neue Erkenntnis.\nAntworten etwa: „Bei Wasser, das hätte ich nicht gedacht.“\nKleben zwei Punkte.\nÜberlegen, was sie beim nächsten Einkauf nachsehen wollen.",
+    "lehrer": "Lässt abstimmen: kaufen, auf den Sommer warten oder etwas anderes nehmen. Zwei Kinder begründen.\nLegt die Tomate wieder in die Mitte: „Was weißt du jetzt über sie, das du am Anfang nicht wusstest?“\nLässt auf der Zielscheibe punkten: „Ich konnte meine Frage erklären“ und „Ich habe den anderen gut zugehört“.\nSagt: „Was zu Hause gekauft wird, entscheiden eure Familien.“",
+    "kinder": "Heben die Hand zu einer Wahl und begründen mit zwei Gründen.\nNennen eine neue Erkenntnis, etwa: „Dass sie so viel Wasser braucht, hätte ich nicht gedacht.“\nKleben zwei Punkte.",
     "medien": [
      {
       "typ": "frei",
       "name": "Zielscheibe mit zwei Feldern, 48 Klebepunkte"
      }
     ],
-    "kommentar": "Die Rückschau verbindet Inhalt und Zusammenarbeit, denn beides entscheidet beim Gruppenpuzzle über den Lernerfolg."
+    "kommentar": "Die Abstimmung zeigt, dass gleiches Wissen zu verschiedenen Entscheidungen führen kann. Die zweite Frage der Zielscheibe macht das Zuhören zum Thema, von dem beim Gruppenpuzzle alle abhängen."
    }
   ],
-  "material": "Je Kind: 1 Expertenkarte aus Blatt 1 (8 Gruppen zu 3, je Frage 6 Kopien, vorher zerschneiden), Bleistift, Buntstift, Heft, 2 Zettel\nJe Stammgruppe (6): 4 Zeichenkarten (Wärmflasche, Wasserflasche, Arbeitshandschuh, Einkaufszettel, groß gezeichnet)\nMitte: 1 Tomate, 1 Kalenderblatt Januar, je 1 Wärmflasche, Wasserflasche, Arbeitshandschuh und Einkaufszettel zum Zeigen, 4 Schilder Klima, Wasser, Ernte, Was kann ich tun\nMengen: 9 Packungen Mehl zu 1 kg (oder 9 gezeichnete), 1 Glas mit 35 g Mehl (vorher abwiegen), Bild von 9 Zehn-Liter-Eimern\nLehrkraft: Tafel mit Waage, Zielscheibe, Klebepunkte, Magnete, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Ob eine Wahl gut ist, hängt von mehreren Dingen ab. Den Saisonkalender ablesen ist Thema der anderen Beispielstunde.\n– Keine Familie und kein Land wird schlechtgemacht, keine Elendsbilder. Die Arbeitsbedingungen gelten für manche, nicht für alle Höfe und alle Helfer.\n– Die Kilogramm CO₂ sind ein Gewicht eines unsichtbaren Gases. Die Mehlpackungen zeigen nur, wie viel schwerer 9,3 kg als 35 g sind.\n– Die Zahlen stammen aus einem Buch für Erwachsene und gelten für die dort betrachteten Bedingungen, nicht für jede einzelne Tomate.\nZuordnung an der Waage (erwartet)\n– Für Warten: Heizung im Gewächshaus, viel Wasser in trockenen Gegenden, wenig Lohn für manche Erntehelfer.\n– Für jetzt kaufen: Ich habe Lust darauf. Alles auf einmal geht oft nicht. Ein Gewächshaus mit Sonne oder Wind ist fast so klimafreundlich wie Freiland.\n– Etwas anderes: gelagerte Äpfel oder Birnen von hier.\nDifferenzierung\n– Basis: Rolle Zeiger mit Zeichenkarte und Mengen zum Anfassen, zwei markierte Sätze, Satzmuster.\n– Erweitert: Profistreifen der Karte, Antwort auf Rückfragen, Gegengrund im Heft. Alle berichten in der Stammgruppe.\nSprache\n– CO₂, Gewächshaus, Freiland, Saisonkraft, regional mit Bild an die Tafel.\nSicherheit\n– Die Tomate wird nur angeschaut. Wird gekostet, Hände waschen, Tomate waschen und Allergien erfragen.\nWenn die Zeit knapp wird\n– Zettel weglassen, Gründe nur an die Waage sagen. Im Heft reicht ein Satz mit zwei Gründen.",
+  "material": "Je Kind: 1 Expertenkarte (Blatt „Fachleute für die Tomate“ sechsmal), 1 Zeichenkarte, 1 Zettel, Stifte, Heft\n24 Zettel als Vorrat für zweite Zettel, Klebeband\n1 Tomate, 1 Wollschal, 4 Schilder Klima, Wasser, Ernte, Was kann ich tun\n9 Packungen Mehl zu 1 kg (oder gezeichnet), 1 Glas mit 35 g Mehl, Bild von 9 Eimern\nZielscheibe, 48 Klebepunkte",
+  "notizen": "Plan B\n– Zeit knapp: keine Zettel, die Gründe nur an die Waage sagen. Im Heft reicht ein Satz mit zwei Gründen.\n– Ein Kind fehlt: In der Stammgruppe liest ein anderes dessen Karte vor.\nZahlen richtig lesen\n– Die Mehlpackungen zeigen nur, wie viel mehr 9,3 kg als 35 g sind. CO₂ ist ein Gas, kein Pulver.\n– Die Zahlen stammen aus einem Buch für Erwachsene und gelten für die dort betrachteten Bedingungen.\nOrganisation und Umgang\n– Kein Land und keine Familie wird schlechtgemacht. Die Arbeitsbedingungen gelten für manche Betriebe, nicht für alle.\n– Die Tomate wird nur angeschaut.",
   "sachanalyse": "Tomate und Klima\n– Geerntet wird in Deutschland im Freien etwa von Mitte Juli bis in den Herbst [[boese20 50]]\n– Entscheidend fürs Klima ist die Heizung im Gewächshaus: etwa 9,3 kg CO₂ je Kilogramm Tomaten aus dem beheizten Treibhaus, 35 g aus dem Freiland [[boese20 51]]\n– Bio-Tomaten aus dem beheizten Treibhaus schneiden kaum besser ab [[boese20 51]]\nWasser und Menschen\n– Ein Kilogramm Tomaten braucht im Durchschnitt 88 Liter Wasser [[boese20 51]]\n– Im trockenen Almería ist der Grundwasserspiegel stark gesunken [[boese20 51]]\n– Viele Saisonkräfte arbeiten bei der Ernte für wenig Geld [[boese20 51–52]]\n– Manche leben in notdürftigen Unterkünften ohne Wasser und Strom [[boese20 52]]\nHandeln\n– Man kann im Winter auf frische Tomaten verzichten und im Sommer auf der Packung nach dem Anbaugebiet sehen; Bio schützt Böden und Grundwasser [[boese20 53]]\n– Frost, Nässe, Hagel oder Sturm machen den Anbau unsicher, Erzeuger müssen oft schnell reagieren [[laf 75]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Obst und Gemüse zu verschiedenen Zeiten reif werden. Dass Heizen, Wasser und Arbeit hinter einer Frucht stehen, ist vielen neu. Kurze Sachtexte lesen sie mit Hilfe. Arbeiten in wechselnden Gruppen sollte vorher kurz erklärt werden.",
   "lv": {
@@ -348,19 +391,19 @@
    ],
    "kons": [
     {
-     "t": "Zeichenkarten und Mengen zum Zeigen, feste Rollen in der Expertengruppe",
+     "t": "Zeichenkarten, Mengen zum Zeigen und Satzmuster für Kinder mit Unterstützungsbedarf",
      "art": "diff"
     },
     {
-     "t": "Profistreifen für schnellere Kinder",
+     "t": "Profistreifen und Gegengrund für schnellere Kinder",
      "art": "diff"
     },
     {
-     "t": "Fachwörter mit Bild an der Tafel",
+     "t": "Fachwörter an der Tafel erklären",
      "art": "sprache"
     },
     {
-     "t": "Gruppenzettel vorab festlegen, damit die Stammgruppen ohne Suchen entstehen",
+     "t": "Gruppen vorab festlegen, damit die Stammgruppen ohne Suchen entstehen",
      "art": "orga"
     }
    ],
@@ -372,7 +415,102 @@
    "Der Schüler kann in der Stammgruppe mit einem Zeichen in der Hand verständlich den Bericht zur eigenen Frage vortragen.",
    "Der Schüler kann an der Tomatenwaage und im Heft mit zwei Gründen aus verschiedenen Fragen eine Entscheidung zur Wintertomate begründen.",
    "Der Schüler kann an den Berichten und der Waage sachlich richtig Heizen, Wasserverbrauch und Erntearbeit als Folgen der Wintertomate beschreiben."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Waage im Juli",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Tafelbild entwickeln"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Nimmt der Tomate den Schal ab und sagt: „Jetzt ist Juli. Die Tomate kommt jetzt vom Feld in der Nähe.“\nFragt: „Welche Zettel dürfen von der Waage? Welche bleiben?“\nLässt jedes Umhängen begründen und fragt zum Schluss: „Ist im Juli alles gut?“",
+   "kinder": "Nehmen die Zettel zum Heizen ab: „Draußen wird nicht geheizt.“\nLassen die Zettel zum Wasser und zur Ernte hängen: „Gießen und pflücken muss man trotzdem.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Tomate ohne Schal, Waage von der Tafel"
+    }
+   ],
+   "kommentar": "Dieselbe Waage mit anderem Monat zeigt, welche Gründe von der Jahreszeit abhängen und welche nicht. Lohnt sich, wenn die Berichte zügig liefen."
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Fachleute für die Tomate“ sechsmal drucken und entlang der Scherenlinien zerschneiden, Zeichenkarten drucken",
+    "tage": 2
+   },
+   {
+    "t": "Stammgruppen und Expertengruppen auf einer Liste festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Eine Tomate kaufen, 35 g Mehl in ein Glas wiegen, 9 Mehlpackungen leihen oder zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Ein Bild von 9 Zehn-Liter-Eimern zeichnen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Klima",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 4h12v8h-4v4l12 6q4 2 4 8v26q0 4-4 4H18q-4 0-4-4V30q0-6 4-8l12-6v-4h-4z'/><path d='M22 34l8 6 8-6 6 4M22 46l8 6 8-6 6 4'/></svg>"
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 4h12v10l8 10v30q0 6-6 6H24q-6 0-6-6V24l8-10z'/><path d='M18 34h28'/></svg>"
+     },
+     {
+      "v": "Ernte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 60V42L8 30q-2-5 3-6l9 8V10q0-5 4-5t4 5v18-22q0-5 4-5t4 5v22-18q0-5 4-5t4 5v20-12q0-5 4-5t4 5v26q0 10-6 16v11z'/><path d='M18 50h30'/></svg>"
+     },
+     {
+      "v": "Was tun?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4h40v56l-7-5-6 5-7-5-7 5-6-5-7 5z'/><path d='M20 18h24M20 28h24M20 38h16'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Tomatenwaage",
+    "art": "text",
+    "text": "Was kostet eine Tomate im Winter außer Geld?\n\nspricht fürs Warten                    spricht für jetzt kaufen\n(Zettel)                                             (Zettel)\n\nErwartet fürs Warten: Heizen im Gewächshaus, viel Wasser in trockenen Gegenden, wenig Lohn für manche Erntehelfer.\nErwartet für jetzt: Ich habe Lust darauf. Alles auf einmal geht oft nicht. Mit Sonne oder Wind geheizt ist ein Gewächshaus fast so gut wie Freiland.\nStattdessen: Äpfel oder Birnen aus dem Lager.\n\nSatzmuster: Ich würde …, weil … und weil …\n\nWörter: CO₂, Gewächshaus, Freiland, Saisonkraft, regional"
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Wintertomate steht für Lebensmittel, hinter denen Heizung, Wasser und Arbeit verborgen sind, die man der Ware nicht ansieht. An einer einzigen Frucht lassen sich vier Fragen stellen, die bei Erdbeeren, Gurken oder Blumen wiederkehren.",
+   "gegenwart": "Tomaten liegen das ganze Jahr auf dem Teller, in der Pausendose oder auf dem Brot. Dass im Januar ein beheiztes Haus oder ein weiter Weg dahintersteht, ist für die meisten Kinder neu.",
+   "zukunft": "Wer einmal mehrere Folgen nebeneinandergehalten hat, kann später auch Streitfragen zu Energie oder Verkehr in Gesichtspunkte zerlegen. Die Arbeit in Experten- und Stammgruppen bereitet darauf vor, Wissen für andere aufzubereiten.",
+   "struktur": "Die Jahreszeit bestimmt, ob Tomaten hier draußen reifen. Fehlt die Wärme, wird geheizt oder aus dem Süden geholt, und daran hängen CO₂, Wasser und Erntearbeit. Die Gründe ziehen nicht alle in dieselbe Richtung, deshalb braucht es eine Abwägung statt einer Regel.",
+   "zugang": "Eine Tomate, der man Fragen stellen darf, erlaubt auch Kindern ohne Vorwissen einen Beitrag. Mehlpackungen und Eimer machen Mengen begreifbar, die als Zahl nichts sagen, und die Zeichen geben jedem Bericht einen Gegenstand.",
+   "bildung": "Bildungsinhalt ist, dass ein niedriger Preis nicht alle Kosten zeigt und Menschen anderswo davon betroffen sein können. Die Kinder erleben, dass ihr Bericht für die Gruppe gebraucht wird und dass sie zu einer offenen Frage eine eigene Haltung begründen dürfen.",
+   "reduktion": "Aus der Vielfalt rund um die Tomate bleiben Heizen, Wasser, Erntearbeit und eigenes Handeln. Sorten, Anbau, Verarbeitung und Preise fehlen. „Fast 9 Eimer“ und „mehr als 9 Kilogramm“ runden die Buchwerte, ohne die Größenordnung zu ändern.",
+   "lernaufgabe": "„Was kostet eine Tomate im Winter außer Geld, und was würdest du tun?“ Die erste Teilfrage zwingt zum Zusammentragen von vier Antworten, die kein Kind allein hat. Die zweite lässt sich nur mit eigenen Gewichten beantworten und hat keine Musterlösung.",
+   "methodik": "Das Gruppenpuzzle ersetzt den Lehrervortrag, weil jedes Kind dann einen Teil erklären muss. Gewogen wird erst, wenn alle vier Berichte gehört sind, und abgestimmt erst nach dem eigenen Heftsatz. Ein Film über Gewächshäuser läge nahe, gäbe aber Bilder und Urteil gleich mit.",
+   "diff": "Alle lesen eine Karte, berichten und entscheiden. Basis übt zwei unterstrichene Sätze mit Zeichen und Menge und nutzt im Heft das Satzmuster. Erweitert bearbeitet den Profistreifen und schreibt einen Gegengrund. Wer in der Expertengruppe nach der ersten Runde noch abliest, bekommt nur einen Satz zum Merken.",
+   "schwierig": "Die Gruppen lesen nur vor und erklären nicht: Karte umdrehen lassen und nach dem Zeichen erzählen. CO₂ wird mit Rauch oder Schmutz verwechselt: als unsichtbares Gas benennen, das die Erde erwärmt. „Wer Wintertomaten kauft, ist böse“: fragen, was trotzdem für die Tomate spricht.",
+   "momente": "In der Expertenrunde zeigt das Üben ohne Karte, ob ein Kind die Angabe nur vorliest. Beim Aufkleben wird sichtbar, ob es einen Grund der richtigen Schale zuordnen kann. Der Heftsatz zeigt, ob zwei verschiedene Gesichtspunkte verbunden werden oder derselbe zweimal gesagt wird."
+  }
  },
  "blaetter": [
   {
@@ -412,7 +550,7 @@
     },
     {
      "titel": "★ Profistreifen Wasser",
-     "text": "Was ist schwierig, wenn viel Wasser aus einer trockenen Gegend kommt?\nWas schützt Bio? Hilft Bio auch dem Klima? Frag später das Klima-Kind.",
+     "text": "Du wohnst in Almería. Dein Wasser kommt aus der Tiefe und wird immer weniger.\nWas würdest du den Menschen sagen, die im Winter Tomaten kaufen?",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
@@ -422,7 +560,7 @@
     },
     {
      "titel": "Karte Ernte · Dein Zeichen: Arbeitshandschuh",
-     "text": "Tomaten müssen **geerntet** werden.\nDabei helfen viele **Saisonkräfte**. Sie arbeiten nur in der Erntezeit.\nViele bekommen wenig Geld.\nManche wohnen in einfachen Unterkünften ohne Wasser und Strom.\nAnbauen ist auch riskant: Frost, Nässe, Hagel oder Sturm können die Ernte bedrohen.",
+     "text": "Tomaten müssen **geerntet** werden.\nDabei helfen viele **Saisonkräfte**. Sie arbeiten nur in der Erntezeit.\nViele bekommen wenig Geld.\nManche wohnen in sehr einfachen Unterkünften ohne Wasser und Strom. Das ist nicht auf allen Höfen so.\nDer Anbau ist auch unsicher: Frost, Nässe, Hagel oder Sturm können die Ernte bedrohen.",
      "stil": "rahmen",
      "align": "links",
      "typ": "kasten"

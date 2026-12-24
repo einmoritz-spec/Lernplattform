@@ -71,7 +71,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit fünf roten und blauen Steinen",
+     "bed": "mit fünf Steinen in Rot und Blau",
      "mass": "passend zum geheimen Schild",
      "inhalt": "den Beutel",
      "op": "packen"
@@ -109,7 +109,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "durch Zeigen auf die Plättchenreihe und das passende Schild",
+     "basis": "durch Zeigen auf die Plättchenreihe und die passende Haltung",
      "erw": "mit der Antwort, ob man nach zehnmal Rot sicher sein kann"
     }
    }
@@ -151,7 +151,7 @@
     "soz": [
      "pa"
     ],
-    "ort": "im Schulhaus",
+    "ort": "Halbkreis",
     "methoden": [
      "Rollenspiel",
      "Partnerinterview"
@@ -214,8 +214,8 @@
      3,
      4
     ],
-    "lehrer": "Gibt jeder Vierergruppe leise ein Schild und fünf rote und fünf blaue Steine: „Packt fünf Steine, die zum Schild passen. Die anderen dürfen nichts sehen.“\nSchickt die Beutel zur Nachbargruppe.\nZeigt das Ziehen: Augen zu, ein Stein, Farbe mit Plättchen in die Reihe legen, Stein zurück, schütteln.\nNach zehn Zügen: „Welches Schild passt? Schaut dann in den Beutel.“",
-    "kinder": "Zählen die fünf Steine in den Beutel und prüfen noch einmal.\nZiehen zehnmal reihum, legen jede Farbe als Plättchen.\nHalten das vermutete Schild hoch, schauen hinein und vergleichen mit der Reihe.",
+    "lehrer": "Gibt jeder Vierergruppe leise ein Schild und fünf rote und fünf blaue Steine: „Packt fünf Steine, die zum Schild passen. Die anderen dürfen nichts sehen.“\nSchickt die Beutel zur Nachbargruppe.\nZeigt das Ziehen: Augen zu, ein Stein, Farbe mit Plättchen in die Reihe legen, Stein zurück, schütteln.\nNach zehn Zügen: „Was glaubt ihr: Kommt Rot immer, manchmal oder nie? Zeigt es mit der Haltung. Schaut erst dann in den Beutel.“",
+    "kinder": "Zählen die fünf Steine in den Beutel und prüfen noch einmal.\nZiehen zehnmal reihum, legen jede Farbe als Plättchen.\nZeigen gemeinsam ihr Urteil: stehen für immer, hocken für manchmal, sitzen für nie.\nSchauen hinein und vergleichen mit der Reihe.",
     "medien": [
      {
       "typ": "frei",
@@ -233,8 +233,8 @@
      "Packt den Beutel nach dem Schild, dann zieht aus dem Beutel der Nachbarn zehnmal.",
      "Zu viert, jedes Kind hat einen Platz: ziehen, zurücklegen, Plättchen legen, raten",
      "Das eigene Schild verdeckt auf dem Tisch",
-     "Fertig, wenn zehn Plättchen liegen und das Schild geraten ist.",
-     "In den Beutel schauen und Schild vergleichen",
+     "Fertig, wenn zehn Plättchen liegen und ihr eure Haltung gezeigt habt.",
+     "In den Beutel schauen und mit der Haltung vergleichen",
      "Beutelwerkstatt"
     ],
     "teile": [
@@ -293,7 +293,7 @@
      1,
      4
     ],
-    "lehrer": "Hält einen leeren Beutel hoch: „Ich will, dass Rot nie kommt. Was packe ich ein?“ und danach „immer“ und „manchmal“.\nNimmt den Satz vom Anfang: „Ein Hund legt ein Ei“ und fragt: „Wohin gehört er? Gibt es einen Satz, der nie ganz sicher ist?“\nLässt mit Daumen zeigen: „Ich weiß, was in den Beutel muss.“",
+    "lehrer": "Hält einen leeren Beutel hoch: „Ich will, dass Rot nie kommt. Was packe ich ein?“ und danach „immer“ und „manchmal“.\nNimmt den Satz vom Anfang: „Ein Hund legt ein Ei“ und fragt: „Wohin gehört er? Bei welchem Satz wart ihr euch nicht einig?“\nLässt mit Daumen zeigen: „Ich weiß, was in den Beutel muss.“",
     "kinder": "Nennen: „Nur Blau“, „Nur Rot“, „Rot und Blau“.\nOrdnen den Hundesatz bei „nie“ ein.\nZeigen mit dem Daumen.",
     "medien": [
      {
@@ -372,7 +372,7 @@
     "tage": 7
    },
    {
-    "t": "Karten drucken und schneiden, Vorführbeutel mit 4 roten und 1 blauen Stein füllen",
+    "t": "Karten drucken und schneiden. Vorführbeutel mit 4 roten und 1 blauen Stein füllen, drei Klassenbeutel mit 5 roten, mit 3 roten und 2 blauen und mit 5 blauen Steinen",
     "tage": 1
    },
    {
@@ -540,7 +540,7 @@
   "ziele": [
    "Der Schüler kann zu vorgesprochenen Sätzen mit der passenden Haltung „immer“, „manchmal“ oder „nie“ anzeigen.",
    "Der Schüler kann mit dem Partnerkind mit Sprechen und Vormachen einen eigenen Nie-Satz erfinden.",
-   "Der Schüler kann mit fünf roten und blauen Steinen passend zum geheimen Schild den Beutel packen.",
+   "Der Schüler kann mit fünf Steinen in Rot und Blau passend zum geheimen Schild den Beutel packen.",
    "Der Schüler kann nach zehnmal Ziehen mit Zurücklegen mit einem Grund aus den gezogenen Steinen erklären, welches Schild zum Beutel gehören kann."
   ]
  },

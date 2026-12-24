@@ -193,17 +193,21 @@
      3
     ],
     "lehrer": "Verteilt Blatt 1 und die Route.\nSagt: „Ihr geht um 9 Uhr los. Ihr wollt 60 Minuten spielen und 30 Minuten picknicken. Plant, wo und wann.“\nFragt beim Herumgehen: „Wo seid ihr um 13 Uhr?“\nPrüft, ob die Gruppe die Gehzeiten addiert.",
-    "kinder": "Verteilen Aufgaben: Zeitwart, Rechnerin, Schreiber, Prüfer.\nTragen Zeiten ein: 9:00 los, 9:40 Wiese.\nEntscheiden, wo gespielt und gepicknickt wird.\nMarkieren sichere und unsichere Orte.\nPrüfen, ob sie um 12:30 Uhr im Gasthaus sind.",
+    "kinder": "Verteilen die Rollenkarten.\nTragen Zeiten ein: 9:00 los, 9:40 Wiese.\nEntscheiden, wo gespielt und gepicknickt wird.\nMarkieren sichere und unsichere Orte.\nPrüfen, ob sie um 12:30 Uhr im Gasthaus sind.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Unser Wandertag"
+      "ref": "b1"
      },
      {
       "typ": "karten",
       "ref": "k5",
       "name": "Route und Vorhersage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Rollenkarten"
      },
      {
       "typ": "frei",
@@ -281,6 +285,11 @@
      {
       "typ": "frei",
       "name": "Plan aus der Phase davor"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Rollenkarten"
      }
     ],
     "kommentar": "Die Karten zwingen zum Umplanen. Eine schnelle Antwort muss eine Regel nennen.",
@@ -386,8 +395,8 @@
     ]
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Route, 4 Kopien Blatt 1, 1 Regelkartensatz, 1 Satz Ereigniskarten, 1 Dreierstreifen, grüner und roter Stift\nJe Kind: 1 Blatt 2, Bleistift\nTafel mit Zeitstrahl von 9 bis 15 Uhr, Magnete",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Vorhersage hilft beim Planen. Bei Gewitter gibt es klare Regeln, wann man wohin geht.\n– Route, Orte und Zeiten sind erfunden. Ein echter Wandertag wird nach den Vorgaben der Schule entschieden.\n– Es gibt mehrere gute Pläne. Wichtig ist: ab 12:30 Uhr in oder an einem Haus.\nDifferenzierung\n– Basis: Dreierstreifen, Zeiten eintragen, Regelkarten, Sätze auswählen.\n– Erweitert: Umkehr oder Weitergehen je Ort, eigene Regeln mit Grund.\nSicherheit und Schutz\n– Kinder mit Angst vor Gewitter dürfen die Karten ohne Vorlesen ansehen und Schutzorte nennen. Kein Schreckensbericht über Unfälle.\nWenn die Zeit knapp wird\n– Jede Gruppe zieht nur zwei Ereigniskarten, nur eine Gruppe stellt vor.\nWer früher fertig ist\n– Plant einen zweiten Tag mit Vorhersage ab 11 Uhr.",
+  "material": "Je Gruppe (6 Gruppen): 4 Kopien Blatt 1, 1 grüner und 1 roter Stift\nJe Kind: 1 Blatt 2, Bleistift\nTafel mit Zeitstrahl von 9 bis 15 Uhr, Magnete",
+  "notizen": "Plan B\n– Zeit knapp: Jede Gruppe zieht zwei Ereigniskarten, nur eine Gruppe stellt vor.\nErwartetes Ergebnis\n– Ankunft Gasthaus spätestens 12:30 Uhr. Sichere Orte sind Schule und Gasthaus. Eiche, Wiese und offene Hütte schützen nicht.\n– Lösungen der Ereigniskarten und ein Beispielplan stehen auf der Lösungskarte.\nSicherheit und Schutz\n– Route, Orte und Zeiten sind erfunden. Über einen echten Ausflug entscheidet die Schule.\n– Kein Schreckensbericht über Unfälle. Kinder mit Angst dürfen ohne Vorlesen mitarbeiten.\n– Fragt ein Kind, was ohne jeden Unterschlupf zu tun ist: weg von Bäumen und Anhöhen, in eine Senke hocken, Füße zusammen.",
   "sachanalyse": "Vorhersage und Gewitter\n– Schon beim ersten hörbaren Donner gilt: weg vom freien Feld und von einzelnen Bäumen [[vdebl]]\n– Spätestens wenn das Gewitter näher als etwa 10 km ist, sucht man Schutz in einem Gebäude oder zur Not im Auto [[dwdge]]\n– Das sind weniger als 30 Sekunden zwischen Blitz und Donner [[dwdge]]\n– Die Sekunden zwischen Blitz und Donner durch 3 ergeben die Entfernung in Kilometern [[dwdge]]\nWolken lesen\n– Ein oben ambossförmig ausgebreiteter Wolkenturm ist ein Zeichen für die Gewitterwolke Cumulonimbus [[dwdcb]]\n– Wolken bestehen aus winzigen Wassertröpfchen oder Eiskristallen [[dwdwo]]\n– Niederschlag fällt, wenn Tröpfchen oder Kristalle für den Aufwind zu schwer werden [[spektns]]\nWetter\n– Wetter wird durch Wetterelemente wie Bewölkung, Niederschlag und Wind beschrieben [[dwdwe]]",
   "lernvoraussetzungen": "Die Kinder kennen Gewitter aus eigenem Erleben. Addieren von Minuten und Umrechnen in Stunden wird in Mathematik angebahnt, durch 3 teilen können sie im kleinen Einmaleins. Gruppenarbeit mit Rollen ist bekannt.",
   "lv": {
@@ -581,7 +590,7 @@
     "id": "k4",
     "name": "Lösungen Ereigniskarten",
     "art": "text",
-    "text": "1: Schönwetterwolken. Weitermachen, den Himmel im Blick behalten.\n2: Gewitterwolke. Nicht warten, zum nächsten sicheren Ort aufbrechen.\n3: 6 km. Näher als 10 km: sofort ins Haus (Schule oder Gasthaus, was kürzer ist).\n4: Donner gehört: freies Feld und einzelne Bäume verlassen, Richtung Haus gehen.\n5: Nein. Einzelne Bäume sind gefährlich, auch bei Regen.\n6: 15 km. Noch nicht unter 10 km, aber Donner ist zu hören: Feld und Eiche verlassen und zum Haus gehen.\nGleich weit: von der Eiche sind Schule und Gasthaus je 60 Minuten entfernt. Sicher ist: nicht an der Eiche bleiben."
+    "text": "1: Schönwetterwolken. Weitermachen, den Himmel im Blick behalten.\n2: Gewitterwolke. Nicht warten, zum nächsten sicheren Ort aufbrechen.\n3: 6 km. Näher als 10 km: sofort ins Haus (Schule oder Gasthaus, was kürzer ist).\n4: Donner gehört: freies Feld und einzelne Bäume verlassen, Richtung Haus gehen.\n5: Nein. Einzelne Bäume sind gefährlich, auch bei Regen.\n6: 15 km. Noch nicht unter 10 km, aber Donner ist zu hören: Feld und Eiche verlassen und zum Haus gehen.\nGleich weit: von der Eiche sind Schule und Gasthaus je 60 Minuten entfernt. Sicher ist: nicht an der Eiche bleiben.\n\nBeispielplan (andere sind möglich):\n9:00 los, 9:40 Wiese, spielen bis 10:40\n11:00 Eiche, 11:30 Hütte, Picknick bis 12:00\n12:30 Gasthaus, 14:30 Bus"
    },
    {
     "id": "k5",
@@ -594,8 +603,92 @@
     "name": "Regelsätze",
     "art": "text",
     "text": "1. Bei Donner verlasse ich das freie Feld.\n2. Ich stelle mich nicht unter einen einzelnen Baum.\n3. Ein Haus ist der sicherste Ort, zur Not ein Auto.\n4. Unter 30 Sekunden gehe ich sofort in Sicherheit.\n5. Eine offene Hütte ohne Blitzableiter schützt nicht.\n6. Ich plane so, dass ich früh genug zurück bin."
+   },
+   {
+    "id": "k7",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zeitwart: rechnet die Uhrzeiten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Prüferin oder Prüfer: rechnet nach.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schreiberin oder Schreiber: trägt ein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sicherheitswache: prüft die Regeln.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Neue Vorhersage",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Vorhersage: Ab 11 Uhr sind Gewitter möglich. Was ändert ihr an eurem Plan? Geht der Wandertag noch?",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gewitter schon ab 11 Uhr",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt jeder Gruppe die neue Vorhersage hin.\nFragt: „Bis wann müsst ihr jetzt in einem Haus sein? Was fällt weg? Oder sagt ihr ab?“",
+   "kinder": "Rechnen neu: Wer um 9 Uhr losgeht und spielt, schafft das Gasthaus nicht bis kurz vor 11 Uhr.\nSchlagen vor: nur bis zur Wiese mit kurzer Spielzeit und zurück, früher losgehen oder verschieben, und begründen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Neue Vorhersage"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn eine Gruppe früh fertig ist. Der bisherige Plan trägt nicht mehr, und die Kinder erleben, dass Verschieben eine gute Entscheidung sein kann und kein Aufgeben ist."
+  },
+  "dida": {
+   "exemplar": "Der Wandertag steht für Entscheidungen unter Unsicherheit: Eine Vorhersage sagt, was möglich ist, und man plant so, dass man auch dann sicher bleibt. Dieselbe Abwägung braucht man beim Baden, beim Radfahren oder beim Zelten.",
+   "gegenwart": "Viertklässlerinnen und Viertklässler sind zunehmend allein unterwegs, zum Bolzplatz oder zum Freibad. Viele kennen Wetter-Apps und haben schon gehört, dass etwas wegen Gewitter abgesagt wurde, wissen aber nicht, ab wann sie selbst losgehen sollten.",
+   "zukunft": "Vorhersagen lesen, Zeiten rückwärts denken und Risiken abwägen kehren bei Reisen, Ausflügen und später bei Warnmeldungen wieder. Die Regeln bei Gewitter gelten ein Leben lang.",
+   "struktur": "Die Entscheidung hängt an drei Größen: wie weit das Gewitter ist, wie lange der Weg zum Schutz dauert und welcher Ort wirklich schützt. Die Sekunden zwischen Blitz und Donner geben die Entfernung an. Ein naher Ort ohne Schutz hilft weniger als ein weiterer Weg, den man rechtzeitig beginnt.",
+   "zugang": "Die Meldung „Ab 13 Uhr sind Gewitter möglich“ widerspricht der Vorfreude auf den Ausflug. Die erfundene Route mit Gehzeiten erlaubt, Fehlentscheidungen ohne Gefahr durchzuspielen und am Plan zu verbessern.",
+   "bildung": "Bildungsinhalt ist, dass Wissen über das Wetter Menschen handlungsfähig macht: Man muss nicht alles absagen und darf trotzdem nichts darauf ankommen lassen. Die Kinder erfahren sich als Verantwortliche, die eine Entscheidung mit Gründen vertreten und ändern, wenn neue Zeichen auftreten.",
+   "reduktion": "Behandelt wird nur das Gewitter, Hitze, Sturm und Hochwasser bleiben weg. Die Entfernung wird mit der Faustregel „durch 3“ berechnet, die für diese Entscheidung genau genug ist. Was zu tun ist, wenn gar kein Haus oder Auto erreichbar ist, wird nur auf Nachfrage besprochen, weil die Planung genau diese Lage vermeiden soll.",
+   "lernaufgabe": "„Plant unseren Wandertag so, dass ihr bei Gewitter sicher seid, und begründet jede Entscheidung mit einer Regel.“ Es gibt mehrere richtige Pläne. Die Gruppen müssen sich festlegen, und die Ereigniskarten prüfen, ob der Plan auch dann noch trägt.",
+   "methodik": "Die Regeln werden vor der Planung gelesen, weil eine Gruppe sonst nach Vorlieben plant. Geplant wird in Gruppen mit Rollen, damit Rechnen, Prüfen und Schreiben nicht bei einem Kind liegen. Die Ereigniskarten werden gezogen und nicht vorher ausgeteilt, so muss jedes Mal neu in den Plan geschaut werden. Ein Film über Gewitter würde informieren, aber keine eigene Entscheidung verlangen.",
+   "diff": "Alle planen, rechnen Entfernungen und schreiben eine eigene Regelkarte. Basis nutzt Dreierstreifen, Regelkarten und vorgegebene Sätze. Erweitert entscheidet für jeden Ort zwischen Umkehren und Weitergehen und begründet Regeln selbst. Die Lehrkraft greift ein, wenn eine Gruppe Uhrzeiten addiert, ohne die Spielzeit mitzurechnen.",
+   "schwierig": "Minuten werden wie Zehnerzahlen addiert, etwa 9:40 plus 30 ergibt 9:70: am Zeitstrahl in Sprüngen gehen. „Unter dem Baum ist es trocken, also sicher“: Regen und Blitzgefahr getrennt benennen. Ein Kind hat Angst vor Gewitter: ruhig auf die vielen Möglichkeiten zum Schutz verweisen und eine Aufgabe ohne Vorlesen anbieten.",
+   "momente": "Beim Planen: Rechnet die Gruppe vom Gewitter rückwärts oder nur vorwärts ab 9 Uhr? Bei den Ereigniskarten: Wird eine Regel als Grund genannt, bevor gestritten wird? Beim Prüfen der Pläne: Findet ein Kind eine Stelle, an der die Klasse um 13 Uhr draußen wäre?"
+  }
  },
  "blaetter": [
   {

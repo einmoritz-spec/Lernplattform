@@ -108,7 +108,7 @@
     "diff": {
      "an": true,
      "basis": "mit den Wörtern „gleich“ und „anders“ am Tafelbild",
-     "erw": "mit den Wörtern Abstand und Lage"
+     "erw": "mit den Wörtern „Abstand“ und „Lage“"
     }
    }
   ],
@@ -152,12 +152,22 @@
      1,
      4
     ],
-    "lehrer": "Hängt Bildkarten Stern, Mond, Stern, Mond, leer, leer auf. Fragt: „Was fehlt? Woher weißt du das?“\nHängt darunter ein zweites Band: Stern, Mond, Stern, Stern, Mond. „Ist das auch ein Band mit Muster?“\nDreht einen Mond um: „Was ist jetzt anders?“ Dann schiebt sie eine Karte weit weg: „Und jetzt?“\nFasst mit den Kindern drei Wörter in Gesten: gleiches Stück, gleicher Abstand, gleiche Lage.",
+    "lehrer": "Hängt Bildkarten auf: Stern, Mond, Stern, Mond, zwei leere Plätze. Fragt: „Was fehlt? Woher weißt du das?“\nHängt darunter ein zweites Band: Stern, Mond, Stern, Stern, Mond. „Kommt hier auch immer dasselbe?“\nDreht im ersten Band einen Mond auf den Kopf: „Was ist jetzt anders?“ Dann schiebt sie eine Karte weit weg: „Und jetzt?“\nFasst mit den Kindern drei Regeln in Gesten: gleiches Stück (zwei Fäuste), gleicher Abstand (Hände gleich weit), gleiche Lage (Hand gerade).",
     "kinder": "Hängen die passenden Karten an und sagen: „Stern, Mond, immer wieder.“\nSagen: „Nein, da kommen zwei Sterne.“\nSagen: „Der Mond guckt falsch herum.“ „Die sind zu weit auseinander.“\nMachen die Gesten mit: Fäuste, Hände gleich weit, Hand gerade.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stern und Mond für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Die drei Regeln"
+     },
+     {
       "typ": "frei",
-      "name": "8 Stern- und 8 Mondkarten (A5), Magnete"
+      "name": "Magnete"
      }
     ],
     "kommentar": "Falsche Bänder zeigen, worauf es ankommt. Die drei Gesten sind der Prüfmaßstab für das eigene Drucken."
@@ -177,8 +187,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt: Stempel ins Kissen, gerade aufsetzen, einen Finger breit Platz lassen. Der Punkt auf der Stempelrückseite zeigt nach oben.\nLässt zuerst zwei Probedrucke auf Zeitungspapier machen, dann den Streifen beginnen.\nGeht herum: „Was kommt als Nächstes? Zeig mit dem Finger.“\nSagt 2 Minuten vor Schluss: „Noch ein Stück fertig drucken.“",
-    "kinder": "Schauen zu und zeigen die Fingerbreite.\nDrucken zwei Proben.\nDrucken: Stern, Finger, Mond, Finger, Stern. Basis druckt nur Sterne in die Felder. Erweitert druckt Stern, Mond, gedrehten Mond.\nDrucken zu Ende. Wer fertig ist, verziert den Streifenrand mit Punkten in gleichem Abstand.",
+    "lehrer": "Zeigt: Stempel ins Kissen, gerade aufsetzen, einen Finger breit Platz lassen. Der Punkt auf der Stempelrückseite zeigt nach oben.\nLässt zwei Probedrucke auf Zeitungspapier machen, dann den Streifen beginnen.\nGeht herum: „Was kommt als Nächstes? Zeig mit dem Finger.“\nSagt 2 Minuten vor Schluss: „Noch ein Stück fertig drucken.“",
+    "kinder": "Schauen zu und zeigen die Fingerbreite.\nDrucken zwei Proben.\nDrucken ihren Streifen von links nach rechts.\nWer fertig ist, fährt mit dem Finger entlang und spricht die Bilder.",
     "medien": [
      {
       "typ": "frei",
@@ -188,6 +198,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stempelkarte für Erweitert"
      }
     ],
     "kommentar": "Das Drucken ist das Verschieben selbst: derselbe Stempel an neuer Stelle. Die Fingerbreite ersetzt das Messen, das Klasse 1 noch nicht leisten kann.",
@@ -199,6 +214,16 @@
      "Fertig, wenn der Streifen voll ist.",
      "Fahre mit dem Finger entlang und sprich die Bilder.",
      "Mein Geschenkband"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Druckt nur mit dem Sternstempel oder mit Stern und Mond in den gefalteten Streifen: ein Bild in jedes Feld."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Druckt ohne Falten ein Dreierstück: Stern, Mond, Mond auf dem Kopf, und wiederholt es. Die Karte zeigt das Stück."
+     }
     ]
    },
    {
@@ -216,7 +241,7 @@
      1,
      3
     ],
-    "lehrer": "Lässt die Streifen kurz trocknen und gibt jedem Paar zwei Wollschlaufen: „Lege die Schlaufe um das Stück, das immer wiederkommt. Lege sie nicht auf nasse Farbe.“\nSagt: „Suche eine Stelle, die nicht passt. Findest du keine, sag: Alles passt.“\nFragt am Platz: „Warum passt diese Stelle nicht?“\nLobt genaues Hinschauen, nicht fehlerfreies Drucken.",
+    "lehrer": "Lässt die Streifen zum Trocknen auf den Tisch legen und gibt jedem Paar zwei Wollschlaufen: „Legt die Schlaufe um das Stück, das immer wiederkommt. Nicht auf nasse Farbe.“\nSagt: „Sucht eine Stelle, die nicht passt. Findet ihr keine, sagt: Alles passt.“\nFragt am Platz: „Warum passt diese Stelle nicht?“\nLobt genaues Hinschauen, nicht fehlerfreies Drucken.",
     "kinder": "Legen die Schlaufe um Stern und Mond.\nZeigen mit dem Finger und sagen: „Alles passt.“ oder „Hier passt es nicht.“\nAntworten: „Da ist der Mond gedreht.“ „Da ist zu viel Platz.“\nZeigen dem Partner eine Stelle, die ihnen gut gelungen ist.",
     "medien": [
      {
@@ -261,8 +286,8 @@
     "kommentar": "Der Vergleich sichert die drei Merkmale an eigenen Produkten. Das Päckchen gibt dem Band einen Zweck."
    }
   ],
-  "material": "6 Geschenkbänder und Borten mit deutlich wiederkehrendem Motiv, 1 Freundschaftsband, 1 Päckchen\nTafel: 8 Sternkarten, 8 Mondkarten (A5), Magnete\n24 Papierstreifen 42 cm mal 5 cm (aus A3 der Länge nach geschnitten), 6 Reserve\nJe Tisch (6 Tische): 4 Sternstempel, 4 Mondstempel (selbstklebende Moosgummiformen auf Korken oder Bauklötzen, auf der Rückseite ein Punkt für oben), 2 Stempelkissen, Zeitungspapier\nJe Paar 2 Wollschlaufen\nBasis: der Streifen ist dreimal gefaltet und hat 8 Felder, dazu nur der Sternstempel\nErweitert: Streifen ohne Faltung, Auftrag mündlich und als Bild: Stern, Mond, Mond auf dem Kopf\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– In einem Band kommt dasselbe Stück immer wieder, im gleichen Abstand und in derselben Lage.\n– Wo das Stück anfängt, ist nicht festgelegt. „Mond, Stern“ ist als Stück genauso richtig wie „Stern, Mond“.\nVorbereiten\n– Stempel ankleben und jeden einmal probedrucken. Der Mond muss erkennbar eine Richtung haben.\n– Bei Erweitert heißt das Stück: Stern, Mond, gedrehter Mond. Das Ganze wiederholt sich wieder gleich.\nTypisches auffangen\n– Stempel drehen: auf den Punkt zeigen lassen.\n– Ein neues Motiv mitten im Band: „Kommt das noch einmal? Lass es wiederkommen oder sage, dass es der Abschluss ist.“\nDifferenzierung\n– Basis: ein Stempel, Felder als Abstandshilfe.\n– Erweitert: Dreierstück mit gedrehtem Stempel.\nSicherheit\n– Stempel sind vorbereitet, die Kinder schneiden nichts mit dem Messer. Wasservermalbare Farbe verwenden, Ärmel hochschieben.\nWenn die Zeit knapp wird\n– Der Randschmuck entfällt. Beim Bandtausch reicht das Umlegen der Schlaufe.",
+  "material": "6 Geschenkbänder und Borten, 1 Freundschaftsband, 1 Päckchen, Magnete\n30 Papierstreifen 42 cm mal 5 cm\nJe Tisch (6): 4 Sternstempel, 4 Mondstempel, 2 Stempelkissen mit auswaschbarer Farbe, Zeitungspapier\nJe Paar 2 Wollschlaufen, Timer",
+  "notizen": "Plan B\n– Stempel schmieren: Kissen nur leicht antupfen, sonst mit Klebepunkten in zwei Farben legen.\n– Zeit knapp: beim Bandtausch nur die Schlaufe umlegen.\nErwartetes Ergebnis\n– Ein Streifen mit mindestens drei Wiederholungen. Wo das Stück beginnt, ist frei: „Mond, Stern“ ist genauso richtig wie „Stern, Mond“.\nSicherheit\n– Stempel sind fertig geklebt, die Kinder schneiden nichts. Ärmel hochschieben.\nOrganisation\n– Stempelkissen in die Tischmitte, Zeitung unterlegen. Feuchte Tücher bereithalten.",
   "sachanalyse": "Was ein Bandornament ist\n– Ein Bandornament ist ein streifenförmiges Muster, in dem ein Grundmotiv regelmäßig durch Verschieben wiederholt wird [[pkcsy2 2–3]]\n– Geschenkbänder, Borten, gewebte Bänder und Freundschaftsbänder sind Beispiele aus dem Alltag [[pkcsy2 2–3]]\n– Verschoben wird immer in dieselbe Richtung und gleich weit, das Eisenbahngleis zeigt das einfach [[siemsym3 1]]\n– Abschlüsse an den Enden eines Schmuckbands gehören oft nicht zum Muster [[siemsym3 2]]\n– Das Motiv kann an verschiedenen Stellen beginnen; gleich bleibt nur der Abstand [[siemsym3 2, 5]]\nDrucken und Untersuchen\n– Mit Stempeln, die man immer im selben Abstand aufsetzt, entsteht ein Band [[siemsym4 1–2]]\n– Beim Untersuchen von Bändern wird die wiederkehrende Grundeinheit gesucht [[pkcwmu]]\n– Angefangene Muster und solche mit Lücken kann man ergänzen [[pkcwmu]]",
   "lernvoraussetzungen": "Die Kinder haben einfache Muster mit Klatschen oder Farben fortgesetzt und kennen Stempeln vom Malen. Mit dem Begriff Band verbinden sie Geschenkbänder.",
   "lv": {
@@ -335,7 +360,100 @@
    "Der Schüler kann mit Stempeln auf einem Papierstreifen in gleichem Abstand ein Band drucken.",
    "Der Schüler kann am fertigen Band des Partnerkindes mit dem Finger und einem Satz eine passende oder eine falsche Stelle zeigen.",
    "Der Schüler kann am Vergleich von zwei Bändern mit eigenen Worten erklären, warum nur in einem Band immer dasselbe Stück kommt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Klatschband",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Macht vor: klatschen, klatschen, patschen, klatschen, klatschen, patschen. „Macht weiter. Welches Stück kommt immer wieder?“\nLässt jedes Paar ein eigenes Stück erfinden.",
+   "kinder": "Setzen das Klatschband fort.\nErfinden zu zweit ein Stück aus zwei oder drei Bewegungen und wiederholen es. Ein anderes Paar macht weiter.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn der Bandtausch früh fertig ist. Die Kinder merken, dass das wiederkehrende Stück auch ohne Bilder ein Muster macht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stern und Mond für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400'><polygon points='50,4 61,37 96,37 68,59 79,93 50,72 21,93 32,59 4,37 39,37' fill='%23f5b400' stroke='black' stroke-width='3'/></svg>",
+      "n": 8
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400'><path d='M62 5 A46 46 0 1 0 62 95 A20 46 0 1 1 62 5 Z' fill='%233b6fd4' stroke='black' stroke-width='3'/></svg>",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stempelkarte für Erweitert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 100' width='640' height='200'><g transform='translate(0,0)'><polygon points='50,4 61,37 96,37 68,59 79,93 50,72 21,93 32,59 4,37 39,37' fill='%23f5b400' stroke='black' stroke-width='3'/></g><g transform='translate(110,0)'><path d='M62 5 A46 46 0 1 0 62 95 A20 46 0 1 1 62 5 Z' fill='%233b6fd4' stroke='black' stroke-width='3'/></g><g transform='translate(220,0) rotate(180,50,50)'><path d='M62 5 A46 46 0 1 0 62 95 A20 46 0 1 1 62 5 Z' fill='%233b6fd4' stroke='black' stroke-width='3'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Die drei Regeln",
+    "art": "text",
+    "text": "Immer das gleiche Stück      (zwei Fäuste)\nImmer der gleiche Abstand     (Hände gleich weit)\nImmer die gleiche Lage        (Hand gerade)"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Sechs Geschenkbänder und Borten mit deutlich wiederkehrendem Bild und ein Freundschaftsband mitbringen",
+    "tage": 5
+   },
+   {
+    "t": "24 Sternstempel und 24 Mondstempel aus Moosgummi auf Korken kleben, hinten oben einen Punkt malen, jeden einmal probedrucken",
+    "tage": 3
+   },
+   {
+    "t": "Aus A3-Papier 30 Streifen (42 cm mal 5 cm) schneiden, einige für Basis dreimal falten (8 Felder)",
+    "tage": 1
+   },
+   {
+    "t": "Stern- und Mondkarten und die Stempelkarte drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Das gedruckte Band zeigt in einfachster Form, was ein Muster ausmacht: Ein Stück wiederholt sich nach einer Regel, und deshalb weiß man, wie es weitergeht. Der Stempel macht die Verschiebung sichtbar, denn dasselbe Ding erscheint an neuer Stelle unverändert.",
+   "gegenwart": "Sechsjährige sehen Muster auf Socken, Geschenkpapier und Haarbändern und legen beim Spielen Reihen aus Perlen oder Bausteinen. Ob eine Reihe eine Regel hat, entscheiden sie oft nach Gefühl. Hier bekommen sie drei Prüfpunkte dafür.",
+   "zukunft": "Das wiederkehrende Stück finden ist der Anfang des Umgangs mit Mustern, auf dem später Zahlenfolgen, Malreihen und Bandornamente mit Spiegelung aufbauen. Wer die Grundeinheit sieht, kann ein Muster auch dort fortsetzen, wo niemand es vormacht.",
+   "struktur": "Drei Bedingungen hängen zusammen: dasselbe Motivstück, derselbe Abstand und dieselbe Lage. Fehlt eine, lässt sich nicht mehr vorhersagen, was kommt. Der Anfang dagegen ist frei wählbar.",
+   "zugang": "Die Bänder liegen zum Anfassen da, und das Päckchen ohne Band gibt dem eigenen Drucken einen Zweck. Klatschen, Schlaufe und Gesten machen die Wiederholung hörbar und greifbar. Lesen braucht niemand.",
+   "reduktion": "Es geht nur um das Verschieben. Spiegelungen im Band und Fachwörter wie Grundmotiv bleiben weg. Der Abstand wird mit der Fingerbreite gehalten, nicht gemessen. Gesagt wird „das Stück, das wiederkommt“, was fachlich richtig ist und dem Wort Grundeinheit entspricht.",
+   "methodik": "Erst untersuchen die Kinder echte Bänder, dann prüfen sie an großen Karten falsche, danach drucken sie selbst. Die falschen Bänder stehen vor dem Drucken, damit die Kinder wissen, worauf sie achten. Gestempelt statt gemalt wird, weil beim Malen jedes Motiv anders gerät und die Wiederholung verwischt. Der Bandtausch macht aus Fehlern Suchaufgaben.",
+   "diff": "Alle drucken, legen die Schlaufe und zeigen eine Stelle. Basis hat den Stern oder zwei Stempel und gefaltete Felder. Erweitert druckt ohne Felder nach der Karte ein Dreierstück mit gedrehtem Mond. Entschieden wird bei den zwei Probedrucken: Wer den Stempel nicht in eine Reihe setzt, bekommt den gefalteten Streifen.",
+   "schwierig": "Der Mond wird beim Aufnehmen unbemerkt gedreht: auf den Punkt oben zeigen lassen. Die Stempel rücken immer enger zusammen: den Finger als Abstandhalter wirklich auflegen. Ein Kind setzt mitten im Band ein neues Bild: fragen, ob es wiederkommt, und es als Stück oder als Abschluss gelten lassen."
+  }
  },
  "blaetter": []
 }

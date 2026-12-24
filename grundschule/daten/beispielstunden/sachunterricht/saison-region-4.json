@@ -115,7 +115,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Packt wortlos einen Einkauf aus: Gurke in Folie, 2 Äpfel in einer Schale mit Deckel, 3 Möhren im Beutel.\nLegt auf ein Tuch, was niemand isst.\nFragt: „Was liegt hier? Wohin damit?“\nLässt ein Kind laut zählen.\nFragt: „Geht Einkaufen auch ohne so viel Müll?“",
+    "lehrer": "Packt wortlos einen Einkauf aus: Gurke in Folie, 2 Äpfel in einer Schale mit Deckel, 3 Möhren im Beutel.\nLegt auf ein Tuch, was niemand isst.\nFragt: „Was liegt hier? Wohin damit?“\nLässt ein Kind laut zählen.\nFragt: „Geht Einkaufen auch ohne so viel Müll?“\nNennt das Ziel: „Ihr findet heute heraus, wie man mit weniger Müll einkaufen kann.“",
     "kinder": "Nennen: Folie, Schale, Deckel, Beutel.\nZählen: „Vier Teile.“\nSagen: „In den gelben Sack.“\nVermuten: „Man nimmt einen Korb mit.“",
     "medien": [
      {
@@ -144,7 +144,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Baut 3 Stände A (verpackt) und 3 Stände B (lose) auf. Verteilt Rollenkarten und je Gruppe denselben Einkaufszettel.\nErklärt: „Nach 8 Minuten wechseln die Gruppen den Stand.“\nSagt: „Der Müll kommt auf euer Tuch. Netz, Beutel und Dose sind kein Müll, ihr nutzt sie wieder.“\nGeht herum und fragt: „Was nehmt ihr mit nach Hause, was werft ihr weg?“",
+    "lehrer": "Stellt 3 Stände A (verpackt) und 3 Stände B (lose) auf. Gibt jeder Gruppe Rollenkarten und denselben Einkaufszettel.\nErklärt: „Nach 8 Minuten wechselt ihr den Stand: von A nach B oder von B nach A.“\nSagt: „Was ihr wegwerfen müsstet, kommt auf euer Tuch. Netz, Beutel und Dose benutzt man wieder.“\nSagt beim Wechsel: „Lasst das Tuch mit dem Müll liegen und räumt lose Ware zurück.“\nFragt beim Herumgehen: „Was esst ihr, was bleibt übrig?“",
     "kinder": "Verkaufen und kaufen: „2 Äpfel, 1 Gurke, 3 Möhren, bitte.“\nAn Stand A packen sie aus und legen die Verpackung aufs Tuch. An Stand B nehmen sie Netz, Dose und Beutel und räumen die Ware danach zurück.\nZählen die Teile je Stand.",
     "medien": [
      {
@@ -194,7 +194,7 @@
      1,
      2
     ],
-    "lehrer": "Sammelt: „Wie viele Teile lagen bei Stand A? Wie viele bei B?“ Trägt 4 und 0 an.\nGibt jeder Gruppe die Sortierbilder mit den zwei Schildern „hat eine Schale, braucht nichts“ und „braucht Beutel oder Dose“.\nStellt die Frage: „Braucht die Gurke eine Folie?“\nGibt die Rechenkarte an die Erweitert-Kinder.\nLässt Einordnungen begründen.",
+    "lehrer": "Sammelt: „Wie viele Teile lagen bei Stand A? Wie viele bei B?“ Schreibt 4 und 0 an.\nGibt jeder Gruppe die Sortierbilder mit den zwei Schildern.\nFragt: „Braucht die Gurke eine Folie?“\nGibt den Erweitert-Kindern die Rechenkarte.\nLässt Einordnungen begründen und hält fest: „Manches hat schon eine Schale. Für Weiches reicht eine Dose, für vieles Kleine ein Netz.“",
     "kinder": "Nennen die Zahlen.\nLegen die Bilder unter die zwei Schilder.\nBegründen: „Die Banane hat eine Schale.“ „Himbeeren sind weich, die brauchen eine Dose.“\nErweitert rechnet und nennt das Ergebnis.",
     "medien": [
      {
@@ -275,8 +275,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt eine krumme Möhre und einen Apfel mit Druckstelle: „Würdet ihr sie kaufen? Und dann?“\nMacht den Krallengriff vor und schneidet die gute Hälfte ab.\nSagt: „Ein Kind wäscht, eines schneidet, eines verteilt, eines räumt ab.“\nBleibt beim Schneiden in der Nähe.",
-    "kinder": "Sprechen: „Die Möhre schmeckt trotzdem.“\nWaschen, schneiden und verteilen.\nProbieren und sagen, was sie mit dem Rest machen: „Den nehmen wir für den Obstsalat.“",
+    "lehrer": "Halbiert vorab an jedem Tisch Apfel und Möhre, damit sie flach aufliegen.\nZeigt: „Krumm und eine braune Stelle. Würdet ihr das kaufen? Und dann?“\nMacht den Krallengriff vor und schneidet die braune Stelle heraus. Sagt: „Schimmel ist etwas anderes, der kommt in den Müll.“\nVerteilt die Aufgaben: waschen, schneiden, verteilen, abräumen.\nBleibt beim Schneiden in der Nähe und sammelt die Messer danach ein.",
+    "kinder": "Sagen: „Die Möhre schmeckt trotzdem.“\nWaschen, schneiden, verteilen.\nProbieren, wer möchte, und überlegen: „Den Rest nehmen wir für den Obstsalat.“",
     "medien": [
      {
       "typ": "frei",
@@ -292,6 +292,16 @@
      "Fertig, wenn alle probiert haben, die wollen.",
      "Lehrkraft am Tisch",
      "Schneiden und Kosten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wäscht oder verteilt, probiert die guten Stücke und sagt, was mit der Möhre ist: „Krumm, aber gut.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schneidet im Krallengriff die braune Stelle heraus und sagt, wofür man das Stück noch nehmen kann."
+     }
     ]
    },
    {
@@ -357,7 +367,7 @@
      1,
      4
     ],
-    "lehrer": "Fragt: „Was nimmst du beim nächsten Einkauf mit?“\nFragt: „Muss jede Verpackung weg? Wo ging es nicht ohne?“\nBlitzlicht: „Ich kaufe … lose.“\nSagt: „Es muss nicht alles auf einmal gehen. Jeder kleine Schritt zählt.“",
+    "lehrer": "Fragt: „Was würdest du beim nächsten Einkauf mitnehmen?“\nFragt: „Wo ging es nicht ohne Verpackung?“\nBlitzlicht: „Ich würde … lose kaufen.“\nSagt: „Es muss nicht alles auf einmal gehen. Jeder kleine Schritt zählt.“",
     "kinder": "Antworten: „Einen Beutel.“ „Die Schale für Erdbeeren brauche ich.“\nLesen ihren Satz vor.",
     "medien": [
      {
@@ -369,8 +379,8 @@
     "kommentar": "Ehrliche Ausnahmen erlauben, dass Kinder mitmachen, ohne ein schlechtes Gewissen zu bekommen."
    }
   ],
-  "material": "Verpackung für 6 verpackte Einkäufe (je 1 Schale mit Deckel, 1 Folie, 1 Beutel) und 1 Probe-Einkauf: sauber, ohne scharfe Kanten\nFür Stand A 14 Äpfel, 7 Gurken, 21 Möhren; für 3 lose Stände je 2 Äpfel, 1 Gurke, 3 Möhren\nJe loser Stand: 1 Netz, 1 Dose, 1 Stoffbeutel\nJe Gruppe: 1 Tuch, 1 krumme Möhre, 1 Apfel mit Druckstelle, 2 Kindermesser, 1 Brett, 1 Teller\nJe Kind: 1 Stoffbeutel oder Gemüsenetz, Stoffmalstifte, 1 Stück Karton\n1 Gurke und 1 Banane zum Zeigen",
-  "notizen": "Didaktischer Schwerpunkt\n– Müll vermeiden beginnt beim Einkaufen. Herkunft und Klima kommen heute nicht vor.\n– Netz, Dose und Beutel zählen nicht als Müll, weil sie wieder benutzt werden.\nDifferenzierung\n– Basis: mit Bildkarten sortieren, Satz mit „Schale“ ergänzen.\n– Erweitert: rechnen, Grenzfälle begründen, zwei Gründe schreiben.\n– Alle kaufen, zählen und bemalen.\nSensibel\n– Wer zu Hause verpackt kauft, macht nichts falsch. Niemand wird nach dem Einkauf der Familie bewertet.\nSicherheit und Hygiene\n– Hände waschen, Ware waschen, nur Kindermesser im Krallengriff, Messer danach einsammeln. Allergien vorher erfragen.\n– Folien und Beutel nie über den Kopf.\nWenn die Zeit knapp wird\n– Beutel zu Hause fertig malen, der Satz bleibt.",
+  "material": "6 verpackte Einkäufe und 1 Probe-Einkauf (je 1 Schale mit Deckel, 1 Folie, 1 Beutel), sauber\nVerpackte Stände: 14 Äpfel, 7 Gurken, 21 Möhren. 3 lose Stände: je 2 Äpfel, 1 Gurke, 3 Möhren, 1 Netz, 1 Dose, 1 Stoffbeutel\nJe Gruppe (6): 1 Tuch, 1 krumme Möhre, 1 Apfel mit Druckstelle, 2 Kindermesser, 1 Brett, 1 Teller\nJe Kind: 1 Stoffbeutel oder Netz, 1 Karton, Stoffmalstifte, Bleistift\n1 Gurke und 1 Banane zum Zeigen",
+  "notizen": "Plan B\n– Zeit knapp: Beutel zu Hause fertig malen, der Satz bleibt.\n– Keine Stoffbeutel: Die Kinder gestalten ein Schild aus Pappe.\nErwartete Ergebnisse\n– Stand A 4 Müllteile, Stand B 0.\nSicherheit und Hygiene\n– Allergien vorher erfragen. Hände und Ware waschen.\n– Nur Kindermesser im Krallengriff, Messer danach einsammeln.\n– Folien und Beutel nie über den Kopf.\nOrganisation und Umgang\n– Wer zu Hause verpackt kauft, macht nichts falsch. Niemand erzählt, wie die Familie einkauft.",
   "sachanalyse": "Lose und ohne Müll\n– Einkaufsbeutel, Gemüsenetz und Frühstücksdose ersetzen Plastiktüten und Folien [[akl 2, 4]] [[sas 15]]\n– Eine Gurke hat eine Schale und braucht keine Folie [[akl 2, 4]] [[sas 15]]\n– Unverpackte Möhren aus der Nähe sind besser fürs Klima und müssen nicht Handelsklasse I sein [[akl 2, 4]] [[sas 15]]\n– Druckstellen sind kein Grund zum Wegwerfen, das Obst schmeckt noch im Obstsalat [[akl 2, 4]] [[sas 15]]\nEhrlich bleiben\n– Alles auf einmal geht oft nicht, aber jeder kleine Schritt zählt [[akl 2, 4]] [[sas 15]]\nEinkaufsorte\n– Hofladen, Wochenmarkt und Erzeugerbetrieb helfen, regionale Ware zu finden [[akl 2]]\n– Wer Lebensmittel wachsen sieht, schätzt auch kleine, unperfekte Äpfel [[akl 2]]\nVerpackungsmüll\n– Verpackungen im Restmüll werden meist verbrannt [[ubamt]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen und schreiben, bis 24 zählen und in Vierergruppen Rollen übernehmen. Einkaufen kennen sie aus dem Alltag.",
   "lv": {
@@ -406,7 +416,7 @@
      "t": "Krummes oder angedrücktes Obst ist schlecht und gehört in den Müll."
     },
     {
-     "t": "Eine Stofftasche ist auch Müll, wenn man sie benutzt hat."
+     "t": "Auch ein Stoffbeutel oder eine Dose ist nach dem Einkauf Müll."
     }
    ],
    "kons": [
@@ -612,9 +622,63 @@
     "id": "k7",
     "name": "Lösungen",
     "art": "text",
-    "text": "Rechenkarte: 4 Einkäufe sind 16 Müllteile, 6 Einkäufe sind 24.\nSortieren: Apfel, Gurke, Banane, Kohlrabi haben eine Schale. Erdbeeren, Himbeeren, Kirschen und Möhren brauchen Beutel oder Dose.\nÄpfel darf man auch ins Netz legen, wenn es viele sind."
+    "text": "Rechenkarte: 4 Einkäufe sind 16 Müllteile, 6 Einkäufe sind 24.\n\nSortieren: Apfel, Gurke, Banane und Kohlrabi haben eine Schale. Erdbeeren, Himbeeren, Kirschen und Möhren brauchen Beutel oder Dose.\nGrenzfälle: Möhren haben auch eine Haut, lassen sich aber im Netz besser tragen. Viele Äpfel gehören ins Netz. Wer das begründet, hat recht.\n\nNeuer Einkaufszettel: Banane nichts, Himbeeren Dose, Möhren Netz oder Beutel."
+   },
+   {
+    "id": "k8",
+    "name": "Neuer Einkaufszettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Neuer Zettel: 1 Banane, 1 Schälchen Himbeeren, 4 Möhren",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/banane.webp"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neuer Einkaufszettel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar den neuen Zettel: 1 Banane, 1 Schälchen Himbeeren, 4 Möhren.\nFragt: „Was nehmt ihr von zu Hause mit und was braucht nichts? Warum?“\nLässt zwei Paare berichten.",
+   "kinder": "Entscheiden zu zweit: „Die Banane braucht nichts.“ „Für die Himbeeren eine Dose.“ „Die Möhren kommen ins Netz.“\nBegründen mit Schale, weich oder viele Teile.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Neuer Einkaufszettel"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Sortierfrage auf einen neuen Einkauf an und planen voraus, statt fertige Ware zu beurteilen. Lohnt sich, wenn die Beutel früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Marktstand mit und ohne Hülle steht für die vielen Gelegenheiten, bei denen Müll schon beim Kauf entschieden wird. Obst und Gemüse eignen sich, weil manche Sorten ihre Hülle von Natur aus mitbringen.",
+   "gegenwart": "Die Kinder begleiten Einkäufe, packen ihre Brotdose und leeren den Mülleimer. Folie um Gurken und Schalen um Äpfel sind ihnen so vertraut, dass sie selten nach dem Zweck fragen.",
+   "zukunft": "Die Frage, was eine Verpackung leistet, bereitet die Mülltrennung und in Klasse 3 und 4 das Abwägen beim Einkauf vor. Der sorgsame Umgang mit krummer Ware wird im Ernährungsunterricht wieder gebraucht.",
+   "struktur": "Verpackungsmüll entsteht, wenn die Ware eine Hülle bekommt, die nach dem Auspacken keinen Zweck mehr hat. Ob eine Hülle nötig ist, hängt von Schale, Weichheit und Menge ab. Mehrwegbehälter erfüllen denselben Zweck wieder und wieder.",
+   "zugang": "Der ausgepackte Probeeinkauf macht den Müll als Haufen sichtbar, den man zählen kann. Zwei Stände mit demselben Zettel lassen den Unterschied selbst erleben, und echtes Gemüse lädt zum Anfassen ein.",
+   "bildung": "Bildungsinhalt ist, dass Müll nicht einfach da ist, sondern durch Entscheidungen entsteht, an denen Kinder mitwirken können. Sie erleben sich als jemand, der beim Einkauf etwas vorschlagen kann, ohne die Gewohnheiten der Familie zu verurteilen.",
+   "reduktion": "Betrachtet werden nur Obst und Gemüse und die sichtbare Verpackung beim Kauf. Herstellung der Beutel, Haltbarkeit durch Folie und Herkunft bleiben weg. „Lose ist besser“ gilt hier als Regel für den Müll, nicht als Urteil über jede Verpackung.",
+   "lernaufgabe": "„Kauft denselben Zettel an zwei Ständen ein. Was bleibt übrig, und was braucht wirklich eine Hülle?“ Erst der eigene Einkauf liefert die Zahlen 4 und 0. Aus ihnen entsteht die Frage, welche Ware ohne Hülle auskommt.",
+   "methodik": "Das Rollenspiel steht vor dem Sortieren, damit die Bilder an echtes Handeln anknüpfen. Ein Arbeitsblatt zum Ankreuzen würde das Einpacken und Auspacken nicht zeigen. Das Gemüse wird erst nach der Verpackungsfrage geschnitten, sodass jede Phase nur eine Art von Abfall behandelt.",
+   "diff": "Alle kaufen ein, zählen, sortieren und gestalten. Basis legt Müllteile und Bildkarten und ergänzt den Satz mit „Schale“. Erweitert rechnet für mehrere Einkäufe, begründet Grenzfälle und schreibt zwei Gründe. Die Rechenkarte bekommt, wer 4 Teile ohne Nachzählen nennt.",
+   "schwierig": "Netz und Dose werden als Müll mitgezählt: fragen, ob man sie morgen noch braucht. Beim Sortieren soll jede Frucht genau ein Fach haben: Grenzfälle ausdrücklich zulassen und begründen lassen. Ein Kind ekelt sich vor der braunen Stelle: es wäscht oder verteilt und muss nicht probieren.",
+   "momente": "Beim Auspacken zeigt sich, ob ein Kind zwischen Ware und Hülle trennt. Beim Sortieren wird sichtbar, ob es mit Schale oder Weichheit begründet oder nach Gewohnheit legt. Der Satz auf dem Streifen zeigt, ob der Grund zur gewählten Ware passt."
+  }
  },
  "blaetter": []
 }

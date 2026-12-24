@@ -109,7 +109,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest den Erzähltext vor und stellt eine flache Wanne mit Wasser und eine schräg gelegte Rinne mit Eimer in die Mitte.\nZeigt zwei Korkflöße: „Eines kommt in die Wanne, eines in die Rinne. Ich gieße nur in die Rinne.“\n„Welches fährt weg? Daumen zur Wanne oder zur Rinne.“\nZählt die Daumen laut und probiert noch nicht aus.",
+    "lehrer": "Liest den Erzähltext vor und stellt eine flache Wanne mit Wasser und eine schräg gelegte Rinne mit Eimer in die Mitte.\nZeigt zwei Korkflöße: „Eines kommt in die Wanne, eines in die Rinne. Ich gieße nur in die Rinne.“\n„Welches fährt weg? Daumen zur Wanne oder zur Rinne.“\nZählt laut und probiert noch nicht aus.\nSagt das Ziel: „Heute finden wir heraus, wo Wasser fließt und wo es bleibt.“",
     "kinder": "Hören zu und schauen die beiden Aufbauten an.\nZeigen mit dem Daumen auf Wanne oder Rinne.\nManche sagen: „Die Rinne ist schief.“",
     "medien": [
      {
@@ -140,8 +140,8 @@
      1,
      2
     ],
-    "lehrer": "Verteilt die Rollenkarten und macht einmal vor: Floß oben in die leere Rinne, langsam eine halbe Kanne dahinter gießen.\n„Das zweite Floß kommt in die Wanne. Niemand pustet, niemand wackelt am Tisch.“\n„Schaut, bis ich zehnmal geklatscht habe: Fährt es oder bleibt es?“\nGibt nach jedem Durchgang das Zeichen zum Rollenwechsel. Es gibt vier Durchgänge.",
-    "kinder": "Setzen das Wannenfloß ab, warten und zählen mit.\nGießen in die Rinne und sehen das Floß bergab bis über das Ende in den Eimer fahren.\nSagen nach jedem Lauf: „Es fährt“ oder „Es bleibt“.\nGeben die Rollenkarte weiter, gießen das Wasser aus dem Eimer zurück in die Kanne.",
+    "lehrer": "Verteilt die Rollenkarten und macht einmal vor: Floß oben in die leere Rinne, langsam eine halbe Kanne dahinter gießen.\n„Das zweite Floß kommt in die Wanne. Niemand pustet, niemand wackelt am Tisch.“\n„Schaut, bis ich zehnmal geklatscht habe: Fährt es oder bleibt es?“\nGibt nach jedem Durchgang das Zeichen zum Rollenwechsel. Es gibt vier Durchgänge.\nHilft nach dem zweiten Durchgang an jedem Tisch, das Wasser aus dem Eimer in die Kanne zurückzugießen.",
+    "kinder": "Setzen das Wannenfloß ab, warten und zählen mit.\nGießen in die Rinne und sehen das Floß bergab bis über das Ende in den Eimer fahren.\nSagen nach jedem Lauf: „Es fährt“ oder „Es bleibt“.\nHolen die Flöße zurück, trocknen den Tisch und geben die Rollenkarte weiter.",
     "medien": [
      {
       "typ": "karten",
@@ -170,7 +170,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Bekommt ein drittes Buch: Rinne steiler legen, beim Fahren klatschen und sagen, ob das Floß schneller unten ist."
+      "t": "Schnelle Gruppen bekommen ein drittes Buch: Rinne steiler legen und sagen, ob das Floß jetzt schneller unten ist."
      }
     ]
    },
@@ -306,9 +306,9 @@
     "kommentar": "Der Rückbezug zur Geschichte lässt die Kinder die neue Unterscheidung gleich anwenden."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 flache Wanne oder tiefes Backblech, 1 Rinne von etwa 1 m (halbe Regenrinne oder Kabelkanal, unten offen), 3 Bücher in Folie, 1 Eimer, 1 Messkanne mit 1 Liter Wasser, 2 Korkflöße, 2 Lappen\nLehrkraft: dieselben Teile zum Vorführen, 2 blaue Tücher, 1 Hocker, 1 Tablett, Ersatzflöße\nJe Kind: Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein einziger Gegensatz: Bach und Fluss fließen bergab und nehmen Dinge mit, in Pfütze, Teich und See bleibt das Wasser.\n– Flussabschnitte, Fische und Hochwasser kommen nicht vor.\nDifferenzierung\n– Basis: ein Foto legen, mit „fährt“ und „bleibt“ sprechen.\n– Erweitert: Rinne steiler legen und vergleichen, eigenes Gewässer auf die Rückseite malen.\nModell und Wirklichkeit\n– Die Wanne steht für stehendes Wasser. Auch Teiche haben kleine Wellen, aber sie tragen das Floß nicht bergab. Kommt die Frage nach Wind, ehrlich sagen: „Der Wind kann es schieben. Das Wasser selbst läuft dort nicht bergab.“\nSicherheit\n– Nasse Stellen sofort wischen, Eimer unter das Rinnenende stellen, Taschen vom Boden räumen. Niemand trinkt das Versuchswasser.\nWenn die Zeit knapp wird\n– Nur zwei Durchgänge gießen, die Rollen bekommen dann beim nächsten Versuch die anderen Kinder. Das Blatt wird zu Hause oder in der Freiarbeit gemalt.\nWer früher fertig ist\n– Malt Steine und Tiere in die Bilder und erzählt dazu.",
-  "sachanalyse": "Fließen und Stehen\n– Fließgewässer befördern ihr Wasser weiter, stehende Gewässer halten es zurück [[tpw 24]]\n– In Bach und Fluss bleibt Wasser nur kurz an einer Stelle und wird dabei ständig durchmischt [[tpw 24]]\n– Unterwegs ändern sich Gefälle und Fließgeschwindigkeit [[tpw 24]]\n– Ein starkes Gefälle lässt das Wasser schnell fließen [[tpw 28]]\nNicht überall gleich\n– Am Boden und am Rand bremst die Reibung das Wasser, oben und in der Mitte fließt es schneller [[tpw 29]]\n– Ob etwas noch Bach oder schon Fluss ist, lässt sich nicht scharf trennen [[tpw 26]]\n– Hinter Wehren staut sich das Wasser, dort sieht es aus wie in einem stehenden Gewässer [[tpw 26]]\n– Im Unterlauf kann ein Fluss sehr träge fließen [[gwf 48–49]]",
+  "material": "Je Gruppe (6 Gruppen): 1 flache Wanne oder tiefes Backblech, 1 Rinne von etwa 1 m (halbe Regenrinne oder Kabelkanal, unten offen), 3 Bücher in Folie, 1 Eimer, 1 Messkanne mit 1 Liter Wasser, 2 Korkflöße, 2 Lappen\nLehrkraft: dieselben Teile zum Vorführen, 2 blaue Tücher, 1 Hocker, 1 Tablett, Ersatzflöße\nJe Kind: Buntstifte\nFür die Reserve: 6 Klumpen Knete",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Durchgänge gießen, die anderen Rollen kommen beim nächsten Mal dran. Das Blatt wird in der Freiarbeit gemalt.\nErwartetes Ergebnis\n– Das Floß in der Rinne fährt bergab, das Floß in der Wanne bleibt. Bäche und Fluss gehören aufs schräge Tuch, Teich, Seen und Pfütze aufs flache.\n– Kommt die Frage nach dem Wind: „Der Wind kann das Floß schieben. Das Wasser selbst läuft dort nicht bergab.“\nSicherheit\n– Nasse Stellen sofort wischen, Eimer unter das Rinnenende, Taschen vom Boden. Niemand trinkt das Versuchswasser.\nWer früher fertig ist\n– Malt Steine und Tiere in die Bilder und erzählt dazu.",
+  "sachanalyse": "Fließen und Stehen\n– Fließgewässer befördern ihr Wasser weiter, stehende Gewässer halten es zurück [[tpw 24]]\n– In Bach und Fluss bleibt Wasser nur kurz an einer Stelle und wird dabei ständig durchmischt [[tpw 24]]\n– Unterwegs ändern sich Gefälle und Fließgeschwindigkeit [[tpw 24]]\n– Ein starkes Gefälle lässt das Wasser schnell fließen [[tpw 28]]\nNicht überall gleich\n– Am Boden und am Rand bremst die Reibung das Wasser, oben und in der Mitte fließt es schneller [[tpw 29]]\n– Ob etwas noch Bach oder schon Fluss ist, lässt sich nicht scharf trennen [[tpw 26]]\n– Hinter Wehren wird das Wasser gestaut, dort sind die Verhältnisse ähnlich wie in einem stehenden Gewässer [[tpw 26]]\n– Im Unterlauf fließt das Wasser träge [[gwf 48–49]]",
   "lernvoraussetzungen": "Die Kinder kennen Pfützen aus dem Alltag und haben Wasser schon gegossen. Lesen ist nicht nötig. Gruppenarbeit mit festen Rollen wird angeleitet.",
   "lv": {
    "vw": [
@@ -386,6 +386,10 @@
    {
     "t": "Kannen füllen und Lappen bereitlegen",
     "tage": 0
+   },
+   {
+    "t": "Für die Reserve: 6 Klumpen Knete bereitlegen und prüfen, ob sie in der nassen Rinne haften",
+    "tage": 1
    }
   ],
   "karten": [
@@ -440,12 +444,12 @@
      {
       "v": "Bergab fließt es",
       "r": "",
-      "bild": "zeichen:ja"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 16L60 48'/><path d='M14 10l32 19'/><path d='M46 29l-12-1M46 29l-5-11'/></svg>"
      },
      {
       "v": "Hier bleibt es",
       "r": "",
-      "bild": "zeichen:warten"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40q7-5 14 0t14 0t14 0t14 0'/><path d='M4 52h56'/><circle cx='32' cy='20' r='7' fill='black'/></svg>"
      }
     ]
    },
@@ -460,12 +464,12 @@
      {
       "v": "Gießen",
       "r": "",
-      "bild": "zeichen:holen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 20l22-12l14 24l-22 12z'/><path d='M14 16q-10 2-6 16l6 6'/><path d='M46 32l8 2l-8 6'/><path d='M54 42v4M52 50v4M58 50v4'/><path d='M36 60h26'/></svg>"
      },
      {
       "v": "Floß einsetzen",
       "r": "",
-      "bild": "zeichen:zuzweit"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 4v22M32 26l-8-9M32 26l8-9'/><path d='M14 40h36v10H14zM26 40v10M38 40v10'/><path d='M4 58q7-5 14 0t14 0t14 0t14 0'/></svg>"
      },
      {
       "v": "Schauen und klatschen",
@@ -491,7 +495,46 @@
     "art": "text",
     "text": "Fließt es?\n\nBach und Fluss: Pfeil nach unten. „Bergab fließt es.“\nTeich, See und Pfütze: Punkt. „Hier bleibt es.“"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Stein stoppt den Bach",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe einen Klumpen Knete: „Baut eine Mauer unten quer in die Rinne. Setzt das Floß oben ein und gießt. Was macht es vor der Mauer?“\nFragt: „Fährt es noch? Welches Zeichen passt hinter der Mauer: Pfeil oder Punkt?“",
+   "kinder": "Drücken die Mauer fest, gießen und schauen.\nSagen: „Vorne staut es sich. Da bleibt das Floß, wie im Teich.“\nZeigen die stille Hand.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Klumpen Knete"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Flöße viermal gefahren sind. Dieselbe Rinne bekommt nun eine stehende Stelle, so merken die Kinder, dass nicht der Name, sondern das Gefälle und der freie Weg entscheiden, ob Wasser fließt. Läuft das Wasser über die Mauer, ist auch das eine Beobachtung."
+  },
+  "dida": {
+   "exemplar": "Floß in Rinne und Wanne steht für die grundlegende Unterscheidung aller Gewässer: Bach und Fluss befördern ihr Wasser weiter, Teich und See halten es zurück. Mit diesem einen Merkmal lässt sich jede Pfütze und jeder Graben einordnen.",
+   "gegenwart": "Erstklässlerinnen und Erstklässler lassen Blätter und Stöckchen in Rinnsteinen treiben und bauen nach dem Regen kleine Dämme. Dass das eine Wasser etwas mitnimmt und das andere nicht, haben sie erlebt, aber selten in Worte gefasst.",
+   "zukunft": "Fließend und stehend sind die ersten Ordnungsbegriffe für Gewässer. Darauf bauen in Klasse 3 und 4 Lebensräume mit ihren Tieren und die Abschnitte eines Flusses auf.",
+   "struktur": "Ob Wasser ein Floß fortträgt, hängt davon ab, ob es bergab laufen kann. Die schräge Rinne gibt ihm diesen Weg, die flache Wanne nicht. Wellen allein bewegen das Floß nicht zuverlässig in eine Richtung.",
+   "zugang": "Die Geschichte vom verschwundenen Floß stellt ein Rätsel, das Kinder ohne Lesen verstehen. Sie legen sich mit dem Daumen fest, gießen selbst und sehen den Unterschied nebeneinander auf einem Tisch.",
+   "bildung": "Bildungsinhalt ist, dass man an dem, was Wasser mit Dingen tut, erkennt, was für ein Gewässer vor einem liegt. Die Kinder erfahren, dass sie eine Vermutung durch eigenes Ausprobieren prüfen können, statt jemanden zu fragen.",
+   "reduktion": "Unterschieden wird nur „fährt“ und „bleibt“. Quelle, Flussabschnitte, Tiere und die Frage, wann ein Bach ein Fluss heißt, bleiben weg. Seen haben oft Zufluss und Abfluss, trotzdem läuft ihr Wasser nicht sichtbar bergab, deshalb trägt die Vereinfachung für diese Klasse.",
+   "lernaufgabe": "„Ein Floß war plötzlich fort, das andere lag noch da. Wie kann das sein?“ Die Kinder können die Antwort nur finden, indem sie beide Flöße selbst beobachten und den Unterschied der Aufbauten benennen. Die Fotos verlangen danach, die Einsicht auf echte Gewässer zu übertragen.",
+   "methodik": "Vermutet wird vor dem Gießen, weil die Kinder sonst nur bestätigen, was sie gerade sehen. Wanne und Rinne stehen gleichzeitig auf einem Tisch, damit der Vergleich nicht aus dem Gedächtnis erfolgt. Die Fotos kommen erst nach dem Versuch: Ein stilles Bild zeigt kein Fließen, die Kinder brauchen dafür die frische Erfahrung. Das Blatt nutzt Pfeil und Punkt statt Wörtern.",
+   "diff": "Alle vermuten, haben in vier Durchgängen jede Rolle und malen ihr Floß. Basis legt ein Foto mit der Handbewegung und spricht „fährt“ oder „bleibt“. Erweitert vergleicht zwei Neigungen, begründet am Foto und malt ein eigenes Gewässer. Wer beim Foto nur rät, bekommt die Frage: „Würde dein Floß dort wegfahren?“",
+   "schwierig": "Das Floß bleibt in der Rinne hängen: Rinne steiler legen oder mit etwas mehr Wasser nachgießen und sagen, warum der Versuch neu beginnt. Kinder halten Wellen auf dem See für Fließen: am Wannenfloß zeigen, dass es wackelt, aber nicht bergab fährt. Gießen wird zum Spiel: Die Kanne bekommt nur die Rolle „Gießen“ in die Hand.",
+   "momente": "Beim Daumen: Begründet ein Kind schon mit der Schräge? Beim Gießen: Schaut es dem Floß nach oder nur der Kanne? Beim Foto: Nennt es ein Zeichen für Bewegung wie weißes Wasser oder rät es nach der Größe? Auf dem Blatt: Passen Pfeil und Punkt zum Bild?"
+  }
  },
  "blaetter": [
   {

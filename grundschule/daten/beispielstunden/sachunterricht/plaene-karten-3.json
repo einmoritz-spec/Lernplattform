@@ -130,6 +130,10 @@
       "typ": "karten",
       "ref": "k2",
       "name": "Papierfrösche"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein Papierfrosch"
      }
     ],
     "kommentar": "Jedes Wort wird sofort mit dem Körper getan. Die Lehrkraft sieht auf einen Blick, wer noch unsicher ist.",
@@ -299,8 +303,8 @@
     "kommentar": "Der absichtlich schlechte Hinweis lässt die Kinder selbst sagen, was ein guter Hinweis braucht."
    }
   ],
-  "material": "1 Stofffrosch und 4 weitere Stofftiere (sonst Papierfrösche)\n24 rote Bänder oder Haargummis\nJe Paar: 2 Kartondeckel mit aufgemaltem Stern, 2 Becher, 2 Bauklötze, 2 Löffel, 2 Steine\n1 Kiste oder Kissen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wörter wie vor, hinter, unter, rechts und links beschreiben einen Ort so genau, dass ein anderer ihn findet.\n– Kein Zeichnen, kein Plan: Körper und Sprache sind die Vorstufe dafür.\nSprache\n– Ganze Wendungen vorsprechen: „unter dem Tisch“, „hinter der Tür“.\nDifferenzierung\n– Basis: zwei Dinge, Wörter auf, unter, neben, Bildkarten.\n– Erweitert: vier Dinge, rechts und links, drei immer genauere Hinweise.\nSicherheit\n– Nicht klettern, keine Schränke schließen, beim Suchen gehen.\n– Löffel und Steine bleiben auf dem Karton.\nFrühe Kinder\n– Beim Bauen ein Ding mehr dazunehmen. Beim Verstecken beraten sie das nächste Kind nicht vor.\nWenn die Zeit knapp wird\n– Gegenüber-Spiel in der Reflexion mit zwei Kindern vormachen.",
+  "material": "1 Stofffrosch, 4 weitere Stofftiere (sonst Papierfrösche)\n24 rote Bänder oder Haargummis\nJe Paar: 2 Kartondeckel mit aufgemaltem Stern, 2 Becher, 2 Bauklötze, 2 Löffel, 2 runde Steine\n1 Kiste oder Kissen\nKreppband",
+  "notizen": "Plan B\n– Raum zu eng zum Verstecken: Jede Gruppe versteckt rund um einen Tisch und zwei Stühle.\n– Zeit knapp: Das Gegenüber-Spiel machen zwei Kinder vor.\nErwartete Ergebnisse\n– auf, unter und neben gelingen fast allen. Bei rechts und links zögern viele, das rote Band hilft.\nOrganisation\n– Wer schon sicher ist, baut mit einem Ding mehr und berät beim Verstecken niemanden vor.\nSicherheit\n– Nicht klettern, keine Schranktüren schließen, beim Suchen gehen.\n– Löffel und Steine bleiben auf dem Kartondeckel.",
   "sachanalyse": "Orte beschreiben\n– Richtungsangaben und Koordinaten helfen, Orte zu finden [[prsu13 50]]\n– Landmarken und Himmelsrichtungen helfen, die eigene Umgebung zu beschreiben [[prsu13 50]]\n– Auch der eigene Schulweg lässt sich beschreiben [[prsu13 50]]\nSich zurechtfinden\n– Zurechtfinden kann man sich an natürlichen Zeichen wie auffälligen Punkten [[lpslsa26 24]]\n– In einem unbekannten Raum dienen zuerst Landmarken zur Orientierung, erst mit Erfahrung kommen Wege und Überblick dazu [[adaraum18 199]]\nVom Raum zum Plan\n– Kinder lernen Karten schrittweise lesen, beginnend beim Schulzimmer [[adaraum18 206]]\n– Offene Orientierungsaufgaben lassen verschiedene Wege zu, danach tauscht man die Strategien aus [[adaraum18 200]]\n– Von der Seite gesehen verdeckt ein Ding, was hinter ihm liegt [[huetterm98 19]]",
   "lernvoraussetzungen": "Die Kinder verstehen einfache Ansagen und kennen einige Lagewörter aus dem Alltag. Rechts und links sind noch bei vielen unsicher. Lesen ist nicht nötig.",
   "lv": {
@@ -409,6 +413,16 @@
       "v": "hinter",
       "r": "",
       "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2728%27%20r%3D%2715%27%20fill%3D%27%231f2533%27%2F%3E%3Crect%20x%3D%2728%27%20y%3D%2734%27%20width%3D%2744%27%20height%3D%2740%27%20fill%3D%27%23ffffff%27%2F%3E%3C%2Fsvg%3E"
+     },
+     {
+      "v": "links",
+      "r": "",
+      "bild": "zeichen:links"
+     },
+     {
+      "v": "rechts",
+      "r": "",
+      "bild": "zeichen:pfeil"
      }
     ]
    },
@@ -432,9 +446,9 @@
     "id": "k3",
     "name": "Auftragskarte Rücken an Rücken",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "klein",
     "stufe": "",
-    "saetze": 2,
+    "saetze": 12,
     "liste": [
      {
       "v": "1. aufstellen",
@@ -463,7 +477,45 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Frosch bei mir, Frosch bei dir",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Lässt die Paare sich gegenüber an einen Tisch setzen, jedes Kind mit Papierfrosch und Becher: „Stellt den Frosch rechts neben euren Becher.“\nFragt: „Sitzen die Frösche auf derselben Seite?“\nLässt dann beide nebeneinander sitzen und noch einmal legen.",
+   "kinder": "Legen, schauen und zeigen.\nRufen: „Die sind über Kreuz!“\nLegen nebeneinander noch einmal und sehen beide Frösche auf derselben Seite.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Becher, 2 Papierfrösche"
+    }
+   ],
+   "kommentar": "Was eben mit den Händen erlebt wurde, gilt nun auch für Dinge auf dem Tisch. Lohnt sich, wenn die Paare den Seitenwechsel sofort gesehen haben."
+  },
+  "dida": {
+   "exemplar": "Den Frosch beschreiben die Kinder mit denselben Wörtern, mit denen man jeden Ort beschreibt: die Jacke am Haken, den Ball unter der Bank, das Haus neben der Schule. Entscheidend ist, dass ein Ort immer in Beziehung zu etwas anderem angegeben wird.",
+   "gegenwart": "Erstklässler hören täglich „stell das unter den Tisch“ oder „neben die Tür“ und antworten selbst oft nur mit „da“ und Zeigen. Rechts und links sind für viele in der Mitte des Schuljahres noch nicht sicher.",
+   "zukunft": "Wegbeschreibungen, das Lesen von Plänen und das Überqueren der Straße mit links und rechts bauen auf diesen Wörtern auf. Wer früh erlebt, dass rechts vom Standpunkt abhängt, kann später einen Plan drehen.",
+   "struktur": "Eine Lage besteht aus drei Teilen: dem gesuchten Ding, einem Bezugsding und der Beziehung zwischen beiden. Bei vor, hinter, rechts und links kommt der Standpunkt des Sprechenden hinzu. auf und unter bleiben für alle gleich.",
+   "zugang": "Ein verstecktes Tier will gefunden werden, das verlangt genaue Wörter. Das Bauen ohne Sichtkontakt nimmt das Zeigen weg, und die überraschende rote Hand auf der anderen Seite macht den Standpunkt fragwürdig.",
+   "reduktion": "Ausgewählt sind sieben Lagewörter im nahen Raum. Pläne, Zeichnen und Himmelsrichtungen bleiben weg. vorn und hinten werden an Stuhl und eigenem Körper festgelegt. Diese Festlegung ist vereinfacht, aber richtig, solange der Standpunkt genannt oder gezeigt wird.",
+   "bildung": "Die Kinder erfahren, dass Sprache etwas bewirken muss: Ein anderer findet nur, was genau genug gesagt ist. Sie erleben auch, dass ihr Gegenüber dieselbe Stelle von einer anderen Seite sieht.",
+   "lernaufgabe": "„Versteck den Frosch und sag so, wo er ist, dass die anderen ihn mit höchstens drei Hinweisen finden.“ Wird nicht gefunden, fragen die Suchenden nach, und das versteckende Kind muss selbst ein genaueres Wort suchen.",
+   "methodik": "Die Wörter werden zuerst mit dem Körper gelegt, dann beim Verstecken gesprochen und schließlich ohne Sehen gebraucht, so steigt die Genauigkeit, die nötig ist. Ein Bild mit Ankreuzen wäre kürzer, würde aber nicht zeigen, ob ein Kind die Wörter selbst verwendet. Gelesen wird nichts, die Karten tragen Zeichnungen.",
+   "diff": "Alle legen, verstecken, bauen nach und stehen sich gegenüber. Basis hat die Bildkarte vor sich, gibt einen Hinweis und baut mit zwei Dingen. Erweitert gibt drei immer genauere Hinweise und baut mit vier Dingen und rechts und links. Wer beim ersten Ansagen am Stuhl ohne Blick zu den anderen richtig legt, bekommt die größere Aufgabe.",
+   "schwierig": "Kinder sagen „da“ und zeigen: bitten, die Hände auf den Rücken zu nehmen und eine Karte zu wählen. Beim Bauen wird gelugt: Rücken an Rücken wieder berühren lassen, das Spüren erinnert. rechts und links werden verwechselt: auf das rote Band schauen lassen, ohne das Kind vor der Gruppe zu verbessern.",
+   "momente": "Am Stuhl: Legt das Kind sofort oder wartet es auf die anderen? Beim Verstecken: Nennt es ein Bezugsding, also „unter dem Stuhl“ statt nur „unten“? Beim Bauen: Fragt es nach, wenn eine Angabe fehlt? Gegenüber: Staunt es nur oder kann es zeigen, warum die Seiten getauscht sind?"
+  }
  },
  "blaetter": []
 }

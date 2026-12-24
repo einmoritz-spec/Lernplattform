@@ -14,11 +14,11 @@
    ],
    "kb": "Schreiben",
    "quelle": {
-    "id": "kmk-d-sc1",
-    "t": "gestalten Texte (handschriftlich und mithilfe digitaler Schreibwerkzeuge) zielorientiert und übersichtlich, z. B. hinsichtlich Schriftgröße, Blattaufteilung, Seitenränder, Absätze."
+    "id": "th26-d-10",
+    "t": "Texte mit Hilfe digitaler Werkzeuge verfassen, gestalten und überarbeiten"
    }
   },
-  "grobziel2": "Digitale Werkzeuge für ein eigenes Medienprodukt nutzen und dessen Wirkung prüfen",
+  "grobziel2": "Den Aushang als Medienformat zweckgerecht verwenden und seine Wirkung auf Lesende prüfen",
   "grobMeta2": {
    "th": [
     "methode",
@@ -26,8 +26,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "kmk-d-tm4",
-    "t": "nutzen digitale Werkzeuge für die Gestaltung eigener medialer Produkte, z. B. für Präsentationen."
+    "id": "th26-d-medienangebot",
+    "t": "analoge und digitale Text- und Medienformate unterscheiden und zweckgerecht verwenden"
    }
   },
   "kinderziel": "Heute gestalten wir einen Aushang, den man schon aus drei Schritten versteht.",
@@ -128,12 +128,17 @@
     "tz": [
      2
     ],
-    "lehrer": "Hat den Rohtext (siehe Notizen) klein gedruckt, als ein einziger Block, verdeckt an der Tafel.\nDeckt ihn fünf Sekunden auf, deckt ihn wieder zu und fragt: „Du möchtest hingehen. Wann und wo ist das?“\nHält die Vermutungen fest und deckt noch einmal auf: „Alles steht da. Woran liegt es?“\nStellt die Frage der Stunde an die Tafel: „Wie muss ein Aushang aussehen, damit man im Vorbeigehen Was, Wann und Wo findet?“",
+    "lehrer": "Hängt den Rohtext, klein gedruckt als ein einziger Block, verdeckt an die Tafel.\nDeckt ihn fünf Sekunden auf, deckt ihn wieder zu und fragt: „Du möchtest hingehen. Wann und wo ist das?“\nHält die Vermutungen fest und deckt noch einmal auf: „Alles steht da. Woran liegt es?“\nStellt die Frage der Stunde an die Tafel: „Wie muss ein Aushang aussehen, damit man im Vorbeigehen Was, Wann und Wo findet?“",
     "kinder": "Schauen und versuchen, etwas zu entziffern.\nRaten: „Irgendwas mit Büchern.“, „Freitag?“, „Ich habe den Ort nicht gesehen.“\nSagen: „Alles ist gleich klein.“, „Es ist ein einziger Klumpen.“\nWiederholen die Frage mit eigenen Worten.",
     "medien": [
      {
       "typ": "frei",
       "name": "Rohtext als Aushang (A4), mit einem Blatt verdeckt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rohtext für Tafel und Dateien"
      }
     ],
     "kommentar": "Alle erleben das Problem als Lesende, bevor sie selbst gestalten. Die drei Fragen Was, Wann, Wo werden zum Prüfmaß der ganzen Stunde.",
@@ -177,6 +182,16 @@
       "typ": "werkz",
       "ref": "ablauf",
       "name": "Ablauf"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Übungsangaben je Gruppe"
      }
     ],
     "kommentar": "Fassung 0 liefert den Vergleichswert. Ohne ihn wäre später nicht zu sehen, ob eine Änderung wirklich geholfen hat. Jede Gruppe hat eigene Angaben, damit Testkinder nichts auswendig wissen.",
@@ -207,7 +222,7 @@
      2,
      4
     ],
-    "lehrer": "Schreibt an die Tafel: Runde 1 Größe, Runde 2 Fettdruck, Runde 3 Absätze und Platz.\nStellt je Runde zehn Minuten: ändern, speichern, drucken, testen, eintragen. Die Rollen wandern nach jeder Runde. In Runde 2 setzt das Basis-Kind eine der drei Angaben selbst fett.\nTeilt ein, dass in Runde 1 ein Basis-Kind und in Runde 3 ein Erweitert-Kind an der Tastatur sitzt.\nSchickt die Testboten in Runde 1 zwei, in Runde 2 drei, in Runde 3 vier Gruppen weiter.\nFragt beim Herumgehen: „Was habt ihr geändert? Nur das?“\nGibt schnellen Gruppen den Zusatz: Schriftart wechseln, als eigene Fassung speichern und vergleichen.",
+    "lehrer": "Schreibt an die Tafel: Runde 1 Größe, Runde 2 Fettdruck, Runde 3 Absätze und Platz. Sagt: „Je Runde nur eine Sache ändern. Warum wohl?“\nStellt je Runde zehn Minuten: ändern, speichern, drucken, testen, eintragen. Die Rollen wandern nach jeder Runde.\nLegt nach Runde 2 zwei Minuten Pause ein: „Steht auf. Macht euch groß wie eine Überschrift, klein wie das Kleingedruckte. Schaut drei Schritte weit weg und wieder nah.“\nSchickt die Testboten in Runde 1 zwei, in Runde 2 drei, in Runde 3 vier Gruppen weiter.\nFragt beim Herumgehen: „Was habt ihr geändert? Nur das?“\nGibt schnellen Gruppen den Zusatz: Schriftart wechseln, als eigene Fassung speichern und vergleichen.",
     "kinder": "Ändern in jeder Runde nur das vorgegebene Merkmal an der zuletzt gespeicherten Fassung.\nSpeichern als „Fassung 1“, „Fassung 2“, „Fassung 3“ und drucken.\nLassen testen. Das Testkind ist jedes Mal neu und kennt den Aushang noch nicht.\nTragen die Änderung und die Haken ein, zum Beispiel: „Datum riesig: Wann gefunden.“\nSchnelle vergleichen zwei Schriftarten und sagen, welche sich leichter liest.",
     "medien": [
      {
@@ -227,6 +242,11 @@
       "typ": "werkz",
       "ref": "laut",
       "name": "Lautstärke-Anzeige"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild Runden"
      }
     ],
     "kommentar": "Weil je Runde nur ein Merkmal geändert wird, lässt sich ein Unterschied im Test auf dieses Merkmal zurückführen. Die Kinder gestalten nach Wirkung statt nach Verzierung.",
@@ -239,6 +259,16 @@
      "Fertig, wenn die Zeilen 1 bis 3 ausgefüllt sind.",
      "Testkind nennt Was, Wann, Wo aus drei Schritten.",
      "Gerät, Drucke, Testprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sitzt in Runde 1 an der Tastatur, ändert mit der Schrittliste die Größe der drei Angaben und setzt in Runde 2 eine davon selbst fett."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sitzt in Runde 3 an der Tastatur, plant Absätze und freie Zeilen vorher mit dem Finger auf dem Ausdruck und notiert beim Testen auf der Rückseite, was das Testkind zuerst gesehen hat."
+     }
     ]
    },
    {
@@ -307,6 +337,11 @@
      {
       "typ": "frei",
       "name": "Klebestreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild Regeln"
      }
     ],
     "kommentar": "Im direkten Vergleich wird sichtbar, dass Gestaltung die Suche der Lesenden lenkt. Regeln zählen nur mit einem Testergebnis.",
@@ -343,8 +378,8 @@
     "kommentarAp": "Der Kreis schließt die Gruppenarbeit und lässt jedes Kind ohne Bewertung seinen Stand zeigen."
    }
   ],
-  "material": "8 Geräte mit Textverarbeitung und ein Drucker; je Gerät die Datei „Aushang“ mit dem Rohtext und den Übungsangaben der Gruppe (Notizen)\nEin Ausdruck des Rohtexts für die Tafel und ein Blatt zum Verdecken\n24 Blätter „Unser Testprotokoll“: eines je Kind, die Tabelle führt die Gruppe auf einem davon\nPapier für 40 Ausdrucke, Klebeband für die Testlinien (drei Kinderschritte), Klebestreifen, je Kind zwei Klebepunkte\nBasis: Schrittliste auf dem Blatt, ändert Größe und Fettdruck; Erweitert: plant Absätze und Blattaufteilung\nWerkzeuge der App: Ablauf, Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Größe, Hervorhebung, Absätze und Platz entscheiden, ob Lesende das Wichtige finden. Das kann man ausprobieren.\n– Vorher ausprobieren: Rohtext in Schriftgröße 11 drucken. Aus drei Schritten darf man in fünf Sekunden Wann und Wo nicht sicher finden. Eine Überschrift in Größe 36 muss man dagegen lesen können.\n– Findet kein echter Büchertausch statt, bleiben die Übungsangaben. Dann steht groß „Übung“ auf dem Aushang und er wird nicht im Schulhaus aufgehängt.\n– Ohne Drucker: Testkinder lesen am Bildschirm, immer in der Ansicht „ganze Seite“.\n\nRohtext (ein einziger Absatz, Schrift 11)\n– „Hallo alle zusammen! Wir haben uns etwas Schönes ausgedacht und möchten euch davon erzählen. Viele von euch haben zu Hause Bücher, die sie schon gelesen haben. Diese Bücher können bei uns neue Leser finden. Deshalb gibt es bald einen Büchertausch. Er ist am [Tag] um [Zeit] in [Ort]. Bringt höchstens drei Bücher mit, die noch gut erhalten sind. Für jedes Buch bekommt ihr eine Tauschkarte. Mit der Karte dürft ihr euch ein anderes Buch aussuchen. Wir freuen uns auf euch!“\n\nÜbungsangaben je Gruppe (Tag, Zeit, Ort)\n– 1: Montag, 9 Uhr, der Aula · 2: Dienstag, 10 Uhr, der Bücherei · 3: Mittwoch, 11 Uhr, der Turnhalle · 4: Donnerstag, 12 Uhr, Raum 4\n– 5: Freitag, 8 Uhr, dem Musikraum · 6: Montag, 13 Uhr, dem Speiseraum · 7: Dienstag, 14 Uhr, dem Hortraum · 8: Mittwoch, 15 Uhr, dem Werkraum\n\nTestplan\n– Testbote aus Gruppe 1 geht bei Fassung 0 zu Gruppe 2, bei Fassung 1 zu Gruppe 3, bei 2 zu Gruppe 4, bei 3 zu Gruppe 5. Die anderen Gruppen ebenso reihum.\n– Haken nur, wenn die Angabe richtig genannt wird. „Was“ kennen alle schon vom eigenen Text. Darum gibt es den Haken nur, wenn das Testkind das Wort „Büchertausch“ wirklich gesehen hat.\n\nTafelbild\n– Aus drei Schritten lesbar? Was · Wann · Wo\n– Mögliche Regeln: Das Wichtigste groß. Jede Angabe in eine eigene Zeile. Nur wenig fett. Platz um das Wichtige.\n\nDifferenzierung\n– Basis: an der Tastatur in Runde 1, Schrittliste, Größe und Fettdruck der drei Angaben, Satzanfang.\n– Erweitert: an der Tastatur in Runde 3, plant die Blattaufteilung vorher mit dem Finger auf Papier, leitet eine Regel ab, notiert beim Testen auf der Rückseite, was das Testkind zuerst gesehen hat.\n– Schnelle Gruppen: Zusatzfassung mit anderer Schriftart, von einem weiteren Testboten prüfen lassen.\n– Bei 5 oder 4 übrigen Kindern: Vierergruppe mit zwei Testboten.\n\nWenn die Zeit knapp wird\n– Runde 2 (Fettdruck) entfällt oder wird mit Runde 1 zusammengelegt. Die Galerie dauert dann fünf Minuten.",
+  "material": "8 Geräte mit Textverarbeitung, 1 Drucker, 50 Blatt Papier\nDatei „Aushang“ auf jedem Gerät\n1 Ausdruck des Rohtexts und 1 Blatt zum Verdecken\n24-mal Blatt „Unser Testprotokoll“\nKlebeband für die Testlinien, Klebestreifen, 48 Klebepunkte",
+  "notizen": "Plan B\n– Ohne Drucker: Testkinder lesen am Bildschirm in der Ansicht „ganze Seite“.\n– Wenn die Zeit knapp wird: Runde 2 entfällt oder kommt zu Runde 1, die Galerie dauert dann fünf Minuten.\n\nErwartete Ergebnisse\n– Größe und eigene Zeilen helfen meist am stärksten, alles fett hilft wenig. Ein anderes Ergebnis wird mit seinem Testbeleg stehen gelassen.\n\nOrganisation\n– Rollen wandern nach jeder Runde. Bei übrigen Kindern Vierergruppe mit zwei Testboten.\n– „Was“ zählt nur, wenn das Testkind „Büchertausch“ wirklich gesehen hat.\n– Keine Kindernamen und Fotos auf dem Aushang.",
   "sachanalyse": "Gestalten am Gerät\n– Gestaltet wird mit Schriftart, Schriftgröße, Blattaufteilung, Seitenrändern und Absätzen [[kmkdp22 13]] [[lpdlsa26 26]]\n– Zur Bedienung gehören Umschalttaste, Leertaste, Enter-Taste und die Taste zum Zurücknehmen einer Eingabe [[lpdlsa26 26]]\n– Dateien werden sicher gespeichert, wiedergefunden und geordnet aufbewahrt [[mkrnrw 1]]\nÜberarbeiten am Bildschirm\n– Beim Schreiben greifen Planen, Formulieren und Überarbeiten mehrfach ineinander [[hennes22 1–2]]\n– Am Gerät lassen sich Ideen ausprobieren und Schreibpläne leichter nachbessern [[hennes22 2]]\n– Ohne Grundkenntnisse kann das Gerät vom Schreiben ablenken, ein „Computer-Führerschein“ kann vorbereiten [[hennes22 2]]\n– Eine geübte Tastatureingabe lässt mehr Aufmerksamkeit, sich auf die Lesenden einzustellen [[hennes22 2]]\nVeröffentlichen\n– Eigene Texte werden unter Beachtung von Datenschutz und Urheberrecht veröffentlicht [[lpdth26 22]]\n– Fotos mit erkennbaren Personen dürfen nur mit Einwilligung veröffentlicht werden [[urhg2]] [[urhg13]] [[rlpwerke]]",
   "lernvoraussetzungen": "Die Kinder können ein Gerät starten, Wörter tippen und Text mit dem Finger oder der Maus markieren, auch wenn das noch langsam geht. Sie haben Aushänge und Plakate im Alltag gesehen. Gezielt formatiert haben die meisten noch nicht.",
   "lv": {
@@ -408,6 +443,109 @@
    "Die Schülerinnen und Schüler können mit dem Testprotokoll genau die Wirkung jeder Fassung an Testkindern überprüfen.",
    "Die Schülerinnen und Schüler können anhand ihrer Testergebnisse nachvollziehbar eine Änderung als besonders hilfreich begründen.",
    "Die Schülerinnen und Schüler können in der Dreiergruppe zuverlässig die Datei unter Gruppennamen speichern."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Härtetest aus sechs Schritten",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Klebt eine zweite Linie, sechs Schritte entfernt.\nSagt: „Haltet euren fertigen Aushang hoch. Das Testkind steht jetzt doppelt so weit weg. Was überlebt?“\nFragt danach: „Warum gerade das? Was müsste größer sein, wenn der Aushang am Ende eines langen Flurs hängt?“",
+   "kinder": "Lassen ein Kind aus einer anderen Gruppe von der zweiten Linie schauen.\nNennen: „Nur die Überschrift.“, „Die Uhrzeit ist weg.“\nOrdnen auf der Rückseite des Protokolls: das Wichtigste, das Zweite, das Dritte.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die fertigen Aushänge, Klebeband für die zweite Linie"
+    }
+   ],
+   "kommentar": "Aus größerem Abstand bleibt nur die oberste Stufe lesbar. Daran sehen die Kinder, dass Größe eine Rangfolge macht. Das lohnt sich, wenn die Galerie früh endet."
+  },
+  "dida": {
+   "exemplar": "Der Aushang zum Büchertausch steht für Texte, die im Vorbeigehen gelesen werden: Plakate, Einladungen, Hinweisschilder. An ihm lässt sich prüfen, dass Gestaltung Arbeit für die Lesenden leistet. Was die Kinder über Größe, Fettdruck und Platz herausfinden, gilt auch für Referatsblätter und Überschriften.",
+   "gegenwart": "Drittklässler gehen täglich an Aushängen im Schulhaus vorbei und suchen Termine oder Räume. Sie gestalten selbst Zettel für Geburtstage, Flohmärkte oder die Familie. Oft ist dort alles gleich groß oder alles bunt.",
+   "zukunft": "Später gliedern die Kinder Sachtexte, Vorträge und eigene Seiten mit Überschriften und Absätzen. Die Frage, was eine lesende Person zuerst finden soll, bleibt dabei dieselbe. Auch das planvolle Ändern und Testen kehrt beim Überarbeiten von Texten wieder.",
+   "struktur": "Lesbarkeit hängt vom Abstand, von der Zeit und von der Hierarchie ab. Ein Merkmal hilft nur, wenn es sich vom Rest abhebt: Ist alles groß oder fett, sticht nichts hervor. Die Testangaben Was, Wann, Wo sind das Maß, an dem jede Änderung geprüft wird.",
+   "zugang": "Die Kinder scheitern zuerst selbst als Lesende: Nach fünf Sekunden finden sie Tag und Ort nicht. Aus diesem Erlebnis wird die Leitfrage. Der Test mit Kindern aus anderen Gruppen liefert danach sofort eine Antwort, ohne dass die Lehrkraft bewerten muss.",
+   "reduktion": "Geändert werden nur Größe, Fettdruck, Absätze und Platz, jeweils eines je Runde. Farben, Bilder und Rahmen bleiben weg, weil sie beim Anfänger schnell zum Verzieren werden. Ein Test mit einem Kind je Runde ist keine sichere Messung, sondern ein Hinweis. Deshalb wird jede Regel als Vermutung mit Beleg formuliert.",
+   "methodik": "Fassung 0 wird vor jeder Änderung getestet, damit es einen Vergleichswert gibt. Die Runden folgen nacheinander, damit ein Unterschied einem Merkmal zugeordnet werden kann. Dreiergruppen mit wechselnden Rollen Tastatur, Zeigen und Testbote geben jedem Kind eine Aufgabe. Testkinder aus anderen Gruppen kennen den Aushang nicht, was in der eigenen Gruppe nicht ginge.",
+   "diff": "Alle testen, ändern und speichern in der Gruppe. Basis sitzt in Runde 1 mit der Schrittliste an der Tastatur und ändert Größe und eine fette Angabe. Erweitert plant in Runde 3 die Blattaufteilung und leitet eine allgemeine Regel ab. Braucht ein Basis-Kind beim Markieren länger als zwei Versuche, zeigt das Gruppenmitglied mit der Rolle Zeigen den Weg, ohne selbst zu tippen.",
+   "schwierig": "Gruppen ändern in einer Runde mehrere Merkmale zugleich: Die Lehrkraft fragt „Welche eine Sache war neu?“ und lässt den Rest rückgängig machen. Ein Testkind rät aus der Erinnerung: Gezählt wird nur, was es als gesehen nennt, und jede Runde kommt ein neues Kind. Der Drucker staut: Eine Gruppe testet am Bildschirm in der Ansicht „ganze Seite“."
+  },
+  "vorher": [
+   {
+    "t": "Klären, ob wirklich ein Büchertausch stattfindet, und Tag, Zeit und Ort erfragen. Sonst bleiben die Übungsangaben und oben steht groß „Übung“.",
+    "tage": 7
+   },
+   {
+    "t": "Rohtext in Schriftgröße 11 drucken und prüfen: Aus drei Schritten darf man in fünf Sekunden Wann und Wo nicht finden, eine Überschrift in Größe 36 muss man lesen können.",
+    "tage": 3
+   },
+   {
+    "t": "Auf 8 Geräten die Datei „Aushang“ mit Rohtext und den Angaben der jeweiligen Gruppe anlegen, Autokorrektur ausschalten.",
+    "tage": 1
+   },
+   {
+    "t": "Rollenkarten drucken, Blätter kopieren, Rohtext für die Tafel ausdrucken, Drucker prüfen.",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe eine Testlinie in drei Kinderschritten Abstand kleben, Geräte laden.",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rohtext für Tafel und Dateien",
+    "art": "text",
+    "text": "Ein einziger Absatz in Schrift 11:\n\nHallo alle zusammen! Wir haben uns etwas Schönes ausgedacht und möchten euch davon erzählen. Viele von euch haben zu Hause Bücher, die sie schon gelesen haben. Diese Bücher können bei uns neue Leser finden. Deshalb gibt es bald einen Büchertausch. Er ist am [Tag] um [Zeit] in [Ort]. Bringt höchstens drei Bücher mit, die noch gut erhalten sind. Für jedes Buch bekommt ihr eine Tauschkarte. Mit der Karte dürft ihr euch ein anderes Buch aussuchen. Wir freuen uns auf euch!"
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Tastatur",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Zeigen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Testbote",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Übungsangaben je Gruppe",
+    "art": "text",
+    "text": "Zum Einsetzen in die Datei (Tag, Zeit, Ort)\n1: Montag, 9 Uhr, der Aula\n2: Dienstag, 10 Uhr, der Bücherei\n3: Mittwoch, 11 Uhr, der Turnhalle\n4: Donnerstag, 12 Uhr, Raum 4\n5: Freitag, 8 Uhr, dem Musikraum\n6: Montag, 13 Uhr, dem Speiseraum\n7: Dienstag, 14 Uhr, dem Hortraum\n8: Mittwoch, 15 Uhr, dem Werkraum\n\nTestplan: Der Testbote aus Gruppe 1 geht bei Fassung 0 zu Gruppe 2, bei 1 zu Gruppe 3, bei 2 zu Gruppe 4, bei 3 zu Gruppe 5. Die anderen Gruppen ebenso reihum."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Aus drei Schritten lesbar?\nWas · Wann · Wo\n\nRunde 1: Größe\nRunde 2: Fettdruck\nRunde 3: Absätze und Platz\n\nMögliche Regeln am Ende\nDas Wichtigste groß.\nJede Angabe in eine eigene Zeile.\nNur wenig fett.\nPlatz um das Wichtige."
+   }
   ]
  },
  "blaetter": [
@@ -476,7 +614,7 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "zh": 12,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",

@@ -15,7 +15,7 @@
    "leitidee": "Raum und Form",
    "quelle": {
     "id": "th26-m-18",
-    "t": "geometrische Abbildungen in Mustern (z. B. in Bandornamenten) erkennen und beschreiben"
+    "t": "geometrische Abbildungen in Mustern (z. B. in Bandornamenten) erkennen und beschreiben (z.B. Spiegelung, Verschiebung)"
    }
   },
   "amk": [
@@ -154,7 +154,7 @@
      3
     ],
     "lehrer": "Gibt jeder Dreiergruppe das Blatt, je einen Streifen Transparentpapier und einen kleinen Spiegel. Rollen: Schieben, Spiegeln, Eintragen. Nach jedem Band wechseln.\nZeigt an Band B: Spiegel senkrecht auf das Band stellen. Sieht das Spiegelbild genauso aus wie der verdeckte Teil, ist dort eine Achse.\nFragt: „Wo genau steht dein Spiegel? Gibt es noch eine Stelle?“\nErinnert nach 15 Minuten: „Jetzt die Tabelle füllen und Gruppen bilden.“",
-    "kinder": "Verteilen Rollen.\nPausen ein Motiv ab, schieben und markieren die Strecke mit zwei Strichen.\nStellen den Spiegel quer und auf die Mittellinie und vergleichen.\nTragen ja oder nein ein und bilden Gruppen. Basis bearbeitet A bis C, Erweitert A bis F.",
+    "kinder": "Verteilen die Rollen.\nPausen ein Motiv ab, schieben und markieren die Strecke mit zwei Strichen.\nStellen den Spiegel quer und auf die Mittellinie und vergleichen.\nTragen ja oder nein ein und bilden Gruppen.",
     "medien": [
      {
       "typ": "blatt",
@@ -179,6 +179,16 @@
      "Fertig, wenn die Tabelle gefüllt ist und jede Gruppe ein Band hat.",
      "Eine Nachbargruppe prüft ein Band nach.",
      "Untersuchungsbänder"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe prüft die Bänder A bis C mit Schieben und Spiegel quer und bildet zwei Gruppen: „mit Spiegel quer“ und „nur geschoben“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe prüft A bis F, auch mit dem Spiegel längs, bildet vier Gruppen und untersucht bei F, ob halbes Schieben mit Umklappen passt."
+     }
     ]
    },
    {
@@ -195,12 +205,22 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt die sechs Bänder groß an die Tafel und lässt Gruppen nacheinander sortieren.\nFragt bei Band C: „Warum hat ein Tannenband Spiegel, obwohl niemand gespiegelt hat?“\nFasst vier Gruppenschilder: „nur geschoben“, „Spiegel quer“, „Spiegel längs“, „längs und quer“.\nFragt zu F: „Schieben klappt. Aber was passiert, wenn du nur halb schiebst und umklappst?“",
-    "kinder": "Legen und begründen.\nErklären: „Die Tanne ist schon selbst spiegelgleich.“\nSchreiben die Schilder ab.\nErweitert zeigt: „Halb schieben, umklappen, dann passt es.“",
+    "lehrer": "Heftet die sechs Bänder groß an die Tafel und lässt Gruppen nacheinander sortieren.\nFragt bei Band C: „Warum hat ein Tannenband Spiegel, obwohl niemand gespiegelt hat?“\nHängt vier Schilder auf: „nur geschoben“, „Spiegel quer“, „Spiegel längs“, „längs und quer“.\nFragt zu F: „Schieben klappt. Was passiert, wenn du nur halb schiebst und umklappst?“",
+    "kinder": "Legen und begründen mit dem Spiegel.\nErklären: „Die Tanne ist selbst schon spiegelgleich.“\nOrdnen jedes Band unter ein Schild.\nEin Kind zeigt an F: „Halb schieben, umklappen, dann passt es.“",
     "medien": [
      {
       "typ": "frei",
       "name": "6 große Bänder, 4 Schilder, Spiegel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Das Gespräch klärt den häufigsten Irrtum: Das Muster hat eine Achse, wenn der Spiegel passt, gleich wie das Band entstanden ist."
@@ -251,6 +271,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gruppenzettel"
      }
     ],
     "kommentar": "Entwerfen nach Vorgabe ist die Umkehrung des Untersuchens. Wer das Band baut, muss vorher wissen, woran man die Gruppe erkennt.",
@@ -262,6 +287,16 @@
      "Fertig, wenn mindestens vier Wiederholungen und ein Name da sind.",
      "Prüfe mit dem Spiegel, ob dein Band zur Gruppe passt.",
      "Mein Band für das Museum"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht einen Zettel „nur geschoben“ oder „Spiegel quer“ und entwirft dazu ein Band."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht „Spiegel längs“ oder „längs und quer“. Wer fertig ist, entwirft ein Band wie F, das nach halbem Schieben und Umklappen passt."
+     }
     ]
    },
    {
@@ -279,8 +314,8 @@
      3,
      4
     ],
-    "lehrer": "Teilt in zwei Hälften: Die einen lassen ihre Bänder am Platz liegen, die anderen besuchen mit Spiegel. Nach 6 Minuten Wechsel.\nGibt den Auftrag: „Rate die Gruppe, prüfe mit dem Spiegel, dann klappe den Knick auf.“\nFragt nach: „Was habt ihr falsch geraten? Warum?“",
-    "kinder": "Bleiben als Museumsführer oder gehen als Besucher.\nRaten, prüfen, lesen die Lösung.\nSagen etwa: „Ich dachte, nur geschoben, aber der Spiegel passt quer.“",
+    "lehrer": "Teilt in zwei Hälften: Die eine bleibt bei ihren Bändern, die andere geht mit Spiegel herum. Nach 6 Minuten Wechsel.\nSagt den Auftrag: „Rate die Gruppe, prüfe mit dem Spiegel, dann klappe den Knick auf.“\nFragt nach: „Was hast du falsch geraten? Warum?“",
+    "kinder": "Stehen als Museumsführer bei ihrem Band oder gehen als Besucher herum.\nRaten, prüfen, lesen die Lösung unter dem Knick.\nPasst die Lösung nicht zum Spiegel, sagen sie es dem Museumsführer, und beide prüfen noch einmal.\nSagen etwa: „Ich dachte, nur geschoben, aber der Spiegel passt quer.“",
     "medien": [
      {
       "typ": "frei",
@@ -304,19 +339,23 @@
      2,
      3
     ],
-    "lehrer": "Legt ein neues Band hin: lauter Buchstaben „T“. „Welche Gruppe? Wie prüft ihr das?“\nLässt Daumen zeigen: „Spiegel längs? Spiegel quer?“\nFragt: „Wo im Alltag habt ihr Bänder dieser Art gesehen?“\nFragt: „Was war beim Prüfen am schwersten?“",
+    "lehrer": "Malt ein neues Band an die Tafel: sechs gleiche Buchstaben „T“. „Welche Gruppe? Wie prüft ihr das?“\nLässt mit dem Daumen antworten: „Spiegel längs?“ und „Spiegel quer?“\nFragt: „Wo habt ihr Bänder gesehen, bei denen man spiegeln kann?“\nFragt: „Was war beim Prüfen am schwersten?“",
     "kinder": "Prüfen im Kopf und mit dem Spiegel: quer ja, längs nein.\nZeigen Daumen.\nNennen Borten am Pullover, Zäune, Fliesenkanten.\nSagen, zum Beispiel: „Den Spiegel genau in die Mitte stellen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein Band aus T-Buchstaben, Spiegel"
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Spiegel"
      }
     ],
     "kommentar": "Ein bekannter Buchstabe überträgt die Prüfung auf ein neues Motiv: Er hat nur eine Achse, und sie steht quer zum Band."
    }
   ],
-  "material": "Einstieg: Band A auf 2 Folien kopiert, Dokumentenkamera\n8 mal Blatt „Untersuchungsbänder“ (je Dreiergruppe eins, plus Reserve für die Tafel als Vergrößerung)\nJe Dreiergruppe: 2 Streifen Transparentpapier, 1 kleiner Spiegel (Schulspiegel), 1 Bleistift\nTafel: 6 Bänder auf A3 vergrößert, 4 Schilder „nur geschoben“, „Spiegel quer“, „Spiegel längs“, „längs und quer“\nJe Kind: 1 mal Blatt „Mein Band“, Buntstifte; je 2 Kinder 1 Spiegel\nGruppenzettel: 8 mal „nur geschoben“, 8 mal „Spiegel quer“, 4 mal „Spiegel längs“, 4 mal „längs und quer“; Basiskinder bekommen die ersten beiden, sichere Kinder die anderen\nReflexion: 1 Band aus 6 gleichen T-Buchstaben\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Jedes Band lässt sich verschieben. Manche haben zusätzlich Achsen quer oder längs, und das lässt sich nachprüfen.\n– Wo das Stück beginnt, ist nicht festgelegt. Die Schiebestrecke ist trotzdem immer gleich.\nLösungen\n– A (Fahnen): nur geschoben. B (Fahnen, abwechselnd gewendet): quer. C (Tannen): quer. D (Dreiecke oben und unten): längs. E (oben und unten, abwechselnd gewendet): längs und quer. F (abwechselnd oben und unten): weder quer noch längs; nach halbem Schieben und Umklappen passt es.\n– Schiebestrecke: A, C und D um ein Motiv, B, E und F um zwei.\n– T-Band: quer ja, längs nein.\nTypisches auffangen\n– Spiegel schräg: senkrecht zum Band oder genau auf die gestrichelte Linie stellen.\n– „C ist nur geschoben“: den Spiegel durch eine Tanne stellen.\nDifferenzierung\n– Basis: Bänder A bis C, unterscheidet nur „Spiegel quer“ und „nur geschoben“.\n– Erweitert: D bis F, beim Entwerfen ein Band, das erst beim Verschieben mit Umklappen passt.\nSicherheit\n– Kunststoffspiegel verwenden, keine Glasscherben.\nWenn die Zeit knapp wird\n– Die Bewegungspause verkürzen und das Museum auf einen Wechsel begrenzen.",
+  "material": "Dokumentenkamera, Band A auf 2 Folien, 6 Bänder auf A3, Magnete\nJe Dreiergruppe (8): 2 Streifen Transparentpapier, 1 Spiegel, Bleistift\nJe Kind: Blatt „Mein Band“, Buntstifte, je 2 Kinder 1 Spiegel\nReserve: Karopapier\nTimer",
+  "notizen": "Plan B\n– Ohne Dokumentenkamera: zwei Folienstreifen ans Fenster halten.\n– Zeit knapp: Bewegungspause verkürzen, im Museum nur ein Wechsel.\nErwartete Ergebnisse\n– Siehe Karte „Lösungen“. Die Gruppe eines eigenen Bandes gilt, wenn der Spiegel sie bestätigt, auch wenn ein anderer Zettel gezogen war.\nSicherheit\n– Nur Kunststoffspiegel verwenden.\nOrganisation\n– Basiskinder ziehen nur aus den Zetteln „nur geschoben“ und „Spiegel quer“. Bei 24 Kindern bleiben keine Zettel übrig.\n– Spiegel nach jeder Phase an einer Stelle sammeln.",
   "sachanalyse": "Bänder und ihre Bewegungen\n– Bandornamente sind streifenförmige Muster, die durch regelmäßiges Verschieben eines Motivs entstehen [[pkcsy2 2–3]]\n– Bei manchen Bändern liegt eine Spiegelachse auf der Mittellinie, das ist die Längsspiegelung [[pkcsy2 3]]\n– Bei der Querspiegelung stehen die Spiegelachsen senkrecht zur Richtung des Bandes [[pkcsy2 3]]\n– Bei der Schubspiegelung wird verschoben und zugleich an der Mittellinie gespiegelt [[pkcsy2 3]]\n– Insgesamt gibt es nur sieben verschiedene Symmetrie-Typen von Bandornamenten [[pkcsy2 3]]\nPrüfen und Einteilen\n– Der gleichbleibende Abstand der Wiederholung heißt Elementarabstand [[siemsym3 2]]\n– Verschiedene Einteilungen eines Bandes können richtig sein [[siemsym3 2, 5]]\n– Mit Transparentpapier einen Abschnitt abpausen und weiterschieben macht das Verschieben sichtbar [[siemsym4 3]]\nUmwelt\n– Friese, Borten, Schlüsselbänder und Zopfmuster sind Bandornamente aus dem Alltag [[pkcsy2 2–3]]",
   "lernvoraussetzungen": "Die Kinder kennen die Achsensymmetrie bei einzelnen Figuren, haben mit dem Spiegel gearbeitet und Muster fortgesetzt. Ganze Bänder haben sie noch nicht untersucht.",
   "lv": {
@@ -389,7 +428,132 @@
    "Der Schüler kann mit dem Spiegel nachprüfbar die Spiegelachsen quer und längs in Bändern bestimmen.",
    "Der Schüler kann in der Dreiergruppe nach den Merkmalen „Spiegel quer“ und „Spiegel längs“ begründet die Bänder ordnen.",
    "Der Schüler kann auf einem Streifen Karopapier zu einer vorgegebenen Gruppe passend ein eigenes Band entwerfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Spuren im Sand",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Malt zwei Fußspuren versetzt an die Tafel: links, rechts, links, rechts. „Welches Band aus unserer Liste läuft so ähnlich? Zeichnet eine solche Spur mit eurem eigenen Motiv.“\nFragt: „Passt hier der Spiegel?“",
+   "kinder": "Vergleichen mit Band F.\nZeichnen auf Karopapier ein Motiv oben, dann versetzt unten gespiegelt, und wiederholen beides.\nPrüfen mit dem Spiegel: weder quer noch längs.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Blatt Karopapier, Spiegel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Museum früh endet. Die Spur macht die Bewegung von Band F am eigenen Gehen verständlich und wird selbst nachgebaut."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schilder für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "nur geschoben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spiegel quer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spiegel längs",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "längs und quer",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gruppenzettel",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "nur geschoben",
+      "r": "",
+      "bild": "",
+      "n": 8
+     },
+     {
+      "v": "Spiegel quer",
+      "r": "",
+      "bild": "",
+      "n": 8
+     },
+     {
+      "v": "Spiegel längs",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "längs und quer",
+      "r": "",
+      "bild": "",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "A Fahnen: nur geschoben (um ein Motiv)\nB Fahnen abwechselnd gewendet: Spiegel quer (um zwei Motive)\nC Tannen: Spiegel quer (um ein Motiv)\nD Dreiecke oben und unten: Spiegel längs (um ein Motiv)\nE oben und unten, abwechselnd gewendet: längs und quer (um zwei Motive)\nF abwechselnd oben und unten: weder quer noch längs, nach halbem Schieben und Umklappen passt es (ganze Verschiebung: zwei Motive)\n\nBand aus T: Spiegel quer ja, längs nein."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Spiegel aus Kunststoff besorgen: 12 Stück",
+    "tage": 3
+   },
+   {
+    "t": "Blatt „Untersuchungsbänder“ kopieren, die sechs Bänder für die Tafel auf A3 vergrößern, Band A zweimal auf Folie kopieren",
+    "tage": 2
+   },
+   {
+    "t": "An einem Band selbst prüfen, ob Spiegel und Transparentpapier auf dem Ausdruck gut zu sehen sind",
+    "tage": 2
+   },
+   {
+    "t": "Schilder und Gruppenzettel drucken, Transparentpapier in Streifen schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Sechs Borten aus denselben einfachen Teilen zeigen, dass sich Bänder nicht nach ihrem Aussehen, sondern nach ihren Bewegungen ordnen lassen. Fahnen mit und ohne Wenden machen das besonders deutlich, denn das Motiv ist gleich und die Gruppe trotzdem eine andere.",
+   "gegenwart": "Borten an Kleidung, Schlüsselbänder und Zäune begegnen Drittklässlern täglich. Manche flechten oder knüpfen selbst Armbänder und merken, dass sich das Muster wiederholt, ohne die Art der Wiederholung benennen zu können.",
+   "zukunft": "Aus Schieben und Spiegeln an Bändern werden in Klasse 4 die geometrischen Abbildungen an Figuren auf dem Raster und später die Einteilung von Ornamenten. Das Ordnen nach geprüften Eigenschaften braucht man ebenso bei Vierecken und Körpern.",
+   "struktur": "Jedes Band kommt durch Verschieben mit sich zur Deckung. Dazu können Achsen quer oder längs treten. Ob eine Achse da ist, hängt am fertigen Muster und nicht daran, wie es gezeichnet wurde. Schieben mit Umklappen ist eine eigene Bewegung.",
+   "zugang": "Das Folienband, das plötzlich wieder passt, macht die Verschiebung zu etwas, das man sehen und stoppen kann. Spiegel und Transparentpapier geben jedem Kind ein Prüfgerät. Das Museum liefert den Grund, genau zu sortieren.",
+   "reduktion": "Von den möglichen Deckabbildungen werden nur Verschiebung und Achsenspiegelung benannt. Punktspiegelung kommt nicht vor, die Schubspiegelung nur als „halb schieben und umklappen“ an einem Band. Die Bänder werden als beliebig fortsetzbar behandelt, die Enden zählen nicht.",
+   "methodik": "Untersuchen kommt vor Entwerfen, weil ein Band nach Vorgabe nur bauen kann, wer weiß, woran man die Vorgabe erkennt. Feste Rollen am Werkzeug verhindern, dass ein Kind alles prüft. Die Sicherung sortiert große Bänder an der Tafel, so wird am Irrtum bei den Tannen für alle argumentiert. Das Museum lässt die eigenen Bänder von anderen nachprüfen.",
+   "diff": "Alle prüfen mit Spiegel und Papier, entwerfen ein Band und besuchen das Museum. Basis untersucht A bis C und baut für zwei Gruppen. Erweitert untersucht D bis F und entwirft mit Längsachse oder wie Band F. Entschieden wird nach Band B: Gruppen, die die Querachse sicher finden, gehen zu D bis F weiter.",
+   "schwierig": "Der Spiegel steht schräg und zeigt Achsen, die es nicht gibt: auf die Linien und senkrecht zum Band stellen. Bei den Tannen heißt es „nur geschoben“: den Spiegel mitten durch eine Tanne setzen. Längs und quer werden vertauscht: mit dem Arm die Bandrichtung zeigen und dann die Achse dagegen halten."
+  }
  },
  "blaetter": [
   {
@@ -404,7 +568,7 @@
    "bs": [
     {
      "typ": "text",
-     "text": "Schiebt mit Transparentpapier. Stellt den Spiegel **quer** über das Band und **längs** auf die gestrichelte Linie. Alle: A bis C. Stern: D bis F."
+     "text": "Schiebt mit Transparentpapier. Stellt den Spiegel **quer** über das Band und **längs** auf die gestrichelte Linie. Alle prüfen A bis C. Sternchenaufgabe: D bis F."
     },
     {
      "typ": "bild",

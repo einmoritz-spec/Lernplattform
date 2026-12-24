@@ -36,7 +36,7 @@
     "diff": {
      "an": true,
      "basis": "mit zwei Papieren, Bär und Maus",
-     "erw": "mit fünf Körnungen, die sie an der Zahl auf der Rückseite prüfen"
+     "erw": "mit fünf Körnungen, die sie an den Punkten auf der Rückseite prüfen"
     }
    },
    {
@@ -137,12 +137,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt je Paar drei Papierquadrate hin, mit der rauen Seite nach oben gemischt. Die Zahl steht unten.\nZeigt die Tierkarten: „Der Bär ist grob, die Maus ist fein, die Katze dazwischen.“\nSagt: „Augen zu, fühlen, in eine Reihe legen. Das Partnerkind schaut zu und tauscht dann.“\nPrüft an der Zahl auf der Rückseite: kleine Zahl ist grob.",
-    "kinder": "Fühlen mit geschlossenen Augen und legen die Papiere in eine Reihe.\nLegen die Tierkarten dazu.\nDrehen um und vergleichen die Zahlen.",
+    "lehrer": "Legt je Paar drei Papierquadrate hin, rau nach oben und gemischt. Auf der Rückseite sind Punkte: ein Punkt ganz grob, zwei Punkte mittel, drei Punkte fein.\nZeigt die Tierkarten: „Der Bär ist grob, die Maus ist fein, die Katze liegt dazwischen.“\nSagt: „Augen zu, fühlen, in eine Reihe legen. Das Partnerkind schaut zu, dann tauscht ihr.“\nLässt umdrehen: „Zählt die Punkte. Liegt eins, zwei, drei?“",
+    "kinder": "Fühlen mit geschlossenen Augen und legen die Papiere in eine Reihe.\nLegen die Tierkarten dazu.\nDrehen um und zählen die Punkte.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar 3 Papierquadrate Körnung 60, 120 und 240, je 8 mal 8 cm"
+      "name": "je Paar 3 Papierquadrate 8 mal 8 cm mit Punkten auf der Rückseite"
      },
      {
       "typ": "karten",
@@ -155,9 +155,9 @@
      "6 Minuten",
      "Ordne die Papiere mit geschlossenen Augen.",
      "Zu zweit, ihr wechselt",
-     "Tierkarten, Zahl auf der Rückseite",
+     "Tierkarten, Punkte auf der Rückseite",
      "Fertig, wenn die Reihe liegt.",
-     "Zahlen umdrehen und vergleichen",
+     "Umdrehen: Liegen die Punkte 1, 2, 3?",
      "Bär, Katze, Maus"
     ],
     "teile": [
@@ -167,7 +167,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Ordnet fünf Körnungen (40, 80, 120, 180, 240) und prüft an den Zahlen auf der Rückseite."
+      "t": "Ordnet fünf Papiere (40, 80, 120, 180, 240) und prüft an den 1 bis 5 Punkten auf der Rückseite."
      }
     ]
    },
@@ -190,7 +190,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind 1 Holzklotz 8 mal 5 mal 3 cm, 1 Papierstreifen 18 mal 7 cm, 2 Gummiringe"
+      "name": "je Kind 1 Holzklotz, 1 Papierstreifen 18 mal 7 cm, 2 Gummiringe"
      }
     ],
     "kommentar": "Ein eigener Klotz macht jedes Kind zum Musikanten. Zu zweit gelingt das Spannen auch mit wenig Fingerkraft.",
@@ -230,6 +230,10 @@
       "typ": "karten",
       "ref": "k1",
       "name": "Tierkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "die gebauten Schleifklötze"
      }
     ],
     "kommentar": "Die Geschichte gibt laut und leise eine Ordnung. Das Stoppzeichen übt das gemeinsame Aufhören.",
@@ -267,19 +271,19 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt jedem Kind ein Brettchen mit den Feldern Bär und Maus auf ein rutschfestes Tuch.\nSagt: „Zehnmal im Bär-Feld, immer mit den Holzstreifen. Dann mit dem Klotz deines Partners zehnmal im Maus-Feld.“\nFragt: „Fühle mit dem Finger. Welches Feld ist rau?“",
-    "kinder": "Schleifen beide Felder mit je zehn Zügen und tauschen dafür den Klotz.\nFühlen und schauen.\nSagen: „Bär kratzt, Maus macht glatt.“",
+    "lehrer": "Legt jedem Kind ein Brettchen mit den Feldern Bär und Maus auf ein rutschfestes Tuch.\nSagt: „Das Bär-Kind schleift zehnmal in seinem Bär-Feld, das Maus-Kind in seinem Maus-Feld, immer mit den Holzstreifen. Dann tauscht ihr die Klötze und schleift das andere Feld.“\nFragt: „Fühle mit dem Finger. Welches Feld ist rau?“",
+    "kinder": "Schleifen in einem Feld zehnmal, tauschen die Klötze und schleifen das andere Feld zehnmal.\nFühlen und schauen beide Felder an.\nSagen: „Bär kratzt, Maus macht glatt.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind 1 glattes Kiefernbrettchen mit zwei Feldern, rutschfestes Tuch"
+      "name": "je Kind 1 Kiefernbrettchen mit zwei Feldern, 1 rutschfestes Tuch"
      }
     ],
     "kommentar": "Am selben Brett wird der Unterschied sichtbar. Ohr, Finger und Auge zeigen dasselbe.",
     "auftrag": [
      "5 Minuten",
      "Schleife beide Felder und fühle.",
-     "Jedes Kind für sich, Klötze tauschen",
+     "Zu zweit mit getauschten Klötzen",
      "Bär- und Maus-Feld",
      "Fertig, wenn du zehnmal in jedem Feld geschliffen hast.",
      "Zeige deinem Nachbarkind das raue Feld",
@@ -292,7 +296,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Schleift zuerst im Bär-Feld und danach mit Maus darüber und erklärt, was sich ändert."
+      "t": "Schleifen das Bär-Feld danach noch mit der Maus und erklären, was sich ändert."
      }
     ]
    },
@@ -311,7 +315,7 @@
      1,
      4
     ],
-    "lehrer": "Reibt noch einmal hinter dem Tuch und fragt: „Bär oder Maus?“\nFragt: „Womit machst du einen Holzgriff weich für deine Hand?“\nZeigt ein Brett, das nur mit Bär geschliffen wurde: „Was fehlt noch?“\nDaumenprobe: „Ich kann grob und fein fühlen.“",
+    "lehrer": "Reibt noch einmal hinter dem Tuch und fragt: „Bär oder Maus?“\nFragt: „Womit machst du einen Holzgriff weich für deine Hand?“\nZeigt ein Brett, das nur mit Bär geschliffen wurde: „Was fehlt noch?“\nHängt Bär und Maus an die Tafel und lässt die Kinder dazu sprechen.\nDaumenprobe: „Ich kann grob und fein fühlen.“",
     "kinder": "Raten mit geschlossenen Augen.\nAntworten: „Erst Bär, dann Maus“, „Die Maus macht es glatt.“\nZeigen mit dem Daumen.",
     "medien": [
      {
@@ -322,14 +326,19 @@
       "typ": "karten",
       "ref": "k3",
       "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
      }
     ],
     "kommentar": "Der Rückgriff auf das Hörrätsel schließt die Stunde. Die Frage nach dem glatten Griff führt vom Klang zum Werken."
    }
   ],
-  "material": "Je Paar: 3 Papierquadrate (Körnung 60, 120, 240)\nJe Kind: 1 Holzklotz 8 mal 5 mal 3 cm mit gebrochenen Kanten, 1 Streifen Schleifpapier Körnung 60 oder 240 (18 mal 7 cm), 2 Gummiringe, 1 Brettchen aus Kiefer etwa 20 mal 10 cm mit zwei Bleistiftfeldern, rutschfestes Tuch\nErweitert: je 5 Körnungen (40, 80, 120, 180, 240)\nLehrkraft: 1 Tuch, 2 große Schleifklötze, Staubsauger, feuchte Tücher",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Grobes Papier fühlt sich rau an, klingt lauter und kratzt. Feines klingt leiser und glättet.\n– Säge, Raspel und Werkstück folgen in späteren Stunden.\nDifferenzierung\n– Basis: nur Bär und Maus, Wörter rau und glatt.\n– Erweitert: fünf Körnungen, Zeichen geben, Begründung zur Reihenfolge.\n– Alle fühlen, bauen, musizieren und schleifen.\nSicherheit\n– Nicht pusten, Schleifstaub nicht in Augen oder Mund. Nicht auf der Haut reiben.\n– Am Ende Staub absaugen, Tische feucht wischen, Hände waschen.\nFrühe Kinder\n– Das eigene Brettchen weiter glätten oder eine eigene Geräuschfigur erfinden.\nWenn die Zeit knapp wird\n– Erweiterte Körnungsreihe weglassen, Geschichte nur einmal spielen.\nWenn das Papier abrutscht\n– Ein dritter Gummi oder ein Streifen Klebeband am Ende.",
-  "sachanalyse": "Schleifpapier in der Grundschule\n– Mit Schleifpapier werden Kanten gebrochen und Flächen geglättet [[lihhwz]]\n– Man beginnt mit grobem Korn, etwa 60 oder 80, und arbeitet dann mit feinem wie 120 weiter [[lihhwz]]\n– Geschliffen wird mit Klotz oder umwickeltem Holzstück und nur in Richtung der Fasern [[lihhwz]]\n– Die Form entsteht schon vorher mit Säge, Raspel und Feile, damit beim Schleifen weniger Staub entsteht [[lihhwz]]\n– Nach der Arbeit kommt der Staub mit einem Staubsauger der Klasse M weg [[lihhwz]]\nWo Schleifen vorkommt\n– Beim Wasserrad aus Leisten werden Flächen und Kanten mit Klotz und Papier geschliffen [[swk 22]]\n– Beim Labyrinth wird Schleifpapier verschiedener Körnung genutzt [[swk 31]]\n– Sogar Kunststoff wird mit sehr feinem Papier der Körnung 480 entgratet [[swk 33]]\n– An einer Station prüfen Kinder, welches Werkzeug die Oberfläche wie verändert [[swk 28]]",
+  "material": "Je Paar (12): 3 Papierquadrate (Körnung 60, 120, 240) mit Punkten, 1 Katzen-Streifen 120 für die Reserve\nJe Kind: 1 Holzklotz 8 × 5 × 3 cm mit gebrochenen Kanten, 1 Streifen Körnung 60 oder 240 (18 × 7 cm), 2 Gummiringe, 1 Kiefernbrettchen etwa 20 × 10 cm mit zwei Feldern, 1 rutschfestes Tuch\nErweitert: je 5 Körnungen (40, 80, 120, 180, 240)\nLehrkraft: 1 Tuch, 2 große Schleifklötze, Staubsauger Klasse M, feuchte Tücher",
+  "notizen": "Erwartete Ergebnisse\n– Das grobe Papier klingt lauter, fühlt sich rau an und kratzt. Das feine klingt leiser und glättet.\n\nSicherheit\n– Nicht pusten, Staub nicht in Augen oder Mund, nicht auf der Haut reiben.\n– Am Ende absaugen, Tische feucht wischen, Hände waschen.\n\nOrganisation\n– Je Paar einmal Bär, einmal Maus. Fürs Orchester sitzen die Bär-Paare links, die Maus-Paare rechts.\n– Wer früh fertig ist, erfindet eine eigene Geräuschfigur.\n\nPlan B\n– Rutscht das Papier, ein dritter Gummi oder Klebeband am Ende.\n– Wird die Zeit knapp, die Geschichte nur einmal spielen.",
+  "sachanalyse": "Schleifpapier in der Grundschule\n– Mit Schleifpapier werden Kanten gebrochen und Flächen geglättet [[lihhwz]]\n– Man beginnt mit grobem Korn, etwa 60 oder 80, und arbeitet dann mit feinem wie 120 weiter [[lihhwz]]\n– Geschliffen wird mit Klotz oder umwickeltem Holzstück und nur in Richtung der Fasern [[lihhwz]]\n– Die Form entsteht schon vorher mit Säge, Raspel und Feile, damit beim Schleifen weniger Staub entsteht [[lihhwz]]\n– Nach der Arbeit kommt der Staub mit einem Staubsauger der Klasse M weg [[lihhwz]]\nWo Schleifen vorkommt\n– Beim Wasserrad aus Leisten werden Flächen und Kanten mit Klotz und Papier geschliffen [[swk 22]]\n– Beim Labyrinth wird Schleifpapier verschiedener Körnung genutzt [[swk 31]]\n– Sogar Kunststoff wird mit sehr feinem Papier der Körnung 480 entgratet [[swk 33]]\n– Zur Station für Oberflächen gehören Schleifpapier verschiedener Körnung, Feile und Raspel [[swk 28]]",
   "lernvoraussetzungen": "Die Kinder kennen die Wörter laut, leise, rau und glatt aus dem Alltag. Sie können zu zweit arbeiten und auf ein Handzeichen still sein. Lesen ist nicht nötig.",
   "lv": {
    "vw": [
@@ -390,7 +399,7 @@
     "tage": 5
    },
    {
-    "t": "Körnungen 40, 60, 80, 120, 180, 240 besorgen und auf die Rückseite die Zahl schreiben",
+    "t": "Körnungen 40, 60, 80, 120, 180, 240 besorgen und auf die Rückseiten Punkte malen (1 = am gröbsten)",
     "tage": 5
    },
    {
@@ -398,7 +407,7 @@
     "tage": 3
    },
    {
-    "t": "Papierstreifen und Quadrate zuschneiden, je Paar 1 Bär- und 1 Maus-Streifen bündeln",
+    "t": "Papierstreifen und Quadrate zuschneiden, je Paar 1 Bär- und 1 Maus-Streifen bündeln, 12 Katzen-Streifen bereitlegen",
     "tage": 1
    },
    {
@@ -450,7 +459,42 @@
    "Die Schülerinnen und Schüler können mit einem Papierstreifen und zwei Gummis so fest, dass nichts verrutscht, einen eigenen Schleifklotz herstellen.",
    "Die Schülerinnen und Schüler können in der Klanggeschichte zur richtigen Zeit laut und leise mit den Schleifklötzen musizieren.",
    "Die Schülerinnen und Schüler können am Brettchen mit Finger und Auge die Spuren von grobem und feinem Papier vergleichen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Katze dazwischen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Beobachten",
+    "Versuch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Paar einen Katzen-Streifen (Körnung 120): „Macht euer Bär-Feld glatt. Erst Katze, dann Maus. Fühlt nach jedem Schritt.“\nFragt: „Warum nicht gleich die Maus?“",
+   "kinder": "Wickeln den Streifen um einen Klotz und schleifen erst mit Katze, dann mit Maus im Bär-Feld.\nFühlen nach jedem Schritt.\nSagen: „Erst Bär, dann Katze, dann Maus. Die Maus allein dauert zu lange.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Streifen Körnung 120, 1 Gummiring"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Orchesterrunde schnell gelingt. Die mittlere Stufe macht den Weg von grob nach fein an einem Feld spürbar."
+  },
+  "dida": {
+   "exemplar": "Am Schleifpapier erfahren die Kinder, dass ein Werkstoff Eigenschaften hat, die man hören, fühlen und an der Wirkung sehen kann. Grob und fein ordnen heißt später auch Feilen, Stoffe oder Papiere nach ihrer Beschaffenheit unterscheiden.",
+   "gegenwart": "Erstklässler kennen raue Wände und glatte Löffel, haben vielleicht beim Basteln zu Hause Schleifpapier gesehen. Dass es mehrere Arten davon gibt und jede anders klingt, hat kaum ein Kind bewusst erlebt.",
+   "zukunft": "Beim Werken mit Holz folgt später die Reihenfolge von grobem zu feinem Papier, um Kanten zu brechen und Flächen zu glätten. Das genaue Hinfühlen und Prüfen mit dem Finger brauchen die Kinder bei jeder Oberfläche wieder.",
+   "struktur": "Die Körner des Papiers sind verschieden groß. Große Körner fühlen sich rau an, machen beim Reiben ein lautes Geräusch und hinterlassen Kratzer, kleine fühlen sich weich an, klingen leise und glätten. Ohr, Finger und Auge erfassen also dieselbe Eigenschaft.",
+   "zugang": "Das Reiben hinter dem Tuch macht neugierig, weil man nur hört und raten muss. Die Tiere Bär, Katze und Maus geben jeder Körnung einen Namen, den alle sprechen können. Der eigene Klotz lässt jedes Kind den Klang selbst erzeugen.",
+   "reduktion": "Ausgewählt sind drei Körnungen und die Wörter rau, glatt, laut und leise. Zahlen der Körnung, Staubschutz als Fachfrage und Faserrichtung fehlen fast ganz. Die Tiernamen ersetzen „Körnung“, ohne etwas Falsches zu sagen: gröber bleibt gröber.",
+   "methodik": "Hören kommt vor Sehen, damit nicht das Aussehen entscheidet. Die Klanggeschichte braucht zweimal zwei Kinder mit gleichem Klotz, das übt Zuhören und gemeinsames Aufhören. Erst danach wird geschliffen, wenn die Tiere schon vertraut sind.",
+   "diff": "Alle fühlen, bauen, spielen und schleifen. Basis ordnet zwei Papiere und zeigt auf rau und glatt, Erweitert ordnet fünf Papiere, gibt Zeichen und erklärt die Reihenfolge. Wer beim Ordnen nach zwei Versuchen unsicher ist, fühlt nur noch Bär gegen Maus.",
+   "schwierig": "Kinder reiben das Papier auf der Haut: sofort stoppen und zeigen, dass Schleifpapier nur auf Holz gehört. Die Orchesterrunde wird immer lauter: flache Hand zeigen und erst weitererzählen, wenn alle still sind. Das Papier rutscht vom Klotz: dritten Gummi anlegen."
+  }
  },
  "blaetter": []
 }

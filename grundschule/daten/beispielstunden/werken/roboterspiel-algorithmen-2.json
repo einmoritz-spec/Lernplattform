@@ -112,13 +112,20 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Legt zwei Blätter „Kiste A“ und „Kiste B“ in die Mitte und sortiert stumm sechs Steckbausteine: rote nach A, blaue nach B.\nHält vor jedem Stein kurz an und lässt raten: „Wohin kommt er?“\nFragt: „Welche Regel habe ich im Kopf? Sagt sie mit wenn und dann.“\nSchreibt an: „Wenn der Stein rot ist, dann Kiste A, sonst Kiste B.“\nNennt das Ziel: „Heute baut ihr aus drei Kindern eine Maschine, die so sortiert.“",
     "kinder": "Zeigen mit der Hand auf A oder B und werden beim Zuschauen sicherer.\nFormulieren die Regel: „Wenn er rot ist, kommt er in A.“\nErgänzen, was mit den anderen geschieht: „Sonst in B.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Steckbausteine (3 rote, 3 blaue), zwei Blätter „Kiste A“ und „Kiste B“"
+      "name": "6 Steckbausteine (3 rote, 3 blaue)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kistenkarten A und B"
      }
     ],
     "kommentar": "Die geheime Regel macht das Entscheiden selbst zum Rätsel. Mit „wenn, dann, sonst“ liegt der Satz bereit, den die Maschine gleich ausführen muss."
@@ -142,8 +149,23 @@
     "kinder": "Spielen die drei Rollen oder schauen zu.\nDer Sensor sagt zum Beispiel: „Rot.“ Der Rechner antwortet: „Kiste A.“\nErklären: „Er bekommt das vom Sensor gesagt.“\nOrdnen zu: Der Sensor bringt etwas hinein, der Rechner entscheidet, der Greifarm zeigt das Ergebnis.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenschilder und Eingabefeld"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regelkarte Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "drei Rollenschilder, Regelkarte Basis, Eingabefeld (Blatt), drei Steine, Tafel"
+      "name": "3 Steckbausteine"
      }
     ],
     "kommentar": "Der abgewandte Rechner macht deutlich, dass die Maschine nur weiß, was die Eingabe liefert. Die drei Fachwörter werden an gerade erlebte Handlungen geknüpft."
@@ -165,12 +187,32 @@
      2,
      3
     ],
-    "lehrer": "Bildet acht Dreiergruppen und gibt jeder eine Maschinentüte (Inhalt unter Material). Gruppen mit Erweitert-Karte bekommen die zweite Raute und Kiste C.\nAuftrag: „Legt erst eure Regel mit Karten und Seil auf den Boden. Dann lasst die Maschine laufen.“\nFragt: „Wo geht es weiter, wenn die Antwort nein ist?“ „Endet jeder Weg?“\nRuft zweimal „Rollentausch“, jeder Platz wandert eine Rolle weiter.\nSchaut darauf, dass der Sensor nur beschreibt und nicht schon „Kiste A“ ruft.",
-    "kinder": "Legen Start, „Stein ansehen“, Raute, die Kisten und Ende aus und verbinden alles mit Schnüren und Pfeilspitzen.\nBasis: eine Raute „Ist der Stein rot?“ mit ja und nein zu zwei Kisten.\nErweitert: erst „Ist der Stein rot?“, beim Ja-Weg zusätzlich „Ist der Stein lang?“, drei Kisten.\nSortieren die acht Steine, ein Kind zeigt dabei den Weg im Flussdiagramm mit dem Finger. Nach jeder Runde tauschen die Rollen.\nPrüfen zum Schluss die Kisten: Basis vier und vier, Erweitert zwei, zwei und vier Steine.",
+    "lehrer": "Bildet acht Dreiergruppen und gibt jeder eine Maschinentüte.\nAuftrag: „Legt erst eure Regel mit Karten und Schnüren auf den Boden. Dann lasst die Maschine laufen.“\nFragt: „Wo geht es weiter, wenn die Antwort nein ist?“ „Endet jeder Weg?“\nRuft zweimal „Rollentausch“, jeder Platz wandert eine Rolle weiter.\nSchaut darauf, dass der Sensor nur beschreibt und nicht schon „Kiste A“ ruft.",
+    "kinder": "Legen die Karten aus und verbinden sie mit Schnüren und Pfeilen.\nSortieren die acht Steine, ein Kind zeigt dabei den Weg im Flussdiagramm mit dem Finger.\nTauschen nach jeder Runde die Rollen.\nZählen zum Schluss die Steine in den Kisten.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Flussdiagrammkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zusatzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regelkarte Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Regelkarte Erweitert"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe eine Maschinentüte, freier Boden oder zwei zusammengeschobene Tische"
+      "name": "je Gruppe 8 Steckbausteine und 10 Schnüre"
      },
      {
       "typ": "werkz",
@@ -187,6 +229,16 @@
      "Fertig, wenn jedes Kind einmal Rechner war.",
      "Zählt die Steine in den Kisten.",
      "Flussdiagramm und sortierte Steine"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "5 Gruppen legen eine Raute „Ist der Stein rot?“ mit zwei Kisten. Am Ende liegen 4 und 4 Steine."
+     },
+     {
+      "n": "Erweitert",
+      "t": "3 Gruppen legen beim Ja-Weg zusätzlich die Raute „Ist der Stein lang?“ mit drei Kisten. Am Ende liegen 2, 2 und 4 Steine."
+     }
     ]
    },
    {
@@ -209,7 +261,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe eine Überraschungstüte, Bleistift, leere Karten"
+      "name": "je Gruppe 1 Überraschungstüte, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regelkarten zum Verbessern"
      }
     ],
     "kommentar": "Die unerwarteten Steine zeigen, dass eine Maschine nicht selbst weiterdenkt. Die Regel wird erst verbessert und dann mit genau dem Stein erneut geprüft, der den Fehler ausgelöst hat.",
@@ -243,15 +300,20 @@
     "kinder": "Berichten: „Beim Turm wussten wir nicht weiter. Jetzt fragen wir, ob irgendwo Rot ist.“\nOrdnen zu: Der Bewegungsmelder sieht jemanden, die Steuerung entscheidet, der Motor öffnet die Tür.\nVermuten: „Sie macht nur, was in ihrer Regel steht.“\nZeigen mit dem Daumen ihre Sicherheit.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "die verbesserten Regelkarten, Tafelbild"
+      "name": "die verbesserten Regelkarten"
      }
     ],
     "kommentar": "Die Übertragung auf die Tür prüft, ob die drei Begriffe über das Spiel hinaus tragen. Der Rückblick auf den Fehler wertet das Verbessern als normalen Teil des Programmierens."
    }
   ],
-  "material": "Lehrkraft: 6 Steckbausteine (3 rote, 3 blaue), Blätter „Kiste A“ und „Kiste B“, 3 Rollenschilder, 1 Blatt „Eingabefeld“, 1 Regelkarte Basis, Tafel, Timer\nJe Gruppe (8 Gruppen) eine Maschinentüte: 8 Steckbausteine (2 rote mit 8 Noppen, 2 rote mit 4, 2 blaue mit 8, 2 blaue mit 4), 3 Rollenschilder „Sensor: Eingabe“, „Rechner: Verarbeitung“, „Greifarm: Ausgabe“, 1 Blatt „Eingabefeld“, Blätter „Kiste A“ und „Kiste B“, 1 Regelkarte (Basis oder Erweitert)\nFlussdiagrammkarten je Gruppe: „Start“ und „Ende“ (oval), „Stein ansehen“ (Rechteck), „Ist der Stein rot?“ (auf die Spitze gestelltes Quadrat), „Lege in Kiste A“, „Lege in Kiste B“ (Rechtecke), je 2 Streifen „ja“ und „nein“, 10 Schnüre, 10 Pfeilspitzen aus Papier\nZusätzlich für Erweitert: Raute „Ist der Stein lang?“, „Lege in Kiste C“, Blatt „Kiste C“, je 1 weiterer Streifen „ja“ und „nein“, 2 weitere „Ende“\nJe Gruppe eine Überraschungstüte: 1 gelber Stein mit 4 Noppen, 1 Turm (roter Stein mit 4 Noppen unten, blauer mit 4 Noppen oben), 1 roter Stein mit 6 Noppen; dazu 2 leere Karten und 1 Bleistift\nRegelkarte Basis: „Ist der Stein rot? Ja: Kiste A. Nein: Kiste B.“\nRegelkarte Erweitert: „Ist der Stein rot? Nein: Kiste C. Ja: Ist der Stein lang? Ja: Kiste A. Nein: Kiste B.“",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Maschine handelt je nach Eingabe verschieden. Sie nimmt etwas wahr, entscheidet nach einer Regel und gibt ein Ergebnis aus. Befehlsfolgen und Schleifen sind nicht Thema.\n\nVorbereitung\n– Regelkarten mit freier Rückseite für die neue Regel. Beim ersten Sortieren gibt es nur Steine mit 4 und 8 Noppen, deshalb ist „lang“ dort eindeutig.\n– Je nach Klasse etwa 3 Gruppen mit Erweitert und 5 mit Basis. Immer eine Basis- und eine Erweitert-Gruppe für den Härtetest zusammenstellen, die übrigen zwei Basis-Gruppen untereinander.\n\nTafelbild\n– Eingabe: Sensor. Verarbeitung: Rechner. Ausgabe: Greifarm.\n– Wenn der Stein rot ist, dann Kiste A, sonst Kiste B.\n– Skizze: Oval Start, Rechteck „Stein ansehen“, Raute „rot?“, ja zu A, nein zu B, Oval Ende.\n\nLösungen\n– Basis: 4 rote in A, 4 blaue in B.\n– Erweitert: 2 lange rote in A, 2 kurze rote in B, 4 blaue in C.\n– Gelber Stein: Basis in B, Erweitert in C. Die Regel reicht, weil „nein“ alles andere auffängt.\n– Turm: Die Karte sagt nicht, ob er rot ist. Mögliche Verbesserung: „Ist irgendwo Rot am Stein?“ oder „Ist der ganze Stein rot?“.\n– Roter Stein mit 6 Noppen: Basis in A. Erweitert: Die Karte sagt nicht, ob 6 Noppen lang sind. Der Rechner ruft „Fehler!“. Mögliche Verbesserung: „Hat der Stein 8 Noppen?“, dann kommt er in B.\n\nDifferenzierung\n– Basis: eine Raute, zwei Kisten, Wortkarten an den Rollen.\n– Erweitert: zwei Rauten, drei Kisten, Tür als Beispiel erklären.\n– Schnelle Gruppen: eine neue Regel erfinden (zum Beispiel nach der Länge) und die andere Gruppe raten lassen.\n– Sprache: Satzmuster „Wenn …, dann …, sonst …“ sichtbar lassen.\n\nWenn die Zeit knapp wird\n– Nur ein Rollentausch beim Laufenlassen; beim Härtetest nur den Turm verwenden.",
+  "material": "Lehrkraft: 6 Steckbausteine (3 rote, 3 blaue), Tafel, Timer\nJe Gruppe (8): 8 Steckbausteine, 10 Schnüre, 1 Bleistift, 1 Überraschungstüte mit 3 Steinen",
+  "notizen": "Plan B\n– Wenig Platz: die Diagramme auf zwei zusammengeschobenen Tischen legen.\n– Zeit knapp: nur ein Rollentausch, beim Härtetest nur der Turm.\n\nErwartete Ergebnisse\n– Basis: 4 rote in A, 4 blaue in B. Erweitert: 2 lange rote in A, 2 kurze rote in B, 4 blaue in C.\n– Gelber Stein: Basis in B, Erweitert in C. „nein“ fängt alles andere auf.\n– Turm: Die Karte sagt nicht, ob er rot ist. Möglich: „Ist irgendwo Rot am Stein?“\n– Roter Stein mit 6 Noppen: Basis in A. Erweitert Fehler, möglich: „Hat der Stein 8 Noppen?“, dann B.\n\nOrganisation\n– Beim Härtetest eine Basis- mit einer Erweitert-Gruppe zusammenstellen, die übrigen zwei Basis-Gruppen untereinander.\n– Kleine Steine nach der Stunde abzählen.",
   "sachanalyse": "Eingabe, Verarbeitung, Ausgabe\n– Digitale Geräte arbeiten nach dem Prinzip von Eingabe, Verarbeitung und Ausgabe [[lpwe26 20]]\n– Eingaben kommen etwa über Tastatur, Maus oder Mikrofon, verarbeitet wird im Prozessor, ausgegeben etwa über Bildschirm, Drucker oder Lautsprecher [[infeva]]\n– Am Bodenroboter Blue-Bot nehmen Tasten die Befehle auf, der gespeicherte Ablauf wird abgearbeitet, Motor, Lämpchen und Lautsprecher zeigen das Ergebnis [[wwumuell]]\nBedingung und Flussdiagramm\n– Bei einer Bedingung wird etwas nur ausgeführt, wenn die Bedingung erfüllt ist [[orwiki]]\n– Flussdiagramme machen Abläufe sichtbar [[lpwe26 20]]\n– Oval oder Kreis stehen für Anfang und Ende, das Rechteck für eine Anweisung, die Raute für eine Entscheidung, Pfeile verbinden in der richtigen Reihenfolge [[inffluss]]\nAlgorithmus und Einsatz\n– Bei einem Algorithmus sind die Schritte eindeutig, und nach endlicher Zeit entsteht ein Ergebnis [[giprim]]\n– Kinder gewinnen Einblicke, wo Roboter in Haushalt und Freizeit eingesetzt werden [[lpwe26 20]]",
   "lernvoraussetzungen": "Die Kinder kennen Wenn-dann-Sätze aus Spielregeln und können Farben und Größen von Bausteinen benennen. Mit Flussdiagrammen und den Wörtern Eingabe, Verarbeitung und Ausgabe haben die meisten noch nicht gearbeitet. Gruppenarbeit mit Rollen ist bekannt.",
   "lv": {
@@ -324,6 +386,234 @@
    "Die Schülerinnen und Schüler können mit Karten und Schnüren auf dem Boden mit einem Weg für ja und einem für nein die Regel als Flussdiagramm legen.",
    "Die Schülerinnen und Schüler können an der eigenen Menschenmaschine richtig Sensor, Rechner und Greifarm den Wörtern Eingabe, Verarbeitung und Ausgabe zuordnen.",
    "Die Schülerinnen und Schüler können nach dem Test mit unerwarteten Steinen mit eindeutigem Platz für jeden Stein die eigene Regel verbessern."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Flussdiagramm (jede Gruppe)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Start",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='50' cy='30' rx='46' ry='24'/></svg>"
+     },
+     {
+      "v": "Stein ansehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='6' width='92' height='48'/></svg>"
+     },
+     {
+      "v": "Ist der Stein rot?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 3L97 30L50 57L3 30z'/></svg>"
+     },
+     {
+      "v": "Lege in Kiste A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='6' width='92' height='48'/></svg>"
+     },
+     {
+      "v": "Lege in Kiste B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='6' width='92' height='48'/></svg>"
+     },
+     {
+      "v": "Ende",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='50' cy='30' rx='46' ry='24'/></svg>"
+     },
+     {
+      "v": "ja",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "nein",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Pfeil",
+      "r": "",
+      "bild": "zeichen:pfeil",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zusatzkarten für zwei Entscheidungen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Ist der Stein lang?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 3L97 30L50 57L3 30z'/></svg>"
+     },
+     {
+      "v": "Lege in Kiste C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='6' width='92' height='48'/></svg>"
+     },
+     {
+      "v": "Ende",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='50' cy='30' rx='46' ry='24'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "ja",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "nein",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Pfeil",
+      "r": "",
+      "bild": "zeichen:pfeil",
+      "n": 4
+     },
+     {
+      "v": "Kiste C",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollen, Kisten, Eingabefeld",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Sensor: Eingabe",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Rechner: Verarbeitung",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Greifarm: Ausgabe",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Kiste A",
+      "r": ""
+     },
+     {
+      "v": "Kiste B",
+      "r": ""
+     },
+     {
+      "v": "Eingabefeld",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regelkarte Basis (Rückseite frei lassen)",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "Stein rot?\nja: Kiste A\nnein: Kiste B",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Regelkarte Erweitert (Rückseite frei lassen)",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Stein rot?\nnein: Kiste C\nja: Ist er lang?\nja: Kiste A\nnein: Kiste B",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eingabe: Sensor\nVerarbeitung: Rechner\nAusgabe: Greifarm\n\nWenn der Stein rot ist, dann Kiste A, sonst Kiste B.\n\nSkizze: Oval „Start“, Rechteck „Stein ansehen“, Raute „rot?“.\nVon der Raute ein Pfeil „ja“ zu Kiste A und ein Pfeil „nein“ zu Kiste B, beide zum Oval „Ende“."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die geheime Regel",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Auftrag: „Eine Gruppe denkt sich eine neue Regel mit wenn, dann, sonst aus und verrät sie nicht. Sie sortiert Stein für Stein. Die andere Gruppe rät die Regel und legt sie als Raute.“\nFragt: „Welchen Stein müsst ihr noch geben, um sicher zu sein?“",
+   "kinder": "Sortieren nach der geheimen Regel, zum Beispiel: Wenn der Stein 8 Noppen hat, dann A, sonst B.\nVermuten die Regel, wählen einen Stein, der die Vermutung prüft, und schreiben die Frage auf eine Kartenrückseite.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Steine der beiden Gruppen"
+    }
+   ],
+   "kommentar": "Aus Ergebnissen wird auf die Regel geschlossen, und ein gezielt gewählter Teststein entscheidet zwischen zwei Vermutungen. Lohnt sich, wenn die Verbesserung schnell gelingt. Das Stundenziel ist vorher erreicht."
+  },
+  "dida": {
+   "gegenwart": "Automatische Türen, Bewegungsmelder im Flur und Pfandautomaten kennen die Kinder aus dem Alltag. Sie erleben, dass Geräte „von selbst“ reagieren, und wissen selten, dass dahinter eine Regel steht, die jemand festgelegt hat.",
+   "zukunft": "Die Trennung von Eingabe, Verarbeitung und Ausgabe ordnet später Bodenroboter, Minicomputer und grafische Programme. Die Bedingung mit zwei Wegen und das Flussdiagramm werden dort wieder gebraucht, ebenso das Testen mit Sonderfällen.",
+   "struktur": "Die Maschine bekommt nur, was der Sensor meldet. Der Rechner entscheidet allein nach der Regel, und erst das Ergebnis wird sichtbar. Jede Verzweigung muss alle möglichen Eingaben abdecken. Eine ungenaue Frage führt zu Fällen, für die es keinen Weg gibt.",
+   "exemplar": "Das Sortieren nach einer Ja-Nein-Frage steht für alle Automaten, die je nach Eingabe verschieden handeln. Steine eignen sich, weil Merkmale eindeutig scheinen und erst Sonderfälle wie der zweifarbige Turm die Lücke der Regel aufdecken.",
+   "zugang": "Das stumme Sortieren gibt eine Regel zu raten. Danach wird die Maschine mit drei Körpern gespielt, der Rechner mit dem Rücken zum Stein, sodass er auf die Meldung angewiesen ist. Am Boden wird derselbe Weg noch einmal sichtbar.",
+   "reduktion": "Es bleibt bei Bedingungen mit zwei Ausgängen und höchstens zwei hintereinander. Schleifen, Zahlenwerte und Messfehler eines echten Sensors bleiben weg. Dass ein Kind als Rechner denkt, wird nicht vertuscht: Es darf nur anwenden, was auf der Karte steht.",
+   "methodik": "Erst wird die Maschine an drei Steinen vorgespielt, dann legen die Gruppen Diagramm und Lauf selbst, und erst dann kommen Sonderfälle. Hätte man den Turm gleich dabei, gäbe es noch keine Regel, die versagen kann. Der Tausch zweier Gruppen sorgt dafür, dass Fremde testen und niemand die eigene Lücke schont.",
+   "diff": "Alle spielen jede der drei Rollen, legen ein Diagramm und verbessern eine Regel. Basis hat eine Raute, zwei Kisten und kann den Vorschlag mündlich machen. Erweitert verschachtelt zwei Fragen und schreibt die neue Frage selbst. Die Lehrkraft teilt nach dem Einstieg ein: Wer die Wenn-dann-sonst-Regel selbst formuliert hat, bekommt die zweite Raute.",
+   "schwierig": "Der Sensor ruft gleich die Kiste: stoppen und fragen, was er wirklich sieht. Ein Weg im Diagramm endet im Nichts: mit dem Finger ablaufen lassen, bis die Lücke auffällt. Der Rechner entscheidet beim Sonderfall nach Gefühl: auf die Karte zeigen und „Fehler!“ rufen lassen, denn genau dieser Fall wird gebraucht."
+  },
+  "vorher": [
+   {
+    "t": "8 Maschinentüten mit je 8 Steinen (2 rote mit 8 Noppen, 2 rote mit 4, 2 blaue mit 8, 2 blaue mit 4) und 10 Schnüren packen",
+    "tage": 2
+   },
+   {
+    "t": "Flussdiagramm-, Rollen- und Regelkarten drucken und in die Tüten legen, Zusatzkarten in 3 Tüten",
+    "tage": 1
+   },
+   {
+    "t": "8 Überraschungstüten packen: 1 gelber Stein mit 4 Noppen, 1 Turm (rot unten, blau oben, je 4 Noppen), 1 roter Stein mit 6 Noppen",
+    "tage": 1
+   },
+   {
+    "t": "Freie Bodenfläche für 8 Gruppen schaffen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": []

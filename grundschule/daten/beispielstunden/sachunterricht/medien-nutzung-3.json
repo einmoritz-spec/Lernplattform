@@ -78,7 +78,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "an zwei kurzen Hörbeispielen",
+     "bed": "an drei kurzen Hörbeispielen",
      "mass": "durch Zeigen auf ein Bildzeichen",
      "inhalt": "den Zweck eines Beitrags",
      "op": "angeben"
@@ -90,8 +90,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit zwei Bildzeichen zur Auswahl: Spaß oder Kaufen",
-     "erw": "mit drei Bildzeichen und einem Grund aus dem Gehörten"
+     "basis": "mit zwei Bildzeichen zur Auswahl, Spaß oder Kaufen, bei Beispiel 2 und 3",
+     "erw": "mit allen drei Bildzeichen und einem Grund aus dem Gehörten"
     }
    }
   ],
@@ -182,7 +182,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Hängt die sechs Geräuschkarten in Reihenfolge an die Tafel: Regen, Wind, Donner, Schritte, Tür, Katze.\nErzählt die Geschichte langsam (Text k2) und zeigt an jeder Stelle auf die Karte. Die Gruppe macht ihr Geräusch, bis die Hand hochgeht.\nProbt einmal ganz ohne Aufnahme.\nSagt: „Jetzt läuft die Aufnahme. Nur euer Geräusch darf zu hören sein.“ Nimmt mit dem Gerät nur den Ton auf.",
+    "lehrer": "Hängt die sechs Geräuschkarten in Reihenfolge an die Tafel: Regen, Wind, Donner, Schritte, Tür, Katze.\nErzählt die Geschichte langsam und zeigt an jeder Stelle auf die Karte. Die Gruppe macht ihr Geräusch, bis die Hand hochgeht.\nProbt einmal ganz ohne Aufnahme.\nSagt: „Jetzt läuft die Aufnahme. Zu hören sein sollen nur die Geschichte und eure Geräusche.“ Nimmt mit dem Gerät nur den Ton auf.",
     "kinder": "Hören die Geschichte und warten auf ihr Zeichen.\nMachen ihr Geräusch und hören beim Handzeichen auf.\nBleiben während der Aufnahme still.",
     "medien": [
      {
@@ -236,8 +236,8 @@
      3,
      4
     ],
-    "lehrer": "Spielt die Aufnahme ab.\nFragt: „War draußen wirklich ein Gewitter? Wer hat den Donner gemacht?“\nFragt: „Klingt es echt? Wie ist es dir beim Donner gegangen?“\nLegt drei Zeichen in die Mitte: Smiley (Spaß), Lupe (Wissen), Münze (Kaufen). Liest zwei kurze Beispiele vor (Text k4) und lässt auf das passende Zeichen zeigen.",
-    "kinder": "Hören zu und erkennen ihr eigenes Geräusch.\nAntworten: „Das war unser Blech.“\nZeigen beim Wetterbericht auf die Lupe und bei der Schirmwerbung auf die Münze und begründen.",
+    "lehrer": "Spielt die Aufnahme ab.\nFragt: „War draußen wirklich ein Gewitter? Wer hat den Donner gemacht?“\nFragt: „Klingt es echt? Wie ist es dir beim Donner gegangen?“\nLegt drei Zeichen in die Mitte: Smiley (Spaß), Lupe (Wissen), Münze (Kaufen). Liest drei kurze Hörbeispiele vor und lässt jedes Mal auf das passende Zeichen zeigen.",
+    "kinder": "Hören zu und erkennen ihr eigenes Geräusch.\nAntworten: „Das war unser Blech.“\nZeigen beim Wetterbericht auf die Lupe, bei der Schirmwerbung auf die Münze und beim Froschwitz auf das lachende Gesicht und begründen.",
     "medien": [
      {
       "typ": "karten",
@@ -254,7 +254,17 @@
       "name": "Abspielgerät"
      }
     ],
-    "kommentar": "Die eigene Aufnahme zeigt, dass alles gemacht ist. Die zwei fremden Beispiele übertragen die Frage auf andere Medien."
+    "kommentar": "Die eigene Aufnahme zeigt, dass alles gemacht ist. Die drei fremden Beispiele übertragen die Frage auf andere Medien.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt bei der Schirmwerbung und beim Froschwitz zwischen Münze und lachendem Gesicht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet bei allen drei Beispielen und nennt ein Wort, das den Zweck verraten hat."
+     }
+    ]
    },
    {
     "phase": "Reflexion: Echt oder gemacht?",
@@ -270,7 +280,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Fragt: „Wenn ihr morgen im Radio Regen hört: Was wisst ihr jetzt?“\nLässt reihum je ein Kind zwei Sätze beginnen lassen: „Das klang wie … Das war aber …“\nDaumenprobe: „Ich weiß, dass Geräusche gemacht werden können.“\nSagt: „Fragt ruhig: Wer hat das gemacht und wozu?“",
+    "lehrer": "Fragt: „Wenn ihr morgen im Radio Regen hört: Was wisst ihr jetzt?“\nLässt reihum Kinder zwei Sätze sprechen: „Das klang wie … Das war aber …“\nDaumenprobe: „Ich weiß, dass Geräusche gemacht werden können.“\nSagt: „Fragt ruhig: Wer hat das gemacht und wozu?“",
     "kinder": "Sprechen die Sätze: „Das klang wie Regen. Das war aber Reis.“\nZeigen mit dem Daumen.",
     "medien": [
      {
@@ -344,7 +354,7 @@
    "Der Schüler kann mit den Dingen auf dem Gruppentisch so passend wie möglich ein Geräusch zu einem Bild erzeugen.",
    "Der Schüler kann bei der Aufnahme der Geschichte an der richtigen Stelle das Geräusch der Gruppe einsetzen.",
    "Der Schüler kann nach dem Anhören mit eigenen Worten erklären, dass Menschen die Geräusche gemacht haben.",
-   "Der Schüler kann an zwei kurzen Hörbeispielen durch Zeigen auf ein Bildzeichen den Zweck eines Beitrags angeben."
+   "Der Schüler kann an drei kurzen Hörbeispielen durch Zeigen auf ein Bildzeichen den Zweck eines Beitrags angeben."
   ],
   "vorher": [
    {
@@ -440,7 +450,7 @@
     "id": "k4",
     "name": "Hörbeispiele",
     "art": "text",
-    "text": "Beispiel 1: „Guten Morgen. Am Vormittag regnet es. Nachmittags scheint die Sonne. Zieht eine Jacke an.“ (Wissen)\n\nBeispiel 2: „Platsch, platsch! Mit dem Schirm Tropfi bleibt ihr trocken. Er ist bunt und lustig. Jetzt im Laden holen!“ (Kaufen)"
+    "text": "Beispiel 1: „Guten Morgen. Am Vormittag regnet es. Nachmittags scheint die Sonne. Zieht eine Jacke an.“ (Wissen)\n\nBeispiel 2: „Platsch, platsch! Mit dem Schirm Tropfi bleibt ihr trocken. Er ist bunt und lustig. Jetzt im Laden holen!“ (Kaufen)\n\nBeispiel 3: „Warum hat der Frosch immer nasse Füße? Weil er seine Gummistiefel nicht findet! Quak, quak!“ (Spaß)"
    }
   ],
   "reserve": {
@@ -482,7 +492,7 @@
    "lernaufgabe": "„Macht eine Hörgeschichte, bei der man glaubt, es regnet, stürmt und donnert.“ Die Aufgabe hat ein Ergebnis, das man hören kann. Die Kinder probieren, verwerfen und entscheiden, und erst dieses eigene Herstellen macht die Frage nach echt und gemacht wirklich.",
    "bildung": "Die Kinder erfahren, dass Medien von Menschen gemacht werden und dass auch sie selbst etwas herstellen können. Sie erleben sich als Macher und nicht nur als Zuhörer und gewinnen die Haltung, freundlich nachzufragen.",
    "methodik": "Erst hören, dann machen, dann noch einmal hören. Die Gruppen haben je ein Geräusch, damit niemand lange warten muss und bei der Aufnahme alle gebraucht werden. Bildkarten steuern den Ablauf, weil noch niemand liest. Ein fertiges Hörspiel anzuhören wäre ruhiger, zeigte aber nicht, wie es entsteht.",
-   "diff": "Alle erzeugen, spielen ein und sprechen darüber. Basis macht ein Geräusch mit dem vorgegebenen Gegenstand und zeigt beim Zweck auf zwei Zeichen. Erweitert erfindet ein zweites Geräusch, achtet selbst auf das Stichwort und vergleicht alle drei Zwecke. Gewählt wird am Tisch nach dem ersten Probieren.",
+   "diff": "Alle erzeugen, spielen ein und sprechen darüber. Basis macht ein Geräusch mit dem vorgegebenen Gegenstand und zeigt bei Werbung und Witz auf zwei Zeichen. Erweitert erfindet ein zweites Geräusch, achtet selbst auf das Stichwort und unterscheidet alle drei Zwecke. Gewählt wird am Tisch nach dem ersten Probieren.",
    "schwierig": "Alle spielen zugleich: das Handzeichen einüben und jede Gruppe nur nach Karte spielen lassen. Kinder lachen in die Aufnahme: freundlich neu aufnehmen, nicht tadeln. Ein Kind hält das Geräusch für echt: den Gegenstand noch einmal zeigen und hören lassen, ohne bloßzustellen.",
    "momente": "Beim Einstieg: Rät das Kind aus dem Klang oder aus Erwartung? In der Werkstatt: Verändert es Dauer oder Lautstärke, bis es passt? Beim Anhören: Nennt es den Gegenstand, wenn es vom Regen spricht? Bei den Hörbeispielen: Zeigt es auf die Münze und kann sagen, was verkauft wird?"
   }

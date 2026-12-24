@@ -113,22 +113,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt einen Haufen Büroklammern als „Schrottplatz“ und eine Kiste hin. Hebt die Klammern mit einem Kühlschrankmagneten über die Kiste.\nSagt: „Und jetzt loslassen.“ Wartet, bis die Kinder das Abzupfen merken.\nFragt: „Was müsste dieser Magnet können?“\nZeigt ein Foto oder beschreibt: „Schrottkräne heben mit Magneten, die man ausschalten kann.“\nNennt den Auftrag und hängt die Rollenkarten auf.",
+    "lehrer": "Legt einen Haufen Büroklammern als „Schrottplatz“ und eine Kiste hin. Hebt die Klammern mit einem Kühlschrankmagneten über die Kiste.\nSagt: „Und jetzt loslassen.“ Wartet, bis die Kinder das Abzupfen merken.\nFragt: „Was müsste dieser Magnet können?“\nErzählt: „Schrottkräne heben mit Magneten, die man ausschalten kann.“\nNennt den Auftrag und hängt die Rollenkarten auf.",
     "kinder": "Beobachten und sagen: „Die gehen nicht wieder ab.“\nFordern: „Er muss sich ausschalten lassen.“\nVermuten: „Mit Strom.“\nWählen in der Vierergruppe ihre Rolle.",
     "medien": [
      {
       "typ": "frei",
       "name": "1 Kühlschrankmagnet, 1 Schale Büroklammern, 1 Kiste"
-     },
-     {
-      "typ": "karten",
-      "ref": "k1",
-      "name": "Rollenkarten"
-     },
-     {
-      "typ": "karten",
-      "ref": "k2",
-      "name": "Sicherheitsregeln"
      }
     ],
     "kommentar": "Das Scheitern beim Loslassen erzeugt die Anforderung selbst. Danach ist der Schalter eine Lösung und keine Vorschrift."
@@ -147,16 +137,26 @@
     "tz": [
      1
     ],
-    "lehrer": "Macht vor: 3 Meter isolierter Draht, etwa 30 cm Ende frei lassen, 20 Mal eng und immer in dieselbe Richtung um den Nagel.\nZeigt den Bauplan und erklärt: „Ein Ende an die Batterie, das andere über den Taster.“\nWiederholt die Regel: „Taster höchstens fünf Sekunden. Wird etwas warm, loslassen.“\nPrüft jeden Aufbau vor dem ersten Drücken.\nFragt: „Was passiert, wenn ihr loslasst?“",
-    "kinder": "Teilen die Rollen: eines hält den Nagel, eines wickelt, eines schließt an, eines liest die Anleitung.\nDrücken, tauchen die Spitze in die Klammern und heben.\nRufen: „Es geht!“ und sehen, dass die Klammern beim Loslassen fallen.",
+    "lehrer": "Macht vor: 4 Meter dünner Kupferlackdraht, etwa 30 cm Ende frei lassen, 20 Mal eng und immer in dieselbe Richtung um den Nagel.\nZeigt den Bauplan und erklärt: „Ein Ende an die Batterie, das andere über den Taster.“\nWiederholt die Regel: „Taster höchstens fünf Sekunden. Wird etwas warm, loslassen.“\nPrüft jeden Aufbau vor dem ersten Drücken.\nFragt: „Was passiert, wenn ihr loslasst?“",
+    "kinder": "Verteilen die Rollen: eines wickelt, eines hält den Nagel und zählt, eines schließt an und drückt, eines liest den Bauplan vor.\nDrücken, tauchen die Spitze in die Klammern und heben.\nRufen: „Es geht!“ und sehen, dass die Klammern beim Loslassen fallen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 1 Eisennagel, 3 m isolierter Draht, 1 Flachbatterie 4,5 V, 1 Taster, 2 Verbindungsleitungen"
+      "name": "je Gruppe 1 Eisennagel, 4 m Kupferlackdraht, 1 Flachbatterie 4,5 V, 1 Taster, 2 Verbindungsleitungen"
      },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sicherheitsregeln"
      },
      {
       "typ": "karten",
@@ -200,7 +200,7 @@
      2,
      3
     ],
-    "lehrer": "Fragt: „Macht mehr Draht um den Nagel den Magneten stärker? Vermutet.“\nKlärt: „Was bleibt gleich?“ (Nagel, Draht, Batterie, Art des Hebens) „Was ändert sich?“ (nur die Windungen)\nGibt das Messverfahren vor: Spitze in den Haufen, 3 Sekunden drücken, hochheben, über das Blatt halten, loslassen, zählen. Dreimal je Windungszahl.\nGeht herum: „Liegt der restliche Draht noch dran? Er bleibt.“",
+    "lehrer": "Fragt: „Macht öfter Wickeln den Magneten stärker? Vermutet.“\nKlärt: „Was bleibt gleich?“ (Nagel, Draht, Batterie, Art des Hebens) „Was ändert sich?“ (nur die Windungen)\nGibt das Messverfahren vor: Spitze in den Haufen, 3 Sekunden drücken, hochheben, über das Blatt halten, loslassen, zählen. Dreimal je Windungszahl.\nGeht herum: „Liegt der restliche Draht noch dran? Er bleibt.“",
     "kinder": "Schreiben die Vermutung auf.\nMessen mit 20 Windungen, wickeln auf 40 und 60 weiter, ohne den Draht zu kürzen.\nTragen ein, ordnen die drei Werte jeder Zeile und kreisen den mittleren ein.\nSchreiben den „je … desto“-Satz.",
     "medien": [
      {
@@ -234,7 +234,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Plant eine zweite Frage auf dem Blatt: Eisennagel oder Holzstab, mit Vermutung, und prüft sie nur mit einer einzigen Änderung."
+      "t": "Plant nach der Tabelle einen zweiten Test: Vermutet, was eine Spule mit 40 Windungen auf einem Holzstab hebt, und prüft mit dem vorbereiteten Holzstab. Geändert wird nur der Kern."
      }
     ]
    },
@@ -285,6 +285,7 @@
     "phase": "Kranprobe vor Publikum",
     "min": 11,
     "soz": [
+     "ga",
      "kl"
     ],
     "ort": "Halbkreis",
@@ -294,8 +295,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt die Probe: „Eine Minute Zeit. Wie viele Klammern bringt ihr in die Kiste? Jeder Tastendruck höchstens fünf Sekunden.“\nLässt drei Gruppen vorführen, die anderen zählen mit.\nFragt jede: „Was habt ihr verbessert?“",
-    "kinder": "Führen vor, zählen laut und berichten: „Der Arm ist gekippt, dann haben wir Gewichte hinten reingelegt.“\nVergleichen die Zahlen.",
+    "lehrer": "Bildet drei Gruppenpaare. „Eine Minute Zeit. Wie viele Klammern bringt ihr in die Kiste? Jeder Tastendruck höchstens fünf Sekunden.“\nErst fährt die eine Gruppe und die andere zählt mit, dann umgekehrt.\nLässt jede Zählgruppe fragen: „Was habt ihr verbessert?“\nBittet zum Schluss eine freiwillige Gruppe, ihre Verbesserung allen zu zeigen.",
+    "kinder": "Fahren ihren Kran oder zählen laut mit.\nBerichten: „Der Arm ist gekippt, dann haben wir hinten Bücher reingelegt.“\nSehen die Verbesserung der freiwilligen Gruppe an.",
     "medien": [
      {
       "typ": "werkz",
@@ -304,10 +305,10 @@
      },
      {
       "typ": "frei",
-      "name": "3 fertige Kräne"
+      "name": "die 6 Kräne"
      }
     ],
-    "kommentar": "Die Vorführung macht Verbesserungen sichtbar und würdigt Lösungswege, nicht nur die höchste Zahl."
+    "kommentar": "Drei Kräne fahren gleichzeitig, so führt jede Gruppe vor und niemand wartet lange. Die Frage nach der Verbesserung würdigt den Lösungsweg, nicht nur die höchste Zahl."
    },
    {
     "phase": "Reflexion: Wann lohnt sich der Ausschalter?",
@@ -341,8 +342,8 @@
     "kommentar": "Die Fälle verlangen ein Abwägen. So wird aus dem gebauten Gerät ein Urteil darüber, wann Technik passt."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Eisennagel etwa 10 cm, 3 m isolierter Schaltdraht (0,5 mm) mit abisolierten Enden, 1 Flachbatterie 4,5 V, 1 Taster, 2 Leitungen mit Krokodilklemmen, 50 gleiche Büroklammern, 1 Schuhkarton, 1 Holzstab, Schnur, Klebeband, 2 Deckel, 1 Holzstab für Erweitert\nLehrkraft: 1 Kühlschrankmagnet, 1 Kiste, 3 Ersatzbatterien, 1 Ersatzdraht\nFür die Reserve: je Gruppe 1 Kompass",
-  "notizen": "Plan B\n– Gerät hebt nichts: Klemmen, abisolierte Enden und Batterie nacheinander prüfen, Wickelrichtung ansehen.\n– Zeit knapp: nur 20 und 60 Windungen messen.\nErwartetes Ergebnis\n– Mit mehr Windungen hängen mehr Klammern. Zahlen schwanken zwischen Gruppen. Manchmal bleibt nach dem Loslassen eine Klammer hängen, weil der Nagel etwas magnetisch bleibt.\nSicherheit\n– Nur Flachbatterien, nie Akkus oder Steckdose. Taster höchstens 5 Sekunden, dazwischen Pause. Heißes sofort loslassen und melden.\n– Nach dem Unterricht Leitungen von den Batterien trennen.\nOrganisation\n– Material je Gruppe in eine Kiste, Draht nach dem Test nicht abschneiden.",
+  "material": "Je Gruppe (6): 1 Eisennagel etwa 10 cm, 4 m Kupferlackdraht 0,3 mm, 1 Flachbatterie 4,5 V (Zink-Kohle), 1 Taster, 2 Leitungen mit Krokodilklemmen, 50 gleiche Büroklammern, 1 Schale, 1 Schuhkarton, 1 Holzstab als Kranarm, Schnur, Klebeband, 2 Deckel, Bücher als Gegengewicht\nFür Erweitert: 3 Holzstäbe, so dick wie der Nagel, mit je 40 Windungen aus 4 m Draht\nLehrkraft: 1 Kühlschrankmagnet, 1 Kiste, 6 Ersatzbatterien, 2 Ersatzdrähte, Schleifpapier\nFür die Reserve: je Gruppe 1 Kompass",
+  "notizen": "Plan B\n– Gerät hebt nichts: Klemmen, blanke Drahtenden und Batterie nacheinander prüfen, Wickelrichtung ansehen.\n– Zeit knapp: nur 20 und 60 Windungen messen.\nErwartetes Ergebnis\n– Mit mehr Windungen hängen mehr Klammern. Die Zahlen schwanken zwischen den Gruppen. Manchmal bleibt nach dem Loslassen eine Klammer hängen, weil der Nagel etwas magnetisch bleibt.\n– Wird die Batterie schwächer: tauschen und die letzte Zeile neu messen.\nSicherheit\n– Nur Flachbatterien, nie Akkus oder Steckdose. Der dünne Draht belastet die Batterie stark: höchstens 5 Sekunden drücken, dann Pause. Warmes sofort loslassen und melden.\n– Nach dem Unterricht alle Leitungen von den Batterien trennen.\nOrganisation\n– Material je Gruppe in eine Kiste, den Draht nach dem Test nicht abschneiden.",
   "sachanalyse": "Strom macht einen Magneten\n– Ein Elektromagnet ist eine Spule, durch die Strom fließt, ein Eisenkern verstärkt ihn deutlich, ohne Strom verschwindet die Wirkung fast ganz [[leiel]]\n– Schrottkräne arbeiten mit Elektromagneten [[moelmg 57]]\n– Magnete ziehen Eisen, Nickel, Kobalt und Dinge an, die diese Stoffe enthalten [[leiin]]\n– Eisenstücke kann man durch Bestreichen magnetisieren, Hitze und Erschütterung schwächen das wieder [[leiem]]\n– In der Technik stecken Magnete in Generatoren, Elektromotoren und Lautsprechern [[moelmg 15]]\n– Kupfer und Aluminium werden nicht angezogen [[moelmg 32–33]]\nFair prüfen und sicher arbeiten\n– Beim Verändern eines Stromkreises verändert man immer nur eine Sache [[hart13 13]]\n– Bei einem Kurzschluss kann sich die Batterie stark erhitzen [[leikurz]]\n– Batterien nie öffnen oder erhitzen, beschädigte Teile aussortieren [[scilu 1]]\n– Strom aus der Steckdose darf nie für Experimente dienen [[bfstrom]]",
   "lernvoraussetzungen": "Die Kinder kennen den einfachen Stromkreis aus Batterie, Leitung und Schalter oder haben ihn gesehen. Sie kennen Dauermagnete und können Werte in eine Tabelle eintragen und vergleichen.",
   "lv": {
@@ -403,15 +404,19 @@
   },
   "vorher": [
    {
-    "t": "Einen Probeaufbau mit genau diesen Teilen testen: Bei 20 Windungen muss mindestens eine Klammer hängen, bei 60 deutlich mehr, Draht und Batterie werden bei 5 Sekunden nur handwarm",
+    "t": "Probeaufbau mit genau diesen Teilen: Bei 20 Windungen hängt mindestens eine Klammer, bei 60 deutlich mehr. Draht und Batterie werden bei 5 Sekunden höchstens handwarm",
     "tage": 10
    },
    {
-    "t": "Draht, Nägel, Flachbatterien und Taster besorgen, Drahtenden je 2 cm abisolieren",
+    "t": "Kupferlackdraht, Nägel, Flachbatterien und Taster besorgen",
     "tage": 7
    },
    {
-    "t": "6 Materialkisten packen, Büroklammern zählen, Blatt kopieren",
+    "t": "Je Draht beide Enden 2 cm blank schmirgeln, drei Holzstäbe bewickeln",
+    "tage": 2
+   },
+   {
+    "t": "6 Materialkisten packen, Büroklammern zählen, Blatt und Karten kopieren",
     "tage": 1
    }
   ],
@@ -430,17 +435,17 @@
       "bild": "zeichen:bauen"
      },
      {
-      "v": "Anschließen und Taster drücken, höchstens 5 Sekunden",
-      "r": "",
-      "bild": "zeichen:warten"
-     },
-     {
-      "v": "Klammern zählen",
+      "v": "Nagel halten und Windungen zählen",
       "r": "",
       "bild": "zeichen:messen"
      },
      {
-      "v": "Tabelle führen und Regeln vorlesen",
+      "v": "Anschließen und drücken, höchstens 5 Sekunden",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Bauplan vorlesen und Tabelle führen",
       "r": "",
       "bild": "zeichen:schreiben"
      }
@@ -475,7 +480,7 @@
     "id": "k3",
     "name": "Lehrkraftnotiz Aufbau",
     "art": "text",
-    "text": "Aufbau\n1. 3 m Draht, 30 cm Ende frei lassen.\n2. 20 Windungen eng nebeneinander um den Nagel, Spitze bleibt frei.\n3. Ein Ende mit Klemme an einen Batteriepol.\n4. Anderes Ende an den Taster, vom Taster eine Leitung an den zweiten Pol.\n5. Später auf 40 und 60 Windungen weiterwickeln, in derselben Richtung. Draht nie kürzen.\n\nTafelbild\nWindungen    mittlerer Wert\n20\n40\n60\nJe mehr Windungen, desto mehr Büroklammern hält der Magnet.\nOhne Strom ist er fast kein Magnet mehr."
+    "text": "Aufbau\n1. 4 m Draht, 30 cm Ende frei lassen.\n2. 20 Windungen eng nebeneinander um den Nagel, Spitze bleibt frei.\n3. Die Drahtenden sind blank geschmirgelt. Ein Ende mit Klemme an einen Batteriepol.\n4. Anderes Ende an den Taster, vom Taster eine Leitung an den zweiten Pol.\n5. Später auf 40 und 60 Windungen weiterwickeln, in derselben Richtung. Draht nie kürzen.\n\nTafelbild\nWindungen    mittlerer Wert\n20\n40\n60\nJe mehr Windungen, desto mehr Büroklammern hält der Magnet.\nOhne Strom ist er fast kein Magnet mehr."
    },
    {
     "id": "k4",

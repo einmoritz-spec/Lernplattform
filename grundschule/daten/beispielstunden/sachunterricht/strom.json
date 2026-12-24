@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Gemeinsam Lösungen für einen leuchtenden Stromkreis entwickeln",
+  "grobziel": "Durch eigene Versuche herausfinden, dass ein Lämpchen nur im geschlossenen Stromkreis leuchtet",
   "grobMeta": {
    "th": [
     "sach",
-    "sozial"
+    "methode"
    ],
    "quelle": {
-    "id": "th26-s-11",
-    "t": "kooperativ Lösungen für technische Problemstellungen entwickeln und Aufgaben sinnvoll verteilen (DB)"
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
    }
   },
   "kinderziel": "Heute bringen wir ein Lämpchen zum Leuchten und finden heraus, welchen Weg der Strom braucht.",
@@ -76,7 +76,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Nachfahren des Kreises mit dem Finger und dem Satzanfang „Das Lämpchen leuchtet, weil …“",
-     "erw": "mit dem Vergleich zur Kinderkette: Was entspricht dem losgelassenen Händedruck in der Schaltung?"
+     "erw": "mit dem Vergleich zum Schnurkreis: Was in der Schaltung entspricht der durchgeschnittenen Schnur?"
     }
    },
    {
@@ -112,21 +112,18 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Knipst eine Taschenlampe mehrmals an und aus, öffnet sie und legt Batterie und Lämpchen in die Mitte.\nFragt: „Was muss passieren, damit das Lämpchen leuchtet?“\nKündigt die Aufgabe an: „Heute habt ihr nur eine Batterie, ein Lämpchen und einen Draht.“",
-    "kinder": "Beschreiben, was in der Taschenlampe steckt.\nNennen erste Ideen, zum Beispiel „Die Batterie schickt Strom ins Lämpchen“.\nHören die Forscheraufgabe.",
+    "tz": [
+     3
+    ],
+    "lehrer": "Knipst eine Taschenlampe an und aus, öffnet sie und legt Batterie und Lämpchen in die Mitte.\nFragt: „Was muss passieren, damit das Lämpchen leuchtet?“\nSammelt Ideen ohne zu bewerten.\nKündigt an: „Heute habt ihr nur eine Batterie, ein Lämpchen und einen Draht.“",
+    "kinder": "Beschreiben, was in der Taschenlampe steckt.\nVermuten: „Die Batterie schickt Strom ins Lämpchen.“ „Man braucht zwei Drähte.“\nHören die Forscheraufgabe.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Taschenlampe zum Öffnen"
-     },
-     {
-      "typ": "thema",
-      "ref": "sachunterricht/strom?abschnitt=ideen",
-      "name": "Idee „Was kann Strom alles?“"
+      "name": "1 Taschenlampe zum Öffnen"
      }
     ],
-    "kommentar": "Ein bekanntes Gerät führt zum echten Problem. Die Vorstellung, ein einzelner Weg zum Lämpchen reiche, darf zunächst stehen bleiben."
+    "kommentar": "Am bekannten Gerät wird aus dem Anknipsen eine Frage. Dass ein Weg zum Lämpchen reiche, darf stehen bleiben, weil das Tüfteln es gleich prüft."
    },
    {
     "phase": "Hinführung",
@@ -144,16 +141,21 @@
      1,
      2
     ],
-    "lehrer": "Zeigt Flachbatterie, Lämpchen und Draht und benennt sie. Klärt die Sicherheitsregeln: nur Batterien, nie die Steckdose, nie beide Pole direkt mit dem Draht verbinden.\nBittet, die eigene Vermutung in das erste Kästchen zu zeichnen: „So lege ich die Teile zusammen.“",
-    "kinder": "Wiederholen die Regeln.\nZeichnen ohne Vorbild, wie sie Batterie, Draht und Lämpchen verbinden würden.",
+    "lehrer": "Zeigt Flachbatterie, Lämpchen und Draht und benennt Pole, Gewinde und Fußkontakt noch nicht.\nLiest die drei Regeln vor und lässt sie wiederholen.\nSagt: „Zeichnet in das erste Kästchen, wie ihr die Teile zusammenlegen würdet. Es gibt jetzt noch kein Richtig oder Falsch.“",
+    "kinder": "Wiederholen die Regeln.\nZeichnen allein, wie sie Batterie, Draht und Lämpchen verbinden würden.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln"
+     },
+     {
       "typ": "frei",
-      "name": "Flachbatterie 4,5 V, Lämpchen, Draht zum Zeigen"
+      "name": "Flachbatterie, Lämpchen und Draht zum Zeigen"
      }
     ],
     "kommentar": "Die Zeichnung macht die Vorstellung jedes Kindes sichtbar, auch die mit nur einem Weg. Sie kann nach dem Tüfteln selbst geprüft werden."
@@ -173,7 +175,7 @@
      1,
      2
     ],
-    "lehrer": "Teilt das Material aus. Jedes Paar bekommt eine Batterie, ein Lämpchen ohne Fassung und einen abisolierten Draht.\nFragt beim Herumgehen: „Welche Stellen am Lämpchen berührst du?“ Gibt bei Bedarf die Tippkarte.\nErinnert: nur kurz testen.",
+    "lehrer": "Teilt je Paar eine Schale mit Batterie, Lämpchen und Draht aus.\nFragt beim Herumgehen: „Welche Stellen am Lämpchen berührst du? Welche an der Batterie?“\nGibt Paaren, die nach 8 Minuten noch nichts zum Leuchten bringen, die Tippkarte.\nErinnert: „Kurz testen, dann loslassen.“",
     "kinder": "Probieren aus, bis das Lämpchen leuchtet. Ein Kind hält, das andere zeichnet, dann wird getauscht.\nZeichnen eine Anordnung, die leuchtet, und eine, die nicht leuchtet.\nSchreiben den Satz „Das Lämpchen leuchtet, wenn …“.",
     "medien": [
      {
@@ -181,18 +183,18 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tippkarten"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar: Flachbatterie 4,5 V, Glühlämpchen ohne Fassung, Kupferdraht mit abisolierten Enden"
+      "name": "je Paar: Flachbatterie 4,5 V, Lämpchen ohne Fassung, 1 Draht mit blanken Enden"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
-     },
-     {
-      "typ": "thema",
-      "ref": "sachunterricht/strom?abschnitt=versuche",
-      "name": "Versuch „Lämpchen ohne Kabel“ und „Einfachen Stromkreis bauen“"
      }
     ],
     "kommentar": "Ohne Fassung sieht man, dass das Lämpchen selbst zwei Anschlüsse hat. Das Tüfteln widerlegt die Einweg-Vorstellung durch eigene Erfahrung. Nichtleuchtende Versuche sind hier genauso wertvoll wie leuchtende.",
@@ -200,10 +202,20 @@
      "18 Minuten",
      "Bringt das Lämpchen zum Leuchten und zeichnet eure Versuche.",
      "Zu zweit: ein Kind hält, das andere zeichnet, dann tauschen.",
-     "Tippkarte am Lehrertisch, Wörter auf dem Blatt",
+     "Tippkarte",
      "Fertig, wenn eine leuchtende und eine nicht leuchtende Anordnung gezeichnet sind.",
-     "Zeigt eurem Nachbarpaar eure Anordnung.",
+     "Zeigt sie eurem Nachbarpaar.",
      "Versuche mit Batterie, Lämpchen und Draht"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht eine leuchtende Anordnung, bei Bedarf mit Tippkarte, und zeichnet daneben eine, die dunkel bleibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht zwei verschiedene leuchtende Anordnungen und eine dunkle und erklärt, was die beiden hellen gemeinsam haben."
+     }
     ]
    },
    {
@@ -221,20 +233,30 @@
      2,
      3
     ],
-    "lehrer": "Lässt zwei Paare ihre leuchtende Anordnung zeigen und vergleichen. Fragt: „Was ist bei allen gleich?“\nZeigt am Vergrößerungsbild Gewinde und Fußkontakt und lässt den Weg mit dem Finger nachfahren: Pol, Draht, Lämpchen, anderer Pol.\nZusatzfrage für Schnelle: „Warum liegt zwischen Gewinde und Fußkontakt ein Isolierstück?“\nFührt die Schaltzeichen für Batterie, Lampe, Schalter und Leitung ein.\nStellt eine Kinderkette mit Händen: Ein Kind lässt los. „Was passiert mit dem Kreis?“",
-    "kinder": "Vergleichen: Immer werden beide Pole und beide Stellen am Lämpchen berührt.\nFahren den Kreis mit dem Finger nach.\nBilden stehend eine Kette, spüren den Händedruck laufen und sehen, dass er bei einer Lücke stoppt.",
+    "lehrer": "Lässt zwei Paare ihre leuchtende Anordnung zeigen: „Was ist bei beiden gleich?“\nFährt am großen Lämpchenbild mit dem Finger nach: Pol, Draht, Gewinde, Glühdraht, Fußkontakt, anderer Pol.\nLegt eine lange Schnur als Kreis: Die Kinder halten sie locker. Ein Kind (Batterie) zieht sie langsam im Kreis, ein Kind (Lämpchen) lässt sie durch die lose Faust laufen.\nFragt: „Kommt hier von zwei Seiten etwas an? Wird die Schnur weniger?“\nSchneidet in Gedanken die Schnur durch: „Was passiert dann?“\nZeigt die Schaltzeichen.",
+    "kinder": "Vergleichen: Immer werden zwei Stellen am Lämpchen und beide Pole berührt.\nFahren den Weg nach.\nSpüren, dass die ganze Schnur auf einmal läuft und die Faust warm wird.\nSagen: „Die Schnur läuft nur in eine Richtung und wird nicht weniger. Bei einer Lücke bleibt alles stehen.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Vergrößerungsbild eines Lämpchens, Tafel mit den Schaltzeichen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lämpchen groß"
      },
      {
-      "typ": "thema",
-      "ref": "sachunterricht/strom?abschnitt=spiele",
-      "name": "Spiel „Pantomime: Stromkreis“"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schaltzeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Schnur, etwa 10 m, an den Enden verknotet"
      }
     ],
-    "kommentar": "Die Kinderkette macht den geschlossenen Kreis und die Unterbrechung mit dem Körper erlebbar und bringt nach dem Tüfteln Bewegung. Sie ist ein Modell: Sie zeigt nicht, was in den Drähten passiert. Die Schaltzeichen verkürzen das spätere Zeichnen."
+    "kommentar": "Die Schnur zeigt etwas, das man im Draht nicht sehen kann: Alles bewegt sich im Kreis, nichts wird weniger, die Wirkung entsteht beim Lämpchen. Das greift die Vorstellung vom Strom aus zwei Richtungen an. Ein Modell bleibt es: Elektronen sind keine Schnur."
    },
    {
     "phase": "Übung",
@@ -253,24 +275,24 @@
      3,
      4
     ],
-    "lehrer": "Gibt jedem Paar Fassung, drei Kabel und einen Büroklammer-Schalter. Fragt: „Wo ist der Kreis offen, wenn der Schalter offen ist?“\nStellt danach das Blatt mit vier Stromkreisen vor. Zeichnen mit Schaltzeichen ist die Sternaufgabe.\nHilft Paaren, bei denen es nicht leuchtet, die Kette Stück für Stück zu prüfen.",
-    "kinder": "Bauen den Stromkreis mit Fassung und Schalter und schalten an und aus.\nEntscheiden bei jedem Bild, ob die Lampe leuchtet, und fahren den Weg mit dem Finger nach.\nBearbeiten die Sternaufgaben und vergleichen im Paar.",
+    "lehrer": "Gibt jedem Paar Fassung, drei Kabel und das Material für einen Schalter.\nMacht den Schalter vor: zwei Musterbeutelklammern in die Pappe, eine Büroklammer als Brücke.\nFragt: „Wo ist der Kreis offen, wenn der Schalter offen ist?“\nHilft bei dunklem Lämpchen beim Prüfen Stück für Stück.\nStellt danach das Blatt „Leuchtet die Lampe?“ vor.",
+    "kinder": "Bauen Batterie, Schalter und Fassung mit drei Kabeln zu einem Kreis und schalten an und aus.\nEntscheiden bei jedem Bild, ob die Lampe leuchtet, und fahren den Weg mit dem Finger nach.\nVergleichen im Paar.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "je Paar: Fassung, drei Kabel, zwei Musterbeutelklammern, Büroklammer, Pappe"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schaltzeichen"
      },
      {
-      "typ": "thema",
-      "ref": "sachunterricht/strom?abschnitt=versuche",
-      "name": "Versuch „Schalter selbst bauen“"
+      "typ": "frei",
+      "name": "je Paar: Fassung, 3 Kabel, 2 Musterbeutelklammern, 1 Büroklammer, Pappe"
      }
     ],
-    "kommentar": "Die Erkenntnis aus dem Tüfteln wird an einem ordentlichen Aufbau gefestigt. Der Schalter ist eine gewollte Lücke und zeigt, dass offen und geschlossen über das Leuchten entscheiden. Fehlersuche Schritt für Schritt ist eine wichtige Strategie.",
+    "kommentar": "Das Tüfteln wird an einem festen Aufbau wiederholt. Der Schalter ist eine gewollte Lücke, und die Bilder verlangen dieselbe Prüfung ohne Material.",
     "auftrag": [
      "25 Minuten",
      "Baut den Stromkreis mit Schalter, dann prüft die vier Bilder.",
@@ -279,6 +301,16 @@
      "Fertig, wenn die Lampe mit Schalter an- und ausgeht und alle Kreuze gesetzt sind.",
      "Vergleiche mit dem Nachbarkind und prüfe nach.",
      "Stromkreis mit Schalter und Blatt „Leuchtet die Lampe?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen den Kreis mit Schalter, kreuzen die vier Bilder an und erklären bei c), wo die Lücke ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bauen ohne Vormachen weiter, erklären bei c) die Lücke und zeichnen in der Sternaufgabe einen eigenen Kreis in Schaltzeichen."
+     }
     ]
    },
    {
@@ -303,12 +335,12 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Das Verbessern der eigenen Zeichnung macht den Lernweg sichtbar, ohne die erste Idee abzuwerten."
+    "kommentar": "Das Verbessern mit anderer Farbe lässt die erste Idee stehen. So sieht jedes Kind, was sich geändert hat."
    }
   ],
-  "material": "Je Paar: Flachbatterie 4,5 V, Glühlämpchen (3,5 bis 4,5 V) und passende Fassung, ein Kupferdraht mit abisolierten Enden, drei Kabel mit Klemmen, zwei Musterbeutelklammern, Büroklammer, Pappe, farbige Klebepunkte\nLehrkraft: Taschenlampe zum Öffnen, Vergrößerungsbild eines Lämpchens, Ersatzbatterien und Ersatzlämpchen, Tippkarten\nVorher alle Lämpchen und Batterien testen. Auf keinen Fall Knopfzellen oder Akkus verwenden.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Das Lämpchen leuchtet nur, wenn der Kreis von einem Pol durch die beiden Anschlüsse des Lämpchens zum anderen Pol geschlossen ist.\n– Leiter und Nichtleiter, Reihen- und Parallelschaltung folgen in eigenen Stunden.\n– Im Gespräch „Der Strom fließt im Kreis“ sagen, nicht „Der Strom wird verbraucht“.\n\nDifferenzierung\n– Basis: Tippkarte, farbige Punkte an den Anschlüssen, Satzanfang, Schaltzeichen als Legende.\n– Erweitert: zweite leuchtende Anordnung, Erklärung zum Isolierstück, eigener Stromkreis in Schaltzeichen.\n– Sprache: Pol, Draht, Gewinde, Fußkontakt, geschlossen und unterbrochen hängen mit Bild an der Tafel.\n\nSicherheit\n– Versuche nur mit Batterien, niemals Steckdose. Nie beide Pole direkt mit dem Draht verbinden: Kurzschluss, der Draht und die Batterie werden heiß.\n– Nur kurz testen, warme Batterien sofort zur Seite legen und beschädigte Teile aussortieren.\n\nWenn die Zeit knapp wird\n– In der Übung entfällt das Bauen des Schalters, die Paare nutzen nur Fassung und Kabel. Die Sternaufgabe wird zur nächsten Stunde.",
-  "sachanalyse": "Der geschlossene Stromkreis\n– Elektrischer Strom fließt nur in einem geschlossenen Stromkreis: von einem Pol durch Leitungen und Verbraucher zum anderen Pol; ein Schalter öffnet und schließt ihn [[bfstrom]]\n– Das Lämpchen leuchtet nur, wenn ein Pol mit dem Fußkontakt und der andere mit dem Sockel leitend verbunden ist [[leifrag]]\n– Die Glühlampe hat zwei Anschlüsse, Gewinde und Fußkontakt, getrennt durch Isoliermaterial; von jedem führt ein Draht zur Glühwendel [[leiglf]]\n– In Metalldrähten gibt es frei bewegliche Elektronen, die die Batterie im Kreis antreibt [[leiatom]] [[leikreis]]\n– Die Stromstärke ist überall gleich, im Lämpchen geht kein Strom verloren [[haifoe 474]]\n– Von der Batterie zum Lämpchen wird Energie übertragen [[leimod]]\n\nVorstellungen der Kinder\n– Viele Kinder verbinden Lampe und Batterie mit nur einer Leitung und vermuten dann einen Defekt [[moeller18 165–166]]\n– Viele erklären das Leuchten mit zwei Kabeln damit, dass Strom von zwei Seiten in die Lampe kommt [[moeller18 166]]\n– Strom wird oft als Stoff und nicht als Vorgang gedacht; der Fluss im Kreis erscheint unplausibel [[haifoe 473–474]]\n\nSicherheit\n– Experimentiert wird nur mit Batterien, nie mit Strom aus der Steckdose [[bfstrom]]\n– Verbindet ein Draht beide Pole ohne Verbraucher, entsteht ein Kurzschluss: Der Draht kann durchbrennen, die Batterie sich stark erhitzen [[leikurz]]\n– Die Anordnungen mit Batterie und Lämpchen werden nur kurz getestet, damit sich die Batterie nicht entlädt [[leiheim]]",
+  "material": "Je Paar (12): Flachbatterie 4,5 V, Glühlämpchen (3,8 bis 4,5 V) mit Fassung, 1 Draht mit blanken Enden, 3 Kabel mit Klemmen, 2 Musterbeutelklammern, 1 Büroklammer, 1 Stück Pappe, 1 Schale\nLehrkraft: Taschenlampe zum Öffnen, Schnur etwa 10 m, Ersatzbatterien, Ersatzlämpchen",
+  "notizen": "Plan B\n– Zeit knapp: Schalter weglassen, die Paare nutzen Fassung und Kabel. Die Sternaufgabe später.\n– Lämpchen bleibt überall dunkel: an einem fertigen Aufbau Batterie und Lämpchen testen.\nErwartete Ergebnisse\n– Es leuchtet, wenn ein Pol das Gewinde und der andere den Fußkontakt leitend erreicht.\n– Bilder: a leuchtet, b nicht, c nicht, d leuchtet.\nSicherheit\n– Nur Batterien, keine Knopfzellen, keine Akkus, nie die Steckdose.\n– Kurzschluss vermeiden: nie beide Pole direkt verbinden. Warme Teile sofort lösen.\n– Glaslämpchen vorsichtig anfassen, Scherben nur die Lehrkraft aufheben.\nOrganisation\n– Schalen am Ende abzählen.",
+  "sachanalyse": "Der geschlossene Stromkreis\n– Elektrischer Strom fließt nur in einem geschlossenen Stromkreis: von einem Pol durch Leitungen und Verbraucher zum anderen Pol; ein Schalter öffnet und schließt ihn [[bfstrom]]\n– Das Lämpchen leuchtet nur, wenn ein Pol mit dem Fußkontakt und der andere mit dem Sockel leitend verbunden ist [[leifrag]]\n– Die Glühlampe hat zwei Anschlüsse, Gewinde und Fußkontakt, getrennt durch Isoliermaterial; von jedem führt ein Draht zur Glühwendel [[leiglf]]\n– In Metalldrähten gibt es frei bewegliche Elektronen, die die Batterie im Kreis antreibt [[leiatom]] [[leikreis]]\n– Die Stromstärke ist überall gleich, im Lämpchen geht kein Strom verloren [[haifoe 474]]\n– Von der Batterie zum Lämpchen wird Energie übertragen [[leimod]]\n– Im Riemenmodell treibt eine Kurbel über einen Gummiriemen einen Propeller an, der Riemen bleibt erhalten [[haifoe 475]]\n\nVorstellungen der Kinder\n– Viele Kinder verbinden Lampe und Batterie mit nur einer Leitung und vermuten dann einen Defekt [[moeller18 165–166]]\n– Viele erklären das Leuchten mit zwei Kabeln damit, dass Strom von zwei Seiten in die Lampe kommt [[moeller18 166]]\n– Strom wird oft als Stoff und nicht als Vorgang gedacht; der Fluss im Kreis erscheint unplausibel [[haifoe 473–474]]\n\nSicherheit\n– Experimentiert wird nur mit Batterien, nie mit Strom aus der Steckdose [[bfstrom]]\n– Verbindet ein Draht beide Pole ohne Verbraucher, entsteht ein Kurzschluss: Der Draht kann durchbrennen, die Batterie sich stark erhitzen [[leikurz]]\n– Die Anordnungen mit Batterie und Lämpchen werden nur kurz getestet, damit sich die Batterie nicht entlädt [[leiheim]]",
   "lernvoraussetzungen": "Die Kinder kennen elektrische Geräte und Batterien aus dem Alltag. Die meisten haben noch keinen Stromkreis selbst gebaut; die Vorstellung, ein Draht genüge, ist zu erwarten. Partnerarbeit mit klaren Rollen ist bekannt.",
   "lv": {
    "vw": [
@@ -388,7 +420,135 @@
    "Der Schüler kann an echtem Lämpchen und echter Batterie richtig die zwei Anschlüsse des Lämpchens und die zwei Pole zeigen.",
    "Der Schüler kann anhand einer Zeichnung oder der eigenen Schaltung in eigenen Worten erklären, warum das Lämpchen nur im geschlossenen Stromkreis leuchtet.",
    "Der Schüler kann an Stromkreisbildern mit Schaltzeichen sicher entscheiden, ob das Lämpchen leuchtet."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Tipp: Das Lämpchen hat zwei Stellen. Berühre beide und beide Pole.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='18'/><path d='M27 38V26l3-5 2 5 2-5 3 5v12'/><path d='M23 38v14h18V38M23 43h18M23 48h18M27 52l2 6h6l2-6'/><circle cx='41' cy='45' r='3' fill='black'/><circle cx='32' cy='60' r='3' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Lämpchen groß für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zwei Anschlüsse: Gewinde an der Seite und Fußkontakt unten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='18'/><path d='M27 38V26l3-5 2 5 2-5 3 5v12'/><path d='M23 38v14h18V38M23 43h18M23 48h18M27 52l2 6h6l2-6'/><circle cx='41' cy='45' r='3' fill='black'/><circle cx='32' cy='60' r='3' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schaltzeichen für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 32h22M38 32h22M26 14v36M38 22v20'/><path d='M14 14h8M18 10v8'/></svg>"
+     },
+     {
+      "v": "Lampe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='16'/><path d='M21 21l22 22M43 21L21 43M4 32h12M48 32h12'/></svg>"
+     },
+     {
+      "v": "Schalter offen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h14M46 40h14M18 40l26-18'/><circle cx='18' cy='40' r='3' fill='black'/><circle cx='46' cy='40' r='3' fill='black'/></svg>"
+     },
+     {
+      "v": "Leitung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 32h56'/><circle cx='8' cy='32' r='3' fill='black'/><circle cx='56' cy='32' r='3' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regeln und Tafelbild",
+    "art": "text",
+    "text": "Regeln:\n1. Nur Batterien. Nie die Steckdose.\n2. Nie beide Pole direkt mit dem Draht verbinden.\n3. Nur kurz testen. Wird etwas warm: loslassen.\n\nTafel:\nDas Lämpchen leuchtet, wenn der Stromkreis geschlossen ist.\n\nDer Weg:\n1. Pol der Batterie\n2. erster Anschluss am Lämpchen\n3. Glühdraht im Lämpchen\n4. zweiter Anschluss am Lämpchen\n5. anderer Pol der Batterie"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ohne Draht",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Nimmt den Draht weg: „Könnt ihr das Lämpchen nur mit der Batterie zum Leuchten bringen? Wo sind die beiden Anschlüsse?“\nLässt danach begründen.",
+   "kinder": "Halten das Lämpchen so zwischen die beiden Blechstreifen, dass Fußkontakt und Gewinde je einen Pol berühren.\nSagen: „Die Pole berühren das Lämpchen direkt. Der Kreis ist trotzdem geschlossen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar Batterie und Lämpchen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Blätter fertig sind. Ohne Draht zeigt sich, dass es nicht auf den Draht ankommt, sondern auf zwei leitende Verbindungen."
+  },
+  "vorher": [
+   {
+    "t": "Alle Batterien und Lämpchen testen, Lämpchen für 3,8 bis 4,5 V verwenden",
+    "tage": 3
+   },
+   {
+    "t": "Selbst ausprobieren, ob das Lämpchen auch ohne Draht zwischen die Blechstreifen passt",
+    "tage": 3
+   },
+   {
+    "t": "Drähte an den Enden etwa 2 cm abisolieren, je Paar eine Schale packen",
+    "tage": 1
+   },
+   {
+    "t": "Löcher für die Schalter in die Pappen vorstechen",
+    "tage": 1
+   },
+   {
+    "t": "Tippkarten und Bilder für die Tafel drucken",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Am einen Lämpchen an der Flachbatterie steckt das Prinzip jeder elektrischen Schaltung: Ein Gerät arbeitet nur, wenn der Weg von der Quelle durch das Gerät zurück geschlossen ist. Wer das hier versteht, kann auch eine Klingel oder eine Taschenlampe auf eine Lücke prüfen.",
+   "gegenwart": "Die Kinder schalten täglich Licht an und aus und wechseln vielleicht Batterien im Spielzeug. Dass in jedem dieser Geräte ein geschlossener Weg liegt, bleibt in der Hülle verborgen.",
+   "zukunft": "Schalter, Leiter, Reihen- und Parallelschaltung bauen auf diesem Kreis auf. Auch das systematische Suchen eines Fehlers wird in Technik und Physik wieder verlangt.",
+   "struktur": "Batterie, Leitung und Lämpchen bilden nur zusammen etwas: Zwei Pole, zwei Anschlüsse und zwischen ihnen ein durchgehender Weg. Fehlt irgendwo eine Verbindung, bleibt das Lämpchen dunkel, egal wo die Lücke liegt. Der Schalter ist eine solche Lücke, die man öffnen und schließen kann.",
+   "zugang": "Die Forscheraufgabe mit nur drei Teilen lässt sich nicht durch Zuschauen lösen. Das Lämpchen gibt sofort Antwort, und der Schnurkreis macht den unsichtbaren Weg fühlbar.",
+   "bildung": "Die Kinder erfahren, dass technische Dinge nach Regeln arbeiten, die man selbst herausfinden kann. Sie erleben, dass dunkle Versuche etwas verraten und dass eine erste Zeichnung geändert werden darf.",
+   "reduktion": "Gezeigt werden Kreis, Anschlüsse und Schalter. Spannung, Stromstärke und Elektronen bleiben weg. Der Schnurkreis vereinfacht: Er zeigt, dass alles im Kreis läuft und nichts verbraucht wird, nicht aber, woraus Strom besteht. Darum wird er ausdrücklich Modell genannt.",
+   "lernaufgabe": "„Bringt das Lämpchen mit einem Draht zum Leuchten und findet heraus, welche Stellen dabei berührt werden müssen.“ Die Kinder probieren eigene Anordnungen aus und müssen aus den hellen und dunklen Fällen die Bedingung ableiten.",
+   "methodik": "Die Zeichnung vor dem Versuch hält die Vorstellung fest, die das Tüfteln danach prüft. Das Lämpchen hat zunächst keine Fassung, weil man nur so die zwei Anschlüsse sucht. Erst nach der Sicherung kommen Fassung und Schalter, dann die Schaltzeichen. Paare genügen für drei Teile, in größeren Gruppen sähen Kinder nur zu.",
+   "diff": "Alle bauen, zeichnen und entscheiden an den Bildern. Basis erhält bei Bedarf die Tippkarte und erklärt die Lücke am Bild c. Erweitert sucht zwei helle Anordnungen und zeichnet in Schaltzeichen. Die Lehrkraft gibt die Tippkarte erst nach acht Minuten ohne Erfolg.",
+   "schwierig": "Kinder halten den Draht an das Glas oder nur an eine Stelle: nach den Metallstellen fragen. Draht berührt beide Pole: sofort lösen und den Kurzschluss erklären. Manche sagen, der Strom komme von beiden Seiten: am Schnurkreis die eine Richtung zeigen lassen.",
+   "momente": "Beim Tüfteln: Ändert das Paar gezielt eine Berührstelle oder probiert es blind? Beim Nachfahren: Führt der Finger durch das Lämpchen wieder zum anderen Pol? Am Blatt c: Nennt das Kind die Lücke als Grund? Daran zeigt sich, ob der Kreis gedacht wird."
+  }
  },
  "blaetter": [
   {
@@ -397,7 +557,7 @@
    "s": {
     "titel": "Wie leuchtet das Lämpchen?",
     "groesse": 13,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -419,7 +579,7 @@
      "zl": 1,
      "sp": 3,
      "kopf": false,
-     "zh": 62,
+     "zh": 55,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -431,7 +591,7 @@
      "anw": "Schreibe: Das Lämpchen leuchtet, wenn …",
      "loesung": "das Gewinde und der Fußkontakt mit je einem Pol verbunden sind.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -439,7 +599,7 @@
      "anw": "Fahre in deiner leuchtenden Zeichnung den Weg des Stroms mit Buntstift nach. Was fällt dir auf?",
      "loesung": "Der Weg ist ein Kreis: von einem Pol durch das Lämpchen zum anderen Pol.",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -459,7 +619,7 @@
    "s": {
     "titel": "Leuchtet die Lampe?",
     "groesse": 13,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -482,9 +642,9 @@
        "schalter": "keiner"
       }
      ],
-     "hoch": 60,
+     "hoch": 48,
      "typ": "stromkreis",
-     "lin": "4"
+     "lin": "3"
     },
     {
      "anw": "Erkläre bei c), warum die Lampe nicht leuchtet.",
@@ -499,9 +659,9 @@
      "modus": "zeichnen",
      "n": 4,
      "items": [],
-     "hoch": 55,
+     "hoch": 42,
      "typ": "stromkreis",
-     "lin": "4"
+     "lin": "3"
     }
    ]
   }

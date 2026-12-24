@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-24",
-    "t": "am Beispiel ausgewählter Ämter und Funktionen der Klasse, der Schule und der Gemeinde deren Bedeutung für soziales Zusammenleben verstehen"
+    "t": "am Beispiel ausgewählter Ämter und Funktionen der Klasse, der Schule und der Gemeinde deren Bedeutung für soziales Zusammenleben verstehen, (BO)"
    }
   },
   "kinderziel": "Heute finde ich heraus, was die Feuerwehr tut, wenn es nicht brennt.",
@@ -110,12 +110,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt in der Turnhalle das Feuerwehrbild in die Mitte und wartet.\nFragt: „Wann kommt die Feuerwehr?“\nLegt zu jeder Idee das passende Einsatzbild auf den Boden. Nennt niemand etwas ohne Feuer, legt das Kellerbild dazu: „Schaut mal. Brennt es hier?“\nSagt: „Heute seid ihr die Feuerwehr und findet heraus, was sie alles tut.“",
-    "kinder": "Schauen das Bild an.\nRufen nicht, sondern melden sich: „Wenn es brennt.“ „Bei einem Unfall.“ „Wenn eine Katze oben sitzt.“\nVermuten beim Kellerbild: „Da ist Wasser. Die pumpen das weg.“",
+    "lehrer": "Legt das Bild der Feuerwehr in die Mitte und wartet.\nFragt: „Wann kommt die Feuerwehr?“\nLegt zu jeder Idee das passende Einsatzbild auf den Boden.\nNennt niemand etwas ohne Feuer, legt das Kellerbild dazu und fragt: „Brennt es hier?“\nSagt: „Heute seid ihr die Feuerwehr und findet heraus, was sie alles tut.“",
+    "kinder": "Schauen das Bild an.\nMelden sich: „Wenn es brennt.“ „Bei einem Unfall.“ „Wenn eine Katze oben sitzt.“\nZeigen auf passende Bilder.\nVermuten beim Kellerbild: „Da ist Wasser. Das pumpen die weg.“\nHören das Ziel.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Bild der Feuerwehr (groß)"
+      "name": "Großes Bild eines Feuerwehrautos"
      },
      {
       "typ": "karten",
@@ -139,33 +139,25 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt das Ruhezeichen und erklärt: Wir gehen schnell, wir rennen nicht.\nMacht an jeder der vier Stationen kurz vor, was zu tun ist.\nRuft „Alarm!“: Alle ziehen in Gedanken die Jacke an und setzen sich auf die zwei Bänke, das Löschauto.\nTeilt vier Gruppen ein und läutet alle 2 Minuten 30 eine Glocke zum Wechseln.\nBleibt an der Station Retten und behält die anderen im Blick.",
-    "kinder": "Hören zu und schauen die Stationen an.\nZiehen die Jacke an, sitzen auf den Bänken und rufen „Tatü“.\nSpielen nacheinander alle vier Einsätze.\nBeim Glockenton stellen sie alles zurück und gehen zur nächsten Station.",
+    "lehrer": "Zeigt das Ruhezeichen und sagt: „Feuerwehrleute gehen zügig, sie rennen nicht in der Halle.“\nMacht an jeder der vier Stationen kurz vor, was zu tun ist.\nRuft „Alarm!“ und zeigt auf das Löschauto.\nTeilt vier Gruppen ein und läutet alle 2 Minuten und 30 Sekunden zum Wechseln.\nBleibt an der Station Retten und behält die anderen im Blick.",
+    "kinder": "Hören zu und schauen die Stationen an.\nZiehen in Gedanken die Jacke an, setzen sich auf die Bänke und machen leise „Tatü“.\nGehen mit ihrer Gruppe zur ersten Station und spielen den Einsatz.\nBeim Glockenton stellen sie alles zurück und gehen weiter.",
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Langbänke als Löschauto"
+      "name": "2 Langbänke als Löschauto, 4 Stationen, 1 Glocke"
      },
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Stationskarten"
-     },
-     {
-      "typ": "frei",
-      "name": "4 Stationen: Reifen mit rotem Tuch und 6 Softbällen, Puppe auf einer Decke hinter einer Bank, Reifen mit 12 blauen Tüchern und ein zweiter Reifen, Stofftier in einem Kastenteil mit Seil und Körbchen"
-     },
-     {
-      "typ": "frei",
-      "name": "1 Glocke"
+      "name": "Stationsbilder"
      }
     ],
-    "kommentar": "Jedes Kind hat jede Tätigkeit selbst getan. Darauf kann es beim Zuordnen zurückgreifen.",
+    "kommentar": "Jede Tätigkeit wird einmal mit dem Körper ausgeführt, bevor ein Name dafür fällt. Daran erinnern sich die Kinder beim Ordnen.",
     "auftrag": [
-     "10 Minuten an den Stationen",
+     "4 Runden zu je 2 Minuten 30",
      "Macht an jeder Station den Einsatz nach.",
-     "Vier Gruppen, an jeder Station zu sechst",
-     "Vormachen durch die Lehrkraft, Bild an der Station",
+     "Vier Gruppen zu je sechs Kindern",
+     "Vormachen und Bild an der Station",
      "Fertig, wenn die Glocke läutet.",
      "Die Gruppe zeigt Daumen hoch, bevor sie wechselt.",
      "Vier Einsätze"
@@ -173,19 +165,19 @@
     "teile": [
      {
       "n": "Station Löschen",
-      "t": "Von der Linie aus Softbälle in den Reifen mit dem roten Tuch werfen, holen, zurücklegen."
+      "t": "Jedes Kind wirft von der Linie einen Softball in den Reifen mit dem roten Tuch, holt ihn und legt ihn zurück."
      },
      {
       "n": "Station Retten",
-      "t": "Zu zweit die Puppe auf der Decke wie auf einer Trage langsam zur Matte tragen."
+      "t": "Zwei Dreiergruppen tragen je eine Puppe oder ein Stofftier auf einer Decke langsam zur Matte."
+     },
+     {
+      "n": "Station Bergen",
+      "t": "Zu zweit ziehen die Kinder das Karton-Auto am Seil aus dem Graben zwischen zwei Matten. Die anderen rufen „Langsam“."
      },
      {
       "n": "Station Keller",
-      "t": "Als Eimerkette blaue Tücher vom Keller-Reifen Hand zu Hand in den zweiten Reifen geben."
-     },
-     {
-      "n": "Station Tier",
-      "t": "Das Stofftier im Körbchen am Seil langsam aus dem Kastenteil ziehen."
+      "t": "Als Eimerkette geben die Kinder blaue Tücher Hand zu Hand vom Keller-Reifen in den zweiten Reifen."
      }
     ]
    },
@@ -208,12 +200,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "1 leere Kiste"
+      "name": "1 leere Kiste in der Tür"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Einsatzbilder"
+      "name": "Bild „Kisten stehen vor der Tür“"
      }
     ],
     "kommentar": "Vorbeugen ist der am wenigsten anschauliche Bereich. An der Kiste wird er sichtbar und handelnd."
@@ -232,8 +224,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Klebt vier große Felder ab und legt die Feldkarten hinein. Liest jedes Feld vor und macht eine Bewegung: tragen, spritzen, heben, Stopp-Hand.\nGibt je vier Kindern ein Einsatzbild: „Spielt kurz, was die Feuerwehr tut. Legt dann das Bild in ein Feld.“\nFragt bei Streit: „Warum passt es da?“ Ein Tier darf auch zu „Retten“, wenn das Kind erklärt, warum.",
-    "kinder": "Sprechen die vier Wörter mit Bewegung nach.\nBesprechen ihr Bild, spielen es vor, die anderen raten.\nLegen das Bild in ein Feld und sagen: „Das ist Löschen, weil es brennt.“",
+    "lehrer": "Klebt vier große Felder ab und legt je eine Feldkarte hinein.\nSpricht jedes Wort vor und macht dazu eine Bewegung: tragen, spritzen, hochheben, Stopp-Hand.\nGibt sechs Vierergruppen je ein Einsatzbild und sagt: „Spielt kurz, was die Feuerwehr tut. Legt das Bild dann in ein Feld.“\nFragt nach jedem Spiel: „Warum passt es da?“\nLässt beim Keller zwei Antworten gelten, wenn ein Grund genannt wird.",
+    "kinder": "Sprechen die vier Wörter mit Bewegung nach.\nBesprechen ihr Bild und spielen es vor, die anderen raten.\nLegen das Bild in ein Feld und sagen: „Das ist Löschen, weil es brennt.“\nZeigen mit dem Daumen, ob es passt.",
     "medien": [
      {
       "typ": "frei",
@@ -248,11 +240,16 @@
       "typ": "karten",
       "ref": "k1",
       "name": "Einsatzbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen und Sprechhilfe"
      }
     ],
     "kommentar": "Das Bodenbild ordnet das Erlebte. Vier Wörter lassen sich über Bewegungen merken, auch ohne Lesen.",
     "auftrag": [
-     "8 Minuten",
+     "10 Minuten",
      "Spielt euren Einsatz vor und legt das Bild in ein Feld.",
      "Zu viert",
      "Bewegung zu jedem Feld, die Lehrkraft liest vor",
@@ -263,11 +260,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Das Kind macht die Bewegung zum Einsatzbild nach und sagt, was die Feuerwehr tut."
+      "t": "Macht die Bewegung zum Einsatzbild und sagt, was die Feuerwehr tut."
      },
      {
       "n": "Erweitert",
-      "t": "Die Gruppe erfindet danach einen neuen Einsatz, spielt ihn vor und wählt das Feld."
+      "t": "Legt auch eines der zwei übrigen Bilder und erfindet danach einen neuen Einsatz mit Feld."
      }
     ]
    },
@@ -286,25 +283,25 @@
      4,
      1
     ],
-    "lehrer": "Liest die Geschichte „Frau Sommer hat es eilig“ vor.\nFragt: „Frau Sommer ist Bäckerin. Wie kann sie bei der Feuerwehr sein?“\nFragt: „Bekommt sie dafür Geld wie in der Backstube?“\nZeigt noch einmal auf die vier Felder: „Sag ein Wort, das die Feuerwehr tut und das du vorher nicht wusstest.“\nDaumenprobe: „Die Feuerwehr kann mehr als löschen.“",
-    "kinder": "Hören zu.\nVermuten: „Sie läuft aus der Backstube.“ „Sie macht beides.“\nSagen: „Das macht sie freiwillig.“\nNennen zum Beispiel „bergen“ oder „schützen“ und zeigen mit dem Daumen.",
+    "lehrer": "Liest die Geschichte vor.\nFragt: „Frau Sommer ist Bäckerin. Wie kann sie bei der Feuerwehr sein?“\nFragt: „Ist das ihr Beruf wie in der Backstube?“ und erklärt: „Sie hilft freiwillig, meist ohne Lohn.“\nZeigt auf die vier Felder: „Sag ein Wort, das du heute neu gelernt hast.“\nDaumenprobe: „Die Feuerwehr kann mehr als löschen.“",
+    "kinder": "Hören zu.\nVermuten: „Sie geht aus der Backstube, wenn es piept.“\nSagen: „Bäckerin ist ihr Beruf. Bei der Feuerwehr hilft sie freiwillig.“\nNennen zum Beispiel „bergen“ oder „schützen“.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Geschichte zum Vorlesen"
+      "name": "Geschichte „Frau Sommer hat es eilig“"
      },
      {
       "typ": "frei",
-      "name": "Vierfelder-Bild"
+      "name": "Vierfelder-Bild auf dem Boden"
      }
     ],
     "kommentar": "Die Geschichte trennt Beruf und freiwillige Hilfe an einer Person. So bleibt der Gedanke greifbar."
    }
   ],
-  "material": "Turnhalle, 2 Langbänke als Löschauto, 1 Bank für die Station Retten\nLöschen: 1 Reifen, 1 rotes Tuch, 6 Softbälle. Retten: 1 Puppe, 1 kleine Decke, 1 Matte\nKeller: 2 Reifen, 12 blaue Tücher. Tier: 1 Kastenteil, 1 Stofftier, 1 Körbchen mit 2 m Seil\n1 Kiste, 1 Glocke, Klebeband, 1 großes Bild der Feuerwehr",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Feuerwehr rettet, löscht, birgt und schützt. Viele helfen dort freiwillig neben ihrem Beruf.\n– Die Stationen kommen vor dem Ordnen: Erst tun, dann benennen.\n– Wasser wird nur gespielt, weil nasser Hallenboden rutschig ist.\nDifferenzierung\n– Basis: zu zweit spielen, Bewegung nachmachen, Bild zeigen.\n– Erweitert: neuen Einsatz erfinden, begründen, Beruf und Ehrenamt unterscheiden.\nSicherheit\n– Gehen statt Rennen. Nur Softbälle. Die Puppe wird getragen, niemand trägt ein Kind.\n– Kinder, die einen Brand oder Unfall erlebt haben, dürfen zuschauen oder die Bilder legen. Niemand muss erzählen.\nWenn die Zeit knapp wird\n– Nur sechs Bilder ordnen. Die Geschichte bleibt.\nWer früher fertig ist\n– überlegt leise einen Einsatz für das Feld, in dem am wenigsten liegt.",
-  "sachanalyse": "Aufgaben der Feuerwehr\n– Ihre Aufgaben lassen sich in vier Bereiche fassen: Retten, Löschen, Bergen, Schützen [[bpbfw]]\n– Schützen heißt auch, Gefahren vorzubeugen [[bpbfw]]\n– Zu den Einsätzen gehören das Löschen, das Auspumpen von Kellern, das Befreien Verletzter aus Fahrzeugen und das Bergen von Tieren [[mffw]]\n– „Die Feuerwehr ist nur für Feuer da“ stimmt nicht, sie hilft auch bei Unfällen und Überschwemmungen [[bpbfw]]\nWer dort arbeitet\n– In jeder Gemeinde gibt es eine freiwillige Feuerwehr, über 100 Städte haben zusätzlich eine Berufsfeuerwehr [[bpbfw]]\n– Wer freiwillig dabei ist, hat meist einen anderen Beruf und bekommt für den Einsatz keinen Lohn [[mffw]]\n– Manche Kinder können schon mit 6 bis 8 Jahren in eine Kindergruppe eintreten, je nach Bundesland [[djfself]]\n– Die 112 ruft Feuerwehr und Rettungsdienst [[johnot]]",
+  "material": "2 Langbänke als Löschauto, Klebeband\nLöschen: 1 Reifen, 1 rotes Tuch, 6 Softbälle. Retten: 2 Decken, 1 Puppe, 1 Stofftier, 1 Matte\nBergen: 2 Matten, 1 Karton-Auto mit Seil. Keller: 2 Reifen, 12 blaue Tücher\n1 leere Kiste, 1 Glocke, 1 großes Bild eines Feuerwehrautos",
+  "notizen": "Plan B\n– Keine Halle: Stationen im Klassenraum mit Knüllpapier statt Bällen und Stuhlreihe als Löschauto.\n– Zeit knapp: Nur sechs Bilder ordnen. Die Geschichte bleibt.\nErwartete Ergebnisse\n– Die Zuordnung steht bei den Lösungen. Bei lebenden Tieren sagt die Feuerwehr „retten“, Bergen meint vor allem Sachen.\nSicherheit\n– Gehen statt Rennen. Nur Softbälle. Niemand trägt ein Kind. Niemand setzt sich in das Karton-Auto.\n– Seile bleiben am Boden und werden nie um Körper oder Hals gelegt.\n– Wer einen Brand oder Unfall erlebt hat, darf zuschauen oder nur Bilder legen.\nOrganisation\n– Wasser wird nur gespielt, nasser Hallenboden ist rutschig.",
+  "sachanalyse": "Aufgaben der Feuerwehr\n– Ihre Aufgaben lassen sich in vier Bereiche fassen: Retten, Löschen, Bergen, Schützen [[bpbfw]]\n– Schützen heißt auch, Gefahren vorzubeugen [[bpbfw]]\n– Zu den Einsätzen gehören das Löschen, das Auspumpen von Kellern, das Befreien Verletzter aus Fahrzeugen und das Bergen von Tieren [[mffw]]\n– „Die Feuerwehr ist nur für Feuer da“ stimmt nicht, sie hilft auch bei Unfällen und Überschwemmungen [[bpbfw]]\nWer dort arbeitet\n– In jeder Gemeinde gibt es eine freiwillige Feuerwehr, über 100 Städte haben zusätzlich eine Berufsfeuerwehr [[bpbfw]]\n– In der freiwilligen Feuerwehr helfen Menschen mit anderen Berufen, meist ohne Lohn [[mffw]]\n– In Kindergruppen der Feuerwehr beginnen Kinder meist mit 6 bis 8 Jahren, die Grenzen unterscheiden sich je nach Bundesland [[djfself]]\n– Die 112 ruft Feuerwehr und Rettungsdienst [[johnot]]",
   "lernvoraussetzungen": "Die Kinder kennen Feuerwehrautos vom Sehen und das Martinshorn. Sie können nach dem Vormachen eine Bewegung nachspielen und in einer Gruppe warten. Lesen ist nicht nötig.",
   "lv": {
    "vw": [
@@ -340,7 +337,7 @@
    ],
    "kons": [
     {
-     "t": "Partnerkind und Vormachen für Kinder, die Sprache oder Ablauf noch nicht sicher haben",
+     "t": "Vormachen und Bild an jeder Station für Kinder, die Sprache oder Ablauf noch nicht sicher haben",
      "art": "diff"
     },
     {
@@ -367,15 +364,19 @@
   ],
   "vorher": [
    {
-    "t": "Turnhalle für die Stunde sichern und Geräte für die vier Stationen bereitlegen",
+    "t": "Turnhalle für die Stunde sichern und Geräte für die vier Stationen klären",
     "tage": 7
    },
    {
-    "t": "Einsatzbilder und Stationskarten drucken und auf jede Karte eine einfache Skizze malen",
+    "t": "Karton-Auto mit zwei Seilstücken von etwa 2 Metern bauen",
+    "tage": 3
+   },
+   {
+    "t": "Einsatz-, Stations- und Feldkarten drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "Stationen aufbauen und Felder abkleben",
+    "t": "Stationen aufbauen, Felder abkleben",
     "tage": 0
    }
   ],
@@ -389,74 +390,74 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Eine Mülltonne brennt.",
+      "v": "Eine Tonne brennt.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 4q2 8 7 12t3 12q-2 8-10 8t-10-8q-1-6 4-12q1 5 4 6q-3-9 2-18zM18 36h28l-4 24H22zM16 36h32'/></svg>"
      },
      {
-      "v": "In der Küche raucht es.",
+      "v": "Rauch in der Küche.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 42h44v18H10zM22 36h20v6H22zM24 30q-6-6 0-10t0-12M34 30q-6-6 0-10t0-12M44 30q-6-6 0-10t0-12'/></svg>"
      },
      {
-      "v": "Ein Mensch ist nach einem Unfall im Auto eingeklemmt.",
+      "v": "Ein Mensch ist im Auto eingeklemmt.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44V34l8-3 8-11h18l8 11 10 3v10H6zM16 50a6 6 0 1 0 0-.1M48 50a6 6 0 1 0 0-.1'/><circle cx='31' cy='28' r='5'/><path d='M50 6l4 10 8-4-4 10'/></svg>"
      },
      {
-      "v": "Ein Kind steht in einem Zimmer voller Rauch.",
+      "v": "Ein Tier steckt im Schacht.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8h36M16 8v50h32V8M24 40q0-10 8-10t8 10v10H24zM24 34v-8l7 6M40 34v-8l-7 6M28 42h1M36 42h1M28 47q4 3 8 0'/></svg>"
      },
      {
-      "v": "Der Keller steht voll Wasser.",
+      "v": "Der Keller ist voll Wasser.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 28L32 8l24 20M14 26v32h36V26M14 40q6-5 12 0t12 0t12 0M14 50q6-5 12 0t12 0t12 0'/></svg>"
      },
      {
-      "v": "Ein Tier steckt in einem Schacht fest.",
+      "v": "Ein Auto liegt im Graben.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 18l14 0 12 34h24l6-12'/><path d='M22 14l28 14-6 14-28-14z'/><circle cx='22' cy='34' r='5'/><circle cx='40' cy='44' r='5'/></svg>"
      },
      {
-      "v": "Kisten stehen im Fluchtweg.",
+      "v": "Kisten stehen vor der Tür.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 6h36v52H14M8 58h50M22 36h20v22H22zM26 20h16v16H26zM22 36l20 22M42 36L22 58'/></svg>"
      },
      {
-      "v": "Die Feuerwehr übt mit der Schule das Hinausgehen.",
+      "v": "Die Schule übt das Hinausgehen.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 6h18v52H40zM52 32h1'/><circle cx='12' cy='16' r='5'/><path d='M12 21v18l-6 14M12 39l6 14M5 30l7-5 8 6'/><path d='M22 34h14M30 28l6 6-6 6'/></svg>"
      }
     ]
    },
    {
     "id": "k2",
-    "name": "Stationskarten",
+    "name": "Stationsbilder",
     "art": "karten",
     "gr": "gross",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "Löschen: Werft die Bälle ins Feuer.",
+      "v": "Löschen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='44' r='9'/><path d='M22 36q10-24 26-10'/><path d='M48 28q2 8 7 12t3 12q-2 8-10 8t-10-8q-1-6 4-12q1 5 4 6q-3-9 2-18z'/><path d='M34 60h28'/></svg>"
      },
      {
-      "v": "Retten: Tragt die Puppe zur Matte.",
+      "v": "Retten",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 36h52M10 36v-6h44v6'/><circle cx='18' cy='22' r='6'/><path d='M24 26h26M10 36v14M54 36v14'/></svg>"
      },
      {
-      "v": "Keller: Gebt das Wasser weiter.",
+      "v": "Bergen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 30h24v20H36z'/><circle cx='42' cy='55' r='4'/><circle cx='54' cy='55' r='4'/><path d='M36 40q-8 8-14 0T8 36'/><circle cx='8' cy='28' r='5'/></svg>"
      },
      {
-      "v": "Tier: Zieht das Körbchen heraus.",
+      "v": "Keller",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 26h18l-3 26H11zM8 26q9-14 18 0M38 26h18l-3 26H41zM38 26q9-14 18 0M26 38h12M33 33l5 5-5 5'/></svg>"
      }
     ]
    },
@@ -469,24 +470,24 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "RETTEN",
+      "v": "Retten",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='14' r='6'/><circle cx='52' cy='14' r='6'/><path d='M12 20v20l-5 18M12 40l6 18M52 20v20l5 18M52 40l-6 18M12 28l10 8M52 28l-10 8M20 38h24'/><circle cx='28' cy='32' r='4'/></svg>"
      },
      {
-      "v": "LÖSCHEN",
+      "v": "Löschen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M46 18q2 8 7 12t3 12q-2 8-10 8t-10-8q-1-6 4-12q1 5 4 6q-3-9 2-18z'/><path d='M4 22h14v10H4zM18 24q14-8 22 8M18 28q10-2 16 10'/></svg>"
      },
      {
-      "v": "BERGEN",
+      "v": "Bergen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 58h44M20 30h24v20H20zM20 30l12-8 12 8M32 22V8M24 16l8-8 8 8'/></svg>"
      },
      {
-      "v": "SCHÜTZEN",
+      "v": "Schützen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6l22 8v16q0 18-22 28Q10 48 10 30V14zM22 32l7 8 14-16'/></svg>"
      }
     ]
    },
@@ -494,9 +495,52 @@
     "id": "k4",
     "name": "Geschichte „Frau Sommer hat es eilig“",
     "art": "text",
-    "text": "Frau Sommer backt jeden Morgen Brötchen. Heute knetet sie gerade Teig.\nDa piept es an ihrer Jacke. Das ist der Funkmelder. Die Feuerwehr braucht sie.\nSie wischt die Hände ab, sagt ihrem Kollegen Bescheid und fährt los.\nIn der Beethovenstraße steht ein Keller voll Wasser. Frau Sommer hilft, ihn leer zu pumpen.\nAm Nachmittag knetet sie wieder Teig."
+    "text": "Frau Sommer backt jeden Morgen Brötchen. Heute knetet sie gerade Teig.\nDa piept es an ihrer Jacke. Das ist der Funkmelder. Die Feuerwehr braucht sie.\nSie wischt die Hände ab, sagt ihrem Kollegen Bescheid und geht schnell los.\nIn der Gartenstraße steht ein Keller voll Wasser. Frau Sommer hilft, ihn leer zu pumpen.\nAm Nachmittag knetet sie wieder Teig."
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen und Sprechhilfe",
+    "art": "text",
+    "text": "Retten: Menschen und Tiere aus Gefahr holen. Mensch im Auto, Tier im Schacht.\nLöschen: Feuer und Rauch. Tonne, Küche.\nBergen: Sachen aus der Gefahr holen. Auto im Graben.\nSchützen: vorbeugen, damit nichts passiert. Kisten, Übung.\nKeller voll Wasser: Bergen oder Schützen, mit Grund beides richtig.\n\nBewegungen: Retten: etwas tragen. Löschen: spritzen. Bergen: hochheben. Schützen: Stopp-Hand."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wenn es bei euch piept",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Denkt euch einen Beruf aus. Spielt ihn vor. Wenn ich piepe, werdet ihr Feuerwehrleute und geht los.“\nPiept nach etwa einer Minute und fragt ein Paar: „Was war dein Beruf, was machst du jetzt?“",
+   "kinder": "Spielen zu zweit zum Beispiel Koch, Busfahrerin oder Gärtner.\nGehen beim Piepen zum Löschauto und sagen: „Ich bin Koch und helfe bei der Feuerwehr.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Löschauto aus Langbänken"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Ordnen schnell geht. Jedes Kind vollzieht den Wechsel von Beruf zu freiwilliger Hilfe selbst nach, statt ihn nur an Frau Sommer zu hören."
+  },
+  "dida": {
+   "exemplar": "Die Feuerwehr steht für Einrichtungen, die mehr leisten, als ihr Name vermuten lässt. An ihr sehen die Kinder, dass eine Gemeinschaft Menschen für sehr verschiedene Notlagen bereithält. Die vier Tätigkeiten geben ein Muster, mit dem sich später auch andere Helfende beschreiben lassen.",
+   "gegenwart": "Rote Fahrzeuge und das Martinshorn kennen die Kinder gut, meist verbinden sie damit Feuer. Vielleicht haben sie ein Feuerwehrfest besucht oder kennen Kinder aus der Kinderfeuerwehr. Kaum eines weiß, dass viele Helfende tagsüber einen anderen Beruf haben.",
+   "zukunft": "Wer die Aufgaben kennt, versteht später, warum eine Gemeinde Geld für eine Feuerwehr ausgibt und warum sie auf Freiwillige angewiesen ist. Auch der Gedanke, Gefahren vorher zu verhindern, kehrt bei Brandschutz und Verkehr wieder.",
+   "struktur": "Ein Anlass bestimmt die Tätigkeit: Feuer verlangt Löschen, ein eingeklemmter Mensch Retten, ein Auto im Graben Bergen. Schützen liegt zeitlich davor, es verhindert, dass etwas geschieht. Die Menschen dahinter wechseln vom Beruf in den Einsatz und zurück.",
+   "zugang": "Die Kinder bewegen sich in eine Rolle, die sie spannend finden, und brauchen nichts zu lesen. Fragwürdig wird das Bekannte durch das Kellerbild ohne Feuer. Die Geschichte von der Bäckerin macht aus dem Wort freiwillig eine Person, die man sich vorstellen kann.",
+   "bildung": "Bildungsinhalt ist, dass Helfen eine Aufgabe vieler ist, die oft neben dem Beruf übernommen wird. Die Kinder erleben, dass sie selbst schon dazu beitragen, wenn sie einen Weg frei halten. Das Retten bleibt Sache der Erwachsenen.",
+   "reduktion": "Gezeigt werden vier Grundtätigkeiten mit acht Bildern. Berufsfeuerwehr, Technik der Fahrzeuge und Notruf bleiben weg. Die Zuordnung ist vereinfacht, bei einem echten Einsatz kommt oft mehreres zusammen. Deshalb darf ein Kind beim Keller mit Grund zwischen zwei Feldern wählen.",
+   "lernaufgabe": "„Ihr seid die Feuerwehr: Spielt euren Einsatz vor und entscheidet, wozu er gehört.“ Die Kinder müssen aus dem Gespielten auf den Zweck schließen und ihn mit „weil“ verteidigen. So entsteht ihr Urteil am eigenen Tun.",
+   "methodik": "Erst spielen, dann ordnen: Die vier Wörter sind für Erstklässler nur dann mehr als Klang, wenn eine Bewegung dahintersteht. Vier Stationen mit sechs Kindern halten die Wartezeit kurz. Schützen wird nicht als Station gebaut, sondern an der Kiste besprochen, weil Vorbeugen eine Frage braucht und keine Handlung im Ernstfall.",
+   "diff": "Alle spielen die Stationen und ordnen ein Bild. Basis stützt sich auf Vormachen, Stationsbild und Bewegung. Erweitert legt ein zusätzliches Bild, erfindet einen Einsatz und unterscheidet Beruf und freiwillige Hilfe. Die Lehrkraft entscheidet beim Spielen, wer eine zweite Aufgabe bekommt.",
+   "schwierig": "Die Halle lädt zum Toben ein: Ruhezeichen vorher einüben und bei Rennen die Station kurz stoppen. Alles wird zu Löschen: die Bewegung machen lassen und fragen, ob es hier brennt. Die Bäckerin wird als „arbeitet bei der Feuerwehr“ verstanden: fragen, was sie morgens tut und was beim Piepen.",
+   "momente": "An den Stationen: Sagt ein Kind, wozu seine Handlung dient? Beim Ordnen: Begründet es das Feld mit dem Anlass oder rät es? Nach der Geschichte: Unterscheidet es mit eigenen Worten die Backstube vom Einsatz?"
+  }
  },
  "blaetter": []
 }

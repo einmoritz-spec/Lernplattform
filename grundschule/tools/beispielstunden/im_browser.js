@@ -174,6 +174,7 @@ F(neuTh(pl.grobMeta?.quelle?.id) || fach === "deutsch" && neuTh(pl.grobMeta2?.qu
     }
     /* Laden in die Planung */
     try { const p = Object.assign(PL.neu(), await Beispielstunden.inhalt(b)); F(!/\[\[|undefined|NaN/.test(JSON.stringify([p.sachanalyse, p.notizen, p.phasen, p.lernvoraussetzungen])), "nach dem Laden bleiben Marken oder Lücken stehen"); F(p.sachanalyse.split("\n").length === pl.sachanalyse.trim().split("\n").length, "Zeilen der Sachanalyse gehen beim Laden verloren"); F(PL.verlaufTabelle(p).length > 200, "Verlaufstabelle leer"); } catch (e) { f.push("Laden in die Planung: " + e.message); }
+    for (const x of b.blaetter || []) F(!/data:image\/svg\+xml(?!;base64)[^"\\]*#/.test(JSON.stringify(x)), `Blatt ${x.id}: „#“ in einer SVG-Adresse macht das Bild kaputt, „%23“ schreiben`);
     W(JSON.stringify(b).length < 40000, `Datei hat ${Math.round(JSON.stringify(b).length / 1000)} KB, Ziel sind 24`);
     for (const x of b.blaetter || []) for (const y of x.bs || []) for (const q of ["anw", "text"]) W(!/__/.test(String(y[q] || "")), `Blatt ${x.id}: „__“ in ${q} wird als Formatierung gelesen, Baustein lueckentext nehmen`);
     return { karten: (pl.karten || []).map(k => ({ name: k.id, html: PlanKarten.seitenHtml({ ...k, saetze: 1 }) })), f: f.filter(Boolean), w: w.filter(Boolean), svg, fest };

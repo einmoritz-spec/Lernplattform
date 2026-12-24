@@ -36,7 +36,7 @@
     "daw": "erkunden",
     "diff": {
      "an": true,
-     "basis": "mit der halb vorgezeichneten Nadelform, in die nur die Haken ergänzt werden",
+     "basis": "mit dem vorgezeichneten Nadelumriss, in den nur die Haken ergänzt werden",
      "erw": "mit einer eigenen Zeichnung und einem Satz zum Unterschied zur Nähnadel"
     }
    },
@@ -119,16 +119,18 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     4
+    ],
     "lehrer": "Zeigt einen fertigen Aufnäher mit eigenem Zeichen und hält ihn schräg und kopfüber: Nichts fällt ab.\nLegt eine Wollflocke nur lose auf ein zweites Filzstück und dreht es um: Die Flocke fällt.\nSagt: „Der Aufnäher hat nie Wasser oder Seife gesehen. Kleber ist auch keiner dran.“ Wartet.\nFragt: „Was hält die Wolle dann fest?“ und notiert die Vermutungen an der Tafel.\nNennt das Ziel: „Jedes Kind filzt heute sein eigenes Zeichen. Vorher untersuchen wir das Werkzeug.“",
     "kinder": "Sehen zu und beschreiben den Unterschied: „Das eine hält, das andere fällt runter.“\nVermuten zum Beispiel: „Festgenäht“, „Ganz fest gedrückt“, „Mit einem Werkzeug“.\nÜberlegen, wofür sie ein eigenes Zeichen brauchen könnten: Tasche, Jacke, Mäppchen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein fertiger Aufnäher der Lehrkraft, ein zweites Filzstück, eine lose Wollflocke"
+      "name": "1 fertiger Aufnäher, 1 zweites Filzstück, 1 lose Wollflocke"
      }
     ],
-    "kommentar": "Der fertige Aufnäher zeigt das Ziel, die fallende Flocke das Problem. Die Vermutungen bleiben offen an der Tafel und werden am Ende geprüft."
+    "kommentar": "Aufnäher und fallende Flocke zeigen Ziel und Problem in einem Bild. Die Vermutungen bleiben an der Tafel und werden am Ende am eigenen Werkstück geprüft."
    },
    {
     "phase": "Nadelforschung",
@@ -147,11 +149,16 @@
      1
     ],
     "lehrer": "Gibt jedem Paar eine Nadelkarte (Filznadel ganz unter Klebefilm) und eine Lupe.\nAuftrag: „Schaut euch vor allem das spitze Ende an. Jedes Kind zeichnet die Nadel so groß wie das Heft und kreist ein, was ungewöhnlich ist.“\nFragt an den Tischen: „Ist die Seite glatt wie bei einer Nähnadel?“ Nennt nach den Beschreibungen das Wort Widerhaken.\nSticht dann vor den Augen aller etwa zehnmal durch eine Flocke auf Filz, dreht das Stück um und zeigt die Rückseite (Nadel danach in den Schaumstoff).\nFragt: „Hinten schauen Fasern heraus. Wie sind sie dorthin gekommen?“",
-    "kinder": "Betrachten die Nadel abwechselnd mit der Lupe: „Da sind kleine Kerben“, „Die ist rau“.\nZeichnen die Nadel groß ins Heft, kreisen die Widerhaken ein und beschriften sie. Basis: ergänzt nur die Haken in einem vorgezeichneten Umriss.\nSchauen beim Vorführen zu und entdecken die Fasern auf der Rückseite.\nErklären zum Beispiel: „Die Haken nehmen Haare mit nach unten. Da bleiben sie stecken.“",
+    "kinder": "Betrachten die Nadel abwechselnd mit der Lupe: „Da sind kleine Kerben“, „Die ist rau“.\nZeichnen die Nadel groß ins Heft, kreisen die Widerhaken ein und beschriften sie.\nSchauen beim Vorführen zu und entdecken die Fasern auf der Rückseite.\nErklären zum Beispiel: „Die Haken nehmen Haare mit nach unten. Da bleiben sie stecken.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Nadelumriss für die Basis"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar eine Nadelkarte und eine Lupe, je Kind Heft und Bleistift"
+      "name": "je Paar 1 Nadelkarte und 1 Lupe, je Kind Heft und Bleistift"
      },
      {
       "typ": "frei",
@@ -167,6 +174,16 @@
      "Fertig, wenn die Haken eingekreist und beschriftet sind.",
      "Zeigt euch gegenseitig in der Zeichnung, wo die Haken sitzen.",
      "Große Nadelzeichnung im Heft"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt den Nadelumriss und zeichnet nur die Haken hinein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet frei und schreibt einen Satz, worin sich die Nadel von einer Nähnadel unterscheidet."
+     }
     ]
    },
    {
@@ -185,11 +202,16 @@
      2
     ],
     "lehrer": "Fragt: „Die Nadel ist sehr spitz, hat Haken und ist dünn. Was kann passieren?“\nSammelt Gefahren und lässt zu jeder eine Regel finden. Hält fünf Regeln an der Tafel fest (Wortlaut in den Notizen).\nZeigt am Filzplatz: gerade hinein, gerade hinaus, freie Hand am Rand der Unterlage, Pause heißt Nadel in den Schaumstoff.\nMacht absichtlich einen Fehler ohne Nadel in der Hand (mit dem Zeigefinger schräg stechen, zur Seite schauen) und lässt „Stopp“ rufen.",
-    "kinder": "Nennen Gefahren: „In den Finger stechen“, „Die Nadel bricht“, „Jemand läuft dagegen“.\nFormulieren die Regeln in eigenen Worten.\nMachen die Stichbewegung mit dem Zeigefinger auf dem Handrücken des eigenen Heftes nach: auf und ab, gerade.\nRufen beim Fehler „Stopp“ und nennen die verletzte Regel.",
+    "kinder": "Nennen Gefahren: „In den Finger stechen“, „Die Nadel bricht“, „Jemand läuft dagegen“.\nFormulieren die Regeln in eigenen Worten.\nMachen die Stichbewegung mit dem Zeigefinger auf dem Heftdeckel nach: gerade auf und ab.\nRufen beim Fehler „Stopp“ und nennen die verletzte Regel.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Nadelregeln"
+     },
+     {
       "typ": "frei",
-      "name": "Tafel mit fünf Nadelregeln, Vorführplatz"
+      "name": "Vorführplatz"
      }
     ],
     "kommentar": "Die Regeln entstehen aus der eigenen Entdeckung und werden deshalb eher eingehalten als eine vorgelesene Liste. Das Fehlerspiel prüft, ob die Kinder eine Regelverletzung sofort bemerken."
@@ -207,7 +229,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt je Kind ein Papierquadrat (10 mal 10 cm) und erklärt die Zeichenregeln: höchstens drei Formen, 4 bis 6 cm groß, rundum ein Rand frei.\nFragt: „Was soll man an deinem Zeichen von dir erfahren?“ und „Erkennt man die Form auch von der Tür aus?“\nZeigt, wie man Wolle in dünnen Flöckchen abzupft (nicht schneiden). Erweiterte Gruppe: zeigt, wie man eine Strähne zwischen den Fingern zu einem Faden dreht.\nTeilt die Klasse in Hälfte A und B. Jedes Kind A hat ein Partnerkind B.",
+    "lehrer": "Verteilt je Kind ein Papierquadrat (10 mal 10 cm) und erklärt die Zeichenregeln: höchstens drei Formen, 4 bis 6 cm groß, rundum ein Rand frei.\nFragt: „Was magst du, und wie sieht das als einfache Form aus?“ und „Erkennt man die Form auch von der Tür aus?“\nZeigt, wie man Wolle in dünnen Flöckchen abzupft (nicht schneiden). Zeigt der erweiterten Gruppe, wie man eine Strähne zwischen den Fingern zu einem Faden dreht.\nTeilt die Klasse in Hälfte A und B. Jedes Kind A hat ein Partnerkind B.",
     "kinder": "Zeichnen ihr Zeichen in Originalgröße, zum Beispiel Mond, Blatt, Welle oder Anfangsbuchstabe, und malen die Farben an. Basis: umfährt eine Ausstechform und gibt ihr eine eigene Bedeutung.\nHolen Wolle in höchstens zwei Farben und zupfen Flöckchen auf ihren Teller.\nErweitert: drehen zwei bis drei dünne Wollfäden für Linien und wählen eine dritte Farbe für einen Übergang.\nSagen dem Partnerkind, was ihr Zeichen bedeutet.",
     "medien": [
      {
@@ -244,16 +266,21 @@
      3,
      4
     ],
-    "lehrer": "Schicht 1 (18 Minuten): Hälfte A sitzt an den zwölf Filzplätzen, Hälfte B am eigenen Platz. Bleibt selbst bei den Filzplätzen.\nAblauf je Schicht: 1 Minute Regeln nennen, 12 Minuten filzen, 4 Minuten Zupfprobe mit Partnerkind und Nachfilzen, 1 Minute Wechsel.\nImpulse: „Erst wenige Stiche in die Mitte, dann liegt die Wolle fest.“ „Wo ist der Rand noch locker?“ „Zeig mir, wie du Pause machst.“\nHebt ein Kind das Werkstück an oder sticht schräg: „Stopp. Nadel in den Schaumstoff.“\nZur Zupfprobe: ruft die Partnerkinder einzeln an die Plätze. Die Nadel steckt dabei im Schaumstoff.\nSchicht 2 (18 Minuten): Die Hälften tauschen, gleicher Ablauf.",
-    "kinder": "Am Filzplatz: legen die Flöckchen nach Skizze auf das Filzstück und stechen sie gerade fest, von der Mitte zum Rand. Zwischendurch heben sie das Filzstück vom Schaumstoff ab.\nBasis: legen die Wolle in eine Ausstechform, stechen innerhalb der Form und nehmen sie danach ab.\nErweitert: legen gedrehte Fäden als Linien, halten das Fadenende mit einem Holzstäbchen und lassen zwei Farben dünn ineinanderlaufen.\nZupfprobe: Das Partnerkind zupft sanft an drei Stellen. Löst sich etwas, sticht das filzende Kind dort nach und sagt: „Es hält, weil …“.\nAm eigenen Platz: schreiben das Zeichenschild („Mein Zeichen ist … Es passt zu mir, weil …“), beschriften die Nadelzeichnung fertig und entwerfen bei Zeit ein zweites Zeichen.",
+    "lehrer": "Hälfte A sitzt an den zwölf Filzplätzen, Hälfte B am eigenen Platz. Nach 18 Minuten wird getauscht. Bleibt die ganze Zeit bei den Filzplätzen.\nAblauf je Schicht: 1 Minute Regeln nennen, 12 Minuten filzen, 4 Minuten Zupfprobe mit Partnerkind und Nachfilzen, 1 Minute Wechsel.\nImpulse: „Erst wenige Stiche in die Mitte, dann liegt die Wolle fest.“ „Wo ist der Rand noch locker?“ „Zeig mir, wie du Pause machst.“\nHebt ein Kind das Werkstück an oder sticht schräg: „Stopp. Nadel in den Schaumstoff.“\nRuft zur Zupfprobe die Partnerkinder einzeln an die Plätze. Die Nadel steckt dabei im Schaumstoff.",
+    "kinder": "Am Filzplatz: legen die Flöckchen nach Skizze auf das Filzstück und stechen sie gerade fest, von der Mitte zum Rand. Zwischendurch heben sie das Filzstück vom Schaumstoff ab.\nZupfprobe: Das Partnerkind zupft sanft an drei Stellen. Löst sich etwas, sticht das filzende Kind dort nach und sagt: „Es hält, weil …“.\nAm eigenen Platz: füllen das Zeichenschild aus, beschriften die Nadelzeichnung fertig, drehen Wollfäden oder zupfen Flöckchen nach und entwerfen bei Zeit ein zweites Zeichen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "12 Filzplätze: Schaumstoffunterlage, Filznadel im Holzgriff; je Kind Filzstück und Wollteller"
+      "name": "12 Filzplätze: Schaumstoffunterlage und Filznadel im Holzgriff; je Kind Filzstück und Wollteller"
      },
      {
       "typ": "frei",
-      "name": "6 große Ausstechformen (Basis), 12 Holzstäbchen (Erweitert), Schildkärtchen"
+      "name": "6 Ausstechformen (Basis), 12 Holzstäbchen (Erweitert)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenschild"
      },
      {
       "typ": "werkz",
@@ -270,6 +297,16 @@
      "Fertig, wenn beim sanften Zupfen an drei Stellen nichts abgeht.",
      "Partnerkind zupft, du erklärst mit „weil“.",
      "Aufnäher und Zeichenschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Wolle in eine Ausstechform, sticht in einer Farbe innerhalb der Form und nimmt sie am Ende ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt gedrehte Fäden als Linien, hält das Fadenende mit einem Holzstäbchen und lässt zwei Farben dünn ineinanderlaufen."
+     }
     ]
    },
    {
@@ -286,7 +323,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Sammelt zuerst allein alle Nadeln ein und zählt sie laut vor der Klasse (12 im Einsatz und die Vorführnadel), dann die Nadelkarten.\nLässt Aufnäher und verdecktes Zeichenschild auf die Tische legen.\nAuftrag: „Such dir zwei Zeichen. Rate, was sie bedeuten, dann dreh das Schild um.“\nLässt danach Unterlagen und Wollreste nach Farben wegräumen.",
+    "lehrer": "Sammelt zuerst allein alle Nadeln ein und zählt sie laut vor der Klasse (12 im Einsatz und die Vorführnadel, also 13), dann die Nadelkarten.\nLässt Aufnäher und verdecktes Zeichenschild auf die Tische legen.\nAuftrag: „Such dir zwei Zeichen. Rate, was sie bedeuten, dann dreh das Schild um.“\nLässt danach Unterlagen und Wollreste nach Farben wegräumen.",
     "kinder": "Zählen leise mit, während die Nadeln weggeschlossen werden.\nLegen Aufnäher und Schild aus.\nGehen herum, raten die Bedeutung und lesen nach.\nSortieren Wollreste und räumen die Unterlagen auf.",
     "medien": [
      {
@@ -322,9 +359,9 @@
     "kommentar": "Die Kinder beantworten die Eingangsfrage mit einem Beleg am eigenen Werkstück. Die ehrliche Rückschau auf die Regeln stärkt das Verantwortungsgefühl für das nächste Arbeiten mit Werkzeug."
    }
   ],
-  "material": "Je Kind: 1 Filzstück 10 mal 10 cm (3 mm dick, dazu 6 Ersatz), 1 Papierquadrat 10 mal 10 cm, 1 Schildkärtchen, 1 Pappteller, Heft, Bleistift, Buntstifte\n12 Filzplätze: je 1 Schaumstoffunterlage (mindestens 4 cm dick) und 1 Filznadel mittlerer Stärke im Holzgriff\nJe Paar: 1 Nadelkarte (eine Filznadel vollständig unter breitem Klebefilm auf weißem Karton) und 1 Lupe, zusammen 12\nFür alle: Filzwolle in fünf Farben, 6 große Ausstechformen (mindestens 6 cm, Herz, Stern, Kreis; Basis), 12 Holzstäbchen (Erweitert)\nLehrkraft: fertiger Aufnäher, Vorführplatz mit Schaumstoff, Filz und Nadel, 3 Ersatznadeln, Nadeldose mit Deckel, Pflaster\nVorher ausprobieren: selbst einen Aufnäher filzen. Er muss nach etwa 10 Minuten beim sanften Zupfen halten, und auf der Rückseite müssen Fasern zu sehen sein. Auf der Nadelkarte müssen die Haken mit der Lupe erkennbar sein, sonst zusätzlich ein Mikroskop oder die Kamera eines Tablets nutzen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Gedanke trägt die Stunde: Die Haken nehmen Fasern mit in die Tiefe. Deshalb hält die Wolle, und deshalb ist die Nadel gefährlich.\n– Gestaltet wird eine flache, bildhafte Fläche. Das Annähen bleibt für später.\n\nTafelbild: Unsere Nadelregeln\n– 1. Die Nadel bleibt am Filzplatz. Wer aufsteht oder Pause macht, steckt sie in den Schaumstoff.\n– 2. Gerade hinein, gerade hinaus. Sonst bricht sie.\n– 3. Die freie Hand liegt am Rand der Unterlage. Wer wegschaut, sticht nicht.\n– 4. Die Unterlage liegt auf dem Tisch, nie auf dem Schoß.\n– 5. Gestochen oder Nadel kaputt: sofort Bescheid sagen.\n\nSitzplan der Schichten\n– Filzplätze mit einer Armlänge Abstand an einer Seite des Raumes, möglichst ohne Durchgang dahinter.\n– Schicht 2 benutzt dieselben Unterlagen und Nadeln. Jedes Kind nimmt nur sein Werkstück mit.\n– Partnerkinder A und B wechseln sich ab: Wer gerade nicht filzt, zupft beim anderen.\n\nDifferenzierung\n– Basis: Nadelblatt mit vorgezeichneter Nadelform (Lehrkraft zeichnet den Umriss vorher in das Heft), Ausstechform, eine Farbe, Satzanfang zum Erklären.\n– Erweitert: gedrehte Fäden für Linien, Holzstäbchen, Farbübergang, Vergleich mit Nassfilzen oder Kleben.\n– Schnelle Kinder: am Filzplatz den Rand verdichten, am eigenen Platz ein zweites Zeichen entwerfen.\n– Sprache: Filznadel, Widerhaken, Filzunterlage und stechen mit Gegenstand an die Tafel.\n\nSicherheit\n– Nadeln gibt nur die Lehrkraft aus und sammelt sie ein. Vorher und nachher zählen.\n– Die Nadel auf der Nadelkarte bleibt ganz zugeklebt und wird nicht herausgeholt.\n– Kleine Stichwunde: ausbluten lassen, säubern, Pflaster, Vorfall notieren.\n– Abgebrochene Spitze sofort suchen (auch im Schaumstoff), die Unterlage bis dahin nicht benutzen.\n– Vorher nach einer Wollallergie fragen. Betroffene Kinder filzen mit Kunstfaser-Filzwolle, wenn der Vortest damit gelingt.\n\nWenn die Zeit knapp wird\n– Die Ausstellung auf das Zeigen an den Tischen kürzen. Die beiden Schichten nicht kürzen, das Nadelzählen nie auslassen.",
-  "sachanalyse": "Werkzeug und Unterlage\n– Eine Filznadel hat abstehende Widerhaken [[isbfilz]]\n– Die Kinder betrachten die Nadel unter Leselupe oder Mikroskop, beschreiben ihr Aussehen und erschließen daraus mögliche Unfallgefahren [[isbfilz]]\n– Gearbeitet wird auf einer Unterlage aus Schaumstoff [[isbfilz]]\n– Die Ausstattungsempfehlung für vier Unterrichtsjahre nennt 16 Holzgriffe, 4 Packungen Filznadeln in 2 Stärken und 16 Schaumstoffunterlagen [[oot 48]]\nDer Werkstoff\n– Wollfasern sind von Natur aus gekräuselt [[spkraus]]\n– Filzen kommt mit wenigen Hilfsmitteln aus und zählt deshalb zu den ältesten Textiltechniken [[lwlfilz]]\nLernen am Verfahren\n– In der österreichischen Handreichung werden in der 3. Schulstufe Techniken wie das Filzen erst eingeübt und dann in offenen Aufgaben selbstständig angewendet [[oot 21]]\n– Dabei gilt: vorgegebene Sicherheitsbestimmungen einhalten [[oot 21]]\n– Werkstücke soll man vorher selbst ausprobieren und die Umsetzung überlegen [[oot 21]]",
+  "material": "Je Kind: 1 Filzstück 10 mal 10 cm (3 mm dick, dazu 6 Ersatz), 1 Papierquadrat 10 mal 10 cm, 1 Pappteller, Heft, Bleistift, Buntstifte\n12 Filzplätze: je 1 Schaumstoffunterlage (mindestens 4 cm dick) und 1 Filznadel mittlerer Stärke im Holzgriff\nJe Paar: 1 Nadelkarte und 1 Lupe\nFür alle: Filzwolle in fünf Farben, 6 Ausstechformen (mindestens 6 cm), 12 Holzstäbchen\nLehrkraft: 1 Aufnäher, 1 Vorführplatz mit Schaumstoff, Filz und Nadel, 3 Ersatznadeln, Nadeldose, Pflaster",
+  "notizen": "Plan B\n– Fehlt die Zeit, wird die Ausstellung auf das Zeigen am Tisch gekürzt. Die Schichten bleiben, das Nadelzählen entfällt nie.\n– Sind die Haken unter der Lupe nicht zu erkennen, hilft eine vergrößerte Aufnahme mit der Tablet-Kamera.\n\nErwartete Ergebnisse\n– Zeichnung: Nadel mit mehreren kleinen Kerben nahe der Spitze.\n– Aufnäher: Umriss erkennbar, beim sanften Zupfen löst sich nichts, hinten schauen Fasern heraus.\n\nSicherheit\n– Nur die Lehrkraft gibt Nadeln aus und sammelt sie ein, vorher und nachher zählen.\n– Nadeln auf den Nadelkarten bleiben zugeklebt.\n– Stichwunde: säubern, Pflaster, ins Verbandbuch eintragen.\n– Abgebrochene Spitze sofort suchen, auch im Schaumstoff.\n\nOrganisation\n– Filzplätze an einer Raumseite mit Armlänge Abstand, ohne Durchgang dahinter.\n– Jedes Kind A hat ein Partnerkind B.",
+  "sachanalyse": "Werkzeug und Unterlage\n– Eine Filznadel hat abstehende Widerhaken [[isbfilz]]\n– Die Kinder betrachten die Nadel unter Leselupe oder Mikroskop, beschreiben ihr Aussehen und erschließen daraus mögliche Unfallgefahren [[isbfilz]]\n– Gearbeitet wird auf einer Unterlage aus Schaumstoff [[isbfilz]]\n– Beim Nassfilzen dagegen verbinden Feuchtigkeit, Wärme und Reibung die Fasern, bis sie sich nicht mehr entwirren lassen [[lwlfilz]]\nDer Werkstoff\n– Wollfasern sind von Natur aus gekräuselt [[spkraus]]\n– Filzen kommt mit wenigen Hilfsmitteln aus und zählt deshalb zu den ältesten Textiltechniken [[lwlfilz]]\nLernen am Verfahren\n– In der österreichischen Handreichung werden in der 3. Schulstufe Techniken wie das Filzen erst eingeübt und dann in offenen Aufgaben selbstständig angewendet [[oot 21]]\n– Dabei gilt: vorgegebene Sicherheitsbestimmungen einhalten [[oot 21]]\n– Werkstücke soll man vorher selbst ausprobieren und die Umsetzung überlegen [[oot 21]]",
   "lernvoraussetzungen": "Die Kinder können einfache Formen zeichnen und kennen Wolle als weichen, lockeren Werkstoff. Mit einer Filznadel haben die meisten noch nicht gearbeitet. Das Arbeiten in zwei Gruppen, bei dem eine Gruppe allein am Platz bleibt, sollte eingeübt sein.",
   "lv": {
    "vw": [
@@ -370,7 +407,7 @@
    ],
    "kons": [
     {
-     "t": "Ausstechform und vorgezeichnete Nadelform für Kinder mit Unterstützungsbedarf",
+     "t": "Ausstechform und Nadelumriss für Kinder mit Unterstützungsbedarf",
      "art": "diff"
     },
     {
@@ -394,6 +431,102 @@
    "Die Schülerinnen und Schüler können am Filzplatz bis zum Ende der Schicht die vereinbarten Nadelregeln einhalten.",
    "Die Schülerinnen und Schüler können nach der eigenen Skizze mit Filznadel und Schaumstoffunterlage gut erkennbar ein eigenes Zeichen auf ein Filzstück filzen.",
    "Die Schülerinnen und Schüler können nach der Zupfprobe mit dem Partnerkind in einem Satz mit „weil“ erklären, warum die Wolle auch ohne Wasser auf dem Filz hält."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo hält es am schlechtesten?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar eine Lupe zurück, die Nadeln bleiben weggeschlossen.\nAuftrag: „Schaut euch die Rückseite an. Wo sind viele Fasern durchgekommen, wo wenige? Vermutet, wo die Wolle sich am ehesten löst, und zupft dort ganz sanft.“\nFragt: „Was müsste man dort beim nächsten Mal anders machen?“",
+   "kinder": "Vergleichen Vorder- und Rückseite mit der Lupe.\nVermuten eine Stelle, zupfen sanft und vergleichen mit einer dichten Stelle.\nSagen zum Beispiel: „Hinten sieht man wenig Haare. Da haben die Haken zu selten etwas mitgenommen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Lupe, die eigenen Aufnäher"
+    }
+   ],
+   "kommentar": "Die Rückseite wird zum Messbild für die Stichdichte: Wo die Haken oft gearbeitet haben, hält die Wolle. Lohnt sich, wenn das Aufräumen früh erledigt ist. Das Stundenziel steht auch ohne diesen Blick."
+  },
+  "dida": {
+   "gegenwart": "Aufnäher kennen Kinder dieser Klasse von Jacken, Ranzen und Sporttaschen, meist als gekauftes Teil. Eigene Zeichen für Tasche oder Mäppchen helfen ihnen, Sachen wiederzuerkennen und sich mitzuteilen. Werkzeuge, die wirklich verletzen können, haben viele noch nie verantwortlich benutzt.",
+   "zukunft": "Skizze in Originalgröße, Arbeitsregeln vor dem ersten Stich und die Prüfung am Werkstück kehren beim Nähen, Sticken und Applizieren wieder. Die Beobachtung, dass Fasern mechanisch ineinandergezogen werden können, erklärt später auch Vliesstoffe und Filz aus dem Handel.",
+   "struktur": "Die Widerhaken nehmen beim Einstechen Fasern mit in den Filzgrund, beim Herausziehen bleiben sie dort. Je öfter eine Stelle durchstochen wird, desto mehr Fasern sind verankert. Dieselben Haken und die dünne Spitze machen das Werkzeug gefährlich und zerbrechlich, deshalb gehören Technik und Nadelregeln zusammen.",
+   "exemplar": "Die Filznadel zeigt, dass die Form eines Werkzeugs seine Wirkung bestimmt. Wer an den Haken abliest, was das Werkzeug tut und wo es schadet, kann ebenso Säge, Feile oder Nähnadel befragen. Der Aufnäher steht für Gestalten, bei dem das Motiv zum Verfahren passen muss.",
+   "zugang": "Die lose Flocke fällt, der Aufnäher hält, obwohl weder Kleber noch Faden zu sehen ist. Die Frage lässt sich nicht am Gesicht der Lehrkraft ablesen, sondern nur an der Nadel. Lupe, Zeichnung und Rückseite machen die unsichtbare Arbeit sichtbar.",
+   "reduktion": "Ausgewählt ist die flache Fläche auf einem festen Filzstück mit höchstens drei Formen. Freie Körper, Nadelstärken und die Schuppen der Wolle bleiben weg. Gesagt wird, dass die Haken Haare mit nach unten nehmen. Das ist vereinfacht, erklärt aber richtig, warum die Wolle ohne Wasser hält.",
+   "methodik": "Die Nadel wird erst hinter Klebefilm erforscht, dann werden die Regeln gefunden und erst danach gestochen. So stammen die Regeln aus dem Gesehenen. Zwei Schichten begrenzen die Zahl der offenen Nadeln auf zwölf, die die Lehrkraft von einer Raumseite aus überblicken kann. Die wartende Hälfte hat mit Schild, Zeichnung und Wollvorrat eine Arbeit ohne Werkzeug.",
+   "diff": "Alle zeichnen, planen, filzen und prüfen. Basis hat den Nadelumriss, eine Ausstechform und eine Farbe, erklärt mit dem Satzanfang. Erweitert arbeitet mit gedrehten Fäden, Holzstäbchen und Farbübergang und vergleicht mit dem Nassfilzen. In Schicht 1 entscheidet die Lehrkraft nach den ersten Stichen: Wer die Finger nah an die Nadel führt, bekommt die Ausstechform.",
+   "schwierig": "Die Nadel bricht, weil schräg oder mit Hebelbewegung gestochen wird: Werkzeug ruhen lassen, gerade Bewegung vormachen, Spitze suchen. Das Werkstück klebt am Schaumstoff: nach einigen Stichen vorsichtig abheben. Das Motiv verschwimmt, weil zu viel Wolle liegt: dünner auflegen und zuerst den Umriss festlegen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild Nadelregeln",
+    "art": "text",
+    "text": "Unsere Nadelregeln\n1. Die Nadel bleibt am Filzplatz. Wer Pause macht oder aufsteht, steckt sie in den Schaumstoff.\n2. Gerade hinein, gerade hinaus. Sonst bricht sie.\n3. Die freie Hand liegt am Rand der Unterlage. Wer wegschaut, sticht nicht.\n4. Die Unterlage liegt auf dem Tisch, nie auf dem Schoß.\n5. Gestochen oder Nadel kaputt: sofort Bescheid sagen.\n\nUnsere Zeichenregeln\nhöchstens 3 Formen, 4 bis 6 cm groß, rundum ein Rand frei"
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenschild",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Mein Zeichen, weil …",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Nadelumriss: Male die Haken dazu",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Male die Haken dazu.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='22' y='4' width='16' height='22' rx='3'/><path d='M27 26v46l3 24l3-24V26'/></svg>"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Selbst einen Aufnäher filzen: Er muss nach etwa 10 Minuten beim sanften Zupfen halten, hinten müssen Fasern zu sehen sein. Er dient als Anschauungsstück",
+    "tage": 7
+   },
+   {
+    "t": "Nach Wollallergie fragen und bei Bedarf Filzwolle aus Kunstfaser besorgen und erproben",
+    "tage": 10
+   },
+   {
+    "t": "12 Nadelkarten herstellen: je eine Filznadel vollständig unter breitem Klebefilm auf weißem Karton; prüfen, ob die Haken unter der Lupe sichtbar sind",
+    "tage": 3
+   },
+   {
+    "t": "Nadelumriss und Zeichenschilder drucken, Filzstücke (10 mal 10 cm) und Papierquadrate zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Alle Filznadeln zählen und in eine Dose mit Deckel legen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": []

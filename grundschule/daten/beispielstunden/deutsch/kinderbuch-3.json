@@ -13,8 +13,8 @@
     "selbst"
    ],
    "quelle": {
-    "id": "th10-d-6",
-    "t": "ein Kinderbuch selbst auswählen"
+    "id": "th26-d-medienangebot",
+    "t": "altersgemäße Literatur und andere Medienangebote auswählen"
    }
   },
   "grobziel2": "Eigene Gedanken zu Büchern äußern und die eigene Wahl begründen",
@@ -125,7 +125,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt ein in Packpapier gewickeltes Buch in die Mitte und wartet.\nFragt: „Würdet ihr das lesen wollen? Was müsstet ihr sehen oder hören?“\nLegt zu jeder Antwort die passende Bildkarte.\nErgänzt fehlende Karten.\nSagt: „Heute wählen wir unser Vorlesebuch. Vier Bücher stehen zur Wahl.“",
+    "lehrer": "Legt ein in Packpapier gewickeltes Buch in die Mitte und wartet.\nFragt: „Würdet ihr das lesen wollen? Was müsstet ihr sehen oder hören?“\nLegt zu jeder Antwort die passende Bildkarte.\nErgänzt fehlende Karten und hängt alle an die Tafel.\nSagt: „Heute wählen wir unser Vorlesebuch. Vier Bücher stehen zur Wahl.“",
     "kinder": "Antworten: „Nein, ich sehe ja nichts.“ „Das Bild.“ „Wie es heißt.“ „Ein Stück hören.“",
     "medien": [
      {
@@ -135,7 +135,7 @@
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "So schauen wir ein Buch an"
+      "name": "Bildkarten So schauen wir ein Buch an"
      }
     ],
     "kommentar": "Das verpackte Buch macht sichtbar, dass man zum Wählen Hinweise braucht.",
@@ -156,8 +156,8 @@
      1,
      2
     ],
-    "lehrer": "Teilt vier Sechsergruppen ein. Jeder Tisch hat ein Buch und sechs Aufgabenkarten.\nMacht vor: Titel mit dem Finger unter den Wörtern suchen, dann den Namen.\nRuft alle zweieinhalb Minuten den Gong: „Ein Tisch weiter, Karten liegen lassen, neue Karte nehmen.“\nHilft an den Tischen beim Vorlesen des Titels und fragt: „Wovon handelt es wohl?“",
-    "kinder": "Nehmen eine Karte und erledigen ihre Aufgabe.\nZeigen Titel und Namen, blättern zu drei Bildern.\nVermuten: „Da geht es um einen Hund.“\nGehen beim Gong zum nächsten Tisch.",
+    "lehrer": "Teilt vier Sechsergruppen ein. Auf jedem Tisch liegen ein Buch und sechs Aufgabenkarten.\nZeigt jede Karte und macht die Handlung vor: blättern, vom Titelbild erzählen, den Titel suchen, den Namen suchen, raten, das liebste Bild zeigen.\nRuft alle zweieinhalb Minuten den Gong: „Ein Tisch weiter. Karten liegen lassen, eine neue nehmen.“\nHilft an den Tischen beim Vorlesen des Titels und fragt: „Wovon handelt es wohl?“",
+    "kinder": "Nehmen eine Karte und erledigen ihre Aufgabe.\nZeigen Titel und Namen, blättern zu drei Bildern.\nVermuten: „Da geht es um einen Hund.“\nGehen beim Gong zum nächsten Tisch und nehmen eine andere Karte.",
     "medien": [
      {
       "typ": "frei",
@@ -166,7 +166,7 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Aufgabenkarten für die Büchertische"
+      "name": "Aufgabenkarten"
      },
      {
       "typ": "frei",
@@ -192,11 +192,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Nimmt „Buch halten“, „Titelbild zeigen“ oder „Drei Bilder aufschlagen“ und zeigt auf das, was neugierig macht."
+      "t": "Nimmt „Blättern“, „Erzählen“ oder „Mein Bild“ und zeigt auf das, was neugierig macht."
      },
      {
       "n": "Erweitert",
-      "t": "Nimmt „Titel suchen“, „Namen suchen“ oder die Fragekarte, liest Wörter vor und vermutet, was passiert."
+      "t": "Nimmt „Titel“, „Name“ oder „Raten“, liest einzelne Wörter vor und vermutet, was passiert."
      }
     ]
    },
@@ -243,8 +243,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt die vier Bücher in die Ecken der Kreismitte und gibt jedem Kind einen Baustein.\nSagt: „Erzähle zuerst deinem Partner: Ich nehme das, weil …“\nRuft dann vier Gruppen zu je sechs Kindern nacheinander zum Legen.\nFragt drei bis vier Kinder, die möchten, nach ihrem Grund.\nLässt die Türme zählen.",
-    "kinder": "Sagen ihren Satz dem Partner.\nLegen ihren Baustein auf den Turm ihres Buches.\nWer möchte, sagt den Satz laut.\nZählen gemeinsam die Türme.",
+    "lehrer": "Stellt die vier Bücher mit Abstand in die Kreismitte, gibt jedem Kind einen Baustein und zeigt auf die Bildkarten an der Tafel.\nSagt: „Erzähle zuerst deinem Partner: Ich nehme das, weil …“\nRuft dann vier Gruppen zu je sechs Kindern nacheinander nach vorn.\nFragt drei bis vier Kinder, die möchten, nach ihrem Grund.\nStellt die Türme nebeneinander: „Welcher ist am höchsten? Zählen wir.“",
+    "kinder": "Sagen ihren Satz dem Partner, zum Beispiel: „Ich nehme das, weil der Hund so lustig guckt.“\nSetzen ihren Baustein auf den Turm vor ihrem Buch.\nSagen den Satz auch laut, wenn sie möchten.\nVergleichen die Türme und zählen gemeinsam.",
     "medien": [
      {
       "typ": "frei",
@@ -254,6 +254,10 @@
       "typ": "karten",
       "ref": "k4",
       "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Bücher"
      }
     ],
     "kommentar": "Der Turm macht das Ergebnis ohne Zahlenschreiben sichtbar. Der Satz an den Partner gibt jedem Kind Sprechzeit.",
@@ -262,14 +266,14 @@
      "10 Minuten",
      "Sage deinem Partner, warum du wählst, und lege deinen Stein.",
      "Erst zu zweit, dann in vier Sechsergruppen",
-     "Satzanfang an der Tafel",
+     "Die Lehrkraft macht den Satz vor",
      "Fertig, wenn alle Steine in Türmen liegen.",
      "Gemeinsames Zählen",
      "Wahlturm"
     ]
    },
    {
-    "phase": "Reflexion: Die erste Seite",
+    "phase": "Reflexion: Wir lesen weiter",
     "min": 8,
     "soz": [
      "kl"
@@ -283,20 +287,25 @@
      4,
      3
     ],
-    "lehrer": "Stellt das Gewinnerbuch auf und liest die erste Seite.\nFragt: „Was wollen wir als Nächstes wissen?“\nSagt zu den anderen: „Die drei Bücher bleiben in der Leseecke. Wer mag, schaut sie an.“\nBlitzlicht: „Worauf achte ich beim Aussuchen? Ein Wort.“",
+    "lehrer": "Stellt das Gewinnerbuch auf und liest über die ersten fünf Sätze hinaus weiter.\nFragt: „Was wollen wir als Nächstes wissen?“\nSagt zu den anderen: „Die drei Bücher bleiben in der Leseecke. Wer mag, schaut sie an.“\nBlitzlicht: „Worauf achte ich beim Aussuchen? Ein Wort.“\nLässt zu jedem Wort auf die passende Bildkarte zeigen.",
     "kinder": "Hören zu.\nStellen Fragen: „Findet er den Hund?“\nAntworten: „Bilder.“ „Titel.“ „Wie es anfängt.“",
     "medien": [
      {
       "typ": "frei",
       "name": "das gewählte Buch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten an der Tafel"
      }
     ],
     "kommentar": "Sofort vorzulesen, löst das Versprechen der Wahl ein. Die anderen Bücher bleiben erreichbar.",
     "kommentarAp": "Auch Kinder, deren Buch verloren hat, erfahren, dass es nicht verschwindet."
    }
   ],
-  "material": "4 Kinderbücher mit großen Titelbildern und vielen Bildern (z. B. aus der Schulbücherei)\n1 weiteres Buch, in Packpapier gewickelt\n24 gleich große Bausteine\nGong",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Umschlag, Titel, Bilder und ein gehörter Anfang helfen, ein Buch auszusuchen und die Wahl zu begründen.\n– Vorgestellt oder nacherzählt wird nichts, die Lektüre beginnt erst.\nBuchauswahl\n– Vier verschiedene Arten, z. B. eine Tiergeschichte, eine lustige, eine spannende und ein Buch über Wissen. Alle sollten zum Vorlesen über mehrere Tage geeignet sein.\nDifferenzierung\n– Basis: Bild zeigen, einfache Aufgabenkarte, „weil das“ mit Zeigen.\n– Erweitert: Titel und Namen suchen, vermuten, mit Titel begründen.\nWorauf zu achten ist\n– Der Name auf dem Umschlag kann auch zur Zeichnerin gehören. Vorher nachsehen und beide Namen erklären.\nPlan B\n– Gibt es nur drei Bücher, arbeiten zwei Gruppen am gleichen Tisch mit zwei Exemplaren oder nacheinander.\nWenn die Zeit knapp wird\n– Nur drei Sätze je Anfang vorlesen und das Blitzlicht auf wenige Kinder beschränken.",
+  "material": "4 Kinderbücher mit großen Titelbildern und vielen Bildern\n1 weiteres Buch, in Packpapier gewickelt\n24 gleich große Bausteine, 1 Gong",
+  "notizen": "Plan B\n– Zeit knapp: nur drei Sätze je Anfang vorlesen, Blitzlicht mit wenigen Kindern.\n– Nur drei Bücher: drei Tische mit je acht Kindern, zwei Kinder teilen sich eine Karte.\nBuchauswahl\n– Vier verschiedene Arten, etwa eine Tiergeschichte, eine lustige, eine spannende und ein Sachbuch. Alle eignen sich zum Vorlesen über mehrere Tage.\nErwartete Ergebnisse\n– Vier Türme und bei jedem Kind ein Satz mit „weil“ an den Partner.\nOrganisation\n– Vier Sechsergruppen und den Laufweg vorher festlegen.",
   "sachanalyse": "Buchwissen und Wahl\n– Zum Buchwissen der Schuleingangsphase gehören Titel, Autorin und Autor, Überschrift und Inhaltsverzeichnis [[lpdlsa26 20]]\n– Interessen und Vorlieben leiten die Buchwahl der Kinder [[kmkdp22 18]]\n– Die eigene Wahl zu begründen, gehört zum Umgang mit Büchern [[kmkdp22 18–19]]\n– Kinderliteratur reicht vom Erstlesebuch bis zu Abenteuer und fantastischen Stoffen [[lpdlsa26 20]] [[lpdlsa26 29]]\nLesefreude\n– Unterricht soll Freude und Bereitschaft wecken, sich mit Texten zu befassen [[lpdth26 26]]\n– Motivation, Umfeld und Gespräche über Bücher wirken auf das Lesenlernen [[lpdth26 23]]\n– Lust aufs Lesen entsteht an echten Büchern, nicht an Kopien [[spin10 192]]\n– Eine Lesekultur in der Schule soll über den Unterricht hinaus wirken [[spin10 191]]",
   "lernvoraussetzungen": "Die Kinder kennen Bilderbücher vom Vorlesen und können Bilder beschreiben. Lesen wird nicht vorausgesetzt, einzelne Wörter erkennen manche. Der Sitzkreis und das Wechseln an Tischen sind eingeübt.",
   "lv": {
@@ -361,15 +370,23 @@
   ],
   "vorher": [
    {
-    "t": "Vier Bücher in der Schulbücherei ausleihen oder mitbringen und Anfänge zur Probe laut lesen",
+    "t": "Vier Kinderbücher mit großen Titelbildern ausleihen oder mitbringen, je einen Anfang zur Probe laut lesen und nach fünf Sätzen ein Zeichen setzen",
     "tage": 14
    },
    {
-    "t": "Ein fünftes Buch in Packpapier einwickeln, Karten drucken und schneiden",
+    "t": "In jedem Buch nachsehen, ob der zweite Name auf dem Umschlag zur Zeichnerin oder zum Zeichner gehört",
+    "tage": 14
+   },
+   {
+    "t": "Für die Reserve in jedem Buch einen Satz aus der Mitte markieren, der zum Titelbild passt",
+    "tage": 3
+   },
+   {
+    "t": "Ein fünftes Buch in Packpapier wickeln, Karten drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "Vier Büchertische aufstellen, Bausteine abzählen",
+    "t": "Vier Büchertische aufstellen und 24 Bausteine abzählen",
     "tage": 0
    }
   ],
@@ -383,34 +400,34 @@
     "saetze": 4,
     "liste": [
      {
-      "v": "Buch halten",
-      "r": "",
-      "bild": "zeichen:gruppe"
-     },
-     {
-      "v": "Titelbild zeigen",
-      "r": "",
-      "bild": "zeichen:schauen"
-     },
-     {
-      "v": "Titel suchen",
-      "r": "",
-      "bild": "zeichen:lupe"
-     },
-     {
-      "v": "Namen suchen",
+      "v": "Blättern",
       "r": "",
       "bild": "zeichen:lesen"
      },
      {
-      "v": "Drei Bilder aufschlagen",
+      "v": "Erzählen",
       "r": "",
-      "bild": "zeichen:schauen"
+      "bild": "zeichen:sprechen"
      },
      {
-      "v": "Fragen: Was passiert da?",
+      "v": "Titel",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Name",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Raten",
       "r": "",
       "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Mein Bild",
+      "r": "",
+      "bild": "zeichen:gut"
      }
     ]
    },
@@ -428,19 +445,19 @@
       "bild": "zeichen:schauen"
      },
      {
-      "v": "Titel: So heißt das Buch.",
+      "v": "Titel",
       "r": "",
       "bild": "zeichen:lupe"
      },
      {
-      "v": "Autorin oder Autor: Wer hat es geschrieben?",
+      "v": "Wer schrieb es?",
       "r": "",
       "bild": "zeichen:schreiben"
      },
      {
       "v": "Bilder innen",
       "r": "",
-      "bild": "zeichen:lupe"
+      "bild": "zeichen:lesen"
      },
      {
       "v": "Anfang hören",
@@ -453,15 +470,50 @@
     "id": "k3",
     "name": "Ablauf Vorlesen und Wählen",
     "art": "text",
-    "text": "Vor jedem Anfang: „Das ist das Buch mit diesem Titelbild.“ Titel und Namen vorlesen.\nDann die ersten fünf Sätze vorlesen.\nDanach: „Augen zu. Daumen vor den Bauch: oben, Mitte oder unten. Nur für dich.“\n\nBeim Wählen:\n„Stell dich zu deinem Partner. Sag: Ich nehme das, weil …“\nSechs Kinder nach dem anderen legen je einen Baustein vor ihr Buch.\nZum Schluss Türme nebeneinanderstellen und von unten zählen.\nSind zwei Türme gleich hoch: Stichwahl mit Handzeichen, Augen zu."
+    "text": "Vor jedem Anfang: „Das ist das Buch mit diesem Titelbild.“ Titel und Namen vorlesen.\nDann die ersten fünf Sätze vorlesen.\nDanach: „Augen zu. Daumen vor den Bauch: oben, Mitte oder unten. Nur für dich.“\n\nBeim Wählen:\n„Stell dich zu deinem Partner. Sag: Ich nehme das, weil …“\nSechs Kinder nach dem anderen setzen je einen Baustein auf den Turm vor ihrem Buch.\nZum Schluss die Türme nebeneinanderstellen, die Höhe vergleichen und gemeinsam zählen.\nSind zwei Türme gleich hoch: Stichwahl mit Handzeichen, Augen zu."
    },
    {
     "id": "k4",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Welches Buch soll uns vorgelesen werden?\n\n(vier Bilder der Titelseiten oder die vier Bücher nebeneinander)\n\nSatzanfang: Ich nehme das, weil …\n… mir das Bild gefällt.\n… es um … geht.\n… ich wissen will, was passiert."
+    "text": "Welches Buch soll uns vorgelesen werden?\n\n(Die fünf großen Bildkarten untereinander hängen.\nDaneben stehen die vier Bücher.)"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zu welchem Buch gehört der Satz?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Vorlesen",
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Liest nacheinander je einen markierten Satz aus der Mitte eines der vier Bücher vor: „Zu welchem Titelbild passt das? Zeig darauf. Woran hast du es gemerkt?“",
+   "kinder": "Zeigen auf ein Buch und begründen mit etwas, das sie auf dem Umschlag oder in den Bildern gesehen haben, zum Beispiel: „Da ist ein Boot drauf.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "4 Bücher mit markierten Sätzen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Türme früh stehen. Die Kinder verbinden Gehörtes mit Titelbild und Bildern und prüfen so ihre Vermutungen vom Büchertisch. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "gegenwart": "Erstklässler wählen täglich aus: in der Leseecke, in der Bücherei, vor dem Einschlafen. Oft greifen sie nach der Farbe oder nach dem, was die Freundin nimmt. Hier erproben sie, worauf man sonst noch schauen und hören kann.",
+   "zukunft": "Umschlag, Titel, Name und Anfang bleiben die Stellen, an denen man ein unbekanntes Buch prüft, auch später in der Bibliothek. Eine Wahl mit „weil“ zu begründen ist der erste Schritt zum Argumentieren über Texte.",
+   "struktur": "Ein Buch zeigt sich von außen und von innen: Titelbild und Titel wecken eine Erwartung, die Bilder und der Anfang bestätigen oder ändern sie. Die Wahl ist dann begründet, wenn sie sich auf eine dieser Stellen bezieht.",
+   "exemplar": "Die vier Bücher stehen für jedes Regal voller unbekannter Titel. Gelernt wird nicht, welches davon gut ist, sondern dass verschiedene Kinder mit guten Gründen Verschiedenes wählen.",
+   "zugang": "Das verpackte Buch lässt die Kinder selbst merken, was ihnen zum Wählen fehlt. An den Tischen nehmen sie jedes Buch in die Hand. Die Anfänge sind zu hören, sodass niemand lesen können muss.",
+   "reduktion": "Ausgewählt sind Titelbild, Titel, Name, Bilder und fünf gehörte Sätze. Klappentext, Verlag und Buchgattungen bleiben weg, weil sie Lesen oder Begriffe verlangen, die noch nicht da sind. Vereinfacht heißt es „Wer schrieb es?“, auch wenn an vielen Bilderbüchern zwei Menschen arbeiten.",
+   "methodik": "Erst schauen, dann hören, dann wählen: So entsteht eine Erwartung, die der Anfang prüft. Die wechselnden Aufgabenkarten verhindern, dass an jedem Tisch dasselbe Kind blättert. Gewählt wird mit geschlossenen Augen und erst danach offen mit dem Baustein, damit die eigene Entscheidung vor der der anderen steht. Die Türme zeigen das Ergebnis ohne Schreiben.",
+   "diff": "Alle schauen jedes Buch an, hören die Anfänge und legen einen Stein. Basis nimmt die Karten Blättern, Erzählen und Mein Bild und begründet mit Zeigen. Erweitert sucht Titel und Namen und begründet mit Titel oder Anfang. Die Lehrkraft gibt am ersten Tisch vor, wer welche Karte nimmt, und lässt ab dem zweiten die sicheren Kinder selbst tauschen.",
+   "schwierig": "Alle wollen dasselbe wie die Freundin: vor dem Legen noch einmal die Augen schließen lassen und fragen, welcher Anfang im Kopf geblieben ist. Ein Kind ist enttäuscht, weil sein Buch verliert: zeigen, dass es in der Leseecke bleibt, und einen Vorlesetag dafür nennen. Zwei Kinder ziehen am selben Buch: die Karte „Blättern“ entscheidet, wer es hält."
+  }
  },
  "blaetter": []
 }

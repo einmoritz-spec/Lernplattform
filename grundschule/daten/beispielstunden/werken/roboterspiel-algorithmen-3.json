@@ -143,7 +143,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Malt auf der großen Tastenkarte vor allen den Kopf gelb, die rechte Schulter rot und die linke blau. Bindet einem Kind ein rotes Band an die eine, ein blaues an die andere Schulter.\nVerabredet: „Kopf: ein großer Schritt vor. Rote Schulter: Dreh dich auf der Stelle zur roten Seite. Blaue Schulter: zur blauen Seite.“\nLässt die Kinder ihren Befehlsausweis anmalen: eine Schulter rot, die andere blau, den Kopf gelb.\nÜbt ohne Bänder mit: „Tippe, warte, dann tippe wieder.“",
+    "lehrer": "Malt auf der großen Tastenkarte vor allen den Kopf gelb, die rechte Schulter rot und die linke blau. Bindet einem Kind ein rotes Band an die eine, ein blaues an die andere Schulter.\nVerabredet: „Kopf: ein großer Schritt vor. Rote Schulter: Dreh dich auf der Stelle zur roten Seite. Blaue Schulter: zur blauen Seite.“\nZeigt: „Auf dem Ausweis seht ihr den Roboter von hinten.“ Lässt die Kinder die Schultern rot und blau und den Kopf gelb anmalen.\nÜbt ohne Bänder mit: „Tippe, warte, dann tippe wieder.“",
     "kinder": "Sprechen die drei Befehle nach und zeigen dabei auf Kopf und Schultern.\nMalen die Tasten auf dem Ausweis an: rot auf der rechten Seite, blau auf der linken.\nProbieren zu zweit je einen Tipp aus: Das eine tippt, das andere dreht sich ein Viertel.",
     "medien": [
      {
@@ -275,7 +275,7 @@
    }
   ],
   "material": "6 Raster aus Kreppband am Boden, 3 × 3 Felder, jedes Feld 40 × 40 cm, Startfeld unten in der Mitte\nJe Gruppe (6 Gruppen): 4 Becher (nicht durchsichtig), 1 Stein, 1 rotes und 1 blaues Band\n24 Befehlsausweise, gelbe, rote und blaue Buntstifte, 1 Gong",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Roboter tut genau, was eingegeben wird, einen Befehl nach dem anderen, und nichts von selbst.\n– Keine Befehlskarten, keine Schleifen, kein Lesen.\nSo liegen Raster und Becher\n– Der Roboter startet unten in der Mitte und schaut ins Raster.\n– Becher: 1 oben Mitte, 2 rechts in der mittleren Reihe, 3 oben links, 4 oben rechts.\n– Wege: 1 = Kopf, Kopf. 2 = Kopf, rot, Kopf. 3 = Kopf, Kopf, blau, Kopf. 4 = Kopf, Kopf, rot, Kopf. Andere richtige Wege gelten auch.\n– Rot ist immer die rechte, blau die linke Schulter.\nDifferenzierung\n– Basis: Becher 1 und 2, nach jedem Befehl wartet das Steuerkind.\n– Erweitert: Becher 3 und 4, alle Befehle vorher tippen.\n– Jedes Kind ist einmal Roboter und einmal Steuerkind.\nSicherheit\n– Nur sacht tippen, nicht schlagen oder schubsen. Becher stehen am Feldrand, Stühle und Taschen weg.\n– Wer nicht berührt werden mag, lässt sich auf den Befehlsausweis tippen, den der Roboter vor sich hält.\nWenn die Zeit knapp wird\n– Der Probelauf entfällt bis auf die Frage nach dem Drehen.\nWer früher fertig ist\n– Ein Prüfkind legt den Stein neu und spielt eine zweite Runde mit einem Weg nach Wahl.",
+  "notizen": "Erwartete Ergebnisse\n– Die Kinder sagen: Der Roboter geht nur, wenn man tippt, auch bei falschem Tipp.\nSo liegen Raster und Becher\n– Der Roboter startet unten in der Mitte und schaut ins Raster.\n– Becher: 1 oben Mitte, 2 rechts in der mittleren Reihe, 3 oben links, 4 oben rechts.\n– Wege: 1 = Kopf, Kopf. 2 = Kopf, rot, Kopf. 3 = Kopf, Kopf, blau, Kopf. 4 = Kopf, Kopf, rot, Kopf. Andere richtige Wege gelten auch.\n– Rot ist immer die rechte, blau die linke Schulter.\nOrganisation\n– Jedes Kind ist einmal Roboter und einmal Steuerkind.\nSicherheit\n– Nur sacht tippen, nicht schlagen oder schubsen. Becher stehen am Feldrand, Stühle und Taschen weg.\n– Wer nicht berührt werden mag, lässt sich auf den Befehlsausweis tippen, den der Roboter vor sich hält.\nWenn die Zeit knapp wird\n– Der Probelauf entfällt bis auf die Frage nach dem Drehen.\nWer früher fertig ist\n– Ein Prüfkind legt den Stein neu und spielt eine zweite Runde mit einem Weg nach Wahl.",
   "sachanalyse": "Roboter steuern\n– Kinder lenken die Bewegung eines „Roboters“ mit einfachen Anweisungen [[lpwe26 20]]\n– Der Roboter kennt nur wenige Befehle [[csukr]]\n– Beim Drehen bleibt er auf seinem Feld, erst der nächste Schritt bringt ihn weiter [[csukr]]\n– Befehlssymbole auf den Schultern lassen ein Kind eintippen und das andere nur ausführen [[wwubee]]\nStolpersteine\n– Drehen wird leicht mit einem Schritt zur Seite verwechselt [[ttsbee]]\n– Links und rechts als Befehle sind für manche jüngeren Kinder noch zu schwer [[dtmrob]]\n– Farbmarken am Roboter können die Richtungswörter vorerst ersetzen [[dtmrob]]\n– Wer aus der eigenen Sicht statt aus der des Roboters denkt, lenkt ihn falsch [[wwumuell]]\nEinstieg leicht machen\n– Liegen Start und Ziel nah beieinander, bleibt das Programm kurz [[dtmrob]]",
   "lernvoraussetzungen": "Die Kinder kennen die Farben Rot und Blau und können Kopf und Schultern zeigen. Lesen und die Wörter links und rechts sind nicht nötig. Sie können abwechselnd spielen.",
   "lv": {
@@ -417,7 +417,47 @@
    "Die Schülerinnen und Schüler können als Steuerkind Befehl für Befehl den Roboter zum Becher mit dem Stein steuern.",
    "Die Schülerinnen und Schüler können nach einem falschen Weg ohne das andere Kind zu beschimpfen unterscheiden, ob falsch getippt oder falsch ausgeführt wurde.",
    "Die Schülerinnen und Schüler können am Beispiel des Spiels mit eigenen Worten erklären, dass ein Roboter nichts von selbst tut."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo landet er?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt raten wir, bevor der Roboter geht.“\nDas Steuerkind zeigt am Ausweis drei Tasten, zum Beispiel Kopf, blau, Kopf. Die Prüfkinder legen den Stein in das Feld, in dem der Roboter ankommen wird.\nErst dann wird getippt und gelaufen.\nFragt: „Warum ist er genau dort gelandet?“",
+   "kinder": "Verfolgen die drei Befehle mit dem Finger über dem Raster und legen den Stein.\nSehen den Roboter laufen und vergleichen.\nSagen: „Er hat nur gemacht, was getippt war.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Befehlsausweis"
+    },
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Stein"
+    }
+   ],
+   "kommentar": "Vor dem Lauf muss das Ergebnis im Kopf durchgespielt werden. Lohnt sich, wenn jedes Kind beide Rollen hatte. Ohne die Reserve ist das Ziel trotzdem erreicht."
+  },
+  "dida": {
+   "gegenwart": "Fernbedienung, Aufzugknopf und Spielzeug mit Tasten kennen die Kinder gut: Ohne Drücken geschieht nichts. Dass auch ein Mensch so spielen kann und dabei nichts Eigenes hinzutun darf, ist für Erstklässler neu und reizvoll.",
+   "zukunft": "Befehle einzeln eingeben und ausführen lassen ist die Vorstufe zum Programm, das man vollständig plant und dann starten lässt. Bei Bodenrobotern kommen Tasten und Speicher dazu, und die Frage, ob Eingabe oder Ausführung falsch war, wird zur Fehlersuche.",
+   "struktur": "Drei Befehle genügen, um jedes Feld des Rasters zu erreichen. Vorwärts ändert den Ort, Drehen ändert nur die Richtung. Was der Roboter tut, folgt aus Tipps und Blickrichtung, nicht aus seinem Wissen über das Ziel.",
+   "exemplar": "Das Tippen auf Kopf und Schultern steht für jede Eingabe an einem Gerät. Am eigenen Körper erlebt ein Kind beide Seiten, das Befehlen und das bloße Ausführen. Der versteckte Stein zeigt, dass nur eine Seite das Ziel kennen muss.",
+   "zugang": "Der Roboter, der trotz Rufen stehen bleibt, stört eine Gewohnheit: Menschen verstehen sonst, was man meint. Farben und Körperstellen ersetzen die Wörter links und rechts, sodass niemand lesen oder Richtungen benennen muss.",
+   "reduktion": "Es gibt nur vorwärts und zwei Vierteldrehungen auf einem Raster mit neun Feldern. Zurück, Wiederholungen, Karten und Speicher bleiben weg. Dass der Roboter sich bei den Geübten mehrere Tipps merkt, ist eine Vereinfachung des Speichers, die richtig vorbereitet, was Bodenroboter tun.",
+   "methodik": "Zuerst entdeckt die ganze Gruppe die Regel an der Lehrkraft, dann werden die drei Tasten festgelegt und das Drehen ohne Ziel geprobt. Erst danach kommt die Schatzsuche, weil ein Ziel zum Schummeln durch Raten verleitet. Vierergruppen geben jedem Kind eine Aufgabe, und nur das Steuerkind kennt die Karte.",
+   "diff": "Alle sind einmal Roboter und einmal Steuerkind. Basis sucht Becher 1 und 2 und wartet nach jedem Tipp. Erweitert sucht Becher 3 und 4 und tippt die ganze Folge vorweg. Die Lehrkraft entscheidet im Probelauf: Wer beim Drehen sicher im Feld bleibt, darf die schweren Karten ziehen.",
+   "schwierig": "Der Roboter geht beim Drehen mit: beide Füße im Feld lassen und nur die Nase zur Schulter drehen. Das Steuerkind steht vor dem Roboter und verwechselt die Seiten: es läuft immer hinter ihm mit. Der Roboter läuft von selbst zum Becher: alle rufen Stopp, zurück zum Start, denn nur Tipps zählen."
+  }
  },
  "blaetter": []
 }

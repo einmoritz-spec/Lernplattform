@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Am eigenen Körper ertasten, wo harte Knochen liegen und an welchen Stellen man sich biegen kann",
+  "grobziel": "Am eigenen Körper ertasten, wo man sich biegen kann, und diese Stellen mit denen anderer Kinder vergleichen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-1",
-    "t": "körperliche Gemeinsamkeiten und Unterschiede zwischen Menschen vergleichen in Bezug auf:"
+    "t": "körperliche Gemeinsamkeiten und Unterschiede zwischen Menschen vergleichen in Bezug auf: Körperteile"
    }
   },
   "kinderziel": "Heute finde ich heraus, wo ich mich knicken kann.",
@@ -112,7 +112,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Erzählt den Text „Roboter Rudi frühstückt“ und macht Rudi mit zwei Manschetten an den eigenen Armen nach.\nTeilt Paare ein: Ein Kind bekommt zwei Manschetten um die Ellenbogen, das andere zeigt die drei Auftragskarten nacheinander.\nPfeift: „Tauschen.“\nFragt leise bei den Paaren: „Kommt das Brot an den Mund?“",
+    "lehrer": "Erzählt den Text „Roboter Rudi frühstückt“ und macht Rudi mit zwei Manschetten an den eigenen Armen nach.\nTeilt Paare ein: Ein Kind bekommt zwei Manschetten um die Ellenbogen, das andere zeigt die drei Auftragskarten nacheinander.\nPfeift: „Tauschen.“\nFragt leise bei den Paaren: „Kommt das Brot an den Mund?“\nSagt: „Heute finden wir heraus, wo wir uns knicken können.“",
     "kinder": "Lachen und schauen zu.\nDas Kind mit Manschetten versucht: vom Brot abbeißen, an die Nase fassen, Mütze aufziehen.\nDas andere zeigt die Karte und schaut genau.\nWechseln die Rollen. Rufen: „Ich komme nicht ran!“",
     "medien": [
      {
@@ -192,8 +192,8 @@
      2,
      4
     ],
-    "lehrer": "Macht vor: mit zwei Fingern den Unterarm drücken. „Hart? Das ist ein Knochen. Kannst du ihn hier biegen?“\nZeigt: An jede Stelle, die knickt, kommt ein Punkt, an einen Arm und seine Hand.\nGeht herum und fragt: „Fühlst du links und rechts vom Punkt etwas Hartes?“\nLässt am Ende die Punkte zählen.",
-    "kinder": "Drücken Arm und Hand ab, sagen „hart“ oder „weich“.\nBeugen und suchen Knickstellen.\nDas Partnerkind klebt mit, wo die eigene Hand nicht hinkommt.\nZählen die Punkte und vergleichen mit dem Partnerkind.",
+    "lehrer": "Macht vor: mit zwei Fingern den Unterarm drücken. „Hart? Das ist ein Knochen. Kannst du ihn hier biegen?“\nZeigt: An jede Stelle, die knickt, kommt ein Punkt, an einen Arm und seine Hand.\nGeht herum und fragt: „Fühlst du links und rechts vom Punkt etwas Hartes?“\nLässt am Ende die Punkte zählen und zu zweit vergleichen: „Wo habt ihr beide einen Punkt?“",
+    "kinder": "Drücken Arm und Hand ab, sagen „hart“ oder „weich“.\nBeugen und suchen Knickstellen.\nDas Partnerkind klebt mit, wo die eigene Hand nicht hinkommt.\nZählen die Punkte, halten die Arme nebeneinander und sagen: „Du knickst auch da.“",
     "medien": [
      {
       "typ": "karten",
@@ -205,7 +205,7 @@
       "name": "je Kind 20 Klebepunkte"
      }
     ],
-    "kommentar": "Die Punkte halten fest, was die Finger gefunden haben. So sieht jedes Kind am eigenen Arm, wie viele Stellen knicken.",
+    "kommentar": "Die Punkte halten fest, was die Finger gefunden haben. Nebeneinander gehalten zeigen die Arme, dass beide Kinder an denselben Stellen knicken, obwohl sie verschieden groß sind.",
     "auftrag": [
      "12 Minuten",
      "Fühlt nach harten Stellen und klebt auf jede Knickstelle einen Punkt.",
@@ -297,7 +297,7 @@
   ],
   "material": "24 Pappmanschetten: Pappe etwa 30 mal 25 cm, locker um den Ellenbogen gerollt und mit Kreppband geschlossen\n12 Brote aus Pappe, 12 Mützen, je Kind 20 Klebepunkte (latexfrei)\n1 langer Stock, 2 kurze Stöcke mit Band verbunden\nReserve: je Paar 1 ganzer und 2 halbe Trinkhalme und 1 Schnur (12 Sätze)",
   "notizen": "Plan B\n– Zu wenig Pappe: Manschetten aus gerollten Zeitschriften mit Kreppband.\n– Unruhe beim Kleben: nur Ellenbogen, Handgelenk, Daumen und ein Finger.\nErwartetes Ergebnis\n– Ein Arm mit Hand: Schulter, Ellenbogen, Handgelenk, je Finger 3, Daumen 2, zusammen 17 Punkte. 15 bis 18 sind gut.\n– Schulter kreist, Ellenbogen und Finger gehen auf und zu.\nSicherheit\n– Manschetten locker, jedes Kind darf sie sofort abnehmen. Nicht rennen, nicht stützen.\n– Keine echten Lebensmittel.\nVielfalt\n– Kinder mit Gipsarm, Prothese oder Rollstuhl wählen eine andere Seite oder eine Rolle als Vorleser der Karten mit Bild; die eigene Stelle zeigen sie nach Wahl.",
-  "sachanalyse": "Knochen\n– Das Skelett trägt den Körper und lässt ihn trotzdem sehr beweglich sein [[iqsk]]\n– In jeder Hand stecken 27 Knochen [[iqha]]\n– Knochen sind lebendig und wachsen bis gegen Ende der Pubertät in die Länge [[iqkn]]\nGelenke\n– Der Ellenbogen bewegt sich wie eine Tür vor und zurück, als Scharniergelenk [[gvgel]]\n– Die Schulter ist als Kugelgelenk die beweglichste Stelle des Körpers [[iqsch]]\n– Das Knie beugt und streckt sich und dreht sich nur wenig [[iqkni]]\n– Knorpel überzieht die Enden der Knochen, damit sie wenig reiben [[iqge]]",
+  "sachanalyse": "Knochen\n– Das Skelett trägt den Körper und lässt ihn trotzdem sehr beweglich sein [[iqsk]]\n– In jeder Hand stecken 27 Knochen [[iqha]]\n– Knochen sind lebendig und wachsen bis gegen Ende der Pubertät in die Länge [[iqkn]]\nGelenke\n– Bänder halten die Gelenke stabil [[gbbew]]\n– Die Schulter ist als Kugelgelenk das beweglichste Gelenk des Körpers [[iqsch]]\n– Das Knie lässt sich beugen, strecken und etwas drehen [[iqkni]]\n– Knorpel überzieht die Enden der Knochen, damit sie wenig reiben [[iqge]]",
   "lernvoraussetzungen": "Die Kinder kennen Arm, Hand, Bein und Kopf als Wörter. Sie zeigen und bewegen Körperteile auf Zuruf, arbeiten kurz zu zweit und zählen bis 20. Lesen ist nicht nötig.",
   "lv": {
    "vw": [

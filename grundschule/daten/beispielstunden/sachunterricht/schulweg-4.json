@@ -572,6 +572,13 @@
      "anw": "Zeichne ein Säulendiagramm. Die Zahlen stammen von 48 Kindern der erfundenen Kastanienschule.",
      "modus": "diagramm",
      "eigenAn": true,
+     "eigDaten": "zu Fuß 18\nFahrrad 9\nBus 6\nAuto 15",
+     "eigFrage": "Wie bist du heute gekommen?",
+     "eigWer": "Kinder",
+     "thema": "weg",
+     "kategorien": 4,
+     "max": 20,
+     "fragen": false,
      "kat": [
       "zu Fuß",
       "Fahrrad",
@@ -583,14 +590,7 @@
       9,
       6,
       15
-     ],
-     "eigDaten": "zu Fuß 18\nFahrrad 9\nBus 6\nAuto 15",
-     "eigFrage": "Wie bist du heute gekommen?",
-     "eigWer": "Kinder",
-     "thema": "weg",
-     "kategorien": 4,
-     "max": 20,
-     "fragen": false
+     ]
     },
     {
      "typ": "aufgabe",

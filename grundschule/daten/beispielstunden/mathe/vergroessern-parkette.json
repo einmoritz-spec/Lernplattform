@@ -1,7 +1,7 @@
 {
  "thema": "mathe/vergroessern-parkette",
  "titel": "Doppelt so lang, viermal so groß? Winkel vergrößern und auslegen",
- "kurz": "Die Kinder zeichnen eine Winkelfigur doppelt so groß und legen mit vier kleinen Winkeln nach, dass die Fläche viermal so groß wird.",
+ "kurz": "Die Kinder zeichnen eine Winkelfigur mit doppelt so langen Seiten und legen mit vier kleinen Winkeln nach, dass die Fläche viermal so groß wird.",
  "klasse": "4",
  "dauer": 90,
  "funktion": "Erarbeitung",
@@ -29,7 +29,7 @@
      "subj": "Der Schüler",
      "bed": "auf Kästchenpapier",
      "mass": "genau",
-     "inhalt": "eine Winkelfigur doppelt so groß",
+     "inhalt": "eine Winkelfigur mit doppelt so langen Seiten",
      "op": "zeichnen"
     },
     "th": [
@@ -43,7 +43,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem vorgegebenen Startpunkt und dem Abzählen Seite für Seite",
-     "erw": "mit einer Figur mit schrägen Seiten oder dreimal so groß"
+     "erw": "und danach auch mit dreimal so langen Seiten"
     },
     "quelle": {
      "id": "th26-m-18",
@@ -68,7 +68,7 @@
     "diff": {
      "an": true,
      "basis": "mit einer Tabelle, in der die erste Seite schon eingetragen ist",
-     "erw": "mit einer Vorhersage für eine Vergrößerung dreimal so groß"
+     "erw": "mit einer Vorhersage für dreimal so lange Seiten"
     }
    },
    {
@@ -90,7 +90,7 @@
     "diff": {
      "an": true,
      "basis": "mit einem schon hingelegten ersten Winkel",
-     "erw": "mit einem eigenen Parkett aus den Winkelfiguren"
+     "erw": "und dazu aus zwei Winkeln ein Rechteck für ein Parkett bilden"
     }
    },
    {
@@ -112,7 +112,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Satzanfang „Die Fläche ist viermal so groß, weil …“",
-     "erw": "mit einer Vorhersage für „dreimal so groß“ und einer Prüfung auf dem Karopapier"
+     "erw": "mit einer Vorhersage für „viermal so lange Seiten“ und einer Begründung ohne Nachlegen"
     }
    }
   ],
@@ -131,8 +131,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt eine kleine Winkelfigur aus Tonpapier und daneben zwei größere hin: eine nur in der Länge gestreckt, eine in beiden Richtungen doppelt so groß. Wartet.\nFragt: „Welche der großen ist wirklich dieselbe Form wie die kleine?“\nLässt nachmessen und fragt: „Was ist gleich geblieben, was hat sich verändert?“\nSchreibt die Forscherfrage an: Wenn alle Seiten doppelt so lang werden, wie viel größer wird dann die Fläche?\nLässt Vermutungen als Zahl auf Zettel schreiben und sammelt sie.",
-    "kinder": "Vergleichen die Figuren und zeigen auf die in beiden Richtungen größere.\nSagen zum Beispiel: „Die Ecken sehen gleich aus, die Seiten sind länger.“\nSchreiben eine Vermutung auf: zum Beispiel „doppelt“, „viermal“.",
+    "lehrer": "Legt eine kleine Winkelfigur aus Tonpapier hin, daneben zwei größere: eine nur nach rechts gestreckt, eine in beide Richtungen vergrößert. Wartet.\nFragt: „Welche große Figur sieht genauso aus wie die kleine, nur größer?“\nLässt an zwei Seiten nachmessen: unten und links.\nSagt: „Vergrößern heißt: alle Seiten gleich oft so lang.“\nSchreibt die Forscherfrage an: Jede Seite wird doppelt so lang. Wie oft passt dann die kleine Figur in die große?\nLässt jedes Kind seine Vermutung mit Namen auf einen Zettel schreiben und sammelt die Zahlen an der Tafel.",
+    "kinder": "Vergleichen und zeigen auf die in beide Richtungen vergrößerte Figur.\nMessen: „Unten 20 cm, jetzt 40 cm. Links auch.“ Bei der gestreckten: „Links ist sie nicht länger geworden.“\nSprechen den Satz nach.\nSchreiben eine Zahl auf, zum Beispiel „2“ oder „4“.",
     "medien": [
      {
       "typ": "frei",
@@ -143,11 +143,11 @@
       "name": "Zettel für die Vermutungen"
      }
     ],
-    "kommentar": "Das Verzerrte zeigt, dass Vergrößern mehr ist als länger machen: Die Winkel und die Form bleiben gleich [[phfzs]]. Die schriftliche Vermutung macht die typische Erwartung „doppelt so groß“ prüfbar."
+    "kommentar": "Auch die gestreckte Figur hat lauter rechte Winkel. Erst das Messen an zwei Seiten zeigt, warum sie verzerrt ist. Der Zettel legt jedes Kind auf eine Vermutung fest, die später geprüft wird."
    },
    {
     "phase": "Erarbeitung",
-    "min": 22,
+    "min": 18,
     "soz": [
      "ea",
      "pa"
@@ -161,8 +161,8 @@
      1,
      2
     ],
-    "lehrer": "Zeigt am Tafelkarofeld, wie man vom Startpunkt aus Seite für Seite zählt: „Aus 2 Kästchen werden 4.“\nSagt: „Zeichne die Figur doppelt so groß. Trage dann jede Seitenlänge ein.“\nGeht herum und fragt: „Wie lang war diese Seite, wie lang ist sie jetzt?“\nGibt schnellen Kindern das Blatt „Weiterforschen“.",
-    "kinder": "Zeichnen die Winkelfigur vom Startpunkt aus und zählen jede Seite.\nTragen die Längen in die Tabelle ein.\nPrüfen mit dem Nachbarkind, ob jede Seite doppelt so lang ist.",
+    "lehrer": "Zeigt am Tafelkarofeld, wie man vom Startpunkt aus Seite für Seite zählt: „Aus 2 Kästchen werden 4.“\nSagt: „Zeichne den Winkel so, dass jede Seite doppelt so lang ist. Trage dann alle Längen in die Tabelle ein.“\nGeht herum und fragt: „Wie lang war diese Seite, wie lang ist sie jetzt?“\nGibt schnellen Kindern das Blatt „Weiterforschen“.",
+    "kinder": "Schauen zu und zählen laut mit.\nZeichnen die große Figur vom Startpunkt aus.\nTragen die Längen ein und prüfen mit dem Nachbarkind jede Seite.\nSchnelle Kinder vergrößern auf dreimal so lange Seiten.",
     "medien": [
      {
       "typ": "blatt",
@@ -182,15 +182,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Zeichnen auf Kästchenpapier gibt Orientierung. Jede Seite einzeln zu vergleichen verhindert, dass nur die Grundseite verdoppelt wird. Erwartete Schwierigkeit: die inneren Seiten an der Ecke.",
+    "kommentar": "Die Tabelle zwingt dazu, jede der sechs Seiten einzeln zu vergleichen. So fällt auf, wenn nur die Grundseite verlängert wurde oder die kurzen Innenseiten falsch sind.",
     "auftrag": [
-     "20 Minuten",
-     "Zeichne den Winkel doppelt so groß und trage alle Seitenlängen ein.",
+     "15 Minuten",
+     "Zeichne den Winkel mit doppelt so langen Seiten und fülle die Tabelle aus.",
      "Allein, dann Kontrolle mit dem Nachbarkind",
-     "Startpunkt, Tabelle, Vorlage an der Tafel",
+     "Startpunkt, Tabelle, Beispiel an der Tafel",
      "Fertig, wenn die große Figur geschlossen ist und die Tabelle ausgefüllt ist.",
      "Prüft gegenseitig: Ist jede Seite doppelt so lang?",
-     "Blatt „Doppelt so groß“"
+     "Blatt „Doppelt so lange Seiten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet vom Startpunkt aus Seite für Seite und streicht jede fertige Seite in der Vorlage mit Bleistift an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst danach das Blatt „Weiterforschen“ mit dreimal so langen Seiten und dem Pfeil."
+     }
     ]
    },
    {
@@ -207,8 +217,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt eine Kinderzeichnung unter die Kamera und fragt: „Wie prüft ihr, ob sie stimmt?“\nSammelt die Seitenpaare an der Tafel: 2 wird 4, 4 wird 8.\nFragt: „Wie oft passt der kleine Winkel wohl in den großen? Bleibt ihr bei eurer Vermutung vom Anfang?“",
-    "kinder": "Erklären, wie sie gezählt haben, und berichtigen Fehler in der Zeichnung.\nHalten fest: Jede Seite ist doppelt so lang.\nÜberprüfen ihre Vermutung und dürfen sie ändern.",
+    "lehrer": "Legt eine Kinderzeichnung unter die Kamera und fragt: „Wie prüft ihr, ob sie stimmt?“\nSammelt die Seitenpaare an der Tafel: 2 wird 4, 4 wird 8.\nZeigt auf die Zettel vom Anfang: „Bleibt ihr bei eurer Zahl? Ihr dürft sie ändern.“\nSagt: „Vom Anschauen weiß man das noch nicht sicher. Gleich legen wir nach.“",
+    "kinder": "Erklären, wie sie gezählt haben, und berichtigen Fehler.\nHalten fest: Jede Seite ist doppelt so lang.\nÄndern oder bestätigen ihre Vermutung auf dem Zettel.\nNennen, womit man nachlegen könnte.",
     "medien": [
      {
       "typ": "blatt",
@@ -219,7 +229,7 @@
       "name": "Dokumentenkamera oder großes Tafelkarofeld"
      }
     ],
-    "kommentar": "Die gemeinsame Sicherung der Seitenlängen bereitet den Kern vor: Erst wenn die Verdopplung klar ist, wird die Frage nach der Fläche sinnvoll."
+    "kommentar": "Erst wenn die verdoppelten Seiten gesichert sind, ist die Frage nach der Fläche eindeutig. Die erlaubte Änderung zeigt, dass eine Vermutung kein Fehler ist."
    },
    {
     "phase": "Bewegungspause",
@@ -232,10 +242,10 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Ruft: „Mache dich klein wie ein kleiner Winkel. Jetzt doppelt so groß!“",
-    "kinder": "Beugen Arme und Beine zu kleinen Figuren und strecken sich in alle Richtungen.",
+    "lehrer": "Sagt: „Macht euch klein wie ein kleiner Winkel: Ein Arm nach oben, einer zur Seite, beide eng am Körper. Jetzt jeder Arm doppelt so weit!“\nLässt dann nur einen Arm strecken: „Ist das noch dieselbe Form?“",
+    "kinder": "Formen mit den Armen kleine Winkel und strecken beide Arme.\nRufen beim einen Arm: „Verzerrt!“",
     "medien": [],
-    "kommentar": "Nach dem konzentrierten Zeichnen brauchen die Kinder Bewegung. Das Strecken in alle Richtungen nimmt die Idee der Vergrößerung auf."
+    "kommentar": "Die Bewegung nach dem Zeichnen wiederholt den Unterschied zwischen Vergrößern und Verzerren am eigenen Körper."
    },
    {
     "phase": "Erkunden",
@@ -252,8 +262,8 @@
      3,
      4
     ],
-    "lehrer": "Zeigt: „Die kleinen Winkel ausschneiden, dann in die große Figur legen. Keine Lücken, nichts übereinander.“\nFragt an den Tischen: „Wie viele passen? Wie habt ihr sie gedreht?“\nGibt bei Schwierigkeiten den ersten Winkel vor.\nRegt schnelle Paare an, mit zwei Winkeln ein Rechteck zu legen und ein Parkett zu zeichnen.",
-    "kinder": "Schneiden die Winkel aus und legen sie in die große Figur.\nDrehen die Winkel, bis alles bedeckt ist, und zählen: vier Stück, zwei Winkel bleiben übrig.\nSchreiben auf, wie viele passen, und vergleichen mit der Vermutung.\nSchnelle Paare legen ein Parkett aus Rechtecken und zeichnen es.",
+    "lehrer": "Zeigt: „Kleine Winkel ausschneiden, dann in die große Figur legen. Keine Lücke, nichts übereinander.“\nFragt an den Tischen: „Wie viele passen? Wie habt ihr sie gedreht?“\nLegt Kindern, die nicht weiterkommen, den ersten Winkel in die Ecke.\nGibt schnellen Paaren den Auftrag 3: aus zwei Winkeln ein Rechteck und daraus ein Parkett.",
+    "kinder": "Schneiden die Winkel aus und legen sie in die große Figur.\nDrehen, bis alles bedeckt ist: Vier passen, zwei bleiben übrig.\nSchreiben ihren Satz und vergleichen mit dem Zettel.\nSchnelle Paare zeichnen ein Parkett aus Rechtecken auf Karopapier.",
     "medien": [
      {
       "typ": "blatt",
@@ -264,20 +274,30 @@
       "name": "je Kind: Schere und Karopapier"
      }
     ],
-    "kommentar": "Das Auslegen zeigt die vierfache Fläche ohne Rechnen. Parkettieren heißt, ohne Lücken und ohne Überlappen zu bedecken [[mrdk 241–242]]. Die Kinder begründen am gelegten Bild, nicht mit einer Formel.",
+    "kommentar": "Beim Legen müssen zwei der vier Winkel gedreht werden. Wer das schafft, hat die vierfache Fläche selbst hergestellt und kann sie am gelegten Bild begründen, ohne eine Flächenformel.",
     "auftrag": [
      "22 Minuten",
-     "Schneide die kleinen Winkel aus und lege die große Figur damit aus.",
-     "Zu zweit, jedes Kind legt ein Blatt",
-     "Erster Winkel als Hilfe am Lehrertisch",
-     "Fertig, wenn die große Figur ganz bedeckt ist und die Anzahl aufgeschrieben ist.",
-     "Prüft: Lücken? Übereinander?",
+     "Lege die große Figur mit kleinen Winkeln aus und begründe die Anzahl.",
+     "Zu zweit, jedes Kind legt auf seinem Blatt",
+     "Erster Winkel als Hilfe",
+     "Fertig, wenn die große Figur bedeckt ist und dein Satz dasteht.",
+     "Prüft beim Partnerkind: Lücken? Übereinander?",
      "Blatt „Wie viele Winkel passen hinein?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt bei Bedarf den ersten Winkel vorgelegt, legt die drei übrigen und schreibt den Satz mit dem Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt ohne Hilfe, erklärt mit den Kästchen und baut aus den zwei übrigen Winkeln ein Rechteck für ein Parkett."
+     }
     ]
    },
    {
     "phase": "Ergebnissicherung",
-    "min": 10,
+    "min": 14,
     "soz": [
      "kl"
     ],
@@ -290,19 +310,24 @@
      3,
      4
     ],
-    "lehrer": "Bittet ein Paar, die Lösung mit großen Winkeln an der Tafel zu legen.\nFragt: „Warum sind es vier und nicht zwei?“\nHält an der Tafel fest: Seiten doppelt so lang. Fläche viermal so groß. Die Form bleibt gleich.\nZeigt das Parkettbild der App und fragt: „Wo seht ihr hier Teile, die sich wiederholen?“",
-    "kinder": "Legen vier Winkel in den großen und erklären: „Aus jedem Kästchen werden vier Kästchen, zwei nebeneinander und zwei übereinander. Darum passen vier kleine Winkel hinein.“\nFormulieren den Merksatz.\nZeigen wiederholte Teile im Parkettbild.",
+    "lehrer": "Bittet ein Paar, die Lösung mit vier 20-cm-Winkeln in den 40-cm-Umriss zu legen.\nFragt: „Warum sind es vier und nicht zwei?“\nZeichnet ein Kästchen an und verdoppelt beide Seiten: „Was entsteht?“\nHält an der Tafel fest: Seiten doppelt so lang. Fläche viermal so groß. Die Form bleibt.\nZeigt ein Parkett eines Paares aus zwei Winkeln: „Warum lässt es sich immer weiter fortsetzen?“",
+    "kinder": "Legen die vier Winkel und drehen dabei zwei.\nErklären: „In die Breite passt es doppelt und in die Höhe auch.“\nZeigen: Aus 1 Kästchen werden 4.\nSchreiben den Merksatz ins Heft.\nAntworten: „Zwei Winkel sind ein Rechteck, Rechtecke passen ohne Lücke aneinander.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "vier große Winkel aus Tonpapier und große Winkelumriss"
+      "name": "vier Winkel aus Tonpapier (20 cm) und großer Umriss (40 cm)"
      },
      {
       "typ": "frei",
-      "name": "Parkettbild aus dem Thema (App-Bild Parkett) an der Tafel"
+      "name": "Dokumentenkamera für ein Kinderparkett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild und Lösungen"
      }
     ],
-    "kommentar": "Aus einem Kästchen werden vier: Diese Erklärung können die Kinder selbst am Karopapier zeigen. Der Merksatz trennt Länge und Fläche."
+    "kommentar": "Das einzelne Kästchen erklärt, warum die Vier nicht Zufall dieser Figur ist. Der Merksatz trennt Länge und Fläche, die in der Alltagssprache beide „doppelt so groß“ heißen."
    },
    {
     "phase": "Reflexion",
@@ -319,19 +344,19 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Ich zeichne ein Quadrat dreimal so lang und breit. Wie oft passt das kleine hinein? Schreibe deine Zahl und einen Grund auf einen Zettel.“\nLiest zwei Zettel vor und vergleicht mit den Vermutungen vom Anfang.",
-    "kinder": "Schreiben eine Zahl und einen Grund auf und legen den Zettel ab.\nNennen, was sie überrascht hat.",
+    "lehrer": "Fragt: „Ein Quadrat bekommt dreimal so lange Seiten. Wie oft passt das kleine hinein? Schreibe Zahl und Grund.“\nSagt zu Kindern, die Weiterforschen gelöst haben: „Nimm viermal so lange Seiten.“\nLiest zwei Zettel vor, zeichnet das Quadrat zur Probe an und vergleicht mit den Zetteln vom Anfang.",
+    "kinder": "Schreiben Zahl und Grund: „9, weil es 3 Reihen mit je 3 sind.“\nPrüfen am Tafelbild.\nNennen, was sie überrascht hat.",
     "medien": [
      {
       "typ": "frei",
       "name": "Zettel als Exit-Ticket"
      }
     ],
-    "kommentar": "Die Übertragung auf dreimal so groß zeigt, ob die Kinder das Prinzip verstanden haben oder nur die Zahl vier behalten."
+    "kommentar": "Eine neue Figur und eine neue Zahl zeigen, ob die Kinder die Reihen in Breite und Höhe nutzen oder nur „viermal“ behalten haben."
    }
   ],
-  "material": "Für jedes Kind: spitzer Bleistift, Lineal, Schere, Karopapier, Arbeitsblätter\nFür die Lehrkraft: Winkelfigur klein, zwei große und vier große Winkel aus Tonpapier mit passendem Umriss, Zettel, Tafelkarofeld, Parkettbild aus dem Thema, wenn möglich Dokumentenkamera\nArbeitsblätter: „Doppelt so groß“, „Wie viele Winkel passen hinein?“, „Weiterforschen“\nDas Blatt mit den Winkeln in Originalgröße (100 %) drucken, damit die kleinen Winkel genau passen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Seiten doppelt so lang, Fläche viermal so groß. Die Form bleibt gleich.\n– Flächeninhalt wird durch Auslegen verglichen, nicht mit Formeln berechnet.\n– Parkett erscheint als Legen ohne Lücken; Bandornamente gehören in eine eigene Stunde.\n\nDifferenzierung\n– Basis: Startpunkt, Seitenpaare einzeln zählen, erster Winkel vorgelegt.\n– Erweitert: Figur mit schrägen Seiten, dreimal so groß, Parkett aus zwei Winkeln zu einem Rechteck.\n– Sprache: Wörter vergrößern, Seite, Fläche, Lücke mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Blatt „Weiterforschen“ und das Parkettbild entfallen.\n\nSicherheit\n– Scheren mit runder Spitze, am Platz benutzen.",
+  "material": "Je Kind: spitzer Bleistift, Lineal, Schere, Karopapier\nLehrkraft: Winkelfiguren aus Tonpapier (1 klein, 1 gestreckt, 1 Umriss 40 cm, 4 zum Legen), Zettel, Tafelkarofeld, Dokumentenkamera, Timer",
+  "notizen": "Plan B\n– Ohne Dokumentenkamera: eine Zeichnung am Tafelkarofeld nachzeichnen.\n– Zeit knapp: Riesenwinkel und das Kinderparkett in der Sicherung entfallen.\n– Schere dauert zu lange: Paare schneiden zusammen nur vier Winkel.\nErwartete Ergebnisse\n– Seiten klein 4, 4, 2, 2, 2, 2 und groß 8, 8, 4, 4, 4, 4 Kästchen.\n– Vier Winkel passen hinein, zwei davon gedreht.\n– Quadrat mit dreimal so langen Seiten: 9 Quadrate.\nSicherheit\n– Scheren mit runder Spitze, nur am Platz.\nOrganisation\n– Zettel mit den Vermutungen an der Tafel sichtbar lassen.",
   "sachanalyse": "Vergrößern und Verkleinern\n– Beim maßstäblichen Vergrößern entstehen ähnliche Figuren: Die Winkel bleiben erhalten und die Form bleibt gleich [[phfzs]]\n– Bei 2 : 1 werden alle Strecken doppelt so lang und die Fläche viermal so groß [[phfzs]]\n– Allgemein gilt: Wird jede Strecke mit k vervielfacht, ist die Fläche k mal k so groß [[phfzs]]\n\nParkettieren\n– Parkettieren heißt, eine Fläche ohne Lücken mit Formen zu bedecken, die sich auch nicht überlappen [[mrdk 241–242]]\n– Ein Parkett kann aus einer oder mehreren Formen bestehen [[mrdk 241–242]]\n– Kinder begegnen Parketten auf Schachbrett, Fliesenboden oder Gehwegpflaster [[siemsym3 1, 4]]\n\nMuster im Unterricht\n– Nachlegen und Fortsetzen von Parketten sowie das Erkennen der sich wiederholenden Grundeinheit sind geeignete Aktivitäten [[pkcwmu]]\n– Parkette lassen sich beliebig fortsetzen und kommen durch Verschieben zur Deckung [[pkcsy1 2–3]]",
   "lernvoraussetzungen": "Die Kinder zeichnen sicher mit Bleistift und Lineal auf Kästchenpapier und kennen Seite und Ecke. Die Begriffe doppelt und halb sind aus dem Alltag bekannt, das maßstäbliche Vergrößern einer Figur ist neu.",
   "lv": {
@@ -396,25 +421,82 @@
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann auf Kästchenpapier genau eine Winkelfigur doppelt so groß zeichnen.",
+   "Der Schüler kann auf Kästchenpapier genau eine Winkelfigur mit doppelt so langen Seiten zeichnen.",
    "Der Schüler kann durch das Abzählen der Kästchen an jeder Seite sicher die Seitenlängen von Vorlage und Vergrößerung vergleichen.",
    "Der Schüler kann durch das Auslegen mit kleinen Winkeln ohne Lücken und ohne Überlappen möglichst selbstständig die Anzahl der Winkel für die große Figur ermitteln.",
    "Der Schüler kann am gelegten Winkel mit eigenen Worten begründen, warum die Fläche viermal so groß ist, obwohl die Seiten nur doppelt so lang sind."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Riesenwinkel",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt viermal so lange Seiten. Wie viele kleine Winkel braucht ihr? Erst vermuten, dann zu viert legen.“\nFragt: „Wo seht ihr in eurem Riesenwinkel die vier mittelgroßen?“",
+   "kinder": "Vermuten, legen ihre kleinen Winkel zusammen und bauen zuerst vier mittlere Winkel, daraus den Riesenwinkel.\nZählen 16 und erklären: „Viermal vier.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Vierergruppe die ausgeschnittenen kleinen Winkel (mindestens 16)"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Sicherung früh steht. Aus Winkeln entstehen wieder Winkel, so wird aus dem Fall „doppelt“ eine Regel, die man fortsetzen kann."
+  },
+  "vorher": [
+   {
+    "t": "Aus Tonpapier schneiden: kleine Winkelfigur (20 cm Quadrat, oben rechts ein 10-cm-Quadrat entfernt), gestreckte Figur (40 cm breit, 20 cm hoch), große Figur als Umriss (40 cm)",
+    "tage": 1
+   },
+   {
+    "t": "Vier kleine Winkelfiguren (20 cm) für die Sicherung schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Wie viele Winkel passen hinein?“ in Originalgröße (100 %) drucken und eines zur Probe schneiden und legen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Jede Seite wird doppelt so lang. Wie oft passt die kleine Figur in die große?\n\nSeiten:   2 → 4   und   4 → 8\nFläche:   4 kleine Winkel passen in den großen\n\nMerksatz\nSeiten doppelt so lang.\nFläche viermal so groß.\nDie Form bleibt gleich.\n\nZur Probe\nKästchen: klein 12, doppelt 48, dreimal 108\nQuadrat mit dreimal so langen Seiten: 9\nviermal so lange Seiten: 16"
+   }
+  ],
+  "dida": {
+   "exemplar": "Am Winkel wird sichtbar, was für jede ebene Figur gilt: Werden alle Seiten doppelt so lang, passt sie viermal in die neue. Die Figur ist dafür besonders geeignet, weil man die vergrößerte Form wirklich mit vier Stück der alten auslegen kann und die Vier nicht nur gezählt, sondern gebaut wird.",
+   "gegenwart": "Kinder zoomen Fotos auf dem Tablet, sehen Modellautos und lesen Pläne von Spielplätzen. „Doppelt so groß“ sagen sie dabei, ohne zu klären, ob Länge oder Fläche gemeint ist. Genau diese Mehrdeutigkeit macht die Stunde zum Thema.",
+   "zukunft": "Auf dem maßstäblichen Vergrößern bauen später Maßstab auf Karten und Bauplänen, Flächeninhalt und Ähnlichkeit auf. Wer jetzt erlebt hat, dass die Fläche in zwei Richtungen wächst, kann in der weiterführenden Schule den Faktor k mal k an ein Bild knüpfen.",
+   "struktur": "Vergrößern verändert alle Strecken im selben Verhältnis und lässt die Winkel gleich. Die Seitenlänge wächst mit dem Faktor, die Fläche mit dem Faktor in die Breite und noch einmal in die Höhe. Bei dieser eckigen Figur bleiben die Ecken auch beim Verzerren recht, deshalb entscheidet erst das Messen aller Seiten.",
+   "zugang": "Die gestreckte Figur neben der richtigen erzeugt sofort Widerspruch. Die Zahl auf dem Zettel macht die Frage zur eigenen, und viele werden „2“ schreiben. Beim Ausschneiden und Legen widerlegen sie das mit den Händen.",
+   "reduktion": "Ausgewählt ist nur die Vergrößerung mit ganzen Faktoren an einer Figur aus Quadraten. Verkleinern, Maßstabsangaben wie 2 : 1 und Flächenformeln bleiben weg. Verglichen wird die Fläche durch Auslegen und Kästchen, das ist richtig, weil Flächeninhalt Auslegen mit gleichen Stücken meint. Das Parkett erscheint nur als Weiterführung.",
+   "methodik": "Zuerst werden die Seiten gezeichnet, erst dann wird die Fläche untersucht, damit beide Größen nicht vermischt werden. Gezeichnet wird auf Karopapier statt mit dem Geodreieck, weil Abzählen die Aufmerksamkeit auf die Längen lenkt. Gelegt wird mit echten Stücken statt nur eingezeichnet, denn das Drehen der Winkel fällt beim Zeichnen schwer. Die Partnerkontrolle folgt nach jeder Einzelarbeit.",
+   "diff": "Alle zeichnen die Verdopplung, legen die vier Winkel und begründen. Basis hat Startpunkt, die erste Tabellenzeile zur Orientierung und bei Bedarf den ersten Winkel. Erweitert hat das Blatt „Weiterforschen“ und das Rechteckparkett. Entschieden wird nach fünf Minuten Zeichnen: Wer die erste lange Seite falsch hat, zählt sie mit der Lehrkraft laut ab.",
+   "schwierig": "Die kurzen Innenseiten werden beim Zeichnen vergessen oder nicht verdoppelt: die Tabelle Spalte für Spalte mit der Figur vergleichen. Beim Legen bleiben alle Winkel in derselben Lage und passen nicht: fragen, welche Ecke noch offen ist, und das Drehen zeigen. „Viermal, weil es vier Ecken sind“: am einzelnen Kästchen nachprüfen."
+  }
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Doppelt so groß",
+   "name": "Doppelt so lange Seiten",
    "s": {
-    "titel": "Doppelt so groß",
+    "titel": "Doppelt so lange Seiten",
     "groesse": 13,
     "lin": "k5",
     "klasse": "4"
    },
    "bs": [
     {
-     "anw": "Zeichne den Winkel doppelt so groß. Beginne am Punkt.",
+     "anw": "Zeichne den Winkel so, dass jede Seite doppelt so lang ist. Beginne am Punkt.",
      "faktor": "2",
      "figur": "mix",
      "n": 2,
@@ -575,7 +657,7 @@
    },
    "bs": [
     {
-     "anw": "Zeichne den Winkel dreimal so groß. Wie oft passt der kleine wohl hinein? Zähle die Kästchen.",
+     "anw": "Zeichne den Winkel mit dreimal so langen Seiten. Wie oft passt der kleine wohl hinein?",
      "faktor": "3",
      "figur": "mix",
      "n": 2,
@@ -631,7 +713,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Zeichne den Pfeil doppelt so groß. Beginne am Punkt.",
+     "anw": "Zeichne den Pfeil so, dass jede Strecke doppelt so lang ist. Beginne am Punkt.",
      "faktor": "2",
      "figur": "auswahl",
      "n": 2,

@@ -158,7 +158,7 @@
      1,
      2
     ],
-    "lehrer": "Bildet acht Dreierteams. Gibt jedem ein A3-Blatt für eine Ideensammlung mit dem Handschuh in der Mitte: fünf Minuten, alle Ideen, keine wird gestrichen.\nZeigt danach das Planblatt und erklärt: „Jetzt wählt ihr. Feld 6 und 7 sagen, wo jeder Teil aufhört.“\nMacht ein Beispiel: „Anfang endet damit, dass Mia den Handschuh aufhebt.“\nGeht herum und fragt: „Kann der Schluss das Problem lösen?“",
+    "lehrer": "Bildet acht Dreierteams. Gibt jedem Team ein A3-Blatt für eine Ideensammlung mit dem Handschuh in der Mitte: fünf Minuten, alle Ideen, keine wird gestrichen.\nZeigt danach das Planblatt und erklärt: „Jetzt wählt ihr. Feld 6 und 7 sagen, wo jeder Teil aufhört.“\nMacht ein Beispiel: „Anfang endet damit, dass Mia den Handschuh aufhebt.“\nGeht herum und fragt: „Kann der Schluss das Problem lösen?“",
     "kinder": "Schreiben reihum Ideen an das Blatt.\nEinigen sich auf Figur, Ort, Problem und Lösung.\nSchreiben den Plan jeder auf sein Blatt und prüfen: „Haben alle dasselbe?“",
     "medien": [
      {
@@ -195,6 +195,10 @@
      {
       "n": "Erweitert",
       "t": "Bekommt die Mitte und schlägt eine Überraschung vor, die im Schluss aufgelöst werden kann."
+     },
+     {
+      "n": "Dritte Rolle",
+      "t": "Bekommt den Teil Schluss und achtet darauf, dass die Lösung zum Problem passt."
      }
     ]
    },
@@ -244,6 +248,10 @@
      {
       "n": "Erweitert",
       "t": "Schreibt die Mitte mit einer Überraschung und mindestens fünf Sätzen."
+     },
+     {
+      "n": "Dritte Rolle",
+      "t": "Schreibt den Schluss: Er löst das Problem und eine Überraschung aus der Mitte so, wie es im Plan steht."
      }
     ]
    },

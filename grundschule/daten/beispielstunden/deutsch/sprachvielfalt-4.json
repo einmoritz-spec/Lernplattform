@@ -134,7 +134,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Bild Tomate, Bild Schmetterling, Sprachausgabe oder Sprachaufnahmen"
+      "name": "Bild Tomate und Bild Schmetterling aus den Wortkarten, Sprachausgabe oder Aufnahmen"
      }
     ],
     "kommentar": "Zwei deutliche Fälle legen das Kriterium fest, bevor die Gruppen selbst urteilen. Gleiche Bedeutung und ähnlicher Klang gehören zusammen.",
@@ -155,12 +155,23 @@
      1,
      2
     ],
-    "lehrer": "Gibt jeder Vierergruppe die Karten zu sechs Wörtern: Banane, Nase, Tee, Telefon, Tomate, Schmetterling (je Deutsch, Englisch, Türkisch).\nSpricht oder spielt jedes Wort dreimal für alle gemeinsam, die Gruppen heben die passende Karte hoch.\nSagt: „Legt Zwillinge dicht zusammen, ganz andere weit weg.“\nGeht herum und fragt: „Sprich beide Wörter. Was ist gleich, was ist anders?“\nLässt je Gruppe ein Beispiel vorstellen und hält an der Tafel „nah“ und „weit“ fest.",
+    "lehrer": "Gibt jeder Vierergruppe die blauen, roten und grünen Karten zu sechs Wörtern: Banane, Nase, Tee, Telefon, Tomate, Schmetterling (je Deutsch, Englisch, Türkisch).\nSagt vor jeder Runde die Sprache an, spricht oder spielt jedes Wort dreimal, die Gruppen heben die passende Karte hoch.\nSagt: „Legt Zwillinge dicht zusammen, ganz andere weit weg.“\nGeht herum und fragt: „Sprich beide Wörter. Was ist gleich, was ist anders?“\nLässt je Gruppe ein Beispiel vorstellen und hält an der Tafel „nah“ und „weit“ fest.",
     "kinder": "Sprechen jedes Wort nach und heben die Karte.\nLegen die drei Karten eines Wortes nah oder weit auseinander.\nSprechen und vergleichen, etwa: „Nase und nose sind nah, burun ist weit.“\nZeigen ein Beispiel und erklären.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe 18 Wortkarten mit Bild (rot, blau, grün je Sprache)"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Deutsch (blau)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten Englisch (rot)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten Türkisch (grün)"
      },
      {
       "typ": "werkz",
@@ -178,6 +189,16 @@
      "Fertig, wenn alle sechs Wörter liegen und ein Beispiel bereit ist.",
      "Vergleicht euren Tisch mit dem Nachbartisch.",
      "Wörter ordnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnen mit Banane, Tomate und Schmetterling und legen erst diese drei nah oder weit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen alle sechs Wörter und sagen zu jedem Wort, welche zwei Sprachen am ähnlichsten klingen."
+     }
     ]
    },
    {
@@ -198,8 +219,13 @@
     "kinder": "Sprechen die Wörter nach und legen zwei Stapel.\nStellen fest: „Tee, tea, thé und té klingen wie te.“\nHören die Reise und zeigen auf Schiff oder Karren.\nErzählen: „Tee ist mit dem Schiff gekommen, çay eher über Land.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Teekarten"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe 6 Teekarten, Bilder von Schiff und Karren"
+      "name": "Bilder von Schiff und Karren"
      }
     ],
     "kommentar": "Die Teewörter zeigen, dass Ähnlichkeit kein Zufall sein muss: Wörter können mit Menschen und Waren reisen.",
@@ -247,8 +273,13 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortspeicher und Aussprache"
+     },
+     {
       "typ": "frei",
-      "name": "Wortspeicher, Scheren, Buntstifte"
+      "name": "Scheren, Buntstifte"
      }
     ],
     "kommentar": "Beim Abschreiben und Malen wird jedes Wort mehrfach gesehen und gesprochen. Der Sprachpunkt hält fest, aus welcher Sprache es kommt.",
@@ -324,8 +355,8 @@
     "kommentarAp": "Das Gespräch wertet jede Sprache. Niemand muss etwas Privates erzählen."
    }
   ],
-  "material": "Für die Klasse: Bilder von Tomate und Schmetterling, Sprachausgabe oder Aufnahmen für Deutsch, Englisch, Türkisch, Bilder von Schiff und Karren, Wortspeicher, Smileys, Timer\nJe Gruppe (6 Gruppen): 18 Wortkarten mit Bild: Banane/banana/muz, Nase/nose/burun, Tee/tea/çay, Telefon/telephone/telefon, Tomate/tomato/domates, Schmetterling/butterfly/kelebek (Deutsch blau, Englisch rot, Türkisch grün)\nJe Gruppe: 6 Teekarten: Tee, tea, thé, té, çay, чай\nJe Kind: Blatt „Meine Memory-Karten“ auf festem Papier, Schere, Buntstifte\nZusatzpaar unten auf dem Blatt für schnelle Kinder (Milch oder Haus)\nBasis: die Karten Banane, Tomate, Schmetterling zuerst, Wortspeicher zum Abschreiben\nErweitert: alle sechs Wörter, die Teekarten, ein Wort nach Gehör aus einer anderen Sprache",
-  "notizen": "Didaktischer Schwerpunkt\n– Manche Wörter klingen in mehreren Sprachen ähnlich, andere ganz verschieden. Entscheidend ist das Hören.\n– Keine Sprache ist besser. Kein Kind wird wegen seiner Sprache vorgestellt, alles ist freiwillig.\n– Schreibweisen aus anderen Sprachen müssen nicht gelernt werden, sie dürfen nach Gehör geschrieben sein.\nAussprache zum Vorsprechen\n– Türkisch: muz wie „mus“ mit weichem s, burun „bu-run“, domates „do-ma-tes“, kelebek „ke-le-bek“, çay „tschai“, telefon „te-le-fon“, süt „süt“, ev „ew“\n– Am sichersten ist eine Sprachausgabe oder eine Aufnahme von Eltern. Vorher anhören.\nWortspeicher für das Memory (Deutsch, Englisch, Türkisch)\n– Banane, banana, muz · Nase, nose, burun · Tee, tea, çay · Telefon, telephone, telefon\n– Tomate, tomato, domates · Schmetterling, butterfly, kelebek · Milch, milk, süt · Haus, house, ev\nZu erwarten, aber nicht Pflicht\n– Nah: Banane und banana, Nase und nose, Tee und tea, Milch und milk, Haus und house. Alle drei nah: Telefon, Tomate.\n– Weit: muz, burun, süt, ev, und alle drei Wörter für Schmetterling. çay klingt anders als Tee.\n– Streiten Kinder, zählt die Begründung mit dem Klang.\nTee-Reise\n– te-Wörter: Tee, tea, thé, té. cha-Wörter: çay, чай (sprich „tschai“).\n– Portugiesisch sagt chá, obwohl es mit dem Schiff kam. Nur erwähnen, wenn jemand fragt.\nDifferenzierung\n– Basis: beginnt mit drei Wörtern und schreibt Wörter vom Wortspeicher ab.\n– Erweitert: sortiert alle Karten, erzählt die Reise und schreibt ein Wort nach Gehör.\n– Alle sprechen nach, ordnen, basteln und spielen.\nWenn die Zeit knapp wird\n– Zusatzpaar weglassen, Teekarten nur gemeinsam an der Tafel ordnen, beim Memory ein Paar statt zwei.",
+  "material": "6 Sätze Wortkarten auf farbigem Papier, 6 Sätze Teekarten\n24-mal Blatt auf festem Papier, Scheren, Buntstifte\nSprachausgabe oder Aufnahmen, Bilder von Schiff und Karren\nSmileys, Timer",
+  "notizen": "Plan B\n– Ohne Aufnahmen spricht die Lehrkraft vor, Kinder mit der Sprache helfen freiwillig.\n– Wenn die Zeit knapp wird: Zusatzpaar weglassen, Teekarten nur gemeinsam an der Tafel ordnen.\n\nErwartete Ergebnisse\n– Nah: Banane/banana, Nase/nose, Tee/tea, Telefon und Tomate in allen drei Sprachen.\n– Weit: muz, burun, kelebek, süt, ev. Streiten Kinder, zählt die Begründung mit dem Klang.\n\nOrganisation\n– 6 Vierergruppen. Nach 9 Minuten Spiel wechseln die Gruppen den Tisch, ein Kind bleibt als Experte sitzen.\n– Schreibweisen anderer Sprachen dürfen nach Gehör sein. Alles Mitbringen ist freiwillig.",
   "sachanalyse": "Wörter in mehreren Sprachen\n– Zwillingswörter sind Wörter verschiedener Sprachen, die etwas Ähnliches bedeuten und sehr ähnlich geformt sind [[sks 61]]\n– Kinder ordnen neuen Wörtern Bezeichnungen aus ihrer anderen Sprache zu und fragen nach [[sks 61]]\n– Manche mehrsprachige Kinder kennen Wörter für Familie oder Wohnen in der Familiensprache besser, für Schuldinge eher auf Deutsch [[sks 15]]\n– Wörter und Satzbau verschiedener Sprachen kann man vergleichen, auch wenn die Lehrkraft die Sprachen nicht spricht [[bredth21 1–3]]\n– Mehrsprachiges Arbeiten kommt eher zustande, wenn die Lehrkraft ausdrücklich dazu einlädt [[gantefort20 7]]\nWie Wörter reisen\n– Fast alle Sprachen haben eines von zwei Wörtern für Tee, beide stammen aus China [[wals138]]\n– Die Form „te“ kam mit niederländischen Händlern auf dem Seeweg nach Europa [[jurtee]]\n– Die Form „cha“ oder „chai“ verbreitete sich vor allem über Land, etwa als türkisches çay [[jurtee]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Wörter und schreiben sie ab. Manche sprechen zu Hause eine weitere Sprache, andere hören Englisch aus Liedern. Vierergruppen und das Memory-Spiel sind bekannt.",
   "lv": {
@@ -397,6 +428,225 @@
    "Die Schülerinnen und Schüler können mit den Wortkarten in der Gruppe begründet ähnlich und verschieden klingende Wörter ordnen.",
    "Die Schülerinnen und Schüler können für das eigene Memory sorgfältig zwei Kartenpaare mit Bild und Wort herstellen.",
    "Die Schülerinnen und Schüler können beim Memory mit beiden Wörtern ein gefundenes Paar vorsprechen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwillinge im Test",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Neue Wörter. Hört gut zu.“ Spricht „Schokolade, chocolate, çikolata“, danach „Apfel, apple, elma“ und „Auto, car, araba“.\nBittet: „Zeigt mit den Händen: dicht zusammen für Zwillinge, weit auseinander für ganz verschieden.“\nFragt: „Was hat euch geholfen zu entscheiden?“",
+   "kinder": "Sprechen leise nach und zeigen mit den Händen nah oder weit.\nSagen: „Schokolade klingt überall ähnlich.“, „Apfel und apple ein bisschen, elma nicht.“\nBegründen: „Ich habe auf den Anfang gehört.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Wortspeicher und Aussprache"
+    }
+   ],
+   "kommentar": "Die Kinder wenden das Kriterium auf Wörter an, die sie noch nicht gelegt haben. Das lohnt sich, wenn das Memory früh fertig gespielt ist, und zeigt der Lehrkraft, wer nach Klang und wer nach Bild urteilt."
+  },
+  "dida": {
+   "exemplar": "Sechs Alltagswörter in drei Sprachen stehen für die Beobachtung, dass Wörter verschiedener Sprachen verwandt klingen können oder ganz verschieden. An Banane und Schmetterling wird der Gegensatz klar. Das Prinzip, genau zu hören und zu vergleichen, gilt für jedes neue Wort.",
+   "gegenwart": "Zweitklässler kennen „tomato“ oder „banana“ aus Liedern und Werbung und hören in der Klasse oft Familiensprachen. Das Memory, das sie selbst herstellen, gehört ihnen und kann in der Pause weitergespielt werden.",
+   "zukunft": "Im Englischunterricht und beim Lesen lernen hilft es, an Bekanntes anzuknüpfen. Die Haltung, dass auch andere Sprachen Wissen mitbringen, trägt durch die Schuljahre. Später untersuchen die Kinder, warum manche Wörter gemeinsame Wurzeln haben.",
+   "struktur": "Ein Zwillingspaar braucht zwei Bedingungen: gleiche Bedeutung und ähnlicher Klang. Ähnlichkeit ist abgestuft, deshalb liegen die Karten nah oder weit. Die Teewörter zeigen, dass Ähnlichkeit mit den Wegen der Menschen und Waren zusammenhängen kann.",
+   "zugang": "Die Frage „Sind das Zwillinge?“ bei Tomate und Schmetterling ist mit den Ohren beantwortbar und führt zu Widerspruch. Die Kinder sortieren dann selbst, bevor jemand erklärt. Das Basteln gibt dem Vergleichen ein Ziel: Am Ende wird mit den eigenen Karten gespielt.",
+   "reduktion": "Ausgewählt sind Deutsch, Englisch und Türkisch sowie Tee in sechs Schreibungen. Schriftbilder fremder Sprachen werden nicht gelernt, Sprachfamilien und Lautgesetze bleiben weg. Die Tee-Reise ist vereinfacht: Auch Portugiesisch kam auf dem Seeweg und hat doch „chá“.",
+   "methodik": "Erst gemeinsames Hören, dann das Legen in Gruppen, damit alle dieselben Laute im Ohr haben. Die Memory-Herstellung folgt erst danach, weil die Kinder die Wörter dann kennen. Vierergruppen und das Tischwechseln sorgen dafür, dass mit fremden Karten neu gehört werden muss.",
+   "diff": "Alle hören, legen, basteln und spielen. Basis beginnt mit drei Wörtern und schreibt die Wörter vom Speicher ab. Erweitert legt alle sechs Wörter, erzählt die Teereise und schreibt ein Wort nach Gehör. Beim Herumgehen entscheidet die Lehrkraft: Wer nach fünf Minuten erst ein Wort gelegt hat, lässt die anderen drei Wörter weg.",
+   "schwierig": "Kinder legen nach dem Schriftbild statt nach dem Klang: Die Lehrkraft lässt beide Wörter laut sprechen und fragt nach dem Ohr. Die Aussprache gelingt nicht: Sie spielt die Aufnahme noch einmal und lässt gemeinsam nachsprechen. Ein Kind möchte seine Familiensprache nicht zeigen: Es wird nicht gedrängt und darf ein Wort vom Speicher nehmen."
+  },
+  "vorher": [
+   {
+    "t": "Aufnahmen oder Sprachausgabe für Deutsch, Englisch und Türkisch prüfen, die Aussprache der türkischen Wörter üben, wenn möglich Eltern fragen.",
+    "tage": 5
+   },
+   {
+    "t": "Wortkarten je Sprache auf eigenes Papier drucken (Deutsch blau, Englisch rot, Türkisch grün), Teekarten drucken, alle 6-mal schneiden.",
+    "tage": 2
+   },
+   {
+    "t": "Blatt auf festes Papier kopieren, Scheren und Buntstifte bereitlegen, Wortspeicher aufhängen.",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Deutsch (blaues Papier)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Banane",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/banane.webp"
+     },
+     {
+      "v": "Nase",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 6q-2 22-16 38q-4 10 8 10q4 6 10 6t10-6q12 0 8-10q-10-12-12-24'/><path d='M22 48q5-3 8 1M42 48q-5-3-8 1'/></svg>"
+     },
+     {
+      "v": "Tee",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 28h38v10q0 18-19 18t-19-18zM48 32q12-2 9 8q-2 6-11 6M6 60h48M22 20q-5-5 0-12M32 20q-5-5 0-12M42 20q-5-5 0-12'/></svg>"
+     },
+     {
+      "v": "Telefon",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 10q6-6 10 0l6 10q2 4-4 8q6 12 16 18q4-6 8-4l10 6q6 4 0 10q-8 10-22 2Q18 46 10 30q-6-14 2-20z'/></svg>"
+     },
+     {
+      "v": "Tomate",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/tomate.webp"
+     },
+     {
+      "v": "Schmetterling",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 18v34M32 26Q18 4 6 12q-4 12 10 20q-12 6-4 18q10 8 20-10q10 18 20 10q8-12-4-18q14-8 10-20q-12-8-26 14M32 18q-4-8-10-12M32 18q4-8 10-12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten Englisch (rotes Papier)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "banana",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/banane.webp"
+     },
+     {
+      "v": "nose",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 6q-2 22-16 38q-4 10 8 10q4 6 10 6t10-6q12 0 8-10q-10-12-12-24'/><path d='M22 48q5-3 8 1M42 48q-5-3-8 1'/></svg>"
+     },
+     {
+      "v": "tea",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 28h38v10q0 18-19 18t-19-18zM48 32q12-2 9 8q-2 6-11 6M6 60h48M22 20q-5-5 0-12M32 20q-5-5 0-12M42 20q-5-5 0-12'/></svg>"
+     },
+     {
+      "v": "telephone",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 10q6-6 10 0l6 10q2 4-4 8q6 12 16 18q4-6 8-4l10 6q6 4 0 10q-8 10-22 2Q18 46 10 30q-6-14 2-20z'/></svg>"
+     },
+     {
+      "v": "tomato",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/tomate.webp"
+     },
+     {
+      "v": "butterfly",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 18v34M32 26Q18 4 6 12q-4 12 10 20q-12 6-4 18q10 8 20-10q10 18 20 10q8-12-4-18q14-8 10-20q-12-8-26 14M32 18q-4-8-10-12M32 18q4-8 10-12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten Türkisch (grünes Papier)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "muz",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/banane.webp"
+     },
+     {
+      "v": "burun",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 6q-2 22-16 38q-4 10 8 10q4 6 10 6t10-6q12 0 8-10q-10-12-12-24'/><path d='M22 48q5-3 8 1M42 48q-5-3-8 1'/></svg>"
+     },
+     {
+      "v": "çay",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 28h38v10q0 18-19 18t-19-18zM48 32q12-2 9 8q-2 6-11 6M6 60h48M22 20q-5-5 0-12M32 20q-5-5 0-12M42 20q-5-5 0-12'/></svg>"
+     },
+     {
+      "v": "telefon",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 10q6-6 10 0l6 10q2 4-4 8q6 12 16 18q4-6 8-4l10 6q6 4 0 10q-8 10-22 2Q18 46 10 30q-6-14 2-20z'/></svg>"
+     },
+     {
+      "v": "domates",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/tomate.webp"
+     },
+     {
+      "v": "kelebek",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 18v34M32 26Q18 4 6 12q-4 12 10 20q-12 6-4 18q10 8 20-10q10 18 20 10q8-12-4-18q14-8 10-20q-12-8-26 14M32 18q-4-8-10-12M32 18q4-8 10-12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Teekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tee",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "tea",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "thé",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "té",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "çay",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "чай",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Wortspeicher und Aussprache",
+    "art": "text",
+    "text": "Wortspeicher (Deutsch · Englisch · Türkisch)\nBanane · banana · muz\nNase · nose · burun\nTee · tea · çay\nTelefon · telephone · telefon\nTomate · tomato · domates\nSchmetterling · butterfly · kelebek\nMilch · milk · süt\nHaus · house · ev\n\nAussprache Türkisch: muz wie „mus“ mit summendem s, burun „bu-run“, domates „do-ma-tes“, kelebek „ke-le-bek“, çay „tschai“, telefon „te-le-fon“, süt „süt“, ev „ew“\n\nReserve: Schokolade · chocolate · çikolata („tschi-ko-la-ta“), Apfel · apple · elma, Auto · car · araba\n\nTee: te-Wörter Tee, tea, thé, té. cha-Wörter çay, чай („tschai“). Portugiesisch sagt chá, obwohl es mit dem Schiff kam."
+   }
   ]
  },
  "blaetter": [
@@ -422,22 +672,22 @@
      "typ": "tabelle",
      "zellen": [
       [
-       "Paar 1: Deutsch",
-       "Paar 1: andere Sprache"
+       "Deutsch",
+       "andere Sprache"
       ],
       [
-       "Paar 2: Deutsch",
-       "Paar 2: andere Sprache"
+       "Deutsch",
+       "andere Sprache"
       ],
       [
-       "Zusatzpaar: Deutsch",
-       "Zusatzpaar: andere Sprache"
+       "Zusatz: Deutsch",
+       "Zusatz: andere Sprache"
       ]
      ],
      "zl": 3,
      "sp": 2,
      "kopf": false,
-     "zh": 40,
+     "zh": 64,
      "senk": "oben",
      "align": "mitte"
     }

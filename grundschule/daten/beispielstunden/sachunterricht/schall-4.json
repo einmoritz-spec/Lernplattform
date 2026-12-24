@@ -112,7 +112,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt vier Ortskarten aus: Klassenraum bei Stillarbeit, Flur in der Pause, Speiseraum beim Essen, Turnhalle beim Sport.\nSagt: „Ordnet in der Gruppe vom leisesten zum lautesten Ort. Tragt Plätze 1 bis 4 ins Protokoll ein.“\nSammelt die Reihenfolgen an der Tafel und fragt: „Wie könnten wir prüfen, wer recht hat?“",
+    "lehrer": "Legt vier Ortskarten aus: Klassenraum bei Stillarbeit, Klassenraum beim Gruppengespräch, Flur in der Pause, Turnhalle beim Sport.\nSagt: „Ordnet in der Gruppe vom leisesten zum lautesten Ort. Tragt Plätze 1 bis 4 ins Protokoll ein.“\nSammelt die Reihenfolgen an der Tafel und fragt: „Wie könnten wir prüfen, wer recht hat?“",
     "kinder": "Ordnen die Karten, streiten kurz und tragen die Plätze ein.\nSchlagen vor: „Messen.“ „Mit einer App.“ „Mit einem Messgerät.“",
     "medien": [
      {
@@ -142,7 +142,7 @@
      1,
      2
     ],
-    "lehrer": "Schreibt „Dezibel, dB“ an die Tafel und zeigt an der App einmal eine Messung im leisen Raum.\nErklärt mit dem Tafelbild: „10 dB mehr klingt für uns etwa doppelt so laut. Wer oft ab etwa 80 bis 85 dB hört, riskiert das Gehör.“\nVereinbart die Farbregel der Klasse: grün unter 60, gelb 60 bis 79, rot ab 80.\nZeigt die Messregeln: Gerät auf Brusthöhe, alle still, keine Aufnahme, dreimal 10 Sekunden messen, mittleren Wert nehmen.\nÜbt an drei Werten wie 62, 71, 65: „Welcher steht in der Mitte?“",
+    "lehrer": "Schreibt „Dezibel, dB“ an die Tafel und zeigt an der App einmal eine Messung im leisen Raum.\nErklärt mit dem Tafelbild: „10 dB mehr klingt für uns etwa doppelt so laut. Wer oft ab etwa 80 bis 85 dB hört, riskiert das Gehör.“\nVereinbart die Farbregel der Klasse: grün unter 60, gelb 60 bis 79, rot ab 80.\nZeigt die Messregeln: Gerät auf Brusthöhe, die Messgruppe ist still, keine Aufnahme, dreimal 10 Sekunden messen, mittleren Wert nehmen.\nÜbt an drei Werten wie 62, 71, 65: „Welcher steht in der Mitte?“",
     "kinder": "Wiederholen die Regeln.\nOrdnen: 62, 65, 71 und nennen 65 als mittleren Wert.\nVermuten: „Dann ist 70 viel lauter als 60.“",
     "medien": [
      {
@@ -172,7 +172,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Geht mit der Klasse leise zu den vier Orten in der vereinbarten Reihenfolge. Jede Gruppe stellt sich an einen eigenen Platz.\nGibt ein Handzeichen für „Messen, alle still“.\nPrüft, dass niemand in das Mikrofon spricht oder pustet und dass keine Aufnahmen laufen.\nFragt am Ort: „Was hört ihr? Was zeigt die Zahl? Passt das zusammen?“\nBricht ab, falls an einem Ort Sorge entsteht, etwa bei Unwohlsein.",
+    "lehrer": "Misst zuerst im eigenen Raum: eine Minute arbeiten alle still, eine Minute reden alle leise in ihren Gruppen.\nGeht dann mit der Klasse leise in den Flur und in die Turnhalle. Jede Gruppe stellt sich an einen eigenen Platz.\nGibt ein Handzeichen für „Jetzt messen, die Messgruppe ist still“.\nPrüft, dass niemand in das Mikrofon spricht oder pustet und dass keine Aufnahmen laufen.\nFragt am Ort: „Was hört ihr? Was zeigt die Zahl? Passt das zusammen?“\nBricht ab, falls an einem Ort Sorge entsteht, etwa bei Unwohlsein.",
     "kinder": "Stellen die App an, messen dreimal, lesen die Zahl ab und tragen sie ein.\nWechseln bei jedem Ort das messende Kind.\nSagen leise: „Die Zahl springt. Wir nehmen die mittlere.“",
     "medien": [
      {
@@ -370,7 +370,7 @@
    }
   ],
   "material": "6 Tablets mit Messapp (oder 3, dann teilen sich zwei Gruppen eines), 8 Filzstücke, 1 Stuhl, Klebeband, Buntstifte, 1 Plakat, 72 Klebepunkte, 24 Zettel, 1 Kapselgehörschutz als Angebot\nFür die Reserve: 1 Maßband",
-  "notizen": "Plan B\n– Speiseraum oder Turnhalle leer: stattdessen im Klassenraum Stillarbeit, Gruppengespräch und alle gleichzeitig reden messen.\n– Keine Tablets: ein Gerät der Lehrkraft, die Gruppen lesen abwechselnd ab.\nErwartete Ergebnisse\n– Stillarbeit am niedrigsten, Pause und Turnhalle meist höher. Zahlen hängen vom Gerät und Moment ab.\nSicherheit und Organisation\n– Keine absichtlich lauten Geräusche, niemals nah am Ohr. Niemand brüllt, um Werte zu erzeugen.\n– Kinder mit Hörgerät oder Geräuschempfindlichkeit dürfen Gehörschutz tragen oder am Protokoll arbeiten.\n– Messapps ohne Aufnahme und ohne Fotos der Kinder verwenden.\n– Zu den Orten geht die Klasse gemeinsam, Absprachen mit Sport und Küche vorher.",
+  "notizen": "Plan B\n– Turnhalle leer oder kein Pausenbetrieb im Flur: stattdessen messen, während alle gleichzeitig reden, und den leeren Ort benennen.\n– Keine Tablets: ein Gerät der Lehrkraft, die Gruppen lesen abwechselnd ab.\nErwartete Ergebnisse\n– Stillarbeit am niedrigsten, Pause und Turnhalle meist höher. Zahlen hängen vom Gerät und Moment ab.\nSicherheit und Organisation\n– Keine absichtlich lauten Geräusche, niemals nah am Ohr. Niemand brüllt, um Werte zu erzeugen.\n– Kinder mit Hörgerät oder Geräuschempfindlichkeit dürfen Gehörschutz tragen oder am Protokoll arbeiten.\n– Messapps ohne Aufnahme und ohne Fotos der Kinder verwenden.\n– Zu den Orten geht die Klasse gemeinsam. Sechs Vierergruppen, die Rollen messen, ablesen, schreiben, Ruhe achten wechseln je Ort.",
   "sachanalyse": "Was Lärm ist und wie man ihn misst\n– Lärm ist Schall, der stört, belastet oder krank machen kann; ob man etwas als Lärm empfindet, hängt auch von Tätigkeit und Vorliebe ab [[kintsch 21–22]]\n– Lautstärke hängt davon ab, wie stark etwas schwingt, der Pegel wird in Dezibel angegeben [[kintsch 12, 26]]\n– 10 dB mehr empfinden wir ungefähr als doppelt so laut [[kintsch 22]]\n– In Klassenräumen wurden bei Stillarbeit etwa 50 dB gemessen, bei Gruppenarbeit 70 bis 75 dB, in Pausen drinnen öfter über 85 dB [[kintsch 23]]\nWarum Lärm schadet\n– Häufiger Lärm ab etwa 80 bis 85 dB erhöht das Risiko für Schwerhörigkeit [[iqlae]]\n– Ab etwa 120 bis 140 dB schmerzt es, solche Geräusche können das Gehör sofort schädigen [[iqlae]]\n– Abgebrochene Härchen in der Hörschnecke wachsen nicht nach; Lärm macht unkonzentriert und stresst [[kintsch 23]]\nSich schützen\n– An der Quelle: leiser drehen oder sprechen, Maschinen dämmen [[kintsch 24]]\n– Am Ohr: Abstand, Ohrstöpsel, Kapselgehörschutz [[kintsch 24]]\n– Ohren brauchen Ruhepausen, auch im Schulalltag [[kintsch 24]]",
   "lernvoraussetzungen": "Die Kinder kennen laute und leise Orte ihrer Schule, können Zahlen bis 100 vergleichen und Tabellen lesen. Das Arbeiten mit Tablets ist angebahnt.",
   "lv": {
@@ -440,7 +440,7 @@
     "tage": 14
    },
    {
-    "t": "Unterrichtszeit so legen, dass Pause, Essen und Sportunterricht erreichbar sind, mit Sport und Küche absprechen",
+    "t": "Stunde so legen, dass in den ersten 30 Minuten eine Pause im Flur liegt und in der Turnhalle Sport stattfindet, mit Sportlehrkraft absprechen",
     "tage": 7
    },
    {
@@ -467,14 +467,14 @@
       "bild": "zeichen:leise"
      },
      {
+      "v": "Klassenraum beim Gruppengespräch",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
       "v": "Flur in der Pause",
       "r": "",
       "bild": "zeichen:bewegen"
-     },
-     {
-      "v": "Speiseraum beim Essen",
-      "r": "",
-      "bild": "zeichen:essen"
      },
      {
       "v": "Turnhalle beim Sport",
@@ -497,7 +497,7 @@
       "bild": "zeichen:messen"
      },
      {
-      "v": "Alle sind still",
+      "v": "Die Messgruppe ist still",
       "r": "",
       "bild": "zeichen:leise"
      },
@@ -588,7 +588,7 @@
    "gegenwart": "Viertklässler erleben den Lärm in Pause, Speiseraum und Turnhalle täglich und sagen selbst, dass es „nervt“. Viele tragen Kopfhörer. Mit einem Messwert können sie über Lautstärke reden, statt nur über ihr Gefühl, und erleben, dass sie etwas ändern dürfen.",
    "zukunft": "Messen, einen mittleren Wert bilden, Daten in einen Plan bringen und Maßnahmen prüfen, wird in späteren Projekten zu Verkehr, Wetter oder Energie gebraucht. Das Schützen der Ohren bleibt eine Aufgabe fürs ganze Leben.",
    "struktur": "Die Lautstärke hängt davon ab, wie stark die Quelle schwingt und wie weit man entfernt ist. Die Dezibel-Skala ist nicht linear: 10 dB mehr klingt etwa doppelt so laut. Für die Gefahr zählt, wie laut und wie oft man Lärm hört. Darum gibt es drei Angriffspunkte: Quelle, Ohr und Pause.",
-   "exemplar": "Die eigene Schule steht für jeden Ort, an dem viele Menschen Geräusche machen. Die vier Orte zeigen verschiedene Ursachen: Stimmen, Schritte, Geschirr und Ball. Daran lässt sich überlegen, wo an anderen Orten Lärm entsteht.",
+   "exemplar": "Die eigene Schule steht für jeden Ort, an dem viele Menschen Geräusche machen. Die vier Messungen zeigen verschiedene Ursachen: fast nur Arbeitsgeräusche, viele Stimmen, Schritte und Rufe, Bälle in einer hallenden Halle. Daran lässt sich überlegen, wo an anderen Orten Lärm entsteht.",
    "zugang": "Die Schätzung der Rangfolge führt zum Widerspruch zwischen den Gruppen. Die Zahl aus der App klärt ihn teilweise, und dass Werte schwanken, wirft die nächste Frage auf. Die Maßnahme gibt der Messung ein Ziel.",
    "bildung": "Bildungsinhalt ist, dass Lärm eine messbare, gestaltbare Sache ist und die eigene Gesundheit mit dem Verhalten aller zusammenhängt. Die Kinder erfahren, dass sie mit Daten und Gründen Vorschläge machen können, über die Erwachsene entscheiden.",
    "reduktion": "Ausgewählt sind Dezibel als Zahl, die Verdopplungsregel, die Schwelle und drei Schutzwege. Logarithmus, Frequenzgewichtung und Dauer der Belastung bleiben weg oder werden nur genannt. App-Werte sind ungefähr, die Reihenfolge der Orte bleibt trotzdem aussagekräftig. Die Farbgrenze 60 ist eine Vereinbarung der Klasse.",
@@ -612,7 +612,7 @@
    "bs": [
     {
      "titel": "Messregeln",
-     "text": "Alle still. Gerät auf Brusthöhe. Keine Aufnahmen. Dreimal messen und die **mittlere** Zahl nehmen.",
+     "text": "Die Messgruppe ist still. Gerät auf Brusthöhe. Keine Aufnahmen. Dreimal messen und die **mittlere** Zahl nehmen.",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
@@ -628,7 +628,15 @@
        "mittlerer Wert"
       ],
       [
-       "Klassenraum",
+       "Stillarbeit",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Gruppengespräch",
        "",
        "",
        "",
@@ -637,14 +645,6 @@
       ],
       [
        "Flur",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ],
-      [
-       "Speiseraum",
        "",
        "",
        "",
@@ -672,7 +672,7 @@
      "typ": "tabelle"
     },
     {
-     "text": "**Unser Lärmplan:** Schreibt die mittlere Zahl in den Raum und färbt ihn: grün unter 60, gelb 60 bis 79, rot ab 80.",
+     "text": "**Unser Lärmplan:** Schreibt die mittlere Zahl in das Feld und färbt ihn: grün unter 60, gelb 60 bis 79, rot ab 80.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -681,11 +681,11 @@
     {
      "zellen": [
       [
-       "Klassenraum\n\n……… dB",
-       "Flur\n\n……… dB"
+       "Stillarbeit\n\n……… dB",
+       "Gruppengespräch\n\n……… dB"
       ],
       [
-       "Speiseraum\n\n……… dB",
+       "Flur\n\n……… dB",
        "Turnhalle\n\n……… dB"
       ]
      ],

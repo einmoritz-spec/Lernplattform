@@ -127,8 +127,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt 4 Punkte für 1 Sekunde, dann 13 ungeordnete.\nFragt: „Was habt ihr gesehen?“\n„Bis zu welcher Zahl sieht euer Auge ohne Zählen? Schreibt euren Tipp oben auf das Blatt.“",
-    "kinder": "Rufen nichts laut, zeigen mit den Fingern die 4.\nStaunen bei 13.\nSchreiben ihren Tipp.",
+    "lehrer": "Deckt an der Tafel 4 Punkte für 1 Sekunde auf, dann 15 ungeordnete Punkte.\nFragt: „Was habt ihr gesehen? Warum war das zweite Bild schwerer?“\n„Bis zu welcher Anzahl erkennt euer Auge Punkte ohne zu zählen? Schreibt euren Tipp oben auf das Blatt. Heute prüfen wir das.“",
+    "kinder": "Zeigen die 4 mit den Fingern, rufen nichts laut.\nSind bei 15 verschiedener Meinung.\nSchreiben ihren Tipp.",
     "medien": [
      {
       "typ": "karten",
@@ -156,8 +156,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt 8 Dreiergruppen ein und erklärt die Rollen am Material.\nMacht einmal vor: Karte zeigen, „einundzwanzig“, umdrehen.\nSagt: „Erst die ungeordneten Karten, dann die geordneten. Alle Karten einmal pro Kind, dann Rollenwechsel.“\nStellt Fragen: „Haben alle die gleiche Zeit bekommen?“",
-    "kinder": "Mischen den Stapel.\nEin Kind nennt alle neun Karten, ein Kind zeigt, ein Kind notiert Treffer je Anzahl.\nNach jeder Runde wechseln die Rollen und die Karten werden gedreht und neu gemischt.\nSchnelle Gruppen prüfen mit den Vergleichskarten.",
+    "lehrer": "Teilt 8 Dreiergruppen ein: zeigen, nennen, Striche machen.\nMacht einmal vor: Karte hochhalten, leise „einundzwanzig“ sagen, umdrehen.\nSagt: „Erst der ungeordnete Stapel, dann der geordnete. Ein Kind nennt alle Karten eines Stapels, dann wechseln die Rollen.“\nFragt an den Tischen: „Bekommen alle die gleiche Zeit? Habt ihr gemischt?“",
+    "kinder": "Mischen den Stapel.\nEin Kind nennt die Zahlen, ein Kind zeigt, ein Kind macht für jeden Treffer einen Strich.\nNach jedem Stapeldurchgang wechseln die Rollen, und es wird neu gemischt.\nSchnelle Gruppen prüfen mit den Vergleichskarten.",
     "medien": [
      {
       "typ": "karten",
@@ -189,7 +189,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die festen Rollen halten die Bedingungen gleich. Störkarten verhindern, dass man die Zahlen bloß auswendig rät.",
+    "kommentar": "Die festen Rollen halten die Bedingungen für alle Karten gleich. Störkarten verhindern, dass ein Kind die bekannten Anzahlen bloß durch Ausschließen errät.",
     "auftrag": [
      "14 Minuten",
      "Testet, welche Anzahlen ihr auf einen Blick seht.",
@@ -202,11 +202,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Nur die Karten 3, 5, 7 und 9. Die Karten 12 und 16 liegen als Störkarten mit im Stapel und werden nicht eingetragen."
+      "t": "Nutzt aus beiden Stapeln nur 3, 5, 7 und 9. Die Karten 12 und 16 liegen als Störkarten dabei und werden nicht eingetragen."
      },
      {
       "n": "Erweitert",
-      "t": "Alle Karten 3 bis 20 mit den Störkarten 11 und 18. Danach Würfelbilder, Fünferreihen und Zehnerfeld zur 12 vergleichen."
+      "t": "Nutzt die Karten 3 bis 20 mit den Störkarten 11 und 18. Danach vergleicht die Gruppe Würfelbilder, Fünferreihen und Zehnerfelder zur 12."
      }
     ]
    },
@@ -223,8 +223,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt am Raster: „Jedes Kästchen ist ein Treffer. Links blau für ungeordnet, rechts rot für geordnet.“\nHilft beim Übertragen und fragt: „Wo ist die blaue Säule zum ersten Mal niedrig?“",
-    "kinder": "Übertragen die Zahlen und malen die Kästchen aus.\nVergleichen die Säulen und suchen die Stelle, an der es bricht.\nSchreiben den Satz unter das Raster.",
+    "lehrer": "Zeigt am Raster: „Jedes Kästchen ist ein Treffer. Teilt jede Spalte in zwei Hälften: links blau für ungeordnet, rechts rot für geordnet.“\nFragt: „Wo ist die blaue Säule zum ersten Mal niedriger? Und die rote?“",
+    "kinder": "Übertragen die Striche und malen die Kästchen von unten aus.\nVergleichen die Säulen und suchen die Anzahl, ab der sie sich unterscheiden.\nSchreiben den Satz unter das Raster.",
     "medien": [
      {
       "typ": "blatt",
@@ -271,8 +271,8 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Warum seht ihr die 16 im Feld so schnell?“ Sammelt „10, 5 und 1“.\nSagt: „Legt eine 17, die man in 1 Sekunde erkennt. Testet sie bei der Nachbargruppe, gemischt mit zwei eurer Karten.“\nBittet jede Gruppe um eine Regel auf dem Plakat.",
-    "kinder": "Zeigen an der 16 die Zehnerreihe, die Fünfergruppe und den Rest.\nEntwerfen die 17, mischen sie mit anderen Karten und testen.\nNotieren, wie viele Kinder richtig lagen, und schreiben ihre Regel.",
+    "lehrer": "Fragt: „Warum seht ihr die 16 im Feld so schnell?“ Sammelt „10, 5 und 1“.\nSagt: „Legt eine 17, die man in 1 Sekunde erkennt, und zeichnet sie groß auf ein Blatt. Testet sie bei der Nachbargruppe, gemischt mit zwei eurer Karten.“\nBittet jede Gruppe um eine Regel auf dem Plakat: „Eine gute Blitzkarte …“",
+    "kinder": "Zeigen an der 16 die Zehnerreihe, die Fünfergruppe und den Rest.\nLegen die 17 mit Plättchen, zeichnen sie ab und testen sie.\nNotieren, wie viele der drei Kinder richtig lagen, und schreiben ihre Regel.",
     "medien": [
      {
       "typ": "karten",
@@ -289,7 +289,7 @@
      "10 Minuten",
      "Erfindet eine gute 17 und testet sie.",
      "Dreiergruppe, Test mit der Nachbargruppe",
-     "Fünfer und Zehner als Idee",
+     "Denkt an Fünfer und Zehner",
      "Fertig, wenn Regel und Testergebnis auf dem Plakat stehen.",
      "Testergebnis der Nachbargruppe",
      "Plakat"
@@ -321,8 +321,8 @@
      3,
      4
     ],
-    "lehrer": "Hängt zwei Diagramme nebeneinander: „Was ist bei allen gleich? Was ist anders?“\n„Wo war euer Tipp?“\n„Haben alle die gleiche Zeit bekommen? Was wäre unfair?“\nDaumen: „Ich kann erklären, warum geordnete Punkte schneller gehen.“",
-    "kinder": "Vergleichen die Diagramme.\nSagen: „Mein Tipp war 10, ungeordnet ging nur bis 6.“\nNennen Fehlerquellen: „Er hat länger gezeigt.“ „Ich habe die Karte schon gekannt.“\nZeigen mit dem Daumen.",
+    "lehrer": "Hängt zwei Diagramme nebeneinander: „Was ist bei beiden gleich? Was ist anders?“\n„Wo lag euer Tipp?“\n„Haben alle die gleiche Zeit bekommen? Was wäre unfair?“\nDaumenprobe: „Ich kann erklären, warum geordnete Punkte schneller zu erkennen sind.“",
+    "kinder": "Vergleichen die Diagramme.\nSagen zum Beispiel: „Mein Tipp war 10, ungeordnet ging es nur bis 6.“\nNennen Fehlerquellen: „Er hat länger gezeigt.“ „Ich kannte die Karte schon.“\nZeigen mit dem Daumen und erklären mit „weil“.",
     "medien": [
      {
       "typ": "blatt",
@@ -337,9 +337,9 @@
     "kommentar": "Die Frage nach fairen Bedingungen zeigt, wie weit die eigenen Daten tragen. Unterschiede zwischen Gruppen sind erlaubt."
    }
   ],
-  "material": "24 Arbeitsblätter (je Kind eines, die Gruppe trägt in eines ein)\nJe Gruppe: blaue und rote Stifte, 1 Blatt A4 für die 17, 1 Plakat A3, 20 Plättchen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Anzahlen werden nicht geübt, das Sehen wird untersucht. Ordnung macht den Unterschied.\n– Daten aus 9 Karten je Kind sind klein. Unterschiede zwischen Gruppen werden besprochen, nicht geglättet.\nDifferenzierung\n– Basis: bis 10. Erweitert: bis 20, dazu Würfelbilder und Fünferreihen.\n– Alle nennen, zeigen und notieren.\nWenn die Zeit knapp wird\n– Die 17 nur beschreiben, ohne Test.\nFrüh fertig\n– Eine zweite Anzahl (13 oder 19) geschickt ordnen.",
-  "sachanalyse": "Auf einen Blick\n– Anzahlen bis etwa 4 oder 5 werden bei Schulanfängern meist auf einen Blick erkannt, man spricht von simultaner Zahlauffassung [[pkarsv 22]]\n– Bei größeren Mengen hilft das Zerlegen in Untergruppen, die man im Kopf wieder zusammensetzt [[pkarsv 22]]\nWas die Ordnung bringt\n– Eine Fünfer- und Zehnerstruktur im Material unterstützt diese Erfassung [[pkarsv 22]]\n– Auch Würfelbilder und andere Gliederungen helfen beim Erfassen auf den zweiten Blick [[pkazsh 1]]\n– Wer Anzahlen in Gruppen gut bestimmt, kann später sicherer rechnen [[pkarsv 22]]\n– Das Beschreiben des Gesehenen hilft, die Menge im Kopf nachzubauen [[pkazwf pkazwf:1]]\n– Ein Ziel ist, Strukturen in Zahldarstellungen zu entdecken, zu beschreiben und zu nutzen [[pkaw20ss]]",
+  "material": "24 Arbeitsblätter\nJe Gruppe: blaue und rote Stifte, 20 Plättchen, 1 Blatt A4 für die 17, 1 Plakat A3\nTimer",
+  "notizen": "Plan B\n– Wird es knapp, wird die 17 nur gezeichnet und begründet, ohne Test.\n– Ist es im Raum zu unruhig, zeigt die Lehrkraft die Karten groß und alle Kinder notieren verdeckt.\nErwartete Ergebnisse\n– Ungeordnet sinken die Treffer meist zwischen 5 und 9 Punkten, geordnet später. Abweichungen sind möglich und werden besprochen.\n– Gute Regeln: erst volle Zehner und Fünfer, gleiche Abstände, deutliche Lücke zwischen den Gruppen.\nOrganisation\n– Acht Dreiergruppen. Jede Gruppe trägt in ein gemeinsames Blatt ein, die anderen Blätter nehmen die Kinder danach für ihren Satz.\n– Karten so halten, dass nur das nennende Kind die Punkte sieht.\n– Bei Sehschwäche Brille bereitlegen lassen, niemand wird mit anderen verglichen.",
+  "sachanalyse": "Auf einen Blick\n– Anzahlen bis etwa 4 oder 5 werden bei Schulanfängern meist auf einen Blick erkannt, man spricht von simultaner Zahlauffassung [[pkarsv 22]]\n– Bei größeren Mengen hilft das Zerlegen in Untergruppen, die man im Kopf wieder zusammensetzt [[pkarsv 22]]\n– Nicht zählende Rechenstrategien sind schneller und weniger fehleranfällig als das Zählen [[pkazlh 1]]\nWas die Ordnung bringt\n– Eine Fünfer- und Zehnerstruktur im Material unterstützt diese Erfassung [[pkarsv 22]]\n– Auch Würfelbilder und andere Gliederungen helfen beim Erfassen auf den zweiten Blick [[pkazsh 1]]\n– Wer Anzahlen in Gruppen gut bestimmt, kann später sicherer rechnen [[pkarsv 22]]\n– Das Beschreiben des Gesehenen hilft, die Menge im Kopf nachzubauen [[pkazwf pkazwf:1]]\n– Ein Ziel ist, Strukturen in Zahldarstellungen zu entdecken, zu beschreiben und zu nutzen [[pkaw20ss]]",
   "lernvoraussetzungen": "Die Kinder kennen das Zwanzigerfeld, führen Strichlisten und lesen einfache Säulendiagramme. Sie arbeiten in Dreiergruppen mit festen Rollen.",
   "lv": {
    "vw": [
@@ -401,7 +401,11 @@
   },
   "vorher": [
    {
-    "t": "Blitzkarten drucken, schneiden und je Gruppe in zwei Stapel sortieren, Zahl auf der Rückseite prüfen",
+    "t": "Versuch mit einem Kind ausprobieren: Bis zu welcher Anzahl gelingen ungeordnete Punkte bei 1 Sekunde?",
+    "tage": 3
+   },
+   {
+    "t": "Blitzkarten auf festes Papier drucken, schneiden und je Gruppe in zwei Stapel sortieren",
     "tage": 2
    },
    {
@@ -409,11 +413,7 @@
     "tage": 1
    },
    {
-    "t": "Versuch mit einem Kind ausprobieren: Ab welcher Anzahl wird es ungeordnet schwer?",
-    "tage": 3
-   },
-   {
-    "t": "Einstiegspunkte an die Tafel malen und abdecken",
+    "t": "4 und 15 Punkte an die Tafel malen und abdecken",
     "tage": 0
    }
   ],
@@ -422,7 +422,7 @@
     "id": "k1",
     "name": "Blitzkarten ungeordnet",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "",
     "saetze": 8,
     "liste": [
@@ -477,7 +477,7 @@
     "id": "k2",
     "name": "Blitzkarten geordnet",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "",
     "saetze": 8,
     "liste": [
@@ -550,7 +550,7 @@
      {
       "v": "Zehnerfeld",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='9' cy='27' r='3.4'/><circle cx='17' cy='27' r='3.4'/><circle cx='25' cy='27' r='3.4'/><circle cx='33' cy='27' r='3.4'/><circle cx='41' cy='27' r='3.4'/><circle cx='55' cy='27' r='3.4'/><circle cx='63' cy='27' r='3.4'/><circle cx='71' cy='27' r='3.4'/><circle cx='79' cy='27' r='3.4'/><circle cx='87' cy='27' r='3.4'/><circle cx='9' cy='37' r='3.4'/><circle cx='17' cy='37' r='3.4'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 206 46'><g fill='none' stroke='black' stroke-width='1.5'><rect x='2' y='2' width='20' height='21'/><rect x='22' y='2' width='20' height='21'/><rect x='42' y='2' width='20' height='21'/><rect x='62' y='2' width='20' height='21'/><rect x='82' y='2' width='20' height='21'/><rect x='104' y='2' width='20' height='21'/><rect x='124' y='2' width='20' height='21'/><rect x='144' y='2' width='20' height='21'/><rect x='164' y='2' width='20' height='21'/><rect x='184' y='2' width='20' height='21'/><rect x='2' y='23' width='20' height='21'/><rect x='22' y='23' width='20' height='21'/><rect x='42' y='23' width='20' height='21'/><rect x='62' y='23' width='20' height='21'/><rect x='82' y='23' width='20' height='21'/><rect x='104' y='23' width='20' height='21'/><rect x='124' y='23' width='20' height='21'/><rect x='144' y='23' width='20' height='21'/><rect x='164' y='23' width='20' height='21'/><rect x='184' y='23' width='20' height='21'/></g><g fill='%231e2633'><circle cx='12' cy='12.5' r='7.5'/><circle cx='32' cy='12.5' r='7.5'/><circle cx='52' cy='12.5' r='7.5'/><circle cx='72' cy='12.5' r='7.5'/><circle cx='92' cy='12.5' r='7.5'/><circle cx='114' cy='12.5' r='7.5'/><circle cx='134' cy='12.5' r='7.5'/><circle cx='154' cy='12.5' r='7.5'/><circle cx='174' cy='12.5' r='7.5'/><circle cx='194' cy='12.5' r='7.5'/><circle cx='12' cy='33.5' r='7.5'/><circle cx='32' cy='33.5' r='7.5'/></g></svg>"
      }
     ]
    },
@@ -573,7 +573,7 @@
       "bild": "zeichen:sprechen"
      },
      {
-      "v": "Striche machen: Nur auf das Blatt schauen. Treffer ankreuzen. Störkarten zählen nicht.",
+      "v": "Striche machen: Auf die Rückseite schauen. Für jeden Treffer ein Strich. Störkarten zählen nicht.",
       "r": "",
       "bild": "zeichen:schreiben"
      }
@@ -583,7 +583,7 @@
     "id": "k6",
     "name": "Einstiegsbilder und Lösungen",
     "art": "text",
-    "text": "Einstieg: erst 4 Punkte, dann 13 ungeordnete Punkte je 1 Sekunde zeigen (groß an die Tafel malen und bis zum Zeigen abdecken).\n\nErwartbar: Ungeordnet gelingt 3 meist sicher, ab etwa 7 wird es unsicher. Geordnet gelingen auch 16 und 20 oft. Die Ergebnisse gelten nur für diesen Versuch.\n\n16 gesehen als 10 + 5 + 1. 20 als zwei volle Zehner."
+    "text": "Einstieg: erst 4 Punkte, dann 15 ungeordnete Punkte je 1 Sekunde zeigen (groß an die Tafel malen und bis zum Zeigen abdecken).\n\nErwartbar: Ungeordnet gelingen 3 und 5 meist, ab etwa 7 wird es unsicher. Geordnet gelingen auch größere Anzahlen oft. Die Ergebnisse gelten nur für diesen Versuch.\n\n16 gesehen als 10 + 5 + 1. 20 als zwei volle Zehner."
    }
   ],
   "ziele": [
@@ -591,7 +591,43 @@
    "Der Schüler kann mit den Ergebnissen der Gruppe übersichtlich beide Versuchsreihen als Säulen darstellen.",
    "Der Schüler kann am Diagramm begründet die Wirkung der Fünfer- und Zehnerordnung erklären.",
    "Der Schüler kann für eine neue Blitzkarte überprüfbar eine Gestaltungsregel entwickeln."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Aus acht Gruppen wird ein Ergebnis",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Tafelbild entwickeln",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt eine Tabelle mit den Spalten „ungeordnet“ und „geordnet“ für die Anzahlen 7 und 9 an die Tafel. Fragt jede Gruppe nach ihren Treffern.\n„Wie viele Versuche waren es zusammen? Traut ihr dem Klassenergebnis mehr als eurem eigenen? Warum?“",
+   "kinder": "Melden ihre Treffer, addieren sie und vergleichen mit 24 Versuchen.\nSagen zum Beispiel: „Ein Fehler in unserer Gruppe fällt bei allen zusammen kaum auf.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel und die acht ausgefüllten Blätter"
+    }
+   ],
+   "kommentar": "Die Kinder sehen, dass mehr Versuche Zufälle ausgleichen. 7 und 9 haben alle Gruppen geprüft, auch die mit dem kleinen Kartensatz. Lohnt sich, wenn die Gruppen die 17 zügig getestet haben."
+  },
+  "dida": {
+   "exemplar": "Der Sehversuch steht für den Weg von der Behauptung zum Beleg: vermuten, unter gleichen Bedingungen messen, darstellen, deuten. Inhaltlich zeigt er an Punktmustern, was eine Ordnung für das Erfassen von Mengen leistet.",
+   "gegenwart": "Viertklässler schätzen täglich Mengen, lesen Spielwürfel auf einen Blick und testen gern, wer schneller ist. Dass das eigene Auge bei verstreuten Punkten an eine Grenze stößt, haben sie so noch nicht an sich selbst geprüft.",
+   "zukunft": "Säulen zum Vergleich zweier Reihen brauchen die Kinder in Sachfächern und in der weiterführenden Schule. Die Frage nach fairen Bedingungen ist der Anfang davon, Daten zu beurteilen. Und die Gliederung in Zehner trägt auch die großen Zahlen.",
+   "struktur": "Zwei Größen stehen sich gegenüber: die Anzahl der Punkte und ihre Anordnung. Die Blickzeit bleibt gleich, damit ein Unterschied der Treffer nicht an ihr liegt. Mit wachsender Anzahl sinken die Treffer ungeordnet voraussichtlich früher als geordnet.",
+   "zugang": "Der eigene Tipp macht aus der Untersuchung eine persönliche Wette. Die Kinder sind zugleich Versuchspersonen und Forschende, die Ergebnisse stammen von ihnen selbst. Schon der Einstieg mit 4 und 15 Punkten lässt die Grenze spüren.",
+   "reduktion": "Verglichen werden nur zwei Anordnungen bei etwa 1 Sekunde Blickzeit. Messungen der Zeit, Mittelwerte und Augenbewegungen bleiben weg. Drei Treffer je Spalte sind wenig, deshalb heißt es „bei uns in diesem Versuch“ und nicht „bei allen Menschen“.",
+   "methodik": "Der ungeordnete Stapel kommt zuerst, damit die Kinder die Grenze erleben, bevor die Ordnung hilft. Dadurch könnte Übung die zweite Reihe begünstigen, was in der Reflexion offen angesprochen werden kann. Die eigene 17 kommt erst nach dem Diagramm, weil die Regel aus dem Befund folgen soll.",
+   "diff": "Alle zeigen, nennen, notieren und gestalten. Basis prüft 3 bis 9 und legt die 17 mit Plättchen nach Vorbild des Feldes. Erweitert prüft bis 20, vergleicht drei Ordnungen zur 12 und entwirft zwei Karten. Bricht in einer Gruppe das Nennen schon bei 7 geordneten Punkten ab, verlängert die Lehrkraft für alle Karten die Zeit.",
+   "schwierig": "Die Kinder zeigen unterschiedlich lange: immer „einundzwanzig“ mitsprechen lassen. Sie zählen die Punkte nachträglich aus der Erinnerung: die erste Antwort zählt. Das Diagramm zeigt keinen Unterschied: nicht korrigieren, sondern nach Ursachen suchen und mit den anderen Gruppen vergleichen."
+  }
  },
  "blaetter": [
   {
@@ -654,11 +690,11 @@
      "sp": 8,
      "kopf": true,
      "kopfSp": true,
-     "zh": 12
+     "zh": 14
     },
     {
      "typ": "text",
-     "text": "**Unser Diagramm:** links blau ungeordnet, rechts rot geordnet."
+     "text": "**Unser Diagramm:** Je Spalte links blau (ungeordnet), rechts rot (geordnet)."
     },
     {
      "typ": "tabelle",
@@ -708,7 +744,7 @@
      "sp": 8,
      "kopf": true,
      "kopfSp": true,
-     "zh": 14
+     "zh": 18
     },
     {
      "typ": "aufgabe",

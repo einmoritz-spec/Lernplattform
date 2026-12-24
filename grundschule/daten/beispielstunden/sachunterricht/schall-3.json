@@ -139,8 +139,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt die Uhr an ein Ende der ruhigen Halle und klebt 12 Bahnen mit Anfangsstrich am anderen Ende.\nTeilt die Paare: A hört, B legt die Klammer. Sagt: „Geh ganz langsam. Wenn du das Ticken hörst, bleib stehen. Schau nur auf den Boden und entscheide selbst.“\nLässt die erste Hälfte gehen, danach die zweite. Alle anderen sitzen still am Rand.\nLegt die Klammern nicht um, sondern lässt sie liegen.",
-    "kinder": "Kinder A gehen auf Socken oder leise langsam los und bleiben stehen.\nKinder B legen eine rote Klammer vor die Füße und setzen sich wieder.\nDann gehen die Kinder B und die Kinder A legen die rote Klammer.",
+    "lehrer": "Stellt die Uhr auf einen Stuhl in die Mitte einer langen Hallenwand. Klebt 12 Bahnen, die wie Sonnenstrahlen im Halbkreis auf die Uhr zulaufen, jede mit einem Anfangsstrich 8 Meter vor der Uhr.\nTeilt die Paare: A hört, B legt die Klammer. Sagt: „Geh ganz langsam. Wenn du das Ticken hörst, bleib stehen. Schau nur auf den Boden und entscheide selbst.“\nLässt zuerst alle Kinder A gehen, danach alle Kinder B. Die anderen sitzen still hinter den Anfangsstrichen.\nDie Klammern bleiben liegen.",
+    "kinder": "Kinder A gehen leise und langsam auf ihrer Bahn los und bleiben stehen.\nKinder B legen eine rote Klammer vor die Füße und setzen sich wieder.\nDann gehen die Kinder B, und die Kinder A legen ihre rote Klammer.",
     "medien": [
      {
       "typ": "karten",
@@ -152,7 +152,7 @@
       "name": "12 Bahnen aus Klebeband, 24 rote Wäscheklammern"
      }
     ],
-    "kommentar": "Alle Kinder auf ihrer Bahn hören dieselbe Uhr unter gleichen Bedingungen. Die Klammer macht aus dem Gehörten eine sichtbare Stelle am Boden.",
+    "kommentar": "Alle Bahnen sind gleich weit von der Uhr entfernt, und jedes Kind vergleicht nur seine eigenen Klammern. Die Klammer macht aus dem Gehörten eine sichtbare Stelle am Boden.",
     "auftrag": [
      "9 Minuten",
      "Geh leise auf die Uhr zu und bleib stehen, wenn du sie hörst.",
@@ -297,7 +297,7 @@
     "kommentar": "Der Blick auf 24 Klammerpaare macht aus vielen Einzelversuchen ein Ergebnis. Abweichungen dürfen stehen bleiben und werden als Anlass zum Wiederholen genommen."
    }
   ],
-  "material": "1 laut tickende mechanische Küchenuhr, 1 Stuhl, Klebeband für 12 Bahnen, je 24 rote und blaue Wäscheklammern, Tonpapier für 48 große und 24 kleine Zuschnitte, Klebestreifen, 12 Stifte\nFür die Reserve: je Paar 2 Stifte",
+  "material": "1 laut tickende mechanische Küchenuhr, 1 Stuhl, Klebeband für 12 Bahnen, je 24 rote und blaue Wäscheklammern, Tonpapier für 48 große und 24 kleine Zuschnitte, Klebestreifen, 24 Stifte\nFür die Reserve: die Stifte der Paare",
   "notizen": "Plan B\n– Keine Halle frei: zwei Gruppen nacheinander im Flur, die andere baut schon.\n– Uhr zu leise: ein Metronom oder eine lautere Uhr, Halbkreis kleiner.\nErwartetes Ergebnis\n– Die meisten blauen Klammern liegen weiter von der Uhr als die roten. Einzelne Ausnahmen entstehen durch Geräusche.\nSicherheit\n– Trichter nur ans Ohr halten, nie in den Gehörgang stecken.\n– Nicht in Trichter rufen oder pfeifen, auch nicht zum Spaß.\n– Langsam gehen, Blick nach vorn, keine Stolperkanten in der Bahn.\n– Kinder mit Hörgerät oder Ohrenschmerzen entscheiden selbst und dürfen Klammern legen und zählen, sie bauen und vergleichen mit.",
   "sachanalyse": "Wie das Ohr Schall auffängt\n– Die Ohrmuschel fängt den Schall wie ein Trichter auf, der Gehörgang leitet ihn weiter [[kintsch 16]]\n– Zum Außenohr gehören Ohrmuschel, Gehörgang und Trommelfell [[kintsch 15]]\n– Das Trommelfell schwingt mit, die Gehörknöchelchen geben die Schwingung weiter [[kintsch 16]]\n– Schallwellen breiten sich kugelförmig nach allen Seiten aus [[kintsch 18–19]]\nHören bei Menschen und Tieren\n– Elefanten hören tiefere, Hunde, Delfine und Fledermäuse viel höhere Töne als wir [[kintsch 27]]\nOhren schützen\n– Abgebrochene Härchen in der Hörschnecke wachsen nicht nach [[kintsch 23]]\n– Am Ohr schützen Abstand, Ohrstöpsel und Kapselgehörschutz [[kintsch 24]]\nWas Kinder mitbringen\n– Vor allem jüngere Kinder meinen, man höre, weil ein Ton ins Ohr kommt, wissen aber wenig über den Bau des Ohres [[boeschl18 128]]",
   "lernvoraussetzungen": "Die Kinder können still sein, langsam gehen und auf ein Zeichen stehen bleiben. Kleben mit Klebestreifen gelingt zu zweit. Lesen ist nicht nötig.",
@@ -365,7 +365,7 @@
   ],
   "vorher": [
    {
-    "t": "Turnhalle oder Aula (mindestens 8 m freie Länge) für die ganze Stunde reservieren, sonst einen ruhigen langen Flur",
+    "t": "Turnhalle oder Aula (etwa 16 mal 8 Meter frei) für die ganze Stunde reservieren, sonst einen ruhigen langen Flur",
     "tage": 7
    },
    {

@@ -183,7 +183,7 @@
      1,
      2
     ],
-    "lehrer": "Führt mit der Begleitperson die Klasse zum Platz und zeigt die Grenzen mit Kreide oder Hütchen.\nLässt die Gruppen ihren Standpunkt suchen, je drei Gruppen bei einer Begleitperson.\nFragt: „Passt der Turm zum Giebel? Einen Schritt nach links, was ändert sich?“\nVergleicht mit den beiden Gruppen mit gleichem Foto die Standpunkte.\nAchtet darauf, dass keine Personen auf die neuen Bilder kommen.",
+    "lehrer": "Führt mit der Begleitperson die Klasse zum Platz und zeigt die Grenzen mit Kreide oder Hütchen.\nLässt die Gruppen ihren Standpunkt suchen. Zu zweit teilen sich die Erwachsenen den Platz auf, so dass jede Gruppe im Blick bleibt.\nFragt: „Passt der Turm zum Giebel? Einen Schritt nach links, was ändert sich?“\nVergleicht mit den beiden Gruppen mit gleichem Foto die Standpunkte.\nAchtet darauf, dass keine Personen auf die neuen Bilder kommen.",
     "kinder": "Halten das alte Foto hoch und bewegen sich, bis die Zeichen wieder gleich liegen.\nDie Kamerarolle fotografiert, die anderen prüfen das Bild auf dem Tablet.\nMarkieren auf dem Klemmbrett, wo sie standen.\nKreisen auf der Fotokopie ein, was noch da ist (grün) und was fehlt (rot).\nDie Gruppen mit gleichem Foto zeigen sich ihre Standpunkte.",
     "medien": [
      {
@@ -408,7 +408,7 @@
     "tage": 28
    },
    {
-    "t": "Die drei Standpunkte selbst ablaufen: Jeder muss gefahrlos, abseits der Fahrbahn und in höchstens 5 Minuten erreichbar sein",
+    "t": "Die drei Standpunkte selbst ablaufen: Alle liegen auf einem Platz in Sichtweite zueinander, abseits der Fahrbahn und in höchstens 5 Minuten erreichbar",
     "tage": 7
    },
    {
@@ -662,7 +662,7 @@
      "anw": "★ Wähle eine Veränderung. Ich sehe …  Ich vermute …",
      "loesung": "Beispiel: Ich sehe, dass dort heute ein Parkplatz ist. Ich vermute, dass man mehr Platz für Autos brauchte.",
      "niveau": 0,
-     "z": 5,
+     "z": 7,
      "lin": "4"
     },
     {
@@ -670,7 +670,7 @@
      "anw": "Meine Frage, die das Foto nicht beantwortet:",
      "loesung": "Beispiel: Wann wurde der Parkplatz gebaut?",
      "niveau": 0,
-     "z": 3,
+     "z": 4,
      "lin": "4"
     },
     {
@@ -686,7 +686,7 @@
      "anw": "★★ Nenne einen zweiten Weg. Was kann er wissen, was der erste nicht weiß?",
      "loesung": "Beispiel: In der Chronik steht das Baujahr. Die Nachbarin weiß, wie es sich dort anfühlte.",
      "niveau": 0,
-     "z": 4,
+     "z": 6,
      "lin": "4"
     }
    ]

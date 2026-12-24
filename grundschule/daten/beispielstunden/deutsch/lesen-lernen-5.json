@@ -6,16 +6,16 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Den eigenen Leseweg an bekannten und unbekannten Wörtern untersuchen und Leseziele ableiten",
+  "grobziel": "Bekannte und erfundene Wörter im Selbstversuch vergleichen und den Nutzen des Sichtwortschatzes erklären",
   "grobMeta": {
    "th": [
-    "selbst",
+    "sach",
     "methode"
    ],
    "kb": "Lesen",
    "quelle": {
     "id": "th26-d-14",
-    "t": "ihre Lesefortschritte erkennen"
+    "t": "den Sichtwortschatz ausbauen und nutzen"
    }
   },
   "grobziel2": "Eigene Beobachtungen und Vermutungen zum Lesen verständlich vortragen",
@@ -67,8 +67,8 @@
     "kb": "Lesen",
     "diff": {
      "an": true,
-     "basis": "mit den Listen zu fünf Wörtern",
-     "erw": "mit den Listen zu zehn Wörtern und einer selbst geplanten dritten Liste"
+     "basis": "mit den Listen A und B, die Zeiten werden gemeinsam abgelesen",
+     "erw": "mit den Listen A und B und einer selbst geplanten dritten Liste"
     }
    },
    {
@@ -156,7 +156,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Schreibt „Schule, Hund, Apfel“ und „Schalu, Nuhd, Ofpel“ an die Tafel.\nFragt: „Welche Liste lest ihr schneller? Warum glaubt ihr das?“\nLässt die Vermutung auf das Blatt schreiben, bevor gesprochen wird.\nErklärt die Regel: „Die Zeiten gehören euch. Wir vergleichen keine Kinder, nur eure beiden Listen.“",
+    "lehrer": "Schreibt „Hose, Brot, Feder“ und „Hosu, Brop, Fedal“ an die Tafel.\nFragt: „Welche Art Liste lest ihr wohl schneller? Warum glaubt ihr das?“\nLässt die Vermutung auf das Blatt schreiben, bevor gesprochen wird.\nSagt: „Die Zeiten gehören euch. Wir vergleichen keine Kinder, nur eure beiden Listen.“",
     "kinder": "Kreuzen an und schreiben einen Grund.\nNennen Vermutungen: „Schule kenne ich“, „Schalu gibt es nicht“.\nStimmen der Regel zu.",
     "medien": [
      {
@@ -185,18 +185,18 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt an einem Kind: Karte verdeckt, „Los“, umdrehen, laut lesen, beim letzten Wort „Stopp“.\nSagt: „Drei Durchgänge: erst A dann B, dann B dann A, dann wieder A dann B. Dann tauscht ihr.“\nGeht herum, achtet auf deutliches Lesen: Ein ausgelassenes Wort wird nachgelesen.\nRuft nach 10 Minuten: „Letzter Durchgang.“",
-    "kinder": "Stoppen und lesen abwechselnd.\nTragen die Sekunden in die Tabelle ein.\nLachen über Stolperer bei den Unsinnswörtern, lesen dann weiter.\nPlanen als Schnelle eine dritte Liste und vermuten vorher.",
+    "lehrer": "Zeigt an einem Kind: Karte verdeckt, „Los“, umdrehen, laut lesen, beim letzten Wort „Stopp“.\nSagt: „Kind 1 liest die Karten mit der 1, Kind 2 die Karten mit der 2. Drei Durchgänge: erst A dann B, dann B dann A, dann wieder A dann B. Dann tauscht ihr.“\nGeht herum, achtet auf deutliches Lesen: Ein ausgelassenes Wort wird nachgelesen.\nRuft nach 10 Minuten: „Letzter Durchgang.“",
+    "kinder": "Sehen beim Vormachen zu.\nStoppen und lesen nach Plan.\nTragen die Sekunden in die Tabelle des lesenden Kindes ein.\nLachen über Stolperer bei den Unsinnswörtern und lesen dann weiter.\nPlanen als Schnelle eine dritte Liste und vermuten vorher.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Liste A: bekannte Wörter"
+      "name": "Listen für Kind 1"
      },
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Liste B: Unsinnswörter"
+      "name": "Listen für Kind 2"
      },
      {
       "typ": "blatt",
@@ -205,14 +205,14 @@
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Stoppuhr"
+      "name": "Timer"
      },
      {
       "typ": "frei",
       "name": "12 Stoppuhren"
      }
     ],
-    "kommentar": "Die wechselnde Reihenfolge verteilt die Übung auf beide Listen. Drei Durchgänge zeigen, ob eine Liste durch Wiederholen schneller wird.",
+    "kommentar": "Die wechselnde Reihenfolge verteilt die Übung auf beide Listen. Jedes Kind hat eigene Wörter, weil das stoppende Kind sonst die Unsinnswörter schon dreimal gehört hätte, bevor es selbst liest.",
     "kommentarAp": "Die feste Aufgabenteilung aus Lesen und Stoppen gibt beiden Kindern eine Rolle. Zeiten bleiben im Paar.",
     "auftrag": [
      "12 Minuten",
@@ -226,11 +226,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Listen mit fünf Wörtern (Basiskarten). Zeiten ablesen und eintragen."
+      "t": "Messen mit den Listen A und B je drei Durchgänge und tragen die ganzen Sekunden ein."
      },
      {
       "n": "Erweitert",
-      "t": "Listen mit zehn Wörtern. Danach eine eigene Liste C planen (spiegelverkehrt oder gemischt GroSS und klein), vorher begründet vermuten und messen."
+      "t": "Messen ebenso, planen dann eine eigene Liste C (spiegelverkehrt oder GroSS und klein gemischt), vermuten begründet und messen."
      }
     ]
    },
@@ -299,7 +299,7 @@
    }
   ],
   "material": "12 Stoppuhren (oder Uhr mit Sekundenzeiger)\nJe Kind 1 Forscherblatt\nJe Kind 1 kleiner Zettel für das Leseziel\nPlakatpapier, dicke Stifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bekannte Wörter erkennt man auf einen Blick, unbekannte erliest man. Wiederholung macht aus neuen Wörtern bekannte.\n– Ein Versuch mit je zwei Kindern ist kein Beweis für alle. So auch mit den Kindern besprechen.\n– Die Unsinnsliste hat so viele Silben wie die bekannte Liste, damit der Vergleich fair ist.\nDatenschutz und Schonung\n– Lesezeiten bleiben im Paar. Nicht an die Tafel schreiben, keine Rangfolge.\n– Wer nicht stoppen lassen möchte, misst nur bei anderen.\nDifferenzierung\n– Basis: kurze Listen mit fünf Wörtern. Erweitert: lange Listen und eigene Liste C.\nWenn die Zeit knapp wird\n– Nur zwei Durchgänge. Die Auswertung als Gespräch ohne Plakat.\nWenn die Zeiten nicht abweichen\n– Dann über Messfehler und den Wiederholungseffekt sprechen. Das ist ein echtes Ergebnis.",
+  "notizen": "Plan B\n– Wird die Zeit knapp, gibt es nur zwei Durchgänge und die Auswertung ohne Plakat.\n– Fehlen Stoppuhren, liest ein Kind, das andere zählt gleichmäßig mit den Fingern.\nErwartete Ergebnisse\n– Meist ist Liste A schneller als Liste B, und beim dritten Durchgang werden beide etwas schneller.\n– Bleiben die Zeiten gleich, ist das ein Ergebnis: Dann über Messfehler sprechen.\nOrganisation\n– Lesezeiten bleiben im Paar. Nicht an die Tafel schreiben, keine Rangfolge.\n– Die Unsinnslisten haben so viele Silben wie die bekannten Listen. So ist der Vergleich fair.",
   "sachanalyse": "Zwei Wege zum Wort\n– Ein Wort wird entweder erlesen oder als Sichtwort direkt erkannt [[scheer06 515]]\n– Geübte Leser erkennen häufige Wörter sofort und erlesen andere über die Laute [[scheer06 515]]\n– Häufige Wörter wandern durch Wiederholung in den Sichtwortschatz [[scheer06 521]]\n– Wie oft ein Wort begegnet, entscheidet darüber, ob es zum Sichtwort wird [[scheer06 521]]\nWie sich Lesen entwickelt\n– Schnelles Worterkennen bringt das Verstehen beim Lesen in die Nähe des Zuhörens [[scheer06 523]]\n– Das Modell von Frith unterscheidet logografisches, alphabetisches und orthografisches Lesen [[scheer06 517]]\n– Die Stufen lösen sich nicht sauber ab, sie zeigen, was gerade überwiegt [[scheer17 77]]\nÜben\n– Kleine häufige Wörter lassen sich als Blitzwörter trainieren [[forster 108]]",
   "lernvoraussetzungen": "Die Kinder lesen flüssig, gehen mit einer Stoppuhr um und tragen Werte in eine Tabelle ein. Sie können eine Vermutung aufschreiben.",
   "lv": {
@@ -365,7 +365,7 @@
     "tage": 3
    },
    {
-    "t": "Forscherblätter kopieren, Listenkarten drucken und schneiden",
+    "t": "Forscherblätter kopieren, Listen- und Zielkarten drucken und schneiden",
     "tage": 1
    },
    {
@@ -376,19 +376,19 @@
   "karten": [
    {
     "id": "k1",
-    "name": "Liste A: bekannte Wörter",
+    "name": "Listen für Kind 1",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
     "saetze": 12,
     "liste": [
      {
-      "v": "A\nSchule   Hund\nApfel   Baum\nMama   Haus\nSonne   Buch\nTisch   Rose",
+      "v": "A 1\nSchule   Hund\nApfel   Baum\nMama   Haus\nSonne   Buch\nTisch   Rose",
       "r": "",
       "bild": ""
      },
      {
-      "v": "A kurz\nSchule\nHund\nApfel\nBaum\nMama",
+      "v": "B 1\nSchalu   Nuhd\nOfpel   Maub\nLami   Faus\nNosse   Duch\nLisch   Reso",
       "r": "",
       "bild": ""
      }
@@ -396,19 +396,19 @@
    },
    {
     "id": "k2",
-    "name": "Liste B: Unsinnswörter",
+    "name": "Listen für Kind 2",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
     "saetze": 12,
     "liste": [
      {
-      "v": "B\nSchalu   Nuhd\nOfpel   Maub\nLami   Faus\nNosse   Duch\nLisch   Reso",
+      "v": "A 2\nBlume   Maus\nIgel   Tür\nWasser   Ball\nAuto   Kind\nNase   Eis",
       "r": "",
       "bild": ""
      },
      {
-      "v": "B kurz\nSchalu\nNuhd\nOfpel\nMaub\nLami",
+      "v": "B 2\nBluko   Naus\nIfel   Pür\nWanner   Dall\nAumo   Mirk\nNofe   Eif",
       "r": "",
       "bild": ""
      }
@@ -457,7 +457,42 @@
    "Die Schülerinnen und Schüler können mit der Stoppuhr auf ganze Sekunden genau die Lesezeiten des Partnerkinds messen.",
    "Die Schülerinnen und Schüler können anhand der eigenen Zeitentabelle in eigenen Worten den Unterschied zwischen bekannten und unbekannten Wörtern erklären.",
    "Die Schülerinnen und Schüler können am Ende des Versuchs passend zum Ergebnis ein eigenes Leseziel formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Neu oder schon gesehen?",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Schreibt verdeckt an: „Schalu Maub Faus“ und „Kelo Frub Pamo“.\nDeckt erst die eine, dann die andere Zeile auf. Die Paare stoppen sich gegenseitig beim Lesen.\nFragt: „Beide Zeilen sind Unsinn. Warum ging eine vielleicht schneller?“",
+   "kinder": "Lesen beide Zeilen und vergleichen ihre Zeiten.\nStellen fest, was bei ihnen herauskam.\nErklären: „Schalu und Maub habe ich vorhin schon gelesen oder gehört.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel, Stoppuhren"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Auswertung zügig gelingt. Zwei Zeilen ohne Bedeutung unterscheiden sich nur darin, ob man sie kennt. So wird geprüft, ob Wiederholen allein schon schneller macht."
+  },
+  "dida": {
+   "exemplar": "Schule und Schalu sind gleich lang und gleich gebaut und unterscheiden sich nur darin, ob man sie schon kennt. An diesem Paar lässt sich zeigen, was für jedes Wort gilt: Was oft gelesen wurde, wird erkannt, Neues wird erlesen.",
+   "gegenwart": "Viele Viertklässler vergleichen, wer schneller liest, und halten das für eine feste Eigenschaft. Sie begegnen täglich neuen Fachwörtern in Sachtexten, die sie mühsam erlesen, und Namen aus Büchern und Spielen, die sie sofort erkennen.",
+   "zukunft": "Beim Übergang in die weiterführende Schule wachsen Textmenge und Fachwortschatz. Wer weiß, dass Wiederholung aus Erlesen Erkennen macht, kann selbst entscheiden, was er üben will. Auch Vokabeln einer Fremdsprache werden so vertraut.",
+   "struktur": "Die Lesezeit hängt davon ab, wie vertraut die Wörter sind, wenn Länge und Silbenzahl gleich bleiben. Jede Wiederholung verschiebt ein Wort in Richtung Sichtwort. Messfehler und Übung im Versuch verändern die Zahlen und müssen mitgedacht werden.",
+   "zugang": "Das Zeichenalphabet setzt die Kinder kurz zurück an den Anfang des Lesens. Die eigene Vermutung und die eigenen Sekunden machen aus der Behauptung eine prüfbare Frage. Die Stoppuhr zeigt, was man beim Lesen sonst nicht bemerkt.",
+   "reduktion": "Verglichen werden nur zwei Listen je Kind, keine Kinder. Das Zwei-Wege-Modell wird zu „sofort erkannt“ und „erlesen“, Blickbewegungen und Stufenmodelle bleiben weg. Ein Versuch mit wenigen Messungen ist kein Beweis für alle, und so wird er auch besprochen.",
+   "methodik": "Vermutet wird vor dem Messen, damit das Ergebnis eine Erwartung prüfen kann. Zu zweit lässt sich genau stoppen und die Zeit bleibt privat, eine Messung vor der Klasse würde langsame Leser bloßstellen. Jedes Kind des Paares hat eigene Wörter, sonst wären sie beim zweiten Leser schon bekannt.",
+   "diff": "Alle vermuten, messen, vergleichen und setzen sich ein Ziel. Basis misst die Listen A und B und erklärt mit Satzanfängen, Erweitert plant eine Liste C, benennt Sichtwort und Erlesen und sucht einen Messfehler. Wer nicht gestoppt werden möchte, misst nur beim Partnerkind und wertet dessen Zahlen mit aus.",
+   "schwierig": "Die Zeiten von A und B liegen bei einem Kind gleich: Es wird nach Stolperern und Messfehlern gefragt und das Ergebnis so stehen gelassen. Ein Paar rundet oder stoppt ungenau: Start und Stopp werden einmal gemeinsam geübt. Ein Kind vergleicht sich mit dem Nachbarn: Die Lehrkraft verweist auf die Vergleichsregel."
+  }
  },
  "blaetter": [
   {

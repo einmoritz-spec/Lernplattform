@@ -13,8 +13,8 @@
     "selbst"
    ],
    "quelle": {
-    "id": "th15-s-23",
-    "t": "Medien kritisch beschreiben und vergleichen in Bezug auf"
+    "id": "th26-s-11",
+    "t": "ausgewählte technische Geräte und digitale Anwendungen verantwortungsvoll, altersangemessen und reflektiert nutzen"
    }
   },
   "kinderziel": "Heute prüfen wir Filme und Spiele und finden heraus, was die Alterszahl bedeutet.",
@@ -110,12 +110,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt 4 bis 5 leere Film- und Spielehüllen für Kinder so in die Mitte, dass die Alterszeichen zu sehen sind.\nWartet, dann fragt: „Was haben alle gemeinsam?“\nFragt: „Was bedeutet die 6? Wer hat das entschieden?“ Erklärt: Fachleute schauen Filme und Spiele an und legen fest, ab welchem Alter sie unbedenklich sind, also nicht schaden sollen.\nKündigt an: „Heute seid ihr die Prüfstelle. Eure Stufen heißen ab 0, ab 6 und ab 12.“",
+    "lehrer": "Legt 4 bis 5 leere Film- und Spielehüllen für Kinder so in die Mitte, dass die Alterszeichen zu sehen sind.\nWartet, dann fragt: „Was haben alle gemeinsam?“\nFragt: „Was bedeutet die 6? Wer hat das entschieden?“ Erklärt: Fachleute von FSK (Filme) und USK (Spiele) prüfen und legen fest, ab welchem Alter etwas unbedenklich ist, also nicht schaden soll.\nKündigt an: „Heute seid ihr die Prüfstelle. Eure Stufen heißen ab 0, ab 6 und ab 12.“",
     "kinder": "Betrachten die Hüllen.\nEntdecken die farbigen Zeichen mit Zahlen.\nVermuten, etwa „Ab sechs Jahren darf man das“.\nWiederholen den Auftrag.",
     "medien": [
      {
       "typ": "frei",
-      "name": "leere Hüllen mit Alterszeichen (von der Lehrkraft besorgt)"
+      "name": "4 bis 5 leere Film- und Spielehüllen mit Alterszeichen"
      }
     ],
     "kommentar": "Das Zeichen kennen viele Kinder, seinen Sinn oft nur ungefähr. Die Rolle als Prüfstelle macht aus der Regel eine Entscheidung mit Gründen."
@@ -134,12 +134,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest eine Probekarte vor: „Ein Hase sucht seine Möhre und findet sie im Garten.“\nFragt: „Könnte hier etwas einem Vierjährigen Angst machen?“ Schreibt an: Angst, Gewalt, Krach, Traurigkeit, schwer zu verstehen.\nZeigt den Stimmzettel: Karte, Stufe, „weil …“.\nBildet 6 Gruppen zu viert und verteilt die Rollen Vorleser, Nachfrager, Schreiber, Anhefter.",
+    "lehrer": "Liest den Probefall vor: „Ein Hase sucht seine Möhre und findet sie im Garten.“\nFragt: „Könnte hier etwas einem Vierjährigen Angst machen?“\nSchreibt an: Angst, Gewalt, Krach und Schreck, Traurigkeit, schwer zu verstehen.\nZeigt den Stimmzettel: Karte, Stufe, „weil …“.\nBildet 6 Vierergruppen und verteilt die Rollen Vorleser, Nachfrager, Schreiber, Anhefter.",
     "kinder": "Entscheiden gemeinsam: ab 0.\nNennen weitere Gründe.\nWiederholen, was auf den Zettel kommt.\nVerteilen die Rollen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel, Stimmzettel groß"
+      "name": "Tafel mit Freigabe-Wand"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stimmzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild und Probefall"
      }
     ],
     "kommentar": "Ein Beispiel zeigt, dass ein Urteil einen Grund braucht. Die Liste an der Tafel gibt allen Wörter für die Beratung."
@@ -162,13 +172,29 @@
     "kinder": "Vorleser liest die Karte, Nachfrager fragt: „Was könnte Jüngere erschrecken?“\nAlle schlagen eine Stufe vor und nennen einen Grund.\nSchreiber füllt je Karte einen Zettel aus.\nSchnelle Gruppen ändern eine Karte so, dass eine andere Stufe passt, und sagen, ob ein Film ab 0 auch spannend sein muss.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe 3 Beschreibungskarten, 3 Stimmzettel, Gründekarte, Änderungskarte"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Beschreibungskarten A bis F"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stimmzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gründekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Änderungskarte"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Jede Karte wird von drei Gruppen geprüft. So entstehen echte Unterschiede, über die sich reden lässt.",
@@ -180,6 +206,16 @@
      "Fertig, wenn 3 Zettel mit Stufe und Grund ausgefüllt sind.",
      "Lest jeden Zettel vor: Passt der Grund zur Stufe?",
      "Karten A, B, D oder C, E, F"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lest die Karte mit dem Bild, sucht einen Grund auf der Gründekarte und zeigt die Stufe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ändert mit der Änderungskarte einen Satz so, dass eine andere Stufe passt, und begründet es."
+     }
     ]
    },
    {
@@ -202,7 +238,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Freigabe-Wand mit drei Spalten, Zettel, Magnete"
+      "name": "Freigabe-Wand mit den Zeilen A bis F, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Stufenschilder und Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Karte E groß vorlesen"
      }
     ],
     "kommentar": "Verschiedene Urteile sind kein Fehler. Am ruhigen Film ohne Schrecken, aber mit schweren Wörtern, trennt sich „unbedenklich“ von „empfehlenswert“."
@@ -223,19 +269,24 @@
      4,
      3
     ],
-    "lehrer": "Sagt: „Auch bei einer passenden Zahl kann etwas Angst machen. Das geht allen einmal so.“\nLässt jedes Kind auf einen Zettel schreiben oder malen: „Dann mache ich … und sage es …“. Der Zettel bleibt beim Kind.\nHängt die Bildkarten „Stopptaste“ und „erwachsene Person“ als Hilfe auf.\nSammelt freiwillig Möglichkeiten: Pause drücken, ausschalten, Eltern, Großeltern, Lehrkraft.\nFragt zum Schluss: „Heißt ab 6, dass jedes sechsjährige Kind den Film mögen muss?“",
+    "lehrer": "Sagt: „Auch bei einer passenden Zahl kann etwas Angst machen. Das geht allen einmal so.“\nHängt die Hilfekarten „Stopptaste“ und „erwachsene Person“ auf.\nLässt jedes Kind auf einen Zettel schreiben oder malen: „Dann mache ich … und sage es …“. Der Zettel bleibt beim Kind.\nSammelt freiwillig Möglichkeiten: Pause drücken, ausschalten, Eltern, Großeltern, Lehrkraft.\nFragt zum Schluss: „Heißt ab 6, dass jedes sechsjährige Kind den Film mögen muss?“",
     "kinder": "Schreiben oder malen für sich.\nNennen Möglichkeiten, ohne von eigenen Filmen erzählen zu müssen.\nAntworten: „Nein, man darf Nein sagen.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Hilfekarten"
+     },
+     {
       "typ": "frei",
-      "name": "ein kleiner Zettel je Kind"
+      "name": "je Kind ein kleiner Zettel"
      }
     ],
     "kommentar": "Der Zettel bleibt privat. Die Kinder gehen mit einem eigenen nächsten Schritt aus der Stunde und nicht nur mit einer Regel über Zahlen."
    }
   ],
-  "material": "4 bis 5 leere Hüllen oder Verpackungen von Kinderfilmen und -spielen mit Alterszeichen; Tafel; 18 Magnete oder Klebestreifen\nBeschreibungskarten, je Karte 3 Stück (A, B, D, C, E, F), mit einfacher Zeichnung:\n– A (Pinguin) „Film: Pauli lernt schwimmen. Der kleine Pinguin Pauli hat Angst vor dem Wasser. Seine Mama hilft ihm. Er übt und übt. Am Ende schwimmt er und lacht.“\n– B (Turm) „Film: Der alte Turm. Zwei Kinder suchen nachts mit der Taschenlampe ihre Katze. Es knarrt. Ein großer Schatten taucht auf. Eine Tür knallt zu. Zum Schluss liegt die Katze mit drei Jungen im Stroh.“\n– C (Bauklötze) „Spiel: Klötzchenstadt. Du baust Häuser und Straßen. Niemand greift an. Du hast so viel Zeit, wie du willst. Neue Farben kann man mit echtem Geld kaufen.“\n– D (Monster) „Spiel: Sumpfjagd. Monster springen plötzlich aus dem Schilf und brüllen laut. Du bewirfst sie mit Matschkugeln, bis sie verschwinden. Eine Uhr läuft.“\n– E (Schokolade) „Film: Wie entsteht Schokolade? Eine Reporterin besucht eine Fabrik. Sie erklärt Maschinen und viele Fachwörter. Der Film ist ruhig und dauert 45 Minuten.“\n– F (Schiff) „Film: Sturm vor der Insel. Ein Boot kippt im Gewitter um. Ein Mädchen ist lange allein am Strand und weint. Erst ganz am Ende findet es seine Familie.“\nStimmzettel, 18 Stück (A6): „Karte ___ / ab 0, ab 6, ab 12 / weil ___“\nJe Gruppe (6 Gruppen) 1 Gründekarte (Basis), je Wort mit kleiner Zeichnung: Angst (ängstliches Gesicht), Gewalt (Faust), Krach und Schreck (Blitz), sehr traurig (Träne), schwer zu verstehen (Fragezeichen), nichts Schlimmes (lachendes Gesicht)\nÄnderungskarte (Erweitert), 6 Stück: „Sucht eine Karte aus. Ändert einen Satz so, dass eine andere Stufe passt. Muss ein Film ab 0 auch spannend sein? Sagt ein Beispiel.“\n3 Schilder „ab 0“, „ab 6“, „ab 12“; Wortkarten „darf ich sehen“ und „gefällt mir“; 2 Bildkarten „Stopptaste“ und „erwachsene Person“; ein kleiner Zettel je Kind",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Altersfreigabe sagt, ab welchem Alter etwas als unbedenklich gilt. Sie ist keine Empfehlung.\n– Alle Filme und Spiele auf den Karten sind erfunden. Bildschirmzeiten sind nicht Thema.\nHintergrund\n– Filme prüft die FSK, Spiele die USK. Außer 0, 6 und 12 gibt es die Stufen 16 und 18.\n– Es gibt hier kein amtlich richtiges Ergebnis. Die Lehrkraft gibt keine „Lösung“ vor, sondern prüft, ob der Grund zur Stufe passt.\nZum Gespräch, mögliche Urteile\n– A meist ab 0 (Angst wird freundlich gelöst), B und F eher ab 6 (Spannung, Verlassensein), D eher ab 12 oder ab 6 (plötzlicher Schreck, Werfen, Zeitdruck), C und E ab 0.\n– C: Das Kaufen mit echtem Geld ist ein guter Anlass zum Nachfragen: Erst Erwachsene fragen.\nTafelbild\n– Überschrift: Wir sind die Prüfstelle\n– Drei Spalten ab 0, ab 6, ab 12 mit den Zetteln\n– Gründe: Angst, Gewalt, Krach, Traurigkeit, schwer zu verstehen\n– Merksatz: Die Zahl sagt, ab wann es unbedenklich ist. Sie sagt nicht, ob es gut ist.\nDifferenzierung\n– Basis: Karte mit Bild, Gründekarte, Stufe zeigen und einen Grund sagen; als Vorleser auch mit dem Finger mitlesen und Hilfe holen.\n– Erweitert: Änderungskarte, Erklärung „keine Empfehlung“ mit Beispiel.\n– Alle stimmen mit ab und nennen Gründe.\nUmgang mit Erzählungen\n– Berichtet ein Kind von Filmen für Ältere, nicht vor der Klasse bewerten oder nachfragen, später allein ein ruhiges Gespräch anbieten.\n– Niemand muss erzählen, was zu Hause läuft. Medienzugang ist in Familien sehr verschieden.\nWenn die Zeit knapp wird\n– Jede Gruppe prüft nur zwei Karten (A, B oder C, E). An der Wand nur zwei Unterschiede besprechen.",
+  "material": "4 bis 5 leere Hüllen mit Alterszeichen\nTafel, 18 Magnete\nTimer, je Kind ein kleiner Zettel",
+  "notizen": "Erwartete Ergebnisse\n– Kein amtlich richtiges Urteil. Geprüft wird, ob der Grund zur Stufe passt.\nStreit in der Gruppe\n– Zwei Meinungen dürfen notiert werden. Dann entscheidet die Mehrheit, bei Gleichstand die höhere Stufe.\nHintergrund\n– Filme prüft die FSK, Spiele die USK. Außer 0, 6 und 12 gibt es die Stufen 16 und 18.\nOrganisation\n– Gruppen 1, 3, 5 bekommen A, B, D, Gruppen 2, 4, 6 bekommen C, E, F.\nUmgang mit Erzählungen\n– Berichtet ein Kind von Filmen für Ältere, nicht vor der Klasse bewerten oder nachfragen, später in Ruhe allein sprechen. Niemand muss erzählen, was zu Hause läuft.\nPlan B\n– Zeit knapp: Jede Gruppe prüft zwei Karten, an der Wand werden zwei Unterschiede besprochen.",
   "sachanalyse": "Altersfreigaben\n– Altersfreigaben der USK sagen, ab welchem Alter ein Spiel unbedenklich ist [[uskkz]]\n– Bei Filmen macht das die FSK [[fskfa]]\nMedien und ihre Absichten\n– Medien können informieren, unterhalten, bilden, werben, überzeugen und auch manipulieren [[lpsth15 25]]\n– Zur Medienkompetenz gehören Medienkunde, Medienkritik, Mediennutzung und selbst Gestalten [[bpbmko]]\nKinder begleiten\n– Erwachsene zeigen am besten Interesse und sprechen früh über Risiken [[shsucht]]\n– Bei Sorgen hilft ein Gespräch in einem ruhigen Moment, ohne zu urteilen [[shsucht]]\n– Regeln legen Erwachsene gemeinsam mit dem Kind fest; ein Mediennutzungsvertrag kann helfen [[shsucht]]",
   "lernvoraussetzungen": "Die Kinder kennen Filme und Spiele und haben Alterszeichen vermutlich schon gesehen. Kurze Texte in der Gruppe zu lesen und eine Meinung mit „weil“ zu begründen ist bekannt.",
   "lv": {
@@ -297,7 +348,233 @@
    "Der Schüler kann im Vergleich der Urteile an der Freigabe-Wand sachlich unterschiedliche Entscheidungen zur selben Karte begründen.",
    "Der Schüler kann am Beispiel eines Films ab 0 mit eigenen Worten erklären, dass eine Altersfreigabe keine Empfehlung ist.",
    "Der Schüler kann für eine unheimliche Situation am Bildschirm ehrlich für sich eine Person, die helfen kann, und den ersten Schritt benennen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mein Tipp für ein jüngeres Kind",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Schreiben"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Ihr sollt einem siebenjährigen Kind etwas empfehlen. Wählt eine Karte, die dafür erlaubt ist, und schreibt: Ich empfehle … , weil …“\nFragt: „Welche Karte ist auch erlaubt, aber ihr würdet sie nicht empfehlen? Warum?“",
+   "kinder": "Wählen zum Beispiel Karte A und begründen mit der Geschichte.\nStellen fest: „Die Schokoladenfabrik ist erlaubt, aber für ihn vielleicht langweilig.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Beschreibungskarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh fertig geurteilt haben. Zwischen erlaubt und empfohlen selbst zu wählen vertieft den Kern der Stunde."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Beschreibungskarten A bis F",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "A  Film: Pauli lernt schwimmen. Der kleine Pinguin Pauli hat Angst vor dem Wasser. Seine Mama hilft ihm. Er übt und übt. Am Ende schwimmt er und lacht.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6c-12 0-15 12-15 26s2 24 15 24 15-10 15-24S44 6 32 6z'/><path d='M32 22c-8 0-9 10-9 17s3 13 9 13 9-6 9-13-1-17-9-17zM28 16l4 4 4-4M17 28L8 44M47 28l9 16M24 57l-6 4M40 57l6 4'/><circle cx='26' cy='13' r='1'/><circle cx='38' cy='13' r='1'/></svg>"
+     },
+     {
+      "v": "B  Film: Der alte Turm. Zwei Kinder suchen nachts mit der Taschenlampe ihre Katze. Es knarrt. Ein großer Schatten taucht auf. Eine Tür knallt zu. Zum Schluss liegt die Katze mit drei Jungen im Stroh.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 60V20h24v40M16 20h32M18 20v-8h6v4h5v-4h6v4h5v-4h6v8M28 60V48q4-6 8 0v12M29 28h6v9h-6zM8 60h48'/></svg>"
+     },
+     {
+      "v": "C  Spiel: Klötzchenstadt. Du baust Häuser und Straßen. Niemand greift an. Du hast so viel Zeit, wie du willst. Neue Farben kann man mit echtem Geld kaufen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 58h22V38H8zM34 58h22V38H34zM20 38h22V18H20zM26 14h10'/></svg>"
+     },
+     {
+      "v": "D  Spiel: Sumpfjagd. Monster springen plötzlich aus dem Schilf und brüllen laut. Du bewirfst sie mit Matschkugeln, bis sie verschwinden. Eine Uhr läuft.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 54V26q0-18 22-18t22 18v28l-8-6-7 8-7-8-7 8-7-8zM20 40l4-4 4 4 4-4 4 4 4-4 4 4M18 17l10 4M46 17l-10 4'/><circle cx='24' cy='26' r='4'/><circle cx='40' cy='26' r='4'/></svg>"
+     },
+     {
+      "v": "E  Film: Wie entsteht Schokolade? Eine Reporterin besucht eine Fabrik. Sie erklärt Maschinen und viele Fachwörter. Der Film ist ruhig und dauert 45 Minuten.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 10h36v44H14zM26 10v44M38 10v44M14 25h36M14 39h36'/></svg>"
+     },
+     {
+      "v": "F  Film: Sturm vor der Insel. Ein Boot kippt im Gewitter um. Ein Mädchen ist lange allein am Strand und weint. Erst ganz am Ende findet es seine Familie.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 40h40l-8 12H18zM30 40V10l18 24H30M4 58q7-6 14 0t14 0 14 0 14 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stimmzettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 18,
+    "liste": [
+     {
+      "v": "Karte ___\n\nab 0  ·  ab 6  ·  ab 12\n\nweil __________________",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gründekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Angst",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><circle cx='23' cy='26' r='4'/><circle cx='41' cy='26' r='4'/><ellipse cx='32' cy='45' rx='7' ry='8'/></svg>"
+     },
+     {
+      "v": "Gewalt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 30V18q5-4 9 0v-4q5-4 9 0v2q5-4 9 0v4q5-3 9 1v19q-2 14-18 18H24q-8-2-10-12zM23 18v14M32 16v16M41 18v14'/></svg>"
+     },
+     {
+      "v": "Krach und Schreck",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 4L14 36h14l-6 24 28-36H34z'/></svg>"
+     },
+     {
+      "v": "sehr traurig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6C20 24 14 34 14 42a18 18 0 0 0 36 0c0-8-6-18-18-36z'/></svg>"
+     },
+     {
+      "v": "schwer zu verstehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 22q0-14 13-14t13 13q0 8-9 12-5 3-5 11'/><circle cx='32' cy='56' r='2'/></svg>"
+     },
+     {
+      "v": "nichts Schlimmes",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><circle cx='23' cy='25' r='3'/><circle cx='41' cy='25' r='3'/><path d='M19 39q13 14 26 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Änderungskarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sucht eine Karte aus. Ändert einen Satz so, dass eine andere Stufe passt. Muss ein Film ab 0 auch spannend sein? Sagt ein Beispiel.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Stufenschilder und Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ab 0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ab 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ab 12",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "darf ich sehen",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "gefällt mir",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Hilfekarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stopptaste",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 6h20l16 16v20L42 58H22L6 42V22z'/><path d='M22 24h20v16H22z'/></svg>"
+     },
+     {
+      "v": "erwachsene Person",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='16' r='10'/><path d='M14 58V44q0-14 18-14t18 14v14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild und Probefall",
+    "art": "text",
+    "text": "Wir sind die Prüfstelle\n\nab 0        ab 6        ab 12\nZeilen für die Karten A bis F\n\nGründe: Angst, Gewalt, Krach und Schreck, Traurigkeit, schwer zu verstehen\nMerksatz: Die Zahl sagt, ab wann es unbedenklich ist. Sie sagt nicht, ob es gut ist.\n\nProbefall: „Ein Hase sucht seine Möhre und findet sie im Garten.“\n\nMögliche Urteile (keine Musterlösung)\nA meist ab 0, B und F eher ab 6, C und E ab 0, D eher ab 6 oder ab 12.\nBei C: Seit 2023 beachtet die Prüfung bei Spielen auch Dinge wie Käufe im Spiel. Bei Käufen erst Erwachsene fragen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Leere Film- und Spielehüllen mit Alterszeichen besorgen, sonst die Zeichen farbig groß ausdrucken",
+    "tage": 7
+   },
+   {
+    "t": "Karten A bis F, Stimmzettel, Gründekarten, Änderungskarten und Schilder drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Freigabe-Wand mit Spalten und Zeilen A bis F an die Tafel zeichnen, je Gruppe ein Umschlag mit drei Karten",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die erfundenen Filme und Spiele stehen für die Angebote, die Kindern begegnen. An ihnen lässt sich lernen, wie ein Urteil entsteht: Man fragt, was auf Jüngere wirkt, und begründet. Das gilt ebenso für Bücher, Videos und Apps.",
+   "gegenwart": "Drittklässler sehen die farbigen Zahlen auf Hüllen und in Shops und streiten zu Hause darüber, was sie schauen dürfen. Viele halten die Zahl für eine bloße Verbotsgrenze oder für ein Gütezeichen.",
+   "zukunft": "Das Fragen nach Wirkung und Zielgruppe wird bei Werbung, Nachrichten und sozialen Netzwerken gebraucht. Auch das begründete Abstimmen mit Minderheitsmeinung kommt in jeder Klassenentscheidung wieder.",
+   "struktur": "Eine Freigabe verbindet einen Inhalt, ein Alter und eine mögliche Wirkung. Sie sagt etwas über den Schutz und nichts über Qualität oder Geschmack. Darum kann etwas erlaubt und trotzdem langweilig oder unheimlich sein.",
+   "zugang": "Echte Hüllen holen ein bekanntes Zeichen auf den Tisch. Die Rolle als Prüfstelle gibt den Kindern Entscheidungsmacht. Erfundene Karten erlauben, streng zu urteilen, ohne die eigene Lieblingsserie verteidigen zu müssen.",
+   "bildung": "Die Kinder erfahren, dass Regeln für Medien Gründe haben und von Menschen nach Abwägen gemacht werden. Sie erleben, dass sie selbst wirksam werden können, indem sie abschalten, Nein sagen oder Hilfe holen.",
+   "reduktion": "Nur drei der fünf Stufen kommen vor, die Prüfverfahren bleiben weg. Die Kinder urteilen nach Kurzbeschreibungen, echte Prüfer sehen das ganze Werk. Die Grundfrage nach Wirkung auf Jüngere bleibt gleich.",
+   "lernaufgabe": "„Gebt jeder Karte eine Stufe und schreibt euren Grund.“ Die Karten sind so gewählt, dass man verschieden urteilen kann. Erst der Unterschied an der Wand führt zum Fragen nach dem Maßstab.",
+   "methodik": "Drei Gruppen prüfen dieselbe Karte, damit es überhaupt Vergleichbares gibt. Ein Vortrag über Freigaben wäre kürzer, gäbe aber keinen Anlass zum Streiten. Die eigene Frage nach Unheimlichem steht am Schluss und bleibt privat.",
+   "diff": "Alle lesen oder hören die Karten, schlagen eine Stufe vor und stimmen ab. Basis nutzt Bild, Gründekarte und Satzanfang. Erweitert verändert Karten und erklärt den Unterschied zur Empfehlung. Die Änderungskarte bekommt die Gruppe, die alle drei Zettel begründet fertig hat.",
+   "schwierig": "Ab 0 wird für „nur für Babys“ gehalten: an der Schokoladenfabrik fragen, wer sie spannend findet. Gruppen urteilen nach Geschmack: fragen, welche Stelle ein jüngeres Kind erschrecken könnte. Ein Streit dreht sich im Kreis: beide Gründe aufschreiben und abstimmen.",
+   "momente": "In der Beratung: Nennt ein Kind eine Stelle aus der Karte als Grund? An der Wand: Geht es auf den Grund der anderen Gruppe ein? Bei den Wortkarten: Ordnet es die Zahl nur „darf ich sehen“ zu? Beim Zettel: Nennt es eine Person?"
+  }
  },
  "blaetter": []
 }

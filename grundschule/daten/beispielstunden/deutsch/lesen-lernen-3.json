@@ -27,7 +27,7 @@
    "kb": "Sprache und Sprachgebrauch untersuchen",
    "quelle": {
     "id": "th26-d-experimentieren",
-    "t": "Möglichkeiten der Wortbildung entdecken (Wortzusammensetzungen"
+    "t": "Möglichkeiten der Wortbildung entdecken (Wortzusammensetzungen, Vor- und Nachsilben, Substantivierungen, Ableitungen)"
    }
   },
   "kinderziel": "Heute knacke ich lange Wörter, weil ich Teile darin finde, die ich kenne.",
@@ -204,7 +204,7 @@
       "name": "36 Papierstreifen (A4 quer in drei Teile), Stifte"
      }
     ],
-    "kommentar": "Die Karten geben die Bausteine sicher vor, so liegt die Aufmerksamkeit beim Zusammensetzen und Gliedern.",
+    "kommentar": "Die Karten geben die Bausteine sicher vor, so liegt die Aufmerksamkeit beim Zusammensetzen und Gliedern. Jedes Wort wird geschrieben, geknickt und gelesen und liegt danach als Streifen für die Prüfung bereit.",
     "kommentarAp": "Vier Rollen mit festem Wechsel beteiligen alle Kinder. Ausgedachte Wörter dürfen ausdrücklich lustig sein.",
     "auftrag": [
      "15 Minuten",
@@ -248,7 +248,7 @@
       "name": "Wäscheleine oder Wand mit Schlangenkopf aus Papier, Klammern"
      }
     ],
-    "kommentar": "Die Nachbargruppe kennt die Lösung nicht und muss wirklich lesen. Die Frage nach Zahn oder Schuh lenkt auf die Bedeutung.",
+    "kommentar": "Die Nachbargruppe kennt das Wort nicht und muss wirklich lesen. Die Frage nach Zahn oder Schuh lenkt darauf, dass der letzte Baustein sagt, was gemeint ist.",
     "kommentarAp": "Die Schlange wächst sichtbar und macht die Arbeit aller zum gemeinsamen Werk.",
     "auftrag": [
      "7 Minuten",
@@ -298,7 +298,7 @@
    }
   ],
   "material": "36 Papierstreifen (A4 quer in drei Teile geschnitten), 6 dicke Stifte\n1 Streifen „Schneeballschlacht“\nWäscheleine mit Klammern und ein Schlangenkopf aus Papier",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein langes Wort liest man leicht, wenn man bekannte Bausteine und Silben darin sucht.\n– Die Silbenpunkte stehen nur auf den Karten mit mehr als einer Silbe. Sie helfen beim Lesen, die Knicke im Streifen trennen die Bausteine.\n– Beim Klebe-n reicht die Hörprobe. Keine Regel dazu.\nDifferenzierung\n– Basis: zweiteilige Wörter, Finger unter den Silben. Erweitert: drei und vier Teile, Erklärung zum letzten Baustein.\n– Alle übernehmen reihum jede Rolle.\nSchnelle Gruppen\n– Sie erfinden ein Quatschwort, das die Nachbargruppe erraten soll, und zeichnen es.\nWenn die Zeit knapp wird\n– Nur einen Streifen tauschen. Von den neuen Wörtern am Ende nur „Gartentür“ lesen.",
+  "notizen": "Plan B\n– Fehlt die Wäscheleine, hängt die Wortschlange mit Klebeband an der Wand.\n– Wird die Zeit knapp, wird nur ein Streifen getauscht und am Ende nur „Gartentür“ gelesen.\nErwartete Ergebnisse\n– Zweiteilig: Haustür, Handschuh, Schuhschrank, Zahnbürste. Länger: Haustürschlüssel, Handschuhschrank, Zahnbürstenbecher, Haustürschlüsselbund.\n– Ausgedachte Wörter wie Zahnschuh oder Schrankhand sind erlaubt, wenn die Gruppe sie erklären kann.\nOrganisation\n– Die Silbenpunkte stehen nur auf Karten mit mehr als einer Silbe.\n– Schnelle Gruppen erfinden ein Quatschwort, zeichnen es und lassen die Nachbargruppe raten.",
   "sachanalyse": "Lange Wörter lesen\n– Kinder erlesen unbekannte Wörter über größere Einheiten wie Silben und Morpheme [[kmkdp22 16]]\n– Mit der Zeit nehmen Kinder Silben und Morpheme als Ganzes mit einem Blick wahr [[scheer06 520]]\n– Frith unterscheidet logografisches, alphabetisches und orthografisches Lesen, beim dritten werden Silben und Wortbausteine genutzt [[scheer06 517]]\nGliedern hilft\n– Silben zu finden gelingt vielen Kindern von selbst, andere brauchen ausdrückliche Übung [[scheer06 520]]\n– Sichtbar gemachte Silben unterstützen das Lesen, Farben oft besser als Bögen [[sks 35]]\n– Besonders schwache Leser holten in einer Untersuchung mit Scheinwörtern auf, wenn Silben getrennt sichtbar waren [[forster 108]]\nLesen mit Sinn\n– Kinder erlesen Wörter manchmal, ohne sie zu verstehen, darum lohnt die Frage nach dem Sinn [[schruender13 50]]\n– Je schneller Wörter erkannt werden, desto mehr ähnelt das Leseverstehen dem Hörverstehen [[scheer06 523]]",
   "lernvoraussetzungen": "Die Kinder erlesen Wörter Laut für Laut oder in Silben und schreiben kurze Wörter in Druckschrift ab. Sie arbeiten in Vierergruppen mit Rollen.",
   "lv": {
@@ -472,7 +472,48 @@
    "Die Schülerinnen und Schüler können am gefalteten Wortstreifen zuerst Teil für Teil und dann in einem Zug ein langes Wort lesen.",
    "Die Schülerinnen und Schüler können zu einem gelesenen Wort passend eine Blitzskizze zeichnen.",
    "Die Schülerinnen und Schüler können am Wort einer anderen Gruppe durch genaues Lesen prüfen, ob Wort und Bild zusammenpassen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vertauschte Teile",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt „Haus“ und „Schuh“ hin: „Was ist ein Hausschuh?“\nVertauscht die Karten: „Schuhhaus. Ist das dasselbe?“\nGibt den Paaren den Auftrag: „Skizziert beide und sagt, was es ist.“\nFragt danach: „Welcher Teil sagt, was auf dem Bild groß zu sehen ist?“",
+   "kinder": "Lesen „Hausschuh“ und „Schuhhaus“.\nZeichnen zu zweit je eine schnelle Skizze.\nErklären: „Ein Hausschuh ist ein Schuh. Ein Schuhhaus ist ein Haus.“\nVertauschen selbst zwei andere Karten.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Bausteinkarten"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen die Bausteine sicher setzen. Dieselben zwei Teile ergeben zwei verschiedene Dinge, daran wird die Aufgabe des letzten Teils unübersehbar."
+  },
+  "dida": {
+   "exemplar": "Handschuhschrank und Zahnbürstenbecher stehen für die vielen langen Wörter, die im Deutschen aus kurzen zusammengesetzt sind. Wer die Nähte findet, liest ein langes Wort als Folge bekannter Teile und weiß zugleich, was es bedeutet.",
+   "gegenwart": "Die Kinder lesen jetzt Türschilder, Buchtitel und Aufgaben, in denen Wörter wie Hausaufgabenheft oder Turnbeutel stehen. An solchen Wörtern stockt das Lesen in Klasse 2 oft, obwohl jedes Teil bekannt ist.",
+   "zukunft": "Sachtexte ab Klasse 3 enthalten viele Zusammensetzungen und Wörter mit Vor- und Nachsilben. Die Suche nach Wortbausteinen wird später auch beim Rechtschreiben gebraucht, etwa um einen Wortstamm wiederzufinden.",
+   "struktur": "Jeder Baustein ist selbst ein Wort und besteht aus einer oder mehreren Silben. Der letzte Baustein sagt, was das Ganze ist, die vorderen sagen genauer, was für eines. Manchmal steht zwischen zwei Teilen ein zusätzlicher Laut wie das n.",
+   "zugang": "Ein Wort, das beim kurzen Zeigen nicht zu schaffen ist, wird durch zwei Knicke lesbar. Die Kinder bauen selbst, auch Unsinn wie Zahnschuh, und zeichnen, was sie gebaut haben. An der Skizze wird die Bedeutung strittig und damit prüfbar.",
+   "reduktion": "Gebaut wird nur aus Nomen. Die Begriffe Grundwort und Bestimmungswort fallen nicht, die Kinder sprechen vom letzten Teil, der sagt, was es ist. Das Klebe-n wird gehört und gelegt, eine Regel dazu gibt es nicht, weil es keine einfache gibt.",
+   "methodik": "Zuerst zeigt die Lehrkraft den ganzen Weg an einem Wort, dann bauen die Gruppen mit Karten. Karten lassen sich verschieben und vertauschen, ein Wort auf einem Arbeitsblatt nicht. Die vier Rollen sorgen dafür, dass jedes Kind abwechselnd baut, schreibt, liest und zeichnet, der Tausch am Ende erzwingt genaues Lesen.",
+   "diff": "Alle bauen, knicken und prüfen. Basis setzt zwei Teile zusammen und hat Silbenpunkte auf den Karten als Hilfe, Erweitert baut drei und vier Teile und begründet, was das Wort bedeutet. Liest ein Kind nur den ersten Teil und rät den Rest, klappt die Lehrkraft den Streifen wieder ein.",
+   "schwierig": "Ein Kind liest nur den Anfang und rät „Handschuhfach“: Der Streifen wird Teil für Teil aufgeklappt. Ein Kind hält den ersten Teil für den, der sagt, was es ist: Die Frage „Ist ein Zahnschuh ein Zahn oder ein Schuh?“ klärt es am Bild. Die Gruppe streitet, ob Schuhschrank und Schrankschuh gleich sind: Beide werden gezeichnet."
+  }
  },
  "blaetter": []
 }

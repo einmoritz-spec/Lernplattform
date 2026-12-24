@@ -127,12 +127,12 @@
     ],
     "ab": "I",
     "pk": [
-     "Mathematisch argumentieren"
+     "Mathematisch kommunizieren"
     ],
     "diff": {
      "an": true,
-     "basis": "mit einer festen Farbe der roten Dose",
-     "erw": "als Kontrollperson für doppelte Fälle"
+     "basis": "beim Schieben und Ablesen der Trennstäbe",
+     "erw": "als Kontrollperson, die doppelte und fehlende Fälle begründet meldet"
     }
    }
   ],
@@ -152,8 +152,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt drei Dosen auf, rot, gelb und blau, und legt 10 Murmeln hinein: „Jede Murmel muss in eine Dose. Eine Dose darf leer sein.“\nZeigt zwei Verteilungen: 3 | 4 | 3 und 10 | 0 | 0.\nFragt: „Sind 4 | 3 | 3 und 3 | 4 | 3 verschieden? Warum?“\nBittet um einen Schätzwert auf einen Haftzettel.",
-    "kinder": "Erklären: „Ja, die Farbe der Dose zählt.“\nSchätzen zum Beispiel 20, 30 oder 100 und kleben den Zettel an die Tafel.",
+    "lehrer": "Stellt drei Dosen auf, rot, gelb und blau, und legt 10 Murmeln daneben: „Jede Murmel kommt in eine Dose. Eine Dose darf leer bleiben.“\nZeigt zwei Verteilungen und schreibt sie an: 3 | 4 | 3 und 10 | 0 | 0.\nFragt: „Sind 4 | 3 | 3 und 3 | 4 | 3 verschieden? Warum?“\nBittet jedes Kind: „Schätze, wie viele Verteilungen es gibt. Schreibe die Zahl mit deinem Namen auf einen Haftzettel.“",
+    "kinder": "Verteilen die Murmeln auf Zuruf und lesen ab.\nErklären: „Ja, die Farbe der Dose zählt.“\nSchätzen allein, zum Beispiel 20, 30 oder 100, und kleben den Zettel an die Tafel.",
     "medien": [
      {
       "typ": "frei",
@@ -182,8 +182,8 @@
      1,
      5
     ],
-    "lehrer": "Legt 10 Perlen in eine Reihe und zwei Stäbchen hinein: „Links ist rot, in der Mitte gelb, rechts blau.“ Zeigt 3 | 4 | 3 und 10 | 0 | 0.\nSagt: „Findet Verteilungen und eine Ordnung, mit der ihr keine vergesst.“\nFragt an den Tischen: „Wo steht gerade euer erster Stab? Was ändert sich, wenn er bleibt?“",
-    "kinder": "Schieben die Stäbe, lesen Zahlen ab und schreiben sie auf.\nProbieren zuerst wild, merken dann: „Wir lassen Rot erst bei 0 und schieben nur den zweiten Stab.“\nEine Person prüft, ob der Fall schon dasteht.",
+    "lehrer": "Legt 10 Perlen in eine Reihe und zwei Stäbchen quer dazwischen: „Links vom ersten Stab ist rot, dazwischen gelb, rechts blau.“ Zeigt 3 | 4 | 3 und 0 | 10 | 0.\nVergibt vier Rollen: schieben, ablesen, schreiben, prüfen. Nach 5 Minuten wird gewechselt.\nSagt: „Findet Verteilungen und eine Ordnung, mit der ihr keine vergesst.“\nFragt an den Tischen: „Wo steht gerade euer erster Stab? Was ändert sich, wenn er bleibt?“",
+    "kinder": "Schieben die Stäbe, lesen drei Zahlen ab und schreiben sie auf.\nProbieren zuerst wild und merken dann: „Wir lassen den ersten Stab stehen und schieben nur den zweiten.“\nPrüfen vor jedem Aufschreiben, ob der Fall schon dasteht.",
     "medien": [
      {
       "typ": "frei",
@@ -201,9 +201,9 @@
      "Findet Verteilungen der 10 Murmeln und eine Ordnung.",
      "In der Vierergruppe: schieben, ablesen, schreiben, prüfen",
      "Trennstäbe, Tippkarte",
-     "Fertig, wenn ihr erklären könnt, was als nächstes kommt.",
-     "Die Prüferin sucht doppelte Fälle",
-     "Trennstäbe-Forschung"
+     "Fertig seid ihr, wenn ihr sagen könnt, welcher Fall als nächstes kommt.",
+     "Das prüfende Kind sucht doppelte Fälle.",
+     "Forschung mit Trennstäben"
     ],
     "teile": [
      {
@@ -230,8 +230,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt das Forscherblatt aus: „Wie viele Möglichkeiten gibt es bei 1, 2, 3 Murmeln? Legt und zählt, dann sagt voraus.“\nFragt: „Was kommt von 3 zu 4 dazu? Woran liegt das?“\nLässt die Gruppe 4 und 5 erst vorhersagen, dann legen.",
-    "kinder": "Legen die kleinen Fälle und tragen 3, 6, 10 ein.\nEntdecken: „Es kommt immer eins mehr dazu als vorher: 3, 4, 5.“\nSagen 15 für 4 voraus und prüfen.",
+    "lehrer": "Gibt das Forscherblatt aus: „Wie viele Verteilungen gibt es bei 1, 2 und 3 Murmeln? Legt und zählt. Sagt die 4 voraus, bevor ihr legt.“\nFragt: „Was kommt von 3 zu 4 dazu? Wo sind die alten 10 Fälle geblieben?“\nHilft bei Bedarf: „Legt in jedem alten Fall eine Murmel zur roten Dose.“",
+    "kinder": "Legen die kleinen Fälle und tragen 3, 6 und 10 ein.\nVermuten: „Es kommt immer eins mehr dazu als vorher: 3, 4, 5.“\nSagen 15 voraus und prüfen. Manche erklären: „Alle alten Fälle bekommen eine rote Murmel, neu sind nur die mit Rot 0.“",
     "medien": [
      {
       "typ": "blatt",
@@ -242,7 +242,7 @@
       "name": "Perlen und Stäbe"
      }
     ],
-    "kommentar": "Kleine Fälle sind vollständig überschaubar. Das Muster entsteht aus gesicherten Zahlen und wird nicht geraten.",
+    "kommentar": "Kleine Fälle lassen sich vollständig legen, deshalb ruht das Muster auf gesicherten Zahlen. Die Frage nach den alten Fällen gibt ihm einen Grund.",
     "auftrag": [
      "15 Minuten",
      "Legt kleine Fälle, tragt die Anzahlen ein und setzt fort.",
@@ -276,15 +276,15 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt 10 Kinder als Murmeln in eine Reihe und 2 Kinder als Stäbe mit ausgestreckten Armen dazwischen. Ruft: „Rot 2, Gelb 5!“ und „Rot 0!“",
-    "kinder": "Stellen sich um und zählen die drei Gruppen laut.\nDie übrigen Kinder strecken sich und zählen mit.",
+    "lehrer": "Bildet zwei Reihen zu je 12: 10 Kinder sind Murmeln, 2 Kinder mit quer gestreckten Armen sind Stäbe.\nRuft: „Rot 2, Gelb 5!“, dann „Rot 0!“ und „Gelb 0!“. Die Stäbe wechseln nach jeder Runde mit zwei Murmeln.",
+    "kinder": "Die Stäbe stellen sich um, die Murmeln zählen die drei Gruppen laut.\nBeide Reihen vergleichen ihre Aufstellung und rufen die Blau-Zahl.",
     "medien": [
      {
       "typ": "frei",
       "name": "freie Fläche"
      }
     ],
-    "kommentar": "Bewegung nach dem konzentrierten Legen, und die Stäbe werden noch einmal körperlich erfahren."
+    "kommentar": "Alle stehen und sind beteiligt. Zwei Kinder mit ausgestreckten Armen zeigen noch einmal, dass zwei Grenzen drei Teile erzeugen."
    },
    {
     "phase": "Mathekonferenz und Beweisplakat",
@@ -301,8 +301,8 @@
      3,
      5
     ],
-    "lehrer": "Setzt je zwei Gruppen zusammen: „Erklärt, wie ihr sicher seid, dass keine Verteilung fehlt.“\nZeigt die Frage: „Wie viele sind es, wenn Rot leer ist? Wie viele, wenn Rot 1 hat?“\nLässt jede Gruppe ein Plakat gestalten mit Ordnung, Rechnung und Satz.",
-    "kinder": "Vergleichen die Wege.\nStellen fest: „Rot 0: 11 Fälle, Rot 1: 10 Fälle, bis Rot 10: 1 Fall.“\nSchreiben 11 + 10 + 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 = 66 und den Satz „Rot legt fest, der Rest teilt sich auf zwei Dosen.“\nVergleichen mit dem Schätzzettel.",
+    "lehrer": "„Ordnet nach der roten Dose: Wie viele Fälle gibt es bei Rot 0, bei Rot 1? Füllt Aufgabe 2 und 3 und macht daraus ein Plakat mit Ordnung, Rechnung und Begründung.“\nNach 12 Minuten: Setzt je zwei Gruppen zusammen: „Sucht beim anderen Plakat eine Lücke. Überzeugt euch, dass nichts fehlt und nichts doppelt ist.“\nFragt: „Woran sieht man in eurer Rechnung die rote Dose?“",
+    "kinder": "Stellen fest: „Rot 0 hat 11 Fälle, Rot 1 hat 10, Rot 10 hat 1.“\nSchreiben 11 + 10 + 9 + … + 1 = 66 und eine Begründung, etwa: „Jeder Fall hat genau eine rote Zahl. Der Rest teilt sich auf zwei Dosen.“\nPrüfen das andere Plakat und fragen nach.\nVergleichen 66 mit ihrem Schätzzettel.",
     "medien": [
      {
       "typ": "frei",
@@ -318,20 +318,20 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Der Vortrag zwingt zum Begründen. Die Summe zeigt, dass jede Zeile eine Zerlegung in zwei Teile ist.",
+    "kommentar": "Die Begründung muss zwei Dinge leisten: Jeder Fall hat eine Zeile, und kein Fall steht in zwei Zeilen. Die Partnergruppe prüft genau das.",
     "auftrag": [
-     "22 Minuten",
-     "Vergleicht eure Wege und gestaltet ein Beweisplakat.",
-     "Je zwei Gruppen",
+     "22 Minuten, nach 12 Minuten Tausch",
+     "Begründet mit einem Plakat, dass es genau so viele Fälle sind.",
+     "Erst die eigene Gruppe, dann zwei Gruppen zusammen",
      "Tabelle, Trennstäbe",
-     "Fertig, wenn Ordnung, Rechnung und Satz auf dem Plakat stehen.",
-     "Die Partnergruppe sucht eine Lücke",
+     "Fertig seid ihr, wenn Ordnung, Rechnung und Begründung auf dem Plakat stehen.",
+     "Die Partnergruppe sucht eine Lücke.",
      "Plakat, Forscherblatt Aufgaben 2 und 3"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Erklärt die Ordnung an 5 Murmeln und schreibt die Summe 6 + 5 + 4 + 3 + 2 + 1 = 21."
+      "t": "Prüft zwei Zeilen aus Aufgabe 2 mit den Perlen nach und erklärt die Ordnung an 5 Murmeln mit der Summe 6 + 5 + 4 + 3 + 2 + 1 = 21."
      },
      {
       "n": "Erweitert",
@@ -353,8 +353,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Wie viele Verteilungen hat man bei 12 Murmeln? Schreibt eine Rechnung, ohne alle Fälle aufzuschreiben.“\nSammelt eine Vorhersage und lässt sie begründen: „Womit beginnt die Summe und warum?“",
-    "kinder": "Schreiben 13 + 12 + … + 1 = 91.\nBegründen: „Rot kann 0 bis 12 sein. Bei Rot 0 gibt es 13 Fälle.“\nSchnelle Paare: „Ohne leere Dose sind es bei 10 nur 36.“",
+    "lehrer": "Fragt: „Wie viele Verteilungen gibt es bei 12 Murmeln? Schreibt eine Rechnung, ohne die Fälle aufzuschreiben.“\nWer fertig ist, bearbeitet Aufgabe 5 ohne leere Dose.\nSammelt eine Vorhersage: „Womit beginnt die Summe und warum?“",
+    "kinder": "Schreiben 13 + 12 + … + 1 = 91.\nBegründen: „Rot kann 0 bis 12 sein. Bei Rot 0 bleiben 12 für zwei Dosen, das sind 13 Fälle.“\nSchnelle Paare: „Ohne leere Dose lege ich zuerst in jede Dose eine Murmel. Bei 10 sind es 36.“",
     "medien": [
      {
       "typ": "blatt",
@@ -370,6 +370,16 @@
      "Fertig, wenn Rechnung und Begründung stehen.",
      "Vergleich mit dem Nachbarpaar",
      "Forscherblatt Aufgaben 4 und 5"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schaut auf die Tabelle am Plakat, schreibt für 12 nur den Anfang der Summe mit 13 + 12 + 11 und rechnet dann weiter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet auch Aufgabe 5 ohne leere Dose und erklärt den Unterschied."
+     }
     ]
    },
    {
@@ -387,8 +397,8 @@
      3,
      4
     ],
-    "lehrer": "Liest die Schätzzettel vom Anfang vor: „Warum liegen viele Tipps unter 66?“\nFragt: „Was hat euch geholfen, sicher zu werden?“\nVerteilt kleine Zettel: „Schreibe: Wie viele Verteilungen gibt es, wenn Rot 4 Murmeln hat?“",
-    "kinder": "Antworten: „Man denkt nicht an die leeren Dosen.“ „Die Ordnung.“\nSchreiben „7“ mit einem kurzen Grund: „Für Gelb und Blau bleiben 6 Murmeln, das gibt 0 bis 6.“",
+    "lehrer": "Liest einige Schätzzettel vor und zeigt 66: „Viele haben weniger geschätzt. Welche Fälle übersieht man leicht?“\nFragt: „Was hat euch sicher gemacht?“\nVerteilt kleine Zettel: „Wie viele Verteilungen gibt es, wenn Rot 4 Murmeln hat? Schreibe die Zahl und einen Grund.“",
+    "kinder": "Antworten: „Man denkt nicht an die leeren Dosen.“ „Die Ordnung.“\nSchreiben „7“ und den Grund: „Für Gelb und Blau bleiben 6 Murmeln, das gibt 0 bis 6.“",
     "medien": [
      {
       "typ": "frei",
@@ -398,9 +408,9 @@
     "kommentar": "Die Frage zu einem einzelnen Fall zeigt, ob die Ordnung nach Rot verstanden wurde."
    }
   ],
-  "material": "6 Vierergruppen: je 10 Perlen, 2 Stäbchen, 1 Notizblatt, 1 Plakat, Filzstifte\nLehrkraft: 3 Dosen (Rot, Gelb, Blau), 10 Murmeln, Haftzettel, 24 kleine Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wird ein Teil festgehalten, sind die beiden anderen eine Zerlegung in zwei Teile. So entsteht die Summe 11 + 10 bis 1.\n– Die Frage, ob 4 | 3 | 3 und 3 | 4 | 3 gleich sind, wird zu Beginn geklärt. Die Dosen haben Namen.\n– Alle 66 Fälle müssen nicht aufgeschrieben werden. Die Ordnung zählt.\nDifferenzierung\n– Basis: fünf Murmeln vollständig, Summe bis 21, Tippkarte.\n– Erweitert: zweite Ordnung, ohne leere Dose, Vorhersage für 12.\n– Alle legen, sammeln und erklären auf dem Plakat.\nWenn die Zeit knapp wird\n– Die Tabelle endet bei 4 und die Frage ohne leere Dose entfällt.\nWenn Gruppen früher fertig sind\n– Sie prüfen die Zahl für 20 Murmeln als Summe 21 + 20 bis 1.\nSicherheit\n– Stäbchen und Murmeln bleiben auf dem Tisch. Heruntergefallene Murmeln sofort aufheben.",
-  "sachanalyse": "Zerlegen in mehrere Teile\n– Zerlegen in mehrere Teilmengen erweitert die Aufgabe [[pkazzh 4]]\n– Kinder sollen eine Menge in mehrere Teilmengen zerlegen und die Handlung sprachlich begleiten [[pkaw20zz]]\n– Mit einem zweiten Einleger lässt sich in der Schüttelbox in drei Teile zerlegen [[brs 17]]\nVom Probieren zur Ordnung\n– Ausgehend vom unsystematischen Vorgehen entsteht eine Systematik in der Vielfalt der Zerlegungen [[pkazz 1]]\n– Kinder können begründen, warum alle Möglichkeiten gefunden wurden, und die Anzahl verallgemeinern [[pkazz 1]]\n– Zu jeder natürlichen Zahl n gibt es n + 1 Zerlegungen in zwei Teile, wenn die 0 mitzählt [[pkazz 12]]\n– Beim gegensinnigen Verändern nimmt ein Teil ab und der andere zu, die Gesamtmenge bleibt gleich [[pkazz 4]]\nSchwierigkeiten\n– Verteilungen, bei denen eine Teilmenge null ist, werden leicht vergessen [[pkazzh 4]]",
+  "material": "6 Vierergruppen: je 10 Perlen, 3 Stäbchen (das dritte für die Reserve), 1 Notizblatt, 1 Plakat, Filzstifte\nLehrkraft: 3 Dosen in Rot, Gelb, Blau, 10 Murmeln, 24 Haftzettel, 24 kleine Zettel",
+  "notizen": "Plan B\n– Findet eine Gruppe keine Ordnung, bekommt sie die Tippkarte.\n– Wird die Zeit knapp, endet die Tabelle bei 4 und die Frage ohne leere Dose entfällt.\nErwartete Ergebnisse\n– 1 bis 5 Murmeln: 3, 6, 10, 15, 21.\n– 10 Murmeln: 66, bei Rot 4 sind es 7. 12 Murmeln: 91. Ohne leere Dose: 36.\nSicherheit\n– Murmeln und Stäbchen bleiben auf dem Tisch. Heruntergefallene Murmeln sofort aufheben.\n– Bei den Menschenreihen genug Platz zwischen Tischen und Reihen lassen.\nOrganisation\n– Rollen nach 5 Minuten im Uhrzeigersinn wechseln.\n– Alle 66 Fälle müssen nicht aufgeschrieben werden.\n– Fertige Gruppen rechnen 20 Murmeln: 231.",
+  "sachanalyse": "Zerlegen in mehrere Teile\n– Zerlegen in mehrere Teilmengen erweitert die Aufgabe [[pkazzh 4]]\n– Kinder sollen eine Menge in mehrere Teilmengen zerlegen und die Handlung sprachlich begleiten [[pkaw20zz]]\n– Mit einem zweiten Einleger lässt sich in der Schüttelbox in drei Teile zerlegen [[brs 17]]\nVom Probieren zur Ordnung\n– Ausgehend vom unsystematischen Vorgehen entsteht eine Systematik in der Vielfalt der Zerlegungen [[pkazz 1]]\n– Zur Förderung besonderer Stärken gehört es, die Vollständigkeit zu begründen und die Anzahl der Möglichkeiten zu verallgemeinern [[pkazz 1]]\n– Zu jeder natürlichen Zahl n gibt es n + 1 Zerlegungen in zwei Teile, wenn die 0 mitzählt [[pkazz 12]]\n– Beim gegensinnigen Verändern nimmt ein Teil ab und der andere zu, die Gesamtmenge bleibt gleich [[pkazz 4]]\nSchwierigkeiten\n– Zerlegungen mit der 0 als einer Teilmenge werden manchmal nicht berücksichtigt [[pkazzh 4]]",
   "lernvoraussetzungen": "Die Kinder kennen die Zerlegung in zwei Teile und das Zerlegungshaus. Sie addieren mehrere Zahlen bis 100 sicher und halten Ergebnisse in Tabellen fest.",
   "lv": {
    "vw": [
@@ -472,15 +482,15 @@
   ],
   "vorher": [
    {
-    "t": "Drei Dosen beschriften und 10 Murmeln bereitlegen",
+    "t": "Drei Dosen farbig beschriften und 10 Murmeln bereitlegen",
     "tage": 1
    },
    {
-    "t": "Für 6 Gruppen je 10 Perlen und 2 Stäbchen in Schälchen packen",
+    "t": "Für 6 Gruppen Perlen und Stäbchen in Schalen packen",
     "tage": 1
    },
    {
-    "t": "Forscherblätter kopieren und Tippkarten schneiden",
+    "t": "Forscherblatt 24 mal kopieren, Tippkarten schneiden",
     "tage": 1
    }
   ],
@@ -519,7 +529,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Halte den ersten Stab fest: Rot hat 0. Schiebe nur den zweiten Stab. Dann Rot 1.",
+      "v": "Stab 1 bleibt stehen. Schiebe Stab 2. Dann rückt Stab 1 weiter.",
       "r": "",
       "bild": ""
      }
@@ -529,9 +539,44 @@
     "id": "k3",
     "name": "Tafelbild und Lösungen",
     "art": "text",
-    "text": "Verteilungen: Rot | Gelb | Blau\n\n10 Murmeln: Rot 0 hat 11 Fälle, Rot 1 hat 10, … Rot 10 hat 1.\n11 + 10 + 9 + … + 1 = 66\n\n1 → 3 · 2 → 6 · 3 → 10 · 4 → 15 · 5 → 21\n12 Murmeln: 13 + 12 + … + 1 = 91\nOhne leere Dose, 10 Murmeln: 36"
+    "text": "Verteilungen: Rot | Gelb | Blau\n\nMurmeln          1    2    3    4    5\nMöglichkeiten    3    6   10   15   21\n\nVon 3 zu 4: Die 10 alten Fälle bekommen eine rote Murmel dazu.\nNeu sind die 5 Fälle mit Rot 0. 10 + 5 = 15\n\n10 Murmeln: Rot 0 hat 11 Fälle, Rot 1 hat 10, … Rot 10 hat 1.\n11 + 10 + 9 + … + 1 = 66\n\n12 Murmeln: 13 + 12 + … + 1 = 91\nOhne leere Dose, 10 Murmeln: 8 + 7 + … + 1 = 36\nVier Dosen, 3 Murmeln: 10 + 6 + 3 + 1 = 20"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vier Dosen",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "„Jetzt gibt es eine vierte, grüne Dose und nur 3 Murmeln. Wie viele Verteilungen sind es? Nutzt, was ihr über drei Dosen wisst.“",
+   "kinder": "Legen Grün der Reihe nach auf 0, 1, 2 und 3.\nLesen aus der Tabelle die Fälle für die übrigen Dosen ab: 10 + 6 + 3 + 1 = 20.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 3 Perlen, 3 Stäbchen"
+    }
+   ],
+   "kommentar": "Lohnt sich für die ganze Klasse, wenn die Vorhersage schnell gelingt. Dieselbe Idee, einen Teil festzuhalten, führt eine Stufe weiter."
+  },
+  "dida": {
+   "exemplar": "Die drei Dosen stehen für Anzahlfragen, bei denen Probieren an seine Grenze kommt und nur eine Ordnung Sicherheit gibt. Die Kinder halten eine Größe fest und führen die Aufgabe auf die bekannte Zerlegung in zwei Teile zurück. Dieses Zurückführen auf Gelöstes ist eine allgemeine Strategie beim Problemlösen.",
+   "gegenwart": "Kinder in Klasse 4 verteilen Karten, Süßigkeiten oder Aufgaben auf drei Leute und streiten, wie man es noch machen könnte. Bei Spielen fragen sie, wie viele Kombinationen es gibt. Die Stunde nimmt diese Frage ernst und zeigt, dass Schätzen hier weit danebenliegen kann.",
+   "zukunft": "In den weiterführenden Schulen kehrt das systematische Zählen in der Kombinatorik und der Wahrscheinlichkeit wieder, etwa bei mehreren Würfeln. Die Summe 11 + 10 bis 1 ist ein früher Kontakt mit Dreieckszahlen. Wichtiger als diese Namen ist die Gewohnheit, Vollständigkeit zu begründen.",
+   "struktur": "Ist die rote Zahl festgelegt, muss nur noch der Rest auf zwei Dosen verteilt werden, und dafür gibt es einen Fall mehr, als der Rest Murmeln hat. Jede Verteilung gehört zu genau einer roten Zahl, deshalb darf man die Zeilen addieren, ohne etwas doppelt zu zählen. Von einer Murmelzahl zur nächsten kommen genau die Fälle einer neuen Zeile hinzu.",
+   "zugang": "Die Frage klingt harmlos, und die Schätzungen gehen weit auseinander. Perlen und Stäbe machen jeden Fall in Sekunden herstellbar, auch leere Dosen: Dann liegt ein Stab am Rand oder beide liegen nebeneinander. Beim wilden Schieben entstehen Wiederholungen, die nach einer Ordnung verlangen.",
+   "reduktion": "Die Dosen sind unterscheidbar, die Murmeln nicht. Gezählt wird bis 12 Murmeln und mit drei Dosen; eine Formel mit Variablen und der Begriff Kombination bleiben weg. Die Vereinfachung ist fachlich richtig, weil sich die Anzahl tatsächlich als Summe der Zeilen ergibt.",
+   "methodik": "Zuerst suchen die Gruppen ohne vorgegebene Ordnung, erst danach klärt die Tabelle mit kleinen Zahlen das Muster. Die fertige Ordnung nach Rot vorzumachen, würde die eigentliche Denkleistung wegnehmen. Das Plakat mit Prüfung durch eine zweite Gruppe verlangt eine Begründung, die ohne die Sprecher verständlich sein muss.",
+   "diff": "Alle legen, ordnen, begründen auf einem Plakat und sagen die 12 voraus. Die Basis arbeitet beim Suchen mit 5 Perlen, hat die Tippkarte und stützt die Vorhersage auf die Tabelle. Erweitert sucht eine zweite Ordnung und klärt den Fall ohne leere Dose. Die Lehrkraft gibt die Tippkarte erst, wenn eine Gruppe nach einigen Minuten noch keine feste Stelle gefunden hat.",
+   "schwierig": "Gruppen vergessen die Fälle mit leeren Dosen; dann legt die Lehrkraft beide Stäbe nebeneinander und fragt, was Gelb bekommt. Manche addieren nur bis 10 statt bis 11, weil sie die Zeile Rot 0 oder ihren Fall mit Blau 0 auslassen; hier wird die Zeile ausgeschrieben. Beim Weiterrechnen verlängern manche das Muster ohne Grund, dann fragt die Lehrkraft nach den neuen Fällen."
+  }
  },
  "blaetter": [
   {
@@ -636,7 +681,7 @@
      "typ": "aufgabe",
      "anw": "Warum bist du sicher, dass keine Möglichkeit fehlt und keine doppelt ist?",
      "loesung": "Ich ordne nach der roten Dose. Für jede rote Zahl teilt sich der Rest auf Gelb und Blau: 11 + 10 + 9 + … + 1 = 66.",
-     "z": 5,
+     "z": 8,
      "lin": "",
      "niveau": 2
     },
@@ -644,7 +689,7 @@
      "typ": "aufgabe",
      "anw": "Sage voraus: Wie viele Möglichkeiten gibt es bei 12 Murmeln? Schreibe die Rechnung.",
      "loesung": "13 + 12 + 11 + … + 1 = 91",
-     "z": 4,
+     "z": 6,
      "lin": "",
      "niveau": 2
     },
@@ -652,7 +697,7 @@
      "typ": "aufgabe",
      "anw": "Keine Dose darf leer sein. Wie viele Möglichkeiten gibt es bei 10 Murmeln?",
      "loesung": "36. Lege zuerst in jede Dose 1 Murmel. 7 bleiben übrig: 8 + 7 + … + 1 = 36.",
-     "z": 4,
+     "z": 6,
      "lin": "",
      "niveau": 3
     }

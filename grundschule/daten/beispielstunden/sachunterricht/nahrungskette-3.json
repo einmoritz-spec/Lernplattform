@@ -34,7 +34,7 @@
     "diff": {
      "an": true,
      "basis": "durch Wählen zwischen zwei Bildkarten",
-     "erw": "durch Aussuchen aus allen Karten, auch zwei Speisen für den Igel"
+     "erw": "durch Aussuchen aus allen Karten, beim Igel auch mit beiden Speisen"
     }
    },
    {
@@ -90,8 +90,8 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "durch Zeigen auf eine andere Karte oder auf die Tür",
-     "erw": "mit der Idee, wo im Garten das Tier neues Futter suchen könnte"
+     "basis": "durch Zeigen auf das fehlende Futter oder auf die Tür",
+     "erw": "mit der Idee, wo das Tier neues Futter suchen könnte, und wen das noch trifft"
     }
    }
   ],
@@ -110,16 +110,23 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt das Schild „Gasthaus zur Hecke“ und einen leeren Pappteller in die Mitte.\nErzählt „Sechs Gäste haben Hunger“ (Notizen) und hängt bei jedem Gast die Tierkarte um den Hals eines Kindes.\nFragt: „Was bekommst du, wenn du Hunger hast? Und diese Gäste?“\nKündigt an: „Ihr seid heute Köche, Kellner und Gäste.“",
+    "lehrer": "Legt das Schild „Gasthaus zur Hecke“ und einen leeren Pappteller in die Mitte.\nErzählt „Sechs Gäste haben Hunger“ und hängt bei jedem Gast einem Kind die Tierkarte um.\nFragt: „Du hast Hunger: Was magst du? Und was wollen diese Gäste?“\nKündigt an: „Ihr seid heute Köche, Kellner, Gäste und Prüfer. Wir finden heraus, wer was frisst.“",
     "kinder": "Hören zu. Sechs Kinder spielen die Gäste und machen eine passende Bewegung.\nVermuten: „Die Schnecke mag Salat“, „Das Eichhörnchen will Nüsse“.\nMerken: Nicht alle wollen dasselbe.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Schild „Gasthaus zur Hecke“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten der Gäste"
      },
      {
-      "typ": "frei",
-      "name": "6 Tierkarten mit Band"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wirtshausschild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Geschichte „Sechs Gäste haben Hunger“"
      },
      {
       "typ": "frei",
@@ -141,16 +148,22 @@
     "tz": [
      3
     ],
-    "lehrer": "Spielt mit drei Kindern eine Runde vor: Gast Amsel sitzt, Koch holt in der Küche eine Karte, Kellner serviert.\nMacht vor, wie man ein falsches Essen zurückschickt: „Nein danke, ich kann das nicht essen.“\nZeigt die Bildkarten in der Küche und benennt jede mit den Kindern.",
-    "kinder": "Schauen zu, sprechen die Namen der Speisen nach.\nWiederholen den Ablauf mit den Fingern: bestellen, kochen, servieren, essen.",
+    "lehrer": "Zeigt die Futterkarten in der Küche und benennt jede mit den Kindern.\nSpielt mit drei Kindern eine Runde vor: Die Amsel sitzt, der Koch holt ein Futter, der Kellner bringt es.\nMacht vor, wie man falsches Essen zurückschickt: „Nein danke, ich kann das nicht essen.“\nZeigt, wie die Prüferin in den Umschlag schaut und nickt.\nZeigt den Gong: Gästekarte mit Umschlag wandert zum nächsten Tisch, die Rollenzeichen wandern am Tisch einen Platz weiter.",
+    "kinder": "Schauen zu und sprechen die Namen der Speisen nach.\nZählen den Ablauf an den Fingern auf: bestellen, holen, bringen, essen, prüfen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Küchentisch mit Futterkarten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Futterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenzeichen"
      },
      {
       "typ": "frei",
-      "name": "6 Pappteller"
+      "name": "Küchentisch mit 6 Papptellern"
      }
     ],
     "kommentar": "Ein vorgespielter Durchgang erklärt den Ablauf ohne Lesen. Das Zurückschicken wird geübt, damit niemand aus Höflichkeit alles annimmt."
@@ -170,32 +183,53 @@
      2,
      3
     ],
-    "lehrer": "Setzt je einen Gast an sechs Tische. Gibt das Startzeichen.\nGeht herum und fragt die Köche: „Warum dieses Futter für diesen Gast?“\nNach 6 Minuten Glocke: „Jetzt tauscht ihr am Tisch die Rollen!“\nBietet den Köchen mit zwei Karten nur diese Auswahl an.",
-    "kinder": "Ein Kind ist Gast, eines Koch, eines Kellner, eines Prüfer.\nKoch holt eine Karte, Kellner serviert, der Gast sagt „Ja, ich fresse Salat“ oder „Nein, ich bin eine Schnecke“ und schickt zurück.\nPrüfer schaut auf die Gästekarte und nickt oder fragt nach.\nBei der Glocke wandern die Rollen weiter. Der Teller wird abgeräumt und neu gedeckt.",
+    "lehrer": "Setzt je einen Gast an sechs Tische und gibt das Startzeichen.\nFragt die Köche: „Warum dieses Futter für diesen Gast?“\nLässt nach jeweils 3 Minuten den Gong hören: „Die Gäste ziehen weiter, die Rollen auch.“\nGibt Köchen, die lange zögern, nur zwei Karten zur Wahl.",
+    "kinder": "Der Koch holt eine Futterkarte, der Kellner bringt sie auf dem Teller.\nDer Gast sagt „Ja, ich fresse Salat“ oder „Nein, ich bin eine Schnecke“ und schickt Falsches zurück.\nDer Prüfer schaut in den Umschlag und nickt oder fragt nach.\nBeim Gong wandern Gästekarte und Umschlag zum nächsten Tisch, die Rollenzeichen einen Platz weiter.\nNach vier Runden hat jedes Kind jede Rolle einmal gespielt.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Tisch Tierkarte, Pappteller, Rollenzeichen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Futterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenzeichen"
      },
      {
       "typ": "frei",
-      "name": "Küchentisch mit Futterkarten, Salatblätter, Glocke"
+      "name": "je Tisch 1 Pappteller, 6 Umschläge mit Prüfkarte, 1 Gong oder Glocke"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
-    "kommentar": "Die Gäste lehnen falsches Futter ab, darum müssen Köche genau überlegen. Jede Rolle hat eine Handlung, sodass keines nur zusieht.",
+    "kommentar": "Mit jeder Runde kommt ein anderer Gast an den Tisch, deshalb muss neu überlegt werden. Jede Rolle hat eine eigene Handlung, sodass niemand nur zusieht.",
     "auftrag": [
-     "12 Minuten, nach 6 Minuten Rollentausch",
+     "12 Minuten, alle 3 Minuten Wechsel",
      "Bringt eurem Gast sein Essen.",
      "In der Vierergruppe: Gast, Koch, Kellner, Prüfer",
-     "Bildkarten, Lehrkraft, Prüferkind",
+     "Bildkarten, Prüfkarte im Umschlag, Lehrkraft",
      "Fertig, wenn euer Teller ein passendes Futter hat.",
-     "Der Gast sagt, ob es schmeckt",
-     "Rollenspiel „Gasthaus zur Hecke“"
+     "Der Gast nimmt an, der Prüfer vergleicht mit dem Umschlag.",
+     "Gasthaus zur Hecke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Als Koch zwischen zwei Karten wählen, als Gast mit „Ja“ oder „Nein“ und dem Namen antworten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Als Koch aus der ganzen Küche wählen, als Gast mit „weil“ antworten, beim Igel beide Speisen bringen."
+     }
     ]
    },
    {
@@ -214,19 +248,15 @@
      2,
      4
     ],
-    "lehrer": "Klingelt: „Panne! Heute gibt es keine Schnecken.“ Räumt die Schneckenkarten vom Küchentisch und von den Tellern.\nFragt die Tische nacheinander: „Wer bleibt hungrig? Was macht euer Gast?“\nZweite Panne: „Heute gibt es keine Blattläuse.“",
-    "kinder": "Prüfen ihren Teller: Fehlt etwas?\nDer Igel zeigt: „Ich habe noch Käfer.“ Die Amsel sagt: „Ich muss woanders suchen.“\nDer Marienkäfer steht auf und spielt, dass er wegfliegt.",
+    "lehrer": "Klingelt: „Panne! Heute gibt es keinen Salat.“ Sammelt die Salatkarten ein.\nFragt: „Wer bleibt hungrig? Was macht die Schnecke?“ Bittet die Schnecke, vor die Tür des Gasthauses zu gehen.\nFragt die Amsel: „Du wartest auf eine Schnecke. Was ist jetzt?“\nZweite Panne: „Heute gibt es keine Blattläuse.“\nSagt: „In echt frisst die Schnecke auch andere Blätter. Und die Amsel auch Würmer. Manche Tiere finden etwas anderes, manche müssen weiterziehen.“",
+    "kinder": "Die Schnecke sagt: „Ich habe Hunger, ich gehe weg.“\nDie Amsel überlegt: „Dann kommt auch meine Schnecke nicht. Ich muss woanders suchen.“\nDer Marienkäfer spielt, dass er wegfliegt.\nDie anderen prüfen ihren Teller: Fehlt etwas?",
     "medien": [
      {
       "typ": "frei",
-      "name": "die gedeckten Teller"
-     },
-     {
-      "typ": "frei",
-      "name": "Glocke"
+      "name": "die gedeckten Teller, Glocke"
      }
     ],
-    "kommentar": "Wenn etwas fehlt, zeigt sich, dass Tiere nicht beliebig alles fressen. Manche haben eine zweite Wahl, andere müssen weiter."
+    "kommentar": "Fehlt der Salat, geht die Schnecke, und dann fehlt auch der Amsel etwas. So erleben die Kinder eine Folge über zwei Tiere ohne Pfeil und ohne Fachwort."
    },
    {
     "phase": "Reflexion: Wer war vorher selbst Gast?",
@@ -243,8 +273,8 @@
      2,
      4
     ],
-    "lehrer": "Legt die sechs Teller in die Mitte. Jedes Tier sagt sein Essen.\nHebt den Teller der Amsel: „Auf ihrem Teller liegt die Schnecke. Was hat die Schnecke gegessen?“\nFragt: „Kann ein Tier dort leben, wo es nichts zu fressen findet?“\nDaumenprobe: „Ich weiß, was ein Tier aus unserem Garten frisst.“",
-    "kinder": "Sagen ihr Essen.\nMerken: „Die Schnecke hat Salat gefressen. Jetzt frisst die Amsel die Schnecke.“\nAntworten: „Nein, dann muss es weg oder hat Hunger.“\nZeigen mit dem Daumen.",
+    "lehrer": "Legt die sechs Teller in die Mitte. Jedes Tier sagt sein Essen.\nHebt den Teller der Amsel: „Auf ihrem Teller liegt die Schnecke. Was hat die Schnecke gefressen?“\nFragt: „Kann ein Tier dort leben, wo es nichts zu fressen findet?“\nDaumenprobe: „Ich weiß, was ein Tier aus unserem Garten frisst.“",
+    "kinder": "Sagen das Essen.\nMerken: „Die Schnecke hat Salat gefressen. Und die Amsel frisst die Schnecke.“\nAntworten: „Nein, dann muss es weg oder hat Hunger.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
@@ -254,9 +284,9 @@
     "kommentar": "Der Teller der Amsel zeigt ohne Pfeile und Fachwörter, dass ein Tier selbst Nahrung für ein anderes sein kann. Die Frage zum Leben bündelt den Kern."
    }
   ],
-  "material": "Schild „Gasthaus zur Hecke“, 1 Glocke, Timer\n6 Tierkarten mit Band (Bild): Schnecke, Amsel, Igel, Marienkäfer, Eichhörnchen, Spinne\nFutterkarten mit Bild: je 4 Salat, Schnecke, Käfer (dunkler Laufkäfer), Blattlaus, Haselnuss, Fliege. Dazu 6 echte Salatblätter.\n12 Pappteller (6 für das Spiel, 6 Reserve), je Tisch Rollenzeichen: Gast (Tierkarte), Koch (Löffel), Kellner (Tuch), Prüfer (Lupe)\nJe Tisch eine Gästekarte mit dem richtigen Futter als Bild für den Prüfer (Notizen)\nBasis: Koch bekommt am Tisch zwei Karten zur Wahl (eine passend, eine nicht). Erweitert: freie Auswahl in der Küche.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Jedes Tier braucht sein eigenes Futter. Nur wo es das findet, kann es leben.\n– Keine Pfeilketten, keine Fachwörter.\nText zum Erzählen\n– „Am Rand des Gartens steht eine dichte Hecke. Darunter hat heute ein Gasthaus geöffnet. Sechs Gäste klopfen an: eine Schnecke, eine Amsel, ein Igel, ein Marienkäfer, ein Eichhörnchen und eine Spinne. Alle haben Hunger. Aber nicht alle wollen dasselbe essen.“\nGästekarten für den Prüfer\n– Schnecke: Salat. Amsel: Schnecke. Igel: Schnecke, Käfer.\n– Marienkäfer: Blattlaus. Eichhörnchen: Haselnuss. Spinne: Fliege.\n– Die Tiere fressen noch mehr. Schlägt ein Kind etwas Richtiges vor, zum Beispiel Regenwürmer für die Amsel, gilt das.\nDie vier Rollen\n– Nach 6 Minuten tauschen Gast und Kellner, Koch und Prüfer. Die Tierkarte bleibt am Tisch.\n– Gastsätze: „Ja, ich fresse Salat.“ „Nein, Nüsse fresse ich nicht, ich bin eine Schnecke.“\nDifferenzierung\n– Basis: Zweier-Teller zur Wahl, kurzer Gastsatz.\n– Erweitert: freie Wahl, zwei Speisen für den Igel, sagen, wo man sie im Garten findet (unter Laub, an Pflanzen).\n– Alle spielen mindestens zwei Rollen.\nSicherheit\n– Echte Nüsse bleiben weg (Allergie), Haselnuss nur als Bild. Salatblätter nicht essen.\nWenn die Zeit knapp wird\n– Nur eine Panne (Schnecken), die Rollen wechseln nicht.",
-  "sachanalyse": "Wer frisst was?\n– Spinnen fangen große Mengen Insekten [[gaf 57]]\n– Ein Marienkäfer frisst am Tag im Durchschnitt 50 Blattläuse [[gaf 76–77]]\n– Eichhörnchen fressen Samen und Nüsse, vor allem Eicheln, Bucheckern und Fichtenzapfen [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\n– Maulwürfe fressen Schnecken und Engerlinge [[gaf 58]]\n– Schnecken fressen gern junge Salatpflanzen und sind selbst Nahrung für Igel, Kröten und Vögel [[gaf 55]]\n– Amseln vertilgen im Garten Schnecken [[gaf 65]]\nEin Tier, das viele Wege hat\n– Ein Räuber ernährt sich meist von verschiedenen Beutetieren, ein Pflanzenfresser von mehreren Pflanzenarten [[sknn]]\n– Ein Dachs ist ein Allesfresser, der zum Beispiel Regenwürmer und Früchte frisst [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\nFressen und gefressen werden\n– Blattläuse saugen Pflanzensaft und sind Verbraucher, die direkt von Pflanzen leben [[lkb 133]]",
+  "material": "Schild, 6 Tierkarten mit Band, Futterkarten, 6 Sätze Rollenzeichen\n6 Umschläge mit Prüfkarten\n12 Pappteller, 1 Glocke, Timer",
+  "notizen": "Prüfer und Regeln\n– Die Prüfkarte zeigt ein passendes Futter. Die Tiere fressen noch mehr: Nennt ein Kind etwas Richtiges, zum Beispiel Regenwürmer für die Amsel, gilt das.\nErwartetes Ergebnis\n– Jedes Kind nennt mindestens für ein Tier sein Futter und sagt, dass ein Tier ohne Futter weiterziehen muss oder hungert.\nSicherheit\n– Keine echten Nüsse (Allergie) und keine echten Tiere. Alles nur als Bild.\nPlan B\n– Zeit knapp: drei Runden statt vier, nur eine Panne.\n– Zu laut: Die Köche holen nacheinander, die Gruppe mit dem leisesten Tisch beginnt.\nOrganisation\n– Laufwege frei halten, Küche in der Raummitte.",
+  "sachanalyse": "Wer frisst was?\n– Die Spanische Wegschnecke frisst gern junge Salatpflanzen [[gaf 55]]\n– Amseln sind als Schneckenfresserinnen im Garten nützlich [[gaf 65]]\n– Ein Marienkäfer frisst am Tag im Durchschnitt 50 Blattläuse [[gaf 76–77]]\n– Spinnen fangen große Mengen Insekten [[gaf 57]]\n– Eichhörnchen fressen Samen und Nüsse, vor allem Eicheln, Bucheckern und Fichtenzapfen [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\nEin Tier, das viele Wege hat\n– Ein Räuber ernährt sich meist von verschiedenen Beutetieren, ein Pflanzenfresser von mehreren Pflanzenarten [[sknn]]\n– Ein Dachs ist ein Allesfresser, der zum Beispiel Regenwürmer und Früchte frisst [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\nFressen und gefressen werden\n– Die Wegschnecke dient Igel, Käfern, Kröten, Schlangen und Vögeln als Nahrung [[gaf 55]]\n– Blattläuse saugen Pflanzensaft und leben direkt von Pflanzen [[lkb 133]]",
   "lernvoraussetzungen": "Die Kinder kennen einige Gartentiere vom Sehen und aus Büchern. Rollenspiele mit einfachen Sätzen sind möglich, Lesen ist nicht nötig. Pfeile und Fachwörter sind nicht bekannt.",
   "lv": {
    "vw": [
@@ -317,7 +347,199 @@
    "Der Schüler kann als Gast beim Essen mit einem ganzen Satz das Annehmen oder Zurückschicken des Futters begründen.",
    "Der Schüler kann im Gasthaus zuverlässig die Aufgabe als Gast, Koch, Kellner oder Prüfer ausführen.",
    "Der Schüler kann an der Panne in der Küche mit eigenen Worten vermuten, was ein Tier tut, wenn sein Futter fehlt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer frisst das?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Hält eine Futterkarte hoch und fragt: „Welcher Gast freut sich?“\nBeginnt mit Haselnuss und Blattlaus, dann die Schnecke: „Schaut genau, wer alles?“\nFragt: „Was passiert, wenn zwei Gäste dasselbe wollen und es nur eine Schnecke gibt?“",
+   "kinder": "Machen die Bewegung des passenden Tieres.\nBei der Schnecke spielen Amsel und Igel: „Wir beide!“\nSagen: „Dann bleibt einer hungrig.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Futterkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Pannen schnell besprochen sind. Die Schnecke zeigt, dass mehrere Tiere dasselbe fressen können."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierkarten der Gäste",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schnecke",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schnecke.webp"
+     },
+     {
+      "v": "Amsel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/amsel.webp"
+     },
+     {
+      "v": "Igel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     },
+     {
+      "v": "Marienkäfer",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp"
+     },
+     {
+      "v": "Eichhörnchen",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/eichhoernchen.webp"
+     },
+     {
+      "v": "Spinne",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/spinne.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Futterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Salat",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/salat.webp",
+      "n": 5
+     },
+     {
+      "v": "Schnecke",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schnecke.webp",
+      "n": 6
+     },
+     {
+      "v": "Käfer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='40' rx='13' ry='18'/><path d='M32 26v32'/><circle cx='32' cy='16' r='7'/><path d='M27 10l-7-7M37 10l7-7M19 32l-12-7M19 42H6M20 52L8 60M45 32l12-7M45 42h13M44 52l12 8'/></svg>",
+      "n": 5
+     },
+     {
+      "v": "Blattlaus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 36c0-12 12-18 24-14s16 14 10 20-34 8-34-6z'/><circle cx='17' cy='34' r='1'/><path d='M16 27Q12 12 4 10M22 24Q22 12 16 6M22 47l-6 12M32 48l-2 12M42 46l5 12M46 26l10-8M50 32l10-4'/></svg>",
+      "n": 5
+     },
+     {
+      "v": "Haselnuss",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/haselnuss.webp",
+      "n": 5
+     },
+     {
+      "v": "Fliege",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='38' rx='7' ry='15'/><circle cx='32' cy='17' r='7'/><path d='M27 28C8 16 2 28 8 36s16 4 19-1M37 28c19-12 25 0 19 8s-16 4-19-1M25 44l-9 10M39 44l9 10M28 52l-3 10M36 52l3 10'/></svg>",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenzeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gast",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Koch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='16' rx='11' ry='14'/><path d='M32 30v30'/></svg>"
+     },
+     {
+      "v": "Kellner",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Prüfer",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wirtshausschild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gasthaus zur Hecke",
+      "r": "",
+      "bild": "zeichen:haus"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Geschichte zum Erzählen",
+    "art": "text",
+    "text": "„Am Rand des Gartens steht eine dichte Hecke. Darunter hat heute ein Gasthaus geöffnet. Sechs Gäste klopfen an: eine Schnecke, eine Amsel, ein Igel, ein Marienkäfer, ein Eichhörnchen und eine Spinne. Alle haben Hunger. Aber nicht alle wollen dasselbe essen.“\n\nPrüfkarten in den Umschlägen\nSchnecke: Salat. Amsel: Schnecke. Igel: Schnecke und Käfer.\nMarienkäfer: Blattlaus. Eichhörnchen: Haselnuss. Spinne: Fliege."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Tierkarten, Futterkarten, Rollenzeichen und Schild drucken und schneiden",
+    "tage": 3
+   },
+   {
+    "t": "6 Umschläge packen: außen das Tier, innen die Prüfkarte mit dem Futter. Band an die Tierkarten binden",
+    "tage": 1
+   },
+   {
+    "t": "Küchentisch mit den Futterkarten in sechs Häufchen aufbauen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die sechs Gäste stehen für Tiere im Garten und an der Hecke. An ihnen zeigt sich, was für jedes Tier gilt: Es braucht passende Nahrung, und dort, wo es sie findet, kann es leben.",
+   "gegenwart": "Erstklässler kennen Hunger und Lieblingsessen genau. Schnecken am Salat, Amseln auf dem Rasen und Spinnennetze haben viele schon gesehen, ohne zu fragen, wovon diese Tiere leben.",
+   "zukunft": "Dass Tiere bestimmtes Futter brauchen, ist die Grundlage für spätere Nahrungsketten und für die Frage, wie man Lebensräume schützt. Der Fall der fehlenden Schnecke nimmt die Kette als Erlebnis vorweg, ohne sie zu benennen.",
+   "struktur": "Tier und Futter passen zueinander. Fehlt das Futter, muss das Tier suchen oder weiterziehen. Ein Tier kann selbst Futter sein, darum wirkt eine Lücke über das erste Tier hinaus.",
+   "zugang": "Im Gasthaus darf man bestellen, ablehnen und prüfen. Die Kinder handeln mit Bildkarten und Tellern und brauchen kein Wort zu lesen. Die Panne wirft von selbst die Frage auf, was der hungrige Gast nun tut.",
+   "bildung": "Die Kinder erfahren, dass Tiere eigene Bedürfnisse haben, die nicht den menschlichen gleichen. Sie erleben, dass sie für einen Gast sorgen und eine falsche Wahl ohne Ärger verbessern können.",
+   "reduktion": "Jeder Gast hat im Spiel nur ein Futter, der Igel zwei. In Wirklichkeit fressen die Tiere mehr, das sagt die Lehrkraft bei der Panne. Pfeile und das Wort Nahrungskette bleiben weg. Die Wahl ist vereinfacht, aber keine Zuordnung ist falsch.",
+   "lernaufgabe": "„Bringt eurem Gast das Essen, das er fressen kann.“ Die Aufgabe ist am Teller sofort prüfbar, weil der Gast annimmt oder zurückschickt. So entsteht Nachfragen zwischen Koch, Gast und Prüfer ohne Belehrung.",
+   "methodik": "Ein vorgespielter Durchgang ersetzt die schriftliche Anleitung. Die wandernden Gäste sorgen für vier verschiedene Entscheidungen je Tisch. Ein Bilderlotto wäre ruhiger, verlangte aber keinen Satz und kein Zurückschicken. Die Panne kommt erst, wenn die Paare aus Tier und Futter sicher sind.",
+   "diff": "Alle spielen jede Rolle und prüfen. Basis wählt zwischen zwei Karten und antwortet kurz. Erweitert sucht aus der ganzen Küche, begründet mit „weil“ und überlegt bei der Panne, wen die Lücke noch trifft. Über zwei Karten entscheidet die Lehrkraft, wenn ein Koch in der ersten Runde nicht zugreift.",
+   "schwierig": "Kinder geben dem Gast ihr eigenes Lieblingsessen: fragen, ob das Tier das im Garten findet. Ein Gast nimmt aus Höflichkeit alles an: den Prüfer in den Umschlag schauen lassen. „Die Schnecke holt sich einfach irgendetwas“: erzählen, dass sie Pflanzen braucht und keine Fliege fängt.",
+   "momente": "Im Gasthaus: Schickt der Gast Falsches zurück und kann sagen, wer er ist? Beim Prüfen: Vergleicht das Kind Teller und Prüfkarte? Bei der Panne: Schließt es vom fehlenden Salat auf die Amsel oder nur auf die Schnecke?"
+  }
  },
  "blaetter": []
 }

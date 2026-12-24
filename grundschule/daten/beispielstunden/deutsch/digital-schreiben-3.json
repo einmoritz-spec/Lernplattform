@@ -1,596 +1,634 @@
 {
-"thema": "deutsch/digital-schreiben",
-"titel": "Wo wohnt das M? Unser Name kommt aus der Tastatur",
-"kurz": "Die Kinder suchen die Tasten ihres Namens auf Papier, tippen ihn als Tastenpiloten am Gerät und drucken ein Türschild.",
-"klasse": "1",
-"dauer": 45,
-"funktion": "Einführung",
-"plan": {
-"grobziel": "Erste Erfahrungen mit der Tastatur sammeln und den eigenen Vornamen am Gerät schreiben",
-"grobMeta": {
-"th": [
-"sach",
-"methode"
-],
-"kb": "Schreiben",
-"quelle": {
-"id": "th26-d-10",
-"t": "erste Erfahrungen mit digitalen Schreibgeräten (z.B. Tastatur, Tablet, Smartpen) sammeln"
-}
-},
-"grobziel2": "Sich beim gemeinsamen Tippen verständlich absprechen und aktiv am Gespräch beteiligen",
-"grobMeta2": {
-"th": [
-"sozial"
-],
-"kb": "Sprechen",
-"quelle": {
-"id": "th26-d-3",
-"t": "sich aktiv an Gesprächen beteiligen"
-}
-},
-"kinderziel": "Heute finde ich die Buchstaben meines Namens und tippe ihn selbst.",
-"zieleMeta": [
-{
-"teile": {
-"subj": "Die Schülerinnen und Schüler",
-"bed": "auf der Papiertastatur",
-"mass": "in der richtigen Reihenfolge",
-"inhalt": "die Tasten für die Buchstaben des eigenen Vornamens",
-"op": "markieren"
-},
-"th": [
-"methode"
-],
-"ab": "I",
-"kb": "Schreiben",
-"diff": {
-"an": true,
-"basis": "mit der Namenskarte, auf der die Buchstaben wie auf den Tasten groß stehen",
-"erw": "und zusätzlich die Leertaste und die Zurück-Taste zeigen"
-}
-},
-{
-"teile": {
-"subj": "Die Schülerinnen und Schüler",
-"bed": "am Gerät mit der Namenskarte",
-"mass": "Buchstabe für Buchstabe richtig",
-"inhalt": "den eigenen Vornamen",
-"op": "tippen"
-},
-"th": [
-"sach"
-],
-"ab": "II",
-"kb": "Schreiben",
-"diff": {
-"an": true,
-"basis": "während das Partnerkind für den ersten Buchstaben die Umschalttaste hält",
-"erw": "mit selbst gehaltener Umschalttaste und einem zweiten Wort nach der Leertaste"
-}
-},
-{
-"teile": {
-"subj": "Die Schülerinnen und Schüler",
-"bed": "bei einem falschen Buchstaben",
-"mass": "selbstständig",
-"inhalt": "ihn mit der Zurück-Taste",
-"op": "löschen"
-},
-"th": [
-"methode",
-"selbst"
-],
-"ab": "II",
-"kb": "Schreiben",
-"diff": {
-"an": true,
-"basis": "nachdem das Partnerkind auf die Taste gezeigt hat",
-"erw": "und sagen, dass die Taste den Buchstaben vor dem blinkenden Strich wegnimmt"
-}
-},
-{
-"teile": {
-"subj": "Die Schülerinnen und Schüler",
-"bed": "als Tastenpilot",
-"mass": "deutlich",
-"inhalt": "dem Partnerkind den nächsten Buchstaben",
-"op": "ansagen"
-},
-"th": [
-"sozial"
-],
-"ab": "I",
-"kb": "Sprechen",
-"diff": {
-"an": true,
-"basis": "durch Zeigen auf die Namenskarte und Nachsprechen des Lautes",
-"erw": "mit einem Hinweis zum Fundort wie „oben links“"
-}
-}
-],
-"phasen": [
-{
-"phase": "Aktivierungsphase: Wer wohnt in diesem Kasten?",
-"min": 6,
-"soz": [
-"kl"
-],
-"ort": "Sitzkreis",
-"methoden": [
-"Stummer Impuls",
-"Unterrichtsgespräch"
-],
-"tz": [
-1
-],
-"lehrer": "Legt eine alte Tastatur in die Mitte und schweigt.\nSagt: „In diesem Kasten wohnen Buchstaben. Jeder hat immer denselben Platz.“\nHält die Namenskarte MIA hoch: „Wo wohnt das M? Wer findet es?“\nLässt drei Kinder suchen: M, I, A. Zeigt dann: „Auf der Taste steht ein großes M.“",
-"kinder": "Rufen, was sie sehen: „Ein Computerding!“, „Da sind Buchstaben!“\nSuchen nacheinander die Tasten und legen einen Muggelstein darauf.\nBemerken: „Die stehen nicht nach dem ABC.“",
-"medien": [
-{
-"typ": "frei",
-"name": "1 ausgediente Tastatur, 3 Muggelsteine"
-},
-{
-"typ": "karten",
-"ref": "k1",
-"name": "Namenskarten und Ansagen"
-}
-],
-"kommentar": "Das Suchen am echten Gegenstand führt in eine Minute zum Kern: Jeder Buchstabe hat einen festen Platz.",
-"kommentarAp": "Die Frage ist für alle lösbar. Auch ein Kind mit wenig Deutsch kann zeigen und so sofort mitmachen."
-},
-{
-"phase": "Erarbeitungsphase: Meine Buchstaben auf der Papiertastatur",
-"min": 8,
-"soz": [
-"ea"
-],
-"ort": "am Platz",
-"methoden": [
-"Vormachen",
-"Aufgaben bearbeiten"
-],
-"tz": [
-1
-],
-"lehrer": "Hängt das Blatt groß auf und macht es mit MIA vor: M suchen, anmalen, dann I, dann A. Spricht dabei: „Erst M, dann I, dann A.“\nVerteilt Blatt und Namenskarte.\nZeigt das Bildzeichen für Malen und geht herum: „Zeig mir deine erste Taste.“",
-"kinder": "Malen die Tasten ihres Namens der Reihe nach an und sprechen leise den Buchstaben mit.\nSchreiben oder malen die Buchstaben in die Kästchen.\nSchnelle zeigen dem Nachbarkind ihren Weg mit dem Finger: „Von M nach I.“",
-"medien": [
-{
-"typ": "blatt",
-"ref": "b1"
-},
-{
-"typ": "karten",
-"ref": "k1",
-"name": "Namenskarten und Ansagen"
-},
-{
-"typ": "karten",
-"ref": "k2",
-"name": "Zeichen für den Auftrag"
-},
-{
-"typ": "frei",
-"name": "Buntstifte"
-}
-],
-"kommentar": "Die Papiertastatur erlaubt allen gleichzeitig zu suchen. Am Gerät kostet das Finden dann weniger Zeit.",
-"kommentarAp": "Der eigene Name ist der stärkste Schreibanlass dieser Stufe. Jedes Kind arbeitet in seinem Tempo.",
-"auftrag": [
-"8 Minuten",
-"Male die Tasten für deinen Namen an, eine nach der anderen.",
-"Jedes Kind allein",
-"Namenskarte",
-"Fertig, wenn jeder Buchstabe deines Namens eine bunte Taste hat.",
-"Zeige deinem Nachbarkind den Weg mit dem Finger.",
-"Blatt „Wo wohnt mein Name?“"
-],
-"teile": [
-{
-"n": "Basis",
-"t": "Namenskarte neben das Blatt legen. Buchstabe für Buchstabe antippen, gleiche Taste suchen und anmalen."
-},
-{
-"n": "Erweitert",
-"t": "Namen ohne Hinsehen auf die Karte suchen, dann Leertaste einkreisen und Zurück-Taste rot malen."
-}
-]
-},
-{
-"phase": "Übungsphase: Tastenpiloten, erste Runde",
-"min": 11,
-"soz": [
-"pa",
-"ga"
-],
-"ort": "an Stationen",
-"methoden": [
-"Lernspiel",
-"Aufgaben bearbeiten"
-],
-"tz": [
-2,
-3,
-4
-],
-"lehrer": "Macht an einem Gerät mit einem Kind vor: Pilot zeigt auf die Karte und sagt den Buchstaben, Finger tippt. Zeigt Umschalttaste, Leertaste und „← weg“, die Zurück-Taste.\nLegt fest: Paar A ans Gerät, Paar B an den Buchstabentisch.\nSetzt den Timer und erinnert nach 5 Minuten: „Jetzt tauschen Pilot und Finger.“\nDruckt am Ende die Namen von Paar A.",
-"kinder": "Paar A: Ein Kind tippt seinen Namen, das andere sagt an. Nach 5 Minuten umgekehrt.\nPaar B legt am Tisch die eigenen Namen mit Buchstabenkarten und spielt „Finde das A“: Eines nennt einen Buchstaben, das andere tippt darauf auf dem Blatt.\nRufen zum Beispiel: „Der kommt klein!“",
-"medien": [
-{
-"typ": "frei",
-"name": "6 Geräte mit vorbereiteter Datei"
-},
-{
-"typ": "frei",
-"name": "Buchstabenkärtchen aus dem Setzkasten"
-},
-{
-"typ": "blatt",
-"ref": "b1"
-},
-{
-"typ": "karten",
-"ref": "k1",
-"name": "Namenskarten und Ansagen"
-},
-{
-"typ": "werkz",
-"ref": "timer",
-"name": "Timer"
-}
-],
-"kommentar": "Auf dem Bildschirm erscheinen ohne Umschalttaste kleine Buchstaben. Diese Überraschung klärt, wozu die Taste da ist. Der Buchstabentisch verhindert Warten.",
-"kommentarAp": "Feste Rollen mit klarem Wechsel geben Sicherheit. Niemand schaut nur zu, denn der Pilot sucht und prüft mit.",
-"auftrag": [
-"5 Minuten je Kind",
-"Der Pilot sagt an, der Finger tippt.",
-"Zu zweit am Gerät",
-"Namenskarte, Partnerkind",
-"Fertig, wenn dein Name auf dem Bildschirm steht.",
-"Vergleicht Buchstabe für Buchstabe mit der Karte.",
-"Tippe deinen Namen."
-],
-"teile": [
-{
-"n": "Basis",
-"t": "Vergleicht mit der Namenskarte und tippt. Für den ersten Buchstaben hält das Partnerkind die Umschalttaste."
-},
-{
-"n": "Erweitert",
-"t": "Hält die Umschalttaste selbst, tippt nach der Leertaste ein Wort von einer Wortkarte, zum Beispiel „Ball“."
-}
-]
-},
-{
-"phase": "Übungsphase: Tausch und Türschild",
-"min": 11,
-"soz": [
-"pa",
-"ga"
-],
-"ort": "an Stationen",
-"methoden": [
-"Lernspiel",
-"Aufgaben bearbeiten"
-],
-"tz": [
-2,
-3,
-4
-],
-"lehrer": "Gibt das Klangzeichen: „Paare tauschen.“\nÖffnet an jedem Gerät die freien Seiten 3 und 4.\nGibt Paar A die Ausdrucke: „Male etwas, das zu dir passt.“\nBeobachtet an den Geräten: Wer findet die Zurück-Taste selbst? Fragt: „Was nimmt sie weg?“\nDruckt am Ende die Namen von Paar B.",
-"kinder": "Paar B tippt wie vorher Paar A, jetzt mit Tipps: „Oben, da war das M.“\nPaar A verziert das Türschild und spielt danach „Finde das A“.\nAntworten: „Den letzten Buchstaben.“",
-"medien": [
-{
-"typ": "frei",
-"name": "6 Geräte, Drucker, Buntstifte"
-},
-{
-"typ": "karten",
-"ref": "k1",
-"name": "Namenskarten und Ansagen"
-},
-{
-"typ": "karten",
-"ref": "k4",
-"name": "Wörter für das zweite Wort"
-},
-{
-"typ": "werkz",
-"ref": "timer",
-"name": "Timer"
-}
-],
-"kommentar": "Die zweite Runde läuft schneller, weil Paar B das Spiel beim Tisch schon geübt hat. Das fertige Schild zeigt, dass Getipptes zu etwas Brauchbarem wird.",
-"kommentarAp": "Alle bekommen dieselbe Zeit am Gerät. Das Verzieren gibt nach der Konzentration eine ruhige Phase."
-},
-{
-"phase": "Reflexion: Wo wohnt das M?",
-"min": 9,
-"soz": [
-"kl"
-],
-"ort": "Sitzkreis",
-"methoden": [
-"Kreisgespräch",
-"Daumenprobe"
-],
-"tz": [
-1,
-3
-],
-"lehrer": "Legt die fertigen Türschilder in die Mitte: „Finde dein Schild.“\nStellt die alte Tastatur daneben: „Wo wohnt das M? Ohne Suchen!“\nFragt: „Du hast dich vertippt. Was machst du?“\nDaumenprobe: „Ich finde meine Buchstaben wieder.“\nKündigt an: „Eure Schilder kommen an euren Platz.“",
-"kinder": "Holen ihr Schild und lesen ihren Namen vor.\nZeigen das M und je einen eigenen Buchstaben.\nSagen: „Ich drücke die Weg-Taste.“\nZeigen mit dem Daumen.",
-"medien": [
-{
-"typ": "frei",
-"name": "alte Tastatur, Türschilder"
-}
-],
-"kommentar": "Das Wiederfinden am Ende zeigt, ob sich Plätze eingeprägt haben. Die Fehlerfrage sichert die Zurück-Taste.",
-"kommentarAp": "Das Vorzeigen würdigt jedes Kind. Wessen Schild noch fehlt, zeigt seinen Namen aus Buchstabenkarten."
-}
-],
-"material": "6 Laptops oder Computer mit Tastatur, 1 Drucker, Druckerpapier\n6 Sätze große Buchstabenkärtchen (Setzkasten)\n1 ausgediente Tastatur, 3 Muggelsteine\n24 Namenskarten (selbst beschriften), Buntstifte",
-"notizen": "Didaktischer Schwerpunkt\n– Jeder Buchstabe hat auf der Tastatur einen festen Platz. Ein Tastendruck setzt ihn auf den Bildschirm.\n– Schnelles Tippen ist kein Ziel. Ein Finger genügt.\n– Die Taste heißt für die Kinder „Zurück-Taste“ oder „Weg-Taste“.\nDifferenzierung\n– Basis: Namenskarte als Vorlage, Partnerkind hält die Umschalttaste.\n– Erweitert: Umschalttaste selbst, zweites Wort nach der Leertaste.\nWenn die Zeit knapp wird\n– Das Verzieren in die Freiarbeit legen. Die Schilder von Paar B werden ohnehin nach der Stunde verziert.\nPlan B bei Gerätestörung\n– Das Paar legt seinen Namen mit Buchstabenkarten und tippt ihn auf der Papiertastatur.",
-"sachanalyse": "Auf der Tastatur zurechtfinden\n– Wer am Gerät schreibt, muss Buchstaben, Satzzeichen, Zahlen und Funktionstasten auf der Tastatur finden [[lpdlsa26 26]]\n– Großbuchstaben entstehen mit der Umschalttaste, Abstände mit der Leertaste [[lpdlsa26 26]]\n– Zu den Funktionstasten gehört auch die Taste, die eine Eingabe zurücknimmt [[lpdlsa26 26]]\nTippen und Schreiben mit der Hand\n– Kinder schreiben Texte sowohl mit der Hand als auch digital [[kmkdp22 13]]\n– Ein Tastendruck ist motorisch leichter als das Formen eines Buchstabens, die Hand ermüdet weniger [[hennes22 2]]\n– Fehlen Grundkenntnisse, kann das Gerät vom Schreiben ablenken [[hennes22 2]]\n– Vergleiche von Hand und Tastatur ergeben kein klares Bild, beides bleibt wichtig [[bruegelm16 57, 61]]\n– Wer Übungswörter mit der Hand schrieb, schnitt danach nicht besser ab als Kinder, die sie tippten oder legten [[bruegelm16 59]]",
-"lernvoraussetzungen": "Die Kinder kennen ihren Vornamen als Schriftbild und einige Buchstaben. Erfahrung mit Tastaturen ist sehr unterschiedlich, viele kennen nur das Tippen auf einem Bildschirm. Lesen ist nicht nötig.",
-"lv": {
-"vw": [
-{
-"t": "den eigenen Vornamen wiedererkennen und die Buchstaben der Reihe nach zeigen",
-"kb": "sach",
-"tz": [
-1,
-2
-]
-},
-{
-"t": "sich mit einem Partnerkind abwechseln",
-"kb": "selbst",
-"tz": [
-4
-]
-},
-{
-"t": "ein Gerät vorsichtig bedienen",
-"kb": "methode",
-"tz": [
-2,
-3
-]
-}
-],
-"vst": [
-{
-"t": "Die Buchstaben stehen wie im ABC nebeneinander."
-},
-{
-"t": "Der große Buchstabe auf der Taste erscheint auch groß auf dem Bildschirm."
-},
-{
-"t": "Bei einem Fehler muss man ganz von vorn anfangen."
-}
-],
-"kons": [
-{
-"t": "Basiskinder halten die Umschalttaste nicht selbst, das übernimmt das Partnerkind",
-"art": "diff"
-},
-{
-"t": "Schnelle tippen ein zweites Wort und geben Fundort-Tipps",
-"art": "diff"
-},
-{
-"t": "Die Wörter Taste, Zurück, Leertaste, groß und klein beim Zeigen sprechen",
-"art": "sprache"
-},
-{
-"t": "Datei, Geräte und Drucker vorher testen",
-"art": "orga"
-}
-],
-"er": [],
-"erT": ""
-},
-"vorher": [
-{
-"t": "An jedem Gerät eine Datei anlegen: Querformat, 4 leere Seiten, Schriftgröße 120, zentriert. Automatisches Großschreiben am Satzanfang ausschalten.",
-"tage": 3
-},
-{
-"t": "Probedruck mit dem längsten Vornamen der Klasse: Er muss in eine Zeile passen.",
-"tage": 2
-},
-{
-"t": "24 Namenskarten beschriften: oben der Name wie in Schreibschrift der Fibel (Mia), darunter in Tastenbuchstaben (M I A).",
-"tage": 1
-},
-{
-"t": "6 Sätze Buchstabenkärtchen mit Großbuchstaben bereitlegen, auch Ä, Ö, Ü, soweit in Namen nötig.",
-"tage": 1
-},
-{
-"t": "Blatt 24-mal kopieren.",
-"tage": 1
-},
-{
-"t": "Geräte starten, Dateien öffnen, Drucker prüfen.",
-"tage": 0
-}
-],
-"karten": [
-{
-"id": "k1",
-"name": "Namenskarten und Ansagen",
-"art": "text",
-"text": "Namenskarte (je Kind selbst beschriften):\nMia\nM I A\n\nBeispiel für alle: MIA\n\nPilot sagt: „Als Nächstes kommt I.“\nFinger sagt: „Gefunden!“\nNach dem Namen: beide zeigen mit dem Finger unter jeden Buchstaben und vergleichen."
-},
-{
-"id": "k2",
-"name": "Zeichen für den Auftrag",
-"art": "karten",
-"gr": "gross",
-"stufe": "",
-"saetze": 1,
-"liste": [
-{
-"v": "Schauen",
-"r": "",
-"bild": "zeichen:schauen"
-},
-{
-"v": "Malen",
-"r": "",
-"bild": "zeichen:malen"
-},
-{
-"v": "Zu zweit",
-"r": "",
-"bild": "zeichen:zuzweit"
-}
-]
-},
-{
-"id": "k4",
-"name": "Wörter für das zweite Wort",
-"art": "karten",
-"gr": "mittel",
-"stufe": "erw",
-"saetze": 6,
-"liste": [
-{
-"v": "Ball",
-"r": "",
-"bild": ""
-},
-{
-"v": "Hund",
-"r": "",
-"bild": ""
-},
-{
-"v": "Buch",
-"r": "",
-"bild": ""
-},
-{
-"v": "Mond",
-"r": "",
-"bild": ""
-}
-]
-}
-],
-"ziele": [
-"Die Schülerinnen und Schüler können auf der Papiertastatur in der richtigen Reihenfolge die Tasten für die Buchstaben des eigenen Vornamens markieren.",
-"Die Schülerinnen und Schüler können am Gerät mit der Namenskarte Buchstabe für Buchstabe richtig den eigenen Vornamen tippen.",
-"Die Schülerinnen und Schüler können bei einem falschen Buchstaben selbstständig ihn mit der Zurück-Taste löschen.",
-"Die Schülerinnen und Schüler können als Tastenpilot deutlich dem Partnerkind den nächsten Buchstaben ansagen."
-]
-},
-"blaetter": [
-{
-"id": "b1",
-"name": "Papiertastatur",
-"s": {
-"titel": "Wo wohnt mein Name?",
-"groesse": 16,
-"lin": "1",
-"klasse": "1"
-},
-"bs": [
-{
-"typ": "aufgabe",
-"anw": "Male die Tasten für deinen Namen an.",
-"loesung": "",
-"niveau": 0,
-"z": 0,
-"lin": ""
-},
-{
-"typ": "bild",
-"src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 390' width='1200' height='390'><rect x='10' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='52.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Q</text><rect x='102' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='144.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>W</text><rect x='194' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='236.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>E</text><rect x='286' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='328.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>R</text><rect x='378' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='420.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>T</text><rect x='470' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='512.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Z</text><rect x='562' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='604.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>U</text><rect x='654' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='696.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>I</text><rect x='746' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='788.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>O</text><rect x='838' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='880.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>P</text><rect x='930' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='972.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Ü</text><rect x='1022' y='10' width='168' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='1106.0' y='66' font-family='Arial' font-size='34' text-anchor='middle'>← weg</text><rect x='34' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='76.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>A</text><rect x='126' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='168.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>S</text><rect x='218' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='260.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>D</text><rect x='310' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='352.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>F</text><rect x='402' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='444.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>G</text><rect x='494' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='536.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>H</text><rect x='586' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='628.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>J</text><rect x='678' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='720.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>K</text><rect x='770' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='812.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>L</text><rect x='862' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='904.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>Ö</text><rect x='954' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='996.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>Ä</text><rect x='1046' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='1088.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>ß</text><rect x='10' y='198' width='110' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='65.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>⇧</text><rect x='128' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='170.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>Y</text><rect x='220' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='262.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>X</text><rect x='312' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='354.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>C</text><rect x='404' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='446.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>V</text><rect x='496' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='538.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>B</text><rect x='588' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='630.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>N</text><rect x='680' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='722.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>M</text><rect x='772' y='198' width='200' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='872.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>⇧</text><rect x='230' y='292' width='560' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='510.0' y='348' font-family='Arial' font-size='38' text-anchor='middle'> </text></svg>",
-"ratio": 0.325,
-"breite": 100,
-"align": "mitte",
-"rahmen": false,
-"unter": ""
-},
-{
-"typ": "aufgabe",
-"anw": "Schreibe deinen Namen. Ein Buchstabe in jedes Kästchen.",
-"loesung": "Zum Beispiel: M I A",
-"niveau": 0,
-"z": 0,
-"lin": ""
-},
-{
-"typ": "tabelle",
-"zellen": [
-[
-"",
-"",
-"",
-"",
-"",
-"",
-"",
-""
-]
-],
-"zl": 1,
-"sp": 8,
-"kopf": false,
-"zh": 22,
-"align": "mitte",
-"breiten": "gleich",
-"linien": "alle",
-"farbe": "grau"
-},
-{
-"typ": "aufgabe",
-"anw": "Male die Taste zum Löschen rot an.",
-"loesung": "Rot wird die Taste „← weg“ oben rechts.",
-"niveau": 0,
-"z": 0,
-"lin": ""
-},
-{
-"typ": "aufgabe",
-"anw": "Für Schnelle: Kreise die große Taste für den Abstand ein.",
-"loesung": "Eingekreist wird die lange Taste unten, die Leertaste.",
-"niveau": 2,
-"z": 0,
-"lin": ""
-},
-{
-"typ": "aufgabe",
-"anw": "Male hier etwas, das du gern magst.",
-"loesung": "Jedes Kind malt sein eigenes Bild.",
-"niveau": 0,
-"z": 0,
-"lin": ""
-},
-{
-"typ": "tabelle",
-"zellen": [
-[
-""
-]
-],
-"zl": 1,
-"sp": 1,
-"kopf": false,
-"zh": 38,
-"align": "mitte",
-"breiten": "gleich",
-"linien": "alle",
-"farbe": "grau"
-}
-]
-}
-]
+ "thema": "deutsch/digital-schreiben",
+ "titel": "Wo wohnt das M? Unser Name kommt aus der Tastatur",
+ "kurz": "Die Kinder suchen die Tasten ihres Namens auf Papier, tippen ihn als Tastenpiloten am Gerät und drucken ein Türschild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Erste Erfahrungen mit der Tastatur sammeln und den eigenen Vornamen am Gerät schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "erste Erfahrungen mit digitalen Schreibgeräten (z.B. Tastatur, Tablet, Smartpen) sammeln"
+   }
+  },
+  "grobziel2": "Sich beim gemeinsamen Tippen verständlich absprechen und aktiv am Gespräch beteiligen",
+  "grobMeta2": {
+   "th": [
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "sich aktiv an Gesprächen beteiligen"
+   }
+  },
+  "kinderziel": "Heute finde ich die Buchstaben meines Namens und tippe ihn selbst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Papiertastatur",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Tasten für die Buchstaben des eigenen Vornamens",
+     "op": "markieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit der Namenskarte, auf der die Buchstaben wie auf den Tasten groß stehen",
+     "erw": "und zusätzlich die Leertaste und die Zurück-Taste zeigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Gerät mit der Namenskarte",
+     "mass": "Buchstabe für Buchstabe richtig",
+     "inhalt": "den eigenen Vornamen",
+     "op": "tippen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "während das Partnerkind für den ersten Buchstaben die Umschalttaste hält",
+     "erw": "mit selbst gehaltener Umschalttaste und einem zweiten Wort nach der Leertaste"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei einem falschen Buchstaben",
+     "mass": "selbstständig",
+     "inhalt": "ihn mit der Zurück-Taste",
+     "op": "löschen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "nachdem das Partnerkind auf die Taste gezeigt hat",
+     "erw": "und sagen, dass die Taste den Buchstaben vor dem blinkenden Strich wegnimmt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Tastenpilot",
+     "mass": "deutlich",
+     "inhalt": "dem Partnerkind den nächsten Buchstaben",
+     "op": "ansagen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Namenskarte und Nachsprechen des Lautes",
+     "erw": "mit einem Hinweis zum Fundort wie „oben links“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Wer wohnt in diesem Kasten?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine alte Tastatur in die Mitte und schweigt.\nSagt: „In diesem Kasten wohnen Buchstaben. Jeder hat immer denselben Platz.“\nHält die Namenskarte MIA hoch: „Wo wohnt das M? Wer findet es?“\nLässt drei Kinder suchen: M, I, A. Zeigt dann: „Auf der Taste steht ein großes M.“",
+    "kinder": "Rufen, was sie sehen: „Ein Computerding!“, „Da sind Buchstaben!“\nSuchen nacheinander die Tasten und legen einen Muggelstein darauf.\nBemerken: „Die stehen nicht nach dem ABC.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 ausgediente Tastatur, 3 Muggelsteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Namenskarten und Ansagen"
+     }
+    ],
+    "kommentar": "Das Suchen am echten Gegenstand führt in eine Minute zum Kern: Jeder Buchstabe hat einen festen Platz.",
+    "kommentarAp": "Die Frage ist für alle lösbar. Auch ein Kind mit wenig Deutsch kann zeigen und so sofort mitmachen."
+   },
+   {
+    "phase": "Erarbeitungsphase: Meine Buchstaben auf der Papiertastatur",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt das Blatt groß auf und macht es mit MIA vor: M suchen, anmalen, dann I, dann A. Spricht dabei: „Erst M, dann I, dann A.“\nVerteilt Blatt und Namenskarte und liest jeden Auftrag auf dem Blatt laut vor.\nZeigt das Bildzeichen für Malen und geht herum: „Zeig mir deine erste Taste.“",
+    "kinder": "Malen die Tasten ihres Namens der Reihe nach an und sprechen leise den Buchstaben mit.\nSchreiben oder malen die Buchstaben in die Kästchen und malen die Zurück-Taste rot an.\nSchnelle zeigen dem Nachbarkind ihren Weg mit dem Finger: „Von M nach I.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Namenskarten und Ansagen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für den Auftrag"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Die Papiertastatur erlaubt allen gleichzeitig zu suchen. Am Gerät kostet das Finden dann weniger Zeit.",
+    "kommentarAp": "Der eigene Name ist der stärkste Schreibanlass dieser Stufe. Jedes Kind arbeitet in seinem Tempo.",
+    "auftrag": [
+     "8 Minuten",
+     "Male die Tasten für deinen Namen an, eine nach der anderen.",
+     "Jedes Kind allein",
+     "Namenskarte",
+     "Fertig, wenn jeder Buchstabe deines Namens eine bunte Taste hat.",
+     "Zeige deinem Nachbarkind den Weg mit dem Finger.",
+     "Blatt „Wo wohnt mein Name?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die Namenskarte neben das Blatt, tippen Buchstabe für Buchstabe darauf, suchen die gleiche Taste und malen sie an. Dann die Zurück-Taste rot."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Suchen ihren Namen ohne Hinsehen auf die Karte und kreisen zusätzlich die Leertaste ein."
+     }
+    ]
+   },
+   {
+    "phase": "Übungsphase: Tastenpiloten, erste Runde",
+    "min": 11,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Macht an einem Gerät mit einem Kind vor: Pilot zeigt auf die Karte und sagt den Buchstaben, Finger tippt. Zeigt Umschalttaste, Leertaste und „← weg“, die Zurück-Taste.\nLegt fest: Paar A ans Gerät, Paar B an den Buchstabentisch.\nSetzt den Timer und erinnert nach 5 Minuten: „Jetzt tauschen Pilot und Finger.“\nDruckt am Ende die Namen von Paar A.",
+    "kinder": "Paar A: Ein Kind tippt seinen Namen, das andere sagt an. Nach 5 Minuten umgekehrt.\nPaar B legt am Tisch die eigenen Namen mit Buchstabenkarten und spielt „Finde das A“: Eines nennt einen Buchstaben, das andere tippt darauf auf dem Blatt.\nRufen zum Beispiel: „Der kommt klein!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Geräte mit vorbereiteter Datei"
+     },
+     {
+      "typ": "frei",
+      "name": "Buchstabenkärtchen aus dem Setzkasten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Namenskarten und Ansagen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Auf dem Bildschirm erscheinen ohne Umschalttaste kleine Buchstaben. Diese Überraschung klärt, wozu die Taste da ist. Der Buchstabentisch verhindert Warten.",
+    "kommentarAp": "Feste Rollen mit klarem Wechsel geben Sicherheit. Niemand schaut nur zu, denn der Pilot sucht und prüft mit.",
+    "auftrag": [
+     "5 Minuten je Kind",
+     "Der Pilot sagt an, der Finger tippt.",
+     "Zu zweit am Gerät",
+     "Namenskarte, Partnerkind",
+     "Fertig, wenn dein Name auf dem Bildschirm steht.",
+     "Vergleicht Buchstabe für Buchstabe mit der Karte.",
+     "Tippe deinen Namen."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleicht mit der Namenskarte und tippt. Für den ersten Buchstaben hält das Partnerkind die Umschalttaste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Hält die Umschalttaste selbst, tippt nach der Leertaste ein Wort von einer Wortkarte, zum Beispiel „Ball“."
+     }
+    ]
+   },
+   {
+    "phase": "Übungsphase: Tausch und Türschild",
+    "min": 11,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Gibt das Klangzeichen: „Paare tauschen.“\nÖffnet an jedem Gerät die freien Seiten 3 und 4.\nGibt Paar A die Ausdrucke: „Male etwas, das zu dir passt.“\nBeobachtet an den Geräten: Wer findet die Zurück-Taste selbst? Fragt: „Was nimmt sie weg?“\nDruckt am Ende die Namen von Paar B.",
+    "kinder": "Paar B tippt wie vorher Paar A, jetzt mit Tipps: „Oben, da war das M.“\nPaar A verziert das Türschild und spielt danach „Finde das A“.\nAntworten: „Den letzten Buchstaben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Geräte, Drucker, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Namenskarten und Ansagen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wörter für das zweite Wort"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die zweite Runde läuft schneller, weil Paar B das Spiel beim Tisch schon geübt hat. Das fertige Schild zeigt, dass Getipptes zu etwas Brauchbarem wird.",
+    "kommentarAp": "Alle bekommen dieselbe Zeit am Gerät. Das Verzieren gibt nach der Konzentration eine ruhige Phase."
+   },
+   {
+    "phase": "Reflexion: Wo wohnt das M?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt die fertigen Türschilder in die Mitte: „Finde dein Schild.“\nStellt die alte Tastatur daneben: „Wo wohnt das M? Ohne Suchen!“\nFragt: „Du hast dich vertippt. Was machst du?“\nDaumenprobe: „Ich finde meine Buchstaben wieder.“\nKündigt an: „Eure Schilder kommen an euren Platz.“",
+    "kinder": "Holen ihr Schild und lesen ihren Namen vor.\nZeigen das M und je einen eigenen Buchstaben.\nSagen: „Ich drücke die Weg-Taste.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "alte Tastatur, Türschilder"
+     }
+    ],
+    "kommentar": "Das Wiederfinden am Ende zeigt, ob sich Plätze eingeprägt haben. Die Fehlerfrage sichert die Zurück-Taste.",
+    "kommentarAp": "Das Vorzeigen würdigt jedes Kind. Wessen Schild noch fehlt, zeigt seinen Namen aus Buchstabenkarten."
+   }
+  ],
+  "material": "6 Laptops oder Computer mit Tastatur, 1 Drucker, Papier\n6 Sätze Buchstabenkärtchen (Setzkasten)\n1 ausgediente Tastatur, 3 Muggelsteine\n24 Namenskarten, Buntstifte\n24-mal Blatt „Wo wohnt mein Name?“",
+  "notizen": "Plan B\n– Gerätestörung: Das Paar legt seinen Namen mit Buchstabenkarten und zeigt ihn auf der Papiertastatur.\n– Wenn die Zeit knapp wird: Das Verzieren in die Freiarbeit legen.\n\nErwartete Ergebnisse\n– Jedes Kind hat die Tasten seines Namens angemalt und ein Türschild getippt.\n– „Vertippt? Zurück-Taste.“\n\nOrganisation\n– Vierergruppen: Paar A am Gerät, Paar B am Buchstabentisch, dann Tausch. Ein Finger genügt, schnelles Tippen ist kein Ziel.\n– Seite 1 und 2 der Datei sind für Paar A, Seite 3 und 4 für Paar B.\n– Die Taste heißt für die Kinder „Zurück-Taste“ oder „Weg-Taste“.",
+  "sachanalyse": "Auf der Tastatur zurechtfinden\n– Wer am Gerät schreibt, muss Buchstaben, Satzzeichen, Zahlen und Funktionstasten auf der Tastatur finden [[lpdlsa26 26]]\n– Großbuchstaben entstehen mit der Umschalttaste, Abstände mit der Leertaste [[lpdlsa26 26]]\n– Zu den Funktionstasten gehört auch die Taste, die eine Eingabe zurücknimmt [[lpdlsa26 26]]\nTippen und Schreiben mit der Hand\n– Kinder schreiben Texte sowohl mit der Hand als auch digital [[kmkdp22 13]]\n– Ein Tastendruck ist motorisch leichter als das Formen eines Buchstabens, die Hand ermüdet weniger [[hennes22 2]]\n– Fehlen Grundkenntnisse, kann das Gerät vom Schreiben ablenken [[hennes22 2]]\n– Vergleiche von Hand und Tastatur ergeben kein klares Bild, beides bleibt wichtig [[bruegelm16 57, 61]]\n– Wer Übungswörter mit der Hand schrieb, schnitt danach nicht besser ab als Kinder, die sie tippten oder legten [[bruegelm16 59]]",
+  "lernvoraussetzungen": "Die Kinder kennen ihren Vornamen als Schriftbild und einige Buchstaben. Erfahrung mit Tastaturen ist sehr unterschiedlich, viele kennen nur das Tippen auf einem Bildschirm. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den eigenen Vornamen wiedererkennen und die Buchstaben der Reihe nach zeigen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "ein Gerät vorsichtig bedienen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Buchstaben stehen wie im ABC nebeneinander."
+    },
+    {
+     "t": "Der große Buchstabe auf der Taste erscheint auch groß auf dem Bildschirm."
+    },
+    {
+     "t": "Bei einem Fehler muss man ganz von vorn anfangen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basiskinder halten die Umschalttaste nicht selbst, das übernimmt das Partnerkind",
+     "art": "diff"
+    },
+    {
+     "t": "Schnelle tippen ein zweites Wort und geben Fundort-Tipps",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Taste, Zurück, Leertaste, groß und klein beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Datei, Geräte und Drucker vorher testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "An jedem Gerät eine Datei anlegen: Querformat, 4 leere Seiten, Schriftgröße 120, zentriert. Automatisches Großschreiben am Satzanfang ausschalten.",
+    "tage": 3
+   },
+   {
+    "t": "Probedruck mit dem längsten Vornamen der Klasse: Er muss in eine Zeile passen.",
+    "tage": 2
+   },
+   {
+    "t": "24 Namenskarten beschriften: oben der Name wie in Schreibschrift der Fibel (Mia), darunter in Tastenbuchstaben (M I A).",
+    "tage": 1
+   },
+   {
+    "t": "6 Sätze Buchstabenkärtchen mit Großbuchstaben bereitlegen, auch Ä, Ö, Ü, soweit in Namen nötig.",
+    "tage": 1
+   },
+   {
+    "t": "Blatt 24-mal kopieren.",
+    "tage": 1
+   },
+   {
+    "t": "Geräte starten, Dateien öffnen, Drucker prüfen.",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Namenskarten und Ansagen",
+    "art": "text",
+    "text": "Namenskarte (je Kind eine beschriften)\nOben wie in der Fibel:     Mia\nDarunter wie auf den Tasten:     M I A\n\nPilot sagt: „Als Nächstes kommt I.“\nFinger sagt: „Gefunden!“\nAm Ende: beide zeigen unter jeden Buchstaben und vergleichen."
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen für den Auftrag",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wörter für das zweite Wort",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Buch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mond",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf der Papiertastatur in der richtigen Reihenfolge die Tasten für die Buchstaben des eigenen Vornamens markieren.",
+   "Die Schülerinnen und Schüler können am Gerät mit der Namenskarte Buchstabe für Buchstabe richtig den eigenen Vornamen tippen.",
+   "Die Schülerinnen und Schüler können bei einem falschen Buchstaben selbstständig ihn mit der Zurück-Taste löschen.",
+   "Die Schülerinnen und Schüler können als Tastenpilot deutlich dem Partnerkind den nächsten Buchstaben ansagen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Oben, Mitte oder unten?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel",
+    "Bewegungspause"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Zeigt an der alten Tastatur die drei Buchstabenreihen: „Oben, Mitte, unten.“\nRuft einen Buchstaben: M, A, E, N, O, S, I.\nSagt: „Oben: Arme hoch. Mitte: Hände an den Bauch. Unten: an die Knie.“\nZeigt nach jeder Runde die Taste. Lässt danach ein Kind selbst einen Buchstaben aus seinem Namen rufen.",
+   "kinder": "Überlegen kurz und zeigen mit den Armen die Reihe.\nVergleichen mit der Tastatur: „M ist unten, A in der Mitte, E oben.“\nRufen einen Buchstaben aus dem eigenen Namen und prüfen die Antworten.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die ausgediente Tastatur"
+    }
+   ],
+   "kommentar": "Aus einzelnen Plätzen wird eine Ordnung in drei Reihen, die das Suchen verkürzt. Die Kinder bewegen sich nach der Bildschirmzeit. Das lohnt sich, wenn alle Schilder früh gedruckt sind."
+  },
+  "dida": {
+   "exemplar": "Der eigene Vorname steht für jedes Wort, das aus Tasten entsteht. An ihm erfahren die Kinder, dass jeder Buchstabe einen festen Platz hat, dass ein Druck ihn auf den Bildschirm setzt und dass man ihn wieder wegnehmen kann. Damit ist das Grundprinzip des Tippens an wenigen Zeichen erlebbar.",
+   "gegenwart": "Erstklässler sehen Erwachsene tippen und kennen oft Bildschirmtastaturen. Ihren Namen können viele gerade schreiben oder wiedererkennen. Ein gedrucktes Türschild hat für sie sofort einen Platz und einen Zweck.",
+   "zukunft": "Auf dem sicheren Finden der Tasten bauen später das Schreiben von Sätzen, das Verbessern am Bildschirm und das Gestalten auf. Die Zurück-Taste ist der erste Schritt zu der Erfahrung, dass getippter Text änderbar bleibt.",
+   "struktur": "Eine Taste steht für einen Buchstaben, ihre Lage ist fest und folgt nicht dem ABC. Die Taste zeigt einen Großbuchstaben, auf dem Bildschirm erscheint er klein, solange die Umschalttaste nicht gehalten wird. Die Reihenfolge der Tastendrucke ergibt die Reihenfolge im Wort.",
+   "zugang": "Die Frage „Wo wohnt das M?“ macht die Tastatur zu einem Haus mit Zimmern. Die Kinder suchen mit dem Finger am echten Gegenstand, ehe ein Gerät angeht. Der eigene Name liefert die Buchstaben, die jedem Kind etwas bedeuten.",
+   "reduktion": "Gezeigt werden nur Buchstaben, Umschalttaste, Leertaste und Zurück-Taste. Zehnfingersystem, Zahlen, Satzzeichen und Speichern bleiben weg, die Dateien legt die Lehrkraft an. „Die Taste nimmt den letzten Buchstaben weg“ ist vereinfacht: Sie nimmt den Buchstaben vor dem Strich. Beim Tippen eines Namens ist das fast immer der letzte.",
+   "methodik": "Die Papiertastatur kommt vor dem Gerät, damit alle gleichzeitig suchen und am Gerät weniger Zeit mit Suchen vergeht. Sechs Geräte für 24 Kinder verlangen Stationen: Während ein Paar tippt, legt das andere Namen mit Buchstabenkarten. Die Rollen Pilot und Finger geben auch dem wartenden Kind eine Aufgabe, nämlich suchen und prüfen.",
+   "diff": "Alle suchen die Tasten ihres Namens und tippen ihn. Basis hat die Namenskarte daneben, das Partnerkind hält die Umschalttaste. Erweitert hält sie selbst, tippt ein zweites Wort und gibt Ortstipps wie „oben“. Findet ein Kind den zweiten Buchstaben nach längerem Suchen nicht, legt die Lehrkraft den Finger neben die richtige Reihe.",
+   "schwierig": "Die Kinder suchen den Buchstaben in ABC-Reihenfolge: Die Lehrkraft zeigt die drei Reihen und lässt Reihe für Reihe mit dem Finger wandern. Ein Kind hält eine Taste fest, und die Zeile füllt sich mit demselben Buchstaben: kurz tippen vormachen, mit der Zurück-Taste gemeinsam wegnehmen. Kleine Buchstaben irritieren: auf der Namenskarte beide Formen zeigen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Papiertastatur",
+   "s": {
+    "titel": "Wo wohnt mein Name?",
+    "groesse": 16,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Male die Tasten für deinen Namen an.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 390' width='1200' height='390'><rect x='10' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='52.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Q</text><rect x='102' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='144.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>W</text><rect x='194' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='236.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>E</text><rect x='286' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='328.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>R</text><rect x='378' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='420.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>T</text><rect x='470' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='512.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Z</text><rect x='562' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='604.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>U</text><rect x='654' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='696.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>I</text><rect x='746' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='788.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>O</text><rect x='838' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='880.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>P</text><rect x='930' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='972.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Ü</text><rect x='1022' y='10' width='168' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='1106.0' y='66' font-family='Arial' font-size='34' text-anchor='middle'>← weg</text><rect x='34' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='76.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>A</text><rect x='126' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='168.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>S</text><rect x='218' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='260.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>D</text><rect x='310' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='352.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>F</text><rect x='402' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='444.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>G</text><rect x='494' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='536.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>H</text><rect x='586' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='628.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>J</text><rect x='678' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='720.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>K</text><rect x='770' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='812.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>L</text><rect x='862' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='904.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>Ö</text><rect x='954' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='996.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>Ä</text><rect x='1046' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='1088.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>ß</text><rect x='10' y='198' width='110' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='65.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>⇧</text><rect x='128' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='170.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>Y</text><rect x='220' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='262.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>X</text><rect x='312' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='354.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>C</text><rect x='404' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='446.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>V</text><rect x='496' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='538.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>B</text><rect x='588' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='630.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>N</text><rect x='680' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='722.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>M</text><rect x='772' y='198' width='200' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='872.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>⇧</text><rect x='230' y='292' width='560' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='510.0' y='348' font-family='Arial' font-size='38' text-anchor='middle'> </text></svg>",
+     "ratio": 0.325,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe deinen Namen. Ein Buchstabe in jedes Kästchen.",
+     "loesung": "Zum Beispiel: M I A",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 10,
+     "kopf": false,
+     "zh": 22,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male die Taste zum Löschen rot an.",
+     "loesung": "Rot wird die Taste „← weg“ oben rechts.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Kreise die große Taste für den Abstand ein.",
+     "loesung": "Eingekreist wird die lange Taste unten, die Leertaste.",
+     "niveau": 2,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male hier etwas, das du gern magst.",
+     "loesung": "Jedes Kind malt sein eigenes Bild.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 38,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    }
+   ]
+  }
+ ]
 }

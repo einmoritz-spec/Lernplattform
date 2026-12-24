@@ -219,7 +219,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Verteilt jede der fünf Gefahren an zwei Paare, die zwei übrigen Paare bekommen die Knopfzelle. Gibt je eine Vorlage und einen Bogen A4 zum Aufkleben.\nSagt: „Ein großes Bild, keine Wörter im Schild. Den Satz schreibt ihr darunter.“\nHängt den Satzanfang an und geht herum: „Sieht man die Gefahr ohne Satz? Was braucht euer Bild noch?“\nNach 18 Minuten: Sätze prüfen lassen.",
+    "lehrer": "Verteilt jede der fünf Gefahren an zwei Paare, zwei sichere Paare bekommen die Knopfzellen-Karte und hören dazu den Satz aus der Notiz. Gibt je eine Vorlage und einen Bogen A4 zum Aufkleben.\nSagt: „Ein großes Bild, keine Wörter im Schild. Den Satz schreibt ihr darunter.“\nHängt den Satzanfang an und geht herum: „Sieht man die Gefahr ohne Satz? Was braucht euer Bild noch?“\nNach 18 Minuten: Sätze prüfen lassen.",
     "kinder": "Wählen Warnen oder Verbieten, malen groß in die Vorlage.\nKleben sie auf den Bogen und schreiben „Nie …, weil …“ darunter.\nWer fertig ist, malt dieselbe Gefahr als Erinnerungsbild für zu Hause.",
     "medien": [
      {
@@ -235,6 +235,11 @@
       "typ": "karten",
       "ref": "k4",
       "name": "Lehrkraftnotiz zu den Gefahren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Knopfzelle"
      }
     ],
     "kommentar": "Das Schild zwingt, die Gefahr auf ein Bild zu verdichten. Der Satz hält die Begründung fest.",
@@ -375,7 +380,7 @@
     "kommentar": "Die Kinder geben ihr Wissen in eigene Worte zurück. Der Hinweis auf den Arztbesuch ergänzt die Schritte."
    }
   ],
-  "material": "12 Sätze Filzstifte, je Paar (12 Paare) 1 Bogen A4 und Klebestreifen\n1 Kabelstück ohne Stecker für das Rollenspiel\nJe Gruppe: 1 Gefahrenbild, 1 Satz Notfallkarten je Dreiergruppe (8 Sätze)\nZeichenkarten, Schildvorlagen, Lehrkraftnotiz\nFür die Reserve: 12 Zettel",
+  "material": "Je Paar (12): Filzstifte, 1 Bogen A4, Klebestreifen\n1 Kabelstück ohne Stecker für das Rollenspiel\n12 Zettel für die Reserve",
   "notizen": "Plan B\n– Zeit knapp: Probe nur mit zwei Schildern, Sätze vorlesen.\n– Ein Kind erzählt von einem Unfall: freundlich zuhören, nicht vertiefen, später allein ansprechen.\nErwartetes Ergebnis\n– Je Paar ein Schild mit einem Satz. Zum Beispiel: Nie am kaputten Kabel ziehen, weil man den Draht berühren kann.\nSicherheit\n– Keine Steckdosen, Geräte oder Batterien im Unterricht anfassen lassen. Das Kabelstück hat keinen Stecker.\n– Nur die Lehrkraft zeigt echte Zeichen am Haus.\nOrganisation\n– Schilder danach im Schulhaus oder zu Hause aufhängen.",
   "sachanalyse": "Gefahren zu Hause\n– Feuchte Haut setzt dem Strom weniger Widerstand entgegen als trockene, darum Elektrogeräte nie mit nassen Händen anfassen [[dshweb]]\n– Geräte nie in die Nähe von Wasser bringen und keine mit beschädigtem Kabel oder Gehäuse benutzen [[dshweb]]\n– Nie etwas in die Steckdose stecken [[vdekind]]\nGefahren draußen\n– Zu Strommasten und Trafohäusern Abstand halten [[dshbro 5]]\n– Drachen nie in der Nähe von Ober- und Hochspannungsleitungen steigen lassen [[dbsich]]\n– An Bahn-Oberleitungen kann der Strom schon bei 1,5 Metern Abstand überspringen [[dbstrom]]\nWenn etwas passiert\n– Beim Stromunfall nicht selbst in den Stromkreis geraten, 112 rufen und den Strom unterbrechen [[drkstrom]] [[bioegstrom]]\n– Nach jedem Stromunfall ist ein Arztbesuch nötig [[dshbro 5]]\n– Verschluckte Knopfzellen können schwer verätzen, auch leere gehören außer Reichweite [[bfrknopf]]",
   "lernvoraussetzungen": "Die Kinder kennen Steckdosen, Föhn und Kabel aus dem Alltag. Sie können kurze Sätze schreiben und zu zweit etwas malen. Regeln werden gern von Erwachsenen übernommen.",
@@ -507,7 +512,7 @@
     "art": "karten",
     "gr": "gross",
     "stufe": "",
-    "saetze": 12,
+    "saetze": 8,
     "liste": [
      {
       "v": "Nie …, weil …",
@@ -525,7 +530,7 @@
     "id": "k4",
     "name": "Lehrkraftnotiz zu den Gefahren",
     "art": "text",
-    "text": "Föhn an der Badewanne: Nie den Föhn an das Wasser, weil Wasser und Strom zusammen lebensgefährlich sind.\nDrachen: Nie an Stromleitungen steigen lassen, weil der Strom überspringen kann. Hängt er fest, Leine loslassen und Erwachsene holen.\nKaputtes Kabel: Nie anfassen oder benutzen, weil man an den blanken Draht kommen kann.\nGabel an der Steckdose: Nie etwas hineinstecken, weil der Strom durch den Körper fließen kann.\nTrafohäuschen: Nie hineingehen oder klettern, weil dort sehr starker Strom ist.\nKnopfzelle (Erweitert): Nie in den Mund, weil sie im Hals schwer verätzen kann, auch wenn sie leer scheint."
+    "text": "Föhn an der Badewanne: Nie den Föhn in die Nähe von Wasser bringen, weil Wasser und Strom zusammen lebensgefährlich sind.\nDrachen: Nie in der Nähe von Stromleitungen steigen lassen, weil der Strom überspringen kann. Hängt er fest, Leine loslassen und Erwachsene holen.\nKaputtes Kabel: Nie anfassen oder benutzen, weil man an den blanken Draht kommen kann.\nGabel an der Steckdose: Nie etwas hineinstecken, weil der Strom durch den Körper fließen kann.\nTrafohäuschen: Nie hineingehen oder klettern, weil dort sehr starker Strom ist.\nKnopfzelle (Erweitert): Nie in den Mund, weil sie im Hals schwer verätzen kann, auch wenn sie leer scheint."
    },
    {
     "id": "k5",
@@ -557,6 +562,21 @@
     "name": "Tafelbild",
     "art": "text",
     "text": "Strom aus der Steckdose und aus Leitungen kann töten.\n\nWarnung: gelbes Dreieck          Verbot: roter Kreis\n\nNie …, weil …\n\nNotfall: Nicht anfassen. Erwachsene rufen. 112.\nWo? Was ist passiert? Wer ruft an? Wie viele sind verletzt? Dann warten."
+   },
+   {
+    "id": "k7",
+    "name": "Knopfzelle (für zwei Paare)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Knopfzelle: nie in den Mund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='20'/><circle cx='32' cy='32' r='14'/><path d='M27 32h10M32 27v10'/></svg>"
+     }
+    ]
    }
   ],
   "reserve": {

@@ -109,7 +109,7 @@
     "diff": {
      "an": true,
      "basis": "mit drei Steinen nebeneinander auf dem Karofeld",
-     "erw": "mit einem größeren Stück aus verschiedenen Formen"
+     "erw": "mit einem größeren Stück, in dem man das Stück sieht, das sich wiederholt"
     }
    }
   ],
@@ -167,12 +167,22 @@
     "kommentar": "Die Kinder finden das Prinzip in ihrer eigenen Umgebung. Das Abzeichnen zwingt zum genauen Hinsehen auf Form und Lage, und die Fugenfrage klärt, was hier mit Lücke gemeint ist.",
     "auftrag": [
      "20 Minuten",
-     "Sucht zwei Parkette, zeichnet drei Steine und kreuzt an.",
+     "Sucht Parkette, zeichnet drei Steine nebeneinander und kreuzt an.",
      "Zu zweit",
      "Suchblatt, Grenze am Ort",
-     "Fertig, wenn zwei Funde auf dem Blatt stehen.",
+     "Fertig, wenn mindestens ein Fund gezeichnet und angekreuzt ist.",
      "Zeigt eurem Nachbarpaar am Boden euren Fund.",
      "Fliesenjagd"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht ein Parkett aus Quadraten oder Rechtecken und zeichnet drei Steine nebeneinander ab. Ein zweiter Fund ist freiwillig."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht zwei verschiedene Parkette, zeichnet ein größeres Stück und umrandet die Steine, die sich wiederholen."
+     }
     ]
    },
    {
@@ -217,8 +227,8 @@
      2,
      3
     ],
-    "lehrer": "Gibt jedem Tisch vier Beutel: Quadrate, Dreiecke, Sechsecke, Kreise. Ein Paar nimmt zwei Beutel, nach 10 Minuten wird getauscht.\nSagt: „Legt jede Form so dicht wie möglich. Findet heraus, welche passt. Legt die Handfläche darauf und schaut.“\nFragt: „Wo ist eine Lücke? Kannst du die Steine so drehen, dass sie verschwindet?“\nLässt schnelle Paare ein Muster aus Quadraten und Dreiecken bauen und dem Partner zum Weiterlegen geben.",
-    "kinder": "Verteilen die Beutel.\nLegen, drehen und schieben. Basis legt Quadrate und Kreise.\nZeigen mit dem Finger auf Lücken: „Beim Kreis bleibt immer etwas frei.“\nErweitert legt Reihen aus Quadraten und Reihen aus Dreiecken und lässt fortsetzen.",
+    "lehrer": "Gibt jedem Tisch vier Beutel: Quadrate, Dreiecke, Sechsecke, Kreise. Ein Paar nimmt zwei Beutel, nach 10 Minuten wird getauscht.\nSagt: „Legt jede Form so dicht wie möglich. Scheint der Tisch irgendwo durch?“\nFragt: „Wo ist eine Lücke? Kannst du die Steine so drehen, dass sie verschwindet?“\nZeigt bei Dreiecken, wenn nötig: „Dreh eines um.“",
+    "kinder": "Verteilen die Beutel.\nLegen, drehen und schieben.\nZeigen mit dem Finger auf Lücken: „Beim Kreis bleibt immer etwas frei.“\nSortieren für das Plakat: passt, passt nicht.",
     "medien": [
      {
       "typ": "frei",
@@ -228,6 +238,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftrag für schnelle Paare"
      }
     ],
     "kommentar": "Erst Legen, dann Urteilen: Die Kinder probieren Drehungen selbst aus. Jede Form bekommt dieselbe Chance, und die Kreise bilden den klaren Gegenfall.",
@@ -239,6 +254,16 @@
      "Fertig, wenn alle vier Formen probiert sind.",
      "Das andere Paar schaut auf eure Lücken.",
      "Legeversuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst Quadrate und Kreise, dann Sechsecke. Zeigt jede Lücke mit dem Finger."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Probiert alle vier Formen und legt dann ein Parkett aus Quadraten und Dreiecken. Das Partnerkind legt es weiter."
+     }
     ]
    },
    {
@@ -256,12 +281,22 @@
      2,
      3
     ],
-    "lehrer": "Gibt je Tisch ein A3-Blatt mit den Feldern „Passt“ und „Passt nicht“ und Papierformen zum Kleben.\nSagt: „Klebt die Formen ein. Schreibt einen Satz zu den Kreisen.“\nLiest mit: „Ist dein Satz wahr? Sieht man das am Bild?“",
-    "kinder": "Legen die Formen in die Felder.\nKleben und schreiben: „Kreise passen nicht, weil Lücken bleiben.“\nPrüfen den Satz am Bild.",
+    "lehrer": "Gibt je Tisch ein A3-Blatt, die zwei Überschriften und Papierformen zum Kleben.\nSagt: „Klebt jede Form unter ‚Passt‘ oder ‚Passt nicht‘. Schreibt einen Satz zu den Kreisen.“\nLiest mit: „Ist dein Satz wahr? Sieht man das am Bild?“",
+    "kinder": "Legen die Überschriften auf das Blatt.\nKleben mehrere Formen dicht nebeneinander auf.\nSchreiben: „Kreise passen nicht, weil Lücken bleiben.“\nPrüfen den Satz am Bild.",
     "medien": [
      {
       "typ": "frei",
       "name": "je Tisch 1 A3-Blatt, Klebestift, Papierformen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Überschriften für das Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen für die Kreise"
      }
     ],
     "kommentar": "Die Ergebnisse werden als Bild und Satz festgehalten. Der Satzanfang trägt die Begründung.",
@@ -313,19 +348,19 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt ein Fünfeck aus Papier dazu: „Passt es? Vermutet.“ Legt fünf Stück, eine Lücke bleibt.\nFragt: „Wann ist etwas ein Parkett? Sagt es mit eigenen Worten.“\nDaumenprobe: „Ich kann erklären, warum Kreise nicht passen.“\nSchließt den Kreis: „Wo im Schulhaus seht ihr morgen ein Parkett?“",
-    "kinder": "Vermuten und schauen zu.\nSagen: „Keine Lücke, nichts liegt übereinander.“\nZeigen den Daumen.\nNennen Orte.",
+    "lehrer": "Fragt: „Hier ist eine neue Form, ein Fünfeck. Passt es? Vermutet.“\nLegt drei Fünfecke an eine Ecke: Es bleibt ein schmaler Spalt.\nFragt: „Wann ist etwas ein Parkett? Sagt es mit eigenen Worten.“\nDaumenprobe: „Ich kann erklären, warum Kreise nicht passen.“\nSchließt: „Wo im Schulhaus seht ihr morgen ein Parkett?“",
+    "kinder": "Vermuten und schauen zu.\nSagen: „Da ist ein Spalt, und ein viertes passt nicht hinein.“\nSagen: „Keine Lücke, nichts liegt übereinander.“\nZeigen den Daumen.\nNennen Orte.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 regelmäßige Fünfecke aus Pappe"
+      "name": "4 regelmäßige Fünfecke aus Pappe (Seite 8 cm)"
      }
     ],
-    "kommentar": "Eine neue Form prüft, ob das Merkmal verstanden ist. Das regelmäßige Fünfeck lässt sich nicht lückenlos legen."
+    "kommentar": "Das Fünfeck sieht den passenden Formen ähnlich und hat gerade Seiten. Trotzdem bleibt ein Spalt: Die Kinder müssen hinschauen und dürfen nicht nach dem Aussehen urteilen."
    }
   ],
-  "material": "Einstieg: 9 Papierquadrate 8 cm, 9 gleiche Deckel, 1 dunkles Tuch\n12 Klemmbretter, Bleistifte, 12 mal Blatt „Fliesenjagd“\nJe Tisch (6 Tische): 4 Beutel mit je 12 Formen aus Pappe oder Legematerial: Quadrate, gleichseitige Dreiecke, regelmäßige Sechsecke (alle Seiten 3 cm), Kreise (3 cm)\nJe Tisch 1 A3-Blatt mit den Feldern „Passt“ und „Passt nicht“, Papierformen (je Sorte 6), Klebestift\nReflexion: 6 regelmäßige Fünfecke aus Pappe\nBasis: nur die Beutel Quadrate und Kreise\nErweitert: Quadrate und Dreiecke zusammen, dazu das Kärtchen „Baut ein Parkett aus zwei Formen. Euer Partner legt weiter.“\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Parkett heißt: keine Lücke und nichts übereinander. Mit manchen Formen geht das, mit anderen nicht.\n– Die Fuge zwischen echten Fliesen zählt nicht als Lücke. Die Steine gehören so zusammen, als stießen sie aneinander.\nErgebnisse\n– Quadrate, gleichseitige Dreiecke und regelmäßige Sechsecke passen. Kreise lassen Lücken. Regelmäßige Fünfecke passen nicht.\n– Bei Dreiecken muss jedes zweite gedreht werden. Wer das nicht findet, bekommt die Hilfe: „Dreh eines um.“\nVorbereiten\n– Die drei Orte vorher abgehen: mindestens zwei verschiedene Formen sollten zu finden sein. Fehlen Sechsecke, ein Foto oder ein Wabenstück mitbringen.\nDifferenzierung\n– Basis: Quadrate und Kreise, Lücken mit dem Finger zeigen.\n– Erweitert: Parkett aus zwei Formen erfinden und das des Partners fortsetzen.\nSicherheit\n– Beim Rundgang bleibt die Klasse zusammen und in Sichtweite. Auf dem Hof nicht an Einfahrten suchen. Gesperrte Räume sind vorher geklärt.\nWenn die Zeit knapp wird\n– Galerie kürzen: nur zwei Plakate vergleichen.\n– Im Rundgang zwei Orte statt drei.",
+  "material": "9 Papierquadrate 8 cm, 9 gleich breite Deckel, 1 dunkles Tuch, 4 Pappfünfecke\n12 Klemmbretter, Bleistifte\nJe Tisch (6): 4 Beutel mit je 12 Formen (Quadrat, Dreieck, Sechseck, Kreis), 1 A3-Blatt, Klebestift, Papierformen\nTimer",
+  "notizen": "Plan B\n– Regen oder kein Rundgang möglich: Parkette im Klassenraum und auf mitgebrachten Fotos suchen.\n– Zeit knapp: nur zwei Orte, in der Galerie nur zwei Plakate vergleichen.\nErwartete Ergebnisse\n– Quadrate, gleichseitige Dreiecke (jedes zweite gedreht) und regelmäßige Sechsecke passen. Kreise und regelmäßige Fünfecke lassen Lücken.\n– Die Fuge zwischen Fliesen zählt nicht als Lücke.\nSicherheit\n– Die Klasse bleibt beim Rundgang zusammen und in Sichtweite. Nicht an Einfahrten suchen.\nOrganisation\n– Vor jedem Weitergehen die Paare zählen.",
   "sachanalyse": "Parkett und seine Regeln\n– Beim Parkettieren wird eine Fläche mit Formen gefüllt, ohne dass Lücken entstehen und ohne dass Formen übereinanderliegen [[mrdk 241–242]]\n– Rechtecke, Quadrate und Sechsecke sind Beispiele für Formen, mit denen man parkettieren kann [[mrdk 241–242]]\n– Ein Parkett lässt sich beliebig fortsetzen und enthält Verschiebungen [[pkcsy2 1]]\nParkette entdecken\n– Fliesen im Bad, Schachbrettfelder oder Pflaster auf dem Gehweg sind Parkette aus dem Alltag [[siemsym3 1, 4]]\n– Auch verzierte Decken bestehen oft aus wenigen Teilen, die sich wiederholen [[siemsym3 1, 4]]\n– Eine Parkettsuche in und um die Schule lässt Kinder Parkette skizzieren und ihre Formen benennen [[mrdk 241–242]]\n– Zu den Aktivitäten gehören Nachlegen, Fortsetzen und das Finden der wiederkehrenden Grundeinheit [[pkcwmu]]",
   "lernvoraussetzungen": "Die Kinder benennen Quadrat, Rechteck, Dreieck, Kreis und Sechseck und haben Figuren gelegt. Die Frage, ob Formen eine Fläche lückenlos bedecken, ist ihnen noch nicht gestellt worden.",
   "lv": {
@@ -397,7 +432,112 @@
    "Der Schüler kann an den gelegten Flächen richtig nach „passt“ und „passt nicht“ entscheiden.",
    "Der Schüler kann am Beispiel der Kreise in einem ganzen Satz begründen, warum manche Formen kein Parkett ergeben.",
    "Der Schüler kann beim Rundgang im Schulhaus genau die Form eines gefundenen Parketts abzeichnen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sechs Dreiecke, ein Sechseck",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Baut aus Dreiecken ein Sechseck. Wie viele braucht ihr? Legt dann zwei solche Sechsecke aneinander.“\nFragt: „Passen auch die zwei ohne Lücke?“",
+   "kinder": "Legen sechs Dreiecke um einen Punkt und zählen.\nSetzen ein zweites Sechseck an und sehen, dass die Seiten genau aneinanderliegen.\nSagen: „Im Sechseck stecken Dreiecke.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 12 Dreiecke aus dem Legeversuch"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Plakat schnell fertig ist. Die Kinder sehen, dass zwei passende Formen zusammenhängen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Überschriften für das Plakat",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Passt",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Passt nicht",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen für die Kreise",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kreise passen nicht, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftrag für schnelle Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Baut ein Parkett aus Quadraten und Dreiecken. Dein Partner legt weiter.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Drei Orte im Schulhaus und auf dem Hof abgehen: mindestens zwei verschiedene Parkettformen müssen zu finden sein. Fehlt ein Sechseck, ein Foto oder ein Wabenbild besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Formen besorgen oder aus Pappe schneiden: je Tisch 12 Quadrate, 12 Dreiecke, 12 Sechsecke (alle Seiten 3 cm), 12 Kreise (3 cm breit)",
+    "tage": 7
+   },
+   {
+    "t": "Waschraum und andere Räume für den Rundgang mit den Kolleginnen und Kollegen absprechen, eventuell Begleitung anfragen",
+    "tage": 2
+   },
+   {
+    "t": "9 Papierquadrate und 9 Deckel, 4 Fünfecke (Seite 8 cm), Papierformen für die Plakate, Suchblätter und Karten vorbereiten",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Fliesen und Pflaster zeigen an Gebautem, welche Bedingung jede Flächenfüllung erfüllt: keine Lücke und nichts übereinander. Mit vier Formen, von denen eine deutlich scheitert, lässt sich prüfen, dass es an Ecken und Seiten liegt, ob Formen zusammenpassen.",
+   "gegenwart": "Zweitklässler hüpfen über Gehwegplatten, stehen auf Fliesen im Waschraum und spielen auf Schachbrettfeldern. Dass dort nie runde Steine lückenlos liegen, ist ihnen kaum bewusst.",
+   "zukunft": "Das Auslegen mit gleichen Formen ist die Grundlage für den Flächeninhalt, den die Kinder später in Einheitsquadraten messen. Die Ecken, die zusammenpassen müssen, werden später mit Winkeln beschrieben.",
+   "struktur": "Ob eine Form allein ein Parkett ergibt, hängt davon ab, ob sich an jeder Ecke mehrere Steine ohne Spalt treffen können. Quadrate, gleichseitige Dreiecke und Sechsecke schaffen das, Kreise berühren sich nur in Punkten, beim Fünfeck bleibt ein Rest.",
+   "zugang": "Der Gegensatz von Quadraten und Deckeln auf dunklem Tuch macht die Lücke ohne Worte sichtbar. Die Jagd im eigenen Schulhaus gibt der Frage einen echten Ort. Beim Legen antwortet der Tisch selbst.",
+   "reduktion": "Betrachtet werden nur regelmäßige Formen mit kurzen Seiten gleicher Länge und der Kreis. Winkelmaße bleiben weg, der Spalt beim Fünfeck wird gezeigt und nicht berechnet. Dass auch jedes Dreieck und Viereck parkettiert, bleibt offen, denn für diese Klasse würde es das Urteil „passt nicht“ verwischen.",
+   "methodik": "Erst suchen, dann legen: Die Funde liefern Formen und eine offene Frage zu Kreisen und Dreiecken, die der Versuch beantwortet. Legematerial geht vor Zeichnen, weil Zweitklässler Lücken beim Schieben sehen, beim Zeichnen aber überdecken. Das Plakat mit echten Formen hält das Urteil fest, die Galerie prüft es an sechs Gruppen.",
+   "diff": "Alle suchen, legen und kleben. Basis zeichnet einen Fund und beginnt mit Quadraten und Kreisen. Erweitert zeichnet zwei Funde und baut ein Parkett aus zwei Formen. Entschieden wird nach den ersten fünf Minuten am Tisch: Wer Quadrate schon dicht legt, bekommt den Auftrag mit zwei Formen.",
+   "schwierig": "Fugen echter Fliesen gelten als Lücken: die Steine in Gedanken zusammenschieben und am Legematerial zeigen. Dreiecke werden alle in dieselbe Richtung gelegt: eines umdrehen lassen. Kreise gelten als passend, weil sie sich berühren: ein Blatt farbig darunterlegen, die Zwischenräume leuchten durch."
+  }
  },
  "blaetter": [
   {
@@ -449,7 +589,7 @@
      "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 402 182' width='402' height='182'><path stroke='%23aaa' d='M1 1v180M21 1v180M41 1v180M61 1v180M81 1v180M101 1v180M121 1v180M141 1v180M161 1v180M181 1v180M201 1v180M221 1v180M241 1v180M261 1v180M281 1v180M301 1v180M321 1v180M341 1v180M361 1v180M381 1v180M401 1v180M1 1h400M1 21h400M1 41h400M1 61h400M1 81h400M1 101h400M1 121h400M1 141h400M1 161h400M1 181h400'/></svg>",
      "ratio": 0.453,
-     "breite": 55
+     "breite": 72
     },
     {
      "typ": "text",
@@ -459,7 +599,7 @@
      "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 402 182' width='402' height='182'><path stroke='%23aaa' d='M1 1v180M21 1v180M41 1v180M61 1v180M81 1v180M101 1v180M121 1v180M141 1v180M161 1v180M181 1v180M201 1v180M221 1v180M241 1v180M261 1v180M281 1v180M301 1v180M321 1v180M341 1v180M361 1v180M381 1v180M401 1v180M1 1h400M1 21h400M1 41h400M1 61h400M1 81h400M1 101h400M1 121h400M1 141h400M1 161h400M1 181h400'/></svg>",
      "ratio": 0.453,
-     "breite": 55
+     "breite": 72
     }
    ]
   }

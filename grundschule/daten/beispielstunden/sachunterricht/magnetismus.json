@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-8",
-    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Magnetismus"
    }
   },
   "kinderziel": "Heute finden wir heraus, was ein Magnet anzieht.",
@@ -75,7 +75,7 @@
     "diff": {
      "an": true,
      "basis": "mit den ersten fünf Dingen und Kreuzen",
-     "erw": "mit den Münzen und zwei eigenen Dingen in den freien Zeilen"
+     "erw": "mit allen acht Dingen und zwei eigenen Dingen in den freien Zeilen"
     }
    },
    {
@@ -113,16 +113,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt eine 5-Cent- und eine 20-Cent-Münze auf den Teppich und berührt beide nacheinander mit einem großen Magneten. Sagt nichts.\nFragt: „Warum bleibt nur eine hängen? Beide sind doch aus Metall!“\nSammelt Ideen und schreibt die Forscherfrage auf: Was zieht ein Magnet an?",
-    "kinder": "Beobachten und staunen.\nÄußern Ideen, zum Beispiel „Die eine ist zu schwer“ oder „Sie ist aus einem anderen Metall“.\nLesen die Forscherfrage.",
+    "lehrer": "Legt eine 5-Cent- und eine 20-Cent-Münze auf den Teppich und berührt beide nacheinander mit dem Magneten. Sagt nichts.\nFragt: „Warum bleibt nur eine hängen? Beide sind doch aus Metall!“\nSammelt Ideen ohne zu bewerten und schreibt die Forscherfrage an: Was zieht ein Magnet an?\nSagt: „Am Ende könnt ihr das Rätsel mit den Münzen erklären.“",
+    "kinder": "Beobachten und staunen.\nÄußern Ideen, zum Beispiel „Die eine ist zu schwer“ oder „Sie ist aus einem anderen Metall“.\nLesen die Forscherfrage.\nHören das Ziel.",
     "medien": [
      {
       "typ": "frei",
-      "name": "großer Magnet, 5-Cent- und 20-Cent-Münze"
+      "name": "1 großer Magnet, je 1 Münze zu 5 und 20 Cent"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit der Forscherfrage"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Münzen widersprechen der Vorstellung, dass Magnete alles Metall anziehen. Dieser Widerspruch macht die Frage für die Kinder wichtig."
@@ -143,16 +144,26 @@
      2,
      3
     ],
-    "lehrer": "Verteilt je Paar eine Forscherkiste und einen Magneten. Zeigt, wie ein Ding berührt und langsam angehoben wird.\nErinnert: „Erst vermuten, dann prüfen. Der Magnet bleibt weg von Uhren und Handys.“\nFragt Schnelle: „Findest du in deiner Federmappe etwas, das hängen bleibt?“",
-    "kinder": "Kreuzen erst an, was sie vermuten.\nPrüfen jedes Ding und kreuzen die Beobachtung an.\nVergleichen mit den Vermutungen und kreisen Überraschungen ein.",
+    "lehrer": "Zeigt die Dinge aus der Kiste und lässt sie benennen. Macht vor: Erst vermuten und ankreuzen, dann mit dem Ende des Magneten berühren und langsam anheben.\nLegt die zwei Schilder „bleibt hängen“ und „fällt ab“ an jeden Platz und verteilt Kisten und Magnete.\nErinnert: „Magnete bleiben weg von Uhren, Handys und Karten.“\nFragt Schnelle: „Findest du in deiner Federmappe etwas, das hängen bleibt?“\nSagt nach 15 Minuten: „Schreibt unten auf, was ihr herausgefunden habt.“",
+    "kinder": "Benennen die Dinge und schauen beim Vormachen zu.\nKreuzen an, was sie vermuten.\nPrüfen jedes Ding, legen es auf eines der Schilder und kreuzen die Beobachtung an.\nVergleichen mit den Vermutungen und kreisen Überraschungen ein.\nEinigen sich zu zweit auf einen Satz und schreiben ihn auf.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sortierschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar: Forscherkiste mit Büroklammer, Eisennagel, Alufolie, Holzstück, Plastiklöffel, Papier, Kupferdraht, Glasmurmel und ein großer Magnet"
+      "name": "je Paar 1 Forscherkiste und 1 großer Stabmagnet"
      },
      {
       "typ": "werkz",
@@ -160,15 +171,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Vermutung und Beobachtung stehen nebeneinander, so sehen die Kinder selbst, wo sie sich geirrt haben. Kupfer und Aluminium sind die entscheidenden Gegenbeispiele [[moelmg 32–33]].",
+    "kommentar": "Vermutung und Beobachtung stehen nebeneinander, so sehen die Kinder selbst, wo sie sich geirrt haben. Kupferdraht und Alufolie liegen bewusst in der Kiste, weil erst sie die Regel „Metall bleibt hängen“ widerlegen.",
     "auftrag": [
      "18 Minuten",
-     "Vermute, prüfe und kreuze an.",
+     "Vermute, prüfe, kreuze an und schreibe einen Satz auf.",
      "Zu zweit, abwechselnd prüfen und ankreuzen",
-     "Bilder an der Tafel, Partner",
-     "Fertig, wenn alle Zeilen beide Kreuze haben.",
+     "Sortierschilder, Wortkarten, Partnerkind",
+     "Fertig, wenn alle acht Dinge geprüft sind und ein Satz dasteht.",
      "Vergleicht eure Kreuze miteinander.",
      "Forscherbogen „Was zieht ein Magnet an?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft zuerst die ersten fünf Dinge, das Partnerkind reicht sie einzeln zu. Statt eines eigenen Satzes ergänzen sie mündlich „Nicht jedes Metall …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft alle acht Dinge, sucht zwei eigene aus der Federmappe mit Vermutung vorher und schreibt den Ergebnissatz selbst."
+     }
     ]
    },
    {
@@ -187,8 +208,8 @@
      3,
      4
     ],
-    "lehrer": "Verteilt je Tisch eine Schale mit Münzen. Fragt: „Welche Münzen holt der Magnet heraus?“\nLässt die Tabelle ausfüllen und die Sternaufgabe wählen.\nHilft beim Wort Metall: „Alles Metall? Alle gleich?“",
-    "kinder": "Prüfen die Münzen und ordnen sie auf drei Häufchen: hängt fest, hängt ein wenig, hängt nicht.\nFüllen die Tabelle aus und lösen eine Sternaufgabe.",
+    "lehrer": "Verteilt je Tisch eine Münzschale und fragt: „Welche Münzen holt der Magnet heraus?“\nLässt erst in der Tischgruppe jede Münzsorte prüfen und auf drei Häufchen legen.\nVerteilt dann das Blatt, liest Aufgabe 1 vor und lässt eine Sternaufgabe wählen.\nHilft beim Wort Metall: „Alles Metall? Alle gleich?“",
+    "kinder": "Prüfen reihum die Münzen und legen sie auf drei Häufchen: hängt fest, hängt nur wenig, hängt nicht.\nKreuzen die Tabelle an.\nLösen mindestens eine Sternaufgabe und vergleichen mit dem Nachbarkind.",
     "medien": [
      {
       "typ": "blatt",
@@ -196,22 +217,33 @@
      },
      {
       "typ": "frei",
-      "name": "je Tisch: Schale mit 1-, 2-, 5-, 10-, 20- und 50-Cent-Münzen, 1- und 2-Euro-Münzen"
+      "name": "je Tisch 1 Schale mit Münzen von 1 Cent bis 2 Euro und 2 große Magnete"
      },
      {
-      "typ": "frei",
-      "name": "großer Magnet"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung für die Lehrkraft"
      }
     ],
-    "kommentar": "Die Münzen sehen alle nach Metall aus und verhalten sich doch verschieden [[moelmg 33]]. Das sichert die Einsicht an einem Alltagsding.",
+    "kommentar": "Die Münzen sehen alle nach Metall aus und verhalten sich doch verschieden. So wird die Einsicht an einem Alltagsding gesichert, bei dem man den Stoff nicht sehen kann.",
     "auftrag": [
      "13 Minuten",
      "Prüfe die Münzen, fülle die Tabelle aus und löse eine Sternaufgabe.",
-     "Zu zweit prüfen, dann allein schreiben",
-     "Münzbilder an der Tafel",
+     "Am Tisch prüfen, dann allein schreiben",
+     "Häufchen auf dem Tisch, Wortkarten",
      "Fertig, wenn jede Zeile ein Kreuz hat und eine Sternaufgabe gelöst ist.",
-     "Vergleiche mit einem anderen Paar.",
+     "Vergleiche mit deinem Nachbarkind.",
      "Blatt „Münzen am Magneten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt die Tabelle an und löst die Aufgabe mit einem Stern durch Malen oder ein Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst zusätzlich die Aufgaben mit zwei und drei Sternen und probiert das Trennen der Münzen am Tisch aus."
+     }
     ]
    },
    {
@@ -228,20 +260,25 @@
     "tz": [
      4
     ],
-    "lehrer": "Hält noch einmal beide Münzen in die Höhe: „Was weißt du jetzt?“\nSchreibt mit den Kindern den Merksatz an die Tafel: Der Magnet zieht Eisen an. Nicht jedes Metall wird angezogen.\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum nur eine Münze hängen bleibt.“",
-    "kinder": "Erklären mit eigenen Worten und nennen Alufolie oder Kupfer als Beispiel.\nSchätzen sich ein.\nNennen, was sie überrascht hat.",
+    "lehrer": "Hält noch einmal beide Münzen hoch: „Was weißt du jetzt?“\nSchreibt mit den Kindern den Merksatz an: Der Magnet zieht Eisen an. Nicht jedes Metall wird angezogen.\nErgänzt: „In der 5-Cent-Münze steckt Eisen unter dem Kupfer. In der 20-Cent-Münze nicht.“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum nur eine Münze hängen bleibt.“",
+    "kinder": "Erklären mit eigenen Worten und nennen Alufolie oder Kupferdraht als Beispiel.\nSprechen den Merksatz mit.\nZeigen mit dem Daumen.\nNennen, was sie überrascht hat.",
     "medien": [
      {
       "typ": "frei",
-      "name": "5-Cent- und 20-Cent-Münze, Magnet, Tafel mit Merksatz"
+      "name": "die zwei Münzen und der Magnet vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Stunde endet beim Ausgangsproblem. Der Merksatz bleibt an den Beispielen der Kinder festgemacht und nicht bloß als Wort."
    }
   ],
-  "material": "Für jedes Paar: Forscherkiste (Büroklammer, Eisennagel, Alufolie, Holzstück, Plastiklöffel, Papier, Kupferdraht, Glasmurmel) und ein großer Stabmagnet\nFür jeden Tisch: Schale mit Münzen von 1 Cent bis 2 Euro\nFür die Lehrkraft: großer Magnet, 5-Cent- und 20-Cent-Münze, Tafel\nBlätter: Forscherbogen und „Münzen am Magneten“ je Kind\nBildkarten „bleibt hängen“ und „fällt ab“, Bilder der Dinge und Münzen für die Tafel, Wortkarten anziehen, Magnet, Eisen, Metall, Timer\nVorher prüfen: Jedes Ding der Kiste und jede Münzsorte mit den Magneten ausprobieren.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Magnet zieht Eisen an, aber nicht jedes Metall. Pole, Magnetkraft durch Stoffe und Kompass folgen später.\n– Die Kinder kommen über Widerspruch zur Frage: Zwei Münzen verhalten sich verschieden.\n– Keine Regel „alles Metall“ und keine Regel „nur Silbernes“ stehen lassen, beides wird am Kupfer und Aluminium widerlegt.\n\nDifferenzierung\n– Basis: Bildkarten, fünf Dinge, Partnerhilfe, Sternaufgabe mit einem Stern.\n– Erweitert: Dinge aus der Federmappe, Münzen, Aufgaben mit zwei und drei Sternen.\n– Sprache: Die Wörter anziehen, Magnet, Eisen und Metall hängen mit Gegenstand an der Tafel.\n\nSicherheit\n– Nur große Magnete ausgeben, keine kleinen starken Kugelmagnete [[bauaa]].\n– Magnete nicht in Mund oder Nase, Abstand zu Uhren, Handys und Karten.\n– Verschluckt ein Kind einen Magneten: Notruf 112 [[kisiv]].\n\nWenn die Zeit knapp wird\n– Nur die Forscherkiste auswerten, die Münzen als Einstieg der nächsten Stunde nehmen.",
-  "sachanalyse": "Was der Magnet anzieht\n– Magnete ziehen Eisen, Nickel und Kobalt an und Gegenstände, die diese Stoffe enthalten, zum Beispiel Stahl [[leiin]]\n– Holz, Kork, Pappe und Kunststoff werden nicht angezogen [[moelmg 32–33]]\n– Auch andere Metalle wie Kupfer, Aluminium und Messing werden nicht angezogen [[moelmg 32–33]]\n– Bestimmte Edelstahlsorten enthalten Eisen und werden trotzdem nicht angezogen [[moelmg 18]]\n– Ein Magnet zieht 1-, 2- und 5-Cent-Stücke stark an, 1- und 2-Euro-Münzen schwach und 10-, 20- und 50-Cent-Stücke gar nicht [[moelmg 33]]\nWie Magnete wirken\n– Magnete wirken schon aus der Entfernung [[moelmg 18]]\n– Aus der Größe eines Magneten kann man nicht auf seine Stärke schließen [[moelmg 18]]\n– Magnete haben Nord- und Südpol: Gleiche Pole stoßen sich ab, ungleiche ziehen sich an [[leipm]]\nSicherheit\n– Zwei verschluckte kleine Magnete oder ein Magnet mit etwas aus Metall können sich im Körper anziehen und schwer verletzen [[bauaa]]\n– Hat ein Kind einen Magneten verschluckt, gilt immer Notruf 112 [[kisiv]]",
+  "material": "Je Paar: 1 Forscherkiste (Büroklammer, Eisennagel, Alufolie, Holzstück, Plastiklöffel, Papier, Kupferdraht, Glasmurmel), 1 großer Stabmagnet\nJe Tisch: 1 Schale mit Münzen von 1 Cent bis 2 Euro, 2 große Magnete\nLehrkraft: 1 großer Magnet, 1 Münze zu 5 und 1 zu 20 Cent, Klebeband\nFür die Reserve: 1 Schlüssel, 1 Schere, 1 Teelöffel",
+  "notizen": "Plan B\n– Zeit knapp: nur die Forscherkiste auswerten und die Münzen als Einstieg der nächsten Stunde nehmen.\n– Zu wenige Magnete: Vierergruppen mit einer Kiste, die Aufgaben wandern reihum.\nErwartetes Ergebnis\n– Aus der Kiste bleiben nur Büroklammer und Nagel hängen. Bei den Münzen 5 Cent fest, 2 Euro wenig, 20 und 50 Cent gar nicht.\nSicherheit\n– Nur große Magnete ausgeben, keine kleinen Kugelmagnete.\n– Magnete und Münzen nicht in Mund oder Nase. Abstand zu Uhren, Handys und Karten.\n– Hat ein Kind einen Magneten verschluckt: sofort Notruf 112.\nOrganisation\n– Magnete und Münzen nach der Stunde zählen.",
+  "sachanalyse": "Was der Magnet anzieht\n– Magnete ziehen Eisen, Nickel und Kobalt an und Gegenstände, die diese Stoffe enthalten, zum Beispiel Stahl [[leiin]]\n– Auch Metalle wie Kupfer, Aluminium und Messing werden nicht angezogen [[moelmg 32–33]]\n– Holz, Kork, Pappe und Kunststoff werden nicht angezogen [[moelmg 32–33]]\n– Ein Magnet zieht 1-, 2- und 5-Cent-Stücke stark an, 1- und 2-Euro-Münzen schwach und 10-, 20- und 50-Cent-Stücke gar nicht [[moelmg 33]]\n– Bestimmte Edelstahlsorten enthalten Eisen und werden trotzdem nicht angezogen [[moelmg 18]]\nBeim Prüfen\n– An den Polen ist die Wirkung am größten [[hart13 11–12]]\n– Aus der Größe eines Magneten kann man nicht auf seine Stärke schließen [[moelmg 18]]\nAlltag und Sicherheit\n– Kindern begegnen Kühlschrank- und Tafelmagnete, Magnetspielzeug und Magnetverschlüsse [[moelmg 15]]\n– Zwei verschluckte kleine Magnete oder ein Magnet mit etwas aus Metall können sich im Körper anziehen und schwer verletzen [[bauaa]]\n– Hat ein Kind einen Magneten verschluckt, gilt immer Notruf 112 [[kisiv]]",
   "lernvoraussetzungen": "Die Kinder kennen Magnete von Kühlschrank und Tafel. Viele glauben, dass alles Metall hängen bleibt. Vermuten und ankreuzen haben sie in einfachen Versuchen schon geübt. Die Wörter Eisen und Kupfer sind nicht allen geläufig.",
   "lv": {
    "vw": [
@@ -311,6 +348,126 @@
    "Der Schüler kann mit einem großen Magneten sorgfältig die Dinge aus der Forscherkiste untersuchen.",
    "Der Schüler kann in der Tabelle auf dem Forscherbogen vollständig die Dinge nach „angezogen“ und „nicht angezogen“ sortieren.",
    "Der Schüler kann am Beispiel von Alufolie, Kupferdraht und Münzen mit einem eigenen Satz erklären, dass ein Magnet nicht alle Metalle anzieht."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Drei neue Metall-Rätsel",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Zeigt nacheinander einen Schlüssel, eine Schere und einen Teelöffel: „Alle drei glänzen wie Metall. Bleibt es hängen?“\nLässt vor jedem Versuch mit dem Daumen abstimmen und einen Grund sagen.\nPrüft dann selbst und fragt: „Kann man am Aussehen erkennen, ob Eisen darin steckt?“",
+   "kinder": "Zeigen Daumen hoch oder runter und begründen.\nSchauen beim Prüfen zu.\nSagen: „Nein, das Aussehen reicht nicht. Man muss es ausprobieren.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Schlüssel, 1 Schere, 1 Teelöffel, vorher geprüft, 1 großer Magnet"
+    }
+   ],
+   "kommentar": "Die Kinder wenden den Merksatz auf neue Dinge an und merken, dass nur der Versuch entscheidet. Sie lohnt sich, wenn die Münzaufgaben früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Die zwei Münzen stehen für die Frage, die bei jedem Magneten zählt: Nicht das Aussehen entscheidet, sondern der Stoff. Wer das an Münzen, Folie und Draht erlebt hat, prüft später auch Dosen, Schrauben oder Schmuck, statt aus dem Glanz zu schließen.",
+   "gegenwart": "Magnete halten bei den Kindern Zettel am Kühlschrank und an der Tafel. Münzen kennen sie vom Bäcker und aus der Spardose. Dass zwei Münzen sich am Magneten verschieden verhalten, hat kaum jemand ausprobiert, obwohl beides griffbereit liegt.",
+   "zukunft": "Die Unterscheidung von Gegenstand und Stoff trägt später die Mülltrennung, den Stromkreis mit Leitern und Nichtleitern und jede Stoffprobe. Auch die Gewohnheit, erst zu vermuten und dann zu prüfen, wird in jedem weiteren Versuch gebraucht.",
+   "struktur": "Ob etwas am Magneten hängt, hängt davon ab, ob Eisen, Nickel oder Kobalt darin ist. „Metall“ ist der größere Begriff: Eisen gehört dazu, Kupfer und Aluminium auch, sie werden aber nicht angezogen. Die Münzen zeigen zusätzlich, dass ein Stoff unter einer anderen Oberfläche stecken kann.",
+   "zugang": "Zwei kleine Münzen und ein Magnet erzeugen den Widerspruch in wenigen Sekunden und ohne Erklärung. Die Kinder haben eine Erwartung, die vor ihren Augen nur zur Hälfte eintrifft, und können die Frage sofort mit den eigenen Händen weiterverfolgen.",
+   "bildung": "Die Kinder erfahren, dass man Dingen nicht ansieht, woraus sie sind, und dass ein Versuch eine Frage entscheiden kann. Sie erleben, dass eine falsche Vermutung kein Fehler ist, sondern der Anlass, genauer hinzuschauen.",
+   "reduktion": "Ausgewählt ist allein, was angezogen wird. Pole, Abstoßung, Wirkung durch Stoffe und Kompass bleiben weg. Nickel und Kobalt werden nicht eigens behandelt, der Merksatz nennt nur Eisen. Das ist für die Dinge der Kiste richtig und wird durch „Nicht jedes Metall“ nicht zur Regel „nur Eisen“ verengt.",
+   "lernaufgabe": "„Zwei Münzen, ein Magnet: Findet heraus, was ein Magnet anzieht, und erklärt das Münzrätsel.“ Die Kiste liefert Fälle, an denen sich Vermutungen prüfen lassen. Die Rückkehr zu den Münzen verlangt, das Gefundene auf den Anfang anzuwenden.",
+   "methodik": "Erst die große Kiste, dann die Münzen: In der Kiste sind die Stoffe leicht zu benennen, bei den Münzen sieht man sie nicht mehr. Zu zweit bekommt jedes Kind genug Versuche, und das Kreuz vor dem Prüfen macht die eigene Erwartung nachprüfbar. Ein Lehrerversuch vor der Klasse ließe dafür keinen Raum.",
+   "diff": "Alle vermuten, prüfen und sortieren. Basis hat die Sortierschilder und zuerst fünf Dinge, das Partnerkind reicht sie zu. Erweitert sucht eigene Dinge, schreibt den Satz selbst und trennt Münzen. Die Lehrkraft entscheidet nach den ersten drei Dingen: Wer das Kreuzfeld nicht findet, bekommt die Schilder und vergleicht durch Legen.",
+   "schwierig": "Kinder prüfen vor dem Ankreuzen: Kiste zudecken lassen, bis die Vermutungen dastehen. Die 2-Euro-Münze hängt nur schwach und wird als „nicht“ gewertet: waagerecht anheben und noch einmal prüfen lassen. „Alles Silberne bleibt hängen“: auf Alufolie und Büroklammer zeigen und vergleichen.",
+   "momente": "Beim Ankreuzen: Vermutet das Kind nach dem Stoff, nach der Farbe oder nach der Größe? Beim Kupferdraht: Prüft es ein zweites Mal, weil es überrascht ist? Am Ende: Erklärt es das Münzrätsel mit „Eisen“ oder nur mit „Die eine geht, die andere nicht“?"
+  },
+  "vorher": [
+   {
+    "t": "Je Paar eine Forscherkiste packen und jedes Ding sowie jede Münzsorte mit den Magneten prüfen",
+    "tage": 3
+   },
+   {
+    "t": "Schlüssel, Schere und Teelöffel für die Reserve mit dem Magneten prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Sortierschilder und Wortkarten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Magnete abzählen und die Zahl notieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sortierschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "bleibt hängen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 6v22a18 18 0 0 0 36 0V6H38v22a6 6 0 0 1-12 0V6z'/><path d='M14 16h12M38 16h12M29 46v12a5 5 0 0 0 10 0V50a3 3 0 0 0-6 0v8'/></svg>"
+     },
+     {
+      "v": "fällt ab",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 4v16a18 18 0 0 0 36 0V4H38v16a6 6 0 0 1-12 0V4z'/><rect x='20' y='52' width='24' height='8'/><path d='M32 40v8M28 45l4 4 4-4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der Magnet",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "anziehen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Eisen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Metall",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was zieht ein Magnet an?\n\nbleibt hängen            fällt ab\n(Büroklammer, Nagel)     (Alufolie, Kupfer, Holz,\n                          Plastik, Papier, Glas)\n\nMerksatz:\nDer Magnet zieht Eisen an.\nNicht jedes Metall wird angezogen."
+   },
+   {
+    "id": "k4",
+    "name": "Lösung für die Lehrkraft",
+    "art": "text",
+    "text": "Forscherkiste: Büroklammer und Eisennagel bleiben hängen. Alufolie, Holz, Plastiklöffel, Papier, Kupferdraht und Glasmurmel nicht.\n\nMünzen:\n1, 2 und 5 Cent hängen fest (Stahl mit Kupfer überzogen).\n10, 20 und 50 Cent hängen nicht.\n1 und 2 Euro hängen nur wenig.\n\nSpardose: Der Magnet holt nur die 5-Cent-Münzen heraus."
+   }
   ]
  },
  "blaetter": [
@@ -397,15 +554,7 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Kreuze an."
-    },
-    {
-     "anw": "Prüfe deine Kreuze mit dem Magneten.",
-     "loesung": "",
-     "niveau": 0,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
+     "anw": "Prüfe mit dem Magneten und kreuze an."
     },
     {
      "anw": "Male oder schreibe ein Ding, das der Magnet anzieht.",

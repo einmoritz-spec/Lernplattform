@@ -36,7 +36,7 @@
     "daw": "erkundenT",
     "diff": {
      "an": true,
-     "basis": "mit Steinen in Dreierhäufchen zum Mitlegen",
+     "basis": "mit Steinen in einer Reihe und ab 6 Steinen in Dreiergruppen",
      "erw": "für die Regel „1 bis 3 Steine“ mit einer Vorhersage für 12 Steine"
     }
    },
@@ -187,7 +187,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt die Steine in Dreierhäufchen und spielt jede Zahl zweimal."
+      "t": "Legt die Steine in eine Reihe und spielt jede Zahl zweimal, einmal beginnt jedes Kind. Ab 6 Steinen dürfen die Steine in Dreiergruppen liegen."
      },
      {
       "n": "Erweitert",
@@ -374,8 +374,8 @@
     "kommentar": "Das Legen macht die Begründung sichtbar. Wer beim Schreiben noch unsicher war, kann hier am Material folgen."
    }
   ],
-  "material": "10 große Steine für die Vorführung, Dokumentenkamera\n12 Paare: je 10 Muggelsteine oder Knöpfe, 1 Bleistift\n6 Sätze Symbolkarten in Umschlägen (für Basispaare, Ersatz für andere)\nTafel für Zeichen und EVA",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Strategie ist ein Algorithmus, wenn sie so eindeutig aufgeschrieben ist, dass jemand ohne Nachdenken damit gewinnt.\n– Gewinnen ist nur die Probe. Gearbeitet wird an Eindeutigkeit, Bedingung und Schleife.\nWarum es klappt\n– Der Computer beginnt und nimmt 1, es bleiben 9. Danach verschwinden je Runde 3 Steine: 6, 3, 0.\n– Bei 1 bis 3 Steinen nimmt er zuerst 2 (es bleiben 8), dann 4 minus die Zahl des Gegners.\nDifferenzierung\n– Basis: Dreierhäufchen, fertige Symbolkarten ordnen.\n– Erweitert: Regel „1 bis 3 Steine“, eigenes Diagramm, Vorhersage für 12.\n– Alle spielen, führen aus und prüfen.\nHilfe bei Stillstand\n– „Spielt mit 3 Steinen. Probiert beide Züge.“ Die Lösung wird nicht verraten.\nWenn die Zeit knapp wird\n– Turnier mit zwei statt vier Spielen. Das EVA-Gespräch auf drei Fragen kürzen.\nWer früher fertig ist\n– Prüft, was mit 11 oder 12 Steinen geschieht: Wer sollte beginnen?",
+  "material": "10 große Steine für die Vorführung, Dokumentenkamera\n12 Paare: je 12 Muggelsteine oder Knöpfe (10 zum Spiel), 1 Bleistift\n6 Umschläge für die Symbolkarten\nTafel",
+  "notizen": "Plan B\n– Ohne Dokumentenkamera wird im Sitzkreis am Boden vorgespielt.\n– Wird die Zeit knapp, werden im Turnier nur zwei statt vier Spiele gespielt.\n– Hilfe bei Stillstand: „Spielt mit 3 Steinen. Probiert beide Züge.“ Die Strategie wird nicht verraten.\n\nErwartete Ergebnisse\n– Verlustzahlen bei 1 bis 2 Steinen: 3, 6, 9.\n– Programm: Computer beginnt und nimmt 1. Nimmt der Gegner 1, nimmt er 2, sonst 1. Wiederholen, bis nichts mehr liegt.\n– Regel 1 bis 3 Steine: Verlustzahlen 4 und 8, erst 2 nehmen, dann 4 minus die Zahl des Gegners.\n\nSicherheit\n– Kleine Spielsteine bleiben auf dem Tisch.\n\nOrganisation\n– Rollen im Turnier: ein Computerkind, ein Spielkind, zwei Prüfkinder.",
   "sachanalyse": "Algorithmus\n– Eine Vorschrift heißt Algorithmus, wenn jeder Schritt eindeutig ist und nach endlich vielen Schritten ein Ergebnis da ist [[giprim]]\n– Spielregeln sind Algorithmen, die Kinder schon kennen [[giprim]]\nBausteine des Programms\n– Eine Schleife lässt Anweisungen mehrmals nacheinander ausführen [[pkedform 5]]\n– Eine Anweisung mit Bedingung wird nur ausgeführt, wenn die Bedingung zutrifft [[orwiki]]\n– Im Flussdiagramm steht die Ellipse für Anfang und Ende, das Rechteck für eine Anweisung und die Raute für eine Entscheidung [[inffluss]]\n– Pfeile verbinden die Zeichen in der richtigen Reihenfolge [[inffluss]]\nPrüfen und Einordnen\n– Fehler lassen sich suchen, indem man bis zum ersten falschen Schritt geht, ändert und erneut testet [[csukr]]\n– Geräte arbeiten nach dem Prinzip Eingabe, Verarbeitung, Ausgabe [[lpwe26 20]]",
   "lernvoraussetzungen": "Die Kinder kennen die Dreierreihe und halten Spielregeln ein. Sie haben schon Anweisungen nacheinander befolgt. Flussdiagramme müssen nicht bekannt sein.",
   "lv": {
@@ -439,15 +439,15 @@
   },
   "vorher": [
    {
-    "t": "Das Spiel selbst mehrmals spielen, bis die Züge ohne Zögern sitzen",
+    "t": "Das Spiel mehrmals selbst spielen, bis die Züge ohne Zögern sitzen",
     "tage": 2
    },
    {
-    "t": "6 Sätze Symbolkarten schneiden und in Umschläge stecken",
+    "t": "6 Sätze Symbolkarten drucken, schneiden und in Umschläge stecken",
     "tage": 1
    },
    {
-    "t": "12 Säckchen mit je 10 Steinen abzählen, Spielkarte doppelseitig kopieren",
+    "t": "12 Säckchen mit je 10 Steinen abzählen (dazu 2 Ersatzsteine je Paar), Spielkarte doppelseitig kopieren",
     "tage": 1
    }
   ],
@@ -529,7 +529,47 @@
    "Die Schülerinnen und Schüler können im Turnier mit einem fremden Kind genau an der fehlerhaften Stelle das eigene Programm verbessern.",
    "Die Schülerinnen und Schüler können am fertigen Diagramm mit den Verlustzahlen begründen, warum der Papiercomputer immer gewinnt.",
    "Die Schülerinnen und Schüler können am Spiel mit dem Papiercomputer richtig Eingabe, Verarbeitung und Ausgabe zuordnen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: 11 Steine, wer soll beginnen?",
+   "min": 10,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Mathekonferenz",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt liegen 11 Steine da. Ihr dürft entscheiden, ob euer Computer beginnt. Was ändert ihr an der Karte?“\nFragt nach: „Und bei 12?“\nLässt die Antwort am Material prüfen.",
+   "kinder": "Zerlegen: 11 sind 9 und 2. Der Computer beginnt und nimmt 2, danach bleibt alles wie bisher.\nBei 12 lassen sie den Gegner beginnen und streichen das erste Kästchen.\nSpielen ein Probespiel mit der geänderten Karte.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 12 Steine"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Das Programm wird auf neue Startzahlen übertragen, und die Kinder sehen, welche Stelle sich ändert und welche gleich bleibt. Lohnt sich nach einem zügigen Turnier. Die Begründung für 10 Steine steht auch ohne diese Aufgabe."
+  },
+  "dida": {
+   "gegenwart": "Brett- und Zahlenspiele, bei denen man gern gewinnt, kennen Viertklässler aus Familie und Pause. Viele haben schon gegen einen Computer gespielt und halten ihn für schlau, ohne zu wissen, dass jemand seine Regeln aufgeschrieben hat.",
+   "zukunft": "Schleife und Verzweigung im Flussdiagramm sind die Grundformen, die in jeder Programmiersprache wiederkehren. Vom kleinen Fall aus eine Regel finden und sie begründen ist auch ein Weg der Mathematik, der später bei Teilbarkeit und Mustern gebraucht wird.",
+   "struktur": "Entscheidend ist, was man dem Gegner übrig lässt: Vielfache von drei sind Verluststellungen. Der erste Zug stellt eine solche Zahl her, jede weitere Runde ergänzt den Zug des Gegners auf drei. Im Programm wird daraus eine Verzweigung innerhalb einer Schleife.",
+   "exemplar": "Das Steinespiel steht für Probleme, deren Lösung sich vollständig als Vorschrift angeben lässt, sodass ein Ausführender nichts verstehen muss. Es ist klein genug zum Durchprobieren und groß genug, dass Raten nicht reicht.",
+   "zugang": "Dreimal gegen die Lehrkraft zu verlieren macht neugierig auf ihr Geheimnis. Die Steine lassen jede Stellung anfassen, und die Forderung, ein fremdes Kind müsse nur nach der Karte gewinnen, zeigt, warum man genau schreiben muss.",
+   "reduktion": "Gespielt wird mit 10 Steinen und höchstens zwei pro Zug, erst die Geübten ändern die Regel. Der Fall, dass der Computer nicht beginnt, bleibt zunächst weg, ebenso Variablen. Das Programm ist deshalb nur für diesen Anfang unschlagbar, was die Kinder an der Überschrift der Karte sehen.",
+   "methodik": "Geforscht wird von kleinen Zahlen her, bevor geschrieben wird, sonst würde nur ein vorgesagtes Rezept abgeschrieben. Die Zeichen kommen erst, wenn eine Strategie da ist, die man darstellen will. Das Turnier mit fremden Karten ersetzt die Korrektur durch die Lehrkraft, weil eine Lücke dort sofort zum verlorenen Spiel führt.",
+   "diff": "Alle erforschen, stellen dar, testen und ordnen Eingabe, Verarbeitung und Ausgabe zu. Basis legt fertige Symbolkarten und überträgt danach. Erweitert entwirft ein eigenes Programm für die Regel mit drei Steinen. Die Lehrkraft gibt die Symbolkarten an ein Paar, das nach der Forschungsphase die Züge zwar kennt, das Diagramm aber nicht beginnt.",
+   "schwierig": "Ein Paar findet keine Verlustzahl: nur mit drei Steinen spielen und beide Züge ausprobieren lassen. Die Karte enthält „nimm richtig viele“: fragen, welche Zahl das fremde Kind nehmen soll. Beim Turnier denkt das Computerkind mit und rettet das Spiel: die Prüfkinder halten den Finger auf das Diagramm und stoppen."
+  }
  },
  "blaetter": [
   {
@@ -611,7 +651,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 405' fill='none' stroke='%231e2633' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='20' rx='55' ry='17'/><path d='M110 58h180v30H110zM110 108h180v30H110zM200 158l105 30-105 30-105-30zM20 238h150v30H20zM230 238h150v30H230zM200 290l105 30-105 30-105-30z'/><ellipse cx='200' cy='385' rx='65' ry='17'/><path d='M200 37v21M200 88v20M200 138v20M95 188v50M305 188v50M95 268v8h105v14M305 268v8H200M200 350v18M95 320H8V123h102'/><path d='M196 51l4 7 4-7M196 101l4 7 4-7M196 151l4 7 4-7M91 231l4 7 4-7M301 231l4 7 4-7M196 283l4 7 4-7M196 361l4 7 4-7M103 119l7 4-7 4'/><g fill='%231e2633' stroke='none' font-size='14' text-anchor='middle'><text x='200' y='25'>Start</text><text x='200' y='78'>%E2%91%A0 Nimm ___ Stein(e)</text><text x='200' y='128'>Der Gegner nimmt</text><text x='200' y='193'>%E2%91%A1 Nimmt er ___ %3F</text><text x='95' y='258'>%E2%91%A2 Nimm ___</text><text x='305' y='258'>%E2%91%A3 Nimm ___</text><text x='200' y='325'>Noch Steine da%3F</text><text x='200' y='390'>Gewonnen</text><text x='75' y='182'>ja</text><text x='325' y='182'>nein</text><text x='75' y='312'>ja</text><text x='222' y='363'>nein</text></g></svg>",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 405' fill='none' stroke='%231e2633' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cellipse cx='200' cy='20' rx='55' ry='17'/%3E%3Cpath d='M110 58h180v30H110zM110 108h180v30H110zM200 158l105 30-105 30-105-30zM20 238h150v30H20zM230 238h150v30H230zM200 290l105 30-105 30-105-30z'/%3E%3Cellipse cx='200' cy='385' rx='65' ry='17'/%3E%3Cpath d='M200 37v21M200 88v20M200 138v20M95 188v50M305 188v50M95 268v8h105v14M305 268v8H200M200 350v18M95 320H8V123h102'/%3E%3Cpath d='M196 51l4 7 4-7M196 101l4 7 4-7M196 151l4 7 4-7M91 231l4 7 4-7M301 231l4 7 4-7M196 283l4 7 4-7M196 361l4 7 4-7M103 119l7 4-7 4'/%3E%3Cg fill='%231e2633' stroke='none' font-size='14' text-anchor='middle'%3E%3Ctext x='200' y='25'%3EStart%3C/text%3E%3Ctext x='200' y='78'%3E① Nimm ___ Stein(e)%3C/text%3E%3Ctext x='200' y='128'%3EDer Gegner nimmt%3C/text%3E%3Ctext x='200' y='193'%3E② Nimmt er ___ ?%3C/text%3E%3Ctext x='95' y='258'%3E③ Nimm ___%3C/text%3E%3Ctext x='305' y='258'%3E④ Nimm ___%3C/text%3E%3Ctext x='200' y='325'%3ENoch Steine da?%3C/text%3E%3Ctext x='200' y='390'%3EGewonnen%3C/text%3E%3Ctext x='75' y='182'%3Eja%3C/text%3E%3Ctext x='325' y='182'%3Enein%3C/text%3E%3Ctext x='75' y='312'%3Eja%3C/text%3E%3Ctext x='222' y='363'%3Enein%3C/text%3E%3C/g%3E%3C/svg%3E",
      "ratio": 1.0125,
      "breite": 62,
      "align": "mitte",
@@ -658,12 +698,17 @@
        "3",
        "",
        ""
+      ],
+      [
+       "4",
+       "",
+       ""
       ]
      ],
-     "zl": 4,
+     "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 13,
+     "zh": 11,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",

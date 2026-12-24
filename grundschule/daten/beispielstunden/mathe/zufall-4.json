@@ -215,8 +215,8 @@
      2,
      3
     ],
-    "lehrer": "Legt vier Schilder auf den Boden. Jedes Paar baut aus Steckwürfeln einen Turm, ein Würfel je Sechs, und steckt ihn an den Turm seines Tricks.\nFragt: „Welcher Turm ist höher? Reicht das, um zu sagen, dass der Trick hilft?“\nLässt die drei Paare je Trick ihre Zahlen nennen und schreibt sie an.\nTrägt für die Paare mit allen Zahlen die Striche in die Klassentabelle ein.",
-    "kinder": "Bauen und stecken die Türme zusammen.\nVergleichen: „Ungefähr gleich“ oder „Pusten ist ein bisschen höher.“\nMerken: Die drei Paare mit demselben Trick haben ganz verschiedene Zahlen.",
+    "lehrer": "Legt vier Schilder auf den Boden. Jedes Paar baut aus Steckwürfeln einen Turm, ein Würfel je Sechs, und steckt ihn an den Turm seines Tricks.\nFragt: „Welcher Turm ist höher? Reicht das, um zu sagen, dass der Trick hilft?“\nLässt die drei Paare je Trick ihre Zahlen nennen und schreibt sie an.\nLässt die Paare mit allen Zahlen ihre sechs Anzahlen selbst in die Klassentabelle schreiben und addiert dann laut mit der Klasse.",
+    "kinder": "Bauen und stecken die Türme zusammen.\nPaare mit allen Zahlen schreiben ihre Anzahlen an die Tafel.\nVergleichen: „Ungefähr gleich“ oder „Pusten ist ein bisschen höher.“\nMerken: Die drei Paare mit demselben Trick haben ganz verschiedene Zahlen.",
     "medien": [
      {
       "typ": "frei",
@@ -302,7 +302,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Liest zwei Briefe vor und zeigt die Abstimmung vom Anfang: „Wer denkt jetzt noch, Pusten hilft?“\nSagt: „Ein Paar hatte 9 Sechsen. Beweist das den Trick?“\nSchreibt den Forschersatz: „Kein Trick hilft. Jede Zahl kann kommen. Den nächsten Wurf kennt niemand.“\nDaumenprobe: „Ich kann erklären, warum wenige Würfe nicht reichen.“",
+    "lehrer": "Liest zwei Briefe vor und zeigt die Abstimmung vom Anfang: „Wer denkt jetzt noch, Pusten hilft?“\nSagt: „Ein Paar hatte 9 Sechsen. Beweist das den Trick?“\nSchreibt den Forschersatz: „Unsere Würfe zeigen: Kein Trick lenkt den Würfel. Jede Zahl kann kommen. Den nächsten Wurf kennt niemand.“\nDaumenprobe: „Ich kann erklären, warum wenige Würfe nicht reichen.“",
     "kinder": "Hören die Briefe und sagen, ob sie ihre Meinung geändert haben.\nSagen: „Bei nur 30 Würfen kann auch Zufall viele Sechsen bringen.“\nSprechen den Satz nach und zeigen mit dem Daumen.",
     "medien": [
      {
@@ -436,7 +436,7 @@
     "id": "k2",
     "name": "Tafelbild mit Klassentabelle",
     "art": "text",
-    "text": "Hilft ein Trick?\n\nSechsen aus 90 Würfen je Trick\nPusten: __   Augen zu: __\nLieb zureden: __   Ohne Trick: __\n\nKlassentabelle: Striche aller Paare mit allen Zahlen\n1: __  2: __  3: __  4: __  5: __  6: __\n\nSatzanfang: Liebe Lena, die 6 …\n\nForschersatz: Kein Trick hilft. Jede Zahl kann kommen. Den nächsten Wurf kennt niemand."
+    "text": "Hilft ein Trick?\n\nSechsen aus 90 Würfen je Trick\nPusten: __   Augen zu: __\nLieb zureden: __   Ohne Trick: __\n\nKlassentabelle: Striche aller Paare mit allen Zahlen\n1: __  2: __  3: __  4: __  5: __  6: __\n\nSatzanfang: Liebe Lena, die 6 …\n\nForschersatz: Unsere Würfe zeigen: Kein Trick lenkt den Würfel. Jede Zahl kann kommen. Den nächsten Wurf kennt niemand."
    }
   ],
   "reserve": {
@@ -555,7 +555,7 @@
     {
      "typ": "aufgabe",
      "anw": "Lena sagt: „Die 6 kommt fast nie.“ Stimmt das? Schreibe ihr.",
-     "loesung": "Liebe Lena, das stimmt nicht. Die 6 kommt so oft wie die anderen.",
+     "loesung": "Liebe Lena, das stimmt nicht. Die 6 kommt ungefähr so oft wie die anderen.",
      "niveau": 2,
      "z": 4,
      "lin": ""

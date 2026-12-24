@@ -1,20 +1,20 @@
 {
  "thema": "sachunterricht/wasserpflanzen",
  "titel": "Vom Ufer in die Tiefe: Wer wächst wo im Teich?",
- "kurz": "Die Kinder legen Pflanzen an ein See-Modell aus Tuch, beschriften die Zonen und prüfen, ob die Seerose wirklich frei schwimmt.",
+ "kurz": "Die Kinder ordnen Pflanzenkarten an einem See aus Tuch von flach nach tief, beschriften die Zonen und prüfen, ob die Seerose wirklich frei schwimmt.",
  "klasse": "3",
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Pflanzen am Lebensraum Gewässer und ihre Standorte beschreiben",
+  "grobziel": "An Pflanzen im und am See beschreiben, wie ihr Bau zur Wassertiefe ihres Standorts passt",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-6",
-    "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+    "id": "th26-s-4",
+    "t": "erkennen, wie ausgewählte Lebewesen an ihren Lebensraum angepasst sind"
    }
   },
   "kinderziel": "Heute finden wir heraus, welche Pflanze wo im Teich wächst.",
@@ -41,7 +41,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit Hilfe der Pflanzenkarten",
+     "bed": "mit Hilfe der Pflanzenkarten am Tuchsee",
      "mass": "richtig",
      "inhalt": "Wasser- und Uferpflanzen vier Zonen",
      "op": "zuordnen"
@@ -53,8 +53,8 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit den Karten Schilf, Seerose, Hornblatt und Armleuchteralge",
-     "erw": "mit der Wasserlinse und einer Begründung"
+     "basis": "mit den Karten Schilfrohr, Seerose, Hornblatt und Armleuchteralge zuerst",
+     "erw": "mit allen acht Karten und einer Begründung zur Wasserlinse"
     }
    },
    {
@@ -71,8 +71,8 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit dem Wörterkasten auf dem Blatt",
-     "erw": "mit den Zonennamen ohne Wörterkasten im Gespräch"
+     "basis": "mit dem Wörterkasten auf dem Blatt und dem Tuchsee als Vorlage",
+     "erw": "ohne Blick auf den Wörterkasten, der erst zur Kontrolle dient"
     }
    },
    {
@@ -91,7 +91,7 @@
     "diff": {
      "an": true,
      "basis": "mit der ersten Sternaufgabe zur Seerose",
-     "erw": "mit der Übertragung auf den schwankenden Wasserstand der Talsperre"
+     "erw": "mit der Übertragung auf den schwankenden Wasserstand einer Talsperre"
     }
    }
   ],
@@ -110,19 +110,19 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt das Foto eines Teichs mit Röhricht und Seerosenblättern und lässt beschreiben.\nFragt: „Wo hat die Seerose ihre Wurzeln? Und wachsen überall im Teich dieselben Pflanzen?“\nLässt die Vermutungen mit dem Satzanfang „Ich vermute, dass …“ nennen und notiert zwei Skizzen an der Tafel: Seerose frei schwimmend oder im Boden.",
-    "kinder": "Beschreiben das Foto, zum Beispiel „Am Rand steht hohes Gras“.\nVermuten, wo die Wurzeln sind, und zeigen mit der Hand auf eine der beiden Skizzen.",
+    "lehrer": "Zeigt das Foto eines Teichs mit Röhricht und Seerosenblättern: „Was seht ihr am Rand, was in der Mitte?“\nFragt: „Wo hat die Seerose ihre Wurzeln? Und wächst überall im Teich dasselbe?“\nZeichnet zwei Skizzen an die Tafel: Seerose frei schwimmend, Seerose im Boden.\nLässt jedes Kind mit dem Finger eine Skizze wählen und bittet drei Kinder um ihren Grund: „Ich vermute, dass …, weil …“\nSagt: „Heute bauen wir einen See und prüfen das.“",
+    "kinder": "Beschreiben: „Am Rand steht hohes Gras“, „Weiter drin liegen runde Blätter“.\nVermuten: „Sie schwimmt wie ein Boot“, „Sie hat einen langen Stiel bis unten“.\nZeigen mit der Hand auf eine der beiden Skizzen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Foto „Ein Teich mit Röhrichtgürtel und Schwimmblattzone“ (App-Bild)"
+      "name": "Foto eines Teichs mit Röhricht und Seerosen (App-Bild)"
      },
      {
       "typ": "frei",
       "name": "Tafel mit zwei Seerosen-Skizzen"
      }
     ],
-    "kommentar": "Die Skizzen machen die verbreitete Vorstellung einer frei schwimmenden Seerose sichtbar. Sie wird in der Erarbeitung an den Karten geprüft."
+    "kommentar": "Die zwei Skizzen machen die Vorstellung der frei schwimmenden Seerose sichtbar, ohne sie zu bewerten. Jedes Kind hat sich festgelegt und sucht beim Legen nach der Antwort."
    },
    {
     "phase": "Erarbeitung",
@@ -139,16 +139,22 @@
      2,
      3
     ],
-    "lehrer": "Legt je Gruppe ein blaues Tuch als See hin: Ein Buch am Rand ist das Ufer, darunter wird das Tuch zur Mitte hin „tiefer“ (mit vier Papierstreifen als Zonen).\nSagt: „Lest jede Karte. Wohin gehört die Pflanze: ans Ufer, auf das Wasser, unter Wasser oder ganz tief?“\nFragt beim Herumgehen: „Woher weißt du das? Welches Wort auf der Karte hilft?“\nGibt schnellen Gruppen den Auftrag, die Wasserlinse einzuordnen und zu begründen.",
-    "kinder": "Schneiden die Karten aus, lesen reihum und legen jede Pflanze auf ihre Zone.\nBegründen mit einem Wort von der Karte, zum Beispiel „Die Seerose braucht den Boden, weil ihre Wurzeln im Schlamm sind“.",
+    "lehrer": "Legt je Gruppe ein blaues Tuch als See aus. Ein Buch an einer Seite ist das Land.\nZeigt: „Vom Buch weg wird der See tiefer.“ Legt drei Papierstreifen quer, so entstehen vier Felder mit den Zonenschildern.\nSagt: „Lest jede Karte. Sucht das Wort, das verrät, wo die Pflanze hingehört. Dann legt sie dorthin.“\nFragt beim Herumgehen: „Welches Wort hilft dir? Braucht diese Pflanze den Boden?“\nBittet nach 12 Minuten: „Vergleicht mit der Nachbargruppe. Wo seid ihr verschieden?“",
+    "kinder": "Lesen reihum je eine Karte vor und legen die Pflanze in ein Feld.\nBegründen: „Die Seerose braucht den Boden, denn ihre Wurzeln sind im Schlamm.“\nStreiten über Zweifelsfälle und legen um.\nVergleichen mit der Nachbargruppe.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zonenschilder"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: blaues Tuch, ein Buch als Ufer, vier Papierstreifen, Schere"
+      "name": "je Gruppe: blaues Tuch, ein Buch als Land, 3 Papierstreifen"
      },
      {
       "typ": "werkz",
@@ -156,15 +162,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Legen von flach nach tief macht aus Pflanzennamen eine räumliche Ordnung. Die Wassertiefe ist das eine Merkmal, das die Zonen trennt.",
+    "kommentar": "Beim Legen von flach nach tief wird aus acht Namen eine räumliche Ordnung. Die Karten nennen je ein Merkmal, sodass die Gruppe begründen kann statt zu raten.",
     "auftrag": [
      "15 Minuten",
-     "Schneidet die Karten aus und legt jede Pflanze in ihre Zone.",
-     "In der Tischgruppe, jedes Kind liest zwei Karten",
-     "Bilder und Stichwörter auf den Karten",
+     "Legt jede Pflanzenkarte in ihr Feld am See.",
+     "In der Vierergruppe, jedes Kind liest zwei Karten",
+     "Zonenschilder, Wörter auf den Karten",
      "Fertig, wenn jede Karte liegt und ihr zwei Plätze begründen könnt.",
      "Vergleicht mit der Nachbargruppe.",
-     "Pflanzenkarten am Tuch"
+     "Pflanzenkarten am Tuchsee"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe legt zuerst Schilfrohr, Seerose, Hornblatt und Armleuchteralge, je eine Pflanze pro Feld. Danach kommen die anderen vier Karten dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe legt alle acht Karten, begründet den Platz der Wasserlinse und dreht danach die Zonenschilder um: Wer kann die Felder ohne Schild benennen?"
+     }
     ]
    },
    {
@@ -184,31 +200,50 @@
      3,
      4
     ],
-    "lehrer": "Zeigt kurz das Zonenbild an der Tafel und zeigt auf die Lage der vier Zonen. Sagt: „So sieht es an einem See aus. In einem kleinen, flachen Teich fehlen die ganz tiefen Zonen.“\nLässt das Blatt bearbeiten: erst die Zonen beschriften, dann vier Pflanzen ankreuzen, dann eine Sternaufgabe wählen.\nHilft Kindern, die stocken, mit dem Tuchmodell als Vorlage.",
-    "kinder": "Schreiben die Zonennamen zu den Zahlen, kreuzen an und lösen mindestens eine Sternaufgabe.\nVergleichen mit dem Nachbarkind.",
+    "lehrer": "Schreibt das Tafelbild Zeile für Zeile an, während Gruppen ihre Plätze nennen. Erklärt: „Ganz unten heißen die Zonen im Blatt Unterseeische Wiesen. Man sagt auch Tiefenalgenzone.“\nRollt eine 3 Meter lange Schnur aus: „So lang kann ein Stiel der Seerose werden.“\nVerweist auf die Skizzen: „Welche passt jetzt?“\nDeckt die Zonennamen am Tafelbild zu und lässt die Blätter bearbeiten.\nSagt: „In einem kleinen, flachen Teich fehlen die ganz tiefen Zonen.“",
+    "kinder": "Nennen Pflanzen und Gründe für jede Zeile.\nVergleichen die Schnur mit ihrer Körpergröße.\nBeschriften die Zonen, kreuzen die Pflanzen an und lösen mindestens eine Sternaufgabe.\nVergleichen mit dem Nachbarkind.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Schnur, 3 m lang"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "blatt",
-      "ref": "b3"
-     },
-     {
       "typ": "frei",
-      "name": "Tuchmodell als Nachschlagehilfe"
+      "name": "Tuchsee zum Nachschauen"
      }
     ],
-    "kommentar": "Auf dem Querschnitt übertragen die Kinder ihre gelegte Ordnung in eine Zeichnung. Die Sternaufgaben gehen von der Seerose bis zur Talsperre in Thüringen weiter.",
+    "kommentar": "Die gemeinsame Ordnung an der Tafel prüft die Gruppenergebnisse, bevor jedes Kind allein überträgt. Die Schnur macht die Zahl 3 Meter mit dem eigenen Körper vergleichbar.",
     "auftrag": [
      "12 Minuten",
-     "Beschrifte die Zonen, kreuze die Pflanzen an und löse eine Sternaufgabe.",
+     "Beschrifte die Zonen, kreuze an und löse eine Sternaufgabe.",
      "Allein, dann mit dem Nachbarkind",
-     "Wörterkasten auf dem Blatt und das Tuchmodell",
-     "Fertig, wenn alle Zonen beschriftet, alle Kreuze gemacht und eine Aufgabe gelöst ist.",
+     "Wörterkasten und Tuchsee",
+     "Fertig, wenn alle Zonen beschriftet, alle Kreuze gesetzt und eine Aufgabe gelöst ist.",
      "Vergleiche mit dem Nachbarkind.",
-     "Blatt „Pflanzen am Teich“ und Sternaufgaben"
+     "Blätter „Pflanzen am Teich“ und Sternaufgaben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beschriftet die Zonen mit Wörterkasten und Tuchsee, kreuzt an und löst die Sternaufgabe mit einem Stern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschriftet zuerst, ohne in den Wörterkasten zu schauen, prüft dann und löst die Sternaufgaben mit zwei und drei Sternen."
+     }
     ]
    },
    {
@@ -226,20 +261,20 @@
      1,
      4
     ],
-    "lehrer": "Zeigt die beiden Skizzen vom Anfang: „Welche stimmt, und woran hast du es gemerkt?“\nFragt: „Nichts pflücken: Warum ist das am Teich wichtig?“ und nennt, dass Seerosen geschützt und giftig sind.\nLässt mit dem Daumen einschätzen: „Ich kann zwei Zonen nennen und je eine Pflanze.“",
-    "kinder": "Streichen die falsche Skizze und begründen.\nNennen Gründe, zum Beispiel „Die Pflanze ist geschützt“.\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Zeigt die Skizzen: „Welche stimmt, und welche Karte hat es euch verraten?“\nFragt: „Stellt euch die Seerose im tiefsten Feld vor. Was wäre das Problem?“\nSagt: „Seerosen sind geschützt und giftig. Was heißt das für uns am Teich?“\nLässt mit dem Daumen einschätzen: „Ich kann zwei Zonen nennen und je eine Pflanze.“",
+    "kinder": "Streichen die falsche Skizze: „Sie steckt mit den Wurzeln im Schlamm.“\nVermuten: „Ihre Stiele reichen nicht bis oben.“\nSagen: „Nur anschauen, nicht pflücken und nichts in den Mund.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
       "name": "Tafel mit den Skizzen"
      }
     ],
-    "kommentar": "Die Rückkehr zur Vermutung zeigt den Lernzuwachs. Der Schutzgedanke wird an die eben gelernte Pflanze gebunden."
+    "kommentar": "Die Rückkehr zur Skizze zeigt jedem Kind, was sich geändert hat. Die Frage nach dem tiefsten Feld prüft, ob Bau und Standort verbunden sind."
    }
   ],
-  "material": "Pflanzenkarten (Blatt 1) für jede Tischgruppe, Arbeitsblatt (Blatt 2) und Sternaufgaben (Blatt 3) im Klassensatz\nJe Gruppe: blaues Tuch, ein Buch als Ufer, vier Papierstreifen für die Zonengrenzen, Schere\nFür die Lehrkraft: Foto eines Teichs, Tafel für die zwei Skizzen, Zonenbild zum Zeigen",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Wassertiefe ordnet die Pflanzen. Artennamen werden nur als Beispiele für die Zonen gelernt.\n– Die Zeichnung im Blatt heißt die vierte Zone „Unterseeische Wiesen“. Im Buch heißt sie auch Tiefenalgenzone. Sagen Sie beides.\n– In kleinen Teichen fehlen die tiefen Zonen.\n\nDifferenzierung\n– Basis: vier Pflanzen, Wörterkasten, Tuchmodell als Vorlage, erste Sternaufgabe.\n– Erweitert: Wasserlinse begründet einordnen, zweite und dritte Sternaufgabe.\n– Sprache: Die Wörter Ufer, Zone, Wurzel und Blatt hängen mit Bild an der Tafel.\n\nSicherheit\n– Keine Pflanzen pflücken oder in den Mund nehmen. Am Wasser nur mit Aufsicht.\n\nWenn die Zeit knapp wird\n– Die Karten liegen schon ausgeschnitten bereit. Die zweite und dritte Sternaufgabe entfallen.",
-  "sachanalyse": "Pflanzenzonen am See\n– Vom Land zum Wasser folgen mehrere Pflanzengürtel: Seggen, Röhricht, Schwimmblattzone, Unterwasserpflanzen [[tpw 15–16]]\n– Im Röhricht wachsen Schilfrohr und Breitblättriger Rohrkolben [[tpw 15–16]]\n– Unterwasserpflanzen wie Laichkräuter, Raues Hornblatt und Tausendblatt reichen bis in 4 bis 8 m Tiefe [[tpw 15–16]]\n– In klaren, nährstoffarmen Seen kann sich eine Zone mit Armleuchteralgen anschließen [[tpw 15–16]]\nPflanzen an ihrem Platz\n– Die Weiße Seerose wurzelt im Schlamm, ihre Blatt- und Blütenstiele werden bis 3 m lang [[tpw 270–271]]\n– Die Gelbe Teichrose wächst bis in 6 m Tiefe und hat auch Tauchblätter [[tpw 278–279]]\n– Das Raue Hornblatt hat keine Wurzeln [[tpw 260–261]]\n– Wasserlinsen schwimmen auf dem Wasser, die noch kleinere Wurzellose Zwerglinse gilt als kleinste Blütenpflanze der Welt [[tpw 258–259]]\n– In flachen Weihern und Teichen reicht das Licht bis zum Boden, der Bewuchs ist dort oft üppig [[tpw 17–18]]\n– Bei stark schwankendem Wasserspiegel, etwa an der Bleilochtalsperre, bildet sich meist kein Schilfgürtel [[tpw 21]]\nBedeutung und Schutz\n– Pflanzen und Algen sind die Grundlage der Nahrungsketten im See [[tpw 15]]\n– Die Weiße Seerose ist geschützt und giftig [[tpw 270–271]]\n– Geschützte Pflanzen dürfen nicht gepflückt oder zerstört werden [[tpw 47]]",
+  "material": "6 blaue Tücher, 6 Bücher, 18 Papierstreifen für die Feldgrenzen\n1 Schnur, 3 m lang\n1 Teichfoto zum Zeigen",
+  "notizen": "Plan B\n– Zeit knapp: nur die vier Grundkarten legen, die Sternaufgabe mündlich.\n– Keine Tücher: die vier Felder mit Kreide auf den Tisch zeichnen.\nErwartete Ergebnisse\n– Ufer: Schilfrohr, Rohrkolben. Blätter oben: Seerose, Teichrose, Wasserlinse. Unter Wasser: Hornblatt, Laichkraut. Ganz tief: Armleuchteralge.\n– Blatt: 1 Röhrichtgürtel, 2 Schwimmblattzone, 3 Unterwasserpflanzengürtel, 4 Unterseeische Wiesen.\n– Laichkraut und Hornblatt dürfen auch tiefer liegen. Sie wachsen bis in 4 bis 8 m Tiefe.\nSicherheit\n– Im Unterricht nur Bilder. Am Wasser nur mit Aufsicht, nichts pflücken oder in den Mund nehmen.\nOrganisation\n– Karten gruppenweise in Umschläge stecken.",
+  "sachanalyse": "Pflanzenzonen am See\n– Vom Land zum Wasser folgen mehrere Pflanzengürtel, darunter Seggen, Röhricht, Schwimmblattzone und Unterwasserpflanzen [[tpw 15–16]]\n– Im Röhricht wachsen Schilfrohr und Breitblättriger Rohrkolben [[tpw 15–16]]\n– Unterwasserpflanzen wie Laichkräuter, Raues Hornblatt und Tausendblatt reichen bis in 4 bis 8 m Tiefe [[tpw 15–16]]\n– In klaren, nährstoffarmen Seen kann sich eine Zone mit Armleuchteralgen anschließen [[tpw 15–16]]\nPflanzen an ihrem Platz\n– Die Weiße Seerose wurzelt im Schlamm, ihre Blatt- und Blütenstiele werden bis 3 m lang [[tpw 270–271]]\n– Die Gelbe Teichrose wächst bis in 6 m Tiefe und hat auch Tauchblätter [[tpw 278–279]]\n– Das Raue Hornblatt hat keine Wurzeln [[tpw 260–261]]\n– Wasserlinsen gehören zu den Pflanzen mit Blättern auf der Wasseroberfläche, die Wurzellose Zwerglinse gilt als kleinste Blütenpflanze der Welt [[tpw 258–259]]\n– Höhere Wasserpflanzen und Algen bilden in der lichtdurchfluteten oberen Schicht mit Licht organische Substanz [[tpw 13]] [[tpw 15]]\n– In flachen Weihern und Teichen reicht das Licht bis zum Boden, der Bewuchs ist dort oft üppig [[tpw 17–18]]\n– Bei stark schwankendem Wasserspiegel, etwa an der Bleilochtalsperre, bildet sich meist kein Schilfgürtel [[tpw 21]]\nSchutz\n– Die Weiße Seerose ist geschützt und giftig [[tpw 270–271]]\n– Geschützte Pflanzen dürfen nicht gepflückt oder zerstört werden [[tpw 47]]",
   "lernvoraussetzungen": "Die Kinder haben Teiche oder Seen gesehen und kennen Wörter wie Ufer, Blatt und Wurzel. Manche nehmen an, dass Seerosen frei auf dem Wasser schwimmen. Kurze Stichworttexte mit Bildern lesen sie mit Unterstützung.",
   "lv": {
    "vw": [
@@ -297,40 +332,169 @@
   },
   "ziele": [
    "Der Schüler kann am Beispiel des Teichfotos mit eigenen Worten eine Vermutung dazu äußern, wo die Seerose wurzelt.",
-   "Der Schüler kann mit Hilfe der Pflanzenkarten richtig Wasser- und Uferpflanzen vier Zonen zuordnen.",
+   "Der Schüler kann mit Hilfe der Pflanzenkarten am Tuchsee richtig Wasser- und Uferpflanzen vier Zonen zuordnen.",
    "Der Schüler kann anhand des Querschnitts richtig die Pflanzenzonen eines Sees benennen.",
    "Der Schüler kann am Beispiel der Seerose oder des Schilfs mit eigenen Worten erklären, warum eine Pflanze an ihrem Platz wachsen kann."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pflanzenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schilfrohr: ein Gras mit Rispe. Es steht am Ufer, auch in 2 m tiefem Wasser.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/schilfrohr.webp"
+     },
+     {
+      "v": "Rohrkolben: Er hat braune Kolben. Wie das Schilf wächst er im Röhricht.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/breitblaettriger-rohrkolben.webp"
+     },
+     {
+      "v": "Seerose: Wurzeln im Schlamm, Blätter oben. Ihre Stiele sind bis 3 m lang.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/weisse-seerose.webp"
+     },
+     {
+      "v": "Teichrose: Wurzeln im Schlamm, Blätter oben. Sie wächst bis 6 m tief.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/gelbe-teichrose.webp"
+     },
+     {
+      "v": "Raues Hornblatt: Es lebt ganz unter Wasser. Es hat keine Wurzeln.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/raues-hornblatt.webp"
+     },
+     {
+      "v": "Krauses Laichkraut: Es lebt unter Wasser. Es gibt viel Sauerstoff ab.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/krauses-laichkraut.webp"
+     },
+     {
+      "v": "Armleuchteralge: eine Alge. In klarem Wasser wächst sie auch sehr tief.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/armleuchteralge.webp"
+     },
+     {
+      "v": "Wasserlinse: eine winzige Blütenpflanze. Sie schwimmt frei auf dem Wasser.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/kleine-wasserlinse.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zonenschilder für den Tuchsee",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Am Ufer",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "2 Blätter oben",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "3 Unter Wasser",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "4 Ganz tief",
+      "r": "",
+      "bild": "zeichen:unten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer wächst wo im See?\n\nUfer                                                   Seemitte\n1 Röhrichtgürtel      Schilfrohr, Rohrkolben\n2 Schwimmblattzone      Seerose, Teichrose, Wasserlinse\n3 Unterwasserpflanzengürtel      Hornblatt, Laichkraut\n4 Unterseeische Wiesen (Tiefenalgenzone)      Armleuchteralge\n\nJe tiefer das Wasser, desto weniger Licht kommt am Boden an.\nDie Wasserlinse braucht keinen Boden. Sie schwimmt oben."
+   },
+   {
+    "id": "k4",
+    "name": "Sätze für den trüben See (Reserve)",
+    "art": "text",
+    "text": "Stellt euch vor: Das Wasser wird trüb.\nDas Licht reicht nur noch halb so tief.\nWelche Karte muss zuerst vom See? Warum?\nWelche Pflanzen merken davon am wenigsten?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der trübe See",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Liest vor: „Stellt euch vor, das Wasser wird trüb. Das Licht reicht nur noch halb so tief. Welche Karte muss zuerst vom See? Warum?“\nFragt nach: „Welche Pflanzen merken davon am wenigsten?“",
+   "kinder": "Nehmen am Tuchsee Karten weg und begründen: „Die Armleuchteralge ganz unten bekommt kein Licht mehr.“\nSagen: „Die Wasserlinse und das Schilf haben ihre Blätter oben. Denen macht es wenig.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Sätze für den trüben See"
+    },
+    {
+     "typ": "frei",
+     "name": "Tuchsee mit den gelegten Karten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Blätter früh fertig sind. Die Kinder begründen mit Licht und Standort, was beim Legen nur eine Ordnung war."
+  },
+  "vorher": [
+   {
+    "t": "Pflanzenkarten und Zonenschilder sechsmal drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "6 blaue Tücher, 6 Bücher, 18 Papierstreifen und eine 3 m lange Schnur bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Teichfoto zum Zeigen heraussuchen und Tafelbild vorbereiten, Zonennamen zum Abdecken",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Der See steht für jeden Lebensraum, in dem sich eine Bedingung von einer Seite zur anderen allmählich ändert und die Pflanzen sich danach in Streifen ordnen. Hier ist es die Wassertiefe, am Waldrand ist es das Licht. Wer die Zonen als Folge dieser Bedingung liest, kann auch an einem unbekannten Ufer fragen, wie tief das Wasser ist.",
+   "gegenwart": "Viele Kinder haben an einem Teich Schilf oder Seerosenblätter gesehen, etwa im Park oder im Urlaub. Sie sehen dabei die Oberfläche und nicht, was darunter wächst. Genau dieses Unsichtbare holt der Tuchsee auf den Tisch.",
+   "zukunft": "Die Beziehung zwischen Standort und Bau trägt später Nahrungsketten, Anpassungen von Tieren im Gewässer und den Schutz von Uferzonen. Auch das Lesen eines Querschnitts wird in Geografie und Biologie wieder gebraucht.",
+   "struktur": "Vom Ufer zur Mitte nimmt die Tiefe zu, und am Boden kommt weniger Licht an. Deshalb stehen am Rand Pflanzen, die weit aus dem Wasser ragen, dann solche mit Blättern an der Oberfläche, dann solche ganz unter Wasser. Die Wasserlinse fällt heraus, weil sie keinen Boden braucht.",
+   "zugang": "Die Frage nach den Wurzeln der Seerose lässt sich nicht am Foto beantworten und reizt darum zum Prüfen. Am Tuchsee wird die Tiefe zu einer Strecke auf dem Tisch, die man abschreiten und belegen kann. Die Schnur gibt der Zahl 3 Meter eine Größe.",
+   "bildung": "Die Kinder erfahren, dass die Pflanzen eines Ortes nicht zufällig wachsen, sondern dass man aus Bedingungen auf sie schließen kann. Sie erleben, dass sich eine eigene Vermutung durch Merkmale prüfen und ändern lässt.",
+   "reduktion": "Ausgewählt sind vier Zonen und acht Pflanzen. Bruchwald, Buschwald und Seggen bleiben weg, damit der Blick auf der Wassertiefe liegt. Die Zonen folgen in Wirklichkeit nicht scharf aufeinander, und in kleinen Teichen fehlen die tiefen. Das wird gesagt, weil das Modell sonst wie ein Gesetz wirkt.",
+   "lernaufgabe": "„Legt jede Pflanze dorthin, wo sie im See wachsen kann, und nennt das Wort auf der Karte, das euch sicher macht.“ Die Aufgabe hat mehrere Wege und erzwingt eine Begründung. Die Gruppe muss selbst fragen, ob eine Pflanze den Boden braucht.",
+   "methodik": "Erst vermutet jedes Kind, dann ordnet die Gruppe am Boden, erst danach wird die Zeichnung beschriftet. So ist das Bild des Querschnitts beim Beschriften schon bekannt. Am Tuch lassen sich Karten umlegen, was ein fertiges Blatt nicht zulässt. Das Tafelbild entsteht aus den Ergebnissen der Gruppen.",
+   "diff": "Alle legen Karten und beschriften die Zonen. Basis beginnt mit vier Karten, je eine pro Feld, und arbeitet mit Wörterkasten und Tuchsee. Erweitert legt alle acht, erklärt die Wasserlinse und beschriftet zuerst ohne Wörterkasten. Die Lehrkraft gibt die zweite Kartenhälfte aus, sobald die ersten vier begründet liegen.",
+   "schwierig": "Kinder legen Seerose zu den Unterwasserpflanzen, weil die Wurzeln unten sind: nach dem Ort der Blätter fragen. Die Wasserlinse wandert ans Ufer: fragen, ob sie den Boden braucht. Die Zonennamen sind lang: erst sprechen und klatschen, dann schreiben.",
+   "momente": "Beim Legen: Nennt ein Kind ein Merkmal der Karte oder folgt es der Gruppe? Beim Vergleich: Ändert die Gruppe eine Karte und kann sagen warum? In der Reflexion: Verbindet es beim tiefsten Feld Stiellänge und Wassertiefe? Daran zeigt sich, ob aus Ordnen ein Erklären geworden ist."
+  }
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Pflanzenkarten für das See-Modell",
-   "s": {
-    "titel": "Pflanzenkarten",
-    "groesse": 15,
-    "klasse": "3",
-    "lin": "3"
-   },
-   "bs": [
-    {
-     "karten": "das Schilfrohr | Gras mit Rispe. Am Ufer, noch bis 2 m tiefes Wasser. | bilder/sachunterricht/tpw/pflanzen/schilfrohr.webp | tpw S. 248–255\nder Rohrkolben | Braune Kolben. Wächst im Röhricht am Ufer. | bilder/sachunterricht/tpw/pflanzen/breitblaettriger-rohrkolben.webp | tpw S. 248–255\ndie Seerose | Wurzeln im Schlamm, Blätter oben. Stiele bis 3 m. | bilder/sachunterricht/tpw/pflanzen/weisse-seerose.webp | tpw S. 270–271\ndie Teichrose | Blätter auf dem Wasser. Wächst bis 6 m Tiefe. | bilder/sachunterricht/tpw/pflanzen/gelbe-teichrose.webp | tpw S. 278–279\ndas Hornblatt | Lebt ganz unter Wasser. Es hat keine Wurzeln. | bilder/sachunterricht/tpw/pflanzen/raues-hornblatt.webp | tpw S. 260–261\ndas Laichkraut | Krauses Laichkraut. Unter Wasser, liefert Sauerstoff. | bilder/sachunterricht/tpw/pflanzen/krauses-laichkraut.webp | tpw S. 256–257\ndie Armleuchteralge | Eine Alge. Wächst in klarem Wasser ganz tief. | bilder/sachunterricht/tpw/pflanzen/armleuchteralge.webp | tpw S. 296–297\ndie Wasserlinse | Winzige Blütenpflanze. Schwimmt frei oben. | bilder/sachunterricht/tpw/pflanzen/kleine-wasserlinse.webp | tpw S. 258–259",
-     "inhalt": "alles",
-     "proSeite": "8",
-     "artikel": false,
-     "schnitt": true,
-     "quelle": true,
-     "typ": "begriffskarten"
-    }
-   ]
-  },
-  {
-   "id": "b2",
    "name": "Pflanzen am Teich",
    "s": {
     "titel": "Pflanzen am Teich",
     "groesse": 13,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -352,7 +516,7 @@
      "fest": true,
      "zeige": "beides",
      "quelle": true,
-     "lin": "4",
+     "lin": "3",
      "typ": "pflanzenzonen",
      "mix": [
       0.6,
@@ -400,12 +564,12 @@
    ]
   },
   {
-   "id": "b3",
+   "id": "b2",
    "name": "Sternaufgaben zum Teich",
    "s": {
     "titel": "Sternaufgaben zum Teich",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -413,24 +577,24 @@
      "anw": "Lina sagt: „Die Seerose schwimmt frei auf dem Wasser.“ Stimmt das? Erkläre.",
      "loesung": "Nein. Die Seerose wurzelt im Schlamm. Nur Blätter und Blüten liegen oben.",
      "niveau": 1,
-     "z": 4,
-     "lin": "4",
+     "z": 3,
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
      "anw": "In einem flachen Teich ist oft der ganze Boden bewachsen. Warum?",
      "loesung": "Das Licht reicht bis zum Boden. Darum können dort Pflanzen wachsen.",
      "niveau": 2,
-     "z": 4,
-     "lin": "4",
+     "z": 3,
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
      "anw": "An der Bleilochtalsperre in Thüringen steigt und sinkt das Wasser stark. Was bedeutet das für das Schilf?",
      "loesung": "Dort bildet sich meist kein Schilfgürtel, weil der Wasserstand stark schwankt.",
      "niveau": 3,
-     "z": 4,
-     "lin": "4",
+     "z": 3,
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

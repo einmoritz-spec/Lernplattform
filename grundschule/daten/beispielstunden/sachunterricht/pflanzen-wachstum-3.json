@@ -80,7 +80,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "am Wasserstand im Glas",
+     "bed": "an einem Übungsglas mit Messbecher",
      "mass": "richtig",
      "inhalt": "den Verbrauch in Millilitern",
      "op": "bestimmen"
@@ -92,8 +92,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "durch Ablesen am Messbecher",
-     "erw": "und damit ausrechnen, ob der Vorrat für eine Ferienwoche reicht"
+     "basis": "durch Ablesen am Messbecher und Abziehen vom Startwert",
+     "erw": "und damit ausrechnen, ob der Vorrat für neun Ferientage reicht"
     }
    }
   ],
@@ -119,10 +119,6 @@
       "typ": "karten",
       "ref": "k1",
       "name": "Fotos vom Basilikum"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafel"
      },
      {
       "typ": "frei",
@@ -153,36 +149,12 @@
       "ref": "b1"
      },
      {
-      "typ": "karten",
-      "ref": "k2",
-      "name": "Bauanleitung"
+      "typ": "frei",
+      "name": "je Gruppe Lappen, Baumwollschnur, Plastikband, Küchenpapier, 1 Glas mit gefärbtem Wasser, 1 Stift, 1 Lineal"
      },
      {
-      "typ": "frei",
-      "name": "Fensterputzlappen"
-     },
-     {
-      "typ": "frei",
-      "name": "Baumwollschnur"
-     },
-     {
-      "typ": "frei",
-      "name": "Plastikband"
-     },
-     {
-      "typ": "frei",
-      "name": "Küchenpapier"
-     },
-     {
-      "typ": "frei",
-      "name": "Gläser mit Lebensmittelfarbe"
-     },
-     {
-      "typ": "frei",
-      "name": "Bleistifte"
-     },
-     {
-      "typ": "frei",
+      "typ": "werkz",
+      "ref": "timer",
       "name": "Timer"
      }
     ],
@@ -195,6 +167,16 @@
      "Fertig, wenn alle vier Zeilen ausgefüllt sind.",
      "Vergleicht mit der Nachbargruppe.",
      "Docht-Test"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Testet die vier Streifen und schreibt in die Tabelle nur „zieht“ oder „zieht nicht“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Misst zusätzlich mit dem Lineal, wie hoch das Wasser gestiegen ist, und erklärt, warum alle Streifen gleich tief eintauchen müssen."
+     }
     ]
    },
    {
@@ -212,7 +194,7 @@
      2,
      3
     ],
-    "lehrer": "Zeigt Töpfe, Gläser und Docht: „Jede Gruppe baut zwei gleiche Töpfe. Einer bekommt den Docht, einer nicht.“\nFragt: „Was muss bei beiden gleich sein?“ und hält die Antworten an der Tafel fest.\nLässt den Bauplan zeichnen, bevor gebaut wird.\nGeht herum und prüft: Docht durch zwei Löcher, Ende im Wasser, Topfboden über dem Wasser.\nLässt beide Töpfe mit je 50 Millilitern von oben angießen und Schilder mit Datum stecken.\nSagt fertigen Gruppen: „Gebt der Nachbargruppe einen Tipp.“",
+    "lehrer": "Zeigt Töpfe, Gläser und Docht: „Jede Gruppe baut zwei gleiche Töpfe. Einer bekommt den Docht, einer nicht.“\nFragt: „Was muss bei beiden gleich sein?“ und hält die Antworten an der Tafel fest.\nLässt den Bauplan zeichnen, bevor gebaut wird.\nGeht herum und prüft: Docht durch zwei Löcher, Ende im Wasser, Topfboden über dem Wasser.\nLässt beide Gläser mit 300 Millilitern füllen, beide Töpfe mit je 50 Millilitern von oben angießen und Schilder mit Datum stecken.\nSagt fertigen Gruppen: „Gebt der Nachbargruppe einen Tipp.“",
     "kinder": "Hören den Auftrag.\nNennen „gleiche Erde, gleiche Pflanze, gleicher Platz, gleich viel Wasser“.\nZeichnen und beschriften den Bauplan.\nBauen mit den Rollen und messen.\nGießen, beschriften und stellen die Töpfe an den gemeinsamen Platz.\nGeben Tipps.",
     "medien": [
      {
@@ -231,31 +213,7 @@
      },
      {
       "typ": "frei",
-      "name": "2 Töpfe je Gruppe"
-     },
-     {
-      "typ": "frei",
-      "name": "2 Gläser"
-     },
-     {
-      "typ": "frei",
-      "name": "Erde"
-     },
-     {
-      "typ": "frei",
-      "name": "Basilikum-Teile"
-     },
-     {
-      "typ": "frei",
-      "name": "Messbecher"
-     },
-     {
-      "typ": "frei",
-      "name": "Schilder"
-     },
-     {
-      "typ": "frei",
-      "name": "wasserfester Stift"
+      "name": "je Gruppe 2 Töpfe, 2 Gläser, Erde, 2 Teile Basilikum, 1 Messbecher, Schilder, wasserfester Stift"
      }
     ],
     "kommentar": "Der Vergleichstopf macht erst sichtbar, was der Docht bringt. Die Rollen verteilen die Handgriffe, sodass kein Kind nur zuschaut.",
@@ -280,7 +238,7 @@
     ]
    },
    {
-    "phase": "Wasserstand markieren und vorhersagen",
+    "phase": "Messen üben und voraussagen",
     "min": 24,
     "soz": [
      "ga",
@@ -295,8 +253,8 @@
      4,
      3
     ],
-    "lehrer": "Lässt jede Gruppe den Wasserstand am Glas mit einem Strich markieren und auf dem Blatt eintragen.\nLässt Vorhersagen für Montag schreiben: Erde, Blätter, Wasserstand.\nRechnet mit allen ein Beispiel: „Die Gruppe verbraucht in drei Tagen 90 Milliliter. Wie viel in neun Tagen?“\nErklärt, wie am Montag gemessen wird: Glas in den Messbecher gießen.\nBündelt: „Was ist in unseren zwei Töpfen gleich, was ist anders?“",
-    "kinder": "Markieren den Stand.\nSchreiben Vorhersagen.\nRechnen: 90 in drei Tagen, in neun Tagen dreimal so viel, 270 Milliliter.\nÜben das Ablesen.\nAntworten: „Gleich sind Erde, Pflanze, Platz und Wasser oben. Anders ist der Docht.“",
+    "lehrer": "Lässt jede Gruppe den Wasserstand an beiden Gläsern mit einem Strich markieren und auf dem Blatt eintragen.\nStellt jeder Gruppe ein Übungsglas hin: „Stellt euch vor, es ist Montag. Am Freitag waren 300 Milliliter darin. Wie viel fehlt?“\nLässt das Wasser in den Messbecher gießen und auf Augenhöhe ablesen.\nLässt die Vorhersage für Montag schreiben: Erde, Blätter, Wasserstand.\nSammelt die drei Ergebnisse der Übungsgläser und fragt: „Bei welchem Verbrauch reicht das Glas neun Tage nicht?“\nLässt aufräumen und die Töpfe an den gemeinsamen Platz stellen.",
+    "kinder": "Markieren den Stand.\nGießen das Übungsglas in den Messbecher, lesen ab und rechnen, zum Beispiel 300 minus 210 gleich 90.\nSchreiben Vorhersagen.\nNennen: „Bei 120 Millilitern in drei Tagen reicht es nicht, das wären 360.“\nRäumen auf.",
     "medien": [
      {
       "typ": "blatt",
@@ -305,35 +263,31 @@
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Lösungen und Ferienaufgabe"
+      "name": "Lösungen und Übungsgläser"
      },
      {
       "typ": "frei",
-      "name": "Markierstifte"
-     },
-     {
-      "typ": "frei",
-      "name": "Messbecher"
+      "name": "je Gruppe 1 Übungsglas, 1 Messbecher, 1 Markierstift"
      }
     ],
-    "kommentar": "Die Markierung macht den Verbrauch am Montag messbar. Die Rechnung zeigt, wozu man messen muss.",
+    "kommentar": "Am Freitag ist noch nichts verbraucht. Das Übungsglas lässt Ablesen und Rechnen jetzt üben, damit am Montag jede Gruppe ihr eigenes Glas sicher auswerten kann.",
     "auftrag": [
      "24 Minuten",
-     "Markiert den Stand und sagt voraus, was Montag sein wird.",
+     "Markiert den Stand, lest das Übungsglas ab und sagt voraus, was Montag sein wird.",
      "Vierergruppe",
      "Planblatt, Messbecher",
      "Fertig, wenn Stand, Vorhersage und Rechnung eingetragen sind.",
-     "Eine andere Gruppe liest euren Stand ab.",
+     "Die Nachbargruppe liest euer Übungsglas nach.",
      "Planblatt"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Trägt Startstand und Vorhersage ein, rechnet die Tafelaufgabe mit."
+      "t": "Liest das Übungsglas am Messbecher ab, rechnet den Verbrauch und trägt Start und Vorhersage ein."
      },
      {
       "n": "Erweitert",
-      "t": "Rechnet die Ferienaufgabe mit eigenen Zahlen und begründet, ob der Vorrat reicht."
+      "t": "Rechnet zusätzlich die Ferienaufgabe (drei mal drei Tage) und schlägt vor, was man ändert, wenn das Wasser nicht reicht."
      }
     ]
    },
@@ -358,14 +312,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei fertige Tränken"
+      "name": "2 fertige Tränken mit Vergleichstopf"
      }
     ],
     "kommentar": "Die Fragen führen auf die Einsicht zurück, dass die Wurzeln versorgt werden müssen. Der offene Ausgang hält die Spannung bis Montag."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 2 Pflanztöpfe (etwa 9 cm) mit Löchern, 2 gleiche Gläser (etwa 400 ml), Erde, 2 Teile Basilikum\nJe Gruppe: 1 Streifen Fensterputzlappen (etwa 2 × 30 cm), je 1 Baumwollschnur, Plastikband, Küchenpapierstreifen\nJe Gruppe: 1 Glas mit gefärbtem Wasser, 1 Stift als Halter, Messbecher mit ml-Skala\nSchilder, wasserfester Stift, Zeitung, Lappen, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Wurzeln brauchen Wasser, ein Docht kann es aus einem Vorrat nachliefern. Keimung und Lebenskreislauf kommen heute nicht vor.\n– Fairer Vergleich: Nur der Docht ist anders.\nDifferenzierung\n– Basis: Bildanleitung, Ankreuzen, Ablesen. Erweitert: eigener Plan, Ferienrechnung.\nNachschau am Montag (10 Minuten)\n– Erde mit dem Finger fühlen, Wasserstand in den Messbecher gießen und ablesen, Blätter vergleichen. Wasser danach zurückfüllen.\n– Umgetopfte Pflanzen hängen manchmal auch mit Wasser. Darum zählen Erde und Wasserstand. Sind beide Töpfe noch feucht, bis Dienstag warten.\nSicherheit\n– Erde nicht in den Mund, nach der Arbeit Hände waschen, auf Allergien achten. Glas vorsichtig tragen, Scherben nur durch die Lehrkraft.\nFrühe Kinder\n– Helfen der Nachbargruppe oder messen den Verbrauch eines Probeglases.\nWenn die Zeit knapp wird\n– Docht-Test mit nur zwei Streifen, die Ferienaufgabe nur für die Erweitert-Gruppen.",
+  "material": "Je Gruppe (6 Gruppen): 2 Pflanztöpfe (etwa 9 cm) mit Löchern, 2 gleiche Gläser (etwa 400 ml), Erde, 2 Teile Basilikum\nJe Gruppe: 2 Streifen Fensterputzlappen (etwa 2 × 30 cm), je 1 Baumwollschnur, Plastikband, Küchenpapierstreifen\nJe Gruppe: 1 Glas mit gefärbtem Wasser, 1 Übungsglas, 1 Stift als Halter, 1 Lineal, 1 Messbecher mit ml-Skala\nSchilder, wasserfester Stift, Zeitung, Lappen, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Docht-Test mit nur zwei Streifen, Ferienaufgabe nur für Erweitert.\n– Ein Streifen zieht nicht: vorher ganz nass machen und ausdrücken.\nNachschau am Montag (10 Minuten)\n– Erde fühlen, Wasser aus jedem Glas in den Messbecher gießen, Blätter vergleichen, Wasser zurückfüllen.\n– Erwartet: Docht-Topf feucht, Glas mit weniger Wasser; Vergleichstopf trockener, Glas fast unverändert.\n– Geteilte Pflanzen hängen manchmal trotz Wasser. Darum zählen Erde und Wasserstand. Sind beide Töpfe feucht, bis Dienstag warten.\nSicherheit\n– Erde nicht in den Mund, Hände waschen, Allergien beachten. Gläser mit beiden Händen tragen, Scherben nur durch die Lehrkraft.\nOrganisation\n– Sechs Vierergruppen mit vier Rollen. Frühe Gruppen helfen der Nachbargruppe.",
   "sachanalyse": "Wasser für die Pflanze\n– Ein Streifen Fensterputzlappen, durch zwei Löcher im Topfboden gezogen, kann Wasser aus einem Vorratsgefäß in den Topf leiten [[lkb 34]]\n– Die Aussaaterde verankert die Keimpflanze und versorgt sie mit Wasser [[lkb 33]]\n– Während des Keimens darf das Substrat nicht austrocknen [[lkb 33, 35–36]]\n– Aus dem Boden kommen auch die Mineralstoffe zum Wachsen [[lkb 62]]\n– Pflanzen bauen aus Wasser und Kohlenstoffdioxid mit Sonnenenergie Biomasse auf [[lkb 133]]\nStandort\n– Zimmerpflanzen brauchen vor allem viel Licht [[lkb 34]]\n– Direkte Sonne birgt die Gefahr des Austrocknens [[lkb 34]]\nWas Kinder denken\n– Manche Kinder meinen, die Pflanze nehme Wasser über die Blätter auf, weil sie von oben gegossen wird [[schrenk18 95]]\n– Dass Wasser verdunstet, ist vielen Kindern nicht bewusst [[schrenk18 95]]\n– Manche Kinder nehmen an, die Pflanze sauge ihre Nahrung aus dem Boden [[schrenk18 96]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Pflanzen Wasser brauchen. Sie können in der Gruppe nach Anleitung arbeiten und Zahlen bis 1000 lesen.",
   "lv": {
@@ -434,19 +388,19 @@
    "Der Schüler kann mit vier Streifen und gefärbtem Wasser genau prüfen, welcher Streifen Wasser nach oben leitet.",
    "Der Schüler kann in der Gruppe sorgfältig und mit einem Vergleichstopf eine Wochenend-Tränke bauen.",
    "Der Schüler kann am Aufbau mit zwei Töpfen mit einem Grund begründen, warum der Vergleich fair ist.",
-   "Der Schüler kann am Wasserstand im Glas richtig den Verbrauch in Millilitern bestimmen."
+   "Der Schüler kann an einem Übungsglas mit Messbecher richtig den Verbrauch in Millilitern bestimmen."
   ],
   "vorher": [
    {
-    "t": "Vorher ausprobieren: Lappen, Schnur und Küchenpapier müssen in 5 Minuten sichtbar Wasser ziehen, das Plastikband nicht. Neue Baumwollschnur vorher waschen.",
+    "t": "Vorher ausprobieren: Lappen, Schnur und Küchenpapier müssen in 5 Minuten sichtbar Wasser ziehen, das Plastikband nicht. Neue Baumwollschnur vorher waschen",
     "tage": 7
    },
    {
-    "t": "Vorher ausprobieren: Ein Topf mit Docht im Glas muss über drei Tage feucht bleiben.",
+    "t": "Vorher ausprobieren: Ein Topf mit Docht muss über drei Tage feucht bleiben, der Topf ohne Docht sichtbar trockener werden",
     "tage": 7
    },
    {
-    "t": "Zwei Fotos vom Basilikum (frisch und schlapp) machen oder von eigenen Pflanzen nehmen",
+    "t": "Zwei Fotos von einer Topfpflanze machen (frisch und schlapp)",
     "tage": 5
    },
    {
@@ -458,12 +412,12 @@
     "tage": 1
    },
    {
-    "t": "Gläser mit gefärbtem Wasser füllen",
+    "t": "Gläser mit gefärbtem Wasser und sechs Übungsgläser füllen (210, 240, 180 ml, je zweimal)",
     "tage": 0
    },
    {
-    "t": "Platz mit gleichmäßigem Licht für alle Töpfe über das Wochenende freimachen",
-    "tage": 0
+    "t": "Platz mit gleichmäßigem Licht für alle Töpfe über das Wochenende freimachen. Die Stunde auf einen Freitag legen",
+    "tage": 7
    }
   ],
   "karten": [
@@ -516,7 +470,7 @@
       "bild": "zeichen:bauen"
      },
      {
-      "v": "5. Vergleichstopf ohne Streifen auf leeres Glas.",
+      "v": "5. Vergleichstopf ohne Streifen auf ein Glas mit 300 ml stellen.",
       "r": "",
       "bild": "zeichen:nein"
      },
@@ -559,11 +513,49 @@
    },
    {
     "id": "k4",
-    "name": "Lösungen und Ferienaufgabe",
+    "name": "Lösungen, Übungsgläser, Ferienaufgabe",
     "art": "text",
-    "text": "Fair: gleiche Töpfe, gleich viel Erde, gleiche Pflanze, gleicher Platz, je 50 ml von oben. Anders ist nur der Docht.\nRechenbeispiel: Verbrauch in 3 Tagen 90 ml. In 9 Tagen dreimal so viel: 270 ml. 300 ml reichen.\nBei 120 ml in 3 Tagen: 360 ml in 9 Tagen. 300 ml reichen nicht. Dann ein größeres Glas nehmen."
+    "text": "Fair: gleiche Töpfe, gleich viel Erde, gleiche Pflanze, gleicher Platz, je 50 ml von oben, je 300 ml im Glas. Anders ist nur der Docht.\n\nÜbungsgläser (Start jeweils 300 ml):\nGruppe 1 und 4: 210 ml, verbraucht 90 ml, in 9 Tagen 270 ml, 300 ml reichen.\nGruppe 2 und 5: 240 ml, verbraucht 60 ml, in 9 Tagen 180 ml, 300 ml reichen.\nGruppe 3 und 6: 180 ml, verbraucht 120 ml, in 9 Tagen 360 ml, 300 ml reichen nicht. Dann ein größeres Glas nehmen."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kommt das Wasser auch höher?",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jeder Gruppe einen zweiten, längeren Lappenstreifen: „Wie weit muss das Wasser klettern, wenn der Topf höher steht? Markiert bei 3, 6 und 9 Zentimetern und beobachtet, welche Marke nass wird.“\nFragt: „Was heißt das für euer Glas, wenn der Wasserstand sinkt?“",
+   "kinder": "Zeichnen drei Marken, hängen den Streifen ins Wasser und vergleichen, wann welche Marke nass wird.\nSagen: „Je höher, desto länger dauert es. Wenn das Wasser sinkt, wird der Weg länger.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Lappenstreifen (30 cm), 1 Glas mit gefärbtem Wasser, 1 Lineal, 1 Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich für Gruppen, deren Tränke früh steht. Sie prüfen eine Grenze ihrer Erfindung: Der Weg nach oben wird länger, wenn der Vorrat sinkt. Für das Stundenziel ist das nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Drittklässler gießen zu Hause Zimmerpflanzen oder sehen es und kennen das Problem vor dem Urlaub. Die Klassenpflanze, die am Montag hängt, ist ein Ärgernis, für das sie selbst verantwortlich sind und das sie nicht durch mehr Gießen am Freitag sicher lösen.",
+   "zukunft": "Das Prinzip, eine Lösung neben einen Vergleich ohne sie zu stellen, trägt jede spätere Erprobung in Technik und Naturwissenschaft. Das Ablesen von Millilitern und das Hochrechnen auf längere Zeit kehrt beim Wetter, beim Verbrauch im Haushalt und in Mathematik wieder.",
+   "struktur": "Die Pflanze nimmt Wasser aus der Erde, die Erde verliert es und bekommt es über den Docht aus dem Vorrat zurück. Ob das gelingt, hängt am Material des Streifens, an seinem Kontakt zum Wasser und an der Menge im Glas. Der Verbrauch in einer Zeit bestimmt, wie lange der Vorrat reicht.",
+   "exemplar": "Die Tränke ist ein Beispiel dafür, wie Menschen die Lebensbedingung Wasser für eine Pflanze sichern, wenn sie nicht da sind. Sie lässt sich aus Haushaltsdingen bauen und mit dem Messbecher überprüfen. Bewässerung im Garten folgt derselben Frage nach Vorrat und Leitung.",
+   "zugang": "Zwei Fotos derselben Pflanze am Freitag und am Montag stellen das Problem ohne Erklärung hin. Der Docht-Test macht sichtbar, dass Wasser in manchen Stoffen von selbst nach oben wandert, was die meisten überrascht und sofort als Werkzeug nutzbar ist.",
+   "bildung": "Die Kinder erfahren, dass sie für etwas Lebendiges vorsorgen können, indem sie einen Vorgang verstehen und nutzen. Sie erleben auch, dass eine gute Idee erst dann etwas gilt, wenn sie gegen den Fall ohne sie bestehen muss.",
+   "reduktion": "Ausgewählt ist der Wasserweg vom Glas über den Streifen in die Erde. Wie das Wasser in feinen Zwischenräumen steigt und wie es die Pflanze verdunstet, bleibt ungeklärt; „Der Lappen saugt“ genügt, weil es die Beobachtung richtig beschreibt. Nährstoffe und Licht werden gleich gehalten und nicht untersucht.",
+   "lernaufgabe": "„Baut eine Tränke, die eure Pflanze drei Tage ohne uns versorgt, und zeigt mit einem zweiten Topf, dass sie wirkt.“ Die Aufgabe hat ein echtes Ziel mit Termin. Sie verlangt, ein Material nach Prüfung zu wählen und vorher zu sagen, woran man Erfolg erkennt.",
+   "methodik": "Vor dem Bauen steht der Test der Streifen, damit die Wahl des Dochts auf einer Beobachtung beruht. Der Bauplan zwingt, den Vergleichstopf mitzudenken. Messen wird an vorbereiteten Gläsern geübt, weil die eigene Messung erst am Montag möglich ist und dann ohne lange Erklärung gelingen muss.",
+   "diff": "Alle testen, bauen und sagen voraus. Basis baut nach der Bildanleitung, liest ab und zieht vom Startwert ab. Erweitert plant ohne Anleitung, begründet jedes Teil und rechnet die Ferienwoche. Die Lehrkraft gibt die Anleitungskarten an die Gruppe aus, deren Bauplan den Weg des Wassers vom Glas zur Erde noch nicht zeigt.",
+   "schwierig": "Der Streifen endet über dem Wasser: am Glas von der Seite prüfen lassen. Der Vergleichstopf bekommt andere Erde oder mehr Wasser: beide Töpfe nebeneinander stellen und jede Zutat abhaken. Ein Kind erwartet, dass die Pflanze über die Blätter trinkt: auf die Erde zeigen und fragen, wohin das Wasser aus dem Docht gelangt.",
+   "momente": "Beim Test: Schreibt das Kind auf, was es sieht, auch wenn die Vermutung anders war? Beim Planen: Verlangt jemand von sich aus, dass im Vergleich nur der Docht anders sein darf? Beim Übungsglas: Liest es auf Augenhöhe ab und zieht in die richtige Richtung ab?"
+  }
  },
  "blaetter": [
   {
@@ -658,7 +650,7 @@
     {
      "typ": "aufgabe",
      "anw": "Was ist bei beiden Töpfen gleich? Was ist anders?",
-     "loesung": "Gleich: Topf, Erde, Pflanze, Platz, 50 ml Wasser von oben. Anders: nur der Docht zum Wasserglas.",
+     "loesung": "Gleich: Topf, Erde, Pflanze, Platz, Wasser oben und im Glas. Anders: nur der Docht.",
      "niveau": 0,
      "z": 2,
      "lin": ""
@@ -719,15 +711,15 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Wie viel hat eure Pflanze verbraucht? Rechne.",
-     "loesung": "Zum Beispiel: 300 ml minus 210 ml sind 90 ml.",
+     "anw": "Übungsglas: Am Anfang waren 300 ml darin. Wie viel wurde verbraucht? Lies ab und rechne.",
+     "loesung": "Zum Beispiel: Noch 210 ml. 300 ml minus 210 ml sind 90 ml.",
      "niveau": 1,
      "z": 1,
      "lin": ""
     },
     {
      "typ": "aufgabe",
-     "anw": "Ferienaufgabe: Ihr seid 9 Tage weg. Rechnet aus eurem Verbrauch in 3 Tagen, ob 300 ml reichen.",
+     "anw": "Ferienaufgabe: So viel wird in 3 Tagen verbraucht wie beim Übungsglas. Ihr seid 9 Tage weg. Reichen 300 ml?",
      "loesung": "Bei 90 ml in 3 Tagen sind es in 9 Tagen 270 ml. Das reicht. Bei mehr als 100 ml in 3 Tagen reicht es nicht.",
      "niveau": 3,
      "z": 3,

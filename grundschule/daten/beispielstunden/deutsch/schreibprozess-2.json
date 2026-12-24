@@ -131,8 +131,14 @@
     "kinder": "Rufen Orte durcheinander und merken, dass keiner passt und alle passen.\nSagen: „Da steht nicht, was man sieht.“ „Da steht nicht, was man macht.“\nSchauen die Liste an und flüstern, welche Plätze sie mögen.\nWiederholen: Im Rätsel stehen Hinweise, aber nicht der Name.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "das schlechte Rätsel, Plakat „Unsere acht Orte“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Das schlechte Rätsel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ortsschilder"
      }
     ],
     "kommentar": "Ein Text, mit dem niemand etwas anfangen kann, zeigt, dass Schreiben für Lesende geschieht. Die Ortsliste macht die Aufgabe überschaubar.",
@@ -156,8 +162,9 @@
     "kinder": "Gehen zusammen, sehen und horchen an jedem Halt still.\nSchauen genau, zum Beispiel auf Haken, Schuhe, Plakate oder Geräusche.\nBleiben geheimnisvoll und merken sich Einzelheiten.\nWählen still einen Ort, ohne ihn zu zeigen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "die Ortsliste als Reihenfolge des Rundgangs"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ortsschilder in Reihenfolge des Rundgangs"
      }
     ],
     "kommentar": "Erst sehen und hören, dann schreiben: Die Sinne liefern die Wörter. Der gemeinsame Weg erspart das Weglaufen einzelner Kinder.",
@@ -179,11 +186,21 @@
      2
     ],
     "lehrer": "Teilt Zettel aus: „Ein Zettel, eine Sache. Nur Stichwörter oder ein kleines Bild.“\nMacht es am Lehrerzimmer vor: „Tür“, „Stimmen“, „Kaffeeduft“.\nFragt: „Welcher Zettel verrät viel, welcher wenig?“ Ordnet die drei Beispiele als Treppe an der Tafel.\nGeht herum und fragt: „Gibt es das nur an deinem Ort?“",
-    "kinder": "Schreiben oder zeichnen auf je einen Zettel, was sie gesehen, gehört oder getan haben.\nLegen die Zettel vom ungefähren zum verräterischen Hinweis untereinander.\nBasis: drei Zettel mit Augen, Ohr und Hand als Zeichen.\nErweitert: fünf Zettel und eine Begründung, warum der letzte am meisten verrät.",
+    "kinder": "Schreiben oder zeichnen auf je einen Zettel, was sie gesehen, gehört oder getan haben.\nLegen die Zettel vom ungefähren zum verräterischen Hinweis untereinander.\nDecken den letzten Zettel zu und überlegen, ob man den Ort noch raten kann.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bildzettel Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Beispiel an der Tafel"
+     },
+     {
       "typ": "frei",
-      "name": "je Kind 5 Zettel, Bildzeichen an der Tafel"
+      "name": "je Kind 5 kleine Zettel"
      },
      {
       "typ": "werkz",
@@ -201,6 +218,16 @@
      "Fertig, wenn deine Zettel in einer Reihe liegen.",
      "Decke den letzten Zettel zu: Kann man den Ort noch raten?",
      "Hinweise zu deinem Ort"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommen die drei Bildzettel für sehen, hören und tun und legen sie von leicht bis schwer."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllen fünf Zettel und begründen, warum der letzte am meisten verrät."
+     }
     ]
    },
    {
@@ -235,11 +262,21 @@
      3
     ],
     "lehrer": "Zeigt an der Tafel ein Beispiel aus den Lehrerzimmer-Zetteln, mit Frage am Schluss.\nSagt: „Schreibt zu jedem Zettel einen Satz, in eurer Reihenfolge. Das Ortswort bleibt geheim.“\nHilft beim Satzanfang: „Ich sehe …“, „Ich höre …“, „Hier kann man …“.\nErinnert vor Schluss: „Lest leise vor, hört ihr eine Lücke?“",
-    "kinder": "Schreiben ihr Rätsel aus den Zetteln, Zeile für Zeile.\nLesen halblaut für sich und streichen das Ortswort, falls es drinsteht.\nBasis: drei Sätze mit den Satzanfängen.\nErweitert: fünf Sätze mit verschiedenen Anfängen, der Hauptverräter steht zuletzt.\nWer früher fertig ist, schreibt auf die Rückseite einen Satz, der stimmt, aber auf eine falsche Spur führt.",
+    "kinder": "Schreiben ihr Rätsel aus den Zetteln, Zeile für Zeile.\nLesen halblaut für sich und streichen das Ortswort, falls es drinsteht.\nWer früher fertig ist, schreibt auf die Rückseite einen Satz, der stimmt, aber auf eine falsche Spur führt.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortspeicher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Satzanfänge"
+     },
+     {
       "typ": "frei",
-      "name": "je Kind ein liniertes Blatt, Wortspeicher an der Tafel"
+      "name": "je Kind 1 liniertes Blatt"
      }
     ],
     "kommentar": "Die vorbereiteten Zettel tragen den Text. Die Kinder können sich auf den Satzbau konzentrieren, weil der Inhalt schon feststeht.",
@@ -252,6 +289,16 @@
      "Fertig, wenn am Ende die Frage „Wo bin ich?“ steht.",
      "Lies dein Rätsel leise: Steht das Ortswort nirgends?",
      "Dein Ortsrätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben drei Sätze mit den Satzanfängen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben fünf Sätze mit verschiedenen Anfängen und setzen den Hauptverräter an den Schluss."
+     }
     ]
    },
    {
@@ -273,8 +320,13 @@
     "kinder": "Lesen zu zweit abwechselnd Satz für Satz vor, der Partner zeigt nach jedem Satz auf eine Nummer.\nBesprechen: „Bei dem Wort Haken wusste ich es.“ „Treppe oder Garderobe?“\nErgänzen einen Hinweis oder stellen zwei Sätze um und lesen noch einmal vor.\nKleben die Klappe mit der Nummer des Ortes unter den Text.\nWer früher fertig ist, rät das Rätsel eines zweiten Paares.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ortsschilder mit Nummern"
+     },
+     {
       "typ": "frei",
-      "name": "je Kind eine Klappe (Papierstreifen 10 × 5 cm), Klebestift, Ortsliste"
+      "name": "je Kind 1 Klappe aus Papier, Klebestifte"
      }
     ],
     "kommentar": "Die Rateprobe zeigt ohne Note, was der Text beim anderen bewirkt. Das Kind ändert, weil es den Irrtum selbst gehört hat.",
@@ -287,6 +339,16 @@
      "Fertig, wenn beide Rätsel eine Klappe haben.",
      "Der Partner nennt die Nummer: Stimmt sie mit der Klappe?",
      "Zwei Rätsel zum Lösen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzen die Angabe, nach der der Partner fragt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählen selbst eine Angabe oder stellen Sätze um und begründen die Wirkung."
+     }
     ]
    },
    {
@@ -315,9 +377,9 @@
     "kommentarAp": "Die Rätselwand gibt den Texten einen Platz und Leserinnen und Leser auch aus anderen Klassen."
    }
   ],
-  "material": "Plakat „Unsere acht Orte“ mit Nummer, Wort und kleiner Zeichnung: 1 Garderobe, 2 Eingangstür, 3 Treppe, 4 Leseecke, 5 Waschbecken, 6 Schaukasten, 7 Fenster zum Schulhof, 8 Turnhallentür\nDas schlechte Rätsel (Text in den Notizen), Beispiel an der Tafel\nFür jedes Kind: 5 kleine Zettel (Basis: 3 Zettel mit Auge, Ohr, Hand), 1 liniertes Blatt, 1 Klappe aus Papier, Bleistift\nKlebestifte, Reißzwecken, Pinnwand als Rätselwand, Timer\nVorher: Weg abgehen und die acht Orte an die eigene Schule anpassen",
-  "notizen": "Didaktischer Schwerpunkt\n– Planen vor dem Schreiben: Wer Ideen sammelt, ordnet und an die Ratenden denkt, schreibt einen Text, mit dem andere etwas anfangen können.\n– Die Wirkung zeigt sich beim Raten, nicht an einer Note.\n\nSchlechtes Rätsel zum Vorlesen\n– „Mein Lieblingsplatz. Da ist es schön. Da bin ich gern. Da ist etwas. Wo bin ich?“\n\nDie acht Orte (an die Schule anpassen)\n– 1 Garderobe, 2 Eingangstür, 3 Treppe, 4 Leseecke, 5 Waschbecken, 6 Schaukasten, 7 Fenster zum Schulhof, 8 Turnhallentür\n– Keine Toilettenräume, keine Orte mit Straßenverkehr. Turnhallentür nur, wenn drinnen niemand gestört wird.\n\nBeispiel an der Tafel (Lehrerzimmer, nicht in der Liste)\n– Zettel vom ungefähren zum verräterischen: Tür, Stimmen, Kaffeeduft.\n– „Hier gibt es eine Tür. Ich höre leise Stimmen. Es riecht nach Kaffee. Wo bin ich?“\n\nWortspeicher\n– der Haken, die Stufe, das Geländer, die Klinke, das Regal, das Plakat, der Wasserhahn, das Kissen\n– klingeln, rauschen, tropfen, rascheln, aufhängen, blättern, steigen\n\nDifferenzierung\n– Basis: drei Bildzettel, drei Sätze mit Satzanfängen, Wortspeicher. Ein Kind mit großer Schreibhürde diktiert einen Satz.\n– Erweitert: fünf Zettel, Hauptverräter am Schluss und Begründung der Reihenfolge.\n– Sprache: Die Ortswörter werden beim Rundgang gezeigt und gesprochen.\n\nWenn die Zeit knapp wird\n– Nur vier Orte beim Rundgang (1, 3, 4, 5), das Plakat auf diese vier kürzen. Die Klappe entfällt, die Nummer wird ans Ende geschrieben und umgeknickt.",
-  "sachanalyse": "Planen\n– Zum Planen gehören Ideen sammeln und ordnen, etwa im Cluster oder in der Mindmap [[kmkdp22 14–15]]\n– Auch Wörter sammeln, an die Leser denken und das Schreibziel klären gehören dazu [[kmkdp22 14–15]]\n– Geschriebenes entsteht langsamer und überlegter als Gesprochenes, deshalb lässt es sich überdenken [[kmkdp22 13]]\nSchreiben und überarbeiten\n– Ein Entwurf wird laut gelesen und mit den Planungsnotizen verglichen [[kmkdp22 16]]\n– Was einen Text gut macht, etwa passende Namen, Ort und Zeit, benennen die Kinder selbst [[iqshld]]\nVeröffentlichen\n– Am Ende wird der Text in einer passenden Form gestaltet [[lpdlsa26 18]]",
+  "material": "Je Kind 5 kleine Zettel (Basis: 3 Bildzettel), 1 liniertes Blatt (Lineatur Klasse 2), 1 Klappe aus Papier (10 × 5 cm), 1 Bleistift\nKlebestifte, Reißzwecken\n1 Pinnwand als Rätselwand",
+  "notizen": "Plan B\n– Ist ein Rundgang nicht möglich, werden nur Orte im Klassenraum und im Flur davor gewählt und auf den Schildern ersetzt.\n– Wird die Zeit knapp, nur die Orte 1, 3, 4 und 5 besuchen und die Klappe weglassen. Die Nummer wird ans Ende geschrieben und umgeknickt.\nErwartete Ergebnisse\n– Rätsel mit drei bis fünf Sätzen. Häufig nachgebessert werden Hinweise, die zu zwei Orten passen.\nSicherheit\n– Auf der Treppe rechts gehen, niemand rennt. Am Fenster nur schauen, nicht öffnen.\nOrganisation\n– Keine Toilettenräume und keine Orte mit Straßenverkehr. Die Turnhallentür nur, wenn drinnen niemand gestört wird.\n– Kinder mit großer Schreibhürde diktieren einen Satz.",
+  "sachanalyse": "Planen\n– Zum Planen gehören Ideen sammeln und ordnen, etwa im Cluster oder in der Mindmap [[kmkdp22 14–15]]\n– Auch Wörter sammeln, an die Leser denken und das Schreibziel klären gehören dazu [[kmkdp22 14–15]]\n– Geschriebenes entsteht langsamer und überlegter als Gesprochenes, deshalb lässt es sich überdenken [[kmkdp22 13]]\nSchreiben und überarbeiten\n– Ein Entwurf wird laut gelesen und mit den Planungsnotizen verglichen [[kmkdp22 16]]\n– Beim Sammeln von Schreibgeheimnissen benennen die Kinder selbst, was einen Text gut macht, etwa passende Namen, Ort und Zeit [[iqshld]]\nVeröffentlichen\n– Am Ende wird der Text in einer passenden Form gestaltet [[lpdlsa26 18]]",
   "lernvoraussetzungen": "Die Kinder schreiben einfache Sätze und nutzen Satzanfänge von der Tafel. Sie können eine kurze Zeit leise durch das Schulhaus gehen. Rätsel mit „Wo bin ich?“ kennen sie, selbst geplant haben sie noch keine.",
   "lv": {
    "vw": [
@@ -389,6 +451,195 @@
    "Die Schülerinnen und Schüler können mit den Ideenzetteln vom ungenauen zum verräterischen Hinweis ihre Ideen ordnen.",
    "Die Schülerinnen und Schüler können mit den geordneten Zetteln verständlich und ohne das Ortswort zu nennen einen Rätseltext schreiben.",
    "Die Schülerinnen und Schüler können nach der Rateprobe mit dem Partner an einer passenden Stelle ihren Text ergänzen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie viele Orte sind noch möglich?",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Liest ein freiwillig abgegebenes Rätsel Satz für Satz.\nFragt nach jedem Satz: „Welche Orte können es jetzt noch sein? Zeigt die Zahl mit den Fingern.“\nStreicht an der Tafel die Nummern, die nicht mehr passen.\nFragt: „Welcher Satz hat die meisten Orte weggenommen? Wo steht er am besten?“",
+   "kinder": "Hören zu und zeigen mit den Fingern, wie viele Orte noch passen.\nNennen die Nummern, die wegfallen.\nVergleichen: „Nach dem Haken blieb nur einer.“\nSchlagen vor, diesen Satz ans Ende zu setzen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Ortsschilder mit Nummern"
+    },
+    {
+     "typ": "frei",
+     "name": "Tafel, Kreide"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Rateprobe früh fertig ist. Die Zahl der möglichen Orte macht sichtbar, was ein Hinweis leistet, und gibt der Reihenfolge einen prüfbaren Grund."
+  },
+  "dida": {
+   "exemplar": "Das Ortsrätsel steht für Texte, die beim Leser etwas Bestimmtes bewirken sollen. Am Raten lässt sich sofort ablesen, ob ein Hinweis zu wenig oder zu viel sagt, was bei einer Erzählung viel schwerer zu prüfen wäre.",
+   "gegenwart": "Zweitklässler raten gern und kennen Rätsel mit der Frage am Schluss. Die acht Orte begegnen ihnen täglich, sie haben sie aber selten genau angesehen. Das Geheimnis um den eigenen Lieblingsplatz gibt dem Schreiben einen Anlass.",
+   "zukunft": "Beschreibungen von Gegenständen, Tieren und Wegen verlangen später dieselbe Auswahl treffender Merkmale. Das Planen mit beweglichen Zetteln ist der Anfang von Stichwortplänen und Clustern. Die Rateprobe bahnt Schreibkonferenzen an.",
+   "struktur": "Ein Hinweis verrät umso mehr, je weniger Orte zu ihm passen. Die Reihenfolge vom Ungefähren zum Deutlichen hält die Spannung. Ob der Text funktioniert, hängt davon ab, was der Ratende schon über die Schule weiß.",
+   "zugang": "Ein vorgelesenes Rätsel, das niemand lösen kann, zeigt ohne Erklärung das Problem. Beim Rundgang sehen und hören die Kinder an jedem Ort, was sie später schreiben. Die Zettel machen Hinweise anfassbar und verschiebbar.",
+   "reduktion": "Geschrieben wird nur zu acht vorher besichtigten Orten, so bleibt das Raten lösbar. Die Planung besteht aus Sammeln und Ordnen, Cluster und Mindmap bleiben weg. Rechtschreibung wird nicht korrigiert, solange ein Partner den Text lesen und verstehen kann.",
+   "methodik": "Der Rundgang kommt vor dem Schreiben, weil Wörter wie Haken oder Geländer am Ort entstehen und nicht am leeren Blatt. Die Zettel werden geordnet, bevor ein Satz steht, ein Schreibplan auf einem Blatt ließe sich nicht umlegen. Geprüft wird zu zweit, denn jedes Rätsel braucht sofort einen Ratenden.",
+   "diff": "Alle gehen mit, sammeln, ordnen, schreiben und erproben. Basis hat drei Bildzettel und Satzanfänge für drei Sätze. Erweitert arbeitet mit fünf Zetteln, wechselt die Satzanfänge und begründet die Reihenfolge. Wer beim Ordnen nur abschreibt, was er zuerst hatte, deckt den letzten Zettel zu und prüft neu.",
+   "schwierig": "Das Ortswort rutscht in den Text: Das Kind unterstreicht es und umschreibt es. Ein Kind hält sein Rätsel für klar, weil es den Ort kennt: Der Partner zeigt nach jedem Satz auf der Liste, wo er gerade ist. Ein Rätsel passt auf zwei Orte: Gemeinsam wird gesucht, was es nur an einem gibt."
+  },
+  "vorher": [
+   {
+    "t": "Weg abgehen, acht Orte an die eigene Schule anpassen und Rundgang mit den Nachbarklassen absprechen",
+    "tage": 3
+   },
+   {
+    "t": "Ortsschilder, Bildzettel und Satzanfänge drucken, Klappen schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Auf den Ortsschildern je eine kleine Zeichnung oder ein Foto ergänzen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Das schlechte Rätsel",
+    "art": "text",
+    "text": "Mein Lieblingsplatz.\nDa ist es schön.\nDa bin ich gern.\nDa ist etwas.\nWo bin ich?"
+   },
+   {
+    "id": "k2",
+    "name": "Ortsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Garderobe",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "2 Eingangstür",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "3 Treppe",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "4 Leseecke",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "5 Waschbecken",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "6 Schaukasten",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "7 Fenster zum Schulhof",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "8 Turnhallentür",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bildzettel Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "sehen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "tun",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Beispiel an der Tafel",
+    "art": "text",
+    "text": "Das Lehrerzimmer steht nicht auf der Liste.\n\nDrei Zettel vom ungefähren zum verräterischen:\n1. Tür\n2. Stimmen\n3. Kaffeeduft\n\nDarunter das Rätsel:\nHier gibt es eine Tür.\nIch höre leise Stimmen.\nEs riecht nach Kaffee.\nWo bin ich?"
+   },
+   {
+    "id": "k5",
+    "name": "Wortspeicher",
+    "art": "text",
+    "text": "der Haken, die Stufe, das Geländer, die Klinke\ndas Regal, das Plakat, der Wasserhahn, das Kissen\n\nklingeln, rauschen, tropfen, rascheln\naufhängen, blättern, steigen"
+   },
+   {
+    "id": "k6",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich sehe …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich höre …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich rieche …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich fühle …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hier kann man …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo bin ich?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
   ]
  },
  "blaetter": []

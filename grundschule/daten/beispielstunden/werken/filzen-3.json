@@ -172,8 +172,8 @@
      1,
      3
     ],
-    "lehrer": "Lässt zuerst mit dem Lineal eine Seite des Quadrats messen und auf Seite 2 in die Spalte „vorher“ schreiben. Seite 2 bleibt trocken am Rand liegen.\nSagt: „Das Blatt kommt in die Hülle. Darauf legt ihr die Noppenfolie mit den vier Ecken genau auf das Quadrat.“\nGeht herum und hält Folie gegen das Licht: „Wo schimmert es noch durch?“\nBittet die Partnerkinder, sich nach jeder Lage gegenseitig anzusehen.",
-    "kinder": "Messen die Seite und schreiben 16 cm in die Tabelle.\nZupfen dünne Flöckchen und legen Lage 1 längs, Lage 2 quer, Lage 3 längs, bis zum Rand des Quadrats.\nLegen das Motiv obenauf.\nZeigen dem Partnerkind die Fläche: „Hast du Löcher gesehen?“",
+    "lehrer": "Lässt zuerst mit dem Lineal eine Seite des Quadrats messen und auf Seite 2 in die Spalte „vorher“ schreiben. Seite 2 bleibt trocken am Rand liegen.\nSagt: „Das Blatt kommt in die Hülle. Darauf legt ihr die Noppenfolie mit den vier Ecken genau auf das Quadrat.“\nLässt danach auf Seite 2 das Motiv kurz aufmalen.\nGeht herum und hält Folie gegen das Licht: „Wo schimmert es noch durch?“\nBittet die Partnerkinder, sich nach jeder Lage gegenseitig anzusehen.",
+    "kinder": "Messen die Seite und schreiben 16 cm in die Tabelle.\nZupfen dünne Flöckchen und legen Lage 1 längs, Lage 2 quer, Lage 3 längs, bis zum Rand des Quadrats.\nMalen ihr Motiv auf und legen es obenauf.\nZeigen dem Partnerkind die Fläche: „Hast du Löcher gesehen?“",
     "medien": [
      {
       "typ": "blatt",
@@ -293,7 +293,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Misst zwei Seiten, eine nach rechts und eine nach unten, und ergänzt den Satz auf dem Blatt."
+      "t": "Misst die Seiten oben und links und ergänzt den Satz auf dem Blatt."
      },
      {
       "n": "Erweitert",
@@ -340,20 +340,20 @@
     "kinder": "Machen ihren Strich.\nSagen: „Mein Filz ist 4 cm kleiner“ und „Die Fasern haben sich zusammengezogen und verhakt.“\nÜbertragen: „Die Socke ist auch verfilzt.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit Strichliste"
-     },
-     {
       "typ": "karten",
       "ref": "k3",
       "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "die eigenen Filze, die Wollsocken"
      }
     ],
     "kommentar": "Die Strichliste zeigt, dass alle Filze kleiner geworden sind, nur unterschiedlich stark. Die Socke schließt den Bogen."
    }
   ],
-  "material": "Je Kind: Noppenfolie 30 mal 30 cm, Gaze oder Tüll 30 mal 30 cm, Klarsichthülle, 2 Handtücher, Rundholz oder Rohrstück etwa 35 cm, etwa 10 g Märchenwolle zum Filzen und kleine Wollreste in Farben für das Motiv\nJe Paar: Sprühflasche, Lineal mit Zentimeterteilung\nJe Tischgruppe: 2 Eimer (warm, kalt), Lappen, Timer\nSeife: mild, zum Beispiel Olivenseife, gelöst in etwa 3 Litern handwarmem Wasser für die ganze Klasse\nGummihandschuhe für empfindliche Haut, Namensschilder, 2 Wollsocken, Vorführmaterial",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Nasse Wolle wird durch Reiben zu einer festen Fläche und dabei kleiner.\n– Das Messen dient dem Beweis. Die Fläche wird nicht berechnet.\nDifferenzierung\n– Basis: abgeteilte Wollhäufchen, Legekarte, große Form, zwei Seiten messen.\n– Erweitert: eigenes Motiv aus zwei Farben, Schätzung, vier Seiten, Vermutung zur Ursache.\n– Alle legen, filzen und messen selbst.\nSicherheit\n– Wasser nur handwarm, mit der Hand prüfen. Seifenwasser nicht in Augen und Mund.\n– Bei Allergien oder wunder Haut Handschuhe. Nasse Stellen sofort wischen.\nBeim Messen\n– Der Rand von Filz ist wellig. Gemessen wird in der Mitte jeder Seite, auf ganze Zentimeter.\n– Zieht jemand den Filz stark in die Länge, ist das Maß größer. Alle ziehen nur sanft glatt.\nFrühe Kinder\n– Zweite kleine Probe aus Resten filzen oder dem Nachbartisch beim Zählen helfen.\nWenn die Zeit knapp wird\n– Nur zwei Seiten messen, die Strichliste entfällt, stattdessen zeigen alle mit den Fingern.",
+  "material": "Je Kind: Noppenfolie 30 mal 30 cm, Gaze oder Tüll 30 mal 30 cm, Klarsichthülle, 2 Handtücher, Rundholz oder Rohrstück (etwa 35 cm), etwa 10 g Wolle zum Filzen, kleine Wollreste für das Motiv\nJe Paar: 1 Sprühflasche, 1 Lineal\nJe Tischgruppe: 2 Eimer (warm, kalt), 1 Lappen, kleine Zettel\nFür die Klasse: etwa 3 Liter handwarmes Seifenwasser (milde Seife), Gummihandschuhe, Namensschilder, Timer\nLehrkraft: 2 gleiche Wollsocken, Vorführmaterial",
+  "notizen": "Plan B\n– Wird die Zeit knapp, messen alle nur zwei Seiten. Statt der Strichliste zeigen die Kinder die Zahl mit den Fingern.\n– Ist ein Filz nach dem Walken noch locker, wird er weitergerollt und später gemessen.\n– Wer früh fertig ist, hilft beim Zählen oder filzt aus Resten eine kleine Probe.\n\nErwartete Ergebnisse\n– Vorher 16 cm, nachher je nach Ausdauer etwa 11 bis 14 cm, also 2 bis 5 cm kleiner.\n– Der Rand ist wellig. Gemessen wird in der Mitte jeder Seite, auf ganze Zentimeter.\n\nSicherheit\n– Wasser nur handwarm, mit der Hand prüfen. Seife nicht in Augen und Mund.\n– Bei wunder Haut Handschuhe. Nasse Stellen am Boden sofort wischen.\n\nOrganisation\n– Alle ziehen den Filz vor dem Messen nur sanft glatt.",
   "sachanalyse": "Wie Filz entsteht\n– Erst Feuchtigkeit, Wärme und Reiben zusammen verbinden die Haare von Tieren so, dass man sie nicht mehr entwirren kann [[lwlfilz]]\n– Wolle ist schon von selbst kraus [[spkraus]]\n– Schafwolle wird dafür am häufigsten genommen [[lwlfilz]]\nEine Fläche nass filzen\n– Arbeitsplatz mit Handtuch und Noppenfolie herrichten [[oot 34]]\n– Die Wolle wird in Flocken gezupft, die auf die Folie fallen [[oot 34]]\n– Die Fasern werden mit Seifenlauge besprüht und unter Noppenfolie erst kreisend gestreichelt, dann mit wachsender Kraft bearbeitet [[oot 34]]\n– Am Ende wird die Fläche mit klarem Wasser ausgespült [[oot 34]]\n– Nach dem Trocknen kann die Filzfläche zu einem Gebrauchsgegenstand werden [[oot 34]]\nMit allen Sinnen\n– Wollfasern lassen sich sehen, fühlen und riechen [[oot 34]]\n– In der 2. Schulstufe werden Materialien durch Betrachten und Fühlen erkundet, etwa der Weg vom Schaf zur Wolle [[oot 18]]",
   "lernvoraussetzungen": "Die Kinder können mit dem Lineal auf ganze Zentimeter messen und zwei Zahlen bis 20 abziehen. Nach Schrittkarten mit Bildzeichen und kurzen Sätzen können sie arbeiten. Wolle haben sie schon angefasst.",
   "lv": {
@@ -524,7 +524,43 @@
    "Die Schülerinnen und Schüler können mit Seifenwasser, Gaze und den Händen erst sanft und dann kräftig eine feste Filzfläche mit Motiv herstellen.",
    "Die Schülerinnen und Schüler können mit dem Lineal auf ganze Zentimeter genau die Seitenlänge des Filzes vor und nach dem Filzen messen.",
    "Die Schülerinnen und Schüler können mit den eigenen Messzahlen in einem Satz beschreiben, wie sich die Fläche beim Filzen verändert hat."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Filzreihe",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Auftrag: „Legt eure Filze der Größe nach in eine Reihe. Legt zu jedem die Zahl, um die er kleiner wurde.“\nFragt: „Alle waren vorher gleich groß. Woran kann es liegen, dass einer mehr geschrumpft ist?“\nLässt mit zwei Fingern fühlen: „Ist der kleinste auch der festeste?“",
+   "kinder": "Ordnen die nassen Filze auf einem Handtuch und legen Zahlenzettel dazu.\nFühlen und vergleichen den kleinsten mit dem größten.\nVermuten: „Wir haben länger gerollt“ oder „Er wurde beim Glattziehen lang gezogen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tischgruppe 1 trockenes Handtuch und kleine Zettel"
+    }
+   ],
+   "kommentar": "Aus Einzelwerten wird ein Vergleich, und die Vermutung bindet die Zahl an das eigene Tun. Lohnt sich, wenn alle gemessen haben. Für das Stundenziel reicht die eigene Messung."
+  },
+  "dida": {
+   "gegenwart": "Untersetzer stehen zu Hause und in der Klasse unter Bechern und Blumentöpfen. Geschrumpfte Kleidung nach zu heißem Waschen ist vielen aus Erzählungen oder eigenem Erleben bekannt. Messen mit dem Lineal ist in Klasse 2 gerade neu und bekommt hier einen Anlass.",
+   "zukunft": "Wer weiß, dass Filz kleiner wird als die ausgelegte Wolle, kann später Schablonen für Hüllen und Taschen größer anlegen. Vorher und nachher messen und vergleichen ist die Grundform jedes Werktests. Das Legen in Kreuzlagen kehrt bei jeder Filzfläche wieder.",
+   "struktur": "Lose Fasern liegen in drei Lagen über Kreuz, damit sie in verschiedene Richtungen ineinandergreifen können. Beim Walken rücken sie enger zusammen: Die Fläche wird kleiner und fester. Reihenfolge, Ausdauer und Drehrichtung beim Rollen bestimmen deshalb, wie gleichmäßig und wie stark das Stück schrumpft.",
+   "exemplar": "Der Becherteppich steht für alle gefilzten Flächen, die man vor dem Gebrauch auf ein Maß bringen muss. An seinen geraden Seiten lässt sich das Schrumpfen mit dem Lineal belegen, was an einer Kugel kaum gelingt.",
+   "zugang": "Zwei Socken, die einmal gleich waren, werfen die Frage auf, wie Wolle kleiner werden kann. Das eigene Quadrat auf dem Blatt hält die Ausgangsgröße fest, sodass der freie Streifen neben dem nassen Filz schon vor jeder Zahl sichtbar ist.",
+   "reduktion": "Gemessen werden nur Seitenlängen in ganzen Zentimetern, die Fläche wird nicht berechnet. Die Ursache heißt „die Fasern rücken enger zusammen und verhaken sich“, ohne Schuppen und ohne Prozentangaben. Das stimmt im Kern und passt zu dem, was die Kinder fühlen.",
+   "methodik": "Vorher gemessen wird vor dem Befeuchten, weil das Blatt danach nass werden könnte und niemand die Ausgangszahl nachträglich anpassen soll. Die Schrittkarten tragen die lange Praxisphase, in der die Lehrkraft nicht alle zugleich begleiten kann. Partnerkinder halten und prüfen, doch jedes Kind filzt sein eigenes Stück, weil das Maß zum eigenen Tun gehören soll.",
+   "diff": "Alle legen, filzen, messen und beschreiben. Basis hat drei abgewogene Wollhäufchen, die Legekarte und misst zwei Seiten. Erweitert teilt selbst ein, schätzt vorher, misst vier Seiten und vermutet eine Ursache. Die Lehrkraft entscheidet nach der ersten Lage: Ist sie klumpig oder lückig, bekommt das Kind die Häufchen und die Legekarte.",
+   "schwierig": "Ein Loch bleibt, weil eine Stelle zu dünn belegt ist: vor dem Walken Wolle nachlegen und wieder befeuchten. Die Matte verrutscht beim Reiben: mit flachen Händen von oben drücken, bis die Fasern halten. Das Lineal wird am Rand statt bei der Null angelegt: gemeinsam die Null suchen und noch einmal messen."
+  }
  },
  "blaetter": [
   {
@@ -548,6 +584,13 @@
     },
     {
      "typ": "aufgabe",
+     "anw": "Male das Motiv, das du auf deinen Filz legen willst.",
+     "loesung": "Eine eigene große Form.",
+     "z": 2,
+     "lin": "0"
+    },
+    {
+     "typ": "aufgabe",
      "anw": "Miss deinen Filz. Schreibe die Zahlen auf.",
      "z": 0
     },
@@ -561,22 +604,34 @@
        "kleiner um"
       ],
       [
-       "nach rechts",
+       "oben",
        "",
        "",
        ""
       ],
       [
-       "nach unten",
+       "links",
+       "",
+       "",
+       ""
+      ],
+      [
+       "unten ★★★",
+       "",
+       "",
+       ""
+      ],
+      [
+       "rechts ★★★",
        "",
        "",
        ""
       ]
      ],
-     "zl": 3,
+     "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 14
+     "zh": 10
     },
     {
      "typ": "lueckentext",
@@ -596,7 +651,7 @@
      "niveau": 3,
      "anw": "Miss auch die anderen zwei Seiten. Warum ist der Filz kleiner? Ich vermute:",
      "loesung": "Zum Beispiel: Die Fasern haben sich verhakt und enger zusammengezogen.",
-     "z": 3,
+     "z": 2,
      "lin": "2"
     },
     {

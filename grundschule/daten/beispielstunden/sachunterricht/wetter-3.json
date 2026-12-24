@@ -139,12 +139,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt langsam: Band um das Stabende legen, einmal knoten, mit Klebeband sichern.\nFragt: „Was macht das Band, wenn kein Wind ist? Und bei viel Wind?“\nStellt die drei Zeichen vor: hängt, weht, knattert, und macht sie mit dem Arm vor.",
-    "kinder": "Befestigen ihr Band, Nachbarkinder helfen sich.\nProbieren durch Pusten und Schwenken.\nMachen die drei Zeichen nach: Arm unten, Arm schräg, Arm gerade und zappelnd.",
+    "lehrer": "Zeigt langsam: Ein Kind hält den Stab. Band um das Stabende legen und mit Klebeband fest umwickeln.\nFragt: „Was macht das Band, wenn kein Wind ist? Und bei viel Wind?“\nStellt die drei Zeichenkarten vor: hängt, weht, knattert, und macht sie mit dem Arm vor.",
+    "kinder": "Helfen sich zu zweit: eins hält, eins klebt, dann wird gewechselt.\nProbieren durch Pusten und Schwenken.\nMachen die drei Zeichen nach: Arm unten, Arm schräg, Arm gerade und zappelnd.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind 1 Holzstab und 1 Streifen Krepppapier, Klebeband"
+      "name": "je Kind 1 Holzstab, 1 Streifen Krepppapier, Klebeband"
      },
      {
       "typ": "karten",
@@ -156,20 +156,20 @@
     "auftrag": [
      "6 Minuten",
      "Befestige dein Band am Stab.",
-     "Jedes Kind, mit Hilfe des Nachbarn",
+     "Zu zweit: einer hält, einer klebt",
      "Vormachen",
      "Fertig, wenn das Band beim Schütteln hält.",
-     "Am Band ziehen",
+     "Vorsichtig am Band ziehen",
      "Windmesser bauen"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Das vorbereitete Band um den Stab legen, das Knoten übt ein Erwachsener mit, dann kleben."
+      "t": "Das Nachbarkind hält den Stab, die Lehrkraft gibt den zugeschnittenen Klebestreifen in die Hand."
      },
      {
       "n": "Erweitert",
-      "t": "Allein knoten und einem anderen Kind helfen."
+      "t": "Baut den Windmesser selbst und hilft danach einem anderen Kind beim Halten und Kleben."
      }
     ]
    },
@@ -194,7 +194,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Flatterbänder, je Gruppe 3 Umschläge mit Ziffern 1 bis 3"
+      "name": "Flatterbänder, je Gruppe 3 Umschläge"
      },
      {
       "typ": "karten",
@@ -249,7 +249,7 @@
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Plakatbild"
+      "name": "Wind-Plakat"
      }
     ],
     "kommentar": "Die Tabelle macht aus vielen Eindrücken ein Bild. Unterschiede zwischen den Plätzen dürfen offen bleiben."
@@ -274,15 +274,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat, ein Drachen oder sein Bild"
+      "name": "Wind-Plakat, ein Drachen oder sein Bild"
      }
     ],
     "kommentar": "Die Anwendung prüft, ob die Zeichen verstanden sind. Die Regeln schützen beim Spielen im Herbst."
    }
   ],
-  "material": "Je Kind: 1 glatter Holzstab (30 cm, Enden rund), 1 Streifen Krepppapier (60 × 4 cm), 1 Streifen Klebeband\nJe Gruppe (6 Gruppen): 3 Umschläge mit den Ziffern 1 bis 3\n1 Plakat mit Tabelle (3 Plätze, 6 Gruppen), Klebestifte, 1 Ersatzband, 1 Drachen oder Bild, Regenjacken der Kinder",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wind ist bewegte Luft. An seinen Wirkungen sieht man, wie stark er weht und woher er kommt.\n– Ohne Zahlen und Messgerät. Die Windstille ist auch ein Ergebnis.\nDifferenzierung\n– Basis: zwei Stufen, Band umlegen mit Hilfe, Zeigen statt Sagen.\n– Erweitert: drei Stufen, zweites Zeichen in der Natur, „weil“-Satz.\nSicherheit\n– Stäbe nach oben halten, beim Gehen nach unten, nie auf ein Kind zeigen. Kein Gang bei Sturm oder Gewitter.\n– Plätze ohne Autoverkehr wählen, herunterhängende Äste meiden.\nPlan B bei Windstille\n– Draußen gehen die Kinder schnell und sehen, wie das Band nach hinten weht. Der Forschergang wird an einem windigen Tag wiederholt.\nWenn die Zeit knapp wird\n– Nur zwei Plätze besuchen.\nWer früher fertig ist\n– Schaut auf dem Schulhof nach einem weiteren Zeichen für Wind.",
-  "sachanalyse": "Was Wind ist\n– Wind ist bewegte Luft [[dwdld]]\n– Er strömt von Hochdruck zu Tiefdruck [[dwdld]]\nStärke und Richtung\n– Die Windstärke lässt sich an den Auswirkungen des Windes schätzen [[dwdbf]]\n– Dafür gibt es eine Skala von Windstille bis Orkan [[dwdbf]]\n– Die Windrichtung ist die Richtung, aus der der Wind weht [[dwdwr]]\n– Westwind kommt aus Westen [[dwdwr]]\nWetter beobachten\n– Wetter wird durch Wetterelemente beschrieben, der Wind ist eines davon [[dwdwe]]",
+  "material": "Je Kind: 1 glatter Holzstab (30 cm, Enden rund), 1 Streifen Krepppapier (60 × 4 cm), 1 Streifen Klebeband\nJe Gruppe (6 Gruppen): 3 Umschläge mit 1, 2 und 3 Punkten\n1 Plakat, Klebestifte, 1 Ersatzband, 1 Drachen oder Bild, Regenjacken\nFür die Reserve: 12 Hefte",
+  "notizen": "Plan B\n– Windstille: Das Band hängt, das ist ein Ergebnis. Danach gehen die Kinder zügig und sehen, wie es nach hinten weht. Den Gang an einem windigen Tag wiederholen.\n– Zeit knapp: nur zwei Plätze besuchen.\nErwartetes Ergebnis\n– Meist weht es auf der freien Fläche oder an der Ecke stärker als hinter einem Gebäude. Die Werte vom eigenen Hof gelten, nicht eine erwartete Reihenfolge.\n– Drachen: offene Fläche mit Wind, ohne Leitungen und Straße.\nSicherheit\n– Stäbe beim Gehen nach unten halten, nie auf ein Kind zeigen.\n– Kein Gang bei Sturm oder Gewitter. Plätze ohne Autos und ohne lose Äste.\nWer früher fertig ist\n– Sucht auf dem Hof ein weiteres Zeichen für Wind.",
+  "sachanalyse": "Was Wind ist\n– Wind ist bewegte Luft [[dwdld]]\n– Er strömt von Hochdruck zu Tiefdruck [[dwdld]]\nStärke und Richtung\n– Die Windstärke lässt sich an den Auswirkungen des Windes schätzen [[dwdbf]]\n– Dafür gibt es eine Skala von Windstille bis Orkan [[dwdbf]]\n– Beim Wind beobachtet man Richtung und Stärke, die Richtung zeigt eine Windfahne [[lpsth15 14]]\n– Die Windrichtung ist die Richtung, aus der der Wind weht [[dwdwr]]\n– Westwind kommt aus Westen [[dwdwr]]\nWetter beobachten\n– Wetter wird durch Wetterelemente beschrieben, der Wind ist eines davon [[dwdwe]]",
   "lernvoraussetzungen": "Die Kinder haben Wind schon erlebt und kennen Wörter wie windig und Sturm. Lesen ist nicht nötig. Mit Kreppband und Klebeband zu arbeiten gelingt mit Hilfe.",
   "lv": {
    "vw": [
@@ -345,7 +345,7 @@
   ],
   "vorher": [
    {
-    "t": "Bänder zuschneiden und Stäbe mit runden Enden bereitlegen",
+    "t": "Bänder zuschneiden, Stäbe mit runden Enden bereitlegen",
     "tage": 2
    },
    {
@@ -353,11 +353,11 @@
     "tage": 2
    },
    {
-    "t": "Wind-Plakat mit drei Spalten und sechs Zeilen zeichnen, Karten und Umschläge vorbereiten",
+    "t": "Zeichen- und Gruppenkarten drucken, schneiden und je Gruppe neun Karten in einen Stapel legen",
     "tage": 1
    },
    {
-    "t": "Die Zeichen auf den Karten selbst zeichnen: hängendes, wehendes und waagerecht flatterndes Band",
+    "t": "Wind-Plakat mit drei Spalten und sechs Zeilen zeichnen, Umschläge mit 1, 2 und 3 Punkten bemalen",
     "tage": 1
    },
    {
@@ -375,19 +375,19 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "wenig Wind: Band hängt",
+      "v": "hängt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8v52'/><path d='M14 10q8 4 6 14t2 26M20 12q8 6 5 16t3 22'/></svg>"
      },
      {
-      "v": "Wind: Band weht",
+      "v": "weht",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8v52'/><path d='M14 10q10-2 16 8t24 18M14 18q8 0 14 9t24 17'/></svg>"
      },
      {
-      "v": "viel Wind: Band knattert",
+      "v": "knattert",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8v52'/><path d='M14 10l9 5l9-6l9 6l9-6l10 5M14 20l9 5l9-6l9 6l9-6l10 5'/></svg>"
      }
     ]
    },
@@ -402,27 +402,64 @@
      {
       "v": "hängt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8v52'/><path d='M14 10q8 4 6 14t2 26M20 12q8 6 5 16t3 22'/></svg>"
      },
      {
       "v": "weht",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8v52'/><path d='M14 10q10-2 16 8t24 18M14 18q8 0 14 9t24 17'/></svg>"
      },
      {
       "v": "knattert",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8v52'/><path d='M14 10l9 5l9-6l9 6l9-6l10 5M14 20l9 5l9-6l9 6l9-6l10 5'/></svg>"
      }
     ]
    },
    {
     "id": "k3",
-    "name": "Plakatbild",
+    "name": "Wind-Plakat",
     "art": "text",
-    "text": "Spalten: Platz 1 Hausecke | Platz 2 Hofmitte | Platz 3 hinter der Turnhalle\nZeilen: Gruppe 1 bis 6\nUnter jeder Spalte ein Pfeil: Von hier kam der Wind (nach dem Gang mit den Kindern einzeichnen)."
+    "text": "Oben: drei Spalten mit einem gemalten Bild: Hausecke | Hofmitte | Turnhalle\nLinks: Zeilen für Gruppe 1 bis 6, mit Farbpunkt statt Zahl\nUnter jeder Spalte: Woher kam der Wind? Nach dem Gang mit den Kindern ein Bild dorthin malen, zum Beispiel das Tor."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wind mit geschlossenen Augen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "„Ein Kind schließt die Augen. Das andere wedelt sanft mit einem Heft von einer Seite. Zeig mit dem Arm, woher dein Wind kommt.“\nNach drei Runden wird getauscht.",
+   "kinder": "Spüren den Luftzug auf der Haut und zeigen in die Richtung.\nÖffnen die Augen und prüfen.\nSagen: „Von da kam er.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Heft zum Wedeln"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Plakat schnell voll ist. Die Kinder bestimmen die Richtung jetzt mit der Haut statt mit dem Band und erleben, dass „woher“ die Seite ist, von der die Luft ankommt."
+  },
+  "dida": {
+   "exemplar": "Am Wind lernen die Kinder, etwas Unsichtbares an seinen Wirkungen zu erkennen. Dieses Vorgehen begegnet ihnen wieder, wenn sie Luft, Wärme oder Magnetkraft untersuchen.",
+   "gegenwart": "Sechsjährige erleben Wind beim Fahrradfahren, an wehenden Haaren und beim Drachen. Selten fragen sie, woher er kommt und warum es an der Hausecke zieht und hinter der Halle nicht.",
+   "zukunft": "Stärke und Richtung sind die zwei Angaben, die später die Windfahne, die Wettertabelle und der Wetterbericht liefern. Das Eintragen gleicher Zeichen an verschiedenen Orten ist die erste Form eines Protokolls.",
+   "struktur": "Wind ist bewegte Luft. Je stärker sie sich bewegt, desto mehr hebt sich das Band vom Stab. Das Band weht vom Wind weg, die Richtung nennt man aber nach der Seite, von der er kommt. Gebäude können ihn abhalten oder lenken.",
+   "zugang": "Die Kinder spüren zuerst den eigenen Atem auf der Hand. Mit dem selbst gebauten Band bekommt die unsichtbare Luft eine Gestalt, die man aus einigen Schritten Entfernung sehen und mit dem Arm nachmachen kann.",
+   "bildung": "Bildungsinhalt ist, dass Wetter an einem Ort beobachtet wird und an zwei Ecken desselben Hofs verschieden sein kann. Die Kinder erfahren, dass ihre eigene Beobachtung zählt und auf einem gemeinsamen Plakat mit anderen verglichen wird.",
+   "reduktion": "Aus der Skala von 0 bis 12 werden drei Stufen mit Bild. Himmelsrichtungen, Luftdruck und Messzahlen bleiben weg, die Richtung wird mit dem Arm und einem Ort auf dem Hof angegeben. Das ist richtig, weil auch die Fachangabe nur sagt, von wo der Wind kommt.",
+   "lernaufgabe": "„Wo auf unserem Hof weht es am stärksten, und woher kommt der Wind? Findet es mit eurem Band heraus.“ Die Antwort steht nirgends, jede Gruppe muss sie an drei Plätzen selbst gewinnen und sich auf ein Zeichen einigen.",
+   "methodik": "Das Band wird vor dem Gang gebaut und die drei Zeichen werden mit dem Arm geübt, damit draußen niemand lesen oder lange zuhören muss. Alle Gruppen stehen gleichzeitig am selben Platz, so sind Unterschiede zwischen Plätzen nicht durch verschiedene Zeitpunkte erklärt. Die Karte wird sofort in den Umschlag gesteckt, weil die Erinnerung nach dem dritten Platz durcheinandergeht.",
+   "diff": "Alle bauen ein Band, beobachten an drei Plätzen und nennen einen Drachenplatz. Basis unterscheidet wenig und viel und zeigt statt zu sprechen. Erweitert nutzt drei Stufen, findet ein zweites Zeichen in der Natur und begründet mit „weil“. Die Lehrkraft gibt die mittlere Karte erst dazu, wenn ein Kind hängt und knattert sicher trennt.",
+   "schwierig": "Kinder zeigen dorthin, wohin das Band weht: neben sie stellen und fragen, von welcher Seite die Luft zuerst an den Stab kommt. Die Bänder werden zu Fahnen im Rennen: an jedem Platz gilt stehen und still bis zehn zählen. Böen wechseln das Ergebnis: auf das achten, was beim Zählen am längsten zu sehen war.",
+   "momente": "Beim Zählen: Hält das Kind den Stab still und schaut auf das Band? Bei der Richtung: Zeigt es vom Band weg oder dem Wind entgegen? Am Plakat: Vergleicht es zwei Plätze von sich aus? Beim Drachen: Verbindet es den Ort mit dem Zeichen „knattert“?"
+  }
  },
  "blaetter": []
 }
