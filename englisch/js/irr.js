@@ -1,5 +1,6 @@
 // Verben-Trainer: Satzbausteine für unregelmäßige Verben (Formen kommen aus der Verbliste)
-// Ergänzungen passen zu „Subjekt + Verb + Ergänzung + Zeitangabe“; {poss} = his/her/…
+// Ergänzungen passen zu „Subjekt + Verb + Ergänzung + Zeitangabe“; {poss} = his/her/…, {refl} = himself/herself/…
+// Ohne me/us (passt nicht zu jedem Subjekt)
 export const COMP = {
   awake: ['early', 'from a deep sleep'],
   beat: ['the best team in the league', 'his brother at chess', 'the eggs for the cake'],
@@ -88,7 +89,7 @@ export const COMP = {
   slide: ['down the hill', 'on the ice'],
   smell: ['smoke', 'the fresh bread'],
   speak: ['to the head teacher', 'English on holiday', 'to the police'],
-  spell: ['the word wrong', '{poss} name for me'],
+  spell: ['the word wrong', '{poss} name for the teacher'],
   spend: ['all {poss} money', 'the weekend at the lake', 'two hours on the project'],
   spill: ['coffee on the carpet', 'the milk'],
   spread: ['butter on the bread', 'the news'],

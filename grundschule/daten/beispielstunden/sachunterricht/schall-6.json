@@ -1,0 +1,551 @@
+{
+ "thema": "sachunterricht/schall",
+ "titel": "Klopfzeichen im Tisch: Kann ein Ton durch Holz wandern?",
+ "kurz": "Die Kinder hören durch den Tisch, die Löffelglocke, das Becherfon und das Wasser und malen an, wodurch sie etwas gehört haben.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, durch welche Stoffe ein Ton zum Ohr wandert",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Schall"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wodurch Töne wandern.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem ersten Versuch",
+     "mass": "durch Zeigen mit den Händen",
+     "inhalt": "",
+     "op": "vermuten",
+     "nach": "ob ein Kratzen durch den Tisch lauter oder leiser wird"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach oben für lauter, nach unten für leiser",
+     "erw": "mit einem Satz „Durch das Holz klingt es …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zweit am Tisch, an der Löffelglocke und am Becherfon",
+     "mass": "leise und genau",
+     "inhalt": "das Gehörte",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit „lauter“ oder „leiser“",
+     "erw": "mit „weil“ oder mit einem Vergleich wie „wie eine Glocke“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Hörkarte",
+     "mass": "richtig",
+     "inhalt": "die Ohren zu den Versuchen, bei denen etwas zu hören war,",
+     "op": "anmalen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Ohren und Vorlesen des Bildes",
+     "erw": "und zu einem Bild einen Satz sagen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erzählen",
+     "nach": "dass Schall etwas braucht, das ihn weitergibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Ton geht durch …“",
+     "erw": "mit dem Becherfon: warum die festgehaltene Schnur stumm ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Klopfzeichen im Tisch",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt sich an einen Tisch und kratzt ganz leise an einem Ende. Fragt: „Wer hört es?“\nZeigt auf das andere Ende: „Ein Kind legt gleich hier sein Ohr auf den Tisch. Wird das Kratzen lauter oder leiser? Zeigt mit den Händen.“\nLässt ein Kind probieren und sagt: „Heute finden wir heraus, wodurch Töne wandern.“",
+    "kinder": "Lauschen ganz still.\nZeigen mit den Händen nach oben für lauter oder nach unten für leiser.\nDas Kind am Tisch ruft staunend: „Laut!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 langer Tisch"
+     }
+    ],
+    "kommentar": "Ein Kratzen ist leise und überrascht am Ohr. Die Handzeichen vor dem Versuch legen jedes Kind fest, ohne dass es reden muss."
+   },
+   {
+    "phase": "Durch Holz und durch die Schnur",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor, wie man das Ohr sacht auf den Tisch legt, während das Partnerkind nur kratzt, nie klopft.\nZeigt die Löffelglocke: Fadenenden um die Zeigefinger, Finger an den kleinen Knorpel vor dem Ohr, nicht hinein. Der Löffel hängt frei.\nStößt einen Löffel leise mit einem zweiten an und lässt jedes Kind hören.\nGeht herum und fragt: „Wie klingt es durch den Faden?“",
+    "kinder": "Kratzen und horchen abwechselnd: erst sitzend, dann mit dem Ohr auf dem Tisch.\nHängen den Löffel an die Ohren, das Partnerkind stößt ihn leise an.\nRufen: „Das klingt wie eine Glocke!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen Ohr auf Tisch und Löffelglocke"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Löffel an 80 cm Schnur, 12 Löffel zum Anstoßen"
+     }
+    ],
+    "kommentar": "Jedes Kind hört die Wirkung am eigenen Ohr. Der Vergleich zwischen Sitzen und Ohr am Tisch zeigt, dass Holz den Ton gut weitergibt.",
+    "auftrag": [
+     "9 Minuten",
+     "Hört durch den Tisch und durch den Faden.",
+     "Zu zweit, dann Tausch",
+     "Zeichenkarten, Vormachen",
+     "Fertig, wenn beide Kinder beides gehört haben.",
+     "Zeigen mit dem Daumen: lauter oder leiser",
+     "Versuche „Ohr am Tisch“ und „Löffelglocke“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Tisch und Löffelglocke hören und mit dem Daumen zeigen, ob es lauter war."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den Faden mit zwei Fingern festhalten lassen und erraten, was dann passiert."
+     }
+    ]
+   },
+   {
+    "phase": "Das Becherfon: straff, schlaff, fest",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt ein Becherfon mit 4 Meter Schnur. Ein Kind flüstert in den Becher, das andere horcht.\nLässt die Gruppen drei Proben machen: Schnur straff, Schnur schlaff, ein drittes Kind hält die Schnur fest.\nGeht herum und fragt: „Was macht die Schnur, wenn du hörst?“",
+    "kinder": "Flüstern und horchen.\nProbieren straff, schlaff und festgehalten.\nStellen fest: „Nur straff hört man gut.“ „Wenn jemand die Schnur festhält, ist es weg.“\nBerühren die Schnur beim Sprechen ganz leicht und spüren ein Kribbeln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Becherfone (2 Joghurtbecher, 4 m Schnur, 2 Büroklammern)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Probenkarten"
+     }
+    ],
+    "kommentar": "Die drei Proben zeigen, dass die Schnur den Ton trägt und schwingen muss. Das Flüstern verhindert, dass alles auch durch die Luft ankommt.",
+    "auftrag": [
+     "11 Minuten",
+     "Probiert das Becherfon straff, schlaff und festgehalten.",
+     "In Vierergruppen: zwei sprechen und hören, eins hält, eins schaut",
+     "Probenkarten mit Bildern",
+     "Fertig, wenn jedes Kind einmal gehört hat.",
+     "Die Gruppe zeigt die Probe, bei der man am besten hört",
+     "Versuch „Becherfon“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rolle Sprechen oder Hören mit festem Flüstersatz „Ich heiße …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rolle Schnurkind: an verschiedenen Stellen festhalten und vorher sagen, ob man noch hört."
+     }
+    ]
+   },
+   {
+    "phase": "Sogar durchs Wasser",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die Wanne in die Mitte. Fragt: „Hört man etwas, wenn Steine unter Wasser zusammenstoßen?“\nSchlägt die Steine ganz unter Wasser zusammen.\nSchickt alle an die Plätze, verteilt die Hörkarten und liest die Bilder vor: Tisch, Schnur, Becher, Wasser.",
+    "kinder": "Vermuten mit den Händen, lauschen mit geschlossenen Augen und rufen: „Ich höre das Klacken!“\nMalen die Ohren an den Bildern an, bei denen sie etwas gehört haben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wanne mit Wasser, 2 faustgroße Steine, Handtuch"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Hörkarte"
+     }
+    ],
+    "kommentar": "Wasser gilt vielen Kindern als Hindernis, hier erleben sie das Gegenteil. Die Hörkarte sichert ohne Schreiben, was alle gehört haben.",
+    "auftrag": [
+     "4 Minuten",
+     "Male das Ohr an, wenn du etwas gehört hast.",
+     "Jedes Kind für sich",
+     "Bilder, Vorlesen",
+     "Fertig, wenn bei jedem Bild entschieden ist.",
+     "Vergleich mit dem Nachbarkind",
+     "Hörkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ohren anmalen, jedes Bild wird vorher einzeln vorgelesen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich hinter die Karte zeichnen, wodurch man sonst noch etwas hören kann, zum Beispiel eine Wand oder eine Heizung."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Ganz ohne etwas dazwischen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Heftet die Karten Holz, Schnur und Wasser an und legt die Karte „Luft“ dazu: „Wodurch kamen die Töne zu uns?“\nFragt: „Als wir am Anfang gehört haben, was war dazwischen?“\nStellt die Staunfrage: „Im Weltall gibt es keine Luft. Zwei Astronauten schweben draußen vor dem Raumschiff. Kann der eine den anderen rufen hören, ohne Funkgerät?“\nDaumenprobe: „Ich weiß, dass Töne etwas brauchen, durch das sie wandern.“",
+    "kinder": "Zählen auf: „Holz, Faden, Wasser, Luft.“\nSagen: „Zwischen uns war Luft.“\nVermuten: „Nein, weil nichts da ist, was den Ton trägt.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stoffkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Luft kommt zuletzt, weil sie unsichtbar ist und sonst vergessen wird. Die Weltallfrage wendet die Einsicht an und lässt Zweifel zu."
+   }
+  ],
+  "material": "1 langer Tisch\n12 Löffel an je 80 cm Schnur und 12 Löffel zum Anstoßen\n6 Becherfone (je 2 Joghurtbecher, 4 m Paketschnur, 2 Büroklammern)\n1 Wanne mit Wasser, 2 faustgroße Steine, Handtuch\n24 Hörkarten, Buntstifte",
+  "notizen": "Plan B\n– Becherfon klingt kaum: Schnur nachspannen, Knoten prüfen, im Flur erproben.\n– Zu laut im Raum: je zwei Gruppen nacheinander, die anderen hören zu.\nErwartetes Ergebnis\n– Am Tisch klingt das Kratzen deutlich lauter, die Löffelglocke wie ein Gong. Schlaff oder festgehalten ist das Becherfon fast stumm. Die Steine hört man aus dem Wasser.\nSicherheit\n– Ohr nur sacht auf den Tisch, niemals klopfen oder schreien, während ein Kind horcht. Nichts in den Gehörgang stecken. Löffel nur leise anstoßen. Schnüre auf Halshöhe vermeiden, Wasser sofort aufwischen.",
+  "sachanalyse": "Schall braucht einen Stoff\n– Schall ist die Ausbreitung von Druckschwankungen in einem elastischen Stoff, einem Gas, einer Flüssigkeit oder einem festen Stoff [[kintsch 25]]\n– Im Vakuum, etwa im Weltall, kann man keine Geräusche hören, weil die Luft die Schwingung nicht weitergibt [[kintsch 13–14]]\nFest, flüssig, Schnur\n– Ein Kratzen auf dem Tisch hört man mit dem Ohr auf der Platte deutlich durch das Holz [[kintsch 14]]\n– Beim Schnurtelefon überträgt eine straff gespannte Schnur den Schall [[kintsch 14]]\n– Zwei Steine, die unter Wasser gegeneinander stoßen, hört man auch darüber [[kintsch 14]]\n– Beim Schnurtelefon läuft der Schall gebündelt durch den Faden, darum kommt mehr beim Hörenden an [[kintsch 17]]\nSchwingen und festhalten\n– Hält man eine schwingende Saite oder ein Trommelfell fest, hört man nichts mehr [[kintsch 11–12]]\nWas Kinder mitbringen\n– In einer Befragung meinten 26 von 42 Kindern, man könne auch ohne Luft hören [[boeschl18 133]]\n– Festere Stoffe wie Wasser, Holz oder Stahl halten die befragten Kinder für ein Hindernis [[boeschl18 133]]",
+  "lernvoraussetzungen": "Die Kinder können leise sein und genau hinhören. Sie wissen, dass Töne klingen, wenn man etwas anschlägt. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich beim Hören ruhig verhalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter lauter und leiser sicher unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Tisch oder Wasser hält den Ton auf.",
+     "b": [
+      "boeschl18",
+      "133"
+     ]
+    },
+    {
+     "t": "Der Ton fliegt allein durch den Raum, ohne dass etwas ihn trägt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeichenkarten statt Schrift für alle Kinder",
+     "art": "material"
+    },
+    {
+     "t": "Schnurkind-Aufgabe und Zusatzzeichnung für neugierige Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Flüstersatz für sprachschüchterne Kinder vorgeben",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter lauter, leiser, durch beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Becherfone und Löffelschnüre vorher fertig knoten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Vorher ausprobieren: Becherfon mit 4 m Schnur und Löffelglocke. Beim Flüstern aus 4 m muss man am Becher deutlich mehr hören als ohne Becher.",
+    "tage": 3
+   },
+   {
+    "t": "12 Löffelschnüre und 6 Becherfone knoten, Zeichenkarten drucken, Hörkarten kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Tische so stellen, dass Paare sich über die Tischlänge gegenübersitzen; Platz für 6 Becherfone nebeneinander räumen (Flur anfragen)",
+    "tage": 1
+   },
+   {
+    "t": "Wanne halb füllen, Steine und Handtuch bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stoffkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Holz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30h88M18 30v34M90 30v34'/><path d='M82 14v10M82 24c-4 2 -6 6 -4 6M70 12q-6 6 0 12M62 8q-9 10 0 20'/></svg>"
+     },
+     {
+      "v": "Schnur",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 4C38 20 46 26 54 28C62 26 70 20 80 4'/><path d='M54 28v22' stroke-width='6'/><ellipse cx='54' cy='60' rx='11' ry='11'/></svg>"
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 18l6 46h72l6 -46'/><path d='M15 32q10 -7 20 0t20 0t20 0t18 0'/><path d='M32 53c0 -7 12 -10 17 -4c4 5 -3 10 -10 9c-4 0 -7 -2 -7 -5zM57 52c3 -7 18 -6 18 1c0 7 -15 8 -18 3z'/></svg>"
+     },
+     {
+      "v": "Luft",
+      "r": "",
+      "bild": "zeichen:wind"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen Ohr auf Tisch und Löffelglocke",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tisch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30h88M18 30v34M90 30v34'/><path d='M82 14v10M82 24c-4 2 -6 6 -4 6M70 12q-6 6 0 12M62 8q-9 10 0 20'/></svg>"
+     },
+     {
+      "v": "Löffel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 4C38 20 46 26 54 28C62 26 70 20 80 4'/><path d='M54 28v22' stroke-width='6'/><ellipse cx='54' cy='60' rx='11' ry='11'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Probenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "straff",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 22h22l-4 30h-14zM82 22h22l-4 30h-14z'/><path d='M17 52L93 52'/></svg>"
+     },
+     {
+      "v": "schlaff",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 22h22l-4 30h-14zM82 22h22l-4 30h-14z'/><path d='M17 52C40 76 70 76 93 52'/></svg>"
+     },
+     {
+      "v": "fest",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 22h22l-4 30h-14zM82 22h22l-4 30h-14z'/><path d='M17 52C40 58 70 58 93 52'/><path d='M50 44v24M60 44v24'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wodurch wandert der Ton?\n\n(Stoffkarten nebeneinander: Holz, Schnur, Wasser, Luft)\n\nDer Ton braucht etwas, das ihn weitergibt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klopfpost",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "„Ein Kind kratzt am Tisch ein Zeichen: zweimal oder dreimal. Das andere hört mit dem Ohr auf der Platte und zeigt mit den Fingern, wie oft.“",
+   "kinder": "Kratzen und hören abwechselnd, zeigen die Zahl mit den Fingern.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tische"
+    }
+   ],
+   "kommentar": "Die Kinder nutzen den Weg durch Holz als Nachrichtenweg. Lohnt sich, wenn die Gruppen beim Becherfon schnell fertig waren."
+  },
+  "dida": {
+   "gegenwart": "Kinder klopfen an Türen, hören Schritte durch die Decke und das Gluckern im Wasser beim Baden. Dass dabei Holz oder Wasser den Ton weitergeben, ist ihnen nicht bewusst.",
+   "zukunft": "Die Erfahrung, dass Schall einen Träger braucht, stützt später die Vorstellung von Schwingung und Ausbreitung. Ebenso trainiert der Vergleich zweier Höreindrücke das faire Prüfen, das in jedem Versuch gebraucht wird.",
+   "struktur": "Etwas schwingt, und die Schwingung wird von Stoff zu Stoff weitergegeben. Ohne Träger kommt nichts an, und wird der Träger festgehalten oder nicht gespannt, reißt der Weg ab. Holz, Schnur, Wasser und Luft sind vier Träger desselben Vorgangs.",
+   "exemplar": "Der Tisch steht für feste Stoffe, die Wanne für Flüssigkeiten, die Luft im Raum für Gase. Am Tisch und am Becherfon ist der Unterschied zum Hören durch die Luft besonders deutlich und darum für die Jüngsten gut erlebbar.",
+   "zugang": "Ein leises Kratzen wird plötzlich laut, wenn das Ohr auf dem Tisch liegt. Diese Überraschung braucht keine Erklärung vorab und kein Lesen. Alle Kinder prüfen mit dem eigenen Ohr.",
+   "bildung": "Die Kinder erfahren, dass ihre Sinne Auskunft über die Welt geben und dass auch scheinbar stille Dinge Töne tragen. Sie lernen, leise und geduldig hinzuhören und den Partnern beim Hören zu helfen.",
+   "reduktion": "Schwingungswellen, Geschwindigkeiten und Vakuumversuche bleiben weg. „Der Ton wandert“ ist eine kindgemäße Vereinfachung: Es wandert nur das Wackeln, nicht der Stoff. Wasser zeigen die Steine nur als einen Weg, ein Teil des Klangs geht auch über die Wanne.",
+   "lernaufgabe": "„Findet heraus, wodurch Töne wandern: durch den Tisch, durch den Faden, durch das Wasser.“ Die Aufgabe führt von der eigenen Vermutung über das Hören mit dem eigenen Ohr zum Vergleich.",
+   "methodik": "Erst das Kratzen als gemeinsames Rätsel, dann Partnerversuche, weil Hören Ruhe und eigene Zeit braucht. Das Becherfon folgt in Gruppen, weil eine Schnur vier Aufgaben verteilt. Das Wasser zeigt die Lehrkraft, die Nässe bleibt so am selben Ort. Die Hörkarte mit Ohren braucht kein Lesen.",
+   "diff": "Alle hören und vergleichen. Basis: mit dem Daumen lauter oder leiser zeigen und Ohren anmalen. Erweitert: das Schnurkind probiert Griffstellen aus und sagt voraus, ob man noch hört, und zeichnet weitere Wege. Entschieden wird nach dem Tischversuch, wer die Regeln sicher befolgt.",
+   "schwierig": "Kinder reden beim Hören: vorher das Zeichen „Ohr auf, Mund zu“ vereinbaren. Sie flüstern so laut, dass alles durch die Luft ankommt: Becher an die Lippen, ganz leise. Ein Kind sagt „Der Tisch hat geklopft“: fragen, was der Partner getan hat und wie es ins Ohr kam.",
+   "momente": "Beim Handzeichen vorab: Traut sich das Kind eine eigene Vermutung? Beim Becherfon: Merkt es, dass die schlaffe oder gehaltene Schnur stumm bleibt? In der Reflexion: Nennt es auch die Luft als Weg?"
+  },
+  "ziele": [
+   "Der Schüler kann vor dem ersten Versuch durch Zeigen mit den Händen vermuten, ob ein Kratzen durch den Tisch lauter oder leiser wird.",
+   "Der Schüler kann zu zweit am Tisch, an der Löffelglocke und am Becherfon leise und genau das Gehörte vergleichen.",
+   "Der Schüler kann auf der Hörkarte richtig die Ohren zu den Versuchen, bei denen etwas zu hören war, anmalen.",
+   "Der Schüler kann im Gesprächskreis mit eigenen Worten erzählen, dass Schall etwas braucht, das ihn weitergibt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Hörkarte",
+   "s": {
+    "titel": "Meine Hörkarte",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Male das Ohr an.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMjI2JyB3aWR0aD0nODAwJyBoZWlnaHQ9JzkwNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzInIHk9JzMnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsNikgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMCAzMGg4OE0xOCAzMHYzNE05MCAzMHYzNCcvPjxwYXRoIGQ9J004MiAxNHYxME04MiAyNGMtNCAyIC02IDYgLTQgNk03MCAxMnEtNiA2IDAgMTJNNjIgOHEtOSAxMCAwIDIwJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlRpc2NoPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Miw2KScgZD0nTTI2IDRDMTAgMiAwIDE2IDggMzBDMTMgMzcgOCA0NiAxOSA0NUMyNyA0NCAyNiAzNiAyMiAzMkMzMSAyNyAzNiAyMCAzNiAxNEMzNSA4IDMyIDUgMjYgNE0yNSAxM0MxNyAxMiAxNCAyMCAxOSAyNScvPjxyZWN0IHg9JzInIHk9JzU5JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDYyKSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTI4IDRDMzggMjAgNDYgMjYgNTQgMjhDNjIgMjYgNzAgMjAgODAgNCcvPjxwYXRoIGQ9J001NCAyOHYyMicgc3Ryb2tlLXdpZHRoPSc2Jy8+PGVsbGlwc2UgY3g9JzU0JyBjeT0nNjAnIHJ4PScxMScgcnk9JzExJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nOTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlNjaG51cjwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxNTIsNjIpJyBkPSdNMjYgNEMxMCAyIDAgMTYgOCAzMEMxMyAzNyA4IDQ2IDE5IDQ1QzI3IDQ0IDI2IDM2IDIyIDMyQzMxIDI3IDM2IDIwIDM2IDE0QzM1IDggMzIgNSAyNiA0TTI1IDEzQzE3IDEyIDE0IDIwIDE5IDI1Jy8+PHJlY3QgeD0nMicgeT0nMTE1JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDExOCkgc2NhbGUoMC42MiknPjxwYXRoIGQ9J002IDIyaDIybC00IDMwaC0xNHpNODIgMjJoMjJsLTQgMzBoLTE0eicvPjxwYXRoIGQ9J00xNyA1MkM0MCA1OCA3MCA1OCA5MyA1MicvPjwvZz48dGV4dCB4PScxMTInIHk9JzE0NicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMyc+QmVjaGVyPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1MiwxMTgpJyBkPSdNMjYgNEMxMCAyIDAgMTYgOCAzMEMxMyAzNyA4IDQ2IDE5IDQ1QzI3IDQ0IDI2IDM2IDIyIDMyQzMxIDI3IDM2IDIwIDM2IDE0QzM1IDggMzIgNSAyNiA0TTI1IDEzQzE3IDEyIDE0IDIwIDE5IDI1Jy8+PHJlY3QgeD0nMicgeT0nMTcxJyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDE3NCkgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMiAxOGw2IDQ2aDcybDYgLTQ2Jy8+PHBhdGggZD0nTTE1IDMycTEwIC03IDIwIDB0MjAgMHQyMCAwdDE4IDAnLz48cGF0aCBkPSdNMzIgNTNjMCAtNyAxMiAtMTAgMTcgLTRjNCA1IC0zIDEwIC0xMCA5Yy00IDAgLTcgLTIgLTcgLTV6TTU3IDUyYzMgLTcgMTggLTYgMTggMWMwIDcgLTE1IDggLTE4IDN6Jy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMjAyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJz5XYXNzZXI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUyLDE3NCknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48L3N2Zz4=",
+     "ratio": 1.13,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMjI2JyB3aWR0aD0nODAwJyBoZWlnaHQ9JzkwNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzInIHk9JzMnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsNikgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMCAzMGg4OE0xOCAzMHYzNE05MCAzMHYzNCcvPjxwYXRoIGQ9J004MiAxNHYxME04MiAyNGMtNCAyIC02IDYgLTQgNk03MCAxMnEtNiA2IDAgMTJNNjIgOHEtOSAxMCAwIDIwJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlRpc2NoPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Miw2KScgZmlsbD0nIzk5OScgZD0nTTI2IDRDMTAgMiAwIDE2IDggMzBDMTMgMzcgOCA0NiAxOSA0NUMyNyA0NCAyNiAzNiAyMiAzMkMzMSAyNyAzNiAyMCAzNiAxNEMzNSA4IDMyIDUgMjYgNE0yNSAxM0MxNyAxMiAxNCAyMCAxOSAyNScvPjxyZWN0IHg9JzInIHk9JzU5JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDYyKSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTI4IDRDMzggMjAgNDYgMjYgNTQgMjhDNjIgMjYgNzAgMjAgODAgNCcvPjxwYXRoIGQ9J001NCAyOHYyMicgc3Ryb2tlLXdpZHRoPSc2Jy8+PGVsbGlwc2UgY3g9JzU0JyBjeT0nNjAnIHJ4PScxMScgcnk9JzExJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nOTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlNjaG51cjwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxNTIsNjIpJyBmaWxsPScjOTk5JyBkPSdNMjYgNEMxMCAyIDAgMTYgOCAzMEMxMyAzNyA4IDQ2IDE5IDQ1QzI3IDQ0IDI2IDM2IDIyIDMyQzMxIDI3IDM2IDIwIDM2IDE0QzM1IDggMzIgNSAyNiA0TTI1IDEzQzE3IDEyIDE0IDIwIDE5IDI1Jy8+PHJlY3QgeD0nMicgeT0nMTE1JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDExOCkgc2NhbGUoMC42MiknPjxwYXRoIGQ9J002IDIyaDIybC00IDMwaC0xNHpNODIgMjJoMjJsLTQgMzBoLTE0eicvPjxwYXRoIGQ9J00xNyA1MkM0MCA1OCA3MCA1OCA5MyA1MicvPjwvZz48dGV4dCB4PScxMTInIHk9JzE0NicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMyc+QmVjaGVyPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1MiwxMTgpJyBmaWxsPScjOTk5JyBkPSdNMjYgNEMxMCAyIDAgMTYgOCAzMEMxMyAzNyA4IDQ2IDE5IDQ1QzI3IDQ0IDI2IDM2IDIyIDMyQzMxIDI3IDM2IDIwIDM2IDE0QzM1IDggMzIgNSAyNiA0TTI1IDEzQzE3IDEyIDE0IDIwIDE5IDI1Jy8+PHJlY3QgeD0nMicgeT0nMTcxJyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDE3NCkgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMiAxOGw2IDQ2aDcybDYgLTQ2Jy8+PHBhdGggZD0nTTE1IDMycTEwIC03IDIwIDB0MjAgMHQyMCAwdDE4IDAnLz48cGF0aCBkPSdNMzIgNTNjMCAtNyAxMiAtMTAgMTcgLTRjNCA1IC0zIDEwIC0xMCA5Yy00IDAgLTcgLTIgLTcgLTV6TTU3IDUyYzMgLTcgMTggLTYgMTggMWMwIDcgLTE1IDggLTE4IDN6Jy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMjAyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJz5XYXNzZXI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUyLDE3NCknIGZpbGw9JyM5OTknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48L3N2Zz4=",
+       "ratio": 1.13
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

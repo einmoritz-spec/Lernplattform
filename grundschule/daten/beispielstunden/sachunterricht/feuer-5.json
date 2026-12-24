@@ -1,0 +1,786 @@
+{
+ "thema": "sachunterricht/feuer",
+ "titel": "Span, Klotz, Kiesel: Was fängt Feuer und was nicht?",
+ "kurz": "Die Kinder vermuten, beobachten einen Lehrerversuch mit sechs Dingen und planen mit ihrem Ergebnis ein sicheres Lagerfeuer ohne Flamme.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, dass die Brennbarkeit von Stoff und Form abhängt, und daraus Sicherheitsregeln ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was leicht brennt, was schwer brennt und was gar nicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Lehrerversuch",
+     "mass": "mit Vermutung und Ergebnis",
+     "inhalt": "das Brandverhalten von sechs Dingen",
+     "op": "protokollieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern ja, schwer, nein",
+     "erw": "mit einem Grund zur eigenen Vermutung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Span und Klotz",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Form mitentscheidet, ob etwas brennt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wort „dünn“",
+     "erw": "mit dem Gedanken an die nötige Wärme"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Bildern der Flüssigkeiten",
+     "mass": "ohne etwas anzufassen",
+     "inhalt": "die Regel für brennbare Flüssigkeiten",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit „Finger weg, Erwachsene holen“",
+     "erw": "mit dem Hinweis, dass der Dampf brennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Versuchsergebnis",
+     "mass": "sicher und begründet",
+     "inhalt": "ein Lagerfeuer planen und Brennbares von einer Kerze",
+     "op": "fernhalten"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Bauen mit den Stöckchen und Sortieren der Karten",
+     "erw": "mit der Begründung, warum dünnes Holz nach unten gehört"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kiste voller Dinge",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt wortlos eine Kiste auf den Tisch, obenauf eine Streichholzschachtel. Wartet.\nVerteilt jeder Gruppe die sechs Dinge und drei Feldkarten: „Was, glaubt ihr, fängt Feuer? Sortiert. Niemand bekommt Streichhölzer.“\nFragt herum: „Warum liegt der Klotz bei euch hier?“",
+    "kinder": "Sortieren Span, Klotz, Kiesel, Zeitung, Schraube und Faden in drei Felder.\nBegründen zum Beispiel: „Der Klotz ist aus Holz, also brennt er.“ „Der Stein ist hart.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Span, 1 Holzklotz, 1 Kiesel, 1 Zeitungsstreifen, 1 Schraube, 1 Baumwollfaden in einer Schale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Felder zum Sortieren"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Kiste, 1 Streichholzschachtel (bleibt bei der Lehrkraft)"
+     }
+    ],
+    "kommentar": "Die Kinder legen sich vor dem Versuch fest. Der Klotz aus Holz wird dabei fast immer zu den brennbaren Dingen gelegt und sorgt später für Überraschung."
+   },
+   {
+    "phase": "Feuerregeln und Vermutungen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die feuerfeste Platte, die Tiegelzange und den Wassereimer: „Wozu brauche ich das?“\nBindet die eigenen Haare zurück und zeigt die Linie auf dem Boden.\nSagt: „Feuer mache nur ich, und nur mit Regeln. Schreibt jetzt für jedes Ding eure Vermutung auf.“",
+    "kinder": "Nennen Regeln: hinter der Linie bleiben, leise sein, nichts anfassen.\nSchreiben in ihr Blatt für jede Probe „ja“, „schwer“ oder „nein“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Brennbarkeit"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Erwartung"
+     },
+     {
+      "typ": "frei",
+      "name": "feuerfeste Platte, Tiegelzange, Eimer Wasser"
+     }
+    ],
+    "kommentar": "Die Regeln werden an den Geräten begründet, die vor den Kindern stehen. Die geschriebene Vermutung zwingt zum Hinschauen beim Versuch."
+   },
+   {
+    "phase": "Lehrerversuch: Probe für Probe",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Arbeitet allein am Tisch, das Fenster ist gekippt, die Kinder sitzen hinter der Linie.\nHeftet die Probenkarte an die Tafel und fragt: „Wer glaubt ja, wer schwer, wer nein?“\nHält die Probe mit der Zange über die Platte und das brennende Streichholz höchstens zehn Sekunden daran.\nReihenfolge: Kiesel, Schraube, Holzklotz, Holzspan, Zeitung, Faden. Jede heiße oder brennende Probe kommt auf die Platte.\nFragt nach jeder Probe: „Was seht ihr?“",
+    "kinder": "Zeigen mit der Hand ihre Vermutung.\nZählen leise bis zehn und beschreiben: „Der Stein bleibt wie vorher.“ „Der Klotz wird nur schwarz.“ „Der Span brennt!“\nTragen das Ergebnis neben ihre Vermutung ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Probenkarten für die Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Brennbarkeit"
+     },
+     {
+      "typ": "frei",
+      "name": "Streichhölzer, Zange, feuerfeste Platte, Wasser"
+     }
+    ],
+    "kommentar": "Gleiche Flamme, gleiche Zeit: Nur so lässt sich vergleichen. Klotz und Span liegen nebeneinander, damit der Unterschied ins Auge springt.",
+    "auftrag": [
+     "18 Minuten",
+     "Schaut zu, vermutet und notiert.",
+     "Allein, jedes Kind auf seinem Blatt",
+     "Probenkarten an der Tafel",
+     "Fertig, wenn hinter jeder Probe ein Ergebnis steht.",
+     "Vergleich mit dem Nachbarkind",
+     "Blatt „Forscherblatt“, Aufgabe 1"
+    ]
+   },
+   {
+    "phase": "Rätsel: Gleiches Holz, anderes Ergebnis",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt Span und angeschwärzten Klotz nebeneinander: „Beide sind aus Holz. Warum brennt beim Streichholz nur einer?“\nGibt 4 Minuten zu zweit.\nSammelt und hält fest: „Ob etwas brennt, hängt vom Stoff ab und von der Form. Der dünne Span wird durch ein Streichholz schnell heiß genug, der Klotz nicht.“\nFragt: „Und bei mehr Wärme?“",
+    "kinder": "Besprechen und vermuten: „Der Span ist dünn.“ „Beim Klotz muss die ganze Mitte heiß werden.“\nSagen: „Mit ganz viel Feuer brennt auch der Klotz.“\nSchreiben ihre Erklärung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Brennbarkeit"
+     }
+    ],
+    "kommentar": "Die Kinder müssen Stoff und Form trennen. Dass der Klotz mit mehr Wärme brennt, verhindert den falschen Merksatz, dicke Stücke brennten nie.",
+    "auftrag": [
+     "12 Minuten",
+     "Erklärt, warum der Span brennt und der Klotz nicht.",
+     "Zu zweit",
+     "Die beiden Proben vor euch, Wörter dünn, dick, Wärme",
+     "Fertig, wenn ein Satz mit „weil“ dasteht.",
+     "Zwei Paare lesen vor, die Klasse prüft den Grund.",
+     "Blatt „Forscherblatt“, Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2 mit dem Satzanfang „Der Span brennt, weil er … ist.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich erklären, was passieren muss, damit auch der Klotz brennt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Brennt oder brennt nicht?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Dinge aus: „Backstein!“ „Stroh!“ „Eimer aus Metall!“ „Zeitung!“ „Schere!“ „Holzspäne!“\nBei „brennt nicht“ bleiben alle steif wie ein Stein, bei „brennt leicht“ flackern die Arme.",
+    "kinder": "Bewegen sich wie Flammen oder stehen still wie Steine und rufen die Antwort.",
+    "medien": [],
+    "kommentar": "Die Pause übt die Einordnung an neuen Dingen und lockert nach dem langen Zuschauen."
+   },
+   {
+    "phase": "Flüssigkeiten: nur als Bild",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lehrervortrag",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die drei Bilder und fragt: „Welche davon brennt?“\nErklärt: „Wasser brennt nie, auch warm nicht. Bei brennbaren Flüssigkeiten brennt der Dampf darüber. Benzin gibt schon kalt genug Dampf ab. Diesel erst, wenn man ihn erwärmt.“\nSagt deutlich: „Solche Flaschen und Kanister rührt ihr nie an. Ihr holt einen Erwachsenen.“",
+    "kinder": "Vermuten und staunen: „Der Dampf brennt?“\nWiederholen die Regel: „Finger weg, Erwachsene holen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Flüssigkeiten nur als Bild"
+     }
+    ],
+    "kommentar": "Flüssigkeiten gehören zur Frage, was brennt, sind aber für Versuche zu gefährlich. Die Regel steht am Ende, weil sie das Wichtigste für den Alltag ist."
+   },
+   {
+    "phase": "Lagerfeuer planen und trocken legen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Tablett mit Steinen, dünnen und dicken Stöckchen und einem Becher als „Wassereimer“: „Baut ein Lagerfeuer, das sicher ist und gut anbrennt. Gezündet wird nicht.“\nFragt an den Tabletts: „Was liegt innen unten? Warum?“ „Was fehlt noch zur Sicherheit?“\nSagt am Ende: „Ein echtes Lagerfeuer machen nur Erwachsene, an einem erlaubten Platz. Am Schluss löschen sie die Glut.“",
+    "kinder": "Legen den Steinring, schichten dünne Stöckchen innen unten und dicke außen und stellen den Becher daneben.\nBegründen: „Erst brennt das Dünne, das macht so viel Wärme, dass das Dicke anfängt.“\nZeichnen ihr Lagerfeuer ins Blatt und beschriften.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Tablett, 10 bis 12 Steine, dünne Zweige, 4 dicke Stöcke, 1 Becher"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Brennbarkeit"
+     }
+    ],
+    "kommentar": "Die Erklärung aus dem Versuch wird beim Bauen angewendet. Ohne Feuer kann jedes Kind handeln.",
+    "auftrag": [
+     "18 Minuten",
+     "Baut, begründet und zeichnet euer Lagerfeuer.",
+     "In der Vierergruppe: Steine legen, Dünnes schichten, Dickes legen, Wasser holen",
+     "Tafelbild, Ergebnis des Versuchs",
+     "Fertig, wenn Ring, Holz und Wasser liegen und die Zeichnung beschriftet ist.",
+     "Eine Nachbargruppe prüft Ring, Lage des dünnen Holzes und Wasser.",
+     "Trockenes Lagerfeuer, Blatt Aufgaben 3 und 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe legt Ring, Holz und Becher und beschriftet die Zeichnung mit den Wörtern vom Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 4: begründen, warum man ein Lagerfeuer nicht mit einem dicken Scheit anzünden kann."
+     }
+    ]
+   },
+   {
+    "phase": "Zimmer-Check: Was gehört nicht zur Kerze?",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt je Paar die Zimmer-Karten: „Stellt euch in der Tischmitte eine brennende Kerze vor. Was darf daneben liegen, was muss weg? Sortiert.“\nFragt danach: „Warum muss der Vorhang weg und der Teller nicht?“",
+    "kinder": "Sortieren die neun Karten in „weg“ und „kann bleiben“.\nBegründen: „Stroh brennt ganz schnell.“ „Porzellan brennt nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zimmer-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Erwartung"
+     }
+    ],
+    "kommentar": "Die Kinder übertragen die Ordnung vom Versuch auf den eigenen Alltag mit Kerzen.",
+    "auftrag": [
+     "8 Minuten",
+     "Sortiert die Karten: weg oder kann bleiben.",
+     "Zu zweit",
+     "Tafelbild",
+     "Fertig, wenn alle Karten liegen.",
+     "Mit der Tafel vergleichen",
+     "Zimmer-Karten"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was weiß ich jetzt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt den Klotz vom Anfang hin und zeigt die erste Gruppensortierung: „Wohin würdet ihr ihn jetzt legen? Warum?“\nFragt: „Was sagst du einem Kind, das ein dickes Stück Holz für das Lagerfeuer holt?“\nBeendet mit: „Ein Streichholz macht ihr nur an, wenn ein Erwachsener dabei ist.“",
+    "kinder": "Legen neu: „Er brennt schwer.“\nAntworten: „Nimm erst dünne Zweige.“\nZeigen mit dem Daumen, wie sicher sie sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Holzklotz, Sortierung einer Gruppe"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen ihre erste Meinung und geben das Gelernte als Rat weiter."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was wäre mit Holzwolle?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Zeigt eine Handvoll Holzwolle in einem Glas mit Deckel: „Das ist auch Holz. Was passiert, wenn man sie anzündet? Vergleicht mit Klotz und Span.“\nÖffnet das Glas nicht und zündet nichts an.",
+   "kinder": "Vermuten: „Sie ist noch dünner als der Span, also brennt sie sehr leicht.“\nOrdnen Klotz, Span und Holzwolle nach „brennt leichter“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Glas mit Holzwolle"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Zimmer-Check schnell geht. Die Kinder übertragen den Gedanken der Form auf ein drittes Beispiel. Das Stundenziel ist auch ohne diese Frage erreicht."
+  },
+  "material": "Für den Versuch: feuerfeste Platte, Tiegelzange, Streichholzschachtel, Eimer Wasser, Klebeband für die Linie\nJe Probe 2 Stück für die Lehrkraft: Kieselstein, Stahlschraube, Holzklotz (etwa 3 × 3 × 6 cm), dünner Holzspan, Zeitungsstreifen (2 × 10 cm), Baumwollfaden\n6 Probenschalen für die Gruppen mit denselben Dingen, 6 Tabletts mit Steinen, dünnen Zweigen und dicken Stöcken, 6 Becher\n1 Glas mit Holzwolle (Reserve), 24 Blätter b1",
+  "notizen": "Plan B\n– Feuer nicht erlaubt oder Rauchmelder im Raum: Versuch im Freien bei Windstille oder mit Fotos der vorbereiteten Proben vorher und nachher.\nErwartete Ergebnisse\n– Kiesel und Schraube brennen nicht. Span, Zeitung und Faden brennen, der Klotz wird nur schwarz.\nSicherheit\n– Nur die Lehrkraft zündet. Kinder hinter der Linie, lange Haare gebunden, Löschwasser bereit.\n– Keine Stahlwolle, kein Kunststoff, keine Flüssigkeiten außer Wasser. Schraube und Stein werden heiß: nur mit der Zange.\n– Brennende Reste auf die Platte, danach ins Wasser.\nOrganisation\n– Kinder mit Angst vor Feuer dürfen weiter hinten sitzen.",
+  "sachanalyse": "Stoff und Form\n– Das Brandverhalten ist keine reine Stoffeigenschaft: Ein Holzklotz wird von einer Flamme zunächst nur geschwärzt, als Holzwolle lässt sich Holz leicht entzünden [[dguv205]]\n– Ein dicker Holzklotz lässt sich mit einem Streichholz nicht anzünden, Späne oder ein dünner Stab schon, ein Kieselstein gar nicht [[lfr 41–42]]\n– Der Klotz brennt erst, wenn genügend Wärme zur Verfügung gestellt wird [[lfr 41–42]]\nWas ein Feuer braucht\n– Es braucht einen brennbaren Stoff, Sauerstoff und eine Zündquelle mit ausreichender Energie [[dguv205]]\n– Fehlt eine der drei Voraussetzungen, erlischt das Feuer oder kann gar nicht entstehen [[lfr 57–58]]\nFlüssigkeiten\n– Bei brennbaren Flüssigkeiten brennen nur die Dämpfe, Diesel muss dafür erst erwärmt werden [[lfr 59]]\n– Aus Benzin entstehen schon unbemerkt Dämpfe, sie breiten sich unsichtbar am Boden aus und können sich an einer Zündquelle entzünden [[suvabrenn]]\nSicherheit\n– Versuche brauchen eine feuerfeste Unterlage, Löschmittel, eine Zange und zusammengebundene Haare [[lfr 41]]\n– Ein sicheres Lagerfeuer ist mit Steinen umrandet, trockenes Holz liegt in der Mitte und ein Eimer Wasser steht bereit [[lfr 46–47]]\n– Am Ende wird die Glut gelöscht, damit sich nachts nichts neu entzündet [[lfr 69]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kerzen und Lagerfeuer aus dem Alltag und haben Regeln für Versuche schon einmal gehört. Sie können kurze Sätze mit „weil“ schreiben und eine Tabelle ausfüllen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Vermutungen aufschreiben und mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Regeln bei Versuchen einhalten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Stoffe wie Holz, Stein und Papier benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles aus Holz brennt sofort."
+    },
+    {
+     "t": "Stein und Metall brennen, wenn das Feuer nur lange genug daran ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfang und Wortspeicher für die Erklärung",
+     "art": "diff"
+    },
+    {
+     "t": "Begründung zum Lagerfeuer für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter leicht, schwer, nicht brennbar an echten Dingen verwenden",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuch vorher mit den gleichen Proben ausprobieren und die Erlaubnis klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Lehrerversuch mit Vermutung und Ergebnis das Brandverhalten von sechs Dingen protokollieren.",
+   "Der Schüler kann am Beispiel von Span und Klotz mit einem „weil“-Satz erklären, warum die Form mitentscheidet, ob etwas brennt.",
+   "Der Schüler kann an den Bildern der Flüssigkeiten ohne etwas anzufassen die Regel für brennbare Flüssigkeiten nennen.",
+   "Der Schüler kann mit dem Versuchsergebnis sicher und begründet ein Lagerfeuer planen und Brennbares von einer Kerze fernhalten."
+  ],
+  "vorher": [
+   {
+    "t": "Mit Schulleitung und Hausmeister klären, ob im Raum mit Streichhölzern gearbeitet werden darf und wo Rauchmelder hängen",
+    "tage": 14
+   },
+   {
+    "t": "Alle sechs Proben ausprobieren: Der Klotz darf nach zehn Sekunden Streichholz nicht brennen, Span und Faden müssen anbrennen. Sonst Stücke ändern.",
+    "tage": 5
+   },
+   {
+    "t": "Probenschalen und Lagerfeuer-Tabletts für sechs Gruppen richten",
+    "tage": 1
+   },
+   {
+    "t": "Feldkarten, Zimmer-Karten und Probenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Linie kleben, Wassereimer füllen, Fenster prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Felder zum Sortieren",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "brennt leicht",
+      "r": ""
+     },
+     {
+      "v": "brennt schwer",
+      "r": ""
+     },
+     {
+      "v": "brennt nicht",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Probenkarten für die Tafel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Holzspan",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46l44-30 4 6-44 30z'/><path d='M18 42l28-19'/></svg>"
+     },
+     {
+      "v": "Holzklotz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 22h32v34H10z M10 22l12-12h32L42 22 M54 10v34L42 56'/><path d='M18 32v14M30 30v18'/></svg>"
+     },
+     {
+      "v": "Kieselstein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 40c0-14 16-24 30-20s18 18 8 28-38 8-38-8z'/><path d='M20 34c4-6 10-8 16-7'/></svg>"
+     },
+     {
+      "v": "Zeitung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 10h44v44H10z'/><path d='M16 18h32M16 28h14M16 34h14M16 40h14M16 46h14M36 28h12v18H36z'/></svg>"
+     },
+     {
+      "v": "Schraube",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M18 8h28v10H18z M26 18h12v30l-6 10-6-10z M26 26l12 4M26 34l12 4M26 42l12 4'/></svg>"
+     },
+     {
+      "v": "Baumwollfaden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44c10-30 20 20 30-4s10-30 22-18'/><circle cx='6' cy='44' r='3' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Flüssigkeiten nur als Bild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6C22 22 14 32 14 42a18 18 0 0036 0C50 32 42 22 32 6z'/></svg>"
+     },
+     {
+      "v": "Diesel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 16h26l10 10v32H14z'/><path d='M20 16V8h14v8M22 28h14'/><text x='32' y='50' font-size='18' text-anchor='middle' fill='black' stroke='none'>D</text></svg>"
+     },
+     {
+      "v": "Benzin",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 16h26l10 10v32H14z'/><path d='M20 16V8h14v8M22 28h14'/><text x='32' y='50' font-size='18' text-anchor='middle' fill='black' stroke='none'>B</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zimmer-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Vorhang",
+      "r": ""
+     },
+     {
+      "v": "Zeitung",
+      "r": ""
+     },
+     {
+      "v": "Strohstern",
+      "r": ""
+     },
+     {
+      "v": "Papiertüte",
+      "r": ""
+     },
+     {
+      "v": "lange Haare",
+      "r": ""
+     },
+     {
+      "v": "Stoffkissen",
+      "r": ""
+     },
+     {
+      "v": "Steinplatte",
+      "r": ""
+     },
+     {
+      "v": "Porzellanteller",
+      "r": ""
+     },
+     {
+      "v": "Glas Wasser",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Erwartung",
+    "art": "text",
+    "text": "Was fängt Feuer?\n\nUnsere Feuerregeln\nNur die Lehrkraft zündet an.\nWir bleiben hinter der Linie.\nLange Haare sind gebunden.\nDer Wassereimer steht bereit.\n\nErgebnis\nbrennt leicht: Zeitung, Holzspan, Baumwollfaden\nbrennt schwer: Holzklotz\nbrennt nicht: Kieselstein, Schraube\n\nOb etwas brennt, hängt vom Stoff ab und von der Form.\n\nFlaschen und Kanister: Finger weg, Erwachsene holen.\n\nZimmer-Check\nweg von der Kerze: Vorhang, Zeitung, Strohstern, Papiertüte, lange Haare, Stoffkissen\nkann bleiben: Steinplatte, Porzellanteller, Glas Wasser"
+   }
+  ],
+  "dida": {
+   "exemplar": "Span und Klotz zeigen an einem vertrauten Stoff, dass Eigenschaften nicht allein am Material hängen, sondern auch an der Form. Dasselbe gilt für Papierschnipsel und Buch, Stroh und Balken oder Mehlstaub und Korn.",
+   "gegenwart": "Kerzen im Advent, Grillen und Lagerfeuer kennen die Kinder. Sie wissen, dass Holz brennt, und haben oft erlebt, dass Erwachsene erst mit kleinen Spänen anfangen, ohne nach dem Grund zu fragen.",
+   "zukunft": "Aus der Erklärung folgt später das Verbrennungsdreieck und das Löschen: Wärme und Stoff entscheiden, ob ein Feuer entsteht und wie schnell es wächst. Auch Brandgefahren im Haushalt lassen sich damit einschätzen.",
+   "struktur": "Ob etwas brennt, hängt vom Stoff, von seiner Form und von der zugeführten Wärme ab. Dünnes wird durch eine kleine Flamme rasch heiß, Dickes braucht viel Wärme. Stein und Stahlschraube brennen beim Streichholz nicht.",
+   "zugang": "Die Kinder sortieren echte Dinge und legen sich fest. Die Flamme der Lehrkraft prüft die Vermutungen der Klasse. Das Lagerfeuer gibt dem Ergebnis einen Zweck, den alle kennen.",
+   "bildung": "Die Kinder erfahren, dass man durch gleiche Bedingungen Antworten findet, die man vorher nicht erraten kann, und dass Wissen über Feuer vor Gefahren schützt. Sie erleben sich als Menschen, die Feuer beurteilen, ohne es selbst zu entzünden.",
+   "reduktion": "Ausgewählt sind sechs feste Dinge und eine kurze Bildbetrachtung zu Flüssigkeiten. Zündtemperaturen in Grad, Brandklassen und das Löschen bleiben weg. „Die Schraube brennt nicht“ gilt für ein Streichholz; feine Stahlwolle könnte brennen, deshalb steht im Unterricht immer die Form mit dabei.",
+   "lernaufgabe": "„Findet heraus, was Feuer fängt, erklärt Span und Klotz und baut danach ein Lagerfeuer, das sicher ist und gut anbrennt.“ Der gleiche Stoff mit verschiedenem Ergebnis stellt eine echte Frage, die erst die Form beantwortet. Das Lagerfeuer verlangt, die Antwort anzuwenden.",
+   "methodik": "Die Lehrkraft führt den Versuch allein durch, weil so Sicherheit und Vergleich gewährleistet sind. Die Vermutung steht vorher im Blatt, damit sie nicht nachträglich angepasst wird. Das trockene Legen ersetzt das Zünden und lässt trotzdem jede Hand handeln.",
+   "diff": "Alle vermuten, beobachten, bauen und sortieren. Basis erklärt mit einem Satzanfang und zeichnet das Lagerfeuer mit Wortvorgaben. Erweitert begründet mit der nötigen Wärme und löst die Sternaufgabe. Die Lehrkraft gibt den Satzanfang an Kinder, die nach zwei Minuten noch nichts geschrieben haben.",
+   "schwierig": "Die Zeitung brennt schnell und erschreckt: nur kurze Streifen nehmen und sofort auf die Platte legen. Kinder sagen „Holz brennt nicht“: auf den Span zeigen und fragen, was bei beiden gleich und was verschieden ist. Ein Kind will selbst zünden: ruhig auf die Regel verweisen.",
+   "momente": "Beim Sortieren: Argumentiert die Gruppe mit dem Stoff oder auch mit der Form? Beim Rätsel: Taucht „dünn“ oder „Wärme“ im Satz auf? Beim Lagerfeuer: Liegt das dünne Holz innen unten, und können die Kinder sagen, warum?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt Brennbarkeit",
+   "s": {
+    "titel": "Forscherblatt: Was fängt Feuer?",
+    "klasse": "3",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Vermute vorher und schreibe nachher auf, was passiert ist. Wähle: ja, schwer oder nein.",
+     "loesung": "Kieselstein nein, Schraube nein, Holzklotz schwer, Holzspan ja, Zeitung ja, Baumwollfaden ja.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Probe",
+       "Meine Vermutung",
+       "Das ist passiert"
+      ],
+      [
+       "Kieselstein",
+       "",
+       ""
+      ],
+      [
+       "Schraube",
+       "",
+       ""
+      ],
+      [
+       "Holzklotz",
+       "",
+       ""
+      ],
+      [
+       "Holzspan",
+       "",
+       ""
+      ],
+      [
+       "Zeitung",
+       "",
+       ""
+      ],
+      [
+       "Baumwollfaden",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Span und Klotz sind aus Holz. Warum brennt beim Streichholz nur der Span? Schreibe mit „weil“.",
+     "loesung": "Der Span brennt, weil er dünn ist. Ein Streichholz macht ihn schnell heiß genug.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Zeichne dein Lagerfeuer. Beschrifte: Steine, dünnes Holz, dickes Holz, Wasser.",
+     "loesung": "Steinring, dünnes Holz innen unten, dickes Holz außen, Wassereimer daneben.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 110,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Warum zündet man ein Lagerfeuer nicht mit einem dicken Scheit an?",
+     "loesung": "Ein Streichholz gibt zu wenig Wärme. Erst das dünne Holz brennt und macht so viel Wärme, dass auch das dicke Holz anfängt.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

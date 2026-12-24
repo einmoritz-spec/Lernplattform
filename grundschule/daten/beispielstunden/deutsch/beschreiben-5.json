@@ -1,0 +1,815 @@
+{
+ "thema": "deutsch/beschreiben",
+ "titel": "Abholen am Bahnhof: Findest du Frau Winter auch im anderen Mantel?",
+ "kurz": "Die Kinder beschreiben eine gezeichnete Frau für einen Abholzettel, lassen sie suchen und überarbeiten, wenn sie sich umzieht.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine gezeichnete Person im Präsens sachlich vom Gesamteindruck zu den Einzelheiten beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "sprachliche Mittel gezielt verwenden (zur Spannung, Beschreibung, Wirkung)"
+   }
+  },
+  "grobziel2": "Merkmale der Personenbeschreibung benennen und an eigenen Zetteln prüfen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
+   }
+  },
+  "kinderziel": "Heute beschreibe ich eine Person so, dass man sie sicher findet, auch wenn sie sich umzieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den acht gezeichneten Figuren",
+     "mass": "nach Größe, Haaren, Gesicht, Kleidung und Gepäck",
+     "inhalt": "Merkmale",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten in drei Spalten",
+     "erw": "und Wörter mit Meinung von sichtbaren Merkmalen trennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Abholzettel",
+     "mass": "im Präsens vom Gesamteindruck zu den Einzelheiten",
+     "inhalt": "eine gezeichnete Person",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "in vier Sätzen mit Wortkarten und Satzanfängen",
+     "erw": "in einem Gesamtsatz und Einzelheiten von oben nach unten mit einem Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Zettel eines Partnerkinds",
+     "mass": "durch Vergleichen aller Plakate",
+     "inhalt": "die passende Figur",
+     "op": "finden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Abhaken jedes Merkmals auf dem Zettel",
+     "erw": "mit einem Hinweis, welcher Satz zwei Figuren zulässt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Umziehen der Figuren",
+     "mass": "mit einem Grund",
+     "inhalt": "den eigenen Zettel",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch Streichen und einen neuen Satz",
+     "erw": "durch Streichen und eine Begründung, welches Merkmal am sichersten ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Wen sollen wir abholen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die acht Plakate an der Wand und erzählt: „Frau Winter kommt heute mit dem Zug zu unserem Schulfest. Herr Kaya holt sie ab. Er hat sie noch nie gesehen.“\nSpielt Herrn Kaya: „Am Telefon sagt jemand: Hol die nette Frau ab. Welche Figur ist das?“\nLässt zwei Kinder tippen, dann: „Warum klappt das nicht?“\nSchreibt das Ziel an: „Ich beschreibe eine Person so, dass man sie sicher findet, auch wenn sie sich umzieht.“",
+    "kinder": "Schauen die Figuren an und zeigen auf verschiedene: „Die!“ „Nein, die ist auch nett.“\nSagen: „Nett sieht man nicht.“ „Man muss sagen, was sie anhat.“\nNennen erste Merkmale: Brille, Koffer, Locken.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Plakate Runde 1",
+      "ref": "k1"
+     },
+     {
+      "typ": "karten",
+      "name": "Erzähltext",
+      "ref": "k6"
+     }
+    ],
+    "kommentar": "Die Suche scheitert an einem Wort der Meinung. Die Kinder merken selbst, dass ein Abholzettel Sichtbares braucht.",
+    "kommentarAp": "Die Geschichte mit erfundenen Personen gibt allen dasselbe Ziel. Niemand wird selbst beschrieben."
+   },
+   {
+    "phase": "Verstehensphase 1: Was zählt?",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Schreibt zu zweit auf, woran man die Figuren unterscheiden kann.“\nSammelt an der Tafel und ordnet in Spalten: Größe, Haare, Gesicht, Kleidung, Gepäck.\nSchreibt „nett“ und „komisch“ dazu: „Gehören die in eine Spalte?“ Streicht sie durch.\nFragt: „Wohin schaut ihr zuerst: auf das Ganze oder auf das Gesicht?“ Hält fest: erst Gesamteindruck, dann Einzelheiten.\nBittet: „Sagt jeden Satz in der Gegenwart: Sie hat …“",
+    "kinder": "Notieren zu zweit Stichwörter wie „Locken“, „gestreift“, „Koffer“, „klein“.\nOrdnen die Wörter einer Spalte zu und streichen „nett“: „Das ist eine Meinung.“\nSchlagen vor: „Zuerst: Sie ist groß. Dann die Haare.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Tafelbild",
+      "ref": "k7"
+     }
+    ],
+    "kommentar": "Die Spalten sind später die Gliederung des Zettels. Das Streichen trennt Beobachtung von Meinung.",
+    "kommentarAp": "Zu zweit wagen auch zurückhaltende Kinder einen Vorschlag, die Tafel würdigt jeden Beitrag."
+   },
+   {
+    "phase": "Erarbeitungsphase: Der geheime Abholzettel",
+    "min": 18,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt die Blätter aus und gibt jedem Kind verdeckt eine Geheimkarte mit Nummer. Banknachbarn erhalten verschiedene Nummern.\nSagt: „Das ist deine Frau Winter. Beschreibe sie so, dass dein Partnerkind das richtige Plakat findet. Die Nummer bleibt geheim.“\nSagt: „Nicht die Nummer in den Satz!“\nGeht herum und fragt: „Gibt es noch eine Figur, auf die das passt?“",
+    "kinder": "Schauen ihre Karte an und legen sie verdeckt ab.\nSchreiben den Zettel: erst der Gesamteindruck, dann Haare, Gesicht, Kleidung, Gepäck.\nVergleichen heimlich mit den Plakaten, ob der Satz nur auf eine Figur passt, und ergänzen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Abholzettel (Basis)",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "name": "Abholzettel (Erweitert)",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "name": "Geheimkarten (drei weitere Plakatsätze)",
+      "ref": "k1"
+     },
+     {
+      "typ": "karten",
+      "name": "Wortkarten für die Basis",
+      "ref": "k4"
+     }
+    ],
+    "kommentar": "Die Frage nach einer zweiten passenden Figur macht Genauigkeit zur Sache, nicht zur Schreibregel.",
+    "kommentarAp": "Die Geheimnummer schafft Spannung. Jedes Kind arbeitet im eigenen Tempo.",
+    "auftrag": [
+     "18 Minuten",
+     "Beschreibe deine Frau Winter genau und sachlich.",
+     "Allein",
+     "Wortkarten, Tafelspalten, Plakate",
+     "Fertig, wenn nur eine Figur passt und du alle Sätze in der Gegenwart hast.",
+     "Mit der Suche durch das Partnerkind",
+     "Abholzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt vier Sätze mit den Wortkarten und den Satzanfängen auf dem Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt einen Gesamtsatz, dann Einzelheiten von oben nach unten mit einem Vergleich mit „wie“."
+     }
+    ]
+   },
+   {
+    "phase": "Erprobungsphase 1: In der Bahnhofshalle",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt vorher die zwei Plakatsätze in zwei Ecken. Sagt: „Tauscht die Zettel. Geht leise zur Halle. Sucht die Figur und schreibt die Nummer unten auf den Zettel.“\nSagt: „Passen zwei, schreibt beide Nummern.“\nHält am Ende kurz an: „Wer hat sofort gefunden? Wer hatte zwei?“",
+    "kinder": "Tauschen die Zettel, gehen zur Halle und suchen.\nSchreiben die Nummer auf und gehen zurück.\nVergleichen mit der Geheimkarte: „Stimmt!“ oder „Du hast nichts von der Brille geschrieben.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Plakate Runde 1",
+      "ref": "k1"
+     }
+    ],
+    "kommentar": "Ein echter Sucher zeigt, was fehlt. Die Rückmeldung kommt aus der Sache, nicht aus einer Note.",
+    "kommentarAp": "Das Gehen nach dem Schreiben bringt Bewegung. Zwei Hallen verhindern Gedränge.",
+    "auftrag": [
+     "10 Minuten",
+     "Finde mit dem Zettel die richtige Figur.",
+     "Zu zweit mit dem Partnerkind",
+     "Halle mit Plakaten",
+     "Fertig, wenn Nummer oder Nummern auf dem Zettel stehen.",
+     "Geheimkarte des Partnerkinds",
+     "Abholzettel"
+    ]
+   },
+   {
+    "phase": "Erprobungsphase 2: Frau Winter zieht sich um",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Beobachten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt alle die Augen schließen oder umdrehen und tauscht in jeder Halle die Plakate gegen die neuen mit Buchstaben.\nSagt: „Die Reise war lang. Frau Winter hat sich umgezogen. Findet sie wieder mit demselben Zettel.“\nLässt den Buchstaben neben die Nummer schreiben und am Schlüssel bei der Auskunft prüfen. Jede Halle hat ihren eigenen Auskunftstisch.\nSagt: „Gebt die Zettel an euer Partnerkind zurück.“",
+    "kinder": "Suchen mit dem Zettel und stutzen: „Jetzt ist der Koffer weg!“\nEntscheiden sich für einen Buchstaben oder schreiben „nicht zu finden“.\nPrüfen am Auskunftstisch, ob der Buchstabe zur Nummer passt.\nGeben die Zettel zurück.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Plakate Runde 2",
+      "ref": "k2"
+     },
+     {
+      "typ": "karten",
+      "name": "Schlüssel für die Auskunft",
+      "ref": "k5"
+     }
+    ],
+    "kommentar": "Die Umzieh-Runde stellt die Frage, welche Merkmale bleiben. Die Kinder erleben sie, bevor sie sie benennen.",
+    "kommentarAp": "Das Überraschungsmoment hält alle dabei. Wer die Figur nicht findet, ist nicht schuld: Die Kleidung hat sich geändert."
+   },
+   {
+    "phase": "Anschlussphase: Was bleibt, was geht?",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Welche Sätze auf eurem Zettel haben in Runde zwei noch gestimmt?“\nZeigt an einem Beispielzettel: Unterstreichen, was bleibt, streichen, was nicht mehr stimmt.\nLässt überarbeiten und dann mit dem Partnerkind lesen: „Ist deine Frau Winter jetzt auch umgezogen zu finden?“",
+    "kinder": "Unterstreichen: „Groß, kurze Haare, Brille.“\nStreichen: „Koffer, gestreifter Mantel.“\nErgänzen einen Satz über ein bleibendes Merkmal und lesen ihn dem Partnerkind vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Abholzettel (Basis)",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "name": "Abholzettel (Erweitert)",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "name": "Plakate Runde 2",
+      "ref": "k2"
+     }
+    ],
+    "kommentar": "Erst jetzt wird aus dem Erleben die Regel: Bleibende Merkmale machen eine Beschreibung verlässlich.",
+    "kommentarAp": "Gestrichenes bleibt lesbar stehen. Überarbeiten ist Fortschritt, kein Fehler.",
+    "auftrag": [
+     "17 Minuten",
+     "Überarbeite deinen Zettel für die umgezogene Frau Winter.",
+     "Allein, dann zu zweit",
+     "Plakate Runde 2, Tafelspalten",
+     "Fertig, wenn jeder gebliebene Satz noch stimmt und ein neuer dazukommt.",
+     "Partnerkind liest und sucht",
+     "Abholzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Unterstreicht Gebliebenes, streicht den Rest und schreibt einen neuen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Streicht, ergänzt und schreibt, welches Merkmal am sichersten hilft und warum."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welche Merkmale tragen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Legt drei Kärtchen aus: „bleibt“, „ändert sich“, „kommt drauf an“. Liest Merkmale vor, die Kinder ordnen sie zu.\nFragt: „Haare: Kann man sie ändern? Brille: Kann man sie absetzen?“\nFragt: „Was würde Herr Kaya von eurem Zettel als Erstes lesen?“\nHält fest: „Ein guter Abholzettel nennt zuerst, was sich nicht schnell ändert.“ Regel: Wir beschreiben keine Kinder, um über sie zu lachen.\nZielscheibe: „Mein Zettel führt sicher zur richtigen Person.“",
+    "kinder": "Ordnen: „Größe bleibt, Koffer ändert sich, Haare: kommt drauf an.“\nAntworten: „Haare kann man schneiden, aber nicht auf der Fahrt.“\nLesen freiwillig einen Satz vor und kleben ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Schilder für die Reflexion",
+      "ref": "k8"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die dritte Spalte „kommt drauf an“ lässt ehrliche Grenzen zu: Kein Merkmal ist für immer sicher.",
+    "kommentarAp": "Die Regel schützt vor dem Umlenken auf Mitschülerinnen und Mitschüler."
+   }
+  ],
+  "material": "24 Blätter (Basis oder Erweitert), 2 Sätze Plakate für jede Runde, 3 Sätze Plakate als 24 Geheimkarten (je Figur 3), 6 Tüten Wortkarten, Magnete oder Klebestreifen, Zeichenpapier, Klebepunkte für die Zielscheibe, 2 Tische als „Auskunft“ mit je einem Schlüssel",
+  "notizen": "Plan B\n– Zu wenig Platz: Jede Tischgruppe bekommt die Plakate als kleine Karten und sucht am Tisch.\n– Unruhe beim Umziehen: Ein Tuch hängt vor der Halle, bis die neuen Plakate hängen.\n– Figur nicht zu finden: Der Sucher nennt, welcher Satz zwei Figuren zulässt.\nErwartete Ergebnisse\n– Runde 1: Jede Figur ist mit Größe, Haaren und Brille oder Leberfleck eindeutig.\n– Runde 2: Größe, Haare, Brille und Leberfleck tragen; Mantel und Gepäck täuschen, weil sie jetzt bei einer anderen Person sind.\nOrganisation\n– Plakate der beiden Runden getrennt stapeln, Nummern und Buchstaben mit dem Schlüssel prüfen.\nSicherheit\n– Beim Gehen Ranzen an die Seite. Die Regel: Figuren werden beschrieben, keine Menschen aus der Klasse.",
+  "sachanalyse": "Die Beschreibung\n– Eine Beschreibung stellt zum Beispiel eine Person vor, möglichst ohne persönliche Wertung [[lfbbes]]\n– Beschreibungen stehen im Präsens [[lfbbes]]\n– Die Sprache ist sachlich und der Aufbau klar gegliedert [[lfbbes]]\n– Zuerst kommt der Gesamteindruck, dann die Einzelheiten [[lfbbes]]\n– Adjektive und Vergleiche machen die Beschreibung anschaulich [[lfbbes]]\nPersonen beschreiben\n– Eine Personenbeschreibung soll die äußeren, sichtbaren Merkmale nennen, damit man die Person erkennen oder wiedererkennen kann [[dudauf]]\n– Eine mögliche Reihenfolge führt von oben nach unten, vom Kopf zur Kleidung [[lfbbes]]\nSchreiben in der Schule\n– Beschreiben gehört zur Schreibfunktion Darstellen, die Personenbeschreibung ist eine der Textsorten [[lpdlsa26 18]]\n– Vor dem Schreiben helfen eine Wortsammlung und die Klärung des Schreibziels [[lpdlsa26 18]]",
+  "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze im Präsens und kennen Adjektive für Größe, Farbe und Form. Sie haben schon Gegenstände beschrieben und arbeiten zu zweit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mehrere kurze Sätze in der Gegenwart schreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Adjektive für Größe und Form nutzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind Zettel tauschen und suchen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine gute Beschreibung sagt, ob jemand nett oder hübsch ist."
+    },
+    {
+     "t": "Die Kleidung ist das beste Erkennungszeichen."
+    },
+    {
+     "t": "Je mehr ich schreibe, desto besser findet man die Person."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten und Satzanfänge für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleich und Begründung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Spalten an der Tafel als Wortschatz für alle",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei Plakatsätze je Runde in verschiedenen Ecken",
+     "art": "material"
+    },
+    {
+     "t": "Plakate beider Runden vorher sortieren und nummerieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Runde 1 fünfmal drucken (zwei Sätze Plakate, drei Sätze als Geheimkarten), Runde 2 zweimal (Karten groß, zwei je Seite) und getrennt stapeln; die Plakatseiten auf A3 vergrößern, damit Leberfleck und Brille gut zu sehen sind",
+    "tage": 2
+   },
+   {
+    "t": "Geheimkarten auseinanderschneiden, Wortkarten drucken und schneiden, je Basiskind eine Tüte packen",
+    "tage": 1
+   },
+   {
+    "t": "Schlüssel zweimal drucken, zwei Ecken als Halle festlegen, Runde 1 aufhängen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Plakate Runde 1 (auch als Geheimkarten)",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(0 8) scale(1.0)'><path d='M66 72C62 28 138 28 134 72L138 128H62Z' fill='dimgray'/><rect x='42' y='112' width='34' height='68' rx='12' fill='white'/><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M86 124h0M114 124h0M100 142h0M80 158h0M120 158h0M100 176h0M78 196h0M122 196h0M100 206h0' stroke-width='10'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M71 62C76 34 124 34 129 62C112 48 88 48 71 62Z' fill='dimgray'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>1</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(0 8) scale(1.0)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M69 68C66 30 134 30 131 68C122 48 78 48 69 68Z' fill='dimgray'/><path d='M78 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M102 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 70h4M78 68l-8-2M122 68l8-2'/><rect x='146' y='226' width='44' height='62' rx='6' fill='white'/><path d='M158 226V186H176V226M148 186H176'/><path d='M156 292h0M180 292h0' stroke-width='9'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>2</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(24 78) scale(0.76)'><rect x='42' y='112' width='34' height='68' rx='12' fill='white'/><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M72 66h0M73 48h0M86 37h0M103 34h0M118 40h0M128 52h0M129 68h0M68 82h0M132 84h0' stroke-width='22' stroke='dimgray'/><path d='M119 82h0' stroke-width='15'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>3</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(24 78) scale(0.76)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M86 124h0M114 124h0M100 142h0M80 158h0M120 158h0M100 176h0M78 196h0M122 196h0M100 206h0' stroke-width='10'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M69 66C68 32 132 32 131 66C118 46 82 46 69 66Z' fill='dimgray'/><circle cx='100' cy='24' r='15' fill='dimgray'/><path d='M78 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M102 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 70h4M78 68l-8-2M122 68l8-2'/><rect x='146' y='226' width='44' height='62' rx='6' fill='white'/><path d='M158 226V186H176V226M148 186H176'/><path d='M156 292h0M180 292h0' stroke-width='9'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>4</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(0 8) scale(1.0)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M73 128H127M70 146H130M68 164H132M66 182H134M64 200H136' stroke-width='6'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M69 68C66 30 134 30 131 68C122 48 78 48 69 68Z' fill='dimgray'/><rect x='128' y='196' width='42' height='34' rx='6' fill='white'/><path d='M137 196Q149 170 161 196'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>5</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(24 78) scale(0.76)'><path d='M66 72C62 28 138 28 134 72L138 128H62Z' fill='dimgray'/><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='gray'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M71 62C76 34 124 34 129 62C112 48 88 48 71 62Z' fill='dimgray'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>6</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(0 8) scale(1.0)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='gray'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M69 66C68 32 132 32 131 66C118 46 82 46 69 66Z' fill='dimgray'/><circle cx='100' cy='24' r='15' fill='dimgray'/><path d='M78 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M102 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 70h4M78 68l-8-2M122 68l8-2'/><rect x='128' y='196' width='42' height='34' rx='6' fill='white'/><path d='M137 196Q149 170 161 196'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>7</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(24 78) scale(0.76)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M73 128H127M70 146H130M68 164H132M66 182H134M64 200H136' stroke-width='6'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M72 66h0M73 48h0M86 37h0M103 34h0M118 40h0M128 52h0M129 68h0M68 82h0M132 84h0' stroke-width='22' stroke='dimgray'/><path d='M78 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M102 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 70h4M78 68l-8-2M122 68l8-2'/><rect x='146' y='226' width='44' height='62' rx='6' fill='white'/><path d='M158 226V186H176V226M148 186H176'/><path d='M156 292h0M180 292h0' stroke-width='9'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>8</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Plakate Runde 2",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(0 8) scale(1.0)'><rect x='42' y='112' width='34' height='68' rx='12' fill='white'/><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M69 66C68 32 132 32 131 66C118 46 82 46 69 66Z' fill='dimgray'/><circle cx='100' cy='24' r='15' fill='dimgray'/><path d='M78 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M102 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 70h4M78 68l-8-2M122 68l8-2'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>A</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(24 78) scale(0.76)'><path d='M66 72C62 28 138 28 134 72L138 128H62Z' fill='dimgray'/><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M71 62C76 34 124 34 129 62C112 48 88 48 71 62Z' fill='dimgray'/><rect x='146' y='226' width='44' height='62' rx='6' fill='white'/><path d='M158 226V186H176V226M148 186H176'/><path d='M156 292h0M180 292h0' stroke-width='9'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>B</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(0 8) scale(1.0)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M86 124h0M114 124h0M100 142h0M80 158h0M120 158h0M100 176h0M78 196h0M122 196h0M100 206h0' stroke-width='10'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M69 68C66 30 134 30 131 68C122 48 78 48 69 68Z' fill='dimgray'/><path d='M78 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M102 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 70h4M78 68l-8-2M122 68l8-2'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>C</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(24 78) scale(0.76)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M86 124h0M114 124h0M100 142h0M80 158h0M120 158h0M100 176h0M78 196h0M122 196h0M100 206h0' stroke-width='10'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M72 66h0M73 48h0M86 37h0M103 34h0M118 40h0M128 52h0M129 68h0M68 82h0M132 84h0' stroke-width='22' stroke='dimgray'/><path d='M119 82h0' stroke-width='15'/><rect x='128' y='196' width='42' height='34' rx='6' fill='white'/><path d='M137 196Q149 170 161 196'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>D</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(24 78) scale(0.76)'><rect x='42' y='112' width='34' height='68' rx='12' fill='white'/><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='gray'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M72 66h0M73 48h0M86 37h0M103 34h0M118 40h0M128 52h0M129 68h0M68 82h0M132 84h0' stroke-width='22' stroke='dimgray'/><path d='M78 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M102 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 70h4M78 68l-8-2M122 68l8-2'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>E</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(0 8) scale(1.0)'><path d='M66 72C62 28 138 28 134 72L138 128H62Z' fill='dimgray'/><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M73 128H127M70 146H130M68 164H132M66 182H134M64 200H136' stroke-width='6'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M71 62C76 34 124 34 129 62C112 48 88 48 71 62Z' fill='dimgray'/><rect x='128' y='196' width='42' height='34' rx='6' fill='white'/><path d='M137 196Q149 170 161 196'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>F</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(24 78) scale(0.76)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='white'/><path d='M73 128H127M70 146H130M68 164H132M66 182H134M64 200H136' stroke-width='6'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M69 66C68 32 132 32 131 66C118 46 82 46 69 66Z' fill='dimgray'/><circle cx='100' cy='24' r='15' fill='dimgray'/><path d='M78 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M102 70a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 70h4M78 68l-8-2M122 68l8-2'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>G</text></svg>"
+     },
+     {
+      "v": " ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 310' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 302H194M8 34h14M8 100h8M8 166h8M8 232h8M14 34v268' stroke='gray'/><g transform='translate(0 8) scale(1.0)'><path d='M84 210V292H68M116 210V292H132M100 214V292'/><path d='M76 108Q100 100 124 108L138 214H62Z' fill='gray'/><path d='M76 112L52 186M124 112L148 186'/><circle cx='100' cy='70' r='31' fill='white'/><path d='M89 70h0M111 70h0' stroke-width='6'/><path d='M90 86H110'/><path d='M69 68C66 30 134 30 131 68C122 48 78 48 69 68Z' fill='dimgray'/><rect x='146' y='226' width='44' height='62' rx='6' fill='white'/><path d='M158 226V186H176V226M148 186H176'/><path d='M156 292h0M180 292h0' stroke-width='9'/></g><text x='170' y='44' font-size='44' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>H</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten für die Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "groß",
+      "r": ""
+     },
+     {
+      "v": "klein",
+      "r": ""
+     },
+     {
+      "v": "kurze Haare",
+      "r": ""
+     },
+     {
+      "v": "lange Haare",
+      "r": ""
+     },
+     {
+      "v": "Locken",
+      "r": ""
+     },
+     {
+      "v": "Haarknoten (Dutt)",
+      "r": ""
+     },
+     {
+      "v": "Brille",
+      "r": ""
+     },
+     {
+      "v": "Leberfleck",
+      "r": ""
+     },
+     {
+      "v": "gestreifter Mantel",
+      "r": ""
+     },
+     {
+      "v": "gepunkteter Mantel",
+      "r": ""
+     },
+     {
+      "v": "dunkler Mantel",
+      "r": ""
+     },
+     {
+      "v": "heller Mantel",
+      "r": ""
+     },
+     {
+      "v": "Koffer",
+      "r": ""
+     },
+     {
+      "v": "Rucksack",
+      "r": ""
+     },
+     {
+      "v": "Tasche",
+      "r": ""
+     },
+     {
+      "v": "ohne Gepäck",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Schlüssel für die Auskunft",
+    "art": "text",
+    "text": "Gleiche Person in Runde 1 und Runde 2 (Nummer und Buchstabe)\n1 = F\n2 = C\n3 = D\n4 = G\n5 = H\n6 = B\n7 = A\n8 = E"
+   },
+   {
+    "id": "k6",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Frau Winter kommt heute mit dem Zug zu unserem Schulfest.\nHerr Kaya vom Schulverein soll sie abholen.\nEr hat sie noch nie gesehen.\nAm Telefon sagt jemand: „Hol die nette Frau ab.“\nWelche ist das?"
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Abholzettel\n\nGröße: groß, klein\nHaare: kurz, lang, Locken, Haarknoten\nGesicht: Brille, Leberfleck\nMantel: gestreift, gepunktet, dunkel, hell\nGepäck: Koffer, Rucksack, Tasche\n\nnett, komisch (Meinung: gestrichen)\n\nErst das Ganze, dann die Einzelheiten. Alles in der Gegenwart.\nZiel: Ich beschreibe eine Person so, dass man sie sicher findet, auch wenn sie sich umzieht."
+   },
+   {
+    "id": "k8",
+    "name": "Schilder für die Reflexion",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "bleibt",
+      "r": ""
+     },
+     {
+      "v": "ändert sich",
+      "r": ""
+     },
+     {
+      "v": "kommt drauf an",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Zwilling in der Halle",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Zeichnet eine neunte Frau, die fast wie eine der acht aussieht. Sie unterscheidet sich nur in einem bleibenden Merkmal.“\nFragt danach: „Welcher Satz unterscheidet die beiden?“",
+   "kinder": "Zeichnen eine Figur, tauschen und finden den Unterschied.\nSchreiben den entscheidenden Satz: „Die neue Frau hat keinen Leberfleck.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zeichenpapier, Bleistifte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Überarbeitung schnell gelingt. Die Kinder müssen selbst ein unterscheidendes Merkmal erzeugen. Das Stundenziel ist auch ohne die Reserve erreicht.",
+   "kommentarAp": "Das Zeichnen kommt schreibmüden Kindern entgegen."
+  },
+  "dida": {
+   "exemplar": "Der Abholzettel steht für jede Beschreibung, mit der ein anderer etwas Bestimmtes finden muss: Fundmeldung, Steckbrief, Zeugenaussage. Wer lernt, Bleibendes von Austauschbarem zu trennen, kann die Regel auf Tiere, Dinge und Orte übertragen.",
+   "gegenwart": "Wer jemanden zeigen will, sagt schnell „die mit der roten Mütze“. Auf dem Schulfest oder beim Abholen merken sie, dass das nicht immer reicht. Die Stunde holt diese Erfahrung mit erfundenen Figuren ins Schreiben.",
+   "zukunft": "Später werden Figuren in Geschichten beschrieben, Steckbriefe zu Tieren verfasst und Beschreibungen nach Adressaten ausgerichtet. Die Gliederung vom Ganzen zum Einzelnen wird dabei wiederverwendet.",
+   "struktur": "Eine Beschreibung wirkt über das Zusammenspiel von Gesamteindruck und Einzelheiten und darüber, ob die genannten Merkmale eine Person von den anderen trennen. Merkmale unterscheiden sich darin, wie schnell sie sich ändern.",
+   "zugang": "Die Plakate an der Wand machen Unterscheiden zu einer Suche. Das Umziehen ist eine sichtbare Störung: Was eben noch trug, ist plötzlich falsch. Die Figuren sind gezeichnet, niemand aus der Klasse steht im Blick.",
+   "reduktion": "Acht erwachsene Figuren mit wenigen, deutlich sichtbaren Merkmalen: Größe, Haare, Brille, Leberfleck, Mantel, Gepäck. Hautfarbe, Körperform und Gefühle bleiben bewusst weg. „Bleibt“ heißt für diese Stunde: ändert sich auf einer Zugfahrt nicht.",
+   "methodik": "Erst scheitern, dann sammeln, schreiben, erproben, umziehen und überarbeiten: Die Regel entsteht aus dem Erlebnis. Gesucht wird an Plakaten im Raum statt am Blatt, damit die Figur verglichen und nicht abgelesen wird. Ein Ratespiel mit echten Kindern wäre riskant und bleibt weg.",
+   "diff": "Alle beschreiben dieselbe Art Figur, suchen und überarbeiten. Basis hat Wortkarten und vier Satzanfänge. Erweitert schreibt Gesamtsatz, Einzelheiten von oben nach unten und einen Vergleich. Die Lehrkraft entscheidet in der Sammelphase, wer schon ganze Sätze mit mehreren Merkmalen sagt.",
+   "schwierig": "Kinder nennen die Nummer oder den Platz im Text: sofort ersetzen lassen, der Sucher darf nur Aussehen nutzen. Kinder beschreiben Mantel und Koffer zuerst: nach dem ersten Suchen fragen, was in Runde zwei noch gilt. Die Haare werden als sicher angesehen: über Schneiden und Färben nachdenken lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den acht gezeichneten Figuren nach Größe, Haaren, Gesicht, Kleidung und Gepäck Merkmale ordnen.",
+   "Die Schülerinnen und Schüler können auf dem Abholzettel im Präsens vom Gesamteindruck zu den Einzelheiten eine gezeichnete Person beschreiben.",
+   "Die Schülerinnen und Schüler können mit dem Zettel eines Partnerkinds durch Vergleichen aller Plakate die passende Figur finden.",
+   "Die Schülerinnen und Schüler können nach dem Umziehen der Figuren mit einem Grund den eigenen Zettel überarbeiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Abholzettel (Basis)",
+   "s": {
+    "titel": "Mein Abholzettel",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "So geht es",
+     "text": "Schreib in der Gegenwart. Beschreibe nur, was man sieht.\nErst das Ganze, dann die Einzelheiten.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe vier Sätze über deine geheime Figur. Die Nummer schreibst du nicht auf. Nutze die Wortkarten.\nFrau Winter ist … Ihre Haare sind … Sie trägt … Bei ihr ist …",
+     "loesung": "Zum Beispiel: Sie ist groß. Sie trägt eine Brille.",
+     "niveau": 1,
+     "z": 7,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nach dem Umziehen: Unterstreiche in deinem Zettel jeden Satz, der noch stimmt. Streiche, was nicht mehr stimmt.",
+     "loesung": "Mantel und Gepäck ändern sich.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe einen neuen Satz über etwas, das sich nicht schnell ändert.",
+     "loesung": "Zum Beispiel: Sie hat Locken.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Abholzettel (Erweitert)",
+   "s": {
+    "titel": "Abholzettel für Profis",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "So geht es",
+     "text": "Schreib in der Gegenwart und ohne Meinung.\nZuerst der Gesamteindruck, dann von oben nach unten.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Gesamteindruck: Schreibe einen Satz über Frau Winter im Ganzen.",
+     "loesung": "Zum Beispiel: Frau Winter ist eine große Frau mit kurzen Haaren.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Einzelheiten von oben nach unten: Haare, Gesicht, Mantel, Gepäck. Verwende einen Vergleich mit „wie“.",
+     "loesung": "Zum Beispiel: Ihre Brille ist rund wie zwei Ringe.",
+     "niveau": 3,
+     "z": 6,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nach dem Umziehen: Streiche alles, was nicht mehr stimmt. Schreibe darunter, welches Merkmal jetzt am meisten hilft und warum.",
+     "loesung": "Zum Beispiel: Die Brille hilft, weil sie auch in einem anderen Mantel zu sehen ist.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

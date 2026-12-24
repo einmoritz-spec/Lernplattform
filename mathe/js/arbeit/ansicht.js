@@ -1,4 +1,5 @@
 import { merkeArbeit } from '../lernstand.js';
+import { meldeArbeit } from '../melden.js';
 // Arbeitsansicht: alle Aufgaben untereinander, Timer, Autospeichern, Abgabe
 
 import { formel, mitFormeln } from '../ui/formel.js';
@@ -202,6 +203,7 @@ export function arbeitAnsicht(host, b, ktx, { code, laufend }) {
     for (const x of erg.aufgaben) for (const t of x.teile) if (t.thema) { const z = (th[t.thema] ||= [0, 0]); z[0] += t.p; z[1] += t.max; }
     merkeArbeit(speicher, erg);
     inVerlauf({ eid, art: 'arbeit', zeit: laufend.start, ende: Date.now(), code, antworten: JSON.parse(JSON.stringify(antworten)), p: erg.p, max: erg.max, prozent: erg.prozent, dauer: Math.round((Date.now() - laufend.start) / 1000), themen: b.themen, th, d: b.d, modus: b.m });
+    meldeArbeit(b, erg, { eid, start: laufend.start, dauer: Math.round((Date.now() - laufend.start) / 1000) });
     delete speicher.arbeiten.laufend; sichern();
     location.replace(`#/arbeit/ergebnis/${eid}`); // „Zurück“ soll die Arbeit nicht neu starten
   };

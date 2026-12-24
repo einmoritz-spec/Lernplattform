@@ -1,0 +1,961 @@
+{
+ "thema": "sachunterricht/kleintiere-im-wasser",
+ "titel": "Drei Bäche, drei Proben: Welche Tiere verraten sauberes Wasser?",
+ "kurz": "Als Gutachter bestimmen und zählen die Kinder Tiere aus Bachproben, setzen eine Güte-Ampel, nennen die Grenzen und suchen Ursachen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aus den Funden in Bachproben auf die Güte eines Gewässers schließen und den Schutz des Wassers begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "die Bedeutung des Ökosystems Gewässer für Tiere, Pflanzen und Menschen verstehen (BNE)"
+   }
+  },
+  "kinderziel": "Heute prüfe ich als Gutachterin oder Gutachter, wie sauber ein Bach ist. Die Tiere helfen mir.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Zeigertafel",
+     "mass": "an Merkmalen",
+     "inhalt": "die Tiere einer Bachprobe",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Sortierfeldern und gemeinsamem Vergleichen Merkmal für Merkmal",
+     "erw": "selbstständig und mit Nennen des entscheidenden Merkmals"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "genau",
+     "inhalt": "die Funde in einer Tabelle mit Kästchenbalken",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Karten in Reihen und Abzählen",
+     "erw": "durch eigenes Eintragen und Vergleichen mit der zweiten Gruppe am selben Bach"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Zeigerarten",
+     "mass": "mit mindestens zwei Belegen",
+     "inhalt": "die Güte des untersuchten Bachs",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Der Bach ist …, weil hier … lebt.“",
+     "erw": "mit einer Angabe, wie sicher das Urteil ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Kettenkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Zusammenhang",
+     "op": "erklären",
+     "nach": "warum in verschmutztem Wasser empfindliche Tiere fehlen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen und Vorlesen der Kette",
+     "erw": "ohne Karten und am Beispiel von Bach C"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ortsplan",
+     "mass": "vorsichtig und begründet",
+     "inhalt": "mögliche Ursachen der Belastung",
+     "op": "vermuten"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und einen Satz zu einer Stelle",
+     "erw": "mit zwei Ursachen und je einem Weg, sie zu prüfen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Sieht man gutes Wasser?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt zwei gleiche Gläser Wasser hin. In eines ist vorher ein Löffel Salz gerührt. „Welches Glas hat noch etwas anderes drin? Nicht probieren.“\nLöst auf: „Gelöste Stoffe sieht man oft nicht.“\nFragt: „Ein Bach sieht klar aus. Wie könnte man trotzdem herausfinden, ob er belastet ist? Denkt an alle, die darin wohnen.“\nSchreibt die Forscherfrage an: „Was verraten die Tiere über ihren Bach?“",
+    "kinder": "Schauen und raten, begründen: „Man sieht keinen Unterschied.“\nSchlagen vor: „Messen“, „Riechen“, „Schauen, ob Fische da sind“, „Nach Tieren suchen, die darin leben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Gläser Wasser, 1 Löffel Salz"
+     }
+    ],
+    "kommentar": "Der Blick versagt am Glas. Erst dadurch bekommt die Frage nach den Tieren einen Sinn."
+   },
+   {
+    "phase": "Die Probe untersuchen: Wer lebt in unserem Bach?",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe eine weiße Schale mit den Fotokarten eines Bachs (je zwei Gruppen A, B und C), eine Zeigertafel und das Gutachten.\nSagt: „Jede Karte ist ein gefangenes Tier. Bestimmt zuerst, dann zählt.“\nMacht an einem Tier vor: „Zwei Schwanzfäden, gelbe Flecken. Ich suche in der Tafel.“\nFragt am Tisch: „Woran habt ihr das erkannt? Könnte es auch ein anderes sein?“\nErinnert: „Echte Tiere kämen nach kurzem Schauen zurück an ihren Fundort.“",
+    "kinder": "Legen gleiche Tiere zusammen, vergleichen die Merkmale mit der Tafel und nennen den Namen.\nZählen, tragen Tier und Zahl ein und malen Kästchenbalken.\nZwei Kinder prüfen, ob die Summe zur Kartenzahl passt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "ka",
+      "name": "Bachprobe A"
+     },
+     {
+      "typ": "karten",
+      "ref": "kb",
+      "name": "Bachprobe B"
+     },
+     {
+      "typ": "karten",
+      "ref": "kc",
+      "name": "Bachprobe C"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sortierfelder"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zeigertafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Gutachten"
+     },
+     {
+      "typ": "frei",
+      "name": "6 flache weiße Schalen"
+     }
+    ],
+    "kommentar": "Bestimmt wird über Merkmale, nicht über Raten. Die Balken machen sichtbar, welche Tiere häufig sind.",
+    "auftrag": [
+     "20 Minuten",
+     "Bestimmt die Tiere, zählt sie und zeichnet Balken.",
+     "In der Vierergruppe",
+     "Zeigertafel, Sortierfelder",
+     "Fertig, wenn alle Karten gezählt sind und die Balken stehen.",
+     "Summe der Balken gleich Zahl der Karten",
+     "Nummer 1 im Gutachten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten zuerst auf die vier Sortierfelder und zählt dann jede Art in einer Reihe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Trägt ohne Sortierfelder ein und nennt bei jeder Art das Merkmal, das entschieden hat."
+     }
+    ]
+   },
+   {
+    "phase": "Ampel setzen: Unser Urteil",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Welche Farbe bekommt euer Bach? Welche eurer Tiere sagen etwas aus, welche wenig?“\nGibt 3 Minuten: Jedes Kind kreist allein ein, dann wird verglichen und begründet.\nLegt fertigen Gruppen die Knobelprobe E hin.\nFragt: „Eine Schale von einer Stelle an einem Tag: Wie sicher ist das?“",
+    "kinder": "Kreisen eine Farbe ein, schreiben den Weil-Satz und die Zweifel.\nStreiten sachlich: „Die Asseln zählen nicht, die leben fast überall.“\nAn der Knobelprobe: „Die Tiere widersprechen sich. Wir müssen noch einmal suchen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Gutachten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zeigertafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Knobelprobe E"
+     }
+    ],
+    "kommentar": "Erst allein, dann gemeinsam entscheiden verhindert, dass eine Stimme das Urteil vorgibt. Die Knobelprobe zeigt Grenzen der Methode.",
+    "auftrag": [
+     "12 Minuten",
+     "Gebt eurem Bach eine Farbe und begründet.",
+     "Allein einkreisen, dann in der Gruppe einigen",
+     "Zeigertafel; Satzanfang „Der Bach ist …, weil …“",
+     "Fertig, wenn Farbe, Begründung und Zweifel dastehen.",
+     "Vergleich mit der zweiten Gruppe am selben Bach",
+     "Nummer 2 und 3 im Gutachten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt einen Satz mit einem Tier als Beleg."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zwei Belege und die Zweifel und beurteilt danach die Knobelprobe E."
+     }
+    ]
+   },
+   {
+    "phase": "Bachkonferenz und Störfall",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt je Bach eine Gruppe berichten, die zweite ergänzt oder widerspricht.\nFüllt die Tabelle an der Tafel.\nZeigt die Störkarte D: „Nur Asseln und Egel. Sauber oder schmutzig?“\nFragt: „Warum sagen diese Tiere so wenig?“",
+    "kinder": "Tragen vor: Bach, Funde, Farbe, ein Beleg.\nAntworten zu D: „Das kann man nicht sagen. Asseln und manche Egel leben in ganz verschiedenem Wasser.“\nManche ändern ihre Farbe und begründen das.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Störkarte D"
+     }
+    ],
+    "kommentar": "Gleiche Proben bei zwei Gruppen erlauben eine echte Gegenkontrolle. Der Störfall verhindert, dass aus jedem Fund ein Urteil wird."
+   },
+   {
+    "phase": "Warum fehlen die empfindlichen Tiere?",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Fragt: „In Bach C fehlt der Uferbold. Er lebt nur in sauberem Wasser, das viel Sauerstoff enthält. Wohin ist der Sauerstoff?“\nLässt je Paar die fünf Kettenkarten ordnen und erzählt dazu: Bakterien sind sehr kleine Lebewesen.\nErgänzt: „Die Rattenschwanzlarve holt sich Luft durch ihr langes Rohr. Darum kommt sie zurecht.“\nVerteilt den Ortsplan: „Woher könnte die Belastung bei C kommen? Ihr vermutet, ihr wisst es noch nicht.“",
+    "kinder": "Ordnen die Karten und lesen die Kette als Wenn-dann-Sätze.\nMarkieren zwei mögliche Quellen und schreiben, wie man prüfen könnte: „Vor und hinter dem Rohr suchen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Kettenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Ortsplan"
+     }
+    ],
+    "kommentar": "Die Kette erklärt den Befund. Der Plan verlangt, zwischen möglich und bewiesen zu unterscheiden.",
+    "auftrag": [
+     "13 Minuten",
+     "Ordnet die Kette und sucht am Plan mögliche Ursachen.",
+     "Zu zweit",
+     "Kettenkarten, Ortsplan",
+     "Fertig, wenn die Kette liegt und zwei Stellen markiert sind.",
+     "Kette laut vorlesen, Nachbarpaar prüft",
+     "Ortsplan Nummer 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Kette mit den Karten und markiert eine Stelle im Plan."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt die Kette ohne Karten, schreibt zwei Stellen mit Prüfweg und beantwortet Nummer 3."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was verraten die Tiere?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder die beiden Gläser: „Was würdet ihr jetzt tun, um einen Bach zu prüfen?“\nFragt: „Was kann ein Dorf oder was könnt ihr tun, damit der Uferbold bleibt?“\nLässt auf einen Zettel schreiben: „Die Tiere verraten …, aber nicht …“",
+    "kinder": "Nennen: „Tiere suchen, bestimmen, zählen, an mehreren Stellen.“\nSchlagen vor: „Keine Gartenreste in den Bach“, „Abwasser klären“.\nSchreiben den Zettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 kleine Zettel"
+     }
+    ],
+    "kommentar": "Der Satz mit „aber nicht“ hält beides fest: Aussagekraft und Grenze."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 flache weiße Schale, Fotokarten eines Bachs (je 2 Gruppen A, B, C), 2 Zeigertafeln, Sortierfelder für Basisgruppen, Stifte in Grün, Gelb, Rot\nJe Kind: Gutachten, Ortsplan, 1 Zettel\nJe Paar: 5 Kettenkarten\nLehrkraft: 2 gleiche Gläser, Wasser, 1 Löffel Salz, Störkarte, Knobelprobe, Tafelbild",
+  "notizen": "Plan B\n– Zeit knapp: Ortsplan nur gemeinsam an der Tafel.\n– Fotos schlecht druckbar: Karten am Beamer zeigen und Zahlen ansagen.\nErwartete Ergebnisse\n– A: 13 Karten, grün. B: 14 Karten, gelb. C: 18 Karten, rot. D: unklar. E: widersprüchlich, weitere Proben nötig.\n– Die Proben sind für den Unterricht ausgedacht.\nSicherheit\n– Das Salzwasser nicht trinken lassen.\n– Falls später am Bach gefischt wird: nur mit Aufsicht, in weißer Schale im Schatten, kurz schauen, am Fangort freilassen, Libellen nicht fangen, stechende Tiere nicht anfassen, Hände waschen.",
+  "sachanalyse": "Tiere als Zeiger\n– Das Saprobiensystem teilt Wasserorganismen nach ihrer Widerstandsfähigkeit gegen Verunreinigungen ein [[tpw 32]]\n– Vorhandene Arten und ihre Häufigkeit zeigen die organische Belastung und damit indirekt den Sauerstoffhaushalt, ohne chemische Analyse [[tpw 32]]\n– Anspruchsvolle Eintags-, Köcher- und Steinfliegenlarven leben nur in unbelasteten oder gering belasteten Gewässern, Rattenschwanzlarven in stark verschmutzten [[tpw 32–33]]\n– Allerweltsarten wie Wasserasseln und manche Egel sagen weniger aus [[tpw 32–33]]\nEinzelne Arten\n– Massenvorkommen des Schlammröhrenwurms zeigen in organisch belasteten Gewässern schlechte Güte an [[tpw 162–163]]\n– Die Masken-Köcherfliege gilt als Zeichen für gute Wasserqualität [[tpw 238–239]]\n– Der Große Uferbold, eine räuberische Steinfliegenlarve, lebt in sauberen Bächen und Flussoberläufen [[tpw 222–223]]\n– Die Rattenschwanzlarve der Mistbiene hat ein langes, ausziehbares Atemrohr [[tpw 234–236]]\n– Manche Muscheln reagieren sehr früh auf Schadstoffe und geben so Hinweise auf die Wassergüte [[gwf 57]]\nSauerstoff und Schutz\n– Kaltes Wasser kann wesentlich mehr Sauerstoff binden als warmes [[tpw 8–9]]\n– Abbauprozesse, etwa durch Verunreinigungen, zehren Sauerstoff [[tpw 8–9]]\n– Gefangene Tiere beobachtet man nur kurz und im Schatten und lässt sie am Fangort frei [[tpw 47–49]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Bach als Lebensraum und einige Wassertiere. Sie können nach Merkmalen vergleichen, in Tabellen eintragen und begründen. Dass Tiere Sauerstoff aus dem Wasser brauchen, wurde angesprochen oder wird in der Stunde geklärt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tiere nach Körpermerkmalen vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Zahlen in eine Tabelle eintragen und als Balken malen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein Urteil mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Klares Wasser ist sauberes Wasser."
+    },
+    {
+     "t": "Wo Tiere leben, ist das Wasser gut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sortierfelder und ein Beleg für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Knobelprobe und Prüfwege für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "belastet, Zeigerart, Sauerstoff an der Tafel erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Fotokarten farbig drucken und je Bach getrennt eintüten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Fotokarten in Farbe drucken, schneiden und je Bach zweimal eintüten",
+    "tage": 2
+   },
+   {
+    "t": "Zeigertafel 12-mal, Gutachten und Ortsplan 24-mal drucken; Ketten- und Sortierkarten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "In eines der zwei Gläser einen Löffel Salz rühren und das Glas unauffällig markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "ka",
+    "name": "Bachprobe A",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Bach A",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/grosser-uferbold-b.webp",
+      "n": 5
+     },
+     {
+      "v": "Bach A",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/masken-koecherfliege-b.webp",
+      "n": 4
+     },
+     {
+      "v": "Bach A",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/dreieckskopf-strudelwurm.webp",
+      "n": 3
+     },
+     {
+      "v": "Bach A",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/wasserassel.webp",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "id": "kb",
+    "name": "Bachprobe B",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Bach B",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/gewoehnlicher-flohkrebs.webp",
+      "n": 6
+     },
+     {
+      "v": "Bach B",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/flussnapfschnecke.webp",
+      "n": 4
+     },
+     {
+      "v": "Bach B",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/posthornschnecke.webp",
+      "n": 2
+     },
+     {
+      "v": "Bach B",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/hundeegel.webp",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "kc",
+    "name": "Bachprobe C",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Bach C",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/schlammroehrenwurm.webp",
+      "n": 9
+     },
+     {
+      "v": "Bach C",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/mistbiene-a.webp",
+      "n": 4
+     },
+     {
+      "v": "Bach C",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/wasserassel.webp",
+      "n": 3
+     },
+     {
+      "v": "Bach C",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/hundeegel.webp",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sortierfelder",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "zeigt sauberes Wasser (grün)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "zeigt mäßig belastetes Wasser (gelb)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "zeigt schmutziges Wasser (rot)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "sagt wenig",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Störkarte und Knobelprobe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Störfall Bach D: Wir haben nur Wasserasseln und Egel gefunden. Ist der Bach sauber oder schmutzig?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Knobelprobe Bach E: 1 Uferbold, 7 Schlammröhrenwürmer, 4 Flohkrebse. Was sagt ihr? Wie sicher seid ihr?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Kettenkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Reste von Essen, Mist oder Abwasser kommen in den Bach",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bakterien bauen die Reste ab",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dabei verbrauchen sie Sauerstoff",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Wasser ist weniger Sauerstoff",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tiere, die viel Sauerstoff brauchen, fehlen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Drei Bäche, drei Proben\n\nBach A: grün (Uferbold, Masken-Köcherfliege)\nBach B: gelb (Flohkrebs, Flussnapfschnecke)\nBach C: rot (Schlammröhrenwurm, Rattenschwanzlarve)\nStörfall D: unklar (nur Asseln und Egel)\n\nReste im Wasser → Bakterien → weniger Sauerstoff → empfindliche Tiere fehlen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Muschelbach",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    5
+   ],
+   "lehrer": "Erzählt: „In einem Bach lebte früher die Bachmuschel. Heute findet man nur noch leere Schalen. Manche Muscheln merken Schadstoffe sehr früh. Was könnt ihr daraus schließen, was nicht?“",
+   "kinder": "Überlegen zu zweit: „Vielleicht ist das Wasser schlechter geworden. Es kann auch sein, dass der Bach umgebaut wurde. Man müsste prüfen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit zwei Spalten „wissen wir“ und „vermuten wir“"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellem Fortschritt: Die Kinder übertragen die Vorsicht beim Schließen auf eine Art, die verschwunden ist."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder gehen an Bächen, Gräben und Teichen vorbei, die klar aussehen. Ob man die Füße hineinhalten oder Tiere dort finden kann, beschäftigt sie bei Ausflügen. Dass Entenbrot oder Gartenabfälle dem Wasser schaden können, ist den wenigsten bewusst.",
+   "zukunft": "Aus Lebewesen auf einen Zustand zu schließen, begegnet später bei Flechten, Zeigerpflanzen und Umweltmessungen wieder. Die Unterscheidung von Beleg, Vermutung und Beweis brauchen die Kinder für jedes eigene Untersuchen.",
+   "struktur": "Abfälle im Wasser, Abbau durch Bakterien, Sauerstoffverbrauch und das Fehlen empfindlicher Arten hängen als Kette zusammen. Die Tiere sind deshalb Zeiger für etwas, das man nicht sieht. Wie viel eine Art aussagt, hängt davon ab, wie wählerisch sie ist.",
+   "exemplar": "Drei Proben stehen für das Verfahren der biologischen Gewässerprüfung: bestimmen, zählen, mit bekannten Zeigern vergleichen und die Grenze nennen. Dasselbe Vorgehen lässt sich auf Boden, Luft und Wiese übertragen.",
+   "zugang": "Zwei scheinbar gleiche Gläser zeigen, dass der Blick nicht reicht. Die Probe in der weißen Schale macht die Kinder zu Untersuchenden mit einem Auftrag. Echte Fotos der Tiere halten die Bestimmung anschaulich, ohne lebende Tiere zu entnehmen.",
+   "bildung": "Die Kinder erfahren, dass der Zustand eines Gewässers untersucht und nicht geraten werden kann und dass menschliches Handeln ihn verändert. Sie erleben sich als Menschen, die urteilen dürfen, aber sagen müssen, worauf ihr Urteil beruht und wo es unsicher ist.",
+   "reduktion": "Aus den sieben Güteklassen werden drei Farben und „unklar“. Saprobienindex, Häufigkeitsrechnung, chemische Werte und weitere Arten bleiben weg. Die Zuordnung ist vereinfacht: Gelbe Arten kommen nicht nur in gelbem Wasser vor. Darum zählen stets mehrere Arten und ihre Häufigkeit. Die Proben sind zusammengestellt und keine echten Funde.",
+   "lernaufgabe": "„Untersucht die Probe aus eurem Bach und schreibt ein Gutachten: Welche Farbe bekommt er, woran seht ihr das und wie sicher seid ihr?“ Die Aufgabe verlangt eigenes Bestimmen und eine Entscheidung, die man vor anderen Gruppen verteidigen muss.",
+   "methodik": "Zwei Gruppen erhalten denselben Bach, damit Ergebnisse gegengeprüft werden können, ohne dass alle dasselbe berichten. Die Erklärung mit der Sauerstoffkette folgt erst nach dem Urteil: Dann gibt es einen Befund, der erklärt werden muss. Fotokarten ersetzen den Fang, weil alle gleiche, faire Proben bekommen und kein Tier leidet.",
+   "diff": "Alle bestimmen, zählen und urteilen. Basis: Sortierfelder, ein Tier als Beleg, Kette mit Karten, eine Stelle im Plan. Erweitert: Merkmale benennen, Zweifel begründen, Knobelprobe E, zwei Prüfwege. Entschieden wird nach den ersten fünf Minuten: Wer noch kein Tier zugeordnet hat, bekommt die Sortierfelder.",
+   "schwierig": "„Viele Tiere heißt sauber“: auf Bach C mit 18 Karten zeigen und fragen, welche Tiere es sind. Assel und Egel werden als rot gezählt: in der Tafel „sagt wenig“ nachlesen lassen. Kinder beschuldigen das Rohr sofort: fragen, was man gesehen hat und was man nur denkt.",
+   "momente": "Beim Bestimmen: Nennt das Kind ein Merkmal oder nur „sieht so aus“? Beim Urteil: Zählt es die Asseln mit oder lässt es sie begründet weg? Am Ortsplan: Sagt es „könnte“ oder behauptet es? Hier wird sichtbar, ob Beleg und Vermutung getrennt werden."
+  },
+  "ziele": [
+   "Der Schüler kann mit der Zeigertafel an Merkmalen die Tiere einer Bachprobe bestimmen.",
+   "Der Schüler kann in der Gruppe genau die Funde in einer Tabelle mit Kästchenbalken darstellen.",
+   "Der Schüler kann anhand der Zeigerarten mit mindestens zwei Belegen die Güte des untersuchten Bachs beurteilen.",
+   "Der Schüler kann mit den Kettenkarten in der richtigen Reihenfolge den Zusammenhang erklären, warum in verschmutztem Wasser empfindliche Tiere fehlen.",
+   "Der Schüler kann am Ortsplan vorsichtig und begründet mögliche Ursachen der Belastung vermuten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zeigertafel: Wer lebt hier?",
+   "s": {
+    "titel": "Zeigertafel",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Vergleiche jedes Tier auf deinen Fotos mit den Merkmalen. Finde den Namen.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Name",
+       "Daran erkennst du es",
+       "zeigt"
+      ],
+      [
+       "Großer Uferbold, Larve",
+       "2 Schwanzfäden, Beine weit abgespreizt, gelbe Flecken",
+       "grün"
+      ],
+      [
+       "Masken-Köcherfliege, Larve",
+       "steckt in einem gebogenen Köcher aus feinem Sand",
+       "grün"
+      ],
+      [
+       "Dreieckskopf-Strudelwurm",
+       "flach, ohne Beine, Kopf wie ein Dreieck, 2 Augen",
+       "grün"
+      ],
+      [
+       "Flohkrebs",
+       "gekrümmt, von der Seite platt, viele Beine",
+       "gelb"
+      ],
+      [
+       "Flussnapfschnecke",
+       "Gehäuse wie eine Mütze, nicht aufgerollt",
+       "gelb"
+      ],
+      [
+       "Posthornschnecke",
+       "Gehäuse flach aufgerollt wie eine Scheibe",
+       "gelb"
+      ],
+      [
+       "Schlammröhrenwurm",
+       "dünner rötlicher Wurm, oft ein ganzes Büschel",
+       "rot"
+      ],
+      [
+       "Rattenschwanzlarve",
+       "heller dicker Körper mit sehr langem Atemrohr",
+       "rot"
+      ],
+      [
+       "Wasserassel",
+       "flacher Körper wie eine Assel, viele Beine",
+       "sagt wenig"
+      ],
+      [
+       "Egel",
+       "weich und glatt, keine Beine, saugt sich fest",
+       "sagt wenig"
+      ]
+     ],
+     "zl": 11,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "56, 0, 24",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Die Farben",
+     "text": "**grün:** wenig belastet, **gelb:** mäßig bis kritisch belastet, **rot:** stark verschmutzt.\n**sagt wenig:** Diese Tiere leben in sauberem und in schmutzigerem Wasser.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Gutachten über einen Bach",
+   "s": {
+    "titel": "Unser Gutachten über Bach ___",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Zähle deine Funde. Trage Tier und Zahl ein. Male für jedes Tier ein Kästchen aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Tier",
+       "Zahl",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 12,
+     "kopf": true,
+     "zh": 13,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "50, 16, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Farbe hat der Bach? Kreise ein:   grün   gelb   rot   unklar.\nBegründe mit mindestens zwei Tierarten oder sage, warum das nicht geht.",
+     "loesung": "Zum Beispiel Bach A: grün. Dort leben Uferbold und Masken-Köcherfliege, die sauberes Wasser brauchen.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie sicher ist euer Urteil? Was müsste man noch prüfen?",
+     "loesung": "Nicht ganz sicher: Es ist nur eine Probe von einer Stelle und einem Tag. Man sollte an anderen Stellen und später noch einmal suchen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Ortsplan zu Bach C",
+   "s": {
+    "titel": "Bach C: Woher kommt die Belastung?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 700' width='1000' height='700' font-family='sans-serif'%3E%3Crect width='1000' height='700' fill='white'/%3E%3Cpath d='M70 60 C200 130 160 230 330 270 S520 290 560 400 S620 560 930 640' fill='none' stroke='%234a90c2' stroke-width='22' stroke-linecap='round'/%3E%3Cpath d='M130 190 l30 -60 l30 60 z M160 190 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M200 60 l30 -60 l30 60 z M230 60 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M260 160 l30 -60 l30 60 z M290 160 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M70 260 l30 -60 l30 60 z M100 260 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M330 100 l30 -60 l30 60 z M360 100 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M640 200 h60 v40 h-60 z M632 200 l38 -34 l38 34' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M730 230 h60 v40 h-60 z M722 230 l38 -34 l38 34' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M640 300 h60 v40 h-60 z M632 300 l38 -34 l38 34' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M820 290 h60 v40 h-60 z M812 290 l38 -34 l38 34' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M660 345 C640 420 640 460 612 496' fill='none' stroke='black' stroke-width='6' stroke-dasharray='14 8'/%3E%3Cpath d='M270 420 h190 v120 h-190 z' fill='%23eee6b8' stroke='black' stroke-width='2'/%3E%3Cpath d='M370 440 q30 -36 60 0 z' fill='%238a6a42' stroke='black' stroke-width='2'/%3E%3Ccircle cx='720' cy='580' r='27' fill='white' stroke='black' stroke-width='5'/%3E%3Ctext x='710' y='591' font-size='32' font-weight='bold'%3EC%3C/text%3E%3Ctext x='30' y='40' font-size='28' font-weight='normal'%3EQuelle im Wald%3C/text%3E%3Ctext x='650' y='150' font-size='28' font-weight='normal'%3EDorf%3C/text%3E%3Ctext x='270' y='575' font-size='28' font-weight='normal'%3EWiese mit Misthaufen%3C/text%3E%3Ctext x='690' y='420' font-size='28' font-weight='normal'%3ERohr aus dem Dorf%3C/text%3E%3Ctext x='780' y='685' font-size='26' font-weight='normal'%3Eweiter zum Fluss%3C/text%3E%3Ctext x='760' y='590' font-size='26' font-weight='normal'%3EProbe%3C/text%3E%3C/svg%3E",
+     "ratio": 0.7,
+     "breite": 78,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Bach C ist stark belastet. Markiere im Plan zwei Stellen, von denen etwas ins Wasser kommen könnte.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe zu jeder Stelle: Was könnte hineinkommen? Wie könnte man das prüfen?",
+     "loesung": "Rohr: Abwasser. Am Rohr und kurz davor und danach Tiere suchen. Misthaufen: Mist oder Jauche bei Regen. Nach Regen nachsehen, ob etwas zum Bach läuft.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum darf man niemanden beschuldigen, bevor man geprüft hat?",
+     "loesung": "Der Plan zeigt nur mögliche Quellen. Er beweist nicht, woher die Belastung wirklich kommt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

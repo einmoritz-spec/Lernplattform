@@ -3,6 +3,8 @@ import { load, entries } from './data.js';
 import { store } from './store.js';
 
 let dict = {}, forms = {};
+// nur eigene Einträge: „constructor“ oder „toString“ sind sonst scheinbar übersetzt
+const has = (o, k) => Object.hasOwn(o, k) && !!o[k];
 
 export async function initDictionary(){
   const d = await load('woerterbuch.json');
@@ -12,13 +14,13 @@ export async function initDictionary(){
   const lists = await Promise.all(units.map(u => load(u.file).catch(() => null)));
   lists.forEach(l => l && l.words.forEach(w => {
     const k = w.en.toLowerCase().replace(/^to\s+/, '').replace(/\s*\(.*?\)\s*/g, '').trim();
-    if(!dict[k]) dict[k] = w.de;
+    if(!has(dict, k)) dict[k] = w.de;
   }));
 }
 
 function candidates(w){
   const c = [w];
-  if(forms[w]) c.push(forms[w]);
+  if(has(forms, w)) c.push(forms[w]);
   if(/ies$/.test(w)) c.push(w.slice(0, -3) + 'y');
   if(/(sses|shes|ches|xes|zes|oes)$/.test(w)) c.push(w.slice(0, -2));
   if(/s$/.test(w) && w.length > 3) c.push(w.slice(0, -1));
@@ -39,8 +41,8 @@ export function translate(word){
   const w = word.toLowerCase().replace(/[’]/g, "'").replace(/^'+|'+$/g, '');
   const own = store.dict();
   for(const c of candidates(w)){
-    if(own[c]) return { lemma: c, de: own[c] };
-    if(dict[c]) return { lemma: c, de: dict[c] };
+    if(has(own, c)) return { lemma: c, de: own[c] };
+    if(has(dict, c)) return { lemma: c, de: dict[c] };
   }
   return null;
 }

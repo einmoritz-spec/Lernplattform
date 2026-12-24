@@ -1,0 +1,724 @@
+{
+ "thema": "mathe/rechengesetze",
+ "titel": "14 oder 20? Drei Würfel, ein Ziel und eine Verabredung",
+ "kurz": "Aus einem Streit um zwei Ergebnisse entsteht die Verabredung Punkt vor Strich, die ein Würfelspiel um die Zielzahl 24 gleich braucht.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Terme mit mehreren Rechenzeichen nach den verabredeten Rechenregeln berechnen und Klammern bewusst setzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Zahlbeziehungen und Rechengesetze (z. B. Distributivität) sowie Rechenregeln (z. B. Punkt- vor Strichrechnung) beim vorteilhaften Rechnen nutzen, darstellen, beschreiben und begründen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute verabreden wir Rechenregeln, damit jeder Term genau ein Ergebnis hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Termen mit Plus, Mal und Klammern",
+     "mass": "richtig",
+     "inhalt": "das Ergebnis nach den Rechenregeln",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Termen mit einem Mal und einem Plus",
+     "erw": "auch bei Termen mit Minus und Geteilt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel 2 + 3 · 4",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Verabredung über die Reihenfolge nötig ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Sonst gäbe es zwei Ergebnisse“",
+     "erw": "an der Sachgeschichte mit Heften und Geld"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit drei Würfelzahlen und Rechenzeichen",
+     "mass": "zielgerichtet",
+     "inhalt": "Terme mit möglichst kleinem Abstand zur 24",
+     "op": "bilden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Würfelzahlen und der festen Zahl 4",
+     "erw": "mit Klammern und danach mit vier gleichen Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Nachrechnen der Terme in der Gruppe",
+     "mass": "fair und nach den Regeln",
+     "inhalt": "den Term eines anderen Kindes",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Verabredung als Karte daneben",
+     "erw": "mit einem Hinweis, wo eine Klammer fehlt oder überflüssig ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 14 oder 20?",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt 2 + 3 · 4 an und wartet. „Rechnet verdeckt auf euren Zettel.“\nLässt alle gleichzeitig die Zettel hochheben. Schreibt die Ergebnisse an: meist 14 und 20.\n„Verrechnet hat sich niemand. Dürfen beide Ergebnisse gelten?“ Sammelt Meinungen, ohne zu entscheiden.",
+    "kinder": "Rechnen still und halten den Zettel hoch.\nErklären: „Ich habe zuerst 2 plus 3 gerechnet.“ und „Ich habe zuerst 3 mal 4 gerechnet.“\nStreiten: „Ein Ergebnis muss reichen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Der Streit entsteht aus den eigenen Rechnungen. Erst wer zwei Ergebnisse sieht, braucht eine Verabredung."
+   },
+   {
+    "phase": "Eine Geschichte entscheidet: Die Verabredung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Erzählt: „Ich kaufe einen Radiergummi für 2 € und 3 Hefte zu je 4 €. Wie viel zahle ich?“ Lässt die Kinder rechnen und den Term daran zeigen.\nSchreibt 2 + 3 · 4 = 14 und erklärt, dass so verabredet ist: zuerst Mal. Wer erst addieren will, setzt Klammern: (2 + 3) · 4 = 20.\nHeftet die Karte „Verabredung“ an. Probt an 10 − 4 + 3: „Von links nach rechts.“ (Ergebnis 9)\nFragt: „Warum ist das eine Verabredung und kein Naturgesetz?“",
+    "kinder": "Rechnen 2 + 12 = 14 und zeigen: Die 3 Hefte kosten zusammen 12 €.\nSagen: „Mit Klammern rechne ich die Klammer zuerst.“\nRechnen 10 − 4 + 3 = 9 und nicht 3.\nVermuten: „Damit alle dasselbe herausbekommen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verabredung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Geschichte zeigt, welche Reihenfolge zur Sache passt. Die Regel wird als Verabredung benannt, damit Kinder sie begründen und nicht nur auswendig sagen."
+   },
+   {
+    "phase": "Zielzahl 24: Würfeln und bauen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Erklärt die Runde an 2, 3, 4: Jedes Kind schreibt für sich einen Term, jede Zahl genau einmal. Erlaubt sind +, −, ·, : und Klammern. Kein Ergebnis fällt unter null, geteilt wird nur ohne Rest.\nDanach würfelt jede Gruppe selbst. Wer am nächsten an 24 liegt, gewinnt die Runde.\nVor dem Werten rechnet ein anderes Kind den Term nach den Regeln nach. Stimmt er nicht, wird eine Klammer gesetzt oder gestrichen.\nGeht zu den Gruppen und fragt: „Was musst du zuerst rechnen?“",
+    "kinder": "Bauen zum Beispiel 2 · 3 · 4 = 24 oder 4 · (2 + 3) = 20.\nTauschen die Blätter und rechnen nach.\nStellen fest: „Du hast die Klammer vergessen, dann ist es nicht 20, sondern 11.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zielzahlblatt"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Zielzahlblatt Hilfe"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Vier Vieren"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verabredung"
+     }
+    ],
+    "kommentar": "Der Wettkampf um die 24 gibt dem Regelwissen einen Zweck. Das Nachrechnen durch ein anderes Kind macht die Regel zur gemeinsamen Sprache.",
+    "auftrag": [
+     "15 Minuten",
+     "Baut aus den Würfelzahlen einen Term, der möglichst nah an 24 liegt.",
+     "In Vierergruppen: erst allein, dann prüft ein anderes Kind",
+     "Karte „Verabredung“, Zielzahlblatt",
+     "Fertig, wenn ihr mindestens drei Runden gespielt habt. Schnelle Gruppen machen auf b3 weiter.",
+     "Ein anderes Kind der Gruppe rechnet nach",
+     "Zielzahlblatt und 3 Würfel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sitzen als eigene Gruppen zusammen und spielen auf b2: zwei Würfelzahlen und die feste Zahl 4, nur ein Mal und ein Plus, auch hier möglichst nah an 24. Sie schreiben auf, was sie zuerst rechnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielen zuerst zwei Runden mit drei Würfeln auf b1. Dann finden sie auf b3 mit vier Vieren Terme zu den Zahlen von 0 bis 9 und prüfen, wo eine Klammer überflüssig ist."
+     }
+    ]
+   },
+   {
+    "phase": "Prüffall und Plakat",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Schreibt 5 + (2 · 6) und (5 + 2) · 6. „Bei welchem Term könnte die Klammer weg?“\nLässt begründen und beide ausrechnen: 17 und 42.\nRuft je Gruppe einen Weg zur 24 oder nah dran an das Plakat „So viele Wege zur 24“.",
+    "kinder": "Rechnen: „5 + 12 = 17, da geht die Klammer weg. 7 · 6 = 42, da nicht.“\nSchreiben Terme auf das Plakat, zum Beispiel 2 · 3 · 4 oder (6 − 2) · 6.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit Überschrift „So viele Wege zur 24“, dicker Stift"
+     }
+    ],
+    "kommentar": "Die Klammer wird nicht nur benutzt, sondern auf ihre Wirkung untersucht. Das Plakat zeigt, dass viele Terme dasselbe Ergebnis haben können."
+   },
+   {
+    "phase": "Reflexion: Eine Geschichte zu 30 − 4 · 5",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "„Löst jetzt Aufgabe 2 auf eurem Blatt: Rechnet 30 − 4 · 5 und erfindet eine Geschichte dazu.“\nLässt zwei Geschichten vorlesen: „Passt die Reihenfolge zur Geschichte?“\nFragt zum Schluss: „Warum braucht man eine Verabredung?“",
+    "kinder": "Schreiben: 30 − 4 · 5 = 10 und eine Geschichte.\nLesen vor und prüfen, ob erst die 4 Dinge zu je 5 gerechnet werden.\nAntworten: „Sonst käme bei jedem etwas anderes raus.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zielzahlblatt, Aufgabe 2"
+     }
+    ],
+    "kommentar": "Die Geschichte zum Term zeigt, ob das Kind die Reihenfolge nicht nur rechnet, sondern auch in der Sache wiederfindet. Die Blätter sind die Diagnose."
+   }
+  ],
+  "material": "Je Kind: 1 Zettel, Zielzahlblatt (b1, Basis b2), b3 für die Erweiterten und für schnelle Gruppen\nJe Gruppe (6 Gruppen): 3 Würfel\nKarte „Verabredung“, Tafelbild, Plakat mit Überschrift\nReserve: je Gruppe 3 Würfel wie oben",
+  "notizen": "Plan B\n– Würfelzahlen ohne gute Treffer (zum Beispiel 1, 1, 2): eine Gruppe darf neu würfeln.\n– Wenig Zeit: Plakat nur mit drei Termen.\nErwartete Ergebnisse\n– 2 + 3 · 4 = 14, (2 + 3) · 4 = 20, 10 − 4 + 3 = 9, 5 + (2 · 6) = 17, (5 + 2) · 6 = 42, 30 − 4 · 5 = 10.\nOrganisation\n– Würfel nur auf Unterlagen rollen. Punkte nur für nachgerechnete Terme.",
+  "sachanalyse": "Die verabredete Reihenfolge\n– Was in Klammern steht, wird zuerst ausgerechnet [[spklam]]\n– Punktrechnung vor Strichrechnung ist eine Konvention, also eine Verabredung [[spklam]]\n– Im Übrigen wird von links nach rechts gerechnet, auch das ist eine Konvention [[spklam]]\n– Konventionen vereinfachen die mathematische Arbeit, können aber missverständlich sein [[spklam]]\nRechengesetze und ihre Grenzen\n– Die Summanden einer Plusaufgabe und die Faktoren einer Malaufgabe können vertauscht werden [[pkarsv 28]]\n– Das Vertauschen gilt nicht für Minus und Geteilt [[pkarsv 28]]\n– Kinder können die Gesetze nutzen, ohne sie allgemein formulieren zu müssen [[pkarsv 28]]\n– Kinder übertragen das Vertauschen beim Plus häufig auf das Minus und sollen verstehen, warum das nicht geht [[pkepkov]]",
+  "lernvoraussetzungen": "Die Kinder rechnen das kleine Einmaleins sicher, kennen die vier Rechenarten und haben Klammern in einer Aufgabe schon gesehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "das kleine Einmaleins abrufen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Terme notieren und schrittweise ausrechnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe Ergebnisse nachprüfen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man rechnet immer von links nach rechts."
+    },
+    {
+     "t": "Klammern kann man überall setzen oder weglassen, ohne dass sich etwas ändert."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Würfel plus feste Zahl und nur Plus und Mal für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Vier Vieren mit Zahlen von 0 bis 9 für die Erweiterten",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Term, Klammer, Punktrechnung, Strichrechnung sichtbar",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel und Blätter vorher in Gruppenkörbe legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zielzahlblätter b1, b2 und b3 kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Karte „Verabredung“ drucken und Plakat mit der Überschrift anlegen",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe 3 Würfel in einen Becher legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Verabredung",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Klammern zuerst.",
+      "r": ""
+     },
+     {
+      "v": "2. Punkt vor Strich.",
+      "r": ""
+     },
+     {
+      "v": "3. Sonst von links nach rechts.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "2 + 3 · 4 = 14        (2 + 3) · 4 = 20\nPunkt vor Strich        Klammer zuerst\n\n10 − 4 + 3 = 9\nvon links nach rechts\n\n5 + (2 · 6) = 17     Klammer überflüssig\n(5 + 2) · 6 = 42     Klammer nötig"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klammern verstecken",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "„Setzt Klammern so, dass 2 · 3 + 4 · 5 einmal 26, einmal 50 und einmal 70 ergibt.“",
+   "kinder": "Probieren und rechnen: 2 · 3 + 4 · 5 = 26, (2 · 3 + 4) · 5 = 50, 2 · (3 + 4) · 5 = 70.\nPrüfen gegenseitig die Reihenfolge.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Runden schnell gehen. Die Kinder sehen, dass Klammern dasselbe Zahlenmaterial zu ganz anderen Ergebnissen machen. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "An 2 + 3 · 4 lässt sich erfahren, dass mathematische Schreibweisen Verabredungen brauchen. Wer diese drei Regeln begründet, kann jeden längeren Term lesen, ob im Sachrechnen oder in Formeln.",
+   "gegenwart": "Kinder der Klasse 4 rechnen Einkäufe mit mehreren gleichen Dingen und kennen Taschenrechner, die manchmal anders rechnen als man denkt. Die Frage, was zuerst kommt, ist ihnen vertraut.",
+   "zukunft": "Terme mit Klammern und Punkt vor Strich werden in der Sekundarstufe zur Grundlage für Gleichungen und Formeln. Auch das Ausklammern und Ausmultiplizieren setzt diese Reihenfolge voraus.",
+   "struktur": "Die Reihenfolge entscheidet über das Ergebnis, die Zahlen allein nicht. Klammern heben die Verabredung Punkt vor Strich auf, und gleiche Rechenstufen werden von links nach rechts gelesen.",
+   "zugang": "Zwei Ergebnisse für dieselbe Zeile erzeugen Widerspruch. Die Geschichte mit den Heften zeigt, welche Rechnung zur Sache passt, und die Zielzahl 24 lädt ein, Klammern selbst zu setzen.",
+   "reduktion": "Behandelt werden Terme mit natürlichen Zahlen und Klammern, die nicht ineinander stehen, Division nur ohne Rest, keine negativen Zwischenergebnisse. Potenzen und Klammern in Klammern bleiben weg. Die drei Sätze der Verabredung reichen für alle Terme dieser Stunde und gelten später unverändert weiter.",
+   "methodik": "Erst streiten die Kinder über ihre eigenen Ergebnisse, dann klärt eine Geldgeschichte, dann wird die Regel notiert. Das Würfelspiel folgt, weil die Regel erst beim eigenen Bauen gebraucht wird. Das Nachrechnen durch ein anderes Kind verhindert, dass Fehler als Punkte zählen.",
+   "diff": "Alle arbeiten mit der Verabredung. Die Basis hat zwei Würfel plus 4 und nur ein Mal und ein Plus, mit der Spalte „Zuerst rechne ich“. Die Erweiterten spielen zwei Runden, arbeiten dann mit vier Vieren und prüfen überflüssige Klammern. Die Lehrkraft gibt nach der ersten Runde das Hilfeblatt an Kinder, die von links rechnen.",
+   "schwierig": "Kinder rechnen weiter stur von links: den Malteil einkreisen und zuerst ausrechnen lassen. Geschrieben wird „2 · 3 = 6 + 4 = 10“: jede Rechnung in eine eigene Zeile. Beim Minus wird die Zahl vertauscht: an der Geldgeschichte prüfen, was weggenommen wird."
+  },
+  "ziele": [
+   "Der Schüler kann bei Termen mit Plus, Mal und Klammern richtig das Ergebnis nach den Rechenregeln berechnen.",
+   "Der Schüler kann am Beispiel 2 + 3 · 4 in eigenen Worten begründen, warum eine Verabredung über die Reihenfolge nötig ist.",
+   "Der Schüler kann mit drei Würfelzahlen und Rechenzeichen zielgerichtet Terme mit möglichst kleinem Abstand zur 24 bilden.",
+   "Der Schüler kann beim Nachrechnen der Terme in der Gruppe fair und nach den Regeln den Term eines anderen Kindes prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zielzahlblatt",
+   "s": {
+    "titel": "Zielzahl 24",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Verabredung",
+     "text": "1. Klammern zuerst.\n2. Punktrechnung (· und :) vor Strichrechnung (+ und −).\n3. Sonst von links nach rechts.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Bilde aus den drei Würfelzahlen einen Term, der möglichst nah an 24 liegt. Nimm jede Zahl genau einmal. Du darfst + − · : und Klammern benutzen.",
+     "loesung": "Mit 2, 3, 4 trifft zum Beispiel 2 · 3 · 4 = 24. Auch nah: 4 · (2 + 3) = 20.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Würfel",
+       "Mein Term",
+       "Ergebnis",
+       "Abstand zu 24",
+       "geprüft von"
+      ],
+      [
+       "2, 3, 4",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "25,70,22,28,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Rechne 30 − 4 · 5. Erfinde eine Rechengeschichte dazu und schreibe sie auf.",
+     "loesung": "30 − 4 · 5 = 10, z. B.: Lena hat 30 € und kauft 4 Hefte zu je 5 €. Sie behält 10 €.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Zielzahlblatt Hilfe",
+   "s": {
+    "titel": "Zielzahl: Start",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Hilfe",
+     "text": "Du hast zwei Würfelzahlen und die feste Zahl 4.\nBenutze nur ein Mal (·) und ein Plus (+). Klammern dürfen dazu.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Bilde Terme mit zwei Würfelzahlen und der 4, die möglichst nah an 24 liegen. Schreibe auf, was du zuerst rechnest.",
+     "loesung": "Beispiel: 3 + 5 · 4 = 23, zuerst 5 · 4. (3 + 5) · 4 = 32, zuerst die Klammer.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Würfel",
+       "Mein Term",
+       "Zuerst rechne ich",
+       "Ergebnis",
+       "geprüft von"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "25,60,40,22,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Rechne 30 − 4 · 5 und erfinde eine Geschichte dazu.",
+     "loesung": "30 − 4 · 5 = 10, z. B.: Lena hat 30 € und kauft 4 Hefte zu je 5 €. Sie behält 10 €.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Vier Vieren",
+   "s": {
+    "titel": "Vier Vieren",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Nimm vier Vieren. Finde mit + − · : und Klammern zu jeder Zahl von 0 bis 9 einen Term.",
+     "loesung": "Zum Beispiel: 0 = 4 + 4 − 4 − 4; 1 = (4 + 4) : (4 + 4); 2 = 4 : 4 + 4 : 4; 3 = (4 + 4 + 4) : 4; 4 = 4 + (4 − 4) · 4; 5 = (4 · 4 + 4) : 4; 6 = (4 + 4) : 4 + 4; 7 = 4 + 4 − 4 : 4; 8 = 4 + 4 + 4 − 4; 9 = 4 + 4 + 4 : 4.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ergebnis",
+       "Mein Term"
+      ],
+      [
+       "0",
+       ""
+      ],
+      [
+       "1",
+       ""
+      ],
+      [
+       "2",
+       ""
+      ],
+      [
+       "3",
+       ""
+      ],
+      [
+       "4",
+       ""
+      ],
+      [
+       "5",
+       ""
+      ],
+      [
+       "6",
+       ""
+      ],
+      [
+       "7",
+       ""
+      ],
+      [
+       "8",
+       ""
+      ],
+      [
+       "9",
+       ""
+      ]
+     ],
+     "zl": 11,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "25,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wähle zwei Terme mit Klammern. Kannst du eine Klammer weglassen, ohne dass sich das Ergebnis ändert? Begründe.",
+     "loesung": "Eine Klammer ist überflüssig, wenn Punkt vor Strich oder links nach rechts dieselbe Reihenfolge ergibt, zum Beispiel (4 : 4) + (4 : 4).",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

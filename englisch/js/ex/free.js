@@ -3,7 +3,16 @@ import { esc, words } from '../util.js';
 import { same } from '../check.js';
 import { makeCard } from './card.js';
 
-const isGerman = s => /[äöüßÄÖÜ]|\b(ich|du|wir|sie|der|die|das|ist|nicht|und|mit|gern|werden|wird|seit)\b/i.test(s);
+// deutsche Aufgabensätze (nur Wörter, die es im Englischen so nicht gibt)
+const isGerman = s => /[äöüßÄÖÜ]|\b(ich|du|er|es|wir|ihr|sie|der|die|das|dem|den|ein|eine|einen|einem|einer|mein|meine|dein|deine|mir|mich|dir|dich|ihm|ihn|uns|euch|ist|habe|nicht|und|mit|gern|werden|wird|seit|geht|ging|jeden|schon|wo|wurde|wurden|diese|dieser|kein|keine|auf|kann)\b/i.test(s);
+// Wird eine geprüfte Antwort geändert, verschwindet ihre Markierung
+function unmarkOnInput(card){
+  card.body.addEventListener('input', e => {
+    const inp = e.target.closest('input');
+    if(!inp || !(inp.classList.contains('ok') || inp.classList.contains('bad'))) return;
+    inp.classList.remove('ok', 'bad'); inp.closest('.free').classList.remove('ok', 'bad'); card.clearResult();
+  });
+}
 
 // {title, items:[{task, sentence?, answers}]}
 export function free(set, ctx){
@@ -38,11 +47,13 @@ export function free(set, ctx){
       task = `<em>${words(it.task)}</em>`;
     }
     const sol = String(it.answers[0]);
-    const pretty = sol.charAt(0).toUpperCase() + sol.slice(1);
+    // Wortfamilien: die Lösung steht mitten im Satz, also nicht großschreiben
+    const pretty = it.sentence ? sol : sol.charAt(0).toUpperCase() + sol.slice(1);
     return `<div class="free"><p class="task"><span class="qn">${i + 1}</span><span>${task}</span></p>
       <input class="blank wide" autocomplete="off" autocapitalize="off" spellcheck="false">
       <div class="sol" hidden>→ ${esc(pretty)}</div></div>`;
   }).join('') + '</div>';
+  unmarkOnInput(card);
   return card.el;
 }
 
@@ -69,5 +80,6 @@ export function deen(set, ctx){
       <textarea class="field" data-tastatur="de" style="min-height:70px;margin-top:8px" placeholder="Warum ist die wörtliche Übersetzung falsch?"></textarea>
       <div class="sample" hidden><b>${esc(it.correctAnswers[0])}</b><br>${esc(it.explanation)}</div>
     </div>`).join('');
+  unmarkOnInput(card);
   return card.el;
 }

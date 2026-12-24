@@ -1,0 +1,750 @@
+{
+ "thema": "schulgarten/forschen-im-garten",
+ "titel": "Zehn Minuten, ein Zählfenster: Wer besucht unsere Blüten?",
+ "kurz": "Gruppen zählen still die Blütenbesucher an Lavendel und Ringelblume, zeichnen Säulen und prüfen, wann man Zählungen vergleichen darf.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/bienenfreundlich"
+ ],
+ "plan": {
+  "grobziel": "Blütenbesucher im Garten ohne Eingriff beobachten, zählen und die Ergebnisse unter gleichen Bedingungen vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "pflanzliche und tierische Phänomene im Jahreslauf erkennen, benennen und gärtnerische Maßnahmen für den Schulgarten ableiten (phänologischer Kalender)"
+   }
+  },
+  "kinderziel": "Ich zähle genau, ohne zu stören, und prüfe, ob ein Vergleich gerecht ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Zählen",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Vermutung zum Blütenbesuch an Lavendel und Ringelblume",
+     "op": "aufstellen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Blumenkarte und den Satzanfang „Ich glaube …, weil …“",
+     "erw": "mit einem Vorschlag, wie man die Vermutung prüfen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Zählfenster der Gruppe",
+     "mass": "ruhig, mit Abstand und ohne die Tiere zu stören",
+     "inhalt": "zehn Minuten lang die Besuche einer Tiergruppe",
+     "op": "zählen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "bei den gut erkennbaren Hummeln",
+     "erw": "bei den „anderen Tieren“ und dazu festhalten, welche Tiere es waren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Zahlen der Gruppe",
+     "mass": "richtig",
+     "inhalt": "ein Säulendiagramm der Besuche",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Abzählen, Kästchen für Kästchen",
+     "erw": "und zusätzlich die Summe mit einer Gruppe an der anderen Blume vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel von Ole und Pia",
+     "mass": "mit mindestens zwei Gründen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man zwei Zählungen nur bei gleichen Bedingungen vergleichen darf"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Hilfskarten und dem Satzanfang „Das ist nicht gerecht, weil …“",
+     "erw": "und dazu, warum man mehrmals zählen muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer bekommt mehr Besuch?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Versammelt die Klasse zwischen Lavendel und Ringelblume, mit Abstand zum Beet. Legt die zwei Blumenkarten auf zwei Plätze und schweigt kurz.\nFragt: „Welche Blume bekommt öfter Besuch? Stellt euch zu eurer Karte.“\nFragt an jeder Karte zwei Kinder: „Warum glaubst du das?“\nSchreibt die Stimmen aufs Plakat und sagt: „Heute prüfen wir das. Wie machen wir das, ohne die Tiere zu stören?“",
+    "kinder": "Stellen sich zu einer Karte und begründen, zum Beispiel: „Lavendel, weil er so stark riecht“ oder „Ringelblume, weil sie so leuchtet“.\nSchlagen vor: „Wir schauen lange hin“, „Wir zählen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Blumenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Plakat"
+     }
+    ],
+    "kommentar": "Die Kinder legen sich sichtbar fest, bevor sie zählen. So haben alle etwas zu prüfen, und die Vermutung kann die Beobachtung nicht unbemerkt umdeuten."
+   },
+   {
+    "phase": "Zählregeln vereinbaren",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Ihr zählt und eine andere Gruppe zählt. Was muss bei beiden gleich sein?“ Sammelt: gleich lange, zur gleichen Zeit, gleich großes Fenster.\nZeigt ein Zählfenster aus vier Stäben am Beet.\nSpielt mit der Papierbiene die vier Fälle vor, jedes Kind zählt still mit den Fingern. Löst auf: 2 Striche.\nErklärt die Sicherheit: eine Armlänge Abstand, nichts anfassen, nicht wedeln, nichts essen.\nSagt: „Hummeln sind auch Wildbienen. Weil man sie gut erkennt, zählen wir sie extra. Bei ‚Bienen‘ zählt ihr alle anderen Bienen.“\nBildet 6 Gruppen zu 4 und verteilt Tierkarten und Bogen: Jedes Kind zählt eine Tiergruppe.",
+    "kinder": "Nennen Bedingungen: „gleiche Zeit“, „gleiches Wetter“.\nZählen mit den Fingern mit und vergleichen: Wer hat 2, wer mehr? Klären, was ein Besuch ist.\nWählen ihre Tiergruppe und prägen sich das Bild ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papierbiene am Stab"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vorführregel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zählbogen"
+     }
+    ],
+    "kommentar": "Die Regel „was zählt als ein Besuch“ wird am Modell geübt, bevor echte Tiere kommen. Erst wenn alle gleich zählen, lassen sich die Gruppen vergleichen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind zählt die Hummeln. Sie sind groß und pelzig und lassen sich gut erkennen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Kind zählt die „anderen Tiere“ und malt oder schreibt neben seine Striche, welche Tiere es waren."
+     }
+    ]
+   },
+   {
+    "phase": "Zählen: zehn Minuten am Fenster",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Beobachten",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Führt die Gruppen an ihre Fenster: drei an den Lavendel, drei an die Ringelblume. Wartet, bis alle sitzen und oben auf dem Bogen Blume, Uhrzeit und Wetter eingetragen haben.\nStellt den Timer auf 10 Minuten und startet alle gleichzeitig.\nGeht leise herum und fragt nur flüsternd: „Ist das ein neuer Besuch?“ Sagt niemandem die Zahlen.\nStoppt alle gleichzeitig.",
+    "kinder": "Sitzen mit einer Armlänge Abstand vor dem Fenster und schauen. Sie tragen Blume, Uhrzeit und Wetter ein.\nJedes Kind macht für seine Tiergruppe einen Strich, wenn ein Tier landet.\nBleiben still und wedeln nicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zählbogen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Zählfenster aus je 4 Stäben, 24 Klemmbretter, 24 Bleistifte, 24 Sitzunterlagen"
+     }
+    ],
+    "kommentar": "Alle Gruppen zählen zur selben Zeit bei demselben Wetter. So fallen die wichtigsten Unterschiede weg, ohne dass jemand lange erklären muss.",
+    "auftrag": [
+     "10 Minuten",
+     "Schaut still in euer Fenster und zählt nur eure Tiere.",
+     "In der Vierergruppe, jedes Kind eine Tiergruppe",
+     "Tierkarten und Zählregeln auf dem Bogen",
+     "Fertig, wenn der Timer klingelt.",
+     "Jedes Kind nennt danach seine Zahl in der Gruppe.",
+     "Zählbogen, obere Tabelle"
+    ]
+   },
+   {
+    "phase": "Aus Strichen werden Säulen",
+    "min": 7,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Zählt eure Striche. Sagt die Zahl in der Gruppe. Jeder trägt alle vier ein.“\nZeigt am Plakat, wie eine Säule wächst: ein Kästchen nach oben für jeden Besuch.\nFragt jede Gruppe nach ihrer Summe und schreibt sie in die Tabelle am Plakat.\nBei mehr als 20 Besuchen einer Tiergruppe: „Dann ist ein Kästchen zwei Besuche. Schreibt an die Achse 10, 20, 30, 40 statt 5, 10, 15, 20.“",
+    "kinder": "Zählen, tragen die vier Zahlen ein und rechnen die Summe.\nMalen ihre Säulen und prüfen beim Nachbarkind, ob Höhe und Zahl passen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zählbogen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Plakat"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Die Säulen zeigen auf einen Blick, welches Tier oft kam. Die sechs Summen am Plakat machen sichtbar, dass auch gleiche Blumen verschiedene Ergebnisse liefern.",
+    "auftrag": [
+     "7 Minuten",
+     "Tragt alle Zahlen ein und malt vier Säulen.",
+     "Zuerst gemeinsam die Zahlen, dann jedes Kind für sich",
+     "Zahlen der Gruppe, Kästchen im Diagramm",
+     "Fertig, wenn vier Säulen zu den Zahlen passen.",
+     "Nachbarkind prüft Höhe und Zahl.",
+     "Zählbogen mit Diagramm"
+    ]
+   },
+   {
+    "phase": "Störfall: Darf man das vergleichen?",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt je Gruppe die drei Störfallkarten und liest sie vor.\nSagt: „Sucht alles, was bei Ole und Pia verschieden ist. Entscheidet: Darf Pia das sagen?“\nSammelt Gründe und unterstreicht sie am Plakat.\nSagt: „Schreibt zuerst zwei Gründe zu Pia auf. Dann prüft eure eigene Zählung: Sicher ist … Unsicher ist …“",
+    "kinder": "Finden: Dauer (10 und 3 Minuten), Uhrzeit (11 und 8 Uhr), Wetter (Sonne und Regen). Die Blume darf verschieden sein, sie wird ja verglichen. Ob die Fenster gleich groß waren, steht nicht da. Sagen: „Pia darf das nicht sagen.“\nSchreiben zwei Gründe.\nSchreiben ihre zwei Sätze zur eigenen Zählung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Störfallkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Hilfskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zählbogen, letzte Aufgabe"
+     }
+    ],
+    "kommentar": "Am erfundenen Fall lässt sich gefahrlos kritisieren, was bei den eigenen Zahlen leicht übersehen wird. Der Satz mit „unsicher“ hält die Grenze der eigenen Zählung fest.",
+    "auftrag": [
+     "7 Minuten",
+     "Prüft, ob Ole und Pia gerecht gezählt haben, und dann eure eigene Zählung.",
+     "Erst in der Gruppe reden, dann jedes Kind allein schreiben",
+     "Störfallkarten, für Basis die Hilfskarten",
+     "Fertig, wenn zwei Gründe und die zwei Sätze geschrieben sind.",
+     "Im Kreis am Ende",
+     "Störfallkarten und Zählbogen, Aufgaben 3 und 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe legt die Hilfskarten auf Ole und Pia und sagt bei jeder: gleich oder verschieden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich überlegen: Wie oft müsste Pia zählen, damit man ihr glaubt, und warum?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wissen wir jetzt?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt das Plakat: „Schaut auf die drei Zahlen beim Lavendel. Sind sie gleich? Warum nicht?“\nFragt: „Was sagt ihr jetzt zu eurer Vermutung vom Anfang?“ Lässt Kinder sagen: stimmt, stimmt nicht, wissen wir noch nicht.\nFragt: „Wann sollten wir wieder zählen, damit wir sicherer sind?“ Trägt zwei Termine ins Gartentagebuch ein.\nDaumenprobe: „Ich kann sagen, wann man zwei Zählungen vergleichen darf.“",
+    "kinder": "Sehen, dass die Zahlen der gleichen Blume verschieden sind, und nennen Gründe: „anderes Fenster“, „mehr Blüten“, „Zufall“.\nSagen ehrlich, ob die Vermutung passt.\nSchlagen einen Termin vor: „Nächste Woche zur gleichen Zeit.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Plakat"
+     },
+     {
+      "typ": "frei",
+      "name": "Gartentagebuch der Klasse"
+     }
+    ],
+    "kommentar": "Die Antwort „wir wissen es noch nicht sicher“ ist hier ein gutes Ergebnis. Der neue Termin macht aus einer Stunde eine echte Forschung."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Waren die Fenster gleich voll?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Geht noch einmal zu eurem Fenster. Zählt, wie viele offene Blüten darin sind. Nur mit den Augen.“\nSchreibt die sechs Zahlen neben die Besuche und fragt: „Hatte jedes Fenster gleich viele Blüten? Was heißt das für unseren Vergleich?“",
+   "kinder": "Zählen die offenen Blüten, beim Lavendel die Blütenstände, und melden die Zahl.\nÜberlegen: „Wo mehr Blüten sind, können mehr Tiere landen. Nächstes Mal wählen wir Fenster mit ähnlich vielen Blüten.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Plakat"
+    },
+    {
+     "typ": "frei",
+     "name": "die 6 Zählfenster"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Kinder sicher auswerten und noch Zeit ist. Sie entdecken eine Bedingung, die beim Planen niemand genannt hat. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "material": "6 Zählfenster aus je 4 Stäben (etwa 40 cm breit) an zwei blühenden Pflanzen\n24 Klemmbretter, 24 Bleistifte, Buntstifte, 24 Sitzunterlagen\nPapierbiene am Stab, Plakat oder Flipchart, Gartentagebuch der Klasse\nSchuluhr oder Timer mit Signalton",
+  "notizen": "Plan B\n– Regen, Wind oder kühl und kaum Tiere: Zählen verschieben. Sofort möglich sind Regeln, Papierbiene (jede Gruppe spielt eine eigene Folge) und das Blatt der Klasse 3b.\n– Andere Pflanzen blühen: zwei beliebige, deutlich verschiedene Blüten nehmen und Karten anpassen.\nErwartetes Ergebnis\n– Die drei Zahlen an derselben Blume weichen voneinander ab. Welche Blume vorn liegt, ist offen.\nSicherheit\n– Bienen- oder Wespengiftallergie vorher schriftlich erfragen. Betroffene Kinder schreiben bei der Lehrkraft die Bedingungen auf, Notfallmittel nach ärztlichem Plan griffbereit.\n– Nicht wedeln, nichts anfassen oder essen. Bei Stich ruhig weggehen und kühlen, bei Schwellung im Mund oder Atemnot sofort 112.\nOrganisation\n– Klemmbretter, Stäbe und Sitzunterlagen vor der Stunde am Beet bereitlegen, der Weg dorthin zählt nicht zur Zeit.\n– Nach der Stunde Händewaschen.",
+  "sachanalyse": "Beobachten wie Forscher\n– Wissenschaftliches Beobachten ist zielgerichtet, anders als beim Experiment verändert man dabei keine Größe gezielt [[moelmg 25]]\n– Vorwissen und Erwartungen können Beobachtungen beeinflussen [[moelmg 25]]\n– Beobachtungen wiederholt man mehrfach, damit sie zuverlässiger werden [[moelmg 25]]\n– Zum Vergleichen und Nachprüfen hält man fest, unter welchen Bedingungen beobachtet wurde [[moelmg 25]]\n– Messen macht Beobachtungen zählbar und dadurch besser vergleichbar [[moelmg 25]]\nForschen im Garten\n– Erkenntnisse gewinnt man durch Beobachten, Vergleichen und Experimentieren [[lkb 148]]\n– Welche Insekten welche Blüten besuchen, ist ein Vorschlag für eine kurze Beobachtung im Garten [[lkb 149]]\n– Im Garten gibt es mehr Störgrößen als im Labor, zum Beispiel ungünstiges Wetter [[lkb 149]]\nBienen und Sicherheit\n– Honigbienen und Wildbienen zählen zu den wichtigsten Bestäubern [[ubabiene]]\n– Auch Hummeln sind Wildbienen [[ubabiene]]\n– Honigbienen stechen nur, wenn sie sich oder ihr Nest unmittelbar bedroht oder angegriffen sehen [[ubabiene]]\n– Bei Menschen mit Allergie gegen Bienenstiche sind lebensbedrohliche Reaktionen möglich [[ubabiene]]",
+  "lernvoraussetzungen": "Die Kinder können in Fünferbündeln Striche zählen und bis 100 addieren. Sie kennen Bienen und Hummeln vom Sehen. Säulendiagramme werden in der Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Strichlisten führen und Fünferbündel zählen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einige Minuten still und geduldig beobachten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer genau hinschaut, muss nur einmal zählen."
+    },
+    {
+     "t": "Eine Zahl ist eine Zahl, egal wann und wie lange gezählt wurde."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hummeln als sichere Zählgruppe und Hilfskarten für den Vergleich",
+     "art": "diff"
+    },
+    {
+     "t": "„andere Tiere“ mit Notiz, welche es waren, für sichere Zählende",
+     "art": "diff"
+    },
+    {
+     "t": "Besuch, Fenster, sicher und unsicher am Beispiel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Zählfenster vorher aufstellen, Allergien klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bei den Eltern Bienen- und Wespengiftallergien und vorhandene Notfallmittel schriftlich erfragen",
+    "tage": 14
+   },
+   {
+    "t": "Vorher ausprobieren: zur geplanten Uhrzeit 10 Minuten an beiden Pflanzen zählen. Sind es an beiden kaum Besuche, andere Blüten oder einen sonnigen Vormittag wählen (etwa Juni bis September).",
+    "tage": 3
+   },
+   {
+    "t": "6 Zählfenster aus Stäben am Beet setzen, 3 je Pflanze, mit Platz zum Sitzen",
+    "tage": 0
+   },
+   {
+    "t": "Papierbiene ausschneiden, an einen Stab kleben; Zählbogen und Karten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Blumenkarten für die Vermutung",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lavendel",
+      "r": "",
+      "bild": "bilder/schulgarten/kraeuter/lavendel.webp"
+     },
+     {
+      "v": "Ringelblume",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/ringelblume.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tierkarten zum Erkennen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Biene",
+      "r": "",
+      "bild": "bilder/sachunterricht/bienen/honigbiene-lavendel.webp"
+     },
+     {
+      "v": "Hummel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/erdhummel.webp"
+     },
+     {
+      "v": "Schwebfliege",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schwebfliege.webp"
+     },
+     {
+      "v": "andere Tiere",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vorführregel mit der Papierbiene",
+    "art": "text",
+    "text": "Die Papierbiene hängt an einem Stab. Bewege sie langsam und sage nichts.\n1. Sie fliegt ins Fenster und landet auf einer Blüte. (1 Strich)\n2. Sie krabbelt auf eine zweite Blüte im Fenster. (kein neuer Strich)\n3. Sie fliegt aus dem Fenster, kommt zurück und landet wieder. (1 Strich)\n4. Sie fliegt nur durch das Fenster. (kein Strich)\nRichtig sind 2 Striche."
+   },
+   {
+    "id": "k4",
+    "name": "Störfall: Ole und Pia",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ole zählt 10 Minuten am Lavendel. Es ist 11 Uhr und sonnig. Er zählt 14 Besuche.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pia zählt 3 Minuten an der Ringelblume. Es ist 8 Uhr und es regnet. Sie zählt 2 Besuche.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pia sagt: „Ringelblumen mag kaum ein Tier.“ Darf sie das sagen? Warum?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Hilfskarten für den Vergleich",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "gleich lange?",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "gleiches Wetter?",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "gleiche Uhrzeit?",
+      "r": "",
+      "bild": "uhr:10:00"
+     },
+     {
+      "v": "gleich großes Fenster?",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Das ist nicht gerecht, weil …",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild (Klemmbrett oder Plakat)",
+    "art": "text",
+    "text": "Wer besucht mehr: Lavendel oder Ringelblume?\nVermutung: Lavendel __   Ringelblume __\n\n              Fenster 1   Fenster 2   Fenster 3\nLavendel        ____        ____        ____\nRingelblume     ____        ____        ____\n\nGerecht vergleichen: gleich lange, gleiche Zeit, gleiches Wetter, gleich großes Fenster.\nSicherer wird es, wenn wir mehrmals zählen."
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Zählen am Fenster steht für jede Beobachtung, bei der man nicht eingreifen darf: Vögel am Futterhaus, Schnecken nach dem Regen, Autos vor der Schule. Immer muss vorher feststehen, was als ein Ereignis zählt und unter welchen Bedingungen man zählt.",
+   "gegenwart": "Die Kinder sehen täglich Bienen und Hummeln und haben Meinungen darüber, welche Blume „die beliebteste“ ist. Oft stützen sie solche Aussagen auf einen einzigen Moment. In der Stunde prüfen sie eine solche Meinung selbst.",
+   "zukunft": "Auf genau festgelegten Zählregeln bauen später Messreihen, Diagramme und faire Versuche auf. Wer früh fragt, ob zwei Zahlen vergleichbar sind, liest auch Angaben in Büchern und Nachrichten kritischer.",
+   "struktur": "Eine Zahl bekommt ihren Sinn erst durch die Bedingungen: Wie lange, wann, bei welchem Wetter, an wie vielen Blüten. Verschiedene Zahlen können aus verschiedenen Blumen oder aus verschiedenen Bedingungen stammen. Erst wenn die Bedingungen gleich sind, spricht ein Unterschied für die Blume, und mehrfaches Zählen macht ihn sicherer.",
+   "zugang": "Die Wette um die beliebtere Blume macht das Zählen dringlich. Jedes Kind hält selbst eine Zahl in der Hand, die es verteidigen oder bezweifeln muss. Die erfundenen Kinder Ole und Pia machen den Fehler sichtbar, ohne dass jemand in der Klasse bloßgestellt wird.",
+   "reduktion": "Ausgewählt sind vier grobe Tiergruppen; Arten werden nicht bestimmt, obwohl es sehr viele gibt. Hummeln werden getrennt gezählt, obwohl sie fachlich zu den Wildbienen gehören: Die Kinder können sie gut unterscheiden, und darauf wird hingewiesen. Statistik und Mittelwerte bleiben weg, es genügt, dass Zahlen schwanken.",
+   "bildung": "Die Kinder erfahren, dass Wissen über die Natur durch geduldiges, rücksichtsvolles Schauen entsteht und seine Grenzen hat. Sie erleben sich als Menschen, die eine Vermutung aussprechen und ehrlich sagen dürfen, dass die Zahlen noch nicht reichen.",
+   "lernaufgabe": "„Zählt zehn Minuten die Besucher in eurem Fenster und entscheidet: Welche Blume bekommt mehr Besuch, und wie sicher ist das?“ Die Frage hat keine vorab bekannte Antwort. Sie zwingt zu eigenen Regeln, zum Vergleichen und zum Zweifeln.",
+   "methodik": "Die Zählregel wird zuerst an der Papierbiene geübt, weil man echte Tiere nicht wiederholen lassen kann. Alle zählen gleichzeitig, deshalb steht die Zeit vor dem Draußensein fest. Drei Fenster je Blume statt einem liefern sofort Wiederholungen und damit den Anlass für die Unsicherheit. Die Säulen kommen erst nach den eigenen Strichen, damit sie eigene Daten ordnen.",
+   "diff": "Alle vermuten, zählen und zeichnen. Basis: Hummeln zählen, Blumenkarte zum Zeigen, Hilfskarten beim Störfall. Erweitert: „andere Tiere“ zählen und festhalten, welche es waren, mehrmaliges Zählen begründen. Die Lehrkraft gibt die Hummeln den Kindern, die beim Vormachen mit der Papierbiene noch unsicher zählen.",
+   "schwierig": "Ein Kind zählt jedes Krabbeln als neuen Besuch: zurück zur Regel mit der Papierbiene. Es kommt fast kein Tier: die Null ist auch ein Ergebnis, die Bedingungen notieren und neu ansetzen. Kinder wollen die Zahlen als „Sieg“ ihres Fensters lesen: fragen, ob beide Fenster gleich viele Blüten hatten.",
+   "momente": "Beim Üben: Zählt das Kind erst bei der Landung? Am Fenster: Bleibt es ruhig sitzen? Beim Störfall: Nennt es nur „Regen“ oder auch Dauer und Uhrzeit? Im Satz mit „unsicher“ zeigt sich, ob es die Grenze der eigenen Zählung sieht."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Zählen mit einem Grund eine Vermutung zum Blütenbesuch an Lavendel und Ringelblume aufstellen.",
+   "Die Schülerinnen und Schüler können am Zählfenster der Gruppe ruhig, mit Abstand und ohne die Tiere zu stören zehn Minuten lang die Besuche einer Tiergruppe zählen.",
+   "Die Schülerinnen und Schüler können mit den Zahlen der Gruppe richtig ein Säulendiagramm der Besuche zeichnen.",
+   "Die Schülerinnen und Schüler können am Beispiel von Ole und Pia mit mindestens zwei Gründen erklären, warum man zwei Zählungen nur bei gleichen Bedingungen vergleichen darf."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Zählbogen",
+   "s": {
+    "titel": "Wer besucht unsere Blüten?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Unsere Zählregeln",
+     "text": "Eine Armlänge Abstand. Nichts anfassen. Still sein.\nEin Tier kommt in das Fenster und landet: ein Strich.\nBleibt es im Fenster, kommt kein neuer Strich dazu.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Unsere Blume",
+       "Uhrzeit",
+       "Wetter",
+       "So lange"
+      ],
+      [
+       "[Lavendel]",
+       "[10:15]",
+       "[sonnig]",
+       "10 Minuten"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zähle nur deine Tiere. Trage danach die Zahlen der anderen ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Tier",
+       "Striche",
+       "Zahl"
+      ],
+      [
+       "Bienen",
+       "",
+       "[9]"
+      ],
+      [
+       "Hummeln",
+       "",
+       "[5]"
+      ],
+      [
+       "Schwebfliegen",
+       "",
+       "[3]"
+      ],
+      [
+       "andere Tiere",
+       "",
+       "[2]"
+      ],
+      [
+       "zusammen",
+       "",
+       "[19]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "48,0,26",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Male die Säulen. Ein Kästchen nach oben ist ein Besuch.",
+     "loesung": "Die Säulen sind so hoch wie die Zahlen in der Tabelle. Hier ein Beispiel.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNDcwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxOSc+PHBhdGggZD0nTTcwIDQwMGg2NDBNNzAgMzgwaDY0ME03MCAzNjBoNjQwTTcwIDM0MGg2NDBNNzAgMzIwaDY0ME03MCAzMDBoNjQwTTcwIDI4MGg2NDBNNzAgMjYwaDY0ME03MCAyNDBoNjQwTTcwIDIyMGg2NDBNNzAgMjAwaDY0ME03MCAxODBoNjQwTTcwIDE2MGg2NDBNNzAgMTQwaDY0ME03MCAxMjBoNjQwTTcwIDEwMGg2NDBNNzAgODBoNjQwTTcwIDYwaDY0ME03MCA0MGg2NDBNNzAgMjBoNjQwTTkwIDQyMFYyME0xMTAgNDIwVjIwTTEzMCA0MjBWMjBNMTUwIDQyMFYyME0xNzAgNDIwVjIwTTE5MCA0MjBWMjBNMjEwIDQyMFYyME0yMzAgNDIwVjIwTTI1MCA0MjBWMjBNMjcwIDQyMFYyME0yOTAgNDIwVjIwTTMxMCA0MjBWMjBNMzMwIDQyMFYyME0zNTAgNDIwVjIwTTM3MCA0MjBWMjBNMzkwIDQyMFYyME00MTAgNDIwVjIwTTQzMCA0MjBWMjBNNDUwIDQyMFYyME00NzAgNDIwVjIwTTQ5MCA0MjBWMjBNNTEwIDQyMFYyME01MzAgNDIwVjIwTTU1MCA0MjBWMjBNNTcwIDQyMFYyME01OTAgNDIwVjIwTTYxMCA0MjBWMjBNNjMwIDQyMFYyME02NTAgNDIwVjIwTTY3MCA0MjBWMjBNNjkwIDQyMFYyME03MTAgNDIwVjIwJyBzdHJva2U9JyNiYmInIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNzAgMzIwaDY0ME03MCAyMjBoNjQwTTcwIDEyMGg2NDBNNzAgMjBoNjQwJyBzdHJva2U9JyM2NjYnIGZpbGw9J25vbmUnLz48dGV4dCB4PSc2MCcgeT0nNDI2JyB0ZXh0LWFuY2hvcj0nZW5kJz4wPC90ZXh0Pjx0ZXh0IHg9JzYwJyB5PSczMjYnIHRleHQtYW5jaG9yPSdlbmQnPjU8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzIyNicgdGV4dC1hbmNob3I9J2VuZCc+MTA8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzEyNicgdGV4dC1hbmNob3I9J2VuZCc+MTU8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzI2JyB0ZXh0LWFuY2hvcj0nZW5kJz4yMDwvdGV4dD48cGF0aCBkPSdNNzAgMTJWNDIwSDcxMicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNTAnIHk9JzQ1MCcgdGV4dC1hbmNob3I9J21pZGRsZSc+QmllbmVuPC90ZXh0Pjx0ZXh0IHg9JzMxMCcgeT0nNDUwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5IdW1tZWxuPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nNDUwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5TY2h3ZWJmbGllZ2VuPC90ZXh0Pjx0ZXh0IHg9JzYzMCcgeT0nNDUwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5hbmRlcmUgVGllcmU8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzIyNScgdHJhbnNmb3JtPSdyb3RhdGUoLTkwIDIwIDIyNSknIHRleHQtYW5jaG9yPSdtaWRkbGUnPkJlc3VjaGU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.6527777777777778,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNDcwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxOSc+PHBhdGggZD0nTTcwIDQwMGg2NDBNNzAgMzgwaDY0ME03MCAzNjBoNjQwTTcwIDM0MGg2NDBNNzAgMzIwaDY0ME03MCAzMDBoNjQwTTcwIDI4MGg2NDBNNzAgMjYwaDY0ME03MCAyNDBoNjQwTTcwIDIyMGg2NDBNNzAgMjAwaDY0ME03MCAxODBoNjQwTTcwIDE2MGg2NDBNNzAgMTQwaDY0ME03MCAxMjBoNjQwTTcwIDEwMGg2NDBNNzAgODBoNjQwTTcwIDYwaDY0ME03MCA0MGg2NDBNNzAgMjBoNjQwTTkwIDQyMFYyME0xMTAgNDIwVjIwTTEzMCA0MjBWMjBNMTUwIDQyMFYyME0xNzAgNDIwVjIwTTE5MCA0MjBWMjBNMjEwIDQyMFYyME0yMzAgNDIwVjIwTTI1MCA0MjBWMjBNMjcwIDQyMFYyME0yOTAgNDIwVjIwTTMxMCA0MjBWMjBNMzMwIDQyMFYyME0zNTAgNDIwVjIwTTM3MCA0MjBWMjBNMzkwIDQyMFYyME00MTAgNDIwVjIwTTQzMCA0MjBWMjBNNDUwIDQyMFYyME00NzAgNDIwVjIwTTQ5MCA0MjBWMjBNNTEwIDQyMFYyME01MzAgNDIwVjIwTTU1MCA0MjBWMjBNNTcwIDQyMFYyME01OTAgNDIwVjIwTTYxMCA0MjBWMjBNNjMwIDQyMFYyME02NTAgNDIwVjIwTTY3MCA0MjBWMjBNNjkwIDQyMFYyME03MTAgNDIwVjIwJyBzdHJva2U9JyNiYmInIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNzAgMzIwaDY0ME03MCAyMjBoNjQwTTcwIDEyMGg2NDBNNzAgMjBoNjQwJyBzdHJva2U9JyM2NjYnIGZpbGw9J25vbmUnLz48dGV4dCB4PSc2MCcgeT0nNDI2JyB0ZXh0LWFuY2hvcj0nZW5kJz4wPC90ZXh0Pjx0ZXh0IHg9JzYwJyB5PSczMjYnIHRleHQtYW5jaG9yPSdlbmQnPjU8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzIyNicgdGV4dC1hbmNob3I9J2VuZCc+MTA8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzEyNicgdGV4dC1hbmNob3I9J2VuZCc+MTU8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzI2JyB0ZXh0LWFuY2hvcj0nZW5kJz4yMDwvdGV4dD48cGF0aCBkPSdNNzAgMTJWNDIwSDcxMicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNTAnIHk9JzQ1MCcgdGV4dC1hbmNob3I9J21pZGRsZSc+QmllbmVuPC90ZXh0PjxyZWN0IHg9JzEzMCcgeT0nMjQwJyB3aWR0aD0nNDAnIGhlaWdodD0nMTgwJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJy8+PHRleHQgeD0nMTUwJyB5PScyMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPjk8L3RleHQ+PHRleHQgeD0nMzEwJyB5PSc0NTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkh1bW1lbG48L3RleHQ+PHJlY3QgeD0nMjkwJyB5PSczMjAnIHdpZHRoPSc0MCcgaGVpZ2h0PScxMDAnIGZpbGw9JyM5OTknIHN0cm9rZT0nYmxhY2snLz48dGV4dCB4PSczMTAnIHk9JzMxNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCc+NTwvdGV4dD48dGV4dCB4PSc0NzAnIHk9JzQ1MCcgdGV4dC1hbmNob3I9J21pZGRsZSc+U2Nod2ViZmxpZWdlbjwvdGV4dD48cmVjdCB4PSc0NTAnIHk9JzM2MCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzYwJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJy8+PHRleHQgeD0nNDcwJyB5PSczNTQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPjM8L3RleHQ+PHRleHQgeD0nNjMwJyB5PSc0NTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPmFuZGVyZSBUaWVyZTwvdGV4dD48cmVjdCB4PSc2MTAnIHk9JzM4MCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJy8+PHRleHQgeD0nNjMwJyB5PSczNzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPjI8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzIyNScgdHJhbnNmb3JtPSdyb3RhdGUoLTkwIDIwIDIyNSknIHRleHQtYW5jaG9yPSdtaWRkbGUnPkJlc3VjaGU8L3RleHQ+PC9zdmc+",
+       "ratio": 0.6527777777777778
+      }
+     ]
+    },
+    {
+     "anw": "Darf Pia sagen, dass Ringelblumen kaum ein Tier mag? Nenne zwei Gründe.",
+     "loesung": "Nein. Pia hat nur 3 Minuten gezählt, Ole 10 Minuten. Bei Pia war es 8 Uhr und hat geregnet, bei Ole 11 Uhr und sonnig.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Und deine Zählung? Schreibe: Sicher ist … Unsicher ist …",
+     "loesung": "Sicher ist: In unserem Fenster kamen in 10 Minuten 9 Bienen. Unsicher ist: ob das morgen oder an einem anderen Fenster auch so ist.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

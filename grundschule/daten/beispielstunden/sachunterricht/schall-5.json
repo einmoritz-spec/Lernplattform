@@ -1,0 +1,643 @@
+{
+ "thema": "sachunterricht/schall",
+ "titel": "Trommel an, Gehirn meldet: die Staffel durch das Ohr",
+ "kurz": "Die Kinder sehen ein Folientrommelfell zittern, spielen den Hörweg als Menschenkette und ordnen Trommelfell, Knöchelchen, Schnecke, Gehirn.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Hörweg erforschen, wie eine Schwingung bis zum Gehirn weitergegeben wird",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Schall"
+   }
+  },
+  "kinderziel": "Heute verfolge ich einen Trommelschlag vom Fell bis in mein Gehirn.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Becher mit gespannter Folie",
+     "mass": "genau",
+     "inhalt": "die hüpfenden Reiskörner",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit „Die Körner hüpfen“",
+     "erw": "und dazu sagen, was die Körner angestoßen hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Menschenkette",
+     "mass": "zuverlässig",
+     "inhalt": "die eigene Station des Hörwegs",
+     "op": "darstellen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Rollenkarte in der Hand",
+     "erw": "und dem Nachbarkind erklären, was sie weitergibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Bildkarten oder auf dem Blatt",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Stationen vom Trommelschlag bis zum Gehirn",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit fünf Bildkarten",
+     "erw": "mit sieben Sätzen und den Namen am Ohrbild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich mit der ersten Zeichnung",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass Trommelfell, Knöchelchen und Schnecke eine Schwingung weitergeben und erst das Gehirn sie deutet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit „Erst das Gehirn weiß, dass es eine Trommel ist“",
+     "erw": "warum abgebrochene Härchen ein dauerhaftes Problem sind"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Trommel hinter der Tafel",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schlägt hinter der Tafel zweimal auf die Trommel und fragt: „Was war das? Woher wisst ihr das?“\nHält die Trommel dann hoch: „Zwischen diesem Schlag und eurem Gedanken ‚Trommel‘ ist etwas passiert. Zeichnet den Weg.“\nSammelt drei Zeichnungen an der Tafel und formuliert das Ziel: „Wir verfolgen den Ton bis ins Gehirn.“",
+    "kinder": "Antworten sofort „eine Trommel“.\nZeichnen auf einen Zettel Trommel, Ohr und was dazwischen liegt, zum Beispiel Noten, Pfeile, Wellen.\nVergleichen zu zweit: „Bei mir fliegt der Ton ins Ohr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel, je Kind 1 Zettel A6, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Zeichnung legt offen, was jedes Kind jetzt denkt. Sie wird am Ende zum Maßstab für den eigenen Zuwachs."
+   },
+   {
+    "phase": "Ein Trommelfell aus Folie",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt den Becher mit straffer Folie: „Das ist ein Modell für das Trommelfell im Ohr.“\nLässt die Gruppe 10 Reiskörner auf die Folie legen.\nGeht von Tisch zu Tisch und schlägt die Trommel dicht neben dem Becher. Fragt: „Ihr habt die Folie nicht berührt. Wer hat die Körner angestoßen?“",
+    "kinder": "Legen die Körner auf die Folie und halten den Becher fest am Tisch.\nBeobachten beim Trommelschlag, die Körner hüpfen.\nSagen: „Die Luft hat die Folie gewackelt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Becher mit straffer Frischhaltefolie und Gummiring, je 10 Reiskörner, 1 Handtrommel"
+     }
+    ],
+    "kommentar": "Das sichtbare Hüpfen zeigt, dass eine Haut ohne Berührung mitschwingen kann. Daran hängt die ganze folgende Kette.",
+    "auftrag": [
+     "5 Minuten",
+     "Schaut genau, was die Körner beim Trommeln tun.",
+     "In der Vierergruppe: eins legt, eins hält, zwei schauen",
+     "Becher als Modell, Partnerkind",
+     "Fertig, wenn alle einmal hingeschaut haben.",
+     "Ein Kind je Gruppe sagt einen Satz",
+     "Versuch „Folientrommelfell“"
+    ]
+   },
+   {
+    "phase": "Die Staffel durch das Ohr",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet zwei Ketten zu je elf Kindern, verteilt die Rollenkarten in der Reihenfolge und macht jede Bewegung einmal vor. Zwei Kinder prüfen mit der Lösung.\nZeigt dem Startkind jeder Kette heimlich auf die Trommel oder die Triangel.\nSagt: „Ein Modell: Bis zur Schnecke wird gewackelt und getippt, ab dem Hörnerv nur noch die Hand gedrückt. Das Gehirn dreht sich um und rät: Trommel oder Triangel?“\nDas Gehirn schaut wieder nach vorn. Lässt in der zweiten Runde ein Kind in der Kette sich setzen: „Was weiß das Gehirn jetzt?“",
+    "kinder": "Halten die Rollenkarte und geben das Zeichen weiter: Jede Station macht ihre Bewegung und tippt das nächste Kind im selben Takt an, zweimal langsam für die Trommel, viele Male schnell für die Triangel.\nDas Gehirn nennt, was es gemerkt hat.\nBei der Lücke rufen sie: „Es kommt nichts mehr an!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten für die Kette"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung der Kette"
+     },
+     {
+      "typ": "frei",
+      "name": "Handtrommel, Triangel"
+     }
+    ],
+    "kommentar": "Jedes Kind ist eine Station und spürt, dass es nur weitergeben kann, was vom Nachbarn kommt. Das Ausfallen einer Station macht die Abhängigkeit der Teile erfahrbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Gebt das Zeichen der Trommel bis zum Gehirn weiter.",
+     "Zwei Ketten zu elf Kindern, zwei Prüfkinder",
+     "Rollenkarten, Lösung bei den Prüfkindern",
+     "Fertig, wenn jede Kette zweimal richtig angekommen ist.",
+     "Das Gehirn nennt Trommel oder Triangel",
+     "Spiel „Hörstaffel“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rollen mit kurzer Bewegung: Trommel, Ohrmuschel, Trommelfell, Schnecke."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rollen Hammer, Hörnerv und Gehirn sowie die beiden Prüfkinder, die die Reihenfolge mit der Lösungskarte überwachen."
+     }
+    ]
+   },
+   {
+    "phase": "Den Weg festhalten",
+    "min": 7,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt das Blatt „Der Weg ins Gehirn“ und die Bildkarten.\nSagt: „Nummeriert die Sätze und ordnet die Zahlen am Ohrbild zu, oder legt die Karten in die richtige Reihe.“\nGeht herum und fragt: „Ab wo ist es kein Wackeln mehr?“",
+    "kinder": "Legen Bildkarten oder nummerieren die Sätze und ordnen den Zahlen am Ohrbild die Namen zu.\nPrüfen zu zweit mit der Kette, die noch sichtbar steht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Weg ins Gehirn"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten Hörweg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung der Kette"
+     }
+    ],
+    "kommentar": "Aus der bewegten Kette wird eine feste Reihenfolge mit den Fachnamen. Die Karten erlauben allen, den Weg ohne viel Schreiben zu zeigen.",
+    "auftrag": [
+     "6 Minuten",
+     "Ordne die Stationen vom Trommelschlag bis ins Gehirn.",
+     "Einzeln, dann mit dem Nachbarkind vergleichen",
+     "Wörter unter dem Ohrbild, Bildkarten",
+     "Fertig, wenn alle Sätze eine Zahl haben oder alle Karten liegen.",
+     "Partnervergleich, dann Lösungskarte",
+     "Blatt „Der Weg ins Gehirn“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fünf Bildkarten in die Reihe legen: Ohrmuschel, Trommelfell, Gehörknöchelchen, Hörschnecke, Gehirn. Die echte Trommel liegt als Anfang da."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt Aufgabe 1 bis 3: Sätze nummerieren, die Zahlen im Ohrbild den Namen zuordnen und zu den Härchen schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer hat die Trommel gehört?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Zeichnungen vom Anfang: „Was würdet ihr jetzt ändern?“\nFragt: „Wer hat die Trommel gehört: das Ohr oder das Gehirn?“ Lässt beide Seiten begründen.\nSagt: „Die Härchen in der Schnecke können abbrechen und wachsen nicht nach. Was heißt das für euch bei sehr lautem Lärm?“\nJedes Kind ergänzt auf dem Zettel vom Anfang den Weg mit einer zweiten Farbe.",
+    "kinder": "Sagen: „Das Ohr fängt und gibt weiter, das Gehirn erkennt.“\nNennen Schutz: „Weggehen, Ohren zuhalten, leiser drehen.“\nErgänzen die Zeichnung mit Trommelfell, Knöchelchen, Schnecke und Gehirn.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel vom Anfang, Buntstifte"
+     }
+    ],
+    "kommentar": "Die Frage zwingt dazu, Weitergeben und Deuten zu unterscheiden. Die zweite Farbe macht den Lernzuwachs auf demselben Blatt sichtbar."
+   }
+  ],
+  "material": "1 Handtrommel, 1 Triangel\n6 Becher (etwa 500 ml) mit Frischhaltefolie und Gummiring, 60 Reiskörner, 1 Ersatzfolie je Becher\n24 Zettel A6, Buntstifte\n2 Sätze Rollenkarten, 6 Sätze Bildkarten",
+  "notizen": "Plan B\n– Körner hüpfen kaum: statt Trommel einen Topfdeckel dicht daneben anschlagen oder Zuckerkörner nehmen.\n– Zu unruhig für zwei Ketten: eine Kette spielt, die andere prüft, dann Tausch.\nErwartetes Ergebnis\n– Reihenfolge: Trommel, Luft, Ohrmuschel, Gehörgang, Trommelfell, Hammer, Amboss, Steigbügel, Hörschnecke, Hörnerv, Gehirn.\n– Die Körner hüpfen, ohne dass jemand die Folie berührt.\nSicherheit\n– Nie neben ein Ohr trommeln oder schreien. Nichts in den Gehörgang stecken.\n– Nur sanft schütteln, Schulterklopfen mit offener Hand. Auf hörempfindliche Kinder und Hörgeräte achten: Sie dürfen Abstand halten oder die Prüfrolle wählen.",
+  "sachanalyse": "Die Teile des Ohres\n– Ohrmuschel, Gehörgang und Trommelfell bilden das Außenohr [[kintsch 15]]\n– Im Mittelohr liegen die drei Gehörknöchelchen Hammer, Amboss und Steigbügel [[kintsch 15]]\n– Die Härchen in der Schnecke sind mit Nervenzellen verbunden, die die Verbindung zum Gehirn darstellen [[kintsch 15]]\nDer Weg der Schwingung\n– Die Ohrmuschel wirkt wie ein Trichter, die schwingende Luft trifft im Gehörgang gebündelt auf das Trommelfell [[kintsch 16]]\n– Der Hammer ist fest mit dem Trommelfell verbunden und verstärkt die Schwingung wie ein Hebel [[kintsch 16]]\n– Der Steigbügel bewegt das ovale Fenster, dadurch schwingt die Flüssigkeit in der Schnecke und bewegt die Härchen [[kintsch 16]]\n– Nervenzellen verwandeln die Bewegung in elektrische Impulse, erst im Gehirn werden sie gedeutet [[kintsch 16]]\nSchäden\n– Die Sinneshärchen können durch ein sehr lautes Ereignis abbrechen, die Schäden sind dauerhaft [[kintsch 23]]\nWas Kinder mitbringen\n– Vor allem jüngere Kinder meinen, man höre, weil ein Ton ins Ohr kommt [[boeschl18 128]]\n– Manche sehen nur das Gehirn als Ort der Wahrnehmung [[boeschl18 128]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass ein Trommelfell oder eine Saite schwingt, wenn ein Ton entsteht. Sie können eine Reihenfolge lesen und Bewegungen in der Gruppe nachmachen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "aus Erfahrung wissen, dass beim Klingen etwas schwingt",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine kurze Reihenfolge von Sätzen lesen und ordnen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "beim Rollenspiel vorsichtig mit dem Nachbarkind umgehen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Ton fliegt ins Ohr und ist damit gehört.",
+     "b": [
+      "boeschl18",
+      "128"
+     ]
+    },
+    {
+     "t": "Der Ton kommt gleich zum Gehirn, nur das Gehirn nimmt ihn wahr.",
+     "b": [
+      "boeschl18",
+      "128"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten statt Sätze für Kinder mit Leseschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Prüfrolle und Schreibaufgabe zu den Härchen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter auf den Rollenkarten gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Becher am Vortag bespannen und erproben",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Vorher ausprobieren: Becher mit Folie und Reis neben die Handtrommel halten. Die Körner müssen sichtbar hüpfen, sonst näher heran oder Zuckerkörner nehmen.",
+    "tage": 2
+   },
+   {
+    "t": "6 Becher mit Folie straff bespannen und mit Gummiring sichern, Reis abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Für die Reserve 12 Papierkegel aus A4 rollen, kleben und an der Spitze eine kleine Öffnung schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Rollenkarten zweimal, Bildkarten sechsmal drucken und schneiden, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Trommel und Triangel hinter der Tafel bereitlegen, Platz für zwei Ketten freiräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten für die Kette",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Trommel: heimlich gezeigtes Zeichen starten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Luft: hin und her wackeln, dann tippen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ohrmuschel: Arme als Trichter, dann weitergeben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gehörgang: Arme als Rohr, weitergeben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Trommelfell: Handflächen schwingen, dann tippen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hammer: sanft an die Schulter tippen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Amboss: sanft an die Schulter tippen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Steigbügel: sanft an die Schulter tippen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hörschnecke: Arme wie Wellen, Hand reichen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hörnerv: nur noch Hand drücken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gehirn: wegschauen, dann Trommel oder Triangel raten",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten Hörweg",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ohrmuschel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 6C18 4 8 28 20 44C26 52 22 62 34 60C42 58 42 48 36 44C46 38 52 30 52 22C52 14 48 8 40 6'/><path d='M38 16c-12 0 -16 14 -8 22'/></svg>"
+     },
+     {
+      "v": "Trommelfell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 16h36M4 48h36'/><ellipse cx='42' cy='32' rx='6' ry='19'/><path d='M12 24c5 5 5 11 0 16M24 24c5 5 5 11 0 16M54 22c5 7 5 13 0 20'/></svg>"
+     },
+     {
+      "v": "Gehörknöchelchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='20' r='6'/><path d='M11 26l5 22'/><path d='M22 18h18v8c-5 0-6 5-6 10l-3 14-4-14c0-6-1-10-5-10z'/><path d='M44 50h16M46 50c-3-26 15-26 12 0'/><circle cx='52' cy='27' r='3'/></svg>"
+     },
+     {
+      "v": "Hörschnecke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 34c0 -34 50 -34 50 0c0 30 -40 32 -40 6c0 -22 30 -22 30 -4c0 14 -18 14 -18 4'/></svg>"
+     },
+     {
+      "v": "Gehirn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M9 38C2 33 6 20 16 20C18 10 32 7 38 13C48 10 60 19 56 28C64 34 58 45 46 43C42 49 31 48 28 43C18 47 9 46 9 38Z'/><path d='M40 45c0 6 2 10 6 14'/><path d='M17 30c4-7 8 3 13-2s6-6 11-2M19 38c5-5 9 2 14 0s7-4 13-1M42 20c2 4 6 3 8 7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Vom Trommelschlag bis ins Gehirn\n\nTrommel und Luft schwingen\nOhrmuschel fängt auf\nTrommelfell schwingt mit\nHammer, Amboss, Steigbügel geben weiter\nFlüssigkeit in der Hörschnecke schwingt, Härchen bewegen sich\nHörnerv: Signal\nGehirn: Das ist eine Trommel!"
+   },
+   {
+    "id": "k4",
+    "name": "Lösung der Kette",
+    "art": "text",
+    "text": "1 Trommel\n2 Luft\n3 Ohrmuschel\n4 Gehörgang\n5 Trommelfell\n6 Hammer\n7 Amboss\n8 Steigbügel\n9 Hörschnecke\n10 Hörnerv\n11 Gehirn"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Trichter am Ohr",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Paar einen Papierkegel: „Haltet die Spitze nur außen ans Ohr, nichts hineinstecken. Hört leise gesprochene Zahlen mit und ohne Trichter am Ohr. Welche Station des Weges habt ihr verändert?“\nEin Kind flüstert aus zwei Metern Abstand, das andere sagt die Zahl nach.",
+   "kinder": "Flüstern und hören abwechselnd, vergleichen und benennen die Ohrmuschel als vergrößerte Station.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Papierkegel aus A4, an der Spitze mit kleiner Öffnung"
+    }
+   ],
+   "kommentar": "Die Kinder greifen in eine Station der Kette ein und prüfen ihr Wissen an sich selbst. Lohnt sich, wenn die Kette schnell läuft."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder hören den ganzen Tag, halten sich bei Lärm die Ohren zu und kennen Kopfhörer. Was hinter der Ohrmuschel passiert, sehen sie nie, und das Gehirn kommt in ihrer Erklärung oft nicht vor.",
+   "zukunft": "Der Hörweg ist ein erstes Beispiel dafür, wie ein Sinnesorgan Reize aufnimmt und das Gehirn sie deutet. Darauf bauen Sehen und Fühlen später auf. Auch der Lärmschutz wird erst mit den empfindlichen Härchen verständlich.",
+   "struktur": "Die Schwingung wandert von Station zu Station: Luft, Trommelfell, Knöchelchen, Flüssigkeit, Härchen. Erst dort wird sie zum Signal im Nerv, und erst das Gehirn gibt ihm Bedeutung. Fehlt ein Glied, kommt nichts oder weniger an.",
+   "exemplar": "Die Kette steht für jede Weitergabe, bei der ein Teil auf den nächsten angewiesen ist. Am Ohr lässt sich das besonders gut zeigen, weil die Stationen klare Namen und Aufgaben haben und das Prinzip des Mitschwingens am Becher sichtbar wird.",
+   "zugang": "Die versteckte Trommel wirft die Frage auf, wie aus einem Schlag ein Wissen wird. Der Folienbecher macht das Unsichtbare sichtbar, die Menschenkette macht es am Körper erlebbar.",
+   "bildung": "Die Kinder erfahren, dass sie ein Geräusch nicht einfach aufnehmen, sondern dass ihr Körper es weiterleitet und ihr Gehirn es deutet. Daraus folgt Sorgfalt mit dem eigenen Gehör und dem der anderen.",
+   "reduktion": "Weggelassen sind Bogengänge, Eustachische Röhre, Frequenz und Ortung. Nervensignale werden als Händedruck dargestellt, sie sind in Wirklichkeit elektrisch und viel schneller. Die Kette ist vereinfacht: Geschädigte Härchen nehmen meist nur einen Teil des Hörens weg, nicht alles auf einmal.",
+   "lernaufgabe": "„Gebt das Zeichen der Trommel so weiter, dass das Gehirn erraten kann, was geklungen hat.“ Nur eine richtige Reihenfolge und ein verlässliches Weitergeben führen zum Ziel. So wird die Abhängigkeit der Stationen zur eigenen Erfahrung.",
+   "methodik": "Vor der Kette steht der Folienbecher, damit das Mitschwingen nicht bloß behauptet wird. Die Kinder spielen erst, dann schreiben sie, weil die Fachnamen dann schon an Bewegungen hängen. Zwei Ketten halten alle in Aktion, die Prüfkinder sichern die Richtigkeit.",
+   "diff": "Alle zeichnen, beobachten und spielen. Basis: kurze Rollen und fünf Bildkarten legen. Erweitert: Hammer, Nerv, Gehirn oder Prüfrolle, Blatt mit Sätzen, Ohrbild und Härchenfrage. Entschieden wird nach dem Becherversuch, wer beim Lesen sicher ist.",
+   "schwierig": "Kinder meinen, der Ton komme als Ding ins Ohr: fragen, was am Becher gewackelt hat. Die Kette wird zum Schubsen: nur sanft, mit offener Hand, sonst neu starten. Am Ende steht „das Ohr hört“: die Stelle im Gehirn zeigen und nach dem Gehirnkind fragen.",
+   "momente": "Bei der Kette: Gibt das Kind nur weiter, was es vom Nachbarn bekommt? Beim Ordnen: Steht das Trommelfell vor den Knöchelchen? Beim Ergänzen der Zeichnung: Erscheint das Gehirn als letzte, deutende Station?"
+  },
+  "ziele": [
+   "Der Schüler kann am Becher mit gespannter Folie genau die hüpfenden Reiskörner beobachten.",
+   "Der Schüler kann in der Menschenkette zuverlässig die eigene Station des Hörwegs darstellen.",
+   "Der Schüler kann mit Bildkarten oder auf dem Blatt in der richtigen Reihenfolge die Stationen vom Trommelschlag bis zum Gehirn ordnen.",
+   "Der Schüler kann im Vergleich mit der ersten Zeichnung nachvollziehbar erklären, dass Trommelfell, Knöchelchen und Schnecke eine Schwingung weitergeben und erst das Gehirn sie deutet."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Der Weg ins Gehirn",
+   "s": {
+    "titel": "Der Weg ins Gehirn",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Wie kommt der Ton ins Gehirn? Nummeriere.",
+     "sym": [
+      "nummerieren"
+     ],
+     "ton": "trommel",
+     "n": 7,
+     "erste": true,
+     "nrFeld": "frei",
+     "quelle": false,
+     "typ": "schallweg",
+     "perm": [
+      6,
+      5,
+      0,
+      4,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "anw": "Schreibe die Zahl aus dem Bild neben das Wort.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMDAgMTYwJyB3aWR0aD0nMTIwMCcgaGVpZ2h0PSc2NDAnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzE2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNNjIgMjJDMjggMTggMTQgNTggMzAgOTJDMzggMTA4IDM0IDEzMiA1MiAxMzRDNjYgMTM2IDY2IDExOCA1OCAxMDhDNzQgMTAwIDcwIDkwIDgyIDg0Jy8+PHBhdGggZD0nTTYwIDM2QzQwIDM2IDM0IDYyIDQ0IDgwQzUwIDg4IDYwIDgwIDU4IDcyJy8+PHBhdGggZD0nTTYyIDYwQzg4IDYyIDExMCA1OCAxNDYgNjJNODIgODRDMTA0IDgwIDEyMCA4NCAxNDAgODQnLz48cGF0aCBkPSdNMTQ2IDU2TDE0MCA5Micgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTE0NyA3MGwxMiAtMTBsNiA1bC03IDV6TTE2NSA2MmwxMCA0bC0yIDEwbC04IC00ek0xNzYgNzRsMTIgLTJsMiAxMGwtMTAgMnonLz48cGF0aCBkPSdNMTkyIDc4YzAgLTIyIDM2IC0yMiAzNiAyYzAgMjAgLTI4IDIyIC0yOCA0YzAgLTE0IDE4IC0xNCAxOCAtMmMwIDggLTEwIDggLTEwIDInLz48cGF0aCBkPSdNMjI2IDkwQzI0NCAxMDAgMjU0IDExMCAyNzAgMTEyTTIyNCA5NkMyNDAgMTA4IDI1MiAxMTggMjY4IDEyMCcvPjxwYXRoIGQ9J00zMCA0NUwzNiAyMCcgc3Ryb2tlLXdpZHRoPScwLjcnLz48Y2lyY2xlIGN4PSczMCcgY3k9JzQ1JyByPScxLjYnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nMzYnIHk9JzE0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nYm9sZCc+MTwvdGV4dD48cGF0aCBkPSdNMTAwIDcyTDExMiAzNicgc3Ryb2tlLXdpZHRoPScwLjcnLz48Y2lyY2xlIGN4PScxMDAnIGN5PSc3Micgcj0nMS42JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzExMicgeT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnIGZvbnQtd2VpZ2h0PSdib2xkJz4yPC90ZXh0PjxwYXRoIGQ9J00xNDMgOTBMMTAwIDEyOCcgc3Ryb2tlLXdpZHRoPScwLjcnLz48Y2lyY2xlIGN4PScxNDMnIGN5PSc5MCcgcj0nMS42JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzEwMCcgeT0nMTQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nYm9sZCc+MzwvdGV4dD48cGF0aCBkPSdNMTcyIDcyTDE3NiAxMzgnIHN0cm9rZS13aWR0aD0nMC43Jy8+PGNpcmNsZSBjeD0nMTcyJyBjeT0nNzInIHI9JzEuNicgZmlsbD0nYmxhY2snLz48dGV4dCB4PScxNzYnIHk9JzE1MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMycgZm9udC13ZWlnaHQ9J2JvbGQnPjQ8L3RleHQ+PHBhdGggZD0nTTIxMiA2NkwyMTAgMzAnIHN0cm9rZS13aWR0aD0nMC43Jy8+PGNpcmNsZSBjeD0nMjEyJyBjeT0nNjYnIHI9JzEuNicgZmlsbD0nYmxhY2snLz48dGV4dCB4PScyMTAnIHk9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nYm9sZCc+NTwvdGV4dD48cGF0aCBkPSdNMjUwIDEwOEwyNjIgMTI4JyBzdHJva2Utd2lkdGg9JzAuNycvPjxjaXJjbGUgY3g9JzI1MCcgY3k9JzEwOCcgcj0nMS42JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzI2MicgeT0nMTQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nYm9sZCc+NjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.5333,
+     "breite": 42,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMDAgMTYwJyB3aWR0aD0nMTIwMCcgaGVpZ2h0PSc2NDAnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzE2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNNjIgMjJDMjggMTggMTQgNTggMzAgOTJDMzggMTA4IDM0IDEzMiA1MiAxMzRDNjYgMTM2IDY2IDExOCA1OCAxMDhDNzQgMTAwIDcwIDkwIDgyIDg0Jy8+PHBhdGggZD0nTTYwIDM2QzQwIDM2IDM0IDYyIDQ0IDgwQzUwIDg4IDYwIDgwIDU4IDcyJy8+PHBhdGggZD0nTTYyIDYwQzg4IDYyIDExMCA1OCAxNDYgNjJNODIgODRDMTA0IDgwIDEyMCA4NCAxNDAgODQnLz48cGF0aCBkPSdNMTQ2IDU2TDE0MCA5Micgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTE0NyA3MGwxMiAtMTBsNiA1bC03IDV6TTE2NSA2MmwxMCA0bC0yIDEwbC04IC00ek0xNzYgNzRsMTIgLTJsMiAxMGwtMTAgMnonLz48cGF0aCBkPSdNMTkyIDc4YzAgLTIyIDM2IC0yMiAzNiAyYzAgMjAgLTI4IDIyIC0yOCA0YzAgLTE0IDE4IC0xNCAxOCAtMmMwIDggLTEwIDggLTEwIDInLz48cGF0aCBkPSdNMjI2IDkwQzI0NCAxMDAgMjU0IDExMCAyNzAgMTEyTTIyNCA5NkMyNDAgMTA4IDI1MiAxMTggMjY4IDEyMCcvPjxwYXRoIGQ9J00zMCA0NUwzNiAyMCcgc3Ryb2tlLXdpZHRoPScwLjcnLz48Y2lyY2xlIGN4PSczMCcgY3k9JzQ1JyByPScxLjYnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nMzYnIHk9JzE0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nYm9sZCc+MTwvdGV4dD48cGF0aCBkPSdNMTAwIDcyTDExMiAzNicgc3Ryb2tlLXdpZHRoPScwLjcnLz48Y2lyY2xlIGN4PScxMDAnIGN5PSc3Micgcj0nMS42JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzExMicgeT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnIGZvbnQtd2VpZ2h0PSdib2xkJz4yPC90ZXh0PjxwYXRoIGQ9J00xNDMgOTBMMTAwIDEyOCcgc3Ryb2tlLXdpZHRoPScwLjcnLz48Y2lyY2xlIGN4PScxNDMnIGN5PSc5MCcgcj0nMS42JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzEwMCcgeT0nMTQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nYm9sZCc+MzwvdGV4dD48cGF0aCBkPSdNMTcyIDcyTDE3NiAxMzgnIHN0cm9rZS13aWR0aD0nMC43Jy8+PGNpcmNsZSBjeD0nMTcyJyBjeT0nNzInIHI9JzEuNicgZmlsbD0nYmxhY2snLz48dGV4dCB4PScxNzYnIHk9JzE1MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMycgZm9udC13ZWlnaHQ9J2JvbGQnPjQ8L3RleHQ+PHBhdGggZD0nTTIxMiA2NkwyMTAgMzAnIHN0cm9rZS13aWR0aD0nMC43Jy8+PGNpcmNsZSBjeD0nMjEyJyBjeT0nNjYnIHI9JzEuNicgZmlsbD0nYmxhY2snLz48dGV4dCB4PScyMTAnIHk9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nYm9sZCc+NTwvdGV4dD48cGF0aCBkPSdNMjUwIDEwOEwyNjIgMTI4JyBzdHJva2Utd2lkdGg9JzAuNycvPjxjaXJjbGUgY3g9JzI1MCcgY3k9JzEwOCcgcj0nMS42JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzI2MicgeT0nMTQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nYm9sZCc+NjwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.5333
+      }
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Hörschnecke",
+       "[5]",
+       "Ohrmuschel",
+       "[1]"
+      ],
+      [
+       "Trommelfell",
+       "[3]",
+       "Gehörknöchelchen",
+       "[4]"
+      ],
+      [
+       "Hörnerv",
+       "[6]",
+       "Gehörgang",
+       "[2]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": false,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,18,0,18",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Härchen in der Schnecke wachsen nicht nach. Warum ist das schlimm?",
+     "loesung": "Abgebrochene Härchen geben nichts mehr weiter, und das bleibt so.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

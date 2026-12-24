@@ -1,0 +1,676 @@
+{
+ "thema": "werken/werkraum-sicherheit",
+ "titel": "Wohin fliegt der Schleifstaub? Sauber machen ohne Pusten",
+ "kurz": "Die Kinder verfolgen Schleifstaub auf schwarzen Streifen, sortieren Aufräumwege und säubern ihre Werkbank ohne Pusten.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Arbeitsplatz nach dem Schleifen staubarm und sicher aufräumen und die Regel begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-9",
+    "t": "den Arbeitsplatz zweckmäßig und unfallsicher einrichten sowie aufräumen (BO),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wohin der Schleifstaub fliegt und wie ich ihn richtig wegbekomme.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Schleifen an drei schwarzen Streifen",
+     "mass": "durch Vergleichen und Aufschreiben",
+     "inhalt": "die Verteilung des Staubs",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Streifen mit dem meisten Staub",
+     "erw": "mit einem Satz zu jedem Abstand und einem Vergleich mit der Vermutung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bildkarten",
+     "mass": "richtig und mit einem Grund",
+     "inhalt": "Handfeger, Sauger und verbotene Wege",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Aufräumbildern in der richtigen Reihenfolge",
+     "erw": "mit allen sieben Karten und einer Begründung für jedes Verbot"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der eigenen Werkbank",
+     "mass": "vollständig nach dem Aufräumplan",
+     "inhalt": "das Saubermachen",
+     "op": "durchführen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "Schritt für Schritt mit Bildplan und Partnerkind",
+     "erw": "mit Kontrolle durch ein dunkles Tuch und Nachbesserung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Holzstaub nicht weggeblasen oder gefegt wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Staub darf man nicht pusten, weil …“",
+     "erw": "mit der zusätzlichen Erklärung, warum schon genaues Sägen Staub spart"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der helle Ärmel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zieht einen dunklen Ärmel über und schleift kurz an einem Holzrest.\nZeigt wortlos den Ärmel mit hellen Spuren.\nFragt: „Woher kommt das Helle? Wohin ist der Rest geflogen?“\nSammelt Vermutungen und nennt das Ziel: „Wir verfolgen die Spur und lernen, sie richtig wegzuräumen.“",
+    "kinder": "Sehen die hellen Spuren und beschreiben sie.\nVermuten: „Das ist vom Holz“, „Überall in der Luft“, „Auf dem Tisch“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "dunkler Ärmel oder dunkles Tuch, Holzrest, Schleifpapier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Am dunklen Stoff sieht man, was sonst übersehen wird. Die Frage nach dem Rest führt zur Spurensuche."
+   },
+   {
+    "phase": "Spurensuche: Wie weit fliegt er?",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt: „Schleifpapier auf den Karton kleben. Ein Kind reibt das Holz in gleichen Zügen, 20 Züge, langsam. Nicht pusten.“\nMisst mit den Kindern: ein Streifen direkt neben dem Schleifpapier, einer in 10 cm und einer in 30 cm Abstand.\nLässt vor dem Schleifen vermuten und ankreuzen.\nGeht herum und fragt: „Auf welchem Streifen ist am meisten? Was spürt dein Finger?“",
+    "kinder": "Vermuten, legen die Streifen, schleifen 20 Züge.\nVergleichen die Streifen mit Blick und Finger, tragen ein.\nHalten die Finger vom Gesicht weg.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Holzrest aus Linde oder Kiefer, Schleifpapier (Körnung 80), 3 schwarze Papierstreifen, Klebeband, Lineal"
+     }
+    ],
+    "kommentar": "Gleiche Züge und gleiche Abstände machen den Vergleich nachvollziehbar. Die Kinder sehen den Staub dort, wo sie ihn nicht erwartet haben.",
+    "auftrag": [
+     "11 Minuten",
+     "Findet heraus, wie weit der Schleifstaub kommt.",
+     "Zu zweit: eines schleift, eines misst und schreibt",
+     "Lineal, Lehrkraft",
+     "Fertig, wenn alle drei Streifen beschrieben sind.",
+     "Vergleicht mit eurer Vermutung.",
+     "Spurentabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Streifen liegen auf vorgezeichneten Marken. Die Kinder zeigen und schreiben ein Wort: viel, wenig, nichts."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Kinder messen selbst und schreiben je Streifen einen Satz mit Vergleich."
+     }
+    ]
+   },
+   {
+    "phase": "Sortieren: Was räumt man womit weg?",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Vierergruppe die sieben Aufräumkarten und zwei Schilder: „So räumen wir auf“ und „Verboten“.\nSagt: „Legt die erlaubten Karten in die richtige Reihenfolge und die anderen unter Verboten.“ Fragt: „Womit kommt was weg und warum?“\nLiest nach dem Legen die Regeln vor: Staub wird aufgesaugt, nur Späne und grobe Stücke kehrt man. Staub bläst man nicht weg.\nErklärt: „Holzstaub kann Allergien auslösen und sogar Brände verursachen.“",
+    "kinder": "Legen die erlaubten Karten in eine Reihe und die verbotenen darunter und begründen.\nKorrigieren nach den Regeln: „Der Staub darf nicht in die Luft.“\nTragen die Wörter in die Tabelle ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufräumkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schilder"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Sortierung wird mit der eigenen Spurensuche begründet: Was man aufwirbelt, liegt später überall.",
+    "auftrag": [
+     "8 Minuten",
+     "Ordnet die erlaubten Karten und legt die anderen unter „Verboten“.",
+     "In der Vierergruppe",
+     "Schilder, Tabelle auf dem Blatt",
+     "Fertig, wenn alle Karten liegen und ein Grund gesagt ist.",
+     "Gruppen vergleichen mit der Lehrkraft.",
+     "Kartensortierung"
+    ]
+   },
+   {
+    "phase": "Aufräumen an der eigenen Werkbank",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Nennt die Reihenfolge: erst grobe Stücke und Späne, dann saugen, dann feucht wischen, dann Hände waschen. Alles Werkzeug an seinen Platz.\nLässt zwei Sauger reihum wandern und hilft beim Halten der Düse. Steckt selbst ein und aus und legt das Kabel so, dass niemand stolpert.\nGibt Paaren, die warten, den Aufräumplan zum Zeichnen.\nPrüft am Schluss mit einem dunklen Tuch Stichproben.",
+    "kinder": "Sammeln Stücke ein, saugen, wischen feucht nach.\nZeichnen beim Warten ihren Aufräumplan.\nFalten die staubigen Streifen nach innen und werfen sie weg.\nWischen mit dem dunklen Tuch und bessern nach, räumen Werkzeug weg, waschen die Hände.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Sauger für Holzstaub, Handschaufel und Handfeger, feuchte Tücher, dunkle Prüftücher, Waschbecken"
+     }
+    ],
+    "kommentar": "Die Kinder handeln sofort nach der Regel an ihrem Platz. Die Probe mit dem dunklen Tuch zeigt, ob es wirklich sauber ist.",
+    "auftrag": [
+     "12 Minuten",
+     "Räumt eure Werkbank sauber auf.",
+     "Zu zweit, der Sauger wandert reihum",
+     "Aufräumplan, Partnerkind, Lehrkraft",
+     "Fertig, wenn das Prüftuch hell bleibt, Werkzeug weg ist und die Hände gewaschen sind.",
+     "Partnerkind wischt mit dem dunklen Tuch.",
+     "Sauberer Platz und Aufräumplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder ordnen vier Bilder (Späne kehren, saugen, wischen, Hände waschen) und arbeiten danach Schritt für Schritt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Kinder zeichnen den Plan selbst und prüfen nach dem Wischen mit dem dunklen Tuch auch den Boden unter dem Platz."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum nicht pusten?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Kommt auf den Ärmel vom Anfang zurück: „Wo war der Staub überall?“\nFragt: „Was passiert, wenn man ihn wegpustet?“ und „Warum saugt man ihn lieber auf?“\nFragt die schnellen Kinder: „Wie kann man schon beim Sägen Staub sparen?“\nDaumenprobe: „Ich räume nach dem Schleifen richtig auf.“",
+    "kinder": "Berichten: „Auf dem ersten Streifen lag viel, am Finger sah man ihn auch.“\nAntworten: „Dann fliegt er wieder in die Luft und wir atmen ihn ein.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Regel wird mit der eigenen Beobachtung begründet und nicht nur wiederholt."
+   }
+  ],
+  "material": "Je Paar: 1 Holzrest aus Linde oder Kiefer (kein Buchen- oder Eichenholz, keine Span- oder Faserplatte), Schleifpapier (Körnung 80), 3 schwarze Papierstreifen 10 x 20 cm, Klebeband, Lineal, 1 dunkles Tuch\nJe Gruppe: 1 Satz Aufräumkarten und Schilder\nFür alle: 2 Sauger, die für Holzstaub geeignet sind, 6 Handschaufeln mit Handfegern, feuchte Lappen, Waschbecken",
+  "notizen": "Plan B\n– Auf dem 30-cm-Streifen ist nichts zu sehen: Fingerprobe oder dunkles Tuch nutzen; die Frage bleibt, was in der Luft schwebt.\n– Nur 1 Sauger: Die Paare wischen erst nach dem Saugen feucht, inzwischen zeichnen sie den Plan.\nSicherheit\n– Kinder mit Asthma oder Holzallergie schleifen, saugen und kehren nicht, sie messen, schreiben und räumen Werkzeug weg. Vorher nach Allergien fragen.\n– Nicht pusten, nicht in die Augen reiben, Schleifpapier nicht ausklopfen.\n– Staubbeutel leert die Lehrkraft.\n– Nach der Stunde lüften.",
+  "sachanalyse": "Holzstaub\n– Holzstäube können Brände und Explosionen verursachen [[dguvholz]]\n– Holzstäube können sensibilisieren und Allergien auslösen [[dguvholz]]\n– Feinstäube einiger Hölzer sind als krebserzeugend eingestuft [[dguvholz]]\nStaub vermeiden\n– Geschliffen wird nur so viel wie nötig, vorher wird genau gesägt und geraspelt [[dguvholz]]\n– Schleifpapier wird nicht ausgeklopft und Staub nicht beiseitegeblasen [[dguvholz]]\nRichtig sauber machen\n– Holzstaub wird mit einem geeigneten Staubsauger aufgenommen, Fegen mit dem Besen ist verboten [[dguvholz]]\n– Holzstäube werden aufgesaugt, nur Späne und grobe Stücke werden gekehrt [[kmbwte 2, 3]]\n– Nach der Arbeit werden Werkzeuge gereinigt und an festen Orten gelagert [[swk 36]]\n– Danach wäscht man die Hände und lüftet den Raum [[swk 36]]\n– In einer österreichischen Werkraumordnung wird Werkzeug gereinigt an seinen Platz zurückgeräumt [[oot 33]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Werkraum und haben schon mit Schleifpapier gearbeitet. Sie können mit dem Lineal in Zentimetern messen und in Partnerarbeit zusammenarbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal Abstände von 10 und 30 cm messen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben oder ankreuzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sicher und ohne Herumwirbeln schleifen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Holzstaub kann man einfach wegpusten oder wegfegen."
+    },
+    {
+     "t": "Staub ist nur Schmutz und kann nicht schaden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "vorgezeichnete Marken für die Streifen und vier Bildkarten für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "alle sieben Karten, Begründungen und eigener Plan für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Staub, Späne, saugen, kehren an Gegenständen zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Sauger prüfen und Waschgang in der Reihenfolge planen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit dem Hausmeister klären, welche Sauger für Holzstaub geeignet sind (mindestens Staubklasse M), und 2 bereitstellen",
+    "tage": 7
+   },
+   {
+    "t": "Die Klassenlehrkraft nach Asthma und Holzallergien fragen",
+    "tage": 7
+   },
+   {
+    "t": "Den Schleifversuch selbst ausprobieren: Bei 20 Zügen mit Körnung 80 soll mindestens auf dem Streifen direkt daneben Staub zu sehen sein",
+    "tage": 3
+   },
+   {
+    "t": "Holzreste aus Linde oder Kiefer und 36 schwarze Streifen zuschneiden, Aufräumkarten und Schilder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Feuchte Lappen bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Aufräumkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Späne kehren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M36 26L60 8' stroke-width='6'/><path d='M22 26l18 0 4 10-26 0z' stroke-width='3'/><path d='M20 37l-4 14M26 37l-3 15M32 37l-1 15M38 37l1 15M42 37l4 13' stroke-width='2.5'/><path d='M3 56q3-6 7-2t-3 4M14 60q4-5 7-1M4 46q4-4 6 0' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "saugen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='34' width='28' height='22' rx='6'/><circle cx='13' cy='57' r='4'/><circle cx='28' cy='57' r='4'/><path d='M20 34c0-24 24-24 28-6l8 30'/><path d='M50 58h12'/></svg>"
+     },
+     {
+      "v": "feucht wischen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 22l40-6 8 30-40 8z'/><path d='M16 32l30-5M20 42l30-5'/><path d='M12 56q3 6 0 6t0-6M28 58q3 6 0 6t0-6'/></svg>"
+     },
+     {
+      "v": "Hände waschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 26h26l12 8M36 26v-8h-8'/><path d='M46 36q4 6 0 8t0-8'/><path d='M14 56c4-10 20-12 34-6M14 56h34'/></svg>"
+     },
+     {
+      "v": "pusten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='32' r='13'/><circle cx='16' cy='28' r='1.5' fill='black'/><path d='M28 36h4M36 28q8-4 14 2M36 36q10 0 18 4M36 44q8 2 12 8'/><path d='M8 8l48 48' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Staub fegen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M40 6L24 40'/><path d='M14 38l22 10-6 14-24-10z'/><path d='M42 54h2M50 48h2M52 58h2'/><path d='M8 8l48 48' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Papier ausklopfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M12 14h24v30H12z'/><path d='M40 24l10-6M42 34h14M40 44l10 6M16 52h2M26 56h2M36 52h2'/><path d='M8 8l48 48' stroke-width='5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schilder zum Sortieren",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "So räumen wir auf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verboten",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wohin fliegt der Staub?\n\nSpäne und grobe Stücke   Hand oder Handfeger\nfeiner Staub             Staubsauger\npusten, fegen, klopfen   verboten\n\nDanach: feucht wischen, Werkzeug an den Platz, Hände waschen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Werkbank-Wächter",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Schreiben"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe eine Situation: „Timo klopft das Schleifpapier am Tisch aus.“ und „Lia fegt den Staub mit dem Besen.“\nSagt: „Schreibt, was ihr dem Kind sagt und was es stattdessen tut.“",
+   "kinder": "Besprechen die Situation und schreiben einen Rat.\nNennen: „Nicht klopfen, sonst fliegt der Staub. Lieber saugen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Zettel mit Satz"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Regel auf erfundene Fälle an. Lohnt sich für schnelle Gruppen."
+  },
+  "dida": {
+   "exemplar": "Der Schleifstaub steht für alles, was beim Arbeiten unbemerkt in die Luft gelangt. An ihm lernen die Kinder, dass Sauberkeit im Werkraum der Gesundheit dient und eine eigene Arbeitstechnik ist.",
+   "gegenwart": "Kinder wischen Krümel weg oder pusten Radierfussel vom Heft. Im Werkraum führt dieselbe Gewohnheit dazu, dass feiner Staub in der Luft schwebt.",
+   "zukunft": "Wer das Aufräumen nach Holzarbeiten beherrscht, kann in weiteren Werkstunden selbstständig arbeiten. Auch beim Sägen und Raspeln wird er auf Genauigkeit achten, um Staub zu sparen.",
+   "struktur": "Schleifen erzeugt Späne und feinen Staub. Grobes fällt herunter und kann aufgesammelt werden. Feines verteilt sich und wird durch Pusten oder Fegen wieder aufgewirbelt. Darum braucht es je nach Teilchengröße ein anderes Gerät.",
+   "zugang": "Der helle Ärmel und die schwarzen Streifen machen sichtbar, was man sonst nicht bemerkt. Die Vermutung vor dem Schleifen gibt jedem etwas zu prüfen.",
+   "reduktion": "Den Kindern werden nur Allergie und Brand genannt. Dass Feinstaub einiger Hölzer Krebs erzeugen kann, weiß die Lehrkraft. Grenzwerte, Filterklassen und Explosionsschutz bleiben bei der Lehrkraft. Hartholzstaub kommt nicht vor.",
+   "methodik": "Erst sehen, dann begründen, dann handeln. Die Spurensuche liegt vor der Regel, weil die Kinder dann wissen, wozu die Regel dient. Sortiert wird in der Gruppe, geräumt zu zweit am eigenen Platz, damit jedes Kind handelt.",
+   "diff": "Alle schleifen, beobachten, sortieren und räumen. Basis arbeitet mit vorgezeichneten Marken und vier Bildern in Reihenfolge. Erweitert misst selbst, begründet die Verbote und erklärt das Sparen durch Sägen. Die Lehrkraft entscheidet beim Schleifen: Wer mit dem Messen nicht zurechtkommt, nimmt die Marken.",
+   "schwierig": "Kinder pusten den Staub zum Schauen vom Streifen: sofort erinnern und den Streifen ersetzen. Auf 30 cm ist nichts zu sehen: Fingerprobe zeigen und die Frage offen lassen. Alle wollen gleichzeitig saugen: Reihenfolge an der Tafel und Plan zeichnen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Schleifen an drei schwarzen Streifen durch Vergleichen und Aufschreiben die Verteilung des Staubs beobachten.",
+   "Die Schülerinnen und Schüler können mit den Bildkarten richtig und mit einem Grund Handfeger, Sauger und verbotene Wege zuordnen.",
+   "Die Schülerinnen und Schüler können an der eigenen Werkbank vollständig nach dem Aufräumplan das Saubermachen durchführen.",
+   "Die Schülerinnen und Schüler können am Ende der Stunde mit eigenen Worten erklären, warum Holzstaub nicht weggeblasen oder gefegt wird."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Spuren und Aufräumplan",
+   "s": {
+    "titel": "Wohin fliegt der Staub?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Vermute vorher: Wie weit kommt der Staub? Kreuze an.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ich vermute:",
+       "direkt daneben",
+       "bis 10 cm",
+       "bis 30 cm"
+      ],
+      [
+       "mein Kreuz",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45,0,0,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schaut nach dem Schleifen auf die Streifen und wischt mit dem Finger. Schreibt auf, was ihr seht.",
+     "loesung": "Zum Beispiel: daneben viel, bei 10 cm wenig, bei 30 cm nichts oder kaum etwas. Das Ergebnis hängt vom Schleifen ab.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Abstand",
+       "Das sehen wir"
+      ],
+      [
+       "daneben",
+       ""
+      ],
+      [
+       "10 cm",
+       ""
+      ],
+      [
+       "30 cm",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was darf man wegräumen mit was? Trage ein: pusten, grobe Stücke, feiner Staub, Papier ausklopfen, Späne, Staub fegen.",
+     "loesung": "Handfeger: grobe Stücke, Späne. Staubsauger: feiner Staub. Verboten: pusten, fegen (Staub), Papier ausklopfen.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Hand oder Handfeger",
+       "Staubsauger",
+       "Verboten"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,0,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Mein Aufräumplan: Male vier Schritte in die richtige Reihenfolge.",
+     "loesung": "1 grobe Stücke und Späne aufsammeln, 2 Staub saugen, 3 Werkbank feucht abwischen, 4 Hände waschen.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 55,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "1\n2",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "n": 2,
+     "h": 55,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "3\n4",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Warum spart genaues Sägen schon Staub? Begründe.",
+     "loesung": "Wer genau sägt, muss weniger schleifen. Beim Schleifen entsteht feiner Staub.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Das nehme ich mir für die nächste Werkstunde vor:",
+     "loesung": "Zum Beispiel: Ich sauge den Staub auf und puste nie.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

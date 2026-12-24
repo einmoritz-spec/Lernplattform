@@ -1,0 +1,508 @@
+{
+ "thema": "werken/knoten-flechten",
+ "titel": "Loslassen und staunen: Unsere Schnur zwirbelt sich von selbst",
+ "kurz": "Die Kinder drehen zu zweit aus zweifarbigen Fäden eine Kordel und entdecken, warum oft gedrehte Fäden fest zusammenhalten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Kordel aus Fäden drehen und dabei beobachten, was das Drehen mit den Fäden macht",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "das Drehen einer Kordel,"
+   }
+  },
+  "kinderziel": "Heute drehe ich aus zwei Fäden eine feste Schnur.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am losen Faden und an der fertigen Kordel",
+     "mass": "durch Ziehen und Fühlen",
+     "inhalt": "den Unterschied",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die dickere Schnur und mit einem Wort wie „dick“ oder „fest“",
+     "erw": "mit einem Satz, der die Wörter „Faden“ und „Kordel“ enthält"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit mit festen Rollen",
+     "mass": "geduldig in eine Richtung bis zur Kringelprobe",
+     "inhalt": "das Fadenbündel",
+     "op": "drehen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei dicken Fäden in zwei Farben und der Bildfolge neben sich",
+     "erw": "mit drei dünneren Fäden, die länger gedreht werden müssen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einer Wäscheklammer in der Mitte",
+     "mass": "durch Zusammenlegen, Loslassen und Knoten",
+     "inhalt": "eine haltbare Kordel",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe des Partnerkindes oder der Lehrkraft beim Knoten",
+     "erw": "mit einem selbst gebundenen Überhandknoten und einer Vorhersage, wie die Farben in der Kordel liegen werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich einer lose und einer oft gedrehten Kordel",
+     "mass": "mit eigenen Worten oder Gesten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass oft gedrehte Fäden fester zusammenhalten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die festere Schnur und eine Drehbewegung der Hand",
+     "erw": "mit dem Satz „Je öfter ich drehe, desto fester wird sie.“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Schnur, die tanzt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt zwei dicke Fäden in Rot und Blau, an beiden Enden verknotet, in die Mitte. Ein Kind hält den einen Knoten.\nDreht am anderen Ende wortlos mit einem Bleistift, lange und immer in dieselbe Richtung.\nHängt eine Wäscheklammer in die Mitte, geht zum Kind, legt beide Enden zusammen und hält sie hoch. Die Klammer dreht sich.\nFragt erst dann: „Was habt ihr gesehen? Wer hat da gedreht?“ Sammelt Vermutungen, ohne sie zu bewerten.\nSagt: „Heute macht jedes Kind selbst so eine Schnur.“",
+    "kinder": "Schauen still zu und rufen beim Loslassen oft „Oh!“.\nBeschreiben: „Die Klammer dreht sich“, „Die Fäden wickeln sich umeinander“.\nVermuten: „Weil du so lange gedreht hast“, „Die Schnur will sich zurückdrehen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Fadenbündel rot und blau, 1 ungespitzter Bleistift, 1 Wäscheklammer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder sehen den ganzen Vorgang einmal ohne Worte. Das Drehen der Klammer ist die Frage, die die Stunde trägt."
+   },
+   {
+    "phase": "Faden und Kordel in der Hand",
+    "min": 5,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar einen einzelnen Wollfaden und eine fertige kurze Kordel.\nSagt: „Fühlt beide. Zieht vorsichtig. Was ist anders?“\nSammelt Wörter und zeichnet an die Tafel: ein Strich für den Faden, zwei umeinander gewundene Linien für die Kordel.",
+    "kinder": "Ziehen, drehen und rollen beide zwischen den Fingern.\nSagen: „Die ist dicker“, „Die ist fester“, „Da sind zwei Farben drin“, „Der Faden geht leichter auseinander“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Wollfaden (30 cm) und 1 fertige Kordel"
+     }
+    ],
+    "kommentar": "Wer erst fühlt, weiß, woran die eigene Kordel am Ende gemessen wird."
+   },
+   {
+    "phase": "So geht es: fünf Bilder",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt die fünf Bildkarten auf und macht jeden Schritt mit einem Kind langsam vor.\nBild 1: „Du hältst den Knoten fest und bleibst stehen.“\nBild 2: „Ich stecke den Stift zwischen die Fäden und drehe immer so herum wie beim Kurbeln.“\nZeigt die Kringelprobe: geht einen kleinen Schritt näher. „Kringelt sich die Schnur, ist sie genug gedreht.“\nBild 3 und 4: Klammer in die Mitte, zusammen und loslassen.\nBild 5: beide Enden mit einem Knoten schließen.\nNennt zwei Regeln: „Die Schnur kommt nie um den Hals oder um einen Finger. Der Stift bleibt vor dem Bauch.“",
+    "kinder": "Zeigen die Drehrichtung mit dem Zeigefinger in der Luft mit.\nRufen „Kringel!“, sobald sich eine kleine Schlaufe bildet.\nWiederholen die zwei Regeln mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildfolge groß"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Fadenbündel, Bleistift, Klammer"
+     }
+    ],
+    "kommentar": "Die Bildfolge ersetzt das Lesen. Die Kringelprobe gibt ein sichtbares Ende für das Drehen, ohne dass Zahlen gezählt werden müssen."
+   },
+   {
+    "phase": "Die erste Kordel",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Paare neben ihren Tischen aufstehen, mit einem Schritt Abstand zum nächsten Paar: Kind A dreht, Kind B hält.\nGeht von Paar zu Paar, führt bei Bedarf die Hand mit dem Stift und prüft die Drehrichtung.\nFragt: „Spürst du schon, dass die Schnur fester wird? Macht die Kringelprobe.“\nHilft beim Zusammenlegen: „Erst die Klammer in die Mitte, dann geh zu deinem Partner. Die Schnur bleibt straff.“\nHilft beim Knoten über den beiden kleinen Knoten.",
+    "kinder": "A dreht, B hält den Knoten mit beiden Händen vor dem Bauch.\nGehen nach der Kringelprobe zusammen, hängen die Klammer in die Mitte und lassen die Kordel sich winden.\nA macht den Knoten, B hält dabei die Kordel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildfolge für jedes Paar"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Fadenbündel, 2 Bleistifte, 1 Wäscheklammer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Kind A bekommt die eigene Kordel, Kind B ist dabei unentbehrlich. So übt jedes Kind beide Rollen und niemand schaut nur zu.",
+    "auftrag": [
+     "11 Minuten",
+     "Dreh aus deinen Fäden eine Kordel.",
+     "Zu zweit: A dreht, B hält",
+     "Bildkarten, Partnerkind, Lehrkraft",
+     "Fertig, wenn deine Kordel einen Knoten hat.",
+     "Zieh sanft daran: Sie bleibt zusammen.",
+     "Kordel für Kind A"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei dicke Fäden in zwei Farben. Die Bildkarten liegen am Boden vor dem Paar. Beim Knoten hält die Lehrkraft mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Drei dünnere Fäden in drei Farben. Vor dem Loslassen sagen die Kinder, wie die Schnur aussehen wird. Sie knoten allein."
+     }
+    ]
+   },
+   {
+    "phase": "Rollentausch: die zweite Kordel",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt das Signal zum Tausch. „Jetzt dreht Kind B.“\nErinnert: „Kind A prüft die Drehrichtung: immer so herum wie beim Kurbeln.“\nBittet Paare, die fertig sind, die zwei Kordeln nebeneinander zu legen und zu vergleichen.",
+    "kinder": "B dreht, A hält und schaut auf die Drehrichtung.\nLegen beide Kordeln nebeneinander und sagen: „Deine ist fester“, „Meine hat mehr Streifen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildfolge für jedes Paar"
+     },
+     {
+      "typ": "frei",
+      "name": "zweites Fadenbündel, Bleistift, Klammer"
+     }
+    ],
+    "kommentar": "Beim zweiten Mal kennen die Paare die Schritte und helfen einander mit Worten. Das entlastet die Lehrkraft.",
+    "auftrag": [
+     "9 Minuten",
+     "Jetzt wird die Kordel von Kind B gedreht.",
+     "Zu zweit: B dreht, A hält",
+     "Bildkarten, Partnerkind",
+     "Fertig, wenn B eine Kordel mit Knoten hat.",
+     "Legt beide Kordeln nebeneinander und zeigt euch, was gleich ist.",
+     "Kordel für Kind B"
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum hält sie zusammen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt zwei vorbereitete Schnüre in die Mitte: eine nur kurz gedreht und locker, eine oft gedreht und fest.\nFragt: „Welche wurde öfter gedreht? Woran merkt ihr das?“\nZieht an beiden Enden und dreht die lockere auf: „Was passiert mit den Fäden?“\nErklärt: „Beim Drehen drücken sich die Fäden aneinander und reiben. Je öfter gedreht, desto fester.“\nDaumenprobe: „Ich kann erklären, warum meine Kordel zusammenhält.“",
+    "kinder": "Fühlen beide Schnüre und zeigen auf die feste.\nAntworten: „Die hat mehr Kringel“, „Die Fäden sind ganz eng“.\nMachen mit der Hand die Drehbewegung und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je 1 locker und 1 fest gedrehte Kordel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich zweier Schnüre macht aus dem eigenen Handeln eine Einsicht: Das Drehen bewirkt den Halt."
+   }
+  ],
+  "material": "Für 24 Kinder: 24 Fadenbündel plus 6 Ersatz (je 2 dicke Fäden von 75 cm in Rot und Blau, an beiden Enden gemeinsam verknotet), davon 6 bis 8 Erweitert-Bündel mit 3 dünneren Fäden in 3 Farben\n24 ungespitzte Bleistifte, 12 Wäscheklammern plus Ersatz\nJe Paar 1 Wollfaden (30 cm) und 1 fertige kurze Kordel zum Fühlen\nLehrkraft: 1 Vorführbündel, 1 Bleistift, 1 Wäscheklammer, 1 locker und 1 fest gedrehte Kordel, Schere\nFür die Reserve: 12 locker gedrehte Probeschnüre",
+  "notizen": "Plan B\n– Kordel kringelt nicht: weiterdrehen. Dreht das Kind zurück, hilft ein Klebepunkt am Stift: „Der Punkt wandert zum Partner hin und dann weg.“\n– Zu eng im Raum: Die Hälfte dreht im Flur vor der offenen Tür oder die zweite Runde wird in der nächsten Stunde nachgeholt.\n– Knoten gelingt nicht: Ein Gummiband oder die Lehrkraft schließt das Ende.\nErwartetes Ergebnis\n– Aus 75 cm Fäden wird eine Kordel von etwa 30 cm. Die genaue Länge zeigt der Probelauf.\nSicherheit\n– Schnüre nie um Hals, Handgelenk oder Finger wickeln, nicht damit schlagen.\n– Stifte nur ungespitzt und vor dem Bauch halten.",
+  "sachanalyse": "Die Kordel\n– Eine Kordel ist eine runde Schnur aus gedrehten Fäden [[dwkordel]]\n– Verdrillte Fäden reiben stark aneinander, umso mehr, je stärker sie verdreht sind [[spschl]]\n– Das Drehen einer Kordel zählt zu den fadenverstärkenden textilen Fertigungstechniken [[lpwe10 14]]\n– Der Überhandknoten dient zum Anbinden oder Festknoten [[lpwe10 14]]\nWie Seile entstehen\n– Seiler verdrehen zuerst einzelne Garnstränge zu Kardeelen [[lwlseil]]\n– Danach verdrehen sich die Kardeele zum Seil [[lwlseil]]\nDie Kordel im Unterricht\n– Die österreichische Handreichung nennt für die 1. Schulstufe das Schnurdrehen, ein Beispielkriterium heißt „eine Schnur drehen“ [[oot 16, 38]]\n– Dort gehört das Schnurdrehen auch zum Werkstück „Herz“, bei dem Fäden erkundet und gewickelt werden [[oot 12]]\n– Beim Schnurdrehen und Fädeln sollen Kinder ihre Motorik kontrollieren und steuern [[oot 11]]",
+  "lernvoraussetzungen": "Die Kinder kennen Fäden und Wolle aus dem Alltag und können einen Stift in eine Richtung drehen. Lesen ist nicht nötig. Der erste Knoten darf noch mit Hilfe gelingen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Faden festhalten, ohne loszulassen, während das Partnerkind arbeitet",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Drehrichtung nachahmen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wörter wie dick, dünn, fest und locker verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Schnur dreht sich, weil jemand sie dabei heimlich weiterdreht."
+    },
+    {
+     "t": "Eine dicke Schnur ist immer aus einem einzigen dicken Faden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "dicke, zweifarbige Fäden und Bildkarten am Boden für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "drei dünnere Fäden und eine Gegenprobe für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Faden, Kordel, drehen, Knoten beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fadenbündel vorher verknoten und je Paar in eine Schale legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit genau dieser Wolle eine Kordel drehen: Es soll sich nach höchstens drei Minuten ein Kringel bilden. Sonst dünnere Wolle oder kürzere Fäden wählen.",
+    "tage": 3
+   },
+   {
+    "t": "30 Fadenbündel zuschneiden und an beiden Enden verknoten, Erweitert-Bündel mit 3 Farben kennzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Je Paar eine kurze Kordel und einen losen Faden als Fühlprobe vorbereiten, dazu 1 locker und 1 fest gedrehte Vorführkordel und für die Reserve 12 locker gedrehte Probeschnüre",
+    "tage": 1
+   },
+   {
+    "t": "Bildfolge drucken und schneiden: 12 Sätze für die Paare und 1 großer Satz",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildfolge für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='14' r='7'/><path d='M9 21v22M9 43l-5 14M9 43l5 14M9 28l11 6' stroke-width='3'/><circle cx='55' cy='14' r='7'/><path d='M55 21v22M55 43l-5 14M55 43l5 14M55 28l-11 6' stroke-width='3'/><path d='M20 32h24' stroke-width='2'/><path d='M20 37h24' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 29h28' stroke-width='3'/><path d='M2 37h28' stroke-width='6'/><path d='M34 10l-6 46' stroke-width='7'/><path d='M40 12c24 2 26 40 1 41' stroke-width='4'/><path d='M50 46l-10 7 9 8' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 14Q17 30 32 30T62 14' stroke-width='3'/><path d='M27 18L38 60M37 18L26 60' stroke-width='5'/><circle cx='32' cy='38' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='8' r='6' fill='black'/><path d='M29 14C29 20 36 20 36 25S28 30 28 35S36 40 35 45' stroke-width='4'/><path d='M35 14C35 20 28 20 28 25S36 30 36 35S28 40 29 45' stroke-width='2'/><path d='M28 45L37 62M36 45L27 62' stroke-width='4'/><path d='M46 42q10 8 0 17M46 59l8 1M46 59l1-8' stroke-width='2.5'/></svg>"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 32C9 24 15 24 20 32S31 40 36 32S43 24 46 29' stroke-width='5'/><path d='M4 32C9 40 15 40 20 32S31 24 36 32S43 40 46 35' stroke-width='2'/><circle cx='50' cy='32' r='7' fill='black'/><path d='M56 29l7-6M56 35l7 6' stroke-width='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildfolge groß für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='14' r='7'/><path d='M9 21v22M9 43l-5 14M9 43l5 14M9 28l11 6' stroke-width='3'/><circle cx='55' cy='14' r='7'/><path d='M55 21v22M55 43l-5 14M55 43l5 14M55 28l-11 6' stroke-width='3'/><path d='M20 32h24' stroke-width='2'/><path d='M20 37h24' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 29h28' stroke-width='3'/><path d='M2 37h28' stroke-width='6'/><path d='M34 10l-6 46' stroke-width='7'/><path d='M40 12c24 2 26 40 1 41' stroke-width='4'/><path d='M50 46l-10 7 9 8' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 14Q17 30 32 30T62 14' stroke-width='3'/><path d='M27 18L38 60M37 18L26 60' stroke-width='5'/><circle cx='32' cy='38' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='8' r='6' fill='black'/><path d='M29 14C29 20 36 20 36 25S28 30 28 35S36 40 35 45' stroke-width='4'/><path d='M35 14C35 20 28 20 28 25S36 30 36 35S28 40 29 45' stroke-width='2'/><path d='M28 45L37 62M36 45L27 62' stroke-width='4'/><path d='M46 42q10 8 0 17M46 59l8 1M46 59l1-8' stroke-width='2.5'/></svg>"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 32C9 24 15 24 20 32S31 40 36 32S43 24 46 29' stroke-width='5'/><path d='M4 32C9 40 15 40 20 32S31 24 36 32S43 40 46 35' stroke-width='2'/><circle cx='50' cy='32' r='7' fill='black'/><path d='M56 29l7-6M56 35l7 6' stroke-width='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Kordel\n\n1 Faden:     ________\n2 Fäden gedreht:  ≈≈≈≈≈≈\n\noft gedreht   =   fest\nwenig gedreht  =   locker"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Anhänger dran und Gegenprobe",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt, wie die Schlaufe der Kordel durch das Loch am Reißverschluss gesteckt und das Knotenende durchgezogen wird.\nGibt jedem Paar eine der lockeren Probeschnüre: „Dreht ein Ende in die andere Richtung. Was passiert mit den Farben?“",
+   "kinder": "Befestigen den Anhänger am Mäppchen oder Ranzen.\nDrehen zurück und sehen, dass sich die beiden Farben wieder trennen. Sagen: „Jetzt geht sie auf.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 lockere Probeschnur, Mäppchen mit Reißverschluss"
+    }
+   ],
+   "kommentar": "Die Gegenprobe zeigt, dass es auf die Drehrichtung ankommt. Lohnt sich, wenn beide Kordeln früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "An der Kordel erleben die Kinder, dass aus weichen Fäden durch eine Arbeitstechnik etwas Festeres wird. Dasselbe Prinzip begegnet ihnen später bei Zopf, Seil und Garn. Es ist ein Verfahren ohne Werkzeug außer einem Stift.",
+   "gegenwart": "Kordeln hängen an Kapuzen, Turnbeuteln und Reißverschlüssen. Die Kinder ziehen täglich daran, haben aber meist noch nie gesehen, wie so eine Schnur entsteht.",
+   "zukunft": "Auf dem Drehen bauen das Flechten und das Herstellen eigener Schnüre für Spielgeräte auf. Auch der Aufbau eines Fadens aus Fasern wird damit verständlich. Die Erfahrung, dass zwei Kinder für ein Werkstück zusammenarbeiten, bleibt.",
+   "struktur": "Drehen baut Spannung in die Fäden ein. Legt man das gespannte Bündel zusammen, wickeln sich die Hälften umeinander. Je öfter gedreht wird, desto enger liegen die Fäden und desto fester hält die Schnur. Die Kordel wird dabei etwa halb so lang und doppelt so dick.",
+   "zugang": "Die Klammer, die sich von selbst dreht, ist das Rätsel des Anfangs. Zwei Farben machen die Windungen sichtbar, und die Kringelprobe lässt das Kind den richtigen Zeitpunkt selbst sehen.",
+   "reduktion": "Gedreht wird nur mit fertiger Wolle. Wie Fasern zu Garn gesponnen werden und warum die Drehrichtungen beim Zurückwickeln gegenläufig sind, bleibt weg. Es genügt: Gedrehte Fäden drücken sich aneinander und wickeln sich beim Zusammenlegen.",
+   "methodik": "Erst sehen, dann fühlen, dann selbst tun. Die Partnerarbeit ergibt sich aus der Sache, weil eine Kordel zwei Hände am anderen Ende braucht. Zwei kurze Runden statt einer langen halten die Aufmerksamkeit und lassen beide Kinder beide Rollen ausprobieren.",
+   "diff": "Alle drehen eine eigene Kordel. Basis hat zwei dicke Fäden in zwei Farben und die Bildkarten vor sich. Erweitert hat drei dünnere Fäden in drei Farben und knotet allein. Beim Vormachen entscheidet die Lehrkraft, wem sie die dickeren Fäden gibt: Kindern, die den Stift noch unsicher führen.",
+   "schwierig": "Kinder drehen mal links, mal rechts herum: Die Lehrkraft führt die Hand einige Runden mit. Beim Zusammengehen wird die Schnur locker und verknäult: „Straff bleiben, bis die Klammer hängt.“ Ein Kind lässt zu früh los: Knoten wieder halten lassen und kurz nachdrehen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am losen Faden und an der fertigen Kordel durch Ziehen und Fühlen den Unterschied beschreiben.",
+   "Die Schülerinnen und Schüler können zu zweit mit festen Rollen geduldig in eine Richtung bis zur Kringelprobe das Fadenbündel drehen.",
+   "Die Schülerinnen und Schüler können mit einer Wäscheklammer in der Mitte durch Zusammenlegen, Loslassen und Knoten eine haltbare Kordel herstellen.",
+   "Die Schülerinnen und Schüler können beim Vergleich einer lose und einer oft gedrehten Kordel mit eigenen Worten oder Gesten beschreiben, dass oft gedrehte Fäden fester zusammenhalten."
+  ]
+ },
+ "blaetter": []
+}

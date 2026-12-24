@@ -1,0 +1,837 @@
+{
+ "thema": "werken/fasern-faeden",
+ "titel": "In deiner Jeans wächst ein Feld: Von der Kapsel zum Stoff",
+ "kurz": "Die Kinder entkörnen Baumwolle, brechen und hecheln Flachs, drehen Fäden und rechnen nach, wie viel Wasser Baumwolle braucht.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wegstreifen: Vom Feld bis zum Hemd",
+   "s": {
+    "titel": "Vom Feld bis zum Hemd",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Weg",
+       "Baumwolle",
+       "Leinen (Flachs)"
+      ],
+      [
+       "die Pflanze (malen)",
+       "",
+       ""
+      ],
+      [
+       "die Faser (ankleben)",
+       "",
+       ""
+      ],
+      [
+       "mein Faden (ankleben)",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 40,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "38, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Schreibe zu jedem Weg, wie man die Fasern vom Rest trennt.",
+     "loesung": "Baumwolle: entkörnen. Flachs: brechen und hecheln.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ist eine Naturfaser immer besser? Nenne etwas dafür und dagegen. Was kannst du tun?",
+     "loesung": "Dafür: sie wächst nach. Dagegen: Baumwolle braucht sehr viel Wasser. Ich kann Kleidung länger tragen, weitergeben oder tauschen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Welche Faser passt wozu?",
+   "s": {
+    "titel": "Welche Faser passt wozu?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Woher kommt die Faser? Lies und kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Faser und Steckbrief",
+       "Tier",
+       "Pflanze",
+       "Erdöl"
+      ],
+      [
+       "**Wolle:** vom Schaf geschoren, hält warm",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "**Baumwolle:** aus Kapseln, saugt viel Wasser auf",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "**Leinen:** aus Flachsstängeln, kühlt",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "**Seide:** aus dem Kokon der Seidenraupe",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "**Polyester:** aus Erdöl, trocknet schnell",
+       "☐",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 17, 22, 19",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Faser passt? Begründe mit einer Eigenschaft.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das soll es werden",
+       "Faser",
+       "weil …"
+      ],
+      [
+       "ein Handtuch",
+       "[Baumwolle]",
+       "[sie viel Wasser aufsaugt]"
+      ],
+      [
+       "ein Trikot, das schnell trocknet",
+       "[Polyester]",
+       "[es schnell trocknet]"
+      ],
+      [
+       "warme Wintersocken",
+       "[Wolle]",
+       "[sie warm hält]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "62, 34, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Baumwolle braucht beim Anbau sehr viel Wasser. Polyester verrottet nicht. Beim Waschen gelangen winzige Polyesterfasern ins Wasser.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Jana sagt: „Naturfasern sind immer besser.“ Nenne etwas dafür und etwas dagegen.",
+     "loesung": "Zum Beispiel: Dafür: Polyester verrottet nicht. Dagegen: Baumwolle braucht viel Wasser.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:werken/fasern-faeden#k3"
+  }
+ ],
+ "plan": {
+  "grobziel": "Den Weg der pflanzlichen Fasern Baumwolle und Flachs vom Anbau bis zum Faden nachvollziehen und die wesentlichen Schritte nennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "die Herkunft von Fasern nennen"
+   }
+  },
+  "kinderziel": "Ich weiß, wie aus einer Pflanze ein Faden wird und wie viel Wasser Baumwolle braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Kleidungsstücken und Pflanzenteilen",
+     "mass": "mit Namen",
+     "inhalt": "die Herkunft der Fasern Baumwolle und Leinen",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern Kapsel und Stängel",
+     "erw": "mit dem Unterschied zur Kunstfaser"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Stationen",
+     "mass": "sorgfältig",
+     "inhalt": "Fasern vom Rest",
+     "op": "trennen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "durch Zupfen und Kämmen mit Hilfe",
+     "erw": "mit dem Trennen von Werg und langen Fasern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Baumwoll- und Flachsfasern",
+     "mass": "gleichmäßig",
+     "inhalt": "einen Faden",
+     "op": "drehen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dicken Faserbüscheln und Vormachen",
+     "erw": "mit dünnem, festem Faden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Schrittbildern und eigenen Proben",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Schritte vom Feld zum Stoff",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Bildern je Weg",
+     "erw": "mit allen Bildern und dem Vergleich beider Wege"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "ausgehend von der Wasserzahl",
+     "mass": "mit einem Grund",
+     "inhalt": "einen Umgang mit Kleidung, der Rohstoffe schont,",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit „länger tragen“ oder „weitergeben“ aus den Karten",
+     "erw": "mit einem Vergleich, was Baumwolle und Leinen an Wasser brauchen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Woraus ist das Hemd?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine Jeans, ein T-Shirt, ein Leinenhemd und einen Fleecepullover in die Mitte, jeweils mit sichtbarem Etikett.\nFragt: „Woraus sind sie gemacht? Wer liest ein Etikett vor?“\nSchreibt die Namen an die Tafel.\nZeigt dann eine Baumwollkapsel und ein Büschel Flachsstängel. Fragt: „Kann daraus ein Hemd werden? Wie?“\nSammelt Vermutungen.",
+    "kinder": "Lesen die Etiketten vor: „Baumwolle.“ „Leinen.“ „Polyester.“\nBetrachten Kapsel und Stängel und vermuten: „Die Watte zieht man raus.“ „Die Stängel muss man knacken.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Faserfragen"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Kleidungsstücke, 1 Baumwollkapsel, 1 Büschel Flachsstängel"
+     }
+    ],
+    "kommentar": "Die Kleidung der Lehrkraft holt die Frage in die Alltagswelt, ohne dass ein Kind sein eigenes Etikett zeigen muss. Die Kapsel und die Stängel öffnen zwei Wege."
+   },
+   {
+    "phase": "Ziel und vier Stationen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lehrervortrag"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Heute geht ihr den Weg vom Feld zum Hemd, einmal mit Baumwolle und einmal mit Flachs.“\nStellt die vier Stationen vor und macht je einen Griff vor: Kerne aus der Kapsel zupfen, Stängel knicken und kämmen, Fasern zum Faden drehen, Bilder ordnen.\nKlärt die Regeln: nicht pusten, Kamm nur vom Gesicht weg, Aufsicht bei Station Flachs.",
+    "kinder": "Schauen zu und sprechen die Stationsnamen nach.\nZeigen mit den Händen, wie man die Fasern dreht.\nWiederholen die Regeln.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     }
+    ],
+    "kommentar": "Kurzes Vormachen an jeder Station spart Erklärzeit beim Wechsel. Die Regeln vorher zu nennen schützt vor Staub und spitzen Zinken."
+   },
+   {
+    "phase": "Stationen: Vom Feld zum Faden",
+    "min": 40,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Teilt vier Gruppen zu 6 ein. Wechsel alle 10 Minuten, ein Gong.\nBetreut die Station Flachs selbst. Fragt dort: „Was bleibt im Kamm hängen? Was fällt raus?“\nGeht kurz zu den anderen: „Wie viele Kerne? Wie macht ihr den Faden fest?“\nGibt an Station 3 die Regel: Jedes Kind steckt seine zwei Fäden und je ein kleines Faserbüschel in seine Tüte.",
+    "kinder": "Arbeiten je 10 Minuten an einer Station.\nEntkörnen die Baumwolle, zählen die Kerne und legen sie in eine Schale.\nKnicken Flachsstängel, kämmen die Fasern durch und trennen lange Fasern von kurzem Werg.\nDrehen aus jeder Faser ein Stück Faden und ziehen vorsichtig daran.\nLegen die Schrittbilder in die richtige Reihenfolge und vergleichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schrittbilder Baumwolle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schrittbilder Flachs"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer 10 Minuten"
+     },
+     {
+      "typ": "frei",
+      "name": "Station 1: 8 Baumwollkapseln mit Kernen (mindestens 24 Bäusche). Station 2: Flachsstängel, 2 grobe Kämme. Station 3: Baumwolle und Flachs. Station 4: 2 Kartensätze. 24 Tüten"
+     }
+    ],
+    "kommentar": "Jede Gruppe durchläuft beide Wege mit den Händen. Entkörnen und Hecheln machen erfahrbar, warum die Faser erst vom Rest getrennt werden muss.",
+    "auftrag": [
+     "40 Minuten, je Station 10",
+     "Trennt Fasern, dreht Fäden und ordnet die Wege.",
+     "Gruppe zu 6",
+     "Stationskarten, Lehrkraft an Station 2",
+     "Fertig, wenn ihr alle vier Stationen besucht habt.",
+     "Zeigt euer Ergebnis der nächsten Gruppe.",
+     "Faserstationen"
+    ],
+    "teile": [
+     {
+      "n": "Station 1 Kapsel",
+      "t": "Jedes Kind nimmt einen Bausch, zupft 2 Minuten lang die Kerne heraus, zählt sie und legt sie in die Schale."
+     },
+     {
+      "n": "Station 2 Flachs",
+      "t": "Knickt die Stängel, kämmt mit dem groben Kamm, legt lange Fasern und Werg getrennt ab."
+     },
+     {
+      "n": "Station 3 Faden",
+      "t": "Dreht aus Baumwolle und aus Flachs je ein Stück Faden und zieht vorsichtig daran."
+     },
+     {
+      "n": "Station 4 Wege",
+      "t": "Ordnet zu dritt an einem Kartensatz die Schrittbilder beider Wege. Basis legt je Weg nur vier: wächst, Fasern trennen (entkörnen oder hecheln), spinnen, weben. Erweitert legt alle."
+     }
+    ]
+   },
+   {
+    "phase": "Wie viel Wasser steckt darin?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Stellt einen vollen 10-Liter-Eimer in die Mitte.\nSagt: „Für ein Kilogramm Baumwolle braucht der Anbau mindestens 3600 Liter Wasser, manchmal noch viel mehr.“\nZeigt an der Tafel: 3600 Liter sind 360 solche Eimer. Fragt: „Wie viele Eimer müsste jedes der 24 Kinder tragen?“\nDann: „Was könnt ihr mit eurer Kleidung tun, damit weniger neu gemacht werden muss?“\nErgänzt: „Flachs braucht im Anbau weniger Wasser und Dünger als Baumwolle.“",
+    "kinder": "Heben den Eimer vorsichtig an und schätzen.\nRechnen zu zweit: 360 durch 24 gleich 15 Eimer für jedes Kind.\nSchlagen vor: „Länger tragen.“ „Flicken.“ „Weitergeben oder tauschen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild Wasser"
+     },
+     {
+      "typ": "frei",
+      "name": "1 voller 10-Liter-Eimer mit Lappen darunter"
+     }
+    ],
+    "kommentar": "Die Zahl wird als Eimer begreifbar. Die eigenen Vorschläge führen vom Staunen zum Handeln, ohne Vorwürfe zu machen.",
+    "auftrag": [
+     "12 Minuten",
+     "Rechnet aus, wie viele Eimer jedes Kind tragen müsste, und sammelt Ideen.",
+     "Zu zweit, dann im Plenum",
+     "Tafelbild, Eimer",
+     "Fertig, wenn ihr eine Zahl und eine Idee habt.",
+     "Rechenweg vorstellen",
+     "Wasser und Kleidung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet mit der Tafel in Schritten: Trägt jedes Kind 10 Eimer, sind das 240. Es fehlen noch 120. Wie viele Eimer trägt jedes Kind zusätzlich?"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet 360 durch 24 auf eigenem Weg, prüft mit der Malaufgabe und vergleicht in einem Satz Baumwolle und Leinen."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Wegstreifen",
+    "min": 13,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Verteilt das Blatt: „Malt oben die Pflanze, klebt Faser und Faden dazu.“ Erklärt die zwei Fragen darunter.\nZeigt, wie wenig Klebstoff reicht.\nHilft beim Ankleben der Tüteninhalte und fragt: „Welche Faser ist das? Woher kommt sie?“",
+    "kinder": "Malen Baumwollstrauch und Flachs, kleben ihre Fasern und Fäden aus den Tüten ein.\nBeschreiben, wie man die Fasern trennt, und überlegen, warum eine Naturfaser nicht immer besser ist und was sie selbst tun können.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schrittbilder Baumwolle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schrittbilder Flachs"
+     }
+    ],
+    "kommentar": "Die eigenen Proben sichern beide Wege sichtbar. Die letzte Aufgabe verlangt ein Urteil statt eines Merksatzes.",
+    "auftrag": [
+     "13 Minuten",
+     "Gestalte deinen Wegstreifen vom Feld bis zum Hemd.",
+     "Allein",
+     "Schrittbilder an der Tafel, Wortkarten",
+     "Fertig, wenn beide Spalten gefüllt und eine Aufgabe beantwortet sind.",
+     "Zeig deinen Streifen dem Nachbarkind.",
+     "Wegstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt die Proben ein und schreibt zu jedem Weg ein Wort: entkörnen, hecheln."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beantwortet beide Aufgaben und vergleicht Baumwolle und Leinen in einem Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was steckt in der Jeans?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Hält die Jeans hoch: „Was steckt alles darin, bevor ihr sie anzieht?“\nFragt: „Was war bei Flachs anders als bei Baumwolle?“\nFragt: „Was ändert sich für euch?“\nDaumenprobe: „Ich kann zwei Schritte vom Feld zum Hemd nennen.“",
+    "kinder": "Zählen auf: „Feld, Wasser, entkörnen, spinnen, weben, nähen.“\nVergleichen: „Beim Flachs sind es die Stängel, bei Baumwolle die Kapseln.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Jeans und die Baumwollkapsel"
+     }
+    ],
+    "kommentar": "Der Blick zurück auf das Kleidungsstück verbindet die Stationen zu einem Weg."
+   }
+  ],
+  "material": "Kleidung: je 1 Jeans, T-Shirt, Leinenhemd, Fleecepullover mit Etikett\nStation 1: 8 Baumwollkapseln mit Kernen, zusammen mindestens 24 Bäusche (Deko- oder Lehrmittelhandel), 1 Schale\nStation 2: 1 Bund gerösteter Flachs (Lehrmittel- oder Bastelhandel), 2 grobe Kämme, Unterlage, Abfallschale\nStation 3: je ein Häufchen Baumwolle und Flachsfasern, 1 Tablett\nStation 4: 2 Sätze Schrittbilder\nJe Kind: 1 Tüte mit Faserproben, Blatt, Klebstoff, Buntstifte\nFür die Wasserzahl: 1 Eimer mit 10 Litern Wasser",
+  "notizen": "Plan B\n– Kein Flachs zu bekommen: Stängel und Fasern als Fotos zeigen, an Station 2 gewaschene Flachsfaser kämmen.\n– Zeit knapp: Station 4 ins Plenum verlegen.\nErwartetes Ergebnis\n– Baumwolle: Kapsel, Ernten, Entkörnen, Spinnen, Weben oder Stricken, Nähen. Flachs: Stängel, Rösten, Brechen, Hecheln, Spinnen, Weben, Nähen.\n– 3600 Liter sind 360 Eimer zu 10 Liter, 15 je Kind bei 24.\nSicherheit\n– Staub: nicht pusten, lüften, Hände waschen, Allergien vorher erfragen.\n– Kämme vom Gesicht weg, keine Metallhecheln mit spitzen Nadeln.\n– Eimer auf den Boden stellen, Spritzer aufwischen.",
+  "sachanalyse": "Baumwolle\n– Die Baumwollpflanze ist der wichtigste natürliche Rohstoff für Textilien, sie trägt in der Frucht weiße Büschel [[ubaklh]]\n– Die Büschel werden teils von Hand, auf großen Feldern mit Maschinen geerntet [[ubaklh]]\n– Beim Entkörnen werden die Büschel mechanisch vom Rest der Kapseln getrennt, dann gehen die Ballen in die Spinnerei [[ubaklh]]\n– Der Anbau braucht 3600 bis 26 900 Kubikmeter Wasser je Tonne Baumwolle, das sind je Kilogramm ebenso viele Liter [[ubatext]]\n– Der hohe Wasserverbrauch trug unter anderem zum Austrocknen des Aralsees bei [[ubatext]]\nFlachs\n– Aus den Fasern der Stängel des Flachses, der meist blau blüht, wird Leinen hergestellt [[dwflachs]]\n– Beim Hecheln zieht man die Fasern durch die Hechel [[dwhechel]]\n– Die kurzen abfallenden Fasern heißen Werg [[dwwerg]]\n– Leinen ist ein sehr haltbares Gewebe aus Flachs [[dwleinen]]\n– Leinen braucht im Anbau weniger Wasser und Dünger als Baumwolle [[ubaklh]]\nVom Faden zum Weitertragen\n– Garn ist ein aus Faserstoffen gesponnener Faden, der in Dicke und Festigkeit verschieden sein kann [[dwgarn]]\n– Passt ein Stück nicht mehr, kann man es weitergeben, zum Beispiel in Tauschbörsen oder in den Secondhandhandel [[ubaklh]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kleidung aus verschiedenen Stoffen und haben schon einmal gewickelt oder gedreht. Zahlen bis 1000 und Division durch Zweierzahlen sind bekannt, das Teilen durch 24 ist neu und wird in Schritten an der Tafel gestützt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Arbeitsaufträge an Stationen ausführen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Bilder in eine Reihenfolge bringen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Zehnerzahlen teilen",
+     "kb": "sach",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Stoff wächst fertig an der Pflanze."
+    },
+    {
+     "t": "Baumwolle wächst auf Schafen oder in der Fabrik."
+    },
+    {
+     "t": "Naturfasern sind immer besser als Kunstfasern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten mit weniger Schritten und Partnerhilfe an den Stationen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zum Abwägen der Fasern für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter entkörnen, brechen, hecheln, Werg am Gegenstand einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Baumwolle und gerösteten Flachs zwei Wochen vorher besorgen und ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Baumwollkapseln mit Kernen und gerösteten Flachs bestellen",
+    "tage": 21
+   },
+   {
+    "t": "Probe an den Stationen: Lassen sich die Stängel brechen und kämmen und die Kerne herauszupfen?",
+    "tage": 7
+   },
+   {
+    "t": "Allergien erfragen, 4 Kleidungsstücke mit Etikett heraussuchen",
+    "tage": 3
+   },
+   {
+    "t": "Blätter kopieren, Stationskarten und Schrittbilder drucken, je Kind eine Tüte vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Faserfragen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kann aus dieser Pflanze ein Hemd werden?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Station 1: Kerne aus der Baumwolle zupfen und zählen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 58V40'/><circle cx='22' cy='28' r='11'/><circle cx='42' cy='28' r='11'/><circle cx='32' cy='17' r='11'/><path d='M20 40q12 8 24 0'/></svg>"
+     },
+     {
+      "v": "Station 2: Stängel brechen und kämmen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='10' width='44' height='12' rx='3'/><path d='M14 22v30M22 22v30M30 22v30M38 22v30M46 22v30M50 22v30'/></svg>"
+     },
+     {
+      "v": "Station 3: Fasern zu einem Faden drehen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 12c20 0 14 10 24 10s2-12 14-8-8 18 4 22-24-4-20 6-22 2-14 14'/></svg>"
+     },
+     {
+      "v": "Station 4: Bilder zu den zwei Wegen ordnen.",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schrittbilder Baumwolle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Baumwolle wächst",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 58V40'/><circle cx='22' cy='28' r='11'/><circle cx='42' cy='28' r='11'/><circle cx='32' cy='17' r='11'/><path d='M20 40q12 8 24 0'/></svg>"
+     },
+     {
+      "v": "ernten",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "entkörnen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='30' r='13'/><circle cx='44' cy='44' r='4' fill='black'/><circle cx='54' cy='34' r='4' fill='black'/><circle cx='52' cy='52' r='4' fill='black'/><path d='M32 28h12M40 24l6 4-6 4'/></svg>"
+     },
+     {
+      "v": "spinnen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 12c20 0 14 10 24 10s2-12 14-8-8 18 4 22-24-4-20 6-22 2-14 14'/></svg>"
+     },
+     {
+      "v": "weben oder stricken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 14v36M26 14v36M40 14v36M54 14v36M8 20h50M8 34h50M8 46h50'/></svg>"
+     },
+     {
+      "v": "nähen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 52L46 14'/><ellipse cx='49' cy='11' rx='4' ry='7' transform='rotate(45 49 11)'/><path d='M50 12c10 14-6 20-16 16s-18 6-10 18'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schrittbilder Flachs",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Flachs wächst",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "rösten: liegen lassen",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "brechen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 44h18l8-20M56 44H40l-8-12'/><path d='M22 14l6 8M42 14l-6 8M32 8v10'/></svg>"
+     },
+     {
+      "v": "hecheln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='10' width='44' height='12' rx='3'/><path d='M14 22v30M22 22v30M30 22v30M38 22v30M46 22v30M50 22v30'/></svg>"
+     },
+     {
+      "v": "spinnen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 12c20 0 14 10 24 10s2-12 14-8-8 18 4 22-24-4-20 6-22 2-14 14'/></svg>"
+     },
+     {
+      "v": "weben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 14v36M26 14v36M40 14v36M54 14v36M8 20h50M8 34h50M8 46h50'/></svg>"
+     },
+     {
+      "v": "nähen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 52L46 14'/><ellipse cx='49' cy='11' rx='4' ry='7' transform='rotate(45 49 11)'/><path d='M50 12c10 14-6 20-16 16s-18 6-10 18'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild Wasser",
+    "art": "text",
+    "text": "1 kg Baumwolle: mindestens 3600 Liter Wasser\n= 360 Eimer zu 10 Liter\n24 Kinder: jedes trägt 15 Eimer\n\nIdeen: länger tragen, flicken, weitergeben, tauschen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jana sagt, Naturfasern sind immer besser",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    5
+   ],
+   "lehrer": "Verteilt das zweite Blatt: „Ordnet zuerst, woher die Fasern kommen. Dann entscheidet bei Jana, was dafür und dagegen spricht.“\nFragt: „Was weiß die Station Wasser dazu?“",
+   "kinder": "Kreuzen die Herkunft der Fasern an, wählen Fasern für Zwecke und schreiben ein Dafür und ein Dagegen zu Jana.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Stationen schnell liefen. Die Kinder wenden den Wasserbefund auf eine allgemeine Behauptung an. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Baumwolle und Flachs stehen für pflanzliche Fasern, die aus verschiedenen Pflanzenteilen gewonnen werden. Der Gedanke, dass vom Feld bis zum Stoff mehrere Arbeitsschritte liegen, lässt sich auf Wolle, Holz oder Papier übertragen.",
+   "gegenwart": "Jeans, T-Shirts und Handtücher bestehen oft aus Baumwolle, manche Sommerhose aus Leinen. Die Kinder tragen diese Stoffe täglich, ohne zu wissen, dass sie aus einer Frucht oder einem Stängel stammen.",
+   "zukunft": "Beim Auswählen von Stoffen für Werkstücke und beim Nachdenken über Kleidung brauchen die Kinder die Herkunft und den Aufwand. Das Abwägen von Vor- und Nachteilen wird in Klasse 4 weitergeführt.",
+   "struktur": "Aus der Pflanze wird erst Faser, dann Faden, dann Fläche. Wo die Faser steckt, bestimmt den Weg: Samenhaare der Kapsel müssen von den Kernen getrennt werden, Stängelfasern vom holzigen Teil. Hinter jedem Schritt stehen Wasser, Arbeit und Zeit.",
+   "zugang": "Die Kleidungsstücke vom Anfang fragen nach der Herkunft. An den Stationen erfahren die Hände, was Trennen und Drehen bedeutet. Der volle Eimer macht die Wasserzahl sichtbar.",
+   "reduktion": "Ausgewählt sind zwei Pflanzen und die Hauptschritte. Raufen, Riffeln, Schwingen, Färben, Veredeln und Transport bleiben weg; Rösten wird nur genannt. Die Wasserzahl gilt für den Anbau und schwankt stark nach Region, deshalb steht „mindestens“ und „manchmal viel mehr“.",
+   "methodik": "Die Stationen lassen jedes Kind selbst trennen und drehen, was ein Vortrag nicht könnte. Die Wasserzahl kommt erst danach, weil die Kinder dann wissen, wofür das Wasser verbraucht wird. Das eigene Blatt mit Proben sichert beide Wege zum Anfassen.",
+   "diff": "Alle durchlaufen die vier Stationen. Basis ordnet vier Bilder je Weg und klebt die Proben mit einem Wort ein, Erweitert vergleicht beide Wege und wägt das Urteil über Naturfasern ab. Entschieden wird an der Station Wege: Wer nach zwei Minuten nicht beginnt, bekommt die vier großen Bilder.",
+   "schwierig": "Die Kinder verwechseln Kern und Kapsel: beides nebeneinander zeigen. Die Stängel lassen sich nicht brechen: nicht ziehen lassen, sondern über die Tischkante knicken. „Also darf man nichts Neues mehr kaufen“: Das Thema auf Länger-Tragen und Weitergeben lenken, ohne Familien zu bewerten."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Kleidungsstücken und Pflanzenteilen mit Namen die Herkunft der Fasern Baumwolle und Leinen nennen.",
+   "Die Schülerinnen und Schüler können an den Stationen sorgfältig Fasern vom Rest trennen.",
+   "Die Schülerinnen und Schüler können mit Baumwoll- und Flachsfasern gleichmäßig einen Faden drehen.",
+   "Die Schülerinnen und Schüler können mit Schrittbildern und eigenen Proben in der richtigen Reihenfolge die Schritte vom Feld zum Stoff ordnen.",
+   "Die Schülerinnen und Schüler können ausgehend von der Wasserzahl mit einem Grund einen Umgang mit Kleidung, der Rohstoffe schont, vorschlagen."
+  ]
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "thema": "deutsch/kinderbuch",
+ "titel": "Mein Lesetagebuch: Nicht ausfüllen, sondern weiterdenken",
+ "kurz": "Die Kinder wählen zu Leseerlebnissen die passende Art des Eintrags, bauen ein Heft, lesen und schreiben den ersten Eintrag.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ein Lesetagebuch gestalten, um eigene Leseerfahrungen und Gedanken zum Gelesenen festzuhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "eigene Lese- und Medienerfahrungen beschreiben"
+   }
+  },
+  "grobziel2": "Die eigene Lesemotivation und das eigene Lesen reflektieren",
+  "grobMeta2": {
+   "th": [
+    "selbst"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "ihre Leseabsichten sowie ihre Lesemotivation reflektieren"
+   }
+  },
+  "kinderziel": "Heute baue ich mein Lesetagebuch und entscheide selbst, wie ich meine Gedanken zum Buch festhalte.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Mustereinträgen",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "welcher Eintrag mehr über das eigene Lesen verrät"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Stelle, die etwas über das Kind verrät",
+     "erw": "mit dem Unterschied zwischen Berichten und Weiterdenken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einer Lesesituation",
+     "mass": "passend",
+     "inhalt": "eine Art des Eintrags",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "zu drei Situationen mit den Bildzeichen der Wahlkarten",
+     "erw": "aus allen sechs Wahlkarten mit Begründung und einer zweiten passenden Art"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Regelzettel",
+     "mass": "sorgfältig",
+     "inhalt": "ein eigenes Tagebuchheft",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgefaltetem Papier und Hilfe beim Heften",
+     "erw": "mit selbst gestalteter Titelseite"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der stillen Lesezeit",
+     "mass": "aufmerksam und ausdauernd",
+     "inhalt": "im selbst gewählten Buch",
+     "op": "lesen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem kürzeren Buch und Lesezeichen am Abschnittsende",
+     "erw": "mit einem Zettel, auf dem eine Stelle zum Weiterdenken vorgemerkt ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im ersten Eintrag",
+     "mass": "mit Datum, Titel und mindestens drei Sätzen oder einer Zeichnung mit Satz",
+     "inhalt": "eigene Gedanken zu einer Buchstelle",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeichnung und einem vorgegebenen Satzanfang",
+     "erw": "durch zwei verbundene Eintragsarten mit Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "wertschätzend",
+     "inhalt": "eine Frage zum Eintrag eines anderen Kindes",
+     "op": "stellen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragekarten „Warum?“ und „Was passiert dann?“",
+     "erw": "mit einer eigenen Frage, die zum Nachdenken anregt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Zwei Einträge",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt zwei erfundene Tagebucheinträge an die Tafel und liest sie vor: A „Seite 12 gelesen. War gut.“ B „Als Pia den Schlüssel fand, habe ich die Luft angehalten. Ich dachte, gleich geht die Kellertür auf. Ich hätte mich nicht getraut, sie aufzumachen.“\nFragt: „Welchen Eintrag würdet ihr in einem Jahr noch einmal lesen wollen? Warum?“\nSchreibt die Antworten in Stichworten daneben: „Gefühl“, „Vermutung“, „Ich“.\nSagt: „Heute baut ihr euer eigenes Lesetagebuch. Es ist kein Arbeitsblatt. Ihr entscheidet, was ihr eintragt.“",
+    "kinder": "Hören die Einträge.\nAntworten zum Beispiel: „Bei B weiß man, wie sie sich gefühlt hat.“ „Bei A weiß ich nicht, was passiert ist.“\nMelden, woran sie B erkennen: am Ich, an der Vermutung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Mustereinträge"
+     }
+    ],
+    "kommentar": "Der Kontrast zeigt ohne Vorschrift, was ein Tagebuch leisten soll: Nicht Seiten zählen, sondern festhalten, was im Kopf geschieht.",
+    "kommentarAp": "Jede Meinung ist erlaubt. Die Einträge sind erfunden, niemand bewertet das Schreiben eines Kindes."
+   },
+   {
+    "phase": "Erarbeitung: Sechs Wege zum Eintrag",
+    "min": 14,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe die sechs Wahlkarten und sechs Situationskarten.\nMacht ein Beispiel vor: zieht „Ich weiß nicht mehr, wo alles passiert“ und legt die Karte „Karte der Orte zeichnen“ dazu: „Denn so sehe ich, wo die Orte liegen.“\nSagt: „Jedes Kind zieht eine Situation, sucht eine passende Wahlkarte und sagt, warum. Mehrere Karten können passen.“\nSichert: zwei Paare aus Situation und Wahlkarte mit Begründung vortragen lassen.",
+    "kinder": "Ziehen reihum eine Situationskarte, lesen sie laut und legen eine Wahlkarte dazu.\nBegründen: „Wenn ich mich gefürchtet habe, schreibe ich, was ich getan hätte.“\nÜberlegen bei der anderen Karte mit: „Ich würde lieber zeichnen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wahlkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Situationskarten"
+     }
+    ],
+    "kommentar": "Die Wahl wird an ein Erlebnis beim Lesen geknüpft. So lernen die Kinder, die Art des Eintrags nach dem zu wählen, was sie gerade beschäftigt.",
+    "kommentarAp": "Reihum spricht jedes Kind, die Gruppe darf helfen. Es gibt keine einzig richtige Zuordnung.",
+    "auftrag": [
+     "14 Minuten",
+     "Ordnet jeder Situation eine Art des Eintrags zu.",
+     "In der Vierergruppe, reihum",
+     "Beispiel der Lehrkraft, Bildzeichen auf den Karten",
+     "Fertig, wenn jedes Kind eine Situation erklärt hat.",
+     "Zwei Gruppen stellen je ein Paar vor.",
+     "Wahlkarten und Situationskarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht aus drei Situationskarten (schöner Satz, Figur vor Augen, gegruselt) und wählt die Wahlkarte nach den Bildzeichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt eine der übrigen Situationen und nennt eine zweite passende Art und wann sie besser wäre."
+     }
+    ]
+   },
+   {
+    "phase": "Werkphase: Unser Tagebuch entsteht",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt: „Legt drei Blätter genau übereinander und faltet sie zusammen in der Mitte. Streicht den Falz fest.“\nGeht mit dem Langarmhefter von Tisch zu Tisch und heftet jedes Heft zweimal in den Falz. Sagt: „Wer noch wartet, schreibt schon mit Bleistift vorn seinen Namen.“\nBittet: „Klebt den Regelzettel auf die erste Seite innen. Schreibt vorn Name und ‚Mein Lesetagebuch‘.“\nLiest die Regeln einmal vor und erklärt: „Danach wählt ihr selbst.“",
+    "kinder": "Falten, halten ihr Heft am Platz bereit und kleben nach dem Heften den Regelzettel ein.\nSchreiben die Titelseite, wer mag, malt ein Zeichen dazu.\nFragen: „Darf ich auch Comics eintragen?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regelzettel"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Langarmhefter, je Kind 3 Blätter A4, Klebestift, Linienblatt"
+     }
+    ],
+    "kommentar": "Das selbst gebaute Heft wird eine eigene Sache. Der Zettel legt nur wenige Regeln fest und lässt die Wahl offen.",
+    "kommentarAp": "Die Kinder helfen sich beim Falten. Wer fertig ist, gestaltet die Titelseite, so entsteht kein Leerlauf.",
+    "auftrag": [
+     "12 Minuten",
+     "Faltet, heftet und gestaltet euer Tagebuch.",
+     "Jedes Kind für sich",
+     "Vormachen, Lehrkraft heftet am Platz",
+     "Fertig, wenn Heft geheftet und Zettel eingeklebt ist.",
+     "Lehrkraft prüft Heft und Zettel.",
+     "Drei Blätter, Regelzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt drei bereits gefaltete Blätter und heftet mit Hilfe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gestaltet die Titelseite mit einem Zeichen, das zum Lieblingsbuch passt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Figuren-Statuen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft: „Zeigt mit eurem Körper eine Figur, die gerade erschrickt. Jetzt eine, die lauscht. Jetzt eine, die sich freut.“",
+    "kinder": "Stehen auf, stellen die Figur dar, frieren kurz ein und setzen sich wieder.",
+    "medien": [],
+    "kommentar": "Die Bewegung trennt Basteln und Lesen und holt Gefühle von Figuren zurück ins Gedächtnis.",
+    "kommentarAp": "Alle machen mit, niemand wird beobachtet. Die Lehrkraft macht selbst mit."
+   },
+   {
+    "phase": "Lesezeit: Mein Buch",
+    "min": 18,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Freiarbeit"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Achtzehn Minuten lest ihr in eurem Buch. Wenn euch etwas bewegt, legt ein Lesezeichen hinein.“\nWer kein Buch hat, wählt eines aus der Klassenbücherei, höchstens zwei Minuten lang.\nLiest selbst ein eigenes Buch mit, damit die Ruhe glaubhaft ist.",
+    "kinder": "Lesen still, legen ein Lesezeichen an eine Stelle, die sie bewegt.\nWählen aus der Bücherei, wenn nötig.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bücher der Kinder, Klassenbücherei, Lesezeichen"
+     }
+    ],
+    "kommentar": "Erst lesen, dann schreiben: Der Eintrag soll aus einem wirklichen Leseerlebnis kommen. Die stille Zeit ist ausdrücklich Arbeit.",
+    "kommentarAp": "Ein ruhiger, gemütlicher Platz ist erlaubt. Niemand fragt während des Lesens ab.",
+    "auftrag": [
+     "18 Minuten",
+     "Lies still in deinem Buch.",
+     "Allein",
+     "Klassenbücherei, leise Frage an die Lehrkraft",
+     "Fertig, wenn die Zeit um ist.",
+     "Lesezeichen liegt an einer Stelle.",
+     "Eigenes Buch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest ein kurzes, leichtes Buch oder ein Bilderbuch und legt das Lesezeichen ans Ende eines Abschnitts."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Merkt sich beim Lesen eine Stelle, zu der eine Frage oder eine Vermutung passt, und markiert sie mit einem Zettel."
+     }
+    ]
+   },
+   {
+    "phase": "Schreibphase: Mein erster Eintrag",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     5,
+     2
+    ],
+    "lehrer": "Sagt: „Denkt an eure Stelle mit dem Lesezeichen. Was ist euch passiert? Wählt eine Wahlkarte. Schreibt Datum, Titel, Autorin oder Autor. Dann mindestens drei Sätze oder eine Zeichnung mit Satz.“\nGeht herum, liest über die Schulter und fragt: „Was hat dich an dieser Stelle beschäftigt?“\nErmuntert Kinder, die vor dem leeren Blatt sitzen: „Sag es mir zuerst.“",
+    "kinder": "Wählen eine Karte, schreiben oder zeichnen.\nSchreiben zum Beispiel: „Ich habe mich gefragt, warum der Hund weggelaufen ist. Vielleicht hatte er Angst.“\nLesen den Eintrag leise noch einmal durch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wahlkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Die Entscheidung für eine Art zwingt zum Nachdenken: Was beschäftigt mich? Damit wird aus Abschreiben ein Weiterdenken.",
+    "kommentarAp": "Wer nicht schreiben mag, darf zuerst erzählen. Die Einträge werden nicht korrigiert, sondern gelesen.",
+    "auftrag": [
+     "14 Minuten",
+     "Wähle eine Art und schreibe deinen ersten Eintrag.",
+     "Allein",
+     "Wahlkarten, Satzanfänge, Lehrkraft",
+     "Fertig, wenn Datum, Titel und drei Sätze oder Zeichnung mit Satz da sind.",
+     "Die Lehrkraft liest kurz mit.",
+     "Lesetagebuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet die Stelle und schreibt einen Satz mit einem Satzanfang von der Karte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Verbindet zwei Arten, etwa Zeichnung der Figur und Brief an sie, und begründet in einem Satz, warum beides zu dieser Stelle passt."
+     }
+    ]
+   },
+   {
+    "phase": "Anschlussphase: Eine Frage zum Eintrag",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     6
+    ],
+    "lehrer": "Bildet Dreiergruppen. Sagt: „Ein Kind zeigt oder liest seinen Eintrag. Die anderen stellen je eine Frage, die neugierig ist, nicht prüfend. Dann wechseln.“\nMacht eine Frage vor: „Warum hast du gerade diese Stelle gewählt?“\nKündigt nach je drei Minuten den Wechsel an.",
+    "kinder": "Zeigen den Eintrag, hören zu, fragen.\nAntworten: „Weil ich auch mal einen Hund gesucht habe.“ Oder: „Keine Ahnung, sie war spannend.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lesetagebücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fragekarten"
+     }
+    ],
+    "kommentar": "Die Frage eines anderen Kindes führt den Gedanken weiter und zeigt, dass Einträge gelesen werden.",
+    "kommentarAp": "Jedes Kind darf sagen, dass etwas privat bleibt und nicht gezeigt wird.",
+    "auftrag": [
+     "9 Minuten",
+     "Zeigt euren Eintrag und stellt euch Fragen.",
+     "In Dreiergruppen",
+     "Fragekarten, Beispielfrage der Lehrkraft",
+     "Fertig, wenn alle drei dran waren.",
+     "Jedes Kind nennt eine Frage, die es bekam.",
+     "Eigener Eintrag"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wozu ein Tagebuch?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Welche Art habt ihr gewählt und warum?“\nFragt: „Was unterscheidet euren Eintrag von ‚War gut‘?“\nVerabredet: „Jeden Freitag dürfen drei Kinder etwas aus dem Tagebuch vorlesen.“ Trägt die ersten drei Namen ein.\nBittet: „Legt das Heft hinten ins Buch oder in eure Mappe.“",
+    "kinder": "Nennen Art und Grund in einem Satz.\nVergleichen: „Bei mir steht, was ich gedacht habe.“\nMelden sich für den ersten Freitag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liste für den Vorlesetag"
+     }
+    ],
+    "kommentar": "Die Rückfrage an den Muster-Eintrag zeigt, ob der Kern angekommen ist. Der feste Wochentag gibt dem Heft eine Zukunft.",
+    "kommentarAp": "Freiwilligkeit beim Vorlesen: Wer nicht will, meldet sich nicht. So bleibt das Heft ein geschützter Ort."
+   }
+  ],
+  "material": "Je Kind: 3 Blätter A4 weiß, 1 Linienblatt zum Unterlegen, Klebestift, Lesezeichen, Stifte, eigenes Buch oder Buch aus der Klassenbücherei\n2 Langarmhefter mit Ersatzklammern\nListe für den Vorlesetag",
+  "notizen": "Plan B\n– Kein Langarmhefter: Blätter an zwei Stellen im Falz lochen und mit Wollfaden binden.\n– Zeit knapp: Dreiergruppen kürzen, Fragen nach der Pause.\nErwartete Ergebnisse\n– Ein geheftetes Heft mit Regelzettel und erstem Eintrag, der mehr als den Inhalt enthält.\nSicherheit\n– Langarmhefter nur unter Aufsicht der Lehrkraft, Finger weg von der Klammerstelle.\nOrganisation\n– Einige Bücher bereitlegen für Kinder ohne Buch. Niemand muss ein Buch von zu Hause mitbringen.",
+  "sachanalyse": "Das Lesetagebuch\n– Im Lesetagebuch halten Kinder fest, was sie wann gelesen haben, und notieren ihre Leseeindrücke [[spin10 193]]\n– Die wichtigste Absicht ist, dass Kinder ihr eigenes Lesen überdenken und selbstständig mit Texten umgehen [[spin10 193]]\n– Die Hinweise dafür sollen offen bleiben, keine vorgedruckten Arbeitsblätter zum Ausfüllen [[spin10 193]]\n– Ein vorgeschlagener Handzettel verlangt Titel, Autorin oder Autor und Verlag sowie nach jedem Lesen Datum und mindestens drei Sätze [[spin10 193]]\nWahlmöglichkeiten\n– Eine spannende, witzige, traurige oder verrückte Stelle abschreiben ist eine Möglichkeit [[spin10 194]]\n– Man kann eine Karte der Orte zeichnen, einen Comic malen oder einen Brief an eine Figur schreiben [[spin10 194]]\n– Man kann sich selbst ins Buch hineindenken und erzählen, was man zu den Figuren sagt und tun würde [[spin10 194]]\nBegleiten und nutzen\n– Manche Kinder fühlen sich von der Selbstständigkeit überfordert und brauchen ermunternde Unterstützung [[spin10 195]]\n– Einträge können zum Gesprächsanlass werden, etwa wenn an einem festen Wochentag drei Kinder vorlesen [[spin10 195]]\n– Das Begleitheft aus vorgegebenen Arbeitsblättern birgt die Gefahr, dass das Buch nur abgearbeitet wird [[spin10 195]]\n– Stille Lesestunden mit selbst gewähltem Buch sind eine Form der Leseanimation [[spin10 192]]\n– Kinder beschreiben ihre Lese- und Medienerfahrung zum Beispiel mit einem Lesetagebuch [[kmkdp22 18]]\n– Anschlussgespräche, Reflexion, Leseumfeld und Lesemotivation beeinflussen die Lesekompetenz maßgeblich [[lpdth26 23]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Bücher still und schreiben einzelne Sätze. Ein Lesetagebuch kennen nicht alle.",
+  "lv": {
+   "vw": [
+    {
+     "t": "still und ausdauernd etwa eine Viertelstunde lesen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "einen Gedanken in ganzen Sätzen aufschreiben",
+     "kb": "methode",
+     "tz": [
+      5
+     ]
+    },
+    {
+     "t": "ein Blatt sauber falten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten ein Lesetagebuch für eine Inhaltsangabe, in der alles stehen muss."
+    },
+    {
+     "t": "Manche Kinder fühlen sich von der Selbstständigkeit überfordert.",
+     "b": [
+      "spin10",
+      "195"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeichnen und Satzanfänge als Weg zum Eintrag",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Arten verbinden für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge laut vorlesen und mit Gesten begleiten",
+     "art": "sprache"
+    },
+    {
+     "t": "Bücher aus der Bücherei vorher bereitlegen",
+     "art": "material"
+    },
+    {
+     "t": "Die Lehrkraft heftet reihum an den Tischen, niemand steht an",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Kinder bitten: Wer mag, bringt ein Buch mit, das er gerade liest oder lesen möchte",
+    "tage": 3
+   },
+   {
+    "t": "30 Bücher aus Bücherei oder Klassenregal bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Wahlkarten, Situationskarten, Regelzettel, Satzanfänge drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "2 Langarmhefter besorgen und Klammern prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Mustereinträge an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wahlkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Lieblingsstelle abschreiben und sagen, warum",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Eine Figur zeichnen, drei Wörter dazu",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Karte der Orte zeichnen",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Brief oder Frage an eine Figur",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Was hätte ich getan?",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Comic malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Situationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich habe mich beim Lesen gegruselt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich weiß nicht mehr, wo alles passiert.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Satz war so schön, dass ich ihn behalten will.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich frage mich, warum die Figur das tut.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich sehe die Figur genau vor mir.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es passierte ganz viel hintereinander.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regelzettel zum Einkleben",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Mein Lesetagebuch\nNach jedem Lesen: Datum, Titel, Autorin oder Autor, mindestens drei Sätze oder eine Zeichnung mit Satz.\nDu wählst, wie du einträgst.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfänge und Fragen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Ich habe gelacht, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich habe mich gefragt, …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mir gefällt, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Warum? / Was passiert dann?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Mustereinträge",
+    "art": "text",
+    "text": "A\nSeite 12 gelesen. War gut.\n\nB\nAls Pia den Schlüssel fand, habe ich die Luft angehalten.\nIch dachte, gleich geht die Kellertür auf.\nIch hätte mich nicht getraut, sie aufzumachen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein zweiter Weg zur selben Stelle",
+   "min": 8,
+   "soz": [
+    "ea",
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerinterview"
+   ],
+   "tz": [
+    2,
+    5
+   ],
+   "lehrer": "Sagt: „Nehmt dieselbe Stelle noch einmal, aber mit einer anderen Wahlkarte. Vergleicht mit dem Nachbarkind: Was habt ihr jetzt gemerkt, was vorher nicht?“",
+   "kinder": "Schreiben oder zeichnen die Stelle neu, zum Beispiel erst als Comic, dann als Brief. Erzählen zu zweit, was anders war.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Wahlkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Kinder oder wenn die Gruppen früh fertig sind. Sie erfahren, dass die Art des Eintrags verändert, was man sieht. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Dieses Tagebuch steht für eine Form des Lesens, die etwas zurückfragt: Was macht der Text mit mir? Die sechs Wege sind Beispiele für das, was man mit jedem Buch tun kann, auch mit einem Sachbuch oder einem Hörbuch.",
+   "gegenwart": "Reihen, Comics und Hörbücher gehören für viele Kinder dieses Alters zum Alltag. Was sie dabei denken, bleibt leicht unausgesprochen. Ein eigenes Heft, in das man zeichnen oder schreiben darf, gibt diesen Gedanken einen sichtbaren Ort.",
+   "zukunft": "Die Gewohnheit, Gedanken zum Gelesenen festzuhalten, trägt Buchvorstellungen, Lesekonferenzen und später das Belegen von Deutungen an Textstellen. Auch das Ziel, selbstständig ein Tagebuch zu führen, wird von hier aus weitergeführt.",
+   "struktur": "Zu einem Eintrag gehören ein Erlebnis beim Lesen, eine Art, es festzuhalten, und eine Stelle im Buch. Die Art hängt davon ab, was man erlebt hat. Fehlt das Erlebnis, bleibt nur die Inhaltsangabe. Fehlt die Stelle, weiß man nicht, worauf man sich bezieht.",
+   "zugang": "Der Vergleich von „War gut“ mit einem erzählenden Eintrag macht sofort sichtbar, was fehlt. Die Situationskarten holen das eigene Lesen hinein, weil fast jedes Kind sich schon gegruselt oder gewundert hat.",
+   "reduktion": "Ausgewählt sind sechs Wege und wenige Regeln. Buchkritik, Autorenrecherche und Lesemappe bleiben weg. Der Verlag, den man auch notieren kann, wird für diese Stunde nicht verlangt, damit der Gedanke im Mittelpunkt bleibt.",
+   "methodik": "Zuerst der Kontrast, dann die Auswahl, dann das Heft, dann das Lesen, zuletzt der Eintrag. Die Karten sind lose und nicht als Liste auf einem Blatt, weil die Kinder sie neu ordnen und ziehen. Bewusst gibt es kein Ausfüllblatt, weil ein vorgedrucktes Feld die Wahl abnimmt.",
+   "diff": "Alle vergleichen, wählen, lesen und tragen ein. Basis ordnet drei Situationen mit Hilfe der Bildzeichen zu und hat vorgefaltete Blätter, ein kurzes Buch und Satzanfänge. Erweitert verbindet zwei Arten und begründet die Wahl. Entschieden wird beim Lesen: Wer nach fünf Minuten noch nicht gelesen hat, bekommt ein kürzeres Buch.",
+   "schwierig": "Kinder schreiben den Inhalt nach statt eigene Gedanken: fragen „Was hast du dabei gedacht?“ und einen Satz mit „Ich“ ergänzen lassen. Einige finden keine Stelle: die letzte gelesene Seite aufschlagen und gemeinsam eine wählen. Manche halten das Heft für Hausaufgabe und lassen es liegen: den Vorlesetag fest im Plan halten."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an zwei Mustereinträgen mit einem Grund begründen, welcher Eintrag mehr über das eigene Lesen verrät.",
+   "Die Schülerinnen und Schüler können zu einer Lesesituation passend eine Art des Eintrags auswählen.",
+   "Die Schülerinnen und Schüler können nach dem Regelzettel sorgfältig ein eigenes Tagebuchheft herstellen.",
+   "Die Schülerinnen und Schüler können in der stillen Lesezeit aufmerksam und ausdauernd im selbst gewählten Buch lesen.",
+   "Die Schülerinnen und Schüler können im ersten Eintrag mit Datum, Titel und mindestens drei Sätzen oder einer Zeichnung mit Satz eigene Gedanken zu einer Buchstelle festhalten.",
+   "Die Schülerinnen und Schüler können in der Dreiergruppe wertschätzend eine Frage zum Eintrag eines anderen Kindes stellen."
+  ]
+ },
+ "blaetter": []
+}

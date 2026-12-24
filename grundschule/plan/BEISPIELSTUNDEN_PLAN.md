@@ -16,6 +16,14 @@ Zu jedem Thema gibt es mindestens vier fertig geplante Stunden (45 oder 90 Minut
 - `js/planung-beispiele.js`, `css/planung-beispiele.css` Übersicht, Ansicht, Übernehmen
 - `tools/beispielstunden/werkzeug.js` Mappen, Prüfung, Verzeichnis (Aufruf steht oben in der Datei, vorher Server starten)
 
+## Stunden zu Lücken (`<id>-5.json` und weiter)
+Seit Dezember 2026 kommen Stunden zu wichtigen Bereichen dazu, die ein Thema noch nicht beleuchtet.
+- Zuerst die Lücke belegen: Der Bereich steht in der Sachinfo oder im Lehrplan der Klasse und ist in keiner vorhandenen Stunde der Kern (Titel, Frage, Sachanalyse und Produkte vergleichen).
+- Einstieg, Methode und Produkt unterscheiden sich von allen vorhandenen Stunden des Themas.
+- Ein fertiges Blatt der Themenseite darf unverändert mit. Dann trägt es das Feld `von` (`"von": "ab:<fach>/<id>#<blatt>"`), damit das Verzeichnis es nicht doppelt zeigt. Wird es geändert, fällt `von` weg.
+- Schrift in eigenen Zeichnungen auf Blättern: `font-family="sans-serif"`. Andere Schriften (etwa Nunito) werden nicht durch die Schrift des Blatts ersetzt.
+- Eigene Zeichnungen liegen als SVG in der Stunde. Fremde Bilder nur aus `bilder/`, damit ihre Quelle bekannt ist.
+
 ## Zweite Stunde je Thema (`<id>-2.json`)
 Alle Regeln unten gelten auch hier. Dazu kommt:
 - `thema` bleibt `<fach>/<id>` ohne „-2“, geprüft wird mit `werkzeug.js pruefen <fach>/<id>-2`.

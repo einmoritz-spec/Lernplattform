@@ -1,0 +1,638 @@
+{
+ "thema": "sachunterricht/tiere-winter",
+ "titel": "Kalt wie die Luft: Warum der Frosch im Winter erstarrt",
+ "kurz": "Die Kinder messen Wärme in Faust und Becher, spielen Frosch und Mensch und finden für sechs Tiere das Winterversteck.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Beispiel des Frosches untersuchen, wie ein Tier mit dem Winter zurechtkommt, das keine eigene Wärme macht",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum der Frosch im Winter ganz still wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Thermometer in der Gruppe",
+     "mass": "sorgfältig",
+     "inhalt": "die Wärme in der Faust und im Becher draußen gestandenen Wassers",
+     "op": "messen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zahlenkärtchen und Hilfe beim Ablesen",
+     "erw": "mit einem Satz zum Unterschied der beiden Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Frosches",
+     "mass": "in ganzen Sätzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum er im Winter starr wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Draußen ist es kalt, darum …“",
+     "erw": "mit dem Vergleich zum Menschen und zum Igel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Tierkarten am Querschnittbild",
+     "mass": "passend",
+     "inhalt": "sechs Tiere ihrem Winterversteck",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Karten, die das Versteck beim Namen nennen",
+     "erw": "mit Rätselkarten, die das Versteck nur beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel einer starren Eidechse",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man sie nicht ins warme Zimmer trägt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Lass sie liegen, denn …“",
+     "erw": "mit Wärme, Kraft und fehlendem Futter in zwei Sätzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist der Frosch tot?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt das große Froschbild in eine Schale mit braunem Tuch als Schlamm. Wartet.\nLiest vor: „Januar. Mia findet im Schlamm einen Frosch. Er bewegt sich nicht. Er fühlt sich eiskalt an.“\nFragt: „Ist er tot? Was vermutet ihr?“\nHängt die drei Vermutungen als Stichwörter an die Tafel: tot, schläft, etwas anderes.\nSagt das Ziel: „Heute findet ihr heraus, warum der Frosch so still ist.“",
+    "kinder": "Schauen und vermuten, zum Beispiel: „Er ist erfroren“, „Er schläft“, „Er hält Winterruhe.“\nSetzen ihren Magneten zu einer Vermutung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Froschbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "braunes Tuch"
+     }
+    ],
+    "kommentar": "Der reglose Frosch wirft eine echte Frage auf. Die festgehaltenen Vermutungen kommen am Ende wieder dran."
+   },
+   {
+    "phase": "Messen: Wer bleibt warm?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Becher Wasser, der seit dem Morgen draußen oder am offenen Fenster stand, ein Thermometer und einen Zettel mit den Feldern „Faust“ und „Wasser“.\nVerteilt vier Aufgaben: halten, bis 60 zählen, ablesen, aufschreiben. Nach der ersten Messung wird weitergegeben.\nMacht vor: Den Fühler locker in die geschlossene Faust legen, langsam bis 60 zählen, ablesen. Dann den Fühler ins Wasser, wieder bis 60.\nSagt: „Vermutet zuerst: Wo wird die Zahl größer?“\nFragt an den Tischen: „Wer macht hier Wärme? Und wer nicht?“\nSammelt die Zahlen von zwei Gruppen an der Tafel.",
+    "kinder": "Vermuten, messen erst in der Faust und dann im Wasser, jedes Kind mit seiner Aufgabe, und schreiben beide Zahlen auf.\nSagen: „In meiner Faust ist es warm. Das Wasser ist viel kälter.“\nFassen den Becher kurz an und vergleichen mit ihrer Hand.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Becher mit 0,2 l Wasser von draußen, ein Digitalthermometer mit stumpfem Fühler, Zettel, Küchentuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder erleben den Unterschied als Zahl. Der Becher steht für etwas, das selbst keine Wärme macht, die Hand für den Menschen.",
+    "auftrag": [
+     "8 Minuten",
+     "Erst vermuten, dann messen, dann die Zahl aufschreiben.",
+     "In der Vierergruppe mit festen Aufgaben",
+     "Vorgemachtes Messen, Zahlenkärtchen",
+     "Fertig, wenn beide Zahlen auf dem Zettel stehen.",
+     "Vergleich mit der Nachbargruppe",
+     "Messzettel „Faust und Becher“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält den Fühler in der Faust oder ins Wasser, sucht zur Zahl auf der Anzeige das passende Zahlenkärtchen und legt es auf den Zettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die Anzeige selbst ab, schreibt beide Zahlen auf und sagt, welche größer ist und wer die Wärme macht."
+     }
+    ]
+   },
+   {
+    "phase": "Körperthermometer: Frosch und Mensch",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt nacheinander die Temperaturkarten 20, 5 und 0 Grad.\nTeilt die Klasse: eine Hälfte sind Menschen, die andere Frösche, nach der ersten Runde wird getauscht.\nSpricht mit: „20 Grad: Frösche hüpfen. 5 Grad: Frösche sind ganz langsam. 0 Grad: Frösche liegen starr im Versteck.“\nFragt: „Warum laufen die Menschen bei 0 Grad noch?“",
+    "kinder": "Spielen die Frösche flink, in Zeitlupe und erstarrt. Spielen die Menschen, die immer weiterlaufen und bei 0 Grad eine Jacke anziehen.\nAntworten: „Menschen machen selbst Wärme. Ihr Körper bleibt ungefähr 37 Grad warm. Der Frosch wird so kalt wie die Luft oder das Wasser.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Temperaturkarten"
+     }
+    ],
+    "kommentar": "Im Körper wird der Zusammenhang spürbar: je kälter außen, desto langsamer der Frosch. Die Zahlen sind ein vereinfachtes Bild dafür."
+   },
+   {
+    "phase": "Sechs Verstecke",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Zeigt das große Querschnittbild und liest die sechs Plätze vor.\nGibt jedem Paar einen Satz Tierkarten: „Lest den Satz, findet den Platz im Bild und schreibt die Zahl mit dem Finger auf die Karte.“\nVerteilt das Blatt. „Schreibt das Tier in die Zeile und ob es starr ist oder schläft.“\nFragt beim Igel: „Macht der Igel selbst Wärme?“\nHilft bei der Schnecke: „Sie kann nicht laufen und kein Haus bauen, sie verschließt ihres.“",
+    "kinder": "Lesen die Karten, suchen zu jeder den Platz und seine Zahl, schreiben die Namen auf und entscheiden „starr“ oder „schläft“.\nErklären: „Der Igel schläft. Er kann sich selbst wieder warm machen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Winterquartiere"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tierkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tierkarten Rätsel"
+     }
+    ],
+    "kommentar": "Das Bild ordnet das Wissen nach Orten. Der Igel als Prüffall zwingt dazu, Winterschlaf und Winterstarre wirklich zu unterscheiden.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet für jedes Tier das Versteck und schreibt es auf.",
+     "Zu zweit",
+     "Tierkarten mit Satz, Bild an der Tafel",
+     "Fertig, wenn sechs Zeilen gefüllt sind.",
+     "Vergleich mit dem Nachbarpaar, dann Tafelbild",
+     "Blatt „Winterquartiere“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt die Karten mit dem Versteckwort, sucht das Wort im Bild, schreibt den Namen zur Zahl und sagt zu dem Tier „starr“ oder „Schlaf“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt die Rätselkarten, löst sie, schreibt und beantwortet zusätzlich die Frage zur Eidechse in ganzen Sätzen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Und der Frosch vom Anfang?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt das Froschbild und die Vermutungen dazu: „Ist er tot?“\nErzählt: „Ben findet im Januar eine starre Eidechse und will sie in sein warmes Zimmer tragen.“\nFragt: „Was würde dann passieren? Ist das gut für sie?“\nLässt die Kinder mit dem Daumen zeigen: „Ich kann erklären, warum der Frosch starr wird.“",
+    "kinder": "Antworten: „Er ist nicht tot, er ist in Winterstarre.“ „Im Zimmer wird sie warm und wach und braucht Kraft, aber es gibt keine Insekten.“ „Lass sie liegen und deck sie nicht auf.“\nVergleichen mit ihrer Vermutung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Froschbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückbezug zeigt, dass Vermutungen geprüft werden. Die Eidechse überträgt das Gelernte auf eine Entscheidung."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Neue Gäste im Winter",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    2
+   ],
+   "lehrer": "Nennt zwei neue Tiere: Marienkäfer und Fuchs.\nFragt: „Wird es starr oder bleibt es wach? Woran erkennt ihr es?“",
+   "kinder": "Überlegen zu zweit und begründen: Der Marienkäfer ist ein Insekt und wird starr. Der Fuchs hat ein dickes Fell und bleibt wach.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Paare früh fertig sind. Die Kinder wenden die Unterscheidung auf unbekannte Tiere an."
+  },
+  "dida": {
+   "exemplar": "Der Frosch steht für alle Tiere, die keine eigene Wärme machen: Kröten, Eidechsen, Insekten. An ihm lässt sich zeigen, dass ein Körper von seiner Umgebung abhängt und dass das Verhalten darauf antwortet.",
+   "gegenwart": "Kinder finden im Winter manchmal eine reglose Schnecke, einen Falter im Keller oder hören, Frösche seien erfroren. Sie frieren selbst, ziehen Jacken an und erleben, dass ihr Körper trotzdem warm bleibt.",
+   "zukunft": "Die Unterscheidung zwischen eigener Wärme und Umgebungswärme trägt später die Einteilung in Wirbeltiergruppen und die Anpassung an Lebensräume. Auch das Messen mit dem Thermometer wird bei Wetter und Wasser wieder gebraucht.",
+   "struktur": "Außentemperatur, Körpertemperatur und Beweglichkeit hängen zusammen: Sinkt die erste, sinken die anderen mit. Weil das Tier dann nicht weglaufen kann, braucht es ein frostsicheres Versteck.",
+   "zugang": "Ein scheinbar toter Frosch macht die Sache fragwürdig. Die Messung in Faust und Becher macht den Unterschied zwischen eigener und fremder Wärme sichtbar, ohne ein Tier zu stören.",
+   "reduktion": "Ausgewählt ist die Winterstarre im Vergleich mit dem Winterschlaf des Igels. Winterruhe und Zugvögel bleiben weg. „Macht keine eigene Wärme“ ersetzt das Wort wechselwarm; das ist richtig, weil diese Tiere ihre Temperatur kaum selbst regeln, auch wenn sie sich in die Sonne legen können.",
+   "bildung": "Bildungsinhalt ist, dass Tiere auf verschiedene Weise mit Kälte leben und dass Stillsein kein Totsein bedeutet. Die Kinder erfahren sich als warme Wesen und lernen, dass man andere Lebewesen nicht an sich selbst messen kann.",
+   "lernaufgabe": "„Findet für sechs Tiere das Winterversteck und entscheidet: ist es starr oder schläft es?“ Die Kinder lesen Hinweise, vergleichen mit ihrer Messung und streiten über den Igel. So wird aus Wissen eine Entscheidung.",
+   "momente": "Beim Messen: Sagt das Kind, wer Wärme macht, oder nur, welche Zahl größer ist? Beim Igel: Begründet es mit der eigenen Heizung? In der Reflexion: Nennt es bei der Eidechse Kraft und fehlendes Futter?",
+   "methodik": "Erst wird gemessen und dann gespielt, damit das Rollenspiel auf einer Erfahrung ruht. Ein Becher Wasser ersetzt das Tier, denn lebende Frösche darf man weder stören noch kühlen. Das Querschnittbild zeigt zu jeder Zeile der Tabelle den Ort, so bleibt das Versteck anschaulich.",
+   "diff": "Alle messen, spielen und ordnen sechs Tiere zu. Basis hat Zahlenkärtchen und Karten mit dem Versteckwort, Erweitert liest selbst ab, löst Rätselkarten und erklärt die Eidechse. Wer beim Lesen der ersten Karte stockt, bekommt die Basiskarten.",
+   "schwierig": "Kinder halten die Starre für Schlaf: nach der eigenen Wärme fragen. Sie meinen, Frost sei für alle gleich gefährlich: an den Menschen mit Jacke erinnern. Die Zahlen im Becher ändern sich schnell: den Becher erst unmittelbar vor dem Messen ausgeben."
+  },
+  "material": "Lehrkraft: braunes Tuch, Schale, Magnete, Klebeband\nJe Gruppe (6): Becher mit 0,2 l Wasser, Digitalthermometer mit stumpfem Fühler, Messbereich ab minus 10 Grad (kein Einstichthermometer, kein Fieberthermometer, kein Glas), Messzettel mit zwei Feldern, Küchentuch\nJe Kind: Blatt „Winterquartiere“, Bleistift\nJe Paar: 1 Satz Tierkarten (Basis oder Rätsel)\nTafelbild: Blatt-Zeichnung vergrößert kopiert (A3)",
+  "notizen": "Plan B\n– Keine Kälte draußen: Becher 30 Minuten in den Kühlschrank stellen. Bei Frost erst morgens hinausstellen, damit das Wasser nicht gefriert.\n– Zu wenig Thermometer: eine Messung für alle an der Dokumentenkamera.\nErwartetes Ergebnis\n– Faust meist etwa 28 bis 35 Grad (außen ist die Haut kühler als der Körper innen), Wasser nahe der Außentemperatur.\n– 1 Frosch, 2 Erdkröte, 3 Waldeidechse, 4 Weinbergschnecke, 5 Zitronenfalter, 6 Igel. Nur der Igel schläft, die fünf anderen sind starr.\n– Viele Tiere nutzen auch andere Verstecke.\nSicherheit\n– Keine Tiere suchen oder ausgraben. Der Fühler gehört nur in die eigene Faust und ins Wasser, nicht in Mund oder Ohr. Verschüttetes Wasser sofort wischen.",
+  "sachanalyse": "Kalt wie die Umgebung\n– Bei wechselwarmen Tieren wie dem Frosch passt sich die Körpertemperatur an die Außentemperatur an [[hdw 9]]\n– Wird es draußen kalt, fallen sie in eine Winterstarre, die man leicht mit einem toten Tier verwechseln könnte [[hdw 9]]\n– Atmung und Herzschlag sind dann extrem niedrig, der Energieverbrauch ist ganz stark heruntergefahren [[hdw 9]]\n– Die Tiere haben keine großen Energiereserven und können sich ohne Sonne nicht aufwärmen [[hdw 9]]\n– In Winterstarre fallen Amphibien und Reptilien, sie können selbst nichts für ihren Wärmehaushalt tun [[nabuwi]]\nVerstecke gegen den Frost\n– Die Tiere verbringen den Winter regungslos und vor Frost geschützt in Baumstämmen, Erdlöchern, Spalten oder wie der Frosch im Schlamm [[hdw 9]]\n– Manche Tiere in Winterstarre haben eine Art Frostschutzmittel im Blut [[hdw 9]]\n– Der Zitronenfalter verharrt an einem Ast oder im Laub in Winterstarre [[lfuadv]]\nZum Vergleich: eigene Wärme\n– Der menschliche Körper ist normalerweise ungefähr 37 Grad warm [[hdw 2]]\n– Beim Igel sinkt die Körpertemperatur im Winterschlaf von 36 Grad auf ein bis acht Grad [[nabuwi]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass es im Winter kalt wird und manche Tiere sich verstecken. Sie lesen kurze Sätze, schreiben Tiernamen ab und lesen Zahlen bis 100 ab.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 lesen und vergleichen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander messen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze sinnentnehmend lesen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Tier, das sich nicht bewegt und kalt ist, ist tot."
+    },
+    {
+     "t": "Alle Tiere schlafen im Winter wie der Igel."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten mit Versteckwort und Zahlenkärtchen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Rätselkarten und Eidechsenfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Winterstarre und Winterschlaf an der Tafel mit Bild sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Thermometer am Vortag ausprobieren",
+     "art": "material"
+    },
+    {
+     "t": "Messen Schritt für Schritt vormachen",
+     "art": "methode"
+    },
+    {
+     "t": "Wasserbecher am Morgen nach draußen stellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Thermometer prüfen und das Messen selbst ausprobieren: Faust und Becher müssen deutlich verschiedene Zahlen zeigen.",
+    "tage": 2
+   },
+   {
+    "t": "Tierkarten, Temperaturkarten und Froschbild drucken und schneiden, Blatt kopieren, das Querschnittbild auf A3 vergrößern.",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Becher mit etwa 0,2 l Wasser am Morgen nach draußen oder ans offene Fenster stellen.",
+    "tage": 0
+   },
+   {
+    "t": "Messzettel mit den Feldern „Faust“ und „Wasser“ schneiden, für die Basis Zahlenkärtchen von 0 bis 40 bereitlegen.",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Froschbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ist der Frosch tot?",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/grasfrosch.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Temperaturkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "20 Grad: Frosch hüpft",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "5 Grad: Frosch ist langsam",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "0 Grad: Frosch ist starr",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tierkarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Frosch: Ich liege im Schlamm.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/grasfrosch.webp"
+     },
+     {
+      "v": "Erdkröte: Ich sitze im Erdloch.",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/erdkroete.webp"
+     },
+     {
+      "v": "Waldeidechse: Ich stecke in der Spalte.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64' width='100' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52Q22 58 34 42Q40 30 56 28Q66 26 72 24Q80 14 92 20Q99 24 92 29Q82 34 74 34Q68 44 52 43Q42 42 38 46Q24 66 4 52Z' fill='silver'/><path d='M46 30l-6-12l-9-2M31 16l1-6M31 16l-6 2M66 27l4-13l9-4M79 10l2-5M79 10l5 3M45 43l-3 12l-9 3M33 58l-2 5M33 58l-6-1M65 39l7 12l10 2M82 53l5-4M82 53l3 6'/><circle cx='86' cy='22' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Weinbergschnecke: Ich grabe mich in die Erde ein.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 52h50q8-2 6-14l-2-8' stroke-width='5'/><circle cx='28' cy='32' r='19' fill='white'/><path d='M28 32q6-2 5 5q-3 8-11 3q-6-8 2-15q10-7 17 3q5 10-3 17'/><path d='M58 30l-5-12M58 30l5-12'/></svg>"
+     },
+     {
+      "v": "Zitronenfalter: Ich hänge am Zweig.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/zitronenfalter.webp"
+     },
+     {
+      "v": "Igel: Ich schlafe im Laubhaufen.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tierkarten Rätsel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Frosch: Mein Versteck ist nass und weich, ganz unten im Teich.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/grasfrosch.webp"
+     },
+     {
+      "v": "Erdkröte: Ich krieche unter die Erde in ein Loch, das schon da ist.",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/erdkroete.webp"
+     },
+     {
+      "v": "Waldeidechse: Zwischen zwei Steinen ist für mich Platz.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64' width='100' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52Q22 58 34 42Q40 30 56 28Q66 26 72 24Q80 14 92 20Q99 24 92 29Q82 34 74 34Q68 44 52 43Q42 42 38 46Q24 66 4 52Z' fill='silver'/><path d='M46 30l-6-12l-9-2M31 16l1-6M31 16l-6 2M66 27l4-13l9-4M79 10l2-5M79 10l5 3M45 43l-3 12l-9 3M33 58l-2 5M33 58l-6-1M65 39l7 12l10 2M82 53l5-4M82 53l3 6'/><circle cx='86' cy='22' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Weinbergschnecke: Ich grabe mich ein und mache mein Haus mit einem Deckel zu.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 52h50q8-2 6-14l-2-8' stroke-width='5'/><circle cx='28' cy='32' r='19' fill='white'/><path d='M28 32q6-2 5 5q-3 8-11 3q-6-8 2-15q10-7 17 3q5 10-3 17'/><path d='M58 30l-5-12M58 30l5-12'/></svg>"
+     },
+     {
+      "v": "Zitronenfalter: Ich bin leicht und halte mich draußen an einem Ast fest.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/zitronenfalter.webp"
+     },
+     {
+      "v": "Igel: Ich rolle mich unter Blättern zu einer Kugel.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ist der Frosch tot?\n\neigene Wärme                    Wärme von außen\nMensch, etwa 37 Grad            Frosch: so kalt wie außen\nIgel: schläft, kann sich aufwärmen   Frosch: starr, wartet auf Wärme\n\nDer Frosch ist nicht tot. Er ist in Winterstarre."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann mit dem Thermometer in der Gruppe sorgfältig die Wärme in der Faust und im Becher draußen gestandenen Wassers messen.",
+   "Der Schüler kann am Beispiel des Frosches in ganzen Sätzen erklären, warum er im Winter starr wird.",
+   "Der Schüler kann mit den Tierkarten am Querschnittbild passend sechs Tiere ihrem Winterversteck zuordnen.",
+   "Der Schüler kann am Beispiel einer starren Eidechse mit einem Grund begründen, warum man sie nicht ins warme Zimmer trägt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Winterquartiere",
+   "s": {
+    "titel": "Wo überwintern die Tiere?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 335' width='720' height='335' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M0 150H40q20 0 30 20t20 90q60 40 130 0q12-70 22-90t30-20H720'/><path d='M62 178q18-8 36 0t36 0t36 0t36 0t36 0' /><path d='M86 250q70 34 140 0q-5 22-20 34q-50 18-100 0q-18-12-20-34z' fill='silver'/><circle cx='155' cy='268' r='17' fill='white' stroke-width='3'/><text x='155' y='276' font-size='23' text-anchor='middle' fill='black' stroke='none'>1</text><text x='155' y='320' font-size='21' text-anchor='middle' fill='black' stroke='none'>Schlamm im Teich</text><path d='M300 150q5 30 30 50q30 10 36 30q-4 26-40 24q-40-6-36-34q8-20-6-40q-6-18-2-30' fill='lightgray'/><circle cx='330' cy='228' r='17' fill='white' stroke-width='3'/><text x='330' y='236' font-size='23' text-anchor='middle' fill='black' stroke='none'>2</text><text x='330' y='285' font-size='21' text-anchor='middle' fill='black' stroke='none'>Erdloch</text><path d='M395 150l8-55l40-8l8 63zM461 150l-4-70l44 8l14 62z' fill='white'/><circle cx='453' cy='122' r='17' fill='white' stroke-width='3'/><text x='453' y='130' font-size='23' text-anchor='middle' fill='black' stroke='none'>3</text><text x='430' y='70' font-size='21' text-anchor='middle' fill='black' stroke='none'>Steinspalte</text><ellipse cx='455' cy='230' rx='36' ry='28' stroke-dasharray='7 7'/><circle cx='455' cy='230' r='17' fill='white' stroke-width='3'/><text x='455' y='238' font-size='23' text-anchor='middle' fill='black' stroke='none'>4</text><text x='455' y='285' font-size='21' text-anchor='middle' fill='black' stroke='none'>unter der Erde</text><path d='M560 150V40M560 80q-20-10-40-34M560 64q20-6 34-30'/><circle cx='532' cy='62' r='17' fill='white' stroke-width='3'/><text x='532' y='70' font-size='23' text-anchor='middle' fill='black' stroke='none'>5</text><text x='585' y='22' font-size='21' text-anchor='middle' fill='black' stroke='none'>Zweig</text><path d='M590 150q10-60 55-60t60 60z' fill='white'/><path d='M612 130q12-12 22 0q-10 12-22 0zM655 112q12-12 22 0q-10 12-22 0zM670 138q12-12 22 0q-10 12-22 0zM632 100q9-10 18 0'/><circle cx='645' cy='135' r='17' fill='white' stroke-width='3'/><text x='645' y='143' font-size='23' text-anchor='middle' fill='black' stroke='none'>6</text><text x='645' y='185' font-size='21' text-anchor='middle' fill='black' stroke='none'>Laubhaufen</text></svg>",
+     "ratio": 0.466,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schreibe zu jeder Zahl das Tier. Schreibe dann: starr oder schläft.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Zahl",
+       "Tier",
+       "starr oder schläft?"
+      ],
+      [
+       "1",
+       "[Frosch]",
+       "[starr]"
+      ],
+      [
+       "2",
+       "[Erdkröte]",
+       "[starr]"
+      ],
+      [
+       "3",
+       "[Waldeidechse]",
+       "[starr]"
+      ],
+      [
+       "4",
+       "[Weinbergschnecke]",
+       "[starr]"
+      ],
+      [
+       "5",
+       "[Zitronenfalter]",
+       "[starr]"
+      ],
+      [
+       "6",
+       "[Igel]",
+       "[schläft]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "18, 80, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben will eine starre Eidechse in sein warmes Zimmer tragen. Warum soll er sie liegen lassen?",
+     "loesung": "Im Zimmer wird sie warm und wach. Das kostet Kraft, und sie findet dort kein Futter.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

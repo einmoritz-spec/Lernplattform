@@ -1,0 +1,877 @@
+{
+ "thema": "sachunterricht/konsum-werbung",
+ "quellenThemen": [
+  "sachunterricht/ernaehrung"
+ ],
+ "titel": "Ein Euro für die Schokolade: Wer bekommt wie viel davon?",
+ "kurz": "Die Kinder legen den Weg der Kakaobohne, verteilen 20 Münzen, prüfen die Verteilung am Fall einer Familie und schauen genau auf Siegel.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Kaufentscheidung mit Blick auf die Menschen am Anfang der Lieferkette analysieren und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-25",
+    "t": "ausgewählte Kaufentscheidungen mit Blick auf ökologische, soziale und ökonomische Voraussetzungen und Folgen analysieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wer an einer Tafel Schokolade arbeitet und was bei den Familien ankommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Bildkarten und der Weltkarte",
+     "mass": "in richtiger Reihenfolge",
+     "inhalt": "den Weg von der Kakaofrucht bis zum Laden",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit fünf Bildkarten und je einer Arbeit",
+     "erw": "mit dem Zusatz, warum jeder Schritt Geld kostet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Verteilen der zwanzig Münzen",
+     "mass": "mit Bezug auf Bedarf und Arbeit",
+     "inhalt": "die eigene Verteilung",
+     "op": "begründen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir geben der … Münzen, weil …“",
+     "erw": "mit der Antwort auf einen Einwand einer anderen Rolle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Fall der Kakaofamilie",
+     "mass": "mit einem Beispiel aus dem Spiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein höherer Preis im Laden nicht von selbst bei der Familie ankommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Münzverteilung als Anschauung",
+     "erw": "indem sie den Weg zusätzlicher Münzen bei einem höheren Ladenpreis verfolgen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei erfundenen Verpackungen",
+     "mass": "sorgfältig in zwei Spalten",
+     "inhalt": "Versprechen eines Siegels und offene Fragen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zuordnen vorbereiteter Satzstreifen",
+     "erw": "mit zwei eigenen Fragen an ein Siegel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Blatt am Ende der Stunde",
+     "mass": "mit mindestens zwei Gründen",
+     "inhalt": "eine Einkaufsempfehlung",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzgerüst „Ich empfehle …, weil …“",
+     "erw": "mit einem Grund dafür und einem Grund dagegen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was steckt in einer Tafel?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine leere Verpackung einer Tafel Milchschokolade, 12 Würfelzucker und ein Schälchen Milchpulver (nicht essen) in die Mitte.\nFragt: „Was steckt in 100 Gramm? Schätzt.“ Deckt auf: 14 g Milchpulver, 25 g Kakaomasse, 25 g Fette, 12 Würfelzucker.\nSagt: „Stellt euch vor, die Tafel kostet 1 Euro.“ und fragt: „Wer hat daran gearbeitet? Wer bekommt von dem Euro etwas?“\nSammelt Antworten an der Tafel.",
+    "kinder": "Schätzen Gramm und Zuckerwürfel und vergleichen.\nNennen: „Die Kakaobauern“, „der Fahrer“, „die Fabrik“, „der Supermarkt“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "leere Verpackung, 12 Würfelzucker, Schälchen Milchpulver"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelliste: Wer arbeitet daran?"
+     }
+    ],
+    "kommentar": "Die vertraute Tafel wird zum Rätsel. Die Frage nach dem Euro öffnet die Kette, die hinter dem Preis steht."
+   },
+   {
+    "phase": "Die Kette legen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe sechs Kettenkarten ungeordnet: „Ordnet den Weg der Kakaofrucht.“\nZeigt auf der Weltkarte Côte d’Ivoire und Ghana und fragt: „Wie kommt die Bohne zu uns?“\nLässt eine Gruppe die Kette mit ausgestrecktem Arm über die Karte legen.\nFragt: „Bei welchem Schritt arbeitet jemand mit der Hand?“",
+    "kinder": "Lesen die Karten, ordnen: Baum, Ernte, Trocknen, Schiff, Fabrik, Laden.\nZeigen den Weg auf der Weltkarte.\nNennen Arbeiten: ernten mit der Machete, verladen, rösten, verkaufen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kettenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Weltkarte"
+     }
+    ],
+    "kommentar": "Jedes Glied der Kette bekommt eine Arbeit. Damit hat jede Münze später einen Menschen, dem sie zugeordnet werden kann.",
+    "auftrag": [
+     "15 Minuten",
+     "Ordnet die Karten und benennt je eine Arbeit.",
+     "In der Gruppe, reihum vorlesen",
+     "Bild auf jeder Karte, Weltkarte",
+     "Fertig, wenn alle sechs Karten in Reihe liegen.",
+     "Eine Gruppe stellt vor, die anderen prüfen",
+     "Kakaokette"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt fünf Karten; die Karte zum Gären und Trocknen liegt schon an ihrem Platz. Nennt zu jeder Karte eine Arbeit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle Karten und erklärt an zwei Schritten, warum dafür Geld nötig ist."
+     }
+    ]
+   },
+   {
+    "phase": "Zwanzig Münzen verteilen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe 20 Plättchen (je 5 Cent) und vier Rollenkarten.\nSagt: „Der Euro wird verteilt. Jede Rolle sagt zuerst, wofür sie Geld braucht.“\nSagt: „Es gibt keine richtige Zahl. Ihr müsst begründen, was ihr gerecht findet.“\nFragt beim Rundgang: „Wer bekommt am wenigsten, warum? Wer darf noch widersprechen?“\nTrägt die Ergebnisse der sechs Gruppen an der Tafel in eine Tabelle.",
+    "kinder": "Übernehmen die Rolle, nennen Ausgaben, verschieben Plättchen.\nEin Kind trägt die Münzen und je einen Grund ins Gruppenblatt ein.\nVergleichen: „Bei uns bekommt die Familie 8, bei euch nur 4.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 20 Plättchen"
+     }
+    ],
+    "kommentar": "Die knappe Menge zwingt zum Aushandeln. Die verschiedenen Ergebnisse zeigen, dass gerecht eine Entscheidung mit Gründen ist, keine Rechnung.",
+    "auftrag": [
+     "18 Minuten",
+     "Verteilt die 20 Münzen und begründet jede Zahl.",
+     "Vier Rollen, reihum sprechen",
+     "Rollenkarten, Satzanfang auf dem Blatt",
+     "Fertig, wenn alle Münzen liegen und eingetragen sind.",
+     "Summe prüfen: es müssen 20 sein",
+     "Seite 1 des Blattes, erste Tabelle"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Weg der Bohne",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft die Stationen der Kette auf und macht je eine Bewegung vor: pflücken, mit der Machete schlagen, wenden, schaukeln wie ein Schiff, rühren, kassieren.\nRuft die Stationen dann in falscher Reihenfolge und lässt die Klasse berichtigen.",
+    "kinder": "Stehen auf, machen die Bewegungen mit und rufen die richtige Reihenfolge.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kettenkarten"
+     }
+    ],
+    "kommentar": "Die Bewegung lockert nach langem Sitzen und wiederholt die Kette ohne Lesen."
+   },
+   {
+    "phase": "Der Fall der Familie: Reicht das?",
+    "min": 14,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe die Fallkarte und liest den erfundenen Fall von Awas Familie vor.\nSagt: „Verteilt noch einmal. Wenn es zu wenig ist: Von wem soll etwas kommen?“\nVerteilt danach die Zahlenkarten: Laut Ministerium verdienen die meisten Kakaofamilien zu wenig zum Leben.\nFragt: „Was passiert, wenn der Laden 1,25 Euro verlangt? Wer bekommt die 5 neuen Münzen?“",
+    "kinder": "Verteilen neu, streiten: „Der Laden hat auch Kosten.“\nEin anderes Kind trägt die zweite Verteilung ein.\nBeim höheren Preis: „Die bekommt erst der Laden. Die Familie nur, wenn es eine Abmachung gibt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fallkarte und Zahlenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "5 zusätzliche Plättchen je Gruppe"
+     }
+    ],
+    "kommentar": "Der Fall gibt den Münzen ein Gesicht und die Zahlen ordnen ihn ein. Die fünf Zusatzmünzen machen sichtbar, dass mehr Preis nicht automatisch mehr für die Familie heißt.",
+    "auftrag": [
+     "14 Minuten",
+     "Verteilt neu und beantwortet die Frage nach den 5 Münzen.",
+     "In der Gruppe",
+     "Fall, Zahlenkarten",
+     "Fertig, wenn die zweite Tabelle und die Frage 3 ausgefüllt sind.",
+     "Vergleich mit der ersten Verteilung",
+     "Seite 1 und 2 des Blattes"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verschiebt die Plättchen neu und sagt, wer weniger bekommt und warum."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Verfolgt die 5 neuen Münzen und erklärt, was nötig wäre, damit sie bei der Familie ankommen."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Tafeln, zwei Verpackungen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Paar die zwei Verpackungskarten (erfunden).\nFragt: „Was verspricht das Zeichen auf Tafel B? Was weiß ich nicht?“\nLiest aus einem Heft des Ministeriums vor: Im fairen Handel gibt es einen festen Preis.\nSagt: „Ein deutscher Minister hat vor einigen Jahren gesagt: Obwohl mehr Schokolade solche Zeichen trägt, gibt es wieder mehr Kinderarbeit. Ein Zeichen ist ein Versprechen.“",
+    "kinder": "Lesen beide Karten, sortieren Aussagen in „Versprochen“ und „Weiß ich nicht“.\nSagen: „Wir wissen nicht, wer kontrolliert und wie viel wirklich bei Awa ankommt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zwei Verpackungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzstreifen für die Basis"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Kinder unterscheiden ein Versprechen vom Nachweis. So schützen sie sich vor der Vorstellung, ein Zeichen löse alles.",
+    "auftrag": [
+     "12 Minuten",
+     "Füllt die zwei Spalten aus.",
+     "Zu zweit",
+     "Fragewörter: Wer prüft? Wie viel? Für wen?",
+     "Fertig, wenn in jeder Spalte zwei Einträge stehen.",
+     "Zwei Paare vergleichen",
+     "Blatt 2, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die vorbereiteten Satzstreifen den beiden Spalten zu und klebt sie ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt selbst und formuliert zwei Fragen, die man an die Hersteller stellen könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Einkaufsempfehlung",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Sagt: „Deine Oma will eine Tafel kaufen. Schreibe ihr eine Empfehlung mit zwei Gründen.“\nErinnert: „Man darf auch schreiben: kommt darauf an.“\nLiest Entwürfe leise mit.",
+    "kinder": "Schreiben eine Empfehlung mit zwei Gründen.\nManche schreiben: „Ich nehme die mit Zeichen, aber nur wenn das Geld reicht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Jedes Kind urteilt nun selbst und nutzt das Gelernte. Die offene Antwort achtet darauf, dass nicht alle Familien mehr zahlen können.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe eine Empfehlung mit zwei Gründen.",
+     "Jedes Kind für sich",
+     "Satzgerüst auf dem Blatt",
+     "Fertig, wenn zwei Gründe dastehen.",
+     "Partnerkind liest und fragt nach",
+     "Blatt 2, Aufgabe 2"
+    ]
+   },
+   {
+    "phase": "Reflexion: Standpunktlinie",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vier Ecken",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Legt ein Seil als Linie: ein Ende „stimmt“, das andere „stimmt nicht“.\nLiest: „Für eine gerechtere Tafel soll man mehr bezahlen.“\nFragt zwei Kinder an verschiedenen Stellen nach dem Grund.\nFragt: „Was kann helfen, was nicht am Geldbeutel einer Familie hängt?“\nSchließt: „Was weißt du heute, das du heute Morgen nicht wusstest?“",
+    "kinder": "Stellen sich an die Linie und dürfen wechseln.\nSagen: „Nicht alle können mehr zahlen.“ „Regeln und Siegel können auch helfen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil, zwei Schilder"
+     }
+    ],
+    "kommentar": "Die Linie zeigt Meinungen als Abstufung. Die Nachfrage lenkt von der Schuld des Einzelnen auf Regeln und Hersteller."
+   }
+  ],
+  "material": "1 leere Schokoladenverpackung, 12 Würfelzucker, 1 Schälchen Milchpulver, Weltkarte\nJe Gruppe (6 Gruppen): 6 Kettenkarten, 4 Rollenkarten, 25 Plättchen, Fallkarte, 2 Zahlenkarten\nJe Paar: 2 Verpackungskarten, für die Basis Satzstreifen und Kleber\nJe Gruppe: 1 Blatt 1\nJe Kind: Blatt 2\nSeil und zwei Schilder „stimmt“, „stimmt nicht“",
+  "notizen": "Plan B\n– Zeit knapp: Bewegungspause kürzen, Verpackungsvergleich nur mündlich.\n– Gruppe einigt sich nicht: zwei Verteilungen aufschreiben und vergleichen.\nErwartetes Ergebnis\n– Verteilungen sind Meinungen der Kinder und dürfen verschieden sein. Wirkliche Anteile an einer Tafel werden nicht behauptet.\n– Bei 5 neuen Münzen: Sie gehen zuerst an den Laden. Zur Familie kommen sie nur durch Abmachung, Regel oder Mindestpreis.\nSicherheit und Sensibel\n– Nichts essen (Milch, Nuss). Keine Frage, was Familien sich leisten. Keine Marken nennen.\n– Bilder von arbeitenden Kindern nicht zur Schau stellen; Würde wahren.",
+  "sachanalyse": "Die Tafel\n– In 100 g Milchschokolade stecken laut Fibel 14 g Milchpulver, 25 g Kakaotrockenmasse, 25 g Fette aus Kakaobohne und Milch und 12 Zuckerwürfel [[lef 41]]\nVom Baum zur Fabrik\n– Kakaofrüchte wachsen an Bäumen und werden mit der Machete abgeschnitten [[bmzsch]]\n– Die Bohnen gären, trocknen in der Sonne und reisen in Säcken auf Containerschiffen [[bmzsch]]\n– In der Fabrik werden sie geröstet, zerkleinert und gemahlen [[bmzsch]]\n– Hauptanbauländer sind Côte d’Ivoire und Ghana [[bmzagr]]\nDie Menschen am Anfang\n– 87 Prozent der Kakaofamilien in Côte d’Ivoire und 83 Prozent in Ghana verdienen nicht genug zum Leben [[bmzagr]]\n– Mehr als 1,5 Millionen Kinder arbeiten in beiden Ländern [[bmzagr]]\n– Die meisten dieser Kinder tun gefährliche Arbeit, die sie auch von der Schule abhält [[bmzsch]]\nEntscheiden\n– Kinder sollen Produktionsketten erkunden [[lpslsa26 29]]\n– Tausch soll nach Gerechtigkeit bewertet werden, etwa indem man Siegel an Schokolade prüft [[prsu13 36]]\n– Nach Aussage eines Bundesentwicklungsministers nehmen Kinderarbeit und illegale Entwaldung trotz größerer Siegelanteile wieder zu [[bmzagr]]",
+  "lernvoraussetzungen": "Die Kinder können Weltkarte und kurze Sachtexte lesen, bis 20 rechnen und in Rollen sprechen. Wünsche und Bedürfnisse sind unterschieden worden oder werden kurz erinnert.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Sätze mit „weil“ bilden",
+     "kb": "methode",
+     "tz": [
+      2,
+      5
+     ]
+    },
+    {
+     "t": "Länder auf der Weltkarte mit Hilfe finden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe verschiedene Meinungen aushalten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Preis ist eine Eigenschaft der Ware oder wird einfach von der Verkäuferin festgelegt.",
+     "b": [
+      "gafner18",
+      "180"
+     ]
+    },
+    {
+     "t": "Teuer ist immer besser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und vorbereitete Satzstreifen für Kinder mit Leseschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Verfolgen der Zusatzmünzen und Fragen an das Siegel für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Lieferkette, Siegel, Lohn an der Tafel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen in Tüten zu 20 vorzählen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken und schneiden, je Gruppe in einen Umschlag packen, 25 Plättchen je Gruppe abzählen",
+    "tage": 3
+   },
+   {
+    "t": "Satzstreifen für die Basisgruppe vorbereiten",
+    "tage": 2
+   },
+   {
+    "t": "Verpackung ohne Werbeaufdruck erkennbar besorgen, Würfelzucker und Milchpulver bereitlegen; Allergien prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Weltkarte aufhängen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Kettenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kakaofrüchte wachsen an Bäumen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M46 92V46M52 92V46'/><circle cx='50' cy='28' r='22' fill='%23ddd'/><ellipse cx='40' cy='62' rx='7' ry='11' fill='%23888'/><ellipse cx='62' cy='70' rx='7' ry='11' fill='%23888'/><path d='M6 92H94'/></svg>"
+     },
+     {
+      "v": "Mit der Machete werden sie abgeschnitten.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(34 34) scale(1.2)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-10 20L0 8L22 -2'/></g><path d='M58 32L86 10L92 18L64 36Z' fill='%23bbb'/><ellipse cx='76' cy='66' rx='9' ry='15' fill='%23888'/><path d='M6 92H94'/></svg>"
+     },
+     {
+      "v": "Die Bohnen gären und trocknen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='76' cy='18' r='11' fill='%23ddd'/><path d='M76 2v5M76 30v5M60 18h5M88 18h5'/><rect x='8' y='62' width='84' height='12' rx='0' fill='%23eee'/><ellipse cx='18' cy='60' rx='6' ry='4' fill='%23666'/><ellipse cx='34' cy='60' rx='6' ry='4' fill='%23666'/><ellipse cx='50' cy='60' rx='6' ry='4' fill='%23666'/><ellipse cx='66' cy='60' rx='6' ry='4' fill='%23666'/><ellipse cx='82' cy='60' rx='6' ry='4' fill='%23666'/><path d='M14 74v18M86 74v18'/></svg>"
+     },
+     {
+      "v": "In Säcken reisen sie auf Schiffen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 66H94L82 86H18Z' fill='%23ccc'/><rect x='26' y='48' width='18' height='18' rx='0' fill='%23999'/><rect x='46' y='48' width='18' height='18' rx='0' fill='white'/><rect x='66' y='52' width='14' height='14' rx='0' fill='%23666'/><rect x='12' y='40' width='10' height='26' rx='0' fill='white'/><path d='M4 94q8-5 16 0t16 0t16 0t16 0t16 0t16 0'/></svg>"
+     },
+     {
+      "v": "Die Fabrik röstet und mahlt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 90V46L30 60V46L52 60V46L74 60V30H90V90Z' fill='%23ddd'/><rect x='20' y='70' width='12' height='12' rx='0' fill='white'/><rect x='44' y='70' width='12' height='12' rx='0' fill='white'/><path d='M82 26q-6-6 0-12q6-6 0-10'/></svg>"
+     },
+     {
+      "v": "Der Laden verkauft die Tafel.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='34' width='80' height='56' rx='0' fill='none'/><path d='M6 34L14 12H86L94 34Z' fill='%23bbb'/><rect x='20' y='48' width='32' height='22' rx='0' fill='white'/><rect x='64' y='54' width='18' height='36' rx='0' fill='white'/><rect x='26' y='56' width='10' height='8' rx='0' fill='%23666'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kakaofamilie: Wir brauchen Essen, Schule, Werkzeug. Die Ernte ist schwere Arbeit.",
+      "r": ""
+     },
+     {
+      "v": "Transport und Handel: Wir bezahlen Schiff, Lager und die Leute, die die Säcke tragen.",
+      "r": ""
+     },
+     {
+      "v": "Fabrik: Wir bezahlen Maschinen, Strom, Zucker, Milch und unsere Arbeiter.",
+      "r": ""
+     },
+     {
+      "v": "Laden: Wir bezahlen Miete, Strom und die Verkäuferin. Etwas bleibt als Gewinn.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fallkarte und Zahlenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erfundener Fall: Awa ist zehn. Ihre Eltern bauen in Côte d’Ivoire Kakao an. Das Geld reicht nicht für Essen, Arzt und Schulhefte. Awa hilft bei der Ernte, statt zur Schule zu gehen. Ihr Bruder trägt schwere Säcke.",
+      "r": ""
+     },
+     {
+      "v": "Zahl 1, Heft des Ministeriums: In Côte d’Ivoire verdienen 87 von 100 Kakaofamilien zu wenig zum Leben, in Ghana 83 von 100.",
+      "r": ""
+     },
+     {
+      "v": "Zahl 2, Heft des Ministeriums: In diesen beiden Ländern arbeiten mehr als 1,5 Millionen Kinder.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zwei Verpackungen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Tafel A, erfunden: „Sonnenschoko“. Süß und zart! Kein Zeichen.",
+      "r": ""
+     },
+     {
+      "v": "Tafel B, erfunden: „Kakaoglück“ mit Fair-Stern. Der Stern verspricht: fester Preis für Kakao, keine Kinderarbeit.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Satzstreifen Siegel",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Es gibt einen festen Preis.",
+      "r": ""
+     },
+     {
+      "v": "Kinderarbeit ist nicht erlaubt.",
+      "r": ""
+     },
+     {
+      "v": "Wer prüft das?",
+      "r": ""
+     },
+     {
+      "v": "Wie viel kommt an?",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was wäre, wenn alle tauschen?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Fragt: „Stellt euch vor, alle Läden verkaufen nur noch Tafeln mit Zeichen. Was ändert sich für Awa? Was nicht?“\nSammelt zwei Ideen für eine Regel, die helfen könnte.",
+   "kinder": "Überlegen: „Mehr Familien bekommen den festen Preis.“ „Aber jemand muss kontrollieren.“\nSchlagen etwa vor: „Ein Gesetz, das Kontrollen verlangt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Fallkarte und Zahlenkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellen Gruppen. Die Kinder prüfen, wie weit eine Kaufentscheidung allein reicht."
+  },
+  "dida": {
+   "exemplar": "Die Schokoladentafel steht für viele Waren, hinter denen Menschen arbeiten, die man nicht sieht. An ihr lässt sich lernen, dass ein Preis aus vielen Ansprüchen entsteht und dass Kaufen Folgen hat.",
+   "gegenwart": "Die meisten Kinder essen Schokolade und kaufen sie selbst an der Kasse oder sehen sie in der Werbung. Manche haben Zeichen auf Packungen bemerkt, ohne zu wissen, was sie sagen.",
+   "zukunft": "Auf der Lieferkette bauen später Globalisierung, Arbeitsrechte und nachhaltige Entwicklung auf. Die Unterscheidung zwischen Versprechen und Nachweis hilft bei jeder Werbung.",
+   "struktur": "Der Ladenpreis verteilt sich auf viele Schritte. Jeder Beteiligte hat Kosten und Ansprüche, die Familie am Anfang ist oft am schwächsten. Ein höherer Preis wirkt nur, wenn eine Abmachung ihn weiterleitet.",
+   "zugang": "Zwölf Würfelzucker und eine vertraute Verpackung führen von der Tafel zu den Menschen. Die zwanzig Plättchen machen den Euro greifbar und Streit um Gerechtigkeit nötig.",
+   "reduktion": "Vereinfacht wird die Kette auf vier Empfänger, Steuern und Zwischenhändler bleiben weg. Die Münzverteilung ist ausdrücklich Meinung, weil verlässliche Anteile nicht vorliegen. Die Zahlen zum Einkommen stammen aus einem Heft des Ministeriums.",
+   "methodik": "Erst wird der Weg gelegt, damit beim Verteilen jede Münze einen Menschen hat. Die Familie kommt erst nach der ersten Verteilung, damit die Kinder ihr Urteil überprüfen können. Siegel werden zuletzt betrachtet, weil sie eine Antwort sind, die man erst nach dem Problem beurteilen kann.",
+   "diff": "Alle legen die Kette, verteilen und urteilen. Basis arbeitet mit Bildkarten, spricht die Rolle vom Kärtchen und klebt Satzstreifen. Erweitert verfolgt zusätzliche Münzen, formuliert Fragen an das Siegel und wägt Dafür und Dagegen ab. Wer beim Verteilen nur zustimmt, bekommt die Rolle Familie.",
+   "schwierig": "Kinder halten die Verteilung für richtig oder falsch: fragen, welcher Grund sie am meisten überzeugt. Kinder sagen „Dann darf man keine Schokolade essen“: zeigen, dass Regeln und Kontrolle ebenfalls Wege sind. Mitleid mit Awa schlägt in Herabsehen um: auf die Arbeit und Stärke der Familie lenken.",
+   "bildung": "Die Kinder erfahren, dass ihr Einkauf mit dem Leben anderer verbunden ist, ohne dass sie allein schuld oder zuständig sind. Sie üben, Ansprüche gegeneinander abzuwägen.",
+   "lernaufgabe": "„Verteilt 20 Münzen und begründet jede. Ändert eure Verteilung, wenn ihr mehr wisst.“ Die Aufgabe hat keine feste Lösung, verlangt Entscheidungen und lässt Irrtümer und Umdenken zu.",
+   "momente": "Beim Verteilen: Nennt das Kind Kosten einer anderen Rolle? Beim Fall: Ändert es die Verteilung mit Grund? Beim höheren Preis: Verfolgt es die Münzen? Bei den Verpackungen: Fragt es, wer prüft?"
+  },
+  "ziele": [
+   "Der Schüler kann mit den Bildkarten und der Weltkarte in richtiger Reihenfolge den Weg von der Kakaofrucht bis zum Laden beschreiben.",
+   "Der Schüler kann beim Verteilen der zwanzig Münzen mit Bezug auf Bedarf und Arbeit die eigene Verteilung begründen.",
+   "Der Schüler kann am Fall der Kakaofamilie mit einem Beispiel aus dem Spiel erklären, warum ein höherer Preis im Laden nicht von selbst bei der Familie ankommt.",
+   "Der Schüler kann an zwei erfundenen Verpackungen sorgfältig in zwei Spalten Versprechen eines Siegels und offene Fragen unterscheiden.",
+   "Der Schüler kann auf dem Blatt am Ende der Stunde mit mindestens zwei Gründen eine Einkaufsempfehlung formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "4",
+   "name": "Zwanzig Münzen",
+   "kurz": "Zwei Verteilungen eintragen und begründen, was ein höherer Preis bringt.",
+   "s": {
+    "titel": "Wer bekommt wie viel vom Euro?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Verteilt 20 Münzen. Schreibt Zahl und Grund auf.",
+     "loesung": "Jede Verteilung mit Gründen ist richtig. Die Summe muss 20 sein.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wer?",
+       "Münzen von 20",
+       "Warum?"
+      ],
+      [
+       "Kakaofamilie",
+       "",
+       ""
+      ],
+      [
+       "Transport und Handel",
+       "",
+       ""
+      ],
+      [
+       "Fabrik",
+       "",
+       ""
+      ],
+      [
+       "Laden",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45,35,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Jetzt kennt ihr den Fall. Verteilt noch einmal.",
+     "loesung": "Die Familie bekommt mehr, eine andere Rolle weniger, die Summe bleibt 20.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wer?",
+       "Münzen von 20",
+       "Warum?"
+      ],
+      [
+       "Kakaofamilie",
+       "",
+       ""
+      ],
+      [
+       "Transport und Handel",
+       "",
+       ""
+      ],
+      [
+       "Fabrik",
+       "",
+       ""
+      ],
+      [
+       "Laden",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45,35,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Der Laden verlangt 1,25 Euro. Bekommt die Familie jetzt mehr? Erkläre.",
+     "loesung": "Nicht von selbst. Die 5 neuen Münzen gehen zuerst an den Laden. Nur eine Abmachung oder Regel bringt sie zur Familie.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "klasse": "4",
+   "name": "Siegel und Empfehlung",
+   "kurz": "Versprechen und offene Fragen trennen und eine Empfehlung schreiben.",
+   "s": {
+    "titel": "Versprochen oder gewusst?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Fülle die zwei Spalten zu Tafel B aus.",
+     "loesung": "Versprochen: fester Preis, keine Kinderarbeit. Offen: Wer prüft? Wie viel kommt an?",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das verspricht das Zeichen",
+       "Das weiß ich nicht"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 44,
+     "kh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe eine Empfehlung mit zwei Gründen.",
+     "loesung": "Zum Beispiel: Ich empfehle Tafel B, weil ein fester Preis den Familien hilft. Ich würde trotzdem fragen, wer das prüft.",
+     "niveau": 3,
+     "z": 7,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Hilfe: Ich empfehle …, weil … Außerdem … Kommt darauf an, ob …",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ]
+  }
+ ]
+}

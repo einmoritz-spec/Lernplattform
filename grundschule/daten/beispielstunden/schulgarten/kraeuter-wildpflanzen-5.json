@@ -1,0 +1,612 @@
+{
+ "thema": "schulgarten/kraeuter-wildpflanzen",
+ "titel": "Schöne Beere, Finger weg: Nur schauen, nicht kauen!",
+ "kurz": "Auf einem Ampelweg entscheiden die Kinder, was sie erst zeigen und was sie nie anfassen, und üben, was bei etwas Unbekanntem im Mund zu tun ist.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Giftige Pflanzen im Schulumfeld meiden und bei Gefahr richtig handeln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "Giftpflanzen und giftige Pflanzenteile im Schulgarten erkennen und sich angemessen verhalten (Gesundheitsschutz)"
+   }
+  },
+  "kinderziel": "Ich esse nur, was ein Erwachsener sicher kennt, und ich weiß, was ich tue, wenn doch etwas im Mund war.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende des Spiels",
+     "mass": "sicher und mit eigenen Worten",
+     "inhalt": "die Regel, nur zu essen, was ein Erwachsener sicher kennt,",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachsprechen und Zeigen auf das Zeichen „Erst fragen“",
+     "erw": "mit einer Begründung, warum auch bekannte Früchte zuerst gezeigt werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Ampelweg",
+     "mass": "mit Bild und Merkbewegung",
+     "inhalt": "mindestens zwei der giftigen Pflanzen Goldregen, Pfaffenhütchen, Stechpalme und Seidelbast",
+     "op": "wiedererkennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte und der vorgemachten Bewegung",
+     "erw": "mit Namen und Bewegung ohne Vormachen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei ähnlich aussehenden Bildern",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass Farbe oder Form nicht zeigen, ob man etwas essen kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das, was gleich aussieht",
+     "erw": "an Bärlauch und Maiglöckchen, warum ein einzelnes Merkmal nicht reicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Partnerübung",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Schritte, wenn etwas Unbekanntes im Mund war,",
+     "op": "vorspielen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Bildkarten in der Hand",
+     "erw": "ohne Karten und mit den Worten für den Anruf beim Erwachsenen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei rote Früchte",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt das Bild der Johannisbeere und das Bild der Stechpalme in die Mitte, ohne Namen.\nWartet. Fragt: „Welche würdest du nehmen? Woran weißt du das?“\nJedes Kind sagt es zuerst leise dem Nachbarkind. Lässt dann mehrere Kinder antworten. Fragt nach: „Sind beide rot? Glänzen beide?“\nVerrät: Die eine kann man essen, die andere macht krank. „Die Farbe verrät nichts. Wie finden wir heraus, was wir dürfen?“\nNennt das Ziel: „Heute lernen wir eine Regel, die euch schützt.“",
+    "kinder": "Schauen still, erzählen es dem Nachbarkind, dann zeigen sie und sagen: „Die, weil sie rot ist.“ „Die kenne ich aus Omas Garten.“\nEntdecken: Beide sind rot und glänzen.\nSprechen das Ziel nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenkarten"
+     }
+    ],
+    "kommentar": "Die Kinder treffen zuerst eine Wahl und merken dann, dass ihr Grund nicht trägt. Daraus entsteht die Frage, die die Regel beantwortet."
+   },
+   {
+    "phase": "Ampelweg: Erst fragen oder Finger weg?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hängt an zwei Stellen die Zeichen „Erst fragen“ (gelbes Papier) und „Finger weg“ (rotes Papier) auf.\nZeigt Karte für Karte und wartet, bis alle stehen. Fragt: „Wo steht diese Frucht?“\nLöst auf: Himbeere und Johannisbeere darf man essen, aber erst, wenn ein Erwachsener sie erkannt hat: „Erst fragen.“\nGoldregen, Pfaffenhütchen, Stechpalme, Seidelbast und Maiglöckchen sind giftig: „Finger weg.“\nMacht zu vier Pflanzen eine Bewegung vor: Goldregen (Arme hängen wie Trauben), Pfaffenhütchen (Hände formen ein Mützchen), Stechpalme (Finger piksen in die Luft), Seidelbast (eine Hand hält die andere zurück).\nSagt: „Wenn du unsicher bist, stehst du bei Finger weg.“",
+    "kinder": "Gehen zu dem Zeichen, das sie für richtig halten.\nMachen die Bewegung zur Pflanze nach und sprechen den Namen.\nÄndern ihren Platz, wenn die Lösung gezeigt wird, ohne ausgelacht zu werden.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ampelzeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "je 1 Blatt gelbes und rotes Papier"
+     }
+    ],
+    "kommentar": "Die Entscheidung mit dem ganzen Körper zwingt jedes Kind, sich festzulegen. Die Bewegungen halten die Namen ohne Lesen fest, und die Regel für Zweifel macht das Raten ungefährlich.",
+    "auftrag": [
+     "12 Minuten",
+     "Stell dich zum richtigen Zeichen und mach die Bewegung nach.",
+     "Alle zusammen",
+     "Bild auf der Karte, gelbes und rotes Zeichen",
+     "Fertig, wenn alle Karten gezeigt sind.",
+     "Die Lehrkraft löst jede Karte auf.",
+     "Ampelweg mit sieben Pflanzenbildern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf die Bildkarte und macht die Bewegung nach, ohne den Namen sagen zu müssen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt den Namen und macht die Bewegung vor, bevor die Lehrkraft sie zeigt."
+     }
+    ]
+   },
+   {
+    "phase": "Im Mund? So mache ich es richtig",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Spricht leise: „Stell dir vor, du hast eine unbekannte Beere im Mund. Was jetzt?“ Sammelt Ideen.\nSpielt es vor und legt die vier Bildkarten an die Tafel: Ausspucken. Einen Erwachsenen holen. Die Pflanze zeigen. Warten, der Erwachsene hilft und gibt Wasser.\nSagt: „Trink keine Milch. Und nichts mehr essen.“ Spielt selbst den Anruf vor: „Hier ist die Schule. Ein Kind hat etwas gegessen.“\nVerteilt je Paar die vier Karten und lässt legen und spielen.\nBeruhigt: „Niemand bekommt Ärger, wenn er es sofort sagt.“",
+    "kinder": "Legen die vier Karten in die richtige Reihenfolge.\nEin Kind spielt die Beere im Mund, das andere den Erwachsenen. Dann tauschen sie.\nSprechen dazu: „Ausspucken, holen, zeigen, warten.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Notfallkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Im Ernstfall zählt, dass ein Kind sofort etwas sagt. Die kurze Folge wird mit Händen und Stimme geübt, und der Satz ohne Ärger nimmt die Angst vor dem Sagen.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt die Karten in die richtige Reihenfolge und spielt es.",
+     "Zu zweit, dann Rollen tauschen",
+     "Bildkarten an der Tafel",
+     "Fertig, wenn beide einmal gespielt haben.",
+     "Die Lehrkraft lässt ein Paar vorspielen.",
+     "Vier Notfallkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten nach dem Vorbild an der Tafel und zeigt jeden Schritt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt ohne Karten und sagt, was man der erwachsenen Person erzählt."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Stoppschild",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Das Schild warnt andere Kinder an unserer Gartentür. Male eine Pflanze, bei der man die Finger weglässt.“\nLegt die Pflanzenkarten aus, damit die Kinder abschauen können.\nFragt beim Herumgehen: „Warum malst du gerade diese? Darf man sie anfassen?“\nGibt Erweiterten die Karten Bärlauch und Maiglöckchen: „Was sieht gleich aus? Reicht Hinschauen?“",
+    "kinder": "Malen eine der Giftpflanzen in das Stoppschild.\nErzählen der Lehrkraft, was sie malen.\nDie Erweiterten vergleichen die beiden Bilder und sagen, was gleich aussieht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Stoppschild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bärlauch und Maiglöckchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Ein eigenes Schild macht die Regel zum Auftrag für andere. Das Malen verlangt genaues Hinschauen, ohne dass eine Pflanze angefasst wird.",
+    "auftrag": [
+     "8 Minuten",
+     "Male eine giftige Pflanze in dein Stoppschild.",
+     "Jedes Kind für sich",
+     "Bildkarten auf dem Tisch",
+     "Fertig, wenn die Pflanze gemalt ist.",
+     "Zeig dein Schild deinem Nachbarkind.",
+     "Arbeitsblatt Mein Stoppschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt die Pflanze nach der Karte und sagt „Finger weg“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt aus dem Gedächtnis und vergleicht danach Bärlauch mit Maiglöckchen: Warum reicht ein einzelnes Merkmal nicht?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Regel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt wieder Johannisbeere und Stechpalme: „Was machst du jetzt, wenn du sie im Garten siehst?“\nSpricht mit allen die Regel: „Nur schauen, nicht kauen. Erst fragen.“\nFragt: „Was weißt du jetzt, was du vorher nicht wusstest?“\nDaumenprobe: „Ich hole einen Erwachsenen, wenn ich etwas im Mund hatte.“\nKündigt an: Die Schilder kommen an die Gartentür und auf den Schulhof.",
+    "kinder": "Antworten: „Ich frage erst.“ „Ich fasse die nicht an.“\nSprechen die Regel mit Bewegung: Finger vor den Mund.\nZeigen mit dem Daumen und halten ihr Schild hoch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "die gemalten Schilder"
+     }
+    ],
+    "kommentar": "Die Rückkehr zu den zwei Früchten zeigt, dass jetzt das Fragen an die Stelle des Ratens getreten ist."
+   }
+  ],
+  "material": "1 gelbes und 1 rotes Blatt Papier, Klebeband\nJe Kind: Stoppschild-Blatt und Buntstifte\nLehrkraft: Telefonnummer des Giftnotrufs, Fotos aus einem Bestimmungsbuch zu den gezeigten Pflanzen\nKeine giftigen Pflanzenteile in den Klassenraum holen",
+  "notizen": "Plan B\n– Ampelweg im Sitzen: Daumen nach oben für „Erst fragen“, Faust für „Finger weg“.\n– Zeit knapp: Stoppschild zu Hause zu Ende malen.\nErwartetes Ergebnis\n– „Erst fragen“: Himbeere, Johannisbeere. „Finger weg“: Goldregen, Pfaffenhütchen, Stechpalme, Seidelbast, Maiglöckchen.\nSicherheit\n– Nur Bilder, keine echten Pflanzenteile. Kein Kind kostet etwas.\n– Bei echtem Verdacht: Mund leeren, Ruhe, Giftnotruf 0361 730 730, bei Bewusstlosigkeit oder Atemnot 112, Pflanzenreste mitgeben, keine Milch, kein Salzwasser, kein Erbrechen auslösen.\n– Eltern informieren, dass das Thema behandelt wurde.\nOrganisation\n– Karten groß drucken, gelbes und rotes Zeichen an gegenüberliegende Wände hängen, Stolperstellen freiräumen.",
+  "sachanalyse": "Giftpflanzen im Schulumfeld\n– Ältere Kinder naschen aus Neugier eine giftige Beere, die Gefahr soll man weder über- noch unterschätzen [[lkb 115–116]]\n– Im Schulgarten lernen Kinder, nur das zu essen, was sie sicher kennen, für den Rest gilt: nur schauen, nicht kauen [[lkb 115–116]]\n– Kinder werden besonders von farbigen Blüten, glänzenden Beeren und großen Samen und Früchten angezogen [[dguvpfl]]\n– Goldregen, Pfaffenhütchen, Stechpalme und Seidelbast verleiten mit auffälligen Früchten zum Naschen, schon kleinere Mengen können Vergiftungen auslösen [[nbgift]]\n– Seidelbast ist für Grundschulen nicht geeignet [[dguvpfl]]\nÄhnlich ist nicht gleich\n– Bärlauch wird mit dem Maiglöckchen verwechselt, das am gleichen Standort wachsen kann [[nabubarl]]\n– Zerrieben riechen Bärlauchblätter nach Knoblauch, die Blätter von Maiglöckchen sind geruchlos [[nabubarl]]\nWenn doch etwas im Mund war\n– Restliche Pflanzenteile aus dem Mund entfernen, Ruhe bewahren und eine Giftinformationszentrale oder einen ärztlichen Notdienst rufen [[gaf 25]]\n– Reichlich Wasser trinken, aber keine Milch, und unbekannte Pflanzen mit zur Untersuchung nehmen [[gaf 25]]\n– Für Thüringen ist das Giftinformationszentrum in Erfurt zuständig, Notruf 0361 730 730 [[dguvpfl]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Früchte vom Essen oder aus dem Garten und wissen, dass man nicht alles in den Mund nimmt. Sie können Bilder betrachten, Bewegungen nachmachen und zu zweit spielen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bilder von Pflanzen genau betrachten",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "nach Vorbild eine Bewegung nachmachen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit ein kurzes Rollenspiel durchführen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "eine Regel in einem Satz nachsprechen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was schön aussieht und gut riecht, kann man essen."
+    },
+    {
+     "t": "Was Vögel fressen, ist auch für Menschen gut."
+    },
+    {
+     "t": "Wenn ich etwas Falsches gegessen habe, schimpfen alle, darum sage ich lieber nichts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und vorgemachte Bewegungen für Kinder mit wenig Deutschkenntnissen",
+     "art": "diff"
+    },
+    {
+     "t": "Bärlauchvergleich für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Finger weg, erst fragen, holen mit Gesten verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Schulgelände vorher auf Giftpflanzen ansehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Schulgelände und Schulgarten auf Giftpflanzen ansehen, Fundstellen mit der Schulleitung besprechen",
+    "tage": 14
+   },
+   {
+    "t": "Eltern in einem kurzen Brief informieren und nach Kindern fragen, die schon eine Vergiftung oder starke Ängste erlebt haben",
+    "tage": 7
+   },
+   {
+    "t": "Fotos der gezeigten Pflanzen aus einem Bestimmungsbuch bereitlegen, damit die Zeichnungen ergänzt werden",
+    "tage": 2
+   },
+   {
+    "t": "Giftnotruf 0361 730 730 ins Lehrerzimmer und neben das Telefon hängen",
+    "tage": 1
+   },
+   {
+    "t": "Karten und Stoppschild-Blätter drucken, gelbes und rotes Papier bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pflanzenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Himbeere",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/himbeere.webp"
+     },
+     {
+      "v": "Johannisbeere",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/rote-johannisbeere.webp"
+     },
+     {
+      "v": "Goldregen",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/goldregen.webp"
+     },
+     {
+      "v": "Pfaffenhütchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M5 14C35 16 70 12 95 8' stroke='#4a6b2a' stroke-width='3' fill='none'/><g transform='rotate(55 22 28)'><ellipse cx='22' cy='28' rx='16' ry='7' fill='#6a9c3a' stroke='#1f4512'/><path d='M6 28h32' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(120 78 24)'><ellipse cx='78' cy='24' rx='16' ry='7' fill='#6a9c3a' stroke='#1f4512'/><path d='M62 24h32' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(85 52 24)'><ellipse cx='52' cy='24' rx='12' ry='6' fill='#6a9c3a' stroke='#1f4512'/><path d='M40 24h24' stroke='#cfe6b0' stroke-width='0.8'/></g><path d='M40 14L34 44M62 13L68 50' stroke='#4a6b2a' stroke-width='1.5' fill='none'/><path d='M34 40v7' stroke='#4a6b2a' stroke-width='1.5'/><circle cx='27' cy='54' r='8' fill='#e0568c' stroke='#8a1f4b'/><circle cx='41' cy='54' r='8' fill='#e0568c' stroke='#8a1f4b'/><circle cx='27' cy='65' r='8' fill='#e0568c' stroke='#8a1f4b'/><circle cx='41' cy='65' r='8' fill='#e0568c' stroke='#8a1f4b'/><ellipse cx='34' cy='65' rx='4' ry='6' fill='#f39a2d' stroke='#9c5a0c'/><ellipse cx='37' cy='58' rx='3' ry='4' fill='#f39a2d' stroke='#9c5a0c'/><path d='M68 48v7' stroke='#4a6b2a' stroke-width='1.5'/><circle cx='61' cy='62' r='8' fill='#e0568c' stroke='#8a1f4b'/><circle cx='75' cy='62' r='8' fill='#e0568c' stroke='#8a1f4b'/><circle cx='61' cy='73' r='8' fill='#e0568c' stroke='#8a1f4b'/><circle cx='75' cy='73' r='8' fill='#e0568c' stroke='#8a1f4b'/><ellipse cx='68' cy='73' rx='4' ry='6' fill='#f39a2d' stroke='#9c5a0c'/><ellipse cx='71' cy='66' rx='3' ry='4' fill='#f39a2d' stroke='#9c5a0c'/></svg>"
+     },
+     {
+      "v": "Stechpalme",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 92C30 70 45 55 62 30' stroke='#5a4020' stroke-width='3' fill='none'/><g transform='rotate(-60 48 42)'><path d='M48 42l5 -8 4 4 5 -7 4 6 8 -4 0 7 9 2 -8 5 2 7 -9 -2 -3 7 -7 -5 -6 4 -1 -8Z' fill='#1f5e2a' stroke='#0d3214' stroke-width='1.2'/><path d='M48 42h30' stroke='#a9d08e' stroke-width='1'/></g><g transform='rotate(5 56 38)'><path d='M56 38l5 -8 4 4 5 -7 4 6 8 -4 0 7 9 2 -8 5 2 7 -9 -2 -3 7 -7 -5 -6 4 -1 -8Z' fill='#1f5e2a' stroke='#0d3214' stroke-width='1.2'/><path d='M56 38h30' stroke='#a9d08e' stroke-width='1'/></g><g transform='rotate(160 30 62)'><path d='M30 62l5 -8 4 4 5 -7 4 6 8 -4 0 7 9 2 -8 5 2 7 -9 -2 -3 7 -7 -5 -6 4 -1 -8Z' fill='#1f5e2a' stroke='#0d3214' stroke-width='1.2'/><path d='M30 62h30' stroke='#a9d08e' stroke-width='1'/></g><g transform='rotate(45 34 66)'><path d='M34 66l5 -8 4 4 5 -7 4 6 8 -4 0 7 9 2 -8 5 2 7 -9 -2 -3 7 -7 -5 -6 4 -1 -8Z' fill='#1f5e2a' stroke='#0d3214' stroke-width='1.2'/><path d='M34 66h30' stroke='#a9d08e' stroke-width='1'/></g><circle cx='52' cy='54' r='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='49.55' cy='51.55' r='1.75' fill='#fff'/><circle cx='63' cy='50' r='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='60.55' cy='47.55' r='1.75' fill='#fff'/><circle cx='58' cy='63' r='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='55.55' cy='60.55' r='1.75' fill='#fff'/><circle cx='46' cy='66' r='6' fill='#d8232a' stroke='#7a0d12'/><circle cx='43.9' cy='63.9' r='1.5' fill='#fff'/></svg>"
+     },
+     {
+      "v": "Seidelbast",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 96C52 70 46 45 50 18' stroke='#7a5a35' stroke-width='5' fill='none'/><g transform='rotate(200 37 15)'><ellipse cx='37' cy='15' rx='15' ry='5' fill='#7cb342' stroke='#1f4512'/><path d='M22 15h30' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(-20 63 15)'><ellipse cx='63' cy='15' rx='15' ry='5' fill='#7cb342' stroke='#1f4512'/><path d='M48 15h30' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(240 43 7)'><ellipse cx='43' cy='7' rx='15' ry='5' fill='#7cb342' stroke='#1f4512'/><path d='M28 7h30' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(-60 57 7)'><ellipse cx='57' cy='7' rx='15' ry='5' fill='#7cb342' stroke='#1f4512'/><path d='M42 7h30' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(270 50 5)'><ellipse cx='50' cy='5' rx='15' ry='5' fill='#7cb342' stroke='#1f4512'/><path d='M35 5h30' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(170 35 23)'><ellipse cx='35' cy='23' rx='15' ry='5' fill='#7cb342' stroke='#1f4512'/><path d='M20 23h30' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(10 65 23)'><ellipse cx='65' cy='23' rx='15' ry='5' fill='#7cb342' stroke='#1f4512'/><path d='M50 23h30' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(30 42 40)'><ellipse cx='42' cy='40' rx='5' ry='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='40' cy='37' r='1.5' fill='#fff'/></g><g transform='rotate(-30 58 44)'><ellipse cx='58' cy='44' rx='5' ry='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='56' cy='41' r='1.5' fill='#fff'/></g><g transform='rotate(25 41 53)'><ellipse cx='41' cy='53' rx='5' ry='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='39' cy='50' r='1.5' fill='#fff'/></g><g transform='rotate(-25 57 58)'><ellipse cx='57' cy='58' rx='5' ry='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='55' cy='55' r='1.5' fill='#fff'/></g><g transform='rotate(30 43 67)'><ellipse cx='43' cy='67' rx='5' ry='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='41' cy='64' r='1.5' fill='#fff'/></g><g transform='rotate(-30 56 72)'><ellipse cx='56' cy='72' rx='5' ry='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='54' cy='69' r='1.5' fill='#fff'/></g><g transform='rotate(0 49 48)'><ellipse cx='49' cy='48' rx='5' ry='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='47' cy='45' r='1.5' fill='#fff'/></g><g transform='rotate(0 48 62)'><ellipse cx='48' cy='62' rx='5' ry='7' fill='#d8232a' stroke='#7a0d12'/><circle cx='46' cy='59' r='1.5' fill='#fff'/></g></svg>"
+     },
+     {
+      "v": "Maiglöckchen",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/maigloeckchen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ampelzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Erst fragen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Finger weg",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Notfallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ausspucken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='#1d2533' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='38' cy='48' r='30'/><circle cx='29' cy='40' r='2.5' fill='#1d2533'/><circle cx='47' cy='40' r='2.5' fill='#1d2533'/><ellipse cx='48' cy='62' rx='9' ry='7'/><path d='M61 62L72 66M60 69L69 77' /><circle cx='82' cy='74' r='7' fill='#d8232a' stroke='#7a0d12'/><path d='M76 87h14'/></svg>"
+     },
+     {
+      "v": "Erwachsene holen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='#1d2533' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(68 18) scale(1.3)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 17L-22 30M0 17L14 30'/></g><g transform='translate(22 42) scale(0.9)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 17L20 8M0 17L-13 28'/></g></svg>"
+     },
+     {
+      "v": "Pflanze zeigen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='#1d2533' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(20 26) scale(1.05)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 18L38 24M0 18L-12 30'/></g><path d='M78 88V45' stroke='#3d7a2a'/><path d='M78 70C65 70 60 62 60 56C72 56 78 62 78 70ZM78 62C91 62 96 54 96 48C84 48 78 54 78 62Z' stroke='#3d7a2a'/><circle cx='74' cy='42' r='6' fill='#d8232a' stroke='#7a0d12'/><circle cx='84' cy='40' r='6' fill='#d8232a' stroke='#7a0d12'/><path d='M66 88h26'/></svg>"
+     },
+     {
+      "v": "Warten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='#1d2533' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(26 20) scale(1.2)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 17L20 26M0 17L-10 30'/></g><g transform='translate(78 40) scale(0.9)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 17L-18 14M0 17L10 28'/></g><path d='M49 40h13l-2 18h-9z'/><path d='M50 46h11' stroke='#2b6cb0'/><path d='M8 92h86'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bärlauch und Maiglöckchen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Bärlauch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g transform='rotate(60 30 62)'><ellipse cx='30' cy='62' rx='30' ry='9' fill='#4f9a3a' stroke='#1f4512'/><path d='M0 62h60' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(120 68 62)'><ellipse cx='68' cy='62' rx='30' ry='9' fill='#4f9a3a' stroke='#1f4512'/><path d='M38 62h60' stroke='#cfe6b0' stroke-width='0.8'/></g><g transform='rotate(90 50 56)'><ellipse cx='50' cy='56' rx='30' ry='9' fill='#4f9a3a' stroke='#1f4512'/><path d='M20 56h60' stroke='#cfe6b0' stroke-width='0.8'/></g><path d='M50 96V30' stroke='#4f9a3a' stroke-width='2.5' fill='none'/><path d='M50 30L35 18' stroke='#4f9a3a' stroke-width='1'/><g fill='#fff' stroke='#444' stroke-width='0.8'><ellipse cx='35' cy='14' rx='1.8' ry='4.5' transform='rotate(0 35 18)'/><ellipse cx='35' cy='14' rx='1.8' ry='4.5' transform='rotate(60 35 18)'/><ellipse cx='35' cy='14' rx='1.8' ry='4.5' transform='rotate(120 35 18)'/><ellipse cx='35' cy='14' rx='1.8' ry='4.5' transform='rotate(180 35 18)'/><ellipse cx='35' cy='14' rx='1.8' ry='4.5' transform='rotate(240 35 18)'/><ellipse cx='35' cy='14' rx='1.8' ry='4.5' transform='rotate(300 35 18)'/></g><circle cx='35' cy='18' r='1.6' fill='#9c3'/><path d='M50 30L50 10' stroke='#4f9a3a' stroke-width='1'/><g fill='#fff' stroke='#444' stroke-width='0.8'><ellipse cx='50' cy='6' rx='1.8' ry='4.5' transform='rotate(0 50 10)'/><ellipse cx='50' cy='6' rx='1.8' ry='4.5' transform='rotate(60 50 10)'/><ellipse cx='50' cy='6' rx='1.8' ry='4.5' transform='rotate(120 50 10)'/><ellipse cx='50' cy='6' rx='1.8' ry='4.5' transform='rotate(180 50 10)'/><ellipse cx='50' cy='6' rx='1.8' ry='4.5' transform='rotate(240 50 10)'/><ellipse cx='50' cy='6' rx='1.8' ry='4.5' transform='rotate(300 50 10)'/></g><circle cx='50' cy='10' r='1.6' fill='#9c3'/><path d='M50 30L65 18' stroke='#4f9a3a' stroke-width='1'/><g fill='#fff' stroke='#444' stroke-width='0.8'><ellipse cx='65' cy='14' rx='1.8' ry='4.5' transform='rotate(0 65 18)'/><ellipse cx='65' cy='14' rx='1.8' ry='4.5' transform='rotate(60 65 18)'/><ellipse cx='65' cy='14' rx='1.8' ry='4.5' transform='rotate(120 65 18)'/><ellipse cx='65' cy='14' rx='1.8' ry='4.5' transform='rotate(180 65 18)'/><ellipse cx='65' cy='14' rx='1.8' ry='4.5' transform='rotate(240 65 18)'/><ellipse cx='65' cy='14' rx='1.8' ry='4.5' transform='rotate(300 65 18)'/></g><circle cx='65' cy='18' r='1.6' fill='#9c3'/><path d='M50 30L42 27' stroke='#4f9a3a' stroke-width='1'/><g fill='#fff' stroke='#444' stroke-width='0.8'><ellipse cx='42' cy='23' rx='1.8' ry='4.5' transform='rotate(0 42 27)'/><ellipse cx='42' cy='23' rx='1.8' ry='4.5' transform='rotate(60 42 27)'/><ellipse cx='42' cy='23' rx='1.8' ry='4.5' transform='rotate(120 42 27)'/><ellipse cx='42' cy='23' rx='1.8' ry='4.5' transform='rotate(180 42 27)'/><ellipse cx='42' cy='23' rx='1.8' ry='4.5' transform='rotate(240 42 27)'/><ellipse cx='42' cy='23' rx='1.8' ry='4.5' transform='rotate(300 42 27)'/></g><circle cx='42' cy='27' r='1.6' fill='#9c3'/><path d='M50 30L60 28' stroke='#4f9a3a' stroke-width='1'/><g fill='#fff' stroke='#444' stroke-width='0.8'><ellipse cx='60' cy='24' rx='1.8' ry='4.5' transform='rotate(0 60 28)'/><ellipse cx='60' cy='24' rx='1.8' ry='4.5' transform='rotate(60 60 28)'/><ellipse cx='60' cy='24' rx='1.8' ry='4.5' transform='rotate(120 60 28)'/><ellipse cx='60' cy='24' rx='1.8' ry='4.5' transform='rotate(180 60 28)'/><ellipse cx='60' cy='24' rx='1.8' ry='4.5' transform='rotate(240 60 28)'/><ellipse cx='60' cy='24' rx='1.8' ry='4.5' transform='rotate(300 60 28)'/></g><circle cx='60' cy='28' r='1.6' fill='#9c3'/></svg>"
+     },
+     {
+      "v": "Maiglöckchen",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/maigloeckchen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Nur schauen, nicht kauen. Erst fragen!\n\n1  Ausspucken\n2  Erwachsene holen\n3  Pflanze zeigen\n4  Warten: Der Erwachsene hilft, gibt Wasser, keine Milch\n\nGiftnotruf Erfurt: 0361 730 730          Notfall: 112"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stopp-Wächter",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind ist der Wächter. Das andere sagt: Guck mal, eine schöne Beere! Der Wächter hält sein Stoppschild hoch.“\nFragt danach: „Was hat der Wächter gesagt?“",
+   "kinder": "Spielen den Wächter, sagen „Nicht essen. Erst fragen.“ und holen die Lehrkraft. Dann tauschen sie.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Mein Stoppschild"
+    }
+   ],
+   "kommentar": "Die Kinder geben die Regel an ein anderes Kind weiter. Das lohnt sich, wenn die Schilder früh fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Auf dem Schulweg, im Park und im Garten sehen Kinder rote Früchte, und manche stecken sie neugierig in den Mund. Einige kennen Himbeeren vom eigenen Garten und übertragen das auf alles Rote. Genau hier setzt die Stunde an.",
+   "zukunft": "Die Regel gilt später bei Pilzen, Wildkräutern und jedem Kosten im Garten. Auf die Namen und Merkmale der gezeigten Pflanzen kann in den höheren Klassen mit Steckbriefen aufgebaut werden. Das Üben von Hilfeholen ist auch für andere Notfälle nützlich.",
+   "struktur": "Drei Dinge hängen zusammen: Aussehen täuscht, Sicherheit kommt nur vom Wissen Erwachsener und im Zweifel wird gehandelt, nicht geraten. Die giftigen Pflanzen sind Beispiele für diesen Zusammenhang, nicht eine vollständige Liste.",
+   "exemplar": "Die fünf giftigen Pflanzen stehen für alle unbekannten Pflanzen. Johannisbeere und Himbeere zeigen, dass auch essbare Früchte erst gezeigt werden. So lässt sich die Regel auf Pflanzen übertragen, die nie im Unterricht vorkamen.",
+   "zugang": "Zwei rote, glänzende Früchte führen mitten in das Problem: Wer nur hinsieht, kann nicht wählen. Die Kinder entscheiden mit dem eigenen Körper und erleben, dass ein guter Grund falsch sein kann.",
+   "bildung": "Bildungsinhalt ist, dass Wissen vor Schaden schützen kann und dass man sich Hilfe holen darf. Die Kinder erfahren sich als jemand, der auf sich und andere achtet, ohne Angst vor dem Garten zu bekommen.",
+   "reduktion": "Ausgewählt sind wenige auffällige Arten und vier Handlungsschritte. Symptome, Giftstoffe und lateinische Namen bleiben weg. Dass nicht jede Pflanze gleich gefährlich ist, wird nicht vertieft, weil für Erstklässler jede unbekannte Frucht tabu ist.",
+   "lernaufgabe": "„Ist das eine Frucht zum Erst-Fragen oder zum Finger-weg? Und was machst du, wenn doch etwas im Mund war?“ Die Aufgabe verlangt zu entscheiden und zu handeln. Weil die Entscheidung oft unsicher ist, führt sie von selbst zur Regel.",
+   "methodik": "Zuerst die Wahl, dann die Auflösung, dann das Üben: So hängt die Regel an einer Erfahrung. Ein Lehrervortrag über Giftpflanzen wäre kürzer, hinterließe aber keine Handlung. Echte Pflanzenteile bleiben weg, damit niemand etwas anfasst oder probiert. Der Notfall wird in Paaren geübt, weil jedes Kind selbst sprechen und handeln soll.",
+   "diff": "Alle wählen, hören die Auflösung, üben die Schritte und gestalten ein Schild. Basis: Zeigen und Bewegen, Notfallkarten als Stütze, Abmalen. Erweitert: Namen sagen, ohne Karten spielen, Vergleich von Bärlauch und Maiglöckchen. Die Lehrkraft entscheidet beim Ampelweg: Wer Namen sicher nennt, bekommt später die Vergleichskarten.",
+   "schwierig": "„Das esse ich aber zu Hause immer“: zustimmen, dass Erwachsene diese Frucht kennen, und auf das Fragen verweisen. Ein Kind erschrickt: ruhig sagen, dass sofortiges Sagen hilft. Wenn alle nur raten: daran erinnern, dass Raten am Finger-weg-Zeichen endet.",
+   "momente": "Beim ersten Wählen zeigt sich, woran sich Kinder sonst orientieren. Beim Ampelweg, ob sie im Zweifel zu Finger weg gehen. Beim Spiel, ob sie zuerst holen und zeigen. Am Ende beim Rückbezug auf die beiden Früchte, ob sie fragen statt zu wählen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Ende des Spiels sicher und mit eigenen Worten die Regel, nur zu essen, was ein Erwachsener sicher kennt, nennen.",
+   "Die Schülerinnen und Schüler können auf dem Ampelweg mit Bild und Merkbewegung mindestens zwei der giftigen Pflanzen Goldregen, Pfaffenhütchen, Stechpalme und Seidelbast wiedererkennen.",
+   "Die Schülerinnen und Schüler können an zwei ähnlich aussehenden Bildern mit einem Beispiel erklären, dass Farbe oder Form nicht zeigen, ob man etwas essen kann.",
+   "Die Schülerinnen und Schüler können in der Partnerübung in der richtigen Reihenfolge die Schritte, wenn etwas Unbekanntes im Mund war, vorspielen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Stoppschild",
+   "s": {
+    "titel": "Mein Stoppschild",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Male eine giftige Pflanze.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "sym": [
+      "malen"
+     ],
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NDAnIGhlaWdodD0nNjQwJyB2aWV3Qm94PScwIDAgMTYwIDE2MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cG9seWdvbiBwb2ludHM9JzQ3LDMgMTEzLDMgMTU3LDQ3IDE1NywxMTMgMTEzLDE1NyA0NywxNTcgMywxMTMgMyw0NycgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzUnLz48cG9seWdvbiBwb2ludHM9JzQ5LDggMTExLDggMTUyLDQ5IDE1MiwxMTEgMTExLDE1MiA0OSwxNTIgOCwxMTEgOCw0OScgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PSc4MCcgeT0nMzQnIGZvbnQtc2l6ZT0nMjAnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAzOTJiJz5TVE9QUDwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg4MCAxMzApJyBmaWxsPSdub25lJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS44Jz48Y2lyY2xlIHI9JzE4Jy8+PGNpcmNsZSBjeD0nLTYnIGN5PSctNycgcj0nMS44JyBmaWxsPScjMTExJy8+PGNpcmNsZSBjeD0nNicgY3k9Jy03JyByPScxLjgnIGZpbGw9JyMxMTEnLz48ZWxsaXBzZSBjeT0nNicgcng9JzcnIHJ5PSc1LjUnLz48Y2lyY2xlIGN5PSc3JyByPSc0JyBmaWxsPScjZDgyMzJhJyBzdHJva2U9JyM3YTBkMTInLz48cGF0aCBkPSdNLTExIC0xTDExIDE1TTExIC0xTC0xMSAxNScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvZz48L3N2Zz4=",
+     "ratio": 1,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 172,
+     "loesung": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,711 @@
+{
+ "thema": "deutsch/gedichte",
+ "titel": "Der Nebel liegt wie Watte: Was Sprachbilder mit uns machen",
+ "kurz": "Die Kinder unterscheiden Vergleich und Personifikation, tauschen Bilder gegen nüchterne Wörter und bauen ein eigenes.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/literarisches-lernen"
+ ],
+ "plan": {
+  "grobziel": "Sprachbilder in einem Gedicht untersuchen und ihre Wirkung beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "einfache stilistische Mittel erkennen und deren Wirkung beschreiben (z. B. Wiederholung, Vergleich, wörtliche Rede)"
+   }
+  },
+  "grobziel2": "Sprachliche Mittel beim Dichten gezielt für eine Wirkung verwenden",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "sprachliche Mittel gezielt verwenden (zur Spannung, Beschreibung, Wirkung)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was Sprachbilder mit uns machen, und erfinde selbst eines.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Gedicht „Herbstabend“",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Stelle mit einem starken Sprachbild",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "durch Unterstreichen und das Zeigen auf ein Wort",
+     "erw": "mit einem Satz, was man vor sich sieht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Versen mit Sprachbildern",
+     "mass": "richtig",
+     "inhalt": "Vergleich und Personifikation",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "an den drei offenen Zeilen der Tabelle mit den Merkwörtern „wie“ und „wie ein Mensch“",
+     "erw": "auch bei der Stelle mit den Laternen und an eigenen Beispielen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch den Tausch eines Sprachbildes gegen nüchterne Wörter",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Wirkung eines Sprachbildes",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit dem Bild sehe ich …“",
+     "erw": "mit dem Vergleich beider Fassungen und dem Wort „Stimmung“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu Regen, Heizung oder Schulranzen",
+     "mass": "passend zum Ding",
+     "inhalt": "zwei Zeilen mit einem Sprachbild",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzrahmen und Wortkarten, ohne Reimzwang",
+     "erw": "als Reimpaar und mit einem Bild ohne „wie“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Zwei Sätze, zwei Bilder",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt untereinander an die Tafel: „Die Sonne ist hinter einer Wolke.“ und „Die Sonne versteckt sich hinter einer Wolke.“\nBittet: „Augen zu. Ich lese den ersten Satz. Was seht ihr?“ Liest dann den zweiten: „Und jetzt?“\nFragt: „Was ist im zweiten Satz passiert, was die Sonne eigentlich nicht kann?“\nSagt das Ziel: „Heute findet ihr heraus, was solche Bilder mit uns machen, und baut selbst eines.“",
+    "kinder": "Schließen die Augen und hören.\nBeschreiben zum Beispiel: „Da ist eben eine Wolke davor.“ Beim zweiten Satz: „Die Sonne guckt vorsichtig raus.“ „Sie spielt Verstecken.“\nSagen: „Verstecken können nur Menschen oder Tiere.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den beiden Sätzen"
+     }
+    ],
+    "kommentar": "Zwei Sätze, die sich nur in einem Wort unterscheiden, machen die Wirkung spürbar, bevor es dafür einen Namen gibt.",
+    "kommentarAp": "Alle dürfen ein inneres Bild nennen, keines ist falsch. Das Augenschließen nimmt den Druck, schnell zu antworten."
+   },
+   {
+    "phase": "Gedicht hören und das stärkste Bild wählen",
+    "min": 6,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus, Gedicht nach oben, und bittet, es noch nicht zu lesen. Liest „Herbstabend“ langsam vor.\nSagt: „Lest jetzt selbst. Unterstreicht die eine Stelle, die ihr am deutlichsten vor euch seht.“\nLässt drei Kinder ihre Stelle vorlesen und fragt nach: „Was siehst du da?“ Hält fest, dass verschiedene Kinder Verschiedenes wählen.",
+    "kinder": "Hören, lesen still und unterstreichen eine Stelle.\nLesen vor, zum Beispiel: „Der Nebel liegt wie Watte da“, und sagen: „Alles ist weich und weiß.“\nMerken, dass andere eine andere Stelle gewählt haben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt „Herbstabend“"
+     }
+    ],
+    "kommentar": "Die erste Wahl geschieht aus dem Bauch. Sie gibt jedem Kind eine Stelle, an der es später prüfen kann, was ein Bild bewirkt.",
+    "kommentarAp": "Jedes Kind legt sich fest, ohne vorher gefragt zu werden. Verschiedene Wahlen sind ausdrücklich erwünscht.",
+    "auftrag": [
+     "4 Minuten",
+     "Höre zu, lies und unterstreiche das stärkste Bild.",
+     "Allein",
+     "Die Lehrkraft liest vor und erklärt „Lampion“.",
+     "Fertig, wenn eine Stelle unterstrichen ist.",
+     "Drei Kinder lesen ihre Stelle vor.",
+     "Blatt „Herbstabend“, Gedicht oben"
+    ]
+   },
+   {
+    "phase": "Verstehensphase: Vergleich oder Personifikation?",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Unterstreicht an der Tafel im Satz „Die Sonne versteckt sich“ das Verb: „Etwas handelt wie ein Mensch. Das heißt Personifikation.“ Schreibt daneben: „Der Schnee liegt wie Zucker auf dem Dach.“ und kreist „wie“ ein: „Etwas wird verglichen. Das heißt Vergleich.“\nLässt die Paare die Tabelle auf dem Blatt ausfüllen.\nGeht herum und fragt: „Woran habt ihr das gemerkt?“\nSichert: Zu jeder Zeile nennt ein Paar die Lösung mit Begründung.",
+    "kinder": "Sprechen die beiden Begriffe nach.\nKreuzen zu zweit an und streiten, wo nötig: „Die Weide friert, das tun nur Menschen.“\nBegründen: „Beim Lampion steht ‚wie‘, also Vergleich.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Tabelle auf dem Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Begriffe kommen erst nach dem Erleben und bekommen je ein sichtbares Kennzeichen: das Wort „wie“ oder eine menschliche Handlung.",
+    "kommentarAp": "Zu zweit darf man laut denken und sich irren, bevor etwas vor allen gesagt wird.",
+    "auftrag": [
+     "6 Minuten",
+     "Kreuzt an: Vergleich oder Personifikation?",
+     "Zu zweit",
+     "Tafel mit zwei Beispielen",
+     "Fertig, wenn alle Kreuze gesetzt sind.",
+     "Jedes Kreuz wird mit einem Grund genannt.",
+     "Tabelle auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet die Tabelle mit den Merkwörtern von der Tafel: Steht „wie“ da? Tut ein Ding etwas, das nur ein Mensch tut?"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht zusätzlich eine Personifikation im Gedicht, die nicht in der Tabelle steht, und schreibt sie an den Rand."
+     }
+    ]
+   },
+   {
+    "phase": "Erarbeitung: Die Tauschprobe",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die Tauschkarte „Wind“ unter die Dokumentenkamera oder liest beide Fassungen vor: „Was geht beim Tauschen verloren?“\nSagt: „Lest beide Fassungen laut, erst die aus dem Gedicht, dann die nüchterne. Sagt euch: Was sehe ich nur beim Bild?“\nLässt danach Aufgabe 2 auf dem Blatt schreiben: Nebel oder Weide.\nSammelt zwei Antworten und fragt: „Wie wirkt der Abend mit dem Bild, wie ohne?“",
+    "kinder": "Lesen die Fassungen laut und vergleichen.\nSagen zum Beispiel: „Schleichen klingt heimlich, wehen ist nur Wetter.“\nSchreiben: „Der Nebel ist wie weiche Watte. Alles ist leise und eingepackt.“\nHören die Antworten und ergänzen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tauschkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Aufgabe 2"
+     }
+    ],
+    "kommentar": "Der Tausch ist eine Probe, die die Kinder selbst durchführen: Erst der Vergleich mit der nüchternen Fassung zeigt, was das Bild leistet.",
+    "kommentarAp": "Lautes Lesen zu zweit gibt auch leisen Kindern eine Stimme. Die Antworten dürfen verschieden sein.",
+    "auftrag": [
+     "9 Minuten",
+     "Tauscht das Bild gegen nüchterne Wörter und prüft, was fehlt.",
+     "Zu zweit, dann allein schreiben",
+     "Tauschkarten, Satzanfang an der Tafel",
+     "Fertig, wenn Aufgabe 2 zwei Sätze hat.",
+     "Zwei Antworten werden vorgelesen und ergänzt.",
+     "Tauschkarten und Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft die Karte „Wind“ und eine weitere Karte mündlich und beginnt Aufgabe 2 mit „Mit dem Bild sehe ich …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft alle drei Karten und schreibt bei Aufgabe 2 auch, welche Stimmung entsteht und welche ohne Bild."
+     }
+    ]
+   },
+   {
+    "phase": "Schreibphase: Unser eigenes Sprachbild",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Sagt: „Jetzt baut ihr selbst ein Bild: zum Regen, zur Heizung oder zum Schulranzen. Schreibt bei Aufgabe 3 zwei Zeilen. Sie dürfen sich reimen, sie müssen es aber nicht.“ Zeigt ein Beispiel an der Tafel: „Der Regen klopft an unser Haus, / er ruft: Nun komm doch mal heraus!“\nVerteilt an einigen Plätzen Satzrahmen und Wortkarten.\nFordert: „Lest eurem Nachbarkind vor. Es sagt: Ich sehe … und nennt Vergleich oder Personifikation.“",
+    "kinder": "Wählen ein Ding, sammeln kurz Ideen im Kopf und schreiben zwei Zeilen.\nLegen mit Karten: „Der Regen trommelt wie tausend kleine Füße.“\nLesen dem Nachbarkind vor und hören, welches Bild es sieht. Bessern ein Wort nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Aufgabe 3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzrahmen und Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst nach Finden und Prüfen wird selbst gebaut. Die Rückfrage „Ich sehe …“ zeigt dem Kind, ob sein Bild ankommt.",
+    "kommentarAp": "Jedes Kind entscheidet selbst, über welches Ding es schreibt. Das Nachbarkind prüft nur, ob ein Bild entsteht, nicht ob es schön ist.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibe zwei Verse mit einem Vergleich oder einer Personifikation.",
+     "Allein, dann zu zweit vorlesen",
+     "Satzrahmen, Wortkarten, Beispiel an der Tafel",
+     "Fertig, wenn zwei Zeilen stehen und das Nachbarkind das Bild genannt hat.",
+     "Nachbarkind sagt, was es sieht.",
+     "Aufgabe 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt mit Satzrahmen und Wortkarten zwei Sätze zu einem Ding und schreibt sie ab. Die Zeilen müssen sich nicht reimen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt ein Reimpaar und versucht danach ein Bild ohne „wie“, das Metapher heißt, etwa „Auf den Wiesen liegt eine weiße Decke“. Erklärt leise, warum es anders wirkt als ein Vergleich."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welches Bild kommt an?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt vier Kinder freiwillig ihre Verse lesen, jeweils zweimal. Die anderen nennen zuerst, was sie sehen, dann: Vergleich oder Personifikation?\nFragt: „Was wäre ohne das Bild verloren?“\nKommt auf die Sonne zurück: „Warum schreiben Dichter nicht einfach, die Sonne ist hinter der Wolke?“",
+    "kinder": "Lesen vor oder lassen lesen.\nAntworten: „Ich sehe einen Regen, der anklopft. Das ist eine Personifikation.“\nSagen zum Beispiel: „Mit dem Bild sieht man mehr und fühlt etwas.“ „Die Sonne kommt einem dann wie ein Kind vor.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den beiden Sätzen vom Anfang"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Anfangssatz zeigt den Zuwachs: Jetzt können die Kinder die Wirkung benennen und begründen.",
+    "kommentarAp": "Die Rückmeldung beginnt immer mit dem, was gesehen wird. Vorlesen ist freiwillig."
+   }
+  ],
+  "material": "Je Kind: Blatt „Herbstabend“, Bleistift\nTafel oder Dokumentenkamera",
+  "notizen": "Plan B\n– Zeit knapp: nur die Karte „Wind“ tauschen, Aufgabe 2 mündlich.\n– Kinder kommen beim Dichten nicht in Gang: ein Ding gemeinsam an der Tafel umkreisen und drei Tätigkeiten sammeln.\nErwartete Ergebnisse\n– Tabelle: Der Wind schleicht und die Weide friert sind Personifikationen, Nebel und Mond Vergleiche.\n– Weitere Personifikation: „Er pustet die Laternen aus.“\nOrganisation\n– Zuerst Gedicht nach oben legen lassen. Karten je Paar in einem Umschlag oder auf dem Tisch.",
+  "sachanalyse": "Sprachbilder\n– Ein Vergleich bestimmt einen Gegenstand näher durch einen Gegenstand, der ihm ähnlich ist [[lilyrik]]\n– Bei der Metapher ersetzt ein anderer Ausdruck den eigentlichen, mit dem er in Ähnlichkeit oder Analogie steht [[lilyrik]]\n– Die Personifikation stellt etwas Abstraktes oder Allgemeines als Mensch oder Person dar [[lilyrik]]\n– In literarischen Texten bleibt bei einem sprachlichen Bild auch die wörtliche Bedeutung gegenwärtig [[spin06ll 11]]\n– Sprachliche Bilder soll man auf der Bildebene ernst nehmen, statt sie nur in eine abstrakte Bedeutung aufzulösen [[spin06ll 11]]\n– Kinder können Metaphern noch kaum erklären, das heißt aber nicht, dass ihnen ein intuitives Verständnis fehlt [[spin06ll 11]]\nGedichte in der Grundschule\n– Ein bildhafter Vergleich ist ein Gestaltungsmittel lyrischer Texte [[lpdlsa26 30]]\n– An Gedichten erleben Kinder, dass literarische Texte vieldeutig sind und verschieden gelesen werden können [[ajum21 4]]\n– Gedichte sollen gelesen, gehört und erlebt werden [[ajum21 5]]\nFormulierungen vergleichen\n– Man kann zwei oder mehr Formulierungen anbieten, eine davon ist die ursprüngliche [[spin10 221]]\n– Nach der Wahl werden Gründe genannt, die erste Wahl geschieht meist eher intuitiv [[spin10 221]]",
+  "lernvoraussetzungen": "Die Kinder lesen ein kurzes Gedicht sinnverstehend und kennen Vers und Reim. Fachwörter für Sprachbilder sind noch nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein kurzes Gedicht still lesen und eine Stelle markieren",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit nacheinander sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "kurze Sätze selbst aufschreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder können Metaphern noch kaum erklären, ein intuitives Verständnis kann trotzdem da sein.",
+     "b": [
+      "spin06ll",
+      "11"
+     ]
+    },
+    {
+     "t": "Manche halten jedes „wie“ für einen Vergleich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzrahmen und Wortkarten für das eigene Bild",
+     "art": "diff"
+    },
+    {
+     "t": "Metapher als Angebot für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„Lampion“, „Watte“ und „klagen“ kurz klären und zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tauschkarten je Paar vorher schneiden",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Herbstabend“ für 24 Kinder kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Tauschkarten für 12 Paare drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Satzrahmen und Wortkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die beiden Sonnensätze an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tauschkarten für Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Gedicht: Der Wind schleicht um das Haus.\nNüchtern: Der Wind weht um das Haus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gedicht: Der Nebel liegt wie Watte da.\nNüchtern: Der Nebel ist sehr dicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gedicht: Die alte Weide friert und klagt.\nNüchtern: Die alte Weide steht im Wind.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzrahmen und Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Der Regen … wie …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Heizung … wie …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mein Ranzen … wie …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klopft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "trommelt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "tanzt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weint",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gluckert",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "brummt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "seufzt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gähnt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "zieht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "drückt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ein Gast",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ein Trommler",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "tausend Füße",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ein alter Mann",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ein müder Hund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ein schwerer Stein",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Sprachbilder\n\nDie Sonne versteckt sich.\nPersonifikation: etwas handelt wie ein Mensch\n\nDer Schnee liegt wie Zucker.\nVergleich: mit „wie“\n\nTauschprobe: Bild weg. Was fehlt?\nMit dem Bild sehe ich …\n\nBeispiel für eigene Verse:\nDer Regen klopft an unser Haus,\ner ruft: Nun komm doch mal heraus!"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein anderes Bild, ein anderer Abend",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Schreibt an: „Der Nebel liegt wie Watte da.“ und „Der Nebel liegt wie ein nasser Lappen da.“\nFragt: „Beide sind Vergleiche. Warum fühlt sich der Abend trotzdem anders an? Erfindet ein drittes Bild.“",
+   "kinder": "Vergleichen zu zweit: „Watte ist weich, der Lappen ist kalt und eklig.“\nErfinden ein drittes Bild, zum Beispiel „wie eine Schlafdecke“, und sagen, wie der Abend dann ist.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Paare früh fertig vorgelesen haben. Die Kinder merken, dass nicht jedes Bild dasselbe bewirkt. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "„Herbstabend“ steht für alle Gedichte, die Dinge wie lebendig erscheinen lassen oder durch Ähnliches beschreiben. Wer an einem Nebel aus Watte prüft, was ein Bild bewirkt, kann dieselbe Probe an jedem anderen Vers, an einem Liedtext oder an einer Buchstelle anstellen.",
+   "gegenwart": "Viertklässlerinnen und Viertklässler benutzen Sprachbilder ständig, etwa wenn die Sonne lacht oder jemand wie ein Stein schläft. Dass solche Wendungen mehr zeigen als die nüchterne Aussage, fällt beim alltäglichen Sprechen kaum auf.",
+   "zukunft": "Vergleich und Personifikation gehören zu den ersten Stilmitteln, die die Kinder benennen. Später werden Metaphern und Symbole daran angeschlossen. Auch beim eigenen Schreiben hilft die Frage, ob ein Bild zur Wirkung passt, die man erzielen will.",
+   "struktur": "Ein Sprachbild besteht aus dem Ding, das beschrieben wird, und dem, womit es beschrieben wird. Beim Vergleich bleiben beide durch „wie“ sichtbar, bei der Personifikation bekommt das Ding menschliches Handeln. Die Wirkung hängt davon ab, was das zweite an Eigenschaften mitbringt.",
+   "zugang": "Die beiden Sonnensätze unterscheiden sich nur im Verb, und doch entsteht ein anderes Bild im Kopf. Diese Beobachtung trägt die Frage, warum Dichter so schreiben. Die Tauschkarten machen aus der Frage eine Probe, die man mit den Händen und der Stimme durchführen kann.",
+   "reduktion": "Ausgewählt sind Vergleich und Personifikation. Metapher, Alliteration und Versmaß bleiben für alle weg, die Metapher ist nur ein Angebot für schnelle Kinder. Personifikation heißt vereinfacht „etwas handelt wie ein Mensch“. Die Fachdefinition spricht von Abstraktem oder Allgemeinem als Person, für Wind und Weide ist die Kurzform richtig.",
+   "methodik": "Erst hören und wählen, dann benennen, dann tauschen, dann selbst bauen. Würde mit den Begriffen begonnen, suchten die Kinder nur nach „wie“. Das Blatt trägt Gedicht, Tabelle und Schreibzeilen an einem Ort. Die Tauschkarten sind lose, damit beide Fassungen nebeneinander liegen.",
+   "diff": "Alle wählen, ordnen, tauschen und bauen ein Bild. Basis hat die Merkwörter, den Satzanfang an der Tafel sowie Satzrahmen und Wortkarten zum Legen, ohne Reim. Erweitert prüft alle Tauschkarten, sucht die Laternenstelle und versucht ein Bild ohne „wie“. Entschieden wird beim Ankreuzen: Wer an der Tabelle länger als drei Minuten rätselt, bekommt später die Wortkarten.",
+   "schwierig": "Kinder nehmen jedes „wie“ für einen Vergleich, etwa in „Wie schön“: nachfragen, was womit verglichen wird. Beim Tausch sagen sie „ist dasselbe“: beide Sätze mit geschlossenen Augen hören und das Bild im Kopf beschreiben lassen. Beim Dichten geht der Reim vor dem Bild: erst das Bild bauen, dann nach dem Reim fragen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Gedicht „Herbstabend“ mit einem Grund eine Stelle mit einem starken Sprachbild auswählen.",
+   "Die Schülerinnen und Schüler können an Versen mit Sprachbildern richtig Vergleich und Personifikation unterscheiden.",
+   "Die Schülerinnen und Schüler können durch den Tausch eines Sprachbildes gegen nüchterne Wörter mit eigenen Worten die Wirkung eines Sprachbildes beschreiben.",
+   "Die Schülerinnen und Schüler können zu Regen, Heizung oder Schulranzen passend zum Ding zwei Zeilen mit einem Sprachbild schreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Sprachbilder: Vergleich und Personifikation",
+   "s": {
+    "titel": "Herbstabend",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Der Wind schleicht leise um das Haus,\ner pustet die Laternen aus.\nDer Nebel liegt wie Watte da\nauf allen Wiesen, fern und nah.\n\nDie alte Weide friert und klagt,\nweil ihr der Wind die Blätter jagt.\nDer Mond hängt wie ein Lampion\nam Himmel über dem Balkon.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": true,
+     "typ": "text"
+    },
+    {
+     "anw": "Vergleich (oft mit „wie“) oder Personifikation (etwas handelt wie ein Mensch)? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Stelle",
+       "Vergleich",
+       "Personifikation"
+      ],
+      [
+       "Der Wind schleicht. (Vers 1)",
+       "☐",
+       "☒"
+      ],
+      [
+       "Der Nebel liegt wie Watte da.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Die alte Weide friert und klagt.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Der Mond hängt wie ein Lampion.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 34, 38",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wähle den Nebel oder die Weide. Was siehst du nur mit dem Sprachbild? Wie wirkt der Abend dadurch?",
+     "loesung": "Zum Beispiel: Ich sehe weiche, weiße Watte über den Wiesen. Der Abend wirkt still und gedämpft.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Dichte zwei Zeilen über den Regen, die Heizung oder den Schulranzen. Benutze einen Vergleich oder eine Personifikation. Reimen darfst du, musst du aber nicht.",
+     "loesung": "Zum Beispiel: Der Regen klopft an unser Haus,\ner ruft: Nun komm doch mal heraus!",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

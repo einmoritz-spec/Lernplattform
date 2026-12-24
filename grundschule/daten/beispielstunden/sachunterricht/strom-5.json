@@ -1,0 +1,666 @@
+{
+ "thema": "sachunterricht/strom",
+ "titel": "Ein Lämpchen raus: Bleibt es im Puppenhaus trotzdem hell?",
+ "kurz": "Die Kinder planen, bauen und prüfen eine Beleuchtung für zwei Zimmer und finden heraus, warum die Lampen eigene Wege brauchen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Durch Planen, Bauen und Prüfen eine Beleuchtung entwickeln, bei der jedes Lämpchen einen eigenen Weg hat",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "kooperativ Lösungen für technische Problemstellungen entwickeln und Aufgaben sinnvoll verteilen (DB)"
+   }
+  },
+  "kinderziel": "Heute baue ich Licht für zwei Zimmer, das nicht überall zugleich ausgeht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Schaltzeichen für Batterie, Lämpchen und Leitung",
+     "mass": "vollständig",
+     "inhalt": "einen Plan für zwei beleuchtete Zimmer mit geschlossenen Stromkreisen",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Steckbildern als Vorlage und der Vermutung zu jedem",
+     "erw": "ohne Vorlage und zusätzlich mit einem Schalter für nur ein Zimmer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der selbst gebauten Schaltung durch Herausdrehen eines Lämpchens",
+     "mass": "sorgfältig",
+     "inhalt": "die Erfüllung des Auftrags",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Aufbau nach Steckbild A und B",
+     "erw": "Aufbau nach dem eigenen Plan und Umbau, bis der Auftrag erfüllt ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Partnerarbeit",
+     "mass": "mit verteilten Rollen und ohne Kurzschluss",
+     "inhalt": "die Beleuchtung",
+     "op": "bauen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "die Kabel nach dem Bild nacheinander anklemmen",
+     "erw": "die Kabel nach dem eigenen Plan anklemmen und vor dem Anschließen den Plan am Aufbau nachzeigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Finger an den Wegen der Schaltung",
+     "mass": "mit den Wörtern „Weg“ und „Stromkreis“",
+     "inhalt": "das Weiterleuchten in der Parallelschaltung",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Jedes Lämpchen hat …“",
+     "erw": "mit dem Vergleich zur Reihenschaltung und dem Beispiel Steckdosen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Licht aus im Puppenhaus",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Puppenhaus aus einem Schuhkarton: In Küche und Kinderzimmer brennt je ein Lämpchen, die Kabel sind verdeckt.\nDreht das Lämpchen in der Küche heraus. Beide Zimmer werden dunkel.\nFragt: „Warum ist jetzt auch im Kinderzimmer das Licht aus?“\nHängt den Auftrag an die Tafel und liest ihn vor: „Geht eine Lampe kaputt, bleibt die andere an.“\nErklärt: „Ihr habt eine Flachbatterie und zwei Lämpchen. Erst planen, dann bauen.“",
+    "kinder": "Beschreiben: „Eins rausgedreht, beide aus.“\nVermuten: „Die Lampen hängen zusammen“, „Der Strom kommt nicht mehr durch.“\nWiederholen den Auftrag in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Puppenhaus aus Schuhkarton mit 2 Lämpchen in Reihe, Flachbatterie im Keller"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftrag"
+     }
+    ],
+    "kommentar": "Die dunkle zweite Lampe überrascht, weil sie selbst nicht kaputt ist. Das Problem kommt aus dem Alltag und lässt sich nur durch Umdenken über die Wege lösen."
+   },
+   {
+    "phase": "Plant eure Leitungen",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an der Tafel die Schaltzeichen für Batterie, Lämpchen und Leitung.\nNennt die Regel vor dem Zeichnen: „Kein Draht darf direkt von Pol zu Pol. Sonst wird er heiß.“\nLässt jedes Kind allein zeichnen, dann zu zweit vergleichen.\nFragt an den Tischen: „Zeige mir den Weg für die Küchenlampe. Zeige den für das Kinderzimmer.“\nGibt Paaren, die nach 4 Minuten noch keine Idee haben, die Steckbilder A und B.",
+    "kinder": "Zeichnen Leitungen in den Hausplan.\nFahren mit dem Finger den Weg jeder Lampe von der Batterie und zurück ab.\nEinigen sich auf einen Plan und sagen: „Wenn die Küche ausfällt, bleibt … an, weil …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Unser Hausplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Steckbilder A und B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst zeichnen, dann bauen zwingt dazu, sich die Wege vorzustellen. So wird der Bau zur Prüfung einer Vermutung und nicht zum Stecken auf gut Glück.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeichnet die Leitungen so, dass der Auftrag klappen soll.",
+     "Erst allein, dann zu zweit",
+     "Schaltzeichen an der Tafel, Steckbilder bei Bedarf",
+     "Fertig, wenn euer Plan steht und ihr sagen könnt, warum.",
+     "Fahrt jeden Weg mit dem Finger nach",
+     "Hausplan, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt die Steckbilder A und B, sagt zu jedem Bild vorher, ob das zweite Lämpchen an bleibt, und überträgt die Leitungen eines Bildes in den Hausplan."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet einen eigenen Plan und setzt danach einen Schalter so ein, dass er nur das Kinderzimmer ausschaltet."
+     }
+    ]
+   },
+   {
+    "phase": "Bauen, herausdrehen, umbauen",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Paar die Schale mit Batterie, zwei Lämpchen in Fassungen und Kabeln. Verteilt die Rollen: Einer klemmt an, der andere prüft mit dem Finger den Plan. Nach der ersten Probe wird getauscht.\nSagt: „Schließt das letzte Kabel erst, wenn beide den Weg gezeigt haben. Wird etwas warm, sofort abklemmen.“\nGeht herum und fragt: „Was passiert, wenn du dieses Lämpchen herausdrehst? Ändert sich die Helligkeit?“\nErmutigt Paare, deren Aufbau nicht klappt, nur eine Sache zu ändern.\nRuft Paare, die fertig sind, zum zweiten Aufbau: „Baut auch die andere Art und vergleicht die Helligkeit.“\nLässt zum Schluss Aufgabe 3 auf dem Hausplan schreiben.",
+    "kinder": "Klemmen die Kabel an, drehen ein Lämpchen heraus und tragen das Ergebnis in die Tabelle ein.\nBauen um, wenn das zweite Lämpchen ausgeht.\nBauen die zweite Art, decken die Lämpchen mit der Hand ab und vergleichen: In der einen Schaltung glimmen beide schwächer.\nStellen den Aufbau, der den Auftrag erfüllt, sichtbar auf den Tisch und begründen ihn in Aufgabe 3.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Hausplan, Tabelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Steckbilder A und B"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Flachbatterie 4,5 V, 2 Lämpchen in Fassungen, 5 Kabel mit Klemmen; für Erweitert 1 Schalter"
+     }
+    ],
+    "kommentar": "Das Herausdrehen ist der Test, der über die Lösung entscheidet. Weil Batterie und Lämpchen gleich bleiben, darf der Helligkeitsunterschied allein auf die Schaltung zurückgeführt werden.",
+    "auftrag": [
+     "17 Minuten",
+     "Bauen, ein Lämpchen herausdrehen, eintragen, wenn nötig umbauen.",
+     "Zu zweit mit Rollenwechsel",
+     "Plan oder Steckbild, Lehrkraft",
+     "Fertig, wenn ein Aufbau den Auftrag erfüllt, die Tabelle zwei Zeilen hat und Aufgabe 3 begründet ist.",
+     "Das Nachbarpaar dreht ein Lämpchen heraus",
+     "Hausplan, Tabelle und Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut zuerst Steckbild A, dann B, dreht jeweils ein Lämpchen heraus und entscheidet, welches Bild den Auftrag erfüllt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut den eigenen Plan, dann den Schalter in den Weg eines Zimmers und prüft: Bleibt die Küche hell?"
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Schaltungen, zwei Namen",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet ein Paar mit Reihenschaltung und eines mit Parallelschaltung nach vorn. Beide fahren die Wege mit dem Finger ab.\nSchreibt an die Tafel: „Reihenschaltung: ein gemeinsamer Weg. Parallelschaltung: jedes Lämpchen hat seinen eigenen Weg.“\nLässt auf dem Blatt „Reihe oder parallel?“ Aufgabe 1 und 2 lösen und bespricht sie.\nFragt zu Aufgabe 3: „Was würde zu Hause passieren, wenn alle Steckdosen in Reihe lägen?“",
+    "kinder": "Zeigen: „Hier geht der Strom nacheinander durch beide“ und „Hier geht für jede Lampe ein eigener Weg ab.“\nErgänzen die Sätze und kreuzen an.\nBegründen: „Dann ginge auch der Kühlschrank aus, wenn man die Lampe ausschaltet.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Reihe oder parallel?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Namen kommen erst, wenn die Kinder beide Wege gebaut haben. Aufgabe 3 überträgt die Regel auf die Steckdosen, ohne dass jemand eine berührt.",
+    "auftrag": [
+     "5 Minuten",
+     "Ergänze die Sätze und kreuze an.",
+     "Jedes Kind für sich",
+     "Aufbauten am Tisch, Tafelbild",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Vergleich mit dem Tafelbild",
+     "Blatt „Reihe oder parallel?“, Aufgabe 1 bis 3"
+    ]
+   },
+   {
+    "phase": "Reflexion: Rat für den Puppenvater",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt noch einmal das dunkle Puppenhaus: „Was ratet ihr dem Puppenvater? Wie muss er die Kabel legen?“\nFragt: „Was hat bei euch den Ausschlag gegeben: der Plan oder das Ausprobieren?“\nBetont: „An Steckdosen wird nie experimentiert.“\nDaumenprobe: „Ich kann mit den Wegen erklären, warum eine Lampe weiterleuchtet.“",
+    "kinder": "Raten: „Jedes Zimmer bekommt seinen eigenen Weg zur Batterie.“\nBerichten, was sie umgebaut haben.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Puppenhaus"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rat an den Puppenvater fasst den Kern in Alltagssprache. Der Blick auf das Umbauen zeigt, dass ein Fehlversuch ein Schritt zur Lösung ist."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein drittes Zimmer",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Das Puppenhaus bekommt ein Bad. Zeichnet einen Plan, bei dem jede der drei Lampen auch allein weiterleuchtet.“\nFragt: „Wie viele eigene Wege braucht ihr?“",
+   "kinder": "Zeichnen auf die Rückseite des Hausplans drei Lämpchen mit je einem eigenen Weg.\nZählen die Wege und sagen: „Drei Lampen, drei Wege.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2",
+     "name": "Hausplan, Rückseite"
+    }
+   ],
+   "kommentar": "Die Kinder wenden das Prinzip auf eine neue Zahl an, ohne neues Material. Sie passt für schnelle Paare nach dem Bauen oder am Ende. Ohne sie ist das Ziel erreicht."
+  },
+  "material": "Je Paar (12 Paare): 1 Flachbatterie 4,5 V, 2 gleiche Lämpchen E10 (3,8 V) in Fassungen, 5 Kabel mit Krokodilklemmen, 1 Schale\nFür 6 Paare (Erweitert): je 1 Schalter\nErsatz: 3 Batterien, 6 Lämpchen, 6 Kabel\nLehrkraft: Puppenhaus aus einem Schuhkarton mit zwei Zimmern, 2 Fassungen und 2 Lämpchen in Reihe, Flachbatterie im Kellerfach, Kabel unter einem Pappboden verdeckt",
+  "notizen": "Plan B\n– Zeit knapp: Nur Aufgabe 1 und 2 vom Blatt „Reihe oder parallel?“, Aufgabe 3 mündlich.\n– Ein Lämpchen leuchtet nicht: erst Lämpchen festdrehen, dann Klemmen, dann Batterie tauschen.\nErwartetes Ergebnis\n– Reihe: beide glimmen schwächer, beim Herausdrehen geht alles aus. Parallel: beide hell, das andere bleibt an.\nSicherheit\n– Nur Batterien, nie Steckdose. Kein Kabel direkt von Pol zu Pol, sonst Hitze: sofort abklemmen.\n– Beschädigte Kabel und Lämpchen aussortieren. Am Ende Batterien abklemmen und getrennt lagern, die Pole berühren kein Metall.",
+  "sachanalyse": "Zwei Schaltungen\n– Dreht man in der Reihenschaltung eine Lampe heraus, gehen alle anderen aus [[leirp]]\n– Dreht man in der Parallelschaltung eine Lampe heraus, leuchten die anderen weiter [[leirp]]\n– In der Parallelschaltung ist die Spannung an jedem Widerstand, also an jeder Lampe, gleich groß [[leirp]]\n– Steckdosen werden parallel geschaltet [[leiks]]\nGrundlagen\n– Strom fließt nur im geschlossenen Stromkreis, ein offener Schalter unterbricht ihn [[bfstrom]]\n– Verbindet ein Draht die Pole ohne Verbraucher, entsteht ein Kurzschluss, die Batterie wird dann sehr schnell warm und leer [[leikurz]]\nWas Kinder mitbringen\n– In einer Untersuchung verbanden die meisten Kinder Lampe und Batterie mit nur einer Leitung und vermuteten dann einen Defekt [[moeller18 165–166]]\n– Mit zwei Kabeln vermuteten 85 % der Kinder, die Lampe bekomme nun von zwei Seiten genug Strom [[moeller18 166]]",
+  "lernvoraussetzungen": "Die Kinder haben ein Lämpchen mit Batterie und Kabeln zum Leuchten gebracht und kennen den geschlossenen Stromkreis. Sie lesen einfache Schaltzeichen oder erhalten sie an der Tafel.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen einfachen Stromkreis mit Batterie und Lämpchen bauen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung vor dem Versuch aussprechen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd handeln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Strom kommt von zwei Seiten in die Lampe.",
+     "b": [
+      "moeller18",
+      "166"
+     ]
+    },
+    {
+     "t": "Was nach der ersten Lampe kommt, bekommt weniger ab."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit zwei Steckbildern, die Entscheidung bleibt bei den Kindern",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert mit eigenem Plan und Schalter",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Weg, Stromkreis, Reihe, parallel beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Schalen je Paar vorab packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit genau diesen Batterien und Lämpchen ausprobieren: In Reihe müssen beide sichtbar leuchten (schwächer), parallel dürfen sie nicht durchbrennen. Sonst andere Lämpchen (alle gleich) besorgen.",
+    "tage": 7
+   },
+   {
+    "t": "Puppenhaus aus dem Schuhkarton bauen: zwei Lämpchen in Reihe, Kabel unter einem Pappboden verstecken, Probe mit Herausdrehen",
+    "tage": 2
+   },
+   {
+    "t": "12 Schalen mit Batterie, Lämpchen, Fassungen und Kabeln packen und jede Batterie prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Steckbilder und Auftragskarte drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftrag",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Licht für zwei Zimmer: Eine Flachbatterie, zwei Lämpchen. Geht eine Lampe kaputt, bleibt die andere an.",
+      "r": "",
+      "bild": "zeichen:haus"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Steckbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Steckbild A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 122' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><rect x='70' y='84' width='60' height='32' rx='3'/><path d='M82 84V72M118 84V72' stroke-width='5'/><text x='100' y='105' font-size='10' text-anchor='middle' fill='black' stroke='none'>4,5 V</text><rect x='22' y='34' width='36' height='14' rx='2'/><circle cx='40' cy='22' r='11'/><path d='M36 34V24l4-4 4 4v10'/><circle cx='28' cy='41' r='2.5'/><circle cx='52' cy='41' r='2.5'/><rect x='142' y='34' width='36' height='14' rx='2'/><circle cx='160' cy='22' r='11'/><path d='M156 34V24l4-4 4 4v10'/><circle cx='148' cy='41' r='2.5'/><circle cx='172' cy='41' r='2.5'/><g stroke-width='2.5'><path d='M82 72C50 72 28 66 28 41'/><path d='M52 41C80 58 120 58 148 41'/><path d='M118 72C150 72 172 66 172 41'/></g></svg>"
+     },
+     {
+      "v": "Steckbild B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 122' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><rect x='55' y='94' width='90' height='26' rx='3'/><path d='M70 94V84M130 94V84' stroke-width='5'/><text x='100' y='111' font-size='10' text-anchor='middle' fill='black' stroke='none'>4,5 V</text><rect x='82' y='22' width='36' height='12' rx='2'/><circle cx='100' cy='12' r='10'/><path d='M96 22V14l4-4 4 4v8'/><circle cx='88' cy='28' r='2.5'/><circle cx='112' cy='28' r='2.5'/><rect x='82' y='58' width='36' height='12' rx='2'/><circle cx='100' cy='48' r='10'/><path d='M96 58V50l4-4 4 4v8'/><circle cx='88' cy='64' r='2.5'/><circle cx='112' cy='64' r='2.5'/><g stroke-width='2.5'><path d='M88 64C74 64 70 70 70 84'/><path d='M112 64C126 64 130 70 130 84'/><path d='M88 28C45 28 40 64 70 84'/><path d='M112 28C155 28 160 64 130 84'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Licht für zwei Zimmer\n\nSchaltzeichen:   ─┤├─ Batterie     ⊗ Lämpchen     ── Leitung\n\nReihenschaltung:     ein gemeinsamer Weg.\nEine Lampe raus: alle aus.\n\nParallelschaltung:     jedes Lämpchen hat seinen eigenen Weg.\nEine Lampe raus: die andere leuchtet weiter."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die beiden Lämpchen im Puppenhaus stehen für jedes Netz, in dem mehrere Geräte aus einer Quelle versorgt werden. An zwei Lampen lässt sich die Frage, ob ein Ausfall die anderen mitreißt, vollständig entscheiden und auf Wohnung und Schule übertragen.",
+   "gegenwart": "Zu Hause schalten die Kinder eine Lampe aus, ohne dass der Kühlschrank stehen bleibt. Dass dahinter eine bestimmte Art der Verkabelung steckt, fällt ihnen erst auf, wenn es wie im Puppenhaus anders läuft.",
+   "zukunft": "Wer verschiedene Wege in einem Stromkreis erkennt, kann später Schaltpläne lesen, Schalter gezielt setzen und in den Naturwissenschaften Reihen- und Parallelschaltung mit Spannung und Stromstärke beschreiben.",
+   "struktur": "Entscheidend ist, wie viele Wege von der Batterie zurück zur Batterie führen. Ein gemeinsamer Weg bindet die Lämpchen aneinander, eine Lücke wirkt für alle. Getrennte Wege machen jedes Lämpchen unabhängig und lassen es heller leuchten als in der Reihe.",
+   "zugang": "Die zweite dunkle Lampe widerspricht der Erwartung, dass nur das Kaputte ausfällt. Das Puppenhaus macht den Zweck anschaulich. Zeichnen, Bauen und Herausdrehen geben jedem Kind eine eigene Probe.",
+   "reduktion": "Ausgewählt sind zwei gleiche Lämpchen an einer Flachbatterie. Widerstand, Stromstärke und Spannung bleiben weg. Gesagt wird: ein gemeinsamer Weg oder eigene Wege. Das ist für zwei Lämpchen richtig und lässt sich später verfeinern.",
+   "bildung": "Die Kinder erfahren, dass technische Dinge absichtlich so gebaut sind, dass ein Ausfall nicht alles lahmlegt. Sie erleben sich als Menschen, die ein Problem durch Planen, Prüfen und Verbessern lösen.",
+   "lernaufgabe": "„Baut eine Beleuchtung für zwei Zimmer. Geht eine Lampe kaputt, bleibt die andere an.“ Die Aufgabe nennt nur das Ergebnis. Welche Wege dafür nötig sind, finden die Kinder durch eigenes Planen und Testen.",
+   "momente": "Beim Zeichnen: Zeigt das Kind für jedes Lämpchen einen geschlossenen Weg? Beim Umbauen: Ändert es gezielt ein Kabel oder alle zugleich? Beim Erklären: Spricht es von Wegen oder nur davon, dass die Batterie stark sei?",
+   "methodik": "Das verdeckt verkabelte Puppenhaus stellt das Problem, ohne die Lösung zu zeigen. Die Kinder zeichnen vor dem Bauen, damit der Bau eine Vermutung prüft. Die Namen Reihe und parallel werden erst vergeben, wenn beide Aufbauten auf den Tischen liegen.",
+   "diff": "Alle prüfen mit dem Herausdrehen und erklären mit den Wegen. Basis hat zwei Steckbilder und sagt vor jedem Aufbau, was passieren wird. Erweitert zeichnet frei und baut einen Schalter in einen Weg ein. Die Lehrkraft gibt die Steckbilder, wenn nach vier Minuten keine zeichnerische Idee steht.",
+   "schwierig": "Ein Paar verbindet ein Kabel direkt von Pol zu Pol: sofort abklemmen und den Weg am Plan nachfahren. Kinder sehen den Helligkeitsunterschied im Sonnenlicht nicht: mit den Händen abschatten. Ein Paar hält die Reihenschaltung für falsch gebaut, weil sie schwach leuchtet: als gültigen Aufbau anerkennen."
+  },
+  "ziele": [
+   "Der Schüler kann mit den Schaltzeichen für Batterie, Lämpchen und Leitung vollständig einen Plan für zwei beleuchtete Zimmer mit geschlossenen Stromkreisen zeichnen.",
+   "Der Schüler kann an der selbst gebauten Schaltung durch Herausdrehen eines Lämpchens sorgfältig die Erfüllung des Auftrags prüfen.",
+   "Der Schüler kann in der Partnerarbeit mit verteilten Rollen und ohne Kurzschluss die Beleuchtung bauen.",
+   "Der Schüler kann mit dem Finger an den Wegen der Schaltung mit den Wörtern „Weg“ und „Stromkreis“ das Weiterleuchten in der Parallelschaltung erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Reihe oder parallel? Zwei Lämpchen",
+   "s": {
+    "titel": "Reihe oder parallel?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTcwIDYzIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjI1MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNC4zIiBmaWxsPSIjMjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjx0ZXh0IHg9IjQiIHk9IjciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI3Ij5BPC90ZXh0PjxsaW5lIHgxPSIxMCIgeTE9IjEyIiB4Mj0iNzUiIHkyPSIxMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48bGluZSB4MT0iMTAiIHkxPSIxMiIgeDI9IjEwIiB5Mj0iNDgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PGxpbmUgeDE9Ijc1IiB5MT0iMTIiIHgyPSI3NSIgeTI9IjQ4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxsaW5lIHgxPSIxMCIgeTE9IjQ4IiB4Mj0iNzUiIHkyPSI0OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48cmVjdCB4PSIzOSIgeT0iNDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjEyIiByeD0iMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAiLz48bGluZSB4MT0iNDAiIHkxPSI0MSIgeDI9IjQwIiB5Mj0iNTUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiIC8+PGxpbmUgeDE9IjQ0IiB5MT0iNDQuNSIgeDI9IjQ0IiB5Mj0iNTEuNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIC8+PHRleHQgeD0iNDIiIHk9IjYxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+QmF0dGVyaWU8L3RleHQ+PGNpcmNsZSBjeD0iMzAiIGN5PSIxMiIgcj0iNS41IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjI2LjEiIHkxPSI4LjEiIHgyPSIzMy45IiB5Mj0iMTUuOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48bGluZSB4MT0iMjYuMSIgeTE9IjE1LjkiIHgyPSIzMy45IiB5Mj0iOC4xIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjMwIiB5PSIyMy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+MTwvdGV4dD48Y2lyY2xlIGN4PSI1NiIgY3k9IjEyIiByPSI1LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iNTIuMSIgeTE9IjguMSIgeDI9IjU5LjkiIHkyPSIxNS45IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxsaW5lIHgxPSI1Mi4xIiB5MT0iMTUuOSIgeDI9IjU5LjkiIHkyPSI4LjEiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iNTYiIHk9IjIzLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiID4yPC90ZXh0Pjx0ZXh0IHg9Ijk0IiB5PSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iNyI+QjwvdGV4dD48bGluZSB4MT0iMTAwIiB5MT0iOSIgeDI9IjE2NSIgeTI9IjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PGxpbmUgeDE9IjEwMCIgeTE9IjI4IiB4Mj0iMTY1IiB5Mj0iMjgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PGxpbmUgeDE9IjEwMCIgeTE9IjkiIHgyPSIxMDAiIHkyPSI0OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48bGluZSB4MT0iMTY1IiB5MT0iOSIgeDI9IjE2NSIgeTI9IjQ4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxsaW5lIHgxPSIxMDAiIHkxPSI0OCIgeDI9IjE2NSIgeTI9IjQ4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxyZWN0IHg9IjEyOSIgeT0iNDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjEyIiByeD0iMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAiLz48bGluZSB4MT0iMTMwIiB5MT0iNDEiIHgyPSIxMzAiIHkyPSI1NSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48bGluZSB4MT0iMTM0IiB5MT0iNDQuNSIgeDI9IjEzNCIgeTI9IjUxLjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjEzMiIgeT0iNjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiID5CYXR0ZXJpZTwvdGV4dD48Y2lyY2xlIGN4PSIxMzIiIGN5PSI5IiByPSI1LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTI4LjEiIHkxPSI1LjEiIHgyPSIxMzUuOSIgeTI9IjEyLjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PGxpbmUgeDE9IjEyOC4xIiB5MT0iMTIuOSIgeDI9IjEzNS45IiB5Mj0iNS4xIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjEzMiIgeT0iMjAuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPjwvdGV4dD48Y2lyY2xlIGN4PSIxMzIiIGN5PSIyOCIgcj0iNS41IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjEyOC4xIiB5MT0iMjQuMSIgeDI9IjEzNS45IiB5Mj0iMzEuOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48bGluZSB4MT0iMTI4LjEiIHkxPSIzMS45IiB4Mj0iMTM1LjkiIHkyPSIyNC4xIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjEzMiIgeT0iMzkuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPjwvdGV4dD48dGV4dCB4PSIxNDEiIHk9IjYiIHRleHQtYW5jaG9yPSJzdGFydCIgPjM8L3RleHQ+PHRleHQgeD0iMTQxIiB5PSIyNSIgdGV4dC1hbmNob3I9InN0YXJ0IiA+NDwvdGV4dD48Y2lyY2xlIGN4PSIxMDAiIGN5PSIyOCIgcj0iMSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxjaXJjbGUgY3g9IjE2NSIgY3k9IjI4IiByPSIxIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PC9zdmc+",
+     "ratio": 0.3706,
+     "breite": 94,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Fahre bei A und B mit dem Finger alle Wege von der Batterie und zurück nach. Ergänze die Sätze.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Bei A liegen Lämpchen 1 und 2 auf [einem] gemeinsamen Weg. Das heißt [Reihenschaltung]. Bei B hat jedes Lämpchen seinen [eigenen] Weg. Das heißt Parallelschaltung.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "In A wird Lämpchen 1 herausgedreht, in B Lämpchen 3. Was passiert? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "leuchtet weiter",
+       "geht aus"
+      ],
+      [
+       "Lämpchen 2",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Lämpchen 4",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "40, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true,
+     "lin": "0"
+    },
+    {
+     "anw": "Zu Hause sind die Steckdosen parallel geschaltet. Stell dir vor, sie wären in Reihe: Was passiert mit dem Kühlschrank, wenn du die Lampe ausschaltest? Begründe.",
+     "loesung": "Der Kühlschrank geht auch aus. Bei der Reihenschaltung gibt es nur einen Weg. Der offene Schalter unterbricht den ganzen Kreis.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:sachunterricht/strom#k4"
+  },
+  {
+   "id": "b2",
+   "name": "Unser Hausplan",
+   "s": {
+    "titel": "Licht für zwei Zimmer",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Geht eine Lampe kaputt, bleibt die andere an. Zeichne die Leitungen. Kein Draht darf direkt von Pol zu Pol.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Zeichne alle Leitungen von der Batterie zu den Lämpchen.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgOTgnIHdpZHRoPSc2ODAnIGhlaWdodD0nMzkyJyBmb250LWZhbWlseT0nQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZicgZm9udC1zaXplPSc2JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nLjcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PHBhdGggZD0nTTEyIDI0TDg1IDRsNzMgMjAnIC8+PHBhdGggZD0nTTEyIDI0aDE0NnY0MEgxMnpNODUgMjR2NDAnLz48dGV4dCB4PScxNicgeT0nMzInIGZpbGw9JyMyMjInIHN0cm9rZT0nbm9uZSc+S8O8Y2hlPC90ZXh0Pjx0ZXh0IHg9JzE1NCcgeT0nMzInIGZpbGw9JyMyMjInIHN0cm9rZT0nbm9uZScgdGV4dC1hbmNob3I9J2VuZCc+S2luZGVyemltbWVyPC90ZXh0PjxjaXJjbGUgY3g9JzQ4JyBjeT0nNDAnIHI9JzYnIGZpbGw9JyNmZmYnLz48cGF0aCBkPSdNNDMuOCAzNS44bDguNCA4LjRNNDMuOCA0NC4ybDguNC04LjQnLz48Y2lyY2xlIGN4PScxMjInIGN5PSc0MCcgcj0nNicgZmlsbD0nI2ZmZicvPjxwYXRoIGQ9J00xMTcuOCAzNS44bDguNCA4LjRNMTE3LjggNDQuMmw4LjQtOC40Jy8+PHBhdGggZD0nTTgyIDc1djEzJyAvPjxwYXRoIGQ9J004OCA3OHY3JyBzdHJva2Utd2lkdGg9JzIuMicvPjx0ZXh0IHg9Jzg1JyB5PSc5NScgZmlsbD0nIzIyMicgc3Ryb2tlPSdub25lJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5CYXR0ZXJpZTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.5765,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgOTgnIHdpZHRoPSc2ODAnIGhlaWdodD0nMzkyJyBmb250LWZhbWlseT0nQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZicgZm9udC1zaXplPSc2JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nLjcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PHBhdGggZD0nTTEyIDI0TDg1IDRsNzMgMjAnIC8+PHBhdGggZD0nTTEyIDI0aDE0NnY0MEgxMnpNODUgMjR2NDAnLz48dGV4dCB4PScxNicgeT0nMzInIGZpbGw9JyMyMjInIHN0cm9rZT0nbm9uZSc+S8O8Y2hlPC90ZXh0Pjx0ZXh0IHg9JzE1NCcgeT0nMzInIGZpbGw9JyMyMjInIHN0cm9rZT0nbm9uZScgdGV4dC1hbmNob3I9J2VuZCc+S2luZGVyemltbWVyPC90ZXh0PjxjaXJjbGUgY3g9JzQ4JyBjeT0nNDAnIHI9JzYnIGZpbGw9JyNmZmYnLz48cGF0aCBkPSdNNDMuOCAzNS44bDguNCA4LjRNNDMuOCA0NC4ybDguNC04LjQnLz48Y2lyY2xlIGN4PScxMjInIGN5PSc0MCcgcj0nNicgZmlsbD0nI2ZmZicvPjxwYXRoIGQ9J00xMTcuOCAzNS44bDguNCA4LjRNMTE3LjggNDQuMmw4LjQtOC40Jy8+PHBhdGggZD0nTTgyIDc1djEzJyAvPjxwYXRoIGQ9J004OCA3OHY3JyBzdHJva2Utd2lkdGg9JzIuMicvPjx0ZXh0IHg9Jzg1JyB5PSc5NScgZmlsbD0nIzIyMicgc3Ryb2tlPSdub25lJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5CYXR0ZXJpZTwvdGV4dD48ZyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMSc+PHBhdGggZD0nTTgyIDgxSDI4VjQwaDE0Jy8+PHBhdGggZD0nTTI4IDU4aDgwVjQwaDgnLz48cGF0aCBkPSdNNTQgNDBoMTh2MzBoODInLz48cGF0aCBkPSdNMTI4IDQwaDI2djMwJy8+PHBhdGggZD0nTTE1NCA3MHYxMUg4OCcvPjwvZz48ZyBmaWxsPScjYzAzOTJiJyBzdHJva2U9J25vbmUnPjxjaXJjbGUgY3g9JzI4JyBjeT0nNTgnIHI9JzEuNCcvPjxjaXJjbGUgY3g9JzE1NCcgY3k9JzcwJyByPScxLjQnLz48L2c+PC9zdmc+",
+       "ratio": 0.5765
+      }
+     ]
+    },
+    {
+     "anw": "Baue und drehe ein Lämpchen heraus. Trage ein.",
+     "loesung": "Reihe: aus, schwach. Parallel: an, hell.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Aufbau",
+       "Bleibt das andere Lämpchen an?",
+       "So hell leuchten beide"
+      ],
+      [
+       "1. Versuch",
+       "○ ja  ○ nein",
+       "○ hell  ○ schwach"
+      ],
+      [
+       "2. Versuch",
+       "○ ja  ○ nein",
+       "○ hell  ○ schwach"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32, 70, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welcher Aufbau erfüllt den Auftrag? Begründe.",
+     "loesung": "Der Aufbau mit eigenen Wegen: Jedes Lämpchen hat seinen eigenen Weg. Dreht man eins heraus, bleibt der andere Weg geschlossen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,548 @@
+{
+ "thema": "sachunterricht/feuer",
+ "titel": "Piep, piep, piep: Wer wacht, wenn alle schlafen?",
+ "kurz": "Die Kinder hören den Rauchmelder, sehen Rauch steigen, kleben Melder-Punkte ins Haus und üben, was sie beim Alarmton tun.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Alarmton des Rauchwarnmelders erkennen und angemessen und umsichtig darauf reagieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-6",
+    "t": "in Notfallsituationen angemessen und umsichtig reagieren,"
+   }
+  },
+  "kinderziel": "Heute lerne ich, was der Rauchmelder ruft und was ich dann tue.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Hören und Spielen",
+     "mass": "sicher",
+     "inhalt": "den Alarmton des Rauchmelders und die erste Handlung",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Bildkarte „Aufstehen“",
+     "erw": "mit dem Satz „Ich gehe hinaus und hole Hilfe“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Kerzenversuch",
+     "mass": "mit dem Arm oder mit Worten",
+     "inhalt": "",
+     "op": "zeigen",
+     "nach": "warum der Melder an der Decke hängt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen nach oben",
+     "erw": "mit dem Satz „Rauch steigt nach oben“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Hausbild",
+     "mass": "mit den Klebepunkten",
+     "inhalt": "die Räume, in denen der Melder wachen soll,",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei Zimmern mit Bett und im Flur",
+     "erw": "mit dem Grund für Küche und Bad"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Spiel „Schlafen und Piep“",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "das Verlassen des Raumes",
+     "op": "spielen"
+    },
+    "th": [
+     "sach",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten",
+     "erw": "mit dem Zählen am Treffpunkt und der Nummer 112"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Augen zu, was ist das?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Ansage vor und drückt den Prüfknopf kurz, den Melder hinter dem Rücken.\nFragt: „Was war das? Was tust du, wenn du das hörst?“\nZeigt den Melder in beiden Händen ganz nah, den Knopf drückt nur sie selbst: „Er heißt Rauchmelder.“\nFragt: „Wo habt ihr so etwas schon gesehen?“",
+    "kinder": "Hören mit geschlossenen Augen.\nSagen: „Ein Piepen.“ „Ein Alarm.“\nVermuten: „Weglaufen.“ „Mama wecken.“\nSchauen den Melder an und zeigen nach oben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Rauchmelder mit Batterie und Prüfknopf"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ansage vor dem lauten Ton"
+     }
+    ],
+    "kommentar": "Der Ton wird angekündigt und ist kurz, so erschreckt er niemanden. Erst hören, dann sehen: Der Klang soll sich mit dem Gerät verbinden."
+   },
+   {
+    "phase": "Warum hängt er oben?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zündet allein ein Teelicht auf einer Steinplatte an, pustet es aus und hält ein dunkles Papier dahinter: „Schaut, wohin der Rauch geht.“\nFragt: „Wo muss ein Wächter für Rauch sitzen? Zeigt es.“\nHält den Melder hoch über den Kopf: „Genau, oben an der Decke. Rauch steigt nach oben.“\nStellt die Kerze weg.",
+    "kinder": "Beobachten den feinen Rauchfaden.\nZeigen mit dem Arm nach oben.\nSagen: „Der Rauch geht hoch, darum ist der Melder oben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Teelicht, Steinplatte, Streichholz, dunkles Papier, Becher Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rauchmelder-Zeichen"
+     }
+    ],
+    "kommentar": "Ein echter Rauchfaden zeigt, was man sonst nur behaupten könnte. Das Feuer bleibt in der Hand der Lehrkraft."
+   },
+   {
+    "phase": "Punkte für das Haus",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das Haus und lässt die Räume an den Bildern nennen: zwei Zimmer mit Bett, Bad, Küche, Flur mit Tür.\nGibt jedem Kind fünf Punkte: „Klebe nur dort einen Punkt an die Decke, wo der Melder wachen soll.“\nFragt: „Warum keiner in der Küche?“ und zeigt den dampfenden Topf.\nHält eine Lösung hoch, erst nachdem die Paare verglichen haben.",
+    "kinder": "Kleben Punkte in Schlafzimmer, Kinderzimmer und Flur.\nVergleichen mit dem Nachbarkind.\nSagen: „In der Küche kocht man, der Dampf sieht aus wie Rauch.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Haus"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 5 rote Klebepunkte"
+     }
+    ],
+    "kommentar": "Zwei Punkte bleiben übrig. So muss jedes Kind entscheiden und kann die Regel nicht durch Abzählen erraten.",
+    "auftrag": [
+     "10 Minuten",
+     "Klebe Punkte dort, wo der Melder wachen soll.",
+     "Allein, dann mit dem Nachbarkind vergleichen",
+     "Bilder im Haus, Lehrkraft",
+     "Fertig, wenn du verglichen hast.",
+     "Zeig deine Punkte dem Nachbarkind",
+     "Blatt „Unser Haus“, Bild 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder kleben Punkte in die Zimmer mit Bett und in den Flur und zeigen auf die Decke."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich erklären sie dem Nachbarkind, warum in Küche und Bad kein Punkt kommt und warum der Melder eine eigene Batterie hat."
+     }
+    ]
+   },
+   {
+    "phase": "Spiel: Schlafen und Piep",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt die Bildkarten und macht einmal alles vor: aufstehen, Kuscheltier liegen lassen, ducken, hinausgehen, Tür zu, rufen, Hilfe holen.\nSagt: „Legt den Kopf auf den Tisch, ihr schlaft. Kuscheltiere bleiben liegen.“\nSchlägt dreimal die Triangel als Piep.\nLässt die Hälfte spielen, die andere schaut zu und prüft mit den Karten. Dann wird getauscht.\nÖffnet am Treffpunkt das Gespräch: „Wen holst du? Welche Nummer?“",
+    "kinder": "„Schlafen“ mit Kopf auf dem Tisch.\nStehen beim Piep auf, gehen geduckt zur Tür, das letzte Kind schließt sie.\nStellen sich am Treffpunkt auf und rufen „Feuer! Hilfe!“\nLassen das Kuscheltier liegen und sagen: „Ich bin wichtiger.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten: Was tue ich beim Piep?"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Triangel, 12 Kuscheltiere oder Bälle als Ersatz, ein markierter Treffpunkt im Flur"
+     }
+    ],
+    "kommentar": "Die Handlung wird mit dem ganzen Körper geübt. Die zuschauende Hälfte prüft an den Bildern und lernt die Reihenfolge ein zweites Mal.",
+    "auftrag": [
+     "12 Minuten",
+     "Spiele, was du beim Piep tust.",
+     "Die halbe Klasse spielt, die andere schaut zu",
+     "Bildkarten an der Tür",
+     "Fertig, wenn jede Hälfte einmal gespielt hat.",
+     "Die Zuschauer zeigen auf die Karten: Alles gemacht?",
+     "Rollenspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder spielen mit der Bildkarte mit und zeigen die erste Handlung: aufstehen und hinausgehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Kind leitet am Treffpunkt: Es zählt die Kinder und nennt die Nummer 112."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer wacht, wenn alle schlafen?",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt den Melder in die Mitte und fragt: „Wer wacht, wenn alle schlafen?“\nLässt Kinder die sieben Bildkarten nacheinander in die richtige Reihe legen.\nSagt: „Geht an euren Platz. Malt bei Nummer 2, was ihr beim Piep tut.“\nDaumenprobe: „Ich weiß, was ich beim Piep tue.“\nGibt den Forscherauftrag: „Schaut mit einem Erwachsenen zu Hause. Nur Große drücken den Knopf.“",
+    "kinder": "Antworten: „Der Rauchmelder.“\nLegen die Karten und sprechen die Schritte.\nMalen am Platz ihr Bild auf das Blatt und erzählen dem Nachbarkind dazu.\nZeigen mit dem Daumen.\nNehmen den Auftrag mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Rauchmelder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten: Was tue ich beim Piep?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Elterninfo und Forscherauftrag"
+     }
+    ],
+    "kommentar": "Die Frage vom Titel schließt den Bogen. Die gelegte Reihenfolge zeigt, ob jedes Kind weiß, was zuerst kommt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ton oder nicht Ton?",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Macht nacheinander verschiedene Geräusche: Triangel dreimal, Klatschen, Trommel, Telefonklingeln nachahmen. Sagt: „Nur beim Piep der Triangel steht ihr auf.“\nFragt: „Woran erkennst du unseren Piep?“",
+   "kinder": "Stehen nur beim dreimaligen Triangelschlag auf und erklären: „Der Piep ist dreimal und hell.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Triangel, 1 Trommel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Spiel schnell geht. Die Kinder üben, auf ein bestimmtes Zeichen zu achten. Für das Stundenziel ist es nicht nötig; dass echte Melder anders klingen als die Triangel, wird gesagt."
+  },
+  "material": "1 Rauchmelder mit Batterie und Prüfknopf (nicht der Melder im Raum), 1 Teelicht, Steinplatte, Streichholz, dunkles Papier, Becher Wasser\n24 Blätter b1, 120 rote Klebepunkte und Ersatz, Buntstifte\n1 Triangel, 12 Kuscheltiere oder Ersatzgegenstände, 1 Trommel (Reserve)\nBildkarten, 24 Elterninfos",
+  "notizen": "Plan B\n– Kein Flur frei: Treffpunkt an der gegenüberliegenden Wand, die Tür wird nur gezeigt.\n– Kind mit großer Angst oder Lärmempfindlichkeit: Ohren zu oder kurz mit Begleitung vor die Tür; Ton vorher ankündigen.\nErwartete Ergebnisse\n– Punkte in Schlafzimmer, Kinderzimmer, Flur; Küche und Bad bleiben leer.\nSicherheit\n– Nur die Lehrkraft hat Kerze und Streichholz. Beim Spiel gehen, nicht rennen.\n– Melder nicht neben ein Ohr halten.\nOrganisation\n– Nachbarklassen und Schulleitung über den Ton und das Rufen informieren.",
+  "sachanalyse": "Der Rauchwarnmelder\n– In Wohnungen gibt es Rauchwarnmelder, die selbst einen Alarmton abgeben, die Pflicht gilt in ganz Deutschland [[lfr 84]]\n– Im Inneren wird Licht durch eindringenden Rauch gestreut, ein Teil trifft den Sensor und der Melder löst aus [[lfr 84]]\n– Er gehört in Schlafräume, Kinderzimmer und Flure an die Decke, weil Rauch nach oben steigt [[lfr 85]]\n– Küche und Bad bleiben frei, weil Wasserdampf ihn auslösen kann [[lfr 85]]\n– Eine eingebaute Batterie lässt ihn auch bei Stromausfall arbeiten [[lfr 85]]\nRichtig handeln\n– Wer Feuer bemerkt, verlässt den verrauchten Raum und schließt die Tür [[lfr 111]]\n– Nicht verstecken, sonst wird man nicht gefunden [[lfr 81]]\n– Spielsachen bleiben zurück [[lfr 111]]\n– Erwachsene zu Hilfe rufen oder die Feuerwehr unter 112 anrufen [[lfr 113]]\n– Rauch steigt nach oben, unten bleibt die Luft länger gut [[lfr 81]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kerzen und Alarmtöne aus dem Alltag und können kurzen mündlichen Aufträgen folgen. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mündliche Aufträge mit Bildkarten verstehen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Punkte aufkleben und zeigen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "leise sein und auf ein Zeichen achten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn es brennt, verstecke ich mich, bis es vorbei ist."
+    },
+    {
+     "t": "Der Melder ist eine Lampe oder ein Lautsprecher."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten an der Tür als Stütze im Spiel",
+     "art": "diff"
+    },
+    {
+     "t": "Sichere Kinder erklären Küche, Bad und Batterie",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Rauch, Melder, Tür zu, Hilfe mit Gesten sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Lärmempfindliche Kinder vorher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Hören und Spielen sicher den Alarmton des Rauchmelders und die erste Handlung benennen.",
+   "Der Schüler kann nach dem Kerzenversuch mit dem Arm oder mit Worten zeigen, warum der Melder an der Decke hängt.",
+   "Der Schüler kann auf dem Hausbild mit den Klebepunkten die Räume, in denen der Melder wachen soll, markieren.",
+   "Der Schüler kann im Spiel „Schlafen und Piep“ in der richtigen Reihenfolge das Verlassen des Raumes spielen."
+  ],
+  "vorher": [
+   {
+    "t": "Einen Rauchmelder mit Prüfknopf besorgen, Batterie prüfen und Lautstärke ausprobieren",
+    "tage": 5
+   },
+   {
+    "t": "Eltern bitten, zu sagen, ob ihr Kind sehr lärmempfindlich ist, und Kuscheltiere mitgeben",
+    "tage": 7
+   },
+   {
+    "t": "Schulleitung und Nachbarklassen über Ton, Kerze und lautes Rufen informieren",
+    "tage": 3
+   },
+   {
+    "t": "Bildkarten drucken und an der Tür aufhängen, Treffpunkt im Flur gleich neben der Tür markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten: Was tue ich beim Piep?",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Aufstehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70v40M10 92h100v18M16 92V80h22v12'/><circle cx='62' cy='30' r='13'/><path d='M62 43v45M62 56L42 68M62 56l22 6M62 88h30v-2'/><path d='M96 46V18M88 26l8-9 8 9'/></svg>"
+     },
+     {
+      "v": "Kuscheltier bleibt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='12'/><circle cx='20' cy='12' r='5'/><circle cx='44' cy='12' r='5'/><circle cx='32' cy='46' r='13'/><circle cx='28' cy='20' r='1.8' fill='black'/><circle cx='36' cy='20' r='1.8' fill='black'/><path d='M6 6l52 52'/></svg>"
+     },
+     {
+      "v": "Ducken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='44' cy='30' r='8'/><path d='M38 36L20 40v14M20 40l12 14M36 38l10 16'/><path d='M8 10c8-6 16 4 24 0s16-4 24 0'/><path d='M4 56h56'/></svg>"
+     },
+     {
+      "v": "Hinausgehen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Tür zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M16 58V6h30v52M8 58h48'/><circle cx='39' cy='34' r='2.5' fill='black'/></svg>"
+     },
+     {
+      "v": "Rufen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='46' cy='38' r='14'/><circle cx='51' cy='43' r='4' fill='black'/><path d='M46 52v36M46 88l-16 26M46 88l16 26M46 62L22 40M46 62l26-10'/><path d='M74 30l18-10M80 44h24M74 60l18 10'/></svg>"
+     },
+     {
+      "v": "Hilfe holen: 112",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><rect x='34' y='8' width='52' height='104' rx='9'/><path d='M50 18h20M55 101h10'/><text x='60' y='68' font-size='26' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>112</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rauchmelder-Zeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rauchmelder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 24h104'/><path d='M28 24v14c0 6 4 10 10 10h44c6 0 10-4 10-10V24' fill='white'/><path d='M38 48c2 10 8 14 22 14s20-4 22-14' fill='white'/><path d='M38 36h10M55 36h10M72 36h10'/><circle cx='60' cy='55' r='3' fill='black'/><path d='M36 76l-8 12M60 76v16M84 76l8 12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Elterninfo und Forscherauftrag",
+    "art": "text",
+    "text": "Liebe Eltern,\nwir haben heute gelernt: Der Rauchmelder warnt vor Rauch. Bei seinem Ton gehen wir sofort hinaus und holen Hilfe.\nWenn Sie mögen, schauen Sie mit Ihrem Kind zu Hause nach Rauchmeldern und drücken Sie selbst den Prüfknopf. Bitte lassen Sie Ihr Kind nicht auf Stühle oder Leitern steigen.\nWenn Sie keinen Melder finden, ist das kein Problem für Ihr Kind. Niemand muss davon erzählen. In Wohnungen sind Rauchwarnmelder Pflicht; wenden Sie sich bei Mietwohnungen an den Vermieter.\nSprechen Sie mit Ihrem Kind darüber, wo Sie sich draußen treffen."
+   },
+   {
+    "id": "k4",
+    "name": "Ansage vor dem lauten Ton",
+    "art": "text",
+    "text": "Gleich hört ihr einen lauten Ton. Es brennt nicht. Ich übe nur mit euch.\nWer mag, hält sich die Ohren zu.\nMacht die Augen zu und hört genau hin. Ich zähle: drei, zwei, eins.\n\n(Ton höchstens drei Sekunden, mindestens drei Schritte vom nächsten Kind entfernt)"
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Rauchmelder steht für Warnzeichen, die auch ohne Zutun schützen. Wer auf sein Zeichen sofort und richtig reagiert, kann das beim Schulalarm, bei Sirenen und beim Ruf Erwachsener ebenso.",
+   "gegenwart": "Fast jedes Kind hat so ein rundes Ding an der Decke gesehen, manche auch den Ton gehört, etwa beim Anbrennen. Was er bedeutet und was man dann tut, ist oft unklar.",
+   "zukunft": "Auf dem Erkennen des Tons und dem sofortigen Hinausgehen bauen in den folgenden Jahren der Fluchtweg, der Notruf mit seinen Angaben und das Kriechen unter dem Rauch auf. Die Kinder erweitern dann ihr Wissen, warum Rauch gefährlich ist.",
+   "struktur": "Rauch löst den Melder aus, der Ton weckt, und dann handeln Menschen: hinausgehen, Tür schließen, Hilfe holen. Die Lage an der Decke folgt aus dem Weg des Rauches nach oben.",
+   "zugang": "Zuerst hören die Kinder mit geschlossenen Augen, dann sehen sie echten Rauch steigen. Das Haus mit Punkten und das Spiel mit Kuscheltieren sind ohne Lesen verständlich.",
+   "bildung": "Die Kinder erfahren, dass ein kleines Gerät für sie wacht und dass sie selbst etwas tun können, um sicher zu sein. Angst wird durch Wissen und eine geübte Handlung ersetzt.",
+   "reduktion": "Ausgewählt sind Ton, Ort und erste Handlungen. Die Technik im Inneren, CO-Melder, Brandmeldeanlage und das Kriechen im Rauch als eigene Übung bleiben weg. „Der Melder warnt vor Rauch“ ist genau genug; er warnt nicht vor Gasen, was hier nicht nötig ist.",
+   "lernaufgabe": "„Der Piep kommt, wenn alle schlafen. Findet heraus, wo der Wächter sitzen muss und was ihr tut.“ Die Aufgabe beginnt mit dem Hören und führt über eigene Entscheidungen am Haus zum Handeln.",
+   "methodik": "Der Ton kommt zuerst, damit die Kinder das Zeichen kennen, bevor sie spielen. Im Spiel wird statt des echten Melders die Triangel genutzt, um Lärm und Angst zu vermeiden. Die halbe Klasse schaut zu, damit alle den Ablauf zweimal erleben.",
+   "diff": "Alle hören, beobachten, kleben und spielen. Basis zeigt auf Bildkarten und geht mit. Erweitert erklärt Küche, Bad und Batterie und übernimmt am Treffpunkt das Zählen. Die Lehrkraft entscheidet beim Kleben: Wer schnell fertig ist, bekommt die Frage nach der Batterie.",
+   "schwierig": "Ein Kind weint beim Ton: nah bleiben, Melder weglegen, erklären, dass nichts brennt. Kinder wollen zurück zum Kuscheltier: Spiel kurz anhalten und fragen, was wichtiger ist. Im Spiel wird gedrängelt: langsam neu beginnen, eine Reihenfolge an der Tür vorgeben.",
+   "momente": "Beim Ton: Zeigt das Kind den Melder oder sucht es woanders? Beim Kleben: Klebt es an die Decke, wohin der Rauch geht? Im Spiel: Bleibt das Kuscheltier liegen, und ruft das Kind draußen wirklich?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Haus",
+   "s": {
+    "titel": "Unser Haus",
+    "klasse": "1",
+    "groesse": 18,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "anw": "Klebe die Punkte.",
+     "loesung": "Schlafzimmer, Kinderzimmer, Flur.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTUwJyB3aWR0aD0nODAwJyBoZWlnaHQ9JzYwMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTUgNTJMMTAwIDZsOTUgNDYnLz48cGF0aCBkPSdNMTAgNTBoMTgwdjk2SDEweicvPjxwYXRoIGQ9J00xMCA5OGgxODBNNzAgNTB2NDhNMTMwIDUwdjQ4TTEwMCA5OHY0OCcvPjxwYXRoIGQ9J00yMCA5MnYtMThNMjAgODRoMzR2OE01NCA4NHYtNCcvPjxwYXRoIGQ9J00yMyA4MGg5djRoLTl6Jy8+PHBhdGggZD0nTTc2IDkydi0xOE03NiA4NGgzNHY4TTExMCA4NHYtNCcvPjxwYXRoIGQ9J003OSA4MGg5djRoLTl6Jy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nOTEnIHI9JzUnLz48Y2lyY2xlIGN4PSc5OScgY3k9JzcyJyByPSc1Jy8+PGNpcmNsZSBjeD0nOTUnIGN5PSc2Nycgcj0nMi4yJy8+PGNpcmNsZSBjeD0nMTAzJyBjeT0nNjcnIHI9JzIuMicvPjxwYXRoIGQ9J00xNDAgNzZoNDB2NmMwIDYtNCAxMC0xMCAxMGgtMjBjLTYgMC0xMC00LTEwLTEweiBNMTQ0IDkydjRNMTc2IDkydjQgTTE3MiA3NnYtMTJoLTgnLz48cGF0aCBkPSdNMTUwIDcwcS00LTQgMC04TTE1OCA3MHEtNC00IDAtOCcvPjxwYXRoIGQ9J00yNiAxNDZ2LTI0aDQwdjI0TTI2IDEyOGg0MCcvPjxwYXRoIGQ9J00zNiAxMjJ2LTEwaDIydjEwTTM2IDExNmgtNE01OCAxMTZoNCcvPjxwYXRoIGQ9J000MiAxMDhxLTQtNSAwLTlNNTIgMTA4cS00LTUgMC05Jy8+PGNpcmNsZSBjeD0nMzYnIGN5PScxMzcnIHI9JzMnLz48Y2lyY2xlIGN4PSc1NicgY3k9JzEzNycgcj0nMycvPjxwYXRoIGQ9J00xMTIgMTQ2di0zNmgyMnYzNk0xMjkgMTI5aDEnLz48cGF0aCBkPSdNMTQ1IDE0NmgxMHYtOWgxMHYtOWgxMHYtOWgxMicvPjwvc3ZnPg==",
+     "ratio": 0.75,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTUwJyB3aWR0aD0nODAwJyBoZWlnaHQ9JzYwMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTUgNTJMMTAwIDZsOTUgNDYnLz48cGF0aCBkPSdNMTAgNTBoMTgwdjk2SDEweicvPjxwYXRoIGQ9J00xMCA5OGgxODBNNzAgNTB2NDhNMTMwIDUwdjQ4TTEwMCA5OHY0OCcvPjxwYXRoIGQ9J00yMCA5MnYtMThNMjAgODRoMzR2OE01NCA4NHYtNCcvPjxwYXRoIGQ9J00yMyA4MGg5djRoLTl6Jy8+PHBhdGggZD0nTTc2IDkydi0xOE03NiA4NGgzNHY4TTExMCA4NHYtNCcvPjxwYXRoIGQ9J003OSA4MGg5djRoLTl6Jy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nOTEnIHI9JzUnLz48Y2lyY2xlIGN4PSc5OScgY3k9JzcyJyByPSc1Jy8+PGNpcmNsZSBjeD0nOTUnIGN5PSc2Nycgcj0nMi4yJy8+PGNpcmNsZSBjeD0nMTAzJyBjeT0nNjcnIHI9JzIuMicvPjxwYXRoIGQ9J00xNDAgNzZoNDB2NmMwIDYtNCAxMC0xMCAxMGgtMjBjLTYgMC0xMC00LTEwLTEweiBNMTQ0IDkydjRNMTc2IDkydjQgTTE3MiA3NnYtMTJoLTgnLz48cGF0aCBkPSdNMTUwIDcwcS00LTQgMC04TTE1OCA3MHEtNC00IDAtOCcvPjxwYXRoIGQ9J00yNiAxNDZ2LTI0aDQwdjI0TTI2IDEyOGg0MCcvPjxwYXRoIGQ9J00zNiAxMjJ2LTEwaDIydjEwTTM2IDExNmgtNE01OCAxMTZoNCcvPjxwYXRoIGQ9J000MiAxMDhxLTQtNSAwLTlNNTIgMTA4cS00LTUgMC05Jy8+PGNpcmNsZSBjeD0nMzYnIGN5PScxMzcnIHI9JzMnLz48Y2lyY2xlIGN4PSc1NicgY3k9JzEzNycgcj0nMycvPjxwYXRoIGQ9J00xMTIgMTQ2di0zNmgyMnYzNk0xMjkgMTI5aDEnLz48cGF0aCBkPSdNMTQ1IDE0NmgxMHYtOWgxMHYtOWgxMHYtOWgxMicvPjxjaXJjbGUgY3g9JzQwJyBjeT0nNTYnIHI9JzUnIGZpbGw9J3JlZCcgc3Ryb2tlPSdyZWQnLz48Y2lyY2xlIGN4PScxMDAnIGN5PSc1Nicgcj0nNScgZmlsbD0ncmVkJyBzdHJva2U9J3JlZCcvPjxjaXJjbGUgY3g9JzE1MCcgY3k9JzEwNScgcj0nNScgZmlsbD0ncmVkJyBzdHJva2U9J3JlZCcvPjwvc3ZnPg==",
+       "ratio": 0.75
+      }
+     ]
+    },
+    {
+     "anw": "Male: Was tust du beim Piep?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 65,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  }
+ ]
+}
