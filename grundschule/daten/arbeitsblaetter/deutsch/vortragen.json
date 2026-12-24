@@ -1,0 +1,98 @@
+{
+ "thema": "deutsch/vortragen",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Mit der Stimme zeigen, was wichtig ist",
+   "kurz": "Wörter betonen und Pausen planen: passend antworten, den Vortragsanfang vorbereiten, Betonung erklären.",
+   "s": {
+    "titel": "So betone ich richtig",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "**Betonen** und **Pausen** zeigen, was wichtig ist.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Du hältst einen Vortrag. Jemand fragt nach. Welches Wort betonst du in deiner Antwort? Schreibe es auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Jemand fragt",
+       "Du antwortest",
+       "Ich betone"
+      ],
+      [
+       "„Trainierst du am Montag?“",
+       "„Ich trainiere am Freitag.“",
+       "__Freitag__"
+      ],
+      [
+       "„Trainiert dein Bruder am Freitag?“",
+       "„Ich trainiere am Freitag.“",
+       "[Ich]"
+      ],
+      [
+       "„Spielst du am Freitag nur zu?“",
+       "„Ich trainiere am Freitag.“",
+       "[trainiere]"
+      ],
+      [
+       "„Hast du drei Schläger?“",
+       "„Ich habe drei Bälle.“",
+       "[Bälle]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "72, 66, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Plane deinen Vortragsanfang. Setze einen Strich | für jede Pause. Unterstreiche drei Wörter, die du betonst. Lies den Text dann einem Kind vor.",
+     "loesung": "Zum Beispiel: … von meinem __Hobby__. |",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Heute erzähle ich euch von meinem Hobby.\n\nIch spiele seit zwei Jahren Tischtennis.\n\nJetzt schaffe ich zwanzig Schläge ohne Fehler.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "„Ben hat den Schläger vergessen.“ Betone nacheinander **Ben**, **Schläger** und **vergessen**. Was soll man jedes Mal verstehen? Schreibe je einen Satz.",
+     "loesung": "Ben: Nicht ein anderes Kind war es.\nSchläger: Nicht den Ball hat er vergessen.\nvergessen: Er hat ihn nicht versteckt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

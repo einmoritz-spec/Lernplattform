@@ -1,0 +1,219 @@
+{
+ "thema": "deutsch/grossschreibung",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Groß am Anfang: Sätze und Namen",
+   "kurz": "Satzanfänge und Namen finden, richtig abschreiben und einen Satz bilden, in dem der eigene Name in der Mitte steht.",
+   "s": {
+    "titel": "Groß oder klein?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Am **Satzanfang** schreibst du groß.\n**Namen** schreibst du immer groß.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Kreise jedes Wort ein, das groß beginnen muss.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "[mia] malt.\n[heute] lacht [tom].\n[wir] rufen [lia].",
+     "art": "kreis",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
+    },
+    {
+     "anw": "Schreibe richtig ab.\n**heute kommt ali.**",
+     "loesung": "Heute kommt Ali.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe einen Satz. Dein Name steht nicht am Anfang.",
+     "loesung": "Zum Beispiel: Heute spielt Emma.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Nomen erkennen: Artikel als Probe",
+   "kurz": "Nomen mit Artikel aus Wörtern finden, klein geschriebene Sätze berichtigen und Gefühlswörter als Nomen beweisen.",
+   "s": {
+    "titel": "Nomen schreibe ich groß",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "**Nomen** haben einen Artikel: **der, die** oder **das**. Du schreibst sie groß.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Welche Wörter sind Nomen? Schreibe sie mit Artikel. Mache sonst einen Strich.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "mit Artikel"
+      ],
+      [
+       "BALL",
+       "der Ball"
+      ],
+      [
+       "BLUME",
+       "[die Blume]"
+      ],
+      [
+       "RUFT",
+       "[–]"
+      ],
+      [
+       "NEU",
+       "[–]"
+      ],
+      [
+       "WUT",
+       "[die Wut]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 8,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Hier ist alles klein. Schreibe richtig ab.\n**im garten steht ein baum. unter dem baum liegt ein hund.**",
+     "loesung": "Im Garten steht ein Baum. Unter dem Baum liegt ein Hund.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Freude kann man nicht anfassen. Ist **Freude** trotzdem ein Nomen? Beweise es. Finde noch so ein Wort.",
+     "loesung": "Ja: die Freude. Auch: die Angst.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Aus Verben und Adjektiven werden Nomen",
+   "kurz": "Signalwörter wie beim oder etwas finden, Groß- und Kleinschreibung entscheiden und eine falsche Regel widerlegen.",
+   "s": {
+    "titel": "Beim Lesen: groß!",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Verben und Adjektive schreibst du groß, wenn sie wie Nomen gebraucht werden. Signalwörter sind zum Beispiel **das, beim, zum, etwas**.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Umrahme in jedem Satz das Signalwort und das Wort, das deshalb groß ist.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Ida liest gern. [Beim] [Lesen] vergisst sie die Zeit.\nHeute liest sie [etwas] [Spannendes].\nDann geht sie [zum] [Turnen].",
+     "art": "rahmen",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
+    },
+    {
+     "anw": "Groß oder klein? Setze das Wort in Klammern richtig ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Tom will heute [schwimmen] (SCHWIMMEN).\nZum [Schwimmen] (SCHWIMMEN) nimmt er eine Brille mit.\nOma erzählt etwas [Neues] (NEUES).\nIhr Fahrrad ist [neu] (NEU).\nDas [laute] (LAUTE) Bellen stört uns.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      4,
+      2,
+      3,
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Kim sagt: „Nach **das** schreibe ich das nächste Wort immer groß.“ Stimmt das? Finde ein Gegenbeispiel und erkläre.",
+     "loesung": "Nein. In „das laute Bellen“ schreibe ich laute klein. Es beschreibt Bellen. Das Signalwort das gehört zu Bellen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

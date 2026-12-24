@@ -1,0 +1,215 @@
+{
+ "thema": "deutsch/s-laute",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Vor dem t: Die Grundform zeigt s, ss oder ß",
+   "kurz": "Verbformen wie liest, küsst und gießt über die Grundform richtig schreiben und reist von reißt unterscheiden.",
+   "s": {
+    "titel": "Frag die Grundform!",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Verben mit t am Ende",
+     "text": "Vor dem **t** klingen s, ss und ß gleich.\nFrag die **Grundform**: er lie**s**t – le**s**en.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Grundform",
+       "Lücke",
+       "Verbform"
+      ],
+      [
+       "küssen",
+       "er kü___t",
+       "er [küsst]"
+      ],
+      [
+       "gießen",
+       "er gie___t",
+       "er [gießt]"
+      ],
+      [
+       "niesen",
+       "er nie___t",
+       "er [niest]"
+      ],
+      [
+       "beißen",
+       "er bei___t",
+       "er [beißt]"
+      ],
+      [
+       "lassen",
+       "er lä___t",
+       "er [lässt]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibe die Verbform richtig auf. Die Grundform hilft dir.",
+     "niveau": 1
+    },
+    {
+     "zellen": [
+      [
+       "Satz",
+       "Grundform",
+       "Verbform"
+      ],
+      [
+       "Mia i___t ein Eis.",
+       "[essen]",
+       "[isst]"
+      ],
+      [
+       "Opa grü___t den Bäcker.",
+       "[grüßen]",
+       "[grüßt]"
+      ],
+      [
+       "Der Zug ra___t vorbei.",
+       "[rasen]",
+       "[rast]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "70, 45, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Finde die Grundform. Schreibe dann die Verbform richtig.",
+     "niveau": 2
+    },
+    {
+     "anw": "**er reist** und **er reißt** klingen gleich.\nSchreibe zu jeder Form einen Satz. Warum brauchst du hier die Grundform?",
+     "loesung": "Zum Beispiel: Er reist ans Meer. Er reißt ein Blatt ab.\nDie Grundformen reisen und reißen bedeuten Verschiedenes.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Bus, bis, Zeugnis: kurz gesprochen und nur ein s",
+   "kurz": "Wörter mit einfachem s trotz kurzem Vokal üben, Mehrzahl mit ss bilden und eine zu einfache Regel verbessern.",
+   "s": {
+    "titel": "Kurz und trotzdem nur ein s",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Kurz gesprochen, aber nur ein s",
+     "text": "**bis, das, was, Bus** und die Endung **-nis** haben ein s.\nKommt eine Silbe dazu, steht **ss**: die Zeugni**ss**e.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Einzahl",
+       "Mehrzahl"
+      ],
+      [
+       "das Zeugnis",
+       "die [Zeugnisse]"
+      ],
+      [
+       "das Ergebnis",
+       "die [Ergebnisse]"
+      ],
+      [
+       "das Geheimnis",
+       "die [Geheimnisse]"
+      ],
+      [
+       "das Erlebnis",
+       "die [Erlebnisse]"
+      ],
+      [
+       "der Bus",
+       "die [Busse]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Bilde die Mehrzahl.",
+     "niveau": 1
+    },
+    {
+     "anw": "Setze s oder ss ein.",
+     "text": "Der Bu[s] fährt bi[s] zur Schule. Zwei Bu[ss]e warten schon.\nWa[s] steht im Zeugni[s]? In beiden Zeugni[ss]en steht viel Lob.\nDa[s] Geheimni[s] darf niemand wi[ss]en.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      5,
+      3,
+      0,
+      4,
+      8,
+      2,
+      6,
+      1,
+      7
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "niveau": 2,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Tom sagt: **„Nach kurzem Selbstlaut schreibt man immer ss.“**\nFinde zwei Wörter, die dagegen sprechen. Schreibe eine bessere Regel.",
+     "loesung": "Zum Beispiel: bis, was.\nMeist steht ss. Manche kleine Wörter und Wörter auf -nis haben nur ein s.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

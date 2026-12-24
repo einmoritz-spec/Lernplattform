@@ -1,0 +1,137 @@
+{
+ "thema": "mathe/roemische-zahlen",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Jahreszahlen an alten Häusern lesen",
+   "kurz": "Römische Jahreszahlen in Teile zerlegen, ordnen und erklären, was unsere Stellenschreibweise anders macht.",
+   "s": {
+    "titel": "Römische Jahreszahlen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Zeichen",
+     "text": "I = 1 · V = 5 · X = 10 · L = 50 · C = 100 · D = 500 · M = 1000\nKleines Zeichen vor großem wird abgezogen: IV = 4, XL = 40, CM = 900.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Alte Häuser zeigen oft ihr Baujahr. Rechne jeden Teil aus und dann das Jahr.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Baujahr",
+       "Tausender",
+       "Hunderter",
+       "Zehner",
+       "Einer",
+       "Jahr"
+      ],
+      [
+       "MDCCXII",
+       "M = 1000",
+       "DCC = 700",
+       "X = 10",
+       "II = 2",
+       "1712"
+      ],
+      [
+       "MDCLXXV",
+       "M = [1000]",
+       "DC = [600]",
+       "LXX = [70]",
+       "V = [5]",
+       "[1675]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 6,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "34, 30, 30, 30, 26, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Lies die drei Häuser. Ordne sie: Platz 1 ist das älteste.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzYgNDUnIHdpZHRoPSc3MDQnIGhlaWdodD0nMTgwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc2Jz48cGF0aCBkPSdNMSAyMCBMMjggMyBMNTUgMjAgWicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxyZWN0IHg9JzQnIHk9JzIwJyB3aWR0aD0nNDgnIGhlaWdodD0nMjQnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48cmVjdCB4PSc2JyB5PScyMycgd2lkdGg9JzQ0JyBoZWlnaHQ9JzknIHJ4PScwJyBmaWxsPScjZWVlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcvPjx0ZXh0IHg9JzI4JyB5PScyOS44JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+TURDQ0NYQzwvdGV4dD48cmVjdCB4PScyMycgeT0nMzUnIHdpZHRoPScxMCcgaGVpZ2h0PSc5JyByeD0nMCcgZmlsbD0nI2NjYycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjQnLz48dGV4dCB4PScyOCcgeT0nMTQnIGZvbnQtc2l6ZT0nNycgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5BPC90ZXh0PjxwYXRoIGQ9J002MSAyMCBMODggMyBMMTE1IDIwIFonIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PSc2NCcgeT0nMjAnIHdpZHRoPSc0OCcgaGVpZ2h0PScyNCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicvPjxyZWN0IHg9JzY2JyB5PScyMycgd2lkdGg9JzQ0JyBoZWlnaHQ9JzknIHJ4PScwJyBmaWxsPScjZWVlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcvPjx0ZXh0IHg9Jzg4JyB5PScyOS44JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+TUNNSVY8L3RleHQ+PHJlY3QgeD0nODMnIHk9JzM1JyB3aWR0aD0nMTAnIGhlaWdodD0nOScgcng9JzAnIGZpbGw9JyNjY2MnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC40Jy8+PHRleHQgeD0nODgnIHk9JzE0JyBmb250LXNpemU9JzcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QjwvdGV4dD48cGF0aCBkPSdNMTIxIDIwIEwxNDggMyBMMTc1IDIwIFonIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PScxMjQnIHk9JzIwJyB3aWR0aD0nNDgnIGhlaWdodD0nMjQnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48cmVjdCB4PScxMjYnIHk9JzIzJyB3aWR0aD0nNDQnIGhlaWdodD0nOScgcng9JzAnIGZpbGw9JyNlZWUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC40Jy8+PHRleHQgeD0nMTQ4JyB5PScyOS44JyBmb250LXNpemU9JzUuMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5NRENDQ1hMVklJSTwvdGV4dD48cmVjdCB4PScxNDMnIHk9JzM1JyB3aWR0aD0nMTAnIGhlaWdodD0nOScgcng9JzAnIGZpbGw9JyNjY2MnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC40Jy8+PHRleHQgeD0nMTQ4JyB5PScxNCcgZm9udC1zaXplPSc3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkM8L3RleHQ+PC9zdmc+",
+     "ratio": 0.2557,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 176,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Haus",
+       "unsere Jahreszahl",
+       "Platz"
+      ],
+      [
+       "A",
+       "[1890]",
+       "[2]"
+      ],
+      [
+       "B",
+       "[1904]",
+       "[3]"
+      ],
+      [
+       "C",
+       "[1848]",
+       "[1]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 90, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "1888 heißt MDCCCLXXXVIII, aber 2000 heißt nur MM. Warum ist die kleinere Zahl viel länger? Erkläre auch, was jede 8 in 1888 wert ist.",
+     "loesung": "Die Römer zählen Zeichen zusammen. Bei uns zählt die Stelle: Die 8 ist 800, 80 oder 8 wert.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

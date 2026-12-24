@@ -1,0 +1,253 @@
+{
+ "thema": "deutsch/vorlesen",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Froh, traurig oder wütend? Mit der Stimme lesen",
+   "kurz": "Sätze mit passender Stimme vorlesen und überlegen, warum zwei Kinder dieselbe Nachricht anders lesen.",
+   "s": {
+    "titel": "Mit welcher Stimme?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Lies. Welches Gesicht passt? Kreuze an.\nLies den Satz dann so vor.",
+     "text": "Hurra, ich darf mit!\n+ [Bild 1]\n- [Bild 2]\n- [Bild 3]\nMein Ball ist weg.\n- [Bild 1]\n+ [Bild 2]\n- [Bild 3]\nLass das sein!\n- [Bild 2]\n- [Bild 1]\n+ [Bild 3]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDIiLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjQyIiByPSI0IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNjUiIGN5PSI0MiIgcj0iNCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0zMCA2MlE1MCA4MiA3MCA2MiIvPjwvc3ZnPg==",
+       "ratio": 1
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDIiLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjQyIiByPSI0IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNjUiIGN5PSI0MiIgcj0iNCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0zMiA3MlE1MCA1NCA2OCA3MiIvPjxwYXRoIGQ9Ik0zMyA1MXEtNSA4IDAgOXE1LTEgMC05WiIgZmlsbD0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48L3N2Zz4=",
+       "ratio": 1
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDIiLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjQyIiByPSI0IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNjUiIGN5PSI0MiIgcj0iNCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0zNCA2OEg2NiIvPjxwYXRoIGQ9Ik0yNiAyOEw0NCAzNk03NCAyOEw1NiAzNiIvPjwvc3ZnPg==",
+       "ratio": 1
+      }
+     ],
+     "bh": 10,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Sage **Oma kommt** so wie jedes Gesicht.\nDein Partner rät. Richtig? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTQ0IiB3aWR0aD0iMjQwMCIgaGVpZ2h0PSI1NzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwIDApIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MiIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iNDIiIHI9IjQiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI2NSIgY3k9IjQyIiByPSI0IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTMyIDcyUTUwIDU0IDY4IDcyIi8+PHBhdGggZD0iTTMzIDUxcS01IDggMCA5cTUtMSAwLTlaIiBmaWxsPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjwvZz48cmVjdCB4PSI3NSIgeT0iMTA4IiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjUwIDApIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MiIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iNDIiIHI9IjQiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI2NSIgY3k9IjQyIiByPSI0IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTMwIDYyUTUwIDgyIDcwIDYyIi8+PC9nPjxyZWN0IHg9IjI4NSIgeT0iMTA4IiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDYwIDApIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MiIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iNDIiIHI9IjQiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI2NSIgY3k9IjQyIiByPSI0IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTM0IDY4SDY2Ii8+PHBhdGggZD0iTTI2IDI4TDQ0IDM2TTc0IDI4TDU2IDM2Ii8+PC9nPjxyZWN0IHg9IjQ5NSIgeT0iMTA4IiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI0Ii8+PC9zdmc+",
+     "ratio": 0.24,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "**Der Schnee ist weg.**\nTim ist froh. Mia ist traurig.\nMale, warum. Erzähle.",
+     "loesung": "Zum Beispiel: Tim kann wieder Rad fahren. Mia wollte rodeln.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 30,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Tim ist froh.\nMia ist traurig.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Pause am Punkt, nicht am Zeilenende",
+   "kurz": "Satzenden markieren, über das Zeilenende hinweg lesen und Sätze so aufschreiben, dass man sie leichter liest.",
+   "s": {
+    "titel": "Stopp nur am Punkt!",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Mache nach jedem Punkt einen Strich. Nur dort machst du beim Vorlesen eine Pause.",
+     "text": "Am Morgen geht Ben\nin den [Garten.] Dort sitzt\nein kleiner Igel unter\ndem [Busch.]",
+     "art": "trennen",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "niveau": 1,
+     "typ": "markieren"
+    },
+    {
+     "anw": "Wo musst du am Ende der Zeile ohne Pause weiterlesen? Kreise dort das letzte Wort ein. Lies dann vor.",
+     "text": "Lea sucht [ihren]\nroten Schuh. Er [liegt]\nnicht im Flur. Unter [dem]\nBett findet sie ihn.",
+     "art": "kreis",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "niveau": 2,
+     "typ": "markieren"
+    },
+    {
+     "anw": "Tom stolpert hier oft. Schreibe die Sätze neu, sodass er leichter lesen kann.\n**Im Stall steht ein**\n**Pferd. Es frisst das**\n**frische Heu.**",
+     "loesung": "Im Stall steht ein Pferd.\nEs frisst das frische Heu.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Ein Wort betonen, den Sinn ändern",
+   "kurz": "Sätze verschieden betonen, das betonte Wort aus der Frage ableiten und selbst Fragen dazu erfinden.",
+   "s": {
+    "titel": "Welches Wort betonst du?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Lies laut und betone das GROSSE Wort. Verbinde mit dem, was du meinst.",
+     "text": "ICH habe den Ball nicht genommen. = Das war jemand anderes.\nIch habe den BALL nicht genommen. = Ich habe etwas anderes.\nIch habe den Ball NICHT genommen. = Nein, ganz sicher nicht!\nIch habe den Ball nicht GENOMMEN. = Ich habe ihn nur angeschaut.",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "niveau": 1,
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Welches Wort betonst du in der Antwort? Unterstreiche es.",
+     "text": "Wer kommt am Freitag? [Oma] kommt am Freitag.\nWann kommt Oma? Oma kommt am [Freitag].\nWas macht Oma am Freitag? Oma [kommt] am Freitag.",
+     "art": "unter",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "niveau": 2,
+     "typ": "markieren"
+    },
+    {
+     "anw": "**Opa bäckt heute Kuchen.**\nSchreibe zwei Fragen, auf die dieser Satz antwortet. Du sollst jedes Mal ein anderes Wort betonen. Schreibe das Wort dazu.",
+     "loesung": "Zum Beispiel: Wer bäckt heute Kuchen? (Opa)\nWas bäckt Opa heute? (Kuchen)",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Regie für die Stimme: Lesetheater vorbereiten",
+   "kurz": "Regiewörter eintragen, aus einem Erzählsatz Sprechzeilen machen und eine Äußerung zweimal deuten.",
+   "s": {
+    "titel": "Regie für die Stimme",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Regiewörter",
+     "text": "ruhig · laut · genervt · streng · erschrocken · fröhlich",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Wer?",
+       "Wie?",
+       "Das wird gesprochen."
+      ],
+      [
+       "Erzähler",
+       "[ruhig]",
+       "Jonas sitzt im Baumhaus und liest."
+      ],
+      [
+       "Mutter",
+       "[laut]",
+       "„Jonas, das Essen ist fertig!“"
+      ],
+      [
+       "Jonas",
+       "[genervt]",
+       "„Nur noch eine Seite!“"
+      ],
+      [
+       "Mutter",
+       "[streng]",
+       "„Jetzt sofort!“"
+      ],
+      [
+       "Jonas",
+       "[erschrocken]",
+       "„Hilfe, es regnet in mein Buch!“"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "24, 34, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Wie soll die Figur sprechen? Trage ein Regiewort ein. Oft passen mehrere. Lest dann mit verteilten Rollen.",
+     "niveau": 1
+    },
+    {
+     "anw": "Mache aus dem Erzählsatz zwei Sprechzeilen für das Lesetheater, mit Regiewort.\n**Papa fragte leise, ob Ida schon schläft, und sie sagte verschlafen, sie sei noch wach.**",
+     "loesung": "Papa (leise): „Schläfst du schon?“\nIda (verschlafen): „Nein, ich bin noch wach.“",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "**„Na toll!“** Gib diesem Satz zwei verschiedene Regiewörter. Schreibe jeweils auf, was vorher passiert sein könnte.",
+     "loesung": "Zum Beispiel: fröhlich: Ich habe ein Geschenk bekommen.\ngenervt: Der Bus ist weg.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

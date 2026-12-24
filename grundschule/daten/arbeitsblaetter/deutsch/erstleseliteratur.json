@@ -1,0 +1,147 @@
+{
+ "thema": "deutsch/erstleseliteratur",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Genau lesen: Wo ist die Maus?",
+   "kurz": "Kurze Sätze genau lesen, das passende Bild finden, die Maus malen und aus drei Hinweisen den Ort erschließen.",
+   "s": {
+    "titel": "Die Maus und die Kiste",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Lies genau. **Kreuze** das passende Bild **an**.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Die Maus sitzt auf der Kiste.\n- [Bild 1]\n+ [Bild 2]\n- [Bild 3]\nDie Maus sitzt unter der Kiste.\n+ [Bild 4]\n- [Bild 1]\n- [Bild 2]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMTQ1IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0zNikiPjxyZWN0IHg9IjUwIiB5PSI3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSI3MCIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01MCA5MyBoMTAwIE01MCAxMTcgaDEwMCBNNTggMTQwIHYzMCBNMTQyIDE0MCB2MzAiIC8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTA1IiByPSIyNyIgZmlsbD0iIzU1NSIvPjxwYXRoIGQ9Ik01IDE3MCBoMTkwIi8+PGVsbGlwc2UgY3g9IjI2IiBjeT0iMTU3IiByeD0iMjIiIHJ5PSIxMiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEwIiBjeT0iMTQ0IiByPSI5IiBmaWxsPSIjYmJiIi8+PGNpcmNsZSBjeD0iNiIgY3k9IjE1NSIgcj0iMi41IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTQ4IDE1NyBxMTYgLTIgMTQgLTE4Ii8+PC9nPjwvc3ZnPg==",
+       "ratio": 0.725
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMTQ1IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0zNikiPjxyZWN0IHg9IjUwIiB5PSI3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSI3MCIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01MCA5MyBoMTAwIE01MCAxMTcgaDEwMCBNNTggMTQwIHYzMCBNMTQyIDE0MCB2MzAiIC8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTA1IiByPSIyNyIgZmlsbD0iIzU1NSIvPjxwYXRoIGQ9Ik01IDE3MCBoMTkwIi8+PGVsbGlwc2UgY3g9IjEwMCIgY3k9IjU3IiByeD0iMjIiIHJ5PSIxMiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijg0IiBjeT0iNDQiIHI9IjkiIGZpbGw9IiNiYmIiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjU1IiByPSIyLjUiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMTIyIDU3IHExNiAtMiAxNCAtMTgiLz48L2c+PC9zdmc+",
+       "ratio": 0.725
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMTQ1IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0zNikiPjxyZWN0IHg9IjUwIiB5PSI3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSI3MCIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01MCA5MyBoMTAwIE01MCAxMTcgaDEwMCBNNTggMTQwIHYzMCBNMTQyIDE0MCB2MzAiIC8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTA1IiByPSIyNyIgZmlsbD0iIzU1NSIvPjxwYXRoIGQ9Ik01IDE3MCBoMTkwIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDEwNCkgc2NhbGUoMS4zKSB0cmFuc2xhdGUoLTEwMCAtMTA0KSI+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTA4IiByPSIxMyIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijg5IiBjeT0iOTUiIHI9IjgiIGZpbGw9IiNjY2MiLz48Y2lyY2xlIGN4PSIxMTEiIGN5PSI5NSIgcj0iOCIgZmlsbD0iI2NjYyIvPjxjaXJjbGUgY3g9Ijk1IiBjeT0iMTA2IiByPSIyLjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxMDUiIGN5PSIxMDYiIHI9IjIuNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjExNCIgcj0iMyIgZmlsbD0iIzIyMiIvPjwvZz48L2c+PC9zdmc+",
+       "ratio": 0.725
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMTQ1IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0zNikiPjxyZWN0IHg9IjUwIiB5PSI3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSI3MCIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01MCA5MyBoMTAwIE01MCAxMTcgaDEwMCBNNTggMTQwIHYzMCBNMTQyIDE0MCB2MzAiIC8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTA1IiByPSIyNyIgZmlsbD0iIzU1NSIvPjxwYXRoIGQ9Ik01IDE3MCBoMTkwIi8+PGVsbGlwc2UgY3g9Ijk2IiBjeT0iMTU1IiByeD0iMjIiIHJ5PSIxMiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iMTQyIiByPSI5IiBmaWxsPSIjYmJiIi8+PGNpcmNsZSBjeD0iNzYiIGN5PSIxNTMiIHI9IjIuNSIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0xMTggMTU1IHExNiAtMiAxNCAtMTgiLz48L2c+PC9zdmc+",
+       "ratio": 0.725
+      }
+     ],
+     "bh": 19,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Lies. **Male** die Maus richtig.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjMyIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIzMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjE1MCIgcng9IjEwIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAuMCAtMjYpIj48cmVjdCB4PSI1MCIgeT0iNzAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNzAiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNTAgOTMgaDEwMCBNNTAgMTE3IGgxMDAgTTU4IDE0MCB2MzAgTTE0MiAxNDAgdjMwIiAvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwNSIgcj0iMjciIGZpbGw9IiM1NTUiLz48cGF0aCBkPSJNNSAxNzAgaDE5MCIvPjwvZz48cmVjdCB4PSIzMDUiIHk9IjUiIHdpZHRoPSIyOTAiIGhlaWdodD0iMTUwIiByeD0iMTAiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNTAuMCAtMjYpIj48cmVjdCB4PSI1MCIgeT0iNzAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNzAiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNTAgOTMgaDEwMCBNNTAgMTE3IGgxMDAgTTU4IDE0MCB2MzAgTTE0MiAxNDAgdjMwIiAvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwNSIgcj0iMjciIGZpbGw9IiM1NTUiLz48cGF0aCBkPSJNNSAxNzAgaDE5MCIvPjwvZz48dGV4dCB4PSIxNTAiIHk9IjE4OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkRpZSBNYXVzIGlzdDwvdGV4dD48dGV4dCB4PSIxNTAiIHk9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPmluIGRlciBLaXN0ZS48L3RleHQ+PHRleHQgeD0iNDUwIiB5PSIxODgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5EaWUgTWF1cyBpc3Q8L3RleHQ+PHRleHQgeD0iNDUwIiB5PSIyMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5uZWJlbiBkZXIgS2lzdGUuPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.3867,
+     "breite": 74,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjMyIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIzMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjE1MCIgcng9IjEwIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAuMCAtMjYpIj48cmVjdCB4PSI1MCIgeT0iNzAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNzAiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNTAgOTMgaDEwMCBNNTAgMTE3IGgxMDAgTTU4IDE0MCB2MzAgTTE0MiAxNDAgdjMwIiAvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwNSIgcj0iMjciIGZpbGw9IiM1NTUiLz48cGF0aCBkPSJNNSAxNzAgaDE5MCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCAxMDQpIHNjYWxlKDEuMykgdHJhbnNsYXRlKC0xMDAgLTEwNCkiPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwOCIgcj0iMTMiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4OSIgY3k9Ijk1IiByPSI4IiBmaWxsPSIjY2NjIi8+PGNpcmNsZSBjeD0iMTExIiBjeT0iOTUiIHI9IjgiIGZpbGw9IiNjY2MiLz48Y2lyY2xlIGN4PSI5NSIgY3k9IjEwNiIgcj0iMi41IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMTA1IiBjeT0iMTA2IiByPSIyLjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMTQiIHI9IjMiIGZpbGw9IiMyMjIiLz48L2c+PC9nPjxyZWN0IHg9IjMwNSIgeT0iNSIgd2lkdGg9IjI5MCIgaGVpZ2h0PSIxNTAiIHJ4PSIxMCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM1MC4wIC0yNikiPjxyZWN0IHg9IjUwIiB5PSI3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSI3MCIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01MCA5MyBoMTAwIE01MCAxMTcgaDEwMCBNNTggMTQwIHYzMCBNMTQyIDE0MCB2MzAiIC8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTA1IiByPSIyNyIgZmlsbD0iIzU1NSIvPjxwYXRoIGQ9Ik01IDE3MCBoMTkwIi8+PGVsbGlwc2UgY3g9IjI2IiBjeT0iMTU3IiByeD0iMjIiIHJ5PSIxMiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEwIiBjeT0iMTQ0IiByPSI5IiBmaWxsPSIjYmJiIi8+PGNpcmNsZSBjeD0iNiIgY3k9IjE1NSIgcj0iMi41IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTQ4IDE1NyBxMTYgLTIgMTQgLTE4Ii8+PC9nPjx0ZXh0IHg9IjE1MCIgeT0iMTg4IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+RGllIE1hdXMgaXN0PC90ZXh0Pjx0ZXh0IHg9IjE1MCIgeT0iMjIwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+aW4gZGVyIEtpc3RlLjwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjE4OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkRpZSBNYXVzIGlzdDwvdGV4dD48dGV4dCB4PSI0NTAiIHk9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPm5lYmVuIGRlciBLaXN0ZS48L3RleHQ+PC9zdmc+",
+       "ratio": 0.3867
+      }
+     ]
+    },
+    {
+     "anw": "Rätsel: Die Maus ist **nicht in** der Kiste. Sie ist **nicht neben** der Kiste. Sie ist **nicht unter** der Kiste.\n**Male** die Maus.",
+     "loesung": "Auf der Kiste. Auch „hinter der Kiste“ ist richtig.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTYwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjE1MCIgcng9IjEwIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAuMCAtMjYpIj48cmVjdCB4PSI1MCIgeT0iNzAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNzAiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNTAgOTMgaDEwMCBNNTAgMTE3IGgxMDAgTTU4IDE0MCB2MzAgTTE0MiAxNDAgdjMwIiAvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwNSIgcj0iMjciIGZpbGw9IiM1NTUiLz48cGF0aCBkPSJNNSAxNzAgaDE5MCIvPjwvZz48L3N2Zz4=",
+     "ratio": 0.5333,
+     "breite": 34,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTYwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjE1MCIgcng9IjEwIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAuMCAtMjYpIj48cmVjdCB4PSI1MCIgeT0iNzAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNzAiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNTAgOTMgaDEwMCBNNTAgMTE3IGgxMDAgTTU4IDE0MCB2MzAgTTE0MiAxNDAgdjMwIiAvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwNSIgcj0iMjciIGZpbGw9IiM1NTUiLz48cGF0aCBkPSJNNSAxNzAgaDE5MCIvPjxlbGxpcHNlIGN4PSIxMDAiIGN5PSI1NyIgcng9IjIyIiByeT0iMTIiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4NCIgY3k9IjQ0IiByPSI5IiBmaWxsPSIjYmJiIi8+PGNpcmNsZSBjeD0iODAiIGN5PSI1NSIgcj0iMi41IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTEyMiA1NyBxMTYgLTIgMTQgLTE4Ii8+PC9nPjwvc3ZnPg==",
+       "ratio": 0.5333
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Eine Geschichte mit Muster weiterschreiben",
+   "kurz": "Wiederkehrende Sätze finden, eine neue Strophe nach dem Muster bauen und ein Ende erfinden, das das Muster bricht.",
+   "s": {
+    "titel": "Der Bär sucht ein Bett",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Der Bär ist müde.\nEr sucht ein Bett.\n\nDer Bär fragt die Maus.\n„Passe ich in dein Bett?“\n„Nein, nein, viel zu klein!“\n\nDer Bär fragt den Hund.\n„Passe ich in dein Bett?“\n„Nein, nein, viel zu klein!“",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "**Unterstreiche** alle Sätze, die wiederkommen.",
+     "loesung": "„Passe ich in dein Bett?“ und „Nein, nein, viel zu klein!“",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Der Bär fragt noch ein Tier. Schreibe die nächsten drei Zeilen.",
+     "loesung": "Der Bär fragt die Katze.\n„Passe ich in dein Bett?“\n„Nein, nein, viel zu klein!“",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Jetzt ein Ende, bei dem etwas **anders** ist. Schreibe es auf.",
+     "loesung": "Zum Beispiel: Die Kuh sagt: „Ja, ich habe Stroh für uns beide.“ Der Bär schläft ein.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

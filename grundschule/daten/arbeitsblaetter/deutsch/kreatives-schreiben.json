@@ -1,0 +1,193 @@
+{
+ "thema": "deutsch/kreatives-schreiben",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Elfchen: elf Wörter, fünf Zeilen",
+   "kurz": "Den Bauplan eines Elfchens zählen, ein eigenes schreiben und ein fehlerhaftes richtigstellen.",
+   "s": {
+    "titel": "Elfchen: elf Wörter, fünf Zeilen",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Wie viele Wörter sind es? Schreibe die Zahl.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "bf": 0.42
+    },
+    {
+     "anw": "Schreibe ein eigenes Elfchen mit diesem Bauplan.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "bf": 0.58
+    },
+    {
+     "zellen": [
+      [
+       "kalt",
+       "[1]"
+      ],
+      [
+       "der Schnee",
+       "[2]"
+      ],
+      [
+       "er fällt leise",
+       "[3]"
+      ],
+      [
+       "ich fange eine Flocke",
+       "[4]"
+      ],
+      [
+       "Winter",
+       "[1]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 12",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "bf": 0.42
+    },
+    {
+     "zellen": [
+      [
+       "1 wie?",
+       ""
+      ],
+      [
+       "2 wer? was?",
+       ""
+      ],
+      [
+       "3 was passiert?",
+       ""
+      ],
+      [
+       "4 noch mehr",
+       ""
+      ],
+      [
+       "1 Schluss",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "41, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "bf": 0.58
+    },
+    {
+     "anw": "Mia schreibt dieses Elfchen:\ngrün / der Frosch im Teich / er hüpft / ich sehe ihn an / Sprung\nWelche Zeilen passen nicht? Schreibe das Elfchen richtig auf.",
+     "loesung": "Zeile 2 und 3 passen nicht. Richtig ist zum Beispiel:\ngrün / der Frosch / hüpft im Teich / ich sehe ihn an / Sprung",
+     "niveau": 3,
+     "z": 5,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Ein Schneeball aus Wörtern",
+   "kurz": "Wörter zählen und ordnen, einen eigenen Schneeball schreiben und ihn sinnvoll schmelzen lassen.",
+   "s": {
+    "titel": "Ein Schneeball aus Wörtern",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Beim Schneeball hat jede Zeile **ein Wort mehr** als die davor.\nNummeriere die Zeilen von 1 bis 5.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "[4]",
+       "an meinem roten Schal"
+      ],
+      [
+       "[2]",
+       "kalter Wind"
+      ],
+      [
+       "[5]",
+       "und ich halte ihn fest"
+      ],
+      [
+       "[1]",
+       "Wind"
+      ],
+      [
+       "[3]",
+       "er zerrt wild"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "14, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe einen eigenen Schneeball mit fünf Zeilen.\nÜberschrift: ______________________",
+     "loesung": "Zum Beispiel (Überschrift: Regenpfütze):\nBlau / nasse Stiefel / ich springe los /\nes spritzt bis oben / meine Hose ist ganz nass",
+     "niveau": 2,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Der Schneeball schmilzt. Kürze „und ich halte ihn fest“\nauf 4, 3, 2 und 1 Wort. Jede Zeile soll Sinn haben.\nWarum behältst du zuletzt gerade dieses Wort?",
+     "loesung": "Zum Beispiel: ich halte ihn fest / ich halte ihn / ich halte / fest\n„fest“ zeigt: Ich lasse den Schal nicht los.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

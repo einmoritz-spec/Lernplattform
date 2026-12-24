@@ -1,0 +1,244 @@
+{
+ "thema": "deutsch/literarisches-lernen",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Wie geht es Mia?",
+   "kurz": "Einer vorgelesenen Geschichte zuhören, Mias Gefühle erkennen und ihr Handeln erklären.",
+   "s": {
+    "titel": "Mia wartet",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Mia wartet am Fenster auf Opa.\nSie hat ihm ein Bild gemalt.\nMama sagt: „Opa kommt erst morgen.“\nMia legt das Bild unter ihr Kissen.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Wie fühlt sich Mia? Kreuze an.",
+     "text": "Am Fenster\n+ [Bild 1]\n- [Bild 2]\n- [Bild 3]\nNach Mamas Satz\n- [Bild 1]\n+ [Bild 2]\n- [Bild 3]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+PGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iNDAiIGN5PSI0OCIgcj0iNyIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNDgiIHI9IjciIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMzQgNzYgUTYwIDEwNCA4NiA3NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==",
+       "ratio": 1
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+PGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iNDAiIGN5PSI0OCIgcj0iNyIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNDgiIHI9IjciIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMzYgNjIgcS03IDEyIDAgMTUgcTcgLTMgMCAtMTV6IiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0zNiA5MiBRNjAgNjggODQgOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+       "ratio": 1
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+PGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iNDAiIGN5PSI0OCIgcj0iNyIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNDgiIHI9IjciIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMjYgMzAgTDUyIDQyIE05NCAzMCBMNjggNDIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzggODggUTYwIDc4IDgyIDg4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+",
+       "ratio": 1
+      }
+     ],
+     "bh": 19,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Was denkt Mia nach Mamas Satz? Schreibe.",
+     "loesung": "Zum Beispiel: Schade! Ich vermisse Opa.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "1",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum legt Mia das Bild unter ihr Kissen? Schreibe.",
+     "loesung": "Zum Beispiel: Sie will es für Opa gut aufheben.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Warum brennt das Licht?",
+   "kurz": "Hinweise aus verschiedenen Zeilen verbinden und herausfinden, was der Text nicht sagt.",
+   "s": {
+    "titel": "Das Licht von Herrn Kranz",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Herr Kranz wohnt neben uns.\nSeit Montag brennt abends die Lampe an seiner Haustür.\nEr lässt sie die ganze Nacht an.\nAuf der Stufe steht eine Schale mit Futter.\nAm Morgen ist die Schale noch voll.\nHerr Kranz schüttet das Futter weg und füllt neues ein.\nAm Zaun hängt ein Zettel mit einer gezeichneten Katze.\nHeute frage ich Mama, ob unsere Lampe auch anbleiben darf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": true,
+     "typ": "text"
+    },
+    {
+     "anw": "Suche die Stellen. Schreibe die Zeilennummern auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Was ist da?",
+       "Zeile"
+      ],
+      [
+       "Die Lampe brennt die ganze Nacht.",
+       "3"
+      ],
+      [
+       "Niemand hat das Futter gefressen.",
+       "[5]"
+      ],
+      [
+       "Auf einem Zettel ist ein Tier.",
+       "[7]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 30",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum lässt Herr Kranz die Lampe an? Erkläre mit zwei Stellen.",
+     "loesung": "Zum Beispiel: Seine Katze ist weg. Sie soll nach Hause finden. Am Zaun hängt ein Zettel mit einer Katze.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum will das Kind die eigene Lampe auch anlassen? Der Text sagt es nicht. Erkläre, was das Kind damit zeigt.",
+     "loesung": "Zum Beispiel: Das Kind hat die Sorge verstanden. Es will helfen. Die Katze soll noch ein Licht finden.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Ist das ein Märchen?",
+   "kurz": "Textanfänge mit bekannten Märchen vergleichen und einen Zweifelsfall begründet einordnen.",
+   "s": {
+    "titel": "Ist das ein Märchen?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "A",
+     "text": "Es war einmal ein armer Müller, der hatte drei Söhne. Dem Jüngsten hinterließ er nur eine alte Flöte. „Spiele sie dreimal“, sagte der Vater, „dann wird dir geholfen.“",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "B",
+     "text": "Am Dienstag um 8 Uhr begann in Erfurt die Reparatur der Brücke. Die Arbeiten dauern drei Wochen. Busse fahren eine Umleitung.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "C",
+     "text": "Es war einmal eine Königin, die wohnte im siebten Stock. Jeden Abend fragte sie ihr Handy: „Wer ist die Klügste im ganzen Haus?“",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Denke an ein Märchen, das du kennst. Unterstreiche in A alles, was dich daran erinnert.",
+     "loesung": "Zum Beispiel: Es war einmal, drei Söhne, dreimal.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum ist B kein Märchen? Nenne zwei Unterschiede zu A.",
+     "loesung": "Zum Beispiel: B nennt Tag und Ort. B hat keinen Zauber.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ist C ein Märchen? Nenne, was dafür und was dagegen spricht. Entscheide dann.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das spricht dafür.",
+       "Das spricht dagegen."
+      ],
+      [
+       "[Es war einmal, eine Königin, eine Frage wie in Schneewittchen]",
+       "[siebter Stock und Handy, das gibt es heute]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 14,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "Meine Entscheidung:",
+       "[Ein neues Märchen, das heute spielt.]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}
