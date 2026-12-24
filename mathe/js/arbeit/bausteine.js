@@ -30,8 +30,9 @@ export const TYPEN = {
   wahrfalsch: 'Wahr oder falsch', fehler: 'Fehler finden', zuordnen: 'Zuordnen', begruenden: 'Begründen', beispiel: 'Beispiel angeben', bewerten: 'Bewerten',
 };
 
-const kurzId = (themen, n, teile = {}) => `K:${themen.map((t) => (teile[t] ? `${t}@${teile[t].join('.')}` : t)).join('+')}:${n}`;
-export const istKurz = (id) => id.startsWith('K:');
+// „K2“: ohne doppelte Fragen. Alte Links mit „K“ werden weiter genauso erzeugt wie früher.
+const kurzId = (themen, n, teile = {}) => `K2:${themen.map((t) => (teile[t] ? `${t}@${teile[t].join('.')}` : t)).join('+')}:${n}`;
+export const istKurz = (id) => /^K2?:/.test(id);
 export function lieseKurzId(id) {
   const [, t, n] = id.split(':');
   const teile = {};
@@ -86,7 +87,10 @@ async function kurzVersuch(id, samen, orig) {
   const teile = [];
   const gemerkt = new Set();
   const gesehen = new Set();
-  for (let k = 0; k < n; k++) {
+  const neu = id.startsWith('K2:');
+  const merkmal = (s) => (neu ? JSON.stringify([s.frage, (s.eingabe.optionen || []).map((o) => o.text).sort(), (s.eingabe.reihen || []).map((r) => r.label), (s.eingabe.felder || []).map((f) => f.label)]) : s.frage);
+  // neu: bei kleinem Vorrat länger suchen statt eine Frage zweimal zu stellen
+  for (let k = 0; k < (neu ? n * 4 : n) && teile.length < n; k++) {
     let wahl;
     mitSamen((samen + k * 7919) >>> 0, () => { wahl = pool[Math.floor(Math.random() * pool.length)]; });
     // möglichst keine Doppelungen
@@ -94,18 +98,23 @@ async function kurzVersuch(id, samen, orig) {
       mitSamen((samen + k * 7919 + z * 104729) >>> 0, () => { wahl = pool[Math.floor(Math.random() * pool.length)]; });
     gemerkt.add(`${wahl[0]}${wahl[1]}`);
     let step = mitSamen((samen + k * 31 + 5) >>> 0, wahl[2]);
-    for (let z = 1; (!step || (gesehen.has(step.frage) && z < 25)) && z < 25; z++) {
+    for (let z = 1; (!step || (gesehen.has(merkmal(step)) && z < 25)) && z < 25; z++) {
       mitSamen((samen + k * 7919 + z * 31337) >>> 0, () => { wahl = pool[Math.floor(Math.random() * pool.length)]; });
       step = mitSamen((samen + k * 31 + z * 17) >>> 0, wahl[2]);
     }
-    if (!step) continue;
-    gesehen.add(step.frage);
+    if (!step || (neu && gesehen.has(merkmal(step)))) continue;
+    gesehen.add(merkmal(step));
     step.id = `k${k}`;
-    teile.push({ step, p: 1, afb: 1, ctx: { antworten: {}, nr: 0, tipps: 0 } });
+    teile.push({ step, p: 1, afb: 1, thema: wahl[0], ctx: { antworten: {}, nr: 0, tipps: 0 } });
   }
   if (!teile.length) throw new Error('Keine Kurzaufgaben');
   return { id, typ: 'kurz', samen: orig, titel: 'Kurzaufgaben', text: 'Löse die Aufgaben ohne Taschenrechner.', tex: null, aufgabe: null, teile, pt: teile.length, thema: themen[0], trainer: null };
 }
+
+// Bei diesen Trainern verrät das Schaubild die gesuchte Lösung: in der Arbeit ohne Bild
+const OHNE_BILD = new Set(['quadratische-gleichungen', 'nullstellen', 'scheitelform', 'parabelgerade']);
+// Nur ein Koordinatensystem ohne Inhalt braucht keinen Platz
+const mitInhalt = (g) => !!g && (!!g.f || ['funktionen', 'punkte', 'flaechen', 'polygone', 'texte', 'boegen'].some((k) => g[k]?.length));
 
 // Baustein → konkrete Aufgabe mit Teilen
 export async function materialisiere(id, samen) {
@@ -122,7 +131,8 @@ export async function materialisiere(id, samen) {
   const typ = b.generisch && b.typ === 'rechnen' && pt >= 8 ? 'komplex' : b.typ;
   return {
     id, typ, samen, titel: b.titel || TYPEN[b.typ], text: aufgabe.text, tex: aufgabe.tex || null,
-    grafik: aufgabe.grafik || null, raum: aufgabe.raum || null, aufgabe, teile,
+    grafik: mitInhalt(aufgabe.grafik) && !OHNE_BILD.has(b.quelle?.trainer) ? aufgabe.grafik : null,
+    balken: aufgabe.balken?.werte?.some((w) => w) ? aufgabe.balken : null, raum: aufgabe.raum || null, aufgabe, teile,
     pt, thema: b.thema, trainer: b.trainer || null, quelle: b.quelle || null,
   };
 }

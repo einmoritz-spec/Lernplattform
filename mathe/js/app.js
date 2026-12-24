@@ -14,12 +14,13 @@ import { ERKLAERUNGEN as ERKL } from './trainer/erklaerungen.js';
 import { sucheIndex, finde } from './suche.js';
 import { touchHinweise } from './ui/tipp-touch.js';
 import { formelKopieren } from './ui/kopieren.js';
+import { pruefeSpeicher, stufeOk, maskiert } from './sicher.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const SPEICHER = 'mathe:v1';
 
 // ---------- Speicher ----------
-const speicher = (() => { try { return JSON.parse(localStorage.getItem(SPEICHER)) || {}; } catch { return {}; } })();
+const speicher = (() => { try { return pruefeSpeicher(JSON.parse(localStorage.getItem(SPEICHER)) || {}); } catch { return {}; } })();
 speicher.klasse ??= 10;
 speicher.fortschritt ??= {};
 speicher.zuletzt ??= [];
@@ -241,7 +242,7 @@ function werkzeugInhalt(e) {
   if (e.art === 'grafik') {
     const f = (e.zustand.funktionen || []).filter((x) => x.term?.trim()).slice(0, 3);
     const rest = (e.zustand.funktionen || []).length - f.length + (e.zustand.punkte || []).length;
-    return f.map((x) => { try { return formel(`${x.name}(x) = ${tex(einlesenSicher(x.term))}`); } catch { return `<code>${x.name}(x) = ${x.term}</code>`; } }).join('') + (rest > 0 ? `<span class="vl-mehr">+${rest}</span>` : '');
+    return f.map((x) => { try { return formel(`${x.name}(x) = ${tex(einlesenSicher(x.term))}`); } catch { return `<code>${maskiert(x.name)}(x) = ${maskiert(x.term)}</code>`; } }).join('') + (rest > 0 ? `<span class="vl-mehr">+${rest}</span>` : '');
   }
   const z = (e.zustand.zeilen || []).filter((x) => x.text?.trim());
   return `<span class="vl-zeilen">${z.slice(0, 4).map((x) => `<code>${x.text.replace(/[<>&]/g, '')}</code>`).join('')}${z.length > 4 ? `<span class="vl-mehr">+${z.length - 4}</span>` : ''}</span>`;
@@ -255,7 +256,7 @@ function verlaufKarte(e) {
     const tx = Array.isArray(e.tex) ? e.tex[0] : e.tex;
     const punkte = (e.reihenfolge || Object.keys(e.schritte || {})).map((sid) => {
       const p = e.schritte[sid]; const k = p.eingabe != null ? (p.fehl?.length || p.tipps || p.erklaert ? 'g' : 'r') : p.aufgedeckt ? 'a' : 'o';
-      return `<i class="p-${k}" title="${p.titel.replace(/"/g, '')}"></i>`;
+      return `<i class="p-${k}" title="${maskiert(p.titel)}"></i>`;
     }).join('');
     return `<a class="vl-karte" href="#/verlauf/${e.eid}" style="--farbe:${mi.b.farbe}">
       <span class="vl-oben"><span class="vl-titel">${mi.titel}</span><span class="vl-stufe s-${e.stufe}">${STUFE[e.stufe]}</span><span class="vl-zeit">${zeitText(e.zeit)}</span></span>
@@ -766,13 +767,13 @@ if (window.LP_ZURUECK) LP_ZURUECK.eltern = () => {
   return '#/';
 };
 function leseRoute() {
-  const teile = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
+  const teile = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
   if (teile[0] === 'b' && bereich(teile[1])) return { seite: 'bereich', bereich: teile[1], jahrgang: teile[2] || jahrgangVon(speicher.klasse) };
   if (teile[0] === 't' && thema(teile[1])) { const t = thema(teile[1]); return { seite: 'thema', id: t.id, bereich: t.bereich, jahrgang: t.jahrgang }; }
   if (teile[0] === 'ueben') {
     const t = alleThemen().find((x) => x.module.some((m) => m.id === teile[1]));
     const mitSamen = /^\d+$/.test(teile[3] || '');
-    return { seite: 'ueben', id: teile[1], stufe: teile[2] || 'mittel', samen: mitSamen ? +teile[3] : null, art: (mitSamen ? teile[4] : teile[3]) || null, bereich: t?.bereich };
+    return { seite: 'ueben', id: teile[1], stufe: stufeOk(teile[2]), samen: mitSamen ? +teile[3] : null, art: (mitSamen ? teile[4] : teile[3]) || null, bereich: t?.bereich };
   }
   if (teile[0] === 'fit') return { seite: 'fit', n: +teile[1] || 1 };
   if (teile[0] === 'spick' && thema(teile[1])) return { seite: 'spick', id: teile[1] };
@@ -854,7 +855,7 @@ function sucheZeigen(q) {
   const ART_NAME = { uebung: 'Übung', thema: 'Thema', werkzeug: 'Werkzeug', bereich: 'Bereich' };
   const zeile = (d) => `<a href="${d.href}"${d.aktion ? ` data-aktion="${d.aktion}"` : ''} class="such-t a-${d.art}" style="--farbe:${d.farbe || '#475569'}">${d.art === 'werkzeug' ? `<span class="such-ic">${icon(d.icon || 'rechner')}</span>` : d.art === 'uebung' ? `<span class="such-ic">${icon('trainer')}</span>` : '<span class="such-ic such-punkt"></span>'}<span class="such-text"><b>${d.titel}</b><span>${d.unter}</span></span><em class="such-art">${ART_NAME[d.art]}</em></a>`;
   $('#sucheErgebnis').innerHTML = (q.trim() ? '' : `<h3 class="such-h">Klasse ${speicher.klasse}</h3>`) + liste.map(zeile).join('')
-    || `<p class="leer">Nichts gefunden zu „${q.replace(/</g, '&lt;')}“.</p>`;
+    || `<p class="leer">Nichts gefunden zu „${maskiert(q)}“.</p>`;
   sucheAuswahl(0);
 }
 function sucheAuswahl(i) {

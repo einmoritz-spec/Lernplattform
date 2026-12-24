@@ -7,7 +7,7 @@ import { nullstellenNumerisch } from '../../core/loesen.js';
 import { dezTex } from '../gemeinsam.js';
 import { polynomGleichung, loeseGleichung, GRUNDMENGEN } from './gleichung.js';
 import { ordinal } from './polygleichung.js';
-import { trigGl, IST_TRIG } from './trig.js';
+import { trigGl, IST_TRIG, NichtPeriodisch } from './trig.js';
 
 
 // ---------- Erkennen ----------
@@ -190,8 +190,8 @@ function loeseNach(f, wert, v, schritte, opt) {
 
 
 // ---------- Abschluss mit Probe ----------
-function fertig(schritte, kand, v, baum, { typ, merk, grund = 'R', probePflicht = false, bedingung = null }) {
-  const env = (x) => ({ [v]: x });
+function fertig(schritte, kand, v, baum, { typ, merk, grund = 'R', probePflicht = false, bedingung = null, grad = false }) {
+  const env = (x) => ({ [v]: x, __grad: grad });
   baum = baum.original || baum;
   const pruefe = (x) => { try { const l = wertZahl(baum.l, env(x)), r = wertZahl(baum.r, env(x)); return { l, r, ok: Number.isFinite(l) && Number.isFinite(r) && fast(l, r) }; } catch { return { l: NaN, r: NaN, ok: false }; } };
   kand = kand.filter((x, i, a) => a.findIndex((y) => fast(y.wert, x.wert)) === i).sort((a, b) => a.wert - b.wert);
@@ -238,7 +238,7 @@ export function loeseTranszendent(baum, opt = {}) {
     // nach dem Umformen bleibt eine gewöhnliche Gleichung (z. B. (√x)² = 9 → x = 9)
     const sch = [...schritte, ...vor.schritte];
     const r = loeseTeil(B.l, B.r, v, opt, sch);
-    if (r.alle) throw new EingabeFehler('Diese Gleichung gilt für alle zulässigen Werte.');
+    if (r.alle) return naeherung(baum.original || baum, v, [schritte[0]], opt);
     return fertig(sch, r.loesungen, v, B, { typ: enthaelt(baum, IST.wurzel) ? 'wurzelgleichung' : 'potenzgleichung', merk: enthaelt(baum, IST.wurzel) ? 'wurzelgl' : 'potenzgl', grund: opt.grund, probePflicht: true, bedingung: 'Die Umformung gilt nur, wo alle Wurzeln definiert sind. Deshalb jeden Wert in die ursprüngliche Gleichung einsetzen:' });
   }
   const HANDLER = { wurzel: wurzelGl, betrag: betragGl, exp: expGl, log: logGl, potenz: potenzGl, trig: trigGl };
@@ -248,7 +248,7 @@ export function loeseTranszendent(baum, opt = {}) {
     try {
       return HANDLER[art](B, v, [...schritte, ...vor.schritte], opt);
     } catch (e) {
-      if (e instanceof NichtUmformbar) continue;
+      if (e instanceof NichtUmformbar || e instanceof NichtPeriodisch) continue;
       if (e instanceof EingabeFehler && art !== 'trig' && !/Division durch 0|zu groß/.test(e.message)) continue;
       throw e;
     }
@@ -353,13 +353,52 @@ function vorbereiten(baum) {
 }
 
 // ---------- Näherung ----------
+// ganze Bereiche, in denen beide Seiten gleich sind (z. B. √(x²) = x für x ≥ 0)
+function gleicheBereiche(baum, v, grad) {
+  const seite = (k, x) => wertZahl(k, { [v]: x, __grad: grad });
+  const art = (x) => { const l = seite(baum.l, x), r = seite(baum.r, x); if (!Number.isFinite(l) || !Number.isFinite(r)) return 0; const d = Math.abs(l - r); return d <= 1e-12 * (Math.abs(l) + Math.abs(r)) ? 2 : d < 1e-9 ? 1 : -1; };
+  const N = 20000, X = (i) => (i - N / 2) / 100;
+  const a = Array.from({ length: N + 1 }, (_, i) => art(X(i)));
+  const definiert = a.filter((w) => w !== 0).length;
+  if (!definiert) return null;
+  const immer = a.every((w) => w === 0 || w > 0);
+  // bei Exponentialtermen täuschen sehr kleine Werte Gleichheit vor: nur echte Identitäten zählen
+  if (!immer && enthaelt(baum, IST.exp)) return null;
+  const nah = (x) => { const q = rationalNah(Math.round(x * 1e6) / 1e6); return q && Math.abs(q.wert - x) < 2e-6 ? { w: q.wert, t: bTex(q) } : { w: x, t: dezTex(x, 4) }; };
+  const bereiche = [];
+  for (let i = 0; i <= N; i++) {
+    if (a[i] !== 2) continue;
+    let j = i;
+    for (;;) {
+      if (j < N && a[j + 1] === 2) { j++; continue; }
+      let k = j + 1; while (k <= N && k <= j + 4 && a[k] === 1) k++;
+      if (k <= N && k > j + 1 && a[k] === 2) { j = k; continue; }
+      break;
+    }
+    if (j - i >= 20) {
+      const rand = (innen, aussen) => {
+        for (let k = 0; k < 60; k++) { const m = (innen + aussen) / 2; if (art(m) > 0) innen = m; else aussen = m; }
+        const g = nah(innen);
+        return { ...g, zu: art(g.w) > 0 };
+      };
+      bereiche.push({ lo: i === 0 ? null : rand(X(i), X(i - 1)), hi: j === N ? null : rand(X(j), X(j + 1)) });
+    }
+    i = j;
+  }
+  return bereiche;
+}
+const bereichTex = (b) => `${b.lo ? `\\left${b.lo.zu ? '[' : ']'}${b.lo.t}` : '\\left]-\\infty'};\\,${b.hi ? `${b.hi.t}\\right${b.hi.zu ? ']' : '['}` : '\\infty\\right['}`;
+
 function naeherung(baum, v, schritte, opt) {
-  const f = (x) => { const l = wertZahl(baum.l, { [v]: x }), r = wertZahl(baum.r, { [v]: x }); return l - r; };
-  let ns = nullstellenNumerisch(f, -100, 100, 200000).filter((x) => echteNullstelle(f, x));
+  const grad = opt.winkel === 'grad';
+  const f = (x) => { const l = wertZahl(baum.l, { [v]: x, __grad: grad }), r = wertZahl(baum.r, { [v]: x, __grad: grad }); return l - r; };
+  const bereiche = gleicheBereiche(baum, v, grad);
+  const drinnen = (x) => (bereiche || []).some((b) => (!b.lo || x >= b.lo.w - 1e-6) && (!b.hi || x <= b.hi.w + 1e-6));
+  let ns = nullstellenNumerisch(f, -100, 100, 200000).filter((x) => !drinnen(x) && echteNullstelle(f, x));
   // Berührstellen: kleine |f| ohne Vorzeichenwechsel
   for (let x = -100; x <= 100; x += 0.01) {
     const a = Math.abs(f(x - 0.01)), b = Math.abs(f(x)), c = Math.abs(f(x + 0.01));
-    if (b < a && b < c && b < 1e-3) {
+    if (b < a && b < c && b < 1e-3 && !drinnen(x)) {
       let lo = x - 0.01, hi = x + 0.01;
       for (let i = 0; i < 80; i++) { const m1 = lo + (hi - lo) / 3, m2 = hi - (hi - lo) / 3; if (Math.abs(f(m1)) < Math.abs(f(m2))) hi = m2; else lo = m1; }
       const m = (lo + hi) / 2;
@@ -369,8 +408,39 @@ function naeherung(baum, v, schritte, opt) {
   ns = ns.filter((x) => Number.isFinite(f(x))).sort((a, b) => a - b);
   if (ns.length > 12) ns = [];
   const kand = ns.map((x) => kandidat(f, x));
+  if (bereiche?.length) {
+    const teile = bereiche.map(bereichTex);
+    const alles = bereiche.length === 1 && !bereiche[0].lo && !bereiche[0].hi;
+    const t = `\\mathbb{L} = ${alles ? '\\mathbb{R}' : teile.join(' \\cup ')}${kand.length ? ` \\cup \\{${kand.map((k) => k.tex).join(';\\ ')}\\}` : ''}`;
+    schritte.push({ titel: 'Gleich in einem ganzen Bereich', zeilen: ['Hier stimmt die Gleichung nicht nur an einzelnen Stellen, sondern für alle Zahlen eines Bereichs. Das liegt zum Beispiel an Regeln wie \\(\\sqrt{a^2} = |a|\\).'], tex: t });
+    return { schritte, typ: 'naeherung', merk: 'naeherung', variable: v, loesungen: [], art: 'unendlich', text: alles ? 'Allgemeingültig' : 'Unendlich viele Lösungen', tex: t, bereiche };
+  }
   schritte.push({ titel: 'Näherungsweise lösen', zeilen: ['Diese Gleichung lässt sich mit Umformungen nicht nach der Variablen auflösen.', 'Mit dem Halbierungsverfahren werden Stellen gesucht, an denen beide Seiten gleich sind (zwischen −100 und 100).'], tex: kand.length ? kand.map((k, i) => `${v}_{${i + 1}} ${k.z ? `= ${k.tex}` : k.tex}`).join(',\\quad ') : '\\text{keine Lösung gefunden}' });
-  return fertig(schritte, kand, v, baum, { typ: 'naeherung', merk: 'naeherung' });
+  return fertig(schritte, kand, v, baum, { typ: 'naeherung', merk: 'naeherung', grund: opt.grund, grad });
+}
+
+// ---------- Zahlen wie √2 in einer sonst gewöhnlichen Gleichung ----------
+export function loeseMitZahlen(baum, v, opt) {
+  const f = (x) => wertZahl(baum.l, { [v]: x }) - wertZahl(baum.r, { [v]: x });
+  const c = f(0), a = (f(1) - f(-1)) / 2, q = (f(1) + f(-1)) / 2 - c;
+  const passt = [2.5, -3.7, 7].every((x) => fast(f(x), q * x * x + a * x + c));
+  const schritte = [{ titel: 'Gleichung', tex: gl(baum.l, baum.r) }];
+  if (!passt || (Math.abs(q) < 1e-12 && Math.abs(a) < 1e-12)) return naeherung(baum, v, schritte, opt);
+  const runde = (x) => (Math.abs(x) < 1e-12 ? 0 : x);
+  const zeile = 'Zahlen wie \\(\\sqrt{2}\\) behandelt man wie jede andere Zahl. Hier wird mit ihren gerundeten Werten weitergerechnet.';
+  let ns;
+  if (Math.abs(q) < 1e-12) {
+    const x = runde(-c / a);
+    schritte.push({ titel: `Nach ${v} auflösen`, zeilen: [zeile, 'Alle Zahlen auf die andere Seite bringen, dann durch den Faktor vor der Variablen teilen.'], tex: `${dezTex(a, 4)} \\cdot ${v} \\approx ${dezTex(runde(-c), 4)} \\;\\Rightarrow\\; ${v} \\approx ${dezTex(x, 4)}` });
+    ns = [x];
+  } else {
+    const p = a / q, r = c / q, D = (p * p) / 4 - r;
+    schritte.push({ titel: 'Normalform', zeilen: [zeile], tex: `${v}^2 ${p < -1e-12 ? '-' : '+'} ${dezTex(Math.abs(p), 4)}${v} ${r < 0 ? '-' : '+'} ${dezTex(Math.abs(r), 4)} \\approx 0` });
+    ns = D < -1e-12 ? [] : D < 1e-12 ? [-p / 2] : [-p / 2 - Math.sqrt(D), -p / 2 + Math.sqrt(D)];
+    ns = ns.map(runde);
+    schritte.push({ titel: 'pq-Formel', zeilen: ns.length ? [] : ['Unter der Wurzel steht eine negative Zahl. Es gibt keine Lösung.'], tex: ns.length ? ns.map((x, i) => `${v}_{${i + 1}} \\approx ${dezTex(x, 4)}`).join(',\\quad ') : `D = ${dezTex(D, 4)} < 0` });
+  }
+  return fertig(schritte, ns.map((x) => kandidat(f, x)), v, baum, { typ: Math.abs(q) < 1e-12 ? 'linear' : 'quadratisch', merk: Math.abs(q) < 1e-12 ? 'linear' : 'quadratisch', grund: opt.grund });
 }
 
 // ---------- Wurzelgleichungen ----------
@@ -474,7 +544,9 @@ function potenzGl(baum, v, schritte, opt) {
   const k = e.z.koeff.skal(new Bruch(e.seite === 'l' ? e.s : -e.s));
   const rest = restKonst(s.sonst);
   if (!k.konstant || !rest) throw new NichtUmformbar();
-  const kern = e.z.kern, A = ohneKl(kern.a), r = alsPoly(kern.b).wert;
+  const kern = e.z.kern, A = ohneKl(kern.a), rp = alsPoly(kern.b);
+  if (!rp || !rp.konstant || rp.null) throw new NichtUmformbar();
+  const r = rp.wert;
   const c = rest.b ? kVon(rest.b.div(k.wert)) : { b: null, w: rest.w / k.wert.wert, t: k.wert.eq(1) ? rest.t : `\\frac{${rest.t}}{${bTex(k.wert)}}` };
   if (s.sonst.some((x) => x.seite === e.seite) || !k.wert.eq(1) || e.seite === 'r') schritte.push({ titel: kern.wurzel ? 'Wurzel allein stellen' : 'Potenz allein stellen', op: k.wert.eq(1) ? undefined : `: ${k.wert.vz < 0 || !k.wert.ganz ? `\\left(${bTex(k.wert)}\\right)` : bTex(k.wert)}`, zeilen: ['Alles andere auf die andere Seite bringen.'], tex: `${tex(kern)} = ${c.t}` });
   const fertigP = (kand) => fertig(schritte, kand, v, baum, { typ: kern.wurzel ? 'wurzelgleichung' : 'potenzgleichung', merk: kern.wurzel ? 'wurzelgl' : 'potenzgl', grund: opt.grund, probePflicht: true, bedingung: 'Potenzieren kann Scheinlösungen erzeugen. Deshalb jeden Wert in die ursprüngliche Gleichung einsetzen:' });
@@ -521,6 +593,7 @@ function expGl(baum, v, schritte, opt) {
   }
   const s = sortiere(L, R, IST.exp);
   if (!s || !s.kern.length) throw new NichtUmformbar();
+  if (s.kern.some((x) => { const b = BASIS(x.z.kern.a); return b && b !== 'e' && (b.vz <= 0 || b.eq(1)); })) throw new NichtUmformbar();
   const P = restPoly(s.sonst);
   const rest = restKonst(s.sonst);
   if (!P && !rest) throw new NichtUmformbar();
@@ -813,6 +886,7 @@ function logGl(baum, v, schritte, opt) {
   const loeseQ = (Q, wert) => {
     if (wert.b) {
       const r = loeseGleichung({ t: 'gl', l: Q, r: zahl(wert.b) }, { methode: opt.methode });
+      if (r.art === 'unendlich') throw new NichtUmformbar();
       schritte.push(...r.schritte.filter((x) => x.titel !== 'Gleichung' && x.titel !== 'Grundmenge prüfen' && x.titel !== 'Mit der Definitionsmenge vergleichen'));
       return r.loesungen || [];
     }
@@ -825,14 +899,24 @@ function logGl(baum, v, schritte, opt) {
     if (!einfach) schritte.push({ titel: 'Logarithmengesetze', zeilen: ['\\(\\log(a) + \\log(b) = \\log(a \\cdot b)\\), \\(\\log(a) - \\log(b) = \\log\\left(\\frac{a}{b}\\right)\\), \\(k \\cdot \\log(a) = \\log(a^k)\\).', 'So steht auf jeder Seite nur noch ein Logarithmus.'], tex: `${lt(tex(QL))} = ${lt(tex(QR))}` });
     schritte.push({ titel: 'Logarithmen vergleichen', zeilen: ['Gleiche Logarithmen haben gleiche Argumente.'], tex: gl(QL, QR) });
     const r = loeseGleichung({ t: 'gl', l: QL, r: QR }, { methode: opt.methode });
+    if (r.art === 'unendlich') throw new NichtUmformbar();
     schritte.push(...r.schritte.filter((x) => x.titel !== 'Gleichung' && x.titel !== 'Grundmenge prüfen' && x.titel !== 'Mit der Definitionsmenge vergleichen'));
     kand = r.loesungen || [];
   } else {
     // Σ k·log(A) = c (alle Logarithmen nach links)
-    const c = P.wert;
-    const Q = zusammen(s.kern.map((x) => glied(x, x.seite === 'l' ? 1 : -1)));
+    let c = P.wert;
+    let kerne = s.kern;
+    // nur ein Logarithmus mit Faktor: zuerst durch den Faktor teilen
+    if (kerne.length === 1 && !kerne[0].z.koeff.wert.abs().eq(1)) {
+      const k = kerne[0].z.koeff.wert.mul(kerne[0].s * (kerne[0].seite === 'l' ? 1 : -1));
+      const A = ohneKl(kerne[0].z.kern.a);
+      c = c.div(k);
+      schritte.push({ titel: 'Logarithmus allein stellen', op: `: ${k.vz < 0 ? `\\left(${k.tex()}\\right)` : k.tex()}`, zeilen: ['Alles andere auf die andere Seite bringen und durch den Faktor vor dem Logarithmus teilen.'], tex: `${lt(tex(A))} = ${c.tex()}` });
+      kerne = [{ ...kerne[0], s: 1, seite: 'l', z: { ...kerne[0].z, koeff: MPoly.zahl(new Bruch(1)) } }];
+    }
+    const Q = zusammen(kerne.map((x) => glied(x, x.seite === 'l' ? 1 : -1)));
     const ohneZahlLinks = !s.sonst.some((x) => x.seite === 'l');
-    if (s.kern.length > 1 || !s.kern[0].z.koeff.wert.eq(1) || !ohneZahlLinks || s.kern[0].seite === 'r') {
+    if (kerne === s.kern && (s.kern.length > 1 || !s.kern[0].z.koeff.wert.eq(1) || !ohneZahlLinks || s.kern[0].seite === 'r')) {
       schritte.push({ titel: s.kern.length > 1 || !s.kern[0].z.koeff.wert.abs().eq(1) ? 'Logarithmengesetze' : 'Logarithmus allein stellen', zeilen: ['\\(\\log(a) + \\log(b) = \\log(a \\cdot b)\\), \\(\\log(a) - \\log(b) = \\log\\left(\\frac{a}{b}\\right)\\), \\(k \\cdot \\log(a) = \\log(a^k)\\).', 'Alle Zahlen kommen auf die andere Seite, links bleibt ein einziger Logarithmus.'], tex: `${lt(tex(Q))} = ${c.tex()}` });
     }
     let wert;

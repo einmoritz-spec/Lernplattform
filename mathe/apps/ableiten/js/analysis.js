@@ -23,8 +23,17 @@ export function findRoots(fn, a, b, samples = 600) {
   for (let i = 1; i <= samples; i++) {
     const cx = a + i * step, cy = fn(cx);
     if (Number.isFinite(py) && Number.isFinite(cy)) {
-      // Berührstelle (doppelte Nullstelle, z. B. Sattelpunkt)
-      if (Math.abs(py) < 1e-4 && Math.abs(py) <= Math.abs(ppy) && Math.abs(py) <= Math.abs(cy) && py * cy > 0 && py * ppy > 0) roots.push(px);
+      // Berührstelle (doppelte Nullstelle, z. B. Sattelpunkt): Die Stützstellen treffen sie selten genau,
+      // darum wird rund um den kleinsten Betrag nachgesucht.
+      if (Math.abs(py) < 0.05 && Math.abs(py) <= Math.abs(ppy) && Math.abs(py) <= Math.abs(cy) && py * cy > 0 && py * ppy > 0) {
+        let lo = px - step, hi = cx;
+        for (let k = 0; k < 60; k++) {
+          const m1 = lo + (hi - lo) / 3, m2 = hi - (hi - lo) / 3;
+          if (Math.abs(fn(m1)) < Math.abs(fn(m2))) hi = m2; else lo = m1;
+        }
+        const r = (lo + hi) / 2;
+        if (Math.abs(fn(r)) < 1e-6) roots.push(Math.abs(r) < 1e-4 ? 0 : r);
+      }
       if (Math.abs(cy) < 1e-9) { roots.push(cx); nearZero++; }
       else if (py * cy < 0) {
         let lo = px, hi = cx, flo = py;

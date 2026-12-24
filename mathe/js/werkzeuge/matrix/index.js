@@ -1,7 +1,7 @@
 // Werkzeug: Matrizenrechner – Summe, Produkt, Determinante, Inverse, Transponierte (exakte Brüche)
 
 import { Bruch } from '../../core/bruch.js';
-import { lies, schritteHtml, ergebnisHtml } from '../gemeinsam.js';
+import { lies, esc, schritteHtml, ergebnisHtml } from '../gemeinsam.js';
 import { icon } from '../../ui/icons.js';
 
 const mt = (M) => `\\begin{pmatrix} ${M.map((r) => r.map((b) => b.tex()).join(' & ')).join(' \\\\ ')} \\end{pmatrix}`;
@@ -146,7 +146,7 @@ export function matrixWerkzeug(huelle, { speicher, sichern }) {
         <button class="ul-knopf" id="mLeer">${icon('reset')}<span>Leeren</span></button>
       </div>
       <div class="rw-matrizen" id="mFelder"></div>
-      <p class="rw-hinweis">Brüche als 1/2, Dezimalzahlen mit Komma. Größe bis 4×4.</p>
+      <p class="rw-hinweis">Brüche als 1/2, Dezimalzahlen mit Komma. Leere Felder zählen als 0. Größe bis 4×4.</p>
     </div>
     <div class="rw-weg" id="mWeg"></div>
   </section>`;
@@ -154,11 +154,11 @@ export function matrixWerkzeug(huelle, { speicher, sichern }) {
   const weg = q('#mWeg'), felder = q('#mFelder');
   const brauchtB = () => ['add', 'sub', 'mul'].includes(z.op);
   const auswahl = (id, wert) => `<select id="${id}">${[1, 2, 3, 4].map((n) => `<option ${n === wert ? 'selected' : ''}>${n}</option>`).join('')}</select>`;
-  const gitter = (name, M, r, c) => `<div class="rw-mat"><div class="rw-mat-kopf"><b>${name}</b> ${auswahl(`m${name}r`, r)} × ${auswahl(`m${name}c`, c)}</div><div class="rw-matgitter" style="grid-template-columns:repeat(${c},1fr)">${M.map((zeile, i) => zeile.map((v, j) => `<input data-m="${name}" data-i="${i}" data-j="${j}" value="${v}" inputmode="decimal" autocomplete="off" aria-label="${name}${i + 1}${j + 1}">`).join('')).join('')}</div></div>`;
+  const gitter = (name, M, r, c) => `<div class="rw-mat"><div class="rw-mat-kopf"><b>${name}</b> ${auswahl(`m${name}r`, r)} × ${auswahl(`m${name}c`, c)}</div><div class="rw-matgitter" style="grid-template-columns:repeat(${c},1fr)">${M.map((zeile, i) => zeile.map((v, j) => `<input data-m="${name}" data-i="${i}" data-j="${j}" value="${esc(v)}" inputmode="decimal" autocomplete="off" aria-label="${name}${i + 1}${j + 1}">`).join('')).join('')}</div></div>`;
   const zeichne = () => {
     q('#mO').querySelectorAll('button').forEach((b) => b.classList.toggle('aktiv', b.dataset.m === z.op));
     feld(z.A, z.ra, z.ca); feld(z.B, z.rb, z.cb);
-    felder.innerHTML = `${gitter('A', z.A, z.ra, z.ca)}${brauchtB() ? gitter('B', z.B, z.rb, z.cb) : ''}${z.op === 'skal' ? `<label class="rw-feld"><span>Faktor k</span><div><input id="mK" value="${z.k}" inputmode="decimal" autocomplete="off"></div></label>` : ''}`;
+    felder.innerHTML = `${gitter('A', z.A, z.ra, z.ca)}${brauchtB() ? gitter('B', z.B, z.rb, z.cb) : ''}${z.op === 'skal' ? `<label class="rw-feld"><span>Faktor k</span><div><input id="mK" value="${esc(z.k)}" inputmode="decimal" autocomplete="off"></div></label>` : ''}`;
     felder.querySelectorAll('select').forEach((s) => s.addEventListener('change', () => { z[s.id[2] + s.id[1].toLowerCase()] = +s.value; zeichne(); }));
     felder.querySelectorAll('input[data-m]').forEach((e) => e.addEventListener('input', () => { z[e.dataset.m][+e.dataset.i][+e.dataset.j] = e.value; rechneNeu(); }));
     const k = felder.querySelector('#mK'); if (k) k.addEventListener('input', () => { z.k = k.value; rechneNeu(); });
@@ -166,6 +166,7 @@ export function matrixWerkzeug(huelle, { speicher, sichern }) {
   };
   const lese = (M) => M.map((r) => r.map((t) => lies(t)));
   const rechneNeu = () => {
+    sichern();
     felder.querySelectorAll('input').forEach((e) => e.classList.remove('fehler'));
     const A = lese(z.A), B = brauchtB() ? lese(z.B) : null, k = lies(z.k);
     let schlecht = false;
@@ -173,9 +174,9 @@ export function matrixWerkzeug(huelle, { speicher, sichern }) {
     pruefen(A, 'A'); if (B) pruefen(B, 'B');
     if (z.op === 'skal' && !k) { schlecht = true; felder.querySelector('#mK')?.classList.add('fehler'); }
     if (schlecht) { weg.innerHTML = '<p class="rw-leer">Bitte nur Zahlen eingeben.</p>'; return; }
+    if ([z.A, brauchtB() ? z.B : []].every((M) => M.every((r) => r.every((t) => !String(t).trim())))) { weg.innerHTML = '<p class="rw-leer">Gib die Einträge der Matrizen ein.</p>'; return; }
     const r = rechne(z.op, A, B, k);
     weg.innerHTML = r.fehler ? `<p class="rw-leer">${r.fehler}</p>` : `${schritteHtml(r.schritte)}${ergebnisHtml(r.art, r.text, r.tex)}`;
-    sichern();
   };
   q('#mO').addEventListener('click', (e) => { const b = e.target.closest('[data-m]'); if (b) { z.op = b.dataset.m; if (z.op === 'mul' && z.rb !== z.ca) { z.rb = z.ca; } if ((z.op === 'add' || z.op === 'sub')) { z.rb = z.ra; z.cb = z.ca; } if (['det', 'inv'].includes(z.op) && z.ra !== z.ca) z.ca = z.ra; zeichne(); } });
   q('#mLeer').onclick = () => { z.A = z.A.map((r) => r.map(() => '')); z.B = z.B.map((r) => r.map(() => '')); zeichne(); };
@@ -186,6 +187,7 @@ export function matrixWerkzeug(huelle, { speicher, sichern }) {
     const w = pick[Math.floor(Math.random() * pick.length)];
     z.ra = w.ra; z.ca = w.ca; z.A = w.A.map((r) => r.slice());
     if (z.op === 'mul') { z.rb = z.ca; z.cb = Math.min(4, Math.max(1, z.ra)); } else if (brauchtB()) { z.rb = z.ra; z.cb = z.ca; }
+    if (z.op === 'skal' && !lies(z.k)) z.k = '2';
     if (brauchtB()) z.B = Array.from({ length: z.rb }, () => Array.from({ length: z.cb }, () => String(Math.floor(Math.random() * 7) - 2)));
     zeichne();
   };

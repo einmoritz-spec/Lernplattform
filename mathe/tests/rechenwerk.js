@@ -53,5 +53,16 @@ for (let i = 0; i < 4000; i++) {
   pruef(nah(f(`integral(${c}x+${d};${lo};${hi})`), (c * (hi * hi - lo * lo)) / 2 + d * (hi - lo), 1e-8), 'Integral');
   pruef(nah(f(`solve(x−${a}=0;0)`), a), 'Solve linear');
 }
+// Fälle aus der Durchsicht: Buchstaben ohne Malzeichen, Tippfehler, Winkelmaß, Anzeige
+const env = { x: 2, y: 5, A: 3, B: 4 };
+for (const [s, w] of [['xy', 10], ['πe', Math.PI * Math.E], ['2πx', 4 * Math.PI], ['xπ', 2 * Math.PI], ['AB', 12], ['x√4', 4], ['xsin(30)', 1], ['Asin(30)', 1.5], ['(2)(3)', 6]]) {
+  let v; try { v = f(s, 'deg', env); } catch { v = NaN; }
+  pruef(nah(v, w), `${s} = ${v}, erwartet ${w}`);
+}
+pruef(wirft('2,5,3') && wirft('1..2') && wirft('2^3,5,1'), 'zwei Zahlen hintereinander sind ein Fehler');
+pruef(nah(f('90°', 'gra'), 100) && nah(f('sin(90°)', 'gra'), 1), 'Grad im Neugrad-Modus');
+pruef(anzeige({ f: 17.647917106541243, b: null }).symbolisch === false, 'keine falsche Wurzeldarstellung');
+pruef(text('0,0000000123456') === '0,0000000123456', 'sehr kleine Zahl behält ihre Stellen');
+
 console.log(`Taschenrechner: ${n} Prüfungen – ${fehler ? fehler + ' Fehler' : 'alles richtig'}`);
 if (fehler) process.exitCode = 1;

@@ -22,9 +22,9 @@ export function merkeAufgabe(speicher, id, stufe, ohneHilfe) {
   }
   if (!e || e.f > heute) return null;
   const s = e.s + 1;
-  if (s >= ABSTAND.length) { delete w[id]; return 'Übung gefestigt – sie kommt nicht mehr in der Wiederholung'; }
+  if (s >= ABSTAND.length) { delete w[id]; return 'Übung gefestigt. Sie kommt nicht mehr in der Wiederholung.'; }
   Object.assign(e, { s, f: heute + ABSTAND[s] });
-  return `Wiederholung geschafft – wieder in ${ABSTAND[s]} Tagen`;
+  return `Wiederholung geschafft. Wieder in ${ABSTAND[s]} Tagen.`;
 }
 
 // Ergebnis einer Klassenarbeit: schwache Aufgaben kommen sofort in die Wiederholung
@@ -73,8 +73,22 @@ export function standDaten(speicher) {
     if (z[0] < 10) { z[0]++; if (ohneFehler(e)) z[1]++; }
   }
   const w = {};
-  for (const [id, e] of Object.entries(speicher.wdh || {})) w[id] = [e.f, e.s, e.n, e.st];
+  // verfallene Wiederholungen wie auf der Startseite weglassen
+  for (const [id, e] of Object.entries(speicher.wdh || {})) if (e.f >= heute - VERFALL_TAGE) w[id] = [e.f, e.s, e.n, e.st];
   return { v: 1, k: speicher.klasse, h: heute, f, q, akt, a, w };
+}
+
+// Daten aus einem Link sind fremd: nur Zahlen und bekannte Wörter durchlassen (sonst ließe sich HTML einschleusen)
+export function saeubern(d) {
+  const z = (x) => (Number.isFinite(+x) ? +x : 0);
+  const obj = (o, fn) => Object.fromEntries(Object.entries(o || {}).filter(([k]) => /^[\w-]+$/.test(k)).map(([k, v]) => [k, fn(v)]));
+  const paar = (v) => [z(v?.[0]), z(v?.[1])];
+  return {
+    v: 1, k: z(d.k), h: z(d.h), f: obj(d.f, paar), q: obj(d.q, paar),
+    akt: Array.from({ length: 28 }, (_, i) => z(d.akt?.[i])),
+    a: (Array.isArray(d.a) ? d.a : []).slice(0, 10).filter(Array.isArray).map((a) => [z(a[0]), z(a[1]), z(a[2]), obj(a[3], (p) => (p ? paar(p) : null)), z(a[4]), a[5] ? 1 : 0]),
+    w: obj(d.w, (e) => [z(e?.[0]), z(e?.[1]), z(e?.[2]), ['leicht', 'mittel', 'schwer'].includes(e?.[3]) ? e[3] : 'mittel']),
+  };
 }
 
 // ---------- Link ----------
@@ -129,7 +143,9 @@ export function lernstandHTML(d, { geteilt = false } = {}) {
   const mk = modulKarte();
   const gel = Object.values(d.f).reduce((s, x) => s + x[0], 0);
   const oh = Object.values(d.f).reduce((s, x) => s + x[1], 0);
-  const tage14 = d.akt.slice(-14).filter(Boolean).length;
+  // ein Tag zählt auch, wenn nur eine Klassenarbeit geschrieben wurde
+  const tage14 = d.akt.slice(-14).filter((n, i) => n || d.a.some((a) => a[0] === d.h - 13 + i)).length;
+  const zahl = (n) => n.toLocaleString('de-DE');
   const arb = d.a.filter((a) => a[2]);
   const arbSchnitt = arb.length ? arb.slice(0, 5).reduce((s, a) => s + a[1] / a[2], 0) / Math.min(5, arb.length) : null;
   const themen = auswerten(d);
@@ -147,10 +163,10 @@ export function lernstandHTML(d, { geteilt = false } = {}) {
       ${geteilt ? '' : `<button class="ul-knopf haupt" id="lsTeilen">${icon('share')}<span>Teilen</span></button>`}
     </header>
     <div class="ls-kpi">
-      <div><span>Aufgaben gelöst</span><b>${gel}</b></div>
+      <div><span>Aufgaben gelöst</span><b>${zahl(gel)}</b></div>
       <div><span>Ohne Hilfe</span><b>${gel ? pz(oh / gel) : '–'}</b></div>
       <div><span>Aktive Tage (14)</span><b>${tage14}</b></div>
-      <div><span>Klassenarbeiten</span><b>${arbSchnitt == null ? '–' : pz(arbSchnitt)}</b>${arb.length ? `<small>Ø der letzten ${Math.min(5, arb.length)}</small>` : ''}</div>
+      <div><span>Klassenarbeiten</span><b>${arbSchnitt == null ? '–' : pz(arbSchnitt)}</b>${arb.length ? `<small>${arb.length === 1 ? 'aus 1 Arbeit' : `Ø der letzten ${Math.min(5, arb.length)}`}</small>` : ''}</div>
     </div>
     <div class="ls-raster">
       <div class="ls-karte">
@@ -159,7 +175,7 @@ export function lernstandHTML(d, { geteilt = false } = {}) {
         ${spaeter.length ? `<h3>Demnächst</h3><div class="ls-liste">${spaeter.map(wdhZeile).join('')}</div>` : ''}
       </div>
       <div class="ls-karte">
-        <h2>Aktivität<span class="ls-unter">letzte 4 Wochen</span></h2>
+        <h2>Aktivität<span class="ls-unter">letzte 4 Wochen${d.akt.some(Boolean) ? `, höchstens ${Math.max(...d.akt)} am Tag` : ''}</span></h2>
         <div class="ls-akt">${d.akt.map((n, i) => `<i style="--h:${n ? Math.max(8, (100 * n) / maxAkt) : 0}%" title="${DATUM(d.h - 27 + i)}: ${n}"></i>`).join('')}</div>
         <div class="ls-akt-achse"><span>${DATUM(d.h - 27)}</span><span>heute</span></div>
         <h2 class="ls-h2b">Klassenarbeiten</h2>
@@ -175,7 +191,8 @@ export function lernstandHTML(d, { geteilt = false } = {}) {
       <div class="ls-thema-kopf"><i class="ls-punkt ${ampel(x.wert)}"></i><b>${x.t.titel}</b>${x.wert == null ? '' : `<em>${pz(x.wert)}</em>`}</div>
       ${x.module.map((m) => link(m.id, m.wdh?.[3], `<span>${m.titel}</span><small>${m.geloest ? `${m.geloest} gelöst` : ''}${m.quote != null ? ` · ${pz(m.quote)} fehlerfrei` : ''}</small>${m.wdh ? `<i class="ls-wdh-mark" title="in der Wiederholung">${icon('nochmal')}</i>` : ''}`, `ls-modul ${ampel(m.quote)}`)).join('')}
       ${x.arbeiten.length ? `<div class="ls-modul ls-ka"><span>Klassenarbeiten</span><small>${x.arbeiten.slice(0, 3).map(pz).join(' · ')}</small></div>` : ''}
-    </div>`).join('')}</div>` : '<p class="ls-leer">Noch keine Übungen gelöst.</p>'}
+    </div>`).join('')}</div>` : `<p class="ls-leer">Noch keine Übungen gelöst.</p>${geteilt ? '' : '<a class="knopf haupt ls-los" href="#/">Übung auswählen</a>'}`}
+    ${geteilt ? '<a class="knopf ls-zurapp" href="#/">Selbst üben</a>' : ''}
   </section>`;
 }
 
@@ -190,6 +207,6 @@ export async function lernstandSeite(host, { speicher, flash }) {
 }
 
 export async function geteilteSeite(host, code) {
-  try { host.innerHTML = lernstandHTML(await dekodiere(code), { geteilt: true }); }
+  try { host.innerHTML = lernstandHTML(saeubern(await dekodiere(code)), { geteilt: true }); }
   catch { host.innerHTML = '<section class="ls geteilt"><p class="ls-leer">Dieser Link ist ungültig.</p></section>'; }
 }

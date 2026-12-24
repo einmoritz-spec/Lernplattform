@@ -47,7 +47,7 @@ function uebersicht(ansicht, alle, { speicher }) {
   ansicht.innerHTML = `<section class="thema-seite nachhilfe" style="--farbe:${FARBE}">
     <div class="ts-kopf">
       <a class="ts-zurueck" href="#/">${icon('zurueck')}Startseite</a>
-      <div class="ts-titel"><span><h1>Nachhilfe</h1><p>Aufgaben aus dem Buch – mit Tipps und Musterlösung</p></span></div>
+      <div class="ts-titel"><span><h1>Nachhilfe</h1><p>Aufgaben aus dem Buch mit Tipps und Musterlösung</p></span></div>
     </div>
     <div class="ts-inhalt">
       ${alle.length ? alle.map((s) => `<h2 class="nh-kopf"><span>${s.titel}</span><small>${[s.quelle, datumText(s.datum)].filter(Boolean).join(' · ')}</small></h2>

@@ -8,19 +8,34 @@ import { texZeilen, zeigeGrafik, zeigeBalken } from './ansicht.js';
 
 const BUCH = 'abcdefghijkl';
 const pText = (p) => `${String(p).replace('.', ',')} P`;
-const PLATZ = { kurz: 0, wahrfalsch: 0, zuordnen: 0, begruenden: 0, rechnen: 70, fehler: 60, bewerten: 60, beispiel: 50, komplex: 90, text: 110 };
+// Rechenplatz (Karos) unter Teilen, bei denen man etwas ausrechnet
+const platz = (typ, t) => {
+  const art = t.step.eingabe.art;
+  if (typ === 'kurz' || art === 'auswahl' || art === 'reihen' || art === 'tabelle') return 0;
+  return Math.min(190, (typ === 'text' ? 70 : 45) + 25 * t.p);
+};
+const linie = (name, f) => (f ? mitFormeln(`\\(${String(f).replace(/\\\(|\\\)/g, '')}\\)`) : name);
 
 function eingabeDruck(s) {
   const e = s.eingabe;
   if (e.art === 'felder') return `<div class="dr-felder">${e.felder.map((f) => `<span>${f.label ? mitFormeln(`\\(${f.label.replace(/\\\(|\\\)/g, '')}\\)`) : ''}<i></i>${f.nach ? mitFormeln(`\\(${f.nach.replace(/\\\(|\\\)/g, '')}\\)`) : ''}</span>`).join('')}</div>`;
   if (e.art === 'auswahl') return `<div class="dr-opt">${e.optionen.map((o) => `<span><b></b>${mitFormeln(o.text)}</span>`).join('')}</div>`;
   if (e.art === 'reihen') return `<div class="dr-reihen">${e.reihen.map((r) => `<div><span>${mitFormeln(r.label)}</span><span class="dr-opt">${r.optionen.map((o) => `<span><b></b>${mitFormeln(o.text)}</span>`).join('')}</span></div>`).join('')}</div>`;
+  if (e.art === 'menge') return `<div class="dr-felder"><span>${mitFormeln('\\(\\mathbb{L} = \\{\\)')}<i class="lang"></i>${mitFormeln('\\(\\}\\)')}</span></div>`;
+  if (e.art === 'punkte') return `<div class="dr-felder"><span>Punkte:<i class="lang"></i></span></div>`;
+  if (e.art === 'vektoren') return `<div class="dr-felder dr-vek">${e.vektoren.map((v) => `<span>${linie('', v.label)}<u><i></i><i></i><i></i></u></span>`).join('')}</div>`;
+  if (e.art === 'tabelle') return `<table class="dr-tab"><tr><th></th>${e.spalten.map((x) => `<th>${mitFormeln(x)}</th>`).join('')}</tr>${e.zeilen.map((z, r) => `<tr><th>${mitFormeln(z)}</th>${e.spalten.map((_, c) => `<td>${mitFormeln((e.fest || {})[`r${r}c${c}`] ?? '')}</td>`).join('')}</tr>`).join('')}</table>`;
   return '';
 }
 
 const loesungText = (s) => {
   const e = s.eingabe;
-  if (e.art === 'auswahl') return mitFormeln(e.optionen.find((o) => o.id === s._soll)?.text || '') + (s.loesung ? `<small>${mitFormeln(s.loesung)}</small>` : '');
+  if (e.art === 'auswahl') {
+    const opt = e.optionen.find((o) => o.id === s._soll)?.text;
+    if (!opt) return mitFormeln(s.loesung || '');
+    const roh = (x) => String(x).replace(/\\[()]|\s/g, '');
+    return mitFormeln(opt) + (s.loesung && roh(s.loesung) !== roh(opt) ? `<small>${mitFormeln(s.loesung)}</small>` : '');
+  }
   return mitFormeln(s.loesung || '');
 };
 
@@ -30,9 +45,8 @@ function blatt(b, loesung) {
     <p>${mitFormeln(a.text || '')}</p>${texZeilen(a.tex)}${a.grafik ? `<div class="dr-bild" id="drg${i}" hidden></div>` : ''}${a.balken ? `<div class="dr-bild" id="drb${i}" hidden></div>` : ''}${a.raum ? `<div class="dr-bild" id="drr${i}"></div>` : ''}
     ${a.teile.map((t, j) => `<div class="dr-teil">
       <div class="dr-frage"><b>${a.teile.length > 1 ? (a.typ === 'kurz' ? `${j + 1}.` : `${BUCH[j]})`) : ''}</b><span>${mitFormeln(t.step.frage)}</span><em>${pText(t.p)}</em></div>
-      ${loesung ? `<div class="dr-loesung">${loesungText(t.step)}</div>` : eingabeDruck(t.step)}
+      ${loesung ? `<div class="dr-loesung">${loesungText(t.step)}</div>` : `${platz(a.typ, t) ? `<div class="dr-platz" style="height:${platz(a.typ, t)}px"></div>` : ''}${eingabeDruck(t.step)}`}
     </div>`).join('')}
-    ${!loesung && PLATZ[a.typ] ? `<div class="dr-platz" style="height:${PLATZ[a.typ]}px"></div>` : ''}
   </section>`).join('');
   return `<article class="dr-blatt">
     <header class="dr-kopf"><h1>${loesung ? 'Lösungsblatt' : 'Klassenarbeit'}</h1>

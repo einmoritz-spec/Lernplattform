@@ -1,5 +1,7 @@
 // Bewertung der Klassenarbeit: Punkte je Teil, Prozent, Profile
 
+import { pruefeLesarten } from '../core/lesarten.js';
+
 const rund = (x) => Math.round(x * 2) / 2;
 const fmtZahl = (v) => String(+(+v).toFixed(6)).replace('.', ',');
 
@@ -8,7 +10,7 @@ export function bewerteTeil(teil, antwort) {
   const s = teil.step;
   if (antwort == null) return { p: 0, voll: false };
   let r;
-  try { r = s.pruefe(antwort, teil.ctx); } catch { return { p: 0, voll: false }; }
+  try { r = pruefeLesarten(s, antwort, teil.ctx); } catch { return { p: 0, voll: false }; }
   if (r && r.ok) return { p: teil.p, voll: true };
   // Teilpunkte: nur bei mehreren Zahlenfeldern
   if (s.eingabe.art === 'felder' && Array.isArray(s._soll) && s._soll.length > 1) {
@@ -19,7 +21,7 @@ export function bewerteTeil(teil, antwort) {
       s._soll.forEach((x, j) => { w[`v${j}`] = fmtZahl(x); });
       if (antwort[`v${i}`] == null || antwort[`v${i}`] === '') return;
       w[`v${i}`] = antwort[`v${i}`];
-      try { if (s.pruefe(w, teil.ctx).ok) richtig++; } catch { /* ignorieren */ }
+      try { if (pruefeLesarten(s, w, teil.ctx).ok) richtig++; } catch { /* ignorieren */ }
     });
     return { p: rund((teil.p * richtig) / n), voll: false };
   }
@@ -34,7 +36,7 @@ export function bewerteTeil(teil, antwort) {
 // antworten: { "<aufgabeIndex>:<teilIndex>": Eingabe }
 export function bewerte(arbeit, antworten) {
   const aufgaben = arbeit.aufgaben.map((a, i) => {
-    const teile = a.teile.map((t, j) => ({ ...bewerteTeil(t, antworten[`${i}:${j}`]), max: t.p, afb: t.afb, antwort: antworten[`${i}:${j}`] ?? null }));
+    const teile = a.teile.map((t, j) => ({ ...bewerteTeil(t, antworten[`${i}:${j}`]), max: t.p, afb: t.afb, thema: t.thema || a.thema, antwort: antworten[`${i}:${j}`] ?? null }));
     return { id: a.id, typ: a.typ, thema: a.thema, trainer: a.trainer, quelle: a.quelle, teile, p: teile.reduce((s, t) => s + t.p, 0), max: a.pt };
   });
   const p = aufgaben.reduce((s, a) => s + a.p, 0), max = aufgaben.reduce((s, a) => s + a.max, 0);

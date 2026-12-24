@@ -4,7 +4,7 @@ export function formel(tex, { block = false } = {}) {
   try {
     return window.katex.renderToString(tex, { displayMode: block, throwOnError: false, strict: false });
   } catch {
-    return tex;
+    return String(tex).replace(/[&<>]/g, (c) => `&#${c.charCodeAt(0)};`);
   }
 }
 

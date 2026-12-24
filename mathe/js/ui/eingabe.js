@@ -100,6 +100,12 @@ export function symbolleisteFuer(input, satz = SYMBOLE) {
 // Formel aus der Eingabe (mit Cursor), auch für Gleichungen und Listen: „x = 3; x = -2“
 const CURSOR = '\\htmlClass{tr-cursor}{\\vphantom{X}}';
 const TRENNER = { '=': '=', ';': ';\;', '<': '<', '>': '>', '≤': '\\le', '≥': '\\ge' };
+// „12 000“ und „1 1/2“ versteht der Rechner nicht als Term, für die Anzeige aber schon
+const zahlTex = (t) => {
+  const g = /^([-−]?)(\d+) +(\d+)\/(\d+)$/.exec(t);
+  if (g) return `${g[1] ? '-' : ''}${g[2]}\\tfrac{${g[3]}}{${g[4]}}`;
+  return /^[-−]?\d{1,3}( \d{3})+(,\d+)?$/.test(t) ? t.replace(',', '{,}').replace(/ /g, '\\,') : null;
+};
 export function eingabeFormel(text, pos = null) {
   const teile = text.split(/([=;<>≤≥])/);
   let start = 0, out = '';
@@ -112,7 +118,7 @@ export function eingabeFormel(text, pos = null) {
       if (!inner) out += p != null ? CURSOR : '';
       else {
         const q = p == null ? null : Math.max(0, Math.min(inner.length, p - lead));
-        const x = eingabeTex(inner, q);
+        const x = eingabeTex(inner, q) ?? (q == null ? zahlTex(inner) : null);
         if (x == null) return null;
         out += x;
       }
@@ -124,11 +130,14 @@ export function eingabeFormel(text, pos = null) {
 
 // Ein Feld: <label> = <input> [Vorschau]. Mit Vorschau wird die Eingabe direkt als Formel im Feld gezeigt.
 // variable: Taste der Bildschirmtastatur (sonst aus „f(t) =“ im Label), extra: Zusatzreihe der Bildschirmtastatur, z. B. 'A B C |'
+// Wörter in Beschriftungen („Anzahl =“) gerade setzen, nicht wie ein Produkt aus Variablen
+const wortLabel = (l) => (/\\(text|mathrm|begin)/.test(l) ? l : l.replace(/(^|[^\\a-zA-ZäöüÄÖÜß])([A-ZÄÖÜ]?[a-zäöüß]{3,})(?![a-zA-ZäöüÄÖÜß{])/g, '$1\\text{$2}'));
+
 export function feld({ name, label = '', nach = '', platzhalter = '', breit = false, vorschau = true, formel: alsFormel, variable, extra }) {
   const fm = alsFormel ?? vorschau;
   const el = document.createElement('label');
   el.className = 'feld' + (breit ? ' breit' : '');
-  el.innerHTML = `${label ? `<span class="feld-label">${formel(label)}</span>` : ''}
+  el.innerHTML = `${label ? `<span class="feld-label">${formel(wortLabel(label))}</span>` : ''}
     <span class="ff${fm ? ' formel' : ''}"><input type="text" name="${name}" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="text" placeholder="${platzhalter}">${fm ? '<span class="ff-anz" aria-hidden="true"></span>' : ''}</span>
     ${nach ? `<span class="feld-label">${formel(nach)}</span>` : ''}`;
   const input = el.querySelector('input');

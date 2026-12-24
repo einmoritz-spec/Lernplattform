@@ -41,7 +41,7 @@ const grossTex = (x) => {
   const [m, e] = x.toExponential(3).split('e');
   return `${String(Number(m)).replace('.', '{,}')} \\cdot 10^{${parseInt(e, 10)}}`;
 };
-const pTex = (p) => String(Number(p.toFixed(6))).replace('.', '{,}');
+const pTex = (p) => (p > 0 && p < 1e-6 ? wahrTex(p) : String(Number(p.toFixed(6))).replace('.', '{,}'));
 const prozent = (x) => `${dezTex(x * 100, x * 100 < 0.1 ? 3 : 2)}\\,\\%`;
 
 // Ereignis als TeX mit eingesetzten Werten
@@ -71,14 +71,14 @@ export function rechne(n, p, art, k, a, b) {
     } else if (anzahl <= 5) {
       sc.push({ titel: 'Einzelwahrscheinlichkeiten addieren', text: 'Jede Trefferzahl mit der Bernoulli-Formel berechnen: \\(P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}\\).', tex: `\\begin{aligned}${Array.from({ length: anzahl }, (_, i) => `P(X = ${lo + i}) &\\approx ${wahrTex(f[lo + i])}`).join('\\\\')}\\\\ \\text{Summe} &\\approx ${wahrTex(erg)}\\end{aligned}` });
     } else if (lo === 0) {
-      sc.push({ titel: 'Kumulierte Wahrscheinlichkeit', text: 'Alle Einzelwahrscheinlichkeiten von 0 bis zur Grenze addieren (Tafelwerk oder Tabelle).', tex: `P(X \\le ${hi}) = \\sum_{i=0}^{${hi}} \\binom{${n}}{i} \\cdot ${pTex(p)}^{i} \\cdot ${pTex(q)}^{${n}-i} \\approx ${wahrTex(erg)}` });
+      sc.push({ titel: 'Kumulierte Wahrscheinlichkeit', text: 'Alle Einzelwahrscheinlichkeiten von 0 bis zur Grenze addieren (Tafelwerk oder Tabelle).', tex: `\\begin{aligned}P(X \\le ${hi}) &= \\sum_{i=0}^{${hi}} \\binom{${n}}{i} \\cdot ${pTex(p)}^{i} \\cdot ${pTex(q)}^{${n}-i}\\\\ &\\approx ${wahrTex(erg)}\\end{aligned}` });
     } else if (hi === n) {
       sc.push({ titel: 'Gegenereignis nutzen', text: '„Mindestens“ ist über das Gegenereignis kürzer: alles, was nicht gesucht ist, von 1 abziehen.', tex: `\\begin{aligned}P(X \\ge ${lo}) &= 1 - P(X \\le ${lo - 1})\\\\ &= 1 - ${F(lo - 1)}\\\\ &\\approx ${wahrTex(erg)}\\end{aligned}` });
     } else {
       sc.push({ titel: 'Differenz kumulierter Werte', tex: `\\begin{aligned}P(${lo} \\le X \\le ${hi}) &= P(X \\le ${hi}) - P(X \\le ${lo - 1})\\\\ &= ${F(hi)} - ${F(lo - 1)}\\\\ &\\approx ${wahrTex(erg)}\\end{aligned}` });
     }
   }
-  sc.push({ titel: 'Erwartungswert und Standardabweichung', text: sigma > 3 ? 'Die Laplace-Bedingung \\(\\sigma > 3\\) ist erfüllt – die Verteilung ist glockenförmig.' : '\\(\\sigma \\le 3\\): Die Verteilung ist eher schief, die Glockenform ist nur grob.', tex: `\\begin{aligned}\\mu &= n \\cdot p = ${n} \\cdot ${pTex(p)} = ${dezTex(mu, 3)}\\\\ \\sigma &= \\sqrt{n \\cdot p \\cdot (1-p)} = \\sqrt{${n} \\cdot ${pTex(p)} \\cdot ${pTex(q)}} \\approx ${dezTex(sigma, 3)}\\end{aligned}` });
+  sc.push({ titel: 'Erwartungswert und Standardabweichung', text: sigma > 3 ? 'Die Laplace-Bedingung \\(\\sigma > 3\\) ist erfüllt – die Verteilung ist glockenförmig.' : '\\(\\sigma \\le 3\\): Die Verteilung ist eher schief, die Glockenform ist nur grob.', tex: `\\begin{aligned}\\mu &= n \\cdot p = ${n} \\cdot ${pTex(p)} = ${dezTex(mu, 3)}\\\\ \\sigma &= \\sqrt{n \\cdot p \\cdot (1-p)}\\\\ &= \\sqrt{${n} \\cdot ${pTex(p)} \\cdot ${pTex(q)}} \\approx ${dezTex(sigma, 3)}\\end{aligned}` });
   return { f, lo, hi, leer, erg, mu, sigma, schritte: sc, ergebnis: `${E} ${leer ? '= 0' : `\\approx ${wahrTex(erg)} \\approx ${prozent(erg)}`}` };
 }
 
@@ -139,9 +139,10 @@ export function binomialWerkzeug(huelle, { speicher, sichern }) {
     zeile.querySelectorAll('input').forEach((i) => { i.value = z[i.dataset.f]; i.addEventListener('input', () => { z[i.dataset.f] = i.value; zeichne(); }); });
   };
   const zeichne = () => {
+    sichern();
     q('#bAns').querySelectorAll('button').forEach((b) => b.classList.toggle('aktiv', b.dataset.a === ansicht));
     const num = (t) => (/^\s*\d+\s*$/.test(t) ? parseInt(t, 10) : null);
-    const n = num(z.n), pb = lies(z.p), p = pb ? pb.wert : null;
+    const n = num(z.n), pb = z.p.trim() ? lies(z.p) : null, p = pb ? pb.wert : null;
     const ks = z.art === 'zwischen' ? { a: num(z.a), b: num(z.b) } : { k: num(z.k) };
     q('#bn').classList.toggle('fehler', n == null || n < 1 || n > MAXN);
     q('#bp').classList.toggle('fehler', p == null || p < 0 || p > 1);
@@ -156,7 +157,6 @@ export function binomialWerkzeug(huelle, { speicher, sichern }) {
     weg.innerHTML = ansicht === 'tab'
       ? tabelle(r, n)
       : `<div class="rw-bild">${histogramm(r, n)}<p class="rw-legende"><span><i class="blau"></i>gesucht</span><span><i class="grau"></i>übrige</span><span><i class="rot"></i>Erwartungswert μ</span></p></div>${schritteHtml(r.schritte.slice(0, -1))}${ergebnisHtml(r.leer ? 'keine' : 'eindeutig', 'Wahrscheinlichkeit', r.ergebnis)}${schritteHtml(r.schritte.slice(-1), r.schritte.length)}`;
-    sichern();
   };
   const fuelle = () => { q('#bn').value = z.n; q('#bp').value = z.p; q('#bArt').value = z.art; baueZeile(); zeichne(); };
   q('#bn').addEventListener('input', (e) => { z.n = e.target.value; zeichne(); });

@@ -5,6 +5,8 @@ import { icon } from './icons.js';
 
 export const FARBEN = ['#2563eb', '#e11d48', '#0d9488', '#7c3aed', '#d97706', '#0f172a'];
 
+const begrenzt = (zoom) => Math.max(0.02, Math.min(50, zoom));
+
 export class Grafik {
   constructor(huelle, { mitte = { x: 0, y: 0 }, einheiten = { x: 10, y: 8 }, zeiger = null, extra = null } = {}) {
     this.zeiger = zeiger;   // { down(q, e) → true wenn übernommen, move(q, e), up(q, e), hover(q) }
@@ -28,7 +30,7 @@ export class Grafik {
 
     huelle.querySelector('[data-z="rein"]').onclick = () => this.zoomUm(0.8);
     huelle.querySelector('[data-z="raus"]').onclick = () => this.zoomUm(1.25);
-    huelle.querySelector('[data-z="null"]').onclick = () => { this.kam = { cx: this.start.x, cy: this.start.y, zoom: 1 }; this.neu(); };
+    huelle.querySelector('[data-z="null"]').onclick = () => { this.kam = { cx: this.start.x, cy: this.start.y, zoom: 1 }; this.neu(); this.beiAnsicht?.(); };
     this._gesten();
     new ResizeObserver(() => this.neu()).observe(huelle);
   }
@@ -59,11 +61,12 @@ export class Grafik {
     q ??= { x: w / 2, y: h / 2 };
     this._ansicht();
     const a = this.ebene.toMath(q.x, q.y);
-    const zoom = Math.max(0.15, Math.min(10, this.kam.zoom / f));
+    const zoom = begrenzt(this.kam.zoom / f);
     this.kam.zoom = zoom;
     const { ux, uy } = this.einheitXY(w, h);
     this.kam = { zoom, cx: a.x - (q.x - w / 2) / ux, cy: a.y + (q.y - h / 2) / uy };
     this.neu();
+    this.beiAnsicht?.();
   }
 
   verschiebe(dx, dy) {
@@ -71,6 +74,7 @@ export class Grafik {
     const { ux, uy } = this.einheitXY(w, h);
     this.kam.cx -= dx / ux; this.kam.cy += dy / uy;
     this.neu();
+    this.beiAnsicht?.();
   }
 
   _gesten() {
@@ -105,11 +109,12 @@ export class Grafik {
         const r = c.getBoundingClientRect();
         const m = { x: (a.x + b.x) / 2 - r.left, y: (a.y + b.y) / 2 - r.top };
         const { w, h } = this.groesse();
-        const zoom = Math.max(0.15, Math.min(10, geste.z0 * Math.hypot(a.x - b.x, a.y - b.y) / geste.d0));
+        const zoom = begrenzt(geste.z0 * Math.hypot(a.x - b.x, a.y - b.y) / geste.d0);
         this.kam.zoom = zoom;
         const { ux, uy } = this.einheitXY(w, h);
         this.kam = { zoom, cx: geste.anker.x - (m.x - w / 2) / ux, cy: geste.anker.y + (m.y - h / 2) / uy };
         this.neu();
+        this.beiAnsicht?.();
       } else if (zug) {
         this.verschiebe(e.clientX - zug.x, e.clientY - zug.y);
         zug = { x: e.clientX, y: e.clientY };
