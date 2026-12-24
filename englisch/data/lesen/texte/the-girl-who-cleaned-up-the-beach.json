@@ -52,6 +52,26 @@
     "It should stop now because nobody helps"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "\"More than forty people turned up.\" What does \"turned up\" mean?",
+   "options": [
+    "Came to the event",
+    "Went back home",
+    "Turned the sound up",
+    "Said no to the invitation"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "\"I had never really looked.\" What does Chloe mean?",
+   "options": [
+    "She had not paid attention to the rubbish before",
+    "She had never been to the beach before",
+    "She usually walked with her eyes closed",
+    "The beach had always been perfectly clean"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -118,6 +138,48 @@
   {
    "question": "Suggest a project that young people could start in your town.",
    "sample": "Young people could organise a clothes swap, so that people exchange clothes instead of buying new ones, which saves resources and money."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "rocks",
+   "de": "Felsen"
+  },
+  {
+   "en": "gloves",
+   "de": "Handschuhe"
+  },
+  {
+   "en": "collected",
+   "de": "sammelte"
+  },
+  {
+   "en": "rubbish",
+   "de": "Müll"
+  },
+  {
+   "en": "volunteers",
+   "de": "Freiwillige"
+  },
+  {
+   "en": "waste",
+   "de": "Abfall"
+  },
+  {
+   "en": "habits",
+   "de": "Gewohnheiten"
+  },
+  {
+   "en": "introduced",
+   "de": "eingeführt"
+  },
+  {
+   "en": "harms",
+   "de": "schadet"
+  },
+  {
+   "en": "difference",
+   "de": "Unterschied"
   }
  ]
 }

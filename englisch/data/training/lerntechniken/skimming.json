@@ -29,7 +29,7 @@
      "correctIndex": 1
     },
     {
-     "text": "The red squirrel was once common all over Britain. Today, only about 280,000 are left, most of them in Scotland. The main reason is the grey squirrel, which was brought from North America in the 19th century and carries a disease that kills red squirrels.",
+     "text": "The red squirrel was once common all over Britain. Today it has disappeared from most of England, and most of those that are left live in Scotland. The main reason is the grey squirrel, which was brought from North America in the 19th century and carries a disease that kills red squirrels.",
      "question": "What is the text about?",
      "options": [
       "Animals in North America",
@@ -79,7 +79,7 @@
      "correctIndex": 1
     },
     {
-     "text": "Volunteers on the island of Skye have built a small library inside an old red telephone box. People can take a book and leave one in return. The idea has spread, and there are now hundreds of such \"phone box libraries\" in Britain.",
+     "text": "In one British village, the old red telephone box was not removed but turned into a tiny library. People can take a book and leave one in return. The idea has spread, and many such boxes can now be found across the country.",
      "question": "What is the main idea?",
      "options": [
       "Telephone boxes being used as small libraries",
@@ -209,6 +209,257 @@
       "Technology made photography available to everyone",
       "Photography is an expensive hobby",
       "The first photographs were taken by smartphones"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Textsorten erkennen",
+   "mode": "choice",
+   "seconds": 90,
+   "items": [
+    {
+     "text": "Preheat the oven to 180 degrees. Mix the butter and sugar, then add the eggs one at a time. Fold in the flour and bake for 25 minutes.",
+     "question": "What kind of text is this?",
+     "options": [
+      "a news report",
+      "a diary entry",
+      "a recipe"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Tuesday, 14 May. I can't believe it! I actually got the part in the school play. I was so nervous at the audition that my knees were shaking.",
+     "question": "What kind of text is this?",
+     "options": [
+      "a diary entry",
+      "a job advertisement",
+      "a set of instructions"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "I am writing to complain about the headphones I ordered from your website on 2 March. They arrived two weeks late, and the left side does not work.",
+     "question": "What is the purpose of the text?",
+     "options": [
+      "to recommend a shop",
+      "to complain about a product",
+      "to order new headphones"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Set in a small fishing town, this film follows two sisters who try to save their father's boat. The acting is superb, although the ending feels rushed. Four stars.",
+     "question": "What kind of text is this?",
+     "options": [
+      "a travel guide",
+      "a short story",
+      "a film review"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Police are looking for witnesses after a bicycle was taken from outside Central Station on Friday evening. Anyone with information should call the number below.",
+     "question": "What is the text mainly about?",
+     "options": [
+      "a stolen bicycle",
+      "a new railway station",
+      "a cycling race"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Do you love animals? Our shelter needs volunteers at weekends to walk dogs and clean cages. Come to our open day on Saturday and find out more!",
+     "question": "What is the writer's aim?",
+     "options": [
+      "to sell dogs",
+      "to find helpers",
+      "to report an accident"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Turn left out of the station, walk past the bank and take the second street on the right. The hostel is the yellow building opposite the park.",
+     "question": "What kind of text is this?",
+     "options": [
+      "a weather forecast",
+      "a complaint",
+      "directions"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Once upon a time, in a village where it never stopped snowing, there lived a clockmaker who had not spoken for seven years.",
+     "question": "What is this the beginning of?",
+     "options": [
+      "a story",
+      "a scientific report",
+      "a news article"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Argumente und Positionen",
+   "mode": "choice",
+   "seconds": 110,
+   "items": [
+    {
+     "text": "Homework is often defended as a way of practising skills. Yet in primary school, research suggests that its effect on results is small. What young children need after lessons is time to play, rest and read for pleasure.",
+     "question": "What is the writer's position?",
+     "options": [
+      "Homework should be longer in primary school",
+      "Homework does little for young children",
+      "Children should not read after school"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Some people dismiss space research as a waste of money. However, satellites warn us of storms, guide ambulances and measure melting ice. Much of what seems distant serves us every day.",
+     "question": "What is the main argument?",
+     "options": [
+      "Satellites are too expensive to build",
+      "Storms cannot be predicted at all",
+      "Space research has practical benefits on Earth"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Banning phones in schools may reduce distraction during lessons. It does not, however, teach pupils to use them sensibly, and that is a skill they will need for the rest of their lives.",
+     "question": "What does the writer suggest?",
+     "options": [
+      "A ban alone is not enough",
+      "Phones should be used in every lesson",
+      "Distraction is not a real problem"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Tourism brings jobs to many coastal towns. At the same time, rents rise, locals are pushed out and shops that sell bread are replaced by shops that sell souvenirs.",
+     "question": "Which summary fits best?",
+     "options": [
+      "Tourism only helps local people",
+      "Tourism has benefits but also serious costs",
+      "Souvenir shops are the main source of jobs"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "We are told that artificial intelligence will soon write our essays for us. Perhaps. But the point of writing an essay was never to own an essay; it was to learn how to think.",
+     "question": "What is the main point?",
+     "options": [
+      "Machines will never be able to write",
+      "Essays should be abolished",
+      "Writing matters because it trains thinking"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Voting at 16 would give young people a say in decisions that shape their future. Those who can work and pay taxes, supporters argue, should also be able to choose who spends the money.",
+     "question": "What is the text about?",
+     "options": [
+      "arguments for lowering the voting age",
+      "how taxes are calculated",
+      "why young people refuse to work"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Organic food is not automatically better for the climate. Because yields are often lower, more land may be needed to produce the same amount. The picture depends on the crop and the region.",
+     "question": "What is the main idea?",
+     "options": [
+      "Organic food is always bad for the climate",
+      "The climate effect of organic food is not simple",
+      "Organic farms produce more than others"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Welche Schlagzeile passt?",
+   "mode": "choice",
+   "seconds": 100,
+   "items": [
+    {
+     "text": "A group of pupils in Leeds has collected over 300 winter coats and given them to a local shelter. The idea came from a 12-year-old who noticed a man sleeping outside without one.",
+     "question": "Which headline fits best?",
+     "options": [
+      "Shop sells coats at half price",
+      "Leeds expects a cold winter",
+      "Pupils help homeless stay warm"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "After three years of building work, the city's central library reopened yesterday. It now has a café, study rooms and a floor just for children.",
+     "question": "Which headline fits best?",
+     "options": [
+      "Library opens its doors again",
+      "City closes its last library",
+      "New café looks for staff"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "A dog that went missing during a storm in March has been found 60 miles away. A farmer noticed it in his barn and took it to a vet, who read its microchip.",
+     "question": "Which headline fits best?",
+     "options": [
+      "Farmer buys a new dog",
+      "Lost dog turns up after months",
+      "Storm destroys a barn"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "From next term, meals in all primary schools in the district will include at least two kinds of vegetables, and sugary drinks will disappear from the canteens.",
+     "question": "Which headline fits best?",
+     "options": [
+      "Schools to close canteens",
+      "Vegetables become more expensive",
+      "Healthier lunches on the way"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Engineers have tested a small electric plane that can carry nine passengers. They hope it will one day connect islands without burning any fuel on board.",
+     "question": "Which headline fits best?",
+     "options": [
+      "Electric flights a step closer",
+      "Island airport to shut down",
+      "Fuel prices reach new high"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Fewer young people are learning to drive than twenty years ago. Experts point to the high cost of lessons and insurance, and to better public transport in cities.",
+     "question": "Which headline fits best?",
+     "options": [
+      "Driving test to become easier",
+      "Why the young are driving less",
+      "Buses cancelled in city centres"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "A retired teacher of 81 has finally received her university degree. She had to give up her studies in 1964 and decided to finish them after her husband died.",
+     "question": "Which headline fits best?",
+     "options": [
+      "University raises tuition fees",
+      "Teachers retire far too early",
+      "Never too late to graduate"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Residents of Harbour Street say that noise from a new night club keeps them awake. The owner has promised to install better sound protection by June.",
+     "question": "Which headline fits best?",
+     "options": [
+      "Neighbours complain about noise",
+      "Night club wins music prize",
+      "Street to be renamed in June"
      ],
      "correctIndex": 0
     }

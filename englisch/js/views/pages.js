@@ -131,6 +131,7 @@ export async function textView(entry, main){
   if(cloze) subs.push({ title: 'Lückentext', href: href(entry), anchor: 'lueckentext', done: store.isDone(idK) });
   if(data.keywords) subs.push({ title: 'Schlüsselwörter', href: href(entry), anchor: 'schluesselwoerter' });
   if(data.openQuestions?.length) subs.push({ title: 'Eigene Meinung', href: href(entry), anchor: 'vertiefung' });
+  if(data.examTasks?.length) subs.push({ title: 'Klausuraufgaben', href: href(entry), anchor: 'klausur' });
   sidebarFor(entry, subs);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
   const wrap = el(`<div class="text-wrap"><div class="text-main"></div><div class="text-side"></div></div>`);
@@ -198,6 +199,20 @@ export async function textView(entry, main){
     oq.addEventListener('input', e => { if(e.target.dataset.draft) store.setDraft(e.target.dataset.draft, e.target.value); });
     oq.querySelectorAll('textarea').forEach((ta, i) => attachCheck(ta, { id: ta.dataset.draft, draft: ta.dataset.draft, title: `${data.title} – Frage ${i + 1}`, task: data.openQuestions[i].question, href: href(entry) }));
     (data.keywords ? right : left).append(oq);
+  }
+  // Klausuraufgaben (Comprehension, Analysis, Evaluation) unter dem Text, mit Entwurf, Prüfen und Musterlösung
+  if(data.examTasks?.length){
+    const ex = el(`<section class="card" id="klausur"><div class="ex-head"><h3>Klausuraufgaben</h3></div>
+      ${data.examTasks.map((t, i) => { const k = `${entry.key}/k${i}`; return `<div class="w-task">
+        <div class="ex-head"><h3>${esc(t.part)}${t.words ? ` <small class="w-words">${esc(t.words)}</small>` : ''}</h3></div>
+        <p style="margin:0 0 12px">${words(t.prompt)}</p>
+        <textarea class="field" style="min-height:160px" placeholder="Dein Text …" data-draft="${k}">${esc(store.draft(k))}</textarea>
+        <button class="btn ghost small" data-sample style="margin-top:8px">Musterlösung zeigen</button>
+        <div class="sample" hidden style="margin-top:10px">${t.sample}</div></div>`; }).join('<hr class="w-sep">')}</section>`);
+    ex.addEventListener('click', e => { const b = e.target.closest('[data-sample]'); if(b){ const s = b.nextElementSibling; s.hidden = !s.hidden; b.textContent = s.hidden ? 'Musterlösung zeigen' : 'Musterlösung verbergen'; } });
+    ex.addEventListener('input', e => { if(e.target.dataset.draft) store.setDraft(e.target.dataset.draft, e.target.value); });
+    ex.querySelectorAll('textarea').forEach((ta, i) => attachCheck(ta, { id: ta.dataset.draft, draft: ta.dataset.draft, title: `${data.title} – ${data.examTasks[i].part}`, task: data.examTasks[i].prompt, href: href(entry) }));
+    left.append(ex);
   }
 }
 

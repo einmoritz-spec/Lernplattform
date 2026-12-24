@@ -15,8 +15,8 @@
      "who": "you",
      "options": [
       "I see your point, but I'm not sure I agree. Phones can be useful for research.",
-      "That's stupid. You are wrong.",
-      "I agree with you, but I think you are wrong."
+      "I see your point, but I'm not sure I'm agree. Phones can be useful for research.",
+      "I see your point, but I don't think so as you. Phones can be useful for research."
      ],
      "correctIndex": 0
     },
@@ -28,8 +28,8 @@
      "who": "you",
      "options": [
       "That may be true, but a complete ban seems a bit extreme to me.",
-      "That is maybe true but I mean not so.",
-      "Yes. No. Maybe."
+      "That can be, but a complete ban is looking a bit extremely to me.",
+      "That may be true, but I find a complete ban something extreme."
      ],
      "correctIndex": 0
     },
@@ -41,8 +41,8 @@
      "who": "you",
      "options": [
       "What about allowing them only in certain lessons?",
-      "I suggest that we make nothing.",
-      "You should suggest something."
+      "What about to allow them only in certain lessons?",
+      "How would it be, we allow them only in certain lessons?"
      ],
      "correctIndex": 0
     },
@@ -53,9 +53,9 @@
     {
      "who": "you",
      "options": [
-      "Exactly – that way we get the advantages without the distraction.",
-      "Exactly – that way we have the advantages without distract.",
-      "Yes, I always win discussions."
+      "Exactly. That way we get the advantages without the distraction.",
+      "Exactly. On this way we get the advantages without the distraction.",
+      "Exactly. That way we become the advantages without the distraction."
      ],
      "correctIndex": 0
     }
@@ -73,8 +73,8 @@
      "who": "you",
      "options": [
       "I'd like to say something. In my opinion, school uniforms are a good idea.",
-      "I want say something. By my opinion, school uniforms are a good idea.",
-      "I would like to say something. For me school uniforms are good idea."
+      "I'd like to say something. After my opinion, school uniforms are a good idea.",
+      "I'd like to say something. My meaning is that school uniforms are a good idea."
      ],
      "correctIndex": 0
     },
@@ -85,9 +85,9 @@
     {
      "who": "you",
      "options": [
-      "First of all, nobody would be teased because of expensive clothes.",
-      "First of all, nobody would tease because of expensive clothes.",
-      "First of all, nobody would be teasing because of clothes expensive."
+      "First of all, nobody would be teased because of cheap clothes.",
+      "First of all, nobody would tease because of cheap clothes.",
+      "At first, nobody would be teased because from cheap clothes."
      ],
      "correctIndex": 0
     },
@@ -99,8 +99,8 @@
      "who": "you",
      "options": [
       "I see your point, but you could still express yourself with hairstyles or accessories.",
-      "I see your point, but you could express you self with hairstyles or accessories.",
-      "I see you point, but you can still express yourself by hairstyles."
+      "I see your point, but you could still express you with hairstyles or accessories.",
+      "I see your point, but one could still express itself with hairstyles or accessories."
      ],
      "correctIndex": 0
     },
@@ -112,8 +112,66 @@
      "who": "you",
      "options": [
       "I partly agree, but I think students should be allowed to choose their own clothes.",
-      "I partly agree, but I think students should allowed to choose their clothes.",
-      "I partly agree, but I mean students shall choose own clothes."
+      "I partly agree, but I think students should allowed to choose their own clothes.",
+      "I'm partly agreeing, but I think students shall may choose their own clothes."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Klassenfahrt",
+   "situation": "Ihr plant eine Klassenfahrt. Sophie will unbedingt in eine Großstadt, du denkst an die Kosten.",
+   "lines": [
+    {
+     "who": "Sophie",
+     "text": "We should definitely go to Berlin. It's the best choice."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I can see why you'd like that, but wouldn't it be rather expensive?",
+      "I can see why you'd like that, but would it not be rather expensively?",
+      "I can see why you like that, but will it not to be rather expensive?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Sophie",
+     "text": "Not if we book early. There are cheap hostels."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Fair enough. Have you looked up the train fares as well?",
+      "Fair enough. Have you looked after the train fares as well?",
+      "Fair enough. Did you already looked up the train fares as well?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Sophie",
+     "text": "No, I haven't. Good point."
+    },
+    {
+     "who": "you",
+     "options": [
+      "How about finding out the prices and deciding on Friday?",
+      "How about to find out the prices and to decide on Friday?",
+      "How about we will find out the prices and decide until Friday?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Sophie",
+     "text": "Fine by me. But I still think Berlin would be brilliant."
+    },
+    {
+     "who": "you",
+     "options": [
+      "It might well be. Let's see whether everyone can afford it.",
+      "It might good be. Let's see if everyone can effort it.",
+      "It can be well. Let's look whether all can afford themselves it."
      ],
      "correctIndex": 0
     }

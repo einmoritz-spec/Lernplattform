@@ -59,23 +59,23 @@
      "true": false
     },
     {
-     "statement": "'fast' means 'fast'.",
+     "statement": "'fast' means 'fast' (beinahe).",
      "true": false
     },
     {
-     "statement": "'kind' means 'nett'.",
+     "statement": "'crisps' means 'Kartoffelchips'.",
      "true": true
     },
     {
-     "statement": "'rock' means 'Rock'.",
+     "statement": "'rock' means 'Rock' (das Kleidungsstück).",
      "true": false
     },
     {
-     "statement": "'rat' means 'Rat'.",
+     "statement": "'rat' means 'Rat' (Ratschlag).",
      "true": false
     },
     {
-     "statement": "'arm' means 'arm'.",
+     "statement": "'arm' means 'arm' (nicht reich).",
      "true": false
     },
     {
@@ -88,7 +88,7 @@
    "title": "Grundlagen 2",
    "items": [
     {
-     "statement": "'become' means 'bekommen'.",
+     "statement": "'overtake' means 'übernehmen'.",
      "true": false
     },
     {
@@ -104,7 +104,7 @@
      "true": false
     },
     {
-     "statement": "'bad' means 'Bad'.",
+     "statement": "'wall' means 'Wall' (Erdwall um eine Burg).",
      "true": false
     },
     {
@@ -120,7 +120,7 @@
      "true": true
     },
     {
-     "statement": "'also' means 'also'.",
+     "statement": "'also' means 'also' (deshalb).",
      "true": false
     },
     {
@@ -137,7 +137,7 @@
      "true": true
     },
     {
-     "statement": "'bald' means 'bald'.",
+     "statement": "'bald' means 'bald' (in Kürze).",
      "true": false
     },
     {
@@ -317,11 +317,11 @@
      "true": true
     },
     {
-     "statement": "'still' means 'still'.",
+     "statement": "'still' in 'Are you still hungry?' means 'leise'.",
      "true": false
     },
     {
-     "statement": "'actual' means 'tatsächlich'.",
+     "statement": "'sensitive' means 'empfindlich'.",
      "true": true
     },
     {
@@ -342,8 +342,8 @@
    "title": "Fortgeschritten 4",
    "items": [
     {
-     "statement": "'sensible' means 'sensibel'.",
-     "true": false
+     "statement": "'puzzled' means 'verwirrt'.",
+     "true": true
     },
     {
      "statement": "'mobbing' means 'Bedrängen (durch eine Menge)'.",
@@ -461,7 +461,7 @@
      "true": true
     },
     {
-     "statement": "'director' means 'Direktor'.",
+     "statement": "'director' means 'Schulleiter'.",
      "true": false
     },
     {
@@ -477,7 +477,7 @@
      "true": true
     },
     {
-     "statement": "'pass' means 'Pass'.",
+     "statement": "'pass' means 'Reisepass'.",
      "true": false
     },
     {
@@ -485,7 +485,7 @@
      "true": true
     },
     {
-     "statement": "'control' means 'kontrollieren'.",
+     "statement": "'to control tickets' means 'Fahrkarten kontrollieren'.",
      "true": false
     }
    ]
@@ -510,7 +510,7 @@
      "true": true
     },
     {
-     "statement": "'corn' means 'Korn'.",
+     "statement": "'corn' can mean 'Korn' (Schnaps).",
      "true": false
     },
     {
@@ -588,7 +588,7 @@
      "true": false
     },
     {
-     "statement": "'rate' means 'Rate'.",
+     "statement": "'rate' means 'Rate' (Ratenzahlung).",
      "true": false
     },
     {
@@ -633,7 +633,7 @@
      "true": true
     },
     {
-     "statement": "'promotion' means 'Promotion'.",
+     "statement": "'promotion' means 'Promotion' (Doktortitel).",
      "true": false
     },
     {

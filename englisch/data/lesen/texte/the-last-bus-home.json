@@ -1,7 +1,7 @@
 {
  "title": "The Last Bus Home",
  "grade": 12,
- "text": "The bus to Ballymore only ran twice a day now. Ciara knew the timetable by heart: 7.40 in the morning, 5.15 in the evening. If you missed the evening bus, you walked eleven kilometres or you stayed in town. Tonight, for the first time, she would not be on it.\n\nShe sat on her suitcase at the bus stop outside the old creamery, which had closed when she was six. Across the road was the shop where Mrs Doyle had sold bread, stamps, fishing hooks and gossip for forty years. Its windows were covered with newspaper now. The school had closed two years ago; the younger children were driven to town in a minibus that smelled of wet coats. Of the fourteen pupils in her class, only three still lived in the village.\n\n\"You'll be back,\" her father had said that morning, without looking at her. He had been saying it all summer, like a prayer. He had said it to her brother Seán, too, four years ago, when Seán left for Dublin, and then for Sydney. Seán came home every second Christmas now, with a suntan and an accent that made their mother laugh and cry at the same time.\n\nCiara had a place at university in Galway to study marine biology. She had wanted it more than anything. She had imagined the lecture halls, the friends she would make, the cinema, the cafés where nobody knew who her grandfather had been or what had happened at the parish disco in 2019. And yet, now that the moment had come, she found herself looking at everything as if she had to remember it for an exam: the grey stone wall with the yellow lichen, the smell of turf smoke, the way the clouds sat on the top of the hill like a hat.\n\nAt 5.14 her mother's car came round the corner. Her mother got out, but she did not say anything. She just put a paper bag into Ciara's hands. Inside were four of her brown scones, still warm, wrapped in a tea towel.\n\n\"There's no proper bread in the city,\" her mother said.\n\n\"Mam, there's a bakery on every corner in Galway.\"\n\n\"Not proper bread.\"\n\nThe bus appeared at the end of the road, its headlights on although it was still light. Ciara stood up. She wanted to say something important, something that would make leaving all right, but all she could think of was the timetable.\n\n\"Seven forty and five fifteen,\" she said.\n\nHer mother smiled for the first time that day. \"We'll be here,\" she said.\n\nFrom the back window, Ciara watched the village grow smaller until the bend in the road swallowed it, and only the hill was left, with its cloud on top, exactly where it had always been.",
+ "text": "The Ballymore bus only ran twice a day now. Ciara knew the timetable by heart: 7.40 in the morning, 5.15 in the evening. All through school, if you missed the evening bus home, you walked eleven kilometres or you stayed in town. Tonight, for the first time, the bus would take her away instead of bringing her back.\n\nShe sat on her suitcase at the bus stop outside the old creamery, which had closed when she was six. Across the road was the shop where Mrs Doyle had sold bread, stamps, fishing hooks and gossip for forty years. Its windows were covered with newspaper now. The school had closed two years ago; the younger children were driven to town in a minibus that smelled of wet coats. Of the fourteen pupils in her class, only three still lived in the village.\n\n\"You'll be back,\" her father had said that morning, without looking at her. He had been saying it all summer, like a prayer. He had said it to her brother Seán, too, four years ago, when Seán left for Dublin, and then for Sydney. Seán came home every second Christmas now, with a suntan and an accent that made their mother laugh and cry at the same time.\n\nCiara had a place at university in Galway to study marine biology. She had wanted it more than anything. She had imagined the lecture halls, the friends she would make, the cinema, the cafés where nobody knew who her grandfather had been or what had happened at the parish disco in 2019. And yet, now that the moment had come, she found herself looking at everything as if she had to remember it for an exam: the grey stone wall with the yellow lichen, the smell of turf smoke, the way the clouds sat on the top of the hill like a hat.\n\nAt 5.14 her mother's car came round the corner. Her mother got out, but she did not say anything. She just put a paper bag into Ciara's hands. Inside were four of her brown scones, still warm, wrapped in a tea towel.\n\n\"There's no proper bread in the city,\" her mother said.\n\n\"Mam, there's a bakery on every corner in Galway.\"\n\n\"Not proper bread.\"\n\nThe bus appeared at the end of the road, its headlights on although it was still light. Ciara stood up. She wanted to say something important, something that would make leaving all right, but all she could think of was the timetable.\n\n\"Seven forty and five fifteen,\" she said.\n\nHer mother smiled for the first time that day. \"We'll be here,\" she said.\n\nFrom the back window, Ciara watched the village grow smaller until the bend in the road swallowed it, and only the hill was left, with its cloud on top, exactly where it had always been.",
  "questions": [
   {
    "question": "What does the bus timetable tell us about Ballymore?",
@@ -52,6 +52,36 @@
     "The weather will change soon"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does the simile 'like a prayer' tell us about the father's words?",
+   "options": [
+    "He says them loudly in church every Sunday morning",
+    "He does not really care whether his daughter returns",
+    "He repeats them hopefully because he cannot be sure",
+    "He is joking in order to make his children laugh"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why does the mother insist that there is 'no proper bread' in the city?",
+   "options": [
+    "She has tried all the bakeries in Galway and disliked them",
+    "It is her indirect way of showing love and concern",
+    "She wants Ciara to open a bakery there after her studies",
+    "She believes that the shops in Galway are closed at weekends"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Ciara's mother mean by 'We'll be here'?",
+   "options": [
+    "The family will wait at the bus stop all night",
+    "The parents are planning never to go on holiday",
+    "She will follow Ciara to Galway on the next bus",
+    "Ciara will always be welcome to come home"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -83,7 +113,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Ciara's father drives her to the bus stop.",
+   "question": "Ciara's father looks at her when he speaks to her in the morning.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +148,76 @@
   {
    "question": "Discuss what could be done to keep young people in rural areas.",
    "sample": "To keep young people in the countryside, rural areas need good public transport, fast internet, schools, doctors and affordable housing. Remote work could allow people to live in villages while working for city companies, and universities could open smaller branches in regional towns. However, many young people want to experience city life, and that is natural. The aim should be that they have a real choice to come back."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "timetable",
+   "de": "Fahrplan"
+  },
+  {
+   "en": "suitcase",
+   "de": "Koffer"
+  },
+  {
+   "en": "creamery",
+   "de": "Molkerei"
+  },
+  {
+   "en": "gossip",
+   "de": "Klatsch, Tratsch"
+  },
+  {
+   "en": "newspaper",
+   "de": "Zeitungspapier"
+  },
+  {
+   "en": "pupils",
+   "de": "Schüler/innen"
+  },
+  {
+   "en": "village",
+   "de": "Dorf"
+  },
+  {
+   "en": "suntan",
+   "de": "Sonnenbräune"
+  },
+  {
+   "en": "accent",
+   "de": "Akzent"
+  },
+  {
+   "en": "imagined",
+   "de": "sich vorgestellt"
+  },
+  {
+   "en": "headlights",
+   "de": "Scheinwerfer"
+  },
+  {
+   "en": "bend",
+   "de": "Kurve"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise what happens on the day Ciara leaves her village.",
+   "words": "ca. 150 Wörter",
+   "sample": "Ciara is about to leave her village to study marine biology at university in Galway. In the morning, her father tells her, as he has done all summer, that she will come back. In the afternoon, she waits with her suitcase at the bus stop near a creamery that shut down long ago.<br><br>While she is waiting, she thinks about how the village has changed: the shop and the school have closed, and many of her former classmates have moved away, as has her brother. Although she has been longing for city life, she now looks closely at her surroundings in order to remember them.<br><br>Just before the bus arrives, her mother drives up and gives her some warm scones. Ciara would like to say something meaningful but only manages to repeat the bus times. Her mother answers that the family will be there, and Ciara watches her home disappear."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse the function of the setting and of symbolic details in the story.",
+   "words": "ca. 200 Wörter",
+   "sample": "The setting is much more than a background: it reflects both the decline of the village and Ciara's inner state. The closed creamery, the shop windows 'covered with newspaper' and the empty school show a community that is losing its life. These places are connected with memories, for instance of Mrs Doyle selling 'bread, stamps, fishing hooks and gossip', a list that brings the lively past back for a moment.<br><br>At the same time, the landscape is described with great tenderness. The 'yellow lichen', the 'smell of turf smoke' and the clouds 'like a hat' appeal to the senses. Ciara notices them precisely because she is about to lose them.<br><br>The timetable works as a leitmotif. It opens the story, stands for isolation and returns at the end as a promise that there is a way back.<br><br>The scones are another symbol. They are 'still warm' and wrapped in a tea towel, like a piece of home that her mother can give her without having to speak about feelings. Finally, the hill that remains when everything else has disappeared suggests permanence in a time of change."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Write the diary entry Ciara might write on her first evening in Galway.",
+   "words": "ca. 200 Wörter",
+   "sample": "Dear diary,<br><br>I'm sitting on a bed that isn't mine, under a window that looks straight into another window. I made it! I should be dancing round the room. Instead I've eaten one of Mam's scones very slowly so that there will still be three tomorrow.<br><br>Galway is exactly what I wanted. There are people everywhere, and not one of them knows about my grandfather or that stupid disco. I walked past two cafés and a cinema and nobody even looked at me. It felt wonderful for about an hour. Then it felt strange.<br><br>I keep seeing the hill. Why didn't I say anything at the bus stop? Seven forty and five fifteen! Of all the things in the world! But I think Mam understood. She smiled, and she said they'd be there.<br><br>Dad thinks I'll be back, and maybe I will be. Not to stay, not yet. I want to learn about the sea first. I'll ring them on Sunday and tell them about my lectures. And I might admit that the bread here is only all right."
   }
  ]
 }

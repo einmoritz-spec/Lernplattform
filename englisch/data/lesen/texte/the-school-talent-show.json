@@ -1,7 +1,7 @@
 {
  "title": "The School Talent Show",
  "grade": 6,
- "text": "Every year, our school organises a talent show, and this year I finally decided to take part. I practised singing my favourite song every day after school for three weeks. My best friend helped me choose a nice dress to wear.\n\nOn the day of the show, I felt very nervous backstage. Before my turn, I watched other students dance, play instruments, and even do magic tricks. When my name was called, I walked onto the stage and started to sing.\n\nAt first, my voice was shaking, but the audience smiled and clapped along, which made me feel much braver. After the show, my teacher told me I had a beautiful voice. I didn't win a prize, but I was really proud that I had the courage to try.",
+ "text": "Every year, our school organises a talent show, and this year I finally decided to take part. I had wanted to do it for a long time, but I had never been brave enough. For three weeks, I practised my favourite song every day after school. My little brother complained that he could hear it in his dreams. My best friend Jada listened to me again and again and helped me to choose a nice dress.\n\nOn the day of the show, I felt very nervous backstage. My hands were cold and my stomach hurt. While I was waiting for my turn, I watched other pupils dance, play instruments and even do magic tricks. A boy from Year 9 dropped all his cards, but he simply laughed, picked them up and carried on. Everybody clapped for him.\n\nThen my name was called. I walked onto the stage and started to sing. At first, my voice was shaking, but then I saw Jada in the second row. She smiled, and soon the audience was clapping along, which made me feel much braver.\n\nAfter the show, my music teacher told me that I had a beautiful voice and asked me to join the school choir. I didn't win a prize, but I was really proud that I'd had the courage to try.",
  "questions": [
   {
    "question": "How long did the narrator practise singing?",
@@ -52,6 +52,36 @@
     "Having practised for a whole month"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What did the boy from Year 9 do when he dropped his cards?",
+   "options": [
+    "He ran off the stage",
+    "He started to cry",
+    "He asked the narrator for help",
+    "He laughed and carried on"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "\"I had never been brave enough.\" Why had the narrator not taken part before?",
+   "options": [
+    "The narrator had been too young to sing",
+    "The school had never had a show",
+    "The narrator had been too afraid",
+    "The narrator had not had a dress"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What did the music teacher ask the narrator to do?",
+   "options": [
+    "Sing the song again",
+    "Join the school choir",
+    "Help to organise the next show",
+    "Teach Jada to sing"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -65,7 +95,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The narrator played the guitar.",
+   "question": "The narrator only practised at weekends.",
    "options": [
     "richtig",
     "falsch",
@@ -99,6 +129,15 @@
     "nicht im Text"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "The narrator saw Jada from the stage.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
   }
  ],
  "openQuestions": [
@@ -109,6 +148,48 @@
   {
    "question": "Have you ever had to do something that made you nervous? What happened?",
    "sample": "Once I had to give a presentation in front of my whole class. I was very nervous at the beginning, but once I started talking, I calmed down and it went better than I expected."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "brave",
+   "de": "mutig"
+  },
+  {
+   "en": "practised",
+   "de": "übte"
+  },
+  {
+   "en": "complained",
+   "de": "beschwerte sich"
+  },
+  {
+   "en": "backstage",
+   "de": "hinter der Bühne"
+  },
+  {
+   "en": "stomach",
+   "de": "Magen"
+  },
+  {
+   "en": "tricks",
+   "de": "Kunststücke"
+  },
+  {
+   "en": "voice",
+   "de": "Stimme"
+  },
+  {
+   "en": "audience",
+   "de": "Publikum"
+  },
+  {
+   "en": "choir",
+   "de": "Chor"
+  },
+  {
+   "en": "courage",
+   "de": "Mut"
   }
  ]
 }

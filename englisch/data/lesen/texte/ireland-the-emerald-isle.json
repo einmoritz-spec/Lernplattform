@@ -52,6 +52,36 @@
     "It is exactly the same as English"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why was the potato disease such a disaster?",
+   "options": [
+    "Ireland sold all its potatoes to the USA",
+    "The disease also made people and animals ill",
+    "Potatoes were the only plant that grew there",
+    "Poor families depended on potatoes for food"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What can you conclude about Ireland before the 1990s?",
+   "options": [
+    "Many tech companies already had offices there",
+    "There was often not enough work for young people",
+    "It was one of the richest countries in Europe",
+    "Hardly anyone ever left the island"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the writer mention the river in Chicago?",
+   "options": [
+    "To show that Chicago is the capital of Irish culture",
+    "To show how far Irish traditions have spread",
+    "To criticise how Americans treat their rivers",
+    "To explain why Ireland is called the Emerald Isle"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -160,6 +190,26 @@
   {
    "en": "nicknamed",
    "de": "mit dem Spitznamen versehen"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise how Ireland's economic situation has changed over time.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "In the 1840s, many Irish families were so poor that they depended on potatoes. When the harvest was destroyed, about a million people died and even more left the country.<br><br>For a long time afterwards, Ireland remained one of the poorest countries in Western Europe, and many young people looked for work abroad. In the 1990s, however, the economy grew very quickly. Today large technology firms have their European headquarters in Dublin, which is now a young, international city."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Explain how the writer creates a positive image of Ireland without hiding its problems.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer opens with the attractive nickname 'the Emerald Isle' and 'green fields and hills'. Difficult topics follow: the word 'terrible' underlines the suffering during the famine, and figures show how many people were affected.<br><br>After that, the tone becomes optimistic again. 'This changed in the 1990s' marks a turning point, and expressions such as 'proud of their culture', 'rich literary tradition' and 'an impressive number' express admiration. Because the problems are mainly placed in the past, readers are left with the picture of a successful, lively country."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether small languages like Irish should be taught at school.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "There are good reasons for teaching Irish. A language is part of a country's identity, and it gives access to old songs, stories and place names. If children do not learn it, it may disappear.<br><br>On the other hand, lessons take time which could be used for other subjects, and many pupils hardly use Irish outside school. I still think it should be taught, but in a lively way, with music, games and real conversations, so that pupils enjoy speaking it."
   }
  ]
 }

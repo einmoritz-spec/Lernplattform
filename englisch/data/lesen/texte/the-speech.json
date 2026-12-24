@@ -52,6 +52,36 @@
     "Disappointed with his teacher"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does “had been dreading” tell us about Daniel?",
+   "options": [
+    "He had been looking forward to the day",
+    "He had forgotten all about the speech",
+    "He had been too busy to think about it",
+    "He had been very afraid of what was coming"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why does Daniel start his speech by stammering openly?",
+   "options": [
+    "Because he had not practised the first sentence",
+    "To make the boys from primary school laugh",
+    "To let the class experience what he is talking about",
+    "Because he wanted to stop and sit down"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How does Daniel feel when people finish his sentences for him?",
+   "options": [
+    "Grateful that he does not have to speak",
+    "Proud that they understand him so well",
+    "As if what he has to say is not important",
+    "Surprised that they are listening at all"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -83,13 +113,13 @@
    "correctIndex": 0
   },
   {
-   "question": "His speech was about animals.",
+   "question": "Daniel's little sister also has a stammer.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 1
+   "correctIndex": 2
   },
   {
    "question": "The class clapped after his speech.",
@@ -118,6 +148,76 @@
   {
    "question": "Explain the message of Daniel's speech.",
    "sample": "Daniel asks his classmates to listen more patiently to people who need more time to speak. He explains that finishing other people's sentences, even when it is meant kindly, can make them feel that their words are not important. The message is that everyone deserves to be heard in their own way."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "dreading",
+   "de": "graute vor"
+  },
+  {
+   "en": "stammered",
+   "de": "stotterte"
+  },
+  {
+   "en": "jaw",
+   "de": "Kiefer"
+  },
+  {
+   "en": "stared",
+   "de": "starrten"
+  },
+  {
+   "en": "avoid",
+   "de": "vermeiden"
+  },
+  {
+   "en": "announced",
+   "de": "ankündigte"
+  },
+  {
+   "en": "patient",
+   "de": "geduldig"
+  },
+  {
+   "en": "breathing",
+   "de": "Atmen, Atmung"
+  },
+  {
+   "en": "pause",
+   "de": "eine Pause machen"
+  },
+  {
+   "en": "shaking",
+   "de": "zittern"
+  },
+  {
+   "en": "coughed",
+   "de": "hustete"
+  },
+  {
+   "en": "disappear",
+   "de": "verschwinden"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise how Daniel gets from avoiding speaking to giving his speech.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Since the age of six, Daniel has had a stammer, and at school he usually says as little as possible. When his teacher offers him a written task instead of a speech, he nearly accepts, but then decides to try.<br><br>He picks a topic about listening and prepares carefully by practising in front of a mirror and his sister and by learning how to breathe. In class, he is very nervous at first. However, he manages to speak openly about his experiences, and his classmates applaud."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine how the author creates tension before Daniel begins to speak.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The first sentence already creates tension: Daniel 'had been dreading this moment', but we do not yet know why. The flashback about his childhood then shows how much is at stake.<br><br>When his name is called, the action slows down. Short sentences such as 'For a long moment, nothing came out' and 'Somebody coughed' make the silence almost audible. Physical details like shaking hands and 'twenty-eight faces' let readers share his fear. The deep breath is the turning point before he finally speaks."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether pupils who are afraid of speaking should be allowed to do a written task instead.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Such an offer can be a great relief. Being forced to speak might make the fear even worse, and a written task can also show what a pupil has learned.<br><br>However, if pupils always avoid difficult situations, they never discover what they are able to do. Daniel's story shows how important such an experience can be. I think teachers should offer help, for example more time or a smaller audience, and leave the choice to the pupil. Nobody should be forced, but everybody should be encouraged."
   }
  ]
 }

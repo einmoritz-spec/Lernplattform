@@ -6,7 +6,7 @@
    "en": "action",
    "de": "Handlung, Tat",
    "fake": "Aktion",
-   "fakeEn": "campaign, special offer",
+   "fakeEn": "campaign, special offer, promotion, deal",
    "lvl": 2,
    "ex": "We need [action], not just words.",
    "opts": [
@@ -23,7 +23,7 @@
    "en": "actual",
    "de": "tatsächlich, eigentlich",
    "fake": "aktuell",
-   "fakeEn": "current, up-to-date",
+   "fakeEn": "current, up-to-date, topical, latest",
    "lvl": 2,
    "ex": "The [actual] cost was much higher than we thought.",
    "opts": [
@@ -40,7 +40,7 @@
    "en": "actually",
    "de": "eigentlich, tatsächlich",
    "fake": "aktuell",
-   "fakeEn": "currently",
+   "fakeEn": "currently, at the moment, at present, presently",
    "lvl": 2,
    "ex": "I thought it was easy, but it's [actually] quite hard.",
    "opts": [
@@ -56,8 +56,8 @@
   {
    "en": "also",
    "de": "auch",
-   "fake": "also",
-   "fakeEn": "so, therefore",
+   "fake": "also (deshalb)",
+   "fakeEn": "so, therefore, well",
    "lvl": 1,
    "ex": "I like pizza, and I [also] like pasta.",
    "opts": [
@@ -90,7 +90,7 @@
   {
    "en": "arm",
    "de": "Arm (Körperteil)",
-   "fake": "arm",
+   "fake": "arm (nicht reich)",
    "fakeEn": "poor",
    "lvl": 1,
    "ex": "He broke his [arm] when he fell off his bike.",
@@ -108,7 +108,7 @@
    "en": "art",
    "de": "Kunst",
    "fake": "Art",
-   "fakeEn": "kind, type, way",
+   "fakeEn": "kind, type, sort, way",
    "lvl": 1,
    "ex": "My favourite subject at school is [art].",
    "opts": [
@@ -124,8 +124,8 @@
   {
    "en": "bad",
    "de": "schlecht, schlimm",
-   "fake": "Bad",
-   "fakeEn": "bath, bathroom",
+   "fake": "Bad (Badezimmer)",
+   "fakeEn": "bathroom, bath",
    "lvl": 1,
    "ex": "The weather was really [bad] yesterday.",
    "opts": [
@@ -141,7 +141,7 @@
   {
    "en": "bald",
    "de": "kahl, glatzköpfig",
-   "fake": "bald",
+   "fake": "bald (in Kürze)",
    "fakeEn": "soon",
    "lvl": 1,
    "ex": "My grandpa is completely [bald].",
@@ -210,7 +210,7 @@
    "en": "blank",
    "de": "leer, unbeschrieben",
    "fake": "blank",
-   "fakeEn": "shiny, polished",
+   "fakeEn": "shiny, bare, polished",
    "lvl": 3,
    "ex": "Write your name on the [blank] line.",
    "opts": [
@@ -244,7 +244,7 @@
    "en": "brand",
    "de": "Marke",
    "fake": "Brand",
-   "fakeEn": "fire",
+   "fakeEn": "fire, blaze",
    "lvl": 2,
    "ex": "Which [brand] of trainers do you like best?",
    "opts": [
@@ -295,7 +295,7 @@
    "en": "build",
    "de": "bauen",
    "fake": "Bild",
-   "fakeEn": "picture",
+   "fakeEn": "picture, image",
    "lvl": 1,
    "ex": "They want to [build] a new school here.",
    "opts": [
@@ -312,7 +312,7 @@
    "en": "caution",
    "de": "Vorsicht",
    "fake": "Kaution",
-   "fakeEn": "deposit",
+   "fakeEn": "deposit, bail",
    "lvl": 2,
    "ex": "Please drive with [caution] – the road is icy.",
    "opts": [
@@ -346,7 +346,7 @@
    "en": "chips",
    "de": "Pommes frites (BE)",
    "fake": "Chips",
-   "fakeEn": "crisps (BE)",
+   "fakeEn": "crisps, potato chips",
    "lvl": 2,
    "ex": "We had fish and [chips] by the sea.",
    "opts": [
@@ -363,7 +363,7 @@
    "en": "closet",
    "de": "(Wand-)Schrank (AE)",
    "fake": "Klosett",
-   "fakeEn": "toilet",
+   "fakeEn": "toilet, loo",
    "lvl": 3,
    "ex": "Hang your coat in the [closet].",
    "opts": [
@@ -380,7 +380,7 @@
    "en": "concern",
    "de": "Sorge; betreffen",
    "fake": "Konzern",
-   "fakeEn": "company, corporation",
+   "fakeEn": "company, corporation, group, firm",
    "lvl": 2,
    "ex": "Climate change is a big [concern] for young people.",
    "opts": [
@@ -447,8 +447,8 @@
   {
    "en": "control",
    "de": "steuern, beherrschen",
-   "fake": "kontrollieren",
-   "fakeEn": "check",
+   "fake": "kontrollieren (prüfen)",
+   "fakeEn": "check, inspect, examine",
    "lvl": 2,
    "ex": "He couldn't [control] his anger.",
    "opts": [
@@ -464,8 +464,8 @@
   {
    "en": "corn",
    "de": "Mais (AE); Getreide (BE)",
-   "fake": "Korn",
-   "fakeEn": "grain",
+   "fake": "Korn (Schnaps)",
+   "fakeEn": "schnapps, grain",
    "lvl": 3,
    "ex": "We had [corn] on the cob at the barbecue.",
    "opts": [
@@ -474,15 +474,15 @@
     "seeds"
    ],
    "deOpts": [
-    "Korn",
-    "Weizen"
+    "Korn (Schnaps)",
+    "Horn"
    ]
   },
   {
    "en": "critic",
    "de": "Kritiker, Kritikerin",
    "fake": "Kritik",
-   "fakeEn": "criticism; review",
+   "fakeEn": "criticism, review, critique",
    "lvl": 2,
    "ex": "The film [critic] gave it five stars.",
    "opts": [
@@ -532,8 +532,8 @@
   {
    "en": "director",
    "de": "Regisseur/in; Geschäftsführer/in",
-   "fake": "Direktor (Schule)",
-   "fakeEn": "head teacher, principal",
+   "fake": "Schuldirektor",
+   "fakeEn": "head teacher, headteacher, principal, headmaster, headmistress",
    "lvl": 2,
    "ex": "The [director] of the film won an Oscar.",
    "opts": [
@@ -635,7 +635,7 @@
    "en": "fabric",
    "de": "Stoff",
    "fake": "Fabrik",
-   "fakeEn": "factory",
+   "fakeEn": "factory, works, plant",
    "lvl": 2,
    "ex": "This shirt is made of a soft [fabric].",
    "opts": [
@@ -685,7 +685,7 @@
   {
    "en": "fast",
    "de": "schnell",
-   "fake": "fast",
+   "fake": "fast (beinahe)",
    "fakeEn": "almost, nearly",
    "lvl": 1,
    "ex": "Cheetahs can run very [fast].",
@@ -703,7 +703,7 @@
    "en": "flipper",
    "de": "Flosse",
    "fake": "Flipper",
-   "fakeEn": "pinball machine",
+   "fakeEn": "pinball machine, pinball",
    "lvl": 2,
    "ex": "Seals use their [flippers] to swim.",
    "opts": [
@@ -737,7 +737,7 @@
    "en": "fraction",
    "de": "Bruchteil; Bruch (Mathe)",
    "fake": "Fraktion",
-   "fakeEn": "parliamentary group",
+   "fakeEn": "parliamentary group, parliamentary party",
    "lvl": 3,
    "ex": "Only a [fraction] of the money reached the poor.",
    "opts": [
@@ -788,7 +788,7 @@
    "en": "gross",
    "de": "eklig, widerlich",
    "fake": "groß",
-   "fakeEn": "big, tall",
+   "fakeEn": "big, tall, large",
    "lvl": 1,
    "ex": "Ugh, this soup tastes [gross]!",
    "opts": [
@@ -805,7 +805,7 @@
    "en": "gymnasium",
    "de": "Turnhalle",
    "fake": "Gymnasium",
-   "fakeEn": "grammar school, secondary school",
+   "fakeEn": "grammar school, secondary school, high school",
    "lvl": 1,
    "ex": "We play basketball in the [gymnasium].",
    "opts": [
@@ -822,7 +822,7 @@
    "en": "handy",
    "de": "praktisch, nützlich",
    "fake": "Handy",
-   "fakeEn": "mobile phone, mobile",
+   "fakeEn": "mobile phone, mobile, cell phone",
    "lvl": 1,
    "ex": "A pocket knife is very [handy] on a camping trip.",
    "opts": [
@@ -838,7 +838,7 @@
   {
    "en": "hell",
    "de": "Hölle",
-   "fake": "hell",
+   "fake": "hell (leuchtend)",
    "fakeEn": "bright, light",
    "lvl": 1,
    "ex": "The film was about a journey through [hell].",
@@ -855,8 +855,8 @@
   {
    "en": "herb",
    "de": "Kraut, Gewürzpflanze",
-   "fake": "herb",
-   "fakeEn": "bitter, tart; dry (wine)",
+   "fake": "herb (bitter)",
+   "fakeEn": "bitter, tart, dry",
    "lvl": 2,
    "ex": "Basil is my favourite [herb].",
    "opts": [
@@ -873,7 +873,7 @@
    "en": "herd",
    "de": "Herde",
    "fake": "Herd",
-   "fakeEn": "cooker, stove",
+   "fakeEn": "cooker, stove, hob",
    "lvl": 2,
    "ex": "A [herd] of cows was standing in the field.",
    "opts": [
@@ -907,7 +907,7 @@
    "en": "home office",
    "de": "Innenministerium (GB)",
    "fake": "Homeoffice",
-   "fakeEn": "working from home",
+   "fakeEn": "working from home, remote work",
    "lvl": 3,
    "ex": "The [Home Office] is responsible for immigration in the UK.",
    "opts": [
@@ -924,7 +924,7 @@
    "en": "hose",
    "de": "Schlauch",
    "fake": "Hose",
-   "fakeEn": "trousers",
+   "fakeEn": "trousers, pants",
    "lvl": 1,
    "ex": "Dad watered the garden with the [hose].",
    "opts": [
@@ -975,7 +975,7 @@
    "en": "irritated",
    "de": "verärgert, gereizt",
    "fake": "irritiert",
-   "fakeEn": "confused",
+   "fakeEn": "confused, puzzled",
    "lvl": 2,
    "ex": "She was [irritated] because the bus was late again.",
    "opts": [
@@ -1043,7 +1043,7 @@
    "en": "lager",
    "de": "helles Bier (Lagerbier)",
    "fake": "Lager",
-   "fakeEn": "warehouse; camp",
+   "fakeEn": "warehouse, camp, store",
    "lvl": 2,
    "ex": "He ordered a [lager] at the pub.",
    "opts": [
@@ -1059,7 +1059,7 @@
   {
    "en": "last",
    "de": "letzte(r); dauern",
-   "fake": "Last",
+   "fake": "Last (Gewicht)",
    "fakeEn": "burden, load",
    "lvl": 2,
    "ex": "The film [lasts] two hours.",
@@ -1077,7 +1077,7 @@
    "en": "lecture",
    "de": "Vorlesung, Vortrag",
    "fake": "Lektüre",
-   "fakeEn": "reading (material)",
+   "fakeEn": "reading, reading material, set text",
    "lvl": 3,
    "ex": "The professor gave a [lecture] on climate change.",
    "opts": [
@@ -1094,7 +1094,7 @@
    "en": "list",
    "de": "Liste",
    "fake": "List",
-   "fakeEn": "trick, cunning",
+   "fakeEn": "trick, cunning, ruse",
    "lvl": 2,
    "ex": "Write a shopping [list] before you go.",
    "opts": [
@@ -1111,7 +1111,7 @@
    "en": "local",
    "de": "örtlich, einheimisch",
    "fake": "Lokal",
-   "fakeEn": "pub, restaurant",
+   "fakeEn": "pub, restaurant, bar, café",
    "lvl": 2,
    "ex": "We buy our bread at the [local] bakery.",
    "opts": [
@@ -1128,7 +1128,7 @@
    "en": "lust",
    "de": "(starke) Begierde, Gier",
    "fake": "Lust (auf etwas)",
-   "fakeEn": "feel like, want",
+   "fakeEn": "desire, feel like, want",
    "lvl": 3,
    "ex": "His [lust] for power was dangerous.",
    "opts": [
@@ -1162,7 +1162,7 @@
    "en": "map",
    "de": "Landkarte, Stadtplan",
    "fake": "Mappe",
-   "fakeEn": "folder",
+   "fakeEn": "folder, file, binder",
    "lvl": 1,
    "ex": "Let's look at the [map] to find the station.",
    "opts": [
@@ -1247,7 +1247,7 @@
    "en": "mist",
    "de": "Nebel, Dunst",
    "fake": "Mist",
-   "fakeEn": "manure; rubbish, nonsense",
+   "fakeEn": "manure, rubbish, nonsense, dung",
    "lvl": 1,
    "ex": "The hills were covered in [mist] this morning.",
    "opts": [
@@ -1281,7 +1281,7 @@
    "en": "murder",
    "de": "Mord; ermorden",
    "fake": "Mörder",
-   "fakeEn": "murderer",
+   "fakeEn": "murderer, killer",
    "lvl": 2,
    "ex": "The police are investigating the [murder].",
    "opts": [
@@ -1315,7 +1315,7 @@
    "en": "nervous",
    "de": "nervös",
    "fake": "nervig",
-   "fakeEn": "annoying",
+   "fakeEn": "annoying, irritating",
    "lvl": 1,
    "ex": "I'm always [nervous] before a test.",
    "opts": [
@@ -1417,7 +1417,7 @@
    "en": "ordinary",
    "de": "gewöhnlich, normal",
    "fake": "ordinär",
-   "fakeEn": "vulgar, common",
+   "fakeEn": "vulgar, crude, common",
    "lvl": 3,
    "ex": "It was just an [ordinary] day.",
    "opts": [
@@ -1434,7 +1434,7 @@
    "en": "overhear",
    "de": "zufällig mithören",
    "fake": "überhören",
-   "fakeEn": "not hear, ignore",
+   "fakeEn": "not hear, ignore, miss",
    "lvl": 3,
    "ex": "I [overheard] my parents talking about my birthday.",
    "opts": [
@@ -1468,7 +1468,7 @@
    "en": "paragraph",
    "de": "Absatz",
    "fake": "Paragraph",
-   "fakeEn": "section, clause (of a law)",
+   "fakeEn": "section, clause",
    "lvl": 3,
    "ex": "Start a new [paragraph] for each idea.",
    "opts": [
@@ -1485,7 +1485,7 @@
    "en": "parole",
    "de": "Bewährung (Haft)",
    "fake": "Parole",
-   "fakeEn": "slogan",
+   "fakeEn": "slogan, motto",
    "lvl": 3,
    "ex": "He was released on [parole] after five years.",
    "opts": [
@@ -1501,7 +1501,7 @@
   {
    "en": "pass",
    "de": "bestehen; reichen; vorbeigehen",
-   "fake": "Pass",
+   "fake": "Pass (Ausweis)",
    "fakeEn": "passport",
    "lvl": 2,
    "ex": "Could you [pass] me the salt, please?",
@@ -1536,7 +1536,7 @@
    "en": "pension",
    "de": "Rente",
    "fake": "Pension",
-   "fakeEn": "guesthouse, B&B",
+   "fakeEn": "guesthouse, B&B, bed and breakfast",
    "lvl": 2,
    "ex": "My grandma lives on a small [pension].",
    "opts": [
@@ -1553,7 +1553,7 @@
    "en": "personal",
    "de": "persönlich",
    "fake": "Personal",
-   "fakeEn": "staff",
+   "fakeEn": "staff, personnel",
    "lvl": 2,
    "ex": "That's a very [personal] question.",
    "opts": [
@@ -1621,7 +1621,7 @@
    "en": "pickle",
    "de": "Essiggurke",
    "fake": "Pickel",
-   "fakeEn": "spot, pimple",
+   "fakeEn": "spot, pimple, zit",
    "lvl": 1,
    "ex": "Would you like a [pickle] with your burger?",
    "opts": [
@@ -1637,8 +1637,8 @@
   {
    "en": "pony",
    "de": "Pony (Tier)",
-   "fake": "Pony (Frisur)",
-   "fakeEn": "fringe (BE), bangs (AE)",
+   "fake": "Pony-Frisur",
+   "fakeEn": "fringe, bangs",
    "lvl": 2,
    "ex": "My little sister rides a [pony] every Saturday.",
    "opts": [
@@ -1655,7 +1655,7 @@
    "en": "pregnant",
    "de": "schwanger",
    "fake": "prägnant",
-   "fakeEn": "concise, to the point",
+   "fakeEn": "concise, to the point, succinct",
    "lvl": 2,
    "ex": "My aunt is [pregnant] with twins.",
    "opts": [
@@ -1688,7 +1688,7 @@
   {
    "en": "promotion",
    "de": "Beförderung; Werbeaktion",
-   "fake": "Promotion",
+   "fake": "Promotion (Doktortitel)",
    "fakeEn": "doctorate, PhD",
    "lvl": 3,
    "ex": "She got a [promotion] and now leads the team.",
@@ -1740,9 +1740,9 @@
    "en": "public viewing",
    "de": "Aufbahrung (eines Toten)",
    "fake": "Public Viewing",
-   "fakeEn": "open-air screening",
+   "fakeEn": "open-air screening, public screening",
    "lvl": 3,
-   "ex": "The [public viewing] of the late queen took place in Westminster Hall.",
+   "ex": "Before the funeral there was a [public viewing] of the body.",
    "opts": [
     "open-air screening",
     "public screening",
@@ -1755,8 +1755,8 @@
   },
   {
    "en": "quark",
-   "de": "Quark (Elementarteilchen)",
-   "fake": "Quark",
+   "de": "Elementarteilchen (in der Physik)",
+   "fake": "Quark (Milchprodukt)",
    "fakeEn": "curd cheese, quark",
    "lvl": 3,
    "ex": "A [quark] is smaller than a proton.",
@@ -1766,14 +1766,14 @@
     "yoghurt"
    ],
    "deOpts": [
-    "Quark",
+    "Quark (Milchprodukt)",
     "Joghurt"
    ]
   },
   {
    "en": "rat",
    "de": "Ratte",
-   "fake": "Rat",
+   "fake": "Rat (Ratschlag)",
    "fakeEn": "advice; council",
    "lvl": 1,
    "ex": "There was a [rat] in the cellar!",
@@ -1789,9 +1789,9 @@
   },
   {
    "en": "rate",
-   "de": "Rate (Quote); Tarif",
-   "fake": "Rate",
-   "fakeEn": "instalment",
+   "de": "Quote, Satz; Tarif",
+   "fake": "Rate (Ratenzahlung)",
+   "fakeEn": "instalment, installment",
    "lvl": 3,
    "ex": "The unemployment [rate] has fallen.",
    "opts": [
@@ -1841,7 +1841,7 @@
   {
    "en": "rock",
    "de": "Fels, Gestein; Rockmusik",
-   "fake": "Rock",
+   "fake": "Rock (Kleidung)",
    "fakeEn": "skirt",
    "lvl": 1,
    "ex": "We sat on a big [rock] by the sea.",
@@ -1927,7 +1927,7 @@
    "en": "serious",
    "de": "ernst, ernsthaft",
    "fake": "seriös",
-   "fakeEn": "respectable, reputable",
+   "fakeEn": "respectable, reputable, trustworthy, reliable",
    "lvl": 3,
    "ex": "Are you [serious]? That's amazing!",
    "opts": [
@@ -1944,7 +1944,7 @@
    "en": "slip",
    "de": "ausrutschen",
    "fake": "Slip",
-   "fakeEn": "pants, briefs",
+   "fakeEn": "pants, briefs, knickers, underpants",
    "lvl": 2,
    "ex": "Be careful not to [slip] on the ice.",
    "opts": [
@@ -2062,8 +2062,8 @@
   {
    "en": "still",
    "de": "noch (immer)",
-   "fake": "still",
-   "fakeEn": "quiet, silent",
+   "fake": "still (leise)",
+   "fakeEn": "quiet, silent, calm",
    "lvl": 2,
    "ex": "Are you [still] hungry?",
    "opts": [
@@ -2080,7 +2080,7 @@
    "en": "stock",
    "de": "Vorrat; Aktie",
    "fake": "Stock",
-   "fakeEn": "stick; floor (Etage)",
+   "fakeEn": "stick, floor, storey",
    "lvl": 2,
    "ex": "The shop has a big [stock] of games.",
    "opts": [
@@ -2131,7 +2131,7 @@
    "en": "sympathetic",
    "de": "mitfühlend, verständnisvoll",
    "fake": "sympathisch",
-   "fakeEn": "nice, likeable",
+   "fakeEn": "nice, likeable, likable",
    "lvl": 2,
    "ex": "My friend was very [sympathetic] when my cat died.",
    "opts": [
@@ -2199,7 +2199,7 @@
    "en": "undertaker",
    "de": "Bestattungsunternehmer",
    "fake": "Unternehmer",
-   "fakeEn": "entrepreneur, businessman, businesswoman",
+   "fakeEn": "entrepreneur, businessman, businesswoman, businessperson",
    "lvl": 3,
    "ex": "The [undertaker] organised the funeral.",
    "opts": [
@@ -2642,9 +2642,9 @@
    "lvl": 1,
    "ex": "I do my homework on my [laptop].",
    "opts": [
-    "notebook",
     "exercise book",
-    "tablet"
+    "tablet",
+    "desktop computer"
    ]
   },
   {
@@ -2670,7 +2670,7 @@
    "ex": "The baby is wearing a white [bodysuit].",
    "opts": [
     "body",
-    "vest",
+    "bodice",
     "jumper"
    ]
   },
@@ -2710,7 +2710,7 @@
    "ex": "I bought rolls at the [bakery] near the station.",
    "opts": [
     "back shop",
-    "backery",
+    "baking shop",
     "butcher's"
    ]
   },

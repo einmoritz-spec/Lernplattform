@@ -1,8 +1,8 @@
 {
  "title": "Song Lyrics: Paper Planes",
  "grade": 10,
- "text": "Verse 1: We folded all our dreams in school, On paper planes, so light and cool. We threw them high above the town, And watched them fly, and none came down. Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass. Verse 2: The streets we knew grow small and grey, The suitcase waits by the door today. My mother smiles, but her eyes are wet, She says, \"Go on, I'm not done yet.\" Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass. Verse 3: The friends I had, they're far away, We write less often every day. The city lights are not my own, But every window feels like home. Bridge: Maybe I am an old oak tree, With roots in the ground I used to be. But I have learned that leaves must fall to grow again, taller than all. Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass.",
- "html": "<p>A song about growing up and leaving home</p><h3>Verse 1</h3><div class='poem'>We folded all our dreams in school,\nOn paper planes, so light and cool.\nWe threw them high above the town,\nAnd watched them fly, and none came down.</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div><h3>Verse 2</h3><div class='poem'>The streets we knew grow small and grey,\nThe suitcase waits by the door today.\nMy mother smiles, but her eyes are wet,\nShe says, \"Go on, I'm not done yet.\"</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div><h3>Verse 3</h3><div class='poem'>The friends I had, they're far away,\nWe write less often every day.\nThe city lights are not my own,\nBut every window feels like home.</div><h3>Bridge</h3><div class='poem'>Maybe I am an old oak tree,\nWith roots in the ground I used to be.\nBut I have learned that leaves must fall\nto grow again, taller than all.</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div>",
+ "text": "Verse 1: We folded all our dreams in school, On paper planes, so light and cool. We threw them high above the town, And watched them fly, and none came down. Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass. Verse 2: The streets we knew grow small and grey, The suitcase waits by the door today. My mother smiles, but her eyes are wet, She says, \"Go on, and don't forget.\" Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass. Verse 3: The friends I had, they're far away, We write less often every day. The city lights are not my own, But every window feels like home. Bridge: Maybe I am an old oak tree, With roots in the place where I used to be. But I have learned that leaves must fall before a tree grows strong and tall. Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass.",
+ "html": "<p>A song about growing up and leaving home</p><h3>Verse 1</h3><div class='poem'>We folded all our dreams in school,\nOn paper planes, so light and cool.\nWe threw them high above the town,\nAnd watched them fly, and none came down.</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div><h3>Verse 2</h3><div class='poem'>The streets we knew grow small and grey,\nThe suitcase waits by the door today.\nMy mother smiles, but her eyes are wet,\nShe says, \"Go on, and don't forget.\"</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div><h3>Verse 3</h3><div class='poem'>The friends I had, they're far away,\nWe write less often every day.\nThe city lights are not my own,\nBut every window feels like home.</div><h3>Bridge</h3><div class='poem'>Maybe I am an old oak tree,\nWith roots in the place where I used to be.\nBut I have learned that leaves must fall\nbefore a tree grows strong and tall.</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div>",
  "questions": [
   {
    "question": "What do the paper planes stand for?",
@@ -63,6 +63,26 @@
     "Lots of questions"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "What does “I won't hold you, I'll let you pass” express?",
+   "options": [
+    "The singer is willing to let things take their course",
+    "The singer wants to catch the planes again",
+    "The singer refuses to leave the town",
+    "The singer is afraid of the wind and rain"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What does “every window feels like home” suggest?",
+   "options": [
+    "The singer lives in a house with many windows",
+    "The singer is slowly settling into the new place",
+    "The singer wants to return home at once",
+    "The singer cannot sleep because of the lights"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -76,7 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The singer is happy about the new city.",
+   "question": "The singer feels completely lonely and unwelcome in the new city.",
    "options": [
     "richtig",
     "falsch",
@@ -94,7 +114,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The singer's mother is crying loudly.",
+   "question": "The singer's mother shows no emotion at all.",
    "options": [
     "richtig",
     "falsch",
@@ -141,36 +161,64 @@
    "de": "Wiederholung"
   },
   {
-   "en": "imagery",
-   "de": "Bildsprache"
-  },
-  {
-   "en": "bridge",
-   "de": "Bridge (Überleitung im Lied)"
-  },
-  {
    "en": "chorus",
    "de": "Refrain"
   },
   {
-   "en": "verse",
-   "de": "Strophe"
+   "en": "folded",
+   "de": "falteten"
   },
   {
-   "en": "let go",
-   "de": "loslassen"
+   "en": "threw",
+   "de": "warfen"
+  },
+  {
+   "en": "land",
+   "de": "landen"
   },
   {
    "en": "suitcase",
    "de": "Koffer"
   },
   {
+   "en": "wet",
+   "de": "nass, feucht"
+  },
+  {
+   "en": "grow",
+   "de": "werden, wachsen"
+  },
+  {
+   "en": "lights",
+   "de": "Lichter"
+  },
+  {
    "en": "roots",
    "de": "Wurzeln"
   },
   {
-   "en": "uncertainty",
-   "de": "Ungewissheit"
+   "en": "leaves",
+   "de": "Blätter"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline the stages of the speaker's life described in the song.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The song follows a young person through several stages. First, the speaker remembers school days, when he or she and others folded their dreams into paper planes and threw them into the air.<br><br>In the second verse, it is time to leave: the familiar streets seem smaller, a suitcase is ready and the mother encourages her child, although she is sad. In the third verse, the speaker lives in a city, has less contact with old friends, but is beginning to feel at home. The bridge looks back and reflects on this change."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine how rhyme and images of nature are used to express change.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The verses have a regular rhyme scheme of pairs, for example 'school' and 'cool' or 'grey' and 'today'. This simple pattern sounds like a children's song and recalls the past.<br><br>Nature images show movement and change. The paper planes fly 'through the wind and through the rain', which stands for difficulties in life. In the bridge, the speaker compares himself or herself to 'an old oak tree'. The roots represent the old home, while the falling leaves stand for losses which are necessary for growth."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether you have to leave home in order to grow up.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Leaving home can help people to become independent. They have to organise their lives, make new friends and solve problems without their parents, just like the speaker in the song.<br><br>However, growing up does not depend on a place. Someone who stays at home can take responsibility too, for example by working, caring for relatives or earning money. In my opinion, moving away often speeds up the process, but what really matters is that you make your own decisions and accept their consequences."
   }
  ]
 }

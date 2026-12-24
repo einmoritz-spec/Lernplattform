@@ -1,0 +1,632 @@
+{
+ "title": "Relativsätze",
+ "type": "free",
+ "instruction": "who für Menschen, which für Dinge, that für beides, whose für „dessen / deren“, where für Orte.",
+ "grade": 8,
+ "sets": [
+  {
+   "title": "who, which, that",
+   "items": [
+    {
+     "task": "Das ist der Junge, der neben mir wohnt.",
+     "answers": [
+      "That is the boy who lives next to me",
+      "That is the boy who lives next door",
+      "That is the boy who lives next door to me",
+      "That is the boy that lives next to me",
+      "That is the boy that lives next door",
+      "That is the boy that lives next door to me",
+      "That's the boy who lives next to me",
+      "That's the boy who lives next door",
+      "That's the boy who lives next door to me",
+      "That's the boy that lives next to me",
+      "That's the boy that lives next door",
+      "That's the boy that lives next door to me",
+      "This is the boy who lives next to me",
+      "This is the boy who lives next door",
+      "This is the boy who lives next door to me",
+      "This is the boy that lives next to me",
+      "This is the boy that lives next door",
+      "This is the boy that lives next door to me"
+     ]
+    },
+    {
+     "task": "Ich habe ein Buch, das sehr spannend ist.",
+     "answers": [
+      "I have a book which is very exciting",
+      "I have a book which is very thrilling",
+      "I have a book which is very gripping",
+      "I have a book which is really exciting",
+      "I have a book which is really thrilling",
+      "I have a book which is really gripping",
+      "I have a book that is very exciting",
+      "I have a book that is very thrilling",
+      "I have a book that is very gripping",
+      "I have a book that is really exciting",
+      "I have a book that is really thrilling",
+      "I have a book that is really gripping",
+      "I have got a book which is very exciting",
+      "I have got a book which is very thrilling",
+      "I have got a book which is very gripping",
+      "I have got a book which is really exciting",
+      "I have got a book which is really thrilling",
+      "I have got a book which is really gripping",
+      "I have got a book that is very exciting",
+      "I have got a book that is very thrilling",
+      "I have got a book that is very gripping",
+      "I have got a book that is really exciting",
+      "I have got a book that is really thrilling",
+      "I have got a book that is really gripping"
+     ]
+    },
+    {
+     "task": "Die Frau, die uns geholfen hat, war Ärztin.",
+     "answers": [
+      "The woman who helped us was a doctor",
+      "The woman that helped us was a doctor"
+     ]
+    },
+    {
+     "task": "Wo ist der Kuchen, den ich gebacken habe?",
+     "answers": [
+      "Where is the cake I baked?",
+      "Where is the cake I made?",
+      "Where is the cake that I baked?",
+      "Where is the cake that I made?",
+      "Where is the cake which I baked?",
+      "Where is the cake which I made?"
+     ]
+    },
+    {
+     "task": "Kennst du jemanden, der Japanisch spricht?",
+     "answers": [
+      "Do you know anyone who speaks Japanese?",
+      "Do you know anyone who can speak Japanese?",
+      "Do you know anyone that speaks Japanese?",
+      "Do you know anyone that can speak Japanese?",
+      "Do you know anybody who speaks Japanese?",
+      "Do you know anybody who can speak Japanese?",
+      "Do you know anybody that speaks Japanese?",
+      "Do you know anybody that can speak Japanese?",
+      "Do you know someone who speaks Japanese?",
+      "Do you know someone who can speak Japanese?",
+      "Do you know someone that speaks Japanese?",
+      "Do you know someone that can speak Japanese?",
+      "Do you know somebody who speaks Japanese?",
+      "Do you know somebody who can speak Japanese?",
+      "Do you know somebody that speaks Japanese?",
+      "Do you know somebody that can speak Japanese?"
+     ]
+    },
+    {
+     "task": "Der Film, den wir gesehen haben, war langweilig.",
+     "answers": [
+      "The film we saw was boring",
+      "The film we watched was boring",
+      "The film that we saw was boring",
+      "The film that we watched was boring",
+      "The film which we saw was boring",
+      "The film which we watched was boring"
+     ]
+    },
+    {
+     "task": "Sie hat einen Hund, der schwimmen kann.",
+     "answers": [
+      "She has a dog which can swim",
+      "She has a dog that can swim",
+      "She has got a dog which can swim",
+      "She has got a dog that can swim"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "whose und where",
+   "items": [
+    {
+     "task": "Das ist das Mädchen, dessen Fahrrad gestohlen wurde.",
+     "answers": [
+      "That is the girl whose bike was stolen",
+      "That is the girl whose bike has been stolen",
+      "That is the girl whose bicycle was stolen",
+      "That is the girl whose bicycle has been stolen",
+      "That's the girl whose bike was stolen",
+      "That's the girl whose bike has been stolen",
+      "That's the girl whose bicycle was stolen",
+      "That's the girl whose bicycle has been stolen",
+      "This is the girl whose bike was stolen",
+      "This is the girl whose bike has been stolen",
+      "This is the girl whose bicycle was stolen",
+      "This is the girl whose bicycle has been stolen"
+     ]
+    },
+    {
+     "task": "Ich kenne einen Mann, dessen Sohn Pilot ist.",
+     "answers": [
+      "I know a man whose son is a pilot"
+     ]
+    },
+    {
+     "task": "Das ist das Haus, in dem meine Oma geboren wurde.",
+     "answers": [
+      "This is the house where my grandma was born",
+      "This is the house where my grandmother was born",
+      "This is the house in which my grandma was born",
+      "This is the house in which my grandmother was born",
+      "That is the house where my grandma was born",
+      "That is the house where my grandmother was born",
+      "That is the house in which my grandma was born",
+      "That is the house in which my grandmother was born",
+      "That's the house where my grandma was born",
+      "That's the house where my grandmother was born",
+      "That's the house in which my grandma was born",
+      "That's the house in which my grandmother was born",
+      "This is the house that my grandma was born in",
+      "This is the house that my grandmother was born in",
+      "This is the house which my grandma was born in",
+      "This is the house which my grandmother was born in",
+      "This is the house my grandma was born in",
+      "This is the house my grandmother was born in",
+      "That is the house that my grandma was born in",
+      "That is the house that my grandmother was born in",
+      "That is the house which my grandma was born in",
+      "That is the house which my grandmother was born in",
+      "That is the house my grandma was born in",
+      "That is the house my grandmother was born in",
+      "That's the house that my grandma was born in",
+      "That's the house that my grandmother was born in",
+      "That's the house which my grandma was born in",
+      "That's the house which my grandmother was born in",
+      "That's the house my grandma was born in",
+      "That's the house my grandmother was born in"
+     ]
+    },
+    {
+     "task": "Wir suchen ein Café, wo man draußen sitzen kann.",
+     "answers": [
+      "We are looking for a café where you can sit outside",
+      "We are looking for a café where you can sit outdoors",
+      "We are looking for a café in which you can sit outside",
+      "We are looking for a café in which you can sit outdoors",
+      "We're looking for a cafe where you can sit outside",
+      "We're looking for a cafe where you can sit outdoors",
+      "We're looking for a cafe in which you can sit outside",
+      "We're looking for a cafe in which you can sit outdoors"
+     ]
+    },
+    {
+     "task": "Die Schüler, deren Namen ich rufe, kommen bitte nach vorn.",
+     "answers": [
+      "Will the students whose names I call please come to the front",
+      "Will the students whose names I call come to the front, please",
+      "Will the pupils whose names I call please come to the front",
+      "Will the pupils whose names I call come to the front, please",
+      "Would the students whose names I call please come to the front",
+      "Would the students whose names I call come to the front, please",
+      "Would the pupils whose names I call please come to the front",
+      "Would the pupils whose names I call come to the front, please",
+      "Could the students whose names I call please come to the front",
+      "Could the students whose names I call come to the front, please",
+      "Could the pupils whose names I call please come to the front",
+      "Could the pupils whose names I call come to the front, please",
+      "The students whose names I call, please come to the front",
+      "The pupils whose names I call, please come to the front"
+     ]
+    },
+    {
+     "task": "Erinnerst du dich an den Tag, an dem wir uns kennengelernt haben?",
+     "answers": [
+      "Do you remember the day when we met?",
+      "Do you remember the day when we first met?",
+      "Do you remember the day that we met?",
+      "Do you remember the day that we first met?",
+      "Do you remember the day on which we met?",
+      "Do you remember the day on which we first met?",
+      "Do you remember the day we met?",
+      "Do you remember the day we first met?"
+     ]
+    },
+    {
+     "task": "Das ist der Grund, warum ich hier bin.",
+     "answers": [
+      "That is the reason why I am here",
+      "That is the reason why I'm here",
+      "That is the reason that I am here",
+      "That is the reason that I'm here",
+      "That is the reason I am here",
+      "That is the reason I'm here",
+      "That's the reason why I am here",
+      "That's the reason why I'm here",
+      "That's the reason that I am here",
+      "That's the reason that I'm here",
+      "That's the reason I am here",
+      "That's the reason I'm here",
+      "This is the reason why I am here",
+      "This is the reason why I'm here",
+      "This is the reason that I am here",
+      "This is the reason that I'm here",
+      "This is the reason I am here",
+      "This is the reason I'm here"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Präpositionen am Ende",
+   "items": [
+    {
+     "task": "Das ist der Freund, von dem ich dir erzählt habe.",
+     "answers": [
+      "This is the friend I told you about",
+      "This is the friend who I told you about",
+      "This is the friend that I told you about",
+      "This is the friend whom I told you about",
+      "That is the friend I told you about",
+      "That is the friend who I told you about",
+      "That is the friend that I told you about",
+      "That is the friend whom I told you about",
+      "That's the friend I told you about",
+      "That's the friend who I told you about",
+      "That's the friend that I told you about",
+      "That's the friend whom I told you about",
+      "This is the friend about whom I told you",
+      "That is the friend about whom I told you",
+      "That's the friend about whom I told you"
+     ]
+    },
+    {
+     "task": "Das Lied, das ich gerade höre, ist neu.",
+     "answers": [
+      "The song I am listening to is new",
+      "The song I am listening to right now is new",
+      "The song I am listening to at the moment is new",
+      "The song I'm listening to is new",
+      "The song I'm listening to right now is new",
+      "The song I'm listening to at the moment is new",
+      "The song that I am listening to is new",
+      "The song that I am listening to right now is new",
+      "The song that I am listening to at the moment is new",
+      "The song that I'm listening to is new",
+      "The song that I'm listening to right now is new",
+      "The song that I'm listening to at the moment is new",
+      "The song which I am listening to is new",
+      "The song which I am listening to right now is new",
+      "The song which I am listening to at the moment is new",
+      "The song which I'm listening to is new",
+      "The song which I'm listening to right now is new",
+      "The song which I'm listening to at the moment is new"
+     ]
+    },
+    {
+     "task": "Die Leute, mit denen ich arbeite, sind sehr nett.",
+     "answers": [
+      "The people I work with are very nice",
+      "The people I work with are very friendly",
+      "The people I work with are very kind",
+      "The people I work with are really nice",
+      "The people I work with are really friendly",
+      "The people I work with are really kind",
+      "The people who I work with are very nice",
+      "The people who I work with are very friendly",
+      "The people who I work with are very kind",
+      "The people who I work with are really nice",
+      "The people who I work with are really friendly",
+      "The people who I work with are really kind",
+      "The people that I work with are very nice",
+      "The people that I work with are very friendly",
+      "The people that I work with are very kind",
+      "The people that I work with are really nice",
+      "The people that I work with are really friendly",
+      "The people that I work with are really kind",
+      "The people whom I work with are very nice",
+      "The people whom I work with are very friendly",
+      "The people whom I work with are very kind",
+      "The people whom I work with are really nice",
+      "The people whom I work with are really friendly",
+      "The people whom I work with are really kind",
+      "The people with whom I work are very nice",
+      "The people with whom I work are very friendly",
+      "The people with whom I work are very kind",
+      "The people with whom I work are really nice",
+      "The people with whom I work are really friendly",
+      "The people with whom I work are really kind"
+     ]
+    },
+    {
+     "task": "Ist das die Tasche, nach der du gesucht hast?",
+     "answers": [
+      "Is this the bag you were looking for?",
+      "Is this the bag you have been looking for?",
+      "Is this the bag that you were looking for?",
+      "Is this the bag that you have been looking for?",
+      "Is this the bag which you were looking for?",
+      "Is this the bag which you have been looking for?",
+      "Is that the bag you were looking for?",
+      "Is that the bag you have been looking for?",
+      "Is that the bag that you were looking for?",
+      "Is that the bag that you have been looking for?",
+      "Is that the bag which you were looking for?",
+      "Is that the bag which you have been looking for?"
+     ]
+    },
+    {
+     "task": "Der Lehrer, bei dem wir Englisch haben, kommt aus Wales.",
+     "answers": [
+      "The teacher we have for English comes from Wales",
+      "The teacher we have for English is from Wales",
+      "The teacher we have got for English comes from Wales",
+      "The teacher we have got for English is from Wales",
+      "The teacher who we have for English comes from Wales",
+      "The teacher who we have for English is from Wales",
+      "The teacher who we have got for English comes from Wales",
+      "The teacher who we have got for English is from Wales",
+      "The teacher that we have for English comes from Wales",
+      "The teacher that we have for English is from Wales",
+      "The teacher that we have got for English comes from Wales",
+      "The teacher that we have got for English is from Wales",
+      "The teacher whom we have for English comes from Wales",
+      "The teacher whom we have for English is from Wales",
+      "The teacher whom we have got for English comes from Wales",
+      "The teacher whom we have got for English is from Wales",
+      "The teacher who teaches us English comes from Wales",
+      "The teacher who teaches us English is from Wales",
+      "The teacher we have English with comes from Wales",
+      "The teacher we have English with is from Wales",
+      "The teacher who we have English with comes from Wales",
+      "The teacher who we have English with is from Wales",
+      "The teacher that we have English with comes from Wales",
+      "The teacher that we have English with is from Wales",
+      "The teacher whom we have English with comes from Wales",
+      "The teacher whom we have English with is from Wales",
+      "The teacher with whom we have English comes from Wales",
+      "The teacher with whom we have English is from Wales"
+     ]
+    },
+    {
+     "task": "Das ist ein Thema, über das wir reden sollten.",
+     "answers": [
+      "This is a topic we should talk about",
+      "This is a topic we ought to talk about",
+      "This is a topic that we should talk about",
+      "This is a topic that we ought to talk about",
+      "This is a topic which we should talk about",
+      "This is a topic which we ought to talk about",
+      "This is a subject we should talk about",
+      "This is a subject we ought to talk about",
+      "This is a subject that we should talk about",
+      "This is a subject that we ought to talk about",
+      "This is a subject which we should talk about",
+      "This is a subject which we ought to talk about",
+      "That is a topic we should talk about",
+      "That is a topic we ought to talk about",
+      "That is a topic that we should talk about",
+      "That is a topic that we ought to talk about",
+      "That is a topic which we should talk about",
+      "That is a topic which we ought to talk about",
+      "That is a subject we should talk about",
+      "That is a subject we ought to talk about",
+      "That is a subject that we should talk about",
+      "That is a subject that we ought to talk about",
+      "That is a subject which we should talk about",
+      "That is a subject which we ought to talk about",
+      "That's a topic we should talk about",
+      "That's a topic we ought to talk about",
+      "That's a topic that we should talk about",
+      "That's a topic that we ought to talk about",
+      "That's a topic which we should talk about",
+      "That's a topic which we ought to talk about",
+      "That's a subject we should talk about",
+      "That's a subject we ought to talk about",
+      "That's a subject that we should talk about",
+      "That's a subject that we ought to talk about",
+      "That's a subject which we should talk about",
+      "That's a subject which we ought to talk about",
+      "It is a topic we should talk about",
+      "It is a topic we ought to talk about",
+      "It is a topic that we should talk about",
+      "It is a topic that we ought to talk about",
+      "It is a topic which we should talk about",
+      "It is a topic which we ought to talk about",
+      "It is a subject we should talk about",
+      "It is a subject we ought to talk about",
+      "It is a subject that we should talk about",
+      "It is a subject that we ought to talk about",
+      "It is a subject which we should talk about",
+      "It is a subject which we ought to talk about",
+      "It's a topic we should talk about",
+      "It's a topic we ought to talk about",
+      "It's a topic that we should talk about",
+      "It's a topic that we ought to talk about",
+      "It's a topic which we should talk about",
+      "It's a topic which we ought to talk about",
+      "It's a subject we should talk about",
+      "It's a subject we ought to talk about",
+      "It's a subject that we should talk about",
+      "It's a subject that we ought to talk about",
+      "It's a subject which we should talk about",
+      "It's a subject which we ought to talk about",
+      "This is a topic about which we should talk",
+      "This is a subject about which we should talk",
+      "That is a topic about which we should talk",
+      "That is a subject about which we should talk",
+      "It is a topic about which we should talk",
+      "It is a subject about which we should talk"
+     ]
+    },
+    {
+     "task": "Die Stadt, in der ich wohne, hat keinen Bahnhof.",
+     "answers": [
+      "The town where I live has no station",
+      "The town where I live has no railway station",
+      "The town where I live has no train station",
+      "The town where I live doesn't have a station",
+      "The town where I live doesn't have a railway station",
+      "The town where I live doesn't have a train station",
+      "The town where I live hasn't got a station",
+      "The town where I live hasn't got a railway station",
+      "The town where I live hasn't got a train station",
+      "The town in which I live has no station",
+      "The town in which I live has no railway station",
+      "The town in which I live has no train station",
+      "The town in which I live doesn't have a station",
+      "The town in which I live doesn't have a railway station",
+      "The town in which I live doesn't have a train station",
+      "The town in which I live hasn't got a station",
+      "The town in which I live hasn't got a railway station",
+      "The town in which I live hasn't got a train station",
+      "The town I live in has no station",
+      "The town I live in has no railway station",
+      "The town I live in has no train station",
+      "The town I live in doesn't have a station",
+      "The town I live in doesn't have a railway station",
+      "The town I live in doesn't have a train station",
+      "The town I live in hasn't got a station",
+      "The town I live in hasn't got a railway station",
+      "The town I live in hasn't got a train station",
+      "The town that I live in has no station",
+      "The town that I live in has no railway station",
+      "The town that I live in has no train station",
+      "The town that I live in doesn't have a station",
+      "The town that I live in doesn't have a railway station",
+      "The town that I live in doesn't have a train station",
+      "The town that I live in hasn't got a station",
+      "The town that I live in hasn't got a railway station",
+      "The town that I live in hasn't got a train station",
+      "The town which I live in has no station",
+      "The town which I live in has no railway station",
+      "The town which I live in has no train station",
+      "The town which I live in doesn't have a station",
+      "The town which I live in doesn't have a railway station",
+      "The town which I live in doesn't have a train station",
+      "The town which I live in hasn't got a station",
+      "The town which I live in hasn't got a railway station",
+      "The town which I live in hasn't got a train station"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mit und ohne Komma",
+   "items": [
+    {
+     "task": "Mein Bruder, der in Köln studiert, kommt am Freitag. (Ich habe nur einen Bruder.)",
+     "answers": [
+      "My brother, who studies in Cologne, is coming on Friday",
+      "My brother, who studies in Cologne, comes on Friday",
+      "My brother, who studies in Cologne, will come on Friday",
+      "My brother, who studies in Cologne, is going to come on Friday",
+      "My brother, who is studying in Cologne, is coming on Friday",
+      "My brother, who is studying in Cologne, comes on Friday",
+      "My brother, who is studying in Cologne, will come on Friday",
+      "My brother, who is studying in Cologne, is going to come on Friday"
+     ]
+    },
+    {
+     "task": "Unser Hund, den wir sehr lieben, ist schon alt.",
+     "answers": [
+      "Our dog, which we love very much, is already old",
+      "Our dog, which we love very much, is getting old",
+      "Our dog, which we love very much, is quite old now",
+      "Our dog, which we really love, is already old",
+      "Our dog, which we really love, is getting old",
+      "Our dog, which we really love, is quite old now",
+      "Our dog, which we love a lot, is already old",
+      "Our dog, which we love a lot, is getting old",
+      "Our dog, which we love a lot, is quite old now",
+      "Our dog, which we love dearly, is already old",
+      "Our dog, which we love dearly, is getting old",
+      "Our dog, which we love dearly, is quite old now",
+      "Our dog, who we love very much, is already old",
+      "Our dog, who we love very much, is getting old",
+      "Our dog, who we love very much, is quite old now",
+      "Our dog, who we really love, is already old",
+      "Our dog, who we really love, is getting old",
+      "Our dog, who we really love, is quite old now",
+      "Our dog, who we love a lot, is already old",
+      "Our dog, who we love a lot, is getting old",
+      "Our dog, who we love a lot, is quite old now",
+      "Our dog, who we love dearly, is already old",
+      "Our dog, who we love dearly, is getting old",
+      "Our dog, who we love dearly, is quite old now"
+     ]
+    },
+    {
+     "task": "Berlin, wo ich geboren bin, ist eine große Stadt.",
+     "answers": [
+      "Berlin, where I was born, is a big city",
+      "Berlin, where I was born, is a large city",
+      "Berlin, in which I was born, is a big city",
+      "Berlin, in which I was born, is a large city"
+     ]
+    },
+    {
+     "task": "Er kam zu spät, was alle überraschte.",
+     "answers": [
+      "He was late, which surprised everyone",
+      "He was late, which surprised everybody",
+      "He arrived late, which surprised everyone",
+      "He arrived late, which surprised everybody",
+      "He came too late, which surprised everyone",
+      "He came too late, which surprised everybody",
+      "He came late, which surprised everyone",
+      "He came late, which surprised everybody"
+     ]
+    },
+    {
+     "task": "Frau Schulz, deren Kurs ich besuche, ist sehr geduldig.",
+     "answers": [
+      "Mrs Schulz, whose course I attend, is very patient",
+      "Mrs Schulz, whose course I am taking, is very patient",
+      "Mrs Schulz, whose course I take, is very patient",
+      "Mrs Schulz, whose course I go to, is very patient",
+      "Mrs Schulz, whose course I am in, is very patient",
+      "Mrs Schulz, whose class I attend, is very patient",
+      "Mrs Schulz, whose class I am taking, is very patient",
+      "Mrs Schulz, whose class I take, is very patient",
+      "Mrs Schulz, whose class I go to, is very patient",
+      "Mrs Schulz, whose class I am in, is very patient",
+      "Ms Schulz, whose course I attend, is very patient",
+      "Ms Schulz, whose course I am taking, is very patient",
+      "Ms Schulz, whose course I take, is very patient",
+      "Ms Schulz, whose course I go to, is very patient",
+      "Ms Schulz, whose course I am in, is very patient",
+      "Ms Schulz, whose class I attend, is very patient",
+      "Ms Schulz, whose class I am taking, is very patient",
+      "Ms Schulz, whose class I take, is very patient",
+      "Ms Schulz, whose class I go to, is very patient",
+      "Ms Schulz, whose class I am in, is very patient"
+     ]
+    },
+    {
+     "task": "Das Konzert, das drei Stunden dauerte, war großartig. (Zusatzinformation mit Komma)",
+     "answers": [
+      "The concert, which lasted three hours, was great",
+      "The concert, which lasted three hours, was fantastic",
+      "The concert, which lasted three hours, was brilliant",
+      "The concert, which lasted three hours, was wonderful",
+      "The concert, which lasted three hours, was amazing",
+      "The concert, which lasted for three hours, was great",
+      "The concert, which lasted for three hours, was fantastic",
+      "The concert, which lasted for three hours, was brilliant",
+      "The concert, which lasted for three hours, was wonderful",
+      "The concert, which lasted for three hours, was amazing",
+      "The concert, which went on for three hours, was great",
+      "The concert, which went on for three hours, was fantastic",
+      "The concert, which went on for three hours, was brilliant",
+      "The concert, which went on for three hours, was wonderful",
+      "The concert, which went on for three hours, was amazing"
+     ]
+    },
+    {
+     "task": "Alles, was er sagte, war wahr.",
+     "answers": [
+      "Everything he said was true",
+      "Everything that he said was true",
+      "All he said was true",
+      "All that he said was true"
+     ]
+    }
+   ]
+  }
+ ]
+}

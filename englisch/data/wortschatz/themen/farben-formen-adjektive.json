@@ -5,7 +5,7 @@
   {
    "en": "red",
    "de": "rot",
-   "example": "Her favourite colour is [red]."
+   "example": "Ripe strawberries are [red]."
   },
   {
    "en": "blue",
@@ -118,9 +118,9 @@
    "example": "I'm [tired] after the long day."
   },
   {
-   "en": "hungry",
-   "de": "hungrig",
-   "example": "I'm really [hungry]."
+   "en": "heavy",
+   "de": "schwer (Gewicht)",
+   "example": "This box is too [heavy] – I can't lift it."
   },
   {
    "en": "beautiful",
@@ -170,12 +170,12 @@
   {
    "en": "right",
    "de": "richtig",
-   "example": "That's the [right] answer."
+   "example": "Yes, you're [right] – London is in England."
   },
   {
    "en": "wrong",
    "de": "falsch",
-   "example": "Sorry, that's [wrong]."
+   "example": "We went the [wrong] way and had to turn back."
   }
  ]
 }

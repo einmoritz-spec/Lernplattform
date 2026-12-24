@@ -8,6 +8,7 @@
     "grammatik/satzbau/artikel-plural",
     "grammatik/satzbau/pronomen",
     "grammatik/strukturen/imperativ",
+    "grammatik/satzbau/be-have-got",
     "hoeren/dialoge/im-klassenzimmer",
     "hoeren/aussprache/lautschrift-lesen",
     "schreiben/schreibtraining/fragen-ueber-dich",
@@ -47,6 +48,7 @@
     "hoeren/diktat/3-person-singular-das-kleine-s",
     "schreiben/uebersetzen/alltag-einfache-saetze",
     "grammatik/satzbau/satzbau",
+    "grammatik/satzbau/fragen-kurzantworten",
     "training/saetze/satzstellung",
     "schreiben/uebersetzen/fragen-stellen",
     "schreiben/texte/my-daily-routine",
@@ -138,7 +140,8 @@
     "grammatik/satzbau/steigerungs-trainer",
     "grammatik/satzbau/adverbien",
     "lesen/texte/the-school-talent-show",
-    "schreiben/schreibtraining/absatz-bauen"
+    "schreiben/schreibtraining/absatz-bauen",
+    "schreiben/uebersetzen/steigerung-und-adverbien"
    ]
   },
   {
@@ -253,7 +256,8 @@
     "hoeren/texte/cooking-with-grandpa",
     "schreiben/werkstatt/dialog-schreiben",
     "schreiben/mediation/elternbrief-zusammenfassen",
-    "schreiben/werkstatt/pinnwand-eintrag"
+    "schreiben/werkstatt/pinnwand-eintrag",
+    "schreiben/mediation/tierheim-gassigehen"
    ]
   },
   {
@@ -280,6 +284,7 @@
     "wortschatz/themen/freundschaft-beziehungen",
     "grammatik/zeiten/present-perfect-progressive",
     "schreiben/uebersetzen/present-perfect-since-for",
+    "schreiben/uebersetzen/relativsaetze",
     "grammatik/satzbau/relativsaetze",
     "grammatik/satzbau/adjektiv-reihenfolge",
     "lesen/texte/the-new-girl"
@@ -297,6 +302,8 @@
     "training/lerntechniken/umschreiben-ueben",
     "schreiben/werkstatt/bericht-schulzeitung",
     "schreiben/werkstatt/podcast-skript",
+    "schreiben/werkstatt/pro-contra-absatz",
+    "schreiben/schreibtraining/argumente-ausbauen",
     "hoeren/vortrag/nachfragen-dialog"
    ]
   },
@@ -307,6 +314,7 @@
     "wortschatz/themen/werbung-marketing",
     "lesen/texte/how-much-screen-time-is-too-much",
     "lesen/texte/is-it-an-ad",
+    "lesen/uebungen/bezugswoerter",
     "grammatik/strukturen/indirekte-rede",
     "grammatik/strukturen/indirekte-rede-trainer",
     "schreiben/uebersetzen/indirekte-rede",
@@ -320,6 +328,7 @@
     "wortschatz/themen/kriminalitaet-detektiv",
     "wortschatz/themen/abenteuer-ueberleben",
     "grammatik/zeiten/past-perfect",
+    "grammatik/zeiten/zeitsaetze-zukunft",
     "lesen/texte/a-year-in-canada",
     "hoeren/texte/interview-a-junior-firefighter",
     "hoeren/texte/phone-call-booking-a-trip",
@@ -396,7 +405,8 @@
     "grammatik/strukturen/gerund-infinitiv",
     "training/sortieren/gerund-infinitiv",
     "schreiben/texte/formal-email-a-complaint",
-    "schreiben/werkstatt/werbung-analysieren"
+    "schreiben/werkstatt/werbung-analysieren",
+    "schreiben/schreibtraining/formeller-ton"
    ]
   },
   {
@@ -424,6 +434,7 @@
     "wortschatz/false-friends/ff-wortpaare",
     "lesen/texte/malala-the-girl-who-spoke-up",
     "lesen/texte/civil-rights-then-and-now",
+    "lesen/uebungen/satz-einsetzen",
     "grammatik/satzbau/emphasis-inversion",
     "grammatik/strukturen/verbs-of-perception",
     "schreiben/uebersetzen/passiv",
@@ -441,11 +452,13 @@
     "wortschatz/themen/growing-up-identitaet",
     "wortschatz/themen/wohlbefinden-stress",
     "grammatik/strukturen/wish-if-only",
+    "grammatik/strukturen/would-rather-had-better",
     "hoeren/texte/podcast-how-your-memory-works",
     "hoeren/texte/radio-feature-a-four-day-school-week",
     "lesen/texte/sugar-tax-sweet-success-or-nanny-state",
     "lesen/texte/song-lyrics-paper-planes",
-    "schreiben/werkstatt/diary-entry"
+    "schreiben/werkstatt/diary-entry",
+    "schreiben/uebersetzen/wuensche-und-partizipien"
    ]
   },
   {
@@ -474,6 +487,7 @@
     "schreiben/mediation/zeitungsartikel-handyverbot",
     "wortschatz/themen/biodiversitaet-greenwashing",
     "lesen/texte/greenwashing-how-green-is-green",
+    "lesen/uebungen/absicht-und-ton",
     "schreiben/werkstatt/cartoon-description",
     "schreiben/werkstatt/comment"
    ]
@@ -492,7 +506,8 @@
     "lesen/texte/the-speech",
     "schreiben/werkstatt/speech-writing",
     "schreiben/werkstatt/letter-to-the-editor",
-    "schreiben/texte/argumentative-essay-homework"
+    "schreiben/texte/argumentative-essay-homework",
+    "grammatik/satzbau/artikel-fortgeschritten"
    ]
   },
   {
@@ -508,7 +523,8 @@
     "hoeren/texte/radio-report-street-art-in-bristol",
     "schreiben/mediation/edinburgh-festival-englisch",
     "hoeren/dialoge/vorstellungsgespraech",
-    "schreiben/texte/application-summer-job"
+    "schreiben/texte/application-summer-job",
+    "schreiben/uebersetzen/redewendungen-alltag"
    ]
   }
  ],
@@ -521,8 +537,10 @@
     "wortschatz/themen/human-experience",
     "lesen/texte/the-letter-she-never-sent",
     "schreiben/werkstatt/characterisation",
+    "schreiben/werkstatt/erzaehltechnik-analysieren",
     "lesen/literatur/dramenszene-analysieren",
     "lesen/literatur/filmszene-analysieren",
+    "lesen/uebungen/cloze-oberstufe",
     "hoeren/dialoge/muendliche-pruefung-bild"
    ]
   },
@@ -573,7 +591,9 @@
     "hoeren/diktat/diktat-oberstufe-gesellschaft",
     "hoeren/dialoge/podiumsdiskussion",
     "schreiben/mediation/mediation-ki-im-unterricht",
-    "hoeren/vortrag/praesentation-oberstufe"
+    "schreiben/werkstatt/zeitungsartikel-analysieren",
+    "hoeren/vortrag/praesentation-oberstufe",
+    "grammatik/satzbau/konnektoren-essay"
    ]
   },
   {
@@ -581,7 +601,8 @@
    "eintraege": [
     "wortschatz/themen/world-of-work",
     "lesen/texte/will-a-robot-take-my-job",
-    "schreiben/mediation/gap-year-englisch"
+    "schreiben/mediation/gap-year-englisch",
+    "schreiben/mediation/repair-cafe"
    ]
   }
  ],
@@ -597,7 +618,9 @@
     "lesen/texte/the-last-bus-home",
     "schreiben/werkstatt/text-transformation",
     "schreiben/mediation/mediation-ehrenamt",
-    "hoeren/dialoge/sprachmittlung-gastfamilie"
+    "schreiben/werkstatt/zitat-diskutieren",
+    "hoeren/dialoge/sprachmittlung-gastfamilie",
+    "grammatik/strukturen/formeller-stil"
    ]
   },
   {
@@ -606,7 +629,8 @@
     "wortschatz/themen/stadt-land",
     "lesen/texte/same-city-different-worlds",
     "hoeren/texte/report-megacities-life-in-the-urban-century",
-    "schreiben/mediation/mediation-wohnungsnot"
+    "schreiben/mediation/mediation-wohnungsnot",
+    "schreiben/werkstatt/abitur-komplettaufgabe-2"
    ]
   },
   {
@@ -617,7 +641,9 @@
     "lesen/texte/who-pays-for-our-coffee-the-north-south-divide",
     "hoeren/texte/podcast-the-hidden-cost-of-your-smartphone",
     "hoeren/texte/debate-should-robots-pay-taxes",
-    "schreiben/uebersetzen/oberstufe-sachtexte"
+    "schreiben/uebersetzen/oberstufe-sachtexte",
+    "schreiben/werkstatt/texte-vergleichen",
+    "grammatik/strukturen/subjunctive"
    ]
   },
   {
@@ -628,7 +654,8 @@
     "hoeren/diktat/diktat-oberstufe-wissenschaft",
     "wortschatz/themen/utopia-dystopia",
     "lesen/texte/brave-new-worlds",
-    "schreiben/werkstatt/abitur-komplettaufgabe"
+    "schreiben/werkstatt/abitur-komplettaufgabe",
+    "grammatik/strukturen/grammatik-mix-abitur"
    ]
   }
  ]

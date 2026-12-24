@@ -11,5 +11,8 @@
   "Fahrradkeller mit Pfand erklärt?",
   "Gebühr bei verlorener Zimmerkarte genannt?",
   "Freundlicher, persönlicher Ton statt wörtlicher Übersetzung?"
- ]
+ ],
+ "guide": "<p>Du gibst deiner Austauschpartnerin die Regeln weiter, die für euch als Jugendliche wichtig sind.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anrede</strong></td><td>Kurz sagen, worum es geht.</td></tr><tr><td><strong>Mitte</strong></td><td>Zeiten, Kosten, Verbote – jeweils gebündelt.</td></tr><tr><td><strong>Schluss</strong></td><td>Ein Tipp und ein Gruß.</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Zeiten</strong></p><ul class=\"phrases\"><li><em>… is from … to …</em></li><li><em>We have to leave the rooms by …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Kosten</strong></p><ul class=\"phrases\"><li><em>… is included.</em></li><li><em>You have to pay … for …</em></li><li><em>There's a €… deposit.</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Regeln</strong></p><ul class=\"phrases\"><li><em>We have to be quiet after …</em></li><li><em>… isn't allowed.</em></li><li><em>Don't forget to …</em></li></ul>\n<h4>Tipps</h4><ul><li>„Pfand“ = <em>deposit</em>, „Nachtruhe“ = <em>quiet hours</em> oder einfach <em>be quiet after 10 pm</em>.</li><li><em>by 10 am</em> = bis spätestens 10 Uhr.</li><li>Aus „Wir berechnen 15 Euro“ wird <em>you have to pay €15</em>.</li></ul>",
+ "wordCount": "ca. 90–130 Wörter",
+ "timeLimit": "ca. 20 Minuten"
 }

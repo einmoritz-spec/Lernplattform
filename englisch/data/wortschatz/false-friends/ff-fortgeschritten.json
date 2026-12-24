@@ -30,6 +30,66 @@
      "recipe",
      "opportunity"
     ]
+   },
+   {
+    "title": "A Curious Cat",
+    "text": "My cat Pepper is very ___ (neugierig). Yesterday she got into the ___ (Lagerhalle) behind our house. I only found her by ___ (Zufall), because I heard a noise. She was sitting on a box of ___ (Orangenmarmelade) and looked very ___ (ernst).",
+    "blanks": [
+     [
+      "curious",
+      "inquisitive"
+     ],
+     [
+      "warehouse"
+     ],
+     [
+      "chance",
+      "accident"
+     ],
+     [
+      "marmalade",
+      "orange marmalade"
+     ],
+     [
+      "serious"
+     ]
+    ],
+    "words": [
+     "curious",
+     "warehouse",
+     "chance",
+     "marmalade",
+     "serious",
+     "recipe",
+     "sensitive"
+    ]
+   },
+   {
+    "title": "Baking Day",
+    "text": "We wanted to bake a cake, but we couldn't find the ___ (Rezept). In the end, Dad found it in his old ___ (Tagebuch). Then we needed butter and ___ (Marmelade), so I went to the shop. I kept the ___ (Kassenbon) so that Mum could pay me back.",
+    "blanks": [
+     [
+      "recipe"
+     ],
+     [
+      "diary",
+      "journal"
+     ],
+     [
+      "jam"
+     ],
+     [
+      "receipt"
+     ]
+    ],
+    "words": [
+     "recipe",
+     "diary",
+     "jam",
+     "receipt",
+     "marmalade",
+     "provision"
+    ]
    }
   ],
   "mittel": [
@@ -48,7 +108,56 @@
       "journal"
      ],
      [
-      "sympathy"
+      "sympathy",
+      "compassion"
+     ]
+    ]
+   },
+   {
+    "title": "The School Musical",
+    "text": "Our school musical opens on Friday. Mr Hall, who directs it, is incredibly ___ (engagiert). He has been on the ___ (Bühne) himself, so he knows how nervous we are. My ___ (Figur, Rolle) is a greedy ___ (Bestatter) who wants to earn money from a fake funeral. The ticket sales are good: the latest ___ (Zahlen) show that almost every seat is taken.",
+    "blanks": [
+     [
+      "committed",
+      "dedicated"
+     ],
+     [
+      "stage"
+     ],
+     [
+      "character"
+     ],
+     [
+      "undertaker",
+      "funeral director"
+     ],
+     [
+      "figures",
+      "numbers"
+     ]
+    ]
+   },
+   {
+    "title": "A Gap Year",
+    "text": "After her exams, my cousin wants to do a ___ (Praktikum) at a science magazine. She has always been ___ (neugierig) about space and would love to become a ___ (Physiker). Her parents think this is a great ___ (Gelegenheit), but she knows that the ___ (Konkurrenz) for places is strong.",
+    "blanks": [
+     [
+      "placement",
+      "work placement",
+      "internship"
+     ],
+     [
+      "curious"
+     ],
+     [
+      "physicist"
+     ],
+     [
+      "opportunity",
+      "chance"
+     ],
+     [
+      "competition"
      ]
     ]
    }
@@ -56,13 +165,66 @@
   "schwer": [
    {
     "title": "A Business Idea",
-    "text": "My uncle is an ___ (Unternehmer). He sells furniture, but the ___ (Konkurrenz) from the big ___ (Warenhaus) is hard. Big companies earn several ___ (Milliarden) euros a year, but the real ___ (Zahl) for his shop is much smaller.",
+    "text": "My uncle is an ___ (Unternehmer). He sells furniture, but the ___ (Konkurrenz) from the big ___ (Warenhaus) is tough. Big companies earn several ___ (Milliarden) euros a year, but the real ___ (Zahl) for his shop is much smaller.",
     "blanks": [
      [
-      "entrepreneur"
+      "entrepreneur",
+      "businessman"
      ],
      [
       "competition"
+     ],
+     [
+      "department store",
+      "department stores"
+     ],
+     [
+      "billion"
+     ],
+     [
+      "figure",
+      "number"
+     ]
+    ]
+   },
+   {
+    "title": "A Difficult Report",
+    "text": "The committee's report is a ___ (ernst) warning. According to the latest ___ (Zahlen), the city has lost two thousand jobs. The authors criticise the council for its ___ (erbärmlich) response and demand better ___ (Vorkehrungen) for families. One member said she felt real ___ (Mitgefühl) for those affected.",
+    "blanks": [
+     [
+      "serious"
+     ],
+     [
+      "figures",
+      "numbers",
+      "statistics"
+     ],
+     [
+      "pathetic",
+      "pitiful",
+      "miserable"
+     ],
+     [
+      "provision",
+      "arrangements",
+      "provisions"
+     ],
+     [
+      "sympathy",
+      "compassion"
+     ]
+    ]
+   },
+   {
+    "title": "From Garage to Global Player",
+    "text": "When Lea Braun started out, she had no office and no ___ (Lagerhalle), only her parents' garage. Today the young ___ (Unternehmer) sells her products in every large ___ (Warenhaus) in the country. Her firm is worth almost a ___ (Milliarde) euros. ___ (Kurios) enough, she still keeps the ___ (Kassenbon) for her very first sale.",
+    "blanks": [
+     [
+      "warehouse"
+     ],
+     [
+      "entrepreneur",
+      "businesswoman"
      ],
      [
       "department store"
@@ -71,7 +233,52 @@
       "billion"
      ],
      [
-      "figure"
+      "Curiously",
+      "Oddly",
+      "Strangely"
+     ],
+     [
+      "receipt"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Letter to the Editor",
+    "text": "Sir, your article on Monday claimed that our town council is ___ (engagiert). I wish I could agree. When the roof of the school ___ (Turnhalle) collapsed, the response was simply ___ (erbärmlich). We were told that there was no ___ (Vorkehrung) for such cases. The ___ (Zahlen) speak for themselves: eighteen months, three reports and not a single new tile. If this is a ___ (seriös) administration, I would hate to meet a careless one. I suggest the councillors read their own minutes; they might be ___ (überrascht) by what they promised.",
+    "blanks": [
+     [
+      "committed",
+      "dedicated"
+     ],
+     [
+      "gym",
+      "gymnasium",
+      "sports hall"
+     ],
+     [
+      "pathetic",
+      "pitiful",
+      "miserable",
+      "lamentable"
+     ],
+     [
+      "provision"
+     ],
+     [
+      "figures",
+      "numbers"
+     ],
+     [
+      "reputable",
+      "respectable",
+      "trustworthy",
+      "responsible"
+     ],
+     [
+      "surprised",
+      "astonished"
      ]
     ]
    }
@@ -83,7 +290,9 @@
     {
      "sentence": "The team gave a ___ (erbärmlich) performance and lost 0:6.",
      "answers": [
-      "pathetic"
+      "pathetic",
+      "pitiful",
+      "miserable"
      ]
     },
     {
@@ -102,7 +311,8 @@
     {
      "sentence": "It was just an ___ (gewöhnlich) day — nothing special happened.",
      "answers": [
-      "ordinary"
+      "ordinary",
+      "average"
      ]
     },
     {
@@ -120,9 +330,10 @@
      ]
     },
     {
-     "sentence": "She goes to the ___ (Fitnessstudio) every morning.",
+     "sentence": "Small children are very ___ (neugierig): they want to know everything.",
      "answers": [
-      "gym"
+      "curious",
+      "inquisitive"
      ]
     },
     {
@@ -133,9 +344,9 @@
      ]
     },
     {
-     "sentence": "This is a very ___ (gewöhnlich) kind of job.",
+     "sentence": "Can you tell me the ___ (Bedeutung) of this word?",
      "answers": [
-      "ordinary"
+      "meaning"
      ]
     },
     {
@@ -148,36 +359,85 @@
    ],
    [
     {
-     "sentence": "He looked ___ (bemitleidenswert) standing there alone.",
+     "sentence": "The goods are stored in a huge ___ (Lagerhalle) near the harbour.",
      "answers": [
-      "pathetic",
-      "pitiful"
+      "warehouse"
      ]
     },
     {
-     "sentence": "She trains at the ___ (Fitnessstudio) twice a week.",
+     "sentence": "You look so ___ (ernst). Has something happened?",
      "answers": [
-      "gym"
+      "serious"
      ]
     },
     {
-     "sentence": "I found the old photo purely by ___ (Zufall).",
+     "sentence": "My aunt gave me her ___ (Rezept) for tomato soup.",
+     "answers": [
+      "recipe"
+     ]
+    },
+    {
+     "sentence": "More than eight ___ (Milliarden) people live on our planet.",
+     "answers": [
+      "billion"
+     ]
+    },
+    {
+     "sentence": "I'd like toast with strawberry ___ (Marmelade), please.",
+     "answers": [
+      "jam"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The school play needs one more ___ (Figur, Rolle): a pirate.",
+     "answers": [
+      "character",
+      "part",
+      "role"
+     ]
+    },
+    {
+     "sentence": "Keep the ___ (Quittung) for your new headphones.",
+     "answers": [
+      "receipt"
+     ]
+    },
+    {
+     "sentence": "I found this old coin purely by ___ (Zufall).",
      "answers": [
       "chance",
       "accident"
      ]
     },
     {
-     "sentence": "This is quite an ___ (gewöhnlich) day for me.",
+     "sentence": "A ___ (Physiker) studies things like energy and light.",
      "answers": [
-      "ordinary"
+      "physicist"
      ]
     },
     {
-     "sentence": "The ___ (Arzt) recommended some rest.",
+     "sentence": "Our ___ (Turnhalle) has new basketball hoops.",
      "answers": [
-      "physician",
-      "doctor"
+      "gym",
+      "gymnasium",
+      "sports hall"
+     ]
+    },
+    {
+     "sentence": "He is very ___ (neugierig) about our new neighbours.",
+     "answers": [
+      "curious",
+      "nosy",
+      "inquisitive"
+     ]
+    },
+    {
+     "sentence": "On Sundays we have ___ (Orangenmarmelade) on toast.",
+     "answers": [
+      "marmalade",
+      "orange marmalade"
      ]
     }
    ]
@@ -194,7 +454,9 @@
      "sentence": "Can you give me the exact ___ (Zahl) for last month's sales?",
      "answers": [
       "figure",
-      "figures"
+      "figures",
+      "number",
+      "numbers"
      ]
     },
     {
@@ -211,85 +473,133 @@
      ]
     },
     {
-     "sentence": "He did an ___ (Praktikum) at a law firm.",
+     "sentence": "He did his ___ (Praktikum) at a law firm.",
      "answers": [
       "internship",
       "work placement",
-      "placement"
+      "placement",
+      "work experience"
      ]
     }
    ],
    [
     {
-     "sentence": "They got ___ (verlobt) on holiday.",
+     "sentence": "I rang the doctor, but the line was ___ (besetzt).",
      "answers": [
-      "engaged"
+      "engaged",
+      "busy"
      ]
     },
     {
-     "sentence": "Can you check the exact ___ (Zahl) again?",
+     "sentence": "The unemployment ___ (Zahlen) for March are lower than expected.",
      "answers": [
-      "figure",
       "figures",
-      "number"
+      "numbers"
      ]
     },
     {
-     "sentence": "Keep your ___ (Kassenbon) for the warranty.",
+     "sentence": "Without a ___ (Kassenbon), the shop won't give you your money back.",
      "answers": [
       "receipt"
      ]
     },
     {
-     "sentence": "She showed great ___ (Mitgefühl) towards the patients.",
+     "sentence": "Please accept our deepest ___ (Mitgefühl) on the death of your father.",
      "answers": [
       "sympathy",
-      "compassion"
+      "condolences"
      ]
     },
     {
-     "sentence": "He completed an ___ (Praktikum) last summer.",
+     "sentence": "The library lets you read every scientific ___ (Fachzeitschrift) online.",
      "answers": [
-      "internship",
-      "work placement",
-      "placement"
+      "journal"
      ]
     }
    ],
    [
     {
-     "sentence": "They got ___ (verlobt) last spring.",
+     "sentence": "The volunteers are really ___ (engagiert): they help at the shelter every weekend.",
+     "answers": [
+      "committed",
+      "dedicated"
+     ]
+    },
+    {
+     "sentence": "The actress walked onto the ___ (Bühne) to loud applause.",
+     "answers": [
+      "stage"
+     ]
+    },
+    {
+     "sentence": "At this ___ (Stadium, Phase) of the project, we can still change the plan.",
+     "answers": [
+      "stage",
+      "point"
+     ]
+    },
+    {
+     "sentence": "Every day she writes her thoughts in a ___ (Tagebuch).",
+     "answers": [
+      "journal",
+      "diary"
+     ]
+    },
+    {
+     "sentence": "The contract has a ___ (Bestimmung, Klausel) about late payment.",
+     "answers": [
+      "provision",
+      "clause"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Her sister is ___ (verlobt) to a teacher from Wales.",
      "answers": [
       "engaged"
      ]
     },
     {
-     "sentence": "Please confirm the ___ (Zahl) before we submit it.",
+     "sentence": "The two shops are in fierce ___ (Konkurrenz) with each other.",
      "answers": [
-      "figure",
-      "figures",
-      "number"
+      "competition"
      ]
     },
     {
-     "sentence": "Don't forget to keep the ___ (Kassenbon).",
+     "sentence": "The hotel was nothing special, just an ___ (gewöhnlich) place to sleep.",
      "answers": [
-      "receipt"
+      "ordinary"
      ]
     },
     {
-     "sentence": "He felt deep ___ (Mitgefühl) for the survivors.",
+     "sentence": "Applicants must show that they are ___ (engagiert) and reliable.",
+     "answers": [
+      "committed",
+      "dedicated"
+     ]
+    },
+    {
+     "sentence": "This summer I'm doing a ___ (Praktikum) at a radio station.",
+     "answers": [
+      "placement",
+      "work placement",
+      "internship"
+     ]
+    },
+    {
+     "sentence": "Scientists publish their results in ___ (Fachzeitschriften).",
+     "answers": [
+      "journals",
+      "specialist journals",
+      "academic journals"
+     ]
+    },
+    {
+     "sentence": "I have a lot of ___ (Mitgefühl) for people who have lost their homes.",
      "answers": [
       "sympathy",
       "compassion"
-     ]
-    },
-    {
-     "sentence": "She did an ___ (Praktikum) at a hospital.",
-     "answers": [
-      "internship",
-      "work placement",
-      "placement"
      ]
     }
    ]
@@ -305,7 +615,8 @@
     {
      "sentence": "It was a very ___ (ernst) discussion about the future of the company.",
      "answers": [
-      "serious"
+      "serious",
+      "grave"
      ]
     },
     {
@@ -333,33 +644,44 @@
    ],
    [
     {
-     "sentence": "The findings appeared in a respected ___ (Fachzeitschrift).",
+     "sentence": "The sales agent gets a ___ (Provision) of five per cent on every house.",
      "answers": [
-      "journal"
+      "commission"
      ]
     },
     {
-     "sentence": "It was a ___ (ernst) conversation about the future.",
+     "sentence": "The bank is famous for being very ___ (seriös), so people trust it.",
      "answers": [
-      "serious"
+      "reputable",
+      "respectable",
+      "trustworthy",
+      "reliable"
      ]
     },
     {
-     "sentence": "The ___ (Arzt) prescribed some medicine.",
+     "sentence": "His speech was far too ___ (pathetisch): he talked about destiny for half an hour.",
      "answers": [
-      "physician",
-      "doctor"
+      "melodramatic",
+      "over-emotional",
+      "dramatic",
+      "theatrical",
+      "pompous",
+      "emotional",
+      "overblown",
+      "high-flown"
      ]
     },
     {
-     "sentence": "A ___ (Bestatter) arranges funeral services.",
+     "sentence": "I didn't like the joke; it was rather ___ (ordinär).",
      "answers": [
-      "undertaker",
-      "funeral director"
+      "vulgar",
+      "crude",
+      "coarse",
+      "rude"
      ]
     },
     {
-     "sentence": "There is no ___ (Konkurrenz) for the only shop in our village.",
+     "sentence": "There is no ___ (Konkurrenz) for the only bakery in our village.",
      "answers": [
       "competition"
      ]
@@ -367,29 +689,36 @@
    ],
    [
     {
-     "sentence": "The study was published in a top scientific ___ (Fachzeitschrift).",
+     "sentence": "The ___ (Figuren) in the novel are very convincing.",
      "answers": [
-      "journal"
+      "characters"
      ]
     },
     {
-     "sentence": "It was a very ___ (ernst) matter for the board.",
+     "sentence": "What a ___ (kurios) coincidence that we were both born on the same day!",
      "answers": [
-      "serious"
+      "strange",
+      "odd",
+      "curious",
+      "funny",
+      "remarkable"
      ]
     },
     {
-     "sentence": "The ___ (Arzt) referred her to a specialist.",
+     "sentence": "The council has made ___ (Vorkehrungen) for more school places.",
      "answers": [
-      "physician",
-      "doctor"
+      "provision",
+      "arrangements",
+      "preparations",
+      "provisions"
      ]
     },
     {
-     "sentence": "A ___ (Bestatter) helped the family plan the funeral.",
+     "sentence": "She was offered a six-month ___ (Praktikum) at a museum in Vienna.",
      "answers": [
-      "undertaker",
-      "funeral director"
+      "internship",
+      "placement",
+      "work placement"
      ]
     },
     {
@@ -398,14 +727,68 @@
       "department store"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "The charity relies on the ___ (Engagement) of its volunteers.",
+     "answers": [
+      "commitment",
+      "dedication"
+     ]
+    },
+    {
+     "sentence": "The government's ___ (Zahlen) show that the population is getting older.",
+     "answers": [
+      "figures",
+      "numbers",
+      "statistics",
+      "data"
+     ]
+    },
+    {
+     "sentence": "A young ___ (Unternehmer) has turned an old factory into offices.",
+     "answers": [
+      "entrepreneur",
+      "businessman",
+      "businesswoman",
+      "businessperson"
+     ]
+    },
+    {
+     "sentence": "The company's debts amount to two ___ (Billionen) dollars.",
+     "answers": [
+      "trillion"
+     ]
+    },
+    {
+     "sentence": "The online shop sends everything from its ___ (Lager) in Hamburg.",
+     "answers": [
+      "warehouse"
+     ]
+    },
+    {
+     "sentence": "The newspaper called the government's excuse ___ (erbärmlich).",
+     "answers": [
+      "pathetic",
+      "pitiful",
+      "miserable"
+     ]
+    },
+    {
+     "sentence": "The landlord takes the threat of flooding very ___ (ernst).",
+     "answers": [
+      "seriously"
+     ]
+    }
    ]
   ],
   "profi": [
    [
     {
-     "sentence": "Please keep the ___ (Kassenbon) in case you want to return the shoes.",
+     "sentence": "The two experts reached the same result; their ___ (Übereinstimmung) surprised everyone.",
      "answers": [
-      "receipt"
+      "agreement",
+      "concurrence"
      ]
     },
     {
@@ -436,12 +819,114 @@
      ]
     },
     {
-     "sentence": "He's an ___ (gewöhnlich) guy — nothing special.",
+     "sentence": "The new law makes ___ (Vorkehrungen) for people who can't work.",
      "answers": [
-      "ordinary"
+      "provision",
+      "arrangements",
+      "provisions"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The ___ (Arzt) who treated her is married to a ___ (Physiker).",
+     "blanks": [
+      [
+       "physician",
+       "doctor"
+      ],
+      [
+       "physicist"
+      ]
+     ]
+    },
+    {
+     "sentence": "Our neighbour is an ___ (Bestatter); his wife is an ___ (Unternehmer) with her own software firm.",
+     "blanks": [
+      [
+       "undertaker"
+      ],
+      [
+       "entrepreneur"
+      ]
+     ]
+    },
+    {
+     "sentence": "Please keep the ___ (Kassenbon); the ___ (Rezept) is printed on the packet.",
+     "blanks": [
+      [
+       "receipt"
+      ],
+      [
+       "recipe"
+      ]
+     ]
+    },
+    {
+     "sentence": "By ___ (Zufall), I got the ___ (Gelegenheit) to do a placement abroad.",
+     "blanks": [
+      [
+       "chance",
+       "accident"
+      ],
+      [
+       "chance",
+       "opportunity"
+      ]
+     ]
+    },
+    {
+     "sentence": "Her ___ (Mitgefühl) was genuine, although she had never found him very ___ (sympathisch).",
+     "blanks": [
+      [
+       "sympathy",
+       "compassion"
+      ],
+      [
+       "likeable",
+       "likable",
+       "nice",
+       "pleasant"
+      ]
+     ]
+    },
+    {
+     "sentence": "He was so ___ (engagiert) that he even worked on the day he got ___ (verlobt).",
+     "blanks": [
+      [
+       "committed",
+       "dedicated"
+      ],
+      [
+       "engaged"
+      ]
      ]
     }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "Bon, Rezept, Figur & Co."
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "Beruf und Alltag"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "Wirtschaft und Gesellschaft"
+  ],
+  "profi": [
+   "",
+   "Mehrere Fallen in einem Satz"
   ]
  },
  "multipleChoice": [
@@ -449,44 +934,49 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "'gymnasium' bedeutet wirklich:",
+     "question": "'The gymnasium will be closed for repairs.' — Was bedeutet 'gymnasium'?",
      "options": [
-      "Gymnasium (Schule)",
-      "Turnhalle"
+      "das Gymnasium",
+      "die Turnhalle",
+      "das Fitnessgerät"
      ],
      "correctIndex": 1
     },
     {
-     "question": "Das englische 'billion' entspricht der deutschen:",
+     "question": "The population of India is over one ___.",
      "options": [
-      "Billion",
-      "Milliarde"
+      "trillion",
+      "million",
+      "billion"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "No refunds without a ___.",
+     "options": [
+      "receipt",
+      "recipe",
+      "prescription"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Ask your physician before you take these tablets.' — Wen sollst du fragen?",
+     "options": [
+      "einen Physiker",
+      "einen Arzt",
+      "einen Apotheker"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'receipt' bedeutet wirklich:",
+     "question": "The family called an ___ to arrange the funeral.",
      "options": [
-      "Rezept",
-      "Kassenbon"
+      "entrepreneur",
+      "undergraduate",
+      "undertaker"
      ],
-     "correctIndex": 1
-    },
-    {
-     "question": "'physician' bedeutet wirklich:",
-     "options": [
-      "Physiker",
-      "Arzt"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "'undertaker' bedeutet wirklich:",
-     "options": [
-      "Unternehmer",
-      "Bestatter"
-     ],
-     "correctIndex": 1
+     "correctIndex": 2
     }
    ]
   },
@@ -494,42 +984,47 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "'gymnasium' bedeutet wirklich:",
+     "question": "'We met by chance in Lisbon.' — Was bedeutet 'by chance'?",
      "options": [
-      "Gymnasium",
-      "Turnhalle"
+      "zufällig",
+      "mit etwas Glück",
+      "bei Gelegenheit"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He's not a star, just an ___ footballer.",
+     "options": [
+      "orderly",
+      "ordinary",
+      "obscene"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'receipt' bedeutet wirklich:",
+     "question": "We're proud to say that the couple got ___ last weekend.",
      "options": [
-      "Rezept",
-      "Kassenbon"
+      "committed",
+      "employed",
+      "engaged"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "'physician' bedeutet wirklich:",
+     "question": "'I have every sympathy with the strikers.' — Was bedeutet 'sympathy' hier?",
      "options": [
-      "Physiker",
-      "Arzt"
+      "Verständnis",
+      "Sympathie",
+      "Zuneigung"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
-     "question": "'by chance' bedeutet:",
+     "question": "'She keeps a journal of her travels.' — Was bedeutet 'journal'?",
      "options": [
-      "mit guten Chancen",
-      "zufällig"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "'ordinary' bedeutet wirklich:",
-     "options": [
-      "ordentlich",
-      "gewöhnlich"
+      "eine Tageszeitung",
+      "ein Reisetagebuch",
+      "ein Reisemagazin"
      ],
      "correctIndex": 1
     }
@@ -539,44 +1034,135 @@
    "title": "Runde 3",
    "items": [
     {
-     "question": "'billion' entspricht der deutschen:",
+     "question": "Children are naturally ___: they ask questions all day.",
      "options": [
-      "Billion",
-      "Milliarde"
+      "furious",
+      "cautious",
+      "curious"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The sales ___ for last year are disappointing.",
+     "options": [
+      "figures",
+      "characters",
+      "shapes"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "This is not a joke. I'm completely ___.",
+     "options": [
+      "reputable",
+      "serious",
+      "respectable"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'undertaker' bedeutet wirklich:",
+     "question": "The parcel is still waiting in our ___ in Leeds.",
      "options": [
-      "Unternehmer",
-      "Bestatter"
+      "department store",
+      "wardrobe",
+      "warehouse"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "'What a pathetic attempt!' — Was bedeutet 'pathetic' hier?",
+     "options": [
+      "kläglich",
+      "leidenschaftlich",
+      "feierlich"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 4",
+   "items": [
+    {
+     "question": "The estate agent receives a ___ of two per cent.",
+     "options": [
+      "provision",
+      "commission",
+      "concurrence"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'journal' bedeutet meistens:",
+     "question": "The new supermarket faces strong ___ from online shops.",
      "options": [
-      "Tageszeitung",
-      "Fachzeitschrift"
+      "concurrence",
+      "concourse",
+      "competition"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The band stepped onto the ___ at nine o'clock.",
+     "options": [
+      "stage",
+      "stable",
+      "step"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Lime marmalade' ist …",
+     "options": [
+      "jede Art von Marmelade",
+      "ein Brotaufstrich aus Limetten",
+      "ein Limettensaft"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'engaged' bedeutet wirklich:",
+     "question": "Could you explain the ___ of this symbol?",
      "options": [
-      "engagiert",
-      "verlobt"
+      "opinion",
+      "intention",
+      "meaning"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "She is deeply ___ to fighting climate change.",
+     "options": [
+      "committed",
+      "engaged",
+      "occupied"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "A ___ does research into matter and energy.",
+     "options": [
+      "physician",
+      "physicist",
+      "physiotherapist"
      ],
      "correctIndex": 1
     },
     {
-     "question": "'sympathy' bedeutet wirklich:",
+     "question": "'The contract makes provision for sick pay.' — Was bedeutet 'provision' hier?",
      "options": [
-      "Sympathie",
-      "Mitgefühl"
+      "eine Umsatzbeteiligung",
+      "eine Gebühr",
+      "eine Regelung, Vorsorge"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
+    },
+    {
+     "question": "I need a ___ for chocolate mousse.",
+     "options": [
+      "recipe",
+      "receipt",
+      "reception"
+     ],
+     "correctIndex": 0
     }
    ]
   }
@@ -629,10 +1215,11 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "In Germany, I go to a gymnasium – it's a school for older students.",
+     "sentence": "In Germany, I go to a gymnasium – it's a school that prepares you for university.",
      "wrong": 6,
      "answers": [
-      "grammar school"
+      "grammar school",
+      "secondary school"
      ]
     },
     {
@@ -643,7 +1230,7 @@
      ]
     },
     {
-     "sentence": "My uncle is a physicist – he works in a hospital.",
+     "sentence": "My uncle is a physicist – he treats patients in a hospital.",
      "wrong": 4,
      "answers": [
       "physician",
@@ -651,19 +1238,21 @@
      ]
     },
     {
-     "sentence": "My dad works for a big undertaker with 500 workers.",
-     "wrong": 6,
+     "sentence": "My dad is an undertaker – he has founded three software companies.",
+     "wrong": 4,
      "answers": [
-      "company",
-      "firm"
+      "entrepreneur"
      ]
     },
     {
-     "sentence": "I have a lot of sympathy for him – I like him a lot.",
+     "sentence": "Our new neighbours are very sympathetic – they always tell jokes and we like them a lot.",
      "wrong": 5,
      "answers": [
-      "liking",
-      "affection"
+      "likeable",
+      "likable",
+      "nice",
+      "friendly",
+      "pleasant"
      ]
     },
     {
@@ -734,11 +1323,270 @@
    "subtitle": "Sätze mit False Friends",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "Please keep the receipt.",
+    "Don't throw the receipt in the bin.",
     "My sister got engaged last summer.",
-    "We play basketball in the gymnasium.",
+    "Our school has a new gymnasium.",
     "The physician examined the patient.",
     "It was just an ordinary day."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze den Satz ins Englische.",
+   "items": [
+    {
+     "task": "Sie haben sich letzte Woche verlobt.",
+     "answers": [
+      "They got engaged last week.",
+      "Last week they got engaged."
+     ]
+    },
+    {
+     "task": "Ich habe ihn zufällig getroffen.",
+     "answers": [
+      "I met him by chance.",
+      "I met him by accident.",
+      "I ran into him by chance.",
+      "I happened to meet him.",
+      "I bumped into him by chance."
+     ]
+    },
+    {
+     "task": "Bitte heb den Kassenbon auf.",
+     "answers": [
+      "Please keep the receipt.",
+      "Please keep the receipt safe.",
+      "Keep the receipt, please.",
+      "Please hang on to the receipt."
+     ]
+    },
+    {
+     "task": "Mein Bruder macht ein Praktikum bei einer Zeitung.",
+     "answers": [
+      "My brother is doing an internship at a newspaper.",
+      "My brother is doing a work placement at a newspaper.",
+      "My brother is doing a placement at a newspaper.",
+      "My brother is doing work experience at a newspaper.",
+      "My brother is doing an internship with a newspaper.",
+      "My brother is doing a work placement with a newspaper."
+     ]
+    },
+    {
+     "task": "Die Konkurrenz ist sehr groß.",
+     "answers": [
+      "The competition is very strong.",
+      "The competition is very fierce.",
+      "The competition is very tough.",
+      "Competition is very strong.",
+      "Competition is very fierce.",
+      "There is a lot of competition.",
+      "There's a lot of competition."
+     ]
+    },
+    {
+     "task": "Sie ist Physikerin, keine Ärztin.",
+     "answers": [
+      "She is a physicist, not a doctor.",
+      "She is a physicist, not a physician.",
+      "She's a physicist, not a doctor."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Falsche Freunde im Aufsatz",
+   "instruction": "Schreibe den Satz richtig auf.",
+   "items": [
+    {
+     "task": "The newspaper printed a long report about the concurrence between the two car makers.",
+     "answers": [
+      "The newspaper printed a long report about the competition between the two car makers.",
+      "The newspaper printed a long report about the rivalry between the two car makers."
+     ]
+    },
+    {
+     "task": "We need more engaged young people in politics.",
+     "answers": [
+      "We need more committed young people in politics.",
+      "We need more dedicated young people in politics."
+     ]
+    },
+    {
+     "task": "The salesman earns a provision for every car he sells.",
+     "answers": [
+      "The salesman earns a commission for every car he sells.",
+      "The salesman earns commission for every car he sells."
+     ]
+    },
+    {
+     "task": "The shop assistant gave me the rezept and my change.",
+     "answers": [
+      "The shop assistant gave me the receipt and my change."
+     ]
+    },
+    {
+     "task": "My favourite figure in the film is the clever little dog.",
+     "answers": [
+      "My favourite character in the film is the clever little dog."
+     ]
+    },
+    {
+     "task": "Three billions people use this app.",
+     "answers": [
+      "Three billion people use this app."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Situationen mit falschen Freunden",
+   "instruction": "Verbinde die passenden Satzhälften.",
+   "pairs": [
+    {
+     "left": "The physician wrote a prescription",
+     "right": "so I could get the tablets at the chemist's."
+    },
+    {
+     "left": "The undertaker spoke quietly",
+     "right": "because the family was still in shock."
+    },
+    {
+     "left": "Without the receipt",
+     "right": "the shop refused to exchange the jacket."
+    },
+    {
+     "left": "The entrepreneur took a big risk",
+     "right": "when she opened her third factory."
+    },
+    {
+     "left": "Our warehouse is full,",
+     "right": "so there is no room for new goods."
+    },
+    {
+     "left": "The actors left the stage",
+     "right": "as soon as the curtain fell."
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Noch mehr Fallen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The article appeared in a respected scientific newspaper, Nature.",
+     "wrong": 7,
+     "answers": [
+      "journal"
+     ]
+    },
+    {
+     "sentence": "He used to work for a concurrence of our firm.",
+     "wrong": 6,
+     "answers": [
+      "competitor",
+      "rival"
+     ]
+    },
+    {
+     "sentence": "The strange was that nobody had noticed the open door.",
+     "wrong": 1,
+     "answers": [
+      "odd thing",
+      "strange thing",
+      "curious thing"
+     ]
+    },
+    {
+     "sentence": "The meal was so good that I asked the chef for the receipt.",
+     "wrong": 12,
+     "answers": [
+      "recipe"
+     ]
+    },
+    {
+     "sentence": "Our new neighbour is a physician who studies black holes.",
+     "wrong": 5,
+     "answers": [
+      "physicist"
+     ]
+    },
+    {
+     "sentence": "The warehouse on the high street has a lovely toy section.",
+     "wrong": 1,
+     "answers": [
+      "department store"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Mensch, Ort oder Schriftstück?",
+   "instruction": "Was bezeichnet das englische Wort? Ordne zu.",
+   "categories": [
+    "Mensch",
+    "Ort",
+    "Schriftstück"
+   ],
+   "items": [
+    {
+     "text": "physician",
+     "cat": 0
+    },
+    {
+     "text": "warehouse",
+     "cat": 1
+    },
+    {
+     "text": "receipt",
+     "cat": 2
+    },
+    {
+     "text": "undertaker",
+     "cat": 0
+    },
+    {
+     "text": "gymnasium",
+     "cat": 1
+    },
+    {
+     "text": "journal",
+     "cat": 2
+    },
+    {
+     "text": "entrepreneur",
+     "cat": 0
+    },
+    {
+     "text": "department store",
+     "cat": 1
+    },
+    {
+     "text": "recipe",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Im Berufsleben",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Our company has a lot of competition.",
+    "She is very committed to her job.",
+    "Could you give me the exact figures?",
+    "His sister works as a physicist.",
+    "They are doing an internship abroad."
    ]
   }
  ]

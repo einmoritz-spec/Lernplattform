@@ -1,46 +1,296 @@
 {
-  "title": "Fehlertyp erkennen",
-  "type": "sort",
-  "sets": [
+ "title": "Fehlertyp erkennen",
+ "type": "sort",
+ "sets": [
+  {
+   "title": "Zeiten & Verbformen",
+   "categories": [
+    "falsche Zeit",
+    "fehlendes -s",
+    "falsche Verbform",
+    "Wortstellung falsch"
+   ],
+   "items": [
     {
-      "title": "Zeiten & Verbformen",
-      "categories": ["falsche Zeit", "fehlendes -s", "falsche Verbform", "Wortstellung falsch"],
-      "items": [
-        {"text": "She go to school every day.", "cat": 1},
-        {"text": "Yesterday, I go to the cinema.", "cat": 0},
-        {"text": "I have wrote a letter to my friend.", "cat": 2},
-        {"text": "Always she is late for school.", "cat": 3},
-        {"text": "He don't like spinach.", "cat": 1},
-        {"text": "I am liking this song very much.", "cat": 2},
-        {"text": "Never I have seen such a big dog.", "cat": 3},
-        {"text": "Last summer, we visit my grandparents.", "cat": 0}
-      ]
+     "text": "She go to school every day.",
+     "cat": 1
     },
     {
-      "title": "Präpositionen, Artikel & Modalverben",
-      "categories": ["Präposition falsch", "Artikel falsch", "Modalverb falsch", "Adjektiv/Adverb falsch"],
-      "items": [
-        {"text": "She is interested on music.", "cat": 0},
-        {"text": "I go to the school every day.", "cat": 1},
-        {"text": "You mustn't to smoke here.", "cat": 2},
-        {"text": "He drives very careful.", "cat": 3},
-        {"text": "We arrived to London at nine.", "cat": 0},
-        {"text": "My father is a doctor, and he works in an hospital.", "cat": 1},
-        {"text": "You don't must worry about it.", "cat": 2},
-        {"text": "This is the most best film ever.", "cat": 3}
-      ]
+     "text": "Yesterday, I go to the cinema.",
+     "cat": 0
     },
     {
-      "title": "Present Perfect vs. Simple Past",
-      "categories": ["Present Perfect statt Simple Past", "Simple Past statt Present Perfect", "fehlendes Hilfsverb", "falsches Past Participle"],
-      "items": [
-        {"text": "I have seen him yesterday.", "cat": 0},
-        {"text": "She lived here since 2015.", "cat": 1},
-        {"text": "I never been to Australia.", "cat": 2},
-        {"text": "He has wrote three books.", "cat": 3},
-        {"text": "I have visited my aunt last weekend.", "cat": 0},
-        {"text": "Did you ever see a whale? (Lebenserfahrung)", "cat": 1}
-      ]
+     "text": "I have wrote a letter to my friend.",
+     "cat": 2
+    },
+    {
+     "text": "Always she is late for school.",
+     "cat": 3
+    },
+    {
+     "text": "He don't like spinach.",
+     "cat": 1
+    },
+    {
+     "text": "She can sings very well.",
+     "cat": 2
+    },
+    {
+     "text": "Never I have seen such a big dog.",
+     "cat": 3
+    },
+    {
+     "text": "Last summer, we visit my grandparents.",
+     "cat": 0
     }
-  ]
+   ]
+  },
+  {
+   "title": "Präpositionen, Artikel & Modalverben",
+   "categories": [
+    "Präposition falsch",
+    "Artikel falsch",
+    "Modalverb falsch",
+    "Adjektiv/Adverb falsch"
+   ],
+   "items": [
+    {
+     "text": "She is interested on music.",
+     "cat": 0
+    },
+    {
+     "text": "The life is beautiful.",
+     "cat": 1
+    },
+    {
+     "text": "You mustn't to smoke here.",
+     "cat": 2
+    },
+    {
+     "text": "He drives very careful.",
+     "cat": 3
+    },
+    {
+     "text": "We arrived to London at nine.",
+     "cat": 0
+    },
+    {
+     "text": "My father is a doctor, and he works in an hospital.",
+     "cat": 1
+    },
+    {
+     "text": "You don't must worry about it.",
+     "cat": 2
+    },
+    {
+     "text": "This is the most best film ever.",
+     "cat": 3
+    }
+   ]
+  },
+  {
+   "title": "Present Perfect vs. Simple Past",
+   "categories": [
+    "Present Perfect statt Simple Past",
+    "Simple Past statt Present Perfect",
+    "fehlendes Hilfsverb",
+    "falsches Past Participle"
+   ],
+   "items": [
+    {
+     "text": "I have seen him yesterday.",
+     "cat": 0
+    },
+    {
+     "text": "She lived here since 2015.",
+     "cat": 1
+    },
+    {
+     "text": "I never been to Australia.",
+     "cat": 2
+    },
+    {
+     "text": "He has wrote three books.",
+     "cat": 3
+    },
+    {
+     "text": "I have visited my aunt last weekend.",
+     "cat": 0
+    },
+    {
+     "text": "Did you ever see a whale? (Lebenserfahrung)",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: Klasse 5–6",
+   "categories": [
+    "be, have, do falsch",
+    "Plural falsch",
+    "Pronomen falsch",
+    "Wortstellung falsch"
+   ],
+   "items": [
+    {
+     "text": "Do your dad have a car?",
+     "cat": 0
+    },
+    {
+     "text": "I has got a new bike.",
+     "cat": 0
+    },
+    {
+     "text": "My two friends is very nice.",
+     "cat": 0
+    },
+    {
+     "text": "Me like pancakes.",
+     "cat": 2
+    },
+    {
+     "text": "I brush my tooths.",
+     "cat": 1
+    },
+    {
+     "text": "Two mans are waiting.",
+     "cat": 1
+    },
+    {
+     "text": "This is she bag.",
+     "cat": 2
+    },
+    {
+     "text": "Can you help we?",
+     "cat": 2
+    },
+    {
+     "text": "I very like my dog.",
+     "cat": 3
+    },
+    {
+     "text": "There are three childs.",
+     "cat": 1
+    },
+    {
+     "text": "Where you are from?",
+     "cat": 3
+    }
+   ]
+  },
+  {
+   "title": "Sätze mit if, Passiv und Fragen",
+   "categories": [
+    "if-Satz falsch",
+    "Passiv falsch",
+    "Frageform falsch",
+    "indirekte Rede falsch"
+   ],
+   "items": [
+    {
+     "text": "If I would be rich, I'd travel.",
+     "cat": 0
+    },
+    {
+     "text": "Who did write this letter?",
+     "cat": 2
+    },
+    {
+     "text": "She asked me where did I live.",
+     "cat": 3
+    },
+    {
+     "text": "If it will snow, we'll build a snowman.",
+     "cat": 0
+    },
+    {
+     "text": "Why he is crying?",
+     "cat": 2
+    },
+    {
+     "text": "The window was broke by a ball.",
+     "cat": 1
+    },
+    {
+     "text": "He said me that he was tired.",
+     "cat": 3
+    },
+    {
+     "text": "The cake was ate by the dog.",
+     "cat": 1
+    },
+    {
+     "text": "If she asked me, I will say yes.",
+     "cat": 0
+    },
+    {
+     "text": "Where did you went?",
+     "cat": 2
+    },
+    {
+     "text": "English is speak in Jamaica.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Wortschatz und Stil",
+   "categories": [
+    "False Friend",
+    "falsche Präposition",
+    "unzählbares Nomen falsch",
+    "falsche Wortart"
+   ],
+   "items": [
+    {
+     "text": "It depends of the weather.",
+     "cat": 1
+    },
+    {
+     "text": "Pollution is a threat to our healthy.",
+     "cat": 3
+    },
+    {
+     "text": "We bought some new furnitures.",
+     "cat": 2
+    },
+    {
+     "text": "She sings very beautiful.",
+     "cat": 3
+    },
+    {
+     "text": "My aunt is chef of a large company.",
+     "cat": 0
+    },
+    {
+     "text": "She gave me many good advices.",
+     "cat": 2
+    },
+    {
+     "text": "He explained it very clear.",
+     "cat": 3
+    },
+    {
+     "text": "The report deals with an actual problem.",
+     "cat": 0
+    },
+    {
+     "text": "They discussed about the plan.",
+     "cat": 1
+    },
+    {
+     "text": "I become a letter from my pen friend every month.",
+     "cat": 0
+    },
+    {
+     "text": "She insisted to pay the bill.",
+     "cat": 1
+    },
+    {
+     "text": "The researchers need more informations.",
+     "cat": 2
+    }
+   ]
+  }
+ ]
 }

@@ -1,0 +1,1626 @@
+{
+ "id": "fragen-kurzantworten",
+ "title": "Fragen und Kurzantworten",
+ "grade": 5,
+ "explanation": "fragen-kurzantworten.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Meeting Sam",
+    "text": "___ you new here? – Yes, I ___. ___ you like music? – Yes, I ___. ___ you play an instrument? – No, I ___. But I ___ sing!",
+    "blanks": [
+     [
+      "Are"
+     ],
+     [
+      "am"
+     ],
+     [
+      "Do"
+     ],
+     [
+      "do"
+     ],
+     [
+      "Do",
+      "Can"
+     ],
+     [
+      "don't",
+      "do not",
+      "can't",
+      "cannot"
+     ],
+     [
+      "can"
+     ]
+    ]
+   },
+   {
+    "title": "At the Pet Shop",
+    "text": "___ the rabbit young? – Yes, it ___. ___ it like carrots? – Yes, it ___. ___ rabbits swim? – Yes, they ___, but they don't like it.",
+    "blanks": [
+     [
+      "Is"
+     ],
+     [
+      "is"
+     ],
+     [
+      "Does"
+     ],
+     [
+      "does"
+     ],
+     [
+      "Can",
+      "Do"
+     ],
+     [
+      "can",
+      "do"
+     ]
+    ]
+   },
+   {
+    "title": "My Neighbour",
+    "text": "___ Mrs Green old? – No, she ___. ___ she work at the hospital? – Yes, she ___. ___ her children go to your school? – No, they ___.",
+    "blanks": [
+     [
+      "Is"
+     ],
+     [
+      "isn't",
+      "is not"
+     ],
+     [
+      "Does"
+     ],
+     [
+      "does"
+     ],
+     [
+      "Do"
+     ],
+     [
+      "don't",
+      "do not"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Quiz about Penguins",
+    "text": "___ penguins birds? – Yes, they ___. ___ they fly? – No, they ___. ___ a penguin eat fish? – Yes, it ___. ___ they live at the North Pole? – No, they ___.",
+    "blanks": [
+     [
+      "Are"
+     ],
+     [
+      "are"
+     ],
+     [
+      "Can",
+      "Do"
+     ],
+     [
+      "can't",
+      "cannot",
+      "don't",
+      "do not"
+     ],
+     [
+      "Does",
+      "Can"
+     ],
+     [
+      "does",
+      "can"
+     ],
+     [
+      "Do"
+     ],
+     [
+      "don't",
+      "do not"
+     ]
+    ]
+   },
+   {
+    "title": "The New Teacher",
+    "text": "A: ___ your new teacher nice? B: Yes, she ___. A: ___ she give a lot of homework? B: No, she ___. A: ___ you understand her? B: Yes, I can. She ___ explain things really well.",
+    "blanks": [
+     [
+      "Is"
+     ],
+     [
+      "is"
+     ],
+     [
+      "Does"
+     ],
+     [
+      "doesn't",
+      "does not"
+     ],
+     [
+      "Can",
+      "Do"
+     ],
+     [
+      "can"
+     ]
+    ]
+   },
+   {
+    "title": "Saturday Plans",
+    "text": "___ you busy on Saturday? – No, I ___ . ___ your brother want to come to the pool? – Yes, he ___. ___ he swim? – Yes, he ___. ___ your parents at home? – No, they ___.",
+    "blanks": [
+     [
+      "Are"
+     ],
+     [
+      "'m not",
+      "am not"
+     ],
+     [
+      "Does"
+     ],
+     [
+      "does"
+     ],
+     [
+      "Can",
+      "Does"
+     ],
+     [
+      "can",
+      "does"
+     ],
+     [
+      "Are"
+     ],
+     [
+      "aren't",
+      "are not"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Interview with a Young Chef",
+    "text": "___ cooking your only hobby? – No, it ___. I also love drawing. ___ you cook for your family every day? – No, I ___. ___ your dad help you? – Sometimes he ___. ___ you make bread? – Yes, I ___.",
+    "blanks": [
+     [
+      "Is"
+     ],
+     [
+      "isn't",
+      "is not"
+     ],
+     [
+      "Do"
+     ],
+     [
+      "don't",
+      "do not"
+     ],
+     [
+      "Does",
+      "Can"
+     ],
+     [
+      "does",
+      "can"
+     ],
+     [
+      "Can",
+      "Do"
+     ],
+     [
+      "can",
+      "do"
+     ]
+    ]
+   },
+   {
+    "title": "Lost on the School Trip",
+    "text": "“Excuse me, ___ this the way to the castle?” “No, it ___. You're going the wrong way.” “___ we walk there from here?” “Yes, you ___, but it's far.” “___ a bus go there?” “Yes, it ___. The number 8.” “___ the tickets expensive?” “No, they ___.”",
+    "blanks": [
+     [
+      "is"
+     ],
+     [
+      "isn't",
+      "is not"
+     ],
+     [
+      "Can"
+     ],
+     [
+      "can"
+     ],
+     [
+      "Does",
+      "Can"
+     ],
+     [
+      "does",
+      "can"
+     ],
+     [
+      "Are"
+     ],
+     [
+      "aren't",
+      "are not"
+     ]
+    ]
+   },
+   {
+    "title": "The Science Club",
+    "text": "___ your friends in the science club? – Some of them ___. ___ the club meet every week? – Yes, it ___. ___ I join too? – Of course you ___. ___ I need a lab coat? – No, you ___.",
+    "blanks": [
+     [
+      "Are"
+     ],
+     [
+      "are"
+     ],
+     [
+      "Does"
+     ],
+     [
+      "does"
+     ],
+     [
+      "Can"
+     ],
+     [
+      "can"
+     ],
+     [
+      "Do"
+     ],
+     [
+      "don't",
+      "do not"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A Video Call",
+    "text": "___ you hear me? – Yes, I ___, but I ___ see you. ___ your camera on? – No, it ___. Wait. ___ that work? – Yes, it ___. ___ everybody there? – No, Tim and Jo ___. ___ they know the time? – I think they ___.",
+    "blanks": [
+     [
+      "Can"
+     ],
+     [
+      "can"
+     ],
+     [
+      "can't",
+      "cannot"
+     ],
+     [
+      "Is"
+     ],
+     [
+      "isn't",
+      "is not"
+     ],
+     [
+      "Does"
+     ],
+     [
+      "does"
+     ],
+     [
+      "Is"
+     ],
+     [
+      "aren't",
+      "are not"
+     ],
+     [
+      "Do"
+     ],
+     [
+      "do"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "___ you tired? – Yes, I am.",
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "___ she your cousin? – No, she isn't.",
+     "answers": [
+      "Is"
+     ]
+    },
+    {
+     "sentence": "___ your parents at home? – Yes, they are.",
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "___ I late? – No, you aren't.",
+     "answers": [
+      "Am"
+     ]
+    },
+    {
+     "sentence": "___ the film funny? – Yes, it is.",
+     "answers": [
+      "Is"
+     ]
+    },
+    {
+     "sentence": "___ we in room 7? – No, we aren't.",
+     "answers": [
+      "Are"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ you like pizza?",
+     "answers": [
+      "Do"
+     ]
+    },
+    {
+     "sentence": "___ your sister play tennis?",
+     "answers": [
+      "Does"
+     ]
+    },
+    {
+     "sentence": "___ they walk to school?",
+     "answers": [
+      "Do"
+     ]
+    },
+    {
+     "sentence": "___ Ben get up early?",
+     "answers": [
+      "Does"
+     ]
+    },
+    {
+     "sentence": "___ your grandparents live near you?",
+     "answers": [
+      "Do"
+     ]
+    },
+    {
+     "sentence": "___ your cat sleep on your bed?",
+     "answers": [
+      "Does"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Can you swim? – Yes, I ___.",
+     "answers": [
+      "can"
+     ]
+    },
+    {
+     "sentence": "Can your dog swim? – No, it ___.",
+     "answers": [
+      "can't",
+      "cannot"
+     ]
+    },
+    {
+     "sentence": "Can Mia ride a horse? – Yes, she ___.",
+     "answers": [
+      "can"
+     ]
+    },
+    {
+     "sentence": "Can the boys cook? – No, they ___.",
+     "answers": [
+      "can't",
+      "cannot"
+     ]
+    },
+    {
+     "sentence": "Can we sit here? – Yes, you ___.",
+     "answers": [
+      "can"
+     ]
+    },
+    {
+     "sentence": "Can your little brother read? – No, he ___.",
+     "answers": [
+      "can't",
+      "cannot"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Do you speak German? – Yes, I ___.",
+     "answers": [
+      "do"
+     ]
+    },
+    {
+     "sentence": "Is Noah in your class? – Yes, he ___.",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "Does Amira like maths? – No, she ___.",
+     "answers": [
+      "doesn't",
+      "does not"
+     ]
+    },
+    {
+     "sentence": "Are the shops open? – No, they ___.",
+     "answers": [
+      "aren't",
+      "are not"
+     ]
+    },
+    {
+     "sentence": "Do your friends play chess? – No, they ___.",
+     "answers": [
+      "don't",
+      "do not"
+     ]
+    },
+    {
+     "sentence": "Does the bus stop here? – Yes, it ___.",
+     "answers": [
+      "does"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "___ your brother good at football?",
+     "answers": [
+      "Is"
+     ]
+    },
+    {
+     "sentence": "___ your brother play football every day? – Yes, he does.",
+     "answers": [
+      "Does"
+     ]
+    },
+    {
+     "sentence": "___ you stand on your head? – No, I can't.",
+     "answers": [
+      "Can"
+     ]
+    },
+    {
+     "sentence": "___ you interested in space?",
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "___ you know the answer?",
+     "answers": [
+      "Do"
+     ]
+    },
+    {
+     "sentence": "___ Ella from Austria?",
+     "answers": [
+      "Is"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Is your mum a doctor? – Yes, ___.",
+     "answers": [
+      "she is"
+     ]
+    },
+    {
+     "sentence": "Does your dad like gardening? – No, ___.",
+     "answers": [
+      "he doesn't",
+      "he does not"
+     ]
+    },
+    {
+     "sentence": "Can parrots talk? – Yes, ___.",
+     "answers": [
+      "they can"
+     ]
+    },
+    {
+     "sentence": "Are you hungry? – No, ___.",
+     "answers": [
+      "I'm not",
+      "I am not"
+     ]
+    },
+    {
+     "sentence": "Do you and your sister share a room? – Yes, ___.",
+     "answers": [
+      "we do"
+     ]
+    },
+    {
+     "sentence": "Is this your pencil? – No, ___.",
+     "answers": [
+      "it isn't",
+      "it is not",
+      "it's not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (you / like) horror films?",
+     "answers": [
+      "Do you like"
+     ]
+    },
+    {
+     "sentence": "___ (your uncle / work) on a farm?",
+     "answers": [
+      "Does your uncle work"
+     ]
+    },
+    {
+     "sentence": "___ (they / be) ready?",
+     "answers": [
+      "Are they"
+     ]
+    },
+    {
+     "sentence": "___ (Sophie / can / play) the drums?",
+     "answers": [
+      "Can Sophie play"
+     ]
+    },
+    {
+     "sentence": "___ (the lesson / start) at eight?",
+     "answers": [
+      "Does the lesson start"
+     ]
+    },
+    {
+     "sentence": "___ (it / be) cold outside?",
+     "answers": [
+      "Is it"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ Leo collect stickers? – Yes, he does.",
+     "answers": [
+      "Does"
+     ]
+    },
+    {
+     "sentence": "___ Leo a fan of dinosaurs? – Yes, he is.",
+     "answers": [
+      "Is"
+     ]
+    },
+    {
+     "sentence": "___ the twins dance? – Yes, they can.",
+     "answers": [
+      "Can"
+     ]
+    },
+    {
+     "sentence": "___ the twins often argue? – No, they don't.",
+     "answers": [
+      "Do"
+     ]
+    },
+    {
+     "sentence": "___ your soup too hot? – No, it isn't.",
+     "answers": [
+      "Is"
+     ]
+    },
+    {
+     "sentence": "___ your grandpa use a computer? – No, he doesn't.",
+     "answers": [
+      "Does"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "___ your best friend and you go to the same club?",
+     "answers": [
+      "Do"
+     ]
+    },
+    {
+     "sentence": "___ your best friend's dad drive a lorry?",
+     "answers": [
+      "Does"
+     ]
+    },
+    {
+     "sentence": "___ Tom and his sister twins?",
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "___ the girl with the red bag in Year 6?",
+     "answers": [
+      "Is"
+     ]
+    },
+    {
+     "sentence": "___ the children in your street play outside a lot?",
+     "answers": [
+      "Do"
+     ]
+    },
+    {
+     "sentence": "___ everybody in your family like fish?",
+     "answers": [
+      "Does"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Is your brother at school? – No, ___. He's ill.",
+     "answers": [
+      "he isn't",
+      "he is not",
+      "he's not"
+     ]
+    },
+    {
+     "sentence": "Am I in your team? – Yes, ___.",
+     "answers": [
+      "you are"
+     ]
+    },
+    {
+     "sentence": "Are you and your dad good cooks? – No, ___.",
+     "answers": [
+      "we aren't",
+      "we are not",
+      "we're not"
+     ]
+    },
+    {
+     "sentence": "Does this jacket look nice? – Yes, ___.",
+     "answers": [
+      "it does"
+     ]
+    },
+    {
+     "sentence": "Can I borrow your scissors? – Yes, ___.",
+     "answers": [
+      "you can"
+     ]
+    },
+    {
+     "sentence": "Are there any biscuits left? – No, ___.",
+     "answers": [
+      "there aren't",
+      "there are not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "What time ___ you usually have dinner?",
+     "answers": [
+      "do"
+     ]
+    },
+    {
+     "sentence": "Where ___ your bike? – In the garage.",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "How ___ your sister get to school? – By tram.",
+     "answers": [
+      "does"
+     ]
+    },
+    {
+     "sentence": "Why ___ you so happy today?",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Which languages ___ you speak?",
+     "answers": [
+      "can",
+      "do"
+     ]
+    },
+    {
+     "sentence": "When ___ the holidays start?",
+     "answers": [
+      "do"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ Ben ___ (help) in the kitchen? – Yes, he does.",
+     "blanks": [
+      [
+       "Does"
+      ],
+      [
+       "help"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ your parents ___ (read) comics? – No, they don't.",
+     "blanks": [
+      [
+       "Do"
+      ],
+      [
+       "read"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ Mia ___ (whistle)? – No, she can't.",
+     "blanks": [
+      [
+       "Can"
+      ],
+      [
+       "whistle"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (wear) a uniform? – No, we don't.",
+     "blanks": [
+      [
+       "Do"
+      ],
+      [
+       "wear"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ the museum ___ (open) on Sundays? – Yes, it does.",
+     "blanks": [
+      [
+       "Does"
+      ],
+      [
+       "open"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ she ___ (watch) TV at the moment? – No, she isn't.",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "watching"
+      ]
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "___ your sister play the flute? – Yes, she ___.",
+     "blanks": [
+      [
+       "Does",
+       "Can"
+      ],
+      [
+       "does",
+       "can"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ your neighbours noisy? – No, they ___.",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "aren't",
+       "are not"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you and Jonas swim a length under water? – Yes, we ___.",
+     "blanks": [
+      [
+       "Can"
+      ],
+      [
+       "can"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ anyone here speak Polish? – Yes, I ___.",
+     "blanks": [
+      [
+       "Does",
+       "Can"
+      ],
+      [
+       "do",
+       "can"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ there a lift in your building? – No, there ___.",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "isn't",
+       "is not"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ your teacher and the head friends? – I think they ___.",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "are"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ your family go camping every summer? – No, we ___.",
+     "blanks": [
+      [
+       "Does",
+       "Do"
+      ],
+      [
+       "don't",
+       "do not"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ one of your friends live in a village? – Yes, Ali ___.",
+     "blanks": [
+      [
+       "Does"
+      ],
+      [
+       "does"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ either of the girls wear glasses? – Yes, Ella ___.",
+     "blanks": [
+      [
+       "Does",
+       "Do"
+      ],
+      [
+       "does"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ these trousers look OK? – Yes, they ___.",
+     "blanks": [
+      [
+       "Do"
+      ],
+      [
+       "do"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ Mr and Mrs Novak got a shop? – No, they ___.",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "haven't",
+       "have not"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ your homework difficult? – No, it ___.",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "isn't",
+       "is not",
+       "'s not"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "Fragen mit be",
+   "Do oder Does?",
+   "Kurzantworten mit can",
+   "Antworte mit do oder be"
+  ],
+  "mittel": [
+   "be, do oder can?",
+   "Ganze Kurzantworten",
+   "Fragen bilden",
+   "Die Antwort verrät die Frage"
+  ],
+  "schwer": [
+   "Eine oder mehrere Personen?",
+   "Antworten mit anderem Subjekt",
+   "Fragen mit Fragewort",
+   "Frage ergänzen"
+  ],
+  "profi": [
+   "Frage und Antwort",
+   "Kniffliges"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Welches Wort fragt?",
+   "items": [
+    {
+     "question": "___ you like swimming?",
+     "options": [
+      "Do",
+      "Are",
+      "Is"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ your dad a policeman?",
+     "options": [
+      "Does",
+      "Is",
+      "Do"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ Amira play the violin?",
+     "options": [
+      "Is",
+      "Do",
+      "Does"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ you afraid of the dark?",
+     "options": [
+      "Are",
+      "Do",
+      "Have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ your friends come by bus?",
+     "options": [
+      "Does",
+      "Do",
+      "Are"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ elephants jump? – No, they can't.",
+     "options": [
+      "Are",
+      "Do",
+      "Can"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Die richtige Kurzantwort",
+   "items": [
+    {
+     "question": "Do you like history?",
+     "options": [
+      "Yes, I do.",
+      "Yes, I like.",
+      "Yes, I am."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Is your sister ten?",
+     "options": [
+      "No, she doesn't.",
+      "No, she isn't.",
+      "No, she hasn't."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Can your grandma ski?",
+     "options": [
+      "Yes, she does.",
+      "Yes, she cans.",
+      "Yes, she can."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Does your dog bite?",
+     "options": [
+      "No, it doesn't.",
+      "No, it don't.",
+      "No, it isn't."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Are you and Ben brothers?",
+     "options": [
+      "Yes, I am.",
+      "Yes, we are.",
+      "Yes, you are."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Do your parents work at night?",
+     "options": [
+      "No, they aren't.",
+      "No, they doesn't.",
+      "No, they don't."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Welche Frage passt zur Antwort?",
+   "items": [
+    {
+     "question": "“Yes, he does.”",
+     "options": [
+      "Does Finn have lunch at school?",
+      "Is Finn at school?",
+      "Do Finn have lunch at school?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "“No, they can't.”",
+     "options": [
+      "Do your cats open doors?",
+      "Can your cats open doors?",
+      "Are your cats outside?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "“Yes, she is.”",
+     "options": [
+      "Does your aunt speak Spanish?",
+      "Can your aunt cook?",
+      "Is your aunt Spanish?"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "“No, I'm not.”",
+     "options": [
+      "Are you ready?",
+      "Do you read a lot?",
+      "Am I ready?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "“Yes, we do.”",
+     "options": [
+      "Are you and Mia in the choir?",
+      "Do you and Mia sing in the choir?",
+      "Does Mia sing?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "“No, it doesn't.”",
+     "options": [
+      "Is your computer new?",
+      "Do your computers work?",
+      "Does your computer work?"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Frage richtig gestellt?",
+   "items": [
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Where does your brother work?",
+      "Where works your brother?",
+      "Where do your brother work?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Does she likes jazz?",
+      "Does she like jazz?",
+      "Likes she jazz?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Do you can help me?",
+      "Can you to help me?",
+      "Can you help me?"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Are you listening?",
+      "Do you listening?",
+      "Listen you?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "What want you?",
+      "What do you want?",
+      "What you want?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Why does Noah sad?",
+      "Why Noah is sad?",
+      "Why is Noah sad?"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Do you play a lot of computer games?",
+    "Is your new bike in the shed?",
+    "Can your sister stand on one leg?",
+    "Does your best friend have a pet?",
+    "Are the children waiting outside?",
+    "Where does your grandma live?"
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Kurz und lang",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Can I borrow your red pen?",
+    "What do you do after school?",
+    "Is there a cinema in your town?",
+    "Does your mum drink coffee?",
+    "Why are your shoes so dirty?",
+    "Who can answer this question?"
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Frage und Kurzantwort",
+   "instruction": "Verbinde jede Frage mit der passenden Antwort.",
+   "pairs": [
+    {
+     "left": "Is your dad in the kitchen?",
+     "right": "Yes, he is."
+    },
+    {
+     "left": "Does your mum like tea?",
+     "right": "No, she doesn't."
+    },
+    {
+     "left": "Can your brothers skate?",
+     "right": "Yes, they can."
+    },
+    {
+     "left": "Are you and Leo friends?",
+     "right": "Yes, we are."
+    },
+    {
+     "left": "Do I need a pencil?",
+     "right": "No, you don't."
+    },
+    {
+     "left": "Is this exercise easy?",
+     "right": "Yes, it is."
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Fragen stellen",
+   "instruction": "Mache aus dem Satz eine Ja/Nein-Frage.",
+   "items": [
+    {
+     "task": "Mia is in the library.",
+     "answers": [
+      "Is Mia in the library?"
+     ]
+    },
+    {
+     "task": "They play cards after lunch.",
+     "answers": [
+      "Do they play cards after lunch?",
+      "Do they play cards after their lunch?"
+     ]
+    },
+    {
+     "task": "Ben can juggle.",
+     "answers": [
+      "Can Ben juggle?"
+     ]
+    },
+    {
+     "task": "The shop closes at six.",
+     "answers": [
+      "Does the shop close at six?"
+     ]
+    },
+    {
+     "task": "Your grandparents are from Turkey.",
+     "answers": [
+      "Are your grandparents from Turkey?"
+     ]
+    },
+    {
+     "task": "She goes to judo on Fridays.",
+     "answers": [
+      "Does she go to judo on Fridays?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Do she like ice cream?",
+     "answers": [
+      "Does she like ice cream?"
+     ]
+    },
+    {
+     "task": "Does your friend speaks English?",
+     "answers": [
+      "Does your friend speak English?"
+     ]
+    },
+    {
+     "task": "Are you like chocolate?",
+     "answers": [
+      "Do you like chocolate?"
+     ]
+    },
+    {
+     "task": "Do you can dance?",
+     "answers": [
+      "Can you dance?"
+     ]
+    },
+    {
+     "task": "Is he play tennis on Mondays?",
+     "answers": [
+      "Does he play tennis on Mondays?"
+     ]
+    },
+    {
+     "task": "What you are doing?",
+     "answers": [
+      "What are you doing?"
+     ]
+    },
+    {
+     "task": "Can she rides a bike?",
+     "answers": [
+      "Can she ride a bike?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Ins Englische",
+   "instruction": "Übersetze die Fragen ins Englische.",
+   "items": [
+    {
+     "task": "Magst du Hunde?",
+     "answers": [
+      "Do you like dogs?"
+     ]
+    },
+    {
+     "task": "Ist deine Schwester zu Hause?",
+     "answers": [
+      "Is your sister at home?",
+      "Is your sister home?"
+     ]
+    },
+    {
+     "task": "Kannst du schwimmen?",
+     "answers": [
+      "Can you swim?"
+     ]
+    },
+    {
+     "task": "Wohnt Leo in Berlin?",
+     "answers": [
+      "Does Leo live in Berlin?"
+     ]
+    },
+    {
+     "task": "Seid ihr fertig?",
+     "answers": [
+      "Are you ready?",
+      "Are you finished?",
+      "Have you finished?"
+     ]
+    },
+    {
+     "task": "Wann stehst du auf?",
+     "answers": [
+      "When do you get up?",
+      "What time do you get up?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Fragen und Antworten",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Do your brother like spiders?",
+     "wrong": 0,
+     "answers": [
+      "Does"
+     ]
+    },
+    {
+     "sentence": "Does you know my cousin?",
+     "wrong": 0,
+     "answers": [
+      "Do"
+     ]
+    },
+    {
+     "sentence": "Is you happy with your new room?",
+     "wrong": 0,
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "Does Anna plays the piano?",
+     "wrong": 2,
+     "answers": [
+      "play"
+     ]
+    },
+    {
+     "sentence": "Can your rabbit jump? – Yes, it does.",
+     "wrong": 7,
+     "answers": [
+      "can"
+     ]
+    },
+    {
+     "sentence": "Are they from France? – No, they don't.",
+     "wrong": 7,
+     "answers": [
+      "aren't",
+      "are not"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Womit beginnt die Frage?",
+   "instruction": "Ergänze im Kopf: Beginnt die Frage mit Do, Does, Is oder Are?",
+   "categories": [
+    "Do",
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "items": [
+    {
+     "text": "… you like rain?",
+     "cat": 0
+    },
+    {
+     "text": "… the boys play hockey?",
+     "cat": 0
+    },
+    {
+     "text": "… we need our books?",
+     "cat": 0
+    },
+    {
+     "text": "… your mum work here?",
+     "cat": 1
+    },
+    {
+     "text": "… the baby sleep a lot?",
+     "cat": 1
+    },
+    {
+     "text": "… your teacher English?",
+     "cat": 2
+    },
+    {
+     "text": "… the water warm?",
+     "cat": 2
+    },
+    {
+     "text": "… your shoes new?",
+     "cat": 3
+    },
+    {
+     "text": "… you thirsty?",
+     "cat": 3
+    },
+    {
+     "text": "… this your jacket?",
+     "cat": 2
+    },
+    {
+     "text": "… it often snow here?",
+     "cat": 1
+    },
+    {
+     "text": "… the windows open?",
+     "cat": 3
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Frage zur Antwort",
+   "instruction": "Stelle die Frage, die zu der Antwort passt. Frage nach dem Teil, der in Klammern steht.",
+   "items": [
+    {
+     "task": "I live in Bremen. (in Bremen)",
+     "answers": [
+      "Where do you live?"
+     ]
+    },
+    {
+     "task": "She gets up at seven. (at seven)",
+     "answers": [
+      "When does she get up?",
+      "What time does she get up?"
+     ]
+    },
+    {
+     "task": "They are in the garden. (in the garden)",
+     "answers": [
+      "Where are they?"
+     ]
+    },
+    {
+     "task": "He can see a fox. (a fox)",
+     "answers": [
+      "What can he see?"
+     ]
+    },
+    {
+     "task": "My brother likes rap. (rap)",
+     "answers": [
+      "What does your brother like?",
+      "What does my brother like?",
+      "What music does your brother like?"
+     ]
+    },
+    {
+     "task": "I'm eleven. (eleven)",
+     "answers": [
+      "How old are you?"
+     ]
+    }
+   ]
+  }
+ ]
+}

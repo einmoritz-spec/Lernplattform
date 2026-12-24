@@ -1,114 +1,214 @@
 {
-  "title": "Young People and Climate Change",
-  "grade": 9,
-  "text": "In recent years, climate change has become one of the most important topics for teenagers around the world. Many young people feel worried about the future of the planet, and some have even started to take action themselves.\n\nOne well-known example began in Sweden, where a teenage girl decided to skip school every Friday to protest outside her country's parliament. She wanted politicians to take the climate crisis more seriously. Within a few months, thousands of students in other countries had joined similar protests, organising strikes and marches in cities all over the world.\n\nCritics have argued that missing school is not the right way to solve such a serious problem, and that students should stay in class instead. Supporters, however, believe that these protests have successfully drawn attention to an issue that adults had been ignoring for far too long. According to several surveys, young people today are more likely than previous generations to change their daily habits – for example, by eating less meat, avoiding plastic packaging, or choosing to walk instead of taking the car.\n\nWhatever people think about school strikes, it seems clear that climate change will remain a central issue for this generation. Many experts agree that real change will only happen if governments, companies and individuals all work together – and that young people's voices are likely to keep growing louder in the years ahead.",
-  "questions": [
-    {
-      "question": "Where did the famous school strike movement begin?",
-      "options": [
-        "Germany",
-        "Sweden",
-        "the United States",
-        "Australia"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What is one criticism of the school strikes mentioned in the text?",
-      "options": [
-        "They are too expensive",
-        "Students should stay in class",
-        "Politicians ignore them completely",
-        "They only happen once a year"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "According to the text, what have young people started doing differently?",
-      "options": [
-        "Eating more meat",
-        "Driving more often and flying more",
-        "Eating less meat and avoiding plastic",
-        "Ignoring environmental issues"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "question": "What does the text suggest about the future?",
-      "options": [
-        "Climate change will disappear soon",
-        "Young people's influence will probably decrease",
-        "Climate change will likely remain an important issue",
-        "Only governments can solve the problem alone"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "question": "In the text, what does the phrase 'drawn attention to' most likely mean?",
-      "options": [
-        "Ignored completely",
-        "Made people notice and think about something",
-        "Created a drawing or a picture of something",
-        "Avoided discussing a topic"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "trueFalse": [
-    {
-      "question": "The school strike movement started in Sweden.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "The protests took place only in Europe.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "All critics want students to join the strikes.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Young people are more likely to change their daily habits than earlier generations.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "The Swedish girl is now a politician.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 2
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Do you agree with school strikes as a way to protest? Why or why not?",
-      "sample": "I partly agree, because they clearly get public attention, as the text explains. However, I also understand the criticism that missing school has downsides, so I think there might be other ways to protest that don't affect education."
-    },
-    {
-      "question": "What is one change you personally could make to help fight climate change?",
-      "sample": "I could try to use my bike or walk more often instead of asking for a car ride, and I could try to reduce how much plastic packaging I use when shopping."
-    }
-  ]
+ "title": "Young People and Climate Change",
+ "grade": 9,
+ "text": "In recent years, climate change has become one of the most important topics for teenagers around the world. Many young people feel worried about the future of the planet, and some have even started to take action themselves.\n\nOne well-known example began in Sweden, where a teenage girl decided to skip school every Friday to protest outside her country's parliament. She wanted politicians to take the climate crisis more seriously. Within a few months, thousands of students in other countries had joined similar protests, organising strikes and marches in cities all over the world.\n\nCritics have argued that missing school is not the right way to solve such a serious problem, and that students should stay in class instead. Supporters, however, believe that these protests have successfully drawn attention to an issue that adults had been ignoring for far too long. According to several surveys, young people today are more likely than previous generations to change their daily habits – for example, by eating less meat, avoiding plastic packaging, or choosing to walk instead of taking the car.\n\nWhatever people think about school strikes, it seems clear that climate change will remain a central issue for this generation. Many experts agree that real change will only happen if governments, companies and individuals all work together – and that young people's voices are likely to keep growing louder in the years ahead.",
+ "questions": [
+  {
+   "question": "Where did the famous school strike movement begin?",
+   "options": [
+    "Germany",
+    "Sweden",
+    "the United States",
+    "Australia"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is one criticism of the school strikes mentioned in the text?",
+   "options": [
+    "They are too expensive",
+    "Students should stay in class",
+    "Politicians ignore them completely",
+    "They only happen once a year"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "According to the text, what have young people started doing differently?",
+   "options": [
+    "Eating more meat",
+    "Driving more often and flying more",
+    "Eating less meat and avoiding plastic",
+    "Ignoring environmental issues"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the text suggest about the future?",
+   "options": [
+    "Climate change will disappear soon",
+    "Young people's influence will probably decrease",
+    "Climate change will likely remain an important issue",
+    "Only governments can solve the problem alone"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "In the text, what does the phrase 'drawn attention to' most likely mean?",
+   "options": [
+    "Ignored completely",
+    "Made people notice and think about something",
+    "Created a drawing or a picture of something",
+    "Avoided discussing a topic"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did the girl choose to protest outside parliament?",
+   "options": [
+    "It was on her way to school",
+    "Her teachers had sent her there",
+    "The people who make laws work there",
+    "It was the only place where protests were allowed"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does “a central issue” mean?",
+   "options": [
+    "A problem in the middle of a city",
+    "A very important topic",
+    "A rule made by the government",
+    "A magazine about climate"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which statement best describes the writer's attitude?",
+   "options": [
+    "The writer strongly attacks the school strikes",
+    "The writer reports different views in a neutral way",
+    "The writer says that only adults can act",
+    "The writer makes fun of worried teenagers"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The school strike movement started in Sweden.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The protests took place only in Europe.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The girl in Sweden protested in front of her own school.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Young people are more likely to change their daily habits than earlier generations.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The Swedish girl is now a politician.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Do you agree with school strikes as a way to protest? Why or why not?",
+   "sample": "I partly agree, because they clearly get public attention, as the text explains. However, I also understand the criticism that missing school has downsides, so I think there might be other ways to protest that don't affect education."
+  },
+  {
+   "question": "What is one change you personally could make to help fight climate change?",
+   "sample": "I could try to use my bike or walk more often instead of asking for a car ride, and I could try to reduce how much plastic packaging I use when shopping."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "worried",
+   "de": "besorgt"
+  },
+  {
+   "en": "protest",
+   "de": "protestieren"
+  },
+  {
+   "en": "politicians",
+   "de": "Politiker"
+  },
+  {
+   "en": "crisis",
+   "de": "Krise"
+  },
+  {
+   "en": "marches",
+   "de": "Demonstrationszüge"
+  },
+  {
+   "en": "solve",
+   "de": "lösen"
+  },
+  {
+   "en": "supporters",
+   "de": "Unterstützer, Befürworter"
+  },
+  {
+   "en": "attention",
+   "de": "Aufmerksamkeit"
+  },
+  {
+   "en": "generations",
+   "de": "Generationen"
+  },
+  {
+   "en": "habits",
+   "de": "Gewohnheiten"
+  },
+  {
+   "en": "avoiding",
+   "de": "Vermeiden"
+  },
+  {
+   "en": "companies",
+   "de": "Unternehmen"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise how the school strikes began and spread.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The movement began in Sweden with a single teenage girl. She decided not to go to school on Fridays and protested in front of the parliament, because she wanted politicians to do more against the climate crisis.<br><br>Her idea was soon copied. After only a few months, thousands of pupils in other countries were taking part in similar actions. They organised strikes and demonstrations in cities around the world. In this way, one person's protest turned into an international movement."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Explain how the writer presents different opinions without taking a clear side.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer uses neutral and careful language. The two positions are introduced with 'Critics have argued' and 'Supporters, however, believe', so it is clear that these are other people's views and not facts.<br><br>Expressions such as 'According to several surveys' name a source, although not a precise one. In the last paragraph, 'Whatever people think about school strikes' deliberately leaves the dispute open. The phrases 'it seems clear' and 'are likely to' are cautious. Instead of judging the strikes, the writer stresses that the topic will remain important."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether changing personal habits or political decisions matter more in protecting the climate.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Personal habits are important. If many people eat less meat, walk or cycle more and waste less, emissions fall, and companies notice what customers want.<br><br>However, individuals cannot build railway lines, change the energy supply or make rules for industry. Without good public transport, for example, many people still need a car. I therefore think that political decisions matter more, because they affect everyone. Yet politicians act more readily if citizens show by their behaviour that they are serious."
+  }
+ ]
 }

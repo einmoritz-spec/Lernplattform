@@ -5,7 +5,7 @@
   {
    "en": "art",
    "de": "Kunst",
-   "example": "She studies [art] in London."
+   "example": "She loves drawing and painting and wants to study [art]."
   },
   {
    "en": "artist",
@@ -15,7 +15,7 @@
   {
    "en": "painting",
    "de": "Gemälde",
-   "example": "The [painting] is worth millions."
+   "example": "The museum paid millions for a [painting] by Monet."
   },
   {
    "en": "sculpture",
@@ -78,9 +78,10 @@
    "example": "The film [portrays] life in the 1960s."
   },
   {
-   "en": "audience",
-   "de": "Publikum",
-   "example": "The [audience] gave a standing ovation."
+   "en": "spectator",
+   "de": "Zuschauer(in)",
+   "example": "One [spectator] even climbed onto a chair to get a better view of the dancers.",
+   "hint": "nicht: onlooker"
   },
   {
    "en": "critic",
@@ -88,9 +89,9 @@
    "example": "The [critics] loved the film."
   },
   {
-   "en": "street art",
-   "de": "Straßenkunst",
-   "example": "Is [street art] vandalism or art?"
+   "en": "installation",
+   "de": "raumfüllendes Kunstwerk",
+   "example": "The [installation] fills a whole room with hanging lamps."
   },
   {
    "en": "cultural heritage",
@@ -123,9 +124,82 @@
    "example": "Van Gogh painted many [self-portraits]."
   },
   {
-   "en": "controversial",
-   "de": "umstritten",
-   "example": "The artwork was [controversial]."
+   "en": "provocative",
+   "de": "herausfordernd, provokant",
+   "example": "The artist's [provocative] posters were meant to shock people."
+  },
+  {
+   "en": "work of art",
+   "de": "Kunstwerk",
+   "example": "Each [work of art] in the museum has a small information card.",
+   "hint": "3 Wörter"
+  },
+  {
+   "en": "brushstroke",
+   "de": "Pinselstrich",
+   "example": "If you look closely, you can see every [brushstroke].",
+   "hint": "ein Wort"
+  },
+  {
+   "en": "sculptor",
+   "de": "Bildhauer(in)",
+   "example": "The [sculptor] carved the figure out of a single block of marble."
+  },
+  {
+   "en": "curator",
+   "de": "Kurator(in)",
+   "example": "The [curator] decides which paintings are shown in the museum."
+  },
+  {
+   "en": "to commission",
+   "de": "in Auftrag geben",
+   "example": "The city decided to [commission] a statue from a local artist."
+  },
+  {
+   "en": "contemporary",
+   "de": "zeitgenössisch",
+   "example": "The gallery shows [contemporary] art by living painters."
+  },
+  {
+   "en": "literature",
+   "de": "Literatur",
+   "example": "She studied English [literature] and read hundreds of novels."
+  },
+  {
+   "en": "short story",
+   "de": "Kurzgeschichte",
+   "example": "A [short story] can often be read in one sitting."
+  },
+  {
+   "en": "dress rehearsal",
+   "de": "Generalprobe",
+   "example": "The actors forgot their lines during the [dress rehearsal]."
+  },
+  {
+   "en": "to put on a play",
+   "de": "ein Theaterstück aufführen (mit put)",
+   "example": "The drama group is going to [put on a play] by Oscar Wilde in June."
+  },
+  {
+   "en": "applause",
+   "de": "Beifall",
+   "example": "The dancers bowed to loud [applause]."
+  },
+  {
+   "en": "to appreciate",
+   "de": "zu schätzen wissen",
+   "example": "You don't have to be an expert to [appreciate] good music."
+  },
+  {
+   "en": "to evoke",
+   "de": "(Gefühle) hervorrufen",
+   "example": "The old photographs [evoke] memories of my childhood.",
+   "hint": "ein Wort"
+  },
+  {
+   "en": "breathtaking",
+   "de": "atemberaubend",
+   "example": "The view of the painted ceiling is [breathtaking]."
   }
  ]
 }

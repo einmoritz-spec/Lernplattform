@@ -8,9 +8,9 @@
    "example": "Tourism is important for the local [economy]."
   },
   {
-   "en": "consumer",
-   "de": "Verbraucher(in)",
-   "example": "[Consumers] want cheap products."
+   "en": "goods",
+   "de": "Waren",
+   "example": "The lorry was carrying [goods] to the supermarkets."
   },
   {
    "en": "to consume",
@@ -18,29 +18,29 @@
    "example": "We [consume] too much energy."
   },
   {
-   "en": "product",
-   "de": "Produkt",
-   "example": "This [product] is made in China."
+   "en": "services",
+   "de": "Dienstleistungen",
+   "example": "Banks and hairdressers offer [services], not things you can touch."
   },
   {
-   "en": "brand",
-   "de": "Marke",
-   "example": "Teenagers often prefer famous [brands]."
+   "en": "supply and demand",
+   "de": "Angebot und Nachfrage",
+   "example": "Prices depend on [supply and demand]."
   },
   {
-   "en": "advertising",
-   "de": "Werbung",
-   "example": "[Advertising] influences what we buy."
+   "en": "shortage",
+   "de": "Knappheit, Mangel",
+   "example": "There is a [shortage] of skilled workers in many trades."
   },
   {
-   "en": "to advertise",
-   "de": "werben",
-   "example": "They [advertise] on social media."
+   "en": "industry",
+   "de": "Industrie, Branche",
+   "example": "The car [industry] employs thousands of people in this region."
   },
   {
-   "en": "price",
-   "de": "Preis",
-   "example": "The [price] has gone up."
+   "en": "trade",
+   "de": "Handel",
+   "example": "Free [trade] between countries makes many goods cheaper."
   },
   {
    "en": "to afford",
@@ -48,9 +48,9 @@
    "example": "I can't [afford] a new phone."
   },
   {
-   "en": "bargain",
-   "de": "Schnäppchen",
-   "example": "Only ten euros? That's a [bargain]!"
+   "en": "overpriced",
+   "de": "überteuert",
+   "example": "The drinks at the cinema are completely [overpriced]."
   },
   {
    "en": "to save money",
@@ -58,13 +58,13 @@
    "example": "I'm [saving money] for a bike."
   },
   {
-   "en": "to borrow",
-   "de": "leihen (von)",
-   "example": "Can I [borrow] five euros?"
+   "en": "to owe",
+   "de": "jemandem Geld schuldig sein",
+   "example": "You still [owe] me five euros from last week."
   },
   {
    "en": "to lend",
-   "de": "leihen (an)",
+   "de": "jemandem etwas leihen, verleihen",
    "example": "Could you [lend] me your bike?"
   },
   {
@@ -78,9 +78,9 @@
    "example": "They live on a low [income]."
   },
   {
-   "en": "company",
-   "de": "Firma",
-   "example": "He works for a big [company]."
+   "en": "business",
+   "de": "Geschäft, Betrieb",
+   "example": "She started her own [business] selling handmade candles."
   },
   {
    "en": "profit",
@@ -90,17 +90,17 @@
   {
    "en": "to produce",
    "de": "herstellen",
-   "example": "The factory [produces] cars."
+   "example": "Today the factory [produces] about 500 cars every day."
   },
   {
    "en": "to export",
    "de": "exportieren",
-   "example": "Germany [exports] many machines."
+   "example": "Germany [exports] many machines every year."
   },
   {
    "en": "to import",
    "de": "importieren",
-   "example": "Britain [imports] a lot of food."
+   "example": "Every year Britain [imports] a lot of food."
   },
   {
    "en": "online shopping",
@@ -123,9 +123,74 @@
    "example": "We live in a [throwaway society]."
   },
   {
-   "en": "second-hand",
-   "de": "gebraucht",
-   "example": "I buy most of my clothes [second-hand]."
+   "en": "to invest",
+   "de": "investieren",
+   "example": "The company wants to [invest] millions in new machines."
+  },
+  {
+   "en": "loan",
+   "de": "Kredit, Darlehen",
+   "example": "They took out a [loan] to buy a house."
+  },
+  {
+   "en": "tax",
+   "de": "Steuer",
+   "example": "The government wants to raise the [tax] on petrol."
+  },
+  {
+   "en": "cost of living",
+   "de": "Lebenshaltungskosten",
+   "example": "The [cost of living] is much higher in London than in Leeds."
+  },
+  {
+   "en": "budget",
+   "de": "Budget, verfügbares Geld",
+   "example": "We're going on holiday on a small [budget]."
+  },
+  {
+   "en": "to waste money",
+   "de": "Geld verschwenden",
+   "example": "Don't [waste money] on things you don't need."
+  },
+  {
+   "en": "to spend money on",
+   "de": "Geld ausgeben für",
+   "example": "I [spend money on] books and concert tickets."
+  },
+  {
+   "en": "purchase",
+   "de": "Einkauf, Anschaffung",
+   "example": "A new fridge is an expensive [purchase]."
+  },
+  {
+   "en": "guarantee",
+   "de": "Garantie",
+   "example": "The washing machine has a two-year [guarantee]."
+  },
+  {
+   "en": "to be in stock",
+   "de": "vorrätig sein",
+   "example": "The shoes you want should [be in stock] again next week."
+  },
+  {
+   "en": "to manufacture",
+   "de": "fertigen (in der Fabrik)",
+   "example": "The firm [manufactures] furniture in Poland."
+  },
+  {
+   "en": "retailer",
+   "de": "Einzelhändler",
+   "example": "Large online [retailers] often sell things more cheaply."
+  },
+  {
+   "en": "wealth",
+   "de": "Reichtum, Wohlstand",
+   "example": "The country's [wealth] comes mainly from oil."
+  },
+  {
+   "en": "poverty",
+   "de": "Armut",
+   "example": "Millions of children around the world still live in [poverty]."
   }
  ]
 }

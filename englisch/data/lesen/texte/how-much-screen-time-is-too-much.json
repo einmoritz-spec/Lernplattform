@@ -1,7 +1,7 @@
 {
  "title": "How Much Screen Time Is Too Much?",
  "grade": 8,
- "text": "The average British teenager spends more than four hours a day looking at a screen – and that does not include time for homework. Phones, tablets, games consoles and laptops are part of everyday life. But is all this screen time bad for young people? Experts do not agree.\n\nSome doctors warn that too much screen time can lead to health problems. Teenagers who use their phones late at night often sleep badly, because the blue light from screens tells the brain that it is still daytime. Lack of sleep can make it harder to concentrate at school. Sitting for hours is also bad for the body, and some studies link heavy social media use with stress and low self-esteem, especially when young people compare themselves with perfect photos online.\n\nOther researchers say the picture is more complicated. They point out that it matters more what you do on a screen than how long you do it. Chatting with friends, learning a language with an app or making a video is very different from scrolling through an endless feed. Many teenagers say that online contact helps them to feel less lonely, and for young people with disabilities or those who live far from their friends, the internet can be very important.\n\nSo what can you do? Experts suggest a few simple rules. Switch off your phone at least an hour before you go to bed, and do not keep it in your bedroom at night. Turn off notifications when you are doing homework. Use the screen-time settings on your phone to see how much time you really spend on different apps – many people are shocked. And make sure that you still do things without a screen: sport, music, meeting friends in real life.\n\nAs one fifteen-year-old from Manchester put it: \"My phone isn't the problem. The problem is when I forget to put it down.\"",
+ "text": "The average British teenager spends more than four hours a day looking at a screen – and that does not include time for homework. Phones, tablets, games consoles and laptops are part of everyday life. But is all this screen time bad for young people? Experts do not agree.\n\nSome doctors warn that too much screen time can lead to health problems. Teenagers who use their phones late at night often sleep badly, because the blue light from screens can tell the brain that it is still daytime. Lack of sleep can make it harder to concentrate at school. Sitting for hours is also bad for the body, and some studies link heavy social media use with stress and low self-esteem, especially when young people compare themselves with perfect photos online.\n\nOther researchers say the picture is more complicated. They point out that it matters more what you do on a screen than how long you do it. Chatting with friends, learning a language with an app or making a video is very different from scrolling through an endless feed. Many teenagers say that online contact helps them to feel less lonely, and for young people with disabilities or those who live far from their friends, the internet can be very important.\n\nSo what can you do? Experts suggest a few simple rules. Switch off your phone at least an hour before you go to bed, and do not keep it in your bedroom at night. Turn off notifications when you are doing homework. Use the screen-time settings on your phone to see how much time you really spend on different apps – many people are shocked. And make sure that you still do things without a screen: sport, music, meeting friends in real life.\n\nAs one fifteen-year-old from Manchester put it: \"My phone isn't the problem. The problem is when I forget to put it down.\"",
  "questions": [
   {
    "question": "How long does the average British teenager spend in front of a screen?",
@@ -16,10 +16,10 @@
   {
    "question": "Why can screens make it hard to sleep?",
    "options": [
-    "They are too loud late in the evening",
-    "Blue light tells the brain it is still day",
-    "They are too heavy to hold in bed",
-    "They are expensive to charge at night"
+    "Screens are too loud late in the evening",
+    "Blue light can make the brain think it is still day",
+    "Phones are too heavy to hold in bed",
+    "Charging a phone uses a lot of energy"
    ],
    "correctIndex": 1
   },
@@ -46,12 +46,32 @@
   {
    "question": "What does the quotation at the end mean?",
    "options": [
-    "Phones are dangerous for teenagers' health",
-    "Using the phone without control",
-    "Phones should be banned in all schools",
-    "The teenager has lost her phone at school"
+    "All phones are badly made",
+    "The difficulty is knowing when to stop using it",
+    "Phones should be banned in schools",
+    "The speaker keeps losing the phone"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does \"self-esteem\" mean in the second paragraph?",
+   "options": [
+    "How much money you have",
+    "How well you sleep at night",
+    "How good you feel about yourself",
+    "How fast you can type"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which activity would the \"other researchers\" probably see as more useful than scrolling?",
+   "options": [
+    "Looking at perfect photos for hours",
+    "Checking notifications during homework",
+    "Learning a language with an app",
+    "Watching a feed until midnight"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -118,6 +138,48 @@
   {
    "question": "Which of the tips would you like to try? Why?",
    "sample": "I would like to turn off notifications during homework, because I often stop working when my phone buzzes. It would help me to concentrate and finish faster, so I would have more free time later."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "screen",
+   "de": "Bildschirm"
+  },
+  {
+   "en": "health",
+   "de": "Gesundheit"
+  },
+  {
+   "en": "concentrate",
+   "de": "sich konzentrieren"
+  },
+  {
+   "en": "researchers",
+   "de": "Forscher/innen"
+  },
+  {
+   "en": "complicated",
+   "de": "kompliziert"
+  },
+  {
+   "en": "lonely",
+   "de": "einsam"
+  },
+  {
+   "en": "disabilities",
+   "de": "Behinderungen"
+  },
+  {
+   "en": "bedroom",
+   "de": "Schlafzimmer"
+  },
+  {
+   "en": "notifications",
+   "de": "Benachrichtigungen"
+  },
+  {
+   "en": "shocked",
+   "de": "schockiert"
   }
  ]
 }

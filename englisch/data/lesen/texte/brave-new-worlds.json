@@ -1,13 +1,13 @@
 {
  "title": "Brave New Worlds – Why We Love Dystopias",
  "grade": 12,
- "text": "In 1516 the English statesman Thomas More published a short book about an imaginary island where there was no private property, everybody worked only six hours a day and all religions were tolerated. He called the island \"Utopia\" – a clever pun, since the Greek words can mean both \"good place\" and \"no place\". Since then, the word has stood for the dream of a perfect society. Yet in the last hundred years, readers have shown a far greater appetite for its dark twin: the dystopia.\n\nThe two most influential dystopias of the twentieth century were written by Englishmen. In Aldous Huxley's \"Brave New World\" (1932), people are produced in laboratories, sorted into castes and kept happy with consumer goods, entertainment and a drug called soma. Nobody is forced to obey – they simply no longer want anything else. George Orwell's \"Nineteen Eighty-Four\" (1949) paints the opposite picture: a totalitarian state that controls its citizens through constant surveillance, fear and propaganda, summed up in the slogan \"Big Brother is watching you\".\n\nLater dystopias took up new fears. Margaret Atwood's \"The Handmaid's Tale\" (1985) imagines an America in which women have lost all rights. Suzanne Collins's \"The Hunger Games\" (2008) shows a society where poor districts have to send teenagers to fight to the death on live television. Series such as \"Black Mirror\" explore how everyday technology – social media ratings, smart devices, AI – could turn against us.\n\nWhy are these stories so popular, especially with young readers? One reason is that they take our present and push it a little further. A dystopia is less a prediction than a warning: it asks \"What if this continues?\" When readers recognise surveillance cameras, fake news or growing inequality in a fictional world, they start to look at their own world more critically. Another reason is the protagonist: often a young person who begins to see through the system and decides to resist. Their struggle for freedom and identity mirrors the experience of growing up.\n\nSome critics argue that the flood of dystopias also has a downside. If every vision of the future is a nightmare, it may become harder to imagine – and work for – a better one. That is why a new genre, sometimes called \"hopepunk\" or \"solarpunk\", has emerged, telling stories of communities that solve problems such as climate change together.\n\nPerhaps we need both: dystopias to warn us, and utopias to remind us what we are fighting for.",
+ "text": "In 1516 the English statesman Thomas More published a short book about an imaginary island where there was no private property, everybody worked only six hours a day and people of different religions lived together peacefully. He called the island \"Utopia\" – a clever pun, since in Greek it suggests both \"good place\" and \"no place\". Since then, the word has stood for the dream of a perfect society. Yet in the last hundred years, readers have shown a far greater appetite for its dark twin: the dystopia.\n\nThe two most influential dystopias of the twentieth century were written by Englishmen. In Aldous Huxley's \"Brave New World\" (1932), people are produced in laboratories, sorted into castes and kept happy with consumer goods, entertainment and a drug called soma. Nobody is forced to obey – they simply no longer want anything else. George Orwell's \"Nineteen Eighty-Four\" (1949) paints the opposite picture: a totalitarian state that controls its citizens through constant surveillance, fear and propaganda, summed up in the slogan \"Big Brother is watching you\".\n\nLater dystopias took up new fears. Margaret Atwood's \"The Handmaid's Tale\" (1985) imagines an America in which women have lost all rights. Suzanne Collins's \"The Hunger Games\" (2008) shows a society where the districts ruled by a rich capital have to send teenagers to fight to the death on live television. Series such as \"Black Mirror\" explore how everyday technology – social media ratings, smart devices, AI – could turn against us.\n\nWhy are these stories so popular, especially with young readers? One reason is that they take our present and push it a little further. A dystopia is less a prediction than a warning: it asks \"What if this continues?\" When readers recognise surveillance cameras, fake news or growing inequality in a fictional world, they start to look at their own world more critically. Another reason is the protagonist: often a young person who begins to see through the system and decides to resist. Their struggle for freedom and identity mirrors the experience of growing up.\n\nSome critics argue that the flood of dystopias also has a downside. If every vision of the future is a nightmare, it may become harder to imagine – and work for – a better one. That is why a new genre, sometimes called \"hopepunk\" or \"solarpunk\", has emerged, telling stories of communities that solve problems such as climate change together.\n\nPerhaps we need both: dystopias to warn us, and utopias to remind us what we are fighting for.",
  "questions": [
   {
    "question": "What is the pun in the word \"Utopia\"?",
    "options": [
     "It sounds like the name of a real island near England",
-    "It can mean both \"good place\" and \"no place\"",
+    "It suggests both \"good place\" and \"no place\"",
     "It is More's family name",
     "It means \"dark place\" in Greek"
    ],
@@ -52,6 +52,36 @@
     "Because dystopias are no longer popular with readers"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does the author mean by calling the dystopia the 'dark twin' of utopia?",
+   "options": [
+    "Both words were invented by Thomas More in the same book",
+    "The two are closely related, but one is a nightmare version of the other",
+    "Dystopias are always written as sequels to utopian novels",
+    "The two kinds of story are identical except for their settings"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "In the text, the word 'appetite' means …",
+   "options": [
+    "a feeling of being hungry",
+    "a fear of something unknown",
+    "a talent for writing stories",
+    "a strong interest in something"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What is the author's attitude towards dystopias?",
+   "options": [
+    "Appreciative, but aware that hopeful visions are needed too",
+    "Dismissive, because they are only entertainment for the young",
+    "Worried, because young readers should not be allowed to read them",
+    "Uncritical, because they predict the future very accurately"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -160,6 +190,26 @@
   {
    "en": "nightmare",
    "de": "Albtraum"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline the reasons the text gives for the popularity of dystopian stories and the criticism some people have of them.",
+   "words": "ca. 150 Wörter",
+   "sample": "According to the text, dystopias have attracted far more readers in the last hundred years than utopias. One reason for their popularity is that they start from the present and exaggerate certain developments. They do not so much predict the future as warn against it. Readers who recognise surveillance, fake news or inequality in a fictional society may therefore begin to question their own world.<br><br>A second reason is the main character. Dystopian novels often follow a young person who gradually understands how the system works and decides to fight against it. Young readers can identify with this struggle because it resembles the process of growing up and finding an identity.<br><br>However, some critics see a risk. If every vision is terrifying, people may find it hard to imagine a better one and to work for it. For this reason, new genres such as solarpunk tell more hopeful stories."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author guides the reader from the history of the genre to the final conclusion, paying attention to structure and language.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author develops the argument in clear steps and keeps returning to the contrast between hope and fear. The text opens with a historical date and Thomas More's island, which gives it an informative tone and explains where the key term comes from. The pun on 'good place' and 'no place' catches the reader's interest. The short turn 'Yet' then introduces the real topic, the dystopia, personified as utopia's 'dark twin'.<br><br>Next, the author gives examples in chronological order, from Huxley and Orwell to a television series. The phrase 'the opposite picture' sharpens the difference between control by pleasure and control by fear. Naming well-known works allows readers to connect the argument with their own experience.<br><br>The question 'Why are these stories so popular' marks the move from description to explanation. The answers are signposted by 'One reason' and 'Another reason', which makes the structure easy to follow.<br><br>Finally, the author includes the critics before concluding. The cautious 'Perhaps' and the inclusive pronouns 'we' and 'us' invite readers to agree rather than forcing an opinion on them. The last sentence balances 'to warn us' with 'to remind us', so the structure itself reflects the conclusion that both genres are needed."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the claim that reading dystopian novels makes young people more likely to stand up for their rights.",
+   "words": "ca. 200 Wörter",
+   "sample": "Many dystopian heroes are teenagers who refuse to obey. But does reading about them really make young people braver in real life?<br><br>There are good arguments for this view. A novel allows readers to experience what it might feel like to be watched, censored or punished for an opinion. Someone who has followed Orwell's Winston Smith may react more sensitively when a government wants to collect private data. Stories also offer a shared language: a single reference to 'Big Brother' is enough to start a debate.<br><br>Nevertheless, I would be careful. Reading is not the same as acting. A reader can cheer for a rebel on page 300 and accept every app permission five minutes later. Besides, many novels suggest that one special hero can bring down a whole system, whereas real change usually needs patient cooperation, elections and compromise. Too much gloom might even persuade people that resistance is pointless.<br><br>On balance, I think dystopias can open our eyes, but they cannot move our feet. They are most valuable when readers discuss them and ask which warnings apply to their own lives."
   }
  ]
 }

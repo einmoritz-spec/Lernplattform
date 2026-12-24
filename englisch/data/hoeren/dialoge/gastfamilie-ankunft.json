@@ -15,8 +15,8 @@
      "who": "you",
      "options": [
       "Thank you! It was quite long, but everything went well.",
-      "Hello. It was long. Very long.",
-      "Yes, my journey was going good."
+      "Thank you! It was quite long, but everything has gone good.",
+      "Thank you! My journey was quiet long, but all went well."
      ],
      "correctIndex": 0
     },
@@ -28,8 +28,8 @@
      "who": "you",
      "options": [
       "A cup of tea would be lovely, thank you.",
-      "Yes, give me tea.",
-      "I would like that you make me a tea."
+      "A cup of tea would be lovingly, thank you.",
+      "I will become a cup of tea, thank you."
      ],
      "correctIndex": 0
     },
@@ -41,8 +41,8 @@
      "who": "you",
      "options": [
       "I'm allergic to nuts, but apart from that I eat everything.",
-      "I have an allergy against nuts.",
-      "Nuts are not good for me, I think so."
+      "I'm allergic against nuts, but apart from that I eat everything.",
+      "I have an allergy on nuts, but apart from that I eat all."
      ],
      "correctIndex": 0
     },
@@ -53,9 +53,9 @@
     {
      "who": "you",
      "options": [
-      "That's fine. Could you tell me how I get to school?",
-      "OK. And how do I come to the school?",
-      "Fine. Where is the school from here?"
+      "That's fine. Could you tell me how to get to school?",
+      "That's fine. Could you tell me how do I get to school?",
+      "That's fine. Could you tell me how I come to school?"
      ],
      "correctIndex": 0
     },
@@ -67,8 +67,8 @@
      "who": "you",
      "options": [
       "Would it be possible to use the Wi-Fi to call my parents?",
-      "I need the internet now.",
-      "Can I become the Wi-Fi password?"
+      "Would it be possibly to use the Wi-Fi to call my parents?",
+      "Would it be possible that I use the Wi-Fi for call my parents?"
      ],
      "correctIndex": 0
     },
@@ -91,7 +91,7 @@
      "options": [
       "Yes, I love it. It smells delicious!",
       "Yes, I love it. It smells deliciously!",
-      "Yes, I like it very. It smells good!"
+      "Yes, I love it. It smells very tasteful!"
      ],
      "correctIndex": 0
     },
@@ -103,8 +103,8 @@
      "who": "you",
      "options": [
       "Thank you. Could you pass me the salad, please?",
-      "Thank you. Can you give me the salad, please?",
-      "Thank you. You pass me the salad."
+      "Thank you. Could you pass to me the salad, please?",
+      "Thank you. Could you reach me over the salad, please?"
      ],
      "correctIndex": 0
     },
@@ -115,9 +115,9 @@
     {
      "who": "you",
      "options": [
-      "I have a younger brother, and my parents both work in a hospital.",
-      "I have a young brother, and my parents are working both in a hospital.",
-      "I have a little brother and my parents works in hospital."
+      "I've got a younger brother, and my parents both work in a hospital.",
+      "I've got a younger brother, and my parents work both in a hospital.",
+      "I've got a younger brother, and my parents both are working by a hospital."
      ],
      "correctIndex": 0
     },
@@ -130,7 +130,7 @@
      "options": [
       "I usually meet my friends or play football.",
       "I usually meet me with my friends or play football.",
-      "I usually meeting friends or play the football."
+      "I'm usually meeting my friends or play the football."
      ],
      "correctIndex": 0
     },
@@ -142,10 +142,68 @@
      "who": "you",
      "options": [
       "That would be great! I'd love to go.",
-      "That would be great! I would love go.",
-      "That is great! I love to go."
+      "That would be great! I'd love go.",
+      "That would be great! I'd love going there with."
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Ein kleines Missgeschick",
+   "situation": "Dir ist in der Küche deiner Gastfamilie eine Tasse heruntergefallen.",
+   "lines": [
+    {
+     "who": "you",
+     "options": [
+      "I'm really sorry, but I've broken a mug.",
+      "I'm really sorry, but I've made a mug broken.",
+      "Excuse me, but a mug has broke itself."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Oh, don't worry. Are you all right?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I'm fine, thanks. Can I help you clean it up?",
+      "Yes, I'm good, thanks. Can I help you to make it clean away?",
+      "Yes, all is in order. Can I help you by clean it up?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "That's kind of you. The dustpan is under the sink."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Sorry, what's a dustpan?",
+      "Sorry, what means a dustpan?",
+      "Please? How is a dustpan?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "It's the thing you sweep the pieces into. Look, here."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Oh, I see. I'd like to buy you a new mug.",
+      "Oh, I see. I like to buy you a new mug.",
+      "Oh, so. I will buying you a new mug."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Don't be silly! We've got far too many mugs anyway."
     }
    ]
   }

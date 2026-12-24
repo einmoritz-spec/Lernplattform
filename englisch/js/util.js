@@ -170,7 +170,7 @@ export function splitDe(de, seps = ',;/'){
 }
 // Hinweis für Lückensätze: erste Bedeutung; weicht die Lösung von der Grundform ab (Plural, Vergangenheit …), steht „Form anpassen“ dabei
 export function gapHint(w, word){
-  const de = splitDe(w.de)[0];
+  const de = splitDe(w.de)[0] + (w.hint ? `; ${w.hint}` : '');   // hint: grenzt Synonyme ab, z. B. „nicht: answer“
   const n = s => String(s).toLowerCase().replace(/\(.*?\)/g, '').replace(/[.,!?…–—"“”]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^to /, '');
   const same = String(w.en).split(/\s*[/;]\s*/).map(n).includes(n(word));
   return same ? de : `${de}; Form anpassen`;

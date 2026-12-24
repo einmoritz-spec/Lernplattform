@@ -5,12 +5,13 @@
  "prompt": "You are at the outdoor swimming pool with your Irish friend Liam (11) and his sister Aoife (8). Their parents are not with you. Explain the most important rules and information to Liam in English.",
  "wordCount": "ca. 70–100 Wörter",
  "timeLimit": "ca. 15 Minuten",
- "sampleSolution": "Look, Liam, these are the rules. The pool is open every day from 9 am to 8 pm, but it closes when there's a thunderstorm. Tickets for kids under 14 cost two euros. Children under ten must come with an adult – so I'll be responsible for Aoife, okay? We have to have a shower before we swim, and you can only jump from the five-metre tower when the lifeguard says it's okay. Glass bottles aren't allowed. But there's a kiosk with chips and ice cream at the entrance!",
+ "sampleSolution": "Look, Liam, these are the rules. The pool is open every day from 9 am to 8 pm, but it closes when there's a thunderstorm. Tickets for children up to 14 are two euros. Children under ten must come with an adult – so I'll be responsible for Aoife, okay? We have to have a shower before we swim, and you can only jump from the five-metre tower when the lifeguard says it's okay. Glass bottles aren't allowed. But there's a kiosk with chips and ice cream at the entrance!",
  "checklist": [
   "Öffnungszeiten und Gewitterregel?",
   "Preis für Kinder?",
   "Regel für Kinder unter 10 – passend zur Situation erklärt?",
   "Weitere wichtige Regeln?",
   "Nicht Wort für Wort übersetzt?"
- ]
+ ],
+ "guide": "<p>Du erklärst Liam die wichtigsten Regeln. Denk daran, wer zuhört: Liam ist 11, seine Schwester 8, und die Eltern sind nicht dabei.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anfang</strong></td><td>Liam ansprechen.</td></tr><tr><td><strong>Mitte</strong></td><td>Öffnungszeiten und Preis, dann die Regeln.</td></tr><tr><td><strong>Schluss</strong></td><td>Etwas Nettes, z. B. der Kiosk.</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Regeln erklären</strong></p><ul class=\"phrases\"><li><em>You have to …</em></li><li><em>You mustn't …</em></li><li><em>… isn't / aren't allowed.</em></li><li><em>You can only … when …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Infos geben</strong></p><ul class=\"phrases\"><li><em>The pool is open from … to …</em></li><li><em>Tickets cost …</em></li><li><em>There is … at the entrance.</em></li></ul>\n<h4>Tipps</h4><ul><li><em>mustn't</em> = nicht dürfen, <em>don't have to</em> = nicht müssen.</li><li>Lass weg, was für euch drei nicht wichtig ist.</li><li>Erkläre, was eine Regel für euch bedeutet, z. B. für Aoife.</li></ul>"
 }

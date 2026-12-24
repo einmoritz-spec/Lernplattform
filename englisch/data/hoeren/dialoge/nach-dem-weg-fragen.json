@@ -11,8 +11,8 @@
      "who": "you",
      "options": [
       "Excuse me, could you tell me the way to the museum?",
-      "Hey, where is museum?",
-      "Excuse me, can you tell me where is the museum?"
+      "Excuse me, could you tell me where is the museum?",
+      "Excuse me, could you say me the way to the museum?"
      ],
      "correctIndex": 0
     },
@@ -23,9 +23,9 @@
     {
      "who": "you",
      "options": [
-      "The second street on the left – is it far?",
-      "The second left street – is far?",
-      "Thank you, I don't want to go."
+      "The second street on the left. Is it far?",
+      "The second street left hand side. Is it wide?",
+      "The second left street. Is it a far way to go it?"
      ],
      "correctIndex": 0
     },
@@ -38,7 +38,7 @@
      "options": [
       "Great, thank you very much!",
       "Great, thank you very many!",
-      "OK. Bye."
+      "Great, please very much!"
      ],
      "correctIndex": 0
     },
@@ -64,8 +64,8 @@
      "who": "you",
      "options": [
       "Second on the left. And then?",
-      "Second on the left. And then what?",
-      "Second left. And then I go?"
+      "The second on left side. And then?",
+      "Second on the left. And what comes after it then me?"
      ],
      "correctIndex": 0
     },
@@ -77,8 +77,8 @@
      "who": "you",
      "options": [
       "Is it far from here?",
-      "It is far from here?",
-      "Is it far to here?"
+      "Is it wide from here?",
+      "Is it far away from there where?"
      ],
      "correctIndex": 0
     },
@@ -90,10 +90,72 @@
      "who": "you",
      "options": [
       "Great, thank you very much for your help!",
-      "Great, thank you very much for helping me!",
-      "Great, I thank your help!"
+      "Great, thank you very much for your helping me out to!",
+      "Great, I thank you very much that you helped to me!"
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Jemandem den Weg erklären",
+   "situation": "Ein Tourist fragt dich in deiner Stadt auf Englisch nach dem Weg zur Post.",
+   "lines": [
+    {
+     "who": "Tourist",
+     "text": "Excuse me, is there a post office near here?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, there is. Go down this road and turn right at the traffic lights.",
+      "Yes, it gives one. Go down this road and turn right at the ampel.",
+      "Yes, there is. Go this road down and bend right by the traffic lights."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Tourist",
+     "text": "Right at the traffic lights. And after that?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It's on your left, next to the chemist's.",
+      "It's on your left hand, near to beside the chemist.",
+      "It's at your left side, next the chemist's."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Tourist",
+     "text": "How long does it take to walk there?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It's only about three minutes.",
+      "It needs only about three minutes.",
+      "It's only about three minutes long to going."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Tourist",
+     "text": "Lovely. Thanks a lot!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "You're welcome.",
+      "Please.",
+      "Bitte schön, no problem for it."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Tourist",
+     "text": "Bye!"
     }
    ]
   }

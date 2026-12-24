@@ -4,11 +4,15 @@ import { third, ing, past, pp } from '../gen.js';
 
 const SPEAKERS = [['Tom', 'he', 'his', 'him'], ['Emma', 'she', 'her', 'her'], ['My parents', 'they', 'their', 'them'], ['Our teacher', 'she', 'her', 'her'],
   ['Grandpa', 'he', 'his', 'him'], ['Lisa and Ben', 'they', 'their', 'them'], ['My best friend', 'she', 'her', 'her']];
-// Handlungen (my → his/her im Bericht)
-const ACT = [['like', 'pizza'], ['play', 'football every weekend'], ['live', 'in Leipzig'], ['need', 'a new phone'], ['love', 'horror films'], ['know', 'the answer'],
-  ['visit', '{my} grandparents'], ['watch', 'a film'], ['wait', 'for the bus'], ['work', 'on {my} project'], ['lose', '{my} keys'], ['finish', '{my} homework'],
-  ['buy', 'a new bike'], ['see', 'a whale'], ['forget', '{my} umbrella'], ['help', 'the neighbours'], ['write', 'a story'], ['read', 'the whole book'],
-  ['speak', 'French'], ['go', 'to the cinema'], ['clean', 'the kitchen'], ['make', 'a cake'], ['meet', 'an old friend'], ['win', 'the match']];
+// Handlungen (my → his/her im Bericht), 3. Feld: Zeiten, in denen der Satz natürlich klingt
+const ACT = [['like', 'pizza', 'present past'], ['play', 'football every weekend', 'present past will goingto can'], ['live', 'in Leipzig', 'present past will goingto'],
+  ['need', 'a new phone', 'present past will'], ['love', 'horror films', 'present past'], ['know', 'the answer', 'present past'],
+  ['visit', '{my} grandparents', 'progressive past perfect will goingto can'], ['watch', 'a film', 'progressive past perfect will goingto can'], ['wait', 'for the bus', 'progressive past will can'],
+  ['work', 'on {my} project', 'progressive past perfect will goingto can'], ['lose', '{my} keys', 'past perfect'], ['finish', '{my} homework', 'past perfect will goingto can'],
+  ['buy', 'a new bike', 'progressive past perfect will goingto can'], ['see', 'a whale', 'past perfect'], ['forget', '{my} umbrella', 'past perfect'],
+  ['help', 'the neighbours', 'present progressive past perfect will goingto can'], ['write', 'a story', 'progressive past perfect will goingto can'], ['read', 'the whole book', 'past perfect will goingto can'],
+  ['speak', 'French', 'present past can'], ['go', 'to the cinema', 'progressive past will goingto can'], ['clean', 'the kitchen', 'progressive past perfect will goingto can'],
+  ['make', 'a cake', 'progressive past perfect will goingto can'], ['meet', 'an old friend', 'progressive past perfect will goingto'], ['win', 'the match', 'past perfect will goingto can']];
 const QACT = [['play', 'football'], ['go', 'to the cinema'], ['eat', 'pizza'], ['watch', 'TV'], ['meet', '{your} friends'], ['read', 'comics'], ['do', '{your} homework'],
   ['visit', '{your} grandparents'], ['practise', 'the piano'], ['go', 'swimming'], ['buy', '{your} clothes'], ['study', 'for tests']];
 const STATIVE = /^(like|live|need|love|know)$/;
@@ -35,8 +39,8 @@ function make(f, recent){
     const task = pick(f.aufgaben), [S, pro, poss] = pick(SPEAKERS), pl = pro === 'they', we = pl;
     let t;
     if(task === 'aussage'){
-      const tk = pick(f.zeiten), [v, c0] = pick(ACT);
-      if((tk === 'progressive') && STATIVE.test(v)) continue;
+      const tk = pick(f.zeiten), [v, c0, ok] = pick(ACT);
+      if(!ok.split(' ').includes(tk)) continue;
       const c = c0.replace('{my}', we ? 'our' : 'my'), cr = c0.replace('{my}', poss);
       const direct = `${S} said, "${TS[tk].d(v, we)} ${c}."`;
       const r = TS[tk].r(v, pl);
@@ -45,6 +49,7 @@ function make(f, recent){
     if(task === 'frage'){
       const [v, c0] = pick(QACT), cq = c0.replace('{your}', 'your'), cr = c0.replace('{your}', 'my');
       const wh = pick(['', 'Where', 'Why', 'When', 'How often']);
+      if(wh === 'Where' && /visit|homework|clothes/.test(`${v} ${c0}`)) continue;
       const direct = wh ? `${S} asked, "${wh} do you ${v} ${cq}?"` : `${S} asked, "Do you ${v} ${cq}?"`;
       t = { type: 'blanks', sentence: `${direct} → ${S} asked me ${wh ? wh.toLowerCase() : 'if'} I ___ (${v}) ${cr}.`, blanks: [[past(v)]], badge: 'Frage', info: wh ? 'Fragewort bleibt, danach Aussage-Satzstellung (ohne do), Zeit zurückversetzen.' : 'Ja/Nein-Frage → if/whether + Aussage-Satzstellung, Zeit zurückversetzen.' };
     }
@@ -56,11 +61,13 @@ function make(f, recent){
       t = { type: 'blanks', sentence: `${S} said, "${d}" → ${S} told me ___${rest ? ' ' + rest : ''}.`, blanks: [[ans]], badge: 'Aufforderung', info: neg ? 'Verbot: tell somebody not to + Grundform' : 'Aufforderung: tell somebody to + Grundform' };
     }
     if(task === 'zeit'){
-      const [d, ...r] = pick(TIMES), [v, c0] = pick(ACT.filter(a => !STATIVE.test(a[0]) && !/\{my\}/.test(a[1])));
-      const other = shuffle(TIMES.filter(x => x[0] !== d)).slice(0, 2).map(x => x[1]);
+      const [d, ...r] = pick(TIMES), [v, c1] = pick(ACT.filter(a => !STATIVE.test(a[0]) && !/\{my\}/.test(a[1]))), c0 = c1.replace(' every weekend', '');
+      // Ablenker, die nicht auch richtig sein könnten
+      const near = /^(now|today|this morning)$/.test(d) ? /^(then|that day|that morning)$/ : null;
+      const other = shuffle(TIMES.filter(x => x[0] !== d && !near?.test(x[1]))).slice(0, 2).map(x => x[1]);
       const opts = shuffle([r[0], d, ...other].filter((x, i, a) => a.indexOf(x) === i)).slice(0, 4);
       if(!opts.includes(r[0])) continue;
-      const tense = /yesterday|last week|ago/.test(d) ? ['I ' + past(v), 'had ' + pp(v)] : /tomorrow|next week/.test(d) ? ['I will ' + v, 'would ' + v] : d === 'now' ? ["I'm " + ing(v), (pl ? 'were ' : 'was ') + ing(v)] : ['I ' + v, past(v)];
+      const tense = /tomorrow|next week|here/.test(d) ? ['I will ' + v, 'would ' + v] : d === 'now' ? ["I'm " + ing(v), (pl ? 'were ' : 'was ') + ing(v)] : ['I ' + past(v), 'had ' + pp(v)];
       const direct = `${S} said, "${tense[0].replace(/^I/, we ? 'We' : 'I').replace("We'm", "We're")} ${c0} ${d}."`;
       t = { type: 'mc', lead: direct, question: `${S} said that ${pro} ${tense[1]} ${c0} ___.`, options: opts, correct: opts.indexOf(r[0]), badge: 'Zeit- und Ortsangaben', info: `${d} → ${r.join(' / ')}` };
     }

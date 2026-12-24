@@ -52,6 +52,36 @@
     "The yellow coat was stolen"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why does the narrator mention that Ellie had not planned the yellow coat?",
+   "options": [
+    "It proves that the coat was really a present from her parents",
+    "It explains why she had forgotten the school rules that morning",
+    "It shows that her rebellion began as an impulse she only understood later",
+    "It suggests that she bought it because her navy coat was torn"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "'For three years she had been one grey figure in a grey crowd.' What effect does this sentence have?",
+   "options": [
+    "It shows that the weather at her school is always bad",
+    "The repeated 'grey' stresses how invisible and uniform she has felt",
+    "It tells us that Ellie is older than the other students",
+    "It suggests that Ellie enjoys being part of a large group"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does Ellie take off the coat?",
+   "options": [
+    "Mr Bradshaw threatens to send her home for the day",
+    "The other students tell her to stop wasting their time",
+    "The classroom is too warm and the coat is soaking wet",
+    "Mr Bradshaw's argument about poorer students makes her think"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -117,7 +147,77 @@
   },
   {
    "question": "Continue the story: what happens the next day? (about 150 words)",
-   "sample": "The next morning, Ellie hesitated at the school gate with the yellow coat in her bag. Then she noticed a boy from her class. Under his navy jacket, he was wearing a yellow scarf. He looked at her and smiled. By the end of the week, there were yellow socks, yellow hairbands and a yellow umbrella in every corridor – all within the rules. Mr Bradshaw saw them and said nothing, but Ellie was almost sure that he was trying not to smile."
+   "sample": "The next morning, Ellie hesitated at the school gate. The yellow coat was at the bottom of her bag, and her navy one, fresh from the back of the wardrobe, felt heavier than usual. Had she lost? She read the pencil note once more and put it in her pocket. At registration she noticed Sam, a quiet boy who always sat by the window. A thin line of yellow showed above his collar: the edge of a scarf, tucked in so carefully that only a friend would see it. He did not look at her, but the corner of his mouth moved. By Friday there were yellow hair bands, yellow pen lids and one enormous yellow umbrella, all perfectly within the rules. Mr Bradshaw stopped in the corridor and watched them go past. Ellie held her breath. 'Miss Parker,' he said at last, 'I don't suppose you know anything about this?' 'About what, sir?' said Ellie. For once, he did not sigh."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "registration",
+   "de": "Anwesenheitskontrolle"
+  },
+  {
+   "en": "rules",
+   "de": "Regeln, Vorschriften"
+  },
+  {
+   "en": "blouse",
+   "de": "Bluse"
+  },
+  {
+   "en": "tie",
+   "de": "Krawatte"
+  },
+  {
+   "en": "crowd",
+   "de": "Menge"
+  },
+  {
+   "en": "bought",
+   "de": "gekauft"
+  },
+  {
+   "en": "sighed",
+   "de": "seufzte"
+  },
+  {
+   "en": "uniforms",
+   "de": "Schuluniformen"
+  },
+  {
+   "en": "money",
+   "de": "Geld"
+  },
+  {
+   "en": "trainers",
+   "de": "Turnschuhe"
+  },
+  {
+   "en": "unbuttoned",
+   "de": "knöpfte auf"
+  },
+  {
+   "en": "folded",
+   "de": "faltete, legte zusammen"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise the conflict between Ellie and Mr Bradshaw and how it ends.",
+   "words": "ca. 150 Wörter",
+   "sample": "On the first day of term, Ellie comes to school wearing a bright yellow raincoat over her uniform. The deputy head, Mr Bradshaw, orders her to take it off because the rules only allow a navy coat. Ellie claims that hers is at the cleaner's, although both of them know that this is untrue. While the whole class is watching, she refuses to look away.<br><br>Mr Bradshaw then asks her whether she knows why the school has uniforms. He explains that they prevent students from seeing who has money, so that nobody is mocked for cheap clothes, and he points out that some of her classmates own only one coat. This makes Ellie think, and she takes the raincoat off.<br><br>The story does not end there, however. At lunchtime she finds an anonymous note encouraging her not to give up."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse the narrative techniques and the use of colour that the author uses to present Ellie's rebellion.",
+   "words": "ca. 200 Wörter",
+   "sample": "The story is told by a third-person narrator who mainly follows Ellie's point of view. We learn what she feels, for example that her heart is 'beating in her ears', but we only see Mr Bradshaw from outside. His tiredness is something Ellie notices, so the reader discovers his human side at the same moment as she does.<br><br>Colour is the most important device. The 'bright yellow raincoat' stands for individuality, whereas the grey skirt and the description of Ellie as 'one grey figure in a grey crowd' express her feeling of being invisible. The list of clothes she has worn for three years sounds monotonous, just like her school life.<br><br>The author relies heavily on dialogue. Mr Bradshaw's first words, 'The coat', are abrupt and authoritative; later he speaks 'quietly'. The repetition of 'So that' and the final word 'One' give his explanation great force.<br><br>The ending is left open. The note 'written in pencil' has no name, and its two short sentences suggest that the rebellion has found a secret supporter. The reader must decide what Ellie will do."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss the advantages and disadvantages of school uniforms, referring to Mr Bradshaw's argument.",
+   "words": "ca. 200 Wörter",
+   "sample": "Mr Bradshaw defends uniforms by saying that they hide differences between rich and poor. This is probably the strongest argument in their favour. If everyone wears the same blazer, there is less pressure to own expensive brands, and mornings become simpler. A uniform can also create a sense of belonging.<br><br>However, the story shows the other side as well. Ellie feels like a 'grey figure', and teenagers need ways of showing who they are. Moreover, uniforms cannot really remove social differences. Students still compare shoes, phones and holidays, and buying special clothes can be a heavy burden for families with little money, especially while children are still growing. Finally, teachers may spend a lot of time checking ties and coats instead of teaching.<br><br>In my opinion, a compromise works best. A simple and affordable dress code, for instance a school sweatshirt, offers some of the equality Mr Bradshaw has in mind without making everyone look identical or costing a fortune. Students should also have a say in the rules, because people are far more willing to accept what they have helped to decide."
   }
  ]
 }

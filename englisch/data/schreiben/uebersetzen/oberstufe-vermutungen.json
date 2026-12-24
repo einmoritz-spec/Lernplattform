@@ -31,7 +31,8 @@
     {
      "task": "Wir hätten gewinnen können.",
      "answers": [
-      "We could have won"
+      "We could have won",
+      "We might have won"
      ]
     },
     {
@@ -49,7 +50,12 @@
       "The thief is said to have escaped through a window",
       "The thief is reported to have escaped through a window",
       "The thief is believed to have escaped through a window",
-      "The thief is thought to have escaped through a window"
+      "The thief is thought to have escaped through a window",
+      "The thief is supposed to have escaped through a window",
+      "It is said that the thief escaped through a window",
+      "It is said that the thief has escaped through a window",
+      "It is said that the thief got away through a window",
+      "The thief is said to have got away through a window"
      ]
     },
     {
@@ -58,7 +64,15 @@
       "It is expected that prices will rise",
       "Prices are expected to rise",
       "It is expected that the prices will rise",
-      "The prices are expected to rise"
+      "The prices are expected to rise",
+      "Prices are expected to go up",
+      "Prices are expected to increase",
+      "The prices are expected to go up",
+      "The prices are expected to increase",
+      "It is expected that prices will go up",
+      "It is expected that prices will increase",
+      "It is expected that the prices will go up",
+      "It is expected that the prices will increase"
      ]
     },
     {
@@ -67,7 +81,9 @@
       "You needn't have bought flowers",
       "You need not have bought flowers",
       "You needn't have bought any flowers",
-      "You didn't need to buy flowers"
+      "You didn't need to buy flowers",
+      "You didn't have to buy flowers",
+      "You didn't have to buy any flowers"
      ]
     }
    ]
@@ -170,7 +186,118 @@
       "The company is said to be cutting 500 jobs",
       "The company is reported to be cutting 500 jobs",
       "The company is supposed to be cutting 500 jobs",
-      "The company is said to be going to cut 500 jobs"
+      "The company is said to be going to cut 500 jobs",
+      "The company is said to cut 500 jobs",
+      "The company is said to cut five hundred jobs",
+      "The company is said to be cutting five hundred jobs",
+      "The company is said to be planning to cut 500 jobs",
+      "The company is said to be planning to cut five hundred jobs",
+      "The company is reported to cut 500 jobs",
+      "The company is reported to cut five hundred jobs",
+      "The company is reported to be cutting five hundred jobs",
+      "The company is reported to be planning to cut 500 jobs",
+      "The company is reported to be planning to cut five hundred jobs",
+      "The company is expected to cut 500 jobs",
+      "The company is expected to cut five hundred jobs",
+      "The company is expected to be cutting 500 jobs",
+      "The company is expected to be cutting five hundred jobs",
+      "The company is expected to be planning to cut 500 jobs",
+      "The company is expected to be planning to cut five hundred jobs",
+      "The company is supposed to cut 500 jobs",
+      "It is said that the company is cutting 500 jobs",
+      "It is said that the company will cut 500 jobs",
+      "It is reported that the company is cutting 500 jobs",
+      "It is reported that the company will cut 500 jobs",
+      "The company is to cut 500 jobs",
+      "The company is to cut five hundred jobs"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gemischte Übung",
+   "items": [
+    {
+     "task": "Er hat das Geld vermutlich verloren. (must)",
+     "answers": [
+      "He must have lost the money"
+     ]
+    },
+    {
+     "task": "Sie kann nicht zu Hause gewesen sein.",
+     "answers": [
+      "She can't have been at home",
+      "She can't have been home",
+      "She cannot have been at home",
+      "She cannot have been home",
+      "She couldn't have been at home",
+      "She couldn't have been home"
+     ]
+    },
+    {
+     "task": "Ich hätte nicht so viel essen sollen.",
+     "answers": [
+      "I shouldn't have eaten so much",
+      "I should not have eaten so much",
+      "I ought not to have eaten so much"
+     ]
+    },
+    {
+     "task": "Du hättest wenigstens anrufen können.",
+     "answers": [
+      "You could at least have called",
+      "You could at least have phoned",
+      "You could at least have rung",
+      "You might at least have called",
+      "You might at least have phoned",
+      "You might at least have rung",
+      "You could have called at least",
+      "You could have phoned at least",
+      "You could have rung at least"
+     ]
+    },
+    {
+     "task": "Er soll früher Lehrer gewesen sein.",
+     "answers": [
+      "He is said to have been a teacher",
+      "He is said to have once been a teacher",
+      "He is said to have worked as a teacher",
+      "He is supposed to have been a teacher",
+      "It is said that he used to be a teacher"
+     ]
+    },
+    {
+     "task": "Die Verdächtige soll das Land verlassen haben. (Beginne mit The suspect.)",
+     "answers": [
+      "The suspect is said to have left the country",
+      "The suspect is believed to have left the country",
+      "The suspect is thought to have left the country",
+      "The suspect is reported to have left the country"
+     ]
+    },
+    {
+     "task": "Sie müssen die ganze Nacht gearbeitet haben.",
+     "answers": [
+      "They must have worked all night",
+      "They must have worked all night long",
+      "They must have been working all night",
+      "They must have been working all night long"
+     ]
+    },
+    {
+     "task": "Man ging davon aus, dass er unschuldig war. (Beginne mit He.)",
+     "answers": [
+      "He was believed to be innocent",
+      "He was thought to be innocent",
+      "He was assumed to be innocent",
+      "He was presumed to be innocent"
+     ]
+    },
+    {
+     "task": "Es könnte sein, dass sie die Nachricht nicht bekommen hat. (might)",
+     "answers": [
+      "She might not have got the message",
+      "She might not have received the message"
      ]
     }
    ]

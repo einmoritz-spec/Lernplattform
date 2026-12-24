@@ -52,6 +52,7 @@ Alle Inhalte liegen als JSON- bzw. HTML-Dateien in `data/`. Nach dem Bearbeiten 
 
 ```
 node tools/pruefen.mjs
+node tools/pruefen.mjs grammatik/zeiten   # nur Dateien, deren Pfad das enthält
 ```
 
 ### Grammatikthema (`data/grammatik/…/<thema>.json`)
@@ -143,8 +144,9 @@ Nachschlageseiten (Operatoren, Stilmittel) haben `type: "guide"` und zeigen eine
 
 - Grammatikthemen: optional `more` – weitere Übungen in beliebigen Formaten (`order`, `free`, `sort` …), jeweils mit `format`, `title`, `instruction`. Sie erscheinen unter „Mehr Übungen“.
 
-- Vokabeln: jedes Wort kann ein `example` haben; das Wort im Satz steht in eckigen Klammern (`"I'm going to [apply for] a place."`). Daraus entstehen die Lückensätze.
+- Vokabeln: jedes Wort kann ein `example` haben; das Wort im Satz steht in eckigen Klammern (`"I'm going to [apply for] a place."`). Daraus entstehen die Lückensätze. Optional `hint`: ein Zusatz, der nur bei den Lückensätzen erscheint, wenn mehrere Wörter passen könnten (`"nicht: answer"`). So bleibt `de` auf den Karteikarten sauber.
 - Lese- und Hörtexte: optional `trueFalse` – Aussagen mit den Antworten `richtig` / `falsch` / `nicht im Text` (`correctIndex` 0–2).
+- Lesetexte ab Klasse 9: optional `examTasks: [{part, prompt, words, sample}]` – Klausuraufgaben (`part`: Comprehension, Analysis, Evaluation) mit Schreibfeld und Musterlösung.
 - Lückentexte und Lückensätze: mehrere richtige Lösungen als Liste (`["didn't go", "did not go"]`). Verschobene Zeitangaben („Yesterday I …“ / „I … yesterday“) und ein fehlendes „that“ nach *said/told* werden automatisch akzeptiert.
 
 ## Inhalte bis Klasse 12

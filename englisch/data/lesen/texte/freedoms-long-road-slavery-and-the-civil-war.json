@@ -1,7 +1,7 @@
 {
  "title": "Freedom's Long Road – Slavery and the Civil War",
  "grade": 11,
- "text": "In August 1619, a ship arrived at Point Comfort in the English colony of Virginia carrying \"20 and odd\" Africans who had been captured in Angola. They were sold in exchange for food. It is one of the earliest recorded moments in a history that would shape the United States for centuries: the history of slavery.\n\nBy the time the United States declared its independence in 1776, slavery existed in all thirteen colonies. The Declaration of Independence claimed that \"all men are created equal\" – yet its author, Thomas Jefferson, owned more than six hundred enslaved people during his life. After 1800, slavery gradually ended in the North, but in the South it grew. The invention of the cotton gin made cotton farming enormously profitable, and by 1860 almost four million people were enslaved in the Southern states. They had no rights: families could be torn apart and sold, and learning to read was forbidden in many states.\n\nEnslaved people resisted in many ways – by working slowly, running away or, more rarely, by open rebellion. Thousands escaped to the North with the help of the \"Underground Railroad\", a secret network of routes and safe houses. One of its most famous \"conductors\" was Harriet Tubman, who escaped from slavery herself and then went back again and again to free others.\n\nThe question of whether slavery should be allowed in the new Western territories split the country. When Abraham Lincoln, who opposed the expansion of slavery, was elected president in 1860, eleven Southern states left the Union and formed the Confederacy. The Civil War that followed (1861–1865) was the bloodiest war in American history; more than 600,000 soldiers died. In 1863, Lincoln's Emancipation Proclamation declared enslaved people in the rebel states free, and almost 200,000 Black soldiers fought for the Union. In 1865, the 13th Amendment to the Constitution abolished slavery in the whole country.\n\nBut freedom was not the same as equality. After a short period of progress known as Reconstruction, Southern states passed \"Jim Crow\" laws that separated Black and white Americans in schools, buses and restaurants and made it almost impossible for Black citizens to vote. Lynch mobs spread terror. It would take another hundred years and the civil rights movement of the 1950s and 1960s to end legal segregation.\n\nToday, Americans still argue about how to remember this past – about monuments to Confederate generals, about what children should learn at school and about the lasting effects of slavery on wealth and opportunity. In 2021, June 19th, or \"Juneteenth\", became a national holiday. It marks the day in 1865 when the last enslaved people in Texas learned that they were free.",
+ "text": "In August 1619, a ship arrived at Point Comfort in the English colony of Virginia carrying \"20 and odd\" Africans who had been captured in Angola. They were sold in exchange for food. It is one of the earliest recorded moments in a history that would shape the United States for centuries: the history of slavery.\n\nBy the time the United States declared its independence in 1776, slavery existed in all thirteen colonies. The Declaration of Independence claimed that \"all men are created equal\" – yet its author, Thomas Jefferson, owned more than six hundred enslaved people during his life. After 1800, slavery gradually ended in the North, but in the South it grew. The invention of the cotton gin made cotton farming enormously profitable, and by 1860 almost four million people were enslaved in the Southern states. They had no rights: families could be torn apart and sold, and learning to read was forbidden in many states.\n\nEnslaved people resisted in many ways – by working slowly, running away or, more rarely, by open rebellion. Thousands escaped to the North with the help of the \"Underground Railroad\", a secret network of routes and safe houses. One of its most famous \"conductors\" was Harriet Tubman, who escaped from slavery herself and then went back again and again to free others.\n\nThe question of whether slavery should be allowed in the new Western territories split the country. When Abraham Lincoln, who opposed the expansion of slavery, was elected president in 1860, Southern states began to leave the Union – eleven in all – and formed the Confederacy. The Civil War that followed (1861–1865) was the bloodiest war in American history; more than 600,000 soldiers died. In 1863, Lincoln's Emancipation Proclamation declared enslaved people in the rebel states free, and almost 200,000 Black soldiers fought for the Union. In 1865, the 13th Amendment to the Constitution abolished slavery in the whole country.\n\nBut freedom was not the same as equality. After a short period of progress known as Reconstruction, Southern states passed \"Jim Crow\" laws that separated Black and white Americans in schools, buses and restaurants and made it almost impossible for Black citizens to vote. Lynch mobs spread terror. It would take another hundred years and the civil rights movement of the 1950s and 1960s to end legal segregation.\n\nToday, Americans still argue about how to remember this past – about monuments to Confederate generals, about what children should learn at school and about the lasting effects of slavery on wealth and opportunity. In 2021, June 19th, or \"Juneteenth\", became a national holiday. It marks the day in 1865 when enslaved people in Galveston, Texas, were finally told that they were free.",
  "questions": [
   {
    "question": "What happened in Virginia in 1619?",
@@ -52,6 +52,36 @@
     "Laws about building the railways"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does the word 'Yet' in the second paragraph emphasise?",
+   "options": [
+    "The fact that all thirteen colonies became independent very late",
+    "Jefferson's surprise that slavery still existed in the North",
+    "The gap between the ideal of equality and the reality of slavery",
+    "The idea that slavery ended as soon as independence was declared"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why are the words 'Underground Railroad' and 'conductors' used in inverted commas?",
+   "options": [
+    "They are the official names of a company and its staff",
+    "They show that the author doubts that the network existed",
+    "They were invented by modern historians to mock the escapes",
+    "They are code-like images; there was no actual railway"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What can we conclude from the last paragraph?",
+   "options": [
+    "The past still influences American politics and society today",
+    "Americans now agree on how slavery should be remembered",
+    "Juneteenth has put an end to all arguments about the past",
+    "Schools in the USA are no longer allowed to teach about slavery"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -118,6 +148,76 @@
   {
    "question": "Comment on the contradiction between the words \"all men are created equal\" and the reality of slavery.",
    "sample": "The contradiction shows that the ideals of the young nation were not meant for everybody. The founders spoke of freedom while depriving millions of people of it. On the other hand, these words later became a powerful argument for abolitionists and civil rights activists, who reminded America of its own promise. In my view, the history of the USA can be seen as a long struggle to make these words true for all."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "colony",
+   "de": "Kolonie"
+  },
+  {
+   "en": "slavery",
+   "de": "Sklaverei"
+  },
+  {
+   "en": "independence",
+   "de": "Unabhängigkeit"
+  },
+  {
+   "en": "enslaved",
+   "de": "versklavt"
+  },
+  {
+   "en": "rebellion",
+   "de": "Aufstand, Rebellion"
+  },
+  {
+   "en": "escaped",
+   "de": "entkamen, flohen"
+  },
+  {
+   "en": "elected",
+   "de": "gewählt"
+  },
+  {
+   "en": "expansion",
+   "de": "Ausdehnung"
+  },
+  {
+   "en": "abolished",
+   "de": "abgeschafft"
+  },
+  {
+   "en": "equality",
+   "de": "Gleichheit"
+  },
+  {
+   "en": "segregation",
+   "de": "Rassentrennung"
+  },
+  {
+   "en": "monuments",
+   "de": "Denkmäler"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline how enslaved people lived and how they resisted slavery, according to the text.",
+   "words": "ca. 150 Wörter",
+   "sample": "According to the text, enslaved people had no rights at all. By 1860, almost four million of them lived in the Southern states, where many worked in the profitable cotton industry. Their owners could break up families by selling individual members, and in many states enslaved people were not allowed to learn to read.<br><br>In spite of these conditions, they fought back in various ways. Some resisted quietly by working more slowly. Others tried to run away, and in rarer cases there were open revolts. Thousands managed to reach the North with the help of the Underground Railroad, a secret system of routes and hiding places. Harriet Tubman, who had fled herself, became famous for returning repeatedly to lead others to freedom. During the Civil War, almost 200,000 Black soldiers also fought on the side of the Union."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the title and the structure of the text convey the idea that freedom was achieved only gradually.",
+   "words": "ca. 200 Wörter",
+   "sample": "The title 'Freedom's Long Road' introduces a central metaphor: freedom is not a single event but a journey with a long distance to cover. The structure of the text follows this road step by step. It starts with an exact date in August 1619 and moves through independence, the Civil War and the age of segregation to the present day.<br><br>Along the way, progress is repeatedly interrupted. The Declaration of Independence promises equality, but the word 'Yet' immediately introduces Jefferson's role as a slave owner. Later, slavery ends in the North 'but in the South it grew'. Even after the 13th Amendment, the sentence 'But freedom was not the same as equality' shows that the destination has not been reached. These contrasts make the road seem full of setbacks.<br><br>The author also uses figures such as 'almost four million' and 'more than 600,000' to show the scale of the suffering and the conflict.<br><br>The last paragraph begins with 'Today' and uses the present tense. It describes ongoing arguments about monuments, school lessons and wealth. In this way, the text suggests that the journey still continues, although Juneteenth marks an important milestone."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Assess whether monuments to Confederate generals should remain in public places.",
+   "words": "ca. 200 Wörter",
+   "sample": "Statues of Confederate generals still cause bitter arguments in the United States. Should they stay where they are?<br><br>Their defenders say that these monuments are part of history and honour ancestors who died in the war. Removing them, they fear, would be an attempt to hide an uncomfortable past. Some also argue that today's standards should not decide which people deserve to be remembered.<br><br>These arguments are not convincing to me. A monument on a square or in front of a court does more than record that someone existed: it presents that person as a model. The Confederate generals fought for states that wanted to keep slavery. Many of the statues were put up decades after the war, during the time of Jim Crow laws, and could be read as a warning to Black citizens. Why should they have to walk past such symbols every day?<br><br>Nevertheless, history must not disappear. I would move the statues to museums, where visitors can learn who was honoured, when and why. Public squares could then remember people like Harriet Tubman, who risked her life for freedom. In this way, a city would not forget anything, but it would choose more carefully whom it honours."
   }
  ]
 }

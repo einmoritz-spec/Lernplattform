@@ -24,7 +24,7 @@
   },
   {
    "prompt": "You want to book a double room for two nights at a small hotel. Write a phone dialogue between you and the receptionist.",
-   "sample": "<b>Receptionist:</b> Good morning, Seaview Hotel. How can I help you?<br><b>You:</b> Hello. I'd like to book a double room for two nights, please.<br><b>Receptionist:</b> Of course. When would you like to arrive?<br><b>You:</b> On 14 August, and we would leave on the 16th.<br><b>Receptionist:</b> I'm afraid I only have a room with a view of the car park. Is that all right?<br><b>You:</b> Yes, that's fine. Is breakfast included?<br><b>Receptionist:</b> Yes, it is. Could I have your name, please?<br><b>You:</b> It's Anna Weber. Thank you very much.",
+   "sample": "<b>Receptionist:</b> Good morning, Seaview Hotel. How can I help you?<br><b>You:</b> Hello. I'd like to book a double room for two nights, please.<br><b>Receptionist:</b> Of course. When would you like to arrive?<br><b>You:</b> On 14 August, and we'll be leaving on the 16th.<br><b>Receptionist:</b> I'm afraid I only have a room with a view of the car park. Is that all right?<br><b>You:</b> Yes, that's fine. Is breakfast included?<br><b>Receptionist:</b> Yes, it is. Could I have your name, please?<br><b>You:</b> It's Anna Weber. Thank you very much.",
    "words": "70–100 Wörter"
   }
  ]

@@ -1,0 +1,17 @@
+{
+ "title": "Gassigehen für das Tierheim",
+ "grade": 7,
+ "germanText": "Tierheim Birkenhof – Gassigeher gesucht!\n\nUnsere Hunde freuen sich über Spaziergänge: dienstags und donnerstags von 15 bis 17 Uhr, samstags von 10 bis 12 Uhr.\n\nMitmachen kann, wer mindestens 16 Jahre alt ist. Jugendliche von 12 bis 15 Jahren dürfen nur zusammen mit einem Erwachsenen gehen.\n\nVor dem ersten Spaziergang gibt es eine kurze Einführung. Sie findet jeden ersten Samstag im Monat um 9 Uhr statt. Bitte melden Sie sich vorher per E-Mail an.\n\nWichtig: Die Hunde bleiben immer an der Leine. Bitte füttern Sie die Tiere nicht. Tragen Sie feste Schuhe und Kleidung, die schmutzig werden darf. Die Teilnahme ist kostenlos, über Futterspenden freuen wir uns.",
+ "prompt": "Deine Austauschschülerin Megan (13) aus Wales liebt Hunde. Schreib ihr auf Englisch, wie ihr beim Tierheim mitmachen könnt und worauf sie achten muss.",
+ "wordCount": "ca. 90–120 Wörter",
+ "timeLimit": "ca. 20 Minuten",
+ "sampleSolution": "Hi Megan,<br><br>I know you love dogs, so listen to this: the animal shelter is looking for people to take their dogs for walks! They go out on Tuesdays and Thursdays from 3 to 5 pm and on Saturdays from 10 to 12. We're only 13, so an adult has to come with us. Maybe my mum can do it.<br><br>Before the first walk we have to go to a short introduction. It's on the first Saturday of the month at 9 am, and we need to sign up by email first.<br><br>The dogs must stay on the lead, and we mustn't feed them. Wear strong shoes and old clothes. It's free. Are you in?<br><br>Love,<br>Hanna",
+ "checklist": [
+  "Zeiten für die Spaziergänge genannt?",
+  "Altersregel passend erklärt (Erwachsener muss mit)?",
+  "Einführung mit Termin und Anmeldung?",
+  "Regeln zu Leine und Füttern, Kleidung?",
+  "Nur das Wichtige, nicht Wort für Wort übersetzt?"
+ ],
+ "guide": "<p>Du gibst Megan die Infos weiter, die für euch beide gelten. Überlege: Welche Altersregel betrifft euch?</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anrede und Anlass</strong></td><td>Warum schreibst du ihr?</td></tr><tr><td><strong>Mitmachen</strong></td><td>Zeiten, Alter, Einführung, Anmeldung.</td></tr><tr><td><strong>Regeln</strong></td><td>Worauf muss sie achten?</td></tr><tr><td><strong>Schluss</strong></td><td>Frage und Gruß.</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Einsteigen</strong></p><ul class=\"phrases\"><li><em>I know you love dogs, so …</em></li><li><em>Guess what!</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Bedingungen</strong></p><ul class=\"phrases\"><li><em>We can only … if …</em></li><li><em>Before …, we have to …</em></li><li><em>We need to sign up …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Regeln</strong></p><ul class=\"phrases\"><li><em>The dogs must stay on …</em></li><li><em>We mustn't …</em></li><li><em>Wear …</em></li></ul>\n<h4>Tipps</h4><ul><li>„Tierheim“ = <em>animal shelter</em>, „Leine“ = <em>lead</em>.</li><li>„Gassi gehen“ = <em>take a dog for a walk</em>.</li><li>Die Regel für Erwachsene ab 16 brauchst du nicht. Sag nur, was für 13-Jährige gilt.</li></ul>"
+}

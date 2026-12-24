@@ -5,59 +5,89 @@
  "text": "Presenter: Today on \"City Voices\", I'm talking to Amara, an 18-year-old student from Tower Hamlets in East London. Amara, how would you describe the place where you grew up?\n\nAmara: Honestly, it's like the whole world in one postcode. My parents came from Bangladesh in the nineties. My best friend's family is from Nigeria, and my neighbours are Polish and Turkish. At my school, there were more than forty languages.\n\nPresenter: That sounds exciting. But is it always easy?\n\nAmara: Not always. When I was younger, I sometimes felt torn between two worlds. At home, we spoke Bengali and followed traditions my parents brought with them. At school, I was just a London teenager. My grandmother used to say I was \"too English\", and some people at school said I wasn't English enough.\n\nPresenter: How did you deal with that?\n\nAmara: Over time, I realised that I don't have to choose. I'm British and Bangladeshi, a Muslim and a Londoner. Identity isn't one box – it's more like a playlist with lots of different songs.\n\nPresenter: Some people say that multiculturalism has failed and that communities live side by side rather than together. What do you think?\n\nAmara: There are problems, of course. Rents are so high that families are being pushed out, and there's still racism – I've experienced it myself. But I also see so much mixing: at football clubs, in youth centres, in food. The best curry in London is cooked by a Polish guy I know!\n\nPresenter: What are your plans now?\n\nAmara: I'm starting a law degree in September. I'd like to work on housing rights, because I think everyone should be able to afford to live in the city they grew up in.",
  "questions": [
   {
-   "question": "Where are Amara's parents from?",
+   "question": "What does Amara mean by “the whole world in one postcode”?",
    "options": [
-    "Nigeria",
+    "Her family gets post from all over the world",
+    "People from many cultures live close together",
+    "Her family travels a lot",
+    "London has only one postcode"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where did her best friend's family come from?",
+   "options": [
     "Bangladesh",
+    "Nigeria",
     "Poland",
-    "Turkey, but they grew up in Germany"
+    "Turkey"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How many languages were spoken at her school?",
+   "question": "What made Amara feel torn as a child?",
    "options": [
-    "About ten",
-    "More than forty",
-    "Only two",
-    "Over a hundred different languages"
+    "Her family moved house again and again",
+    "Home and school expected different things of her",
+    "She had to learn two subjects at the same time",
+    "Her friends made her choose between them"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What problem did Amara have when she was younger?",
+   "question": "What did her grandmother criticise?",
    "options": [
-    "She couldn't speak any English at all",
-    "She felt torn between two worlds",
-    "She had no friends",
-    "She didn't like school food"
+    "Her marks at school",
+    "That she behaved too much like an English girl",
+    "Her choice of friends",
+    "That she did not work hard enough at school"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How does Amara describe identity?",
+   "question": "What conclusion has Amara reached about her identity?",
    "options": [
-    "As one box",
-    "As a playlist with different songs",
-    "As a passport",
-    "As something you choose once in your life"
+    "She has to pick one side",
+    "Several identities can belong to her at once",
+    "It does not matter at all",
+    "Her religion is the only part that counts"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why does she want to study law?",
+   "question": "Which problem does she name alongside racism?",
    "options": [
-    "To become rich",
-    "To work on housing rights",
-    "To move abroad",
-    "Because her parents want her to"
+    "Too few schools",
+    "Expensive housing",
+    "Noisy streets",
+    "A lack of jobs for students"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the Polish cook prove for Amara?",
+   "options": [
+    "Polish food is best",
+    "Cultures really do mix",
+    "Curry is easy to make",
+    "London restaurants are cheap"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does she want to do with her law degree?",
+   "options": [
+    "Become a judge in Bangladesh",
+    "Help people with problems of housing",
+    "Earn a lot of money in a big firm",
+    "Teach law at her old school"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Amara is 18 years old.",
+   "question": "Amara's parents arrived in Britain in the 1990s.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Her grandmother thought she was too English.",
+   "question": "More than forty languages could be heard at her school.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +105,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Amara has never experienced racism.",
+   "question": "Amara has never been a victim of racism.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +114,7 @@
    "correctIndex": 1
   },
   {
-   "question": "High rents are pushing families out of the area.",
+   "question": "Amara disagrees that communities never mix.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +123,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Amara's best friend is from Poland.",
+   "question": "Amara will begin her law degree in January.",
    "options": [
     "richtig",
     "falsch",
@@ -102,7 +132,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Amara wants to study in Manchester.",
+   "question": "Amara's grandmother still lives in Bangladesh.",
    "options": [
     "richtig",
     "falsch",
@@ -119,6 +149,48 @@
   {
    "question": "Amara says identity is \"like a playlist\". What does she mean, and do you agree?",
    "sample": "She means that a person can have many identities at the same time, for example a nationality, a religion and a home city. I agree, because most people feel connected to different groups and do not have to choose only one."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "postcode",
+   "de": "Postleitzahl"
+  },
+  {
+   "en": "neighbour",
+   "de": "Nachbar(in)"
+  },
+  {
+   "en": "to feel torn",
+   "de": "sich hin- und hergerissen fühlen"
+  },
+  {
+   "en": "tradition",
+   "de": "Tradition"
+  },
+  {
+   "en": "identity",
+   "de": "Identität"
+  },
+  {
+   "en": "multiculturalism",
+   "de": "Multikulturalismus"
+  },
+  {
+   "en": "rent",
+   "de": "Miete"
+  },
+  {
+   "en": "to push out",
+   "de": "verdrängen"
+  },
+  {
+   "en": "youth centre",
+   "de": "Jugendzentrum"
+  },
+  {
+   "en": "housing rights",
+   "de": "Mietrechte, Wohnrecht"
   }
  ]
 }

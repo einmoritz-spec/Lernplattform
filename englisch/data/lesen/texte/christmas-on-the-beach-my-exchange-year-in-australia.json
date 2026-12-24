@@ -1,10 +1,10 @@
 {
  "title": "Christmas on the Beach – My Exchange Year in Australia",
  "grade": 9,
- "text": "When I told my friends in Magdeburg that I was going to spend a year at a school in Brisbane, Australia, they were all jealous. \"Kangaroos, beaches, sunshine every day!\" they said. They were right about the beaches. But nobody had told me how hard the first weeks would be.\n\nMy host family, the Hendersons, were lovely. They had two kids, a dog called Bluey and a swimming pool in the garden. But on my first evening, I couldn't understand half of what they said. Australians speak fast and use lots of slang. When my host dad asked if I wanted to go to the \"servo\" to get some \"brekkie\", I just smiled and nodded. (A servo is a petrol station; brekkie is breakfast.)\n\nSchool was another shock. Everyone wore a uniform, including a hat for the sun, and lessons started at 8.30. But the subjects were more practical than at home: I took marine biology, cooking and drama. Teachers called us by our first names – and we were allowed to call some of them by theirs! At lunchtime, we ate outside, even in winter, because the temperature rarely went below twenty degrees.\n\nThe hardest part was feeling homesick. In October, my best friend sent me photos of the first snow in Magdeburg, and I cried for an hour. But slowly things changed. I joined the school surf club. I learned to say \"no worries\" instead of \"kein Problem\". I even started to like Vegemite, a dark salty spread that Australians love and most visitors hate.\n\nChristmas was the strangest day of the year. It was thirty-five degrees, we ate prawns on the beach, and Santa arrived on a surfboard. I missed my family, but I also realised how much I had grown up.\n\nMy advice to anyone thinking about an exchange year: go for it. It will be difficult, and you will feel lost sometimes. But you'll come back with a second family, a new language – and a much bigger view of the world.",
+ "text": "When I told my friends in Magdeburg that I was going to spend a year at a school in Brisbane, Australia, they were all jealous. \"Lucky you, Lena! Kangaroos, beaches, sunshine every day!\" they said. They were right about the beaches. But nobody had told me how hard the first weeks would be.\n\nMy host family, the Hendersons, were lovely. They had two kids, a dog called Bluey and a swimming pool in the garden. But on my first evening, I couldn't understand half of what they said. Australians speak fast and use lots of slang. When my host dad asked if I wanted to go to the \"servo\" to get some \"brekkie\", I just smiled and nodded. (A servo is a petrol station; brekkie is breakfast.)\n\nSchool was another shock. Everyone wore a uniform, including a hat for the sun, and lessons started at 8.30. But the subjects were more practical than at home: I took marine biology, cooking and drama. Teachers called us by our first names – and we were allowed to call some of them by theirs! At lunchtime, we ate outside, even in winter, because it was usually around twenty degrees in the middle of the day.\n\nThe hardest part was feeling homesick. In late November, my best friend sent me photos of the first snow in Magdeburg, and I cried for an hour. But slowly things changed. I joined the school surf club. I learned to say \"no worries\" instead of \"kein Problem\". I even started to like Vegemite, a dark salty spread that Australians love and most visitors hate.\n\nChristmas was the strangest day of the year. It was thirty-five degrees, we ate prawns on the beach, and Santa arrived on a surfboard. I missed my family, but I also realised how much I had grown up.\n\nMy advice to anyone thinking about an exchange year: go for it. It will be difficult, and you will feel lost sometimes. But you'll come back with a second family, a new language – and a much bigger view of the world.",
  "questions": [
   {
-   "question": "What did her friends in Magdeburg think about the exchange?",
+   "question": "What did Lena's friends in Magdeburg think about the exchange?",
    "options": [
     "They felt sorry for her",
     "They were jealous",
@@ -14,7 +14,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Why couldn't she understand her host family at first?",
+   "question": "Why couldn't Lena understand her host family at first?",
    "options": [
     "They spoke German",
     "They spoke fast and used slang",
@@ -34,7 +34,7 @@
    "correctIndex": 1
   },
   {
-   "question": "What helped her to feel less homesick?",
+   "question": "What helped Lena to feel less homesick?",
    "options": [
     "Going home for a short visit at Easter",
     "Joining the surf club and settling in",
@@ -44,7 +44,7 @@
    "correctIndex": 1
   },
   {
-   "question": "What is her advice?",
+   "question": "What is Lena's advice?",
    "options": [
     "Don't go abroad",
     "Go for it, even if it is hard",
@@ -52,11 +52,41 @@
     "Go to Europe instead"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why did Lena “just smile and nod” on the first evening?",
+   "options": [
+    "She was not hungry and did not want breakfast",
+    "She had already been to the petrol station",
+    "She thought her host dad was joking",
+    "She did not understand what her host dad meant"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What does Lena mean by “a second family”?",
+   "options": [
+    "Her parents are going to move to Australia",
+    "Her host family has become very close to her",
+    "She has found relatives in Australia",
+    "Her host family will visit Magdeburg"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does Lena mention the snow photos?",
+   "options": [
+    "To complain about the weather in Brisbane",
+    "To explain why she went home early",
+    "To show how strongly she missed home",
+    "To describe how Germans celebrate winter"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "Her host family had a dog called Bluey.",
+   "question": "Lena's host family had a dog called Bluey.",
    "options": [
     "richtig",
     "falsch",
@@ -74,7 +104,7 @@
    "correctIndex": 1
   },
   {
-   "question": "She took marine biology at school.",
+   "question": "Lena took marine biology at school.",
    "options": [
     "richtig",
     "falsch",
@@ -92,7 +122,7 @@
    "correctIndex": 1
   },
   {
-   "question": "She never liked Vegemite.",
+   "question": "Lena never started to like Vegemite.",
    "options": [
     "richtig",
     "falsch",
@@ -101,7 +131,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Her host mum was a teacher.",
+   "question": "Lena's host mum was a teacher.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +148,76 @@
   {
    "question": "Would you like to spend a year abroad? Explain why or why not.",
    "sample": "I would like to spend a year abroad because I could improve my English, get to know a different culture and become more independent. On the other hand, I would miss my family and friends, and I might fall behind at school. But I think the experience would be worth it."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "jealous",
+   "de": "neidisch"
+  },
+  {
+   "en": "slang",
+   "de": "Umgangssprache"
+  },
+  {
+   "en": "shock",
+   "de": "Schock"
+  },
+  {
+   "en": "uniform",
+   "de": "Schuluniform"
+  },
+  {
+   "en": "practical",
+   "de": "praxisnah"
+  },
+  {
+   "en": "temperature",
+   "de": "Temperatur"
+  },
+  {
+   "en": "homesick",
+   "de": "heimwehkrank"
+  },
+  {
+   "en": "spread",
+   "de": "Brotaufstrich"
+  },
+  {
+   "en": "strangest",
+   "de": "seltsamste"
+  },
+  {
+   "en": "realised",
+   "de": "erkannte, merkte"
+  },
+  {
+   "en": "advice",
+   "de": "Rat"
+  },
+  {
+   "en": "difficult",
+   "de": "schwierig"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline the problems Lena had during her first weeks in Australia.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "At the beginning, Lena's main problem was the language. Her host family spoke fast and used a lot of slang, so she could not understand half of what they said. Words such as 'servo' and 'brekkie' were new to her, and she simply smiled and nodded.<br><br>School was also unfamiliar, with uniforms, new subjects and teachers who were called by their first names. The hardest thing, however, was homesickness. When her best friend sent her pictures of snow in Magdeburg, she cried for a long time."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how Lena makes her report personal and lively for readers.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Lena writes in the first person and speaks openly about her feelings, for example when she says that she 'cried for an hour'. Readers can therefore feel close to her.<br><br>She also uses direct speech, such as the excited comments of her friends, and Australian words like 'servo', which let readers experience her confusion. Concrete details make the scenes easy to imagine: 'prawns on the beach' and a Santa 'on a surfboard'. Finally, she turns directly to her readers with the short, encouraging advice 'go for it'."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the statement: ‘You only really get to know a country if you live there.’",
+   "words": "ca. 80–100 Wörter",
+   "sample": "I largely agree with this statement. Lena's experience shows that everyday life teaches you things which you hardly notice on holiday: slang, school rules or how people celebrate Christmas. You also have to deal with difficult moments, and this changes your view.<br><br>Nevertheless, living somewhere is not the only way. Books, films and friendships with people from other countries can teach us a lot. And even after a year, an exchange student only knows one town and a few families. So living there helps very much, but it never shows everything."
   }
  ]
 }

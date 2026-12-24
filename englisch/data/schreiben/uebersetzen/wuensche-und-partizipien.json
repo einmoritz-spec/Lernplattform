@@ -1,0 +1,507 @@
+{
+ "title": "Wünsche und Partizipialsätze",
+ "type": "free",
+ "instruction": "Wünsche drückst du mit I wish / If only aus. Partizipialsätze (Having done …, Not knowing …) ersetzen einen Nebensatz.",
+ "grade": 10,
+ "sets": [
+  {
+   "title": "I wish für die Gegenwart",
+   "items": [
+    {
+     "task": "Ich wünschte, ich hätte mehr Zeit.",
+     "answers": [
+      "I wish I had more time",
+      "If only I had more time"
+     ]
+    },
+    {
+     "task": "Ich wünschte, ich wäre größer.",
+     "answers": [
+      "I wish I were taller",
+      "I wish I was taller",
+      "If only I were taller",
+      "If only I was taller"
+     ]
+    },
+    {
+     "task": "Wenn ich doch nur Klavier spielen könnte!",
+     "answers": [
+      "If only I could play the piano!",
+      "I wish I could play the piano!"
+     ]
+    },
+    {
+     "task": "Ich wünschte, du würdest endlich zuhören.",
+     "answers": [
+      "I wish you would finally listen",
+      "I wish you'd finally listen",
+      "I wish you would finally listen for once",
+      "I wish you'd finally listen for once",
+      "I wish you would listen",
+      "I wish you'd listen",
+      "I wish you would listen for once",
+      "I wish you'd listen for once",
+      "If only you would finally listen",
+      "If only you'd finally listen",
+      "If only you would finally listen for once",
+      "If only you'd finally listen for once",
+      "If only you would listen",
+      "If only you'd listen",
+      "If only you would listen for once",
+      "If only you'd listen for once"
+     ]
+    },
+    {
+     "task": "Sie wünschte, sie müsste nicht so früh aufstehen.",
+     "answers": [
+      "She wishes she didn't have to get up so early",
+      "She wishes she did not have to get up so early",
+      "She wishes that she didn't have to get up so early",
+      "She wishes that she did not have to get up so early",
+      "She wishes she didn't need to get up so early",
+      "She wishes she did not need to get up so early",
+      "She wishes that she didn't need to get up so early",
+      "She wishes that she did not need to get up so early",
+      "She wished she didn't have to get up so early",
+      "She wished she didn't need to get up so early",
+      "She wished she did not have to get up so early",
+      "She wished she did not need to get up so early",
+      "She wished that she didn't have to get up so early",
+      "She wished that she didn't need to get up so early",
+      "She wished that she did not have to get up so early",
+      "She wished that she did not need to get up so early"
+     ]
+    },
+    {
+     "task": "Ich wünschte, es wäre Wochenende.",
+     "answers": [
+      "I wish it were the weekend",
+      "I wish it were Saturday",
+      "I wish it was the weekend",
+      "I wish it was Saturday",
+      "If only it were the weekend",
+      "If only it were Saturday",
+      "If only it was the weekend",
+      "If only it was Saturday"
+     ]
+    },
+    {
+     "task": "Wir wünschten, wir wohnten am Meer.",
+     "answers": [
+      "We wish we lived by the sea",
+      "We wish we lived near the sea",
+      "We wish we lived at the seaside",
+      "We wish we lived by the seaside",
+      "We wish that we lived by the sea",
+      "We wish that we lived near the sea",
+      "We wish that we lived at the seaside",
+      "We wish that we lived by the seaside",
+      "We wished we lived by the sea",
+      "We wished we lived near the sea",
+      "We wished we lived at the seaside",
+      "We wished we lived by the seaside",
+      "We wished that we lived by the sea",
+      "We wished that we lived near the sea",
+      "We wished that we lived at the seaside",
+      "We wished that we lived by the seaside"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wünsche und Bedauern über die Vergangenheit",
+   "items": [
+    {
+     "task": "Ich wünschte, ich hätte das nicht gesagt.",
+     "answers": [
+      "I wish I hadn't said that",
+      "I wish I hadn't said it",
+      "I wish I had not said that",
+      "I wish I had not said it",
+      "If only I hadn't said that",
+      "If only I hadn't said it",
+      "If only I had not said that",
+      "If only I had not said it",
+      "I wish I hadn't said this",
+      "I wish I had not said this",
+      "If only I hadn't said this",
+      "If only I had not said this"
+     ]
+    },
+    {
+     "task": "Wenn ich doch nur früher gefragt hätte!",
+     "answers": [
+      "If only I had asked earlier!",
+      "If only I'd asked earlier!",
+      "If only I had asked sooner!",
+      "If only I'd asked sooner!",
+      "I wish I had asked earlier!",
+      "I wish I'd asked earlier!",
+      "I wish I had asked sooner!",
+      "I wish I'd asked sooner!"
+     ]
+    },
+    {
+     "task": "Er wünschte, er wäre zum Konzert gegangen.",
+     "answers": [
+      "He wishes he had gone to the concert",
+      "He wishes he'd gone to the concert",
+      "He wishes that he had gone to the concert",
+      "He wishes that he'd gone to the concert",
+      "He wished he had gone to the concert",
+      "He wished he'd gone to the concert",
+      "He wished that he had gone to the concert",
+      "He wished that he'd gone to the concert"
+     ]
+    },
+    {
+     "task": "Ich bereue, das Angebot abgelehnt zu haben.",
+     "answers": [
+      "I regret turning down the offer",
+      "I regret having turned down the offer",
+      "I regret rejecting the offer",
+      "I regret having rejected the offer",
+      "I regret refusing the offer",
+      "I regret having refused the offer",
+      "I regret declining the offer",
+      "I regret having declined the offer",
+      "I regret that I turned down the offer",
+      "I regret that I rejected the offer",
+      "I regret that I refused the offer",
+      "I regret that I declined the offer"
+     ]
+    },
+    {
+     "task": "Es wäre mir lieber, du würdest hier nicht rauchen. (I'd rather)",
+     "answers": [
+      "I'd rather you didn't smoke here",
+      "I'd rather you did not smoke here",
+      "I would rather you didn't smoke here",
+      "I would rather you did not smoke here"
+     ]
+    },
+    {
+     "task": "Es ist Zeit, dass wir nach Hause gehen. (It's time)",
+     "answers": [
+      "It's time we went home",
+      "It's time we went",
+      "It is time we went home",
+      "It is time we went",
+      "It's high time we went home",
+      "It's high time we went",
+      "It is high time we went home",
+      "It is high time we went",
+      "It's time for us to go home",
+      "It is time for us to go home",
+      "It is high time that we went home",
+      "It's high time that we went home",
+      "It is time that we went home",
+      "It's time that we went home",
+      "It's time we were going home",
+      "It is time we were going home",
+      "It's high time we were going home",
+      "It is high time we were going home"
+     ]
+    },
+    {
+     "task": "An deiner Stelle hätte ich lieber geschwiegen. (I were you)",
+     "answers": [
+      "If I had been you, I would have kept quiet",
+      "If I had been you, I'd have kept quiet",
+      "If I'd been you, I would have kept quiet",
+      "If I'd been you, I'd have kept quiet",
+      "If I had been you, I would have kept silent",
+      "If I had been you, I'd have kept silent",
+      "If I'd been you, I would have kept silent",
+      "If I'd been you, I'd have kept silent",
+      "If I had been you, I would have said nothing",
+      "If I had been you, I'd have said nothing",
+      "If I'd been you, I would have said nothing",
+      "If I'd been you, I'd have said nothing",
+      "If I had been you, I would have remained silent",
+      "If I had been you, I'd have remained silent",
+      "If I'd been you, I would have remained silent",
+      "If I'd been you, I'd have remained silent",
+      "If I were you, I would have kept quiet",
+      "If I were you, I'd have kept quiet",
+      "If I were you, I would have kept silent",
+      "If I were you, I'd have kept silent",
+      "If I were you, I would have said nothing",
+      "If I were you, I'd have said nothing",
+      "If I were you, I would have remained silent",
+      "If I were you, I'd have remained silent",
+      "If I was you, I would have kept quiet",
+      "If I was you, I'd have kept quiet",
+      "If I was you, I would have kept silent",
+      "If I was you, I'd have kept silent",
+      "If I was you, I would have said nothing",
+      "If I was you, I'd have said nothing",
+      "If I was you, I would have remained silent",
+      "If I was you, I'd have remained silent",
+      "I would have kept quiet if I had been you",
+      "I'd have kept quiet if I had been you",
+      "I would have kept quiet if I'd been you",
+      "I'd have kept quiet if I'd been you",
+      "I would have kept quiet if I were you",
+      "I'd have kept quiet if I were you",
+      "I would have kept quiet if I was you",
+      "I'd have kept quiet if I was you",
+      "I would have kept silent if I had been you",
+      "I'd have kept silent if I had been you",
+      "I would have kept silent if I'd been you",
+      "I'd have kept silent if I'd been you",
+      "I would have kept silent if I were you",
+      "I'd have kept silent if I were you",
+      "I would have kept silent if I was you",
+      "I'd have kept silent if I was you",
+      "I would have said nothing if I had been you",
+      "I'd have said nothing if I had been you",
+      "I would have said nothing if I'd been you",
+      "I'd have said nothing if I'd been you",
+      "I would have said nothing if I were you",
+      "I'd have said nothing if I were you",
+      "I would have said nothing if I was you",
+      "I'd have said nothing if I was you",
+      "I would have remained silent if I had been you",
+      "I'd have remained silent if I had been you",
+      "I would have remained silent if I'd been you",
+      "I'd have remained silent if I'd been you",
+      "I would have remained silent if I were you",
+      "I'd have remained silent if I were you",
+      "I would have remained silent if I was you",
+      "I'd have remained silent if I was you"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Partizipialsätze mit -ing",
+   "items": [
+    {
+     "task": "Da ich den Weg nicht kannte, fragte ich einen Polizisten. (Beginne mit Not knowing.)",
+     "answers": [
+      "Not knowing the way, I asked a policeman",
+      "Not knowing the way, I asked a police officer",
+      "Not knowing the way, I asked a policeman for help",
+      "Not knowing the way, I asked a policeman for directions",
+      "Not knowing the way, I asked a policeman the way",
+      "Not knowing the way, I asked a police officer for help",
+      "Not knowing the way, I asked a police officer for directions",
+      "Not knowing the way, I asked a police officer the way"
+     ]
+    },
+    {
+     "task": "Während er am Fenster saß, beobachtete er die Straße. (Beginne mit Sitting.)",
+     "answers": [
+      "Sitting by the window, he watched the street",
+      "Sitting at the window, he watched the street",
+      "Sitting near the window, he watched the street",
+      "Sitting by the window, he was watching the street",
+      "Sitting by the window, he observed the street",
+      "Sitting by the window, he was observing the street",
+      "Sitting at the window, he was watching the street",
+      "Sitting at the window, he observed the street",
+      "Sitting at the window, he was observing the street",
+      "Sitting near the window, he was watching the street",
+      "Sitting near the window, he observed the street",
+      "Sitting near the window, he was observing the street"
+     ]
+    },
+    {
+     "task": "Als sie die Nachricht hörte, brach sie in Tränen aus. (Beginne mit Hearing.)",
+     "answers": [
+      "Hearing the news, she burst into tears",
+      "On hearing the news, she burst into tears",
+      "Hearing the news, she started crying",
+      "Hearing the news, she started to cry",
+      "Hearing the news, she began crying",
+      "Hearing the news, she began to cry",
+      "On hearing the news, she started crying",
+      "On hearing the news, she started to cry",
+      "On hearing the news, she began crying",
+      "On hearing the news, she began to cry",
+      "Hearing the news, she broke down in tears",
+      "On hearing the news, she broke down in tears"
+     ]
+    },
+    {
+     "task": "Weil er neu in der Stadt war, hatte er noch keine Freunde. (Beginne mit Being.)",
+     "answers": [
+      "Being new in town, he didn't have any friends yet",
+      "Being new in town, he had no friends yet",
+      "Being new in town, he hadn't made any friends yet",
+      "Being new in town, he did not have any friends yet",
+      "Being new in town, he had not made any friends yet",
+      "Being new in town, he'd not made any friends yet",
+      "Being new in the town, he didn't have any friends yet",
+      "Being new in the town, he had no friends yet",
+      "Being new in the town, he hadn't made any friends yet",
+      "Being new in the town, he did not have any friends yet",
+      "Being new in the town, he had not made any friends yet",
+      "Being new in the town, he'd not made any friends yet",
+      "Being new in the city, he didn't have any friends yet",
+      "Being new in the city, he had no friends yet",
+      "Being new in the city, he hadn't made any friends yet",
+      "Being new in the city, he did not have any friends yet",
+      "Being new in the city, he had not made any friends yet",
+      "Being new in the city, he'd not made any friends yet",
+      "Being new to town, he didn't have any friends yet",
+      "Being new to town, he had no friends yet",
+      "Being new to town, he hadn't made any friends yet",
+      "Being new to town, he did not have any friends yet",
+      "Being new to town, he had not made any friends yet",
+      "Being new to town, he'd not made any friends yet",
+      "Being new to the town, he didn't have any friends yet",
+      "Being new to the town, he had no friends yet",
+      "Being new to the town, he hadn't made any friends yet",
+      "Being new to the town, he did not have any friends yet",
+      "Being new to the town, he had not made any friends yet",
+      "Being new to the town, he'd not made any friends yet",
+      "Being new to the city, he didn't have any friends yet",
+      "Being new to the city, he had no friends yet",
+      "Being new to the city, he hadn't made any friends yet",
+      "Being new to the city, he did not have any friends yet",
+      "Being new to the city, he had not made any friends yet",
+      "Being new to the city, he'd not made any friends yet"
+     ]
+    },
+    {
+     "task": "Der Mann, der dort drüben steht, ist unser Trainer. (ohne Relativpronomen)",
+     "answers": [
+      "The man standing over there is our coach",
+      "The man standing over there is our trainer"
+     ]
+    },
+    {
+     "task": "Er ging aus dem Zimmer und schlug die Tür zu. (mit Komma und -ing)",
+     "answers": [
+      "He left the room, slamming the door",
+      "He left the room, slamming the door behind him",
+      "He left the room, banging the door",
+      "He left the room, banging the door behind him",
+      "He went out of the room, slamming the door",
+      "He went out of the room, slamming the door behind him",
+      "He went out of the room, banging the door",
+      "He went out of the room, banging the door behind him"
+     ]
+    },
+    {
+     "task": "Da sie krank war, blieb sie im Bett. (Beginne mit Feeling.)",
+     "answers": [
+      "Feeling ill, she stayed in bed",
+      "Feeling sick, she stayed in bed",
+      "Feeling unwell, she stayed in bed"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Having done und Partizip Perfekt",
+   "items": [
+    {
+     "task": "Nachdem er seine Hausaufgaben erledigt hatte, ging er nach draußen. (Beginne mit Having.)",
+     "answers": [
+      "Having done his homework, he went outside",
+      "Having done his homework, he went out",
+      "Having finished his homework, he went outside",
+      "Having finished his homework, he went out",
+      "Having completed his homework, he went outside",
+      "Having completed his homework, he went out"
+     ]
+    },
+    {
+     "task": "Nachdem sie den Film gesehen hatte, wollte sie das Buch lesen. (Beginne mit Having.)",
+     "answers": [
+      "Having seen the film, she wanted to read the book",
+      "Having watched the film, she wanted to read the book"
+     ]
+    },
+    {
+     "task": "Die Fotos, die im letzten Jahr gemacht wurden, sind sehr schön. (ohne Relativpronomen)",
+     "answers": [
+      "The photos taken last year are very beautiful",
+      "The photos taken last year are very nice",
+      "The photos taken last year are very lovely",
+      "The photos taken last year are really beautiful",
+      "The photos taken last year are really nice",
+      "The photos taken last year are really lovely",
+      "The pictures taken last year are very beautiful",
+      "The pictures taken last year are very nice",
+      "The pictures taken last year are very lovely",
+      "The pictures taken last year are really beautiful",
+      "The pictures taken last year are really nice",
+      "The pictures taken last year are really lovely",
+      "The photographs taken last year are very beautiful",
+      "The photographs taken last year are very nice",
+      "The photographs taken last year are very lovely",
+      "The photographs taken last year are really beautiful",
+      "The photographs taken last year are really nice",
+      "The photographs taken last year are really lovely"
+     ]
+    },
+    {
+     "task": "Von allen Seiten betrachtet, ist der Plan gut. (Beginne mit Seen.)",
+     "answers": [
+      "Seen from all sides, the plan is good",
+      "Seen from all sides, the plan is a good one",
+      "Seen from every side, the plan is good",
+      "Seen from every side, the plan is a good one",
+      "Seen from every angle, the plan is good",
+      "Seen from every angle, the plan is a good one",
+      "Seen from all angles, the plan is good",
+      "Seen from all angles, the plan is a good one"
+     ]
+    },
+    {
+     "task": "Da er noch nie geflogen war, war er sehr nervös. (Beginne mit Never having.)",
+     "answers": [
+      "Never having flown before, he was very nervous",
+      "Never having flown before, he was really nervous",
+      "Never having flown before, he was extremely nervous",
+      "Never having been on a plane before, he was very nervous",
+      "Never having been on a plane before, he was really nervous",
+      "Never having been on a plane before, he was extremely nervous"
+     ]
+    },
+    {
+     "task": "Die Stadt, die 1945 zerstört wurde, wurde schnell wieder aufgebaut. (mit Komma und Partizip, beginne mit The city)",
+     "answers": [
+      "The city, destroyed in 1945, was quickly rebuilt",
+      "The city, destroyed in 1945, was rebuilt quickly"
+     ]
+    },
+    {
+     "task": "Nachdem das gesagt ist, komme ich zum nächsten Punkt. (Beginne mit Having said.)",
+     "answers": [
+      "Having said that, I will move on to the next point",
+      "Having said that, I will come to the next point",
+      "Having said that, I will turn to the next point",
+      "Having said that, I'll move on to the next point",
+      "Having said that, I'll come to the next point",
+      "Having said that, I'll turn to the next point",
+      "Having said that, let me move on to the next point",
+      "Having said that, let me come to the next point",
+      "Having said that, let me turn to the next point",
+      "Having said this, I will move on to the next point",
+      "Having said this, I will come to the next point",
+      "Having said this, I will turn to the next point",
+      "Having said this, I'll move on to the next point",
+      "Having said this, I'll come to the next point",
+      "Having said this, I'll turn to the next point",
+      "Having said this, let me move on to the next point",
+      "Having said this, let me come to the next point",
+      "Having said this, let me turn to the next point",
+      "Having said that, I come to the next point",
+      "Having said that, I now come to the next point",
+      "Having said that, I turn to the next point",
+      "Having said that, I move on to the next point",
+      "Having said this, I come to the next point",
+      "Having said this, I now come to the next point",
+      "Having said this, I turn to the next point",
+      "Having said this, I move on to the next point"
+     ]
+    }
+   ]
+  }
+ ]
+}

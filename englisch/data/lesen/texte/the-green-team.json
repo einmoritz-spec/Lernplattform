@@ -52,6 +52,26 @@
     "A computer game"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Why does the school use less electricity now? Which project helped?",
+   "options": [
+    "Energy Week",
+    "The new bins",
+    "The swap shop",
+    "The vegetable garden"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "\"Pupils swapped old things.\" What does \"swap\" mean?",
+   "options": [
+    "Throw things into the bin",
+    "Give one thing and get another for it",
+    "Sell things for a lot of money",
+    "Repair things that are broken"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
