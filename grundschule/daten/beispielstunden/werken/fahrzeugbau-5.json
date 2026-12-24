@@ -1,0 +1,595 @@
+{
+ "thema": "werken/fahrzeugbau",
+ "titel": "Spedition Winzig: Welcher Aufbau bringt die Fracht heil ans Ziel?",
+ "kurz": "Zu zweit erfinden die Kinder einen Aufbau für Murmeln, Baumstamm, Kiste oder Würfel, testen ihn auf der Strecke und sehen, dass tief geladen besser steht.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Aufbau eines Fahrzeugmodells passend zu seiner Aufgabe entwerfen und bauen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "die Aufgabe und Einsatzmöglichkeiten von Fahrzeugen beschreiben (DS),"
+   }
+  },
+  "kinderziel": "Ich baue einen Aufbau, mit dem meine Fracht heil ankommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an vier Fahrzeugbildern und den Frachtstücken",
+     "mass": "in einem Satz",
+     "inhalt": "die Aufgabe verschiedener Fahrzeuge",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Bild und den passenden Teil",
+     "erw": "mit dem Grund, warum die Form zur Ladung passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit nach einem Auftrag",
+     "mass": "passend zur Fracht",
+     "inhalt": "einen Aufbau aus Verpackungen",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit einer passenden Schachtel als Ladekasten",
+     "erw": "mit einer Klappe oder Kippfläche zum Entladen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Teststrecke",
+     "mass": "genau",
+     "inhalt": "das eigene Fahrzeug",
+     "op": "prüfen",
+     "nach": "ob die Fracht heil ankommt"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "indem sie sagen, was herausgefallen ist",
+     "erw": "indem sie die Ursache nennen und eine Verbesserung bauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Kippversuch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum schwere Fracht besser tief liegt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Flach kippt es nicht, weil …“",
+     "erw": "mit den Wörtern tief und kippen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was fährt denn da?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die vier Fahrzeugkarten in die Mitte. Wartet.\nFragt: „Was fährt jedes? Woran siehst du das?“\nHält zum Kipper einen Spielzeugkipper, falls vorhanden, und kippt die Mulde.\nErzählt: „In der Spedition Winzig kommen heute besondere Frachten an. Kein Fahrzeug passt.“\nNennt das Ziel: „Ihr baut für eure Fracht den passenden Aufbau.“",
+    "kinder": "Antworten: „Der Kipper lädt Sand, weil man ihn ausschütten kann.“\n„Der Tankwagen fährt Milch, weil er rund und zu ist.“\nVermuten, was die Spedition brauchen könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fahrzeugkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielzeugkipper, falls vorhanden"
+     }
+    ],
+    "kommentar": "An bekannten Fahrzeugen merken die Kinder, dass die Form zur Fracht passt. Das wird gleich ihr eigener Bauauftrag."
+   },
+   {
+    "phase": "Unser Auftrag: Was darf nicht passieren?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die vier Frachten: 20 Murmeln, eine liegende Papprolle als Baumstamm, eine volle Streichholzschachtel als Kiste, 6 Holzwürfel.\nFragt: „Was kann unterwegs schiefgehen?“ Schreibt an: rollen, rutschen, kippen.\nTeilt die Auftragskarten aus, jedes Paar zieht eine.\nSagt: „Zeichnet zuerst. Erst dann holt ihr Schachteln.“\nFragt an den Tischen: „Was hält eure Fracht fest?“",
+    "kinder": "Probieren mit der Fracht in der Hand: Die Murmel rollt, die Rolle rollt.\nZiehen eine Karte, kreisen auf dem Blatt ein und zeichnen den Aufbau.\nErklären ihre Idee dem Partnerkind.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Erfinderblatt"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar die Fracht zum Anfassen"
+     }
+    ],
+    "kommentar": "Erst das Problem benennen, dann zeichnen: So baut jedes Paar für eine Gefahr, nicht irgendeine Schachtel.",
+    "auftrag": [
+     "12 Minuten",
+     "Zeichne deinen Aufbau und kreise ein, was nicht passieren darf.",
+     "Zu zweit, jedes Kind sein Blatt",
+     "Auftragskarte, die Fracht in der Hand",
+     "Fertig, wenn die Zeichnung steht",
+     "Partnerkind fragt: Was hält die Fracht?",
+     "Erfinderblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet den Ladekasten aus einer passenden Schachtel und zeigt, wo die Fracht liegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet zusätzlich eine Klappe oder eine Kippfläche zum Entladen."
+     }
+    ]
+   },
+   {
+    "phase": "Bauwerkstatt",
+    "min": 28,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt die Materialtheke auf: Schachteln, Deckel, Trinkhalme, Pappstreifen.\nTeilt je Paar ein fertiges Fahrgestell aus und sagt: „Das Fahrgestell ist fertig. Ihr baut den Aufbau.“\nZeigt, wie man den Kasten mit Klebeband fest auf die Platte klebt.\nSchneidet harte Pappe selbst.\nFragt beim Herumgehen: „Passt die Fracht hinein? Wie kommt sie wieder heraus?“",
+    "kinder": "Holen Schachteln und Deckel, probieren die Fracht darin aus.\nSchneiden, falten und kleben den Aufbau auf das Fahrgestell.\nPrüfen: Liegt die Fracht fest? Bessern nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Fahrgestell mit 4 Rädern; Materialtheke mit Schachteln, Deckeln, Trinkhalmen, Pappstreifen, Klebeband, Scheren, Fracht"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das fertige Fahrgestell hält Räder und Achsen aus dem Weg. Alle Kraft geht in die Frage, welcher Aufbau zur Fracht passt.",
+    "auftrag": [
+     "28 Minuten",
+     "Baut den Aufbau aus eurer Zeichnung auf das Fahrgestell.",
+     "Zu zweit: ein Kind hält, eins klebt, dann Tausch",
+     "Zeichnung, Materialtheke, Lehrkraft",
+     "Fertig, wenn die Fracht sitzt und das Fahrzeug rollt",
+     "Kurzer Schubs auf dem Tisch",
+     "Fahrzeug mit Aufbau"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kleben eine passende Schachtel als Ladekasten fest und prüfen, ob die Fracht drin bleibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bauen zusätzlich eine Klappe, ein Band oder eine Kippfläche, mit der die Fracht wieder herauskommt."
+     }
+    ]
+   },
+   {
+    "phase": "Teststrecke: zwei Meter, eine Kurve, eine Schwelle",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Klebt vier Teststrecken mit Klebeband: 2 m, eine Kurve, am Ende ein Lineal als Schwelle.\nSagt: „Zieht langsam. Zählt mit: Was fällt raus?“\nStellt an jede Strecke drei Paare; ein Paar fährt, zwei schauen.\nFragt: „Woran lag es? Was ändert ihr?“\nLässt nachbessern und noch einmal fahren.",
+    "kinder": "Ziehen das Fahrzeug an einem Faden über die Strecke.\nBeobachten: Die Rolle rollt herunter, eine Murmel springt heraus.\nBessern am Platz nach, zum Beispiel Rand höher oder Band um die Rolle.\nFahren noch einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Strecken aus Klebeband, 4 Lineale, Faden, Nachbesser-Material"
+     }
+    ],
+    "kommentar": "Erst der Test zeigt, ob der Aufbau die Aufgabe löst. Zweimal fahren macht die Verbesserung sichtbar.",
+    "auftrag": [
+     "16 Minuten",
+     "Fahrt die Strecke zweimal. Nach der ersten Fahrt bessert ihr nach.",
+     "Je drei Paare an einer Strecke",
+     "Zeichnung, Klebeband, Lehrkraft",
+     "Fertig, wenn die Fracht heil ankommt",
+     "Die zuschauenden Paare zählen mit",
+     "Testfahrt mit Verbesserung"
+    ]
+   },
+   {
+    "phase": "Der Kippversuch: hoch oder flach?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt ein Fahrgestell ohne Aufbau quer auf ein Brett, sodass es beim Heben der Seite nicht wegrollen kann.\nStapelt 6 Würfel zu einem Turm darauf: „Was passiert, wenn ich das Brett an der Seite langsam hebe?“\nHebt langsam; der Turm fällt.\nLegt die 6 Würfel flach nebeneinander und hebt genauso weit.\nFragt: „Wo ist die Fracht? Warum kippt sie jetzt nicht?“",
+    "kinder": "Vermuten und zeigen mit dem Daumen.\nSehen den Turm umfallen, die flachen Würfel bleiben liegen.\nSagen: „Flach ist die Fracht tiefer, da kippt sie nicht so leicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Brett als Kippbrett, 6 Holzwürfel, 1 Fahrgestell ohne Aufbau"
+     }
+    ],
+    "kommentar": "Das Kippbrett ändert nur eines: wie hoch die Fracht liegt. So wird die Regel für alle sichtbar."
+   },
+   {
+    "phase": "Vorstellen: Unser Fahrzeug bringt …",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Schreibt den Satz an die Tafel: „Unser Fahrzeug bringt …, darum hat es …“\nLässt jedes Kind den Satz zuerst auf sein Blatt schreiben, etwa 3 Minuten.\nRuft dann vier Paare mit verschiedenen Frachten auf.\nFragt die Zuschauenden: „Was habt ihr Neues an diesem Fahrzeug gesehen?“",
+    "kinder": "Schreiben ihren Satz. Vier Paare stellen Fahrzeug und Fracht vor und fahren kurz vor.\nSagen: „Unser Fahrzeug bringt Murmeln, darum hat es einen hohen Rand.“\nNennen eine gute Idee eines anderen Paares.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Fahrzeuge"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Satz mit „darum“ verbindet Fracht und Bauteil."
+   },
+   {
+    "phase": "Reflexion: Wozu der Aufbau?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt wieder die Karten vom Anfang und fragt: „Welchem echten Fahrzeug ist euer Aufbau ähnlich?“\nFragt: „Ein Fahrer lädt eine hohe Kiste. Was ratet ihr ihm?“\nSmiley: „Unsere Fracht kam heil an.“",
+    "kinder": "Ordnen ihre Fahrzeuge den Bildern zu.\nRaten: „Leg die schweren Sachen nach unten.“\nMalen ein Smiley.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fahrzeugkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Smiley-Zettel"
+     }
+    ],
+    "kommentar": "Die Rückkehr zu den echten Fahrzeugen zeigt, dass das Gebaute Teil einer echten Aufgabe ist."
+   }
+  ],
+  "material": "Je Paar (12): 1 Fahrgestell (Pappplatte 10 x 16 cm, 2 Trinkhalm-Lager, 2 Holzspieße als Achsen, 4 Räder mit gesicherten Enden); Fracht: je 3 Paare 20 Murmeln, eine Papprolle 15 cm, eine volle Streichholzschachtel, 6 Holzwürfel (Kante 2,5 cm)\nMaterialtheke: kleine Schachteln und Deckel, Pappstreifen, Trinkhalme, Klebeband, Scheren, Faden\nTeststrecken: Klebeband, 4 flache Lineale\nVorführung: 1 Brett (40 x 20 cm), 6 Würfel, 1 Ersatzfahrgestell; Fahrzeugkarten\nReserve: je Tischgruppe 1 feste Pappe (40 x 20 cm) und 2 flache Bücher",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Teststrecke, je zwei Paare gleichzeitig.\n– Ein Fahrgestell rollt schlecht: Ersatzfahrgestell nehmen, die Räder sind heute nicht das Thema.\nErwartetes Ergebnis\n– Murmeln: Kasten mit hohem Rand oder Deckel. Baumstamm: Stützen (Rungen) links und rechts oder ein Band. Kiste: Rand oder Band. Würfel: flach nebeneinander statt Turm.\nSicherheit\n– Murmeln nicht in den Mund, Spieße mit der Spitze abgeschnitten, harte Pappe schneidet die Lehrkraft. Nicht rennen, Faden nicht um den Hals.",
+  "sachanalyse": "Fahrzeuge und ihre Aufgaben\n– Ein Fahrzeug ist jedes vom Menschen gebaute Mittel, das zum Fahren dient [[dwdsfzg]]\n– Landfahrzeuge sind Transportmittel für Menschen und Güter [[lpwe10 20]]\n– Als Fahrzeugmodelle eignen sich auch Einkaufswagen, Sackkarre oder Kinderwagen [[lpwe10 21]]\n– Zum Fahrzeugbau gehört, den Aufbau nach eigenen Vorstellungen aus Werkstoffen und Verpackungen zu gestalten [[lpwe10 21]]\nBaugruppen\n– Ein Kraftwagen besteht aus Fahrgestell und Aufbau [[dwdscha]]\n– Räder und Achsen dienen der Fortbewegung, eine Lenkung ermöglicht Richtungsänderungen [[lpwe10 20–22]]\n– Beim Bauen wird zuerst auf das Rollen geachtet, die Karosserie wird danach gestaltet [[moelkg 131]]\nStandfest beladen\n– Ein Körper steht umso fester, je tiefer sein Schwerpunkt liegt [[moelkg 216]]\n– Ein Rennwagen, der in der Kurve nicht kippen soll, hat wenig Bodenfreiheit [[moelkg 216]]\n– Auch eine größere Standfläche macht einen Körper standfester [[moelkg 216]]",
+  "lernvoraussetzungen": "Die Kinder kennen Fahrzeuge aus ihrem Alltag, können mit Schere und Klebeband umgehen und zu zweit arbeiten. Sie lesen kurze Sätze.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Schere und Klebeband sicher arbeiten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Fahrzeuge aus dem Alltag benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sich mit dem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Lastwagen ist ein Lastwagen, es ist egal, was er lädt."
+    },
+    {
+     "t": "Ein hoher Turm steht genauso gut wie eine flache Ladung."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Passende Schachtel und Partneransage für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Klappe oder Kippfläche als Zusatzauftrag",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Aufbau, Fahrgestell, rollen, rutschen, kippen an Bildern zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fahrgestelle vorher bauen, Schachteln sammeln",
+     "art": "material"
+    },
+    {
+     "t": "Teststrecken vor der Stunde kleben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "reserve": {
+   "phase": "Didaktische Reserve: Ladung für den Berg",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Legt je Tischgruppe eine feste Pappe schräg auf 3 cm hohe Bücher: „Kommt eure Fracht den Berg heil hinauf?“\nFragt: „Was passiert beim Anfahren? Was ändert ihr?“",
+   "kinder": "Ziehen langsam hinauf und beobachten, ob die Fracht nach hinten rutscht.\nSchlagen eine hintere Wand oder ein Band vor.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tischgruppe 1 feste Pappe als Rampe und 2 flache Bücher"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen ihren Aufbau auf eine neue Gefahr, das Rutschen nach hinten. Sie lohnt sich, wenn die Testfahrten früh gelingen."
+  },
+  "vorher": [
+   {
+    "t": "Probefahrt mit dem Fahrgestell: rollt es gerade, trägt es die Murmeln und die Würfel, fällt der Würfelturm beim Kippbrett deutlich früher als die flache Ladung?",
+    "tage": 7
+   },
+   {
+    "t": "Die Eltern um kleine Schachteln und Deckel bitten",
+    "tage": 21
+   },
+   {
+    "t": "12 Fahrgestelle und 2 Ersatz bauen, vorn je einen Faden (40 cm) anbinden, Fracht in 12 Schälchen abpacken",
+    "tage": 3
+   },
+   {
+    "t": "Fahrzeug- und Auftragskarten drucken und ausschneiden, Blatt drucken",
+    "tage": 1
+   },
+   {
+    "t": "4 Teststrecken mit Klebeband kleben, Materialtheke aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fahrzeugkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kipper",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M6 56h108M78 56V28h20l12 16v12'/><path d='M84 33h11l7 11H84z'/><path d='M10 20l62 12v18H20z'/><path d='M30 24l8 8M48 27l6 6'/><circle cx='24' cy='66' r='9'/><circle cx='24' cy='66' r='2'/><circle cx='58' cy='66' r='9'/><circle cx='58' cy='66' r='2'/><circle cx='100' cy='66' r='9'/><circle cx='100' cy='66' r='2'/></svg>"
+     },
+     {
+      "v": "Tankwagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M6 56h108M80 56V28h18l14 16v12'/><path d='M86 33h9l8 11H86z'/><rect x='8' y='24' width='66' height='28' rx='14'/><path d='M36 24v-6h10v6'/><circle cx='24' cy='66' r='9'/><circle cx='24' cy='66' r='2'/><circle cx='58' cy='66' r='9'/><circle cx='58' cy='66' r='2'/><circle cx='100' cy='66' r='9'/><circle cx='100' cy='66' r='2'/></svg>"
+     },
+     {
+      "v": "Möbelwagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M6 56h108M84 56V30h16l12 16v10'/><path d='M90 35h9l7 11H90z'/><rect x='8' y='10' width='70' height='46'/><path d='M30 10v46M52 10v46'/><circle cx='24' cy='66' r='9'/><circle cx='24' cy='66' r='2'/><circle cx='58' cy='66' r='9'/><circle cx='58' cy='66' r='2'/><circle cx='102' cy='66' r='9'/><circle cx='102' cy='66' r='2'/></svg>"
+     },
+     {
+      "v": "Sackkarre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M38 8l12 8 16 48M50 16l-6 2M66 64h28'/><rect x='62' y='34' width='28' height='28' transform='rotate(-14 76 48)'/><circle cx='56' cy='66' r='9'/><circle cx='56' cy='66' r='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Bringe 20 Murmeln. Keine darf herausrollen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><circle cx='30' cy='56' r='12'/><circle cx='58' cy='56' r='12'/><circle cx='86' cy='56' r='12'/><circle cx='44' cy='34' r='12'/><circle cx='72' cy='34' r='12'/></svg>"
+     },
+     {
+      "v": "Bringe den Baumstamm. Er darf nicht wegrollen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='26' cy='44' rx='9' ry='16'/><path d='M26 28h68M26 60h68M94 28c12 0 12 32 0 32'/><ellipse cx='26' cy='44' rx='3' ry='6'/></svg>"
+     },
+     {
+      "v": "Bringe die volle Kiste. Sie darf nicht rutschen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M22 30h64v34H22zM22 30l14-14h64L86 30M100 16v34L86 64M40 30v34M22 47h64'/></svg>"
+     },
+     {
+      "v": "Bringe 6 Würfel. Nichts darf kippen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M20 52h22v22H20zM46 52h22v22H46zM72 52h22v22H72zM34 30h22v22H34zM60 30h22v22H60zM47 8h22v22H47z'/></svg>"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Spedition steht für alle Fahrzeuge, die etwas Besonderes bringen: Müllauto, Kipper, Tankwagen. Die Kinder lernen die Denkweise, vom Zweck her zu bauen: Was soll transportiert werden, was kann dabei schiefgehen, welche Form verhindert es?",
+   "gegenwart": "Kinder dieser Klasse sehen täglich Lastwagen, Müllautos und Anhänger und schleppen selbst Ranzen, Körbe und Bollerwagen. Dass eine Kiste wegrutscht oder ein Turm aus Büchern kippt, haben sie erlebt.",
+   "zukunft": "Aufbau und Fahrgestell werden später zu Baugruppen, die die Kinder bewusst planen. Die Regel zur tief liegenden Fracht kommt beim Fördern und Transportieren in Klasse 3 und 4 wieder. Auch der Entwurf vor dem Bau bleibt.",
+   "struktur": "Ein Fahrzeug besteht aus Fahrgestell mit Rädern und Achsen und dem Aufbau. Der Zweck bestimmt den Aufbau, und die Lage der Fracht bestimmt die Standfestigkeit. Liegt die Masse tief, kippt das Fahrzeug weniger leicht.",
+   "zugang": "Vier sehr verschiedene Frachten machen die Probleme greifbar: Murmeln rollen, eine Rolle rollt, eine Kiste rutscht, ein Turm kippt. Jedes Paar löst eines davon mit den Händen und prüft auf der Strecke.",
+   "reduktion": "Ausgewählt sind Zweck, Aufbau und die Lage der Fracht. Antrieb, Lenkung und Reibung bleiben weg, die Räder sind fertig montiert. Vom Schwerpunkt wird nur gesagt, dass die Fracht tief liegen soll; das genügt für diese Klasse und ist fachlich richtig.",
+   "methodik": "Fertige Fahrgestelle sparen Zeit für das Erfinden, denn Rollen üben die Kinder an anderer Stelle. Die Zeichnung vor dem Bau verhindert, dass nur Schachteln geklebt werden. Der Kippversuch kommt erst nach dem Bauen, damit die Kinder ihn mit ihrem eigenen Fahrzeug verbinden. Er wird als Vorführung gezeigt, damit alle dasselbe sehen.",
+   "diff": "Alle bauen für eine Fracht und testen zweimal. Basis klebt eine passende Schachtel als Ladekasten auf. Erweitert baut zusätzlich eine Klappe oder Kippfläche zum Entladen. Entschieden wird beim Zeichnen: Wer schon eine Idee zum Ausladen zeigt, bekommt den Zusatz.",
+   "schwierig": "Der Kasten rutscht vom Fahrgestell: mit Klebeband an zwei Seiten festkleben lassen. Murmeln springen an der Schwelle heraus: Rand höher bauen oder ein Dach aus Pappe. Kinder stapeln die Würfel hoch, weil es schöner ist: nach dem Kippversuch erneut prüfen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an vier Fahrzeugbildern und den Frachtstücken in einem Satz die Aufgabe verschiedener Fahrzeuge beschreiben.",
+   "Die Schülerinnen und Schüler können zu zweit nach einem Auftrag passend zur Fracht einen Aufbau aus Verpackungen bauen.",
+   "Die Schülerinnen und Schüler können auf der Teststrecke genau das eigene Fahrzeug prüfen, ob die Fracht heil ankommt.",
+   "Die Schülerinnen und Schüler können nach dem Kippversuch mit eigenen Worten erklären, warum schwere Fracht besser tief liegt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Erfinderblatt: Mein Transporter",
+   "s": {
+    "titel": "Mein Transporter",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Meine Fracht: ______________",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was darf nicht passieren? Kreise ein.",
+     "loesung": "Murmeln: rollen. Baumstamm: rollen. Kiste: rutschen. Würfel: kippen. Mehrere Antworten sind richtig.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "rollen   /   rutschen   /   kippen",
+     "align": "mitte",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "n": 1,
+     "h": 100,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "So soll mein Aufbau aussehen.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Schreibe nach der Testfahrt: Unser Fahrzeug bringt …, darum hat es …",
+     "loesung": "Zum Beispiel: Unser Fahrzeug bringt Murmeln, darum hat es einen hohen Rand.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

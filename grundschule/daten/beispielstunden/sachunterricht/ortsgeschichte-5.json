@@ -1,0 +1,684 @@
+{
+ "thema": "sachunterricht/ortsgeschichte",
+ "titel": "Weg damit oder retten? Die alte Scheune am Anger",
+ "kurz": "Die Kinder begutachten eine erfundene Scheune, vertreten vier Anliegen und entwerfen eine neue Nutzung, die Altes sichtbar lässt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Beispiel eines alten Bauwerks Gründe für und gegen das Erhalten abwägen und ein Urteil begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-15",
+    "t": "ein Bewusstsein für den Schutz und die Pflege historischer Orte entwickeln (KB, BNE),"
+   }
+  },
+  "kinderziel": "Heute entscheide ich mit Gründen, ob ein altes Gebäude gerettet werden soll.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Zeichnung der Scheune mit dem Gutachterbogen",
+     "mass": "genau",
+     "inhalt": "alte, besondere und kaputte Teile",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Beispiel zu „alt“ und „kaputt“",
+     "erw": "mit Zuordnung zur Denkmalart und einer Frage, die nur eine Quelle beantworten kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Rolle einer Anliegenperson",
+     "mass": "mit einem Grund aus der Rollenkarte",
+     "inhalt": "ein Anliegen zur Scheune",
+     "op": "vertreten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mir ist wichtig, dass …“",
+     "erw": "mit einer Antwort auf den Einwand einer anderen Rolle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe auf dem Planblatt",
+     "mass": "so, dass Altes sichtbar bleibt,",
+     "inhalt": "eine neue Nutzung der Scheune",
+     "op": "entwerfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Beschriftung von zwei Teilen der Skizze",
+     "erw": "mit einem Kompromiss für zwei widersprechende Anliegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Abstimmen",
+     "mass": "mit einem Gegenargument",
+     "inhalt": "das eigene Urteil zum Erhalten der Scheune",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Grund vom Bild oder von einer Karte und einem Satz mit „Aber …“",
+     "erw": "mit einer Abwägung von Kosten und Gewinn"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was kann man ersetzen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält zwei Blätter hoch: eine Fotokopie und eine sorgfältig ausgemalte eigene Zeichnung. Zerreißt zuerst die Kopie: „Schlimm?“ Hält dann die Zeichnung fest und fragt: „Und wenn ich diese zerreiße?“ Zerreißt sie nicht.\nLegt das Bild der alten Scheune (k1) in die Mitte: „Diese Scheune steht in einem erfundenen Dorf am Anger. Der Besitzer will sie abreißen. Ist das eine Kopie oder ein Original?“\nStellt die Frage der Stunde: „Weg damit oder retten?“ Sammelt erste Meinungen an der Tafel, ohne zu werten.",
+    "kinder": "Sagen: „Eine Kopie kann man neu drucken.“ „Die Zeichnung gibt es nur einmal.“\nÄußern: „Die Scheune kann man nicht neu bauen, wie sie war.“ oder „Sie ist kaputt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bild der Scheune"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Fotokopie, 1 eigene Zeichnung"
+     }
+    ],
+    "kommentar": "Der Vergleich von Kopie und Original macht den Kern der Sache an etwas Vertrautem spürbar, bevor Meinungen über ein Gebäude gebildet werden."
+   },
+   {
+    "phase": "Gutachten: Was steht da eigentlich?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 6 Gruppen zu viert. Gibt jedem Kind das Blatt „Gutachten“ und jeder Gruppe die Infokarte (k3): „Ihr seid Gutachter. Erst schauen, dann urteilen.“\nZeigt auf die Jahreszahl im Balken und fragt: „Wie alt ist die Scheune heute? Rechnet.“ Schreibt das heutige Jahr an die Tafel.\nFragt beim Herumgehen: „Woher wisst ihr das? Steht das im Bild, oder vermutet ihr es?“\nSammelt nach 14 Minuten: je Gruppe ein altes, ein besonderes und ein kaputtes Teil an der Tafel.",
+    "kinder": "Suchen in der Zeichnung: Fachwerk, Steinsockel, Balken mit „1804“, Loch im Dach, gesprungenes Fenster.\nRechnen das heutige Jahr minus 1804, im Jahr 2027 also 223 Jahre.\nOrdnen zu: „Ein Bauwerk, also ein Baudenkmal, wenn es als erhaltenswert gilt.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Infokarte Denkmal"
+     }
+    ],
+    "kommentar": "Das genaue Hinschauen kommt vor dem Urteil. Die Trennung von Sehen und Vermuten bereitet vor, dass Gründe für das Erhalten etwas am Gebäude zeigen müssen.",
+    "auftrag": [
+     "18 Minuten",
+     "Untersucht die Scheune und füllt das Gutachten aus.",
+     "In Vierergruppen, jedes Kind schreibt",
+     "Infokarte, Lehrkraft",
+     "Fertig, wenn zu jeder Spalte mindestens ein Beispiel steht.",
+     "Sammlung an der Tafel",
+     "Blatt „Gutachten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben je ein Beispiel zu alt und kaputt, die Infokarte lesen sie mit der Gruppe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Notieren zusätzlich die Denkmalart mit Begründung und eine Frage, die nur eine alte Urkunde oder ein Mensch beantworten könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Anliegen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Kind in der Gruppe eine andere Anliegenkarte (k2): Anwohnerin, Eigentümer, Bäckerin, Schulkind. Sagt: „Lies still. Du bist jetzt diese Person. Alle sind erfunden.“\nLeitet die Runde: „Jede Person spricht 1 Minute, die anderen hören zu. Danach darf jede einmal widersprechen.“\nFragt: „Wessen Anliegen passen zusammen? Welche beißen sich?“",
+    "kinder": "Lesen ihre Karte und sagen: „Mir ist wichtig, dass niemandem ein Ziegel auf den Kopf fällt.“ oder „Ich habe kein Geld für das Dach.“\nWidersprechen und suchen Überschneidungen: „Bäckerin und Schulkind könnten sich den Raum teilen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Anliegenkarten"
+     }
+    ],
+    "kommentar": "Erst wenn alle Anliegen gehört sind, wird aus Bauchgefühl Abwägung. Die erfundenen Rollen erlauben Widerspruch, ohne dass jemand Privates sagen muss.",
+    "auftrag": [
+     "15 Minuten",
+     "Vertritt dein Anliegen und hör die anderen.",
+     "In Vierergruppen, jedes Kind mit eigener Rolle",
+     "Rollenkarte",
+     "Fertig, wenn jede Rolle gesprochen und einmal geantwortet hat.",
+     "Die Gruppe nennt einen Streitpunkt",
+     "Rollengespräch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lesen die Karte mit Satzanfang „Mir ist wichtig, dass …“ und sagen den Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Antworten auf einen Einwand und schlagen vor, was man tauschen könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Vier Ecken",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vier Ecken",
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt in vier Ecken Schilder: „retten“, „abreißen“, „umbauen“, „weiß nicht“. Sagt: „Stell dich dorthin, wo du gerade stehst. Du darfst später wechseln.“",
+    "kinder": "Gehen in eine Ecke, strecken sich und sagen zu zweit einen Grund.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Eckschilder"
+     }
+    ],
+    "kommentar": "Die Bewegung lockert nach dem Lesen und macht den Zwischenstand sichtbar, an dem man das spätere Urteil messen kann."
+   },
+   {
+    "phase": "Werkstatt: Ein neues Leben für die Scheune",
+    "min": 23,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt je Gruppe ein A3-Blatt mit den Aufgaben: „Neue Nutzung. Was bleibt sichtbar? Skizze mit Beschriftung. Ein Problem bleibt.“\nZeigt die Regel: „Mindestens zwei alte Teile bleiben erkennbar, und mindestens zwei Anliegen werden bedient.“\nFragt beim Herumgehen: „Wer zahlt? Wer hilft? Was ist, wenn das Dach einstürzt?“",
+    "kinder": "Einigen sich, zum Beispiel: Backstube unten, Treffpunkt oben, Balken mit Jahreszahl bleibt, Dach wird repariert.\nZeichnen eine Skizze, beschriften alte und neue Teile, schreiben ein offenes Problem auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Anliegenkarten"
+     }
+    ],
+    "kommentar": "Die Gruppe muss aus widersprüchlichen Wünschen einen Vorschlag machen. Die Pflicht, Altes sichtbar zu lassen, verbindet Gestalten mit dem Erhalten.",
+    "auftrag": [
+     "23 Minuten",
+     "Entwerft eine neue Nutzung und zeichnet, was bleibt.",
+     "In Vierergruppen",
+     "Anliegenkarten, Gutachten",
+     "Fertig, wenn Skizze, zwei alte Teile und ein offenes Problem da sind.",
+     "Vorstellung vor der Klasse",
+     "Nutzungsplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen und beschriften zwei alte Teile, die bleiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zwei Sätze zum Kompromiss und schätzen ein, was teuer wäre und warum es sich trotzdem lohnen könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Vorstellen und abstimmen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Hängt alle sechs Pläne auf und lässt drei Gruppen ihren Plan in je 2 Minuten zeigen. Die anderen prüfen: „Sind zwei alte Teile zu sehen?“\nLiest den Satz: „Die Scheune soll erhalten werden.“ Jedes Kind schreibt Ja oder Nein mit Grund und einem Gegenargument auf einen Zettel.\nZählt aus und fragt: „Welches Gegenargument ist das stärkste?“",
+    "kinder": "Stellen Pläne vor und fragen nach: „Wo bleibt der Balken?“\nSchreiben: „Ja, weil sie nur einmal da ist. Aber: Das Dach ist teuer.“\nNennen starke Gegenargumente.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Nutzungspläne, Zettel"
+     }
+    ],
+    "kommentar": "Das Nennen eines Gegenarguments zeigt, dass ein Urteil Folgen abwägt. Die Abstimmung bleibt ein Stimmungsbild, nicht die richtige Lösung.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben Ja oder Nein, einen Grund vom Bild oder von einer Karte und einen Satz mit „Aber …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wägen ab, was das Erhalten kostet und was man dafür gewinnt, und schreiben dann ihr Urteil."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was können wir selbst tun?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Kommt zum Anfang zurück: „Ist die Scheune Kopie oder Original?“\nErklärt in zwei Sätzen: „Ob ein Haus als Denkmal geschützt wird, prüft eine Behörde. Geht ein Denkmal verloren, ist das endgültig.“\nSammelt: „Was können Kinder tun?“ Schreibt Ideen an die Tafel: fragen, fotografieren, erzählen, beim Tag des offenen Denkmals schauen, an die Gemeinde schreiben.",
+    "kinder": "Sagen: „Original, weil man das Alte nicht neu machen kann.“\nNennen eine eigene Handlung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild der Scheune"
+     }
+    ],
+    "kommentar": "Der Rückbezug schließt den Bogen. Die Handlungen zeigen, dass Schützen auch Sache von Kindern sein kann, ohne sie zu verpflichten."
+   }
+  ],
+  "material": "Je Kind Blatt b1, je Gruppe (6) ein Nutzungsplan b2 auf A3, Bleistifte, Buntstifte\n6 Sätze Anliegenkarten (k2), 6 Infokarten (k3), Scheunenbild groß (k1)\n1 Fotokopie, 1 eigene Zeichnung, 4 Eckschilder, 24 Zettel, 12 leere Blätter (Reserve)",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Pläne vorstellen, die anderen als Ausstellung.\n– Echtes Gebäude im Ort: Foto statt Zeichnung, Gutachten am Ort mit Aufsicht und nur vom öffentlichen Weg aus.\nErwartetes Ergebnis\n– Alt: Fachwerk, Steinsockel, Balken 1804 (Alter: heutiges Jahr minus 1804). Kaputt: Loch im Dach, gesprungenes Fenster. Besonders: Jahreszahl, Tor.\n– Gute Pläne: neue Nutzung, zwei alte Teile, ein offenes Problem.\nSicherheit\n– Bei einem Ortstermin verfallene Gebäude nicht betreten.",
+  "sachanalyse": "Denkmal und Schutz\n– Ein Denkmal ist im weiteren Sinn jedes Zeugnis der Kultur, das wegen seiner Bedeutung für erhaltenswert gehalten wird [[draeg23 177–178]]\n– Dazu gehören Baudenkmale, technische Denkmäler, Bodendenkmale und Gartendenkmäler [[draeg23 178–179]]\n– Der Denkmalschutz will Denkmale als Zeugnisse auch für künftige Generationen erhalten [[denkakt 5]]\n– Denkmale sind materielle Zeugnisse der Geschichte [[denkakt 6]]\n– Der Verlust eines Denkmals ist unwiderruflich [[denkakt 8]]\n– Denkmalschutz ist eine gesellschaftliche Aufgabe, jeder kann einen eigenen Beitrag leisten [[denkakt 20]]\n– Der Lehrplan Sachsen-Anhalt erwartet, dass Kinder den Erhalt historischer Gebäude begründen und sich an der Pflege lokaler Denkmäler beteiligen [[lpslsa26 29]]\nWandel und Vorstellungen\n– Zu einer nachhaltigen Stadtentwicklung gehört die Nachnutzung vorhandener Gebäude, etwa früherer Kasernen [[krautter16 119]]\n– Kinder setzen alte Gebäude oder Geräte leicht mit der früheren Wirklichkeit gleich, als zeigten sie direkt, wie es war [[kuebler18 243]]",
+  "lernvoraussetzungen": "Die Kinder kennen alte und neue Häuser aus ihrer Umgebung und können ihre Meinung mit einem Satz begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Zeichnung genau betrachten und beschreiben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe eine Rolle übernehmen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alte Häuser sind nur dann wertvoll, wenn berühmte Menschen darin gewohnt haben."
+    },
+    {
+     "t": "Was kaputt ist, gehört abgerissen."
+    },
+    {
+     "t": "Ein altes Gebäude zeigt genau, wie es früher war.",
+     "b": [
+      "kuebler18",
+      "243"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und je ein Beispiel als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Kompromiss und Kosten als Zusatzaufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Abreißen, erhalten, Nutzung, Zeugnis an der Tafel mit Beispiel erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Rollenkarten in Gruppengröße drucken",
+     "art": "material"
+    },
+    {
+     "t": "Wenn möglich ein echtes Gebäude im Ort als Foto einbeziehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Zeichnung der Scheune mit dem Gutachterbogen genau alte, besondere und kaputte Teile unterscheiden.",
+   "Der Schüler kann in der Rolle einer Anliegenperson mit einem Grund aus der Rollenkarte ein Anliegen zur Scheune vertreten.",
+   "Der Schüler kann in der Vierergruppe auf dem Planblatt so, dass Altes sichtbar bleibt, eine neue Nutzung der Scheune entwerfen.",
+   "Der Schüler kann beim Abstimmen mit einem Gegenargument das eigene Urteil zum Erhalten der Scheune begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Prüfen, ob es im Ort ein altes, ungenutztes Gebäude gibt, und dann Foto und Geschichte besorgen",
+    "tage": 14
+   },
+   {
+    "t": "Scheunenbild, Anliegenkarten, Infokarten und Blätter drucken",
+    "tage": 2
+   },
+   {
+    "t": "Scheunenbild für die Mitte auf A3 vergrößert kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Eigene Zeichnung und Kopie für den Einstieg bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Vier Ecken beschriften, A3-Blätter auf die Tische legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bild der Scheune für die Mitte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Die alte Scheune am Anger (erfunden)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 420' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M10 400H590' stroke-width='4'/%3E%3Crect x='70' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='100' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='130' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='160' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='190' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='220' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='250' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='280' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='310' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='340' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='370' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='400' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='430' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='460' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='490' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='84' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='114' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='144' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='174' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='204' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='234' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='264' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='294' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='324' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='354' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='384' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='414' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='444' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='474' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='504' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Cpath d='M80 370V200H520V370' fill='%23fff' stroke-width='4'/%3E%3Cpath d='M80 200V370' stroke-width='8'/%3E%3Cpath d='M190 200V370' stroke-width='8'/%3E%3Cpath d='M300 200V370' stroke-width='8'/%3E%3Cpath d='M410 200V370' stroke-width='8'/%3E%3Cpath d='M520 200V370' stroke-width='8'/%3E%3Cpath d='M80 285H190M410 285H520M80 200H520M80 370H520' stroke-width='8'/%3E%3Cpath d='M80 285L190 200M80 370L190 285M410 200L520 285M410 285L520 370' stroke-width='6'/%3E%3Cpath d='M205 370V250q45-35 90 0v120z' fill='%23ddd'/%3E%3Cpath d='M250 232V370M215 255V365M232 245V365M268 245V365M285 255V365'/%3E%3Crect x='330' y='225' width='60' height='55' fill='%23fff'/%3E%3Cpath d='M360 225v55M330 252h60'/%3E%3Cpath d='M338 232l14 14-8 5 12 16' stroke-width='3'/%3E%3Cpath d='M55 205L300 55L545 205z' fill='%23eee' stroke-width='5'/%3E%3Cpath d='M259 80H341' stroke-width='1.5'/%3E%3Cpath d='M218 105H382' stroke-width='1.5'/%3E%3Cpath d='M178 130H422' stroke-width='1.5'/%3E%3Cpath d='M137 155H463' stroke-width='1.5'/%3E%3Cpath d='M96 180H504' stroke-width='1.5'/%3E%3Cpath d='M360 130l38 6-8 30-34-10 6-10z' fill='%23333'/%3E%3Crect x='215' y='196' width='74' height='30' fill='%23fff' stroke-width='3'/%3E%3Ctext x='252' y='218' font-size='20' text-anchor='middle' fill='%23000' stroke='none' font-family='sans-serif'%3E1804%3C/text%3E%3Cpath d='M535 400q-8-30 2-45q4 20 8 8q4 25-4 37M555 400q0-25 14-35q-2 20 6 14q-4 14-12 21'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Anliegenkarten (alle erfunden)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Frau Berger, Anwohnerin: Vom Dach fallen Ziegel. Ich habe Angst um die Kinder. Etwas muss geschehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Herr Roth, Eigentümer: Die Reparatur ist sehr teuer. Ich würde lieber abreißen und Parkplätze bauen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frau Ali, Bäckerin: Ich suche einen Laden im Dorf. Ein alter Raum mit großem Tor wäre schön.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Emre, 10 Jahre: Wir haben keinen Treffpunkt. Bei Regen stehen wir an der Bushaltestelle.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Infokarte Denkmal",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Denkmal im weiten Sinn: ein Zeugnis der Kultur, das man wegen seiner Bedeutung für erhaltenswert hält.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Arten: Baudenkmal (vom Bauernhaus bis zum Schloss), technisches Denkmal, Bodendenkmal, Gartendenkmal.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Bild, zwei Zukünfte",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein Blatt: „Zeichne oder schreibe zwei Zukünfte der Scheune in 20 Jahren: die beste und die schlechteste.“\nFragt: „Was müsste heute getan werden, damit die beste eintritt?“",
+   "kinder": "Zeichnen und nennen einen ersten Schritt, zum Beispiel jemanden holen, der das Loch im Dach schließt.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn Pläne früh fertig sind. Die Kinder verbinden das Urteil von heute mit Folgen in der Zukunft."
+  },
+  "dida": {
+   "exemplar": "Die Scheune steht für jedes alte Bauwerk, dessen Zukunft offen ist: eine Mühle, ein Bahnhof, eine Trafostation. An ihr lässt sich zeigen, dass Erhalten Geld, Mühe und Entscheidungen braucht und dass Abgerissenes nicht wiederkommt.",
+   "gegenwart": "Kinder gehen an leeren oder verfallenden Häusern vorbei und hören, dass etwas abgerissen oder umgebaut wird. Sie haben dazu oft eine Meinung, werden aber selten gefragt. Hier bekommen sie eine Methode, sie zu begründen.",
+   "zukunft": "Aus der Abwägung wachsen später die Arbeit mit Quellen, das Verstehen von Geschichtskultur und die Beteiligung an Ortsplanung. Wer Gründe und Gegengründe nennen kann, kann auch bei anderen Konflikten im Ort mitreden.",
+   "struktur": "Ein Gebäude ist alt, besonders und vielleicht kaputt. Daraus folgt nichts automatisch. Menschen mit verschiedenen Interessen gewichten anders. Erhalten braucht Nutzung, sonst verfällt das Haus weiter. Abriss ist endgültig, Umbau kann Altes bewahren.",
+   "zugang": "Die Kopie und das Original machen den Unterschied zwischen ersetzbar und unersetzbar erlebbar. Die Zeichnung lässt sich untersuchen wie ein Fundstück. Vier Personen mit gegensätzlichen Wünschen machen die Frage offen und echt.",
+   "bildung": "Die Kinder erfahren, dass Vergangenes in ihrer Umgebung eine Gegenwart und eine Zukunft hat, über die Menschen streiten dürfen. Sie erleben sich als Menschen, die ihre Meinung begründen, auf Gegenargumente hören und selbst handeln können.",
+   "reduktion": "Ausgewählt ist ein erfundenes Bauwerk mit vier Anliegen. Gesetze, Förderung und Eigentumsrecht bleiben weg, außer dass eine Behörde prüft, ob ein Haus als Denkmal geschützt wird. „Denkmal“ wird im weiten Sinn gebraucht. Kosten werden nicht berechnet, nur als Grund genannt. Gibt es ein echtes Gebäude im Ort, ersetzt es die Zeichnung.",
+   "lernaufgabe": "„Weg damit oder retten? Untersucht die Scheune, hört die Anliegen und plant eine Nutzung, die Altes sichtbar lässt.“ Die Aufgabe hat keine Musterlösung. Ein guter Vorschlag zeigt, dass Gründe und Gegengründe berücksichtigt sind.",
+   "methodik": "Erst die Sache untersuchen, dann die Interessen hören, erst danach gestalten und urteilen. Andernfalls würden Kinder nach Gefallen urteilen. Die Rollen verteilen die Anliegen gerecht, auch an stille Kinder. Die Zeichnung ersetzt den Besuch, weil sie allen dasselbe Material gibt. Die Vier Ecken zeigen den Stand, bevor die Werkstatt ihn verändert.",
+   "diff": "Alle untersuchen, sprechen eine Rolle, planen und urteilen. Basis: je ein Beispiel zu „alt“ und „kaputt“ im Gutachten, Satzanfang in der Rolle, zwei Teile beschriften. Erweitert: Denkmalart, Antwort auf Einwände, Kompromiss mit Kosten und Nutzen. Die Lehrkraft entscheidet nach dem Gutachten: Wer drei Spalten allein gefüllt hat, bekommt die Zusatzfragen.",
+   "schwierig": "„Alt ist gleich wertvoll“: nachfragen, was genau erhalten werden soll. „Kaputt, also weg“: am Balken mit der Jahreszahl zeigen, was verloren ginge. Eine Rolle wird als Meinung des Kindes verstanden: betonen, dass alle Personen erfunden sind und man die Rolle auch ablegen darf.",
+   "momente": "Beim Gutachten: Trennt das Kind Gesehenes von Vermutetem? In der Rolle: Begründet es aus der Karte oder aus eigenem Gefallen? Beim Plan: Bleiben alte Teile wirklich erkennbar? Beim Urteil: Nennt es ein Gegenargument, das die eigene Meinung nicht einfach abwehrt?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gutachten: Die alte Scheune am Anger",
+   "s": {
+    "titel": "Gutachten: Die alte Scheune am Anger",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 420' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M10 400H590' stroke-width='4'/%3E%3Crect x='70' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='100' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='130' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='160' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='190' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='220' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='250' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='280' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='310' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='340' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='370' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='400' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='430' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='460' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='490' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='84' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='114' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='144' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='174' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='204' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='234' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='264' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='294' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='324' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='354' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='384' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='414' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='444' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='474' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='504' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Cpath d='M80 370V200H520V370' fill='%23fff' stroke-width='4'/%3E%3Cpath d='M80 200V370' stroke-width='8'/%3E%3Cpath d='M190 200V370' stroke-width='8'/%3E%3Cpath d='M300 200V370' stroke-width='8'/%3E%3Cpath d='M410 200V370' stroke-width='8'/%3E%3Cpath d='M520 200V370' stroke-width='8'/%3E%3Cpath d='M80 285H190M410 285H520M80 200H520M80 370H520' stroke-width='8'/%3E%3Cpath d='M80 285L190 200M80 370L190 285M410 200L520 285M410 285L520 370' stroke-width='6'/%3E%3Cpath d='M205 370V250q45-35 90 0v120z' fill='%23ddd'/%3E%3Cpath d='M250 232V370M215 255V365M232 245V365M268 245V365M285 255V365'/%3E%3Crect x='330' y='225' width='60' height='55' fill='%23fff'/%3E%3Cpath d='M360 225v55M330 252h60'/%3E%3Cpath d='M338 232l14 14-8 5 12 16' stroke-width='3'/%3E%3Cpath d='M55 205L300 55L545 205z' fill='%23eee' stroke-width='5'/%3E%3Cpath d='M259 80H341' stroke-width='1.5'/%3E%3Cpath d='M218 105H382' stroke-width='1.5'/%3E%3Cpath d='M178 130H422' stroke-width='1.5'/%3E%3Cpath d='M137 155H463' stroke-width='1.5'/%3E%3Cpath d='M96 180H504' stroke-width='1.5'/%3E%3Cpath d='M360 130l38 6-8 30-34-10 6-10z' fill='%23333'/%3E%3Crect x='215' y='196' width='74' height='30' fill='%23fff' stroke-width='3'/%3E%3Ctext x='252' y='218' font-size='20' text-anchor='middle' fill='%23000' stroke='none' font-family='sans-serif'%3E1804%3C/text%3E%3Cpath d='M535 400q-8-30 2-45q4 20 8 8q4 25-4 37M555 400q0-25 14-35q-2 20 6 14q-4 14-12 21'/%3E%3C/svg%3E",
+     "ratio": 0.7,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Eine erfundene Scheune am Anger",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Untersuche das Bild. Schreibe in die Tabelle.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "alt",
+       "besonders",
+       "kaputt"
+      ],
+      [
+       "[Fachwerk]",
+       "[Jahreszahl 1804]",
+       "[Loch im Dach]"
+      ],
+      [
+       "[Steinsockel]",
+       "[großes Tor]",
+       "[Fenster gesprungen]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Im Balken steht eine Jahreszahl. Wie alt ist die Scheune heute? Rechne.",
+     "loesung": "Heutiges Jahr minus 1804, zum Beispiel: 2027 − 1804 = 223 Jahre",
+     "niveau": 1,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche Art von Denkmal könnte es sein? Begründe.",
+     "loesung": "Ein Baudenkmal: ein altes Bauwerk, wenn man es als erhaltenswert ansieht.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Nutzungsplan",
+   "s": {
+    "titel": "Ein neues Leben für die Scheune",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Unsere neue Nutzung (mindestens zwei Personen hilft sie):",
+     "loesung": "Zum Beispiel: unten Backstube für Frau Ali, oben Treffpunkt für Emre",
+     "niveau": 0,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 95,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Zeichne oben eine Skizze. Beschrifte zwei alte Teile, die sichtbar bleiben.",
+     "loesung": "Zum Beispiel: Balken mit Jahreszahl, Steinsockel",
+     "niveau": 1,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Problem, das bleibt:",
+     "loesung": "Zum Beispiel: Das neue Dach kostet viel Geld.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Euer Kompromiss und warum er sich lohnt:",
+     "loesung": "Zum Beispiel: Die Bäckerin zahlt Miete, die Kinder dürfen den Raum oben nachmittags nutzen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

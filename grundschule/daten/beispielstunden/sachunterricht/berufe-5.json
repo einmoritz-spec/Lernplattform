@@ -1,0 +1,775 @@
+{
+ "thema": "sachunterricht/berufe",
+ "titel": "Wer soll am meisten verdienen? Vier Arbeiten auf der Steinwaage",
+ "kurz": "Die Kinder erproben vier Arbeiten auf einem Hof, wiegen Können, Anstrengung und Verantwortung mit Steinen ab und streiten über gerechten Lohn.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Berufliche Tätigkeiten nach Anforderungen, Belastungen und Verdienst untersuchen und bewerten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-28",
+    "t": "ausgewählte berufliche Tätigkeiten anhand sozioökonomischer Kriterien und Maßstäbe (z. B. Anforderungen, Belastungen, Verdienst) untersuchen und bewerten"
+   }
+  },
+  "kinderziel": "Heute prüfe ich vier Arbeiten und begründe, wer am meisten verdienen soll.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Stationen",
+     "mass": "durch eigenes Erproben",
+     "inhalt": "die Anforderungen und Belastungen von vier Arbeiten",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Stationskarte und je einem Stichwort zum Können und zur Belastung",
+     "erw": "mit einem Vergleich zwischen körperlicher Anstrengung und Verantwortung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Steinwaage",
+     "mass": "mit je einem Grund aus der Station",
+     "inhalt": "die vier Arbeiten nach Können, Anstrengung und Verantwortung",
+     "op": "bewerten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Steinen von 1 bis 3 und einem Wort als Grund",
+     "erw": "mit einer Absprache, was eine Verantwortungsstufe 3 von einer 1 unterscheidet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich der Gewichtskarten",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Rangfolge davon abhängt, was doppelt zählt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Bei uns ist … nach vorn gerückt, weil … doppelt zählt.“",
+     "erw": "mit einer Aussage darüber, ob die Waage allein den gerechten Lohn festlegen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit „weil“ und einer möglichen Gegenstimme",
+     "inhalt": "ein Urteil über den gerechten Lohn für die vier Arbeiten",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Können und einer Belastung als Grund",
+     "erw": "als Regel, die an einem Gegenbeispiel geprüft ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Dein erstes Urteil",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt vier Bildkarten auf: Toni sticht Spargel, Kim erntet Salat, Sascha verkauft im Hofladen, Alex führt den Hof mit Kühen und Biogasanlage. Sagt: „Vier erfundene Leute, ein Hof.“\nFragt: „Wer soll am meisten verdienen? Überlege still.“\nGibt jedem Kind einen Klebepunkt: „Klebe ihn unter eine Karte.“\nZählt mit der Klasse und schreibt die Zahlen unter die Karten.\nFragt: „Woran habt ihr das gemessen?“ Lässt die Gründe noch unbewertet.\nNennt das Ziel: „Am Ende begründest du dein Urteil und hörst auch die Gegenseite.“",
+    "kinder": "Schauen die Karten an und kleben ihren Punkt.\nBegründen zum Beispiel: „Spargel ist schwer für den Rücken.“ „Der Chef vom Hof hat die meiste Arbeit.“\nHören, dass verschiedene Antworten stehen bleiben dürfen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bildkarten der vier Arbeiten"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Punkte halten das erste Urteil fest. Am Ende können die Kinder sehen, ob und warum sie ihre Meinung geändert haben."
+   },
+   {
+    "phase": "Woran messen wir Arbeit?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ordnet die Gründe der Kinder an der Tafel unter drei Überschriften: „Können“, „Anstrengung“, „Verantwortung“. Ergänzt: „Auch wie lange man lernen muss, gehört zum Können.“\nKlärt: „Verantwortung heißt: Wenn ich einen Fehler mache, trifft es andere, Tiere oder viel Geld.“\nZeigt die Steine: „1 Stein wenig, 2 mittel, 3 viel.“\nZeigt eine Steinmatte: vier Zeilen für die Arbeiten, drei Spalten für die Maßstäbe. Sie bleibt am Gruppentisch liegen.\nSagt: „An den Stationen einigt ihr euch auf eine Zahl und schreibt sie auf. Die Steine legt ihr danach am Tisch.“\nZeigt die vier Stationen und den Wechselplan.",
+    "kinder": "Sortieren ihre Gründe den drei Wörtern zu.\nNennen Beispiele: „Verantwortung hat, wer sich um Kühe kümmert.“\nWiederholen die Steinregel und suchen ihre erste Station.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Steine, 1 Matte mit 4 Zeilen und 3 Spalten je Gruppe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die drei Wörter machen aus Bauchgefühl prüfbare Fragen. Ohne sie würden die Kinder an den Stationen nur sagen, was ihnen Spaß macht."
+   },
+   {
+    "phase": "Vier Stationen: Arbeit am eigenen Körper",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein. Jede Station ist zweimal aufgebaut.\nStellt den Timer auf 5 Minuten: 4 Minuten erproben, 1 Minute Zahlen von 1 bis 3 eintragen.\nSagt den Wechsel an und hilft beim Rechnen an Station 3 und 4.\nFragt an den Stationen: „Was tut hier der Körper? Was der Kopf? Was passiert, wenn ein Fehler passiert?“\nAchtet auf die gebückte Haltung an Station 1 und bricht bei Schmerzen ab.",
+    "kinder": "Lesen die Stationskarte vor, erproben die Arbeit und tauschen die Rollen.\nRechnen den Einkauf oder den Futtervorrat in den Forscherbogen.\nEinigen sich nach jeder Station für jeden Maßstab auf 1 bis 3 Steine, sagen einen Grund dazu und tragen die Zahl ein.\nSagen zum Beispiel: „Nach zwei Minuten zieht es im Rücken.“ „Beim Salat muss ich ganz ruhig sein.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Station 1: Spargel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Station 2: Salat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Station 3: Hofladen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Station 4: Hofführung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Wörterstreifen (Basis)"
+     },
+     {
+      "typ": "frei",
+      "name": "Sandkisten, Holzspatel, Stäbchen, Salatköpfe, Sanduhren"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer selbst gebückt Stäbchen gezogen und ein Blatt zerrissen hat, spricht anders über Anstrengung als nach einem Bild. Die Rechenstationen zeigen, dass Können nicht sichtbar sein muss.",
+    "auftrag": [
+     "26 Minuten, je Station 5",
+     "Erprobt die Arbeit und tragt dann eure Steinzahlen mit einem Grund ein.",
+     "In der Vierergruppe",
+     "Stationskarte, Forscherbogen, Lehrkraft",
+     "Fertig, wenn bei allen vier Arbeiten drei Zahlen stehen.",
+     "Zahlen im Forscherbogen, Vergleich an der Steinwaage",
+     "Vier Stationen und Forscherbogen Seite 1"
+    ],
+    "teile": [
+     {
+      "n": "Wechsel",
+      "t": "Gruppe 1 und 2 beginnen an Station 1 und gehen bei jedem Wechsel zu 2, 3 und 4. Gruppe 3 und 4 beginnen an Station 2 (nach 2: 3, 4, 1). Gruppe 5 und 6 beginnen an Station 3 (nach 3: 4, 1, 2)."
+     },
+     {
+      "n": "Basis",
+      "t": "Nutzt den Wörterstreifen der Station für den Grund, rechnet an Station 3 den Einkauf von Kunde 1 und zählt an Station 4 das Tagesfutter Schritt für Schritt mit der Lehrkraft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet an Station 3 im Kopf zuerst einen Überschlag und erklärt an Station 4, wann Alex spätestens bestellen muss."
+     }
+    ]
+   },
+   {
+    "phase": "Steinwaage: Was zählt doppelt?",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Placemat"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Stationen kurz zurücksetzen und die Hände waschen.\nBittet: „Legt eure Zahlen als Steine auf die Matte. Zählt die Steine jeder Arbeit und tragt die Summe ein.“\nVerteilt je Gruppe eine Gewichtskarte: „Anstrengung zählt doppelt“, „Verantwortung zählt doppelt“ oder „Können zählt doppelt“.\nSagt: „Legt die doppelte Spalte noch einmal dazu. Ändert sich eure Reihenfolge?“\nLegt an der Balkenwaage beispielhaft die Steine zweier Arbeiten in die Schalen.",
+    "kinder": "Legen die Steine, wiederholen dabei ihre Gründe, zählen zusammen und vergleichen die Summen.\nRechnen mit der Gewichtskarte neu und beschreiben, was sich ändert: „Jetzt ist Spargel vorn.“\nSchreiben die neue Summe in den Bogen.\nSehen an der Waage, welche Schale sinkt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen Seite 2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Gewichtskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Balkenwaage"
+     },
+     {
+      "typ": "frei",
+      "name": "Steine"
+     }
+    ],
+    "kommentar": "Die Gewichtskarte zeigt, dass eine Summe schon eine Entscheidung enthält. Genau das ist der Grund, warum über Löhne gestritten wird.",
+    "auftrag": [
+     "17 Minuten",
+     "Legt Steine, rechnet Summen und dann mit eurer Gewichtskarte.",
+     "In der Vierergruppe",
+     "Gewichtskarte, Steinmatte, Lehrkraft",
+     "Fertig, wenn beide Summen für alle vier Arbeiten dastehen.",
+     "Die Gruppe prüft die Summen gegenseitig.",
+     "Forscherbogen Seite 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Steine der doppelten Spalte mit der Hand noch einmal dazu und zählt alles laut."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Legen voraus, welche Arbeit nach vorn rückt, und prüft die Vorhersage."
+     }
+    ]
+   },
+   {
+    "phase": "Streitgespräch: Wer hat recht?",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt aus jeder Gewichtsart eine Gruppe ihre Reihenfolge an die Tafel schreiben.\nFragt: „Warum sehen die Reihenfolgen verschieden aus?“\nFragt weiter: „Zählt Verantwortung mehr als ein schmerzender Rücken? Wer soll das entscheiden?“\nErgänzt ehrlich: „Wie viel jemand verdient, hängt in Wirklichkeit von Verträgen und vielen weiteren Dingen ab. Es gibt einen Mindestlohn, weniger darf in der Regel nicht gezahlt werden.“\nAchtet darauf, dass über die erfundenen Personen gesprochen wird, nicht über Eltern.",
+    "kinder": "Stellen die Reihenfolgen vor und vergleichen.\nErklären: „Bei uns zählt Anstrengung doppelt, darum ist Spargel vorn.“\nStreiten mit „Ich sehe das anders, weil …“.\nStellen fest, dass keine Rechnung die Frage allein entscheidet.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Unterschiede an der Tafel sind der Lernstoff: Die Kinder müssen ihr Kriterium benennen, um sich gegenseitig zu widersprechen."
+   },
+   {
+    "phase": "Mein Urteil und die Gegenstimme",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt Seite 2 des Forscherbogens.\nSagt: „Schreibe deine Rangfolge neu. Begründe Platz 1. Dann denke dir eine Gegenstimme aus und antworte.“\nHilft mit dem Satzanfang „Jemand könnte dagegen sagen …“.\nLässt Schnelle die Regel mit Gegenbeispiel schreiben.",
+    "kinder": "Schreiben Rangfolge, Begründung und Gegenstimme.\nVergleichen still mit dem eigenen Klebepunkt vom Anfang.\nSchnelle schreiben eine Regel und prüfen sie.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen Seite 2"
+     }
+    ],
+    "kommentar": "Erst jetzt entscheidet jedes Kind allein. Die Gegenstimme zwingt, den Streit mitzudenken statt nur das eigene Ergebnis zu wiederholen.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreibe deine Rangfolge, einen Grund und eine Gegenstimme mit Antwort.",
+     "Allein",
+     "Satzanfänge an der Tafel, Stationskarten",
+     "Fertig, wenn Rangfolge, Grund, Gegenstimme und Antwort dastehen.",
+     "Lehrkraft liest während des Schreibens, ein bis zwei Kinder lesen vor.",
+     "Forscherbogen Seite 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt die Satzanfänge „Am meisten soll … verdienen, weil …“ und „Jemand könnte sagen, …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich eine Regel für gerechten Lohn und prüft sie an einem Gegenbeispiel."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Hat sich dein Urteil bewegt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Klebepunkte vom Anfang: „Wer würde seinen Punkt jetzt anders kleben? Warum?“\nFragt: „Was hat eine Station geändert?“\nLässt einzelne Kinder Gegenstimmen vorlesen.\nDaumenprobe: „Ich kann begründen, wer mehr verdienen soll, und eine Gegenstimme nennen.“\nBeendet: „Über gerechten Lohn wird auch unter Erwachsenen gestritten.“",
+    "kinder": "Überlegen still und melden sich.\nSagen zum Beispiel: „Ich hatte Alex vorn, jetzt Toni, weil ich den Rücken gespürt habe.“\nLesen Gegenstimmen vor und hören zu.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Klebepunkten"
+     }
+    ],
+    "kommentar": "Der Blick zurück macht sichtbar, ob das Urteil durch Kriterien begründet oder nur geändert wurde."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine fünfte Arbeit",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Nennt: „Eine Müllwerkerin leert Tonnen, auch bei Regen.“ Fragt: „Wo steht sie in eurer Reihenfolge? Was müsstet ihr noch wissen, um das zu entscheiden?“",
+   "kinder": "Vergeben zu zweit Steine und begründen. Nennen fehlende Fragen, zum Beispiel: „Wie lange muss man lernen? Was passiert, wenn ein Fehler passiert?“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Steinmatte und Steine"
+    }
+   ],
+   "kommentar": "Die Kriterien werden auf eine neue Arbeit übertragen. Lohnt sich, wenn die Urteile schnell stehen; für das Stundenziel ist es nicht nötig."
+  },
+  "material": "Je 2 Aufbauten: Sandkiste mit etwa 8 cm sauberem Spielsand, 20 Rührstäbchen aus Holz, 2 Holzspatel; Ablagekiste für Salat und Sanduhr 2 Minuten; Tisch mit Stationskarte Hofladen; Tisch mit Stationskarte Hofführung\n6 Kopfsalate (ersatzweise Köpfe aus Seidenpapier)\nJe Gruppe: 1 Steinmatte (Blatt mit 4 Zeilen, 3 Spalten), etwa 50 Muggelsteine (höchstens 48 werden gebraucht), 1 Gewichtskarte\nJe Kind: Forscherbogen (2 Seiten), 1 Klebepunkt\n1 Balkenwaage, Besen und Handfeger, Tafel\nFür die Reserve: nichts zusätzlich",
+  "notizen": "Plan B\n– Ohne Sand: Stäbchen in Kisten mit trockenen Erbsen oder Sägemehl stecken.\n– Zeit knapp: Jede Gruppe erprobt nur zwei Stationen, berichtet den anderen und alle vergeben Steine nach dem Bericht.\nErwartetes Ergebnis\n– Spargel erhält meist viele Steine bei Anstrengung, Hofführung bei Können und Verantwortung. Andere Bewertungen gelten, wenn sie begründet sind.\nSicherheit\n– Gebückt arbeiten höchstens 2 Minuten, bei Schmerzen sofort aufrichten. Kinder mit Rückenbeschwerden knien.\n– Sand nicht werfen, danach Hände waschen. Salat nicht essen, auf Allergien achten.\nSensibel\n– Keine echten Löhne und keine Berufe der Eltern vergleichen.",
+  "sachanalyse": "Arbeiten auf dem Hof\n– Wer heute in der Landwirtschaft arbeitet, braucht Kenntnisse in Betriebswirtschaft, Recht, Computertechnik und Marketing [[laf 85]]\n– Ein Drittel der Landwirtinnen und Landwirte lebt nicht mehr von Viehzucht und Pflanzenbau allein, sondern etwa auch von Hofläden, Biogas oder Urlaub auf dem Bauernhof [[laf 85]]\n– Spargel wird meist noch von Hand gestochen, gebückt bei Wind und Wetter [[laf 53]]\n– Salat ist empfindlich, welkt schnell und wird von Hand geerntet, ab den frühen Morgenstunden [[laf 65]]\nArbeit vergleichen\n– Berufliche Tätigkeiten lassen sich nach Kriterien wie Anforderungen, Belastungen und Verdienst untersuchen und bewerten [[lpsth26 33]]\n– Ein Beruf beruht auf Ausbildung oder besonderen Kenntnissen und Erfahrungen, und von ihm wird ein dauerhaftes, geregeltes Einkommen erwartet [[bpbberuf]]\n– Die meisten anerkannten Ausbildungsberufe dauern drei Jahre, andere zwei oder dreieinhalb, und Auszubildende erhalten eine Vergütung [[bpbdual]]\nWas Kinder mitbringen\n– In Befragungen aus drei Ländern begründeten Kinder höhere Löhne mit mehr Verantwortung, anderer Arbeit und mehr Erfahrung, seltener mit Gerechtigkeit [[gafner18 181]]\nGerechtigkeit\n– Ob die Entlohnung in einem Fallbeispiel gerecht ist, können Kinder als Urteilsaufgabe beraten [[prsu13 33]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Unterschied zwischen Arbeit für Geld und unbezahlter Arbeit, addieren Geldbeträge mit Komma und multiplizieren mit Zehnerzahlen. Sie können in der Gruppe Rollen abwechseln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Geldbeträge mit Komma addieren und Rückgeld berechnen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "einen Widerspruch anhören, ohne die Person anzugreifen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer am meisten anpackt, soll am meisten verdienen."
+    },
+    {
+     "t": "Höhere Löhne gibt es vor allem für Verantwortung und Erfahrung.",
+     "b": [
+      "gafner18",
+      "181"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wörterstreifen mit Können und Belastung an jeder Station",
+     "art": "diff"
+    },
+    {
+     "t": "Überschlag, Vorhersage und Lohnregel für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Anforderung, Belastung, Verantwortung mit Beispiel an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Sandkisten und Salat vorher aufbauen, Gruppen und Wechselplan aushängen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Kopfsalate kaufen (oder Seidenpapierköpfe basteln)",
+    "tage": 1
+   },
+   {
+    "t": "Station 1 aufbauen und selbst ausprobieren: Die Stäbchen müssen im Sand stecken und sich mit dem Spatel herausholen lassen, ohne sofort abzubrechen",
+    "tage": 2
+   },
+   {
+    "t": "Stationskarten, Wörterstreifen, Gewichtskarten und Forscherbogen drucken, Steinmatten falten oder zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Nach Allergien und Rückenbeschwerden fragen",
+    "tage": 7
+   },
+   {
+    "t": "Zwei Stationsaufbauten je Station im Raum verteilen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Station 1: Spargel (2 ×)",
+    "art": "text",
+    "text": "Toni sticht Spargel. Jede Stange wird mit einem besonderen Messer gestochen. Man arbeitet gebückt, bei Wind und Wetter. Toni wird kurz angelernt, eine Ausbildung braucht man dafür meist nicht.\n\nSo probiert ihr es:\n1. Zwei Kinder stechen, zwei schauen zu. Die Kiste steht auf dem Boden.\n2. Steht gebückt. Schiebt das Holzmesser neben ein Stäbchen in den Sand, tief nach unten. Zieht das Stäbchen heraus. Es darf nicht abbrechen.\n3. Steckt die Stäbchen wieder in den Sand. Nach 2 Minuten tauscht ihr.\n4. Schreibt eure Steinzahlen für Können, Anstrengung und Verantwortung auf.\n\nStopp: Wem der Rücken wehtut, der richtet sich sofort auf."
+   },
+   {
+    "id": "k2",
+    "name": "Station 2: Salat (2 ×)",
+    "art": "text",
+    "text": "Kim erntet Salat. Salat ist sehr empfindlich und welkt schnell. Darum wird jeder Kopf von Hand geerntet. Die Arbeit beginnt früh am Morgen. Kim wird kurz angelernt, eine Ausbildung braucht man dafür meist nicht.\n\nSo probiert ihr es:\n1. Stellt die Sanduhr. Ihr habt 2 Minuten.\n2. Jedes Kind löst 3 Blätter vom Salatkopf und legt sie flach in die Kiste auf dem Boden.\n3. Kein Blatt darf reißen oder knicken.\n4. Zählt die heilen und die beschädigten Blätter.\n5. Schreibt eure Steinzahlen für Können, Anstrengung und Verantwortung auf.\n\nDer Salat wird nicht gegessen."
+   },
+   {
+    "id": "k3",
+    "name": "Station 3: Hofladen (2 ×)",
+    "art": "text",
+    "text": "Sascha verkauft im Hofladen Waren vom Hof. Sascha berät, rechnet richtig ab und gibt Rückgeld. Wer Verkäuferin oder Verkäufer lernt, braucht dafür 2 Jahre Ausbildung.\n\nWaren (Übungspreise)\nKartoffeln, 1 Sack: 3,50 €\nEier, 10 Stück: 3,20 €\nKäse, 1 Stück: 4,80 €\nMarmelade, 1 Glas: 3,90 €\nWurst, 1 Stück: 5,40 €\nÄpfel, 1 kg: 2,60 €\n\nKunde 1: Kartoffeln, Eier, Marmelade. Bezahlt mit 20 €.\nKunde 2: Käse, Äpfel, Kartoffeln. Bezahlt mit 20 €.\nKunde 3: Wurst, Marmelade, Äpfel. Bezahlt mit 20 €.\nKunde 4: Käse, Wurst, Eier. Bezahlt mit 20 €.\n\nJedes Kind rechnet für einen Kunden. Ein anderes Kind spielt den Kunden und prüft das Rückgeld. Dann schreibt ihr eure Steinzahlen auf."
+   },
+   {
+    "id": "k4",
+    "name": "Station 4: Hofführung (2 ×)",
+    "art": "text",
+    "text": "Alex führt den Hof. Dazu muss man gut wirtschaften, Vorschriften verstehen und Computer für Anbau und Fütterung nutzen. Wer Landwirtin oder Landwirt lernt, braucht meist 3 Jahre Ausbildung.\n\nStallplan (Übungszahlen)\n30 Milchkühe: jede 40 kg Futter am Tag\n20 Jungrinder: jedes 20 kg Futter am Tag\n10 Kühe ohne Milch: jede 30 kg Futter am Tag\nIm Lager: 38 000 kg Futter\nNächste Lieferung: in 25 Tagen\n\nRechnet: Wie viel fressen alle an einem Tag? Für wie viele Tage reicht das Lager? Was muss Alex tun?\nTipp: Wie viel fressen alle in 10 Tagen?\nDann schreibt ihr eure Steinzahlen auf."
+   },
+   {
+    "id": "k5",
+    "name": "Bildkarten der vier Arbeiten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Toni sticht Spargel",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/spargel.webp"
+     },
+     {
+      "v": "Kim erntet Salat",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/salat.webp"
+     },
+     {
+      "v": "Sascha verkauft im Hofladen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 26h48L52 12H12z'/><path d='M8 26q6 8 12 0q6 8 12 0q6 8 12 0q6 8 12 0'/><path d='M12 30v24h40V30'/><path d='M26 54V40h12v14'/></svg>"
+     },
+     {
+      "v": "Alex führt den Hof mit Kühen und Biogas",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 22h30l6-8 8 3-2 10-8 2-4 9H18l-4-6z'/><path d='M18 38v16M26 38v16M36 38v16M44 36v18'/><path d='M14 22q-7 4-6 16'/><path d='M50 14l-3-6M56 16l4-5'/><circle cx='52' cy='20' r='1'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer soll am meisten verdienen?\n\n                 Können     Anstrengung     Verantwortung\nSpargel\nSalat\nHofladen\nHof führen\n\nWas zählt doppelt? Dann ändert sich die Reihenfolge.\nSatzanfänge: Am meisten soll … verdienen, weil …\n                    Jemand könnte dagegen sagen … Ich antworte …"
+   },
+   {
+    "id": "k7",
+    "name": "Gewichtskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Anstrengung zählt doppelt",
+      "r": "",
+      "bild": "zeichen:stein",
+      "n": 2
+     },
+     {
+      "v": "Verantwortung zählt doppelt",
+      "r": "",
+      "bild": "zeichen:schauen",
+      "n": 2
+     },
+     {
+      "v": "Können zählt doppelt",
+      "r": "",
+      "bild": "zeichen:lesen",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Wörterstreifen für die Stationen (Basis)",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Spargel: Messer führen, gebückt stehen, Wetter"
+     },
+     {
+      "v": "Salat: vorsichtig greifen, früh aufstehen"
+     },
+     {
+      "v": "Hofladen: rechnen, beraten, freundlich sein"
+     },
+     {
+      "v": "Hof führen: planen, entscheiden, Vorschriften"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die vier Arbeiten auf einem Hof stehen für das Vergleichen von Berufen überhaupt: Jede verlangt etwas anderes, und jede lässt sich nach Können, Belastung und Verantwortung befragen. Am Ende steht kein richtiger Lohn, sondern ein begründbares Urteil.",
+   "gegenwart": "Kinder dieser Klasse hören zu Hause über Geld und Arbeit, sehen Menschen auf Feldern, in Läden und auf Höfen und haben oft ein schnelles Urteil, wer viel verdienen sollte. Gerecht ist ihnen wichtig, das Kriterium dafür bleibt aber meist unausgesprochen.",
+   "zukunft": "Wer später einen Beruf wählt, wägt Ausbildung, Belastung und Einkommen ab. Auch über Lohnstreit und Mindestlohn urteilen zu können, baut auf der Einsicht auf, dass Urteile von Kriterien abhängen.",
+   "struktur": "Ein Urteil über gerechten Lohn verbindet die Arbeit mit Maßstäben: Können (mit Ausbildung), Anstrengung und Verantwortung. Die Rangfolge hängt davon ab, wie stark ein Maßstab zählt. Darum können zwei Menschen mit denselben Zahlen verschieden urteilen.",
+   "zugang": "Eigene Erprobung macht zwei Belastungen spürbar: der Rücken beim gebückten Arbeiten und die Sorgfalt beim Salat. Fragwürdig wird die Sache, weil alle vier auf demselben Hof arbeiten und die Kinder trotzdem sofort unterschiedliche Löhne vermuten.",
+   "bildung": "Die Kinder erfahren, dass Arbeit verschieden schwer und verschieden verantwortungsvoll ist und dass sie ihren Maßstab nennen müssen, wenn sie über Geld urteilen. Sie üben, Menschen in Arbeiten ernst zu nehmen, die sie selten selbst sehen.",
+   "reduktion": "Ausgewählt sind vier Arbeiten und drei Maßstäbe. Angebot und Nachfrage, Tarife, Steuern und echte Löhne bleiben weg. Die Steine sind eine grobe Schätzung der Gruppe und keine Messung; das sagt die Stunde offen, deshalb bleibt die Vereinfachung richtig.",
+   "lernaufgabe": "„Wer soll am meisten verdienen? Erprobt die Arbeiten, legt Steine und begründet eure Rangfolge, auch gegen Widerspruch.“ Die Aufgabe hat keine vorgegebene Lösung. Sie verlangt Entscheidungen, die man nur mit eigenen Erfahrungen und Kriterien treffen kann.",
+   "methodik": "Das erste Urteil kommt vor dem Erproben, damit eine Veränderung sichtbar werden kann. Die Gewichtskarten kommen erst nach den Stationen, weil man Gewichtung nur diskutieren kann, wenn die Zahlen da sind. Das Streitgespräch liegt vor dem Schreiben, damit Gegenargumente im Kopf sind. Statt eines Lexikontexts stehen Handlung und Rechnung im Mittelpunkt.",
+   "diff": "Alle erproben, legen Steine und urteilen. Basis hat an jeder Station einen Wörterstreifen, rechnet einen Kunden und das Tagesfutter schrittweise. Erweitert überschlägt, sagt die Folge der Gewichtung voraus und prüft eine Lohnregel an einem Gegenbeispiel. Die Lehrkraft entscheidet an Station 3: Wer nach zwei Minuten nicht rechnet, erhält die Zwischenschritte.",
+   "schwierig": "Die Stationen werden zum Wettspiel: Zählt die Gruppe nur die Stäbchen, fragt die Lehrkraft nach dem, was der Körper spürt. Ein Kind will Eltern vergleichen: Zur erfundenen Person zurücklenken. Gewichtung wird als zweite Summe missverstanden: Die doppelte Spalte mit den Steinen ein zweites Mal legen.",
+   "momente": "Beim Stationswechsel: Nennt ein Kind eine Belastung oder ein Können mit Beispiel? Beim Gewichten: Sagt es voraus, was sich ändert? Im Urteil: Gibt es eine Gegenstimme, die ein anderes Kriterium benutzt?"
+  },
+  "ziele": [
+   "Der Schüler kann an den vier Stationen durch eigenes Erproben die Anforderungen und Belastungen von vier Arbeiten untersuchen.",
+   "Der Schüler kann an der Steinwaage mit je einem Grund aus der Station die vier Arbeiten nach Können, Anstrengung und Verantwortung bewerten.",
+   "Der Schüler kann beim Vergleich der Gewichtskarten nachvollziehbar erklären, warum die Rangfolge davon abhängt, was doppelt zählt.",
+   "Der Schüler kann am Ende der Stunde mit „weil“ und einer möglichen Gegenstimme ein Urteil über den gerechten Lohn für die vier Arbeiten formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Vier Arbeiten auf dem Hof",
+   "s": {
+    "titel": "Wer soll am meisten verdienen?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Zwei Rechnungen aus den Stationen",
+     "text": "Rechne hier, wenn du an der Station bist. Schreibe einen Antwortsatz dazu.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Hofladen: Schreibe deine Kundennummer auf. Wie viel kostet der Einkauf? Wie viel bekommt die Kundin oder der Kunde zurück?",
+     "loesung": "Kunde 1: 10,60 €, zurück 9,40 €. Kunde 2: 10,90 €, zurück 9,10 €. Kunde 3: 11,90 €, zurück 8,10 €. Kunde 4: 13,40 €, zurück 6,60 €.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stall: Wie viel Futter brauchen alle Tiere an einem Tag? Für wie viele Tage reicht der Vorrat? Was muss Alex tun?",
+     "loesung": "1200 kg + 400 kg + 300 kg = 1900 kg am Tag. 38 000 kg : 1900 kg = 20 Tage. Die Lieferung kommt erst in 25 Tagen. Alex muss früher bestellen.",
+     "niveau": 2,
+     "z": 5,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Unsere Steinwaage:** 1 Stein = wenig, 2 Steine = mittel, 3 Steine = viel. Tragt an jeder Station eure Zahlen ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Arbeit",
+       "Können",
+       "Anstrengung",
+       "Verantwortung",
+       "Summe",
+       "Summe mit Gewicht"
+      ],
+      [
+       "Spargel stechen",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Salat ernten",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Im Hofladen verkaufen",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Hof führen",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 6,
+     "kopf": true,
+     "zh": 11,
+     "kh": 11,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "30,21,31,35,22,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true,
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Unsere Gewichtskarte: Was zählt bei euch doppelt? Zählt diese Spalte noch einmal dazu und tragt die neue Summe ein.",
+     "loesung": "Offen. Die Summe mit Gewicht ist die Summe plus noch einmal die doppelt gezählte Spalte.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Deine Rangfolge: Wer soll am meisten verdienen? Schreibe die vier Arbeiten von 1 (am meisten) bis 4.",
+     "loesung": "Offen.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Begründe deinen ersten Platz mit „weil“. Nenne ein Können und eine Belastung.",
+     "loesung": "Zum Beispiel: Platz 1 hat Spargelstechen, weil man den ganzen Tag gebückt arbeitet und jede Stange richtig treffen muss.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was könnte jemand dagegen sagen? Antworte darauf.",
+     "loesung": "Zum Beispiel: „Wer den Hof führt, muss für alles geradestehen.“ Antwort: Das stimmt, aber der Rücken wird beim Stechen stärker belastet.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Schreibe eine Regel für gerechten Lohn auf. Prüfe sie an einer Arbeit, bei der die Regel nicht gut passt.",
+     "loesung": "Zum Beispiel: Wer länger lernen muss, bekommt mehr. Gegenbeispiel: Spargel stechen lernt man schnell, es ist aber sehr anstrengend.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

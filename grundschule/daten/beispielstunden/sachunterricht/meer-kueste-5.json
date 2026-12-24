@@ -1,0 +1,614 @@
+{
+ "thema": "sachunterricht/meer-kueste",
+ "quellenThemen": [
+  "sachunterricht/fische"
+ ],
+ "titel": "Was zappelt noch im Netz? Wir tüfteln gegen den Beifang",
+ "kurz": "Die Kinder fischen eine Meerkiste mit Modellnetzen, bauen das Netz gegen Beifang um und prüfen an echten Fangnetzen, was damit nicht gelingt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Modellnetz erfahren, dass Netze auch ungewollte Tiere fangen, und Maßnahmen gegen Beifang erproben und bewerten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "die Bedeutung des Ökosystems Gewässer für Tiere, Pflanzen und Menschen verstehen (BNE)."
+   }
+  },
+  "kinderziel": "Heute baue ich ein Netz um, damit weniger Tiere hineingeraten, die niemand fangen will.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Netzmodell in der Vierergruppe",
+     "mass": "genau",
+     "inhalt": "den Fang",
+     "op": "zählen",
+     "nach": "und im Fangprotokoll festhalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zählen einer Tiersorte und Legen in Zehnerreihen",
+     "erw": "mit dem Zählen aller Sorten und dem Vergleich zum Meer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Verändern von genau einer Sache",
+     "mass": "planvoll",
+     "inhalt": "das Modellnetz gegen Beifang",
+     "op": "verbessern"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Vorschlägen zur Auswahl: Fenster oder größere Maschen",
+     "erw": "mit eigener Idee und einer Vorhersage, was durchschlüpft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Fangprotokoll und Netzkarten",
+     "mass": "mit einem Beleg",
+     "inhalt": "die Grenzen einer Änderung am Netz",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit unserem Netz sind … gerettet, aber …“",
+     "erw": "mit einer eigenen Regel für die Fischerei und ihrer Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie kommt das aus dem Meer?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Fotos von Hering und Nordseegarnele auf einen Teller. Wartet.\n„Beide kann man essen. Wie kommen sie aus dem Meer?“\nLegt dann das Foto vom Schweinswal dazu: „Den will niemand fangen. Kann er trotzdem ins Netz geraten?“\nSchreibt „Beifang“ an und erklärt es in einem Satz: Tiere im Netz, die niemand fangen wollte.",
+    "kinder": "Vermuten: „Mit Angeln.“ „Mit Netzen.“\nÜberlegen: „Das Netz sieht den Wal doch nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fotos"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Teller"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Schweinswal macht aus dem Alltagsessen ein Problem. Das Wort Beifang wird am Bild geklärt."
+   },
+   {
+    "phase": "Netz 1: Wir fischen das Meer leer",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Meerkiste: große Nudeln sind Speisefische, Linsen sind Jungfische, drei Bildkarten sind andere Tiere.\nMacht es einmal vor: eine zweite Kiste darunter, den Inhalt durch das Strumpfnetz schütten, 10-mal sanft schütteln.\nVerteilt Rollen: Halten, Schütten, Zählen, Protokoll.\nFragt am Tisch: „Wer ist jetzt im Netz, der gar nicht gefangen werden sollte?“",
+    "kinder": "Schütten, schütteln, zählen: Alles bleibt im Netz.\nTragen ein und staunen: „Auch alle Jungfische und der Wal!“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Fangprotokoll"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Kisten, 20 Farfalle, 20 Linsen, Feinstrumpfstück"
+     }
+    ],
+    "kommentar": "Das feine Netz fängt alles und liefert den Ausgangswert für den Vergleich.",
+    "auftrag": [
+     "6 Minuten",
+     "Fischt mit Netz 1 und zählt den Fang.",
+     "Vierergruppe mit Rollen",
+     "Wer nicht weiterkommt, fragt die Nachbargruppe.",
+     "Fertig, wenn Spalte „Netz 1“ geprüft ist.",
+     "Zweites Kind zählt nach.",
+     "Fangprotokoll, Nummer 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt zuerst die großen Nudeln, legt sie in Zehnerreihen und trägt ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt Linsen und Tierkarten und sagt, wie viel Beifang im Netz ist."
+     }
+    ]
+   },
+   {
+    "phase": "Netz 2 und 3: Wir tüfteln",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt das Obstnetz: „Netz 2 hat größere Löcher. Was, glaubt ihr, schlüpft durch?“ Lässt erst vermuten, dann fischen.\nDanach: „Der Wal und der Vogel sind noch drin. Verändert genau eine Sache.“\nErlaubt: ein Fluchtfenster in das zweite Obstnetz schneiden oder einige Maschen vergrößern.\nSchneidet nur mit runder Schere und unter Aufsicht.\nFragt: „Wen habt ihr gerettet, wen verloren?“",
+    "kinder": "Vermuten, fischen mit Netz 2: Linsen fallen durch, Nudeln bleiben.\nPlanen Netz 3, schneiden ein Fenster, fischen erneut.\nMerken: „Durch das große Fenster rutschen auch Speisefische.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Fangprotokoll"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Obstnetze mit Löchern von etwa 1 cm, runde Schere, 2 Wäscheklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Ein verändertes Merkmal je Versuch macht die Wirkung deutlich. Der Verlust an Speisefischen ist kein Fehler, sondern der Zielkonflikt.",
+    "auftrag": [
+     "12 Minuten",
+     "Rettet mit einer Änderung möglichst viele, die niemand will.",
+     "Vierergruppe mit Rollen",
+     "Zwei Vorschläge an der Tafel: Fenster oder größere Maschen",
+     "Fertig, wenn Netz 3 gezählt und gezeichnet ist.",
+     "Vergleich mit Netz 2",
+     "Fangprotokoll, Nummern 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt zwischen zwei Vorschlägen und zählt, wen das Netz rettet."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Fischen voraus, was durchschlüpft, und erklärt Abweichungen."
+     }
+    ]
+   },
+   {
+    "phase": "Echte Netze: Wer gerät wo hinein?",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerinterview",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe die vier Netzkarten: „Welches Netz schleift am Boden? In welchem kann ein Schweinswal hängen bleiben?“\nSagt: „Der Schweinswal muss zum Luftholen auftauchen. Höchstens zehn Minuten bleibt er unten.“\nSammelt an der Tafel: passende Maschen, Fluchtfenster, Regeln. Nennt als Regel: Die EU legt fest, wie viel gefangen werden darf.",
+    "kinder": "Lesen je eine Karte, erzählen der Gruppe.\nOrdnen: Die Baumkurre schleift am Boden, im Stellnetz können Wale und Vögel hängen.\nSchreiben den Satz mit „aber“, schnelle Kinder die Regel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Netzkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Fangprotokoll"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst nach dem eigenen Tüfteln zeigen die echten Netze, dass es verschiedene Probleme und verschiedene Lösungen gibt.",
+    "auftrag": [
+     "6 Minuten",
+     "Findet heraus, welches Netz wen trifft.",
+     "Gruppe, jedes Kind eine Karte",
+     "Bild und Text auf der Karte",
+     "Fertig, wenn euer Satz mit „aber“ dasteht.",
+     "Ein Kind liest den Satz vor.",
+     "Fangprotokoll, Nummer 3 und Stern"
+    ]
+   },
+   {
+    "phase": "Reflexion: Kann ein Netz alles?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Kann ein Netz alle Tiere retten, die niemand will? Zeigt mit dem Daumen und sagt warum.“\nRuft zwei Kinder mit verschiedenen Antworten auf.\nZeigt 2 bis 3 leere, saubere Fischpackungen: „Von außen sieht man nicht, wie der Fisch gefangen wurde. Sucht das blaue Zeichen.“\nErklärt: „Das MSC-Siegel steht für Fisch aus überprüfter Fischerei. Die Bestände sollen dabei nicht überfischt werden.“\nSchließt: „Ein Netz kann nicht alles. Darum braucht es auch Regeln. Welche würdest du erfinden?“",
+    "kinder": "Zeigen Daumen, begründen mit ihrem Versuch: „Für den Wal hilft die Masche nicht.“\nSuchen das Siegel und vergleichen die Packungen.\nFragen: „Gilt das für jeden Fisch?“\nNennen eine Regel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 bis 3 leere, gereinigte Fischpackungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Antwort wird am eigenen Protokoll belegt. Das Siegel zeigt, wo Regeln im Alltag sichtbar werden, ohne dass über Einkäufe zu Hause gesprochen wird."
+   }
+  ],
+  "material": "Je Gruppe (6): 2 Kisten (Schuhkarton oder Wanne), 20 Farfalle, 20 Linsen, 3 Tierkarten, 1 Stück Feinstrumpf (Netz 1), 2 Obstnetze (Netz 2 und 3), 2 Wäscheklammern, 1 runde Schere, 4 Netzkarten\nJe Kind: Fangprotokoll\nLehrkraft: Teller, 3 Fotos, 2 bis 3 leere Fischpackungen (mindestens eine mit MSC-Siegel), Tafelbild",
+  "notizen": "Plan B\n– Keine Obstnetze: Nudeln und Linsen in Küchensieben mit verschieden großen Löchern trennen.\n– Zeit knapp: Siegelsuche auf den nächsten Tag legen.\nErwartete Ergebnisse\n– Netz 1: 20, 20, 3.\n– Netz 2: Linsen fallen durch, Farfalle und Tierkarten bleiben.\n– Netz 3: je nach Fenster entkommen Tiere und auch Speisefische.\nOrganisation und Sicherheit\n– Nichts in den Mund nehmen; Linsen vom Boden kehren (Rutschgefahr).\n– Allergien gegen Weizen oder Hülsenfrüchte vorher klären.\n– Fisch essen nicht bewerten.",
+  "sachanalyse": "Wie gefischt wird\n– Schwarmfische wie Makrelen und Heringe werden zum Beispiel mit Schleppnetzen ohne Bodenberührung gefangen; die Maschenweite ist an die Zielfische angepasst, so bleibt der Beifang gering [[gwf 27]]\n– Ringwaden umkreisen den Schwarm und werden unten zugezogen, der Meeresgrund wird in der Regel nicht berührt [[gwf 27]]\n– Die Nordseegarnele wird mit Schleppnetzen von Kuttern aus gefangen [[tpw 206]]\n– Seezungen werden mit schweren, den Meeresboden schädigenden Schleppnetzen gefangen [[tpw 150]]\nBeifang\n– Grundschleppnetze erfassen oft Kleintiere am Boden wie Krebse und Weichtiere; je nach Fangmethode auch zu kleine Fische [[gwf 23]]\n– In Stellnetzen kann es zu Beifängen von Schweinswalen und Seevögeln kommen [[gwf 23]]\n– Der Schweinswal bleibt nur bis zu zehn Minuten unter Wasser und muss zum Luftholen an die Oberfläche [[gwf 33]]\nWas dagegen getan wird\n– Fluchtfenster in selektiven Netzen verringern den Beifang bestimmter Arten oder zu kleiner Tiere [[gwf 23]]\n– Für Arten mit Fangbeschränkungen gilt in der EU die Pflicht zur Anlandung [[gwf 23]]\n– Die EU legt nach Untersuchungen der Bestände gesetzliche Höchstfangmengen fest [[gwf 15]]\n– Das blaue MSC-Siegel kennzeichnet Fisch aus überprüfter Fischerei, die die Bestände nicht überfischt [[gwf 25]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Fische und Garnelen im Meer leben und gegessen werden. Sie können bis 20 sicher zählen, in Vierergruppen mit Rollen arbeiten und eine einfache Tabelle ausfüllen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge bis 20 genau zählen und in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung äußern und am Versuch prüfen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Rolle übernehmen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Netz landet nur, was man fangen will."
+    },
+    {
+     "t": "Größere Löcher lösen das ganze Problem."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zehnerreihen und Satzanfang für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Stern-Aufgabe zur Fangregel",
+     "art": "diff"
+    },
+    {
+     "t": "Beifang und Maschenweite am Modell klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten je Gruppe vorher abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Je Gruppe 2 Obstnetze (Löcher etwa 1 cm) und ein Stück Feinstrumpf sammeln",
+    "tage": 7
+   },
+   {
+    "t": "Vorher ausprobieren: Linsen müssen durch das Obstnetz fallen, Farfalle und die Tierkarten müssen liegen bleiben",
+    "tage": 2
+   },
+   {
+    "t": "Kisten mit je 20 Farfalle, 20 Linsen und 3 Tierkarten füllen; Netzkarten und Protokolle drucken",
+    "tage": 1
+   },
+   {
+    "t": "Fischpackungen mit und ohne MSC-Siegel reinigen und bereitlegen",
+    "tage": 2
+   },
+   {
+    "t": "Allergien gegen Weizen und Hülsenfrüchte erfragen",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fotos für den Einstieg",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hering",
+      "r": "",
+      "bild": "bilder/sachunterricht/meer/hering.webp"
+     },
+     {
+      "v": "Nordseegarnele",
+      "r": "",
+      "bild": "bilder/sachunterricht/meer/nordseegarnele.webp"
+     },
+     {
+      "v": "Schweinswal",
+      "r": "",
+      "bild": "bilder/sachunterricht/meer/schweinswal.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tiere für die Meerkiste",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schweinswal",
+      "r": "",
+      "bild": "bilder/sachunterricht/meer/schweinswal.webp"
+     },
+     {
+      "v": "Seevogel (Basstölpel)",
+      "r": "",
+      "bild": "bilder/sachunterricht/meer/basstoelpel.webp"
+     },
+     {
+      "v": "Seestern",
+      "r": "",
+      "bild": "bilder/sachunterricht/meer/seestern.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Netzkarten: So wird gefischt",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schleppnetz im freien Wasser: Ein Schiff zieht ein Netz wie einen Trichter durch das Wasser. Es berührt den Boden nicht. So fängt man Schwärme wie Heringe.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 22 q12 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0'/><path d='M0 128 H200'/><path d='M150 14 h36 l-6 10 h-24 z'/><path d='M150 24 L110 56 M150 24 L112 92'/><path d='M110 56 Q70 62 26 74 Q70 86 112 92 Z'/><path d='M90 60 V89 M70 64 V85 M50 68 V80' stroke-width='1.5'/></svg>"
+     },
+     {
+      "v": "Stellnetz: Das Netz steht wie eine Wand im Wasser. Darin können sich auch Schweinswale und Seevögel verfangen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 22 q12 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0'/><path d='M0 128 H200'/><path d='M50 34 H150 V126 H50 Z'/><path d='M67 34 V126 M84 34 V126 M101 34 V126 M118 34 V126 M135 34 V126 M50 53 H150 M50 72 H150 M50 91 H150 M50 110 H150' stroke-width='1.2'/><path d='M50 34 V24 M100 34 V24 M150 34 V24'/></svg>"
+     },
+     {
+      "v": "Baumkurre: Das Netz wird über den Meeresboden gezogen. Es erfasst auch Krebse, Muscheln und andere Bodentiere.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 22 q12 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0'/><path d='M0 128 H200'/><path d='M150 14 h36 l-6 10 h-24 z'/><path d='M150 24 L104 108'/><path d='M104 104 V126' stroke-width='7'/><path d='M104 106 Q60 106 24 126 M42 124 L104 112 M62 126 L58 116 M82 126 L80 110'/></svg>"
+     },
+     {
+      "v": "Ringwade: Ein großes Netz umkreist den Schwarm und wird unten zugezogen. Den Boden berührt es meist nicht.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 22 q12 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0'/><path d='M0 128 H200'/><path d='M70 14 h36 l-6 10 h-24 z'/><ellipse cx='100' cy='34' rx='68' ry='10'/><path d='M32 34 Q36 112 84 116 Q100 100 116 116 Q164 112 168 34'/><path d='M55 40 Q62 100 90 108 M145 40 Q138 100 110 108 M100 44 V104' stroke-width='1.2'/><path d='M106 24 L100 108'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was zappelt noch im Netz?\n\nBeifang: Tiere im Netz, die niemand fangen wollte\n\nDas hilft:\n1. passende Maschen: Kleine schlüpfen durch\n2. Fluchtfenster: ein Ausgang im Netz\n3. Regeln: z. B. wie viel gefangen werden darf\n\nKein Netz hilft gegen alles.\nBlaues MSC-Siegel: Fisch aus überprüfter Fischerei"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eure eigene Fangregel",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Ihr seid die Fischereiaufsicht. Ihr dürft nur eine Regel aufstellen. Sie soll die Fischer weiter fischen lassen und die anderen Tiere schützen.“",
+   "kinder": "Beraten eine Regel, zum Beispiel: höchstens eine bestimmte Zahl Fische oder keine Stellnetze, wo Wale sind, und nennen, wen sie trifft.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Netzkarten"
+    },
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Die Reserve führt vom Netz zur Regel. Sie lohnt, wenn die Gruppen schneller tüfteln."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder kennen Fischstäbchen oder Krabben, manche waren am Meer und haben Kutter gesehen. Dass beim Fischen auch andere Tiere ins Netz geraten, ist den meisten neu.",
+   "zukunft": "Abwägen, wie man etwas aus der Natur nimmt, ohne sie zu zerstören, wird bei Wald, Acker und Wasser wiederkehren. Die Kinder üben, eine technische Verbesserung an ihren Folgen zu prüfen.",
+   "struktur": "Ein Netz unterscheidet nach Größe, nicht nach Art. Maschen und Fenster lassen Kleine oder manche Tiere heraus, aber nicht alle. Deshalb braucht es neben der Technik auch Regeln wie Fangmengen und geschützte Gebiete.",
+   "exemplar": "Am Netz zeigt sich ein Grundmuster der Nutzung: Was Menschen wollen und was sie dabei mitnehmen, lässt sich nicht ganz trennen. Lösungen helfen teilweise und haben Folgen.",
+   "zugang": "Die Kinder erleben den Fang mit den Händen: schütten, schütteln, zählen. Das Ergebnis, dass auch der Wal und die Jungfische hängen bleiben, fordert zum Umbauen heraus.",
+   "bildung": "Die Kinder erfahren, dass ihr Essen Folgen für Lebewesen hat und dass Menschen diese Folgen verändern können. Sie üben Mitverantwortung, ohne dass jemand sein Essen rechtfertigen muss.",
+   "reduktion": "Das Meer ist auf drei Tiersorten und eine Netzart im Modell verkürzt. Netzgröße, Wasserströmung und das Überleben zurückgeworfener Tiere bleiben weg. Ein echtes Netz verhält sich nicht wie ein Obstnetz; das Modell zeigt nur das Trennen nach Größe.",
+   "lernaufgabe": "„Baue euer Netz so um, dass weniger Tiere hineingeraten, die niemand will, und sage, was trotzdem nicht klappt.“ Die Aufgabe verlangt Vermuten, Verändern, Zählen und ein begründetes Urteil über die Grenzen.",
+   "methodik": "Zuerst der Versuch, dann die echten Netze: So haben die Kinder eine Vorstellung, bevor sie Fachwörter lesen. Nur eine Änderung je Versuch hält den Vergleich fair. Das Siegel kommt kurz am Ende, weil es kein Netz ersetzt.",
+   "diff": "Alle tüfteln und zählen. Basis: eine Tiersorte zählen, zwischen zwei Vorschlägen wählen, Satzanfang. Erweitert: alle Sorten, eigene Idee mit Vorhersage, Fangregel. Entschieden wird nach Netz 1: Wer beim Zählen stockt, legt in Zehnerreihen.",
+   "schwierig": "Die Gruppe schneidet ein riesiges Fenster: fragen, wie viele Speisefische noch bleiben. Kinder sagen „Fischen ist böse“: zurück zur Frage, wie man fischen kann. Modell und Wirklichkeit werden verwechselt: mit dem Finger auf Netzkarte und Obstnetz zeigen und vergleichen.",
+   "momente": "Beim Netz 3: Ändert die Gruppe nur eine Sache und kann sie sagen, welche? Beim Zählen: Vergleicht sie mit Netz 2? Beim Satz mit „aber“: Nennt sie ein Tier, das trotzdem im Netz bleibt?"
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Netzmodell in der Vierergruppe genau den Fang zählen und im Fangprotokoll festhalten.",
+   "Der Schüler kann durch Verändern von genau einer Sache planvoll das Modellnetz gegen Beifang verbessern.",
+   "Der Schüler kann mit Fangprotokoll und Netzkarten mit einem Beleg die Grenzen einer Änderung am Netz erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fangprotokoll",
+   "s": {
+    "titel": "Unser Fangprotokoll",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schüttet das Meer durch euer Netz und schüttelt 10-mal. Zählt, was im Netz bleibt.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Im Meer sind",
+       "Netz 1",
+       "Netz 2",
+       "Netz 3"
+      ],
+      [
+       "20 Speisefische (große Nudeln)",
+       "[20]",
+       "",
+       ""
+      ],
+      [
+       "20 Jungfische (Linsen)",
+       "[20]",
+       "",
+       ""
+      ],
+      [
+       "3 Tiere, die niemand will",
+       "[3]",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "72, 33, 33, 33",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was habt ihr an Netz 3 verändert? Zeichne es und schreibe ein Stichwort dazu.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 150' width='700' height='150' font-family='sans-serif'%3E%3Crect x='4' y='4' width='692' height='142' fill='white' stroke='black' stroke-width='3'/%3E%3C/svg%3E",
+     "ratio": 0.2143,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schreibe: „Mit unserem Netz sind … gerettet, aber …“",
+     "loesung": "Zum Beispiel: die Jungfische gerettet, aber der Schweinswal bleibt noch im Netz.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stern-Aufgabe: Warum rettet eine größere Masche den Schweinswal nicht? Schlage eine Regel vor.",
+     "loesung": "Zum Beispiel: Er ist viel größer als jedes Loch. Regel: Wo viele Schweinswale sind, stellt man keine Stellnetze auf.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

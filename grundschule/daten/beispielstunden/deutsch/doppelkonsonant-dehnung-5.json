@@ -1,0 +1,736 @@
+{
+ "thema": "deutsch/doppelkonsonant-dehnung",
+ "titel": "Zweimal h: Welches verrät sich und welches musst du dir merken?",
+ "kurz": "Mit der langen Form prüfen die Kinder, welches h beweisbar ist, und sammeln Merkwörter mit Dehnungs-h in Wortfamilien.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rechtschreibstrategien nutzen: das h mit der langen Form prüfen und Merkwörter unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Mitsprechwörter (alphabetische Strategie), Nachdenkwörter (morphematische und orthografische Strategie) und Merkwörter unterscheiden"
+   }
+  },
+  "grobziel2": "Wortfamilien bilden und daran die Schreibung mit h begründen",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Wortfamilien und Wortfelder bilden"
+   }
+  },
+  "kinderziel": "Ich finde heraus, welches h ich beweisen kann und welches ich mir merken muss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der langen Form und Silbenbögen",
+     "mass": "sicher",
+     "inhalt": "die Stelle des h in Wörtern",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei Karten mit gedruckter langer Form auf der Rückseite",
+     "erw": "auch bei Naht und Draht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Gegenbeispielen wie Schule und Name",
+     "mass": "begründet",
+     "inhalt": "die Faustregel zum Dehnungs-h",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "indem sie den Buchstaben nach dem h nennen",
+     "erw": "indem sie die Regel neu formulieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "richtig",
+     "inhalt": "verwandte Wörter mit h",
+     "op": "sammeln"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei verwandten Wörtern",
+     "erw": "mit drei Wörtern aus verschiedenen Wortarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "selbstständig",
+     "inhalt": "zwischen beweisbarem h und Merk-h",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei Wörtern mit Hilfe der Plakate",
+     "erw": "bei allen Wörtern ohne Hilfe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Buchstabe, der schweigt",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „die Kuh, die Uhr, er sieht, er fährt“ an die Tafel und unterstreicht jedes h farbig.\nSagt: „Sprecht die Wörter leise. Wo hört ihr das h?“\nWartet. Fragt: „Warum schreibt man es trotzdem?“ und notiert zwei bis drei Vermutungen an den Rand.\nSagt: „Am Ende wisst ihr, welches h ihr beweisen könnt und welches ihr euch merken müsst.“",
+    "kinder": "Sprechen die Wörter leise und horchen: „Ich höre gar kein h.“\nVermuten: „Das h macht das u lang.“, „Das muss man einfach wissen.“\nLesen die Vermutungen noch einmal mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den vier Wörtern"
+     }
+    ],
+    "kommentar": "Das Staunen über ein unhörbares Zeichen ist der Anlass. Die Vermutungen bleiben stehen und werden am Ende geprüft.",
+    "kommentarAp": "Jede Vermutung zählt. Niemand muss sofort richtig liegen."
+   },
+   {
+    "phase": "Forschen: Die lange Form zeigt mehr",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht an „er sieht“ vor: „Ich bilde die lange Form: wir se-hen.“ Zeichnet zwei Silbenbögen darunter und zeigt, dass das h die zweite Silbe beginnt.\nWiederholt mit „er fährt“: „wir fah-ren. Jetzt steht das h am Ende der ersten Silbe.“\nGibt jedem Paar die 16 Forscherkarten und zwei Tischschilder. Geht herum und fragt: „Lies die lange Form. Wo genau macht dein Mund die Pause?“",
+    "kinder": "Lesen die Karte, bilden mündlich die lange Form, ziehen mit dem Finger zwei Bögen.\nLegen die Karte zum passenden Schild.\nPrüfen mit der Rückseite und legen um, wenn nötig.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tischschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zusatzkarten Naht und Draht"
+     }
+    ],
+    "kommentar": "Die lange Form macht die Silbengrenze sichtbar. Dadurch wird aus einem Ratespiel eine Probe, die die Kinder selbst ausführen.",
+    "kommentarAp": "Zwei Köpfe, eine Karte: Ein Kind spricht, das andere legt. Nach jeder Karte wird getauscht.",
+    "auftrag": [
+     "12 Minuten",
+     "Bildet die lange Form, zieht Bögen und sortiert.",
+     "Zu zweit",
+     "Rückseite der Karte, Tafelbeispiel",
+     "Alle 16 Karten liegen bei einem Schild.",
+     "Umdrehen und Rückseite vergleichen",
+     "Forscherkarten nach der Stelle des h ordnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Darf die Karte zuerst umdrehen, liest die lange Form ab und sucht dann die Silbengrenze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bildet die lange Form zuerst selbst und dreht erst zur Kontrolle um. Danach untersucht es die Zusatzkarten Naht und Draht und erklärt sie mit nähen und drehen."
+     }
+    ]
+   },
+   {
+    "phase": "Muster suchen: Was steht nach dem Merk-h?",
+    "min": 7,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Schaut nur auf euren Merk-Stapel. Welcher Buchstabe folgt immer auf das h?“\nSammelt an der Tafel: l, m, n, r.\nTeilt die vier Gegenproben aus: „Schule, Name, Krone, Ton. Hier kommt auch l, m oder n. Wo ist das h?“\nSchreibt darunter: „Nur vor l, m, n, r kann ein Merk-h stehen. Es muss aber nicht.“",
+    "kinder": "Kreisen in Gedanken den Buchstaben nach dem h ein und vergleichen mit dem Nachbarn.\nNennen: „Nach dem h kommt r, n, l oder m.“\nPrüfen die Gegenproben: „Schule hat ein l, aber kein h.“\nLegen die vier Karten zum dritten Schild.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gegenprobe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Drittes Schild"
+     }
+    ],
+    "kommentar": "Die Gegenwörter verhindern den Fehlschluss, vor l, m, n, r komme stets ein h. Die Kinder lernen eine notwendige, keine hinreichende Bedingung kennen.",
+    "kommentarAp": "Wer die Ausnahme findet, wird als Detektiv gefeiert.",
+    "auftrag": [
+     "7 Minuten",
+     "Sucht den Buchstaben hinter dem h und prüft die Gegenproben.",
+     "Zu zweit, dann alle",
+     "Merk-Stapel und Tafel",
+     "Die Gegenproben liegen beim dritten Schild.",
+     "Gemeinsam an der Tafel",
+     "Regel für das Merk-h"
+    ]
+   },
+   {
+    "phase": "Wortfamilien auf zwei Plakaten",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt jeder Vierergruppe ein Grundwort zu: gehen, sehen, drehen, fahren, wohnen oder zählen.\nSagt: „Jedes Kind schreibt ein verwandtes Wort auf einen Streifen und markiert das h. Klebt sie auf das passende Plakat.“\nZeigt die Plakate „Beweisen“ und „Merken“ und hilft bei der Wahl: „Wie heißt euer Grundwort mit Silbenbögen?“",
+    "kinder": "Suchen zu viert verwandte Wörter, schreiben je eines auf einen Streifen, markieren das h und kleben.\nBegründen die Plakatwahl mit den Bögen: „ge-hen: Das h beginnt die zweite Silbe.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Plakate und erwartete Einträge"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Plakate, 24 Papierstreifen, Kleber"
+     }
+    ],
+    "kommentar": "In der Wortfamilie bleibt das h meist erhalten. So wird aus einem gemerkten Wort gleich eine Gruppe von gemerkten Wörtern.",
+    "kommentarAp": "Jedes Kind der Gruppe schreibt selbst einen Streifen. So hat jedes Kind einen sichtbaren Anteil.",
+    "auftrag": [
+     "6 Minuten",
+     "Sucht Verwandte, markiert das h und klebt.",
+     "In Vierergruppen",
+     "Grundwort und Wörterbuch",
+     "Vier Streifen kleben auf dem Plakat.",
+     "Kurzer Blick der Nachbargruppe",
+     "Wortfamilie zum Grundwort"
+    ]
+   },
+   {
+    "phase": "Sichern: Mein h-Blatt",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus und liest den Merkkasten vor: „So findet ihr es.“\nLässt Aufgabe 1 bearbeiten. Ruft danach auf: „er sieht, se-hen: Das h beginnt die zweite Silbe.“\nSagt: „Wer fertig ist, schreibt verwandte Wörter und prüft Tims Satz.“\nLegt für die Selbstkontrolle die Lösung an die Tafel.",
+    "kinder": "Schreiben die lange Form in Silben und kreuzen an.\nSchreiben verwandte Wörter zu fahren und wohnen.\nPrüfen Tims Satz mit Schule, Name und Krone und verbessern ihn.\nVergleichen mit der Lösung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Arten von h: hören oder merken?"
+     }
+    ],
+    "kommentar": "Jedes Kind wendet Probe und Merkwissen allein an. Die Aufgabe zu Tim verlangt, das Gegenbeispiel in einen Regelsatz zu übersetzen.",
+    "kommentarAp": "Drei Aufgaben mit wachsendem Anspruch geben jedem ein erreichbares Ziel.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibt lange Formen, kreuzt an und prüft Tims Satz.",
+     "Allein, dann Vergleich mit dem Nachbarn",
+     "Merkkasten, Plakate",
+     "Aufgabe 1 ist vollständig.",
+     "Lösungsblatt an der Tafel",
+     "Blatt „Zwei Arten von h“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet Aufgabe 1 und eine Wortfamilie aus Aufgabe 2, darf dazu auf die Plakate schauen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alle drei Aufgaben und schreibt die verbesserte Regel in einem Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Beweisen oder merken?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt wieder „Kuh, Uhr, sieht, fährt“: „Welches h könnt ihr jetzt beweisen?“\nFragt: „Stimmt die Vermutung: Das h macht den Selbstlaut lang?“ Zeigt auf die Wörter toben und lesen: lang, ganz ohne h.\nLässt jedes Kind mit dem Daumen zeigen: „Ich finde die lange Form sicher.“",
+    "kinder": "Sortieren die vier Wörter: Kuh und sieht sind beweisbar, Uhr und fährt muss man merken.\nPrüfen die Vermutung: „Toben ist auch lang und hat kein h.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den vier Wörtern"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Anfangswörter zeigt den Lernfortschritt. Toben und lesen widerlegen die Vorstellung, das h sei für die Länge nötig.",
+    "kommentarAp": "Die Daumenprobe zeigt ohne Beschämung, wer noch Übung braucht."
+   }
+  ],
+  "material": "Je Paar: Forscherkarten, Gegenproben, drei Tischschilder (12 Sätze drucken)\n2 große Plakate, 24 Papierstreifen, 6 dicke Stifte, Kleber\n6 Sätze Zusatzkarten Naht und Draht\n24 Arbeitsblätter, 1 Lösungsblatt\nWörterbücher",
+  "notizen": "Plan B\n– Zeit knapp: Plakate weglassen, die Wortfamilien auf dem Blatt genügen.\n– Karten fehlen: Wörter an die Tafel, Kinder schreiben sie in zwei Spalten ab.\nErwartete Ergebnisse\n– Beweisen: Kuh, sieht, geht, dreht, stehst, Schuh, früh, Zeh.\n– Merken: Uhr, fährt, Zahn, wohnt, fehlt, Sohle, nahm, zählt.\n– Ohne h: Schule, Name, Krone, Ton.\n– Nennen Kinder Sicht oder Gang: verwandt mit sehen und gehen, aber ohne h. Ehrlich sagen: Das h bleibt meistens, nicht immer.\nOrganisation\n– Karten vorher paarweise in Umschläge stecken, Gegenproben getrennt.",
+  "sachanalyse": "Zwei Sorten h\n– Das silbentrennende h wie in gehen und sehen trennt zwei Vokale in aufeinanderfolgenden Silben [[hgr 9]]\n– Es lässt sich anders als das Dehnungs-h über die Grundform erschließen, geht wegen ge-hen [[hgr 9]]\n– Es hat keinen Lautwert, sein Auftreten lässt sich sehr verlässlich bestimmen [[betzdroll20 54–55]]\n– Naht und Draht haben das h von nähen und drehen geerbt [[betzdroll20 62]]\nDas Dehnungs-h\n– Der Name Dehnungs-h ist etabliert, aber sachlich unzutreffend, denn das h dehnt nicht [[mueller10 46]]\n– Es steht nur vor l, m, n und r und dort ungefähr in der Hälfte der möglichen Fälle, wie Sohle gegenüber Schule zeigt [[mueller10 46]]\n– Nach Silbenanfängen mit sch, qu, t und p steht es nicht, etwa in Schule und Ton [[betzdroll20 62]]\n– Es gibt keine hinreichende Bedingung, deshalb werden solche Wörter als Merkwörter gelernt [[betzdroll20 62]]\n– In der Grundschule wird das Dehnungs-h, wie in fährt, als Ausnahme oder Merkwort behandelt [[hgr 9]]\nWortfamilien helfen\n– Steht das h einmal im Stamm, bleibt es auch bei Beugung und Ableitung, etwa befehlen, befahl, befohlen [[rdrreg]]\n– Bei rund 80 häufigen Wortbausteinen zeigt ein h die Länge an, das entspricht nur rund 12 Prozent der Wörter mit betontem langem Vokal [[naumann08 142]]",
+  "lernvoraussetzungen": "Die Kinder können Wörter in Silben gliedern und Silbenbögen ziehen. Sie bilden zu Nomen die Mehrzahl und zu Verben die Grundform und arbeiten zu zweit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Silbenbögen unter Wörter ziehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Grundform und Mehrzahl bilden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit und in Gruppen nach Rollen arbeiten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder denken, das h mache den Selbstlaut lang und man höre es."
+    },
+    {
+     "t": "Manche Kinder glauben, vor l, m, n, r stehe immer ein h."
+    },
+    {
+     "t": "Manche Kinder bilden die lange Form nicht und raten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Lange Form auf der Rückseite für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzkarten Naht und Draht für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Langsam sprechen und dabei die Silbengrenze klatschen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze vorher in Umschläge packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Forscherkarten, Gegenproben, Schilder und Zusatzkarten drucken, schneiden und in Umschläge packen",
+    "tage": 2
+   },
+   {
+    "t": "Zwei Plakate beschriften, Papierstreifen schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblätter kopieren und Lösungsblatt ausdrucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherkarten mit h und langer Form",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "die Kuh",
+      "r": "die Kü|he"
+     },
+     {
+      "v": "er sieht",
+      "r": "wir se|hen"
+     },
+     {
+      "v": "sie geht",
+      "r": "wir ge|hen"
+     },
+     {
+      "v": "er dreht",
+      "r": "wir dre|hen"
+     },
+     {
+      "v": "du stehst",
+      "r": "wir ste|hen"
+     },
+     {
+      "v": "der Schuh",
+      "r": "die Schu|he"
+     },
+     {
+      "v": "früh",
+      "r": "frü|her"
+     },
+     {
+      "v": "der Zeh",
+      "r": "die Ze|hen"
+     },
+     {
+      "v": "die Uhr",
+      "r": "die Uh|ren"
+     },
+     {
+      "v": "er fährt",
+      "r": "wir fah|ren"
+     },
+     {
+      "v": "der Zahn",
+      "r": "die Zäh|ne"
+     },
+     {
+      "v": "sie wohnt",
+      "r": "wir woh|nen"
+     },
+     {
+      "v": "es fehlt",
+      "r": "wir feh|len"
+     },
+     {
+      "v": "die Sohle",
+      "r": "die Soh|len"
+     },
+     {
+      "v": "er nahm",
+      "r": "wir nah|men"
+     },
+     {
+      "v": "sie zählt",
+      "r": "wir zäh|len"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gegenprobe ohne h",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "die Schule",
+      "r": "die Schu|len"
+     },
+     {
+      "v": "der Name",
+      "r": "die Na|men"
+     },
+     {
+      "v": "die Krone",
+      "r": "die Kro|nen"
+     },
+     {
+      "v": "der Ton",
+      "r": "die Tö|ne"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tischschilder zum Sortieren",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "h beginnt die 2. Silbe: beweisen"
+     },
+     {
+      "v": "h endet die 1. Silbe: merken"
+     },
+     {
+      "v": "langer Selbstlaut ohne h"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zusatzkarten Naht und Draht",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "die Naht",
+      "r": "nä|hen"
+     },
+     {
+      "v": "der Draht",
+      "r": "dre|hen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Plakate und erwartete Einträge",
+    "art": "text",
+    "text": "PLAKAT 1: BEWEISEN (lange Form zeigt das h)\ngehen: er geht, du gehst, der Gehweg, ausgehen\nsehen: er sieht, du siehst, der Fernseher\ndrehen: er dreht, die Drehung, umdrehen\n\nPLAKAT 2: MERKEN (Dehnungs-h)\nfahren: er fährt, die Fahrt, das Fahrrad, das Fahrzeug\nwohnen: sie wohnt, die Wohnung, das Wohnzimmer\nzählen: er zählt, die Zahl, bezahlen\n\nOben auf jedes Plakat kommt ein großer Silbenbogen mit dem Beispiel: ge|hen und fah|ren."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mal oder Mahl?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Schreibt Paare an die Tafel: das Mal und das Mahl, die Uhr und der Ur, mehr und das Meer. Sagt: „Sie klingen gleich. Malt zu einem Paar je ein kleines Bild und erklärt den Unterschied.“\nErklärt bei Bedarf: „Das Mahl ist ein Essen. Der Ur war ein großes wildes Rind.“",
+   "kinder": "Wählen ein Paar, malen und schreiben je einen kurzen Satz, zum Beispiel: „Zum ersten Mal gab es ein großes Mahl.“\nLesen den Satz dem Nachbarn vor.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel, Heft"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die früh fertig sind. Die Paare zeigen, wozu das h beim Lesen gut sein kann: Es hält gleich klingende Wörter auseinander."
+  },
+  "dida": {
+   "exemplar": "Kuh und Uhr klingen beide mit langem Selbstlaut und haben ein stummes h, folgen aber zwei ganz verschiedenen Ordnungen. An diesem Paar lernen die Kinder, bei einer Rechtschreibfrage zuerst zu klären, ob sie beweisbar ist oder gemerkt werden muss.",
+   "gegenwart": "Viertklässler schreiben täglich Wörter wie fahren, wohnen, sehen oder gehen in Geschichten und Nachrichten. Unsicher sind sie vor allem, wenn sie das h nicht hören.",
+   "zukunft": "Wer beweisbare und gemerkte Stellen trennt, übt später gezielt und schlägt bei Merkwörtern nach. Die Arbeit mit Wortfamilien trägt auch bei Vorsilben und Ableitungen in Klasse 5.",
+   "struktur": "Das silbentrennende h hängt an der Silbengrenze und lässt sich aus der langen Form erschließen. Das Dehnungs-h steht am Ende der ersten Silbe, nur vor l, m, n, r und auch dort nicht immer. Beide bleiben meist in der Wortfamilie erhalten.",
+   "zugang": "Ein Buchstabe, den man nicht hört, widerspricht der Erfahrung vom Mitsprechen. Silbenbögen unter der langen Form machen sichtbar, was das Ohr nicht zeigt. Die Gegenwörter Schule und Name bringen die vorschnelle Regel ins Wanken.",
+   "reduktion": "Ausgewählt sind häufige Wörter mit klarer langer Form. Doppelvokale, ih und ieh sowie seltene Ausnahmen fehlen. „Das h bleibt in der Familie“ wird als Regel mit „meist“ gegeben, weil etwa Sicht zu sehen ohne h geschrieben wird.",
+   "methodik": "Erst die eigene Probe an Karten, dann die Gegenbeispiele, dann die Familien. So entsteht die Einschränkung aus Befunden der Kinder. Ein Lückentext würde das Raten nur verschleiern, die Karten zwingen zur Silbengrenze.",
+   "diff": "Alle sortieren dieselben 16 Karten. Basis darf zuerst auf die Rückseite schauen und sucht dort die Grenze. Erweitert bildet selbst und bekommt Naht und Draht. Wer in Phase zwei drei Karten sicher begründet, darf ohne Umdrehen weitermachen.",
+   "schwierig": "Kinder trennen fah-ren als fa-hren: Das Wort wird gemeinsam in Silben gesprochen und geschwungen, das h endet die erste Silbe. Bei „er nahm“ fehlt die Verbindung zu nehmen: Die Karte zeigt „wir nah-men“. Manche halten sich an das Lautieren und suchen ein hörbares h: Dann hilft der Vergleich mit Haus, wo das h hörbar ist."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der langen Form und Silbenbögen sicher die Stelle des h in Wörtern bestimmen.",
+   "Die Schülerinnen und Schüler können an Gegenbeispielen wie Schule und Name begründet die Faustregel zum Dehnungs-h prüfen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe richtig verwandte Wörter mit h sammeln.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt selbstständig zwischen beweisbarem h und Merk-h unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zwei Arten von h: hören oder merken?",
+   "s": {
+    "titel": "Hörst du das h beim Trennen?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So findest du es",
+     "text": "Bilde die **lange Form** und trenne sie in Silben.\nBeginnt die 2. Silbe mit h? Dann verrät die lange Form das h.\nEndet die 1. Silbe mit h? Dann musst du dir das Wort merken.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wo steht das h? Schreibe die lange Form in Silben und kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "lange Form in Silben",
+       "h beginnt die 2. Silbe",
+       "h endet die 1. Silbe"
+      ],
+      [
+       "er sieht",
+       "se-hen",
+       "☒",
+       "☐"
+      ],
+      [
+       "es fehlt",
+       "[feh-len]",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "er dreht",
+       "[dre-hen]",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "er zählt",
+       "[zäh-len]",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "du gehst",
+       "[ge-hen]",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 11,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "34, 0, 36, 36",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "In der Wortfamilie bleibt das h meist erhalten. Schreibe zu jedem Wort drei verwandte Wörter.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "drei verwandte Wörter"
+      ],
+      [
+       "fahren",
+       "[du fährst, die Fahrt, das Fahrrad]"
+      ],
+      [
+       "wohnen",
+       "[die Wohnung, bewohnen, das Wohnzimmer]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "34, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tim sagt: „Vor **l, m, n** und **r** steht nach langem Selbstlaut immer ein h.“ Prüfe mit **Schule, Name** und **Krone**. Schreibe eine bessere Regel.",
+     "loesung": "Das stimmt nicht: Schule, Name und Krone haben kein h. Besser: Ein Dehnungs-h steht nur vor l, m, n und r, aber nicht immer.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

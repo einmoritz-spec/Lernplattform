@@ -1,0 +1,966 @@
+{
+ "thema": "deutsch/szenisches-spiel",
+ "titel": "Wo steht denn, was wir sagen? Aus der Geschichte wird ein Stück",
+ "kurz": "Aus vier Erzählsätzen über Nele entsteht ein eigenes Stück mit Rede und Regie, das eine fremde Gruppe ohne Erklärung spielt und das danach verbessert wird.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine kurze Erzählung in ein spielbares Stück umsetzen und mit Stimme, Gestik und Mimik wirksam darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "Texte szenisch umsetzen und mit Hilfe von Gestik und Mimik wirksam gestalten (z. B. bei Lesungen und Aufführungen mitwirken)"
+   }
+  },
+  "grobziel2": "Rückmeldungen aus der Spielprobe nutzen, um den eigenen Spieltext verständlicher zu machen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Feedback von anderen zur Überarbeitung ihrer Texte nutzen"
+   }
+  },
+  "kinderziel": "Heute machen wir aus einer Geschichte ein Stück, das andere ohne Erklärung spielen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer kurzen Erzählung",
+     "mass": "begründet",
+     "inhalt": "die Sätze nach Sichtbarem, Hörbarem und reinem Erzählerwissen",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Beispiel pro Satz",
+     "erw": "mit einer Erklärung zum schwersten Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Weiterschreiben eines Dialogs",
+     "mass": "passend",
+     "inhalt": "Redezeilen mit Regieanweisungen",
+     "op": "verfassen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Regiewörtern als Hilfe",
+     "erw": "mit einem Gegensatz zwischen Rede und Gefühl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "planvoll",
+     "inhalt": "ein Stück ohne Erzählertext",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "als halb fertiges Stück zum Ergänzen",
+     "erw": "mit Monolog und Angst ohne das Wort Angst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Tauschprobe",
+     "mass": "gezielt",
+     "inhalt": "die Stellen, an denen die Spielenden gestockt haben,",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "an einer Stelle",
+     "erw": "auch durch einen Monolog"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Spielen des Angst-Moments",
+     "mass": "erkennbar",
+     "inhalt": "Neles versteckte Angst mit Stimme, Blick und Bewegung",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Zeile und Blick zum Publikum",
+     "erw": "mit stummen Zeichen zwischen den Sätzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Spielt das mal!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Geschichte von Nele einmal vor.\nBittet zwei freiwillige Kinder nach vorn: „Spielt das bitte sofort. Nur was in der Geschichte steht.“\nRuft nach etwa einer Minute „Stopp!“ und fragt die Spielenden: „Was hat euch gefehlt?“\nSagt: „Heute macht ihr aus dieser Geschichte ein Stück, das eine andere Gruppe ohne Erklärung spielen kann.“",
+    "kinder": "Hören zu.\nZwei Kinder versuchen zu spielen und stocken: „Was soll ich sagen?“\nDie anderen beobachten und sagen: „Man weiß nicht, dass das Plakat fehlt.“\nNennen das Ziel mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Geschichte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Stuhl, 1 Schultasche"
+     }
+    ],
+    "kommentar": "Der spontane Versuch macht das Problem spürbar, bevor es benannt wird: Ein Erzähltext gibt den Spielenden kaum Sätze.",
+    "kommentarAp": "Niemand muss gut spielen. Das Stocken ist gewollt und wird als Entdeckung gelobt."
+   },
+   {
+    "phase": "Verstehen: Wer weiß was?",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt das Blatt und drei Buntstifte: blau, grün, rot.\nSagt: „Unterstreicht blau, was man sehen kann, grün, was man hören kann. Kreist rot ein, was nur der Erzähler weiß.“\nFragt nach 5 Minuten: „Wie viele grüne Stellen habt ihr? Warum keine?“\nÜbersetzt mit der Klasse Satz 1: „Frau Berg ruft: Nele, du bist dran!“ Schreibt darunter: Regieanweisung, in Klammern, wird nicht mitgesprochen.",
+    "kinder": "Lesen die vier Sätze still und markieren allein.\nVergleichen mit dem Nachbarkind und streiten über „blass“.\nEntdecken: „Niemand sagt etwas. Fast alles weiß nur der Erzähler.“\nFüllen die Tabelle aus Aufgabe 1 aus: Ort, Figuren, Requisiten, Problem.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Aus der Geschichte wird eine Szene"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein blauer, grüner und roter Stift"
+     }
+    ],
+    "kommentar": "Die Farben zeigen, was auf der Bühne fehlt. Die Kinder finden selbst heraus, warum ein Stück Rede, Tun und Dinge braucht.",
+    "kommentarAp": "Erst allein, dann zu zweit. Uneinigkeit über eine Farbe ist ein guter Gesprächsanlass.",
+    "auftrag": [
+     "12 Minuten",
+     "Markiert, was man sehen, hören oder nur wissen kann. Füllt dann die Tabelle aus.",
+     "Erst allein, dann zu zweit",
+     "Die Geschichte auf dem Blatt, Nachbarkind",
+     "Fertig, wenn alle Sätze eine Farbe haben und die Tabelle voll ist.",
+     "Ein Paar erklärt seine Farbe bei Satz 4.",
+     "Blatt, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Markieren die vier Sätze und suchen zu jedem ein Beispiel, das man sehen oder hören kann."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären, warum Satz 4 am schwersten auf die Bühne kommt, und notieren zwei Möglichkeiten."
+     }
+    ]
+   },
+   {
+    "phase": "Dialog und Regie ausprobieren",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an der Tafel: Jonas (leise): „Du bist ganz blass. Was ist los?“\nSagt: „Schreibt den Dialog weiter, mindestens vier Sätze. Bei zwei Sätzen steht eine Regieanweisung.“\nGeht herum und lässt Paare eine Zeile laut sprechen, so wie die Klammer es verlangt.",
+    "kinder": "Schreiben zu zweit vier Redesätze.\nSetzen bei zwei Sätzen eine Regieanweisung davor.\nLesen einander mit passender Stimme vor und ändern, was nicht klingt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Aufgabe 2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regiewörter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Im kleinen Rahmen wird die neue Form geübt, bevor die Gruppe ein ganzes Stück schreibt. Lautes Lesen zeigt, ob die Klammer passt.",
+    "kommentarAp": "Zu zweit traut sich jeder, laut zu lesen. Regiewörter liegen als Hilfe bereit.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibt den Dialog weiter: mindestens vier Sätze, zwei mit Regieanweisung.",
+     "Zu zweit",
+     "Tafelbild, Regiewörter, Lehrkraft",
+     "Fertig, wenn vier Sätze und zwei Klammern da sind.",
+     "Ihr lest einander laut vor und prüft: Passt die Stimme zur Klammer?",
+     "Blatt, Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben mit den Regiewörtern zwei Redesätze und eine Klammer."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lassen Nele etwas anderes sagen, als sie fühlt, und zeigen es in der Klammer."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Alles gut!",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Sagt: „Steht auf. Alle sagen Alles gut! So, als wärt ihr stolz.“\nWechselt: „Jetzt so, als hättet ihr Sorge. Jetzt so, als wärt ihr wütend.“\nFragt kurz: „Was habt ihr mit Schultern und Augen gemacht?“",
+    "kinder": "Sprechen den Satz im Chor mit Körper und Stimme.\nNennen Zeichen: „Ich habe weggeschaut.“",
+    "medien": [],
+    "kommentar": "Derselbe Satz klingt je nach Haltung anders. Das bereitet vor, Neles Angst ohne das Wort zu zeigen.",
+    "kommentarAp": "Alle gleichzeitig, niemand steht allein im Blick."
+   },
+   {
+    "phase": "Schreibwerkstatt: Unsere Szene",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet sechs Vierergruppen aus je zwei Paaren. Gibt jeder ein Szenenblatt, Basisgruppen das Blatt zum Ergänzen.\nSagt: „Legt eure Zeilen aus Aufgabe 2 nebeneinander, wählt die besten aus und schreibt 8 bis 12 Zeilen. Kein Erzähler.“\nErinnert: „Die andere Gruppe darf euch nicht fragen. Alles muss auf dem Blatt stehen.“\nFragt an den Tischen: „Woher merkt man, dass das Plakat fehlt? Woher, dass Nele Angst hat?“",
+    "kinder": "Lesen sich ihre Dialoge vor und wählen aus.\nEin Kind schreibt, die anderen sprechen die Zeilen mit.\nErgänzen Klammern und Requisiten.\nPrüfen mit dem Blatt: Gibt es eine Zeile ohne Sprecher?",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Szenenblatt"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Szene zum Ergänzen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regiewörter"
+     }
+    ],
+    "kommentar": "Das Zusammenlegen zwingt zum Auswählen und Begründen. Der Hinweis auf die fremde Gruppe macht Genauigkeit nötig.",
+    "kommentarAp": "Jedes Paar bringt eigene Sätze mit, so hat niemand nichts beizutragen. Schreiben darf wechseln.",
+    "auftrag": [
+     "16 Minuten",
+     "Schreibt ein Stück aus 8 bis 12 Zeilen. Eine andere Gruppe spielt genau, was dasteht.",
+     "Vierergruppe aus zwei Paaren",
+     "Eure Dialoge, Regiewörter, Tafelbild",
+     "Fertig, wenn jede Zeile eine Figur hat und die Dinge notiert sind.",
+     "Lest das Stück einmal mit verteilten Rollen: Versteht man es ohne die Geschichte?",
+     "Szenenblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzen im halb fertigen Stück die Redezeilen und drei Regieanweisungen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeigen Neles Angst ohne das Wort Angst: durch Tun und durch einen kurzen Monolog."
+     }
+    ]
+   },
+   {
+    "phase": "Tauschprobe: Spielt, was dasteht",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Rollenspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Setzt Gruppe 1 mit 2, 3 mit 4, 5 mit 6 zusammen. Jede bekommt das Stück der anderen.\nSagt: „Spielt genau, was dasteht. Die Autorinnen und Autoren helfen nicht. Sie haben Stift und Zettel. Wenn ihr stockt, nennt das Regiekind die Zeilennummer und sie schreiben sie auf.“\nGibt nach 7 Minuten das Zeichen zum Wechsel.\nHört bei jedem Paar kurz mit und fragt: „Wo war nicht klar, was man tun soll?“",
+    "kinder": "Lesen das fremde Stück zuerst einmal gemeinsam.\nVerteilen die Rollenschilder und spielen, das Regiekind hält das Blatt.\nDie Autorengruppe schaut zu und schreibt die genannten Zeilennummern auf.\nWechseln nach 7 Minuten die Rollen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Szenenblätter im Tausch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppenpaar 1 Stuhl und 1 Schultasche, Stifte"
+     }
+    ],
+    "kommentar": "Erst die fremde Gruppe zeigt, was im Text fehlt. Die Autoren dürfen nicht erklären, so merken sie selbst, wo ihr Text unklar ist.",
+    "kommentarAp": "Die Regel „Stift statt Stimme“ schützt die Spielenden vor Kommentaren. Das Stocken liegt am Text, nicht an ihnen.",
+    "auftrag": [
+     "14 Minuten, 7 je Stück",
+     "Spielt das Stück der anderen Gruppe genau. Die Autoren notieren Stockstellen.",
+     "Zwei Gruppen zusammen",
+     "Rollenschilder, Regiekind",
+     "Fertig, wenn beide Stücke einmal gespielt sind.",
+     "Die Autoren nennen ihre Zeilennummern, die Spielenden sagen, was fehlte.",
+     "Fremdes Szenenblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielen eine Figur und lesen ihre Zeile vom Blatt ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Achten als Regiekind darauf, ob jede Klammer wirklich gespielt wird, und melden die Stellen."
+     }
+    ]
+   },
+   {
+    "phase": "Überarbeiten und proben",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Rollenspiel"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Sagt: „Holt euer Stück zurück. Ändert nur die Stellen mit den notierten Nummern. Habt ihr keine, macht eine Klammer genauer.“\nZeigt Aufgabe 3 auf dem Blatt: „Was denkt Nele, wenn sie Alles gut sagt? Wer mag, macht daraus einen Monolog.“\nRuft nach 5 Minuten: „Jetzt proben. Das Regiekind gibt Tipps zu Stimme und Blick.“",
+    "kinder": "Streichen und ergänzen an den Stockstellen.\nFüllen Aufgabe 3 aus: Neles Gedanken.\nProben ihren Angst-Moment zweimal.\nDas Regiekind sagt: „Lauter. Schau zu uns.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Aufgabe 3"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Szenenblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenschilder"
+     }
+    ],
+    "kommentar": "Überarbeitet wird dort, wo ein Problem sichtbar war. Die Gedanken auf dem Blatt geben der Figur eine innere Seite, die man spielen kann.",
+    "kommentarAp": "Die Rückmeldung richtet sich an das Stück, die Regie lobt zuerst eine gute Stelle.",
+    "auftrag": [
+     "11 Minuten",
+     "Verbessert die Stockstellen und probt den Moment, in dem Nele ihre Angst versteckt.",
+     "Vierergruppe",
+     "Notierte Zeilennummern, Regiewörter, Regiekind",
+     "Fertig, wenn die Stellen geändert sind und ihr zweimal geprobt habt.",
+     "Das Regiekind nennt, was man jetzt sehen oder hören kann.",
+     "Szenenblatt und Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ändern eine Stockstelle und proben eine Zeile mit Blick zum Publikum."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fügen einen Monolog ein, in dem Nele sagt, was sie wirklich denkt, ohne das Wort Angst."
+     }
+    ]
+   },
+   {
+    "phase": "Aufführung: Sechsmal Nele",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Ruft die Gruppen nacheinander auf: Jede zeigt nur ihren Angst-Moment, etwa eine Minute.\nFragt nach jeder Gruppe: „Woran habt ihr gemerkt, dass Nele Angst hat?“",
+    "kinder": "Spielen ihren Moment.\nDie Zuschauenden nennen ein Zeichen: „Sie hat die Tasche zweimal aufgemacht.“\nVergleichen: Jede Nele versteckt die Angst anders.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Szenenblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Stuhl, 1 Schultasche"
+     }
+    ],
+    "kommentar": "Sechs Fassungen desselben Satzes zeigen, dass ein Text verschiedene richtige Spielweisen zulässt.",
+    "kommentarAp": "Gruppenauftritt statt Einzelauftritt. Wer nicht sprechen möchte, ist Regie oder reicht die Tasche."
+   },
+   {
+    "phase": "Reflexion: Was musste dazu?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt noch einmal die Geschichte und das Tafelbild: „Was ist aus Satz 4 geworden?“\nFragt: „Was musstet ihr hinzuerfinden, damit man spielen kann?“\nDaumenprobe: „Eine fremde Gruppe konnte unser Stück spielen.“",
+    "kinder": "Antworten: „Aus Angst wurde eine zitternde Hand und Alles gut.“\nNennen: Sätze, Klammern, eine Tasche.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Geschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Geschichte sichert den Kern: Was der Erzähler sagt, muss im Stück sichtbar oder hörbar werden.",
+    "kommentarAp": "Daumen statt Note, jede Einschätzung zählt."
+   }
+  ],
+  "material": "1 Stuhl und 1 Schultasche je Gruppenpaar (3), dazu 1 für vorn\nje Kind ein blauer, grüner und roter Buntstift\nBleistifte",
+  "notizen": "Plan B\n– Lautstärke beim Tauschen zu hoch: nur ein Gruppenpaar spielt, die anderen lesen mit verteilten Rollen am Platz.\n– Zeit knapp: Nur die Angst-Momente zeigen, das ganze Stück am nächsten Tag.\n\nErwartete Ergebnisse\n– Die vier Sätze sind fast ganz Erzählerwissen. Blass zu sein kann man aus der Ferne kaum sehen, hier sind beide Farben mit Begründung richtig.\n– Ein gutes Stück hat Sprecher vor jeder Zeile, Klammern zum Tun und keinen Erzählersatz.\n\nOrganisation\n– Flur oder zweiten Raum für ein Gruppenpaar nutzen, in Sicht- und Hörweite.\n– Kein Kind muss von eigener Angst erzählen.",
+  "lernvoraussetzungen": "Die Kinder können kurze Texte still lesen, Sätze mit wörtlicher Rede schreiben und in Gruppen Rollen verteilen. Wörtliche Rede und erste Rollenspiele sind bekannt. Regieanweisungen sind für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wörtliche Rede schreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen verteilen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "eine Figur mit der Stimme spielen",
+     "kb": "methode",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Theaterstück ist eine Geschichte, die jemand laut vorliest."
+    },
+    {
+     "t": "Gefühle muss die Figur aussprechen, damit man sie versteht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Halb fertiges Stück für Gruppen mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Monolog und stumme Zeichen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Dialog, Monolog, Regieanweisung und Requisit am Tafelbild zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielecken und Gruppenpaare vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Spielecken im Raum und im Flur festlegen, mit Nachbarklasse absprechen",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren: je Kind das Blatt mit der Geschichte, je Gruppe ein Szenenblatt, für Basisgruppen das Ergänzungsblatt",
+    "tage": 1
+   },
+   {
+    "t": "Rollenschilder und Regiewörter schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Gruppen aus je zwei Paaren zusammenstellen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die Geschichte (Vorlesetext)",
+    "art": "text",
+    "text": "Nele und das Plakat (erfunden)\n\n1  Gleich ist Nele mit ihrem Vortrag dran.\n2  Ihr Plakat liegt zu Hause.\n3  Jonas sieht, dass sie ganz blass ist.\n4  Nele will nicht zugeben, dass sie Angst hat."
+   },
+   {
+    "id": "k2",
+    "name": "Rollenschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nele"
+     },
+     {
+      "v": "Jonas"
+     },
+     {
+      "v": "Frau Berg"
+     },
+     {
+      "v": "Regie"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "So kann man es sagen (Regiewörter)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "leise"
+     },
+     {
+      "v": "schnell"
+     },
+     {
+      "v": "stockend"
+     },
+     {
+      "v": "mit fester Stimme"
+     },
+     {
+      "v": "schaut weg"
+     },
+     {
+      "v": "zittert"
+     },
+     {
+      "v": "zuckt die Schultern"
+     },
+     {
+      "v": "wühlt in der Tasche"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Aus der Geschichte wird ein Stück\n\nDer Erzähler sagt es. Das Publikum muss es sehen oder hören.\n\nDialog:            zwei oder mehr sprechen miteinander\nMonolog:           eine Figur spricht zu sich selbst\nRegieanweisung:    (in Klammern) wie man spricht, was man tut\nRequisit:          ein Ding, das man beim Spielen braucht\n\nNele (schaut weg): „Alles gut!“"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ohne Worte",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    5
+   ],
+   "lehrer": "Sagt: „Spielt euren Angst-Moment noch einmal ganz ohne Sprache.“\nLässt eine Nachbargruppe raten, was Nele verbirgt.",
+   "kinder": "Spielen stumm mit Gesicht und Händen.\nRaten und nennen ein Zeichen.",
+   "medien": [],
+   "kommentar": "Lohnt sich für Gruppen, die früh fertig sind. Ohne Worte zeigt sich, was der Körper allein erzählen kann. Das Ziel ist auch ohne diesen Schritt erreicht."
+  },
+  "dida": {
+   "exemplar": "An vier Sätzen über Nele wird gezeigt, was jeder Spieltext braucht: Wer spricht, was getan wird und welche Dinge da sind. Dasselbe Vorgehen trägt jedes Märchen und jede Geschichte, die auf die Bühne kommen soll.",
+   "gegenwart": "Die Kinder spielen Rollen in Pausen und Spielen und kennen die Sorge, vor anderen dranzukommen. Vorträge halten sie selbst. Dass man Angst oft versteckt, ist ihnen vertraut, ohne dass jemand von sich sprechen muss.",
+   "zukunft": "Wer weiß, wie Erzählung und Spieltext sich unterscheiden, liest später Dramen, Hörspiele und Drehbücher mit anderen Augen. Das Überarbeiten nach einer Probe ist ein Muster für jeden Text, den andere verstehen sollen.",
+   "struktur": "Der Erzähler kann alles sagen, auch Gedanken. Auf der Bühne gibt es nur Rede, Tun, Dinge und Geräusche. Was der Erzähler weiß, muss übersetzt werden, und ob das gelingt, zeigt erst eine fremde Gruppe.",
+   "zugang": "Der spontane Spielversuch scheitert sichtbar und wirft die Frage auf, was fehlt. Die Farben machen es im Text nachweisbar. Die eigene Szene gibt Anlass, die Lücke selbst zu schließen.",
+   "reduktion": "Ausgewählt sind Dialog, Monolog, Regieanweisung und Requisit. Kulisse, Akt, Beleuchtung und Kostüm bleiben weg. Ein Monolog ist hier eine kurze Selbstrede. Dass nur vier Sätze bearbeitet werden, hält die Stunde bei einer Szene, ohne die Sache zu verfälschen.",
+   "methodik": "Erst scheitern, dann untersuchen, dann schreiben: So wird die Form als Lösung erlebt. Die Tauschprobe ersetzt Lehrerkorrektur durch sichtbare Wirkung. Ein fertiges Stück nachzuspielen ließe die Übersetzungsarbeit aus.",
+   "diff": "Alle markieren, schreiben Dialog, spielen und überarbeiten. Basis: Regiewörter, halb fertiges Stück, eine Zeile mit Blick zum Publikum. Erweitert: Rede gegen Gefühl, Monolog, Angst ohne das Wort. Die Gruppenwahl richtet sich nach dem Blatt: Wer in Aufgabe 2 keine vier Sätze hat, bekommt das Ergänzungsblatt.",
+   "schwierig": "Ein Kind liest die Klammer mit vor: laut vormachen, dass die Klammer nur getan wird. Eine Gruppe schreibt Erzählersätze: fragen, wer das sagt. Beim Spielen wird gekichert: kurz stoppen, die Stockstelle ernst nehmen. Ein Kind will nicht spielen: Regie oder Requisit."
+  },
+  "sachanalyse": "Von der Geschichte zum Stück\n– Eine Figur kann in der Erzählerrede oder in Regieanweisungen beschrieben werden [[spin10 211]]\n– Eine Figur zeigt sich selbst durch Aussagen in Monologen und Dialogen [[spin10 211]]\n– Auch Aussagen und Reaktionen anderer Figuren zeigen, wie eine Figur ist [[spin10 211]]\n– Auf der Bühne wirken auch Requisiten, Körpersprache, Sprechweise, Geräusche und Stille [[spin10 211]]\nBegriffe des Theaters\n– Eine Szene ist ein kleiner Teilabschnitt eines Bühnenstücks [[dwdsszen]]\n– Ein Dialog ist ein Gespräch zwischen mindestens zwei Personen [[dwdsdial]]\n– Ein Monolog ist ein Selbstgespräch oder eine Rede an jemanden, besonders im Drama [[dwdsmono]]\n– Requisiten sind Gegenstände, die auf der Bühne gebraucht werden [[dwdsrequi]]\n– Regie ist die einheitliche künstlerische Gestaltung und Leitung eines Bühnenwerks [[dwdsregie]]\nSpielen und Lernen\n– Das darstellende Spiel zielt auf eine Aufführung vor Publikum [[spin10 230]]\n– Für Kinder mit wenig sprachlichem Selbstvertrauen werden Aufgaben im Team, zum Beispiel Theaterspiel, und selbst wählbare Hilfen empfohlen [[sks 57]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können in einer kurzen Erzählung begründet die Sätze nach Sichtbarem, Hörbarem und reinem Erzählerwissen ordnen.",
+   "Die Schülerinnen und Schüler können beim Weiterschreiben eines Dialogs passend Redezeilen mit Regieanweisungen verfassen.",
+   "Die Schülerinnen und Schüler können in der Gruppe planvoll ein Stück ohne Erzählertext gestalten.",
+   "Die Schülerinnen und Schüler können nach der Tauschprobe gezielt die Stellen, an denen die Spielenden gestockt haben, überarbeiten.",
+   "Die Schülerinnen und Schüler können beim Spielen des Angst-Moments erkennbar Neles versteckte Angst mit Stimme, Blick und Bewegung darstellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Aus der Geschichte wird eine Szene",
+   "s": {
+    "titel": "Aus der Geschichte wird eine Szene",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Die Geschichte",
+     "text": "(1) Gleich ist Nele mit ihrem Vortrag dran. (2) Ihr Plakat liegt zu Hause.\n(3) Jonas sieht, dass sie ganz blass ist. (4) Nele will nicht zugeben, dass sie Angst hat.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Was braucht eure Szene? Fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ort",
+       "Klassenraum"
+      ],
+      [
+       "Figuren",
+       "[Nele, Jonas]"
+      ],
+      [
+       "Requisiten",
+       "[Zum Beispiel: Stuhl, Schultasche]"
+      ],
+      [
+       "Problem",
+       "[Nele hat ihr Plakat vergessen.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe den Dialog weiter. Mindestens vier Sätze, bei zweien eine Regieanweisung in Klammern.\nJonas (leise): „Du bist ganz blass. Was ist los?“",
+     "loesung": "Zum Beispiel: Nele (schaut weg): „Nichts. Alles gut!“\nJonas: „Und wo ist dein Plakat?“\nNele (schluckt): „Zu Hause.“\nJonas: „Wir fragen Frau Berg, ob du es an der Tafel zeichnen darfst.“",
+     "niveau": 2,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nele sagt: „Alles gut!“ Was denkt sie wirklich? Schreibe ihre Gedanken. Wie spielst du Nele, damit das Publikum merkt, dass sie etwas verschweigt?",
+     "loesung": "Zum Beispiel: „Alle schauen mich an. Ohne Plakat blamiere ich mich.“ Ich sage „Alles gut!“ leise, schaue zu Boden und knete meine Hände.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Szenenblatt für die Gruppe",
+   "s": {
+    "titel": "Unser Szenenblatt",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Schreibt eure Szene: 8 bis 12 Zeilen. Kein Erzähler! Was man tut oder wie man spricht, steht in Klammern.",
+     "loesung": "Zum Beispiel: Nele (wühlt in der Tasche): „Wo ist es nur?“",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nr.",
+       "Wer?",
+       "(Was tut die Figur?) „Was sagt sie?“"
+      ],
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       ""
+      ],
+      [
+       "9",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "",
+       ""
+      ],
+      [
+       "11",
+       "",
+       ""
+      ],
+      [
+       "12",
+       "",
+       ""
+      ]
+     ],
+     "zl": 13,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "14,34,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Dinge braucht ihr?",
+     "loesung": "Zum Beispiel: Stuhl und Schultasche.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Szene zum Ergänzen (Basis)",
+   "s": {
+    "titel": "Szene zum Ergänzen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Ergänzt die Lücken. Nele sagt nie, dass sie Angst hat. In die Klammern kommt, wie man spricht oder was man tut.",
+     "loesung": "Zum Beispiel: 2 Nele (schluckt): „Ich komme gleich.“ 3 Jonas (leise) 4 „Nichts, alles gut.“ 5 „Wo ist denn dein Plakat?“ 7 Jonas (lächelt): „Wir fragen, ob du es an die Tafel malen darfst.“ 8 „Gut, ich versuche es.“",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nr.",
+       "Die Szene"
+      ],
+      [
+       "1",
+       "Frau Berg (ruft): „Nele, du bist als Nächste dran!“"
+      ],
+      [
+       "2",
+       "Nele (______________): „______________________“"
+      ],
+      [
+       "3",
+       "Jonas (______________): „Du bist ja ganz blass. Was ist los?“"
+      ],
+      [
+       "4",
+       "Nele (schaut auf den Boden): „______________________“"
+      ],
+      [
+       "5",
+       "Jonas: „______________________________________“"
+      ],
+      [
+       "6",
+       "Nele (wühlt in der Schultasche): „Oh nein, mein Plakat liegt zu Hause!“"
+      ],
+      [
+       "7",
+       "Jonas (______________): „______________________“"
+      ],
+      [
+       "8",
+       "Nele: „______________________________________“"
+      ]
+     ],
+     "zl": 9,
+     "sp": 2,
+     "kopf": true,
+     "zh": 20,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "14,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

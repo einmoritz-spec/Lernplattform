@@ -1,0 +1,790 @@
+{
+ "thema": "mathe/umfang-flaeche",
+ "titel": "Einmal ganz herum: Wie lang ist der Rand unseres Tisches?",
+ "kurz": "Die Kinder nehmen den Rand echter Dinge mit der Schnur ab, addieren Seiten und entdecken, dass ein kleineres Feld denselben Rand haben kann.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/laengen"
+ ],
+ "plan": {
+  "grobziel": "Den Umfang von Flächen durch Messen mit Schnur und Maßband bestimmen und vom Flächeninhalt unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "von ebenen Figuren und Körpern den Umfang, Flächeninhalt sowie das Volumen bestimmen (z. B. Flächeninhalt mit Einheitsflächen, Rauminhalt von Würfeln und Quadern mit Einheitswürfeln, den Umfang von Flächen durch Messen) und miteinander vergleichen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie lang der Rand von Dingen ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einer nicht dehnbaren Schnur",
+     "mass": "genau anliegend",
+     "inhalt": "den Rand eines Gegenstands abnehmen und die Schnurlänge in Zentimetern",
+     "op": "messen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei rechteckigen Dingen, mit ganzen Zentimetern",
+     "erw": "auch bei der runden Öffnung und der Blattform"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Messen aller Seiten eines Rechtecks",
+     "mass": "vollständig und richtig",
+     "inhalt": "den Umfang als Summe",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vier einzeln notierten Seitenlängen",
+     "erw": "und dabei mit der Schnurlänge vergleichen und eine Abweichung erklären"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zusammentragen der Messwerte",
+     "mass": "mit den Wörtern „Rand“ und „Länge“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was der Umfang ist"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "am Gegenstand, indem die Schnur gezeigt wird",
+     "erw": "auch, warum vier Gruppen nicht genau dieselbe Zahl messen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Figuren im Kästchengitter und an Alltagsaufgaben",
+     "mass": "richtig",
+     "inhalt": "zwischen dem Umfang und der Fläche",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nachfahren des Randes mit dem Finger",
+     "erw": "an zwei selbst gezeichneten Rechtecken mit gleich langem Rand"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Welches Buch hat den längeren Rand?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt ein langes schmales und ein fast quadratisches Buch in die Mitte und fährt mit dem Finger langsam um jedes herum.\nFragt: „Eine Ameise läuft einmal ganz außen herum. Bei welchem Buch läuft sie weiter?“\nLässt jedes Kind mit der Hand auf eines der Bücher zeigen und hält die Stimmen als Striche fest.\nFragt: „Wie können wir das herausfinden, ohne die Ameise?“\nNennt das Ziel: „Heute messen wir, wie lang der Rand ist. Er heißt Umfang.“",
+    "kinder": "Schauen und zeigen beim Herumfahren mit.\nSchätzen: „Das lange, weil es so lang ist.“ „Das dicke, weil es so breit ist.“\nSchlagen vor: „Mit dem Lineal jede Seite.“ „Eine Schnur drumherum.“\nSprechen das Wort Umfang nach und fahren dabei mit dem Finger in der Luft ein Rechteck ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 langes schmales Buch, 1 fast quadratisches Buch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwei Formen mit ähnlich langem Rand lassen sich mit dem Auge nicht sicher vergleichen. Dadurch wird Messen nötig, und die Geste mit dem Finger trennt den Rand schon von der Fläche."
+   },
+   {
+    "phase": "Zwei Wege: Schnur und Seiten",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die Schnur genau einmal außen um das schmale Buch, hält die Stelle, an der sie sich trifft, mit zwei Klammern fest.\nStreckt die Schnur gerade neben das Maßband am Boden. Ein Kind liest ab: „Vom ersten bis zum zweiten Zeichen.“\nFragt: „Wir haben die Schnur gestreckt. Ist sie nun länger oder kürzer als am Buch?“\nMisst die vier Seiten mit einem Kind nacheinander und schreibt: 12 + 32 + 12 + 32 = 88 cm.\nKlärt die Regel: Maßband bei 0 anlegen. Lässt dann jedes Paar am Platz ein eigenes Buch auf beide Arten messen.",
+    "kinder": "Zählen mit, wo die Schnur anfängt und endet.\nLesen die Zahl am Maßband ab.\nAntworten: „Gleich lang, nur gerade. Die Schnur hat sich nur gebogen.“\nRechnen die Summe halblaut mit.\nGehen an ihren Platz, messen zu zweit ein eigenes Buch mit Schnur und Seiten und vergleichen beide Zahlen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Bücher"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Schnur mit 2 Wäscheklammern, 1 Maßband; je Paar 1 Schnur, 2 Klammern, 1 Maßband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Beide Wege stehen nebeneinander und ergeben fast dieselbe Zahl. So sehen die Kinder: Der Umfang ist eine Länge, ob man ihn mit der Schnur gerade zieht oder die Seiten addiert."
+   },
+   {
+    "phase": "Messwerkstatt an sechs Stationen",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die sechs Stationen A bis F und den Plan: Jede Gruppe besucht vier, Wechsel nach 6 Minuten.\nSagt: „Erst schätzen, dann messen. Die Schnur darf nicht gedehnt und nicht durch die Luft gespannt werden.“\nFragt an den Stationen: „Wo beginnt dein Rand, wo endet er?“ „Welcher Weg geht hier, welcher nicht?“\nRuft die Wechsel mit dem Timer aus. Jede Gruppe schreibt ihre Zahl vor dem Gehen auf den Messwertzettel der Station.",
+    "kinder": "Schätzen und schreiben die Zahl zuerst ins Protokoll.\nLegen die Schnur um den Gegenstand, klammern das Ende, strecken sie am Maßband.\nMessen bei Rechtecken auch die vier Seiten und addieren.\nTragen ihre Zahl auf dem Stationszettel ein: „Gruppe 2: 358 cm.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationsschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Stationsgegenstände, Schnüre mit Klammern, Maßbänder"
+     },
+     {
+      "typ": "frei",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vier verschiedene Dinge, darunter ein rundes und eine unregelmäßige Form, zeigen: Die Schnur geht immer, das Addieren nur bei geraden Seiten. Schätzen vor dem Messen baut Stützpunkte für Längen auf.",
+    "auftrag": [
+     "28 Minuten, je Station 6",
+     "Miss den Rand an vier Stationen.",
+     "Vierergruppe: Schätzen, Schnur halten, Messen, Notieren wechseln",
+     "Stationskarte, Schnur mit Klammern, Maßband",
+     "Fertig, wenn vier Zeilen im Protokoll ausgefüllt sind.",
+     "Schätzung und Messwert nebeneinander vergleichen",
+     "Messprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gruppen, die beim Buchmessen Hilfe brauchten, beginnen bei Station A oder B an rechteckigen Dingen. Sie messen mit Schnur und Maßband, notieren ganze Zentimeter und addieren die vier Seiten Schritt für Schritt. Danach schreiben sie eine Rechnung zu Aufgabe 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sichere Gruppen beginnen bei C bis F. Sie vergleichen an jedem Rechteck Schnurlänge und Summe und erklären den Unterschied in Aufgabe 3. An Station D messen sie auch, wie breit die Öffnung ist, und suchen, wie oft die Breite in den Rand passt."
+     }
+    ]
+   },
+   {
+    "phase": "Rand-Rangliste",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe den Messwertzettel ihrer Station. Sagt: „Lest die vier Zahlen. Einigt euch auf eine.“\nLegt das Plakat an die Tafel und lässt die Gruppen von der kleinsten zur größten Zahl ihre Station anheften.\nFragt: „Warum stehen bei derselben Station vier verschiedene Zahlen?“\nZeigt auf den runden Korb: „Hier gibt es keine Seiten. Was war der Umfang trotzdem?“",
+    "kinder": "Vergleichen die vier Werte, suchen einen Fehler, wenn einer weit abweicht.\nHeften Station, Zahl und Messweg an das Plakat.\nErklären: „Die Schnur lag nicht genau an.“ „Wir haben gerundet.“\nSagen: „Der Umfang ist die Länge vom Rand, auch wenn der Rand rund ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "A3-Plakat, Magnete, 6 Messwertzettel"
+     }
+    ],
+    "kommentar": "Die Rangliste zwingt zum Vergleichen von Längen über die Formen hinweg. Die Abweichungen machen sichtbar, dass Messen nie ganz genau ist, ohne dass eine Gruppe als falsch dasteht.",
+    "auftrag": [
+     "15 Minuten",
+     "Ordnet die sechs Dinge nach ihrem Umfang.",
+     "Gruppe für ihre Station, dann alle",
+     "Messwertzettel, Plakat",
+     "Fertig, wenn alle sechs Stationen der Größe nach hängen.",
+     "Zwei Gruppen prüfen eine Zahl nach, wenn Werte weit auseinanderliegen.",
+     "Rand-Rangliste"
+    ]
+   },
+   {
+    "phase": "Knobelei: Wird der Rand kürzer?",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus und sagt: „Jetzt zählen wir Kästchenlängen statt Zentimeter. Zuerst A bis C, dann die Frage von Tom, zum Schluss Figur F.“\nLässt bei Tom erst vermuten, dann den Rand mit dem Finger oder Stift nachfahren.\nFragt: „Was passiert mit der Zahl der Kästchen? Und mit der Zahl der Randstücke?“\nGibt Kindern, die fertig sind, Karopapier: „Zeichnet zwei Rechtecke mit 16 Randstücken. Wie viele Kästchen passen hinein?“",
+    "kinder": "Zählen Randstück für Randstück und machen jedes mit einem Strich sichtbar.\nVermuten bei Tom meist: „Kürzer, es fehlt ja was.“\nFahren nach: „Zwei Stücke fallen weg, zwei neue kommen dazu. 14 bleibt 14.“\nVergleichen mit dem Partnerkind und erklären sich die Randstücke.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Karopapier (nur Erweitert)"
+     }
+    ],
+    "kommentar": "Die Ecke zeigt den Kern am schärfsten: Die Fläche wird kleiner, der Rand bleibt gleich lang. Das widerspricht der Erwartung und macht Umfang und Fläche zu zwei verschiedenen Dingen.",
+    "auftrag": [
+     "17 Minuten",
+     "Bestimme den Umfang und prüfe Toms Satz.",
+     "Allein, dann zu zweit",
+     "Fingerweg am Rand, Kästchen",
+     "Fertig, wenn Aufgabe 2 mit einem Satz beantwortet ist.",
+     "Partnerkind zählt nach, Lösung am Pult",
+     "Knobelblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst A bis C und fährt bei D und E jedes Randstück mit dem Finger ab, zählt laut mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst alle Aufgaben. Zeichnet danach auf Karopapier zwei verschiedene Rechtecke mit 16 Kästchenlängen Rand, zählt die Kästchen innen und vergleicht: Gleicher Rand, gleich viel Platz?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Rand oder Fläche?",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar eine Karte: „Geht es um den Rand oder um die Fläche?“\nLässt die Karten in zwei Ringe legen und bei zwei Karten die Begründung nennen.\nKommt zu den Büchern zurück: „Wer hatte recht?“ und liest die gemessenen Zahlen vor.\nSchließt: „Sag deinem Partnerkind in einem Satz, was der Umfang ist.“",
+    "kinder": "Legen die Karte in den Ring „Rand“ oder „Fläche“.\nBegründen: „Die Leiste läuft außen herum, das ist der Rand.“\nVergleichen mit ihrer Vermutung vom Anfang.\nSagen: „Der Umfang ist, wie lang der Rand ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rand oder Fläche?"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Seile oder Reifen als Ringe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Entscheidung zwischen Rand und Fläche überträgt den Begriff auf Sachsituationen. Die Rückkehr zu den Büchern schließt die offene Frage mit einer Messung."
+   }
+  ],
+  "material": "2 Bücher (ein langes schmales, ein fast quadratisches)\nJe Paar 1 Schnur (1,50 m), 2 Wäscheklammern, 1 Maßband\n6 Stationen: Mathebuch, 1 Schülertisch, 1 Fußmatte, 1 runder Papierkorb, 1 Pappblatt (etwa 30 cm lang), 1 Bilderrahmen\nJe Station 1 nicht dehnbare Paketschnur (1,50 m, am Tisch und an der Fußmatte 5 m) und 2 Wäscheklammern, 1 Maßband (bei B und C ein Rollmaßband ab 5 m), 1 Messwertzettel A5\nDazu 1 Schnur, 2 Klammern, 1 Maßband zum Vormachen; Karopapier (nur Erweitert)\n1 A3-Plakat, Magnete, 2 Reifen oder Seile für die Sortierringe, Timer\nFür die Reserve: 2 Meterstäbe",
+  "notizen": "Plan B\n– Zu wenig Platz für Stationen: Jede Gruppe misst an ihrem Platz Buch, Tisch und Heft, Korb und Pappblatt gehen reihum.\n– Kinder kommen mit dem Addieren dreistelliger Zahlen nicht klar: Nur Schnurwert notieren, Summe an der Tafel gemeinsam rechnen.\nErwartete Ergebnisse\n– Beispielwerte: Buch 12 cm mal 32 cm = 88 cm; Tisch 130 cm mal 50 cm = 360 cm; Matte 60 cm mal 40 cm = 200 cm; Korb mit 30 cm Breite etwa 94 cm. Eigene Werte vorher messen.\n– Knobelblatt: A 14, B 12, C 12, D und E 14 Kästchenlängen; F ohne ein Randkästchen, das keine Ecke ist: 16.\n– Station D und E haben keine Seiten: In die Spalte „Seiten addiert“ kommt ein Strich.\nOrganisation\n– Gruppe 1 beginnt bei A, 2 bei B und so weiter, immer eine Station weiter, vier Runden.\n– Stationszettel bleiben liegen, die vierte Gruppe bringt ihn mit.",
+  "sachanalyse": "Rand und Fläche\n– Fläche und Randlinie sind geometrische Objekte, Flächeninhalt und Umfang dagegen Größen [[brgg 119]]\n– Flächeninhalt und Umfang sind Größen verschiedener Art und können deshalb nie dasselbe sein [[brgg 121]]\n– Wer den Umfang nur die äußere Begrenzung nennt, unterscheidet nicht zwischen der Randlinie und ihrer Länge [[brgg 121]]\n– Werden Flächeninhalt und Umfang gleich nur durch Zahlen angegeben, fällt es schwer, sie als verschiedene Größen mit Einheiten zu sehen [[brgg 122]]\nMessen\n– Vielfältiges Messen von Flächen und Randlinien gehört vor abstrakte Rechenverfahren [[brgg 119]]\n– Den Flächeninhalt ebener Figuren und deren Umfang zu bestimmen und zu vergleichen, ist ein Ziel des Unterrichts [[pkcwfl]]\n– Längen misst man durch Anlegen, etwa mit Meterstab oder Maßband [[krausach 8]]\nLänge bleibt Länge\n– Ein Faden behält seine Länge, auch wenn man ihn zu einem Knäuel formt [[pkepkmk]]\n– Jede Messung ist etwas ungenau, weil beim Ablesen auf die kleinste Einheit gerundet wird [[pkepkmk]]\n– Schätzen ist ein gedanklicher Vergleich mit bekannten Größen, kein Raten [[pkepkmk]]",
+  "lernvoraussetzungen": "Die Kinder kennen Zentimeter und Meter, haben Strecken mit dem Lineal oder Maßband gemessen und können zweistellige und einfache dreistellige Zahlen addieren. Umfang als Begriff ist neu oder nur gehört.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Strecke mit dem Maßband ab 0 messen und die Zahl ablesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "vier Längen bis in den Hunderterbereich addieren",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen und nacheinander übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine lange schmale Form hat den längeren Rand, weil sie länger aussieht."
+    },
+    {
+     "t": "Wird von einer Fläche etwas weggenommen, wird auch der Rand kürzer."
+    },
+    {
+     "t": "Umfang und Fläche sind dasselbe, weil man bei beiden eine Zahl bekommt.",
+     "b": [
+      "brgg",
+      "122"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zuerst rechteckige Dinge und ganze Zentimeter",
+     "art": "diff"
+    },
+    {
+     "t": "Breite und Rand des runden Korbs vergleichen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Rand, Umfang, Länge an der Tafel mit Geste",
+     "art": "sprache"
+    },
+    {
+     "t": "Schnüre, Klammern und Maßbänder pro Station bereitlegen",
+     "art": "material"
+    },
+    {
+     "t": "Stationsplan als Reihenfolge an die Tafel",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zwei Bücher mit fast gleich langem Rand und verschiedener Form aussuchen und selbst messen",
+    "tage": 2
+   },
+   {
+    "t": "Sechs Gegenstände sammeln, Pappblatt ausschneiden, alle Umfänge selbst messen",
+    "tage": 2
+   },
+   {
+    "t": "Nicht dehnbare Schnüre zuschneiden und mit einem Knoten am Anfang versehen",
+    "tage": 1
+   },
+   {
+    "t": "Knobelblatt und Messprotokoll kopieren, Schilder und Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Stationen im Raum aufbauen und Messwertzettel hinlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie lang ist der Rand?\n\nUmfang = die Länge des ganzen Randes\n\nWeg 1: Schnur außen herum, dann gerade strecken und messen\nWeg 2: alle Seiten messen und addieren\n12 + 32 + 12 + 32 = 88 cm\n\nBeim Messen: Maßband bei 0 anlegen, Schnur nicht dehnen."
+   },
+   {
+    "id": "k2",
+    "name": "Stationsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A Mathebuch\nRand mit Schnur und mit Seiten messen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Tischplatte\nRand mit Schnur und mit Seiten messen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Fußmatte\nRand mit Schnur und mit Seiten messen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Papierkorb\nRand der Öffnung. Welcher Weg geht?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Pappblatt\nRand einmal ganz herum. Welcher Weg geht?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F Bilderrahmen\nAußenrand mit Schnur und mit Seiten messen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rand oder Fläche?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ein Bilderrahmen bekommt eine Holzleiste außen herum.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Teppich soll den ganzen Boden im Zimmer bedecken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Um das Gemüsebeet kommt ein Zaun.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Wand im Flur wird ganz gestrichen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Tischdecke bekommt ringsum eine Borte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Auf die Scheibe kommt eine Folie, die alles bedeckt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Läufer rennt einmal um den Sportplatz.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Fliesen sollen den Boden im Bad bedecken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Band wird außen um die Geburtstagstorte gelegt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Rasen im Garten soll neu eingesät werden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine Kordel kommt ringsum an den Rand des Kissens.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das ganze Plakat wird mit Farbe ausgemalt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Girlande um den Klassenraum",
+   "min": 10,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Fragt: „Wir wollen eine Girlande ganz um den Raum hängen. Wie lang muss sie sein?“\nLässt eine lange und eine kurze Wand mit dem Meterstab messen und die Zahlen anschreiben.",
+   "kinder": "Messen eine lange und eine kurze Wand und runden auf ganze Meter.\nRechnen zum Beispiel: 8 + 6 + 8 + 6 = 28 Meter.\nÜberlegen: „Die Tür bekommt keine Girlande, dann ist sie kürzer.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Meterstäbe, Tafel"
+    }
+   ],
+   "kommentar": "Der Umfang wird zu einer großen Länge, die man nicht mehr mit der Schnur legt. Lohnt sich, wenn die Knobelei früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Drittklässler sehen Rahmen, Zäune, Borten und Spielfeldlinien und sprechen vom Rand, ohne ihn als Länge zu messen. Beim Basteln eines Rahmens oder beim Umlegen eines Beetes brauchen sie genau diese Länge.",
+   "zukunft": "Aus der Summe der vier Seiten wird später das Rechnen mit Länge und Breite. Die Erfahrung, dass Rand und Fläche unabhängig voneinander wachsen oder gleich bleiben, trägt das Arbeiten mit Flächeninhalten in Klasse 4.",
+   "struktur": "Der Umfang ist die Länge der Randlinie, die man sich aufgeschnitten und gerade gezogen denkt. Er setzt sich bei Rechtecken aus den Seiten zusammen. Er hängt von der Form ab, nicht allein von der Größe der Fläche.",
+   "exemplar": "Die sechs Dinge stehen für jede Randlänge im Alltag: Rechtecke, Rahmen, eine runde Öffnung und eine unregelmäßige Form. Wer an ihnen die beiden Wege nutzt, kann auch ein Beet oder einen Tisch ausmessen.",
+   "zugang": "Zwei Bücher mit fast gleich langem Rand lassen sich nicht sicher schätzen. Die Ameise, die außen herumläuft, gibt dem Rand ein Bild, und die gestreckte Schnur macht aus ihm eine Länge, die man sieht.",
+   "reduktion": "Gemessen wird in ganzen Zentimetern, die Länge wird gerundet. Formeln, Umrechnen in Meter und Millimeter und der Kreisumfang mit Zahl Pi bleiben weg; beim Korb genügt die Beobachtung, dass die Breite etwa dreimal in den Rand passt.",
+   "methodik": "Zuerst zwei Wege gemeinsam an den Büchern, dann die freie Arbeit an Stationen: So weiß jedes Kind, was zu tun ist, bevor die Gruppen getrennt arbeiten. Die Schnur kommt vor dem Addieren, weil sie auch dort geht, wo es keine Seiten gibt. Die Knobelei im Gitter schließt sich an, weil dort das Zählen der Randstücke und nicht das Messen im Vordergrund steht.",
+   "diff": "Alle messen, vergleichen und lösen die Frage nach Tom. Basisgruppen beginnen an den rechteckigen Dingen mit ganzen Zentimetern und fährt Randstücke mit dem Finger ab. Erweitert vergleicht Schnurlänge und Summe, erklärt den Unterschied und zeichnet zwei Rechtecke mit gleichem Rand. Die Lehrkraft teilt nach dem Büchermessen ein, wer am Maßband sicher abliest.",
+   "schwierig": "Kinder zählen die Kästchen im Inneren: den Finger am Rand entlangführen lassen. Die Schnur liegt neben dem Gegenstand oder hängt durch: nachlegen und mit der Hand andrücken. Die Kinder beginnen das Maßband bei 1: Die erste Zahl an der Nullmarke zeigen."
+  },
+  "ziele": [
+   "Der Schüler kann mit einer nicht dehnbaren Schnur genau anliegend den Rand eines Gegenstands abnehmen und die Schnurlänge in Zentimetern messen.",
+   "Der Schüler kann durch Messen aller Seiten eines Rechtecks vollständig und richtig den Umfang als Summe berechnen.",
+   "Der Schüler kann beim Zusammentragen der Messwerte mit den Wörtern „Rand“ und „Länge“ erklären, was der Umfang ist.",
+   "Der Schüler kann an Figuren im Kästchengitter und an Alltagsaufgaben richtig zwischen dem Umfang und der Fläche unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Messprotokoll: Einmal ganz herum",
+   "s": {
+    "titel": "Einmal ganz herum",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schätze zuerst, miss dann. Schreibe den Umfang in cm in die Tabelle.",
+     "loesung": "Die Werte hängen von den Gegenständen ab.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "geschätzt",
+       "mit Schnur",
+       "Seiten addiert"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 15,
+     "kh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe eine Rechnung für ein Rechteck auf: Seite + Seite + Seite + Seite.",
+     "loesung": "Zum Beispiel: 12 cm + 32 cm + 12 cm + 32 cm = 88 cm",
+     "niveau": 1,
+     "z": 4,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Oft ergeben Schnur und Summe nicht genau dieselbe Zahl. Woran kann das liegen?",
+     "loesung": "Die Schnur liegt nicht überall genau an, und beim Ablesen wird gerundet.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Knobelblatt: Wird der Rand kürzer?",
+   "s": {
+    "titel": "Wird der Rand kürzer?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Zähle die Kästchenlängen am Rand. Schreibe die Zahl auf den Strich.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 190' width='660' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3EA%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM174 30h36v36h-36zM174 66h36v36h-36z'/%3E%3Cpath d='M30 102h36M30 66v36M174 30h36M210 30v36M102 102h36M30 30h36M30 30v36M138 102h36M66 102h36M102 30h36M138 30h36M66 30h36M174 102h36M210 66v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='260' y='56' font-size='26' font-weight='bold'%3EB%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M290 30h36v36h-36zM290 66h36v36h-36zM290 102h36v36h-36zM326 102h36v36h-36zM362 102h36v36h-36z'/%3E%3Cpath d='M290 66v36M326 66v36M290 138h36M290 102v36M326 102h36M326 138h36M362 102h36M362 138h36M398 102v36M290 30h36M290 30v36M326 30v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M300 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='480' y='56' font-size='26' font-weight='bold'%3EC%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M510 66h36v36h-36zM546 30h36v36h-36zM546 66h36v36h-36zM546 102h36v36h-36zM582 66h36v36h-36z'/%3E%3Cpath d='M510 66h36M510 102h36M510 66v36M546 138h36M546 102v36M582 102v36M582 66h36M582 102h36M618 66v36M546 30h36M546 30v36M582 30v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M520 170h100' stroke='black' stroke-width='2'/%3E%3C/svg%3E",
+     "ratio": 0.2879,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 190' width='660' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3EA%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM174 30h36v36h-36zM174 66h36v36h-36z'/%3E%3Cpath d='M30 102h36M30 66v36M174 30h36M210 30v36M102 102h36M30 30h36M30 30v36M138 102h36M66 102h36M102 30h36M138 30h36M66 30h36M174 102h36M210 66v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='90' y='164' font-size='30' text-anchor='middle'%3E14%3C/text%3E%3Ctext x='260' y='56' font-size='26' font-weight='bold'%3EB%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M290 30h36v36h-36zM290 66h36v36h-36zM290 102h36v36h-36zM326 102h36v36h-36zM362 102h36v36h-36z'/%3E%3Cpath d='M290 66v36M326 66v36M290 138h36M290 102v36M326 102h36M326 138h36M362 102h36M362 138h36M398 102v36M290 30h36M290 30v36M326 30v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M300 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='350' y='164' font-size='30' text-anchor='middle'%3E12%3C/text%3E%3Ctext x='480' y='56' font-size='26' font-weight='bold'%3EC%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M510 66h36v36h-36zM546 30h36v36h-36zM546 66h36v36h-36zM546 102h36v36h-36zM582 66h36v36h-36z'/%3E%3Cpath d='M510 66h36M510 102h36M510 66v36M546 138h36M546 102v36M582 102v36M582 66h36M582 102h36M618 66v36M546 30h36M546 30v36M582 30v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M520 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='570' y='164' font-size='30' text-anchor='middle'%3E12%3C/text%3E%3C/svg%3E",
+       "ratio": 0.2879
+      }
+     ]
+    },
+    {
+     "anw": "In E fehlt ein Eckkästchen. Tom sagt: „Jetzt ist der Rand kürzer.“ Zähle beide und erkläre, ob Tom recht hat.",
+     "loesung": "Nein, beide Male 14.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 190' width='520' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3ED%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM30 102h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM66 102h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM102 102h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM138 102h36v36h-36z'/%3E%3Cpath d='M30 66v36M66 138h36M30 30h36M30 30v36M174 66v36M102 30h36M138 30h36M174 30v36M30 138h36M30 102v36M102 138h36M66 30h36M138 138h36M174 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='300' y='56' font-size='26' font-weight='bold'%3EE%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M330 30h36v36h-36zM330 66h36v36h-36zM330 102h36v36h-36zM366 30h36v36h-36zM366 66h36v36h-36zM366 102h36v36h-36zM402 30h36v36h-36zM402 66h36v36h-36zM402 102h36v36h-36zM438 66h36v36h-36zM438 102h36v36h-36z'/%3E%3Cpath d='M330 66v36M366 138h36M330 30h36M330 30v36M438 66h36M474 66v36M402 30h36M438 30v36M330 138h36M330 102v36M402 138h36M366 30h36M438 138h36M474 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Crect x='438' y='30' width='36' height='36' fill='none' stroke='black' stroke-width='2' stroke-dasharray='6 5'/%3E%3Cpath d='M340 170h100' stroke='black' stroke-width='2'/%3E%3C/svg%3E",
+     "ratio": 0.3654,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 190' width='520' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3ED%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM30 102h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM66 102h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM102 102h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM138 102h36v36h-36z'/%3E%3Cpath d='M30 66v36M66 138h36M30 30h36M30 30v36M174 66v36M102 30h36M138 30h36M174 30v36M30 138h36M30 102v36M102 138h36M66 30h36M138 138h36M174 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='90' y='164' font-size='30' text-anchor='middle'%3E14%3C/text%3E%3Ctext x='300' y='56' font-size='26' font-weight='bold'%3EE%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M330 30h36v36h-36zM330 66h36v36h-36zM330 102h36v36h-36zM366 30h36v36h-36zM366 66h36v36h-36zM366 102h36v36h-36zM402 30h36v36h-36zM402 66h36v36h-36zM402 102h36v36h-36zM438 66h36v36h-36zM438 102h36v36h-36z'/%3E%3Cpath d='M330 66v36M366 138h36M330 30h36M330 30v36M438 66h36M474 66v36M402 30h36M438 30v36M330 138h36M330 102v36M402 138h36M366 30h36M438 138h36M474 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Crect x='438' y='30' width='36' height='36' fill='none' stroke='black' stroke-width='2' stroke-dasharray='6 5'/%3E%3Cpath d='M340 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='390' y='164' font-size='30' text-anchor='middle'%3E14%3C/text%3E%3C/svg%3E",
+       "ratio": 0.3654
+      }
+     ]
+    },
+    {
+     "anw": "Streiche in F ein Kästchen am Rand durch, sodass der Rand länger wird. Schreibe die neue Zahl auf den Strich.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 190' width='220' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3EF%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM30 102h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM66 102h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM102 102h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM138 102h36v36h-36z'/%3E%3Cpath d='M30 66v36M66 138h36M30 30h36M30 30v36M174 66v36M102 30h36M138 30h36M174 30v36M30 138h36M30 102v36M102 138h36M66 30h36M138 138h36M174 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3C/svg%3E",
+     "ratio": 0.8636,
+     "breite": 28,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 190' width='220' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3EF%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM30 102h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM66 102h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM102 102h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM138 102h36v36h-36z'/%3E%3Cpath d='M30 66v36M66 138h36M30 30h36M30 30v36M174 66v36M102 30h36M138 30h36M174 30v36M30 138h36M30 102v36M102 138h36M66 30h36M138 138h36M174 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='90' y='164' font-size='30' text-anchor='middle'%3E16%3C/text%3E%3C/svg%3E",
+       "ratio": 0.8636
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

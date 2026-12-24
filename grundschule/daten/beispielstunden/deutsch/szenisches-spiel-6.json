@@ -1,0 +1,589 @@
+{
+ "thema": "deutsch/szenisches-spiel",
+ "titel": "Bis zur letzten Reihe, ohne zu schreien: Unsere Theaterstimme",
+ "kurz": "Die Kinder üben Atem und deutlichen Mund und prüfen in Hör-Bahnen, ob ihr Bühnensatz hinten ankommt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ohne zu schreien so sprechen, dass andere weit entfernt jedes Wort verstehen, und die Wirkung der eigenen Stimme wahrnehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Wirkungen der eigenen Redeweise (Lautstärke, Sprechtempo, Betonung, Körpersprache) auf andere wahrnehmen und reflektieren"
+   }
+  },
+  "grobziel2": "Als Figur auf einer Bühne einen Satz mit Stimme und Körper wirksam gestalten",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "Texte szenisch umsetzen und mit Hilfe von Gestik und Mimik wirksam gestalten (z. B. bei Lesungen und Aufführungen mitwirken)"
+   }
+  },
+  "kinderziel": "Heute lerne ich, so zu sprechen, dass man mich hinten versteht, ohne zu schreien.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Hörprobe",
+     "mass": "mit eigenen Worten",
+     "inhalt": "ein Merkmal verständlichen Sprechens",
+     "op": "benennen"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eines der drei Merkzeichen",
+     "erw": "mit der Begründung, warum lautes Rufen allein nicht reicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Atemspiel mit dem Papierstreifen",
+     "mass": "ruhig und gleichmäßig",
+     "inhalt": "die Atemluft lange ausströmen",
+     "op": "lassen"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "auf „fffff“ mit der Hand auf dem Bauch",
+     "erw": "auf einer Luft mit mehreren Sätzen nacheinander, ohne zu pressen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Mundturnen und Chorsprechen",
+     "mass": "mit deutlichen Mundbewegungen",
+     "inhalt": "die Bühnensätze",
+     "op": "nachsprechen"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "im Chor mit den Handzeichen",
+     "erw": "einzeln vor dem Nachbarkind mit allen Endlauten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in den Hör-Bahnen auf wachsenden Abstand",
+     "mass": "ohne zu schreien und für das Partnerkind verständlich",
+     "inhalt": "den gezogenen Satz",
+     "op": "sprechen"
+    },
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "vom kurzen Abstand an, jeden Satz zweimal",
+     "erw": "vom mittleren Abstand an in der Rolle eines traurigen oder stolzen Königs"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Zuhörende",
+     "mass": "freundlich und passend",
+     "inhalt": "dem sprechenden Kind, was sie verstanden haben,",
+     "op": "zurückmelden"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den beiden Handzeichen",
+     "erw": "mit einem Satz, was gut geholfen hat"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wann habt ihr mich verstanden?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt eine Papierkrone auf, geht ans andere Ende des Raumes und sagt drei verschiedene Sätze, jeden nur einmal: geflüstert „Heute gibt es Kartoffelsuppe“, genuschelt „Morgen gehen wir in den Zoo“, ruhig und deutlich „Am Abend tanzt der König“.\nFragt: „Welchen Satz habt ihr verstanden? Was habe ich gesagt?“\nFragt: „Habe ich dabei geschrien?“\nSagt: „Heute werden wir Königinnen und Könige. Man versteht uns bis hinten, und wir schreien nicht.“",
+    "kinder": "Hören mit geschlossenen Augen.\nZeigen mit ein, zwei oder drei Fingern, welcher Versuch es war.\nVermuten: „Der Mund war auf.“, „Du hast langsam geredet.“\nAntworten: „Nein, geschrien hast du nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papierkrone"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sprechspiele"
+     }
+    ],
+    "kommentar": "Jeder Satz ist neu. So kann niemand erraten, was er schon kennt, und nur die Sprechweise entscheidet. Die Kinder entdecken selbst, dass „verstehen“ nicht dasselbe ist wie „laut“.",
+    "kommentarAp": "Die Krone macht die Lehrkraft zur Spielfigur. Kein Kind muss zu Beginn allein sprechen."
+   },
+   {
+    "phase": "Bauchluft: Der Streifen tanzt",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Kind einen Papierstreifen und lässt ihn oben festhalten, eine Handbreit vor dem Mund.\nMacht vor: eine Hand auf dem Bauch, ruhig einatmen, lange „fffff“ pusten. Der Streifen bleibt schräg stehen.\nFragt: „Was macht der Bauch, wenn die Luft kommt? Und wenn sie geht?“\nLässt kurz und heftig pusten und dann wieder ruhig: „Wobei kommt ihr weiter?“",
+    "kinder": "Pusten und schauen auf den Streifen.\nFühlen: „Der Bauch wird dick, dann wieder dünn.“\nStellen fest: „Beim kurzen Pusten fällt er gleich runter. Ruhig geht es lange.“\nZählen beim Partnerkind, wie lange der Streifen oben bleibt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papierstreifen (3 cm breit, 20 cm lang)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen Luft"
+     }
+    ],
+    "kommentar": "Der Streifen macht den Atem sichtbar. Ein gleichmäßiger Luftstrom ist die Grundlage dafür, ohne Pressen zu sprechen.",
+    "kommentarAp": "Jedes Kind hat sofort Erfolg. Der eigene Streifen bleibt beim eigenen Kind.",
+    "auftrag": [
+     "8 Minuten",
+     "Pustet lange und ruhig, so dass der Streifen schräg stehen bleibt.",
+     "Zu zweit nebeneinander, abwechselnd",
+     "Hand auf dem Bauch, Lehrkraft macht vor",
+     "Fertig, wenn jedes Kind dreimal lange gepustet hat.",
+     "Das Partnerkind zählt an den Fingern mit",
+     "Atemspiel mit dem Papierstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Pustet auf „fffff“, die Hand liegt auf dem Bauch. Das Partnerkind zählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht auf einer Luft so viele Bühnensätze wie möglich, ruhig und ohne zu pressen, und zählt sie an den Fingern."
+     }
+    ]
+   },
+   {
+    "phase": "Mundturnen: Jedes Wort bekommt Platz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht Grimassen vor: kauen, gähnen, Lippen flattern lassen.\nSpricht im Echo „Pa, pe, pi, po, pu“, erst mit fast geschlossenem Mund, dann mit großem Mund.\nSagt: „Hört ihr den Unterschied?“\nZeigt die Zeigekarten und übt die Zeichen: Maus, Katze, Hund, Haus, Schuh.\nSpricht die sechs Sätze einzeln vor, die Klasse spricht im Chor übertrieben deutlich nach.",
+    "kinder": "Turnen mit Mund und Zunge.\nSprechen im Echo und hören: „Mit offenem Mund ist es klarer.“\nMachen zu jedem Wort das Zeichen.\nSprechen die Sätze im Chor und schauen auf den Mund des Nachbarkindes.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeigekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen Mund"
+     }
+    ],
+    "kommentar": "Die Sätze unterscheiden sich nur in einem Wort. Wer nuschelt, wird später verwechselt, darum lohnt sich jeder Laut.",
+    "kommentarAp": "Im Chor darf man ausprobieren, ohne herausgehört zu werden."
+   },
+   {
+    "phase": "Hör-Bahnen: Schritt für Schritt weiter weg",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hat in der Aula oder Turnhalle sechs Bahnen mit je drei Klebestrichen vorbereitet (etwa 2, 4 und 7 Meter vom Sprecherstrich).\nMacht mit einem Kind vor: heimlich eine Karte ziehen, Satz sprechen, das hörende Kind zeigt Tier und Ort mit den Händen.\nSagt: „Stimmt es, geht das hörende Kind einen Strich weiter. Stimmt es nicht: Mund größer, Luft holen, anschauen. Schreien zählt nicht.“\nLässt erst die eine, dann die andere Hälfte spielen.",
+    "kinder": "Ziehen geheim eine Karte und sprechen den Satz.\nZeigen als Hörende mit zwei Zeichen, was sie verstanden haben.\nVergleichen mit der Karte und gehen einen Strich weiter.\nTauschen nach dem dritten Strich die Rollen.\nJedes wartende Paar stellt sich neben eine Bahn, schaut dem sprechenden Kind auf den Mund und zeigt nach jedem Satz mit dem Daumen: Mund weit genug?",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreppband für 6 Bahnen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Weil das hörende Kind den Satz nicht kennt, zeigt seine Antwort ehrlich, ob alles angekommen ist. Der wachsende Abstand macht die Aufgabe schwerer, ohne dass jemand mehr Lautstärke befehlen muss.",
+    "kommentarAp": "Die Rückmeldung kommt vom Partnerkind und ist sofort zu sehen. Sechs Paare auf einmal halten den Lärm erträglich.",
+    "auftrag": [
+     "10 Minuten",
+     "Sprich deinen Satz so, dass dein Kind ihn bis hinten versteht. Nicht schreien.",
+     "Zu zweit, erst sechs Paare, dann die anderen sechs",
+     "Luft holen, großer Mund, anschauen",
+     "Fertig, wenn beide Kinder den letzten Strich geschafft haben oder die Zeit um ist.",
+     "Das hörende Kind zeigt Tier und Ort",
+     "Hör-Bahn-Spiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt am ersten Strich und darf jeden Satz zweimal sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das hörende Kind beginnt gleich am zweiten Strich. Das sprechende Kind spricht wie ein trauriger oder stolzer König und wird trotzdem verstanden."
+     }
+    ]
+   },
+   {
+    "phase": "Die Königsbühne",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Markiert eine „Bühne“ mit Kreppband auf dem Boden und setzt die Klasse weit hinten hin.\nSagt: „Wer mag, kommt als König oder Königin, zieht eine Karte und verkündet den Satz.“\nZählt nach jedem Satz „eins, zwei, drei“, dann zeigen alle Tier und Ort.\nFragt kurz: „Was hat geholfen?“\nBietet an: allein, zu zweit oder die ganze Bahn im Chor.",
+    "kinder": "Kommen auf die Bühne, holen Luft, schauen ans Ende des Raumes und sprechen.\nZeigen als Publikum mit den Händen, was sie verstanden haben.\nLoben: „Ich habe die Katze gut gehört.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papierkrone"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzkarten"
+     }
+    ],
+    "kommentar": "Der Satz wird jetzt vor vielen erprobt. Die Zeichen aller Kinder zeigen dem sprechenden Kind unmittelbar die Wirkung.",
+    "kommentarAp": "Freiwillig und auf Wunsch zu zweit: Niemand wird vor die Klasse gezwungen."
+   },
+   {
+    "phase": "Reflexion: Luft, Mund, Blick",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Legt die drei Merkzeichen in die Mitte.\nFragt: „Was hat dir geholfen, dass man dich verstanden hat?“\nFragt: „Was sagst du einem Kind, das schreit?“\nDaumenprobe: „Man hat mich hinten verstanden.“\nSchließt: „Luft, Mund, Blick: Das nehmen wir mit zum Vorlesen und Theaterspielen.“",
+    "kinder": "Legen einen Stein auf das Zeichen, das ihnen am meisten geholfen hat.\nSagen: „Erst Luft holen.“, „Mund weit auf.“, „Ich habe hinten hingeschaut.“\nRaten dem schreienden Kind: „Nicht brüllen, langsam und deutlich.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Merkzeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "24 kleine Steine"
+     }
+    ],
+    "kommentar": "Die drei Zeichen sichern, was die Kinder erlebt haben, in einer Form, die sie ohne Lesen wiederfinden.",
+    "kommentarAp": "Jedes Kind kann auch nur mit dem Stein antworten."
+   }
+  ],
+  "material": "1 Papierkrone\n24 Papierstreifen, je 3 × 20 cm, und 4 Ersatzstreifen\nKreppband für 6 Bahnen mit je 3 Strichen\n24 kleine Steine\nAula, Turnhalle oder ein anderer Raum mit mindestens 10 m Länge",
+  "notizen": "Plan B\n– Kein großer Raum: Tische an die Wand und quer durchs Klassenzimmer spielen, Striche bei etwa 2, 4 und 6 Metern.\n– Zu laut in den Bahnen: nur drei Paare gleichzeitig, die anderen zeigen als Publikum mit.\n– Zeit knapp: nur zwei Striche.\n\nErwartete Ergebnisse\n– „Mund auf“, „langsam“, „erst Luft“, „hingucken“. Manche Kinder rufen zunächst. Dann selbst leiser und deutlicher vormachen.\n\nSicherheit und Organisation\n– Die ganze Stunde findet im großen Raum statt. So entfällt der Umzug.\n– Nicht rennen, auf den Strichen stehen bleiben, rückwärts nur gehen, wenn hinter dem Kind frei ist.\n– Heisere Kinder sprechen nicht laut, sie zeigen als Publikum oder ziehen die Karten.\n– Stimmübungen kurz halten, zwischendurch trinken lassen.\n– Kinder mit Hör- oder Sprechschwierigkeiten: Ablauf mit Förderkraft oder Sprachtherapie absprechen.",
+  "sachanalyse": "Eine Stimme, die trägt\n– Vielen Kindern fällt erst beim Vorlesen oder Aufsagen vor der Klasse auf, dass sie zu leise sprechen [[groeger20]]\n– Der Hinweis „Sprich lauter“ hilft oft nicht, die Stimme wird dann weiter strapaziert bis hin zum Schreien [[groeger20]]\n– Zum lauten Sprechen gehören eine deutliche Aussprache und ein gestütztes Sprechen mit gesteuerter Ein- und Ausatmung [[groeger20]]\n– Dass man auf die Aussprache achten muss, zeigt sich unter Umständen erst bei einem Theaterstück [[groeger20]]\nStimme als Theatermittel\n– Bei Theateraufführungen sind unter anderem Körpersprache und Sprechweise wichtige Mittel [[spin10 211]]\n– Sprechweisen lassen sich im Chor erproben, das kann gerade in unteren Klassen Sprechhemmungen abbauen [[spin10 231–235]]\n– Szene und Aufführung sind Formen des szenischen Sprechens und Spielens [[kmkdp22 13]]\nZutrauen aufbauen\n– Kindern mit wenig sprachlichem Zutrauen helfen angepasste Anforderungen und Hilfen, die sie selbst wählen können [[sks 57]]\n– Für Klasse 1/2 gehört zum szenischen Spiel, sich in eine Rolle hineinzuversetzen und sie zu gestalten [[sks 14]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze nachsprechen und einfache Spielregeln befolgen. Lesen ist nicht nötig, alle Karten zeigen Bilder.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Satz nachsprechen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "abwechselnd mit einem Partnerkind spielen",
+     "kb": "selbst",
+     "tz": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Zeichen mit den Händen nachmachen",
+     "kb": "methode",
+     "tz": [
+      4,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Lauter heißt schreien."
+    },
+    {
+     "t": "Wenn ich mich selbst höre, hören mich auch die anderen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sprechen zu zweit oder im Chor für Kinder, die allein noch nicht möchten",
+     "art": "diff"
+    },
+    {
+     "t": "Rollenstimmung als zusätzliche Aufgabe für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze im Chor vorsprechen, Wörter mit Handzeichen stützen",
+     "art": "sprache"
+    },
+    {
+     "t": "Großen Raum reservieren und Bahnen vorher kleben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Aula, Turnhalle oder einen anderen langen Raum reservieren",
+    "tage": 7
+   },
+   {
+    "t": "Zeigekarten (1 Satz) und Satzkarten (6 Sätze) drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Papierstreifen schneiden, Krone falten",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Bahnen mit Kreppband kleben und an einem Ende ausprobieren, ob der Satz am dritten Strich noch zu verstehen ist, sonst den Strich näher setzen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeigekarten: Wer sitzt wo?",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Maus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><g transform='translate(100 85) scale(1.35)' stroke-width='3.0'><circle cx='-32' cy='-30' r='24'/><circle cx='32' cy='-30' r='24'/><ellipse cx='0' cy='8' rx='34' ry='32'/><circle cx='-13' cy='0' r='4' fill='black'/><circle cx='13' cy='0' r='4' fill='black'/><circle cx='0' cy='18' r='7' fill='black'/><path d='M-10 24 L-48 18 M-10 30 L-46 36 M10 24 L48 18 M10 30 L46 36' fill='none'/></g></svg>"
+     },
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><g transform='translate(100 85) scale(1.35)' stroke-width='3.0'><path d='M-38 -10 L-36 -48 L-10 -28 Z'/><path d='M38 -10 L36 -48 L10 -28 Z'/><circle cx='0' cy='6' r='38'/><ellipse cx='-14' cy='-4' rx='5' ry='8' fill='black'/><ellipse cx='14' cy='-4' rx='5' ry='8' fill='black'/><path d='M-6 14 L6 14 L0 21 Z' fill='black'/><path d='M0 21 Q-6 30 -13 25 M0 21 Q6 30 13 25 M-16 16 L-52 10 M-16 24 L-50 32 M16 16 L52 10 M16 24 L50 32' fill='none'/></g></svg>"
+     },
+     {
+      "v": "Hund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><g transform='translate(100 85) scale(1.35)' stroke-width='3.0'><circle cx='0' cy='2' r='36'/><path d='M-30 -20 Q-58 -26 -54 14 Q-50 34 -34 20 Z' fill='black'/><path d='M30 -20 Q58 -26 54 14 Q50 34 34 20 Z' fill='black'/><circle cx='-13' cy='-8' r='5' fill='black'/><circle cx='13' cy='-8' r='5' fill='black'/><ellipse cx='0' cy='10' rx='10' ry='7' fill='black'/><path d='M0 17 L0 26 M-14 26 Q0 34 14 26' fill='none'/><path d='M-6 30 Q0 48 6 30' /></g></svg>"
+     },
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><path d='M30 70 L100 12 L170 70' fill='none'/><path d='M42 62 L42 150 L158 150 L158 62'/><path d='M85 150 L85 108 L115 108 L115 150'/></svg>"
+     },
+     {
+      "v": "Schuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><path d='M50 40 L104 40 L108 88 Q140 92 168 104 Q190 114 186 140 L50 140 Z'/><path d='M50 126 L187 126' fill='none'/><path d='M106 60 L90 68 M107 74 L92 84' fill='none'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzkarten für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Maus im Haus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><path d='M30 70 L100 12 L170 70' fill='none'/><path d='M42 62 L42 150 L158 150 L158 62'/><g transform='translate(100 103) scale(0.82)' stroke-width='4.9'><circle cx='-32' cy='-30' r='24'/><circle cx='32' cy='-30' r='24'/><ellipse cx='0' cy='8' rx='34' ry='32'/><circle cx='-13' cy='0' r='4' fill='black'/><circle cx='13' cy='0' r='4' fill='black'/><circle cx='0' cy='18' r='7' fill='black'/><path d='M-10 24 L-48 18 M-10 30 L-46 36 M10 24 L48 18 M10 30 L46 36' fill='none'/></g></svg>"
+     },
+     {
+      "v": "Maus im Schuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><g transform='translate(78 42) scale(0.68)' stroke-width='5.9'><circle cx='-32' cy='-30' r='24'/><circle cx='32' cy='-30' r='24'/><ellipse cx='0' cy='8' rx='34' ry='32'/><circle cx='-13' cy='0' r='4' fill='black'/><circle cx='13' cy='0' r='4' fill='black'/><circle cx='0' cy='18' r='7' fill='black'/><path d='M-10 24 L-48 18 M-10 30 L-46 36 M10 24 L48 18 M10 30 L46 36' fill='none'/></g><path d='M42 58 L112 58 L112 88 Q142 92 168 104 Q190 114 186 140 L42 140 Z'/><path d='M42 126 L187 126 M112 76 L94 84 M112 92 L96 102' fill='none'/></svg>"
+     },
+     {
+      "v": "Katze im Haus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><path d='M30 70 L100 12 L170 70' fill='none'/><path d='M42 62 L42 150 L158 150 L158 62'/><g transform='translate(100 103) scale(0.82)' stroke-width='4.9'><path d='M-38 -10 L-36 -48 L-10 -28 Z'/><path d='M38 -10 L36 -48 L10 -28 Z'/><circle cx='0' cy='6' r='38'/><ellipse cx='-14' cy='-4' rx='5' ry='8' fill='black'/><ellipse cx='14' cy='-4' rx='5' ry='8' fill='black'/><path d='M-6 14 L6 14 L0 21 Z' fill='black'/><path d='M0 21 Q-6 30 -13 25 M0 21 Q6 30 13 25 M-16 16 L-52 10 M-16 24 L-50 32 M16 16 L52 10 M16 24 L50 32' fill='none'/></g></svg>"
+     },
+     {
+      "v": "Katze im Schuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><g transform='translate(78 42) scale(0.68)' stroke-width='5.9'><path d='M-38 -10 L-36 -48 L-10 -28 Z'/><path d='M38 -10 L36 -48 L10 -28 Z'/><circle cx='0' cy='6' r='38'/><ellipse cx='-14' cy='-4' rx='5' ry='8' fill='black'/><ellipse cx='14' cy='-4' rx='5' ry='8' fill='black'/><path d='M-6 14 L6 14 L0 21 Z' fill='black'/><path d='M0 21 Q-6 30 -13 25 M0 21 Q6 30 13 25 M-16 16 L-52 10 M-16 24 L-50 32 M16 16 L52 10 M16 24 L50 32' fill='none'/></g><path d='M42 58 L112 58 L112 88 Q142 92 168 104 Q190 114 186 140 L42 140 Z'/><path d='M42 126 L187 126 M112 76 L94 84 M112 92 L96 102' fill='none'/></svg>"
+     },
+     {
+      "v": "Hund im Haus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><path d='M30 70 L100 12 L170 70' fill='none'/><path d='M42 62 L42 150 L158 150 L158 62'/><g transform='translate(100 103) scale(0.82)' stroke-width='4.9'><circle cx='0' cy='2' r='36'/><path d='M-30 -20 Q-58 -26 -54 14 Q-50 34 -34 20 Z' fill='black'/><path d='M30 -20 Q58 -26 54 14 Q50 34 34 20 Z' fill='black'/><circle cx='-13' cy='-8' r='5' fill='black'/><circle cx='13' cy='-8' r='5' fill='black'/><ellipse cx='0' cy='10' rx='10' ry='7' fill='black'/><path d='M0 17 L0 26 M-14 26 Q0 34 14 26' fill='none'/><path d='M-6 30 Q0 48 6 30' /></g></svg>"
+     },
+     {
+      "v": "Hund im Schuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><g transform='translate(78 42) scale(0.68)' stroke-width='5.9'><circle cx='0' cy='2' r='36'/><path d='M-30 -20 Q-58 -26 -54 14 Q-50 34 -34 20 Z' fill='black'/><path d='M30 -20 Q58 -26 54 14 Q50 34 34 20 Z' fill='black'/><circle cx='-13' cy='-8' r='5' fill='black'/><circle cx='13' cy='-8' r='5' fill='black'/><ellipse cx='0' cy='10' rx='10' ry='7' fill='black'/><path d='M0 17 L0 26 M-14 26 Q0 34 14 26' fill='none'/><path d='M-6 30 Q0 48 6 30' /></g><path d='M42 58 L112 58 L112 88 Q142 92 168 104 Q190 114 186 140 L42 140 Z'/><path d='M42 126 L187 126 M112 76 L94 84 M112 92 L96 102' fill='none'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Merkzeichen: Luft, Mund, Blick",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Luft",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Mund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' fill='white' stroke='black' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'><path d='M20 80 Q60 30 100 55 Q140 30 180 80 Q140 140 100 140 Q60 140 20 80 Z'/><path d='M20 80 Q100 100 180 80' fill='none'/></svg>"
+     },
+     {
+      "v": "Blick",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sprechspiele zum Vorsprechen",
+    "art": "text",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "text": "Hörprobe (drei Sätze, jeden nur einmal):\n1. flüsternd: „Heute gibt es Kartoffelsuppe.“\n2. genuschelt, Mund fast zu: „Morgen gehen wir in den Zoo.“\n3. ruhig, deutlich, nicht laut gerufen: „Am Abend tanzt der König.“\n\nBauchluft:\nffffff (Streifen bleibt schräg)\nssssss (wie eine Schlange)\nsch, sch, sch (wie eine Lok)\n\nMundturnen:\nKauen wie mit einem großen Kaugummi (ohne Kaugummi)\nGähnen\nLippen flattern lassen: brrr\nPa, pe, pi, po, pu\n\nBühnensätze:\nDie Maus sitzt im Haus.\nDie Maus sitzt im Schuh.\nDie Katze sitzt im Haus.\nDie Katze sitzt im Schuh.\nDer Hund sitzt im Haus.\nDer Hund sitzt im Schuh.\n\nZeigen ohne Worte:\nMaus: zwei runde Hände als große Ohren\nKatze: Finger als Schnurrhaare an den Wangen\nHund: Hände als Schlappohren hängen lassen\nHaus: Hände als spitzes Dach über dem Kopf\nSchuh: auf den eigenen Schuh zeigen"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach der Hörprobe mit eigenen Worten ein Merkmal verständlichen Sprechens benennen.",
+   "Die Schülerinnen und Schüler können beim Atemspiel mit dem Papierstreifen ruhig und gleichmäßig die Atemluft lange ausströmen lassen.",
+   "Die Schülerinnen und Schüler können beim Mundturnen und Chorsprechen mit deutlichen Mundbewegungen die Bühnensätze nachsprechen.",
+   "Die Schülerinnen und Schüler können in den Hör-Bahnen auf wachsenden Abstand ohne zu schreien und für das Partnerkind verständlich den gezogenen Satz sprechen.",
+   "Die Schülerinnen und Schüler können als Zuhörende freundlich und passend dem sprechenden Kind, was sie verstanden haben, zurückmelden."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Gefühle-Echo",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Spricht „Der Hund sitzt im Schuh“ nacheinander froh, müde und geheimnisvoll, immer mit deutlichem Mund.\nSagt: „Ihr seid mein Echo.“ Lässt dann Kinder ein Gefühl vormachen.\nFragt: „Hat man auch das müde Echo verstanden? Was musste der Mund tun?“",
+   "kinder": "Sprechen als Echo in der gleichen Stimmung.\nMachen selbst vor.\nStellen fest: „Auch leise und müde muss der Mund arbeiten.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Königsbühne schnell vorbei ist. Die Kinder merken, dass Gefühl in der Stimme und Verständlichkeit zusammen gehen können.",
+   "kommentarAp": "Als Chor bleibt das Spiel für alle leicht."
+  },
+  "dida": {
+   "exemplar": "Der Bühnensatz vom König steht für jede Lage, in der ein Kind vor anderen verstanden werden will. An sechs fast gleichen Sätzen wird hörbar, dass ein einziger verschluckter Laut aus der Maus eine Katze oder aus dem Haus einen Schuh werden lassen kann.",
+   "gegenwart": "Erstklässler sagen im Morgenkreis oft so leise etwas, dass jemand „Lauter!“ ruft. Dann wird gebrüllt oder gar nichts mehr gesagt. In der Stunde erfahren sie, was statt Brüllen hilft.",
+   "zukunft": "Beim Vorlesen, beim Gedichtvortrag und bei jeder Aufführung brauchen die Kinder Atem, deutlichen Mund und Blick in den Raum. In Klasse 3 und 4 kommen Betonung, Pause und Tempo dazu.",
+   "struktur": "Ob ein Satz ankommt, hängt von der Atemluft, der Bewegung des Mundes, der Blickrichtung und dem Abstand ab. Größerer Abstand verlangt mehr Luft und deutlicheren Mund. Das Verstehen des Gegenübers zeigt, ob es gereicht hat.",
+   "zugang": "Der Vergleich von geflüstert, genuschelt und deutlich gesprochenen Sätzen macht die Frage sofort spürbar. Der Papierstreifen zeigt den unsichtbaren Atem, und das Partnerkind zeigt mit den Händen, was angekommen ist.",
+   "reduktion": "Ausgewählt sind Atem, Mund und Blick. Zwerchfell, Stimmbänder, Resonanz und Körperspannung bleiben ohne Fachwort. „Bauchluft“ ist eine Vereinfachung: Die Luft strömt in die Lunge, der Bauch wölbt sich, weil das Zwerchfell tiefer geht. Für die Kinder zählt das Gefühl mit der Hand.",
+   "methodik": "Erst werden Atem und Mund einzeln geübt, dann im Spiel auf Abstand gebraucht. Ein Vorsprechen aller nacheinander würde lange Wartezeiten bringen. Sechs Paare zugleich geben jedem Kind mehrere Versuche, und das Raten ohne Kenntnis des Satzes ersetzt ein Lob der Lehrkraft durch echtes Verstehen.",
+   "diff": "Alle atmen, sprechen und hören. Basis beginnt auf kurzem Abstand, darf in den Bahnen jeden Satz zweimal sagen und auf der Bühne zu zweit oder im Chor sprechen. Erweitert beginnt am zweiten Strich und spricht als trauriger oder stolzer König. Ruft oder presst ein Kind, holt die Lehrkraft es auf den ersten Strich zurück und macht Luftholen und großen Mund noch einmal vor.",
+   "schwierig": "Ein Kind schreit, um zu gewinnen: Die Lehrkraft sagt, dass nur ein ruhig gesprochener Satz zählt, und macht den Unterschied vor. Sechs Paare übertönen sich: Sie sprechen nacheinander auf ein Zeichen. Ein Kind will vor allen nicht sprechen: Es spielt nur in der Bahn, zieht auf der Bühne die Karte oder spricht im Chor."
+  }
+ },
+ "blaetter": []
+}

@@ -1,0 +1,746 @@
+{
+ "thema": "schulgarten/obst-beeren",
+ "titel": "Welche Rute darf bleiben? Schnittkurs am Beerenstrauch",
+ "kurz": "Am Modell und am echten Strauch entscheiden die Kinder, welcher Trieb bleibt und welcher geschnitten wird.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beerensträucher nach dem Alter ihrer Triebe begründet schneiden und pflegen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Pflegemaßnahmen ableiten und umsetzen (organisches Düngen v.a. mit Kompost, Pflanzenschutz bzgl. Krankheiten, Schädlingen und extremen Wetterphänomenen sowie Sonderpflegemaßnahmen: Ausgeizen, Anhäufeln, Vereinzeln)"
+   }
+  },
+  "kinderziel": "Ich weiß, welcher Trieb weg darf und warum, und schneide mit Hilfe richtig.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am echten Strauch",
+     "mass": "an der Farbe und am Alter",
+     "inhalt": "junge und alte Triebe",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Triebkarten zum Vergleichen",
+     "erw": "mit einer Begründung, woran das Alter auch ohne Zahl zu schätzen ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Regelkarten",
+     "mass": "begründet",
+     "inhalt": "am Modellstrauch die Triebe, die weggeschnitten werden,",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Regelkarte für die Rote Johannisbeere",
+     "erw": "für alle drei Sträucher nacheinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Vergleich von Roter und Schwarzer Johannisbeere",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum dieselbe Schere verschieden schneidet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen am Modellstrauch und einen Satzanfang",
+     "erw": "schriftlich mit dem Begriff tragendes Holz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Strauch mit einer erwachsenen Person",
+     "mass": "sicher und nach Absprache",
+     "inhalt": "einen ausgewählten Trieb dicht am Boden",
+     "op": "abschneiden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Klammer markiert und geführt",
+     "erw": "selbstständig mit Ansage, warum dieser Trieb weicht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alle gleich alt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die Klasse im Halbkreis um einen Roten Johannisbeerstrauch.\nFragt: „Sind alle diese Triebe gleich alt?“ Lässt erst schauen, dann mit dem Nachbarkind besprechen.\nZeigt einen hellen und einen dunklen Trieb.\nFragt: „Wir wollen nächstes Jahr viele Beeren. Darf man einfach irgendetwas abschneiden?“\nNennt die Frage der Stunde: „Welche Rute darf bleiben?“",
+    "kinder": "Schauen auf Farbe und Dicke und tauschen sich zu zweit aus.\nVermuten: Die dunklen sind älter. Oder: Die langen sind älter.\nÜberlegen, was beim Schneiden schiefgehen kann.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Roter Johannisbeerstrauch"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Triebe, hell und dunkel, als Anschauung"
+     }
+    ],
+    "kommentar": "Der echte Strauch stellt die Frage nach dem Alter von selbst. Die Vermutungen werden später mit den Regeln geprüft."
+   },
+   {
+    "phase": "Modellstrauch: Was bleibt, was geht?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt mit 14 Karten am Boden vor, wie ein Strauch aussieht: Triebe nebeneinander, unten eine Linie als Boden.\nGibt jeder Vierergruppe die Karten und die Regelkarte für die Rote Johannisbeere.\nSagt: „Legt euren Strauch. Schiebt weg, was weg soll. Wer schiebt, sagt: Der ist … Jahre alt, deshalb …“\nFragt Gruppen: „Warum dürfen nicht alle jungen bleiben?“\nLässt eine Gruppe ihren Strauch zeigen.",
+    "kinder": "Legen 14 Triebkarten, lesen die Regel vor und schieben nacheinander Karten weg.\nZählen die übrig gebliebenen jungen Triebe und einigen sich, welche 2 oder 3 bleiben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Triebkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     }
+    ],
+    "kommentar": "Am Modell kann man ohne Schaden entscheiden und wieder zurücklegen. Das Alter wird zum Grund der Entscheidung.",
+    "auftrag": [
+     "18 Minuten",
+     "Legt den Strauch und schiebt weg, was weg soll. Sagt dazu den Grund.",
+     "Zu viert, reihum",
+     "Triebkarten und Regelkarte",
+     "Fertig, wenn jedes Kind eine Karte mit Grund weggeschoben hat.",
+     "Eine andere Gruppe prüft mit der Regelkarte.",
+     "Unser Modellstrauch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert die Karten nach Alter und schiebt die dunklen 4-Jahres-Triebe weg."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet, welche jungen Triebe bleiben, und nennt ein Merkmal dafür."
+     }
+    ]
+   },
+   {
+    "phase": "Anderer Strauch, anderer Schnitt",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Jetzt ist euer Strauch eine Schwarze Johannisbeere. Nehmt die neue Regelkarte.“\nLässt die Karten neu legen.\nGibt schnellen Gruppen die Karte zur Herbsthimbeere.\nStellt die Modellsträucher Rot und Schwarz nebeneinander und fragt: „Gleiche Schere. Warum schneiden wir verschieden?“\nHält fest: Es kommt darauf an, an welchem Holz die Beeren hängen.",
+    "kinder": "Legen denselben Strauch neu und vergleichen: Bei Schwarz bleiben die jungen.\nErklären mit einem Satz: „Bei der Schwarzen hängen die Beeren am jungen Holz, deshalb …“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Triebkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Gegenfall verhindert, dass aus einem Beispiel die Regel für alle Sträucher wird.",
+    "auftrag": [
+     "14 Minuten",
+     "Legt den Strauch neu nach der neuen Regel und vergleicht.",
+     "Zu viert",
+     "Triebkarten und Regelkarte",
+     "Fertig, wenn ihr einen Unterschied in einem Satz sagen könnt.",
+     "Zwei Gruppen erklären ihren Satz.",
+     "Vergleich Rot und Schwarz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten nach der Regel und zeigt, was anders ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt den Unterschied mit „tragendem Holz“ und prüft die Herbsthimbeere."
+     }
+    ]
+   },
+   {
+    "phase": "Am Strauch: Erst klammern, dann schneiden",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt die Klasse in drei Teams zu 8 Kindern, jedes an einem Strauch.\nZeigt: Ein Schnitt wird dicht am Boden gemacht, die Finger sind hinter der Schere.\nSagt: „Erst Klammern an die Triebe, die ihr wegnehmen wollt. Noch nicht schneiden.“\nGeht von Strauch zu Strauch und prüft jede Klammer mit dem Team: „Woran seht ihr das Alter?“\nHilft Paaren beim Schnitt. Dickes altes Holz schneidet nur eine erwachsene Person.\nWer nicht schneidet, mulcht mit Kompost und Laub und bringt das Schnittgut zum Komposthaufen.",
+    "kinder": "Paare suchen je einen Trieb, klammern ihn und begründen.\nNach dem gemeinsamen Prüfen schneidet ein Kind, das andere hält den Trieb und sichert.\nDie übrigen mulchen und schreiben den Anhänger.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Anhänger für den Strauch"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Gartenscheren, Astschere für Erwachsene, Handschuhe, Wäscheklammern, Kompost, Laub, Schnur"
+     }
+    ],
+    "kommentar": "Die Klammer macht die Entscheidung sichtbar und umkehrbar, bevor die Schere sie endgültig macht.",
+    "auftrag": [
+     "30 Minuten",
+     "Klammert, prüft gemeinsam und schneidet nur mit Erwachsenen.",
+     "Zu zweit im Achterteam",
+     "Scheren, Klammern, Handschuhe, Regelkarte",
+     "Fertig, wenn alle geprüften Klammern geschnitten sind und der Boden gemulcht ist.",
+     "Die erwachsene Person prüft jede Klammer vor dem Schnitt.",
+     "Beschnittener und gemulchter Strauch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht mit der Triebkarte einen dunklen Trieb, klammert ihn und hält beim Schnitt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet über die jungen Triebe, sagt die Begründung an und schneidet."
+     }
+    ]
+   },
+   {
+    "phase": "Schnittblatt: Zwei Sträucher, ein Bild",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt das Schnittblatt aus. Sagt: „Dasselbe Bild, einmal Rot, einmal Schwarz.“\nSieht vor allem auf Aufgabe 3: Kommt der Grund mit dem Alter vor?",
+    "kinder": "Kreuzen die Triebe an, die weg sollen, und schreiben einen Weil-Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Schnittkurs am Beerenstrauch"
+     }
+    ],
+    "kommentar": "Die Einzelarbeit zeigt, ob jedes Kind die Regel auf ein neues Bild anwenden kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Kreuze an, was weg soll, und begründe.",
+     "Jedes Kind für sich",
+     "Schnittblatt",
+     "Fertig, wenn beide Zeilen und der Weil-Satz ausgefüllt sind.",
+     "Vergleich mit dem Nachbarkind",
+     "Arbeitsblatt Schnittkurs am Beerenstrauch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt nach der Regelkarte an und ergänzt den Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet den Unterschied schriftlich und löst die Sternaufgabe."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welche Rute darf bleiben?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Versammelt die Klasse an einem geschnittenen Strauch.\nFragt: „Was haben wir weggeschnitten, was ist geblieben? Warum?“\nFragt: „Was müsste jemand wissen, bevor er bei uns zu Hause schneidet?“\nLässt ein Kind den Anhänger vorlesen und an den Strauch hängen.",
+    "kinder": "Zeigen auf Triebe und begründen.\nNennen: Welcher Strauch, wie alt ist der Trieb, was trägt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Anhänger für den Strauch"
+     }
+    ],
+    "kommentar": "Die Antwort auf die Anfangsfrage zeigt den Lernzuwachs und bereitet die Ernte im nächsten Jahr vor."
+   }
+  ],
+  "material": "1 bis 3 Rote Johannisbeersträucher im Schulgarten, für drei Teams möglichst drei\n6 Sätze Triebkarten, Regelkarten, Anhänger\n3 Gartenscheren, 1 Astschere für Erwachsene, 24 Paar Handschuhe, Wäscheklammern, Schnur, Kompost, Laub\nJe Kind: Schnittblatt, Stift",
+  "notizen": "Plan B\n– Nur ein Strauch: Ein Team schneidet, zwei Teams mulchen und legen Modellsträucher, dann wechseln.\n– Regen: nur Modellstrauch und Schnittblatt, Schnitt an einem trockenen Tag nachholen.\nErwartetes Ergebnis\n– Blatt, Rot: C und H weg (4 Jahre), dazu 2 oder 3 der jungen Triebe A, E, G, J, K. Schwarz: alle mit 2, 3 und 4 weg, A, E, G, J, K bleiben. Die 8 ist die Höchstzahl, hier wird sie nicht erreicht.\nSicherheit\n– Schneiden nur mit einer erwachsenen Person. Schere geschlossen weitergeben, Handschuhe tragen, Abstand beim Schnitt.\n– Kein Kind arbeitet über Kopfhöhe.\nOrganisation\n– Zweite erwachsene Person einplanen, sonst schneiden die Teams nacheinander.",
+  "sachanalyse": "Johannisbeeren: Ernte und Standort\n– Johannisbeeren reifen etwa um den 24. Juni, im Norden und in höheren Lagen zwei bis drei Wochen später [[lkb 105]]\n– Sie mögen Sonne oder Halbschatten, lockeren Boden mit viel Kompost und eine Mulchdecke [[lkb 105]]\nSchnitt nach dem Alter des Holzes\n– Rote, rosa und weiße Johannisbeeren sowie Stachelbeeren tragen die besten Früchte an zwei- und dreijährigen Trieben [[lkb 105]]\n– Vierjährige, dunkle Triebe schneidet man nach der Ernte heraus, zwei bis drei kräftige Jungtriebe dürfen nachwachsen, die anderen werden bodennah entfernt [[lkb 105]]\n– Schwarze Johannisbeeren tragen am einjährigen Holz, abgetragene Ruten werden dicht am Boden abgeschnitten [[lkb 105]]\n– An jeder Schwarzen Johannisbeere bleiben höchstens acht Hauptäste mit Zuwachs aus dem laufenden Jahr [[lkb 105]]\nHimbeeren und Brombeeren\n– Herbsttragende Himbeeren wie Autumn Bliss tragen noch im selben Jahr, ihre Ruten werden nach der letzten Ernte Ende Oktober bodennah abgeschnitten [[lkb 103]]\n– Brombeeren tragen an den zweijährigen Trieben, die neuen Triebe müssen deshalb bleiben [[lkb 103]]",
+  "lernvoraussetzungen": "Die Kinder kennen Johannisbeeren vom Sehen oder Kosten, können in der Gruppe Karten ordnen und kurze Regeltexte lesen. Mit der Gartenschere haben sie wenig Erfahrung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Regelsätze lesen und in der Gruppe besprechen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Farben und Dicken an Zweigen vergleichen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit einer Schere unter Anleitung schneiden",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe warten und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je mehr Triebe ein Strauch hat, desto mehr Beeren gibt es."
+    },
+    {
+     "t": "Junge Triebe sind unwichtig und kommen weg."
+    },
+    {
+     "t": "Alle Sträucher schneidet man gleich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zahl und Farbe an den Triebkarten als doppelte Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe und Herbsthimbeere für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Trieb, tragen und bodennah am Strauch zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Klammern vor dem Schneiden",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Sträucher ansehen: Ernte vorbei, Art bekannt, Alter der Triebe an Farbe und Verzweigung geprüft",
+    "tage": 14
+   },
+   {
+    "t": "Zweite erwachsene Person zum Schneiden ansprechen",
+    "tage": 7
+   },
+   {
+    "t": "Triebkarten und Regelkarten drucken und schneiden, Scheren auf Schärfe prüfen",
+    "tage": 3
+   },
+   {
+    "t": "Einen Schnitt selbst vorher ausprobieren und unsichere Triebe mit einem Band merken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Triebkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "4 Jahre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -45 6 -90' stroke='#3f2a17' stroke-width='12' fill='none' stroke-linecap='round'/><path d='M28 74h26' stroke='#111' stroke-width='2'/><path d='M28 51h26' stroke='#111' stroke-width='2'/><path d='M28 29h26' stroke='#111' stroke-width='2'/><path d='M41 83l-18 -12' stroke='#3f2a17' stroke-width='4'/><path d='M41 60l18 -12' stroke='#3f2a17' stroke-width='4'/><path d='M41 38l-18 -12' stroke='#3f2a17' stroke-width='4'/><path d='M41 15l18 -12' stroke='#3f2a17' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>4</text></svg>"
+     },
+     {
+      "v": "4 Jahre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -45 6 -90' stroke='#3f2a17' stroke-width='12' fill='none' stroke-linecap='round'/><path d='M28 74h26' stroke='#111' stroke-width='2'/><path d='M28 51h26' stroke='#111' stroke-width='2'/><path d='M28 29h26' stroke='#111' stroke-width='2'/><path d='M41 83l-18 -12' stroke='#3f2a17' stroke-width='4'/><path d='M41 60l18 -12' stroke='#3f2a17' stroke-width='4'/><path d='M41 38l-18 -12' stroke='#3f2a17' stroke-width='4'/><path d='M41 15l18 -12' stroke='#3f2a17' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>4</text></svg>"
+     },
+     {
+      "v": "3 Jahre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -38 6 -76' stroke='#7c5530' stroke-width='9' fill='none' stroke-linecap='round'/><path d='M31 71h20' stroke='#111' stroke-width='2'/><path d='M31 46h20' stroke='#111' stroke-width='2'/><path d='M41 81l-18 -12' stroke='#7c5530' stroke-width='4'/><path d='M41 56l18 -12' stroke='#7c5530' stroke-width='4'/><path d='M41 31l-18 -12' stroke='#7c5530' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>3</text></svg>"
+     },
+     {
+      "v": "3 Jahre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -38 6 -76' stroke='#7c5530' stroke-width='9' fill='none' stroke-linecap='round'/><path d='M31 71h20' stroke='#111' stroke-width='2'/><path d='M31 46h20' stroke='#111' stroke-width='2'/><path d='M41 81l-18 -12' stroke='#7c5530' stroke-width='4'/><path d='M41 56l18 -12' stroke='#7c5530' stroke-width='4'/><path d='M41 31l-18 -12' stroke='#7c5530' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>3</text></svg>"
+     },
+     {
+      "v": "3 Jahre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -38 6 -76' stroke='#7c5530' stroke-width='9' fill='none' stroke-linecap='round'/><path d='M31 71h20' stroke='#111' stroke-width='2'/><path d='M31 46h20' stroke='#111' stroke-width='2'/><path d='M41 81l-18 -12' stroke='#7c5530' stroke-width='4'/><path d='M41 56l18 -12' stroke='#7c5530' stroke-width='4'/><path d='M41 31l-18 -12' stroke='#7c5530' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>3</text></svg>"
+     },
+     {
+      "v": "2 Jahre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -31 6 -62' stroke='#a67c4b' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M33 65h16' stroke='#111' stroke-width='2'/><path d='M41 78l-18 -12' stroke='#a67c4b' stroke-width='4'/><path d='M41 47l18 -12' stroke='#a67c4b' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>2</text></svg>"
+     },
+     {
+      "v": "2 Jahre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -31 6 -62' stroke='#a67c4b' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M33 65h16' stroke='#111' stroke-width='2'/><path d='M41 78l-18 -12' stroke='#a67c4b' stroke-width='4'/><path d='M41 47l18 -12' stroke='#a67c4b' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>2</text></svg>"
+     },
+     {
+      "v": "2 Jahre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -31 6 -62' stroke='#a67c4b' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M33 65h16' stroke='#111' stroke-width='2'/><path d='M41 78l-18 -12' stroke='#a67c4b' stroke-width='4'/><path d='M41 47l18 -12' stroke='#a67c4b' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>2</text></svg>"
+     },
+     {
+      "v": "1 Jahr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -24 6 -48' stroke='#c4a374' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M41 68l-18 -12' stroke='#c4a374' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>1</text></svg>"
+     },
+     {
+      "v": "1 Jahr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -24 6 -48' stroke='#c4a374' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M41 68l-18 -12' stroke='#c4a374' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>1</text></svg>"
+     },
+     {
+      "v": "1 Jahr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -24 6 -48' stroke='#c4a374' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M41 68l-18 -12' stroke='#c4a374' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>1</text></svg>"
+     },
+     {
+      "v": "1 Jahr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -24 6 -48' stroke='#c4a374' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M41 68l-18 -12' stroke='#c4a374' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>1</text></svg>"
+     },
+     {
+      "v": "1 Jahr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -24 6 -48' stroke='#c4a374' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M41 68l-18 -12' stroke='#c4a374' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>1</text></svg>"
+     },
+     {
+      "v": "1 Jahr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 97h84' stroke='#111' stroke-width='3'/><path d='M38 96q2 -24 6 -48' stroke='#c4a374' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M41 68l-18 -12' stroke='#c4a374' stroke-width='4'/><circle cx='80' cy='18' r='16' fill='#fff' stroke='#111' stroke-width='3'/><text x='80' y='26' font-size='23' font-family='Arial' text-anchor='middle'>1</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Rote und Weiße Johannisbeere: Die besten Beeren hängen an 2 und 3 Jahre alten Trieben. 4 Jahre alte, dunkle Triebe kommen weg. 2 bis 3 kräftige junge Triebe bleiben, die anderen jungen kommen weg.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='14' r='9' fill='#d8232a' stroke='#7a0d12'/><circle cx='32' cy='32' r='9' fill='#d8232a' stroke='#7a0d12'/><circle cx='32' cy='50' r='9' fill='#d8232a' stroke='#7a0d12'/></svg>"
+     },
+     {
+      "v": "Schwarze Johannisbeere: Sie trägt am einjährigen Holz. Triebe, die schon getragen haben, kommen dicht am Boden weg. Die neuen Triebe bleiben, höchstens 8 Hauptäste.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='14' r='9' fill='#2a1f33' stroke='#000'/><circle cx='32' cy='32' r='9' fill='#2a1f33' stroke='#000'/><circle cx='32' cy='50' r='9' fill='#2a1f33' stroke='#000'/></svg>"
+     },
+     {
+      "v": "Herbsthimbeere: Sie trägt im selben Jahr. Nach der letzten Ernte Ende Oktober kommen alle Ruten dicht am Boden weg.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/himbeere.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Anhänger für den Strauch",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Strauch: ______\nGeschnitten am: ______\nUnsere Regel: ______",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Erst fragen: Welcher Strauch ist es?\n\nRot und Weiß:  alte (4 Jahre) und überzählige junge weg\nSchwarz:       die alten, abgetragenen weg\nHerbsthimbeere: alle Ruten weg\n\nDann: Wie alt ist dieser Trieb?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schnittberatung",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind ruft an: Mein Strauch trägt schwarze Beeren. Was soll ich tun? Das andere berät und stellt zuerst eine Rückfrage.“",
+   "kinder": "Spielen die Beratung, fragen nach Art und Alter und tauschen dann die Rollen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Regelkarten"
+    }
+   ],
+   "kommentar": "Beim Beraten müssen die Kinder die Regel selbst abrufen."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder naschen Johannisbeeren oder sehen Sträucher im Garten, ohne zu wissen, dass man sie schneidet. Das Schneiden am eigenen Strauch ist eine echte Aufgabe, deren Folgen sie im nächsten Sommer schmecken können.",
+   "zukunft": "Das Muster, erst nach dem Wuchs einer Pflanze zu fragen und dann zu handeln, hilft bei jeder Gartenpflege. Die Kinder üben, eine Entscheidung mit einem Grund zu treffen, bevor etwas endgültig wird.",
+   "struktur": "Die Schnittregel folgt aus einer Beziehung: Alter des Holzes und Ort der Früchte. Davon hängt ab, was bleibt. Rot und Schwarz zeigen zwei Ausprägungen desselben Zusammenhangs, die Herbsthimbeere den Grenzfall.",
+   "exemplar": "Am Johannisbeerstrauch lernen die Kinder, dass Pflege vom Bau und Wachstum der Art abhängt. Die Einsicht gilt auch für andere Gehölze, etwa Stachelbeeren oder Himbeeren.",
+   "zugang": "Am echten Strauch sehen die Kinder helle und dunkle Triebe, aber nicht, welche zählen. Die Frage nach dem Alter führt ins Modell, wo man ohne Schaden probieren kann.",
+   "bildung": "Bildend ist die Haltung, vor einem Eingriff genau hinzusehen und begründet zu handeln. Die Kinder erleben, dass Wissen über Pflanzen ihnen erlaubt, sie verantwortlich zu pflegen.",
+   "reduktion": "Beschränkt wird auf drei Arten und das Alter der Triebe. Krankheiten, Pflanzschnitt und Vermehrung bleiben außen vor. Die Triebkarten zeigen das Alter durch Zahl, Farbe und Querstriche stärker, als es am echten Strauch zu sehen ist.",
+   "lernaufgabe": "„Welche Triebe dürfen an eurem Strauch bleiben, und warum? Entscheidet, bevor ihr schneidet.“ Die Aufgabe verlangt Auswahl und Begründung und endet in einer Handlung.",
+   "methodik": "Zuerst das Modell, weil man dort Fehler zurücknehmen kann. Dann der Gegenfall, damit keine Einheitsregel entsteht. Erst danach wird am lebenden Strauch geschnitten. Die Klammern halten jede Entscheidung für eine Prüfung offen.",
+   "diff": "Alle legen den Strauch, klammern und halten oder schneiden mit Hilfe. Basis: Farbe und Zahl lesen, die 4-jährigen wählen. Erweitert: junge Triebe auswählen, Schwarz und Himbeere erklären. Die Lehrkraft gibt die Regelkarte für Himbeere erst, wenn der Vergleich sitzt.",
+   "schwierig": "Am echten Strauch ist das Alter oft nicht eindeutig: dann offen sagen und gemeinsam entscheiden, was am dunkelsten ist. Kinder wollen sofort schneiden: erst wenn die Klammer geprüft ist.",
+   "momente": "Beim Legen zeigt sich, ob die Kinder das Alter als Grund nutzen. Beim Gegenfall, ob sie die Regel umstellen. An der Klammer am Strauch sieht man, ob die Übertragung vom Modell gelingt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am echten Strauch an der Farbe und am Alter junge und alte Triebe unterscheiden.",
+   "Die Schülerinnen und Schüler können mit den Regelkarten begründet am Modellstrauch die Triebe, die weggeschnitten werden, auswählen.",
+   "Die Schülerinnen und Schüler können im Vergleich von Roter und Schwarzer Johannisbeere in eigenen Worten erklären, warum dieselbe Schere verschieden schneidet.",
+   "Die Schülerinnen und Schüler können am Strauch mit einer erwachsenen Person sicher und nach Absprache einen ausgewählten Trieb dicht am Boden abschneiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Schnittkurs am Beerenstrauch",
+   "s": {
+    "titel": "Schnittkurs am Beerenstrauch",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc5NjAnIGhlaWdodD0nNTUyJyB2aWV3Qm94PScwIDAgMjQwIDEzOCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cGF0aCBkPSdNNiAxMjBIMjM0JyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHBhdGggZD0nTTM1IDEyMHEtNy41IC0zMC44MDAwMDAwMDAwMDAwMDQgLTI1IC01Nicgc3Ryb2tlPScjYzRhMzc0JyBzdHJva2Utd2lkdGg9JzIuNScgZmlsbD0nbm9uZScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTI1LjEgODYuNGwtMTAgLTcnIHN0cm9rZT0nI2M0YTM3NCcgc3Ryb2tlLXdpZHRoPScxLjgnLz48Y2lyY2xlIGN4PScxMCcgY3k9JzUzJyByPSc5JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMScvPjx0ZXh0IHg9JzEwJyB5PSc1NycgZm9udC1zaXplPScxMScgdGV4dC1hbmNob3I9J21pZGRsZSc+MTwvdGV4dD48dGV4dCB4PSczNScgeT0nMTMzJyBmb250LXNpemU9JzExJyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZSc+QTwvdGV4dD48cGF0aCBkPSdNNTIgMTIwcS02LjAgLTQyLjkwMDAwMDAwMDAwMDAwNiAtMjAgLTc4JyBzdHJva2U9JyM3YzU1MzAnIHN0cm9rZS13aWR0aD0nNC41JyBmaWxsPSdub25lJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDIuNjExMTExMTExMTExMTE0IDk0LjBoOS4wJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggZD0nTTM1Ljk0NDQ0NDQ0NDQ0NDQ0IDY4LjBoOS4wJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggZD0nTTUwLjMyIDEwNC40bC0xMCAtNycgc3Ryb2tlPScjN2M1NTMwJyBzdHJva2Utd2lkdGg9JzEuOCcvPjxwYXRoIGQ9J000NS4zODY2NjY2NjY2NjY2NiA3OC40bDEwIC03JyBzdHJva2U9JyM3YzU1MzAnIHN0cm9rZS13aWR0aD0nMS44Jy8+PHBhdGggZD0nTTM3Ljc4NjY2NjY2NjY2NjY2IDUyLjM5OTk5OTk5OTk5OTk5bC0xMCAtNycgc3Ryb2tlPScjN2M1NTMwJyBzdHJva2Utd2lkdGg9JzEuOCcvPjxjaXJjbGUgY3g9JzMyJyBjeT0nMzEnIHI9JzknIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxJy8+PHRleHQgeD0nMzInIHk9JzM1JyBmb250LXNpemU9JzExJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4zPC90ZXh0Pjx0ZXh0IHg9JzUyJyB5PScxMzMnIGZvbnQtc2l6ZT0nMTEnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5CPC90ZXh0PjxwYXRoIGQ9J002OSAxMjBxLTQuNSAtNDguOTUgLTE1IC04OScgc3Ryb2tlPScjM2YyYTE3JyBzdHJva2Utd2lkdGg9JzYnIGZpbGw9J25vbmUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J002MC4zNzUgOTcuNzVoMTInIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxLjInLz48cGF0aCBkPSdNNTcuMCA3NS41aDEyJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggZD0nTTUyLjg3NSA1My4yNWgxMicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEuMicvPjxwYXRoIGQ9J002OC4xMjI1IDEwNi42NWwtMTAgLTcnIHN0cm9rZT0nIzNmMmExNycgc3Ryb2tlLXdpZHRoPScxLjgnLz48cGF0aCBkPSdNNjUuNzYgODQuNGwxMCAtNycgc3Ryb2tlPScjM2YyYTE3JyBzdHJva2Utd2lkdGg9JzEuOCcvPjxwYXRoIGQ9J002Mi4yNzI1MDAwMDAwMDAwMSA2Mi4xNWwtMTAgLTcnIHN0cm9rZT0nIzNmMmExNycgc3Ryb2tlLXdpZHRoPScxLjgnLz48cGF0aCBkPSdNNTcuNjYwMDAwMDAwMDAwMDA0IDM5Ljg5OTk5OTk5OTk5OTk5bDEwIC03JyBzdHJva2U9JyMzZjJhMTcnIHN0cm9rZS13aWR0aD0nMS44Jy8+PGNpcmNsZSBjeD0nNTQnIGN5PScyMCcgcj0nOScgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PSc1NCcgeT0nMjQnIGZvbnQtc2l6ZT0nMTEnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjQ8L3RleHQ+PHRleHQgeD0nNjknIHk9JzEzMycgZm9udC1zaXplPScxMScgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkM8L3RleHQ+PHBhdGggZD0nTTg2IDEyMHEtMy4wIC0zNi44NSAtMTAgLTY3JyBzdHJva2U9JyNhNjdjNGInIHN0cm9rZS13aWR0aD0nMy41JyBmaWxsPSdub25lJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzguNSA4Ni41aDcuMCcgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEuMicvPjxwYXRoIGQ9J004NC41NTk5OTk5OTk5OTk5OSA5OS45bC0xMCAtNycgc3Ryb2tlPScjYTY3YzRiJyBzdHJva2Utd2lkdGg9JzEuOCcvPjxwYXRoIGQ9J003OS43NTk5OTk5OTk5OTk5OSA2Ni40bDEwIC03JyBzdHJva2U9JyNhNjdjNGInIHN0cm9rZS13aWR0aD0nMS44Jy8+PGNpcmNsZSBjeD0nNzYnIGN5PSc0Micgcj0nOScgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PSc3NicgeT0nNDYnIGZvbnQtc2l6ZT0nMTEnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjI8L3RleHQ+PHRleHQgeD0nODYnIHk9JzEzMycgZm9udC1zaXplPScxMScgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkQ8L3RleHQ+PHBhdGggZD0nTTEwMyAxMjBxLTEuNSAtMzAuODAwMDAwMDAwMDAwMDA0IC01IC01Nicgc3Ryb2tlPScjYzRhMzc0JyBzdHJva2Utd2lkdGg9JzIuNScgZmlsbD0nbm9uZScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTEwMS4wMiA4Ni40bC0xMCAtNycgc3Ryb2tlPScjYzRhMzc0JyBzdHJva2Utd2lkdGg9JzEuOCcvPjxjaXJjbGUgY3g9Jzk4JyBjeT0nNTMnIHI9JzknIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxJy8+PHRleHQgeD0nOTgnIHk9JzU3JyBmb250LXNpemU9JzExJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4xPC90ZXh0Pjx0ZXh0IHg9JzEwMycgeT0nMTMzJyBmb250LXNpemU9JzExJyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZSc+RTwvdGV4dD48cGF0aCBkPSdNMTIwIDEyMHEwLjAgLTQyLjkwMDAwMDAwMDAwMDAwNiAwIC03OCcgc3Ryb2tlPScjN2M1NTMwJyBzdHJva2Utd2lkdGg9JzQuNScgZmlsbD0nbm9uZScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTExNS41IDk0LjBoOS4wJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggZD0nTTExNS41IDY4LjBoOS4wJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggZD0nTTEyMC4wIDEwNC40bC0xMCAtNycgc3Ryb2tlPScjN2M1NTMwJyBzdHJva2Utd2lkdGg9JzEuOCcvPjxwYXRoIGQ9J00xMjAuMCA3OC40bDEwIC03JyBzdHJva2U9JyM3YzU1MzAnIHN0cm9rZS13aWR0aD0nMS44Jy8+PHBhdGggZD0nTTEyMC4wIDUyLjM5OTk5OTk5OTk5OTk5bC0xMCAtNycgc3Ryb2tlPScjN2M1NTMwJyBzdHJva2Utd2lkdGg9JzEuOCcvPjxjaXJjbGUgY3g9JzEyMCcgY3k9JzMxJyByPSc5JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMScvPjx0ZXh0IHg9JzEyMCcgeT0nMzUnIGZvbnQtc2l6ZT0nMTEnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjM8L3RleHQ+PHRleHQgeD0nMTIwJyB5PScxMzMnIGZvbnQtc2l6ZT0nMTEnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5GPC90ZXh0PjxwYXRoIGQ9J00xMzcgMTIwcTEuNSAtMzAuODAwMDAwMDAwMDAwMDA0IDUgLTU2JyBzdHJva2U9JyNjNGEzNzQnIHN0cm9rZS13aWR0aD0nMi41JyBmaWxsPSdub25lJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTM4Ljk4MDAwMDAwMDAwMDAyIDg2LjRsLTEwIC03JyBzdHJva2U9JyNjNGEzNzQnIHN0cm9rZS13aWR0aD0nMS44Jy8+PGNpcmNsZSBjeD0nMTQyJyBjeT0nNTMnIHI9JzknIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxJy8+PHRleHQgeD0nMTQyJyB5PSc1NycgZm9udC1zaXplPScxMScgdGV4dC1hbmNob3I9J21pZGRsZSc+MTwvdGV4dD48dGV4dCB4PScxMzcnIHk9JzEzMycgZm9udC1zaXplPScxMScgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkc8L3RleHQ+PHBhdGggZD0nTTE1NCAxMjBxMy4wIC00OC45NSAxMCAtODknIHN0cm9rZT0nIzNmMmExNycgc3Ryb2tlLXdpZHRoPSc2JyBmaWxsPSdub25lJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTQ5Ljc1IDk3Ljc1aDEyJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggZD0nTTE1Mi4wIDc1LjVoMTInIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxLjInLz48cGF0aCBkPSdNMTU0Ljc1IDUzLjI1aDEyJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggZD0nTTE1NC41ODQ5OTk5OTk5OTk5OCAxMDYuNjVsLTEwIC03JyBzdHJva2U9JyMzZjJhMTcnIHN0cm9rZS13aWR0aD0nMS44Jy8+PHBhdGggZD0nTTE1Ni4xNiA4NC40bDEwIC03JyBzdHJva2U9JyMzZjJhMTcnIHN0cm9rZS13aWR0aD0nMS44Jy8+PHBhdGggZD0nTTE1OC40ODQ5OTk5OTk5OTk5OSA2Mi4xNWwtMTAgLTcnIHN0cm9rZT0nIzNmMmExNycgc3Ryb2tlLXdpZHRoPScxLjgnLz48cGF0aCBkPSdNMTYxLjU2IDM5Ljg5OTk5OTk5OTk5OTk5bDEwIC03JyBzdHJva2U9JyMzZjJhMTcnIHN0cm9rZS13aWR0aD0nMS44Jy8+PGNpcmNsZSBjeD0nMTY0JyBjeT0nMjAnIHI9JzknIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxJy8+PHRleHQgeD0nMTY0JyB5PScyNCcgZm9udC1zaXplPScxMScgdGV4dC1hbmNob3I9J21pZGRsZSc+NDwvdGV4dD48dGV4dCB4PScxNTQnIHk9JzEzMycgZm9udC1zaXplPScxMScgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkg8L3RleHQ+PHBhdGggZD0nTTE3MSAxMjBxNC41IC0zNi44NSAxNSAtNjcnIHN0cm9rZT0nI2E2N2M0Yicgc3Ryb2tlLXdpZHRoPSczLjUnIGZpbGw9J25vbmUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xNzMuNSA4Ni41aDcuMCcgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEuMicvPjxwYXRoIGQ9J00xNzMuMTYgOTkuOWwtMTAgLTcnIHN0cm9rZT0nI2E2N2M0Yicgc3Ryb2tlLXdpZHRoPScxLjgnLz48cGF0aCBkPSdNMTgwLjM1OTk5OTk5OTk5OTk5IDY2LjRsMTAgLTcnIHN0cm9rZT0nI2E2N2M0Yicgc3Ryb2tlLXdpZHRoPScxLjgnLz48Y2lyY2xlIGN4PScxODYnIGN5PSc0Micgcj0nOScgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PScxODYnIHk9JzQ2JyBmb250LXNpemU9JzExJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4yPC90ZXh0Pjx0ZXh0IHg9JzE3MScgeT0nMTMzJyBmb250LXNpemU9JzExJyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZSc+STwvdGV4dD48cGF0aCBkPSdNMTg4IDEyMHE2LjAgLTMwLjgwMDAwMDAwMDAwMDAwNCAyMCAtNTYnIHN0cm9rZT0nI2M0YTM3NCcgc3Ryb2tlLXdpZHRoPScyLjUnIGZpbGw9J25vbmUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xOTUuOTIgODYuNGwtMTAgLTcnIHN0cm9rZT0nI2M0YTM3NCcgc3Ryb2tlLXdpZHRoPScxLjgnLz48Y2lyY2xlIGN4PScyMDgnIGN5PSc1Mycgcj0nOScgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PScyMDgnIHk9JzU3JyBmb250LXNpemU9JzExJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4xPC90ZXh0Pjx0ZXh0IHg9JzE4OCcgeT0nMTMzJyBmb250LXNpemU9JzExJyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZSc+SjwvdGV4dD48cGF0aCBkPSdNMjA1IDEyMHE3LjUgLTMwLjgwMDAwMDAwMDAwMDAwNCAyNSAtNTYnIHN0cm9rZT0nI2M0YTM3NCcgc3Ryb2tlLXdpZHRoPScyLjUnIGZpbGw9J25vbmUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00yMTQuOSA4Ni40bC0xMCAtNycgc3Ryb2tlPScjYzRhMzc0JyBzdHJva2Utd2lkdGg9JzEuOCcvPjxjaXJjbGUgY3g9JzIzMCcgY3k9JzUzJyByPSc5JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMScvPjx0ZXh0IHg9JzIzMCcgeT0nNTcnIGZvbnQtc2l6ZT0nMTEnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjE8L3RleHQ+PHRleHQgeD0nMjA1JyB5PScxMzMnIGZvbnQtc2l6ZT0nMTEnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5LPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.575,
+     "breite": 94,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Strauch nach der Ernte (vereinfacht). Die Zahl sagt, wie viele Jahre der Trieb alt ist.",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Kreuze an, was weg soll. Zeile 1: Rote Johannisbeere. Zeile 2: Schwarze Johannisbeere.",
+     "loesung": "Rot: C, H, 2 bis 3 junge. Schwarz: B, C, D, F, H, I.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Trieb",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G",
+       "H",
+       "I",
+       "J",
+       "K"
+      ],
+      [
+       "Rot",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Schwarz",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 12,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32,0,0,0,0,0,0,0,0,0,0,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true,
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum schneidet man die beiden Sträucher verschieden? Beginne so: Die Rote trägt an …, die Schwarze …",
+     "loesung": "Die Rote trägt an 2 und 3 Jahre alten Trieben, die Schwarze am jungen Holz.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Deine Freundin schneidet im Oktober ihre Herbsthimbeere. Was rätst du ihr? Begründe.",
+     "loesung": "Alle Ruten bodennah weg. Sie trägt im selben Jahr.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zeichne einen Trieb, der nächstes Jahr bei deiner Roten Johannisbeere bleiben darf.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "sym": [
+      "malen"
+     ],
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 35,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "3",
+     "typ": "zeichnen"
+    }
+   ]
+  }
+ ]
+}

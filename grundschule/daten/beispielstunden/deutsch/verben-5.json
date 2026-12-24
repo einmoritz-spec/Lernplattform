@@ -1,0 +1,588 @@
+{
+ "thema": "deutsch/verben",
+ "titel": "Ich flumste, ich sang: Warum manche Verben aus der Reihe tanzen",
+ "kurz": "Die Kinder bilden die Gestern-Form von alten und erfundenen Verben, sortieren sie in drei Gruppen und formulieren eine Regel.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verben in die Vergangenheitsform setzen und zwischen regelmäßiger und unregelmäßiger Bildung unterscheiden und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Verben in ausgewählte Tempusformen setzen"
+   }
+  },
+  "grobziel2": "Im Gespräch Beobachtungen zur Sprache mitteilen und an die Beiträge anderer anknüpfen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "an Gesprächsbeiträge anderer anknüpfen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum es „malte“, aber „sang“ heißt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Erfinderverb „flumsen“",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zur Bildung der Vergangenheitsform",
+     "op": "äußern"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ergänzen des Satzes „Gestern flum…“",
+     "erw": "mit dem Grund, warum auch ein erfundenes Wort so klingt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ziehen der Verbkarten",
+     "mass": "richtig",
+     "inhalt": "Verben in die Gestern-Form",
+     "op": "setzen"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit sechs Verben in Sätzen mit „Gestern …“",
+     "erw": "auch mit der Du-Form im Präsens"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Forscherblatt",
+     "mass": "nachvollziehbar",
+     "inhalt": "Verben nach der Art ihrer Vergangenheitsform",
+     "op": "ordnen"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in die drei Gruppen mit der Prüfkarte",
+     "erw": "mit selbst gefundenen Verben einer Reihe wie singen, sang"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch über die Regel und die Eigenwilligen",
+     "mass": "an Beiträge anderer anknüpfend",
+     "inhalt": "an einem Beispiel die Bildung der Vergangenheit",
+     "op": "erklären"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „… ist eigenwillig, weil …“",
+     "erw": "auch am Fehler „ich singte“ eines jüngeren Kindes"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Heute flumse ich",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Heute flumse ich“ und wackelt dabei seltsam durch den Raum.\nFragt: „Und gestern? Gestern …?“\nFragt: „Warum sagt ihr alle ‚flumste‘? Das Wort gibt es gar nicht!“\nSagt dann: „Heute singe ich. Gestern …?“ und wartet. „Warum nicht ‚singte‘?“\nSchreibt die Frage an: „Warum tanzen manche Verben aus der Reihe?“",
+    "kinder": "Lachen und rufen: „flumste!“\nVermuten: „Man hängt einfach -te an.“, „Das macht man immer so.“\nRufen: „sang!“\nÜberlegen: „Das muss man wissen.“, „Das klingt sonst komisch.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das erfundene Wort zeigt, dass alle eine Regel im Kopf haben, ohne sie je gelernt zu haben. Das Gegenbeispiel „sang“ stört diese Sicherheit und macht die Frage zur eigenen.",
+    "kommentarAp": "Alle dürfen rufen, niemand kann sich blamieren, weil es das Wort nicht gibt."
+   },
+   {
+    "phase": "Sagen, dann prüfen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar die acht Verbkarten verdeckt.\nSagt: „Ein Kind zieht, das andere sagt: Gestern … . Ihr entscheidet zusammen und dann erst wird nachgesehen.“\nMacht mit „malen“ vor.\nHängt nach 6 Minuten die Prüfkarte auf und lässt vergleichen.\nFragt beim Rundgang: „Wo wart ihr unsicher? Woran habt ihr gezweifelt?“",
+    "kinder": "Ziehen abwechselnd und bilden den Satz: „Gestern sang er.“\nSchlagen in der Wörterliste nach oder sehen auf die Prüfkarte.\nLegen die unsicheren Karten an die Seite: „Heißt es brachte oder bringte?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verbkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Wörterbuch"
+     }
+    ],
+    "kommentar": "Erst sagen, dann nachschlagen: So wird die eigene Sprache zur Vermutung, die geprüft wird. Unsichere Formen sind der wertvolle Stoff für das Sortieren.",
+    "kommentarAp": "Der Partner ist Mitdenker, nicht Prüfer. Zögern darf sein.",
+    "auftrag": [
+     "10 Minuten",
+     "Sagt jedes Verb in der Gestern-Form. Prüft dann.",
+     "Zu zweit, abwechselnd",
+     "Prüfkarte nach 6 Minuten, Wörterbuch",
+     "Fertig, wenn alle Karten gezogen und geprüft sind.",
+     "Mit der Prüfkarte vergleichen",
+     "Verbkarten ziehen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit sechs Karten (malen, kaufen, simsen, fahren, singen, bringen) und spricht jedes Verb in einem Satz „Gestern … er …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zu fahren, lesen und laufen auch die Du-Form: du fährst, du liest, du läufst."
+     }
+    ]
+   },
+   {
+    "phase": "Drei Gruppen: Wer tanzt wie?",
+    "min": 13,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt drei Gruppen an die Tafel: „1 nur -te“, „2 Selbstlaut wechselt“, „3 beides“.\nSagt: „Legt eure Karten in drei Haufen und schreibt dann auf euer Blatt.“\nFragt beim Rundgang: „Was ist bei singen anders als bei malen? Und bei bringen?“\nBittet: „Sucht, welche Verben so ähnlich klingen wie singen, sang.“",
+    "kinder": "Sortieren und begründen: „Bei malen bleibt das a, bei singen wird aus i ein a.“\nFüllen die Tabelle aus.\nStellen fest: „bringen hat -te und trotzdem ein neues a.“\nFinden Reihen: singen–sang, finden–fand, trinken–trank.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verbkarten"
+     }
+    ],
+    "kommentar": "Das Sortieren macht aus Einzelfällen Muster. Die Kinder sehen, dass auch die Ausnahmen oft in Reihen auftreten, und merken sich Gruppen statt einzelner Wörter.",
+    "kommentarAp": "Jedes Kind füllt sein eigenes Blatt, die Sortierentscheidung wird zu zweit besprochen.",
+    "auftrag": [
+     "13 Minuten",
+     "Sortiert die Verben in drei Gruppen und schreibt sie auf.",
+     "Zu zweit sortieren, jeder schreibt",
+     "Prüfkarte, Selbstlaute als Stütze an der Tafel: a, e, i, o, u",
+     "Fertig, wenn Aufgabe 1 gelöst ist.",
+     "Zu zweit mit der Prüfkarte",
+     "Forscherblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst Aufgabe 1 mit den sechs Verben der ersten Runde (lesen und laufen bleiben weg). So ist jede der drei Gruppen dabei. Spricht jedes Verb in einem „Gestern …“-Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet auch Aufgabe 2 und erfindet in Aufgabe 3 ein eigenwilliges Verb mit Begründung."
+     }
+    ]
+   },
+   {
+    "phase": "Forscherkonferenz: Die Regel und die Eigenwilligen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt den drei Gruppen an der Tafel Namen: 1 „Die Regel“, 2 „Die Eigenwilligen“, 3 „Die Doppelten“.\nRuft Paare auf: Sie heften eine Karte dazu und begründen. Die Gestern-Form schreibt die Lehrkraft groß daneben.\nBittet die anderen anzuknüpfen: „Ich sehe das auch so, weil …“ oder „Das gehört woanders hin, weil …“.\nFragt: „Was haben simsen und flumsen gemeinsam?“\nFragt: „Warum ist es bei den neuen Wörtern so einfach, bei sang nicht?“\nHält den Satz der Kinder fest: „Neue Verben nehmen fast immer -te. Die Eigenwilligen und die Doppelten merken wir uns.“\nSagt: „Fachleute nennen die erste Gruppe regelmäßig, die beiden anderen unregelmäßig.“",
+    "kinder": "Heften ihre Karte an: „bringen gehört zu den Doppelten, weil es -te hat und ein a.“\nKnüpfen an: „Ich sehe das auch so, weil brachte hinten ein -te hat.“\nErgänzen: „Neue Wörter wie simsen haben die Regel.“\nVermuten: „Die alten Wörter sagt man so oft, dass man sie nicht ändert.“\nFormulieren den Merksatz mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verbkarten"
+     }
+    ],
+    "kommentar": "Der Merksatz entsteht aus der Sortierung der Kinder. „Fast immer“ bleibt stehen, weil Sprache sich verändert und nicht alles in eine Regel passt.",
+    "kommentarAp": "Jedes Paar trägt mit einer Karte zum gemeinsamen Plakat bei."
+   },
+   {
+    "phase": "Reflexion: Pauls kluger Fehler",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erzählt: „Der kleine Paul, vier Jahre alt, sagt: ‚Gestern singte ich.‘ Lacht ihr ihn aus oder ist er schlau?“\nFragt: „Welche Regel hat er benutzt?“\nTeilt Zettel aus: „Schreibe ein eigenwilliges Verb mit beiden Formen auf.“\nSammelt die Zettel und liest zwei vor.",
+    "kinder": "Antworten: „Er ist schlau, er hat die Regel.“, „Aber bei singen heißt es sang.“\nSchreiben: „gehen, ging“.\nHören zu und prüfen: „Passt das zu den Eigenwilligen?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 kleine Zettel"
+     }
+    ],
+    "kommentar": "Der Fehler eines jüngeren Kindes zeigt, dass die Regel nicht falsch ist, sondern nur zu weit angewendet wird. Damit bekommt die Antwort auf die Stundenfrage ihren Sinn.",
+    "kommentarAp": "Fehler werden als Leistung gewürdigt. Das entlastet Kinder, die selbst solche Formen sagen."
+   }
+  ],
+  "material": "Verbkarten für 12 Paare (k1)\n12 Wörterbücher mit Wörterliste\n24 kleine Zettel, Stifte, Klebestreifen oder Magnete",
+  "notizen": "Plan B\n– Wörterbuch zeigt die Gestern-Form nicht: nur die Prüfkarte verwenden.\n– Zeit knapp: nur Aufgabe 1, Aufgabe 2 mündlich in der Konferenz.\n\nErwartete Ergebnisse\n– Zu Aufgabe 2 passen: fand, trank, sprang. Weitere Formen: lachte, tanzte, chillte, dachte, rannte, rief, schrieb.\n– Viele Kinder sprechen im Alltag im Perfekt. Bei „Er …“ helfen Sätze wie „Es war einmal …“. „bringte“ und „lesste“ als Vermutung stehen lassen und am Ende prüfen.\n\nOrganisation\n– Karten nach der Stunde in Umschlägen aufheben, sie eignen sich für die Wiederholung.\n– Kinder mit anderer Familiensprache dürfen die Form in ihrer Sprache nennen. Niemand muss.",
+  "sachanalyse": "Die Regel\n– Regelmäßige Verben bilden das Präteritum aus Wortstamm und den Endungen -te, -test, -te, -ten, -tet, -ten [[gsg 44]]\n– Die schwach gebildeten Verben sind der Normalfall im Deutschen [[grschw]]\n– Neu gebildete Verben wie simsen oder zappen werden schwach gebeugt [[grschw]]\n– Neue Wörter wie mailen oder googeln kommen normalerweise als schwache Verben in die Sprache [[grzahl]]\nDie Eigenwilligen\n– Bei starken Verben kann sich der Stammvokal im Präteritum ändern, wie bei sprechen, sprach [[grschw]]\n– Starke Verben werden sehr häufig gebraucht, obwohl es nur etwa 170 einfache starke Verben gibt [[grstark]]\n– Im Mittelhochdeutschen gab es 349 starke Verben, heute sind es 169 [[grzahl]]\n– Bei backen gibt es beide Formen, backte und buk [[grzahl]]\n– Einige Verben haben die Endung -te und wechseln auch den Stamm, wie bringen, brachte [[grverb]]\nMit Personen und Zeiten\n– Manche Verben ändern schon im Präsens den Vokal, wie du fährst oder du läufst [[gsg 42]]\n– Ein Kind, das „gegebt“ sagt, beherrscht die schwache Bildung schon sehr gut [[grschw]]\n– Das Präteritum steht vor allem in Märchen, Geschichten und Erzählungen [[gsg 43]]",
+  "lernvoraussetzungen": "Die Kinder kennen Verben als Wörter für das, was jemand tut, und die Grundform. Sie können kurze Sätze bilden und im Wörterbuch nachschlagen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Verben in einem Satz finden und die Grundform nennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "ein Wort im Wörterbuch nachschlagen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Verben bekommen in der Vergangenheit ein -te, auch „ich gehte“."
+    },
+    {
+     "t": "Ein Wort, das anders gebildet wird, ist einfach falsch oder ein Fehler."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weniger Karten und Satzrahmen „Gestern … er …“ für Kinder, die Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Du-Form und eigenes eigenwilliges Verb für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Selbstlaute an der Tafel als Stütze beim Vergleichen",
+     "art": "sprache"
+    },
+    {
+     "t": "Prüfkarte erst nach der Vermutung aufhängen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Verbkarten für 12 Paare drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Forscherblatt 24-mal kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Prüfkarte groß drucken und verdeckt bereithalten",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, ob die Wörterbücher die Gestern-Form nennen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Verbkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "malen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "kaufen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "simsen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "fahren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "singen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lesen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "laufen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bringen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfkarte zum Aushängen",
+    "art": "text",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "text": "Grundform → in der Geschichte\nmalen → er malte\nkaufen → er kaufte\nsimsen → er simste\nfahren → er fuhr (du fährst)\nsingen → er sang\nlesen → er las (du liest)\nlaufen → er lief (du läufst)\nbringen → er brachte"
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild: Die Regel und die Eigenwilligen",
+    "art": "text",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "text": "Gestern und damals: Wie heißt das Verb?\n\nDIE REGEL (regelmäßig): -te ans Ende\nich flumste, ich malte, ich simste\n\nDIE EIGENWILLIGEN (unregelmäßig): der Selbstlaut wechselt\nich sang, ich lief, ich las\n\nDIE DOPPELTEN (auch unregelmäßig): beides zugleich\nich brachte, ich dachte\n\nNeue Verben nehmen fast immer die Regel.\nDie Eigenwilligen und die Doppelten merken wir uns."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Erfinderverb „flumsen“ mit eigenen Worten eine Vermutung zur Bildung der Vergangenheitsform äußern.",
+   "Die Schülerinnen und Schüler können beim Ziehen der Verbkarten richtig Verben in die Gestern-Form setzen.",
+   "Die Schülerinnen und Schüler können mit dem Forscherblatt nachvollziehbar Verben nach der Art ihrer Vergangenheitsform ordnen.",
+   "Die Schülerinnen und Schüler können im Gespräch über die Regel und die Eigenwilligen an Beiträge anderer anknüpfend an einem Beispiel die Bildung der Vergangenheit erklären."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Backte oder buk?",
+   "min": 6,
+   "soz": [
+    "kl",
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schreibt „backen“ an und fragt: „Gestern hat Oma Brot …?“\nSammelt: „backte“, „buk“, „gebacken“.\nSagt: „Beide Formen gibt es. Fragt zu Hause oder bei Erwachsenen an der Schule: Sagst du backte oder buk?“\nFragt: „Was glaubt ihr, welche Form in hundert Jahren noch gesagt wird?“",
+   "kinder": "Raten und sprechen mit dem Partner.\nVermuten: „backte gewinnt, das ist die Regel.“\nNotieren die Frage für zu Hause.",
+   "medien": [],
+   "kommentar": "Lohnt sich für schnelle Klassen. Die Kinder sehen, dass Sprache sich verändert und manche Verben gerade zur Regel wechseln.",
+   "kommentarAp": "Die Hausfrage darf, muss aber nicht beantwortet werden."
+  },
+  "dida": {
+   "exemplar": "An acht Verben und einem Fantasiewort zeigt sich, wie eine Sprache zugleich Regel und Ausnahme hat. Die Kinder entdecken an diesen Beispielen, dass man eine Form auch dann bilden kann, wenn man das Wort nie gehört hat, und dass man andere einfach lernen muss.",
+   "gegenwart": "Drittklässler erzählen täglich von gestern und hören dabei Formen wie „ich ging“ und „du kamst“ in Geschichten. Manche sagen selbst noch „gehte“ oder „singte“, andere hören solche Formen von jüngeren Geschwistern.",
+   "zukunft": "In den folgenden Jahren brauchen die Kinder die Stammformen für das Erzählen und das Perfekt, später auch in Fremdsprachen, wo wieder regelmäßige und unregelmäßige Verben auftreten.",
+   "struktur": "Die regelmäßige Bildung hängt nur an der Endung. Bei den eigenwilligen Verben ändert sich der Selbstlaut, oft in Reihen wie i zu a. Einige verbinden beides. Ob ein Verb neu oder alt und häufig ist, hilft zu erklären, zu welcher Gruppe es gehört.",
+   "zugang": "Ein erfundenes Verb bringt alle auf dieselbe Antwort und macht die eigene Regel sichtbar. Das Gegenbeispiel „sang“ erzeugt die Frage, die das Sortieren und die Konferenz beantworten.",
+   "reduktion": "Betrachtet wird nur das Präteritum in der Einzahl mit „ich“ oder „er“. Dort sind beide Formen gleich und der Selbstlautwechsel fällt klar auf. Partizip und Ablautreihen mit Fachnamen fehlen. „Neue Verben nehmen fast immer -te“ ist gerechtfertigt, denn neue Wörter kommen normalerweise schwach in die Sprache.",
+   "methodik": "Erst sagen die Kinder ihre Vermutung, dann wird geprüft. Ein Lehrervortrag zur Regel nähme ihnen die Entdeckung. Das Sortieren mit eigenen Karten zwingt zur Entscheidung, die Konferenz macht aus Paarergebnissen ein gemeinsames Plakat.",
+   "diff": "Alle vermuten, sortieren und begründen. Basis arbeitet mit sechs Verben und „Gestern …“-Sätzen. Erweitert nimmt die Du-Form dazu, sucht Reihen und erfindet ein eigenwilliges Verb. Stockt ein Kind, fragt die Lehrkraft: „Wie würde es in einem Märchen klingen?“",
+   "schwierig": "Kinder antworten im Perfekt („hat gesungen“): Die Lehrkraft lässt den Satz mit „Es war einmal“ beginnen. „bringte“ erscheint als Antwort: Es wird als Vermutung notiert und mit der Prüfkarte geprüft, ohne Tadel. Beim erfundenen Verb sagt ein Kind „flamste“: Die Lehrkraft fragt die Klasse, was den Selbstlaut ändern würde."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Wer tanzt aus der Reihe?",
+   "s": {
+    "titel": "Forscherblatt: Wer tanzt aus der Reihe?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die Vergangenheit auf. Schreibe dann die Gruppe als Zahl dazu.\n1 = nur -te · 2 = der Selbstlaut wechselt · 3 = beides",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Grundform",
+       "Gestern: er …",
+       "Gruppe"
+      ],
+      [
+       "malen",
+       "[malte]",
+       "[1]"
+      ],
+      [
+       "kaufen",
+       "[kaufte]",
+       "[1]"
+      ],
+      [
+       "simsen",
+       "[simste]",
+       "[1]"
+      ],
+      [
+       "fahren",
+       "[fuhr]",
+       "[2]"
+      ],
+      [
+       "singen",
+       "[sang]",
+       "[2]"
+      ],
+      [
+       "lesen",
+       "[las]",
+       "[2]"
+      ],
+      [
+       "laufen",
+       "[lief]",
+       "[2]"
+      ],
+      [
+       "bringen",
+       "[brachte]",
+       "[3]"
+      ]
+     ],
+     "zl": 9,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45, 0, 30",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Suche zwei Verben, die so tanzen wie **singen, sang**. Schreibe beide Formen auf.",
+     "loesung": "Zum Beispiel: finden, fand · trinken, trank · springen, sprang",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde ein Verb, das so tanzt wie **singen**. Würden es andere auch so sagen? Begründe.",
+     "loesung": "Zum Beispiel: flingen, ich flang. Viele würden trotzdem „flingte“ sagen, weil neue Verben meist die Regel nehmen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

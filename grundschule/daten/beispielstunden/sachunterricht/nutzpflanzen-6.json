@@ -1,0 +1,696 @@
+{
+ "thema": "sachunterricht/nutzpflanzen",
+ "titel": "Äpfel mit Leiter oder ohne? Streuobstwiese und Plantage",
+ "kurz": "Die Kinder bauen zwei Obstgärten auf dem Boden, pflücken im Spiel und finden heraus, warum die alte Wiese vielen Tieren ein Zuhause bietet.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/landwirtschaft"
+ ],
+ "plan": {
+  "grobziel": "Lebensbedingungen von Tieren in Obstplantage und Streuobstwiese erkunden und vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene standortspezifische Lebensbedingungen von Tieren und Pflanzen erkunden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, in welchem Obstgarten viele Tiere wohnen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den beiden Bodenmodellen",
+     "mass": "mit den Wörtern Plantage und Streuobstwiese",
+     "inhalt": "mindestens zwei Unterschiede der beiden Obstgärten",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Bäume mit „hoch“ und „klein“",
+     "erw": "zu Höhe, Abstand und Obstarten in ganzen Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Pflückspiel",
+     "mass": "mit den gezählten Äpfeln",
+     "inhalt": "das Ernten an kleinen und an hohen Bäumen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „mehr“ und „weniger“",
+     "erw": "mit dem Grund, den ein Obstbauer für kleine Bäume hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einer Tierkarte",
+     "mass": "passend zu dem, was das Tier braucht,",
+     "inhalt": "einem Tier einen Platz in den Obstgärten",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Karte und Zeigen der Stelle",
+     "erw": "mit dem Vergleich, was im anderen Garten fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Satz auf dem Blatt oder im Kreis",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum beide Obstgärten gebraucht werden und die Streuobstwiese geschützt ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Tier, das auf der Wiese wohnt",
+     "erw": "mit beiden Seiten: viel Ernte und viel Lebensraum"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo würdest du pflücken?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die beiden Bilder „Garten A“ und „Garten B“ in die Mitte und einen Korb mit drei Äpfeln dazu. Wartet ab.\nFragt: „In welchem Garten würdest du lieber Äpfel pflücken? Stell dich in Gedanken hinein.“\nLässt jedes Kind still mit dem Finger auf A oder B zeigen und zählt laut.\nFragt nach: „Warum dort?“ Dann: „Und wenn du ein Tier wärst, wo würdest du wohnen?“\nSagt: „Heute finden wir heraus, in welchem Obstgarten viele Tiere wohnen können.“",
+    "kinder": "Schauen die Bilder an und zeigen auf eines.\nBegründen zum Beispiel: „In A komme ich an die Äpfel.“ „In B kann man klettern.“\nVermuten beim Tier: „In B, da ist ein Loch im Baum.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bilder der zwei Obstgärten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Korb mit 3 Äpfeln"
+     }
+    ],
+    "kommentar": "Die Frage nach dem eigenen Pflücken ist leicht zu beantworten. Der Wechsel zum Tier öffnet die zweite Sicht, um die es in der Stunde geht."
+   },
+   {
+    "phase": "Genau hinschauen: Was ist anders?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt beide Bilder an die Tafel. Fragt: „Was ist bei den Bäumen anders?“\nHilft mit Impulsen: „Wie hoch? Wie stehen sie? Sehen alle gleich aus? Was ist am Boden?“\nSchreibt die Antworten in zwei Spalten und nennt die Namen: „A ist eine Plantage. B ist eine Streuobstwiese. Die Bäume sind dort über die Wiese verstreut.“\nSagt: „Jetzt bauen wir beide Gärten groß auf dem Boden.“",
+    "kinder": "Vergleichen: „In A sind die Bäume klein.“ „Die stehen in Reihen.“ „In B sind Blumen und ein Loch im Baum.“\nSprechen die beiden Namen nach und klatschen die Silben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bilder der zwei Obstgärten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwei Spalten ordnen die Beobachtungen, bevor gebaut wird. So wissen die Kinder, woran sie ihren Garten erkennen."
+   },
+   {
+    "phase": "Wir bauen zwei Obstgärten",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hat zwei gleich große Tücher ausgelegt, eines für jeden Garten.\nTeilt vier Gruppen zu sechst ein und verteilt die Baumkarten und Stifte.\nZeigt kurz: erst anmalen und ausschneiden, dann auf das Tuch legen.\nGeht herum und fragt: „Woran sieht man, dass euer Baum alt ist?“ „Warum liegen eure Bäume so eng?“\nGibt nach 13 Minuten das Zeichen zum Auslegen.",
+    "kinder": "Malen und schneiden ihre Bäume aus.\nLegen sie auf ihr Tuch: In der Plantage in vier geraden Reihen an Wollfäden, auf der Wiese verstreut mit viel Platz.\nStreuen Gras und Blumen aus Papier dazu.\nZeigen sich am Ende beide Gärten und zählen die Bäume.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kleine Bäume für die Plantage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Große Bäume für die Wiese"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Tücher, 4 Wollfäden, Scheren, Stifte, grüne und bunte Papierreste"
+     }
+    ],
+    "kommentar": "Die Tücher sind gleich groß. Dadurch fällt ohne Erklärung auf, dass in der Plantage viel mehr Bäume Platz haben.",
+    "auftrag": [
+     "22 Minuten",
+     "Malt, schneidet und legt eure Bäume auf euer Tuch.",
+     "In der Sechsergruppe, jedes Kind hat einen Anteil",
+     "Die Bilder an der Tafel",
+     "Fertig, wenn alle Bäume liegen und der Boden gestaltet ist.",
+     "Vergleicht euer Tuch mit dem Bild.",
+     "Bodenmodell Plantage oder Streuobstwiese"
+    ],
+    "teile": [
+     {
+      "n": "Plantage (2 Gruppen)",
+      "t": "Jedes Kind malt und schneidet zwei kleine Bäumchen. Zusammen legen die 12 Kinder 24 Bäume in vier Reihen und streifen zwischen die Reihen kurzes Gras."
+     },
+     {
+      "n": "Wiese (2 Gruppen)",
+      "t": "Je zwei Kinder gestalten einen der sechs großen Bäume. Sie malen Früchte und die schwarze Höhle oder den toten Ast aus und legen hohes und kurzes Gras, Blumen und ein Häufchen Laub dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Pflückspiel: Mit Leiter oder ohne?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hat an vier Bahnen je eine Leiter aus fünf Klebestreifen aufgeklebt. Niemand steigt auf etwas.\nMacht vor: Plantage heißt zwei Schritte gehen, einen „Apfel“ nehmen, zurück. Hochstamm heißt jede Sprosse hin und jede Sprosse zurück, dann erst ablegen.\nStellt die Schachtel zuerst zwei Schritte vor jede Gruppe, danach hinter das Ende der Leiter.\nStartet je eine Minute mit der Sanduhr, erst Plantage, dann Hochstamm.\nTrägt die Zahlen an der Tafel ein und fragt: „Wo habt ihr mehr geschafft? Warum?“\nSagt: „Das ist ein Spiel. Es macht nach, dass das Klettern Zeit kostet.“",
+    "kinder": "Stellen sich in ihrer Gruppe hintereinander auf und pflücken nacheinander je einen Apfel.\nZählen nach jeder Runde die Steine im Korb in Fünfern.\nSagen: „Ohne Leiter haben wir mehr.“ „Das Klettern dauert.“\nVermuten: „Darum pflanzt man kleine Bäume.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 30 Muggelsteine in einer Schachtel, 1 Korb, 5 Klebestreifen als Leiter"
+     },
+     {
+      "typ": "frei",
+      "name": "Sanduhr 1 Minute"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder spüren selbst, warum kleine Bäume für die Ernte praktisch sind. Erst dann ist es eine echte Frage, weshalb es die hohen Bäume noch gibt.",
+    "auftrag": [
+     "14 Minuten",
+     "Pflückt nacheinander, jedes Kind immer nur einen Apfel.",
+     "In eurer Gruppe",
+     "Die Lehrkraft macht es vor.",
+     "Fertig nach zwei Runden von je einer Minute.",
+     "Zählt die Äpfel im Korb.",
+     "Pflückspiel"
+    ]
+   },
+   {
+    "phase": "Wer zieht wo ein?",
+    "min": 14,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Paar eine Tierkarte.\nSagt: „Lest, was euer Tier braucht. Sucht in beiden Gärten. Legt die Karte dorthin, wo es alles findet.“\nRuft dann die Tiere nacheinander auf, gleiche Tiere zusammen: „Was braucht ihr? Wo habt ihr es gefunden?“\nFragt beim Marienkäfer und Schmetterling: „Fändet ihr das auch in der Plantage?“\nZählt die Karten auf beiden Tüchern.",
+    "kinder": "Lesen die Karte zu zweit, suchen und legen.\nBerichten: „Unser Kauz braucht eine Höhle. Die ist nur im alten Baum.“\nMerken: „Blätter und Blüten gibt es in beiden Gärten.“\nZählen und stellen fest, dass auf der Wiese mehr Tiere liegen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Jedes Tier stellt eine prüfbare Bedingung. Weil manche auch in die Plantage passen, entsteht kein falsches Bild vom leeren Obstfeld.",
+    "auftrag": [
+     "10 Minuten suchen, 6 Minuten berichten",
+     "Lest, sucht und legt eure Tierkarte.",
+     "Zu zweit",
+     "Das Bild auf der Karte, Vorlesen durch die Lehrkraft",
+     "Fertig, wenn die Karte liegt und ihr einen Satz sagen könnt.",
+     "Die Klasse prüft: Ist das, was das Tier braucht, dort zu sehen?",
+     "Tierkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Paar legt die Karte und zeigt im Garten die Stelle: „Hier ist die Höhle.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Paar prüft beide Gärten und sagt, was in dem anderen Garten fehlt oder ob das Tier dort auch leben könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Warum braucht man beides?",
+    "min": 16,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest die zwei erfundenen Stimmen vor und fragt: „Was ist Frau Berger wichtig? Was ist Herrn Yilmaz wichtig?“\nErzählt: „Viele alte Wiesen sind verschwunden, weil man dort gebaut hat oder sich die Arbeit nicht lohnte. Seit 2022 sind Streuobstwiesen durch ein Gesetz geschützt.“\nVerteilt das Blatt, liest die Aufgaben vor und geht herum.",
+    "kinder": "Antworten: „Sie will viele Äpfel.“ „Er will, dass Tiere da wohnen.“\nMalen in die beiden Felder je einen Garten mit einem Tier.\nSchreiben ihren Satz und lesen ihn dem Nachbarkind vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zwei erfundene Stimmen zum Vorlesen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Obstgärten"
+     }
+    ],
+    "kommentar": "Beide Stimmen haben einen guten Grund. Die Kinder halten fest, was jeder Garten leistet, statt einen für schlecht zu erklären.",
+    "auftrag": [
+     "8 Minuten",
+     "Male beide Gärten und schreibe deinen Satz.",
+     "Allein, dann dem Nachbarkind vorlesen",
+     "Die Tafel und die Wörter Höhle, Äpfel, Leiter",
+     "Fertig, wenn beide Bilder und ein Satz da sind.",
+     "Nachbarkind hört: Gibt es einen Grund mit „weil“ oder ein Tier?",
+     "Blatt „Zwei Obstgärten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder malen beide Gärten und schreiben den Satz mit den Wörtern aus Aufgabe 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 3: Sie erklären mit „weil“, warum die Wiese geschützt wird, obwohl die Plantage schneller zu ernten ist."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Obstgarten-Rat",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Sammelt die Kinder um die beiden Tücher.\nZeigt noch einmal Bild A und B: „Zu Beginn habt ihr gezeigt, wo ihr pflücken möchtet. Würdest du jetzt anders zeigen?“\nFragt: „Was geben uns beide Gärten? Was hat nur die Wiese für die Tiere?“\nBlitzlicht: „Ein Satz: Ich habe herausgefunden, dass …“",
+    "kinder": "Zeigen erneut und sagen, ob sich etwas geändert hat.\nAntworten: „Beide geben Obst.“ „Die Wiese hat Höhlen und totes Holz.“\nSagen reihum ihren Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bilder der zwei Obstgärten"
+     },
+     {
+      "typ": "frei",
+      "name": "die beiden Bodenmodelle"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf das erste Zeigen macht den Zuwachs sichtbar. Niemand muss seine Meinung ändern, aber jede Meinung bekommt nun einen Grund."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wenn das Wetter nicht mitspielt",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt zuerst eine blaue Schneeflocke aus Papier auf beide Gärten: „Es ist kalt, gerade wenn die Bäume blühen.“\nFragt: „Was passiert mit den Blüten? Gibt es dann Äpfel?“\nLegt danach Regentropfen auf den Kirschbaum: „Es regnet wochenlang. Die Kirschen sind fast reif.“",
+   "kinder": "Vermuten: „Dann kommen keine Bienen an die Blüten.“ „Es gibt weniger Äpfel.“\nErfahren, dass verregnete Kirschen platzen können, und merken, dass das Wetter beide Gärten trifft.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Schneeflocke und einige Tropfen aus blauem Papier"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Die Kinder übertragen auf beide Gärten, dass Obst vom Wetter abhängt. Das Stundenziel ist auch ohne diesen Teil erreicht."
+  },
+  "material": "2 gleich große Tücher oder Packpapierbahnen (etwa 1,5 × 2 m), 4 Wollfäden\nBaumkarten: 24 kleine Bäume, 6 große Bäume; 12 Tierkarten\n12 Scheren, Buntstifte, grüne, bunte und braune Papierreste\nPflückspiel: 120 Muggelsteine in 4 Schachteln, 4 Körbe, Malerkrepp für 4 Leitern, 1-Minuten-Sanduhr\n1 Korb mit 3 Äpfeln, 24 Blätter b1\nReserve: 1 Schneeflocke und einige Tropfen aus blauem Papier",
+  "notizen": "Plan B\n– Kein Platz für die Leitern: im Flur oder in der Turnhalle spielen, sonst zwei Gruppen nacheinander.\n– Zeit knapp: Große Bäume schon ausgeschnitten bereitlegen.\nErwartete Ergebnisse\n– Ohne Leiter liegen nach einer Minute deutlich mehr Steine im Korb.\n– Auf der Wiese liegen die meisten Tierkarten. Marienkäfer und Schmetterling passen auch in die Plantage.\nSicherheit\n– Niemand steigt auf Stühle oder Tische. Die Leiter liegt nur auf dem Boden.\n– Muggelsteine nicht in den Mund. Beim Spiel gehen, nicht rennen.\nWissen für Rückfragen\n– Auch Plantagen sind nicht ohne Tiere. Mit Nistkästen oder Blühstreifen kann man ihnen helfen.",
+  "sachanalyse": "Zwei Arten, Obst anzubauen\n– Die Streuobstwiese ist eine traditionelle Form des Obstbaus mit hochstämmigen Bäumen, meist verschieden alt und oft mit verschiedenen Obstarten [[laf 71]]\n– Ihr Gegenstück ist der intensive Anbau kleiner Niederstammbäume auf Plantagen [[laf 71]]\n– Im heute üblichen Anbau stehen kleine, spindelförmige Bäume dicht an dicht, bis zu 35-mal so viele wie früher [[laf 69]]\n– Für die erwerbsmäßige Apfelernte braucht man meistens keine Leitern mehr [[laf 69]]\nLebensraum\n– Die Streuobstwiese ist für über 5.000 Tier- und Pflanzenarten der ideale Lebensraum, darunter bedrohte wie Steinkauz und Siebenschläfer [[laf 71]]\n– Die Wiesen wurden seit Mitte des letzten Jahrhunderts zurückgedrängt, etwa durch Haus- und Straßenbau und weil sie sich wirtschaftlich kaum lohnen [[laf 71]]\n– Seit 2022 sind Streuobstwiesen gesetzlich geschützt [[laf 71]]\nObst aus Deutschland\n– Birnen, Kirschen, Pflaumen und vor allem Äpfel machen fast 90 Prozent der Obsternte aus [[laf 66]]\n– Ist es zur Baumblüte zu kalt, werden die Blüten nicht bestäubt, und verregnete Sommer bringen Kirschen zum Platzen [[laf 75]]",
+  "lernvoraussetzungen": "Die Kinder kennen Äpfel und Bäume aus ihrem Alltag. Sie schneiden mit der Schere, zählen in Fünfern und lesen kurze Sätze. Eine Obstwiese muss niemand kennen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge nach Größe und Lage vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "bis 30 sicher zählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit kurze Sätze lesen und absprechen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Obstgarten sieht überall gleich aus."
+    },
+    {
+     "t": "Tiere finden in jedem Baum ein Zuhause."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tierkarten vorlesen lassen und Stellen zeigen statt erklären",
+     "art": "diff"
+    },
+    {
+     "t": "Begründung mit beiden Seiten für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Plantage und Streuobstwiese mit Bild und Silbenklatschen einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Leitern und Tücher vor der Stunde auslegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den beiden Bodenmodellen mit den Wörtern Plantage und Streuobstwiese mindestens zwei Unterschiede der beiden Obstgärten beschreiben.",
+   "Der Schüler kann nach dem Pflückspiel mit den gezählten Äpfeln das Ernten an kleinen und an hohen Bäumen vergleichen.",
+   "Der Schüler kann mit einer Tierkarte passend zu dem, was das Tier braucht, einem Tier einen Platz in den Obstgärten zuordnen.",
+   "Der Schüler kann im Satz auf dem Blatt oder im Kreis mit einem Grund erklären, warum beide Obstgärten gebraucht werden und die Streuobstwiese geschützt ist."
+  ],
+  "vorher": [
+   {
+    "t": "Baumkarten und Tierkarten drucken, Tierkarten ausschneiden (Bäume schneiden die Kinder)",
+    "tage": 2
+   },
+   {
+    "t": "Zwei Tücher, Wollfäden, Muggelsteine und Papierreste bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Platz für vier Pflückbahnen klären und Leitern mit Malerkrepp aufkleben",
+    "tage": 0
+   },
+   {
+    "t": "Die Stimmen von Frau Berger und Herrn Yilmaz einmal laut lesen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bilder der zwei Obstgärten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Garten A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 42h196'/><path d='M14 42v-8'/><path d='M14 9l8 25h-16z' fill='white'/><circle cx='12' cy='25' r='2' fill='black'/><circle cx='16' cy='30' r='2' fill='black'/><path d='M33 42v-8'/><path d='M33 9l8 25h-16z' fill='white'/><circle cx='31' cy='25' r='2' fill='black'/><circle cx='35' cy='30' r='2' fill='black'/><path d='M52 42v-8'/><path d='M52 9l8 25h-16z' fill='white'/><circle cx='50' cy='25' r='2' fill='black'/><circle cx='54' cy='30' r='2' fill='black'/><path d='M71 42v-8'/><path d='M71 9l8 25h-16z' fill='white'/><circle cx='69' cy='25' r='2' fill='black'/><circle cx='73' cy='30' r='2' fill='black'/><path d='M90 42v-8'/><path d='M90 9l8 25h-16z' fill='white'/><circle cx='88' cy='25' r='2' fill='black'/><circle cx='92' cy='30' r='2' fill='black'/><path d='M109 42v-8'/><path d='M109 9l8 25h-16z' fill='white'/><circle cx='107' cy='25' r='2' fill='black'/><circle cx='111' cy='30' r='2' fill='black'/><path d='M128 42v-8'/><path d='M128 9l8 25h-16z' fill='white'/><circle cx='126' cy='25' r='2' fill='black'/><circle cx='130' cy='30' r='2' fill='black'/><path d='M147 42v-8'/><path d='M147 9l8 25h-16z' fill='white'/><circle cx='145' cy='25' r='2' fill='black'/><circle cx='149' cy='30' r='2' fill='black'/><path d='M166 42v-8'/><path d='M166 9l8 25h-16z' fill='white'/><circle cx='164' cy='25' r='2' fill='black'/><circle cx='168' cy='30' r='2' fill='black'/><path d='M185 42v-8'/><path d='M185 9l8 25h-16z' fill='white'/><circle cx='183' cy='25' r='2' fill='black'/><circle cx='187' cy='30' r='2' fill='black'/><path d='M2 82h196'/><path d='M14 82v-8'/><path d='M14 49l8 25h-16z' fill='white'/><circle cx='12' cy='65' r='2' fill='black'/><circle cx='16' cy='70' r='2' fill='black'/><path d='M33 82v-8'/><path d='M33 49l8 25h-16z' fill='white'/><circle cx='31' cy='65' r='2' fill='black'/><circle cx='35' cy='70' r='2' fill='black'/><path d='M52 82v-8'/><path d='M52 49l8 25h-16z' fill='white'/><circle cx='50' cy='65' r='2' fill='black'/><circle cx='54' cy='70' r='2' fill='black'/><path d='M71 82v-8'/><path d='M71 49l8 25h-16z' fill='white'/><circle cx='69' cy='65' r='2' fill='black'/><circle cx='73' cy='70' r='2' fill='black'/><path d='M90 82v-8'/><path d='M90 49l8 25h-16z' fill='white'/><circle cx='88' cy='65' r='2' fill='black'/><circle cx='92' cy='70' r='2' fill='black'/><path d='M109 82v-8'/><path d='M109 49l8 25h-16z' fill='white'/><circle cx='107' cy='65' r='2' fill='black'/><circle cx='111' cy='70' r='2' fill='black'/><path d='M128 82v-8'/><path d='M128 49l8 25h-16z' fill='white'/><circle cx='126' cy='65' r='2' fill='black'/><circle cx='130' cy='70' r='2' fill='black'/><path d='M147 82v-8'/><path d='M147 49l8 25h-16z' fill='white'/><circle cx='145' cy='65' r='2' fill='black'/><circle cx='149' cy='70' r='2' fill='black'/><path d='M166 82v-8'/><path d='M166 49l8 25h-16z' fill='white'/><circle cx='164' cy='65' r='2' fill='black'/><circle cx='168' cy='70' r='2' fill='black'/><path d='M185 82v-8'/><path d='M185 49l8 25h-16z' fill='white'/><circle cx='183' cy='65' r='2' fill='black'/><circle cx='187' cy='70' r='2' fill='black'/><path d='M2 122h196'/><path d='M14 122v-8'/><path d='M14 89l8 25h-16z' fill='white'/><circle cx='12' cy='105' r='2' fill='black'/><circle cx='16' cy='110' r='2' fill='black'/><path d='M33 122v-8'/><path d='M33 89l8 25h-16z' fill='white'/><circle cx='31' cy='105' r='2' fill='black'/><circle cx='35' cy='110' r='2' fill='black'/><path d='M52 122v-8'/><path d='M52 89l8 25h-16z' fill='white'/><circle cx='50' cy='105' r='2' fill='black'/><circle cx='54' cy='110' r='2' fill='black'/><path d='M71 122v-8'/><path d='M71 89l8 25h-16z' fill='white'/><circle cx='69' cy='105' r='2' fill='black'/><circle cx='73' cy='110' r='2' fill='black'/><path d='M90 122v-8'/><path d='M90 89l8 25h-16z' fill='white'/><circle cx='88' cy='105' r='2' fill='black'/><circle cx='92' cy='110' r='2' fill='black'/><path d='M109 122v-8'/><path d='M109 89l8 25h-16z' fill='white'/><circle cx='107' cy='105' r='2' fill='black'/><circle cx='111' cy='110' r='2' fill='black'/><path d='M128 122v-8'/><path d='M128 89l8 25h-16z' fill='white'/><circle cx='126' cy='105' r='2' fill='black'/><circle cx='130' cy='110' r='2' fill='black'/><path d='M147 122v-8'/><path d='M147 89l8 25h-16z' fill='white'/><circle cx='145' cy='105' r='2' fill='black'/><circle cx='149' cy='110' r='2' fill='black'/><path d='M166 122v-8'/><path d='M166 89l8 25h-16z' fill='white'/><circle cx='164' cy='105' r='2' fill='black'/><circle cx='168' cy='110' r='2' fill='black'/><path d='M185 122v-8'/><path d='M185 89l8 25h-16z' fill='white'/><circle cx='183' cy='105' r='2' fill='black'/><circle cx='187' cy='110' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Garten B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 122h196'/><path d='M34 122v-40h8v40'/><circle cx='38' cy='60' r='26' fill='white'/><circle cx='28' cy='52' r='3' fill='black'/><circle cx='48' cy='60' r='3' fill='black'/><circle cx='40' cy='44' r='3' fill='black'/><path d='M99 122v-48h8v48'/><circle cx='103' cy='44' r='34' fill='white'/><ellipse cx='103' cy='104' rx='3' ry='6' fill='black'/><circle cx='88' cy='38' r='3' fill='black'/><circle cx='118' cy='50' r='3' fill='black'/><circle cx='104' cy='26' r='3' fill='black'/><path d='M130 52l20-12M142 45l2-10'/><path d='M166 122v-26h8v26'/><circle cx='170' cy='82' r='18' fill='white'/><circle cx='164' cy='80' r='3' fill='black'/><circle cx='178' cy='86' r='3' fill='black'/><path d='M10 122l-3-9M10 122v-12M10 122l3-9'/><path d='M20 122l-3-9M20 122v-12M20 122l3-9'/><path d='M62 122l-3-9M62 122v-12M62 122l3-9'/><path d='M70 122l-3-9M70 122v-12M70 122l3-9'/><path d='M130 122l-3-9M130 122v-12M130 122l3-9'/><path d='M140 122l-3-9M140 122v-12M140 122l3-9'/><path d='M150 122l-3-9M150 122v-12M150 122l3-9'/><path d='M190 122l-3-9M190 122v-12M190 122l3-9'/><circle cx='66' cy='108' r='3'/><circle cx='135' cy='108' r='3'/><circle cx='193' cy='108' r='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kleine Bäume für die Plantage",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Apfelbaum",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V46M22 60h20'/><path d='M32 4l15 44H17z'/><circle cx='28' cy='30' r='3' fill='black'/><circle cx='37' cy='40' r='3' fill='black'/><circle cx='31' cy='19' r='3' fill='black'/></svg>",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Große Bäume für die Wiese",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Apfelbaum, alt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='40' r='36'/><path d='M52 72l-3 44M68 72l3 44M34 116h52'/><ellipse cx='60' cy='95' rx='5' ry='10' fill='black'/><path d='M96 52l22-14M108 45l2-13'/></svg>"
+     },
+     {
+      "v": "Birnbaum, alt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M60 4c14 0 18 18 26 30s14 40-26 40-34-28-26-40S46 4 60 4z'/><path d='M52 72l-3 44M68 72l3 44M34 116h52'/><ellipse cx='60' cy='95' rx='5' ry='10' fill='black'/></svg>"
+     },
+     {
+      "v": "Apfelbaum, jung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='56' r='24'/><path d='M57 80v36M63 80v36M40 116h40'/></svg>"
+     },
+     {
+      "v": "Birnbaum",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M60 4c14 0 18 18 26 30s14 40-26 40-34-28-26-40S46 4 60 4z'/><path d='M52 72l-3 44M68 72l3 44M34 116h52'/></svg>"
+     },
+     {
+      "v": "Kirschbaum",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='60' cy='40' rx='46' ry='32'/><path d='M52 72l-3 44M68 72l3 44M34 116h52'/></svg>"
+     },
+     {
+      "v": "Pflaumenbaum",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='40' r='36'/><path d='M52 72l-3 44M68 72l3 44M34 116h52'/><path d='M96 52l22-14M108 45l2-13'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Steinkauz\nIch brüte in einer Baumhöhle. Im kurzen Gras jage ich Mäuse.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 34c0-34 36-34 36 0 0 14-8 24-18 24S14 48 14 34z'/><circle cx='24' cy='26' r='7'/><circle cx='40' cy='26' r='7'/><circle cx='24' cy='26' r='2.5' fill='black'/><circle cx='40' cy='26' r='2.5' fill='black'/><path d='M29 33l3 6 3-6z' fill='black'/><path d='M25 58v4M39 58v4M22 46l5 4M42 46l-5 4'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Siebenschläfer\nIm Sommer wohne ich in Baumhöhlen. Ich fresse gern Früchte.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M36 46C52 50 56 40 62 32c8-12 24-14 30-6 4 8-2 14-8 12 2 8-10 14-18 8-6 8-18 12-30 6z' fill='silver'/><path d='M64 40l8-4M74 34l9-3M70 46l8-2M80 24l6 2' stroke-width='1.5'/><ellipse cx='36' cy='39' rx='18' ry='14' fill='lightgray'/><circle cx='16' cy='20' r='6' fill='lightgray'/><circle cx='30' cy='18' r='6' fill='lightgray'/><path d='M6 34c0-18 30-20 30-2 0 8-8 12-16 12S6 40 6 34z' fill='white'/><circle cx='15' cy='30' r='5' fill='black'/><circle cx='27' cy='30' r='5' fill='black'/><circle cx='16.5' cy='28.5' r='1.5' fill='white' stroke='none'/><circle cx='28.5' cy='28.5' r='1.5' fill='white' stroke='none'/><circle cx='21' cy='39' r='2' fill='black'/><path d='M10 39l-8-2M10 42l-7 3M32 39l8-2'/><path d='M2 55h88' stroke-width='5'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Buntspecht\nIch suche Insekten an alten Stämmen. Dort zimmere ich Höhlen.",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/buntspecht.webp",
+      "n": 2
+     },
+     {
+      "v": "Holzbiene\nFür meine Eier nage ich Gänge in totes Holz. Ich trinke an Blüten.",
+      "r": "",
+      "bild": "bilder/schulgarten/lebensraeume/holzbiene.webp",
+      "n": 2
+     },
+     {
+      "v": "Star\nIch brüte gern in Baumhöhlen. Reifes Obst schmeckt mir sehr.",
+      "r": "",
+      "bild": "bilder/sachunterricht/vogel-star.svg",
+      "n": 1
+     },
+     {
+      "v": "Marienkäfer\nIch fresse Blattläuse. Sie sitzen an jungen Blättern.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp",
+      "n": 1
+     },
+     {
+      "v": "Igel\nIm hohen Gras und im Laub suche ich Käfer und Würmer.",
+      "r": "",
+      "bild": "bilder/sachunterricht/igel.svg",
+      "n": 1
+     },
+     {
+      "v": "Schmetterling\nIch sauge Saft aus Blüten. Meine Raupen fressen Blätter.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 18v32M32 18l-6-10M32 18l6-10'/><path d='M30 28C12 4 0 20 8 32c4 6 14 4 22 2M34 28c18-24 30-8 22 4-4 6-14 4-22 2M30 36C12 36 10 52 20 54c8 2 10-8 10-14M34 36c18 0 20 16 10 18-8 2-10-8-10-14'/></svg>",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Zwei erfundene Stimmen zum Vorlesen",
+    "art": "text",
+    "text": "Frau Berger pflanzt Äpfel auf einer Plantage:\n„Meine Bäume sind klein und stehen dicht in Reihen.\nIch pflücke vom Boden aus.\nSo ernte ich viele Äpfel, und die Leute können sie kaufen.“\n\nHerr Yilmaz pflegt eine Streuobstwiese:\n„Meine Bäume sind alt und hoch.\nZum Pflücken brauche ich eine Leiter.\nDas dauert lange.\nAber bei mir wohnen der Kauz und der Siebenschläfer.“"
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zwei Obstgärten\n\nPlantage                         Streuobstwiese\nkleine Bäume                  hohe Bäume\nin Reihen, dicht               verstreut\nschnell pflücken             Leiter nötig\n                                         Höhlen, totes Holz, Gras, Blumen\n\nPflückspiel    Plantage    Wiese\nGruppe 1        ____        ____\nGruppe 2        ____        ____\nGruppe 3        ____        ____\nGruppe 4        ____        ____\n\nBeide geben uns Obst.\nDie alte Wiese gibt vielen Tieren ein Zuhause."
+   }
+  ],
+  "dida": {
+   "exemplar": "An zwei Obstgärten wird sichtbar, dass Menschen eine Fläche verschieden nutzen können und dass diese Entscheidung auch Tiere betrifft. Die gleiche Frage stellt sich später bei Wiese und Rasen, Mischwald und Fichtenforst.",
+   "gegenwart": "Äpfel essen fast alle Kinder, aus dem Laden oder vom Baum. Wie die Bäume stehen, an denen sie wachsen, haben wenige bewusst angeschaut. Viele haben aber schon alte Obstbäume am Wegrand gesehen.",
+   "zukunft": "Auf dem Vergleich bauen später die Themen Lebensraum, Nahrungsbeziehungen und Naturschutz auf. Auch das Abwägen zweier berechtigter Interessen wird in Klasse 3 und 4 wieder gebraucht.",
+   "struktur": "Die Bauweise eines Gartens hängt von seinem Zweck ab: Kleine dichte Bäume erleichtern die Ernte, alte hohe Bäume mit Wiese bieten viele verschiedene Plätze. Je mehr verschiedene Plätze da sind, desto mehr Tiere finden, was sie brauchen.",
+   "zugang": "Die Frage „Wo würdest du pflücken?“ knüpft am eigenen Tun an. Die großen Bodenmodelle und das Pflückspiel machen Größe, Abstand und Arbeit erfahrbar. Die Tierkarten lassen dann aus der Sicht eines Tieres auf dieselben Gärten schauen.",
+   "bildung": "Die Kinder erfahren, dass Menschen Landschaft gestalten und dass jede Gestaltung Folgen für andere Lebewesen hat. Sie erleben, dass man zwei gute Gründe nebeneinander stehen lassen und trotzdem sagen kann, was einem wichtig ist.",
+   "reduktion": "Ausgewählt sind Baumhöhe, Abstand, Altersmischung und wenige Tiere. Sorten, Schnitt, Pflanzenschutz, Bestäubung im Einzelnen und die Geschichte des Obstbaus bleiben weg. Die Plantage erscheint im Modell einfacher, als sie ist; die Aussage, dass die alte Wiese mehr verschiedene Plätze bietet, bleibt richtig.",
+   "lernaufgabe": "„Baut zwei Obstgärten und findet heraus, in welchem euer Tier alles findet, was es braucht.“ Die Aufgabe verlangt, eine Bedingung zu lesen, an zwei Orten zu prüfen und zu entscheiden. Daraus entsteht von selbst die Frage, warum es dann überhaupt Plantagen gibt.",
+   "methodik": "Erst wird geschaut, dann gebaut, damit die Modelle die Merkmale wirklich zeigen. Das Pflückspiel kommt vor den Tieren, weil die Kinder so den Nutzen der Plantage ernst nehmen. Danach wirkt der Blick der Tiere als Gegenfrage. Ein Film oder Lehrervortrag würde das Urteil vorwegnehmen.",
+   "diff": "Alle bauen, spielen, legen eine Tierkarte und malen beide Gärten. Basis zeigt die passende Stelle und schreibt mit den Wörtern vom Blatt. Erweitert vergleicht beide Gärten und begründet mit zwei Seiten in Aufgabe 3. Beim Verteilen der Tierkarten bekommen lesestarke Paare Kauz oder Holzbiene, unsichere Igel oder Marienkäfer.",
+   "schwierig": "Kinder halten die Plantage für schlecht: Frau Bergers Grund wiederholen und fragen, woher die Äpfel im Laden kommen. Die Leiter wird zum Wettrennen: Spiel stoppen, Regel „jede Sprosse gehen“ zeigen. Ein Paar legt nach Gefallen: auf die Karte zeigen und fragen, wo genau die Höhle ist.",
+   "momente": "Beim Bauen: Legen die Kinder die Plantage in Reihen und die Wiese mit Abstand? Beim Tier: Suchen sie das Genannte im Modell oder raten sie? Beim Satz auf dem Blatt: Steht ein Grund da, der zum Garten passt?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zwei Obstgärten",
+   "s": {
+    "titel": "Zwei Obstgärten",
+    "klasse": "2",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Male links die Plantage. Male rechts die Streuobstwiese mit einem Tier.",
+     "loesung": "links kleine Bäume in Reihen, rechts große Bäume, Wiese und ein Tier",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 68,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Plantage\nStreuobstwiese",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Schreibe: Auf der Streuobstwiese wohnt … Er findet dort …\n(Kauz, Specht, Igel, Höhle, totes Holz, hohes Gras)",
+     "loesung": "Zum Beispiel: Auf der Streuobstwiese wohnt der Kauz. Er findet dort eine Höhle.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Plantage erntet man schneller. Warum schützt man trotzdem die Wiese? Schreibe einen Satz mit „weil“.",
+     "loesung": "Zum Beispiel: Man schützt die Wiese, weil dort viele Tiere ein Zuhause finden.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

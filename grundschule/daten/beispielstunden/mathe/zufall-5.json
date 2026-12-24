@@ -1,0 +1,655 @@
+{
+ "thema": "mathe/zufall",
+ "titel": "Morgen schneit es: Wo hängt dieser Satz auf unserer Leine?",
+ "kurz": "Die Kinder ordnen Alltagssätze an einer Leine und am Boden zwischen unmöglich und sicher und klären, warum selten nicht nie bedeutet.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ereignisse aus dem Alltag auf einer Wahrscheinlichkeitsskala anordnen und die Stelle begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-22",
+    "t": "die Wahrscheinlichkeit für das Eintreten von Ereignissen bei alltäglichen Phänomenen auf einer Wahrscheinlichkeitsskala darstellen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute ordne ich Sätze: Wie sicher passiert das?",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Leine mit vier Schildern",
+     "mass": "passend",
+     "inhalt": "Sätze aus dem Alltag",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an den drei Stellen unmöglich, oft und sicher",
+     "erw": "an allen vier Stellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Aufstellen an der Bodenlinie",
+     "mass": "mit einem „weil“",
+     "inhalt": "die gewählte Stelle",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf ein Beispiel aus dem eigenen Alltag",
+     "erw": "und zwei Sätze mit „wahrscheinlicher als“ vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Frage nach dem seltenen Ereignis",
+     "mass": "mit eigenen Worten",
+     "inhalt": "an einem Beispiel",
+     "op": "erklären",
+     "nach": "warum selten nicht unmöglich bedeutet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch den Satz „Selten kann passieren“",
+     "erw": "auch mit „gestern passiert, aber morgen nicht sicher“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch zu zweit",
+     "mass": "zuhörend",
+     "inhalt": "eine andere Meinung",
+     "op": "aufgreifen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem es die Stelle des Partners mit Zeigen wiederholt",
+     "erw": "indem es sagt, was am Grund des anderen überzeugt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo hängt der Satz?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spannt eine Leine zwischen zwei Stühle und hängt links „unmöglich“, rechts „sicher“ auf. Sagt nichts.\nLiest „Nach Montag kommt Dienstag.“ vor: „Wohin damit?“ Dann den Satz vom Stein, der nach oben fliegt.\nZeigt „Es schneit morgen.“ und fragt: „Wohin mit diesem Satz?“ Denkzeit, dann flüstern zu zweit.\nSammelt Vorschläge und steckt die Klammer mit dem Satz vorläufig in die Mitte.\nNennt das Ziel: „Wir bauen Stellen zwischen unmöglich und sicher.“",
+    "kinder": "Hängen Dienstag nach rechts, den Stein nach links.\nÜberlegen: „Vielleicht.“ „Im Winter eher.“ „Nicht sicher.“\nSagen, dass zwischen den Enden Platz sein muss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Wäscheleine (3 m), 24 Wäscheklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sätze"
+     }
+    ],
+    "kommentar": "Zwei eindeutige Sätze legen die Enden fest. Der dritte Satz passt an kein Ende und macht die Mitte nötig."
+   },
+   {
+    "phase": "Die lebendige Leine",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Legt an die Bodenlinie die vier Schilder, „selten“ und „oft“ zwischen die Enden.\nLiest „Auf dem Heimweg sehe ich ein Pferd.“ vor: „Stellt euch an die Stelle, die ihr meint.“\nFragt drei Kinder an verschiedenen Stellen: „Warum stehst du dort?“ und „Überzeugt dich ein anderes Kind? Du darfst wandern.“\nWiederholt mit „In der Pause lacht ein Kind.“\nFragt: „Was ist wahrscheinlicher: Pferd oder Lachen?“",
+    "kinder": "Stellen sich an die Linie und begründen: „Ich wohne nicht beim Bauern, also selten.“\nWandern, wenn ein Grund überzeugt.\nAntworten: „Lachen ist wahrscheinlicher als ein Pferd.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband für eine 5 m lange Bodenlinie"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sätze"
+     }
+    ],
+    "kommentar": "Der Körper zeigt die Einschätzung, und unterschiedliche Stellen sind erlaubt, weil der Alltag der Kinder verschieden ist."
+   },
+   {
+    "phase": "Zu zweit sortieren",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Verteilt Stellenschilder und Sortierkarten.\nMacht vor: „Legt die vier Schilder in eine Reihe. Zieht eine Karte, lest vor und legt sie darunter. Erst sagen, warum, dann liegen lassen.“\nSagt: „Seid ihr verschieden, sagt jeder seinen Grund. Ihr dürft die Karte dazwischen legen.“\nGeht herum und fragt: „Kann das doch einmal passieren?“",
+    "kinder": "Lesen, begründen und legen die Karten.\nStreiten über offene Fälle wie „Kein Kind fehlt“ und einigen sich oder legen dazwischen.\nZeigen ihre Reihe dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Stellenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Karten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Karten Erweitert"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Vorlesen und Begründen muss jedes Kind eine Entscheidung treffen. Offene Fälle liefern Anlass zum Streiten ohne richtig und falsch.",
+    "auftrag": [
+     "10 Minuten",
+     "Karten lesen, begründen, unter ein Schild legen",
+     "Zu zweit",
+     "Stellenschilder, Tafelbild",
+     "Fertig, wenn alle Karten liegen",
+     "Vergleich mit dem Nachbarpaar",
+     "Sortierkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei Karten an die Schilder unmöglich, oft und sicher. Liegen sie, überlegt das Paar ein eigenes Beispiel für „selten“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sechs Karten an alle vier Schilder und zwei Sätze mit „wahrscheinlicher als“ sagen."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Leine",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt und zeigt, wie jedes Feld ein eigenes Beispiel bekommt.\nSagt: „Male oder schreibe in jedes Feld etwas aus deinem Tag. Dann beantworte die Frage zu selten.“\nLässt jedes Paar ein Feld-Beispiel auf einen Zettel übertragen und an die Leine hängen.\nHilft mit dem Satzanfang „Ich finde das selten, weil …“.",
+    "kinder": "Malen oder schreiben vier Beispiele.\nSchreiben den Satz zu „selten“.\nWählen mit dem Partner ein Beispiel und hängen es an die passende Stelle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Leine"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Zettel und 1 Klammer"
+     },
+     {
+      "typ": "frei",
+      "name": "Leine"
+     }
+    ],
+    "kommentar": "Die eigenen Beispiele zeigen, ob ein Kind die Stellen auf sein Leben übertragen kann. Die Klassenleine sammelt sie.",
+    "auftrag": [
+     "10 Minuten",
+     "Vier Beispiele malen oder schreiben, Frage beantworten, ein Zettel an die Leine",
+     "Allein, dann zu zweit",
+     "Satzanfang, Tafelbild",
+     "Fertig, wenn alle vier Felder gefüllt sind",
+     "Partnerkind prüft die Felder",
+     "Blatt „Meine Leine“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt in drei Felder (unmöglich, oft, sicher) und sagt den Satz zu selten mündlich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt alle Felder und schreibt zwei Sätze mit „wahrscheinlicher als“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Ist es jetzt sicher?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Zeigt die Leine und liest zwei Zettel vor.\nErzählt: „Gestern habe ich auf dem Heimweg wirklich ein Pferd gesehen. Muss die Karte jetzt zu sicher?“\nLässt zu zweit flüstern, dann Daumen hoch oder runter.\nFragt: „Was weiß ich erst hinterher, und was vorher?“\nDaumenprobe zum Ziel: „Ich kann sagen, warum selten nicht unmöglich ist.“",
+    "kinder": "Antworten: „Nein, morgen kann es wieder sein oder nicht.“\nSagen: „Gestern ist vorbei. Für morgen bleibt es selten.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Leine mit allen Zetteln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Geschichte trennt das Erlebte von der Einschätzung für morgen. Sie trifft die Verwechslung, die hinter „selten gleich nie“ steht."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Neun rote, eine blaue",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Legt sichtbar 9 rote und 1 blaue Kugel in einen Beutel: „Ist Blau möglich?“\nLässt zehnmal ziehen, jedes Mal zurücklegen, und macht Striche.\nFragt: „Kam Blau? War es vorher unmöglich?“ Falls Blau nicht kam, fragt: „Ist es jetzt unmöglich geworden?“",
+   "kinder": "Ziehen der Reihe nach und rufen die Farbe.\nSagen: „Blau ist möglich, aber selten.“\nErklären, dass die Kugel noch im Beutel liegt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Stoffbeutel, 9 rote und 1 blaue gleich große Kugel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Kinder schon sicher sortieren. Das Ergebnis darf so oder so ausfallen: Möglich bleibt möglich."
+  },
+  "material": "1 Wäscheleine, 2 Stühle, 24 Wäscheklammern\nKlebeband für die Bodenlinie\n12 Zettel für die Leine, Stifte\n24 Blätter\nFür die Reserve 1 Beutel, 9 rote und 1 blaue Kugel",
+  "notizen": "Plan B\n– Kein Platz für die Bodenlinie: vier Ecken des Raums als Stellen nutzen.\n– Zeit knapp: nur zwei Sätze an der lebendigen Leine.\n– Im Sommer statt Schnee: „Es regnet morgen.“\nErwartete Ergebnisse\n– Sicher: Nach Montag kommt Dienstag. Unmöglich: Stein fliegt von allein nach oben, Bonbonregen, Fisch auf dem Baum.\n– Oft: ein Kind lacht. Selten: vierblättriges Kleeblatt. Offen: Hund, kein Kind fehlt, Schnee, Pferd (je nach Alltag).\nSicherheit\n– An der Bodenlinie nicht drängeln. Kleine Kugeln nicht in den Mund nehmen.\nOrganisation\n– Sätze zur Familie oder zu Krankheiten der Kinder nicht verwenden.",
+  "sachanalyse": "Wörter für die Skala\n– Wörter wie sicher, wahrscheinlich, unmöglich, häufig oder selten sind Alltagswörter und sollen bewusst als Fachwörter besprochen werden [[pkdfm16 18–20]]\n– Sicher heißt, ein Ereignis tritt auf jeden Fall ein, unmöglich, es tritt niemals ein [[pkdfm16 21]]\n– Auf der Skala zwischen beiden gilt: Je öfter ein Ereignis eintritt, desto wahrscheinlicher ist es [[pkdfm16 21]]\n– Für die Grundschule wird geraten, sich auf sicher, wahrscheinlich und unmöglich zu beschränken und auf Zahlenwerte zu verzichten [[pkdzzbasis 1]]\nVorhersagen\n– Eine Wahrscheinlichkeit sagt nicht, was beim nächsten Mal eintritt [[pkdfm16 32]]\n– Kennzeichen des Zufalls ist, dass bei gleicher Ausgangslage Verschiedenes geschehen kann [[pkpzuf]]\nStolpersteine\n– Geringe Wahrscheinlichkeit wird oft mit Unmöglichkeit verwechselt, hohe mit Sicherheit [[pkdzzbasis 2]]\n– Manche Kinder meinen, ein früheres Ergebnis ändere, was als Nächstes wahrscheinlich ist [[pkdzzbasis 2]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wörter „sicher“, „möglich“ und „unmöglich“ aus dem Alltag oder aus ersten Versuchen. Sie lesen kurze Sätze und können „weil“ verwenden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen und verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen Grund mit „weil“ nennen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine andere Meinung aushalten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was selten passiert, ist unmöglich.",
+     "b": [
+      "pkdzzbasis",
+      "2"
+     ]
+    },
+    {
+     "t": "Was ich gestern erlebt habe, ist jetzt sicher."
+    },
+    {
+     "t": "Alles dazwischen ist gleich wahrscheinlich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Karten und drei Stellen",
+     "art": "diff"
+    },
+    {
+     "t": "Sechs Karten und „wahrscheinlicher als“",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Das ist …, weil …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Bodenlinie als begehbare Skala",
+     "art": "material"
+    },
+    {
+     "t": "Linie vor der Stunde kleben, Schilder bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Schilder, Sätze und Sortierkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Wäscheleine, Klammern und Klebeband bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Bodenlinie von etwa 5 m kleben, Schilder daneben",
+    "tage": 0
+   },
+   {
+    "t": "Beutel mit 9 roten und 1 blauen Kugel für die Reserve füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schilder für die Leine",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "unmöglich\nDas passiert nie.",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "sicher\nDas passiert bestimmt.",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "möglich, aber selten",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "möglich und oft",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sätze für die Klasse",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nach Montag kommt Dienstag."
+     },
+     {
+      "v": "Es schneit morgen."
+     },
+     {
+      "v": "Auf dem Heimweg sehe ich ein Pferd."
+     },
+     {
+      "v": "In der Pause lacht ein Kind."
+     },
+     {
+      "v": "Ein Stein fliegt von allein nach oben."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sortierkarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nach Montag kommt Dienstag."
+     },
+     {
+      "v": "Ein Stein fliegt von allein nach oben."
+     },
+     {
+      "v": "In der Pause lacht ein Kind."
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sortierkarten Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nach Montag kommt Dienstag."
+     },
+     {
+      "v": "Es regnet Bonbons aus den Wolken."
+     },
+     {
+      "v": "Ich finde ein Kleeblatt mit vier Blättern."
+     },
+     {
+      "v": "Heute sehe ich einen Hund."
+     },
+     {
+      "v": "Morgen fehlt kein Kind in unserer Klasse."
+     },
+     {
+      "v": "Ein Fisch klettert auf einen Baum."
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Stellenschilder für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "unmöglich"
+     },
+     {
+      "v": "möglich, aber selten"
+     },
+     {
+      "v": "möglich und oft"
+     },
+     {
+      "v": "sicher"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie sicher ist das?\n\nunmöglich          möglich, aber selten          möglich und oft          sicher\n\nKann es so oder anders kommen, heißt es „möglich“.\n„Selten“ ist nicht „unmöglich“.\n„Oft“ ist nicht „sicher“.\n\nDas ist wahrscheinlicher als das."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Leine steht dafür, wie man über Ereignisse spricht, deren Ausgang offen ist. An Alltagssätzen wird klar, dass zwischen „geht nicht“ und „kommt bestimmt“ viele Stellen liegen und dass man jede begründen kann.",
+   "gegenwart": "Die Kinder hören täglich Sätze wie „Vielleicht schneit es“ oder „Das passiert nie“. Heute prüfen sie solche Redeweisen an ihrem eigenen Heimweg und ihrer Pause.",
+   "zukunft": "Auf der Skala bauen später Vergleiche von Glücksrädern und Beuteln auf, und in Klasse 4 werden Chancen datenbasiert verglichen. Wer jetzt „selten“ von „unmöglich“ trennt, deutet später Versuchsreihen richtig.",
+   "struktur": "Die Skala hat zwei feste Enden, unmöglich und sicher, und dazwischen abgestufte Stellen. Eine Stelle hängt davon ab, wie oft etwas unter den gegebenen Umständen vorkommt. Ein einzelnes Erlebnis verschiebt diese Einschätzung nicht von selbst.",
+   "zugang": "Die Leine macht die Abstufung sichtbar und begehbar. Die Sätze stammen aus dem Alltag, und die Frage nach dem Pferd am Heimweg löst Widerspruch aus, weil die Kinder verschieden wohnen.",
+   "reduktion": "Es gibt nur vier Stellen und keine Zahlen oder Brüche. „Selten“ und „oft“ fassen die Zwischenstufen zusammen. Die Einschätzung bleibt persönlich, weil sie vom Ort und von der Jahreszeit abhängt; das ist kein Fehler, sondern wird begründet.",
+   "methodik": "Erst die Enden, dann die Mitte: Der Streit um die Zwischenstellen entsteht, wenn die Kinder selbst stehen. Zu zweit sortieren sie danach und müssen entscheiden. Die eigene Zeichnung sichert den Kern für jedes Kind.",
+   "diff": "Alle ordnen Alltagssätze und begründen. Basis legt drei klare Karten an drei Stellen und malt drei Felder. Erweitert legt sechs Karten an vier Stellen und vergleicht mit „wahrscheinlicher als“. Entschieden wird nach der lebendigen Leine danach, ob ein Kind seine Stelle mit „weil“ erklärt.",
+   "schwierig": "Manche Kinder halten „selten“ für „nie“: Dann wird gefragt, ob es schon einmal jemand erlebt hat oder erleben könnte. Manche wollen alles „sicher“ nennen, was sie mögen: Die Frage „Kann es auch anders kommen?“ hilft. Bei offenen Fällen bleiben verschiedene Stellen mit Grund stehen."
+  },
+  "ziele": [
+   "Der Schüler kann an der Leine mit vier Schildern passend Sätze aus dem Alltag einordnen.",
+   "Der Schüler kann beim Aufstellen an der Bodenlinie mit einem „weil“ die gewählte Stelle begründen.",
+   "Der Schüler kann an der Frage nach dem seltenen Ereignis mit eigenen Worten an einem Beispiel erklären, warum selten nicht unmöglich bedeutet.",
+   "Der Schüler kann im Gespräch zu zweit zuhörend eine andere Meinung aufgreifen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Leine",
+   "s": {
+    "titel": "Meine Leine",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "unmöglich",
+       "möglich, aber selten",
+       "möglich und oft",
+       "sicher"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 75,
+     "kh": 16,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Male oder schreibe in jedes Feld etwas Eigenes.",
+     "loesung": "Zum Beispiel: Ein Elefant wohnt in meinem Ranzen. Ich sehe heute einen Regenbogen. Ich höre heute ein Auto. Nach heute kommt morgen.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ist „selten“ dasselbe wie „unmöglich“? Schreibe einen Satz.",
+     "loesung": "Nein. Selten kann passieren. Unmöglich passiert nie.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Was ist wahrscheinlicher? Schreibe zwei deiner Sätze mit „wahrscheinlicher als“.",
+     "loesung": "Zum Beispiel: Ein Auto hören ist wahrscheinlicher als einen Regenbogen sehen.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

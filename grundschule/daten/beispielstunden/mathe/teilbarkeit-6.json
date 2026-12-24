@@ -1,0 +1,704 @@
+{
+ "thema": "mathe/teilbarkeit",
+ "titel": "Sechs Plättchen, immer durch 3? Das Geheimnis der Quersumme",
+ "kurz": "Mit Plättchen und Neunerpäckchen finden die Kinder die Regel für 3 und 9 und begründen, warum die Summe der Ziffern entscheidet.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Teilbarkeit durch 3 und 9 mit der Quersumme nutzen und am Stellenwertmaterial begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahleigenschaften (z. B. Teilbarkeit) und Zahlbeziehungen beschreiben und begründen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute finde ich heraus, warum die Ziffern verraten, ob eine Zahl durch 3 oder 9 geht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Legen von Plättchen in der Stellenwerttafel und Dividieren",
+     "mass": "sorgfältig",
+     "inhalt": "bei Zahlen mit 6, 7 und 9 Plättchen die Teilbarkeit durch 3 und 9",
+     "op": "untersuchen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zahlen bis 100 und Zehnerstangen",
+     "erw": "auch mit vierstelligen Zahlen und Vorhersage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus den gesammelten Beispielen",
+     "mass": "in einem Satz",
+     "inhalt": "eine Regel für 3 und eine für 9",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Eine Zahl geht durch …, wenn …“",
+     "erw": "mit dem Wort Quersumme und einem Gegenbeispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Neunerpäckchen an 234",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum nur die Summe der Ziffern zählt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die übrig gebliebenen Würfel",
+     "erw": "an jeder Stelle, auch für den Teiler 3"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an großen Zahlen und Zahlenschlössern",
+     "mass": "ohne zu dividieren",
+     "inhalt": "die Regel",
+     "op": "anwenden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an dreistelligen Zahlen mit Quersumme",
+     "erw": "auch an fünfstelligen Zahlen und mit selbst erfundenen Zahlenschlössern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Endet auf 3, geht aber nicht durch 3",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt 13, 23, 33, 43 in eine Reihe und darunter 12 und 21.\nLässt zu zweit prüfen, welche Zahlen durch 3 teilbar sind, und markiert sie.\nFragt: „Endet auf 3 und geht trotzdem nicht durch 3. Woran liegt es dann?“\nSammelt Vermutungen ohne Bewertung und schreibt sie an.\nNennt das Ziel: „Heute findet ihr eine Regel für 3 und 9 und zeigt, warum sie stimmt.“",
+    "kinder": "Teilen im Kopf oder mit dem Einmaleins.\nFinden: 33, 12 und 21 gehen durch 3, 13, 23 und 43 nicht.\nVermuten: „Es liegt an der Zehnerziffer.“ „Man muss beide Ziffern anschauen.“\nWiederholen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Das Gegenbeispiel zur letzten Ziffer öffnet die Frage. Dass Vermutungen stehen bleiben, gibt später etwas zu prüfen."
+   },
+   {
+    "phase": "Forschen mit Plättchen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt: Jede Zahl wird mit Plättchen in der Stellenwerttafel gelegt, die Plättchen bleiben erhalten.\nSagt: „Findet mit 6 Plättchen viele Zahlen und teilt sie durch 3 und durch 9. Dann genauso mit 9 und mit 7 Plättchen.“\nGibt Rollen: Legen, Notieren, Dividieren, Prüfen.\nFragt an den Tischen: „Was bleibt gleich, wenn ein Plättchen wandert?“",
+    "kinder": "Legen zum Beispiel 6, 15, 24, 114, 1 203, 3 003.\nDividieren durch 3 und durch 9 und kreuzen an.\nLegen dann 9 und 7 Plättchen: Alle mit 9 gehen durch 9, keine mit 7 durch 3.\nBemerken: „Es kommt nicht darauf an, wo die Plättchen liegen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Stellenwerttafel A3 und 10 Plättchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zehnerstangen und Einer für die Basisgruppen"
+     }
+    ],
+    "kommentar": "Die Zahl der Plättchen bleibt, die Zahl ändert sich. So wird sichtbar, dass die Teilbarkeit nur an der Summe der Ziffern hängt, ohne dass sie schon benannt ist.",
+    "auftrag": [
+     "22 Minuten",
+     "Legt mit 6, 9 und 7 Plättchen Zahlen und teilt sie durch 3 und durch 9.",
+     "Zu viert mit Rollen",
+     "Stellenwerttafel, Einmaleins",
+     "Fertig, wenn vier Zahlen mit 6 und je zwei mit 9 und 7 Plättchen geprüft sind.",
+     "Ein zweites Kind teilt nach.",
+     "Forscherblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Zahlen bis 100 mit den Plättchen in der Tafel und baut jede Zahl mit Zehnerstangen und Einern nach. Teilt die Würfel in Dreiergruppen und in Neunergruppen und schaut, ob ein Rest bleibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Dividieren voraus, ob die Zahl teilbar ist, und prüft auch vierstellige Zahlen."
+     }
+    ]
+   },
+   {
+    "phase": "Vermutung aufschreiben",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Mathekonferenz",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Schreibt in eurer Gruppe eine Regel für 3 und eine für 9 auf.“\nLässt zwei Gruppen vorlesen und fragt: „Was meint ihr mit ‚alle Zahlen zusammenzählen‘?“\nFührt das Wort Quersumme ein: „2 + 3 + 4 = 9 ist die Quersumme von 234.“\nFragt: „Wir haben nur Beispiele. Wann wissen wir, dass es immer stimmt?“",
+    "kinder": "Formulieren zum Beispiel: „Eine Zahl geht durch 3, wenn man ihre Ziffern zusammenzählt und das durch 3 geht.“\nVergleichen die Sätze.\nSprechen das Wort Quersumme nach und berechnen sie an zwei Zahlen.\nAntworten: „Wir müssen es erklären, nicht nur ausprobieren.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Regel wird erst selbst formuliert und dann mit dem Fachwort geschärft. Die Frage nach dem Warum macht Beispiele von einer Begründung unterscheidbar."
+   },
+   {
+    "phase": "Bewegungspause: Quersumme springen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Ruft Zahlen wie 123. Alle hüpfen so oft, wie die Quersumme groß ist.",
+    "kinder": "Rechnen die Quersumme und hüpfen.",
+    "medien": [],
+    "kommentar": "Die Quersumme wird nebenbei geübt und der Körper ruht vom Sitzen aus."
+   },
+   {
+    "phase": "Begründen: Die Neunerpäckchen",
+    "min": 18,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt 234 mit Zehnersystemmaterial an die Tafel oder unter die Dokumentenkamera.\nFragt: „Wie viele Würfel bleiben übrig, wenn wir aus jeder Platte 99 und aus jeder Stange 9 als Neunerpäckchen nehmen?“\nVerteilt das Blatt: „Färbt Neunerpäckchen. Zählt dann, was übrig bleibt.“\nFragt beim Herumgehen: „Warum bleibt bei jeder Platte genau 1 übrig?“",
+    "kinder": "Vermuten: „Aus 100 bleibt 1, aus 10 bleibt 1.“\nFärben in jeder Hunderterplatte 11 Päckchen zu 9, in jeder Stange eines.\nFinden: 2 + 3 + 4 = 9 Würfel bleiben weiß. Die bilden selbst ein Neunerpäckchen.\nErklären sich: „Was übrig bleibt, sind genau die Ziffern. Nur sie entscheiden.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Zehnersystemmaterial zum Zeigen"
+     },
+     {
+      "typ": "frei",
+      "name": "Farbstifte"
+     }
+    ],
+    "kommentar": "Die Kinder sehen die Reste im Bild: Aus jeder Hunderterplatte und jeder Zehnerstange bleibt genau ein Würfel. Damit ist die Regel nicht aus Beispielen, sondern aus dem Bau der Zahl begründet.",
+    "auftrag": [
+     "18 Minuten",
+     "Färbe Neunerpäckchen und erkläre, was übrig bleibt.",
+     "Zu zweit, jeder färbt selbst",
+     "Blatt, Zehnermaterial vorn",
+     "Fertig, wenn die übrigen Würfel gezählt sind.",
+     "Partnerkind erklärt es mit eigenen Worten nach.",
+     "Gefärbtes Blatt und Satz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Färbt zuerst eine Zehnerstange und zählt, was übrig bleibt, dann eine Platte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, warum die Regel auch für 3 gilt, und prüft mit 123."
+     }
+    ]
+   },
+   {
+    "phase": "Regel prüfen und die 4 hinterfragen",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Schreibt 471, 27 369 und 5 002 an und lässt ohne Teilen entscheiden.\nFragt: „Gilt das auch für die 4? Prüft 13, 22 und 16.“\nLässt ein Kind erklären, warum 4 keine Quersummenregel hat.",
+    "kinder": "Berechnen die Quersumme: 471 gibt 12, geht durch 3, nicht durch 9. 27 369 gibt 27, geht durch 9.\nSehen: 13 und 22 haben Quersumme 4 und gehen nicht durch 4, 16 hat 7 und geht durch 4.\nErklären: „Bei 4 bleibt aus 10 nicht genau 1 übrig.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Gegenfall schützt vor dem Übertragen auf jede Zahl. Die Kinder erkennen, dass die Regel an den Teilern 9 und 3 hängt.",
+    "auftrag": [
+     "10 Minuten",
+     "Entscheide ohne Teilen und prüfe die 4.",
+     "Allein, dann vergleichen",
+     "Regel an der Tafel",
+     "Fertig, wenn alle Zahlen beurteilt sind.",
+     "Zu zweit mit Division nachprüfen",
+     "Zahlen und Urteil auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Zahlenschlösser",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt „35▢4, durch 9 teilbar“ und lässt die Ziffer suchen.\nSagt: „Erfindet ein Schloss für das Nachbarpaar.“\nSagt: „Passen zwei Ziffern, zum Beispiel 0 und 9, gelten beide.“",
+    "kinder": "Rechnen 3 + 5 + 4 = 12 und finden 6, denn 18 geht durch 9.\nErfinden eigene Schlösser und tauschen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die fehlende Ziffer dreht die Regel um. Wer ein Schloss erfindet, muss die Quersumme planen."
+   },
+   {
+    "phase": "Reflexion: Warum die letzte Ziffer hier nicht hilft",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Galeriegang",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Zeigt die Vermutungen vom Anfang und fragt: „Welche stimmt?“\nLässt jede Gruppe in zwei Sätzen auf ihr Plakat schreiben, warum die letzte Ziffer bei 3 und 9 nicht reicht.\nKurzer Gang an den Plakaten vorbei.\nFragt: „Wie prüfst du jetzt, ob 1 111 durch 3 geht?“",
+    "kinder": "Streichen oder bestätigen Vermutungen.\nSchreiben: „Jede Stelle lässt 1 übrig, deshalb zählen alle Ziffern, nicht nur die letzte.“\nVergleichen die Plakate.\nAntworten: „1 + 1 + 1 + 1 = 4, also nein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 A3-Blätter, dicke Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Plakate sichern die Begründung in Kinderworten und schließen die Frage vom Anfang."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Stellenwerttafel A3 (T H Z E), 10 Plättchen, 1 A3-Blatt für das Plakat\nZum Zeigen und für Basiskinder: 2 Hunderterplatten, 3 Zehnerstangen, 4 Einer und weitere Zehnerstangen und Einer\nJe Kind Forscherblatt und Neunerpäckchen-Blatt, Farbstifte",
+  "notizen": "Plan B\n– Zehnersystemmaterial fehlt: Stangen und Platten als Kästchenbilder an die Tafel zeichnen.\n– Division mit 9 zu langsam: nur durch 3 prüfen, die 9 an wenigen Beispielen gemeinsam.\nErwartete Ergebnisse\n– 6 Plättchen: durch 3 ja, durch 9 nein. 9 Plättchen: beides ja. 7 Plättchen: beides nein.\n– 471: Quersumme 12, durch 3, nicht durch 9. 27 369: 27, beides. 5 002: 7, beides nicht.\n– 13 und 22 (Quersumme 4) gehen nicht durch 4, 16 (Quersumme 7) geht.\n– Schloss 35▢4: 6. Reserve: 324 ja, 315 und 418 nein.\nOrganisation\n– Je Gruppe ein Plättchensatz; wer dividiert, benutzt ein Schmierblatt.\n– Plakate erst in der Reflexion austeilen.",
+  "sachanalyse": "Quersummenregeln\n– Bei den Teilern bis 10 gibt es Endstellenregeln (2, 4, 5, 8, 10) und Quersummenregeln (3 und 9) [[padbue15 120]]\n– Für 3 und 9 kann es keine so einfache Endstellenregel geben, weil keine Zehnerpotenz durch 9 oder 3 teilbar ist [[padbue15 116]]\n– 10 lässt beim Teilen durch 9 und durch 3 den Rest 1, und auch 100, 1000 und so weiter lassen bei 9 den Rest 1 [[padbue15 116]]\nDie Begründung\n– Eine Zahl und ihre Quersumme lassen beim Teilen durch 9 denselben Rest [[padbue15 117]]\n– Die Regel gilt genauso für den Teiler 3 [[padbue15 117]]\n– 27 369 ist durch 9 teilbar, weil die Quersumme 27 es ist [[padbue15 117]]\nWeitere Regeln\n– Für 6 verbindet man die Regeln für 2 und 3 [[padbue15 120]]\n– Weil 7 eine Primzahl ist, geht das für 7 nicht [[padbue15 120]]\n– Teilt eine Zahl zwei Summanden, so teilt sie auch die Summe [[padbue15 23]]",
+  "lernvoraussetzungen": "Die Kinder rechnen sicher im Zahlenraum bis 10 000, dividieren durch einstellige Zahlen und kennen Regeln für 2, 5 und 10 oder die Frage nach der letzten Ziffer.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen in der Stellenwerttafel darstellen und lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "durch 3 und durch 9 dividieren und den Rest erkennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "in der Vierergruppe Aufgaben verteilen und Ergebnisse notieren",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Auch bei 3 und 9 entscheidet die letzte Ziffer."
+    },
+    {
+     "t": "Die Regel der Ziffernsumme gilt genauso für 4."
+    },
+    {
+     "t": "Wenn viele Beispiele stimmen, ist die Regel bewiesen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zahlen bis 100 und Zehnerstangen für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersage vor dem Rechnen und eigene Zahlenschlösser für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Quersumme, teilbar, Rest an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen, Tafeln und Material vorher abzählen",
+     "art": "material"
+    },
+    {
+     "t": "Rollen vor der Gruppenarbeit festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Stellenwerttafeln A3 zeichnen oder kopieren",
+    "tage": 2
+   },
+   {
+    "t": "Forscherblatt und Neunerpäckchen-Blatt kopieren, Zehnermaterial bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "234 mit Material probeweise legen und erklären",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wann geht eine Zahl durch 3 oder 9?\n\nQuersumme = alle Ziffern zusammenzählen: 234 → 2 + 3 + 4 = 9\n\nDurch 9: wenn die Quersumme durch 9 geht.\nDurch 3: wenn die Quersumme durch 3 geht.\n\nWarum: Aus jeder 1000, 100 und 10 bleibt nach den Neunerpäckchen genau 1 übrig."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Regel für 6",
+   "min": 9,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Fragt: „Wann geht eine Zahl durch 6? Prüft 324, 315 und 418. Geht so auch eine Regel für 7?“",
+   "kinder": "Prüfen: 324 gerade und Quersumme 9, also durch 6 teilbar. 315 ungerade, 418 Quersumme 13, beide nicht.\nÜberlegen: „7 kann man nicht aus zwei Teilern zusammensetzen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Zwei Regeln werden verbunden, und am Fall 7 zeigt sich, warum das nicht immer geht. Lohnt sich für schnelle Paare."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler teilen Mengen in gleiche Gruppen und kennen Regeln wie die für 2 und 5. Dass bei 3 und 9 etwas anderes entscheidet, überrascht sie, weil die letzte Ziffer bis dahin half.",
+   "zukunft": "Die Begründung über Reste führt später zu Rechnen mit Resten und zu weiteren Proben wie der Neunerprobe. Wer eine Regel begründet, prüft auch neue Regeln, statt sie nur zu glauben.",
+   "struktur": "Jede Zehnerpotenz ist ein Vielfaches von 9 plus 1. Deshalb trägt jede Ziffer denselben Rest bei wie ihre Einzelzahl, egal an welcher Stelle sie steht. Summiert man die Reste, erhält man die Quersumme.",
+   "exemplar": "Die Zahl 234 mit ihren Platten, Stangen und Einern zeigt den ganzen Beweis in einem Bild. Alles andere ist dieselbe Überlegung an anderen Zahlen.",
+   "zugang": "Zahlen mit gleicher letzter Ziffer verhalten sich unterschiedlich, das macht neugierig. Plättchen wandern, die Teilbarkeit bleibt: Das lädt zum Probieren ein.",
+   "reduktion": "Behandelt werden nur die Teiler 3 und 9, die 6 kommt als Reserve. Das Wort Kongruenz und die allgemeine Beweisführung bleiben weg. Gezeigt wird an 234, was für jede Zahl gilt, weil jede Platte und jede Stange gleich gebaut ist.",
+   "methodik": "Erst sammeln die Kinder viele Beispiele mit festen Plättchenzahlen und vermuten, erst dann wird begründet. Ein Merksatz am Anfang würde das Nachdenken überspringen. Das Färben ersetzt das Zerschneiden, weil echte Hunderterplatten nicht teilbar sind.",
+   "diff": "Alle forschen, formulieren und begründen. Basis bleibt bei Zahlen bis 100 und zählt die übrigen Würfel. Erweitert sagt vorher, prüft große Zahlen und erfindet Zahlenschlösser mit fünf Stellen. Die Lehrkraft entscheidet nach den ersten Legeversuchen, wer noch die Stangen braucht.",
+   "schwierig": "Kinder zählen die Zahl statt die Ziffern zusammen: die Plättchen abzählen lassen. Die Regel wird auf 4 übertragen: an 13 und 16 prüfen. Die Begründung bleibt beim Beispiel: fragen, was bei der nächsten Platte genauso passiert."
+  },
+  "ziele": [
+   "Der Schüler kann durch Legen von Plättchen in der Stellenwerttafel und Dividieren sorgfältig bei Zahlen mit 6, 7 und 9 Plättchen die Teilbarkeit durch 3 und 9 untersuchen.",
+   "Der Schüler kann aus den gesammelten Beispielen in einem Satz eine Regel für 3 und eine für 9 formulieren.",
+   "Der Schüler kann mit den Neunerpäckchen an 234 nachvollziehbar begründen, warum nur die Summe der Ziffern zählt.",
+   "Der Schüler kann an großen Zahlen und Zahlenschlössern ohne zu dividieren die Regel anwenden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Plättchen und 3 und 9",
+   "s": {
+    "titel": "Plättchen, 3 und 9",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Lege mit 6 Plättchen Zahlen. Teile sie durch 3 und durch 9. Schreibe „ja“ oder „nein“.",
+     "loesung": "Alle gehen durch 3, keine durch 9.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Zahl",
+       "durch 3?",
+       "durch 9?"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Jetzt mit 9 Plättchen und mit 7 Plättchen.",
+     "loesung": "9 Plättchen: immer beides ja. 7 Plättchen: immer beides nein.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Plättchen",
+       "Zahl",
+       "durch 3?",
+       "durch 9?"
+      ],
+      [
+       "9",
+       "",
+       "",
+       ""
+      ],
+      [
+       "9",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibt eure Regel auf: Eine Zahl geht durch 3 (durch 9), wenn …",
+     "loesung": "… ihre Ziffern zusammen durch 3 (durch 9) teilbar sind.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Neunerpäckchen: Warum die Ziffern zählen",
+   "s": {
+    "titel": "Neunerpäckchen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Das ist 234. Färbe in jeder Platte und jeder Stange Neunerpäckchen. Wie viele Würfel bleiben weiß?",
+     "loesung": "2 + 3 + 4 = 9 Würfel bleiben weiß.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 205' width='520' height='205' font-family='sans-serif'%3E%3Cpath d='M5 5h16v16h-16zM5 21h16v16h-16zM5 37h16v16h-16zM5 53h16v16h-16zM5 69h16v16h-16zM5 85h16v16h-16zM5 101h16v16h-16zM5 117h16v16h-16zM5 133h16v16h-16zM5 149h16v16h-16zM21 5h16v16h-16zM21 21h16v16h-16zM21 37h16v16h-16zM21 53h16v16h-16zM21 69h16v16h-16zM21 85h16v16h-16zM21 101h16v16h-16zM21 117h16v16h-16zM21 133h16v16h-16zM21 149h16v16h-16zM37 5h16v16h-16zM37 21h16v16h-16zM37 37h16v16h-16zM37 53h16v16h-16zM37 69h16v16h-16zM37 85h16v16h-16zM37 101h16v16h-16zM37 117h16v16h-16zM37 133h16v16h-16zM37 149h16v16h-16zM53 5h16v16h-16zM53 21h16v16h-16zM53 37h16v16h-16zM53 53h16v16h-16zM53 69h16v16h-16zM53 85h16v16h-16zM53 101h16v16h-16zM53 117h16v16h-16zM53 133h16v16h-16zM53 149h16v16h-16zM69 5h16v16h-16zM69 21h16v16h-16zM69 37h16v16h-16zM69 53h16v16h-16zM69 69h16v16h-16zM69 85h16v16h-16zM69 101h16v16h-16zM69 117h16v16h-16zM69 133h16v16h-16zM69 149h16v16h-16zM85 5h16v16h-16zM85 21h16v16h-16zM85 37h16v16h-16zM85 53h16v16h-16zM85 69h16v16h-16zM85 85h16v16h-16zM85 101h16v16h-16zM85 117h16v16h-16zM85 133h16v16h-16zM85 149h16v16h-16zM101 5h16v16h-16zM101 21h16v16h-16zM101 37h16v16h-16zM101 53h16v16h-16zM101 69h16v16h-16zM101 85h16v16h-16zM101 101h16v16h-16zM101 117h16v16h-16zM101 133h16v16h-16zM101 149h16v16h-16zM117 5h16v16h-16zM117 21h16v16h-16zM117 37h16v16h-16zM117 53h16v16h-16zM117 69h16v16h-16zM117 85h16v16h-16zM117 101h16v16h-16zM117 117h16v16h-16zM117 133h16v16h-16zM117 149h16v16h-16zM133 5h16v16h-16zM133 21h16v16h-16zM133 37h16v16h-16zM133 53h16v16h-16zM133 69h16v16h-16zM133 85h16v16h-16zM133 101h16v16h-16zM133 117h16v16h-16zM133 133h16v16h-16zM133 149h16v16h-16zM149 5h16v16h-16zM149 21h16v16h-16zM149 37h16v16h-16zM149 53h16v16h-16zM149 69h16v16h-16zM149 85h16v16h-16zM149 101h16v16h-16zM149 117h16v16h-16zM149 133h16v16h-16zM149 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M185 5h16v16h-16zM185 21h16v16h-16zM185 37h16v16h-16zM185 53h16v16h-16zM185 69h16v16h-16zM185 85h16v16h-16zM185 101h16v16h-16zM185 117h16v16h-16zM185 133h16v16h-16zM185 149h16v16h-16zM201 5h16v16h-16zM201 21h16v16h-16zM201 37h16v16h-16zM201 53h16v16h-16zM201 69h16v16h-16zM201 85h16v16h-16zM201 101h16v16h-16zM201 117h16v16h-16zM201 133h16v16h-16zM201 149h16v16h-16zM217 5h16v16h-16zM217 21h16v16h-16zM217 37h16v16h-16zM217 53h16v16h-16zM217 69h16v16h-16zM217 85h16v16h-16zM217 101h16v16h-16zM217 117h16v16h-16zM217 133h16v16h-16zM217 149h16v16h-16zM233 5h16v16h-16zM233 21h16v16h-16zM233 37h16v16h-16zM233 53h16v16h-16zM233 69h16v16h-16zM233 85h16v16h-16zM233 101h16v16h-16zM233 117h16v16h-16zM233 133h16v16h-16zM233 149h16v16h-16zM249 5h16v16h-16zM249 21h16v16h-16zM249 37h16v16h-16zM249 53h16v16h-16zM249 69h16v16h-16zM249 85h16v16h-16zM249 101h16v16h-16zM249 117h16v16h-16zM249 133h16v16h-16zM249 149h16v16h-16zM265 5h16v16h-16zM265 21h16v16h-16zM265 37h16v16h-16zM265 53h16v16h-16zM265 69h16v16h-16zM265 85h16v16h-16zM265 101h16v16h-16zM265 117h16v16h-16zM265 133h16v16h-16zM265 149h16v16h-16zM281 5h16v16h-16zM281 21h16v16h-16zM281 37h16v16h-16zM281 53h16v16h-16zM281 69h16v16h-16zM281 85h16v16h-16zM281 101h16v16h-16zM281 117h16v16h-16zM281 133h16v16h-16zM281 149h16v16h-16zM297 5h16v16h-16zM297 21h16v16h-16zM297 37h16v16h-16zM297 53h16v16h-16zM297 69h16v16h-16zM297 85h16v16h-16zM297 101h16v16h-16zM297 117h16v16h-16zM297 133h16v16h-16zM297 149h16v16h-16zM313 5h16v16h-16zM313 21h16v16h-16zM313 37h16v16h-16zM313 53h16v16h-16zM313 69h16v16h-16zM313 85h16v16h-16zM313 101h16v16h-16zM313 117h16v16h-16zM313 133h16v16h-16zM313 149h16v16h-16zM329 5h16v16h-16zM329 21h16v16h-16zM329 37h16v16h-16zM329 53h16v16h-16zM329 69h16v16h-16zM329 85h16v16h-16zM329 101h16v16h-16zM329 117h16v16h-16zM329 133h16v16h-16zM329 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M365 5h16v16h-16zM365 21h16v16h-16zM365 37h16v16h-16zM365 53h16v16h-16zM365 69h16v16h-16zM365 85h16v16h-16zM365 101h16v16h-16zM365 117h16v16h-16zM365 133h16v16h-16zM365 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M395 5h16v16h-16zM395 21h16v16h-16zM395 37h16v16h-16zM395 53h16v16h-16zM395 69h16v16h-16zM395 85h16v16h-16zM395 101h16v16h-16zM395 117h16v16h-16zM395 133h16v16h-16zM395 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M425 5h16v16h-16zM425 21h16v16h-16zM425 37h16v16h-16zM425 53h16v16h-16zM425 69h16v16h-16zM425 85h16v16h-16zM425 101h16v16h-16zM425 117h16v16h-16zM425 133h16v16h-16zM425 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 5h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 29h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 53h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 77h16v16h-16z' fill='white' stroke='%23555'/%3E%3Ctext x='85' y='195' font-size='20' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='265' y='195' font-size='20' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='403' y='195' font-size='20' text-anchor='middle'%3E10 10 10%3C/text%3E%3Ctext x='473' y='195' font-size='20' text-anchor='middle'%3E1 1 1 1%3C/text%3E%3C/svg%3E",
+     "ratio": 0.3942,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 205' width='520' height='205' font-family='sans-serif'%3E%3Cpath d='M5 5h16v16h-16zM5 21h16v16h-16zM5 37h16v16h-16zM5 53h16v16h-16zM5 69h16v16h-16zM5 85h16v16h-16zM5 101h16v16h-16zM5 117h16v16h-16zM5 133h16v16h-16zM5 149h16v16h-16zM21 5h16v16h-16zM21 21h16v16h-16zM21 37h16v16h-16zM21 53h16v16h-16zM21 69h16v16h-16zM21 85h16v16h-16zM21 101h16v16h-16zM21 117h16v16h-16zM21 133h16v16h-16zM21 149h16v16h-16zM37 5h16v16h-16zM37 21h16v16h-16zM37 37h16v16h-16zM37 53h16v16h-16zM37 69h16v16h-16zM37 85h16v16h-16zM37 101h16v16h-16zM37 117h16v16h-16zM37 133h16v16h-16zM37 149h16v16h-16zM53 5h16v16h-16zM53 21h16v16h-16zM53 37h16v16h-16zM53 53h16v16h-16zM53 69h16v16h-16zM53 85h16v16h-16zM53 101h16v16h-16zM53 117h16v16h-16zM53 133h16v16h-16zM53 149h16v16h-16zM69 5h16v16h-16zM69 21h16v16h-16zM69 37h16v16h-16zM69 53h16v16h-16zM69 69h16v16h-16zM69 85h16v16h-16zM69 101h16v16h-16zM69 117h16v16h-16zM69 133h16v16h-16zM69 149h16v16h-16zM85 5h16v16h-16zM85 21h16v16h-16zM85 37h16v16h-16zM85 53h16v16h-16zM85 69h16v16h-16zM85 85h16v16h-16zM85 101h16v16h-16zM85 117h16v16h-16zM85 133h16v16h-16zM85 149h16v16h-16zM101 5h16v16h-16zM101 21h16v16h-16zM101 37h16v16h-16zM101 53h16v16h-16zM101 69h16v16h-16zM101 85h16v16h-16zM101 101h16v16h-16zM101 117h16v16h-16zM101 133h16v16h-16zM101 149h16v16h-16zM117 5h16v16h-16zM117 21h16v16h-16zM117 37h16v16h-16zM117 53h16v16h-16zM117 69h16v16h-16zM117 85h16v16h-16zM117 101h16v16h-16zM117 117h16v16h-16zM117 133h16v16h-16zM117 149h16v16h-16zM133 5h16v16h-16zM133 21h16v16h-16zM133 37h16v16h-16zM133 53h16v16h-16zM133 69h16v16h-16zM133 85h16v16h-16zM133 101h16v16h-16zM133 117h16v16h-16zM133 133h16v16h-16zM133 149h16v16h-16zM149 5h16v16h-16zM149 21h16v16h-16zM149 37h16v16h-16zM149 53h16v16h-16zM149 69h16v16h-16zM149 85h16v16h-16zM149 101h16v16h-16zM149 117h16v16h-16zM149 133h16v16h-16zM149 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M185 5h16v16h-16zM185 21h16v16h-16zM185 37h16v16h-16zM185 53h16v16h-16zM185 69h16v16h-16zM185 85h16v16h-16zM185 101h16v16h-16zM185 117h16v16h-16zM185 133h16v16h-16zM185 149h16v16h-16zM201 5h16v16h-16zM201 21h16v16h-16zM201 37h16v16h-16zM201 53h16v16h-16zM201 69h16v16h-16zM201 85h16v16h-16zM201 101h16v16h-16zM201 117h16v16h-16zM201 133h16v16h-16zM201 149h16v16h-16zM217 5h16v16h-16zM217 21h16v16h-16zM217 37h16v16h-16zM217 53h16v16h-16zM217 69h16v16h-16zM217 85h16v16h-16zM217 101h16v16h-16zM217 117h16v16h-16zM217 133h16v16h-16zM217 149h16v16h-16zM233 5h16v16h-16zM233 21h16v16h-16zM233 37h16v16h-16zM233 53h16v16h-16zM233 69h16v16h-16zM233 85h16v16h-16zM233 101h16v16h-16zM233 117h16v16h-16zM233 133h16v16h-16zM233 149h16v16h-16zM249 5h16v16h-16zM249 21h16v16h-16zM249 37h16v16h-16zM249 53h16v16h-16zM249 69h16v16h-16zM249 85h16v16h-16zM249 101h16v16h-16zM249 117h16v16h-16zM249 133h16v16h-16zM249 149h16v16h-16zM265 5h16v16h-16zM265 21h16v16h-16zM265 37h16v16h-16zM265 53h16v16h-16zM265 69h16v16h-16zM265 85h16v16h-16zM265 101h16v16h-16zM265 117h16v16h-16zM265 133h16v16h-16zM265 149h16v16h-16zM281 5h16v16h-16zM281 21h16v16h-16zM281 37h16v16h-16zM281 53h16v16h-16zM281 69h16v16h-16zM281 85h16v16h-16zM281 101h16v16h-16zM281 117h16v16h-16zM281 133h16v16h-16zM281 149h16v16h-16zM297 5h16v16h-16zM297 21h16v16h-16zM297 37h16v16h-16zM297 53h16v16h-16zM297 69h16v16h-16zM297 85h16v16h-16zM297 101h16v16h-16zM297 117h16v16h-16zM297 133h16v16h-16zM297 149h16v16h-16zM313 5h16v16h-16zM313 21h16v16h-16zM313 37h16v16h-16zM313 53h16v16h-16zM313 69h16v16h-16zM313 85h16v16h-16zM313 101h16v16h-16zM313 117h16v16h-16zM313 133h16v16h-16zM313 149h16v16h-16zM329 5h16v16h-16zM329 21h16v16h-16zM329 37h16v16h-16zM329 53h16v16h-16zM329 69h16v16h-16zM329 85h16v16h-16zM329 101h16v16h-16zM329 117h16v16h-16zM329 133h16v16h-16zM329 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M365 5h16v16h-16zM365 21h16v16h-16zM365 37h16v16h-16zM365 53h16v16h-16zM365 69h16v16h-16zM365 85h16v16h-16zM365 101h16v16h-16zM365 117h16v16h-16zM365 133h16v16h-16zM365 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M395 5h16v16h-16zM395 21h16v16h-16zM395 37h16v16h-16zM395 53h16v16h-16zM395 69h16v16h-16zM395 85h16v16h-16zM395 101h16v16h-16zM395 117h16v16h-16zM395 133h16v16h-16zM395 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M425 5h16v16h-16zM425 21h16v16h-16zM425 37h16v16h-16zM425 53h16v16h-16zM425 69h16v16h-16zM425 85h16v16h-16zM425 101h16v16h-16zM425 117h16v16h-16zM425 133h16v16h-16zM425 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 5h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 29h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 53h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 77h16v16h-16z' fill='white' stroke='%23555'/%3E%3Crect x='5' y='5' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='21' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='37' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='53' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='69' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='85' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='101' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='117' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='133' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='149' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='149' y='5' width='16' height='144' fill='%23c9f' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='5' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='21' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='37' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='53' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='69' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='85' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='101' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='117' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='133' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='149' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='329' y='5' width='16' height='144' fill='%23c9f' stroke='black' stroke-width='2'/%3E%3Crect x='365' y='5' width='16' height='144' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='395' y='5' width='16' height='144' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='425' y='5' width='16' height='144' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Ctext x='85' y='195' font-size='20' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='265' y='195' font-size='20' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='403' y='195' font-size='20' text-anchor='middle'%3E10 10 10%3C/text%3E%3Ctext x='473' y='195' font-size='20' text-anchor='middle'%3E1 1 1 1%3C/text%3E%3C/svg%3E",
+       "ratio": 0.3942
+      }
+     ]
+    },
+    {
+     "anw": "Warum bleibt aus jeder Hunderterplatte genau 1 Würfel übrig?",
+     "loesung": "100 sind 11 Neunerpäckchen (99) und 1.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ohne zu teilen: Gehen 471, 27 369 und 5 002 durch 3? Durch 9?",
+     "loesung": "471: 3 ja, 9 nein. 27 369: beide ja. 5 002: beide nein.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche Ziffer fehlt, damit 35▢4 durch 9 geht? Erfinde dann selbst ein Schloss.",
+     "loesung": "6",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

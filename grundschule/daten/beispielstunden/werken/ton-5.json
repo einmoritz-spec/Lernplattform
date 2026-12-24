@@ -1,0 +1,740 @@
+{
+ "thema": "werken/ton",
+ "titel": "Trocken ist nicht gebrannt: Welche Scherbe übersteht das Bad?",
+ "kurz": "Die Kinder vergleichen feuchten, trockenen und gebrannten Ton, legen Scherben ins Wasser und erklären, warum erst das Brennen Ton fest macht.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Protokoll: Das Scherbenbad",
+   "s": {
+    "titel": "Welche Scherbe übersteht das Bad?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Scherbe",
+       "Ich vermute",
+       "Nach 1 Minute",
+       "Nach 8 Minuten"
+      ],
+      [
+       "getrocknet",
+       "",
+       "[Blasen]",
+       "[zerfällt]"
+      ],
+      [
+       "gebrannt",
+       "",
+       "[Blasen]",
+       "[bleibt ganz]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 18,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32, 0, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Vermute. Dann schau nach 1 und nach 8 Minuten.",
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "frisch",
+       "trocken",
+       "Unterschied"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Die gleiche Tonkugel: Trage die Gewichte ein und rechne."
+    },
+    {
+     "anw": "Wohin ist das Gewicht verschwunden?",
+     "loesung": "Das Wasser ist verdunstet.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum zerfällt die eine Scherbe und die andere nicht?",
+     "loesung": "Die getrocknete wurde nicht gebrannt. Das Wasser kommt wieder zwischen die Tonteilchen und sie lösen sich. Im Ofen sind die Teilchen zusammengeschmolzen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Feucht, trocken, gebrannt: Was geht wann?",
+   "s": {
+    "titel": "Ton verändert sich",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "So ist der Ton",
+       "Das kannst du jetzt tun"
+      ],
+      [
+       "**feucht:** weich",
+       "formen, Teile ansetzen"
+      ],
+      [
+       "**trocken:** kleiner, bricht leicht",
+       "behutsam tragen, weiter trocknen lassen"
+      ],
+      [
+       "**einmal gebrannt:** fest, saugt Wasser auf",
+       "glasieren"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 0,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "80, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Nummeriere: So entsteht eine Schale.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "geschichte": "eigen",
+     "text": "Ich forme eine Schale aus feuchtem Ton.\nDie Schale trocknet einige Tage.\nSie wird zum ersten Mal gebrannt.\nSie wird glasiert und noch einmal gebrannt.",
+     "typ": "ordnen",
+     "reihe": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "anw": "Geht das? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das will das Kind tun",
+       "ja",
+       "nein"
+      ],
+      [
+       "Aylas Tasse ist feucht. Sie setzt einen Henkel an.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Bens Schale ist trocken. Er baut eine Wurst an.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Cems Tier ist feucht. Er stellt es in den Ofen.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Danas Becher ist einmal gebrannt. Sie füllt Saft ein.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Evas Schale ist trocken. Sie trägt sie mit beiden Händen.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 16, 16",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Jonas trocknet seine Schale am offenen Fenster im Zugwind. Sie bekommt Risse. Warum? Wo trocknet sie besser?",
+     "loesung": "Eine Seite trocknet schneller und wird zuerst kleiner. Besser: im warmen Raum ohne Zugluft.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "grobziel": "Ton im feuchten, getrockneten und gebrannten Zustand erkunden und erklären, warum erst das Brennen ihn fest macht",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-g2",
+    "t": "Erkunden und Erproben von Werkmaterialien"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum trockener Ton noch nicht fertig ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei Quadraten aus demselben Ton",
+     "mass": "mit treffenden Wörtern",
+     "inhalt": "die Unterschiede zwischen feucht, trocken und gebrannt",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten weich, hart, kleiner",
+     "erw": "mit Vergleich der Größe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Wasserglas",
+     "mass": "ruhig und genau",
+     "inhalt": "das Verhalten einer getrockneten und einer gebrannten Scherbe",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort je Glas",
+     "erw": "mit Zeitangabe und Unterschied zur Vermutung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der eigenen Beobachtung und dem Gewicht",
+     "mass": "mit dem Wort verdunstet oder zusammengeschmolzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum getrockneter Ton im Wasser zerfällt und gebrannter nicht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Trocken ist noch nicht fest“",
+     "erw": "mit dem Weg des Wassers beim Trocknen und dem Zusammenschmelzen im Ofen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "die Zustände und die möglichen Handlungen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zustandskarten als Hilfe",
+     "erw": "mit Begründung für den Ofen und das Trocknen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Drei Plättchen, ein Ton",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Stummer Impuls",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt jeder Gruppe drei Quadrate aus demselben Ton hin: feucht, getrocknet, gebrannt. Alle wurden mit derselben Form ausgestochen.\nSagt: „Vergleicht mit den Augen. Berührt nur vorsichtig mit einer Fingerkuppe. Das trockene Stück nicht reiben, es staubt.“\nFragt: „Was ist gleich? Was ist anders?“\nSammelt die Wörter an der Tafel: weich, hart, kalt, hell, kleiner.",
+    "kinder": "Schauen, legen die Quadrate übereinander und berühren sie vorsichtig.\nBeschreiben: „Das feuchte ist weich und größer.“ „Das gebrannte ist hart und klingt.“\nNennen, dass die trockenen kleiner sind als das feuchte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zustandskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 feuchtes, 1 getrocknetes und 1 gebranntes Quadrat"
+     }
+    ],
+    "kommentar": "Gleiche Form und gleicher Ton machen den Unterschied sichtbar. Das Schrumpfen kommt als Beobachtung, bevor es erklärt wird."
+   },
+   {
+    "phase": "Vermutung: Wer übersteht das Bad?",
+    "min": 5,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt jeder Gruppe zwei Gläser mit Wasser hin und hält eine getrocknete und eine gebrannte Scherbe hoch.\nFragt: „Beide sehen hart aus. Was passiert, wenn sie zehn Minuten im Wasser liegen? Schreibt es in die erste Spalte.“\nSagt das Ziel: „Ihr findet heraus, warum erst das Brennen aus Ton Keramik macht.“",
+    "kinder": "Vermuten in der Gruppe und schreiben je eine Vermutung auf.\nBegründen: „Trocken ist doch schon fest.“ „Die gebrannte wurde heiß, die bleibt.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherfrage"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Gläser mit Wasser"
+     }
+    ],
+    "kommentar": "Die Vermutung macht die Fehlvorstellung sichtbar, dass Trocknen genügt, und gibt allen Kindern etwas zu prüfen.",
+    "auftrag": [
+     "5 Minuten",
+     "Vermutet, was mit den beiden Scherben im Wasser passiert.",
+     "Vierergruppe",
+     "Protokollblatt",
+     "Fertig, wenn zwei Vermutungen in Spalte 2 stehen.",
+     "Zeigt eure Vermutung mit dem Finger auf das Glas.",
+     "Scherbenbad vermuten"
+    ]
+   },
+   {
+    "phase": "Scherbenbad und Waage",
+    "min": 13,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ein Kind je Gruppe legt beide Scherben gleichzeitig in die Gläser. Sagt: „Nur schauen, nicht rühren.“\nStoppt 1 Minute: „Was seht ihr?“\nWährend die Gläser warten, holt die Waage. Zeigt die vorher gewogene frische Kugel: „Vor einigen Tagen wog sie so viel. Heute ist sie trocken.“ Wiegt sie vor den Kindern.\nFragt: „Wohin ist das Gewicht verschwunden?“\nStoppt nach 8 Minuten wieder.",
+    "kinder": "Legen die Scherben ein und beobachten Blasen.\nNotieren nach 1 Minute.\nLesen an der Waage ab, rechnen den Unterschied aus und tragen ein: „Die Kugel ist leichter geworden. Das Wasser ist weg.“\nNotieren nach 8 Minuten: „Die trockene zerfällt, die gebrannte bleibt ganz.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Küchenwaage auf den Dokumentenkamera-Tisch, vorher gewogene, getrocknete Kugel, Gewichtszettel"
+     }
+    ],
+    "kommentar": "Warten wird genutzt: Die Waage liefert den zweiten Befund. So verbinden die Kinder Verdunsten, Gewicht und das Verhalten im Wasser.",
+    "auftrag": [
+     "13 Minuten",
+     "Beobachtet die Scherben und rechnet das verlorene Gewicht aus.",
+     "Vierergruppe",
+     "Protokollblatt, Waage vorn",
+     "Fertig, wenn beide Zeitspalten, die Gewichtsrechnung und Aufgabe 3 stehen.",
+     "Vergleicht mit dem Nachbartisch.",
+     "Scherbenbad und Wiegen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt ein Wort je Glas, zum Beispiel „Blasen“, „zerfällt“ oder „bleibt“, und legt die Zustandskarte dazu. Den Gewichtsunterschied rechnet ihr zu zweit, dann folgt Aufgabe 3."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet den Gewichtsunterschied allein, löst Aufgabe 3 und vermutet in der Gruppe, warum die trockene Scherbe zerfällt, obwohl das Wasser weg war."
+     }
+    ]
+   },
+   {
+    "phase": "Die Erklärung: Was macht der Ofen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Warum ist die gebrannte Scherbe ganz geblieben?“\nMalt drei Kreise als Tonteilchen. Zeigt: Feucht liegt Wasser um die Teilchen. Trocken ist das Wasser weg, sie liegen nur aneinander.\nErklärt: „Im Ofen, bei etwa 900 Grad, schmelzen sie an den Rändern zusammen. Dann kann Wasser sie nicht mehr trennen.“\nSagt: „Aber die Scherbe saugt noch Wasser. Dicht wird sie erst mit der Glasur.“\nSagt: „Schreibt jetzt Aufgabe 4: Warum zerfällt die eine Scherbe und die andere nicht?“ Basis darf den Satz „Trocken ist noch nicht fest“ nutzen.",
+    "kinder": "Erklären zuerst selbst: „Die Hitze hat sie zusammengeklebt.“\nSpielen mit den Händen: drei Kinder stehen nah beieinander, halten sich erst nur lose, dann fest.\nErgänzen den Satz: „Trocken ist Ton noch nicht fest, erst gebrannt ist er fest.“\nSchreiben die Erklärung zu Aufgabe 4 auf das Protokollblatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Zeichnung mit den Teilchen verbindet den Befund mit einer Ursache. Das Spiel mit den Händen macht „zusammenschmelzen“ begreifbar, ohne Hitze."
+   },
+   {
+    "phase": "Zustände ordnen: Was geht wann?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt das zweite Blatt: „Ordnet den Weg der Schale und entscheidet, was geht.“\nLiest den Kasten oben vor.\nHilft mit den Zustandskarten und fragt: „Darf die feuchte Tasse in den Ofen? Warum nicht?“",
+    "kinder": "Lesen den Kasten, nummerieren den Weg der Schale und kreuzen „Geht das?“ an.\nVergleichen mit dem Partnerkind.\nBeantworten die Frage zu Jonas' Riss.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zustandskarten"
+     }
+    ],
+    "kommentar": "Die Kinder wenden die Erkenntnis auf Handlungen an, die sie beim nächsten Tonstück selbst treffen müssen.",
+    "auftrag": [
+     "8 Minuten",
+     "Ordne die Schale und kreuze an, was geht.",
+     "Erst allein, dann zu zweit",
+     "Kasten oben, Zustandskarten",
+     "Fertig, wenn alle Aufgaben bis „Geht das?“ erledigt sind.",
+     "Vergleicht zu zweit und sprecht über Unterschiede.",
+     "Zustände ordnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst die Zustandskarten feucht, trocken, gebrannt in eine Reihe und kreuzt dann an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt zusätzlich, warum ein feuchtes Stück nicht in den Ofen darf und was Jonas beim Trocknen besser macht."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Seit 15 000 Jahren",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die beiden Gläser. Fragt: „Stimmte eure Vermutung? Was war anders?“\nErzählt: „Die ältesten Keramikgefäße, die man gefunden hat, sind etwa 15 000 Jahre alt.“\nFragt: „Warum konnten sie so lange liegen?“\nDaumenprobe: „Ich weiß, warum ein trockenes Tonstück noch nicht fertig ist.“",
+    "kinder": "Vergleichen mit der Vermutung.\nSagen: „Im Ofen wurde der Ton fest, der Regen weicht ihn nicht mehr auf.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fakten zur Keramik"
+     },
+     {
+      "typ": "frei",
+      "name": "die Gläser mit den Scherben"
+     }
+    ],
+    "kommentar": "Der Blick auf sehr alte Gefäße gibt dem Versuch Bedeutung. Die Kinder begründen mit ihrer eigenen Beobachtung."
+   }
+  ],
+  "material": "Je Vierergruppe (6 Gruppen): 1 feuchtes, 1 getrocknetes und 1 gebranntes Tonquadrat zum Vergleichen (5 x 5 cm, 5 mm dick, alle mit derselben Form ausgestochen), dazu 1 getrocknetes und 1 gebranntes Quadrat fürs Wasser, 1 gebranntes Quadrat für die Reserve, 2 Gläser mit Wasser, 1 feuchtes Tuch, 1 Tablett\nLehrkraft: 1 Tonkugel (vor Tagen gewogen, jetzt trocken), Küchenwaage, Dokumentenkamera, Eimer für den Tonschlamm\nJe Kind: 2 Arbeitsblätter, Bleistift",
+  "notizen": "Plan B\n– Kein gebrannter Ton: eine Töpferei oder Kunstschule um Schrühscherben bitten, sonst die Stunde verschieben.\n– Die trockene Scherbe zerfällt zu langsam: dünnere Scherben nehmen, vorher ausprobieren.\nErwartetes Ergebnis\n– Beide geben Blasen ab. Die getrocknete löst sich an den Rändern und zerfällt, die gebrannte bleibt ganz. Die trockene Kugel ist deutlich leichter.\nSicherheit und Ordnung\n– Trockenen Ton nicht reiben oder pusten, Staub nass wischen.\n– Schlamm in den Eimer, nicht in den Abfluss.\n– Gebrannte Kanten vorher prüfen, Hände waschen und eincremen.",
+  "sachanalyse": "Trocknen\n– Feuchter Ton ist plastisch, weil Wasser die Tonplättchen wie eine Haut umgibt [[dgk 7]]\n– Beim Trocknen verdunstet Wasser, der Formling wird leichter, spröder und kleiner [[dgk 8]]\n– Die getrockneten Teilchen haben etwa die Festigkeit von Kreide [[dgk 8]]\n– Einseitige Zugluft lässt Stücke unterschiedlich schnell trocknen und führt zu Rissen [[dgk 16]]\nBrennen\n– Zum Verfestigen im Rohbrand werden Temperaturen um 900 °C erreicht [[dgk 17]]\n– Der Scherben ist danach fest, weil er an den Korngrenzen zusammengeschmolzen ist [[dgk 17]]\n– Feldspat wirkt als Flussmittel und löst Quarz- und Tonplättchen an den Korngrenzen an [[dgk 8]]\n– Nach dem Rohbrand saugt der Scherben stark Wasser und ist noch nicht wasserdicht [[dgk 17]]\n– Eine Glasur dient zum Abdichten und Verschönern [[dgk 18]]\n– Noch feuchte Rohlinge dürfen nicht in den Ofen, weil Teile abplatzen können [[dgk 16]]\nWissen\n– Die ältesten bisher gefundenen Keramikgefäße sind etwa 15 000 Jahre alt [[dmkeram]]\n– Nach Tonarbeiten und Reinigung wird eine Hautcreme verwendet, weil Ton die Haut stark entfettet [[dgk 10]]",
+  "lernvoraussetzungen": "Die Kinder haben Ton schon einmal geformt oder kneten gekannt. Sie können vermuten, beobachten und mit dreistelligen Zahlen minus rechnen. Die Wörter trocknen und brennen kennen sie nur ungefähr.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 1000 subtrahieren",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Glas und Wasser vorsichtig umgehen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Getrockneter Ton ist schon fest und wasserfest."
+    },
+    {
+     "t": "Im Ofen wird Ton nur noch einmal getrocknet."
+    },
+    {
+     "t": "Gebrannte Gefäße halten immer Wasser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zustandskarten mit Bildzeichen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Gewichtsrechnung und Ofenfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Verdunsten, zusammenschmelzen, Scherbe an Gegenständen zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen lange vorher herstellen, trocknen und brennen lassen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Aus demselben Ton 5 x 5 cm große, 5 mm dicke Quadrate ausstechen: 6 für feucht (bleiben verpackt), etwa 40 zum Trocknen; davon 20 in einer Töpferei oder im Schulofen schrühen lassen",
+    "tage": 21
+   },
+   {
+    "t": "Probeversuch: eine trockene Scherbe ins Wasser legen und die Zeit bis zum Zerfall messen",
+    "tage": 7
+   },
+   {
+    "t": "Eine Tonkugel wiegen, Gewicht auf einen Zettel schreiben und im warmen Raum ohne Zugluft trocknen lassen",
+    "tage": 7
+   },
+   {
+    "t": "Beide Blätter kopieren, Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zustandskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "feucht",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "trocken",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "gebrannt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='10' width='44' height='46' rx='3'/><rect x='18' y='20' width='28' height='26' rx='2'/><path d='M32 42c-7 0-8-7-3-11 0 4 3 4 3 0 0-3 2-5 4-6-1 6 6 7 4 13-1 3-4 4-8 4z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Forscherfrage",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Welche Scherbe übersteht das Bad?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Feucht: Wasser um die Teilchen. Weich.\nTrocken: Wasser verdunstet. Kleiner, leichter, nur so fest wie Kreide.\nGebrannt (etwa 900 °C): Teilchen an den Rändern zusammengeschmolzen. Fest.\n\nTrocken ist noch nicht gebrannt."
+   },
+   {
+    "id": "k4",
+    "name": "Fakten zur Keramik",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Die ältesten gefundenen Gefäße aus Keramik sind etwa 15 000 Jahre alt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Scherbe mit dem Wassertropfen",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt jeder Gruppe noch eine gebrannte Scherbe auf einem Tablett: „Ein Tropfen Wasser oben drauf. Was passiert?“\nFragt: „Kann man aus so einem Becher Saft trinken? Was fehlt?“",
+   "kinder": "Tropfen Wasser auf die Scherbe und beobachten, wie es schnell einzieht.\nSagen: „Sie saugt. Da fehlt die Glasur.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 gebrannte Scherbe, 1 Pipette oder Löffel, Wasser, Tablett"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Versuch früh abgeschlossen ist. Die Kinder sehen, dass fest und dicht nicht dasselbe sind. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Vergleich dreier Zustände steht für die Erfahrung, dass ein Werkstoff durch eine Behandlung neue Eigenschaften bekommt. Er lässt sich auf Teig und Brot oder auf Gips übertragen, wo Wärme oder Zeit ebenfalls etwas Dauerhaftes schaffen.",
+   "gegenwart": "Tassen, Teller und Blumentöpfe sind gebrannter Ton. Kinder kennen getrocknete Knete oder Sandkuchen und wundern sich, dass trockenes Tonstück und Tontopf so verschieden reagieren.",
+   "zukunft": "Wer weiß, dass trockener Ton kleiner, spröde und nicht wasserfest ist, behandelt spätere Werkstücke vorsichtig und plant den Brand ein. Die Vorstellung von kleinen Teilchen, die sich verbinden, wird im Sachunterricht wieder gebraucht.",
+   "struktur": "Wasser und Teilchen erklären das Verhalten: Mit Wasser verschieben sich die Plättchen, ohne Wasser liegen sie nur aneinander, gebrannt sind sie verbunden. Aus dem Zustand folgt, was man mit dem Stück tun darf.",
+   "zugang": "Die gleiche Ausstechform zeigt das Schrumpfen auf einen Blick. Die Scherben im Glas liefern ein überraschendes Bild, und die Waage macht das verschwundene Wasser als Zahl greifbar.",
+   "reduktion": "Ausgewählt sind drei Zustände und der Rohbrand. Lederharter Zustand, Glasurbrand, Kristallwasser und Temperaturstufen bleiben weg. „Zusammenschmelzen an den Rändern“ ist eine Vereinfachung des Sinterns, die den Kern trifft: Die Verbindung entsteht durch Hitze und nicht durch Trocknen.",
+   "methodik": "Zuerst der Vergleich, dann die Vermutung, weil die Kinder dafür Erfahrungen brauchen. Die Wartezeit im Glas füllt das Wiegen. Die Erklärung kommt nach dem Befund, damit die Teilchenzeichnung etwas Gesehenes erklärt. Das Blatt zu den Handlungen sichert, was beim nächsten Tonstück zu beachten ist.",
+   "diff": "Alle vergleichen, beobachten und ordnen. Basis arbeitet mit Zustandskarten und einem Wort je Glas und rechnet zu zweit. Erweitert rechnet den Gewichtsunterschied allein und erklärt beim zweiten Blatt Ofenverbot und Trockenrisse. Entschieden wird im Gespräch nach dem Versuch: Wer nur „sie war heiß“ sagt, bekommt die Zustandskarten und die Frage, wo das Wasser geblieben ist.",
+   "schwierig": "Die Kinder halten trockenen Ton für fertig: auf das Glas zeigen und fragen, was sie sehen. Sie rühren oder heben die Scherbe an: nur schauen erlauben, sonst zerbröselt alles sofort. „Gebrannt heißt dicht“: Tropfenprobe aus der Reserve zeigen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei Quadraten aus demselben Ton mit treffenden Wörtern die Unterschiede zwischen feucht, trocken und gebrannt beschreiben.",
+   "Die Schülerinnen und Schüler können im Wasserglas ruhig und genau das Verhalten einer getrockneten und einer gebrannten Scherbe beobachten.",
+   "Die Schülerinnen und Schüler können mit der eigenen Beobachtung und dem Gewicht mit dem Wort verdunstet oder zusammengeschmolzen erklären, warum getrockneter Ton im Wasser zerfällt und gebrannter nicht.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt richtig die Zustände und die möglichen Handlungen zuordnen."
+  ]
+ }
+}

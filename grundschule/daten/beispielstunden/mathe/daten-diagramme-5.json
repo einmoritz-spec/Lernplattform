@@ -1,0 +1,656 @@
+{
+ "thema": "mathe/daten-diagramme",
+ "titel": "Gleich hohe Türme: Wie viel hätte jeder, wenn alle gleich viel hätten?",
+ "kurz": "Die Kinder setzen Steckwürfeltürme um, rechnen den Durchschnitt und prüfen, ob er eine Gruppe mit einem Ausreißer gut beschreibt.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das arithmetische Mittel als Ausgleichswert bestimmen und kritisch deuten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "das arithmetische Mittel als Ausgleichwert bestimmen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie viel jeder hätte, wenn alle gleich viel hätten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Steckwürfeltürmen ohne Würfel dazuzunehmen",
+     "mass": "vollständig",
+     "inhalt": "gleich hohe Türme",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Türmen, die schrittweise ausgeglichen werden",
+     "erw": "mit vier Türmen und vorher aufgeschriebener Vermutung"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von vier Türmen",
+     "mass": "richtig",
+     "inhalt": "den Durchschnitt durch Zusammenzählen und Teilen",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Stangenweg, bei dem alle Würfel erst zu einer Stange gesteckt werden",
+     "erw": "ohne Würfel und mit Probe durch Malnehmen"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an eigenen Beispielen",
+     "mass": "mit dem größten und dem kleinsten Wert",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Durchschnitt nie über dem größten und nie unter dem kleinsten Wert liegen kann"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf hohe und niedrige Türme beim Umsetzen",
+     "erw": "mit einem Satz, der für jede Zahlenreihe gilt"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Werts, der weit von den anderen abweicht,",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "ob der Durchschnitt die Gruppe noch gut beschreibt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Vergleich der Zahl 9 mit den fünf Werten",
+     "erw": "mit einem Vorschlag für eine Zahl, die die Gruppe besser beschreibt"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist das gerecht?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt vier Kindern je eine Rollenkarte und einen Turm: Ben 3, Ida 7, Tom 2, Lea 8 Würfel.\nSagt: „Diese Kinder sind erfunden. Jeder Würfel ist ein Buch, das sie gelesen haben.“ Wartet.\nFragt: „Ist das gerecht verteilt? Wie viel hätte jeder, wenn alle gleich viel hätten? Schreib deinen Tipp auf.“",
+    "kinder": "Vergleichen die Türme: „Lea hat am meisten, Tom am wenigsten.“\nSchreiben ihren Tipp und halten ihn verdeckt.\nVermuten zum Beispiel: „4“, „5“ oder „6“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Würfeltürme 3, 7, 2, 8, je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Die Frage nach dem gerechten Ausgleich knüpft an das Teilen an. Jeder Tipp gibt später etwas zu prüfen."
+   },
+   {
+    "phase": "Ausgleichen: Würfel wandern",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar einen Beutel und das Blatt „Unser Turmbild“.\nSagt: „Baut die Türme. Regel: Ihr dürft Würfel nur umsetzen, keinen dazutun und keinen wegnehmen.“\nFragt beim Herumgehen: „Von welchem Turm holst du? Warum gerade von dem?“\nNach fünf Minuten: „Steckt jetzt alle Würfel zu einer Stange und teilt sie gerecht auf so viele Türme, wie ihr hattet.“",
+    "kinder": "Bauen die Türme und zeichnen sie links.\nSetzen Würfel vom hohen zum niedrigen Turm, bis alle 5 hoch sind, und zeichnen rechts.\nStecken eine Stange mit 20 Würfeln, teilen 20 : 4 = 5.\nSagen: „Beide Wege geben 5.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Beutel mit 20 Steckwürfeln"
+     }
+    ],
+    "kommentar": "Der erste Weg zeigt den Ausgleich als Handlung, der zweite als Rechnung. Weil beide die 5 liefern, erklärt die Handlung die Rechnung.",
+    "auftrag": [
+     "11 Minuten",
+     "Macht alle Türme gleich hoch und zeichnet vorher und nachher.",
+     "Zu zweit",
+     "Würfelbeutel und Turmbild-Blatt",
+     "Fertig, wenn beide Wege ausprobiert sind.",
+     "Alle Türme sind gleich hoch.",
+     "Turmbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommen drei Türme (2, 4, 9) und gleichen sie durch Umsetzen aus. Dann lesen sie die Höhe ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben die Höhe vorher auf, gleichen vier Türme aus und suchen eine zweite Turmverteilung mit derselben Höhe."
+     }
+    ]
+   },
+   {
+    "phase": "Rechnen und vergleichen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt an: „Alle Würfel zusammen, dann gerecht teilen: Das ist der Durchschnitt.“\nVerteilt das Blatt „Gerecht ausgleichen“: „Rechnet zuerst selbst, dann vergleicht ihr mit dem Nachbarkind.“\nLässt Basiskinder die Würfel dazunehmen.\nFragt bei Aufgabe 3: „Kann der Durchschnitt größer sein als die größte Zahl? Zeig es an den Türmen.“",
+    "kinder": "Gleichen die Türme 6, 2, 5 und 3 aus und tragen 4 ein.\nRechnen für Mia: 15 + 25 + 0 + 30 + 20 = 90, 90 : 5 = 18.\nBegründen: „Beim Ausgleichen geben die hohen Türme ab. Keiner wird höher als der höchste.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Steckwürfel zum Nachbauen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Das Blatt überträgt den Gedanken auf eine Liste mit einer Null. So zeigt sich, dass auch ein Tag ohne Lesen mitzählt.",
+    "auftrag": [
+     "12 Minuten",
+     "Berechnet den Durchschnitt und prüft Max' Behauptung.",
+     "Erst allein, dann zu zweit",
+     "Würfel und Tafelsatz",
+     "Fertig, wenn Aufgabe 2 gerechnet ist.",
+     "Vergleich mit dem Partnerkind",
+     "Blatt „Gerecht ausgleichen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeiten Aufgabe 1 und 2 mit den Würfeln."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeiten auch Aufgabe 3 und finden vier Zahlen mit dem Durchschnitt 7, keine davon 7."
+     }
+    ]
+   },
+   {
+    "phase": "Ein Kind mit 25 Büchern",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt die fünfte Karte zu den vier Türmen: „Nun kommt Nora dazu. Sie hat 25 Bücher gelesen.“\nFragt: „Wie groß ist der Durchschnitt jetzt? Rechnet zu zweit.“\nSchreibt an: 3, 7, 2, 8, 25 und 45 : 5 = 9.\nFragt: „Wie viele Kinder haben weniger als 9? Beschreibt 9 die Gruppe noch gut?“",
+    "kinder": "Rechnen 3 + 7 + 2 + 8 + 25 = 45 und 45 : 5 = 9.\nStellen fest: „Vier von fünf haben weniger als 9.“\nSagen zum Beispiel: „Die meisten haben viel weniger. Die 25 zieht den Durchschnitt hoch.“\nSchlagen vor: „Man sagt lieber, die meisten haben 2 bis 8 gelesen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Noras Karte"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die 9 ist richtig gerechnet und doch wenig treffend. Die Kinder merken, dass eine Zahl eine Gruppe nicht immer allein beschreibt.",
+    "auftrag": [
+     "8 Minuten",
+     "Rechnet den neuen Durchschnitt und sagt, ob 9 die Gruppe gut beschreibt.",
+     "Zu zweit, dann alle zusammen",
+     "Würfeltürme an der Tafel",
+     "Fertig, wenn ihr einen Grund nennen könnt.",
+     "Besprechung in der Klasse",
+     "Fünf Werte und ihr Durchschnitt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleichen die 9 mit den fünf Zahlen und zeigen, wie viele kleiner sind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schlagen eine andere Zahl oder Angabe vor, die die Gruppe besser beschreibt, und begründen sie."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kann das stimmen?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt an: „Die Werte sind 4, 5 und 9. Tom sagt: Der Durchschnitt ist 10.“\nSagt: „Entscheide ohne zu rechnen und schreibe einen Grund auf deinen Zettel vom Anfang.“\nRechnet danach mit der Klasse nach und vergleicht mit den Tipps vom Einstieg.",
+    "kinder": "Schreiben: „Nein, denn 10 ist größer als die größte Zahl 9.“\nPrüfen: 18 : 3 = 6.\nDrehen ihren Zettel um und vergleichen ihren Tipp mit 5.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel vom Einstieg"
+     }
+    ],
+    "kommentar": "Wer ohne Rechnen entscheidet, nutzt die Grenze durch kleinsten und größten Wert. Daran zeigt sich, ob der Ausgleich verstanden ist."
+   }
+  ],
+  "material": "13 Beutel mit je 20 Steckwürfeln (12 Paare und Vorführung); Basispaare legen für ihre Türme 2, 4 und 9 zuerst 5 Würfel zurück\nje Kind 1 kleiner Zettel\nBlatt 1 je Kind, Blatt 2 je Paar (das Turmbild)",
+  "notizen": "Organisation\n– Würfelbeutel vorher abzählen. Fehlen Steckwürfel, gehen Plättchenreihen auf Karopapier.\n– Würfel erst nach der Phase 3 einsammeln, Basiskinder brauchen sie beim Blatt.\nErwartete Ergebnisse\n– Alle Türme 5 hoch. Die Stange hat 20 Würfel.\n– Nora: Durchschnitt 9.\nPlan B\n– Zeit knapp: Phase 4 nur mit der Rechnung an der Tafel und einer Meldung.\n– Die Bücher sind erfunden. Niemand muss sagen, wie viel er selbst liest.",
+  "sachanalyse": "Kennwerte\n– Zu den Kennwerten gehören häufigster, größter und kleinster Wert, die Mitte, die Spannweite und der Mittelwert [[pkdfm15 24]]\n– Kinder benennen Kennwerte nicht mit Fachbegriffen, im Vordergrund stehen eine gemeinsame Bezeichnung und das inhaltliche Verständnis [[pkdmp15 6]]\n– Die Arbeit soll nicht beim Erheben, Darstellen und Interpretieren stehen bleiben: Kinder sollen erfahren, dass Daten unterschiedlich ausgelegt werden können [[pkdfm15 24–27]]\nMittelwert und Ausreißer\n– Das arithmetische Mittel ist die Summe aller Werte geteilt durch ihre Anzahl und setzt Zahlenwerte mit sinnvollen Abständen voraus [[rothsto2 111]]\n– Der Median ist robust gegen Ausreißer, also gegen einzelne stark abweichende Werte [[rothsto2 106]]\nLesen und Deuten\n– Zum Lesen gehören Informationen, die sich auf die Verteilung als Ganzes beziehen [[pkdfm15 21]]\n– Zu prüfbaren Aussagen wird untersucht, welche stimmen und welche nicht [[pkdfm15 21]]\nHandelnder Zugang\n– Ein zunächst handelnder Zugang stellt das Verständnis sicher und wird dann zunehmend abstrahiert [[pkdkosammeln 4]]",
+  "lernvoraussetzungen": "Die Kinder können Zahlen addieren, durch kleine Zahlen teilen und Säulen vergleichen. Der Durchschnitt als Wort ist vielleicht bekannt, sein Ausgleichsgedanke noch nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 addieren und durch einstellige Zahlen teilen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Säulen und Türme der Höhe nach vergleichen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit Material teilen und abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Durchschnitt ist die häufigste Zahl."
+    },
+    {
+     "t": "Der Durchschnitt muss eine der gegebenen Zahlen sein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "drei Türme und Würfel beim Rechnen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zahlen zu einem vorgegebenen Durchschnitt suchen für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Keiner wird höher als …, weil …“",
+     "art": "sprache"
+    },
+    {
+     "t": "abgezählte Würfelbeutel",
+     "art": "material"
+    },
+    {
+     "t": "Würfel bleiben bis zum Ende der Blattarbeit am Platz",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "12 Beutel mit 20 Steckwürfeln und 4 Vorführtürme vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Rollenkarten und Noras Karte drucken",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ben: 3 Bücher",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Ida: 7 Bücher",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Tom: 2 Bücher",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Lea: 8 Bücher",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Noras Karte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nora: 25 Bücher",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Turmbild: 3, 7, 2, 8 werden viermal 5 (20 : 4 = 5).\nBasis: 2, 4, 9 werden dreimal 5.\nBlatt, Türme: 6, 2, 5, 3 ergeben 4 (16 : 4 = 4).\nMia: 90 : 5 = 18 Minuten.\nMax hat unrecht. Beispiel mit Durchschnitt 7: 4, 6, 8, 10.\nNora: 45 : 5 = 9.\nAusgang: 4, 5, 9 ergeben 6, nicht 10."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Es bleiben Würfel übrig",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Gleicht die Türme 2, 3, 4 und 6 aus. Was macht ihr mit den Würfeln, die übrig bleiben?“",
+   "kinder": "Rechnen 15 : 4 = 3 Rest 3.\nStellen drei Türme 4 hoch und einen 3 hoch.\nSagen: „Der Durchschnitt liegt zwischen 3 und 4, ein Würfel lässt sich nicht teilen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "15 Steckwürfel je Paar"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellen Klassen. Sie zeigt, dass der Durchschnitt keine ganze Zahl sein muss, und ist für das Stundenziel nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Vier Bücherstapel, die gerecht umverteilt werden, stehen für jede Zusammenfassung vieler Werte in einer Zahl. Am Ausgleichen wird sichtbar, was die Rechnung Summe geteilt durch Anzahl bedeutet. Derselbe Gedanke gilt für Lesezeiten, Temperaturen oder Schritte.",
+   "gegenwart": "Kinder vergleichen gern, wer mehr hat, und sie kennen das gerechte Teilen. Das Wort Durchschnitt hören sie im Wetterbericht und bei Noten, oft ohne zu wissen, was dahintersteht. Die Türme machen es anfassbar.",
+   "zukunft": "Später werden Mittelwert, Median und Spannweite unterschieden. Der Blick auf den Ausreißer bereitet das vor. Auch beim Überschlagen hilft die Grenze: Ein Mittel liegt zwischen dem kleinsten und dem größten Wert.",
+   "struktur": "Die Summe aller Werte bleibt beim Umsetzen gleich, nur die Verteilung ändert sich. Teilt man sie durch die Anzahl, entsteht die Turmhöhe, die alle hätten. Weil hohe Türme abgeben und niedrige bekommen, liegt sie zwischen dem kleinsten und dem größten Wert.",
+   "zugang": "Vier ungleiche Türme fordern die Frage nach Gerechtigkeit heraus. Die Kinder tippen zuerst und setzen dann um. Die 25 Bücher von Nora machen die Rechnung später fragwürdig.",
+   "reduktion": "Ausgewählt ist das arithmetische Mittel mit Werten, die glatt teilbar sind. Median und Modalwert bleiben ungenannt. Dass ein Mittel auch eine Kommazahl sein kann, kommt nur in der Reserve vor. Vereinfacht ist, dass jedes Buch ein gleich großer Würfel ist.",
+   "methodik": "Erst umsetzen, dann rechnen: So wird die Division als Ausgleich verstanden und nicht als Regel gelernt. Das vorhandene Blatt festigt mit neuen Zahlen. Der Ausreißer steht bewusst nach dem Rechnen, damit die Kinder das Ergebnis erst beherrschen und dann prüfen.",
+   "diff": "Alle gleichen Türme aus. Basiskinder gleichen zuerst drei Türme aus, bauen beim Blatt die Türme nach und rechnen Mias Woche schrittweise. Erweiterte Kinder tippen vorher, suchen eine zweite Verteilung und Zahlen mit dem Durchschnitt 7. Wer beim Umsetzen Würfel dazutut, bekommt die Regel noch einmal mit dem Beutel erklärt.",
+   "schwierig": "Kinder tun Würfel dazu, bis alle Türme so hoch wie der höchste sind: nachzählen lassen, ob es noch 20 sind. Kinder halten die häufigste Zahl für den Durchschnitt: an der Liste 3, 7, 2, 8 zeigen, dass keine doppelt vorkommt. Beim Teilen wird die Null aus Mias Woche vergessen: die Tage mit den Fingern zählen."
+  },
+  "ziele": [
+   "Der Schüler kann mit Steckwürfeltürmen ohne Würfel dazuzunehmen vollständig gleich hohe Türme herstellen.",
+   "Der Schüler kann am Beispiel von vier Türmen richtig den Durchschnitt durch Zusammenzählen und Teilen berechnen.",
+   "Der Schüler kann an eigenen Beispielen mit dem größten und dem kleinsten Wert begründen, warum ein Durchschnitt nie über dem größten und nie unter dem kleinsten Wert liegen kann.",
+   "Der Schüler kann am Beispiel eines Werts, der weit von den anderen abweicht, mit einem Grund beurteilen, ob der Durchschnitt die Gruppe noch gut beschreibt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gerecht ausgleichen: der Durchschnitt",
+   "s": {
+    "titel": "Gerecht ausgleichen: der Durchschnitt",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Vier Kinder haben Bücher gelesen. Ein Würfel steht für ein Buch. Der **Durchschnitt** sagt: So viele hätte jedes Kind, wenn man gerecht ausgleicht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Setze Würfel um, bis alle Türme gleich hoch sind. Streiche durch und zeichne dazu. Ein Würfel ist schon umgesetzt.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NjAgMzAwJyB3aWR0aD0nNjYwJyBoZWlnaHQ9JzMwMCcgZm9udC1mYW1pbHk9J0FyaWFsLCBzYW5zLXNlcmlmJz48cmVjdCB4PSc4MCcgeT0nMjI0JyB3aWR0aD0nNTInIGhlaWdodD0nMzgnIGZpbGw9JyNjY2MnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzgwJyB5PScxODYnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nODAnIHk9JzE0OCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc4MCcgeT0nMTEwJyB3aWR0aD0nNTInIGhlaWdodD0nMzgnIGZpbGw9JyNjY2MnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzgwJyB5PSc3Micgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc4MCcgeT0nMzQnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHRleHQgeD0nMTA2JyB5PScyOTQnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnID5BbGk6IDY8L3RleHQ+PHJlY3QgeD0nMjMwJyB5PScyMjQnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMjMwJyB5PScxODYnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHRleHQgeD0nMjU2JyB5PScyOTQnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnID5CZWE6IDI8L3RleHQ+PHJlY3QgeD0nMzgwJyB5PScyMjQnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzgwJyB5PScxODYnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzgwJyB5PScxNDgnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzgwJyB5PScxMTAnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzgwJyB5PSc3Micgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48dGV4dCB4PSc0MDYnIHk9JzI5NCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzExMScgPkNlbTogNTwvdGV4dD48cmVjdCB4PSc1MzAnIHk9JzIyNCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc1MzAnIHk9JzE4Nicgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc1MzAnIHk9JzE0OCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48dGV4dCB4PSc1NTYnIHk9JzI5NCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzExMScgPkRhbmE6IDM8L3RleHQ+PGxpbmUgeDE9JzUwJyB5MT0nMjYyJyB4Mj0nNjEwJyB5Mj0nMjYyJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgLz48cGF0aCBkPSdNODQgMzhMMTI4IDY4TTEyOCAzOEw4NCA2OCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIC8+PHJlY3QgeD0nMjMwJyB5PScxNDgnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2VlZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWRhc2hhcnJheT0nNiA0Jy8+PC9zdmc+",
+     "ratio": 0.4545,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NjAgMzAwJyB3aWR0aD0nNjYwJyBoZWlnaHQ9JzMwMCcgZm9udC1mYW1pbHk9J0FyaWFsLCBzYW5zLXNlcmlmJz48cmVjdCB4PSc4MCcgeT0nMjI0JyB3aWR0aD0nNTInIGhlaWdodD0nMzgnIGZpbGw9JyNjY2MnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzgwJyB5PScxODYnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nODAnIHk9JzE0OCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc4MCcgeT0nMTEwJyB3aWR0aD0nNTInIGhlaWdodD0nMzgnIGZpbGw9JyNjY2MnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzgwJyB5PSc3Micgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc4MCcgeT0nMzQnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHRleHQgeD0nMTA2JyB5PScyOTQnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnID5BbGk6IDY8L3RleHQ+PHJlY3QgeD0nMjMwJyB5PScyMjQnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMjMwJyB5PScxODYnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHRleHQgeD0nMjU2JyB5PScyOTQnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnID5CZWE6IDI8L3RleHQ+PHJlY3QgeD0nMzgwJyB5PScyMjQnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzgwJyB5PScxODYnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzgwJyB5PScxNDgnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzgwJyB5PScxMTAnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2NjYycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzgwJyB5PSc3Micgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48dGV4dCB4PSc0MDYnIHk9JzI5NCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzExMScgPkNlbTogNTwvdGV4dD48cmVjdCB4PSc1MzAnIHk9JzIyNCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc1MzAnIHk9JzE4Nicgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc1MzAnIHk9JzE0OCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjY2NjJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMicgLz48dGV4dCB4PSc1NTYnIHk9JzI5NCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzExMScgPkRhbmE6IDM8L3RleHQ+PGxpbmUgeDE9JzUwJyB5MT0nMjYyJyB4Mj0nNjEwJyB5Mj0nMjYyJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgLz48cGF0aCBkPSdNODQgMzhMMTI4IDY4TTEyOCAzOEw4NCA2OCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIC8+PHJlY3QgeD0nMjMwJyB5PScxNDgnIHdpZHRoPSc1MicgaGVpZ2h0PSczOCcgZmlsbD0nI2VlZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWRhc2hhcnJheT0nNiA0Jy8+PHBhdGggZD0nTTg0IDc2TDEyOCAxMDZNMTI4IDc2TDg0IDEwNicgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIC8+PHBhdGggZD0nTTM4NCA3Nkw0MjggMTA2TTQyOCA3NkwzODQgMTA2JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgLz48cmVjdCB4PScyMzAnIHk9JzExMCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjZWVlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtZGFzaGFycmF5PSc2IDQnLz48cmVjdCB4PSc1MzAnIHk9JzExMCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzM4JyBmaWxsPScjZWVlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtZGFzaGFycmF5PSc2IDQnLz48L3N2Zz4=",
+       "ratio": 0.4545
+      }
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NjAgNTAnIHdpZHRoPSc2NjAnIGhlaWdodD0nNTAnIGZvbnQtZmFtaWx5PSdBcmlhbCwgc2Fucy1zZXJpZic+PHRleHQgeD0nMTgwJyB5PSczNCcgZm9udC1zaXplPScyMicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nIzExMScgPkR1cmNoc2Nobml0dDo8L3RleHQ+PGxpbmUgeDE9JzE5NScgeTE9JzQwJyB4Mj0nMjg1JyB5Mj0nNDAnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJyAvPjx0ZXh0IHg9JzMwMCcgeT0nMzQnIGZvbnQtc2l6ZT0nMjInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nIzExMScgPkLDvGNoZXI8L3RleHQ+PC9zdmc+",
+     "ratio": 0.0758,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NjAgNTAnIHdpZHRoPSc2NjAnIGhlaWdodD0nNTAnIGZvbnQtZmFtaWx5PSdBcmlhbCwgc2Fucy1zZXJpZic+PHRleHQgeD0nMTgwJyB5PSczNCcgZm9udC1zaXplPScyMicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nIzExMScgPkR1cmNoc2Nobml0dDo8L3RleHQ+PGxpbmUgeDE9JzE5NScgeTE9JzQwJyB4Mj0nMjg1JyB5Mj0nNDAnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScyJyAvPjx0ZXh0IHg9JzMwMCcgeT0nMzQnIGZvbnQtc2l6ZT0nMjInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nIzExMScgPkLDvGNoZXI8L3RleHQ+PHRleHQgeD0nMjQwJyB5PSczMicgZm9udC1zaXplPScyNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzExMScgPjQ8L3RleHQ+PC9zdmc+",
+       "ratio": 0.0758
+      }
+     ]
+    },
+    {
+     "anw": "Mia hat eine Woche lang gelesen. Berechne ihren Durchschnitt.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Tag",
+       "Montag",
+       "Dienstag",
+       "Mittwoch",
+       "Donnerstag",
+       "Freitag"
+      ],
+      [
+       "Minuten",
+       "15",
+       "25",
+       "0",
+       "30",
+       "20"
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "",
+     "loesung": "15 + 25 + 0 + 30 + 20 = 90 und 90 : 5 = 18. Mia liest im Durchschnitt 18 Minuten am Tag.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Max sagt: „Der Durchschnitt kann größer sein als die größte Zahl.“ Hat er recht? Begründe. Finde dann vier verschiedene Zahlen mit dem Durchschnitt 7. Keine davon ist 7.",
+     "loesung": "Nein. Beim Ausgleichen geben die hohen Türme ab, keiner wird höher als der höchste. Zum Beispiel: 4, 6, 8, 10 (zusammen 28, 28 : 4 = 7).",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:mathe/daten-diagramme#k4"
+  },
+  {
+   "id": "b2",
+   "name": "Unser Turmbild",
+   "s": {
+    "titel": "Unser Turmbild",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Zeichne die Türme: links vor dem Umsetzen, rechts nachher.",
+     "loesung": "Vorher: 3, 7, 2, 8 Würfel. Nachher: viermal 5 Würfel.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 125,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "karo",
+     "titel": "Vorher\nNachher",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Schreibt in einem Satz auf, was ihr beim Umsetzen gemacht habt.",
+     "loesung": "Zum Beispiel: Wir haben Würfel von den hohen zu den niedrigen Türmen gesetzt, bis alle 5 hoch waren.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "thema": "sachunterricht/haustiere",
+ "titel": "Vom Wolf zum Dackel: Wie wilde Tiere zu Haustieren wurden",
+ "kurz": "Die Kinder messen die Zeit am Seil, ordnen Haustiere ihren wilden Vorfahren zu, spielen Zuchtwahl mit Würfeln und unterscheiden zahm und Haustier.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Erklären, wie Menschen durch Auswahl über viele Generationen aus Wildtieren Haustiere gemacht haben, und daraus Verantwortung ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "das Verhältnis zwischen Tier und Mensch reflektieren"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie aus wilden Tieren Haustiere wurden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zeitseil",
+     "mass": "durch Zeigen",
+     "inhalt": "den Beginn der Hundezucht als sehr lange zurückliegend",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich zum eigenen Leben",
+     "erw": "mit der Rechnung 1 m für 1000 Jahre"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Karten",
+     "mass": "bei vier Tieren",
+     "inhalt": "Haustiere ihren wilden Vorfahren",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "ohne die Nutzenkarten",
+     "erw": "mit Nutzen und der Besonderheit der Katze"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Zuchtspiel",
+     "mass": "an den Summen",
+     "inhalt": "die Wirkung der Auswahl über drei Generationen",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Die Zahmsten bekamen Junge“",
+     "erw": "mit dem Vergleich zu den Würfelgruppen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Fall",
+     "mass": "mit „weil“",
+     "inhalt": "ein gezähmtes Wildtier von einem Haustier",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe des Tafelbilds",
+     "erw": "auch am Beispiel der Katze"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Reflexion",
+     "mass": "in einem Satz",
+     "inhalt": "eine Verantwortung des Menschen für Haustiere",
+     "op": "ableiten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang",
+     "erw": "mit Bezug auf die Zucht von Rassen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei ungleiche Verwandte",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt ein Foto von einem Wolf und eines von einem Dackel nebeneinander und schweigt kurz.\nFragt: „Was haben die beiden miteinander zu tun?“\nSchreibt Vermutungen an und nennt die Frage der Stunde: „Wie wurden wilde Tiere zu Haustieren?“",
+    "kinder": "Beschreiben Unterschiede und Ähnliches.\nVermuten: „Verwandte.“ „Der Dackel kommt vom Wolf.“ „Menschen haben ihn so gemacht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Foto Wolf, 1 Foto Dackel"
+     }
+    ],
+    "kommentar": "Der große Unterschied bei naher Verwandtschaft erzeugt die Frage. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Zeitseil: Wie lange ist das her?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spannt mit Kindern das Seil von 15 m im Flur: „1 Meter sind 1000 Jahre.“\nLässt fünf Kinder die Zeitmarken anklammern, zuerst „Heute“ und „Du wirst geboren“.\nSagt: „Am anderen Ende wurden aus Wölfen Hunde. Manche Forscher denken, sogar noch viel früher. Das ging nicht an einem Tag.“",
+    "kinder": "Stellen sich am Seil entlang auf und klammern die Marken an.\nVergleichen die 9 mm ihres Lebens mit den 15 m.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeitmarken fürs Seil"
+     },
+     {
+      "typ": "frei",
+      "name": "Seil 15 m, 5 Wäscheklammern"
+     }
+    ],
+    "kommentar": "Die Zahl 15.000 sagt Drittklässlern wenig. Am Seil wird sichtbar, dass sehr viele Generationen Zeit hatten."
+   },
+   {
+    "phase": "Paare finden: Wild und Haus",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und gibt jeder die 12 Karten.\nSagt: „Legt zu jedem Haustier seinen wilden Vorfahren und das, was Menschen davon hatten.“\nVergleicht mit der Klasse und erzählt zur Katze: „Sie kam selbst in die Vorratslager, weil es dort Mäuse gab.“",
+    "kinder": "Legen vier Dreiergruppen aus Wildtier, Haustier und Nutzen.\nBegründen Zuordnungen und nennen Unterschiede, etwa Fell, Farbe oder Größe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Paarkarten Wild und Haus"
+     }
+    ],
+    "kommentar": "Vier Beispiele zeigen, dass das Muster nicht nur beim Hund gilt. Die Katze als Ausnahme verhindert eine zu einfache Regel.",
+    "auftrag": [
+     "8 Minuten",
+     "Findet zu jedem Haustier den wilden Vorfahren und den Nutzen.",
+     "In Vierergruppen",
+     "Tischnachbargruppe",
+     "Fertig, wenn vier Reihen mit drei Karten liegen.",
+     "Die Gruppe liest jede Reihe vor, alle stimmen zu oder fragen",
+     "Kurzer Vergleich im Plenum"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet Wildtier und Haustier zu und nennt einen Unterschied."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet auch den Nutzen zu und erklärt, was bei der Katze anders war."
+     }
+    ]
+   },
+   {
+    "phase": "Zuchtspiel: Wer darf Junge bekommen?",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erklärt am Beispiel einer Zeile: „Jede Zahl ist ein Tier. Je größer, desto zahmer. Zwei Tiere werden Eltern.“\nGruppen 1 bis 4 wählen immer die zwei zahmsten Tiere. Gruppen 5 und 6 würfeln, welche Tiere Eltern werden (bei gleicher Augenzahl noch einmal).\nMacht eine Generation an der Tafel vor: zwei Elterntiere einkreisen, A und B, dann für jedes Junge würfeln. Bei Gleichstand sucht die Gruppe eines aus.\nSagt an: drei Generationen. Jedes Paar führt ein Blatt mit und prüft so das andere. Schreibt am Ende alle Summen der Generation 3 nebeneinander an.",
+    "kinder": "Wählen Eltern, würfeln abwechselnd für die Jungen, schreiben Zahlen und Summe.\nVergleichen die Summen: Die wählenden Gruppen liegen meist deutlich über 15, die würfelnden unterschiedlich.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zuchtspiel"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Würfel"
+     }
+    ],
+    "kommentar": "Das Spiel macht Zuchtwahl erfahrbar: Kleine Unterschiede plus Auswahl ergeben über Generationen eine große Veränderung. Die Würfelgruppen sind der Vergleich, ohne den man die Wirkung der Auswahl nicht sehen kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Züchtet drei Generationen und schreibt jede Zahl und Summe auf.",
+     "In Vierergruppen: würfeln, rechnen, schreiben, prüfen im Wechsel",
+     "Regel auf dem Blatt, Vormachen an der Tafel",
+     "Fertig, wenn Generation 3 eine Summe hat.",
+     "Die zwei Paare vergleichen jede Summe",
+     "Summen an der Tafel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Würfelt und liest die Regel ab: weniger, gleich oder mehr."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor Generation 2 die Summe voraus und erklärt in den Würfelgruppen, warum keine klare Richtung entsteht."
+     }
+    ]
+   },
+   {
+    "phase": "Prüffälle: Zahm oder Haustier?",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Paar die Fälle 1 und 2, schnellen Paaren Fall 3.\nSagt: „Eure Antwort zu Fall 1 schreibt ihr auf dem Blatt bei Aufgabe 3 auf.“\nSammelt Antworten und fragt nach: „Was wäre mit den Jungen des Rehs?“\nSagt dazu: „Ein Rehkitz draußen nie anfassen. Sagt einem Erwachsenen Bescheid.“",
+    "kinder": "Entscheiden zu zweit, begründen mit dem Spiel und schreiben Aufgabe 3.\nSagen: „Nur dieses Reh ist zahm, seine Jungen wären wieder scheu.“ „Der Hund wurde zum Hüten gezüchtet.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüffälle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Erst die Anwendung zeigt, ob zahm und Haustier unterschieden werden. Fall 2 verbindet Zucht mit dem, was Halter heute beachten müssen.",
+    "auftrag": [
+     "5 Minuten",
+     "Beantwortet Fall 1 und 2 und schreibt Fall 1 auf.",
+     "Zu zweit",
+     "Tafelbild und das Zuchtspiel",
+     "Fertig, wenn Aufgabe 3 steht und ihr zu Fall 2 einen Satz mit weil habt.",
+     "Vergleich im Gespräch",
+     "Prüffallkarten und Aufgabe 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet Fall 1 und 2 und nutzt die Wörter zahm und gezüchtet vom Tafelbild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt Fall 1 mit den Jungen des Rehs und bearbeitet Fall 3."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wir haben sie so gemacht",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Zeigt wieder Wolf und Dackel und die Vermutungen: „Was stimmt?“\nFragt: „Menschen haben diese Tiere verändert. Was folgt daraus für uns?“\nLässt jedes Kind einen Satz auf einen Zettel schreiben: „Weil Menschen Haustiere gezüchtet haben, …“",
+    "kinder": "Prüfen die Vermutungen.\nNennen: füttern, pflegen, beschäftigen, nicht aussetzen.\nSchreiben ihren Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Der Rückblick schließt die Frage. Der Satz zeigt, ob das Kind aus der Geschichte eine Verantwortung ableitet."
+   }
+  ],
+  "material": "Lehrkraft: Foto Wolf und Foto Dackel, Seil 15 m, 5 Wäscheklammern, 1 Satz Zeitmarken\nJe Gruppe (6): 1 Satz Paarkarten (12), 1 Würfel\nJe Paar (12): 1 Blatt „Zuchtspiel“, 1 Satz Prüffälle\nJe Kind: 1 Zettel",
+  "notizen": "Plan B\n– Kein langer Flur: Seil im Zickzack durch den Klassenraum oder 1,5 m (1 mm = 10 Jahre).\n– Spiel dauert: nur zwei Generationen.\n– Eine wählende Gruppe steigt kaum: Würfelpech benennen und alle Gruppen nebeneinander ansehen.\nErwartete Ergebnisse\n– Wählende Gruppen erreichen nach drei Generationen meist Summen weit über 15.\n– Fall 1: kein Haustier. Fall 2: zum Hüten gezüchtet. Fall 3: Katzen kamen selbst und wurden weniger auf Gehorchen gezüchtet (Vermutung der Kinder zulassen).\nHinweise\n– Niemand muss erzählen, ob es zu Hause ein Tier gibt.",
+  "sachanalyse": "Vom Wildtier zum Haustier\n– Haustiere sind Tierarten, die durch den Einfluss des Menschen aus Wildtierarten hervorgegangen sind. Er züchtet sie wegen ihres Nutzens oder zum Vergnügen [[bpbwasg]]\n– Von Domestikation spricht man erst, wenn ein Wildtier über Generationen getrennt von der Wildform gehalten wurde und sich dabei verändert hat [[bpbtier]]\n– Domestikation ist eine genetische Veränderung durch jahrhundertelange Haltung und Zuchtauswahl [[dwdsdomz]]\nHund\n– Menschen zogen Wolfsjunge auf und ließen die zahmsten Wölfe Junge bekommen. Durch diese Züchtung wurden mit der Zeit Hunde daraus [[htf 19]]\n– Das begann vor mindestens 15.000, vielleicht sogar 100.000 Jahren [[htf 19]]\n– Rassen wurden für Aufgaben gezüchtet und behalten ihre Eigenschaften auch als bloßes Haustier. Dann brauchen sie andere Beschäftigungen [[htf 19]]\n– Werden Tiere so gezüchtet, dass sie leiden, heißt das Qualzucht. Sie ist nach dem Tierschutzgesetz verboten [[htf 29]]\nKatze, Rind und Schwein\n– Die Hauskatze stammt von der Falbkatze ab, die in den Vorratslagern der Menschen Mäuse fing [[htf 43]]\n– Katzen kamen selbst zum Menschen und lassen sich bis heute nur begrenzt erziehen [[htf 43]]\n– Alle Rinderrassen gehen auf den Auerochsen zurück [[laf 36]]\n– Das Hausschwein stammt vom Wildschwein ab [[laf 39]]",
+  "lernvoraussetzungen": "Die Kinder kennen gängige Haustiere, können bis 40 addieren und haben in Gruppen mit Würfeln gearbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tiere als wild oder Haustier benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kleine Zahlen addieren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Spielregeln in der Gruppe einhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Wildtier wird zum Haustier, wenn man es zähmt."
+    },
+    {
+     "t": "Ein einzelner Wolf hat sich in einen Hund verwandelt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Spielregel mit Würfelschlüssel auf dem Blatt und Rollen im Wechsel",
+     "art": "diff"
+    },
+    {
+     "t": "Vorausschätzen und Erklären für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "zahm, wild, Vorfahre, Generation an Beispielen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Seil und Marken vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Je ein Foto von Wolf und Dackel drucken (eigener Bestand oder Tierbuch)",
+    "tage": 3
+   },
+   {
+    "t": "Seil auf 15 m abmessen, Flur oder Platz klären, Marken drucken",
+    "tage": 2
+   },
+   {
+    "t": "Paarkarten und Prüffälle schneiden, Blatt 12 Mal kopieren, 6 Würfel bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Paarkarten Wild und Haus",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wildtier: Wolf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wildtier: Falbkatze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wildtier: Wildschwein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wildtier: Auerochse (gibt es heute nicht mehr)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haustier: Hund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haustier: Hauskatze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haustier: Hausschwein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haustier: Rind",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Half den Menschen bei der Jagd.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fing Mäuse in den Vorratslagern.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gibt Fleisch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gibt Milch und Fleisch.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeitmarken fürs Seil",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Heute (0 cm)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du wirst geboren (etwa 9 mm)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vor 100 Jahren (10 cm)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vor etwa 2000 Jahren beginnt unsere Zeitrechnung (2 m)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vor mindestens 15.000 Jahren: Aus Wölfen werden Hunde (15 m)",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüffälle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Fall 1: Ein Rehkitz wird mit der Flasche aufgezogen. Es folgt dem Menschen überallhin. Ist es ein Haustier?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 2: Ein Hütehund lebt in einer Stadtwohnung ohne Schafe. Im Park läuft er im Kreis um die Kinder und treibt sie zusammen. Warum?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 3 (für Schnelle): Eine Katze kommt nur, wenn sie will. Ein Hund kommt oft, wenn man ihn ruft. Wie könnte das mit ihrer Geschichte zusammenhängen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie wurden wilde Tiere zu Haustieren?\nzahm = ein einzelnes Tier hat sich an Menschen gewöhnt\nHaustier = Menschen wählen über sehr viele Generationen aus, welche Tiere Junge bekommen\nWolf → Hund · Falbkatze → Hauskatze · Wildschwein → Hausschwein · Auerochse → Rind"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Züchten nach Wunsch",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    5
+   ],
+   "lehrer": "Fragt: „Ihr dürftet im Spiel auch nach etwas anderem wählen, etwa nach ganz kurzen Beinen. Was könnte für das Tier schwierig werden?“\nSagt, dass es in Deutschland Regeln gegen Züchtungen gibt, die Tieren Leiden bringen.",
+   "kinder": "Überlegen: Laufen, Springen, Atmen könnten schwerer werden.\nWägen ab, was Menschen schön finden und was dem Tier hilft.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Führt die Verantwortung weiter: Auswahl kann dem Tier auch schaden."
+  },
+  "dida": {
+   "exemplar": "An Hund, Katze, Schwein und Rind zeigt sich, dass Menschen Lebewesen über lange Zeit verändert haben. Das Prinzip Auswahl und Vererbung trägt auch bei Pflanzen und anderen Nutztieren.",
+   "gegenwart": "Haustiere gehören zur Lebenswelt, viele Kinder wünschen sich eins. Dass sie von Wildtieren abstammen, haben manche gehört, wie das ging, bleibt meist offen.",
+   "zukunft": "Später begegnen die Kinder Vererbung, Züchtung und Fragen des Tierschutzes. Die Frage, was Menschen an Tieren verändern dürfen, bleibt aktuell.",
+   "struktur": "Tiere einer Art unterscheiden sich. Junge ähneln ihren Eltern. Wählt der Mensch über viele Generationen dieselben Eigenschaften aus, verändert sich die Gruppe. Zähmen betrifft nur ein Tier in seinem Leben.",
+   "zugang": "Wolf und Dackel wecken die Frage, das Seil macht die Zeit sichtbar, das Würfelspiel macht Auswahl und Vererbung mit kleinen Zahlen selbst erlebbar und prüfbar.",
+   "bildung": "Die Kinder sehen Haustiere als Ergebnis menschlichen Handelns und erkennen, dass daraus Verantwortung für ihre Bedürfnisse folgt.",
+   "reduktion": "Die Zahm-Zahl ist eine Vereinfachung. Wirkliche Zucht dauerte sehr viele Generationen, nicht drei, und nicht jede Eigenschaft wird vererbt. Die Wege waren verschieden, bei der Katze spielte die Annäherung der Tiere selbst eine große Rolle. Gene werden nicht behandelt.",
+   "lernaufgabe": "„Züchtet drei Generationen. Was passiert, und warum? Ist ein zahmes Reh ein Haustier?“ Die Kinder müssen das Spielergebnis auf einen neuen Fall übertragen.",
+   "momente": "Beim Spiel: Wählt das Kind bewusst die Zahmsten und erwartet ein Ergebnis? Beim Vergleich: Führt es den Unterschied auf die Auswahl zurück? Beim Reh: Spricht es von den Jungen?",
+   "methodik": "Das Würfelspiel mit Vergleichsgruppen geht dem Merksatz voraus, damit die Kinder die Erklärung selbst finden. Ein Film oder Sachtext würde das Ergebnis liefern, ohne dass die Auswahl erfahrbar wird.",
+   "diff": "Alle spielen und entscheiden an Fällen. Basis ordnet ohne Nutzenkarten und nutzt Satzhilfen, Erweitert sagt Ergebnisse voraus, erklärt die Würfelgruppen und bearbeitet Fall 3. Die Würfelgruppen werden mit sicheren Rechnern und Erklärern besetzt.",
+   "schwierig": "„Das Tier wird im Spiel selbst zahmer“: auf die neue Generationszeile zeigen, es sind andere Tiere. Rechenfehler: ein Kind prüft jede Summe. Sorge um Tiere ohne Junge: Im Spiel geht es nur darum, wer Eltern wird."
+  },
+  "ziele": [
+   "Der Schüler kann am Zeitseil durch Zeigen den Beginn der Hundezucht als sehr lange zurückliegend einordnen.",
+   "Der Schüler kann mit den Karten bei vier Tieren Haustiere ihren wilden Vorfahren zuordnen.",
+   "Der Schüler kann im Zuchtspiel an den Summen die Wirkung der Auswahl über drei Generationen erklären.",
+   "Der Schüler kann an einem Fall mit „weil“ ein gezähmtes Wildtier von einem Haustier unterscheiden.",
+   "Der Schüler kann in der Reflexion in einem Satz eine Verantwortung des Menschen für Haustiere ableiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zuchtspiel",
+   "s": {
+    "titel": "Wer darf Junge bekommen?",
+    "groesse": 15,
+    "klasse": "3",
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Kreist zwei Eltern ein, A und B: die zwei zahmsten (Gruppe 1 bis 4) oder zwei erwürfelte (Gruppe 5 und 6). Würfelt für jedes Junge. Tier 1 bis 3 sind Junge von A, Tier 4 bis 6 von B.\n1 oder 2: eins weniger als beim Elterntier (nie unter 0). 3 oder 4: gleich. 5 oder 6: eins mehr.\nJe größer die Zahl, desto zahmer das Tier.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Generation",
+       "Tier 1",
+       "Tier 2",
+       "Tier 3",
+       "Tier 4",
+       "Tier 5",
+       "Tier 6",
+       "Summe"
+      ],
+      [
+       "0",
+       "1",
+       "2",
+       "2",
+       "3",
+       "3",
+       "4",
+       "15"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 8,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Vergleicht Generation 0 und Generation 3. Was ist passiert? Warum?",
+     "loesung": "Wählt man die Zahmsten, steigt die Summe meist deutlich: Junge ähneln ihren Eltern. Beim Würfeln gibt es keine klare Richtung.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Rehkitz wird mit der Flasche aufgezogen und ist ganz zahm. Ist es jetzt ein Haustier? Begründe.",
+     "loesung": "Nein. Nur dieses eine Tier ist zahm. Haustiere entstehen, wenn Menschen über viele Generationen auswählen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

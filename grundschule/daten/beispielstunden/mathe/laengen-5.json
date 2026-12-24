@@ -1,0 +1,625 @@
+{
+ "thema": "mathe/laengen",
+ "titel": "Zwischen 4 und 5 Zentimetern: Wie lang ist das Blatt wirklich?",
+ "kurz": "Die Kinder entdecken die Millimeter am Lineal mit der Lupe, messen Blätter auf den Millimeter genau und entlarven einen Rechenfehler.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Zentimeter und Millimeter als Standardeinheiten benennen, ihre Beziehung herstellen und beim Messen nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-11",
+    "t": "Standardeinheiten erkennen und benennen sowie deren Beziehungen zueinander herstellen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute misst du genauer als mit Zentimetern und lernst den Millimeter kennen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Lineal mit der Lupe",
+     "mass": "genau",
+     "inhalt": "die Teilung eines Zentimeters in zehn Millimeter",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Abzählen der zehn kleinen Abstände zwischen 4 und 5",
+     "erw": "mit dem Satz, warum es zehn Abstände und nicht zehn Striche sind"
+    },
+    "pk": [
+     "Mathematisch kommunizieren"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Blättern oder Streifen",
+     "mass": "auf den Millimeter genau",
+     "inhalt": "Längen",
+     "op": "messen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an Gegenständen, die an der 0 anliegen",
+     "erw": "auch mit einem Lineal, dessen Anfang bis 3 cm abgeklebt ist"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus den gemessenen Werten",
+     "mass": "richtig",
+     "inhalt": "Angaben in Zentimetern und Millimetern in reine Millimeter",
+     "op": "umwandeln"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "schrittweise mit „1 cm sind 10 mm“",
+     "erw": "in beide Richtungen und mit Werten über 10 cm"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Tims Rechnung mit 3 cm und 25 mm",
+     "mass": "mit Hilfe der Einheiten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum 28 cm nicht stimmen kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen von zwei Papierstreifen am Lineal",
+     "erw": "mit einer Regel für das Rechnen mit zwei Einheiten"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Beide etwa 4 Zentimeter?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar die zwei Streifen: „Legt sie untereinander, links genau bündig. Prüft mit dem Lineal.“\nSagt: „Kim hat gemessen: Beide sind 4 Zentimeter. Stimmt das?“\nFragt: „Was fehlt Kim, um den Unterschied zu sagen?“\nNennt das Ziel: „Heute teilen wir den Zentimeter.“",
+    "kinder": "Sehen, dass ein Streifen länger ist.\nSagen: „Beide sind länger als 4 und kürzer als 5.“\nVermuten: „Man braucht kleinere Striche.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Streifen 43 mm und 1 Streifen 48 mm aus Tonkarton"
+     }
+    ],
+    "kommentar": "Zwei gleiche Zentimeterangaben für sichtbar verschieden lange Streifen machen den Rest hinter dem letzten Zentimeter zum Problem."
+   },
+   {
+    "phase": "Das Lineal unter der Lupe",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Zeichne aus dem Kopf, was auf deinem Lineal zwischen der 4 und der 5 ist.“ Verteilt Blatt 2.\nGibt nach zwei Minuten jedem Paar eine Lupe: „Vergleiche und verbessere deine Zeichnung.“\nFragt: „Wie viele gleiche Abstände sind es? Warum ist der Strich in der Mitte länger?“\nSchreibt an: „1 cm = 10 mm“. Lässt 10 Blatt Papier zwischen die Finger nehmen und die Bleistiftspitze ansehen: „Ungefähr so klein ist 1 mm.“",
+    "kinder": "Zeichnen aus dem Kopf, oft mit zu wenigen Strichen.\nZählen mit der Lupe neun Striche und zehn Abstände.\nSagen: „Der in der Mitte zeigt die Hälfte, 5 mm.“\nFühlen die Dicke von 10 Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Lupe, 1 Lineal und 10 Blatt Kopierpapier"
+     }
+    ],
+    "kommentar": "Die Zeichnung aus dem Kopf zeigt, was die Kinder vom Lineal wirklich wissen. Die Lupe liefert den Befund selbst, die Zahl 10 wird gezählt und nicht gesagt.",
+    "auftrag": [
+     "9 Minuten",
+     "Zeichne die Striche zwischen 4 und 5 und prüfe sie mit der Lupe.",
+     "Erst allein, dann zu zweit",
+     "Lupe und Lineal",
+     "Fertig, wenn du zehn gleiche Abstände gezählt hast.",
+     "Vergleich mit dem Partnerkind",
+     "Blatt „Meine Messkarte“, Aufgabe 1"
+    ]
+   },
+   {
+    "phase": "Messen zu zweit: Die Messkarte",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt je Paar drei Blätter oder drei Streifen.\nMacht vor: „Die 0 an den Anfang, nicht den Rand des Lineals.“ Zeigt, wie man „6 cm 4 mm = 64 mm“ schreibt.\nLässt nach sechs Minuten die Paare tauschen: „Messt nach, dann vergleicht.“\nFragt: „Zwei Paare messen 71 mm und 72 mm. Wer hat recht?“",
+    "kinder": "Messen, schreiben cm und mm und rechnen in mm um.\nKontrollieren die Werte eines anderen Paares.\nSagen bei kleinen Abweichungen: „1 mm kann passieren, weil man ungefähr ablesen muss.“\nMessen bei großen Abweichungen noch einmal gemeinsam.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 3 Blätter oder 3 Papierstreifen, beschriftet mit A, B, C"
+     }
+    ],
+    "kommentar": "Die Kontrolle durch ein zweites Paar macht Ablesefehler sichtbar. Eine Abweichung von 1 mm wird als Teil jeder Messung besprochen.",
+    "auftrag": [
+     "12 Minuten",
+     "Messt drei Dinge in cm und mm und schreibt auch die Millimeter auf.",
+     "Zu zweit, abwechselnd messen und schreiben",
+     "Lineal ab der 0, Satz „1 cm = 10 mm“",
+     "Fertig, wenn drei Zeilen gefüllt und nachgemessen sind.",
+     "Zweites Paar misst nach",
+     "Blatt „Meine Messkarte“, Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Messen Streifen, die an der 0 anliegen, und zählen die kleinen Abstände hinter dem letzten Zentimeter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Kleben die ersten 3 cm ihres Lineals ab, messen ab der 3 und bilden den Unterschied. Vor dem Übungsblatt ziehen sie das Klebeband ab."
+     }
+    ]
+   },
+   {
+    "phase": "Üben: Rechnen mit cm und mm",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt das Blatt „Genau messen mit mm“.\nSagt: „Am Ende wartet Tim. Er rechnet 3 cm und 25 mm zusammen.“\nHilft mit zwei Streifen: „Lege 3 cm und 25 mm ans Lineal.“\nZeigt nach acht Minuten die Lösungen.",
+    "kinder": "Messen die Strecken, ordnen die Längen in mm und prüfen Tim.\nRechnen: 3 cm = 30 mm, 30 mm + 25 mm = 55 mm = 5 cm 5 mm.\nVergleichen mit den Lösungen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "für Basispaare je 1 Hilfestreifen 30 mm und 25 mm"
+     }
+    ],
+    "kommentar": "Der Fehler verbindet Messen und Rechnen. Wer ihn erklären will, muss beide Längen in dieselbe Einheit bringen.",
+    "auftrag": [
+     "10 Minuten",
+     "Löst die Aufgaben und erklärt, was Tim falsch macht.",
+     "Erst allein, bei Aufgabe 3 zu zweit",
+     "Lineal, Hilfestreifen",
+     "Fertig, wenn die Antwort zu Tim steht.",
+     "Lösungen zum Vergleichen",
+     "Blatt „Genau messen mit mm“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lösen Aufgabe 1 und 2 und legen für Tim die beiden Hilfestreifen ans Lineal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lösen alle Aufgaben und schreiben eine Regel, wie man mit zwei Einheiten rechnet."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Reicht Zentimeter?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die zwei Streifen vom Anfang noch einmal: „Schreibe für beide die genaue Länge in mm und in cm und mm.“\nFragt: „Wann reicht der Zentimeter? Wann braucht man den Millimeter?“\nSchließt mit Tim: „Was rätst du ihm, bevor er cm und mm zusammenrechnet?“ Hält den Satz an der Tafel fest: „Erst alles in dieselbe Einheit.“",
+    "kinder": "Schreiben „43 mm = 4 cm 3 mm“ und „48 mm = 4 cm 8 mm“.\nNennen Beispiele: „Bei einer Schraube braucht man mm, beim Klassenraum reichen Meter und cm.“\nRaten Tim: „Mach zuerst aus 3 cm 30 mm, dann rechne.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel, die zwei Streifen"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Streifen zeigt, dass der Unterschied jetzt benennbar ist. Die Beispiele verbinden die neue Einheit mit dem Zweck."
+   }
+  ],
+  "material": "je Paar 1 Streifen 43 mm und 1 Streifen 48 mm aus Tonkarton\n12 Lupen, je Kind 1 Lineal, je Paar 10 Blatt Kopierpapier\nje Paar 3 gepresste Blätter oder 3 Papierstreifen (A, B, C), Kreppband für die erweiterten Paare\nfür die Basispaare 6 Sätze Hilfestreifen, 30 mm und 25 mm lang\nBlatt 1 und Blatt 2 je Kind, je Kind 1 Zettel",
+  "notizen": "Organisation\n– Blätter in Originalgröße drucken (100 %), dann misst die Strecke wirklich 48 mm. Vorher mit dem Lineal prüfen.\n– Streifen und Hilfestreifen genau zuschneiden.\nErwartete Ergebnisse\n– Streifen: 43 mm und 48 mm. 10 Abstände zwischen 4 und 5, 9 kleine Striche.\n– Abweichungen von 1 mm beim Nachmessen sind normal.\nPlan B\n– Keine gepressten Blätter: nur Papierstreifen und Gegenstände vom Tisch (Radiergummi, Stift).\n– Zeit knapp: Aufgabe 2 des Übungsblatts auslassen.",
+  "sachanalyse": "Messen und Einheiten\n– Reicht eine natürliche Maßzahl nicht aus, wird die Einheit systematisch in feinere Einheiten zerlegt [[pkemila2]]\n– Die größere Einheit braucht man in der kleineren Anzahl, und die Beziehungen zwischen Einheiten sind dezimal [[pkemila2]]\n– Mit nicht genormten Einheiten wie Stiften oder Handspannen ist das Zerlegen nicht möglich [[pkemila2]]\n– Bleibt beim Ausmessen eine kleine Lücke, muss eine kleinere Einheit dazugenommen werden [[pkepkmk]]\n– Zu den Zielen gehört, eine Maßeinheit systematisch in feinere und gröbere zu zerlegen [[pkdwmessen]]\nGenauigkeit und Nullpunkt\n– Messungen sind durch den Messvorgang naturgemäß ungenau, beim Ablesen wird auf die kleinste Skaleneinheit gerundet [[pkepkmk]]\n– Man muss nicht bei null beginnen, die Länge ergibt sich dann als Unterschied der beiden Skalenwerte [[pkepkmk]]\nVorstellung und Darstellung\n– Als Repräsentant für 1 mm dient die Bleistiftspitze [[pkemila4]]\n– Zeichnungen eines Lineals machen Einheiten und Untereinheiten sichtbar [[pkdwmessen]]\n– Vor dem Addieren unterschiedlicher Einheiten rechnet man in eine gemeinsame Einheit um [[pkemila3]]",
+  "lernvoraussetzungen": "Die Kinder messen mit dem Lineal in ganzen Zentimetern, lesen Zahlen bis 1000 und rechnen im Zahlenraum bis 100. Der Millimeter ist als Wort vielleicht bekannt, seine Beziehung zum Zentimeter noch nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Strecken in ganzen Zentimetern mit dem Lineal messen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zahlen mit 10 malnehmen und addieren",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Material zu zweit nutzen und Ergebnisse vergleichen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein kleiner Strich ist 1 cm."
+    },
+    {
+     "t": "Man misst ab dem Rand des Lineals."
+    },
+    {
+     "t": "Bei zwei Einheiten werden nur die Zahlen addiert.",
+     "b": [
+      "pkemila2",
+      "1"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Messen an der 0 und Hilfestreifen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "abgeklebtes Lineal und eine Regel für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechweise „vier Zentimeter drei Millimeter“",
+     "art": "sprache"
+    },
+    {
+     "t": "Lupen und genaue Streifen",
+     "art": "material"
+    },
+    {
+     "t": "Paare mit A, B, C einteilen, damit das Nachmessen rund läuft",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lupen ausleihen und Lineale prüfen",
+    "tage": 3
+   },
+   {
+    "t": "Streifen 43 mm und 48 mm und Hilfestreifen genau zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blätter pressen (sonst Papierstreifen nehmen) und mit A, B, C beschriften",
+    "tage": 7
+   },
+   {
+    "t": "Blätter in Originalgröße drucken und eine Strecke nachmessen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k2",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Messstrecken auf dem Blatt: 48 mm, 85 mm, 112 mm (4 cm 8 mm, 8 cm 5 mm, 11 cm 2 mm).\nTabelle: A 80 mm (Platz 4), B 75 mm (Platz 2), C 78 mm (Platz 3), D 9 mm (Platz 1).\nTim: 3 cm = 30 mm, 30 mm + 25 mm = 55 mm = 5 cm 5 mm."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kann das stimmen?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Liest vor: „Ein Radiergummi ist 40 mm lang. Eine Ameise ist 40 cm lang. Ein Bleistift ist 17 cm lang.“\nFragt bei jedem Satz: „Kann das stimmen? Zeig mit den Fingern, wie lang das wäre.“",
+   "kinder": "Zeigen die Länge mit den Fingern oder am Lineal.\nSagen: „40 mm sind 4 cm, das passt. 40 cm wären länger als mein Unterarm, das kann bei einer Ameise nicht stimmen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Lineal"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Blätter fertig sind. Die Kinder verbinden die neue Einheit mit ihren Stützpunkten."
+  },
+  "dida": {
+   "exemplar": "Der Rest hinter dem letzten Zentimeter steht für jede Situation, in der die gewählte Einheit nicht aufgeht. Dann wird sie in zehn gleiche Teile zerlegt. Dasselbe Prinzip trägt bei Meter und Dezimeter oder Liter und Milliliter.",
+   "gegenwart": "Drittklässler messen mit ihrem Lineal Hefte und Stifte und kommen meist mit ganzen Zentimetern aus. Beim Basteln und Werken zählt es, ob etwas 4 cm 3 mm oder 4 cm 8 mm lang ist. Die Blätter vom Schulhof sind echte Dinge ohne glatte Zentimeter.",
+   "zukunft": "Umrechnen zwischen mm, cm und m bereitet Kommaschreibweise und Stellentafel vor. Beim Zeichnen mit dem Geodreieck sind Millimeter nötig. Das Rechnen mit zwei Einheiten kehrt bei allen Größen wieder.",
+   "struktur": "Ein Zentimeter besteht aus zehn gleichen Millimetern. Je kleiner die Einheit, desto größer die Maßzahl derselben Länge. Die Länge eines Dinges bleibt gleich, ob man 4 cm 3 mm oder 43 mm sagt. Gleiche Einheiten dürfen addiert werden.",
+   "zugang": "Zwei sichtbar verschieden lange Streifen bekommen dieselbe Zentimeterangabe. Die Zeichnung aus dem Kopf zeigt, wie wenig die kleinen Striche beachtet wurden. Die Lupe macht sie zählbar.",
+   "reduktion": "Behandelt werden cm und mm, keine Kommaschreibweise und kein Dezimeter. Eine Messung wird als auf 1 mm ungefähr verstanden, ohne Fehlerrechnung. Als Stützpunkte für 1 mm dienen die Bleistiftspitze und die Dicke von 10 Blatt Papier.",
+   "methodik": "Die Kinder sehen zuerst das Problem und entdecken dann die Teilung am eigenen Lineal. Das Messen an echten Dingen kommt vor dem Blatt, damit die Millimeter erlebt sind. Das Kontrollpaar ersetzt eine Lösung, die bei echten Blättern nicht möglich wäre.",
+   "diff": "Alle messen auf den Millimeter. Basiskinder arbeiten mit an der 0 liegenden Streifen und mit Hilfestreifen. Erweiterte Kinder messen mit abgeklebtem Lineal und formulieren eine Rechenregel. Wer beim Vorführen die 0 nicht findet, bekommt den Anfang mit einem Klebepunkt markiert.",
+   "schwierig": "Kinder zählen Striche statt Abstände und kommen auf 9 oder 11: die Lücken mit dem Stift antippen lassen. Sie legen den Rand des Lineals an: den Nullstrich mit dem Finger zeigen lassen. Beim Umrechnen wird 4 cm 3 mm zu 7 mm: zuerst die 4 cm in 40 mm tauschen."
+  },
+  "ziele": [
+   "Der Schüler kann am eigenen Lineal mit der Lupe genau die Teilung eines Zentimeters in zehn Millimeter beschreiben.",
+   "Der Schüler kann an Blättern oder Streifen auf den Millimeter genau Längen messen.",
+   "Der Schüler kann aus den gemessenen Werten richtig Angaben in Zentimetern und Millimetern in reine Millimeter umwandeln.",
+   "Der Schüler kann an Tims Rechnung mit 3 cm und 25 mm mit Hilfe der Einheiten erklären, warum 28 cm nicht stimmen kann."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Genau messen: Zentimeter und Millimeter",
+   "s": {
+    "titel": "Genau messen mit mm",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**1 cm = 10 mm.** Lege beim Messen die 0 genau an den Anfang.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Miss die Strecken. Schreibe cm und mm auf.",
+     "modus": "messen",
+     "genau": "mm",
+     "n": 3,
+     "items": [
+      48,
+      85,
+      112
+     ],
+     "typ": "messen",
+     "niveau": 1
+    },
+    {
+     "anw": "Rechne alle Längen in mm um. Ordne dann von kurz nach lang.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Streifen",
+       "Länge",
+       "in mm",
+       "Platz (1 = am kürzesten)"
+      ],
+      [
+       "A",
+       "8 cm",
+       "[80]",
+       "[4]"
+      ],
+      [
+       "B",
+       "75 mm",
+       "[75]",
+       "[2]"
+      ],
+      [
+       "C",
+       "7 cm 8 mm",
+       "[78]",
+       "[3]"
+      ],
+      [
+       "D",
+       "9 mm",
+       "[9]",
+       "[1]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Tim legt zwei Streifen aneinander: 3 cm und 25 mm. Er sagt: „3 + 25 = 28, also 28 cm.“ Warum kann das nicht stimmen? Rechne richtig.",
+     "loesung": "Zum Beispiel: Er hat cm und mm vermischt. 3 cm = 30 mm, 30 mm + 25 mm = 55 mm = 5 cm 5 mm.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:mathe/laengen#k3"
+  },
+  {
+   "id": "b2",
+   "name": "Meine Messkarte",
+   "s": {
+    "titel": "Meine Messkarte",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Zeichne aus dem Kopf, was zwischen der 4 und der 5 auf deinem Lineal ist. Prüfe dann mit der Lupe.",
+     "loesung": "9 kleine Striche, der mittlere länger: zehn gleiche Abstände.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 70,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Miss drei Dinge. Schreibe cm und mm auf. Ein anderes Paar misst nach.",
+     "loesung": "Werte nach dem eigenen Messen.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ding",
+       "cm und mm",
+       "in mm",
+       "nachgemessen"
+      ],
+      [
+       "A",
+       "",
+       "",
+       ""
+      ],
+      [
+       "B",
+       "",
+       "",
+       ""
+      ],
+      [
+       "C",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 20,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  }
+ ]
+}
