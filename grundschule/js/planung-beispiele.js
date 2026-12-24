@@ -43,7 +43,7 @@
       if (da) { map.set(x.id, da); continue; }
       const d = ABSpeicher.leer(x.name);
       Object.assign(d.s, structuredClone(x.s || {}), { ordner: titel });
-      d.bs = structuredClone(x.bs).map(y => ({ ...y, id: AB.uid() })); d.bsp = b.id + "|" + x.id; d.bspInhalt = inhalt;
+      d.bs = structuredClone(x.bs).map(y => ({ ...y, id: (window.AB?.uid || L().uid)() })); d.bsp = b.id + "|" + x.id; d.bspInhalt = inhalt;
       map.set(x.id, await ABSpeicher.neu(d));
     }
     if (vorher) ABSpeicher.setze(vorher);
