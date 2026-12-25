@@ -71,12 +71,12 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
       pruefe(name + ": in keiner Ansicht ragt etwas heraus, Knöpfe groß genug", gut && await p.locator("[data-med]").evaluateAll(l => l.every(x => x.offsetHeight >= 44)));
     }
   })();
-  /* jede Themenseite: baut ohne Fehler, jede Sammlung liefert Karten mit Titel und Ziel */
+  /* jede Themenseite: baut ohne Fehler, jede Sammlung liefert Karten mit Titel und Ziel. Pflanzen von Botanikus gibt es nur freigeschaltet */
   const teil6 = (async () => {
     const p = await seite("sachunterricht/wald"); const f = await p.evaluate(async () => {
       const aus = [], index = await (await fetch("daten/index.json")).json();
       for (const x of index) { const k = x.fach + "/" + x.id, t = await (await fetch(`daten/themen/${k}.json`)).json(), l = Mediathek.fuer(k, t);
-        for (const s of l) { if (s.id === "pflanzen") continue; const c = await s.karten(k, "", t).catch(e => aus.push(k + " " + s.id + " " + e) && []); if (c.some(z => !z.titel || !z.o || !(z.bild || z.text || s.id === "wortschatz"))) aus.push(k + " " + s.id + ": " + c.filter(z => !z.titel || !z.o || !(z.bild || z.text)).map(z => z.titel).slice(0, 3)); if (!c.length) aus.push(k + " " + s.id + " leer"); } }
+        for (const s of l) { const c = await s.karten(k, "", t).catch(e => aus.push(k + " " + s.id + " " + e) && []); if (c.some(z => !z.titel || !z.o || !(z.bild || z.text || s.id === "wortschatz"))) aus.push(k + " " + s.id + ": " + c.filter(z => !z.titel || !z.o || !(z.bild || z.text)).map(z => z.titel).slice(0, 3)); if (!c.length && s.id !== "pflanzen") aus.push(k + " " + s.id + " leer"); } }
       return aus; });
     pruefe("alle Themen: jede Sammlung liefert brauchbare Karten " + f.slice(0, 12).join(" | ") + (f.length > 12 ? " … " + f.length : ""), !f.length);
   })();

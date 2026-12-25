@@ -126,10 +126,18 @@ const ANTWORT = {
     await p.click('.pfo-chips button:has-text("Sträucher")'); await p.waitForSelector(EIN + '.pfo-teile'); pruefe("Sträucher ohne Rinde und Knospe", await p.locator(EIN + '[data-teil="rinde"]').count() === 0);
     await p.evaluate(() => { location.hash = "#/thema/werken/holz-baum-brett"; }); await p.waitForFunction(() => /Holz|Brett/.test(document.querySelector("h1")?.textContent)); await hin(p); await p.waitForSelector(EIN + ".pfo-teile"); pruefe("Holz, Baum, Brett öffnet die Rinde", await p.isVisible(EIN + '[data-teil="rinde"].an'));
   })();
+  const teil10 = (async () => {
+    const p = await seite(true, "sachunterricht/baeume"); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(".med-k");
+    const erste = await p.locator(".med-k b").allTextContents(); pruefe("„Alles“ bei Bäume beginnt mit der Rotbuche: " + erste.slice(0, 4), erste[0] === "Rotbuche"); await p.click(".med-k .pfo-k"); await p.waitForSelector(EIN + ".pfo-was b");
+    pruefe("Karte öffnet genau diese Pflanze", await p.textContent(EIN + "h3") === "Rotbuche" && await p.locator(EIN + ".pfo-zurueck").count() === 0);
+    await p.click('[data-med="alles"]'); await p.fill(".med-suche input", "Eiche"); await p.press(".med-suche input", "Enter"); await p.waitForFunction(() => /eiche/i.test(document.querySelector("#med-alles .med-k b")?.textContent));
+    pruefe("gemeinsame Suche findet die ausgesuchten Bäume", (await p.locator("#med-alles .med-k b").allTextContents()).some(x => /Stieleiche/.test(x)));
+    const k = await p.evaluate(() => Pflanzenfotos.karten("werken/holz-baum-brett", "")); pruefe("Holz, Baum, Brett: Karten zeigen Rinde", k.length > 20 && k.every(x => x.art === "Rinde" && x.o.genau.teil === "rinde"));
+  })();
   const teil9 = (async () => {
     const p = await seite(false, "sachunterricht/obst-gemuese"); await hin(p); await p.waitForSelector(EIN + ".pfo-teile"); await p.evaluate(() => 0);
     pruefe("ohne Freischaltung nur freie Fotos", await p.locator(EIN + '.pfo-k img[src*="botanikus"]').count() === 0 && await p.locator(EIN + ".pfo-k img").count() > 5 && await p.isVisible(EIN + ".pfo-hinweis"));
   })();
-  await Promise.all([teil1, teil2, teil3, teil4, teil5, teil6, teil7, teil8, teil9]); await b.close();
+  await Promise.all([teil1, teil2, teil3, teil4, teil5, teil6, teil7, teil8, teil9, teil10]); await b.close();
   console.log(fehler ? fehler + " Fehler" : "Alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

@@ -7,7 +7,7 @@
    Aufs Arbeitsblatt und an die Tafel kommt ein Foto über js/fremdbild.js: eingebettet und mit Quelle. Der Worker reicht es dafür
    durch (/grundschule/pflanzenfotos/bild), weil botanikus.de anderen Seiten das Auslesen nicht erlaubt.
    Bäume, Sträucher, Obst und Gemüse sind fest ausgesucht und nach Teilen sortiert (Blatt, Blüte, Frucht, Rinde …): daten/arten/pflanzen.json,
-     { arten: [{ name, latein, auch?, g: [Sorten], teile?: { frucht: "Zapfen" }, fotos: [{ t: Teil, was?, … }] }] }, je Foto entweder
+     { arten: [{ name, latein, auch?, kx?: Artikel im Klexikon, g: [Sorten], teile?: { frucht: "Zapfen" }, fotos: [{ t: Teil, was?, … }] }] }, je Foto entweder
      b, k = Botanikus (Pfade unter fileadmin/, groß und klein) oder id, w, l, o = iNaturalist (Urheber, Lizenz, Seite des Originals)
      oder p, w, l, o = Pl@ntNet (vor allem Rinde; kommt wie Botanikus über den Worker aufs Blatt, weil die Seite das Auslesen nicht erlaubt). „was“ sagt, was zu sehen ist, wenn der Name des Teils nicht reicht. Ohne Freischaltung bleiben die Fotos von iNaturalist.
    Vorschläge: „Anzeige=Suchwort“ oder „Anzeige=#Sorte“, „#Sorte/Teil“ öffnet gleich diesen Teil; die Suchworte sind am 25.12.2026 geprüft, jedes liefert Treffer. */
@@ -88,6 +88,7 @@ const IC = {
   rechts: '<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',
   kopie: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg>',
   blatt: '<svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/></svg>',
+  buch: '<svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 3.5 5v13.5c3.5-.4 6.5 0 8.5 1.5 2-1.5 5-1.9 8.5-1.5V5C17 4.6 14 5 12 6.5zM12 6.5V20"/></svg>',
   haken: '<svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>',
   raus: '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>',
 };
@@ -133,7 +134,7 @@ function feste() {
 }
 function festeArt(a, alles) {
   const teile = { ...SONST, ...SORTEN[a.g[0]].teile, ...a.teile };
-  return { name: [a.name, a.auch].filter(Boolean).join(", "), latein: a.latein, familie: "", g: a.g, fest: true, beiBotanikus: a.fotos.some(f => f.b), bilder: a.fotos.filter(f => f.id || alles).map(f => {
+  return { name: [a.name, a.auch].filter(Boolean).join(", "), latein: a.latein, familie: "", kx: a.kx, g: a.g, fest: true, beiBotanikus: a.fotos.some(f => f.b), bilder: a.fotos.filter(f => f.id || alles).map(f => {
     const x = { t: f.t, teil: teile[f.t], was: f.was || teile[f.t], w: f.w, l: f.l, o: f.o };
     if (f.b) return { ...x, klein: BOTANIKUS + (f.k || f.b), gross: BOTANIKUS + f.b };
     if (f.p) return { ...x, klein: PLANTNET + "m/" + f.p, gross: PLANTNET + "o/" + f.p, original: PLANTNET + "o/" + f.p, weg: "plantnet/bild", ort: "Pl@ntNet" };
@@ -142,6 +143,11 @@ function festeArt(a, alles) {
   }) };
 }
 const glatt = s => String(s || "").toLowerCase().replace(/[\s-]+/g, "");
+/* Pflanzen einer Sorte, j = Foto, das vorn liegt. Ohne Teil der wichtigste der Sorte: beim Obst die Frucht, auch wenn die Walnuss sonst als Baum geführt wird */
+function ausSorte(l, id, teil) {
+  const vorn = t => Math.max(0, t.bilder.findIndex(b => b.t === Object.keys(SORTEN[id].teile)[0])), eigen = t => t.g[0] === id ? 0 : 1;
+  return l.filter(t => t.g.includes(id)).map(t => ({ ...t, j: teil ? t.bilder.findIndex(b => b.t === teil) : vorn(t) })).filter(t => t.j >= 0).sort((a, b) => eigen(a) - eigen(b));
+}
 /* Treffer unter den ausgesuchten, genaue Namen zuerst; botanische Namen vom Anfang an */
 async function festeSuche(q) {
   const w = glatt(q); if (w.length < 3) return [];
@@ -187,6 +193,7 @@ el.addEventListener("touchstart", e => { x0 = e.touches.length === 1 && e.target
 el.addEventListener("touchend", e => { if (x0 == null || !Zs || Zs.akt < 0) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 45) blaettern(d < 0 ? 1 : -1); }, { passive: true });
 
 /* o: { thema: "sachunterricht/wiese" } für die Vorschläge, q: Suchwort, name: Anzeige im Suchfeld,
+   genau: { name, teil } = ausgesuchte Pflanze gleich groß zeigen, bei diesem Teil,
    nimmt(foto): Foto auswählen statt aufs Blatt legen */
 function start(o) {
   nimmt = o.nimmt || null;
@@ -194,7 +201,7 @@ function start(o) {
   $(".pfo-chips").innerHTML = Zs.v.map(([n, q]) => `<button type="button" data-q="${esc(q)}">${esc(n)}</button>`).join("");
   $(".pfo-chips").hidden = !Zs.v.length; $(".pfo-chips").scrollLeft = 0;
   $(".pfo-gross").hidden = true; $("input").value = "";
-  if (o.q) suche(o.q, o.name); else if (Zs.v.length) suche(Zs.v[0][1], Zs.v[0][0], true);
+  if (o.q) suche(o.q, o.name, false, o.genau); else if (Zs.v.length) suche(Zs.v[0][1], Zs.v[0][0], true);
   else $(".pfo-inhalt").innerHTML = "";
 }
 const ende = () => { lauf++; Zs = null; };
@@ -223,10 +230,7 @@ async function sorte(id, teil) {
   if (Zs.sorte !== id) Zs.ganz = !ein;
   const da = Object.entries(S.teile).filter(([k]) => l.some(t => t.bilder.some(b => b.t === k)));
   if (!da.some(x => x[0] === teil)) teil = "";
-  Zs.sorte = id; Zs.teil = teil;
-  /* ohne Teil der wichtigste der Sorte: beim Obst die Frucht, auch wenn die Walnuss sonst als Baum geführt wird */
-  const vorn = t => Math.max(0, t.bilder.findIndex(b => b.t === Object.keys(S.teile)[0])), eigen = t => t.g[0] === id ? 0 : 1;
-  Zs.treffer = l.map(t => ({ ...t, j: teil ? t.bilder.findIndex(b => b.t === teil) : vorn(t) })).filter(t => t.j >= 0).sort((a, b) => eigen(a) - eigen(b));
+  Zs.sorte = id; Zs.teil = teil; Zs.treffer = ausSorte(l, id, teil);
   const kurz = !Zs.ganz && Zs.treffer.length > ERST + 3;
   box.innerHTML = `<div class="pfo-teile" role="group" aria-label="Teil der Pflanze">${[["", "Alles"], ...da].map(([k, n]) => `<button type="button" data-teil="${k}" class="${k === teil ? "an" : ""}" aria-pressed="${k === teil}">${n}</button>`).join("")}</div>
     <div class="pfo-raster">${Zs.treffer.slice(0, kurz ? ERST : undefined).map(karte).join("")}</div>${kurz ? `<button type="button" class="knopf pfo-mehr" data-alle>Alle ${Zs.treffer.length} ${S.viele} zeigen</button>` : ""}${frei() ? "" : `<p class="pfo-hinweis">Auf freigeschalteten Geräten gibt es hier noch mehr Fotos.</p>`}`;
@@ -242,7 +246,7 @@ function ordnen(l, name) {
 
 const LADE = () => `<div class="pfo-raster lade" role="status" aria-label="Fotos werden gesucht">${'<span class="pfo-k"><span class="pfo-bild"></span><b></b><i></i></span>'.repeat(ein ? 4 : 8)}</div>`;
 /* live = gleich bei Botanikus suchen, sonst zuerst unter den ausgesuchten Pflanzen */
-async function suche(q, name, live) {
+async function suche(q, name, live, genau) {
   let nr = ++lauf; const box = $(".pfo-inhalt"), fest = q[0] === "#";
   zurueck();
   if (!fest) Zs.sorte = null;
@@ -255,7 +259,7 @@ async function suche(q, name, live) {
   if (fest) { const [id, teil] = q.slice(1).split("/"); return sorte(id, teil || Zs.teil || ""); }
   if (!live) {
     box.innerHTML = LADE();
-    const l = await festeSuche(q).catch(() => []); if (nr !== lauf) return;
+    const l = await (genau ? feste().then(l => l.filter(t => namen(t).haupt === genau.name).map(t => ({ ...t, j: Math.max(0, t.bilder.findIndex(b => b.t === genau.teil)) }))) : festeSuche(q)).catch(() => []); if (nr !== lauf) return;
     if (l.length) {
       Zs.treffer = l; Zs.seite = Zs.seiten = 1; $(".pfo-frei").hidden = false;
       box.innerHTML = `<div class="pfo-raster">${l.map(karte).join("")}</div>${frei() ? `<button type="button" class="knopf pfo-mehr" data-live>Alle Treffer bei Botanikus suchen</button>` : ""}`; nachschaerfen();
@@ -308,7 +312,7 @@ function gross(i) {
     <aside class="pfo-seite">${Zs.eine ? "" : `<button type="button" class="pfo-zurueck">${IC.links}Alle Treffer</button>`}
       <h3>${esc(n.haupt)}</h3><i>${esc(t.latein)}</i>${t.familie ? `<p class="pfo-fam">${esc(t.familie)}</p>` : ""}${n.auch ? `<p class="pfo-auch">auch: ${esc(n.auch)}</p>` : ""}
       ${t.fest ? `<p class="pfo-was"></p>` : ""}<div class="pfo-tun"><span class="pfo-ab"></span><button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" data-voll target="_blank" rel="noopener noreferrer">${IC.raus}Foto öffnen</a></div>
-      ${viele ? streifen(t) : ""}${t.beiBotanikus && frei() ? `<button type="button" class="knopf pfo-mehrbot" data-live>${IC.suche}<span>Mehr bei Botanikus</span></button>` : ""}</aside>`;
+      ${viele ? streifen(t) : ""}${t.beiBotanikus && frei() ? `<button type="button" class="knopf pfo-mehrbot" data-live>${IC.suche}<span>Mehr bei Botanikus</span></button>` : ""}${ein && t.kx && window.Mediathek.hat("klexikon") ? `<button type="button" class="knopf pfo-mehrbot" data-lexikon>${IC.buch}<span>Klexikon: ${esc(t.kx)}</span></button>` : ""}</aside>`;
   g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo").classList.toggle("eine", !!Zs.eine); zeigeBild();
   if (el.contains(document.activeElement) || !ein) $(".pfo-zurueck")?.focus({ preventScroll: true });
 }
@@ -337,7 +341,7 @@ async function nimm(k, i, j) {
     if (nr !== lauf) return;
     const kn = $(`.pfo-plus[data-nimm="${i}"]`);
     if (j === (Zs.treffer[i].j || 0) && kn) { kn.disabled = false; kn.className = "pfo-plus an"; kn.innerHTML = IC.haken; kn.dataset.tip = "Auf dem Arbeitsblatt"; kn.setAttribute("aria-label", namen(Zs.treffer[i]).haupt + ": auf dem Arbeitsblatt"); }
-    if (Zs.akt === i && Zs.bild === j) zeigeAb();
+    if (Zs.akt === i && Zs.bild === j) { zeigeAb(); if (document.activeElement === document.body) $(".pfo-ab a")?.focus({ preventScroll: true }); }   // der Knopf ist weg, sonst liefe Esc ins Leere
   } catch (e) {
     console.error(e); if (!k.isConnected) return;
     k.disabled = false; k.classList.remove("laeuft"); if (klein) k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; else k.querySelector("span").textContent = "Noch einmal versuchen";
@@ -384,6 +388,7 @@ function klick(e) {
   else if (k = b("[data-tafel]")) nimm(k, Zs.akt, Zs.bild);
   else if (k = b("[data-teil]")) sorte(Zs.sorte, k.dataset.teil).then(() => $(`[data-teil="${k.dataset.teil}"]`)?.focus({ preventScroll: true }));
   else if (b("[data-live]")) { const f = Zs.akt >= 0 && Zs.treffer[Zs.akt]; f ? suche(f.latein.replace(/ (subsp|var|sect)\..*|'.*|[×]/g, "").replace(/\s+/g, " ").trim(), namen(f).haupt, true) : suche(Zs.q, "", true); }
+  else if (b("[data-lexikon]")) window.Mediathek.oeffne("klexikon", { titel: Zs.treffer[Zs.akt].kx });
   else if (b("[data-alle]")) { Zs.ganz = true; sorte(Zs.sorte, Zs.teil).then(() => $(`.pfo-k[data-i="${ERST}"]`)?.focus({ preventScroll: true })); }
   else if (k = b(".pfo-mehr")) mehr(k);
   else if (ein && b(".pfo-buehne img")) { const f = Zs.treffer[Zs.akt]; window.Portal.lupe(f.bilder[Zs.bild].gross, namen(f).haupt); }
@@ -422,7 +427,7 @@ const waehlen = () => new Promise(ok => { auf({ nimmt: b => { beiZu = null; fens
 let platz = null;
 function einbau(el, thema) {
   platz = flaeche(el, true);
-  const p = platz, b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected) p.start({ thema }); }, { rootMargin: "500px" });
+  const p = platz, b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected && !p.laeuft()) p.start({ thema }); }, { rootMargin: "500px" });
   b.observe(el);
 }
 
@@ -450,15 +455,25 @@ function suchwort(a) {
   return /[×]|\bx\b/.test(a.latein) ? w[0] : w.slice(0, 2).join(" ");
 }
 window.Fremdbild.anmelden({ id: "pflanzenfotos", name: "Pflanzenfotos", ic: IC.foto, da: frei, waehlen });
-/* Karten für die gemeinsame Übersicht und Suche: je Vorschlag das erste Foto, nur auf freigeschalteten Geräten */
+/* Karten für die gemeinsame Übersicht und Suche: zuerst die ausgesuchten Pflanzen, von den übrigen Vorschlägen je das erste Foto.
+   Bei Botanikus gesucht wird nur auf freigeschalteten Geräten */
+const festKarte = (t, teil) => { const b = t.bilder[t.j || 0], name = namen(t).haupt; return { titel: name, bild: b.w ? b.klein : b.gross, art: teil ? b.teil : "Foto", kx: t.kx, o: { q: name, genau: { name, teil: b.t } }, fremd: () => alsFremd(t, b) }; };
+const liveKarte = (t, o) => { const name = o?.name || namen(t).haupt; return { titel: name, bild: t.bilder[0].klein, art: "Foto", o: o || { q: t.latein.split(" (")[0], name }, fremd: () => alsFremd(t, t.bilder[0]) }; };
 async function karten(thema, q) {
-  if (!frei()) return [];
-  const karte = (t, name) => t && { titel: name || namen(t).haupt, bild: t.bilder[0].klein, art: "Foto", o: { q: t.latein.split(" (")[0], name: name || namen(t).haupt }, fremd: () => alsFremd(t, t.bilder[0]) };
-  if (q) { let d = await hole(q); if (!d.treffer.length && mitStrich(q)) d = await hole(mitStrich(q)); return ordnen(d.treffer, q).slice(0, 12).map(t => karte(t)); }
-  const l = await Promise.all(vorschlaege(thema).slice(0, 6).map(([n, s]) => hole(s).then(d => { const k = karte(ordnen(d.treffer, n)[0], n); return k && { ...k, o: { q: s, name: n } }; }).catch(() => null)));
-  return l.filter(Boolean);
+  if (q) {
+    const l = (await festeSuche(q)).map(t => festKarte(t)); if (!frei()) return l;
+    let d; try { d = await hole(q); if (!d.treffer.length && mitStrich(q)) d = await hole(mitStrich(q)); } catch (e) { if (l.length) return l; throw e; }
+    const da = new Set(l.map(k => glatt(k.titel)));
+    return [...l, ...ordnen(d.treffer, q).map(t => liveKarte(t)).filter(k => !da.has(glatt(k.titel)))].slice(0, Math.max(12, l.length));
+  }
+  const v = vorschlaege(thema), fest = v.filter(x => x[1][0] === "#"), arten = fest.length ? await feste() : [];
+  const reihen = fest.map(([, s]) => { const [id, teil] = s.slice(1).split("/"); return ausSorte(arten, id, teil).map(t => festKarte(t, teil)); }), l = [], da = new Set();
+  for (let i = 0; reihen.some(r => i < r.length); i++) for (const r of reihen) if (r[i] && !da.has(r[i].titel)) { da.add(r[i].titel); l.push(r[i]); }
+  if (!frei()) return l;
+  const live = await Promise.all(v.filter(x => x[1][0] !== "#").slice(0, 6).map(([name, s]) => hole(s).then(d => { const t = ordnen(d.treffer, name)[0]; return t && liveKarte(t, { q: s, name }); }).catch(() => null)));
+  return [...l, ...live.filter(Boolean)];
 }
 const PFLANZE_IC = '<svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 13c0-4.2-2.8-6.6-7.5-6.8C4.5 10.6 7.2 13 12 13z"/><path d="M12 10.5c0-3.6 2.5-6.2 7.5-6.5 0 4.6-2.7 6.9-7.5 6.5z"/></svg>';
 window.Mediathek.anmelden({ id: "pflanzen", name: "Pflanzen", titel: "Pflanzenfotos", ic: PFLANZE_IC, da: thema => thema in THEMEN, einbau, karten, zeige: (el, o, thema) => platz.start({ ...o, thema }) });
-return { auf, waehlen, einbau, frei, suchwort, vorschlaege, THEMEN, mitStrich, namen };
+return { auf, waehlen, einbau, karten, frei, suchwort, vorschlaege, THEMEN, mitStrich, namen };
 })();
