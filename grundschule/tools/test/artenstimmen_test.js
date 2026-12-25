@@ -63,7 +63,7 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
     pruefe("Daten: jedes Foto und jeder Ton mit Urheber, Lizenz und Original " + schlecht, !schlecht.length);
   })();
   const teil4 = (async () => {
-    const p = await seite("sachunterricht/wald"); pruefe("Wald: Pflanzen, Tiere und Vögel als Reiter in einem Abschnitt", (await p.locator("#naturPlatz [role=tab]").allTextContents()).join() === "Pflanzen,Tiere,Vögel");
+    const p = await seite("sachunterricht/wald"); pruefe("Wald: Pflanzen, Tiere, Vögel und Spuren als Reiter in einem Abschnitt", (await p.locator("#naturPlatz [role=tab]").allTextContents()).join() === "Pflanzen,Tiere,Vögel,Spuren");
     const q = await seite("sachunterricht/magnetismus"); pruefe("nichts bei Magnetismus", await q.locator("#naturPlatz").count() === 0);
   })();
   const teil5 = (async () => {
