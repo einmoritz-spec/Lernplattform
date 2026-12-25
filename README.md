@@ -61,6 +61,10 @@ Auf einem gesperrten Gerät brauchen „Ganze Lernplattform“ und das Ausschalt
 
 Neue Reiterleisten außerhalb von `#reiter`, `#unterleiste` und `#leiste`: `Portal.zuReiter(adresse)`. Seiten, die beim Laden warten: `const da = nochDa()` davor, `if (!da()) return` danach. Prüfen: `node grundschule/tools/test/zurueck_test.js` (Server auf 8765).
 
+## Navigation der Themenseiten
+
+`grundschule/js/thema-navigation.js` (`ThemaNav`) und `css/thema-navigation.css`: Auf einer Themenseite stehen im Kopf nur der Pfeil zur Übersicht, die Reiter des Themas, Suche und Menü. Links eine schmale Leiste mit kurzen Wörtern (`KURZ`); ein Tipp auf den aktiven Eintrag öffnet die Unterkapitel. Am Handy liegen die Reiter unten, die Unterkapitel hinter dem Listenknopf im Kopf. Neue Abschnitte bekommen in `KURZ` ein kurzes Wort. Bundesland, Klassenwerkzeuge und dunkler Modus stehen im Menü. Prüfen: `node grundschule/tools/test/thema_navigation_test.js` (Server auf 8765).
+
 ## Als App installieren
 
 Jedes Fach hat ein eigenes Manifest (`englisch/manifest.webmanifest`, `mathe/…`, `grundschule/…`) mit eigenem Namen und Logo – wer Englisch installiert, bekommt das Englisch-Symbol. Der Bereich (`scope`) bleibt die ganze Lernplattform, damit der Fachwechsel in der App bleibt. Die Startseite behält das Lernplattform-Manifest. Symbole als PNG (192, 512, maskable 512, 180 für iPhone/iPad) erzeugt `python3 gemeinsam/tools/app_symbole.py`.

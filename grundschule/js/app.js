@@ -173,11 +173,10 @@ function kopf(fach) {
     `<a href="#/${f}" class="${f === fach ? "aktiv" : ""}" data-fach="${f}">${fachName(f)}</a>`).join("")
     + `<a href="#/gestalten" class="${fach === "gestalten" ? "aktiv" : ""}" data-fach="gestalten"><span class="lang-r">Unterricht gestalten</span><span class="kurz-r">Gestalten</span></a>`;
   const lAn = laenderAn();
-  $("#landKurz").textContent = lpName(Z.land)[1];
-  $("#landKnopf").disabled = lAn.length < 2;
-  $("#landMenue").innerHTML = (lAn.length > 1 ? ["alle", ...lAn] : lAn).map(k => { const v = k === "alle" ? LAENDER.alle : lpName(k);
-    return `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}">${esc(v[0])}${k === "alle" ? "" : `<small>${esc(v[1])}</small>`}</button>`; }).join("")
-    + `<button class="lm-wahl" data-einstellungen>${ICON.zahnrad}Länder und Lehrpläne</button>`;
+  /* Bundesland der Lehrpläne: Umschalter im Menü unter „Lehrplan“ */
+  $("#landMenue").hidden = lAn.length < 2;
+  $("#landMenue").innerHTML = `<div>${["alle", ...lAn].map(k => { const v = k === "alle" ? LAENDER.alle : lpName(k);
+    return `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}" aria-label="${esc(v[0])}" aria-pressed="${k === Z.land}">${esc(v[1])}</button>`; }).join("")}</div>`;
 }
 function unterleiste(html, kl = "") { const u = $("#unterleiste"); u.innerHTML = html || ""; u.classList.toggle("eng", kl === "eng"); window.Mobil?.unterleiste(u); ulPassen(); }
 /* Passt die Leiste nicht in die Fensterbreite, wird sie erst knapper gesetzt, dann umbrochen – die Klassenknöpfe bleiben immer sichtbar */
@@ -297,7 +296,7 @@ function karte(t) {
     <div class="fuss">${klChips(t.klassen)}</div></div></a>`;
 }
 
-/* ---------- Themenfelder: mehrere Themen unter einer Kachel, Umschalter in der Unterleiste ---------- */
+/* ---------- Themenfelder: mehrere Themen unter einer Kachel, Umschalter unter dem Titel ---------- */
 const FELDER = {
   wasser: { titel: "Am und im Wasser", start: "gewaesser", kurz: "Gewässer als Lebensraum: Teich, Bach, Meer – Tiere und Pflanzen, Unterwegs am Wasser.",
     namen: { gewaesser: "Übersicht", "teich-see": "Teich und See", "bach-fluss": "Bach und Fluss", "meer-kueste": "Meer und Küste", "gewaesser-erkunden": "Unterwegs",
@@ -312,9 +311,9 @@ function feldKarte(f, ts) {
     <div class="kinhalt"><h3>${esc(F.titel)}</h3><p>${esc(F.kurz)}</p>
     <div class="fuss">${klChips(kl)}<span class="n">${ts.length} Themen</span></div></div></a>`;
 }
-function feldUnterleiste(t) {
+function feldLeiste(t) {
   const ts = feldThemen(t.feld), F = FELDER[t.feld];
-  unterleiste(ts.map(x => `<a href="#/thema/${x.fach}/${x.id}" class="ul-l ${x.id === t.id ? "aktiv" : ""}">${esc(F.namen[x.id] || x.titel)}</a>`).join("") + klassenWahl(), ts.length > 8 ? "eng" : "");
+  return `<nav class="unterleiste th-feld" aria-label="${esc(F.titel)}">${ts.map(x => `<a href="#/thema/${x.fach}/${x.id}" class="ul-l ${x.id === t.id ? "aktiv" : ""}">${esc(F.namen[x.id] || x.titel)}</a>`).join("")}</nav>`;
 }
 
 /* ---------- Ansichten ---------- */
@@ -356,9 +355,9 @@ function zeigeFach(fach, bereich) {
 
 async function zeigeThema(fach, id) {
   let t; const da = nochDa();
-  try { t = await thema(fach, id); } catch { if (da()) haupt().innerHTML = `<div class="seite leer">Thema nicht gefunden.</div>`; return; }
+  try { t = await thema(fach, id); } catch { if (da()) { ThemaNav.weg(); kopf(""); unterleiste(""); haupt().innerHTML = `<div class="seite leer">Thema nicht gefunden.</div>`; } return; }
   if (!da()) return;
-  kopf(fach); if (t.feld && FELDER[t.feld]) feldUnterleiste({ ...t, id }); else fachUnterleiste(fach, t.bereich);
+  kopf(fach); unterleiste("");
   const key = fach + "/" + id;
   Z.zuletzt = [key, ...Z.zuletzt.filter(k => k !== key)].slice(0, 12); ls.set("zuletzt", Z.zuletzt);
 
@@ -413,23 +412,26 @@ async function zeigeThema(fach, id) {
   haupt().innerHTML = `
     <div class="thema-kopf" id="themaKopf">
       <div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>
-      <div><h1>${esc(t.titel)}</h1><div class="kurz" title="${esc(t.kurz)}">${esc(t.kurz)}</div>
-        <div class="meta">${klChips(t.klassen)}${buchChips(t)}</div></div>
+      <div class="tn-text"><h1>${esc(t.titel)}</h1>
+        <div class="meta">${klChips(t.klassen)}<span class="kurz">${esc(t.kurz)}</span>${buchChips(t)}</div></div>
       <div class="aktionen">
         <button data-tip="Stunde planen" aria-label="Stunde planen" class="plan-knopf" id="planKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.500 15.500h5"/></svg><span>Stunde planen</span></button>
         <button data-tip="An die Tafel (t)" id="tafelKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M10 7.5l4 2-4 2z"/></svg></button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
       </div>
-      ${reiter.length > 1 ? `<nav class="th-reiter" id="themaReiter">${reiter.map(r => `<a href="#" data-g="${r[0]}">${r[0] === "hefte" ? `<span class="r-lang">${r[1]}</span><span class="r-kurz">Hefte</span><small>${heftListe.length}</small>` : esc(r[1]).replace(/^(.+ &amp; )/, '<span class="rl">$1</span>')}</a>`).join("")}</nav>` : ""}
     </div>
-    <div class="mit-leiste thema-seite ${Z.leisteZu ? "zu" : ""}" id="mitLeiste">
+    ${t.feld && FELDER[t.feld] ? feldLeiste({ ...t, id }) : ""}
+    <div class="mit-leiste thema-seite" id="mitLeiste">
       <nav class="seitenleiste" id="leiste"></nav>
       <div class="inhalt">${teile.map((s, i) => `
-        <section class="abschnitt" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}" data-name="${esc((s.name || ABSCHNITT_NAME[s.key]) + (s.land ? " " + LAENDER[s.land][1] : ""))}">
-          <h2>${s.name || ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}</h2>${s.html}</section>`).join("")}
+        <section class="abschnitt" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}" data-land="${s.land ? LAENDER[s.land][1] : ""}" data-name="${esc((s.name || ABSCHNITT_NAME[s.key]) + (s.land ? " " + LAENDER[s.land][1] : ""))}">
+          <h2>${s.name || ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}${s.key === "blaetter" || s.key === "zeitschriften" ? klassenWahl() : ""}</h2>${s.html}</section>`).join("")}
       </div>
     </div>`;
 
+  if ($(".th-feld")) window.Mobil?.unterleiste($(".th-feld"));
+  ThemaNav.kopf({ titel: t.titel, zurueck: { href: `#/${fach}/${t.bereich}`, name: bereichName(fach, t.bereich) }, wahl: g => themaReiter(g, true),
+    reiter: reiter.map(r => ({ id: r[0], name: r[1], kurz: { hefte: "Hefte", material: "Material" }[r[0]], n: r[0] === "hefte" ? heftListe.length : 0 })) });
   { const p = $("#medPlatz"); if (p) { Mediathek.einbau(p, key, tm);
     const h = $('.abschnitt[data-key="sachinfo"]>h2');   // Handy: Dort gibt es keine Seitenleiste, der Knopf springt nach unten
     if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = medien[0].ic + `<span>${esc(Mediathek.titel(medien))}</span>`; k.onclick = () => p.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); } } }
@@ -459,7 +461,6 @@ async function zeigeThema(fach, id) {
     i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1);
     speichern(); e.currentTarget.classList.toggle("an", i < 0); e.currentTarget.dataset.tip = i < 0 ? "Gemerkt" : "Merken";
   };
-  $(".thema-kopf .kurz").onclick = e => e.currentTarget.classList.toggle("ganz");
   $$('.abschnitt[data-key="versuche"] .text, .abschnitt[data-key="ideen"] .text').forEach(box => {
     if (!box.querySelector("h4")) return;
     const karten = document.createElement("div"); karten.className = "versuch-karten";
@@ -495,12 +496,7 @@ async function zeigeThema(fach, id) {
     themaReiter(reiter.some(r => r[0] === g) ? g : reiter[0]?.[0], false);
     if (inMed && ziel) Mediathek.oeffne(ab0);
     if (ziel) setTimeout(() => { ziel.scrollIntoView({ block: k ? "center" : "start" }); if (k) spielAuf(k); }, 60); }
-  { const kopfT = $("#themaKopf"), nav = $("#themaReiter");
-    const wurzel = document.documentElement.style;
-    const klein = () => { const war = kopfT.classList.contains("klein"); kopfT.classList.add("messen", "klein"); wurzel.setProperty("--thk-klein", kopfT.offsetHeight + "px"); kopfT.classList.toggle("klein", war); kopfT.offsetHeight; kopfT.classList.remove("messen"); };
-    if (nav) { klein(); new ResizeObserver(() => { wurzel.setProperty("--thk", (kopfT.offsetHeight - nav.offsetHeight - 1) + "px"); wurzel.setProperty("--thk-h", kopfT.offsetHeight + "px"); }).observe(kopfT); addEventListener("resize", klein, { passive: true }); } }
   { let vor = false; $("#themaReiter")?.addEventListener("pointerover", e => { if (!vor && e.target.closest('[data-g="material"]')) { vor = true; blattKern().catch(() => { }); } }); }
-  $("#themaReiter")?.addEventListener("click", e => { const a = e.target.closest("a[data-g]"); if (!a) return; e.preventDefault(); themaReiter(a.dataset.g, true); });
 }
 
 /* Reiter der Themenseite zeigen: nur dessen Abschnitte, Seitenleiste neu, Raster nachmessen */
@@ -514,15 +510,14 @@ function themaReiter(g, scrollen) {
   themaLeiste();
   steckRaster(); $$(".ideen-mauer").forEach(mauerNeu); $$(".si-raster").forEach(siPacken);
   if (scrollen) {
-    const kopfUnten = $("#themaKopf").getBoundingClientRect().bottom, y = scrollY + $("#mitLeiste").getBoundingClientRect().top - kopfUnten;
+    const kopfUnten = $("#kopf").offsetHeight, y = scrollY + $("#mitLeiste").getBoundingClientRect().top - kopfUnten;
     if (y < scrollY) scrollTo(0, Math.max(0, y));
   }
 }
 
 /* Seitenleiste aus den sichtbaren Abschnitten */
 function themaLeiste() {
-  baueLeiste($$("#mitLeiste > .inhalt > .abschnitt").filter(s => !s.hidden).map(s => ({ id: s.id, name: s.dataset.name })));
-  window.Mobil?.inhaltsleiste?.();
+  ThemaNav.leiste($$("#mitLeiste > .inhalt > .abschnitt").filter(s => !s.hidden).map(s => ({ id: s.id, name: s.dataset.name, key: s.dataset.key, land: s.dataset.land })));
 }
 
 /* Einheitliche Listen: Unterrichtsideen, Spiele, Medien als Zeilen; Differenzierung als Karten; typische Fehler als Karten */
@@ -735,36 +730,7 @@ async function vorschlaegeZeigen(t, key) {
   };
 }
 
-/* ---------- Seitenleiste mit Scroll-Markierung ---------- */
-let beobachter;
-function baueLeiste(eintraege) {
-  const leiste = $("#leiste"), wrap = $("#mitLeiste");
-  const unterVon = id => $$(`#${id} h4`).map((h, i) => { h.id ||= id + "-u" + i; const t = [...h.childNodes].filter(n => !(n.classList && (n.classList.contains("seite-link") || n.classList.contains("quelle") || n.classList.contains("ohnebeleg") || n.classList.contains("h-q") || n.classList.contains("iz-q")))).map(n => n.textContent).join("").split(":")[0].trim(); return `<a href="#" data-ziel="${h.id}">${esc(t)}</a>`; }).join("");
-  leiste.innerHTML = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>` + eintraege.map((e, i) => {
-    const a = `<a href="#" class="eintrag" data-ziel="${e.id}">${esc(e.name)}</a>`;
-    return (i === 0 ? `<div class="erste">${a}<button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>` : a) +
-      `<div class="unter" data-fuer="${e.id}" hidden>${unterVon(e.id)}</div>`;
-  }).join("");
-  leiste.onclick = ev => {
-    const z = ev.target.closest("[data-ziel]");
-    if (z) { ev.preventDefault(); document.getElementById(z.dataset.ziel)?.scrollIntoView({ behavior: "smooth" }); return; }
-    if (ev.target.closest(".zuklapp, .aufklapp")) { Z.leisteZu = !wrap.classList.contains("zu"); wrap.classList.toggle("zu", Z.leisteZu); ls.set("leisteZu", Z.leisteZu); }
-  };
-  const markiere = id => {
-    $$(".eintrag", leiste).forEach(a => a.classList.toggle("aktiv", a.dataset.ziel === id));
-    $$(".unter", leiste).forEach(u => u.hidden = u.dataset.fuer !== id || !u.children.length);
-  };
-  beobachter?.disconnect();
-  const sichtbar = new Map();
-  beobachter = new IntersectionObserver(es => {
-    es.forEach(e => sichtbar.set(e.target.id, e.isIntersecting ? e.boundingClientRect.top : null));
-    const kand = eintraege.map(e => e.id).filter(id => sichtbar.get(id) != null);
-    if (kand.length) markiere(kand[0]);
-  }, { rootMargin: `-${$("#themaReiter") ? 260 : 160}px 0px -55% 0px` });
-  eintraege.forEach(e => { const el = document.getElementById(e.id); if (el) beobachter.observe(el); });
-  if (eintraege[0]) markiere(eintraege[0].id);
-}
-
+let beobachter;   // Markierung in der Seitenleiste des Lehrplans
 /* ---------- Lehrplan ----------
    Eine Seite je Bereich (Seitenleisten-Eintrag); Knoten flach untereinander in einem Blatt.
    Bausteine eines Knotens: Text links, Kompetenzliste rechts; benannte Listen als Raster; Stufen (Schuleingangsphase/Kl. 4) als zwei Spalten. */
@@ -1684,7 +1650,7 @@ document.addEventListener("click", e => {
   KL.ausblenden(c.dataset.kwan, KL.zeigbar(c.dataset.kwan)); $("#ewTafel").innerHTML = tafelZeilen();
 });
 document.addEventListener("click", e => { if (e.target.closest?.("[data-heftesperren]")) Hefte.sperren().then(() => location.reload()); });
-function einstellungenAuf() { $("#landMenue").hidden = true; $("#faecher").hidden = false; faecherZeichnen(); }
+function einstellungenAuf() { $("#faecher").hidden = false; faecherZeichnen(); }
 function wahlSetzen(fn) {
   const sy = $("#faecherInhalt").scrollTop;
   fn(WAHL); ls.set("lpWahl", WAHL); landPruefen(); ls.set("land", Z.land);
@@ -2042,7 +2008,7 @@ if (window.LP_ZURUECK) {
   /* Reiter (Fächer oben, Leiste darunter, Seitenleiste): wer nur durchblättert, muss nicht jeden Reiter zurückgehen */
   document.addEventListener("click", e => {
     if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    const a = e.target.closest?.('#reiter a[href^="#/"], #unterleiste a[href^="#/"], #leiste a[href^="#/"], .m-blatt a[href^="#/"]');
+    const a = e.target.closest?.('#reiter a[href^="#/"], #unterleiste a[href^="#/"], .th-feld a[href^="#/"], #leiste a[href^="#/"], .m-blatt a[href^="#/"]');
     if (a && !a.target && istReiterwechsel(location.hash, a.getAttribute("href"))) LP_ZURUECK.reiter();
   }, true);
 }
@@ -2098,6 +2064,7 @@ async function route() {
   const hoehe = window.LP_ZURUECK?.scrollHolen() || 0;
   document.body.classList.remove("start", "startseite", "gescrollt");
   $$(".overlay").forEach(o => o.hidden = true);
+  if (p[0] !== "thema") ThemaNav.weg();
   window.scrollTo(0, 0);
   beobachter?.disconnect(); sichtAbbrechen();
   window.ABEditor?.weg();
@@ -2154,22 +2121,18 @@ function binden() {
   document.addEventListener("pointerover", e => { if (!window.KL && e.target.closest?.('#kKlasse, a[href^="#/klasse"], #tafelKnopf, [data-tafel]')) klasseVorbereiten().catch(() => { }); }, { passive: true });
   window.addEventListener("scroll", () => {
     document.body.classList.toggle("gescrollt", scrollY > 360);
-    $("#themaKopf")?.classList.toggle("klein", scrollY > 40);
   }, { passive: true });
-  $("#landKnopf").onclick = e => { e.stopPropagation(); $("#landMenue").hidden = !$("#landMenue").hidden; };
-  $(".logo").addEventListener("click", () => { $("#landMenue").hidden = true; });
   $("#landMenue").onclick = e => {
     const b = e.target.closest("[data-land]"); if (!b) return;
-    Z.land = b.dataset.land; ls.set("land", Z.land); $("#landMenue").hidden = true; route();
+    Z.land = b.dataset.land; ls.set("land", Z.land); route();
   };
   // Seitenangaben: beim Überfahren markieren, zu welchem Absatz/Listenpunkt sie gehören
   const belegHl = (q, an) => belegZiele(q).forEach(z => z.classList.toggle("beleg-hl", an));
   document.addEventListener("mouseover", e => { const q = e.target.closest(".quelle, .lp-sl"); if (q && !q.contains(e.relatedTarget)) belegHl(q, true); });
   document.addEventListener("mouseout", e => { const q = e.target.closest(".quelle, .lp-sl"); if (q && !q.contains(e.relatedTarget)) belegHl(q, false); });
   document.addEventListener("click", e => {
-    if (!e.target.closest(".logo-wahl")) $("#landMenue").hidden = true;
     const kl = e.target.closest("[data-klasse]");
-    if (kl) { const k = +kl.dataset.klasse; Z.klassen.has(k) ? Z.klassen.delete(k) : Z.klassen.add(k); ls.set("klassen", [...Z.klassen]); route(); }
+    if (kl) { const k = +kl.dataset.klasse; Z.klassen.has(k) ? Z.klassen.delete(k) : Z.klassen.add(k); ls.set("klassen", [...Z.klassen]); const y = scrollY, h = location.hash; route().then(() => { if (/^#\/thema\//.test(h)) scrollWieder(y, () => location.hash === h); }); }
     const zh = e.target.closest("[data-zsheft]");
     if (zh) { e.preventDefault(); e.stopPropagation(); const [hid, sei] = zh.dataset.zsheft.split("|"); zsOeffne(hid, sei, zh); return; }
     const zs = e.target.closest("[data-zs]");

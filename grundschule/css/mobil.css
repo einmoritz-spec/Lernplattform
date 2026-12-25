@@ -15,7 +15,7 @@
 .werkzeug{max-width:100%;overflow-x:auto}
 
 /* neue Bedienelemente: nur am Handy sichtbar */
-.m-fach,.ul-wahl,.m-inhalt,.gs-menue-eintrag.m-nur-handy{display:none}
+.m-fach,.ul-wahl,.m-inhalt{display:none}
 #kMDunkel.an .m-schalter{background:var(--akzent)}
 #kMDunkel.an .m-schalter i{transform:translateX(15px)}
 
@@ -77,7 +77,6 @@
   .unterleiste a,.unterleiste button.ul{min-height:42px}
   .unterleiste .rechts{min-height:42px}
   .mit-leiste{grid-template-columns:190px minmax(0,1fr);gap:24px;padding:8px 24px 90px 10px}
-  .thema-kopf{padding:18px 24px 14px}
   .notiz{margin:0 24px 0 calc(24px + 96px + 24px)}
   .text.spalten{columns:auto}
   .lp-tl,.lp-zwei{display:block}
@@ -105,8 +104,7 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
 
   /* Kopfzeile: eine Zeile – Logo, Fach ▾, Blatt, Suche, Menü */
   .kopf-zeile{height:var(--kopf);min-height:0;gap:4px;padding:0 4px 0 10px;padding-top:env(safe-area-inset-top);box-sizing:content-box}
-  .reiter,.land-knopf,.land-menue,.knoepfe [data-gs-dunkel]{display:none!important}
-  .gs-menue-eintrag.m-nur-handy{display:flex}
+  .reiter{display:none!important}
   .m-fach{display:flex;align-items:center;gap:2px;min-width:0;height:40px;margin:0 auto 0 4px;padding:0 6px 0 10px;border-radius:10px;font-size:16.5px;font-weight:800;color:var(--akzent);letter-spacing:-.01em}
   .m-fach span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
   .m-fach svg{width:18px;height:18px;flex:none;stroke-width:2.4}
@@ -164,14 +162,6 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .karte .stern{top:6px;right:6px}
 
   /* Themenseite */
-  .thema-kopf,.thema-kopf.klein{position:static;padding:16px 16px 12px;gap:14px;align-items:flex-start;border-bottom:0}
-  .thema-kopf .tbild,.thema-kopf.klein .tbild{width:64px;height:64px;border-radius:14px}
-  .thema-kopf h1,.thema-kopf.klein h1{font-size:22px;line-height:1.2}
-  .thema-kopf.klein .kurz,.thema-kopf.klein .meta{display:flex}
-  .thema-kopf.klein .kurz{display:block}
-  .thema-kopf .kurz{font-size:12.5px;line-height:1.3}
-  .thema-kopf .aktionen{gap:0;margin-right:-6px}
-  .thema-kopf .aktionen button{width:40px;height:40px}
   .notiz{margin:0 16px 12px}
   .abschnitt{margin-bottom:34px}
   .abschnitt>h2{font-size:20px}
@@ -272,28 +262,9 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
 
 /* Themenseite am Handy: Kopf scrollt weg, die Reiter bleiben oben stehen */
 @media (max-width:700px){
-  .thema-kopf:has(.th-reiter),.thema-kopf:has(.th-reiter).klein{position:sticky;top:calc(var(--kopf-h,96px) - var(--thk,200px));z-index:26;padding:14px 16px 0;row-gap:0;border-bottom:1px solid var(--linie)}
-  .th-reiter,.thema-kopf.klein .th-reiter{margin:12px -16px 0;padding:0 6px;gap:0;justify-content:space-between;flex-wrap:nowrap}
-  .th-reiter a,.thema-kopf.klein .th-reiter a{padding:11px 8px 11px;font-size:14px;white-space:nowrap}
-  .th-reiter a.aktiv::after{left:6px;right:6px}
-  .th-reiter .rl{display:none}
-  .thema-kopf:has(.th-reiter){display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:12px;align-items:center}
-  .thema-kopf:has(.th-reiter)>div:nth-child(2){display:contents}
-  .thema-kopf:has(.th-reiter) .tbild{grid-row:1;grid-column:1;width:52px;height:52px;border-radius:12px}
-  .thema-kopf:has(.th-reiter) h1{grid-row:1;grid-column:2;font-size:20px}
-  .thema-kopf:has(.th-reiter) .aktionen{grid-row:1;grid-column:3;align-self:start}
-  .thema-kopf:has(.th-reiter) .kurz{grid-row:2;grid-column:1/-1;margin-top:6px}
-  .thema-kopf:has(.th-reiter) .meta{grid-row:3;grid-column:1/-1;position:relative}
-  .thema-kopf .chip-gruppe{position:static}
-  .thema-kopf .gruppe-liste{left:0;right:0;width:auto;max-width:none;max-height:55vh}
-  .thema-kopf:has(.th-reiter) .th-reiter{grid-row:4;grid-column:1/-1}
-  .mit-leiste.thema-seite{padding-top:0}
-  html:has(.th-reiter){scroll-padding-top:calc(var(--kopf-h,96px) + 100px)}
-  body:has(.th-reiter) .m-inhalt{top:calc(var(--kopf-h,96px) + 44px)}
   .text ul.zeilen{grid-template-columns:1fr}
   .text ul.fehler-karten,.text ul.diff-karten,.lp-laender{grid-template-columns:1fr}
 }
-@media (max-width:380px){.th-reiter a,.thema-kopf.klein .th-reiter a{font-size:13px;padding:11px 5px}}
 /* Lehrplan-Übersicht und Bereichsseite am Handy */
 @media (max-width:760px){
   .lpu-raster{grid-template-columns:minmax(0,1fr)!important}
