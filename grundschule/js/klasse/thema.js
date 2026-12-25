@@ -1,9 +1,9 @@
 /* Klassenwerkzeug Thema: aus einem Thema gezielt etwas an die Tafel holen – nur Belegtes:
    Quellenbilder (Bücher, Fibeln, Duden; nie selbst gezeichnete SVG), Spiele aus dem Klassenleben mit Tafelansicht,
-   eigene Arbeitsblätter, die dem Thema zugeordnet sind (doc.s.themen = ["fach/id"]).
-   dazu die passenden Artikel aus dem Klexikon (js/klexikon.js).
-   Ablauf: Übersicht (Kacheln, Suche, Fach-/Klassenfilter) → Thema (Reiter Bilder / Klexikon / Spiele / Arbeitsblätter) → an der Tafel.
-   Blatt, Artikel und Spiel laufen eingebettet mit den vorhandenen Werkzeugen (js/klasse/blatt.js, js/kl-tafel.js).
+   eigene Arbeitsblätter, die dem Thema zugeordnet sind (doc.s.themen = ["fach/id"]),
+   dazu die passenden Artikel aus dem Klexikon (js/klexikon.js) und kurze Filme von Terra X (js/filme.js).
+   Ablauf: Übersicht (Kacheln, Suche, Fach-/Klassenfilter) → Thema (Reiter Bilder / Filme / Klexikon / Spiele / Arbeitsblätter) → an der Tafel.
+   Blatt, Film, Artikel und Spiel laufen eingebettet mit den vorhandenen Werkzeugen (js/klasse/blatt.js, js/klasse/film.js, js/kl-tafel.js).
    Auswahl je Klasse und Feld (einst „thema“, weitere Felder „thema2“ …). Plan: plan/TAFEL_THEMA_PLAN.md. */
 (() => {
   const { $, $$, ic, esc, einst, speichern, W } = KL;
@@ -25,6 +25,7 @@
   const blaetterVon = key => (window.ABSpeicher?.liste() || []).filter(d => (d.s?.themen || []).includes(key) && (d.bs || []).length);
   const artikelVon = key => window.Klexikon?.artikelZu(key) || [];
   const spieleVon = key => spieleJe?.get(key) || [];
+  const filmeVon = key => window.Filme?.THEMEN[key] || [];
   function vorbereiten() {
     return laden ||= Promise.all([
       fetch("daten/index.json").then(r => r.json()).then(d => { index = d; }),
@@ -47,7 +48,7 @@
   }
 
   function Instanz(el, nr) {
-    const E = () => einst(nr ? "thema" + (nr + 1) : "thema", { fach: "", id: "", reiter: "", i: -1, blatt: "", spiel: "", artikel: "", fachF: "alle", klF: "" });
+    const E = () => einst(nr ? "thema" + (nr + 1) : "thema", { fach: "", id: "", reiter: "", i: -1, blatt: "", spiel: "", artikel: "", film: "", fachF: "alle", klF: "" });
     let q = "", ro = null, roT = 0, nat = null, z = { s: 1, x: 0, y: 0 };
     const I = { el };
     const thema = () => { const e = E(); return index.find(t => t.fach === e.fach && t.id === e.id); };
@@ -58,7 +59,8 @@
       if (e.artikel && W.klexikon) return artikelZeigen(t);
       if (e.blatt && ABSpeicher.holen(e.blatt)) return blattZeigen(t);
       if (e.spiel && spieleVon(t.fach + "/" + t.id).some(s => s.id === e.spiel)) return spielZeigen(t);
-      e.blatt = e.spiel = "";
+      if (e.film && filmeVon(t.fach + "/" + t.id).includes(e.film)) return filmZeigen(t);
+      e.blatt = e.spiel = e.film = "";
       if (e.i >= 0 && bilderVon(t)[e.i]) return bildZeigen(t);
       e.i = -1; themaZeigen(t);
     }
@@ -87,7 +89,7 @@
       };
       liste();
     }
-    const inhalt = t => { const k = t.fach + "/" + t.id; return bilderVon(t).length + spieleVon(k).length + blaetterVon(k).length; };
+    const inhalt = t => { const k = t.fach + "/" + t.id; return bilderVon(t).length + filmeVon(k).length + spieleVon(k).length + blaetterVon(k).length; };
     function liste() {
       const e = E(), box = $(".kw-th-liste", el); if (!box) return;
       const w = norm(q.trim()).split(/\s+/).filter(Boolean);
@@ -95,10 +97,10 @@
         && (e.klF === "alle" || t.klassen.some(k => e.klF === "12" ? k <= 2 : k >= 3))
         && w.every(x => norm(t.titel + " " + t.kurz).includes(x));
       const l = index.filter(passt), mit = l.filter(inhalt).sort((a, b) => kurzTitel(a.titel).localeCompare(kurzTitel(b.titel), "de")), ohne = l.filter(t => !inhalt(t));
-      const meta = t => { const k = t.fach + "/" + t.id, n = bilderVon(t).length, s = spieleVon(k).length, b = blaetterVon(k).length;
-        return [n && `${n} ${n === 1 ? "Bild" : "Bilder"}`, s && `${s} ${s === 1 ? "Spiel" : "Spiele"}`, b && `${b} ${b === 1 ? "Blatt" : "Blätter"}`].filter(Boolean).join(" · "); };
-      const vorschau = t => { const b = bilderVon(t).slice(0, 3);
-        return b.length ? b.map(x => `<img alt="" loading="lazy" src="${esc(klein(x.src))}">`).join("") : `<span class="kw-th-ohnebild">${ic(spieleVon(t.fach + "/" + t.id).length ? "M5 5h14v14H5zM9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01" : IC.blatt)}</span>`; };
+      const meta = t => { const k = t.fach + "/" + t.id, n = bilderVon(t).length, f = filmeVon(k).length, s = spieleVon(k).length, b = blaetterVon(k).length;
+        return [n && `${n} ${n === 1 ? "Bild" : "Bilder"}`, f && `${f} ${f === 1 ? "Film" : "Filme"}`, s && `${s} ${s === 1 ? "Spiel" : "Spiele"}`, b && `${b} ${b === 1 ? "Blatt" : "Blätter"}`].filter(Boolean).join(" · "); };
+      const vorschau = t => { const b = [...bilderVon(t).map(x => klein(x.src)), ...filmeVon(t.fach + "/" + t.id).map(id => `daten/filme/${id}.webp`)].slice(0, 3);
+        return b.length ? b.map(x => `<img alt="" loading="lazy" src="${esc(x)}">`).join("") : `<span class="kw-th-ohnebild">${ic(spieleVon(t.fach + "/" + t.id).length ? "M5 5h14v14H5zM9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01" : IC.blatt)}</span>`; };
       box.innerHTML = (mit.length ? `<div class="kw-th-raster">${mit.map(t => `<button class="kw-th-karte" data-k="${esc(t.fach)}/${esc(t.id)}" style="--f:var(--${esc(t.fach)})">
           <span class="kw-th-vorschau">${vorschau(t)}</span><b>${esc(kurzTitel(t.titel))}</b><small><i></i>${meta(t)}</small></button>`).join("")}</div>`
           : `<div class="kw-th-nix">${q ? "Kein Thema mit Bildern oder Blättern gefunden." : "Hier gibt es noch nichts für die Tafel."}</div>`)
@@ -107,14 +109,14 @@
           <div>${ohne.sort((a, b) => a.titel.localeCompare(b.titel, "de")).map(t => `<button data-k="${esc(t.fach)}/${esc(t.id)}" style="--f:var(--${esc(t.fach)})"><i></i>${esc(kurzTitel(t.titel))}</button>`).join("")}</div></details>` : "");
       box.onclick = ev => {
         const k = ev.target.closest("[data-k]")?.dataset.k; if (!k) return;
-        const [fach, id] = k.split("/"); Object.assign(E(), { fach, id, reiter: "", i: -1, blatt: "", spiel: "", artikel: "" }); speichern(); zeichne();
+        const [fach, id] = k.split("/"); Object.assign(E(), { fach, id, reiter: "", i: -1, blatt: "", spiel: "", artikel: "", film: "" }); speichern(); zeichne();
       };
     }
 
-    /* ---------- Thema: Reiter Bilder / Spiele / Arbeitsblätter ---------- */
+    /* ---------- Thema: Reiter Bilder / Filme / Spiele / Arbeitsblätter ---------- */
     function themaZeigen(t) {
       const e = E(), key = t.fach + "/" + t.id, bi = bilderVon(t), sp = spieleVon(key), bl = blaetterVon(key);
-      const reiter = [["bilder", "Bilder", bi.length], ["klexikon", "Klexikon", artikelVon(key).length], ["spiele", "Spiele", sp.length], ["blaetter", "Arbeitsblätter", bl.length]].filter(([r, , n]) => n || r === "blaetter");
+      const reiter = [["bilder", "Bilder", bi.length], ["filme", "Filme", filmeVon(key).length], ["klexikon", "Klexikon", artikelVon(key).length], ["spiele", "Spiele", sp.length], ["blaetter", "Arbeitsblätter", bl.length]].filter(([r, , n]) => n || r === "blaetter");
       if (!reiter.some(([r, , n]) => r === e.reiter && (n || r === "blaetter"))) e.reiter = (reiter.find(([, , n]) => n) || ["blaetter"])[0];
       el.innerHTML = `<div class="kw-th kw-th-thema" style="--f:var(--${esc(t.fach)})">
         <div class="kw-th-kopf">
@@ -140,6 +142,11 @@
         Klexikon.bildFehler($(".kw-kx-raster", box), i => i.remove());
         Klexikon.kacheln(artikelVon(key)).then(l => { const r = $(".kw-kx-raster", box); if (r) r.innerHTML = l.map(k => `<button class="kw-kx-k" data-a="${esc(k.titel)}"><span>${ic(W.klexikon.ic)}${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</span><b>${esc(k.titel)}</b></button>`).join(""); });
         box.onclick = ev => { const b = ev.target.closest("[data-a]"); if (!b) return; e.artikel = b.dataset.a; speichern(); zeichne(); };
+      } else if (e.reiter === "filme") {
+        box.innerHTML = `<div class="kw-leer"><b>Filme werden geladen …</b></div>`;
+        Filme.daten().then(() => { if (box.isConnected && e.reiter === "filme") box.innerHTML = `<div class="kw-th-bilder kw-th-filme">${Filme.vonThema(key).map(f => `<button data-f="${esc(f.id)}"><span><img alt="" loading="lazy" src="${Filme.poster(f)}"><i>${Filme.IC.play}${Filme.dauer(f.s)}</i></span><small>${esc(f.t)}</small></button>`).join("")}</div>`; })
+          .catch(() => { if (box.isConnected) box.innerHTML = `<div class="kw-leer"><b>Die Filme konnten nicht geladen werden.</b></div>`; });
+        box.onclick = ev => { const b = ev.target.closest("[data-f]"); if (!b) return; e.film = b.dataset.f; speichern(); zeichne(); };
       } else if (e.reiter === "spiele") {
         box.innerHTML = `<div class="kw-th-spiele">${spieleVon(key).map(s => `<button data-s="${esc(s.id)}"><b>${esc(s.titel)}</b><small>${esc(s.kurz || s.unter || "")}</small></button>`).join("")}</div>`;
         box.onclick = ev => { const b = ev.target.closest("[data-s]"); if (!b) return; e.spiel = b.dataset.s; speichern(); zeichne(); };
@@ -202,7 +209,7 @@
       zoomBinden();
     }
     function blaettern(d) { const e = E(), t = thema(), n = bilderVon(t).length, i = e.i + d; if (i < 0 || i >= n) return; e.i = i; z = { s: 1, x: 0, y: 0 }; speichern(); bildZeigen(t); }
-    function zurRaster() { E().i = -1; E().blatt = E().spiel = E().artikel = ""; speichern(); zeichne(); }
+    function zurRaster() { E().i = -1; E().blatt = E().spiel = E().artikel = E().film = ""; speichern(); zeichne(); }
     /* Rahmen so groß wie das Bild im Feld (damit die Stift-Ebene zum Bild passt) */
     function passen() {
       const bu = $(".kw-th-bild .kw-buehne", el), r = $(".kw-bi-rahmen", el); if (!bu || !r || !nat) return;
@@ -232,10 +239,10 @@
       r.onpointercancel = () => { p = null; };
     }
 
-    /* ---------- Arbeitsblatt und Spiel eingebettet ---------- */
-    /* Blatt: kleiner Zurück-Knopf oben links; beim Spiel führt der Titel oben links zurück (wie bei „Aktivierung“) */
+    /* ---------- Arbeitsblatt, Film und Spiel eingebettet ---------- */
+    /* Blatt und Film: kleiner Zurück-Knopf oben links; beim Spiel führt der Titel oben links zurück (wie bei „Aktivierung“) */
     function einbett(t, art) {
-      el.innerHTML = `<div class="kw-th-einbett" data-art="${art}">${art === "blatt" ? `<button class="kw-th-zur kw-th-zur-schwebe" data-tip="Zurück zu „${esc(kurzTitel(t.titel))}“ (Esc)">${ic(IC.zurueck)}</button>` : ""}<div class="kw-th-ein"></div></div>`;
+      el.innerHTML = `<div class="kw-th-einbett" data-art="${art}">${art !== "spiel" ? `<button class="kw-th-zur kw-th-zur-schwebe" data-tip="Zurück zu „${esc(kurzTitel(t.titel))}“ (Esc)">${ic(IC.zurueck)}</button>` : ""}<div class="kw-th-ein"></div></div>`;
       if ($(".kw-th-zur", el)) $(".kw-th-zur", el).onclick = zurRaster;
       return $(".kw-th-ein", el);
     }
@@ -252,6 +259,13 @@
       if (k.titel !== e.artikel && k.von !== e.artikel) Object.assign(k, { titel: e.artikel, seite: 0 });
       k.von = e.artikel;   // Weiterleitungen: der Artikel kann etwas anders heißen als der Verweis
       W.klexikon.zeige(box, { nr: EINBETT + nr, zurueck: zurRaster });
+    }
+    function filmZeigen(t) {
+      const e = E(), box = einbett(t, "film");
+      const f = einst("film" + (EINBETT + nr + 1), { film: "", sek: 0, quelle: "", zuletzt: [] });
+      if (f.film !== e.film) Object.assign(f, { film: e.film, sek: 0, quelle: "" });
+      box.addEventListener("click", ev => { if (ev.target.closest('[data-t="wahl"]')) { ev.stopPropagation(); zurRaster(); } }, true);
+      W.film.zeige(box, { nr: EINBETT + nr });
     }
     async function spielZeigen(t) {
       const e = E(), s = spieleVon(t.fach + "/" + t.id).find(x => x.id === e.spiel), box = einbett(t, "spiel");

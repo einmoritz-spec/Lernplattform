@@ -80,3 +80,7 @@
   .ast-lex>header{flex-wrap:wrap;padding:14px 16px}
   .ast-lex>header .knopf{width:100%;justify-content:center}
 }
+/* Karte eines Films (js/filme.js) */
+.med .med-film{position:absolute;left:50%;top:50%;display:grid;place-items:center;width:42px;height:42px;margin:-21px 0 0 -21px;padding:0;border-radius:50%;background:rgba(20,24,32,.62);color:#fff;transition:background .15s}
+.med .med-film svg{width:20px;height:20px;margin-left:2px}
+.med .pfo-k:is(:hover,:focus-visible) .med-film{background:var(--akzent)}

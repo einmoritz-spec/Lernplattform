@@ -8,7 +8,7 @@
        zeige: (el, o, thema, f) => {},              öffnet darin einen Eintrag, f = Rückgabe von einbau
        still: () => {} })                           freiwillig: Ton oder Film anhalten
      Karte = { titel, bild, art: „Foto“, o: für zeige, fremd: () => Bild für js/fremdbild.js }, freiwillig dazu
-             text (statt Bild), ganz (Bild nicht beschneiden), dunkel (dunkler Grund), ton (Aufnahme aus js/artenstimmen.js), kx (Klexikon-Artikel dazu)
+             text (statt Bild), ganz (Bild nicht beschneiden), dunkel (dunkler Grund), ton (Aufnahme aus js/artenstimmen.js), film (Länge „1:23“, zeigt ein Abspielzeichen), kx (Klexikon-Artikel dazu)
    Eine eigene Suche in der Ansicht (.pfo-suche) wird ausgeblendet, das gemeinsame Suchfeld bedient sie. Beschreibung: plan/MEDIATHEK.md */
 window.Mediathek = (() => {
 "use strict";
@@ -113,7 +113,7 @@ function einbau(el, thema, t) {
   const karteHtml = (k, i) => {
     const f = k.fremd?.(), an = f && istDrauf(f), ti = an ? "Auf dem Arbeitsblatt" : "Aufs Arbeitsblatt";
     return `<div class="med-k" data-i="${i}">
-      <button type="button" class="pfo-k" data-teil="0"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}</span><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button>
+      <button type="button" class="pfo-k" data-teil="0"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}${k.film ? `<span class="med-film">${IC.spiel}</span><small>${esc(k.film)}</small>` : ""}</span><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button>
       ${f ? `<button type="button" class="pfo-plus${an ? " an" : ""}" data-blatt data-tip="${ti}" aria-label="${esc(k.titel)}: ${ti}">${an ? IC.haken : IC.blatt}</button>` : ""}
       ${k.ton ? `<button type="button" class="med-ton" data-ton aria-label="${esc(k.titel)}: ${esc(k.ton.art)} abspielen">${IC.spiel}</button>` : ""}
       <span class="med-teile">${k.teile.map((x, j) => `<button type="button" data-teil="${j}">${esc(x.art)}</button>`).join("")}</span></div>`;
