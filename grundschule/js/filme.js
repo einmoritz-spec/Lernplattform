@@ -11,7 +11,7 @@ const ORT = "https://upload.wikimedia.org/wikipedia/commons/";
 
 /* Thema → Filme in der Reihenfolge, in der sie dort stehen */
 const THEMEN = {
-  "sachunterricht/wetter": ["wind", "wasserkreislauf", "wetterprognose", "hurrikan"],
+  "sachunterricht/wetter": ["wind", "wasserkreislauf", "schnee", "wetterprognose", "hurrikan"],
   "sachunterricht/luft": ["wind", "atmung"],
   "sachunterricht/wasser": ["wasserkreislauf", "trinkwasser-woher", "trinkwasser-ruhr", "welle", "mineralwasser"],
   "sachunterricht/trinken": ["mineralwasser", "trinkwasser-woher"],

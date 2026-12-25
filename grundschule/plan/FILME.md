@@ -19,7 +19,7 @@ Bewusst weggelassen, bitte nicht wieder aufnehmen:
 - „Der Planet Mars“: nennt den Mars unseren nächsten Nachbarn, das ist die Venus.
 - „Das Magnetfeld der Erde“: „zehn Prozent geneigt“ statt zehn Grad, dazu nur Fachbegriffe.
 - „Darum schlägt der Blitz in Bäume ein“: Vorgänge in der Wolke vereinfacht bis fehlerhaft, zu schwer.
-- „Zitteraal funktioniert wie eine Batterie“ (Ionenkanäle), „So entsteht Musik“ (Formanten), „Wo landet der Elektroschrott?“: zu schwer.
+- „Zitteraal funktioniert wie eine Batterie“ (Ionenkanäle), „So entsteht Musik“ (Formanten), „Recycling – eine uralte Idee“ (Leichen in Gruben), „Wo landet der Elektroschrott?“: zu schwer.
 - „Was macht ein Roboterforscher?“: nur ein langes Gespräch.
 
 ## Neuer Film

@@ -1,11 +1,13 @@
-/* „Vogelstimmen“: Fotos und Tonaufnahmen zu Tierarten, fest auf der Themenseite unter den Bildern und als Fenster,
+/* „Vogelstimmen“ und „Tierfotos und Tierstimmen“: Fotos und Tonaufnahmen zu Tierarten, fest auf der Themenseite unter den Bildern und als Fenster,
    aufgebaut wie die Pflanzenfotos (css/pflanzenfotos.css). An die Tafel und aufs Arbeitsblatt über js/fremdbild.js.
    Je Tiergruppe eine Datei daten/arten/<sammlung>.json:
      { titel, gruppen: [[id, Name]], arten: [{ name, latein, key, g: [gruppen], fotos: [{ id, w, l, o }], toene: [{ u, art, s, w, l, o }] }] }
    key = Nummer der Art bei GBIF, w = Urheber, l = Lizenz, o = Seite des Originals, s = Sekunden.
-   Fotos: iNaturalist, nur CC BY und CC0, von Hand ausgesucht. Töne: xeno-canto, ausgesucht mit tools/artenstimmen.py.
+   Fotos: iNaturalist, nur CC BY und CC0, von Hand ausgesucht. Töne: bei Vögeln xeno-canto, ausgesucht mit tools/artenstimmen.py,
+   bei den übrigen Tieren iNaturalist (js: woher). Tiere ohne Aufnahme haben toene: [] und zeigen nur Fotos.
    Nichts davon liegt im Repo, der Browser lädt beides erst beim Ansehen und Abspielen.
-   Andere Arten findet die Suche live über die offene Datenbank GBIF (ohne Schlüssel). */
+   Andere Vögel findet die Suche live über die offene Datenbank GBIF (ohne Schlüssel). Bei den übrigen Tieren nicht (live: false):
+   Dort sind unter den Treffern viele tote Tiere, deshalb gibt es nur die ausgesuchten. */
 window.Artenstimmen = (() => {
 "use strict";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -13,15 +15,22 @@ const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ
 const GBIF = "https://api.gbif.org/v1/", BILDER = "https://inaturalist-open-data.s3.amazonaws.com/photos/";
 const TON = "b1047888-ae52-4179-9dd5-5448ea342a24", FOTO = "50c9509d-22c7-4a22-a47d-8c48425ef4a7", TAXA = "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c";
 
-/* Sammlungen: Beschriftung, Themen mit der Gruppe, die zuerst offen ist, und die Tierklasse für die freie Suche */
+/* Sammlungen: Abschnitt auf der Themenseite, Beschriftung, Themen mit der Gruppe, die zuerst offen ist, und die Tierklasse für die freie Suche */
 const SAMMLUNG = {
-  voegel: { knopf: "Vogelstimmen", tier: "Vogel", tiere: "Vögel", klasse: 212, themen: {
+  voegel: { abschnitt: "vogelstimmen", knopf: "Vogelstimmen", kurz: "Vogelstimmen", ic: "ton", live: true, tier: "Vogel", tiere: "Vögel", klasse: 212, themen: {
     "sachunterricht/voegel": "", "sachunterricht/tiere-winter": "garten", "sachunterricht/wald": "wald", "sachunterricht/wiese": "feld",
     "sachunterricht/wasservoegel": "wasser", "sachunterricht/teich-see": "wasser", "sachunterricht/bach-fluss": "wasser", "sachunterricht/meer-kueste": "wasser" } },
+  tiere: { abschnitt: "tierfotos", knopf: "Tierfotos und Tierstimmen", kurz: "Tierfotos", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
+    "sachunterricht/tiere-winter": "winter", "sachunterricht/haustiere": "haustiere", "sachunterricht/wiese": "wiese", "sachunterricht/insekten-bienen": "insekten",
+    "sachunterricht/wald": "wald", "sachunterricht/gewaesser": "wasser", "sachunterricht/teich-see": "wasser", "sachunterricht/bach-fluss": "wasser", "sachunterricht/gewaesser-erkunden": "wasser",
+    "sachunterricht/meer-kueste": "meer", "sachunterricht/saeugetiere-am-wasser": "wassersaeuger", "sachunterricht/amphibien": "amphibien", "sachunterricht/kleintiere-im-wasser": "wasserklein",
+    "sachunterricht/nahrungskette": "", "sachunterricht/landwirtschaft": "hof", "sachunterricht/milch": "hof",
+    "schulgarten/nuetzlinge": "garten", "schulgarten/bienenfreundlich": "insekten", "schulgarten/boden-kompost": "boden", "schulgarten/lebensraeume-biotope": "garten" } },
 };
 
 const svg = d => `<svg viewBox="0 0 24 24">${d}</svg>`;
 const IC = {
+  foto: svg('<rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.3" cy="9.7" r="1.6"/><path d="m4 17.5 5-4.7 3.3 3 3.2-3.3 5 5"/>'),
   ton: svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/>'),
   suche: svg('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
   zu: svg('<path d="M6 6l12 12M18 6 6 18"/>'), links: svg('<path d="m15 6-6 6 6 6"/>'), rechts: svg('<path d="m9 6 6 6-6 6"/>'),
@@ -36,6 +45,8 @@ const bildUrl = (f, gr) => BILDER + f.id.replace(/(\d+)\.(\w+)$/, `$1/${gr}.$2`)
 const nachweis = x => ({ a: "netz", w: x.w, l: x.l, u: web(x.o) });
 const alsFremd = (a, f, t) => ({ id: bildUrl(f, "original"), titel: a.name, bq: nachweis(f), ton: t ? { src: t.u, bq: nachweis(t) } : null,
   hole: async () => { const r = await fetch(bildUrl(f, "original"), { signal: AbortSignal.timeout?.(30000) }); if (!r.ok) throw new Error(r.status); return r.blob(); } });
+/* Fundort einer Aufnahme oder eines Fotos */
+const woher = x => /^https:\/\/xeno-canto\.org\//.test(x.o || "") ? "xeno-canto" : "iNaturalist";
 const web = u => /^https?:\/\//.test(u || "") ? u : "";
 
 /* ---------- Daten ---------- */
@@ -101,13 +112,13 @@ let lauf = 0, Zs = null, nimmt = null;
 const $ = s => el.querySelector(s);
 css(); el.classList.add("ast");
 el.innerHTML = `<div class="pfo${ein ? " ein" : ""}" ${ein ? "" : `role="dialog" aria-modal="true" aria-label="${esc(S.knopf)}"`}>
-    <header class="pfo-kopf">${ein ? "" : `<h2 class="pfo-titel">${IC.ton}<span>${esc(S.knopf)}</span></h2>`}
+    <header class="pfo-kopf">${ein ? "" : `<h2 class="pfo-titel">${IC[S.ic]}<span>${esc(S.knopf)}</span></h2>`}
       <form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off" placeholder="${esc(S.tier)} suchen" aria-label="${esc(S.tier)} suchen, deutscher oder lateinischer Name"><button class="pfo-los">Suchen</button></form>
       ${ein ? "" : `<button class="pfo-zu" type="button" data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>`}</header>
-    <div class="pfo-chips" role="group" aria-label="Lebensraum"></div>
+    <div class="pfo-chips" role="group" aria-label="Gruppen"></div>
     <div class="pfo-inhalt" tabindex="-1" aria-live="polite"></div>
     <div class="pfo-gross" hidden></div>
-    <footer class="pfo-fuss"><span>Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: <a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto und jeder Aufnahme</span></footer>
+    <footer class="pfo-fuss"><span>${S.live ? `Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: ` : "Fotos und Aufnahmen: "}<a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto und jeder Aufnahme</span></footer>
   </div>`;
 el.addEventListener("click", klick);
 $(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); if (!Zs?.alle.length) return; const q = $(".pfo-suche input").value.trim(); if (q.length < 2) return $(".pfo-suche input").focus(); if (matchMedia("(hover:none)").matches) $(".pfo-suche input").blur(); suche(q); });
@@ -145,7 +156,8 @@ async function start(o) {
   try { d = await daten(S.id); } catch { if (nr === lauf) $(".pfo-inhalt").innerHTML = hinweis("Die Liste lässt sich gerade nicht laden", "", `<button type="button" class="knopf" data-neu>Noch einmal versuchen</button>`); Zs && (Zs.start = o); return; }
   if (nr !== lauf) return;
   Zs.alle = d.arten;
-  $(".pfo-chips").innerHTML = [["", "Alle"], ...d.gruppen].map(([k, n]) => `<button type="button" data-g="${esc(k)}">${esc(n)}</button>`).join("");
+  /* Gruppe des Themas gleich hinter „Alle“, sonst liegt sie bei vielen Gruppen außer Sicht */
+  $(".pfo-chips").innerHTML = [["", "Alle"], ...d.gruppen.filter(g => g[0] === Zs.g), ...d.gruppen.filter(g => g[0] !== Zs.g)].map(([k, n]) => `<button type="button" data-g="${esc(k)}">${esc(n)}</button>`).join("");
   gruppe(Zs.g);
   if (o.latein) {
     const a = d.arten.find(x => x.latein === o.latein); if (a) return gross(a);
@@ -154,7 +166,7 @@ async function start(o) {
     catch { if (nr === lauf) fehler(o.name || o.latein); }
   }
 }
-const hinweis = (titel, text, knoepfe = "") => `<div class="pfo-leer">${IC.ton}<b>${titel}</b>${text ? `<p>${text}</p>` : ""}${knoepfe ? `<div>${knoepfe}</div>` : ""}</div>`;
+const hinweis = (titel, text, knoepfe = "") => `<div class="pfo-leer">${IC[S.ic]}<b>${titel}</b>${text ? `<p>${text}</p>` : ""}${knoepfe ? `<div>${knoepfe}</div>` : ""}</div>`;
 const lade = () => { $(".pfo-inhalt").innerHTML = `<div class="pfo-raster lade" role="status" aria-label="Wird geladen">${'<span class="pfo-k"><span class="pfo-bild"></span><b></b><i></i></span>'.repeat(8)}</div>`; };
 const fehler = q => { $(".pfo-inhalt").innerHTML = hinweis("Die Suche antwortet gerade nicht", navigator.onLine === false ? "Du bist offline." : "", `<button type="button" class="knopf" data-nochmal="${esc(q)}">Noch einmal versuchen</button>`); };
 const chips = g => el.querySelectorAll(".pfo-chips button").forEach(b => { const an = b.dataset.g === g; b.classList.toggle("an", an); b.setAttribute("aria-pressed", an); });
@@ -174,6 +186,7 @@ function gruppe(g) { lauf++; zurueck(false); still(); Zs.g = g; $(".pfo-suche in
 async function suche(q) {
   zurueck(false); still(); chips(null); const nr = ++lauf, l = eigene(q);
   if (l.length) { zeigeListe(l); if (l.length === 1) gross(l[0]); return; }
+  if (!S.live) { $(".pfo-inhalt").innerHTML = hinweis(`„${esc(q)}“ ist nicht in der Sammlung`, `Die Sammlung enthält ${Zs.alle.length} ausgesuchte ${esc(S.tiere)}. Versuch es mit einem Teil des Namens.`, `<button type="button" class="knopf" data-g="">Alle ${esc(S.tiere)} zeigen</button>`); return; }
   lade();
   try {
     const f = await fremde(q, S); if (nr !== lauf) return;
@@ -198,8 +211,8 @@ async function gross(a) {
       ${viele ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Foto">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Foto">${IC.rechts}</button>` : ""}<span class="ast-foto"></span>` : `<span class="pfo-fehlt da">Kein freies Foto gefunden</span>`}</div>
     <aside class="pfo-seite">${kopf}${a.fotos.length ? `<div class="pfo-tun"><span class="pfo-ab"></span></div>` : ""}
       <div class="ast-toene">${a.toene.map((t, j) => { const neu = t.art !== art; art = t.art; return `${neu ? `<h4>${esc(t.art)}</h4>` : ""}<div class="ast-ton"><button type="button" data-ton="g|${j}" data-was="${esc(t.art)}, ${esc(t.w)}"></button>
-        <div><input type="range" min="0" max="1000" value="0" aria-label="Stelle in der Aufnahme"><span class="ast-wer"><a href="${esc(web(t.o))}" target="_blank" rel="noopener noreferrer" data-tip="Aufnahme bei xeno-canto öffnen">${esc(t.w)}</a>, ${esc(t.l)}</span></div>
-        <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || `<p>Keine passende Aufnahme gefunden.</p>`}</div>
+        <div><input type="range" min="0" max="1000" value="0" aria-label="Stelle in der Aufnahme"><span class="ast-wer"><a href="${esc(web(t.o))}" target="_blank" rel="noopener noreferrer" data-tip="Aufnahme bei ${woher(t)} öffnen">${esc(t.w)}</a>, ${esc(t.l)}</span></div>
+        <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || (S.live ? `<p>Keine passende Aufnahme gefunden.</p>` : "")}</div>
       ${viele ? `<h4>Fotos</h4><div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join("")}</div>` : ""}</aside>`;
   if (a.fotos.length) zeigeBild(); malen();
   $(".pfo-zurueck").focus({ preventScroll: true });
@@ -248,7 +261,7 @@ function zurueck(hin = true) {
   const k = $(`.pfo-k[data-i="${i}"]`); k?.focus({ preventScroll: true }); if (ein) k?.scrollIntoView({ block: "nearest" });
 }
 const heute = () => new Date().toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" });
-const quelle = (a, x, was) => `${was}: ${a.name} (${a.latein}). ${x.w}, ${was === "Foto" ? "iNaturalist" : "xeno-canto"}, ${x.l}. ${x.o} (abgerufen am ${heute()})`;
+const quelle = (a, x, was) => `${was}: ${a.name} (${a.latein}). ${x.w}, ${woher(x)}, ${x.l}. ${x.o} (abgerufen am ${heute()})`;
 async function kopieren(k) {
   const a = Zs.art, w = k.dataset.kopie, text = w === "f" ? quelle(a, a.fotos[Zs.bild], "Foto") : quelle(a, a.toene[+w.slice(1)], "Tonaufnahme");
   let ok = false;
@@ -309,7 +322,7 @@ function einbau(el, thema) {
   b.observe(el);
   /* Handy: Dort gibt es keine Seitenleiste, der Knopf bei „Sachinfo“ springt nach unten */
   const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2');
-  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC.ton + `<span>${S.knopf}</span>`; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
+  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC[S.ic] + `<span>${S.kurz}</span>`; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
 }
 addEventListener("hashchange", still);
 
@@ -327,8 +340,14 @@ document.addEventListener("keydown", e => {
   } else if (!document.querySelector(".overlay:not([hidden])")) { const p = plaetze.find(x => x.el.isConnected && x.laeuft() && x.taste(e)); if (p) { e.preventDefault(); e.stopImmediatePropagation(); } }
 }, true);
 
-/* Steckbrief: lateinischer Name (Gattung und Art), wenn das Tier zu einer Sammlung gehört, sonst leer */
-const suchwort = a => /^Vögel$/.test(a.gruppe || "") && a.latein ? a.latein.split(/[,(]/)[0].trim().split(/\s+/).slice(0, 2).join(" ") : "";
-for (const [id, S] of Object.entries(SAMMLUNG)) { S.id = id; window.Fremdbild.anmelden({ id: "artenstimmen-" + id, name: S.knopf, ic: IC.ton, da: () => true, waehlen: () => waehlen(id) }); }
-return { auf, waehlen, einbau, suchwort, SAMMLUNG };
+/* Steckbrief: { sammlung, latein } (Gattung und Art), wenn das Tier zu einer Sammlung gehört, sonst null.
+   Bei Vögeln reicht die Gruppe, bei den übrigen Tieren muss es in der Liste stehen: vorher bereit() abwarten. */
+let inTiere = new Set();
+const bereit = () => daten("tiere").then(d => { inTiere = new Set(d.arten.map(a => a.latein)); }).catch(() => {});
+function suchwort(a) {
+  const latein = (a.latein || "").split(/[,(]/)[0].trim().split(/\s+/).slice(0, 2).join(" ");
+  return !latein ? null : a.gruppe === "Vögel" ? { sammlung: "voegel", latein } : inTiere.has(latein) ? { sammlung: "tiere", latein } : null;
+}
+for (const [id, S] of Object.entries(SAMMLUNG)) { S.id = id; window.Fremdbild.anmelden({ id: "artenstimmen-" + id, name: S.knopf, ic: IC[S.ic], da: () => true, waehlen: () => waehlen(id) }); }
+return { auf, waehlen, einbau, suchwort, bereit, SAMMLUNG };
 })();

@@ -89,8 +89,8 @@ function einBild(b, rahmen) {
 
 /* Pflanzen: Knopf zur Foto-Datenbank (js/pflanzenfotos.js) */
 const fotoKnopf = a => { const q = window.Pflanzenfotos?.suchwort(a); return q ? `<button class="arb-fotos-knopf" data-fotos="${esc(q)}" data-tip="Fotos bei botanikus.de">${IC.foto}Fotos</button>` : stimmenKnopf(a); };
-/* Vögel: Knopf zu Fotos und Stimmen (js/artenstimmen.js) */
-const stimmenKnopf = a => { const q = window.Artenstimmen?.suchwort(a); return q ? `<button class="arb-fotos-knopf" data-stimmen="${esc(q)}" data-tip="Fotos und Vogelstimmen">${IC.ton}Stimmen</button>` : ""; };
+/* Tiere: Knopf zu Fotos und Stimmen (js/artenstimmen.js) */
+const stimmenKnopf = a => { const q = window.Artenstimmen?.suchwort(a); return !q ? "" : `<button class="arb-fotos-knopf" data-stimmen="${esc(q.latein)}" data-sammlung="${q.sammlung}" data-tip="${q.sammlung === "voegel" ? "Fotos und Vogelstimmen" : "Tierfotos"}">${q.sammlung === "voegel" ? IC.ton + "Stimmen" : IC.foto + "Fotos"}</button>`; };
 
 /* ---------- Browser ---------- */
 const offen = new Set();
@@ -100,7 +100,7 @@ function init(el) {
   const Zs = { gruppe: "", unter: "", q: "", lr: new Set(), kern: false, farbe: new Set(), akt: null, wahl: new Set(), modus: "voll", ps: 2, bild: 0 };
   const frei = werk === "frei", freiD = frei ? freiDaten(el) : null;
   el.innerHTML = `<div class="arb-rahmen lade${frei ? " schlank" : ""}"></div>`;
-  (frei ? Promise.resolve(freiD) : laden(werk)).then(d => {
+  Promise.all([frei ? freiD : laden(werk), window.Artenstimmen?.bereit()]).then(([d]) => {
     const basisListe = d.arten.filter(a => (!basis.gruppe || a.gruppe === basis.gruppe) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))));
     const gruppen = d.gruppen.filter(g => basisListe.some(a => a.gruppe === g));
     const eineGruppe = gruppen.length === 1;
@@ -274,7 +274,7 @@ function init(el) {
         zeige(Zs.akt === a ? null : a, false); return;
       }
       const fo = t.closest("[data-fotos]"); if (fo) { Pflanzenfotos.auf({ thema: (/^#\/thema\/([^/?]+\/[^/?]+)/.exec(location.hash) || [])[1], q: fo.dataset.fotos, name: Zs.akt?.name }); return; }
-      const st = t.closest("[data-stimmen]"); if (st) { Artenstimmen.auf({ latein: st.dataset.stimmen, name: Zs.akt?.name }); return; }
+      const st = t.closest("[data-stimmen]"); if (st) { Artenstimmen.auf({ sammlung: st.dataset.sammlung, latein: st.dataset.stimmen, name: Zs.akt?.name }); return; }
       if (t.closest(".arb-zu")) { zeige(null); return; }
       if (t.closest(".arb-vor")) { blaettern(-1); return; }
       if (t.closest(".arb-nach")) { blaettern(1); return; }
