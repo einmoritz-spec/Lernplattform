@@ -1,13 +1,13 @@
 /* Filme: kurze Clips von Terra X (ZDF) unter CC BY oder CC BY-SA, abgespielt direkt von Wikimedia Commons.
    Ausgewählt von Hand für die Grundschule. Im Repo liegen nur Angaben (daten/filme.json), Vorschaubilder und Untertitel (daten/filme/).
    Einstiege mit derselben Oberfläche (flaeche): Knopf „Filme“ in der Mediathek der Themenseiten (einbau, THEMEN) und als Fenster mit Suche,
-   aus der Tafelkarte „Film“ (waehleFilm, js/klasse/film.js) und beim Einfügen eines Bilds (waehlen: Standbild).
-   Standbilder gehen über js/fremdbild.js aufs Arbeitsblatt und an die Tafel, eingebettet und mit Quelle.
+   aus der Tafelkarte „Film“ (waehleFilm, js/klasse/film.js) und beim Einfügen eines Bilds (waehlen: an der Tafel ein Standbild, auf dem Arbeitsblatt ein QR-Code).
+   Aufs Arbeitsblatt kommt ein Film als Video-QR-Code; er öffnet die Filmseite f/ (Player: js/filmplayer.js).
+   Standbilder gehen über js/fremdbild.js an die Tafel, eingebettet und mit Quelle.
    Auswahl, Regeln und Werkzeug: plan/FILME.md, tools/filme.py */
 window.Filme = (() => {
 "use strict";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const ORT = "https://upload.wikimedia.org/wikipedia/commons/";
 
 /* Thema → Filme in der Reihenfolge, in der sie dort stehen */
 const THEMEN = {
@@ -64,6 +64,7 @@ const IC = {
   zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   links: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
   kopie: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg>',
+  qr: '<svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18v2M20 14h-2"/></svg>',
   blatt: '<svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/></svg>',
   bild: '<svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.3" cy="9.7" r="1.6"/><path d="m4 17.5 5-4.7 3.3 3 3.2-3.3 5 5"/></svg>',
   haken: '<svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>',
@@ -76,33 +77,7 @@ const daten = () => laden ||= fetch("daten/filme.json").then(r => { if (!r.ok) t
   .then(l => { alle = l; je = new Map(l.map(f => [f.id, f])); return l; }).catch(e => { laden = null; throw e; });
 const film = id => je.get(id);
 const vonThema = thema => (THEMEN[thema] || []).map(film).filter(Boolean);
-const seite = f => "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(f.datei.replace(/ /g, "_")).replace(/%2C/g, ",");
-const poster = f => `daten/filme/${f.id}.webp`;
-const dauer = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
-const lizenz = f => f.sa ? "CC BY-SA 4.0" : "CC BY 4.0";
-const lizenzUrl = f => `https://creativecommons.org/licenses/${f.sa ? "by-sa" : "by"}/4.0/deed.de`;
-
-/* Fassungen eines Films: Chrome, Firefox und neue Safari nehmen WebM, ältere iPhones und iPads HLS oder MOV. Der Browser nimmt die erste, die er kann. */
-function quellen(f, gross) {
-  const n = encodeURIComponent(f.datei.replace(/ /g, "_")).replace(/[!'()*]/g, c => "%" + c.charCodeAt(0).toString(16).toUpperCase()), t = `${ORT}transcoded/${f.pfad}/${n}/${n}.`;
-  const webm = x => [t + x + "p.vp9.webm", 'video/webm; codecs="vp9, opus"'], l = [];
-  for (const x of gross ? ["1080", "720", "480"] : ["480", "720", "1080"]) if (f.f.includes(x)) l.push(webm(x));
-  l.push([`${ORT}${f.pfad}/${n}`, "video/webm"]);
-  if (f.f.includes("hls")) l.push([t + "3x1080p.vp9.fmp4.m3u8", "application/vnd.apple.mpegurl"]);
-  if (f.f.includes("mov")) l.push([t + "360p.mpeg4.mov", "video/quicktime"]);
-  return l;
-}
-/* o: { gross: beste Fassung zuerst, stumm } */
-function video(f, o = {}) {
-  const v = document.createElement("video");
-  v.crossOrigin = "anonymous"; v.playsInline = true; v.preload = "metadata"; v.controls = !o.stumm; v.muted = !!o.stumm;   // crossOrigin: sonst lässt sich kein Standbild entnehmen
-  v.setAttribute("controlslist", "nodownload noremoteplayback"); v.setAttribute("aria-label", f.t);
-  if (!o.stumm) v.poster = poster(f);
-  v.innerHTML = quellen(f, o.gross).map(([u, t]) => `<source src="${esc(u)}" type="${esc(t)}">`).join("") + (f.ut && !o.stumm ? `<track kind="subtitles" srclang="de" label="Deutsch" src="daten/filme/${f.id}.vtt">` : "");
-  return v;
-}
-/* tu() einmal, sobald sich keine Fassung laden lässt: Fehler melden die einzelnen <source>, daher erst nachsehen, ob noch eine übrig ist */
-const beiFehler = (v, tu) => { let t = 0; const sehen = () => { clearTimeout(t); t = setTimeout(() => { if (v.error || v.networkState === 3) { v.removeEventListener("error", sehen, true); tu(); } }, 60); }; v.addEventListener("error", sehen, true); };
+const { seite, poster, dauer, lizenz, lizenzUrl, video, beiFehler } = window.Filmplayer;
 
 /* ---------- Standbild ---------- */
 const alsBlob = v => new Promise((ok, nein) => {
@@ -121,10 +96,10 @@ function holeBild(f, sek) {
     v.load();
   }).finally(() => { clearTimeout(t); v.innerHTML = ""; v.removeAttribute("src"); v.load(); });
 }
-/* sek: Stelle im Film; ohne Angabe das Vorschaubild. v: Player, der gerade diese Stelle zeigt (Ersatz, falls der eigene Abruf scheitert) */
+/* sek: Stelle im Film; ohne Angabe das Vorschaubild und video: Damit kommt aufs Arbeitsblatt ein QR-Code zum Film statt eines Bilds (js/fremdbild.js). v: Player, der gerade diese Stelle zeigt (Ersatz, falls der eigene Abruf scheitert) */
 function alsFremd(f, sek, v) {
   const s = Math.round((sek || f.p) * 10) / 10;
-  return { id: `terrax:${f.id}:${s}`, titel: f.t, bq: { a: "netz", w: `Standbild aus „${f.t}“: ${f.von}`, l: lizenz(f), u: seite(f) },
+  return { id: `terrax:${f.id}:${s}`, titel: f.t, ...(sek ? {} : { video: { id: f.id, titel: f.t } }), bq: { a: "netz", w: `Standbild aus „${f.t}“: ${f.von}`, l: lizenz(f), u: seite(f) },
     hole: () => holeBild(f, s).catch(e => { if (v?.readyState >= 2 && Math.abs(v.currentTime - s) < .2) return alsBlob(v); throw e; }) };
 }
 
@@ -150,7 +125,7 @@ el.innerHTML = `<div class="pfo fil${ein ? " ein" : ""}" ${ein ? "" : 'role="dia
 (ein ? el.firstElementChild : el).addEventListener("click", klick);
 if (!ein) { $(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); if (matchMedia("(hover:none)").matches) $("input").blur(); }); $("input").addEventListener("input", () => { zurueck(); Zs.bereich = ""; chips(); liste(); }); }
 
-/* o: { thema, film: gleich öffnen } auf der Themenseite; im Fenster { nimmt: "film" | "bild", fertig(…) } */
+/* o: { thema, film: gleich öffnen } auf der Themenseite; im Fenster { nimmt: "film" | "bild" | "qr", fertig(…) } */
 async function start(o = {}) {
   still(); Zs = { ...o, l: [], bereich: "", akt: null }; const Z = Zs;
   $(".pfo-gross").hidden = true; $(".pfo").classList.remove("mit-gross");
@@ -185,8 +160,10 @@ function gross(id) {
     <aside class="pfo-seite"><button type="button" class="pfo-zurueck">${IC.links}Alle Filme</button>
       <h3>${esc(f.t)}</h3><p class="fil-kurz">${esc(f.k)}</p>
       <div class="pfo-tun">${bild ? `<button type="button" class="knopf pfo-haupt" data-bild="nimm">${IC.bild}<span>Dieses Bild einfügen</span></button><p class="fil-tipp">Halte den Film an der passenden Stelle an.</p>`
+        : Zs.nimmt === "qr" ? `<button type="button" class="knopf pfo-haupt" data-qr="nimm">${IC.qr}<span>QR-Code einfügen</span></button><p class="fil-tipp">Beim Scannen öffnet sich dieser Film.</p>`
         : `<button type="button" class="knopf pfo-haupt" data-tafel>${window.TafelBild.IC}<span>Film an die Tafel</span></button>
-        <div class="fil-stand"><b>Standbild</b><span>Halte den Film an der passenden Stelle an.</span><div><button type="button" class="knopf" data-bild="blatt">${IC.blatt}<span>Aufs Arbeitsblatt</span></button><button type="button" class="knopf" data-bild="tafel">${window.TafelBild.IC}<span>An die Tafel</span></button></div><p class="fil-meldung" role="status"></p></div>`}</div>
+        ${blattKnopf(f)}
+        <div class="fil-stand"><b>Standbild</b><span>Halte den Film an der passenden Stelle an.</span><div><button type="button" class="knopf" data-bild="tafel">${window.TafelBild.IC}<span>Bild an die Tafel</span></button></div><p class="fil-meldung" role="status"></p></div>`}</div>
       ${f.w.length ? `<p class="fil-woerter"><b>Vorher klären</b>${f.w.map(x => `<span>${esc(x)}</span>`).join("")}</p>` : ""}
       ${f.ut ? `<details class="fil-text"><summary>Gesprochener Text</summary><div></div></details>` : ""}
       <p class="fil-quelle">${esc(f.von)}, <a href="${lizenzUrl(f)}" target="_blank" rel="noopener noreferrer">${lizenz(f)}</a></p>
@@ -208,16 +185,23 @@ function zurueck() {
   const id = Zs.akt?.id; still(); g.hidden = true; g.innerHTML = ""; $(".pfo").classList.remove("mit-gross"); Zs.akt = null;
   if (g.contains(document.activeElement) || document.activeElement === document.body) $(`.pfo-k[data-film="${id}"]`)?.focus({ preventScroll: true });
 }
+const blattKnopf = f => { const an = Fremdbild.istDrauf(alsFremd(f)); return `<button type="button" class="knopf${an ? " an" : ""}" data-qr="blatt">${an ? IC.haken : IC.qr}<span>${an ? "Auf dem Arbeitsblatt" : "QR-Code aufs Arbeitsblatt"}</span></button>`; };
+async function qrCode(k) {
+  const f = Zs.akt, b = alsFremd(f);
+  if (k.dataset.qr === "nimm") { v?.pause(); Zs.fertig(b); return; }
+  if (Fremdbild.istDrauf(b)) { v?.pause(); if (!ein) el.hidden = true; location.hash = "#/arbeitsblatt"; return; }
+  k.disabled = true;
+  try { await Fremdbild.aufsBlatt(b); if (k.isConnected) k.outerHTML = blattKnopf(f); }
+  catch (e) { console.error(e); if (k.isConnected) { k.disabled = false; k.querySelector("span").textContent = "Noch einmal versuchen"; } }
+}
 async function standbild(k) {
-  const f = Zs.akt, ziel = k.dataset.bild, sp = k.querySelector("span"), text = sp.textContent, Z = Zs, mv = v, m = $(".fil-meldung");
+  const f = Zs.akt, sp = k.querySelector("span"), text = sp.textContent, Z = Zs, mv = v, m = $(".fil-meldung");
   const b = alsFremd(f, mv?.currentTime, mv); mv?.pause();
-  if (ziel === "nimm") { Zs.fertig(b); return; }
+  if (k.dataset.bild === "nimm") { Zs.fertig(b); return; }
   if (m) m.textContent = "";
   k.disabled = true; k.classList.add("laeuft"); sp.textContent = "Wird geholt …";
   try {
-    if (ziel === "tafel") { const t = await Fremdbild.fuerTafel(b); if (Zs === Z && Z.akt === f) { const quelle = location.hash; if (!ein) el.hidden = true; TafelBild.senden({ ...t, quelle }); } return; }
-    if (!Fremdbild.istDrauf(b)) await Fremdbild.aufsBlatt(b);
-    if (m?.isConnected) m.innerHTML = `${IC.haken}Liegt auf dem Arbeitsblatt. <a href="#/arbeitsblatt">Öffnen</a>`;
+    const t = await Fremdbild.fuerTafel(b); if (Zs === Z && Z.akt === f) { const quelle = location.hash; if (!ein) el.hidden = true; TafelBild.senden({ ...t, quelle }); }
   } catch (e) { console.error(e); if (m?.isConnected) m.textContent = "Das Standbild ließ sich nicht holen. Versuch es noch einmal."; }
   finally { if (k.isConnected) { k.disabled = false; k.classList.remove("laeuft"); sp.textContent = text; } }
 }
@@ -230,12 +214,12 @@ async function kopieren(k) {
 function klick(e) {
   const t = e.target, b = s => t.closest(s); let k;
   if (!ein && (t === el || b(".pfo-zu"))) { el.hidden = true; return; }
-  if (!ein && b(".fil-meldung a")) { el.hidden = true; return; }
   if (k = b("[data-film]")) { if (Zs.nimmt === "film") Zs.fertig(film(k.dataset.film)); else gross(k.dataset.film); }
   else if (k = b(".pfo-chips [data-b]")) { zurueck(); Zs.bereich = k.dataset.b; $("input").value = ""; chips(); liste(); }
   else if (b(".pfo-zurueck")) zurueck();
   else if (b("[data-tafel]")) { const id = Zs.akt.id, s = v?.currentTime || 0; still(); if (!ein) el.hidden = true; anDieTafel(id, s); }
   else if (k = b("[data-bild]")) standbild(k);
+  else if (k = b("[data-qr]")) qrCode(k);
   else if (k = b("[data-kopie]")) kopieren(k);
   else if (b("[data-nochmal]")) start(Zs);
 }
@@ -275,7 +259,8 @@ function auf(o = {}) {
   el.querySelector(matchMedia("(hover:none)").matches ? ".pfo-inhalt" : "input").focus({ preventScroll: true });
 }
 const aussuchen = nimmt => new Promise(ok => { beiZu = null; auf({ nimmt, fertig: x => { beiZu = null; fenster.el.hidden = true; ok(x); } }); beiZu = () => ok(null); });
-const waehlen = () => aussuchen("bild"), waehleFilm = () => aussuchen("film");
+/* o.blatt: fürs Arbeitsblatt, dort wird der Film ein QR-Code */
+const waehlen = o => aussuchen(o?.blatt ? "qr" : "bild"), waehleFilm = () => aussuchen("film");
 
 /* ---------- Auf der Themenseite ---------- */
 let platz = null;
@@ -302,8 +287,8 @@ addEventListener("hashchange", () => { if (platz && !platz.el.isConnected) { pla
 
 /* Suche der Mediathek: Wortanfänge, im Titel auch mitten im Wort, in allen Filmen */
 const treffer = q => { const w = norm(q).split(/\s+/).filter(Boolean); return alle.filter(f => { const t = norm(f.t), x = " " + norm([f.t, f.b, ...f.w].join(" ")).replace(/[^a-z0-9ß]+/g, " "); return w.every(y => x.includes(" " + y) || y.length > 3 && t.includes(y)); }); };
-window.Mediathek.anmelden({ id: "filme", mehr: { id: "filme", text: "Anderes Standbild aussuchen" },
-  fotos: async () => { const l = await daten(); return { gruppen: [...new Set(l.map(f => f.b))].map(b => [b, b]), bilder: l.map(f => ({ titel: f.t, kopf: f.t, kurz: "", g: [f.b], auch: f.w.join(" "), klein: poster(f), gross: poster(f), fremd: () => alsFremd(f) })) }; },
+window.Mediathek.anmelden({ id: "filme", mehr: { id: "filme", text: "Filme ansehen und aussuchen" },
+  fotos: async () => { const l = await daten(); return { gruppen: [...new Set(l.map(f => f.b))].map(b => [b, b]), bilder: l.map(f => ({ titel: f.t, kopf: f.t, kurz: "", g: [f.b], auch: f.w.join(" "), klein: poster(f), gross: poster(f), film: dauer(f.s), fremd: () => alsFremd(f) })) }; },
    name: "Filme", titel: "Filme", ic: IC.film, da: thema => thema in THEMEN,
   karten: async (thema, q) => { await daten(); return (q ? treffer(q) : vonThema(thema)).map(f => ({ titel: f.t, bild: poster(f), film: dauer(f.s), art: "Film", o: { film: f.id }, fremd: () => alsFremd(f) })); },
   einbau: (el, thema) => einbau(el, thema), zeige: (el, o, thema, f) => f.zeige(o.film), still: () => platz?.pause() });

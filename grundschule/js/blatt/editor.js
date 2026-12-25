@@ -420,6 +420,11 @@ function zuFrei(b) {
       const iw = +b.bmm > 0 ? Math.min(st.w, +b.bmm) : st.w * Math.min(100, b.breite || 60) / 100, ix = st.x + (b.align === "links" ? 0 : b.align === "rechts" ? st.w - iw : (st.w - iw) / 2);
       b.frei = { seite: p.orig ?? p.nr, x: Math.round(ix * 100) / 100, y: Math.round(st.y * 100) / 100 }; b.fw = Math.round(iw * 10) / 10; b.breite = 100; b.bmm = 0;
       delete b.bf; delete b.pos; delete b.sk; delete b.nz; b.br = "1";
+    } else if (b.typ === "qr") {
+      if (+b.sk > 0) b.groesse = Math.round((b.groesse || 28) * b.sk);
+      const w = AB.qrMass(b).w, ix = st.x + (b.align === "mitte" ? (st.w - w) / 2 : b.align === "rechts" ? st.w - w : 0);
+      b.frei = { seite: p.orig ?? p.nr, x: Math.round(ix * 100) / 100, y: Math.round(st.y * 100) / 100 };
+      delete b.bf; delete b.pos; delete b.sk; delete b.nz; b.br = "1";
     } else b.frei = { seite: p.orig ?? p.nr, x: st.x, y: st.y };
     return st;
   }
@@ -686,9 +691,9 @@ function auswahlFelder() {
   if (def.stufen) vorne.push({ t: "stufe" });
   if (hatBeispiel(b)) vorne.push({ t: "an", k: "bsp", l: "Erstes als Beispiel ausfüllen" });
   if (AB.formatNeuer?.(b)) vorne.unshift({ t: "knopf", a: "fmtNeu", l: "Auf neue Fassung aktualisieren" });
-  const hinten = def.umbruch || def.druckvorlage ? [] : [{ t: "breite" }];
+  const hinten = def.umbruch || def.druckvorlage || b.typ === "qr" && b.frei ? [] : [{ t: "breite" }];
   if (def.anw !== undefined && (def.anw !== "" || b.anw)) hinten.push({ t: "anw" });
-  if (b.typ === "bild" && !b.frei) hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
+  if ((b.typ === "bild" || b.typ === "qr") && !b.frei) hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (b.frei) hinten.push({ t: "knopf", a: "ablauf", l: "Zurück in den Ablauf" });
   if (AB.lesehilfeVon?.(doc, {}) && !def.druckvorlage) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   hinten.push(...quellenFelder(b));
@@ -2734,7 +2739,7 @@ function zeichne() {
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""} ${st.frei ? "frei" : ""}" data-id="${esc(st.b.id)}" data-typ="${esc(st.b.typ)}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
         ${!st.umbruch && !geteilt ? zonenHtml(st) : ""}
         ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
-        ${st.b.id === wahl && !st.umbruch && !geteilt ? (st.frei ? (st.b.typ === "bild" ? ["ol", "or", "ul", "ur"].map(e => `<span class="ab-rand ab-reck ${e}" data-rand="${e[1]}"${e[0] === "o" ? " data-oben" : ""}></span>`).join("") : `<span class="ab-rand links" data-rand="l"></span><span class="ab-rand rechts" data-rand="r"></span>`) : def?.druckvorlage ? "" : griffe(st.b)) : ""}
+        ${st.b.id === wahl && !st.umbruch && !geteilt ? (st.frei ? (st.b.typ === "bild" || st.b.typ === "qr" ? ["ol", "or", "ul", "ur"].map(e => `<span class="ab-rand ab-reck ${e}" data-rand="${e[1]}"${e[0] === "o" ? " data-oben" : ""}></span>`).join("") : `<span class="ab-rand links" data-rand="l"></span><span class="ab-rand rechts" data-rand="r"></span>`) : def?.druckvorlage ? "" : griffe(st.b)) : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && !st.off ? `<span class="ab-oben" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
@@ -2913,7 +2918,11 @@ function randZiehen(ev, id, seite, oben) {
   if (b.frei) {
     const st = L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id); if (!st) return;
     const l0 = st.x, r0 = st.x + st.w, bild = b.typ === "bild", unten0 = st.y + (b.fw || st.w) * (b.ratio || .75); merken(); document.body.classList.add("ab-zieht-breite");
+    const g0 = b.typ === "qr" ? AB.qrMass(b).g : 0, mitteX = l0 + (st.r.nw || st.w) / 2, px0 = (ev.clientX - sr.left) / mm;
     const mvF = m => { const x = (m.clientX - sr.left) / mm;
+      if (g0) {   // QR-Code: der Code wird größer oder kleiner, die Mitte bleibt stehen
+        b.groesse = Math.round(Math.max(15, Math.min(70, g0 + 2 * (seite === "r" ? x - px0 : px0 - x)))); b.frei = { seite: b.frei.seite, x: Math.round((mitteX - AB.qrMass(b).w / 2) * 100) / 100, y: b.frei.y }; planeRender(); return;
+      }
       if (seite === "r") b.fw = Math.round(Math.max(bild ? 8 : 15, Math.min(bild ? 999 : P.W - l0 - 3, x - l0)) * 10) / 10;
       else { const nx = Math.max(bild ? -20 : 0, Math.min(r0 - (bild ? 8 : 15), x)); b.fw = Math.round((r0 - nx) * 10) / 10; b.frei = { ...b.frei, x: Math.round(nx * 100) / 100 }; }
       if (bild && oben) b.frei = { ...b.frei, y: Math.round(Math.max(0, unten0 - b.fw * (b.ratio || .75)) * 100) / 100 };   // obere Ecke: die Unterkante bleibt stehen
@@ -3072,26 +3081,26 @@ function textFreiZiehen(ev, id, klick) {
       : { left: r.left - mr.left + m.scrollLeft + "px", top: r.top - mr.top + m.scrollTop + wert * k + "px", width: r.width + "px" });
     m.appendChild(l); linien.push(l);
   };
-  const istBild = b.typ === "bild";
-  let gx = istBild ? (sx - bsR.left) / k - 1.5 : Math.min((sx - bsR.left) / k, 12), gy = (sy - bsR.top) / k - (istBild ? 1.5 : 0);
+  const istBild = b.typ === "bild", istQr = b.typ === "qr", wieBild = istBild || istQr;   // überall anfassbar, auch zur Mitte einrastend
+  let gx = wieBild ? (sx - bsR.left) / k - 1.5 : Math.min((sx - bsR.left) / k, 12), gy = (sy - bsR.top) / k - (wieBild ? 1.5 : 0);
   const bewegen = m => {
     if (!aktiv) {
       if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6) return;
       if (lang && !gehalten) { clearTimeout(lt); return; }
       aktiv = true; merken(); inlineZu(); document.body.classList.add("ab-zieht");
       const st0 = stVon();
-      if (!b.frei && st0 && istBild) { zuFrei(b); gx -= b.frei.x - st0.x; }
+      if (!b.frei && st0 && wieBild) { zuFrei(b); gx -= b.frei.x - st0.x; }
       else if (!b.frei && st0) b.frei = { seite: L.seiten.find(p => p.stuecke.includes(st0))?.nr || 0, x: st0.x, y: st0.y };
       if (wahl !== id) { wahl = id; wahlFrei = null; zeigeEig(); }
     }
     m.preventDefault();
     const sEl = document.elementsFromPoint(m.clientX, m.clientY).map(x => x.closest?.(".ab-seite")).find(Boolean); if (!sEl) return;
     const p = L.seiten[+sEl.dataset.seite]; if (!p || p.lhTeil) return;
-    const r = sEl.getBoundingClientRect(), st = stVon(), w = istBild ? b.fw || st?.w || 40 : st?.w || 40, h = istBild && b.fw ? b.fw * (b.ratio || .75) : st?.h || 8, RAST = 9 / k;
+    const r = sEl.getBoundingClientRect(), st = stVon(), w = istBild ? b.fw || st?.w || 40 : istQr ? AB.qrMass(b).w : st?.w || 40, h = istBild && b.fw ? b.fw * (b.ratio || .75) : st?.h || 8, RAST = 9 / k;
     let x = (m.clientX - r.left) / k - gx, y = (m.clientY - r.top) / k - gy;
     // Rastpunkte: Seitenrand und Kanten der Aufgaben; über einer Aufgabe im Abstand der Aufgabenstellung, darunter im Bausteinabstand
     const Lp = seiteL(p), x0 = Lp.m + (p.dx || 0), y0 = Lp.m + (p.dy || 0) + (p.nr === 0 && L.kopf.h ? L.kopf.h + 5 : 0);
-    const xs = [[x0, x0], [x0 + Lp.cw - w, x0 + Lp.cw], ...(istBild ? [[x0 + (Lp.cw - w) / 2, x0 + Lp.cw / 2]] : [])], ys = [[y0, y0]];
+    const xs = [[x0, x0], [x0 + Lp.cw - w, x0 + Lp.cw], ...(wieBild ? [[x0 + (Lp.cw - w) / 2, x0 + Lp.cw / 2]] : [])], ys = [[y0, y0]];
     for (const s of p.stuecke) {
       if (s.frei || s.umbruch || !s.h || s.b.id === id) continue;
       xs.push([s.x, s.x], [s.x + s.w - w, s.x + s.w]);
@@ -5206,7 +5215,7 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "bgHoch") { const r = await bildHochladen(); if (r) { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; def?.nachBild?.(d, +bt.dataset.i); geaendert(true); } }
     else if (a === "bgGalerie") galerie(r => { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; def?.nachBild?.(d, +bt.dataset.i); geaendert(true); });
     else if (a === "bgWeg") { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = null; geaendert(true); }
-    else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });
+    else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); }, false, d);
     else if (a === "blattWeg") { if (await blaetterLoeschen([doc.id])) location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; }
     else if (a === "freiMachen") { merken(); zuFrei(d); geaendert(true); }
     else if (a === "ablauf") {
@@ -5328,7 +5337,17 @@ function bildHochladen() {
     inp.click();
   });
 }
-function galerie(fertig, mitHochladen) {
+/* Film ausgesucht: fertiger Video-QR-Code, frei auf der Seite. statt: Baustein „Bild“, der noch leer ist, dann kommt der Code an dessen Stelle */
+function videoQr(video, statt) {
+  const b = AB.videoQr(video), leer = statt?.typ === "bild" && !statt.src && !statt.fest && doc.bs.includes(statt) ? statt : null;
+  const st = leer && L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === leer.id && !s.off), sEl = $$(".ab-seite").find(x => x.getBoundingClientRect().bottom > innerHeight * .5);
+  merken(); if (leer) doc.bs = doc.bs.filter(x => x !== leer);
+  if (st) b.frei = { seite: st.sp.orig ?? st.sp.nr, x: Math.round((st.x + (st.w - AB.qrMass(b).w) / 2) * 100) / 100, y: Math.round(st.y * 100) / 100, auto: true };
+  else AB.freierPlatz(doc, b, sEl ? +sEl.dataset.seite : undefined);
+  doc.bs.push(b); wahl = b.id; wahlFrei = null; geaendert(true); zeigeEig(); meldung("Video-QR-Code eingefügt, frei verschiebbar");
+  requestAnimationFrame(() => requestAnimationFrame(() => $(`.ab-bs[data-id="${esc(b.id)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" })));
+}
+function galerie(fertig, mitHochladen, statt) {
   /* eigene (hochgeladene) Bilder aus allen gespeicherten Blättern */
   const eigene = () => {
     const out = [], gesehen = new Set();
@@ -5342,9 +5361,10 @@ function galerie(fertig, mitHochladen) {
     return out;
   };
   Bildbrowser.oeffnen({
-    eigene,
+    blatt: true, eigene,
     hochladen: mitHochladen ? bildHochladen : null,
     fremd: async f => {
+      if (f.video) { videoQr(f.video, statt); return; }
       meldung("Das Bild wird geholt …");
       try { const { src, ratio, bq } = await Fremdbild.alsBild(f); fertig({ src, ratio, bq }); } catch { meldung("Das Bild ließ sich nicht laden"); }
     },
@@ -5607,7 +5627,7 @@ function binden() {
     // leere Bildfläche antippen: Fenster zum Hochladen oder Auswählen (Ziehen bleibt Ziehen)
     const bwEl = e.button === 0 && document.elementsFromPoint(e.clientX, e.clientY).find(x => x.hasAttribute?.("data-bildwahl"));
     const bwB = bwEl && doc.bs.find(x => x.id === e.target.closest(".ab-bs")?.dataset.id);
-    if (bwB) { if (wahl !== bwB.id) { wahl = bwB.id; wahlFrei = null; zeichne(); zeigeEig(); } const sx = e.clientX, sy = e.clientY, up = u => { document.removeEventListener("pointerup", up, true); if (Math.hypot(u.clientX - sx, u.clientY - sy) < 8) setTimeout(() => galerie(r => { merken(); Object.assign(bwB, r); geaendert(true); }, true), 0); }; document.addEventListener("pointerup", up, true); e.preventDefault(); return; }
+    if (bwB) { if (wahl !== bwB.id) { wahl = bwB.id; wahlFrei = null; zeichne(); zeigeEig(); } const sx = e.clientX, sy = e.clientY, up = u => { document.removeEventListener("pointerup", up, true); if (Math.hypot(u.clientX - sx, u.clientY - sy) < 8) setTimeout(() => galerie(r => { merken(); Object.assign(bwB, r); geaendert(true); }, true, bwB), 0); }; document.addEventListener("pointerup", up, true); e.preventDefault(); return; }
     const bs = e.target.closest(".ab-bs");
     if (bs) {
       const id = bs.dataset.id, zEl = e.target.closest(".ab-zone"), zi = zEl ? +zEl.dataset.zi : -1, pt = { x: e.clientX, y: e.clientY };
@@ -5644,7 +5664,7 @@ function binden() {
         if (zi >= 0) zoneOeffnen(id, zi, pt);
       };
       const bb = doc.bs.find(x => x.id === id);
-      if ((bb?.typ === "text" || bb?.typ === "bild") && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand") && (tn() || e.pointerType !== "touch")) textFreiZiehen(e, id, klick);
+      if ((bb?.typ === "text" || bb?.typ === "bild" || bb?.typ === "qr") && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand") && (tn() || e.pointerType !== "touch")) textFreiZiehen(e, id, klick);
       else if (B[bb?.typ]?.lasso && !finger(e) && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand, .ab-zone.weg")) rahmenZiehen(e, klick);
       else ziehStart(e, { id, klick });
       return;

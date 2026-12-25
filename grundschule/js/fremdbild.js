@@ -1,7 +1,8 @@
 /* Bilder aus fremden Sammlungen (Pflanzenfotos usw.) aufs Arbeitsblatt und an die Tafel bringen, immer eingebettet und mit Quelle.
    Eine Sammlung beschreibt ein Bild als
-     f = { id: feste Adresse des Bilds, titel, bq: { a: "netz", w: Urheber, l: Lizenz, u: Adresse }, hole: async () => Blob, gross?: true, breite?: Prozent, ton?: { src: https-Adresse, bq } }
-   (bq wie in plan/BILDQUELLEN.md; gross = volle Blattbreite, z. B. für Karten; ton = Aufnahme dazu, an der Tafel mit Abspielknopf) und ruft damit auf:
+     f = { id: feste Adresse des Bilds, titel, bq: { a: "netz", w: Urheber, l: Lizenz, u: Adresse }, hole: async () => Blob, gross?: true, breite?: Prozent, ton?: { src: https-Adresse, bq }, video?: { id, titel } }
+   (bq wie in plan/BILDQUELLEN.md; gross = volle Blattbreite, z. B. für Karten; ton = Aufnahme dazu, an der Tafel mit Abspielknopf;
+    video = Film: aufs Arbeitsblatt kommt statt des Bilds ein fertiger Video-QR-Code, frei auf der Seite, siehe AB.videoQr) und ruft damit auf:
      Fremdbild.aufsBlatt(f)   legt es als Baustein „Bild“ auf das aktuelle Arbeitsblatt
      Fremdbild.istDrauf(f)    liegt es dort schon?
      Fremdbild.anDieTafel(f)  öffnet das Tafeltool mit dem Bild
@@ -31,8 +32,9 @@ async function alsBild(f, max = BLATT) {
 
 /* ---------- Arbeitsblatt ---------- */
 const drauf = new Map();   // Bild → Baustein, der daraus entstanden ist
-const istDrauf = f => drauf.has(f.id) && !!window.ABSpeicher?.aktuell()?.bs.some(x => x.id === drauf.get(f.id));
+const istDrauf = f => f.video ? !!window.ABSpeicher?.aktuell()?.bs.some(x => x.typ === "qr" && String(x.url || "").endsWith("/f/#" + f.video.id)) : drauf.has(f.id) && !!window.ABSpeicher?.aktuell()?.bs.some(x => x.id === drauf.get(f.id));
 async function aufsBlatt(f) {
+  if (f.video) { await window.Portal.blattKern(); const doc = ABSpeicher.aktuell(), b = AB.videoQr(f.video); AB.freierPlatz(doc, b); doc.bs.push(b); ABSpeicher.speichere(doc); window.Portal.zaehler(); return; }
   const [{ src, ratio, bq }] = await Promise.all([alsBild(f), window.Portal.blattKern()]);
   const doc = ABSpeicher.aktuell(), neu = AB.vorschlagBaustein({ typ: "bild", d: { src, ratio, bq, breite: f.breite || (f.gross ? 100 : ratio > 1 ? 45 : 70) } });
   doc.bs.push(neu); ABSpeicher.speichere(doc); window.Portal.zaehler(); drauf.set(f.id, neu.id);

@@ -4,7 +4,7 @@
 
    Bildbrowser.oeffnen({ waehlen(bild), hochladen?: async () => bild|null, eigene?: [{src, titel}], fremd?: (f) => … })  – als Fenster (Arbeitsblatt)
    Bildbrowser.einbetten(element, { vorschau: true })                                                   – als Seite (Galerie)
-   bild = { src, titel }; fremd schaltet die Datenbanken dazu (js/bilddatenbanken.js): eigener Ordner und gemeinsame Suche, f wie in js/fremdbild.js
+   bild = { src, titel }; blatt: true = fürs Arbeitsblatt, Filme kommen dort als QR-Code; fremd schaltet die Datenbanken dazu (js/bilddatenbanken.js): eigener Ordner und gemeinsame Suche, f wie in js/fremdbild.js
    nur: id = zeigt allein diesen Ordner mit eigenen Fotos (js/meinefotos.js), beiZu() = geschlossen, ohne etwas zu wählen */
 window.Bildbrowser = (() => {
 "use strict";
@@ -140,7 +140,7 @@ function baueBrowser(wurzel, opt) {
 
   /* ---------- Inhalt rechts ---------- */
   const bildchen = b => b.fremd ? `<img src="${esc(b.klein)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${b.ganz ? "" : ' class="foto"'}>` : `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy" decoding="async">`;
-  const kachel = (b, i, voll) => `<figure class="bb-bild" data-i="${i}" tabindex="-1"><div class="bb-rahmen">${bildchen(b)}${b.warnung ? `<small class="bb-warnung">${esc(b.warnung)}</small>` : ""}</div>${b.k?.eigen ? `<figcaption><b>${esc(b.titel)}</b>${esc(b.kurz)}</figcaption>` : (t => t && (voll || t !== b.ug) ? `<figcaption>${esc(t)}</figcaption>` : "")(b.fremd && !voll ? b.kurz : b.titel)}<button class="bb-lupe" data-lupe="${i}" data-tip="Vorschau" aria-label="Vorschau">${IC.lupe}</button></figure>`;
+  const kachel = (b, i, voll) => `<figure class="bb-bild" data-i="${i}" tabindex="-1"><div class="bb-rahmen">${bildchen(b)}${b.warnung ? `<small class="bb-warnung">${esc(b.warnung)}</small>` : ""}${b.film ? `<small class="bb-film">${opt.blatt ? "QR-Code zum Film" : "Film"} · ${esc(b.film)}</small>` : ""}</div>${b.k?.eigen ? `<figcaption><b>${esc(b.titel)}</b>${esc(b.kurz)}</figcaption>` : (t => t && (voll || t !== b.ug) ? `<figcaption>${esc(t)}</figcaption>` : "")(b.fremd && !voll ? b.kurz : b.titel)}<button class="bb-lupe" data-lupe="${i}" data-tip="Vorschau" aria-label="Vorschau">${IC.lupe}</button></figure>`;
   const ordnerKachel = k => {
     const tb = k.virtuell ? k.bilder.slice(0, 4) : titelbilder(k);
     return `<button class="bb-ordner" data-k="${k.id}"><span class="bb-mosaik n${tb.length}">${tb.map(bildchen).join("")}</span><span class="bb-o-name">${esc(k.name)}</span><span class="bb-o-n">${k.n} ${k.eigen ? k.n === 1 ? "Foto" : "Fotos" : k.n === 1 ? "Bild" : "Bilder"}</span></button>`;
@@ -291,7 +291,7 @@ function baueBrowser(wurzel, opt) {
       <button class="bb-v-pfeil l" data-v="-1" aria-label="Vorheriges"${i ? "" : " disabled"}>${IC.links}</button>
       <figure><img src="${esc(b.fremd ? b.gross : b.src)}" alt=""${b.fremd ? ' referrerpolicy="no-referrer"' : ""}><figcaption><b>${esc(b.titel || "")}</b>${b.warnung ? ` <small class="bb-warnung">${esc(b.warnung)}</small>` : ""}${pfad.length ? `<span>${pfad.map(x => `<a data-k="${x.id}">${esc(x.name)}</a>`).join(" › ")}${b.ug && b.ug !== b.titel ? ` › ${esc(b.ug)}` : ""}</span>` : ""}${quelle ? `<span>Quelle: ${esc(quelle)}</span>` : ""}</figcaption></figure>
       <button class="bb-v-pfeil r" data-v="1" aria-label="Nächstes"${i < z.liste.length - 1 ? "" : " disabled"}>${IC.pfeil}</button>
-      <div class="bb-v-knoepfe">${opt.waehlen ? `<button class="knopf haupt" data-v="nehmen">Einfügen</button>` : ""}${b.k?.link && opt.vorschau ? `<a class="knopf" href="${esc(b.k.link)}">${esc(b.k.name)} öffnen</a>` : ""}<button class="bb-kn" data-v="zu" data-tip="Schließen" aria-label="Schließen">${IC.zu}</button></div>
+      <div class="bb-v-knoepfe">${opt.waehlen ? `<button class="knopf haupt" data-v="nehmen">${b.film && opt.blatt ? "QR-Code zum Film einfügen" : "Einfügen"}</button>` : ""}${b.k?.link && opt.vorschau ? `<a class="knopf" href="${esc(b.k.link)}">${esc(b.k.name)} öffnen</a>` : ""}<button class="bb-kn" data-v="zu" data-tip="Schließen" aria-label="Schließen">${IC.zu}</button></div>
     </div>`;
     vor.hidden = false;
   }
@@ -307,9 +307,9 @@ function baueBrowser(wurzel, opt) {
     if (v) { const a = v.dataset.v; if (a === "zu") vorschauZu(); else if (a === "nehmen") nehmen(z.vorschauI); else { const n = z.vorschauI + +a; if (z.liste[n]) vorschau(n); } return; }
     if (t === vor) { vorschauZu(); return; }
     const fr = t.closest("[data-fremd]");
-    if (fr) { const s = fremd.find(x => x.id === fr.dataset.fremd); opt.schliessen(); s.waehlen().then(f => f && opt.fremd(f)); return; }
+    if (fr) { const s = fremd.find(x => x.id === fr.dataset.fremd); opt.schliessen(); s.waehlen({ blatt: opt.blatt }).then(f => f && opt.fremd(f)); return; }
     const mehr = t.closest("[data-mehr]");
-    if (mehr) { const k = knotenVon(mehr.dataset.mehr); opt.schliessen(); k.mehr.waehlen().then(f => f && opt.fremd(f)); return; }
+    if (mehr) { const k = knotenVon(mehr.dataset.mehr); opt.schliessen(); k.mehr.waehlen({ blatt: opt.blatt }).then(f => f && opt.fremd(f)); return; }
     if (t.closest("[data-sieb-weg]")) { z.sieb = {}; zeichneInhalt(); return; }
     if (t.closest(".bb-trennen")) { const k = knotenVon(z.wahl); if (await k.trennen()) { opt.schliessen(); } return; }
     const fi = t.closest("[data-filter]");
