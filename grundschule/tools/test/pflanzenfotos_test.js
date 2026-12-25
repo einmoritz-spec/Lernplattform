@@ -22,7 +22,7 @@ const ANTWORT = {
     await c.route(SERVER + "/**", r => {
       const u = new URL(r.request().url()), kopf = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "Authorization" };
       if (r.request().method() === "OPTIONS") return r.fulfill({ status: 204, headers: kopf });
-      if (u.pathname.endsWith("/pflanzenfotos/bild")) { const a = u.searchParams.get("u"); anfragen.push(a); return a.includes("gCrocussativus") ? r.fulfill({ status: 502, headers: kopf }) : r.fulfill({ headers: kopf, contentType: "image/png", body: BILD }); }
+      if (/\/(pflanzenfotos|plantnet)\/bild$/.test(u.pathname)) { const a = u.searchParams.get("u"); anfragen.push(a); return a.includes("gCrocussativus") ? r.fulfill({ status: 502, headers: kopf }) : r.fulfill({ headers: kopf, contentType: "image/png", body: BILD }); }
       if (!u.pathname.endsWith("/pflanzenfotos")) return r.fulfill({ status: 404, headers: kopf });
       const q = u.searchParams.get("q"), s = +u.searchParams.get("seite"); anfragen.push(q);
       if (q === "Eranthis") return r.fulfill({ status: 502, headers: kopf, json: { fehler: "x" } });
@@ -118,6 +118,7 @@ const ANTWORT = {
     pruefe("Übersicht zeigt 12 Bäume, dann alle", await p.locator(EIN + ".pfo-k").count() === 12); await p.click(EIN + "[data-alle]"); await p.waitForFunction(() => document.querySelectorAll(".pfo.ein .pfo-k").length > 20);
     await p.click(EIN + '[data-teil="rinde"]'); await p.waitForSelector(EIN + '[data-teil="rinde"].an'); pruefe("Teil Rinde: nur Bäume mit Rindenfoto", await p.locator(EIN + ".pfo-k").count() === d.rinde);
     await p.click(EIN + ".pfo-k"); await p.waitForSelector(EIN + ".pfo-was b"); pruefe("Großansicht beginnt beim gewählten Teil, Fotos je Teil sortiert", /Rinde/.test(await p.textContent(EIN + ".pfo-was b")) && await p.locator(EIN + ".pfo-gruppen h4").count() > 2);
+    await p.click(EIN + ".pfo-haupt"); await p.waitForSelector(EIN + ".pfo-drauf"); pruefe("Pl@ntNet-Rinde kommt über den Worker aufs Blatt, mit Quelle", anfragen.some(x => x.startsWith("https://bs.plantnet.org/image/o/")) && await p.evaluate(() => /CC BY-SA, identify\.plantnet\.org/.test(AB.bq.text(ABSpeicher.aktuell().bs.at(-1).bq))));
     await p.keyboard.press("Escape"); pruefe("Zurück bleibt bei Rinde", await p.isVisible(EIN + '[data-teil="rinde"].an'));
     await p.click(EIN + '[data-teil="frucht"]'); await p.waitForSelector(EIN + '[data-teil="frucht"].an'); await p.click(EIN + '.pfo-plus[data-nimm="0"]'); await p.waitForSelector(EIN + ".pfo-plus.an");
     pruefe("aus der Übersicht kommt das gezeigte Foto aufs Blatt", await p.evaluate(async () => { const a = (await (await fetch("daten/arten/pflanzen.json")).json()).arten[0], f = a.fotos.find(x => x.t === "frucht"); return ABSpeicher.aktuell().bs.at(-1).bq.u.endsWith(f.b || f.o); }));

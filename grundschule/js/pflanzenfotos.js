@@ -9,7 +9,7 @@
    Bäume, Sträucher, Obst und Gemüse sind fest ausgesucht und nach Teilen sortiert (Blatt, Blüte, Frucht, Rinde …): daten/arten/pflanzen.json,
      { arten: [{ name, latein, auch?, g: [Sorten], teile?: { frucht: "Zapfen" }, fotos: [{ t: Teil, was?, … }] }] }, je Foto entweder
      b, k = Botanikus (Pfade unter fileadmin/, groß und klein) oder id, w, l, o = iNaturalist (Urheber, Lizenz, Seite des Originals)
-     oder p, w, l, o = Pl@ntNet. „was“ sagt, was zu sehen ist, wenn der Name des Teils nicht reicht. Ohne Freischaltung bleiben die freien Fotos.
+     oder p, w, l, o = Pl@ntNet (vor allem Rinde; kommt wie Botanikus über den Worker aufs Blatt, weil die Seite das Auslesen nicht erlaubt). „was“ sagt, was zu sehen ist, wenn der Name des Teils nicht reicht. Ohne Freischaltung bleiben die Fotos von iNaturalist.
    Vorschläge: „Anzeige=Suchwort“ oder „Anzeige=#Sorte“, „#Sorte/Teil“ öffnet gleich diesen Teil; die Suchworte sind am 25.12.2026 geprüft, jedes liefert Treffer. */
 window.Pflanzenfotos = (() => {
 "use strict";
@@ -133,10 +133,10 @@ function feste() {
 }
 function festeArt(a, alles) {
   const teile = { ...SONST, ...SORTEN[a.g[0]].teile, ...a.teile };
-  return { name: [a.name, a.auch].filter(Boolean).join(", "), latein: a.latein, familie: "", g: a.g, fest: true, beiBotanikus: a.fotos.some(f => f.b), bilder: a.fotos.filter(f => f.w || alles).map(f => {
+  return { name: [a.name, a.auch].filter(Boolean).join(", "), latein: a.latein, familie: "", g: a.g, fest: true, beiBotanikus: a.fotos.some(f => f.b), bilder: a.fotos.filter(f => f.id || alles).map(f => {
     const x = { t: f.t, teil: teile[f.t], was: f.was || teile[f.t], w: f.w, l: f.l, o: f.o };
     if (f.b) return { ...x, klein: BOTANIKUS + (f.k || f.b), gross: BOTANIKUS + f.b };
-    if (f.p) return { ...x, klein: PLANTNET + "m/" + f.p, gross: PLANTNET + "o/" + f.p, original: PLANTNET + "o/" + f.p, ort: "Pl@ntNet" };
+    if (f.p) return { ...x, klein: PLANTNET + "m/" + f.p, gross: PLANTNET + "o/" + f.p, original: PLANTNET + "o/" + f.p, weg: "plantnet/bild", ort: "Pl@ntNet" };
     const u = g => INAT + f.id.replace(".", "/" + g + ".");
     return { ...x, klein: u("medium"), gross: u("large"), original: u("original"), ort: "iNaturalist" };
   }) };
@@ -153,7 +153,7 @@ async function festeSuche(q) {
 const titel = (t, b) => namen(t).haupt + (b.was && !(b.was === b.teil && /^(frucht|ganz)$/.test(b.t)) ? ": " + b.was : "");
 const alsFremd = (t, b) => b.w ? {
   id: b.original, titel: titel(t, b), bq: { a: "netz", w: b.w, l: b.l, u: b.o },
-  hole: async () => { const r = await fetch(b.original, { signal: AbortSignal.timeout?.(30000) }); if (!r.ok) throw new Error(r.status); return r.blob(); },
+  hole: async () => { const r = b.weg ? await window.Hefte.holen("grundschule/" + b.weg + "?" + new URLSearchParams({ u: b.original })) : await fetch(b.original, { signal: AbortSignal.timeout?.(30000) }); if (!r.ok) throw new Error(r.status); return r.blob(); },
 } : ({
   id: b.gross, titel: titel(t, b), bq: { a: "netz", w: "Uwe Lochstampfer", l: "", u: b.gross },
   hole: async () => { const r = await window.Hefte.holen("grundschule/pflanzenfotos/bild?" + new URLSearchParams({ u: b.gross })); if (!r.ok) throw new Error("fehler"); return r.blob(); },
