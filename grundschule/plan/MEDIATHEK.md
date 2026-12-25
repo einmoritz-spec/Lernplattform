@@ -42,6 +42,7 @@ Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im T
 - `einbau` und `zeige` bekommen mehr Werte übergeben, als manche Funktion erwartet. Eigene Zusatzwerte deshalb ausdrücklich weiterreichen: `einbau: (el, thema) => einbau(el, thema)`.
 - Eine eigene Suche (`.pfo-suche` in `.pfo-kopf`) wird ausgeblendet und vom gemeinsamen Suchfeld bedient. Solange die Liste lädt, ist `.pfo-inhalt` leer oder enthält `.lade`. Ohne eigene Suche zeigt die Mediathek die Treffer aus `karten(thema, q, t)`.
 - `karten` liefert ohne `q` die Auswahl zum Thema und mit `q` die Treffer. Fehler dürfen fliegen, dann fehlt nur diese Sammlung.
+- `film: "1:23"` an einer Karte zeigt Abspielzeichen und Länge (`js/filme.js`).
 - `fremd` ist das Bild für `js/fremdbild.js` (`FREMDBILDER.md`), sonst fehlt der Knopf fürs Arbeitsblatt.
 
 ## Tierspuren
