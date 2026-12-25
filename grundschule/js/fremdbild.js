@@ -73,17 +73,20 @@ function nachweis(q) {
 /* ---------- Symbole „Tafel“ und „Blatt“ oben rechts auf den Bildern ---------- */
 /* knoepfe(name, { tafel, blatt, an, text }) → HTML für <span class="bild-kn">. tafel und blatt sind die Attribute, an denen die Sammlung den Klick erkennt, leer = kein Knopf;
    an = liegt schon auf dem Blatt, text = anderer Hinweis als „Aufs Arbeitsblatt“. Aussehen: css/pflanzenfotos.css */
-const zeichen = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`, IC_BLATT = zeichen('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/>'), IC_HAKEN = zeichen('<path d="m5 12 5 5 9-10"/>');
 const sicher = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-/* Jedes Zeichen doppelt: unten breit und dunkel als Kontur, darauf weiß. So ist es ohne Kästchen auf jedem Bild zu sehen */
-const mitRand = ic => ic.replace(/^(<svg[^>]*>)(.*)(<\/svg>)$/s, '$1<g class="rand">$2</g><g>$2</g>$3');
+/* Filter für die Farbe der Zeichen (css/pflanzenfotos.css): Safari und Firefox können SVG-Filter hier nicht und nehmen die einfache Fassung */
+if (navigator.userAgentData || /Chrome\//.test(navigator.userAgent)) {
+  document.documentElement.classList.add("bk-ganz");
+  const setze = () => document.body.insertAdjacentHTML("beforeend", '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="bk-deckend" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x="0" y="0" width="44" height="44"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 255 0" x="22" y="22" width="1" height="1"/><feTile x="0" y="0" width="44" height="44"/></filter></svg>');
+  document.body ? setze() : addEventListener("DOMContentLoaded", setze);
+}
 const DRAUF = "Auf dem Arbeitsblatt";
 function knoepfe(name, { tafel, blatt, an, text = "Aufs Arbeitsblatt" }) {
-  const k = (attr, tip, ic, kl = "") => `<button type="button" class="pfo-plus${kl}" ${attr} data-tip="${tip}" aria-label="${sicher(name ? name + ": " : "")}${tip}">${mitRand(ic)}</button>`;
-  return (tafel ? k(tafel, "An die Tafel", window.TafelBild.IC) : "") + (blatt ? k(blatt, an ? DRAUF : text, an ? IC_HAKEN : IC_BLATT, an ? " an" : "") : "");
+  const k = (attr, tip, ic, kl = "") => `<button type="button" class="pfo-plus${kl}" ${attr} data-tip="${tip}" aria-label="${sicher(name ? name + ": " : "")}${tip}"><i class="${ic}"></i></button>`;
+  return (tafel ? k(tafel, "An die Tafel", "z-tafel") : "") + (blatt ? k(blatt, an ? DRAUF : text, an ? "z-haken" : "z-blatt", an ? " an" : "") : "");
 }
 /* Knopf auf „liegt auf dem Blatt“ stellen */
-function knopfDrauf(k) { if (!k) return; k.setAttribute("aria-label", k.getAttribute("aria-label").replace(k.dataset.tip, DRAUF)); k.dataset.tip = DRAUF; k.classList.add("an"); k.innerHTML = mitRand(IC_HAKEN); }
+function knopfDrauf(k) { if (!k) return; k.setAttribute("aria-label", k.getAttribute("aria-label").replace(k.dataset.tip, DRAUF)); k.dataset.tip = DRAUF; k.classList.add("an"); k.firstElementChild.className = "z-haken"; }
 /* Knopf sperren, solange tun() läuft; bei einem Fehler bleibt er nutzbar */
 async function knopfTut(k, tun) {
   const aktiv = document.activeElement === k; k.disabled = true; k.classList.add("laeuft");
