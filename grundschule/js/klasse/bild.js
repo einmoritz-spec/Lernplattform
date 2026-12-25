@@ -62,7 +62,7 @@
         </div></div>`;
       const img = $(".kw-bi-rahmen img", el);
       img.onload = () => { nat = [img.naturalWidth || 800, img.naturalHeight || 600]; passen(); };
-      img.onerror = () => { $(".kw-bi-rahmen", el).innerHTML = `<div class="kw-leer"><b>Das Bild ist nicht mehr da.</b></div>`; };
+      img.onerror = () => { if (img.isConnected) $(".kw-bi-rahmen", el).innerHTML = `<div class="kw-leer"><b>Das Bild ist nicht mehr da.</b></div>`; };
       img.src = await TB().url(e.src);
       $(".kw-dock", el).onclick = ev => {
         const t = ev.target.closest("[data-t]")?.dataset.t;
