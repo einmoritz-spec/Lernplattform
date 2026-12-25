@@ -4,8 +4,9 @@
      fotos: async () => ({ gruppen: [[id, Name]], bilder: [Bild], hinweis? })   alle fest ausgesuchten Bilder
      live: async q => [Bild]                                                    freiwillig: Treffer aus dem Netz, nur bei der Suche
      mehr: { id, text }                                                         freiwillig: Knopf im Ordner, öffnet das Fenster der Sammlung (id wie bei Fremdbild.anmelden)
+     eigen: true                                                                freiwillig: steht als eigener Ordner neben den „Datenbanken“ (Meine Fotos, js/meinefotos.js)
      Bild = { titel, kopf: Überschrift („Reh“), kurz: Unterschrift darunter („Abdruck“), g: [Gruppen], auch: weitere Suchwörter, klein, gross, fremd: () => Bild für js/fremdbild.js },
-            freiwillig: ganz (nicht beschneiden), warnung („giftig“), app (Pfad, wenn dasselbe Bild auch in der App liegt)
+            freiwillig: src (feste Adresse ohne Zugang, sonst klein), f: { Filter: Wert oder [Werte] } zu sieb, ganz (nicht beschneiden), warnung („giftig“), app (Pfad, wenn dasselbe Bild auch in der App liegt)
    Beschreibung: plan/MEDIATHEK.md */
 window.Bilddatenbanken = (() => {
 "use strict";
@@ -40,22 +41,26 @@ function knoten(id, name, eltern, bilder, dazu) {
   return k;
 }
 const offen = s => s.mehr && window.Fremdbild.sammlungen().find(x => x.id === s.mehr.id);
-async function laden() {
-  const l = (await Promise.all(quellen().filter(s => s.fotos).map(async s => { try { return [s, await s.fotos()]; } catch (e) { console.warn(s.id, e); return null; } }))).filter(x => x?.[1].bilder.length);
+async function laden(nur) {   // nur: id eines einzelnen Ordners
+  const l = (await Promise.all(quellen().filter(s => s.fotos && (!nur || nur === "db-" + s.id)).map(async s => { try { return [s, await s.fotos()]; } catch (e) { console.warn(s.id, e); return null; } }))).filter(x => x?.[1].bilder.length);
   if (!l.length) return null;
   const oben = knoten("db", "Datenbanken", null, [], { icon: IC });
   for (const [s, d] of l) {
-    const k = knoten("db-" + s.id, s.name, oben, d.bilder, { hinweis: d.hinweis, mehr: offen(s) && { text: s.mehr.text, waehlen: offen(s).waehlen } });
-    d.bilder.forEach(b => { b.k = k; b.ug = b.kopf; b.src = b.klein; });
+    const k = knoten("db-" + s.id, s.name, oben, d.bilder, { hinweis: d.hinweis, ...(s.eigen ? { eigen: true, icon: s.ic, sieb: d.sieb, trennen: s.trennen } : {}), mehr: offen(s) && { text: s.mehr.text, waehlen: offen(s).waehlen } });
+    d.bilder.forEach(b => { b.k = k; b.ug = b.kopf; b.src ||= b.klein; });
     k.kinder = (d.gruppen || []).map(([id, name]) => knoten(k.id + "-" + id, name, k, d.bilder.filter(b => b.g?.includes(id)), { hinweis: d.hinweis })).filter(x => x.n);
     oben.kinder.push(k);
   }
+  /* eigene Fotos: kein Unterordner, dafür Filter (sieb: [{ id, name, sort }]) */
+  oben.eigene = oben.kinder.filter(k => k.eigen);
+  oben.eigene.forEach(k => { k.eltern = null; k.pfad = [k]; k.kinder = []; });
+  oben.kinder = oben.kinder.filter(k => !k.eigen);
   oben.n = oben.kinder.reduce((n, k) => n + k.n, 0); oben.vorne = oben.kinder.slice(0, 4).map(k => k.vorne[0]);
   return oben;
 }
 
 /* ---------- Suche ---------- */
-const suche = (oben, text) => { const q = worte(text); return !oben || !q.length ? [] : ordnen(oben.kinder.flatMap(k => k.bilder).filter(b => passt(b, q)), q); };
+const suche = (oben, text) => { const q = worte(text); return !oben || !q.length ? [] : ordnen([...oben.eigene, ...oben.kinder].flatMap(k => k.bilder).filter(b => passt(b, q)), q); };
 /* Treffer aus dem Netz: melde(liste) nach jeder Sammlung, die antwortet */
 function live(text, melde) {
   const q = worte(text); if (q.join("").length < 3 || navigator.onLine === false) return Promise.resolve();
@@ -65,6 +70,6 @@ function live(text, melde) {
   }));
 }
 /* fremde Sammlungen, die nur ein eigenes Fenster haben */
-const rest = () => { const mit = new Set(quellen().filter(s => s.fotos).map(s => s.mehr?.id)); return window.Fremdbild.sammlungen().filter(s => !mit.has(s.id)); };
+const rest = () => { const mit = new Set(quellen().filter(s => s.fotos).map(s => s.mehr?.id)); return window.Fremdbild.sammlungen().filter(s => !mit.has(s.id) && !s.drin?.()); };
 return { laden, suche, live, sortiere: (l, text) => ordnen(l, worte(text)), rest, IC };
 })();

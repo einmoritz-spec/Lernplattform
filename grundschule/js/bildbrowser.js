@@ -4,7 +4,8 @@
 
    Bildbrowser.oeffnen({ waehlen(bild), hochladen?: async () => bild|null, eigene?: [{src, titel}], fremd?: (f) => … })  – als Fenster (Arbeitsblatt)
    Bildbrowser.einbetten(element, { vorschau: true })                                                   – als Seite (Galerie)
-   bild = { src, titel }; fremd schaltet die Datenbanken dazu (js/bilddatenbanken.js): eigener Ordner und gemeinsame Suche, f wie in js/fremdbild.js */
+   bild = { src, titel }; fremd schaltet die Datenbanken dazu (js/bilddatenbanken.js): eigener Ordner und gemeinsame Suche, f wie in js/fremdbild.js
+   nur: id = zeigt allein diesen Ordner mit eigenen Fotos (js/meinefotos.js), beiZu() = geschlossen, ohne etwas zu wählen */
 window.Bildbrowser = (() => {
 "use strict";
 const $ = (s, r = document) => r.querySelector(s);
@@ -67,15 +68,15 @@ const merkeZuletzt = b => { if (!b?.src || b.src.startsWith("data:")) return; ls
 
 /* ---------- Oberfläche ---------- */
 function baueBrowser(wurzel, opt) {
-  const z = { d: null, db: null, dbNach: new Map(), dbId: new Map(), wahl: null, q: "", filter: "alles", live: null, offen: new Set(), gr: ls.get("groesse", 1), leiste: ls.get("leiste", true), liste: [], vorschauI: -1 };
-  const DB = opt.fremd ? window.Bilddatenbanken : null, fremd = DB?.rest() || [];
+  const z = { d: null, db: null, dbNach: new Map(), dbId: new Map(), wahl: opt.nur || null, q: "", filter: "alles", sieb: {}, live: null, offen: new Set(), gr: ls.get("groesse", 1), leiste: ls.get("leiste", true), liste: [], vorschauI: -1 };
+  const DB = opt.fremd ? window.Bilddatenbanken : null; if (opt.nur) z.leiste = false;
   wurzel.classList.add("bb");
   wurzel.innerHTML = `
     <aside class="bb-leiste"><div class="bb-baum"></div></aside>
     <button class="bb-ausklapp" data-tip="Ordner einblenden" aria-label="Ordner einblenden">${IC.pfeil}</button>
     <section class="bb-haupt">
       <div class="bb-kopf">
-        <label class="bb-suche">${IC.suche}<input type="search" placeholder="Bilder suchen" autocomplete="off" spellcheck="false"></label>
+        <label class="bb-suche">${IC.suche}<input type="search" placeholder="${opt.nur ? "Meine Fotos durchsuchen" : "Bilder suchen"}" autocomplete="off" spellcheck="false"></label>
         <div class="bb-knoepfe">
           <button class="bb-kn" data-a="kleiner" data-tip="Kleiner" aria-label="Kleiner">${IC.klein}</button>
           <button class="bb-kn" data-a="groesser" data-tip="Größer" aria-label="Größer">${IC.gross}</button>
@@ -83,8 +84,9 @@ function baueBrowser(wurzel, opt) {
           ${opt.schliessen ? `<button class="bb-kn" data-a="zu" data-tip="Schließen" aria-label="Schließen">${IC.zu}</button>` : ""}
         </div>
       </div>
-      ${fremd.length ? `<div class="bb-fremd"><span>Mehr Bilder</span>${fremd.map(s => `<button type="button" data-fremd="${esc(s.id)}">${s.ic}${esc(s.name)}</button>`).join("")}</div>` : ""}
+      <div class="bb-fremd" hidden></div>
       <div class="bb-filter" role="group" aria-label="Treffer eingrenzen" hidden></div>
+      <div class="bb-sieb" role="group" aria-label="Meine Fotos filtern" hidden></div>
       <div class="bb-zeilen"></div>
       <div class="bb-inhalt" tabindex="-1"><div class="bb-laden">Bilder werden geladen …</div></div>
     </section>
@@ -92,7 +94,10 @@ function baueBrowser(wurzel, opt) {
   const inhalt = $(".bb-inhalt", wurzel), baum = $(".bb-baum", wurzel), inp = $(".bb-suche input", wurzel), zeilen = $(".bb-zeilen", wurzel), filter = $(".bb-filter", wurzel), vor = $(".bb-vorschau", wurzel);
   const setzeGroesse = () => { wurzel.style.setProperty("--bb-gr", GROESSEN[z.gr] + "px"); $('[data-a="kleiner"]', wurzel).disabled = z.gr === 0; $('[data-a="groesser"]', wurzel).disabled = z.gr === GROESSEN.length - 1; };
   const setzeLeiste = () => wurzel.classList.toggle("ohne-leiste", !z.leiste);
-  setzeGroesse(); setzeLeiste();
+  setzeGroesse(); setzeLeiste(); wurzel.classList.toggle("bb-nur", !!opt.nur);
+  let fremd = [];
+  const setzeFremd = () => { const el = $(".bb-fremd", wurzel); fremd = opt.nur ? [] : DB?.rest() || []; el.hidden = !fremd.length; el.innerHTML = fremd.length ? `<span>Mehr Bilder</span>${fremd.map(s => `<button type="button" data-fremd="${esc(s.id)}">${s.ic}${esc(s.name)}</button>`).join("")}` : ""; };
+  setzeFremd();
 
   /* virtuelle Ordner: Zuletzt verwendet, Eigene Bilder */
   const virtuell = () => {
@@ -107,7 +112,8 @@ function baueBrowser(wurzel, opt) {
   let virt = [];
   const knotenVon = id => virt.find(x => x.id === id) || z.dbNach.get(id) || z.d?.nachId[id];
   /* die Datenbanken gleich hinter „Themen“ */
-  const oberste = () => { const l = [...z.d.oben]; if (z.db) l.splice(1, 0, z.db); return [...virt, ...l]; };
+  const eigene = () => z.db?.eigene || [];
+  const oberste = () => { if (opt.nur) return eigene().filter(k => k.id === opt.nur); const l = [...z.d.oben]; if (z.db) l.splice(1, 0, z.db); return [...virt, ...eigene(), ...l]; };
 
   /* ---------- Baum links ---------- */
   function zeichneBaum() {
@@ -134,10 +140,10 @@ function baueBrowser(wurzel, opt) {
 
   /* ---------- Inhalt rechts ---------- */
   const bildchen = b => b.fremd ? `<img src="${esc(b.klein)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${b.ganz ? "" : ' class="foto"'}>` : `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy" decoding="async">`;
-  const kachel = (b, i, voll) => `<figure class="bb-bild" data-i="${i}" tabindex="-1"><div class="bb-rahmen">${bildchen(b)}${b.warnung ? `<small class="bb-warnung">${esc(b.warnung)}</small>` : ""}</div>${(t => t && (voll || t !== b.ug) ? `<figcaption>${esc(t)}</figcaption>` : "")(b.fremd && !voll ? b.kurz : b.titel)}<button class="bb-lupe" data-lupe="${i}" data-tip="Vorschau" aria-label="Vorschau">${IC.lupe}</button></figure>`;
+  const kachel = (b, i, voll) => `<figure class="bb-bild" data-i="${i}" tabindex="-1"><div class="bb-rahmen">${bildchen(b)}${b.warnung ? `<small class="bb-warnung">${esc(b.warnung)}</small>` : ""}</div>${b.k?.eigen ? `<figcaption><b>${esc(b.titel)}</b>${esc(b.kurz)}</figcaption>` : (t => t && (voll || t !== b.ug) ? `<figcaption>${esc(t)}</figcaption>` : "")(b.fremd && !voll ? b.kurz : b.titel)}<button class="bb-lupe" data-lupe="${i}" data-tip="Vorschau" aria-label="Vorschau">${IC.lupe}</button></figure>`;
   const ordnerKachel = k => {
     const tb = k.virtuell ? k.bilder.slice(0, 4) : titelbilder(k);
-    return `<button class="bb-ordner" data-k="${k.id}"><span class="bb-mosaik n${tb.length}">${tb.map(bildchen).join("")}</span><span class="bb-o-name">${esc(k.name)}</span><span class="bb-o-n">${k.n} ${k.n === 1 ? "Bild" : "Bilder"}</span></button>`;
+    return `<button class="bb-ordner" data-k="${k.id}"><span class="bb-mosaik n${tb.length}">${tb.map(bildchen).join("")}</span><span class="bb-o-name">${esc(k.name)}</span><span class="bb-o-n">${k.n} ${k.eigen ? k.n === 1 ? "Foto" : "Fotos" : k.n === 1 ? "Bild" : "Bilder"}</span></button>`;
   };
   let stapel = [], beobachter = null;
   /* rendert die Bildliste in Häppchen (große Ordner / Suchergebnisse) */
@@ -150,7 +156,7 @@ function baueBrowser(wurzel, opt) {
     const html = [];
     const mehr = () => {
       let n = 0; const teile = [];
-      while (pos < stapel.length && n < 240) { const s = stapel[pos++]; teile.push(`${s.key ? `<h4 class="bb-ug">${s.key}</h4>` : ""}<div class="bb-raster">${s.items.map(i => kachel(liste[i], i, s.key === AUSWAHL)).join("")}</div>${s.key === AUSWAHL ? danach : ""}`); n += s.items.length; }
+      while (pos < stapel.length && n < 240) { const s = stapel[pos++]; teile.push(`${s.key ? `<h4 class="bb-ug">${s.key}</h4>` : ""}<div class="bb-raster">${s.items.map(i => kachel(liste[i], i, s.key === AUSWAHL || s.key === MEINE)).join("")}</div>${(typeof danach === "object" ? danach[s.key] : s.key === AUSWAHL && danach) || ""}`); n += s.items.length; }
       return teile.join("");
     };
     html.push(mehr());
@@ -160,14 +166,15 @@ function baueBrowser(wurzel, opt) {
   }
   function nachladen(weiter) {
     beobachter?.disconnect(); $(".bb-sentinel", inhalt)?.remove();
-    const sentinel = document.createElement("div"); sentinel.className = "bb-sentinel"; inhalt.appendChild(sentinel);
+    const sentinel = document.createElement("div"); sentinel.className = "bb-sentinel"; const ende = $(".bb-trennen", inhalt); ende ? ende.before(sentinel) : inhalt.appendChild(sentinel);
     beobachter = new IntersectionObserver(e => { if (!e[0].isIntersecting) return; const h = weiter(); if (!h) { beobachter.disconnect(); sentinel.remove(); return; } sentinel.insertAdjacentHTML("beforebegin", h); }, { root: inhalt, rootMargin: "600px" });
     beobachter.observe(sentinel);
   }
   /* ---------- Suche in den Datenbanken ---------- */
-  const AUSWAHL = "Aus den Datenbanken";
+  const AUSWAHL = "Aus den Datenbanken", MEINE = "Meine Fotos";
   const jeArt = l => { const m = new Map(); for (const b of l) { const s = b.k.id + "|" + b.kopf; m.has(s) ? m.get(s).push(b) : m.set(s, [b]); } return [...m.values()].flat(); };
   const dbTreffer = () => { const l = z.db ? DB.suche(z.db, z.q) : [], da = new Set(l.map(b => b.gross)); const neu = (z.live?.q === z.q ? z.live.l : []).filter(b => !da.has(b.gross) && da.add(b.gross)); return neu.length ? DB.sortiere([...l, ...neu], z.q) : l; };
+  const istMeins = b => !!b.k?.eigen, fremde = () => dbTreffer().filter(b => !istMeins(b)), meine = () => dbTreffer().filter(istMeins);
   const sucht = () => z.live?.q === z.q && z.live.laeuft;
   let anhaengen = null;
   /* Treffer aus dem Netz kommen nach: oben neu zeichnen, solange niemand scrollt oder mit den Pfeiltasten unterwegs ist, sonst nur die Zahlen */
@@ -181,28 +188,47 @@ function baueBrowser(wurzel, opt) {
   let liveUhr = 0;
   function nachgeliefert(q, l) {
     if (!wurzel.isConnected || z.live?.q !== q) return;
-    const vorher = new Set(dbTreffer()); z.live.l.push(...l); const neu = dbTreffer().filter(b => !vorher.has(b));
+    const vorher = new Set(fremde()); z.live.l.push(...l); const neu = fremde().filter(b => !vorher.has(b));
     if (z.q !== q) return;
     zeichneFilter();
     if (z.filter === "db" && anhaengen && vorher.size) { if (neu.length) anhaengen(jeArt(neu)); return; }
-    if (z.filter === "app" || (!neu.length && !$(".bb-sucht", inhalt)) || inhalt.scrollTop > 40 || !vor.hidden || inhalt.contains(document.activeElement) && document.activeElement !== inhalt) return;
+    if (z.filter === "app" || z.filter === "meine" || (!neu.length && !$(".bb-sucht", inhalt)) || inhalt.scrollTop > 40 || !vor.hidden || inhalt.contains(document.activeElement) && document.activeElement !== inhalt) return;
     zeichneInhalt();
   }
   let zahlApp = 0;
+  const plattform = q => { const gesehen = new Set(); return z.d.bilder.filter(b => q.every(w => b.such.includes(w)) && !gesehen.has(b.src) && gesehen.add(b.src)); };
   function zeichneFilter() {
-    const an = !!DB && !!norm(z.q).trim(); filter.hidden = !an; if (!an) return;
-    const n = dbTreffer().length, knopf = (id, name, zahl) => `<button type="button" data-filter="${id}" aria-pressed="${z.filter === id}">${name}${zahl == null ? "" : ` <i>${zahl}</i>`}</button>`;
-    filter.innerHTML = knopf("alles", "Alles") + knopf("app", "Plattform", zahlApp) + knopf("db", "Datenbanken", n) + (sucht() ? `<span class="bb-warte" role="status" aria-label="Weitere Bilder werden gesucht"></span>` : "");
+    const an = !!DB && !!norm(z.q).trim(); filter.hidden = !an || !!opt.nur; if (filter.hidden) return;
+    const n = fremde().length, knopf = (id, name, zahl) => `<button type="button" data-filter="${id}" aria-pressed="${z.filter === id}">${name}${zahl == null ? "" : ` <i>${zahl}</i>`}</button>`;
+    filter.innerHTML = knopf("alles", "Alles") + knopf("app", "Plattform", zahlApp) + knopf("db", "Datenbanken", n) + (eigene().length ? knopf("meine", MEINE, meine().length) : "") + (sucht() ? `<span class="bb-warte" role="status" aria-label="Weitere Bilder werden gesucht"></span>` : "");
+  }
+  /* Filter für eigene Fotos: im Ordner und in der Suche, wenn nur sie gezeigt werden. Hinter jeder Möglichkeit steht, wie viele Fotos sie mit den übrigen Filtern bringt */
+  const siebOrdner = () => norm(z.q).trim() ? z.filter === "meine" && eigene()[0] : eigene().find(k => k.id === z.wahl);
+  const werte = (b, id) => [].concat(b.f?.[id] ?? []), gesiebt = (l, ohne) => l.filter(b => Object.entries(z.sieb).every(([id, w]) => !w || id === ohne || werte(b, id).includes(w)));
+  function zeichneSieb(l) {
+    const el = $(".bb-sieb", wurzel), k = l?.length && siebOrdner(), an = document.activeElement?.dataset?.sieb; el.hidden = !k; if (!k) { el.innerHTML = ""; return; }
+    const feld = s => {
+      const n = new Map(); for (const b of gesiebt(l, s.id)) for (const w of werte(b, s.id)) n.set(w, (n.get(w) || 0) + 1);
+      const wahl = z.sieb[s.id] || ""; if (wahl && !n.has(wahl)) n.set(wahl, 0);
+      if (!n.size) return "";
+      return `<label class="${wahl ? "an" : ""}"><select data-sieb="${s.id}" aria-label="${esc(s.name)}"><option value="">${esc(s.name)}</option>${[...n].sort((a, b) => s.sort(a[0], b[0])).map(([w, x]) => `<option value="${esc(w)}"${w === wahl ? " selected" : ""}>${esc(w)} (${x})</option>`).join("")}</select>${IC.pfeil}</label>`;
+    };
+    el.innerHTML = k.sieb.map(feld).join("") + (Object.values(z.sieb).some(Boolean) ? `<button type="button" data-sieb-weg>Zurücksetzen</button>` : "");
+    if (an) $(`[data-sieb="${an}"]`, el)?.focus();
   }
   function zeichneInhalt() {
-    beobachter?.disconnect(); anhaengen = null;
+    beobachter?.disconnect(); anhaengen = null; let siebListe = null;
     const q = norm(z.q).split(/\s+/).filter(Boolean);
     let html = "", weiter = null;
     if (!q.length) filter.hidden = true;
-    if (q.length) {
+    if (q.length && z.filter === "meine") {
+      zahlApp = plattform(q).length; if (!opt.nur) sucheLive(); zeichneFilter();
+      const l = siebListe = meine(), r = bilderRaster(jeArt(gesiebt(l)), false); weiter = r.weiter;
+      html = r.html || `<p class="bb-leer">Keine eigenen Fotos zu „${esc(z.q)}“${gesiebt(l).length < l.length ? " mit diesen Filtern" : ""}.</p>`;
+    } else if (q.length) {
       sucheLive();
-      const db = dbTreffer(), gesehen = new Set(), auchApp = new Set(db.map(b => b.app).filter(Boolean));   // Weltraumbilder liegen auch in der App
-      const treffer = z.d.bilder.filter(b => q.every(w => b.such.includes(w)) && !gesehen.has(b.src) && gesehen.add(b.src));
+      const db = fremde(), mein = meine(), auchApp = new Set(db.map(b => b.app).filter(Boolean));   // Weltraumbilder liegen auch in der App
+      const treffer = plattform(q);
       const ordner = z.d.knoten.filter(k => k.kinder.length + k.bilder.length && q.every(w => norm(k.name).includes(w) || k.such.includes(w)) && q.some(w => norm(k.name).includes(w))).slice(0, 12);
       const ord = [...new Map(ordner.map(k => [k.id, k])).values()];
       treffer.sort((a, b) => a.k.pfad[0].sort - b.k.pfad[0].sort);
@@ -212,40 +238,45 @@ function baueBrowser(wurzel, opt) {
       if (z.filter === "db") treffer.length = ord.length = 0;
       if (z.filter === "app") db.length = 0; else ord.unshift(...dbOrd);
       const wo = b => (b.fremd ? [b.k.pfad.at(-1), { name: b.kopf }] : b.k.pfad).map(x => esc(x.name)).join(" <i>›</i> ");
-      if (!treffer.length && !ord.length && !db.length) html = sucht() && z.filter !== "app" ? `<p class="bb-leer bb-sucht">Bilder werden gesucht …</p>` : `<p class="bb-leer">Keine Bilder zu „${esc(z.q)}“${{ app: " auf der Plattform", db: " in den Datenbanken" }[z.filter] || ""}.</p>`;
+      if (z.filter !== "alles") mein.length = 0;
+      if (!treffer.length && !ord.length && !db.length && !mein.length) html = sucht() && z.filter !== "app" ? `<p class="bb-leer bb-sucht">Bilder werden gesucht …</p>` : `<p class="bb-leer">Keine Bilder zu „${esc(z.q)}“${{ app: " auf der Plattform", db: " in den Datenbanken" }[z.filter] || ""}.</p>`;
       else if (z.filter === "db") {
         if (ord.length) html += `<h4 class="bb-ug">Ordner</h4><div class="bb-ordner-raster">${ord.map(ordnerKachel).join("")}</div>`;
         const r = bilderRaster(jeArt(db), true, wo); html += r.html; weiter = r.weiter;
         anhaengen = l => { r.dazu(l); nachladen(r.weiter); };
       } else {
-        /* zwei Reihen aus den Datenbanken, dann die Bilder der Plattform */
-        const zwei = Math.max(6, 2 * Math.floor((inhalt.clientWidth - 24) / (GROESSEN[z.gr] + 12))), wahl = db.slice(0, db.length <= zwei + 2 ? zwei + 2 : zwei);
+        /* je zwei Reihen eigene Fotos und aus den Datenbanken, dann die Bilder der Plattform */
+        const zwei = Math.max(6, 2 * Math.floor((inhalt.clientWidth - 24) / (GROESSEN[z.gr] + 12))), vorn = l => l.slice(0, l.length <= zwei + 2 ? zwei + 2 : zwei), wahl = vorn(db), eig = vorn(mein);
         const rest = db.length > wahl.length ? `<button type="button" class="knopf bb-alle" data-filter="db">Alle ${db.length} aus den Datenbanken zeigen</button>` : "", ordner = ord.length ? `<h4 class="bb-ug">Ordner</h4><div class="bb-ordner-raster">${ord.slice(0, 12).map(ordnerKachel).join("")}</div>` : "";
-        const r = bilderRaster([...wahl, ...treffer], true, b => b.fremd ? AUSWAHL : wo(b), rest + ordner);
-        html = (wahl.length ? "" : ordner) + r.html; weiter = r.weiter;
+        const alleMeine = mein.length > eig.length ? `<button type="button" class="knopf bb-alle" data-filter="meine">Alle ${mein.length} eigenen Fotos zeigen</button>` : "";
+        const r = bilderRaster([...eig, ...wahl, ...treffer], true, b => istMeins(b) ? MEINE : b.fremd ? AUSWAHL : wo(b), { [MEINE]: alleMeine + (wahl.length ? "" : ordner), [AUSWAHL]: rest + ordner });
+        html = (wahl.length || eig.length ? "" : ordner) + r.html; weiter = r.weiter;
       }
+    } else if (opt.nur && !eigene().length) {
+      html = `<p class="bb-leer">Deine Foto-Website ist gerade nicht erreichbar.</p>`; z.liste = [];
     } else if (!z.wahl) {
       html = `<div class="bb-ordner-raster gross">${oberste().map(ordnerKachel).join("")}</div>`;
       z.liste = [];
     } else {
-      const k = knotenVon(z.wahl);
+      const k = knotenVon(z.wahl), bilder = k.sieb ? gesiebt(siebListe = k.bilder) : k.bilder;
       if (k.link && opt.vorschau) html += `<a class="bb-link" href="${esc(k.link)}">${esc(k.name)} öffnen ${IC.pfeil}</a>`;
       if (k.hinweis) html += `<p class="bb-hinweis">${esc(k.hinweis)}</p>`;
       if (k.mehr?.text) html += `<button type="button" class="knopf bb-mehr" data-mehr="${k.id}">${IC.suche}${esc(k.mehr.text)}</button>`;
       if (k.kinder.length) html += `<div class="bb-ordner-raster">${k.kinder.map(ordnerKachel).join("")}</div>`;
       if (k.bilder.length) {
-        const r = bilderRaster(k.bilder, k.bilder.some(b => b.ug), b => esc(b.ug));
-        html += r.html; weiter = r.weiter;
+        const r = bilderRaster(bilder, !k.eigen && bilder.some(b => b.ug), b => esc(b.ug));
+        html += r.html || `<p class="bb-leer">Kein Foto passt zu diesen Filtern.</p>`; weiter = r.weiter;
+        if (k.trennen) html += `<button type="button" class="bb-trennen">Verbindung zur Foto-Website trennen</button>`;
       } else if (!k.kinder.length) html += `<p class="bb-leer">Hier sind keine Bilder.</p>`;
       if (!k.bilder.length) z.liste = [];
     }
-    inhalt.innerHTML = html; inhalt.scrollTop = 0;
+    inhalt.innerHTML = html; inhalt.scrollTop = 0; zeichneSieb(siebListe);
     if (weiter) nachladen(weiter);
   }
   function alles() { zeichneBaum(); zeichneZeilen(); zeichneInhalt(); }
   function waehleOrdner(id, aufklappen = true) {
     const k = knotenVon(id); if (!k) return;
-    z.wahl = id; z.q = ""; z.filter = "alles"; inp.value = "";
+    z.wahl = id; z.q = ""; z.filter = "alles"; z.sieb = {}; inp.value = "";
     /* nur der Weg zum gewählten Ordner bleibt aufgeklappt */
     if (aufklappen) { z.offen = new Set(k.pfad.filter(x => x.kinder.length).map(x => x.id)); ls.set("offen", [...z.offen]); }
     alles();
@@ -266,7 +297,7 @@ function baueBrowser(wurzel, opt) {
   }
   const vorschauZu = () => { vor.hidden = true; vor.innerHTML = ""; const f = inhalt.querySelector(`[data-i="${z.vorschauI}"]`); f?.focus({ preventScroll: true }); z.vorschauI = -1; };
   const nehmen = i => { const b = z.liste[i]; if (!b) return; if (!opt.waehlen) { vorschau(i); return; }
-    if (b.fremd) { const f = b.fremd(); if (z.dbId.has(f.id)) merkeZuletzt(b); opt.schliessen(); opt.fremd(f); return; }
+    if (b.fremd) { const f = b.fremd(); if (z.dbId.has(f.id)) merkeZuletzt(b); opt.schliessen(true); opt.fremd(f); return; }
     merkeZuletzt(b); opt.waehlen({ src: b.src, titel: b.titel, ...(b.bq ? { bq: b.bq } : {}) }); };
 
   /* ---------- Ereignisse ---------- */
@@ -279,6 +310,8 @@ function baueBrowser(wurzel, opt) {
     if (fr) { const s = fremd.find(x => x.id === fr.dataset.fremd); opt.schliessen(); s.waehlen().then(f => f && opt.fremd(f)); return; }
     const mehr = t.closest("[data-mehr]");
     if (mehr) { const k = knotenVon(mehr.dataset.mehr); opt.schliessen(); k.mehr.waehlen().then(f => f && opt.fremd(f)); return; }
+    if (t.closest("[data-sieb-weg]")) { z.sieb = {}; zeichneInhalt(); return; }
+    if (t.closest(".bb-trennen")) { const k = knotenVon(z.wahl); if (await k.trennen()) { opt.schliessen(); } return; }
     const fi = t.closest("[data-filter]");
     if (fi) { z.filter = fi.dataset.filter; zeichneInhalt(); return; }
     const kn = t.closest("[data-a]");
@@ -306,8 +339,9 @@ function baueBrowser(wurzel, opt) {
     const fig = t.closest(".bb-bild");
     if (fig) nehmen(+fig.dataset.i);
   });
+  wurzel.addEventListener("change", e => { const s = e.target.closest?.("[data-sieb]"); if (s) { z.sieb[s.dataset.sieb] = s.value; zeichneInhalt(); } });
   let suchUhr = 0;
-  inp.addEventListener("input", () => { clearTimeout(suchUhr); suchUhr = setTimeout(() => { z.q = inp.value; if (!z.q.trim()) z.filter = "alles"; zeichneInhalt(); }, 120); });
+  inp.addEventListener("input", () => { clearTimeout(suchUhr); suchUhr = setTimeout(() => { const neu = !z.q.trim(); z.q = inp.value; if (!z.q.trim()) z.filter = "alles"; else if (neu && eigene().some(k => k.id === z.wahl)) z.filter = "meine"; zeichneInhalt(); }, 120); });
   /* Wikimedia bremst bei vielen Bildern auf einmal und nennt 10 Sekunden Wartezeit: danach genau einmal neu versuchen */
   inhalt.addEventListener("error", e => {
     const i = e.target, r = i.closest?.(".bb-rahmen"); if (!r || !i.matches("img")) return;
@@ -343,8 +377,8 @@ function baueBrowser(wurzel, opt) {
     const akt = document.activeElement;
     const imRaster = akt && inhalt.contains(akt) && akt.matches(".bb-bild, .bb-ordner");
     if (e.key === "Escape") {
-      if (z.q) { z.q = ""; inp.value = ""; zeichneInhalt(); return true; }
-      if (z.wahl) { const k = knotenVon(z.wahl); z.wahl = k.eltern?.id || null; alles(); return true; }
+      if (z.q) { z.q = ""; z.filter = "alles"; inp.value = ""; zeichneInhalt(); return true; }
+      if (z.wahl && !opt.nur) { const k = knotenVon(z.wahl); z.wahl = k.eltern?.id || null; alles(); return true; }
       if (opt.schliessen) { opt.schliessen(); return true; }
       return false;
     }
@@ -361,15 +395,15 @@ function baueBrowser(wurzel, opt) {
   }
 
   /* Datenbanken dazu; kommen sie zu spät, wird nur neu gezeichnet, wenn dabei nichts verrutscht */
-  const dbDa = DB ? DB.laden().catch(() => null).then(db => {
-    if (!db) return;
-    const rein = k => { k.such = norm(k.name); z.dbNach.set(k.id, k); k.kinder.forEach(rein); }; rein(db);
-    db.kinder.forEach(k => k.bilder.forEach(b => z.dbId.set(b.fremd().id, b)));
+  const dbDa = DB ? DB.laden(opt.nur).catch(() => null).then(db => {
+    setzeFremd(); if (!db) return;
+    const rein = k => { k.such = norm(k.name); z.dbNach.set(k.id, k); k.kinder.forEach(rein); }; rein(db); db.eigene.forEach(rein);
+    [...db.eigene, ...db.kinder].forEach(k => k.bilder.forEach(b => z.dbId.set(b.fremd().id, b)));
     z.db = db; if (!z.d || !wurzel.isConnected) return;
     virt = virtuell(); zeichneBaum(); zeichneZeilen(); if ((!z.wahl || z.q) && inhalt.scrollTop < 40 && vor.hidden) zeichneInhalt();
   }) : null;
-  Promise.all([daten(), dbDa && Promise.race([dbDa, new Promise(ok => setTimeout(ok, 700))])]).then(([d]) => {
-    z.d = d; virt = virtuell(); z.q = inp.value;
+  Promise.all([daten(), dbDa && Promise.race([dbDa, new Promise(ok => setTimeout(ok, opt.nur ? 30000 : 700))])]).then(([d]) => {
+    z.d = d; virt = virtuell(); z.q = inp.value; if (opt.nur && z.q) z.filter = "meine";
     if (z.wahl && !knotenVon(z.wahl)) z.wahl = null;
     alles();
     if (opt.fokus && !matchMedia("(hover:none)").matches) inp.focus();
@@ -383,8 +417,8 @@ function oeffnen(opt) {
   const ov = document.createElement("div"); ov.className = "overlay bb-fenster";
   ov.innerHTML = `<div class="bb-box"></div>`;
   document.body.appendChild(ov);
-  const zu = () => { ov.remove(); document.removeEventListener("keydown", tk, true); };
-  const b = baueBrowser($(".bb-box", ov), { ...opt, fokus: true, schliessen: zu, waehlen: (r, hochgeladen) => { zu(); opt.waehlen(r, hochgeladen); } });
+  const zu = gewaehlt => { ov.remove(); document.removeEventListener("keydown", tk, true); if (gewaehlt !== true) opt.beiZu?.(); };
+  const b = baueBrowser($(".bb-box", ov), { ...opt, fokus: true, schliessen: zu, waehlen: (r, hochgeladen) => { zu(true); opt.waehlen(r, hochgeladen); } });
   const tk = e => { if (b.taste(e)) { e.preventDefault(); e.stopImmediatePropagation(); } else if (e.key !== "Tab" && !e.key.startsWith("F")) e.stopImmediatePropagation(); };
   document.addEventListener("keydown", tk, true);
   ov.addEventListener("pointerdown", e => { if (e.target === ov) zu(); });

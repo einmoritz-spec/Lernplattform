@@ -6,7 +6,7 @@ Wunsch von Moritz (24.12.2026): Jedes fremde Bild auf einem Blatt bringt seine Q
 - Eine Zeile im unteren Seitenrand: „Bilder: Lehnert u. a. 2016, S. 29 · M. Muster, CC BY 4.0, wikimedia.org“. Jede Seite nennt nur ihre Bilder, gleiche Quellen einmal, Seiten desselben Buchs zusammen.
 - Die Zeile nimmt nie Platz vom Inhalt. Neben der Seitenzahl bleibt Platz frei.
 - Ausschneidekarten tragen die Quelle in der Karte. Im Word-Export steht sie in der Fußzeile.
-- Eigene Zeichnungen und „Selbst gemacht“ zeigen nichts.
+- Eigene Zeichnungen, „Selbst gemacht“ und Fotos aus „Meine Fotos“ zeigen nichts.
 
 ## Wo die Quelle gespeichert ist
 | Bild | Ort |
