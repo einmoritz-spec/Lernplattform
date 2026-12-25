@@ -1,26 +1,18 @@
-/* Mediathek (js/mediathek.js): ein Bereich für alles auf der Themenseite, mit nachgestellten Fotos, Tönen, Klexikon-Artikeln und einer erfundenen Sammlung „Spuren“, ohne Netz.
+/* Mediathek (js/mediathek.js): ein Bereich für alles auf der Themenseite, mit nachgestellten Fotos, Tönen und Klexikon-Artikeln, ohne Netz.
    Vorher im Repo-Ordner: python3 -m http.server 8765 – dann: node grundschule/tools/test/mediathek_test.js */
 const { chromium } = require("playwright");
-const fs = require("fs"), path = require("path");
 const BASIS = process.env.BASIS || "http://localhost:8765/grundschule/";
 let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHLER") + " " + was); if (!ok) fehler++; };
 const BILD = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==", "base64");
 const n = 8000 * 5, TON = Buffer.alloc(44 + n, 128); TON.write("RIFF", 0); TON.writeUInt32LE(36 + n, 4); TON.write("WAVEfmt ", 8); TON.writeUInt32LE(16, 16); TON.writeUInt16LE(1, 20); TON.writeUInt16LE(1, 22);
 TON.writeUInt32LE(8000, 24); TON.writeUInt32LE(8000, 28); TON.writeUInt16LE(1, 32); TON.writeUInt16LE(8, 34); TON.write("data", 36); TON.writeUInt32LE(n, 40);
-const REH = JSON.parse(fs.readFileSync(path.join(__dirname, "../../daten/arten/tiere.json"))).arten.find(a => a.name === "Reh");
-const SPUREN = { titel: "Tierspuren", gruppen: [["tritt", "Trittsiegel"]], arten: [{ ...REH, g: ["tritt"], toene: [], fotos: REH.fotos.map(f => ({ ...f, was: "Trittsiegel" })) }] };
-const EINTRAG = `spuren: { reiter: "Spuren", zeichen: ZEICHEN.tier, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: { "sachunterricht/wald": "", "sachunterricht/tiere-winter": "" } },`;
 const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output"><p><b>${t}</b> steht im Wald. <a href="/wiki/Tiere">Tiere</a> sind viele.</p></div>` } });
 (async () => {
   const b = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] });
-  const seite = async (weg, { groesse = { width: 1280, height: 860 }, spuren } = {}) => {
+  const seite = async (weg, { groesse = { width: 1280, height: 860 } } = {}) => {
     const c = await b.newContext({ viewport: groesse, serviceWorkers: "block" }), p = await c.newPage();
     p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.message, false));
     await c.route(u => u.protocol === "https:", r => { const u = r.request().url(); if (/klexikon\.zum\.de.*action=parse/.test(u)) return r.fulfill({ headers: { "Access-Control-Allow-Origin": "*" }, json: artikel(new URL(u).searchParams.get("page")) }); return /inaturalist-open-data|wikimedia/.test(u) ? r.fulfill({ contentType: "image/png", headers: { "Access-Control-Allow-Origin": "*" }, body: BILD }) : /sounds/.test(u) ? r.fulfill({ contentType: "audio/wav", body: TON }) : r.abort(); });
-    if (spuren) {
-      await c.route("**/daten/arten/spuren.json", r => r.fulfill({ json: SPUREN }));
-      await c.route("**/js/artenstimmen.js*", async r => { const a = await r.fetch(), t = await a.text(); return r.fulfill({ response: a, body: /\n  spuren: \{/.test(t) ? t : t.replace("\n  voegel: { reiter", "\n  " + EINTRAG + "\n  voegel: { reiter") }); });
-    }
     await p.goto(BASIS + "#/thema/" + weg); await p.waitForSelector('.abschnitt[data-key="sachinfo"]', { timeout: 30000 }); return p;
   };
   const N = "#medPlatz ", arten = async p => (await p.locator(N + "[data-med]").allTextContents()).join(), offen = p => p.locator(N + ".med-flaeche:not([hidden])").evaluateAll(l => l.map(x => x.id).join()), ruhe = p => p.waitForTimeout(400);
@@ -32,7 +24,7 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
     pruefe("Wald: ein Bereich, „Alles“ offen, lädt erst beim Hinscrollen", await p.locator('.abschnitt[data-key="mediathek"]').count() === 1 && await offen(p) === "med-alles" && await p.locator(".med-k").count() === 0);
     await hin(p); const teile = await p.locator(".med-k").evaluateAll(l => [...new Set(l.flatMap(k => [...k.querySelectorAll("[data-teil]")].map(x => x.textContent)))]);
     pruefe("„Alles“ mischt Fotos, Bilder, Klexikon und Wörter", ["Foto", "Bild", "Klexikon", "Wort"].every(x => teile.includes(x)));
-    pruefe("gleiche Sache, eine Karte: Reh mit Foto, Klexikon und Bild", (await karte(p, "Reh").locator(".med-teile button").allTextContents()).join() === "Foto,Klexikon,Bild");
+    pruefe("gleiche Sache, eine Karte: Reh mit Foto, Klexikon, Spur und Bild", (await karte(p, "Reh").locator(".med-teile button").allTextContents()).join() === "Foto,Klexikon,Spur,Bild");
     await karte(p, "Reh").locator("[data-ton]").click(); await p.waitForSelector(".med-ton.an"); pruefe("Stimme spielt auf der Karte", await p.locator(".med-ton.an").count() === 1 && await offen(p) === "med-alles");
     await karte(p, "Reh").locator("[data-blatt]").click(); await p.waitForSelector(".med-k .pfo-plus.an"); pruefe("Foto liegt mit Quelle auf dem Blatt", await p.evaluate(() => { const b = ABSpeicher.aktuell().bs.at(-1); return b.src.startsWith("data:") && !!b.bq.w; }));
     await karte(p, "Waldameise").locator("[data-blatt]").click(); await p.waitForFunction(() => document.querySelectorAll(".med-k .pfo-plus.an").length === 2); pruefe("Bild der App liegt mit seinem Pfad auf dem Blatt", await p.evaluate(() => /^bilder\/.*\.webp$/.test(ABSpeicher.aktuell().bs.at(-1).src)));
@@ -53,7 +45,7 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
     await p.reload(); await p.waitForSelector(N + "[data-med]"); pruefe("gewählter Knopf bleibt gemerkt", await offen(p) === "med-wortschatz");
   })();
   const teil3 = (async () => {
-    const p = await seite("sachunterricht/tiere-winter", { spuren: true }); pruefe("neue Sammlung erscheint von selbst, bei Tiere im Winter vorn", /^Alles,Spuren,Tiere/.test(await arten(p)));
+    const p = await seite("sachunterricht/tiere-winter"); pruefe("Spuren bei Tiere im Winter vorn", /^Alles,Spuren,Tiere/.test(await arten(p)));
     await hin(p); await p.click('[data-med="spuren"]'); await p.waitForSelector("#med-spuren .pfo-k"); await p.locator("#med-spuren .pfo-k").first().click(); await p.waitForSelector("#med-spuren .ast-foto b");
     pruefe("Foto sagt, was es zeigt; kein leerer Tonteil", (await p.textContent("#med-spuren .ast-foto b")).length > 3 && await p.locator("#med-spuren .ast-ton").count() === 0);
     await p.waitForSelector('#med-spuren [data-paar="tiere"]'); const name = await p.textContent("#med-spuren h3"); await p.click('#med-spuren [data-paar="tiere"]'); await p.waitForSelector("#med-tiere .pfo-seite h3"); pruefe("von der Spur zum Tier", await offen(p) === "med-tiere" && await p.textContent("#med-tiere .pfo-seite h3") === name);
@@ -65,7 +57,7 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
   })();
   const teil5 = (async () => {
     for (const [name, groesse] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {
-      const p = await seite("sachunterricht/wald", { groesse, spuren: true }); await hin(p); let gut = true;
+      const p = await seite("sachunterricht/wald", { groesse }); await hin(p); let gut = true;
       const pr = () => p.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll("#medPlatz .med-flaeche:not([hidden]) :is(.pfo, .med-k, .pfo-gross, .bviewer, .wbm, .ast-lex)")].every(x => x.getBoundingClientRect().right <= innerWidth + 1));
       for (const id of await p.locator("[data-med]").evaluateAll(l => l.map(x => x.dataset.med))) { await p.click(`[data-med="${id}"]`); await ruhe(p); gut &&= await pr(); }
       pruefe(name + ": in keiner Ansicht ragt etwas heraus, Knöpfe groß genug", gut && await p.locator("[data-med]").evaluateAll(l => l.every(x => x.offsetHeight >= 44)));

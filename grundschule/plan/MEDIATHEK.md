@@ -14,11 +14,11 @@ Deshalb gibt es je Themenseite **einen** Abschnitt „Mediathek“ (`js/mediathe
 
 ## Neue Sammlung mit Fotos oder Tönen
 
-1. Datei `daten/arten/<id>.json` im Format aus dem Kopf von `js/artenstimmen.js`. Ohne Töne: `toene: []`. `was` am Foto sagt, was es zeigt („Trittsiegel“, „Raupe“). Jedes Foto braucht Urheber, Lizenz und Original. `kx` ist der genaue Titel des Klexikon-Artikels, falls es einen gibt; danach `python3 tools/klexikon.py`.
+1. Datei `daten/arten/<id>.json` im Format aus dem Kopf von `js/artenstimmen.js`. Ohne Töne: `toene: []`. `was` am Foto sagt, was es zeigt („Trittsiegel“, „Raupe“). Jedes Foto braucht Urheber, Lizenz und Original. Zeigen die Fotos einer Art Verschiedenes, bekommt jedes sein eigenes `g` (Gruppen): In der Gruppe „Federn“ steht dann die Feder vorn, nicht der Abdruck. „was“ steht auf der Kachel und wird von der Suche gefunden. `kx` ist der genaue Titel des Klexikon-Artikels, falls es einen gibt; danach `python3 tools/klexikon.py`.
 2. Eintrag in `SAMMLUNG` (`js/artenstimmen.js`):
 
    ```js
-   spuren: { reiter: "Spuren", zeichen: ZEICHEN.spur, ton: false, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
+   spuren: { reiter: "Spuren", teil: "Spur", zeichen: ZEICHEN.spur, ton: false, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
      "sachunterricht/wald": "",   // Wert = Gruppe, die zuerst offen ist, leer = alle
    } },
    ```
@@ -39,6 +39,10 @@ Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im T
 - `karten` liefert ohne `q` die Auswahl zum Thema und mit `q` die Treffer. Fehler dürfen fliegen, dann fehlt nur diese Sammlung.
 - `fremd` ist das Bild für `js/fremdbild.js` (`FREMDBILDER.md`), sonst fehlt der Knopf fürs Arbeitsblatt.
 
+## Tierspuren
+
+`daten/arten/spuren.json`: 54 Tiere mit 241 Fotos von Abdrücken, Fraßspuren, Nestern und Bauen, Federn, Kot und Gewöllen. Quelle iNaturalist, gefunden über GBIF (`dynamicProperties`, Feld `evidenceOfPresence`), nur CC BY und CC0. Jedes Foto wurde angesehen; aussortiert sind unklare Bilder und solche, bei denen die Finder selbst zweifelten.
+
 ## Tests
 
-`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
+`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.

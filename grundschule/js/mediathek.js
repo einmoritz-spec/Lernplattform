@@ -142,8 +142,10 @@ function einbau(el, thema, t) {
     feld.placeholder = s ? s.name + " durchsuchen" : "In allem suchen";
     if (!sicht) return zeigeFlaeche(id);
     if (!s) { zeigeFlaeche("alles"); return alles(); }
-    const p = $("#med-" + id); let z = offen.get(id);
-    if (!z || (!o && z.q !== q && !q)) { p.innerHTML = ""; offen.set(id, z = { q: "", f: s.einbau(p, thema, t) }); }
+    let p = $("#med-" + id), z = offen.get(id);
+    if (!z || (!o && z.q !== q && !q)) {   // immer ein frisches Element: am alten hängen noch die Klicks der vorigen Ansicht, sonst landet ein Bild doppelt auf dem Blatt
+      const neu = p.cloneNode(false); p.replaceWith(neu); p = neu; offen.set(id, z = { q: "", f: s.einbau(p, thema, t) });
+    }
     if (o) { zeigeFlaeche(id); z.q = q; return s.zeige(p, o, thema, z.f); }
     if (!q || z.q === q) return zeigeFlaeche(id);
     const f = p.querySelector(".pfo-suche input");
