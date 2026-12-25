@@ -308,7 +308,13 @@ function baueBrowser(wurzel, opt) {
   });
   let suchUhr = 0;
   inp.addEventListener("input", () => { clearTimeout(suchUhr); suchUhr = setTimeout(() => { z.q = inp.value; if (!z.q.trim()) z.filter = "alles"; zeichneInhalt(); }, 120); });
-  inhalt.addEventListener("error", e => { if (e.target.matches?.("img")) e.target.closest(".bb-rahmen, .bb-mosaik")?.classList.add("fehlt"); }, true);
+  /* Wikimedia bremst bei vielen Bildern auf einmal und nennt 10 Sekunden Wartezeit: danach genau einmal neu versuchen */
+  inhalt.addEventListener("error", e => {
+    const i = e.target, r = i.closest?.(".bb-rahmen"); if (!r || !i.matches("img")) return;
+    r.classList.add("fehlt"); if (i.dataset.nochmal || !/^https:/.test(i.src)) return;
+    i.dataset.nochmal = "1"; i.addEventListener("load", () => r.classList.remove("fehlt"), { once: true });
+    setTimeout(() => { if (i.isConnected) { const u = i.src; i.src = ""; i.src = u; } }, 11000 + Math.random() * 3000);
+  }, true);
   /* Pfeiltasten im Raster, Enter = einfügen, Leertaste = Vorschau */
   const kacheln = () => [...inhalt.querySelectorAll(".bb-bild, .bb-ordner")];
   function bewege(akt, richtung) {
