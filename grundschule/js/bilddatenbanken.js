@@ -20,7 +20,7 @@ const mitten = (x, w) => w.length > 3 && x.includes(w) && !ZUFALL[w]?.test(x);
 const drin = (l, w) => l.some(x => x.startsWith(w) || mitten(x, w)) || formen(w).some(f => l.some(x => x.endsWith(f)));
 const rang = (b, q) => {
   const k = worte(b.kopf), name = k.join(""), ganz = q.join("");
-  return name === ganz ? 0 : q.every(w => k.includes(w) || worte(b.kurz + " " + b.auch).includes(w)) ? 1 : formen(ganz).includes(name) || q.every(w => k.some(x => mitten(x, w) && x.endsWith(w))) ? 2 : q.every(w => drin(k, w)) ? 3 : 4;
+  return name === ganz || worte(b.k.name).join("") === ganz ? 0 : q.every(w => k.includes(w) || worte(b.kurz + " " + b.auch).includes(w)) ? 1 : formen(ganz).includes(name) || q.every(w => k.some(x => mitten(x, w) && x.endsWith(w))) ? 2 : q.every(w => drin(k, w)) ? 3 : 4;
 };
 const passt = (b, q) => { b.w ||= worte([b.titel, b.kopf, b.kurz, b.auch, b.k?.pfad[1]?.name].join(" ")); return q.every(w => drin(b.w, w)); };
 /* bestes zuerst, bei gleichem Rang reihum von jeder Art eins */
