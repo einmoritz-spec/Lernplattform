@@ -27,13 +27,14 @@ pruefe("nirgends steht „essbar“", !/essbar|speisepilz/i.test(JSON.stringify(
     const c = await b.newContext({ viewport: groesse, serviceWorkers: "block" }), p = await c.newPage();
     p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.message, false));
     await c.route(u => u.protocol === "https:", r => /inaturalist-open-data/.test(r.request().url()) ? r.fulfill({ contentType: "image/png", headers: { "Access-Control-Allow-Origin": "*" }, body: BILD }) : r.abort());
-    await p.goto(BASIS + "#/thema/" + weg); await p.waitForSelector("#naturPlatz", { state: "attached", timeout: 30000 }); return p;
+    await p.goto(BASIS + "#/thema/" + weg); await p.waitForSelector("#medPlatz", { state: "attached", timeout: 30000 }); return p;
   };
-  const hin = async (p, id) => { const r = p.locator(`[data-nat="${id}"]`); if (await r.count()) await r.click(); await p.locator("#nat-" + id).scrollIntoViewIfNeeded(); await p.waitForSelector(`#nat-${id} .ast-k`); };
-  const T = "#nat-tiere ", P = "#nat-pilze ", chips = (p, w) => p.locator(w + ".pfo-chips button").evaluateAll(l => l.map(x => x.dataset.g));
+  const hin = async (p, id) => { const r = p.locator(`[data-med="${id}"]`); if (await r.count()) await r.click(); await p.locator("#med-" + id).scrollIntoViewIfNeeded(); await p.waitForSelector(`#med-${id} .ast-k`); };
+  const T = "#med-tiere ", P = "#med-pilze ", chips = (p, w) => p.locator(w + ".pfo-chips button").evaluateAll(l => l.map(x => x.dataset.g));
 
   const teil1 = (async () => {
-    const p = await seite("sachunterricht/wald"); pruefe("Wald: Pilze sind der letzte Reiter", await p.locator("#naturPlatz [role=tab]").last().getAttribute("data-nat") === "pilze"); await hin(p, "pilze");
+    const p = await seite("sachunterricht/wald"); pruefe("Wald: Pilze haben einen Knopf in der Mediathek", await p.locator('#medPlatz [data-med="pilze"]').count() === 1);
+    await p.fill("#medPlatz .med-suche input", "Knollenblätter"); await p.waitForSelector("#med-alles .med-k:has-text(\"Grüner Knollen\")"); pruefe("gemeinsame Suche findet den Pilz und warnt", /Foto, tödlich giftig/.test(await p.locator("#med-alles .med-k", { hasText: "Grüner Knollen" }).first().textContent())); await p.fill("#medPlatz .med-suche input", ""); await p.waitForTimeout(500); await hin(p, "pilze");
     pruefe("Hinweis zu Speisepilzen steht da", /Nicht zum Bestimmen/.test(await p.textContent(P + ".ast-hinweis")) && await p.isVisible(P + ".ast-hinweis"));
     const k = p.locator(P + ".ast-k", { hasText: "Fliegenpilz" }); pruefe("Kachel warnt", await k.locator(".ast-gift").textContent() === "giftig");
     await k.locator(".pfo-k").click(); await p.waitForSelector(P + ".pfo-seite .ast-gift"); pruefe("Großansicht warnt, Hinweis bleibt", await p.isVisible(P + ".pfo-seite .ast-gift") && await p.isVisible(P + ".ast-hinweis"));
@@ -62,7 +63,7 @@ pruefe("nirgends steht „essbar“", !/essbar|speisepilz/i.test(JSON.stringify(
     await p.click(T + '[data-g="muscheln"]'); pruefe("Muscheln und Schnecken", await p.locator(T + ".ast-k", { hasText: "Miesmuschel" }).count() === 1);
     for (const [name, g] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {
       const q = await seite("sachunterricht/insekten-bienen", g); await hin(q, "tiere"); await q.click(T + '[data-g="entwicklung"]'); await q.locator(T + ".pfo-k", { hasText: "Marienkäfer" }).click(); await q.waitForSelector(T + ".ast-folge");
-      pruefe(name + ": Reihe und Knöpfe passen", await q.evaluate(() => { const w = document.querySelector("#nat-tiere .pfo.ein"), r = w.getBoundingClientRect().right; return r <= innerWidth && [...w.querySelectorAll(".ast-folge li, .ast-reihe .knopf, .ast-folge b")].every(x => x.getBoundingClientRect().right <= r && x.scrollWidth <= x.clientWidth + 1); }));
+      pruefe(name + ": Reihe und Knöpfe passen", await q.evaluate(() => { const w = document.querySelector("#med-tiere .pfo.ein"), r = w.getBoundingClientRect().right; return r <= innerWidth && [...w.querySelectorAll(".ast-folge li, .ast-reihe .knopf, .ast-folge b")].every(x => x.getBoundingClientRect().right <= r && x.scrollWidth <= x.clientWidth + 1); }));
     }
   })();
   await Promise.all([teil1, teil2, teil3]); await b.close();

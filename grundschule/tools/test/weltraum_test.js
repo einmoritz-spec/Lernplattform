@@ -34,15 +34,15 @@ const ANTWORT = {
     await p.goto(BASIS + "#/thema/" + weg); await p.waitForSelector('.abschnitt[data-key="sachinfo"]', { timeout: 30000 });
     return p;
   };
-  const EIN = '.abschnitt[data-key="weltraum"] .pfo.ein ', FEN = "#weltraumbilder:not([hidden]) ";
-  const hin = async p => { await p.locator("#wrPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(EIN + ".pfo-k[data-i]"); };
-  const sucht = async (p, q, wo = EIN) => { await p.fill(wo + ".pfo-suche input", q); await p.press(wo + ".pfo-suche input", "Enter"); await p.waitForFunction(() => !document.querySelector(".wr .lade")); };
+  const EIN = '#med-weltraum .pfo.ein ', FEN = "#weltraumbilder:not([hidden]) ";
+  const hin = async p => { await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('[data-med="weltraum"]'); await p.waitForSelector(EIN + ".pfo-k[data-i]"); };
+  const sucht = async (p, q, wo) => { if (!wo) { await p.fill(".med-suche input", q); await p.press(".med-suche input", "Enter"); await p.waitForFunction(([b, q]) => document.querySelector(b + " .pfo-suche input")?.value === q && !document.querySelector(b + " .lade"), ["#med-weltraum", q]); return; } await p.fill(wo + ".pfo-suche input", q); await p.press(wo + ".pfo-suche input", "Enter"); await p.waitForFunction(() => !document.querySelector(".wr .lade")); };
   const karte = (p, t) => p.locator(".wr .pfo-karte", { hasText: t }).first();
   const blatt = p => p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
   const teil1 = (async () => {
     const p = await seite(false); pruefe("lädt erst beim Hinscrollen", await p.locator(".wr .pfo-chips button").count() === 0);
     await hin(p);
-    pruefe("eigener Abschnitt direkt unter den Bildern, eigener Eintrag in der Seitenleiste", await p.evaluate(() => { const a = document.querySelector('.abschnitt[data-key="weltraum"]'), l = [...document.querySelectorAll("#mitLeiste .abschnitt")].map(x => x.dataset.key); return l[l.indexOf("bilder") + 1] === "weltraum" && !!document.querySelector(`#leiste [data-ziel="${a.id}"]`); }));
+    pruefe("steht in der Mediathek", await p.locator('.abschnitt[data-key="mediathek"] #med-weltraum .pfo').count() === 1);
     pruefe("Auswahl steht gleich da", await p.locator(".wr .pfo-k").count() >= 3);
     const luecken = await p.evaluate(async () => { const d = await (await fetch("daten/weltraum.json")).json(), f = []; for (const [g, n] of d.gruppen) if (d.bilder.filter(b => b.g.includes(g)).length < 2) f.push(n); for (const b of d.bilder) { if (!b.w || !b.t || !b.x) f.push(b.n); if (!(await fetch(kleinBild(d.ordner + b.n + ".webp"), { method: "HEAD" })).ok) f.push("Vorschau " + b.n); } return f; });
     pruefe("jede Gruppe hat Bilder, jedes Bild Titel, Text, Urheber und Vorschau " + luecken, !luecken.length);
@@ -83,7 +83,7 @@ const ANTWORT = {
     pruefe("im Tafeltool ausgesucht", await p.isHidden("#weltraumbilder") && await p.isVisible(".kw-bi-nachweis"));
   })();
   const teil4 = (async () => {
-    const p = await seite(true, "sachunterricht/voegel"); pruefe("nichts bei anderen Themen", await p.locator("#wrPlatz").count() === 0);
+    const p = await seite(true, "sachunterricht/voegel"); pruefe("nichts bei anderen Themen", await p.locator("#med-weltraum").count() === 0);
     await p.evaluate(async () => { await Portal.blattKern(); const d = ABSpeicher.aktuell(); d.bs.push(AB.vorschlagBaustein({ typ: "bild", d: {} })); ABSpeicher.speichere(d); location.hash = "#/arbeitsblatt"; });
     await p.waitForSelector('[data-bildwahl="src"]', { state: "attached", timeout: 30000 }); await p.locator('[data-bildwahl="src"]').first().click({ force: true });
     if (!await p.waitForSelector('[data-fremd="weltraum"]', { timeout: 4000 }).catch(() => null)) { await p.locator('[data-a="galerie"]').first().click(); await p.waitForSelector('[data-fremd="weltraum"]'); }
@@ -93,8 +93,8 @@ const ANTWORT = {
     pruefe("Editor: Bild mit Quelle im gewählten Baustein", x.bq?.a === "netz" && x.src.startsWith("data:image/") && await p.isHidden("#weltraumbilder"));
   })();
   const teil5 = (async () => {
-    const p = await seite(true, "sachunterricht/sonnensystem", { width: 390, height: 844 }); await p.click('.pfo-hin:has-text("Weltraumbilder")'); await hin(p);
-    pruefe("Handy: Knopf bei Sachinfo führt zu den Bildern", await p.locator("#wrPlatz").evaluate(async e => { await new Promise(r => setTimeout(r, 1200)); return e.getBoundingClientRect().top < innerHeight; }));
+    const p = await seite(true, "sachunterricht/sonnensystem", { width: 390, height: 844 }); await p.click('.pfo-hin:has-text("Mediathek")'); await hin(p);
+    pruefe("Handy: Knopf bei Sachinfo führt zu den Bildern", await p.locator("#med-weltraum").evaluate(async e => { await new Promise(r => setTimeout(r, 1200)); return e.getBoundingClientRect().top < innerHeight; }));
     await p.click(".wr .pfo-k"); pruefe("Handy: nichts ragt aus dem Kasten", await p.evaluate(() => { const r = document.querySelector(".pfo.ein").getBoundingClientRect().right; return document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll(".pfo-buehne, .pfo-pf.r, .pfo-tun .knopf")].every(x => x.getBoundingClientRect().right <= r + 1); }));
   })();
   await Promise.all([teil1, teil2, teil3, teil4, teil5]); await b.close();

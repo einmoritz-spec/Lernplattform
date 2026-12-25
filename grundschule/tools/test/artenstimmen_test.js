@@ -27,7 +27,7 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
     await p.goto(BASIS + "#/thema/" + weg); await p.waitForSelector('.abschnitt[data-key="sachinfo"]', { timeout: 30000 });
     return Object.assign(p, { stoeren: x => kaputt = x });
   };
-  const F = "#artenstimmen ", E = '#nat-voegel ', auf = async p => { await p.evaluate(() => { Artenstimmen.auf({ thema: "sachunterricht/voegel" }); }); await p.waitForSelector(F + ".ast-k"); }, blatt = p => p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild")), ruhe = p => p.evaluate(() => new Promise(r => setTimeout(r, 350)));
+  const F = "#artenstimmen ", E = '#med-voegel ', auf = async p => { await p.evaluate(() => { Artenstimmen.auf({ thema: "sachunterricht/voegel" }); }); await p.waitForSelector(F + ".ast-k"); }, blatt = p => p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild")), ruhe = p => p.evaluate(() => new Promise(r => setTimeout(r, 350)));
   const sucht = async (p, q) => { await p.fill(F + ".pfo-suche input", q); await p.press(F + ".pfo-suche input", "Enter"); await ruhe(p); };
   const teil1 = (async () => {
     const p = await seite("sachunterricht/voegel"); await auf(p);
@@ -54,7 +54,7 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
     p.stoeren(true); await sucht(p, "Papagei"); await p.waitForSelector("[data-nochmal]"); p.stoeren(false); await p.click("[data-nochmal]"); await ruhe(p); pruefe("Störung: noch einmal versuchen", /Papagei/.test(await p.textContent(F + ".pfo-leer")));
   })();
   const teil3 = (async () => {
-    const p = await seite("sachunterricht/wasservoegel"); await p.locator("#nat-voegel").scrollIntoViewIfNeeded(); await p.waitForSelector(E + ".ast-k"); pruefe("Wasservögel: Gruppe ist gewählt", await p.getAttribute('[data-g="wasser"]', "aria-pressed") === "true");
+    const p = await seite("sachunterricht/wasservoegel"); await (async () => { await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('[data-med="voegel"]'); })(); await p.waitForSelector(E + ".ast-k"); pruefe("Wasservögel: Gruppe ist gewählt", await p.getAttribute('[data-g="wasser"]', "aria-pressed") === "true");
     await p.locator(".arb-k", { hasText: "Stockente" }).first().click(); await p.click(".arb-fotos-knopf[data-stimmen]"); await p.waitForSelector(F + ".ast-ton"); pruefe("Steckbrief öffnet den Vogel", await p.textContent(F + ".pfo-seite h3") === "Stockente"); await p.keyboard.press("Escape"); await p.keyboard.press("Escape");
     const l = await p.evaluate(async () => { const da = new Set((await (await fetch("daten/index.json")).json()).map(t => t.fach + "/" + t.id)); return Object.values(Artenstimmen.SAMMLUNG).flatMap(s => Object.keys(s.themen)).filter(k => !da.has(k)); });
     pruefe("alle Themen der Liste gibt es " + l, !l.length);
@@ -63,12 +63,12 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
     pruefe("Daten: jedes Foto und jeder Ton mit Urheber, Lizenz und Original " + schlecht, !schlecht.length);
   })();
   const teil4 = (async () => {
-    const p = await seite("sachunterricht/wald"); pruefe("Wald: Pflanzen, Tiere, Vögel und Pilze als Reiter in einem Abschnitt", (await p.locator("#naturPlatz [role=tab]").allTextContents()).join() === "Pflanzen,Tiere,Vögel,Pilze");
-    const q = await seite("sachunterricht/magnetismus"); pruefe("nichts bei Magnetismus", await q.locator("#naturPlatz").count() === 0);
+    const p = await seite("sachunterricht/wald"); pruefe("Wald: alles in einer Mediathek", /^Alles,Bilder,(Filme,)?Tiere,Vögel,Pflanzen,.*Klexikon,Wortschatz$/.test((await p.locator("#medPlatz [data-med]").allTextContents()).join()));
+    const q = await seite("sachunterricht/magnetismus"); pruefe("nichts bei Magnetismus", await q.locator("#medPlatz :is([data-med=tiere], [data-med=voegel], [data-med=pflanzen])").count() === 0);
   })();
   const teil5 = (async () => {
     const p = await seite("sachunterricht/voegel"); pruefe("lädt erst beim Hinscrollen", await p.locator(E + ".ast-k").count() === 0);
-    await p.locator("#nat-voegel").scrollIntoViewIfNeeded(); await p.waitForSelector(E + ".ast-k");
+    await (async () => { await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('[data-med="voegel"]'); })(); await p.waitForSelector(E + ".ast-k");
     pruefe("Themenseite: erst zwölf Vögel", await p.locator(E + ".ast-k").count() === 12); await p.click(E + ".pfo-mehr"); pruefe("auf Wunsch alle", await p.locator(E + ".ast-k").count() === 55);
     await p.click(E + '.pfo-plus[data-nimm="0"]'); await p.waitForSelector(E + ".pfo-plus.an"); let l = await blatt(p);
     pruefe("direkt aus der Übersicht aufs Blatt, mit Quelle", l.length === 1 && l[0].src.startsWith("data:image/") && l[0].bq.a === "netz" && !!l[0].bq.w && /^CC/.test(l[0].bq.l) && l[0].bq.u.includes("inaturalist"));
@@ -84,8 +84,8 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
     await p.click('[data-t="wahl"]'); await p.click('.kw-bi-quellen [data-fremd="artenstimmen-voegel"]'); await p.waitForSelector(F + ".ast-k"); await p.keyboard.press("Escape"); pruefe("Esc im Tafeltool schließt nur das Fenster", await p.isHidden("#artenstimmen") && /klasse/.test(p.url()));
   })();
   const teil6 = (async () => {
-    const p = await seite("sachunterricht/voegel", { width: 390, height: 844 }); await p.click(".pfo-hin"); await p.locator("#nat-voegel").scrollIntoViewIfNeeded(); await p.waitForSelector(E + ".ast-k"); await p.waitForTimeout(900);
-    pruefe("Handy: Knopf bei Sachinfo führt zu den Vögeln", await p.locator("#nat-voegel").evaluate(e => e.getBoundingClientRect().top < innerHeight));
+    const p = await seite("sachunterricht/voegel", { width: 390, height: 844 }); await p.click(".pfo-hin"); await (async () => { await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('[data-med="voegel"]'); })(); await p.waitForSelector(E + ".ast-k"); await p.waitForTimeout(900);
+    pruefe("Handy: Knopf bei Sachinfo führt zu den Vögeln", await p.locator("#med-voegel").evaluate(e => e.getBoundingClientRect().top < innerHeight));
     await p.click(E + '.pfo-k[data-i="0"]'); await p.waitForSelector(E + ".ast-ton");
     pruefe("Handy: nichts ragt aus dem Kasten", await p.evaluate(() => { const r = document.querySelector(".ast .pfo.ein").getBoundingClientRect().right; return [...document.querySelectorAll(".ast-ton, .pfo-buehne, .pfo-tun .knopf, .ast-foto")].every(x => x.getBoundingClientRect().right <= r + 1); }));
   })();
