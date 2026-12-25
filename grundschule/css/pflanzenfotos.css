@@ -78,7 +78,7 @@
 .pfo-streifen button.an{outline:2.5px solid var(--akzent);outline-offset:2px}
 
 /* Ausgesuchte Pflanzen: Teil wählen, Fotos je Teil */
-.pfo-teile{display:flex;flex-wrap:wrap;gap:4px;padding-top:14px}
+.pfo-teile{margin-bottom:12px;display:flex;flex-wrap:wrap;gap:4px;padding-top:14px}
 .pfo-teile button{height:34px;padding:0 12px;border-radius:9px;color:var(--grau);font-size:14px;font-weight:700;white-space:nowrap;flex:none}
 .pfo-teile button:hover{background:var(--flaeche);color:var(--tinte)}
 .pfo-teile button.an{background:var(--akzent-hell);color:var(--akzent)}

@@ -23,7 +23,7 @@ const SORTEN = {
   obst: { viele: "Obstsorten", teile: { frucht: "Frucht", bluete: "Blüte", blatt: "Blatt", ganz: "Ganze Pflanze" } },
   gemuese: { viele: "Gemüsesorten", teile: { frucht: "Ernte", bluete: "Blüte", blatt: "Blatt", ganz: "Ganze Pflanze" } },
 };
-const SONST = { keimling: "Keimling", samen: "Samen" };
+const SONST = { rinde: "Rinde", keimling: "Keimling", samen: "Samen" };
 const FEST = { baum: "Bäume=#baum", strauch: "Sträucher=#strauch", obst: "Obst=#obst", gemuese: "Gemüse=#gemuese" };
 
 const FRUEH = "Schneeglöckchen=Galanthus nivalis|Krokus=Crocus|Winterling=Eranthis|Märzenbecher=Leucojum vernum|Buschwindröschen=Anemone nemorosa|Leberblümchen=Hepatica nobilis|Schlüsselblume=Primula elatior|Scharbockskraut=Ficaria|Lerchensporn=Corydalis cava|Huflattich=Tussilago|Veilchen=Viola odorata|Narzisse=Narcissus|Tulpe=Tulipa|Hyazinthe=Hyacinthus|Bärlauch=Allium ursinum";
@@ -155,6 +155,12 @@ async function festeSuche(q) {
   return (await feste()).map(t => [rang(t), t]).filter(x => x[0] < 9).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 }
 
+/* gesuchter Name zuerst („Krokus“ vor „Echter Safran“), sonst Reihenfolge der Datenbank */
+function ordnen(l, name) {
+  const w = name.toLowerCase(), rang = t => { const h = namen(t).haupt.toLowerCase(), alle = (t.name + " " + t.latein).toLowerCase(); return h === w ? 0 : h.includes(w) ? 1 : alle.includes(w) ? 2 : 3; };
+  return [...l].sort((a, b) => rang(a) - rang(b));
+}
+
 /* ---------- Für Arbeitsblatt und Tafel (js/fremdbild.js) ---------- */
 const titel = (t, b) => namen(t).haupt + (b.was && !(b.was === b.teil && /^(frucht|ganz)$/.test(b.t)) ? ": " + b.was : "");
 const alsFremd = (t, b) => b.w ? {
@@ -199,7 +205,7 @@ function start(o) {
   nimmt = o.nimmt || null;
   Zs = { v: o.nimmt ? vorschlaege(o.thema, MISCHUNG) : vorschlaege(o.thema), q: "", treffer: [], seite: 1, seiten: 1, akt: -1, bild: 0 };
   $(".pfo-chips").innerHTML = Zs.v.map(([n, q]) => `<button type="button" data-q="${esc(q)}">${esc(n)}</button>`).join("");
-  $(".pfo-chips").hidden = !Zs.v.length; $(".pfo-chips").scrollLeft = 0;
+  $(".pfo-chips").hidden = !Zs.v.length || (Zs.v.length === 1 && Zs.v[0][1][0] === "#"); $(".pfo-chips").scrollLeft = 0;
   $(".pfo-gross").hidden = true; $("input").value = "";
   if (o.q) suche(o.q, o.name, false, o.genau); else if (Zs.v.length) suche(Zs.v[0][1], Zs.v[0][0], true);
   else $(".pfo-inhalt").innerHTML = "";
@@ -237,12 +243,6 @@ async function sorte(id, teil) {
   nachschaerfen();
 }
 const nachschaerfen = () => el.querySelectorAll(".pfo-raster img[data-voll]").forEach(i => schaerfer.observe(i));
-
-/* gesuchter Name zuerst („Krokus“ vor „Echter Safran“), sonst Reihenfolge der Datenbank */
-function ordnen(l, name) {
-  const w = name.toLowerCase(), rang = t => { const h = namen(t).haupt.toLowerCase(), alle = (t.name + " " + t.latein).toLowerCase(); return h === w ? 0 : h.includes(w) ? 1 : alle.includes(w) ? 2 : 3; };
-  return [...l].sort((a, b) => rang(a) - rang(b));
-}
 
 const LADE = () => `<div class="pfo-raster lade" role="status" aria-label="Fotos werden gesucht">${'<span class="pfo-k"><span class="pfo-bild"></span><b></b><i></i></span>'.repeat(ein ? 4 : 8)}</div>`;
 /* live = gleich bei Botanikus suchen, sonst zuerst unter den ausgesuchten Pflanzen */
@@ -470,7 +470,9 @@ async function karten(thema, q) {
   const reihen = fest.map(([, s]) => { const [id, teil] = s.slice(1).split("/"); return ausSorte(arten, id, teil).map(t => festKarte(t, teil)); }), l = [], da = new Set();
   for (let i = 0; reihen.some(r => i < r.length); i++) for (const r of reihen) if (r[i] && !da.has(r[i].titel)) { da.add(r[i].titel); l.push(r[i]); }
   if (!frei()) return l;
-  const live = await Promise.all(v.filter(x => x[1][0] !== "#").slice(0, 6).map(([name, s]) => hole(s).then(d => { const t = ordnen(d.treffer, name)[0]; return t && liveKarte(t, { q: s, name }); }).catch(() => null)));
+  /* Botanikus antwortet manchmal langsam: Die ausgesuchten warten darauf höchstens eine Sekunde */
+  const live = [], alle = Promise.all(v.filter(x => x[1][0] !== "#").slice(0, 6).map(([name, s], i) => hole(s).then(d => { const t = ordnen(d.treffer, name)[0]; if (t) live[i] = liveKarte(t, { q: s, name }); }).catch(() => { })));
+  await (l.length ? Promise.race([alle, new Promise(ok => setTimeout(ok, 1000))]) : alle);
   return [...l, ...live.filter(Boolean)];
 }
 const PFLANZE_IC = '<svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 13c0-4.2-2.8-6.6-7.5-6.8C4.5 10.6 7.2 13 12 13z"/><path d="M12 10.5c0-3.6 2.5-6.2 7.5-6.5 0 4.6-2.7 6.9-7.5 6.5z"/></svg>';

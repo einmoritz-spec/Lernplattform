@@ -130,8 +130,9 @@ const ANTWORT = {
     const p = await seite(true, "sachunterricht/baeume"); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(".med-k");
     const erste = await p.locator(".med-k b").allTextContents(); pruefe("„Alles“ bei Bäume beginnt mit der Rotbuche: " + erste.slice(0, 4), erste[0] === "Rotbuche"); await p.click(".med-k .pfo-k"); await p.waitForSelector(EIN + ".pfo-was b");
     pruefe("Karte öffnet genau diese Pflanze", await p.textContent(EIN + "h3") === "Rotbuche" && await p.locator(EIN + ".pfo-zurueck").count() === 0);
-    await p.click('[data-med="alles"]'); await p.fill(".med-suche input", "Eiche"); await p.press(".med-suche input", "Enter"); await p.waitForFunction(() => /eiche/i.test(document.querySelector("#med-alles .med-k b")?.textContent));
-    pruefe("gemeinsame Suche findet die ausgesuchten Bäume", (await p.locator("#med-alles .med-k b").allTextContents()).some(x => /Stieleiche/.test(x)));
+    await p.click('[data-med="alles"]'); await p.fill(".med-suche input", "Eiche"); await p.press(".med-suche input", "Enter"); await p.waitForSelector('#med-alles .med-k b:text-is("Stieleiche")');
+    pruefe("gemeinsame Suche findet die ausgesuchten Bäume", await p.locator('#med-alles .med-k b:text-is("Traubeneiche")').count() === 1);
+    pruefe("Karten auch für Pflanzen, die erst bei Botanikus gesucht werden", (await p.evaluate(() => Pflanzenfotos.karten("sachunterricht/fruehblueher", ""))).some(x => x.titel === "Krokus") && (await p.evaluate(() => Pflanzenfotos.karten("", "Hasenklee"))).some(x => x.titel === "Hasen-Klee"));
     const k = await p.evaluate(() => Pflanzenfotos.karten("werken/holz-baum-brett", "")); pruefe("Holz, Baum, Brett: Karten zeigen Rinde", k.length > 20 && k.every(x => x.art === "Rinde" && x.o.genau.teil === "rinde"));
   })();
   const teil9 = (async () => {

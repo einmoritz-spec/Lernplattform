@@ -43,6 +43,15 @@ Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im T
 
 `daten/arten/spuren.json`: 54 Tiere mit 241 Fotos von Abdrücken, Fraßspuren, Nestern und Bauen, Federn, Kot und Gewöllen. Quelle iNaturalist, gefunden über GBIF (`dynamicProperties`, Feld `evidenceOfPresence`), nur CC BY und CC0. Jedes Foto wurde angesehen; aussortiert sind unklare Bilder und solche, bei denen die Finder selbst zweifelten.
 
+## Bäume, Obst und Gemüse
+
+Stehen unter „Pflanzen“ und sind fest ausgesucht: `daten/arten/pflanzen.json`, Format im Kopf von `js/pflanzenfotos.js`. Jede Pflanze hat Fotos nach Teilen (Blatt, Blüte, Frucht, Rinde, ganze Pflanze).
+
+- Einem Thema zuordnen: in `THEMEN` (`js/pflanzenfotos.js`) `FEST.baum`, `FEST.strauch`, `FEST.obst` oder `FEST.gemuese` eintragen. `#baum/rinde` öffnet gleich die Rinde.
+- Von Botanikus stehen nur Pfade in der Datei, nie die Fotos selbst. Sie erscheinen nur auf freigeschalteten Geräten.
+- Pl@ntNet erlaubt das Auslesen im Browser nicht. Aufs Blatt und an die Tafel gehen diese Fotos über `plantnet.js` im privaten Repo.
+- Die genaue Fassung der Lizenz nennt Pl@ntNet bei GBIF nicht, deshalb steht dort nur „CC BY-SA“.
+
 ## Tests
 
 `tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
