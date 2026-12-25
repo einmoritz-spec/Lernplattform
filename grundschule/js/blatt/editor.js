@@ -5344,6 +5344,7 @@ function galerie(fertig, mitHochladen) {
   Bildbrowser.oeffnen({
     eigene,
     hochladen: mitHochladen ? bildHochladen : null,
+    pflanzen: window.Pflanzenfotos?.frei() ? () => Pflanzenfotos.waehlen().then(b => b && fertig(b)) : null,
     waehlen: async (b, hochgeladen) => fertig(hochgeladen ? b : { src: b.src, ratio: await bildMasse(b.src), bq: b.bq }),
   });
 }

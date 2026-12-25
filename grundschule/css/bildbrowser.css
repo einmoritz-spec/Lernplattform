@@ -43,6 +43,8 @@
 .bb-kn:disabled{opacity:.35;pointer-events:none}
 .bb-kn svg{width:19px;height:19px}
 .bb-kn[data-a="kleiner"] svg{width:17px;height:17px}
+.bb-kn.bb-pflanzen{display:flex;align-items:center;gap:7px;width:auto;padding:0 11px;margin:0 4px;font-size:14px;font-weight:700;color:var(--akzent);background:var(--akzent-hell)}
+@media (max-width:480px){.bb-kn.bb-pflanzen{padding:0 9px}.bb-kn.bb-pflanzen span{display:none}}
 
 /* Handy: wischbare Zeilen */
 .bb-zeilen{display:none}

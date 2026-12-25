@@ -2,7 +2,7 @@
    mit Suche, Ordner-Kacheln, Vorschau und Tastatursteuerung.
    Daten: daten/bilder.json (erzeugt von tools/bildindex.py).
 
-   Bildbrowser.oeffnen({ waehlen(bild), hochladen?: async () => bild|null, eigene?: [{src, titel}] })  – als Fenster (Arbeitsblatt)
+   Bildbrowser.oeffnen({ waehlen(bild), hochladen?: async () => bild|null, eigene?: [{src, titel}], pflanzen?: () => Foto-Datenbank })  – als Fenster (Arbeitsblatt)
    Bildbrowser.einbetten(element, { vorschau: true })                                                   – als Seite (Galerie)
    bild = { src, titel } */
 window.Bildbrowser = (() => {
@@ -78,6 +78,7 @@ function baueBrowser(wurzel, opt) {
           <button class="bb-kn" data-a="kleiner" data-tip="Kleiner" aria-label="Kleiner">${IC.klein}</button>
           <button class="bb-kn" data-a="groesser" data-tip="Größer" aria-label="Größer">${IC.gross}</button>
           ${opt.hochladen ? `<button class="bb-kn" data-a="hochladen" data-tip="Eigenes Bild hochladen" aria-label="Eigenes Bild hochladen">${IC.hoch}</button>` : ""}
+          ${opt.pflanzen ? `<button class="bb-kn bb-pflanzen" data-a="pflanzen" data-tip="Foto-Datenbank von botanikus.de">${IC.steck}<span>Pflanzenfotos</span></button>` : ""}
           ${opt.schliessen ? `<button class="bb-kn" data-a="zu" data-tip="Schließen" aria-label="Schließen">${IC.zu}</button>` : ""}
         </div>
       </div>
@@ -222,6 +223,7 @@ function baueBrowser(wurzel, opt) {
       const a = kn.dataset.a;
       if (a === "kleiner" || a === "groesser") { z.gr = Math.max(0, Math.min(GROESSEN.length - 1, z.gr + (a === "kleiner" ? -1 : 1))); ls.set("groesse", z.gr); setzeGroesse(); }
       else if (a === "hochladen") { const r = await opt.hochladen(); if (r) { merkeZuletzt(r); opt.waehlen(r, true); } }
+      else if (a === "pflanzen") { opt.schliessen(); opt.pflanzen(); }
       else if (a === "zu") opt.schliessen();
       return;
     }
