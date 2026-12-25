@@ -114,7 +114,7 @@ function einbau(el, thema, t) {
 
   /* ---------- „Alles“ und Treffer ---------- */
   const karteHtml = (k, i) => {
-    const f = k.fremd?.(), an = f && istDrauf(f), ti = an ? "Auf dem Arbeitsblatt" : "Aufs Arbeitsblatt";
+    const f = k.fremd?.(), an = f && istDrauf(f), ti = an ? "Auf dem Arbeitsblatt" : f?.video ? "QR-Code aufs Blatt" : "Aufs Arbeitsblatt";
     return `<div class="med-k" data-i="${i}">
       <button type="button" class="pfo-k" data-teil="0"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}${k.film ? `<span class="med-film">${IC.spiel}</span><small>${esc(k.film)}</small>` : ""}</span><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button>
       ${f ? `<button type="button" class="pfo-plus${an ? " an" : ""}" data-blatt data-tip="${ti}" aria-label="${esc(k.titel)}: ${ti}">${an ? IC.haken : IC.blatt}</button>` : ""}

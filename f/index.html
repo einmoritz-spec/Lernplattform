@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Film</title>
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16191d" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icon.svg">
+<!-- Filmseite für die Video-QR-Codes auf den Arbeitsblättern (Grundschulportal). Adresse: f/#Kennung aus grundschule/daten/filme.json, z. B. f/#honig
+     Nur der Film, sonst nichts zum Antippen außer der Quelle. Player: grundschule/js/filmplayer.js -->
+<style>
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(../grundschule/fonts/nunito-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#f6f3ec;--tinte:#1b2430;--grau:#66707d;--akzent:#2f6fdf}
+@media (prefers-color-scheme:dark){:root{--bg:#16191d;--tinte:#eef1f4;--grau:#9aa3ae;--akzent:#7ba6f5}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--tinte);font-family:Nunito,system-ui,sans-serif;font-weight:700}
+main{width:min(100%,1100px,calc((100vh - 170px)*16/9));min-width:min(100%,320px);margin:0 auto;padding:max(16px,env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom))}
+h1{margin:4px 0 14px;font-size:clamp(21px,4.4vw,32px);line-height:1.25}
+.buehne{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#14171d}
+video{display:block;width:100%;height:100%;object-fit:contain}
+.los{position:absolute;inset:0;display:grid;place-items:center;width:100%;border:0;background:none;cursor:pointer}
+.los span{display:grid;place-items:center;width:92px;height:92px;border-radius:50%;background:#2f6fdf;color:#fff;box-shadow:0 8px 26px rgba(0,0,0,.35)}
+.los svg{width:46px;height:46px;margin-left:5px;fill:currentColor}
+.los:focus-visible span{outline:4px solid #fff}
+.fehlt{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;padding:20px;color:#fff;text-align:center;font-size:18px}
+.fehlt button{font:inherit;min-height:48px;padding:0 22px;border:0;border-radius:24px;background:#fff;color:#1b2430;cursor:pointer}
+.quelle{margin:14px 0 0;font-size:13px;line-height:1.5;color:var(--grau);overflow-wrap:anywhere}
+.quelle a{color:inherit}
+.leer{margin:30vh auto 0;text-align:center;font-size:19px;color:var(--grau)}
+</style>
+</head>
+<body>
+<main id="inhalt"></main>
+<script src="../grundschule/js/filmplayer.js"></script>
+<script>
+"use strict";
+const { ORDNER, esc, seite, lizenz, lizenzUrl, video, beiFehler } = Filmplayer, $ = s => document.querySelector(s);
+const meldung = t => { $("#inhalt").innerHTML = `<p class="leer">${t}</p>`; };
+async function zeige() {
+  const id = location.hash.slice(1); let l;
+  try { const r = await fetch(ORDNER + "daten/filme.json"); if (!r.ok) throw 0; l = await r.json(); } catch { meldung(navigator.onLine === false ? "Kein Internet" : "Der Film lässt sich gerade nicht laden. Lade die Seite neu."); return; }
+  const f = l.find(x => x.id === id); if (!f) { meldung("Diesen Film gibt es hier nicht."); return; }
+  document.title = f.t;
+  $("#inhalt").innerHTML = `<h1>${esc(f.t)}</h1><div class="buehne"></div>
+    <p class="quelle">Film: ${esc(f.von)}, <a href="${lizenzUrl(f)}" target="_blank" rel="noopener noreferrer">${lizenz(f)}</a>, <a href="${esc(seite(f))}" target="_blank" rel="noopener noreferrer">Original</a></p>`;
+  spieler(f);
+}
+function spieler(f) {
+  const b = $(".buehne"), v = video(f, { gross: innerWidth * devicePixelRatio > 1400 }), los = document.createElement("button");
+  v.controls = false; los.type = "button"; los.className = "los"; los.setAttribute("aria-label", "Film abspielen");
+  los.innerHTML = '<span><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>'; b.replaceChildren(v, los);
+  los.onclick = () => { v.controls = true; los.remove(); v.play().catch(() => { }); v.focus(); };
+  beiFehler(v, () => {
+    if (v.readyState) return;
+    b.innerHTML = `<div class="fehlt">${navigator.onLine === false ? "Kein Internet" : "Der Film lässt sich gerade nicht laden"}<button type="button">Noch einmal versuchen</button></div>`;
+    b.querySelector("button").onclick = () => spieler(f);
+  });
+}
+addEventListener("hashchange", zeige); zeige();
+</script>
+</body>
+</html>

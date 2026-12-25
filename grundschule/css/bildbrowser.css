@@ -184,3 +184,4 @@
   .bb-v-pfeil{display:none}
   .bb-seite{height:calc(100dvh - var(--kopf))}
 }
+.bb-rahmen .bb-film{position:absolute;right:6px;bottom:6px;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:700;color:#fff;background:rgba(20,24,32,.72)}

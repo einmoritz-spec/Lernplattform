@@ -575,7 +575,7 @@ function layoutEinfach(doc, o = {}) {
     if (hindCache.has(p.nr)) return hindCache.get(p.nr);
     const { dx, dy } = heftVon(p.nr), o = [];
     for (const b of freie) {
-      if (b.typ !== "bild" || (b.umfluss || "oben") !== "oben" || (+b.frei.seite || 0) !== p.nr) continue;
+      if (!b.frei.auto && (b.typ !== "bild" || (b.umfluss || "oben") !== "oben") || (+b.frei.seite || 0) !== p.nr) continue;   // auto: vom Programm gesetzt (freierPlatz) und noch nicht verschoben, soll nichts verdecken
       const g = freiGeo(b, p, dx);
       if (g.x + g.w <= m + dx || g.x >= m + dx + p.cw) continue;   // ganz im Seitenrand: stört nicht
       o.push({ y1: g.y - dy - 3, y2: g.y + g.r.h - dy + 4 });
@@ -654,6 +654,21 @@ function layoutEinfach(doc, o = {}) {
     p.stuecke.push({ b, x: g.x, y: g.y, w: g.w, off: 0, h: g.r.h, ganz: g.r.h, r: g.r, nr: 0, sp: p, frei: true });
   }
   return { W, H, m, cw, kopf: seiten[0].vorlage ? { h: 0, svg: "" } : k, seiten, unten, heft, heftMass: s.loch ? Math.max(m, s.heft ?? 25) : 0 };
+}
+
+/* Frei liegenden Baustein auf eine leere Stelle setzen: von unten nach oben, erst rechts, dann Mitte, dann links; erst Seite nr, dann die letzte, sonst eine neue */
+function freierPlatz(doc, b, nr) {
+  const L = layout(doc, { loes: false }), rund = x => Math.round(x * 100) / 100, luft = 4;
+  b.frei = { seite: 0, x: 0, y: 0 };
+  const r = rendere(b, ctxBaustein(ctxBasis(doc), b, 40), 0), w = r.nw || 40, h = r.h;
+  for (const p of new Set([L.seiten.find(p => (p.orig ?? p.nr) === nr), L.seiten.at(-1)])) {
+    if (!p || p.vorlage || p.lhTeil) continue;
+    const x0 = L.m + (p.dx || 0), x1 = x0 + (p.cw || L.cw) - w, oben = L.m + (p.dy || 0) + (p.nr === 0 ? L.kopf.h + 5 : 0);
+    const voll = p.stuecke.filter(s => s.h > 0), geht = (x, y) => !voll.some(s => x < s.x + s.w + luft && x + w + luft > s.x && y < s.y + s.h + luft && y + h + luft > s.y);
+    for (let y = (p.unten || L.unten) - h; y >= oben; y -= 3) for (const x of [x1, (x0 + x1) / 2, x0]) if (geht(x, y)) { b.frei = { seite: p.orig ?? p.nr, x: rund(x), y: rund(y), auto: true }; return b; }
+  }
+  b.frei = { seite: L.seiten.length, x: rund(L.m + L.cw - w), y: rund(L.m), auto: true };
+  return b;
 }
 
 /* SVG einer Seite */
@@ -805,5 +820,5 @@ function kartenBogenVar(c, d, sp, anzahl, hoehen, zeichne) {
   }
   return { h: y, svg, br, zonen, kante: true };
 }
-Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), lesemass, nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ausgabeMass, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), lesemass, nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, freierPlatz, seiteSvg, rendere, masse, ausgabeMass, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();

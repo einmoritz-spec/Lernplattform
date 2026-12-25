@@ -12,6 +12,7 @@ const f = {
   hole: async () => (await fetch(adresse)).blob(),
   gross: true,                              // wahlweise: volle Blattbreite, z. B. Karten
   ton: { src: "https://…/ruf.mp3", bq },    // wahlweise: Aufnahme, an der Tafel mit Abspielknopf
+  video: { id, titel },                     // Film: aufs Arbeitsblatt kommt ein Video-QR-Code statt des Bilds (FILME.md)
 };
 ```
 `w` und `l` sind freier Text. Gezeigt wird „w, l, domain von u“, auf dem Blatt unten und an der Tafel klein im Bild.

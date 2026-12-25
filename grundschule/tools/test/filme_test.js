@@ -21,7 +21,6 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
   const EIN = "#med-filme .pfo.ein ", FEN = "#filmfenster:not([hidden]) ";
   const auf = async (p, vor) => { await p.click(vor + ".pfo-k"); await p.waitForFunction(v => document.querySelector(v + "video")?.readyState >= 2, vor); };
   const stelle = (p, s, sel) => p.evaluate(([x, q]) => new Promise(ok => { const v = document.querySelector(q); v.pause(); v.addEventListener("seeked", ok, { once: true }); v.currentTime = x; }), [s, sel]);
-  const blatt = p => p.evaluate(() => (ABSpeicher.aktuell()?.bs || []).filter(x => x.typ === "bild"));
 
   const teil1 = (async () => {
     const p = await thema("sachunterricht/insekten-bienen");
@@ -32,11 +31,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     pruefe("Quelle und Lizenz stehen dabei", /ZDF.*CC BY/.test(await p.textContent(EIN + ".fil-quelle")));
     await p.click(EIN + ".fil-text summary"); await p.waitForFunction(s => document.querySelector(s)?.textContent.length > 200, EIN + ".fil-text div");
     pruefe("gesprochener Text ohne Zeitmarken, mit Herkunft", !/-->|NOTE|WEBVTT/.test(await p.textContent(EIN + ".fil-text div")) && /mitgeschrieben|Wikimedia Commons/.test(await p.textContent(EIN + ".fil-text small")));
-    await stelle(p, 7, EIN + "video"); await p.click(EIN + '[data-bild="blatt"]'); await p.waitForSelector(EIN + ".fil-meldung a"); let l = await blatt(p);
-    pruefe("Standbild liegt eingebettet auf dem Blatt", l.length === 1 && l[0].src.startsWith("data:image/jpeg") && Math.abs(l[0].ratio - 9 / 16) < .01);
-    pruefe("Quelle kommt mit aufs Blatt", await p.evaluate(() => { const x = ABSpeicher.aktuell().bs.find(y => y.typ === "bild"), t = AB.bq.text(AB.bq.quelle(x, x.src)); return /Standbild aus/.test(t) && /CC BY/.test(t); }));
-    await p.click(EIN + '[data-bild="blatt"]'); await p.waitForSelector(EIN + ".fil-meldung a"); pruefe("dieselbe Stelle nicht doppelt", (await blatt(p)).length === 1);
-    await stelle(p, 12, EIN + "video"); await p.click(EIN + '[data-bild="blatt"]'); await p.waitForFunction(() => ABSpeicher.aktuell().bs.filter(x => x.typ === "bild").length === 2); pruefe("andere Stelle: zweites Bild", true);
+    await p.click(EIN + '[data-qr="blatt"]'); await p.waitForSelector(EIN + '[data-qr="blatt"].an'); pruefe("aufs Arbeitsblatt kommt ein QR-Code, kein Standbild", await p.evaluate(() => ABSpeicher.aktuell().bs.map(x => x.typ + x.qrSym).join() === "qrvideo"));
     await p.click(EIN + ".pfo-zurueck"); pruefe("zurück zur Übersicht", await p.isVisible(EIN + ".pfo-raster") && !await p.locator(EIN + "video").count());
     await auf(p, EIN); await stelle(p, 9, EIN + "video"); await p.click(EIN + "[data-tafel]");
     await p.waitForFunction(() => document.querySelector(".kw-film video")?.readyState >= 2 && Math.abs(document.querySelector(".kw-film video").currentTime - 9) < .6);
@@ -89,7 +84,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
   const teil5 = (async () => {
     const p = await seite("#/thema/sachunterricht/insekten-bienen"); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(".med-film");
     const k = p.locator(".med-k", { has: p.locator(".med-film") }).first(), t = await k.locator(".pfo-k b").textContent(); pruefe("„Alles“: Filmkarte mit Länge und Abspielzeichen", /^\d:\d\d$/.test(await k.locator("small").textContent()));
-    await k.locator("[data-blatt]").click(); await p.waitForSelector(".med-k .pfo-plus.an"); pruefe("Bild aus dem Film liegt mit Quelle auf dem Blatt", /Standbild aus/.test((await blatt(p)).at(-1).bq.w));
+    await k.locator("[data-blatt]").click(); await p.waitForSelector(".med-k .pfo-plus.an"); pruefe("Karte: Video-QR-Code liegt auf dem Blatt", await p.evaluate(() => ABSpeicher.aktuell().bs.at(-1).qrSym === "video"));
     await k.locator(".pfo-k").click(); await p.waitForFunction(v => document.querySelector(v + "video")?.readyState >= 2, EIN); pruefe("Karte öffnet genau diesen Film", await p.textContent(EIN + "h3") === t);
     await p.evaluate(v => document.querySelector(v + "video").play(), EIN); await p.evaluate(v => { window.__v = document.querySelector(v + "video"); }, EIN); await p.click('[data-med="alles"]'); pruefe("Wechsel hält den Film an", await p.evaluate(() => __v.paused));
     await p.click('[data-med="filme"]'); await p.click('[data-med="filme"]'); await p.waitForSelector(EIN + ".pfo-raster:not(.lade) .pfo-k"); await auf(p, EIN); pruefe("neu aufgebaut: ein Klick, ein Film", await p.locator(EIN + "video").count() === 1);
